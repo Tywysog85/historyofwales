@@ -3,7 +3,7 @@
 before it went in; chips from other files (tu-*, rv-*, gl-*, pg-*, me-*) are shared across the site.
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION
-from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, CONCISE, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
+from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
 from person_long_common import wp, dwb, src
 
 CITES = {}
@@ -218,38 +218,7 @@ CITES["pd-lpri-cy"] = src("Wicipedia", "Wicipedia", "Lauren Price", "Welsh Wikip
                           "Welsh Wikipedia: Lauren Louise Price (born 25 June 1994), professional boxer from Wales, welterweight champion of the world (WBC, WBA, IBF, IBO, Ring magazine) and Olympic boxing gold medallist; formerly an amateur boxer, kickboxer and footballer; named BBC Cymru Wales Sports Personality of the Year 2021; born in Newport and brought up by her grandparents; educated at Ysgol Gyfun Heolddu, Bargoed; took up football, netball and kickboxing at ten, the last encouraged by her grandfather; as a kickboxer won silver at the 2007 World Championships in Athens aged 13, against opponents twice her age, and became the youngest ever competitor at the British Championships; went on to be four times world and six times European champion in the sport.",
                           "Wicipedia Cymraeg: Lauren Louise Price (ganwyd 25 Mehefin 1994), bocsiwr proffesiynol o Gymru sy’n bencampwraig pwysau welter y byd (WBC, WBA, IBF, IBO, cylchgrawn Ring) ac yn enillydd medal aur Olympaidd bocsio; cyn hynny bocsiwr amatur, cic-focsiwr a phêl-droediwr; enwyd yn Bersonoliaeth Chwaraeon y Flwyddyn BBC Cymru 2021; ganed yng Nghasnewydd a’i magu gan ei thaid a’i nain; addysg yn Ysgol Gyfun Heolddu, Bargod; dechreuodd bêl-droed, pêl-rwyd a bocsio cic yn ddeg oed, yr olaf ar ôl anogaeth ei thad-cu; fel cic-focsiwr enillodd fedal arian ym Mhencampwriaethau’r Byd yn Athen yn 2007 yn 13 oed, yn erbyn gwrthwynebwyr ddwywaith ei hoed, a daeth y cystadleuydd ieuengaf erioed ym Mhencampwriaethau Prydain; aeth ymlaen i fod yn bencampwr y byd bedair gwaith ac Ewrop chwe gwaith yn y gamp.",
                           url="https://cy.wikipedia.org/wiki/Lauren_Price", lang="cy")
-LONG["lauren-price"] = dict(
-    en=[
-        "Lauren Price, brought up by her grandparents and schooled in Bargoed, played football for Wales, then won Olympic gold in Tokyo, the first Welsh boxer ever to do so. In 2024 she became Wales’ first woman world champion in professional boxing.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-world]]",
-        "|| Brought up | Ystrad Mynach[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-moon]]",
-        "|| Olympic gold | Middleweight, Tokyo 2020[[cite:g68-bbc-lpri-spoty21]]",
-        "|| World champion | Welterweight, WBA, WBC, IBF, IBO and Ring[[cite:g68-bbc-lpri-world,g68-gdn-lpri-jonas]]",
-        "## Kickboxing champion",
-        "Lauren was brought up from three days old by her grandparents, Linda and Derek, in Ystrad Mynach, and went to Heolddu Comprehensive in Bargoed. At ten she took up kickboxing, and her grandparents took her to every session. At thirteen she won a world silver medal in Athens fighting women nearly twice her age, and she went on to be world kickboxing champion four times and European champion six times.[[cite:g68-bbc-lpri-moon,g68-bbc-lpri-swap,g68-wo-lpri-athens,g68-bbc-lpri-spoty21]]",
-        "## A footballer for Wales",
-        "She also played football, as a defender for Cardiff City Women, who became the first champions of the Women’s Welsh Premier League. She shared the captaincy of Wales at under-19 level, and played 52 times for Wales across the age groups, with two full caps in 2012–13.[[cite:g68-cf-lpri-pel,g68-bbc-lpri-spoty21,g68-bbc-lpri-swap,g68-bbc-cardiff-wpl]]",
-        "## Into the ring",
-        "At seventeen, with only one amateur fight behind her, she won bronze at both the European and the Youth World Championships of 2011. In 2014 she became the first Welsh woman to win a boxing medal at the Commonwealth Games, and in 2018 she won Commonwealth gold for Wales on the Gold Coast. In 2019 she won the world amateur title and gold at the European Games in Minsk.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-glasgow,g68-argus-lpri-minsk,g68-bbc-lpri-swap]]",
-        "## Gold in Tokyo",
-        "At the Tokyo Olympics she beat Li Qian of China 5–0 in the middleweight final, the first boxer from Wales, man or woman, to win Olympic gold, and only the second British woman after Nicola Adams. She dedicated her gold to her grandparents, and was BBC Cymru Wales Sports Personality of the Year for 2021.[[cite:g68-bbc-lpri-spoty21]]",
-        "## World champion",
-        "In 2023, in only her fourth professional fight, she won the first ever British women’s welterweight title fight. On 11 May 2024, in Cardiff, in her seventh professional fight, she became Wales’ first woman world champion in professional boxing, and in March 2025, at the Royal Albert Hall, she beat Natasha Jonas and added two more world titles.[[cite:g68-bbc-lpri-british,g68-bbc-lpri-world,g68-gdn-lpri-jonas]]",
-    ],
-    cy=[
-        "Chwaraeodd Lauren Price, a fagwyd gan ei thaid a’i nain ac a addysgwyd ym Margod, bêl-droed i Gymru, yna enillodd fedal aur Olympaidd yn Tokyo, y bocsiwr cyntaf o Gymru erioed i wneud hynny. Yn 2024 daeth yn bencampwraig focsio broffesiynol y byd gyntaf Cymru.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-world]]",
-        "|| Magwyd | Ystrad Mynach[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-moon]]",
-        "|| Aur Olympaidd | Pwysau canol, Tokyo 2020[[cite:g68-bbc-lpri-spoty21]]",
-        "|| Pencampwraig y byd | Pwysau welter, WBA, WBC, IBF, IBO a Ring[[cite:g68-bbc-lpri-world,g68-gdn-lpri-jonas]]",
-        "## Pencampwraig cic-focsio",
-        "Magwyd Lauren o dridiau oed gan ei thaid a’i nain, Derek a Linda, yn Ystrad Mynach, ac aeth i Ysgol Gyfun Heolddu, Bargod. Yn ddeg dechreuodd gic-focsio, ac aeth ei thaid a’i nain â hi i bob sesiwn. Yn dair ar ddeg enillodd fedal arian y byd yn Athen yn ymladd menywod bron ddwywaith ei hoed, ac aeth ymlaen i fod yn bencampwraig cic-focsio’r byd bedair gwaith ac Ewrop chwe gwaith.[[cite:g68-bbc-lpri-moon,g68-bbc-lpri-swap,g68-wo-lpri-athens,g68-bbc-lpri-spoty21]]",
-        "## Pêl-droedwraig i Gymru",
-        "Chwaraeodd bêl-droed hefyd, fel amddiffynnwr i Ferched Dinas Caerdydd, a ddaeth yn bencampwyr cyntaf Uwch Gynghrair Merched Cymru. Rhannodd gapteiniaeth Cymru dan-19, a chwaraeodd 52 o weithiau i Gymru ar draws y grwpiau oed, gyda dau gap llawn yn 2012–13.[[cite:g68-cf-lpri-pel,g68-bbc-lpri-spoty21,g68-bbc-lpri-swap,g68-bbc-cardiff-wpl]]",
-        "## I’r cylch",
-        "Yn ddwy ar bymtheg, gydag un ornest amatur yn unig y tu ôl iddi, enillodd efydd ym Mhencampwriaethau Ewrop a Phencampwriaethau Ieuenctid y Byd 2011. Yn 2014 hi oedd y Gymraes gyntaf i ennill medal bocsio yng Ngemau’r Gymanwlad, ac yn 2018 enillodd aur y Gymanwlad i Gymru ar yr Arfordir Aur. Yn 2019 enillodd deitl amatur y byd ac aur yng Ngemau Ewrop yn Minsk.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-glasgow,g68-argus-lpri-minsk,g68-bbc-lpri-swap]]",
-        "## Aur yn Tokyo",
-        "Yng Ngemau Olympaidd Tokyo curodd Li Qian o Tsieina 5–0 yn ffeinal y pwysau canol, y bocsiwr cyntaf o Gymru, dyn neu fenyw, i ennill aur Olympaidd, a dim ond yr ail fenyw o Brydain wedi Nicola Adams. Cyflwynodd ei medal aur i’w thaid a’i nain, a hi oedd Personoliaeth Chwaraeon y Flwyddyn BBC Cymru 2021.[[cite:g68-bbc-lpri-spoty21]]",
-        "## Pencampwraig y byd",
-        "Yn 2023, yn ei phedwaredd ornest broffesiynol yn unig, enillodd yr ornest gyntaf erioed am deitl pwysau welter Prydain i ferched. Ar 11 Mai 2024, yng Nghaerdydd, yn ei seithfed ornest broffesiynol, daeth yn bencampwraig focsio broffesiynol y byd gyntaf Cymru, ac ym mis Mawrth 2025, yn y Royal Albert Hall, curodd Natasha Jonas ac ychwanegu dau deitl byd arall.[[cite:g68-bbc-lpri-british,g68-bbc-lpri-world,g68-gdn-lpri-jonas]]",
-    ],
-    refs=[ENCYC],
-)
+# Lauren Price: the full ten-minute page lives in src/person_lauren_price.py (Ifan, 20 November 2026).
+from person_lauren_price import LONG as _LP_LONG, CITES as _LP_CITES
+LONG.update(_LP_LONG)
+CITES.update(_LP_CITES)

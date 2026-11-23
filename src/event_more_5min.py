@@ -1,0 +1,247 @@
+"""Five-minute reads for timeline pages that people find on Google (Ifan, 20 November 2026: "Make all the searched for
+queries and these sites - 5 plus minutes reads"). ADD[English title] = dict(en=[...], cy=[...]) plus CITES, added after
+the write-up and the three-minute top-ups (loaded by src/event_long.py, as "5min"). Cite prefix e5-."""
+CITES = {}
+ADD = {}
+
+WRU = ("Welsh Rugby Union", "Undeb Rygbi Cymru")
+NLW = ("National Library of Wales", "Llyfrgell Genedlaethol Cymru")
+DWB = ("Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru")
+GOV = ("Welsh Government", "Llywodraeth Cymru")
+GGAT = ("Glamorgan-Gwent Archaeological Trust, for Cadw", "Ymddiriedolaeth Archaeolegol Morgannwg-Gwent, i Cadw")
+
+
+def _c(key, short, t, by, en, cy, url):
+    CITES[key] = dict(short=short, t=t, by=by, note=(en, cy), url=url, lang="en")
+
+
+# ---------------------------------------------------------------- Wales beat the All Blacks, 1953 (1953)
+_c("e5-wru-bleddyn", WRU, "Tribute to Bleddyn Williams, 1923–2009", WRU,
+   "Bleddyn Williams, born in Taff’s Well, captained both Cardiff and Wales to victory over the 1953 All Blacks.",
+   "Arweiniodd Bleddyn Williams, a aned yn Ffynnon Taf, Gaerdydd a Chymru i fuddugoliaeth dros Grysau Duon 1953.",
+   "https://www.wru.wales/2009/07/tribute-to-bleddyn-williams-1923-2009/")
+_c("e5-cardiff-1953", ("Cardiff RFC", "Clwb Rygbi Caerdydd"), "Cardiff RFC Season Review 1953", ("Cardiff RFC", "Clwb Rygbi Caerdydd"),
+   "Cardiff beat New Zealand 8–3 at the Arms Park on 21 November 1953, with Bleddyn Williams as captain for the match.",
+   "Curodd Caerdydd Seland Newydd 8–3 ar Barc yr Arfau ar 21 Tachwedd 1953, gyda Bleddyn Williams yn gapten am y gêm.",
+   "http://cardiffrfc.com/1182-2")
+_c("e5-wru-lloyd", WRU, "Obituary: ex-Wales captain Lloyd Williams dies (2017)", WRU,
+   "Lloyd Williams, who later captained Wales, was a reserve for Cardiff when they beat the All Blacks in 1953, when his brother Bleddyn was captain.",
+   "Roedd Lloyd Williams, a fu’n gapten Cymru yn ddiweddarach, yn eilydd i Gaerdydd pan gurwyd y Crysau Duon yn 1953, a’i frawd Bleddyn yn gapten.",
+   "https://www.wru.wales/2017/02/obituary-ex-wales-captain-lloyd-williams-dies/")
+_c("e5-wru-legends", WRU, "International legends celebrate WRU landmark (2005)", WRU,
+   "Bleddyn Williams is the only man to captain club and country to wins over the All Blacks in the same season; Wales had not repeated the feat in 17 attempts since.",
+   "Bleddyn Williams yw’r unig un i arwain clwb a gwlad i fuddugoliaeth dros y Crysau Duon yn yr un tymor; nid oedd Cymru wedi ailadrodd y gamp mewn 17 ymgais wedyn.",
+   "https://community.wru.wales/2005/12/15/international-legends-celebrate-wru-landmark-2/")
+_c("e5-wru-mbe", WRU, "Williams honoured with MBE (2005)", WRU,
+   "Bleddyn Williams was made an MBE in the New Year Honours of 2005 for his services to rugby.",
+   "Gwnaed Bleddyn Williams yn MBE yn anrhydeddau’r Flwyddyn Newydd 2005 am ei wasanaeth i rygbi.",
+   "https://community.wru.wales/2005/01/04/williams-honoured-with-mbe/")
+_c("e5-wru-funeral", WRU, "Hundreds attend Bleddyn Williams funeral (2009)", WRU,
+   "Hundreds of mourners, among them many former internationals, came to the funeral of Bleddyn Williams in July 2009.",
+   "Daeth cannoedd o alarwyr, yn eu plith lawer o gyn-chwaraewyr rhyngwladol, i angladd Bleddyn Williams ym mis Gorffennaf 2009.",
+   "https://community.wru.wales/2009/07/17/hundreds-attend-bleddyn-williams-funeral/")
+
+ADD["Wales beat the All Blacks, 1953"] = dict(en=[
+    "## The captain from Taff’s Well",
+    "The captain that day was Bleddyn Williams, born in Taff’s Well in 1923, one of the finest centres Wales has ever had. In the season of 1953–54 he led both Cardiff and Wales against Bob Stuart’s tourists, and he won with both. No other player has captained club and country to victory over the All Blacks in the same season.[[cite:e5-wru-bleddyn,e5-wru-legends]]",
+    "## Cardiff first, 21 November",
+    "The club match came first. On 21 November 1953 Cardiff met New Zealand at the Arms Park, with Bleddyn Williams named captain for the day, and won by 8 points to 3.[[cite:e5-cardiff-1953]] His younger brother Lloyd, who would one day captain Wales himself, sat among the Cardiff reserves that afternoon.[[cite:e5-wru-lloyd]] Four weeks later, on 19 December, five of those Cardiff backs ran out at the same ground in the red of Wales, and the All Blacks were beaten in Cardiff for the second time in a month.[[cite:mb-1953-wru]]",
+    "This was rugby played by men who had come through the war. Ken Jones had found his speed as a soldier in India, Bleddyn Williams had served in the Royal Air Force, and the backs of Cardiff and Newport knew each other’s running by heart. When Clem Thomas sent his cross-kick high over the New Zealand defence, he knew the flying Ken Jones would be under it.[[cite:mb-1953-wru,e5-wru-bleddyn]]",
+    "## Seventy-three years of waiting",
+    "For seventy-three years the win of 1953 stood as the last time Wales beat New Zealand. By 2005 Wales had met the All Blacks seventeen more times without repeating it, and when the Welsh Rugby Union celebrated its own landmark years that December, the men of 1953 were honoured as the last Welsh side to win.[[cite:e5-wru-legends]] That is why the date was searched for and remembered: for more than seventy years it was the high-water mark of the oldest rivalry in Welsh rugby. The wait ended at last on 14 November 2026, when Dewi Lake’s Wales beat New Zealand 35–28 at the Principality Stadium, after thirty-four defeats in a row. I tell that story on its own page, linked below.[[cite:nz26-sky]]",
+    "## Bleddyn remembered",
+    "Bleddyn Williams gave his life to the game. In the New Year Honours of 2005 he was made an MBE for his services to rugby, and when he died in July 2009, hundreds came to his funeral, among them many who had worn the red jersey after him.[[cite:e5-wru-mbe,e5-wru-funeral]] The Welsh Rugby Union remembered him as the man who led both club and country to beat the 1953 All Blacks, a record that is his alone.[[cite:e5-wru-bleddyn]]",
+], cy=[
+    "## Y capten o Ffynnon Taf",
+    "Y capten y diwrnod hwnnw oedd Bleddyn Williams, a aned yn Ffynnon Taf yn 1923, un o’r canolwyr gorau a fu gan Gymru erioed. Yn nhymor 1953–54 arweiniodd Gaerdydd a Chymru yn erbyn ymwelwyr Bob Stuart, ac enillodd gyda’r ddau. Ni fu chwaraewr arall erioed yn gapten ar glwb a gwlad a gurodd y Crysau Duon yn yr un tymor.[[cite:e5-wru-bleddyn,e5-wru-legends]]",
+    "## Caerdydd yn gyntaf, 21 Tachwedd",
+    "Gêm y clwb a ddaeth gyntaf. Ar 21 Tachwedd 1953 cyfarfu Caerdydd â Seland Newydd ar Barc yr Arfau, gyda Bleddyn Williams yn gapten am y dydd, ac ennill o 8 pwynt i 3.[[cite:e5-cardiff-1953]] Roedd ei frawd iau Lloyd, a fyddai’n gapten Cymru ei hun ryw ddydd, ymhlith eilyddion Caerdydd y prynhawn hwnnw.[[cite:e5-wru-lloyd]] Bedair wythnos yn ddiweddarach, ar 19 Rhagfyr, rhedodd pump o’r olwyr hynny o Gaerdydd i’r un cae yng nghoch Cymru, a churwyd y Crysau Duon yng Nghaerdydd am yr eildro mewn mis.[[cite:mb-1953-wru]]",
+    "Rygbi dynion a ddaethai drwy’r rhyfel oedd hwn. Roedd Ken Jones wedi darganfod ei gyflymder fel milwr yn India, roedd Bleddyn Williams wedi gwasanaethu yn yr Awyrlu, ac roedd olwyr Caerdydd a Chasnewydd yn adnabod rhediad ei gilydd ar eu cof. Pan anfonodd Clem Thomas ei gic uchel ar draws amddiffyn Seland Newydd, fe wyddai y byddai Ken Jones chwim oddi tani.[[cite:mb-1953-wru,e5-wru-bleddyn]]",
+    "## Saith deg tair blynedd o aros",
+    "Am saith deg tair blynedd buddugoliaeth 1953 oedd y tro olaf i Gymru guro Seland Newydd. Erbyn 2005 roedd Cymru wedi cwrdd â’r Crysau Duon ddwy ar bymtheg o weithiau eto heb ailadrodd y gamp, a phan ddathlodd Undeb Rygbi Cymru ei garreg filltir ei hun y mis Rhagfyr hwnnw, anrhydeddwyd dynion 1953 fel y tîm Cymreig olaf i ennill.[[cite:e5-wru-legends]] Dyna pam y câi’r dyddiad ei chwilio a’i gofio: am fwy na saith deg mlynedd bu’n binacl yr ymryson hynaf yn rygbi Cymru. Daeth yr aros i ben o’r diwedd ar 14 Tachwedd 2026, pan gurodd Cymru Dewi Lake Seland Newydd 35–28 yn Stadiwm Principality, ar ôl tri deg pedwar o golledion yn olynol. Rwy’n adrodd yr hanes hwnnw ar ei dudalen ei hun, a’r ddolen isod.[[cite:nz26-sky]]",
+    "## Cofio Bleddyn",
+    "Rhoddodd Bleddyn Williams ei oes i’r gêm. Yn anrhydeddau’r Flwyddyn Newydd 2005 fe’i gwnaed yn MBE am ei wasanaeth i rygbi, a phan fu farw ym mis Gorffennaf 2009 daeth cannoedd i’w angladd, yn eu plith lawer a wisgodd y crys coch ar ei ôl.[[cite:e5-wru-mbe,e5-wru-funeral]] Cofiodd Undeb Rygbi Cymru amdano fel y dyn a arweiniodd glwb a gwlad i guro Crysau Duon 1953, record sy’n eiddo iddo ef yn unig.[[cite:e5-wru-bleddyn]]",
+])
+
+# ---------------------------------------------------------------- The Book of Aneirin
+_c("e5-nlw-llyfraneirin", NLW, "Llyfr Aneirin (Cardiff MS 2.81): catalogue description", ("National Library of Wales, Archives and Manuscripts", "Llyfrgell Genedlaethol Cymru, Archifau a Llawysgrifau"),
+   "Written by two scribes: scribe A, pp. 1.1–23.5 and 25.1–30.11; scribe B, pp. 23.6–24.21 and 30.12–38.22; the hand of scribe B is also found in Peniarth MS 14.",
+   "Ysgrifennwyd gan ddau gopïydd: copïydd A, tt. 1.1–23.5 a 25.1–30.11; copïydd B, tt. 23.6–24.21 a 30.12–38.22; mae llaw copïydd B i’w chael hefyd yn llawysgrif Peniarth 14.",
+   "https://archives.library.wales/index.php/llyfr-aneirin")
+_c("e5-nlw-aneirin-exh", NLW, "Book of Aneirin (digital exhibition: the Middle Ages)", NLW,
+   "Written in Wales about 1250–1300, probably by monks; one scribe copied an archaic text written between the late 8th and the late 11th centuries, the other a later version, adding four more poems.",
+   "Ysgrifennwyd yng Nghymru tua 1250–1300, gan fynachod mae’n debyg; copïodd un copïydd destun hynafol a ysgrifennwyd rhwng diwedd yr 8fed a diwedd yr 11eg ganrif, a’r llall fersiwn diweddarach, gan ychwanegu pedair cerdd arall.",
+   "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/book-of-aneirin/")
+_c("e5-nlw-cattraeth", NLW, "Cattraeth, Battle of, Catterick, England, ca. 600, in literature (subject heading)", ("National Library of Wales, Archives and Manuscripts", "Llyfrgell Genedlaethol Cymru, Archifau a Llawysgrifau"),
+   "The Library’s catalogue enters the battle of the poem as Cattraeth, Battle of, Catterick, about 600.",
+   "Mae catalog y Llyfrgell yn cofnodi brwydr y gerdd fel Brwydr Catraeth, Catterick, tua 600.",
+   "https://archives.library.wales/index.php/cattraeth-battle-of-catterick-england-ca-600-in-literature")
+_c("e5-abithel-1852", ("Internet Archive", "Internet Archive"), "Y Gododin: a poem on the battle of Cattraeth, by Aneurin (Llandovery, 1852)", ("John Williams (ab Ithel), editor and translator", "John Williams (ab Ithel), golygydd a chyfieithydd"),
+   "The Welsh text with an English translation and notes, edited by John Williams, ab Ithel, in 1852.",
+   "Y testun Cymraeg gyda chyfieithiad Saesneg a nodiadau, wedi’u golygu gan John Williams, ab Ithel, yn 1852.",
+   "https://archive.org/details/ygododinpoemonba00anei")
+_c("e5-stephens-1888", ("Internet Archive", "Internet Archive"), "The Gododin of Aneurin Gwawdrydd: an English translation, with copious explanatory notes; a life of Aneurin; and several lengthy dissertations (1888)",
+   ("Thomas Stephens, edited by Thomas Powel for the Honourable Society of Cymmrodorion", "Thomas Stephens, golygwyd gan Thomas Powel ar ran Anrhydeddus Gymdeithas y Cymmrodorion"),
+   "Stephens’s prose translation, with a life of Aneirin and dissertations on the Gododdin and the battle of Catraeth, issued by the Cymmrodorion in parts and completed in 1888.",
+   "Cyfieithiad rhyddiaith Stephens, gyda bywyd Aneirin a thraethodau ar y Gododdin a brwydr Catraeth, a gyhoeddwyd gan y Cymmrodorion fesul rhan ac a orffennwyd yn 1888.",
+   "https://archive.org/details/cu31924026863666")
+_c("e5-dwb-stephens", DWB, "STEPHENS, THOMAS (1821–1875), historian and social reformer", DWB,
+   "His English translation of the Gododdin, written in 1853, was published in 1888 by the Society of Cymmrodorion.",
+   "Cyhoeddwyd ei gyfieithiad Saesneg o’r Gododdin, a ysgrifennwyd yn 1853, gan Gymdeithas y Cymmrodorion yn 1888.",
+   "https://biography.wales/article/s11-STEP-THO-1821.html")
+_c("e5-dwb-powel", DWB, "POWEL, THOMAS (1845–1922), scholar", DWB,
+   "In 1888 he edited Thomas Stephens’s version of the Gododdin on behalf of the Society of Cymmrodorion.",
+   "Yn 1888 golygodd fersiwn Thomas Stephens o’r Gododdin ar ran Cymdeithas y Cymmrodorion.",
+   "https://biography.wales/article/s-POWE-THO-1845.html")
+_c("e5-dwb-abithel", DWB, "WILLIAMS, JOHN (ab Ithel; 1811–1862), cleric and antiquary", DWB,
+   "Among his works was an edition of the Gododdin, with a translation, in 1852.",
+   "Ymhlith ei weithiau roedd argraffiad o’r Gododdin, gyda chyfieithiad, yn 1852.",
+   "https://biography.wales/article/s-WILL-JOH-1811")
+
+ADD["The Book of Aneirin"] = dict(en=[
+    "## Two hands, two ages",
+    "Two scribes made the book. The first wrote most of it, pages 1 to 23 and 25 to 30; the second wrote page 24 and the last pages, from 30 to 38, and the same second hand is found in another old manuscript, Peniarth MS 14.[[cite:e5-nlw-llyfraneirin]] The National Library explains what makes this so precious: one of the two was copying an archaic text, first written down at some time between the late eighth and the late eleventh century, while the other copied a later version and added four more poems.[[cite:e5-nlw-aneirin-exh]]",
+    "So the little book of about 1265 carries inside it a copy far older than itself. Where the two scribes give the same verse, the older spelling of one sits beside the newer spelling of the other, and scholars can watch the Welsh language changing on a single page.[[cite:e5-nlw-aneirin-exh,pm-ifw-dwb]]",
+    "## Catraeth",
+    "The battle the poem mourns was fought at Catraeth, and the National Library enters it in its catalogue as the battle of Catterick, in the north of England, about the year 600.[[cite:e5-nlw-cattraeth]] The men of Mynyddog rode a long way south from Din Eidyn to reach it, into the lands the Saxons of Deira and Bernicia were taking from the Britons of the north. Again and again the poem begins its verses with the same proud words, Gwŷr a aeth Gatraeth, ‘Men went to Catraeth’.[[cite:e5-stephens-1888]]",
+    "## Into print",
+    "For centuries the poem was known only to those who could read the old book. In 1852 John Williams, ab Ithel, published the Welsh text with an English translation and notes, as Y Gododin: a poem on the battle of Cattraeth.[[cite:e5-abithel-1852,e5-dwb-abithel]] Thomas Stephens of Merthyr Tudful, the historian of the literature of the Cymry, had written his own English prose translation in 1853, and it was published at last in 1888 by the Honourable Society of Cymmrodorion, edited by Thomas Powel, as The Gododin of Aneurin Gwawdrydd, with a life of Aneirin and long studies of the battle.[[cite:e5-stephens-1888,e5-dwb-stephens,e5-dwb-powel]]",
+    "Half a century later Sir Ifor Williams gave the poem its great scholarly edition, Canu Aneirin, and every reading since has been built on his work.[[cite:pm-ifw-dwb]]",
+    "## A Welsh poem from the Old North",
+    "The Book of Aneirin is a reminder that Welsh was once spoken far beyond the borders of Wales today. The men it praises were Britons of the Old North, Yr Hen Ogledd, who spoke the language from which Welsh grew, and their poem was kept alive in Wales, copied by Welsh monks and owned by Welsh poets, long after their own kingdom had gone.[[cite:e5-nlw-aneirin-exh,ps-aneirin]] Anyone can now turn its pages online at the National Library in Aberystwyth.[[cite:nlw-aneirin]]",
+], cy=[
+    "## Dwy law, dau gyfnod",
+    "Dau gopïydd a wnaeth y llyfr. Ysgrifennodd y cyntaf y rhan fwyaf ohono, tudalennau 1 i 23 a 25 i 30; ysgrifennodd yr ail dudalen 24 a’r tudalennau olaf, o 30 i 38, ac mae llaw yr ail i’w chael hefyd mewn hen lawysgrif arall, Peniarth 14.[[cite:e5-nlw-llyfraneirin]] Mae’r Llyfrgell Genedlaethol yn egluro beth sy’n ei wneud mor werthfawr: roedd un o’r ddau yn copïo testun hynafol, a ysgrifennwyd gyntaf rywbryd rhwng diwedd yr wythfed a diwedd yr unfed ganrif ar ddeg, a’r llall yn copïo fersiwn diweddarach ac yn ychwanegu pedair cerdd arall.[[cite:e5-nlw-aneirin-exh]]",
+    "Felly mae’r llyfr bach o tua 1265 yn cario o’i fewn gopi llawer hŷn nag ef ei hun. Lle mae’r ddau gopïydd yn rhoi’r un pennill, mae sillafu hŷn y naill yn eistedd wrth sillafu mwy diweddar y llall, a gall ysgolheigion wylio’r Gymraeg yn newid ar un dudalen.[[cite:e5-nlw-aneirin-exh,pm-ifw-dwb]]",
+    "## Catraeth",
+    "Ymladdwyd y frwydr a gofféir yn y gerdd yng Nghatraeth, ac mae’r Llyfrgell Genedlaethol yn ei chofnodi yn ei chatalog fel brwydr Catterick, yng ngogledd Lloegr, tua’r flwyddyn 600.[[cite:e5-nlw-cattraeth]] Marchogodd gwŷr Mynyddog ffordd bell tua’r de o Din Eidyn i’w chyrraedd, i’r tiroedd yr oedd Saeson Deifr a Brynaich yn eu cipio oddi ar Frythoniaid y gogledd. Dro ar ôl tro mae’r gerdd yn agor ei phenillion â’r un geiriau balch, Gwŷr a aeth Gatraeth.[[cite:e5-stephens-1888]]",
+    "## I’r wasg",
+    "Am ganrifoedd dim ond y rhai a allai ddarllen yr hen lyfr a wyddai am y gerdd. Yn 1852 cyhoeddodd John Williams, ab Ithel, y testun Cymraeg gyda chyfieithiad Saesneg a nodiadau, dan y teitl Y Gododin: a poem on the battle of Cattraeth.[[cite:e5-abithel-1852,e5-dwb-abithel]] Roedd Thomas Stephens o Ferthyr Tudful, hanesydd llenyddiaeth y Cymry, wedi ysgrifennu ei gyfieithiad rhyddiaith Saesneg ei hun yn 1853, ac fe’i cyhoeddwyd o’r diwedd yn 1888 gan Anrhydeddus Gymdeithas y Cymmrodorion, wedi’i olygu gan Thomas Powel, fel The Gododin of Aneurin Gwawdrydd, gyda bywyd Aneirin ac astudiaethau hir o’r frwydr.[[cite:e5-stephens-1888,e5-dwb-stephens,e5-dwb-powel]]",
+    "Hanner canrif yn ddiweddarach rhoddodd Syr Ifor Williams i’r gerdd ei golygiad ysgolheigaidd mawr, Canu Aneirin, ac mae pob darlleniad ers hynny wedi’i adeiladu ar ei waith.[[cite:pm-ifw-dwb]]",
+    "## Cerdd Gymraeg o’r Hen Ogledd",
+    "Mae Llyfr Aneirin yn dangos y bu’r Gymraeg unwaith yn cael ei siarad ymhell y tu hwnt i ffiniau Cymru heddiw. Brythoniaid yr Hen Ogledd oedd y gwŷr a gaiff eu canmol ynddo, a siaradent yr iaith y tyfodd y Gymraeg ohoni, a chadwyd eu cerdd yn fyw yng Nghymru, wedi’i chopïo gan fynachod Cymreig a’i pherchenogi gan feirdd Cymreig, ymhell wedi i’w teyrnas eu hunain ddiflannu.[[cite:e5-nlw-aneirin-exh,ps-aneirin]] Gall unrhyw un droi ei thudalennau ar-lein heddiw yn y Llyfrgell Genedlaethol yn Aberystwyth.[[cite:nlw-aneirin]]",
+])
+
+# ---------------------------------------------------------------- The Black Death
+_c("e5-rees-records", ("Transactions of the Royal Historical Society", "Transactions of the Royal Historical Society"), "The Black Death in Wales (1920): the extents and accounts of the Welsh lordships", ("William Rees", "William Rees"),
+   "The records speak of ‘the pestilence’; holdings fell into the lord’s hands with no heirs left to pay the dues of inheritance; a township in Eifionydd lay vacant since the pestilence; a fall in rent proves little unless the record itself puts it down to the pestilence.",
+   "Mae’r cofnodion yn sôn am ‘y pla’; syrthiodd daliadau i ddwylo’r arglwydd heb etifeddion ar ôl i dalu tollau etifeddu; bu tref yn Eifionydd yn wag ers y pla; ychydig a brawf gostyngiad rhent oni bai fod y cofnod ei hun yn ei briodoli i’r pla.",
+   "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/abs/black-death-in-wales/9D28A0E282A273EC8DBF62FD05DD50B6")
+_c("e5-ggat-gower", ("Glamorgan-Gwent Archaeological Trust", "Ymddiriedolaeth Archaeolegol Morgannwg-Gwent"), "Gower: historical processes, themes and background (historic landscape characterisation)", GGAT,
+   "The desertion of nucleated settlements in Gower may have had its origins in the late medieval period, the result of the Black Death or of the troubles that followed.",
+   "Efallai fod gwacáu’r pentrefi clwm yng Ngŵyr wedi dechrau ar ddiwedd yr Oesoedd Canol, o ganlyniad i’r Pla Du neu’r helyntion a ddilynodd.",
+   "https://ggat.org.uk/cadw/historic_landscape/gower/english/Gower_Features.htm")
+_c("e5-ggat-wye", ("Glamorgan-Gwent Archaeological Trust", "Ymddiriedolaeth Archaeolegol Morgannwg-Gwent"), "Lower Wye Valley: historic landscape character area 013 (Tintern)", GGAT,
+   "At Tintern decline set in with the Black Death of 1348–9.",
+   "Yn Nhyndyrn dechreuodd y dirywiad gyda’r Pla Du yn 1348–9.",
+   "https://ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_013.htm")
+
+# ---------------------------------------------------------------- The rising of Rhys ap Maredudd
+_c("e5-dwb-rhys", DWB, "RHYS ap MAREDUDD (died 1292), lord of Dryslwyn in Ystrad Tywi", DWB,
+   "In 1282 Llywelyn ap Gruffudd raised grievances on Rhys’s behalf against the royal officers in west Wales; later the royal officials of the shire irked him, and he had a feud with the Giffards of Is Cennen; he rose on 8 June 1287.",
+   "Yn 1282 cododd Llywelyn ap Gruffudd gwynion ar ran Rhys yn erbyn swyddogion y brenin yng ngorllewin Cymru; wedyn cythruddwyd ef gan swyddogion y sir, ac roedd ganddo gynnen â’r Giffardiaid yn Is Cennen; cododd ar 8 Mehefin 1287.",
+   "https://biography.wales/article/s1-RHYS-APM-1291.html")
+_c("e5-cadw-gwynedd-plan", ("Cadw", "Cadw"), "Interpretation Plan for the Princes of Gwynedd (May 2010)", ("Cadw", "Cadw"),
+   "Edward I was in Gascony when the rising of Rhys ap Maredudd began in 1287.",
+   "Roedd Edward I yng Ngasgwyn pan ddechreuodd gwrthryfel Rhys ap Maredudd yn 1287.",
+   "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanPrincesGwynedd_EN_0.pdf")
+_c("e5-dwb-clare", DWB, "CLARE family", DWB,
+   "Gilbert de Clare, earl of Gloucester, was given wide powers to put down the rising of Rhys ap Maredudd; there were whispers that Rhys was to escape, with his connivance, to the Clare lands in Ireland.",
+   "Rhoddwyd pwerau eang i Gilbert de Clare, iarll Caerloyw, i ddarostwng gwrthryfel Rhys ap Maredudd; sibrydwyd fod Rhys i ddianc, gyda’i gydsyniad, i diroedd y Clareaid yn Iwerddon.",
+   "https://biography.wales/article/s-CLAR-ETU-1050.html")
+_c("e5-dwb-mortimer", DWB, "MORTIMER family, of Wigmore", DWB,
+   "Edmund de Mortimer was constantly called upon to take measures against the rising of Rhys ap Maredudd of Ystrad Tywi, 1287–88.",
+   "Galwyd ar Edmund de Mortimer dro ar ôl tro i weithredu yn erbyn gwrthryfel Rhys ap Maredudd o Ystrad Tywi, 1287–88.",
+   "https://biography.wales/article/s-MORT-WIG-1075.html")
+_c("e5-cadw-dryslwyn", ("Cadw", "Cadw"), "Castell Dryslwyn (visit page)", ("Cadw", "Cadw"),
+   "The siege of 1287 lasted about two weeks, as siege engines and sappers worked at the defences; the king had sent 11,000 men.",
+   "Parhaodd gwarchae 1287 tua phythefnos, wrth i beiriannau gwarchae a chloddwyr weithio ar yr amddiffynfeydd; roedd y brenin wedi anfon 11,000 o wŷr.",
+   "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn")
+
+# ---------------------------------------------------------------- Welsh for every child
+_c("e5-carms-dewisant", ("Carmarthenshire County Council", "Cyngor Sir Gâr"), "Scrutiny report on Ysgol Gymraeg Dewi Sant, Llanelli", ("Carmarthenshire County Council, Democratic Services", "Cyngor Sir Gâr, Gwasanaethau Democrataidd"),
+   "The school was established on St David’s Day 1947 as the first designated Welsh-medium school supported entirely by a local education authority; it had 34 pupils in 1947 and 449 at the time of the report.",
+   "Sefydlwyd yr ysgol ar Ddydd Gŵyl Dewi 1947 fel yr ysgol Gymraeg ddynodedig gyntaf a gefnogwyd yn llwyr gan awdurdod addysg lleol; roedd ganddi 34 o ddisgyblion yn 1947 a 449 adeg yr adroddiad.",
+   "https://democracy.carmarthenshire.gov.wales/documents/s3922/Report.pdf")
+_c("e5-nlw-hopkin", ("National Library of Wales, Archives and Manuscripts", "Llyfrgell Genedlaethol Cymru, Archifau a Llawysgrifau"), "Deian R. Hopkin Papers: biographical history", NLW,
+   "Sir Deian Hopkin was educated at Ysgol Dewi Sant, Llanelli, the first Welsh-medium school established by a local authority.",
+   "Addysgwyd Syr Deian Hopkin yn Ysgol Dewi Sant, Llanelli, yr ysgol Gymraeg gyntaf i’w sefydlu gan awdurdod lleol.",
+   "https://archives.library.wales/index.php/deian-r-hopkin-papers-2")
+_c("e5-gov-review", GOV, "Independent review report to re-define schools according to their Welsh-medium education provision (2020)", GOV,
+   "The first designated Welsh-medium school in Llanelli was opened in 1947, and the first Welsh-medium secondary school, Ysgol Glan Clwyd, in Rhyl in 1956.",
+   "Agorwyd yr ysgol Gymraeg ddynodedig gyntaf yn Llanelli yn 1947, a’r ysgol uwchradd Gymraeg gyntaf, Ysgol Glan Clwyd, yn y Rhyl yn 1956.",
+   "https://www.gov.wales/sites/default/files/publications/2020-12/the-independent-review-report-to-re-define-schools-according-to-their-welsh-medium-education-provision.pdf")
+_c("e5-gov-caw2021", GOV, "Curriculum and Assessment (Wales) Act 2021", GOV,
+   "The Act sets the framework of a curriculum for learners aged 3 to 16; Welsh and English are mandatory elements, English from the age of 7, so that schools may immerse the youngest learners in Welsh.",
+   "Mae’r Ddeddf yn gosod fframwaith cwricwlwm i ddysgwyr 3 i 16 oed; mae’r Gymraeg a’r Saesneg yn elfennau gorfodol, y Saesneg o 7 oed, fel y gall ysgolion drochi’r dysgwyr ieuengaf yn y Gymraeg.",
+   "https://www.gov.wales/curriculum-and-assessment-wales-act-2021")
+_c("e5-gov-annual2022", GOV, "Curriculum for Wales: annual report 2022", GOV,
+   "The Welsh language will be a mandatory subject for all learners aged 3 to 16; the new curriculum reaches every year group by September 2026.",
+   "Bydd y Gymraeg yn bwnc gorfodol i bob dysgwr 3 i 16 oed; mae’r cwricwlwm newydd yn cyrraedd pob blwyddyn erbyn Medi 2026.",
+   "https://www.gov.wales/curriculum-wales-annual-report-2022-html")
+_c("e5-hwb-1416", ("Hwb, Welsh Government", "Hwb, Llywodraeth Cymru"), "14 to 16 learning guidance", GOV,
+   "Welsh is a mandatory part of the curriculum in every school year, Years 10 and 11 included; in English-medium schools learners can take the made-for-Wales GCSE Core Cymraeg.",
+   "Mae’r Gymraeg yn rhan orfodol o’r cwricwlwm ym mhob blwyddyn ysgol, gan gynnwys Blynyddoedd 10 ac 11; mewn ysgolion cyfrwng Saesneg gall dysgwyr sefyll TGAU Cymraeg Craidd a wnaed i Gymru.",
+   "https://hwb.gov.wales/curriculum-for-wales/14-to-16-learning-guidance/")
+
+
+# ---------------------------------------------------------------- Strata Florida
+_c("e5-nlw-nanteos", NLW, "Discover the ‘Holy Grail’ at the National Library of Wales (press release, 2016)", NLW,
+   "The Nanteos Cup, a fragile piece of wood, all that remains of a mazer bowl, is said to have come to the Powell family of Nanteos from Strata Florida at the Dissolution; one story tells of seven monks who fled with it to Nanteos; since the nineteenth century it has been said to heal, and it was lent to the sick against a deposit such as a gold watch; in 2016 it went on display at the Library.",
+   "Dywedir i Gwpan Nanteos, darn bregus o bren, y cyfan sydd ar ôl o fasarnen (powlen yfed), ddod i deulu Powell Nanteos o Ystrad Fflur adeg y Diddymiad; mae un stori’n sôn am saith mynach a ffodd ag ef i Nanteos; ers y bedwaredd ganrif ar bymtheg dywedir ei fod yn iacháu, a rhoddid ef ar fenthyg i gleifion am ernes fel oriawr aur; yn 2016 aeth i’w arddangos yn y Llyfrgell.",
+   "https://www.library.wales/about-nlw/press-and-news/press-releases/2016-press-releases/discover-the-holy-grail-at-the-national-library-of-wales")
+_c("e5-sft-mynachlog", ("Strata Florida Trust", "Ymddiriedolaeth Ystrad Fflur"), "Mynachlog Fawr Restoration Project", ("Strata Florida Trust", "Ymddiriedolaeth Ystrad Fflur"),
+   "Part of the Grade II* listed farmhouse was built in the sixteenth century from the remains of the abbey’s refectory and rebuilt as a mansion in 1670–80; the Trust restored the Beudy (2019) and Tŷ Pair with its cart-shed (2021), and in 2026 made interim repairs, conserving the parlour painting.",
+   "Codwyd rhan o’r ffermdy rhestredig Gradd II* yn yr unfed ganrif ar bymtheg o weddillion ffreutur yr abaty a’i ailgodi’n blasty yn 1670–80; adferodd yr Ymddiriedolaeth y Beudy (2019) a’r Tŷ Pair a’i gartws (2021), ac yn 2026 gwnaeth atgyweiriadau dros dro, gan warchod paentiad y parlwr.",
+   "https://www.strataflorida.org.uk/mynachlog-fawr-restoration-project.html")
+_c("e5-cadw-sft", ("Cadw", "Cadw"), "Partnership to revive Strata Florida", ("Cadw", "Cadw"),
+   "From 1 April 2025 Cadw and the Strata Florida Trust manage the abbey together for a pilot period, with the visitor centre reopened.",
+   "O 1 Ebrill 2025 mae Cadw ac Ymddiriedolaeth Ystrad Fflur yn rheoli’r abaty gyda’i gilydd am gyfnod prawf, a’r ganolfan ymwelwyr wedi ailagor.",
+   "https://cadw.gov.wales/about-us/news/partnership-to-revive-strata-florida")
+
+
+# ---------------------------------------------------------------- extra sections to reach a full five minutes on the page's own timer
+_c("e5-nlw-4books", NLW, "4 Books: Welsh Icons United (exhibition panels)", NLW,
+   "The Black Book of Carmarthen, the Book of Aneirin, the Book of Taliesin and the Red Book of Hergest, the Four Ancient Books of Wales, shown together.",
+   "Llyfr Du Caerfyrddin, Llyfr Aneirin, Llyfr Taliesin a Llyfr Coch Hergest, Pedwar Llyfr Hynafol Cymru, wedi’u dangos gyda’i gilydd.",
+   "https://www.library.wales/fileadmin/docs_gwefan/ymweld_a_ni/arddangosfeydd/ardd_pan_4llyfr_s.pdf")
+_c("e5-coflein-dryslwyn", ("Coflein", "Coflein"), "Dryslwyn Castle (site record)", ("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein", "Comisiwn Brenhinol Henebion Cymru, Coflein"),
+   "In the later thirteenth century two further walled courts were added on the north-east slopes, reaching down to the borough on the lower summit; the castle has been excavated and its remains consolidated for public display.",
+   "Yn niwedd y drydedd ganrif ar ddeg ychwanegwyd dau gwrt caerog arall ar y llethrau gogledd-ddwyreiniol, yn ymestyn i lawr at y fwrdeistref ar y copa isaf; cloddiwyd y castell a chyfnerthwyd ei weddillion i’w dangos i’r cyhoedd.",
+   "https://coflein.gov.uk/en/sites/100682")
+_c("e5-carms-newschool", ("Carmarthenshire County Council", "Cyngor Sir Gâr"), "Investigative works for a new Ysgol Gymraeg Dewi Sant building (April 2025)", ("Carmarthenshire County Council newsroom", "Ystafell newyddion Cyngor Sir Gâr"),
+   "Work began to test the Llanelli Leisure Centre site for a new building for Ysgol Gymraeg Dewi Sant.",
+   "Dechreuwyd gwaith i brofi safle Canolfan Hamdden Llanelli ar gyfer adeilad newydd i Ysgol Gymraeg Dewi Sant.",
+   "https://newsroom.carmarthenshire.gov.wales/2025/04/investigative-works-to-commence-to-determine-suitability-of-site-for-new-ysgol-gymraeg-dewi-sant-building/")
+_c("e5-sft-about", ("Strata Florida Trust", "Ymddiriedolaeth Ystrad Fflur"), "About the Trust", ("Strata Florida Trust", "Ymddiriedolaeth Ystrad Fflur"),
+   "A charity set up in 2006, which bought Mynachlog Fawr in 2016; a continuous programme of archaeological and historical research began in 1999 as part of the training programme of the university at Lampeter; the abbey stands in a landscape of immense spiritual importance to the Welsh people for a thousand years.",
+   "Elusen a sefydlwyd yn 2006, a brynodd Fynachlog Fawr yn 2016; dechreuodd rhaglen ddi-dor o ymchwil archaeolegol a hanesyddol yn 1999 yn rhan o raglen hyfforddi’r brifysgol yn Llanbedr Pont Steffan; saif yr abaty mewn tirwedd o bwys ysbrydol aruthrol i’r Cymry ers mil o flynyddoedd.",
+   "https://www.strataflorida.org.uk/about.html")
+_c("e5-sft-dig", ("Strata Florida Trust", "Ymddiriedolaeth Ystrad Fflur"), "Archaeology Field School", ("Strata Florida Trust", "Ymddiriedolaeth Ystrad Fflur"),
+   "Excavations have run at Strata Florida for twenty years, and the Trust now runs a public dig open to all.",
+   "Mae cloddio wedi bod yn Ystrad Fflur ers ugain mlynedd, ac mae’r Ymddiriedolaeth bellach yn cynnal cloddfa gyhoeddus sy’n agored i bawb.",
+   "https://www.strataflorida.org.uk/archaeology-field-school.html")
+_c("e5-uwtsd-austin", ("University of Wales Trinity Saint David", "Prifysgol Cymru Y Drindod Dewi Sant"), "Prof David Austin (staff page)", ("University of Wales Trinity Saint David", "Prifysgol Cymru Y Drindod Dewi Sant"),
+   "Senior Research Associate and Director of the Strata Florida Project.",
+   "Uwch Gydymaith Ymchwil a Chyfarwyddwr Prosiect Ystrad Fflur.",
+   "https://www.uwtsd.ac.uk/staff/david-austin/")
+
+ADD["Wales beat the All Blacks, 1953"]["en"] += [
+    "## Forty-eight years on",
+    "The men of 1953 knew they were walking in famous footsteps. Forty-eight years earlier, in December 1905, Gwyn Nicholls’s Wales had beaten the first All Blacks on the same ground by a single try, scored by the wing Teddy Morgan after passes from Dicky Owen, Cliff Pritchard and Rhys Gabe.[[cite:g22-bbc-teddytry,g22-wrm-eyewitness]] Both victories came at the Arms Park in December, both before a packed Cardiff crowd, and both are still sung about in the clubs of Wales.",
+]
+ADD["Wales beat the All Blacks, 1953"]["cy"] += [
+    "## Wyth mlynedd a deugain yn ddiweddarach",
+    "Gwyddai dynion 1953 eu bod yn cerdded yn ôl traed enwog. Wyth mlynedd a deugain ynghynt, ym mis Rhagfyr 1905, roedd Cymru Gwyn Nicholls wedi curo’r Crysau Duon cyntaf ar yr un cae o un cais, a sgoriwyd gan yr asgellwr Teddy Morgan wedi pasiau gan Dicky Owen, Cliff Pritchard a Rhys Gabe.[[cite:g22-bbc-teddytry,g22-wrm-eyewitness]] Daeth y ddwy fuddugoliaeth ar Barc yr Arfau ym mis Rhagfyr, y ddwy o flaen tyrfa lawn yng Nghaerdydd, a chenir am y ddwy o hyd yng nghlybiau Cymru.",
+]
+
+ADD["The Book of Aneirin"]["en"] += [
+    "## One of the Four Ancient Books",
+    "The Book of Aneirin is one of the Four Ancient Books of Wales, with the Black Book of Carmarthen, the Book of Taliesin and the Red Book of Hergest. Together they hold most of the oldest Welsh poetry that survives, and the National Library has shown the four side by side as icons of the nation.[[cite:e5-nlw-4books]] Of the four, the Book of Aneirin is the smallest, a book that could be slipped into a coat, and yet it keeps the poem that many count the oldest in the Welsh language.[[cite:e5-nlw-aneirin-exh]]",
+]
+ADD["The Book of Aneirin"]["cy"] += [
+    "## Un o’r Pedwar Llyfr Hynafol",
+    "Mae Llyfr Aneirin yn un o Bedwar Llyfr Hynafol Cymru, gyda Llyfr Du Caerfyrddin, Llyfr Taliesin a Llyfr Coch Hergest. Gyda’i gilydd maent yn dal y rhan fwyaf o’r farddoniaeth Gymraeg hynaf sydd wedi goroesi, ac mae’r Llyfrgell Genedlaethol wedi dangos y pedwar ochr yn ochr fel eiconau’r genedl.[[cite:e5-nlw-4books]] O’r pedwar, Llyfr Aneirin yw’r lleiaf, llyfr y gellid ei lithro i boced côt, ac eto mae’n cadw’r gerdd y mae llawer yn ei chyfrif yr hynaf yn yr iaith Gymraeg.[[cite:e5-nlw-aneirin-exh]]",
+]
+
+

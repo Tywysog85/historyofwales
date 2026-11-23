@@ -3,7 +3,7 @@ Barry Docks, 1861–1889): see src/event_long.py for the format.
 Every source in CITES was opened and read before it went in (EDITORIAL.md, "Sources beside the claims").
 """
 from refs import P, B, W, JOHN_DAVIES
-from refs2 import (GWYN_WILLIAMS, CONCISE, ENCYC, DWB, KOM, RHONDDA, IGJ, QUARRY)
+from refs2 import (GWYN_WILLIAMS, ENCYC, DWB, KOM, RHONDDA, IGJ, QUARRY)
 from event_long_revival import HTE
 from event_long_industrial_a import COAL_METROPOLIS
 
@@ -310,61 +310,7 @@ LONG["Mail order is born"] = dict(
     refs=[DWB, ENCYC, JOHN_DAVIES],
 )
 
-LONG["Y Wladfa"] = dict(
-    top="anniv",
-    figs={
-        'anniv': fig('25° Aniversario de la Colonia Galesa, Rawson, Y Wladfa.jpg', 'Carlos Foresti', PD, 'The Welsh of Rawson celebrate twenty-five years since the landing, about 1890', 'Cymry Trerawson yn dathlu chwarter canrif ers y glanio, tua 1890', 800, 600),
-        'mimosa': fig('Mimosa memorial, Liverpool (29564711933).jpg', 'Rept0n1x', SA2, 'The memorial to the Mimosa at Princes Dock, Liverpool', 'Y gofeb i’r Mimosa yn Noc y Tywysog, Lerpwl', 1536, 2560),
-        'catherine': fig("Catherine Davies and her children, who emigrated to Patagonia on the 'Mimosa'.jpg", 'Unknown photographer', PD, 'Catherine Davies and her children, who sailed on the Mimosa', 'Catherine Davies a’i phlant, a hwyliodd ar y Mimosa', 523, 750),
-        'eisteddfod': fig('A Welsh Eisteddfod in Patagonia, c.1880.jpg', 'Unknown photographer', PD, 'A Welsh eisteddfod in Patagonia, about 1880', 'Eisteddfod Gymraeg ym Mhatagonia, tua 1880', 750, 557),
-        'school': fig('GaimanWelshSchool.JPG', 'Travellers and Tinkers', SA3, 'An old Welsh school in Gaiman', 'Hen ysgol Gymraeg yn y Gaiman', 2410, 3122),
-    },
-    en=[
-        "On 28 July 1865 the Mimosa reached Patagonia with about 150 Welsh settlers, who came ashore at New Bay, where Puerto Madryn stands today. From them grew Y Wladfa, the Welsh settlement in Argentina.[[cite:g33-bbc-patagonia,g33-bbc-mag-wladfa]]",
-        "|| Landed | 28 July 1865",
-        "|| Ship | The Mimosa, from Liverpool",
-        "|| Settlers | About 150",
-        "|| Where | The Chubut valley, Patagonia",
-        "## A little Wales beyond Wales",
-        "The dream was Michael D. Jones’s, the preacher at Bala, who wanted a new Wales overseas where the Welsh would keep their language. In 1862 Lewis Jones and Captain Love Jones-Parry went out to see the land, and they named the bay where they landed Porth Madryn, after Jones-Parry’s estate in Wales.[[cite:g33-bbc-mag-wladfa,pi-mdj-dwb,pi-ljp-dwb,g33-dp-lewisjones]]",
-        "## The voyage",
-        "The Mimosa, a tea clipper, left Liverpool on 28 May 1865 and reached Patagonia two months and four days later, in the depth of the southern winter. Many of those on board came from Aberdare, Mountain Ash and Abercwmboi in the Cynon Valley.[[cite:ib-walescom]]",
-        "!! mimosa",
-        "!! catherine",
-        "## Water for the dry valley",
-        "The first years were hard, with drought, floods and bad harvests. In 1875 Argentina gave the settlers title to their land, more than 500 more came from Wales, and a great irrigation system was dug in the lower Chubut valley that transformed its farming.[[cite:g33-bbc-patagonia,ib-walescom]]",
-        "Many of the Tehuelche people helped the settlers, teaching them to hunt and trading guanaco meat for Welsh bread.[[cite:ib-walescom]]",
-        "## Trelew, Gaiman and Cwm Hyfryd",
-        "Lewis Jones led the colony for thirty-five years, and for a time he was its governor. He pressed for a railway from Porth Madryn to the Chubut valley, begun in 1886, and the town at the end of the line was named Trelew, Llew’s town, in his honour. Around 30 Welsh chapels rose across the valley, and the settlers spread far to the west, into the foothills of the Andes.[[cite:pi-ljp-dwb,g33-pcw-lewisjones,g33-dp-lewisjones,ib-walescom,g33-bbc-patagonia]]",
-        "!! eisteddfod",
-        "## Welsh in Argentina today",
-        "Perhaps as many as 5,000 people in Chubut still speak Welsh. Trelew holds its Eisteddfod every year and has bilingual schools, and the Welsh Language Project has taught Welsh there since 1997.[[cite:g33-bbc-mag-wladfa,ib-walescom,patagonia-wales]]",
-        "!! school",
-    ],
-    cy=[
-        "Ar 28 Gorffennaf 1865 cyrhaeddodd y Mimosa Batagonia gyda thua 150 o ymfudwyr o Gymru, a ddaeth i’r lan yn y Bae Newydd, lle saif Porth Madryn heddiw. Ohonynt hwy y tyfodd y Wladfa, y gymuned Gymreig yn yr Ariannin.[[cite:g33-bbc-patagonia,g33-bbc-mag-wladfa]]",
-        "|| Glanio | 28 Gorffennaf 1865",
-        "|| Llong | Y Mimosa, o Lerpwl",
-        "|| Ymfudwyr | Tua 150",
-        "|| Ble | Dyffryn Camwy, Patagonia",
-        "## Cymru fach tu hwnt i Gymru",
-        "Breuddwyd Michael D. Jones, y pregethwr yn y Bala, ydoedd: Cymru newydd dros y môr lle cadwai’r Cymry eu hiaith. Yn 1862 aeth Lewis Jones a’r Capten Love Jones-Parry allan i weld y tir, ac enwasant y bae lle glaniasant yn Borth Madryn, ar ôl ystad Jones-Parry yng Nghymru.[[cite:g33-bbc-mag-wladfa,pi-mdj-dwb,pi-ljp-dwb,g33-dp-lewisjones]]",
-        "## Y fordaith",
-        "Gadawodd y Mimosa, llong de, Lerpwl ar 28 Mai 1865 a chyrraedd Patagonia ddeufis a phedwar diwrnod yn ddiweddarach, yng nghanol gaeaf y de. Roedd llawer o’r teithwyr yn hanu o Aberdâr, Aberpennar ac Abercwmboi yng Nghwm Cynon.[[cite:ib-walescom]]",
-        "!! mimosa",
-        "!! catherine",
-        "## Dŵr i’r dyffryn sych",
-        "Caled fu’r blynyddoedd cyntaf, gyda sychder, llifogydd a chynaeafau gwael. Yn 1875 rhoddodd yr Ariannin eu tir i’r ymfudwyr, daeth dros 500 yn rhagor o Gymru, a chloddiwyd system ddyfrhau fawr yn rhan isaf dyffryn Camwy a drawsnewidiodd ei ffermio.[[cite:g33-bbc-patagonia,ib-walescom]]",
-        "Bu llawer o bobl y Tehuelche yn gymorth i’r ymfudwyr, gan eu dysgu i hela a chyfnewid cig gwanaco am fara Cymreig.[[cite:ib-walescom]]",
-        "## Trelew, y Gaiman a Chwm Hyfryd",
-        "Bu Lewis Jones yn arwain y Wladfa am bymtheng mlynedd ar hugain, ac am gyfnod ef oedd ei llywodraethwr. Pwysodd am reilffordd o Borth Madryn i ddyffryn Camwy, a ddechreuwyd yn 1886, ac enwyd y dref ar ben draw’r lein yn Drelew, tref Llew, er anrhydedd iddo. Cododd tua 30 o gapeli Cymraeg ar hyd y dyffryn, ac ymledodd yr ymfudwyr ymhell i’r gorllewin, i odre’r Andes.[[cite:pi-ljp-dwb,g33-pcw-lewisjones,g33-dp-lewisjones,ib-walescom,g33-bbc-patagonia]]",
-        "!! eisteddfod",
-        "## Y Gymraeg yn yr Ariannin heddiw",
-        "Efallai fod cymaint â 5,000 o bobl yn Chubut yn dal i siarad Cymraeg. Mae Trelew yn cynnal ei Heisteddfod bob blwyddyn ac mae ganddi ysgolion dwyieithog, ac mae Prosiect yr Iaith Gymraeg wedi dysgu Cymraeg yno er 1997.[[cite:g33-bbc-mag-wladfa,ib-walescom,patagonia-wales]]",
-        "!! school",
-    ],
-    refs=[DESERT_DREAM, ENCYC, JOHN_DAVIES],
-)
+# LONG["Y Wladfa"] is now in src/event_long_wladfa.py (the 10-minute page, 23 November 2026).
 
 LONG["The Ffestiniog Railway carries passengers"] = dict(
     top="tanybwlch",
@@ -1204,7 +1150,7 @@ LONG["Schools for every county"] = dict(
         "!! abertillery",
         "Gwasanaethodd yr ysgolion sir Gymru hyd Ddeddf Addysg 1944, pan ddaeth y rhan fwyaf ohonynt yn ysgolion gramadeg.[[cite:g21-bbc-intermediate]]",
     ],
-    refs=[ENCYC, JOHN_DAVIES, CONCISE],
+    refs=[ENCYC, JOHN_DAVIES],
 )
 
 LONG["Barry Docks open"] = dict(

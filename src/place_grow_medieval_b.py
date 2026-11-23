@@ -57,22 +57,6 @@ GROW["garthcelyn"] = dict(en=[
     "Er cof amdani sefydlodd Llywelyn frodordy Ffransisgaidd yn Llan-faes, dros y culfor o’i lys, lle claddwyd hi. Safodd am dri chan mlynedd nes ei gau yn 1538, a’r flwyddyn wedyn tynnwyd ei adeiladau i lawr a chludwyd ei gerrig ymaith.[[cite:g05-gat-llanfaes,g05-monwales-llanfaes]]",
 ])
 
-GROW["dolwyddelan"] = dict(en=[
-    "## Gwyddelan’s meadow",
-    "The village name means the meadow of Gwyddelan, an Irish missionary who came to Britain about 600 and, it is said, set up a preaching cross on a hill near the church. In Victorian times the name was often written Dolyddelen, and the books of Elis o’r Nant, born in the parish in 1841, were printed in the village under that name.[[cite:g24-hp-dolwyddelan,g73-dwb-elisornant]]",
-    "## Maredudd ab Ieuan’s church",
-    "St Gwyddelan’s Church was built about 1500 by Maredudd ab Ieuan, Meredith Wynne, who had leased Dolwyddelan Castle and went on to buy Gwydir. Most of the church is still of his time: two windows keep their sixteenth-century glass, an old beam in the chancel is carved with the Dolwyddelan Dragon, and its handbell, dated to about 800, is one of the few Irish bells of that age to survive.[[cite:g24-hp-dolwyddelan,g30-dwb-wynn]]",
-    "## Under Moel Siabod",
-    "The castle stands on the southern slopes of Moel Siabod. Below it, Pont Sarn-Ddu, a clapper bridge of eight spans over the Lledr, is also known as the Roman Bridge, for it carried the old Roman road from Ffestiniog to Dolwyddelan, and its piers may be medieval or older.[[cite:g30-cadw-sam-dolw,g24-cadw-sarnddu]]",
-], cy=[
-    "## Dôl Gwyddelan",
-    "Ystyr enw’r pentref yw dôl Gwyddelan, cenhadwr o Iwerddon a ddaeth i Brydain tua 600 ac a gododd, meddir, groes bregethu ar fryn ger yr eglwys. Yn oes Victoria fe’i hysgrifennid yn aml yn Dolyddelen, ac argraffwyd llyfrau Elis o’r Nant, a aned yn y plwyf yn 1841, yn y pentref dan yr enw hwnnw.[[cite:g24-hp-dolwyddelan,g73-dwb-elisornant]]",
-    "## Eglwys Maredudd ab Ieuan",
-    "Codwyd Eglwys Gwyddelan tua 1500 gan Faredudd ab Ieuan, Meredith Wynne, a oedd wedi prydlesu Castell Dolwyddelan ac a aeth ymlaen i brynu Gwydir. Mae’r rhan fwyaf o’r eglwys yn dal o’i gyfnod ef: mae dwy ffenestr yn cadw eu gwydr o’r unfed ganrif ar bymtheg, mae hen drawst yn y gangell wedi’i gerfio â Draig Dolwyddelan, ac mae ei chloch law, a ddyddiwyd i tua 800, yn un o’r ychydig glychau Gwyddelig o’r oes honno sydd wedi goroesi.[[cite:g24-hp-dolwyddelan,g30-dwb-wynn]]",
-    "## Dan Foel Siabod",
-    "Saif y castell ar lethrau deheuol Moel Siabod. Islaw iddo, gelwir Pont Sarn-Ddu, pont lechfaen o wyth rhychwant dros afon Lledr, hefyd yn Roman Bridge, gan iddi gludo’r hen ffordd Rufeinig o Ffestiniog i Ddolwyddelan, a gall ei phileri fod yn ganoloesol neu’n hŷn.[[cite:g30-cadw-sam-dolw,g24-cadw-sarnddu]]",
-])
-
 GROW["llysrhosyr"] = dict(en=[
     "## Niwbwrch, the new borough",
     "In English the village is Newborough, and the place was once called Rhosyr. In 1294 Edward I moved the people of Llan-faes, in the east of Môn, to make way for his new castle and town of Beaumaris, and they founded the new borough here, which gained its charter in 1303. In the sixteenth century Niwbwrch was the county town of Anglesey.[[cite:g73-coflein-newborough,g05-gat-llanfaes]]",
@@ -87,26 +71,6 @@ GROW["llysrhosyr"] = dict(en=[
     "Yn y bedwaredd ganrif ar ddeg roedd tref Niwbwrch ymhlith noddwyr Dafydd ap Gwilym. Mae gan Eglwys Sant Pedr gangell o ddechrau’r 1300au a chorff a estynnwyd ddiwedd y 1400au neu ddechrau’r 1500au, ac roedd Sefydliad Prichard Jones, a orffennwyd yn 1905 â’i dŵr cloc, yn rhodd gan Syr John Prichard-Jones, a aned yn y pentref.[[cite:pg-dafydd-dwb,g25-lb-stpeter-newborough,g73-coflein-newborough]]",
     "## Cwningar, coedwig a Llanddwyn",
     "Mae Cwningar Niwbwrch yn un o’r ardaloedd twyni tywod mwyaf ym Mhrydain, a gwnâi ei moresg fatiau, rhwydi a rhaffau unwaith. Y tu hwnt i Goedwig Niwbwrch mae Ynys Llanddwyn, ag adfeilion eglwys o’r unfed ganrif ar bymtheg er anrhydedd i Ddwynwen, nawddsant cariadon Cymru.[[cite:g73-coflein-newborough,g25-lewis-newborough,g44-coflein-llanddwyn]]",
-])
-
-GROW["cricieth"] = dict(en=[
-    "## Crug caeth",
-    "The name Cricieth has been read in more ways than one. Pennant spelt it Crickaeth and the Myvyrian Archaiology Cruciaith; some take it from crug, a hillock or mound, for the rock on which the castle stands, and others read it as crug caeth, the narrow hill.[[cite:g23-morgan-placenames,g73-lewis-criccieth]]",
-    "## St Catherine’s and the fairs",
-    "The parish church is dedicated to St Catherine, and in 1849 Samuel Lewis found it a spacious building with old stained glass in its east window, where many of the Ellises of Ystumllyn were buried. The town then held three fairs a year, chiefly for horses and cattle, on 23 May, 29 June and 22 October.[[cite:g73-lewis-criccieth]]",
-    "## Lloyd George’s town",
-    "David Lloyd George began to practise as a solicitor here in 1885, and Bryn Awelon, built in 1908, was the family home until Dame Margaret died in 1941. He was returned for the Caernarfon Boroughs in 1890, the first of fourteen victories in a row in the seat, and he was Prime Minister from December 1916 until October 1922.[[cite:pm-dlg-dwb,g73-dwb-lgfamily,g21-jhl-boroughs]]",
-    "## A town of handsome houses",
-    "By 1849 Cricieth had grown from a small village into a place of handsome houses, though only a few vessels called, bringing limestone and coal. The National Eisteddfod came to the town in 1975, as the Eisteddfod of Bro Dwyfor.[[cite:g73-lewis-criccieth,g73-eisteddfod-places]]",
-], cy=[
-    "## Crug caeth",
-    "Darllenwyd yr enw Cricieth mewn mwy nag un ffordd. Ysgrifennodd Pennant Crickaeth a’r Myvyrian Archaiology Cruciaith; mae rhai’n ei darddu o crug, twmpath neu fryncyn, ar ôl y graig y saif y castell arni, ac eraill yn ei ddarllen fel crug caeth, y bryn cul.[[cite:g23-morgan-placenames,g73-lewis-criccieth]]",
-    "## Eglwys Catrin a’r ffeiriau",
-    "Mae eglwys y plwyf wedi’i chysegru i Santes Catrin, ac yn 1849 cafodd Samuel Lewis hi’n adeilad eang â hen wydr lliw yn ffenestr y dwyrain, lle claddwyd llawer o Ellisiaid Ystumllyn. Bryd hynny cynhaliai’r dref dair ffair y flwyddyn, yn bennaf am geffylau a gwartheg, ar 23 Mai, 29 Mehefin a 22 Hydref.[[cite:g73-lewis-criccieth]]",
-    "## Tref Lloyd George",
-    "Dechreuodd David Lloyd George weithio fel cyfreithiwr yma yn 1885, a Bryn Awelon, a godwyd yn 1908, oedd cartref y teulu nes i’r Fonesig Margaret farw yn 1941. Fe’i hetholwyd dros Fwrdeistrefi Caernarfon yn 1890, y gyntaf o bedair buddugoliaeth ar ddeg yn olynol yn y sedd, a bu’n Brif Weinidog o Ragfyr 1916 hyd Hydref 1922.[[cite:pm-dlg-dwb,g73-dwb-lgfamily,g21-jhl-boroughs]]",
-    "## Tref o dai hardd",
-    "Erbyn 1849 roedd Cricieth wedi tyfu o fod yn bentref bach yn lle â thai hardd, er mai ychydig longau a alwai, yn dod â chalch a glo. Daeth yr Eisteddfod Genedlaethol i’r dref yn 1975, fel Eisteddfod Bro Dwyfor.[[cite:g73-lewis-criccieth,g73-eisteddfod-places]]",
 ])
 
 GROW["dolforwyn"] = dict(en=[
@@ -145,21 +109,6 @@ GROW["dryslwyn"] = dict(en=[
     "Ar y bryn uwchben Llanarthne saif Tŵr Paxton, ffoledd a godwyd o 1805 hyd 1809 i Syr William Paxton o Neuadd Middleton gan Samuel Pepys Cockerell a’i gyflwyno i Nelson a’i fuddugoliaethau. Mae yng ngofal yr Ymddiriedolaeth Genedlaethol ac yn edrych dros Ddyffryn Tywi, ac mae hen ystad Paxton bellach yn Ardd Fotaneg Genedlaethol Cymru.[[cite:g06-cadw-pg-paxton,g06-cadw-lb-paxton,g06-walesonline-paxton]]",
 ])
 
-GROW["carregcennen"] = dict(en=[
-    "## The Wars of the Roses",
-    "In 1454 and 1455 the castle was repaired and garrisoned at the command of Gruffudd ap Nicolas, and in the Wars of the Roses it held for the Lancastrian side. For that reason the Yorkists made it unusable in 1462, so that it could not be held again.[[cite:g20-dwb-gapn,g03-cadw-carregcennen]]",
-    "## A farm and a castle",
-    "Today the castle stands above a working farm with livestock, and visitors park by the castle farm and walk up to it. It is a jointly managed site, not staffed by Cadw, and it keeps its own opening times.[[cite:g73-cadw-ccennen-visit,g73-ccc-farm]]",
-    "## Longhorns and tea",
-    "The farm keeps pedigree Longhorn cattle, and there are tea rooms and a craft shop. Within the walls, visitors enter by an elaborate barbican overlooked by twin towers, and can explore the natural cave and the vaulted passage cut into the cliff face. Readers of Countryfile magazine voted it the most romantic ruin in Wales.[[cite:g73-ccc-farm,g73-cadw-ccennen-visit]]",
-], cy=[
-    "## Rhyfeloedd y Rhos",
-    "Yn 1454 a 1455 trwsiwyd y castell a gosodwyd garsiwn ynddo ar orchymyn Gruffudd ap Nicolas, ac yn Rhyfeloedd y Rhosynnau safodd gyda’r Lancastriaid. Am hynny gwnaeth yr Iorciaid ef yn amhosibl ei ddefnyddio yn 1462, fel na ellid ei ddal eto.[[cite:g20-dwb-gapn,g03-cadw-carregcennen]]",
-    "## Fferm a chastell",
-    "Heddiw saif y castell uwchben fferm weithiol â da byw, ac mae ymwelwyr yn parcio wrth fferm y castell ac yn cerdded i fyny ato. Safle a reolir ar y cyd ydyw, heb staff Cadw, ac mae’n cadw ei amseroedd agor ei hun.[[cite:g73-cadw-ccennen-visit,g73-ccc-farm]]",
-    "## Gwartheg hirgorn a the",
-    "Mae’r fferm yn cadw gwartheg Hirgorn pedigri, ac mae ystafelloedd te a siop grefftau. O fewn y muriau, mae ymwelwyr yn mynd i mewn drwy farbican cywrain dan gysgod dau dŵr, a gallant archwilio’r ogof naturiol a’r rhodfa fwaog a dorrwyd i wyneb y graig. Pleidleisiodd darllenwyr cylchgrawn Countryfile mai dyma’r adfail mwyaf rhamantus yng Nghymru.[[cite:g73-ccc-farm,g73-cadw-ccennen-visit]]",
-])
 
 GROW["ewloe"] = dict(en=[
     "## The battle in the woods",

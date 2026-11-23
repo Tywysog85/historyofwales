@@ -192,8 +192,8 @@ S = {
     "bethlehem-radio": dict(
         short=("Vatican Radio, 2012", "Radio’r Fatican, 2012"),
         t="Thousands flock to post a Christmas card from Bethlehem", by=("Vatican Radio, 18 December 2012", "Radio’r Fatican, 18 Rhagfyr 2012"),
-        note=("People come from all over the UK and abroad to the post office at Bethlehem, Carmarthenshire, for its Christmas handstamp; Royal Mail says thousands use it.",
-              "Daw pobl o bob rhan o’r Deyrnas Unedig a thramor i swyddfa bost Bethlehem, Sir Gâr, am ei stamp Nadolig; mae’r Post Brenhinol yn dweud bod miloedd yn ei ddefnyddio."),
+        note=("People come from all over the UK and abroad, from America and Australia too, to the post office at Bethlehem, Carmarthenshire, for its Christmas handstamp of an angel and a harp with greetings in English and Welsh; about 30,000 letters were expected that year; the postmaster, Mike Williams, said ‘This is a very busy time for our Bethlehem branch’; Royal Mail says thousands use it.",
+              "Daw pobl o bob rhan o’r Deyrnas Unedig a thramor, o America ac Awstralia hefyd, i swyddfa bost Bethlehem, Sir Gâr, am ei stamp Nadolig ag angel a thelyn a chyfarchion yn Saesneg ac yn Gymraeg; disgwylid tua 30,000 o lythyrau’r flwyddyn honno; dywedodd y postfeistr, Mike Williams, fod hwn yn gyfnod prysur iawn i’r gangen; mae’r Post Brenhinol yn dweud bod miloedd yn ei ddefnyddio."),
         url="https://www.archivioradiovaticana.va/storico/2012/12/18/thousands_flock_to_post_a_christmas_card_from_bethlehem/in2-648766", lang="en"),
 
     # ---------- the traditions: their own sources ----------
@@ -215,6 +215,55 @@ S = {
         note=("The case for Arthur as Athrwys ap Meurig, king of Gwent and Glamorgan, set out at length.",
               "Yr achos dros Arthur fel Athrwys ap Meurig, brenin Gwent a Morgannwg, wedi’i osod allan yn llawn."),
         url=None, lang="en"),
+    "thomas-1894": dict(
+        short=("Cyrus Thomas, 1894", "Cyrus Thomas, 1894"),
+        t="Report on the Mound Explorations of the Bureau of Ethnology", by=("Cyrus Thomas, Twelfth Annual Report of the Bureau of Ethnology, Smithsonian Institution, Washington, 1894", "Cyrus Thomas, Twelfth Annual Report of the Bureau of Ethnology, Sefydliad Smithsonian, Washington, 1894"),
+        note=("The official report of the finding of the Bat Creek stone in a mound in Loudon County, Tennessee, in 1889.",
+              "Yr adroddiad swyddogol am ddarganfod maen Bat Creek mewn twmpath yn Loudon County, Tennessee, yn 1889."),
+        url=None, lang="en"),
+    # ---------- the Coelbren (src/coelbren.py) ----------
+    "barddas-1862": dict(
+        short=("Barddas, 1862", "Barddas, 1862"),
+        t="Barddas; or, a Collection of Original Documents, Illustrative of the Theology, Wisdom, and Usages of the Bardo-Druidic System of the Isle of Britain, vol. I",
+        by=("Iolo Morganwg’s papers, edited and translated by John Williams ab Ithel, Welsh Manuscripts Society, Llandovery, 1862", "Papurau Iolo Morganwg, wedi’u golygu a’u cyfieithu gan John Williams ab Ithel, Cymdeithas Llawysgrifau Cymreig, Llanymddyfri, 1862"),
+        note=("Iolo’s account of the Coelbren and the peithynen. The footnotes on “The Origin of Letters” quote the poets, Cynddelw and Dafydd ap Gwilym among them, on cutting verse in wood.",
+              "Hanes Iolo am y Goelbren a’r beithynen. Mae’r troednodiadau ar “Darddiad Llythrennau” yn dyfynnu’r beirdd, Cynddelw a Dafydd ap Gwilym yn eu plith, am dorri cerdd mewn pren."),
+        url="https://sacred-texts.com/neu/celt/bim1/bim1018.htm", lang="en"),
+    "dg-poem24": dict(
+        short=("Gwaith Dafydd ap Gwilym", "Gwaith Dafydd ap Gwilym"),
+        t="Cywydd Ymryson Cyntaf Dafydd ap Gwilym (poem 24), lines 43–48",
+        by=("Dafydd Johnston and others (eds), Gwaith Dafydd ap Gwilym, Swansea University, 2007", "Dafydd Johnston ac eraill (gol.), Gwaith Dafydd ap Gwilym, Prifysgol Abertawe, 2007"),
+        note=("The modern edition of all 171 of Dafydd’s poems, from the manuscripts, with an English translation. Poem 24 has the couplets on wood and the carpenter; the two other lines Barddas gives to Dafydd are not among the poems.",
+              "Yr argraffiad modern o bob un o 171 o gerddi Dafydd, o’r llawysgrifau, gyda chyfieithiad Saesneg. Yng ngherdd 24 mae’r cwpledi am bren a’r saer; nid yw’r ddwy linell arall a roddir i Ddafydd yn Barddas ymhlith y cerddi."),
+        url="https://www.dafyddapgwilym.net/"),
+    "gpc-coelbren": dict(
+        short=("Geiriadur Prifysgol Cymru", "Geiriadur Prifysgol Cymru"),
+        t="coelbren",
+        by=("Geiriadur Prifysgol Cymru, the University of Wales Dictionary of the Welsh Language", "Geiriadur Prifysgol Cymru"),
+        note=("The dictionary entry, with dated examples: a lot cast or drawn, from the 13th century; a share or fate; an inscribed piece of wood used in a vote; and the alphabet of the bards, first in print in 1794.",
+              "Cofnod y geiriadur, gydag enghreifftiau wedi’u dyddio: coelbren a fwrid neu a dynnid, o’r 13eg ganrif; cyfran neu ffawd; darn o bren ag arysgrif a ddefnyddid mewn pleidlais; a gwyddor y beirdd, mewn print gyntaf yn 1794."),
+        url="https://geiriadur.ac.uk/gpc/gpc.html?coelbren"),
+    "museum-peithynen": dict(
+        short=("Amgueddfa Cymru", "Amgueddfa Cymru"),
+        t="Peithynen (27.185)",
+        by=("Amgueddfa Cymru – Museum Wales, Collections Online", "Amgueddfa Cymru, Casgliadau Ar-lein"),
+        note=("A peithynen, a wooden book of turning staves cut with the alphabet of the bards, in the national collection.",
+              "Peithynen, llyfr pren o ffyn sy’n troi wedi’u torri â gwyddor y beirdd, yn y casgliad cenedlaethol."),
+        url="https://museum.wales/collections/online/object/1f587cf0-e3a7-3e63-b6cd-4364b01bd65c", lang="en"),
+    "corpus-stones": dict(
+        short=("Corpus of inscribed stones", "Corpws y meini arysgrifedig"),
+        t="A Corpus of Early Medieval Inscribed Stones and Stone Sculpture in Wales",
+        by=("Mark Redknap, John M. Lewis and Nancy Edwards, University of Wales Press, three volumes, 2007–13", "Mark Redknap, John M. Lewis a Nancy Edwards, Gwasg Prifysgol Cymru, tair cyfrol, 2007–13"),
+        note=("The standard catalogue of the early inscribed stones of Wales, the ogham stones among them, Vortipor’s stone and the Sagranus stone included.",
+              "Y catalog safonol o feini arysgrifedig cynnar Cymru, gan gynnwys y meini ogam, maen Gwrthefyr a maen Sagranus."),
+        url="https://www.uwp.co.uk/book/a-corpus-of-early-medieval-inscribed-stones-and-stone-sculpture-in-wales/", lang="en"),
+    "pcw-peithynen-1858": dict(
+        short=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+        t="A peithynen poem in memory of Iolo Morganwg, Llangollen Eisteddfod, 1858",
+        by=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+        note=("A poem cut in the Coelbren on a peithynen, in memory of Iolo, from the Llangollen eisteddfod of 1858.",
+              "Cerdd wedi’i thorri yn y Goelbren ar beithynen, er cof am Iolo, o eisteddfod Llangollen 1858."),
+        url="https://www.peoplescollection.wales/items/24324"),
     "powel-1584": dict(
         short=("Historie of Cambria, 1584", "Historie of Cambria, 1584"),
         t="The Historie of Cambria, now called Wales", by=("Humphrey Llwyd, finished and printed by David Powel, London, 1584", "Humphrey Llwyd, wedi’i orffen a’i argraffu gan David Powel, Llundain, 1584"),
@@ -227,6 +276,24 @@ S = {
         note=("How Powel prepared Humphrey Llwyd’s translation of the Welsh chronicle and printed it in 1584.",
               "Sut y paratôdd Powel gyfieithiad Humphrey Llwyd o’r cronicl Cymraeg a’i argraffu yn 1584."),
         url="https://biography.wales/article/s-POWE-DAV-1540", url_cy="https://bywgraffiadur.cymru/article/s-POWE-DAV-1540"),
+    "gwaith-maredudd": dict(
+        short=("Gwaith Maredudd ap Rhys, 2003", "Gwaith Maredudd ap Rhys, 2003"),
+        t="Gwaith Maredudd ap Rhys a’i Gyfoedion", by=("edited by Enid Roberts, Centre for Advanced Welsh and Celtic Studies, Aberystwyth, 2003", "golygwyd gan Enid Roberts, Canolfan Uwchefrydiau Cymreig a Cheltaidd, Aberystwyth, 2003"),
+        note=("Maredudd’s cywydd thanking Ifan ap Tudur for a fishing net, with the four lines on Madog, and the editor’s note on the manuscripts and on Willem’s lost Madoc. Free to read online.",
+              "Cywydd Maredudd i ddiolch i Ifan ap Tudur am rwyd bysgota, gyda’r pedair llinell am Fadog, a nodyn y golygydd ar y llawysgrifau ac ar Fadoc coll Willem. Am ddim i’w ddarllen ar-lein."),
+        url="https://repository.uwtsd.ac.uk/id/eprint/2610/", lang="cy"),
+    "dwb-llwyd": dict(
+        short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
+        t="Llwyd, Humphrey (c. 1527–1568), antiquary and map-maker", by=("Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+        note=("His Cronica Walliae, finished in 1559 with material of his own added, the basis of Powel’s Historie of Cambria of 1584.",
+              "Ei Cronica Walliae, a orffennwyd yn 1559 gyda deunydd o’i waith ei hun wedi’i ychwanegu, sail Historie of Cambria Powel yn 1584."),
+        url="https://biography.wales/article/s12-LLWY-HUM-1527", url_cy="https://bywgraffiadur.cymru/article/s12-LLWY-HUM-1527"),
+    "richmond-dee": dict(
+        short=("Richmond upon Thames local history", "Hanes lleol Richmond upon Thames"),
+        t="Elizabeth I and Dr John Dee", by=("London Borough of Richmond upon Thames, Local Studies", "Bwrdeistref Richmond upon Thames, Astudiaethau Lleol"),
+        note=("How on 3 October 1580 Dee went to the queen at Richmond to set out the lands in the west she could call her own.",
+              "Sut yr aeth Dee at y frenhines yn Richmond ar 3 Hydref 1580 i osod allan y tiroedd yn y gorllewin y gallai eu galw’n eiddo iddi."),
+        url="https://www.richmond.gov.uk/elizabeth_i_and_dr_john_dee", lang="en"),
     "historia-brittonum": dict(
         short=("Historia Brittonum", "Historia Brittonum"),
         t="History of the Britons (Historia Brittonum)", by=("translated by J. A. Giles, Project Gutenberg", "cyfieithiad Saesneg J. A. Giles, Project Gutenberg"),
@@ -865,12 +932,6 @@ S = {
         note=("“Established in September 1915, the branch of the Women’s Institute in Llanfairpwllgwyngyll is the oldest in Britain.” It met first in a cottage, then in the iron hall by the tollhouse.",
               "Sefydlwyd y gangen ym mis Medi 1915, a hi yw’r hynaf ym Mhrydain. Cyfarfu gyntaf mewn bwthyn, yna yn y neuadd haearn wrth y tollty."),
         url="https://coflein.gov.uk/en/site/420753"),
-    "bethlehem-wikishire": dict(
-        short=("Wikishire", "Wikishire"),
-        t="Bethlehem, Carmarthenshire", by=("Wikishire", "Wikishire"),
-        note=("Once Dyffryn Ceidrich; named after its chapel in the Methodist revival; the Christmas postmark gained national attention around 1965; Carn Goch hillfort above.",
-              "Dyffryn Ceidrych gynt; cafodd ei enw gan ei gapel yn y diwygiad Methodistaidd; daeth y stamp Nadolig i sylw’r genedl tua 1965; bryngaer Carn Goch uwchben."),
-        url="https://wikishire.co.uk/wiki/Bethlehem,_Carmarthenshire", lang="en"),
     "pyg-wiki": dict(
         short=("Wikipedia", "Wikipedia"),
         t="Pen-y-Gwryd", by=("Wikipedia", "Wikipedia"),
@@ -1022,6 +1083,8 @@ from druids import CITES as _DRUIDS  # noqa: E402  (the Druids, src/druids.py)
 S.update(_DRUIDS)
 from stones import CITES as _STONES  # noqa: E402  (the standing stones of Wales, src/stones.py)
 S.update(_STONES)
+from inscribed import CITES as _INSC  # noqa: E402  (the inscribed stones of Wales, src/inscribed.py)
+S.update(_INSC)
 from leylines import CITES as _LEYS  # noqa: E402  (the ley lines and cairns of Wales, src/leylines.py)
 S.update(_LEYS)
 from merthyr import CITES as _MRC  # noqa: E402  (Merthyr and the Rising of 1831, src/merthyr.py)
@@ -1046,6 +1109,54 @@ S.update(_REBECCA)
 from eisteddfod import CITES as _EISTEDDFOD  # noqa: E402  (The Eisteddfod, src/eisteddfod.py)
 S.update(_EISTEDDFOD)
 S.update(_DROWNED)
+from wool import CITES as _WOOLC  # noqa: E402  (Wool, flannel and the looms of Wales, src/wool.py)
+S.update(_WOOLC)
+from ww2 import CITES as _WW2C  # noqa: E402  (Wales at War and The Blitz on Wales, src/ww2.py)
+S.update(_WW2C)
+from iron import CITES as _IRONC  # noqa: E402  (Iron and tinplate, src/iron.py)
+S.update(_IRONC)
+from bluebooks import CITES as _BBC  # noqa: E402  (The Blue Books of 1847 and the Welsh Not's schoolroom section, src/bluebooks.py)
+S.update(_BBC)
+from pride2 import CITES as _PRIDE2C  # noqa: E402  (the long reads in src/pride2.py: longbow, learning, unconquered, firsts)
+S.update(_PRIDE2C)
+from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in Wales Acts, src/lawsacts.py)
+S.update(_LWAC)
+from civilwar import CITES as _CWC  # noqa: E402  (The Civil War in Wales, src/civilwar.py)
+S.update(_CWC)
+from christianity import CITES as _CHRC  # noqa: E402  (the long reads in src/christianity.py and src/patrick.py)
+S.update(_CHRC)
+from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace, src/peace.py)
+S.update(_PEACEC)
+from sunstones import CITES as _SUNSC  # noqa: E402  (Built to the sun, src/sunstones.py)
+S.update(_SUNSC)
+from againstrome import CITES as _AGRC  # noqa: E402  (Wales against Rome, src/againstrome.py)
+S.update(_AGRC)
+from firstbritons import CITES as _FBRC  # noqa: E402  (Where the first Britons came from, src/firstbritons.py)
+S.update(_FBRC)
+from pytheas import CITES as _PYTC  # noqa: E402  (Did Pytheas call the Britons Celts?, src/pytheas.py)
+S.update(_PYTC)
+from firstchurch import CITES as _FCHC  # noqa: E402  (Among the first churches in the world, src/firstchurch.py)
+S.update(_FCHC)
+from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
+S.update(_LTRSC)
+from crymychfort import CITES as _CRYFC  # noqa: E402  (The Roman fort near Crymych, src/crymychfort.py)
+S.update(_CRYFC)
+from dictionaries import CITES as _WDICTC  # noqa: E402  (The great Welsh dictionaries, src/dictionaries.py)
+S.update(_WDICTC)
+from readers import CITES as _RDRC  # noqa: E402  (A nation of readers: the Welsh Bible and literacy, src/readers.py)
+S.update(_RDRC)
+from glyndwrwar import CITES as _GWARC  # noqa: E402  (Glyndŵr’s War of Independence and the Pennal Letter, src/glyndwrwar.py)
+S.update(_GWARC)
+from hillforts import CITES as _HFC  # noqa: E402  (The hill forts of Wales, src/hillforts.py)
+S.update(_HFC)
+from dustveil import CITES as _DUSTVC  # noqa: E402  (The dust veil and the Yellow Plague, src/dustveil.py)
+S.update(_DUSTVC)
+from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)
+S.update(_BOXC)
+from drovers import CITES as _DROVC  # noqa: E402  (The drovers, src/drovers.py)
+S.update(_DROVC)
+from coins import CITES as _COINS  # noqa: E402  (Coins found in Wales, src/coins.py)
+S.update(_COINS)
 from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)
 S.update(_LONGHOUSE)
 from hallhouse import CITES as _HALLHOUSE  # noqa: E402  (The medieval hall-houses, src/hallhouse.py)
@@ -1086,6 +1197,12 @@ from welshtexts import CITES as _WTEXTS  # noqa: E402  (the old Welsh texts, src
 S.update(_WTEXTS)
 from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, src/battle_long_*.py)
 S.update(_BTLONG)
+from celts import CITES as _CELTS  # noqa: E402  (Britons, not Celts, src/celts.py)
+S.update(_CELTS)
+from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
+S.update(_WILSONB)
+from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)
+S.update(_COELBREN)
 
 
 def _proper():
@@ -1099,7 +1216,17 @@ def _proper():
         S.update(new)
 
 
+def _five():
+    """The sources of the five-minute top-ups (src/five_*.py, loaded by src/five.py)."""
+    import five as _f
+    clash = sorted(set(_f.CITES) & set(S))
+    if clash:
+        raise SystemExit(f"cites: src/five_*.py reuses source keys already taken: {clash[:10]}")
+    S.update(_f.CITES)
+
+
 _proper()
+_five()
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
@@ -1232,7 +1359,7 @@ CSS = """
   color: var(--muted); font-size: 1.25rem; line-height: 1; cursor: pointer }
 .cite-x:hover { color: var(--ink); background: rgba(255,255,255,.06) }
 @media (max-width: 640px) {
-  .cite { font-size: .75rem; padding: .28em .7em .32em; vertical-align: .1em }
+  .cite { font-size: .75rem; padding: .28em .7em .32em; vertical-align: .1em; max-width: 100%; white-space: normal }  /* a long source name wraps, never pushes the page sideways */
   .cite-pop { position: fixed; left: .75rem; right: .75rem; top: auto; bottom: .75rem; width: auto; max-height: 70vh; overflow: auto }
 }
 @media print { .cite-pop { display: none !important } .cite { border: 0; padding: 0 } }

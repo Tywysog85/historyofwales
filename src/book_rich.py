@@ -68,17 +68,7 @@ ADD["aneirin"] = dict(en=[
     "Yn y Llyfrgell Genedlaethol yn Aberystwyth tynnwyd lluniau o’r llyfr ac yna cafodd ei atgyweirio a’i ailrwymo, ac yn 2013 rhoddodd y Llyfrgell bob tudalen ar-lein, yr olaf o Bedwar Llyfr Hynafol Cymru i fynd ar-lein.[[cite:g05-bbc-aneirin2013]]",
 ])
 
-ADD["taliesin"] = dict(en=[
-    "## The twelve songs of Taliesin",
-    "Of all the poems in the book, about a dozen, the Canu Taliesin, to Urien, his son Owain, Gwallawg and Cynan Garwyn, are held to be the work of the historical Taliesin. Among the others are the death-song of Cunedda and Armes Prydein Fawr, a prophecy of the tenth century.[[cite:g10-dwb-taliesin,tl-evans10,armes-williams]]",
-    "## Read it today",
-    "J. Gwenogvryn Evans printed a facsimile and text of the book in 1910, line for line as the scribe wrote it, and the National Library of Wales shows its pages online.[[cite:tl-evans10,g10-dwb-taliesin,nlw-taliesin]]",
-], cy=[
-    "## Deuddeg cân Taliesin",
-    "O’r holl gerddi yn y llyfr, derbynnir tua dwsin, Canu Taliesin, i Urien, ei fab Owain, Gwallawg a Chynan Garwyn, yn waith y Taliesin hanesyddol. Ymhlith y lleill mae Marwnad Cunedda ac Armes Prydein Fawr, proffwydoliaeth o’r ddegfed ganrif.[[cite:g10-dwb-taliesin,tl-evans10,armes-williams]]",
-    "## Ei ddarllen heddiw",
-    "Argraffodd J. Gwenogvryn Evans ffacsimili a thestun o’r llyfr yn 1910, llinell am linell fel yr ysgrifennodd y copïydd ef, ac mae Llyfrgell Genedlaethol Cymru yn dangos ei dudalennau ar-lein.[[cite:tl-evans10,g10-dwb-taliesin,nlw-taliesin]]",
-])
+# ADD["taliesin"] was folded into PAGES["taliesin"] in src/oldbooks_a.py (23 November 2026); its cites stay.
 
 ADD["red"] = dict(en=[
     "## Hergest Court",
@@ -162,18 +152,6 @@ ADD["llandeilo"] = dict(en=[
     "Mae ganddo 236 o ddail, wedi’u hysgrifennu mewn Lladin yn null Lindisfarne. Dyddia’r hanesydd celf Peter Lord ef i tua 730, ac mae nodiadau eraill ar ei ymylon yn enwi tiroedd o fewn pymtheng milltir i Landeilo Fawr.[[cite:g10-lichfieldlive-chad,g03-llandeilo-gospels,g11-lichfield-chad]]",
     "## Ysgrifen wedi’i chrafu yn y memrwn",
     "Cafodd ei dudalennau eu gwastatáu, eu trin a’u hailrwymo yn 1962, ac fel arfer mae i’w weld yn Nhŷ’r Cabidwl yn Eglwys Gadeiriol Caerlwytgoed. Yn 2010 tynnodd Bill Endres o Brifysgol Kentucky lun o bob tudalen, ac yn 2014 daeth yn ôl i ddal yr ysgrifen wan a grafwyd yn y memrwn â phin heb inc.[[cite:g10-uky-chad,g10-lichfieldlive-chad]]",
-])
-
-ADD["juvencus"] = dict(en=[
-    "## The scribes",
-    "More than ten scribes worked on the book in Wales in the late ninth century and the century after. The main scribe had the Irish name Núadu, and another hid a Welsh name, Cymelliauc, in a code written in Greek letters.[[cite:g30-cul-juvencus]]",
-    "## Ifor Williams and the englynion",
-    "The two poems are known as the Juvencus Three and the Juvencus Nine, ‘Tri Englyn y Juvencus’ and ‘Naw Englyn y Juvencus’, the earliest pieces of verse in Old Welsh. Edward Lhuyd once cut the three from the margins, but they were found among his papers and put back, and since 2015 the whole book can be seen online in the Cambridge Digital Library.[[cite:g30-cul-juvencus]]",
-], cy=[
-    "## Y copïwyr",
-    "Bu mwy na deg copïydd yn gweithio ar y llyfr yng Nghymru ddiwedd y nawfed ganrif a’r ganrif wedyn. Roedd gan y prif gopïydd yr enw Gwyddeleg Núadu, a chuddiodd un arall enw Cymraeg, Cymelliauc, mewn cod wedi’i ysgrifennu mewn llythrennau Groeg.[[cite:g30-cul-juvencus]]",
-    "## Ifor Williams a’r englynion",
-    "Gelwir y ddwy gerdd yn ‘Tri Englyn y Juvencus’ a ‘Naw Englyn y Juvencus’, y darnau cynharaf o farddoniaeth yn yr Hen Gymraeg. Torrodd Edward Lhuyd y tri englyn o’r ymylon unwaith, ond cafwyd hwy ymhlith ei bapurau a’u rhoi’n ôl, ac er 2015 gellir gweld y llyfr cyfan ar-lein yn Llyfrgell Ddigidol Caergrawnt.[[cite:g30-cul-juvencus]]",
 ])
 
 ADD["laws"] = dict(en=[
@@ -274,18 +252,6 @@ ADD["peniarth"] = dict(en=[
     "Cedwid hen lyfrau fel Llyfr Du Caerfyrddin a Llyfr Taliesin yn gyntaf yn yr Hengwrt, lle prynodd Robert Vaughan Lyfr Taliesin i’w lyfrgell, ac yna ym Mheniarth gyda W. W. E. Wynne. Yn 1898 prynodd Syr John Williams yr hawl i gasgliad mawr Peniarth, gyda’r bwriad o’i roi i Lyfrgell Genedlaethol pe gosodid y Llyfrgell yn Aberystwyth. Dewiswyd Aberystwyth yn 1905, ac ym mis Ionawr 1909 trosglwyddodd lawysgrifau Peniarth.[[cite:pi-sjw-dwb,g03-nlw-black,g10-mj-taliesin]]",
     "## Chaucer Hengwrt",
     "Chaucer Hengwrt yw’r copi hynaf sydd wedi goroesi o Chwedlau Caergaint. Yn 2004 dangosodd yr Athro Linne Mooney mai Adam Pinkhurst, ysgrifwr o Lundain, oedd ei gopïydd, o’r llw a lofnododd wrth ymuno â Chwmni’r Ysgrifwyr yn y 1390au. Yr un Adam a ysgrifennodd lawysgrif Ellesmere, ac mewn cerdd fer ceryddodd Chaucer ei hun ei gopïydd Adam am ei gopïo diofal.[[cite:g30-ap-pinkhurst,g30-mooney-speculum]] Mae’r llawysgrif hon o Chwedlau Caergaint gan Geoffrey Chaucer, bardd Saesneg enwocaf yr Oesoedd Canol, ar Gofrestr Cof y Byd UNESCO y Deyrnas Unedig.[[cite:g22-walescom-nlw]]",
-])
-
-ADD["yny"] = dict(en=[
-    "## Seventeen leaves",
-    "It is a small quarto of seventeen leaves, printed by Edward Whitchurch, whose printer’s mark is in it. The book does not name its maker, but Bishop Richard Davies named Sir John Prise in his preface to the New Testament of 1567. Its calendar gives the farmer’s work month by month and the rules for finding Easter, and in 1902 Principal J. H. Davies published a careful copy of it.[[cite:bk-yny-nlw]]",
-    "## Sir John Prise, defender of Britain’s story",
-    "Prise was made secretary of the affairs of the Crown in Wales and the Marches in 1540, was knighted in 1547 and became a member of the Council in the Marches in 1551. His Historiae Britannicae Defensio, published by his son in 1573, defended the history of Brutus and of King Arthur against Polydore Vergil, and his Description of Wales was printed in David Powel’s Historie of Cambria in 1584.[[cite:pt-price-dwb]]",
-], cy=[
-    "## Dwy ddalen ar bymtheg",
-    "Cwarto bach o ddwy ddalen ar bymtheg yw’r llyfr, a argraffwyd gan Edward Whitchurch, y mae ei nod argraffydd ynddo. Nid yw’r llyfr yn enwi ei wneuthurwr, ond enwodd yr Esgob Richard Davies Syr Siôn Prys yn ei ragair i Destament Newydd 1567. Mae ei galendr yn rhoi gwaith y ffermwr fesul mis a’r rheolau i ganfod y Pasg, ac yn 1902 cyhoeddodd y Prifathro J. H. Davies gopi gofalus ohono.[[cite:bk-yny-nlw]]",
-    "## Syr Siôn Prys, amddiffynnwr hanes Prydain",
-    "Gwnaed Prys yn ysgrifennydd materion y Goron yng Nghymru a’r Gororau yn 1540, fe’i hurddwyd yn farchog yn 1547 a daeth yn aelod o Gyngor y Gororau yn 1551. Amddiffynnodd ei Historiae Britannicae Defensio, a gyhoeddwyd gan ei fab yn 1573, hanes Brutus a’r Brenin Arthur yn erbyn Polydore Vergil, ac argraffwyd ei Ddisgrifiad o Gymru yn Historie of Cambria David Powel yn 1584.[[cite:pt-price-dwb]]",
 ])
 
 ADD["testament"] = dict(en=[

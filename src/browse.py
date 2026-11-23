@@ -158,7 +158,7 @@ CSS = """
 .bz-list small{font:500 .72rem var(--f-mono);color:var(--muted)}
 .bz-list li[hidden],.bz-group[hidden]{display:none}
 .bz-f{margin-top:.4rem}
-@media (max-width:640px){.ref-letters.bz-letters{top:3.3rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(-1*var(--gut-l,16px));margin-right:calc(-1*var(--gut-r,16px));padding-left:var(--gut-l,16px);padding-right:var(--gut-r,16px)}.bz-letters li{flex:none}.bz-list{columns:1}}
+@media (max-width:640px){.ref-letters.bz-letters{position:static;gap:.25rem}.bz-letters a{min-width:1.95rem;height:1.95rem}.bz-list{columns:1}}
 """
 
 JS = """<script>

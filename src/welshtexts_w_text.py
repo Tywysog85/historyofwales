@@ -50,7 +50,7 @@ FULL = {
         'Rwyd ysgwyd ysgwn eurwlet',
         'Ruthyr rynn ny geis rann o vot',
         'Rugyl yawn y dawn yny dyt',
-        'Rutbar vawruar varedut',
+        'Ruthar vawruar varedut',
     ],
     'pb-maredudd-prut': [
         'Maredut ut prut praflu',
@@ -268,7 +268,7 @@ FULL = {
         'Balchgryc barabyl bolchglet drud',
         'Bar dwys aghynnwys yg gad',
         'Cad gyrchyad llauyndrochyad llew',
-        'Vu rys rugylvar rutbar riw',
+        'Vu rys rugylvar ruthar riw',
         'Eryr deyrn loew eurgyrn lyw',
         'Creir oet y luoet y law',
     ],
@@ -363,7 +363,7 @@ FULL = {
         'Adlam gweilch dinam gwychlys',
         'Kyn ystwyll can ystyn meirch dilys',
         'Anwar yn aer urwydyrdaer urys',
-        'Enwawc rutbar votawc rys',
+        'Enwawc ruthar votawc rys',
     ],
     'pb-marwnad-rhys-ap-llywelyn': [
         'Ducost rys ar urys oe uro',

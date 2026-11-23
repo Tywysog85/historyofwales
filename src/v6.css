@@ -49,7 +49,10 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 @media (max-width: 1119px) { .nav .nav-inline { display: none } }
 /* every topic stays in the bar on every page and at every desktop width, beside the site name: the words and gaps are kept small enough to fit the 1185 px row in both languages */
 @media (min-width: 1120px) { .nav .nav-inline { gap: 0 .95rem; margin-right: .3rem } .nav .nav-inline a { font-size: .9rem } .nav a.brand { font-size: 1.15rem } .nav .wrap { gap: .5rem } }
+@media (min-width: 1120px) and (max-width: 1179px) { html.cy .nav .nav-inline { gap: 0 .7rem } }  /* "Dysgu Cymraeg" is longer than "Cymraeg" was (19 Nov 2026) */
 @media (max-width: 560px) { .menu-btn .l-en, .menu-btn .l-cy { display: none !important } .menu-btn { padding: .7rem .75rem } .brand { font-size: 1.15rem } .brand svg { width: 1.3rem; height: 1.3rem } .lang button, .lang a { padding: .2rem .5rem } .nav .wrap { gap: .4rem } }
+/* the narrowest phones (320 px): a smaller name and tighter spacing so the Menu button is never cut off (outside review, 19 Nov 2026) */
+@media (max-width: 360px) { .nav .wrap { gap: .3rem; padding-inline: 10px } .brand { font-size: 1rem } .brand svg { width: 1.1rem; height: 1.1rem } .lang button, .lang a { padding: .2rem .4rem } .menu-btn { padding: .65rem .65rem } }
 @media (max-width: 400px) { .journey-chip { display: none } }
 
 .menu { position: fixed; inset: 0; z-index: 29; background: rgba(9,12,19,.97); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); overflow-y: auto; padding: calc(env(safe-area-inset-top, 0px) + 5.5rem) 0 3rem; animation: fade .25s ease both }
@@ -126,11 +129,12 @@ html.menu-open { overflow: hidden }
 }
 @media (prefers-reduced-motion: reduce) { .begin { animation: none } .begin-card, .begin-card i { transition: none } }
 /* ---------- site audit, November 2026: steadier reading over the moving scene, a shorter opening on phones, and the beginner's overview beside the ways in ---------- */
+@media (min-width: 641px) { .hero .intro-phone { display: none } }  /* computers show the longer introduction */
 /* the introduction sits on its own dark backing, so it reads the same whatever part of the mountains or sky is behind it */
 .hero .sub p.intro { justify-self: start; background: rgba(10,13,21,.8); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1px solid rgba(236,233,225,.1);
   border-radius: 12px; padding: .7rem .95rem; margin-left: -.95rem; text-shadow: 0 1px 2px rgba(6,8,14,.8) }
 @media (max-width: 640px) {
-  .hero .intro-more { display: none }  /* phones show the first and last sentences of the introduction */
+  .hero .intro-pc { display: none }  /* phones show Ifan's shorter phone introduction */
   .hero .sub p.intro { margin-left: -.6rem; margin-right: -.6rem; padding: .6rem .6rem }
 }
 /* the second and third ways in were see-through over the moor; now they are nearly solid */
@@ -157,19 +161,14 @@ html.menu-open { overflow: hidden }
 
 /* ---------- marquee: the scrolling words band (Ifan, 14 Nov 2026) ----------
    Two rows. The top row (.mq-top) scrolls: it drifts by itself and can be dragged, swiped or scrolled. The row under it
-   (.mq-under) is moved by app.js the opposite way. Each top word is painted with its own picture (src/static/mq/, made by
+   (.mq-under, taken out 23 Nov 2026) was moved by app.js the opposite way. Each top word is painted with its own picture (src/static/mq/, made by
    tools/make_marquee_pictures.py); a pale wash over the picture keeps the letters light enough to read on the dark band. */
 .marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
 .mq-top { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; cursor: grab; overscroll-behavior-x: contain }
 .mq-top::-webkit-scrollbar { display: none }
-.mq-under { overflow: hidden; cursor: grab; touch-action: pan-y; margin-top: .1rem; padding-bottom: .1em }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
-.marquee .track2 { display: flex; align-items: center; gap: 1.1rem; width: max-content; font-family: var(--f-display); font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.1; white-space: nowrap; will-change: transform }
-.marquee.drag, .marquee.drag .mq-top, .marquee.drag .mq-under { cursor: grabbing }
+.marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
 .marquee a { color: var(--ink); text-decoration: none; -webkit-user-drag: none }
-.marquee .track2 a { color: var(--gold); opacity: .88; letter-spacing: .02em; transition: opacity .2s, color .2s }
-.marquee .track2 a:hover { opacity: 1; color: #f3d77a }
-.marquee .track2 i { width: .32em; height: .32em; border-radius: 50%; background: var(--gold); opacity: .45; flex: none }
 .marquee.drag a { pointer-events: none }
 .marquee .track > i { display: flex; align-items: center; flex: none }
 .marquee .mq-drag { height: .62em; width: auto; display: block; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)) }
@@ -187,18 +186,21 @@ html.menu-open { overflow: hidden }
 .mq-saints { --mq: url(mq/saints.webp) } .mq-princes { --mq: url(mq/princes.webp) } .mq-dragons { --mq: url(mq/dragons.webp?v=2) }
 .mq-coal { --mq: url(mq/coal.webp) } .mq-slate { --mq: url(mq/slate.webp) } .mq-song { --mq: url(mq/song.webp) }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
+/* the six Menu headings (Ifan, 21 Nov 2026), each painted with one of the band pictures */
+.mq-people { --mq: url(mq/princes.webp) } .mq-places { --mq: url(mq/castles.webp) } .mq-books { --mq: url(mq/poets.webp) }
+.mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/dragons.webp?v=2) } .mq-media { --mq: url(mq/song.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
 /* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
 .marquee { padding-block: .65rem .6rem }
 .marquee .track { font-size: clamp(1.85rem, 4.3vw, 2.8rem); gap: 1.4rem; opacity: .82 }
-.marquee .track2 { font-size: clamp(1.2rem, 2.15vw, 1.42rem) }
-.marquee .track2 a { opacity: .62 }
+
 
 
 /* ---------- today bento ---------- */
 #today { padding-block: clamp(2.5rem, 6vw, 4.5rem) 0 }
-.bento-today { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr); gap: 1rem }
+.bento-today { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 1rem }
+.bento-today.daily-row { grid-template-columns: 1fr; margin-top: 1rem }
 .bento-today > * { border-radius: var(--r); border: 1px solid var(--line); padding: clamp(1.2rem, 2.5vw, 1.7rem); display: grid; gap: 1rem; align-content: start; min-width: 0; background: var(--card) }
 /* Daily challenge: today's own event with its year blanked, and six tiles for the guesses (app.js renderStreak fills them) */
 .b-daily { text-decoration: none; background: radial-gradient(120% 90% at 100% 0%, #e0544a 0%, transparent 55%), linear-gradient(155deg, #c9352e, #7d1915 80%); border-color: transparent; color: #fff; position: relative; overflow: hidden; align-content: start; gap: .85rem; transition: transform .35s var(--ease), box-shadow .35s; box-shadow: 0 22px 46px -28px rgba(226,69,61,.9) }
@@ -214,6 +216,7 @@ html.menu-open { overflow: hidden }
 .bd-ev small { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: .35rem; font: 400 .9rem/1.45 var(--f-body); color: rgba(255,255,255,.82) }
 .bd-ev b { display: inline-block; min-width: 3.4em; text-align: center; color: var(--gold); letter-spacing: .05em; border-bottom: 2px solid var(--gold); line-height: 1.1 }
 .bd-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .4rem }
+.daily-row .bd-ev, .daily-row .bd-tiles { width: 100%; max-width: 34rem }
 .bd-tiles i { aspect-ratio: 1; border-radius: 10px; border: 1.5px solid rgba(255,255,255,.3); background: rgba(0,0,0,.12); display: grid; place-items: center; font: 600 .75rem var(--f-mono); font-style: normal; color: #fff }
 .bd-tiles i.next { border-color: #fff; background: rgba(255,255,255,.14); font: 400 1.3rem/1 var(--f-display); animation: bd-pulse 2.2s ease-in-out infinite }
 .bd-tiles i.ok { background: #7cc495; border-color: #7cc495; color: #0b1a10 } .bd-tiles i.c5 { background: #e8c65a; border-color: #e8c65a; color: #2a2108 }
@@ -226,7 +229,7 @@ html.menu-open { overflow: hidden }
 .b-fact .fact { font-family: var(--f-display); font-size: clamp(1.15rem, 1.6vw, 1.4rem); line-height: 1.3; word-spacing: .06em }
 .b-fact { align-content: space-between }
 .b-fact .chip { justify-self: start }
-@media (max-width: 1000px) { .bento-today { grid-template-columns: 1fr 1fr } .b-day { grid-column: 1 / -1 } }
+@media (max-width: 1000px) { .bento-today { grid-template-columns: 1fr } }
 @media (max-width: 600px) { .bento-today { grid-template-columns: 1fr } }
 
 /* ---------- the ages: poster accordion ---------- */
@@ -408,7 +411,7 @@ html.menu-open { overflow: hidden }
 .article { padding-block: clamp(2rem, 5vw, 3.5rem) }
 .byline { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; align-items: center; font: 500 .78rem var(--f-mono); color: var(--muted); margin-bottom: 2rem; letter-spacing: .03em }
 .byline a { color: var(--c) }
-.prose { display: grid; gap: 1.25rem; font-size: 1.15rem; line-height: 1.75; color: #dcdee4 }
+.prose { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; font-size: 1.15rem; line-height: 1.75; color: #dcdee4 }
 .prose h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin-top: 1.6rem; padding-top: 1.1rem; position: relative; color: var(--ink) }
 .prose h2::before { content: ""; position: absolute; top: 0; left: 0; width: 2.6rem; height: 3px; background: var(--c) }
 .prose > p:first-child::first-letter { font-family: var(--f-display); float: left; font-size: 4.2em; line-height: .82; padding: .06em .12em 0 0; color: var(--c) }
@@ -420,6 +423,7 @@ html.menu-open { overflow: hidden }
 .prose table.kv th, .prose table.kv td { text-align: left; vertical-align: top; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid rgba(255,255,255,.14) }
 .prose table.kv th { width: 42%; font-weight: 600; color: #9aa0ad }
 .prose table.kv td { color: var(--ink) }
+.prose table.kv .cite-w, .prose table.kv .cite { white-space: normal }  /* long source names wrap inside a table on phones, never push the page sideways */
 .behind { margin-top: 2.5rem; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem; display: grid; gap: .7rem }
 .behind .eyebrow { color: var(--c) }
 .behind p:last-child { color: #d0d3da; line-height: 1.7 }
@@ -437,7 +441,7 @@ html.menu-open { overflow: hidden }
 
 /* ---------- gallery ---------- */
 .g-bar { position: sticky; top: var(--nav-h, 3.6rem); z-index: 20; background: color-mix(in srgb, var(--night) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line) }
-.g-chips { display: flex; gap: .45rem; overflow-x: auto; padding: .7rem 0; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent) ; mask-image: linear-gradient(90deg, #000 92%, transparent) }
+.g-chips { display: flex; flex-wrap: wrap; gap: .45rem; padding: .7rem 0 }
 .g-chips::-webkit-scrollbar { display: none }
 .g-chip { flex: none; font: 500 .85rem var(--f-body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: .42rem .85rem; cursor: pointer; white-space: nowrap; transition: background .2s, border-color .2s, color .2s }
 .g-chip i { font: 500 .75rem var(--f-mono); font-style: normal; color: var(--muted); margin-left: .2rem }
@@ -744,8 +748,7 @@ html.cy .news-item.is-new .n-t::after { content: "Newydd" }
 .cc:hover { transform: translateY(-3px); opacity: 1 } .cc.got:hover::after { background-position: 0 0 }
 .cc.here { outline: 2px solid var(--gold); outline-offset: 2px; opacity: 1 }
 @media (max-width: 700px) {
-  .cc-row { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 7.6rem; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 6px; margin-inline: -2px; scroll-snap-type: x proximity }
-  .cc-row::-webkit-scrollbar { display: none } .cc { scroll-snap-align: start }
+  .cc-row { grid-template-columns: repeat(auto-fill, minmax(7.2rem, 1fr)); gap: .6rem }
   .cset { padding: 1rem .9rem 1.1rem }
 }
 @media (prefers-reduced-motion: reduce) { .cc, .cc.got::after { transition: none } .cc:hover { transform: none } }
@@ -928,7 +931,6 @@ a.wl-go:focus-visible { outline: none }
 @media (pointer: coarse) {
   :is(.lang a, .menu-btn, .search-btn, .journey-chip, .chip, .hear, .wotd-nav button, #dec-samples button, .marquee a, .n-all, .wotd-more, .site-foot .fcol summary) { position: relative }
   :is(.menu-btn, .search-btn, .journey-chip, .chip, .hear, .wotd-nav button, #dec-samples button, .marquee a, .n-all, .wotd-more)::before { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%) }
-  .marquee .track2 a::before { height: max(100%, 30px) }
   .lang a::before { content: ""; position: absolute; top: 50%; width: 44px; height: 44px; transform: translateY(-50%) }
   .lang a:first-child::before { right: 0 }
   .lang a:last-child::before { left: 0 }
@@ -1131,6 +1133,14 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .near-go b { font-weight: 600 }
 .near-more { display: flex; flex-wrap: wrap; gap: .5rem }
 .near-more .btn { padding: .5rem 1rem; font-size: .88rem }
+/* Plan a day out under the town search: filled, full width, can't be missed (Ifan, 19 Nov 2026) */
+.near-plan { display: flex; align-items: center; gap: .9rem; margin: .2rem 0; max-width: 46rem; padding: .85rem 1.1rem; border-radius: 14px; background: var(--dragon-deep); color: #fff; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.25); transition: transform .2s var(--ease), background .2s }
+.near-plan:hover, .near-plan:focus-visible { background: var(--dragon); color: #fff; transform: translateY(-2px) }
+.near-plan svg { flex: none; width: 1.8rem; height: 1.8rem }
+.near-plan .np-t { display: grid; gap: .15rem; flex: 1; min-width: 0 }
+.near-plan b { font-family: var(--f-display); font-weight: 400; font-size: clamp(1.15rem, 2.6vw, 1.4rem); line-height: 1.15 }
+.near-plan small { font-size: .85rem; opacity: .92; line-height: 1.35 }
+.near-plan .np-go { flex: none; font-size: 1.5rem; line-height: 1 }
 #near-geo { border-color: var(--line) }
 #map .map-legend { margin: 1rem 0 .6rem }
 #map-box { scroll-margin-top: 4.5rem }
@@ -1142,10 +1152,8 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .near-go { padding: .5rem .8rem; gap: .1rem }
   .near-go span { font-size: .7rem }
   #map .place-card.wl-card { position: relative; top: auto }
-  #map .map-legend { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-block: 7px; margin: .7rem 0 .2rem; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent) }
-  #map .map-legend::-webkit-scrollbar { display: none }
-  #map .map-legend .chip { flex: none; font-size: .82rem; padding: .34rem .8rem }
-  #map .map-legend .chip:last-child { margin-right: 2.5rem }
+  #map .map-legend { flex-wrap: wrap; gap: .4rem; margin: .7rem 0 .2rem }
+  #map .map-legend .chip { font-size: .82rem; padding: .34rem .8rem }
 }
 @media (pointer: coarse) {
   #pins .pin .dot { r: 9 }
@@ -1201,7 +1209,6 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .hero .ticker b { font-size: 1.9rem }
   .marquee { padding-block: .55rem .5rem }
   .marquee .track { font-size: 2.65rem }
-  .marquee .track2 { font-size: 1.38rem }
   main.home > #chapters { padding-top: 2rem }
 }
 /* ---------- the map page on phones: a short opening, so "History near you" (Find, Use my location, List the places) shows sooner (site audit, November 2026) ---------- */
@@ -1219,10 +1226,11 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 }
 
 /* ---------- Search you can't miss (Ifan, 17 Nov 2026) ----------
+   Its word shows from 470px: from 420px the bar was 16–30px wider than a phone and the page slid sideways (third outside review).
    The top bar button says "Search" wherever there is room, and the home, Timeline, People and Map pages have a big
    search box (search_field() in build.py). Both open the site search in src/static/search.js. */
 .search-btn .sb-l { display: none; font-size: .88rem; font-weight: 500 }
-@media (min-width: 420px) and (max-width: 1119px), (min-width: 1300px) {
+@media (min-width: 470px) and (max-width: 1119px), (min-width: 1300px) {
   .search-btn { width: auto; display: inline-flex; align-items: center; gap: .45rem; padding: 0 .95rem 0 .8rem }
   .search-btn .sb-l { display: inline }
 }
@@ -1274,7 +1282,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 }
 
 /* ---------- phones: a bar along the bottom, and a shorter Menu (Ifan, 17 Nov 2026) ----------
-   Search, Timeline, Map and Menu sit under the thumb on every page up to 760 px wide. --tb is the bar's height;
+   Search, Ages, Timeline and Menu sit under the thumb on every page up to 760 px wide. --tb is the bar's height;
    everything else fixed to the bottom of the screen (back to top, Listen player, contents pill, toasts) sits above it.
    The 3D courts and the ride keep the whole screen, so the bar is left off them. */
 :root { --tb: 0px }
@@ -1306,6 +1314,12 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   /* the Menu: smaller headline links, and each group is a heading to tap, Explore left open */
   .menu { padding-bottom: calc(var(--tb) + 2rem) }
   .menu-big a { font-size: clamp(1.5rem, 7vw, 2rem); padding: .32rem 0 }
+  .menu-big .m-desk { display: none }
+  /* numbers count again without the hidden rows, so there is no gap (hidden rows do not count) */
+  .menu-big { counter-reset: mb }
+  .menu-big li { counter-increment: mb }
+  .menu-big .n { font-size: 0 }
+  .menu-big .n::before { content: counter(mb, decimal-leading-zero); font-size: .75rem }
   .menu-groups { grid-template-columns: 1fr; gap: 0 }
   .menu-group { border-top: 1px solid var(--line) }
   .menu-group:last-child { border-bottom: 1px solid var(--line) }
@@ -1318,3 +1332,108 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .menu-group > summary { list-style: none }
 .menu-group > summary::-webkit-details-marker { display: none }
 @media (min-width: 761px) { .menu-group > summary { pointer-events: none; cursor: default } }
+/* Videos page (videos.html): videos on YouTube */
+.vid-intro p { margin: 0 0 1rem }
+.vid-intro .vid-jump { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.6rem 0 1.2rem }
+.vid-jump a { font-size: .95rem; padding: .4rem .9rem; border: 1px solid rgba(127,127,127,.45); border-radius: 999px; text-decoration: none }
+.vid-jump a:hover, .vid-jump a:focus-visible { border-color: currentColor }
+.vid-intro .vid-search { margin: 0 0 .5rem }
+.vid-ch { margin: 3rem 0 0; padding-top: 2.4rem; border-top: 1px solid rgba(127,127,127,.25) }
+.vid-ch:first-of-type { margin-top: 1.5rem }
+.vid-ch h2 { margin: 0 0 .6rem }
+.vid-about { margin: 0 0 1.1rem; max-width: 46rem }
+.vid-open { margin: 0 0 1.6rem }
+.vid-more { margin: 1.4rem 0 0 }
+.vid-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1rem }
+.vid a { display: block; height: 100%; color: inherit; text-decoration: none; background: var(--card, rgba(127,127,127,.08)); border-radius: 10px; overflow: hidden }
+.vid img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: rgba(127,127,127,.2) }
+.vid b { display: block; padding: .6rem .75rem .2rem; line-height: 1.3 }
+.vid-m { display: block; padding: 0 .75rem .7rem; font-size: .85rem; opacity: .75 }
+.vid-list .vid-m { display: inline; padding: 0 }
+.vid-list { margin: .9rem 0 0; padding-left: 1.2rem }
+.vid-list li { margin: .5rem 0 }
+.vid-more summary { cursor: pointer; font-weight: 600 }
+.vid-q { width: 100%; max-width: 32rem; font: inherit; padding: .6rem .8rem; border: 1px solid currentColor; border-radius: 8px; background: transparent; color: inherit }
+.vid-jump a { white-space: nowrap }
+@media (max-width: 640px) { .vid-ch { margin-top: 2.2rem; padding-top: 1.8rem } .vid-jump a { font-size: .9rem; padding: .35rem .75rem } .vid-grid { grid-template-columns: 1fr 1fr; gap: .7rem } .vid b { font-size: .92rem; padding: .5rem .55rem .15rem } .vid-m { padding: 0 .55rem .55rem } }
+/* button rows never touch what comes next on a phone (Ifan, 18 Nov 2026: library buttons sat on the Welsh/English toggle) */
+.l-links, .share { margin-bottom: .9rem }
+.refs-all:has(.btn) { display: flex; flex-wrap: wrap; gap: .6rem }
+.refs-all + .refs-all { margin-top: .6rem }
+.share + .pager, .l-links + .pager { margin-top: 1.2rem }
+/* Where in Wales?: the keyboard marker shows only while the map has keyboard focus (outside review, 19 Nov 2026) */
+.g-map:focus { outline: none } .g-map:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 12px }
+.g-map .kb-mark { display: none; pointer-events: none } .g-map:focus-visible .kb-mark { display: inline }
+.g-map .kb-mark circle, .g-map .kb-mark path { fill: none; stroke: var(--gold); stroke-width: 3; stroke-linecap: round }
+@media (hover: none) and (pointer: coarse) { .g-note .g-kb { display: none } }
+/* People: Search these people, above the filters */
+.pp-search { display: grid; gap: .35rem; max-width: 26rem; margin: 0 0 1rem }
+.pp-search label { font-weight: 600; font-size: .92rem }
+.pp-search input { font: inherit; padding: .65rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--slate); color: var(--ink) }
+.pp-search input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
+/* the big "Read it in full" button in the title block of a page that tells of a book in the library (Ifan, 19 Nov 2026) */
+.era-hero .rf-top { margin: 1.2rem 0 .4rem }
+.rf-top .btn { font-size: 1.05rem; padding: .8rem 1.3rem; max-width: 100%; white-space: normal; text-align: left; border-radius: 1.4rem }
+
+/* "Read his poems" on a poet's page (src/poet_poems.py) */
+.poet-poems { clear: both; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 1.2rem 1.35rem 1.3rem; margin: 1.4rem 0 1.8rem }
+.poet-poems h2 { margin: 0 0 .35rem; font-size: 1.45rem }
+.poet-poems h3 { margin: 1.1rem 0 .4rem; font-size: 1.05rem }
+.poet-poems .pp-intro { margin: 0 0 .6rem; opacity: .85 }
+.poet-poems .l-links { margin: .4rem 0 .2rem }
+.pp-every { font-size: .85rem; font-weight: 500; margin-left: .4rem; white-space: nowrap }
+.pp-list { columns: 2 17rem; column-gap: 2rem; margin: 0; padding-left: 1.6rem }
+.pp-list li { break-inside: avoid; padding: .18rem 0 }
+.pp-more summary { cursor: pointer; font-weight: 600; margin: .5rem 0 .3rem; padding: .3rem 0 }
+/* Grouped sections (Library and any page like it): a heading that follows a row of cards gets clear space above, its intro sits neatly under it (Ifan 20 Nov 2026) */
+section > .wrap > * + h2:not([class]) { margin-top: clamp(3rem, 7vw, 4.5rem); padding-top: 1.1rem; position: relative }
+section > .wrap > * + h2:not([class])::before { content: ""; position: absolute; top: 0; left: 0; width: 2.6rem; height: 3px; background: var(--c, var(--gold)) }
+section > .wrap > h2:not([class]) + p { margin-top: .8rem; max-width: 70ch; color: var(--muted); line-height: 1.6 }
+section > .wrap > h2:not([class]) + p + .lib-books { margin-top: 1.4rem }
+section > .wrap > .l-jump + h2:not([class]) { margin-top: clamp(2rem, 5vw, 3rem) }
+/* "Books and writings" on each author's page (src/author_books.py, 20 Nov 2026) */
+.author-books .ab-list { list-style: none; padding: 0; margin: .6rem 0 0 }
+.author-books .ab-list li { padding: .55rem 0; border-bottom: 1px solid rgba(255,255,255,.08) }
+.author-books .ab-y { display: inline-block; min-width: 6.5rem; color: var(--gold); font-variant-numeric: tabular-nums; margin-right: .4rem }
+.author-books cite { font-style: italic }
+.author-books a { color: inherit; text-decoration-color: var(--gold) }
+.author-books .ab-tag { font-size: .78rem; color: #9aa0ad; margin-left: .3rem }
+.author-books .ref-n { display: block; margin-top: .15rem; font-size: .9rem; color: #b4b9c4 }
+.author-books .ref-buy { display: block; margin-top: .2rem; font-size: .8rem; color: #9aa0ad } .author-books .ref-buy a { color: var(--gold); text-decoration: none }
+@media print { .author-books .ref-n, .author-books .ab-y { color: #000 } .author-books .ref-buy { display: none } }
+/* ---------- home hero tidy (Ifan, 21 Nov 2026): "Cymru" sits higher, with a clear gap so the tail of the red y never
+   touches the introduction box, and the introduction (Ifan's words, unchanged) is in smaller type on computers and phones ---------- */
+.hero .wrap { padding-top: .6rem }
+.hero h1 { margin-top: -.06em; margin-bottom: .2em }
+.hero .sub { margin-top: .5rem }
+.hero .sub p.intro { font-size: 1.12rem; line-height: 1.5 }
+@media (min-width: 1100px) { .hero .wrap { padding-top: .9rem } .hero .sub p.intro { font-size: 1.2rem } }
+@media (max-width: 640px) { .hero .sub p.intro { font-size: 1rem; line-height: 1.48 } }
+
+/* reading progress labels, the carry-on button, quiet pop-ups (third outside review, 20 Nov 2026; site.js) */
+.rp { display: table; justify-self: start; align-self: start; width: max-content; max-width: 100%; margin-top: .55rem; padding: .18rem .6rem; border-radius: 999px; font: 600 .68rem var(--f-mono); letter-spacing: .05em; text-transform: uppercase; border: 1px solid var(--line); color: var(--muted); background: transparent; position: static }
+.rp-cont { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, var(--line)) }
+.rp-fin { color: var(--e-modern); border-color: color-mix(in srgb, var(--e-modern) 55%, var(--line)) }
+.rp-fin::before { content: "✓ " }
+.s-card .rp, .l-card .rp { margin: .7rem 0 0 }
+.resume { display: flex; align-items: center; gap: .5rem; width: 100%; margin: 0 0 1.4rem; padding: .75rem 1rem; min-height: 44px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line)); background: var(--card); color: var(--ink); font: 600 .95rem var(--f-body, inherit); text-align: left; cursor: pointer }
+.resume small { margin-left: auto; font: 500 .75rem var(--f-mono); color: var(--muted) }
+.resume:hover { border-color: var(--gold) }
+.toast { pointer-events: auto }
+.toast-x { flex: none; margin-left: .2rem; width: 2rem; height: 2rem; border-radius: 50%; border: 0; background: transparent; color: inherit; font-size: 1.2rem; line-height: 1; cursor: pointer; opacity: .7 }
+.toast-x:hover, .toast-x:focus-visible { opacity: 1; background: rgba(0,0,0,.12) }
+.journey-chip.has-new .jc-ring::after { content: ""; position: absolute; top: 0; right: 0; width: .6rem; height: .6rem; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 2px var(--night) }
+@media print { .resume, .rp { display: none !important } }
+.pi-cite { margin-top: 1rem }
+.pi-cite summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--ink) }
+.pi-cite .ct-box { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-start; margin-top: .4rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card) }
+.pi-cite .ct-txt { flex: 1 1 18rem; min-width: 0; margin: 0; font-size: .95rem; line-height: 1.55; overflow-wrap: anywhere; user-select: all }
+@media print { .pi-cite { display: none } }
+
+/* Phones (Ifan, 23 Nov 2026): rows of chips and cards wrap down the page, never scroll sideways;
+   very long words (Llanfairpwll...) break instead of pushing the page wider */
+body { overflow-wrap: break-word }
+p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
+@media (max-width: 600px) { #map .map-legend .c-dates, .sf-row .c-dates { display: none } }
+.toast { width: max-content }
+@media (max-width: 700px) { .cc-row { grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr)); gap: .5rem } }

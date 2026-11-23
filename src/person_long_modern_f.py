@@ -3,7 +3,7 @@
 before it went in; chips from other files (tu-*, rv-*, gl-*, pg-*, me-*) are shared across the site.
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION
-from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, CONCISE, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
+from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
 from person_long_common import wp, dwb, src
 
 CITES = {}
@@ -546,67 +546,6 @@ CITES["pm-tfar-cy"] = src("Wicipedia", "Wicipedia", "Tommy Farr", "Welsh Wikiped
                           "Welsh-language article: boxer from Tonypandy, Rhondda (12 March 1913 – 1 March 1986); born into a poor family and left school at 12; won the Welsh light-heavyweight championship in 1933 and beat Ben Foord to win the British and Empire heavyweight championship in 1937; his fellow miners nicknamed him ‘Bach’ as a play on words because he was a tall man; his other nickname was ‘the Tonypandy Terror’.",
                           "Erthygl Gymraeg: paffiwr o Donypandy, y Rhondda (12 Mawrth 1913 – 1 Mawrth 1986); ganed i deulu tlawd a gadawodd yr ysgol yn 12 oed; enillodd bencampwriaeth pwysau godrwm Cymru yn 1933 a churodd Ben Foord i ennill pencampwriaeth pwysau trwm Prydain a’r Ymerodraeth yn 1937; ei lysenw gan ei gyd-lowyr oedd ‘Bach’, chwarae ar eiriau am ei fod yn ddyn tal; ei lysenw arall oedd ‘the Tonypandy Terror’.",
                           url="https://cy.wikipedia.org/wiki/Tommy_Farr", lang="cy")
-LONG["tommy-farr"] = dict(
-    en=[
-        "Tommy Farr, ‘the Tonypandy Terror’, was a collier boy from Clydach Vale who learned to box in the fairground booths of the valleys and became heavyweight champion of Britain and the Empire. In 1937 he stood toe to toe with the great Joe Louis for the championship of the world, went the full fifteen rounds, and Louis called him the toughest man he ever fought.[[cite:pm-tfar-rct,pm-tfar-hof]]",
-        "|| Born | 12 March 1913, Railway Terrace, Clydach Vale",
-        "|| Nicknames | The Tonypandy Terror; Bach",
-        "|| Welsh champion | Light-heavyweight 1933, heavyweight 1936",
-        "|| British and Empire champion | Heavyweight, 1937",
-        "|| World title fight | Joe Louis, Yankee Stadium, New York, 30 August 1937",
-        "|| Welsh Sports Hall of Fame | 1997",
-        "|| Died | 1 March 1986, St David’s Day",
-        "## A boy of the Rhondda",
-        "Thomas George Farr was born on 12 March 1913 at Railway Terrace, Clydach Vale, one of the eight children of George Farr. The family was poor; his mother died when he was eight, and he left school young to work in the mines and help support the family.[[cite:pm-tfar-rct]]",
-        "His father died when Tommy was eighteen, and from then on the young miner made his own way in the world.[[cite:pm-tfar-rct]]",
-        "## The boxing booths",
-        "His first recorded fight was at Tonypandy in December 1926, when he was about twelve. His lifelong friend Joby Churchill sent him to Joe Gess’s boxing booth at Tylorstown, and from sixteen to eighteen he was fighting four or five times a day in the booths of south Wales. At eighteen he walked to London to seek his fortune.[[cite:pm-tfar-rct]]",
-        "## Champion of Wales",
-        "On 22 July 1933 he beat Randy Jones at Tonypandy to become light-heavyweight champion of Wales, and in 1936 he won the Welsh heavyweight title.[[cite:pm-tfar-rct]]",
-        "## Champion of Britain",
-        "In 1937 he beat Ben Foord to become heavyweight champion of Britain and the Empire, and then beat the former world champion Max Baer and the German Walter Neusel. That earned him a chance at the greatest prize in boxing.[[cite:pm-tfar-rct,pm-tfar-hof]]",
-        "## Against Joe Louis",
-        "On 30 August 1937 he met the world heavyweight champion, Joe Louis, at Yankee Stadium in New York. Of three hundred boxing writers at ringside, only one gave him a chance. In the Rhondda thousands stayed up to listen to the fight on the radio at three in the morning, and in Cardiff Freed’s shop in Duke Street sold out of radiograms.[[cite:pm-tfar-rct,pm-tfar-hof]]",
-        "Farr went the full fifteen rounds in front of a crowd of 32,000. The judges gave the fight to Louis on points, but many at ringside thought Farr had earned the title, and Louis later called Farr the toughest fighter he had ever met.[[cite:pm-tfar-hof,pm-tfar-rct]]",
-        "> When I talk about that fight, my nose still bleeds. | Tommy Farr",
-        "## In the ring again",
-        "That brave fight made his name in America, where he appeared in Hollywood and at New York’s famous Cotton Club. He retired in 1940, but ten years later, at thirty-six, he returned to the ring to earn his living, and he finally hung up his gloves on 17 May 1953.[[cite:g55-bbc-farr-contender,pm-tfar-rct]]",
-        "## Home to Trealaw",
-        "Tommy Farr died on St David’s Day, 1 March 1986, at Shoreham in Sussex. His ashes were laid in his parents’ grave at Trealaw Cemetery in the Rhondda, beneath the marble memorial he had raised to them, with the words ‘In Death reunited’.[[cite:pm-tfar-rct]]",
-        "## Remembered",
-        "He is counted among the greatest heavyweights Britain has produced, and in 1997 he was taken into the Welsh Sports Hall of Fame. In 2007 songs from Mal Pope’s musical about his life, Contender, rang out in the United Nations building in New York before the show opened in Swansea.[[cite:pm-tfar-hof,g55-bbc-cooper-2011,g55-bbc-farr-contender]]",
-    ],
-    cy=[
-        "Bachgen o lofa yng Nghwm Clydach oedd Tommy Farr, ‘the Tonypandy Terror’, a ddysgodd baffio ym mythau ffair y cymoedd a dod yn bencampwr pwysau trwm Prydain a’r Ymerodraeth. Yn 1937 safodd wyneb yn wyneb â’r enwog Joe Louis am bencampwriaeth y byd, parodd y pymtheg rownd lawn, a galwodd Louis ef y dyn caletaf a ymladdodd erioed.[[cite:pm-tfar-rct,pm-tfar-hof]]",
-        "|| Ganed | 12 Mawrth 1913, Railway Terrace, Cwm Clydach",
-        "|| Llysenwau | The Tonypandy Terror; Bach",
-        "|| Pencampwr Cymru | Pwysau godrwm 1933, pwysau trwm 1936",
-        "|| Pencampwr Prydain a’r Ymerodraeth | Pwysau trwm, 1937",
-        "|| Gornest teitl y byd | Joe Louis, Stadiwm Yankee, Efrog Newydd, 30 Awst 1937",
-        "|| Oriel Anfarwolion Chwaraeon Cymru | 1997",
-        "|| Bu farw | 1 Mawrth 1986, Dydd Gŵyl Dewi",
-        "## Bachgen o’r Rhondda",
-        "Ganed Thomas George Farr ar 12 Mawrth 1913 yn Railway Terrace, Cwm Clydach, un o wyth o blant George Farr. Roedd y teulu’n dlawd; bu farw ei fam pan oedd yn wyth, a gadawodd yr ysgol yn ifanc i weithio yn y pyllau a helpu i gynnal y teulu.[[cite:pm-tfar-rct]]",
-        "Bu farw ei dad pan oedd Tommy yn ddeunaw oed, ac o hynny ymlaen gwnaeth y glöwr ifanc ei ffordd ei hun yn y byd.[[cite:pm-tfar-rct]]",
-        "## Y bythau paffio",
-        "Bu ei ornest gyntaf a gofnodwyd yn Nhonypandy ym mis Rhagfyr 1926, pan oedd tua deuddeg oed. Anfonodd ei gyfaill oes Joby Churchill ef i fwth paffio Joe Gess yn Tylorstown, ac o un ar bymtheg i ddeunaw oed ymladdai bedair neu bum gwaith y dydd ym mythau de Cymru. Yn ddeunaw oed cerddodd i Lundain i geisio’i ffortiwn.[[cite:pm-tfar-rct]]",
-        "## Pencampwr Cymru",
-        "Ar 22 Gorffennaf 1933 curodd Randy Jones yn Nhonypandy i ddod yn bencampwr pwysau godrwm Cymru, ac yn 1936 enillodd deitl pwysau trwm Cymru.[[cite:pm-tfar-rct]]",
-        "## Pencampwr Prydain",
-        "Yn 1937 curodd Ben Foord i ddod yn bencampwr pwysau trwm Prydain a’r Ymerodraeth, ac yna curodd y cyn-bencampwr byd Max Baer a’r Almaenwr Walter Neusel. Enillodd hynny gyfle iddo at wobr fwyaf y byd paffio.[[cite:pm-tfar-rct,pm-tfar-hof]]",
-        "## Yn erbyn Joe Louis",
-        "Ar 30 Awst 1937 cyfarfu â phencampwr pwysau trwm y byd, Joe Louis, yn Stadiwm Yankee yn Efrog Newydd. O dri chant o newyddiadurwyr paffio wrth y cylch, dim ond un a roddodd obaith iddo. Yn y Rhondda arhosodd miloedd ar eu traed i wrando ar yr ornest ar y radio am dri o’r gloch y bore, ac yng Nghaerdydd gwerthodd siop Freed’s yn Stryd y Dug ei holl setiau radio.[[cite:pm-tfar-rct,pm-tfar-hof]]",
-        "Parodd Farr y pymtheg rownd lawn o flaen torf o 32,000. Rhoddodd y beirniaid yr ornest i Louis ar bwyntiau, ond credai llawer wrth y cylch fod Farr wedi ennill y teitl, a galwodd Louis Farr yn ddiweddarach y paffiwr caletaf a gyfarfu erioed.[[cite:pm-tfar-hof,pm-tfar-rct]]",
-        "> Pan siaradaf am yr ornest honno, mae fy nhrwyn yn dal i waedu. | Tommy Farr",
-        "## Yn y cylch eto",
-        "Gwnaeth yr ornest ddewr honno ei enw yn America, lle’r ymddangosodd yn Hollywood ac yng Nghlwb Cotton enwog Efrog Newydd. Ymddeolodd yn 1940, ond ddeng mlynedd yn ddiweddarach, yn dri deg chwech oed, dychwelodd i’r cylch i ennill ei fara, a rhoddodd ei fenig heibio am y tro olaf ar 17 Mai 1953.[[cite:g55-bbc-farr-contender,pm-tfar-rct]]",
-        "## Adref i Drealaw",
-        "Bu farw Tommy Farr ar Ddydd Gŵyl Dewi, 1 Mawrth 1986, yn Shoreham yn Sussex. Rhoddwyd ei lwch ym medd ei rieni ym Mynwent Trealaw yn y Rhondda, dan y gofeb farmor a gododd iddynt, â’r geiriau ‘In Death reunited’.[[cite:pm-tfar-rct]]",
-        "## Ei gofio",
-        "Fe’i cyfrifir ymhlith y paffwyr pwysau trwm gorau a fagodd Prydain, ac yn 1997 derbyniwyd ef i Oriel Anfarwolion Chwaraeon Cymru. Yn 2007 clywyd caneuon o sioe gerdd Mal Pope am ei fywyd, Contender, yn adeilad y Cenhedloedd Unedig yn Efrog Newydd cyn i’r sioe agor yn Abertawe.[[cite:pm-tfar-hof,g55-bbc-cooper-2011,g55-bbc-farr-contender]]",
-    ],
-    refs=[ENCYC],
-)
 CITES["pm-gwth-nlw"] = src("NLW Archives", "Archifau LlGC", "Gwyn Thomas (1913–1981)", "National Library of Wales", "Llyfrgell Genedlaethol Cymru",
                           "Gwyn Thomas (1913–1981) is regarded as one of Wales’s leading twentieth-century writers: novels, short stories, plays for radio and stage, scriptwriter and television presenter; born in the Rhondda, youngest of twelve children of Walter and Ziphorah; Cymer Elementary School and Porth County School; in 1931 entered St Edmund Hall, Oxford, to study Modern Languages, with part of his degree at the University of Madrid, travelling through northern Spain in summer 1933; back in Cymer in 1934; 1936–38 wrote for the Rhondda Leader and taught international relations classes for the Workers’ Educational Association; married Eiluned (Lyn) Thomas in 1938; from 1940 taught Modern Languages at Cardigan County School and later at Barry County School until 1962, in which time he published eight novels, a novella and three story collections and wrote more than a dozen radio plays and features; in the 1960s and 1970s turned more to television and theatre and wrote for periodicals such as Punch; died April 1981; Michael Parnell wrote his biography.",
                           "Ystyrir Gwyn Thomas (1913–1981) yn un o brif lenorion Cymru’r ugeinfed ganrif: nofelau, straeon byrion, dramâu radio a llwyfan, sgriptiwr a chyflwynydd teledu; ganed yn y Rhondda, ieuengaf deuddeg plentyn Walter a Ziphorah; Ysgol Elfennol y Cymer ac Ysgol Sir y Porth; yn 1931 aeth i St Edmund Hall, Rhydychen, i astudio Ieithoedd Modern, gyda rhan o’i radd ym Mhrifysgol Madrid, gan deithio drwy ogledd Sbaen yn haf 1933; yn ôl yn y Cymer yn 1934; 1936–38 ysgrifennai i’r Rhondda Leader a dysgai ddosbarthiadau cysylltiadau rhyngwladol i Gymdeithas Addysg y Gweithwyr; priododd Eiluned (Lyn) Thomas yn 1938; o 1940 dysgodd Ieithoedd Modern yn Ysgol Sir Aberteifi ac yn ddiweddarach yn Ysgol Sir y Barri tan 1962, ac yn y cyfnod hwnnw cyhoeddodd wyth nofel, nofelig a thri chasgliad o straeon ac ysgrifennu dros ddwsin o ddramâu a rhaglenni nodwedd radio; yn y 1960au a’r 1970au trodd fwy at deledu a theatr ac ysgrifennu i gylchgronau fel Punch; bu farw Ebrill 1981; ysgrifennodd Michael Parnell ei gofiant.",

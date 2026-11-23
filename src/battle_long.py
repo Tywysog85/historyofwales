@@ -30,11 +30,21 @@ FILES = [_a, _b, _c, _d, _e, _ch1, _ch2, _ch3]
 # three-minute write-ups for the battles that had only their short line (Ifan, 18 November 2026: "all pages are meant to
 # be at least a 3 minute read"): battle_long_3min_<a..l>.py, same format
 import importlib as _il  # noqa: E402
-for _x in "abcdefghijkl":
+for _x in "abcdefghijklm":
     try:
         FILES.append(_il.import_module("battle_long_3min_" + _x))
     except ModuleNotFoundError as _err:
         if _err.name != "battle_long_3min_" + _x:
+            raise
+
+importlib = _il
+# The big castles, one file per castle (Ifan, 23 November 2026): battle_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("battle_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "battle_long_castle_" + _c:
             raise
 
 LONG, CITES = {}, {}
@@ -47,6 +57,10 @@ for _m in FILES:
         if _k in CITES:
             raise SystemExit(f"src/battle_long: source key '{_k}' is used twice")
         CITES[_k] = _v
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added to the end of the battle's write-up
+import five as _five  # noqa: E402
+_five.append(LONG, "battle", "src/battle_long_*.py")
 
 
 def check(by_id):

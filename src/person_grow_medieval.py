@@ -6,7 +6,7 @@ CITES = {}
 GROW = {}
 
 # Already three minutes or more: written up as they stand, so that they read like the other person pages.
-for _k in ("geoffrey-of-monmouth", "owain-gwynedd", "owain-cyfeiliog", "gerallt-gymro", "llywelyn-fawr", "siwan", "llywelyn-ap-gruffudd"):
+for _k in ("geoffrey-of-monmouth", "owain-gwynedd", "owain-cyfeiliog", "gerallt-gymro"):
     GROW[_k] = dict(en=[], cy=[])
 
 GROW["dafydd-ap-llywelyn"] = dict(en=[
@@ -17,16 +17,6 @@ GROW["dafydd-ap-llywelyn"] = dict(en=[
     "## Yr etifedd a Rhufain",
     "Ganwyd Dafydd tua 1208, unig fab Llywelyn a Siwan, ac o’i eni fe’i hystyrid yn etifedd. Pan ddaeth i deyrnasu yn 1240, safodd prif gynghorwr ei dad, Ednyfed Fychan, wrth ei ochr.[[cite:g05-dwb-dafydd1,me-dafydd-dwb]]",
     "Mewn cam beiddgar apeliodd at y Pab Innocent IV, gan bledio bod ei rieni wedi’i osod dan nawdd arbennig y Sanctaidd Le, a chymerodd y Pab ei ochr yn erbyn brenin Lloegr. Wedi ei farw rhannodd ei neiaint Llywelyn ap Gruffudd ac Owain Goch Wynedd rhyngddyn nhw, ac ar 30 Ebrill 1247 cyfarfuant â Harri III yn Woodstock i wneud telerau.[[cite:g45-lloyd2-dafydd,g05-dwb-dafydd1]]",
-])
-
-GROW["dafydd-ap-gruffudd"] = dict(en=[
-    "## No surrender",
-    "In November 1282 Archbishop John Peckham put forward terms: Llywelyn should take an estate in England and give up Wales, and Dafydd should go on crusade. The brothers and their people refused. After Llywelyn fell in December, Dafydd held out until June 1283; Dolwyddelan fell to Edward’s forces in January, but a month before he was betrayed Dafydd was still writing letters as Prince of Wales from his mountain stronghold of Dolbadarn.[[cite:ct-hurlock,ct-peckham,g05-dwb-dafydd3,g05-cadw-dolwyddelan]]",
-    "Dafydd had been given to Henry III as a hostage in 1241, with his younger brother Rhodri, and by 1252 he was lord of Cymydmaen, at the western end of Llŷn. His two sons were taken too: Llywelyn died a prisoner in Bristol Castle in 1288, and Owain was still held there in 1305.[[cite:g05-dwb-dafydd3,g45-lloyd2-dafydd]]",
-], cy=[
-    "## Dim ildio",
-    "Ym mis Tachwedd 1282 cynigiodd yr Archesgob John Peckham delerau: dylai Llywelyn dderbyn ystad yn Lloegr a rhoi Cymru i fyny, a dylai Dafydd fynd ar groesgad. Gwrthododd y brodyr a’u pobl. Wedi i Lywelyn syrthio ym mis Rhagfyr, daliodd Dafydd ati hyd fis Mehefin 1283; syrthiodd Dolwyddelan i luoedd Edward ym mis Ionawr, ond fis cyn ei fradychu roedd Dafydd yn dal i ysgrifennu llythyrau fel Tywysog Cymru o’i gadarnle mynyddig yn Nolbadarn.[[cite:ct-hurlock,ct-peckham,g05-dwb-dafydd3,g05-cadw-dolwyddelan]]",
-    "Roedd Dafydd wedi’i roi i Harri III yn wystl yn 1241, gyda’i frawd iau Rhodri, ac erbyn 1252 roedd yn arglwydd Cymydmaen, ym mhen gorllewinol Llŷn. Daliwyd ei ddau fab hefyd: bu farw Llywelyn yn garcharor yng Nghastell Bryste yn 1288, ac roedd Owain yn dal yno yn 1305.[[cite:g05-dwb-dafydd3,g45-lloyd2-dafydd]]",
 ])
 
 GROW["gwenllian-ferch-llywelyn"] = dict(en=[

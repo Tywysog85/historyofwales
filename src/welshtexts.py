@@ -87,10 +87,22 @@ import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
+import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Treasures text (Ifan, 19 Nov 2026)
+FIGS = {**FIGS, **_TT.FIGS}
+CITES = {**CITES, **_TT.CITES}
+REFS["text-treasures"] = dict(items=_TT.REFS + [i for i in REFS["text-treasures"]["items"] if i not in _TT.REFS])
 import ms_images as _MS  # noqa: E402  the manuscript pages themselves, for texts never printed before 1925
 FIGS = {**FIGS, **_MS.FIGS}
 for _k, (_en, _cy) in _MS.EXTRA.items():
+    if _k == "treasures":  # printed in 1802; the page shows the manuscript in its own words (src/treasures_text.py)
+        continue
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
+import textintro as _TI  # noqa: E402  companion introductions before the old texts (Ifan, 23 Nov 2026), src/textintro_*.py
+CITES = {**CITES, **_TI.CITES}
+for _k, _v in _TI.INTRO.items():
+    if _k not in PAGES:
+        raise SystemExit(f"src/textintro_*.py: no old-text page '{_k}' to introduce")
+    PAGES[_k] = _TI.insert(PAGES[_k], _v)
 
 # page-top pictures: a picture ref, or the name of another page whose picture to share
 PICS = {t["id"]: t["pic"] for t in TEXTS}
@@ -300,7 +312,8 @@ GROUPS = [
                 ("The law of women", "Cyfraith y gwragedd", T("cyfraith-y-gwragedd")),
                 ("The later law collections", "Y casgliadau cyfraith diweddarach", T("hen-gyfreithiau")),
                 ("The Laws in Wales Act of 1535", "Deddf Cyfreithiau yng Nghymru 1535", "event-the-laws-in-wales-acts"),
-                ("The Laws in Wales Act of 1542", "Deddf Cyfreithiau yng Nghymru 1542", "event-the-laws-in-wales-acts")]),
+                ("The Laws in Wales Act of 1542", "Deddf Cyfreithiau yng Nghymru 1542", "event-the-laws-in-wales-acts"),
+                ("Law and union: the long read on the Acts", "Cyfraith ac uno: yr erthygl ar y Deddfau", "story-laws-in-wales-acts")]),
     dict(id="letters", en="Letters of the princes", cy="Llythyrau’r tywysogion", era="medieval",
          items=[("Llywelyn ab Iorwerth to Stephen de Segrave", "Llywelyn ab Iorwerth at Stephen de Segrave", T("segrave")),
                 ("The Pennal letter", "Llythyr Pennal", "event-the-pennal-letter"),

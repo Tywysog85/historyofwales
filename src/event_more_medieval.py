@@ -153,29 +153,6 @@ ADD["Tintern Abbey"] = dict(en=[
     "Daeth diwydiant i Dyndyrn yn y 1560au. Sefydlodd y Society of Mineral and Battery Works weithfeydd haearn ar hyd cwm Angidy rhwng 1568 a 1631, a daeth pres a gwifren haearn yn galon y fasnach. Mae ffwrnais chwyth yr Old Furnace, ar waith o 1669, yn heneb gofrestredig.[[cite:g04-ggat-angidy]] Daeth Wordsworth yn ôl i’r dyffryn yn haf 1798 ac ysgrifennu ei Lines Composed a Few Miles above Tintern Abbey, a gwnaeth Rheilffordd Dyffryn Gwy, a agorwyd yn 1876, yr abaty yn gyrchfan fawr i ymwelwyr.[[cite:g04-ggat-tintern]]",
 ])
 
-ADD["Gwenllian and the Great Revolt"] = dict(en=[
-    "## A daughter of Aberffraw",
-    "Gwenllian was a daughter of Gruffudd ap Cynan, king of Gwynedd, and Angharad. Her sisters were Marared, Rainillt, Susanna and Annest, and her brothers were Cadwallon, Owain and Cadwaladr.[[cite:pm-gwenllian-dwb,k3-gcynan-dwb]] By her marriage to Gruffudd ap Rhys, prince of Deheubarth, she joined the royal lines of Gwynedd and Deheubarth.[[cite:g04-coflein-maesgwenllian]] Under constant threat from the Normans, she hid in the deep forests and raised her sons there, while her husband gathered an army and planned lightning raids.[[cite:g04-cadw-kidwelly-more]]",
-    "## The year of the revolt",
-    "When Stephen seized the English throne, royal power grew weak. On 1 January 1136 Hywel ap Maredudd of Brycheiniog and his men beat the Normans in Gower, somewhere between Loughor and Swansea, and the rising in the south began.[[cite:g04-lloyd-1136]] Gruffudd went north to Gwynedd to seek help, and while he was away Gwenllian rode out at the head of an army.[[cite:g04-gerald-kidwelly,g04-coflein-maesgwenllian]]",
-    "## The battle at Kidwelly",
-    "Against her came Maurice de Londres, lord of Kidwelly, and Geoffrey, constable of the bishop. Gerald of Wales called her ‘a second Penthesilea’, like the queen of the Amazons, and she had her sons Morgan and Maelgwn with her.[[cite:g04-gerald-kidwelly]] She led the attack on the Norman stronghold, and she fell fighting outside the town, at the place still called Maes Gwenllian.[[cite:pm-gwenllian-dwb]] The field lies about two kilometres north-east of the castle, and a spring is said to have welled up where she died.[[cite:g04-coflein-maesgwenllian,g04-cadw-kidwelly-more]] It is the only great battle of medieval Wales in which a woman is recorded as leading one of the armies.[[cite:g04-coflein-maesgwenllian]]",
-    "## Kidwelly Castle",
-    "The first castle at Kidwelly was a ringwork of earth and timber, built about 1106 by Bishop Roger of Salisbury. Her son the Lord Rhys took it in 1159 and was recognised by Henry II as ruler of the region.[[cite:g04-cadw-kidwelly,g04-cadw-kidwelly-more]] The stone inner ward that stands today, with four round corner towers, was built in the 1270s, and Cadw looks after it today. Its great gatehouse, begun in the fourteenth century, was finished in 1422, and after 1485 the castle was given to Rhys ap Thomas, who added new rooms.[[cite:g04-cadw-kidwelly]] It is counted one of the finest castles in Wales, and the Benedictine priory founded beside it is now St Mary’s Church.[[cite:lp-kidwelly-coflein]] Rhys Gryg took it back for the Welsh in 1215, and Llywelyn the Great in 1231.[[cite:g04-cadw-kidwelly]]",
-    "## Remembered",
-    "Today Gwenllian is remembered as a powerful symbol of resistance, resilience and leadership, and her memorial stone stands at Kidwelly Castle.[[cite:g04-cadw-gwenllian]] Some call her the Welsh Buddug, and her monument stands near the castle gatehouse.[[cite:g04-cadw-kidwelly-more]] The same year her brothers Owain and Cadwaladr led an army into Ceredigion and burned the castles of Walter de Bec and of Aberystwyth.[[cite:g04-bj-1135]]",
-], cy=[
-    "## Merch o Aberffraw",
-    "Roedd Gwenllian yn ferch i Ruffudd ap Cynan, brenin Gwynedd, ac Angharad. Ei chwiorydd oedd Marared, Rainillt, Susanna ac Annest, a’i brodyr oedd Cadwallon, Owain a Chadwaladr.[[cite:pm-gwenllian-dwb,k3-gcynan-dwb]] Drwy ei phriodas â Gruffudd ap Rhys, tywysog Deheubarth, unodd linachau brenhinol Gwynedd a Deheubarth.[[cite:g04-coflein-maesgwenllian]] Dan fygythiad cyson gan y Normaniaid, cuddiodd yn y coedwigoedd dyfnion a magu ei meibion yno, tra casglai ei gŵr fyddin a chynllunio cyrchoedd sydyn.[[cite:g04-cadw-kidwelly-more]]",
-    "## Blwyddyn y gwrthryfel",
-    "Pan gipiodd Steffan orsedd Lloegr, gwanhaodd grym y brenin. Ar 1 Ionawr 1136 trechodd Hywel ap Maredudd o Frycheiniog a’i wŷr y Normaniaid yng Ngŵyr, rywle rhwng Casllwchwr ac Abertawe, a dechreuodd y gwrthryfel yn y de.[[cite:g04-lloyd-1136]] Aeth Gruffudd i’r gogledd i Wynedd i geisio cymorth, a thra oedd i ffwrdd marchogodd Gwenllian ar flaen byddin.[[cite:g04-gerald-kidwelly,g04-coflein-maesgwenllian]]",
-    "## Y frwydr yng Nghydweli",
-    "Yn ei herbyn daeth Maurice de Londres, arglwydd Cydweli, a Geoffrey, cwnstabl yr esgob. Galwodd Gerallt Gymro hi’n ‘ail Benthesilea’, fel brenhines yr Amasoniaid, ac roedd ei meibion Morgan a Maelgwn gyda hi.[[cite:g04-gerald-kidwelly]] Arweiniodd yr ymosodiad ar gadarnle’r Normaniaid, a syrthiodd yn ymladd y tu allan i’r dref, yn y lle a elwir o hyd yn Faes Gwenllian.[[cite:pm-gwenllian-dwb]] Mae’r cae tua dau gilometr i’r gogledd-ddwyrain o’r castell, a dywedir i ffynnon darddu lle bu farw.[[cite:g04-coflein-maesgwenllian,g04-cadw-kidwelly-more]] Dyma’r unig frwydr fawr yng Nghymru’r Oesoedd Canol y cofnodir i fenyw arwain un o’r byddinoedd ynddi.[[cite:g04-coflein-maesgwenllian]]",
-    "## Castell Cydweli",
-    "Cylchfur o bridd a phren oedd y castell cyntaf yng Nghydweli, a godwyd tua 1106 gan yr Esgob Roger o Salisbury. Cipiodd ei mab yr Arglwydd Rhys ef yn 1159 a chael ei gydnabod gan Harri II yn rheolwr y fro.[[cite:g04-cadw-kidwelly,g04-cadw-kidwelly-more]] Codwyd y ward fewnol o gerrig sy’n sefyll heddiw, gyda phedwar tŵr crwn ar ei chonglau, yn yr 1270au, a Cadw sy’n gofalu amdano heddiw. Gorffennwyd ei borthdy mawr, a ddechreuwyd yn y bedwaredd ganrif ar ddeg, yn 1422, ac wedi 1485 rhoddwyd y castell i Rhys ap Thomas, a ychwanegodd ystafelloedd newydd.[[cite:g04-cadw-kidwelly]] Fe’i cyfrifir yn un o gestyll gorau Cymru, a’r priordy Benedictaidd a sefydlwyd wrth ei ochr yw Eglwys y Santes Fair heddiw.[[cite:lp-kidwelly-coflein]] Adenillodd Rhys Gryg ef i’r Cymry yn 1215, a Llywelyn Fawr yn 1231.[[cite:g04-cadw-kidwelly]]",
-    "## Ei chofio",
-    "Heddiw fe gofir Gwenllian fel symbol grymus o wrthsafiad, dycnwch ac arweiniad, ac mae ei charreg goffa yng Nghastell Cydweli.[[cite:g04-cadw-gwenllian]] Geilw rhai hi’n Fuddug Cymru, ac mae ei chofeb ger porthdy’r castell.[[cite:g04-cadw-kidwelly-more]] Yr un flwyddyn arweiniodd ei brodyr Owain a Chadwaladr fyddin i Geredigion a llosgi cestyll Walter de Bec ac Aberystwyth.[[cite:g04-bj-1135]]",
-])
 
 ADD["Victory at Crug Mawr"] = dict(en=[
     "## How the war began",
@@ -284,29 +261,6 @@ ADD["Owain Gwynedd"] = dict(en=[
     "Gorwedd Owain yn eglwys gadeiriol Deiniol Sant ym Mangor, y sefydliad eglwys gadeiriol hynaf ym Mhrydain, ac mae ei hadeilad presennol yn mynd yn ôl i ddechrau’r ddeuddegfed ganrif, oes ei dad, Gruffudd ap Cynan.[[cite:g04-dwb-owaingwynedd,g04-coflein-bangorcath]] Pan ddaeth Gerallt Gymro yno yn 1188, gwelodd fedd dwbl Owain a’i frawd Cadwaladr ym mur y presbyteri, ger yr allor fawr.[[cite:g04-dwb-cadwaladr]] Mae’r eglwys gadeiriol yn cadw Crist Mostyn, delw bren o ddiwedd y bymthegfed ganrif.[[cite:g04-coflein-bangorcath]]",
 ])
 
-ADD["The Lord Rhys"] = dict(en=[
-    "## A boy among brothers",
-    "Rhys was four when his father died, and the lead passed to his older half-brothers Anarawd and Cadell.[[cite:pm-rhys-dwb]] As a youth of thirteen he first appears in 1146, fighting with his brother Maredudd under Cadell’s lead.[[cite:pm-rhys-dwb]] With his brothers he took the castle of Wiston, he and Maredudd burned Loughor castle and won Tenby by a night attack, and at the head of his own great host Rhys laid waste the castle of Ystrad Cyngen.[[cite:g04-bj-1145]]",
-    "## Deheubarth rebuilt",
-    "In those years the old kingdom was rebuilt: the Clares were driven from Ceredigion, and the Cliffords from Cantref Bychan and Llandovery. When Maredudd died in 1155, Rhys became sole ruler.[[cite:pm-rhys-dwb]] When his uncle Owain Gwynedd led an army towards Ceredigion, Rhys gathered his own army, came to Aberdyfi ready to give battle, and built a castle there.[[cite:g04-bj-1155]] He married Gwenllian, daughter of Madog ap Maredudd of Powys, and they had eight sons, among them Gruffydd, Rhys Gryg and Maelgwn, and a daughter, Gwenllian, who married Ednyfed Fychan.[[cite:pm-rhys-dwb]]",
-    "## Holding the south",
-    "In the rising of 1164 and 1165 he took Ceredigion and Emlyn, with the fortresses of Cardigan and Cilgerran, and held them for the rest of his life.[[cite:pm-rhys-dwb]] After Owain Gwynedd died in 1170 he had little to fear from Gwynedd or Powys, and he came to be recognised as the leading Welsh ruler of his time.[[cite:pm-rhys-dwb]]",
-    "## Dinefwr",
-    "His chief seat was Dinefwr, on a high wooded ridge above the Tywi, and the castle there is thought to have been founded by Rhys himself.[[cite:g04-coflein-dinefwr]] Gerald of Wales tells how Henry II once sent a knight to spy it out. Guaidanus, dean of Cantref Mawr, led him there by the hardest paths he could find, and in the woods he ate grass, saying this was what the people lived on in time of need. The knight told the king the country was not fit to live in.[[cite:g04-gerald-dinevor]] Gerald counted Dinefwr one of the three royal seats of Wales, with Aberffraw and Pengwern.[[cite:g04-gerald-dinevor,gerald-desc-4]] Cadw now calls it Castell Dinefwr in English too. Newton House stands a little to the north, and the stump of the great round tower, some twelve metres across, still looks out over the park and the Tywi valley.[[cite:g04-cadw-names,g04-coflein-dinefwr]]",
-    "## Talley Abbey",
-    "Rhys founded Talley Abbey between 1184 and 1189 for the White Canons, the Premonstratensians, and its tower rises above the southern end of the Talley lakes.[[cite:g04-cadw-talley,g04-coflein-talley]] A great church 73 metres long was planned, but money ran short and the nave was built smaller. Two walls of the crossing tower still stand 24 metres high.[[cite:g04-cadw-talley]] He also founded Llanllŷr, on the south bank of the Aeron, a house of Cistercian nuns and a daughter of Strata Florida.[[cite:g04-lloyd-rhys]]",
-], cy=[
-    "## Bachgen ymhlith brodyr",
-    "Roedd Rhys yn bedair oed pan fu farw ei dad, ac aeth yr arweiniad i’w hanner brodyr hŷn Anarawd a Chadell.[[cite:pm-rhys-dwb]] Yn llanc tair ar ddeg oed mae’n ymddangos gyntaf yn 1146, yn ymladd gyda’i frawd Maredudd dan arweiniad Cadell.[[cite:pm-rhys-dwb]] Gyda’i frodyr cipiodd gastell Cas-wis, llosgodd ef a Maredudd gastell Casllwchwr ac ennill Dinbych-y-pysgod mewn ymosodiad nos, ac ar ben ei lu mawr ei hun anrheithiodd Rhys gastell Ystrad Cyngen.[[cite:g04-bj-1145]]",
-    "## Ailgodi Deheubarth",
-    "Yn y blynyddoedd hynny ailgodwyd yr hen deyrnas: gyrrwyd y Clariaid o Geredigion, a’r Cliffordiaid o’r Cantref Bychan a Llanymddyfri. Pan fu farw Maredudd yn 1155, daeth Rhys yn unig reolwr.[[cite:pm-rhys-dwb]] Pan arweiniodd ei ewythr Owain Gwynedd fyddin tua Cheredigion, casglodd Rhys ei fyddin ei hun, dod i Aberdyfi yn barod i ymladd, a chodi castell yno.[[cite:g04-bj-1155]] Priododd Wenllian, merch Madog ap Maredudd o Bowys, a chawsant wyth mab, yn eu plith Gruffydd, Rhys Gryg a Maelgwn, a merch, Gwenllian, a briododd ag Ednyfed Fychan.[[cite:pm-rhys-dwb]]",
-    "## Dal y de",
-    "Yng ngwrthryfel 1164 a 1165 cipiodd Geredigion ac Emlyn, gyda chaerau Aberteifi a Chilgerran, a’u dal am weddill ei oes.[[cite:pm-rhys-dwb]] Wedi marw Owain Gwynedd yn 1170 nid oedd ganddo fawr i’w ofni o Wynedd na Phowys, a daeth i’w gydnabod yn brif reolwr Cymreig ei oes.[[cite:pm-rhys-dwb]]",
-    "## Dinefwr",
-    "Ei brif lys oedd Dinefwr, ar grib uchel goediog uwchben Tywi, a chredir mai Rhys ei hun a sefydlodd y castell yno.[[cite:g04-coflein-dinefwr]] Mae Gerallt Gymro yn adrodd sut yr anfonodd Harri II farchog unwaith i’w ysbïo. Arweiniodd Guaidanus, deon y Cantref Mawr, ef yno ar hyd y llwybrau anoddaf y gallai eu cael, ac yn y coed bwytaodd laswellt, gan ddweud mai ar hynny y byw’r bobl mewn angen. Dywedodd y marchog wrth y brenin nad oedd modd byw yn y wlad.[[cite:g04-gerald-dinevor]] Cyfrifai Gerallt Ddinefwr yn un o dair sedd frenhinol Cymru, gydag Aberffraw a Phengwern.[[cite:g04-gerald-dinevor,gerald-desc-4]] Mae Cadw bellach yn ei alw’n Gastell Dinefwr yn Saesneg hefyd. Saif Tŷ Newton ychydig i’r gogledd, ac mae bonyn y tŵr crwn mawr, rhyw ddeuddeg metr ar draws, yn dal i edrych dros y parc a dyffryn Tywi.[[cite:g04-cadw-names,g04-coflein-dinefwr]]",
-    "## Abaty Talyllychau",
-    "Sefydlodd Rhys Abaty Talyllychau rhwng 1184 a 1189 i’r Canoniaid Gwyn, y Premonstratensiaid, ac mae ei dŵr yn codi uwchben pen deheuol llynnoedd Talyllychau.[[cite:g04-cadw-talley,g04-coflein-talley]] Cynlluniwyd eglwys fawr 73 metr o hyd, ond aeth yr arian yn brin a chodwyd corff yr eglwys yn llai. Mae dau fur o dŵr y groesfa yn sefyll 24 metr o uchder o hyd.[[cite:g04-cadw-talley]] Sefydlodd hefyd Lanllŷr, ar lan ddeheuol Aeron, tŷ i leianod Sistersaidd a merch-dŷ i Ystrad Fflur.[[cite:g04-lloyd-rhys]]",
-])
 
 ADD["The ambush at Coed Eulo"] = dict(en=[
     "## Owain’s camp",
@@ -332,29 +286,6 @@ ADD["The ambush at Coed Eulo"] = dict(en=[
     "Cododd Llywelyn ap Gruffudd y rhan fwyaf o’r hyn sy’n sefyll, y llenfuriau a’r tŵr crwn gorllewinol, wedi iddo ennill llawer o Sir y Fflint heddiw oddi ar Goron Lloegr yn 1257.[[cite:g04-coflein-ewloe,g04-cadw-ewloe]] Yn y rhyfel ag Edward I aeth i ddwylo’r Saeson, ac ni fu’n gadarnle byth wedyn.[[cite:g04-coflein-ewloe]] Saif mewn coed uwchben nant Gwepra, dan ofal Cadw, ac ers 2024 mae Cadw wedi’i alw’n Gastell Ewloe yn Saesneg hefyd.[[cite:g04-cadw-ewloe-lb,g04-cadw-ewloe,g04-cadw-names]]",
 ])
 
-ADD["Strata Florida"] = dict(en=[
-    "## The old monastery",
-    "The monks from Whitland first built beside the Afon Fflur, at the place still called Hen Fynachlog, the Old Monastery.[[cite:g06-dhi-strata]] The abbey was first founded by Robert fitz Stephen, an Anglo-Norman lord, and the Lord Rhys soon took over its patronage.[[cite:lp-strataflorida-coflein]] Their mother house at Whitland, Hendy-gwyn ar Daf, had been founded by Bernard, bishop of St Davids, with monks who came straight from Clairvaux in France.[[cite:lp-hendygwyn-coflein]] Its name may recall the famous Tŷ Gwyn ar Daf where King Hywel Dda’s assembly met, and where the Welsh laws were set down, probably about 945.[[cite:lp-hendygwyn-coflein,k3-hywel-dwb]]",
-    "## A new church",
-    "A great building programme was under way before 1200, and in 1201 the monks took possession of their new church. Through the thirteenth century the abbey stood firmly for the Welsh cause, and painted traces of false stonework still survive in the chapels of the transepts.[[cite:lp-strataflorida-coflein]] Some of its fourteenth-century floor tiles survive, among them the ‘Man with the Mirror’, a figure in a doublet and close-fitting hood reckoned to be a symbol of vanity. The richly decorated west doorway is its best-preserved feature, and the abbey is in the care of Cadw.[[cite:g07-cadw-strata-visit,g07-cadw-strata]] Five orders of shafts run unbroken round the arch of the doorway, bound at intervals by bands that end in scrolls.[[cite:g07-cadw-strata]]",
-    "## Sheep and granges",
-    "The white monks grew rich on great flocks of sheep, grazed with their cattle on the wide lands the Lord Rhys had given them.[[cite:g06-dhi-strata]] In the spring of 1188 Gerald of Wales and Archbishop Baldwin came here from Lampeter, where Abbot Seisyll of Strata Florida had preached with them, and they spent the night at the abbey. Seisyll went with them as far as North Wales.[[cite:g04-gerald-north]]",
-    "## After the princes",
-    "During the rising of Owain Glyndŵr royal troops occupied the abbey, and it was dissolved in 1539. The architect S. W. Williams of Rhayader dug out much of the site between 1887 and 1890.[[cite:g07-cadw-strata]] The poet Dafydd ap Gwilym is said to lie under a yew in the churchyard, with a memorial to him in the north transept, and sons and grandsons of the Lord Rhys were buried here between 1201 and 1275.[[cite:g07-cadw-strata-visit,g07-cadw-strata]]",
-    "## In Welsh poetry",
-    "Ystrad Fflur was the subject for the Chair at the National Eisteddfod of 1916 at Aberystwyth, and Hedd Wyn’s awdl on it came second, though one of the adjudicators wished to give him the Chair.[[cite:g04-bbc-1916,pm-hwyn-dwb]] The abbey kept the poetry and history of Wales alive in its books. The lost Latin chronicle of the princes, which lives on in the Welsh Brut y Tywysogion, was probably kept here,[[cite:nlw-chronicle]] and the Hendregadredd Manuscript, the anthology of the Poets of the Princes, was probably begun here after 1282.[[cite:nlw-hendregadredd]] In the middle of the fourteenth century five scribes, probably at Strata Florida, wrote the White Book of Rhydderch for Rhydderch ab Ieuan Llwyd.[[cite:nlw-white]]",
-], cy=[
-    "## Yr hen fynachlog",
-    "Adeiladodd y mynaich o Hendy-gwyn gyntaf wrth Afon Fflur, yn y lle a elwir o hyd yn Hen Fynachlog.[[cite:g06-dhi-strata]] Robert fitz Stephen, arglwydd Eingl-Normanaidd, a sefydlodd yr abaty gyntaf, a chymerodd yr Arglwydd Rhys ei nawdd drosodd yn fuan.[[cite:lp-strataflorida-coflein]] Sefydlwyd eu mam-dŷ yn Hendy-gwyn ar Daf gan Bernard, esgob Tyddewi, gyda mynaich a ddaeth yn syth o Clairvaux yn Ffrainc.[[cite:lp-hendygwyn-coflein]] Efallai fod ei enw yn cofio’r Tŷ Gwyn ar Daf enwog lle y cyfarfu cynulliad y Brenin Hywel Dda, a lle y gosodwyd cyfraith Cymru ar glawr, tua 945 yn ôl pob tebyg.[[cite:lp-hendygwyn-coflein,k3-hywel-dwb]]",
-    "## Eglwys newydd",
-    "Roedd rhaglen adeiladu fawr ar waith cyn 1200, ac yn 1201 cymerodd y mynaich feddiant o’u heglwys newydd. Drwy’r drydedd ganrif ar ddeg safodd yr abaty’n gadarn dros achos y Cymry, ac mae olion paent sy’n dynwared gwaith cerrig wedi goroesi yng nghapeli’r transeptau.[[cite:lp-strataflorida-coflein]] Mae rhai o’i deils llawr o’r bedwaredd ganrif ar ddeg wedi goroesi, yn eu plith ‘y Gŵr â’r Drych’, ffigur mewn dwbled a chwfl tyn y credir ei fod yn symbol o falchder. Y drws gorllewinol cyfoethog ei addurn yw’r rhan sydd wedi goroesi orau, ac mae’r abaty dan ofal Cadw.[[cite:g07-cadw-strata-visit,g07-cadw-strata]] Mae pum urdd o siafftiau’n rhedeg yn ddi-dor o gwmpas bwa’r drws, wedi’u rhwymo bob hyn a hyn gan fandiau sy’n gorffen mewn sgroliau.[[cite:g07-cadw-strata]]",
-    "## Defaid a maenorydd",
-    "Daeth y mynaich gwyn yn gyfoethog ar ddiadelloedd mawr o ddefaid, a borai gyda’u gwartheg ar y tiroedd eang a roddodd yr Arglwydd Rhys iddynt.[[cite:g06-dhi-strata]] Yng ngwanwyn 1188 daeth Gerallt Gymro a’r Archesgob Baldwin yma o Lanbedr Pont Steffan, lle buasai’r Abad Seisyll o Ystrad Fflur yn pregethu gyda hwy, a threuliasant y noson yn yr abaty. Aeth Seisyll gyda hwy hyd at Ogledd Cymru.[[cite:g04-gerald-north]]",
-    "## Wedi’r tywysogion",
-    "Yn ystod gwrthryfel Owain Glyndŵr meddiannwyd yr abaty gan filwyr y brenin, a diddymwyd ef yn 1539. Cloddiodd y pensaer S. W. Williams o Raeadr lawer o’r safle rhwng 1887 a 1890.[[cite:g07-cadw-strata]] Dywedir bod y bardd Dafydd ap Gwilym yn gorwedd dan ywen yn y fynwent, gyda chofeb iddo yn y transept gogleddol, a chladdwyd meibion ac wyrion yr Arglwydd Rhys yma rhwng 1201 a 1275.[[cite:g07-cadw-strata-visit,g07-cadw-strata]]",
-    "## Ym marddoniaeth Gymraeg",
-    "Ystrad Fflur oedd testun y Gadair yn Eisteddfod Genedlaethol 1916 yn Aberystwyth, a daeth awdl Hedd Wyn arno yn ail, er y dymunai un o’r beirniaid roi’r Gadair iddo.[[cite:g04-bbc-1916,pm-hwyn-dwb]] Cadwodd yr abaty farddoniaeth a hanes Cymru’n fyw yn ei lyfrau. Yma, yn ôl pob tebyg, y cedwid y cronicl Lladin coll am y tywysogion sy’n byw ym Mrut y Tywysogion Cymraeg,[[cite:nlw-chronicle]] ac yma, yn ôl pob tebyg, y dechreuwyd Llawysgrif Hendregadredd, blodeugerdd Beirdd y Tywysogion, wedi 1282.[[cite:nlw-hendregadredd]] Yng nghanol y bedwaredd ganrif ar ddeg ysgrifennodd pump o ysgrifwyr, yn Ystrad Fflur yn ôl pob tebyg, Lyfr Gwyn Rhydderch i Rydderch ab Ieuan Llwyd.[[cite:nlw-white]]",
-])
 
 CITES["k4-crogen-wiki"] = wp("Battle of Crogen", "Battle_of_Crogen",
     "In July 1163 several Welsh princes did homage to Henry II at Woodstock; in 1164 Henry began planning a campaign, mainly against Rhys ap Gruffudd, who had overrun much of Ceredigion; by autumn 1164 Owain Gwynedd was in open rising and wrote to Louis VII of France; early in 1165 Owain’s son Dafydd raided Tegeingl, and Henry came back from Normandy in May; his army at Shrewsbury held English troops and Continental mercenaries, and he advanced toward Oswestry and the Ceiriog valley; the Brut tells of ‘a few picked Welshmen’ who ‘manfully encountered’ the king’s army; Adwy’r Beddau, the Gap of the Graves, lies near Offa’s Dyke, where the dead were said to be buried in the ditch, and an account of 1697 said the graves could still be seen; the name ‘Battle of Crogen’ first appears in Thomas Pennant’s account of 1778; Henry’s army was driven back from the Berwyn within days by wind and rain that cut off its supplies; the Welsh annals say he waited at Chester for a fleet from Dublin, then gave up the campaign and went back to Anjou; the failure was a considerable humiliation for Henry; by 1166 Rhys and Owain were attacking the Marcher lands again; some historians argue that Henry’s reduced support for the Marcher lords after 1165 led them to seek lands in Ireland; a plaque stands at Castle Mill Bridge, Bronygarth, near Chirk.",
@@ -508,33 +439,6 @@ ADD["Madog sails west"] = dict(en=[
     "Yn 1805 gwnaeth Robert Southey y stori’n gerdd hir mewn dwy ran, Madoc in Wales a Madoc in Aztlan.[[cite:g04-southey-madoc]] Yn 1953 gosododd Daughters of the American Revolution yn Mobile farciwr i laniad Madog yn Fort Morgan ar Fae Mobile. Difrodwyd ef wedyn gan gorwynt a’i roi mewn stôr, ond yn 2007 fe’i rhoddwyd yn ôl iddynt, ac mae bellach yn sefyll ym mhencadlys eu cangen yn Mobile.[[cite:g04-eoa-madoc]] Mae mainc ar ffurf cwch ar lan y môr yn Llandrillo-yn-Rhos yn nodi’r fan lle dywedir i Fadog hwylio, ac mae’r plac wrth ei hochr yn dweud: ‘Prince Madoc sailed from here Aber-Kerrick-Gwynan 1170 AD and landed at Mobile (Bay), Alabama with his ships Gorn Gwynant and Pedr Sant.’[[cite:g04-dp-rhos]]",
 ])
 
-ADD["Owain Gwynedd dies"] = dict(en=[
-    "## The kingdom shared",
-    "After Owain’s death his sons shared Gwynedd: Maelgwn received Anglesey, and Iorwerth Arfon.[[cite:g04-dwb-maelgwnab,g04-dwb-iorwerth]] In 1174 Dafydd drove out all his rivals and for a brief season ruled the whole of Gwynedd, and that summer he married Emma, a half-sister of Henry II, who bore him a son and a daughter. In 1175 his brother Rhodri drove him across the Conwy, and Dafydd settled in the east, with a fine castle at Rhuddlan, where Gerald of Wales spent a night in the spring of 1188.[[cite:g04-dwb-dafyddab]] Rhodri held Anglesey and Arfon until 1190, and he died in 1195. He had married a daughter of the Lord Rhys, and he is said to lie at Holyhead.[[cite:g04-dwb-rhodri]]",
-    "## Hywel the poet",
-    "Within months Hywel the poet fell in battle against his half-brothers near Pentraeth in Anglesey, and he was buried at Bangor.[[cite:pm-hywel-dwb,g04-dwb-dafyddab]]",
-    "## Iorwerth and his son",
-    "Owain’s eldest son by his first wife, Iorwerth Drwyndwn, married Marared, daughter of Madog ap Maredudd of Powys, and their one son was Llywelyn, born in 1173. Iorwerth seems to have died about 1174, soon after his son was born.[[cite:g04-dwb-iorwerth,me-llew-dwb]]",
-    "## Angharad and Powys Fadog",
-    "Owain’s daughter Angharad married Gruffudd Maelor of Powys. Their son Madog ruled Powys north of the Rhaeadr and the Tanat from 1191 until his death in 1236, and the land came to be called Powys Fadog after him. He was buried at his own foundation of Valle Crucis, the last Cistercian abbey to be founded in Wales.[[cite:g04-dwb-madoggm]]",
-    "## The words of Gerald",
-    "Gerald of Wales wrote of Owain that ‘Owen was a man of more fluent speech than his contemporary princes, and was conspicuous for the good management of his territory’.[[cite:gerald-itin-owain]]",
-    "## Bangor",
-    "Bangor takes its name from the wattle fence, the bangor, that ringed Deiniol’s settlement, and it has been a cathedral city since the twelfth century.[[cite:g04-coflein-bangor]] Deiniol’s foundation, made about 525 and dedicated about 546, is the oldest cathedral foundation in Britain. Its present building goes back to the early twelfth century, and Owain’s father, Gruffudd ap Cynan, was buried there in 1137.[[cite:g04-coflein-bangorcath,k3-gcynan-dwb]] Bishop Thomas Skevington, between 1509 and 1533, built its nave and western bell tower, and George Gilbert Scott restored the eastern part from 1868 to 1880.[[cite:g04-coflein-bangorcath]] Owain’s brother Cadwaladr lies there too, and inside is the Mostyn Christ, a wooden figure of the late fifteenth century.[[cite:g04-dwb-cadwaladr,g04-coflein-bangorcath]]",
-], cy=[
-    "## Rhannu’r deyrnas",
-    "Wedi marw Owain rhannodd ei feibion Wynedd: cafodd Maelgwn Fôn, ac Iorwerth Arfon.[[cite:g04-dwb-maelgwnab,g04-dwb-iorwerth]] Yn 1174 gyrrodd Dafydd ei holl wrthwynebwyr allan a bod am gyfnod byr yn rheolwr Gwynedd gyfan, a’r haf hwnnw priododd Emma, hanner chwaer Harri II, a ganodd iddo fab a merch. Yn 1175 gyrrodd ei frawd Rhodri ef dros Gonwy, ac ymsefydlodd Dafydd yn y dwyrain, gyda chastell gwych yn Rhuddlan, lle treuliodd Gerallt Gymro noson yng ngwanwyn 1188.[[cite:g04-dwb-dafyddab]] Daliodd Rhodri Fôn ac Arfon hyd 1190, a bu farw yn 1195. Roedd wedi priodi un o ferched yr Arglwydd Rhys, a dywedir ei fod yn gorwedd yng Nghaergybi.[[cite:g04-dwb-rhodri]]",
-    "## Hywel y bardd",
-    "O fewn misoedd syrthiodd Hywel y bardd mewn brwydr yn erbyn ei hanner brodyr ger Pentraeth ym Môn, a’i gladdu ym Mangor.[[cite:pm-hywel-dwb,g04-dwb-dafyddab]]",
-    "## Iorwerth a’i fab",
-    "Priododd mab hynaf Owain o’i wraig gyntaf, Iorwerth Drwyndwn, â Marared, merch Madog ap Maredudd o Bowys, a’u hunig fab oedd Llywelyn, a anwyd yn 1173. Ymddengys i Iorwerth farw tua 1174, yn fuan wedi geni ei fab.[[cite:g04-dwb-iorwerth,me-llew-dwb]]",
-    "## Angharad a Phowys Fadog",
-    "Priododd Angharad, merch Owain, â Gruffudd Maelor o Bowys. Rheolodd eu mab Madog Bowys i’r gogledd o’r Rhaeadr a Thanat o 1191 hyd ei farw yn 1236, a daeth y wlad i’w galw’n Bowys Fadog ar ei ôl. Fe’i claddwyd yn ei sefydliad ei hun, Glyn y Groes, yr abaty Sistersaidd olaf i’w sefydlu yng Nghymru.[[cite:g04-dwb-madoggm]]",
-    "## Geiriau Gerallt",
-    "Ysgrifennodd Gerallt Gymro am Owain: ‘Roedd Owain yn ŵr huotlach ei ymadrodd na thywysogion ei oes, ac yn amlwg am lywodraethu ei diriogaeth yn dda’.[[cite:gerald-itin-owain]]",
-    "## Bangor",
-    "Daw enw Bangor o’r ffens blethwaith, y bangor, a amgylchynai anheddiad Deiniol, a bu’n ddinas eglwys gadeiriol ers y ddeuddegfed ganrif.[[cite:g04-coflein-bangor]] Sefydliad Deiniol, a wnaed tua 525 ac a gysegrwyd tua 546, yw’r sefydliad eglwys gadeiriol hynaf ym Mhrydain. Mae ei hadeilad presennol yn mynd yn ôl i ddechrau’r ddeuddegfed ganrif, a chladdwyd tad Owain, Gruffudd ap Cynan, yno yn 1137.[[cite:g04-coflein-bangorcath,k3-gcynan-dwb]] Rhwng 1509 a 1533 cododd yr Esgob Thomas Skevington gorff yr eglwys a’r tŵr clychau gorllewinol, ac adferodd George Gilbert Scott y rhan ddwyreiniol o 1868 i 1880.[[cite:g04-coflein-bangorcath]] Gorwedd Cadwaladr, brawd Owain, yno hefyd, ac y tu mewn mae Crist Mostyn, delw bren o ddiwedd y bymthegfed ganrif.[[cite:g04-dwb-cadwaladr,g04-coflein-bangorcath]]",
-])
 
 ADD["Justice of South Wales"] = dict(en=[
     "## Peace with the king",
@@ -826,77 +730,20 @@ ADD["Wales in Magna Carta"] = dict(en=[
     "Mae tair o benodau’r siarter, 56, 57 a 58, yn ymwneud â Chymru, ac mae Magna Carta McKechnie, a gyhoeddwyd yn Glasgow yn 1905, yn rhoi eu testun gyda chyfieithiad a sylwebaeth.[[cite:g05-lloyd-1215]]",
 ])
 
-ADD["The council at Aberdyfi"] = dict(en=[
-    "## A meeting place of princes",
-    "Aberdyfi stands on the northern edge of the Dyfi estuary, and a sandbank there still bears the name Traeth Maelgwn.[[cite:g05-countryfile-aberdovey]] Here in 1216 Llywelyn held a solemn assembly of ‘all of the Welsh princes and all the wise men of Gwynedd’.[[cite:g05-dwb-llew1]]",
-    "## The year of the council",
-    "In 1216 Llywelyn drove Gwenwynwyn out of southern Powys for good, and Gwenwynwyn’s lands stayed in Llywelyn’s hands to the end.[[cite:g05-dwb-llew1]] King John died that same year.[[cite:g05-dwb-joan]]",
-    "## Maelgwn ap Rhys",
-    "Maelgwn had held Ceredigion since 1199. He lost its northern commotes to Llywelyn in 1207, but came over to his side. He died at Llannerch Aeron late in 1230 and was buried at Strata Florida, and his son Maelgwn Fychan followed him.[[cite:pm-maelgwn-dwb]]",
-    "## Rhys Gryg",
-    "Rhys Gryg, ‘Rhys the Hoarse’, was also called Rhys Fychan, and the court poet Prydydd y Moch gives him both names. He was the fourth son of the Lord Rhys, by Gwenllian, daughter of Madog ap Maredudd of Powys. At Aberdyfi Llywelyn confirmed him in most of Cantref Mawr and Cantref Bychan, with the commotes of Cydweli and Carnwyllion, and Rhys fought under Llywelyn’s banner for the rest of his life.[[cite:g05-dwb-rhysgryg]]",
-    "## The seneschal",
-    "Ednyfed Fychan was seneschal, distain, of Gwynedd from about 1215 until his death in 1246, and his service to Llywelyn in peace and war was richly rewarded.[[cite:pm-ednyfed-dwb]] In 1223 he was one of Llywelyn’s six representatives on the commission of inquiry into lands in South Wales. A tradition first set down in the report of the commission on Henry VII’s ancestry tells that he won fame fighting Ranulf, earl of Chester, and cut off the heads of three Englishmen, which were afterwards borne on his arms.[[cite:g05-lloyd-rule]]",
-    "## After Aberdyfi",
-    "In 1217 Reginald de Braose made his peace with the king, and Llywelyn marched into his lands. The burgesses of Brecon gave hostages for a payment of 100 marks, Reginald himself surrendered Swansea, and the men of Haverfordwest gave twenty-four hostages as a pledge to submit or pay a fine of 1,000 marks.[[cite:g05-lloyd-1215]]",
-    "## The Bells of Aberdovey",
-    "Charles Dibdin wrote the song The Bells of Aberdovey for his opera Liberty Hall in 1785. Its words tell of the church bells of Cantre’r Gwaelod, the drowned land in Cardigan Bay, which are said to ring still on windless nights.[[cite:g05-countryfile-aberdovey]] In July 2011 a new bell, which rings as the tide rises, was hung beneath the jetty.[[cite:g05-bbc-aberdyfibell,g05-countryfile-aberdovey]]",
-    "## The port",
-    "Aberdyfi was once a working port, and today its harbour is a busy centre for sailing and water sports.[[cite:g05-visitwales-aberdyfi]] The Outward Bound Trust opened its very first centre in the village.[[cite:g05-countryfile-aberdovey]]",
-], cy=[
-    "## Man cyfarfod tywysogion",
-    "Saif Aberdyfi ar ymyl ogleddol aber Dyfi, ac mae banc tywod yno’n dwyn yr enw Traeth Maelgwn o hyd.[[cite:g05-countryfile-aberdovey]] Yma yn 1216 cynhaliodd Llywelyn gynulliad urddasol o ‘holl dywysogion Cymru a holl wŷr doeth Gwynedd’.[[cite:g05-dwb-llew1]]",
-    "## Blwyddyn y cyngor",
-    "Yn 1216 gyrrodd Llywelyn Wenwynwyn o dde Powys am byth, ac arhosodd tiroedd Gwenwynwyn yn nwylo Llywelyn hyd y diwedd.[[cite:g05-dwb-llew1]] Bu farw’r Brenin John yr un flwyddyn.[[cite:g05-dwb-joan]]",
-    "## Maelgwn ap Rhys",
-    "Roedd Maelgwn wedi dal Ceredigion ers 1199. Collodd ei chymydau gogleddol i Lywelyn yn 1207, ond daeth drosodd i’w ochr. Bu farw yn Llannerch Aeron yn hwyr yn 1230 a’i gladdu yn Ystrad Fflur, a’i ddilyn gan ei fab Maelgwn Fychan.[[cite:pm-maelgwn-dwb]]",
-    "## Rhys Gryg",
-    "Gelwid Rhys Gryg hefyd yn Rhys Fychan, ac mae’r bardd llys Prydydd y Moch yn rhoi’r ddau enw iddo. Ef oedd pedwerydd mab yr Arglwydd Rhys, o Wenllian, merch Madog ap Maredudd o Bowys. Yn Aberdyfi cadarnhaodd Llywelyn ef yn y rhan fwyaf o’r Cantref Mawr a’r Cantref Bychan, gyda chymydau Cydweli a Charnwyllion, a bu Rhys yn ymladd dan faner Llywelyn weddill ei oes.[[cite:g05-dwb-rhysgryg]]",
-    "## Y distain",
-    "Ednyfed Fychan oedd distain Gwynedd o tua 1215 hyd ei farw yn 1246, a chafodd wobr hael am ei wasanaeth i Lywelyn mewn heddwch a rhyfel.[[cite:pm-ednyfed-dwb]] Yn 1223 roedd yn un o chwe chynrychiolydd Llywelyn ar y comisiwn i holi am diroedd yn y De. Mae traddodiad a gofnodwyd gyntaf yn adroddiad y comisiwn ar dras Harri VII yn adrodd iddo ennill bri yn ymladd Ranulf, iarll Caer, a thorri pennau tri Sais, a ddygwyd wedyn ar ei arfau.[[cite:g05-lloyd-rule]]",
-    "## Wedi Aberdyfi",
-    "Yn 1217 gwnaeth Reginald de Braose ei heddwch â’r brenin, a gorymdeithiodd Llywelyn i’w diroedd. Rhoddodd bwrdeisiaid Aberhonddu wystlon am daliad o 100 marc, ildiodd Reginald ei hun Abertawe, a rhoddodd gwŷr Hwlffordd bedwar gwystl ar hugain yn addewid i ymostwng neu dalu dirwy o 1,000 marc.[[cite:g05-lloyd-1215]]",
-    "## Clychau Aberdyfi",
-    "Ysgrifennodd Charles Dibdin y gân The Bells of Aberdovey i’w opera Liberty Hall yn 1785. Mae ei geiriau’n sôn am glychau eglwysi Cantre’r Gwaelod, y tir a foddwyd ym Mae Ceredigion, y dywedir eu bod yn canu o hyd ar nosweithiau di-wynt.[[cite:g05-countryfile-aberdovey]] Ym mis Gorffennaf 2011 crogwyd cloch newydd, sy’n canu wrth i’r llanw godi, dan y lanfa.[[cite:g05-bbc-aberdyfibell,g05-countryfile-aberdovey]]",
-    "## Y porthladd",
-    "Bu Aberdyfi’n borthladd prysur, a heddiw mae’n ganolfan brysur i hwylio a chwaraeon dŵr.[[cite:g05-visitwales-aberdyfi]] Yn y pentref yr agorodd yr Outward Bound Trust ei chanolfan gyntaf un.[[cite:g05-countryfile-aberdovey]]",
-])
+# Five-minute read for the council at Aberdyfi (Ifan, 19 November 2026: Google quotes this page)
+_HW5_BJ = "https://historyofwales.cymru/en/library/brut-tywysogion-1201-1240"
+_HW5_BJ_CY = "https://historyofwales.cymru/cy/llyfrgell/brut-tywysogion-1201-1240"
+CITES["hw5-bj-1215"] = dict(short=("Brut y Tywysogion", "Brut y Tywysogion"), t="Brut y Tywysogion, the years 1215 and 1216 (Red Book of Hergest text, with John Williams ab Ithel’s translation of 1860)",
+    by=("this site’s library, from the Rolls Series edition, 1860", "llyfrgell y wefan hon, o argraffiad y Rolls Series, 1860"),
+    note=("On the march of December 1215 the castles of Swansea, Kidwelly, Carmarthen, Llansteffan, St Clears, Laugharne, Newport, Cardigan and Cilgerran were won, ‘and on that expedition there was gentle peace and fair winter weather, such as had never been seen or heard of before’ (‘a araf hedwch, a thegwch hinon y gayaf’); the chronicle calls the meeting at Aberdyfi ‘cyfran o tir’, a share of land, between Maelgwn ap Rhys, Rhys Gryg his brother, and Rhys and Owain the sons of Gruffudd ap Rhys.",
+          "Ar ymgyrch Rhagfyr 1215 enillwyd cestyll Abertawe, Cydweli, Caerfyrddin, Llansteffan, Sanclêr, Talacharn, Trefdraeth, Aberteifi a Chilgerran, ‘ac ar yr hynt honno y bu araf hedwch, a thegwch hinon y gayaf’, fel na welwyd erioed cynt; mae’r cronicl yn galw’r cyfarfod yn Aberdyfi yn ‘gyfran o tir’ rhwng Maelgwn ap Rhys, Rhys Gryg ei frawd, a Rhys ac Owain meibion Gruffudd ap Rhys."),
+    url=_HW5_BJ, url_cy=_HW5_BJ_CY)
+CITES["hw5-bj-1216"] = dict(short=("Brut y Tywysogion", "Brut y Tywysogion"), t="Brut y Tywysogion, the year 1216: Louis of France, King John and the princes",
+    by=("this site’s library, from the Rolls Series edition, 1860", "llyfrgell y wefan hon, o argraffiad y Rolls Series, 1860"),
+    note=("When Gwenwynwyn made peace with King John, Llywelyn ‘sent to him bishops and abbots and other men of great authority, bearing with them the letters and charters’ of their compact, and only when that availed nothing did he call most of the princes of Wales to him and enter Powys; Louis, eldest son of the king of France, came to England about Trinity Sunday, and John fled before his fleet; John came to Hereford and summoned the princes of Wales to make peace with him, ‘and when that did not avail him anything’ he burned Hay and Radnor and then Oswestry.",
+          "Pan wnaeth Gwenwynwyn heddwch â’r Brenin John, anfonodd Llywelyn ato ‘esgyb ac abadeu, a gwyr ereill mawr y hawdurdawt’ gyda llythyrau a siarteri eu cytundeb, a dim ond pan fethodd hynny y galwodd y rhan fwyaf o dywysogion Cymru ato a mynd i Bowys; daeth Lowys, mab hynaf brenin Ffrainc, i Loegr tua Sul y Drindod, a ffodd John o flaen ei lynges; daeth John i Henffordd a gwysio tywysogion Cymru i wneud heddwch ag ef, a phan na thyciodd hynny llosgodd y Gelli a Maesyfed ac yna Groesoswallt."),
+    url=_HW5_BJ, url_cy=_HW5_BJ_CY)
 
-ADD["Llywelyn Fawr supreme"] = dict(en=[
-    "## The men behind the treaty",
-    "Ednyfed Fychan, who had followed Gwyn ab Ednywain as seneschal about 1215, first appears in the records in connection with the Peace of Worcester in 1218, and from then on he takes first place among Llywelyn’s counsellors and envoys.[[cite:g05-lloyd-rule]]",
-    "## Wyrion Eden",
-    "For his service Llywelyn gave Ednyfed lands in Anglesey, Nantconwy, Arllechwedd Uchaf and Creuddyn. He also freed all the descendants of Ednyfed’s grandfather from every due but service in war, a tenure known as that of Wyrion Eden.[[cite:pm-ednyfed-dwb]]",
-    "## An heir agreed",
-    "In 1220 Henry III’s government gave its sanction to Llywelyn’s son Dafydd as his heir, and in 1222 Pope Honorius III added his support.[[cite:g05-dwb-dafydd1]]",
-    "## Castles of stone",
-    "Llywelyn built castles of stone to hold Gwynedd. He began Castell y Bere in 1221 to guard the southern edge of his lands, and with Dolwyddelan and Dolbadarn it held the main roads through Snowdonia. He built Criccieth, most likely in the 1230s, as the centre of the commote of Eifionydd.[[cite:lp-ybere-coflein,lp-dolbadarn-coflein,lp-cricieth-coflein]] At the Bere the way in was guarded by ditches and two gate-towers, each with its own drawbridge and portcullis, and among its towers are two long D-shaped towers of a kind found in Welsh castles.[[cite:lp-ybere-coflein]] Criccieth stands on a lone crag washed by the sea.[[cite:lp-cricieth-coflein]] In the spring of 1404 Owain Glyndŵr took it, and it was destroyed and never rebuilt.[[cite:gl-ogs-1404,lp-cricieth-coflein]] Dolwyddelan began as a squat stone keep on a rocky outcrop above the Lledr valley, and its keep is still entered at first-floor level by a flight of stone steps.[[cite:ct-coflein-dolwyddelan,g05-cadw-dolwyddelan]]",
-    "## Against the Marshal",
-    "In 1220 Llywelyn fought William Marshal. He destroyed the castles of Narberth and Wiston and burned Haverfordwest, and agreed to give up an attack on Pembroke for £100. Early in 1223 he took the castles of Kinnerley and Whittington in Shropshire.[[cite:g05-lloyd-1220]]",
-    "## The campaign of 1231",
-    "In 1231 he burned the new settlement at Montgomery, Radnor, Hay and Brecon, razed Neath, took Kidwelly, and won Cardigan back. Henry III came with an army and spent the summer building a stone castle at Painscastle, but did little to humble him.[[cite:g05-lloyd-1220]]",
-    "## The Peace of Middle",
-    "On 21 June 1234 the Peace of Middle gave a truce of two years, and Llywelyn kept Cardigan and Builth. The truce was renewed every year until his death.[[cite:g05-lloyd-1220]]",
-    "## From north Wales to Aberffraw",
-    "Until the spring of 1230 his official style had been princeps Norwalliae, prince of north Wales.[[cite:g05-lloyd-rule]] Aberffraw, in his new title, was one of the three royal seats of Wales named by Gerald of Wales, with ‘Dinevor, in South Wales’ and ‘Pengwern, in Powys’.[[cite:gerald-desc-4]]",
-], cy=[
-    "## Y gwŷr y tu ôl i’r cytundeb",
-    "Mae Ednyfed Fychan, a ddilynodd Wyn ab Ednywain yn ddistain tua 1215, yn ymddangos gyntaf yn y cofnodion yng nghyswllt Heddwch Caerwrangon yn 1218, ac o hynny ymlaen mae ar flaen cynghorwyr a chenhadon Llywelyn.[[cite:g05-lloyd-rule]]",
-    "## Wyrion Eden",
-    "Am ei wasanaeth rhoddodd Llywelyn diroedd i Ednyfed ym Môn, Nantconwy, Arllechwedd Uchaf a’r Creuddyn. Rhyddhaodd hefyd holl ddisgynyddion taid Ednyfed o bob dyletswydd ond gwasanaeth mewn rhyfel, y ddaliadaeth a elwir yn eiddo Wyrion Eden.[[cite:pm-ednyfed-dwb]]",
-    "## Cytuno ar etifedd",
-    "Yn 1220 cymeradwyodd llywodraeth Harri III Ddafydd, mab Llywelyn, yn etifedd iddo, ac yn 1222 ychwanegodd y Pab Honorius III ei gefnogaeth.[[cite:g05-dwb-dafydd1]]",
-    "## Cestyll o garreg",
-    "Cododd Llywelyn gestyll o garreg i ddal Gwynedd. Dechreuodd Gastell y Bere yn 1221 i warchod ymyl deheuol ei diroedd, a chyda Dolwyddelan a Dolbadarn daliai brif ffyrdd Eryri. Cododd Gricieth, yn y 1230au yn fwyaf tebygol, yn ganolfan i gwmwd Eifionydd.[[cite:lp-ybere-coflein,lp-dolbadarn-coflein,lp-cricieth-coflein]] Yn y Bere gwarchodid y fynedfa gan ffosydd a dau dŵr porth, pob un â’i bont godi a’i borthcwlis ei hun, ac ymhlith ei dyrau mae dau dŵr hir ar ffurf D o fath a geir mewn cestyll Cymreig.[[cite:lp-ybere-coflein]] Saif Cricieth ar graig unig a olchir gan y môr.[[cite:lp-cricieth-coflein]] Yng ngwanwyn 1404 cipiodd Owain Glyndŵr ef, ac fe’i dinistriwyd ac ni chafodd ei ailgodi.[[cite:gl-ogs-1404,lp-cricieth-coflein]] Gorthwr carreg isel ar frigiad creigiog uwchben dyffryn Lledr oedd Dolwyddelan ar y dechrau, ac eir i’w orthwr o hyd ar lefel y llawr cyntaf ar hyd grisiau carreg.[[cite:ct-coflein-dolwyddelan,g05-cadw-dolwyddelan]]",
-    "## Yn erbyn y Marshal",
-    "Yn 1220 ymladdodd Llywelyn yn erbyn William Marshal. Dinistriodd gestyll Arberth a Chas-wis a llosgi Hwlffordd, a chytuno i beidio ag ymosod ar Benfro am £100. Yn gynnar yn 1223 cipiodd gestyll Kinnerley a Whittington yn Swydd Amwythig.[[cite:g05-lloyd-1220]]",
-    "## Ymgyrch 1231",
-    "Yn 1231 llosgodd yr anheddiad newydd yn Nhrefaldwyn, Maesyfed, Y Gelli ac Aberhonddu, chwalu Castell-nedd, cipio Cydweli, ac ennill Aberteifi yn ôl. Daeth Harri III â byddin a threulio’r haf yn codi castell carreg yng Nghastell Paen, ond ni wnaeth fawr i’w ddarostwng.[[cite:g05-lloyd-1220]]",
-    "## Heddwch Middle",
-    "Ar 21 Mehefin 1234 rhoddodd Heddwch Middle gadoediad o ddwy flynedd, a chadwodd Llywelyn Aberteifi a Buellt. Adnewyddwyd y cadoediad bob blwyddyn hyd ei farw.[[cite:g05-lloyd-1220]]",
-    "## O ogledd Cymru i Aberffraw",
-    "Hyd wanwyn 1230 ei deitl swyddogol oedd princeps Norwalliae, tywysog gogledd Cymru.[[cite:g05-lloyd-rule]] Roedd Aberffraw, yn ei deitl newydd, yn un o dair sedd frenhinol Cymru a enwyd gan Gerallt Gymro, gyda Dinefwr yn y De a Phengwern ym Mhowys.[[cite:gerald-desc-4]]",
-])
 
 ADD["Llywelyn Fawr dies"] = dict(en=[
     "## His last years",
@@ -1085,6 +932,8 @@ ADD["Victory at Bryn Derwin"] = dict(en=[
     "Owain spent many years in confinement, probably in the round tower at Dolbadarn.[[cite:g05-dwb-owaingoch,g05-coflein-dolbadarn]] After the war of 1277 Llywelyn released him and made him lord over part of Llŷn, and he is thought to have died before 1282.[[cite:g05-dwb-owaingoch]]",
     "## Dolbadarn",
     "At the foot of the Llanberis Pass, at the tip of Llyn Padarn, stands Dolbadarn, one of the castles Llywelyn the Great began to guard the passes into Eryri. It controlled the main road through the pass and the cattle pastures around it, and its round keep, added in the 1230s, had a door guarded, unusually, by a portcullis.[[cite:g05-coflein-dolbadarn]] Many artists painted it, Turner among them. In 1284 some of its timber was taken to Caernarfon for Edward I’s new castle there.[[cite:g05-cadw-dolbadarn]]",
+    "-> battle-bryn-derwin.html | The battle of Bryn Derwin in full",
+    "-> place-dolbadarn.html | Castell Dolbadarn",
 ], cy=[
     "## Pedwar brawd",
     "Llywelyn oedd ail fab Gruffudd ap Llywelyn a Senena. Owain Goch oedd yr hynaf, ac roedd Dafydd a Rhodri yn iau.[[cite:g05-dwb-llew2,g05-dwb-owaingoch,g05-dwb-dafydd3]] Fe geir Llywelyn gyntaf yn 1245 ymhlith y gwŷr blaenllaw o gwmpas ei ewythr Dafydd, efallai fel ei etifedd dewisedig, ac fe’i gelwir weithiau’n Llywelyn II.[[cite:g05-dwb-llew2]] Roedd gan y brodyr chwaer, Gwladus, a briododd Rhys ap Rhys Mechyll.[[cite:pm-gllew-dwb]]",
@@ -1102,6 +951,8 @@ ADD["Victory at Bryn Derwin"] = dict(en=[
     "Bu Owain yn hir dan glo, yn y tŵr crwn yn Nolbadarn yn ôl pob tebyg.[[cite:g05-dwb-owaingoch,g05-coflein-dolbadarn]] Wedi rhyfel 1277 rhyddhaodd Llywelyn ef a’i wneud yn arglwydd ar ran o Lŷn, a thybir iddo farw cyn 1282.[[cite:g05-dwb-owaingoch]]",
     "## Dolbadarn",
     "Wrth droed Bwlch Llanberis, ym mhen Llyn Padarn, saif Dolbadarn, un o’r cestyll a ddechreuodd Llywelyn Fawr i warchod y bylchau i Eryri. Rheolai’r brif ffordd drwy’r bwlch a’r porfeydd gwartheg o’i gwmpas, ac roedd porthcwlis, yn anarferol, yn gwarchod drws ei orthwr crwn, a ychwanegwyd yn yr 1230au.[[cite:g05-coflein-dolbadarn]] Fe’i peintiwyd gan lawer o artistiaid, Turner yn eu plith. Yn 1284 aed â pheth o’i goed i Gaernarfon i gastell newydd Edward I yno.[[cite:g05-cadw-dolbadarn]]",
+    "-> battle-bryn-derwin.html | Brwydr Bryn Derwin yn llawn",
+    "-> place-dolbadarn.html | Castell Dolbadarn",
 ])
 
 ADD["Victory at Cadfan"] = dict(en=[
@@ -1278,41 +1129,6 @@ ADD["Treaty of Montgomery"] = dict(en=[
     "Ers dyfodiad y Normaniaid ni chyrhaeddodd unrhyw dywysog Cymreig y fath uchder o awdurdod, a dilynodd naw mlynedd o rym diwrthwynebiad.[[cite:g05-lloyd-1267]] Safodd y cytundeb hyd 1277, pan gymerodd Cytundeb Aberconwy ei le.[[cite:g05-lloyd-1277]]",
 ])
 
-ADD["Treaty of Aberconwy"] = dict(en=[
-    "## The road to war",
-    "In 1274 Llywelyn’s brother Dafydd and Gruffydd ap Gwenwynwyn of Powys went to England, where the king sheltered them. In September 1275 Edward came to Chester and summoned Llywelyn to do homage there, and the prince did not go; he would do homage, he said, if a safe place were offered.[[cite:g05-lloyd-1277]]",
-    "## Armies from every side",
-    "From November 1276 the king’s forces worked out of Chester, Montgomery and Carmarthen. In the summer Edward himself moved from Chester along the coast road, building strongholds at Flint and Rhuddlan as he went, while a fleet from the Cinque Ports beset Anglesey and burned its harvest.[[cite:g05-lloyd-1277]]",
-    "## Dolforwyn besieged",
-    "In 1277 Roger Mortimer laid siege to the prince’s new castle of Dolforwyn, and took it after two weeks.[[cite:g02-cadw-dolforwyn]] Within its walls stood an aisled hall and a room with two round ovens, and its contents were listed in an inventory of 1321–2.[[cite:g05-cadw-dolforwyn]]",
-    "## Weighing up Gwynedd",
-    "At one stage of the war it was proposed to make Dafydd and Owain Goch princes of Gwynedd in Llywelyn’s place. In the end Llywelyn kept both his title and his heartland.[[cite:g05-lloyd-1277]]",
-    "## The terms in full",
-    "Peace was made on 7 November 1277. Llywelyn kept his title and Gwynedd west of the Conwy, with the homage of five Welsh lords, but he lost the Perfeddwlad. The king gave Dafydd Rhufoniog and Dyffryn Clwyd, with the lordship of Hope, and soon afterwards Edward let go the yearly payment of 1,000 marks for Anglesey.[[cite:g05-lloyd-1277]] After the war Llywelyn set his brother Owain Goch free and made him lord over part of Llŷn, and Owain is thought to have died before 1282.[[cite:g05-dwb-owaingoch]]",
-    "## Christmas in London",
-    "At Christmas 1277 Llywelyn did homage to Edward in London.[[cite:g05-dwb-eleanor]] After that Christmas Eleanor de Montfort, his bride, was set free, and she went home to Wales with him.[[cite:pm-eleanor-dwb]]",
-    "## The abbey by the river",
-    "The treaty takes its name from Aberconwy, where Llywelyn sealed it at the Cistercian abbey. His grandfather Llywelyn the Great had taken the habit there shortly before his death and was buried there, and his uncle Dafydd was buried there in 1246. In 1283 Edward I quartered at the abbey, and about 1283–4 he made the monks move to Maenan, some seven miles away.[[cite:g05-monwales-aberconwy]]",
-    "## A builder from Savoy",
-    "After the war Edward began a new castle at Rhuddlan in 1277, with Master James of St George as chief master mason, and town and castle were moved and newly planned together.[[cite:g05-cadw-rhuddlan]] Before coming to Wales Master James had served Philip of Savoy.[[cite:g05-cadw-beaumaris]] Flint, begun the same year, was one of the first of Edward’s castles in Wales.[[cite:g05-cadw-flint-more]]",
-], cy=[
-    "## Y ffordd i ryfel",
-    "Yn 1274 aeth Dafydd, brawd Llywelyn, a Gruffudd ap Gwenwynwyn o Bowys i Loegr, lle cawsant loches gan y brenin. Ym Medi 1275 daeth Edward i Gaer a galw Llywelyn i wneud gwrogaeth yno, ac nid aeth y tywysog; byddai’n gwneud gwrogaeth, meddai, pe cynigid lle diogel iddo.[[cite:g05-lloyd-1277]]",
-    "## Byddinoedd o bob tu",
-    "O Dachwedd 1276 bu lluoedd y brenin yn gweithio o Gaer, Trefaldwyn a Chaerfyrddin. Yn yr haf symudodd Edward ei hun o Gaer ar hyd ffordd yr arfordir, gan godi amddiffynfeydd yn y Fflint a Rhuddlan ar ei ffordd, tra gwarchaeodd llynges o’r Pum Porthladd ar Fôn a llosgi ei chynhaeaf.[[cite:g05-lloyd-1277]]",
-    "## Gwarchae ar Ddolforwyn",
-    "Yn 1277 gwarchaeodd Roger Mortimer ar gastell newydd y tywysog yn Nolforwyn, a’i gipio ymhen pythefnos.[[cite:g02-cadw-dolforwyn]] O fewn ei furiau safai neuadd ag eiliau ac ystafell â dwy ffwrn gron, a rhestrwyd ei gynnwys mewn rhestr o 1321–2.[[cite:g05-cadw-dolforwyn]]",
-    "## Pwyso a mesur Gwynedd",
-    "Ar un adeg yn y rhyfel cynigiwyd gwneud Dafydd ac Owain Goch yn dywysogion Gwynedd yn lle Llywelyn. Yn y diwedd cadwodd Llywelyn ei deitl a’i gadarnle.[[cite:g05-lloyd-1277]]",
-    "## Y telerau’n llawn",
-    "Gwnaed heddwch ar 7 Tachwedd 1277. Cadwodd Llywelyn ei deitl a Gwynedd i’r gorllewin o Gonwy, gyda gwrogaeth pum arglwydd o Gymru, ond collodd y Berfeddwlad. Rhoddodd y brenin Rufoniog a Dyffryn Clwyd i Ddafydd, gydag arglwyddiaeth yr Hob, ac yn fuan wedyn rhoddodd Edward y gorau i’r tâl blynyddol o 1,000 o farciau am Fôn.[[cite:g05-lloyd-1277]] Wedi’r rhyfel rhyddhaodd Llywelyn ei frawd Owain Goch a’i wneud yn arglwydd ar ran o Lŷn, a thybir i Owain farw cyn 1282.[[cite:g05-dwb-owaingoch]]",
-    "## Nadolig yn Llundain",
-    "Adeg Nadolig 1277 gwnaeth Llywelyn wrogaeth i Edward yn Llundain.[[cite:g05-dwb-eleanor]] Wedi’r Nadolig hwnnw rhyddhawyd Eleanor de Montfort, ei briod, ac aeth adref i Gymru gydag ef.[[cite:pm-eleanor-dwb]]",
-    "## Yr abaty wrth yr afon",
-    "Mae’r cytundeb yn cael ei enw o Aberconwy, lle seliodd Llywelyn ef yn yr abaty Sistersaidd. Roedd ei daid Llywelyn Fawr wedi cymryd abid yno ychydig cyn ei farw ac wedi ei gladdu yno, a chladdwyd ei ewythr Dafydd yno yn 1246. Yn 1283 lletyodd Edward I yn yr abaty, a thua 1283–4 gorfododd y mynaich i symud i Faenan, tua saith milltir i ffwrdd.[[cite:g05-monwales-aberconwy]]",
-    "## Adeiladydd o Safwy",
-    "Wedi’r rhyfel dechreuodd Edward gastell newydd yn Rhuddlan yn 1277, gyda Meistr James o St George yn brif saer maen, a symudwyd y dref a’r castell a’u cynllunio o’r newydd gyda’i gilydd.[[cite:g05-cadw-rhuddlan]] Cyn dod i Gymru roedd Meistr James wedi gwasanaethu Philip o Safwy.[[cite:g05-cadw-beaumaris]] Roedd y Fflint, a ddechreuwyd yr un flwyddyn, yn un o gestyll cyntaf Edward yng Nghymru.[[cite:g05-cadw-flint-more]]",
-])
 
 ADD["Llywelyn marries Eleanor"] = dict(en=[
     "## A daughter of Montfort",
@@ -1388,7 +1204,7 @@ ADD["The war of 1282 begins"] = dict(en=[
     "## Hawarden",
     "On the dark and stormy night of Palm Sunday Dafydd took Hawarden Castle by surprise and carried off Roger de Clifford, justiciar of Chester, as his prisoner. The Welsh once called the place ‘Pennard Halawg’, and in the Norman survey it appears as ‘Haordine’, from which its English name comes.[[cite:g05-lewis-hawarden]] In the week that followed, the chieftains of the south attacked the royal castles of Aberystwyth, Llandovery and Carreg Cennen.[[cite:g05-lloyd-1282]]",
     "## The prince’s brother",
-    "Dafydd was the third son of Gruffudd ap Llywelyn and Senena, and a grandson of Llywelyn Fawr. In 1241 he and his younger brother Rhodri were handed to Henry III as hostages, and by 1252 he was lord of Cymydmaen in the far west of Gwynedd. After the war of 1277 he was given lands of the crown in north-east Wales, with properties in Cheshire and elsewhere in England through his marriage to Elizabeth Ferrers, of the family of the earls of Derby and a distant kinswoman of the king.[[cite:g05-dwb-dafydd3,g05-dwb-llew2]]",
+    "Dafydd was the third son of Gruffudd ap Llywelyn and Senena, and a grandson of Llywelyn Fawr. In 1241 he and his younger brother Rhodri were handed to Henry III as hostages, and by 1252 he was lord of Cymydmaen in the far west of Gwynedd. After the war of 1277 he was given lands of the crown in north-east Wales (Clwyd), with properties in Cheshire and elsewhere in England through his marriage to Elizabeth Ferrers, of the family of the earls of Derby and a distant kinswoman of the king.[[cite:g05-dwb-dafydd3,g05-dwb-llew2]]",
     "## Edward’s answer",
     "Edward answered as he had in 1277. A force of knights was sent to clear the way, the king came to north Wales himself, and with the sailors of the Cinque Ports he set about conquering Anglesey. In the south a force was led by the Earl of Gloucester.[[cite:g05-lloyd-1282]]",
     "## Victory at Llandeilo",
@@ -1403,7 +1219,7 @@ ADD["The war of 1282 begins"] = dict(en=[
     "## Penarlâg",
     "Ar noson dywyll a stormus Sul y Blodau cipiodd Dafydd Gastell Penarlâg yn ddirybudd a dwyn Roger de Clifford, ustus Caer, ymaith yn garcharor. Galwai’r Cymry’r lle gynt yn ‘Pennard Halawg’, ac yn arolwg y Normaniaid mae’n ymddangos fel ‘Haordine’, sy’n rhoi ei enw Saesneg iddo.[[cite:g05-lewis-hawarden]] Yn yr wythnos wedyn ymosododd penaethiaid y de ar gestyll y brenin yn Aberystwyth, Llanymddyfri a Charreg Cennen.[[cite:g05-lloyd-1282]]",
     "## Brawd y tywysog",
-    "Dafydd oedd trydydd mab Gruffudd ap Llywelyn a Senena, ac ŵyr i Lywelyn Fawr. Yn 1241 rhoddwyd ef a’i frawd iau Rhodri i Harri III yn wystlon, ac erbyn 1252 roedd yn arglwydd Cymydmaen yng ngorllewin eithaf Gwynedd. Wedi rhyfel 1277 cafodd diroedd y goron yng ngogledd-ddwyrain Cymru, gydag eiddo yn Swydd Gaer ac mewn mannau eraill yn Lloegr drwy ei briodas ag Elizabeth Ferrers, o deulu ieirll Derby a châr pell i’r brenin.[[cite:g05-dwb-dafydd3,g05-dwb-llew2]]",
+    "Dafydd oedd trydydd mab Gruffudd ap Llywelyn a Senena, ac ŵyr i Lywelyn Fawr. Yn 1241 rhoddwyd ef a’i frawd iau Rhodri i Harri III yn wystlon, ac erbyn 1252 roedd yn arglwydd Cymydmaen yng ngorllewin eithaf Gwynedd. Wedi rhyfel 1277 cafodd diroedd y goron yng ngogledd-ddwyrain Cymru (Clwyd), gydag eiddo yn Swydd Gaer ac mewn mannau eraill yn Lloegr drwy ei briodas ag Elizabeth Ferrers, o deulu ieirll Derby a châr pell i’r brenin.[[cite:g05-dwb-dafydd3,g05-dwb-llew2]]",
     "## Ateb Edward",
     "Atebodd Edward fel y gwnaethai yn 1277. Anfonwyd llu o farchogion i glirio’r ffordd, daeth y brenin i’r gogledd ei hun, ac â morwyr y Pum Porthladd aeth ati i oresgyn Môn. Yn y de arweiniwyd llu gan Iarll Caerloyw.[[cite:g05-lloyd-1282]]",
     "## Buddugoliaeth Llandeilo",
@@ -1500,70 +1316,4 @@ ADD["The elegy for Llywelyn"] = dict(en=[
     "Golygodd Rhian M. Andrews ei gerddi yn Gwaith Bleddyn Fardd a beirdd eraill ail hanner y drydedd ganrif ar ddeg, a gyhoeddwyd yng Nghaerdydd yn 1996.[[cite:k4-elegy-nation]] Ysgrifennodd Lloyd mai i genhedlaeth bell y perthynai gweld na fu byw’r Tywysog olaf yn ofer, ond iddo, drwy waith ei fywyd, helpu i adeiladu’n gadarn wead parhaol cenedligrwydd Cymru.[[cite:bt-irfon-lloyd]]",
 ])
 
-ADD["Edward’s ring of iron"] = dict(en=[
-    "## Flint and Rhuddlan",
-    "Flint, begun in 1277, was one of the first castles Edward built in Wales, and there his ‘Iron Ring’ of fortresses across north Wales began.[[cite:g05-cadw-flint-more]] At Rhuddlan town and castle were planned afresh together, and the castle was built from 1277 to the mid 1280s, with James of St George as chief mason. Its inner ward is a lozenge, with gatehouses of two towers at its east and west angles.[[cite:g05-cadw-rhuddlan]] Rhuddlan had been a stronghold of the Welsh king Gruffudd ap Llywelyn, and in 1073 a Norman castle was built on its site.[[cite:g11-lloyd-north]]",
-    "## Master James",
-    "Master James came from Savoy, where he had served Philip of Savoy and designed for him the fortress palace of Saint-Georges-d’Espéranche.[[cite:g05-cadw-beaumaris]] He was Edward’s chief military engineer, ‘the greatest military architect of the age’.[[cite:g05-cadw-harlech,mc-castles-unesco]] As master of the king’s works in Wales he worked on Harlech, Conwy and Caernarfon, and probably on Beaumaris too.[[cite:g05-cadw-beaumaris]]",
-    "## Harlech",
-    "When work on Harlech began in May 1283, the sea reached the foot of its cliffs.[[cite:lp-harlech-coflein]] Harlech was built mainly between 1283 and 1289, at a recorded cost of about £9,500. At the foot of its rock the Gate-next-the-Sea let supplies be landed by ship, and a walled track, the Way from the Sea, climbed to the castle. Master James himself was made its first constable in 1290, on a salary of 100 marks a year.[[cite:g05-cadw-harlech]]",
-    "## Conwy and the abbey of the princes",
-    "At Conwy stood the abbey of Aberconwy, where Llywelyn ab Iorwerth and his son Dafydd were buried and where the Treaty of Aberconwy had been sealed. Edward quartered at the abbey in the spring of 1283, and about 1283–4 he made the monks move to Maenan, some seven miles away.[[cite:g05-monwales-aberconwy]] Castle and town were built as a single whole, and the castle was finished in 1287 after a little over four years.[[cite:lp-conwy-coflein]]",
-    "## Caernarfon and Macsen",
-    "Caernarfon stands near the Roman fort of Segontium, founded in AD 77, which appears in the Dream of Macsen Wledig, and the banded stone of the castle’s towers recalls the walls of Constantinople, a play on that Dream.[[cite:lp-caernarfon-coflein]] Edward and Queen Eleanor first came to Caernarfon in the summer of 1283, and on 25 April 1284 their son Edward, later Edward II, was born there.[[cite:g05-cadw-caernarfon-more]]",
-    "## Timbers from Dolbadarn",
-    "In 1284 some of the timber of Llywelyn Fawr’s castle of Dolbadarn was taken to Caernarfon for Edward’s new castle there.[[cite:g05-cadw-dolbadarn]]",
-    "## Beaumaris, the fair marsh",
-    "Beaumaris was built on the ‘beau mareys’, the ‘beautiful marsh’, beside the Menai, and it was begun in 1295, the last of Edward’s castles in Wales.[[cite:g05-cadw-beaumaris-visit,g05-cadw-beaumaris]] Edward moved the unwilling burgesses of Llan-faes to Rhosyr, so that his new town could take their trade.[[cite:g05-gat-llanfaes]] For lack of money and with trouble in Scotland the work had petered out by the 1320s, and the castle was never finished.[[cite:g05-cadw-beaumaris-visit]]",
-    "## Under the Statute",
-    "The Statute of Wales was enacted at Rhuddlan on the Sunday in Mid-Lent, 1284. Under it land was still shared equally among sons, as it always had been, and personal actions were still tried by Welsh law, though criminal cases followed English law.[[cite:g05-bowen-statutes]] It created the shires of Flint, Caernarfon, Anglesey, Merioneth, Cardigan and Carmarthen, and the system it set up lasted until 1536.[[cite:g05-cadw-rhuddlan-more]]",
-], cy=[
-    "## Y Fflint a Rhuddlan",
-    "Roedd y Fflint, a ddechreuwyd yn 1277, yn un o’r cestyll cyntaf a gododd Edward yng Nghymru, ac yno y dechreuodd ei ‘Gylch Haearn’ o gaerau ar draws y gogledd.[[cite:g05-cadw-flint-more]] Yn Rhuddlan cynlluniwyd y dref a’r castell o’r newydd gyda’i gilydd, a chodwyd y castell o 1277 hyd ganol yr 1280au, gyda James o St George yn brif saer maen. Mae ei ward fewnol ar ffurf losin, gyda phyrth dau dŵr yn ei honglau dwyreiniol a gorllewinol.[[cite:g05-cadw-rhuddlan]] Bu Rhuddlan yn gadarnle i’r brenin Cymreig Gruffudd ap Llywelyn, ac yn 1073 codwyd castell Normanaidd ar ei safle.[[cite:g11-lloyd-north]]",
-    "## Meistr James",
-    "Daeth Meistr James o Safwy, lle bu yng ngwasanaeth Philip o Safwy gan gynllunio iddo balas caerog Saint-Georges-d’Espéranche.[[cite:g05-cadw-beaumaris]] Ef oedd prif beiriannydd milwrol Edward, ‘pensaer milwrol mwyaf yr oes’.[[cite:g05-cadw-harlech,mc-castles-unesco]] Fel meistr gwaith y brenin yng Nghymru bu’n gweithio ar Harlech, Conwy a Chaernarfon, ac yn ôl pob tebyg ar Fiwmares hefyd.[[cite:g05-cadw-beaumaris]]",
-    "## Harlech",
-    "Pan ddechreuwyd y gwaith ar Harlech ym Mai 1283, cyrhaeddai’r môr droed y clogwyni.[[cite:lp-harlech-coflein]] Codwyd Harlech yn bennaf rhwng 1283 a 1289, am gost gofnodedig o tua £9,500. Wrth droed ei graig roedd Porth-nesaf-at-y-Môr yn gadael i gyflenwadau gael eu glanio o longau, a dringai llwybr muriog, y Ffordd o’r Môr, at y castell. Gwnaed Meistr James ei hun yn gwnstabl cyntaf iddo yn 1290, ar gyflog o 100 marc y flwyddyn.[[cite:g05-cadw-harlech]]",
-    "## Conwy ac abaty’r tywysogion",
-    "Yng Nghonwy safai abaty Aberconwy, lle claddwyd Llywelyn ab Iorwerth a’i fab Dafydd a lle seliwyd Cytundeb Aberconwy. Arhosodd Edward yn yr abaty yng ngwanwyn 1283, a thua 1283–4 gorfododd y mynachod i symud i Faenan, ryw saith milltir i ffwrdd.[[cite:g05-monwales-aberconwy]] Codwyd y dref a’r castell fel un cyfanwaith, a gorffennwyd y castell yn 1287 wedi ychydig dros bedair blynedd.[[cite:lp-conwy-coflein]]",
-    "## Caernarfon a Macsen",
-    "Saif Caernarfon ger caer Rufeinig Segontium, a sefydlwyd yn OC 77, sy’n ymddangos ym Mreuddwyd Macsen Wledig, ac mae cerrig rhesog tyrau’r castell yn adleisio muriau Caergystennin, chwarae ar y Breuddwyd hwnnw.[[cite:lp-caernarfon-coflein]] Daeth Edward a’r Frenhines Elinor i Gaernarfon gyntaf yn haf 1283, ac ar 25 Ebrill 1284 ganed eu mab Edward, Edward II wedyn, yno.[[cite:g05-cadw-caernarfon-more]]",
-    "## Coed o Ddolbadarn",
-    "Yn 1284 aed â pheth o goed castell Llywelyn Fawr yn Nolbadarn i Gaernarfon ar gyfer castell newydd Edward yno.[[cite:g05-cadw-dolbadarn]]",
-    "## Biwmares, y gors deg",
-    "Codwyd Biwmares ar y ‘beau mareys’, y ‘gors hardd’, ger y Fenai, ac fe’i dechreuwyd yn 1295, yr olaf o gestyll Edward yng Nghymru.[[cite:g05-cadw-beaumaris-visit,g05-cadw-beaumaris]] Symudodd Edward fwrdeisiaid anfodlon Llan-faes i Rosyr, fel y gallai ei dref newydd gymryd eu masnach.[[cite:g05-gat-llanfaes]] Oherwydd prinder arian a thrafferthion yn yr Alban roedd y gwaith wedi dod i ben erbyn yr 1320au, ac ni orffennwyd y castell erioed.[[cite:g05-cadw-beaumaris-visit]]",
-    "## Dan y Statud",
-    "Deddfwyd Statud Cymru yn Rhuddlan ar Sul Canol y Grawys, 1284. Dano roedd tir yn dal i gael ei rannu’n gyfartal rhwng meibion, fel erioed, ac roedd achosion personol yn dal i gael eu barnu wrth gyfraith Cymru, er mai cyfraith Lloegr a ddilynid mewn achosion troseddol.[[cite:g05-bowen-statutes]] Creodd siroedd y Fflint, Caernarfon, Môn, Meirionnydd, Aberteifi a Chaerfyrddin, a pharhaodd y drefn a sefydlodd hyd 1536.[[cite:g05-cadw-rhuddlan-more]]",
-])
 
-ADD["Dafydd fights on"] = dict(en=[
-    "## Holding out",
-    "After Llywelyn’s death his brother Dafydd kept up the resistance into 1283.[[cite:g05-stephenson]] Dolwyddelan fell to Edward’s forces in January 1283.[[cite:g05-cadw-dolwyddelan]] With Dolbadarn and Castell y Bere it had guarded the main routes through Eryri, and Tomen Castell nearby was probably the birthplace of Llywelyn Fawr.[[cite:ct-coflein-dolwyddelan,ct-coflein-tomen]]",
-    "## A man of courage",
-    "Dafydd played a prominent and courageous part in the final war, and he was a man of exceptional courage and personal charm.[[cite:g05-dwb-dafydd3]]",
-    "## The siege of the Bere",
-    "Castell y Bere stands on a jagged rocky outcrop in the Dysynni valley at the foot of Cader Idris. Its entrance, with two gatehouses and drawbridges, was extremely advanced for its time, even by the standards of English castles, a testament to the ingenuity of its Welsh builders.[[cite:g05-cadw-ybere]] Llywelyn Fawr had founded it in 1221 to guard the southern edge of his lands. It surrendered to Edward in April 1283, and after the Welsh rising of 1294–5 neither the castle nor the borough beside it stayed in use.[[cite:lp-ybere-coflein]]",
-    "## Dolbadarn and Aber",
-    "By the spring Dafydd was in the north at Dolbadarn, his mountain stronghold, and a month before he was betrayed he was writing letters there as Prince of Wales.[[cite:g05-dwb-dafydd3]] Aber had been his brother’s seat, where Gwenllian was born, and it was on Bera mountain nearby that Dafydd was taken.[[cite:ct-coflein-aber]]",
-    "## Taken in June",
-    "He was taken in June 1283, tried at Shrewsbury, and put to death there on 3 October.[[cite:g05-dwb-dafydd3,g05-stephenson]]",
-    "## Prince for seven months",
-    "After Llywelyn’s death Dafydd held out as prince until the following June.[[cite:g05-dwb-dafydd3]] His sons were held at Bristol castle, where Llywelyn died a prisoner in 1288 and Owain was still held in 1305, and his many daughters ended their days in nunneries.[[cite:g05-dwb-dafydd3]]",
-    "## The flame not out",
-    "Wales did not forget its princes. When the people of Wales rose in 1294, Madog ap Llywelyn, a kinsman of the house of Aberffraw, put himself at the head of the men of the north and claimed the title of Prince of Wales, and through the winter of 1294–5 they kept Edward on the defensive near Conwy.[[cite:pg-madog-dwb]] Owain Lawgoch, born about 1330, a great-nephew of Llywelyn ap Gruffudd, won fame as a leader of soldiers in the service of France and held himself the lineal heir of the two Llywelyns. His expedition of 1372, begun with a notable proclamation of his claims, reached Guernsey, and his name left a deep mark on Wales. He was killed at Mortagne in July 1378 and buried at Saint-Léger.[[cite:g05-dwb-lawgoch]]",
-], cy=[
-    "## Dal ati",
-    "Wedi marw Llywelyn daliodd ei frawd Dafydd ati i wrthsefyll i mewn i 1283.[[cite:g05-stephenson]] Syrthiodd Dolwyddelan i luoedd Edward ym mis Ionawr 1283.[[cite:g05-cadw-dolwyddelan]] Gyda Dolbadarn a Chastell y Bere bu’n gwarchod y prif ffyrdd drwy Eryri, ac yn Nhomen Castell gerllaw, yn ôl pob tebyg, y ganed Llywelyn Fawr.[[cite:ct-coflein-dolwyddelan,ct-coflein-tomen]]",
-    "## Gŵr dewr",
-    "Chwaraeodd Dafydd ran amlwg a dewr yn y rhyfel olaf, ac roedd yn ŵr o ddewrder eithriadol a swyn personol.[[cite:g05-dwb-dafydd3]]",
-    "## Gwarchae’r Bere",
-    "Saif Castell y Bere ar frigiad creigiog garw yn nyffryn Dysynni wrth droed Cadair Idris. Roedd ei fynedfa, â dau borthdy a phontydd codi, yn hynod flaengar am ei chyfnod, hyd yn oed yn ôl safonau cestyll Lloegr, yn dyst i ddyfeisgarwch ei adeiladwyr Cymreig.[[cite:g05-cadw-ybere]] Roedd Llywelyn Fawr wedi’i sefydlu yn 1221 i warchod ffin ddeheuol ei diroedd. Ildiodd i Edward ym mis Ebrill 1283, ac wedi gwrthryfel Cymru yn 1294–5 ni pharhaodd y castell na’r fwrdeistref wrth ei ymyl mewn defnydd.[[cite:lp-ybere-coflein]]",
-    "## Dolbadarn ac Aber",
-    "Erbyn y gwanwyn roedd Dafydd yn y gogledd yn Nolbadarn, ei gadarnle yn y mynyddoedd, a fis cyn ei fradychu roedd yn ysgrifennu llythyrau yno fel Tywysog Cymru.[[cite:g05-dwb-dafydd3]] Aber oedd llys ei frawd, lle ganed Gwenllian, ac ar fynydd y Bera gerllaw y daliwyd Dafydd.[[cite:ct-coflein-aber]]",
-    "## Ei ddal ym Mehefin",
-    "Daliwyd ef ym Mehefin 1283, a’i brofi yn Amwythig a’i ddienyddio yno ar 3 Hydref.[[cite:g05-dwb-dafydd3,g05-stephenson]]",
-    "## Tywysog am saith mis",
-    "Wedi marw Llywelyn daliodd Dafydd ati fel tywysog hyd y Mehefin canlynol.[[cite:g05-dwb-dafydd3]] Cadwyd ei feibion yng nghastell Bryste, lle bu farw Llywelyn yn garcharor yn 1288 ac roedd Owain yn dal yno yn 1305, a threuliodd ei ferched niferus weddill eu hoes mewn lleiandai.[[cite:g05-dwb-dafydd3]]",
-    "## Y fflam heb ddiffodd",
-    "Nid anghofiodd Cymru ei thywysogion. Pan gododd pobl Cymru yn 1294, rhoddodd Madog ap Llywelyn, câr i dŷ Aberffraw, ei hun ar flaen gwŷr y gogledd a hawlio’r teitl Tywysog Cymru, a thrwy aeaf 1294–5 cadwasant Edward ar yr amddiffynnol ger Conwy.[[cite:pg-madog-dwb]] Enillodd Owain Lawgoch, a aned tua 1330, gor-nai i Lywelyn ap Gruffudd, fri fel arweinydd milwyr yng ngwasanaeth Ffrainc, a daliai mai ef oedd etifedd llinach y ddau Lywelyn. Cyrhaeddodd ei ymgyrch yn 1372, a ddechreuwyd â chyhoeddiad nodedig o’i hawliau, Ynys y Garn, a gadawodd ei enw argraff ddofn ar Gymru. Fe’i lladdwyd ym Mortagne ym mis Gorffennaf 1378 a’i gladdu yn Saint-Léger.[[cite:g05-dwb-lawgoch]]",
-])

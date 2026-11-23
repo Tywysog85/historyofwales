@@ -39,12 +39,32 @@
   var RANKS = [[0, "Newcomer", "Newydd-ddyfodiad"], [3, "Apprentice", "Prentis"], [12, "Storyteller", "Cyfarwydd"], [30, "Bard", "Bardd"], [60, "Chief bard", "Pencerdd"], [100, "Prince of history", "Tywysog hanes"]];
   function rank(n) { var r = RANKS[0]; RANKS.forEach(function (x) { if (n >= x[0]) r = x; }); return r; }
   var toasts = [], toasting = false;
-  function say(icon, text, href) { toasts.push([icon, text, href || "journey.html"]); if (!toasting) nextToast(); }
+  /* Badge and card pop-ups (third outside review, 20 Nov 2026): never over the words while someone reads. On a page with
+     a long text they wait until the reader reaches the end; anyone can turn them off (the × on a pop-up, or the
+     journey page), and the journey circle then just shows a dot. */
+  function muted() { try { return localStorage.getItem("hc-quiet") === "1"; } catch (e) { return false; } }
+  function reading() { var p = $(".prose"); if (!p) return false; var h = d.documentElement.scrollHeight - innerHeight; return h > 0 && window.scrollY / h < 0.9; }
+  function dot() { var c = $("#journey-chip"); if (c) c.classList.add("has-new"); }
+  function say(icon, text, href) {
+    if (muted()) { dot(); return; }
+    toasts.push([icon, text, href || "journey.html"]);
+    if (!toasting) nextToast();
+  }
+  var waiting = false;
   function nextToast() {
+    if (reading()) {   /* hold them until the end of the text */
+      toasting = true; dot();
+      if (!waiting) { waiting = true; addEventListener("scroll", function w() { if (!reading()) { removeEventListener("scroll", w); waiting = false; nextToast(); } }, { passive: true }); }
+      return;
+    }
     var t = toasts.shift(); toasting = !!t; if (!t) return;
     var a = d.createElement("div"); a.className = "toast"; a.setAttribute("role", "status");
-    a.innerHTML = '<a href="' + t[2] + '"><i aria-hidden="true">' + t[0] + "</i><span>" + t[1] + "</span></a>";
-    d.body.appendChild(a); setTimeout(function () { a.remove(); nextToast(); }, 4300);
+    a.innerHTML = '<a href="' + t[2] + '"><i aria-hidden="true">' + t[0] + "</i><span>" + t[1] + '</span></a><button type="button" class="toast-x" aria-label="' +
+      T("Turn off these pop-ups", "Diffodd y negeseuon hyn") + '" title="' + T("Turn off these pop-ups", "Diffodd y negeseuon hyn") + '">×</button>';
+    d.body.appendChild(a);
+    var gone = false, bye = function () { if (gone) return; gone = true; a.remove(); nextToast(); };
+    a.querySelector(".toast-x").addEventListener("click", function () { try { localStorage.setItem("hc-quiet", "1"); } catch (e) {} toasts = []; dot(); bye(); });
+    setTimeout(bye, 4300);
   }
   function toast(b) { say(b[1], T("Badge earned: ", "Bathodyn newydd: ") + T(b[2], b[3])); }
   /* ---------- collectable cards: each set on the page (.cset) is painted from the journey ---------- */
@@ -77,7 +97,7 @@
     var chip = $("#journey-chip"); if (!chip) return;
     var n = count(j), tot = +chip.dataset.total || 118;
     $("#journey-n").textContent = n;
-    chip.setAttribute("aria-label", n + T(n === 1 ? " page read: your journey" : " pages read: your journey", " tudalen wedi’u darllen: eich taith"));
+    chip.setAttribute("aria-label", n + T(" read: your journey", " wedi’u darllen: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
     chip.title = T("Pages you have read. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u darllen. Tapiwch i weld eich taith a’ch bathodynnau.");
     $("#journey-ring").setAttribute("stroke-dasharray", Math.min(100, n / tot * 100).toFixed(1) + " 100");
   }
@@ -95,25 +115,63 @@
 
   /* ---------- menu ---------- */
   var mb = $("#menu-btn"), menu = $("#menu"), tbm = $(".tabbar [data-menu]");
-  function setMenu(open) {
+  /* While the menu is open, Tab stays among its links and the buttons that close it (outside review, 19 Nov 2026);
+     closing it puts focus back on the button that opened it. */
+  var opener = null;
+  function shown(el) { return el && el.getClientRects().length > 0; }
+  function trapList() {
+    var a = [];
+    if (shown(mb)) a.push(mb);
+    $$('a[href], button, input, select, summary, [tabindex]:not([tabindex="-1"])', menu).forEach(function (el) { if (shown(el) && !el.disabled) a.push(el); });
+    if (shown(tbm)) a.push(tbm);
+    return a;
+  }
+  function setMenu(open, from) {
     if (!mb || !menu) return;
+    var was = !menu.hidden, ae = d.activeElement;
     menu.hidden = !open; mb.setAttribute("aria-expanded", open); root.classList.toggle("menu-open", open);
     if (tbm) tbm.setAttribute("aria-expanded", open);
-    if (open) menu.scrollTop = 0;
+    if (open) { menu.scrollTop = 0; opener = from || mb; }
+    else if (was && opener && ae !== opener && (!ae || ae === d.body || menu.contains(ae))) { try { opener.focus(); } catch (e) {} }
   }
-  if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden); });
+  if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden, mb); });
   /* the phone bar along the bottom (Search, Timeline, Map, Menu): its Menu button opens and closes the same menu */
-  if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden); });
-  /* the menu's groups are <details>, open in the HTML; on phones all but Explore and Read start folded, so the twelve ages are one tap */
+  if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden, tbm); });
+  d.addEventListener("keydown", function (e) {
+    if (e.key !== "Tab" || !menu || menu.hidden) return;
+    var a = trapList(); if (!a.length) return;
+    var i = a.indexOf(d.activeElement), n = e.shiftKey ? i - 1 : i + 1;
+    if (i < 0) n = e.shiftKey ? a.length - 1 : 0;
+    e.preventDefault(); a[(n + a.length) % a.length].focus();
+  });
+  /* the menu's groups are <details>, open in the HTML; every group starts open on phones too (Ifan, 19 Nov 2026), and a tap folds one */
   if (menu) {
     var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
     Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
-      if (narrow && narrow.matches && !el.classList.contains("mg-keep")) el.open = false;
       el.addEventListener("toggle", function () { if (!el.open && !(narrow && narrow.matches)) el.open = true; });
     });
   }
   if (menu) menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
-  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { setMenu(false); mb.focus(); } });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { var o = opener || mb; setMenu(false); o.focus(); } });
+
+  /* "Spotted a mistake?": the email names the address the reader is really on, with its language, filters or planned day */
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.pi-report, a[data-report]");
+    if (!a || a.getAttribute("href").indexOf("mailto:") !== 0) return;
+    var h = a.getAttribute("href"), m = /[?&]body=Page%3A%20([^%]*(?:%(?!0A)[0-9A-F]{2}[^%]*)*)/i.exec(h);
+    if (m) a.setAttribute("href", h.replace(m[1], encodeURIComponent(location.href)));
+    /* Welsh pages: the email's subject and prompts in Welsh too (outside review, 20 Nov 2026) */
+    if (d.documentElement.lang === "cy" || d.documentElement.classList.contains("cy")) {
+      var at = a.getAttribute("href"), to = at.slice(0, at.indexOf("?")), t = (d.title || "").split(" · ")[0];
+      a.setAttribute("href", to + "?subject=" + encodeURIComponent("Cywiriad: " + (t || "Hanes Cymru")) + "&body=" +
+        encodeURIComponent("Tudalen: " + location.href + "\n\nBeth sy’n anghywir:\n\n\nLle darllenais yr ateb cywir (llyfr, ffynhonnell neu ddolen), os oes gennych un:\n\n"));
+    }
+  }, true);
+
+  /* printing: the answers to worksheets and quiz sheets go on paper too, then fold away again */
+  var folded = [];
+  window.addEventListener("beforeprint", function () { folded = $$("details.answers-key:not([open])"); folded.forEach(function (x) { x.open = true; }); });
+  window.addEventListener("afterprint", function () { folded.forEach(function (x) { x.open = false; }); folded = []; });
 
   /* ---------- scroll progress + back to top ---------- */
   var bar = $("#progress"), top = $("#to-top"), tick = false;
@@ -161,8 +219,11 @@
       return '<details class="j-group"' + (gi < 3 ? " open" : "") + "><summary><b>" + T(g.en, g.cy) + "</b><span>" + seen + " / " + g.items.length + '</span><div class="j-bar"><i style="width:' + (seen / g.items.length * 100) + '%"></i></div></summary><ul class="j-list">' +
         g.items.map(function (it) { return '<li><a href="' + it[3] + '"' + (j.v[g.k + ":" + it[0]] ? ' class="seen"' : "") + ">" + T(it[1], it[2]) + "</a></li>"; }).join("") + "</ul></details>";
     }).join("");
-    h += '<p class="more-row"><a class="btn solid" href="play.html">' + T("Play a game", "Chwarae gêm") + ' →</a><button type="button" class="btn" id="j-reset">' + T("Start again", "Dechrau eto") + "</button></p>";
+    h += '<p class="more-row"><a class="btn solid" href="play.html">' + T("Play a game", "Chwarae gêm") + ' →</a><button type="button" class="btn" id="j-quiet" aria-pressed="' + muted() + '">' +
+      (muted() ? T("Turn badge pop-ups back on", "Troi’r negeseuon bathodyn yn ôl ymlaen") : T("Turn off badge pop-ups", "Diffodd y negeseuon bathodyn")) + '</button><button type="button" class="btn" id="j-reset">' + T("Start again", "Dechrau eto") + "</button></p>";
     jr.innerHTML = h;
+    var jc = $("#journey-chip"); if (jc) jc.classList.remove("has-new");
+    $("#j-quiet").onclick = function () { try { if (muted()) localStorage.removeItem("hc-quiet"); else localStorage.setItem("hc-quiet", "1"); } catch (e) {} renderJourney(); };
     $("#j-reset").onclick = function () { if (confirm(T("Clear your journey and badges on this device?", "Clirio eich taith a’ch bathodynnau ar y ddyfais hon?"))) { try { localStorage.removeItem(KEY); } catch (e) {} renderJourney(); paintChip(load()); } };
   }
   renderJourney();
@@ -307,7 +368,7 @@
 /* ---------- weekly email sign-up (the form in follow_box, build.py) ----------
    Sends the form to Brevo in the background and says thank you in its place, so the reader stays on the page.
    Brevo answers with JSON ({success: true} or a list of errors). If the browser will not let us read the answer,
-   the email has still been sent (a form post needs no permission), so that counts as done too. */
+   the email has most likely been sent (a form post needs no permission), but the reader is told it couldn't be confirmed. */
 (function () {
   var d = document, cy = function () { return d.documentElement.classList.contains("cy"); };
   var T = function (en, c) { return cy() ? c : en; };
@@ -321,10 +382,16 @@
             "Diolch, rydych chi wedi ymuno! Daw’r e-bost cyntaf ddydd Llun."), "ok");
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "email-signup", title: "Weekly email sign-up", event: true }); } catch (e) {}
     }
+    function unsure() {
+      /* sent, but no answer could be read: keep the address in the box so the reader can try again (outside review, 20 Nov 2026) */
+      busy = false; btn.disabled = false; f.classList.remove("f-busy");
+      say(T("Your address has been sent, but I couldn’t confirm it from here. If no email arrives on Monday, please try again.",
+            "Mae’ch cyfeiriad wedi’i anfon, ond allwn i ddim cadarnhau hynny o’r fan hon. Os na ddaw e-bost ddydd Llun, rhowch gynnig arall arni."), "");
+    }
     function fail() {
       busy = false; btn.disabled = false; f.classList.remove("f-busy");
       say(T("Sorry, that didn’t go through. Please check the address and try again.",
-            "Mae’n ddrwg gennym, ni weithiodd hynny. Gwiriwch y cyfeiriad a rhowch gynnig arall arni."), "err");
+            "Mae’n ddrwg gen i, ni weithiodd hynny. Gwiriwch y cyfeiriad a rhowch gynnig arall arni."), "err");
     }
     f.addEventListener("submit", function (ev) {
       if (!window.fetch || !window.FormData) return;  /* very old browsers: the plain post to Brevo */
@@ -335,9 +402,10 @@
       busy = true; btn.disabled = true; f.classList.add("f-busy");
       say(T("Signing you up…", "Wrthi’n eich ychwanegu…"), "");
       fetch(f.action + (f.action.indexOf("?") < 0 ? "?" : "&") + "isAjax=1", { method: "POST", body: new FormData(f) })
-        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
-        .then(function (j) { if (j && j.success) done(); else fail(); })
-        .catch(function () { if (navigator.onLine === false) fail(); else done(); });
+        .then(function (r) { return r.json().catch(function () { return { unsure: r.ok }; }); })
+        .then(function (j) { if (j && j.success) done(); else if (j && j.unsure) unsure(); else fail(); })
+        /* the browser would not let us read Brevo's answer: the address was most likely sent, but I can't be sure, so say so */
+        .catch(function () { if (navigator.onLine === false) fail(); else unsure(); });
     });
   });
 })();
@@ -378,7 +446,7 @@
 
 /* ---------- long reads: contents list, section links and the "where am I" bar (November 2026) ----------
    build.py (story_toc, head_ids) gives every section of a long read an id and puts a contents list near the top.
-   On phones a very long list (over 12 sections) starts closed. Once the reader has scrolled past it, a small bar at the foot of the screen names
+   On phones the list starts closed (a tap opens it). Once the reader has scrolled past it, a small bar at the foot of the screen names
    the section they are in (3 / 9) and leads back to the list. The # beside a heading copies a link to that section. */
 (function () {
   var d = document, toc = d.querySelector("nav.toc"), cy = d.documentElement.classList.contains("cy");
@@ -391,7 +459,11 @@
   });
   if (!toc) return;
   var det = toc.querySelector("details"), links = toc.querySelectorAll(".toc-list a");
-  if (det && links.length > 12 && window.matchMedia && matchMedia("(max-width: 700px)").matches && !location.hash) det.open = false;
+  /* On phones the contents list starts closed, so the story begins on the first screen; a tap opens it, and choosing a
+     section folds it again (third outside review, 20 Nov 2026). Computers keep it open. */
+  var phone = window.matchMedia && matchMedia("(max-width: 700px)");
+  if (det && phone && phone.matches && !location.hash) det.open = false;
+  toc.addEventListener("click", function (e) { if (e.target.closest(".toc-list a") && det && phone && phone.matches) det.open = false; });
   var heads = Array.prototype.slice.call(d.querySelectorAll(".prose h2[id]"));
   if (heads.length < 2) return;
   var ends = d.querySelectorAll("section.article"), end = ends[ends.length - 1];
@@ -421,4 +493,126 @@
   }
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });
   addEventListener("resize", update); update();
+})();
+
+/* ---------- reading progress: Visited, Continue, Finished (third outside review, 20 Nov 2026) ----------
+   On a page with a long text, how far the reader got is kept on this device only ("hc-read": address -> per cent),
+   under the page's address in both languages. Coming back half-way, a small button offers to carry on from there.
+   Links to those pages in lists and cards get a small label after their words (never on top of them). */
+(function () {
+  var d = document, root = d.documentElement, KEY = "hc-read";
+  var T = function (en, c) { return root.classList.contains("cy") ? c : en; };
+  function get() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
+  function put(m) { try { var k = Object.keys(m); if (k.length > 600) k.slice(0, k.length - 600).forEach(function (x) { delete m[x]; }); localStorage.setItem(KEY, JSON.stringify(m)); } catch (e) {} }
+  function norm(p) { return (p || "").replace(/\/index(\.html)?$/, "/").replace(/\.html$/, "").replace(/\/+$/, "/") || "/"; }
+  var here = norm(location.pathname), alts = [here];
+  Array.prototype.forEach.call(d.querySelectorAll('link[rel="alternate"][hreflang="en"], link[rel="alternate"][hreflang="cy"]'), function (l) {
+    try { var p = norm(new URL(l.href).pathname); if (alts.indexOf(p) < 0) alts.push(p); } catch (e) {}
+  });
+  var prose = d.querySelector(".prose");
+  var M = get();
+  function label(v) {
+    return v >= 90 ? ["fin", T("Finished", "Wedi gorffen")] : v >= 10 ? ["cont", T("Continue", "Parhau") + " · " + v + "%"] : ["vis", T("Visited", "Wedi ymweld")];
+  }
+  if (prose) {
+    var saved = M[here], best = saved || 0, tick = false;
+    function frac() { var h = root.scrollHeight - innerHeight; return h > 0 ? Math.round(Math.min(1, window.scrollY / h) * 100) : 100; }
+    function store() {
+      var v = frac(); if (v <= best && M[here] !== undefined) return;
+      best = Math.max(best, v); M = get(); alts.forEach(function (p) { M[p] = Math.max(M[p] || 0, best); }); put(M);
+    }
+    store();
+    addEventListener("scroll", function () { if (!tick) { tick = true; setTimeout(function () { tick = false; store(); }, 400); } }, { passive: true });
+    if (saved >= 10 && saved < 90 && !location.hash) {
+      var b = d.createElement("button"); b.type = "button"; b.className = "resume no-print";
+      b.innerHTML = '<span aria-hidden="true">↓</span> ' + T("Carry on reading where you left off", "Parhau i ddarllen o’r lle y gadawsoch") + " <small>" + saved + "%</small>";
+      var spot = d.querySelector("nav.toc") || prose;
+      spot.parentNode.insertBefore(b, spot);
+      b.addEventListener("click", function () {
+        var h = root.scrollHeight - innerHeight; window.scrollTo({ top: h * saved / 100, behavior: "smooth" }); b.remove();
+      });
+      addEventListener("scroll", function gone() { if (frac() >= saved) { b.remove(); removeEventListener("scroll", gone); } }, { passive: true });
+    }
+  }
+  /* labels on links to pages already opened */
+  var keys = Object.keys(M); if (!keys.length) return;
+  var CARDS = "main a[href].card, main .grid a[href], main .cards a[href], main a[href][class*='card'], main .lr-list a[href], main .story-grid a[href]";
+  Array.prototype.forEach.call(d.querySelectorAll(CARDS), function (a) {
+    if (a.querySelector(".rp") || a.closest("nav.toc")) return;
+    var p; try { p = norm(new URL(a.href, location.href).pathname); } catch (e) { return; }
+    if (p === here || M[p] === undefined) return;
+    var l = label(M[p]), s = d.createElement("span");
+    s.className = "rp rp-" + l[0]; s.textContent = l[1];
+    (a.querySelector(".txt") || a).appendChild(s);
+  });
+})();
+
+/* "Cite this page" at the foot of an article: its own address, its title in the page's language and the day it was read */
+(function () {
+  var d = document, box = d.querySelector(".pi-cite"); if (!box) return;
+  var cy = d.documentElement.classList.contains("cy");
+  var can = d.querySelector('link[rel="canonical"]'), url = can ? can.href : location.href.split("#")[0];
+  var h1 = d.querySelector("main h1") || d.querySelector("h1");
+  var t = (h1 ? h1.textContent.replace(/\s+/g, " ").trim() : "") || String(d.title || "").split(" · ")[0].trim();
+  var now = new Date(), M = cy ? ["Ionawr", "Chwefror", "Mawrth", "Ebrill", "Mai", "Mehefin", "Gorffennaf", "Awst", "Medi", "Hydref", "Tachwedd", "Rhagfyr"]
+    : ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var day = now.getDate() + " " + M[now.getMonth()] + " " + now.getFullYear();
+  Array.prototype.forEach.call(box.querySelectorAll(".ct-txt > span"), function (s) {
+    var w = s.classList.contains("l-cy");
+    if (t) s.querySelector(".ct-t").textContent = t;
+    s.querySelector(".ct-u").textContent = url;
+    s.querySelector(".ct-a").textContent = w ? " (gwelwyd " + day + ")" : " (accessed " + day + ")";
+  });
+  var btn = box.querySelector(".ct-copy");
+  btn.addEventListener("click", function () {
+    var s = box.querySelector(".ct-txt > span:not([hidden])"), txt = (s ? s.textContent : box.querySelector(".ct-txt").textContent).trim();
+    function done() { var o = btn.innerHTML; btn.textContent = cy ? btn.dataset.doneCy : btn.dataset.doneEn; setTimeout(function () { btn.innerHTML = o; }, 1800); }
+    try { navigator.clipboard.writeText(txt).then(done, function () {}); } catch (e) {
+      var r = d.createRange(); r.selectNodeContents(box.querySelector(".ct-txt")); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    }
+  });
+})();
+
+/* ---------- "Use my location" (23 Nov 2026) ----------
+   Shared by the home map, the Map page and the day planner. It asks for the device's best fix (GPS on phones, Wi-Fi on computers)
+   instead of taking a quick cached guess, waits up to 8 seconds for a close one, and says plainly when the fix is only rough
+   (a computer with no location service often only knows its internet connection, which can be many miles out).
+   hwFindMe(towns, ok, fail): towns are [en, cy, lat, lon]. If the nearest town in Wales is over 35 km away you are outside Wales,
+   so it starts from that town instead and says so. ok({lat, lon, name, mine, note}); fail(message). */
+(function () {
+  var cy = function () { return document.documentElement.classList.contains("cy"); };
+  var T = function (en, c) { return cy() ? c : en; };
+  function km(a, b, c, d) { var r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2); return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); }
+  window.hwFindMe = function (towns, ok, fail) {
+    var g = navigator.geolocation;
+    if (!g || window.isSecureContext === false) return fail(T("This browser can’t share your location. Type your town instead.", "Ni all y porwr hwn rannu’ch lleoliad. Teipiwch eich tref yn lle hynny."));
+    var best = null, id = null, done = false, wait;
+    function stop() { done = true; clearTimeout(wait); if (id != null) g.clearWatch(id); }
+    function finish() {
+      if (done || !best) return; stop();
+      var la = best.coords.latitude, lo = best.coords.longitude, acc = best.coords.accuracy || 0, at = { lat: la, lon: lo, name: T("you", "chi"), mine: true, note: "" };
+      var near = null, nd = 1e9;
+      (towns || []).forEach(function (t) { if (/^(Chester|Shrewsbury|Hereford)$/.test(t[0])) return; var d = km(la, lo, t[2], t[3]); if (d < nd) { nd = d; near = t; } });
+      if (near && nd > 35) {
+        var tn = T(near[0], near[1]);
+        at = { lat: near[2], lon: near[3], name: tn, mine: false, note: T("You seem to be outside Wales, so I’ve started from " + tn + ", the nearest town in Wales.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dw i wedi dechrau o’r dref agosaf yng Nghymru: " + tn + ".") };
+      }
+      if (acc > 2000) at.note += (at.note ? " " : "") + T("Your device could only give a rough guess of where you are (to within about " + Math.round(acc / 1000) + " km), so it may be wrong. If it is, type your town instead.",
+        "Dim ond amcan bras o ble rydych chi y gallai eich dyfais ei roi (o fewn tua " + Math.round(acc / 1000) + " km), felly gall fod yn anghywir. Os felly, teipiwch eich tref yn lle hynny.");
+      ok(at);
+    }
+    function failed(e) {
+      if (done) return; if (best) return finish(); stop();
+      fail(e && e.code === 1 ? T("Location is not allowed for this site. To allow it, tap the padlock or settings icon beside the web address and turn Location on, or type your town instead.", "Nid yw lleoliad wedi’i ganiatáu i’r wefan hon. I’w ganiatáu, tapiwch y clo neu’r eicon gosodiadau wrth ymyl y cyfeiriad gwe a throi Lleoliad ymlaen, neu teipiwch eich tref yn lle hynny.")
+        : e && e.code === 3 ? T("Finding your location took too long. Try again outdoors or by a window, or type your town instead.", "Roedd canfod eich lleoliad yn cymryd gormod o amser. Rhowch gynnig arall arni y tu allan neu wrth ffenest, neu teipiwch eich tref yn lle hynny.")
+        : T("Your device couldn’t work out where you are. Check that Location is turned on in its settings, or type your town instead.", "Methodd eich dyfais â chanfod ble rydych chi. Gwiriwch fod Lleoliad wedi’i droi ymlaen yn y gosodiadau, neu teipiwch eich tref yn lle hynny."));
+    }
+    try {
+      id = g.watchPosition(function (p) {
+        if (!best || p.coords.accuracy < best.coords.accuracy) best = p;
+        if (best.coords.accuracy <= 150) finish();
+      }, failed, { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 });
+    } catch (e) { return failed(null); }
+    wait = setTimeout(function () { if (best) finish(); else wait = setTimeout(function () { failed({ code: 3 }); }, 17000); }, 8000);
+  };
 })();

@@ -17,8 +17,6 @@ ENCYC = (B, "John Davies, Nigel Jenkins, Menna Baines and Peredur I. Lynch (eds)
          "Everything Welsh from A to Z; also in Welsh as Gwyddoniadur Cymru.", "Popeth Cymreig o A i Y; hefyd yn Gymraeg fel Gwyddoniadur Cymru.")
 GWYN_WILLIAMS = (B, "Gwyn A. Williams", "When Was Wales? A History of the Welsh", "Penguin, 1985",
                  "A passionate history of the Welsh as a people.", "Hanes angerddol o’r Cymry fel pobl.")
-CONCISE = (B, "Geraint H. Jenkins", "A Concise History of Wales", "Cambridge University Press, 2007",
-           "The whole story in one short, well-illustrated book.", "Yr hanes cyfan mewn un llyfr byr, llawn lluniau.")
 LLOYD = (B, "J. E. Lloyd", "A History of Wales from the Earliest Times to the Edwardian Conquest", "Longmans, two volumes, 1911",
          "The founding modern history of independent Wales.", "Sylfaen yr hanes modern am Gymru annibynnol.")
 WD_EMW = (B, "Wendy Davies", "Wales in the Early Middle Ages", "Leicester University Press, 1982",
@@ -37,8 +35,6 @@ BARTRUM_EWGT = (P, "P. C. Bartrum (ed.)", "Early Welsh Genealogical Tracts", "Un
                 "The old pedigrees of the kings and saints of Wales, from the manuscripts.", "Hen achau brenhinoedd a seintiau Cymru, o’r llawysgrifau.")
 GLANMOR = (B, "Glanmor Williams", "Recovery, Reorientation and Reformation: Wales c.1415–1642", "Clarendon Press, 1987",
            "Wales from Glyndŵr to the Civil War: the Tudors, the Acts of Union and the Welsh Bible.", "Cymru o Glyndŵr i’r Rhyfel Cartref: y Tuduriaid, y Deddfau Uno a’r Beibl Cymraeg.")
-GHJ_FOUND = (B, "Geraint H. Jenkins", "The Foundations of Modern Wales: Wales 1642–1780", "Clarendon Press, 1987",
-             "The age of the circulating schools, the Methodist revival and the first Welsh books for the people.", "Oes yr ysgolion cylchynol, y diwygiad Methodistaidd a’r llyfrau Cymraeg cyntaf i’r werin.")
 KOM = (B, "Kenneth O. Morgan", "Rebirth of a Nation: Wales 1880–1980", "Oxford University Press and University of Wales Press, 1981",
        "Modern Wales, from the Liberal age to the eve of devolution.", "Cymru fodern, o oes y Rhyddfrydwyr hyd at drothwy datganoli.")
 MERTHYR = (B, "Gwyn A. Williams", "The Merthyr Rising", "Croom Helm, 1978",
@@ -214,8 +210,8 @@ PAGES = {
     "names": L((B, "T. J. Morgan and Prys Morgan", "Welsh Surnames", "University of Wales Press, 1985",
                 "Where Welsh surnames come from, from ap and ab to Jones and Pritchard.", "O ble y daw cyfenwau Cymreig, o ap ac ab i Jones a Pritchard."),
                PLACENAMES, BARTRUM_EWGT),
-    "legends": L(MABINOGION, GUEST, RHYS_FOLK, TREVELYAN, SIKES, TRIADS),
-    "general": L(JOHN_DAVIES, LAND_OF_MY_FATHERS, GWYN_WILLIAMS, CONCISE,
+    "legends": L(MABINOGION, GUEST, TREVELYAN, TRIADS),
+    "general": L(JOHN_DAVIES, LAND_OF_MY_FATHERS, GWYN_WILLIAMS,
                  (B, "Jan Morris", "The Matter of Wales: Epic Views of a Small Country", "Oxford University Press, 1984",
                   "Wales, its history and its people, by a writer who loved them.", "Cymru, ei hanes a’i phobl, gan awdur a’u carai."),
                  ENCYC, DWB),
@@ -235,8 +231,7 @@ PAGES = {
                     "The Welsh Bible that gave the language its standard written form.", "Y Beibl Cymraeg a roddodd i’r iaith ei ffurf ysgrifenedig safonol."),
                    BOWEN, GLANMOR,
                    (B, "Ralph A. Griffiths and Roger S. Thomas", "The Making of the Tudor Dynasty", "Alan Sutton, 1985",
-                    "The Welsh family that won the crown at Bosworth.", "Y teulu Cymreig a enillodd y goron yn Bosworth."),
-                   GHJ_FOUND),
+                    "The Welsh family that won the crown at Bosworth.", "Y teulu Cymreig a enillodd y goron yn Bosworth.")),
     "era-industrial": L(AH_JOHN, MERTHYR, RHONDDA, IGJ, QUARRY, KOM),
     "era-modern": L(KOM, JOHNES, FED,
                     (B, "John Davies", "Broadcasting and the BBC in Wales", "University of Wales Press, 1994",
@@ -320,13 +315,11 @@ PAGES = {
                        (B, "F. J. North", "Sunken Cities: Some Legends of the Coast and Lakes of Wales", "University of Wales Press, 1957",
                         "The drowned lands of Wales, legend and landscape together.", "Tiroedd boddedig Cymru, y chwedl a’r tirwedd ynghyd."),
                        RHYS_FOLK),
-    "legend-llynyfan": L(RHYS_FOLK,
-                         (P, "John Williams ab Ithel (ed.), translated by John Pughe", "The Physicians of Myddvai: Meddygon Myddfai", "Welsh Manuscripts Society, 1861",
-                          "The remedies of the physicians descended from the Lady of the Lake.", "Meddyginiaethau’r meddygon a ddisgynnai o Arglwyddes y Llyn."),
-                         SIKES),
-    "legend-tylwyth": L(GERALD, RHYS_FOLK, SIKES, ELIAS_OWEN),
-    "legend-afanc": L(TREVELYAN, RHYS_FOLK, SIKES),
-    "legend-cadair": L(TREVELYAN, RHYS_FOLK, ELIAS_OWEN),
+    "legend-llynyfan": L((P, "John Williams ab Ithel (ed.), translated by John Pughe", "The Physicians of Myddvai: Meddygon Myddfai", "Welsh Manuscripts Society, 1861",
+                          "The remedies of the physicians descended from the Lady of the Lake.", "Meddyginiaethau’r meddygon a ddisgynnai o Arglwyddes y Llyn.")),
+    "legend-tylwyth": L(GERALD, SIKES, ELIAS_OWEN),
+    "legend-afanc": L(TREVELYAN),
+    "legend-cadair": L(TREVELYAN, ELIAS_OWEN),
 
     # ---------- topic guides and trails ----------
     "topic-abroad": REFS["world"],
@@ -390,6 +383,7 @@ PAGES = {
                    REFS["world"]["items"][0], YLF.WALES_SEA, ENCYC),
 }
 PAGES["topic-law"] = PAGES["laws"]
+PAGES["welsh-overseas"] = dict(REFS["world"], dwb=["michael-d-jones", "lewis-jones-patagonia", "edwyn-cynrig-roberts"])  # the Welsh overseas landing page (src/overseas.py)
 PAGES["trail-song"] = PAGES["topic-music"]
 PAGES["trail-women"] = PAGES["topic-women"]
 
@@ -504,8 +498,6 @@ SHELF_EXTRA = {
          "Four and a half centuries in one volume.", "Pedair canrif a hanner mewn un gyfrol."),
         (B, "Prys Morgan", "The Eighteenth Century Renaissance", "Christopher Davies, 1981",
          "The great revival of Welsh learning, poetry and pride in the 1700s.", "Adfywiad mawr dysg, barddoniaeth a balchder Cymreig yn y 1700au."),
-        (B, "Geraint H. Jenkins", "Literature, Religion and Society in Wales, 1660–1730", "University of Wales Press, 1978",
-         "The Welsh books that taught a nation to read.", "Y llyfrau Cymraeg a ddysgodd genedl i ddarllen."),
         (B, "Eifion Evans", "Daniel Rowland and the Great Evangelical Awakening in Wales", "Banner of Truth Trust, 1985",
          "The preacher of Llangeitho and the Methodist revival.", "Pregethwr Llangeitho a’r diwygiad Methodistaidd."),
     ],
@@ -570,10 +562,8 @@ SHELF_EXTRA = {
          "The poet of the hill farms and the Welsh soul.", "Bardd y ffermydd mynydd ac enaid Cymru."),
     ],
     "lang": [
-        (B, "Geraint H. Jenkins (ed.)", "Language and Community in the Nineteenth Century", "University of Wales Press, 1998",
-         "Welsh at its height as the language of a working nation.", "Y Gymraeg ar ei hanterth fel iaith cenedl o weithwyr."),
-        (B, "Geraint H. Jenkins and Mari A. Williams (eds)", "‘Let’s Do Our Best for the Ancient Tongue’: The Welsh Language in the Twentieth Century", "University of Wales Press, 2000",
-         "The century of the fight for Welsh.", "Canrif y frwydr dros y Gymraeg."),
+        (B, "Janet Davies", "The Welsh Language: A History", "University of Wales Press, 2014",
+         "A short, clear history of Welsh from Brittonic to today.", "Hanes byr a chlir y Gymraeg o’r Frythoneg hyd heddiw."),
     ],
     "life": [
         (B, "Angela V. John", "By the Sweat of Their Brow: Women Workers at Victorian Coal Mines", "Croom Helm, 1980",
@@ -679,7 +669,7 @@ SHELF_EXTRA["kings"] += [
      "The great Welsh historian goes looking for Arthur, with the BBC series of the same name.", "Yr hanesydd mawr o Gymro yn mynd i chwilio am Arthur, gyda chyfres y BBC o’r un enw.",
      "https://openlibrary.org/books/OL927220M/Excalibur"),
     (B, "Alan Wilson and Baram Blackett", "Arthur the War King", "1982–83; Cymroglyphics digital edition",
-     "Arthur as a real king of the Britons of the south-east.", "Arthur fel brenin go iawn ar Frythoniaid y de-ddwyrain.",
+     "Arthur as a real king of the Britons of the south-east (Gwent and Morgannwg).", "Arthur fel brenin go iawn ar Frythoniaid y de-ddwyrain.",
      "https://www.cymroglyphics.com/index.php?route=product/product&product_id=111"),
     (B, "Alan Wilson and Baram Blackett", "Arthur and the Charters of the Kings", "1981",
      "The Llandaff charters and the kings of Gwent and Glamorgan.", "Siarteri Llandaf a brenhinoedd Gwent a Morgannwg.",
@@ -882,6 +872,9 @@ PAGES["family-history"] = L(
     (W, "John and Sheila Rowlands", "The Distribution of Surnames in Wales", "Nomina 29",
      "Where each Welsh surname was most common, from the marriage registers of 1813–37.", "Ble roedd pob cyfenw Cymreig fwyaf cyffredin, o gofrestri priodasau 1813–37.",
      "https://www.snsbi.org.uk/Nomina_articles/Nomina_29_Rowlands.pdf"),
+    (P, "Thomas Nicholas", "Annals and Antiquities of the Counties and County Families of Wales", "London, two volumes, 1872",
+     "County by county, the history of Wales and the pedigrees of its old families; free to read in full.", "Sir wrth sir, hanes Cymru ac achau ei hen deuluoedd; am ddim i’w ddarllen yn llawn.",
+     "https://archive.org/details/annalsantiquitie01nichuoft"),
     (P, "S. R. Meyrick (ed.)", "Heraldic Visitations of Wales and Part of the Marches between the years 1586 and 1613, by Lewys Dwnn", "Llandovery, two volumes, 1846",
      "The pedigrees of the families of Wales, written down by the deputy herald.", "Achau teuluoedd Cymru, wedi’u hysgrifennu gan y dirprwy herodr."),
     (B, "P. C. Bartrum", "Welsh Genealogies AD 300–1400 and Welsh Genealogies AD 1400–1500", "University of Wales Press, 1974; National Library of Wales, 1983",
@@ -900,3 +893,17 @@ PAGES["family-history"] = L(
 import cymroglyphics as _CG  # noqa: E402
 for _sid, _items in _CG.NEW.items():
     SHELF_EXTRA[_sid] += _items
+
+
+# ---------- Books on Ifan's library list still in copyright or with no scan online (18 Nov 2026) ----------
+SHELF_EXTRA["lit"] += [
+    (B, "W. Jenkyn Thomas", "The Welsh Fairy Book", "T. Fisher Unwin, 1908, with pictures by Willy Pogány",
+     "Tales of Wales for young readers: the Tylwyth Teg, the lake maidens, giants and heroes. The text is still in copyright in the UK until 2030, so it cannot go in the library yet.",
+     "Chwedlau Cymru i ddarllenwyr ifanc: y Tylwyth Teg, morynion y llynnoedd, cewri ac arwyr. Mae’r testun dan hawlfraint yn y DU tan 2030, felly ni all fynd i’r llyfrgell eto."),
+    (P, "Edward Anwyl", "The Gododdin Poems", "Transactions of the Honourable Society of Cymmrodorion, session 1909–10",
+     "Anwyl’s work on the Gododdin of Aneirin. No scan of that volume is online yet; libraries with the Transactions hold it.",
+     "Gwaith Anwyl ar Gododdin Aneirin. Nid oes sgan o’r gyfrol honno ar-lein eto; mae llyfrgelloedd sydd â’r Trafodion yn ei chadw."),
+    (P, "Iolo Morganwg (Edward Williams)", "Salmau yr Eglwys yn yr Anialwch", "Merthyr Tudful, 1812; second part 1827",
+     "Iolo’s own hymns for the Unitarians of Glamorgan, a book of faith and freedom. No scan is online yet; the National Library of Wales holds copies.",
+     "Emynau Iolo ei hun i Undodiaid Morgannwg, llyfr ffydd a rhyddid. Nid oes sgan ar-lein eto; mae copïau gan Lyfrgell Genedlaethol Cymru."),
+]

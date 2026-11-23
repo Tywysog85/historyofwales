@@ -56,6 +56,7 @@ PAGE = {
     "story-druids.html": "g:druid-teaching@50% 30%",
     # The standing stones of Wales long read (src/stones.py)
     "story-stones.html": "c:Carew Cross - geograph.org.uk - 6878650.jpg@50% 30%",
+    "story-inscribed.html": "c:Catamanus Stone, in Llangadwaladr church. November 2018.jpg@50% 50%",
     # The ley lines and cairns of Wales long read (src/leylines.py)
     "story-leys.html": "c:Preseli Hills H2a.jpg@50% 45%",
     # Iron, Power and Protest: Merthyr and the Rising of 1831 (src/merthyr.py)
@@ -126,6 +127,10 @@ PAGE = {
     "story-coal.html": "g:place-blaenavon",
     "story-protest.html": "g:place-westgate",
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
+    "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
+    "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
+    "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
+    "person-love-jones-parry.html": "c:Vista de Gaiman.JPG",  # until the PC keeps his portrait (photos2.py); then take this out
     "story-arthur.html": "g:person-arthur",
     "story-glyndwr.html": "g:trea-pennal-letter",
     "story-longbow.html": "c:Longbowmen.jpg",
@@ -136,6 +141,7 @@ PAGE = {
     "story-brittany.html": "c:Procession des saints de Bretagne - diocèse de Rennes, cathédrale saint Pierre, Rennes, France.jpg",
     "story-revival.html": "g:person-gwynfor-evans",
     "story-iolo.html": "g:person-iolo-morganwg",
+    "story-coelbren.html": "g:person-dafydd-ap-gwilym",
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
@@ -244,6 +250,7 @@ PAGE = {
     "books-and-authors.html": "g:place-library",
     "further-reading.html": "g:place-library",
     "online-sources.html": "g:place-library",
+    "videos.html": "g:place-caerleon",
     "documents.html": "g:trea-llywelyn-seal",
     "symbols.html": "g:trea-lovespoon",
     "play.html": "g:place-caerleon",
@@ -360,6 +367,9 @@ EXTRA = {
     # the standing stones of Wales (src/stones.py)
     "Carew Cross - geograph.org.uk - 6878650.jpg": ("Michael Garlick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The Carew Cross, raised for Maredudd ab Edwin, king of Deheubarth", "Croes Caeriw, a godwyd i Faredudd ab Edwin, brenin Deheubarth"),
+    # the inscribed stones of Wales (src/inscribed.py)
+    "Catamanus Stone, in Llangadwaladr church. November 2018.jpg": ("Richard Keatinge", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The stone of King Cadfan, CATAMANUS REX SAPIENTISIMUS, at Llangadwaladr", "Carreg y Brenin Cadfan, CATAMANUS REX SAPIENTISIMUS, yn Llangadwaladr"),
     # the Britons in Brittany (src/brittany.py)
     "Abbaye de Landévennec.jpg": ("Rolf Krahl", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
            "The ruins of the abbey of Landévennec, founded by Gwenole", "Adfeilion abaty Landevenneg, a sefydlwyd gan Gwenole"),
@@ -637,10 +647,17 @@ def hero_img(ref, frame=False):
             SH.SMALL.setdefault(p["src"], (real[0], real[0], "page top, shown framed"))
         phone = " framed-phone" if real[0] < 390 or real[1] < 240 else ""
         return (f'<img class="scene photo hero-blur{phone}" src="{p["small"]}" alt="" decoding="async" style="object-fit:cover;object-position:{p["pos"]}">'
-                f'<img class="hero-frame{phone}" src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" '
+                f'<img class="hero-frame{phone}" src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" alt="{_alt(p)}" decoding="async" fetchpriority="high" '
                 f'style="--fh:{p["h"]}px;--r:{p["h"] / p["w"]:.4f}">')
     return (f'<img class="scene photo" src="{p["src"]}" srcset="{p["small"]} 600w, {p["src"]} {p["w"]}w" sizes="100vw" '
-            f'width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" style="object-fit:cover;object-position:{p["pos"]}">')
+            f'width="{p["w"]}" height="{p["h"]}" alt="{_alt(p)}" decoding="async" fetchpriority="high" style="object-fit:cover;object-position:{p["pos"]}">')
+
+
+def _alt(p):
+    """The page-top picture says what it shows (second review, 19 Nov 2026): its caption, "English‖Cymraeg", and each
+    page keeps its own half (src/welshpages.py, attr_lang). Cards and blurred copies stay alt="": the words beside them say it."""
+    en, cy = (_esc(p["en"]) or "").replace("‖", " "), (_esc(p["cy"] or p["en"]) or "").replace("‖", " ")
+    return f"{en}‖{cy}" if en else ""
 
 
 def card_img(path, era=None, sizes="(max-width: 700px) 100vw, 40vw"):
@@ -837,6 +854,11 @@ PAGE["story-thirteen-treasures.html"] = "c:" + _TT.TOP + "@50% 50%"
 
 # Water and the drowned valleys (src/drowned.py): the Cofiwch Dryweryn wall at Llanrhystud on the long read, and the
 # pictures of its new places, people and events (shown from Commons until tools/fetch_photos.py keeps copies)
+# Coins found in Wales (src/coins.py): the Llanfaches hoard at the top of the long read
+import coins as _CNSP
+EXTRA[_CNSP.TOP] = _CNSP.TOP_CREDIT
+PAGE["story-coins.html"] = "c:" + _CNSP.TOP + "@50% 50%"
+
 import drowned as _DRVP
 EXTRA[_DRVP.TOP] = _DRVP.TOP_CREDIT
 PAGE["story-drowned-valleys.html"] = "c:" + _DRVP.TOP + "@50% 55%"
@@ -849,8 +871,220 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
 
+import letters as _LTRSP
+EXTRA[_LTRSP.TOP] = _LTRSP.TOP_CREDIT
+PAGE["story-lost-letters.html"] = "c:" + _LTRSP.TOP + "@50% 30%"
+for _fig in _LTRSP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import crymychfort as _CRYFP
+EXTRA[_CRYFP.TOP] = _CRYFP.TOP_CREDIT
+PAGE["story-crymych-fort.html"] = "c:" + _CRYFP.TOP + "@50% 50%"
+for _fig in _CRYFP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import dictionaries as _WDICTP
+EXTRA[_WDICTP.TOP] = _WDICTP.TOP_CREDIT
+PAGE["story-welsh-dictionaries.html"] = "c:" + _WDICTP.TOP + "@50% 50%"
+for _fig in _WDICTP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import glyndwrwar as _GWARP  # Glyndŵr’s War of Independence and the Pennal Letter: pictures already on the event pages
+PAGE["story-glyndwr-war.html"] = "g:person-owain-glyndwr"
+PAGE["story-pennal-letter.html"] = "c:" + _GWARP.FIGS["copy"][0] + "@50% 35%"
+for _fig in _GWARP.FIGS.values():
+    EXTRA.setdefault(_fig[0], (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5]))
+import readers as _RDRP
+EXTRA[_RDRP.TOP] = _RDRP.TOP_CREDIT
+PAGE["story-nation-of-readers.html"] = "c:" + _RDRP.TOP + "@50% 50%"
+for _fig in _RDRP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import hillforts as _HFP
+EXTRA[_HFP.TOP] = _HFP.TOP_CREDIT
+PAGE["story-hillforts.html"] = "c:" + _HFP.TOP + "@50% 50%"
+for _fig in _HFP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import dustveil as _DUSTVP
+EXTRA[_DUSTVP.TOP] = _DUSTVP.TOP_CREDIT
+PAGE["story-dust-veil.html"] = "c:" + _DUSTVP.TOP + "@50% 50%"
+for _fig in _DUSTVP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import sunstones as _SUNSP
+EXTRA[_SUNSP.TOP] = _SUNSP.TOP_CREDIT
+PAGE["story-sun-stones.html"] = "c:" + _SUNSP.TOP + "@50% 50%"
+for _fig in _SUNSP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import firstchurch as _FCHP
+EXTRA[_FCHP.TOP] = _FCHP.TOP_CREDIT
+PAGE["story-first-church.html"] = "c:" + _FCHP.TOP + "@50% 50%"
+for _fig in _FCHP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import pytheas as _PYTP
+EXTRA[_PYTP.TOP] = _PYTP.TOP_CREDIT
+PAGE["story-pytheas.html"] = "c:" + _PYTP.TOP + "@50% 50%"
+for _fig in _PYTP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import firstbritons as _FBRP
+EXTRA[_FBRP.TOP] = _FBRP.TOP_CREDIT
+PAGE["story-first-britons.html"] = "c:" + _FBRP.TOP + "@50% 50%"
+for _fig in _FBRP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import againstrome as _AGRP
+EXTRA[_AGRP.TOP] = _AGRP.TOP_CREDIT
+PAGE["story-wales-against-rome.html"] = "c:" + _AGRP.TOP + "@50% 50%"
+for _fig in _AGRP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import peace as _PEACEP
+EXTRA[_PEACEP.TOP] = _PEACEP.TOP_CREDIT
+PAGE["story-voice-for-peace.html"] = "c:" + _PEACEP.TOP + "@50% 50%"
+for _fig in _PEACEP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import worldchangers as _WCHP
+EXTRA[_WCHP.TOP] = _WCHP.TOP_CREDIT
+PAGE["story-changed-the-world.html"] = "c:" + _WCHP.TOP + "@50% 50%"
+for _fig in _WCHP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import wool as _WOOLP
+EXTRA[_WOOLP.TOP] = _WOOLP.TOP_CREDIT
+PAGE["story-wool-and-the-looms.html"] = "c:" + _WOOLP.TOP + "@50% 45%"
+for _pg, _k in (("place-wool-museum.html", "cambrian-mills"), ("place-newtown-textile-museum.html", "newtown"),
+                ("person-j-geraint-jenkins.html", "cambrian-mills"), ("event-the-mills-of-the-west.html", "cambrian-mills"),
+                ("event-the-national-wool-museum-is-founded.html", "cambrian-mills")):
+    _fig = _WOOLP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+    PAGE[_pg] = "c:" + _fig[0] + "@50% 50%"
+for _k in ("station", "warehouse"):
+    _fig = _WOOLP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+PAGE["event-the-llanidloes-rising.html"] = "c:Llanidloes Great Oak Street.jpg"
+import blackox as _BOXP  # The Black Ox Bank (src/blackox.py): the long read and David Jones of Llandovery
+EXTRA[_BOXP.TOP] = _BOXP.TOP_CREDIT
+PAGE["story-black-ox-bank.html"] = "c:" + _BOXP.TOP + "@50% 50%"
+PAGE["person-david-jones-llandovery.html"] = "c:" + _BOXP.FIGS["plaque"][0] + "@50% 40%"
+for _fig in _BOXP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import drovers as _DROVP  # The drovers (src/drovers.py): its three long reads
+for _fig in _DROVP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+for _sid, _k in _DROVP.TOPS.items():
+    PAGE["story-" + _sid + ".html"] = "c:" + _DROVP.FIGS[_k][0] + "@50% 50%"
+import iron as _IRONP  # Iron and tinplate (src/iron.py): the long read and its new pages
+EXTRA[_IRONP.TOP] = _IRONP.TOP_CREDIT
+PAGE["story-iron-and-tinplate.html"] = "c:" + _IRONP.TOP + "@50% 50%"
+for _pg, _k in (("person-richard-crawshay.html", "crawshay"), ("person-john-hanbury.html", "hanbury"),
+                ("place-cyfarthfa-castle.html", "castle"), ("place-dowlais-ironworks.html", "engine"),
+                ("place-kidwelly-tinplate.html", "kidwelly"), ("event-tinplate-at-pontypool.html", "treforest"),
+                ("event-the-mckinley-tariff.html", "kidwelly")):
+    _fig = _IRONP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+    PAGE[_pg] = "c:" + _fig[0] + ("@50% 25%" if _k in ("crawshay", "hanbury") else "@50% 50%")
+for _fig in _IRONP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
+import bluebooks as _BBP  # The Blue Books of 1847 (src/bluebooks.py)
+PAGE["story-blue-books.html"] = "c:" + _BBP.TOP + "@50% 30%"
+for _pg, _fig, _pos in (("person-ieuan-gwynedd.html", _BBP.FIGS["ieuan"], "50% 25%"), ("person-jane-williams-ysgafell.html", _BBP.FIGS["jane"], "50% 20%"),
+                       ("person-r-j-derfel.html", _BBP.FIGS["derfel"], "50% 30%")):
+    PAGE[_pg] = "c:" + _fig[0] + "@" + _pos
+for _fig in list(_BBP.FIGS.values()) + [_BBP.WN_FIG] + list(_BBP.PFIGS.values()):
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
+import lawsacts as _LWAP  # Law and union: the Laws in Wales Acts (src/lawsacts.py)
+PAGE["story-laws-in-wales-acts.html"] = "c:" + _LWAP.TOP + "@50% 40%"
+for _fig in _LWAP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
 # Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
 import saintpages as _SPGP
 for _k, _v in _SPGP.PICS.items():
+    if isinstance(_v, str):  # a picture already on the site ("g:<gallery id>", "q:<place photo id>" ...)
+        PAGE[f"person-{_k}.html"] = _v
+        continue
     EXTRA[_v[0]] = tuple(_v[1:6])
     PAGE[f"person-{_k}.html"] = "c:" + _v[0]
+
+import ww2 as _WW2P  # Wales at War and The Blitz on Wales (src/ww2.py)
+for _fig in _WW2P.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+PAGE["story-wales-at-war.html"] = "c:" + _WW2P.HUB_TOP + "@50% 50%"
+PAGE["story-blitz-on-wales.html"] = "c:" + _WW2P.BLITZ_TOP + "@50% 40%"
+PAGE["story-home-front-wales.html"] = "c:" + _WW2P.HOME_TOP + "@50% 50%"
+PAGE["story-researching-the-war.html"] = "c:" + _WW2P.RESEARCH_TOP + "@50% 50%"
+PAGE["place-henllan-chapel.html"] = "c:" + _WW2P.FIGS["henllan"][0] + "@50% 50%"
+PAGE["person-lynette-roberts.html"] = "c:Beach and village houses at Llansteffan - geograph.org.uk - 4155352.jpg@50% 50%"
+PAGE["story-welsh-regiments-1944.html"] = "c:" + _WW2P.DDAY_TOP + "@50% 30%"
+
+import civilwar as _CWP  # The Civil War in Wales (src/civilwar.py): four long reads, the place and event pages
+import chapels as _CHPP
+for _fig in _CWP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+for _pg, (_k, _pos) in _CWP.TOPS.items():
+    PAGE[_pg] = "c:" + _CWP.FIGS[_k][0] + "@" + _pos
+for _pg, _file in (("event-the-council-at-ludlow-falls-silent.html", _CWP.FIGS["ludlow"][0]), ("event-poyer-is-shot.html", _CWP.FIGS["pembroke"][0]),
+                   ("event-the-propagation-act.html", _CHPP.TOP), ("event-the-act-of-uniformity.html", _CHPP.FIGS["maesint"][0])):
+    PAGE[_pg] = "c:" + _file + "@50% 50%"
+EXTRA[_CHPP.TOP] = _CHPP.TOP_CREDIT
+EXTRA[_CHPP.FIGS["maesint"][0]] = tuple(_CHPP.FIGS["maesint"][1:6])
+# The six Civil War people and Golden Grove: their pictures (src/civilwar.py PHOTOS), with credits
+_CWLIC = {"Public domain": ("Public domain", _PD), "CC BY-SA 4.0": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0"),
+          "CC BY-SA 3.0": ("CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0")}
+for _pid, (_file, _en, _cy, _credit) in _CWP.PHOTOS.items():
+    _by, _, _lic = _credit.rpartition(", ")
+    if _file not in EXTRA:
+        EXTRA[_file] = (_by or "Unknown artist", _CWLIC[_lic][0], _CWLIC[_lic][1], _en, _cy)
+    PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
+PAGE["place-golden-grove.html"] = "c:" + _CWP.PHOTOS["richard-vaughan-carbery"][0] + "@50% 25%"
+
+import rowlandjones as _RJP  # Rowland Jones of Llŷn (src/rowlandjones.py): Llanbedrog church at the top of his page
+PAGE["person-rowland-jones.html"] = "c:" + _RJP.TOP + "@50% 45%"
+for _fig in _RJP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
+# R. W. Morgan (src/person_long_industrial_n.py, 20 November 2026); shown from Commons until fetch_photos keeps a copy
+PAGE["person-r-w-morgan.html"] = "c:Y Punch Cymraeg cartoon, April 1858.jpg"
+EXTRA["Y Punch Cymraeg cartoon, April 1858.jpg"] = ("Ellis Owen Ellis, Y Punch Cymraeg, 1858 (National Library of Wales)", "Public domain", _PD,
+    "Y Punch Cymraeg, April 1858: R. W. Morgan, champion of Welsh in the churches and schools of Wales, drives out three bishops who could not speak Welsh",
+    "Y Punch Cymraeg, Ebrill 1858: R. W. Morgan, pencampwr y Gymraeg yn eglwysi ac ysgolion Cymru, yn gyrru allan dri esgob na fedrent siarad Cymraeg")
+
+# The "Cymry not Celts" authors (src/person_long_industrial_o.py, src/person_long_today_o.py, 20 November 2026); shown from Commons
+_SA4 = "https://creativecommons.org/licenses/by-sa/4.0/"
+PAGE["person-william-betham.html"] = "c:Athenaeum Portraits (BM 1870,0514.1788).jpg"
+EXTRA["Athenaeum Portraits (BM 1870,0514.1788).jpg"] = ("William Drummond after Daniel Maclise, Athenaeum Portraits, about 1836 (British Museum)", "Public domain", _PD,
+    "Sir William Betham, Ulster King of Arms, drawn by Daniel Maclise", "Syr William Betham, Ulster King of Arms, wedi’i dynnu gan Daniel Maclise")
+PAGE["person-sharon-turner.html"] = "c:Sharon Turner by Sir Martin Archer Shee.jpg"
+EXTRA["Sharon Turner by Sir Martin Archer Shee.jpg"] = ("Sir Martin Archer Shee (National Portrait Gallery, London)", "Public domain", _PD,
+    "Sharon Turner, historian of the first Britons", "Sharon Turner, hanesydd y Brythoniaid cyntaf")
+PAGE["person-simon-james.html"] = "c:Simon James at Beaumont Hamel 1.jpg"
+EXTRA["Simon James at Beaumont Hamel 1.jpg"] = ("Simon T. James", "CC BY-SA 4.0", _SA4,
+    "Simon James, archaeologist, at Beaumont-Hamel, 2016", "Simon James, archaeolegydd, yn Beaumont-Hamel, 2016")
+PAGE["person-john-collis.html"] = "c:Archæologia Britannica 6.jpg"
+EXTRA["Archæologia Britannica 6.jpg"] = ("Edward Lhuyd, Archaeologia Britannica, 1707 (National Library of Scotland)", "CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/",
+    "The title page of Edward Lhuyd’s Archaeologia Britannica (1707), where the name ‘Celtic’ for the island languages began", "Wynebddalen Archaeologia Britannica Edward Lhuyd (1707), lle dechreuodd yr enw ‘Celtaidd’ ar ieithoedd yr ynysoedd")
+
+# Johnny Owen's statue in Merthyr, for his page (src/person_long_boxers.py, 23 November 2026); loads from Commons until
+# tools/fetch_photos.py keeps a copy on the site
+EXTRA["Johnny Owen statue, Merthyr Tydfil.jpg"] = ("14GTR", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+    "The bronze statue of Johnny Owen by James Done in St Tydfil’s Shopping Centre, Merthyr Tydfil, unveiled in 2002",
+    "Cerflun efydd Johnny Owen gan James Done yng Nghanolfan Siopa Tudful Sant, Merthyr Tudful, a ddadorchuddiwyd yn 2002")
+PAGE["person-johnny-owen.html"] = "c:Johnny Owen statue, Merthyr Tydfil.jpg@50% 20%"
+
+# Jim Driscoll, for his new page (src/person_long_boxers_b.py, 23 November 2026); loads from Commons until
+# tools/fetch_photos.py keeps a copy on the site
+EXTRA["Jim Driscoll Portrait.jpg"] = ("George Grantham Bain Collection, Library of Congress", "Public domain", _PD,
+    "Peerless Jim Driscoll of Cardiff, featherweight champion of Britain and Europe",
+    "Peerless Jim Driscoll o Gaerdydd, pencampwr pwysau plu Prydain ac Ewrop")
+PAGE["person-jim-driscoll.html"] = "c:Jim Driscoll Portrait.jpg@50% 20%"
+
+# The five boxers of batch 2 (src/person_long_boxers_c.py, _d.py, 23 November 2026); load from Commons until
+# tools/fetch_photos.py keeps a copy on the site
+EXTRA["Cardiff Arms Park (25551339775).jpg"] = ("Jeremy Segrott", "CC BY 2.0", _BY + "2.0",
+    "Cardiff Arms Park, where Steve Robinson defended his world title in 1995",
+    "Parc yr Arfau, lle amddiffynnodd Steve Robinson ei deitl byd yn 1995")
+EXTRA["Enzo Maccarinelli.jpg"] = ("Vintagekits", "CC BY 3.0", _BY + "3.0",
+    "Enzo Maccarinelli, Swansea’s first world champion",
+    "Enzo Maccarinelli, pencampwr byd cyntaf Abertawe")
+EXTRA["Nathan Cleverly 2010.jpg"] = ("Jon Candy", "CC BY-SA 2.0", _BYSA + "2.0",
+    "Nathan Cleverly in 2010, the year he became champion of Europe",
+    "Nathan Cleverly yn 2010, y flwyddyn y daeth yn bencampwr Ewrop")
+PAGE["person-colin-jones.html"] = "c:A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg"
+PAGE["person-steve-robinson.html"] = "c:Cardiff Arms Park (25551339775).jpg"
+PAGE["person-robbie-regan.html"] = "c:Blackwood from the air.jpg"
+PAGE["person-enzo-maccarinelli.html"] = "c:Enzo Maccarinelli.jpg@50% 30%"
+PAGE["person-nathan-cleverly.html"] = "c:Nathan Cleverly 2010.jpg@50% 20%"

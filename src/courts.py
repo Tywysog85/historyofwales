@@ -1003,7 +1003,7 @@ def setup(build_globals):
 
 
 def games():
-    """Rows for GAMES in build.py (play.html), one per court."""
+    """Rows for TOURS in build.py (courts.html, under Map), one per court."""
     return [(f"court-{c['id']}.html", "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in COURTS]
 
 
@@ -1039,8 +1039,7 @@ def _still_v(cid, sid):
 def page(c):
     bi, section, hero, SITE, e = g["bi"], g["section"], g["hero"], g["SITE"], g["e"]
     cid = c["id"]
-    href, en_c, cy_c = c["crumbs"]
-    top = hero(c["era"], f'<a href="index.html">{SITE}</a> / <a href="{href}">{bi(en_c, cy_c)}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book",
+    top = hero(c["era"], f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Map", "Map")}</a> / <a href="courts.html">{bi("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D")}</a>', "book",
                c["eyebrow"][0], c["eyebrow"][1], c["title"][0], c["title"][1], c["sub"][0], c["sub"][1], art="castle")
     stage = (f'<div class="ll-stage ct" id="ll-stage"><img class="ll-poster" src="court/{cid}-poster.webp?v={_still_v(cid, "poster")}" alt="" width="1200" height="675" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi("The court is drawn on your device, so it takes a moment to load. On a slow connection, look at it in pictures instead.", "Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho. Ar gysylltiad araf, edrychwch arno mewn lluniau yn lle hynny.")}</p>'
@@ -1080,7 +1079,7 @@ def page(c):
              '<script>' + START_JS.replace("__JS__", f"./court-{cid}.js?v={v}") + '</script>\n')
     ld = {"@context": "https://schema.org", "@type": "LandmarksOrHistoricalBuildings", "name": c["ld"]["name"], "description": c["ld"]["description"],
           "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]}}
-    return g["page"](f"court-{cid}.html", c["seo"][0], c["seo"][1], main, era=c["era"], ld=ld, active="play.html", track=f"game:court-{cid}", extra=extra)
+    return g["page"](f"court-{cid}.html", c["seo"][0], c["seo"][1], main, era=c["era"], ld=ld, active="map.html", track=f"game:court-{cid}", extra=extra)
 
 
 def pages():

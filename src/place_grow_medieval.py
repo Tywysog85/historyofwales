@@ -81,26 +81,6 @@ GROW["cilmeri"] = dict(en=[
     "Mae Cilmeri ryw 3 km i’r gorllewin o Lanfair-ym-Muallt. Nodwyd y fan lle dywedir i Lywelyn syrthio yn 1902 gan obelisg carreg, a ddisodlwyd yn 1956 gan floc o wenithfaen o Chwarel Trefor yn ei sir enedigol, Sir Gaernarfon.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
 ])
 
-GROW["chepstow"] = dict(en=[
-    "## Roman tile",
-    "Building began in 1067 under William fitz Osbern, a close friend of William the Conqueror, making Chepstow one of the first Norman strongholds in Wales, and reused Roman tile can be seen in its Great Tower. William Marshal and Roger Bigod added to it over the next two centuries.[[cite:g09-cadw-chepstow,g09-ggat-wye003,g11-coflein-chepstow]]",
-    "## The Somersets",
-    "In the Wars of the Roses Jasper Tudor fled to Chepstow in 1471 and there slew Sir Roger Vaughan of Tretower. Later the castle passed to Charles Somerset, who, like William Marshal and Roger Bigod before him, left his mark on it, and in the seventeenth century it was made strong again against artillery.[[cite:gl-jasper-dwb,g72-evans-vaughan,g09-cadw-chepstow,g09-cadw-chepstowcastle-lb]]",
-    "## Sieges and a prisoner",
-    "In the Civil War of 1648 Sir Nicholas Kemeys declared for the king at Chepstow, and he was killed defending the castle. Afterwards it held political prisoners, among them Henry Marten, who had signed the death warrant of Charles I; he was kept here for twenty years until his death in 1680, and Marten’s Tower bears his name.[[cite:g27-bcw-1648,g72-coxe-chepstow,g11-coflein-chepstow]]",
-    "## A film set",
-    "In 2013 the castle became a film set for the fiftieth anniversary of Doctor Who, when David Tennant and Matt Smith filmed here while the castle stayed open to visitors.[[cite:fin3-argus-chepstow]]",
-], cy=[
-    "## Teils Rhufeinig",
-    "Dechreuwyd codi’r castell yn 1067 dan William fitz Osbern, cyfaill agos i Wilym Goncwerwr, gan wneud Cas-gwent yn un o’r cadarnleoedd Normanaidd cyntaf yng Nghymru, a gellir gweld teils Rhufeinig wedi’u hailddefnyddio yn ei Dŵr Mawr. Ychwanegodd William Marshal a Roger Bigod ato dros y ddwy ganrif nesaf.[[cite:g09-cadw-chepstow,g09-ggat-wye003,g11-coflein-chepstow]]",
-    "## Teulu Somerset",
-    "Yn Rhyfeloedd y Rhosynnau ffodd Siasbar Tudur i Gas-gwent yn 1471 a lladd Syr Roger Vaughan o Dretŵr yno. Yn ddiweddarach aeth y castell i Charles Somerset, a adawodd ei ôl arno, fel William Marshal a Roger Bigod o’i flaen, ac yn yr ail ganrif ar bymtheg fe’i cryfhawyd eto rhag magnelau.[[cite:gl-jasper-dwb,g72-evans-vaughan,g09-cadw-chepstow,g09-cadw-chepstowcastle-lb]]",
-    "## Gwarchaeau a charcharor",
-    "Yn Rhyfel Cartref 1648 cyhoeddodd Syr Nicholas Kemeys dros y brenin yng Nghas-gwent, a lladdwyd ef yn amddiffyn y castell. Wedyn daliai garcharorion gwleidyddol, yn eu plith Henry Marten, a lofnododd warant marwolaeth Siarl I; fe’i cadwyd yma am ugain mlynedd hyd ei farw yn 1680, ac mae Tŵr Marten yn dwyn ei enw.[[cite:g27-bcw-1648,g72-coxe-chepstow,g11-coflein-chepstow]]",
-    "## Set ffilm",
-    "Yn 2013 daeth y castell yn set ffilm ar gyfer hanner canmlwyddiant Doctor Who, pan fu David Tennant a Matt Smith yn ffilmio yma tra bo’r castell yn dal ar agor i ymwelwyr.[[cite:fin3-argus-chepstow]]",
-])
-
 GROW["tintern"] = dict(en=[
     "## Daughters of Tintern",
     "Tintern’s monks founded daughter houses of their own, at Kingswood in Gloucestershire by 1139 and at Tintern Parva in Ireland in 1201–3. The first Mass at the high altar of the new church was heard in 1288, and the great church was consecrated in 1301. The abbey closed on 8 September 1536, after four centuries of monastic life.[[cite:g04-cist-tintern,g04-cadw-tintern,g07-coflein-tintern,g07-cadw-tintern]]",
@@ -141,74 +121,4 @@ GROW["strataflorida"] = dict(en=[
     "Drwy’r drydedd ganrif ar ddeg safai’r abaty’n gadarn dros achos y Cymry: yn 1238 galwodd Llywelyn Fawr y tywysogion yma i dyngu llw o ffyddlondeb i’w fab Dafydd, ac yma yr ysgrifennwyd Brut y Tywysogion. Claddwyd Dafydd ap Gwilym yma, ac ym mis Hydref 1401 daeth Harri IV i Ystrad Fflur ar ei ymgyrch yn erbyn Owain Glyndŵr.[[cite:lp-strataflorida-coflein,g07-cadw-strata,g07-dhi-strata,g06-cadw-lb-strata,gl-ogs-1401]]",
 ])
 
-GROW["dinefwr"] = dict(en=[
-    "## Dinefwr Park",
-    "The castle stands in Dinefwr Park, an 800-acre estate near Llandeilo cared for by the National Trust, with some of the oldest trees in Britain. Its ruins sit on a high wooded ridge above the winding Tywi, the traditional capital of the south-west.[[cite:g72-nt-dinefwr,lp-dinefwr-coflein]]",
-    "## The white cattle",
-    "The rare White Park cattle graze the park. They have been linked with Dinefwr since the ninth century and are probably the oldest breed of cattle native to these islands; in the early Middle Ages fines were paid to the lords of Dinefwr in these cattle, and folklore ties them to the Lady of the Lake and the Physicians of Myddfai.[[cite:g72-nt-dinefwr,g03-nt-whitepark]]",
-    "## Roman forts in the park",
-    "Between 2003 and 2007 survey and digging in the park found two Roman forts, one on top of the other, with their roads, a civilian settlement and perhaps a bath-house, all exceptionally well preserved.[[cite:g03-heneb-llandeilo-forts]]",
-    "## Newton House",
-    "The lower town of Newton, Y Drenewydd, is first recorded in 1297, beside the upper town by the castle, first named in 1281. Dinefwr Park and Newton House were later home for more than 300 years to the Rhys or Rice family, descendants of a powerful Welsh prince, and the great round tower of the castle is crowned by the remains of a summerhouse of the seventeenth century.[[cite:ct-gatehouse-dinefwr,g72-nt-dinefwr,lp-dinefwr-coflein]]",
-], cy=[
-    "## Parc Dinefwr",
-    "Saif y castell ym Mharc Dinefwr, ystâd 800 erw ger Llandeilo yng ngofal yr Ymddiriedolaeth Genedlaethol, gyda rhai o goed hynaf Prydain. Saif yr adfeilion ar grib uchel goediog uwchben troadau afon Tywi, prifddinas draddodiadol y de-orllewin.[[cite:g72-nt-dinefwr,lp-dinefwr-coflein]]",
-    "## Y gwartheg gwynion",
-    "Mae’r Gwartheg Gwynion prin yn pori’r parc. Fe’u cysylltir â Dinefwr ers y nawfed ganrif, ac mae’n debyg mai hwy yw’r brid hynaf o wartheg brodorol yr ynysoedd hyn; yn yr Oesoedd Canol cynnar telid dirwyon i arglwyddi Dinefwr yn y gwartheg hyn, ac mae llên gwerin yn eu cysylltu â Morwyn y Llyn a Meddygon Myddfai.[[cite:g72-nt-dinefwr,g03-nt-whitepark]]",
-    "## Caerau Rhufeinig yn y parc",
-    "Rhwng 2003 a 2007 daeth arolwg a chloddio yn y parc o hyd i ddwy gaer Rufeinig, y naill ar ben y llall, gyda’u ffyrdd, anheddiad sifil ac efallai faddondy, oll wedi’u cadw’n eithriadol o dda.[[cite:g03-heneb-llandeilo-forts]]",
-    "## Tŷ Newton",
-    "Cofnodir tref isaf y Drenewydd gyntaf yn 1297, ger y dref uchaf wrth y castell, a enwir gyntaf yn 1281. Yn ddiweddarach bu Parc Dinefwr a Thŷ Newton yn gartref am dros 300 mlynedd i deulu Rhys neu Rice, disgynyddion tywysog Cymreig grymus, ac mae olion tŷ haf o’r ail ganrif ar bymtheg ar ben tŵr crwn mawr y castell.[[cite:ct-gatehouse-dinefwr,g72-nt-dinefwr,lp-dinefwr-coflein]]",
-])
 
-GROW["dolbadarn"] = dict(en=[
-    "## Llyn Padarn",
-    "The castle looks over Llyn Padarn, and in July 1958 the rowing races of the British Empire and Commonwealth Games, held in Wales that year, were rowed on its waters, the finals in rough water.[[cite:fin3-rowing1958]]",
-    "## From lake to sea",
-    "At its south-eastern end the lake joins Llyn Peris, now the lower lake of the Dinorwig pumped-storage power station, into which water runs down from Marchlyn Mawr through tunnels deep under Elidir. In the eighteenth century Marged vch Ifan lived at Penllyn at the foot of Llyn Padarn, ferrying copper ore down the lake in boats she built herself.[[cite:g72-coflein-dinorwigpower,pv-marged-dwb]]",
-    "## Llanberis",
-    "Below the castle lies Llanberis, at the foot of Yr Wyddfa. The Llanberis Path, the longest and most gradual of the main paths to the summit, begins here.[[cite:fin3-dp-snowdonpaths]]",
-], cy=[
-    "## Llyn Padarn",
-    "Mae’r castell yn edrych dros Lyn Padarn, ac ym mis Gorffennaf 1958 rhwyfwyd rasys Gemau’r Ymerodraeth Brydeinig a’r Gymanwlad, a gynhaliwyd yng Nghymru y flwyddyn honno, ar ei ddyfroedd, a’r rowndiau terfynol ar ddŵr garw.[[cite:fin3-rowing1958]]",
-    "## O’r llyn i’r môr",
-    "Yn ei ben de-ddwyreiniol mae’r llyn yn ymuno â Llyn Peris, sydd bellach yn llyn isaf gorsaf bŵer storio-pwmp Dinorwig, y mae dŵr yn rhedeg iddo o Farchlyn Mawr drwy dwneli’n ddwfn dan Elidir. Yn y ddeunawfed ganrif roedd Marged vch Ifan yn byw ym Mhenllyn ar droed Llyn Padarn, yn cludo mwyn copr ar hyd y llyn mewn cychod a wnaeth ei hun.[[cite:g72-coflein-dinorwigpower,pv-marged-dwb]]",
-    "## Llanberis",
-    "Islaw’r castell mae Llanberis, wrth droed yr Wyddfa. Mae Llwybr Llanberis, yr hiraf a’r mwyaf graddol o’r prif lwybrau i’r copa, yn cychwyn yma.[[cite:fin3-dp-snowdonpaths]]",
-])
-
-GROW["ybere"] = dict(en=[
-    "## Edward’s little town",
-    "Llywelyn ab Iorwerth built Castell y Bere in 1221 to guard the southern edge of his lands, and it surrendered to Edward I in April 1283. Its ruins still show two long D-shaped towers of a kind typical of Welsh castles, and a carefully defended entrance with ditches and two gate-towers. Edward set up a small borough beside it, but after the Welsh rising of 1294–5 neither castle nor town was used again.[[cite:lp-ybere-coflein]]",
-    "## Mary Jones of Llanfihangel",
-    "Castell y Bere stands near Llanfihangel-y-pennant, where Mary Jones lived at the foot of Cadair Idris. Born in December 1784 to poor weavers at Ty’n-y-ddôl, she learned to read in the school Thomas Charles’s teacher John Ellis kept at Abergynolwyn, and saved for years to buy a Welsh Bible. In 1800 she walked 26 miles barefoot to Bala, and her journey led to the founding of the British and Foreign Bible Society.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
-    "## Her Bible and her home",
-    "Mary died at Bryn-crug in December 1864 and is buried there. A monument with an open Bible stands in the ruins of her old home at Ty’n-y-ddôl, and her own Bible is kept in the Bible Society’s archives at Cambridge University Library.[[cite:g13-james-bala,g13-cadw-maryjones,g13-cam-maryjones]]",
-], cy=[
-    "## Tref fach Edward",
-    "Cododd Llywelyn ab Iorwerth Gastell y Bere yn 1221 i warchod ffin ddeheuol ei diroedd, ac ildiodd i Edward I ym mis Ebrill 1283. Mae’r adfeilion yn dal i ddangos dau dŵr hir ar ffurf D, o fath sy’n nodweddiadol o gestyll Cymreig, a mynedfa wedi’i hamddiffyn yn ofalus gyda ffosydd a dau dŵr porth. Sefydlodd Edward fwrdeistref fach wrth ei ymyl, ond wedi gwrthryfel y Cymry yn 1294–5 ni ddefnyddiwyd y castell na’r dref byth wedyn.[[cite:lp-ybere-coflein]]",
-    "## Mary Jones o Lanfihangel",
-    "Saif Castell y Bere ger Llanfihangel-y-pennant, lle bu Mary Jones yn byw wrth droed Cadair Idris. Ganed hi ym mis Rhagfyr 1784 i wehyddion tlawd yn Nhy’n-y-ddôl, dysgodd ddarllen yn yr ysgol a gadwai John Ellis, athro Thomas Charles, yn Abergynolwyn, a chynilodd am flynyddoedd i brynu Beibl Cymraeg. Yn 1800 cerddodd 26 milltir yn droednoeth i’r Bala, ac arweiniodd ei thaith at sefydlu’r Feibl Gymdeithas Frutanaidd a Thramor.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
-    "## Ei Beibl a’i chartref",
-    "Bu farw Mary ym Mryn-crug ym mis Rhagfyr 1864 ac fe’i claddwyd yno. Saif cofeb â Beibl agored yn adfeilion ei hen gartref yn Nhy’n-y-ddôl, a chedwir ei Beibl ei hun yn archifau’r Feibl Gymdeithas yn Llyfrgell Prifysgol Caergrawnt.[[cite:g13-james-bala,g13-cadw-maryjones,g13-cam-maryjones]]",
-])
-
-GROW["caerffili"] = dict(en=[
-    "## Ffili’s fort",
-    "Caerffili is taken to mean the fort of Ffili: by tradition Cenydd founded a school of learning here, and when he moved to Gower he left it to his son Ffili, who built a caer, a defensive wall, around it. Long before, the Roman road from Brecon over Gelligaer Common ran down through Caerffili to Cardiff.[[cite:g09-morgan-handbook,vl-gelligaer-hlc]]",
-    "## Ifor Bach’s land",
-    "The castle stands in the old cantref of Senghennydd, the land of Ifor Bach and his line. The lords of Glamorgan took upland Senghennydd in 1267, and in 1268 Gilbert de Clare began the castle in answer to the advance of Llywelyn ap Gruffudd. In 1316 Ifor Bach’s great-grandson Llywelyn Bren rose and laid siege to it.[[cite:lp-caerffili-coflein,g09-cadw-caerphilly-lb,g09-cardiffcastle-bren,g19-dwb-bren]]",
-    "## The Van",
-    "After 1583 Thomas Lewis rebuilt his manor nearby, the Van, and it is said that its stone came from the ruins of the castle. In 1616 his son Sir Edward Lewis bought St Fagans Castle and moved there, and the Van was left to fall into ruin.[[cite:g72-cadw-vangatehouse,g72-coflein-van,g72-dwb-lewisvan]]",
-    "## Caerffili today",
-    "Every summer since 1998 the Big Cheese festival has filled the ground around the castle, with teams carrying a wooden cheese round the walls in the Great Cheese Race. The comedian Tommy Cooper was born in the town in 1921, and in 2008 Sir Anthony Hopkins unveiled a 9 ft bronze of him opposite the castle.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
-], cy=[
-    "## Caer Ffili",
-    "Deellir mai caer Ffili yw ystyr Caerffili: yn ôl traddodiad sefydlodd Cenydd ysgol ddysg yma, a phan symudodd i Benrhyn Gŵyr gadawodd hi i’w fab Ffili, a gododd gaer, mur amddiffynnol, o’i chwmpas. Ymhell cyn hynny rhedai’r ffordd Rufeinig o Aberhonddu dros Gomin Gelligaer i lawr drwy Gaerffili i Gaerdydd.[[cite:g09-morgan-handbook,vl-gelligaer-hlc]]",
-    "## Gwlad Ifor Bach",
-    "Saif y castell yn hen gantref Senghennydd, gwlad Ifor Bach a’i linach. Cymerodd arglwyddi Morgannwg Senghennydd uchaf yn 1267, ac yn 1268 dechreuodd Gilbert de Clare godi’r castell yn ateb i ymdaith Llywelyn ap Gruffudd. Yn 1316 cododd Llywelyn Bren, gor-ŵyr Ifor Bach, mewn gwrthryfel a gwarchae arno.[[cite:lp-caerffili-coflein,g09-cadw-caerphilly-lb,g09-cardiffcastle-bren,g19-dwb-bren]]",
-    "## Y Fan",
-    "Wedi 1583 ailgododd Thomas Lewis ei faenordy gerllaw, y Fan, a dywedir mai o adfeilion y castell y daeth ei gerrig. Yn 1616 prynodd ei fab Syr Edward Lewis Gastell Sain Ffagan a symud yno, a gadawyd y Fan i fynd yn adfail.[[cite:g72-cadw-vangatehouse,g72-coflein-van,g72-dwb-lewisvan]]",
-    "## Caerffili heddiw",
-    "Bob haf ers 1998 mae gŵyl y Caws Mawr wedi llenwi’r tir o gwmpas y castell, gyda thimau’n cario caws pren o gwmpas y muriau yn Ras Fawr y Caws. Ganed y digrifwr Tommy Cooper yn y dref yn 1921, ac yn 2008 dadorchuddiodd Syr Anthony Hopkins gerflun efydd 9 troedfedd ohono gyferbyn â’r castell.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
-])

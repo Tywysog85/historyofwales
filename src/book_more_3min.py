@@ -149,8 +149,8 @@ CITES["bk3-lbs-vesp"] = dict(
 CITES["bk3-dwb-padarn"] = dict(
     short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
     t="Padarn (Paternus), saint", by=("Emrys George Bowen, " + _DWB_BY[0], "Emrys George Bowen, " + _DWB_BY[1]),
-    note=("A reputed contemporary of David and Teilo; his solitary Life is found in the collection known as B.M. MS Vespasian A. xiv, and in it he is said to have come from Brittany; Canon G. H. Doble favoured seeking a Welsh ‘Llydaw’ in south-east Wales; the fame of his clas at Llanbadarn Fawr lived on into Norman times.",
-          "Cyfoeswr honedig i Ddewi a Theilo; mae ei unig Fuchedd yn y casgliad a elwir B.M. MS Vespasian A. xiv, a dywedir ynddi iddo ddod o Lydaw; ffafriai’r Canon G. H. Doble chwilio am ‘Lydaw’ Gymreig yn ne-ddwyrain Cymru; parhaodd bri ei glas yn Llanbadarn Fawr hyd gyfnod y Normaniaid."),
+    note=("A reputed contemporary of David and Teilo; his solitary Life is found in the collection known as B.M. MS Vespasian A. xiv, and in it he is said to have come from Brittany; Canon G. H. Doble favoured seeking a Welsh ‘Llydaw’ in south-east Wales (Gwent and Morgannwg); the fame of his clas at Llanbadarn Fawr lived on into Norman times.",
+          "Cyfoeswr honedig i Ddewi a Theilo; mae ei unig Fuchedd yn y casgliad a elwir B.M. MS Vespasian A. xiv, a dywedir ynddi iddo ddod o Lydaw; ffafriai’r Canon G. H. Doble chwilio am ‘Lydaw’ Gymreig yn ne-ddwyrain Cymru (Gwent a Morgannwg); parhaodd bri ei glas yn Llanbadarn Fawr hyd gyfnod y Normaniaid."),
     url="https://biography.wales/article/s-PADA-SAN-0560", lang="en")
 CITES["bk3-lbs-peblig"] = dict(
     short=("Lives of the British Saints", "Lives of the British Saints"),
@@ -190,7 +190,7 @@ CITES["bk3-johnston-dg"] = dict(
     short=("Johnston, Dafydd ap Gwilym", "Johnston, Dafydd ap Gwilym"),
     t="The Manuscript Tradition (Dafydd ap Gwilym.net), ‘The White Book of Hergest’",
     by=("Dafydd Johnston, dafyddapgwilym.net, Swansea University", "Dafydd Johnston, dafyddapgwilym.net, Prifysgol Abertawe"),
-    note=("The main activity in copying Dafydd’s poems in the second half of the fifteenth century was in the south-east, to which the lost White Book of Hergest belonged; it was destroyed with several other Wynnstay manuscripts in a fire at a bookbinder’s shop in London in 1810; a substantial vellum manuscript with a varied collection of poetry and prose; Lewys Glyn Cothi wrote four of his poems in it, including ones to Tomas Fychan of Hergest and his son Watcyn Fychan datable after 1469; probably Watcyn commissioned the collection of Dafydd’s poems written in it in the 1470s or 80s; John Davies copied 27 texts in Peniarth 49 and noted variants against 11 more; 23 were copied in Wy 2 in the seventeenth century; the collection numbered 38 poems.",
+    note=("The main activity in copying Dafydd’s poems in the second half of the fifteenth century was in the south-east (Gwent and Morgannwg), to which the lost White Book of Hergest belonged; it was destroyed with several other Wynnstay manuscripts in a fire at a bookbinder’s shop in London in 1810; a substantial vellum manuscript with a varied collection of poetry and prose; Lewys Glyn Cothi wrote four of his poems in it, including ones to Tomas Fychan of Hergest and his son Watcyn Fychan datable after 1469; probably Watcyn commissioned the collection of Dafydd’s poems written in it in the 1470s or 80s; John Davies copied 27 texts in Peniarth 49 and noted variants against 11 more; 23 were copied in Wy 2 in the seventeenth century; the collection numbered 38 poems.",
           "Yn y de-ddwyrain y bu’r prif waith o gopïo cerddi Dafydd yn ail hanner y bymthegfed ganrif, a pherthynai Llyfr Gwyn Hergest coll i’r ardal honno; dinistriwyd ef gyda sawl llawysgrif arall o Wynnstay mewn tân yn siop rhwymwr llyfrau yn Llundain yn 1810; llawysgrif femrwn sylweddol ac ynddi gasgliad amrywiol o farddoniaeth a rhyddiaith; ysgrifennodd Lewys Glyn Cothi bedair o’i gerddi ynddi, gan gynnwys rhai i Domas Fychan o Hergest a’i fab Watcyn Fychan y gellir eu dyddio wedi 1469; Watcyn, mae’n debyg, a gomisiynodd y casgliad o gerddi Dafydd a ysgrifennwyd ynddi yn y 1470au neu’r 80au; copïodd John Davies 27 testun yn Peniarth 49 a nodi amrywiadau yn erbyn 11 arall; copïwyd 23 yn Wy 2 yn yr ail ganrif ar bymtheg; roedd 38 o gerddi yn y casgliad."),
     url="https://dafyddapgwilym.net/docs/The%20Manuscript%20Tradition.pdf", lang="en")
 CITES["bk3-drych-1902"] = dict(
@@ -605,29 +605,13 @@ ADD["drych"] = dict(en=[
 ADD["gwyn-hergest"] = dict(en=[
     "## The poems of Dafydd ap Gwilym",
     "Dafydd Johnston, editor of the poems of Dafydd ap Gwilym, has worked out from the copies what the lost book held. It was a large book of vellum with a varied collection of poetry and prose. Lewys Glyn Cothi wrote four of his own poems in it, among them poems to Tomas Fychan of Hergest and his son Watcyn Fychan that can be dated after 1469, and it was probably Watcyn who had Dafydd’s poems written into it, in the 1470s or 1480s.[[cite:bk3-johnston-dg]]",
-    "The White Book held thirty-eight poems by Dafydd ap Gwilym. John Davies of Mallwyd copied twenty-seven of them in full and noted the readings of eleven more, and his copy keeps their order; twenty-three were copied again in the seventeenth century. It was one of the great books of south-east Wales, where most of the copying of Dafydd’s poems was done in the second half of the fifteenth century.[[cite:bk3-johnston-dg]]",
+    "The White Book held thirty-eight poems by Dafydd ap Gwilym. John Davies of Mallwyd copied twenty-seven of them in full and noted the readings of eleven more, and his copy keeps their order; twenty-three were copied again in the seventeenth century. It was one of the great books of south-east Wales (Gwent and Morgannwg), where most of the copying of Dafydd’s poems was done in the second half of the fifteenth century.[[cite:bk3-johnston-dg]]",
     "## In the printed laws",
     "Its law was not wholly lost either. Aneurin Owen printed passages from the White Book of Hergest, marked D, in his great edition of the Welsh laws.[[cite:bk3-owen-laws]]",
 ], cy=[
     "## Cerddi Dafydd ap Gwilym",
     "Mae Dafydd Johnston, golygydd cerddi Dafydd ap Gwilym, wedi gweithio allan o’r copïau beth oedd yn y llyfr coll. Llyfr mawr o femrwn ydoedd ac ynddo gasgliad amrywiol o farddoniaeth a rhyddiaith. Ysgrifennodd Lewys Glyn Cothi bedair o’i gerddi ei hun ynddo, yn eu plith gerddi i Domas Fychan o Hergest a’i fab Watcyn Fychan y gellir eu dyddio wedi 1469, a Watcyn, mae’n debyg, a barodd ysgrifennu cerddi Dafydd ynddo, yn y 1470au neu’r 1480au.[[cite:bk3-johnston-dg]]",
-    "Roedd tri deg wyth o gerddi Dafydd ap Gwilym yn y Llyfr Gwyn. Copïodd John Davies o Fallwyd ddau ddeg saith ohonynt yn llawn a nodi darlleniadau un ar ddeg arall, ac mae ei gopi’n cadw eu trefn; copïwyd dau ddeg tri eto yn yr ail ganrif ar bymtheg. Roedd yn un o lyfrau mawr de-ddwyrain Cymru, lle gwnaed y rhan fwyaf o’r gwaith o gopïo cerddi Dafydd yn ail hanner y bymthegfed ganrif.[[cite:bk3-johnston-dg]]",
+    "Roedd tri deg wyth o gerddi Dafydd ap Gwilym yn y Llyfr Gwyn. Copïodd John Davies o Fallwyd ddau ddeg saith ohonynt yn llawn a nodi darlleniadau un ar ddeg arall, ac mae ei gopi’n cadw eu trefn; copïwyd dau ddeg tri eto yn yr ail ganrif ar bymtheg. Roedd yn un o lyfrau mawr de-ddwyrain Cymru (Gwent a Morgannwg), lle gwnaed y rhan fwyaf o’r gwaith o gopïo cerddi Dafydd yn ail hanner y bymthegfed ganrif.[[cite:bk3-johnston-dg]]",
     "## Yn y gyfraith brintiedig",
     "Ni chollwyd ei gyfraith yn llwyr chwaith. Argraffodd Aneurin Owen ddarnau o Lyfr Gwyn Hergest, wedi’u marcio’n D, yn ei argraffiad mawr o gyfreithiau Cymru.[[cite:bk3-owen-laws]]",
-])
-
-ADD["juvencus"] = dict(en=[
-    "## The first written Welsh",
-    "Daniel Huws set the Juvencus in its place in the story of written Welsh. The earliest Welsh in any manuscript is probably the notes in the margins of the Lichfield Gospels, of about 800. The earliest Welsh poetry in manuscript is here, in the two series of englynion added in the late ninth or early tenth century, and for over three hundred years after them, he wrote, the manuscripts have nothing more substantial to offer.[[cite:bk3-huws-five]]",
-    "## Ifor Williams and the saga englynion",
-    "Sir Ifor Williams, who interpreted the Juvencus englynion, believed that the old saga englynion, like those of Llywarch Hen, are what remain of stories told partly in verse and partly in prose and kept alive by memory. He set out the idea in his John Rhŷs Memorial Lecture to the British Academy in 1933.[[cite:bk3-ifor-dwb]]",
-    "## Learning in the monasteries",
-    "For J. E. Lloyd, books like this showed that learning did not die in the monasteries of Wales. Their Welsh notes on Juvencus, Ovid and Martianus Capella prove that the monks’ studies ranged far beyond the Scriptures.[[cite:bk3-lloyd-glosses]]",
-], cy=[
-    "## Y Gymraeg ysgrifenedig gyntaf",
-    "Gosododd Daniel Huws y Juvencus yn ei le yn hanes y Gymraeg ysgrifenedig. Y Gymraeg gynharaf mewn unrhyw lawysgrif, mae’n debyg, yw’r nodiadau ar ymylon Efengylau Caerlwytgoed, o tua 800. Mae’r farddoniaeth Gymraeg gynharaf mewn llawysgrif yma, yn y ddwy gyfres o englynion a ychwanegwyd ar ddiwedd y nawfed ganrif neu ddechrau’r ddegfed, ac am dros dri chan mlynedd ar eu hôl, meddai, nid oes gan y llawysgrifau ddim mwy sylweddol i’w gynnig.[[cite:bk3-huws-five]]",
-    "## Ifor Williams ac englynion y sagâu",
-    "Credai Syr Ifor Williams, a ddehonglodd englynion y Juvencus, mai’r hyn sy’n weddill o storïau a adroddid rhan ar gân a rhan ar ryddiaith, ac a gadwyd yn fyw ar y cof, yw hen englynion y sagâu, fel rhai Llywarch Hen. Cyflwynodd y syniad yn ei Ddarlith Goffa John Rhŷs i’r Academi Brydeinig yn 1933.[[cite:bk3-ifor-dwb]]",
-    "## Dysg yn y mynachlogydd",
-    "I J. E. Lloyd, dangosai llyfrau fel hwn na bu farw dysg ym mynachlogydd Cymru. Mae eu nodiadau Cymraeg ar Juvencus, Ofydd a Martianus Capella yn profi bod astudiaethau’r mynaich yn crwydro ymhell y tu hwnt i’r Ysgrythur.[[cite:bk3-lloyd-glosses]]",
 ])

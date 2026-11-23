@@ -16,6 +16,7 @@ The EN / CY switch is a pair of links to the other page, so each language has an
 in that language for anyone. The reader's choice is remembered, but only ever offered, never forced (see HOME_PREF).
 """
 import html as _html
+import json
 import re
 
 SKIP = {"404.html"}  # pages with no Welsh twin (the Google check file is not built here)
@@ -73,6 +74,21 @@ def _text(fragment):
     return re.sub(r"\s+", " ", _html.unescape(t)).strip()
 
 
+from seo import CY as SEO_CY, TITLES_CY  # noqa: E402  (Welsh search titles: page(..., cy=...) and hub titles)
+
+
+def _lede_cy(doc):
+    """The first real paragraph of the page (not the crumbs, byline or a button row), for the description."""
+    main = doc.split('<main id="main">', 1)[-1]
+    for m in re.finditer(r'<p\b([^>]*)>(.*?)</p>', main, re.S):
+        if re.search(r'class="(?:crumbs|byline|share|eyebrow|m-dates|visit-small|pager|hero-credit|span)', m.group(1)):
+            continue
+        t = _text(m.group(2))
+        if len(t) >= 60:
+            return t
+    return ""
+
+
 def _first(doc, pattern):
     m = re.search(pattern, doc, re.S)
     return _text(m.group(1)) if m else ""
@@ -95,7 +111,7 @@ CY_HEAD = ('<base href="../">\n<script>(function(){var P=location.pathname,S=loc
            'if(/^[^:\\/?#]+\\.html([?#].*)?$/.test(h))a.setAttribute("href","cy/"+h.replace(/^index\\.html/,""))},true)})()</script>\n')
 
 # EN / CY are real links to the other page's address (so they can be copied, opened in a new tab and followed by search
-# engines). Pressing one remembers the choice and keeps the reader's place (#…) on the other page.
+# engines). Pressing one remembers the choice and keeps the reader's place (#…) and choices (?…, such as filters or a planned day out) on the other page.
 SWITCH_BUTTONS = ('<button type="button" id="lang-en" aria-pressed="true">EN</button>'
                   '<button type="button" id="lang-cy" aria-pressed="false">CY</button>')
 
@@ -114,7 +130,7 @@ SWITCH_JS = ('<script>(function(){var d=document,here=d.documentElement.lang==="
              'try{if(localStorage.getItem("hc-cyask"))ask=0;else if(ask)localStorage.setItem("hc-cyask","1")}catch(e){ask=0}if(ask)want="cy"}'
              'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(!a)return;'
              'try{localStorage.setItem("hc-lang",a.dataset.lang)}catch(x){}'
-             'if(a.dataset.lang!==here&&location.hash&&a.getAttribute("href").indexOf("#")<0)a.setAttribute("href",a.getAttribute("href")+location.hash)});'
+             'var h=a.getAttribute("href");if(a.dataset.lang!==here&&h.search(/[?#]/)<0&&(location.search||location.hash))a.setAttribute("href",h+location.search+location.hash)});'
              'var o=d.getElementById("lang-"+want);'
              'if(!o||want===here)return;try{if(sessionStorage.getItem("hc-hint"))return}catch(e){}'
              'var cy=want==="cy",b=d.createElement("div");b.className="lang-hint no-print";b.lang=want;'
@@ -152,6 +168,33 @@ def _cy_links(doc, name):
         return m.group(0)
     # only rewrite links outside scripts (scripts are handled by the click helper)
     return _outside_scripts(doc, lambda t: _LINK.sub(fix, t))
+
+
+def _cy_bread(doc, base_url):
+    """The breadcrumb trail in a Welsh page's structured data: Welsh addresses and the Welsh names shown on the page
+    (outside review, 20 Nov 2026: Welsh pages pointed Google at the English ones)."""
+    m = re.search(r'\{"@type":"BreadcrumbList","itemListElement":\[(.*?)\]\}', doc)
+    if not m:
+        return doc
+    shown = re.search(r'<p class="crumbs">(.*?)</p>', doc, re.S)
+    names = [_text(x) for x in re.findall(r'<(?:a|span)\b[^>]*class="l-cy"[^>]*>(.*?)</span>', shown.group(1), re.S)] if shown else []
+    items = re.findall(r'\{"@type":"ListItem","position":(\d+),"name":("(?:[^"\\]|\\.)*"),"item":"([^"]*)"\}', m.group(1))
+    if not items:
+        return doc
+    out = []
+    for i, (pos, nm, url) in enumerate(items):
+        if url.startswith(base_url) and not url.startswith(base_url + "cy/"):
+            url = base_url + "cy/" + url[len(base_url):]
+        if i == 0:
+            nm = '"Hanes Cymru"'
+        elif len(names) == len(items) - 1 and i < len(items) - 1:
+            nm = json.dumps(names[i], ensure_ascii=False)
+        elif i == len(items) - 1:
+            t = re.search(r"<title>(.*?)</title>", doc, re.S)
+            if t:
+                nm = json.dumps(_html.unescape(t.group(1)).split(" · ")[0].strip(), ensure_ascii=False)
+        out.append(f'{{"@type":"ListItem","position":{pos},"name":{nm},"item":"{url}"}}')
+    return doc[:m.start(1)] + ",".join(out) + doc[m.end(1):]
 
 
 def _outside_scripts(doc, fn):
@@ -195,6 +238,49 @@ def attr_lang(doc, lang=None):
     return _ATTR_BI.sub(pick, doc) if "‖" in doc else doc
 
 
+_LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
+_PAGE_KINDS = {"Article", "WebPage", "CollectionPage", "ProfilePage", "Map", "AboutPage", "FAQPage", "ItemPage", "Book",
+               "LearningResource", "Course", "Game", "DefinedTermSet", "ScholarlyArticle", "NewsArticle", "BlogPosting"}
+
+
+def _ld_lang(doc, lang, url, title=None, desc=None):
+    """Each page's structured data in its own language (third outside review, 20 Nov 2026): the page's own entry says
+    inLanguage "en-GB" on the English page and "cy" on the Welsh one, and on the Welsh page its headline (or name) and
+    description are the Welsh ones shown in the <title> and description. The site-wide entries stay bilingual."""
+    def fix(m):
+        raw = m.group(2)
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            return m.group(0)
+        nodes = data.get("@graph", [data]) if isinstance(data, dict) else []
+        for n in nodes:
+            if not isinstance(n, dict):
+                continue
+            own = n.get("url") == url or n.get("mainEntityOfPage") == url or str(n.get("@id", "")).split("#")[0] == url
+            kinds = n.get("@type") if isinstance(n.get("@type"), list) else [n.get("@type")]
+            if not own:
+                continue
+            if not any(k in _PAGE_KINDS for k in kinds):   # a Person, a Place...: only say which language the page is in
+                if "inLanguage" in n:
+                    n["inLanguage"] = "en-GB" if lang == "en" else "cy"
+                if lang == "cy" and desc and n.get("description"):
+                    n["description"] = desc
+                continue
+            n["inLanguage"] = "en-GB" if lang == "en" else "cy"
+            if lang == "cy":
+                if title:
+                    key = "headline" if "headline" in n or "Article" in kinds else "name"
+                    if n.get(key) and n.get(key) != title:
+                        n.setdefault("alternativeHeadline" if key == "headline" else "alternateName", n[key])
+                    n[key] = title
+                if desc:
+                    n["description"] = desc
+        out = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        return m.group(1) + out + m.group(3)
+    return _LD.sub(fix, doc)
+
+
 def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
     """Return the pages with Welsh twins added under cy/. `pages` maps file name to finished HTML."""
     out = {}
@@ -222,20 +308,25 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         en = en.replace(lang_boot, boot_en + (HOME_PREF if name == "index.html" else ""), 1).replace(lang_js, SWITCH_JS, 1)
         en = _with_switch_js(en.replace(SWITCH_BUTTONS, _switch(en_href, cy_href_from_en, "en"), 1))
         en = en.replace('<meta property="og:locale:alternate" content="cy_GB">\n', "", 1)
-        out[name] = en
+        out[name] = _ld_lang(en, "en", en_url)
 
         # Cymraeg
         cy = attr_lang(_strip_lang(doc, "l-en"), "cy")
         cy = _swap_data_cy(cy)
         h1 = _first(cy, r"<h1\b[^>]*>(.*?)</h1>")
-        lede = _first(cy, r'<p class="lede"[^>]*>(.*?)</p>') or _first(cy, r'<main id="main">.*?<p\b[^>]*>(.{80,}?)</p>')
+        lede = _first(cy, r'<p class="lede"[^>]*>(.*?)</p>') or _lede_cy(cy)
         en_title = _first(doc, r"<title>(.*?)</title>")
         if name == "index.html" or not h1:
-            title = en_title.replace("History of Wales", "Hanes Cymru") if name != "index.html" else "Hanes Cymru: hanes Cymru o’r dechrau hyd heddiw"
+            title = en_title.replace("History of Wales", "Hanes Cymru") if name != "index.html" else "Hanes Cymru: o’r bobl gyntaf hyd heddiw"
         else:
             title = h1 if "Hanes Cymru" in h1 else f"{h1} · Hanes Cymru"
+        mine = SEO_CY.get(name) or (None, None)
+        if mine[0]:
+            title = mine[0]
+        if name in TITLES_CY:   # hand-written ones win
+            title = TITLES_CY[name] + _SUFFIX_CY
         title = tidy_title(title)
-        desc = tidy_desc(lede) if lede else None
+        desc = tidy_desc(mine[1] or lede) if (mine[1] or lede) else None
         if name == "index.html":
             desc = ("Hanes Cymru o’r bobl gyntaf hyd y Senedd: brenhinoedd, tywysogion, cestyll, seintiau a beirdd, "
                     "gyda llinell amser, map a gemau. Yn Gymraeg ac yn Saesneg.")  # under 160 characters, so Google shows it all
@@ -257,9 +348,14 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                             f'"@id":"{cy_url}#webpage","url":"{cy_url}","name":"Hanes Cymru · History of Wales"', 1)
             cy = cy.replace('"inLanguage":["en-GB","cy"],"primaryImageOfPage"', '"inLanguage":"cy","primaryImageOfPage"', 1)
             cy = cy.replace('aria-label="Cymru: the history of Wales"><em class="sr-only">The history of Wales: </em>', 'aria-label="Cymru: hanes Cymru"><em class="sr-only">Hanes Cymru: </em>', 1)
+        cy = _cy_bread(cy, base_url)
+        cy = _ld_lang(cy, "cy", cy_url, h1 if h1 and name != "index.html" else (title[:-len(_SUFFIX_CY)] if title.endswith(_SUFFIX_CY) else title), desc)
         cy = _cy_links(cy, name)
         cy = _with_switch_js(cy.replace(SWITCH_BUTTONS, _switch(en_href_from_cy, cy_href, "cy"), 1))  # after _cy_links, so EN stays English
         cy = cy.replace("<head>\n", "<head>\n" + CY_HEAD, 1)
+        cy = cy.replace('<link rel="manifest" href="manifest.webmanifest">', '<link rel="manifest" href="manifest-cy.webmanifest">', 1)  # installs as Hanes Cymru, opens /cy/
+        cy = cy.replace('<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day"',
+                        '<link rel="alternate" type="application/atom+xml" hreflang="en" title="Hanes Cymru: beth sy’n newydd (yn Saesneg)"', 1)  # the one feed is in English
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out
@@ -268,7 +364,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
 # A Welsh title comes from the page's heading, so two pages on one subject shared a title: the person and their event
 # (Owain Gwynedd), the legend and its Mabinogi guide, an age and its teacher pack. The audit of November 2026 found 56.
 # Where titles clash, each page of these kinds says what it is; an event gives its year, as the English title does.
-_KIND_CY = {"pack-": "pecyn i athrawon", "trail-": "llwybr", "story-": "erthygl", "legend-": "y chwedl",
+_KIND_CY = {"battle-": "brwydr", "pack-": "pecyn i athrawon", "trail-": "llwybr", "story-": "erthygl", "legend-": "y chwedl",
             "mabinogi-": "canllaw i’r chwedl", "topic-": "canllaw"}
 _SUFFIX_CY = " · Hanes Cymru"
 
@@ -315,8 +411,14 @@ def _unique_titles(out, tidy_title):
                         continue
                 else:   # still the same: two people with one Welsh name (Caradog) also give their English name
                     en_name = en.split(" · ")[0]
-                    if not en_name or en_name == head:
+                    if page.startswith("person-"):   # "Caradog: king of …": the name only
+                        en_name = en_name.split(": ")[0]
+                    book = re.search(r" o ([^.:]{4,60})\.$", _first(out[name], r'<meta name="description" content="([^"]*)"'))
+                    if page.startswith("library-") and book:   # one chapter in two old histories: say which book
+                        new = f"{head} ({book.group(1)})"
+                    elif not en_name or en_name == head:
                         continue
-                    new = f"{head} ({en_name})"
+                    else:
+                        new = f"{head} ({en_name})"
                 if new != head:
                     out[name] = _set_title(out[name], tidy_title(new + _SUFFIX_CY))

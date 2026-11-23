@@ -6,9 +6,16 @@
 # Fonts never change: kept for a year.
 # Only one rule may set Cache-Control for any file (Cloudflare joins two matching values together).
 
+# Security (fourth audit, 19 Nov 2026): browsers always use https here; other sites may not show these pages inside a frame;
+# no camera or microphone; location only for the site's own "near me" buttons. No includeSubDomains, so a future
+# subdomain is not forced onto https before it has a certificate.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: frame-ancestors 'self'
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=()
 
 /*.webp
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400

@@ -325,7 +325,7 @@ OTD = [
   "Cysgododd Melangell ysgyfarnog dan ei mantell. Mae ei chysegrfa ym Mhennant Melangell yn lle o heddwch.", "saint:melangell"),
  ("05-28", 1865, "ev", "The Mimosa sails", "Y Mimosa yn hwylio",
   "The Mimosa leaves Liverpool with 153 Welsh settlers bound for Patagonia.",
-  "Mae’r Mimosa yn gadael Lerpwl gyda 153 o Gymry ar eu ffordd i Batagonia.", "person-michael-d-jones.html"),
+  "Mae’r Mimosa yn gadael Lerpwl gyda 153 o Gymry ar eu ffordd i Batagonia.", "event-y-wladfa.html"),
 
  # ---------- June / Mehefin ----------
  ("06-05", 1996, "ev", "The Second Severn Crossing", "Ail Groesfan Hafren",
@@ -439,8 +439,8 @@ OTD = [
   "Samson, a pupil of Illtud, sailed to Brittany and founded Dol. He is one of the seven founding saints of Brittany.",
   "Hwyliodd Samson, disgybl i Illtud, i Lydaw a sefydlu Dol. Mae’n un o saith sant sefydlu Llydaw.", "saint:samson"),
  ("07-28", 2021, "ev", "The slate landscape", "Tirwedd y llechi",
-  "The slate landscape of north-west Wales becomes a World Heritage Site.",
-  "Daw tirwedd llechi gogledd-orllewin Cymru yn Safle Treftadaeth y Byd.", "place-dinorwig.html"),
+  "The slate landscape of north-west Wales (Gwynedd) becomes a World Heritage Site.",
+  "Daw tirwedd llechi gogledd-orllewin Cymru (Gwynedd) yn Safle Treftadaeth y Byd.", "place-dinorwig.html"),
  ("07-29", 2018, "ev", "Geraint Thomas wins the Tour", "Geraint Thomas yn ennill y Tour",
   "Geraint Thomas from Cardiff rides into Paris as winner of the Tour de France.",
   "Mae Geraint Thomas o Gaerdydd yn reidio i Baris yn enillydd y Tour de France.", ""),
@@ -925,7 +925,7 @@ OTD += [
  ("01-06", 1832, "born", "Love Jones-Parry", "Love Jones-Parry",
   "Born. He helped prepare the way for the Welsh settlement in Patagonia: in 1862 he went there with Lewis Jones, and they named the bay where they landed Porth Madryn after his home.",
   "Ganed. Helpodd baratoi’r ffordd i’r Wladfa ym Mhatagonia: yn 1862 aeth yno gyda Lewis Jones, ac enwasant y bae lle glaniasant yn Borth Madryn ar ôl ei gartref.",
-  "event-y-wladfa.html", "g84-dwb-jonesparry,pi-ljp-dwb,g33-dp-lewisjones"),
+  "person-love-jones-parry.html", "g84-dwb-jonesparry,pi-ljp-dwb,g33-dp-lewisjones"),
  ("01-05", 2003, "died", "Roy Jenkins", "Roy Jenkins",
   "The statesman from Abersychan dies. He was Home Secretary, Chancellor of the Exchequer and the first British President of the European Commission.",
   "Bu farw’r gwladweinydd o Abersychan. Bu’n Ysgrifennydd Cartref, yn Ganghellor y Trysorlys ac yn Llywydd Prydeinig cyntaf y Comisiwn Ewropeaidd.",
@@ -1677,3 +1677,8 @@ OTD += [
   "Ganed y cyfansoddwr William Aubrey Williams, Gwilym Gwent, yn Nhredegar. Y cyfansoddwr mwyaf poblogaidd yng Nghymru yn ei ddydd, mae’n debyg; canwyd ei ranganau fel ‘Yr Haf’ ym mhobman.",
   "", "otd-gwilym-gwent"),
 ]
+
+# The Welsh overseas (src/overseas.py): Edwyn Cynrig Roberts, Aaron Jenkins.
+from overseas import OTD as _OV_OTD, OTD_CITES as _OV_CITES  # noqa: E402
+OTD += _OV_OTD
+CITES.update(_OV_CITES)

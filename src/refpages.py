@@ -45,6 +45,7 @@ def e(s):
 
 # ---------- links between pages ----------
 _GENERAL = {
+    "welsh-overseas.html": ("The Welsh overseas", "Y Cymry tramor"), "event-y-wladfa.html": ("Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia"),
     "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
     "castles.html": ("Castles map", "Map y cestyll"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "family-trees.html": ("Royal family trees", "Coed teulu brenhinol"),
     "mabinogion.html": ("The Mabinogion", "Y Mabinogion"), "symbols.html": ("Symbols and traditions", "Symbolau a thraddodiadau"), "welsh.html": ("Learn Welsh", "Dysgu Cymraeg"),
@@ -277,7 +278,7 @@ def towns_map(rows):
         x, y = wales_xy(r["lat"], r["lon"])
         dots += (f'<a href="#{r["id"]}" class="tw-dot" aria-label="{e(r["cy"])} / {e(r["en"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="12"/><circle class="d" r="4.5"/></g>'
                  f'<title>{e(r["cy"])}{" / " + e(r["en"]) if r["cy"] != r["en"] else ""}: {e(r["mEn"])}</title></a>')
-    return (f'<svg class="tw-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of Wales: tap a town to read about it">'
+    return (f'<svg class="tw-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of Wales: tap a town to read about it‖Map o Gymru: tapiwch dref i ddarllen amdani">'
             f'<path class="land" d="{g["geo"]["outline"]}"/>{dots}</svg>')
 
 
@@ -400,9 +401,9 @@ def battles_map(rows):
         if not b["geo"]:
             continue
         x, y = wales_xy(*b["geo"])
-        dots += (f'<a href="{BP.href(b["id"])}" class="bt-dot bt-{b["win"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
+        dots += (f'<a href="{BP.href(b["id"])}" class="bt-dot bt-{b["win"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}‖{e(b["cy"])}, {e(b["dCy"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
                  f'<path class="d" d="M-6 -6L6 6M6 -6L-6 6"/></g><title>{e(b["en"])} · {e(b["dEn"])}</title></a>')
-    return (f'<svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of the battles of Wales">'
+    return (f'<svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of the battles of Wales‖Map o frwydrau Cymru">'
             f'<path class="land" d="{g["geo"]["outline"]}"/>{dots}</svg>')
 
 
@@ -669,7 +670,7 @@ def stage_svg(k, ids, cen):
         x = sum(cen[n][0] * cen[n][1] for n in blocks) / sa
         y = sum(cen[n][0] * cen[n][2] for n in blocks) / sa
         labels += f'<text class="kg-label" x="{x:.0f}" y="{y:.0f}"><tspan class="l-en">{g["e"](lab[0])}</tspan><tspan class="l-cy">{g["e"](lab[1])}</tspan></text>'
-    return f'<svg class="mp-map" viewBox="-10 -10 620 691" role="img" aria-label="{g["e"](k["en"])}"><g class="mp-la">{uses}</g>{labels}</svg>'
+    return f'<svg class="mp-map" viewBox="-10 -10 620 691" role="img" aria-label="{g["e"](k["en"])}‖{g["e"](k["cy"])}"><g class="mp-la">{uses}</g>{labels}</svg>'
 
 
 def maps_page(have):
@@ -780,7 +781,12 @@ def sites_page(have):
                           far=["You look to be a long way from Wales. Here are the nearest sites all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r safleoedd agosaf er hynny."]))
     n_all, n_visit = len(rows), sum(r["visit"] for r in rows)
     counts = [sum(1 for r in rows if r["cat"] == c[0]) for c in ST.CATS]
-    chips = "".join(f'<button type="button" class="cm-chip on" data-g="{i}" aria-pressed="true" style="--gc:{c[3]}"><i></i>{bi(c[1], c[2])} <b>{counts[i]:,}</b></button>' for i, c in enumerate(ST.CATS))
+    n_cas = sum(1 for r in rows if r["cat"] == "castles")
+    try:
+        n_cas_map = len(g["castle_rows"]())
+    except Exception:
+        n_cas_map = 0
+    chips = "".join(f'<button type="button" class="cm-chip" data-g="{i}" aria-pressed="false" style="--gc:{c[3]}"><i></i>{bi(c[1], c[2])} <b>{counts[i]:,}</b></button>' for i, c in enumerate(ST.CATS))
     gcss = "".join(f".g{i}{{--gc:{c[3]}}}" for i, c in enumerate(ST.CATS))
     legend = "".join(f'<li style="--gc:{c[3]}"><i></i><span>{bi(c[1], c[2])}</span><small>{bi(c[4], c[5])}</small></li>' for c in ST.CATS)
     tool = (f'<div class="cm-tools"><div class="cm-search"><label class="sr-only" for="cm-q">{bi("Find a site", "Chwilio am safle")}</label>'
@@ -788,7 +794,7 @@ def sites_page(have):
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Sites near me", "Safleoedd yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
-            f'<div class="cm-chips" role="group" aria-label="Kinds of site‖Mathau o safle">{chips}</div></div>')
+            f'<div class="cm-chips is-all" role="group" aria-label="Kinds of site‖Mathau o safle">'+f'<button type="button" class="cm-chip cm-allchip on" data-all aria-pressed="true">{bi("All", "Y cyfan")}</button>{chips}</div></div>')
     mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the historic sites of Wales‖Map o safleoedd hanesyddol Cymru">'
               f'<noscript><p>{bi("The map needs JavaScript. The sites you can visit are listed below.", "Mae angen JavaScript ar y map. Rhestrir y safleoedd y gallwch ymweld â nhw isod.")}</p></noscript>'
               f'<div class="cm-zoom"><button type="button" id="cm-in" aria-label="Zoom in‖Chwyddo i mewn">+</button><button type="button" id="cm-out" aria-label="Zoom out‖Chwyddo allan">−</button>'
@@ -806,12 +812,14 @@ def sites_page(have):
             items = "".join(f'<li><button class="cm-show g{ST.CAT_IX[r["cat"]]}" data-q="{r["q"]}"><i></i>{bi(r["en"], r["cy"])}</button></li>' for r in rs)
             lists += f'<details class="cm-la"><summary>{bi(la, la_cy)} <b>{len(rs)}</b></summary><ul>{items}</ul></details>'
     intro_en = ["Wales has one of the richest landscapes of monuments in Europe: burial chambers older than the pyramids, stone circles, more than a thousand hillforts, Roman forts, the carved stones of the early kings and saints, abbeys, castles and the works of the first industrial nation.",
-                f"This map shows all {n_all:,} scheduled monuments, the sites protected by law as the most important in Wales. Filter by kind, zoom in to your own area, or tap “Sites near me” to find what is on your doorstep."]
+                f"This map shows all {n_all:,} scheduled monuments, the sites protected by law as the most important in Wales. Filter by kind, zoom in to your own area, or tap “Sites near me” to find what is on your doorstep.",
+                f"Why this map has {n_cas:,} castles and town walls and the castles map has {n_cas_map:,} castle sites: this map shows only scheduled monuments, the sites the law protects. The castles map shows every castle site in the records, scheduled or not, from great stone castles to grassy mottes in a field and castles that are still lived in."]
     intro_cy = ["Mae gan Gymru un o dirweddau henebion cyfoethocaf Ewrop: siambrau claddu hŷn na’r pyramidiau, cylchoedd cerrig, mwy na mil o fryngaerau, caerau Rhufeinig, cerrig cerfiedig y brenhinoedd a’r seintiau cynnar, abatai, cestyll a gweithfeydd y genedl ddiwydiannol gyntaf.",
-                f"Mae’r map hwn yn dangos pob un o’r {n_all:,} o henebion cofrestredig, y safleoedd a warchodir gan y gyfraith fel y pwysicaf yng Nghymru. Hidlwch yn ôl math, chwyddwch i mewn i’ch ardal chi, neu tapiwch “Safleoedd yn agos ataf” i weld beth sydd ar garreg eich drws."]
+                f"Mae’r map hwn yn dangos pob un o’r {n_all:,} o henebion cofrestredig, y safleoedd a warchodir gan y gyfraith fel y pwysicaf yng Nghymru. Hidlwch yn ôl math, chwyddwch i mewn i’ch ardal chi, neu tapiwch “Safleoedd yn agos ataf” i weld beth sydd ar garreg eich drws.",
+                f"Pam mae gan y map hwn {n_cas:,} o gestyll a muriau trefi a gan fap y cestyll {n_cas_map:,} o safleoedd cestyll: dim ond henebion cofrestredig a ddangosir yma, y safleoedd a warchodir gan y gyfraith. Mae map y cestyll yn dangos pob safle castell yn y cofnodion, wedi’i gofrestru neu beidio, o gestyll mawr o gerrig i fwntiau glaswelltog mewn cae a chestyll y mae pobl yn byw ynddynt o hyd."]
     note = bi("Contains public sector information licensed under the Open Government Licence v3.0: Cadw’s scheduled monuments and guardianship sites, from DataMapWales. The kinds are grouped for this site. Relief from open elevation data (Mapzen Terrarium).",
               "Yn cynnwys gwybodaeth sector cyhoeddus a drwyddedir dan y Drwydded Llywodraeth Agored v3.0: henebion cofrestredig a safleoedd gwarcheidiaeth Cadw, o MapDataCymru. Grwpiwyd y mathau ar gyfer y wefan hon. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
-    main = (g["hero"]("ancient", crumbs(), "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Historic sites map", "Map safleoedd hanesyddol",
+    main = (g["hero"]("ancient", f'<a href="index.html">{g["SITE"]}</a> / <a href="sites.html" aria-current="page">{bi("Places", "Lleoedd")}</a>', "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Historic sites map", "Map safleoedd hanesyddol",
                       "Every protected ancient monument in Wales on one map: cromlechs, standing stones, hillforts, Roman forts, carved stones, abbeys, castles and industry.",
                       "Pob heneb hynafol warchodedig yng Nghymru ar un map: cromlechi, meini hirion, bryngaerau, caerau Rhufeinig, cerrig cerfiedig, abatai, cestyll a diwydiant.", art="dolmen")
             + f'<style>{g["read"]("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}</div></section>'
@@ -824,7 +832,7 @@ def sites_page(have):
           "description": f"An interactive map of {n_all} scheduled monuments in Wales.", "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": g["BASE_URL"]}}
     return g["page"]("sites.html", "Historic sites of Wales: interactive map · History of Wales",
                      f"An interactive map of all {n_all:,} scheduled monuments in Wales: burial chambers, standing stones, hillforts, Roman forts, inscribed stones, abbeys, castles and industrial sites, with the sites near you.",
-                     main, era="ancient", ld=ld, og_type="website", active="reference.html", track="page:sites", extra=extra)
+                     main, era="ancient", ld=ld, og_type="website", active="sites.html", track="page:sites", extra=extra)
 
 
 # ---------- the look-it-up desk ----------
@@ -841,10 +849,10 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D", "Walk through the royal halls of medieval Wales.", "Cerddwch drwy neuaddau brenhinol Cymru’r Oesoedd Canol.", "medieval"),
     ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion", "Every ruler of every Welsh kingdom, in order.", "Pob rheolwr ym mhob teyrnas Gymreig, yn eu trefn.", "kings"),
     ("family-trees.html", "Royal family trees", "Coed teulu brenhinol", "From Rhodri Mawr to Harri Tudur.", "O Rhodri Mawr i Harri Tudur.", "kings"),
-    ("castles.html", "Castles map", "Map y cestyll", "All 827 castle sites in Wales and who built them.", "Pob un o’r 827 o safleoedd cestyll yng Nghymru a phwy a’u cododd.", "medieval"),
+    ("castles.html", "Castles map", "Map y cestyll", "All {castles} castle sites in Wales and who built them.", "Pob un o’r {castles} o safleoedd cestyll yng Nghymru a phwy a’u cododd.", "medieval"),
     ("saints.html", "Saints of Wales", "Seintiau Cymru", "The saints, their feast days and the llannau named after them.", "Y seintiau, eu gwyliau a’r llannau a enwyd ar eu hôl.", "saints"),
-    ("timeline.html", "The timeline", "Y llinell amser", "Over 400 events from 230,000 years ago to today.", "Dros 400 o ddigwyddiadau o 230,000 o flynyddoedd yn ôl hyd heddiw.", "modern"),
-    ("people.html", "Famous people", "Pobl enwog", "322 people from every age of Welsh history.", "322 o bobl o bob oes yn hanes Cymru.", "industrial"),
+    ("timeline.html", "The timeline", "Y llinell amser", "{events} events from 230,000 years ago to today.", "{events} o ddigwyddiadau o 230,000 o flynyddoedd yn ôl hyd heddiw.", "modern"),
+    ("people.html", "Famous people", "Pobl enwog", "{people} people from every age of Welsh history.", "{people} o bobl o bob oes yn hanes Cymru.", "industrial"),
     ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda", "The law of Wales for six hundred years.", "Cyfraith Cymru am chwe chan mlynedd.", "kings"),
     ("onthisday.html", "On this day", "Ar y dydd hwn", "What happened on every day of the year.", "Beth ddigwyddodd ar bob diwrnod o’r flwyddyn.", "medieval"),
     ("names.html", "Welsh surnames", "Cyfenwau Cymraeg", "What Welsh surnames mean and where they come from.", "Beth mae cyfenwau Cymraeg yn ei olygu ac o ble maent yn dod.", "saints"),
@@ -858,6 +866,8 @@ def desk_page(have):
     for h, en, cy, den, dcy, era in DESK:
         if not exists(h, have):
             continue
+        n = dict(people=len(g["D"].PEOPLE), events=len(g["D"].EVENTS), castles=g["N_CASTLES"])   # counted at build time, never typed in (fourth audit, 19 Nov 2026)
+        den, dcy = den.format(**n), dcy.format(**n)
         cards += (f'<a href="{h}" style="--c:{g["COL"][era]}"><span class="n">{bi("Look up", "Chwilio")}</span><b>{bi(en, cy)}</b>'
                   f'<span class="d">{bi(den, dcy)}</span></a>')
     big = (f'<button type="button" class="ref-big-search" data-search>{g["SEARCH_SVG"]}'

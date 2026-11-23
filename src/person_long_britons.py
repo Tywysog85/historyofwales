@@ -416,7 +416,7 @@ LONG["teyrnon"] = dict(
         "Teyrnon had been a vassal of Pwyll, and when news came of Rhiannon’s penance at Arberth, he looked carefully at the boy and saw that he had the face of Pwyll. He knew it was wrong to keep another man’s son, and his wife agreed. The very next day he rode with the boy to Arberth, sat at Pwyll’s table, and told the whole story, and Rhiannon’s wrong was put right that night.[[cite:g01-parker-pwyll]]",
         "Pwyll promised to maintain him and his people as long as he lived, and Teyrnon rode home to Gwent in friendship and contentment. He was offered the finest treasures, horses and hounds, but he wanted nothing.[[cite:g01-parker-pwyll]]",
         "## Gwent Is Coed",
-        "Gwent, in the south-east of Wales, takes its name from the Roman Venta Silurum, and it was divided into Gwent Uwch Coed, Gwent above the wood, and Gwent Is Coed, Gwent below the wood. Teyrnon and his wife stand for the south-east of Wales, just as Pwyll and Rhiannon stand for the south-west.[[cite:g01-parker-pwyll]]",
+        "Gwent, in the south-east of Wales, takes its name from the Roman Venta Silurum, and it was divided into Gwent Uwch Coed, Gwent above the wood, and Gwent Is Coed, Gwent below the wood. Teyrnon and his wife stand for the south-east of Wales, just as Pwyll and Rhiannon stand for the south-west (Dyfed).[[cite:g01-parker-pwyll]]",
     ],
     cy=[
         "Teyrnon Twrf Liant oedd arglwydd Gwent Is Coed, Gwent islaw’r coed, ac mae Cainc Gyntaf y Mabinogi yn ei alw’n ‘ŵr gorau yn y byd’. Cafodd blentyn coll wrth ei ddrws, ei fagu’n gariadus, a’i roi’n ôl yr eiliad y gwyddai pwy oedd biau ef.[[cite:g01-parker-pwyll]]",

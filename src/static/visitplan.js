@@ -167,9 +167,25 @@
     return o.join("");
   }
 
+  /* How far each place is from where you start (Ifan, 19 Nov 2026: "add a distance from my location") */
+  var here = null;   // {ll, mine}: the start of the day shown, and whether it is your own location
+  function fromStart(s) {
+    if (!here) return "";
+    var m = miles(roadKm(here.ll, [s.lat, s.lon]));
+    return ' · <span class="vp-far">' + (here.mine ? T(m + (m > 1 ? " miles" : " mile") + " from you", m + " milltir oddi wrthych") : T(m + (m > 1 ? " miles" : " mile") + " from your start", m + " milltir o’ch man cychwyn")) + "</span>";
+  }
+  function areaMiles() {   // the ready-made days below say how far their start is from you
+    document.querySelectorAll(".vp-area[data-ll]").forEach(function (a) {
+      var ll = a.dataset.ll.split(",").map(Number), sp = a.querySelector(".vp-far");
+      if (!here) { if (sp) sp.remove(); return; }
+      var m = miles(roadKm(here.ll, ll)), txt = here.mine ? T(m + " miles from you", m + " milltir oddi wrthych") : T(m + " miles from your start", m + " milltir o’ch man cychwyn");
+      if (!sp) { sp = document.createElement("span"); sp.className = "vp-far"; var s0 = a.querySelector(".span"); if (s0) { s0.appendChild(document.createTextNode(" · ")); s0.appendChild(sp); } else return; }
+      sp.textContent = txt;
+    });
+  }
   function stopLi(s, n, ta, tl) {
     var ent = D.E[s.e];
-    var meta = esc(cap(T(s.who[0], s.who[1])) + " · " + T(ent[0], ent[1])) + (s.pc ? " · <b>" + esc(s.pc) + "</b>" : "");
+    var meta = esc(cap(T(s.who[0], s.who[1])) + " · " + T(ent[0], ent[1])) + (s.pc ? " · <b>" + esc(s.pc) + "</b>" : "") + fromStart(s);
     var links = (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + T("Opening times and prices", "Amseroedd agor a phrisiau") + " ↗</a>" : "") +
       '<a href="' + directions(s) + '" target="_blank" rel="noopener">' + T("Directions", "Cyfarwyddiadau") + " ↗</a>" +
       '<button type="button" data-swap="' + esc(s.id) + '">' + T("Show me another", "Dangos un arall") + "</button>" +
@@ -191,6 +207,10 @@
       var s = S[j], p = [s.lat, s.lon], d = drive(prev, p), m = miles(roadKm(prev, p));
       t += d; road += d; mi += m;
       lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
+      if (lunch && t >= 690 && t + s.m > 810) {   /* a long visit across lunchtime: eat first (keep in step with visitplan.py) */
+        lis.push('<li class="vp-mark vp-lunch"><time>' + hm(t) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
+        t += LUNCH; lunch = false;
+      }
       lis.push(stopLi(s, n + 1, t, t + s.m));
       t += s.m;
       if (lunch && t >= 735) {
@@ -243,6 +263,7 @@
     st.from = String(fd.get("from") || "").trim();
     st.len = fd.get("len") || "day";
     st.k = fd.getAll("k").map(Number);
+    if (!st.k.length) st.k = [0, 1, 2, 3, 4, 5];   // "All"
     st.f = fd.get("free") ? 1 : 0;
     st.o = fd.get("out") ? 1 : 0;
     st.t = +fd.get("t") || 600;
@@ -253,7 +274,9 @@
     q.value = /^(@|s:)/.test(st.from) && s ? (/^@/.test(st.from) ? T("My location", "Fy lleoliad") : T(s.name[0], s.name[1])) : st.from;
     if (/^@/.test(st.from)) q.dataset.at = st.from; else delete q.dataset.at;
     form.querySelectorAll("input[name=len]").forEach(function (r) { r.checked = r.value === st.len; });
-    form.querySelectorAll("input[name=k]").forEach(function (c) { c.checked = st.k.indexOf(+c.value) >= 0; });
+    var every = st.k.length >= 6;
+    form.querySelectorAll("input[name=k]").forEach(function (c) { c.checked = !every && st.k.indexOf(+c.value) >= 0; });
+    var ka = form.querySelector(".vp-kall"); if (ka) ka.setAttribute("aria-pressed", String(every));
     form.querySelector("input[name=free]").checked = !!st.f;
     form.querySelector("input[name=out]").checked = !!st.o;
     form.querySelector("select[name=t]").value = String(st.t);
@@ -291,11 +314,13 @@
     var s = findStart(st.from);
     if (!s) {
       err.hidden = false;
-      err.textContent = T("We could not find “" + st.from + "”. Try a nearby town, or use your location.", "Methwyd dod o hyd i “" + st.from + "”. Rhowch gynnig ar dref gerllaw, neu defnyddiwch eich lleoliad.");
+      err.textContent = T("I could not find “" + st.from + "”. Try a nearby town, or use your location.", "Methwyd dod o hyd i “" + st.from + "”. Rhowch gynnig ar dref gerllaw, neu defnyddiwch eich lleoliad.");
       outEl.innerHTML = "";
       return;
     }
     err.hidden = true;
+    here = { ll: s.ll, mine: /^@/.test(st.from) };
+    areaMiles();
     var pins = st.p ? st.p.map(function (id) { return IX[id]; }) : [];
     var route = plan(s.ll, st.len, st.k, st.f, st.o, st.x, s.first, pins, !st.nf);
     current = { route: route, start: s };
@@ -322,23 +347,32 @@
     st.p = null; st.x = []; st.nf = 0;
     go(true);
   });
-  document.getElementById("vp-q").addEventListener("input", function () { delete this.dataset.at; });
+  document.getElementById("vp-q").addEventListener("input", function () { delete this.dataset.at; var g = document.getElementById("vp-geo"); if (g) g.hidden = true; });
   document.getElementById("vp-loc").addEventListener("click", function () {
-    var b = this, err = document.getElementById("vp-err");
-    if (!navigator.geolocation) return;
-    b.disabled = true;
-    navigator.geolocation.getCurrentPosition(function (p) {
-      b.disabled = false;
-      var at = "@" + p.coords.latitude.toFixed(2) + "," + p.coords.longitude.toFixed(2);   // to about a kilometre: enough for a day out, and kept on your device
+    /* the device's real location (site.js, hwFindMe, 23 Nov 2026): it used to give up silently, or plan from a rough guess outside Wales and find nothing */
+    var b = this, err = document.getElementById("vp-err"), note = document.getElementById("vp-geo"), label = b.innerHTML;
+    function say(el, m) { if (el) { el.hidden = !m; el.textContent = m || ""; } }
+    say(err, ""); say(note, "");
+    if (!window.hwFindMe) { say(err, T("Your location could not be found. Type a town instead.", "Methwyd canfod eich lleoliad. Teipiwch dref yn lle hynny.")); return; }
+    b.disabled = true; b.textContent = T("Finding you…", "Yn chwilio amdanoch…");
+    hwFindMe(D.t, function (at) {
+      b.disabled = false; b.innerHTML = label;
       var q = document.getElementById("vp-q");
-      q.value = T("My location", "Fy lleoliad"); q.dataset.at = at;
-      fromForm(); st.from = at; st.p = null; st.x = []; st.nf = 0;
+      if (at.mine) {
+        var ll = "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2);   // to about a kilometre: enough for a day out, and kept on your device
+        q.value = T("My location", "Fy lleoliad"); q.dataset.at = ll;
+        fromForm(); st.from = ll;
+      } else {
+        q.value = at.name; delete q.dataset.at;
+        fromForm(); st.from = at.name;
+      }
+      st.p = null; st.x = []; st.nf = 0;
       go(true);
-    }, function () {
-      b.disabled = false;
-      err.hidden = false;
-      err.textContent = T("Your location could not be found. Type a town instead.", "Methwyd canfod eich lleoliad. Teipiwch dref yn lle hynny.");
-    }, { timeout: 10000, maximumAge: 600000 });
+      say(note, at.note);
+    }, function (m) {
+      b.disabled = false; b.innerHTML = label;
+      say(err, m);
+    });
   });
   outEl.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
@@ -372,5 +406,14 @@
     go(false);
   });
 
+  /* "What would you like to see?": "All" first and lit, the kinds unlit; tap a kind to choose only that, tap more to add
+     them, tap All to have everything again (Ifan, 19 Nov 2026, like the ages on the timeline). */
+  var kAll = form.querySelector(".vp-kall");
+  function syncAll() {
+    var any = !!form.querySelector("input[name=k]:checked");
+    if (kAll) kAll.setAttribute("aria-pressed", String(!any));
+  }
+  if (kAll) kAll.addEventListener("click", function () { form.querySelectorAll("input[name=k]").forEach(function (c) { c.checked = false; }); syncAll(); });
+  form.querySelectorAll("input[name=k]").forEach(function (c) { c.addEventListener("change", syncAll); });
   if (fromQuery()) { toForm(); go(false); }
 })();

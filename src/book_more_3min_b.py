@@ -71,20 +71,6 @@ ADD["ricemarch-psalter"] = dict(en=[
     "Nid oedd gan Rygyfarch athro ond ei dad, ac eto enillodd enw eang am ddysg, a bu farw yn 1099, yn ddeugain a dwy oed. Erys cerdd Ladin o’i eiddo am helyntion Deheubarth wedi cyrch y Normaniaid yn 1093 mewn llawysgrif yn Llundain. Bu Ieuan yr arlunydd fyw hyd 30 Mawrth 1137, a’i alw’n archoffeiriad Llanbadarn ac yn ‘ddoethaf o’r doethion’, a daeth eu brawd Daniel yn archddiacon Powys.[[cite:bk3b-lloyd2-sulien]]",
 ])
 
-ADD["yny"] = dict(en=[
-    "## The Tree of Vices",
-    "Much of the little book is taken up with the Tree of Vices, a lesson on the sins, set out in Welsh.[[cite:bk-yny-nlw]] A few months after it came William Salesbury’s Dictionary in Englyshe and Welshe of 1547, the first Welsh and English dictionary, and between them these two books began the story of printing in Welsh.[[cite:g26-mml-dict]]",
-    "## A man of Brecon and of the bards",
-    "Sir John Prise was the son of Rhys ap Gwilym of Brecknock and of the same family as the poet Hywel ap Dafydd ap Ieuan ap Rhys Llwyd, and all his life he kept close to the tradition of the bards. He studied law at Oxford and the Middle Temple, and by about 1530 he was one of Thomas Cromwell’s officers in the king’s service. He made his home at St Guthlac’s Priory in Hereford, served as sheriff of Brecknock and of Herefordshire and sat in Parliament for Hereford and for Ludlow. He married Joan Williamson, and they had eleven children.[[cite:pt-price-dwb]]",
-    "He was one of the first collectors of manuscripts of Welsh interest, and he left his Welsh books to Thomas Vaughan of Glamorgan. A manuscript in his own hand, now at Balliol College, Oxford, holds Welsh poetry, including poems in his praise by Lewys Morgannwg and Gruffudd Hiraethog. He died at Hereford on 15 October 1555.[[cite:pt-price-dwb]]",
-], cy=[
-    "## Pren y Pechodau",
-    "Mae Pren y Pechodau, gwers ar y pechodau wedi’i gosod yn Gymraeg, yn llenwi llawer o’r llyfr bach.[[cite:bk-yny-nlw]] Ychydig fisoedd wedyn daeth Dictionary in Englyshe and Welshe William Salesbury yn 1547, y geiriadur Cymraeg a Saesneg cyntaf, a rhwng y ddau lyfr hyn dechreuodd hanes argraffu yn Gymraeg.[[cite:g26-mml-dict]]",
-    "## Gŵr o Frycheiniog ac o blith y beirdd",
-    "Mab Rhys ap Gwilym o Frycheiniog oedd Syr Siôn Prys, ac o’r un teulu â’r bardd Hywel ap Dafydd ap Ieuan ap Rhys Llwyd, a thrwy ei oes cadwodd yn agos at draddodiad y beirdd. Astudiodd y gyfraith yn Rhydychen ac yn y Deml Ganol, ac erbyn tua 1530 roedd yn un o swyddogion Thomas Cromwell yng ngwasanaeth y brenin. Gwnaeth ei gartref ym Mhriordy San Gutlac yn Henffordd, bu’n siryf Brycheiniog a swydd Henffordd ac eisteddodd yn y Senedd dros Henffordd a thros Lwydlo. Priododd Joan Williamson, a chawsant un ar ddeg o blant.[[cite:pt-price-dwb]]",
-    "Roedd yn un o’r casglwyr cyntaf o lawysgrifau o ddiddordeb Cymreig, a gadawodd ei lyfrau Cymraeg i Thomas Vaughan o Forgannwg. Mae llawysgrif yn ei law ei hun, sydd bellach yng Ngholeg Balliol, Rhydychen, yn dal barddoniaeth Gymraeg, gan gynnwys cerddi i’w foli gan Lewys Morgannwg a Gruffudd Hiraethog. Bu farw yn Henffordd ar 15 Hydref 1555.[[cite:pt-price-dwb]]",
-])
-
 ADD["lewys-glyn-cothi"] = dict(en=[
     "## The poet as scribe",
     "Peniarth 109 is not the only book in Lewys’s hand. Much of his poetry survives in his own writing, and his manuscripts show that he knew the art of heraldry well, which is why the arms of his patrons stand beside their poems. He also wrote a few columns of the Red Book of Hergest, the greatest of all the medieval Welsh books, and the White Book of Hergest, lost in a fire early in the nineteenth century, is said to have been written largely by him.[[cite:pg-lewys-dwb]]",
@@ -261,17 +247,7 @@ ADD["laws"] = dict(en=[
     "Roedd un arall o lawysgrifau Owen, o tua chanol y bedwaredd ganrif ar ddeg, wedi’i hysgrifennu mor gain nes i gatalog Hengwrt ei galw’n Llyfr Teg.[[cite:bk3b-owen-mss]]",
 ])
 
-ADD["taliesin"] = dict(en=[
-    "## A small book, nearly whole",
-    "The Book of Taliesin is a small manuscript that has lost its covers, and with them the start of its first poem, though that poem survives whole in the Red Book of Hergest. It keeps fifty-six poems, most of them complete, and the first words of a fifty-seventh, ‘Darogan Katwal’, thought to be the Prophecy of Cadwaladr. J. Gwenogvryn Evans believed that its scribe also worked on parts of the White Book of Rhydderch.[[cite:g10-mj-taliesin]] Its initials are mostly red and green by turns.[[cite:g19-mj-taliesin-contents]]",
-    "## Songs of every kind",
-    "Beside the great poems are songs of every kind: the Song of the Wind, the Song of Mead and the Song of Ale, In Praise of Tenby, the Chair of Taliesin and the Song of the Great World.[[cite:g19-mj-taliesin-contents]] And at their heart are the songs to Urien of Rheged, ‘Urien of the cultivated plain, the most generous man of baptism’, of whom the poet sings: ‘Joyful the bards of baptism whilst thy life continues.’[[cite:g29-mj-urien-rheged]]",
-], cy=[
-    "## Llyfr bach, bron yn gyfan",
-    "Llawysgrif fach yw Llyfr Taliesin sydd wedi colli ei chloriau, a chyda hwy ddechrau ei cherdd gyntaf, er bod y gerdd honno wedi goroesi’n gyfan yn Llyfr Coch Hergest. Mae’n cadw 56 o gerddi, y rhan fwyaf yn gyflawn, a geiriau cyntaf un arall, ‘Darogan Katwal’, y tybir mai Darogan Cadwaladr yw. Credai J. Gwenogvryn Evans fod ei chopïydd hefyd wedi gweithio ar rannau o Lyfr Gwyn Rhydderch.[[cite:g10-mj-taliesin]] Mae ei phriflythrennau gan mwyaf yn goch a gwyrdd bob yn ail.[[cite:g19-mj-taliesin-contents]]",
-    "## Caneuon o bob math",
-    "Wrth ymyl y cerddi mawr mae caneuon o bob math: Cân y Gwynt, Cân y Medd a Chân y Cwrw, Mawl i Ddinbych-y-pysgod, Cadair Taliesin a Chân y Byd Mawr.[[cite:g19-mj-taliesin-contents]] Ac wrth eu calon mae’r caneuon i Urien Rheged, ‘Urien yr Echwydd, haelaf dyn bedydd’, y cân y bardd amdano: ‘Llawen beirdd bedydd tra fo dy fuchedd.’[[cite:g29-mj-urien-rheged]]",
-])
+# ADD["taliesin"] was folded into PAGES["taliesin"] in src/oldbooks_a.py (23 November 2026); its cites stay.
 
 ADD["annales"] = dict(en=[
     "## Phillimore and the oldest text",

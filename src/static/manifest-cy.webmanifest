@@ -1,0 +1,30 @@
+{
+  "id": "/cy/",
+  "name": "Hanes Cymru",
+  "short_name": "Hanes Cymru",
+  "description": "Hanes Cymru, yn Gymraeg ac yn Saesneg.",
+  "start_url": "/cy/",
+  "scope": "/cy/",
+  "display": "standalone",
+  "background_color": "#0e1118",
+  "theme_color": "#0e1118",
+  "lang": "cy",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

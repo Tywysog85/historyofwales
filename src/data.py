@@ -2,12 +2,12 @@
 # Text inside strings uses curly quotes ‘ ’ so it never clashes with code quotes.
 
 ERAS = [
-  dict(id="ancient", en="Ancient Wales", cy="Cymru Hynafol", spanEn="230,000 BC – 600 AD", spanCy="230,000 CC – 600 OC", ill="dolmen",
+  dict(id="ancient", en="Ancient Wales", cy="Cymru Hynafol", spanEn="230,000 BC – AD 600", spanCy="230,000 CC – 600 OC", ill="dolmen",
     blurbEn="Ice-age hunters, tomb builders, hillfort tribes and the long shadow of Rome.",
     blurbCy="Helwyr oes yr iâ, codwyr beddrodau, llwythau’r bryngaerau a chysgod hir Rhufain.",
     storyEn=[
       "People reached the land we call Wales long before it was an island. Neanderthals sheltered at Pontnewydd Cave in Denbighshire around 230,000 years ago, and modern humans buried a young man in red ochre at Paviland on Gower some 33,000 years ago. As the ice retreated, farmers arrived, cleared woodland and raised great stone tombs such as Pentre Ifan and Bryn Celli Ddu.",
-      "Bronze Age miners dug kilometres of tunnels for copper on the Great Orme, and by the Iron Age the hills were crowned with forts held by tribes the Romans would name: the Silures, Ordovices, Demetae and Deceangli. Rome needed some thirty years to subdue them, attacking the druids on Ynys Môn in 60 AD. When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh."],
+      "Bronze Age miners dug kilometres of tunnels for copper on the Great Orme, and by the Iron Age the hills were crowned with forts held by tribes the Romans would name: the Silures, Ordovices, Demetae and Deceangli. Rome needed some thirty years to subdue them, attacking the druids on Ynys Môn in AD 60. When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh."],
     storyCy=[
       "Cyrhaeddodd pobl y tir a alwn yn Gymru ymhell cyn iddo fod yn ynys. Cysgododd Neanderthaliaid yn Ogof Bontnewydd yn Sir Ddinbych tua 230,000 o flynyddoedd yn ôl, a chladdodd bodau dynol modern ddyn ifanc mewn ocr coch ym Mhafiland ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl. Wrth i’r iâ gilio, daeth ffermwyr i glirio’r coedwigoedd a chodi beddrodau mawr o gerrig fel Pentre Ifan a Bryn Celli Ddu.",
       "Cloddiodd mwynwyr Oes yr Efydd gilometrau o dwneli i chwilio am gopr ar y Gogarth, ac erbyn Oes yr Haearn roedd caerau ar ben y bryniau, yn nwylo llwythau y byddai’r Rhufeiniaid yn eu henwi: y Silwriaid, yr Ordofigiaid, y Demetae a’r Deceangli. Cymerodd Rhufain tua deng mlynedd ar hugain i’w trechu, gan ymosod ar y derwyddon ar Ynys Môn yn 60 OC. Pan adawodd y llengoedd, sefydlodd seintiau fel Dewi eglwysi, a dechreuodd iaith Frythoneg y bobl hyn droi’n Gymraeg."]),
@@ -61,7 +61,7 @@ EVENTS = [
   "The British king, fighting with the Silures and Ordovices, is defeated by Rome and later betrayed.",
   "Mae’r brenin Brythonig, yn ymladd gyda’r Silwriaid a’r Ordofigiaid, yn cael ei drechu gan Rufain ac yna’n cael ei fradychu.",0,"","Caratacus"),
  ("ancient",60,0,0,"","Rome attacks Ynys Môn","Rhufain yn ymosod ar Ynys Môn",
-  "Roman troops cross the Menai Strait to destroy the druids’ stronghold. Wales is under Roman control by about 78 AD.",
+  "Roman troops cross the Menai Strait to destroy the druids’ stronghold. Wales is under Roman control by about AD 78.",
   "Mae milwyr Rhufain yn croesi’r Fenai i ddinistrio cadarnle’r derwyddon. Erbyn tua 78 OC mae Cymru dan reolaeth Rhufain.",1,"","Wales_in_the_Roman_era"),
  ("ancient",383,0,0,"","Macsen Wledig","Macsen Wledig",
   "Magnus Maximus, a commander in Britain, is proclaimed emperor and becomes a founding figure in Welsh legend.",
@@ -441,7 +441,6 @@ READING = [
  dict(t="Gwynfor Evans, The Fight for Welsh Freedom", n="Y Lolfa. The long struggle of the Welsh to stay a free nation.", nCy="Y Lolfa. Brwydr hir y Cymry i aros yn genedl rydd.", u="YL9780862435158/the-fight-for-welsh-freedom"),
  dict(t="Gwynfor Evans, For the Sake of Wales: The Memoirs of Gwynfor Evans", n="Welsh Academic Press, 1996; first published in Welsh in 1982. Gwynfor’s own story of his life and his fight for Wales.", nCy="Gwasg Academaidd Cymru, 1996; cyhoeddwyd gyntaf yn Gymraeg yn 1982. Stori Gwynfor ei hun am ei fywyd a’i frwydr dros Gymru.", u="https://openlibrary.org/books/OL596418M/For_the_sake_of_Wales"),
  dict(t="Gwyn A. Williams, When Was Wales?", n="Penguin, 1985. A passionate, provocative history.", nCy="Penguin, 1985. Hanes angerddol a phryfoclyd."),
- dict(t="Geraint H. Jenkins, A Concise History of Wales", n="Cambridge University Press, 2007. The whole story in one short, well-illustrated book.", nCy="Gwasg Prifysgol Caergrawnt, 2007. Yr hanes cyfan mewn un llyfr byr, llawn lluniau."),
  dict(t="Gerald Morgan, A Brief History of Wales", n="Y Lolfa, 2008. The whole story in one short, clear book.", nCy="Y Lolfa, 2008. Yr hanes cyfan mewn un llyfr byr a chlir.", u="YL9781847710185/a-brief-history-of-wales"),
  dict(t="Wendy Davies, Wales in the Early Middle Ages", n="Leicester University Press, 1982. Land, kings, church and people from Rome to the Normans.", nCy="Gwasg Prifysgol Caerlŷr, 1982. Tir, brenhinoedd, eglwys a phobl o Rufain hyd y Normaniaid."),
  dict(t="Roger Turvey, The Welsh Princes, 1063–1283", n="Longman, 2002. The princes of Gwynedd, Powys and Deheubarth and how they ruled.", nCy="Longman, 2002. Tywysogion Gwynedd, Powys a Deheubarth a’u dull o reoli."),
@@ -527,7 +526,7 @@ WORDS = [
  ["Cymru", "KUM-ree", "Wales", "y wlad"], ["Cymraeg", "kum-RAYG", "the Welsh language", "yr iaith"], ["Croeso", "KROY-so", "welcome", "cyfarchiad"],
  ["Diolch", "DEE-olkh", "thank you", "gair o werthfawrogiad"], ["Hiraeth", "HEER-eyeth", "a longing for home that has no English word", "dyhead am gartref, heb air Saesneg amdano"],
  ["Iechyd da", "YEH-khid DAH", "good health, cheers", "llwncdestun"], ["Cwtch", "kutch", "a cuddle, or a cosy place", "cofleidiad, neu le clyd"],
- ["Eisteddfod", "eye-STETH-vod", "a festival of poetry and music, held since 1176", "gŵyl farddoniaeth a cherddoriaeth, ers 1176"],
+ ["Eisteddfod", "eye-STETH-vod", "a festival of poetry and music, first held at Cardigan in 1176", "gŵyl farddoniaeth a cherddoriaeth, a gynhaliwyd gyntaf yn Aberteifi yn 1176"],
  ["Senedd", "SEN-eth", "parliament", "cynulliad deddfu"], ["Cofiwch Dryweryn", "KOV-ee-ookh druh-WER-in", "remember Tryweryn", "slogan ar waliau ledled Cymru"],
 ]
 
@@ -676,6 +675,10 @@ EVENTS = sorted(EVENTS + _E2, key=lambda ev: ev[1])
 from brutus import EVENTS as _BRE
 EVENTS = sorted(EVENTS + _BRE, key=lambda ev: ev[1])
 
+# ---------- The Welsh overseas: dated moments of Y Wladfa (src/overseas.py) ----------
+from overseas import EVENTS as _OVE
+EVENTS = sorted(EVENTS + _OVE, key=lambda ev: ev[1])
+
 # ---------- Prince Madog's voyage and the Welsh Indians (src/madog.py) ----------
 from madog import EVENTS as _MDE
 EVENTS = sorted(EVENTS + _MDE, key=lambda ev: ev[1])
@@ -732,6 +735,15 @@ EVENTS = sorted(EVENTS + _CUE, key=lambda ev: ev[1])
 # ---------- Water and the drowned valleys (src/drowned.py): Llanwddyn 1888, the Elan Valley water 1904 ----------
 from drowned import EVENTS as _DRVE
 EVENTS = sorted(EVENTS + _DRVE, key=lambda ev: ev[1])
+# ---------- Wool, flannel and the looms of Wales (src/wool.py): Llanidloes 1839, the mills of the west, the Wool Museum 1976 ----------
+from wool import EVENTS as _WOOLE
+EVENTS = sorted(EVENTS + _WOOLE, key=lambda ev: ev[1])
+# ---------- Iron and tinplate (src/iron.py): tinplate at Pontypool (1720s), the McKinley tariff (1890) ----------
+from iron import EVENTS as _IRONE
+EVENTS = sorted(EVENTS + _IRONE, key=lambda ev: ev[1])
+# ---------- The Civil War in Wales (src/civilwar.py): Ludlow 1641–42, Poyer 1649, the Propagation Act 1650, Uniformity 1662 ----------
+from civilwar import EVENTS as _CWE
+EVENTS = sorted(EVENTS + _CWE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

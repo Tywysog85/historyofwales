@@ -26,6 +26,7 @@ import event_long_glyndwr as _glyndwr
 import event_long_dafydd as _dafydd
 import event_long_tudor as _tudor
 import event_long_tudor_b as _tudor_b
+import event_long_tudor_c as _tudor_c  # the Civil War events (src/civilwar.py)
 import event_long_revival as _revival
 import event_long_revival_b as _revival_b
 import event_long_industrial_a as _industrial_a
@@ -33,13 +34,27 @@ import event_long_industrial_b as _industrial_b
 import event_long_industrial_c as _industrial_c
 import event_long_industrial_d as _industrial_d
 import event_long_industrial_e as _industrial_e
+import event_long_industrial_f as _industrial_f  # the wool long read (src/wool.py)
+import event_long_industrial_g as _industrial_g  # the iron and tinplate long read (src/iron.py)
 import event_long_modern_a as _modern_a
 import event_long_modern_b as _modern_b
 import event_long_modern_c as _modern_c
 import event_long_today_a as _today_a
 import event_long_today_b as _today_b
+import event_long_nz2026 as _nz2026  # Wales beat the All Blacks, 14 November 2026
+import event_long_wladfa as _wladfa  # Y Wladfa, the 10-minute page (23 November 2026)
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _modern_a, _modern_b, _modern_c, _today_a, _today_b]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _tudor_c, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _industrial_f, _industrial_g, _modern_a, _modern_b, _modern_c, _today_a, _today_b, _nz2026, _wladfa]
+
+import importlib  # noqa: E402
+# The big castles, one file per castle (Ifan, 23 November 2026): event_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("event_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "event_long_castle_" + _c:
+            raise
 
 LONG, CITES = {}, {}
 for _m in FILES:
@@ -58,7 +73,7 @@ for _m in FILES:
 import importlib as _il, os as _os  # noqa: E402
 MORE = []
 for _age in ("ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival",
-             "industrial", "industrial_b", "industrial_c", "industrial_d", "modern", "modern_b", "modern_c", "today", "today_b"):
+             "industrial", "industrial_b", "industrial_c", "industrial_d", "modern", "modern_b", "modern_c", "today", "today_b", "5min", "5min_b"):
     if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), f"event_more_{_age}.py")):
         MORE.append(_il.import_module(f"event_more_{_age}"))
 for _m in MORE:
@@ -76,6 +91,17 @@ for _m in MORE:
             _hs = [i for i, x in enumerate(_p) if x.startswith("## ")]
             _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
             LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added the same way
+import five as _five  # noqa: E402
+for _k, _a in _five.adds("event").items():
+    if _k not in LONG:
+        raise SystemExit(f"src/five_*.py: event '{_k}' has no write-up to add to")
+    for _lang in ("en", "cy"):
+        _p = list(LONG[_k][_lang])
+        _hs = [i for i, x in enumerate(_p) if x.startswith("## ")]
+        _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
+        LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
 
 
 def check(events):

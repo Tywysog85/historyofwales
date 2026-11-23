@@ -50,6 +50,39 @@ CY_NAMES = {
     "story-copper-kingdom": "teyrnas-y-copr",
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
+    "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
+    "story-wales-at-war": "cymru-yn-y-rhyfel",
+    "story-blitz-on-wales": "blits-cymru",
+    "story-home-front-wales": "y-ffrynt-cartref",
+    "story-welsh-regiments-1944": "catrodau-cymru-1944",
+    "story-researching-the-war": "olrhain-rhyfel-teulu",
+    "story-iron-and-tinplate": "haearn-a-thunplat",
+    "story-civil-war": "y-rhyfel-cartref",
+    "story-kingdom-divided": "teyrnas-ranedig",
+    "story-war-in-the-valleys": "y-rhyfel-yn-y-cymoedd",
+    "story-second-war": "yr-ail-ryfel",
+    "story-blue-books": "brad-y-llyfrau-gleision",
+    "story-laws-in-wales-acts": "y-deddfau-uno",
+    "story-lost-letters": "llythrennau-coll-y-gymraeg",
+    "story-dust-veil": "y-llen-lwch-a-r-fad-felen",
+    "story-crymych-fort": "y-gaer-rufeinig-ger-crymych",
+    "story-welsh-dictionaries": "y-geiriaduron-cymraeg",
+    "story-nation-of-readers": "cenedl-o-ddarllenwyr",
+    "story-glyndwr-war": "rhyfel-annibyniaeth-glyndwr",
+    "story-pennal-letter": "llythyr-pennal",
+    "story-voice-for-peace": "llais-dros-heddwch",
+    "story-sun-stones": "meini-ar-haul",
+    "story-wales-against-rome": "cymru-yn-erbyn-rhufain",
+    "story-first-britons": "y-brythoniaid-cyntaf",
+    "story-pytheas": "pytheas-a-r-brythoniaid",
+    "story-first-church": "yr-eglwys-gyntaf",
+    "story-changed-the-world": "cymry-a-newidiodd-y-byd",
+    "story-hillforts": "bryngaerau-cymru",
+    "story-black-ox-bank": "banc-yr-eidion-du",
+    "story-long-drove": "y-daith-hir",
+    "story-end-of-the-drove": "diwedd-y-daith",
+    "story-drovers-roads": "ffyrdd-y-porthmyn",
+    "story-coins": "hen-ddarnau-arian",
     "story-rebecca-riots": "helyntion-beca",
     "story-eisteddfod": "eisteddfod",
     "story-welsh-longhouse": "y-ty-hir",
@@ -163,10 +196,23 @@ HEAD = '<base href="/">\n' + shim()
 _CY_HEAD = re.compile(r'<base href="\.\./">\n<script>\(function\(\)\{var P=location\.pathname.*?</script>\n', re.S)
 
 
+_CHARSET = '<meta charset="utf-8">\n'
+
+
 def _head(doc):
     if _CY_HEAD.search(doc):
-        return _CY_HEAD.sub(lambda m: HEAD, doc, count=1)
-    return re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + HEAD, doc, count=1)
+        doc = _CY_HEAD.sub(lambda m: HEAD, doc, count=1)
+    else:
+        doc = re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + HEAD, doc, count=1)
+    return charset_first(doc)
+
+
+def charset_first(doc):
+    """<meta charset> must sit in the first 1024 bytes (fourth audit, 19 Nov 2026): put it first in <head>, before the router."""
+    if _CHARSET not in doc[:20000]:
+        return doc
+    doc = doc.replace(_CHARSET, "", 1)
+    return re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + _CHARSET, doc, count=1)
 
 
 def relocate(pages, base_url):
@@ -330,7 +376,19 @@ def redirects(names):
             if name in names:
                 rules += [f"{src} {url_for(name)} 302" for src in (f"/{lang}/{folder}/", f"/{lang}/{folder}") if src != url_for(name)]
     rules += ["/en/ / 302", "/en / 302"]
+    # Library books taken off the site because they call the Welsh Celts (Ifan, 18 November 2026): their pages go to the
+    # library's own page. Never add these books back (EDITORIAL.md, "Britons, not Celts").
+    if "library.html" in names:
+        for book in REMOVED_BOOKS:
+            for lang, name in (("en", "library.html"), ("cy", "cy/library.html")):
+                folder = SECTIONS["library"][0 if lang == "en" else 1]
+                rules.append(f"/{lang}/{folder}/{book}* {url_for(name)} 301")
     return rules
+
+
+# Library books removed for calling the Welsh Celts (Ifan, 18 November 2026); their old addresses forward (above).
+REMOVED_BOOKS = ("celtic-folklore", "gomer", "church-of-the-cymry", "hanes-cenedl-y-cymry", "cymry-of-76",
+                 "ecclesiastical-antiquities", "british-goblins")
 
 
 # The page a folder without its own page sends people to (redirects() above).

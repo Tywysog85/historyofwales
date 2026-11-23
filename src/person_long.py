@@ -21,7 +21,7 @@ import re
 AGES = ["ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival", "industrial", "modern", "today"]
 FILES = []
 for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on for a big age
-    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h", "_i", "_j", "_k", "_l", "_m", "_n"):
+    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h", "_i", "_j", "_k", "_l", "_m", "_n", "_o"):
         try:
             FILES.append(importlib.import_module(f"person_long_{_a}{_s}"))
         except ModuleNotFoundError as _err:
@@ -29,6 +29,25 @@ for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on fo
                 raise
 
 FILES.append(importlib.import_module("person_long_figures"))  # the major figures added 18 November 2026 (src/figures.py)
+FILES.append(importlib.import_module("person_long_boxers"))  # Joe Calzaghe, Johnny Owen (src/person_long_boxers.py)
+FILES.append(importlib.import_module("person_long_boxers_b"))  # Freddie Welsh, Jim Driscoll, Jimmy Wilde, Tommy Farr, Howard Winstone
+FILES.append(importlib.import_module("person_long_boxers_c"))  # Colin Jones, Steve Robinson, Robbie Regan
+FILES.append(importlib.import_module("person_long_boxers_d"))  # Enzo Maccarinelli, Nathan Cleverly
+for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones, Rachel Jenkins, Edwyn Cynrig Roberts, Love Jones-Parry
+    try:
+        FILES.append(importlib.import_module(f"person_long_overseas_{_s}"))
+    except ModuleNotFoundError as _err:
+        if _err.name != f"person_long_overseas_{_s}":
+            raise
+FILES.append(importlib.import_module("person_long_ww2"))  # Lynette Roberts, Wales at War part 3 (src/ww2.py)
+# The big castles, one file per castle (Ifan, 23 November 2026): person_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("person_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "person_long_castle_" + _c:
+            raise
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}
@@ -53,7 +72,7 @@ for _a in AGES:
         except ModuleNotFoundError as _err:
             if _err.name != f"person_more_{_a}{_s}":
                 raise
-for _s in ("", "_b", "_c", "_d"):  # Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"
+for _s in ("", "_b", "_c", "_d", "_e"):  # Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"
     try:
         MORE.append(importlib.import_module(f"person_more_3min{_s}"))
     except ModuleNotFoundError as _err:
@@ -63,7 +82,8 @@ for _m in MORE:
     for _k, _v in _m.ADD.items():
         if _k not in LONG:
             raise SystemExit(f"src/{_m.__name__}: '{_k}' has no write-up in src/person_long_*.py to add to")
-        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]),
+                        figs=dict(LONG[_k].get("figs") or {}, **(_v.get("figs") or {})))
     for _k, _v in getattr(_m, "CITES", {}).items():
         if _k in CITES:
             raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
@@ -87,6 +107,14 @@ for _m in GROWN:
             raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
         CITES[_k] = _v
 
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added now for people written up above, in grow() for the rest
+import five as _five  # noqa: E402
+_FIVE_DONE = set()
+for _k, _v in _five.adds("person").items():
+    if _k in LONG:
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+        _FIVE_DONE.add(_k)
+
 
 def grow(short):
     """Write up each person in a person_grow file: their short text (short(id) -> (en, cy)) followed by the new text."""
@@ -98,6 +126,12 @@ def grow(short):
             if not base:
                 raise SystemExit(f"src/{_m.__name__}: '{k}' has no short text in src/long.py or data.py")
             LONG[k] = dict(en=list(base[0]) + list(v["en"]), cy=list(base[1]) + list(v["cy"]), figs=v.get("figs") or {})
+    for k, v in _five.adds("person").items():  # five-minute top-ups for the people written up just above
+        if k not in _FIVE_DONE:
+            if k not in LONG:
+                raise SystemExit(f"src/five_*.py: person '{k}' has no write-up to add to")
+            LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
+            _FIVE_DONE.add(k)
 
 
 def check(people):

@@ -193,7 +193,7 @@ PAGES["modron"] = dict(pEn=[
     "|| Written down | in the 1500s, in Peniarth MS 147",
     "|| Place | Rhyd y Gyfarthfa, the Ford of Barking, in the parish of Llanferres in Denbighshire",
     "|| People | Urien of Rheged, Modron daughter of Afallach, their children Owain and Morfudd",
-    "Modron, whose name means ‘mother’, is one of the great women of Welsh tradition. She is the mother of Mabon, the prisoner whom Arthur’s men set free in Culhwch and Olwen, and the triads name her as the daughter of Afallach and the mother, by Urien of Rheged, of the twins Owain and Morfudd.[[cite:g65-wcd-mabon,g64-wcd-owain]] A short tale written down in the sixteenth century tells how that came about, at a ford in the hills of north-east Wales.[[cite:wt-mj-modron]]",
+    "Modron, whose name means ‘mother’, is one of the great women of Welsh tradition. She is the mother of Mabon, the prisoner whom Arthur’s men set free in Culhwch and Olwen, and the triads name her as the daughter of Afallach and the mother, by Urien of Rheged, of the twins Owain and Morfudd.[[cite:g65-wcd-mabon,g64-wcd-owain]] A short tale written down in the sixteenth century tells how that came about, at a ford in the hills of north-east Wales (Clwyd).[[cite:wt-mj-modron]]",
     "## The ford of barking",
     "In the parish of Llanferres there is a ford called Rhyd y Gyfarthfa, the Ford of Barking. In the old days all the hounds of the country would come to the bank of that ford to bark, and no one dared go to see what was there, until Urien of Rheged came. When he came to the ford he saw nothing but a woman washing, and the hounds fell silent.[[cite:wt-mj-modron]]",
     "Urien took her in his arms, and she blessed the feet that had brought him there. She was fated, she said, to wash at that ford until she had a son by a Christian man. She was the daughter of the king of Annwfn, the Otherworld. She told him to come back at the year’s end, and he would find a son. So he did, and she gave him a boy and a girl: Owain son of Urien, and Morfudd daughter of Urien.[[cite:wt-mj-modron]]",
@@ -203,7 +203,7 @@ PAGES["modron"] = dict(pEn=[
     "|| Ysgrifennwyd | yn y 1500au, yn Llawysgrif Peniarth 147",
     "|| Lle | Rhyd y Gyfarthfa ym mhlwyf Llanferres yn Sir Ddinbych",
     "|| Pobl | Urien Rheged, Modron ferch Afallach, eu plant Owain a Morfudd",
-    "Mae Modron, y mae ei henw’n golygu ‘mam’, yn un o wragedd mawr traddodiad Cymru. Hi yw mam Mabon, y carcharor a ryddhaodd gwŷr Arthur yn Culhwch ac Olwen, ac mae’r trioedd yn ei henwi’n ferch Afallach ac yn fam, i Urien Rheged, i’r efeilliaid Owain a Morfudd.[[cite:g65-wcd-mabon,g64-wcd-owain]] Mae chwedl fer a ysgrifennwyd yn yr unfed ganrif ar bymtheg yn adrodd sut y bu hynny, wrth ryd ym mryniau gogledd-ddwyrain Cymru.[[cite:wt-mj-modron]]",
+    "Mae Modron, y mae ei henw’n golygu ‘mam’, yn un o wragedd mawr traddodiad Cymru. Hi yw mam Mabon, y carcharor a ryddhaodd gwŷr Arthur yn Culhwch ac Olwen, ac mae’r trioedd yn ei henwi’n ferch Afallach ac yn fam, i Urien Rheged, i’r efeilliaid Owain a Morfudd.[[cite:g65-wcd-mabon,g64-wcd-owain]] Mae chwedl fer a ysgrifennwyd yn yr unfed ganrif ar bymtheg yn adrodd sut y bu hynny, wrth ryd ym mryniau gogledd-ddwyrain Cymru (Clwyd).[[cite:wt-mj-modron]]",
     "## Rhyd y Gyfarthfa",
     "Ym mhlwyf Llanferres mae rhyd a elwir Rhyd y Gyfarthfa. Yn yr hen amser byddai holl gŵn y wlad yn dod i lan y rhyd honno i gyfarth, ac ni feiddiai neb fynd i weld beth oedd yno, nes i Urien Rheged ddod. Pan ddaeth at y rhyd ni welodd ddim ond merch yn golchi, a thawodd y cŵn.[[cite:wt-mj-modron]]",
     "Cymerodd Urien hi yn ei freichiau, a bendithiodd hithau’r traed a’i dug yno. Roedd tynged arni, meddai, i olchi wrth y rhyd honno nes cael mab gan Gristion. Merch brenin Annwfn oedd hi. Dywedodd wrtho am ddod yn ôl ymhen y flwyddyn, ac y câi fab. Felly y gwnaeth, a rhoddodd hi fachgen a merch iddo: Owain ab Urien, a Morfudd ferch Urien.[[cite:wt-mj-modron]]",
@@ -447,9 +447,6 @@ _BARING = (B, "S. Baring-Gould and John Fisher", "The Lives of the British Saint
            "Every saint of Wales and Cornwall, with the Welsh text of the Life of Collen.", "Pob sant yng Nghymru a Chernyw, gyda thestun Cymraeg Buchedd Collen.")
 _JARMAN = (B, "A. O. H. Jarman", "The Legend of Merlin", "University of Wales Press, 1960",
            "A short study of Myrddin in the Welsh poems and in Geoffrey of Monmouth.", "Astudiaeth fer o Fyrddin yn y cerddi Cymraeg ac yng ngwaith Sieffre o Fynwy.")
-_FOLK = (B, "John Rhys", "Celtic Folklore: Welsh and Manx", "Clarendon Press, two volumes, 1901",
-         "The folk tales of Wales gathered from the people and the old books, the giants among them.",
-         "Chwedlau gwerin Cymru wedi’u casglu gan y bobl ac o’r hen lyfrau, y cewri yn eu plith.")
 _BEDE = (P, "Bede", "The Ecclesiastical History of the English People", "finished in 731; many translations",
          "Book II, chapter 2: Augustine and the bishops of the Britons.", "Llyfr II, pennod 2: Awstin ac esgobion y Brythoniaid.")
 _GERALD = (P, "Gerald of Wales", "The Journey through Wales and The Description of Wales", "translated by Lewis Thorpe, Penguin Classics, 1978",
@@ -467,7 +464,7 @@ REFS = {
     "text-arfon": dict(items=[_LAWS, TRIADS, _MJ]),
     "text-dunod": dict(items=[_BEDE, (P, "Henry Spelman", "Concilia, decreta, leges, constitutiones in re ecclesiarum orbis Britannici", "London, 1639",
                                       "The councils of the British Church, with the answer of Dunod in Welsh.", "Cynghorau Eglwys Prydain, gydag ateb Dunod yn Gymraeg."), _MJ]),
-    "text-giants": dict(dwb=["sion-dafydd-rhys"], items=[_FOLK, _MJ]),
+    "text-giants": dict(dwb=["sion-dafydd-rhys"], items=[_MJ]),
     "text-animals": dict(items=[(P, "Isaac Foulkes (ed.)", "Cymru Fu", "Hughes and Son, Wrexham, 1862",
                                  "Welsh tales and lore, with the oldest animals.", "Chwedlau a llên gwerin Cymru, gyda’r anifeiliaid hynaf."), TRIADS, _MJ]),
     "text-burial": dict(items=[_GERALD, _ARTHUR_W]),

@@ -93,3 +93,7 @@ PLACE_PHOTOS.update({
  "greenfield": ("Battery Works, Holywell.jpg", "The ruined Battery Works in Greenfield Valley, which made copper sheets and bolts for ships", "Adfeilion y Gwaith Batri yn nyffryn Maes-glas, a wnâi lenni a bolltau copr i longau", "Sojourner in the earth, CC BY-SA 4.0"),
  "waterfront-museum": ("National Waterfront Museum, Swansea - geograph.org.uk - 3954481.jpg", "The National Waterfront Museum on Swansea’s old docks", "Amgueddfa Genedlaethol y Glannau ar hen ddociau Abertawe", "Jaggery, CC BY-SA 2.0"),
 })
+
+PLACE_PHOTOS.update({
+ "cardiff-castle": ("Cardiff Castle keep 2018.jpg", "The twelve-sided Norman keep of Cardiff Castle on its mound, inside the line of the Roman fort", "Gorthwr Normanaidd deuddeg ochr Castell Caerdydd ar ei fwnt, o fewn llinell y gaer Rufeinig", "DeFacto, CC BY-SA 4.0"),
+})

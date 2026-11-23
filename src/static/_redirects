@@ -3,3 +3,9 @@
 # would otherwise send /x.html on to /x first). build.py adds the rules for old page addresses below them (src/routes.py).
 /googleb4b93346f82eac6d.html /googleb4b93346f82eac6d 200
 /yandex_3e8cc9c1dbdb13bf.html /yandex_3e8cc9c1dbdb13bf 200
+# One address per home page (fourth audit, 19 Nov 2026): /cy/index.html and /en/index.html go to /cy/ and /.
+/cy/index.html /cy/ 301
+/en/index.html / 301
+# The 1953 All Blacks page was renamed (Ifan, 21 Nov 2026).
+/en/events/wales-beat-the-all-blacks-again /en/events/wales-beat-the-all-blacks-1953 301
+/cy/digwyddiadau/wales-beat-the-all-blacks-again /cy/digwyddiadau/wales-beat-the-all-blacks-1953 301

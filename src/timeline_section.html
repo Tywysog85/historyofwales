@@ -1,6 +1,11 @@
 <section id="timeline">
   <div class="wrap">
     <h2 class="vh" data-cy="Pob digwyddiad">All events</h2>
+    <!-- Ages bar (Ifan, 21 Nov 2026): the twelve ages above the timeline, each jumps to its age; the one you are reading lights up (app.js, "Timeline: ages bar") -->
+    <nav class="tl-ages" aria-labelledby="tl-ages-h">
+      <p class="tl-ages-h" id="tl-ages-h" data-cy="Neidio i oes">Jump to an age</p>
+      <ol class="tl-ages-row" id="tl-ages"></ol>
+    </nav>
     <!-- Find first (November 2026): a box to jump to a year, person or event, then the ages as one row to swipe on phones (app.js, "Timeline: jump") -->
     <div class="tl-find">
       <form class="near-form tl-jump" id="tl-jump" role="search" autocomplete="off">
@@ -12,7 +17,8 @@
       <ol class="near-list tl-hits" id="tl-hits"></ol>
     </div>
     <div class="tl-tools">
-      <div class="chips" id="tl-filter" role="group" aria-label="Filter by age‖Hidlo yn ôl oes"></div>
+      <!-- the old age filter is kept hidden for app.js; the "Jump to an age" bar replaced it (Ifan, 23 Nov 2026) -->
+      <div class="chips" id="tl-filter" hidden></div>
       <span class="people-count" id="tl-count" role="status"></span>
       <div class="chips" id="tl-topic" role="group" aria-label="Filter by subject‖Hidlo yn ôl pwnc"></div>
     </div>

@@ -18,17 +18,6 @@ CITES["pxs-pat"] = wp("Saint Patrick", "Saint_Patrick",
 CITES["pxs-pat-cy"] = cyw("Sant Padrig",
     "Churches dedicated to Patrick in Wales include St Patrick’s, Cardiff; St Patrick’s, Llyswyry, Newport (1962–3); the Church of St David and St Patrick, Haverfordwest (1871–2); Our Lady and St Patrick, Maesteg; St Patrick’s, Pencarreg; and St Patrick’s, Llanbadrig, Anglesey.",
     "Ymhlith yr eglwysi a gysegrwyd i Badrig yng Nghymru mae Eglwys Sant Padrig, Caerdydd; Eglwys Sant Padrig, Llyswyry, Casnewydd (1962–3); Eglwys Dewi Sant a Sant Padrig, Hwlffordd (1871–2); Eglwys Ein Harglwyddes a Sant Padrig, Maesteg; Eglwys Sant Padrig, Pencarreg; ac Eglwys Sant Padrig, Llanbadrig, Ynys Môn.")
-ADD["patrick"] = dict(en=[
-    "## A Welsh name",
-    "Patrick’s names carry a clue to his British birth. Tírechán, quoting Ultan, who died in 656, gives them as Magonius, Succetus and Patricius, and Sucat is generally agreed to be the Welsh hygad, ready for battle, warlike. His own Confession and his Letter to Coroticus, written in old age, are accepted as genuine.[[cite:g28-bg-patrick,g28-ce-patrick]]",
-    "## His church on Anglesey",
-    "In Wales his oldest church is Llanbadrig on Anglesey. Its font is of the twelfth century, and the church is named in the Norwich Taxation of 1254. In 1884 Henry, third Lord Stanley of Alderley, who had taken up the Muslim faith, paid for a complete restoration, and its coloured glass and tiles are said to reflect his faith.[[cite:g25-lb-llanbadrig]]",
-], cy=[
-    "## Enw Cymraeg",
-    "Mae enwau Padrig yn rhoi cliw i’w enedigaeth Frythonig. Mae Tírechán, gan ddyfynnu Ultan, a fu farw yn 656, yn eu rhoi fel Magonius, Succetus a Patricius, a chytunir yn gyffredinol mai’r gair Cymraeg hygad, parod i’r gad, rhyfelgar, yw Sucat. Derbynnir ei Gyffes ei hun a’i Lythyr at Coroticus, a ysgrifennodd yn ei henaint, yn waith dilys.[[cite:g28-bg-patrick,g28-ce-patrick]]",
-    "## Ei eglwys ym Môn",
-    "Yng Nghymru ei eglwys hynaf yw Llanbadrig ym Môn. O’r ddeuddegfed ganrif y mae ei bedyddfaen, ac enwir yr eglwys yn Nhrethiad Norwich 1254. Yn 1884 talodd Henry, trydydd Arglwydd Stanley o Alderley, a oedd wedi troi at y ffydd Fwslimaidd, am adferiad llwyr, a dywedir bod ei gwydr lliw a’i theils yn adlewyrchu ei ffydd.[[cite:g25-lb-llanbadrig]]",
-])
 
 # ---------------------------------------------------------------- Tathan
 CITES["pxs-tat-mac"] = wp("Llanvaches", "Llanvaches",
@@ -154,7 +143,7 @@ ADD["cadog"] = dict(en=[
 
 # ---------------------------------------------------------------- Brynach
 CITES["pxs-bry"] = wp("Nevern", "Nevern",
-    "The Norman Church of St Brynach is on the site of a 6th-century clas; Dyfed reportedly had seven bishops at one time and the church was probably the seat of one of them; Grade II* listed; the church and churchyard are notable for a cross, several inscribed stones and an avenue of yew trees; the churchyard has an avenue of yew trees and a ‘bleeding yew’ that leaks red sap at certain times of the year; the Nevern Cross, 10th or early 11th century, of local dolerite in two sections joined by a mortice and tenon joint, with braided decoration; the Vitalianus Stone, around 500 AD, Latin ‘VITALIANI EMERTO’ and ogham ‘vitaliani’; the Maglocunus Stone, 5th or early 6th century, set into a window sill in the Trewern Chapel, Latin ‘MAGLOCUNI FILI CLUTORI’ and ogham ‘maglicunas maqi clutar..’; a Pilgrim’s Cross is cut into the rock on the roadside between the village and the castle.",
+    "The Norman Church of St Brynach is on the site of a 6th-century clas; Dyfed reportedly had seven bishops at one time and the church was probably the seat of one of them; Grade II* listed; the church and churchyard are notable for a cross, several inscribed stones and an avenue of yew trees; the churchyard has an avenue of yew trees and a ‘bleeding yew’ that leaks red sap at certain times of the year; the Nevern Cross, 10th or early 11th century, of local dolerite in two sections joined by a mortice and tenon joint, with braided decoration; the Vitalianus Stone, around AD 500, Latin ‘VITALIANI EMERTO’ and ogham ‘vitaliani’; the Maglocunus Stone, 5th or early 6th century, set into a window sill in the Trewern Chapel, Latin ‘MAGLOCUNI FILI CLUTORI’ and ogham ‘maglicunas maqi clutar..’; a Pilgrim’s Cross is cut into the rock on the roadside between the village and the castle.",
     "Saif Eglwys Normanaidd Sant Brynach ar safle clas o’r 6ed ganrif; dywedir bod gan Ddyfed saith esgob ar un adeg ac mae’n debyg mai’r eglwys oedd sedd un ohonynt; rhestredig Gradd II*; mae’r eglwys a’r fynwent yn nodedig am groes, sawl carreg arysgrifedig a rhodfa o goed yw; yn y fynwent mae rhodfa o goed yw ac ‘ywen waedlyd’ sy’n diferu sudd coch ar adegau o’r flwyddyn; Croes Nanhyfer, o’r 10fed ganrif neu ddechrau’r 11eg, o ddolerit lleol mewn dwy ran wedi’u huno â mortais a thyno, ag addurn plethog; Carreg Vitalianus, tua 500 OC, Lladin ‘VITALIANI EMERTO’ ac ogam ‘vitaliani’; Carreg Maglocunus, o’r 5ed ganrif neu ddechrau’r 6ed, wedi’i gosod yn sil ffenestr yng Nghapel Trewern, Lladin ‘MAGLOCUNI FILI CLUTORI’ ac ogam ‘maglicunas maqi clutar..’; mae Croes y Pererinion wedi’i thorri yn y graig ar fin y ffordd rhwng y pentref a’r castell.")
 ADD["brynach"] = dict(en=[
     "## The stones of Nevern",

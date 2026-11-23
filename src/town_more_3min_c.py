@@ -88,7 +88,7 @@ ADD["town-ebbw-vale"] = dict(en=[
     "## Thomas Richards",
     "Thomas Richards was born at Beaufort, Ebbw Vale, on 8 June 1859 and went to work in a colliery at twelve. When the South Wales Miners’ Federation was formed in 1898 he became its secretary and held the post for the rest of his life. He sat in Parliament for West Monmouthshire from 1904 and for Ebbw Vale from 1918 to 1920, became a Privy Councillor in 1918, and from 1929 to 1931 was president of the Miners’ Federation of Great Britain.[[cite:g33-dwb-trichards]]",
     "## Bevan’s stones",
-    "On the hillside of Bryn Serth stand the Aneurin Bevan Memorial Stones, where Bevan spoke to great gatherings of his people. The tall central stone stands for Bevan himself, and the three smaller stones around it for Ebbw Vale, Tredegar and Rhymney, the three towns of his seat.[[cite:g35-bg-bevanstones]]",
+    "On the hillside of Bryn Serth stand the Aneurin Bevan Memorial Stones, where Bevan spoke to great gatherings of his people. The tall central stone stands for Bevan himself, and the three smaller stones around it for Ebbw Vale, Tredegar and Rhymney, the three towns of his seat. The stones also mark the start of the Sirhowy Valley Walk.[[cite:g35-bg-bevanstones]]",
     "## The town’s festivals",
     "The National Eisteddfod came to Ebbw Vale in 1958 and again in 2010. In 1986 Blaenau Gwent had won the Garden Festival against nineteen other Welsh councils, and six years of work turned the slag heaps into gardens; Ebbw Vale’s was the fourth and last of the British garden festivals and the most successful of them all, and a sixteen-year-old spent the summer as its mascot, Gryff the dragon.[[cite:t3c-eisteddfod-places,g09-bbc-gardenfest]]",
 ], cy=[
@@ -97,7 +97,7 @@ ADD["town-ebbw-vale"] = dict(en=[
     "## Thomas Richards",
     "Ganed Thomas Richards yng Nghendl, Glynebwy, ar 8 Mehefin 1859, ac aeth i weithio mewn glofa yn ddeuddeg oed. Pan ffurfiwyd Ffederasiwn Glowyr De Cymru yn 1898 daeth yn ysgrifennydd iddo a chadwodd y swydd weddill ei oes. Bu’n Aelod Seneddol Gorllewin Mynwy o 1904 ac yn Aelod Glynebwy o 1918 hyd 1920, daeth yn Gyfrin Gynghorydd yn 1918, ac o 1929 hyd 1931 bu’n llywydd Ffederasiwn Glowyr Prydain Fawr.[[cite:g33-dwb-trichards]]",
     "## Meini Bevan",
-    "Ar lethr Bryn Serth saif Meini Coffa Aneurin Bevan, lle siaradai Bevan â thyrfaoedd mawr o’i bobl. Mae’r maen tal yn y canol yn sefyll dros Bevan ei hun, a’r tri maen llai o’i gwmpas dros Lynebwy, Tredegar a Rhymni, tair tref ei etholaeth.[[cite:g35-bg-bevanstones]]",
+    "Ar lethr Bryn Serth saif Meini Coffa Aneurin Bevan, lle siaradai Bevan â thyrfaoedd mawr o’i bobl. Mae’r maen tal yn y canol yn sefyll dros Bevan ei hun, a’r tri maen llai o’i gwmpas dros Lynebwy, Tredegar a Rhymni, tair tref ei etholaeth. Mae’r meini hefyd yn nodi man cychwyn Taith Cwm Sirhywi.[[cite:g35-bg-bevanstones]]",
     "## Gwyliau’r dref",
     "Daeth yr Eisteddfod Genedlaethol i Lynebwy yn 1958 ac eto yn 2010. Yn 1986 roedd Blaenau Gwent wedi ennill yr Ŵyl Erddi yn erbyn pedwar ar bymtheg o gynghorau eraill Cymru, a throdd chwe blynedd o waith y tomenni slag yn erddi; Gŵyl Glynebwy oedd y bedwaredd a’r olaf o wyliau gerddi Prydain a’r fwyaf llwyddiannus ohonynt i gyd, a threuliodd merch un ar bymtheg oed yr haf yn fasgot iddi, Gryff y ddraig.[[cite:t3c-eisteddfod-places,g09-bbc-gardenfest]]",
 ])
@@ -440,25 +440,6 @@ ADD["town-briton-ferry"] = dict(en=[
 ])
 
 # ---------------------------------------------------------------- Chepstow
-ADD["town-chepstow"] = dict(en=[
-    "## The Civil War",
-    "In the Civil War Chepstow Castle was held for the king, and Sir Nicholas Kemeys of Cefn Mabli, made a baronet in 1642, was killed defending it. Afterwards the castle became a prison: the regicide Harry Marten was kept there for twenty years. William Coxe, touring Monmouthshire in 1801, heard that Marten’s guards sometimes let him visit St Pierre, where Thomas Lewis, a loyal royalist, made him welcome all the same, and that Marten gave him his portrait in thanks.[[cite:g72-coxe-chepstow]]",
-    "## Where the long walks begin",
-    "Two of the great walking routes of Wales start here. The Wye Valley Walk follows the river for 136 miles from the uplands of mid Wales and ends in the shadow of Chepstow’s clifftop castle. Offa’s Dyke Path, opened in the summer of 1971, runs 177 miles along the border from Sedbury Cliffs near Chepstow, on the Severn, to Prestatyn on the north coast.[[cite:g11-wvw,g11-nt-offa]]",
-    "## Chepstow races",
-    "Racing at the present course began in 1926, in the grounds of the Piercefield Park estate, and a huge crowd came to the first meeting on 9 August. In 1933 Gordon Richards rode eleven winners in a row here. Since 1949 Chepstow has been the home of the Welsh Grand National, first run in 1895, now the great race of the day after Christmas.[[cite:g11-chepstow-racecourse]]",
-    "## Eddie Parris",
-    "John ‘Eddie’ Parris was born in 1911 and grew up at Pwllmeyric, by Chepstow, and played for Chepstow Town as a teenager before joining Bradford Park Avenue. In December 1931, against Ireland in Belfast, the winger became the first black footballer to play for Wales.[[cite:g11-faw-parris]]",
-], cy=[
-    "## Y Rhyfel Cartref",
-    "Yn y Rhyfel Cartref daliwyd Castell Cas-gwent dros y brenin, a lladdwyd Syr Nicholas Kemeys o Gefn Mabli, a wnaed yn farwnig yn 1642, wrth ei amddiffyn. Wedyn daeth y castell yn garchar: cadwyd y brenin-laddwr Harry Marten yno am ugain mlynedd. Clywodd William Coxe, ar ei daith trwy Sir Fynwy yn 1801, fod gwarchodwyr Marten weithiau’n gadael iddo ymweld â St Pierre, lle croesawyd ef serch hynny gan Thomas Lewis, brenhinwr ffyddlon, ac i Marten roi ei bortread iddo yn ddiolch.[[cite:g72-coxe-chepstow]]",
-    "## Lle mae’r teithiau hir yn cychwyn",
-    "Mae dau o lwybrau cerdded mawr Cymru yn cychwyn yma. Mae Llwybr Dyffryn Gwy yn dilyn yr afon am 136 milltir o ucheldir canolbarth Cymru ac yn gorffen yng nghysgod castell Cas-gwent ar ben y clogwyn. Mae Llwybr Clawdd Offa, a agorwyd yn haf 1971, yn rhedeg 177 milltir ar hyd y ffin o Glogwyni Sedbury ger Cas-gwent, ar Hafren, i Brestatyn ar arfordir y gogledd.[[cite:g11-wvw,g11-nt-offa]]",
-    "## Rasys Cas-gwent",
-    "Dechreuodd rasio ar y cwrs presennol yn 1926, ar dir stad Piercefield, a daeth tyrfa enfawr i’r cyfarfod cyntaf ar 9 Awst. Yn 1933 marchogodd Gordon Richards un ar ddeg o enillwyr yn olynol yma. Ers 1949 Cas-gwent yw cartref Grand National Cymru, a redwyd gyntaf yn 1895, sydd bellach yn ras fawr y diwrnod wedi’r Nadolig.[[cite:g11-chepstow-racecourse]]",
-    "## Eddie Parris",
-    "Ganed John ‘Eddie’ Parris yn 1911 a’i fagu ym Mhwllmeurig, ger Cas-gwent, a chwaraeodd i Chepstow Town yn ei arddegau cyn ymuno â Bradford Park Avenue. Ym mis Rhagfyr 1931, yn erbyn Iwerddon ym Melffast, daeth yr asgellwr y pêl-droediwr du cyntaf i chwarae dros Gymru.[[cite:g11-faw-parris]]",
-])
 
 # ---------------------------------------------------------------- Clydach
 CITES["t3c-pcw-llangiwg"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Time Line, Llangiwg and neighbouring parishes",
@@ -483,7 +464,7 @@ ADD["town-clydach"] = dict(en=[
     "## A canal driven by water",
     "The canal that crosses the river at Clydach was a marvel of its time. Its 36 locks raised it 372 feet, and its locks and aqueducts were sealed with hydraulic mortar instead of tons of clay. Forty-two mills, forges, furnaces and works drew their power from its water, more for every mile than on any other canal in Britain. Today volunteers of the Swansea Canal Society meet for work parties at Clydach Lock.[[cite:t3c-scs-water]]",
     "## Inside the Mond",
-    "Mond’s process refined the nickel with the help of carbon monoxide, and the gases it needs are kept in tall dry gasholders, the first built in 1958 and the last in 1970.[[cite:g08-coflein-mond]]",
+    "Mond’s process refined the nickel with the help of carbon monoxide, and the gases it needs are kept in tall dry gasholders, the first built in 1958 and the last in 1970. It is the last non-ferrous works left in the Swansea valley, and a statue of Sir Ludwig Mond stands opposite its main entrance.[[cite:g08-coflein-mond]]",
 ], cy=[
     "## Dŵr cysgodol",
     "O’i hafon y caiff Clydach ei henw. Darllenai Thomas Morgan ef fel clyd, cysgodol neu gynnes, gydag ach, hen air am ddŵr: y dŵr cysgodol. Mae llawer o nentydd ac afonydd o’r enw Clydach yng Nghymru, a chlywir yr un clyd mewn enwau megis Clydlyn a Clyde.[[cite:t3c-morgan-clydach]]",
@@ -492,7 +473,7 @@ ADD["town-clydach"] = dict(en=[
     "## Camlas a yrrwyd gan ddŵr",
     "Roedd y gamlas sy’n croesi’r afon yng Nghlydach yn rhyfeddod yn ei dydd. Codai ei 36 o lifddorau hi 372 troedfedd, a seliwyd ei llifddorau a’i thraphontydd dŵr â morter hydrolig yn lle tunelli o glai. Câi dau a deugain o felinau, gefeiliau, ffwrneisi a gweithfeydd eu pŵer o’i dŵr, mwy am bob milltir nag ar unrhyw gamlas arall ym Mhrydain. Heddiw mae gwirfoddolwyr Cymdeithas Camlas Abertawe yn cyfarfod i weithio wrth Loc Clydach.[[cite:t3c-scs-water]]",
     "## Y tu mewn i’r Mond",
-    "Roedd proses Mond yn puro’r nicel â chymorth carbon monocsid, a chedwir y nwyon sydd eu hangen mewn daliedyddion nwy sych tal, y cyntaf a godwyd yn 1958 a’r olaf yn 1970.[[cite:g08-coflein-mond]]",
+    "Roedd proses Mond yn puro’r nicel â chymorth carbon monocsid, a chedwir y nwyon sydd eu hangen mewn daliedyddion nwy sych tal, y cyntaf a godwyd yn 1958 a’r olaf yn 1970. Dyma’r gwaith metel anfferrus olaf yng nghwm Tawe, a saif cerflun o Syr Ludwig Mond gyferbyn â’i brif fynedfa.[[cite:g08-coflein-mond]]",
 ])
 
 # ---------------------------------------------------------------- Raglan
@@ -514,7 +495,7 @@ ADD["town-raglan"] = dict(en=[
     "## Harri and Jasper",
     "Harri Tudur spent his boyhood at Raglan, and the chronicler Stowe tells that it was at Raglan that his uncle Jasper Tudor found him when the wheel of war turned in 1470.[[cite:t3c-evans-raglan]]",
     "## Church and crosses",
-    "St Cadoc’s church stands by the main crossroads of the village, entered through a lychgate of the 1800s, and a medieval cross stands in its churchyard beneath a great yew. Castle Street runs north from Beaufort Square up towards the castle. Out on Broom Lane, in a cottage garden at Croes Lwyd, stands a stone cross carved from a single piece of stone, one of the few medieval crosses in south-east Wales to have come through the Reformation.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
+    "St Cadoc’s church stands by the main crossroads of the village, entered through a lychgate of the 1800s, and a medieval cross stands in its churchyard beneath a great yew. Castle Street runs north from Beaufort Square up towards the castle. Out on Broom Lane, in a cottage garden at Croes Lwyd, stands a stone cross carved from a single piece of stone, one of the few medieval crosses in south-east Wales (Gwent and Morgannwg) to have come through the Reformation.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
 ], cy=[
     "## Teulu Rhaglan",
     "Roedd Herbertiaid Rhaglan yn Gymry i’r carn. Eu mam oedd Gwladys, merch Dafydd Gam, ac roedd eu tad, Syr William ap Thomas, eisoes yn dal tir yn Rhaglan yn 1425 ac yn eistedd ar gyngor rhyfel Dug Iorc yn Ffrainc. Pan goronwyd Edward IV yn 1461 gwnaed eu mab William yn Arglwydd Herbert o Raglan, Cas-gwent a Gŵyr.[[cite:t3c-evans-raglan]]",
@@ -523,7 +504,7 @@ ADD["town-raglan"] = dict(en=[
     "## Harri a Siasbar",
     "Treuliodd Harri Tudur ei blentyndod yn Rhaglan, a dywed y croniclwr Stowe mai yn Rhaglan y cafodd ei ewythr Siasbar Tudur ef pan drodd olwyn y rhyfel yn 1470.[[cite:t3c-evans-raglan]]",
     "## Eglwys a chroesau",
-    "Saif Eglwys Sant Cadog wrth brif groesffordd y pentref, a cheir mynediad iddi trwy borth mynwent o’r 1800au, ac mae croes ganoloesol yn sefyll yn ei mynwent dan ywen fawr. Mae Castle Street yn rhedeg tua’r gogledd o Sgwâr Beaufort i fyny at y castell. Allan ar Broom Lane, mewn gardd bwthyn yn Croes Lwyd, saif croes garreg wedi’i cherfio o un darn o garreg, un o’r ychydig groesau canoloesol yn ne-ddwyrain Cymru i oroesi’r Diwygiad.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
+    "Saif Eglwys Sant Cadog wrth brif groesffordd y pentref, a cheir mynediad iddi trwy borth mynwent o’r 1800au, ac mae croes ganoloesol yn sefyll yn ei mynwent dan ywen fawr. Mae Castle Street yn rhedeg tua’r gogledd o Sgwâr Beaufort i fyny at y castell. Allan ar Broom Lane, mewn gardd bwthyn yn Croes Lwyd, saif croes garreg wedi’i cherfio o un darn o garreg, un o’r ychydig groesau canoloesol yn ne-ddwyrain Cymru (Gwent a Morgannwg) i oroesi’r Diwygiad.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
 ])
 
 # ---------------------------------------------------------------- Pontypool
@@ -541,25 +522,6 @@ CITES["t3c-wru-about"] = dict(short=("Welsh Rugby Union", "Undeb Rygbi Cymru"), 
     note=("Eleven clubs, Swansea, Lampeter, Llandeilo, Cardiff, Newport, Llanelli, Merthyr, Llandovery, Brecon, Pontypool and Bangor, met at the Castle Hotel, Neath, on 12 March 1881 to form the Welsh Rugby Football Union; among the Welsh greats of the 1970s was the Pontypool front row, Charlie Faulkner, Bobby Windsor and Graham Price.",
           "Cyfarfu un clwb ar ddeg, Abertawe, Llanbedr Pont Steffan, Llandeilo, Caerdydd, Casnewydd, Llanelli, Merthyr, Llanymddyfri, Aberhonddu, Pont-y-pŵl a Bangor, yng Ngwesty’r Castell, Castell-nedd, ar 12 Mawrth 1881 i ffurfio Undeb Rygbi Pêl-droed Cymru; ymhlith mawrion Cymru yn y 1970au roedd rheng flaen Pont-y-pŵl, Charlie Faulkner, Bobby Windsor a Graham Price."),
     url="https://wru.wales/about-the-wru/", lang="en")
-ADD["town-pontypool"] = dict(en=[
-    "## The name",
-    "Many take Pontypool to be the bridge over the pool in the Afon Lwyd. Thomas Morgan thought otherwise: he read it as Pont-ap-Howell, the bridge of the son of Hywel, after the man who built it, perhaps Dafydd ap Hywel, a parson of Trevethin.[[cite:t3c-morgan-pontypool]]",
-    "## A town of Chartists",
-    "Pontypool played its part in the Chartist rising of 1839. Among the men shot before the Westgate Hotel in Newport on 4 November was George Shell, a cabinet-maker of Pontypool, a lad of about nineteen, who was the first to bring Chartism to his town. He lies with the others in St Woolos churchyard.[[cite:g13-morden-woolos]]",
-    "## Preachers and Eisteddfod",
-    "Pontypool was a strong place of Welsh Nonconformity. Its Baptist minister Thomas Thomas (1805–81) was one of the leaders who taught the chapels to think for themselves and to take a part in the politics of Wales. In 1924 the National Eisteddfod came to the town.[[cite:t3c-vw-nonconf,t3c-eisteddfod-places]]",
-    "## A rugby town",
-    "Pontypool was one of the eleven clubs that met at the Castle Hotel in Neath on 12 March 1881 to found the Welsh Rugby Union. Among the Welsh greats of the 1970s were three men of the club, Charlie Faulkner, Bobby Windsor and Graham Price, remembered together as the Pontypool front row.[[cite:t3c-wru-about]]",
-], cy=[
-    "## Yr enw",
-    "Mae llawer yn cymryd mai’r bont dros y pwll yn yr Afon Lwyd yw Pont-y-pŵl. Credai Thomas Morgan yn wahanol: darllenai ef fel Pont-ap-Hywel, pont mab Hywel, ar ôl y gŵr a’i cododd, efallai Dafydd ap Hywel, person Trefddyn.[[cite:t3c-morgan-pontypool]]",
-    "## Tref y Siartwyr",
-    "Chwaraeodd Pont-y-pŵl ei rhan yng ngwrthryfel y Siartwyr yn 1839. Ymhlith y dynion a saethwyd o flaen Gwesty’r Westgate yng Nghasnewydd ar 4 Tachwedd roedd George Shell, saer celfi o Bont-y-pŵl, llanc tua phedair ar bymtheg oed, y cyntaf i ddod â Siartiaeth i’w dref. Gorwedd gyda’r lleill ym mynwent Gwynllyw.[[cite:g13-morden-woolos]]",
-    "## Pregethwyr ac Eisteddfod",
-    "Roedd Pont-y-pŵl yn gadarnle Anghydffurfiaeth Gymreig. Roedd ei gweinidog gyda’r Bedyddwyr, Thomas Thomas (1805–81), yn un o’r arweinwyr a ddysgodd y capeli i feddwl drostynt eu hunain ac i gymryd rhan yng ngwleidyddiaeth Cymru. Yn 1924 daeth yr Eisteddfod Genedlaethol i’r dref.[[cite:t3c-vw-nonconf,t3c-eisteddfod-places]]",
-    "## Tref rygbi",
-    "Roedd Pont-y-pŵl yn un o’r un clwb ar ddeg a gyfarfu yng Ngwesty’r Castell yng Nghastell-nedd ar 12 Mawrth 1881 i sefydlu Undeb Rygbi Cymru. Ymhlith mawrion Cymru yn y 1970au roedd tri dyn o’r clwb, Charlie Faulkner, Bobby Windsor a Graham Price, a gofir gyda’i gilydd fel rheng flaen Pont-y-pŵl.[[cite:t3c-wru-about]]",
-])
 
 # ---------------------------------------------------------------- Tonypandy
 ADD["town-tonypandy"] = dict(en=[
@@ -925,22 +887,6 @@ CITES["t3c-nmrs-garngoch"] = dict(short=NMRS, t="Garngoch Colliery", by=NMRS,
     note=("John Glasbrook’s interests included timber merchants in Swansea, a brick and tile works at Forestfach and steam saw mills at South Dock; he bought Brynmor House in Swansea in 1850; in May 1950 David Thomas, aged 82, retired from Garngoch No. 3 after seventy years underground, having started at twelve at the Worcester pit, Fforestfach; he had been undermanager there since it was sunk 43 years before, and his son was an overman at the same pit; for the week ending 24 January 1959 the No. 3 Pit broke its own record with 4,646 tons; it closed on 11 February 1966, because men were needed for the refurbished Brynlliw Colliery; the headgear of No. 1 was reused at Brynlliw No. 2.",
           "Roedd diddordebau John Glasbrook yn cynnwys masnachwyr coed yn Abertawe, gwaith brics a theils yn Fforest-fach a melinau llifio stêm yn y Doc Deheuol; prynodd Dŷ Brynmor yn Abertawe yn 1850; ym mis Mai 1950 ymddeolodd David Thomas, 82 oed, o Garngoch Rhif 3 wedi saith deg mlynedd dan ddaear, wedi dechrau’n ddeuddeg oed ym mhwll Worcester, Fforest-fach; bu’n is-reolwr yno ers ei suddo 43 mlynedd ynghynt, ac roedd ei fab yn oruchwyliwr yn yr un pwll; yn yr wythnos yn diweddu 24 Ionawr 1959 torrodd Pwll Rhif 3 ei record ei hun gyda 4,646 tunnell; caeodd ar 11 Chwefror 1966, gan fod angen dynion ar gyfer Glofa Brynlliw a adnewyddwyd; ailddefnyddiwyd ffrâm weindio Rhif 1 ym Mrynlliw Rhif 2."),
     url="https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/gorseinon/garngoch-colliery/", lang="en")
-
-ADD["town-gorseinon"] = dict(en=[
-    "## Dai Grenfell, miner and minister",
-    "Dai Grenfell taught himself mining, geology and mathematics at night school, and in 1903–05 he worked in Nova Scotia, where he gained his manager’s certificate and laid the foundation of his wide knowledge of languages: he came to speak Welsh, English, French and German. As Secretary for Mines from May 1940 to June 1942, at a most critical time of the war, he argued for bringing the coal industry into public hands, and pressed the case again in his book Coal in 1947. He died on 21 November 1968 and was laid to rest at Brynteg Cemetery in Gorseinon, and his bust stands in Swansea Guildhall.[[cite:t3c-dwb-grenfell]]",
-    "## Seventy years underground",
-    "In May 1950 David Thomas retired from Garngoch No. 3 Pit at the age of 82, after seventy years underground. He had started at twelve at the Worcester pit in Fforestfach, had been undermanager at No. 3 ever since it was sunk 43 years before, and his son worked beside him there as an overman.[[cite:t3c-nmrs-garngoch]]",
-    "## The last of Garngoch",
-    "In the week ending 24 January 1959 No. 3 Pit broke its own record, raising 4,646 tons of coal. It closed on 11 February 1966, when its men were needed at the rebuilt Brynlliw Colliery nearby, where the old headgear of No. 1 Pit already stood over a new shaft.[[cite:t3c-nmrs-garngoch]]",
-], cy=[
-    "## Dai Grenfell, glöwr a gweinidog",
-    "Dysgodd Dai Grenfell fwyngloddio, daeareg a mathemateg iddo’i hun mewn ysgol nos, ac yn 1903–05 bu’n gweithio yn Nova Scotia, lle cafodd ei dystysgrif rheolwr a gosod sylfaen ei wybodaeth eang o ieithoedd: daeth i siarad Cymraeg, Saesneg, Ffrangeg ac Almaeneg. Fel Ysgrifennydd y Mwyngloddiau o fis Mai 1940 hyd fis Mehefin 1942, ar adeg dyngedfennol iawn yn y rhyfel, dadleuodd dros roi’r diwydiant glo yn nwylo’r cyhoedd, a phwysodd yr achos eto yn ei lyfr Coal yn 1947. Bu farw ar 21 Tachwedd 1968 a’i roi i orffwys ym Mynwent Brynteg yng Ngorseinon, ac mae ei benddelw yn Neuadd y Ddinas Abertawe.[[cite:t3c-dwb-grenfell]]",
-    "## Saith deg mlynedd dan ddaear",
-    "Ym mis Mai 1950 ymddeolodd David Thomas o Bwll Rhif 3 Garngoch yn 82 oed, wedi saith deg mlynedd dan ddaear. Roedd wedi dechrau’n ddeuddeg oed ym mhwll Worcester yn Fforest-fach, bu’n is-reolwr yn Rhif 3 byth ers ei suddo 43 mlynedd ynghynt, a gweithiai ei fab wrth ei ochr yno fel goruchwyliwr.[[cite:t3c-nmrs-garngoch]]",
-    "## Diwedd Garngoch",
-    "Yn yr wythnos yn diweddu 24 Ionawr 1959 torrodd Pwll Rhif 3 ei record ei hun, gan godi 4,646 tunnell o lo. Caeodd ar 11 Chwefror 1966, pan oedd angen ei ddynion yng Nglofa Brynlliw gerllaw, a ailadeiladwyd, lle safai hen ffrâm weindio Pwll Rhif 1 eisoes uwchben siafft newydd.[[cite:t3c-nmrs-garngoch]]",
-])
 
 # ---------------------------------------------------------------- Pontardawe
 CITES["t3c-morgan-pontardawe"] = dict(short=MORGAN, t="Handbook of the Origin of Place-Names in Wales and Monmouthshire", by=MORGAN,
@@ -1483,18 +1429,6 @@ CITES["t3c-bbc-freemen2024"] = dict(short=("BBC News", "BBC News"), t="Women tak
           "Âi teitl y rhyddfreinwyr o dad i fab a mab-yng-nghyfraith, ond mae ymddiriedolaeth y dref bellach yn derbyn merched; gorymdeithiodd Jen Thomas, yr oedd ei thaid Stanley yn rhyddfreiniwr, a gall fod yn rhyddfreiniwr ei hun; roedd dros hanner y rhai a dderbyniwyd yn y llys lît y flwyddyn honno yn ferched."),
     url="https://www.bbc.com/news/articles/cjmmy29l8evo", lang="en")
 
-ADD["town-llantrisant"] = dict(en=[
-    "## Through the living room",
-    "The bounds were walked so that no one but a freeman traded inside the borough. Today the old line runs past the Royal Mint and the Royal Glamorgan Hospital, and the Master of the Mint lets the walkers march alongside. At Cross Inn the sons and grandsons of freemen are bounced on the boundary stone, the Maen Llwyd, so that they will remember the way. The farmer Dewi John remembered that his family’s farmhouse at Talyfedw stood right on the line, so every seven years the Master of the Mace and the freemen walked through their living room.[[cite:t3c-bbc-bounds2010]]",
-    "## Freewomen",
-    "For centuries the title passed from father to son. Now it is open to women too: Jen Thomas, whose grandfather Stanley was a freeman, marched in her own right, and more than half of those admitted at that year’s court leet were women.[[cite:t3c-bbc-freemen2024]]",
-], cy=[
-    "## Drwy’r ystafell fyw",
-    "Cerddid y ffiniau fel na fyddai neb ond rhyddfreiniwr yn masnachu o fewn y fwrdeistref. Heddiw mae’r hen linell yn rhedeg heibio i’r Bathdy Brenhinol ac Ysbyty Brenhinol Morgannwg, ac mae Meistr y Bathdy yn gadael i’r cerddwyr orymdeithio ar ei hyd. Yn Cross Inn caiff meibion ac wyrion rhyddfreinwyr eu bownsio ar garreg y ffin, y Maen Llwyd, er mwyn iddynt gofio’r ffordd. Cofiai’r ffermwr Dewi John fod ffermdy ei deulu yn Nhalyfedw ar y llinell ei hun, felly bob saith mlynedd cerddai Meistr y Byrllysg a’r rhyddfreinwyr drwy eu hystafell fyw.[[cite:t3c-bbc-bounds2010]]",
-    "## Rhyddfreinwragedd",
-    "Am ganrifoedd âi’r teitl o dad i fab. Bellach mae’n agored i ferched hefyd: gorymdeithiodd Jen Thomas, yr oedd ei thaid Stanley yn rhyddfreiniwr, yn ei hawl ei hun, ac roedd dros hanner y rhai a dderbyniwyd yn llys lît y flwyddyn honno yn ferched.[[cite:t3c-bbc-freemen2024]]",
-])
-
 # ---------------------------------------------------------------- Bridgend
 CITES["t3c-coflein-newcastle"] = dict(short=COFLEIN, t="Newcastle Castle, Bridgend", by=COFLEIN,
     note=("The site is a roughly circular enclosure about 42.5 by 38 metres, walled in stone with projecting square towers and a finely finished late Romanesque gate, built entirely of ashlar, its round outer arch with roll moulding and capitals framing an inner arch decorated with panels of pellets; its last occupation seems to have been late in the 16th century, and in 1718 it was bought by Samuel Edwin of Llanmihangel Place.",
@@ -1506,17 +1440,6 @@ CITES["t3c-brackla-rof"] = dict(short=("Brackla Ordnance (local history website)
           "Roedd Pen-y-bont yn dref bwysig yn yr Ail Ryfel Byd, yn gartref i Ffatri Arfau Brenhinol ROF 53, ar y tir a orchuddir bellach gan Ystad Ddiwydiannol Pen-y-bont, Ystad Ddiwydiannol Bracla a Bryn Bracla; wedi’r rhyfel, wrth i’r Rhyfel Oer ddechrau, dewiswyd Bryn Bracla yn fan y llywodraethid Cymru ohono pe deuai dinistr niwclear, a chadwodd y twneli dan y bryn y rôl honno am 30 mlynedd."),
     url="https://web.archive.org/web/20141218140824/http://www.bracklaordnance.co.uk/", lang="en")
 
-ADD["town-bridgend"] = dict(en=[
-    "## Newcastle’s gate",
-    "The finest thing at Newcastle is its gate, a late Romanesque arch built wholly of dressed stone, its round outer arch carved with roll mouldings and framing an inner arch decorated with rows of small pellets. Square towers jut from the curtain wall around the enclosure. The castle seems to have been lived in until late in the 1500s, and in 1718 Samuel Edwin of Llanmihangel Place bought it.[[cite:t3c-coflein-newcastle]]",
-    "## ROF 53 and Brackla Hill",
-    "In the Second World War Bridgend was home to the Royal Ordnance Factory ROF 53, spread across the land where the Bridgend and Brackla industrial estates stand now. When the Cold War began, the tunnels under Brackla Hill were chosen as the place from which Wales would be governed after a nuclear attack, a role they kept for thirty years.[[cite:t3c-brackla-rof]]",
-], cy=[
-    "## Porth y Castell Newydd",
-    "Y peth gorau yn y Castell Newydd yw ei borth, bwa Romanésg hwyr wedi’i godi’n gyfan gwbl o gerrig nadd, ei fwa allanol crwn wedi’i gerfio â mowldinau rholyn ac yn fframio bwa mewnol wedi’i addurno â rhesi o belenni bach. Mae tyrau sgwâr yn ymwthio o’r llenfur o amgylch y lloc. Ymddengys i bobl fyw yn y castell hyd ddiwedd y 1500au, ac yn 1718 fe’i prynwyd gan Samuel Edwin o Lanfihangel Place.[[cite:t3c-coflein-newcastle]]",
-    "## ROF 53 a Bryn Bracla",
-    "Yn yr Ail Ryfel Byd roedd Pen-y-bont yn gartref i Ffatri Arfau Brenhinol ROF 53, a ymestynnai dros y tir lle saif ystadau diwydiannol Pen-y-bont a Bracla heddiw. Pan ddechreuodd y Rhyfel Oer, dewiswyd y twneli dan Fryn Bracla yn fan y llywodraethid Cymru ohono wedi ymosodiad niwclear, rôl a gadwasant am ddeng mlynedd ar hugain.[[cite:t3c-brackla-rof]]",
-])
 
 # ---------------------------------------------------------------- Llandaff
 LLC = ("Llandaff Cathedral", "Eglwys Gadeiriol Llandaf")
@@ -1584,21 +1507,6 @@ CITES["t3c-bbc-woodham"] = dict(short=("BBC Wales blogs", "Blogiau BBC Cymru"), 
           "Dechreuodd Woodham Brothers yn 1892 yn prynu hen raffau a phren o longau yn Noc y Barri; prynodd Dai Woodham, mab y sylfaenydd, injans stêm gan British Rail, 297 ohonynt erbyn 1968; o ddiwedd y 1960au daeth cymdeithasau cadwraeth i’w prynu; gadawodd yr olaf ym mis Ionawr 1990 am Reilffordd Gorllewin Gwlad yr Haf, ac achubwyd 213 o injans o’r iard i gyd."),
     url="https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F56f7f2e6-8a81-3acb-a3d3-0a9a6fd3caa6", lang="en")
 
-ADD["town-barry"] = dict(en=[
-    "## A second dock",
-    "The success was immediate. A second dock opened in 1898, and the next year 3,000 ships came in and 7 million tons of coal went out. The company also built lines of its own to the Rhymney Valley and into Cardiff, and worked the Vale of Glamorgan Railway to Bridgend.[[cite:t3c-bbc-birthofbarry]]",
-    "## The Dock Offices",
-    "In 1898 the Barry Railway Company raised its grand general offices above the docks, designed by Arthur E. Bell, whose father had been the railway’s resident engineer. On the stair stands a bronze bust of Edward Davies, David Davies’s son and the company’s managing director, and the building is counted among the most monumental commercial buildings in South Wales.[[cite:t3c-cadw-barrydockoffices]]",
-    "## Woodham’s engines",
-    "When British Rail gave up steam, the Barry scrap merchant Dai Woodham bought 297 engines by 1968, and for years they stood in long lines by the road to Barry Island. Preservation societies came from all over to buy them, and by the time the last one left in January 1990, 213 engines had been saved.[[cite:t3c-bbc-woodham]]",
-], cy=[
-    "## Ail ddoc",
-    "Bu’r llwyddiant yn syth. Agorodd ail ddoc yn 1898, a’r flwyddyn wedyn daeth 3,000 o longau i mewn ac aeth 7 miliwn tunnell o lo allan. Adeiladodd y cwmni hefyd ei reilffyrdd ei hun i Gwm Rhymni ac i Gaerdydd, a gweithiodd Reilffordd Bro Morgannwg i Ben-y-bont.[[cite:t3c-bbc-birthofbarry]]",
-    "## Swyddfeydd y Doc",
-    "Yn 1898 cododd Cwmni Rheilffordd y Barri ei brif swyddfeydd mawreddog uwchben y dociau, i gynllun Arthur E. Bell, yr oedd ei dad wedi bod yn beiriannydd preswyl y rheilffordd. Ar y grisiau saif penddelw efydd o Edward Davies, mab David Davies a rheolwr-gyfarwyddwr y cwmni, ac fe’i cyfrifir ymhlith adeiladau masnachol mwyaf urddasol De Cymru.[[cite:t3c-cadw-barrydockoffices]]",
-    "## Injans Woodham",
-    "Pan roddodd British Rail y gorau i stêm, prynodd Dai Woodham, masnachwr sgrap yn y Barri, 297 o injans erbyn 1968, a bu’r rhain am flynyddoedd yn sefyll yn rhesi hir ger y ffordd i Ynys y Barri. Daeth cymdeithasau cadwraeth o bob man i’w prynu, ac erbyn i’r olaf adael ym mis Ionawr 1990, roedd 213 o injans wedi’u hachub.[[cite:t3c-bbc-woodham]]",
-])
 
 # ---------------------------------------------------------------- Neath
 CITES["t3c-cadw-neathabbey"] = dict(short=("Cadw", "Cadw"), t="Neath Abbey", by=("Cadw", "Cadw"),
@@ -1638,21 +1546,6 @@ CITES["t3c-rcto-hardie"] = dict(short=("Rhondda Cynon Taff Online", "Rhondda Cyn
           "Dadorchuddiwyd penddelw efydd o Keir Hardie yn Rock Grounds, Aberdâr, ym mlwyddyn canmlwyddiant y Blaid Lafur; rhoddodd Llywodraeth India y gwenithfaen y saif arno, i gydnabod fod Hardie yn un o hyrwyddwyr cynnar annibyniaeth India."),
     url="https://web.archive.org/web/20071202131837/http://www.rhonddacynontaffonline.co.uk/2006/12/03/keir-hardie-memorial-unveiled-in-aberdare/", lang="en")
 
-ADD["town-aberdare"] = dict(en=[
-    "## Chapels and song",
-    "The first chapel of the dissenters in the Cynon Valley was founded in 1751 at Hen Dŷ Cwrdd, the Old Meeting House, in Trecynon, and its roots reach back to about 1650. After the revival of 1859 the singing festivals at Bethania chapel and the Temperance Hall began the cymanfa ganu as an unbroken Welsh tradition, and in 1904 Evan Roberts preached at Bryn Seion, Trecynon, as his revival spread across Wales.[[cite:t3c-cvhs-chapels]]",
-    "## Co-op, park and cinema",
-    "The first Co-operative society and shop in Wales opened at Cwmbach on 8 March 1860. Aberdare Park was laid out in 1869 over about fifty acres of the old Hirwaun common, and William Haggar, the pioneer of cinema in Wales, opened his Coliseum Bioscope on the market yard in 1910.[[cite:t3c-cvhs-firsts]]",
-    "## Hardie remembered",
-    "In 2006 a bronze bust of Keir Hardie was unveiled at Rock Grounds. It stands on granite given by the Government of India, in honour of his early stand for Indian independence.[[cite:t3c-rcto-hardie]]",
-], cy=[
-    "## Capeli a chân",
-    "Sefydlwyd capel cyntaf yr anghydffurfwyr yng Nghwm Cynon yn 1751 yn Hen Dŷ Cwrdd, Trecynon, ac mae ei wreiddiau’n ymestyn yn ôl i tua 1650. Wedi diwygiad 1859 dechreuodd y gwyliau canu yng nghapel Bethania a Neuadd y Dirwest y gymanfa ganu yn draddodiad Cymreig di-dor, ac yn 1904 pregethodd Evan Roberts ym Mryn Seion, Trecynon, wrth i’w ddiwygiad ymledu drwy Gymru.[[cite:t3c-cvhs-chapels]]",
-    "## Co-op, parc a sinema",
-    "Agorodd y gymdeithas a’r siop Gydweithredol gyntaf yng Nghymru yng Nghwm-bach ar 8 Mawrth 1860. Gosodwyd Parc Aberdâr yn 1869 ar tua hanner can erw o hen gomin Hirwaun, ac agorodd William Haggar, arloeswr y sinema yng Nghymru, ei Coliseum Bioscope ar iard y farchnad yn 1910.[[cite:t3c-cvhs-firsts]]",
-    "## Cofio Hardie",
-    "Yn 2006 dadorchuddiwyd penddelw efydd o Keir Hardie yn Rock Grounds. Saif ar wenithfaen a roddwyd gan Lywodraeth India, er anrhydedd i’w safiad cynnar dros annibyniaeth India.[[cite:t3c-rcto-hardie]]",
-])
 
 # ---------------------------------------------------------------- Caerleon
 CITES["t3c-dailypost-caerleonport"] = dict(short=("Daily Post", "Daily Post"), t="Romans who conquered Wales may have landed at Caerleon",
@@ -1694,15 +1587,3 @@ CITES["t3c-nation-passion"] = dict(short=("Nation.Cymru", "Nation.Cymru"), t="Re
     note=("A collaboration between National Theatre Wales and Wildworks, written by Owen Sheers and co-directed by Michael Sheen and Bill Mitchell; over 1,000 people of Port Talbot took part as cast and crew and over 25,000 watched; it began on Aberavon beach on Good Friday and ended on Aberavon seafront on Easter Sunday; Sheen played the Teacher; the Last Supper took place in the Seaside Social Club.",
           "Cydweithrediad rhwng Theatr Genedlaethol Cymru a Wildworks, a ysgrifennwyd gan Owen Sheers ac a gyd-gyfarwyddwyd gan Michael Sheen a Bill Mitchell; cymerodd dros 1,000 o bobl Port Talbot ran fel cast a chriw a gwyliodd dros 25,000; dechreuodd ar draeth Aberafan ar Ddydd Gwener y Groglith a daeth i ben ar lan môr Aberafan ar Sul y Pasg; chwaraeodd Sheen yr Athro; cynhaliwyd y Swper Olaf yn y Seaside Social Club."),
     url="https://nation.cymru/feature/revisiting-michael-sheens-groundbreaking-passion-of-port-talbot/", lang="en")
-
-ADD["town-port-talbot"] = dict(en=[
-    "## Hydraulics and concrete",
-    "The new Port Talbot Railway and Docks Company of 1894 had built three new railways by 1898 and set to work improving the docks. A reservoir at Brombil was made to supply water to drive the hydraulic dock machinery, and the company was one of the first to build its wharves of reinforced concrete.[[cite:t3c-coflein-ptdocks]]",
-    "## A town on stage",
-    "The Passion, written by Owen Sheers for National Theatre Wales and Wildworks, began on Aberavon beach on Good Friday and ended on the seafront on Easter Sunday. More than a thousand people of the town took part as cast and crew, more than 25,000 came to watch, Sheen played the Teacher, and the Last Supper was held in the Seaside Social Club.[[cite:t3c-nation-passion]]",
-], cy=[
-    "## Hydroleg a choncrid",
-    "Erbyn 1898 roedd Cwmni newydd Rheilffordd a Dociau Port Talbot, a ffurfiwyd yn 1894, wedi adeiladu tair rheilffordd newydd ac wedi mynd ati i wella’r dociau. Codwyd cronfa ddŵr ym Mrombil i gyflenwi dŵr i yrru peiriannau hydrolig y doc, ac roedd y cwmni ymhlith y cyntaf i godi ei geiau o goncrid cyfnerth.[[cite:t3c-coflein-ptdocks]]",
-    "## Tref ar lwyfan",
-    "Dechreuodd The Passion, a ysgrifennwyd gan Owen Sheers i Theatr Genedlaethol Cymru a Wildworks, ar draeth Aberafan ar Ddydd Gwener y Groglith a daeth i ben ar y glan môr ar Sul y Pasg. Cymerodd mwy na mil o bobl y dref ran fel cast a chriw, daeth mwy na 25,000 i wylio, chwaraeodd Sheen yr Athro, a chynhaliwyd y Swper Olaf yn y Seaside Social Club.[[cite:t3c-nation-passion]]",
-])

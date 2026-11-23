@@ -4,7 +4,7 @@ and Deheubarth, the Poets of the Princes, and the writers, healers and women of 
 before it went in; chips from other files (ki-*, ho-*, ps-*) are shared across the site.
 """
 from refs import REFS, P, B, GEOFFREY, TRIADS, LLANDAFF, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, GERALD, R_R_DAVIES_AGE, MABINOGION
-from refs2 import BARTRUM_EWGT, LLOYD, MAUND, WD_EMW, WD_POWER, LAW_JENKINS, LAW_WOMEN, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, CONCISE, OXF_VERSE, CLANCY, BROMWICH_ARTHUR
+from refs2 import BARTRUM_EWGT, LLOYD, MAUND, WD_EMW, WD_POWER, LAW_JENKINS, LAW_WOMEN, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, OXF_VERSE, CLANCY, BROMWICH_ARTHUR
 from person_long_common import wp, dwb, src
 
 CITES = {}
@@ -207,51 +207,6 @@ CITES["pm-rhysgryg-cy"] = src("Wicipedia", "Wicipedia", "Rhys Gryg", "Welsh Wiki
                              "Rhys Gryg, neu Syr Rhys Gryg (bu farw 1234), yr olaf o dywysogion annibynnol Deheubarth, pedwerydd mab yr Arglwydd Rhys; ei fam oedd Gwenllïan ferch Madog ap Maredudd, ac felly roedd yn gefnder i Lywelyn Fawr; ochrodd gyda Llywelyn yn erbyn y Brenin John yn 1216, ac o hynny ymlaen brwydrodd gyda Llywelyn yn erbyn y Saeson yn y de; cafodd ei anafu mewn brwydr gerllaw Caerfyrddin yn 1234 ac, er gwaethaf triniaeth gan Feddygon Myddfai, bu farw o’i glwyf ymhen ychydig yn Llandeilo, efallai yn abaty Llandeilo Fawr; canodd Prydydd y Moch awdl fawreddog iddo, tua 1220 efallai, a chanodd y Prydydd Bychan iddo hefyd.",
                              url="https://cy.wikipedia.org/wiki/Rhys_Gryg", lang="cy")
 
-LONG["rhys-gryg"] = dict(
-    en=[
-        "Rhys Gryg, Rhys the Hoarse, also called Rhys Fychan, was a son of the Lord Rhys and the lord of Dinefwr, the ancient royal seat of Deheubarth. A brave fighter, he stormed the castles of the Normans across the south, and from 1215 he stood with his cousin Llywelyn the Great until the end of his life. He built the great castle of Dryslwyn above the Tywi, and he fell, a veteran warrior, fighting for Wales at Carmarthen in 1234.[[cite:g05-dwb-rhysgryg,g05-cadw-dryslwyn,g50-lloyd2-rhysgryg]]",
-        "|| Father | Rhys ap Gruffudd, the Lord Rhys",
-        "|| Mother | Gwenllian, daughter of Madog ap Maredudd",
-        "|| Lord of | Dinefwr, Cantref Mawr and Cantref Bychan, Cydweli and Carnwyllion",
-        "|| Wife | Matilda, daughter of Richard de Clare, earl of Hertford",
-        "|| Sons | Rhys Mechyll and Maredudd",
-        "|| Died | 1234, at Llandeilo Fawr",
-        "## The hoarse prince",
-        "Rhys was born Rhys ap Rhys, the fourth son of the Lord Rhys and of Gwenllian, daughter of Madog ap Maredudd of Powys, and so he was a first cousin of Llywelyn ap Iorwerth, whose mother Margaret was another daughter of Madog. The poets called him both Rhys Gryg and Rhys Fychan, and Prydydd y Moch used both names in the great praise poem he made for him.[[cite:g05-dwb-rhysgryg,g50-lloyd2-rhysgryg]]",
-        "## Lord of Dinefwr",
-        "After the Lord Rhys died in 1197, his sons contended for the lands of Deheubarth. In 1211 Rhys and his brother Maelgwn burned the new castle that King John had built at Aberystwyth, and in the great rising of 1212 Rhys set fire to the town of Swansea.[[cite:g05-lloyd-john,g50-lloyd2-rhysgryg]]",
-        "## With Llywelyn the Great",
-        "From 1215 Rhys stood with Llywelyn ab Iorwerth. In December of that year he rode in the great campaign in which the princes of Wales took Carmarthen, Kidwelly, Llansteffan, Cardigan and Cilgerran. At the council of Aberdyfi in 1216, where Llywelyn shared out the lands of Deheubarth, Rhys was confirmed in the greater part of Cantref Mawr and Cantref Bychan, with Cydweli and Carnwyllion. Under Llywelyn’s banner he stormed the Norman castles of the south, and in 1231, with his nephew Maelgwn Fychan, he burned Cardigan and took its castle for Llywelyn.[[cite:g05-dwb-rhysgryg,g50-lloyd2-rhysgryg,brut-jones]]",
-        "## Praised by the poets",
-        "The Poets of the Princes knew Rhys well. Prydydd y Moch, the most prominent court poet of Gwynedd, sang a majestic awdl to him, probably about 1220, which tells of the taking of Wiston and Narberth. An elegy for him survives, given in the manuscripts to Prydydd y Moch, to Dewi Mynyw or to Y Prydydd Bychan.[[cite:g05-dwb-rhysgryg,pm-moch-dwb,g50-lloyd2-moch]]",
-        "## Carmarthen, 1234",
-        "In 1234 Rhys joined his nephew Maelgwn Fychan and Owain ap Gruffudd in an attack on the town and castle of Carmarthen, which they cut off from the sea by building a bridge across the Tywi. The veteran Rhys was mortally wounded, and he died not long afterwards at Llandeilo Fawr. He was buried in the cathedral of St Davids. The famous Physicians of Myddfai, Rhiwallon and his sons Cadwgan, Gruffudd and Einion, are said to have been court physicians to Rhys.[[cite:g50-lloyd2-rhysgryg,g05-dwb-rhysgryg,g06-nbgw-myddfai]]",
-        "## His heirs",
-        "In the 1220s Rhys built the castle of Dryslwyn high above the Tywi. His son Maredudd ap Rhys Gryg held it after him from 1233 and made it the seat from which he ruled his lands in Ystrad Tywi, and in 1271 it passed to Maredudd’s son, Rhys ap Maredudd. It grew to be the largest castle in Wales built by a Welsh lord.[[cite:g05-cadw-dryslwyn,g06-cadw-lb-dryslwyn]]",
-    ],
-    cy=[
-        "Roedd Rhys Gryg, a elwid hefyd yn Rhys Fychan, yn fab i’r Arglwydd Rhys ac yn arglwydd Dinefwr, hen sedd frenhinol Deheubarth. Yn ymladdwr dewr, cipiodd gestyll y Normaniaid ar draws y de, ac o 1215 safodd gyda’i gefnder Llywelyn Fawr hyd ddiwedd ei oes. Cododd gastell mawr Dryslwyn uwchben Tywi, a syrthiodd, yn hen filwr, yn ymladd dros Gymru yng Nghaerfyrddin yn 1234.[[cite:g05-dwb-rhysgryg,g05-cadw-dryslwyn,g50-lloyd2-rhysgryg]]",
-        "|| Ei dad | Rhys ap Gruffudd, yr Arglwydd Rhys",
-        "|| Ei fam | Gwenllian, merch Madog ap Maredudd",
-        "|| Arglwydd | Dinefwr, y Cantref Mawr a’r Cantref Bychan, Cydweli a Charnwyllion",
-        "|| Ei wraig | Matilda, merch Richard de Clare, iarll Hertford",
-        "|| Ei feibion | Rhys Mechyll a Maredudd",
-        "|| Bu farw | 1234, yn Llandeilo Fawr",
-        "## Y tywysog cryg",
-        "Ganwyd Rhys yn Rhys ap Rhys, pedwerydd mab yr Arglwydd Rhys a Gwenllian, merch Madog ap Maredudd o Bowys, ac felly roedd yn gefnder cyntaf i Lywelyn ap Iorwerth, yr oedd ei fam Marared yn ferch arall i Fadog. Galwai’r beirdd ef yn Rhys Gryg ac yn Rhys Fychan, a defnyddiodd Prydydd y Moch y ddau enw yn y gerdd foliant fawr a ganodd iddo.[[cite:g05-dwb-rhysgryg,g50-lloyd2-rhysgryg]]",
-        "## Arglwydd Dinefwr",
-        "Wedi marw’r Arglwydd Rhys yn 1197, ymrysonodd ei feibion am diroedd Deheubarth. Yn 1211 llosgodd Rhys a’i frawd Maelgwn y castell newydd a gododd y Brenin John yn Aberystwyth, ac yng ngwrthryfel mawr 1212 rhoddodd Rhys dref Abertawe ar dân.[[cite:g05-lloyd-john,g50-lloyd2-rhysgryg]]",
-        "## Gyda Llywelyn Fawr",
-        "O 1215 safodd Rhys gyda Llywelyn ab Iorwerth. Ym mis Rhagfyr y flwyddyn honno marchogodd yn yr ymgyrch fawr pan gipiodd tywysogion Cymru Gaerfyrddin, Cydweli, Llansteffan, Aberteifi a Chilgerran. Yng nghyngor Aberdyfi yn 1216, lle rhannodd Llywelyn diroedd Deheubarth, cadarnhawyd Rhys yn y rhan fwyaf o’r Cantref Mawr a’r Cantref Bychan, gyda Chydweli a Charnwyllion. Dan faner Llywelyn cipiodd gestyll Normanaidd y de, ac yn 1231, gyda’i nai Maelgwn Fychan, llosgodd Aberteifi a chipio’i chastell i Lywelyn.[[cite:g05-dwb-rhysgryg,g50-lloyd2-rhysgryg,brut-jones]]",
-        "## Wedi ei foli gan y beirdd",
-        "Roedd Beirdd y Tywysogion yn adnabod Rhys yn dda. Canodd Prydydd y Moch, yr amlycaf o feirdd llys Gwynedd, awdl fawreddog iddo, tua 1220 yn ôl pob tebyg, sy’n sôn am gipio Cas-wis ac Arberth. Mae marwnad iddo wedi goroesi, a briodolir yn y llawysgrifau i Brydydd y Moch, i Ddewi Mynyw neu i’r Prydydd Bychan.[[cite:g05-dwb-rhysgryg,pm-moch-dwb,g50-lloyd2-moch]]",
-        "## Caerfyrddin, 1234",
-        "Yn 1234 ymunodd Rhys â’i nai Maelgwn Fychan ac ag Owain ap Gruffudd mewn ymosodiad ar dref a chastell Caerfyrddin, a dorrwyd i ffwrdd ganddynt oddi wrth y môr drwy godi pont dros Dywi. Clwyfwyd yr hen filwr Rhys yn farwol, a bu farw cyn hir yn Llandeilo Fawr. Claddwyd ef yn eglwys gadeiriol Tyddewi. Dywedir mai Meddygon enwog Myddfai, Rhiwallon a’i feibion Cadwgan, Gruffudd ac Einion, oedd meddygon llys Rhys.[[cite:g50-lloyd2-rhysgryg,g05-dwb-rhysgryg,g06-nbgw-myddfai]]",
-        "## Ei etifeddion",
-        "Yn y 1220au cododd Rhys gastell Dryslwyn yn uchel uwchben Tywi. Daliodd ei fab Maredudd ap Rhys Gryg ef ar ei ôl o 1233 a’i wneud yn sedd y rheolai ei diroedd yn Ystrad Tywi ohoni, ac yn 1271 aeth i fab Maredudd, Rhys ap Maredudd. Tyfodd i fod y castell mwyaf yng Nghymru a godwyd gan arglwydd Cymreig.[[cite:g05-cadw-dryslwyn,g06-cadw-lb-dryslwyn]]",
-    ],
-    refs=[BRUT_Y_TYWYSOGYON, LLOYD, TURVEY, JOHN_DAVIES],
-)
 
 CITES["pm-madogmaelor-wiki"] = wp("Madog ap Gruffydd Maelor", "Madog_ap_Gruffydd_Maelor",
                                  "Madog ap Gruffudd Maelor, prince of Powys Fadog from 1191 to 1236 and founder of Valle Crucis Abbey in Iâl; elder son of Gruffudd Maelor and Angharad, daughter of King Owain Gwynedd; he ruled jointly with his brother Owain from 1191 and alone from Owain’s death in 1197, over Powys north of the Rhaeadr and the Tanat; the land he ruled was called Powys Fadog in his honour, Fadog being the soft-mutated form of Madog, and after his death it took in Welsh and English Maelor, Iâl, Cynllaith, Nanheudwy and Mochnant Is Rhaeadr, shared among his five sons; by 1215 he had allied with his cousin Llywelyn ap Iorwerth and remained so; on 28 January 1201 he founded the Cistercian abbey of Valle Crucis, with monks from Strata Marcella; he is buried in the abbey church with several of his descendants, the exact place unknown; he is an ancestor of Owain Glyndŵr; he married Esyllt, and his children were Gruffudd Maelor II, Gruffudd Iâl (died 1238), Maredudd (died 1256), Hywel (died 1268), Madog Fychan (died 1269) and Angharad.",
@@ -309,48 +264,6 @@ CITES["pm-gllew-dwb"] = dwb("gruffudd-ap-llywelyn-fawr", "Gruffydd ap Llywelyn (
 CITES["pm-gllew-wiki"] = wp("Gruffydd ap Llywelyn Fawr", "Gruffydd_ap_Llywelyn_Fawr",
                            "Gruffudd ap Llywelyn ab Iorwerth (died 1 March 1244), Welsh prince and first-born son of Llywelyn the Great; as a boy he was one of the hostages taken by King John as a pledge of his father’s good faith, and a clause in Magna Carta (1215) compelled his release; under Welsh law he could be considered as his father’s successor, but Llywelyn named Dafydd, his son by Joan, as heir; in 1223 he commanded part of his father’s army against William Marshal; he was later given much of Llŷn, Ceri, Cyfeiliog, Mawddwy, Mochnant and Caereinion; his wife Senena agreed to pay Henry III 600 marks for the release of her husband and their eldest son Owain; he died trying to escape from the Tower in 1244, lowering himself from his window by a rope made of sheets and clothes, which broke because he was a heavy man; in 1248 the abbots of Strata Florida and Aberconwy brought his body back to Wales, where he was buried at Aberconwy with his father; his sons Owain, Llywelyn, Dafydd and Rhodri came into their own, and Llywelyn came to rule most of Wales; he had three daughters, Gwladus, Catrin and Margred.",
                            "Gruffudd ap Llywelyn ab Iorwerth (bu farw 1 Mawrth 1244), tywysog Cymreig a mab cyntafanedig Llywelyn Fawr; yn fachgen roedd yn un o’r gwystlon a gymerodd y Brenin John yn wystl am ffyddlondeb ei dad, a gorfododd un o gymalau’r Magna Carta (1215) ei ryddhau; dan gyfraith Cymru gallai gael ei ystyried yn olynydd i’w dad, ond enwodd Llywelyn Ddafydd, ei fab gyda Siwan, yn etifedd; yn 1223 arweiniodd ran o fyddin ei dad yn erbyn William Marshal; yn ddiweddarach rhoddwyd iddo ran helaeth o Lŷn, Ceri, Cyfeiliog, Mawddwy, Mochnant a Chaereinion; cytunodd ei wraig Senena i dalu 600 marc i Harri III am ryddhau ei gŵr a’u mab hynaf Owain; bu farw wrth geisio dianc o’r Tŵr yn 1244, gan ollwng ei hun o’i ffenestr ar raff o gynfasau a dillad, a dorrodd am ei fod yn ŵr trwm; yn 1248 dygodd abadau Ystrad Fflur ac Aberconwy ei gorff yn ôl i Gymru, lle claddwyd ef yn Aberconwy gyda’i dad; daeth ei feibion Owain, Llywelyn, Dafydd a Rhodri i’w hetifeddiaeth, a daeth Llywelyn i reoli’r rhan fwyaf o Gymru; bu iddo dair merch, Gwladus, Catrin a Margred.")
-
-LONG["gruffudd-ap-llywelyn-fawr"] = dict(
-    en=[
-        "Gruffudd ap Llywelyn was the eldest son of Llywelyn the Great and the father of Llywelyn ap Gruffudd, the last prince of Wales of the old line. A hostage of the English king as a boy, he was, as an acknowledged son of the prince, one to whom many in Wales could look as an heir to his father’s land. He died on Saint David’s Day 1244, trying to escape from the Tower of London.[[cite:pm-gllew-dwb,g50-lloyd2-gllew]]",
-        "|| Born | Before 1206",
-        "|| Died | 1 March 1244, the Tower of London",
-        "|| Father | Llywelyn ap Iorwerth, Llywelyn the Great",
-        "|| Mother | Tangwystl, daughter of Llywarch Goch of Rhos",
-        "|| Wife | Senena",
-        "|| Sons | Owain Goch, Llywelyn, Dafydd and Rhodri",
-        "## The hostage freed by Magna Carta",
-        "Gruffudd was born to Llywelyn and Tangwystl, daughter of Llywarch Goch of Rhos, some time before his father married Joan in 1206. In 1211, when King John invaded Gwynedd, the boy was handed over to the king as one of the hostages for his father’s good faith, and he was still a prisoner in 1213. His freedom was written into Magna Carta itself: in 1215 King John promised to ‘surrender at once the son of Llywelyn and all the hostages from Wales’.[[cite:pm-gllew-dwb,me-magna-58]]",
-        "## A soldier of Gwynedd",
-        "Under the old law of Wales an acknowledged son of a prince could hope for public support in claiming a share of his father’s land, and many in Gwynedd looked to Gruffudd. But Llywelyn chose Dafydd, his son by Joan, as his heir from his birth, and in 1220 the English king sanctioned it. Gruffudd held Ardudwy and Meirionnydd for a time. After some hard years, by 1234 Llywelyn made him lord of Llŷn and gave him the wide lands of upper Powys.[[cite:pm-gllew-dwb,g05-dwb-dafydd1]]",
-        "## A prisoner in the Tower",
-        "About the time of Llywelyn’s death in 1240, Gruffudd and his eldest son Owain were held in the castle of Criccieth. On 12 August 1241 his wife Senena made an agreement with King Henry III to win his freedom, but instead Gruffudd was made a prisoner in the Tower of London, where he lived with Senena and some of their children, a pawn in the dealings of England and Wales.[[cite:pm-gllew-dwb,g05-dwb-dafydd1]]",
-        "## Saint David’s Day, 1244",
-        "Early on the morning of 1 March 1244, Saint David’s Day, Gruffudd made a rope of torn sheets, tablecloths and hangings and let himself down from his window high in the great keep. He was a big, heavy man, the rope gave way, and he fell to his death. The chronicler Matthew Paris wrote of it in his history. In 1248 the abbots of Strata Florida and Aberconwy brought his body home to Wales, and he was laid to rest at Aberconwy.[[cite:g50-lloyd2-gllew,pm-gllew-dwb]]",
-        "## Father of the last prince",
-        "Gruffudd’s death set Wales alight: within weeks his brother Dafydd had the Welsh princes behind him and rose against the English king. Gruffudd had four sons, Owain Goch, Llywelyn, Dafydd and Rhodri, and above all Llywelyn ap Gruffudd would rule most of Wales and be recognised as Prince of Wales by the English crown in 1267. His daughter Gwladus married Rhys ap Rhys Mechyll of the house of Dinefwr.[[cite:pm-gllew-dwb,g50-lloyd2-gllew,g05-dwb-llew2]]",
-    ],
-    cy=[
-        "Gruffudd ap Llywelyn oedd mab hynaf Llywelyn Fawr a thad Llywelyn ap Gruffudd, tywysog olaf Cymru o’r hen linach. Yn wystl i frenin Lloegr yn fachgen, roedd, fel mab cydnabyddedig i’r tywysog, yn un y gallai llawer yng Nghymru edrych ato fel etifedd i dir ei dad. Bu farw ar Ddydd Gŵyl Dewi 1244, wrth geisio dianc o Dŵr Llundain.[[cite:pm-gllew-dwb,g50-lloyd2-gllew]]",
-        "|| Ganwyd | Cyn 1206",
-        "|| Bu farw | 1 Mawrth 1244, Tŵr Llundain",
-        "|| Ei dad | Llywelyn ap Iorwerth, Llywelyn Fawr",
-        "|| Ei fam | Tangwystl, merch Llywarch Goch o Ros",
-        "|| Ei wraig | Senena",
-        "|| Ei feibion | Owain Goch, Llywelyn, Dafydd a Rhodri",
-        "## Y gwystl a ryddhawyd gan y Magna Carta",
-        "Ganwyd Gruffudd i Lywelyn a Thangwystl, merch Llywarch Goch o Ros, beth amser cyn i’w dad briodi Siwan yn 1206. Yn 1211, pan oresgynnodd y Brenin John Wynedd, rhoddwyd y bachgen i’r brenin yn un o’r gwystlon am ffyddlondeb ei dad, ac roedd yn garcharor o hyd yn 1213. Ysgrifennwyd ei ryddid i mewn i’r Magna Carta ei hun: yn 1215 addawodd y Brenin John ‘ildio ar unwaith fab Llywelyn a’r holl wystlon o Gymru’.[[cite:pm-gllew-dwb,me-magna-58]]",
-        "## Milwr Gwynedd",
-        "Dan hen gyfraith Cymru gallai mab cydnabyddedig i dywysog obeithio am gefnogaeth wrth hawlio cyfran o dir ei dad, ac roedd llawer yng Ngwynedd yn edrych at Ruffudd. Ond dewisodd Llywelyn Ddafydd, ei fab gyda Siwan, yn etifedd iddo o’i eni, ac yn 1220 cymeradwyodd brenin Lloegr hynny. Daliodd Gruffudd Ardudwy a Meirionnydd am gyfnod. Wedi rhai blynyddoedd caled, erbyn 1234 gwnaeth Llywelyn ef yn arglwydd Llŷn a rhoi iddo diroedd eang Powys uchaf.[[cite:pm-gllew-dwb,g05-dwb-dafydd1]]",
-        "## Carcharor yn y Tŵr",
-        "Tua adeg marw Llywelyn yn 1240, daliwyd Gruffudd a’i fab hynaf Owain yng nghastell Cricieth. Ar 12 Awst 1241 gwnaeth ei wraig Senena gytundeb â’r Brenin Harri III i ennill ei ryddid, ond yn hytrach gwnaed Gruffudd yn garcharor yn Nhŵr Llundain, lle bu fyw gyda Senena a rhai o’u plant, yn wystl yng ngêm Lloegr a Chymru.[[cite:pm-gllew-dwb,g05-dwb-dafydd1]]",
-        "## Dydd Gŵyl Dewi, 1244",
-        "Yn gynnar fore 1 Mawrth 1244, Dydd Gŵyl Dewi, gwnaeth Gruffudd raff o gynfasau, llieiniau bwrdd a llenni wedi eu rhwygo a gollwng ei hun o’i ffenestr yn uchel yn y gorthwr mawr. Roedd yn ŵr mawr, trwm, torrodd y rhaff, a syrthiodd i’w farwolaeth. Ysgrifennodd y croniclydd Matthew Paris am y peth yn ei hanes. Yn 1248 dygodd abadau Ystrad Fflur ac Aberconwy ei gorff adref i Gymru, a chladdwyd ef yn Aberconwy.[[cite:g50-lloyd2-gllew,pm-gllew-dwb]]",
-        "## Tad y tywysog olaf",
-        "Rhoddodd marw Gruffudd Gymru ar dân: o fewn wythnosau roedd gan ei frawd Dafydd dywysogion Cymru y tu ôl iddo a chododd yn erbyn brenin Lloegr. Roedd gan Ruffudd bedwar mab, Owain Goch, Llywelyn, Dafydd a Rhodri, ac yn anad dim byddai Llywelyn ap Gruffudd yn rheoli’r rhan fwyaf o Gymru ac yn cael ei gydnabod yn Dywysog Cymru gan goron Lloegr yn 1267. Priododd ei ferch Gwladus â Rhys ap Rhys Mechyll o dŷ Dinefwr.[[cite:pm-gllew-dwb,g50-lloyd2-gllew,g05-dwb-llew2]]",
-    ],
-    refs=[BRUT_Y_TYWYSOGYON, LLOYD, TURVEY, JOHN_DAVIES],
-)
 
 CITES["pm-ednyfed-dwb"] = dwb("ednyfed-fychan", "Ednyfed Fychan (Ednyfed ap Cynwrig) and his descendants, noble family of Gwynedd", "Glyn Roberts",
                              "Ednyfed ap Cynwrig (died 1246), claiming descent from Marchudd, of one of the kindreds long settled in Rhos and Rhufoniog; seneschal (distain) of Gwynedd c. 1215–1246; his political and military services to Llywelyn the Great were rewarded by grants of bond vills in Anglesey, Nantconwy, Arllechwedd Uchaf and Creuddyn, and by the concession to all the descendants of his grandfather that they should hold their lands throughout Wales free from all dues and services other than military service in time of war, the tenure known as that of ‘Wyrion Eden’; his descendants are also found at Llansadwrn in Carmarthenshire and at Cellan in Cardiganshire; even before 1282 they formed a ‘ministerial aristocracy’ of considerable wealth, forerunners of the Welsh squires; his sons Goronwy and Tudur were seneschals to Llywelyn ap Gruffydd, Hywel was bishop of St Asaph 1240–7; from Goronwy ab Ednyfed were descended the Tudors of Penmynydd, and so Owain Tudur and Henry VII.",

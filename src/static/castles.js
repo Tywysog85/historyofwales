@@ -255,14 +255,29 @@
   }
 
   /* ---------- filters ---------- */
-  Array.prototype.forEach.call(document.querySelectorAll(".cm-chip"), function (b) {
-    b.addEventListener("click", function () {
-      var g = +b.getAttribute("data-g"); shown[g] = !shown[g];
-      b.classList.toggle("on", shown[g]); b.setAttribute("aria-pressed", shown[g]);
+  /* "All" first and lit, the kinds unlit; tap a kind to see only that, tap more to add them, tap All to see everything
+     again (Ifan, 19 Nov 2026: like the ages on the timeline). */
+  var pick = {}, allChip = document.querySelector(".cm-allchip"), chipRow = document.querySelector(".cm-chips");
+  function applyPick() {
+    var any = Object.keys(pick).length > 0;
+    Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
+      var g = +b.getAttribute("data-g"), on = !!pick[g];
+      shown[g] = !any || on;
+      b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
       gLayer[g].style.display = shown[g] ? "" : "none";
-      drawLabels();
+    });
+    if (allChip) { allChip.classList.toggle("on", !any); allChip.setAttribute("aria-pressed", !any); }
+    if (chipRow) chipRow.classList.toggle("is-all", !any);
+    drawLabels();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
+    b.addEventListener("click", function () {
+      var g = +b.getAttribute("data-g");
+      if (pick[g]) delete pick[g]; else pick[g] = 1;
+      applyPick();
     });
   });
+  if (allChip) allChip.addEventListener("click", function () { pick = {}; applyPick(); });
 
   /* ---------- search ---------- */
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");
@@ -330,8 +345,8 @@
       else flyTo(rows[list[0][1]][3], rows[list[0][1]][4], maxW() / 3);
     }, function () {
       nearBtn.disabled = false;
-      nearMsg("We could not get your location. Check that location is allowed for this site.", "Ni allem gael eich lleoliad. Gwiriwch fod lleoliad wedi’i ganiatáu i’r wefan hon.");
-    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 });
+      nearMsg("I could not get your location. Check that Location is turned on and allowed for this site.", "Methais gael eich lleoliad. Gwiriwch fod Lleoliad ymlaen ac wedi’i ganiatáu i’r wefan hon.");
+    }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });   // a real fix, not a cached rough guess (23 Nov 2026)
   });
   function nearMsg(en, c) { card.innerHTML = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><p>" + bi(en, c) + "</p>"; }
 

@@ -156,22 +156,6 @@ ADD["rhos"] = dict(en=[
     "Yn yr unfed ganrif ar ddeg tiroedd Hywel ab Ithel oedd Rhos a Rhufoniog, nes i Robert o Ruddlan eu cipio a chodi castell yn Negannwy ar safle’r hen gaer Frythonig. Eto yno y syrthiodd Robert i’r Cymry. Ar 3 Gorffennaf, medd J. E. Lloyd, glaniodd tair llong Gymreig islaw’r Gogarth, a phan aeth Robert i lawr y llwybr serth i gwrdd â’u criwiau, gydag un marchog a heb arfwisg, fe’i trawyd i lawr ar y traeth, a hwyliodd y llongau adref tua’r gorllewin. Degannwy oedd prif gaer yr ardal nes i Edward I godi Conwy dros yr afon.[[cite:r3a-lloyd2-degannwy,r3a-lloyd1-rhos]]",
 ])
 
-ADD["ergyng"] = dict(en=[
-    "## Kings in the charters",
-    "The Book of Llandaf is the chief record of Ergyng’s kings. Its charters name Erb as king of Gwent and Ergyng, and as the giver of Cil Hal to Dubricius, Saint Dyfrig. His son Peibio had sons named Cynfyn, Cinust and Gwyddci, and the Life of Dubricius tells that Peibio made his grandson heir to Madle and to the whole island called Ynys Efrddyl, after the child’s mother.[[cite:r3a-wcd-erb-peibio]]",
-    "Cynfyn ap Peibio appears as king in a grant of land to bishop Aeddan, a disciple of Dubricius, and in a charter of bishop Elwystl, and the historian Wendy Davies dates his reign to about 595 to 605. He was the father of Gwrgan, king of Ergyng, whom two Llandaf charters call Gurcantus Magnus, Gwrgan the Great, grandfather of Athrwys ap Meurig.[[cite:r3a-wcd-cynfyn-gwrgan]]",
-    "## Saints and borders",
-    "Offa’s Dyke stops short of Ergyng: for reasons that can only be guessed, Offa set no barrier between himself and the men of Ewias and Ergyng. The Welsh saints were honoured throughout the district. Saint David had a great church at Much Dewchurch, Kenderchurch was the lann cinitir of the Book of Llandaf, and Dyfrig’s group of churches held the loyalty of the people along the winding banks of the Wye.[[cite:r3a-lloyd1-erging]]",
-    "In 915 a Viking fleet from Brittany sailed into the Severn, swept across Gwent and Glywysing and reached as far as Ergyng, where, not many miles from Hereford, they took Bishop Cyfeiliog of Llandaf captive. King Edward paid a ransom of forty pounds for his release, and the Vikings at last withdrew by way of Dyfed to Ireland. There is fairly good evidence that the early bishops of Llandaf held authority in Ergyng.[[cite:r3a-lloyd1-915]]",
-], cy=[
-    "## Brenhinoedd yn y siarteri",
-    "Llyfr Llandaf yw prif gofnod brenhinoedd Ergyng. Mae ei siarteri’n enwi Erb yn frenin Gwent ac Ergyng, ac yn rhoddwr Cil Hal i Ddyfrig Sant. Roedd gan ei fab Peibio feibion o’r enw Cynfyn, Cinust a Gwyddci, a dywed Buchedd Dyfrig i Beibio wneud ei ŵyr yn etifedd Madle a’r holl ynys a elwir Ynys Efrddyl, ar ôl mam y plentyn.[[cite:r3a-wcd-erb-peibio]]",
-    "Mae Cynfyn ap Peibio yn frenin mewn rhodd o dir i’r esgob Aeddan, disgybl i Ddyfrig, ac mewn siarter yr esgob Elwystl, ac mae’r hanesydd Wendy Davies yn dyddio ei deyrnasiad i tua 595 i 605. Ef oedd tad Gwrgan, brenin Ergyng, a elwir mewn dwy o siarteri Llandaf yn Gurcantus Magnus, Gwrgan Fawr, taid Athrwys ap Meurig.[[cite:r3a-wcd-cynfyn-gwrgan]]",
-    "## Seintiau a ffiniau",
-    "Mae Clawdd Offa yn dod i ben cyn cyrraedd Ergyng: am resymau na ellir ond eu dyfalu, ni chododd Offa rwystr rhyngddo a gwŷr Ewias ac Ergyng. Perchid y seintiau Cymreig drwy’r fro. Roedd gan Ddewi Sant eglwys fawr yn Much Dewchurch, Kenderchurch oedd lann cinitir Llyfr Llandaf, a chadwai cylch eglwysi Dyfrig deyrngarwch y bobl ar hyd glannau troellog Gwy.[[cite:r3a-lloyd1-erging]]",
-    "Yn 915 hwyliodd llynges o Lychlynwyr o Lydaw i’r Hafren, ysgubo drwy Went a Glywysing a chyrraedd hyd Ergyng, lle, ychydig filltiroedd o Henffordd, y cymerwyd yr Esgob Cyfeiliog o Landaf yn gaeth. Talodd y Brenin Edward bridwerth o ddeugain punt i’w ryddhau, ac o’r diwedd aeth y Llychlynwyr ymaith drwy Ddyfed i Iwerddon. Mae tystiolaeth go dda fod esgobion cynnar Llandaf yn dal awdurdod yn Ergyng.[[cite:r3a-lloyd1-915]]",
-])
-
 ADD["meirionnydd"] = dict(en=[
     "## Meirion’s portion",
     "The Harleian genealogies tell that Tybion, Cunedda’s eldest son, died in Manaw Gododdin and did not come south with his father and brothers, and that his son Meirion divided the lands among his uncles. The old tract called Hanesyn Hen puts it plainly: Meirion shared out the lands, and the cantref called after his name, Meirionnydd, came to him as his own portion.[[cite:r3a-wcd-meirion]]",
@@ -186,22 +170,4 @@ ADD["meirionnydd"] = dict(en=[
     "## Cymer deu dyfyr",
     "Yn gynnar yn y ddeuddegfed ganrif rhoes Cadwgan ap Bleddyn o Bowys Feirionnydd i Uchtryd ab Edwin, a ddechreuodd wedi 1116 godi castell yng Nghymer, lle mae Wnion yn cwrdd â Mawddach. Tynnwyd ef i lawr gan Einion ap Cadwgan a Gruffudd ap Maredudd, a bu Einion yn llywodraethu’r cantref am saith mlynedd. Yn 1147 cipiodd Hywel ab Owain Gwynedd Feirionnydd a llosgi ei chastell yng Nghynfael, ac eto swynwyd y tywysog-fardd gan ei harddwch: canodd ei gariad at forfa Meirionnydd, lle bu braich wen fel eira yn obennydd iddo, a llais yr eos yng Nghymer deu dyfyr, Cymer ar lan Mawddach.[[cite:r3a-lloyd2-meirionydd]]",
     "Yn 1198 neu 1199 anfonodd mynaich Cwm Hir dŷ newydd i Feirionnydd, a rhoddwyd tir, gan Faredudd ap Cynan yn ôl pob tebyg, yn yr union gymer lle bu castell Uchtryd. Buan y gwnaeth rhoddion Maredudd a’i frawd Gruffudd abaty Cymer yn berchen ar lawer cwm glaswelltog rhwng Trawsfynydd a Machynlleth.[[cite:r3a-lloyd2-cymer]]",
-])
-
-ADD["gododdin"] = dict(en=[
-    "## From the Forth to the Wear",
-    "Ptolemy the geographer placed the Otadini, from whom the Gododdin took their name, on the coast from the Firth of Forth south to the land of the Brigantes, near the Wear in County Durham. Their land took in all Lothian, Lleuddinion in Welsh, and Edinburgh.[[cite:r3a-wcd-gododdin]]",
-    "## Eidyn",
-    "The old Welsh name for Edinburgh was Eidyn, or Din Eidyn. The Harleian genealogies write Eitin, the Black Book of Carmarthen Minit Eidin, the Book of Aneirin Eidin, Eidyn and Dineidin, and Bonedd y Saint Dinas Eidyn. The early English forms Edenburge, of 1126, and Edeneburg, of 1142, are renderings of the Welsh Din Eidyn.[[cite:r3a-wcd-eidyn]]",
-    "## The Noble Retinue",
-    "A triad calls the war-band of Mynyddog Eidyn one of the Three Noble Retinues of the Island of Britain. Mynyddog seems to have followed Clydno Eidyn as lord, and Clydno’s son Cynon rode among his men. The poem tells that the three hundred were feasted in the hall at Caer Eidyn with wine and mead without stint, and that mead was their pay, given before the fight. Another stanza honours the lord’s own skill in war: ‘Through Mynyddog’s policy shields had gone rolling.’[[cite:r3a-wcd-mynyddog]]",
-    "Among them was a warrior named Ceredig, honoured in two stanzas of the poem. One calls him ‘friend of the arts’, and the other says: ‘Before the grief of burial, before the suffering, he used to defend his post by design.’[[cite:r3a-wcd-ceredig]]",
-], cy=[
-    "## O Forth hyd Wear",
-    "Rhoes Ptolemi’r daearyddwr yr Otadini, y cafodd y Gododdin eu henw ganddynt, ar yr arfordir o Foryd Forth i’r de hyd wlad y Brigantes, gerllaw afon Wear yn Swydd Durham. Roedd eu tir yn cynnwys holl Lothian, Lleuddinion yn Gymraeg, a Chaeredin.[[cite:r3a-wcd-gododdin]]",
-    "## Eidyn",
-    "Yr hen enw Cymraeg ar Gaeredin oedd Eidyn, neu Din Eidyn. Mae achau Harley yn ysgrifennu Eitin, Llyfr Du Caerfyrddin Minit Eidin, Llyfr Aneirin Eidin, Eidyn a Dineidin, a Bonedd y Saint Dinas Eidyn. Mae’r ffurfiau Saesneg cynnar Edenburge, o 1126, ac Edeneburg, o 1142, yn trosi’r Gymraeg Din Eidyn.[[cite:r3a-wcd-eidyn]]",
-    "## Yr Osgordd Addwyn",
-    "Mae triawd yn galw gosgordd Mynyddog Eidyn yn un o Dair Gosgordd Addwyn Ynys Prydain. Mae’n debyg i Fynyddog ddilyn Clydno Eidyn yn arglwydd, a marchogai Cynon fab Clydno ymhlith ei wŷr. Dywed y gerdd i’r tri chant gael gwledd yn y neuadd yng Nghaer Eidyn gyda gwin a medd yn ddi-ben-draw, ac mai medd oedd eu tâl, a roddwyd cyn y frwydr. Mae pennill arall yn anrhydeddu medr yr arglwydd ei hun mewn rhyfel: ‘Drwy gyngor Mynyddog aeth tarianau’n dreigl.’[[cite:r3a-wcd-mynyddog]]",
-    "Yn eu plith roedd rhyfelwr o’r enw Ceredig, a enwir mewn dau bennill o’r gerdd. Geilw un ef yn ‘car cyrdd’, cyfaill y celfyddydau, a dywed y llall: ‘Cyn galar y bedd, cyn y dioddef, amddiffynnai ei le yn gall.’[[cite:r3a-wcd-ceredig]]",
 ])

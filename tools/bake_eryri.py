@@ -116,3 +116,6 @@ v = np.clip(hm * 56, 0, 65535).astype(np.uint16); rgb = np.zeros((M, M, 3), np.u
 rgb[:, :, 2] = np.asarray(Image.fromarray((rough * 255).astype(np.uint8)).resize((M, M), Image.BILINEAR))
 Image.fromarray(rgb).save(out + '/eryri-h.webp', lossless=True, quality=100, method=6)  # lossless, so the heights come back exact
 print('max', det.max(), 'water px', water.sum(), 'lit', lit.mean(), 'snow', sn.mean())
+# phone copies at 1024 px (land3d.src.js loads them when the screen's short side is 600 px or less; outside review, 19 Nov 2026)
+for _n in ('eryri-c', 'eryri-n'):
+    Image.open(out + f'/{_n}.webp').resize((1024, 1024), Image.LANCZOS).save(out + f'/{_n}-m.webp', quality=72, method=6)

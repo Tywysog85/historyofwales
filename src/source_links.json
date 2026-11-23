@@ -1304,7 +1304,7 @@
  "event:wales-beat-the-all-blacks": {
   "cy": "Tîm rygbi'r undeb cenedlaethol Cymru"
  },
- "event:wales-beat-the-all-blacks-again": {
+ "event:wales-beat-the-all-blacks-1953": {
   "cy": "Tîm rygbi'r undeb cenedlaethol Cymru"
  },
  "event:wales-in-magna-carta": {
@@ -4041,5 +4041,12 @@
  },
  "person:edmund-tudor": {
   "dwb": "https://biography.wales/article/s-TUDO-EDM-1430"
+ },
+ "person:rowland-jones": {
+  "cy": "Rowland Jones",
+  "dwb": "https://biography.wales/article/s-JONE-ROW-1722"
+ },
+ "person:r-w-morgan": {
+  "dwb": "https://biography.wales/article/s-MORG-WIL-1815"
  }
 }

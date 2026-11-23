@@ -106,31 +106,6 @@ CITES["pg-britannia-wiki"] = wp("Britannia Bridge", "Britannia_Bridge",
     "Britannia Bridge, across the Menai Strait, built for the Chester and Holyhead Railway; Robert Stephenson was chief engineer and fitted the last rivet on 5 March 1850; one tube opened to trains on 18 March 1850 and both by 21 October 1850; the original bridge was of wrought-iron tubes through which the trains ran; the centre pier stands on Britannia Rock; four limestone lions, two at each end, carved by John Thomas, each 25 ft long and weighing 30 tons; on 23 May 1970 fire set the tubes’ wooden roof alight and the tubes had to be taken down; the upper road deck was finished by July 1980; the Admiralty required that a fully rigged man-of-war could pass beneath.",
     "Pont Britannia, dros Afon Menai, a godwyd ar gyfer Rheilffordd Caer a Chaergybi; Robert Stephenson oedd y prif beiriannydd a gosododd y rifed olaf ar 5 Mawrth 1850; agorodd un tiwb i drenau ar 18 Mawrth 1850 a’r ddau erbyn 21 Hydref 1850; roedd y bont wreiddiol o diwbiau haearn gyr y rhedai’r trenau drwyddynt; saif y biler ganol ar Graig Britannia; pedwar llew calchfaen, dau ym mhob pen, a gerfiwyd gan John Thomas, pob un yn 25 troedfedd o hyd ac yn pwyso 30 tunnell; ar 23 Mai 1970 cydiodd tân yn nho pren y tiwbiau a bu raid eu tynnu i lawr; gorffennwyd y dec ffordd uchaf erbyn Gorffennaf 1980; mynnodd y Morlys fod llong ryfel â’i hwyliau llawn yn gallu mynd oddi tani.")
 
-GROW["menai"] = dict(en=[
-    "## Porthaethwy",
-    "The town at the Anglesey end of the bridge was first called Porthaethwy, and in Welsh it still is. Its ferry is first named in 1193, in a poem by Prydydd y Moch to Llywelyn ap Iorwerth, and it ran until Telford’s bridge opened in 1826, held from 1630 by the Williams family.[[cite:g23-menai-timeline,g23-coflein-porthaethwy-ferry]]",
-    "## Ynys Tysilio",
-    "West of the bridge lies Church Island, Ynys Tysilio, and its little church of St Tysilio was built in the early 1400s.[[cite:g23-menai-timeline]]",
-    "## Ffair y Borth and the Belgian Promenade",
-    "The Cambria Inn, founded as the ferry house in 1688, is the oldest building in the town. Along the shore a promenade was opened by David Lloyd George in 1904, and in the First World War refugees from Belgium built the Belgian Promenade.[[cite:g23-menai-timeline]]",
-    "## Stephenson’s bridge",
-    "Robert Stephenson’s Britannia Bridge carries the Chester and Holyhead Railway over the strait, and it takes its name from the Britannia Rock, on which its centre pier stands. The tower was begun in May 1846, and the bridge opened in 1850, its twin iron tubes 102 feet above high water.[[cite:g23-coflein-britannia,g32-clark-1849,g41-cadw-britannia]]",
-    "At its ends stand four lions of Penmon limestone in a bold Egyptian style, designed by John Thomas, each 25 feet 6 inches long. After a serious fire on 23 May 1970 the bridge was rebuilt with steel arches, and the road deck above the railway opened on 11 June 1980.[[cite:g32-cadw-lion-n,g41-cadw-britannia]]",
-    "## The town today",
-    "Menai Heritage tells the story of both bridges and of the town. The research ship Prince Madog, in service since 2001, berths at the pier outside Bangor University’s School of Ocean Sciences in the town.[[cite:g23-menai-timeline,g23-bangor-madog]]",
-], cy=[
-    "## Porthaethwy",
-    "Porthaethwy oedd enw cyntaf y dref ym mhen Môn i’r bont, a dyna’i henw Cymraeg o hyd. Enwir ei fferi gyntaf yn 1193, mewn cerdd gan Brydydd y Moch i Lywelyn ab Iorwerth, a bu’n rhedeg nes i bont Telford agor yn 1826, yn nwylo teulu Williams o 1630.[[cite:g23-menai-timeline,g23-coflein-porthaethwy-ferry]]",
-    "## Ynys Tysilio",
-    "I’r gorllewin o’r bont mae Ynys Tysilio, a chodwyd ei heglwys fach i Sant Tysilio ddechrau’r 1400au.[[cite:g23-menai-timeline]]",
-    "## Ffair y Borth a’r Rhodfa Felgaidd",
-    "Tafarn y Cambria, a sefydlwyd yn dŷ’r fferi yn 1688, yw’r adeilad hynaf yn y dref. Ar hyd y lan agorwyd promenâd gan David Lloyd George yn 1904, ac yn y Rhyfel Byd Cyntaf cododd ffoaduriaid o Wlad Belg y Promenâd Belgaidd.[[cite:g23-menai-timeline]]",
-    "## Pont Stephenson",
-    "Mae Pont Britannia Robert Stephenson yn cario Rheilffordd Caer a Chaergybi dros y culfor, ac mae’n cymryd ei henw o Graig Britannia, y saif ei philer canol arni. Dechreuwyd y tŵr ym mis Mai 1846, ac agorodd y bont yn 1850, a’i dau diwb haearn 102 troedfedd uwchben penllanw.[[cite:g23-coflein-britannia,g32-clark-1849,g41-cadw-britannia]]",
-    "Wrth ei phennau saif pedwar llew o galchfaen Penmon mewn arddull Eifftaidd hy, a gynlluniwyd gan John Thomas, pob un yn 25 troedfedd 6 modfedd o hyd. Wedi tân difrifol ar 23 Mai 1970 ailgodwyd y bont â bwâu dur, ac agorodd y dec ffordd uwchben y rheilffordd ar 11 Mehefin 1980.[[cite:g32-cadw-lion-n,g41-cadw-britannia]]",
-    "## Y dref heddiw",
-    "Mae Treftadaeth Menai yn adrodd hanes y ddwy bont a’r dref. Mae’r llong ymchwil Prince Madog, mewn gwasanaeth ers 2001, yn angori wrth y pier y tu allan i Ysgol Gwyddorau Eigion Prifysgol Bangor yn y dref.[[cite:g23-menai-timeline,g23-bangor-madog]]",
-])
 
 CITES["pg-peniarth-wiki"] = wp("Peniarth Manuscripts", "Peniarth_Manuscripts",
     "The Peniarth Manuscripts, assembled by Robert Vaughan (about 1592–1667) of Hengwrt, Meirionnydd; kept in the 19th century at Peniarth mansion, Llanegryn; William Watkin Edward Wynne inherited the collection in 1859; sold in 1898 to Sir John Williams, who gave it to the National Library of Wales in Aberystwyth; the White Book of Rhydderch contains the Four Branches of the Mabinogi; the earliest surviving texts (about 1225–75) of parts of the Four Branches are in the collection; it includes two Latin manuscripts of Geoffrey of Monmouth’s Historia Regum Britanniae; the Black Book of Carmarthen and the Book of Taliesin are among its oldest and most important Welsh manuscripts.",

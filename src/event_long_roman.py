@@ -1267,44 +1267,6 @@ LONG["The council of the Silures"] = dict(
           ARNOLD_DAVIES],
 )
 
-LONG["A fort at Cardiff"] = dict(
-    top="aerial",
-    figs={
-        "aerial": fig("Aerial view of Cardiff Castle.jpg", "Clint Budd", BY2,
-                      "Cardiff Castle from the air: its square outer walls follow the line of the Roman fort, with the Norman motte inside.",
-                      "Castell Caerdydd o’r awyr: mae ei furiau allanol sgwâr yn dilyn llinell y gaer Rufeinig, gyda’r mwnt Normanaidd y tu mewn.", 2574, 1605),
-    },
-    en=[
-        "In the third century the Romans built a great stone fort beside the river Taf, close to the Severn Sea. Its line became the line of the walls of Cardiff Castle, and the city of Cardiff grew up around them.[[cite:g08-coflein-cdfroman,g37-lloyd-occupation]]",
-        "|| When | First fort about AD 55 to 80; the stone fort in the mid third century",
-        "|| Where | Cardiff, Caerdydd, beside the river Taf",
-        "|| Why | To guard the coast against raiders from the sea",
-        "|| Today | The outer walls of Cardiff Castle",
-        "## Two forts",
-        "Romans had been at Cardiff since the first years of the conquest: a fort stood here from the late 50s AD, during the war against the Silures. Two centuries later, from the middle of the third century, a new fort went up on much the same ground, about 3.4 hectares inside a stout wall more than ten feet thick, with fourteen towers and two gateways each flanked by twin towers.[[cite:g08-coflein-cdfroman,g08-visitcardiff,g37-lloyd-occupation]]",
-        "## Found again",
-        "For centuries the Roman walls lay hidden inside great banks of earth. From 1889, in the works of the Marquess of Bute, they were found and rebuilt on the Roman line, and today anyone walking round the outside of the castle is walking beside the line of the Roman fort.[[cite:g08-coflein-cdfroman,g37-lloyd-occupation]]",
-        "## Caer Dydd",
-        "The Welsh name of the city, Caerdydd, begins with caer, a fort, the word the Welsh gave to the walled places the Romans left behind. Inside those walls the Normans later raised their motte, and from that castle the capital of Wales grew.",
-    ],
-    cy=[
-        "Yn y drydedd ganrif cododd y Rhufeiniaid gaer gerrig fawr ger afon Taf, yn agos at Fôr Hafren. Daeth ei llinell yn llinell muriau Castell Caerdydd, a thyfodd dinas Caerdydd o’u hamgylch.[[cite:g08-coflein-cdfroman,g37-lloyd-occupation]]",
-        "|| Pryd | Y gaer gyntaf tua OC 55 i 80; y gaer gerrig yng nghanol y drydedd ganrif",
-        "|| Ble | Caerdydd, ger afon Taf",
-        "|| Pam | I warchod yr arfordir rhag ysbeilwyr o’r môr",
-        "|| Heddiw | Muriau allanol Castell Caerdydd",
-        "## Dwy gaer",
-        "Roedd Rhufeiniaid yng Nghaerdydd ers blynyddoedd cyntaf y goncwest: safai caer yma o ddiwedd y 50au OC, yn ystod y rhyfel yn erbyn y Silwriaid. Ddwy ganrif yn ddiweddarach, o ganol y drydedd ganrif, codwyd caer newydd ar yr un tir fwy neu lai, tua 3.4 hectar o fewn mur cadarn dros ddeg troedfedd o drwch, â phedwar tŵr ar ddeg a dau borth, pob un rhwng dau dŵr.[[cite:g08-coflein-cdfroman,g08-visitcardiff,g37-lloyd-occupation]]",
-        "## Ei chael eto",
-        "Am ganrifoedd roedd y muriau Rhufeinig ynghudd y tu mewn i gloddiau mawr o bridd. O 1889 ymlaen, yng ngwaith Ardalydd Bute, cafwyd hyd iddynt a’u hailgodi ar y llinell Rufeinig, a heddiw mae unrhyw un sy’n cerdded o amgylch y tu allan i’r castell yn cerdded wrth linell y gaer Rufeinig.[[cite:g08-coflein-cdfroman,g37-lloyd-occupation]]",
-        "## Caer Dydd",
-        "Mae enw Cymraeg y ddinas, Caerdydd, yn dechrau â caer, y gair a roddodd y Cymry i’r lleoedd caerog a adawodd y Rhufeiniaid ar eu hôl. Y tu mewn i’r muriau hynny cododd y Normaniaid eu mwnt yn ddiweddarach, ac o’r castell hwnnw tyfodd prifddinas Cymru.",
-    ],
-    refs=[ARNOLD_DAVIES, (W, "Cardiff Castle", "History of the castle", "cardiffcastle.com",
-                          "Two thousand years of the castle, from the Roman fort to the Bute rebuilding.", "Dwy fil o flynyddoedd y castell, o’r gaer Rufeinig i ailgodi Bute.",
-                          "https://www.cardiffcastle.com/")],
-)
-
 LONG["Julius and Aaron"] = dict(
     top="church",
     figs={

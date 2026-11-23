@@ -27,45 +27,7 @@ CITES["pg-pembroketown-wiki"] = wp("Pembroke, Pembrokeshire", "Pembroke,_Pembrok
     "Pembroke, Penfro, population 7,552 in 2011; on a limestone peninsula by the Cleddau estuary, 8 miles south of Haverfordwest; the name comes from the cantref of Penfro, from pen, head or end, and bro, land, read as ‘land’s end’ or ‘headland’; the town walls were built after the castle’s last extension, around 1254; Main Street is the only street inside the old walls; the first stone building of the town, a defensive tower now called the Medieval Chapel, at 69a Main Street, was later used for Methodist preaching, and John Wesley preached there in 1764; the York Tavern in it was briefly Oliver Cromwell’s headquarters at the end of the Civil War siege; Monkton Priory, on a hill across the river, was founded in 1098 by Arnulf de Montgomery for the Benedictines, and keeps much of its Norman nave; Monkton Hall nearby is thought the oldest house in Pembrokeshire and possibly Wales; the first bridge held a tide mill, granted to the Knights Templar in 1199, whose last building burned in 1956; Pembroke Dock, 3 miles away, grew from the early 19th century; the archaeologist W. F. Grimes (1905–1988), the composer Daniel Jones (1912–1993) and the actor Mervyn Johns (1899–1992) are among its notable people.",
     "Penfro, poblogaeth 7,552 yn 2011; ar benrhyn calchfaen wrth aber y Cleddau, 8 milltir i’r de o Hwlffordd; daw’r enw o gantref Penfro, o pen a bro, a’i ddehongli fel ‘pen draw’r tir’ neu ‘bentir’; codwyd muriau’r dref ar ôl estyniad olaf y castell, tua 1254; y Stryd Fawr yw’r unig stryd y tu mewn i’r hen furiau; defnyddiwyd adeilad carreg cyntaf y dref, tŵr amddiffynnol a elwir bellach y Capel Canoloesol, yn 69a y Stryd Fawr, yn ddiweddarach i bregethu Methodistiaeth, a phregethodd John Wesley yno yn 1764; bu Tafarn York ynddo am gyfnod byr yn bencadlys i Oliver Cromwell ar ddiwedd gwarchae’r Rhyfel Cartref; sefydlwyd Priordy Monkton, ar fryn dros yr afon, yn 1098 gan Arnulf de Montgomery i’r Benedictiaid, ac mae’n cadw llawer o’i gorff Normanaidd; ystyrir Neuadd Monkton gerllaw y tŷ hynaf yn sir Benfro ac efallai yng Nghymru; daliai’r bont gyntaf felin lanw, a roddwyd i Farchogion y Deml yn 1199, a llosgodd ei hadeilad olaf yn 1956; tyfodd Doc Penfro, 3 milltir i ffwrdd, o ddechrau’r 19eg ganrif; ymhlith ei phobl nodedig mae’r archaeolegydd W. F. Grimes (1905–1988), y cyfansoddwr Daniel Jones (1912–1993) a’r actor Mervyn Johns (1899–1992).")
 
-GROW["caernarfon"] = dict(en=[
-    "## The town of the Cofis",
-    "In the census of 2021 the Caernarfon area had the highest share of Welsh speakers in Gwynedd, 81.5 per cent. Its people are called Cofis, and the speech of the town, known as Cofi Welsh, is a rare example of a Welsh-language town dialect.[[cite:g23-gwynedd-census2021,g19-mw-cofi]]",
-    "## The walls and the Maes",
-    "The town walls, begun in 1283 and finished in their first form by 1285, still run in a circuit of about 800 yards, with eight round towers and two gatehouses. On Castle Square, Y Maes, opposite the castle, David Lloyd George, the town’s MP from 1890 to 1945, stands in bronze by W. Goscombe John, put up in 1921.[[cite:g72-cadw-caernarfonwall,g72-cadw-lgstatue]]",
-    "## Slate and steam",
-    "Slate and copper ore from the quarries of the Nantlle valley came down a tramroad nine miles long to wharfs on the Seiont. Today the Welsh Highland Railway runs from a station in the town, reopened from Caernarfon in 1997 and given a new station in 2019, into the heart of Eryri.[[cite:g23-lewis-caernarfon,g25-festrail-whr,g72-festrail-caernarfon]]",
-    "## A town of the eisteddfod",
-    "The National Eisteddfod has come to Caernarfon eight times since 1880, in 1880, 1886, 1894, 1906, 1921, 1935, 1959 and 1979. Galeri, on Victoria Dock, brings a cinema, theatre, music and exhibitions to the waterside, and among the town’s own people was Lewis Jones, born here, one of the leaders of the Welsh settlement in Patagonia.[[cite:g24-eisteddfod-places,g23-galeri,pi-ljp-dwb]]",
-], cy=[
-    "## Tref y Cofis",
-    "Yng nghyfrifiad 2021 ardal Caernarfon oedd â’r gyfran uchaf o siaradwyr Cymraeg yng Ngwynedd, 81.5 y cant. Gelwir ei phobl yn Gofis, ac mae iaith y dref, a elwir yn Gymraeg y Cofi, yn enghraifft brin o dafodiaith Gymraeg drefol.[[cite:g23-gwynedd-census2021,g19-mw-cofi]]",
-    "## Y muriau a’r Maes",
-    "Mae muriau’r dref, a ddechreuwyd yn 1283 ac a orffennwyd yn eu ffurf gyntaf erbyn 1285, yn dal i redeg yn gylch o tua 800 llath, ag wyth tŵr crwn a dau borthdy. Ar y Maes, gyferbyn â’r castell, saif David Lloyd George, AS y dref o 1890 hyd 1945, mewn efydd gan W. Goscombe John, a godwyd yn 1921.[[cite:g72-cadw-caernarfonwall,g72-cadw-lgstatue]]",
-    "## Llechi a stêm",
-    "Deuai llechi a mwyn copr o chwareli Dyffryn Nantlle i lawr tramffordd naw milltir o hyd i lanfeydd ar y Seiont. Heddiw mae Rheilffordd Eryri yn rhedeg o orsaf yn y dref, a ailagorwyd o Gaernarfon yn 1997 ac a gafodd orsaf newydd yn 2019, i ganol Eryri.[[cite:g23-lewis-caernarfon,g25-festrail-whr,g72-festrail-caernarfon]]",
-    "## Tref yr eisteddfod",
-    "Daeth yr Eisteddfod Genedlaethol i Gaernarfon wyth gwaith ers 1880, yn 1880, 1886, 1894, 1906, 1921, 1935, 1959 a 1979. Mae Galeri, ar Ddoc Fictoria, yn dod â sinema, theatr, cerddoriaeth ac arddangosfeydd i lan y dŵr, ac ymhlith pobl y dref ei hun roedd Lewis Jones, a aned yma, un o arweinwyr y Wladfa ym Mhatagonia.[[cite:g24-eisteddfod-places,g23-galeri,pi-ljp-dwb]]",
-])
 
-GROW["harlech"] = dict(en=[
-    "## The college of second chance",
-    "From 1927 to 2017 the town was home to Coleg Harlech, founded by Thomas Jones, a residential college for adults known as the college of the second chance, free to the men and women who came to study here later in life.[[cite:g72-planet-colegharlech]]",
-    "## The steepest street",
-    "Ffordd Pen Llech, climbing from the old shore to the town, is one of the steepest streets anywhere. In July 2019 Guinness World Records measured it at 37.45 per cent and named it the steepest street in the world, taking the title from Baldwin Street in Dunedin, New Zealand. Eight months later Guinness changed its rules, measuring from the middle of the road rather than its sides, and the title went back to Dunedin.[[cite:g72-bbc-penllech,g72-guardian-penllech]]",
-    "## Between the dunes and the hills",
-    "Below the castle crag the dunes stretch far out to the distant sea. In the sands lies a piece of the Second World War: a Lockheed P-38 Lightning fighter, flying from Llanbedr, crash-landed here in September 1942, and its pilot walked away unhurt. Buried about two metres down, it has come to light three times, and in 2019 Cadw made it the first military aircraft crash site in the United Kingdom to be protected by law for its history.[[cite:g72-cadw-p38]]",
-    "## People of Harlech",
-    "Just outside the town stands Erinfa, the holiday home of the poet Alfred Perceval Graves, who retired there in 1919 and died there in 1931; his son, the poet and novelist Robert Graves, spent time there, above all as a child.[[cite:g72-coflein-erinfa]]",
-], cy=[
-    "## Coleg yr ail gyfle",
-    "O 1927 hyd 2017 roedd Coleg Harlech yn y dref, a sefydlwyd gan Thomas Jones, coleg preswyl i oedolion a adwaenid fel coleg yr ail gyfle, am ddim i’r dynion a’r merched a ddeuai yma i astudio’n hwyrach yn eu bywydau.[[cite:g72-planet-colegharlech]]",
-    "## Y stryd serthaf",
-    "Mae Ffordd Pen Llech, sy’n dringo o’r hen draeth i’r dref, yn un o’r strydoedd serthaf yn unman. Ym mis Gorffennaf 2019 mesurodd Guinness World Records hi’n 37.45 y cant a’i henwi’n stryd serthaf y byd, gan gipio’r teitl oddi ar Baldwin Street yn Dunedin, Seland Newydd. Wyth mis yn ddiweddarach newidiodd Guinness ei reolau, gan fesur o ganol y ffordd yn hytrach na’i hochrau, ac aeth y teitl yn ôl i Dunedin.[[cite:g72-bbc-penllech,g72-guardian-penllech]]",
-    "## Rhwng y twyni a’r bryniau",
-    "Islaw craig y castell mae’r twyni’n ymestyn ymhell at y môr pell. Yn y tywod gorwedd darn o’r Ail Ryfel Byd: glaniodd awyren ymladd Lockheed P-38 Lightning, a oedd yn hedfan o Lanbedr, yn ddamweiniol yma ym Medi 1942, a cherddodd ei pheilot i ffwrdd yn ddianaf. Wedi’i chladdu tua dau fetr i lawr, mae wedi dod i’r golwg deirgwaith, ac yn 2019 gwnaeth Cadw hi’r safle cyntaf yn y Deyrnas Unedig i awyren filwrol a gwympodd gael ei warchod gan y gyfraith am ei hanes.[[cite:g72-cadw-p38]]",
-    "## Pobl Harlech",
-    "Ychydig y tu allan i’r dref saif Erinfa, cartref gwyliau’r bardd Alfred Perceval Graves, a ymddeolodd yno yn 1919 ac a fu farw yno yn 1931; treuliodd ei fab, y bardd a’r nofelydd Robert Graves, amser yno, yn enwedig yn blentyn.[[cite:g72-coflein-erinfa]]",
-])
 
 GROW["machynlleth"] = dict(en=[
     "## Victory at Hyddgen",
@@ -83,41 +45,6 @@ GROW["machynlleth"] = dict(en=[
     "Codwyd y bont sy’n cario’r brif ffordd dros y Ddyfi yn y bedwaredd ganrif ar bymtheg, a chymeradwywyd pont newydd wrth ei hochr yn 2019. Mae tŵr cloc y dref, 23.7 metr o uchder ac wedi’i orffen yn 1874 ar draul pobl y dref, yn tra-arglwyddiaethu ar y nenlinell ac yn arwydd Machynlleth, ac agorodd Laura Ashley ei siop gyntaf un yn 35 Heol Maengwyn yn 1961.[[cite:g72-golwg-dyfibridge,g02-bbc-machclock,g02-bbc-lauraashley]]",
 ])
 
-GROW["conwy"] = dict(en=[
-    "## The chief water",
-    "Conwy takes its Welsh name from its river, and the name has been read as the chief water, or as cain and wy, the fair water: from gwy or wy, water, most Welsh rivers take their names. People born inside the walls are called Jackdaws, after the birds that nest in the medieval ramparts, and they had their own society for more than a century.[[cite:g09-morgan-handbook,g72-bbc-jackdaws]]",
-    "## The smallest house",
-    "On the quay stands the Smallest House in Britain, one of the sights of the town along with the castle, the walls and Plas Mawr.[[cite:g72-visitwales-conwy]]",
-    "## Inside the walls",
-    "Aberconwy House, built in the fourteenth century, is the only medieval merchant’s house in Conwy to have come through the town’s long and stormy history. The parish church of St Mary is a spacious, venerable building with Norman work, a richly carved oak screen and the monument of Nicholas Hookes, said to have been the forty-first child of his father and himself the father of twenty-seven. Llywelyn the Great was buried in the abbey here in 1240, for it was the burial place of the princes of Gwynedd, until Edward I moved the monks to Maenan.[[cite:g72-visitwales-conwy,g72-lewis-conway]]",
-    "## Telford and Stephenson",
-    "Thomas Telford’s suspension bridge, begun in 1822 and opened on 1 July 1826 in place of the ancient ferry, still crosses the river. Beside it stands Robert Stephenson’s great iron tubular bridge, built for the Chester and Holyhead railway in the 1840s.[[cite:g72-lewis-conway,g32-clark-1849]]",
-], cy=[
-    "## Y dŵr pennaf",
-    "Mae Conwy’n cymryd ei henw o’i hafon, a darllenwyd yr enw fel y dŵr pennaf, neu fel cain a gwy, y dŵr teg: o gwy neu wy, dŵr, y daw enwau’r rhan fwyaf o afonydd Cymru. Gelwir y rhai a aned y tu mewn i’r muriau yn Jac-dos, ar ôl yr adar sy’n nythu yn y rhagfuriau canoloesol, a bu ganddynt eu cymdeithas eu hunain am dros ganrif.[[cite:g09-morgan-handbook,g72-bbc-jackdaws]]",
-    "## Y tŷ lleiaf",
-    "Ar y cei saif y Tŷ Lleiaf ym Mhrydain, un o olygfeydd y dref ochr yn ochr â’r castell, y muriau a Phlas Mawr.[[cite:g72-visitwales-conwy]]",
-    "## Y tu mewn i’r muriau",
-    "Tŷ Aberconwy, a godwyd yn y bedwaredd ganrif ar ddeg, yw unig dŷ masnachwr canoloesol Conwy i ddod drwy hanes hir a stormus y dref. Mae eglwys blwyf y Santes Fair yn adeilad helaeth, hybarch â gwaith Normanaidd, sgrin dderw gerfiedig gyfoethog a chofeb Nicholas Hookes, a ddywedir oedd yr unfed plentyn a deugain i’w dad ac ef ei hun yn dad i saith ar hugain. Claddwyd Llywelyn Fawr yn yr abaty yma yn 1240, oherwydd hwn oedd man claddu tywysogion Gwynedd, nes i Edward I symud y mynaich i Faenan.[[cite:g72-visitwales-conwy,g72-lewis-conway]]",
-    "## Telford a Stephenson",
-    "Mae pont grog Thomas Telford, a ddechreuwyd yn 1822 ac a agorwyd ar 1 Gorffennaf 1826 yn lle’r hen fferi, yn croesi’r afon o hyd. Wrth ei hymyl saif pont diwb haearn fawr Robert Stephenson, a godwyd i Reilffordd Caer a Chaergybi yn y 1840au.[[cite:g72-lewis-conway,g32-clark-1849]]",
-])
-
-GROW["beaumaris"] = dict(en=[
-    "## The town by the castle",
-    "Biwmares keeps old buildings from every age since the castle. Its parish church of St Mary and St Nicholas was built about 1330 to serve the borough, and the Tudor Rose on Castle Street is an exceptionally well-preserved town house of the late fifteenth century, timber-framed on the street. Ye Olde Bull’s Head Inn goes back to the seventeenth century and was rebuilt in 1766.[[cite:g23-cadw-beaumaris-church,g72-coflein-tudorrose,g72-cadw-tudorrose,g72-cadw-bullshead]]",
-    "## Court, school and pier",
-    "The courthouse facing the castle was built in 1614, as a tablet in its gable still says, and it stayed an assize court until 1971. David Hughes, remembered by a tablet in the parish church, founded the town’s first school in 1603, and in the 1840s the town council built a fine pier for the passengers and goods landed from the steamers.[[cite:g23-cadw-beaumaris-court,g23-cadw-beaumaris-church,g23-lewis-beaumaris]]",
-    "## Poet and botanist",
-    "The town counts among its people the poet and genealogist Richard Llwyd, the Bard of Snowdon, who was born at the King’s Head here in 1752 and died in 1835, and the botanist Hugh Davies, rector of Llandegfan from 1778, who retired to Beaumaris and wrote his Welsh Botanology here.[[cite:g72-dwb-rllwyd,g72-dwb-hdavies]]",
-], cy=[
-    "## Y dref wrth y castell",
-    "Mae Biwmares yn cadw hen adeiladau o bob oes er dyddiau’r castell. Codwyd ei heglwys blwyf, y Santes Fair a Sant Nicolas, tua 1330 i wasanaethu’r fwrdeistref, ac mae’r Tudor Rose ar Stryd y Castell yn dŷ tref o ddiwedd y bymthegfed ganrif sydd wedi’i gadw’n eithriadol o dda, â ffrâm bren ar y stryd. Mae tafarn y Bull’s Head yn mynd yn ôl i’r ail ganrif ar bymtheg ac fe’i hailgodwyd yn 1766.[[cite:g23-cadw-beaumaris-church,g72-coflein-tudorrose,g72-cadw-tudorrose,g72-cadw-bullshead]]",
-    "## Llys, ysgol a phier",
-    "Codwyd y llys barn gyferbyn â’r castell yn 1614, fel y dywed llechen yn ei dalcen o hyd, a bu’n llys brawdlys hyd 1971. Sefydlodd David Hughes, a gofir gan lechen yn eglwys y plwyf, ysgol gyntaf y dref yn 1603, ac yn y 1840au cododd cyngor y dref bier gwych i’r teithwyr a’r nwyddau a laniai o’r agerlongau.[[cite:g23-cadw-beaumaris-court,g23-cadw-beaumaris-church,g23-lewis-beaumaris]]",
-    "## Bardd a botanegydd",
-    "Ymhlith pobl y dref mae’r bardd a’r achyddwr Richard Llwyd, Bardd Eryri, a anwyd yn y King’s Head yma yn 1752 ac a fu farw yn 1835, a’r botanegydd Hugh Davies, rheithor Llandegfan o 1778, a ymddeolodd i Fiwmares ac a ysgrifennodd ei Welsh Botanology yma.[[cite:g72-dwb-rllwyd,g72-dwb-hdavies]]",
-])
 
 GROW["rhuddlan"] = dict(en=[
     "## The red bank",
@@ -137,20 +64,4 @@ GROW["rhuddlan"] = dict(en=[
     "Erbyn Llyfr Domesday yn 1086, roedd gan fwrdeistref fechan y Normaniaid yn Rhuddlan ddeunaw o fwrdeisiaid, a ddygwyd yno i wasanaethu’r garsiwn, ac roedd ganddynt eu heglwys eu hunain, eu bathdy eu hunain, a’u melinau a’u pysgodfeydd ar afon Clwyd.[[cite:g11-lloyd-north]]",
     "## Pobl Rhuddlan",
     "Ymhlith pobl Rhuddlan mae’r ffotograffydd Philip Jones Griffiths, a aned yma ar 18 Chwefror 1936, siaradwr Cymraeg a gydiodd yn y camera yn bedair ar ddeg oed ac y newidiodd ei luniau o Ryfel Fietnam ffotonewyddiaduraeth.[[cite:pm-pjg-dwb,g72-indy-pjg]]",
-])
-
-GROW["penfro"] = dict(en=[
-    "## One street",
-    "The old town runs along its ridge east from the castle. Behind Main Street, at 69a, stands the Old Chapel, a tall stone building over a vaulted basement that is probably late medieval. John Wesley, who came to preach in Pembroke every year from 1763 to 1789, is said to have preached here in 1767.[[cite:g03-cadw-pembroke-castle,g72-cadw-pembrokeoldchapel]]",
-    "## Monkton",
-    "On the hill across the river, Arnulf de Montgomery founded Monkton Priory for the Benedictines in 1098, and the parish church of St Nicholas still keeps much of the priory church. Nearby Monkton Old Hall, perhaps of the thirteenth or fourteenth century, with one hall above another and the lower one partly cut into the rock, may have been the priory’s guesthouse.[[cite:g72-monastic-pembroke,g72-coflein-monktonhall]]",
-    "## The mill pond",
-    "King John, who gave Pembroke a charter, granted Pembroke Mill to the Knights Templar; he came to Pembroke himself in 1210.[[cite:g03-laws-1888]]",
-], cy=[
-    "## Un stryd",
-    "Mae’r hen dref yn rhedeg ar hyd ei chrib i’r dwyrain o’r castell. Y tu ôl i’r Stryd Fawr, yn 69a, saif yr Hen Gapel, adeilad carreg tal dros seler gromennog sydd o ddiwedd yr Oesoedd Canol mae’n debyg. Dywedir i John Wesley, a ddeuai i bregethu ym Mhenfro bob blwyddyn o 1763 hyd 1789, bregethu yma yn 1767.[[cite:g03-cadw-pembroke-castle,g72-cadw-pembrokeoldchapel]]",
-    "## Monkton",
-    "Ar y bryn dros yr afon, sefydlodd Arnulf de Montgomery Briordy Monkton i’r Benedictiaid yn 1098, ac mae eglwys blwyf Sant Nicolas yn dal i gadw llawer o eglwys y priordy. Efallai mai Hen Neuadd Monkton gerllaw, o’r drydedd neu’r bedwaredd ganrif ar ddeg o bosibl, â neuadd y naill uwchben y llall a’r isaf wedi’i thorri’n rhannol yn y graig, oedd tŷ gwesteion y priordy.[[cite:g72-monastic-pembroke,g72-coflein-monktonhall]]",
-    "## Pwll y felin",
-    "Rhoddodd y Brenin John, a roddodd siarter i Benfro, Felin Penfro i Farchogion y Deml; daeth i Benfro ei hun yn 1210.[[cite:g03-laws-1888]]",
 ])

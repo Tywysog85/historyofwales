@@ -1,0 +1,1753 @@
+# Broken links to other websites
+
+Made by the Mini-PC link check (_work\jobs\link-check.ps1), Mondays 10:00, on 20 November 2026. Broken: 124.
+
+Weekly check of every link from the site to other websites (14717 addresses). Made by tools/check_links.py; this issue is updated each week, and closes itself when nothing is broken.
+
+## Broken (124)
+
+- http://www.plwm.org.uk/index.php?q=mine%2Fesgair-mwyn-mine (no such website): on cy/erthyglau/arian-a-phlwm.html, en/long-reads/silver-and-lead.html
+- https://archive.swansea.gov.uk/article/57405/The-Three-Nights-Blitz (no such website): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/blits-cymru.html
+- https://backtonormandy.org/divisions/746-53-welsh-infantry-division-uk.html (404): on cy/erthyglau/catrodau-cymru-1944.html, cy/erthyglau/catrodau-cymru-1944.html, cy/erthyglau/catrodau-cymru-1944.html
+- https://biography.wales/pdf/s-DEWI-SAN-0600.pdf (404): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/death-of-saint-david.html
+- https://bywgraffiadur.cymru/article/c2-EDWA-OWE-1895 (404): on cy/digwyddiadau/llangrannog.html, cy/digwyddiadau/the-first-welsh-medium-state-school.html, cy/digwyddiadau/the-urdd-is-founded.html
+- https://bywgraffiadur.cymru/article/c2-WILL-IFO-1881 (404): on cy/pobl/ifor-williams.html, cy/pobl/ifor-williams.html, cy/pobl/ifor-williams.html
+- https://bywgraffiadur.cymru/article/c3-WILL-CLO-1833 (404): on cy/pobl/clough-williams-ellis.html, cy/pobl/clough-williams-ellis.html
+- https://bywgraffiadur.cymru/article/s-GIBB-ART-1872 (404): on cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html
+- https://bywgraffiadur.cymru/article/s-MORR-JOH-1864 (404): on cy/pobl/john-morris-jones.html, cy/pobl/john-morris-jones.html, cy/pobl/john-morris-jones.html
+- https://bywgraffiadur.cymru/article/s-REES-THO-1806 (404): on cy/brwydrau/the-rebecca-riots.html, cy/brwydrau/the-rebecca-riots.html, cy/digwyddiadau/newport-and-rebecca.html
+- https://bywgraffiadur.cymru/article/s1-CYND-EYR-0518 (404): on cy/digwyddiadau/llanelwy.html, cy/digwyddiadau/llanelwy.html, cy/digwyddiadau/llanelwy.html
+- https://bywgraffiadur.cymru/article/s1-DAVI-HIR-1797 (404): on cy/trefi/ferndale.html
+- https://bywgraffiadur.cymru/article/s1-INNE-DIC-1887 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s1-IORW-APM-1240 (404): on cy/digwyddiadau/the-book-of-iorwerth.html, cy/digwyddiadau/the-book-of-iorwerth.html, cy/digwyddiadau/the-laws-of-hywel-dda.html
+- https://bywgraffiadur.cymru/article/s1-RHYS-APM-1291 (404): on cy/brwydrau/dryslwyn.html, cy/brwydrau/dryslwyn.html, cy/brwydrau/dryslwyn.html
+- https://bywgraffiadur.cymru/article/s1-ROBE-PET-1760 (404): on cy/llyfrau/brut-brenhinedd.html
+- https://bywgraffiadur.cymru/article/s2-BEVA-ANE-1897 (404): on cy/firsts.html, cy/digwyddiadau/the-nhs.html, cy/digwyddiadau/the-nhs.html
+- https://bywgraffiadur.cymru/article/s2-BEYN-TOM-1886 (404): on cy/pobl/ray-gravell.html
+- https://bywgraffiadur.cymru/article/s2-BRUN-DAV-1886 (404): on cy/pobl/david-brunt.html, cy/pobl/david-brunt.html, cy/pobl/david-brunt.html
+- https://bywgraffiadur.cymru/article/s2-DAVI-EDW-1884 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s2-DAVI-ELI-1882 (404): on cy/digwyddiadau/the-university-of-wales.html, cy/digwyddiadau/the-university-of-wales.html, cy/digwyddiadau/the-university-of-wales.html
+- https://bywgraffiadur.cymru/article/s2-DAVI-IDR-1905 (404): on cy/brwydrau/tonypandy.html, cy/pobl/idris-davies.html, cy/pobl/idris-davies.html
+- https://bywgraffiadur.cymru/article/s2-DAVI-JAM-1893 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s2-DAVI-TEG-1880 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s2-EDWA-ALF-1882 (404): on cy/pobl/richey-edwards.html
+- https://bywgraffiadur.cymru/article/s2-EDWA-OWE-1895 (404): on cy/digwyddiadau/the-first-welsh-medium-state-school.html, cy/digwyddiadau/the-urdd-is-founded.html, cy/digwyddiadau/the-urdd-is-founded.html
+- https://bywgraffiadur.cymru/article/s2-ELLI-IOR-1899 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s2-EVAN-EMR-1891 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s2-EVAN-LES-1897 (404): on cy/digwyddiadau/the-university-of-wales.html, cy/digwyddiadau/the-university-of-wales.html
+- https://bywgraffiadur.cymru/article/s2-HUGH-ERN-1877 (404): on cy/pobl/richey-edwards.html
+- https://bywgraffiadur.cymru/article/s2-JAME-JOH-1887 (404): on cy/digwyddiadau/the-first-eisteddfod.html, cy/digwyddiadau/victory-at-crug-mawr.html, cy/trefi/pontrhydfendigaid.html
+- https://bywgraffiadur.cymru/article/s2-JOHN-EDW-1878 (404): on cy/digwyddiadau/escape-from-tenby.html, cy/pobl/augustus-john.html, cy/pobl/augustus-john.html
+- https://bywgraffiadur.cymru/article/s2-JONE-CIL-1855 (404): on cy/pobl/dafydd-iwan.html
+- https://bywgraffiadur.cymru/article/s2-JONE-ERN-1879 (404): on cy/onthisday.html, cy/pobl/ernest-jones.html, cy/pobl/ernest-jones.html
+- https://bywgraffiadur.cymru/article/s2-JONE-EVA-1895 (404): on cy/pobl/cynan.html, cy/pobl/cynan.html, cy/pobl/cynan.html
+- https://bywgraffiadur.cymru/article/s2-JONE-JAM-1899 (404): on cy/onthisday.html, cy/pobl/gwenallt.html, cy/pobl/gwenallt.html
+- https://bywgraffiadur.cymru/article/s2-JONE-THO-1870 (404): on cy/digwyddiadau/harlech-and-aberystwyth.html
+- https://bywgraffiadur.cymru/article/s2-LEWI-HEN-1889 (404): on cy/llyfrau/brut-brenhinedd.html
+- https://bywgraffiadur.cymru/article/s2-LLOY-GEO-1888 (404): on cy/lleoedd/cricieth.html
+- https://bywgraffiadur.cymru/article/s2-MERE-WIL-1874 (404): on cy/lleoedd/chirk.html, cy/pobl/billy-meredith.html, cy/pobl/billy-meredith.html
+- https://bywgraffiadur.cymru/article/s2-MORG-EDW-1880 (404): on cy/onthisday.html
+- https://bywgraffiadur.cymru/article/s2-NOVE-IVO-1893 (404): on cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html
+- https://bywgraffiadur.cymru/article/s2-PARR-WIL-1884 (404): on cy/pobl/r-williams-parry.html, cy/pobl/r-williams-parry.html, cy/pobl/r-williams-parry.html
+- https://bywgraffiadur.cymru/article/s2-PHIL-WAL-1902 (404): on cy/trefi/bargoed.html, cy/trefi/bargoed.html
+- https://bywgraffiadur.cymru/article/s2-REES-FRE-1883 (404): on cy/digwyddiadau/the-university-of-wales.html, cy/digwyddiadau/the-university-of-wales.html
+- https://bywgraffiadur.cymru/article/s2-ROBE-DAF-1892 (404): on cy/digwyddiadau/gwynfor-evans-elected.html, cy/digwyddiadau/the-march-to-liverpool.html, cy/digwyddiadau/the-march-to-liverpool.html
+- https://bywgraffiadur.cymru/article/s2-ROBE-JOH-1878 (404): on cy/digwyddiadau/the-great-revival.html, cy/digwyddiadau/the-great-revival.html, cy/digwyddiadau/the-great-revival.html
+- https://bywgraffiadur.cymru/article/s2-WATK-PHI-1906 (404): on cy/digwyddiadau/the-swansea-blitz.html, cy/erthyglau/cymru-yn-y-rhyfel.html, cy/pobl/vernon-watkins.html
+- https://bywgraffiadur.cymru/article/s2-WILD-JAM-1892 (404): on cy/pobl/jimmy-wilde.html, cy/pobl/jimmy-wilde.html, cy/pobl/jimmy-wilde.html
+- https://bywgraffiadur.cymru/article/s2-WILL-IFO-1881 (404): on cy/digwyddiadau/the-book-of-aneirin.html, cy/digwyddiadau/the-book-of-aneirin.html, cy/digwyddiadau/the-book-of-aneirin.html
+- https://bywgraffiadur.cymru/article/s2-WILL-JOH-1885 (404): on cy/lleoedd/penyberth.html, cy/lleoedd/penyberth.html, cy/pobl/d-j-williams.html
+- https://bywgraffiadur.cymru/article/s2-WILL-NAN-1874 (404): on cy/digwyddiadau/the-great-revival.html, cy/digwyddiadau/the-great-revival.html
+- https://bywgraffiadur.cymru/article/s3-JOHN-MAR-1876 (404): on cy/digwyddiadau/escape-from-tenby.html, cy/pobl/gwen-john.html, cy/pobl/gwen-john.html
+- https://bywgraffiadur.cymru/article/s3-PRYC-PRY-1834 (404): on cy/firsts.html, cy/digwyddiadau/mail-order-is-born.html, cy/digwyddiadau/mail-order-is-born.html
+- https://cadw.llyw.cymru/ymweld/llefydd-i-ymweld-a-nhw/abaty-nedd (404): on cy/lleoedd/neathabbey.html, cy/lleoedd/neathabbey.html, cy/lleoedd/neathabbey.html
+- https://cadw.llyw.cymru/ymweld/lleoedd-i-ymweld-a-nhw/capel-santes-non (404): on cy/lleoedd/stnons.html, cy/lleoedd/stnons.html, cy/lleoedd/stnons.html
+- https://coalcreekaml.com/TheWelshOfTennesseePRESS.htm (no such website): on cy/digwyddiadau/the-welsh-tract.html, en/events/the-welsh-tract.html
+- https://cofgar.wales/discover/selected-treasure-vortipor (404): on cy/digwyddiadau/the-deisi-in-dyfed.html, cy/erthyglau/inscribed.html, cy/erthyglau/stones.html
+- https://core-prod.cambridgecore.org/core/books/cambridge-history-of-the-book-in-britain/rhygyfarch-ap-sulien-and-ieuan-ap-sulien/BC770E8E4A60768FB148C756C4DD4548 (no such website): on cy/digwyddiadau/sulien-the-wise.html, cy/digwyddiadau/the-ricemarch-psalter.html, cy/digwyddiadau/the-ricemarch-psalter.html
+- https://cts.perseids.org/read/latinLit/stoa0023/stoa001/perseus-eng2/15.9.3-15.9.6 (no such website): on cy/erthyglau/druids.html, en/long-reads/druids.html
+- https://cts.perseids.org/read/latinLit/stoa0023/stoa001/perseus-eng2/15.9.7-15.9.8 (no such website): on cy/erthyglau/druids.html, cy/erthyglau/druids.html, cy/erthyglau/druids.html
+- https://cy.wikisource.org/wiki/Y_Cywyddwyr_Llyfrau& (404): on cy/lleoedd/sycharth.html, cy/lleoedd/sycharth.html, cy/testunau/byd-a-bywyd.html
+- https://d.lib.rochester.edu/camelot/text/gerald-of-wales-arthurs-tomb (404): on cy/digwyddiadau/joseph-of-arimathea-comes-to-ynys-wydrin.html, cy/digwyddiadau/joseph-of-arimathea-comes-to-ynys-wydrin.html, en/events/joseph-of-arimathea-comes-to-ynys-wydrin.html
+- https://d.lib.rochester.edu/camelot/text/guest-kilwch-and-olwen (404): on cy/pobl/gwrhyr.html, cy/pobl/gwrhyr.html, cy/pobl/gwrhyr.html
+- https://dyffrynclwyd.co.uk/our-church-buildings/st-mwrog-llanfwrog (404): on cy/onthisday.html, en/onthisday.html
+- https://fgh.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/1.prol.1-1.prol.20 (no such website): on cy/erthyglau/druids.html, cy/erthyglau/druids.html, cy/erthyglau/druids.html
+- https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/1.29 (no such website): on cy/erthyglau/druids.html, en/long-reads/druids.html
+- https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/5.9-5.24 (no such website): on cy/digwyddiadau/caswallon-against-caesar.html, cy/digwyddiadau/caswallon-against-caesar.html, cy/digwyddiadau/caswallon-against-caesar.html
+- https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/6.13-6.16 (no such website): on cy/brwydrau/the-attack-on-ynys-mon.html, cy/digwyddiadau/caesar-writes-of-the-druids-of-britain.html, cy/digwyddiadau/caesar-writes-of-the-druids-of-britain.html
+- https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/6.13-6.21 (no such website): on cy/digwyddiadau/caesar-writes-of-the-druids-of-britain.html, cy/erthyglau/druids.html, en/events/caesar-writes-of-the-druids-of-britain.html
+- https://howardwiseman.me/DECB/papers/Wiseman-Dalmas-JAEMA-2011.pdf (no such website): on cy/digwyddiadau/a-bishop-of-the-britons-in-gaul.html, cy/digwyddiadau/a-bishop-of-the-britons-in-gaul.html, cy/erthyglau/brittany.html
+- https://hwb.gov.wales/api/storage/906b08ee-4007-441a-9c6c-eb9f4812b9d4/3Evacuees%20in%20Wales.pdf (404): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/the-evacuees-arrive.html
+- https://josephparry.org/booksarticlestalks.htm (no such website): on cy/digwyddiadau/myfanwy.html, cy/digwyddiadau/myfanwy.html, cy/digwyddiadau/myfanwy.html
+- https://libcat.library.tamu.edu/Record/in00003715892/Description (no such website): on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- https://mapoflondon.uvic.ca/STPE3.htm (no such website): on cy/pobl/lleurwg.html, en/people/lleurwg.html
+- https://museum.wales/news/114/Friends-Reunited-Reuniting-WWII-Evacuees-at-the-Museum-of-Welsh-Life/ (404): on cy/digwyddiadau/the-evacuees-arrive.html, cy/digwyddiadau/the-evacuees-arrive.html, en/events/the-evacuees-arrive.html
+- https://museum.wales/news/148/Hot-topics-on-the-Caban-agenda/ (404): on cy/lleoedd/dinorwig.html, cy/lleoedd/dinorwig.html, en/places/dinorwig.html
+- https://museum.wales/news/404/Origins-in-search-of-Early-Wales/ (404): on cy/digwyddiadau/the-red-lady-is-found.html, cy/digwyddiadau/the-red-lady-is-found.html, cy/digwyddiadau/the-red-lady-is-found.html
+- https://mywelshpool.co.uk/viewernews/ArticleId/28202 (no such website): on cy/digwyddiadau/llanwddyn-drowned-for-liverpool.html, cy/lleoedd/vyrnwy.html, en/events/llanwddyn-drowned-for-liverpool.html
+- https://sro.sussex.ac.uk/id/eprint/26449/ (no such website): on cy/digwyddiadau/the-1868-election.html, cy/digwyddiadau/the-1868-election.html, cy/pobl/tom-ellis.html
+- https://staffprofiles.bournemouth.ac.uk/display/journal-article/363552 (404): on cy/erthyglau/meini-ar-haul.html, en/long-reads/sun-stones.html
+- https://urdd.cymru/en/about-us/our-history (404): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/llangrannog.html
+- https://welsh-sports-hall-of-fame.wales/?p=912 (404): on cy/onthisday.html, cy/llwybrau/sport.html, cy/pobl/gareth-edwards.html
+- https://www.aber.ac.uk/en/development/alumni/obituaries/obituary-profiles/meic-stephens (404): on cy/pobl/meic-stephens.html, cy/pobl/meic-stephens.html, cy/pobl/meic-stephens.html
+- https://www.aubreyresearch.com/monuments/arthurs-stone-cefn-bryn-gm003 (404): on cy/lleoedd/maenceti.html, cy/lleoedd/maenceti.html, cy/lleoedd/maenceti.html
+- https://www.classicfm.com/artists/bryn-terfel/ (no such website): on cy/pobl/bryn-terfel.html, cy/pobl/bryn-terfel.html, cy/pobl/bryn-terfel.html
+- https://www.classicfm.com/artists/claire-jones/news/prince-wales-appoints-new-royal-harpist/ (no such website): on cy/trefi/crymych.html, en/towns/crymych.html
+- https://www.classicfm.com/discover-music/women-in-music/grace-williams-welsh-female-composer/ (no such website): on cy/pobl/grace-williams.html, cy/pobl/grace-williams.html, cy/pobl/grace-williams.html
+- https://www.conted.ox.ac.uk/news/gary-lock-wins-public-engagement-award (404): on cy/digwyddiadau/the-hillfort-tribes.html, cy/digwyddiadau/the-hillfort-tribes.html, cy/erthyglau/bryngaerau-cymru.html
+- https://www.firingline.org.uk/ (no such website): on cy/erthyglau/olrhain-rhyfel-teulu.html, en/long-reads/researching-the-war.html
+- https://www.josephparry.org/ (no such website): on cy/pobl/joseph-parry.html, cy/pobl/joseph-parry.html, cy/pobl/joseph-parry.html
+- https://www.josephparry.org/parryascomposer.htm (no such website): on cy/digwyddiadau/myfanwy.html, cy/pobl/joseph-parry.html, en/events/myfanwy.html
+- https://www.josephparry.org/talks.htm (no such website): on cy/digwyddiadau/myfanwy.html, cy/digwyddiadau/myfanwy.html, cy/digwyddiadau/myfanwy.html
+- https://www.libraryireland.com/HistoryIreland/Norman-Invasion.php (no such website): on cy/digwyddiadau/nest-and-the-night-at-cenarth-bychan.html, cy/digwyddiadau/nests-sons-sail-for-ireland.html, cy/digwyddiadau/nests-sons-sail-for-ireland.html
+- https://www.libraryireland.com/biography/Nesta.php (no such website): on cy/digwyddiadau/nest-and-the-night-at-cenarth-bychan.html, cy/digwyddiadau/nests-sons-sail-for-ireland.html, cy/digwyddiadau/nests-sons-sail-for-ireland.html
+- https://www.llangammarch.wales/epynt-clearances (404): on cy/digwyddiadau/epynt-remembered-85-years-on.html, cy/digwyddiadau/the-clearing-of-epynt.html, cy/digwyddiadau/the-clearing-of-epynt.html
+- https://www.nationalarchives.gov.uk/cabinetpapers/themes/employment-rationing.htm (404): on cy/erthyglau/cymru-yn-y-rhyfel.html, cy/erthyglau/y-ffrynt-cartref.html, en/long-reads/home-front-wales.html
+- https://www.penguin.co.nz/books/the-blood-of-avalon-9781780286280 (404): on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- https://www.peoplescollection.wales/blogs/cofiwch-dryweryn-%E2%80%93-one-hundred-and-counting (404): on cy/digwyddiadau/cofiwch-dryweryn-across-wales.html, cy/digwyddiadau/cofiwch-dryweryn-across-wales.html, cy/digwyddiadau/cofiwch-dryweryn-across-wales.html
+- https://www.stonepages.com/wales/haroldstones.html (no such website): on cy/erthyglau/stones.html, cy/trefi/trellech.html, cy/trefi/trellech.html
+- https://www.storipowys.org.uk/merged-treasures/pryce-jones-and-britains-first-mail-order-company (404): on cy/digwyddiadau/mail-order-is-born.html, cy/digwyddiadau/mail-order-is-born.html, cy/digwyddiadau/mail-order-is-born.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/ (404): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/caldy_1.html (404): on cy/erthyglau/stones.html, en/long-reads/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/carew_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/lleoedd/carewcross.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/cdwyr_1.html (404): on cy/digwyddiadau/the-deisi-in-dyfed.html, cy/digwyddiadau/the-deisi-in-dyfed.html, cy/erthyglau/inscribed.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/cilgn_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, en/long-reads/inscribed.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/cnwyl_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/inscribed.html, cy/erthyglau/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/lgian_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, en/long-reads/inscribed.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/ltwit_1.html (404): on cy/digwyddiadau/morgan-hen.html, cy/erthyglau/inscribed.html, cy/erthyglau/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/ltwit_2.html (404): on cy/digwyddiadau/the-school-of-illtud.html, cy/erthyglau/stones.html, cy/lleoedd/llanilltud.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/ltwit_3.html (404): on cy/digwyddiadau/samson-sails-to-brittany.html, cy/erthyglau/inscribed.html, cy/erthyglau/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/marg1_1.html (404): on cy/erthyglau/stones.html, cy/erthyglau/stones.html, cy/lleoedd/margam.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/nevrn_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/lleoedd/nanhyfer.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/nevrn_2.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/lleoedd/nanhyfer.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/pbryn_1.html (404): on cy/digwyddiadau/the-peoples-of-wales.html, cy/erthyglau/inscribed.html, cy/erthyglau/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/pmch1_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/lleoedd/tymawrwybrnant.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/pmch1_3.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/lleoedd/tymawrwybrnant.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/pmch2_1.html (404): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/lleoedd/tymawrwybrnant.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/sdogm_1.html (404): on cy/digwyddiadau/victory-at-llandudoch.html, cy/erthyglau/inscribed.html, cy/erthyglau/stones.html
+- https://www.ucl.ac.uk/archaeology/cisp/database/stone/yfll1_1.html (404): on cy/digwyddiadau/sarn-helen.html, cy/erthyglau/stones.html, en/events/sarn-helen.html
+- https://www.urdd.cymru/en/peace-and-goodwill/archive-message/ (404): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/llais-dros-heddwch.html
+- https://www.urdd.cymru/en/residential-centres/llangrannog/about/history-llangrannog/ (404): on cy/digwyddiadau/llangrannog.html, cy/digwyddiadau/llangrannog.html, cy/digwyddiadau/llangrannog.html
+- https://www.visitwales.com/attraction/historic-site/dyfi-furnace-cadw-1232305 (404): on cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/lleoedd/dyfi-furnace.html, cy/lleoedd/dyfi-furnace.html
+- https://www.visitwales.com/attraction/historic-site/great-orme-mines-527987 (404): on cy/digwyddiadau/copper-from-the-great-orme.html, cy/lleoedd/orme.html, cy/lleoedd/orme.html
+
+## Plain http:// links (93)
+
+- http://NationalArchives.gov.uk/doc/open-government-licence/version/1/: on cy/castles.html, cy/picture-credits.html, cy/picture-credits.html
+- http://aleph.nkp.cz/F/?func=direct&doc_number=000084931&local_base=AUT: on cy/pobl/gillian-clarke.html, cy/pobl/gillian-clarke.html, cy/pobl/gillian-clarke.html
+- http://cardiffrfc.com/1182-2: on cy/digwyddiadau/wales-beat-the-all-blacks-again.html, en/events/wales-beat-the-all-blacks-again.html
+- http://crwydro.co.uk/boduan/?page_id=52: on cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/bryngaerau-cymru.html, en/long-reads/hillforts.html
+- http://cynonculture.co.uk/wordpress/merthyr-tydfil/lewis-lewis-merthyr-riots-1831/: on cy/erthyglau/merthyr-rising.html, cy/pobl/dic-penderyn.html, en/long-reads/merthyr-rising.html
+- http://news.bbc.co.uk/1/hi/health/4654102.stm: on cy/pobl/gwyneth-lewis.html, en/people/gwyneth-lewis.html
+- http://news.bbc.co.uk/1/hi/sci/tech/3357677.stm: on cy/pobl/martin-evans.html, cy/pobl/martin-evans.html, en/people/martin-evans.html
+- http://news.bbc.co.uk/1/hi/wales/2209563.stm: on cy/pobl/charlotte-church.html, cy/pobl/charlotte-church.html, en/people/charlotte-church.html
+- http://news.bbc.co.uk/1/hi/wales/6958502.stm: on cy/pobl/kyffin-williams.html, en/people/kyffin-williams.html
+- http://news.bbc.co.uk/1/hi/wales/north_west/5305760.stm: on cy/pobl/kyffin-williams.html, en/people/kyffin-williams.html
+- http://news.bbc.co.uk/1/hi/wales/south_west/3023368.stm: on cy/pobl/ray-gravell.html, en/people/ray-gravell.html
+- http://news.bbc.co.uk/1/hi/wales/south_west/3097415.stm: on cy/pobl/ray-gravell.html, en/people/ray-gravell.html
+- http://news.bbc.co.uk/2/hi/7489436.stm: on cy/pobl/gwen-john.html, cy/pobl/gwen-john.html, cy/pobl/gwen-john.html
+- http://news.bbc.co.uk/2/hi/uk_news/4607366.stm: on cy/pobl/ken-follett.html, en/people/ken-follett.html
+- http://news.bbc.co.uk/2/hi/uk_news/politics/3044134.stm: on cy/onthisday.html, cy/pobl/neil-kinnock.html, cy/pobl/neil-kinnock.html
+- http://news.bbc.co.uk/2/hi/uk_news/politics/7629992.stm: on cy/digwyddiadau/keir-hardie-for-merthyr.html, en/events/keir-hardie-for-merthyr.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/1780327.stm: on cy/digwyddiadau/the-mold-gold-cape.html, cy/lleoedd/mold.html, en/events/the-mold-gold-cape.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/2502845.stm: on cy/digwyddiadau/the-black-book-of-carmarthen.html, cy/digwyddiadau/the-black-book-of-carmarthen.html, cy/digwyddiadau/the-black-book-of-carmarthen.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/2847945.stm: on cy/digwyddiadau/the-tywyn-stone.html, en/events/the-tywyn-stone.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/2854567.stm: on cy/digwyddiadau/cardiff-named-capital.html, cy/digwyddiadau/cardiff-named-capital.html, cy/digwyddiadau/cardiff-named-capital.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/3043409.stm: on cy/pobl/dafydd-iwan.html, cy/pobl/dafydd-iwan.html, cy/pobl/dafydd-iwan.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/3523363.stm: on cy/digwyddiadau/owain-is-never-taken.html, cy/pobl/aneurin-bevan.html, cy/pobl/aneurin-bevan.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/3625301.stm: on cy/pobl/tommy-cooper.html, cy/pobl/tommy-cooper.html, cy/pobl/tommy-cooper.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/4300625.stm: on cy/pobl/gillian-clarke.html, en/people/gillian-clarke.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/436549.stm: on cy/pobl/gareth-edwards.html, en/people/gareth-edwards.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/4591433.stm: on cy/digwyddiadau/the-urdd-is-founded.html, cy/erthyglau/eisteddfod.html, en/events/the-urdd-is-founded.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/4653710.stm: on cy/digwyddiadau/the-miners-buy-tower.html, cy/digwyddiadau/the-miners-buy-tower.html, cy/trefi/hirwaun.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/669629.stm: on cy/pobl/tori-james.html, cy/trefi/crickhowell.html, cy/trefi/crickhowell.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/678507.stm: on cy/pobl/max-boyce.html, cy/pobl/max-boyce.html, en/people/max-boyce.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/686801.stm: on cy/chwedlau/owain.html, cy/digwyddiadau/the-pennal-letter.html, cy/digwyddiadau/the-pennal-letter.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/7200432.stm: on cy/digwyddiadau/the-miners-buy-tower.html, cy/digwyddiadau/the-miners-buy-tower.html, cy/digwyddiadau/the-miners-buy-tower.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/7260219.stm: on cy/lleoedd/caerffili.html, cy/pobl/anthony-hopkins.html, cy/pobl/tommy-cooper.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/mid_/3072269.stm: on cy/brwydrau/builth-taken.html, cy/pobl/hywel-fychan.html, cy/trefi/builth-wells.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/mid_/8285902.stm: on cy/pobl/barry-john.html, en/people/barry-john.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/north_east/4816704.stm: on cy/trefi/brymbo.html, cy/trefi/brymbo.html, en/towns/brymbo.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/north_east/6968961.stm: on cy/pobl/mike-peters.html, en/people/mike-peters.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/north_east/7210284.stm: on cy/digwyddiadau/the-ambush-at-coed-eulo.html, cy/digwyddiadau/the-ambush-at-coed-eulo.html, cy/lleoedd/ewloe.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/north_east/8364611.stm: on cy/digwyddiadau/owain-gwynedd.html, cy/lleoedd/ewloe.html, cy/trefi/flint.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/north_west/4422428.stm: on cy/digwyddiadau/llywelyn-marries-eleanor.html, cy/digwyddiadau/llywelyn-marries-eleanor.html, cy/lleoedd/garthcelyn.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/south_east/8121374.stm: on cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/south_west/4555455.stm: on cy/digwyddiadau/pembroke-dock.html, cy/digwyddiadau/pembroke-dock.html, cy/digwyddiadau/pembroke-dock.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/south_west/8309660.stm: on cy/digwyddiadau/the-carmarthen-eisteddfod.html, cy/digwyddiadau/the-carmarthen-eisteddfod.html, cy/digwyddiadau/the-first-eisteddfod.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/south_west/8674969.stm: on cy/digwyddiadau/the-great-copper-smoke-trial.html, cy/digwyddiadau/the-great-copper-smoke-trial.html, cy/erthyglau/teyrnas-y-copr.html
+- http://news.bbc.co.uk/2/hi/uk_news/wales/wales_politics/8388696.stm: on cy/pobl/carwyn-jones.html, cy/pobl/carwyn-jones.html, cy/pobl/carwyn-jones.html
+- http://news.bbc.co.uk/hi/english/newyddion/newsid_1484000/1484804.stm: on cy/pobl/mererid-hopwood.html, cy/pobl/mererid-hopwood.html, cy/pobl/mererid-hopwood.html
+- http://news.bbc.co.uk/hi/english/static/uk/wales/13130.stm: on cy/pobl/dafydd-elis-thomas.html, cy/pobl/dafydd-elis-thomas.html, cy/pobl/dafydd-elis-thomas.html
+- http://news.bbc.co.uk/local/midwales/hi/people_and_places/history/newsid_8306000/8306501.stm: on cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales.html, cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales.html, cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales.html
+- http://news.bbc.co.uk/local/northeastwales/hi/people_and_places/history/newsid_8314000/8314174.stm: on cy/digwyddiadau/the-caergwrle-bowl.html, cy/trefi/caergwrle.html, cy/trefi/caergwrle.html
+- http://news.bbc.co.uk/local/northwestwales/hi/people_and_places/history/newsid_8388000/8388149.stm: on cy/pobl/prydydd-y-moch.html, en/people/prydydd-y-moch.html
+- http://news.bbc.co.uk/local/northwestwales/hi/people_and_places/history/newsid_8867000/8867955.stm: on cy/digwyddiadau/owain-tudur-and-the-queen.html, cy/digwyddiadau/owain-tudur-and-the-queen.html, cy/digwyddiadau/owain-tudur-and-the-queen.html
+- http://news.bbc.co.uk/local/northwestwales/hi/people_and_places/history/newsid_9140000/9140324.stm: on cy/digwyddiadau/dafydd-prince-of-wales.html, cy/lleoedd/garthcelyn.html, en/events/dafydd-prince-of-wales.html
+- http://news.bbc.co.uk/local/northwestwales/hi/tv_and_radio/newsid_8467000/8467947.stm: on cy/digwyddiadau/owain-tudur-and-the-queen.html, cy/pobl/rhys-gwilym-ap-tudur.html, en/events/owain-tudur-and-the-queen.html
+- http://news.bbc.co.uk/local/southeastwales/hi/people_and_places/history/newsid_8957000/8957266.stm: on cy/pobl/w-h-davies.html, cy/pobl/w-h-davies.html, cy/pobl/w-h-davies.html
+- http://news.bbc.co.uk/local/southeastwales/hi/people_and_places/music/newsid_8543000/8543192.stm: on cy/pobl/grace-williams.html, en/people/grace-williams.html
+- http://news.bbc.co.uk/local/southeastwales/hi/tv_and_radio/newsid_7843000/7843004.stm: on cy/pobl/ruth-jones.html, cy/pobl/ruth-jones.html, cy/pobl/ruth-jones.html
+- http://news.bbc.co.uk/low/english/newyddion/newsid_1897000/1897812.stm: on cy/lleoedd/mold.html, cy/lleoedd/mold.html, en/places/mold.html
+- http://news.bbc.co.uk/onthisday/hi/dates/stories/october/2/newsid_2486000/2486483.stm: on cy/onthisday.html, cy/pobl/neil-kinnock.html, cy/pobl/neil-kinnock.html
+- http://news.bbc.co.uk/sport1/hi/football/internationals/5024788.stm: on cy/pobl/gareth-bale.html, cy/pobl/gareth-bale.html, en/people/gareth-bale.html
+- http://news.bbc.co.uk/sport1/hi/front_page/3798945.stm: on cy/pobl/mark-williams-snooker.html, en/people/mark-williams-snooker.html
+- http://news.bbc.co.uk/sport1/hi/wales/6157171.stm: on cy/pobl/gareth-bale.html, en/people/gareth-bale.html
+- http://news.bbc.co.uk/sport2/hi/boxing/6169785.stm: on cy/pobl/jimmy-wilde.html, cy/pobl/jimmy-wilde.html, cy/pobl/jimmy-wilde.html
+- http://news.bbc.co.uk/sport2/hi/boxing/6907524.stm: on cy/digwyddiadau/freddie-welsh-world-champion.html, cy/digwyddiadau/freddie-welsh-world-champion.html, cy/digwyddiadau/freddie-welsh-world-champion.html
+- http://news.bbc.co.uk/sport2/hi/boxing/9144411.stm: on cy/digwyddiadau/freddie-welsh-world-champion.html, cy/digwyddiadau/freddie-welsh-world-champion.html, en/events/freddie-welsh-world-champion.html
+- http://news.bbc.co.uk/sport2/hi/rugby_union/welsh/4922696.stm: on cy/digwyddiadau/wales-beat-the-all-blacks-again.html, cy/digwyddiadau/wales-beat-the-all-blacks-again.html, cy/digwyddiadau/wales-beat-the-all-blacks-again.html
+- http://news.bbc.co.uk/welsh/hi/newsid_3120000/newsid_3124000/3124039.stm: on cy/pobl/mererid-hopwood.html, cy/pobl/mererid-hopwood.html, cy/pobl/mererid-hopwood.html
+- http://news.bbc.co.uk/welsh/hi/newsid_3150000/newsid_3152000/3152069.stm: on cy/pobl/owain-lawgoch.html, cy/pobl/owain-lawgoch.html, cy/pobl/owain-lawgoch.html
+- http://news.bbc.co.uk/welsh/hi/newsid_5060000/newsid_5063700/5063730.stm: on cy/pobl/eileen-beasley.html, cy/pobl/eileen-beasley.html, cy/pobl/eileen-beasley.html
+- http://news.bbc.co.uk/welsh/hi/newsid_5310000/newsid_5312200/5312278.stm: on cy/digwyddiadau/the-first-welsh-medium-secondary-school.html, cy/digwyddiadau/the-first-welsh-medium-secondary-school.html, cy/digwyddiadau/welsh-for-every-child.html
+- http://news.bbc.co.uk/welsh/hi/newsid_6220000/newsid_6225400/6225433.stm: on cy/digwyddiadau/radio-comes-to-wales.html, cy/digwyddiadau/radio-cymru.html, cy/digwyddiadau/radio-cymru.html
+- http://news.bbc.co.uk/welsh/hi/newsid_8010000/newsid_8010900/8010972.stm: on cy/digwyddiadau/welsh-for-every-child.html, cy/pobl/gwyneth-lewis.html, en/events/welsh-for-every-child.html
+- http://news.bbc.co.uk/welsh/hi/newsid_8140000/newsid_8144900/8144901.stm: on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/pobl/nudd-hael.html, en/events/dafydd-ap-gwilym.html
+- http://pauldooley.com/aphuw_pages/manuscript.html: on cy/pobl/bardd-y-brenin.html, en/people/bardd-y-brenin.html
+- http://shakespeare.mit.edu/cymbeline/full.html: on cy/trefi/milford-haven.html, en/towns/milford-haven.html
+- http://socialismtoday.org/archive/41/celts41.html: on cy/pobl/simon-james.html, cy/pobl/simon-james.html, en/people/simon-james.html
+- http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/english/rhondda/tonypandy.html: on cy/lleoedd/tonypandy.html, cy/lleoedd/tonypandy.html, en/places/tonypandy.html
+- http://www.ggat.org.uk/cadw/historic_landscape/gower/english/Gower_050.htm: on cy/trefi/port-eynon.html, en/towns/port-eynon.html
+- http://www.historyofparliamentonline.org/volume/1509-1558/member/price-sir-john-15012-55: on cy/pobl/john-price.html, en/people/john-price.html
+- http://www.historyofparliamentonline.org/volume/1558-1603/member/lloyd-%28lhuyd%29-humphrey-%29-1527-68: on cy/pobl/humphrey-llwyd.html, en/people/humphrey-llwyd.html
+- http://www.historyofparliamentonline.org/volume/1604-1629/member/herbert-george-1593-1633: on cy/pobl/george-herbert.html, en/people/george-herbert.html
+- http://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631: on cy/pobl/hugh-myddelton.html, en/people/hugh-myddelton.html
+- http://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802: on cy/pobl/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html
+- http://www.kmatthews.org.uk/history/marwnad_cynddylan/dyhedd.html: on cy/testunau/cynddylan.html, cy/testunau/cynddylan.html, cy/testunau/cynddylan.html
+- http://www.llanerchpress.com/book/category/celtic-interest/4/arthur-the-britons-in-wales-and-scotland/w-f-skene/0947992235: on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- http://www.llanerchpress.com/book/category/celtic-interest/4/the-welsh-holy-greal-y-seint-greal/robert-williams/186143118X: on cy/books-and-authors-saints.html, en/books-and-authors-saints.html
+- http://www.llanerchpress.com/book/category/celtic-interest/4/two-lives-of-gildas/h-williams/0947992456: on cy/books-and-authors-saints.html, en/books-and-authors-saints.html
+- http://www.plwm.org.uk/index.php?q=mine%2Fesgair-mwyn-mine: on cy/erthyglau/arian-a-phlwm.html, en/long-reads/silver-and-lead.html
+- http://www.rhyddiaithganoloesol.caerdydd.ac.uk/: on cy/books-and-authors-online.html, cy/online-sources.html, cy/testunau/amlyn.html
+- http://www.rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-home.php?ms=Jesus111: on cy/testunau/red-awstin.html, cy/testunau/red-cronicl.html, cy/testunau/red-delw.html
+- http://www.rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-page.php?ms=Jesus111&page=271r: on cy/testunau/amlyn.html, cy/testunau/amlyn.html, en/texts/amlyn.html
+- http://www.slateroof.co.uk/Expansion_1.html: on cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/slate-roofing-the-world.html, en/long-reads/slate-roofing-the-world.html
+- http://www.waldowilliams.com/?p=198&lang=en: on cy/pobl/waldo-williams.html, en/people/waldo-williams.html
+- http://www.waldowilliams.com/?p=296: on cy/pobl/waldo-williams.html, cy/pobl/waldo-williams.html, en/people/waldo-williams.html
+- http://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_781_compressed.pdf: on cy/erthyglau/bryngaerau-cymru.html, en/long-reads/hillforts.html
+
+## Could not check (1516)
+
+These websites turned the checker away or were slow. They usually open fine in a browser, so they are not counted as broken.
+
+<details><summary>Show them</summary>
+
+- http://aleph.nkp.cz/F/?func=direct&doc_number=000084931&local_base=AUT (Remote end closed connection without response): on cy/pobl/gillian-clarke.html, cy/pobl/gillian-clarke.html, cy/pobl/gillian-clarke.html
+- http://cardiffrfc.com/1182-2 (Remote end closed connection without response): on cy/digwyddiadau/wales-beat-the-all-blacks-again.html, en/events/wales-beat-the-all-blacks-again.html
+- http://cynonculture.co.uk/wordpress/merthyr-tydfil/lewis-lewis-merthyr-riots-1831/ (Remote end closed connection without response): on cy/erthyglau/merthyr-rising.html, cy/pobl/dic-penderyn.html, en/long-reads/merthyr-rising.html
+- http://pauldooley.com/aphuw_pages/manuscript.html (Remote end closed connection without response): on cy/pobl/bardd-y-brenin.html, en/people/bardd-y-brenin.html
+- http://shakespeare.mit.edu/cymbeline/full.html (Remote end closed connection without response): on cy/trefi/milford-haven.html, en/towns/milford-haven.html
+- http://socialismtoday.org/archive/41/celts41.html (Remote end closed connection without response): on cy/pobl/simon-james.html, cy/pobl/simon-james.html, en/people/simon-james.html
+- http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/english/rhondda/tonypandy.html (Remote end closed connection without response): on cy/lleoedd/tonypandy.html, cy/lleoedd/tonypandy.html, en/places/tonypandy.html
+- http://www.historyofparliamentonline.org/volume/1509-1558/member/price-sir-john-15012-55 (401): on cy/pobl/john-price.html, en/people/john-price.html
+- http://www.historyofparliamentonline.org/volume/1558-1603/member/lloyd-%28lhuyd%29-humphrey-%29-1527-68 (401): on cy/pobl/humphrey-llwyd.html, en/people/humphrey-llwyd.html
+- http://www.historyofparliamentonline.org/volume/1604-1629/member/herbert-george-1593-1633 (401): on cy/pobl/george-herbert.html, en/people/george-herbert.html
+- http://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631 (401): on cy/pobl/hugh-myddelton.html, en/people/hugh-myddelton.html
+- http://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802 (401): on cy/pobl/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html
+- http://www.llanerchpress.com/book/category/celtic-interest/4/arthur-the-britons-in-wales-and-scotland/w-f-skene/0947992235 (Remote end closed connection without response): on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- http://www.llanerchpress.com/book/category/celtic-interest/4/the-welsh-holy-greal-y-seint-greal/robert-williams/186143118X (Remote end closed connection without response): on cy/books-and-authors-saints.html, en/books-and-authors-saints.html
+- http://www.llanerchpress.com/book/category/celtic-interest/4/two-lives-of-gildas/h-williams/0947992456 (Remote end closed connection without response): on cy/books-and-authors-saints.html, en/books-and-authors-saints.html
+- http://www.waldowilliams.com/?p=198&lang=en (Remote end closed connection without response): on cy/pobl/waldo-williams.html, en/people/waldo-williams.html
+- http://www.waldowilliams.com/?p=296 (Remote end closed connection without response): on cy/pobl/waldo-williams.html, cy/pobl/waldo-williams.html, en/people/waldo-williams.html
+- http://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_781_compressed.pdf (403): on cy/erthyglau/bryngaerau-cymru.html, en/long-reads/hillforts.html
+- https://aberystwyth.gov.uk/international-friendships/ (520): on cy/pobl/briog.html, cy/pobl/briog.html, en/people/briog.html
+- https://academic.oup.com/book/26898 (403): on index.html, cy/battles.html, cy/books-and-authors-start.html
+- https://agendabookshop.com/products/king-arthur-the-man-who-conquered-europe (403): on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- https://agendabookshop.com/products/romans-in-south-wales (403): on cy/books-and-authors-britons.html, en/books-and-authors-britons.html
+- https://agendabookshop.com/products/the-trojan-kings-of-britain-myth-or-history (403): on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- https://agor.org.uk/cwm/themes/Life/society/unions/south_wales_miners& (400): on cy/digwyddiadau/the-fed.html, cy/digwyddiadau/the-fed.html, cy/digwyddiadau/the-fed.html
+- https://american-interior.com/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gruff-rhys.html, en/people/gruff-rhys.html
+- https://amlwchhistory.co.uk/?p=1009 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/edward-hughes-kinmel.html, en/people/edward-hughes-kinmel.html
+- https://amlwchhistory.co.uk/bronze-aged-mining/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-at-parys-mountain.html, cy/digwyddiadau/copper-at-parys-mountain.html, cy/digwyddiadau/copper-at-parys-mountain.html
+- https://api.parliament.uk/historic-hansard/commons/1869/jun/07/riot-at-mold-question (429): on cy/brwydrau/the-mold-riot.html, cy/brwydrau/the-mold-riot.html, cy/brwydrau/the-mold-riot.html
+- https://api.parliament.uk/historic-hansard/commons/1881/aug/20/third-reading (429): on cy/digwyddiadau/sunday-closing-act.html, en/events/sunday-closing-act.html
+- https://api.parliament.uk/historic-hansard/commons/1881/may/04/second-reading (429): on cy/digwyddiadau/sunday-closing-act.html, cy/digwyddiadau/sunday-closing-act.html, cy/digwyddiadau/sunday-closing-act.html
+- https://api.parliament.uk/historic-hansard/commons/1903/apr/27/bethesda-industrial-dispute-1 (429): on cy/erthyglau/penrhyn-dispute.html, cy/erthyglau/penrhyn-dispute.html, cy/erthyglau/penrhyn-dispute.html
+- https://api.parliament.uk/historic-hansard/commons/1903/mar/05/the-penrhyn-quarry-dispute (429): on cy/books-and-authors-industry.html, cy/digwyddiadau/the-penrhyn-lockout.html, cy/digwyddiadau/the-penrhyn-lockout.html
+- https://api.parliament.uk/historic-hansard/commons/1904/jul/15/education-local-authority-default-bill (429): on cy/digwyddiadau/the-welsh-revolt.html, cy/digwyddiadau/the-welsh-revolt.html, cy/digwyddiadau/the-welsh-revolt.html
+- https://api.parliament.uk/historic-hansard/commons/1937/feb/23/gresford-colliery-explosion (429): on cy/digwyddiadau/gresford.html, cy/digwyddiadau/gresford.html, cy/digwyddiadau/gresford.html
+- https://api.parliament.uk/historic-hansard/commons/1940/apr/25/land-acquisition-wales (429): on cy/books-and-authors-modern.html, cy/digwyddiadau/the-letters-come-to-epynt.html, cy/erthyglau/epynt.html
+- https://api.parliament.uk/historic-hansard/written-answers/1976/jul/27/tremadog-estates-tolls (429): on cy/digwyddiadau/rebecca-rides.html, en/events/rebecca-rides.html
+- https://api.parliament.uk/historic-hansard/written-answers/1997/jul/31/aberfan (429): on cy/books-and-authors-industry.html, cy/digwyddiadau/aberfans-money-returned.html, cy/digwyddiadau/aberfans-money-returned.html
+- https://api.parliament.uk/historic-hansard/written-answers/1998/dec/10/a487 (429): on cy/digwyddiadau/rebecca-rides.html, en/events/rebecca-rides.html
+- https://api.parliament.uk/historic-hansard/written_answers/1968/nov/21/local-government-reorganisation (429): on cy/digwyddiadau/counties-with-welsh-names.html, en/events/counties-with-welsh-names.html
+- https://api.parliament.uk/uk-general-elections/elections/18137 (429): on cy/digwyddiadau/gwynfor-evans-elected.html, en/events/gwynfor-evans-elected.html
+- https://api.parliament.uk/uk-general-elections/elections/19398 (429): on cy/digwyddiadau/gwynfor-evans-elected.html, cy/pobl/gwynfor-evans.html, en/events/gwynfor-evans-elected.html
+- https://api.parliament.uk/uk-general-elections/elections/3836 (429): on cy/digwyddiadau/the-1868-election.html, cy/lleoedd/merthyr.html, cy/pobl/henry-richard.html
+- https://aps.org/publications/apsnews/201909/history.cfm (403): on cy/digwyddiadau/the-fuel-cell.html, cy/digwyddiadau/the-fuel-cell.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html
+- https://archaeologydataservice.ac.uk/archives/view/campbell_cba_2007/ (403): on cy/books-and-authors-saints.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
+- https://archaeologydataservice.ac.uk/library/browse/personDetails.xhtml?personId=2197 (403): on cy/pobl/john-collis.html, cy/pobl/john-collis.html, en/people/john-collis.html
+- https://archif.cymdeithas.cymru/what-is-cymdeithas-yr-iaith ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on index.html, cy/index.html, cy/online-sources.html
+- https://archifdy-ceredigion.org.uk/sched/cdc.ed.11.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-first-welsh-medium-state-school.html, en/events/the-first-welsh-medium-state-school.html
+- https://archiveshub.ac.uk/search/archives/3bffa815-e9eb-3062-b94d-b1299a718413 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/tinplate-at-pontypool.html, cy/digwyddiadau/tinplate-at-pontypool.html, cy/erthyglau/haearn-a-thunplat.html
+- https://archiveshub.jisc.ac.uk/data/gb386-a/48 (403): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/banc-yr-eidion-du.html
+- https://archiveshub.jisc.ac.uk/data/gb386-a/48/1 (403): on cy/erthyglau/banc-yr-eidion-du.html, cy/erthyglau/banc-yr-eidion-du.html, cy/pobl/david-jones-llandovery.html
+- https://artuk.org/discover/artists/gibson-john-17901866 (403): on cy/pobl/john-gibson.html, en/people/john-gibson.html
+- https://artuk.org/discover/artists/john-augustus-edwin-18781961 (403): on cy/pobl/augustus-john.html, en/people/augustus-john.html
+- https://artuk.org/discover/artists/john-gwen-18761939 (403): on cy/pobl/gwen-john.html, en/people/gwen-john.html
+- https://artuk.org/discover/artists/jones-david-18951974 (403): on cy/pobl/david-jones-artist.html, en/people/david-jones-artist.html
+- https://artuk.org/discover/artists/jones-thomas-17421803 (403): on cy/pobl/thomas-jones-pencerrig.html, en/people/thomas-jones-pencerrig.html
+- https://artuk.org/discover/artists/richards-ceri-giraldus-19031971 (403): on cy/pobl/ceri-richards.html, en/people/ceri-richards.html
+- https://artuk.org/discover/artists/vicari-andrew-19382016 (403): on cy/pobl/andrew-vicari.html, en/people/andrew-vicari.html
+- https://artuk.org/discover/artists/williams-kyffin-19182006 (403): on cy/pobl/kyffin-williams.html, en/people/kyffin-williams.html
+- https://artuk.org/discover/stories/the-davies-sisters-collecting-art-for-wales (403): on cy/digwyddiadau/the-university-of-wales.html, cy/pobl/gwendoline-margaret-davies.html, cy/pobl/gwendoline-margaret-davies.html
+- https://banneroftruth.org/uk/resources/articles/2012/how-many-were-ejected-in-1662/ (403): on cy/digwyddiadau/the-act-of-uniformity.html, cy/digwyddiadau/the-act-of-uniformity.html, cy/digwyddiadau/the-act-of-uniformity.html
+- https://beacons-npa.gov.uk/the-authority/press-and-news/archive/april-2023/brecon-beacons-national-park-reclaims-its-welsh-name/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/yr-enwau-cymraeg-adref.html, en/long-reads/welsh-names-return.html
+- https://beacons-npa.gov.uk/the-authority/press-and-news/archive/may-2023/statement/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/yr-enwau-cymraeg-adref.html, cy/erthyglau/yr-enwau-cymraeg-adref.html, en/long-reads/welsh-names-return.html
+- https://biblio.naturalsciences.be/associated_publications/studia-praehistorica-belgica/spb-3/spb03_029-041_green_scan_2024-04-05_nb-g-600_text.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/digwyddiadau/neanderthals-at-pontnewydd.html
+- https://blackwells.co.uk/bookshop/product/Celtic-High-Crosses-of-Wales-by-John-Sharkey/9780863814891 (403): on cy/books-and-authors-saints.html, en/books-and-authors-saints.html
+- https://botanicgarden.wales/2016/07/physicians-myddfai-revisited/ (403): on cy/chwedlau/llynyfan.html, cy/chwedlau/llynyfan.html, cy/chwedlau/llynyfan.html
+- https://botanicgarden.wales/garden-areas/wallace-garden/ (403): on cy/lleoedd/botanic.html, cy/trefi/llanarthne.html, en/places/botanic.html
+- https://buildinghistory.org/primary/gerald2.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/afanc.html, cy/digwyddiadau/geralds-journey.html, en/events/geralds-journey.html
+- https://business.senedd.wales/documents/s37411/16.02.2015%20Correspondence%20-%20Petitioner%20to%20the%20Committee.html?CT=2 (403): on cy/digwyddiadau/brutus-comes-to-the-island-of-britain.html, cy/digwyddiadau/the-war-of-1282-begins.html, cy/digwyddiadau/the-war-of-1282-begins.html
+- https://business.senedd.wales/documents/s85897/Research%20brief.html?CT=2 (403): on cy/lleoedd/cofiwch-dryweryn.html, en/places/cofiwch-dryweryn.html
+- https://business.senedd.wales/mgIssueHistoryHome.aspx?IId=10103 (403): on cy/digwyddiadau/the-future-generations-act.html, cy/digwyddiadau/the-future-generations-act.html, cy/digwyddiadau/the-future-generations-act.html
+- https://cambriancavingcouncil.org.uk/registry/CoNW/CoNW_03.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/lleoedd/pontnewydd.html, en/events/neanderthals-at-pontnewydd.html
+- https://canmore.org.uk/site/53078 (403): on cy/pobl/nudd-hael.html, en/people/nudd-hael.html
+- https://cardiffbayheritage.org.uk/en/commerce ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/cardiff-named-capital.html, cy/digwyddiadau/cardiffs-first-dock.html, cy/digwyddiadau/cardiffs-first-dock.html
+- https://cardiffrugbymuseum.org/articles/1893-triple-crown-and-triumph-cardiff-game (Remote end closed connection without response): on cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html, en/events/the-first-grand-slam.html
+- https://casgliadywerin.cymru/content/penrhyn-lockout-1900-1903 (400): on cy/digwyddiadau/the-penrhyn-lockout.html, cy/digwyddiadau/the-penrhyn-lockout.html, cy/digwyddiadau/the-penrhyn-lockout.html
+- https://casgliadywerin.cymru/content/rebecca-riots (400): on cy/brwydrau/the-rebecca-riots.html, cy/brwydrau/the-rebecca-riots.html, cy/brwydrau/the-rebecca-riots.html
+- https://casgliadywerin.cymru/items/8022 (400): on cy/digwyddiadau/the-penrhyn-lockout.html, cy/digwyddiadau/the-penrhyn-lockout.html, cy/erthyglau/penrhyn-dispute.html
+- https://casgliadywerin.cymru/items/8023 (400): on cy/digwyddiadau/the-penrhyn-lockout.html, cy/erthyglau/penrhyn-dispute.html
+- https://casgliadywerin.cymru/items/8137 (400): on cy/digwyddiadau/the-penrhyn-lockout.html, cy/digwyddiadau/the-penrhyn-lockout.html, cy/erthyglau/penrhyn-dispute.html
+- https://catalog.hathitrust.org/Record/008699327 (403): on cy/books-and-authors-lit.html, en/books-and-authors-lit.html
+- https://catalog.hathitrust.org/Record/009009805 (403): on cy/books-and-authors-industry.html, cy/pobl/william-betham.html, cy/pobl/william-betham.html
+- https://catalog.hathitrust.org/Record/100183712 (403): on cy/erthyglau/y-geiriaduron-cymraeg.html, en/long-reads/welsh-dictionaries.html
+- https://catalog.hathitrust.org/Record/102969426 (403): on cy/books-and-authors-britons.html, cy/books-and-authors-lit.html, cy/books-and-authors-saints.html
+- https://cbhc.gov.uk/ (520): on cy/index.html, cy/online-sources.html
+- https://cdn.antiquestradegazette.com/print-edition/2020/november/2469/news/gold-stater-of-king-caratacus-sets-auction-record-for-a-british-iron-age-coin (403): on cy/erthyglau/hen-ddarnau-arian.html, cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://celt.ucc.ie/published/T100001A/text106.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
+- https://celt.ucc.ie/published/T100001A/text208.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/erthyglau/hen-ogledd.html, en/long-reads/hen-ogledd.html
+- https://celt.ucc.ie/published/T100001A/text212.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/erthyglau/hen-ogledd.html, cy/pobl/dyfnwal-hen.html, cy/pobl/owain-ap-beli.html
+- https://celt.ucc.ie/published/T100001A/text426.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/brwydrau/gwaith-dydd-sul-the-sunday-battle.html, cy/brwydrau/mon-laid-waste.html, cy/brwydrau/rhodri-beats-the-vikings.html
+- https://celt.ucc.ie/published/T100001A/text440.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/erthyglau/hen-ogledd.html, cy/pobl/arthgal.html, cy/pobl/arthgal.html
+- https://celt.ucc.ie/published/T100001A/text442.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/brwydrau/mocetauc.html, cy/brwydrau/the-siege-of-alt-clut-dumbarton-rock.html, cy/brwydrau/the-siege-of-alt-clut-dumbarton-rock.html
+- https://celt.ucc.ie/published/T100001A/text447.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/brwydrau/gwaith-dydd-sul-the-sunday-battle.html, cy/brwydrau/rhodri-beats-the-vikings.html, cy/brwydrau/the-fall-of-rhodri-mawr.html
+- https://celt.ucc.ie/published/T100001A/text448.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/brwydrau/the-fall-of-rhodri-mawr.html, cy/brwydrau/the-fall-of-rhodri-mawr.html, cy/digwyddiadau/rhodri-ap-merfyn.html
+- https://celt.ucc.ie/published/T100017.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/brwydrau/maes-osfeilion.html, cy/brwydrau/maes-osfeilion.html, cy/brwydrau/maes-osfeilion.html
+- https://celt.ucc.ie/published/T302005.html ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/brenhinoedd/dyfed.html, cy/digwyddiadau/the-deisi-in-dyfed.html, cy/digwyddiadau/the-deisi-in-dyfed.html
+- https://chaucer.lib.utsa.edu/items/show/269108 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/llyfrau/peniarth.html, en/books/peniarth.html
+- https://classics.mit.edu/Tacitus/annals.8.xii.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/agricola-and-mon.html, cy/brwydrau/caradogs-last-stand.html, cy/brwydrau/caradogs-last-stand.html
+- https://classics.mit.edu/Tacitus/annals.mb.txt ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/the-attack-on-ynys-mon.html, cy/brwydrau/the-attack-on-ynys-mon.html, cy/brwydrau/the-attack-on-ynys-mon.html
+- https://codecs.vanhamel.nl/Bartrum_(Peter_C.) ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/thirteen-treasures.html, en/long-reads/thirteen-treasures.html
+- https://codecs.vanhamel.nl/Canu_Urien ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/urien-besieges-lindisfarne.html, cy/pobl/llywarch-hen.html, cy/pobl/urien-rheged.html
+- https://codecs.vanhamel.nl/Cetei:Documents/1645268926 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/testunau/caledfwlch.html, en/texts/caledfwlch.html
+- https://codecs.vanhamel.nl/Huws_1988 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/llyfrau/laws.html, cy/testunau/leges-wallicae.html, en/books/laws.html
+- https://codecs.vanhamel.nl/Oxford,_Jesus_College,_MS_119 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-synod-at-llanddewi-brefi.html, cy/llyfrau/llyfr-ancr.html, cy/testunau/prester.html
+- https://coflein.gov.uk/cy/safle/16305/ (429): on cy/erthyglau/neuaddau-r-uchelwyr.html, cy/erthyglau/neuaddau-r-uchelwyr.html, cy/erthyglau/neuaddau-r-uchelwyr.html
+- https://coflein.gov.uk/cy/safle/16754/ (429): on cy/erthyglau/plastai.html, cy/erthyglau/plastai.html, cy/erthyglau/plastai.html
+- https://coflein.gov.uk/cy/safle/20853/ (429): on cy/erthyglau/tai-teras.html, cy/erthyglau/tai-teras.html, cy/erthyglau/tai-teras.html
+- https://coflein.gov.uk/cy/safle/25784/ (429): on cy/erthyglau/y-ty-hir.html, cy/erthyglau/y-ty-hir.html, cy/erthyglau/y-ty-hir.html
+- https://coflein.gov.uk/cy/safle/270847 (429): on cy/digwyddiadau/llywelyn-marries-siwan.html
+- https://coflein.gov.uk/cy/safle/27306/ (429): on cy/erthyglau/y-ty-hir.html
+- https://coflein.gov.uk/cy/safle/301421/ (429): on cy/erthyglau/neuaddau-r-uchelwyr.html, cy/erthyglau/y-ty-hir.html, cy/erthyglau/y-ty-hir.html
+- https://coflein.gov.uk/cy/safle/303046 (429): on cy/digwyddiadau/dafydd-fights-on.html, cy/digwyddiadau/llywelyn-wins-at-aberconwy.html, cy/lleoedd/dolwyddelan.html
+- https://coflein.gov.uk/cy/safle/309171 (429): on cy/lleoedd/garthcelyn.html, cy/lleoedd/garthcelyn.html, cy/lleoedd/garthcelyn.html
+- https://coflein.gov.uk/cy/safle/45109/ (429): on cy/erthyglau/neuaddau-r-uchelwyr.html, cy/erthyglau/neuaddau-r-uchelwyr.html, cy/erthyglau/neuaddau-r-uchelwyr.html
+- https://coflein.gov.uk/cy/safle/81107/ (429): on cy/erthyglau/y-ty-hir.html, cy/erthyglau/y-ty-hir.html
+- https://coflein.gov.uk/cy/site/307215 (429): on cy/digwyddiadau/epynt-remembered-85-years-on.html, cy/digwyddiadau/the-clearing-of-epynt.html, cy/digwyddiadau/the-clearing-of-epynt.html
+- https://coflein.gov.uk/cy/site/406088 (429): on cy/pobl/cadwallon-lawhir.html
+- https://coflein.gov.uk/en/site/14069/ (429): on cy/trefi/mountain-ash.html, en/towns/mountain-ash.html
+- https://coflein.gov.uk/en/site/145757 (429): on cy/digwyddiadau/statute-of-rhuddlan.html, cy/lleoedd/chirk.html, cy/lleoedd/chirk.html
+- https://coflein.gov.uk/en/site/15607 (429): on cy/digwyddiadau/caer-gybi.html, cy/digwyddiadau/caer-gybi.html, cy/digwyddiadau/wales-accepts-the-roman-easter.html
+- https://coflein.gov.uk/en/site/15919 (429): on cy/lleoedd/beaumaris.html, en/places/beaumaris.html
+- https://coflein.gov.uk/en/site/16305 (429): on cy/digwyddiadau/silex-scintillans.html, cy/lleoedd/tretower.html, cy/lleoedd/tretower.html
+- https://coflein.gov.uk/en/site/16305/ (429): on en/long-reads/hall-houses.html, en/long-reads/hall-houses.html, en/long-reads/hall-houses.html
+- https://coflein.gov.uk/en/site/163422/ (429): on en/long-reads/old-churches.html, en/long-reads/old-churches.html, en/long-reads/old-churches.html
+- https://coflein.gov.uk/en/site/165274 (429): on cy/chwedlau/macsen.html, cy/digwyddiadau/lhuyd-shows-welsh-has-sister-tongues.html, cy/digwyddiadau/macsen-wledig.html
+- https://coflein.gov.uk/en/site/16687 (429): on cy/lleoedd/penrhyn.html, cy/lleoedd/penrhyn.html, cy/lleoedd/penrhyn.html
+- https://coflein.gov.uk/en/site/16699 (429): on cy/digwyddiadau/fire-at-penyberth.html, en/events/fire-at-penyberth.html, en/events/fire-at-penyberth.html
+- https://coflein.gov.uk/en/site/16754/ (429): on en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html
+- https://coflein.gov.uk/en/site/16919 (429): on cy/trefi/llanrwst.html, en/towns/llanrwst.html
+- https://coflein.gov.uk/en/site/16966 (429): on cy/digwyddiadau/the-welsh-bible.html, cy/lleoedd/tymawrwybrnant.html, cy/lleoedd/tymawrwybrnant.html
+- https://coflein.gov.uk/en/site/17122 (429): on cy/digwyddiadau/under-milk-wood.html, cy/lleoedd/talacharn.html, en/events/under-milk-wood.html
+- https://coflein.gov.uk/en/site/18327 (429): on cy/digwyddiadau/natural-selection.html, en/events/natural-selection.html
+- https://coflein.gov.uk/en/site/18638/ (429): on cy/lleoedd/caerffili.html, cy/trefi/caerphilly.html, en/places/caerffili.html
+- https://coflein.gov.uk/en/site/19363 (429): on cy/trefi/morriston.html, cy/trefi/morriston.html, cy/trefi/morriston.html
+- https://coflein.gov.uk/en/site/20853/ (429): on en/long-reads/terraces.html, en/long-reads/terraces.html, en/long-reads/terraces.html
+- https://coflein.gov.uk/en/site/209 (429): on cy/digwyddiadau/conwy-taken-on-good-friday.html, cy/lleoedd/penmynydd.html, cy/pobl/rhys-gwilym-ap-tudur.html
+- https://coflein.gov.uk/en/site/21633 (429): on cy/brwydrau/the-raids-on-st-davids.html, cy/digwyddiadau/the-bishops-palace-at-st-davids.html, cy/digwyddiadau/the-bishops-palace-at-st-davids.html
+- https://coflein.gov.uk/en/site/220997/ (429): on cy/brwydrau/craig-y-dorth.html, cy/trefi/trellech.html, cy/trefi/trellech.html
+- https://coflein.gov.uk/en/site/221159/ (429): on cy/trefi/trellech.html, cy/trefi/trellech.html, en/towns/trellech.html
+- https://coflein.gov.uk/en/site/22328 (429): on cy/lleoedd/penfro.html, en/places/penfro.html
+- https://coflein.gov.uk/en/site/223676 (429): on cy/lleoedd/bigpit.html, cy/lleoedd/bigpit.html, en/places/bigpit.html
+- https://coflein.gov.uk/en/site/23235 (429): on cy/trefi/porthmadog.html, en/towns/porthmadog.html
+- https://coflein.gov.uk/en/site/232778/ (429): on cy/digwyddiadau/cyfarthfa.html, en/events/cyfarthfa.html
+- https://coflein.gov.uk/en/site/23293 (429): on cy/digwyddiadau/national-library-and-museum.html, cy/digwyddiadau/national-library-and-museum.html, cy/digwyddiadau/national-library-and-museum.html
+- https://coflein.gov.uk/en/site/23293/ (429): on cy/trefi/aberystwyth.html, en/towns/aberystwyth.html
+- https://coflein.gov.uk/en/site/23393/ (429): on cy/trefi/rhosllannerchrugog.html, cy/trefi/rhosllannerchrugog.html, cy/trefi/rhosllannerchrugog.html
+- https://coflein.gov.uk/en/site/23741 (429): on cy/trefi/crickhowell.html, en/towns/crickhowell.html
+- https://coflein.gov.uk/en/site/23989 (429): on cy/digwyddiadau/pontcysyllte-opens.html, en/events/pontcysyllte-opens.html
+- https://coflein.gov.uk/en/site/240470/ (429): on cy/trefi/y-felinheli.html, en/towns/y-felinheli.html
+- https://coflein.gov.uk/en/site/240476 (429): on cy/brwydrau/aberconwy.html, cy/digwyddiadau/the-menai-bridge.html, cy/lleoedd/menai.html
+- https://coflein.gov.uk/en/site/24145 (429): on cy/pobl/freddie-welsh.html, cy/pobl/phil-campbell.html, cy/pobl/william-edwards.html
+- https://coflein.gov.uk/en/site/242006 (429): on en/events/epynt-remembered-85-years-on.html, en/events/the-letters-come-to-epynt.html, en/long-reads/epynt.html
+- https://coflein.gov.uk/en/site/25784/ (429): on en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html
+- https://coflein.gov.uk/en/site/268069 (429): on cy/trefi/newport-pembrokeshire.html, cy/trefi/newport-pembrokeshire.html, cy/trefi/newport-pembrokeshire.html
+- https://coflein.gov.uk/en/site/268142 (429): on cy/trefi/bodelwyddan.html, en/towns/bodelwyddan.html
+- https://coflein.gov.uk/en/site/268441 (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/ffyrdd-y-porthmyn.html
+- https://coflein.gov.uk/en/site/26957 (429): on cy/lleoedd/chirk.html, en/places/chirk.html
+- https://coflein.gov.uk/en/site/270847/ (429): on en/events/llywelyn-marries-siwan.html
+- https://coflein.gov.uk/en/site/271 (429): on cy/brwydrau/llanbadarn-laid-waste.html, cy/digwyddiadau/padarn-at-llanbadarn-fawr.html, cy/digwyddiadau/padarn-at-llanbadarn-fawr.html
+- https://coflein.gov.uk/en/site/27130 (429): on cy/lleoedd/erddig.html, cy/lleoedd/erddig.html, cy/lleoedd/erddig.html
+- https://coflein.gov.uk/en/site/27306/ (429): on en/long-reads/welsh-longhouse.html
+- https://coflein.gov.uk/en/site/27500 (429): on cy/lleoedd/tymawr.html, en/places/tymawr.html
+- https://coflein.gov.uk/en/site/27555 (429): on cy/trefi/ruthin.html, en/towns/ruthin.html
+- https://coflein.gov.uk/en/site/275659 (429): on cy/erthyglau/leys.html, en/long-reads/leys.html
+- https://coflein.gov.uk/en/site/275721 (429): on cy/erthyglau/inscribed.html, cy/erthyglau/stones.html, cy/trefi/aberdaron.html
+- https://coflein.gov.uk/en/site/275773 (429): on cy/lleoedd/erddig.html, cy/lleoedd/offasdyke.html, cy/lleoedd/offasdyke.html
+- https://coflein.gov.uk/en/site/275868 (429): on cy/digwyddiadau/cyfarthfa.html, cy/digwyddiadau/cyfarthfa.html, cy/erthyglau/haearn-a-thunplat.html
+- https://coflein.gov.uk/en/site/29858 (429): on cy/digwyddiadau/statute-of-rhuddlan.html, cy/lleoedd/powis.html, cy/lleoedd/powis.html
+- https://coflein.gov.uk/en/site/29858/ (429): on cy/lleoedd/powis.html, cy/lleoedd/powis.html, cy/lleoedd/powis.html
+- https://coflein.gov.uk/en/site/300180/ (429): on cy/lleoedd/brynceliddu.html, en/places/brynceliddu.html
+- https://coflein.gov.uk/en/site/300212/ (429): on cy/trefi/shotton.html, cy/trefi/shotton.html, cy/trefi/shotton.html
+- https://coflein.gov.uk/en/site/300251 (429): on cy/lleoedd/paviland.html, cy/lleoedd/paviland.html, cy/lleoedd/paviland.html
+- https://coflein.gov.uk/en/site/300317 (429): on cy/brwydrau/nevern-castle-taken.html, cy/brwydrau/nevern-castle-taken.html, cy/lleoedd/nanhyfer.html
+- https://coflein.gov.uk/en/site/300392 (429): on cy/brwydrau/dolforwyn.html, cy/brwydrau/dolforwyn.html, cy/brwydrau/dolforwyn.html
+- https://coflein.gov.uk/en/site/300423/ (429): on cy/digwyddiadau/the-bluestones-of-preseli.html, cy/erthyglau/meini-ar-haul.html, en/events/the-bluestones-of-preseli.html
+- https://coflein.gov.uk/en/site/300518 (429): on cy/llysoedd/glyndyfrdwy.html, en/courts/glyndyfrdwy.html, en/courts/glyndyfrdwy.html
+- https://coflein.gov.uk/en/site/30097/ (429): on cy/trefi/milford-haven.html, en/towns/milford-haven.html
+- https://coflein.gov.uk/en/site/301165 (429): on cy/trefi/clydach.html, cy/trefi/clydach.html, cy/trefi/clydach.html
+- https://coflein.gov.uk/en/site/301314 (429): on cy/pobl/iestyn-ap-gwrgant.html, cy/trefi/dinas-powys.html, cy/trefi/dinas-powys.html
+- https://coflein.gov.uk/en/site/301348 (429): on cy/digwyddiadau/patrick-taken-by-irish-raiders.html, cy/digwyddiadau/patrick-taken-by-irish-raiders.html, cy/erthyglau/cymru-yn-erbyn-rhufain.html
+- https://coflein.gov.uk/en/site/301356 (429): on cy/erthyglau/cymru-yn-erbyn-rhufain.html, cy/lleoedd/llanilltud.html, cy/trefi/llantwit-major.html
+- https://coflein.gov.uk/en/site/301359/ (429): on cy/erthyglau/stones.html, cy/lleoedd/margam.html, cy/lleoedd/margam.html
+- https://coflein.gov.uk/en/site/301421/ (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/y-ty-hir.html
+- https://coflein.gov.uk/en/site/301695 (429): on cy/chwedlau/tylwyth.html, en/legends/tylwyth.html
+- https://coflein.gov.uk/en/site/301795/ (429): on cy/digwyddiadau/harlech-and-aberystwyth.html, cy/digwyddiadau/harlech-and-aberystwyth.html, en/events/harlech-and-aberystwyth.html
+- https://coflein.gov.uk/en/site/301814/ (429): on cy/lleoedd/henllan-chapel.html, cy/lleoedd/henllan-chapel.html, cy/lleoedd/henllan-chapel.html
+- https://coflein.gov.uk/en/site/301847 (429): on cy/lleoedd/kidwelly.html, cy/trefi/kidwelly.html, en/places/kidwelly.html
+- https://coflein.gov.uk/en/site/302689/ (429): on cy/brwydrau/tywyn-raided.html, cy/pobl/cadfan.html, cy/trefi/tywyn.html
+- https://coflein.gov.uk/en/site/302689/details/cadfan-stone-st-cadfans-church-tywyn (429): on cy/digwyddiadau/the-tywyn-stone.html, cy/digwyddiadau/the-tywyn-stone.html, cy/digwyddiadau/the-tywyn-stone.html
+- https://coflein.gov.uk/en/site/302734 (429): on cy/trefi/beddgelert.html, en/towns/beddgelert.html
+- https://coflein.gov.uk/en/site/302869 (429): on cy/digwyddiadau/bryn-cader-faner.html, cy/digwyddiadau/bryn-cader-faner.html, cy/digwyddiadau/bryn-cader-faner.html
+- https://coflein.gov.uk/en/site/303046 (429): on cy/llysoedd/dolwyddelan.html, en/courts/dolwyddelan.html, en/courts/dolwyddelan.html
+- https://coflein.gov.uk/en/site/303129 (429): on cy/lleoedd/conwy.html, cy/trefi/conwy.html, en/places/conwy.html
+- https://coflein.gov.uk/en/site/303453 (429): on cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/bryngaerau-cymru.html, en/long-reads/hillforts.html
+- https://coflein.gov.uk/en/site/303530 (429): on cy/erthyglau/cymru-yn-erbyn-rhufain.html, cy/erthyglau/cymru-yn-erbyn-rhufain.html, cy/trefi/llanddewi-brefi.html
+- https://coflein.gov.uk/en/site/303679/ (429): on cy/brwydrau/mynydd-hyddgen.html, cy/digwyddiadau/victory-at-hyddgen.html, cy/lleoedd/machynlleth.html
+- https://coflein.gov.uk/en/site/303957 (429): on cy/digwyddiadau/owain-sweeps-the-south.html, cy/erthyglau/cymru-yn-erbyn-rhufain.html, cy/lleoedd/moridunum.html
+- https://coflein.gov.uk/en/site/304392 (429): on cy/lleoedd/nanhyfer.html, cy/lleoedd/nanhyfer.html, en/places/nanhyfer.html
+- https://coflein.gov.uk/en/site/305611 (429): on cy/pobl/helena.html, en/people/helena.html
+- https://coflein.gov.uk/en/site/306352/ (429): on cy/brwydrau/bryn-glas-pilleth.html, cy/brwydrau/bryn-glas-pilleth.html, cy/brwydrau/bryn-glas-pilleth.html
+- https://coflein.gov.uk/en/site/306405 (429): on en/battles/montgomery-castle-taken.html, en/battles/montgomery-castle-taken.html, en/battles/the-first-norman-raids.html
+- https://coflein.gov.uk/en/site/306480 (429): on cy/pobl/bertrand-russell.html, cy/trefi/trellech.html, cy/trefi/trellech.html
+- https://coflein.gov.uk/en/site/306722 (429): on cy/digwyddiadau/rome-meets-the-deceangli.html, cy/trefi/prestatyn.html, cy/trefi/prestatyn.html
+- https://coflein.gov.uk/en/site/306778 (429): on cy/digwyddiadau/bleddyn-ap-cynfyn.html, cy/digwyddiadau/bleddyn-ap-cynfyn.html, cy/digwyddiadau/rhodri-gains-powys.html
+- https://coflein.gov.uk/en/site/306829 (429): on cy/llysoedd/glyndyfrdwy.html, en/courts/glyndyfrdwy.html, en/courts/glyndyfrdwy.html
+- https://coflein.gov.uk/en/site/306904/ (429): on cy/llys-rhosyr.html, cy/llys-rhosyr.html, cy/llys-rhosyr.html
+- https://coflein.gov.uk/en/site/307064 (429): on cy/digwyddiadau/statute-of-rhuddlan.html, cy/lleoedd/dinasbran.html, cy/lleoedd/dinasbran.html
+- https://coflein.gov.uk/en/site/307122 (429): on cy/trefi/llantwit-major.html, en/towns/llantwit-major.html
+- https://coflein.gov.uk/en/site/307124 (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/the-clearing-of-epynt.html
+- https://coflein.gov.uk/en/site/307144 (429): on cy/lleoedd/erddig.html, en/places/erddig.html
+- https://coflein.gov.uk/en/site/307215 (429): on en/events/epynt-remembered-85-years-on.html, en/events/the-clearing-of-epynt.html, en/events/the-clearing-of-epynt.html
+- https://coflein.gov.uk/en/site/309039 (429): on cy/brwydrau/fishguard-the-last-invasion.html, cy/digwyddiadau/the-last-invasion-of-britain.html, cy/digwyddiadau/the-last-invasion-of-britain.html
+- https://coflein.gov.uk/en/site/309171 (429): on cy/llysoedd/aber.html, en/courts/aber.html, en/courts/aber.html
+- https://coflein.gov.uk/en/site/309558 (429): on cy/trefi/goodwick.html, cy/trefi/goodwick.html, cy/trefi/goodwick.html
+- https://coflein.gov.uk/en/site/310254 (429): on en/events/the-royal-charter-storm.html, en/people/caw-o-brydyn.html, en/people/caw-o-brydyn.html
+- https://coflein.gov.uk/en/site/31766 (429): on cy/digwyddiadau/the-coal-exchange-opens.html, cy/digwyddiadau/the-first-million-pound-cheque.html, en/events/the-coal-exchange-opens.html
+- https://coflein.gov.uk/en/site/31802/details/island-farm-camp-bridgend (429): on cy/erthyglau/y-ffrynt-cartref.html, en/long-reads/home-front-wales.html
+- https://coflein.gov.uk/en/site/31812 (429): on cy/trefi/llantwit-major.html, en/towns/llantwit-major.html
+- https://coflein.gov.uk/en/site/31920 (429): on cy/brwydrau/st-fagans.html, cy/digwyddiadau/battle-of-st-fagans.html, cy/digwyddiadau/battle-of-st-fagans.html
+- https://coflein.gov.uk/en/site/32173/ (429): on cy/lleoedd/penmon.html, en/places/penmon.html
+- https://coflein.gov.uk/en/site/32283 (429): on cy/pobl/cadwallon-lawhir.html, en/people/cadwallon-lawhir.html
+- https://coflein.gov.uk/en/site/32354/ (429): on cy/lleoedd/stfagans.html, en/places/stfagans.html
+- https://coflein.gov.uk/en/site/32562 (429): on cy/lleoedd/cilmeri.html, cy/trefi/builth-wells.html, cy/trefi/builth-wells.html
+- https://coflein.gov.uk/en/site/32811 (429): on cy/trefi/nelson.html, cy/trefi/nelson.html, en/towns/nelson.html
+- https://coflein.gov.uk/en/site/32986 (429): on cy/brwydrau/aberffraw-laid-waste.html, cy/brwydrau/aberffraw-laid-waste.html, cy/brwydrau/aberffraw-laid-waste.html
+- https://coflein.gov.uk/en/site/32990 (429): on cy/digwyddiadau/caer-gybi.html, en/events/caer-gybi.html
+- https://coflein.gov.uk/en/site/32992/ (429): on cy/digwyddiadau/the-castles-become-world-heritage.html, cy/lleoedd/beaumaris.html, cy/lleoedd/llysrhosyr.html
+- https://coflein.gov.uk/en/site/33 (429): on cy/digwyddiadau/a-fort-at-cardiff.html, en/events/a-fort-at-cardiff.html
+- https://coflein.gov.uk/en/site/33003 (429): on cy/digwyddiadau/deiniol-at-bangor.html, cy/digwyddiadau/deiniol-at-bangor.html, cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd.html
+- https://coflein.gov.uk/en/site/33003/ (429): on cy/trefi/bangor.html, cy/trefi/bangor.html, cy/trefi/bangor.html
+- https://coflein.gov.uk/en/site/33007/ (429): on cy/trefi/betws-y-coed.html, cy/trefi/betws-y-coed.html, cy/trefi/betws-y-coed.html
+- https://coflein.gov.uk/en/site/33018 (429): on cy/pobl/billy-hughes.html, cy/pobl/billy-hughes.html, cy/pobl/neville-southall.html
+- https://coflein.gov.uk/en/site/33044 (429): on cy/brwydrau/the-raids-on-ceredigion.html, cy/digwyddiadau/the-synod-at-llanddewi-brefi.html, cy/digwyddiadau/the-synod-at-llanddewi-brefi.html
+- https://coflein.gov.uk/en/site/33058 (429): on cy/brwydrau/owain-takes-carmarthen.html, cy/brwydrau/the-siege-of-carmarthen-and-the-bridge-on-the-tywi.html, cy/digwyddiadau/owain-sweeps-the-south.html
+- https://coflein.gov.uk/en/site/33125/ (429): on cy/brwydrau/stalling-down-bryn-owain.html, cy/trefi/cowbridge.html, cy/trefi/cowbridge.html
+- https://coflein.gov.uk/en/site/33126 (429): on cy/lleoedd/lavernock.html, cy/lleoedd/lavernock.html, en/places/lavernock.html
+- https://coflein.gov.uk/en/site/33130/ (429): on cy/trefi/aberdare.html, cy/trefi/aberdare.html, en/towns/aberdare.html
+- https://coflein.gov.uk/en/site/33136 (429): on cy/digwyddiadau/cyfarthfa.html, cy/digwyddiadau/dowlais-biggest-in-the-world.html, cy/digwyddiadau/iron-at-merthyr.html
+- https://coflein.gov.uk/en/site/33166 (429): on cy/digwyddiadau/caerwent-town-of-the-silures.html, cy/digwyddiadau/the-council-of-the-silures.html, en/events/caerwent-town-of-the-silures.html
+- https://coflein.gov.uk/en/site/33177 (429): on cy/brwydrau/craig-y-dorth.html, cy/pobl/bertrand-russell.html, cy/trefi/trellech.html
+- https://coflein.gov.uk/en/site/33185/ (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/llanwddyn-drowned-for-liverpool.html
+- https://coflein.gov.uk/en/site/33188 (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/brwydrau/llanidloes.html
+- https://coflein.gov.uk/en/site/33204 (429): on cy/digwyddiadau/pembroke-dock.html, en/events/pembroke-dock.html
+- https://coflein.gov.uk/en/site/33298 (429): on cy/digwyddiadau/tinopolis.html, cy/digwyddiadau/tinopolis.html, cy/pobl/phil-bennett.html
+- https://coflein.gov.uk/en/site/33600/details/llanreath-oil-fuel-depot-pembroke-dock (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/blits-cymru.html
+- https://coflein.gov.uk/en/site/34085 (429): on cy/erthyglau/haearn-a-thunplat.html, cy/lleoedd/dowlais-ironworks.html, cy/lleoedd/dowlais-ironworks.html
+- https://coflein.gov.uk/en/site/34094 (429): on cy/lleoedd/waterfront-museum.html, cy/trefi/swansea.html, en/places/waterfront-museum.html
+- https://coflein.gov.uk/en/site/34094/ (429): on cy/digwyddiadau/the-first-copper-works-at-swansea.html, cy/digwyddiadau/the-first-copper-works-at-swansea.html, cy/digwyddiadau/the-first-copper-works-at-swansea.html
+- https://coflein.gov.uk/en/site/34159 (429): on cy/pobl/billy-hughes.html, cy/pobl/neville-southall.html, cy/trefi/llandudno.html
+- https://coflein.gov.uk/en/site/34232 (429): on cy/trefi/rhyl.html, cy/trefi/rhyl.html, en/towns/rhyl.html
+- https://coflein.gov.uk/en/site/34242/ (429): on cy/digwyddiadau/cardiffs-first-dock.html, cy/digwyddiadau/the-first-million-pound-cheque.html, en/events/cardiffs-first-dock.html
+- https://coflein.gov.uk/en/site/34257/ (429): on cy/digwyddiadau/cardiffs-first-dock.html, cy/digwyddiadau/the-first-million-pound-cheque.html, cy/trefi/cardiff.html
+- https://coflein.gov.uk/en/site/34268 (429): on cy/pobl/bonnie-tyler.html, cy/trefi/mumbles.html, cy/trefi/mumbles.html
+- https://coflein.gov.uk/en/site/34279/ (429): on cy/digwyddiadau/cardiffs-first-dock.html, cy/digwyddiadau/the-first-million-pound-cheque.html, en/events/cardiffs-first-dock.html
+- https://coflein.gov.uk/en/site/34376 (429): on cy/trefi/clydach.html, cy/trefi/clydach.html, cy/trefi/clydach.html
+- https://coflein.gov.uk/en/site/34425 (429): on cy/digwyddiadau/cardiffs-first-dock.html, cy/digwyddiadau/cardiffs-first-dock.html, cy/digwyddiadau/the-glamorganshire-canal-opens.html
+- https://coflein.gov.uk/en/site/34609/ (429): on cy/trefi/milford-haven.html, cy/trefi/milford-haven.html, en/towns/milford-haven.html
+- https://coflein.gov.uk/en/site/34611/ (429): on cy/pobl/bill-frost.html, cy/pobl/bill-frost.html, cy/trefi/saundersfoot.html
+- https://coflein.gov.uk/en/site/34614 (429): on cy/digwyddiadau/the-britannia-bridge.html, cy/digwyddiadau/the-britannia-bridge.html, cy/digwyddiadau/the-britannia-bridge.html
+- https://coflein.gov.uk/en/site/34660 (429): on cy/digwyddiadau/the-ffestiniog-railway-carries-passengers.html, cy/digwyddiadau/the-ffestiniog-railway-carries-passengers.html, cy/digwyddiadau/the-ffestiniog-railway-carries-passengers.html
+- https://coflein.gov.uk/en/site/34727 (429): on cy/trefi/llanybydder.html, cy/trefi/llanybydder.html, en/towns/llanybydder.html
+- https://coflein.gov.uk/en/site/34832 (429): on cy/digwyddiadau/the-mumbles-railway.html, cy/digwyddiadau/the-mumbles-railway.html, cy/digwyddiadau/the-mumbles-railway.html
+- https://coflein.gov.uk/en/site/34861 (429): on en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html
+- https://coflein.gov.uk/en/site/34876 (429): on en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html
+- https://coflein.gov.uk/en/site/34918 (429): on cy/lleoedd/cymer.html, cy/trefi/barmouth.html, cy/trefi/barmouth.html
+- https://coflein.gov.uk/en/site/34959 (429): on cy/trefi/crumlin.html, cy/trefi/crumlin.html, en/towns/crumlin.html
+- https://coflein.gov.uk/en/site/35649 (429): on cy/lleoedd/basingwerk.html, en/places/basingwerk.html
+- https://coflein.gov.uk/en/site/359/ (429): on cy/digwyddiadau/tintern-abbey.html, cy/digwyddiadau/tintern-abbey.html, cy/digwyddiadau/tintern-abbey.html
+- https://coflein.gov.uk/en/site/36160/ (429): on en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html
+- https://coflein.gov.uk/en/site/36702 (429): on en/people/terry-matthews.html, en/people/terry-matthews.html
+- https://coflein.gov.uk/en/site/37514/ (429): on cy/trefi/port-eynon.html, en/towns/port-eynon.html
+- https://coflein.gov.uk/en/site/400455 (429): on cy/trefi/llanfyllin.html, cy/trefi/llanfyllin.html, cy/trefi/llanfyllin.html
+- https://coflein.gov.uk/en/site/400479 (429): on cy/erthyglau/leys.html, en/long-reads/leys.html
+- https://coflein.gov.uk/en/site/401126 (429): on cy/llysoedd/aberffraw.html, en/courts/aberffraw.html, en/courts/aberffraw.html
+- https://coflein.gov.uk/en/site/401385 (429): on cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/slate-roofing-the-world.html
+- https://coflein.gov.uk/en/site/401811 (429): on cy/pobl/tudwal.html, en/people/tudwal.html
+- https://coflein.gov.uk/en/site/40230 (429): on cy/lleoedd/carewcross.html, cy/trefi/carew.html, cy/trefi/carew.html
+- https://coflein.gov.uk/en/site/402310/ (429): on cy/brwydrau/mynydd-hyddgen.html, cy/brwydrau/mynydd-hyddgen.html, cy/brwydrau/mynydd-hyddgen.html
+- https://coflein.gov.uk/en/site/402322 (429): on cy/digwyddiadau/victory-at-bryn-derwin.html, cy/digwyddiadau/victory-at-bryn-derwin.html, en/events/victory-at-bryn-derwin.html
+- https://coflein.gov.uk/en/site/402323/ (429): on cy/brwydrau/crug-mawr.html, cy/digwyddiadau/gwenllian-and-the-great-revolt.html, cy/digwyddiadau/victory-at-crug-mawr.html
+- https://coflein.gov.uk/en/site/402324 (429): on cy/digwyddiadau/gruffudd-ap-rhys-comes-home.html, cy/digwyddiadau/gwenllian-and-the-great-revolt.html, cy/digwyddiadau/gwenllian-and-the-great-revolt.html
+- https://coflein.gov.uk/en/site/402324/ (429): on cy/digwyddiadau/gwenllian-and-the-great-revolt.html, cy/digwyddiadau/gwenllian-and-the-great-revolt.html, cy/digwyddiadau/gwenllian-and-the-great-revolt.html
+- https://coflein.gov.uk/en/site/402325 (429): on cy/digwyddiadau/the-ambush-at-coed-eulo.html, cy/digwyddiadau/the-ambush-at-coed-eulo.html, cy/lleoedd/basingwerk.html
+- https://coflein.gov.uk/en/site/402326/details/painscastlecastell-paen-site-of-battle (429): on cy/pobl/gwenwynwyn.html, en/people/gwenwynwyn.html
+- https://coflein.gov.uk/en/site/402570 (429): on cy/chwedlau/afanc.html, cy/chwedlau/afanc.html, cy/chwedlau/afanc.html
+- https://coflein.gov.uk/en/site/403307 (429): on cy/trefi/porthcawl.html, cy/trefi/porthcawl.html, en/towns/porthcawl.html
+- https://coflein.gov.uk/en/site/403400/ (429): on cy/brwydrau/buttington.html, cy/brwydrau/buttington.html, cy/brwydrau/buttington.html
+- https://coflein.gov.uk/en/site/403405 (429): on cy/digwyddiadau/victory-at-rhyd-y-groes.html, cy/digwyddiadau/victory-at-rhyd-y-groes.html, cy/digwyddiadau/victory-at-rhyd-y-groes.html
+- https://coflein.gov.uk/en/site/403411 (429): on cy/digwyddiadau/death-at-cilmeri.html, cy/digwyddiadau/death-at-cilmeri.html, en/events/death-at-cilmeri.html
+- https://coflein.gov.uk/en/site/403411/ (429): on en/events/death-at-cilmeri.html, en/events/death-at-cilmeri.html, en/events/death-at-cilmeri.html
+- https://coflein.gov.uk/en/site/403416/ (429): on cy/brwydrau/maes-moydog.html, cy/brwydrau/maes-moydog.html, cy/digwyddiadau/madog-ap-llywelyns-revolt.html
+- https://coflein.gov.uk/en/site/403587 (429): on cy/digwyddiadau/victory-at-cadfan.html, cy/digwyddiadau/victory-at-cadfan.html, cy/digwyddiadau/victory-at-cadfan.html
+- https://coflein.gov.uk/en/site/404319 (429): on cy/digwyddiadau/victory-at-moel-y-don.html, cy/digwyddiadau/victory-at-moel-y-don.html, cy/digwyddiadau/victory-at-moel-y-don.html
+- https://coflein.gov.uk/en/site/404319/ (429): on cy/trefi/y-felinheli.html, cy/trefi/y-felinheli.html, en/battles/moel-y-don.html
+- https://coflein.gov.uk/en/site/40437/ (429): on cy/digwyddiadau/copper-bolts-for-the-navy.html, cy/digwyddiadau/copper-bolts-for-the-navy.html, cy/lleoedd/greenfield.html
+- https://coflein.gov.uk/en/site/404717/ (429): on en/events/victory-at-cadfan.html, en/events/victory-at-cadfan.html, en/events/victory-at-cadfan.html
+- https://coflein.gov.uk/en/site/404729 (429): on cy/trefi/kidwelly.html, en/towns/kidwelly.html
+- https://coflein.gov.uk/en/site/404729/ (429): on en/places/kidwelly.html
+- https://coflein.gov.uk/en/site/405315/ (429): on cy/erthyglau/cymru-yn-erbyn-rhufain.html, en/long-reads/wales-against-rome.html
+- https://coflein.gov.uk/en/site/40538 (429): on cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html
+- https://coflein.gov.uk/en/site/40539 (429): on cy/trefi/penygroes.html, cy/trefi/talysarn.html, cy/trefi/talysarn.html
+- https://coflein.gov.uk/en/site/40564 (429): on cy/digwyddiadau/the-penrhyn-lockout.html, cy/digwyddiadau/the-slate-tax-abolished.html, cy/digwyddiadau/the-slate-tax-abolished.html
+- https://coflein.gov.uk/en/site/40564/details (429): on cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html, cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html, cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html
+- https://coflein.gov.uk/en/site/407377 (429): on cy/trefi/guilsfield.html, cy/trefi/guilsfield.html, en/towns/guilsfield.html
+- https://coflein.gov.uk/en/site/407803/ (429): on cy/digwyddiadau/gresford.html, cy/digwyddiadau/gresford.html, cy/trefi/gresford.html
+- https://coflein.gov.uk/en/site/408816/ (429): on cy/trefi/port-eynon.html, en/towns/port-eynon.html
+- https://coflein.gov.uk/en/site/408885/ (429): on cy/lleoedd/dinorwig.html, cy/lleoedd/dinorwig.html, cy/lleoedd/dinorwig.html
+- https://coflein.gov.uk/en/site/409706 (429): on cy/digwyddiadau/myfanwy.html, cy/pobl/joseph-parry.html, en/events/myfanwy.html
+- https://coflein.gov.uk/en/site/409788/ (429): on cy/trefi/y-felinheli.html, en/towns/y-felinheli.html
+- https://coflein.gov.uk/en/site/409888 (429): on cy/digwyddiadau/the-abbey-works.html, cy/trefi/port-talbot.html, cy/trefi/port-talbot.html
+- https://coflein.gov.uk/en/site/410131/ (429): on cy/brwydrau/crogen.html, cy/brwydrau/crogen.html, cy/brwydrau/crogen.html
+- https://coflein.gov.uk/en/site/410276/ (429): on cy/digwyddiadau/the-mold-gold-cape.html, cy/lleoedd/mold.html, cy/lleoedd/mold.html
+- https://coflein.gov.uk/en/site/41216 (429): on cy/pobl/kate-roberts.html, cy/pobl/thomas-gee.html, en/people/kate-roberts.html
+- https://coflein.gov.uk/en/site/412332 (429): on cy/lleoedd/westgate.html, en/places/westgate.html
+- https://coflein.gov.uk/en/site/41258 (429): on cy/trefi/holyhead.html, cy/trefi/holyhead.html, en/towns/holyhead.html
+- https://coflein.gov.uk/en/site/412774/ (429): on cy/lleoedd/paviland.html, cy/trefi/rhossili.html, cy/trefi/rhossili.html
+- https://coflein.gov.uk/en/site/414091/ (429): on cy/trefi/wrexham.html, en/towns/wrexham.html
+- https://coflein.gov.uk/en/site/415226/ (429): on cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html, cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html, cy/erthyglau/slate-roofing-the-world.html
+- https://coflein.gov.uk/en/site/417551 (429): on cy/brwydrau/caerphilly.html, cy/brwydrau/caerphilly.html, cy/brwydrau/caerphilly.html
+- https://coflein.gov.uk/en/site/419001 (429): on cy/trefi/rhyl.html, en/towns/rhyl.html
+- https://coflein.gov.uk/en/site/419278/ (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/cymru-yn-y-rhyfel.html
+- https://coflein.gov.uk/en/site/419613 (429): on cy/digwyddiadau/the-synod-at-llanddewi-brefi.html, cy/erthyglau/stones.html, cy/trefi/llanddewi-brefi.html
+- https://coflein.gov.uk/en/site/420186 (429): on cy/lleoedd/harlech.html, en/places/harlech.html
+- https://coflein.gov.uk/en/site/420753 (429): on cy/lleoedd/llanfairpwll.html, cy/lleoedd/llanfairpwll.html, cy/trefi/llanfairpwllgwyngyll.html
+- https://coflein.gov.uk/en/site/424550 (429): on cy/lleoedd/castellhenllys.html, en/places/castellhenllys.html
+- https://coflein.gov.uk/en/site/425 (429): on cy/brwydrau/llandeilo-fawr.html, cy/digwyddiadau/gruffudd-ap-rhys-comes-home.html, cy/digwyddiadau/hywel-rules-most-of-wales.html
+- https://coflein.gov.uk/en/site/426 (429): on cy/digwyddiadau/the-royal-charter-storm.html, cy/digwyddiadau/the-royal-charter-storm.html, cy/digwyddiadau/the-royal-charter-storm.html
+- https://coflein.gov.uk/en/site/43063 (429): on cy/digwyddiadau/the-menai-bridge.html, cy/digwyddiadau/victory-at-moel-y-don.html, cy/lleoedd/menai.html
+- https://coflein.gov.uk/en/site/43064 (429): on cy/trefi/valley.html, cy/trefi/valley.html, en/towns/valley.html
+- https://coflein.gov.uk/en/site/43699 (429): on cy/brwydrau/bron-yr-erw.html, cy/brwydrau/the-fall-of-cynwrig-ap-rhiwallon.html, cy/digwyddiadau/beuno-at-clynnog-fawr.html
+- https://coflein.gov.uk/en/site/43727 (429): on cy/digwyddiadau/deiniol-at-bangor.html, cy/digwyddiadau/deiniol-at-bangor.html, cy/digwyddiadau/deiniol-at-bangor.html
+- https://coflein.gov.uk/en/site/45109/ (429): on en/long-reads/hall-houses.html, en/long-reads/hall-houses.html, en/long-reads/hall-houses.html
+- https://coflein.gov.uk/en/site/462 (429): on cy/digwyddiadau/hywel-dda-dies.html, cy/digwyddiadau/hywel-dda-dies.html, cy/digwyddiadau/strata-florida.html
+- https://coflein.gov.uk/en/site/57658 (429): on cy/brenhinoedd/elfed.html, cy/erthyglau/stones.html, cy/pobl/ceredig-ap-gwallog.html
+- https://coflein.gov.uk/en/site/582 (429): on cy/trefi/pembroke.html, cy/trefi/pembroke.html, en/towns/pembroke.html
+- https://coflein.gov.uk/en/site/6639 (429): on cy/trefi/ammanford.html, cy/trefi/ammanford.html, cy/trefi/ammanford.html
+- https://coflein.gov.uk/en/site/6645 (429): on cy/trefi/ammanford.html, cy/trefi/ammanford.html, cy/trefi/ammanford.html
+- https://coflein.gov.uk/en/site/702/ (429): on cy/trefi/pwllheli.html, cy/trefi/pwllheli.html, cy/trefi/pwllheli.html
+- https://coflein.gov.uk/en/site/704005 (429): on cy/digwyddiadau/barry-docks-open.html, en/events/barry-docks-open.html
+- https://coflein.gov.uk/en/site/81056/ (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/neuaddau-r-uchelwyr.html
+- https://coflein.gov.uk/en/site/8238/ (429): on en/long-reads/chapels.html
+- https://coflein.gov.uk/en/site/84541 (429): on cy/erthyglau/stones.html, en/long-reads/stones.html
+- https://coflein.gov.uk/en/site/85380 (429): on cy/digwyddiadau/the-glamorganshire-canal-opens.html, en/events/the-glamorganshire-canal-opens.html
+- https://coflein.gov.uk/en/site/85404 (429): on cy/digwyddiadau/the-glamorganshire-canal-opens.html, cy/digwyddiadau/the-glamorganshire-canal-opens.html, cy/digwyddiadau/the-glamorganshire-canal-opens.html
+- https://coflein.gov.uk/en/site/85404/details/weighing-dock-glamorganshire-canal-north-road-cardiff (429): on cy/trefi/tongwynlais.html, en/towns/tongwynlais.html
+- https://coflein.gov.uk/en/site/86/ (429): on cy/digwyddiadau/harlech-and-aberystwyth.html, cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/digwyddiadau/the-kings-mint-at-aberystwyth.html
+- https://coflein.gov.uk/en/site/8993/ (429): on en/long-reads/chapels.html, en/long-reads/chapels.html, en/long-reads/chapels.html
+- https://coflein.gov.uk/en/site/9116 (429): on cy/pobl/carwyn-jones.html, cy/trefi/gorseinon.html, en/people/carwyn-jones.html
+- https://coflein.gov.uk/en/site/913949/ (429): on cy/pobl/michael-sheen.html, cy/trefi/port-talbot.html, en/people/michael-sheen.html
+- https://coflein.gov.uk/en/site/91719/ (429): on cy/trefi/bridgend.html, en/towns/bridgend.html
+- https://coflein.gov.uk/en/site/91719/details/bridgend-royal-ordnance-factory-waterton-bridgend (429): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/y-ffrynt-cartref.html
+- https://coflein.gov.uk/en/site/92001 (429): on cy/erthyglau/cymru-yn-erbyn-rhufain.html, cy/lleoedd/ygaer.html, cy/lleoedd/ygaer.html
+- https://coflein.gov.uk/en/site/92025 (429): on en/battles/builth-taken.html, en/events/prince-of-wales.html, en/towns/builth-wells.html
+- https://coflein.gov.uk/en/site/92236/ (429): on cy/erthyglau/bryngaerau-cymru.html, cy/lleoedd/aberystwyth-castle.html, cy/trefi/aberystwyth.html
+- https://coflein.gov.uk/en/site/92314 (429): on cy/digwyddiadau/the-first-eisteddfod.html, cy/digwyddiadau/the-first-eisteddfod.html, cy/digwyddiadau/victory-at-crug-mawr.html
+- https://coflein.gov.uk/en/site/92480 (429): on cy/brwydrau/montgomery-castle-taken.html, cy/digwyddiadau/the-welsh-rise-against-the-normans.html, cy/erthyglau/bryngaerau-cymru.html
+- https://coflein.gov.uk/en/site/92709 (429): on cy/digwyddiadau/the-tournament-at-carew.html, cy/digwyddiadau/the-tournament-at-carew.html, cy/lleoedd/carewcross.html
+- https://coflein.gov.uk/en/site/92750 (429): on cy/digwyddiadau/the-lord-rhys.html, cy/lleoedd/talley.html, cy/lleoedd/talley.html
+- https://coflein.gov.uk/en/site/92750/ (429): on cy/lleoedd/talley.html, cy/trefi/talley.html, cy/trefi/talley.html
+- https://coflein.gov.uk/en/site/92751 (429): on cy/lleoedd/llanymddyfri.html, cy/lleoedd/llanymddyfri.html, cy/pobl/llywelyn-ap-gruffudd-fychan.html
+- https://coflein.gov.uk/en/site/92922 (429): on cy/brwydrau/the-siege-of-rhuddlan.html, cy/trefi/prestatyn.html, en/battles/the-siege-of-rhuddlan.html
+- https://coflein.gov.uk/en/site/93036/ (429): on cy/trefi/bridgend.html, cy/trefi/bridgend.html, cy/trefi/bridgend.html
+- https://coflein.gov.uk/en/site/93072 (429): on cy/lleoedd/maenceti.html, cy/lleoedd/parclebreos.html, cy/lleoedd/parclebreos.html
+- https://coflein.gov.uk/en/site/93387 (429): on cy/brwydrau/the-siege-of-raglan.html, cy/brwydrau/the-siege-of-raglan.html, cy/brwydrau/the-siege-of-raglan.html
+- https://coflein.gov.uk/en/site/93470 (429): on cy/digwyddiadau/a-fortress-at-usk.html, en/events/a-fortress-at-usk.html
+- https://coflein.gov.uk/en/site/93541 (429): on cy/brwydrau/lord-grey-taken.html, cy/digwyddiadau/dafydd-fights-on.html, cy/digwyddiadau/llywelyn-fawr-supreme.html
+- https://coflein.gov.uk/en/site/93541/ (429): on en/events/victory-at-bryn-derwin.html, en/events/victory-at-bryn-derwin.html, en/people/marged-ferch-ifan.html
+- https://coflein.gov.uk/en/site/93620/ (429): on cy/digwyddiadau/the-first-farmers.html, cy/digwyddiadau/the-henges-of-llandygai.html, cy/digwyddiadau/the-henges-of-llandygai.html
+- https://coflein.gov.uk/en/site/93719 (429): on cy/onthisday.html, cy/brwydrau/castell-y-bere.html, cy/brwydrau/castell-y-bere.html
+- https://coflein.gov.uk/en/site/93729 (429): on cy/brwydrau/harlech-the-last-castle.html, cy/brwydrau/harlech-the-last-castle.html, cy/brwydrau/owain-takes-harlech-and-aberystwyth.html
+- https://coflein.gov.uk/en/site/93827/details/ (429): on cy/digwyddiadau/bryn-celli-ddu.html, cy/digwyddiadau/bryn-celli-ddu.html, cy/digwyddiadau/bryn-celli-ddu.html
+- https://coflein.gov.uk/en/site/93831/ (429): on cy/lleoedd/aberffraw.html, cy/trefi/aberffraw.html, en/places/aberffraw.html
+- https://coflein.gov.uk/en/site/93834/details/ (429): on cy/lleoedd/barclodiad.html, en/places/barclodiad.html
+- https://coflein.gov.uk/en/site/93839 (429): on cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/bryngaerau-cymru.html, cy/lleoedd/caerytwr.html
+- https://coflein.gov.uk/en/site/94001 (429): on cy/trefi/rhayader.html, cy/trefi/rhayader.html, cy/trefi/rhayader.html
+- https://coflein.gov.uk/en/site/94129 (429): on cy/lleoedd/carregsamson.html, cy/lleoedd/carregsamson.html, cy/lleoedd/carregsamson.html
+- https://coflein.gov.uk/en/site/94164 (429): on cy/brwydrau/llandudoch-st-dogmaels.html, cy/digwyddiadau/victory-at-llandudoch.html, cy/digwyddiadau/victory-at-llandudoch.html
+- https://coflein.gov.uk/en/site/94449 (429): on cy/lleoedd/maenachwyfan.html, en/places/maenachwyfan.html
+- https://coflein.gov.uk/en/site/94449/ (429): on cy/lleoedd/maenachwyfan.html, cy/lleoedd/maenachwyfan.html, en/places/maenachwyfan.html
+- https://coflein.gov.uk/en/site/94497 (429): on cy/brwydrau/caerphilly.html, cy/brwydrau/caerphilly.html, cy/digwyddiadau/llywelyn-bren-rises.html
+- https://coflein.gov.uk/en/site/94508 (429): on cy/pobl/rowan-williams.html, cy/pobl/rowan-williams.html, cy/trefi/mumbles.html
+- https://coflein.gov.uk/en/site/94510/ (429): on cy/digwyddiadau/tinkinswood.html, cy/digwyddiadau/tinkinswood.html, cy/digwyddiadau/tinkinswood.html
+- https://coflein.gov.uk/en/site/94528/ (429): on cy/lleoedd/neathabbey.html, cy/trefi/neath.html, en/places/neathabbey.html
+- https://coflein.gov.uk/en/site/94698/ (429): on en/long-reads/old-churches.html, en/long-reads/old-churches.html
+- https://coflein.gov.uk/en/site/94945 (429): on cy/brwydrau/the-siege-of-pembroke-1648.html, cy/brwydrau/the-siege-of-pembroke-1648.html, cy/brwydrau/the-siege-of-pembroke.html
+- https://coflein.gov.uk/en/site/94948 (429): on cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/leys.html, cy/lleoedd/pentreifan.html
+- https://coflein.gov.uk/en/site/94989 (429): on cy/digwyddiadau/castell-henllys.html, cy/digwyddiadau/castell-henllys.html, cy/digwyddiadau/castell-henllys.html
+- https://coflein.gov.uk/en/site/95141 (429): on cy/digwyddiadau/roman-gold-at-dolaucothi.html, cy/digwyddiadau/roman-gold-at-dolaucothi.html, cy/digwyddiadau/roman-gold-at-dolaucothi.html
+- https://coflein.gov.uk/en/site/95142 (429): on cy/digwyddiadau/roman-gold-at-dolaucothi.html, cy/digwyddiadau/roman-gold-at-dolaucothi.html, cy/digwyddiadau/roman-gold-at-dolaucothi.html
+- https://coflein.gov.uk/en/site/95271 (429): on cy/erthyglau/bryngaerau-cymru.html, en/long-reads/hillforts.html
+- https://coflein.gov.uk/en/site/95275 (429): on cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/bryngaerau-cymru.html, en/long-reads/hillforts.html
+- https://coflein.gov.uk/en/site/95281 (429): on cy/digwyddiadau/llywelyn-fawr-supreme.html, cy/digwyddiadau/llywelyn-fawr-supreme.html, cy/digwyddiadau/llywelyn-fawr-supreme.html
+- https://coflein.gov.uk/en/site/95282 (429): on cy/brwydrau/degannwy-and-diserth-taken.html, cy/lleoedd/deganwy.html, cy/lleoedd/deganwy.html
+- https://coflein.gov.uk/en/site/95283/ (429): on cy/digwyddiadau/agricola-completes-the-conquest.html, en/events/agricola-completes-the-conquest.html
+- https://coflein.gov.uk/en/site/95284 (429): on cy/chwedlau/dragons.html, cy/chwedlau/dragons.html, cy/chwedlau/dragons.html
+- https://coflein.gov.uk/en/site/95292 (429): on cy/digwyddiadau/the-hillfort-tribes.html, cy/digwyddiadau/trer-ceiri.html, cy/digwyddiadau/trer-ceiri.html
+- https://coflein.gov.uk/en/site/95299 (429): on cy/lleoedd/dolwyddelan.html, cy/llysoedd/dolwyddelan.html, en/battles/dolwyddelan.html
+- https://coflein.gov.uk/en/site/95318 (429): on cy/brwydrau/caernarfon-taken.html, cy/brwydrau/caernarfon-taken.html, cy/brwydrau/owains-banner-at-caernarfon.html
+- https://coflein.gov.uk/en/site/95420 (429): on cy/lleoedd/cymer.html, cy/lleoedd/cymer.html, cy/lleoedd/cymer.html
+- https://coflein.gov.uk/en/site/95476 (429): on cy/lleoedd/tomenymur.html, en/places/tomenymur.html
+- https://coflein.gov.uk/en/site/95535/ (429): on cy/lleoedd/brynceliddu.html, en/places/brynceliddu.html
+- https://coflein.gov.uk/en/site/95543/ (429): on cy/brwydrau/penmon-raided.html, cy/brwydrau/penmon-raided.html, cy/brwydrau/penmon-raided.html
+- https://coflein.gov.uk/en/site/95545 (429): on cy/digwyddiadau/barclodiad-y-gawres.html, cy/digwyddiadau/barclodiad-y-gawres.html, cy/digwyddiadau/barclodiad-y-gawres.html
+- https://coflein.gov.uk/en/site/95692 (429): on cy/llysoedd/aber.html, en/courts/aber.html, en/courts/aber.html
+- https://coflein.gov.uk/en/site/95736 (429): on cy/chwedlau/arthur.html, cy/lleoedd/maenceti.html, cy/lleoedd/maenceti.html
+- https://coflein.gov.uk/en/site/95764 (429): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/strata-florida.html, cy/digwyddiadau/strata-florida.html
+- https://coflein.gov.uk/en/site/96228 (429): on cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/the-slate-tax-abolished.html, cy/digwyddiadau/the-slate-tax-abolished.html
+- https://coflein.gov.uk/en/site/96484 (429): on cy/trefi/blaenavon.html, en/towns/blaenavon.html
+- https://coflein.gov.uk/en/site/96529 (429): on cy/lleoedd/cwmhir.html, cy/lleoedd/cwmhir.html, en/places/cwmhir.html
+- https://coflein.gov.uk/en/site/96544 (429): on cy/digwyddiadau/battle-of-bryn-glas.html, cy/lleoedd/pilleth.html, cy/lleoedd/pilleth.html
+- https://coincraft.com/aberystwyth-mint (403): on cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/digwyddiadau/the-kings-mint-at-aberystwyth.html
+- https://collections.museumsvictoria.com.au/items/53428 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://cstonline.net/s4c-the-first-hour-an-interview-with-euryn-ogwen-williams-part-iii-by-dafydd-sills-jones/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/s4c-goes-on-air.html, cy/digwyddiadau/s4c-goes-on-air.html, cy/digwyddiadau/s4c-goes-on-air.html
+- https://cuparucconcordia.ca/Newsletters/v18n1_Cuparuc_090300.pdf (Remote end closed connection without response): on cy/lleoedd/henllan-chapel.html, cy/lleoedd/henllan-chapel.html, cy/lleoedd/henllan-chapel.html
+- https://curioustravellers.ac.uk/cy/ (Remote end closed connection without response): on cy/pobl/thomas-pennant.html, cy/pobl/thomas-pennant.html, en/people/thomas-pennant.html
+- https://curioustravellers.ac.uk/pennant-and-llandegla/ (Remote end closed connection without response): on cy/erthyglau/ffyrdd-y-porthmyn.html, cy/erthyglau/ffyrdd-y-porthmyn.html, cy/erthyglau/ffyrdd-y-porthmyn.html
+- https://cymdeithas.cymru/amdanom/hanes (Remote end closed connection without response): on cy/digwyddiadau/protest-at-trefechan-bridge.html, cy/digwyddiadau/protest-at-trefechan-bridge.html, cy/digwyddiadau/protest-at-trefechan-bridge.html
+- https://cynonculture.co.uk/trecynon/griffith-rhys-jones-caradoc-1834-1897/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/caradog-griffith-rhys-jones.html, cy/pobl/caradog-griffith-rhys-jones.html, cy/pobl/ioan-gruffudd.html
+- https://data.fitzmuseum.cam.ac.uk/id/object/266021 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'data.fitzmu): on cy/erthyglau/hen-ddarnau-arian.html, cy/erthyglau/hen-ddarnau-arian.html, cy/erthyglau/hen-ddarnau-arian.html
+- https://data.fitzmuseum.cam.ac.uk/id/object/78550 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'data.fitzmu): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://democracy.carmarthenshire.gov.wales/documents/s3922/Report.pdf (403): on cy/digwyddiadau/welsh-for-every-child.html, cy/digwyddiadau/welsh-for-every-child.html, cy/digwyddiadau/welsh-for-every-child.html
+- https://democratic.bridgend.gov.uk/Data/Cabinet/201109201430/Agenda/$093777.doc.pdf (Remote end closed connection without response): on cy/trefi/bridgend.html, cy/trefi/bridgend.html, en/towns/bridgend.html
+- https://detectingfinds.co.uk/rhuddlan-mint-penny ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://dhhumanist.org/archives/Virginia/v16/0402.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-university-of-wales.html, en/events/the-university-of-wales.html
+- https://doi.org/10.1002/jqs.2811 (403): on cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/lleoedd/pontnewydd.html
+- https://doi.org/10.1017/S0003598X0003698X (403): on cy/trefi/dyffryn-ardudwy.html, cy/trefi/dyffryn-ardudwy.html, cy/trefi/dyffryn-ardudwy.html
+- https://doi.org/10.1017/S0003598X00044227 (403): on cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/digwyddiadau/neanderthals-at-pontnewydd.html, cy/lleoedd/pontnewydd.html
+- https://doi.org/10.1017/S0003598X00086415 (403): on cy/pobl/simon-james.html, en/people/simon-james.html
+- https://doi.org/10.1017/S0003598X00099749 (403): on cy/digwyddiadau/the-red-lady-is-found.html, cy/digwyddiadau/the-red-lady-of-paviland.html, en/events/the-red-lady-is-found.html
+- https://doi.org/10.1017/S0009640700073054 (403): on cy/digwyddiadau/the-great-revival.html, en/events/the-great-revival.html
+- https://doi.org/10.1017/S0022050726101478 (403): on cy/digwyddiadau/the-first-old-age-pensions.html, en/events/the-first-old-age-pensions.html
+- https://doi.org/10.1017/ppr.2021.4 (403): on cy/books-and-authors-britons.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html
+- https://doi.org/10.15184%2Faqy.2023.156 (403): on cy/erthyglau/bryngaerau-cymru.html, cy/trefi/dinas-powys.html, cy/trefi/dinas-powys.html
+- https://doi.org/10.15184/aqy.2015.177 (403): on cy/books-and-authors-britons.html, cy/digwyddiadau/the-bluestones-of-preseli.html, cy/digwyddiadau/the-bluestones-of-preseli.html
+- https://doi.org/10.15184/aqy.2019.130 (403): on cy/questions.html, cy/athrawon/britons.html, cy/athrawon/britons.html
+- https://doi.org/10.15184/aqy.2020.239 (403): on cy/books-and-authors-britons.html, cy/digwyddiadau/the-bluestones-of-preseli.html, cy/digwyddiadau/the-bluestones-of-preseli.html
+- https://doi.org/10.15184/aqy.2023.156 (403): on cy/books-and-authors-britons.html, cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/bryngaerau-cymru.html
+- https://doi.org/10.2307/3615647 (403): on cy/pobl/robert-recorde.html, en/people/robert-recorde.html
+- https://doi.org/10.23914/odj.v1i0.251 (timed out): on cy/digwyddiadau/offas-dyke.html, cy/digwyddiadau/offas-dyke.html, cy/lleoedd/chirk.html
+- https://earlyradiohistory.us/1899fah.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-microphone.html, cy/digwyddiadau/the-microphone.html, cy/digwyddiadau/the-microphone.html
+- https://education-uk.org/documents/acts/1870-elementary-education-act.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-education-act.html, cy/digwyddiadau/the-education-act.html, cy/digwyddiadau/the-education-act.html
+- https://education-uk.org/history/chapter05.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-education-act.html, en/events/the-education-act.html
+- https://education-uk.org/history/chapter06.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-education-act.html, cy/digwyddiadau/the-education-act.html, cy/digwyddiadau/the-education-act.html
+- https://en.numista.com/102744 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://encyclopediaofalabama.org/article/prince-madoc/ (403): on cy/books-and-authors-online.html, cy/online-sources.html, cy/onthisday.html
+- https://enlli.org/visit ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/enlli.html, en/places/enlli.html
+- https://explorepahistory.com/hmarker.php?markerId=1-A-2B9 (403): on cy/pobl/david-thomas-iron.html, en/people/david-thomas-iron.html
+- https://explorepahistory.com/hmarker.php?markerId=1-A-2BA (403): on cy/pobl/david-thomas-iron.html, cy/pobl/david-thomas-iron.html, cy/pobl/david-thomas-iron.html
+- https://filmhubwales.org/films/under-milk-wood-1972/ (Remote end closed connection without response): on cy/digwyddiadau/under-milk-wood.html, cy/lleoedd/fishguard.html, cy/pobl/richard-burton.html
+- https://finds.org.uk/database/artefacts/record/id/119495 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/219207 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/259983 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/323251 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/324258 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/324259 (403): on cy/erthyglau/hen-ddarnau-arian.html, cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/446819 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/737420 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/782088 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/789266 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/898361 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/944974 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://finds.org.uk/database/artefacts/record/id/980639 (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://freepages.rootsweb.com/~waggy/history/copper.html (403): on cy/digwyddiadau/copper-at-aberdulais.html, cy/digwyddiadau/copper-at-aberdulais.html, cy/digwyddiadau/copper-at-aberdulais.html
+- https://friendsoffriendlesschurches.org.uk/?p=7622 (403): on cy/erthyglau/y-rhyfel-cartref.html, cy/pobl/sir-john-owen.html, cy/pobl/sir-john-owen.html
+- https://germanhistorydocs.org/en/weimar-germany-1918-1933/conditions-of-the-armistice-with-germany-november-11-1918 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-guns-fall-silent.html, cy/digwyddiadau/the-guns-fall-silent.html, cy/digwyddiadau/the-guns-fall-silent.html
+- https://glamorgancricketarchives.com/reggie-gibbs/ (403): on cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html
+- https://glossary.ametsoc.org/wiki/Brunt-v%C3%A4is%C3%A4l%C3%A4_frequency (403): on cy/pobl/david-brunt.html, cy/pobl/david-brunt.html, en/people/david-brunt.html
+- https://gowerma.org/llangennith-church/ (403): on cy/pobl/cennydd.html, cy/pobl/cennydd.html, cy/pobl/cennydd.html
+- https://gracesguide.co.uk/Davies_Brothers_(of_Llanelly) ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracesguide): on cy/pobl/stepney-davies.html, cy/pobl/stepney-davies.html, en/people/stepney-davies.html
+- https://gracesguide.co.uk/Menai_Bridge ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracesguide): on cy/digwyddiadau/the-menai-bridge.html, cy/erthyglau/industry.html, cy/lleoedd/menai.html
+- https://gracesguide.co.uk/Richard_Trevithick:_Merthyr_Tramroad_Trial ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracesguide): on cy/digwyddiadau/the-first-railway-locomotive.html, cy/digwyddiadau/the-first-railway-locomotive.html, cy/erthyglau/haearn-a-thunplat.html
+- https://guildjosephdominic.org.uk/gills-later-homes/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
+- https://gutenberg.org/cache/epub/20096/pg20096-images.html (503): on cy/books-and-authors-lit.html, cy/chwedlau/cadair.html, cy/chwedlau/tylwyth.html
+- https://gwylgregynogfestival.org/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gwendoline-margaret-davies.html, en/people/gwendoline-margaret-davies.html
+- https://herfootballhub.com/faw-restructure/ (Remote end closed connection without response): on cy/digwyddiadau/football-association-of-wales.html, en/events/football-association-of-wales.html
+- https://heritagecalling.com/2021/04/22/britain-brought-to-a-standstill-the-general-strike-of-1926/ (403): on cy/digwyddiadau/the-general-strike.html, en/events/the-general-strike.html
+- https://historicengland.org.uk/listing/the-list/list-entry/1157306 (403): on cy/erthyglau/ffyrdd-y-porthmyn.html, en/long-reads/drovers-roads.html
+- https://historicengland.org.uk/listing/the-list/list-entry/1298021 (403): on cy/erthyglau/diwedd-y-daith.html, cy/erthyglau/ffyrdd-y-porthmyn.html, cy/erthyglau/y-daith-hir.html
+- https://historicengland.org.uk/whats-new/research/astronomical-research-at-stonehenge/ (403): on cy/erthyglau/meini-ar-haul.html, en/long-reads/sun-stones.html
+- https://imotorhead.com/ (520): on cy/pobl/phil-campbell.html, en/people/phil-campbell.html
+- https://islandfarm.wales/28th_Infantry_Division.htm (Remote end closed connection without response): on cy/erthyglau/cymru-yn-y-rhyfel.html, cy/erthyglau/y-ffrynt-cartref.html, en/long-reads/home-front-wales.html
+- https://itv.com/news/wales/2013-02-24/swansea-city-thrash-bradford-to-win-first-major-trophy (The read operation timed out): on cy/digwyddiadau/swansea-lift-the-league-cup.html, cy/digwyddiadau/swansea-lift-the-league-cup.html, cy/digwyddiadau/swansea-lift-the-league-cup.html
+- https://itv.com/news/wales/2014-09-03/the-nato-summit-by-numbers (The read operation timed out): on cy/digwyddiadau/the-nato-summit.html, cy/digwyddiadau/the-nato-summit.html, en/events/the-nato-summit.html
+- https://itv.com/news/wales/2014-09-04/bore-da-says-mr-president-to-welsh-schoolchildren (The read operation timed out): on cy/digwyddiadau/the-nato-summit.html, cy/digwyddiadau/the-nato-summit.html, cy/digwyddiadau/the-nato-summit.html
+- https://itv.com/news/wales/2017-09-06/hedd-wyn-poet-wales-house-yr-ysgwrn-trawsfynydd (The read operation timed out): on cy/lleoedd/yrysgwrn.html, cy/lleoedd/yrysgwrn.html, cy/lleoedd/yrysgwrn.html
+- https://jacksonbibliography.library.utoronto.ca/author/details/williams-jane/15451 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/brad-y-llyfrau-gleision.html, cy/pobl/jane-williams-ysgafell.html, cy/pobl/jane-williams-ysgafell.html
+- https://journals.sagepub.com/doi/10.1177/095968369400400211 (403): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://lake-vyrnwy.com/history.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/llanwddyn-drowned-for-liverpool.html, cy/digwyddiadau/llanwddyn-drowned-for-liverpool.html, cy/digwyddiadau/llanwddyn-drowned-for-liverpool.html
+- https://le.ac.uk/people/simon-james (403): on cy/pobl/simon-james.html, cy/pobl/simon-james.html, cy/pobl/simon-james.html
+- https://leme.library.utoronto.ca/lexicons/1369 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, cy/digwyddiadau/lhuyd-shows-welsh-has-sister-tongues.html, cy/erthyglau/celts.html
+- https://leme.library.utoronto.ca/lexicons/587 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-lang.html, en/books-and-authors-lang.html
+- https://liverpool.ac.uk/archaeology-classics-and-egyptology/research/projects/penycloddiau-hillfort-excavations ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/rome-meets-the-deceangli.html, cy/digwyddiadau/rome-meets-the-deceangli.html, cy/erthyglau/bryngaerau-cymru.html
+- https://llanerchpress.com/book/category/celtic-interest/4/ancient-siluria-its-stones-and-ceremonial-sites/dewi-bowen/0947992820 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, en/books-and-authors-britons.html
+- https://llanerchpress.com/book/category/celtic-interest/4/ogham-monuments-in-wales/john-sharkey/094799288X ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, en/books-and-authors-britons.html
+- https://llanerchpress.com/book/category/lives-of-saints/6/the-life-of-saint-samson-of-dol/thomas-taylor/0947992774 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/digwyddiadau/samson-sails-to-brittany.html, cy/digwyddiadau/the-school-of-illtud.html
+- https://lmswrexham.weebly.com/news-blog/wrexham-pilgrimage-photography-and-report (403): on cy/digwyddiadau/richard-gwyn-executed.html, cy/digwyddiadau/richard-gwyn-executed.html, cy/digwyddiadau/richard-gwyn-executed.html
+- https://mabinogion.info/maxen.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/onthisday.html, cy/digwyddiadau/macsen-wledig.html, cy/digwyddiadau/macsen-wledig.html
+- https://manchesteruniversitypress.co.uk/9780719086670 (403): on index.html, cy/books-and-authors-start.html, cy/further-reading.html
+- https://mathshistory.st-andrews.ac.uk/Biographies/Jones/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html
+- https://mathshistory.st-andrews.ac.uk/Biographies/Price/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/richard-price.html, cy/pobl/richard-price.html, cy/pobl/richard-price.html
+- https://mathshistory.st-andrews.ac.uk/Biographies/Russell/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/bertrand-russell.html, cy/pobl/bertrand-russell.html, cy/pobl/bertrand-russell.html
+- https://mathshistory.st-andrews.ac.uk/Biographies/Williams_Evan/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/evan-james-williams.html, cy/pobl/evan-james-williams.html, cy/pobl/evan-james-williams.html
+- https://mathshistory.st-andrews.ac.uk/Davis/Indexes/yWales/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-university-of-wales.html, en/events/the-university-of-wales.html
+- https://minorvictorianwriters.org.uk/smiles/c_brindley_2.htm ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)): on cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/digwyddiadau/the-kings-mint-at-aberystwyth.html
+- https://mortimerhistorysociety.org.uk/the-mortimers/mortimer-castles/kinighton-castles/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/knighton.html, en/towns/knighton.html
+- https://mortimerhistorysociety.org.uk/the-mortimers/mortimer-castles/narberth-castle/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/narberth-and-wiston.html, cy/chwedlau/pwyll.html, cy/trefi/narberth.html
+- https://neathrfc.com/?p=16119 (Remote end closed connection without response): on cy/digwyddiadau/the-welsh-rugby-union.html, cy/digwyddiadau/the-welsh-rugby-union.html, cy/pobl/katherine-jenkins.html
+- https://news.liverpool.ac.uk/2019/10/15/britains-earliest-mining-boom-revealed/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-from-the-great-orme.html, cy/digwyddiadau/copper-from-the-great-orme.html, cy/digwyddiadau/copper-from-the-great-orme.html
+- https://olivercowdery.com/texts/1805sout.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/madog-sails-west.html, cy/digwyddiadau/madog-sails-west.html, cy/digwyddiadau/madogs-voyage-in-print.html
+- https://one-name.org/modern-british-surnames/statistics/top-surnames/wales ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/family-history.html, en/family-history.html
+- https://openlibrary.org/books/OL927220M/Excalibur ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, en/books-and-authors-kings.html
+- https://openlibrary.org/works/OL3992405W/A_book_on_Nevern ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-start.html, en/books-and-authors-start.html
+- https://orca.cardiff.ac.uk/id/eprint/32539/ (403): on cy/books-and-authors-tudor.html, cy/digwyddiadau/the-council-at-ludlow-falls-silent.html, cy/digwyddiadau/the-council-at-ludlow-falls-silent.html
+- https://orca.cardiff.ac.uk/id/eprint/47140/ (403): on cy/digwyddiadau/the-mckinley-tariff.html, cy/digwyddiadau/the-mckinley-tariff.html, cy/digwyddiadau/the-mckinley-tariff.html
+- https://orlando.cambridge.org/index.php/profiles/willja (403): on cy/pobl/jane-williams-ysgafell.html, cy/pobl/jane-williams-ysgafell.html, en/people/jane-williams-ysgafell.html
+- https://osmaps.com/discover/nationalparks/snowdonia-national-park/ (500): on cy/erthyglau/yr-enwau-cymraeg-adref.html, en/long-reads/welsh-names-return.html
+- https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A17946 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-princes.html, cy/digwyddiadau/copper-at-aberdulais.html, cy/digwyddiadau/jesus-college-oxford.html
+- https://parysmountain.co.uk/bolts/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-bolts-for-the-navy.html, cy/digwyddiadau/copper-bolts-for-the-navy.html
+- https://parysmountain.co.uk/history/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/teyrnas-y-copr.html, cy/erthyglau/teyrnas-y-copr.html, cy/lleoedd/parys.html
+- https://parysmountain.co.uk/mine-managers/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/edward-hughes-kinmel.html, cy/pobl/edward-hughes-kinmel.html, cy/pobl/thomas-williams-llanidan.html
+- https://parysmountain.co.uk/open-cast/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/teyrnas-y-copr.html, cy/erthyglau/teyrnas-y-copr.html, cy/pobl/jonathan-roose.html
+- https://parysmountain.co.uk/pennies/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-parys-druid-pennies.html, cy/digwyddiadau/the-parys-druid-pennies.html, cy/digwyddiadau/the-parys-druid-pennies.html
+- https://parysmountain.co.uk/precipitation/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/jonathan-roose.html, en/people/jonathan-roose.html
+- https://parysmountain.co.uk/roose/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-at-parys-mountain.html, cy/erthyglau/teyrnas-y-copr.html, cy/lleoedd/parys.html
+- https://parysmountain.co.uk/time-line/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/erthyglau/teyrnas-y-copr.html
+- https://parysmountain.co.uk/working-conditions/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/teyrnas-y-copr.html, cy/erthyglau/teyrnas-y-copr.html, en/long-reads/copper-kingdom.html
+- https://pembreyburryportheritage.co.uk/home/burry-port-harbour ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/burry-port.html, cy/trefi/burry-port.html, cy/trefi/burry-port.html
+- https://pembreyburryportheritage.co.uk/home/the-copper-works ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/burry-port.html, cy/trefi/burry-port.html, cy/trefi/burry-port.html
+- https://prabook.com/web/john.collis/2223321 (403): on cy/pobl/john-collis.html, cy/pobl/john-collis.html, cy/pobl/john-collis.html
+- https://prod.british-history.ac.uk/node/101347 (504): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://pssauk.org/public-sculpture-of-britain/biography/kelly-christopher/ (Remote end closed connection without response): on cy/lleoedd/westgate.html, en/places/westgate.html
+- https://pssauk.org/public-sculpture-of-britain/biography/thornycroft-thomas/ (Remote end closed connection without response): on cy/digwyddiadau/mon-is-saved-by-boudica.html, cy/pobl/buddug.html, en/events/mon-is-saved-by-boudica.html
+- https://purl.stanford.edu/sk095st1718 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/manuscripts.html, cy/online-sources.html
+- https://purl.stanford.edu/wb769ft6889 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/manuscripts.html, cy/online-sources.html
+- https://purpleplaques.wales/purple-plaque-stories/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/half-and-half.html, cy/pobl/megan-lloyd-george.html, en/events/half-and-half.html
+- https://quod.lib.umich.edu/e/eebo/A47085.0001.001/1:6?rgn=div1&view=fulltext (403): on cy/erthyglau/y-geiriaduron-cymraeg.html, en/long-reads/welsh-dictionaries.html
+- https://rcahmw.gov.uk/ (520): on index.html, en/online-sources.html
+- https://rcahmw.gov.uk/historic-wales-beta-exploring-the-past-through-maps/ (520): on cy/erthyglau/enwau-lleoedd-2026.html, cy/erthyglau/enwau-lleoedd-2026.html, en/long-reads/place-names-2026.html
+- https://rcahmw.gov.uk/kate-roberts-and-caer-gors/ (520): on cy/pobl/kate-roberts.html, cy/pobl/kate-roberts.html, cy/pobl/kate-roberts.html
+- https://rcahmw.gov.uk/submerged-forests-shipwrecks-and-sarns-exploring-the-mythical-kingdom-of-cantrer-gwaelod/ (520): on cy/chwedlau/cantre.html, cy/chwedlau/cantre.html, cy/chwedlau/cantre.html
+- https://repository.royalholloway.ac.uk/items/e3aa7911-ea8c-b7e7-231d-8114f2eb0b1c/9/Pontnewydd_Chapter_11.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/digwyddiadau/neanderthals-at-pontnewydd.html, en/events/neanderthals-at-pontnewydd.html
+- https://research.utu.fi/converis/portal/detail/Publication/20691196 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/digwyddiadau/battle-of-chester.html, en/events/battle-of-chester.html
+- https://resources.hwb.gov.wales/VTC/chartism/eng/NewportRising/default.htm (400): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/the-llanidloes-rising.html
+- https://reunido.uniovi.es/index.php/SELIM/article/download/13586/12299/28869 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gwenfrewi.html, en/people/gwenfrewi.html
+- https://rnli.org/find-my-nearest/lifeboat-stations/horton-and-port-eynon-lifeboat-station/station-history-horton-and-port-eynon (403): on cy/trefi/port-eynon.html, cy/trefi/port-eynon.html, en/towns/port-eynon.html
+- https://roathlocalhistorysociety.org/2024/12/15/marconi-and-the-part-roath-played-inventing-the-radio/ (403): on cy/digwyddiadau/radio-across-the-sea.html, en/events/radio-across-the-sea.html
+- https://rsis.ramsar.org/ris/535 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/ybala.html, cy/lleoedd/ybala.html, cy/lleoedd/ybala.html
+- https://sacred-texts.com/neu/celt/bim1/bim1009.htm (403): on cy/erthyglau/druids.html, cy/erthyglau/druids.html, cy/erthyglau/druids.html
+- https://sacred-texts.com/neu/celt/bim1/bim1018.htm (403): on cy/erthyglau/coelbren.html, cy/erthyglau/coelbren.html, cy/erthyglau/coelbren.html
+- https://sacred-texts.com/neu/celt/mab/mab23.htm (403): on cy/chwedlau/branwen.html, cy/digwyddiadau/bran-fendigaid-brings-the-faith-from-rome.html, cy/digwyddiadau/bran-fendigaid-brings-the-faith-from-rome.html
+- https://search.worldcat.org/title/41312154 (403): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://searchworks.stanford.edu/view/3086499 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/john-collis.html, en/people/john-collis.html
+- https://sf-encyclopedia.com/entry/garner_alan ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/blodeuwedd.html, cy/pobl/blodeuwedd.html, en/legends/blodeuwedd.html
+- https://sianechard.ca/web-pages/king-arthur-in-history/ (403): on cy/digwyddiadau/the-book-of-aneirin.html, cy/digwyddiadau/y-gododdin.html, cy/pobl/aneirin.html
+- https://stasaphcathedral.wales/ (403): on cy/lleoedd/llanelwy.html, cy/ymweld/clwyd.html, en/places/llanelwy.html
+- https://stasaphcathedral.wales/en (403): on cy/digwyddiadau/llanelwy.html, cy/pobl/ian-rush.html, cy/trefi/st-asaph.html
+- https://stasaphcathedral.wales/en/cathedral/the-cathedrals-history (403): on cy/lleoedd/llanelwy.html, cy/lleoedd/llanelwy.html, cy/lleoedd/llanelwy.html
+- https://stdavids.gov.uk/st-davids-city-status ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-bishops-palace-at-st-davids.html, en/events/the-bishops-palace-at-st-davids.html
+- https://stdavids.gov.uk/st-davids-city-status/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/william-at-st-davids.html, cy/lleoedd/stdavids.html, cy/trefi/st-davids.html
+- https://stdavidscathedral.org.uk/discover/points/st-davids-shrine (403): on cy/brwydrau/the-raids-on-st-davids.html, cy/digwyddiadau/death-of-saint-david.html, cy/digwyddiadau/death-of-saint-david.html
+- https://stdavidscathedral.org.uk/visit-us (403): on cy/brwydrau/dinmeir-and-st-davids-broken.html, cy/brwydrau/dyfed-struck-and-st-davids-burned.html, cy/brwydrau/eilaf-in-dyfed.html
+- https://swans100.com/history/a-history-of-the-club/ (403): on cy/digwyddiadau/swansea-lift-the-league-cup.html, cy/digwyddiadau/swansea-lift-the-league-cup.html, cy/digwyddiadau/swansea-lift-the-league-cup.html
+- https://the-past.com/current-archaeology/306/feature/welsh-slate-chiselling-through-time/ (403): on cy/digwyddiadau/the-slate-tax-abolished.html, cy/digwyddiadau/welsh-slate-at-its-peak.html, cy/digwyddiadau/welsh-slate-at-its-peak.html
+- https://the-past.com/current-archaeology/361/feature/the-herefordshire-viking-hoard-unpicking-the-story-of-a-stolen-treasure/ (403): on cy/digwyddiadau/victory-at-leominster.html, en/events/victory-at-leominster.html
+- https://the-past.com/current-archaeology/419/news/roman-fort-revealed-in-pembrokeshire/ (403): on cy/erthyglau/y-gaer-rufeinig-ger-crymych.html, en/long-reads/crymych-fort.html
+- https://the-past.com/current-archaeology/435/feature/llanbedrgoch-exploring-a-unique-early-medieval-trading-centre-on-anglesey/ (403): on cy/digwyddiadau/the-vikings-driven-from-mon.html, cy/digwyddiadau/the-vikings-driven-from-mon.html, cy/digwyddiadau/the-vikings-driven-from-mon.html
+- https://the-past.com/feature/fleeting-finds-investigating-intertidal-discoveries-in-the-severn-estuary/ (403): on cy/digwyddiadau/footprints-in-the-severn-mud.html, cy/digwyddiadau/footprints-in-the-severn-mud.html, cy/digwyddiadau/the-ice-retreats.html
+- https://the-past.com/feature/the-riddle-of-the-lake-llyn-cerrig-bach-and-iron-age-anglesey/ (403): on cy/digwyddiadau/offerings-at-llyn-cerrig-bach.html, cy/digwyddiadau/offerings-at-llyn-cerrig-bach.html, cy/erthyglau/druids.html
+- https://thealarm.com/mike-peters/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/mike-peters.html, cy/pobl/mike-peters.html, cy/pobl/mike-peters.html
+- https://thelibraryofwales.com/node/25 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gwyn-thomas.html, cy/pobl/gwyn-thomas.html, en/people/gwyn-thomas.html
+- https://thesefootballtimes.co/2018/05/29/remembering-1958-the-only-time-all-four-home-nations-made-it-to-the-world-cup/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/wales-at-the-world-cup.html, cy/digwyddiadau/wales-at-the-world-cup.html, cy/pobl/dannie-abse.html
+- https://thomascharlesinstitute.com/styled-5/code-4/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html, cy/pobl/daniel-rowland.html
+- https://thomasgray.org/texts/letters/tgal0271 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/parri-ddall.html, en/people/parri-ddall.html
+- https://transdiffusion.org/2008/05/11/ryan_davies/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/ryan-davies.html, cy/pobl/ryan-davies.html, cy/pobl/ryan-davies.html
+- https://transdiffusion.org/2025/11/01/serving-two-cultures/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/gwynfor-and-s4c.html, cy/digwyddiadau/gwynfor-and-s4c.html, cy/digwyddiadau/gwynfor-and-s4c.html
+- https://ucmp.berkeley.edu/ordovician/ordovician.php ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/agricola-completes-the-conquest.html, cy/digwyddiadau/the-hillfort-tribes.html, cy/lleoedd/caerdrewyn.html
+- https://visionofbritain.org.uk/census/Cen_Guide/13 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/family-history.html, cy/digwyddiadau/welsh-in-the-census.html, cy/digwyddiadau/welsh-in-the-census.html
+- https://visionofbritain.org.uk/census/EW1901GEN/13 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/welsh-in-the-census.html, cy/digwyddiadau/welsh-in-the-census.html, en/events/welsh-in-the-census.html
+- https://visionofbritain.org.uk/travellers/Cambrensis_Desc/6 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/llysoedd/aberffraw.html, cy/llysoedd/aberffraw.html, cy/llysoedd/dinefwr.html
+- https://visionofbritain.org.uk/travellers/Cambrensis_Tour/11 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/gwenllian-and-the-great-revolt.html, en/events/gwenllian-and-the-great-revolt.html
+- https://walkoffame.com/ray-milland/ (403): on cy/pobl/ray-milland.html, en/people/ray-milland.html
+- https://web.archive.org/web/20010118023200/http://www.arthistory.sbc.edu/sacredplaces/devereux.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/leys.html, en/long-reads/leys.html
+- https://web.archive.org/web/20010419231311/http://www.minersadvice.co.uk/tower.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-miners-buy-tower.html, cy/digwyddiadau/the-miners-buy-tower.html, en/events/the-miners-buy-tower.html
+- https://web.archive.org/web/20040915003632/http://www.bbc.co.uk/wales/walesonair/database/facup.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/cardiff-city-win-the-cup.html, cy/digwyddiadau/cardiff-city-win-the-cup.html, cy/digwyddiadau/cardiff-city-win-the-cup.html
+- https://web.archive.org/web/20041116124659/http://www.gtj.org.uk/item.php?lang=en&id=17975&t=1 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brenhinoedd/gododdin.html, cy/digwyddiadau/the-book-of-aneirin.html, cy/digwyddiadau/the-book-of-aneirin.html
+- https://web.archive.org/web/20050410190306/http://www.bbc.co.uk/wales/historyhunters/locations/pages/1_3_parys_mountain.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html
+- https://web.archive.org/web/20050415031219/http://www.bbc.co.uk/wales/northeast/guides/halloffame/innovators/humphrey_llwyd.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-first-map-of-wales.html, cy/digwyddiadau/the-first-map-of-wales.html, cy/digwyddiadau/the-first-map-of-wales.html
+- https://web.archive.org/web/20050626233202/http://www.bbc.co.uk/wales/southwest/sites/llandovery/pages/memorial.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/victory-at-hyddgen.html, cy/digwyddiadau/victory-at-hyddgen.html, cy/lleoedd/llanymddyfri.html
+- https://web.archive.org/web/20051027191019/http://www.llgc.org.uk/Ymgyrchu/Dwr/Tryweryn/index-e.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/liverpool-says-sorry.html, cy/digwyddiadau/mac-strikes-at-tryweryn.html, cy/digwyddiadau/the-tryweryn-act.html
+- https://web.archive.org/web/20051229202048/http://www.lamp.ac.uk/celtic/Samson.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/samson-sails-to-brittany.html, cy/digwyddiadau/samson-sails-to-brittany.html, cy/digwyddiadau/samson-sails-to-brittany.html
+- https://web.archive.org/web/20060205091429/http://www.bbc.co.uk/wales/southwest/halloffame/showbiz/robbrydon.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/rob-brydon.html, cy/pobl/rob-brydon.html, cy/pobl/rob-brydon.html
+- https://web.archive.org/web/20060310232125/http://celticdesignstudio.co.uk/the-banc-tynddol-sun-disc.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-banc-tynddol-sun-disc.html, cy/digwyddiadau/the-banc-tynddol-sun-disc.html, cy/digwyddiadau/the-banc-tynddol-sun-disc.html
+- https://web.archive.org/web/20060520131721/http://www.antiquity.cc/ProjGall/timberlake/index.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-banc-tynddol-sun-disc.html, cy/digwyddiadau/the-banc-tynddol-sun-disc.html, cy/digwyddiadau/the-banc-tynddol-sun-disc.html
+- https://web.archive.org/web/20060525183420/http://www.bbc.co.uk/wales/northwest/sites/history/pages/parysmountain.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html, cy/digwyddiadau/copper-at-parys-mountain-1768.html
+- https://web.archive.org/web/20060627175029/http://www.bbc.co.uk/wales/southeast/halloffame/historical_figures/william_price.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dr-william-price-and-cremation.html, cy/digwyddiadau/dr-william-price-and-cremation.html, cy/digwyddiadau/dr-william-price-and-cremation.html
+- https://web.archive.org/web/20060821180434/http://www.british-civil-wars.co.uk/military/1648-wales.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/colby-moor.html, cy/brwydrau/colby-moor.html, cy/brwydrau/st-fagans.html
+- https://web.archive.org/web/20060826222150/http://www.museumwales.ac.uk/en/slate/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-slate-museum-opens-at-llanberis.html, cy/digwyddiadau/the-slate-museum-opens-at-llanberis.html, cy/digwyddiadau/the-slate-museum-opens-at-llanberis.html
+- https://web.archive.org/web/20061213010317/http://www.channel4.com/history/microsites/T/timeteam/2004_gold.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/footprints-in-the-severn-mud.html, en/events/footprints-in-the-severn-mud.html
+- https://web.archive.org/web/20070104024938/http://www.bbc.co.uk/wales/history/sites/migration/pages/patagonia.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/y-wladfa.html, cy/digwyddiadau/y-wladfa.html, cy/digwyddiadau/y-wladfa.html
+- https://web.archive.org/web/20070113001026/http://www.museumwales.ac.uk/en/409/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-slate-landscape-world-heritage.html, cy/digwyddiadau/the-slate-museum-opens-at-llanberis.html, cy/digwyddiadau/the-slate-museum-opens-at-llanberis.html
+- https://web.archive.org/web/20070209020111/http://www.cpat.org.uk/educate/guides/caerdrew/w_caerdr.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/bryngaerau-cymru.html, cy/lleoedd/caerdrewyn.html, cy/lleoedd/caerdrewyn.html
+- https://web.archive.org/web/20070926212224/http://www.cardiff.ac.uk/about/milestones/index.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/cardiff-named-capital.html, cy/digwyddiadau/colleges-at-cardiff-and-bangor.html, cy/digwyddiadau/colleges-at-cardiff-and-bangor.html
+- https://web.archive.org/web/20070928002559/http://www.tlysau.org.uk/en/item1/21436 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/canwyll-y-cymry.html, cy/digwyddiadau/canwyll-y-cymry.html, cy/digwyddiadau/canwyll-y-cymry.html
+- https://web.archive.org/web/20070930232055/http://www.swan.ac.uk/english/crew/welshwriters/glewis.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gwyneth-lewis.html, cy/pobl/gwyneth-lewis.html, cy/pobl/gwyneth-lewis.html
+- https://web.archive.org/web/20071008071604/http://www.gtj.org.uk/item.php?lang=en&id=17767&t=1 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/john-daviess-dictionary.html, cy/digwyddiadau/john-daviess-dictionary.html, cy/digwyddiadau/john-daviess-dictionary.html
+- https://web.archive.org/web/20071009012426/http://www.friendsofpilleth.co.uk/church.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/battle-of-bryn-glas.html, cy/digwyddiadau/battle-of-bryn-glas.html, cy/digwyddiadau/battle-of-bryn-glas.html
+- https://web.archive.org/web/20071127060709/http://www7.nationalgeographic.com/ngm/0603/feature3/index.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/victory-at-hyddgen.html, cy/digwyddiadau/victory-at-hyddgen.html, cy/lleoedd/llanymddyfri.html
+- https://web.archive.org/web/20071202131837/http://www.rhonddacynontaffonline.co.uk/2006/12/03/keir-hardie-memorial-unveiled-in-aberdare/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/keir-hardie-for-merthyr.html, cy/digwyddiadau/keir-hardie-for-merthyr.html, cy/pobl/keir-hardie.html
+- https://web.archive.org/web/20071203124148/http://www.lewis-clark.org/content/content-article.asp?ArticleID=832 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/john-evans-reaches-the-mandan.html, cy/pobl/gruff-rhys.html, cy/pobl/john-evans-waunfawr.html
+- https://web.archive.org/web/20071231152951/http://www.bbc.co.uk/wales/southwest/sites/inpictures/pages/port_talbot.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-abbey-works.html, en/events/the-abbey-works.html
+- https://web.archive.org/web/20080110235004/http://www.bbc.co.uk/wales/history/sites/st_david/pages/life.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-life-of-saint-david.html, cy/lleoedd/stnons.html, cy/pobl/non.html
+- https://web.archive.org/web/20080112224328/http://www.bbc.co.uk/wales/southeast/sites/wmc/pages/jonathan_adams.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-wales-millennium-centre.html, cy/digwyddiadau/the-wales-millennium-centre.html, cy/digwyddiadau/the-wales-millennium-centre.html
+- https://web.archive.org/web/20080506010136/http://www.independent.co.uk/arts-entertainment/film-and-tv/features/ioan-gruffudd-enter-the-dragon-496974.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/ioan-gruffudd.html, cy/pobl/ioan-gruffudd.html, cy/pobl/ioan-gruffudd.html
+- https://web.archive.org/web/20080514114019/http://www.bbc.co.uk/wales/southwest/sites/eisteddfod/pages/steelworks.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-abbey-works.html, cy/digwyddiadau/tinopolis.html, cy/digwyddiadau/tinopolis.html
+- https://web.archive.org/web/20080514215243/http://www.castlehotelneath.co.uk/history.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-welsh-rugby-union.html, cy/lleoedd/neathabbey.html, cy/lleoedd/stadiwm.html
+- https://web.archive.org/web/20080516132314/http://www.donaldgordon.org/projects/royalop.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-wales-millennium-centre.html, cy/digwyddiadau/the-wales-millennium-centre.html, cy/lleoedd/wmc.html
+- https://web.archive.org/web/20080715163303/http://www.jesus.ox.ac.uk/history/welsh.php ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/jesus-college-oxford.html, cy/digwyddiadau/jesus-college-oxford.html, cy/llyfrau/jesus-20.html
+- https://web.archive.org/web/20080820231910/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/tonypandy/tonypandy.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/tonypandy.html, cy/brwydrau/tonypandy.html, cy/brwydrau/tonypandy.html
+- https://web.archive.org/web/20080924160549/http://www.bbc.co.uk/wales/northwest/sites/history/pages/romanremains.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/caerytwr.html, cy/lleoedd/caerytwr.html, en/places/caerytwr.html
+- https://web.archive.org/web/20080926163857/http://www.bbc.co.uk/wales/southwest/sites/pontarddulais/pages/rebecca_riots2.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/the-rebecca-riots.html, cy/digwyddiadau/rebecca-rides.html, cy/digwyddiadau/rebecca-rides.html
+- https://web.archive.org/web/20081010030911/http://www.britishmuseum.org/explore/highlights/highlight_objects/pe_prb/t/the_mold_gold_cape.aspx ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-caergwrle-bowl.html, cy/digwyddiadau/the-mold-gold-cape.html, cy/digwyddiadau/the-mold-gold-cape.html
+- https://web.archive.org/web/20081206133040/http://www.bbc.co.uk/wales/southeast/sites/caldicot/pages/article_rlapthorn.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/caldicot.html, cy/trefi/caldicot.html, en/towns/caldicot.html
+- https://web.archive.org/web/20081226045605/http://www.bardsey.org/cymraeg/bardsey/welcome.asp ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/enlli.html, cy/lleoedd/enlli.html, cy/lleoedd/enlli.html
+- https://web.archive.org/web/20090205213452/http://www.bbc.co.uk/wales/religion/sites/timeline/pages/religion_in_wales_11.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/sunday-closing-act.html, cy/digwyddiadau/sunday-closing-act.html, en/events/sunday-closing-act.html
+- https://web.archive.org/web/20090216112313/http://wmc.org.uk/index.cfm?UUID=D1A492FF-65B8-F208-5711DE6C8A2D1DAA ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-wales-millennium-centre.html, cy/digwyddiadau/the-wales-millennium-centre.html, cy/lleoedd/wmc.html
+- https://web.archive.org/web/20090324091128/http://www.independent.co.uk/news/people/profiles/cerys-matthews-a-star-is-reborn-408779.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/cerys-matthews.html, cy/pobl/cerys-matthews.html, cy/pobl/cerys-matthews.html
+- https://web.archive.org/web/20090814213642/http://www.bbc.co.uk/wales/northwest/sites/celts/pages/caer_y_twr.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/caerytwr.html, cy/lleoedd/caerytwr.html, cy/lleoedd/caerytwr.html
+- https://web.archive.org/web/20091105085847/http://www.portal.state.pa.us/portal/server.pt/community/groups/4286/welsh/471948 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/llwybrau/world.html, en/trails/world.html
+- https://web.archive.org/web/20091126110428/http://www.wru.co.uk/22630.php ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/tasker-watkins.html, en/people/tasker-watkins.html
+- https://web.archive.org/web/2010/http://www.bbc.co.uk/wales/southwest/sites/pontarddulais/pages/rebecca_riots2.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/pontarddulais.html, en/towns/pontarddulais.html
+- https://web.archive.org/web/20100104150035/http://www.bbc.co.uk/wales/southeast/sites/rct/pages/towercolliery.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-miners-buy-tower.html, cy/digwyddiadau/the-miners-buy-tower.html, cy/digwyddiadau/the-miners-buy-tower.html
+- https://web.archive.org/web/20100216010832/http://www.heneb.co.uk/llynhlc/llynhlcareasenglish/Bardsey1.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/clynnog.html, cy/lleoedd/enlli.html, cy/lleoedd/enlli.html
+- https://web.archive.org/web/20100608005048/http://www.museumwales.ac.uk/en/2363/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/offerings-at-llyn-cerrig-bach.html, cy/digwyddiadau/offerings-at-llyn-cerrig-bach.html, cy/digwyddiadau/offerings-at-llyn-cerrig-bach.html
+- https://web.archive.org/web/20100803051500/http://www.srgw.demon.co.uk/CremSoc/History/HistSocy.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/william-price.html, en/people/william-price.html
+- https://web.archive.org/web/20100828113744/http://www.bbc.co.uk/wales/mid/sites/brecon_life/pages/franceshoggan.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/frances-hoggan-doctor.html, cy/digwyddiadau/frances-hoggan-doctor.html, cy/pobl/frances-hoggan.html
+- https://web.archive.org/web/20101206031034/http://www.llgc.org.uk/ymgyrchu/Datganoli/PlaidCymru/index-e.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/the-tithe-war-mochdre.html, cy/digwyddiadau/cymru-fydd.html, cy/digwyddiadau/cymru-fydd.html
+- https://web.archive.org/web/20110109005237/http://www.vam.ac.uk/collections/theatre_performance/features/history_of_musicals/the_stars/ivor_novello/index.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html
+- https://web.archive.org/web/20110310082638/http://www.museumwales.ac.uk/en/911 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-first-gorsedd.html, cy/digwyddiadau/the-first-gorsedd.html, cy/digwyddiadau/the-first-gorsedd.html
+- https://web.archive.org/web/20110523030859/http://www.eisteddfod.org.uk/english/content.php?nID=55 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/neath.html, en/towns/neath.html
+- https://web.archive.org/web/20110605021438/http://www.deremilitari.org/resources/sources/owainglyndwr.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/aberystwyth-and-harlech-retaken.html, cy/brwydrau/aberystwyth-and-harlech-retaken.html, cy/brwydrau/craig-y-dorth.html
+- https://web.archive.org/web/20110606110332/http://tps.cr.nps.gov/nhl/detail.cfm?ResourceId=-248779612&ResourceType=Building ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-welsh-tract.html, cy/digwyddiadau/the-welsh-tract.html, cy/digwyddiadau/the-welsh-tract.html
+- https://web.archive.org/web/20110708111456/http://www.caerwys-town.com/thomaswynne.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-caerwys-eisteddfod.html, cy/digwyddiadau/the-caerwys-eisteddfod.html, en/events/the-caerwys-eisteddfod.html
+- https://web.archive.org/web/20110718143934/http://webapps.rhondda-cynon-taff.gov.uk/heritagetrail/cynon/mountain_ash/mountainash.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/mountain-ash.html, cy/trefi/mountain-ash.html, cy/trefi/mountain-ash.html
+- https://web.archive.org/web/20110722094439/http://wru.co.uk/14256.php?player=33335&includeref=dynamic ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/sam-warburton.html, cy/pobl/sam-warburton.html, en/people/sam-warburton.html
+- https://web.archive.org/web/20110724185643/http://www.bridgend.gov.uk/web/groups/public/documents/services/048216.hcsp ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/bridgend.html, en/towns/bridgend.html
+- https://web.archive.org/web/20110809202006/http://www.wrexham.gov.uk/english/heritage/welsh_football/index.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/football-association-of-wales.html, en/events/football-association-of-wales.html
+- https://web.archive.org/web/20110916114757/http://www.coflein.gov.uk/en/site/33/details/CARDIFF+CASTLE/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/cardiff.html, cy/digwyddiadau/a-fort-at-cardiff.html, cy/pobl/kelly-jones.html
+- https://web.archive.org/web/20110928063648/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/big_anthem_fawr/anthem_baf.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/hen-wlad-fy-nhadau.html, cy/trefi/maesteg.html, en/events/hen-wlad-fy-nhadau.html
+- https://web.archive.org/web/20111006151626/http://www.rugbyworldcup.com/home/news/newsid=2057124.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/sam-warburton.html, en/people/sam-warburton.html
+- https://web.archive.org/web/20120129092402/http://www.walesonline.co.uk/news/welsh-politics/welsh-politics-news/2009/12/01/profile-of-carwyn-jones-91466-25292414/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/carwyn-jones.html, en/people/carwyn-jones.html
+- https://web.archive.org/web/20120204133823/http://owain.vaughan.com/1535c26/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-laws-in-wales-acts.html, cy/digwyddiadau/the-laws-in-wales-acts.html, cy/digwyddiadau/the-laws-in-wales-acts.html
+- https://web.archive.org/web/20120218161049/http://www.rcahmw.gov.uk/HI/ENG/Heritage+of+Wales/World+Heritage+Wales/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/pontcysyllte-world-heritage.html, cy/digwyddiadau/pontcysyllte-world-heritage.html, cy/digwyddiadau/pontcysyllte-world-heritage.html
+- https://web.archive.org/web/20120306041245/http://www.museumwales.ac.uk/en/2351/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-first-iron.html, cy/digwyddiadau/the-first-iron.html, cy/digwyddiadau/the-first-iron.html
+- https://web.archive.org/web/20120306041351/http://www.museumwales.ac.uk/en/1479/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-caergwrle-bowl.html, cy/digwyddiadau/the-caergwrle-bowl.html, cy/digwyddiadau/the-caergwrle-bowl.html
+- https://web.archive.org/web/20120401083044/http://www.coflein.gov.uk/en/site/95692/details/ABER+CASTLE+OR+PEN-Y-MWD+MOUND/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-prince-of-wales.html, cy/pobl/gwenllian-ferch-llywelyn.html, en/events/dafydd-prince-of-wales.html
+- https://web.archive.org/web/20120409142240/http://www.le.ac.uk/ulas/publications/2001_Ann_Report_projects/port_talbot.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-abbey-works.html, cy/digwyddiadau/the-abbey-works.html, cy/digwyddiadau/the-abbey-works.html
+- https://web.archive.org/web/20120426050653/http://www.jonesbryn.plus.com/wastronhist/people/jjones/p_jjones.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/john-jones-seryddwr.html, cy/pobl/john-jones-seryddwr.html, cy/pobl/john-jones-seryddwr.html
+- https://web.archive.org/web/20120612085348/http://arts.brighton.ac.uk/whats-on/student-shows/past-shows-and-events/celebrating-150-years-of-art-and-design ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/julien-macdonald.html, en/people/julien-macdonald.html
+- https://web.archive.org/web/20120703003338/http://www.museumwales.ac.uk/en/roman ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-fortress-at-caerleon.html, cy/digwyddiadau/the-fortress-at-caerleon.html, cy/erthyglau/cymru-yn-erbyn-rhufain.html
+- https://web.archive.org/web/20120815144757/http://www.carcanet.co.uk/np75.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gillian-clarke.html, cy/pobl/gillian-clarke.html, cy/pobl/gillian-clarke.html
+- https://web.archive.org/web/20120819173945/http://www.coflein.gov.uk/en/site/306687/details/BONT+NEWYDD+CAVE;BONT-NEWYDD+CAVE;+PONTNEWYDD+CAVE/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/pontnewydd.html, en/places/pontnewydd.html
+- https://web.archive.org/web/20121018111405/http://www.heneb.co.uk/ffestiniogcharacter/ffeshisteng.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-ffestiniog-railway-opens.html, cy/digwyddiadau/the-slate-tax-abolished.html, cy/erthyglau/industry.html
+- https://web.archive.org/web/20121022160601/http://www.britishmuseum.org/whats_on/touring_exhibitions_and_loans/sharing_the_treasures.aspx ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/art-in-kendricks-cave.html, cy/digwyddiadau/art-in-kendricks-cave.html, cy/digwyddiadau/art-in-kendricks-cave.html
+- https://web.archive.org/web/20121113221455/http://www.bbc.co.uk/wales/southeast/tours/events/pages/doctorwho_s1e11.shtml?2 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/wmc.html, en/places/wmc.html
+- https://web.archive.org/web/20121126085615/http://ngm.nationalgeographic.com/2012/12/doggerland/spinney-text ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-ice-retreats.html, cy/digwyddiadau/the-ice-retreats.html, cy/digwyddiadau/the-ice-retreats.html
+- https://web.archive.org/web/20121225231946/http://www.bodelwyddan-castle.co.uk/history.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/bodelwyddan.html, cy/trefi/bodelwyddan.html, cy/trefi/bodelwyddan.html
+- https://web.archive.org/web/20130103083509/http://www.bbc.co.uk/wales/southeast/sites/wmc/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/wmc.html, en/places/wmc.html
+- https://web.archive.org/web/20130504114440/http://www.aber.ac.uk/en/development/alumniprofiles/some-notable-alumni/carwynjones/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/bridgend.html, en/towns/bridgend.html
+- https://web.archive.org/web/20130619052707/http://www.swansea.gov.uk/index.cfm?articleid=35750 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/copperopolis.html, cy/digwyddiadau/copperopolis.html, cy/digwyddiadau/copperopolis.html
+- https://web.archive.org/web/20130715220938/http://www.museumwales.ac.uk/en/whatson/?event_id=6735 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-mold-gold-cape.html, cy/digwyddiadau/the-mold-gold-cape.html, cy/digwyddiadau/the-mold-gold-cape.html
+- https://web.archive.org/web/20130801231755/http://www.cpat.demon.co.uk/projects/longer/churches/conwy/16350.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/abergele.html, en/towns/abergele.html
+- https://web.archive.org/web/20130822110555/http://www.livemusicnow.org.uk/board_of_governors ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/eluned-morgan.html, en/people/eluned-morgan.html
+- https://web.archive.org/web/20130922135530/http://www.museum.tv/archives/etv/W/htmlW/williamsray/williamsray.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/raymond-williams.html, cy/pobl/raymond-williams.html, cy/pobl/raymond-williams.html
+- https://web.archive.org/web/20130928085753/http://www.museumwales.ac.uk/en/426/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html, cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html, cy/digwyddiadau/penrhyn-quarry-opens-at-caebraichycafn.html
+- https://web.archive.org/web/20130930120845/http://www.museumwales.ac.uk/en/425/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/the-slate-museum-opens-at-llanberis.html
+- https://web.archive.org/web/20131122034144/http://www.literaturewales.org/writers-of-wales/i/133615/desc/hopwood-mererid/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/mererid-hopwood.html, cy/pobl/mererid-hopwood.html, cy/pobl/mererid-hopwood.html
+- https://web.archive.org/web/20131203120031/http://www.trinityhouse.co.uk/lighthouses/lighthouse_list/mumbles.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/bonnie-tyler.html, cy/trefi/mumbles.html, en/people/bonnie-tyler.html
+- https://web.archive.org/web/20131218080311/http://www.cofiadurcahcymru.org.uk/arch/query/page.php?watprn=GAT5550&dbname=gat&tbname=core ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/dolbadarn.html, cy/lleoedd/dolbadarn.html, cy/lleoedd/dolbadarn.html
+- https://web.archive.org/web/20140107080453/http://www.museumwales.ac.uk/en/swansea/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/waterfront-museum.html, cy/lleoedd/waterfront-museum.html, cy/lleoedd/waterfront-museum.html
+- https://web.archive.org/web/20140417140930/http://www.itv.com/news/wales/story/2014-04-15/section-of-a477-to-officially-open-after-68m-upgrade ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/llanddowror.html, cy/pobl/griffith-jones.html, cy/trefi/llanddowror.html
+- https://web.archive.org/web/20140428073446/http://www.bbc.co.uk/wales/history/sites/themes/society/language_education.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-welsh-not.html, cy/digwyddiadau/the-welsh-not.html, cy/digwyddiadau/the-welsh-not.html
+- https://web.archive.org/web/20140530084617/http://penarthtown.co.uk/civicinsignia.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/ross-lovegrove.html, cy/trefi/penarth.html, en/people/ross-lovegrove.html
+- https://web.archive.org/web/20140626031911/http://www.outwardbound.net/about-us/history/the-birth-of-outward-bound/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/aberdyfi.html, en/towns/aberdyfi.html
+- https://web.archive.org/web/20140714144426/http://www.museumwales.ac.uk/rhagor/article/1969 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/barclodiad-y-gawres.html, cy/digwyddiadau/bryn-celli-ddu.html, cy/digwyddiadau/the-first-farmers.html
+- https://web.archive.org/web/20140716074712/http://www.britishmuseum.org/explore/highlights/highlight_objects/pe_prb/d/decorated_horse_jaw.aspx ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/art-in-kendricks-cave.html, cy/digwyddiadau/art-in-kendricks-cave.html, cy/digwyddiadau/art-in-kendricks-cave.html
+- https://web.archive.org/web/20140810073504/http://www.lichfield-cathedral.org/about-us/treasures/st-chad-gospels ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/early-written-welsh.html, cy/digwyddiadau/early-written-welsh.html, cy/digwyddiadau/early-written-welsh.html
+- https://web.archive.org/web/20140901064142/http://www.usatoday.com/story/news/world/2014/08/31/nato-summit-heads-of-state-newport-wales/14524803/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-nato-summit.html, cy/digwyddiadau/the-nato-summit.html, cy/digwyddiadau/the-nato-summit.html
+- https://web.archive.org/web/20140904212141/http://www.theguardian.com/world/2014/sep/04/ukraine-nato-ceasefire-leaders-welcome-putin-poroshenko ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-nato-summit.html, cy/digwyddiadau/the-nato-summit.html, en/events/the-nato-summit.html
+- https://web.archive.org/web/20141218140824/http://www.bracklaordnance.co.uk/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/bridgend.html, en/towns/bridgend.html
+- https://web.archive.org/web/20150222233255/http://sainwales.com/store/sain/sain-scd2718 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/gwenallt.html, en/people/gwenallt.html
+- https://web.archive.org/web/20150411225207/http://www.llgc.org.uk/ymgyrchu/Iaith/TyngedIaith/tynged.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-treachery-of-the-blue-books.html, cy/digwyddiadau/the-treachery-of-the-blue-books.html, cy/digwyddiadau/the-treachery-of-the-blue-books.html
+- https://web.archive.org/web/20150416005228/http://www.pmsa.org.uk/pmsa-database/11864/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-empire-games-in-cardiff.html, cy/pobl/howard-winstone.html, cy/pobl/howard-winstone.html
+- https://web.archive.org/web/20150717063914/http://www.coflein.gov.uk/en/site/91392/details/ABBEY+WORKS,+MARGAM+STEEL+WORKS,+MARGAM/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-abbey-works.html, cy/digwyddiadau/the-abbey-works.html, cy/digwyddiadau/the-abbey-works.html
+- https://web.archive.org/web/20150723223040/https://www.llgc.org.uk/en/collections/digital-gallery/digitalmirror-manuscripts/the-middle-ages/blackbookofcarmarthen/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/cantre.html, cy/chwedlau/cantre.html, cy/digwyddiadau/the-black-book-of-carmarthen.html
+- https://web.archive.org/web/20150914095653/http://www.100welshheroes.com/en/biography/jamesdeanbradfield ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/james-dean-bradfield.html, cy/pobl/james-dean-bradfield.html, en/people/james-dean-bradfield.html
+- https://web.archive.org/web/20150914101853/http://www.100welshheroes.com/en/biography/aneurinbevan ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-nhs.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html, en/events/the-nhs.html
+- https://web.archive.org/web/20150923173544/http://www.archaeologyuk.org/ba/ba61/feat3.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-red-lady-of-paviland.html, cy/digwyddiadau/the-red-lady-of-paviland.html, cy/digwyddiadau/the-red-lady-of-paviland.html
+- https://web.archive.org/web/20150924010724/http://www.faw.org.uk/AboutFaw.ink ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/football-association-of-wales.html, cy/digwyddiadau/football-association-of-wales.html, cy/digwyddiadau/football-association-of-wales.html
+- https://web.archive.org/web/20160303190005/http://www.heneb.co.uk/Trawsfynyddhlc/trawsengareas/traws17.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/montgomery-castle-taken.html, cy/brwydrau/william-rufus-in-wales.html, cy/chwedlau/blodeuwedd.html
+- https://web.archive.org/web/20160303195534/http://www.archivesnetworkwales.info/cgi-bin/anw/fulldesc_nofr?inst_id=1&coll_id=20265&expand= ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/teyrnas-y-copr.html, cy/lleoedd/hafod.html, cy/pobl/john-henry-vivian.html
+- https://web.archive.org/web/20160303200655/http://www.cpat.org.uk/educate/leaflets/medieval/medieval.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/counties-with-welsh-names.html, cy/digwyddiadau/counties-with-welsh-names.html, cy/pobl/hywel-fychan.html
+- https://web.archive.org/web/20160303223507/http://www.coflein.gov.uk/en/site/27548/details/ST+DWYNWEN& ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/dwynwen.html, cy/chwedlau/dwynwen.html, cy/lleoedd/llysrhosyr.html
+- https://web.archive.org/web/20160331091542/http://your.caerphilly.gov.uk/abervalleyheritage/visit-us/heritage-trail ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/senghenydd.html, cy/lleoedd/senghennydd.html, cy/lleoedd/senghennydd.html
+- https://web.archive.org/web/20160412051724/http://sondheim.org/student-competition/2011-2/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/taron-egerton.html, cy/pobl/taron-egerton.html, en/people/taron-egerton.html
+- https://web.archive.org/web/20160420172820/http://www.independent.co.uk/news/people/profiles/catherine-zeta-jones-darling-bud-with-a-steely-core-2268655.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/catherine-zeta-jones.html, cy/pobl/catherine-zeta-jones.html, cy/pobl/catherine-zeta-jones.html
+- https://web.archive.org/web/20160423064336/http://www.heneb.co.uk/hlcpenmon/08llanfaes.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/hywel-and-cynan.html, cy/digwyddiadau/edwards-ring-of-iron.html, cy/digwyddiadau/llywelyn-fawr-dies.html
+- https://web.archive.org/web/20160424062429/http://cadw.gov.wales/historicenvironment/protection/worldheritage/blaenavon/?lang=en ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/the-peak-of-coal.html
+- https://web.archive.org/web/20160923191545/http://www.walesonline.co.uk/news/wales-news/new-welsh-language-bible---korea-2444886 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-bible-revised.html, cy/digwyddiadau/the-bible-revised.html, cy/digwyddiadau/the-bible-revised.html
+- https://web.archive.org/web/20161220064739/http://www.philological.bham.ac.uk/polverg/25eng.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/a-welsh-king.html, cy/digwyddiadau/a-welsh-king.html, cy/digwyddiadau/a-welsh-king.html
+- https://web.archive.org/web/20170204112050/http://www.laugharnecorporation.co.uk/2010/10/when-why-and-by-whom-was-laugharne.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/talacharn.html, cy/lleoedd/talacharn.html, cy/lleoedd/talacharn.html
+- https://web.archive.org/web/20170304085346/http://www.bbc.co.uk/wales/arts/sites/ioan-gruffudd/pages/biography.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/onthisday.html, cy/pobl/ioan-gruffudd.html, cy/pobl/ioan-gruffudd.html
+- https://web.archive.org/web/20170329143516/https://www.aber.ac.uk/en/about-us/history/timelinepart1/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/a-university-for-wales.html, cy/digwyddiadau/a-university-for-wales.html, en/events/a-university-for-wales.html
+- https://web.archive.org/web/20170503052319/http://cadw.gov.wales/daysout/rhuddlancastle/?lang=en ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/statute-of-rhuddlan.html, cy/digwyddiadau/statute-of-rhuddlan.html, cy/lleoedd/rhuddlan.html
+- https://web.archive.org/web/20170620061117/http://www.cpat.org.uk/educate/guides/dinasb/dinasb.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/bryngaerau-cymru.html, cy/lleoedd/dinasbran.html, cy/lleoedd/dinasbran.html
+- https://web.archive.org/web/20170702053329/http://www.cilmeri.org/eng/?page_id=5 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/irfon-bridge-cilmeri.html, cy/digwyddiadau/death-at-cilmeri.html, cy/lleoedd/cilmeri.html
+- https://web.archive.org/web/20170830234559/http://hansard.millbanksystems.com/written_answers/1955/dec/20/capital-of-principality-cardiff ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/cardiff-named-capital.html, cy/digwyddiadau/cardiff-named-capital.html, cy/pobl/ken-follett.html
+- https://web.archive.org/web/20180623165334/http://www.nuffield.ox.ac.uk/politics/aberfan/chap1.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/aberfan.html, cy/digwyddiadau/aberfan.html, cy/digwyddiadau/aberfan.html
+- https://web.archive.org/web/20180813144028/http://cadw.gov.wales/venuehire/weddingsandweddingphotography/?lang=en ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/plasmawr.html, cy/lleoedd/plasmawr.html, en/places/plasmawr.html
+- https://web.archive.org/web/20180911003600/http://cadw.gov.wales/daysout/harlechcastle/?lang=en ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/owain-takes-harlech-and-aberystwyth.html, cy/brwydrau/the-long-siege-of-harlech.html, cy/brwydrau/the-long-siege-of-harlech.html
+- https://web.archive.org/web/20180917132152/http://www.lauraashley.com/uk/about-laura-ashley/heritage/page/heritage ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/laura-ashley.html, cy/pobl/laura-ashley.html, cy/pobl/laura-ashley.html
+- https://web.archive.org/web/20181120222533/http://www.visitcardiff.com/about-cardiff/cardiff-history ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/cardiff.html, cy/brwydrau/cardiff.html, cy/brwydrau/cardiff.html
+- https://web.archive.org/web/20190207034355/http://www.bbc.co.uk/blogs/wales/entries/a1b7c602-5c9b-3bc1-ba13-fd64dc068ffc ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brenhinoedd/deheubarth.html, cy/brwydrau/cardigan-and-cilgerran-taken.html, cy/digwyddiadau/the-carmarthen-eisteddfod.html
+- https://web.archive.org/web/20190224231516/http://globalheritagestone.com/other-projects/ghsr/designations/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-slate-landscape-world-heritage.html, cy/digwyddiadau/welsh-slate-at-its-peak.html, cy/erthyglau/slate-roofing-the-world.html
+- https://web.archive.org/web/20190507111803/https://sainwales.com/store/sain/sain-scd-2372 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/ryan-davies.html, cy/pobl/ryan-davies.html, en/people/ryan-davies.html
+- https://web.archive.org/web/20190507193824/https://www.library.wales/davidlloydgeorge/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/a-welsh-prime-minister.html, cy/digwyddiadau/a-welsh-prime-minister.html, cy/lleoedd/llanystumdwy.html
+- https://web.archive.org/web/20190803031247/http://www.royalmintmuseum.org.uk/history/timeline/index.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/llantrisant.html, cy/trefi/llantrisant.html, cy/trefi/llantrisant.html
+- https://web.archive.org/web/20190803110710/https://www.royalmint.com/aboutus/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/llantrisant.html, cy/trefi/llantrisant.html, en/towns/llantrisant.html
+- https://web.archive.org/web/20190919082148/https://www.cardiff.ac.uk/news/view/654809-chancellor-steps-down ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/martin-evans.html, cy/pobl/martin-evans.html, cy/pobl/martin-evans.html
+- https://web.archive.org/web/20191101192223/http://telephonecollecting.org/DavidHughes.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-microphone.html, cy/digwyddiadau/the-microphone.html, cy/digwyddiadau/the-microphone.html
+- https://web.archive.org/web/20191212134750/https://www.boxingmonthly.com/stories/his-dream-must-have-seemed-so-close-the-overlooked-life-of-freddie-welsh/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/freddie-welsh-world-champion.html, cy/digwyddiadau/freddie-welsh-world-champion.html, cy/digwyddiadau/freddie-welsh-world-champion.html
+- https://web.archive.org/web/20200109073214/https://deadline.com/2019/01/rosamund-pike-kate-winslet-and-taron-egerton-moominvalley-1202543710/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/taron-egerton.html, en/people/taron-egerton.html
+- https://web.archive.org/web/20200219103806/http://www.jonesbryn.plus.com/wastronhist/people/isaacroberts/p_iroberts.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/onthisday.html, cy/pobl/isaac-roberts.html, cy/pobl/isaac-roberts.html
+- https://web.archive.org/web/20200804231501/https://catholicchurchourladyandstrichardgwynllanidloes.com/congregation/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/richard-gwyn-executed.html, cy/pobl/richard-gwyn.html, en/events/richard-gwyn-executed.html
+- https://web.archive.org/web/20200927110658/https://www.wrexham-history.com/saint-richard-gwyn-wrexham/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/richard-gwyn-executed.html, cy/digwyddiadau/richard-gwyn-executed.html, cy/digwyddiadau/richard-gwyn-executed.html
+- https://web.archive.org/web/20201211192007/http://www.canolfanglyndwr.org/pennal-letter.php ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-pennal-letter.html, cy/digwyddiadau/the-pennal-letter.html, cy/digwyddiadau/the-pennal-letter.html
+- https://web.archive.org/web/20210119201820/http://www.oxfordwelshmvc.org.uk/recordings/at%20home%20cd/panfornos.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/ryan-davies.html, cy/pobl/ryan-davies.html, en/people/ryan-davies.html
+- https://web.archive.org/web/20210123210503/https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/reform1902-14/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-education-act.html, cy/digwyddiadau/the-education-act.html, cy/digwyddiadau/the-education-act.html
+- https://web.archive.org/web/20210308130200/https://www.bosworthbattlefield.org.uk/site-history/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/bosworth.html, cy/digwyddiadau/victory-at-bosworth.html, cy/digwyddiadau/victory-at-bosworth.html
+- https://web.archive.org/web/20210414111300/https://lordslibrary.parliament.uk/royal-albert-hall-at-150/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/charlotte-church.html, cy/pobl/howard-winstone.html, en/people/charlotte-church.html
+- https://web.archive.org/web/20210430160824/https://www.faw.cymru/en/news/new-visual-identity/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/wales-women-at-the-euros.html, en/events/wales-women-at-the-euros.html
+- https://web.archive.org/web/20210516180636/https://www.hollywoodreporter.com/movies/movie-news/box-office-milestone-kingsman-crosses-792369/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/taron-egerton.html, en/people/taron-egerton.html
+- https://web.archive.org/web/20210823160852/https://coflein.gov.uk/en/site/268123/?term=FIBUA ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/epynt.html, en/long-reads/epynt.html
+- https://web.archive.org/web/20210825151701/https://museum.wales/iron_age_teachers/hillforts/tre_ceiri/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/trer-ceiri.html, cy/digwyddiadau/trer-ceiri.html, cy/digwyddiadau/trer-ceiri.html
+- https://web.archive.org/web/20210906134517/https://www.nfu-cymru.org.uk/campaigns/we-are-welsh-farming/epynt-a-lost-community/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/epynt-remembered-85-years-on.html, cy/digwyddiadau/epynt-remembered-85-years-on.html, cy/erthyglau/cymru-yn-y-rhyfel.html
+- https://web.archive.org/web/20210929024613/https://www.llechi.cymru/nomination ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/welsh-slate-at-its-peak.html, cy/erthyglau/slate-roofing-the-world.html, cy/pobl/dafydd-wigley.html
+- https://web.archive.org/web/20211023141355/https://www.faw.cymru/en/news/them-where-200-games-began-cymru-women/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/wales-women-at-the-euros.html, cy/digwyddiadau/wales-women-at-the-euros.html, en/events/wales-women-at-the-euros.html
+- https://web.archive.org/web/20211110161446/https://www.visitwales.com/en-us/things-do/attractions/tv-and-film-locations/lights-camera-action-welsh-film-and-tv-locations ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dinorwig-quarry-closes.html, en/events/dinorwig-quarry-closes.html
+- https://web.archive.org/web/20220121110846/https://public.oed.com/blog/june-2016-update-release-notes-the-long-knife/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-treachery-of-the-blue-books.html, cy/digwyddiadau/the-treachery-of-the-blue-books.html, en/events/the-treachery-of-the-blue-books.html
+- https://web.archive.org/web/20220214094633/https://www.futuregenerations.wales/team/sophie-howe/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-future-generations-act.html, cy/digwyddiadau/the-future-generations-act.html, en/events/the-future-generations-act.html
+- https://web.archive.org/web/20220221210701/https://www.bbc.co.uk/historyofthebbc/buildings/broadcasting-house-cardiff/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/radio-comes-to-wales.html, cy/digwyddiadau/radio-comes-to-wales.html, cy/digwyddiadau/radio-comes-to-wales.html
+- https://web.archive.org/web/20220707182055/https://www.dyfedarchaeology.org.uk/wp/discovery/projects/carmarthen/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/owain-takes-carmarthen.html, cy/brwydrau/the-siege-of-carmarthen-and-the-bridge-on-the-tywi.html, cy/brwydrau/the-siege-of-carmarthen-and-the-bridge-on-the-tywi.html
+- https://web.archive.org/web/20220728141402/https://genome.ch.bbc.co.uk/34c9dd713c62428c970a490ef1d43746 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/18-poems.html, cy/digwyddiadau/under-milk-wood.html, cy/digwyddiadau/under-milk-wood.html
+- https://web.archive.org/web/20220916230416/https://www.thenational.wales/news/20075559.call-british-museum-return-mold-gold-cape/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-mold-gold-cape.html, cy/lleoedd/mold.html, en/events/the-mold-gold-cape.html
+- https://web.archive.org/web/20220929122416/https://museum.wales/news/404/Origins-in-search-of-Early-Wales/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-red-lady-of-paviland.html, cy/digwyddiadau/the-red-lady-of-paviland.html, cy/digwyddiadau/the-red-lady-of-paviland.html
+- https://web.archive.org/web/20230718233643/https://www.nationaltrust.org.uk/visit/wales/sugar-loaf-and-usk-valley/the-skirrid-trail-in-the-sugar-loaf-and-usk-valley ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/leys.html, cy/pobl/raymond-williams.html, cy/trefi/llanfihangel-crucorney.html
+- https://web.archive.org/web/20230925074520/https://coflein.gov.uk/en/site/56668/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html, cy/erthyglau/bryngaerau-cymru.html, cy/erthyglau/bryngaerau-cymru.html
+- https://web.archive.org/web/20231116173506/https://archiveshub.jisc.ac.uk/search/archives/9e1d660d-4ee7-3cbb-affe-6e80d028d727 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/tenby-taken-by-night.html, cy/digwyddiadau/escape-from-tenby.html, cy/digwyddiadau/escape-from-tenby.html
+- https://web.archive.org/web/20240422192354/http://www.llechicymru.info/IPSLWJParry.english.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/slate-roofing-the-world.html, cy/lleoedd/penrhyn-quarry.html, cy/pobl/w-j-parry.html
+- https://web.archive.org/web/20240521190813/https://coflein.gov.uk/en/site/407068/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html, cy/digwyddiadau/the-first-farmers.html, en/events/the-axe-factory-at-graig-lwyd.html
+- https://web.archive.org/web/20241204115833/https://coflein.gov.uk/en/site/300812/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/art-in-kendricks-cave.html, en/events/art-in-kendricks-cave.html
+- https://web.archive.org/web/20250114231512/https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/hendregadredd-manuscript ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/llyfrau/hendregadredd.html, cy/llyfrau/myvyrian.html
+- https://web.archive.org/web/20250122000639/https://www.slow-journalism.com/from-the-archive/i-curse-the-day-i-was-born-a-welshman ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/john-jenkins-sentenced.html, cy/digwyddiadau/john-jenkins-sentenced.html, cy/digwyddiadau/john-jenkins-sentenced.html
+- https://web.archive.org/web/20250126133042/https://coflein.gov.uk/en/site/300889/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html, en/events/the-axe-factory-at-graig-lwyd.html
+- https://web.archive.org/web/20250430135435/https://cofgar.wales/discover/selected-treasure-banknote/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/banc-yr-eidion-du.html, cy/pobl/david-jones-llandovery.html, en/long-reads/black-ox-bank.html
+- https://web.archive.org/web/20251209010300/https://www.library.wales/about-nlw/about-us/about-us ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/national-library-and-museum.html, cy/digwyddiadau/national-library-and-museum.html, cy/lleoedd/library.html
+- https://welshicons.org/?p=81800 (500): on cy/digwyddiadau/the-first-welsh-medium-secondary-school.html, cy/digwyddiadau/the-first-welsh-medium-secondary-school.html, cy/trefi/rhyl.html
+- https://wenwales.org.uk/en/welsh-women/elizabeth_andrews/ (403): on cy/pobl/elizabeth-andrews.html, en/people/elizabeth-andrews.html
+- https://wenwales.org.uk/en/welsh-women/hester-mackenzie/ (403): on cy/digwyddiadau/half-and-half.html, cy/pobl/martin-evans.html, en/events/half-and-half.html
+- https://winstonchurchill.org/publications/finest-hour/finest-hour-193/tonypandy-riots-1910-winston-churchills-nemesis/ (403): on cy/brwydrau/tonypandy.html, cy/digwyddiadau/tonypandy-riots.html, cy/digwyddiadau/tonypandy-riots.html
+- https://worldrugbymuseum.com/from-the-vaults/international-rugby/an-eyewitness-account-of-wales-v-new-zealand-1905 (403): on cy/digwyddiadau/wales-beat-the-all-blacks-again.html, cy/digwyddiadau/wales-beat-the-all-blacks.html, cy/digwyddiadau/wales-beat-the-all-blacks.html
+- https://worldrugbymuseum.com/from-the-vaults/international-rugby/rugbys-greatest-upsets-part-2-wales-v-new-zealand-1905 (403): on cy/digwyddiadau/wales-beat-the-all-blacks.html, cy/digwyddiadau/wales-beat-the-all-blacks.html, cy/digwyddiadau/wales-beat-the-all-blacks.html
+- https://www.abandonedcommunities.co.uk/tywi%20valley%202.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/dryslwyn.html, cy/lleoedd/dryslwyn.html, cy/lleoedd/dryslwyn.html
+- https://www.abergeletowncouncil.gov.wales/en/history (Remote end closed connection without response): on cy/trefi/abergele.html, en/towns/abergele.html
+- https://www.abervalleyheritage.co.uk/1913-universal-colliery-disaster/ (Remote end closed connection without response): on cy/digwyddiadau/senghenydd.html, cy/digwyddiadau/senghenydd.html, cy/digwyddiadau/senghenydd.html
+- https://www.akademibokhandeln.se/bok/the-psalter-and-martyrology-of-ricemarch/9781870252300 (429): on cy/digwyddiadau/the-ricemarch-psalter.html, cy/digwyddiadau/the-ricemarch-psalter.html, cy/digwyddiadau/the-ricemarch-psalter.html
+- https://www.akademikernewek.org.uk/place-names/content/tintagel-castle ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/eigr.html, en/people/eigr.html
+- https://www.bach-cantatas.com/Bio/Ellis-Osian.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/onthisday.html, en/onthisday.html
+- https://www.barry.cymru/?p=3731 (Remote end closed connection without response): on cy/trefi/trehafod.html, en/towns/trehafod.html
+- https://www.barry.cymru/history/the-barry-railway/ (Remote end closed connection without response): on cy/digwyddiadau/barry-docks-open.html, cy/erthyglau/industry.html, en/events/barry-docks-open.html
+- https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Hay-on-Wye-Conservation-Area-Appraisal.pdf ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/hay-on-wye.html, cy/trefi/hay-on-wye.html, cy/trefi/hay-on-wye.html
+- https://www.borthstationmuseum.co.uk/ (403): on cy/trefi/borth.html, cy/trefi/borth.html, cy/trefi/borth.html
+- https://www.britannica.com/art/Kulhwch-and-Olwen (403): on cy/pobl/culhwch.html, cy/pobl/olwen.html, en/people/culhwch.html
+- https://www.britannica.com/art/eisteddfod (403): on cy/digwyddiadau/the-first-eisteddfod.html, en/events/the-first-eisteddfod.html
+- https://www.britannica.com/biography/Alfred-Russel-Wallace (403): on cy/digwyddiadau/natural-selection.html, cy/pobl/alfred-russel-wallace.html, en/events/natural-selection.html
+- https://www.britannica.com/biography/Anarawd (403): on cy/digwyddiadau/revenge-for-rhodri.html, cy/pobl/anarawd.html, en/events/revenge-for-rhodri.html
+- https://www.britannica.com/biography/Aneirin (403): on cy/pobl/aneirin.html, en/people/aneirin.html
+- https://www.britannica.com/biography/Aneurin-Bevan (403): on cy/digwyddiadau/the-nhs.html, cy/pobl/aneurin-bevan.html, en/events/the-nhs.html
+- https://www.britannica.com/biography/Ann-Griffiths (403): on cy/pobl/ann-griffiths.html, en/people/ann-griffiths.html
+- https://www.britannica.com/biography/Anthony-Hopkins (403): on cy/pobl/anthony-hopkins.html, en/people/anthony-hopkins.html
+- https://www.britannica.com/biography/Asser (403): on cy/digwyddiadau/asser-writes-alfreds-life.html, cy/pobl/asser.html, en/events/asser-writes-alfreds-life.html
+- https://www.britannica.com/biography/Augustus-John (403): on cy/pobl/augustus-john.html, en/people/augustus-john.html
+- https://www.britannica.com/biography/Bartholomew-Roberts (403): on cy/digwyddiadau/barti-ddu.html, cy/pobl/barti-ddu.html, en/events/barti-ddu.html
+- https://www.britannica.com/biography/Bertrand-Russell (403): on cy/pobl/bertrand-russell.html, en/people/bertrand-russell.html
+- https://www.britannica.com/biography/Boudicca (403): on cy/digwyddiadau/mon-is-saved-by-boudica.html, cy/pobl/buddug.html, en/events/mon-is-saved-by-boudica.html
+- https://www.britannica.com/biography/Brian-Josephson (403): on cy/pobl/brian-josephson.html, en/people/brian-josephson.html
+- https://www.britannica.com/biography/Bryn-Terfel (403): on cy/digwyddiadau/bryn-terfel-in-cardiff.html, cy/pobl/bryn-terfel.html, en/events/bryn-terfel-in-cardiff.html
+- https://www.britannica.com/biography/Cadwallon (403): on cy/digwyddiadau/cadwallon-defeats-northumbria.html, cy/pobl/cadwallon.html, en/events/cadwallon-defeats-northumbria.html
+- https://www.britannica.com/biography/Caratacus (403): on cy/digwyddiadau/caratacus-speaks-in-rome.html, cy/digwyddiadau/caratacuss-last-stand.html, cy/pobl/caratacus.html
+- https://www.britannica.com/biography/Carwyn-Jones (403): on cy/pobl/carwyn-jones.html, en/people/carwyn-jones.html
+- https://www.britannica.com/biography/Cassivellaunus (403): on cy/digwyddiadau/caswallon-against-caesar.html, cy/pobl/caswallon.html, en/events/caswallon-against-caesar.html
+- https://www.britannica.com/biography/Catherine-Zeta-Jones (403): on cy/pobl/catherine-zeta-jones.html, en/people/catherine-zeta-jones.html
+- https://www.britannica.com/biography/Cliff-Morgan (403): on cy/pobl/cliff-morgan.html, en/people/cliff-morgan.html
+- https://www.britannica.com/biography/Clive-Granger (403): on cy/pobl/clive-granger.html, en/people/clive-granger.html
+- https://www.britannica.com/biography/Cunedda-Wledig (403): on cy/digwyddiadau/cunedda-comes-to-gwynedd.html, cy/pobl/cunedda.html, en/events/cunedda-comes-to-gwynedd.html
+- https://www.britannica.com/biography/Cunobelinus (403): on cy/pobl/cynfelyn.html, en/people/cynfelyn.html
+- https://www.britannica.com/biography/Cynan-Garwyn-of-Powys (403): on cy/pobl/cynan-garwyn.html, en/people/cynan-garwyn.html
+- https://www.britannica.com/biography/Cynddelw-Brydydd-Mawr (403): on cy/pobl/cynddelw.html, en/people/cynddelw.html
+- https://www.britannica.com/biography/Dafydd-ap-Edmwnd (403): on cy/digwyddiadau/the-carmarthen-eisteddfod.html, cy/pobl/dafydd-ab-edmwnd.html, en/events/the-carmarthen-eisteddfod.html
+- https://www.britannica.com/biography/Dafydd-ap-Gwilym (403): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/pobl/dafydd-ap-gwilym.html, en/events/dafydd-ap-gwilym.html
+- https://www.britannica.com/biography/Daniel-Owen (403): on cy/pobl/daniel-owen.html, en/people/daniel-owen.html
+- https://www.britannica.com/biography/Dannie-Abse (403): on cy/pobl/dannie-abse.html, en/people/dannie-abse.html
+- https://www.britannica.com/biography/David-Hughes (403): on cy/digwyddiadau/the-microphone.html, cy/pobl/david-edward-hughes.html, en/events/the-microphone.html
+- https://www.britannica.com/biography/David-Jones-English-artist-and-writer (403): on cy/pobl/david-jones-artist.html, en/people/david-jones-artist.html
+- https://www.britannica.com/biography/David-Lloyd-George (403): on cy/digwyddiadau/a-welsh-prime-minister.html, cy/digwyddiadau/lloyd-george-elected.html, cy/pobl/lloyd-george.html
+- https://www.britannica.com/biography/David-ap-Gruffudd (403): on cy/digwyddiadau/dafydd-fights-on.html, cy/pobl/dafydd-ap-gruffudd.html, en/events/dafydd-fights-on.html
+- https://www.britannica.com/biography/David-ap-Llywelyn (403): on cy/digwyddiadau/dafydd-prince-of-wales.html, cy/pobl/dafydd-ap-llywelyn.html, en/events/dafydd-prince-of-wales.html
+- https://www.britannica.com/biography/Desmond-Wilkinson-Llewelyn (403): on cy/pobl/desmond-llewelyn.html, en/people/desmond-llewelyn.html
+- https://www.britannica.com/biography/Donald-Watts-Davies (403): on cy/pobl/donald-davies.html, en/people/donald-davies.html
+- https://www.britannica.com/biography/Dylan-Thomas (403): on cy/digwyddiadau/18-poems.html, cy/pobl/dylan-thomas.html, en/events/18-poems.html
+- https://www.britannica.com/biography/Edmwnd-Prys (403): on cy/digwyddiadau/the-psalms-in-song.html, cy/pobl/edmwnd-prys.html, en/events/the-psalms-in-song.html
+- https://www.britannica.com/biography/Edward-II-king-of-England (403): on cy/digwyddiadau/an-english-prince-of-wales.html, en/events/an-english-prince-of-wales.html
+- https://www.britannica.com/biography/Edward-Lhuyd (403): on cy/digwyddiadau/lhuyd-shows-welsh-has-sister-tongues.html, cy/pobl/edward-lhuyd.html, en/events/lhuyd-shows-welsh-has-sister-tongues.html
+- https://www.britannica.com/biography/Elaine-Morgan (403): on cy/pobl/elaine-morgan.html, en/people/elaine-morgan.html
+- https://www.britannica.com/biography/Elihu-Yale (403): on cy/digwyddiadau/yale.html, cy/pobl/elihu-yale.html, en/events/yale.html
+- https://www.britannica.com/biography/Ellis-Wynne (403): on cy/digwyddiadau/the-visions-of-the-sleeping-bard.html, cy/pobl/ellis-wynne.html, en/events/the-visions-of-the-sleeping-bard.html
+- https://www.britannica.com/biography/Emlyn-Williams (403): on cy/pobl/emlyn-williams.html, en/people/emlyn-williams.html
+- https://www.britannica.com/biography/Evan-Evans (403): on cy/pobl/ieuan-fardd.html, en/people/ieuan-fardd.html
+- https://www.britannica.com/biography/Geoffrey-of-Monmouth (403): on cy/pobl/geoffrey-of-monmouth.html, en/people/geoffrey-of-monmouth.html
+- https://www.britannica.com/biography/George-Herbert (403): on cy/pobl/george-herbert.html, en/people/george-herbert.html
+- https://www.britannica.com/biography/Geraint-Evans (403): on cy/pobl/geraint-evans.html, en/people/geraint-evans.html
+- https://www.britannica.com/biography/Giraldus-Cambrensis (403): on cy/digwyddiadau/geralds-journey.html, cy/pobl/gerallt-gymro.html, en/events/geralds-journey.html
+- https://www.britannica.com/biography/Gnaeus-Julius-Agricola (403): on cy/digwyddiadau/agricola-completes-the-conquest.html, en/events/agricola-completes-the-conquest.html
+- https://www.britannica.com/biography/Griffith-Jones (403): on cy/digwyddiadau/the-circulating-schools.html, cy/pobl/griffith-jones.html, en/events/the-circulating-schools.html
+- https://www.britannica.com/biography/Gruffudd-ap-Cynan (403): on cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd.html, cy/pobl/gruffudd-ap-cynan.html, en/events/gruffudd-ap-cynan-rebuilds-gwynedd.html
+- https://www.britannica.com/biography/Gruffudd-ap-Llywelyn (403): on cy/digwyddiadau/one-king-for-all-wales.html, cy/digwyddiadau/the-first-king-of-all-wales-falls.html, cy/digwyddiadau/victory-at-glasbury.html
+- https://www.britannica.com/biography/Gruffydd-Robert (403): on cy/digwyddiadau/a-welsh-grammar-in-milan.html, cy/pobl/gruffydd-robert.html, en/events/a-welsh-grammar-in-milan.html
+- https://www.britannica.com/biography/Gutor-Glyn (403): on cy/pobl/guto-r-glyn.html, en/people/guto-r-glyn.html
+- https://www.britannica.com/biography/Gwen-John (403): on cy/pobl/gwen-john.html, en/people/gwen-john.html
+- https://www.britannica.com/biography/Gwyn-Thomas (403): on cy/pobl/gwyn-thomas.html, en/people/gwyn-thomas.html
+- https://www.britannica.com/biography/Harry-Donald-Secombe (403): on cy/pobl/harry-secombe.html, en/people/harry-secombe.html
+- https://www.britannica.com/biography/Henry-Morgan-Welsh-buccaneer (403): on cy/digwyddiadau/henry-morgan-at-panama.html, cy/pobl/henry-morgan.html, en/events/henry-morgan-at-panama.html
+- https://www.britannica.com/biography/Henry-Morton-Stanley (403): on cy/pobl/henry-morton-stanley.html, en/people/henry-morton-stanley.html
+- https://www.britannica.com/biography/Henry-V-king-of-England (403): on cy/pobl/henry-v.html, en/people/henry-v.html
+- https://www.britannica.com/biography/Henry-VII-king-of-England (403): on cy/digwyddiadau/a-welsh-king.html, cy/digwyddiadau/harri-tudur-is-born.html, cy/lleoedd/dale.html
+- https://www.britannica.com/biography/Henry-Vaughan (403): on cy/digwyddiadau/silex-scintillans.html, cy/pobl/henry-vaughan.html, en/events/silex-scintillans.html
+- https://www.britannica.com/biography/Howel-Harris (403): on cy/digwyddiadau/the-family-at-trefeca.html, cy/digwyddiadau/the-methodist-revival.html, cy/pobl/howell-harris.html
+- https://www.britannica.com/biography/Hugh-Emrys-Griffith (403): on cy/pobl/hugh-griffith.html, cy/pobl/hugh-griffith.html, cy/pobl/hugh-griffith.html
+- https://www.britannica.com/biography/Hywel-Dda (403): on cy/digwyddiadau/hywel-dda-dies.html, cy/digwyddiadau/hywel-goes-to-rome.html, cy/digwyddiadau/hywel-rules-most-of-wales.html
+- https://www.britannica.com/biography/Hywel-ab-Owain-Gwynedd (403): on cy/pobl/hywel-ab-owain.html, en/people/hywel-ab-owain.html
+- https://www.britannica.com/biography/Iolo-Goch (403): on cy/pobl/iolo-goch.html, en/people/iolo-goch.html
+- https://www.britannica.com/biography/Isaac-Roberts (403): on cy/pobl/isaac-roberts.html, en/people/isaac-roberts.html
+- https://www.britannica.com/biography/Ivor-John-Allchurch (403): on cy/pobl/ivor-allchurch.html, en/people/ivor-allchurch.html
+- https://www.britannica.com/biography/Ivor-Novello (403): on cy/digwyddiadau/keep-the-home-fires-burning.html, cy/pobl/ivor-novello.html, en/events/keep-the-home-fires-burning.html
+- https://www.britannica.com/biography/Jasper-Tudor-duke-of-Bedford (403): on cy/digwyddiadau/escape-from-tenby.html, cy/pobl/jasper-tudor.html, en/events/escape-from-tenby.html
+- https://www.britannica.com/biography/Jimmy-Wilde (403): on cy/pobl/jimmy-wilde.html, en/people/jimmy-wilde.html
+- https://www.britannica.com/biography/Joe-Calzaghe (403): on cy/pobl/joe-calzaghe.html, en/people/joe-calzaghe.html
+- https://www.britannica.com/biography/John-Cale (403): on cy/pobl/john-cale.html, en/people/john-cale.html
+- https://www.britannica.com/biography/John-Ceiriog-Hughes (403): on cy/pobl/ceiriog.html, en/people/ceiriog.html
+- https://www.britannica.com/biography/John-Charles (403): on cy/pobl/john-charles.html, en/people/john-charles.html
+- https://www.britannica.com/biography/John-Dee (403): on cy/pobl/john-dee.html, en/people/john-dee.html
+- https://www.britannica.com/biography/John-Frost (403): on cy/pobl/john-frost.html, en/people/john-frost.html
+- https://www.britannica.com/biography/John-Gibson (403): on cy/pobl/john-gibson.html, en/people/john-gibson.html
+- https://www.britannica.com/biography/John-Hughes-Welsh-metallurgist (403): on cy/pobl/john-hughes-yuzovka.html, en/people/john-hughes-yuzovka.html
+- https://www.britannica.com/biography/John-Morris-Jones (403): on cy/pobl/john-morris-jones.html, en/people/john-morris-jones.html
+- https://www.britannica.com/biography/Julia-Gillard (403): on cy/pobl/julia-gillard.html, en/people/julia-gillard.html
+- https://www.britannica.com/biography/Kate-Roberts (403): on cy/pobl/kate-roberts.html, en/people/kate-roberts.html
+- https://www.britannica.com/biography/Laura-Ashley (403): on cy/pobl/laura-ashley.html, en/people/laura-ashley.html
+- https://www.britannica.com/biography/Lewis-Glyn-Cothi (403): on cy/pobl/lewys-glyn-cothi.html, en/people/lewys-glyn-cothi.html
+- https://www.britannica.com/biography/Llywarch-Hen-Welsh-poet (403): on cy/pobl/llywarch-hen.html, en/people/llywarch-hen.html
+- https://www.britannica.com/biography/Llywelyn-ap-Gruffudd (403): on cy/digwyddiadau/death-at-cilmeri.html, cy/pobl/llywelyn-ap-gruffudd.html, en/events/death-at-cilmeri.html
+- https://www.britannica.com/biography/Llywelyn-ap-Iorwerth (403): on cy/digwyddiadau/llywelyn-fawr-dies.html, cy/digwyddiadau/llywelyn-fawr-supreme.html, cy/digwyddiadau/llywelyn-strikes-back.html
+- https://www.britannica.com/biography/Maclou (403): on cy/pobl/malo.html, en/people/malo.html
+- https://www.britannica.com/biography/Madog-ap-Maredudd (403): on cy/pobl/madog-ap-maredudd.html, en/people/madog-ap-maredudd.html
+- https://www.britannica.com/biography/Magnus-Maximus (403): on cy/digwyddiadau/macsen-wledig.html, cy/pobl/macsen-wledig.html, en/events/macsen-wledig.html
+- https://www.britannica.com/biography/Maredudd-ap-Owain (403): on cy/digwyddiadau/maredudd-ab-owain.html, cy/digwyddiadau/maredudd-ransoms-his-people.html, cy/pobl/maredudd-ab-owain.html
+- https://www.britannica.com/biography/Margaret-Price (403): on cy/pobl/margaret-price.html, en/people/margaret-price.html
+- https://www.britannica.com/biography/Martin-Evans (403): on cy/pobl/martin-evans.html, en/people/martin-evans.html
+- https://www.britannica.com/biography/Morgan-Llwyd (403): on cy/digwyddiadau/the-book-of-the-three-birds.html, cy/pobl/morgan-llwyd.html, en/events/the-book-of-the-three-birds.html
+- https://www.britannica.com/biography/Mynyddawg-Mwynfawr (403): on cy/pobl/mynyddog-mwynfawr.html, en/people/mynyddog-mwynfawr.html
+- https://www.britannica.com/biography/Neil-Kinnock-Baron-Kinnock-of-Bedwellty (403): on cy/pobl/neil-kinnock.html, en/people/neil-kinnock.html
+- https://www.britannica.com/biography/Philip-Jones-Griffiths (403): on cy/pobl/philip-jones-griffiths.html, en/people/philip-jones-griffiths.html
+- https://www.britannica.com/biography/R-S-Thomas (403): on cy/pobl/r-s-thomas.html, en/people/r-s-thomas.html
+- https://www.britannica.com/biography/R-Williams-Parry (403): on cy/pobl/r-williams-parry.html, en/people/r-williams-parry.html
+- https://www.britannica.com/biography/Ralph-Steadman (403): on cy/pobl/ralph-steadman.html, en/people/ralph-steadman.html
+- https://www.britannica.com/biography/Ray-Milland (403): on cy/pobl/ray-milland.html, en/people/ray-milland.html
+- https://www.britannica.com/biography/Rhodri-Mawr (403): on cy/digwyddiadau/rhodri-ap-merfyn.html, cy/digwyddiadau/rhodri-mawr-defeats-the-vikings.html, cy/digwyddiadau/rhodri-mawr-falls.html
+- https://www.britannica.com/biography/Rhodri-Morgan (403): on cy/pobl/rhodri-morgan.html, en/people/rhodri-morgan.html
+- https://www.britannica.com/biography/Rhys-Prichard (403): on cy/digwyddiadau/canwyll-y-cymry.html, cy/pobl/rhys-prichard.html, en/events/canwyll-y-cymry.html
+- https://www.britannica.com/biography/Rhys-ap-Gruffudd (403): on cy/digwyddiadau/justice-of-south-wales.html, cy/digwyddiadau/the-lord-rhys-dies.html, cy/digwyddiadau/the-lord-rhys.html
+- https://www.britannica.com/biography/Rhys-ap-Tewdwr (403): on cy/digwyddiadau/rhys-ap-tewdwr-falls.html, cy/digwyddiadau/victory-at-llandudoch.html, cy/digwyddiadau/william-at-st-davids.html
+- https://www.britannica.com/biography/Richard-Burton-Welsh-actor (403): on cy/pobl/richard-burton.html, en/people/richard-burton.html
+- https://www.britannica.com/biography/Richard-Davies (403): on cy/pobl/richard-davies.html, en/people/richard-davies.html
+- https://www.britannica.com/biography/Richard-Gwynfor-Evans (403): on cy/digwyddiadau/gwynfor-and-s4c.html, cy/digwyddiadau/gwynfor-evans-elected.html, cy/pobl/gwynfor-evans.html
+- https://www.britannica.com/biography/Richard-Price (403): on cy/digwyddiadau/richard-price-and-liberty.html, cy/pobl/richard-price.html, en/events/richard-price-and-liberty.html
+- https://www.britannica.com/biography/Richard-Roberts-British-inventor (403): on cy/pobl/richard-roberts-engineer.html, en/people/richard-roberts-engineer.html
+- https://www.britannica.com/biography/Richard-Trevithick (403): on cy/digwyddiadau/the-first-railway-locomotive.html, en/events/the-first-railway-locomotive.html
+- https://www.britannica.com/biography/Richard-Wilson (403): on cy/pobl/richard-wilson.html, en/people/richard-wilson.html
+- https://www.britannica.com/biography/Roald-Dahl (403): on cy/pobl/roald-dahl.html, en/people/roald-dahl.html
+- https://www.britannica.com/biography/Robert-Owen (403): on cy/digwyddiadau/robert-owen-at-new-lanark.html, cy/pobl/robert-owen.html, en/events/robert-owen-at-new-lanark.html
+- https://www.britannica.com/biography/Robert-Recorde (403): on cy/digwyddiadau/the-equals-sign.html, cy/pobl/robert-recorde.html, en/events/the-equals-sign.html
+- https://www.britannica.com/biography/Rowan-Williams (403): on cy/pobl/rowan-williams.html, en/people/rowan-williams.html
+- https://www.britannica.com/biography/Roy-Jenkins-Baron-Jenkins-of-Hillhead (403): on cy/pobl/roy-jenkins.html, en/people/roy-jenkins.html
+- https://www.britannica.com/biography/Saint-David (403): on cy/digwyddiadau/death-of-saint-david.html, cy/pobl/dewi-sant.html, en/events/death-of-saint-david.html
+- https://www.britannica.com/biography/Saint-Gildas (403): on cy/pobl/gildas.html, en/people/gildas.html
+- https://www.britannica.com/biography/Saint-Joseph-of-Arimathea (403): on cy/digwyddiadau/joseph-of-arimathea-comes-to-ynys-wydrin.html, en/events/joseph-of-arimathea-comes-to-ynys-wydrin.html
+- https://www.britannica.com/biography/Saint-Kentigern (403): on cy/pobl/cyndeyrn.html, en/people/cyndeyrn.html
+- https://www.britannica.com/biography/Saint-Patrick (403): on cy/digwyddiadau/patrick-goes-to-ireland.html, cy/digwyddiadau/patrick-taken-by-irish-raiders.html, cy/pobl/patrick.html
+- https://www.britannica.com/biography/Sarah-Siddons (403): on cy/pobl/sarah-siddons.html, en/people/sarah-siddons.html
+- https://www.britannica.com/biography/Sextus-Julius-Frontinus (403): on cy/digwyddiadau/frontinus-and-the-silures.html, en/events/frontinus-and-the-silures.html
+- https://www.britannica.com/biography/Shirley-Bassey (403): on cy/pobl/shirley-bassey.html, en/people/shirley-bassey.html
+- https://www.britannica.com/biography/Sir-Hugh-Myddelton-1st-Baronet (403): on cy/pobl/hugh-myddelton.html, en/people/hugh-myddelton.html
+- https://www.britannica.com/biography/T-E-Lawrence (403): on cy/pobl/t-e-lawrence.html, en/people/t-e-lawrence.html
+- https://www.britannica.com/biography/Taliesin-Welsh-poet (403): on cy/digwyddiadau/taliesin-sings-for-urien.html, cy/pobl/taliesin.html, en/events/taliesin-sings-for-urien.html
+- https://www.britannica.com/biography/Tertullian (403): on cy/digwyddiadau/tertullian-britons-subject-to-christ.html, en/events/tertullian-britons-subject-to-christ.html
+- https://www.britannica.com/biography/Thomas-Button (403): on cy/digwyddiadau/thomas-button-in-hudson-bay.html, cy/pobl/thomas-button.html, en/events/thomas-button-in-hudson-bay.html
+- https://www.britannica.com/biography/Thomas-Charles (403): on cy/digwyddiadau/thomas-charless-schools.html, cy/pobl/thomas-charles.html, en/events/thomas-charless-schools.html
+- https://www.britannica.com/biography/Thomas-Gwynn-Jones (403): on cy/pobl/t-gwynn-jones.html, en/people/t-gwynn-jones.html
+- https://www.britannica.com/biography/Thomas-Parry-Williams (403): on cy/pobl/t-h-parry-williams.html, en/people/t-h-parry-williams.html
+- https://www.britannica.com/biography/Thomas-Pennant (403): on cy/pobl/thomas-pennant.html, en/people/thomas-pennant.html
+- https://www.britannica.com/biography/Tom-Jones (403): on cy/digwyddiadau/its-not-unusual.html, cy/pobl/tom-jones.html, en/events/its-not-unusual.html
+- https://www.britannica.com/biography/Vernon-Phillips-Watkins (403): on cy/pobl/vernon-watkins.html, en/people/vernon-watkins.html
+- https://www.britannica.com/biography/Walter-Map (403): on cy/pobl/walter-map.html, en/people/walter-map.html
+- https://www.britannica.com/biography/William-Henry-Davies (403): on cy/pobl/w-h-davies.html, en/people/w-h-davies.html
+- https://www.britannica.com/biography/William-Henry-Preece (403): on cy/digwyddiadau/radio-across-the-sea.html, cy/pobl/william-preece.html, en/events/radio-across-the-sea.html
+- https://www.britannica.com/biography/William-Jones-British-orientalist-and-jurist (403): on cy/pobl/william-jones-orientalist.html, en/people/william-jones-orientalist.html
+- https://www.britannica.com/biography/William-Morgan-Welsh-bishop (403): on cy/digwyddiadau/the-welsh-bible.html, cy/pobl/william-morgan.html, en/events/the-welsh-bible.html
+- https://www.britannica.com/biography/William-Robert-Grove (403): on cy/digwyddiadau/the-fuel-cell.html, cy/pobl/william-grove.html, en/events/the-fuel-cell.html
+- https://www.britannica.com/biography/William-Salesbury (403): on cy/digwyddiadau/the-first-welsh-dictionary.html, cy/digwyddiadau/the-new-testament-in-welsh.html, cy/pobl/william-salesbury.html
+- https://www.britannica.com/biography/William-Thomas (403): on cy/pobl/islwyn.html, en/people/islwyn.html
+- https://www.britannica.com/biography/William-Williams (403): on cy/digwyddiadau/pantycelyns-first-hymns.html, cy/lleoedd/pantycelyn.html, cy/pobl/pantycelyn.html
+- https://www.britannica.com/event/Battle-of-Bosworth-Field (403): on cy/digwyddiadau/victory-at-bosworth.html, en/events/victory-at-bosworth.html
+- https://www.britannica.com/event/Battle-of-Crecy (403): on cy/digwyddiadau/green-and-white-at-crecy.html, en/events/green-and-white-at-crecy.html
+- https://www.britannica.com/event/Black-Death (403): on cy/digwyddiadau/the-black-death.html, en/events/the-black-death.html
+- https://www.britannica.com/event/General-Strike-of-1926 (403): on cy/digwyddiadau/the-general-strike.html, en/events/the-general-strike.html
+- https://www.britannica.com/place/Bangor-Cathedral (403): on cy/digwyddiadau/deiniol-at-bangor.html, cy/lleoedd/bangor.html, en/events/deiniol-at-bangor.html
+- https://www.britannica.com/place/Bardsey-Island (403): on cy/lleoedd/enlli.html, en/places/enlli.html
+- https://www.britannica.com/place/Caerleon (403): on cy/digwyddiadau/the-fortress-at-caerleon.html, cy/lleoedd/caerleon.html, en/events/the-fortress-at-caerleon.html
+- https://www.britannica.com/place/Caernarfon-Castle (403): on cy/digwyddiadau/investiture-at-caernarfon.html, cy/lleoedd/caernarfon.html, en/events/investiture-at-caernarfon.html
+- https://www.britannica.com/place/Caerphilly-Castle (403): on cy/lleoedd/caerffili.html, en/places/caerffili.html
+- https://www.britannica.com/place/Cardiff-Castle (403): on cy/digwyddiadau/a-fort-at-cardiff.html, en/events/a-fort-at-cardiff.html
+- https://www.britannica.com/place/Castell-Dinas-Bran (403): on cy/lleoedd/dinasbran.html, en/places/dinasbran.html
+- https://www.britannica.com/place/Cathedral-of-Llandaff (403): on cy/lleoedd/llandaf.html, en/places/llandaf.html
+- https://www.britannica.com/place/Conwy-Castle (403): on cy/digwyddiadau/conwy-taken-on-good-friday.html, cy/lleoedd/conwy.html, cy/pobl/rhys-gwilym-ap-tudur.html
+- https://www.britannica.com/place/Cwmbran (403): on cy/digwyddiadau/cwmbran.html, en/events/cwmbran.html
+- https://www.britannica.com/place/Dynevor-Castle (403): on cy/lleoedd/dinefwr.html, en/places/dinefwr.html
+- https://www.britannica.com/place/Great-Orme (403): on cy/digwyddiadau/copper-from-the-great-orme.html, cy/lleoedd/orme.html, en/events/copper-from-the-great-orme.html
+- https://www.britannica.com/place/Holyhead (403): on cy/digwyddiadau/caer-gybi.html, en/events/caer-gybi.html
+- https://www.britannica.com/place/Llanelli-Wales (403): on cy/digwyddiadau/tinopolis.html, en/events/tinopolis.html
+- https://www.britannica.com/place/Llantwit-Major (403): on cy/lleoedd/llanilltud.html, en/places/llanilltud.html
+- https://www.britannica.com/place/National-Library-of-Wales (403): on cy/digwyddiadau/national-library-and-museum.html, cy/lleoedd/library.html, en/events/national-library-and-museum.html
+- https://www.britannica.com/place/Pontcysyllte-aqueduct (403): on cy/digwyddiadau/pontcysyllte-opens.html, cy/digwyddiadau/pontcysyllte-world-heritage.html, cy/lleoedd/pontcysyllte.html
+- https://www.britannica.com/place/Powis-Castle (403): on cy/lleoedd/powis.html, en/places/powis.html
+- https://www.britannica.com/place/University-of-Wales (403): on cy/digwyddiadau/the-university-of-wales.html, en/events/the-university-of-wales.html
+- https://www.britannica.com/place/Valle-Crucis-Abbey (403): on cy/lleoedd/vallecrucis.html, en/places/vallecrucis.html
+- https://www.britannica.com/topic/Annales-Cambriae (403): on cy/digwyddiadau/the-annals-of-wales.html, en/events/the-annals-of-wales.html
+- https://www.britannica.com/topic/Black-Book-of-Carmarthen (403): on cy/digwyddiadau/the-black-book-of-carmarthen.html, en/events/the-black-book-of-carmarthen.html
+- https://www.britannica.com/topic/Book-of-Llandaff (403): on cy/digwyddiadau/the-book-of-llandaf.html, en/events/the-book-of-llandaf.html
+- https://www.britannica.com/topic/Branwen (403): on cy/pobl/branwen.html, en/people/branwen.html
+- https://www.britannica.com/topic/Britannia-Bridge (403): on cy/digwyddiadau/the-britannia-bridge.html, en/events/the-britannia-bridge.html
+- https://www.britannica.com/topic/Church-in-Wales (403): on cy/digwyddiadau/the-church-in-wales.html, en/events/the-church-in-wales.html
+- https://www.britannica.com/topic/Council-of-Tours (403): on cy/digwyddiadau/a-bishop-of-the-britons-in-gaul.html, en/events/a-bishop-of-the-britons-in-gaul.html
+- https://www.britannica.com/topic/Court-of-Great-Sessions (403): on cy/digwyddiadau/the-court-of-great-sessions.html, en/events/the-court-of-great-sessions.html
+- https://www.britannica.com/topic/Cymmrodorion-Society (403): on cy/digwyddiadau/the-cymmrodorion.html, en/events/the-cymmrodorion.html
+- https://www.britannica.com/topic/De-excidio-et-conquestu-Britanniae (403): on cy/digwyddiadau/gildas-writes.html, en/events/gildas-writes.html
+- https://www.britannica.com/topic/Druid (403): on cy/digwyddiadau/caesar-writes-of-the-druids-of-britain.html, cy/digwyddiadau/the-druids-of-mon.html, en/events/caesar-writes-of-the-druids-of-britain.html
+- https://www.britannica.com/topic/Dylan (403): on cy/pobl/dylan-ail-don.html, en/people/dylan-ail-don.html
+- https://www.britannica.com/topic/Elementary-Education-Act (403): on cy/digwyddiadau/the-education-act.html, en/events/the-education-act.html
+- https://www.britannica.com/topic/Glamorganshire-Canal (403): on cy/digwyddiadau/the-glamorganshire-canal-opens.html, en/events/the-glamorganshire-canal-opens.html
+- https://www.britannica.com/topic/Guinevere (403): on cy/pobl/gwenhwyfar.html, en/people/gwenhwyfar.html
+- https://www.britannica.com/topic/Gwalchmei (403): on cy/pobl/gwalchmai.html, en/people/gwalchmai.html
+- https://www.britannica.com/topic/Gwydion (403): on cy/pobl/gwydion.html, en/people/gwydion.html
+- https://www.britannica.com/topic/Historia-Brittonum (403): on cy/digwyddiadau/the-history-of-the-britons.html, en/events/the-history-of-the-britons.html
+- https://www.britannica.com/topic/Historia-regum-Britanniae (403): on cy/digwyddiadau/the-history-of-the-kings-of-britain.html, en/events/the-history-of-the-kings-of-britain.html
+- https://www.britannica.com/topic/Local-Government-Act-United-Kingdom-1972-effective-1974 (403): on cy/digwyddiadau/counties-with-welsh-names.html, en/events/counties-with-welsh-names.html
+- https://www.britannica.com/topic/Madog-ab-Owain-Gwynedd (403): on cy/digwyddiadau/madog-sails-west.html, cy/digwyddiadau/madogs-voyage-in-print.html, cy/pobl/madog.html
+- https://www.britannica.com/topic/Magna-Carta (403): on cy/digwyddiadau/wales-in-magna-carta.html, en/events/wales-in-magna-carta.html
+- https://www.britannica.com/topic/Menai-Bridge (403): on cy/digwyddiadau/the-menai-bridge.html, cy/lleoedd/menai.html, en/events/the-menai-bridge.html
+- https://www.britannica.com/topic/Mordred (403): on cy/pobl/medrawd.html, en/people/medrawd.html
+- https://www.britannica.com/topic/National-Assembly-for-Wales (403): on cy/digwyddiadau/senedd-cymru.html, en/events/senedd-cymru.html
+- https://www.britannica.com/topic/Offas-Dyke (403): on cy/digwyddiadau/offas-dyke.html, cy/lleoedd/offasdyke.html, en/events/offas-dyke.html
+- https://www.britannica.com/topic/Old-Age-Pensions-Act-United-Kingdom-1908 (403): on cy/digwyddiadau/the-first-old-age-pensions.html, en/events/the-first-old-age-pensions.html
+- https://www.britannica.com/topic/Peredur-Son-of-Efrawg (403): on cy/pobl/peredur.html, en/people/peredur.html
+- https://www.britannica.com/topic/Physicians-of-Myddvai (403): on cy/pobl/meddygon-myddfai.html, en/people/meddygon-myddfai.html
+- https://www.britannica.com/topic/Plaid-Cymru (403): on cy/digwyddiadau/plaid-cymru-founded.html, en/events/plaid-cymru-founded.html
+- https://www.britannica.com/topic/Presbyterian-Church-of-Wales (403): on cy/digwyddiadau/the-methodists-break-away.html, en/events/the-methodists-break-away.html
+- https://www.britannica.com/topic/Pryderi (403): on cy/pobl/pryderi.html, en/people/pryderi.html
+- https://www.britannica.com/topic/Pwyll (403): on cy/pobl/pwyll.html, en/people/pwyll.html
+- https://www.britannica.com/topic/Rhiannon (403): on cy/pobl/rhiannon.html, en/people/rhiannon.html
+- https://www.britannica.com/topic/Silures (403): on cy/digwyddiadau/the-peoples-of-wales.html, cy/digwyddiadau/the-silures-defeat-a-legion.html, en/events/the-peoples-of-wales.html
+- https://www.britannica.com/topic/South-Wales-Miners-Federation (403): on cy/digwyddiadau/the-fed.html, en/events/the-fed.html
+- https://www.britannica.com/topic/Stonehenge (403): on cy/digwyddiadau/the-bluestones-of-preseli.html, en/events/the-bluestones-of-preseli.html
+- https://www.britannica.com/topic/The-Book-of-Aneirin (403): on cy/digwyddiadau/the-book-of-aneirin.html, en/events/the-book-of-aneirin.html
+- https://www.britannica.com/topic/The-Book-of-Taliesin (403): on cy/digwyddiadau/the-book-of-taliesin.html, en/events/the-book-of-taliesin.html
+- https://www.britannica.com/topic/The-Four-Branches-of-the-Mabinogi (403): on cy/digwyddiadau/the-four-branches-are-written.html, en/events/the-four-branches-are-written.html
+- https://www.britannica.com/topic/The-Red-Book-of-Hergest (403): on cy/digwyddiadau/the-red-book-of-hergest.html, en/events/the-red-book-of-hergest.html
+- https://www.britannica.com/topic/Tintern-Abbey (403): on cy/digwyddiadau/tintern-abbey.html, cy/lleoedd/tintern.html, en/events/tintern-abbey.html
+- https://www.britannica.com/topic/Treaty-of-Montgomery (403): on cy/digwyddiadau/treaty-of-montgomery.html, en/events/treaty-of-montgomery.html
+- https://www.britannica.com/topic/Uther-Pendragon (403): on cy/pobl/uthr-bendragon.html, en/people/uthr-bendragon.html
+- https://www.britannica.com/topic/Welsh-Language-Act-Wales-1967 (403): on cy/digwyddiadau/welsh-language-act.html, en/events/welsh-language-act.html
+- https://www.britannica.com/topic/Welsh-Language-Act-Wales-1993 (403): on cy/digwyddiadau/welsh-language-act-1993.html, en/events/welsh-language-act-1993.html
+- https://www.britannica.com/topic/Welsh-Language-Society (403): on cy/digwyddiadau/protest-at-trefechan-bridge.html, en/events/protest-at-trefechan-bridge.html
+- https://www.britannica.com/topic/Welsh-language (403): on cy/digwyddiadau/a-million-welsh-speakers.html, cy/digwyddiadau/welsh-for-every-child.html, cy/digwyddiadau/welsh-in-the-census.html
+- https://www.britannica.com/topic/Y-Gododdin (403): on cy/digwyddiadau/y-gododdin.html, en/events/y-gododdin.html
+- https://www.britannica.com/topic/Yn-y-lhyvyr-hwnn (403): on cy/digwyddiadau/the-first-welsh-book.html, en/events/the-first-welsh-book.html
+- https://www.britannica.com/topic/flag-of-Wales (403): on cy/digwyddiadau/the-red-dragon-made-official.html, en/events/the-red-dragon-made-official.html
+- https://www.britannica.com/topic/prince-of-Wales (403): on cy/digwyddiadau/prince-of-wales.html, en/events/prince-of-wales.html
+- https://www.britishmuseum.org/collection (403): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/art-in-kendricks-cave.html
+- https://www.britishmuseum.org/collection/object/C_1917-0104-1 (403): on cy/erthyglau/hen-ddarnau-arian.html, cy/erthyglau/hen-ddarnau-arian.html, cy/erthyglau/y-deddfau-uno.html
+- https://www.britishmuseum.org/collection/object/C_CIB-7081 (403): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/banc-yr-eidion-du.html
+- https://www.britishmuseum.org/collection/object/C_CIB-7193 (403): on cy/erthyglau/banc-yr-eidion-du.html, cy/erthyglau/banc-yr-eidion-du.html, cy/pobl/david-jones-llandovery.html
+- https://www.britishmuseum.org/events/rebel-emperors-roman-britain (403): on cy/erthyglau/hen-ddarnau-arian.html, en/long-reads/coins.html
+- https://www.buildinghistory.org/primary/gerald.shtml ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/family-history.html, cy/digwyddiadau/justice-of-south-wales.html, cy/digwyddiadau/rhodri-ap-merfyn.html
+- https://www.cambriabooks.co.uk/product/welsh-warrior/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-princes.html, en/books-and-authors-princes.html
+- https://www.cambridge.org/core/books/british-battles-493937/537-arthurs-death-at-camlan-or-castlesteads-cumbria/452DF9448553C3904F2CC05773F5175A (403): on cy/digwyddiadau/camlann.html, cy/digwyddiadau/camlann.html, cy/pobl/medrawd.html
+- https://www.cambridge.org/core/journals/antiquity/article/abs/find-of-the-early-iron-age-from-llyn-cerrig-bach-anglesey/8C149DBCE1EA6625A0924D1972B77D4C (403): on cy/digwyddiadau/offerings-at-llyn-cerrig-bach.html, cy/erthyglau/druids.html, en/events/offerings-at-llyn-cerrig-bach.html
+- https://www.cambridge.org/core/journals/antiquity/article/abs/simon-james-the-excavations-at-duraeuropos-conducted-by-yale-university-and-the-french-academy-of-inscriptions-and-lettres-1928-to-1937-final-report-vii-the-arms-and-armour-and-other-military-equipment-xxxii304-pages-141-figures-13-plates-4-tables-2004-london-british-museum-press-0714122483-hardback-95/7F143755DDDE9906CD1ADE25C0828374 (403): on cy/pobl/simon-james.html, en/people/simon-james.html
+- https://www.cambridge.org/core/journals/antiquity/article/new-chronology-for-the-welsh-hillfort-of-dinas-powys/A2CF4608F2872218DBA2836C0138DD1B (403): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
+- https://www.cambridge.org/core/journals/antiquity/article/paviland-cave-contextualizing-the-red-lady/1CE7AB86DAB0DCE1CFEBB4B3E9A2DD13 (403): on cy/digwyddiadau/the-red-lady-is-found.html, cy/digwyddiadau/the-red-lady-is-found.html, cy/digwyddiadau/the-red-lady-of-paviland.html
+- https://www.cambridge.org/core/journals/britannia/article/forumbasilica-at-caerwent-venta-silurum-a-history-of-the-roman-silures/26FCA11C3EB9A2377ED809DD6F45ADF1 (403): on cy/brwydrau/frontinus-and-the-silures.html, cy/brwydrau/frontinus-and-the-silures.html, cy/brwydrau/frontinus-and-the-silures.html
+- https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/an-archaeological-investigation-of-early-mineworkings-on-copa-hill-cwmystwyth-new-evidence-for-prehistoric-mining/B423F99D3E1E85FD9D48C76C119A7BD7 (403): on cy/erthyglau/arian-a-phlwm.html, cy/erthyglau/arian-a-phlwm.html, cy/lleoedd/cwmystwyth.html
+- https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/bryn-celli-ddu-passage-tomb-anglesey-alignment-construction-date-and-ritual/6A95DFB4ED16F57FFCC6501466424DF1 (403): on cy/erthyglau/meini-ar-haul.html, cy/erthyglau/meini-ar-haul.html, cy/erthyglau/meini-ar-haul.html
+- https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/abs/black-death-in-wales/9D28A0E282A273EC8DBF62FD05DD50B6 (403): on cy/digwyddiadau/the-black-death.html, cy/digwyddiadau/the-black-death.html, cy/digwyddiadau/the-black-death.html
+- https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/black-death-in-wales/9D28A0E282A273EC8DBF62FD05DD50B6 (403): on cy/digwyddiadau/the-black-death.html, cy/digwyddiadau/the-black-death.html, cy/digwyddiadau/the-black-death.html
+- https://www.canadiana.ca/view/oocihm.37239 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-industry.html, cy/pobl/james-mansergh.html, cy/pobl/james-mansergh.html
+- https://www.cardiff.ac.uk/news/view/688810-uncovered-the-lost-pioneers-of-welsh-socialism (403): on cy/pobl/r-j-derfel.html, cy/pobl/r-j-derfel.html, cy/pobl/r-j-derfel.html
+- https://www.cardiffharbour.com/barrage-story/ (403): on cy/digwyddiadau/cardiffs-first-dock.html, en/events/cardiffs-first-dock.html
+- https://www.cardiffharbour.com/flat-holm-island/island-history/ (403): on cy/lleoedd/lavernock.html, cy/lleoedd/lavernock.html, en/places/lavernock.html
+- https://www.cemaesheritagecentre.org/ (Remote end closed connection without response): on cy/trefi/cemaes.html, en/towns/cemaes.html
+- https://www.cervantesvirtual.com/obra/proposicion-que-hizo-contra-los-ingleses-siendo-embajador-en-el-concilio-de-basilea-sobre-la-preemimencia-que-el-rey-nuestro-senor-ha-sobre-el-rey-de-inglaterra- (403): on cy/erthyglau/yr-eglwys-gyntaf.html, en/long-reads/first-church.html
+- https://www.chester.ac.uk/about/news/articles/wrexham-dig-uncovers-roman-settlement-and-rare-thought-to-be-early-medieval-longhouse/ (403): on cy/trefi/holt.html, en/towns/holt.html
+- https://www.chicagotribune.com/1986/03/11/ray-milland-78-oscar-winning-actor/ (403): on cy/pobl/ray-milland.html, cy/pobl/ray-milland.html, cy/pobl/ray-milland.html
+- https://www.citypopulation.de/en/uk/wales/admin/ceredigion/W04000382__llangrannog/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/llangrannog.html, en/towns/llangrannog.html
+- https://www.cnn.com/style/article/london-design-festival-2017-preview ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/pobl/ross-lovegrove.html, en/people/ross-lovegrove.html
+- https://www.copperkingdom.co.uk/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/teyrnas-y-copr.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/02.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/dafydd-ap-gwilym.html, en/events/dafydd-ap-gwilym.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/03.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/dafydd-ap-gwilym.html, en/events/dafydd-ap-gwilym.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/04.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, en/events/dafydd-ap-gwilym.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/05.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/dafydd-ap-gwilym.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/06.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/dafydd-ap-gwilym.html, en/events/dafydd-ap-gwilym.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/07.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dafydd-ap-gwilym.html, cy/digwyddiadau/dafydd-ap-gwilym.html, en/events/dafydd-ap-gwilym.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/09.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/ysbyty-ifan.html, en/towns/ysbyty-ifan.html
+- https://www.cvhs.org.uk/timeline/chron.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/onthisday.html, cy/digwyddiadau/keir-hardie-for-merthyr.html, cy/pobl/alun-lewis.html
+- https://www.cwmbran.gov.uk/in-and-around-cwmbran/cwmbrans-history/history-of-cwmbran-new-town/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/cwmbran.html, cy/digwyddiadau/cwmbran.html, cy/digwyddiadau/cwmbran.html
+- https://www.cymdeithasenwaulleoedd.cymru/resources/richard-morgan-archive/ (403): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/enwau-lleoedd-2026.html
+- https://www.cymdeithasenwaulleoedd.cymru/wp-content/uploads/2025/12/PNWALESA.pdf (403): on cy/erthyglau/enwau-lleoedd-2026.html, cy/erthyglau/enwau-lleoedd-2026.html, cy/erthyglau/enwau-lleoedd-2026.html
+- https://www.cymroglyphics.com/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/books-and-authors-kings.html, cy/books-and-authors.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=100 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/books-and-authors.html, en/books-and-authors-kings.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=101 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/books-and-authors.html, en/books-and-authors-kings.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=106 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors.html, en/books-and-authors.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=111 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/books-and-authors.html, en/books-and-authors-kings.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=115 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, cy/books-and-authors.html, en/books-and-authors-britons.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=50 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/books-and-authors.html, cy/erthyglau/wilson-blackett.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=59 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors.html, en/books-and-authors.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=61 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-lang.html, cy/books-and-authors.html, en/books-and-authors-lang.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=65 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, cy/books-and-authors.html, en/books-and-authors-britons.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=67 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-saints.html, cy/books-and-authors.html, en/books-and-authors-saints.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=73 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-saints.html, cy/books-and-authors.html, en/books-and-authors-saints.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=94 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors.html, en/books-and-authors.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=97 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-lit.html, cy/books-and-authors.html, en/books-and-authors-lit.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=98 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, cy/books-and-authors.html, en/books-and-authors-britons.html
+- https://www.cymroglyphics.com/index.php?route=product/product&product_id=99 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-saints.html, cy/books-and-authors.html, en/books-and-authors-saints.html
+- https://www.dalevillage.co.uk/ (Remote end closed connection without response): on cy/digwyddiadau/a-welsh-king.html, cy/lleoedd/dale.html, cy/lleoedd/dale.html
+- https://www.deutsche-biographie.de/133171884.html?language=en ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/digwyddiadau/escape-from-tenby.html, en/events/escape-from-tenby.html
+- https://www.dib.ie/biography/betham-sir-william-a0637 (307): on cy/pobl/william-betham.html, cy/pobl/william-betham.html, cy/pobl/william-betham.html
+- https://www.eadt.co.uk/news/21818370.norfolk-prospector-finds-britains-biggest-ever-gold-nugget-near-shipwreck/ (403): on cy/digwyddiadau/the-royal-charter-storm.html, en/events/the-royal-charter-storm.html
+- https://www.education-uk.org/documents/acts/1889-welsh-intermediate-education-act.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/schools-for-every-county.html, cy/digwyddiadau/schools-for-every-county.html, cy/digwyddiadau/schools-for-every-county.html
+- https://www.education-uk.org/documents/wales1927 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/a-society-for-welsh-in-the-schools.html, en/events/a-society-for-welsh-in-the-schools.html
+- https://www.europenowjournal.org/2017/12/21/david-jones-engraver-soldier-painter-poet-by-thomas-dilworth/ (403): on cy/brwydrau/mametz-wood.html, cy/pobl/david-jones-artist.html, cy/pobl/david-jones-artist.html
+- https://www.felinfoel.com/little-bit-history/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/tinopolis.html, cy/pobl/phil-bennett.html, en/events/tinopolis.html
+- https://www.festrail.co.uk/?p=14945 (The read operation timed out): on cy/digwyddiadau/little-wonder.html, cy/digwyddiadau/little-wonder.html, cy/digwyddiadau/the-ffestiniog-railway-carries-passengers.html
+- https://www.festrail.co.uk/ffestiniog-railway-history-2025/ (The read operation timed out): on cy/digwyddiadau/little-wonder.html, cy/digwyddiadau/little-wonder.html, cy/digwyddiadau/little-wonder.html
+- https://www.festrail.co.uk/ffestiniog-railway-preservation-70th-anniversary/ (The read operation timed out): on cy/digwyddiadau/the-ffestiniog-railway-carries-passengers.html, en/events/the-ffestiniog-railway-carries-passengers.html
+- https://www.festrail.co.uk/welsh-highland-railway-history/ (508): on cy/chwedlau/gelert.html, cy/lleoedd/caernarfon.html, cy/pobl/dafydd-wigley.html
+- https://www.fourthcentury.com/arles-314-canons/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/british-bishops-at-arles.html, cy/digwyddiadau/british-bishops-at-arles.html, en/events/british-bishops-at-arles.html
+- https://www.fourthcentury.com/the-council-of-arles-ad-314/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/british-bishops-at-arles.html, cy/digwyddiadau/british-bishops-at-arles.html, cy/digwyddiadau/british-bishops-at-arles.html
+- https://www.gcgcc.org.uk/ (403): on cy/pobl/gareth-edwards.html, en/people/gareth-edwards.html
+- https://www.genuki.org.uk/big/wal/Archives/NLWjournals/Llywernog ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales.html, cy/lleoedd/aberystwyth-castle.html, cy/lleoedd/cwmystwyth.html
+- https://www.genuki.org.uk/big/wal/Archives/NLWjournals/Merthyr ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-industry.html, cy/brwydrau/the-merthyr-rising.html, cy/brwydrau/the-merthyr-rising.html
+- https://www.genuki.org.uk/big/wal/CGN/CommsEnq ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/welsh-not.html, en/long-reads/blue-books.html
+- https://www.genuki.org.uk/big/wal/CGN/Mines ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-kings-mint-at-aberystwyth.html, cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales.html, cy/erthyglau/arian-a-phlwm.html
+- https://www.genuki.org.uk/big/wal/CMN/Mothvey/Myddfaisnips1 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/llynyfan.html, cy/chwedlau/llynyfan.html, cy/llyfrau/myddfai.html
+- https://www.genuki.org.uk/big/wal/GLA/Whitchurch/Tongwynlais/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/tongwynlais.html, cy/trefi/tongwynlais.html, cy/trefi/tongwynlais.html
+- https://www.genuki.org.uk/big/wal/MON/Llanellen ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/helena.html, en/people/helena.html
+- https://www.geograph.org.uk/photo/204779 (403): on cy/brwydrau/nevern-castle-taken.html, cy/trefi/nevern.html, en/battles/nevern-castle-taken.html
+- https://www.geograph.org.uk/photo/7147003 (403): on cy/erthyglau/banc-yr-eidion-du.html, cy/pobl/david-jones-llandovery.html, cy/pobl/david-jones-llandovery.html
+- https://www.glastonburyabbey.com/history.php (403): on cy/digwyddiadau/joseph-of-arimathea-comes-to-ynys-wydrin.html, cy/digwyddiadau/joseph-of-arimathea-comes-to-ynys-wydrin.html, cy/digwyddiadau/joseph-of-arimathea-comes-to-ynys-wydrin.html
+- https://www.gutenberg.org/ebooks/1092 (503): on cy/brwydrau/pencader.html, cy/digwyddiadau/geralds-journey.html, cy/digwyddiadau/geralds-journey.html
+- https://www.gutenberg.org/ebooks/1148 (503): on cy/books-and-authors-britons.html, cy/books-and-authors-princes.html, cy/brwydrau/crecy.html
+- https://www.gutenberg.org/ebooks/16764 (503): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://www.gutenberg.org/ebooks/1949 (503): on cy/books-and-authors-britons.html, cy/brwydrau/mount-badon-mynydd-baddon.html, cy/brwydrau/mount-badon-mynydd-baddon.html
+- https://www.gutenberg.org/ebooks/1972 (503): on cy/books-and-authors-britons.html, cy/books-and-authors-kings.html, cy/brwydrau/mount-badon-mynydd-baddon.html
+- https://www.gutenberg.org/ebooks/34704 (503): on cy/books-and-authors-lit.html, cy/chwedlau/tylwyth.html, en/books-and-authors-lit.html
+- https://www.gutenberg.org/ebooks/38326 (503): on cy/books-and-authors-britons.html, cy/books-and-authors-britons.html, cy/books-and-authors-saints.html
+- https://www.gutenberg.org/ebooks/42457 (503): on cy/books-and-authors-princes.html, cy/digwyddiadau/battle-of-bryn-glas.html, cy/digwyddiadau/glyndwrs-rising.html
+- https://www.gutenberg.org/ebooks/5159 (503): on cy/books-and-authors-britons.html, cy/erthyglau/celts.html, en/books-and-authors-britons.html
+- https://www.gutenberg.org/ebooks/5160 (503): on cy/books-and-authors-britons.html, cy/books-and-authors-britons.html, cy/chwedlau/index.html
+- https://www.gutenberg.org/ebooks/55025 (503): on cy/books-and-authors-lit.html, cy/chwedlau/arthur.html, cy/chwedlau/cantre.html
+- https://www.gutenberg.org/ebooks/59501 (503): on cy/pobl/rowland-jones.html, cy/pobl/rowland-jones.html, cy/pobl/rowland-jones.html
+- https://www.gutenberg.org/ebooks/610 (503): on cy/pobl/dyfrig.html, en/people/dyfrig.html
+- https://www.gutenberg.org/ebooks/62342 (503): on cy/books-and-authors-saints.html, cy/erthyglau/meini-ar-haul.html, cy/erthyglau/meini-ar-haul.html
+- https://www.gutenberg.org/ebooks/648 (503): on cy/books-and-authors-start.html, en/books-and-authors-start.html
+- https://www.gutenberg.org/files/18590/18590-h/18590-h.htm (503): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://www.hafanpwllheli.co.uk/ (Remote end closed connection without response): on cy/trefi/pwllheli.html, en/towns/pwllheli.html
+- https://www.haverfordwest-tc.gov.uk/?p=254 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/colby-moor.html, cy/brwydrau/colby-moor.html, cy/brwydrau/the-siege-of-pembroke-1648.html
+- https://www.haverfordwest-tc.gov.uk/about-haverfordwest/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/narberth-and-wiston.html, cy/digwyddiadau/the-black-death.html, cy/digwyddiadau/the-french-land.html
+- https://www.haverfordwest-tc.gov.uk/mayor-sherif/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-court-of-great-sessions.html, cy/pobl/gruff-rhys.html, cy/trefi/haverfordwest.html
+- https://www.heroicage.org/issues/15/gough-cooper.php ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-saints.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
+- https://www.historytoday.com/node/47240 (403): on cy/digwyddiadau/wales-and-france-make-a-treaty.html, en/events/wales-and-france-make-a-treaty.html
+- https://www.ice.org.uk/about-us/who-we-are/our-governance/president (403): on cy/pobl/james-mansergh.html, cy/pobl/james-mansergh.html, en/people/james-mansergh.html
+- https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/menai-crossings (403): on cy/digwyddiadau/the-menai-bridge.html, cy/digwyddiadau/the-menai-bridge.html, cy/lleoedd/menai.html
+- https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/clcc/public/The-Dolaucothi-Gold-Mines.pdf (403): on cy/digwyddiadau/roman-gold-at-dolaucothi.html, cy/digwyddiadau/roman-gold-at-dolaucothi.html, cy/digwyddiadau/roman-gold-at-dolaucothi.html
+- https://www.infobretagne.com/cathedrale-saintpoldeleon.htm (Remote end closed connection without response): on cy/pobl/pol.html, cy/pobl/pol.html, cy/pobl/pol.html
+- https://www.infobretagne.com/saint-brieuc-cathedrale.htm (Remote end closed connection without response): on cy/pobl/briog.html, en/people/briog.html
+- https://www.irsociety.co.uk/Archives/29/Fire_Queen.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html
+- https://www.irsociety.co.uk/Archives/5+6/north_wales_ng_1963.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/penrhyn-quarry.html, cy/lleoedd/penrhyn.html, en/places/penrhyn-quarry.html
+- https://www.islandfarm.wales/ (Remote end closed connection without response): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/y-ffrynt-cartref.html
+- https://www.islandfarm.wales/The_Big_Escape.htm (Remote end closed connection without response): on cy/erthyglau/y-ffrynt-cartref.html, cy/erthyglau/y-ffrynt-cartref.html, cy/erthyglau/y-ffrynt-cartref.html
+- https://www.itv.com/news/wales/2022-03-24/gareth-bale-fires-wales-into-world-cup-play-off-final (The read operation timed out): on cy/digwyddiadau/back-at-the-world-cup.html, cy/digwyddiadau/back-at-the-world-cup.html, en/events/back-at-the-world-cup.html
+- https://www.itv.com/news/wales/2022-05-25/the-true-story-of-a-community-lost-forever-in-the-dark-days-of-wwii (The read operation timed out): on cy/erthyglau/epynt.html, en/long-reads/epynt.html
+- https://www.iwm.org.uk/memorials/item/memorial/61219 (The read operation timed out): on cy/brwydrau/irfon-bridge-cilmeri.html, cy/erthyglau/mac.html, cy/lleoedd/cilmeri.html
+- https://www.kentonline.co.uk/news/national/eluned-morgan-the-first-minister-of-wales-loses-seat-in-senedd-election-166390/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/eluned-morgan.html, cy/pobl/eluned-morgan.html, cy/pobl/eluned-morgan.html
+- https://www.kidwellylocalhistorysociety.org.uk/gwenllian-ferch-gruffydd/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/maes-gwenllian.html, cy/pobl/gwenllian.html, cy/pobl/gwenllian.html
+- https://www.kohimamuseum.co.uk/2nd-division ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/catrodau-cymru-1944.html
+- https://www.kohimamuseum.co.uk/memorials/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/catrodau-cymru-1944.html, cy/erthyglau/catrodau-cymru-1944.html, en/long-reads/welsh-regiments-1944.html
+- https://www.lboro.ac.uk/alumni/our-alumni/tanni-grey-thompson/ (403): on cy/pobl/tanni-grey-thompson.html, cy/pobl/tanni-grey-thompson.html, cy/pobl/tanni-grey-thompson.html
+- https://www.literaturewales.org/?p=61908 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/blackwood.html, en/towns/blackwood.html
+- https://www.literaturewales.org/lw-event/patrick-jones-talk-and-reading/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/patrick-jones.html, cy/pobl/patrick-jones.html, cy/pobl/patrick-jones.html
+- https://www.literaturewales.org/our-projects/national-poet-wales/ifor-ap-glyn-creative-work/remember-epynt/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/the-clearing-of-epynt.html
+- https://www.llafur.org/?p=2262 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-general-strike.html, cy/digwyddiadau/the-general-strike.html, cy/digwyddiadau/the-general-strike.html
+- https://www.llanddewibrefi.org/history/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-synod-at-llanddewi-brefi.html, cy/lleoedd/llanddewibrefi.html, en/events/the-synod-at-llanddewi-brefi.html
+- https://www.llandeilofawr.org.uk/gospels.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/brwydrau/llandeilo-fawr.html, cy/digwyddiadau/early-written-welsh.html, cy/digwyddiadau/early-written-welsh.html
+- https://www.llanellitowncouncil.gov.uk/index.php?id=78 (403): on cy/digwyddiadau/tinopolis.html, cy/pobl/stepney-davies.html, cy/pobl/stepney-davies.html
+- https://www.llanerchpress.com/book/category/celtic-interest/4/taliesin-poems-trans/meirion-pennar/0947992243 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-lit.html, en/books-and-authors-lit.html
+- https://www.llangrannog.org.uk/ (500): on cy/digwyddiadau/llangrannog.html, cy/digwyddiadau/llangrannog.html, en/events/llangrannog.html
+- https://www.llanvihangelcourt.com/ (403): on cy/trefi/llanfihangel-crucorney.html, cy/trefi/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
+- https://www.llechwedd.co.uk/ ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)): on cy/lleoedd/llechwedd.html, en/places/llechwedd.html
+- https://www.mabinogi.net/bibliog_essay.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/blodeuwedd.html, cy/chwedlau/branwen.html, cy/chwedlau/manawydan.html
+- https://www.mabinogi.net/branwen.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/bran-fendigaid-brings-the-faith-from-rome.html, cy/digwyddiadau/bran-fendigaid-brings-the-faith-from-rome.html, cy/digwyddiadau/bran-fendigaid-brings-the-faith-from-rome.html
+- https://www.mabinogi.net/manawydan.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/manawydan.html, cy/chwedlau/manawydan.html, cy/digwyddiadau/the-four-branches-are-written.html
+- https://www.mabinogi.net/math.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/blodeuwedd.html, cy/digwyddiadau/the-four-branches-are-written.html, cy/digwyddiadau/the-four-branches-are-written.html
+- https://www.mabinogi.net/pwyll.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-four-branches-are-written.html, cy/digwyddiadau/the-four-branches-are-written.html, cy/llyfrau/peniarth-6.html
+- https://www.mawddachtrail.co.uk/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/cymer.html, en/places/cymer.html
+- https://www.megalithic.co.uk/article.php?sid=8340 (403): on cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html, cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html, cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html
+- https://www.merthyr.gov.uk/resident/60th-anniversary-of-the-aberfan-disaster/commemorative-events/ ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)): on cy/digwyddiadau/aberfan.html, cy/erthyglau/aberfan.html, cy/lleoedd/aberfan.html
+- https://www.naturalearthdata.com/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/hen-ogledd.html, en/long-reads/hen-ogledd.html
+- https://www.newportcathedral.org.uk/?id=115 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/westgate.html, cy/pobl/gwynllyw.html, en/people/gwynllyw.html
+- https://www.newportcathedral.org.uk/cathedral-history/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/lleoedd/llancarfan.html, cy/pobl/gwynllyw.html, en/people/gwynllyw.html
+- https://www.nytimes.com/1981/04/19/obituaries/gwyn-thomas-67-dies-wrote-of-welsh-miners.html (403): on cy/pobl/gwyn-thomas.html, cy/pobl/gwyn-thomas.html, cy/pobl/gwyn-thomas.html
+- https://www.nytimes.com/1987/09/26/obituaries/emlyn-williams-welsh-actor-and-writer-dies.html (403): on cy/pobl/emlyn-williams.html, cy/pobl/emlyn-williams.html, cy/pobl/emlyn-williams.html
+- https://www.nytimes.com/2007/08/07/theater/reviews/07corn.html (403): on cy/pobl/emlyn-williams.html, cy/pobl/emlyn-williams.html, cy/pobl/emlyn-williams.html
+- https://www.nzhistory.govt.nz/node/2735 (403): on cy/onthisday.html, cy/digwyddiadau/wales-beat-the-all-blacks.html, cy/digwyddiadau/wales-beat-the-all-blacks.html
+- https://www.oddbooks.co.uk/oddbooks/moses-hieroglyphs ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-kings.html, cy/erthyglau/wilson-blackett.html, en/books-and-authors-kings.html
+- https://www.open.edu/openlearn/pluginfile.php/59855/mod_oucontent/oucontent/369/6a0adbe5/2e0db876/edwardiandwales.pdf (403): on cy/books-and-authors-princes.html, cy/erthyglau/croes-naid.html, cy/erthyglau/croes-naid.html
+- https://www.oxforddnb.com/view/article/101155 (403): on cy/pobl/ryan-davies.html, en/people/ryan-davies.html
+- https://www.oxforddnb.com/view/article/101749 (403): on cy/pobl/clive-granger.html, en/people/clive-granger.html
+- https://www.oxforddnb.com/view/article/10198 (403): on cy/pobl/john-frost.html, en/people/john-frost.html
+- https://www.oxforddnb.com/view/article/103538 (429): on cy/pobl/margaret-price.html, en/people/margaret-price.html
+- https://www.oxforddnb.com/view/article/10530 (429): on cy/pobl/geoffrey-of-monmouth.html, en/people/geoffrey-of-monmouth.html
+- https://www.oxforddnb.com/view/article/105629 (429): on cy/pobl/eileen-beasley.html, en/people/eileen-beasley.html
+- https://www.oxforddnb.com/view/article/10625 (429): on cy/pobl/john-gibson.html, en/people/john-gibson.html
+- https://www.oxforddnb.com/view/article/106753 (429): on cy/pobl/red-lady-of-paviland.html, en/people/red-lady-of-paviland.html
+- https://www.oxforddnb.com/view/article/10718 (429): on cy/pobl/gildas.html, en/people/gildas.html
+- https://www.oxforddnb.com/view/article/10769 (429): on cy/pobl/gerallt-gymro.html, en/people/gerallt-gymro.html
+- https://www.oxforddnb.com/view/article/10816 (429): on cy/pobl/owain-glyndwr.html, en/people/owain-glyndwr.html
+- https://www.oxforddnb.com/view/article/108587 (429): on cy/pobl/dannie-abse.html, en/people/dannie-abse.html
+- https://www.oxforddnb.com/view/article/109249 (429): on cy/pobl/cliff-morgan.html, en/people/cliff-morgan.html
+- https://www.oxforddnb.com/view/article/110012 (429): on cy/pobl/mered.html, en/people/mered.html
+- https://www.oxforddnb.com/view/article/11614 (429): on cy/pobl/ann-griffiths.html, en/people/ann-griffiths.html
+- https://www.oxforddnb.com/view/article/11615 (429): on cy/pobl/david-griffiths-missionary.html, en/people/david-griffiths-missionary.html
+- https://www.oxforddnb.com/view/article/11685 (429): on cy/pobl/william-grove.html, en/people/william-grove.html
+- https://www.oxforddnb.com/view/article/11693 (429): on cy/pobl/gruffudd-ap-cynan.html, en/people/gruffudd-ap-cynan.html
+- https://www.oxforddnb.com/view/article/11695 (429): on cy/pobl/gruffudd-ap-llywelyn.html, en/people/gruffudd-ap-llywelyn.html
+- https://www.oxforddnb.com/view/article/11696 (429): on cy/pobl/gruffudd-ap-llywelyn-fawr.html, en/people/gruffudd-ap-llywelyn-fawr.html
+- https://www.oxforddnb.com/view/article/11794 (429): on cy/pobl/guto-r-glyn.html, en/people/guto-r-glyn.html
+- https://www.oxforddnb.com/view/article/11806 (429): on cy/pobl/gwenwynwyn.html, en/people/gwenwynwyn.html
+- https://www.oxforddnb.com/view/article/11818 (429): on cy/pobl/gwynllyw.html, en/people/gwynllyw.html
+- https://www.oxforddnb.com/view/article/12392 (429): on cy/pobl/howell-harris.html, en/people/howell-harris.html
+- https://www.oxforddnb.com/view/article/12952 (403): on cy/pobl/henry-v.html, en/people/henry-v.html
+- https://www.oxforddnb.com/view/article/12954 (403): on cy/pobl/harri-tudur.html, en/people/harri-tudur.html
+- https://www.oxforddnb.com/view/article/13025 (403): on cy/pobl/george-herbert.html, en/people/george-herbert.html
+- https://www.oxforddnb.com/view/article/13053 (403): on cy/pobl/william-herbert.html, en/people/william-herbert.html
+- https://www.oxforddnb.com/view/article/13968 (403): on cy/pobl/hywel-dda.html, en/people/hywel-dda.html
+- https://www.oxforddnb.com/view/article/13971 (403): on cy/pobl/hywel-ab-owain.html, en/people/hywel-ab-owain.html
+- https://www.oxforddnb.com/view/article/14066 (403): on cy/pobl/david-edward-hughes.html, en/people/david-edward-hughes.html
+- https://www.oxforddnb.com/view/article/14082 (403): on cy/pobl/ceiriog.html, en/people/ceiriog.html
+- https://www.oxforddnb.com/view/article/14355 (403): on cy/pobl/idwal-foel.html, en/people/idwal-foel.html
+- https://www.oxforddnb.com/view/article/14357 (403): on cy/pobl/iestyn-ap-gwrgant.html, en/people/iestyn-ap-gwrgant.html
+- https://www.oxforddnb.com/view/article/14365 (403): on cy/pobl/illtud.html, en/people/illtud.html
+- https://www.oxforddnb.com/view/article/14440 (403): on cy/pobl/iolo-goch.html, en/people/iolo-goch.html
+- https://www.oxforddnb.com/view/article/14819 (403): on cy/pobl/siwan.html, en/people/siwan.html
+- https://www.oxforddnb.com/view/article/14997 (403): on cy/pobl/bardd-y-brenin.html, en/people/bardd-y-brenin.html
+- https://www.oxforddnb.com/view/article/15006 (403): on cy/pobl/griffith-jones.html, en/people/griffith-jones.html
+- https://www.oxforddnb.com/view/article/15037 (403): on cy/pobl/tegid.html, en/people/tegid.html
+- https://www.oxforddnb.com/view/article/15065 (403): on cy/pobl/owain-myfyr.html, en/people/owain-myfyr.html
+- https://www.oxforddnb.com/view/article/15076 (403): on cy/pobl/dic-aberdaron.html, en/people/dic-aberdaron.html
+- https://www.oxforddnb.com/view/article/15087 (403): on cy/pobl/twm-sion-cati.html, en/people/twm-sion-cati.html
+- https://www.oxforddnb.com/view/article/15091 (403): on cy/pobl/thomas-jones-pencerrig.html, en/people/thomas-jones-pencerrig.html
+- https://www.oxforddnb.com/view/article/15104 (403): on cy/pobl/william-jones.html, en/people/william-jones.html
+- https://www.oxforddnb.com/view/article/15105 (403): on cy/pobl/william-jones-orientalist.html, en/people/william-jones-orientalist.html
+- https://www.oxforddnb.com/view/article/15426 (403): on cy/pobl/cyndeyrn.html, en/people/cyndeyrn.html
+- https://www.oxforddnb.com/view/article/16571 (403): on cy/pobl/lewys-glyn-cothi.html, en/people/lewys-glyn-cothi.html
+- https://www.oxforddnb.com/view/article/16633 (403): on cy/pobl/edward-lhuyd.html, en/people/edward-lhuyd.html
+- https://www.oxforddnb.com/view/article/16867 (403): on cy/pobl/humphrey-llwyd.html, en/people/humphrey-llwyd.html
+- https://www.oxforddnb.com/view/article/16869 (403): on cy/pobl/morgan-llwyd.html, en/people/morgan-llwyd.html
+- https://www.oxforddnb.com/view/article/16871 (403): on cy/pobl/prydydd-y-moch.html, en/people/prydydd-y-moch.html
+- https://www.oxforddnb.com/view/article/16872 (403): on cy/pobl/llywarch-hen.html, en/people/llywarch-hen.html
+- https://www.oxforddnb.com/view/article/16873 (403): on cy/pobl/llywelyn-ap-seisyll.html, en/people/llywelyn-ap-seisyll.html
+- https://www.oxforddnb.com/view/article/16874 (403): on cy/pobl/llywelyn-fawr.html, en/people/llywelyn-fawr.html
+- https://www.oxforddnb.com/view/article/16875 (403): on cy/pobl/llywelyn-ap-gruffudd.html, en/people/llywelyn-ap-gruffudd.html
+- https://www.oxforddnb.com/view/article/16876 (403): on cy/pobl/llywelyn-bren.html, en/people/llywelyn-bren.html
+- https://www.oxforddnb.com/view/article/17145 (403): on cy/pobl/lleurwg.html, en/people/lleurwg.html
+- https://www.oxforddnb.com/view/article/17762 (403): on cy/pobl/madog-ap-maredudd.html, en/people/madog-ap-maredudd.html
+- https://www.oxforddnb.com/view/article/17763 (403): on cy/pobl/madog.html, en/people/madog.html
+- https://www.oxforddnb.com/view/article/17764 (403): on cy/pobl/madog-ap-gruffudd-maelor.html, en/people/madog-ap-gruffudd-maelor.html
+- https://www.oxforddnb.com/view/article/17765 (403): on cy/pobl/madog-ap-llywelyn.html, en/people/madog-ap-llywelyn.html
+- https://www.oxforddnb.com/view/article/17768 (403): on cy/pobl/maelgwn-gwynedd.html, en/people/maelgwn-gwynedd.html
+- https://www.oxforddnb.com/view/article/18015 (403): on cy/pobl/walter-map.html, en/people/walter-map.html
+- https://www.oxforddnb.com/view/article/18040 (403): on cy/pobl/maredudd-ab-owain.html, en/people/maredudd-ab-owain.html
+- https://www.oxforddnb.com/view/article/18520 (403): on cy/pobl/meilyr-brydydd.html, en/people/meilyr-brydydd.html
+- https://www.oxforddnb.com/view/article/18587 (403): on cy/pobl/merfyn-frych.html, en/people/merfyn-frych.html
+- https://www.oxforddnb.com/view/article/19046 (403): on cy/pobl/eleanor-de-montfort.html, en/people/eleanor-de-montfort.html
+- https://www.oxforddnb.com/view/article/19209 (403): on cy/pobl/morgan-mwynfawr.html, en/people/morgan-mwynfawr.html
+- https://www.oxforddnb.com/view/article/19210 (403): on cy/pobl/morgan-hen.html, en/people/morgan-hen.html
+- https://www.oxforddnb.com/view/article/19224 (403): on cy/pobl/henry-morgan.html, en/people/henry-morgan.html
+- https://www.oxforddnb.com/view/article/19242 (403): on cy/pobl/william-morgan.html, en/people/william-morgan.html
+- https://www.oxforddnb.com/view/article/19683 (403): on cy/pobl/hugh-myddelton.html, en/people/hugh-myddelton.html
+- https://www.oxforddnb.com/view/article/19892 (403): on cy/pobl/nennius.html, en/people/nennius.html
+- https://www.oxforddnb.com/view/article/19905 (403): on cy/pobl/nest.html, en/people/nest.html
+- https://www.oxforddnb.com/view/article/20244 (403): on cy/pobl/non.html, en/people/non.html
+- https://www.oxforddnb.com/view/article/20948 (403): on cy/pobl/euddogwy.html, en/people/euddogwy.html
+- https://www.oxforddnb.com/view/article/20979 (403): on cy/pobl/owain-gwynedd.html, en/people/owain-gwynedd.html
+- https://www.oxforddnb.com/view/article/20981 (403): on cy/pobl/owain-cyfeiliog.html, en/people/owain-cyfeiliog.html
+- https://www.oxforddnb.com/view/article/20982 (403): on cy/pobl/gutun-owain.html, en/people/gutun-owain.html
+- https://www.oxforddnb.com/view/article/20983 (403): on cy/pobl/owain-lawgoch.html, en/people/owain-lawgoch.html
+- https://www.oxforddnb.com/view/article/21027 (403): on cy/pobl/robert-owen.html, en/people/robert-owen.html
+- https://www.oxforddnb.com/view/article/21063 (403): on cy/pobl/pabo-post-prydain.html, en/people/pabo-post-prydain.html
+- https://www.oxforddnb.com/view/article/21078 (403): on cy/pobl/padarn.html, en/people/padarn.html
+- https://www.oxforddnb.com/view/article/21420 (403): on cy/pobl/parri-ddall.html, en/people/parri-ddall.html
+- https://www.oxforddnb.com/view/article/21562 (403): on cy/pobl/patrick.html, en/people/patrick.html
+- https://www.oxforddnb.com/view/article/21592 (403): on cy/pobl/pol.html, en/people/pol.html
+- https://www.oxforddnb.com/view/article/21784 (403): on cy/pobl/pelagius.html, en/people/pelagius.html
+- https://www.oxforddnb.com/view/article/21860 (403): on cy/pobl/thomas-pennant.html, en/people/thomas-pennant.html
+- https://www.oxforddnb.com/view/article/21894 (403): on cy/pobl/john-penry.html, en/people/john-penry.html
+- https://www.oxforddnb.com/view/article/22752 (403): on cy/pobl/john-price.html, en/people/john-price.html
+- https://www.oxforddnb.com/view/article/22761 (403): on cy/pobl/richard-price.html, en/people/richard-price.html
+- https://www.oxforddnb.com/view/article/22768 (403): on cy/pobl/carnhuanawc.html, en/people/carnhuanawc.html
+- https://www.oxforddnb.com/view/article/22777 (403): on cy/pobl/rhys-prichard.html, en/people/rhys-prichard.html
+- https://www.oxforddnb.com/view/article/22856 (403): on cy/pobl/edmwnd-prys.html, en/people/edmwnd-prys.html
+- https://www.oxforddnb.com/view/article/22867 (403): on cy/pobl/william-owen-pughe.html, en/people/william-owen-pughe.html
+- https://www.oxforddnb.com/view/article/2317 (403): on cy/pobl/beuno.html, en/people/beuno.html
+- https://www.oxforddnb.com/view/article/23241 (403): on cy/pobl/robert-recorde.html, en/people/robert-recorde.html
+- https://www.oxforddnb.com/view/article/23447 (403): on cy/pobl/morgan-john-rhys.html, en/people/morgan-john-rhys.html
+- https://www.oxforddnb.com/view/article/23456 (403): on cy/pobl/rhodri-mawr.html, en/people/rhodri-mawr.html
+- https://www.oxforddnb.com/view/article/23458 (403): on cy/pobl/rhun-ap-maelgwn.html, en/people/rhun-ap-maelgwn.html
+- https://www.oxforddnb.com/view/article/23459 (403): on cy/pobl/rhydderch-hael.html, en/people/rhydderch-hael.html
+- https://www.oxforddnb.com/view/article/23461 (403): on cy/pobl/rhygyfarch.html, en/people/rhygyfarch.html
+- https://www.oxforddnb.com/view/article/23463 (403): on cy/pobl/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html
+- https://www.oxforddnb.com/view/article/23464 (403): on cy/pobl/yr-arglwydd-rhys.html, en/people/yr-arglwydd-rhys.html
+- https://www.oxforddnb.com/view/article/23467 (403): on cy/pobl/rhys-ap-thomas.html, en/people/rhys-ap-thomas.html
+- https://www.oxforddnb.com/view/article/23527 (403): on cy/pobl/henry-richard.html, en/people/henry-richard.html
+- https://www.oxforddnb.com/view/article/23744 (403): on cy/pobl/barti-ddu.html, en/people/barti-ddu.html
+- https://www.oxforddnb.com/view/article/23752 (403): on cy/pobl/gruffydd-robert.html, en/people/gruffydd-robert.html
+- https://www.oxforddnb.com/view/article/23770 (403): on cy/pobl/richard-roberts-engineer.html, en/people/richard-roberts-engineer.html
+- https://www.oxforddnb.com/view/article/24546 (403): on cy/pobl/william-salesbury.html, en/people/william-salesbury.html
+- https://www.oxforddnb.com/view/article/24599 (403): on cy/pobl/samson.html, en/people/samson.html
+- https://www.oxforddnb.com/view/article/24832 (403): on cy/pobl/lady-charlotte-guest.html, en/people/lady-charlotte-guest.html
+- https://www.oxforddnb.com/view/article/25048 (403): on cy/pobl/seiriol.html, en/people/seiriol.html
+- https://www.oxforddnb.com/view/article/25516 (403): on cy/pobl/sarah-siddons.html, en/people/sarah-siddons.html
+- https://www.oxforddnb.com/view/article/26768 (403): on cy/pobl/sulien.html, en/people/sulien.html
+- https://www.oxforddnb.com/view/article/26952 (403): on cy/pobl/taliesin.html, en/people/taliesin.html
+- https://www.oxforddnb.com/view/article/27104 (403): on cy/pobl/teilo.html, en/people/teilo.html
+- https://www.oxforddnb.com/view/article/27247 (403): on cy/pobl/islwyn.html, en/people/islwyn.html
+- https://www.oxforddnb.com/view/article/2732 (403): on cy/pobl/buddug.html, en/people/buddug.html
+- https://www.oxforddnb.com/view/article/27796 (403): on cy/pobl/jasper-tudor.html, en/people/jasper-tudor.html
+- https://www.oxforddnb.com/view/article/27797 (403): on cy/pobl/owain-tudur.html, en/people/owain-tudur.html
+- https://www.oxforddnb.com/view/article/28016 (403): on cy/pobl/urien-rheged.html, en/people/urien-rheged.html
+- https://www.oxforddnb.com/view/article/28038 (403): on cy/pobl/uthr-bendragon.html, en/people/uthr-bendragon.html
+- https://www.oxforddnb.com/view/article/28130 (403): on cy/pobl/henry-vaughan.html, en/people/henry-vaughan.html
+- https://www.oxforddnb.com/view/article/29264 (403): on cy/pobl/richard-gwyn.html, en/people/richard-gwyn.html
+- https://www.oxforddnb.com/view/article/29498 (403): on cy/pobl/iolo-morganwg.html, en/people/iolo-morganwg.html
+- https://www.oxforddnb.com/view/article/29556 (403): on cy/pobl/pantycelyn.html, en/people/pantycelyn.html
+- https://www.oxforddnb.com/view/article/29680 (403): on cy/pobl/richard-wilson.html, en/people/richard-wilson.html
+- https://www.oxforddnb.com/view/article/29729 (403): on cy/pobl/gwenfrewi.html, en/people/gwenfrewi.html
+- https://www.oxforddnb.com/view/article/30086 (403): on cy/pobl/william-wroth.html, en/people/william-wroth.html
+- https://www.oxforddnb.com/view/article/30158 (403): on cy/pobl/ellis-wynne.html, en/people/ellis-wynne.html
+- https://www.oxforddnb.com/view/article/30183 (403): on cy/pobl/elihu-yale.html, en/people/elihu-yale.html
+- https://www.oxforddnb.com/view/article/30740 (403): on cy/pobl/aneurin-bevan.html, en/people/aneurin-bevan.html
+- https://www.oxforddnb.com/view/article/30770 (403): on cy/pobl/laura-ashley.html, en/people/laura-ashley.html
+- https://www.oxforddnb.com/view/article/30881 (403): on cy/pobl/richard-burton.html, en/people/richard-burton.html
+- https://www.oxforddnb.com/view/article/30966 (403): on cy/pobl/tommy-cooper.html, en/people/tommy-cooper.html
+- https://www.oxforddnb.com/view/article/31175 (403): on cy/pobl/jim-griffiths.html, en/people/jim-griffiths.html
+- https://www.oxforddnb.com/view/article/31294 (403): on cy/pobl/david-jones-artist.html, en/people/david-jones-artist.html
+- https://www.oxforddnb.com/view/article/31602 (403): on cy/pobl/ceri-richards.html, en/people/ceri-richards.html
+- https://www.oxforddnb.com/view/article/31753 (403): on cy/pobl/gwyn-thomas.html, en/people/gwyn-thomas.html
+- https://www.oxforddnb.com/view/article/318 (403): on cy/pobl/tudur-aled.html, en/people/tudur-aled.html
+- https://www.oxforddnb.com/view/article/31839 (403): on cy/pobl/clough-williams-ellis.html, en/people/clough-williams-ellis.html
+- https://www.oxforddnb.com/view/article/32138 (403): on cy/pobl/david-brunt.html, en/people/david-brunt.html
+- https://www.oxforddnb.com/view/article/32742 (403): on cy/pobl/w-h-davies.html, en/people/w-h-davies.html
+- https://www.oxforddnb.com/view/article/32984 (403): on cy/pobl/om-edwards.html, en/people/om-edwards.html
+- https://www.oxforddnb.com/view/article/34046 (403): on cy/pobl/billy-hughes.html, en/people/billy-hughes.html
+- https://www.oxforddnb.com/view/article/34196 (403): on cy/pobl/augustus-john.html, en/people/augustus-john.html
+- https://www.oxforddnb.com/view/article/34237 (403): on cy/pobl/robert-jones-surgeon.html, en/people/robert-jones-surgeon.html
+- https://www.oxforddnb.com/view/article/34440 (403): on cy/pobl/t-e-lawrence.html, en/people/t-e-lawrence.html
+- https://www.oxforddnb.com/view/article/34520 (403): on cy/pobl/thomas-lewis.html, en/people/thomas-lewis.html
+- https://www.oxforddnb.com/view/article/34568 (403): on cy/pobl/j-e-lloyd.html, en/people/j-e-lloyd.html
+- https://www.oxforddnb.com/view/article/34570 (403): on cy/pobl/lloyd-george.html, en/people/lloyd-george.html
+- https://www.oxforddnb.com/view/article/34572 (403): on cy/pobl/megan-lloyd-george.html, en/people/megan-lloyd-george.html
+- https://www.oxforddnb.com/view/article/3466 (403): on cy/pobl/brochwel-ysgithrog.html, en/people/brochwel-ysgithrog.html
+- https://www.oxforddnb.com/view/article/35120 (403): on cy/pobl/john-morris-jones.html, en/people/john-morris-jones.html
+- https://www.oxforddnb.com/view/article/35264 (403): on cy/pobl/ivor-novello.html, en/people/ivor-novello.html
+- https://www.oxforddnb.com/view/article/35394 (403): on cy/pobl/joseph-parry.html, en/people/joseph-parry.html
+- https://www.oxforddnb.com/view/article/35605 (403): on cy/pobl/william-preece.html, en/people/william-preece.html
+- https://www.oxforddnb.com/view/article/35734 (403): on cy/pobl/john-rhys.html, en/people/john-rhys.html
+- https://www.oxforddnb.com/view/article/35770 (403): on cy/pobl/isaac-roberts.html, en/people/isaac-roberts.html
+- https://www.oxforddnb.com/view/article/35875 (403): on cy/pobl/bertrand-russell.html, en/people/bertrand-russell.html
+- https://www.oxforddnb.com/view/article/36247 (403): on cy/pobl/henry-morton-stanley.html, en/people/henry-morton-stanley.html
+- https://www.oxforddnb.com/view/article/36471 (403): on cy/pobl/dylan-thomas.html, en/people/dylan-thomas.html
+- https://www.oxforddnb.com/view/article/36479 (403): on cy/pobl/lady-rhondda.html, en/people/lady-rhondda.html
+- https://www.oxforddnb.com/view/article/36700 (403): on cy/pobl/alfred-russel-wallace.html, en/people/alfred-russel-wallace.html
+- https://www.oxforddnb.com/view/article/36896 (403): on cy/pobl/jimmy-wilde.html, en/people/jimmy-wilde.html
+- https://www.oxforddnb.com/view/article/37343 (403): on cy/pobl/david-davies-llandinam.html, en/people/david-davies-llandinam.html
+- https://www.oxforddnb.com/view/article/37358 (429): on cy/pobl/amy-dillwyn.html, en/people/amy-dillwyn.html
+- https://www.oxforddnb.com/view/article/37394 (429): on cy/pobl/tom-ellis.html, en/people/tom-ellis.html
+- https://www.oxforddnb.com/view/article/37579 (429): on cy/pobl/elizabeth-phillips-hughes.html, en/people/elizabeth-phillips-hughes.html
+- https://www.oxforddnb.com/view/article/37610 (429): on cy/pobl/gwen-john.html, en/people/gwen-john.html
+- https://www.oxforddnb.com/view/article/37616 (429): on cy/pobl/t-gwynn-jones.html, en/people/t-gwynn-jones.html
+- https://www.oxforddnb.com/view/article/37835 (429): on cy/pobl/t-h-parry-williams.html, en/people/t-h-parry-williams.html
+- https://www.oxforddnb.com/view/article/38058 (429): on cy/pobl/hugh-owen-thomas.html, en/people/hugh-owen-thomas.html
+- https://www.oxforddnb.com/view/article/38131 (429): on cy/pobl/evan-james-williams.html, en/people/evan-james-williams.html
+- https://www.oxforddnb.com/view/article/38133 (429): on cy/pobl/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html
+- https://www.oxforddnb.com/view/article/39088 (429): on cy/pobl/lady-llanover.html, en/people/lady-llanover.html
+- https://www.oxforddnb.com/view/article/39235 (429): on cy/pobl/elfoddw.html, en/people/elfoddw.html
+- https://www.oxforddnb.com/view/article/39297 (429): on cy/pobl/cunedda.html, en/people/cunedda.html
+- https://www.oxforddnb.com/view/article/39827 (429): on cy/pobl/roald-dahl.html, en/people/roald-dahl.html
+- https://www.oxforddnb.com/view/article/39847 (429): on cy/pobl/raymond-williams.html, en/people/raymond-williams.html
+- https://www.oxforddnb.com/view/article/39950 (429): on cy/pobl/emlyn-williams.html, en/people/emlyn-williams.html
+- https://www.oxforddnb.com/view/article/40685 (429): on cy/pobl/tommy-farr.html, en/people/tommy-farr.html
+- https://www.oxforddnb.com/view/article/41228 (429): on cy/pobl/john-evans-waunfawr.html, en/people/john-evans-waunfawr.html
+- https://www.oxforddnb.com/view/article/4235 (429): on cy/pobl/thomas-button.html, en/people/thomas-button.html
+- https://www.oxforddnb.com/view/article/4296 (429): on cy/pobl/cadell-ap-rhodri.html, en/people/cadell-ap-rhodri.html
+- https://www.oxforddnb.com/view/article/4306 (429): on cy/pobl/cadog.html, en/people/cadog.html
+- https://www.oxforddnb.com/view/article/4313 (429): on cy/pobl/cadfan.html, en/people/cadfan.html
+- https://www.oxforddnb.com/view/article/4322 (429): on cy/pobl/cadwallon.html, en/people/cadwallon.html
+- https://www.oxforddnb.com/view/article/4343 (429): on cy/pobl/carannog.html, en/people/carannog.html
+- https://www.oxforddnb.com/view/article/436 (429): on cy/pobl/emrys-wledig.html, en/people/emrys-wledig.html
+- https://www.oxforddnb.com/view/article/458 (429): on cy/pobl/anarawd.html, en/people/anarawd.html
+- https://www.oxforddnb.com/view/article/45943 (429): on cy/pobl/daniel-owen.html, en/people/daniel-owen.html
+- https://www.oxforddnb.com/view/article/4601 (429): on cy/pobl/caratacus.html, en/people/caratacus.html
+- https://www.oxforddnb.com/view/article/4605 (429): on cy/pobl/caradog-llancarfan.html, en/people/caradog-llancarfan.html
+- https://www.oxforddnb.com/view/article/46322 (429): on cy/pobl/martyn-lloyd-jones.html, en/people/martyn-lloyd-jones.html
+- https://www.oxforddnb.com/view/article/46333 (429): on cy/pobl/evan-roberts.html, en/people/evan-roberts.html
+- https://www.oxforddnb.com/view/article/46422 (429): on cy/pobl/frances-hoggan.html, en/people/frances-hoggan.html
+- https://www.oxforddnb.com/view/article/46663 (429): on cy/pobl/thomas-gee.html, en/people/thomas-gee.html
+- https://www.oxforddnb.com/view/article/48295 (429): on cy/pobl/macsen-wledig.html, en/people/macsen-wledig.html
+- https://www.oxforddnb.com/view/article/48537 (429): on cy/pobl/bleddyn-ap-cynfyn.html, en/people/bleddyn-ap-cynfyn.html
+- https://www.oxforddnb.com/view/article/48540 (429): on cy/pobl/cynddelw.html, en/people/cynddelw.html
+- https://www.oxforddnb.com/view/article/48541 (429): on cy/pobl/dafydd-ab-edmwnd.html, en/people/dafydd-ab-edmwnd.html
+- https://www.oxforddnb.com/view/article/4863 (429): on cy/pobl/caswallon.html, en/people/caswallon.html
+- https://www.oxforddnb.com/view/article/48648 (429): on cy/pobl/cranogwen.html, en/people/cranogwen.html
+- https://www.oxforddnb.com/view/article/48650 (429): on cy/pobl/betsi-cadwaladr.html, en/people/betsi-cadwaladr.html
+- https://www.oxforddnb.com/view/article/48760 (429): on cy/pobl/dic-penderyn.html, en/people/dic-penderyn.html
+- https://www.oxforddnb.com/view/article/49170 (429): on cy/pobl/michael-d-jones.html, en/people/michael-d-jones.html
+- https://www.oxforddnb.com/view/article/49381 (429): on cy/pobl/owain-foel.html, en/people/owain-foel.html
+- https://www.oxforddnb.com/view/article/49469 (429): on cy/pobl/david-thomas-iron.html, en/people/david-thomas-iron.html
+- https://www.oxforddnb.com/view/article/49587 (429): on cy/pobl/edward-bowen.html, en/people/edward-bowen.html
+- https://www.oxforddnb.com/view/article/51027 (429): on cy/pobl/geraint-evans.html, en/people/geraint-evans.html
+- https://www.oxforddnb.com/view/article/51229 (429): on cy/pobl/william-mathias.html, en/people/william-mathias.html
+- https://www.oxforddnb.com/view/article/51393 (429): on cy/pobl/cynan-garwyn.html, en/people/cynan-garwyn.html
+- https://www.oxforddnb.com/view/article/51399 (429): on cy/pobl/cyngen.html, en/people/cyngen.html
+- https://www.oxforddnb.com/view/article/51402 (429): on cy/pobl/mynyddog-mwynfawr.html, en/people/mynyddog-mwynfawr.html
+- https://www.oxforddnb.com/view/article/5151 (429): on cy/pobl/thomas-charles.html, en/people/thomas-charles.html
+- https://www.oxforddnb.com/view/article/51548 (429): on cy/pobl/dai-rees.html, en/people/dai-rees.html
+- https://www.oxforddnb.com/view/article/51949 (429): on cy/pobl/brychan.html, en/people/brychan.html
+- https://www.oxforddnb.com/view/article/51950 (429): on cy/pobl/brynach.html, en/people/brynach.html
+- https://www.oxforddnb.com/view/article/52445 (429): on cy/pobl/samuel-griffith.html, en/people/samuel-griffith.html
+- https://www.oxforddnb.com/view/article/52649 (429): on cy/pobl/morfydd-owen.html, en/people/morfydd-owen.html
+- https://www.oxforddnb.com/view/article/52650 (429): on cy/pobl/caradog-griffith-rhys-jones.html, en/people/caradog-griffith-rhys-jones.html
+- https://www.oxforddnb.com/view/article/53210 (429): on cy/pobl/pryce-pryce-jones.html, en/people/pryce-pryce-jones.html
+- https://www.oxforddnb.com/view/article/535 (429): on cy/pobl/aneirin.html, en/people/aneirin.html
+- https://www.oxforddnb.com/view/article/55090 (429): on cy/pobl/elizabeth-andrews.html, en/people/elizabeth-andrews.html
+- https://www.oxforddnb.com/view/article/55453 (429): on cy/pobl/grace-williams.html, en/people/grace-williams.html
+- https://www.oxforddnb.com/view/article/55454 (429): on cy/pobl/saunders-lewis.html, en/people/saunders-lewis.html
+- https://www.oxforddnb.com/view/article/55457 (429): on cy/pobl/ifor-williams.html, en/people/ifor-williams.html
+- https://www.oxforddnb.com/view/article/55458 (429): on cy/pobl/r-williams-parry.html, en/people/r-williams-parry.html
+- https://www.oxforddnb.com/view/article/55461 (429): on cy/pobl/cynan.html, en/people/cynan.html
+- https://www.oxforddnb.com/view/article/55462 (429): on cy/pobl/iorwerth-peate.html, en/people/iorwerth-peate.html
+- https://www.oxforddnb.com/view/article/55464 (429): on cy/pobl/ifan-ab-owen-edwards.html, en/people/ifan-ab-owen-edwards.html
+- https://www.oxforddnb.com/view/article/55465 (429): on cy/pobl/kate-roberts.html, en/people/kate-roberts.html
+- https://www.oxforddnb.com/view/article/55467 (429): on cy/pobl/hugh-griffith.html, en/people/hugh-griffith.html
+- https://www.oxforddnb.com/view/article/56714 (429): on cy/pobl/elis-gruffydd.html, en/people/elis-gruffydd.html
+- https://www.oxforddnb.com/view/article/57302 (429): on cy/pobl/stanley-baker.html, en/people/stanley-baker.html
+- https://www.oxforddnb.com/view/article/57315 (429): on cy/pobl/ray-milland.html, en/people/ray-milland.html
+- https://www.oxforddnb.com/view/article/58286 (429): on cy/pobl/billy-meredith.html, en/people/billy-meredith.html
+- https://www.oxforddnb.com/view/article/58768 (429): on cy/pobl/idris-davies.html, en/people/idris-davies.html
+- https://www.oxforddnb.com/view/article/58903 (429): on cy/pobl/vernon-watkins.html, en/people/vernon-watkins.html
+- https://www.oxforddnb.com/view/article/58905 (429): on cy/pobl/waldo-williams.html, en/people/waldo-williams.html
+- https://www.oxforddnb.com/view/article/59912 (429): on cy/pobl/maelgwn-ap-rhys.html, en/people/maelgwn-ap-rhys.html
+- https://www.oxforddnb.com/view/article/59914 (429): on cy/pobl/rhys-gryg.html, en/people/rhys-gryg.html
+- https://www.oxforddnb.com/view/article/60385 (429): on cy/pobl/gwyn-alf-williams.html, en/people/gwyn-alf-williams.html
+- https://www.oxforddnb.com/view/article/60745 (429): on cy/pobl/hedd-wyn.html, en/people/hedd-wyn.html
+- https://www.oxforddnb.com/view/article/61276 (429): on cy/pobl/t-rowland-hughes.html, en/people/t-rowland-hughes.html
+- https://www.oxforddnb.com/view/article/61277 (429): on cy/pobl/gwenallt.html, en/people/gwenallt.html
+- https://www.oxforddnb.com/view/article/61279 (429): on cy/pobl/emrys-ap-iwan.html, en/people/emrys-ap-iwan.html
+- https://www.oxforddnb.com/view/article/61284 (429): on cy/pobl/caradog-prichard.html, en/people/caradog-prichard.html
+- https://www.oxforddnb.com/view/article/61285 (429): on cy/pobl/d-j-williams.html, en/people/d-j-williams.html
+- https://www.oxforddnb.com/view/article/61784 (429): on cy/pobl/william-price.html, en/people/william-price.html
+- https://www.oxforddnb.com/view/article/62647 (429): on cy/pobl/twm-or-nant.html, en/people/twm-or-nant.html
+- https://www.oxforddnb.com/view/article/62908 (429): on cy/pobl/marged-ferch-ifan.html, en/people/marged-ferch-ifan.html
+- https://www.oxforddnb.com/view/article/63825 (429): on cy/pobl/rachel-barrett.html, en/people/rachel-barrett.html
+- https://www.oxforddnb.com/view/article/65989 (429): on cy/pobl/blanche-parry.html, en/people/blanche-parry.html
+- https://www.oxforddnb.com/view/article/67350 (429): on cy/pobl/ivor-allchurch.html, en/people/ivor-allchurch.html
+- https://www.oxforddnb.com/view/article/67988 (429): on cy/pobl/catrin-o-ferain.html, en/people/catrin-o-ferain.html
+- https://www.oxforddnb.com/view/article/6939 (429): on cy/pobl/cynfelyn.html, en/people/cynfelyn.html
+- https://www.oxforddnb.com/view/article/6987 (429): on cy/pobl/cybi.html, en/people/cybi.html
+- https://www.oxforddnb.com/view/article/70976 (429): on cy/pobl/mary-jones.html, en/people/mary-jones.html
+- https://www.oxforddnb.com/view/article/7110 (429): on cy/pobl/deiniol.html, en/people/deiniol.html
+- https://www.oxforddnb.com/view/article/7206 (429): on cy/pobl/dewi-sant.html, en/people/dewi-sant.html
+- https://www.oxforddnb.com/view/article/7210 (429): on cy/pobl/dafydd-ap-gwilym.html, en/people/dafydd-ap-gwilym.html
+- https://www.oxforddnb.com/view/article/7246 (429): on cy/pobl/john-davies-mallwyd.html, en/people/john-davies-mallwyd.html
+- https://www.oxforddnb.com/view/article/7255 (429): on cy/pobl/richard-davies.html, en/people/richard-davies.html
+- https://www.oxforddnb.com/view/article/72753 (429): on cy/pobl/freddie-welsh.html, en/people/freddie-welsh.html
+- https://www.oxforddnb.com/view/article/7323 (429): on cy/pobl/dafydd-ap-llywelyn.html, en/people/dafydd-ap-llywelyn.html
+- https://www.oxforddnb.com/view/article/7324 (429): on cy/pobl/dafydd-ap-gruffudd.html, en/people/dafydd-ap-gruffudd.html
+- https://www.oxforddnb.com/view/article/74127 (429): on cy/pobl/donald-davies.html, en/people/donald-davies.html
+- https://www.oxforddnb.com/view/article/7418 (429): on cy/pobl/john-dee.html, en/people/john-dee.html
+- https://www.oxforddnb.com/view/article/74584 (429): on cy/pobl/r-s-thomas.html, en/people/r-s-thomas.html
+- https://www.oxforddnb.com/view/article/74731 (429): on cy/pobl/howard-winstone.html, en/people/howard-winstone.html
+- https://www.oxforddnb.com/view/article/75586 (429): on cy/pobl/clive-sullivan.html, en/people/clive-sullivan.html
+- https://www.oxforddnb.com/view/article/75800 (429): on cy/pobl/harry-secombe.html, en/people/harry-secombe.html
+- https://www.oxforddnb.com/view/article/7769 (429): on cy/pobl/dogfael.html, en/people/dogfael.html
+- https://www.oxforddnb.com/view/article/810 (429): on cy/pobl/asser.html, en/people/asser.html
+- https://www.oxforddnb.com/view/article/8124 (429): on cy/pobl/dyfrig.html, en/people/dyfrig.html
+- https://www.oxforddnb.com/view/article/8509 (429): on cy/pobl/ednyfed-fychan.html, en/people/ednyfed-fychan.html
+- https://www.oxforddnb.com/view/article/8564 (429): on cy/pobl/william-edwards.html, en/people/william-edwards.html
+- https://www.oxforddnb.com/view/article/88739 (429): on cy/pobl/roy-jenkins.html, en/people/roy-jenkins.html
+- https://www.oxforddnb.com/view/article/8946 (429): on cy/pobl/christmas-evans.html, en/people/christmas-evans.html
+- https://www.oxforddnb.com/view/article/8955 (429): on cy/pobl/ieuan-fardd.html, en/people/ieuan-fardd.html
+- https://www.oxforddnb.com/view/article/8980 (429): on cy/pobl/theophilus-evans.html, en/people/theophilus-evans.html
+- https://www.oxforddnb.com/view/article/89948 (429): on cy/pobl/lewis-jones-patagonia.html, en/people/lewis-jones-patagonia.html
+- https://www.oxforddnb.com/view/article/90000369563 (429): on cy/pobl/gwerful-mechain.html, en/people/gwerful-mechain.html
+- https://www.oxforddnb.com/view/article/90000380193 (429): on cy/pobl/betty-campbell.html, en/people/betty-campbell.html
+- https://www.oxforddnb.com/view/article/90000380313 (429): on cy/pobl/rhodri-morgan.html, en/people/rhodri-morgan.html
+- https://www.oxforddnb.com/view/article/94244 (429): on cy/pobl/john-charles.html, en/people/john-charles.html
+- https://www.oxforddnb.com/view/article/95028 (429): on cy/pobl/sir-john-williams.html, en/people/sir-john-williams.html
+- https://www.oxforddnb.com/view/article/95349 (429): on cy/pobl/lewis-valentine.html, en/people/lewis-valentine.html
+- https://www.oxforddnb.com/view/article/95754 (429): on cy/pobl/gwynfor-evans.html, en/people/gwynfor-evans.html
+- https://www.oxforddnb.com/view/article/96842 (429): on cy/pobl/kyffin-williams.html, en/people/kyffin-williams.html
+- https://www.oxforddnb.com/view/article/98 (429): on cy/pobl/adam-of-usk.html, en/people/adam-of-usk.html
+- https://www.oxforddnb.com/view/article/99120 (429): on cy/pobl/tasker-watkins.html, en/people/tasker-watkins.html
+- https://www.oxforddnb.com/view/article/99220 (429): on cy/pobl/ray-gravell.html, en/people/ray-gravell.html
+- https://www.oxforddnb.com/view/article/99901 (429): on cy/pobl/philip-jones-griffiths.html, en/people/philip-jones-griffiths.html
+- https://www.oxforddnb.com/view/article/99941 (429): on cy/pobl/alun-hoddinott.html, en/people/alun-hoddinott.html
+- https://www.oxfordreference.com/display/10.1093/oi/authority.20110803110707792 (302): on cy/digwyddiadau/the-council-at-ludlow-falls-silent.html, cy/erthyglau/y-deddfau-uno.html, en/events/the-council-at-ludlow-falls-silent.html
+- https://www.pembrokedocktc.org.uk/history/early-days/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/pembroke-dock.html, cy/digwyddiadau/pembroke-dock.html, cy/digwyddiadau/pembroke-dock.html
+- https://www.penarthtowncouncil.gov.uk/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/penarth.html, en/towns/penarth.html
+- https://www.perseus.tufts.edu/hopper/text?doc=Plin.+Nat.+16.95 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/erthyglau/druids.html, cy/erthyglau/druids.html, cy/erthyglau/druids.html
+- https://www.pnas.org/doi/10.1073/pnas.2003008117 (403): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://www.pontarddulaismalechoir.com/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/trefi/pontarddulais.html, cy/trefi/pontarddulais.html, cy/trefi/pontarddulais.html
+- https://www.pressreader.com/uk/south-wales-evening-post/20190525/281479277887204 (403): on cy/digwyddiadau/the-great-copper-smoke-trial.html, cy/digwyddiadau/the-great-copper-smoke-trial.html, cy/erthyglau/teyrnas-y-copr.html
+- https://www.pressreader.com/uk/western-mail/20190807/281479278037966 (403): on cy/lleoedd/cofiwch-dryweryn.html, cy/lleoedd/cofiwch-dryweryn.html, en/places/cofiwch-dryweryn.html
+- https://www.pressreader.com/uk/western-mail/20200310/281547997951031 (403): on cy/lleoedd/cofiwch-dryweryn.html, cy/lleoedd/cofiwch-dryweryn.html, en/places/cofiwch-dryweryn.html
+- https://www.pressreader.com/uk/western-mail/20200711/281822876093513 (403): on cy/digwyddiadau/the-first-farmers.html, cy/digwyddiadau/tinkinswood.html, en/events/the-first-farmers.html
+- https://www.rspb.org.uk/days-out/reserves/gwenffrwd-dinas (403): on cy/pobl/twm-sion-cati.html, en/people/twm-sion-cati.html
+- https://www.rspb.org.uk/days-out/reserves/lake-vyrnwy (403): on cy/digwyddiadau/llanwddyn-drowned-for-liverpool.html, cy/lleoedd/vyrnwy.html, cy/trefi/llanwddyn.html
+- https://www.rspb.org.uk/days-out/reserves/south-stack (403): on cy/lleoedd/caerytwr.html, en/places/caerytwr.html
+- https://www.rte.ie/entertainment/2013/1209/491677-kian-egan-im-a-celebrity/ (403): on cy/pobl/david-emanuel.html, en/people/david-emanuel.html
+- https://www.rte.ie/entertainment/2014/0417/609547-tom-jones-for-under-milk-wood-tv-production/ (403): on cy/digwyddiadau/under-milk-wood.html, cy/digwyddiadau/under-milk-wood.html, cy/pobl/tom-jones.html
+- https://www.rte.ie/sport/cycling/2018/0718/979586-thomas-sprints-into-tour-de-france-lead-martin-sixth/ (403): on cy/digwyddiadau/geraint-thomas-wins-the-tour.html, en/events/geraint-thomas-wins-the-tour.html
+- https://www.rte.ie/sport/snooker/2025/1013/1538321-history-maker-williams-demolishes-murphy-in-xian-final (403): on cy/pobl/mark-williams-snooker.html, cy/pobl/mark-williams-snooker.html, en/people/mark-williams-snooker.html
+- https://www.rte.ie/sport/soccer/2023/0109/1345697-bale-calls-time-on-wales-career-after-earning-111-caps/ (403): on cy/onthisday.html, cy/digwyddiadau/back-at-the-world-cup.html, cy/llwybrau/sport.html
+- https://www.rugbyfootballhistory.com/scoring.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-golden-era-begins.html, en/events/the-golden-era-begins.html
+- https://www.rwfmuseum.org.uk/ (Remote end closed connection without response): on cy/erthyglau/olrhain-rhyfel-teulu.html, en/long-reads/researching-the-war.html
+- https://www.rwfmuseum.org.uk/downloads/240322-royal-welch-fusiliers-ww2-eng.pdf (Remote end closed connection without response): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/catrodau-cymru-1944.html
+- https://www.science.org/content/article/why-536-was-worst-year-be-alive (403): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://www.southwalesargus.co.uk/news/10367245.Dr_Who_past_and_present_film_at_Chepstow_Castle/ (403): on cy/lleoedd/chepstow.html, cy/lleoedd/chepstow.html, en/places/chepstow.html
+- https://www.southwalesargus.co.uk/news/10788679.UPDATED__Michael_Sheen_to_help_found_Chartist_trust_in_Newport/ (403): on cy/digwyddiadau/newport-and-rebecca.html, cy/pobl/michael-sheen.html, en/events/newport-and-rebecca.html
+- https://www.southwalesargus.co.uk/news/16362619.hando-revisits-beloved-islwyn/ (403): on cy/pobl/islwyn.html, cy/pobl/islwyn.html, cy/pobl/islwyn.html
+- https://www.southwalesargus.co.uk/news/campaign_news/10582455.Caerphilly_s_Big_Cheese_draws_thousands_to_town/ (403): on cy/lleoedd/caerffili.html, cy/trefi/caerphilly.html, en/places/caerffili.html
+- https://www.southwalesargus.co.uk/sport/17739547.olympic-hopeful-lauren-price-strikes-european-games-gold-in-minsk/ (403): on cy/pobl/lauren-price.html, en/people/lauren-price.html
+- https://www.stdavidscathedral.org.uk/news/first-welsh-bible-be-wales-first-time (403): on cy/digwyddiadau/an-act-for-the-bible-in-welsh.html, cy/digwyddiadau/the-welsh-bible.html, cy/digwyddiadau/the-welsh-bible.html
+- https://www.stdavidscathedral.org.uk/node/122 (403): on cy/digwyddiadau/death-of-saint-david.html, en/events/death-of-saint-david.html
+- https://www.stdavidscathedral.org.uk/node/123 (403): on cy/brwydrau/eilaf-in-dyfed.html, cy/brwydrau/gerald-of-windsors-raid.html, cy/brwydrau/st-davids-burned.html
+- https://www.stgeorges-windsor.org/image_of_the_month/the-cross-gneth/ (520): on cy/erthyglau/croes-naid.html, cy/erthyglau/croes-naid.html, en/long-reads/croes-naid.html
+- https://www.stgeorges-windsor.org/spoils-of-war-the-cross-gneth/ (520): on cy/books-and-authors-online.html, cy/online-sources.html, cy/erthyglau/croes-naid.html
+- https://www.storiel.cymru/wp-content/uploads/2020/06/Faciwis-Saesneg.pdf (403): on cy/digwyddiadau/the-evacuees-arrive.html, cy/digwyddiadau/the-evacuees-arrive.html, cy/digwyddiadau/the-evacuees-arrive.html
+- https://www.strataflorida.org.uk/about.html (403): on cy/digwyddiadau/strata-florida.html, cy/digwyddiadau/strata-florida.html, en/events/strata-florida.html
+- https://www.strataflorida.org.uk/archaeology-field-school.html (403): on cy/digwyddiadau/strata-florida.html, en/events/strata-florida.html
+- https://www.strataflorida.org.uk/mynachlog-fawr-restoration-project.html (403): on cy/digwyddiadau/strata-florida.html, cy/digwyddiadau/strata-florida.html, en/events/strata-florida.html
+- https://www.swansea.gov.uk/Blitz80 (403): on cy/erthyglau/blits-cymru.html, cy/erthyglau/blits-cymru.html, cy/erthyglau/blits-cymru.html
+- https://www.swansea.gov.uk/lowerswanseavalley (403): on cy/digwyddiadau/copperopolis.html, cy/digwyddiadau/copperopolis.html, cy/erthyglau/industry.html
+- https://www.tandfonline.com/doi/abs/10.1080/00665983.1967.11078309 (403): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, en/long-reads/dust-veil.html
+- https://www.tandfonline.com/doi/abs/10.1080/00665983.2004.11020583 (403): on cy/pobl/john-collis.html, cy/pobl/john-collis.html, cy/pobl/john-collis.html
+- https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-carreg-cennen-castle-from-the-south-west-r1173765 (403): on cy/digwyddiadau/owain-sweeps-the-south.html, cy/digwyddiadau/the-carmarthen-eisteddfod.html, cy/lleoedd/carregcennen.html
+- https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-criccieth-castle-r1144248 (403): on cy/lleoedd/cricieth.html, cy/lleoedd/cricieth.html, cy/pobl/hywel-y-fwyall.html
+- https://www.tcpa.org.uk/cwmbran (403): on cy/digwyddiadau/cwmbran.html, cy/digwyddiadau/cwmbran.html, cy/digwyddiadau/cwmbran.html
+- https://www.tertullian.org/anf/anf03/anf03-19.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/books-and-authors-britons.html, cy/digwyddiadau/king-lleurwg-sends-to-rome.html, cy/digwyddiadau/tertullian-britons-subject-to-christ.html
+- https://www.tertullian.org/fathers/gildas_02_ruin_of_britain.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/onthisday.html, cy/digwyddiadau/gildas-writes.html, cy/digwyddiadau/gildas-writes.html
+- https://www.tertullian.org/fathers/sidonius_letters_03book3.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/riothamus-king-of-the-britons-crosses-to-gaul.html, cy/erthyglau/brittany.html, cy/pobl/riothamus.html
+- https://www.tertullian.org/fathers/zosimus06_book6.htm ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/rome-lets-go.html, cy/digwyddiadau/rome-lets-go.html, cy/digwyddiadau/rome-lets-go.html
+- https://www.thebritishacademy.ac.uk/publishing/review/12/lessons-aberfan-disaster-and-its-aftermath/ (403): on cy/books-and-authors-online.html, cy/online-sources.html, cy/digwyddiadau/aberfan.html
+- https://www.theguardian.com/lifeandstyle/2010/nov/06/joe-calzaghe-my-family-values (429): on cy/pobl/joe-calzaghe.html, cy/pobl/joe-calzaghe.html, en/people/joe-calzaghe.html
+- https://www.theguardian.com/news/2007/sep/10/guardianobituaries.law (429): on cy/pobl/tasker-watkins.html, cy/pobl/tasker-watkins.html, en/people/tasker-watkins.html
+- https://www.thejc.com/life/books/auslander-review-a-tale-that-supports-the-theory-we-dont-belong-anywhere-x6fg42fc (429): on cy/pobl/michael-moritz.html, cy/pobl/michael-moritz.html, en/people/michael-moritz.html
+- https://www.tivysideadvertiser.co.uk/news/16334564.roundhouse-built-on-site-of-existing-iron-age-fort-near-cardigan/ (403): on cy/lleoedd/castellhenllys.html, cy/lleoedd/castellhenllys.html, en/places/castellhenllys.html
+- https://www.ukpol.co.uk/?p=49575 (403): on cy/digwyddiadau/the-aberfan-tribunal-reports.html, cy/digwyddiadau/the-aberfan-tribunal-reports.html, cy/erthyglau/aberfan.html
+- https://www.usatoday.com/story/life/entertainthis/2016/12/26/who-is-gorilla-sing-taron-egerton/95776090/ (402): on cy/pobl/taron-egerton.html, cy/pobl/taron-egerton.html, en/people/taron-egerton.html
+- https://www.visionofbritain.org.uk/census/EW1891GEN/11 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/welsh-in-the-census.html, cy/digwyddiadau/welsh-in-the-census.html, cy/digwyddiadau/welsh-in-the-census.html
+- https://www.visionofbritain.org.uk/travellers/Cambrensis_Desc/6 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/geralds-journey.html, cy/digwyddiadau/gruffudd-ap-rhys-comes-home.html, cy/digwyddiadau/llywelyn-fawr-supreme.html
+- https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/10 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/tylwyth.html, cy/chwedlau/tylwyth.html, cy/chwedlau/tylwyth.html
+- https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/28 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/owain-gwynedd-dies.html, cy/digwyddiadau/owain-gwynedd.html, cy/pobl/owain-cyfeiliog.html
+- https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/4 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/chwedlau/arthur.html, cy/digwyddiadau/geralds-journey.html, en/events/geralds-journey.html
+- https://www.westerntelegraph.co.uk/leisure/17621340.welsh-pop-legend-meic-stevens-rock-cellar/ (403): on cy/pobl/meic-stevens.html, en/people/meic-stevens.html
+- https://www.westerntelegraph.co.uk/news/17218830.new-haverfordwest-school-to-be-named-after-waldo-williams/ (403): on cy/pobl/waldo-williams.html, cy/trefi/haverfordwest.html, en/people/waldo-williams.html
+- https://www.worldhistory.org/article/2222/vikings-in-wales/ (403): on cy/digwyddiadau/maredudd-ransoms-his-people.html, cy/digwyddiadau/maredudd-ransoms-his-people.html, cy/digwyddiadau/maredudd-ransoms-his-people.html
+- https://www.worldwidewords.org/qa-ste5.html ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/pobl/stepney-davies.html, cy/pobl/stepney-davies.html, cy/pobl/stepney-davies.html
+- https://www.wrexham.com/news/holt-castle-re-opens-after-four-year-restoration-95901.html (403): on cy/trefi/holt.html, cy/trefi/holt.html, cy/trefi/holt.html
+- https://ysgolglanclwyd.co.uk/en/our-school/facilities/ ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)): on cy/digwyddiadau/the-first-welsh-medium-secondary-school.html, en/events/the-first-welsh-medium-secondary-school.html
+
+</details>

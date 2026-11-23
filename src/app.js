@@ -24,7 +24,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function yearLabel(e) {
     var y = e[E_Y], c = e[E_C] ? "c. " : "", end = e[E_END] ? "–" + e[E_END] : "";
     if (y < 0) return c + fmt(y) + " " + T("BC", "CC");
-    if (y < 1000) return c + y + " " + T("AD", "OC");
+    if (y < 1000) return T(c + "AD " + y, c + y + " OC");  // "AD 560" (Ifan, 19 Nov 2026); Welsh keeps "560 OC"
     return c + y + end;
   }
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -375,7 +375,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=10"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=11"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         if (document.readyState === "complete") go3(); else window.addEventListener("load", go3, { once: true });
@@ -428,7 +428,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!moved && Math.abs(dx) > 5) { moved = true; nav.classList.add("drag"); }
       if (moved) { m.scrollLeft = down.s - dx; sync(); var h = half(); if (m.scrollLeft <= 0) down.s += shift(h); else if (m.scrollLeft >= h) down.s += shift(-h); pos = m.scrollLeft; }
     }
-    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); }, 0); rest(); } }
+    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); moved = false; }, 0); rest(); } }  // moved clears after the click it cancels, so a drag that ends off a word never swallows the next tap
     nav.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse" || e.button) return; grab(e.clientX, under && under.contains(e.target) ? -1 : 1); });
     window.addEventListener("pointermove", function (e) { if (down && down.mouse !== false) drag(e.clientX); });
     window.addEventListener("pointerup", drop);
@@ -630,8 +630,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     }
     var pic = (shown.filter(function (r) { return r[9] && r[9].slice(0, 2) !== "i:"; })[0] || [])[9];  // the first real picture, or none
     $("#today-box").innerHTML = '<div class="otd-head">' + (pic ? '<img class="otd-bg" src="' + esc(pic) + '" alt="" decoding="async">' : "") +
-      '<p class="otd-date"><span class="d">' + +day.slice(3) + '</span> <span class="m">' + T(MONTHS_EN[m], MONTHS_CY[m]) + '</span> <span class="lab">' +
-      (isToday ? T("Today", "Heddiw") : '<button type="button" class="otd-back" data-otd="today">' + T("Back to today", "Yn ôl i heddiw") + "</button>") + "</span></p>" +
+      '<p class="otd-date"><span class="lab">' +
+      (isToday ? T("Today", "Heddiw") + '<span class="vh">, </span>' : '<button type="button" class="otd-back" data-otd="today">' + T("Back to today", "Yn ôl i heddiw") + "</button> ") + '</span><span class="d">' + +day.slice(3) + '</span> <span class="m">' + T(MONTHS_EN[m], MONTHS_CY[m]) + "</span></p>" +
       '<span class="otd-nav"><button type="button" data-otd="-1" aria-label="' + T("Day before", "Y diwrnod cynt") + '">‹</button><button type="button" data-otd="1" aria-label="' + T("Next day", "Y diwrnod nesaf") + '">›</button></span></div>' +
       '<div class="otd-week" role="group" aria-label="' + T("Choose a day", "Dewiswch ddiwrnod") + '">' + week + "</div>" +
       '<div class="otd-body" aria-live="polite">' + (hit.length ? "" : '<p class="otd-near">' + T("Nothing we know of happened on exactly this day. Here are the nearest dates.", "Ni wyddom am ddim a ddigwyddodd ar union y diwrnod hwn. Dyma’r dyddiadau agosaf.") + "</p>") +
@@ -647,7 +647,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var l = D.EVL && D.EVL[k]; if (!l) return "";
     var src = keys && D.SRCN ? [0, 1].map(function (n) { return keys.split("+").map(function (x) { return (D.SRCN[x] || [])[n] || ""; }).join("; "); }) : null;
     if (!src) return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">)</span></span>';
-    return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">:</span></span><span class="evi-src"><span aria-hidden="true">· </span>' + esc(T(src[0], src[1])) + '<span class="vh">)</span></span>';
+    return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">: </span></span><span class="evi-src">' + esc(T(src[0], src[1])) + '<span class="vh">)</span></span>';
   }
 
   /* ---------- Timeline ---------- */
@@ -668,6 +668,20 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (!b) return; tlTopic = tlTopic === b.dataset.v ? "" : b.dataset.v; renderTimeline(); };
     chipRowKeep(el, sl);
   }
+  /* the list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
+     so the events start near the top of the page (outside review, 19 Nov 2026) */
+  var tlPickOn = false;
+  function tlPick(tf) {
+    var b = $("#tl-pick"), now = $("#tl-pick-now"); if (!b || !now) return;
+    var E = tlEra === "all" ? null : ERA[tlEra];
+    now.textContent = E ? T(E.en, E.cy) : T("All", "Y cyfan");
+    if (tlPickOn) return; tlPickOn = true;
+    /* since 23 Nov 2026 on every screen: the "Jump to an age" bar shows the ages, so the filter folds behind this one button (Ifan) */
+    var set = function (open) { b.setAttribute("aria-expanded", open); tf.classList.toggle("tl-folded", !open); };
+    b.hidden = false; set(false);
+    b.addEventListener("click", function () { var open = b.getAttribute("aria-expanded") !== "true"; set(open); if (open) { var c = tf.querySelector('[aria-pressed="true"]') || tf.querySelector(".chip"); if (c) c.focus(); } });
+    tf.addEventListener("click", function (e) { if (e.target.closest(".chip")) { set(false); b.focus({ preventScroll: true }); } });
+  }
   function renderTimeline() {
     var counts = {}; EVENTS.forEach(function (e) { counts[e[E_ERA]] = (counts[e[E_ERA]] || 0) + 1; });
     if (!HAS_TL) {
@@ -678,6 +692,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var tf = $("#tl-filter"), tsl = tf.scrollLeft;
     chips(tf, tlEra, setTlEra, counts);
     chipRowKeep(tf, tsl);
+    tlPick(tf);
     topicChips();
     $("#tl-q").placeholder = T("e.g. 1282, Hywel, Tryweryn", "e.e. 1282, Hywel, Tryweryn");
     if (tlQ) tlFind(false);
@@ -694,8 +709,39 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#events").innerHTML = html;
     $("#tl-count").textContent = n + " " + T("events", "digwyddiad");
     evEls = $$("#events .ev"); active = -1;
-    $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '"><i></i></div>'; }).join("");
+    $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
+    renderAgesBar(counts);
     onScroll();
+  }
+  /* ---------- Timeline: ages bar (Ifan, 21 Nov 2026) ----------
+     The twelve ages (D.ERAS, so the count follows ages12.py) above the timeline, as links to #era-<id>. A tap shows every event
+     again if a filter hides that age, then scrolls to the age's heading; the age you are reading is marked (aria-current).
+     The coloured strip in the year box (#dial-bar) jumps the same way, so you can change age from anywhere down the page. */
+  var agesCur = "";
+  function renderAgesBar(counts) {
+    var el = $("#tl-ages"); if (!el) return;
+    var sl = el.scrollLeft;
+    el.innerHTML = ERAS.map(function (E, k) { return '<li><a href="#era-' + E.id + '" data-era="' + E.id + '" data-age="' + E.id + '"' + (agesCur === E.id ? ' aria-current="true"' : "") + '><i aria-hidden="true">' + (k + 1) + "</i><b>" + esc(T(E.en, E.cy)) + "</b><small>" + esc(T(E.spanEn, E.spanCy)) + '<span class="vh">, </span><span class="tl-ages-n">' + (counts[E.id] || 0) + " " + T("events", "digwyddiad") + "</span></small></a></li>"; }).join("");
+    el.scrollLeft = sl;
+  }
+  function agesJump(id) {
+    if (tlEra !== "all" && tlEra !== id) setTlEra("all");
+    if (!document.getElementById("era-" + id) && tlTopic) { tlTopic = ""; renderTimeline(); }
+    var h = document.getElementById("era-" + id); if (!h) return;
+    goTo(h); agesMark(id);
+    if (history.replaceState) history.replaceState(null, "", "#era-" + id);
+    var b = h.querySelector("button"); if (b) b.focus({ preventScroll: true });
+  }
+  function agesMark(id) {
+    if (id === agesCur) return; agesCur = id;
+    var el = $("#tl-ages"); if (!el) return;
+    $$("#tl-ages a").forEach(function (a) { if (a.dataset.age === id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    var on = el.querySelector('[aria-current="true"]');
+    if (on && el.scrollWidth > el.clientWidth) { var li = on.parentNode, l = li.offsetLeft - el.offsetLeft, r = l + li.offsetWidth; if (l < el.scrollLeft || r > el.scrollLeft + el.clientWidth) el.scrollTo({ left: Math.max(0, l - 24), behavior: reduce ? "auto" : "smooth" }); }
+  }
+  if (HAS_TL) {
+    $("#tl-ages").addEventListener("click", function (ev) { var a = ev.target.closest("[data-age]"); if (!a) return; ev.preventDefault(); agesJump(a.dataset.age); });
+    $("#dial-bar").addEventListener("click", function (ev) { var d = ev.target.closest("[data-era]"); if (d) agesJump(d.dataset.era); });
   }
   /* ---------- Timeline: jump to a year, person or event (November 2026) ----------
      A year ("1282", "500 BC", "c. 60 OC") lists the events nearest to it; words list the events whose title or text
@@ -759,7 +805,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function showYear(e) {
     var to = e[E_Y], from = shownYear, el = $("#dial-yr"), st = null;
-    function paint(v) { var neg = v < 0, a = Math.round(Math.abs(v)); el.innerHTML = (e[E_C] ? '<small style="margin:0 .1em 0 0">c. </small>' : "") + fmt(a) + (neg ? "<small> " + T("BC", "CC") + "</small>" : (a < 1000 ? "<small> " + T("AD", "OC") + "</small>" : "")); }  // real spaces, so it reads "c. 230,000 BC" aloud
+    function paint(v) { var neg = v < 0, a = Math.round(Math.abs(v)); el.innerHTML = (e[E_C] ? '<small style="margin:0 .1em 0 0">c. </small>' : "") + (!neg && a < 1000 && lang !== "cy" ? "<small>AD </small>" : "") + fmt(a) + (neg ? "<small> " + T("BC", "CC") + "</small>" : (a < 1000 && lang === "cy" ? "<small> OC</small>" : "")); }  // real spaces, so it reads "c. 230,000 BC" aloud
     if (yrAnim) cancelAnimationFrame(yrAnim);
     if (reduce || from === to) { shownYear = to; paint(to); return; }
     function f(ts) { if (!st) st = ts; var p = Math.min(1, (ts - st) / 550), k = 1 - Math.pow(1 - p, 3); var v = from + (to - from) * k; shownYear = v; paint(v); if (p < 1) yrAnim = requestAnimationFrame(f); else { shownYear = to; paint(to); } }
@@ -772,6 +818,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var e = EVENTS[+el.dataset.i], E = ERA[e[E_ERA]];
     showYear(e);
     $("#dial").setAttribute("data-era", e[E_ERA]);
+    agesMark(e[E_ERA]);
     $("#dial-era").textContent = T(E.en, E.cy);
     $("#dial-now").textContent = T(e[E_TEN], e[E_TCY]);
     var seen = {}, tot = {}; EVENTS.forEach(function (x, j) { tot[x[E_ERA]] = (tot[x[E_ERA]] || 0) + 1; if (j <= +el.dataset.i) seen[x[E_ERA]] = (seen[x[E_ERA]] || 0) + 1; });
@@ -964,6 +1011,19 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var P_PAGE = !!(document.getElementById("people-grid") && document.getElementById("people-grid").dataset.all);  /* people.html: show everyone */
   var pEra = "all", pAll = P_PAGE, pField = "all";
   try { var qf = new URLSearchParams(location.search).get("field"); if (qf && (qf === "first" || (D.PFIELDS || []).some(function (f) { return f[0] === qf; }))) pField = qf; } catch (e) {}
+  /* Search these people (outside review, 19 Nov 2026): part of a name, in English or Welsh, accents optional; kept in the
+     address (?q=) so it is still there on coming back from a biography, and on the other language's page */
+  var pQ = "", fold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+  function nameOk(p) { if (!pQ) return true; var q = fold(pQ).trim(); return !q || (fold(p[3]) + " | " + fold(p[4])).indexOf(q) >= 0; }
+  (function () {
+    var qi = document.getElementById("people-q"); if (!qi) return;
+    try { pQ = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
+    qi.value = pQ; qi.placeholder = T("Part of a name, like Llywelyn or Gwen", "Rhan o enw, fel Llywelyn neu Gwen");
+    qi.addEventListener("input", function () {
+      pQ = qi.value; renderPeople();
+      try { var u = new URL(location.href); if (pQ.trim()) u.searchParams.set("q", pQ.trim()); else u.searchParams.delete("q"); history.replaceState(history.state, "", u.pathname + u.search + u.hash); } catch (e) {}
+    });
+  })();
   function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : (D.PFIELD || {})[p[0]] === pField); }
   function fieldChips() {
     var el = $("#people-field"); if (!el || !D.PFIELDS) return;
@@ -978,11 +1038,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var counts = {}; PEOPLE.forEach(function (p) { counts[p[1]] = (counts[p[1]] || 0) + 1; });
     chips($("#people-filter"), pEra, function (v) { pEra = v; renderPeople(); }, counts);
     fieldChips();
-    var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p); }), total = list.length;
-    var short = pEra === "all" && pField === "all" && !pAll;
+    var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p) && nameOk(p); }), total = list.length;
+    var short = pEra === "all" && pField === "all" && !pAll && !pQ.trim();
     if (short) list = D.FEATURED.slice(0, matchMedia("(max-width: 700px)").matches ? 6 : 12).map(function (s) { return PEOPLE.filter(function (p) { return p[0] === s; })[0]; }).filter(Boolean);
     $("#people-count").textContent = short ? T(list.length + " of " + total + " people", list.length + " o " + total + " o bobl") : total + " " + T("people", "o bobl");
     var more = $("#people-more"); more.hidden = P_PAGE || pEra !== "all" || pField !== "all"; more.textContent = pAll ? T("Show fewer", "Dangos llai") : T("Show all " + PEOPLE.length + " people", "Dangos pob un o’r " + PEOPLE.length);
+    if (!list.length && pQ.trim()) { $("#people-grid").innerHTML = '<p class="muted">' + esc(T("No one here matches “" + pQ.trim() + "”. Try fewer letters, or choose Every age and Every field.", "Does neb yma’n cyfateb i “" + pQ.trim() + "”. Rhowch gynnig ar lai o lythrennau, neu dewiswch Pob oes a Pob maes.")) + "</p>"; return; }
     $("#people-grid").innerHTML = list.map(function (p) {
       var name = T(p[3], p[4]), other = lang === "en" ? p[4] : p[3], link = "person-" + p[0] + ".html", ph = D.PPH[p[0]];
       return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
@@ -1021,7 +1082,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       return '<i class="' + k + '">' + (st.done ? g[i] : "") + "</i>";
     }).join("");
     $("#daily-sub").textContent = st.done ? (st.win ? T("Solved in " + g.length + ". A new event at midnight.", "Wedi’i datrys mewn " + g.length + ". Digwyddiad newydd am hanner nos.") : T("The answer was " + ans + ". A new event at midnight.", "Yr ateb oedd " + ans + ". Digwyddiad newydd am hanner nos."))
-      : g.length ? T((6 - g.length) + " guesses left. Keep going!", (6 - g.length) + " cynnig ar ôl. Daliwch ati!") : T("Six guesses. A new event every midnight.", "Chwe chynnig. Her newydd bob hanner nos.");
+      : g.length ? T((6 - g.length) + " guesses left. Keep going!", (6 - g.length) + " cynnig ar ôl. Daliwch ati!") : T("A new event every midnight, UK time.", "Her newydd bob hanner nos, amser y DU.");
     $(".b-daily").classList.toggle("done", !!st.done);
   }
 
@@ -1055,7 +1116,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       }).join("") + "</div>";
     }).join("");
     out.innerHTML = html || '<p style="color:var(--muted)">' + T("Type a Welsh place name above.", "Teipiwch enw lle uchod.") + "</p>";
-    $("#dec-samples").innerHTML = '<span class="eyebrow" style="align-self:center;margin-right:.25rem">' + T("Try", "Rhowch gynnig ar") + "</span>" + P.samples.map(function (s) { return '<button type="button" data-s="' + esc(s) + '">' + esc(s) + "</button>"; }).join("");
+    $("#dec-samples").innerHTML = '<span class="eyebrow" style="align-self:center;margin-right:.25rem">' + T("Try one:", "Rhowch gynnig ar un:") + "</span>" + P.samples.map(function (s) { return '<button type="button" data-s="' + esc(s) + '">' + esc(s) + "</button>"; }).join("");
   }
   document.addEventListener("pn:ready", renderDecoder);
   $("#dec-in").addEventListener("input", renderDecoder);
@@ -1087,7 +1148,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function renderWords() {
     var play = canSpeak || D.AUDIO && D.AUDIO.length;
     $("#words").innerHTML = WORDS_TODAY.map(function (i) { var w = D.WORDS[i];
-      return "<li><b>" + esc(w[0]) + '</b><span class="say"><span class="g">' + w[1].split(" ").map(function (x) { return "<i>" + esc(x) + "</i>"; }).join(" ") + "</span>" + (play ? '<button type="button" class="play" data-w="' + i + '" aria-label="' + T("Hear ", "Clywed ") + esc(w[0]) + '">▶</button>' : "") + "</span><span>" + esc(T(w[2], w[3])) + "</span></li>";
+      return '<li><b lang="cy">' + esc(w[0]) + '</b><span class="say"><span class="g">' + w[1].split(" ").map(function (x) { return "<i>" + esc(x) + "</i>"; }).join(" ") + "</span>" + (play ? '<button type="button" class="play" data-w="' + i + '" aria-label="' + T("Hear ", "Clywed ") + esc(w[0]) + '">▶</button>' : "") + "</span><span>" + esc(T(w[2], w[3])) + "</span></li>";
     }).join("");
   }
   $("#words").addEventListener("click", function (ev) { var b = ev.target.closest(".play"); if (b) sayWord(D.WORDS[+b.dataset.w]); });
@@ -1187,7 +1248,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     browse.textContent = mapEra === "all" ? T("List all " + rows.length + " places", "Rhestr o’r " + rows.length + " lle") : T("List these " + rows.length + " places", "Rhestr o’r " + rows.length + " lle hyn");
     if (!show) { list.innerHTML = ""; more.hidden = hide.hidden = true; return; }
     var shown = rows.slice(0, nearN);
-    msg.textContent = nearAt ? T("Nearest historic places to ", "Y lleoedd hanesyddol agosaf at ") + nearAt.name + (age ? " (" + age + ")" : "") + ":"
+    msg.textContent = nearAt ? (lang === "cy" ? (nearAt.name === "chi" ? "Y lleoedd hanesyddol agosaf atoch chi" : "Y lleoedd hanesyddol agosaf (" + nearAt.name + ")") : "Nearest historic places to " + nearAt.name) + (age ? " (" + age + ")" : "") + ":"
                              : (age ? age + ": " : "") + T(rows.length + " places, oldest first:", rows.length + " lle, yr hynaf yn gyntaf:");
     list.innerHTML = shown.map(function (x) {
       var p = x[1], E = ERA[p.era], d = nearAt ? (x[0] < 1 ? T("under 1 km", "llai nag 1 km") : Math.round(x[0]) + " km") + " · " : "";
@@ -1203,6 +1264,18 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     you.setAttribute("transform", "translate(" + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ")");
     you.innerHTML = '<circle r="9"/><circle class="in" r="3.5"/><text x="0" y="-15" text-anchor="middle">' + esc(T("You", "Chi")) + "</text>";
   }
+  /* the big "Plan a day out" button starts the planner from the town typed, or from the reader's location */
+  function nearPlan(from, name) {
+    var a = document.getElementById("near-plan"); if (!a) return;
+    a.setAttribute("href", (a.getAttribute("href") || "visit.html").split("?")[0] + (from ? "?from=" + encodeURIComponent(from) : ""));
+    var sub = document.getElementById("near-plan-sub");
+    if (sub && !sub.dataset.orig) sub.dataset.orig = sub.innerHTML;
+    if (sub && from) sub.textContent = T("Starting from " + name + ": the best order, drive times and a map to print", "Man cychwyn: " + name + ". Y drefn orau, amseroedd gyrru a map i’w argraffu");
+  }
+  function nearPlanReset() {
+    var a = document.getElementById("near-plan"), sub = document.getElementById("near-plan-sub"); if (!a) return;
+    a.setAttribute("href", a.getAttribute("href").split("?")[0]); if (sub && sub.dataset.orig) sub.innerHTML = sub.dataset.orig;
+  }
   function nearFound(at) { nearAt = at; nearN = NEAR_STEP; var r = nearRows(); if (r.length) selectPlace(r[0][1].id); renderNear(); }
   if (document.getElementById("near-form")) {
     $("#near-form").addEventListener("submit", function (ev) {
@@ -1211,21 +1284,21 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!t) { nearAt = null; renderNear(); $("#near-msg").textContent = T("Sorry, I don’t know that town yet. Try a nearby larger town.", "Mae’n ddrwg gen i, dw i ddim yn adnabod y dref honno eto. Rhowch gynnig ar dref fwy gerllaw."); return; }
       $("#near-in").blur();  /* phones: put the keyboard away so the list shows */
       nearFound({ lat: t[2], lon: t[3], name: T(t[0], t[1]) });
+      nearPlan(t[0], T(t[0], t[1]));
     });
-    $("#near-geo").onclick = function () {
+    $("#near-geo").onclick = function () {   /* the device's real location, shared with the day planner and home map (site.js, hwFindMe) */
       var msg = $("#near-msg");
-      if (!navigator.geolocation) { msg.textContent = T("Your browser can’t share your location. Type your town instead.", "Ni all eich porwr rannu’ch lleoliad. Teipiwch eich tref yn lle hynny."); return; }
+      if (!window.hwFindMe) return;
       msg.textContent = T("Finding you…", "Yn chwilio amdanoch…");
-      navigator.geolocation.getCurrentPosition(function (pos) {
-        var la = pos.coords.latitude, lo = pos.coords.longitude, out = la < 51.2 || la > 53.6 || lo < -5.8 || lo > -2.5;
-        if (out) { la = Math.min(53.45, Math.max(51.38, la)); lo = Math.min(-2.75, Math.max(-5.3, lo)); }
-        nearFound({ lat: la, lon: lo, name: T("you", "chi") });
-        if (out) msg.textContent = T("You seem to be outside Wales, so here is the nearest corner of it.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dyma’r gornel agosaf ati.");
-      }, function () { msg.textContent = T("Location wasn’t shared. Type your town instead.", "Ni rannwyd eich lleoliad. Teipiwch eich tref yn lle hynny."); }, { timeout: 10000, maximumAge: 600000 });
+      hwFindMe(TW, function (at) {
+        nearFound({ lat: at.lat, lon: at.lon, name: at.name });
+        nearPlan(at.mine ? "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2) : at.name, at.mine ? T("where you are", "eich lleoliad chi") : at.name);
+        if (at.note) msg.textContent = at.note;
+      }, function (m) { msg.textContent = m; });
     };
     $("#near-browse").onclick = function () { nearOpen = true; nearN = NEAR_STEP; renderNear(); var f = $("#near-list .near-go"); if (f) f.focus(); };
     $("#near-more").onclick = function () { var n = nearN; nearN += NEAR_STEP * 2; renderNear(); var f = $$("#near-list .near-go")[n]; if (f) f.focus(); };
-    $("#near-hide").onclick = function () { nearOpen = false; nearAt = null; nearN = NEAR_STEP; $("#near-msg").textContent = ""; $("#near-in").value = ""; renderNear(); $("#near-browse").focus(); };
+    $("#near-hide").onclick = function () { nearPlanReset(); nearOpen = false; nearAt = null; nearN = NEAR_STEP; $("#near-msg").textContent = ""; $("#near-in").value = ""; renderNear(); $("#near-browse").focus(); };
     /* choosing from the list lights the pin, opens its card, and on phones brings the map into view */
     $("#near-list").addEventListener("click", function (ev) {
       var b = ev.target.closest(".near-go"); if (!b) return;
@@ -1243,9 +1316,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $(".mh-go", MH).setAttribute("aria-label", T("Find", "Chwilio")); $("#mh-geo").setAttribute("aria-label", T("Use my location", "Defnyddio fy lleoliad"));
     var res = $("#mh-res"), you = document.getElementById("mh-you");
     $$(".map-teaser .pin.hl").forEach(function (g) { g.classList.toggle("hl", false); });
-    if (!mhAt) { res.innerHTML = ""; if (you) you.setAttribute("hidden", ""); return; }
+    if (!mhAt) { res.innerHTML = ""; if (you) you.style.display = "none"; return; }
     var near = PLACES.map(function (p) { return [km(mhAt.lat, mhAt.lon, p.lat, p.lon), p]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 3);
-    $("#mh-msg").textContent = T("The nearest historic places to ", "Y lleoedd hanesyddol agosaf at ") + mhAt.name + ":";
+    $("#mh-msg").textContent = lang === "cy" ? (mhAt.name === "chi" ? "Y lleoedd hanesyddol agosaf atoch chi:" : "Y lleoedd hanesyddol agosaf (" + mhAt.name + "):") : "The nearest historic places to " + mhAt.name + ":";   /* "at" would mutate the town name, so brackets */
     res.innerHTML = near.map(function (x) {
       var p = x[1], d = x[0] < 1 ? T("under 1 km", "llai nag 1 km") : Math.round(x[0]) + " km", name = esc(T(p.en, p.cy));
       var pin = document.querySelector('.map-teaser .pin[data-pid="' + p.id + '"]'); if (pin) pin.classList.add("hl");
@@ -1253,7 +1326,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     }).join("");
     if (you) {
       var xy = proj(mhAt.lat, mhAt.lon);
-      you.toggleAttribute("hidden", false);
+      you.style.display = "";  // SVG has no hidden attribute (fourth audit, 19 Nov 2026)
       you.setAttribute("transform", "translate(" + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ")");
       you.innerHTML = '<circle class="ring" r="22"/><circle r="12"/><circle class="in" r="5"/><text x="0" y="-26" text-anchor="middle">' + esc(T("You", "Chi")) + "</text>";
     }
@@ -1265,16 +1338,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!t) { mhAt = null; renderMh(); $("#mh-msg").textContent = T("Sorry, I don’t know that town yet. Try a nearby larger town.", "Mae’n ddrwg gen i, dw i ddim yn adnabod y dref honno eto. Rhowch gynnig ar dref fwy gerllaw."); return; }
       mhAt = { lat: t[2], lon: t[3], name: T(t[0], t[1]) }; renderMh(); $("#mh-in").blur();
     });
-    $("#mh-geo").onclick = function () {
+    $("#mh-geo").onclick = function () {   /* the device's real location (site.js, hwFindMe) */
       var msg = $("#mh-msg");
-      if (!navigator.geolocation) { msg.textContent = T("Your browser can’t share your location. Type your town instead.", "Ni all eich porwr rannu’ch lleoliad. Teipiwch eich tref yn lle hynny."); return; }
-      msg.textContent = T("Finding you…", "Yn chwilio amdanoch…");
-      navigator.geolocation.getCurrentPosition(function (pos) {
-        var la = pos.coords.latitude, lo = pos.coords.longitude, out = la < 51.2 || la > 53.6 || lo < -5.8 || lo > -2.5;
-        if (out) { la = Math.min(53.45, Math.max(51.38, la)); lo = Math.min(-2.75, Math.max(-5.3, lo)); }
-        mhAt = { lat: la, lon: lo, name: T("you", "chi") }; renderMh();
-        if (out) msg.textContent = T("You seem to be outside Wales, so here is the nearest corner of it:", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dyma’r gornel agosaf ati:");
-      }, function () { msg.textContent = T("Location wasn’t shared. Type your town instead.", "Ni rannwyd eich lleoliad. Teipiwch eich tref yn lle hynny."); }, { timeout: 10000, maximumAge: 600000 });
+      if (!window.hwFindMe) return;
+      msg.textContent = T("Finding you…", "Yn chwilio amdanoch…"); $("#mh-res").innerHTML = "";
+      hwFindMe(TW, function (at) {
+        mhAt = { lat: at.lat, lon: at.lon, name: at.name }; renderMh();
+        if (at.note) msg.textContent = at.note + " " + T("The nearest historic places:", "Y lleoedd hanesyddol agosaf:");
+      }, function (m) { mhAt = null; renderMh(); msg.textContent = m; });
     };
   }
 

@@ -120,7 +120,7 @@ CITES["g45-lbs-pennant"] = dict(short=("Legacies of British Slavery", "Legacies 
     url="https://lbs.ucl.ac.uk/lbs/person/view/2146643723", lang="en")
 CITES["g45-bbc-nsm2024"] = dict(short=("BBC News", "BBC News"), t="National Slate Museum Llanberis shuts until 2026 for £21m upgrade",
     by=("BBC News, 2024", "BBC News, 2024"),
-    note=("By the late 19th century the slate area of north-west Wales produced about a third of the world’s roofing slates and architectural slabs, and Welsh slate was used on buildings across the globe, including Westminster Hall in London, the Royal Exhibition Building in Melbourne and Copenhagen City Hall.",
+    note=("By the late 19th century the slate area of north-west Wales (Gwynedd) produced about a third of the world’s roofing slates and architectural slabs, and Welsh slate was used on buildings across the globe, including Westminster Hall in London, the Royal Exhibition Building in Melbourne and Copenhagen City Hall.",
           "Erbyn diwedd y 19eg ganrif cynhyrchai ardal lechi’r gogledd-orllewin tua thraean o lechi toi a slabiau pensaernïol y byd, a defnyddiwyd llechi Cymru ar adeiladau ar draws y byd, gan gynnwys Neuadd San Steffan yn Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yn Copenhagen."),
     url="https://www.bbc.com/news/articles/cdd09g2z2z4o", lang="en")
 CITES["g45-bbc-strikers2003"] = dict(short=("BBC News", "BBC News"), t="Quarry strikers are remembered",

@@ -274,29 +274,6 @@ _morgan("t3b-morgan-burry",
         "Burry Port adjoins the ancient village of Pembre, or Pen-bre, from pen, head, and bre, hill; the seaport is at the entrance of the river Burry, and the name Burry has been read in several ways, among them from burgh, a hill.",
         "Mae Porth Tywyn wrth ymyl hen bentref Pembre, o pen a bre, bryn; mae’r porthladd wrth fynedfa afon Burry, a darllenwyd yr enw Burry mewn sawl ffordd, yn eu plith o burgh, bryn.")
 
-ADD["town-burry-port"] = dict(en=[
-    "## Pen-bre",
-    "Burry Port grew up beside the old village of Pembrey, Pen-bre, from pen, head, and bre, hill. Until the harbour was built the people of the district lived around Pembrey, and the town by the sea did not yet exist.[[cite:t3b-morgan-burry,g03-pbp-harbour]]",
-    "## Building the harbour",
-    "The harbour company had the backing of the Pemberton family and the advice of Captain John Wedge, a well-known seaman of the district. Its stone came from the quarry at Cwm Capel, known locally as Cwar Mac after the engineer William McKiernon, first by horse and cart and then by a tramroad still called the Tramway. When the first walls gave way, the canal engineer James Green drew new plans, and the east dock, a floating dock where larger ships could stay afloat at low tide, was finished by 1840.[[cite:g03-pbp-harbour]]",
-    "## Ships of the port",
-    "From 1897 tinplate went out with the coal, and copper and lead ore and pit-wood came in. Local firms gave their ships Welsh names, the Pembrey, the Pemscoe, Afon Gwili and Afon Dyfi, and sailed them to France, Spain and Ireland.[[cite:g03-pbp-harbour]]",
-    "## A night at the Ashburnham",
-    "Bad weather kept Amelia Earhart and her crew at Burry Port for the night, at the Ashburnham Hotel. Sir Arthur Whitten Brown, the first man to fly the Atlantic, came from Swansea to greet her but could not get through the crowds. Next morning she told the Llanelli Mercury that on the whole flight she had eaten only two oranges and six malted milk tablets, and she said: ‘How lovely your country is … To think that 48 hours ago I was in America and now I am in Wales!’[[cite:g03-bbc-earhart]]",
-    "## Zinc",
-    "In 1922 Fricker’s Metal Company bought the old copper works to make zinc oxide, about 2,000 tons a year in the 1920s. The works made zinc oxide of the highest grade, and it outlived many larger works elsewhere.[[cite:g03-pbp-copper]]",
-], cy=[
-    "## Pen-bre",
-    "Tyfodd Porth Tywyn wrth ymyl hen bentref Pen-bre, o pen a bre, bryn. Hyd nes codi’r harbwr, o gwmpas Pen-bre y trigai pobl yr ardal, ac nid oedd y dref ger y môr yn bod eto.[[cite:t3b-morgan-burry,g03-pbp-harbour]]",
-    "## Codi’r harbwr",
-    "Roedd gan gwmni’r harbwr gefnogaeth teulu Pemberton a chyngor Capten John Wedge, morwr adnabyddus yn yr ardal. Daeth ei gerrig o’r chwarel yng Nghwm Capel, a elwir yn lleol yn Gwar Mac ar ôl y peiriannydd William McKiernon, yn gyntaf mewn ceffyl a chert ac yna ar dramffordd a elwir y Tramway o hyd. Pan roddodd y waliau cyntaf, lluniodd y peiriannydd camlesi James Green gynlluniau newydd, a gorffennwyd y doc dwyreiniol, doc arnofio lle gallai llongau mwy aros ar y dŵr pan fo’r llanw allan, erbyn 1840.[[cite:g03-pbp-harbour]]",
-    "## Llongau’r porthladd",
-    "O 1897 âi tunplat allan gyda’r glo, a deuai mwyn copr a phlwm a choed pwll i mewn. Rhoddai cwmnïau lleol enwau Cymreig i’w llongau, y Pembrey, y Pemscoe, Afon Gwili ac Afon Dyfi, a’u hwylio i Ffrainc, Sbaen ac Iwerddon.[[cite:g03-pbp-harbour]]",
-    "## Noson yn yr Ashburnham",
-    "Cadwodd tywydd garw Amelia Earhart a’i chriw ym Mhorth Tywyn dros nos, yng Ngwesty’r Ashburnham. Daeth Syr Arthur Whitten Brown, y dyn cyntaf i hedfan dros yr Iwerydd, o Abertawe i’w chyfarch ond methodd fynd drwy’r tyrfaoedd. Fore trannoeth dywedodd wrth y Llanelli Mercury mai dim ond dwy oren a chwe thabled llaeth brag a fwytaodd ar yr holl hedfan, a dywedodd: ‘Mor hyfryd yw eich gwlad … Meddyliwch, 48 awr yn ôl roeddwn yn America a nawr rwyf yng Nghymru!’[[cite:g03-bbc-earhart]]",
-    "## Sinc",
-    "Yn 1922 prynodd Fricker’s Metal Company yr hen waith copr i wneud sinc ocsid, tua 2,000 tunnell y flwyddyn yn y 1920au. Gwnâi’r gwaith sinc ocsid o’r radd uchaf, a goroesodd lawer o weithfeydd mwy mewn mannau eraill.[[cite:g03-pbp-copper]]",
-])
 
 # ---------------------------------------------------------------- Llandysul
 _morgan("t3b-morgan-llandysul",
@@ -585,25 +562,6 @@ CITES["t3b-gerald-gwrthrynion"] = dict(short=("Gerald of Wales, Itinerary, I.1",
           "Yng ngwlad Gwrthrynion, yn eglwys Sant Garmon, mae ffon Sant Curig wedi’i gorchuddio ag aur ac arian ac ar ffurf croes ar ei phen, a brofwyd yn iacháu chwyddiadau i’r rhai a ddôi ati gydag offrwm o geiniog; mae nodiadau Hoare yn gosod yr eglwys, Sain Harmon, dair neu bedair milltir o Raeadr ar y ffordd i Lanidloes, ac yn dweud mai Einion ap Rhys, mab-yng-nghyfraith y tywysog, a ddaliai Wrthrynion, lle cododd y Tywysog Rhys ei gastell yn Rhaeadr, yn 1174."),
     url="https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt", lang="en")
 
-ADD["town-rhayader"] = dict(en=[
-    "## Rhaeadr Gwy",
-    "The town is named after the rhaeadr, the waterfall, beside it, and called Rhaeadr Gwy because it stands on the eastern bank of the Wye. The word may share its root with rhedeg, to run, or come from a word for roaring, after the din of the falling water.[[cite:t3b-morgan-rhayader]]",
-    "## The castle of Gwrthrynion",
-    "Rhayader lay in the old land of Gwrthrynion, and its castle was the chief stronghold there, perhaps the only one. It stood above crags over the river, guarded on its other sides by a great ditch cut in the rock, up to ten metres wide and at least four deep. The borough grew up around it, probably in the 1300s.[[cite:g02-coflein-rhayadercastle]] In 1174 Gwrthrynion was held by Einion ap Rhys, son-in-law of the Lord Rhys.[[cite:t3b-gerald-gwrthrynion]]",
-    "## The staff of St Curig",
-    "In the church of St Harmon, three or four miles from the town, Gerald of Wales saw in 1188 the staff of St Curig, covered all over with gold and silver and shaped like a cross at the top. People with swollen glands came to it with an offering of a penny and were made well. Gerald tells of one who gave only a halfpenny and was only half cured, until he gave the other halfpenny too.[[cite:t3b-gerald-gwrthrynion]]",
-    "## The judge’s murder",
-    "In the 1530s the Court of Great Sessions for Radnorshire was meant to sit at Rhayader, but after one of the judges was murdered in the town it was moved, and from 1542 the judges sat at Presteigne instead.[[cite:g26-judgeslodging]]",
-], cy=[
-    "## Rhaeadr Gwy",
-    "Enwyd y dref ar ôl y rhaeadr ddŵr yn ei hymyl, a’i galw’n Rhaeadr Gwy am ei bod ar lan ddwyreiniol Gwy. Efallai fod y gair yn rhannu gwreiddyn â rhedeg, neu’n dod o air am ruo, o dwrw’r dŵr yn disgyn.[[cite:t3b-morgan-rhayader]]",
-    "## Castell Gwrthrynion",
-    "Roedd Rhaeadr yn hen wlad Gwrthrynion, a’i chastell oedd prif amddiffynfa’r wlad honno, efallai’r unig un. Safai uwchlaw clogwyni dros yr afon, a ffos fawr wedi’i thorri yn y graig, hyd at ddeg metr o led ac o leiaf bedwar o ddyfnder, yn ei warchod ar ei ochrau eraill. Tyfodd y fwrdeistref o’i gwmpas, yn y 1300au yn ôl pob tebyg.[[cite:g02-coflein-rhayadercastle]] Yn 1174 Einion ap Rhys, mab-yng-nghyfraith yr Arglwydd Rhys, a ddaliai Wrthrynion.[[cite:t3b-gerald-gwrthrynion]]",
-    "## Ffon Sant Curig",
-    "Yn eglwys Sain Harmon, dair neu bedair milltir o’r dref, gwelodd Gerallt Gymro yn 1188 ffon Sant Curig, wedi’i gorchuddio drosti ag aur ac arian ac ar ffurf croes ar ei phen. Deuai pobl â chwarennau chwyddedig ati gydag offrwm o geiniog a chael eu gwella. Mae Gerallt yn sôn am un a roddodd ddim ond dimai ac a iachawyd ddim ond i hanner, nes iddo roi’r ddimai arall hefyd.[[cite:t3b-gerald-gwrthrynion]]",
-    "## Llofruddio’r barnwr",
-    "Yn y 1530au roedd Llys y Sesiwn Fawr dros sir Faesyfed i fod i eistedd yn Rhaeadr, ond wedi i un o’r barnwyr gael ei lofruddio yn y dref fe’i symudwyd, ac o 1542 ymlaen yn Llanandras yr eisteddai’r barnwyr.[[cite:g26-judgeslodging]]",
-])
 
 # ---------------------------------------------------------------- Aberaeron
 _morgan("t3b-morgan-aberaeron",
@@ -643,22 +601,6 @@ CITES["t3b-llangammarch-theo"] = dict(short=("Llangammarch history", "Hanes Llan
     note=("In 1732 Theophilus Evans had an attack of scurvy and took the waters at Llanwrtyd; the sulphur water cured him, and the spa became well known; in 1738 he was given the living of Llangamarch, joined with Llanwrtyd and Abergwesyn; about the same time he became domestic chaplain to Marmaduke Gwynne of Garth; he passed Llangamarch to his son-in-law Hugh Jones, father of Theophilus Jones, in 1763, died on 11 September 1767 and is buried in Llangamarch churchyard.",
           "Yn 1732 cafodd Theophilus Evans y llwg ac yfodd y dyfroedd yn Llanwrtyd; iachawyd ef gan y dŵr sylffwr, a daeth y sba’n adnabyddus; yn 1738 cafodd fywoliaeth Llangamarch, ynghyd â Llanwrtyd ac Abergwesyn; tua’r un pryd daeth yn gaplan teulu i Marmaduke Gwynne o’r Garth; trosglwyddodd Langamarch i’w fab-yng-nghyfraith Hugh Jones, tad Theophilus Jones, yn 1763, bu farw ar 11 Medi 1767 ac fe’i claddwyd ym mynwent Llangamarch."),
     url="https://llangammarchhistory.co.uk/local-people-of-interest/theophilus-evans.html", lang="en")
-
-ADD["town-llanwrtyd-wells"] = dict(en=[
-    "## The church by the ford",
-    "Some say the church is named after a St Wrtyd, but T. Morgan could not find him among the saints, and read the name as Llan-wrth-y-rhyd, the church by the ford over the Irfon. The old name of the village was Pontrhydyfferau, the bridge by a ford so shallow that one could wade it without the water going over one’s ankles.[[cite:t3b-morgan-llanwrtyd]]",
-    "## The cure of 1732",
-    "Theophilus Evans found the spring through his own illness. In 1732 he was struck by scurvy and took the waters at Llanwrtyd, and the sulphur water cured him, so that the spa became widely known. In 1738 he was given the living of Llangamarch, joined with Llanwrtyd and Abergwesyn, and he became chaplain to Marmaduke Gwynne of Garth. In 1763 he passed Llangamarch to his son-in-law Hugh Jones, father of Theophilus Jones, the historian of Brecknockshire. He died on 11 September 1767 and lies in Llangamarch churchyard.[[cite:t3b-llangammarch-theo]]",
-    "## The well-house",
-    "The spring at Dol-y-coed was marked as a ‘mineral spring’ on the tithe map of 1846. The well-house of 1893 was enlarged after 1905. The drum of its well-head is said to be dressed with mosaic and bands of key pattern, and it once had ornamental spouts. Beside it are the footings of a conservatory with a mosaic floor, and on the edge of the town another spa grew up at Victoria Wells.[[cite:g02-blb-dolycoed]]",
-], cy=[
-    "## Yr eglwys wrth y rhyd",
-    "Dywed rhai i’r eglwys gael ei henwi ar ôl Sant Wrtyd, ond ni allai T. Morgan ei gael ymhlith y saint, a darllenodd yr enw fel Llan-wrth-y-rhyd, yr eglwys wrth y rhyd dros yr Irfon. Hen enw’r pentref oedd Pontrhydyfferau, y bont wrth ryd mor fas fel y gellid ei cherdded heb i’r dŵr fynd dros y fferau.[[cite:t3b-morgan-llanwrtyd]]",
-    "## Iachâd 1732",
-    "Trwy ei salwch ei hun y daeth Theophilus Evans o hyd i’r ffynnon. Yn 1732 cafodd y llwg ac yfodd y dyfroedd yn Llanwrtyd, ac iachawyd ef gan y dŵr sylffwr, fel y daeth y sba’n adnabyddus ymhell. Yn 1738 cafodd fywoliaeth Llangamarch, ynghyd â Llanwrtyd ac Abergwesyn, a daeth yn gaplan i Marmaduke Gwynne o’r Garth. Yn 1763 trosglwyddodd Langamarch i’w fab-yng-nghyfraith Hugh Jones, tad Theophilus Jones, hanesydd sir Frycheiniog. Bu farw ar 11 Medi 1767 ac mae’n gorwedd ym mynwent Llangamarch.[[cite:t3b-llangammarch-theo]]",
-    "## Tŷ’r ffynnon",
-    "Nodwyd y ffynnon yn Nôl-y-coed fel ‘mineral spring’ ar fap y degwm yn 1846. Ehangwyd tŷ ffynnon 1893 ar ôl 1905. Dywedir bod drwm pen y ffynnon wedi’i addurno â mosaig a bandiau o batrwm allwedd, a bu ganddo bigau addurnol gynt. Wrth ei ochr mae sylfeini tŷ gwydr â llawr mosaig, ac ar gyrion y dref tyfodd sba arall yn Victoria Wells.[[cite:g02-blb-dolycoed]]",
-])
 
 # ---------------------------------------------------------------- Goodwick
 _morgan("t3b-morgan-goodwick",
@@ -1284,21 +1226,6 @@ CITES["t3b-pcnp-millbay"] = dict(short=("Pembrokeshire Coast National Park", "Pa
           "Wedi glanio ym Mae’r Felin gorymdeithiodd Harri Tudur tua Hwlffordd, gan ennill cefnogaeth ar y ffordd; roedd Rhys ap Thomas o Gaeriw wedi addunedu i’r Brenin Rhisiart III mai ‘dros fy mol’ yn unig y glaniai Harri yng Nghymru, ac felly, medd y stori, gorweddodd dan bont Mullock a gadael i Harri a’i wŷr gerdded drosto, ac wedyn daeth â byddin o wŷr wedi’u hyfforddi’n dda i Harri; erbyn Bosworth roedd gwŷr Harri tua 5,000; urddwyd Rhys yn farchog ar faes y gad."),
     url="https://www.pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/land-of-legends/mill-bay/", lang="en")
 
-ADD["town-milford-haven"] = dict(en=[
-    "## Two swords",
-    "Aberdaugleddau is the mouth of the two Cleddau rivers, the Cleddau Fawr and the Cleddau Fach, and dau gleddyf means ‘two swords’, for the two rivers, T. Morgan wrote, run like two swords into the haven. He thought the English name a translation of Rhydyfelin, the ford by the mill of the priory, which stood within a mile of the town.[[cite:t3b-morgan-milford]]",
-    "## Pill Priory and Hubberston",
-    "Long before the town, a priory was founded in the late 12th century at the head of Hubberston Pill, a tidal creek, by the lord of Pill and Roch, and the church of Hubberston and the chapel of St Catherine, where the town now stands, belonged to it. Hubberston was a fishing village, and a packet boat sailed regularly from there to Waterford in Ireland. A painting of 1776 in the National Museum of Wales shows the fleet at anchor in Hubberston Road.[[cite:t3b-heneb-pill]]",
-    "## Over my belly",
-    "From Mill Bay in 1485 Henry Tudor marched to Haverfordwest, gathering men as he went. Rhys ap Thomas had vowed that Henry would land in Wales only ‘over my belly’, and so, it is told, he lay down under Mullock bridge and let Henry and his men march over him, before bringing his own well-trained army to Henry’s side.[[cite:t3b-pcnp-millbay]]",
-], cy=[
-    "## Dau gleddyf",
-    "Aberdaugleddau yw aber y ddwy afon Cleddau, Cleddau Fawr a Chleddau Fach, ac mae’r ddwy afon, ysgrifennodd T. Morgan, yn rhedeg fel dau gleddyf i’r hafan. Credai mai cyfieithiad o Rydyfelin yw’r enw Saesneg, y rhyd wrth felin y priordy, a safai o fewn milltir i’r dref.[[cite:t3b-morgan-milford]]",
-    "## Priordy Pill a Hubberston",
-    "Ymhell cyn y dref, sefydlwyd priordy ddiwedd y 12fed ganrif ym mhen Hubberston Pill, cilfach lanw, gan arglwydd Pill a Roch, ac roedd eglwys Hubberston a chapel y Santes Catrin, lle saif y dref heddiw, yn perthyn iddo. Pentref pysgota oedd Hubberston, ac roedd llong bost yn hwylio’n rheolaidd oddi yno i Waterford yn Iwerddon. Mae paentiad o 1776 yn Amgueddfa Genedlaethol Cymru yn dangos y llynges wrth angor yn Hubberston Road.[[cite:t3b-heneb-pill]]",
-    "## Dros fy mol",
-    "O Fae’r Felin yn 1485 gorymdeithiodd Harri Tudur i Hwlffordd, gan gasglu gwŷr wrth fynd. Roedd Rhys ap Thomas wedi addunedu mai ‘dros fy mol’ yn unig y glaniai Harri yng Nghymru, ac felly, medd y stori, gorweddodd dan bont Mullock a gadael i Harri a’i wŷr gerdded drosto, cyn dod â’i fyddin ei hun, wedi’i hyfforddi’n dda, i ochr Harri.[[cite:t3b-pcnp-millbay]]",
-])
 
 
 # ---------------------------------------------------------------- Narberth
@@ -1435,14 +1362,6 @@ ADD["town-newtown"] = dict(en=[
 _gerald("t3b-gerald-pembroke", "I.12",
         "Chapter XII, Of Penbroch: the principal city of the province and the metropolis of Demetia stands on an oblong rocky height, reaching with two branches from Milford Haven, from which it took the name Penbroch, ‘the head of the estuary’; Gerald writes that as Demetia with its seven cantrefs is the fairest of all the lands of Wales, so Pembroke is the fairest part of Demetia; Gerald of Windsor, constable of the castle, married Nest, sister of Gruffudd, prince of South Wales, by whom he had an illustrious family.",
         "Pennod XII, Am Benfro: saif prif ddinas y dalaith a phrifddinas Dyfed ar fryncyn creigiog hirgul, yn ymestyn â dwy gangen o Aberdaugleddau, ac o hynny y cafodd yr enw Penbroch, ‘pen yr aber’; ysgrifenna Gerallt mai Dyfed, â’i saith cantref, yw’r decaf o holl wledydd Cymru, ac mai Penfro yw rhan decaf Dyfed; priododd Gerallt de Windsor, cwnstabl y castell, Nest, chwaer Gruffudd, tywysog Deheubarth, a chafodd ohoni deulu disglair.")
-
-ADD["town-pembroke"] = dict(en=[
-    "## The fairest part of Dyfed",
-    "Gerald of Wales called Pembroke ‘the metropolis of Demetia’, set on a long rocky ridge reaching out from the waters of Milford Haven, and he read its name as Penbroch, ‘the head of the estuary’. Dyfed with its seven cantrefs, he wrote, is the fairest of all the lands of Wales, and Pembroke is the fairest part of Dyfed. Nest, sister of Gruffudd ap Rhys, prince of South Wales, married Gerald of Windsor, the constable of the castle, and from them, Gerald wrote, came an illustrious family of sons and daughters.[[cite:t3b-gerald-pembroke]]",
-], cy=[
-    "## Rhan decaf Dyfed",
-    "Galwodd Gerallt Gymro Benfro yn ‘brifddinas Dyfed’, ar gefnen greigiog hir yn ymestyn o ddyfroedd Aberdaugleddau, a darllenodd ei henw fel Penbroch, ‘pen yr aber’. Dyfed â’i saith cantref, ysgrifennodd, yw’r decaf o holl wledydd Cymru, a Phenfro yw rhan decaf Dyfed. Priododd Nest, chwaer Gruffudd ap Rhys, tywysog Deheubarth, â Gerallt de Windsor, cwnstabl y castell, ac ohonynt hwy, ysgrifennodd Gerallt, y daeth teulu disglair o feibion a merched.[[cite:t3b-gerald-pembroke]]",
-])
 
 
 # ---------------------------------------------------------------- Cardigan

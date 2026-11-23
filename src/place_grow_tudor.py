@@ -95,12 +95,12 @@ GROW["stfagans"] = dict(en=[
 
 GROW["rhaglan"] = dict(en=[
     "## The cross at Croes Lwyd",
-    "In a cottage garden on Broom Lane stands a medieval cross, its eight-sided shaft and worn, short-armed head carved from a single stone. It is one of the few crosses in south-east Wales whose shaft and head came through the Reformation, and it has been a scheduled monument since 1962.[[cite:fin3-cadw-croeslwyd]]",
+    "In a cottage garden on Broom Lane stands a medieval cross, its eight-sided shaft and worn, short-armed head carved from a single stone. It is one of the few crosses in south-east Wales (Gwent and Morgannwg) whose shaft and head came through the Reformation, and it has been a scheduled monument since 1962.[[cite:fin3-cadw-croeslwyd]]",
     "## The railway",
     "Rhaglan’s first station opened in 1857 for the visitors who came to see its castle, and the brick station building followed in 1876. It closed in 1955, and the building was taken down to be kept at St Fagans.[[cite:g20-bbc-raglanstation]]",
 ], cy=[
     "## Y groes yng Nghroes Lwyd",
-    "Mewn gardd bwthyn ar Broom Lane saif croes ganoloesol, a’i choes wythochrog a’i phen treuliedig â breichiau byr wedi’u cerfio o un garreg. Mae’n un o’r ychydig groesau yn ne-ddwyrain Cymru y daeth eu coes a’u pen drwy’r Diwygiad, ac mae’n heneb gofrestredig ers 1962.[[cite:fin3-cadw-croeslwyd]]",
+    "Mewn gardd bwthyn ar Broom Lane saif croes ganoloesol, a’i choes wythochrog a’i phen treuliedig â breichiau byr wedi’u cerfio o un garreg. Mae’n un o’r ychydig groesau yn ne-ddwyrain Cymru (Gwent a Morgannwg) y daeth eu coes a’u pen drwy’r Diwygiad, ac mae’n heneb gofrestredig ers 1962.[[cite:fin3-cadw-croeslwyd]]",
     "## Y rheilffordd",
     "Agorodd gorsaf gyntaf Rhaglan yn 1857 ar gyfer yr ymwelwyr a ddeuai i weld ei chastell, a dilynodd adeilad brics yr orsaf yn 1876. Caeodd yn 1955, a datgymalwyd yr adeilad i’w gadw yn Sain Ffagan.[[cite:g20-bbc-raglanstation]]",
 ])

@@ -135,6 +135,7 @@ PACKS = {
         acts=[[("Sing Hen Wlad fy Nhadau and find out who wrote it, and where.", "Canwch Hen Wlad fy Nhadau a dewch o hyd i bwy a’i hysgrifennodd, a ble."),
                ("Make a ‘day in the life’ comic of a child in a slate quarry town or a coal valley.", "Gwnewch gomig ‘diwrnod ym mywyd’ plentyn mewn tref chwarel lechi neu gwm glo.")],
               [("Use the census figures to find out how the population of your area changed between 1801 and 1911. Why?", "Defnyddiwch ffigurau’r cyfrifiad i weld sut y newidiodd poblogaeth eich ardal rhwng 1801 a 1911. Pam?"),
+               ("Follow a sheet of tinplate from the rolling mill at Pontypool or Kidwelly to a can in America, using the long read Iron and tinplate. What happened to the workers when the McKinley tariff came in 1890?", "Dilynwch ddalen o dunplat o’r felin rolio ym Mhont-y-pŵl neu Gydweli i dun yn America, gan ddefnyddio’r erthygl Haearn a thunplat. Beth ddigwyddodd i’r gweithwyr pan ddaeth tariff McKinley yn 1890?"),
                ("Design a Welsh Not, then write how a child might have felt wearing it, and how the language still survived.", "Cynlluniwch Welsh Not, yna ysgrifennwch sut y gallai plentyn fod wedi teimlo yn ei wisgo, a sut y goroesodd yr iaith er hynny.")],
               [("Read the Blue Books’ words on the Welsh language beside Hen Wlad fy Nhadau. Two views of Wales: who wrote each, and why?", "Darllenwch eiriau’r Llyfrau Gleision am y Gymraeg ochr yn ochr â Hen Wlad fy Nhadau. Dwy olwg ar Gymru: pwy ysgrifennodd bob un, a pham?"),
                ("Investigate one Welsh world first of this age (the first locomotive, the fuel cell, natural selection) and present why it mattered.", "Ymchwiliwch i un o bethau cyntaf y byd o Gymru yn yr oes hon (yr injan reilffordd gyntaf, y gell danwydd, dethol naturiol) a chyflwynwch pam roedd yn bwysig.")]],
@@ -152,7 +153,8 @@ PACKS = {
               [("Interview a grandparent or neighbour about Welsh in school when they were young. Compare with today.", "Holwch nain, taid neu gymydog am y Gymraeg yn yr ysgol pan oeddent yn ifanc. Cymharwch â heddiw."),
                ("Make a ‘Cofiwch Dryweryn’ display: what happened at Capel Celyn, and how did Wales respond?", "Gwnewch arddangosfa ‘Cofiwch Dryweryn’: beth ddigwyddodd yng Nghapel Celyn, a sut ymatebodd Cymru?")],
               [("Study Saunders Lewis’s Tynged yr Iaith of 1962. What did he ask for, and what changed in the next twenty years?", "Astudiwch Dynged yr Iaith Saunders Lewis yn 1962. Am beth y gofynnodd, a beth newidiodd yn yr ugain mlynedd nesaf?"),
-               ("Why did Wales vote no to an Assembly in 1979 and yes in 1997? Use the event pages and the documents page.", "Pam y pleidleisiodd Cymru na i Gynulliad yn 1979 ac ie yn 1997? Defnyddiwch dudalennau’r digwyddiadau a thudalen y dogfennau.")]],
+               ("Why did Wales vote no to an Assembly in 1979 and yes in 1997? Use the event pages and the documents page.", "Pam y pleidleisiodd Cymru na i Gynulliad yn 1979 ac ie yn 1997? Defnyddiwch dudalennau’r digwyddiadau a thudalen y dogfennau."),
+               ("Search the Welsh Women’s Peace Petition of 1923–24 for your school’s own streets, using the guide in the long read ‘The voice of Wales for peace’. What can the names tell you, and what can they not?", "Chwiliwch Ddeiseb Heddwch Menywod Cymru 1923–24 am strydoedd eich ysgol chi, gan ddefnyddio’r canllaw yn yr erthygl ‘Llais Cymru dros heddwch’. Beth all yr enwau ei ddweud wrthych, a beth na allant?")]],
         doc="tynged"),
     "today": dict(
         big=("Since 1999 Wales has made more and more of its own laws through its Senedd. Welsh has official status, the Future Generations Act asks every public body to think of people not yet born, and Wales has the first coast path around a whole country.",
@@ -234,7 +236,7 @@ def pack_page(i, era):
     more = ('<ul class="pk-places">' + "".join(f'<li><a href="story-{x["id"]}.html"><b>{bi(x["en"], x["cy"])}</b></a> · {bi(x["sumEn"], x["sumCy"])}</li>' for x in reads[:6]) + "</ul>") if reads else ""
 
     nxt = D.ERAS[(i + 1) % len(D.ERAS)]
-    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="teachers.html">{bi("For teachers", "I athrawon")}</a>', era["ill"],
+    main = '<div class="pk-page">' + (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="teachers.html">{bi("For teachers", "I athrawon")}</a>', era["ill"],
                  f'Teacher pack {i + 1} of {len(D.ERAS)} · {era["spanEn"]}', f'Pecyn athrawon {i + 1} o {len(D.ERAS)} · {era["spanCy"]}', era["en"], era["cy"],
                  "A printable pack for the Curriculum for Wales: questions, key words, a timeline, people, places, a source to study, activities for each progression step and a quiz.",
                  "Pecyn i’w argraffu ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell i’w hastudio, gweithgareddau ar gyfer pob cam cynnydd a chwis.",
@@ -250,13 +252,15 @@ def pack_page(i, era):
             + section(g["quiz_sheet"](era), "Quiz sheet", "Taflen gwis")
             + (section(more, "Long reads for older pupils and teachers", "Erthyglau i ddisgyblion hŷn ac athrawon") if more else "")
             + section(f'<div class="pager"><a class="btn" href="teachers.html">← {bi("All teacher packs", "Pob pecyn athrawon")}</a>'
-                      f'<a class="btn solid" href="pack-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
+                      f'<a class="btn solid" href="pack-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>')) + "</div>"
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": f'{era["en"]}: teacher pack', "learningResourceType": "Lesson plan",
           "educationalLevel": "Primary and secondary", "inLanguage": ["en", "cy"], "teaches": era["en"],
           "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/"}
     return page(f"pack-{eid}.html", f'{era["en"]}: teacher pack, Curriculum for Wales · History of Wales',
                 f'A free printable pack on {era["en"]} ({era["spanEn"]}) for the Curriculum for Wales: enquiry questions, key words, a timeline, people, places, a source and activities for each progression step.',
-                main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}")
+                main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}",
+                cy=(f'{era["cy"]}: pecyn i athrawon, y Cwricwlwm i Gymru · Hanes Cymru',
+                    f'Pecyn am ddim i’w argraffu ar {era["cy"]} ({era.get("spanCy") or era["spanEn"]}) ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell a gweithgareddau.'))
 
 
 def pages():
@@ -302,6 +306,15 @@ CSS = """
 .pk-list a b { font-family: var(--f-display); font-weight: 400; font-size: 1.35rem }
 .pk-list a small { color: var(--muted) }
 @media print {
+  /* a teacher pack on paper: dark text, plain modest headings, each part on fresh ground (outside review, 19 Nov 2026) */
+  .pk-page, .pk-page p, .pk-page li, .pk-page dd, .pk-page dt, .pk-page td, .pk-page th, .pk-page .muted, .pk-page .pk-epi, .pk-page .pk-tl p { color: #111 !important }
+  .pk-page .pk-d, .pk-page .pk-tl time, .pk-page .pk-list a span { color: #333 !important }
+  .pk-page .sub-h { font-size: 16pt !important; line-height: 1.2; margin: 0 0 8pt; color: #000 !important; border-bottom: 1px solid #999; padding-bottom: 3pt }
+  .pk-page .pk-box h2, .pk-page .pk-box h3, .pk-page .pk-person h3 { font-size: 12.5pt !important; color: #000 !important }
+  .pk-page .pk-source blockquote { background: #fff !important; font-size: 12pt; border-left-color: #555 }
+  .pk-page section { padding-block: 8pt !important }
+  .pk-page .answers-key { break-before: page; color: #111 }
+  .pk-page .answers-key summary { color: #000; font-weight: 700; list-style: none }
   .pk-box, .pk-person, .pk-list a { background: #fff !important; break-inside: avoid }
   .pk-card { border-color: #888; break-inside: avoid }
   .pk-tl li { break-inside: avoid }

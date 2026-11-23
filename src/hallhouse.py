@@ -46,7 +46,7 @@ FIGS = {
 from hallhouse_en import P as _EN  # noqa: E402
 from hallhouse_cy import P as _CY  # noqa: E402
 
-STORY = dict(id="hall-houses", era="medieval", art="castle", mins=9, figs=FIGS,
+STORY = dict(id="hall-houses", era="medieval", art="castle", mins=12, figs=FIGS,
   people=["william-herbert", "lewys-glyn-cothi"],
   places=["tretower", "llanthony", "stfagans"],
   events=[],

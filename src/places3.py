@@ -368,7 +368,7 @@ PEOPLE = {
  "ybere": ["llywelyn-fawr", "llywelyn-ap-gruffudd", "dafydd-ap-gruffudd", "mary-jones"],
  "dolwyddelan": ["llywelyn-fawr", "llywelyn-ap-gruffudd"],
  "dinasemrys": ["emrys-wledig", "myrddin", "nennius"],
- "cricieth": ["llywelyn-fawr", "llywelyn-ap-gruffudd", "owain-glyndwr", "lloyd-george"],
+ "cricieth": ["llywelyn-fawr", "llywelyn-ap-gruffudd", "owain-glyndwr", "lloyd-george", "gruffudd-ap-llywelyn-fawr", "hywel-y-fwyall"],
  "dolforwyn": ["llywelyn-ap-gruffudd"],
  "dryslwyn": ["yr-arglwydd-rhys"],
  "carregcennen": ["owain-glyndwr"],
@@ -1650,9 +1650,9 @@ PEOPLE.update({
  "pennal": ["owain-glyndwr"],
  "conwy": ["rhys-ap-tudur", "gwilym-ap-tudur", "owain-glyndwr"],
  "rhuddlan": ["gruffudd-ap-llywelyn"],
- "caerffili": ["llywelyn-ap-gruffudd"],
+ "caerffili": ["llywelyn-ap-gruffudd", "llywelyn-bren"],
  "rhaglan": ["william-herbert", "guto-r-glyn"],
- "penfro": ["harri-tudur", "jasper-tudor"],
+ "penfro": ["harri-tudur", "jasper-tudor", "john-poyer"],
  "penmynydd": ["owain-tudur", "harri-tudur", "rhys-ap-tudur", "gwilym-ap-tudur"],
  "tymawrwybrnant": ["william-morgan"],
  "tretower": ["roger-vaughan"],
@@ -1843,6 +1843,35 @@ PEOPLE["vyrnwy"] = []
 PEOPLE["elan"] = ["james-mansergh"]
 PEOPLE["cofiwch-dryweryn"] = ["meic-stephens"]
 PEOPLE["celyn"] = PEOPLE.get("celyn", []) + ["meic-stephens"]
+# Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
+import wool as _WOOLPL
+NEW += [P(*_p) for _p in _WOOLPL.PLACES]
+_WOOL_LINK = ("story-wool-and-the-looms.html", "Wool, flannel and the looms of Wales: from the border markets to mail order",
+              "Gwlân, gwlanen a gwyddiau Cymru: o farchnadoedd y ffin i archebu drwy’r post")
+LINKS["wool-museum"] = [_WOOL_LINK, ("event-the-mills-of-the-west.html", "The mills of the west, 1890s", "Melinau’r gorllewin, y 1890au"),
+                        ("event-the-national-wool-museum-is-founded.html", "The National Wool Museum is founded, 1976", "Sefydlu Amgueddfa Wlân Cymru, 1976")]
+LINKS["newtown-textile-museum"] = [_WOOL_LINK, ("town-newtown.html", "Newtown", "Y Drenewydd"),
+                                   ("event-mail-order-is-born.html", "Mail order is born", "Geni archebu drwy’r post"),
+                                   ("event-the-llanidloes-rising.html", "The Llanidloes rising, 1839", "Gwrthryfel Llanidloes, 1839")]
+PEOPLE["wool-museum"] = ["j-geraint-jenkins"]
+PEOPLE["newtown-textile-museum"] = ["pryce-pryce-jones", "robert-owen"]
+# Iron and tinplate (src/iron.py): Cyfarthfa Castle, the Dowlais ironworks, the Kidwelly tinplate works
+import iron as _IRONPL
+NEW += [P(*_p) for _p in _IRONPL.PLACES]
+_IRON_LINK = ("story-iron-and-tinplate.html", "Iron and tinplate: how Welsh furnaces and rolling mills built the industrial world",
+              "Haearn a thunplat: sut yr adeiladodd ffwrneisi a melinau rholio Cymru’r byd diwydiannol")
+LINKS["cyfarthfa-castle"] = [_IRON_LINK, ("person-richard-crawshay.html", "Richard Crawshay of Cyfarthfa", "Richard Crawshay o Gyfarthfa"),
+                             ("story-merthyr-rising.html", "Iron, Power and Protest: Merthyr and the Rising of 1831", "Haearn, Grym a Phrotest: Merthyr a Gwrthryfel 1831"),
+                             ("place-merthyr.html", "Merthyr Tydfil", "Merthyr Tudful")]
+LINKS["dowlais-ironworks"] = [_IRON_LINK, ("person-lady-charlotte-guest.html", "Lady Charlotte Guest", "Yr Arglwyddes Charlotte Guest"),
+                              ("event-dowlais-biggest-in-the-world.html", "Dowlais, biggest in the world", "Dowlais, y mwyaf yn y byd"),
+                              ("place-merthyr.html", "Merthyr Tydfil", "Merthyr Tudful")]
+LINKS["kidwelly-tinplate"] = [_IRON_LINK, ("person-john-hanbury.html", "John Hanbury, father of British tinplate", "John Hanbury, tad tunplat Prydain"),
+                              ("event-tinopolis.html", "Tinopolis", "Tre’r Sosban"), ("event-the-mckinley-tariff.html", "The McKinley tariff, 1890", "Tariff McKinley, 1890"),
+                              ("place-kidwelly.html", "Kidwelly Castle", "Castell Cydweli")]
+PEOPLE["cyfarthfa-castle"] = ["richard-crawshay", "william-crawshay-ii"]
+PEOPLE["dowlais-ironworks"] = ["lady-charlotte-guest"]
+PEOPLE["kidwelly-tinplate"] = ["john-hanbury"]
 
 # The Welsh longhouse (src/longhouse.py): Cilewent and Hendre'r-ywydd Uchaf stand at St Fagans
 LINKS["stfagans"] = [("story-welsh-longhouse.html", "The Welsh longhouse: people and cattle under one roof", "Y tŷ hir: pobl a gwartheg dan yr un to")] + LINKS.get("stfagans", [])
@@ -1854,7 +1883,8 @@ LINKS["stfagans"] = [("story-cottages.html", "Cottages of Wales: Llainfadyn and 
 # The chapels of Wales and the ironworkers' terraces (src/chapels.py, src/terraces.py)
 LINKS["llanfaches"] = [("story-chapels.html", "Chapels of Wales: from Maesyronnen to the Tabernacl", "Capeli Cymru: o Faesyronnen i’r Tabernacl")] + LINKS.get("llanfaches", [])
 LINKS["blaenavon"] = [("story-terraces.html", "Stack Square and the ironworkers’ terraces", "Stack Square a thai teras y gweithwyr haearn")] + LINKS.get("blaenavon", [])
-LINKS["merthyr"] = [("story-terraces.html", "Rhyd-y-car and the ironworkers’ terraces", "Rhyd-y-car a thai teras y gweithwyr haearn")] + LINKS.get("merthyr", [])
+LINKS["blaenavon"] = LINKS["blaenavon"] + [_IRON_LINK]
+LINKS["merthyr"] = [_IRON_LINK, ("story-terraces.html", "Rhyd-y-car and the ironworkers’ terraces", "Rhyd-y-car a thai teras y gweithwyr haearn")] + LINKS.get("merthyr", [])
 LINKS["stfagans"] = [("story-chapels.html", "Pen-rhiw, the barn that became a chapel", "Pen-rhiw, yr ysgubor a ddaeth yn gapel"),
                      ("story-terraces.html", "Rhyd-y-car: six houses, two hundred years", "Rhyd-y-car: chwe thŷ, dau gan mlynedd")] + LINKS.get("stfagans", [])
 # The great houses of the Welsh gentry and the old churches of Wales (src/gentry.py, src/oldchurches.py)
@@ -1862,3 +1892,17 @@ LINKS["plasmawr"] = [("story-gentry-houses.html", "Plas and manor: Plas Mawr, Gw
 LINKS["conwy"] = [("story-gentry-houses.html", "Plas Mawr, Robert Wynn’s great house inside the walls", "Plas Mawr, tŷ mawr Robert Wynn y tu mewn i’r muriau")] + LINKS.get("conwy", [])
 LINKS["pennantmelangell"] = [("story-old-churches.html", "The shrine of Melangell and the old churches of Wales", "Creirfa Melangell a hen eglwysi Cymru")] + LINKS.get("pennantmelangell", [])
 LINKS["stfagans"] = [("story-old-churches.html", "St Teilo’s, the painted church rebuilt at the museum", "Eglwys Sant Teilo, yr eglwys liwgar a ailgodwyd yn yr amgueddfa")] + LINKS.get("stfagans", [])
+
+# Wales at War (src/ww2.py): the Italian chapel at Henllan Bridge
+import ww2 as _WW2PL
+NEW += [P(*_p) for _p in _WW2PL.PLACES]
+LINKS["henllan-chapel"] = [("story-home-front-wales.html", "The Home Front in Wales, 1939–1945", "Y Ffrynt Cartref yng Nghymru, 1939–1945"),
+                           ("story-wales-at-war.html", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945"),
+                           ("topic-war.html", "War and defence: the topic guide", "Rhyfel ac amddiffyn: y canllaw pwnc")]
+
+# The Civil War in Wales (src/civilwar.py): Golden Grove (Gelli Aur), home of the Earl of Carbery
+import civilwar as _CWPL
+NEW += [P(*_p) for _p in _CWPL.PLACES]
+LINKS["golden-grove"] = [("story-civil-war.html", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660"),
+                         ("person-richard-vaughan-carbery.html", "Richard Vaughan, Earl of Carbery", "Richard Vaughan, Iarll Carbery"),
+                         ("story-kingdom-divided.html", "A kingdom divided: Wales and the coming of the Civil War", "Teyrnas ranedig: Cymru a dyfodiad y Rhyfel Cartref")]

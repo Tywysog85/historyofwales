@@ -3,7 +3,7 @@
 # [[cite:key]] after the full stop. The rr-* sources are in src/rebecca.py.
 P = [
  "On the night of 13 May 1839, a crowd of men with blackened faces, some of them in women’s clothes, pulled down the new tollgate at Efail-wen, on the border of Carmarthenshire and Pembrokeshire. It was the first recorded appearance of Rebecca.[[cite:rr-bangor,rr-pack]]",
- "For five years Rebecca and her daughters rode by night across the south-west of Wales. The gates were the target everyone saw, but behind them lay a whole countryside under strain: rents, tithes, poor harvests, the workhouse, and a small circle of gentlemen who were landlords, magistrates and road trustees all at once. This is the story of how the farmers of the south-west stood up, and what they won.[[cite:rr-bangor,rr-rees-2011]]",
+ "For five years Rebecca and her daughters rode by night across the south-west of Wales (Dyfed). The gates were the target everyone saw, but behind them lay a whole countryside under strain: rents, tithes, poor harvests, the workhouse, and a small circle of gentlemen who were landlords, magistrates and road trustees all at once. This is the story of how the farmers of the south-west stood up, and what they won.[[cite:rr-bangor,rr-rees-2011]]",
  "|| When | 1839 to 1844, at its height in the summer of 1843",
  "|| Where | Carmarthenshire, Pembrokeshire and Cardiganshire",
  "|| In Welsh | Merched Beca, Rebecca’s daughters",

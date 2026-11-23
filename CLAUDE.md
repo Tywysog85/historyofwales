@@ -9,11 +9,11 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 | Any change to the words on the site | `EDITORIAL.md` (always, before writing text) |
 | How the site looks | `STYLE.md` |
 | Which sources to trust, how to cite | `SOURCES.md` |
-| How things are done, step by step | `SKILLS.md` (current how-tos, then an index of `notes/skills-archive.md`) |
+| How things are done, step by step | `SKILLS.md` (current how-tos); older entries via `notes/skills-index.md` |
 | Which file holds what | the table in `README.md` |
 | Open jobs | `TODO.md` |
 
-`notes/skills-archive.md` is about 370 KB. **Never read it whole**: find the entry in the index at the end of `SKILLS.md` and read only those lines.
+`notes/skills-archive.md` is about 430 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
 
 ## Saving usage (Ifan's rule, 18 November 2026)
 
@@ -26,6 +26,7 @@ Every thread costs Ifan usage, so work lean:
 - For checks across many pages, check a sample (a few of each kind), not every page, unless Ifan asks for a full check.
 - Group the work: one branch and one pull request per job, commits pushed in batches.
 - Keep GitHub Actions runs low (Actions was switched off on 18 Nov 2026 after 2,300+ runs): nothing runs on a push to a `claude/` branch, research workflows are started by hand once per batch, never add a `push:` trigger on `claude/**`. See `SKILLS.md`, "Keep Actions runs low".
+- **Size limits (Ifan, 23 November 2026, always):** `CLAUDE.md` stays under 150 lines; project memory (`MEMORY.md`) stays at 60 to 80 short lines. Move detail to side files (`SKILLS.md`, `notes/`), read only when needed.
 - Keep these notes short. New skills go in `SKILLS.md` as short entries (at most 6 lines); detail that is no longer needed goes to the archive, not into this file.
 
 ## Standing rules
@@ -38,9 +39,11 @@ Every thread costs Ifan usage, so work lean:
 - Never cite Wikipedia. Real picture on every page. Sources beside claims and a reference list on every content page.
 - Editorial rules are in `EDITORIAL.md` and must always be kept, including: nothing negative about figures of Welsh history; never call the Welsh "Celts"; King Arthur is never called myth or legend; evidence labels are only "early chronicle", "archaeology", "recorded"; the site speaks as "I", not "we".
 - No emails Ifan doesn't need: every workflow job has `continue-on-error: true`, except the three that open one issue for him on a real failure (`SKILLS.md`, "Emails from GitHub").
+- Whenever a 3D court tour changes, retake its stop pictures with `tools/court_stills.js` (the build stops otherwise).
 - Listen audio is recorded at most once a week.
+- **Phones: go down the page, not across** (Ifan, 23 Nov 2026): card rows, chip and filter rows and similar lists wrap down the page (a grid, e.g. two a row), never a row that scrolls sideways.
 - Close (resolve) every thread as soon as its work is finished.
 
 ## The daily 7 PM tidy
 
-The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 40 KB by moving old entries word for word to the end of `notes/skills-archive.md` (updating the index), and never deletes the archive or any editorial rule.
+The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 40 KB by moving old entries word for word to the end of `notes/skills-archive.md` (adding them to `notes/skills-index.md`), and never deletes the archive or any editorial rule.

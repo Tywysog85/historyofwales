@@ -64,7 +64,10 @@ SOURCES = [   # Ifan asked for a fuller list (17 November 2026). Only sources th
 CORRECTIONS_EMAIL = "hello@historyofwales.cymru"  # Ifan's choice (13 November 2026): forwarded by ImprovMX to Ifan's own inbox
 CORRECTIONS_FORM = ""   # or the link to an online form (used only when CORRECTIONS_EMAIL is empty)
 # Corrections worth telling readers about, newest first: ("YYYY-MM-DD", page, what changed EN, what changed CY)
-CORRECTIONS = []
+CORRECTIONS = [
+    ("2026-11-20", "story-coal.html", "Coal: the £24 fine after Senghenydd was the manager’s; the owners were fined £10",
+     "Glo: y rheolwr gafodd ddirwy o £24 wedi Senghennydd; dirwywyd y perchnogion £10"),
+]
 
 g = {}   # build.py's helpers (bi, e, hero, section, page ...), filled in by setup()
 
@@ -135,7 +138,10 @@ def has_contact():
 
 def report_href(path="", title=""):
     """A link that opens an email (or the form) with the page already filled in."""
-    url = g["BASE_URL"] + path if path else g["BASE_URL"]
+    # the page's real address (/en/visit), not its old file name (visit.html): outside review, 19 Nov 2026.
+    # site.js swaps in the address the reader is really on (Welsh page, filters, a planned day) when the link is pressed.
+    import routes
+    url = g["BASE_URL"].rstrip("/") + routes.url_for(path) if path.endswith(".html") else g["BASE_URL"] + path
     if CORRECTIONS_EMAIL:
         subj = "Correction: " + (title or "History of Wales")
         body = f"Page: {url}\n\nWhat is wrong:\n\n\nWhere I read the right answer (a book, a source or a link), if you have one:\n\n"
@@ -145,8 +151,23 @@ def report_href(path="", title=""):
     return "about.html#corrections"
 
 
-def page_info(path, title, first=None):
-    """The author, dates and 'Spotted a mistake?' strip at the foot of a page. first: ISO date first published, or None."""
+def cite_box(path, title):
+    """'Cite this page' (third outside review, 20 Nov 2026): a ready-made reference for a school essay or a book, with a
+    copy button. site.js puts in the page's own address, its title in the page's language and today's date."""
+    import routes
+    en, cy = author()
+    url = g["BASE_URL"].rstrip("/") + routes.url_for(path) if path.endswith(".html") else g["BASE_URL"] + path
+    t = e(title)
+    txt_en = f'{e(en)}, “<span class="ct-t">{t}</span>”, <i>History of Wales</i>, last updated {LM_EN}, <span class="ct-u">{e(url)}</span><span class="ct-a"></span>.'
+    txt_cy = f'{e(cy)}, ‘<span class="ct-t">{t}</span>’, <i>Hanes Cymru</i>, diweddarwyd {LM_CY}, <span class="ct-u">{e(url)}</span><span class="ct-a"></span>.'
+    return (f'<details class="pi-cite"><summary>{bi("Cite this page", "Dyfynnu’r dudalen hon")}</summary>'
+            f'<div class="ct-box"><p class="ct-txt"><span class="l-en" lang="en">{txt_en}</span><span class="l-cy" lang="cy">{txt_cy}</span></p>'
+            f'<button type="button" class="btn ct-copy" data-done-en="Copied" data-done-cy="Wedi copïo">{bi("Copy", "Copïo")}</button></div></details>')
+
+
+def page_info(path, title, first=None, cite=False):
+    """The author, dates and 'Spotted a mistake?' strip at the foot of a page. first: ISO date first published, or None.
+    cite: add 'Cite this page' (pages that are articles)."""
     en, cy = author()
     t = title.replace(" · History of Wales", "")
     sep = ' <span class="pi-sep" aria-hidden="true">·</span> '
@@ -155,12 +176,13 @@ def page_info(path, title, first=None):
     if first:
         pub = sep + bi("First published", "Cyhoeddwyd gyntaf") + f' <time datetime="{first}">{bi(g["_news_date"](first), g["_news_date"](first, True))}</time>'
     upd = sep + bi("Last updated", "Diweddarwyd ddiwethaf") + f' <time datetime="{LM_ISO}">{bi(LM_EN, LM_CY)}</time>'
-    links = ((f'<a href="{e(report_href(path, t))}" rel="nofollow">{bi("Spotted a mistake? Tell me", "Wedi gweld camgymeriad? Rhowch wybod")}</a>' if has_contact() else "")
+    links = ((f'<a class="pi-report" href="{e(report_href(path, t))}" rel="nofollow">{bi("Spotted a mistake? Tell me", "Wedi gweld camgymeriad? Rhowch wybod")}</a>' if has_contact() else "")
              + f'<a href="about.html">{bi("About this site", "Am y wefan hon")}</a>')
+    citebox = cite_box(path, t) if cite and path != "about.html" else ""
     if path == "about.html":
         links = ""
     return (f'{OPEN}<section class="pinfo"><div class="wrap"><p class="pi-who">{who}{pub}{upd}</p>'
-            f'<p class="pi-links">{links}</p></div></section>{CLOSE}')
+            f'<p class="pi-links">{links}</p>{citebox}</div></section>{CLOSE}')
 
 
 def fill_dates(doc, iso):
@@ -241,18 +263,18 @@ def about_page():
     # Keep it true: when a new outside service is added (a form, a map, a script), add a line here.
     mail = mail_link()
     priv_en = [
-        "<b>Counting visits.</b> I count visits with GoatCounter, which uses no cookies and does not track you from site to site. Its small counting script comes from GoatCounter’s own server; it tells me which pages are read, not who reads them.",
+        "<b>Counting visits.</b> I count visits with GoatCounter, which uses no cookies and does not track you from site to site. Its small counting script comes from GoatCounter’s own server; it tells me which pages are read, not who reads them. Cloudflare, which hosts the site, also counts visits with its own Web Analytics: a small script from Cloudflare that uses no cookies and does not follow you from site to site.",
         "<b>The weekly email.</b> If you sign up, your email address is kept by Brevo, a French company that sends the email for me, so it stays under European data protection law. I use it only to send that email, and never pass it on or sell it. Every email has a link to leave the list at once. Like most email services, Brevo can record whether an email is opened and which of its links are clicked.",
         "<b>The weekly quiz leaderboard.</b> If you put your score on the leaderboard, I keep the nickname you choose, your score, your time and a random code your browser makes so that each player counts once a week. Nothing else: no name, no email address, and your computer’s address is not stored. It is kept by Cloudflare, which runs the leaderboard for me, and each week’s board is deleted twelve weeks after that week ends. Looking at the leaderboard only reads it, and playing without adding your score stores nothing.",
-        "<b>Nothing else is fetched from other companies.</b> The fonts, pictures and code all come from this site itself, so reading it does not tell Google or anyone else what you read. The site is hosted by GitHub Pages; like any web host, GitHub keeps short server logs, including addresses of the computers that visit, for security.",
+        "<b>Pictures from YouTube and Wikimedia.</b> The fonts and code, and nearly all the pictures, come from this site itself. There are two exceptions. The Videos page shows each video’s small picture straight from YouTube (Google), so loading that small picture tells YouTube your computer’s address and that the picture was shown. No YouTube player or YouTube cookies are loaded on this site: clicking a picture opens the video on YouTube’s own website. A few photographs, including some on the home page, are shown straight from Wikimedia Commons, the free picture library, which can likewise see that the picture was loaded. Apart from these pictures and the services named above (GoatCounter, Cloudflare, Brevo and the leaderboard), nothing is fetched from other companies. The site is hosted by Cloudflare Pages; like any web host, Cloudflare keeps short server logs, including addresses of the computers that visit, for security.",
         "<b>On your own device.</b> Your progress in the games, your choice of language, and your journey through the site are kept only in your own browser and are never sent to me.",
         f"<b>Your rights.</b> Under UK data protection law you can ask what I hold about you, or ask me to delete it, including your email address: write to {mail}. If you are not happy with the answer, you can complain to the Information Commissioner’s Office at <a href=\"https://ico.org.uk/make-a-complaint/\">ico.org.uk</a>.",
     ]
     priv_cy = [
-        "<b>Cyfrif ymweliadau.</b> Rwy’n cyfrif ymweliadau â GoatCounter, nad yw’n defnyddio cwcis nac yn eich dilyn o wefan i wefan. Daw ei sgript gyfrif fach o weinydd GoatCounter ei hun; mae’n dweud wrthyf ba dudalennau sy’n cael eu darllen, nid pwy sy’n eu darllen.",
+        "<b>Cyfrif ymweliadau.</b> Rwy’n cyfrif ymweliadau â GoatCounter, nad yw’n defnyddio cwcis nac yn eich dilyn o wefan i wefan. Daw ei sgript gyfrif fach o weinydd GoatCounter ei hun; mae’n dweud wrthyf ba dudalennau sy’n cael eu darllen, nid pwy sy’n eu darllen. Mae Cloudflare, sy’n cynnal y wefan, hefyd yn cyfrif ymweliadau â’i Web Analytics ei hun: sgript fach gan Cloudflare nad yw’n defnyddio cwcis nac yn eich dilyn o wefan i wefan.",
         "<b>Yr e-bost wythnosol.</b> Os ymunwch, caiff eich cyfeiriad e-bost ei gadw gan Brevo, cwmni o Ffrainc sy’n anfon yr e-bost ar fy rhan, felly mae’n aros dan gyfraith diogelu data Ewrop. Dim ond i anfon yr e-bost hwnnw y defnyddiaf ef, ac ni fyddaf byth yn ei roi i neb arall na’i werthu. Mae dolen ym mhob e-bost i adael y rhestr ar unwaith. Fel y rhan fwyaf o wasanaethau e-bost, gall Brevo gofnodi a agorwyd e-bost a pha ddolenni ynddo a gliciwyd.",
         "<b>Tabl cwis yr wythnos.</b> Os rhowch eich sgôr ar y tabl, rwy’n cadw’r llysenw a ddewiswch, eich sgôr, eich amser a chod ar hap y mae eich porwr yn ei wneud fel bod pob chwaraewr yn cyfrif unwaith yr wythnos. Dim byd arall: dim enw, dim cyfeiriad e-bost, ac ni chedwir cyfeiriad eich cyfrifiadur. Cloudflare sy’n ei gadw, gan redeg y tabl ar fy rhan, a chaiff tabl pob wythnos ei ddileu ddeuddeg wythnos ar ôl i’r wythnos honno ddod i ben. Dim ond darllen y tabl a wna edrych arno, ac nid yw chwarae heb ychwanegu eich sgôr yn cadw dim.",
-        "<b>Dim byd arall gan gwmnïau eraill.</b> Daw’r ffontiau, y lluniau a’r cod i gyd o’r wefan hon ei hun, felly nid yw ei darllen yn dweud wrth Google nac unrhyw un arall beth rydych yn ei ddarllen. Caiff y wefan ei chynnal gan GitHub Pages; fel unrhyw westeiwr gwe, mae GitHub yn cadw cofnodion gweinydd byr, gan gynnwys cyfeiriadau’r cyfrifiaduron sy’n ymweld, er mwyn diogelwch.",
+        "<b>Lluniau gan YouTube a Wikimedia.</b> Daw’r ffontiau a’r cod, a bron pob llun, o’r wefan hon ei hun. Mae dau eithriad. Mae’r dudalen Fideos yn dangos llun bach pob fideo yn syth gan YouTube (Google), felly mae llwytho’r llun bach hwnnw yn dweud wrth YouTube gyfeiriad eich cyfrifiadur a bod y llun wedi’i ddangos. Nid oes chwaraewr YouTube na chwcis YouTube yn cael eu llwytho ar y wefan hon: mae clicio ar lun yn agor y fideo ar wefan YouTube ei hun. Mae ambell ffotograff, gan gynnwys rhai ar yr hafan, yn cael ei ddangos yn syth o Wikimedia Commons, y llyfrgell luniau rydd, a all yn yr un modd weld bod y llun wedi’i lwytho. Ar wahân i’r lluniau hyn a’r gwasanaethau a enwir uchod (GoatCounter, Cloudflare, Brevo a’r tabl cwis), does dim byd yn cael ei nôl gan gwmnïau eraill. Caiff y wefan ei chynnal gan Cloudflare Pages; fel unrhyw westeiwr gwe, mae Cloudflare yn cadw cofnodion gweinydd byr, gan gynnwys cyfeiriadau’r cyfrifiaduron sy’n ymweld, er mwyn diogelwch.",
         "<b>Ar eich dyfais eich hun.</b> Dim ond yn eich porwr eich hun y cedwir eich cynnydd yn y gemau, eich dewis o iaith, a’ch taith drwy’r wefan, ac ni chânt byth eu hanfon ataf.",
         f"<b>Eich hawliau.</b> Dan gyfraith diogelu data’r DU gallwch ofyn beth rwy’n ei gadw amdanoch, neu ofyn i mi ei ddileu, gan gynnwys eich cyfeiriad e-bost: ysgrifennwch at {mail}. Os nad ydych yn fodlon â’r ateb, gallwch gwyno i Swyddfa’r Comisiynydd Gwybodaeth yn <a href=\"https://ico.org.uk/make-a-complaint/\">ico.org.uk</a>.",
     ]

@@ -113,22 +113,6 @@ CITES["lg3-lludd"] = dict(short=("Lludd and Llefelys", "Cyfranc Lludd a Llefelys
     note=("Lludd had the Island measured, found the central point in Oxford, and set there a pit with a cauldron of the best mead under a covering of satin; the two dragons fought, fell, drank the mead and slept; Lludd folded the covering round them and hid them in a stone chest (kistvaen) in the securest place he had in Snowdon, ‘after that this spot was called Dinas Emreis, but before that, Dinas Ffaraon’. The notes: the earliest independent copy is in the White Book of Rhydderch.",
           "Parodd Lludd fesur yr Ynys, cael y canolbwynt yn Rhydychen, a gosod yno bwll a phair o’r medd gorau dan orchudd o bali; ymladdodd y ddwy ddraig, syrthio, yfed y medd a chysgu; plygodd Lludd y gorchudd amdanynt a’u cuddio mewn cistfaen yn y lle diogelaf a oedd ganddo yn Eryri, ac wedi hynny gelwid y lle yn Ddinas Emrys, a chyn hynny yn Ddinas Ffaraon. Y nodiadau: mae’r copi annibynnol cynharaf yn Llyfr Gwyn Rhydderch."),
     url="https://maryjones.us/ctexts/lludd.html", lang="en")
-ADD["dragons"] = dict(en=[
-    "## Emrys Wledig",
-    "In the Historia Brittonum the boy tells Gwrtheyrn, ‘I am called Ambrosius’, that is Emrys Wledig, and the king gives him the stronghold together with all the kingdoms of the western side of Britain. The same book calls Ambrosius ‘king among all the kings of the British nation’, and tradition places his stronghold at Dinas Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Myrddin Emrys",
-    "Geoffrey of Monmouth kept the boy without a father but called him Merlinus, once ‘Merlinus who was also called Ambrosius’, and the Welsh Brut y Brenhinedd names him Myrddin Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Lludd’s dragons",
-    "Another Welsh text, Cyfranc Lludd a Llefelys, kept in the White Book of Rhydderch, tells how the dragons first came to the hill. King Lludd had the island measured, found its centre at Oxford, and caught the two fighting dragons there with a cauldron of the best mead. When they slept he folded a covering of satin round them and hid them in a stone chest in the safest place he had in Eryri. Until then, it says, the place was called Dinas Ffaraon, and after that Dinas Emrys.[[cite:lg3-lludd]]",
-], cy=[
-    "## Emrys Wledig",
-    "Yn yr Historia Brittonum dywed y bachgen wrth Wrtheyrn, ‘Ambrosius y’m gelwir’, sef Emrys Wledig, ac mae’r brenin yn rhoi iddo’r gaer ynghyd â holl deyrnasoedd ochr orllewinol Prydain. Mae’r un llyfr yn galw Ambrosius yn ‘frenin ymhlith holl frenhinoedd cenedl y Brytaniaid’, ac mae traddodiad yn gosod ei gaer yn Ninas Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Myrddin Emrys",
-    "Cadwodd Sieffre o Fynwy’r bachgen heb dad ond ei alw’n Merlinus, ac unwaith yn ‘Merlinus a elwid hefyd Ambrosius’, ac mae Brut y Brenhinedd yn Gymraeg yn ei enwi’n Fyrddin Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Dreigiau Lludd",
-    "Mae testun Cymraeg arall, Cyfranc Lludd a Llefelys, a gedwir yn Llyfr Gwyn Rhydderch, yn adrodd sut y daeth y dreigiau i’r bryn gyntaf. Parodd y Brenin Lludd fesur yr ynys, cael ei chanol yn Rhydychen, a dal y ddwy ddraig a ymladdai yno â phair o’r medd gorau. Pan gysgasant plygodd orchudd o bali amdanynt a’u cuddio mewn cistfaen yn y lle diogelaf a oedd ganddo yn Eryri. Hyd hynny, meddai, Dinas Ffaraon oedd enw’r lle, ac wedi hynny Dinas Emrys.[[cite:lg3-lludd]]",
-])
-
 # ---------------------------------------------------------------- Branwen
 CITES["lg3-wcd-matholwch"] = dict(short=_WCD, t="A Welsh Classical Dictionary: Matholwch", by=_WCD_BY,
     note=("Branwen bore Matholwch a son, Gwern; to appease Brân, Matholwch promised the kingship of Ireland to Gwern, and Brân accepted it, but war broke out again, and of the British host only seven survived. An early by-form of the name, Mallolwch, occurs in the fragment of ‘Branwen’ in Peniarth MS 6 and in Gogynfeirdd poetry; the name came to be used for any Irish king of old, as in the Life of St Collen.",
@@ -154,6 +138,45 @@ ADD["branwen"] = dict(en=[
     "## Mallolwch",
     "Ceir ffurf gynnar ar enw brenin Iwerddon, Mallolwch, yn y darn o Franwen yn Llawysgrif Peniarth 6 ac yng ngwaith y Gogynfeirdd, ac ymhen amser defnyddiwyd yr enw am unrhyw hen frenin Gwyddelig, fel ym Muchedd Sant Collen.[[cite:lg3-wcd-matholwch]]",
 ])
+
+# Five-minute read for Branwen (Ifan, 19 November 2026: Google quotes this page)
+CITES["lg5-branwen"] = dict(short=("The Second Branch", "Yr Ail Gainc"), t="Branwen ferch Llŷr, the Second Branch of the Mabinogi, in Lady Charlotte Guest’s translation",
+    by=("this site’s library, from Lady Charlotte Guest’s Mabinogion (1838–1849), with the Welsh of the Red Book of Hergest", "llyfrgell y wefan hon, o Mabinogion yr Arglwyddes Charlotte Guest (1838–1849), gyda Chymraeg Llyfr Coch Hergest"),
+    note=("Matholwch is paid for his horses with horses and then with colts, so that the commot was called Talebolion; Bendigeidfran adds a cauldron in which a slain man is made whole by the next day, though he cannot speak; it came from Llasar Llaes Gyfnewid and his wife Cymidei Cymeinfoll, who escaped from the Iron House in Ireland; the starling finds Bendigeidfran at Caer Seiont in Arfon; seven men are left in Edeirnion with Caradog son of Brân as their chief; Efnysien lies among the Irish dead, is cast into the cauldron and stretches himself until it breaks in four pieces and his heart bursts; the seven who came home were Pryderi, Manawydan, Glifieu son of Taran, Taliesin, Ynawg, Gruddieu son of Muriel and Heilyn son of Gwyn Hen; Branwen is buried in a four-sided grave on the bank of the Alaw; five pregnant women in a cave bear five sons, who share the land between them, and from that partition come the five divisions of Ireland.",
+          "Telir i Fatholwch am ei feirch â meirch ac yna ag ebolion, fel y galwyd y cwmwd yn Dal-y-bolion; mae Bendigeidfran yn ychwanegu pair y daw gŵr a laddwyd ohono’n holliach drannoeth, ond heb ei leferydd; daeth gan Lasar Llaes Gyfnewid a’i wraig Cymidei Cymeinfoll, a ddihangodd o’r Tŷ Haearn yn Iwerddon; mae’r drudwy’n cael Bendigeidfran yng Nghaer Seiont yn Arfon; gadewir saith gŵr yn Edeirnion a Charadog fab Brân yn ben arnynt; mae Efnysien yn gorwedd ymysg meirw’r Gwyddyl, yn cael ei daflu i’r pair ac yn ymestyn nes ei dorri’n bedwar darn a thorri ei galon ei hun; y saith a ddaeth adref oedd Pryderi, Manawydan, Glifieu eil Taran, Taliesin, Ynawg, Gruddieu fab Muriel a Heilyn fab Gwyn Hen; claddir Branwen mewn bedd petryal ar lan Alaw; mae pum gwraig feichiog mewn ogof yn esgor ar bum mab, sy’n rhannu’r tir rhyngddynt, ac o’r rhannu hwnnw y daw pum rhan Iwerddon."),
+    url="https://historyofwales.cymru/en/library/mabinogion-branwen", url_cy="https://historyofwales.cymru/cy/llyfrgell/mabinogion-branwen")
+ADD["branwen"]["en"] += [
+    "## Talebolion",
+    "When Efnysien’s insult was paid for, Matholwch was given a sound horse for every one that had been spoiled, and when the trained horses ran out he was paid in colts. From then on, the Second Branch says, that commot of Ynys Môn was called Talebolion, the payment of colts, and the name lives on in the old commot of Talybolion in the north-west of the island.[[cite:lg5-branwen]]",
+    "## The cauldron of rebirth",
+    "Brân added a greater gift: a cauldron in which a man slain one day would be whole again the next, though he would never regain his speech. It had come to him from Llasar Llaes Gyfnewid and his wife Cymidei Cymeinfoll, a giant pair who had come out of a lake in Ireland and escaped the Iron House there when it was heated red around them.[[cite:lg5-branwen]]",
+    "## The starling at Caer Seiont",
+    "Branwen’s starling flew over the sea and found her brother at Caer Seiont in Arfon, the old Roman fort above Caernarfon. It settled on his shoulder and ruffled its feathers until the letter under its wing was seen. Brân summoned the men of the island, and seven were left at home in Edeirnion to keep it, with his son Caradog as their chief.[[cite:lg5-branwen]]",
+    "## A forest on the sea",
+    "It was not far across the sea, the Second Branch says, and Brân waded through the shallows with the provisions on his own back. Matholwch’s swineherds ran to their lord with marvellous news: a forest was moving on the sea where no tree had ever stood, and beside it a great mountain with a high ridge and a lake on each side of it. Only Branwen could tell them what it was. The forest, she said, was the masts and yards of the ships of the Island of the Mighty, and the mountain was her brother Brân, wading through the shallows, for no ship could hold him; the ridge was his nose and the two lakes were his eyes.[[cite:lg5-branwen]]",
+    "## Efnysien’s last deed",
+    "In the war the Irish cast their dead into the cauldron each night, and the dead rose again to fight. Efnysien saw that the men of the Island of the Mighty were not rising, and grieved that he had brought them to it. He lay down among the Irish dead and was thrown into the cauldron, and there he stretched himself until the cauldron broke into four pieces, and his own heart burst with it. Only because of that, the Second Branch says, did the Britons win what success they had.[[cite:lg5-branwen]]",
+    "## The seven who came home",
+    "The seven who came home with the head of Brân were Pryderi, Manawydan, Glifieu son of Taran, Taliesin, Ynawg, Gruddieu son of Muriel and Heilyn son of Gwyn Hen. Taliesin, the great poet of the Britons, is among them. Branwen came ashore with them at Aber Alaw, and there they made her a four-sided grave.[[cite:lg5-branwen]]",
+    "## The five mothers of Ireland",
+    "In Ireland only five women were left alive, all with child, hiding in a cave in the wilderness. Each bore a son on the same night. The five sons grew up, peopled the land again and shared it out between them, and from that sharing, the Second Branch says, come the five divisions of Ireland. On the old battlefields they found gold and silver, and grew rich.[[cite:lg5-branwen]]",
+]
+ADD["branwen"]["cy"] += [
+    "## Tal-y-bolion",
+    "Pan dalwyd am sarhad Efnysien, cafodd Matholwch farch iach am bob un a ddifethwyd, a phan ddarfu’r meirch dof talwyd iddo ag ebolion. O hynny ymlaen, medd yr Ail Gainc, galwyd y cwmwd hwnnw ym Môn yn Dal-ebolion, a deil yr enw yn hen gwmwd Talybolion yng ngogledd-orllewin yr ynys.[[cite:lg5-branwen]]",
+    "## Pair y Dadeni",
+    "Ychwanegodd Brân rodd fwy: pair y deuai gŵr a laddwyd un diwrnod ohono’n holliach drannoeth, er na châi ei leferydd yn ôl byth. Daeth iddo gan Lasar Llaes Gyfnewid a’i wraig Cymidei Cymeinfoll, pâr anferth a ddaeth allan o lyn yn Iwerddon ac a ddihangodd o’r Tŷ Haearn yno pan wnaed ef yn eirias o’u cwmpas.[[cite:lg5-branwen]]",
+    "## Y drudwy yng Nghaer Seiont",
+    "Hedodd drudwy Branwen dros y môr a chael ei brawd yng Nghaer Seiont yn Arfon, yr hen gaer Rufeinig uwchben Caernarfon. Disgynnodd ar ei ysgwydd a chrychu ei blu nes gweld y llythyr dan ei adain. Galwodd Brân wŷr yr ynys ynghyd, a gadawyd saith gartref yn Edeirnion i’w gwarchod, a’i fab Caradog yn ben arnynt.[[cite:lg5-branwen]]",
+    "## Coedwig ar y môr",
+    "Nid oedd yn bell dros y môr, medd yr Ail Gainc, a cherddodd Brân drwy’r bas a’r lluniaeth ar ei gefn ei hun. Rhedodd meichiaid Matholwch at eu harglwydd gyda newyddion rhyfedd: roedd coedwig yn symud ar y môr lle na safodd coeden erioed, ac wrth ei hymyl fynydd mawr a chrib uchel arno a llyn bob ochr i’r grib. Dim ond Branwen a allai ddweud wrthynt beth ydoedd. Hwylbrennau a hwyliathau llongau Ynys y Cedyrn oedd y goedwig, meddai, a’r mynydd oedd ei brawd Brân, yn cerdded drwy’r bas, gan na allai unrhyw long ei ddal; ei drwyn oedd y grib a’i ddau lygad oedd y llynnoedd.[[cite:lg5-branwen]]",
+    "## Gweithred olaf Efnysien",
+    "Yn y rhyfel taflai’r Gwyddyl eu meirw i’r pair bob nos, a chodai’r meirw eto i ymladd. Gwelodd Efnysien nad oedd gwŷr Ynys y Cedyrn yn codi, a gofidiodd mai ef a’u dygodd i’r fath gyfyngder. Gorweddodd ymysg meirw’r Gwyddyl a chael ei daflu i’r pair, ac yno ymestynnodd nes i’r pair dorri’n bedwar darn, a thorrodd ei galon ei hun gydag ef. Dim ond oherwydd hynny, medd yr Ail Gainc, y cafodd y Brytaniaid y llwyddiant a gawsant.[[cite:lg5-branwen]]",
+    "## Y saith a ddaeth adref",
+    "Y saith a ddaeth adref gyda phen Brân oedd Pryderi, Manawydan, Glifieu eil Taran, Taliesin, Ynawg, Gruddieu fab Muriel a Heilyn fab Gwyn Hen. Mae Taliesin, bardd mawr y Brytaniaid, yn eu plith. Daeth Branwen i’r lan gyda hwy yn Aber Alaw, ac yno gwnaethant iddi fedd petryal.[[cite:lg5-branwen]]",
+    "## Pum mam Iwerddon",
+    "Yn Iwerddon dim ond pum gwraig a adawyd yn fyw, pob un yn feichiog, yn cuddio mewn ogof yn y diffeithwch. Ganed mab i bob un yr un noson. Tyfodd y pum mab, ail-boblogi’r wlad a’i rhannu rhyngddynt, ac o’r rhannu hwnnw, medd yr Ail Gainc, y daw pum rhan Iwerddon. Ar yr hen feysydd brwydr cawsant aur ac arian, a dod yn gyfoethog.[[cite:lg5-branwen]]",
+]
 
 # ---------------------------------------------------------------- Twm Siôn Cati
 CITES["lg3-dc-twm"] = dict(short=("Discover Ceredigion", "Darganfod Ceredigion"), t="Tregaron and area: Twm Sion Cati",

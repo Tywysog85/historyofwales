@@ -104,8 +104,10 @@ def bg(colour, tile):
     """A panel colour that dark mode leaves alone. Outlook's dark mode repaints plain background colours (Ifan's night
     blue showed as grey on his phone, 16 November 2026) but never pictures, so each panel also carries a tiny picture of
     its own colour (src/static/email/*.png). The colour stays as the fallback when pictures are off."""
-    url = f"{ASSET}email/{tile}.png"
-    return f'bgcolor="{colour}" background="{url}"', f"background-color:{colour};background-image:url('{url}');background-repeat:repeat"
+    # 20 November 2026: the tile pictures turned the panels WHITE in the Gmail phone app (it drops the colour when it
+    # handles a background picture), so the colour is now held with a one-colour gradient instead: Gmail keeps it and
+    # dark modes leave gradients alone, like pictures. `tile` is kept for the callers; the PNGs are no longer used.
+    return f'bgcolor="{colour}"', f"background-color:{colour};background-image:linear-gradient({colour},{colour})"
 
 
 def page_of(link):
@@ -120,7 +122,7 @@ def card(p):
     return f"{SITE}cards/{p[:-5]}.jpg"
 
 
-def button(href, text, colour=GOLD, fg=NIGHT):
+def button(href, text, colour=RED, fg="#ffffff"):   # Welsh red, not gold (Ifan, 20 November 2026)
     return (f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{colour}" style="border-radius:99px;background-color:{colour}">'
             f'<a href="{e(href)}" style="display:inline-block;padding:13px 26px;font:700 15px/1 {SANS};color:{fg};text-decoration:none;border-radius:99px">{text}</a>'
             '</td></tr></table>')
@@ -201,7 +203,7 @@ def pick_story(week, days):
     if best:
         _, d, r, p = best
         tag = KIND_TAG.get(r[2])
-        when = d.strftime("%A %-d %B") + (f" · {tag + ' ' if tag in ('Born', 'Died') else ''}{r[1]}" if r[1] is not None else "")
+        when = f"{d:%A} {d.day} {d:%B}" + (f" · {tag + ' ' if tag in ('Born', 'Died') else ''}{r[1]}" if r[1] is not None else "")
         great = GREAT_DAYS.get(r[0])
         title = great[2] if great and great[0] == r[3] and len(great) > 2 else r[3]
         return {"page": p, "kicker": f"{ERA_NAME.get(r[8], 'Welsh history')} · {when}", "colour": ERA.get(r[8], GOLD),
@@ -252,9 +254,9 @@ def build(today):
     # the masthead (src/static/email/head.jpg, drawn by tools/email_header.py) and the issue line
     out.append(f'<tr><td style="padding:0"><a href="{SITE}"><img src="{ASSET}email/head.jpg?v=2" width="600" alt="This week in Welsh history · Yr wythnos hon yn hanes Cymru" '
                f'style="display:block;width:100%;max-width:600px;height:auto;border:0;{night_style};color:{INK};font:400 28px {SERIF}"></a></td></tr>')
-    out.append(f'<tr><td style="padding:0;background-color:{GOLD}" bgcolor="{GOLD}"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>'
-               f'<td class="pad" style="padding:11px 28px;font:700 13px/1.3 {MONO};letter-spacing:.05em;color:{NIGHT}">{e(span.upper())} {end.year}</td>'
-               f'<td class="pad" align="right" style="padding:11px 28px;font:700 13px/1.3 {MONO};letter-spacing:.05em;color:{NIGHT}">ISSUE {issue} · RHIFYN {issue}</td></tr></table></td></tr>')
+    out.append(f'<tr><td style="padding:0;background-color:{RED};background-image:linear-gradient({RED},{RED})" bgcolor="{RED}"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>'
+               f'<td class="pad" style="padding:11px 28px;font:700 13px/1.3 {MONO};letter-spacing:.05em;color:#ffffff">{e(span.upper())} {end.year}</td>'
+               f'<td class="pad" align="right" style="padding:11px 28px;font:700 13px/1.3 {MONO};letter-spacing:.05em;color:#ffffff">ISSUE {issue} · RHIFYN {issue}</td></tr></table></td></tr>')
     out.append(f'<tr><td class="pad" style="padding:30px 28px 0">'
                f'<p style="margin:0;font:400 34px/1.1 {SERIF};color:{INK}">Bore da<span style="color:{RED}">!</span></p>'
                f'<p style="margin:12px 0 0;font:400 17px/1.6 {SANS};color:{SOFT}">Here is the week ahead in Welsh history: the kings, saints, poets and heroes whose days fall this week, and what is new on the site.</p>'

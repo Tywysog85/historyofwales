@@ -4,7 +4,7 @@ risings of Merthyr and Rebecca, the anthem and the patrons of Welsh culture. See
 before it went in; chips from other files (tu-*, rv-*, gl-*, pg-*, me-*) are shared across the site.
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION
-from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, CONCISE, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
+from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
 from person_long_common import wp, dwb, src
 from merthyr import FIGS as _MF  # the pictures of the Merthyr Rising long read (src/merthyr.py)
 

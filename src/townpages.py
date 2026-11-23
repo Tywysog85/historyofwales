@@ -213,20 +213,20 @@ def town_page(r, i, rows):
             for x in nxt) + "</ul>", "Towns nearby", "Trefi gerllaw")
 
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="{href(r)}">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
-    import library as LIB   # an old book printed in full that belongs to this town (src/library.py)
-    lib = LIB.read_btn(tid + ".html")
-    share = (f'<p class="l-links">{lib}</p>' if lib else "") + share
+    # an old book printed in full that belongs to this town: its button sits under the title (library.top_btn, page())
     main += section(share + g["further"](f"town:{tid}", TWW.wiki(r["en"]))
                     + f'<div class="pager"><a class="btn" href="towns.html">← {bi("All towns and villages", "Pob tref a phentref")}</a>'
                     + f'<a class="btn solid" href="towns.html#tw-{g["RP"].slug(la)}">{bi(f"More in {la}", f"Mwy {yn_lle(la_cy)}")} →</a></div>')
 
     title = f"{en_name} ({r['cy']}): history and name" if two else f"{en_name}: history and name"
-    desc = f"The history of {en_name}" + (f" ({r['cy']})" if two else "") + f", {la}: what the name means, its story, and the historic places and people nearby. " + r["hEn"]
+    # the town's own story first, so the search result says something only this town can (titles sweep, 23 Nov 2026)
+    desc = r["hEn"].rstrip() + f" The history of {en_name}" + (f" ({r['cy']})" if two else "") + f", {la}: what the name means and the places nearby."
+    tCy = (f"{r['cy']} ({en_name}): hanes a’r enw" if two else f"{r['cy']}: hanes a’r enw") + " · Hanes Cymru"
     ld = {"@context": "https://schema.org", "@type": "Place", "name": en_name, "alternateName": r["cy"], "description": r["hEn"],
           "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]},
           "containedInPlace": {"@type": "AdministrativeArea", "name": la}, "sameAs": g["WIKI"] + TWW.wiki(r["en"])}
     return page(href(r), f"{title} · History of Wales", desc, main, era=era, ld=ld, og_type="place", active="reference.html",
-                track=f"town:{tid[5:]}", extra=g["TN_JS"] if then_now else "")
+                track=f"town:{tid[5:]}", extra=g["TN_JS"] if then_now else "", cy=(tCy, None))
 
 
 def _english_only(r):
@@ -242,7 +242,7 @@ def _place_tile(d, p):
 def _map(r):
     """A small map of Wales with the town marked, linking to the towns map."""
     x, y = g["RP"].wales_xy(r["lat"], r["lon"])
-    return (f'<a class="tn-map" href="towns.html#{r["id"]}" aria-label="{e(r["en"])}: on the map of towns">'
+    return (f'<a class="tn-map" href="towns.html#{r["id"]}" aria-label="{e(r["en"])}: on the map of towns‖{e(r["cy"])}: ar fap y trefi">'
             f'<svg viewBox="-20 -20 640 711" aria-hidden="true"><path class="land" d="{g["geo"]["outline"]}"/>'
             f'<circle class="h" cx="{x:.1f}" cy="{y:.1f}" r="26"/><circle class="d" cx="{x:.1f}" cy="{y:.1f}" r="9"/></svg>'
             f'<span>{bi("On the map of towns", "Ar fap y trefi")} →</span></a>')

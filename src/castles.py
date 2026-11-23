@@ -75,11 +75,11 @@ def add(q, g, ben, bcy, d, nen, ncy, links=()):
 add("Q1048693", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "1221",
     "Built on a rock in the Dysynni valley beneath Cadair Idris to guard the south of Gwynedd. It held out for Dafydd ap Gruffudd until April 1283.",
     "Fe’i codwyd ar graig yn nyffryn Dysynni dan Gadair Idris i warchod de Gwynedd. Daliodd allan dros Ddafydd ap Gruffudd tan Ebrill 1283.",
-    ["place-ybere.html", "person-llywelyn-fawr.html"])
+    ["place-ybere.html", "battle-castell-y-bere.html", "person-llywelyn-fawr.html", "event-dafydd-fights-on.html"])
 add("Q2369922", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "c. 1210–1240",
     "Its square keep guards the old road through Eryri from the Conwy valley. Welsh tradition holds that Llywelyn himself was born close by.",
     "Mae ei orthwr sgwâr yn gwarchod yr hen ffordd drwy Eryri o ddyffryn Conwy. Yn ôl traddodiad Cymru ganed Llywelyn ei hun gerllaw.",
-    ["person-llywelyn-fawr.html"])
+    ["place-dolwyddelan.html", "battle-dolwyddelan.html", "person-llywelyn-fawr.html", "event-llywelyn-fawr-supreme.html", "event-dafydd-fights-on.html"])
 add("Q13131953", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th century",
     "The first castle at Dolwyddelan, a rocky knoll in the valley floor. Welsh tradition holds that Llywelyn ab Iorwerth was born here about 1173.",
     "Castell cyntaf Dolwyddelan, bryncyn creigiog ar lawr y dyffryn. Yn ôl traddodiad Cymru ganed Llywelyn ab Iorwerth yma tua 1173.",
@@ -87,11 +87,11 @@ add("Q13131953", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th 
 add("Q2078555", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "c. 1220–1230",
     "Its round tower, built in the Welsh princes’ own style, stands over Llyn Padarn at the foot of the Llanberis Pass. Turner painted it in 1800.",
     "Mae ei dŵr crwn, yn null tywysogion Cymru eu hunain, yn sefyll uwchben Llyn Padarn wrth droed Bwlch Llanberis. Peintiodd Turner ef yn 1800.",
-    ["place-dolbadarn.html", "person-llywelyn-fawr.html"])
+    ["place-dolbadarn.html", "person-llywelyn-ap-gruffudd.html", "battle-bryn-derwin.html", "person-dafydd-ap-gruffudd.html", "person-llywelyn-fawr.html"])
 add("Q1139896", "welsh", "Llywelyn ab Iorwerth, enlarged by Llywelyn ap Gruffudd", "Llywelyn ab Iorwerth, a’i helaethwyd gan Llywelyn ap Gruffudd", "c. 1230–1260s",
     "The twin-towered gatehouse on its headland over Tremadog Bay is the princes’ work. Owain Glyndŵr’s men took the castle in 1404.",
     "Gwaith y tywysogion yw’r porthdy dau dŵr ar y penrhyn uwchben Bae Tremadog. Cipiodd gwŷr Owain Glyndŵr y castell yn 1404.",
-    ["person-llywelyn-fawr.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-cricieth.html", "person-llywelyn-fawr.html", "person-llywelyn-ap-gruffudd.html", "person-hywel-y-fwyall.html"])
 add("Q2969121", "welsh", "The princes of Gwynedd; later rebuilt by Henry III", "Tywysogion Gwynedd; fe’i hailgodwyd wedyn gan Harri III", "6th–13th century",
     "Welsh tradition holds that Maelgwn Gwynedd kept his court on these twin hills by the Conwy in the 500s. Llywelyn ap Gruffudd destroyed Henry III’s castle here in 1263.",
     "Yn ôl traddodiad Cymru cadwai Maelgwn Gwynedd ei lys ar y ddau fryn hyn ger afon Conwy yn y 500au. Dinistriodd Llywelyn ap Gruffudd gastell Harri III yma yn 1263.",
@@ -153,8 +153,8 @@ add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap G
     "Fe’i codwyd gan Dywysog Cymru ar grib uwchben afon Hafren, gyda thref Gymreig newydd wrth ei ymyl, yng ngolwg castell y brenin yn Nhrefaldwyn.",
     ["person-llywelyn-ap-gruffudd.html"])
 add("Q1377263", "welsh", "Gruffudd ap Gwenwynwyn, prince of Powys Wenwynwyn", "Gruffudd ap Gwenwynwyn, tywysog Powys Wenwynwyn", "c. 1280s",
-    "Castell Coch, the red castle, built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
-    "Castell Coch, a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.")
+    "Y Castell Coch at Welshpool, the red castle (not Castell Coch near Cardiff), built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
+    "Y Castell Coch yn y Trallwng (nid Castell Coch ger Caerdydd), a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.")
 add("Q3399905", "welsh", "The kings and princes of Powys", "Brenhinoedd a thywysogion Powys", "9th–13th century",
     "Mathrafal was the chief royal court of Powys. A motte and a great earthwork enclosure mark the site by the Banwy.",
     "Mathrafal oedd prif lys brenhinol Powys. Mae mwnt a chlostir gwrthglawdd mawr yn nodi’r safle ger afon Banwy.",
@@ -192,17 +192,17 @@ add("Q4667053", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys",
 add("Q2713117", "welsh", "Yr Arglwydd Rhys and the princes of Deheubarth", "Yr Arglwydd Rhys a thywysogion Deheubarth", "late 12th–13th century",
     "Welsh tradition holds that Dinefwr was the royal seat of Deheubarth, one of the three chief courts named in the Laws of Hywel Dda.",
     "Yn ôl traddodiad Cymru, Dinefwr oedd prif lys Deheubarth, un o’r tri phrif lys a enwir yng Nghyfraith Hywel Dda.",
-    ["place-dinefwr.html", "person-yr-arglwydd-rhys.html", "story-hywel.html"])
+    ["place-dinefwr.html", "event-the-lord-rhys.html", "person-yr-arglwydd-rhys.html", "person-hywel-dda.html", "battle-coed-llathen-and-cymerau.html", "event-the-rising-of-rhys-ap-maredudd.html", "story-hywel.html"])
 add("Q3401324", "welsh", "The princes of Deheubarth, probably Rhys Gryg", "Tywysogion Deheubarth, Rhys Gryg yn ôl pob tebyg", "1220s",
     "On a lone hill above the Tywi, one of the great stone castles of the Welsh princes of the south.",
     "Ar fryn unig uwchben afon Tywi, un o gestyll carreg mawr tywysogion Cymru yn y de.")
 add("Q4516540", "welsh", "Maredudd ap Rhys Gryg", "Maredudd ap Rhys Gryg", "c. 1240",
-    "One of the few stone castles built by a Welsh lord in the south-west, in a loop of the Teifi. Owain Glyndŵr’s men held it in 1403.",
-    "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin, mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.")
+    "One of the few stone castles built by a Welsh lord in the south-west (Dyfed), in a loop of the Teifi. Owain Glyndŵr’s men held it in 1403.",
+    "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.")
 add("Q3403691", "welsh", "The princes of Deheubarth; rebuilt in stone after 1283", "Tywysogion Deheubarth; fe’i hailgodwyd mewn carreg wedi 1283", "13th century",
     "On a crag ninety metres above the Cennen, with a passage cut down into a cave. Local tradition holds that the first castle was built by Urien, a knight of Arthur’s court.",
     "Ar graig naw deg metr uwchben afon Cennen, gyda thramwyfa wedi’i thorri i lawr i ogof. Yn ôl traddodiad lleol codwyd y castell cyntaf gan Urien, un o farchogion llys Arthur.",
-    ["story-arthur.html"])
+    ["place-carregcennen.html", "event-owain-glyndwr-at-carreg-cennen.html", "person-rhys-gryg.html", "story-arthur.html"])
 add("Q3395294", "welsh", "Yr Arglwydd Rhys rebuilt it in stone", "Yr Arglwydd Rhys a’i hailgododd mewn carreg", "1171",
     "At Christmas 1176 the Lord Rhys held the first recorded eisteddfod here, with a chair for the best poet and another for the best musician.",
     "Adeg Nadolig 1176 cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yma, gyda chadair i’r bardd gorau ac un arall i’r cerddor gorau.",
@@ -234,19 +234,19 @@ add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century
 add("Q756830", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "1283–1287",
     "Built in four years with the town walls around it. On Good Friday 1401 the brothers Rhys and Gwilym ap Tudur, cousins of Owain Glyndŵr, took it while the garrison was at church.",
     "Fe’i codwyd mewn pedair blynedd gyda muriau’r dref o’i gwmpas. Ar Ddydd Gwener y Groglith 1401 cipiwyd ef gan y brodyr Rhys a Gwilym ap Tudur, cefndryd Owain Glyndŵr, tra oedd y gwarchodlu yn yr eglwys.",
-    ["place-conwy.html", "person-owain-glyndwr.html"])
+    ["place-conwy.html", "event-conwy-taken-on-good-friday.html", "person-rhys-gwilym-ap-tudur.html", "event-treaty-of-aberconwy.html", "event-edwards-ring-of-iron.html", "person-owain-glyndwr.html"])
 add("Q275128", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "from 1283",
     "Its banded towers echo the walls of Constantinople, beside Segontium, the Roman fort that Welsh tradition linked with Macsen Wledig.",
     "Mae ei dyrau rhesog yn adleisio muriau Caergystennin, wrth ymyl Segontium, y gaer Rufeinig a gysylltai traddodiad Cymru â Macsen Wledig.",
-    ["place-caernarfon.html", "place-segontium.html"])
+    ["place-caernarfon.html", "battle-caernarfon-taken.html", "battle-owains-banner-at-caernarfon.html", "event-investiture-at-caernarfon.html", "person-madog-ap-llywelyn.html", "place-segontium.html"])
 add("Q540964", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "1283–1289",
     "Owain Glyndŵr took Harlech in 1404 and made it his home and court. In the Wars of the Roses its garrison held out for seven years, the siege remembered in ‘Men of Harlech’.",
     "Cipiodd Owain Glyndŵr Harlech yn 1404 a’i wneud yn gartref ac yn llys iddo. Yn Rhyfeloedd y Rhosynnau daliodd y gwarchodlu allan am saith mlynedd, gwarchae a gofir yn ‘Rhyfelgyrch Gwŷr Harlech’.",
-    ["place-harlech.html", "person-owain-glyndwr.html"])
+    ["place-harlech.html", "battle-owain-takes-harlech-and-aberystwyth.html", "battle-the-long-siege-of-harlech.html", "battle-harlech-the-last-castle.html", "person-james-of-st-george.html", "person-owain-glyndwr.html"])
 add("Q756815", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "from 1295",
     "Never finished, and the most perfectly planned castle in Britain: walls within walls, built on a marsh by the Menai Strait.",
     "Ni chafodd erioed ei orffen, a dyma’r castell â’r cynllun mwyaf perffaith ym Mhrydain: muriau o fewn muriau, wedi’u codi ar gors ger y Fenai.",
-    ["place-beaumaris.html"])
+    ["place-beaumaris.html", "event-from-llanfaes-to-newborough.html", "person-siwan.html", "battle-red-hill-beaumaris.html", "person-james-of-st-george.html"])
 add("Q1585938", "crown", "Edward I", "Edward I", "1277–1282",
     "The river Clwyd was straightened to bring ships to its walls. The Statute of Rhuddlan of 1284 was sealed here.",
     "Sythwyd afon Clwyd i ddod â llongau at ei muriau. Seliwyd Statud Rhuddlan 1284 yma.",
@@ -286,14 +286,15 @@ add("Q12071213", "crown", "Probably William Rufus, inside a Roman fort", "Gwilym
 add("Q682601", "norman", "Gilbert de Clare, lord of Glamorgan", "Gilbert de Clare, arglwydd Morgannwg", "1268–1271",
     "The largest castle in Wales, ringed by lakes, built to hold back Llywelyn ap Gruffudd, who attacked the works in 1270. Its south-east tower leans further than Pisa’s.",
     "Castell mwyaf Cymru, wedi’i amgylchynu gan lynnoedd, a godwyd i atal Llywelyn ap Gruffudd, a ymosododd ar y gwaith yn 1270. Mae ei dŵr de-ddwyreiniol yn gwyro’n fwy na thŵr Pisa.",
-    ["place-caerffili.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-caerffili.html", "event-llywelyn-ap-gruffudd-at-caerphilly.html", "person-llywelyn-bren.html", "event-llywelyn-bren-rises.html", "event-the-siege-of-caerphilly.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q1035742", "norman", "Robert Fitzhamon, inside a Roman fort", "Robert Fitzhamon, o fewn caer Rufeinig", "c. 1081",
     "In 1158 Ifor Bach, Welsh lord of Senghenydd, climbed its walls by night and carried off the Earl of Gloucester and his family until his rights were restored.",
-    "Yn 1158 dringodd Ifor Bach, arglwydd Cymreig Senghenydd, ei furiau liw nos a chipio Iarll Caerloyw a’i deulu nes i’w hawliau gael eu hadfer.")
+    "Yn 1158 dringodd Ifor Bach, arglwydd Cymreig Senghenydd, ei furiau liw nos a chipio Iarll Caerloyw a’i deulu nes i’w hawliau gael eu hadfer.",
+    ["place-cardiff-castle.html", "person-ifor-bach.html", "battle-cardiff.html", "event-a-fort-at-cardiff.html"])
 add("Q1070187", "norman", "William FitzOsbern", "William FitzOsbern", "1067",
     "Begun within a year of the Norman conquest of England, on a cliff over the Wye. It is the oldest surviving stone castle in Britain.",
     "Fe’i dechreuwyd o fewn blwyddyn i goncwest Normanaidd Lloegr, ar glogwyn uwchben afon Gwy. Dyma’r castell carreg hynaf sy’n sefyll ym Mhrydain.",
-    ["place-chepstow.html"])
+    ["place-chepstow.html", "event-normans-at-chepstow.html", "event-the-siege-of-chepstow.html"])
 add("Q525635", "norman", "William FitzOsbern", "William FitzOsbern", "c. 1067",
     "Henry V was born here in 1386. Geoffrey of Monmouth, who gave the world the story of Arthur, took his name from this town.",
     "Ganed Harri V yma yn 1386. Cymerodd Sieffre o Fynwy, a roddodd stori Arthur i’r byd, ei enw o’r dref hon.",
@@ -301,7 +302,7 @@ add("Q525635", "norman", "William FitzOsbern", "William FitzOsbern", "c. 1067",
 add("Q1422235", "norman", "Arnulf de Montgomery; the great keep by William Marshal", "Arnulf de Montgomery; y gorthwr mawr gan William Marshal", "1093; keep c. 1200",
     "Harri Tudur was born here in 1457, the Welshman who became King Henry VII.",
     "Ganed Harri Tudur yma yn 1457, y Cymro a ddaeth yn Frenin Harri VII.",
-    ["place-penfro.html", "person-harri-tudur.html"])
+    ["place-penfro.html", "person-harri-tudur.html", "person-jasper-tudor.html", "person-john-poyer.html", "battle-the-siege-of-pembroke.html", "battle-the-siege-of-pembroke-1648.html"])
 add("Q1508342", "norman", "The de Barri family", "Teulu de Barri", "12th century",
     "Birthplace of Gerallt Gymro, Gerald of Wales, about 1146. He called Manorbier the pleasantest spot in Wales.",
     "Man geni Gerallt Gymro tua 1146. Galwodd Faenorbŷr y llecyn hyfrytaf yng Nghymru.",
@@ -317,7 +318,7 @@ add("Q1774870", "norman", "Gerald of Windsor; rebuilt by William Marshal the you
 add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog", "1106",
     "In 1136 the princess Gwenllian led a Welsh army against Kidwelly and fell in battle nearby, at Maes Gwenllian.",
     "Yn 1136 arweiniodd y dywysoges Gwenllian fyddin Gymreig yn erbyn Cydweli a syrthio mewn brwydr gerllaw, ym Maes Gwenllian.",
-    ["person-gwenllian.html"])
+    ["place-kidwelly.html", "person-gwenllian.html", "battle-maes-gwenllian.html", "event-gwenllian-and-the-great-revolt.html", "battle-kidwelly.html"])
 add("Q911714", "norman", "Norman lords; made a Tudor mansion by Sir John Perrot", "Arglwyddi Normanaidd; fe’i gwnaed yn blasty Tuduraidd gan Syr John Perrot", "12th century; 1580s",
     "The Lord Rhys met Henry II here in 1172 and was made justice of all south Wales.",
     "Cyfarfu’r Arglwydd Rhys â Harri II yma yn 1172 a’i wneud yn ustus ar holl dde Cymru.",

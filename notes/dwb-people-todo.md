@@ -1,0 +1,388 @@
+# Dictionary of Welsh Biography: people still without a page
+
+Ifan asked (20 Nov 2026): pages for the important people in the Dictionary of Welsh Biography (biography.wales, about 5,000 entries) who have no person page yet. The site had 595 person pages on 20 Nov, so about 4,400 Dictionary people have none; this list picks the 367 who matter most, ranked in three tiers (oldest first in each tier). Saints are not here: they have their own list (notes/saints-master.md).
+
+**How the list was made:** biography.wales could not be reached from the cloud, so the list was drawn up from knowledge of the Dictionary and checked name by name against the site's people (src/data.py PEOPLE). Dates are a guide: **check each person against their Dictionary article before writing**, and drop anyone who has no article there.
+
+**Start:** Monday 23 Nov 2026, 10 AM UK, daily (scheduled task "Daily Dictionary people and Coflein sites"). Pace: 8 people a day while the saints run (23–30 Nov), then 20 a day from 1 Dec, so done about mid-December. Tick each name off (`- [x]`) with its page address when it is live.
+
+**Rules for every page** (EDITORIAL.md wins): at least a 5-minute read, English and Welsh; a real picture; sources beside claims and a reference list, citing the person's Dictionary of Welsh Biography article (never Wikipedia); nothing negative about figures of Welsh history; never call the Welsh Celts; the site speaks as "I"; kings are kings; English dates "AD" only before 1000. Link each page from its age page and related pages (findable), and add a What's new line per batch.
+
+Already offered to Ifan in other threads (skip unless he says yes there): Thomas Jones (Khasi missionary), William Morgan (actuary), Gwilym Davies, Lord Davies of Llandinam. Rowland Jones already has a page.
+
+
+## Tier 1: the most important (write first)
+
+- [ ] Cadwgan ap Bleddyn (d. 1111): king of Powys
+- [ ] Gwalchmai ap Meilyr (fl. 1130–1180): poet of the princes
+- [ ] Ifor Bach (Ifor ap Meurig) (fl. 1158): lord of Senghennydd, took Cardiff Castle
+- [ ] Dafydd Benfras (fl. 1220–1258): poet of the princes
+- [ ] Rhys ap Maredudd (d. 1292): lord of Dryslwyn, rose in 1287
+- [ ] Madog Benfras (fl. 1320–1360): poet, friend of Dafydd ap Gwilym
+- [ ] Gruffudd Llwyd (Sir) (d. 1335): soldier and leader in Gwynedd
+- [ ] Siôn Cent (c. 1400–1430): poet
+- [ ] Gruffudd Young (c. 1370–1435): Owain Glyndŵr's chancellor
+- [ ] John Trefor (d. 1410): bishop of St Asaph, Glyndŵr's ally
+- [ ] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth)
+- [ ] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr
+- [ ] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr
+- [ ] Dafydd Gam (d. 1415): soldier, fell at Agincourt
+- [ ] Dafydd Nanmor (fl. 1450–1490): poet
+- [ ] Dafydd Llwyd of Mathafarn (c. 1395–1486): poet and prophet of Harri Tudur
+- [ ] Gruffudd ap Nicolas (fl. 1425–1456): leader in Deheubarth
+- [ ] Dafydd ab Ieuan ab Einion (fl. 1440–1468): held Harlech Castle
+- [ ] Sir John Wynn of Gwydir (1553–1627): historian of the Gwydir family
+- [ ] Sir Richard Clough (c. 1530–1570): merchant, Royal Exchange
+- [ ] William Herbert, first Earl of Pembroke (of the second creation) (c. 1501–1570): statesman
+- [ ] George Owen of Henllys (1552–1613): historian of Pembrokeshire
+- [ ] David Powel (c. 1540–1598): historian, Historie of Cambria 1584
+- [ ] Sir Roger Williams (c. 1539–1595): soldier and writer
+- [ ] Robert Vaughan of Hengwrt (c. 1592–1667): antiquary, Hengwrt manuscripts
+- [ ] Charles Edwards (1628–c. 1691): writer, Y Ffydd Ddi-ffuant
+- [ ] Vavasor Powell (1617–1670): preacher
+- [ ] Walter Cradock (c. 1606–1659): preacher
+- [ ] Huw Morys (1622–1709): poet
+- [ ] Henry Rowlands (1655–1723): antiquary, Mona Antiqua Restaurata
+- [ ] Sir Leoline Jenkins (1625–1685): lawyer, statesman, benefactor of Jesus College
+- [ ] Lewis Evans (c. 1700–1756): mapmaker of America
+- [ ] Madam Bridget Bevan (1698–1779): patron of the circulating schools
+- [ ] Richard Morris (1703–1779): founder of the Cymmrodorion
+- [ ] William Morris (1705–1763): one of the Morris brothers
+- [ ] Peter Williams (1723–1796): Bible commentator
+- [ ] Thomas Johnes of Hafod (1748–1816): landowner, printer, translator
+- [ ] Thomas Coke (1747–1814): father of Methodist missions
+- [ ] John Elias (1774–1841): preacher
+- [ ] Jac Glan-y-gors (John Jones) (1766–1821): poet and radical
+- [ ] Walter Davies (Gwallter Mechain) (1761–1849): poet and scholar
+- [ ] David Samwell (1751–1798): surgeon with Captain Cook
+- [ ] Joseph Harris (Gomer) (1773–1825): founder of Seren Gomer
+- [ ] Dafydd Ddu Eryri (1759–1822): poet and teacher
+- [ ] Robert ap Gwilym Ddu (1766–1850): poet and hymn writer
+- [ ] Dewi Wyn o Eifion (1784–1841): poet
+- [ ] Eben Fardd (1802–1863): poet
+- [ ] Ieuan Glan Geirionydd (1795–1855): poet and hymn writer
+- [ ] Gwilym Hiraethog (William Rees) (1802–1883): writer and editor
+- [ ] Taliesin ab Iolo (1787–1847): poet, son of Iolo Morganwg
+- [ ] Maria Jane Williams (Llinos) (1795–1873): singer and folk-song collector
+- [ ] Angharad Llwyd (1780–1866): antiquary
+- [ ] Sir John Guest (1785–1852): ironmaster of Dowlais
+- [ ] Benjamin Hall, Lord Llanover (1802–1867): "Big Ben"
+- [ ] John Dillwyn Llewelyn (1810–1882): pioneer of photography
+- [ ] Lewis Edwards (1809–1887): founder of Bala college
+- [ ] Samuel Roberts (S.R.) (1800–1885): writer and reformer
+- [ ] Thomas Stephens (1821–1875): scholar, Literature of the Kymry
+- [ ] John Thomas (Pencerdd Gwalia) (1826–1913): harpist to Queen Victoria
+- [ ] Brinley Richards (1817–1885): composer, God Bless the Prince of Wales
+- [ ] Ieuan Gwyllt (John Roberts) (1822–1877): hymn-tune editor
+- [ ] Talhaiarn (John Jones) (1810–1869): poet
+- [ ] Allen Raine (1836–1908): novelist
+- [ ] Love Jones-Parry (1832–1891): founder of Welsh Patagonia
+- [ ] Abraham Matthews (1832–1899): minister in Patagonia
+- [ ] Eluned Morgan (Patagonia) (1870–1938): writer from Welsh Patagonia
+- [ ] David Jones (Madagascar) (1796–1841): missionary, Malagasy Bible
+- [ ] Griffith John (1831–1912): missionary in China
+- [ ] Timothy Richard (1845–1919): missionary in China
+- [ ] Mabon (William Abraham) (1842–1922): miners' leader
+- [ ] D. A. Thomas, Lord Rhondda (1856–1918): coal owner, statesman
+- [ ] John Viriamu Jones (1856–1901): university pioneer
+- [ ] Sir Henry Jones (1852–1922): philosopher
+- [ ] Dame Margaret Lloyd George (1864–1941): public servant
+- [ ] A. G. Edwards (1848–1937): first Archbishop of Wales
+- [ ] Sir William Goscombe John (1860–1952): sculptor
+- [ ] Sir Walford Davies (1869–1941): composer and broadcaster
+- [ ] Arthur Machen (1863–1947): writer
+- [ ] Caradoc Evans (1878–1945): writer
+- [ ] Edward Thomas (1878–1917): poet
+- [ ] W. J. Gruffydd (1881–1954): poet, scholar, editor
+- [ ] Elfed (H. Elvet Lewis) (1860–1953): poet and hymn writer
+- [ ] Jim Driscoll (1880–1925): boxer
+- [ ] Gwyn Nicholls (1874–1939): rugby captain, 1905 victory
+- [ ] Thomas Jones CH (1870–1955): civil servant, founder of Coleg Harlech
+- [ ] Clement Davies (1884–1962): Liberal leader
+- [ ] Arthur Horner (1894–1968): miners' leader
+- [ ] Huw T. Edwards (1892–1970): trade-union leader
+- [ ] G. J. Williams (1892–1963): scholar
+- [ ] Sir Thomas Parry (1904–1985): scholar
+- [ ] R. T. Jenkins (1881–1969): historian, editor of the Dictionary
+- [ ] Sir Percy Thomas (1883–1969): architect
+- [ ] Islwyn Ffowc Elis (1924–2004): novelist
+- [ ] Cledwyn Hughes (1916–2001): Secretary of State for Wales
+- [ ] Carwyn James (1929–1983): rugby coach, 1971 Lions
+- [ ] Nansi Richards (1888–1979): harpist
+- [ ] Wynford Vaughan-Thomas (1908–1987): broadcaster and writer
+- [ ] Johnny Owen (1956–1980): boxer
+
+## Tier 2: important
+
+- [ ] Owain ap Cadwgan (d. 1116): prince of Powys
+- [ ] Hywel ap Goronwy (d. 1106): lord in Deheubarth
+- [ ] Morgan ab Owain (d. 1158): lord of Gwynllŵg and Caerleon
+- [ ] Iorwerth Drwyndwn (d. c. 1174): father of Llywelyn Fawr
+- [ ] Rhodri ab Owain Gwynedd (d. 1195): king in Gwynedd
+- [ ] Dafydd ab Owain Gwynedd (d. 1203): king in Gwynedd
+- [ ] Owain Brogyntyn (fl. 1160–1215): lord in Powys
+- [ ] Gruffudd ap Madog (d. 1269): lord of Powys Fadog
+- [ ] Einion ap Gwalchmai (fl. 1203–1223): poet of the princes
+- [ ] Elidir Sais (fl. 1195–1246): poet of the princes
+- [ ] Llygad Gŵr (fl. 1258–1293): poet of Llywelyn ap Gruffudd
+- [ ] Bleddyn Fardd (fl. 1258–1284): poet of the princes
+- [ ] Anian (bishop of Bangor) (d. 1306): bishop
+- [ ] Goronwy ab Ednyfed (d. 1268): seneschal of Llywelyn ap Gruffudd
+- [ ] Morgan ap Maredudd (fl. 1294): leader in Glamorgan in 1294
+- [ ] John of Wales (Johannes Wallensis) (d. c. 1285): Franciscan scholar
+- [ ] Einion Offeiriad (d. 1349): author of the bardic grammar
+- [ ] Dafydd Ddu Hiraddug (d. 1371): poet and grammarian
+- [ ] Gruffudd Gryg (fl. 1340–1380): poet
+- [ ] Llywelyn Goch ap Meurig Hen (fl. 1350–1390): poet
+- [ ] Gruffudd Llwyd (poet) (fl. 1380–1410): poet of Glyndŵr's time
+- [ ] Rhys Goch Eryri (fl. 1385–1448): poet
+- [ ] Llywelyn ab y Moel (d. 1440): poet and soldier
+- [ ] Tudur ap Gruffudd (d. 1405): brother of Owain Glyndŵr
+- [ ] Rhys Ddu (fl. 1400–1410): Glyndŵr's captain
+- [ ] Henry Dwnn (fl. 1400): Glyndŵr's captain in Kidwelly
+- [ ] Ieuan ap Rhydderch (fl. 1430–1470): poet and scholar
+- [ ] Hywel Dafi (fl. 1450–1480): poet
+- [ ] Robin Ddu (fl. 1450): poet and prophet
+- [ ] Huw Cae Llwyd (fl. 1450–1505): poet
+- [ ] Lewys Môn (d. 1527): poet
+- [ ] Lewys Morgannwg (fl. 1520–1565): poet
+- [ ] Gruffudd Hiraethog (d. 1564): poet and herald
+- [ ] Wiliam Llŷn (1534–1580): poet
+- [ ] Siôn Tudur (c. 1522–1602): poet
+- [ ] Simwnt Fychan (c. 1530–1606): poet and grammarian
+- [ ] Wiliam Cynwal (d. 1587): poet
+- [ ] Sir William ap Thomas (d. 1445): builder of Raglan Castle
+- [ ] Sir Roger Vaughan of Tretower (d. 1471): soldier
+- [ ] Sir Richard Herbert of Coldbrook (d. 1469): soldier
+- [ ] Maredudd ab Ieuan (d. 1525): founder of the Gwydir family
+- [ ] Sir Edward Stradling (1529–1609): patron of Welsh learning
+- [ ] Rice Merrick (d. 1587): historian of Glamorgan
+- [ ] Thomas Wiliems of Trefriw (c. 1550–1622): lexicographer
+- [ ] Maurice Kyffin (c. 1555–1598): writer and translator
+- [ ] Henry Salesbury (1561–c. 1637): grammarian
+- [ ] Morys Clynnog (c. 1525–1581): Welsh Catholic leader in Rome
+- [ ] Owen Lewis (1533–1595): bishop of Cassano
+- [ ] Saint John Roberts (1577–1610): Benedictine martyr
+- [ ] Saint John Jones (d. 1598): Franciscan martyr
+- [ ] Saint Philip Evans (1645–1679): Jesuit martyr
+- [ ] Saint John Lloyd (d. 1679): martyr
+- [ ] Saint David Lewis (1616–1679): Jesuit martyr
+- [ ] Sir Thomas Myddelton (1550–1631): Lord Mayor of London, Bible patron
+- [ ] Captain William Myddelton (c. 1556–1621): poet and sailor
+- [ ] Edward Herbert, Lord Herbert of Cherbury (1583–1648): philosopher and diplomat
+- [ ] James Howell (c. 1594–1666): writer, Epistolae Ho-Elianae
+- [ ] Rowland Vaughan of Caergai (c. 1590–1667): poet and translator
+- [ ] Stephen Hughes (1622–1688): publisher of Welsh books
+- [ ] John Miles (1621–1683): founder of the Baptists in Wales
+- [ ] William Erbery (1604–1654): preacher
+- [ ] John Jones of Maesygarnedd (c. 1597–1660): Parliament colonel
+- [ ] Edward Morus (c. 1607–1689): poet
+- [ ] Thomas Jones (almanac maker) (1648–1713): printer
+- [ ] Moses Williams (1685–1742): scholar and editor
+- [ ] Erasmus Saunders (1670–1724): writer on the Church in Wales
+- [ ] Edmund Jones (1702–1793): the "Old Prophet", writer on spirits
+- [ ] Robert Jones of Rhoslan (1745–1829): writer, Drych yr Amseroedd
+- [ ] Dafydd Jones of Trefriw (1708–1785): printer and anthologist
+- [ ] Thomas Jones of Denbigh (1756–1820): minister and writer
+- [ ] Edward Matthews of Ewenni (1813–1892): preacher
+- [ ] Henry Rees (1798–1869): preacher
+- [ ] John Jones Talysarn (1796–1857): preacher
+- [ ] William Williams of Wern (1781–1840): preacher
+- [ ] David Charles (1762–1834): hymn writer
+- [ ] Thomas Charles Edwards (1837–1900): first Principal at Aberystwyth
+- [ ] Richard Fenton (1747–1821): historian of Pembrokeshire
+- [ ] Sir Samuel Rush Meyrick (1783–1848): antiquary
+- [ ] Daniel Silvan Evans (1818–1903): lexicographer
+- [ ] Caledfryn (William Williams) (1801–1869): poet
+- [ ] Nicander (Morris Williams) (1809–1874): poet
+- [ ] Hwfa Môn (1823–1905): archdruid
+- [ ] Llew Llwyfo (1831–1901): poet and singer
+- [ ] Mynyddog (1833–1877): poet
+- [ ] Watcyn Wyn (1844–1905): poet and teacher
+- [ ] Dyfed (Evan Rees) (1850–1923): archdruid
+- [ ] Crwys (1875–1968): poet and archdruid
+- [ ] Gwili (John Jenkins) (1872–1936): poet and scholar
+- [ ] Edith Wynne (1842–1897): singer
+- [ ] Mary Davies (1855–1930): singer and folk-song leader
+- [ ] David Jenkins (1848–1915): composer
+- [ ] Megan Watts Hughes (1842–1907): singer and scientist of sound
+- [ ] Leila Megàne (1891–1960): singer
+- [ ] Hugh Hughes (1790–1863): artist
+- [ ] Penry Williams (1802–1885): painter
+- [ ] Moses Griffith (1747–1819): artist with Thomas Pennant
+- [ ] Christopher Williams (1873–1934): painter
+- [ ] J. D. Innes (1887–1914): painter
+- [ ] Sir Frank Brangwyn (1867–1956): artist
+- [ ] Evan Walters (1893–1951): painter
+- [ ] Margaret Lindsay Williams (1888–1960): painter
+- [ ] Lewis Weston Dillwyn (1778–1855): scientist and potter
+- [ ] Hugh Davies (1739–1821): botanist, Welsh Botanology
+- [ ] Sir William Roberts (1830–1899): physician
+- [ ] Samuel Homfray (1762–1822): ironmaster, Penydarren
+- [ ] Sir Hussey Vivian (1821–1894): copper industrialist
+- [ ] John Cory (1828–1910): shipowner and benefactor
+- [ ] Thomas Powell (1779–1863): coal owner, Powell Duffryn
+- [ ] Sir Alfred Thomas, Lord Pontypridd (1840–1927): politician
+- [ ] Sir Herbert Lewis (1858–1933): politician, National Library founder
+- [ ] Sir Samuel Evans (1859–1918): judge
+- [ ] E. T. John (1857–1931): home-rule campaigner
+- [ ] W. Llewelyn Williams (1867–1922): politician and historian
+- [ ] Noah Ablett (1883–1935): miners' leader
+- [ ] A. J. Cook (1883–1931): miners' leader
+- [ ] S. O. Davies (1886–1972): MP for Merthyr
+- [ ] Winifred Coombe Tennant (1874–1956): "Mam o Nedd", patron
+- [ ] Rose Davies (1882–1958): Labour pioneer in Aberdare
+- [ ] Sir Ben Bowen Thomas (1899–1977): educationist
+- [ ] R. Silyn Roberts (1871–1930): poet and educator
+- [ ] Sir Isambard Owen (1850–1927): founder of the University of Wales
+- [ ] Sir Daniel Lleufer Thomas (1863–1940): magistrate and scholar
+- [ ] Percy Bush (1879–1955): rugby player
+- [ ] Dicky Owen (1876–1932): rugby player
+- [ ] Willie Llewellyn (1878–1973): rugby player
+- [ ] Teddy Morgan (1880–1953): rugby player, 1905 try
+- [ ] Arthur Gould (1864–1919): rugby captain
+- [ ] Wilf Wooller (1912–1997): rugby player and cricketer
+- [ ] Bleddyn Williams (1923–2009): rugby captain
+- [ ] Maurice Turnbull (1906–1944): cricketer and rugby player
+- [ ] Jim Sullivan (1903–1977): rugby league player
+- [ ] Trevor Ford (1923–2003): footballer
+- [ ] Fred Keenor (1894–1972): football captain, 1927 Cup
+- [ ] Jack Kelsey (1929–1992): goalkeeper
+- [ ] Jack Petersen (1911–1990): boxer
+- [ ] Percy Jones (1892–1922): boxer
+- [ ] Arthur Linton (1868–1896): cyclist
+- [ ] Rachel Thomas (1905–1995): actress
+- [ ] Meredith Edwards (1917–1999): actor
+- [ ] Kenneth Griffith (1921–2006): actor and film-maker
+- [ ] Rachel Roberts (1927–1980): actress
+- [ ] Huw Wheldon (1916–1986): broadcaster
+- [ ] Sam Jones (1898–1974): BBC Bangor
+- [ ] Euros Bowen (1904–1988): poet
+- [ ] Alun Llywelyn-Williams (1913–1988): poet
+- [ ] Pennar Davies (1911–1996): writer
+- [ ] Rhydwen Williams (1916–1997): poet and novelist
+- [ ] Gerallt Lloyd Owen (1944–2014): poet
+- [ ] John Gwilym Jones (1904–1988): dramatist
+- [ ] Ambrose Bebb (1894–1955): writer
+- [ ] Elena Puw Morgan (1900–1973): novelist
+- [ ] Moelona (1877–1953): novelist
+- [ ] Dorothy Edwards (1903–1934): writer
+- [ ] Margiad Evans (1909–1958): writer
+- [ ] Brenda Chamberlain (1912–1971): artist and writer
+- [ ] Harri Webb (1920–1994): poet
+- [ ] Richard Llewellyn (1906–1983): novelist
+- [ ] Jack Jones (1884–1970): novelist
+- [ ] Glanmor Williams (1920–2005): historian
+- [ ] David Williams (1900–1978): historian
+- [ ] William Rees (1887–1978): historian and mapmaker
+- [ ] E. G. Bowen (1900–1983): geographer
+- [ ] Hugh Price Hughes (1847–1902): Methodist leader
+- [ ] David Morgan (1814–1883): preacher of the 1859 revival
+- [ ] Seth Joshua (1858–1925): evangelist
+- [ ] Mai Jones (1899–1977): composer of We'll Keep a Welcome
+- [ ] Daniel Jones (1912–1993): composer
+- [ ] Arwel Hughes (1909–1988): composer
+- [ ] David Vaughan Thomas (1873–1934): composer
+- [ ] Lionel Rees VC (1884–1955): airman
+- [ ] Lord Elwyn-Jones (1909–1989): Lord Chancellor
+- [ ] George Thomas, Lord Tonypandy (1909–1997): Speaker of the Commons
+- [ ] Sir Julian Hodge (1904–2004): banker and benefactor
+
+## Tier 3: worth a page
+
+- [ ] Maredudd ap Bleddyn (d. 1132): king of Powys
+- [ ] Caradog ap Gruffudd (d. 1081): king in Gwent and Morgannwg
+- [ ] Hywel ab Iorwerth (fl. 1171–1211): lord of Caerleon
+- [ ] Seisyll ap Dyfnwal (d. 1175): lord in Gwent
+- [ ] Phylip Brydydd (fl. 1222): poet
+- [ ] Gwynfardd Brycheiniog (fl. 1170s): poet
+- [ ] Gruffudd ab Adda (fl. 1340–1370): poet
+- [ ] Owain ap Llywelyn ab y Moel (fl. 1470–1500): poet
+- [ ] Ieuan Deulwyn (fl. 1460): poet
+- [ ] Gwilym Tew (fl. 1460–1480): poet
+- [ ] Bedo Brwynllys (fl. 1460): poet
+- [ ] Lewis Byford (d. 1404): bishop of Bangor, Glyndŵr's ally
+- [ ] Hywel Coetmor (fl. 1400): Glyndŵr's captain
+- [ ] Crach Ffinnant (fl. 1400): Glyndŵr's seer
+- [ ] Siôn Phylip (c. 1543–1620): poet
+- [ ] Thomas Prys of Plas Iolyn (c. 1564–1634): poet and sailor
+- [ ] Huw Lewys (1562–1634): translator
+- [ ] Robert Gwyn (c. 1540–1592): Catholic writer
+- [ ] Edward Kyffin (d. 1603): psalm translator
+- [ ] John Jones of Gellilyfdy (c. 1585–1658): manuscript copyist
+- [ ] William Maurice (d. 1680): antiquary
+- [ ] Sir John Vaughan (1603–1674): judge
+- [ ] Sir Thomas Morgan (1604–1679): soldier
+- [ ] Lewis Bayly (d. 1631): bishop, The Practice of Piety
+- [ ] William Lloyd (1627–1717): bishop
+- [ ] Thomas Richards of Coychurch (c. 1710–1790): lexicographer
+- [ ] John Rhydderch (1675–1735): printer and poet
+- [ ] William Wynn of Llangynhafal (1709–1760): poet
+- [ ] Thomas Llewelyn (1720–1783): scholar
+- [ ] William Jones (Llangadfan) (1726–1795): poet and radical
+- [ ] Robert Davies (Bardd Nantglyn) (1769–1835): poet
+- [ ] Dafydd Ionawr (1751–1827): poet
+- [ ] John Jones (Myrddin Fardd) (1836–1921): antiquary
+- [ ] Charles Ashton (1848–1899): bibliographer
+- [ ] Thomas Levi (1825–1916): editor of Trysorfa y Plant
+- [ ] Pedrog (1853–1932): poet and archdruid
+- [ ] Ben Bowen (1878–1903): poet
+- [ ] Nantlais (1874–1959): preacher and hymn writer
+- [ ] R. B. Jones (1869–1933): evangelist
+- [ ] Humphrey Jones (1832–1895): revivalist of 1858
+- [ ] Timothy Rees (1874–1939): bishop and hymn writer
+- [ ] Daniel Protheroe (1866–1934): composer
+- [ ] Ben Davies (1858–1943): tenor
+- [ ] T. Hopkin Evans (1879–1940): composer and conductor
+- [ ] Mansel Thomas (1909–1986): composer
+- [ ] Dora Herbert Jones (1890–1974): singer
+- [ ] Edward Pugh (c. 1763–1813): painter
+- [ ] William Roos (1808–1878): painter
+- [ ] Cedric Morris (1889–1982): painter and teacher
+- [ ] Will Roberts (1907–2000): painter
+- [ ] John Petts (1914–1991): artist
+- [ ] John Lloyd Williams (1854–1945): botanist and musician
+- [ ] Edwin Cynrig Roberts (1838–1893): Patagonia pioneer
+- [ ] John Murray Thomas (1847–1924): Patagonia explorer
+- [ ] Richard Jones Berwyn (1837–1917): Patagonia pioneer
+- [ ] Sir William Nott (1782–1845): general
+- [ ] Walter Coffin (1784–1867): coal pioneer
+- [ ] David Davis of Blaengwawr (1797–1866): coal owner
+- [ ] Richard Cory (1830–1914): shipowner and benefactor
+- [ ] Ellis Griffith (1860–1926): politician
+- [ ] D. R. Grenfell (1881–1968): MP
+- [ ] Gwilym Lloyd George (1894–1967): Home Secretary
+- [ ] Emlyn Hooson (1925–2012): Liberal leader in Wales
+- [ ] Goronwy Roberts (1913–1981): MP
+- [ ] Leo Abse (1917–2008): MP and reformer
+- [ ] Rhys Hopkin Morris (1888–1956): MP and BBC Wales director
+- [ ] D. J. Davies (1893–1956): economist
+- [ ] Olive Wheeler (1886–1963): educationist
+- [ ] Edith Picton-Turbervill (1872–1960): MP
+- [ ] Sir David Hughes Parry (1893–1973): lawyer
+- [ ] Lord Morris of Borth-y-Gest (1896–1979): judge
+- [ ] Lord Edmund-Davies (1906–1992): judge, Aberfan inquiry
+- [ ] J. R. Jones (1911–1970): philosopher
+- [ ] Hywel D. Lewis (1910–1992): philosopher
+- [ ] Rush Rhees (1905–1989): philosopher
+- [ ] D. Z. Phillips (1934–2006): philosopher
+- [ ] Herbert Luck North (1871–1941): architect
+- [ ] T. Alwyn Lloyd (1881–1960): architect
+- [ ] John Prichard (1817–1886): architect
+- [ ] Donald Houston (1923–1991): actor
+- [ ] Clifford Evans (1912–1985): actor
+- [ ] Ivor Emmanuel (1927–2007): singer and actor
+- [ ] Alun Williams (1920–1992): broadcaster
+- [ ] John Ormond (1923–1990): poet and film-maker
+- [ ] Leslie Norris (1921–2006): poet
+- [ ] Raymond Garlick (1926–2011): poet
+- [ ] Hilda Vaughan (1892–1985): novelist
+- [ ] Richard Hughes (1900–1976): novelist
+- [ ] Gwyn Jones (1907–1999): writer and translator of the Mabinogion
+- [ ] A. H. Dodd (1891–1975): historian
+- [ ] Kate Bosse-Griffiths (1910–1998): Egyptologist and writer
+- [ ] Gus Risman (1911–1994): rugby league player
+- [ ] Ken Jones (1921–2006): sprinter and rugby player
+- [ ] Jimmy Michael (1877–1904): cyclist
+- [ ] Cliff Jones (1914–1990): rugby player
+- [ ] Dai Astley (1909–1989): footballer

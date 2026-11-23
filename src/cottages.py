@@ -40,7 +40,7 @@ FIGS = {
 from cottages_en import P as _EN  # noqa: E402
 from cottages_cy import P as _CY  # noqa: E402
 
-STORY = dict(id="cottages", era="industrial", art="hare", mins=8, figs=FIGS,
+STORY = dict(id="cottages", era="industrial", art="hare", mins=10, figs=FIGS,
   people=["iorwerth-peate"],
   places=["stfagans"],
   events=[],
@@ -101,6 +101,15 @@ CITES = dict([
          "A dispersed pattern of several extant and derelict cottages, with the earthworks of former cottage sites, in the characteristic pattern of a ‘squatter settlement’ on moorland to the east of Frongoch lead mine; recorded during the Royal Commission’s aerial reconnaissance.",
          "Patrwm gwasgaredig o fythynnod, rhai’n sefyll a rhai’n adfeilion, ac olion hen fythynnod, ym mhatrwm nodweddiadol ‘anheddiad sgwatwyr’ ar y rhos i’r dwyrain o fwynglawdd plwm Frongoch; cofnodwyd o’r awyr gan y Comisiwn Brenhinol.",
          url="https://coflein.gov.uk/en/site/410446/", url_cy="https://coflein.gov.uk/cy/safle/410446/"),
+    _src("lr3-dwb-peate", "Dictionary of Welsh Biography", "Y Bywgraffiadur", "Peate, Iorwerth Cyfeiliog (1901–1982)",
+         "Dictionary of Welsh Biography", "Y Bywgraffiadur",
+         "Born 27 February 1901 at Glan-llyn, Llanbryn-Mair, son and grandson of carpenters; his The Welsh House (1940) was inspired by Åke Campbell’s work on Irish houses; Keeper-in-Charge and later Curator of St Fagans 1948–71, he chose the buildings to be re-erected on the model of Skansen and recorded craft terms and dialects.",
+         "Ganed 27 Chwefror 1901 yng Nglan-llyn, Llanbryn-Mair, yn fab ac yn ŵyr i seiri coed; ysbrydolwyd ei The Welsh House (1940) gan waith Åke Campbell ar dai Iwerddon; yn Geidwad ac wedyn yn Guradur Sain Ffagan 1948–71, dewisodd yr adeiladau i’w hailgodi ar batrwm Skansen a chofnododd eirfa crefftau a thafodieithoedd.",
+         url="https://biography.wales/article/s6-PEAT-CYF-1901"),
+    _src("lr3-stfagans-history", "St Fagans", "Sain Ffagan", "The history of St Fagans", *_MW,
+         "St Fagans opened on 1 July 1948 as the UK’s first national open-air museum, on a site given by the Earl of Plymouth, with £50,000 raised by the people of Wales; the first building re-erected was Stryt Lydan Barn (1951), then Esgair Moel (1951), Kennixton (1955), Penrhiw Chapel (1956) and Cilewent (1959); recording of the oral tradition began after an appeal in 1958.",
+         "Agorodd Sain Ffagan ar 1 Gorffennaf 1948 fel amgueddfa awyr agored genedlaethol gyntaf y DU, ar safle a roddwyd gan Iarll Plymouth, gyda £50,000 a gasglwyd gan bobl Cymru; yr adeilad cyntaf i’w ailgodi oedd Ysgubor Stryt Lydan (1951), yna Esgair Moel (1951), Kennixton (1955), Capel Penrhiw (1956) a Cilewent (1959); dechreuwyd cofnodi’r traddodiad llafar wedi apêl yn 1958.",
+         url="https://museum.wales/stfagans/stfagans-history/"),
 ])
 
 REFS = {

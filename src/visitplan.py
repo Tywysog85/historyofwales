@@ -476,6 +476,10 @@ def timeline(sites, route, start, t0=600, length="day"):
         t += d
         road += d
         mi += miles(k)
+        if lunch and t >= 690 and t + sites[j]["m"] > 810:   # a long visit across lunchtime: eat first (outside review, 20 Nov 2026)
+            rows.append(("lunch", t))
+            t += LUNCH
+            lunch = False
         rows.append(("stop", j, t, t + sites[j]["m"], d, miles(k)))
         t += sites[j]["m"]
         if lunch and t >= 735:
@@ -619,7 +623,7 @@ def area_cards(skip=None):
         if a[0] == skip:
             continue
         n = len(a[7].split())
-        out += (f'<a class="chap vp-area" href="visit-{a[0]}.html">{ban_pic(_area_pic(a))}<span class="span">{bi(f"From {a[3][0]} · {n} stops", f"O {a[3][1]} · {n} arhosfan")}</span>'
+        out += (f'<a class="chap vp-area" href="visit-{a[0]}.html" data-ll="{a[3][2]},{a[3][3]}">{ban_pic(_area_pic(a))}<span class="span">{bi(f"From {a[3][0]} · {n} stops", f"O {a[3][1]} · {n} arhosfan")}</span>'
                 f'<h3>{bi(a[1], a[2])}</h3><p>{bi(a[4], a[5])}</p></a>')
     return f'<div class="chapters vp-areas">{out}</div>'
 
@@ -641,7 +645,7 @@ def pages():
     out = {}
     crumbs = f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Map", "Map")}</a>'
     # the planner
-    kinds = "".join(f'<label class="vp-chip"><input type="checkbox" name="k" value="{i}" checked><span><svg aria-hidden="true"><use href="#i-{k[3]}"/></svg>{bi(k[1], k[2])}</span></label>'
+    kinds = "".join(f'<label class="vp-chip"><input type="checkbox" name="k" value="{i}"><span><svg aria-hidden="true"><use href="#i-{k[3]}"/></svg>{bi(k[1], k[2])}</span></label>'
                     for i, k in enumerate(KINDS))
     lens = "".join(f'<label class="vp-chip"><input type="radio" name="len" value="{k}"{" checked" if k == "day" else ""}><span>{bi(v[0], v[1])}</span></label>'
                    for k, v in LENGTHS.items())
@@ -651,9 +655,9 @@ def pages():
     form = (f'<form class="vp-form" id="vp-form" autocomplete="off"><div class="vp-from"><label for="vp-q">{bi("Where will you start?", "O ble byddwch chi’n cychwyn?")}</label>'
             f'<div class="vp-in"><input id="vp-q" name="from" list="vp-list" type="text" required placeholder="A town, or a historic place" data-ph-cy="Tref, neu le hanesyddol" data-ph-en="A town, or a historic place">'
             f'<button type="button" class="btn" id="vp-loc">{bi("Use my location", "Defnyddio fy lleoliad")}</button></div><datalist id="vp-list">{opts}</datalist>'
-            f'<p class="vp-err" id="vp-err" hidden></p></div>'
+            f'<p class="vp-err" id="vp-err" role="alert" hidden></p><p class="vp-geo" id="vp-geo" role="status" hidden></p></div>'
             f'<fieldset><legend>{bi("How long have you got?", "Faint o amser sydd gennych chi?")}</legend><div class="vp-chips">{lens}</div></fieldset>'
-            f'<fieldset><legend>{bi("What would you like to see?", "Beth hoffech chi ei weld?")}</legend><div class="vp-chips">{kinds}</div></fieldset>'
+            f'<fieldset><legend>{bi("What would you like to see?", "Beth hoffech chi ei weld?")}</legend><div class="vp-chips"><button type="button" class="vp-kall" aria-pressed="true">{bi("All", "Y cyfan")}</button>{kinds}</div></fieldset>'
             f'<div class="vp-opts"><label><input type="checkbox" name="free"> {bi("Free entry only", "Mynediad am ddim yn unig")}</label>'
             f'<label><input type="checkbox" name="out"> {bi("Include places you can only see from the road", "Cynnwys lleoedd y gallwch eu gweld o’r ffordd yn unig")}</label>'
             f'<label>{bi("Set off at", "Cychwyn am")} <select name="t">{times}</select></label></div>'
@@ -661,8 +665,8 @@ def pages():
             f'<noscript><p class="muted">{bi("The planner needs JavaScript. The ready-made days below work without it.", "Mae angen JavaScript ar y cynlluniwr. Mae’r diwrnodau parod isod yn gweithio hebddo.")}</p></noscript>'
             f'<div id="vp-out" class="vp-out" aria-live="polite"></div>')
     n_all = len(S)
-    intro = bi(f"Choose where you start and how long you have, and we will plan a day among {n_all} castles, courts, abbeys, tombs, Roman forts and museums you can visit: the best order, the drive between each, how long to spend, how you get in, and the official page for opening times. Print it, or open the route in your maps app.",
-               f"Dewiswch o ble rydych chi’n cychwyn a faint o amser sydd gennych, ac fe gynlluniwn ddiwrnod i chi ymhlith {n_all} o gestyll, llysoedd, abatai, beddrodau, caerau Rhufeinig ac amgueddfeydd y gallwch ymweld â nhw: y drefn orau, y daith rhwng pob un, faint o amser i’w dreulio, sut i fynd i mewn, a’r dudalen swyddogol am amseroedd agor. Argraffwch ef, neu agorwch y daith yn eich ap mapiau.")
+    intro = bi(f"Choose where you start and how long you have, and I will plan a day among {n_all} castles, courts, abbeys, tombs, Roman forts and museums you can visit: the best order, the drive between each, how long to spend, how you get in, and the official page for opening times. Print it, or open the route in your maps app.",
+               f"Dewiswch o ble rydych chi’n cychwyn a faint o amser sydd gennych, ac fe gynllunia i ddiwrnod i chi ymhlith {n_all} o gestyll, llysoedd, abatai, beddrodau, caerau Rhufeinig ac amgueddfeydd y gallwch ymweld â nhw: y drefn orau, y daith rhwng pob un, faint o amser i’w dreulio, sut i fynd i mewn, a’r dudalen swyddogol am amseroedd agor. Argraffwch ef, neu agorwch y daith yn eich ap mapiau.")
     main = (hero("medieval", crumbs, "castle", "Plan a visit", "Cynllunio ymweliad", "Plan a day out", "Cynlluniwch ddiwrnod allan",
                  "A day among the castles, courts and holy places of Wales, planned for you.", "Diwrnod ymhlith cestyll, llysoedd a mannau sanctaidd Cymru, wedi’i gynllunio i chi.", art="castle")
             + section(f'<h2 class="vh">{bi("Plan your day", "Cynlluniwch eich diwrnod")}</h2><p class="lede vp-intro">{intro}</p>{form}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
@@ -716,7 +720,12 @@ CSS = """
 .vp-in input { flex: 1 1 16rem; min-width: 0; font: inherit; font-size: 1.05rem; padding: .7rem .9rem; border-radius: 10px; border: 1px solid var(--line); background: var(--night); color: var(--ink) }
 .vp-in input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
 .vp-err { color: #f2a19b; margin: .5rem 0 0 }
+.vp-geo { color: var(--muted); margin: .5rem 0 0 }
 .vp-chips { display: flex; flex-wrap: wrap; gap: .5rem }
+.vp-kall { flex: none; min-height: 44px; padding: .45rem 1.1rem; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); font: inherit; font-size: .95rem; cursor: pointer }
+.vp-kall[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--night) }
+.vp-kall:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+.vp-far { color: var(--gold) }
 .vp-chip { position: relative; cursor: pointer }
 .vp-chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer }
 .vp-chip > span { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .45rem .95rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: .95rem; transition: background-color .2s, color .2s, border-color .2s }

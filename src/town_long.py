@@ -44,7 +44,7 @@ for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_
 
 # three-minute top-ups (Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"): town_more_3min*.py
 # hold ADD["town-<slug>"] = dict(en=[...], cy=[...]) in the long-read format, added to the end of that town's story.
-for _m in ("town_more_3min", "town_more_3min_b", "town_more_3min_c", "town_more_3min_d", "town_more_3min_e", "town_more_3min_f"):
+for _m in ("town_more_3min", "town_more_3min_b", "town_more_3min_c", "town_more_3min_d", "town_more_3min_e", "town_more_3min_f", "town_more_5min"):
     try:
         _mod = __import__(_m)
     except ModuleNotFoundError as _err:
@@ -58,6 +58,10 @@ for _m in ("town_more_3min", "town_more_3min_b", "town_more_3min_c", "town_more_
     for _k, _v in getattr(_mod, "CITES", {}).items():
         assert _k not in CITES, f"{_m}: source key {_k} used twice"
         CITES[_k] = _v
+
+# five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added to the end of the town's story
+import five as _five  # noqa: E402
+_five.append(LONG, "town", "src/town_long.py")
 
 # the photo at the top of each town page, picked from Wikimedia Commons (src/town_pics.py)
 import town_pics as _TP  # noqa: E402
