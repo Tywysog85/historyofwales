@@ -102,6 +102,9 @@ MORE_PLACES = [
  _p("montgomery-castle", "Montgomery Castle", "Castell Trefaldwyn", "medieval", 52.5630, -3.1502, "1223", "castle", "Montgomery_Castle",
     "Henry III’s castle on its rock above the Severn: attacked by Llywelyn the Great in 1228 and 1231, the place where a king of England recognised Llywelyn ap Gruffudd as Prince of Wales in 1267, the Herberts’ home, and the field of the battle of 1644.",
     "Castell Harri III ar ei graig uwchben Hafren: ymosododd Llywelyn Fawr arno yn 1228 ac 1231, yma y cydnabu brenin Lloegr Lywelyn ap Gruffudd yn Dywysog Cymru yn 1267, cartref teulu Herbert, a maes brwydr 1644."),
+ _p("flint-castle", "Flint Castle", "Castell y Fflint", "medieval", 53.2503, -3.1297, "1277", "castle", "Flint_Castle",
+    "Edward I’s first castle of the war of 1277, on its rock by the Dee estuary, with its great tower standing apart in its own moat: attacked in Dafydd ap Gruffudd’s rising of 1282, the place where Richard II was taken in 1399, and slighted after the Civil War.",
+    "Castell cyntaf Edward I yn rhyfel 1277, ar ei graig ger aber Dyfrdwy, a’i dŵr mawr yn sefyll ar wahân yn ei ffos ei hun: ymosodwyd arno yng ngwrthryfel Dafydd ap Gruffudd yn 1282, yma y daliwyd Rhisiart II yn 1399, a’i ddatgymalu wedi’r Rhyfel Cartref."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)

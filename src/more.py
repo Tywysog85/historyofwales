@@ -267,6 +267,9 @@ EVENTS_MORE = [
  ("medieval",1257,0,1282,"","Gruffudd ap Madog and Powys Fadog","Gruffudd ap Madog a Phowys Fadog",
   "Gruffudd ap Madog, lord of Dinas Brân, joins Llywelyn ap Gruffudd in 1257 and stands by him until 1269; in 1277 the castle’s Welsh garrison burns it rather than yield, and in 1282 it falls to the Earl of Surrey.",
   "Mae Gruffudd ap Madog, arglwydd Dinas Brân, yn ymuno â Llywelyn ap Gruffudd yn 1257 ac yn sefyll gydag ef hyd 1269; yn 1277 mae garsiwn Cymreig y castell yn ei losgi yn hytrach na’i ildio, ac yn 1282 mae’n syrthio i Iarll Surrey.",0,"dinasbran",""),
+ ("medieval",1399,0,0,"","Richard II at Flint","Rhisiart II yn y Fflint",
+  "In August 1399 Richard II, come back from Ireland and led out of Conwy, meets Henry Bolingbroke at Flint Castle and gives himself up; a year later Owain Glyndŵr’s men attack Flint in his first rising.",
+  "Ym mis Awst 1399 mae Rhisiart II, wedi dychwelyd o Iwerddon a’i arwain allan o Gonwy, yn cwrdd â Harri Bolingbroke yng Nghastell y Fflint ac yn ildio; flwyddyn yn ddiweddarach mae gwŷr Owain Glyndŵr yn ymosod ar y Fflint yn ei wrthryfel cyntaf.",0,"flint-castle",""),
 ]
 
 # (slug, era, dates, nameEn, nameCy, epiEn, epiCy, bioEn, bioCy, wikiTitle, after_slug, moreEn, moreCy)
