@@ -1913,6 +1913,13 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
             out += f'<h2 id="{h}">{e(a[3:])}<a class="h-link" href="#{h}" aria-label="{lab}" title="{lab}">#</a></h2>'
         elif a.startswith("## "):
             out += f"<h2>{e(a[3:])}</h2>"
+        elif a.startswith("### "):  # a smaller heading inside a section, "### Heading {#anchor}": a deep link, not in the contents list
+            t, _, hid = a[4:].partition(" {#")
+            hid = hid.rstrip("}").strip()
+            out += f'<h3 id="{e(hid)}">{e(t)}</h3>' if hid else f"<h3>{e(t)}</h3>"
+        elif a.startswith("-> "):  # a link line, "-> page.html#anchor | words": one button in the text
+            h, _, t = a[3:].partition(" | ")
+            out += f'<p class="l-links"><a class="btn" href="{e(h.strip())}">{e(t.strip())} →</a></p>'
         elif a.startswith("> "):
             q, _, c = a[2:].partition(" | ")
             out += f'<blockquote class="pq"><p>{e(q)}</p>' + (f"<cite>{e(c)}</cite>" if c else "") + "</blockquote>"
