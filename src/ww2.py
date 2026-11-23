@@ -89,6 +89,18 @@ FIGS = {
     "cassino": _f("Monte Cassino bombing.jpg", "Imperial War Museum", _PD,
                   "The town of Cassino under smoke during the bombardment of 15 March 1944",
                   "Tref Cassino dan fwg yn ystod y bomio ar 15 Mawrth 1944", 1261, 888),
+    "cassinocem": _f("Monte Cassino Commonwealth Cemetery.jpg", "Farawayman", ("CC BY 2.0", _C + "by/2.0"),
+                     "The Cassino War Cemetery, where many of the 3rd Welsh Guards lie, with the mountains of Monte Cassino behind",
+                     "Mynwent Ryfel Cassino, lle mae llawer o 3ydd Bataliwn y Gwarchodlu Cymreig yn gorwedd, â mynyddoedd Monte Cassino y tu ôl", 3648, 2736),
+    "cassinoruins": _f("Infantry of the East Surrey Regiment enter the ruins of Cassino, Italy, 18 May 1944. NA14989.jpg", "Sgt Bowman, No 2 Army Film and Photographic Unit", _PD,
+                       "British infantry enter the ruins of the town of Cassino on 18 May 1944, the day it fell",
+                       "Milwyr traed Prydain yn mynd i mewn i adfeilion tref Cassino ar 18 Mai 1944, y diwrnod y syrthiodd", 800, 798),
+    "cassinoflags": _f("Flagi polska i brytyjska na ruinach klasztoru na Monte Cassino NAC 24-452-15.jpg", "Narodowe Archiwum Cyfrowe (National Digital Archives, Poland)", _PD,
+                       "The Polish and British flags over the ruins of the monastery of Monte Cassino, May 1944",
+                       "Baneri Gwlad Pwyl a Phrydain dros adfeilion mynachlog Monte Cassino, Mai 1944", 3500, 2403),
+    "penrhos": _f("Polskie Osiedle Penrhos Polish Home - geograph.org.uk - 356831.jpg", "Alan Fryer", _SA2,
+                  "The sign of the Polish village at Penrhos, near Pwllheli, founded in 1949",
+                  "Arwydd y pentref Pwylaidd ym Mhenrhos, ger Pwllheli, a sefydlwyd yn 1949", 640, 428),
     "memorial": _f("Welsh National War Memorial, May 2023.jpg", "Dominic Nelson", _SA4,
                    "The Welsh National War Memorial in Cathays Park, Cardiff",
                    "Cofeb Ryfel Genedlaethol Cymru ym Mharc Cathays, Caerdydd", 1280, 853),
@@ -99,7 +111,7 @@ BLITZ_TOP = FIGS["swansea"][0]
 HOME_TOP = FIGS["evacuees"][0]
 DDAY_TOP = FIGS["tasker"][0]
 RESEARCH_TOP = FIGS["memorial"][0]
-CASSINO_TOP = FIGS["cassino"][0]
+CASSINO_TOP = FIGS["cassinocem"][0]
 
 _LINKS_WAR = [
     ("event-the-evacuees-arrive.html", "The evacuees arrive, 1939", "Y faciwîs yn cyrraedd, 1939"),
