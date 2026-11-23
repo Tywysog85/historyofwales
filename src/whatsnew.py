@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The Welsh overseas: Y Cymry tramor", "Y Cymry tramor",
+     "A new page on the Welsh who crossed the oceans, with five full lives from Y Wladfa: Michael D. Jones who dreamed it, Lewis Jones who founded Trelew, Edwyn Cynrig Roberts who flew the Red Dragon on the shore, Rachel Jenkins who saw how to bring the water, and Love Jones-Parry who gave Porth Madryn its name; plus thirteen new dates on the timeline.",
+     "Tudalen newydd ar y Cymry a groesodd y moroedd, gyda phum bywyd llawn o’r Wladfa: Michael D. Jones a’i breuddwydiodd, Lewis Jones a sefydlodd Drelew, Edwyn Cynrig Roberts a chwifiodd y Ddraig Goch ar y traeth, Rachel Jenkins a welodd sut i ddod â’r dŵr, a Love Jones-Parry a roddodd ei enw i Borth Madryn; a thri ar ddeg o ddyddiadau newydd ar y llinell amser.",
+     "welsh-overseas.html"),
     ("2026-11-23", "Owain Glyndŵr’s War of Independence, and the Pennal Letter", "Rhyfel Annibyniaeth Owain Glyndŵr, a Llythyr Pennal",
      "Two new long reads: the whole story of Owain’s war from Glyndyfrdwy to the prince in the mountains, with the parliaments, the French alliance and the Tripartite Indenture, and the Pennal Letter of 1406 article by article, with its archbishop at St Davids, its Welsh-speaking clergy and its two universities.",
      "Dwy erthygl newydd: holl hanes rhyfel Owain o Lyndyfrdwy hyd at y tywysog yn y mynyddoedd, gyda’r seneddau, y cynghrair â Ffrainc a’r Cytundeb Tridarn, a Llythyr Pennal 1406 fesul erthygl, gyda’i archesgob yn Nhyddewi, ei glerigwyr Cymraeg a’i ddwy brifysgol.",

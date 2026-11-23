@@ -127,6 +127,10 @@ PAGE = {
     "story-coal.html": "g:place-blaenavon",
     "story-protest.html": "g:place-westgate",
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
+    "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
+    "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
+    "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
+    "person-love-jones-parry.html": "c:Vista de Gaiman.JPG",  # until the PC keeps his portrait (photos2.py); then take this out
     "story-arthur.html": "g:person-arthur",
     "story-glyndwr.html": "g:trea-pennal-letter",
     "story-longbow.html": "c:Longbowmen.jpg",

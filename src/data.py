@@ -675,6 +675,10 @@ EVENTS = sorted(EVENTS + _E2, key=lambda ev: ev[1])
 from brutus import EVENTS as _BRE
 EVENTS = sorted(EVENTS + _BRE, key=lambda ev: ev[1])
 
+# ---------- The Welsh overseas: dated moments of Y Wladfa (src/overseas.py) ----------
+from overseas import EVENTS as _OVE
+EVENTS = sorted(EVENTS + _OVE, key=lambda ev: ev[1])
+
 # ---------- Prince Madog's voyage and the Welsh Indians (src/madog.py) ----------
 from madog import EVENTS as _MDE
 EVENTS = sorted(EVENTS + _MDE, key=lambda ev: ev[1])

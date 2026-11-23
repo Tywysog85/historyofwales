@@ -43,9 +43,18 @@ SET_OF = [("Wales’s wins over the All Blacks", "Buddugoliaethau Cymru dros y C
            ["Wales beat the All Blacks", "Wales beat the All Blacks, 1953", "Wales beat the All Blacks, 2026"])]
 
 
+# A dated moment that is told in full on a bigger event page has no short page of its own: its link opens that page
+# (Ifan, 21 November 2026: every new page at least ten minutes). Title -> the slug of the page that tells it.
+from overseas import FOLD as _OV_FOLD  # the dates of Y Wladfa (src/overseas.py) -> the Y Wladfa story
+FOLD = dict(_OV_FOLD)
+
+
 def _make_slugs():
     seen, out = set(), []
     for ev in D.EVENTS:
+        if ev[5] in FOLD:
+            out.append(FOLD[ev[5]])
+            continue
         if ev[5] in KEEP_SLUG:
             seen.add(KEEP_SLUG[ev[5]])
             out.append(KEEP_SLUG[ev[5]])
@@ -226,12 +235,12 @@ def event_page(i, ev):
 
 
 def pages():
-    return {f"event-{SLUG[i]}.html": event_page(i, ev) for i, ev in enumerate(D.EVENTS)}
+    return {f"event-{SLUG[i]}.html": event_page(i, ev) for i, ev in enumerate(D.EVENTS) if ev[5] not in FOLD}
 
 
 def search_items():
     yl = g["year_label"]
-    return [dict(k="event", t=ev[5], c=ev[6], u=f"event-{SLUG[i]}.html", y=[yl(ev), yl(ev, True)], b=[ev[7], ev[8]], e=ev[0]) for i, ev in enumerate(D.EVENTS)]
+    return [dict(k="event", t=ev[5], c=ev[6], u=f"event-{SLUG[i]}.html", y=[yl(ev), yl(ev, True)], b=[ev[7], ev[8]], e=ev[0]) for i, ev in enumerate(D.EVENTS) if ev[5] not in FOLD]
 
 
 CSS = """

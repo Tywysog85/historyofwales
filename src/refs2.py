@@ -383,6 +383,7 @@ PAGES = {
                    REFS["world"]["items"][0], YLF.WALES_SEA, ENCYC),
 }
 PAGES["topic-law"] = PAGES["laws"]
+PAGES["welsh-overseas"] = dict(REFS["world"], dwb=["michael-d-jones", "lewis-jones-patagonia", "edwyn-cynrig-roberts"])  # the Welsh overseas landing page (src/overseas.py)
 PAGES["trail-song"] = PAGES["topic-music"]
 PAGES["trail-women"] = PAGES["topic-women"]
 

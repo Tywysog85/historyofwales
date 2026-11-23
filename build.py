@@ -6183,6 +6183,9 @@ style += NOT_FOUND_CSS
 style += TOWNP.CSS
 EP.setup(globals())
 style += EP.CSS
+import overseas as OV  # noqa: E402  (the Welsh overseas landing page, src/overseas.py)
+OV.setup(globals())
+style += OV.CSS
 import battlepages as BP  # noqa: E402  (a page for every battle: battle-<slug>.html, src/battlepages.py, src/battle_long_*.py)
 BP.setup(globals())
 import library as LIB  # noqa: E402  (the old books printed in full: library.html, library-<book>.html, library-<book>-<part>.html)
@@ -6311,6 +6314,7 @@ def main():
     pages["then-and-now.html"] = then_and_now_page()
     pages["play.html"] = play_index()
     pages["courts.html"] = courts_page()  # every court in 3D on one page
+    pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["journey.html"] = journey_page()
     pages["onthisday.html"] = onthisday_page()
     pages["today.html"] = today_page()
