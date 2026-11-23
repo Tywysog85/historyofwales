@@ -1386,6 +1386,7 @@ LONG["The siege of Harlech"] = dict(
         "## A castle of sieges",
         "Harlech had held out against Madog ap Llywelyn, fed by sea up the Way from the Sea, and it had been Owain Glyndŵr’s court and capital. Its stand in the Wars of the Roses became the one the song remembers.[[cite:g20-cadw-harlech-visit,g05-cadw-harlech,g31-cadw-harlech-roses]]",
         "!! shore",
+        "-> battle-the-long-siege-of-harlech.html | The long siege of Harlech, 1461–1468: the full story",
     ],
     cy=[
         "Yn Rhyfeloedd y Rhosynnau, daliwyd castell Harlech dros Lancaster gan y Cymry, dan arweiniad Dafydd ab Ieuan ab Einion, a daliodd allan am flynyddoedd.[[cite:g31-cadw-harlech-roses,g20-bradley-1404,gl-herbert-dwb]]",
@@ -1400,6 +1401,7 @@ LONG["The siege of Harlech"] = dict(
         "## Castell y gwarchaeau",
         "Roedd Harlech wedi dal allan yn erbyn Madog ap Llywelyn, gan gael bwyd o’r môr i fyny’r Ffordd o’r Môr, a bu’n llys ac yn brifddinas i Owain Glyndŵr. Ei safiad yn Rhyfeloedd y Rhosynnau yw’r un a gofia’r gân.[[cite:g20-cadw-harlech-visit,g05-cadw-harlech,g31-cadw-harlech-roses]]",
         "!! shore",
+        "-> battle-the-long-siege-of-harlech.html | Gwarchae hir Harlech, 1461–1468: yr hanes llawn",
     ],
     refs=[CADW, GLANMOR, JOHN_DAVIES],
 )

@@ -47,25 +47,6 @@ GROW["caernarfon"] = dict(en=[
     "Daeth yr Eisteddfod Genedlaethol i Gaernarfon wyth gwaith ers 1880, yn 1880, 1886, 1894, 1906, 1921, 1935, 1959 a 1979. Mae Galeri, ar Ddoc Fictoria, yn dod â sinema, theatr, cerddoriaeth ac arddangosfeydd i lan y dŵr, ac ymhlith pobl y dref ei hun roedd Lewis Jones, a aned yma, un o arweinwyr y Wladfa ym Mhatagonia.[[cite:g24-eisteddfod-places,g23-galeri,pi-ljp-dwb]]",
 ])
 
-GROW["harlech"] = dict(en=[
-    "## The college of second chance",
-    "From 1927 to 2017 the town was home to Coleg Harlech, founded by Thomas Jones, a residential college for adults known as the college of the second chance, free to the men and women who came to study here later in life.[[cite:g72-planet-colegharlech]]",
-    "## The steepest street",
-    "Ffordd Pen Llech, climbing from the old shore to the town, is one of the steepest streets anywhere. In July 2019 Guinness World Records measured it at 37.45 per cent and named it the steepest street in the world, taking the title from Baldwin Street in Dunedin, New Zealand. Eight months later Guinness changed its rules, measuring from the middle of the road rather than its sides, and the title went back to Dunedin.[[cite:g72-bbc-penllech,g72-guardian-penllech]]",
-    "## Between the dunes and the hills",
-    "Below the castle crag the dunes stretch far out to the distant sea. In the sands lies a piece of the Second World War: a Lockheed P-38 Lightning fighter, flying from Llanbedr, crash-landed here in September 1942, and its pilot walked away unhurt. Buried about two metres down, it has come to light three times, and in 2019 Cadw made it the first military aircraft crash site in the United Kingdom to be protected by law for its history.[[cite:g72-cadw-p38]]",
-    "## People of Harlech",
-    "Just outside the town stands Erinfa, the holiday home of the poet Alfred Perceval Graves, who retired there in 1919 and died there in 1931; his son, the poet and novelist Robert Graves, spent time there, above all as a child.[[cite:g72-coflein-erinfa]]",
-], cy=[
-    "## Coleg yr ail gyfle",
-    "O 1927 hyd 2017 roedd Coleg Harlech yn y dref, a sefydlwyd gan Thomas Jones, coleg preswyl i oedolion a adwaenid fel coleg yr ail gyfle, am ddim i’r dynion a’r merched a ddeuai yma i astudio’n hwyrach yn eu bywydau.[[cite:g72-planet-colegharlech]]",
-    "## Y stryd serthaf",
-    "Mae Ffordd Pen Llech, sy’n dringo o’r hen draeth i’r dref, yn un o’r strydoedd serthaf yn unman. Ym mis Gorffennaf 2019 mesurodd Guinness World Records hi’n 37.45 y cant a’i henwi’n stryd serthaf y byd, gan gipio’r teitl oddi ar Baldwin Street yn Dunedin, Seland Newydd. Wyth mis yn ddiweddarach newidiodd Guinness ei reolau, gan fesur o ganol y ffordd yn hytrach na’i hochrau, ac aeth y teitl yn ôl i Dunedin.[[cite:g72-bbc-penllech,g72-guardian-penllech]]",
-    "## Rhwng y twyni a’r bryniau",
-    "Islaw craig y castell mae’r twyni’n ymestyn ymhell at y môr pell. Yn y tywod gorwedd darn o’r Ail Ryfel Byd: glaniodd awyren ymladd Lockheed P-38 Lightning, a oedd yn hedfan o Lanbedr, yn ddamweiniol yma ym Medi 1942, a cherddodd ei pheilot i ffwrdd yn ddianaf. Wedi’i chladdu tua dau fetr i lawr, mae wedi dod i’r golwg deirgwaith, ac yn 2019 gwnaeth Cadw hi’r safle cyntaf yn y Deyrnas Unedig i awyren filwrol a gwympodd gael ei warchod gan y gyfraith am ei hanes.[[cite:g72-cadw-p38]]",
-    "## Pobl Harlech",
-    "Ychydig y tu allan i’r dref saif Erinfa, cartref gwyliau’r bardd Alfred Perceval Graves, a ymddeolodd yno yn 1919 ac a fu farw yno yn 1931; treuliodd ei fab, y bardd a’r nofelydd Robert Graves, amser yno, yn enwedig yn blentyn.[[cite:g72-coflein-erinfa]]",
-])
 
 GROW["machynlleth"] = dict(en=[
     "## Victory at Hyddgen",
