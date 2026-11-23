@@ -86,6 +86,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### Deep-link sub-headings and link buttons in long text (23 November 2026)
 `prose()` (build.py) now takes `"### Heading {#anchor}"` (an h3 with a fixed id, same id in EN and CY, not in "On this page") and `"-> page.html#anchor | words"` (one link button inside the text). listen.py skips the link lines. Used for the Newport Rising "What the records tell us" section and its cross-links from A nation of protest and the Westgate. Hansard 1839 is at api.parliament.uk/historic-hansard (take slugs from the sitting index); Gwent Archives' Chartist guide PDF and People's Collection Wales "Newport Chartists vol./p." pages hold the trial papers.
 
+### A printable form inside a long read; sites that block robots; phone overflow (23 November 2026)
+- Ready-made HTML at `!! key` in a long read: set `x["figs"]["key"]` in `story_page()` (build.py), never in FIGS (pictures.py expects tuples). Print button: `data-print="1"`; `break-before: page` in `@media print` puts it on its own sheet (peace petition record, src/peace.py).
+- library.wales and peacepetition.library.wales give 403 to curl: confirm their help text from search-result snippets, and say so in the source file's notes.
+- Long reads wider than a phone: `.prose` grid needs `grid-template-columns: minmax(0, 1fr)`, and long source chips wrap on phones (`.cite` in src/cites.py).
+
 ### Home hero and words band tidy (23 November 2026)
 The words band is MARQ in build.py (one row now; the gold MARQ2 row is gone): six Menu headings, each with a picture class `.mq-<key>` in v6.css that reuses a `src/static/mq/*.webp`. Hero gap under "Cymru" and intro size are the last block of v6.css. To check CSS only, append the changed rules to `_site/site.css` and screenshot, no rebuild.
 
