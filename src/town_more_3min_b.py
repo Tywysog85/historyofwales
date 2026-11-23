@@ -274,29 +274,6 @@ _morgan("t3b-morgan-burry",
         "Burry Port adjoins the ancient village of Pembre, or Pen-bre, from pen, head, and bre, hill; the seaport is at the entrance of the river Burry, and the name Burry has been read in several ways, among them from burgh, a hill.",
         "Mae Porth Tywyn wrth ymyl hen bentref Pembre, o pen a bre, bryn; mae’r porthladd wrth fynedfa afon Burry, a darllenwyd yr enw Burry mewn sawl ffordd, yn eu plith o burgh, bryn.")
 
-ADD["town-burry-port"] = dict(en=[
-    "## Pen-bre",
-    "Burry Port grew up beside the old village of Pembrey, Pen-bre, from pen, head, and bre, hill. Until the harbour was built the people of the district lived around Pembrey, and the town by the sea did not yet exist.[[cite:t3b-morgan-burry,g03-pbp-harbour]]",
-    "## Building the harbour",
-    "The harbour company had the backing of the Pemberton family and the advice of Captain John Wedge, a well-known seaman of the district. Its stone came from the quarry at Cwm Capel, known locally as Cwar Mac after the engineer William McKiernon, first by horse and cart and then by a tramroad still called the Tramway. When the first walls gave way, the canal engineer James Green drew new plans, and the east dock, a floating dock where larger ships could stay afloat at low tide, was finished by 1840.[[cite:g03-pbp-harbour]]",
-    "## Ships of the port",
-    "From 1897 tinplate went out with the coal, and copper and lead ore and pit-wood came in. Local firms gave their ships Welsh names, the Pembrey, the Pemscoe, Afon Gwili and Afon Dyfi, and sailed them to France, Spain and Ireland.[[cite:g03-pbp-harbour]]",
-    "## A night at the Ashburnham",
-    "Bad weather kept Amelia Earhart and her crew at Burry Port for the night, at the Ashburnham Hotel. Sir Arthur Whitten Brown, the first man to fly the Atlantic, came from Swansea to greet her but could not get through the crowds. Next morning she told the Llanelli Mercury that on the whole flight she had eaten only two oranges and six malted milk tablets, and she said: ‘How lovely your country is … To think that 48 hours ago I was in America and now I am in Wales!’[[cite:g03-bbc-earhart]]",
-    "## Zinc",
-    "In 1922 Fricker’s Metal Company bought the old copper works to make zinc oxide, about 2,000 tons a year in the 1920s. The works made zinc oxide of the highest grade, and it outlived many larger works elsewhere.[[cite:g03-pbp-copper]]",
-], cy=[
-    "## Pen-bre",
-    "Tyfodd Porth Tywyn wrth ymyl hen bentref Pen-bre, o pen a bre, bryn. Hyd nes codi’r harbwr, o gwmpas Pen-bre y trigai pobl yr ardal, ac nid oedd y dref ger y môr yn bod eto.[[cite:t3b-morgan-burry,g03-pbp-harbour]]",
-    "## Codi’r harbwr",
-    "Roedd gan gwmni’r harbwr gefnogaeth teulu Pemberton a chyngor Capten John Wedge, morwr adnabyddus yn yr ardal. Daeth ei gerrig o’r chwarel yng Nghwm Capel, a elwir yn lleol yn Gwar Mac ar ôl y peiriannydd William McKiernon, yn gyntaf mewn ceffyl a chert ac yna ar dramffordd a elwir y Tramway o hyd. Pan roddodd y waliau cyntaf, lluniodd y peiriannydd camlesi James Green gynlluniau newydd, a gorffennwyd y doc dwyreiniol, doc arnofio lle gallai llongau mwy aros ar y dŵr pan fo’r llanw allan, erbyn 1840.[[cite:g03-pbp-harbour]]",
-    "## Llongau’r porthladd",
-    "O 1897 âi tunplat allan gyda’r glo, a deuai mwyn copr a phlwm a choed pwll i mewn. Rhoddai cwmnïau lleol enwau Cymreig i’w llongau, y Pembrey, y Pemscoe, Afon Gwili ac Afon Dyfi, a’u hwylio i Ffrainc, Sbaen ac Iwerddon.[[cite:g03-pbp-harbour]]",
-    "## Noson yn yr Ashburnham",
-    "Cadwodd tywydd garw Amelia Earhart a’i chriw ym Mhorth Tywyn dros nos, yng Ngwesty’r Ashburnham. Daeth Syr Arthur Whitten Brown, y dyn cyntaf i hedfan dros yr Iwerydd, o Abertawe i’w chyfarch ond methodd fynd drwy’r tyrfaoedd. Fore trannoeth dywedodd wrth y Llanelli Mercury mai dim ond dwy oren a chwe thabled llaeth brag a fwytaodd ar yr holl hedfan, a dywedodd: ‘Mor hyfryd yw eich gwlad … Meddyliwch, 48 awr yn ôl roeddwn yn America a nawr rwyf yng Nghymru!’[[cite:g03-bbc-earhart]]",
-    "## Sinc",
-    "Yn 1922 prynodd Fricker’s Metal Company yr hen waith copr i wneud sinc ocsid, tua 2,000 tunnell y flwyddyn yn y 1920au. Gwnâi’r gwaith sinc ocsid o’r radd uchaf, a goroesodd lawer o weithfeydd mwy mewn mannau eraill.[[cite:g03-pbp-copper]]",
-])
 
 # ---------------------------------------------------------------- Llandysul
 _morgan("t3b-morgan-llandysul",
@@ -585,25 +562,6 @@ CITES["t3b-gerald-gwrthrynion"] = dict(short=("Gerald of Wales, Itinerary, I.1",
           "Yng ngwlad Gwrthrynion, yn eglwys Sant Garmon, mae ffon Sant Curig wedi’i gorchuddio ag aur ac arian ac ar ffurf croes ar ei phen, a brofwyd yn iacháu chwyddiadau i’r rhai a ddôi ati gydag offrwm o geiniog; mae nodiadau Hoare yn gosod yr eglwys, Sain Harmon, dair neu bedair milltir o Raeadr ar y ffordd i Lanidloes, ac yn dweud mai Einion ap Rhys, mab-yng-nghyfraith y tywysog, a ddaliai Wrthrynion, lle cododd y Tywysog Rhys ei gastell yn Rhaeadr, yn 1174."),
     url="https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt", lang="en")
 
-ADD["town-rhayader"] = dict(en=[
-    "## Rhaeadr Gwy",
-    "The town is named after the rhaeadr, the waterfall, beside it, and called Rhaeadr Gwy because it stands on the eastern bank of the Wye. The word may share its root with rhedeg, to run, or come from a word for roaring, after the din of the falling water.[[cite:t3b-morgan-rhayader]]",
-    "## The castle of Gwrthrynion",
-    "Rhayader lay in the old land of Gwrthrynion, and its castle was the chief stronghold there, perhaps the only one. It stood above crags over the river, guarded on its other sides by a great ditch cut in the rock, up to ten metres wide and at least four deep. The borough grew up around it, probably in the 1300s.[[cite:g02-coflein-rhayadercastle]] In 1174 Gwrthrynion was held by Einion ap Rhys, son-in-law of the Lord Rhys.[[cite:t3b-gerald-gwrthrynion]]",
-    "## The staff of St Curig",
-    "In the church of St Harmon, three or four miles from the town, Gerald of Wales saw in 1188 the staff of St Curig, covered all over with gold and silver and shaped like a cross at the top. People with swollen glands came to it with an offering of a penny and were made well. Gerald tells of one who gave only a halfpenny and was only half cured, until he gave the other halfpenny too.[[cite:t3b-gerald-gwrthrynion]]",
-    "## The judge’s murder",
-    "In the 1530s the Court of Great Sessions for Radnorshire was meant to sit at Rhayader, but after one of the judges was murdered in the town it was moved, and from 1542 the judges sat at Presteigne instead.[[cite:g26-judgeslodging]]",
-], cy=[
-    "## Rhaeadr Gwy",
-    "Enwyd y dref ar ôl y rhaeadr ddŵr yn ei hymyl, a’i galw’n Rhaeadr Gwy am ei bod ar lan ddwyreiniol Gwy. Efallai fod y gair yn rhannu gwreiddyn â rhedeg, neu’n dod o air am ruo, o dwrw’r dŵr yn disgyn.[[cite:t3b-morgan-rhayader]]",
-    "## Castell Gwrthrynion",
-    "Roedd Rhaeadr yn hen wlad Gwrthrynion, a’i chastell oedd prif amddiffynfa’r wlad honno, efallai’r unig un. Safai uwchlaw clogwyni dros yr afon, a ffos fawr wedi’i thorri yn y graig, hyd at ddeg metr o led ac o leiaf bedwar o ddyfnder, yn ei warchod ar ei ochrau eraill. Tyfodd y fwrdeistref o’i gwmpas, yn y 1300au yn ôl pob tebyg.[[cite:g02-coflein-rhayadercastle]] Yn 1174 Einion ap Rhys, mab-yng-nghyfraith yr Arglwydd Rhys, a ddaliai Wrthrynion.[[cite:t3b-gerald-gwrthrynion]]",
-    "## Ffon Sant Curig",
-    "Yn eglwys Sain Harmon, dair neu bedair milltir o’r dref, gwelodd Gerallt Gymro yn 1188 ffon Sant Curig, wedi’i gorchuddio drosti ag aur ac arian ac ar ffurf croes ar ei phen. Deuai pobl â chwarennau chwyddedig ati gydag offrwm o geiniog a chael eu gwella. Mae Gerallt yn sôn am un a roddodd ddim ond dimai ac a iachawyd ddim ond i hanner, nes iddo roi’r ddimai arall hefyd.[[cite:t3b-gerald-gwrthrynion]]",
-    "## Llofruddio’r barnwr",
-    "Yn y 1530au roedd Llys y Sesiwn Fawr dros sir Faesyfed i fod i eistedd yn Rhaeadr, ond wedi i un o’r barnwyr gael ei lofruddio yn y dref fe’i symudwyd, ac o 1542 ymlaen yn Llanandras yr eisteddai’r barnwyr.[[cite:g26-judgeslodging]]",
-])
 
 # ---------------------------------------------------------------- Aberaeron
 _morgan("t3b-morgan-aberaeron",
