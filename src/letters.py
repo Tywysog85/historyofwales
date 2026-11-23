@@ -62,7 +62,7 @@ TOP_CREDIT = ("Scribe of the Black Book; National Library of Wales", "CC0", _CC0
               "A page of the Black Book of Carmarthen, about 1250, the oldest manuscript written wholly in Welsh",
               "Tudalen o Lyfr Du Caerfyrddin, tua 1250, y llawysgrif hynaf a ysgrifennwyd yn gyfan gwbl yn Gymraeg")
 
-STORY = dict(id="lost-letters", era="tudor", art="book", mins=9, figs=FIGS,
+STORY = dict(id="lost-letters", era="tudor", art="book", mins=14, figs=FIGS,
   people=["william-salesbury", "william-morgan", "john-price", "richard-davies", "william-owen-pughe"],
   places=["tymawrwybrnant", "llanelwy"],
   events=[],

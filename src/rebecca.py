@@ -57,7 +57,7 @@ FIGS = {
                   "Ffigurau cerfiedig yn Sanclêr yn cofio Terfysgoedd Beca", 800, 600),
 }
 
-STORY = dict(id="rebecca-riots", era="industrial", art="torch", mins=8, figs=FIGS,
+STORY = dict(id="rebecca-riots", era="industrial", art="torch", mins=11, figs=FIGS,
   people=["twm-carnabwth", "amy-dillwyn"],
   events=["Rebecca rides", "Newport and Rebecca"],
   links=[("event-rebecca-rides.html", "Rebecca rides, on the timeline", "Merched Beca, ar y llinell amser"),
