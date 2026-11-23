@@ -102,6 +102,9 @@ MORE_PLACES = [
  _p("montgomery-castle", "Montgomery Castle", "Castell Trefaldwyn", "medieval", 52.5630, -3.1502, "1223", "castle", "Montgomery_Castle",
     "Henry III’s castle on its rock above the Severn: attacked by Llywelyn the Great in 1228 and 1231, the place where a king of England recognised Llywelyn ap Gruffudd as Prince of Wales in 1267, the Herberts’ home, and the field of the battle of 1644.",
     "Castell Harri III ar ei graig uwchben Hafren: ymosododd Llywelyn Fawr arno yn 1228 ac 1231, yma y cydnabu brenin Lloegr Lywelyn ap Gruffudd yn Dywysog Cymru yn 1267, cartref teulu Herbert, a maes brwydr 1644."),
+ _p("monmouth-castle", "Monmouth Castle", "Castell Trefynwy", "medieval", 51.8128, -2.7167, "1067", "castle", "Monmouth_Castle",
+    "William fitz Osbern’s castle where the Wye meets the Monnow: the home of the Breton lords and their priory, where Geoffrey of Monmouth grew up, the scene of the Earl Marshal’s fights of 1233, and the birthplace of Henry V in 1386.",
+    "Castell William fitz Osbern lle mae Gwy yn cwrdd â Mynwy: cartref yr arglwyddi o Lydaw a’u priordy, lle magwyd Sieffre o Fynwy, maes brwydrau’r Iarll Marshal yn 1233, a man geni Harri V yn 1386."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
