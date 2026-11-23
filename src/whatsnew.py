@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Kidwelly and Carreg Cennen castles, in full", "Cestyll Cydweli a Charreg Cennen, yn llawn",
+     "Eight more ten-minute pages: Kidwelly, with Gwenllian ferch Gruffudd, the battle of Maes Gwenllian in 1136, the great Welsh revolt of 1136 and 1137, and Owain Glyndŵr’s attacks of 1403; and Carreg Cennen on its crag, with Rhys Gryg, prince of Deheubarth, and Glyndŵr’s siege of 1403 told from the keeper’s own letter.",
+     "Wyth tudalen deng munud arall: Cydweli, gyda Gwenllian ferch Gruffudd, brwydr Maes Gwenllian yn 1136, gwrthryfel mawr y Cymry yn 1136 a 1137, ac ymosodiadau Owain Glyndŵr yn 1403; a Charreg Cennen ar ei chraig, gyda Rhys Gryg, tywysog Deheubarth, a gwarchae Glyndŵr yn 1403 wedi’i adrodd o lythyr y ceidwad ei hun.",
+     "place-kidwelly.html"),
     ("2026-11-23", "Pembroke and Chepstow castles, in full", "Cestyll Penfro a Chas-gwent, yn llawn",
      "Nine more ten-minute pages: Pembroke, with its siege of 1096, the birth of Harri Tudur in 1457, Jasper Tudor, John Poyer and the siege of 1648; and Chepstow, the first stone castle in Wales, told from the side of the kingdom of Gwent, with the Normans’ coming in 1067 and the siege of 1648.",
      "Naw tudalen deng munud arall: Penfro, gyda’i gwarchae yn 1096, geni Harri Tudur yn 1457, Siasbar Tudur, John Poyer a gwarchae 1648; a Chas-gwent, y castell carreg cyntaf yng Nghymru, wedi’i adrodd o ochr teyrnas Gwent, gyda dyfodiad y Normaniaid yn 1067 a gwarchae 1648.",
