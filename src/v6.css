@@ -1487,3 +1487,9 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   .posters .poster :is(p, .go, .q) { max-height: none; opacity: 1; min-width: 0 }
 }
 @media (min-width: 641px) and (max-width: 900px) { .posters, .posters:hover, .posters:focus-within { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+/* Computers: a slightly shorter ages heading (one line), so the tops of the twelve age cards show sooner (Ifan, 23 Nov 2026: "only tighten it a little") */
+@media (min-width: 1100px) {
+  main.home > #chapters { padding-top: calc(var(--home-gap) * .8) }
+  #chapters .head h2 { font-size: clamp(2.4rem, 3.6vw, 3.4rem) }
+  #chapters .head { margin-bottom: 1.2rem }
+}
