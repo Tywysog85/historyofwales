@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia",
+     "The page on Y Wladfa is now a full story: Michael D. Jones’s dream, the voyage of the Mimosa, Edwyn Cynrig Roberts flying the Red Dragon on the shore, Rachel Jenkins and the water that saved the colony, the ride to Cwm Hyfryd in the Andes and the settlers’ vote at the school in 1902.",
+     "Mae’r dudalen ar y Wladfa bellach yn stori lawn: breuddwyd Michael D. Jones, mordaith y Mimosa, Edwyn Cynrig Roberts yn chwifio’r Ddraig Goch ar y traeth, Rachel Jenkins a’r dŵr a achubodd y Wladfa, y daith i Gwm Hyfryd yn yr Andes a phleidlais yr ymsefydlwyr yn yr ysgol yn 1902.",
+     "event-y-wladfa.html"),
     ("2026-11-23", "Joe Calzaghe and Johnny Owen, champions of Wales", "Joe Calzaghe a Johnny Owen, pencampwyr Cymru",
      "Two full pages on Welsh boxing champions. Joe Calzaghe of Newbridge, trained by his father Enzo, held the world title for more than ten years and retired unbeaten in 46 fights. Johnny Owen of Merthyr Tydfil, the Merthyr Matchstick, became champion of Wales, Britain, the Commonwealth and Europe, and his town remembers him with a bronze statue.",
      "Dwy dudalen lawn ar bencampwyr bocsio Cymru. Daliodd Joe Calzaghe o Drecelyn, a hyfforddwyd gan ei dad Enzo, deitl y byd am dros ddeng mlynedd ac ymddeol yn ddiguro mewn 46 gornest. Daeth Johnny Owen o Ferthyr Tudful, Matsien Merthyr, yn bencampwr Cymru, Prydain, y Gymanwlad ac Ewrop, ac mae ei dref yn ei gofio â cherflun efydd.",
