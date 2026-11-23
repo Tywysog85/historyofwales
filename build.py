@@ -633,6 +633,7 @@ def nav(active="", skip="#main", home=False):
         two = " two" if len(t) > 16 else ""   # the long map names fold onto two lines so every topic still fits the bar (23 Nov 2026)
         return f'<li class="l-{lang}{two}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{e(t)}</a></li>'
     top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
+    # The row of section links in the top bar is gone (Ifan, 23 Nov 2026): every one is in the Menu's big list
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
     # Home, Ages and Timeline first (Ifan, 23 Nov 2026). On phones Play is left out of this list: CSS hides .m-desk up to 760 px.
@@ -657,7 +658,6 @@ def nav(active="", skip="#main", home=False):
     # Menu on the phone bar is a link to the A to Z, so it still works when scripts do not run (audit, 23 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
-            f'<ul class="nav-inline">{main}</ul>' +
             f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 read: your journey‖0 wedi’u darllen: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("read", "wedi’u darllen")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
