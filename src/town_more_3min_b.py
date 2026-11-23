@@ -602,22 +602,6 @@ CITES["t3b-llangammarch-theo"] = dict(short=("Llangammarch history", "Hanes Llan
           "Yn 1732 cafodd Theophilus Evans y llwg ac yfodd y dyfroedd yn Llanwrtyd; iachawyd ef gan y dŵr sylffwr, a daeth y sba’n adnabyddus; yn 1738 cafodd fywoliaeth Llangamarch, ynghyd â Llanwrtyd ac Abergwesyn; tua’r un pryd daeth yn gaplan teulu i Marmaduke Gwynne o’r Garth; trosglwyddodd Langamarch i’w fab-yng-nghyfraith Hugh Jones, tad Theophilus Jones, yn 1763, bu farw ar 11 Medi 1767 ac fe’i claddwyd ym mynwent Llangamarch."),
     url="https://llangammarchhistory.co.uk/local-people-of-interest/theophilus-evans.html", lang="en")
 
-ADD["town-llanwrtyd-wells"] = dict(en=[
-    "## The church by the ford",
-    "Some say the church is named after a St Wrtyd, but T. Morgan could not find him among the saints, and read the name as Llan-wrth-y-rhyd, the church by the ford over the Irfon. The old name of the village was Pontrhydyfferau, the bridge by a ford so shallow that one could wade it without the water going over one’s ankles.[[cite:t3b-morgan-llanwrtyd]]",
-    "## The cure of 1732",
-    "Theophilus Evans found the spring through his own illness. In 1732 he was struck by scurvy and took the waters at Llanwrtyd, and the sulphur water cured him, so that the spa became widely known. In 1738 he was given the living of Llangamarch, joined with Llanwrtyd and Abergwesyn, and he became chaplain to Marmaduke Gwynne of Garth. In 1763 he passed Llangamarch to his son-in-law Hugh Jones, father of Theophilus Jones, the historian of Brecknockshire. He died on 11 September 1767 and lies in Llangamarch churchyard.[[cite:t3b-llangammarch-theo]]",
-    "## The well-house",
-    "The spring at Dol-y-coed was marked as a ‘mineral spring’ on the tithe map of 1846. The well-house of 1893 was enlarged after 1905. The drum of its well-head is said to be dressed with mosaic and bands of key pattern, and it once had ornamental spouts. Beside it are the footings of a conservatory with a mosaic floor, and on the edge of the town another spa grew up at Victoria Wells.[[cite:g02-blb-dolycoed]]",
-], cy=[
-    "## Yr eglwys wrth y rhyd",
-    "Dywed rhai i’r eglwys gael ei henwi ar ôl Sant Wrtyd, ond ni allai T. Morgan ei gael ymhlith y saint, a darllenodd yr enw fel Llan-wrth-y-rhyd, yr eglwys wrth y rhyd dros yr Irfon. Hen enw’r pentref oedd Pontrhydyfferau, y bont wrth ryd mor fas fel y gellid ei cherdded heb i’r dŵr fynd dros y fferau.[[cite:t3b-morgan-llanwrtyd]]",
-    "## Iachâd 1732",
-    "Trwy ei salwch ei hun y daeth Theophilus Evans o hyd i’r ffynnon. Yn 1732 cafodd y llwg ac yfodd y dyfroedd yn Llanwrtyd, ac iachawyd ef gan y dŵr sylffwr, fel y daeth y sba’n adnabyddus ymhell. Yn 1738 cafodd fywoliaeth Llangamarch, ynghyd â Llanwrtyd ac Abergwesyn, a daeth yn gaplan i Marmaduke Gwynne o’r Garth. Yn 1763 trosglwyddodd Langamarch i’w fab-yng-nghyfraith Hugh Jones, tad Theophilus Jones, hanesydd sir Frycheiniog. Bu farw ar 11 Medi 1767 ac mae’n gorwedd ym mynwent Llangamarch.[[cite:t3b-llangammarch-theo]]",
-    "## Tŷ’r ffynnon",
-    "Nodwyd y ffynnon yn Nôl-y-coed fel ‘mineral spring’ ar fap y degwm yn 1846. Ehangwyd tŷ ffynnon 1893 ar ôl 1905. Dywedir bod drwm pen y ffynnon wedi’i addurno â mosaig a bandiau o batrwm allwedd, a bu ganddo bigau addurnol gynt. Wrth ei ochr mae sylfeini tŷ gwydr â llawr mosaig, ac ar gyrion y dref tyfodd sba arall yn Victoria Wells.[[cite:g02-blb-dolycoed]]",
-])
-
 # ---------------------------------------------------------------- Goodwick
 _morgan("t3b-morgan-goodwick",
         "Goodwick: some say it is a corrupt form of the Welsh coedwig, a forest; Morgan takes it for a mixed name of good and the Norse wick, a creek or bay, recalling the ninth and tenth centuries, when the creeks and islands of the Welsh coast, above all in Pembrokeshire, were raided by the Vikings.",
@@ -1378,14 +1362,6 @@ ADD["town-newtown"] = dict(en=[
 _gerald("t3b-gerald-pembroke", "I.12",
         "Chapter XII, Of Penbroch: the principal city of the province and the metropolis of Demetia stands on an oblong rocky height, reaching with two branches from Milford Haven, from which it took the name Penbroch, ‘the head of the estuary’; Gerald writes that as Demetia with its seven cantrefs is the fairest of all the lands of Wales, so Pembroke is the fairest part of Demetia; Gerald of Windsor, constable of the castle, married Nest, sister of Gruffudd, prince of South Wales, by whom he had an illustrious family.",
         "Pennod XII, Am Benfro: saif prif ddinas y dalaith a phrifddinas Dyfed ar fryncyn creigiog hirgul, yn ymestyn â dwy gangen o Aberdaugleddau, ac o hynny y cafodd yr enw Penbroch, ‘pen yr aber’; ysgrifenna Gerallt mai Dyfed, â’i saith cantref, yw’r decaf o holl wledydd Cymru, ac mai Penfro yw rhan decaf Dyfed; priododd Gerallt de Windsor, cwnstabl y castell, Nest, chwaer Gruffudd, tywysog Deheubarth, a chafodd ohoni deulu disglair.")
-
-ADD["town-pembroke"] = dict(en=[
-    "## The fairest part of Dyfed",
-    "Gerald of Wales called Pembroke ‘the metropolis of Demetia’, set on a long rocky ridge reaching out from the waters of Milford Haven, and he read its name as Penbroch, ‘the head of the estuary’. Dyfed with its seven cantrefs, he wrote, is the fairest of all the lands of Wales, and Pembroke is the fairest part of Dyfed. Nest, sister of Gruffudd ap Rhys, prince of South Wales, married Gerald of Windsor, the constable of the castle, and from them, Gerald wrote, came an illustrious family of sons and daughters.[[cite:t3b-gerald-pembroke]]",
-], cy=[
-    "## Rhan decaf Dyfed",
-    "Galwodd Gerallt Gymro Benfro yn ‘brifddinas Dyfed’, ar gefnen greigiog hir yn ymestyn o ddyfroedd Aberdaugleddau, a darllenodd ei henw fel Penbroch, ‘pen yr aber’. Dyfed â’i saith cantref, ysgrifennodd, yw’r decaf o holl wledydd Cymru, a Phenfro yw rhan decaf Dyfed. Priododd Nest, chwaer Gruffudd ap Rhys, tywysog Deheubarth, â Gerallt de Windsor, cwnstabl y castell, ac ohonynt hwy, ysgrifennodd Gerallt, y daeth teulu disglair o feibion a merched.[[cite:t3b-gerald-pembroke]]",
-])
 
 
 # ---------------------------------------------------------------- Cardigan

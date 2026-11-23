@@ -277,46 +277,6 @@ ADD["event:Under Milk Wood"] = dict(
 
 _T = "[[cite:f1b-lewis-llantrisant]]"
 _J = "[[cite:f1b-dwb-leoline]]"
-ADD["town:town-llantrisant"] = dict(
-    en=[
-        "## The three saints and the hill",
-        "The church that gave the town its name is dedicated to three saints, Dyfnog, Iddog and Menw. It is a large old church in the Norman style, standing on the very top of the hill above the town." + _T,
-        "Lewis’s dictionary of 1849 paints the town in a pass between two high hills, its houses whitewashed and the broken tower of its castle standing out as travellers came towards the mountains. From the brow of the hill, it says, the whole Vale of Glamorgan could be seen, from its eastern end to the mouth of the Ogmore, with the Bristol Channel beyond." + _T,
-        "The castle had two wards and was a place of great strength. It was among the castles for which Gilbert de Clare, ‘the Red’, lord of Glamorgan, did homage to Edward I. In 1829 workmen clearing its foundations found the dungeon, which Leland had described as the prison for the lands of Miskin and Glynrhondda." + _T,
-        "Within the parish lay several old camps, the largest called Caerau, ‘the fortifications’, and Castella, the old home of the Traherne family, whose name suggests it was built on the site of an outpost of the castle." + _T,
-        "## Portreeve and serjeant-at-mace",
-        "The borough held a charter dated in the twentieth year of Edward III, that is 1346. Under it the town was ruled by the constable of the castle, a steward, a portreeve, twelve aldermen and the burgesses, with a town clerk and a serjeant-at-mace." + _T,
-        "Twice a year, in May and October, the portreeve called a court leet. In May the jury named the overseers of the markets and of the commons, and eight constables; in October they put forward three aldermen, from whom the constable of the castle chose the next portreeve. The freemen had a right of common over about 300 acres of open land." + _T,
-        "Llantrisant also shared in sending a member to Parliament, first as one of eight Glamorgan boroughs, with Cardiff, Cowbridge, Aberavon, Kenfig, Neath, Swansea and Loughor, and after 1832 as one of three, with Cardiff and Cowbridge." + _T,
-        "## Coal, lead and the road to Newbridge",
-        "The parish was rich in coal, worked on a great scale for the ironworks of the valleys and for shipping away. Lead had been mined too, at the Park mine about a mile south of the town, where the ore, called galena, lay in a vein running from east to west." + _T,
-        "A tramroad ran from the Dinas colliery to Newbridge, where the Taff Vale Railway and the Glamorganshire Canal passed, and the corn market had moved there. Llantrisant kept its Friday market for food, and its great cattle fairs four times a year." + _T,
-        "## Sir Leoline Jenkins",
-        "The parish’s most famous son was Sir Leoline Jenkins, born at Llantrisant in about 1625. He went to Cowbridge School and to Jesus College, Oxford, and after the Restoration he became principal of the college, from 1661 to 1673." + _J,
-        "He became one of the great lawyers of his age. As judge of the High Court of Admiralty he is counted one of the three chief builders of the law of prize at sea. He was the principal mediator at the Congress of Nijmegen from 1675 to 1679, and from 1680 to 1684 he was Secretary of State." + _J,
-        "At the French court a curious courtier asked him for a sample of his native tongue, and he answered with a Welsh proverb: ‘Nid wrth ei big y mae adnabod cyffylog’, you cannot know a woodcock by its beak." + _J,
-        "He always remembered his home. He left money to clothe the poor of the parish every fourth year, had the little chapel of Tal-y-garn bought and repaired, endowed it with £10 a year and gave it the chalice he had used at Nijmegen. He was buried in the chapel of Jesus College, which looked on him almost as its second founder." + _T,
-    ],
-    cy=[
-        "## Y tri sant a’r bryn",
-        "Mae’r eglwys a roddodd ei henw i’r dref wedi’i chysegru i dri sant, Dyfnog, Iddog a Menw. Eglwys hen a helaeth yn y dull Normanaidd yw hi, yn sefyll ar gopa’r bryn uwchben y dref." + _T,
-        "Mae geiriadur Lewis yn 1849 yn darlunio’r dref mewn bwlch rhwng dau fryn uchel, â’i thai wedi’u gwyngalchu a thŵr drylliedig ei chastell i’w weld yn glir wrth i deithwyr nesáu at y mynyddoedd. O ael y bryn, meddai, gellid gweld Bro Morgannwg i gyd, o’i phen dwyreiniol i aber Ogwr, â Môr Hafren y tu hwnt." + _T,
-        "Roedd gan y castell ddwy ward ac roedd yn lle cadarn iawn. Roedd ymhlith y cestyll y gwnaeth Gilbert de Clare, ‘y Coch’, arglwydd Morgannwg, wrogaeth amdanynt i Edward I. Yn 1829 daeth gweithwyr a oedd yn clirio’i sylfeini o hyd i’r ddaeargell, a ddisgrifiwyd gan Leland fel carchar tiroedd Meisgyn a Glynrhondda." + _T,
-        "O fewn y plwyf roedd sawl hen wersyll, y mwyaf ohonynt o’r enw Caerau, a Chastella, hen gartref teulu Traherne, y mae ei enw’n awgrymu iddo gael ei godi ar safle allbost i’r castell." + _T,
-        "## Porthfaer a sarsiant y byrllysg",
-        "Roedd gan y fwrdeistref siarter a ddyddiwyd yn ugeinfed flwyddyn Edward III, sef 1346. Dani câi’r dref ei rheoli gan gwnstabl y castell, stiward, porthfaer, deuddeg henadur a’r bwrdeisiaid, gyda chlerc y dref a sarsiant y byrllysg." + _T,
-        "Ddwywaith y flwyddyn, ym Mai a Hydref, galwai’r porthfaer lys lît. Ym mis Mai enwai’r rheithgor arolygwyr y marchnadoedd a’r tiroedd comin, ac wyth cwnstabl; ym mis Hydref cynigient dri henadur, a dewisai cwnstabl y castell y porthfaer nesaf o’u plith. Roedd gan y rhyddfreinwyr hawl comin dros tua 300 erw o dir agored." + _T,
-        "Roedd Llantrisant hefyd yn rhannu yn yr hawl i anfon aelod i’r Senedd, yn gyntaf yn un o wyth bwrdeistref ym Morgannwg, gyda Chaerdydd, y Bont-faen, Aberafan, Cynffig, Castell-nedd, Abertawe a Chasllwchwr, ac ar ôl 1832 yn un o dair, gyda Chaerdydd a’r Bont-faen." + _T,
-        "## Glo, plwm a’r ffordd i Newbridge",
-        "Roedd y plwyf yn gyfoethog mewn glo, a gloddid ar raddfa fawr i weithfeydd haearn y cymoedd ac i’w allforio. Bu cloddio am blwm hefyd, yng ngwaith y Parc tua milltir i’r de o’r dref, lle gorweddai’r mwyn, galena, mewn gwythïen yn rhedeg o’r dwyrain i’r gorllewin." + _T,
-        "Rhedai tramffordd o lofa’r Dinas i Newbridge, lle’r âi Rheilffordd Cwm Taf a Chamlas Morgannwg heibio, ac roedd y farchnad ŷd wedi symud yno. Cadwodd Llantrisant ei marchnad fwyd ar ddydd Gwener, a’i ffeiriau gwartheg mawr bedair gwaith y flwyddyn." + _T,
-        "## Syr Leoline Jenkins",
-        "Mab enwocaf y plwyf oedd Syr Leoline Jenkins, a aned yn Llantrisant tua 1625. Aeth i Ysgol y Bont-faen ac i Goleg Iesu, Rhydychen, ac wedi’r Adferiad daeth yn brifathro’r coleg, o 1661 hyd 1673." + _J,
-        "Daeth yn un o gyfreithwyr mawr ei oes. Fel barnwr Uchel Lys y Morlys fe’i cyfrifir yn un o dri phrif adeiladydd cyfraith ysbail ar y môr. Ef oedd prif gyfryngwr Cynhadledd Nijmegen o 1675 hyd 1679, ac o 1680 hyd 1684 bu’n Ysgrifennydd Gwladol." + _J,
-        "Yn llys Ffrainc gofynnodd rhyw lyswr chwilfrydig iddo am sampl o’i famiaith, ac atebodd â dihareb Gymraeg: ‘Nid wrth ei big y mae adnabod cyffylog’." + _J,
-        "Nid anghofiodd ei gartref. Gadawodd arian i ddilladu tlodion y plwyf bob pedair blynedd, trefnodd i brynu ac atgyweirio capel bach Tal-y-garn, gwaddolodd ef â £10 y flwyddyn a rhoi iddo’r cwpan cymun a ddefnyddiodd yn Nijmegen. Fe’i claddwyd yng nghapel Coleg Iesu, a’i hystyriai bron yn ail sylfaenydd iddo." + _T,
-    ],
-)
 
 _G = "[[cite:f1b-thomas-grove]]"
 ADD["event:The fuel cell"] = dict(
