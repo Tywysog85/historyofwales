@@ -286,10 +286,11 @@ add("Q12071213", "crown", "Probably William Rufus, inside a Roman fort", "Gwilym
 add("Q682601", "norman", "Gilbert de Clare, lord of Glamorgan", "Gilbert de Clare, arglwydd Morgannwg", "1268–1271",
     "The largest castle in Wales, ringed by lakes, built to hold back Llywelyn ap Gruffudd, who attacked the works in 1270. Its south-east tower leans further than Pisa’s.",
     "Castell mwyaf Cymru, wedi’i amgylchynu gan lynnoedd, a godwyd i atal Llywelyn ap Gruffudd, a ymosododd ar y gwaith yn 1270. Mae ei dŵr de-ddwyreiniol yn gwyro’n fwy na thŵr Pisa.",
-    ["place-caerffili.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-caerffili.html", "event-llywelyn-ap-gruffudd-at-caerphilly.html", "person-llywelyn-bren.html", "event-llywelyn-bren-rises.html", "event-the-siege-of-caerphilly.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q1035742", "norman", "Robert Fitzhamon, inside a Roman fort", "Robert Fitzhamon, o fewn caer Rufeinig", "c. 1081",
     "In 1158 Ifor Bach, Welsh lord of Senghenydd, climbed its walls by night and carried off the Earl of Gloucester and his family until his rights were restored.",
-    "Yn 1158 dringodd Ifor Bach, arglwydd Cymreig Senghenydd, ei furiau liw nos a chipio Iarll Caerloyw a’i deulu nes i’w hawliau gael eu hadfer.")
+    "Yn 1158 dringodd Ifor Bach, arglwydd Cymreig Senghenydd, ei furiau liw nos a chipio Iarll Caerloyw a’i deulu nes i’w hawliau gael eu hadfer.",
+    ["place-cardiff-castle.html", "person-ifor-bach.html", "battle-cardiff.html", "event-a-fort-at-cardiff.html"])
 add("Q1070187", "norman", "William FitzOsbern", "William FitzOsbern", "1067",
     "Begun within a year of the Norman conquest of England, on a cliff over the Wye. It is the oldest surviving stone castle in Britain.",
     "Fe’i dechreuwyd o fewn blwyddyn i goncwest Normanaidd Lloegr, ar glogwyn uwchben afon Gwy. Dyma’r castell carreg hynaf sy’n sefyll ym Mhrydain.",

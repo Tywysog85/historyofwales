@@ -136,38 +136,6 @@ ADD["An English Prince of Wales"] = dict(en=[
     "Defnyddiwyd Castell Caernarfon wedyn ar gyfer arwisgo Tywysog Cymru yn 1911 ac eto yn 1969.[[cite:g05-cadw-caernarfon-more]] Eto gyda’r Cymry y dechreuodd y teitl: yn yr 1160au ysgrifennodd Owain Gwynedd at Louis VII o Ffrainc, a galwodd Thomas Becket ef yn ‘Rex Walliae, princeps Wallensium’, brenin Cymru, tywysog y Cymry.[[cite:g07-barbier]]",
 ])
 
-ADD["Llywelyn Bren rises"] = dict(en=[
-    "## A man of learning",
-    "Llywelyn was a great-grandson of Ifor Bach, lord of Senghenydd, and of Nest, granddaughter of Rhys ap Tewdwr. He held much land and wealth in Senghenydd and Meisgyn, ‘a great man and powerful in his own country’, as a chronicle of his time put it.[[cite:g19-dwb-bren]] His sons were Gruffydd, John, Meurig, Roger, William and Llywelyn.[[cite:pg-bren-dwb]]",
-    "The records of his day show him a man of culture, with a love of literature unusual for a man of his rank in that age.[[cite:g19-dwb-bren]]",
-    "## After Bannockburn",
-    "Gilbert de Clare, lord of Glamorgan, under whom Llywelyn had held office, was killed at Bannockburn in 1314. In 1315 Payn de Turberville of Coity was made keeper of Glamorgan, while the people were already suffering a severe famine, and Llywelyn lost his office. Summoned before Edward II, he found no sympathy there, and fearing treachery he went home in secret early in 1316.[[cite:g19-dwb-bren,g19-cardiffcastle-bren]]",
-    "## The greatest castle in Wales",
-    "Caerphilly is the biggest castle in Wales, ‘second only to Windsor in the whole of Britain’, and it has a leaning tower ‘even wonkier than that of Pisa’.[[cite:caerphilly-cadw]] With its sprawling water defences it covers 30 acres in all, and its lakes were made by damming two streams.[[cite:caerphilly-cadw,g08-cadw-caerphilly]]",
-    "## The hillsmen rise",
-    "Llywelyn raised the men of the hills of Glamorgan, and on 28 January 1316 he laid siege to Caerphilly. The rising swept through the Vale and struck at several of the great strongholds, until the lords of the March joined against it under de Bohun and Mortimer.[[cite:g19-dwb-bren,g19-cardiffcastle-bren]]",
-    "## For the whole people",
-    "> ‘I will yield myself up for the whole people. It is better that one should die than that the whole nation be banished, or put to sword.’ | Llywelyn Bren, 1316",
-    "He gave himself up to them so bravely that he won the admiration even of a chronicler who was not Welsh. He was in prison at Brecon by 22 March, and he was held in the Tower of London from 27 July 1316 to 17 June 1317.[[cite:g19-dwb-bren]]",
-    "## Remembered",
-    "The Despensers seized his lands and had him put to death at Cardiff. The murder of Llywelyn Bren was among the charges later brought against them, and after Edward II lost his throne Llywelyn’s sons won back their lands in Senghenydd on 11 February 1327.[[cite:g19-dwb-bren]]",
-], cy=[
-    "## Gŵr dysgedig",
-    "Roedd Llywelyn yn or-ŵyr i Ifor Bach, arglwydd Senghennydd, ac i Nest, wyres Rhys ap Tewdwr. Daliai lawer o dir a chyfoeth yn Senghennydd a Meisgyn, ‘gŵr mawr a nerthol yn ei wlad’, fel y dywedodd cronicl o’i oes.[[cite:g19-dwb-bren]] Ei feibion oedd Gruffydd, John, Meurig, Roger, William a Llywelyn.[[cite:pg-bren-dwb]]",
-    "Dengys cofnodion ei oes ei fod yn ŵr diwylliedig, â chariad at lenyddiaeth a oedd yn anarferol i ŵr o’i radd yn yr oes honno.[[cite:g19-dwb-bren]]",
-    "## Wedi Bannockburn",
-    "Lladdwyd Gilbert de Clare, arglwydd Morgannwg, y bu Llywelyn yn dal swydd dano, yn Bannockburn yn 1314. Yn 1315 gwnaed Payn de Turberville o Goety yn geidwad Morgannwg, a’r bobl eisoes yn dioddef newyn enbyd, a chollodd Llywelyn ei swydd. Wedi’i alw gerbron Edward II, ni chafodd gydymdeimlad yno, a chan ofni brad aeth adref yn ddirgel yn gynnar yn 1316.[[cite:g19-dwb-bren,g19-cardiffcastle-bren]]",
-    "## Y castell mwyaf yng Nghymru",
-    "Caerffili yw’r castell mwyaf yng Nghymru, ‘yn ail i Windsor yn unig ym Mhrydain gyfan’, ac mae ganddo dŵr sy’n gwyro ‘yn gamach hyd yn oed na thŵr Pisa’.[[cite:caerphilly-cadw]] Gyda’i amddiffynfeydd dŵr helaeth mae’n gorchuddio 30 erw i gyd, a gwnaed ei lynnoedd drwy gronni dwy nant.[[cite:caerphilly-cadw,g08-cadw-caerphilly]]",
-    "## Gwŷr y Blaenau’n codi",
-    "Cododd Llywelyn wŷr Blaenau Morgannwg, ac ar 28 Ionawr 1316 rhoddodd Gaerffili dan warchae. Ysgubodd y gwrthryfel drwy’r Fro ac ymosod ar sawl un o’r cadarnleoedd mawr, nes i arglwyddi’r Mers uno yn ei erbyn dan Bohun a Mortimer.[[cite:g19-dwb-bren,g19-cardiffcastle-bren]]",
-    "## Dros yr holl bobl",
-    "> ‘Rhoddaf fy hun i fyny dros yr holl bobl. Gwell yw i un farw nag i’r holl genedl gael ei halltudio, neu ei rhoi i’r cleddyf.’ | Llywelyn Bren, 1316",
-    "Ildiodd iddynt mor ddewr nes ennyn edmygedd hyd yn oed croniclydd nad oedd yn Gymro. Roedd yn y carchar yn Aberhonddu erbyn 22 Mawrth, a chadwyd ef yn Nhŵr Llundain o 27 Gorffennaf 1316 hyd 17 Mehefin 1317.[[cite:g19-dwb-bren]]",
-    "## Ei gofio",
-    "Cipiodd y Despenseriaid ei diroedd a’i roi i farwolaeth yng Nghaerdydd. Roedd llofruddio Llywelyn Bren ymhlith y cyhuddiadau a ddygwyd yn eu herbyn wedyn, ac wedi i Edward II golli ei orsedd cafodd meibion Llywelyn eu tiroedd yn Senghennydd yn ôl ar 11 Chwefror 1327.[[cite:g19-dwb-bren]]",
-])
-
 ADD["The Book of Taliesin"] = dict(en=[
     "## Dating the book",
     "The book was once dated to about 1275, but the National Library of Wales now places it in the first half of the fourteenth century, the work of a single scribe, probably in Glamorgan.[[cite:nlw-taliesin,ps-taliesin]]",
