@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Criccieth and Castell y Bere, in full", "Cricieth a Chastell y Bere, yn llawn",
+     "Five more ten-minute pages on two castles of the princes: Criccieth on its headland, with Gruffudd ap Llywelyn, son of Llywelyn Fawr, and Sir Hywel of the Axe; and Castell y Bere under Cadair Idris, Llywelyn Fawr’s castle in Meirionnydd, with the siege of 1283.",
+     "Pum tudalen deng munud arall ar ddau o gestyll y tywysogion: Cricieth ar ei phentir, gyda Gruffudd ap Llywelyn, mab Llywelyn Fawr, a Syr Hywel y Fwyall; a Chastell y Bere dan Gadair Idris, castell Llywelyn Fawr ym Meirionnydd, gyda gwarchae 1283.",
+     "place-cricieth.html"),
     ("2026-11-23", "Fourteen more towns, people and events told in full", "Pedair ar ddeg arall o drefi, pobl a digwyddiadau yn llawn",
      "More of the pages people find on Google, now ten-minute reads in English and Welsh: Port Talbot, Pembroke, Gorseinon, Llantrisant and Llanwrtyd Wells; Overton-on-Dee, Y Felinheli, Talley, Buckley and Llanover; Phil Bennett; Sulien of Llanbadarn; Swansea lifting the League Cup; and William Robert Grove’s fuel cell.",
      "Rhagor o’r tudalennau y mae pobl yn eu cael ar Google, bellach yn ddeng munud o ddarllen yn Saesneg a Chymraeg: Port Talbot, Penfro, Gorseinon, Llantrisant a Llanwrtyd; Owrtyn, Y Felinheli, Talyllychau, Bwcle a Llanofer; Phil Bennett; Sulien o Lanbadarn; Abertawe yn codi Cwpan y Gynghrair; a chell danwydd William Robert Grove.",
