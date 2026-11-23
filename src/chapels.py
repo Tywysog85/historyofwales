@@ -48,7 +48,7 @@ FIGS = {
 from chapels_en import P as _EN  # noqa: E402
 from chapels_cy import P as _CY  # noqa: E402
 
-STORY = dict(id="chapels", era="revival", art="book", mins=9, figs=FIGS,
+STORY = dict(id="chapels", era="revival", art="book", mins=10, figs=FIGS,
   people=["william-wroth", "iorwerth-peate", "howell-harris", "evan-roberts"],
   places=["llanfaches", "stfagans"],
   events=["The first chapel at Llanfaches", "The Methodist revival", "The great revival"],

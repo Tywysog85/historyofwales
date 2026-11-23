@@ -88,7 +88,7 @@ FIGS = {
                     "Adfail bwthyn Troed-y-rhiw a’i fur wedi’i baentio ger yr A487, ar ôl atgyweirio 2019", 4640, 3480),
 }
 
-STORY = dict(id="drowned-valleys", era="industrial", art="sunken", mins=7, figs=FIGS,
+STORY = dict(id="drowned-valleys", era="industrial", art="sunken", mins=10, figs=FIGS,
   people=["james-mansergh", "gwynfor-evans", "meic-stephens", "saunders-lewis", "john-barnard-jenkins", "cayo-evans"],
   places=["vyrnwy", "elan", "celyn", "cofiwch-dryweryn"],
   events=["Llanwddyn drowned for Liverpool", "The Elan Valley water opens", "The march to Liverpool", "The Tryweryn Act",

@@ -63,7 +63,7 @@ FIGS = {
 TOP = FIGS["kings-head-1885"][0]
 TOP_CREDIT = FIGS["kings-head-1885"][1:6]
 
-STORY = dict(id="black-ox-bank", era="industrial", art="horse", mins=9, figs=FIGS,
+STORY = dict(id="black-ox-bank", era="industrial", art="horse", mins=11, figs=FIGS,
   people=["david-jones-llandovery"],
   places=[],
   events=[],

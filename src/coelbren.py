@@ -8,7 +8,7 @@
 # Cynddelw's line is not checked against Gwaith Cynddelw (print only), so the page gives it as Barddas prints it.
 # Paragraph codes (see prose() in build.py): "## Heading", "> Quote | Source", "|| Left | Right".
 
-STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=6,
+STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=10,
   people=["iolo-morganwg", "llywelyn-sion", "dafydd-ap-gwilym"],
   en="Coelbren y Beirdd: the letters cut on wood", cy="Coelbren y Beirdd: y llythrennau a dorrwyd ar bren",
   sumEn="The alphabet of the bards that Iolo Morganwg had from the old bards of Glamorgan, the wooden frame it was cut on, and what the old poets and the old word itself tell us about writing on wood in Wales.",

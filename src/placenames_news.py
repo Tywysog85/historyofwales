@@ -176,7 +176,7 @@ CITES = {
 }
 
 
-RETURN = dict(id="welsh-names-return", era="today", art="book", mins=8, figs=FIGS, top="land-yr-wyddfa",
+RETURN = dict(id="welsh-names-return", era="today", art="book", mins=10, figs=FIGS, top="land-yr-wyddfa",
   people=["brychan", "llywelyn-ap-gruffudd", "gwrtheyrn"],
   links=[("story-place-names-2026.html", "New light on old names: Welsh place-name research in 2026", "Goleuni newydd ar hen enwau: ymchwil enwau lleoedd Cymru yn 2026"),
          ("kings-brycheiniog.html", "The kingdom of Brycheiniog", "Teyrnas Brycheiniog"),
