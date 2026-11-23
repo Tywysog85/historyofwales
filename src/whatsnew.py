@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "What the records tell us: the Newport Rising", "Beth mae’r cofnodion yn ei ddweud: Gwrthryfel Casnewydd",
+     "The Newport Rising page now follows the paper trail of 1839: the National Petition and the vote of 235 to 46, the letter from Monmouth Gaol, Samuel Shell coming from Bristol to claim his son George, the ten men buried at St Woolos ‘names unknown’, and a six-year-old boy kissed by George Shell as the march went by.",
+     "Mae tudalen Gwrthryfel Casnewydd bellach yn dilyn llwybr papurau 1839: y Ddeiseb Genedlaethol a’r bleidlais o 235 i 46, y llythyr o garchar Trefynwy, Samuel Shell yn dod o Fryste i hawlio’i fab George, y deg dyn a gladdwyd yn Sant Gwynllyw ‘names unknown’, a bachgen chwech oed a gusanwyd gan George Shell wrth i’r orymdaith fynd heibio.",
+     "battle-the-newport-rising.html#what-the-records-tell-us"),
     ("2026-11-23", "Wales beat the All Blacks, 2026", "Cymru’n curo’r Crysau Duon, 2026",
      "A new page on the afternoon of 14 November 2026, when Wales beat New Zealand 35–28 at the Principality Stadium with five tries, their first win over the All Blacks for seventy-three years; and the 1953 page now has its own title and the right ground, Cardiff Arms Park.",
      "Tudalen newydd ar brynhawn 14 Tachwedd 2026, pan gurodd Cymru Seland Newydd 35–28 yn Stadiwm Principality gyda phum cais, eu buddugoliaeth gyntaf dros y Crysau Duon ers saith deg tair blynedd; ac mae gan dudalen 1953 ei theitl ei hun bellach a’r maes cywir, Parc yr Arfau.",

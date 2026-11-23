@@ -84,7 +84,10 @@ def spoken(x, lang):
     for p in pars:
         if not isinstance(p, str) or not p.strip():
             continue
-        if p.startswith("!! ") or p.startswith("%%"):           # pictures and maps: nothing to say
+        if p.startswith("!! ") or p.startswith("%%") or p.startswith("-> "):   # pictures, maps and link buttons: nothing to say
+            continue
+        if p.startswith("### "):
+            secs[-1]["parts"].append(("head", clean(p[4:].partition(" {#")[0], lang)))
             continue
         if p.startswith("## "):
             secs.append({"head": clean(p[3:], lang), "parts": [("head", clean(p[3:], lang))]})
