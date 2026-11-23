@@ -253,7 +253,7 @@ _CY = [
     "Yn y chweched ganrif y bu fyw’r brenhinoedd a’u piau, llawer ohonynt ymhell i’r gogledd o Gymru, ac eto ysgrifwyr Cymru a gadwodd eu henwau am fil o flynyddoedd: Rhydderch ar ei graig uwchben Clud, Clydno yn Din Eidyn, Gwenddolau yn Arfderydd, Gwyddno wrth ei dir a foddwyd, ac Arthur a’i len. Mae’r rhestr yn drysor ynddi’i hun, ac fe’i cedwir o hyd, yn llawysgrifau Peniarth yn Llyfrgell Genedlaethol Cymru yn Aberystwyth.",
 ]
 
-STORY = dict(id="thirteen-treasures", era="saints", art="cauldron", mins=8, figs=FIGS,
+STORY = dict(id="thirteen-treasures", era="saints", art="cauldron", mins=13, figs=FIGS,
   people=["rhydderch-hael", "gwyddno-garanhir", "morgan-mwynfawr", "clydno-eidyn", "gwenddolau", "arthur", "myrddin",
           "cunedda", "tegau-eurfron", "owain-ab-urien", "cynon-ap-clydno"],
   places=[],

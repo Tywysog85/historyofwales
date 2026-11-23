@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Five great Welsh boxers, in full", "Pum bocsiwr mawr o Gymru, yn llawn",
+     "Ten-minute pages for the first golden age of Welsh boxing: Freddie Welsh of Pontypridd, lightweight champion of the world in 1914; Peerless Jim Driscoll of Cardiff, who came home from New York to keep a promise to the orphans of Nazareth House; Jimmy Wilde, the Mighty Atom of Tylorstown; Tommy Farr, who went fifteen rounds with Joe Louis; and Howard Winstone of Merthyr, champion of the world in 1968.",
+     "Tudalennau deng munud ar gyfer oes aur gyntaf bocsio Cymru: Freddie Welsh o Bontypridd, pencampwr pwysau ysgafn y byd yn 1914; Peerless Jim Driscoll o Gaerdydd, a ddaeth adref o Efrog Newydd i gadw addewid i blant amddifad Cartref Nazareth; Jimmy Wilde, Atom Nerthol Tylorstown; Tommy Farr, a aeth bymtheg rownd gyda Joe Louis; a Howard Winstone o Ferthyr, pencampwr y byd yn 1968.",
+     "person-jim-driscoll.html"),
     ("2026-11-23", "The Welsh overseas: Y Cymry tramor", "Y Cymry tramor",
      "A new page on the Welsh who crossed the oceans, with five full lives from Y Wladfa: Michael D. Jones who dreamed it, Lewis Jones who founded Trelew, Edwyn Cynrig Roberts who flew the Red Dragon on the shore, Rachel Jenkins who saw how to bring the water, and Love Jones-Parry who gave Porth Madryn its name; plus thirteen new dates on the timeline.",
      "Tudalen newydd ar y Cymry a groesodd y moroedd, gyda phum bywyd llawn o’r Wladfa: Michael D. Jones a’i breuddwydiodd, Lewis Jones a sefydlodd Drelew, Edwyn Cynrig Roberts a chwifiodd y Ddraig Goch ar y traeth, Rachel Jenkins a welodd sut i ddod â’r dŵr, a Love Jones-Parry a roddodd ei enw i Borth Madryn; a thri ar ddeg o ddyddiadau newydd ar y llinell amser.",

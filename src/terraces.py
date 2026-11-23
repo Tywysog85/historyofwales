@@ -39,7 +39,7 @@ FIGS = {
 from terraces_en import P as _EN  # noqa: E402
 from terraces_cy import P as _CY  # noqa: E402
 
-STORY = dict(id="terraces", era="industrial", art="terrace", mins=9, figs=FIGS,
+STORY = dict(id="terraces", era="industrial", art="terrace", mins=10, figs=FIGS,
   people=["joseph-parry", "william-crawshay-ii", "lloyd-george"],
   places=["blaenavon", "merthyr", "stfagans"],
   events=["Cyfarthfa", "Iron at Merthyr"],

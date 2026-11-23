@@ -47,7 +47,7 @@ FIGS = {
 from gentry_en import P as _EN  # noqa: E402
 from gentry_cy import P as _CY  # noqa: E402
 
-STORY = dict(id="gentry-houses", era="tudor", art="castle", mins=9, figs=FIGS,
+STORY = dict(id="gentry-houses", era="tudor", art="castle", mins=11, figs=FIGS,
   people=["catrin-o-ferain"],
   places=["plasmawr", "conwy"],
   events=["The Laws in Wales Acts", "Battle of St Fagans"],

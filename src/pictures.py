@@ -1064,3 +1064,10 @@ EXTRA["Johnny Owen statue, Merthyr Tydfil.jpg"] = ("14GTR", "CC BY-SA 4.0", "htt
     "The bronze statue of Johnny Owen by James Done in St Tydfil’s Shopping Centre, Merthyr Tydfil, unveiled in 2002",
     "Cerflun efydd Johnny Owen gan James Done yng Nghanolfan Siopa Tudful Sant, Merthyr Tudful, a ddadorchuddiwyd yn 2002")
 PAGE["person-johnny-owen.html"] = "c:Johnny Owen statue, Merthyr Tydfil.jpg@50% 20%"
+
+# Jim Driscoll, for his new page (src/person_long_boxers_b.py, 23 November 2026); loads from Commons until
+# tools/fetch_photos.py keeps a copy on the site
+EXTRA["Jim Driscoll Portrait.jpg"] = ("George Grantham Bain Collection, Library of Congress", "Public domain", _PD,
+    "Peerless Jim Driscoll of Cardiff, featherweight champion of Britain and Europe",
+    "Peerless Jim Driscoll o Gaerdydd, pencampwr pwysau plu Prydain ac Ewrop")
+PAGE["person-jim-driscoll.html"] = "c:Jim Driscoll Portrait.jpg@50% 20%"

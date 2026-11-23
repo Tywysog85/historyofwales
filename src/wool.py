@@ -72,7 +72,7 @@ FIGS = {
 TOP = FIGS["sewing"][0]
 TOP_CREDIT = FIGS["sewing"][1:6]
 
-STORY = dict(id="wool-and-the-looms", era="industrial", art="terrace", mins=8, figs=FIGS,
+STORY = dict(id="wool-and-the-looms", era="industrial", art="terrace", mins=11, figs=FIGS,
   people=["pryce-pryce-jones", "j-geraint-jenkins", "robert-owen"],
   places=["wool-museum", "newtown-textile-museum"],
   events=["The Llanidloes rising", "Mail order is born", "The mills of the west", "The National Wool Museum is founded"],

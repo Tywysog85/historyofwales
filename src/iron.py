@@ -99,7 +99,7 @@ FIGS = {
 TOP = FIGS["treforest"][0]
 TOP_CREDIT = FIGS["treforest"][1:6]
 
-STORY = dict(id="iron-and-tinplate", era="industrial", art="pit", mins=9, figs=FIGS,
+STORY = dict(id="iron-and-tinplate", era="industrial", art="pit", mins=10, figs=FIGS,
   people=["richard-crawshay", "john-hanbury", "lady-charlotte-guest", "dic-penderyn", "william-crawshay-ii"],
   places=["blaenavon", "merthyr", "cyfarthfa-castle", "dowlais-ironworks", "kidwelly-tinplate"],
   events=["Tinplate at Pontypool", "Iron at Merthyr", "Cyfarthfa", "The first railway locomotive", "The Merthyr Rising",

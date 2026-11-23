@@ -30,6 +30,7 @@ for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on fo
 
 FILES.append(importlib.import_module("person_long_figures"))  # the major figures added 18 November 2026 (src/figures.py)
 FILES.append(importlib.import_module("person_long_boxers"))  # Joe Calzaghe, Johnny Owen (src/person_long_boxers.py)
+FILES.append(importlib.import_module("person_long_boxers_b"))  # Freddie Welsh, Jim Driscoll, Jimmy Wilde, Tommy Farr, Howard Winstone
 for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones, Rachel Jenkins, Edwyn Cynrig Roberts, Love Jones-Parry
     try:
         FILES.append(importlib.import_module(f"person_long_overseas_{_s}"))
