@@ -421,3 +421,6 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 ### Phone-only rows in the Menu, numbers without gaps (23 November 2026)
 To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_one()` in `nav()`, build.py); v6.css hides `.menu-big .m-desk` up to 760 px. The row numbers on phones come from a CSS counter (`counter(mb, decimal-leading-zero)`), so hidden rows leave no gap. Bottom bar (`tabbar` in `nav()`) is now Search, Timeline, Ages (`index.html#chapters`, `AGES_SVG`), Menu.
+
+### Ages bar above the timeline; a swipe row that widened the phone page (23 November 2026)
+`<nav class="tl-ages">` in `src/timeline_section.html`, filled by `renderAgesBar()` in app.js ("Timeline: ages bar") from `ERAS`, so it follows ages12.py. Each tile links to `#era-<id>`; `agesJump()` clears a filter that hides that age, then scrolls; `agesMark()` (called from `setActive`) lights the age you are reading. The coloured strip in the year box (`#dial-bar`) jumps too. CSS in `src/browse.css`. Lesson: a `.vh` (position absolute) span inside an `overflow-x: auto` row escapes the row unless the row is `position: relative`, and on phones that silently zooms the whole page out (check `innerWidth` stays 390 on an iPhone 13).
