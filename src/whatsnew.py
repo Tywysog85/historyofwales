@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Fourteen more searched-for pages told in full", "Pedair tudalen ar ddeg arall a chwilir amdanynt, yn llawn",
+     "Ten-minute reads in English and Welsh for more of the pages people find on Google: the Act of Uniformity of 1662; Drych y Prif Oesoedd; Din Lligwy; the age of Glyndŵr; Pontypool; the Welsh language in the census; Yny lhyvyr hwnn, the first printed Welsh book, and printing coming to Wales; Owain Glyndŵr’s letters to Scotland and Ireland; the Black Death; the council at Aberdyfi; Strata Florida; the first Welsh-medium state school; and Welsh for every child.",
+     "Deng munud o ddarllen yn Saesneg a Chymraeg i ragor o’r tudalennau y mae pobl yn eu cael ar Google: Deddf Unffurfiaeth 1662; Drych y Prif Oesoedd; Din Lligwy; oes Glyndŵr; Pont-y-pŵl; y Gymraeg yn y cyfrifiad; Yny lhyvyr hwnn, y llyfr Cymraeg printiedig cyntaf, a dyfodiad argraffu i Gymru; llythyrau Owain Glyndŵr at yr Alban ac Iwerddon; y Pla Du; y cyngor yn Aberdyfi; Ystrad Fflur; yr ysgol Gymraeg wladol gyntaf; a Chymraeg i bob plentyn.",
+     "event-the-council-at-aberdyfi.html"),
     ("2026-11-23", "Dinefwr and Beaumaris castles, in full", "Cestyll Dinefwr a Biwmares, yn llawn",
      "Nine more ten-minute pages: Dinefwr, chief court of Deheubarth, with the Lord Rhys, Hywel Dda, the great Welsh victory at Coed Llathen and Cymerau in 1257 and the rising of Rhys ap Maredudd in 1287; and Beaumaris, with Siwan, Lady of Wales, the move from Llanfaes to Newborough in 1295 and the battle of Red Hill in 1648.",
      "Naw tudalen deng munud arall: Dinefwr, prif lys Deheubarth, gyda’r Arglwydd Rhys, Hywel Dda, buddugoliaeth fawr y Cymry yng Nghoed Llathen a Chymerau yn 1257 a gwrthryfel Rhys ap Maredudd yn 1287; a Biwmares, gyda Siwan, Arglwyddes Cymru, y symud o Lanfaes i Niwbwrch yn 1295 a brwydr y Bryn Coch yn 1648.",

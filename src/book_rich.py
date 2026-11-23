@@ -276,18 +276,6 @@ ADD["peniarth"] = dict(en=[
     "Chaucer Hengwrt yw’r copi hynaf sydd wedi goroesi o Chwedlau Caergaint. Yn 2004 dangosodd yr Athro Linne Mooney mai Adam Pinkhurst, ysgrifwr o Lundain, oedd ei gopïydd, o’r llw a lofnododd wrth ymuno â Chwmni’r Ysgrifwyr yn y 1390au. Yr un Adam a ysgrifennodd lawysgrif Ellesmere, ac mewn cerdd fer ceryddodd Chaucer ei hun ei gopïydd Adam am ei gopïo diofal.[[cite:g30-ap-pinkhurst,g30-mooney-speculum]] Mae’r llawysgrif hon o Chwedlau Caergaint gan Geoffrey Chaucer, bardd Saesneg enwocaf yr Oesoedd Canol, ar Gofrestr Cof y Byd UNESCO y Deyrnas Unedig.[[cite:g22-walescom-nlw]]",
 ])
 
-ADD["yny"] = dict(en=[
-    "## Seventeen leaves",
-    "It is a small quarto of seventeen leaves, printed by Edward Whitchurch, whose printer’s mark is in it. The book does not name its maker, but Bishop Richard Davies named Sir John Prise in his preface to the New Testament of 1567. Its calendar gives the farmer’s work month by month and the rules for finding Easter, and in 1902 Principal J. H. Davies published a careful copy of it.[[cite:bk-yny-nlw]]",
-    "## Sir John Prise, defender of Britain’s story",
-    "Prise was made secretary of the affairs of the Crown in Wales and the Marches in 1540, was knighted in 1547 and became a member of the Council in the Marches in 1551. His Historiae Britannicae Defensio, published by his son in 1573, defended the history of Brutus and of King Arthur against Polydore Vergil, and his Description of Wales was printed in David Powel’s Historie of Cambria in 1584.[[cite:pt-price-dwb]]",
-], cy=[
-    "## Dwy ddalen ar bymtheg",
-    "Cwarto bach o ddwy ddalen ar bymtheg yw’r llyfr, a argraffwyd gan Edward Whitchurch, y mae ei nod argraffydd ynddo. Nid yw’r llyfr yn enwi ei wneuthurwr, ond enwodd yr Esgob Richard Davies Syr Siôn Prys yn ei ragair i Destament Newydd 1567. Mae ei galendr yn rhoi gwaith y ffermwr fesul mis a’r rheolau i ganfod y Pasg, ac yn 1902 cyhoeddodd y Prifathro J. H. Davies gopi gofalus ohono.[[cite:bk-yny-nlw]]",
-    "## Syr Siôn Prys, amddiffynnwr hanes Prydain",
-    "Gwnaed Prys yn ysgrifennydd materion y Goron yng Nghymru a’r Gororau yn 1540, fe’i hurddwyd yn farchog yn 1547 a daeth yn aelod o Gyngor y Gororau yn 1551. Amddiffynnodd ei Historiae Britannicae Defensio, a gyhoeddwyd gan ei fab yn 1573, hanes Brutus a’r Brenin Arthur yn erbyn Polydore Vergil, ac argraffwyd ei Ddisgrifiad o Gymru yn Historie of Cambria David Powel yn 1584.[[cite:pt-price-dwb]]",
-])
-
 ADD["testament"] = dict(en=[
     "## The work of 1567",
     "Salesbury’s first Welsh scripture was Kynniver llith a ban, printed in 1551, the lessons of the Communion service. After the law of 1563 he was invited to help Richard Davies, bishop of St Davids, and the Prayer Book and the New Testament were published in 1567. Salesbury did the greater part, translating the Prayer Book and all the New Testament except Revelation, which was the work of Thomas Huet, and five letters translated by Richard Davies.[[cite:pt-sales-dwb]]",
