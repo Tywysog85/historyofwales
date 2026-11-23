@@ -129,6 +129,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - The words band glides by a GPU transform on `.track` (app.js), never by scrollLeft: scrolling snaps to whole pixels and repaints the picture-painted words, which stuttered (Ifan, 23 Nov).
 - Night grade: castle stone `color` cooled (0.8, 0.85, 1.0), crag and moor colours cooled, moonlight on the castle 2.3 at night, and a third finer rock grain (/115) on the mountain crags for crispness.
 - Castle hill blended into the land: `RIDGE_A` and the long skirt in the crag part of `tools/land3d.src.js`; rebuild hero3d.js (`npx esbuild`, three 0.160), raise `hero3d.js?v=`, retake `hero-land-*.webp`.
+- "Read next on this subject" on every subject page (Ifan, 23 Nov 2026): `read_next()` in `build.py`, called from `page()` for article, profile and place pages. Picks the 3 long reads sharing the most rare names with the page (+ any it links to), then the age card. Skip a page with `_RN_SKIP`; long reads keep their own list (`src/related.py`).
 
 ## Older entries
 

@@ -8,7 +8,7 @@ Environment:
   SITE_URL     public address of the site, ending in /   (default: the GitHub Pages address)
   GOATCOUNTER  your GoatCounter code, e.g. "hanescymru", to switch on visitor statistics
 """
-import datetime, html, json, os, re, sys, shutil, zlib
+import datetime, html, json, math, os, re, sys, shutil, zlib
 from xml.sax.saxutils import escape as xesc
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -792,6 +792,8 @@ def page(path, title, desc, main_html, era=None, og_type="article", ld=None, act
     card = card_for(path, title, desc, era)
     first = first_published(path)
     ld_html = SEO.ld_script(SEO.page_ld(BASE_URL, path, title, desc, og_type, ld, main_html, card, published=first))
+    if og_type in ("article", "profile", "place"):
+        main_html += read_next(path, era, main_html)
     rk, rintro = page_refs(path)
     if rk and not path.startswith("story-") and path != "wales-in-10.html":
         main_html += f'<section class="tight page-refs"><div class="wrap narrow">{refs_block(rk, rintro)}</div></section>'
@@ -2466,6 +2468,48 @@ def era_card(eid):
     return (f'<a class="s-card rv" href="era-{eid}.html" data-era="{eid}"><span class="art">{PX.card_img(f"era-{eid}.html", eid) or A.scene(ERA_ART[eid], COL[eid])}</span>'
             f'<div class="txt"><span class="span">{bi("The age", "Yr oes")} · {bi(era["spanEn"], era["spanCy"])}</span><h3>{bi(era["en"], era["cy"])}</h3><p>{bi(era["blurbEn"], era["blurbCy"])}</p>'
             f'</div></a>')
+
+
+_RN_SKIP = {"404.html", "kings-chart.html", "a-z.html", "browse.html", "picture-credits.html", "journey.html"}  # lists and tools, not subjects
+_RN_WORD = re.compile(r"\b[A-ZÂÊÎÔÛŴŶ][a-zâêîôûŵŷáéíóúàèìòùäëïöüÿ’']{3,}\b")
+_RN = {}
+
+
+def _rn_index():
+    """Once per build: the names (capitalised words) in each long read, weighted so rare names count most."""
+    if not _RN:
+        terms = {x["id"]: set(_RN_WORD.findall(" ".join([x["en"], x["sumEn"]] + [p for p in x["pEn"] if isinstance(p, str)]))) for x in F.STORIES}
+        df = {}
+        for ts in terms.values():
+            for t in ts:
+                df[t] = df.get(t, 0) + 1
+        n = len(F.STORIES)
+        w = {t: math.log(n / c) for t, c in df.items() if c <= n * 0.3}
+        _RN.update(terms=terms, w=w)
+    return _RN
+
+
+def read_next(path, era, main_html):
+    """'Read next on this subject' for any page (Ifan, 23 Nov 2026): the same row of four picture cards as at the foot of a
+    long read. Three long reads that share the most names with the page (long reads it already links to count most, the
+    same age a little), then the card of the page's own age (a fourth long read on an age page)."""
+    if path in _RN_SKIP or path.startswith("story-") or "Read next on this subject" in main_html:
+        return ""
+    ix = _rn_index()
+    text = re.sub(r"<[^>]+>", " ", main_html)
+    words = set(_RN_WORD.findall(text))
+    own = era if path == f"era-{era}.html" else None
+    def score(x):
+        ts = ix["terms"][x["id"]]
+        s = sum(ix["w"].get(t, 0) for t in words & ts) / max(1.0, math.sqrt(len(ts)))
+        if f'story-{x["id"]}.html' in main_html:
+            s += 3
+        return s + (0.4 if x["era"] == era else 0)
+    picks = sorted(F.STORIES, key=score, reverse=True)[:4 if (own or era not in ERA) else 3]
+    if not picks or score(picks[-1]) < 0.3:
+        return ""
+    cards = "".join(story_card(y) for y in picks) + (era_card(era) if len(picks) == 3 else "")
+    return section(f'<div class="s-grid four">{cards}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
 
 
 def story_page(x, i):
