@@ -449,6 +449,7 @@ import lawsacts as _LWA  # Law and union: the Laws in Wales Acts (src/lawsacts.p
 import civilwar as _CW  # The Civil War in Wales, 1642–1660: four long reads (src/civilwar.py)
 import letters as _LTRS  # The lost letters of Welsh (src/letters.py)
 import crymychfort as _CRYF  # The Roman fort near Crymych and the camp of Macsen Wledig (src/crymychfort.py)
+import readers as _RDR  # A nation of readers: how the Welsh Bible taught Wales to read (src/readers.py)
 import dictionaries as _WDICT  # The great Welsh dictionaries, from Salesbury to Silvan Evans (src/dictionaries.py)
 import dustveil as _DUSTV  # The dust veil and the Yellow Plague (src/dustveil.py)
 import drovers as _DROV  # The drovers: three long reads (src/drovers.py)
@@ -477,7 +478,7 @@ import firstchurch as _FCH  # Among the first churches in the world (src/firstch
 import worldchangers as _WCH  # Welsh people who changed the world (src/worldchangers.py)
 import hillforts as _HF  # The hill forts of Wales (src/hillforts.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -569,6 +570,9 @@ for _s in STORIES:  # the Roman fort near Crymych (src/crymychfort.py), linked f
 for _l in LEGENDS:  # the Roman fort near Crymych from the retold Dream of Macsen Wledig
     if _l["id"] == "macsen":
         _l["links"] = _l.get("links", []) + [("story-crymych-fort.html", "The Roman fort near Crymych and Macsen’s camp", "Y gaer Rufeinig ger Crymych a gwersyll Macsen")]
+for _s in STORIES:  # A nation of readers (src/readers.py), linked from the long reads on the language, the chapels, the revival, the dictionaries and the Blue Books
+    if _s["id"] in ("language", "chapels", "revival", "welsh-dictionaries", "blue-books", "learning"):
+        _s["links"] = _s.get("links", []) + [("story-nation-of-readers.html", "A nation of readers: how the Welsh Bible taught Wales to read", "Cenedl o ddarllenwyr: sut y dysgodd y Beibl Cymraeg Gymru i ddarllen")]
 for _s in STORIES:  # the great Welsh dictionaries (src/dictionaries.py), linked from the long reads on the language and the lost letters
     if _s["id"] in ("language", "lost-letters"):
         _s["links"] = _s.get("links", []) + [("story-welsh-dictionaries.html", "The great Welsh dictionaries, from Salesbury to Silvan Evans", "Y geiriaduron Cymraeg mawr, o Salesbury i Silvan Evans")]

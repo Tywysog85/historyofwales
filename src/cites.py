@@ -1127,6 +1127,8 @@ from crymychfort import CITES as _CRYFC  # noqa: E402  (The Roman fort near Crym
 S.update(_CRYFC)
 from dictionaries import CITES as _WDICTC  # noqa: E402  (The great Welsh dictionaries, src/dictionaries.py)
 S.update(_WDICTC)
+from readers import CITES as _RDRC  # noqa: E402  (A nation of readers: the Welsh Bible and literacy, src/readers.py)
+S.update(_RDRC)
 from hillforts import CITES as _HFC  # noqa: E402  (The hill forts of Wales, src/hillforts.py)
 S.update(_HFC)
 from dustveil import CITES as _DUSTVC  # noqa: E402  (The dust veil and the Yellow Plague, src/dustveil.py)

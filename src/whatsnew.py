@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "A nation of readers: how the Welsh Bible taught Wales to read", "Cenedl o ddarllenwyr: sut y dysgodd y Beibl Cymraeg Gymru i ddarllen",
+     "A new long read: from William Morgan’s Bible of 1588 and the little Bible of 1630 to Griffith Jones’s circulating schools, Madam Bevan, Thomas Charles, the Sunday schools and Mary Jones, the story of how the Welsh became one of the most literate peoples in Europe.",
+     "Erthygl newydd: o Feibl William Morgan yn 1588 a’r Beibl Bach yn 1630 i ysgolion cylchynol Griffith Jones, Madam Bevan, Thomas Charles, yr ysgolion Sul a Mary Jones, hanes sut y daeth y Cymry yn un o bobloedd mwyaf llythrennog Ewrop.",
+     "story-nation-of-readers.html"),
     ("2026-11-23", "Cadw’s videos of the castles and princes of Wales", "Fideos Cadw am gestyll a thywysogion Cymru",
      "Seventy-four videos from Cadw are now on the Videos page: Castles from the Clouds over Caernarfon, Conwy, Beaumaris and Kidwelly, Bryn Celli Ddu and Neath Abbey rebuilt, Gerald of Wales, the Caerleon baths, and short lives of Hywel Dda, Gruffudd ap Llywelyn, the Lord Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian and Dwynwen, with the Welsh version of each on the Welsh page.",
      "Mae saith deg pedwar o fideos Cadw bellach ar y dudalen Fideos: Cestyll o’r Cymylau dros Gaernarfon, Conwy, Biwmares a Chydweli, Bryn Celli Ddu ac Abaty Nedd wedi’u hailgodi, Gerallt Gymro, baddonau Caerllion, a bywydau byr Hywel Dda, Gruffudd ap Llywelyn, yr Arglwydd Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian a Dwynwen, gyda fersiwn Gymraeg pob un ar y dudalen Gymraeg.",
