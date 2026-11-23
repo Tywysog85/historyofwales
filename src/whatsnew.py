@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Dinas Brân and Monmouth castles, in full", "Cestyll Dinas Brân a Threfynwy, yn llawn",
+     "Six more ten-minute pages: Dinas Brân above Llangollen, castle of the princes of Powys Fadog, with Madog ap Gruffudd Maelor and Powys Fadog in the wars of 1257 to 1282; and Monmouth, birthplace of Henry V, with the fight at Grosmont in 1233 and Agincourt, where Dafydd Gam and the longbowmen of Gwent fought.",
+     "Chwe thudalen deng munud arall: Dinas Brân uwchben Llangollen, castell tywysogion Powys Fadog, gyda Madog ap Gruffudd Maelor a Phowys Fadog yn rhyfeloedd 1257 i 1282; a Threfynwy, man geni Harri V, gyda’r ymladd yn y Grysmwnt yn 1233 ac Agincourt, lle bu Dafydd Gam a saethwyr bwa hir Gwent yn ymladd.",
+     "place-monmouth-castle.html"),
     ("2026-11-23", "Cardigan and Montgomery castles, in full", "Cestyll Aberteifi a Threfaldwyn, yn llawn",
      "Nine more ten-minute pages: Cardigan, the Lord Rhys’s castle, with the first eisteddfod at Christmas 1176, Hywel and Cynan’s capture of 1145, the castles taken in 1165 and William Marshal’s war of 1223; and Montgomery, with the Treaty of 1267, when Llywelyn ap Gruffudd was recognised as Prince of Wales, the Welsh capture of 1095 and the battle of 1644.",
      "Naw tudalen deng munud arall: Aberteifi, castell yr Arglwydd Rhys, gyda’r eisteddfod gyntaf adeg y Nadolig 1176, cipio’r castell gan Hywel a Chynan yn 1145, y cestyll a gipiwyd yn 1165 a rhyfel Wiliam Marshal yn 1223; a Threfaldwyn, gyda Chytundeb 1267, pan gydnabuwyd Llywelyn ap Gruffudd yn Dywysog Cymru, cipio’r castell gan y Cymry yn 1095 a brwydr 1644.",
