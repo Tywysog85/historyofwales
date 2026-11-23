@@ -84,6 +84,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Ifan's 3D reconstructions (23 November 2026)
+- Ifan makes them on his PC in `C:\Users\ifan_\Documents\ChatGPT\Interactive 3D Reconstructions\<name>\outputs` (one offline `<id>.html` with the model packed inside, plus `<id>-preview.jpg`). Only add one when he says it is finished.
+- Stage `<id>.html` and `<id>-preview.jpg`, then `python3 tools/add_recon.py "<staged outputs folder>" <id>`: it splits the file into pieces under 20 MB (Cloudflare takes no file over 25 MiB) in `src/static/recon/<id>/`, keeps his code word for word in `app.js`, and makes `poster.webp`.
+- Add its line to `RECONS` in `src/recon3d.py` (place id, title, card line, two paragraphs in "I", sources from his `website-embed.txt`). It then shows as an "In 3D" box on the place page (loads only on a tap) and a card on courts.html under Map. Add a NEWS line. To update one, run the tool again.
+
 ### Five-minute build check (23 November 2026)
 - `src/short_reads.py` `check()` runs at the end of the build: an English content page under 1,100 words (`short_reads.words`) stops the build, unless it is on `src/short_reads_known.txt` (the 2,083 pages short on 23 Nov), which only warn.
 - The build takes a page off that list by itself once it reaches 1,100 words: commit the changed list. Never add pages to it.

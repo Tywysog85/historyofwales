@@ -27,6 +27,7 @@ import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] mar
 import linkfix as LF  # noqa: E402  (mends broken links to other websites: src/linkfix.py)
 import booklinks as BL  # noqa: E402  (a checked web page for books in the reading lists, src/booklinks.py)
 import llys as LLYS  # noqa: E402  (Llys Rhosyr in 3D: llys-rhosyr.html, src/llys.py, tools/llys3d.src.js -> src/static/llys3d.js)
+import recon3d as R3D  # noqa: E402  (Ifan's own 3D reconstructions, src/recon3d.py)
 import courts as COURTS  # noqa: E402  (more courts in 3D: court-<id>.html, src/courts.py, tools/court-<id>.src.js)
 import ride as RIDE  # noqa: E402  (Ride with Glyndŵr, 1400: ride-glyndwr.html, src/ride.py, src/static/ride.js)
 import evidence as EVID  # noqa: E402  (evidence labels: archaeology, early chronicle, recorded: src/evidence.py)
@@ -1712,7 +1713,7 @@ def place_page(pl):
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
     listen = LSN.page_player("place", pid, pl["en"], pl["cy"], pl["dEn"], pl["dCy"], long_en, long_cy, e) if long_en else ""
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="sites.html">{bi("Places", "Lleoedd")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
+            + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + R3D.place_block(pid, bi, e) + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
@@ -1723,7 +1724,7 @@ def place_page(pl):
     ld = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": pl["en"], "alternateName": pl["cy"], "description": pl["dEn"],
           "geo": {"@type": "GeoCoordinates", "latitude": pl["lat"], "longitude": pl["lon"]}}
     return page(f"place-{pid}.html", f'{pl["en"]} · History of Wales', pl["dEn"], main, era=eid, ld=ld, og_type="place", track=f"place:{pid}",
-                extra=TN_JS if pid in TN.BY_PLACE else "")
+                extra=(TN_JS if pid in TN.BY_PLACE else "") + (R3D.JS if pid in R3D.BY_PLACE else ""))
 
 
 # ---------- trails ----------
@@ -3505,6 +3506,7 @@ def courts_page():
                  "Walk into the halls where the kings and princes of Wales held court, rebuilt in 3D from the excavations, the records and the poems.",
                  "Cerddwch i mewn i’r neuaddau lle cynhaliodd brenhinoedd a thywysogion Cymru eu llys, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
             + section(f'<h2 class="sr-only">{bi("The courts", "Y llysoedd")}</h2><div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', top=True)
+            + (section(f'<div class="play-grid">{R3D.cards(bi, e, lambda p: f"place-{p}.html")}</div>', "Castles in 3D: my own reconstructions", "Cestyll mewn 3D: fy ailgreadau fy hun") if R3D.ready() else "")
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
     return page("courts.html", "The princes’ courts in 3D · History of Wales", "Walk through the royal courts of medieval Wales in 3D: Llys Rhosyr, Aberffraw, Garth Celyn, Dinefwr, Dolwyddelan, Sycharth and Glyndyfrdwy.",
                 main, era="medieval", og_type="website", active="map.html")
@@ -6421,6 +6423,7 @@ style += FAM.CSS
 RIDE.setup(globals())
 COURTS.setup(globals())
 style += COURTS.CSS
+style += R3D.CSS
 
 
 def _court_stills_check():

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Harlech Castle in 3D, my own reconstruction", "Castell Harlech mewn 3D, fy ailgread fy hun",
+     "I have built Harlech in 3D as it stood in about 1325: the great gatehouse, the inner ward, the outer wall round the rock and the steps down to the Water Gate on the sea. Walk round it on the Harlech page, or find it under Map with the princes’ courts in 3D.",
+     "Rwyf wedi adeiladu Harlech mewn 3D fel yr oedd tua 1325: y porthdy mawr, y ward fewnol, y mur allanol o amgylch y graig a’r grisiau i lawr at Borth y Dŵr ar y môr. Crwydrwch o’i amgylch ar dudalen Harlech, neu dewch o hyd iddo dan Map gyda llysoedd y tywysogion mewn 3D.",
+     "place-harlech.html"),
     ("2026-11-23", "Six great cywyddau, now in full", "Chwe chywydd mawr, yn llawn bellach",
      "The whole Welsh text, with my own English beside it, of the elegy for Lleucu Llwyd, Siôn Cent’s two great poems on the vanity of the world, Lewys Glyn Cothi’s lament for his little son Siôn, the elegy for the harpist Siôn Eos and Gruffudd Hiraethog’s song thrush, with the editors of the Welsh editions and the Centre for Advanced Welsh and Celtic Studies thanked on every page.",
      "Testun Cymraeg cyfan, gyda’m Saesneg i wrth ei ochr, marwnad Lleucu Llwyd, dwy gerdd fawr Siôn Cent ar wagedd y byd, galargerdd Lewys Glyn Cothi i’w fab bach Siôn, marwnad y telynor Siôn Eos a cheiliog bronfraith Gruffudd Hiraethog, gyda diolch ar bob tudalen i olygyddion y golygiadau Cymraeg ac i’r Ganolfan Uwchefrydiau Cymreig a Cheltaidd.",
