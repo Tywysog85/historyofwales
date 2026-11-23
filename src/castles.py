@@ -147,7 +147,7 @@ add("Q3398523", "welsh", "Dafydd ap Gruffudd", "Dafydd ap Gruffudd", "1278–128
 add("Q1226281", "welsh", "Gruffudd ap Madog, prince of Powys Fadog", "Gruffudd ap Madog, tywysog Powys Fadog", "c. 1260",
     "Crowning the hill above Llangollen. Its name, the fortress of Brân, is joined in Welsh tradition to Brân the Blessed.",
     "Ar gopa’r bryn uwchben Llangollen. Mae ei enw, caer Brân, ynghlwm yn nhraddodiad Cymru wrth Fendigeidfran.",
-    ["place-llangollen.html", "legend-branwen.html"])
+    ["place-dinasbran.html", "event-gruffudd-ap-madog-and-powys-fadog.html", "person-madog-ap-gruffudd-maelor.html", "place-llangollen.html", "legend-branwen.html"])
 add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap Gruffudd, Tywysog Cymru", "1273",
     "Built by the Prince of Wales on a ridge above the Severn, with a new Welsh town beside it, in sight of the king’s castle at Montgomery.",
     "Fe’i codwyd gan Dywysog Cymru ar grib uwchben afon Hafren, gyda thref Gymreig newydd wrth ei ymyl, yng ngolwg castell y brenin yn Nhrefaldwyn.",
@@ -298,7 +298,7 @@ add("Q1070187", "norman", "William FitzOsbern", "William FitzOsbern", "1067",
 add("Q525635", "norman", "William FitzOsbern", "William FitzOsbern", "c. 1067",
     "Henry V was born here in 1386. Geoffrey of Monmouth, who gave the world the story of Arthur, took his name from this town.",
     "Ganed Harri V yma yn 1386. Cymerodd Sieffre o Fynwy, a roddodd stori Arthur i’r byd, ei enw o’r dref hon.",
-    ["story-arthur.html"])
+    ["place-monmouth-castle.html", "battle-grosmont.html", "battle-agincourt.html", "person-henry-v.html", "person-geoffrey-of-monmouth.html", "story-arthur.html"])
 add("Q1422235", "norman", "Arnulf de Montgomery; the great keep by William Marshal", "Arnulf de Montgomery; y gorthwr mawr gan William Marshal", "1093; keep c. 1200",
     "Harri Tudur was born here in 1457, the Welshman who became King Henry VII.",
     "Ganed Harri Tudur yma yn 1457, y Cymro a ddaeth yn Frenin Harri VII.",

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Dinas Brân and Monmouth castles, in full", "Cestyll Dinas Brân a Threfynwy, yn llawn",
+     "Six more ten-minute pages: Dinas Brân above Llangollen, castle of the princes of Powys Fadog, with Madog ap Gruffudd Maelor and Powys Fadog in the wars of 1257 to 1282; and Monmouth, birthplace of Henry V, with the fight at Grosmont in 1233 and Agincourt, where Dafydd Gam and the longbowmen of Gwent fought.",
+     "Chwe thudalen deng munud arall: Dinas Brân uwchben Llangollen, castell tywysogion Powys Fadog, gyda Madog ap Gruffudd Maelor a Phowys Fadog yn rhyfeloedd 1257 i 1282; a Threfynwy, man geni Harri V, gyda’r ymladd yn y Grysmwnt yn 1233 ac Agincourt, lle bu Dafydd Gam a saethwyr bwa hir Gwent yn ymladd.",
+     "place-monmouth-castle.html"),
     ("2026-11-23", "Twelve new pages from the Dictionary of Welsh Biography and Coflein", "Deuddeg tudalen newydd o’r Bywgraffiadur a Coflein",
      "Eight new lives: Cadwgan ap Bleddyn, king of Powys; Rhys ap Maredudd of Dryslwyn; Sir Gruffudd Llwyd; Gruffudd Young, Owain Glyndŵr’s chancellor; and the poets Gwalchmai ap Meilyr, Dafydd Benfras, Madog Benfras and Siôn Cent. And four new places: Ewenny Priory, St Dogmaels Abbey, Brecon Cathedral and the royal crannog of the kings of Brycheiniog on Llyn Syfaddan.",
      "Wyth bywyd newydd: Cadwgan ap Bleddyn, brenin Powys; Rhys ap Maredudd o’r Dryslwyn; Syr Gruffudd Llwyd; Gruffudd Young, canghellor Owain Glyndŵr; a’r beirdd Gwalchmai ap Meilyr, Dafydd Benfras, Madog Benfras a Siôn Cent. A phedwar lle newydd: Priordy Ewenni, Abaty Llandudoch, Eglwys Gadeiriol Aberhonddu a chrannog brenhinol brenhinoedd Brycheiniog ar Lyn Syfaddan.",
