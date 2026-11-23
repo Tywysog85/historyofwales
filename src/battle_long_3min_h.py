@@ -399,52 +399,6 @@ LONG["hyddgen"] = dict(
     ],
 )
 
-# ---------------------------------------------------------------- Owain's banner at Caernarfon, 2 November 1401
-LONG["caernarfon1401"] = dict(
-    people=["owain-glyndwr"],
-    refs=REFS,
-    en=[
-        "On 2 November 1401, the day after All Saints, Owain Glyndŵr came before Caernarfon with a great host and raised his standard in sight of its walls: a golden dragon on a white field. The garrison came out and drove him off with heavy loss, but the dragon of Wales had been raised before the castle of the English princes of Wales.[[cite:b3h-usk-1401,g05-cadw-caernarfon-more]]",
-        "## Edward’s castle",
-        "Caernarfon castle was begun in 1283, together with the walled borough, and building was still going on when it stopped about 1330.[[cite:g16-cadw-caernarfon]] Edward I and Queen Eleanor first came there in the summer of 1283, and on 25 April 1284 Eleanor gave birth there to Edward of Caernarfon. In 1301 he was made the first English Prince of Wales, a bitter pill for a newly conquered nation.[[cite:g05-cadw-caernarfon-more]]",
-        "In Owain Glyndŵr’s rising the castle and town were besieged again and again by the Welsh and their French allies.[[cite:g16-coflein-caernarfon]]",
-        "## The autumn of 1401",
-        "Owain came north after a summer of victories. In the autumn, Adam of Usk wrote, all North Wales, Cardigan and Powys sided with him.[[cite:b3h-usk-1401]] The king’s great march through Wales in October had never caught him, and Owain had carried off the arms, horses and tents of the prince of Wales to the mountains of Snowdon.[[cite:b3h-usk-1401,b3h-wylie-1401]]",
-        "On 8 October, at Caernarfon, the king had confirmed John Bolde as warden of the castle.[[cite:b3h-wylie-1401]] With winter coming, Bradley writes, Owain thought his presence in the north after so long an absence would do good, and passing into Caernarfonshire he appeared before its stubborn capital.[[cite:b3h-brad-carnarvon]]",
-        "## The golden dragon",
-        "Adam of Usk, who lived through these years, tells it in a few words.[[cite:b3h-usk-1401]]",
-        "> On the morrow of All Hallows, Owen, seeking to lay siege to Caernarvon, there, in the midst of a great host, unfurled his standard, a golden dragon on a white field. | Adam of Usk, under 1401",
-        "The dragon had long been the sign of the Welsh. It was taken as a standard by Welsh kings after the Romans left, and Owain rose under a white banner bearing a golden dragon. Henry Tudor would carry the red dragon on white and green to Bosworth.[[cite:g15-visitwales-dragon]]",
-        "## Driven off",
-        "The garrison was ready. John Bolde had been reinforced with men and money, and with the burgesses of the town beside him he beat off the attack.[[cite:b3h-brad-carnarvon]] Adam of Usk says that Owain, attacked by those within, was put to flight and lost three hundred of his men.[[cite:b3h-usk-1401]]",
-        "The Owain Glyndŵr Society calls the fight the battle of Twthill, after the hill that rises just outside the walls of the town.[[cite:b3h-ogs-1401,b3h-evans-twthill]]",
-        "## The north stays with Owain",
-        "It was a setback, but a small one. All North Wales but the castles and the walled towns around them was still friendly to Owain. The castles in the king’s hands, Criccieth, Harlech, Caernarfon, Conwy, Dolbadarn, Rhuddlan and Beaumaris, could be counted in a moment. Apart from those close to Shropshire and Cheshire, only Denbigh and Ruthin were left to the lords of the March.[[cite:b3h-brad-carnarvon]]",
-        "The commons of Cardigan, pardoned that autumn, were allowed to keep the Welsh tongue, which the English had planned to destroy.[[cite:b3h-usk-1401]] And within weeks Owain was looking beyond Wales: on 29 November 1401 he opened negotiations with Robert III of Scotland and the lords of Ireland, declaring himself an independent sovereign.[[cite:gl-ogs-1401]]",
-        "At the end of January his men harried the lordship of Ruthin and drove its cattle to Snowdon, while Cardigan and Merioneth were at his call.[[cite:b3h-usk-1401]] Sixty years later the same hill above Caernarfon saw another fight, when Jasper Tudur’s men made their last stand at Twthill in October 1461.[[cite:b3h-evans-twthill]]",
-    ],
-    cy=[
-        "Ar 2 Tachwedd 1401, drannoeth Gŵyl yr Holl Saint, daeth Owain Glyndŵr o flaen Caernarfon gyda llu mawr a chodi ei faner yng ngolwg ei muriau: draig aur ar faes gwyn. Daeth y garsiwn allan a’i yrru ymaith gyda cholled drom, ond roedd draig Cymru wedi’i chodi o flaen castell tywysogion Seisnig Cymru.[[cite:b3h-usk-1401,g05-cadw-caernarfon-more]]",
-        "## Castell Edward",
-        "Dechreuwyd castell Caernarfon yn 1283, ynghyd â’r fwrdeistref gaerog, ac roedd yr adeiladu’n dal i fynd ymlaen pan ddaeth i ben tua 1330.[[cite:g16-cadw-caernarfon]] Daeth Edward I a’r Frenhines Eleanor yno gyntaf yn haf 1283, ac ar 25 Ebrill 1284 ganwyd Edward o Gaernarfon yno. Yn 1301 fe’i gwnaed yn Dywysog Cymru Seisnig cyntaf, pilsen chwerw i genedl newydd ei goresgyn.[[cite:g05-cadw-caernarfon-more]]",
-        "Yng ngwrthryfel Owain Glyndŵr bu’r castell a’r dref dan warchae dro ar ôl tro gan y Cymry a’u cynghreiriaid Ffrengig.[[cite:g16-coflein-caernarfon]]",
-        "## Hydref 1401",
-        "Daeth Owain i’r gogledd wedi haf o fuddugoliaethau. Yn yr hydref, ysgrifennodd Adda o Frynbuga, roedd y Gogledd i gyd, Ceredigion a Phowys o’i blaid.[[cite:b3h-usk-1401]] Nid oedd ymdaith fawr y brenin drwy Gymru ym mis Hydref wedi’i ddal o gwbl, ac roedd Owain wedi cludo arfau, ceffylau a phebyll tywysog Cymru i fynyddoedd Eryri.[[cite:b3h-usk-1401,b3h-wylie-1401]]",
-        "Ar 8 Hydref, yng Nghaernarfon, roedd y brenin wedi cadarnhau John Bolde yn geidwad y castell.[[cite:b3h-wylie-1401]] Gyda’r gaeaf yn dod, medd Bradley, credai Owain y gwnâi ei bresenoldeb yn y gogledd les wedi absenoldeb mor hir, ac wrth groesi i Sir Gaernarfon ymddangosodd o flaen ei phrifddinas gyndyn.[[cite:b3h-brad-carnarvon]]",
-        "## Y ddraig aur",
-        "Mae Adda o Frynbuga, a fu fyw drwy’r blynyddoedd hyn, yn ei hadrodd mewn ychydig eiriau.[[cite:b3h-usk-1401]]",
-        "> Drannoeth Calan Gaeaf, dadorchuddiodd Owain, wrth geisio gwarchae ar Gaernarfon, ei faner yno yng nghanol llu mawr, draig aur ar faes gwyn. | Adda o Frynbuga, dan 1401",
-        "Roedd y ddraig wedi bod yn arwydd y Cymry ers amser maith. Fe’i cymerwyd yn faner gan frenhinoedd Cymru wedi i’r Rhufeiniaid ymadael, a chododd Owain dan faner wen â draig aur arni. Byddai Harri Tudur yn cario’r ddraig goch ar wyn a gwyrdd i Bosworth.[[cite:g15-visitwales-dragon]]",
-        "## Ei yrru ymaith",
-        "Roedd y garsiwn yn barod. Roedd John Bolde wedi’i atgyfnerthu â gwŷr ac arian, a chyda bwrdeiswyr y dref wrth ei ochr curodd yr ymosodiad yn ôl.[[cite:b3h-brad-carnarvon]] Dywed Adda o Frynbuga i Owain, wedi i’r rhai oddi mewn ymosod arno, gael ei yrru ar ffo a cholli tri chant o’i wŷr.[[cite:b3h-usk-1401]]",
-        "Mae Cymdeithas Owain Glyndŵr yn galw’r ymladd yn frwydr Twthill, ar ôl y bryn sy’n codi y tu allan i furiau’r dref.[[cite:b3h-ogs-1401,b3h-evans-twthill]]",
-        "## Y gogledd yn aros gydag Owain",
-        "Atalfa oedd hi, ond un fechan. Roedd y Gogledd i gyd ond y cestyll a’r trefi caerog o’u cwmpas yn dal yn gyfeillgar i Owain. Gellid cyfrif mewn eiliad y cestyll yn nwylo’r brenin: Cricieth, Harlech, Caernarfon, Conwy, Dolbadarn, Rhuddlan a Biwmares. Ar wahân i’r rhai’n agos at Swydd Amwythig a Swydd Gaer, dim ond Dinbych a Rhuthun oedd ar ôl i arglwyddi’r Mers.[[cite:b3h-brad-carnarvon]]",
-        "Cafodd gwerin Ceredigion, a gafodd bardwn yr hydref hwnnw, gadw’r iaith Gymraeg, yr oedd y Saeson wedi bwriadu ei dinistrio.[[cite:b3h-usk-1401]] Ac o fewn wythnosau roedd Owain yn edrych y tu hwnt i Gymru: ar 29 Tachwedd 1401 agorodd drafodaethau â Robert III o’r Alban ac arglwyddi Iwerddon, gan ddatgan ei hun yn deyrn annibynnol.[[cite:gl-ogs-1401]]",
-        "Ddiwedd Ionawr anrheithiodd ei wŷr arglwyddiaeth Rhuthun a gyrru ei gwartheg i Eryri, tra oedd Ceredigion a Meirionnydd at ei alwad.[[cite:b3h-usk-1401]] Drigain mlynedd yn ddiweddarach gwelodd yr un bryn uwchben Caernarfon frwydr arall, pan wnaeth gwŷr Siaspar Tudur eu safiad olaf yn Twthill ym mis Hydref 1461.[[cite:b3h-evans-twthill]]",
-    ],
-)
-
 # ---------------------------------------------------------------- Lord Grey taken, 1402
 LONG["grey1402"] = dict(
     people=["owain-glyndwr"],
