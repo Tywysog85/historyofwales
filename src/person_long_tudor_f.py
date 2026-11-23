@@ -253,7 +253,7 @@ LONG["john-williams-archbishop"] = dict(
 
 LONG["richard-vaughan-carbery"] = dict(
     en=[
-        "Richard Vaughan, second Earl of Carbery, was the lord of Golden Grove in the Tywi valley and the king’s commander in south-west Wales in the first years of the war. When the fighting was over he gave shelter at Golden Grove to the writer Jeremy Taylor, who wrote there some of the best-loved books of devotion in the English language, and after 1660 he governed Wales from Ludlow as lord president of the Council in the Marches.",
+        "Richard Vaughan, second Earl of Carbery, was the lord of Golden Grove in the Tywi valley and the king’s commander in south-west Wales (Dyfed) in the first years of the war. When the fighting was over he gave shelter at Golden Grove to the writer Jeremy Taylor, who wrote there some of the best-loved books of devotion in the English language, and after 1660 he governed Wales from Ludlow as lord president of the Council in the Marches.",
         "|| Born | About 1606[[cite:cw-dwb-golden-grove]]",
         "|| Home | Golden Grove (Gelli Aur), near Llandeilo[[cite:cw-dwb-golden-grove]]",
         "|| Member for Carmarthenshire | 1624–29[[cite:cw-dwb-golden-grove]]",
@@ -274,7 +274,7 @@ LONG["richard-vaughan-carbery"] = dict(
         "Richard Vaughan is remembered best as the friend and patron who kept a great writer safe in a hard time, and for the books that came out of his house. Golden Grove, with its later mansion and its parkland, still looks down over the Tywi valley.[[cite:cw-cadw-goldengrove]]",
     ],
     cy=[
-        "Richard Vaughan, ail Iarll Carbery, oedd arglwydd y Gelli Aur yn nyffryn Tywi a chadlywydd y brenin yn ne-orllewin Cymru ym mlynyddoedd cyntaf y rhyfel. Pan ddaeth yr ymladd i ben rhoddodd loches yn y Gelli Aur i’r awdur Jeremy Taylor, a ysgrifennodd yno rai o lyfrau defosiwn mwyaf annwyl yr iaith Saesneg, ac wedi 1660 bu’n llywodraethu Cymru o Lwydlo fel arglwydd lywydd Cyngor y Gororau.",
+        "Richard Vaughan, ail Iarll Carbery, oedd arglwydd y Gelli Aur yn nyffryn Tywi a chadlywydd y brenin yn ne-orllewin Cymru (Dyfed) ym mlynyddoedd cyntaf y rhyfel. Pan ddaeth yr ymladd i ben rhoddodd loches yn y Gelli Aur i’r awdur Jeremy Taylor, a ysgrifennodd yno rai o lyfrau defosiwn mwyaf annwyl yr iaith Saesneg, ac wedi 1660 bu’n llywodraethu Cymru o Lwydlo fel arglwydd lywydd Cyngor y Gororau.",
         "|| Ganed | Tua 1606[[cite:cw-dwb-golden-grove]]",
         "|| Cartref | Y Gelli Aur, ger Llandeilo[[cite:cw-dwb-golden-grove]]",
         "|| Aelod dros Sir Gaerfyrddin | 1624–29[[cite:cw-dwb-golden-grove]]",

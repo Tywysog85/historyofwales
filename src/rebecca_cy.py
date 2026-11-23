@@ -2,7 +2,7 @@
 # The quotations are given in Welsh; their English words are in the source notes (src/rebecca.py).
 P = [
  "Ar noson 13 Mai 1839 tynnodd tyrfa o ddynion â’u hwynebau wedi’u duo, rhai ohonynt mewn dillad merched, y dollborth newydd yn Efail-wen i lawr, ar y ffin rhwng Sir Gaerfyrddin a Sir Benfro. Dyna’r tro cyntaf y cofnodwyd Beca.[[cite:rr-bangor,rr-pack]]",
- "Am bum mlynedd marchogodd Beca a’i merched liw nos ar draws de-orllewin Cymru. Y clwydi oedd y targed a welai pawb, ond y tu ôl iddynt roedd cefn gwlad cyfan dan bwysau: rhenti, degwm, cynaeafau gwael, y tloty, a chylch bach o fonheddwyr a oedd yn landlordiaid, yn ynadon ac yn ymddiriedolwyr y ffyrdd ar yr un pryd. Dyma hanes sut y safodd ffermwyr y de-orllewin dros eu hawliau, a’r hyn a enillasant.[[cite:rr-bangor,rr-rees-2011]]",
+ "Am bum mlynedd marchogodd Beca a’i merched liw nos ar draws de-orllewin Cymru (Dyfed). Y clwydi oedd y targed a welai pawb, ond y tu ôl iddynt roedd cefn gwlad cyfan dan bwysau: rhenti, degwm, cynaeafau gwael, y tloty, a chylch bach o fonheddwyr a oedd yn landlordiaid, yn ynadon ac yn ymddiriedolwyr y ffyrdd ar yr un pryd. Dyma hanes sut y safodd ffermwyr y de-orllewin dros eu hawliau, a’r hyn a enillasant.[[cite:rr-bangor,rr-rees-2011]]",
  "|| Pryd | 1839 hyd 1844, ar ei hanterth yn haf 1843",
  "|| Ble | Sir Gaerfyrddin, Sir Benfro a Sir Aberteifi",
  "|| Yn Saesneg | The Rebecca Riots",

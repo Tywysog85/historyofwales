@@ -174,6 +174,11 @@ Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy;
 - Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
 - Test with Playwright `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`; no permissions = refused.
 
+### Naming the Welsh region beside a bare area (23 November 2026)
+- "South-east Wales" / "y de-ddwyrain" etc. get the region once per paragraph: (Gwent and Morgannwg / Gwent a Morgannwg), (Dyfed), (Gwynedd), (Clwyd). Welsh mutations count: ne-, dde-, ngogledd-, ogledd-.
+- Skip it when the paragraph already names a place or kingdom there, in directions (to the, from the, a wall or corner), headings, quotes, source titles, and when it means Britain, Cornwall/Devon or the Old North.
+- Script used: regex scan of `src/**/*.py` with those filters, then a hand check of every bare "the south-east" before writing (218 added on 23 Nov).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

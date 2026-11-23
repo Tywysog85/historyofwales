@@ -50,7 +50,7 @@ REBECCA_BK = (B, "David Williams", "The Rebecca Riots: A Study in Agrarian Disco
               "Yr astudiaeth glasurol o Beca a’i merched.")
 REBECCA_CH = (B, "David J. V. Jones", "Rebecca’s Children: A Study of Rural Society, Crime, and Protest",
               "Clarendon Press, 1989",
-              "The farmers of the south-west and why they rose.",
+              "The farmers of the south-west (Dyfed) and why they rose.",
               "Ffermwyr y de-orllewin a pham y codasant.")
 COAL_METROPOLIS = (B, "M. J. Daunton", "Coal Metropolis: Cardiff 1870–1914", "Leicester University Press, 1977",
                    "How the docks made Cardiff the coal port of the world.",

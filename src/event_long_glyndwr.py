@@ -196,8 +196,8 @@ CITES.update({
         "Black_Death_in_England"),
     "gl-white-wiki": _wiki(
         "White Book of Rhydderch",
-        "Mostly written in south-west Wales about 1350, the earliest collection of Welsh prose; five scribes, probably working at Strata Florida; most probably made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, Llangeitho, a man learned in Welsh law; now Peniarth MSS 4 and 5, once one book: Peniarth 4 holds the tales now called the Mabinogion, and Peniarth 5 religious texts; its contents are very like those of the Red Book of Hergest.",
-        "Ysgrifennwyd yn bennaf yn ne-orllewin Cymru tua 1350, y casgliad hynaf o ryddiaith Gymraeg; pum copïydd, yn gweithio yn Ystrad Fflur yn ôl pob tebyg; fe’i gwnaed, mae’n debyg, i Rydderch ab Ieuan Llwyd o Barcrhydderch, Llangeitho, gŵr hyddysg yng nghyfraith Hywel; Peniarth 4 a 5 heddiw, un llyfr gynt: yn Peniarth 4 mae’r chwedlau a elwir yn awr y Mabinogion, ac yn Peniarth 5 destunau crefyddol; mae ei gynnwys yn debyg iawn i Lyfr Coch Hergest.",
+        "Mostly written in south-west Wales (Dyfed) about 1350, the earliest collection of Welsh prose; five scribes, probably working at Strata Florida; most probably made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, Llangeitho, a man learned in Welsh law; now Peniarth MSS 4 and 5, once one book: Peniarth 4 holds the tales now called the Mabinogion, and Peniarth 5 religious texts; its contents are very like those of the Red Book of Hergest.",
+        "Ysgrifennwyd yn bennaf yn ne-orllewin Cymru (Dyfed) tua 1350, y casgliad hynaf o ryddiaith Gymraeg; pum copïydd, yn gweithio yn Ystrad Fflur yn ôl pob tebyg; fe’i gwnaed, mae’n debyg, i Rydderch ab Ieuan Llwyd o Barcrhydderch, Llangeitho, gŵr hyddysg yng nghyfraith Hywel; Peniarth 4 a 5 heddiw, un llyfr gynt: yn Peniarth 4 mae’r chwedlau a elwir yn awr y Mabinogion, ac yn Peniarth 5 destunau crefyddol; mae ei gynnwys yn debyg iawn i Lyfr Coch Hergest.",
         "White_Book_of_Rhydderch"),
     "gl-owain-wiki": _wiki(
         "Owain Glyndŵr",

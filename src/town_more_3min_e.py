@@ -772,8 +772,8 @@ _c("t3e-crt-llangollen", ("Canal & River Trust", "Glandŵr Cymru"), "History of 
    "https://canalrivertrust.org.uk/canals-and-rivers/llangollen-canal/history-of-the-llangollen-canal")
 _c("t3e-swt-rocks", ("Shropshire Wildlife Trust", "Ymddiriedolaeth Natur Swydd Amwythig"), "Llanymynech Rocks",
    ("Shropshire Wildlife Trust", "Ymddiriedolaeth Natur Swydd Amwythig"),
-   "From the Welshpool side the quarry cliff rises suddenly from the flat fields of the Morda and Vyrnwy; the hills mark the start of the Oswestry uplands, a limestone outcrop running into north-east Wales; old stone tramways and a winding house remain; a small flock of Hebridean sheep and volunteers keep the grassland open; pearl-bordered fritillaries, reintroduced on the Welsh side, have been seen on the Shropshire side.",
-   "O gyfeiriad y Trallwng cyfyd clogwyn y chwarel yn sydyn o gaeau gwastad y Morda a’r Efyrnwy; mae’r bryniau’n nodi dechrau ucheldir Croesoswallt, brigiad calchfaen sy’n rhedeg i ogledd-ddwyrain Cymru; erys hen dramffyrdd carreg a thŷ weindio; mae praidd bach o ddefaid Hebridaidd a gwirfoddolwyr yn cadw’r glaswelltir yn agored; gwelwyd britheg berlog, a ailgyflwynwyd ar ochr Cymru, ar ochr Swydd Amwythig.",
+   "From the Welshpool side the quarry cliff rises suddenly from the flat fields of the Morda and Vyrnwy; the hills mark the start of the Oswestry uplands, a limestone outcrop running into north-east Wales (Clwyd); old stone tramways and a winding house remain; a small flock of Hebridean sheep and volunteers keep the grassland open; pearl-bordered fritillaries, reintroduced on the Welsh side, have been seen on the Shropshire side.",
+   "O gyfeiriad y Trallwng cyfyd clogwyn y chwarel yn sydyn o gaeau gwastad y Morda a’r Efyrnwy; mae’r bryniau’n nodi dechrau ucheldir Croesoswallt, brigiad calchfaen sy’n rhedeg i ogledd-ddwyrain Cymru (Clwyd); erys hen dramffyrdd carreg a thŷ weindio; mae praidd bach o ddefaid Hebridaidd a gwirfoddolwyr yn cadw’r glaswelltir yn agored; gwelwyd britheg berlog, a ailgyflwynwyd ar ochr Cymru, ar ochr Swydd Amwythig.",
    "https://www.shropshirewildlifetrust.org.uk/nature-reserves/llanymynech-rocks")
 
 ADD["town-llanymynech"] = dict(en=[
@@ -785,7 +785,7 @@ ADD["town-llanymynech"] = dict(en=[
     "## The inventor from the toll-gate",
     "Richard Roberts, one of the great inventors of the age of machines, was born on 22 April 1789 in the toll-gate house at Carreg-hwfa, Llanymynech. At ten he built a spinning-wheel for his mother, and the curate at the parish school saw his gift. He worked as a bargeman on the canal and in the limestone quarries here before he went on to Manchester and London.[[cite:pi-rroberts-dwb]]",
     "## The cliff today",
-    "Coming from Welshpool you see the quarry cliff miles away, rising suddenly from the flat fields by the Morda and Efyrnwy. It is the start of the Oswestry uplands, a ridge of limestone that runs on into north-east Wales. Hebridean sheep graze the grass beneath it, and the pearl-bordered fritillary butterfly, brought back on the Welsh side, has spread across the border.[[cite:t3e-swt-rocks]]",
+    "Coming from Welshpool you see the quarry cliff miles away, rising suddenly from the flat fields by the Morda and Efyrnwy. It is the start of the Oswestry uplands, a ridge of limestone that runs on into north-east Wales (Clwyd). Hebridean sheep graze the grass beneath it, and the pearl-bordered fritillary butterfly, brought back on the Welsh side, has spread across the border.[[cite:t3e-swt-rocks]]",
 ], cy=[
     "## Lle mae tair afon yn cwrdd â’r gwastadedd",
     "Saif y bryn mawr lle daw’r Efyrnwy, y Tanad a’r Cain i lawr o fryniau Cymru i wastadedd Hafren. Mae ei ochrau mor serth fel mai prin bod angen eu hamddiffyn. Ar y gogledd a’r dwyrain gellir gweld o hyd tua 300 metr o ragfuriau dwbl, ac mewn mannau driphlyg, ac ar ganol yr ochr ogleddol roedd mynedfa wedi’i throi i mewn, yr hen ffordd i mewn i’r gaer. Mae ffynnon yn codi y tu mewn iddi.[[cite:t3e-atlas-llanymynech]]",
@@ -795,7 +795,7 @@ ADD["town-llanymynech"] = dict(en=[
     "## Y dyfeisiwr o’r tollborth",
     "Ganed Richard Roberts, un o ddyfeiswyr mawr oes y peiriannau, ar 22 Ebrill 1789 yn nhŷ’r tollborth yng Ngharreg-hwfa, Llanymynech. Yn ddeg oed gwnaeth droell i’w fam, a gwelodd y curad yn ysgol y plwyf ei ddawn. Bu’n gweithio fel badwr ar y gamlas ac yn y chwareli calch yma cyn mynd ymlaen i Fanceinion a Llundain.[[cite:pi-rroberts-dwb]]",
     "## Y clogwyn heddiw",
-    "Wrth ddod o’r Trallwng gwelwch glogwyn y chwarel filltiroedd i ffwrdd, yn codi’n sydyn o’r caeau gwastad ger y Morda a’r Efyrnwy. Dyma ddechrau ucheldir Croesoswallt, cefnen o galchfaen sy’n rhedeg ymlaen i ogledd-ddwyrain Cymru. Mae defaid Hebridaidd yn pori’r glaswellt odano, ac mae’r fritheg berlog, a ddygwyd yn ôl ar ochr Cymru, wedi lledu dros y ffin.[[cite:t3e-swt-rocks]]",
+    "Wrth ddod o’r Trallwng gwelwch glogwyn y chwarel filltiroedd i ffwrdd, yn codi’n sydyn o’r caeau gwastad ger y Morda a’r Efyrnwy. Dyma ddechrau ucheldir Croesoswallt, cefnen o galchfaen sy’n rhedeg ymlaen i ogledd-ddwyrain Cymru (Clwyd). Mae defaid Hebridaidd yn pori’r glaswellt odano, ac mae’r fritheg berlog, a ddygwyd yn ôl ar ochr Cymru, wedi lledu dros y ffin.[[cite:t3e-swt-rocks]]",
 ])
 
 # ---------------------------------------------------------------- Llangrannog

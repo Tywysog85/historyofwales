@@ -1967,7 +1967,7 @@ ADD["The slate museum opens at Llanberis"] = dict(en=[
     "## By steam along the lake",
     "The museum stands at the end of the Llanberis Lake Railway, one of the Great Little Trains of Wales, which runs along the shore of Llyn Padarn. Close by, the machinery of a nineteenth-century incline that carried the slate has been brought back to life, in a restoration that has won awards.[[cite:g16-mw-nsm2006]]",
     "## A treasure of the world",
-    "The museum’s workshops are among the jewels of the slate landscape of north-west Wales.[[cite:g16-llechi-dinorwig]] In July 2021 that landscape became a UNESCO World Heritage Site, and the leader of the bid, Dafydd Wigley, spoke to the committee from the museum itself.[[cite:g16-bbc-slatewhs]] The museum closed in November 2024 for a £21 million renewal.[[cite:g16-bbc-nsm2024]]",
+    "The museum’s workshops are among the jewels of the slate landscape of north-west Wales (Gwynedd).[[cite:g16-llechi-dinorwig]] In July 2021 that landscape became a UNESCO World Heritage Site, and the leader of the bid, Dafydd Wigley, spoke to the committee from the museum itself.[[cite:g16-bbc-slatewhs]] The museum closed in November 2024 for a £21 million renewal.[[cite:g16-bbc-nsm2024]]",
 ], cy=[
     "## Wedi’u codi â balchder",
     "Codwyd y gweithdai yng Ngilfach Ddu â hyder a balchder, yn drysorfa o’r peiriannau, y sgiliau a’r adnoddau oedd eu hangen i redeg chwarel enfawr.[[cite:g16-llechi-dinorwig]] Hwy oedd calon beirianyddol Dinorwig, ac mae eu cysylltiad â’r chwarel uwchben ac â’i ffyrdd a’i rheilffyrdd i’w weld yn eglur o hyd.[[cite:g16-coflein-dinorwic]]",
@@ -1980,7 +1980,7 @@ ADD["The slate museum opens at Llanberis"] = dict(en=[
     "## Ar stêm ar hyd y llyn",
     "Saif yr amgueddfa ar derfyn Rheilffordd Llyn Llanberis, un o Drenau Bach Arbennig Cymru, sy’n rhedeg ar hyd glan Llyn Padarn. Gerllaw, adferwyd peiriannau inclein o’r bedwaredd ganrif ar bymtheg a gludai’r llechi, mewn gwaith adfer a enillodd wobrau.[[cite:g16-mw-nsm2006]]",
     "## Trysor i’r byd",
-    "Mae gweithdai’r amgueddfa ymhlith trysorau tirwedd lechi gogledd-orllewin Cymru.[[cite:g16-llechi-dinorwig]] Ym mis Gorffennaf 2021 daeth y dirwedd honno yn Safle Treftadaeth y Byd UNESCO, a siaradodd arweinydd y cais, Dafydd Wigley, â’r pwyllgor o’r amgueddfa ei hun.[[cite:g16-bbc-slatewhs]] Caeodd yr amgueddfa ym mis Tachwedd 2024 ar gyfer adnewyddiad gwerth £21 miliwn.[[cite:g16-bbc-nsm2024]]",
+    "Mae gweithdai’r amgueddfa ymhlith trysorau tirwedd lechi gogledd-orllewin Cymru (Gwynedd).[[cite:g16-llechi-dinorwig]] Ym mis Gorffennaf 2021 daeth y dirwedd honno yn Safle Treftadaeth y Byd UNESCO, a siaradodd arweinydd y cais, Dafydd Wigley, â’r pwyllgor o’r amgueddfa ei hun.[[cite:g16-bbc-slatewhs]] Caeodd yr amgueddfa ym mis Tachwedd 2024 ar gyfer adnewyddiad gwerth £21 miliwn.[[cite:g16-bbc-nsm2024]]",
 ])
 
 # ---------------------------------------------------------------- That try

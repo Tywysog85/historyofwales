@@ -1485,7 +1485,7 @@ LONG["town-kidwelly"] = dict(rich=True, en=[
     "## The castle",
     "The stone castle, a square inner ward with four great round towers inside a half-round outer wall, was built in the 1270s. Its great gatehouse, begun in the earlier 1300s, was finished in 1422, and after 1485 the castle was granted to Sir Rhys ap Thomas, in whose time a new hall rose in the outer ward.[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]]",
     "## Church and borough",
-    "Between 1107 and 1115 St Mary’s church was given as a priory to the Benedictines of Sherborne, and about 1115 Kidwelly became a borough, one of the oldest in Wales. St Mary’s, with its fine broach spire, is the largest parish church in south-west Wales, and the Gothic Town Hall tells of the town’s Victorian prosperity.[[cite:g03-coflein-kidwelly-church,g03-kidwelly-tc-history]]",
+    "Between 1107 and 1115 St Mary’s church was given as a priory to the Benedictines of Sherborne, and about 1115 Kidwelly became a borough, one of the oldest in Wales. St Mary’s, with its fine broach spire, is the largest parish church in south-west Wales (Dyfed), and the Gothic Town Hall tells of the town’s Victorian prosperity.[[cite:g03-coflein-kidwelly-church,g03-kidwelly-tc-history]]",
     "## Tinplate",
     "The tinplate works set up here in 1737 was the second earliest in the kingdom. Between 1766 and 1768 Thomas Kymer built a three-mile canal and a dock to carry coal from his pits to the coast, and Kymer’s dock was restored in the 1980s with a short stretch of the canal.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
 ], cy=[
@@ -1500,7 +1500,7 @@ LONG["town-kidwelly"] = dict(rich=True, en=[
     "## Y castell",
     "Dechreuwyd y castell carreg, ward fewnol sgwâr gyda phedwar tŵr crwn mawr y tu mewn i fur allanol hanner crwn, yn y 1270au. Dechreuwyd ei borthdy mawr yn gynnar yn y 1300au a’i orffen yn 1422, ac wedi 1485 rhoddwyd y castell i Syr Rhys ap Thomas, ac yn ei gyfnod ef codwyd neuadd newydd yn y ward allanol.[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]]",
     "## Eglwys a bwrdeistref",
-    "Rhwng 1107 a 1115 rhoddwyd eglwys y Santes Fair yn briordy i Fenedictiaid Sherborne, a thua 1115 daeth Cydweli yn fwrdeistref, un o’r hynaf yng Nghymru. Y Santes Fair, â’i meindwr brits cain, yw eglwys blwyf fwyaf de-orllewin Cymru, ac mae Neuadd y Dref Gothig yn adrodd am ffyniant y dref yn oes Fictoria.[[cite:g03-coflein-kidwelly-church,g03-kidwelly-tc-history]]",
+    "Rhwng 1107 a 1115 rhoddwyd eglwys y Santes Fair yn briordy i Fenedictiaid Sherborne, a thua 1115 daeth Cydweli yn fwrdeistref, un o’r hynaf yng Nghymru. Y Santes Fair, â’i meindwr brits cain, yw eglwys blwyf fwyaf de-orllewin Cymru (Dyfed), ac mae Neuadd y Dref Gothig yn adrodd am ffyniant y dref yn oes Fictoria.[[cite:g03-coflein-kidwelly-church,g03-kidwelly-tc-history]]",
     "## Tunplat",
     "Y gwaith tunplat a sefydlwyd yma yn 1737 oedd yr ail gynharaf yn y deyrnas. Rhwng 1766 a 1768 adeiladodd Thomas Kymer gamlas tair milltir a doc i gludo glo o’i byllau i’r arfordir, ac adferwyd doc Kymer yn yr 1980au gyda darn byr o’r gamlas.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
 ])

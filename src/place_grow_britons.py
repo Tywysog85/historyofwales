@@ -84,14 +84,14 @@ GROW["trerceiri"] = dict(en=[
     "## Granite and the Welsh language",
     "The hills have been quarried for their granite, and stone from the quarry on Garn Fôr made the curling stones for the Winter Olympics of 2006. Below, in Nant Gwrtheyrn, Vortigern’s valley, the quarry village of Porth-y-Nant stood empty by 1950, and from 1978 it was made into the National Language Centre, where people come to learn Welsh.[[cite:g72-dp-yreifl]]",
     "## A land of hillforts",
-    "The Iron Age in Wales began around 800 BC, and it was the age of the hillforts: more than six hundred Welsh hills are still crowned with their great enclosures of earth and stone, all dug by hand. Tre’r Ceiri, the highest Iron Age hillfort in north-west Wales, was lived in from about 600 BC through the Roman centuries to AD 410, and its stone houses, about 150 of them, stood in use for nearly a thousand years.[[cite:g02-cadw-prehistoric,ceiri-bangor]]",
+    "The Iron Age in Wales began around 800 BC, and it was the age of the hillforts: more than six hundred Welsh hills are still crowned with their great enclosures of earth and stone, all dug by hand. Tre’r Ceiri, the highest Iron Age hillfort in north-west Wales (Gwynedd), was lived in from about 600 BC through the Roman centuries to AD 410, and its stone houses, about 150 of them, stood in use for nearly a thousand years.[[cite:g02-cadw-prehistoric,ceiri-bangor]]",
 ], cy=[
     "## Tri chopa",
     "Mae gan Yr Eifl, the Rivals yn Saesneg, dri chopa, pob un ar wahân i’r lleill. Garn Ganol yn y canol, 564 metr o uchder a charnedd ar ei phen, yw’r uchaf. Mae Garn Fôr yn codi i 444 metr ar y gogledd, uwchben clogwyni’r Graig Ddu. Saif Tre’r Ceiri, 485 metr, ar y dwyrain. Ar ddiwrnod clir mae’r olygfa o’r copa’n cynnwys Ynys Manaw, Mynyddoedd Wicklow yn Iwerddon, Ardal y Llynnoedd a Bae Ceredigion i gyd.[[cite:g72-dp-yreifl]]",
     "## Gwenithfaen a’r Gymraeg",
     "Chwarelwyd y bryniau am eu gwenithfaen, a gwnaed y cerrig cyrlio ar gyfer Gemau Olympaidd y Gaeaf 2006 o garreg chwarel Garn Fôr. Islaw, yn Nant Gwrtheyrn, roedd pentref chwarel Porth-y-Nant yn wag erbyn 1950, ac o 1978 fe’i troswyd yn Ganolfan Iaith Genedlaethol, lle daw pobl i ddysgu Cymraeg.[[cite:g72-dp-yreifl]]",
     "## Gwlad y bryngaerau",
-    "Dechreuodd Oes yr Haearn yng Nghymru tua 800 CC, a hi oedd oes y bryngaerau: mae dros chwe chant o fryniau Cymru’n dal i gael eu coroni gan eu clostiroedd mawr o bridd a cherrig, pob un wedi’i gloddio â llaw. Bu pobl yn byw yn Nhre’r Ceiri, bryngaer uchaf Oes yr Haearn yng ngogledd-orllewin Cymru, o tua 600 CC drwy’r canrifoedd Rhufeinig hyd OC 410, a bu ei thai cerrig, tua 150 ohonynt, yn cael eu defnyddio am bron i fil o flynyddoedd.[[cite:g02-cadw-prehistoric,ceiri-bangor]]",
+    "Dechreuodd Oes yr Haearn yng Nghymru tua 800 CC, a hi oedd oes y bryngaerau: mae dros chwe chant o fryniau Cymru’n dal i gael eu coroni gan eu clostiroedd mawr o bridd a cherrig, pob un wedi’i gloddio â llaw. Bu pobl yn byw yn Nhre’r Ceiri, bryngaer uchaf Oes yr Haearn yng ngogledd-orllewin Cymru (Gwynedd), o tua 600 CC drwy’r canrifoedd Rhufeinig hyd OC 410, a bu ei thai cerrig, tua 150 ohonynt, yn cael eu defnyddio am bron i fil o flynyddoedd.[[cite:g02-cadw-prehistoric,ceiri-bangor]]",
 ])
 
 GROW["castellhenllys"] = dict(en=[

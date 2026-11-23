@@ -48,7 +48,7 @@ LONG = {
    "Harri was born at Pembroke Castle in 1457, a grandson of Owain Tudur of Penmynydd on Ynys Môn. For fourteen years he had lived in exile in Brittany and France. All that time the Welsh bards had been singing of y mab darogan, the son of prophecy, who would come to win back the crown of Britain for the Welsh, and many of them sang that Harri was the one.",
    "## The landing",
    "He sailed from Harfleur in Normandy with a small army of French and Breton soldiers and English and Welsh exiles, perhaps two or three thousand men. They landed at Mill Bay, and it is told that Harri knelt on the shore and said the psalm Judica me, Deus: ‘Judge me, O God, and plead my cause.’",
-   "There is also a story of Rhys ap Thomas, the most powerful man in south-west Wales, who had sworn that Harri would enter Wales only over his body. It is said that he kept his word by lying under Mullock Bridge, near Dale, while Harri’s army marched over it, and then rode to join him.",
+   "There is also a story of Rhys ap Thomas, the most powerful man in south-west Wales (Dyfed), who had sworn that Harri would enter Wales only over his body. It is said that he kept his word by lying under Mullock Bridge, near Dale, while Harri’s army marched over it, and then rode to join him.",
    "## The march to Bosworth",
    "From Dale the army marched through Haverfordwest and north along the coast to Cardigan and Machynlleth, then east through Welshpool into England. All along the way the Welsh came to join him. Rhys ap Thomas brought a large force of men from the south. On 22 August 1485 Harri won the battle of Bosworth under the banner of the red dragon, and the grandson of a family from Môn became King Henry VII."],
   ["Cilfach fach â llethrau serth ar benrhyn Dale, wrth geg Aberdaugleddau yn Sir Benfro, yw Mill Bay. Mae’n dawel heddiw, ond ar noson 7 Awst 1485 dyma’r fan lle trodd hanes Prydain, oherwydd yma y daeth Harri Tudur adref i Gymru i hawlio coron.",
@@ -56,7 +56,7 @@ LONG = {
    "Ganwyd Harri yng Nghastell Penfro yn 1457, yn ŵyr i Owain Tudur o Benmynydd ar Ynys Môn. Am bedair blynedd ar ddeg bu’n byw’n alltud yn Llydaw ac yn Ffrainc. Yr holl amser hwnnw bu beirdd Cymru’n canu am y mab darogan, a fyddai’n dod i ennill coron Prydain yn ôl i’r Cymry, a chanodd llawer ohonynt mai Harri oedd hwnnw.",
    "## Y glaniad",
    "Hwyliodd o Harfleur yn Normandi gyda byddin fach o filwyr Ffrengig a Llydewig ac alltudion o Loegr a Chymru, rhyw ddwy neu dair mil o wŷr efallai. Glaniasant ym Mill Bay, a dywedir i Harri benlinio ar y lan a dweud y salm Judica me, Deus: ‘Barn fi, O Dduw, a dadlau fy nadl.’",
-   "Mae stori hefyd am Rys ap Thomas, gŵr mwyaf grymus de-orllewin Cymru, a oedd wedi tyngu na ddeuai Harri i Gymru ond dros ei gorff. Dywedir iddo gadw ei air drwy orwedd dan Bont Mullock, ger Dale, tra martsiai byddin Harri drosti, ac yna marchogaeth i ymuno ag ef.",
+   "Mae stori hefyd am Rys ap Thomas, gŵr mwyaf grymus de-orllewin Cymru (Dyfed), a oedd wedi tyngu na ddeuai Harri i Gymru ond dros ei gorff. Dywedir iddo gadw ei air drwy orwedd dan Bont Mullock, ger Dale, tra martsiai byddin Harri drosti, ac yna marchogaeth i ymuno ag ef.",
    "## Y daith i Bosworth",
    "O Dale martsiodd y fyddin drwy Hwlffordd ac i’r gogledd ar hyd yr arfordir i Aberteifi a Machynlleth, yna i’r dwyrain drwy’r Trallwng i Loegr. Ar hyd y ffordd daeth y Cymry i ymuno ag ef. Daeth Rhys ap Thomas â llu mawr o wŷr o’r de. Ar 22 Awst 1485 enillodd Harri frwydr Bosworth dan faner y ddraig goch, a daeth ŵyr i deulu o Fôn yn Frenin Harri VII."]),
 
