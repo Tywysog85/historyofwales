@@ -237,11 +237,20 @@ SEE = {
     "robbie-regan": ["nathan-cleverly", "steve-robinson", "johnny-owen", "jimmy-wilde", "joe-calzaghe"],
     "enzo-maccarinelli": ["joe-calzaghe", "nathan-cleverly", "colin-jones", "freddie-welsh", "steve-robinson"],
     "nathan-cleverly": ["joe-calzaghe", "robbie-regan", "enzo-maccarinelli", "freddie-welsh", "lauren-price"],
+    "lord-davies-llandinam": ["gwilym-davies", "david-davies-llandinam", "gwendoline-margaret-davies", "henry-richard"],   # src/fivepeople.py
+    "gwilym-davies": ["lord-davies-llandinam", "ifan-ab-owen-edwards", "henry-richard", "gwendoline-margaret-davies"],
+    "thomas-jones-khasi": ["william-morgan", "pantycelyn"],
+    "geraint-h-jenkins": ["iolo-morganwg", "theophilus-evans", "william-morgan"],
+    "william-morgan": ["william-salesbury", "edmwnd-prys", "john-davies-mallwyd", "thomas-jones-khasi"],
+    "henry-richard": ["lord-davies-llandinam", "gwilym-davies"],
+    "david-davies-llandinam": ["lord-davies-llandinam"],
+    "gwendoline-margaret-davies": ["lord-davies-llandinam", "gwilym-davies"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {
     "helena": "croes-naid", "llywelyn-ap-gruffudd": "croes-naid", "dafydd-ap-gruffudd": "croes-naid",
     "rowland-jones": "celts",
+    "lord-davies-llandinam": "voice-for-peace", "gwilym-davies": "voice-for-peace", "thomas-jones-khasi": "world",
 }
 
 

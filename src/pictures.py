@@ -1038,6 +1038,13 @@ PAGE["person-rowland-jones.html"] = "c:" + _RJP.TOP + "@50% 45%"
 for _fig in _RJP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
+import fivepeople as _FVP  # four new people, 23 November 2026 (src/fivepeople.py): a real place at the top of each page
+for _pid, _file in _FVP.TOP.items():
+    PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 45%"
+for _fig in _FVP.FIGS.values():
+    if _fig[0] not in EXTRA:
+        EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
 # R. W. Morgan (src/person_long_industrial_n.py, 20 November 2026); shown from Commons until fetch_photos keeps a copy
 PAGE["person-r-w-morgan.html"] = "c:Y Punch Cymraeg cartoon, April 1858.jpg"
 EXTRA["Y Punch Cymraeg cartoon, April 1858.jpg"] = ("Ellis Owen Ellis, Y Punch Cymraeg, 1858 (National Library of Wales)", "Public domain", _PD,

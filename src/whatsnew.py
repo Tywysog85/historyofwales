@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Five Welsh lives: Lord Davies, Gwilym Davies, Thomas Jones of the Khasi Hills, Geraint H. Jenkins and William Morgan", "Pum bywyd Cymreig: yr Arglwydd Davies, Gwilym Davies, Thomas Jones Bryniau Khasia, Geraint H. Jenkins a William Morgan",
+     "New ten-minute lives of Lord Davies, who gave Wales the Temple of Peace; Gwilym Davies, who sent the first Message of Peace and Goodwill from the children of Wales; Thomas Jones, the miller from Montgomeryshire who gave the Khasi people their alphabet; and the historian Geraint H. Jenkins, with a fuller life of Bishop William Morgan and his Bible of 1588.",
+     "Hanesion deng munud newydd am yr Arglwydd Davies, a roddodd y Deml Heddwch i Gymru; Gwilym Davies, a anfonodd Neges Heddwch ac Ewyllys Da gyntaf plant Cymru; Thomas Jones, y melinydd o Sir Drefaldwyn a roddodd eu gwyddor i bobl Khasi; a’r hanesydd Geraint H. Jenkins, gyda hanes llawnach yr Esgob William Morgan a’i Feibl yn 1588.",
+     "person-lord-davies-llandinam.html"),
     ("2026-11-23", "Myrddin’s apple trees and six more Black Book poems, each on its own page", "Afallennau Myrddin a chwe cherdd arall o’r Llyfr Du, pob un ar ei thudalen ei hun",
      "Seven poems of the Black Book of Carmarthen now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the Apple Trees, the Birch Trees and the Oianau of Myrddin, the dialogue of Myrddin and Taliesin, the Tenby poem, Geraint son of Erbin at Llongborth, and Llym awel.",
      "Mae gan saith o gerddi Llyfr Du Caerfyrddin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Afallennau, Bedwenni ac Oianau Myrddin, ymddiddan Myrddin a Thaliesin, cerdd Dinbych, Geraint fab Erbin yn Llongborth, a Llym awel.",

@@ -1214,7 +1214,6 @@ people/william-grove
 people/william-jones
 people/william-jones-orientalist
 people/william-mathias
-people/william-morgan
 people/william-preece
 people/william-price
 people/william-salesbury
