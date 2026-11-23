@@ -277,3 +277,275 @@ LONG["cardigan1145"] = dict(
         "-> event-the-first-eisteddfod.html | Yr eisteddfod gyntaf, Nadolig 1176",
     ],
 )
+
+
+LONG["cardigan1165"] = dict(
+    people=["yr-arglwydd-rhys", "owain-gwynedd"],
+    refs=REFS + [GERALD, TURVEY],
+    en=[
+        "In the autumn of 1165, in the same months as Henry II’s great army was turned back on the Berwyn, the Lord Rhys broke the "
+        "walls of Cardigan and took its castle, the last stronghold of the Clares in Ceredigion. Soon afterwards he took Cilgerran, "
+        "high above the gorge of the Teifi, and the whole of Ceredigion was his. He held it for the rest of his life.[[cite:b3f-brut-1165,b3f-lloyd-1165,g07-dwb-rhys]]",
+        "## A son of Crug Mawr",
+        "Rhys ap Gruffudd was born to fight for this land. He was the younger son of Gruffudd ap Rhys ap Tewdwr, prince of "
+        "Deheubarth, and of Gwenllian, daughter of Gruffudd ap Cynan of Gwynedd.[[cite:pm-rhys-dwb]] His father had fought beside "
+        "the princes of Gwynedd at Crug Mawr in 1136, the great victory two miles from Cardigan, and Gerald of Wales gave the "
+        "glory of that day to Gruffudd’s ‘furious onset’.[[cite:ct-gerald-crugmawr,bt-lloyd-crug]]",
+        "Rhys was only four when his father died, and the lead passed to his half-brothers Anarawd and Cadell. At thirteen he was "
+        "already fighting, with his brother Maredudd under Cadell, in 1146.[[cite:pm-rhys-dwb]] In the next ten years the brothers "
+        "rebuilt the old kingdom of Deheubarth. They drove the Clares from Ceredigion and the Cliffords from Cantref Bychan, and "
+        "when Maredudd died in 1155 Rhys became sole ruler of the whole south.[[cite:pm-rhys-dwb]]",
+        "## Winning back Ceredigion",
+        "The brothers began with the land and left the castle for later. In 1150, when Hywel ab Owain Gwynedd had made himself "
+        "lord of the whole province, Cadell, Maredudd and Rhys, ‘vindicating the ancient territorial rights of their house’, took "
+        "from him everything south of the Aeron.[[cite:ct-lloyd-1145]] In 1151 they won most of the north and rebuilt the castle "
+        "of Ystrad Meurig, and two years later the reconquest was complete.[[cite:ct-lloyd-1145]]",
+        "So by 1153 the old kingdom of Ceredigion was ruled again by the house of Dinefwr, the line of Rhys ap Tewdwr. Only the "
+        "castle at the mouth of the Teifi was missing.[[cite:ct-lloyd-1145,pm-hywel-dwb]]",
+        "## The castle that held out",
+        "Ceredigion had been won back from the house of Gwynedd by 1153, but one castle in it had never been Welsh. Cardigan, at "
+        "the mouth of the Teifi, had held out against the victors of Crug Mawr in 1136, against a Danish fleet in 1138, and against "
+        "Hywel and Cynan in 1145.[[cite:ct-lloyd-1136,ct-lloyd-1138,ct-lloyd-1145]] It could be supplied by sea, and its keeper "
+        "Robert fitz Stephen held it for the Clares.[[cite:g04-dwb-cadwaladr,ct-lloyd-1145]]",
+        "-> battle-hywel-and-cynan-at-cardigan.html | Hywel and Cynan at Cardigan, 1145",
+        "## 1158: ‘the lord Rhys’",
+        "In 1158 Henry II forced Rhys to submit. He lost Ceredigion and much of Ystrad Tywi, and from that time the chronicles call "
+        "him not king but ‘the lord Rhys’, the name by which Wales has known him ever since.[[cite:g07-dwb-rhys]] The Clares "
+        "came back into Ceredigion under Earl Roger of Hertford, and Rhys was left with a small part of his father’s lands.[[cite:g07-dwb-rhys,b3f-lloyd-1165]]",
+        "He did not wait long. On 1 July 1163 he did homage to the king at Woodstock, with the other princes of Wales, but Lloyd "
+        "writes that the peace did not last.[[cite:b3f-lloyd-1165]] The Brut says that Rhys soon saw that the king ‘fulfilled "
+        "nothing of what he had promised’.[[cite:b3f-brut-1165]]",
+        "## Einion ab Anarawd",
+        "The spark was a killing. Rhys’s young nephew Einion ab Anarawd, whom Lloyd calls ‘gallant’, was murdered in his sleep by "
+        "one of his own men, and the killer was sheltered by Earl Roger of Clare.[[cite:b3f-lloyd-1165]] For Rhys this was both a "
+        "wrong to his family and a sign of what the earl meant to do in Ceredigion.",
+        "So in 1164, the Brut says, Rhys ‘manfully entered the territory of Roger, earl of Clare, the man on whose account his "
+        "nephew Einon, son of Anarawd, had been slain’.[[cite:b3f-brut-1165]] He destroyed the castles of Aber Rheidol and of "
+        "Mabwynion, ‘and reconquered a second time the whole of Ceredigion’. Lloyd adds that little else but the town and castle "
+        "of Cardigan remained in English hands.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",
+        "## The year of Corwen",
+        "Henry answered with the greatest army yet brought against Wales. It met a Wales united as never before. Lloyd writes that "
+        "the Welsh drew together ‘in a close union and confederacy of which earlier Welsh history can scarcely show an example’, "
+        "with Owain Gwynedd as their leader.[[cite:b3f-lloyd-1165]]",
+        "The Brut names them all. Against the king came Owain Gwynedd and Cadwaladr with all Gwynedd, the lord Rhys with all South "
+        "Wales, and the princes of Powys and of the land between Wye and Severn, ‘and together, united and undaunted, they came "
+        "into Edeyrnion, and encamped at Corwen’.[[cite:b3f-brut-1165]]",
+        "The king never reached them. A few chosen Welshmen fought his men in the woods of the Ceiriog valley, and on the bare "
+        "moors of the Berwyn the storm and rain came down and his food ran out. He went back to England, and Lloyd judges that "
+        "from then on he gave up the idea of conquering Wales. For Owain Gwynedd ‘it was the crowning moment of his career’.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",
+        "-> event-henry-ii-turned-back.html | Henry II turned back, 1165",
+        "## Cardigan falls",
+        "Rhys turned at once to finish what he had begun. The castle of Cardigan was still held for Earl Roger by Robert fitz "
+        "Stephen.[[cite:b3f-lloyd-1165]] About 1 November 1165, Lloyd writes, it was given up to Rhys by a Welsh cleric named "
+        "Rhygyfarch, and razed to the ground. Lloyd thinks from his name that Rhygyfarch may have come of the famous family of "
+        "Bishop Sulien of Llanbadarn.[[cite:b3f-lloyd-1165]] The castle’s own historians tell that Rhys took it with scaling "
+        "ladders.[[cite:ct-cc-timeline]]",
+        "The chronicler set it down with pride:",
+        "> The same year, the lord Rhys attacked the walls of Aberteivi and its castle, which he broke down and burned, and carried off a vast booty and he seized the castle of Cilgerran, and took Robert, son of Stephen, and imprisoned him. | Brut y Tywysogion, the year 1164 (for 1165)",
+        "The garrison were allowed to leave with half their goods.[[cite:b3f-lloyd-1165]] After seventy years of Norman rule the "
+        "castle on the Teifi was Welsh at last, and Lloyd counts it the final end of the power of the Clares in Ceredigion.[[cite:b3f-lloyd-1165]]",
+        "## Robert fitz Stephen",
+        "The captive keeper was a kinsman. Robert was the son of Stephen, constable of Cardigan, and of Nest, the daughter of Rhys "
+        "ap Tewdwr, so he and Rhys were cousins.[[cite:g04-bj-1171,ct-lloyd-1136]] Robert was kept in Rhys’s prison for more "
+        "than three years.[[cite:b3f-lloyd-1165]]",
+        "In 1168, the Brut says, ‘Robert, son of Stephen, was released from the prison of the lord Rhys, his friend’, and Diarmait "
+        "son of Murchad took him to Ireland, where they landed and won a castle.[[cite:g07-brut-1168]] So the keeper of Cardigan "
+        "went on from Rhys’s prison to become one of the first Normans in Ireland, and Henry II would follow him there in 1171.[[cite:g07-brut-1168,g04-bj-1171]]",
+        "## Cilgerran",
+        "After Cardigan came Cilgerran, a few miles up the Teifi. Its castle had probably been raised first as a ringwork by Gerald "
+        "of Windsor in 1108, on a rock above the deep gorge of the Teifi and the Plysog stream.[[cite:g04-cadw-cilgerran]] Rhys "
+        "took it, and with it the way into Emlyn.[[cite:b3f-brut-1165,g07-dwb-rhys]]",
+        "In 1166 the Normans of Pembroke and the Flemings came to win it back. ‘After many of their men had been killed, they "
+        "returned home empty handed’, the Brut says, and the second time they fought ‘in vain, without getting the castle’.[[cite:b3f-brut-1166]] "
+        "Lloyd adds that every attempt that year to drive Rhys from the lower Teifi failed.[[cite:b3f-lloyd-1165]]",
+        "-> battle-cilgerran-held-twice.html | Cilgerran held twice, 1166",
+        "## The year after",
+        "The year 1166 was a year of victories for the Welsh. Henry sailed from Southampton in March and was away from England "
+        "for fully four years, and the princes made the most of it.[[cite:b3f-lloyd-1165]] In the north Owain Gwynedd took "
+        "Basingwerk and scattered the troops sent to rebuild it, while in the south Rhys held the lower Teifi against every "
+        "attempt to move him.[[cite:b3f-lloyd-1165]]",
+        "In 1167 Rhys came north to help Owain and Cadwaladr, and for three months they besieged the king’s castle of Rhuddlan "
+        "until it fell.[[cite:b3f-lloyd-1165]] The prince who had won Cardigan was now fighting for Wales from one end of the "
+        "country to the other.",
+        "## Lord of Ceredigion",
+        "Lloyd sums up the result. Rhys now held Ceredigion, Ystrad Tywi and a large part of Dyfed, and he would hold them for the "
+        "rest of his life.[[cite:b3f-lloyd-1165,g07-dwb-rhys]] In the same year, the Brut records, a convent of monks came for the "
+        "first time to Strata Florida.[[cite:b3f-brut-1165]]",
+        "That abbey had been founded on 1 June 1164 on land given by none other than Robert fitz Stephen. After 1165 Rhys greatly "
+        "enlarged its lands, opening the hills of Pumlumon to its flocks, and a great church began to rise beside the Teifi. Welsh "
+        "princes came to regard it as wholly their own.[[cite:t3e-lloyd-strataflorida]]",
+        "## The peace of 1171",
+        "Six years later the king himself came to terms. In 1171, on his way to Ireland, Henry II met Rhys at Pembroke and gave him "
+        "Ceredigion, Ystrad Tywi, Ystlwyf and Efelffre. Rhys rode from the castle of Aberteifi to meet him, and had the horses he "
+        "had promised the king gathered at Aberteifi.[[cite:g04-bj-1171,ct-brut-1171]]",
+        "Rhys gathered eighty-six of the promised horses, and Lewis tells of the long cavalcade led from Cardigan to Pembroke.[[cite:g04-bj-1171,ct-lewis-1171]] "
+        "The king took only thirty-six, ‘not from want of them’, the Brut says, ‘but to express his thanks to Rhys’, and he set "
+        "free Rhys’s son Hywel, who had long been a hostage in England.[[cite:g04-bj-1171]]",
+        "The next year Henry made Rhys justice over the whole of South Wales.[[cite:g04-bj-1171]] For the rest of his life, Lloyd "
+        "writes, Rhys held a position of unquestioned supremacy in the south.[[cite:ct-lloyd-1171]]",
+        "## A castle of stone",
+        "Rhys did not leave Cardigan in ruins. ‘In that summer’, the Brut says of 1171, ‘the lord Rhys built the castle of "
+        "Aberteivi, with stone and mortar, which he had previously demolished, when he took it from the earl of Clare’.[[cite:ct-brut-1171]] "
+        "Lloyd writes that he meant Aberteifi to be the chief stronghold of his lands, and that the new castle rose on the ruins "
+        "of Robert fitz Stephen’s fortress, ‘a visible emblem of the power of a prince’.[[cite:ct-lloyd-1171]]",
+        "There, at Christmas 1176, Rhys held the gathering of poets and musicians, with two chairs for the victors, that is "
+        "remembered as the first eisteddfod on record. It had been proclaimed a year before across Wales, England, Scotland and "
+        "Ireland.[[cite:ct-brut-1176,ct-lloyd-1176]]",
+        "-> event-the-first-eisteddfod.html | The first eisteddfod, Christmas 1176",
+        "The broken walls of 1165 had become the seat of the first Welshman of his time. In Lloyd’s words, the eisteddfod honoured "
+        "‘the prince whose gifts of leadership had made him the first Welshman of his time’.[[cite:ct-lloyd-1176]]",
+        "## The prince at home",
+        "Cardigan stayed at the heart of Rhys’s rule. In 1188 he entertained Archbishop Baldwin and Gerald of Wales there, and "
+        "stood with his sons Maelgwn and Gruffudd by the bridge while the archbishop preached the Crusade on the Pembrokeshire "
+        "bank.[[cite:ct-gerald-1188,ct-lloyd-1188]] Gerald tells how Rhys’s fool, John Spang, teased his master that if Gerald "
+        "had preached in Welsh, not one of Rhys’s men would have been left at home.[[cite:ct-gerald-spang]] Then Rhys rode with "
+        "his guests from the castle of Aberteifi through the whole of Ceredigion to the Dyfi.[[cite:ct-gerald-1188]]",
+        "Rhys died on 28 April 1197. The chronicler mourned him as ‘the head and shield and strength of the South and of all Wales, "
+        "and the hope and defence of all the tribes of the Britons’, and the verses on his tomb say that Wales, now widowed, "
+        "grieves.[[cite:g07-brut-1197]] Lloyd calls him the greatest of the princes of Deheubarth.[[cite:ct-lloyd-sons]]",
+        "## The key of all Wales",
+        "The castle Rhys won in 1165 was soon given a famous name. After his death his sons were rivals for his lands, and in 1199 "
+        "Maelgwn gave up Cardigan to King John in return for a charter to the four cantrefs of Ceredigion and Emlyn.[[cite:ct-lloyd-1199]] "
+        "The chronicler called it, in his grief, ‘Aber Teiui allwed holl Gymry’, Cardigan, the key of all Wales.[[cite:ct-brut-1200]] "
+        "Sixteen years later Llywelyn ab Iorwerth and the princes of Wales won the key back, on 26 December 1215.[[cite:b3g-lloyd-1215]]",
+        "-> battle-llywelyns-march-on-the-south.html | Llywelyn’s march on the south, 1215",
+        "## What stands today",
+        "Little of Rhys’s own castle can be seen now. The walls that stand above the Teifi are mostly from a rebuilding of about "
+        "1244 to 1254, after the castle had passed to the crown.[[cite:g02-cadw-cardigancastle]] But the castle’s own historians "
+        "believe that the Lord Rhys’s hall lies deep beneath the lawn inside the walls, and in the garden stands a figure of Rhys "
+        "with sword and spear, carved from the stump of an old oak.[[cite:ct-cc-explore]]",
+        "## More on Cardigan",
+        "-> place-cardigan.html | Cardigan Castle",
+        "-> person-yr-arglwydd-rhys.html | The Lord Rhys",
+        "-> event-the-lord-rhys.html | The age of the Lord Rhys",
+        "-> battle-the-lord-rhys-takes-the-castles.html | The Lord Rhys takes the castles",
+    ],
+    cy=[
+        "Yn hydref 1165, yn yr un misoedd ag y trowyd byddin fawr Harri II yn ôl ar y Berwyn, torrodd yr Arglwydd Rhys furiau "
+        "Aberteifi a chipio’i chastell, cadarnle olaf y Clariaid yng Ngheredigion. Yn fuan wedyn cipiodd Gilgerran, yn uchel uwchben "
+        "ceunant y Teifi, a daeth Ceredigion gyfan yn eiddo iddo. Fe’i daliodd am weddill ei oes.[[cite:b3f-brut-1165,b3f-lloyd-1165,g07-dwb-rhys]]",
+        "## Mab Crug Mawr",
+        "Ganed Rhys ap Gruffudd i ymladd dros y wlad hon. Roedd yn fab ieuengaf Gruffudd ap Rhys ap Tewdwr, tywysog Deheubarth, a "
+        "Gwenllian, merch Gruffudd ap Cynan o Wynedd.[[cite:pm-rhys-dwb]] Ymladdasai ei dad ochr yn ochr â thywysogion Gwynedd yng "
+        "Nghrug Mawr yn 1136, y fuddugoliaeth fawr ddwy filltir o Aberteifi, a rhoddodd Gerallt Gymro ogoniant y dydd hwnnw i "
+        "ruthr ffyrnig Gruffudd.[[cite:ct-gerald-crugmawr,bt-lloyd-crug]]",
+        "Dim ond pedair oed oedd Rhys pan fu farw ei dad, ac aeth yr arweiniad i’w hanner brodyr Anarawd a Chadell. Yn dair ar ddeg "
+        "roedd eisoes yn ymladd, gyda’i frawd Maredudd dan Gadell, yn 1146.[[cite:pm-rhys-dwb]] Yn y deng mlynedd nesaf ailadeiladodd "
+        "y brodyr hen deyrnas Deheubarth. Gyrasant y Clariaid o Geredigion a’r Cliffordiaid o Gantref Bychan, a phan fu farw Maredudd "
+        "yn 1155 daeth Rhys yn unig reolwr y de cyfan.[[cite:pm-rhys-dwb]]",
+        "## Adennill Ceredigion",
+        "Dechreuodd y brodyr â’r tir a gadael y castell tan wedyn. Yn 1150, pan oedd Hywel ab Owain Gwynedd wedi’i wneud ei hun yn "
+        "arglwydd y dalaith gyfan, cymerodd Cadell, Maredudd a Rhys, gan hawlio hen dir eu tŷ, y cyfan i’r de o Aeron oddi arno.[[cite:ct-lloyd-1145]] "
+        "Yn 1151 enillasant y rhan fwyaf o’r gogledd ac ailgodi castell Ystrad Meurig, a dwy flynedd wedyn roedd yr adennill yn gyflawn.[[cite:ct-lloyd-1145]]",
+        "Felly erbyn 1153 roedd hen deyrnas Ceredigion dan reolaeth tŷ Dinefwr eto, llinach Rhys ap Tewdwr. Dim ond y castell ar aber "
+        "y Teifi oedd ar goll.[[cite:ct-lloyd-1145,pm-hywel-dwb]]",
+        "## Y castell a ddaliodd",
+        "Roedd Ceredigion wedi’i hadennill oddi ar dŷ Gwynedd erbyn 1153, ond roedd un castell ynddi na fu erioed yn Gymreig. Daliasai "
+        "Aberteifi, ar aber y Teifi, yn erbyn buddugwyr Crug Mawr yn 1136, yn erbyn llynges o Ddaniaid yn 1138, ac yn erbyn Hywel a "
+        "Chynan yn 1145.[[cite:ct-lloyd-1136,ct-lloyd-1138,ct-lloyd-1145]] Gellid ei gyflenwi o’r môr, a daliai ei geidwad Robert fitz "
+        "Stephen ef i’r Clariaid.[[cite:g04-dwb-cadwaladr,ct-lloyd-1145]]",
+        "-> battle-hywel-and-cynan-at-cardigan.html | Hywel a Chynan yn Aberteifi, 1145",
+        "## 1158: ‘yr Arglwydd Rhys’",
+        "Yn 1158 gorfododd Harri II Rhys i ymostwng. Collodd Geredigion a llawer o Ystrad Tywi, ac o’r amser hwnnw mae’r croniclau’n "
+        "ei alw nid yn frenin ond yn ‘yr Arglwydd Rhys’, yr enw yr adwaenodd Cymru ef wrtho byth oddi ar hynny.[[cite:g07-dwb-rhys]] "
+        "Daeth y Clariaid yn ôl i Geredigion dan yr Iarll Roger o Hertford, a gadawyd Rhys â rhan fach o diroedd ei dad.[[cite:g07-dwb-rhys,b3f-lloyd-1165]]",
+        "Nid arhosodd yn hir. Ar 1 Gorffennaf 1163 talodd wrogaeth i’r brenin yn Woodstock, gyda thywysogion eraill Cymru, ond mae "
+        "Lloyd yn ysgrifennu na pharhaodd yr heddwch.[[cite:b3f-lloyd-1165]] Dywed y Brut i Rhys weld yn fuan na chyflawnodd y brenin "
+        "ddim o’r hyn a addawsai.[[cite:b3f-brut-1165]]",
+        "## Einion ab Anarawd",
+        "Llofruddiaeth oedd y wreichionen. Llofruddiwyd nai ifanc Rhys, Einion ab Anarawd, a eilw Lloyd yn ‘ddewr’, yn ei gwsg gan un "
+        "o’i wŷr ei hun, a chysgodwyd y llofrudd gan yr Iarll Roger o Clare.[[cite:b3f-lloyd-1165]] I Rhys roedd hyn yn gam i’w deulu "
+        "ac yn arwydd o’r hyn a fwriadai’r iarll yng Ngheredigion.",
+        "Felly yn 1164, medd y Brut, aeth Rhys yn wrol i diriogaeth Roger, iarll Clare, y gŵr y lladdwyd Einion fab Anarawd, ei nai, o’i "
+        "achos.[[cite:b3f-brut-1165]] Dinistriodd gestyll Aber Rheidol a Mabwynion, ac adennill Ceredigion gyfan yr eildro. Ychwanega "
+        "Lloyd mai prin dim ond tref a chastell Aberteifi a arhosodd yn nwylo’r Saeson.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",
+        "## Blwyddyn Corwen",
+        "Atebodd Harri â’r fyddin fwyaf a ddygwyd erioed yn erbyn Cymru. Cyfarfu â Chymru unedig fel na bu erioed o’r blaen. Mae Lloyd "
+        "yn ysgrifennu i’r Cymry ddod ynghyd mewn undeb a chynghrair clòs na all hanes cynharach Cymru prin ddangos ei fath, ac Owain "
+        "Gwynedd yn arweinydd iddynt.[[cite:b3f-lloyd-1165]]",
+        "Mae’r Brut yn eu henwi i gyd. Yn erbyn y brenin daeth Owain Gwynedd a Chadwaladr â holl Wynedd, yr Arglwydd Rhys â holl Ddeheudir "
+        "Cymru, a thywysogion Powys a’r wlad rhwng Gwy a Hafren, ac yn unol a di-ofn daethant i Edeirnion a gwersyllu yng Nghorwen.[[cite:b3f-brut-1165]]",
+        "Ni chyrhaeddodd y brenin hwy erioed. Ymladdodd ychydig o Gymry dethol â’i wŷr yng nghoedwigoedd dyffryn Ceiriog, ac ar "
+        "rostiroedd moel y Berwyn daeth y storm a’r glaw a phallodd ei fwyd. Aeth yn ôl i Loegr, a barn Lloyd yw iddo, o hynny ymlaen, "
+        "roi’r gorau i’r syniad o goncro Cymru. I Owain Gwynedd dyma uchafbwynt ei yrfa.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",
+        "-> event-henry-ii-turned-back.html | Troi Harri II yn ôl, 1165",
+        "## Aberteifi’n syrthio",
+        "Trodd Rhys ar unwaith i orffen yr hyn a ddechreuasai. Roedd castell Aberteifi’n cael ei ddal i’r Iarll Roger gan Robert fitz "
+        "Stephen o hyd.[[cite:b3f-lloyd-1165]] Tua 1 Tachwedd 1165, medd Lloyd, ildiwyd ef i Rhys gan glerigwr o Gymro o’r enw "
+        "Rhygyfarch, a’i chwalu i’r llawr. Tybia Lloyd o’i enw y gallai Rhygyfarch fod o deulu enwog yr Esgob Sulien o Lanbadarn.[[cite:b3f-lloyd-1165]] "
+        "Dywed haneswyr y castell ei hun i Rhys ei gipio ag ysgolion.[[cite:ct-cc-timeline]]",
+        "Cofnododd y croniclwr y peth yn falch:",
+        "> Yr un flwyddyn yr ymosododd yr Arglwydd Rhys ar furiau Aberteifi a’i chastell, a’u torri a’u llosgi, a dwyn ysbail dirfawr, a chipiodd gastell Cilgerran, a dal Robert fab Stephen a’i garcharu. | Brut y Tywysogion, y flwyddyn 1164 (am 1165)",
+        "Caniatawyd i’r garsiwn adael gyda hanner eu heiddo.[[cite:b3f-lloyd-1165]] Wedi saith deg mlynedd o reolaeth Normanaidd roedd "
+        "y castell ar lan y Teifi yn Gymreig o’r diwedd, ac mae Lloyd yn ei gyfrif yn ddiwedd terfynol ar rym y Clariaid yng Ngheredigion.[[cite:b3f-lloyd-1165]]",
+        "## Robert fitz Stephen",
+        "Perthynas oedd y ceidwad a ddaliwyd. Roedd Robert yn fab i Stephen, cwnstabl Aberteifi, ac i Nest, merch Rhys ap Tewdwr, felly "
+        "roedd ef a Rhys yn gefndryd.[[cite:g04-bj-1171,ct-lloyd-1136]] Cadwyd Robert yng ngharchar Rhys am fwy na thair blynedd.[[cite:b3f-lloyd-1165]]",
+        "Yn 1168, medd y Brut, rhyddhawyd Robert fab Stephen o garchar yr Arglwydd Rhys, ei gyfaill, ac aeth Diarmait fab Murchad ag ef "
+        "i Iwerddon, lle glaniasant ac ennill castell.[[cite:g07-brut-1168]] Felly aeth ceidwad Aberteifi o garchar Rhys i fod yn un o’r "
+        "Normaniaid cyntaf yn Iwerddon, a byddai Harri II yn ei ddilyn yno yn 1171.[[cite:g07-brut-1168,g04-bj-1171]]",
+        "## Cilgerran",
+        "Wedi Aberteifi daeth Cilgerran, ychydig filltiroedd i fyny’r Teifi. Mae’n debyg i’w gastell gael ei godi gyntaf yn amddiffynfa "
+        "gylch gan Gerallt o Windsor yn 1108, ar graig uwchben ceunant dwfn y Teifi a nant Plysog.[[cite:g04-cadw-cilgerran]] Cipiodd "
+        "Rhys ef, a chydag ef y ffordd i Emlyn.[[cite:b3f-brut-1165,g07-dwb-rhys]]",
+        "Yn 1166 daeth Normaniaid Penfro a’r Fflemingiaid i’w ennill yn ôl. Wedi lladd llawer o’u gwŷr, dychwelasant adref yn waglaw, "
+        "medd y Brut, a’r ail dro ymladdasant yn ofer heb gael y castell.[[cite:b3f-brut-1166]] Ychwanega Lloyd i bob ymgais y flwyddyn "
+        "honno i yrru Rhys o waelod y Teifi fethu.[[cite:b3f-lloyd-1165]]",
+        "-> battle-cilgerran-held-twice.html | Dal Cilgerran ddwywaith, 1166",
+        "## Y flwyddyn wedyn",
+        "Blwyddyn o fuddugoliaethau i’r Cymry oedd 1166. Hwyliodd Harri o Southampton ym Mawrth a bu oddi cartref o Loegr am bedair "
+        "blynedd gyfan, a gwnaeth y tywysogion y gorau o hynny.[[cite:b3f-lloyd-1165]] Yn y gogledd cipiodd Owain Gwynedd Ddinas Basing "
+        "a gwasgaru’r milwyr a anfonwyd i’w ailgodi, tra daliai Rhys waelod y Teifi yn y de yn erbyn pob ymgais i’w symud.[[cite:b3f-lloyd-1165]]",
+        "Yn 1167 daeth Rhys i’r gogledd i helpu Owain a Chadwaladr, ac am dri mis buont yn gwarchae ar gastell y brenin yn Rhuddlan nes "
+        "iddo syrthio.[[cite:b3f-lloyd-1165]] Roedd y tywysog a enillodd Aberteifi bellach yn ymladd dros Gymru o un pen i’r wlad i’r llall.",
+        "## Arglwydd Ceredigion",
+        "Mae Lloyd yn crynhoi’r canlyniad. Daliai Rhys bellach Geredigion, Ystrad Tywi a rhan fawr o Ddyfed, a byddai’n eu dal am weddill "
+        "ei oes.[[cite:b3f-lloyd-1165,g07-dwb-rhys]] Yr un flwyddyn, cofnoda’r Brut, daeth cwfaint o fynaich am y tro cyntaf i Ystrad Fflur.[[cite:b3f-brut-1165]]",
+        "Sefydlwyd yr abaty hwnnw ar 1 Mehefin 1164 ar dir a roddwyd gan neb llai na Robert fitz Stephen. Wedi 1165 helaethodd Rhys ei "
+        "diroedd yn fawr, gan agor bryniau Pumlumon i’w ddiadellau, a dechreuodd eglwys fawr godi ar lan y Teifi. Daeth tywysogion Cymru "
+        "i’w ystyried yn eiddo llwyr iddynt hwy.[[cite:t3e-lloyd-strataflorida]]",
+        "## Heddwch 1171",
+        "Chwe blynedd yn ddiweddarach daeth y brenin ei hun i gytundeb. Yn 1171, ar ei ffordd i Iwerddon, cyfarfu Harri II â Rhys ym "
+        "Mhenfro a rhoi iddo Geredigion, Ystrad Tywi, Ystlwyf ac Efelffre. Marchogodd Rhys o gastell Aberteifi i’w gyfarfod, a chasglwyd "
+        "y meirch a addawsai i’r brenin yn Aberteifi.[[cite:g04-bj-1171,ct-brut-1171]]",
+        "Casglodd Rhys chwe cheffyl a phedwar ugain o’r meirch a addawyd, ac mae Lewis yn sôn am yr osgordd hir a arweiniwyd o Aberteifi i Benfro.[[cite:g04-bj-1171,ct-lewis-1171]] "
+        "Cymerodd y brenin dri deg a chwech yn unig, nid o’u heisiau, medd y Brut, ond i ddangos ei ddiolch i Rhys, a rhyddhaodd "
+        "Hywel fab Rhys, a fu’n wystl yn Lloegr ers tro.[[cite:g04-bj-1171]]",
+        "Y flwyddyn wedyn gwnaeth Harri Rhys yn ustus dros Ddeheudir Cymru gyfan.[[cite:g04-bj-1171]] Am weddill ei oes, medd Lloyd, "
+        "daliai Rhys oruchafiaeth ddiamheuol yn y de.[[cite:ct-lloyd-1171]]",
+        "## Castell o garreg",
+        "Ni adawodd Rhys Aberteifi’n adfail. ‘Yn yr haf hwnnw’, medd y Brut am 1171, ‘y cododd yr Arglwydd Rhys gastell Aberteifi â "
+        "charreg a morter, a ddinistriasai o’r blaen, pan gymerodd ef oddi ar iarll Clare’.[[cite:ct-brut-1171]] Mae Lloyd yn ysgrifennu "
+        "ei fod am wneud Aberteifi’n brif gadarnle ei diroedd, ac i’r castell newydd godi ar adfeilion caer Robert fitz Stephen, yn "
+        "arwydd gweladwy o rym tywysog.[[cite:ct-lloyd-1171]]",
+        "Yno, adeg Nadolig 1176, cynhaliodd Rhys y cynulliad o feirdd a cherddorion, gyda dwy gadair i’r buddugwyr, a gofir fel yr "
+        "eisteddfod gyntaf ar glawr. Fe’i cyhoeddwyd flwyddyn ynghynt drwy Gymru, Lloegr, yr Alban ac Iwerddon.[[cite:ct-brut-1176,ct-lloyd-1176]]",
+        "-> event-the-first-eisteddfod.html | Yr eisteddfod gyntaf, Nadolig 1176",
+        "Roedd muriau drylliedig 1165 wedi troi’n llys Cymro cyntaf ei oes. Yng ngeiriau Lloyd, anrhydeddodd yr eisteddfod y tywysog a "
+        "oedd, drwy ei ddawn i arwain, yn Gymro cyntaf ei oes.[[cite:ct-lloyd-1176]]",
+        "## Y tywysog gartref",
+        "Arhosodd Aberteifi wrth galon teyrnasiad Rhys. Yn 1188 croesawodd yr Archesgob Baldwin a Gerallt Gymro yno, a safodd gyda’i "
+        "feibion Maelgwn a Gruffudd ger y bont tra pregethai’r archesgob y Groesgad ar lan Sir Benfro.[[cite:ct-gerald-1188,ct-lloyd-1188]] "
+        "Mae Gerallt yn adrodd sut y tynnodd ffŵl Rhys, John Spang, goes ei feistr: pe bai Gerallt wedi pregethu yn Gymraeg, ni fyddai "
+        "un o wŷr Rhys ar ôl gartref.[[cite:ct-gerald-spang]] Yna marchogodd Rhys gyda’i westeion o gastell Aberteifi drwy Geredigion "
+        "gyfan hyd at y Ddyfi.[[cite:ct-gerald-1188]]",
+        "Bu farw Rhys ar 28 Ebrill 1197. Galarodd y croniclwr amdano fel pen a tharian a chadernid y De a holl Gymru, a gobaith ac "
+        "amddiffyn holl genhedloedd y Brytaniaid, ac mae’r penillion ar ei fedd yn dweud bod Cymru, yn weddw yn awr, yn galaru.[[cite:g07-brut-1197]] "
+        "Mae Lloyd yn ei alw’n fwyaf o dywysogion Deheubarth.[[cite:ct-lloyd-sons]]",
+        "## Allwedd holl Gymry",
+        "Cyn hir rhoddwyd enw enwog i’r castell a enillodd Rhys yn 1165. Wedi ei farw bu ei feibion yn ymgiprys am ei diroedd, ac yn "
+        "1199 ildiodd Maelgwn Aberteifi i’r Brenin John yn gyfnewid am siarter i bedwar cantref Ceredigion ac Emlyn.[[cite:ct-lloyd-1199]] "
+        "Galwodd y croniclwr hi, yn ei alar, yn ‘Aber Teiui allwed holl Gymry’.[[cite:ct-brut-1200]] Un mlynedd ar bymtheg yn ddiweddarach "
+        "enillodd Llywelyn ab Iorwerth a thywysogion Cymru’r allwedd yn ôl, ar 26 Rhagfyr 1215.[[cite:b3g-lloyd-1215]]",
+        "-> battle-llywelyns-march-on-the-south.html | Ymgyrch Llywelyn yn y de, 1215",
+        "## Yr hyn sy’n sefyll heddiw",
+        "Ychydig o gastell Rhys ei hun sydd i’w weld bellach. Mae’r muriau sy’n sefyll uwchben y Teifi gan mwyaf o ailgodi o tua 1244 "
+        "hyd 1254, wedi i’r castell fynd i’r goron.[[cite:g02-cadw-cardigancastle]] Ond cred haneswyr y castell fod neuadd yr Arglwydd "
+        "Rhys yn ddwfn dan y lawnt o fewn y muriau, ac yn yr ardd saif delw o Rhys â chleddyf a gwaywffon, wedi’i cherfio o fonyn hen dderwen.[[cite:ct-cc-explore]]",
+        "## Rhagor am Aberteifi",
+        "-> place-cardigan.html | Castell Aberteifi",
+        "-> person-yr-arglwydd-rhys.html | Yr Arglwydd Rhys",
+        "-> event-the-lord-rhys.html | Oes yr Arglwydd Rhys",
+        "-> battle-the-lord-rhys-takes-the-castles.html | Yr Arglwydd Rhys yn cipio’r cestyll",
+    ],
+)
