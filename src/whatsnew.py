@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The Welsh Tract in Pennsylvania, in full", "Y Tir Cymreig ym Mhennsylvania, yn llawn",
+     "The Welsh Tract is now a ten-minute read: the Quakers of Meirionnydd and Maldwyn who held to their faith through prison, the voyage of the Lyon in 1682 and Dr Edward Jones’s letter home to Bala, Thomas Lloyd of Dolobran governing Pennsylvania, the fight for a Welsh Barony, Rowland Ellis of Bryn Mawr, Ellis Pugh’s Annerch i’r Cymru of 1721, the first Welsh book printed in America, and the Welsh names still on the map.",
+     "Mae’r Tir Cymreig bellach yn ddarlleniad deng munud: Crynwyr Meirionnydd a Maldwyn a ddaliodd at eu ffydd drwy garchar, mordaith y Lyon yn 1682 a llythyr Dr Edward Jones adref i’r Bala, Thomas Lloyd o Ddolobran yn llywodraethu Pennsylvania, yr ymdrech dros Farwniaeth Gymreig, Rowland Ellis o Fryn Mawr, Annerch i’r Cymru Ellis Pugh yn 1721, y llyfr Cymraeg cyntaf a argraffwyd yn America, a’r enwau Cymraeg sydd ar y map o hyd.",
+     "event-the-welsh-tract.html"),
     ("2026-11-23", "Owain Glyndŵr’s War of Independence, and the Pennal Letter", "Rhyfel Annibyniaeth Owain Glyndŵr, a Llythyr Pennal",
      "Two new long reads: the whole story of Owain’s war from Glyndyfrdwy to the prince in the mountains, with the parliaments, the French alliance and the Tripartite Indenture, and the Pennal Letter of 1406 article by article, with its archbishop at St Davids, its Welsh-speaking clergy and its two universities.",
      "Dwy erthygl newydd: holl hanes rhyfel Owain o Lyndyfrdwy hyd at y tywysog yn y mynyddoedd, gyda’r seneddau, y cynghrair â Ffrainc a’r Cytundeb Tridarn, a Llythyr Pennal 1406 fesul erthygl, gyda’i archesgob yn Nhyddewi, ei glerigwyr Cymraeg a’i ddwy brifysgol.",
