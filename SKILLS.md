@@ -195,6 +195,12 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
 - Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
 
+### Poems from a modern (copyright) edition, with permission (23 November 2026)
+- The Centre (CAWCS, Angharad Elias) agreed, 23 Nov 2026, that the site may give the Welsh text of the cywyddau Ifan asked about, if the Welsh editions' authorship is acknowledged.
+- Whole poem = three files in `src/poems_full/` (see `src/welshtexts_full.py`); the `.json` `note` is an [en, cy] pair that names the edition, the editor and the Centre, and `where` names the text's source and the edition.
+- Welsh fetched from cy.wikisource with `index.php?title=...&action=render` (the raw page only transcludes djvu pages), a few seconds apart: the API rate-limits fast (429).
+- maryjones.us has no texts of the cywyddwyr; web.archive.org is blocked from the cloud.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Six great cywyddau, now in full", "Chwe chywydd mawr, yn llawn bellach",
+     "The whole Welsh text, with my own English beside it, of the elegy for Lleucu Llwyd, Siôn Cent’s two great poems on the vanity of the world, Lewys Glyn Cothi’s lament for his little son Siôn, the elegy for the harpist Siôn Eos and Gruffudd Hiraethog’s song thrush, with the editors of the Welsh editions and the Centre for Advanced Welsh and Celtic Studies thanked on every page.",
+     "Testun Cymraeg cyfan, gyda’m Saesneg i wrth ei ochr, marwnad Lleucu Llwyd, dwy gerdd fawr Siôn Cent ar wagedd y byd, galargerdd Lewys Glyn Cothi i’w fab bach Siôn, marwnad y telynor Siôn Eos a cheiliog bronfraith Gruffudd Hiraethog, gyda diolch ar bob tudalen i olygyddion y golygiadau Cymraeg ac i’r Ganolfan Uwchefrydiau Cymreig a Cheltaidd.",
+     "text-lleucu-llwyd.html"),
     ("2026-11-23", "Cardigan and Montgomery castles, in full", "Cestyll Aberteifi a Threfaldwyn, yn llawn",
      "Nine more ten-minute pages: Cardigan, the Lord Rhys’s castle, with the first eisteddfod at Christmas 1176, Hywel and Cynan’s capture of 1145, the castles taken in 1165 and William Marshal’s war of 1223; and Montgomery, with the Treaty of 1267, when Llywelyn ap Gruffudd was recognised as Prince of Wales, the Welsh capture of 1095 and the battle of 1644.",
      "Naw tudalen deng munud arall: Aberteifi, castell yr Arglwydd Rhys, gyda’r eisteddfod gyntaf adeg y Nadolig 1176, cipio’r castell gan Hywel a Chynan yn 1145, y cestyll a gipiwyd yn 1165 a rhyfel Wiliam Marshal yn 1223; a Threfaldwyn, gyda Chytundeb 1267, pan gydnabuwyd Llywelyn ap Gruffudd yn Dywysog Cymru, cipio’r castell gan y Cymry yn 1095 a brwydr 1644.",
