@@ -249,6 +249,9 @@ EVENTS_MORE = [
  ("modern",2026,0,0,"05-07","A bigger Senedd","Senedd fwy",
   "Wales elects 96 members of the Senedd, up from 60, using a new proportional voting system.",
   "Mae Cymru’n ethol 96 o aelodau i’r Senedd, i fyny o 60, gan ddefnyddio system bleidleisio gyfrannol newydd.",0,"senedd","2026_Senedd_election"),
+ ("medieval",1295,0,0,"","From Llanfaes to Newborough","O Lan-faes i Niwbwrch",
+  "Edward I builds Beaumaris Castle beside the Welsh port of Llanfaes and moves its people across Môn to Rhosyr, where the new town of Newborough has its charter in 1303.",
+  "Mae Edward I yn codi Castell Biwmares ger porthladd Cymreig Llan-faes ac yn symud ei bobl ar draws Môn i Rosyr, lle caiff tref newydd Niwbwrch ei siarter yn 1303.",0,"beaumaris",""),
 ]
 
 # (slug, era, dates, nameEn, nameCy, epiEn, epiCy, bioEn, bioCy, wikiTitle, after_slug, moreEn, moreCy)
@@ -286,8 +289,8 @@ PEOPLE_MORE = [
  ("siwan","medieval","c. 1191–1237","Joan, Lady of Wales","Siwan","Princess and peacemaker","Tywysoges a heddychwraig",
   "Daughter of King John of England and wife of Llywelyn Fawr, she often negotiated between Wales and England.",
   "Merch y Brenin John o Loegr a gwraig Llywelyn Fawr, a fu’n aml yn cyfryngu rhwng Cymru a Lloegr.","Joan,_Lady_of_Wales","llywelyn-fawr",
-  "In 1230 Llywelyn found her with the Norman lord William de Braose and had him hanged. She was later forgiven, and on her death Llywelyn founded a friary at Llanfaes in her memory. Saunders Lewis made her story into the play ‘Siwan’.",
-  "Yn 1230 daliodd Llywelyn hi gyda’r arglwydd Normanaidd Gwilym Brewys a chrogwyd ef. Fe’i maddeuwyd yn ddiweddarach, ac ar ei marwolaeth sefydlodd Llywelyn frodordy yn Llan-faes er cof amdani. Gwnaeth Saunders Lewis ei stori’n ddrama, ‘Siwan’."),
+  "On her death in 1237 Llywelyn founded a friary at Llanfaes in her memory, and Saunders Lewis made her the heroine of the play ‘Siwan’.",
+  "Ar ei marwolaeth yn 1237 sefydlodd Llywelyn frodordy yn Llan-faes er cof amdani, a gwnaeth Saunders Lewis hi’n arwres y ddrama ‘Siwan’."),
  ("guto-r-glyn","medieval","c. 1435–c. 1493","Guto’r Glyn","Guto’r Glyn","Poet of the gentry","Bardd yr uchelwyr",
   "One of the greatest of the Poets of the Nobility, who praised patrons across Wales in strict-metre verse.",
   "Un o fawrion Beirdd yr Uchelwyr, a ganodd fawl i noddwyr ledled Cymru yn y mesurau caeth.","Guto%27r_Glyn","owain-glyndwr",

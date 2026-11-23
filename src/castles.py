@@ -192,7 +192,7 @@ add("Q4667053", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys",
 add("Q2713117", "welsh", "Yr Arglwydd Rhys and the princes of Deheubarth", "Yr Arglwydd Rhys a thywysogion Deheubarth", "late 12th–13th century",
     "Welsh tradition holds that Dinefwr was the royal seat of Deheubarth, one of the three chief courts named in the Laws of Hywel Dda.",
     "Yn ôl traddodiad Cymru, Dinefwr oedd prif lys Deheubarth, un o’r tri phrif lys a enwir yng Nghyfraith Hywel Dda.",
-    ["place-dinefwr.html", "person-yr-arglwydd-rhys.html", "story-hywel.html"])
+    ["place-dinefwr.html", "event-the-lord-rhys.html", "person-yr-arglwydd-rhys.html", "person-hywel-dda.html", "battle-coed-llathen-and-cymerau.html", "event-the-rising-of-rhys-ap-maredudd.html", "story-hywel.html"])
 add("Q3401324", "welsh", "The princes of Deheubarth, probably Rhys Gryg", "Tywysogion Deheubarth, Rhys Gryg yn ôl pob tebyg", "1220s",
     "On a lone hill above the Tywi, one of the great stone castles of the Welsh princes of the south.",
     "Ar fryn unig uwchben afon Tywi, un o gestyll carreg mawr tywysogion Cymru yn y de.")
@@ -246,7 +246,7 @@ add("Q540964", "crown", "Edward I, with Master James of St George", "Edward I, g
 add("Q756815", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "from 1295",
     "Never finished, and the most perfectly planned castle in Britain: walls within walls, built on a marsh by the Menai Strait.",
     "Ni chafodd erioed ei orffen, a dyma’r castell â’r cynllun mwyaf perffaith ym Mhrydain: muriau o fewn muriau, wedi’u codi ar gors ger y Fenai.",
-    ["place-beaumaris.html"])
+    ["place-beaumaris.html", "event-from-llanfaes-to-newborough.html", "person-siwan.html", "battle-red-hill-beaumaris.html", "person-james-of-st-george.html"])
 add("Q1585938", "crown", "Edward I", "Edward I", "1277–1282",
     "The river Clwyd was straightened to bring ships to its walls. The Statute of Rhuddlan of 1284 was sealed here.",
     "Sythwyd afon Clwyd i ddod â llongau at ei muriau. Seliwyd Statud Rhuddlan 1284 yma.",
