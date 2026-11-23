@@ -80,12 +80,12 @@ CITES["g15-ulas-margam"] = dict(short=("University of Leicester Archaeological S
     note=("Baldwins’ integrated iron and steel works at Margam opened in 1920; No. 3 blast furnace was probably finished by 1941; after the war Baldwins became part of the Steel Company of Wales, which rebuilt the Margam furnaces and built the Abbey Works on reclaimed land to the south; in the 1950s two new furnaces were built, and later a new deep-water harbour; once No. 4 and No. 5 were working, Nos 1 and 2 were demolished, but No. 3 was kept as a stand-by and brought back into service in 1991–92.",
           "Agorodd gwaith haearn a dur integredig Baldwins ym Margam yn 1920; mae’n debyg i ffwrnais chwyth Rhif 3 gael ei gorffen erbyn 1941; wedi’r rhyfel daeth Baldwins yn rhan o Gwmni Dur Cymru, a ailgododd ffwrneisi Margam a chodi Gwaith yr Abaty ar dir a adenillwyd i’r de; yn y 1950au codwyd dwy ffwrnais newydd, ac yn ddiweddarach harbwr dŵr dwfn newydd; unwaith yr oedd Rhif 4 a Rhif 5 yn gweithio, dymchwelwyd Rhif 1 a 2, ond cadwyd Rhif 3 wrth gefn a’i ddefnyddio eto yn 1991–92."),
     url="https://web.archive.org/web/20120409142240/http://www.le.ac.uk/ulas/publications/2001_Ann_Report_projects/port_talbot.html", lang="en")
-CITES["g15-bbc-velindre"] = dict(short=("BBC South West Wales", "BBC De Orllewin Cymru"), t="The Old Steelworks",
-    by=("BBC South West Wales, Eisteddfod pages (archived page)", "BBC De Orllewin Cymru, tudalennau’r Eisteddfod (tudalen wedi’i harchifo)"),
+CITES["g15-bbc-velindre"] = dict(short=("BBC South West Wales (Dyfed and Morgannwg)", "BBC De Orllewin Cymru (Dyfed a Morgannwg)"), t="The Old Steelworks",
+    by=("BBC South West Wales (Dyfed and Morgannwg), Eisteddfod pages (archived page)", "BBC De Orllewin Cymru (Dyfed a Morgannwg), tudalennau’r Eisteddfod (tudalen wedi’i harchifo)"),
     note=("Graham Powell of the Transport and General Workers Union recalls that the Steel Company of Wales, formed in 1947, built two tinplate works: Trostre came into production in 1951, and Velindre was commissioned in 1956.",
           "Mae Graham Powell o Undeb y Gweithwyr Trafnidiaeth a Chyffredinol yn cofio i Gwmni Dur Cymru, a ffurfiwyd yn 1947, godi dau waith tunplat: dechreuodd Trostre gynhyrchu yn 1951, a chomisiynwyd Felindre yn 1956."),
     url="https://web.archive.org/web/20080514114019/http://www.bbc.co.uk/wales/southwest/sites/eisteddfod/pages/steelworks.shtml", lang="en")
-CITES["g15-bbc-ptslides"] = dict(short=("BBC South West Wales", "BBC De Orllewin Cymru"), t="In Pictures: Slideshow of Port Talbot",
+CITES["g15-bbc-ptslides"] = dict(short=("BBC South West Wales (Dyfed and Morgannwg)", "BBC De Orllewin Cymru (Dyfed a Morgannwg)"), t="In Pictures: Slideshow of Port Talbot",
     by=("BBC South West Wales (archived page, 2007)", "BBC De Orllewin Cymru (tudalen wedi’i harchifo, 2007)"),
     note=("The steelworks were built in the 1940s and drew people from all over south Wales; in its heyday tens of thousands of people were employed there.",
           "Codwyd y gwaith dur yn y 1940au a denodd bobl o bob rhan o dde Cymru; yn ei anterth cyflogid degau o filoedd o bobl yno."),
@@ -100,8 +100,8 @@ CITES["g15-bbc-margamtree"] = dict(short=("BBC News, 2020", "BBC News, 2020"), t
     note=("The ‘Chapter House tree’, a fern-leaved beech among the ruins of Margam Abbey, won the Woodland Trust’s online vote for Wales Tree of the Year; it is named after the twelve-sided chapter house of the monastery.",
           "Enillodd ‘coeden y Cabidyldy’, ffawydden rhedynddail yn adfeilion Abaty Margam, bleidlais ar-lein Coed Cadw am Goeden y Flwyddyn yng Nghymru; fe’i henwir ar ôl cabidyldy deuddeg ochr y fynachlog."),
     url="https://www.bbc.com/news/uk-wales-54632995", lang="en")
-CITES["g15-bbc-cwmbran2009"] = dict(short=("BBC South East Wales, 2009", "BBC De Ddwyrain Cymru, 2009"), t="Uncovering history of a new town",
-    by=("BBC South East Wales, 3 September 2009", "BBC De Ddwyrain Cymru, 3 Medi 2009"),
+CITES["g15-bbc-cwmbran2009"] = dict(short=("BBC South East Wales (Gwent and Morgannwg), 2009", "BBC De Ddwyrain Cymru (Gwent a Morgannwg), 2009"), t="Uncovering history of a new town",
+    by=("BBC South East Wales (Gwent and Morgannwg), 3 September 2009", "BBC De Ddwyrain Cymru (Gwent a Morgannwg), 3 Medi 2009"),
     note=("The Cwmbrân area has been inhabited since Neolithic times; a £48,000 Heritage Lottery Fund grant would pay for local volunteers and archaeologists to investigate sites in Thornhill and Greenmeadow, one more than 3,500 years old, and to mark the medieval pilgrim route of the Cistercian Way from Llantarnam Abbey to Risca; the remains of Llanderfel Grange Chapel overlook the town.",
           "Bu pobl yn byw yn ardal Cwmbrân ers Oes Newydd y Cerrig; byddai grant o £48,000 gan Gronfa Dreftadaeth y Loteri yn talu i wirfoddolwyr lleol ac archaeolegwyr ymchwilio i safleoedd yn Thornhill a Greenmeadow, un ohonynt dros 3,500 oed, ac i nodi llwybr pererinion canoloesol Ffordd y Sistersiaid o Abaty Llantarnam i Risga; mae olion capel maenor Llanderfel yn edrych dros y dref."),
     url="https://news.bbc.co.uk/local/southeastwales/hi/people_and_places/history/newsid_8235000/8235561.stm", lang="en")
@@ -116,7 +116,7 @@ CITES["g15-llangollen-trophies"] = dict(short=("Llangollen Eisteddfod: Trophies"
           "Cynlluniwyd y Tlws Rhyngwladol yn 1947 gan T. B. Huxley Jones; cyfansoddwyd arwyddair yr Eisteddfod sydd wedi’i weithio i mewn iddo, ‘Byd gwyn fydd byd a gano. Gwaraidd fydd ei gerddi fo.’, gan y bardd yr Athro T. Gwynn Jones."),
     url="https://www.llangollen.com/llangollen-international-eisteddfod-trophies/", lang="en")
 CITES["g15-bbc-pavarotti"] = dict(short=("BBC News, 2004", "BBC News, 2004"), t="Trophy honour for Pavarotti",
-    by=("BBC News, North East Wales, 2004", "BBC News, Gogledd-ddwyrain Cymru, 2004"),
+    by=("BBC News, North East Wales (Clwyd), 2004", "BBC News, Gogledd-ddwyrain Cymru (Clwyd), 2004"),
     note=("From 2005 the Choir of the World competition at Llangollen was to be known as the Pavarotti Trophy, in honour of Luciano Pavarotti and his father Fernando, who were both in the Societa Corale G. Rossini of Modena when it won the male choirs competition in 1955.",
           "O 2005 ymlaen roedd cystadleuaeth Côr y Byd yn Llangollen i’w galw’n Dlws Pavarotti, er anrhydedd i Luciano Pavarotti a’i dad Fernando, a oedd ill dau yn y Societa Corale G. Rossini o Modena pan enillodd gystadleuaeth y corau meibion yn 1955."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/north_east/3856189.stm", lang="en")
@@ -176,7 +176,7 @@ CITES["g15-independent-cymru2022"] = dict(short=("The Independent, 2022", "The I
           "Ysgrifennwyd cyn Cwpan y Byd cyntaf Cymru ers 1958; mae Cymdeithas Bêl-droed Cymru eisoes yn galw’r tîm yn Cymru gartref a byddai’n ystyried defnyddio’r enw’n rhyngwladol."),
     url="https://www.independent.co.uk/sport/football/wales-cymru-world-cup-2022-b2214163.html", lang="en")
 CITES["g15-bbc-games58"] = dict(short=("BBC News, 2012", "BBC News, 2012"), t="Cardiff Empire Games 1958: A ‘triumph’ for Wales",
-    by=("BBC News, South East Wales, July 2012", "BBC News, De-ddwyrain Cymru, Gorffennaf 2012"),
+    by=("BBC News, South East Wales (Gwent and Morgannwg), July 2012", "BBC News, De-ddwyrain Cymru (Gwent a Morgannwg), Gorffennaf 2012"),
     note=("Wales, the smallest nation ever to host the Games, welcomed some 1,100 athletes from 35 nations to Cardiff Arms Park; the Welsh team took a best-ever eleventh place in the medal table with one gold, three silver and seven bronze, six of the medals coming from the boxers, among them Howard Winstone’s gold; 23 of the 35 teams won medals.",
           "Croesawodd Cymru, y genedl leiaf erioed i gynnal y Gemau, tua 1,100 o athletwyr o 35 o wledydd i Barc yr Arfau; daeth tîm Cymru’n unfed ar ddeg yn nhabl y medalau, ei safle gorau erioed, gydag un aur, tair arian a saith efydd, a chwech o’r medalau gan y bocswyr, yn eu plith aur Howard Winstone; enillodd 23 o’r 35 tîm fedalau."),
     url="https://www.bbc.co.uk/news/uk-wales-south-east-wales-18882690", lang="en")
@@ -242,7 +242,7 @@ CITES["g15-coflein-celyn"] = dict(short=("Coflein", "Coflein"), t="Llyn Celyn re
     url="https://coflein.gov.uk/en/sites/632", lang="en")
 CITES["g15-bbc-meicstephens"] = dict(short=("BBC Cymru Fyw", "BBC Cymru Fyw"), t="Cofiwch Tryweryn?",
     by=("Meic Stephens, BBC Cymru Fyw (in Welsh)", "Meic Stephens, BBC Cymru Fyw"),
-    note=("Meic Stephens tells how he painted ‘Cofiwch Tryweryn’, without the mutation, in the small hours of a dark night in the autumn of 1963 or 1964, with a small brush and a tin of white Dulux, on the wall of an old barn about a mile north of Llanrhystud, having come from Merthyr Tydfil in the car of Rodric Evans; other hands later corrected it to ‘Dryweryn’, and by 1982 the correct form was there; he and his fellow residents of Garth Newydd, a home for young Plaid members in the south-east, were the ‘flying column’ that painted slogans on walls throughout the Valleys.",
+    note=("Meic Stephens tells how he painted ‘Cofiwch Tryweryn’, without the mutation, in the small hours of a dark night in the autumn of 1963 or 1964, with a small brush and a tin of white Dulux, on the wall of an old barn about a mile north of Llanrhystud, having come from Merthyr Tydfil in the car of Rodric Evans; other hands later corrected it to ‘Dryweryn’, and by 1982 the correct form was there; he and his fellow residents of Garth Newydd, a home for young Plaid members in the south-east (Morgannwg), were the ‘flying column’ that painted slogans on walls throughout the Valleys.",
           "Mae Meic Stephens yn adrodd sut y paentiodd ‘Cofiwch Tryweryn’, heb ei dreiglo, yn oriau mân rhyw noson dywyll yn hydref 1963 neu 1964, â brwsh bach a thun o baent gwyn Dulux, ar wal hen ysgubor tua milltir i’r gogledd o Lanrhystud, wedi teithio o Ferthyr Tudful yng nghar Rodric Evans; cywirodd dwylo eraill hi’n ‘Dryweryn’ wedyn, ac erbyn 1982 roedd y ffurf gywir i’w gweld; ef a’i gyd-breswylwyr yng Ngarth Newydd, cartref i Bleidwyr ifanc yn y de-ddwyrain (Gwent a Morgannwg), oedd y ‘flying column’ a beintiai sloganau ar waliau drwy’r Cymoedd."),
     url="https://www.bbc.co.uk/cymrufyw/32032326", lang="cy")
 CITES["g15-bbc-cofiwch2019"] = dict(short=("BBC News, 2019", "BBC News, 2019"), t="‘Cofiwch Dryweryn’ drowned village graffiti rebuilt",
@@ -501,7 +501,7 @@ CITES["g15-edsullivan-tj"] = dict(short=("The Ed Sullivan Show", "The Ed Sulliva
           "Ar y dechrau ni fynnai’r BBC chwarae It’s Not Unusual, ond fe’i chwaraewyd gan radio môr-ladron, a chyrhaeddodd rif un yn y Deyrnas Unedig a’r deg uchaf yn yr Unol Daleithiau yn 1965; canodd Tom Jones hi ar The Ed Sullivan Show ar 2 Mai a 13 Mehefin 1965, ac agorodd â hi eto ar 21 Ebrill 1968, pan ddywedodd Sullivan fod pob plentyn yng Nghymru yn dechrau canu tua chwech oed; ar 20 Medi 1970, yn Caesars Palace yn Las Vegas, cyflwynodd Sullivan iddo’r wobr am Ganwr Gwrywaidd Mwyaf Poblogaidd y Flwyddyn."),
     url="https://www.edsullivan.com/artists/tom-jones/", lang="en")
 CITES["g15-bbc-ponty2005"] = dict(short=("BBC News, 2005", "BBC News, 2005"), t="Home town triumph for Tom Jones",
-    by=("BBC News, South East Wales, 29 May 2005", "BBC News, De Ddwyrain Cymru, 29 Mai 2005"),
+    by=("BBC News, South East Wales (Gwent and Morgannwg), 29 May 2005", "BBC News, De Ddwyrain Cymru (Gwent a Morgannwg), 29 Mai 2005"),
     note=("Tom Jones sang to about 20,000 fans in Ynysangharad Park, Pontypridd, on the Saturday night, a few hundred yards from Laura Street in Treforest where he grew up, to mark his 65th birthday; he told the crowd his last concert in the town had been on 30 June 1964, at the White Hart, with Tommy Scott and the Senators; the next day he went to London, he recorded It’s Not Unusual on 11 November, and on St David’s Day 1965 it reached number one.",
           "Canodd Tom Jones i tua 20,000 o’i edmygwyr ym Mharc Ynysangharad, Pontypridd, nos Sadwrn, ychydig gannoedd o lathenni o Laura Street yn Nhrefforest lle y’i magwyd, i nodi ei ben-blwydd yn 65; dywedodd wrth y dorf mai ar 30 Mehefin 1964 y bu ei gyngerdd olaf yn y dref, yn y White Hart, gyda Tommy Scott and the Senators; drannoeth aeth i Lundain, recordiodd It’s Not Unusual ar 11 Tachwedd, ac ar Ddydd Gŵyl Dewi 1965 cyrhaeddodd rif un."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/4590941.stm", lang="en")
@@ -546,7 +546,7 @@ CITES["g15-herald-torfaen-names"] = dict(short=("Herald.Wales, 2026", "Herald.Wa
           "Yr un cytundeb rhwng cyngor Torfaen a Chomisiynydd y Gymraeg ar 54 o enwau lleoedd swyddogol yn Gymraeg ac yn Saesneg, a wnaed wedi i’r Comisiynydd gysylltu â’r cyngor ym mis Ionawr 2025."),
     url="https://herald.wales/south-wales/torfaen/torfaen-confirms-54-official-place-names-in-welsh-and-english/", lang="en")
 CITES["g15-bbc-contour2011"] = dict(short=("BBC News, 2011", "BBC News, 2011"), t="Cwmbran airline seat firm Contour sold to Zodiac",
-    by=("BBC News, South East Wales, December 2011", "BBC News, De Ddwyrain Cymru, Rhagfyr 2011"),
+    by=("BBC News, South East Wales (Gwent and Morgannwg), December 2011", "BBC News, De Ddwyrain Cymru (Gwent a Morgannwg), Rhagfyr 2011"),
     note=("Contour Aerospace employed 1,000 workers at its Cwmbrân factory, opened in 2000, making airline seats; it produced the first lie-flat seats for British Airways, and was being sold to the French firm Zodiac Aerospace.",
           "Cyflogai Contour Aerospace 1,000 o weithwyr yn ei ffatri yng Nghwmbrân, a agorwyd yn 2000, yn gwneud seddau awyrennau; hi a gynhyrchodd y seddau cyntaf a orweddai’n wastad i British Airways, ac roedd yn cael ei gwerthu i’r cwmni Ffrengig Zodiac Aerospace."),
     url="https://www.bbc.co.uk/news/uk-wales-south-east-wales-16171257", lang="en")

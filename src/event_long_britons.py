@@ -142,7 +142,7 @@ CITES = {
         t="Silures",
         by=("Wikipedia, drawing on Tacitus and on Aldhouse-Green and Howell (eds), Gwent in Prehistory and Early History (2004)", "Wikipedia, yn seiliedig ar Tacitus ac ar Aldhouse-Green a Howell (gol.), Gwent in Prehistory and Early History (2004)"),
         note=("The Silures held south-east Wales, with the Ordovices to the north and the Demetae to the west; Tacitus says they were dark and curly-haired, and thought they came from Spain; they fought Rome under Caradog, surrounded a force building forts and later beat a legion; Frontinus brought them under Rome by about AD 78; Venta Silurum, Caerwent, founded about AD 75, became their town, with its own council.",
-              "Daliai’r Silwriaid dde-ddwyrain Cymru, â’r Ordofigiaid i’r gogledd a’r Demetiaid i’r gorllewin; dywed Tacitus eu bod yn dywyll a chyrliog eu gwallt, a thybiai iddynt ddod o Sbaen; buont yn ymladd Rhufain dan Garadog, amgylchynu llu a oedd yn codi caerau a threchu lleng yn ddiweddarach; daeth Frontinus â hwy dan Rufain erbyn tua 78 OC; daeth Venta Silurum, Caer-went, a sefydlwyd tua 75 OC, yn dref iddynt, â’i chyngor ei hun."),
+              "Daliai’r Silwriaid dde-ddwyrain Cymru (Gwent a Morgannwg), â’r Ordofigiaid i’r gogledd a’r Demetiaid i’r gorllewin; dywed Tacitus eu bod yn dywyll a chyrliog eu gwallt, a thybiai iddynt ddod o Sbaen; buont yn ymladd Rhufain dan Garadog, amgylchynu llu a oedd yn codi caerau a threchu lleng yn ddiweddarach; daeth Frontinus â hwy dan Rufain erbyn tua 78 OC; daeth Venta Silurum, Caer-went, a sefydlwyd tua 75 OC, yn dref iddynt, â’i chyngor ei hun."),
         url="https://en.wikipedia.org/wiki/Silures", lang="en"),
     "ordovices-wiki": dict(
         short=("Wikipedia", "Wikipedia"),
@@ -179,7 +179,7 @@ CITES = {
         short=("Bangor University", "Prifysgol Bangor"),
         t="Tre’r Ceiri: introduction to the tour",
         by=("Bangor University eco-museum", "Ecoamgueddfa Prifysgol Bangor"),
-        note=("On the eastern top of Yr Eifl; the highest Iron Age hillfort in north-west Wales and perhaps the best kept in Britain; a stone rampart up to 3.5 m high, with a wall-walk surviving in places; two main gates and three small ones; about 150 buildings; Iron Age from about 600 BC, lived in through the Roman centuries to AD 410, and perhaps again later; finds include spindle whorls, a quern, blue glass beads, a bronze beaded armlet or torc and a gilded bronze brooch; a Bronze Age cairn on the summit was left standing; dug by Hughes, Baring-Gould and Burnard early in the 1900s and by A. H. A. Hogg in the 1950s; walls consolidated from the 1990s by Gwynedd Archaeological Trust.",
+        note=("On the eastern top of Yr Eifl; the highest Iron Age hillfort in north-west Wales (Gwynedd) and perhaps the best kept in Britain; a stone rampart up to 3.5 m high, with a wall-walk surviving in places; two main gates and three small ones; about 150 buildings; Iron Age from about 600 BC, lived in through the Roman centuries to AD 410, and perhaps again later; finds include spindle whorls, a quern, blue glass beads, a bronze beaded armlet or torc and a gilded bronze brooch; a Bronze Age cairn on the summit was left standing; dug by Hughes, Baring-Gould and Burnard early in the 1900s and by A. H. A. Hogg in the 1950s; walls consolidated from the 1990s by Gwynedd Archaeological Trust.",
               "Ar gopa dwyreiniol yr Eifl; bryngaer uchaf Oes yr Haearn yng ngogledd-orllewin Cymru ac efallai’r orau ei chyflwr ym Mhrydain; rhagfur cerrig hyd at 3.5 m o uchder, â rhodfa ar ei ben mewn mannau; dau brif borth a thri bach; tua 150 o adeiladau; Oes yr Haearn o tua 600 CC, a phobl yn byw yno drwy’r canrifoedd Rhufeinig hyd 410 OC, ac efallai eto wedyn; ymhlith y darganfyddiadau mae troellau gwerthyd, breuan, gleiniau gwydr glas, breichled neu dorch efydd â gleiniau a thlws efydd euraid; gadawyd carnedd o Oes yr Efydd ar y copa yn ei lle; cloddiwyd gan Hughes, Baring-Gould a Burnard ddechrau’r 1900au a chan A. H. A. Hogg yn y 1950au; cryfhawyd y muriau o’r 1990au gan Ymddiriedolaeth Archaeolegol Gwynedd."),
         url="https://www.bangor.ac.uk/ecoamgueddfa/tre-r-ceiri-description", lang="en"),
     "ceiri-wiki": dict(
@@ -721,7 +721,7 @@ LONG["The hillfort tribes"] = dict(
         "The hillforts were more than forts. People lived in them, in round houses with walls of stone or wattle and roofs of thatch or turf. They stored their grain there. They gathered there for markets, for feasts and for the great days of the year, and in time of danger the people of the land around could drive their animals inside the walls.[[cite:ceiri-bangor]]",
         "Archaeology lets us date some of them closely. At Castell Henllys in Pembrokeshire, eighteen radiocarbon dates show the fort was begun between about 410 and 375 BC. At Tre’r Ceiri on Yr Eifl, the walls rose in the Iron Age and people were still living there in the Roman centuries.[[cite:henllys-atlas,ceiri-bangor]]",
         "## The peoples of the forts",
-        "When the Romans came, they found Wales held by four great peoples: the Silures in the south-east, the Ordovices in the mountains of mid and north Wales, the Demetae in the south-west, and the Deceangli in the north-east. These were the peoples of the hillforts, and they would fight Rome from them for a generation.[[cite:g31-lloyd-tribes,ro-annals12]]",
+        "When the Romans came, they found Wales held by four great peoples: the Silures in the south-east (Gwent and Morgannwg), the Ordovices in the mountains of mid and north Wales, the Demetae in the south-west, and the Deceangli in the north-east. These were the peoples of the hillforts, and they would fight Rome from them for a generation.[[cite:g31-lloyd-tribes,ro-annals12]]",
         "The name of the Ordovices comes from the old root ord-, meaning a mallet or hammer: they were the hammer-men.[[cite:g31-lloyd-tribes]] So deep is their mark on the land that in 1879 the geologist Charles Lapworth named a whole age of the earth’s rocks, the Ordovician, after them.[[cite:g31-ucmp-ordovician]]",
     ],
     cy=[
@@ -738,7 +738,7 @@ LONG["The hillfort tribes"] = dict(
         "Roedd y bryngaerau’n fwy na chaerau. Roedd pobl yn byw ynddynt, mewn tai crwn â muriau o gerrig neu wiail a thoeau o wellt neu dywarch. Cadwent eu grawn yno. Ymgasglent yno i farchnata, i wledda ac ar ddyddiau mawr y flwyddyn, ac ar adeg o berygl gallai pobl y tir o gwmpas yrru eu hanifeiliaid i mewn o fewn y muriau.[[cite:ceiri-bangor]]",
         "Mae archaeoleg yn gadael i ni ddyddio rhai ohonynt yn fanwl. Yng Nghastell Henllys yn Sir Benfro, mae deunaw dyddiad radiocarbon yn dangos i’r gaer gael ei dechrau rhwng tua 410 a 375 CC. Yn Nhre’r Ceiri ar yr Eifl, codwyd y muriau yn Oes yr Haearn ac roedd pobl yn dal i fyw yno yn y canrifoedd Rhufeinig.[[cite:henllys-atlas,ceiri-bangor]]",
         "## Pobloedd y caerau",
-        "Pan ddaeth y Rhufeiniaid, cawsant Gymru yn nwylo pedair pobl fawr: y Silwriaid yn y de-ddwyrain, yr Ordofigiaid ym mynyddoedd canolbarth a gogledd Cymru, y Demetiaid yn y de-orllewin, a’r Decangli yn y gogledd-ddwyrain. Dyma bobloedd y bryngaerau, a byddent yn ymladd Rhufain ohonynt am genhedlaeth.[[cite:g31-lloyd-tribes,ro-annals12]]",
+        "Pan ddaeth y Rhufeiniaid, cawsant Gymru yn nwylo pedair pobl fawr: y Silwriaid yn y de-ddwyrain (Gwent a Morgannwg), yr Ordofigiaid ym mynyddoedd canolbarth a gogledd Cymru, y Demetiaid yn y de-orllewin, a’r Decangli yn y gogledd-ddwyrain. Dyma bobloedd y bryngaerau, a byddent yn ymladd Rhufain ohonynt am genhedlaeth.[[cite:g31-lloyd-tribes,ro-annals12]]",
         "Daw enw’r Ordofigiaid o’r hen wreiddyn ord-, sef gordd neu forthwyl: hwy oedd gwŷr y morthwyl.[[cite:g31-lloyd-tribes]] Mor ddwfn yw eu hôl ar y tir nes i’r daearegwr Charles Lapworth enwi oes gyfan o greigiau’r ddaear, yr Ordofigaidd, ar eu hôl yn 1879.[[cite:g31-ucmp-ordovician]]",
     ],
     refs=[
@@ -926,7 +926,7 @@ LONG["The peoples of Wales"] = dict(
     figs={
         "map": fig("CymruLlwythi.PNG", "Rhion", PD,
                    "The peoples of Wales in the Roman period: the Ordovices in the north-west, the Deceangli in the north-east, the Demetae in the south-west and the Silures in the south-east.",
-                   "Pobloedd Cymru yn y cyfnod Rhufeinig: yr Ordofigiaid yn y gogledd-orllewin, y Decangli yn y gogledd-ddwyrain, y Demetiaid yn y de-orllewin a’r Silwriaid yn y de-ddwyrain.", 514, 566),
+                   "Pobloedd Cymru yn y cyfnod Rhufeinig: yr Ordofigiaid yn y gogledd-orllewin, y Decangli yn y gogledd-ddwyrain, y Demetiaid yn y de-orllewin a’r Silwriaid yn y de-ddwyrain (Gwent a Morgannwg).", 514, 566),
         "stone": fig('The "Civitas Silurum Stone" - geograph.org.uk - 1160178.jpg', "Nick Smith", SA2,
                      "The stone of the Silures in Caerwent church. Its Latin was cut by order of the council of the people of the Silures.",
                      "Carreg y Silwriaid yn eglwys Caer-went. Torrwyd ei Lladin ar orchymyn cyngor pobl y Silwriaid.", 480, 640),
@@ -951,7 +951,7 @@ LONG["The peoples of Wales"] = dict(
         "These peoples were Britons. Their language was the British tongue from which Welsh grew, and their hillforts, their farms and their holy places are all over Wales to this day. When Rome left, kingdoms rose in their lands, and the land of the Demetae became Dyfed. The Cymry are their children.",
     ],
     cy=[
-        "Ddwy fil o flynyddoedd yn ôl Cymru oedd gwlad pedair o bobloedd mawr y Brythoniaid. Yn y de-ddwyrain trigai’r Silwriaid, ym mynyddoedd canolbarth a gogledd Cymru yr Ordofigiaid, yn y de-orllewin y Demetiaid, ac yn y gogledd-ddwyrain y Decangli. Gwyddom eu henwau oherwydd i awduron Rhufain eu cofnodi, ac am fod rhai ohonynt yn dal wedi’u hysgrifennu yn y tir.[[cite:g31-lloyd-tribes]]",
+        "Ddwy fil o flynyddoedd yn ôl Cymru oedd gwlad pedair o bobloedd mawr y Brythoniaid. Yn y de-ddwyrain (Gwent a Morgannwg) trigai’r Silwriaid, ym mynyddoedd canolbarth a gogledd Cymru yr Ordofigiaid, yn y de-orllewin y Demetiaid, ac yn y gogledd-ddwyrain y Decangli. Gwyddom eu henwau oherwydd i awduron Rhufain eu cofnodi, ac am fod rhai ohonynt yn dal wedi’u hysgrifennu yn y tir.[[cite:g31-lloyd-tribes]]",
         "|| Y Silwriaid | Y de-ddwyrain: Gwent a Morgannwg",
         "|| Yr Ordofigiaid | Y gogledd-orllewin a chanol Cymru",
         "|| Y Demetiaid | Y de-orllewin: y wlad a ddaeth yn Ddyfed",

@@ -707,7 +707,7 @@ ADD["trail:saints"] = dict(
         "gift.[[cite:bk3b-lloyd1-chad]]",
         "Teilo’s Life tells that he was born near Penally, studied with Paulinus, where he came to know Dewi, and went with "
         "his followers through Cornwall to Brittany when the yellow plague came, before coming home to die in his monastery "
-        "on the banks of the Tywi. His churches, chapels and holy wells, many of them in south-west Wales, still show his "
+        "on the banks of the Tywi. His churches, chapels and holy wells, many of them in south-west Wales (Dyfed), still show his "
         "link with Llandeilo Fawr, and place-names in Cornouaille tell of his cult in Brittany.[[cite:ps-teilo]] From the "
         "Book of Chad to the Tiboeth and the Book of the Anchorite, the saints of Wales lived on in books as well as in their "
         "llannau, and every stop on this trail is a page of that long story.",
