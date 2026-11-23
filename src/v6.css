@@ -161,19 +161,14 @@ html.menu-open { overflow: hidden }
 
 /* ---------- marquee: the scrolling words band (Ifan, 14 Nov 2026) ----------
    Two rows. The top row (.mq-top) scrolls: it drifts by itself and can be dragged, swiped or scrolled. The row under it
-   (.mq-under) is moved by app.js the opposite way. Each top word is painted with its own picture (src/static/mq/, made by
+   (.mq-under, taken out 23 Nov 2026) was moved by app.js the opposite way. Each top word is painted with its own picture (src/static/mq/, made by
    tools/make_marquee_pictures.py); a pale wash over the picture keeps the letters light enough to read on the dark band. */
 .marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
 .mq-top { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; cursor: grab; overscroll-behavior-x: contain }
 .mq-top::-webkit-scrollbar { display: none }
-.mq-under { overflow: hidden; cursor: grab; touch-action: pan-y; margin-top: .1rem; padding-bottom: .1em }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
-.marquee .track2 { display: flex; align-items: center; gap: 1.1rem; width: max-content; font-family: var(--f-display); font-size: clamp(1.3rem, 2.6vw, 1.9rem); line-height: 1.1; white-space: nowrap; will-change: transform }
-.marquee.drag, .marquee.drag .mq-top, .marquee.drag .mq-under { cursor: grabbing }
+.marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
 .marquee a { color: var(--ink); text-decoration: none; -webkit-user-drag: none }
-.marquee .track2 a { color: var(--gold); opacity: .88; letter-spacing: .02em; transition: opacity .2s, color .2s }
-.marquee .track2 a:hover { opacity: 1; color: #f3d77a }
-.marquee .track2 i { width: .32em; height: .32em; border-radius: 50%; background: var(--gold); opacity: .45; flex: none }
 .marquee.drag a { pointer-events: none }
 .marquee .track > i { display: flex; align-items: center; flex: none }
 .marquee .mq-drag { height: .62em; width: auto; display: block; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)) }
@@ -191,13 +186,15 @@ html.menu-open { overflow: hidden }
 .mq-saints { --mq: url(mq/saints.webp) } .mq-princes { --mq: url(mq/princes.webp) } .mq-dragons { --mq: url(mq/dragons.webp?v=2) }
 .mq-coal { --mq: url(mq/coal.webp) } .mq-slate { --mq: url(mq/slate.webp) } .mq-song { --mq: url(mq/song.webp) }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
+/* the six Menu headings (Ifan, 21 Nov 2026), each painted with one of the band pictures */
+.mq-people { --mq: url(mq/princes.webp) } .mq-places { --mq: url(mq/castles.webp) } .mq-books { --mq: url(mq/poets.webp) }
+.mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/dragons.webp?v=2) } .mq-media { --mq: url(mq/song.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
 /* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
 .marquee { padding-block: .65rem .6rem }
 .marquee .track { font-size: clamp(1.85rem, 4.3vw, 2.8rem); gap: 1.4rem; opacity: .82 }
-.marquee .track2 { font-size: clamp(1.2rem, 2.15vw, 1.42rem) }
-.marquee .track2 a { opacity: .62 }
+
 
 
 /* ---------- today bento ---------- */
@@ -935,7 +932,6 @@ a.wl-go:focus-visible { outline: none }
 @media (pointer: coarse) {
   :is(.lang a, .menu-btn, .search-btn, .journey-chip, .chip, .hear, .wotd-nav button, #dec-samples button, .marquee a, .n-all, .wotd-more, .site-foot .fcol summary) { position: relative }
   :is(.menu-btn, .search-btn, .journey-chip, .chip, .hear, .wotd-nav button, #dec-samples button, .marquee a, .n-all, .wotd-more)::before { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%) }
-  .marquee .track2 a::before { height: max(100%, 30px) }
   .lang a::before { content: ""; position: absolute; top: 50%; width: 44px; height: 44px; transform: translateY(-50%) }
   .lang a:first-child::before { right: 0 }
   .lang a:last-child::before { left: 0 }
@@ -1216,7 +1212,6 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .hero .ticker b { font-size: 1.9rem }
   .marquee { padding-block: .55rem .5rem }
   .marquee .track { font-size: 2.65rem }
-  .marquee .track2 { font-size: 1.38rem }
   main.home > #chapters { padding-top: 2rem }
 }
 /* ---------- the map page on phones: a short opening, so "History near you" (Find, Use my location, List the places) shows sooner (site audit, November 2026) ---------- */
@@ -1402,3 +1397,11 @@ section > .wrap > .l-jump + h2:not([class]) { margin-top: clamp(2rem, 5vw, 3rem)
 .author-books .ref-n { display: block; margin-top: .15rem; font-size: .9rem; color: #b4b9c4 }
 .author-books .ref-buy { display: block; margin-top: .2rem; font-size: .8rem; color: #9aa0ad } .author-books .ref-buy a { color: var(--gold); text-decoration: none }
 @media print { .author-books .ref-n, .author-books .ab-y { color: #000 } .author-books .ref-buy { display: none } }
+/* ---------- home hero tidy (Ifan, 21 Nov 2026): "Cymru" sits higher, with a clear gap so the tail of the red y never
+   touches the introduction box, and the introduction (Ifan's words, unchanged) is in smaller type on computers and phones ---------- */
+.hero .wrap { padding-top: .6rem }
+.hero h1 { margin-top: -.06em; margin-bottom: .2em }
+.hero .sub { margin-top: .5rem }
+.hero .sub p.intro { font-size: 1.12rem; line-height: 1.5 }
+@media (min-width: 1100px) { .hero .wrap { padding-top: .9rem } .hero .sub p.intro { font-size: 1.2rem } }
+@media (max-width: 640px) { .hero .sub p.intro { font-size: 1rem; line-height: 1.48 } }
