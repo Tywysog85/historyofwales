@@ -654,7 +654,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var tlEra = "all", tlTopic = "", evEls = [], active = -1, shownYear = EVENTS[0][E_Y], yrAnim = null;
   function setTlEra(v) { tlEra = v; renderTimeline(); }
   /* subject pills under the ages (site audit, November 2026): "Turning points" keeps the filled markers only;
-     a subject keeps the events its topic guide would list (build.py TLT, EVT). Tap again to show everything. */
+     a subject keeps the events its topic guide would list (build.py TLT, EVT).
+     Since 23 Nov 2026 (Ifan): "All" first, then Turning points, then the subjects A to Z in the page's language;
+     one at a time (a tap on another swaps it, "All" shows everything); a tap scrolls down to the events kept,
+     and the age cards count only those events, so the change can be seen at once. */
   function tlKeep(e, i) {
     if (!tlTopic) return true;
     if (tlTopic === "key") return !!e[E_KEY];
@@ -662,10 +665,16 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function topicChips() {
     var el = $("#tl-topic"); if (!el || !D.TLT) return;
-    var sl = el.scrollLeft, n = function (k) { var c = 0; EVENTS.forEach(function (e, i) { if ((tlEra === "all" || e[E_ERA] === tlEra) && (k === "key" ? e[E_KEY] : D.EVT[i] && D.EVT[i].indexOf(+k) >= 0)) c++; }); return c; };
-    var opts = [["key", T("Turning points", "Trobwyntiau")]].concat(D.TLT.map(function (t, k) { return [String(k), T(t[1], t[2])]; }));
+    var sl = el.scrollLeft, n = function (k) { var c = 0; EVENTS.forEach(function (e, i) { if ((tlEra === "all" || e[E_ERA] === tlEra) && (k === "" || (k === "key" ? e[E_KEY] : D.EVT[i] && D.EVT[i].indexOf(+k) >= 0))) c++; }); return c; };
+    var key = function (w) { w = w.replace(/^(The|Yr?) /, ""); return lang === "cy" ? w.replace(/^Ch/, "Cz") : w; };  /* Welsh A to Z: Ch comes after C */
+    var subj = D.TLT.map(function (t, k) { return [String(k), T(t[1], t[2])]; }).sort(function (a, b) { return key(a[1]).localeCompare(key(b[1]), lang); });
+    var opts = [["", T("All", "Y cyfan")], ["key", T("Turning points", "Trobwyntiau")]].concat(subj);
     el.innerHTML = opts.map(function (o) { var c = n(o[0]); return c || tlTopic === o[0] ? '<button type="button" class="chip tl-subj" data-v="' + o[0] + '" aria-pressed="' + (tlTopic === o[0]) + '">' + esc(o[1]) + ' <span class="c-dates">' + c + "</span></button>" : ""; }).join("");
-    el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (!b) return; tlTopic = tlTopic === b.dataset.v ? "" : b.dataset.v; renderTimeline(); };
+    el.onclick = function (ev) {
+      var b = ev.target.closest(".chip"); if (!b) return;
+      if (tlTopic !== b.dataset.v) { tlTopic = b.dataset.v; renderTimeline(); }
+      var first = $("#events li"); if (first) goTo(first);
+    };
     chipRowKeep(el, sl);
   }
   /* the list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
@@ -710,7 +719,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#tl-count").textContent = n + " " + T("events", "digwyddiad");
     evEls = $$("#events .ev"); active = -1;
     $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
-    renderAgesBar(counts);
+    var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
+    renderAgesBar(tlTopic ? kept : counts);
     onScroll();
   }
   /* ---------- Timeline: ages bar (Ifan, 21 Nov 2026) ----------

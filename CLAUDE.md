@@ -36,6 +36,7 @@ Every thread costs Ifan usage, so work lean:
 - Every page must be easy to find: linked from its section page and related pages, and its section in the Menu and footer (the build checks).
 - New history content that goes live gets a line at the top of `NEWS` in `src/whatsnew.py` (history only, with a picture).
 - Log every new skill or technique in `SKILLS.md` (short entry).
+- **Every page at least a 5-minute read** (Ifan, 23 Nov 2026): the build stops on any new or shrunk page under 1,100 English words; older short pages in `src/short_reads_known.txt` only warn (`SKILLS.md`, "Five-minute build check").
 - Never cite Wikipedia. Real picture on every page. Sources beside claims and a reference list on every content page.
 - Editorial rules are in `EDITORIAL.md` and must always be kept, including: nothing negative about figures of Welsh history; never call the Welsh "Celts"; King Arthur is never called myth or legend; evidence labels are only "early chronicle", "archaeology", "recorded"; the site speaks as "I", not "we".
 - No emails Ifan doesn't need: every workflow job has `continue-on-error: true`, except the three that open one issue for him on a real failure (`SKILLS.md`, "Emails from GitHub").

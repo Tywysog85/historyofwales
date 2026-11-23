@@ -84,6 +84,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Five-minute build check (23 November 2026)
+- `src/short_reads.py` `check()` runs at the end of the build: an English content page under 1,100 words (`short_reads.words`) stops the build, unless it is on `src/short_reads_known.txt` (the 2,083 pages short on 23 Nov), which only warn.
+- The build takes a page off that list by itself once it reaches 1,100 words: commit the changed list. Never add pages to it.
+- Pages Ifan allows to be shorter (the ~100 shorter castle pages) go in `SHORT_OK` as "section/page"; they must still be 551+ words (3 min).
+
 ### Keeping an author off the Books and authors shelf (23 November 2026)
 The shelf (books-and-authors*.html) gathers every page's reference list. To keep an author's books off it but still on their own person page, add the name exactly as written in the refs to `OFF_SHELF` in build.py (now: Rowland Jones, who called the Welsh Celts).
 
@@ -178,6 +183,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Grep existing cite notes first: most claims already have a key. Rewrite in place so the read flows; fold add-on blocks (e.g. `event_more_*` ADD) into the main text.
 - Revert `src/quiz_weeks.json` after a build. Only one build at a time (memory).
 
+### Dictionary of Welsh Biography and Coflein texts from the PC (23 November 2026)
+- biography.wales, coflein.gov.uk, cadw.gov.wales and archive.org can all be blocked from a cloud session (curl and WebFetch alike). Write the list of people and sites into `_research/request-<name>.md` on your branch, push, and start Remote Control on `D:\Website` asking it to clone the branch into `_work\<name>`, save each article as plain text (URL on line 1) in `_research/<name>/`, push, and delete the folder. 12 items took about 15 minutes.
+- The Dictionary's search page doesn't answer scripts, but its A–Z browse pages do (the PC found article ids there). Each article has an English and a Welsh version: fetch both, and write the Welsh page from the Welsh one. Cite the article with `src()` and its own URL (`dwb()` needs a `source_links.json` entry).
+- Daily lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (castles there are left to the castles plan).
+
 ### The five-minute floor: one top-up file per helper (23 November 2026)
 - `src/five_<batch>.py` holds `ADD["<kind>:<key>"] = dict(en, cy)` + `CITES`; `src/five.py` loads them all and each page type's loader appends them (kinds: person, event (English title), place, town (town-<slug>), battle (id), book, legend, realm (/kings/), saints (region), trail). Cites are registered by `_five()` in cites.py.
 - One file per helper means helpers never touch the same file. Target 1,200 built words (`short_reads.words`); measure every page with it after one build.
@@ -200,6 +210,10 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Whole poem = three files in `src/poems_full/` (see `src/welshtexts_full.py`); the `.json` `note` is an [en, cy] pair that names the edition, the editor and the Centre, and `where` names the text's source and the edition.
 - Welsh fetched from cy.wikisource with `index.php?title=...&action=render` (the raw page only transcludes djvu pages), a few seconds apart: the API rate-limits fast (429).
 - maryjones.us has no texts of the cywyddwyr; web.archive.org is blocked from the cloud.
+### Filter buttons that visibly do something (timeline subjects, 23 November 2026)
+- A filter whose results sit far below the buttons looks broken on a phone: after a tap, scroll to the first result (`goTo($("#events li"))` in `topicChips()`, `src/app.js`), and make other counts on screen (the age cards) follow the filter.
+- Order: "All" first, then any special button, then A to Z in the page's language (`localeCompare(.., lang)`, skipping "The"/"Y"/"Yr"; in Welsh "Ch" sorts after "Cy"). One chosen at a time; tapping the chosen one again does nothing.
+- Quick check without a 4-minute rebuild: `git diff src/app.js | patch _site/app.js`, then Playwright on `python3 -m http.server`.
 
 ## Older entries
 
@@ -213,3 +227,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - Search: `https://archive.org/advancedsearch.php` with `q=(title:(cymry) OR title:("ancient britons")) AND mediatype:texts AND date:[1500-01-01 TO 1899-12-31]`, `fl[]=identifier,title,creator,date`, `rows=200`, `output=json` (works straight from the cloud). Drop ids the repo already has (grep `archive.org/details/` in src).
 - No-Celts check: `python3 -I tools/library/celt_check.py <dir> <id> ...` uses the metadata API to find each `_djvu.txt` (the `bim_` scans have other file names), then prints the Celt/Kelt hits with their context. Read the context: Celts meaning only the Gauls, or a rebuttal (Roberts, Pughe, Morgan), passes.
 - Shortlist of 23 Nov: /mnt/project-files/library-sweep/cymry-books-shortlist-23nov.md.
+
+### Old books from the Bavarian State Library's own OCR (Peter Roberts 1803, 23 November 2026)
+- archive.org copies named `<number>bsb` come from the Bayerische Staatsbibliothek. Its own OCR, one hOCR page per leaf at `https://api.digitale-sammlungen.de/ocr/bsb<number>/<leaf>` (the leaf count is in the IIIF manifest `.../iiif/presentation/v2/bsb<number>/manifest`), reads far better than archive.org's. It works straight from the cloud.
+- `tools/library/make_roberts.py` reads it line by line. It drops the running head, catchword, signature and footnotes (below a wide gap, set closer), finds paragraphs by indent, follows the printer's running quote marks, mends scan slips with make_english2's Mender, puts in the printed errata, and leaves out unkind words with `CUTS`.

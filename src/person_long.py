@@ -41,7 +41,7 @@ for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones,
             raise
 FILES.append(importlib.import_module("person_long_ww2"))  # Lynette Roberts, Wales at War part 3 (src/ww2.py)
 # The big castles, one file per castle (Ifan, 23 November 2026): person_long_castle_<castle>.py, same format
-CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint") + tuple("b%02d" % _i for _i in range(1, 31))
 for _c in CASTLES:
     try:
         FILES.append(importlib.import_module("person_long_castle_" + _c))
