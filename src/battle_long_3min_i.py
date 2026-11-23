@@ -497,46 +497,6 @@ LONG["colbymoor"] = dict(
     ],
 )
 
-# ---------------------------------------------------------------- Denbigh Green, 1645
-LONG["denbighgreen"] = dict(
-    people=[],
-    refs=REFS,
-    en=[
-        "## Denbigh for the King",
-        "Denbigh rock had once been the royal residence of Dafydd ap Gruffudd. After 1282 Henry de Lacy built a huge stone fortress and town walls on top of Dafydd’s stronghold, and the walls were later stretched out to take in the Goblin Tower and its well.[[cite:g24-cadw-denbigh]]",
-        "In 1643 the castle was garrisoned for King Charles by William Salusbury, a gentleman of the neighbourhood. He repaired it at his own expense, and with the people of Denbigh and the gentry round about he raised and kept a force strong enough to resist every attempt to take it for Parliament.[[cite:b3i-lewis-denbigh]] He was known as ‘Hen Hosanau Gleision’, Old Blue Stockings, and the little chapel at Rug, with its carved dragons and painted roof, was his own.[[cite:oc-rug-visit]]",
-        "## The King at Denbigh",
-        "The war came close in 1644. That autumn Sir Thomas Myddelton and Colonel Thomas Mytton met at Llangollen, and on 20 October they assaulted Ruthin castle for two days before they gave up and withdrew. In February 1645 Prince Maurice passed a night at Chirk on his way to Chester.[[cite:b3i-lewis-denbigh]]",
-        "In September 1645 the King himself was at Chirk. He had given orders that his soldiers ‘should not plunder anything in Denbighshire’, and he went on to Chester. After his defeat at Rowton Moor he fell back to Denbigh, and for two nights he lodged in a tower of the castle, called from that day Siambr y Brenin, the King’s Chamber.[[cite:b3i-lewis-denbigh]]",
-        "## The fight below the walls",
-        "Soon afterwards the Royalist horse under Sir William Vaughan met Mytton’s Parliament army near Denbigh. Mytton won: about a hundred of the King’s men were killed, nine hundred were taken prisoner, and the rest were scattered.[[cite:b3i-lewis-denbigh]] The archaeologists of the Clwyd-Powys Archaeological Trust list ‘a battle here in 1645’ among the great events of the town’s history.[[cite:b3i-cpat-denbigh]]",
-        "The ground still keeps the marks of those years. Earthworks near the castle may be Civil War works, and metal detectors have found bar shot, a musket ball, a pistol ball and pieces of lead shot flattened where they struck.[[cite:b3i-cpat-denbigh]]",
-        "## The castle holds",
-        "The battle did not take the castle. Ruthin surrendered on 12 April 1646, and Chirk had been left by its governor some weeks before, but Denbigh held on.[[cite:b3i-lewis-denbigh]] In 1646 the Goblin Tower, built to guard the Bloody Well, the town’s chief water supply, was besieged.[[cite:b3i-cpat-denbigh]]",
-        "The garrison defended Denbigh ‘with unabated intrepidity’ until September 1646, when a special order came from the King, then at Newcastle, telling them to give up. The governor made terms with honour, and on 26 October he handed the keys to Mytton. It was almost the last fortress to hold out for the King; Holt followed in January 1647. In the words of Samuel Lewis, ‘The defence at Denbigh was remarkable for the bravery with which it was conducted, and the garrison surrendered only on the most honourable terms.’[[cite:b3i-lewis-denbigh]]",
-        "## After the war",
-        "Denbigh stayed in the story. In 1648 Sir John Owen of Clenennau, taken at Y Dalar Hir near Bangor, was held prisoner in Denbigh Castle.[[cite:bt4-owen-dwb]] That summer about sixty Cavaliers climbed the castle walls by night with ladders, and they were inside half an hour before a captain of the guard, who could not sleep, raised the alarm.[[cite:bt4-phillips2-dalar,bt4-phillips1-1648]]",
-        "William Salusbury lived to see the King’s son restored to the throne in 1660, and died at the age of eighty.[[cite:oc-rug-visit]] Soon after the Restoration the castle’s defences were dismantled by order of Charles II.[[cite:b3i-lewis-denbigh]]",
-    ],
-    cy=[
-        "## Dinbych dros y Brenin",
-        "Bu craig Dinbych unwaith yn llys brenhinol i Ddafydd ap Gruffudd. Wedi 1282 cododd Henry de Lacy gaer gerrig enfawr a muriau tref ar ben cadarnle Dafydd, ac estynnwyd y muriau’n ddiweddarach i gynnwys Tŵr yr Ellyll a’i ffynnon.[[cite:g24-cadw-denbigh]]",
-        "Yn 1643 gosododd William Salusbury, bonheddwr o’r ardal, wŷr yn y castell dros y Brenin Siarl. Trwsiodd ef ar ei draul ei hun, a chyda phobl Dinbych a boneddigion y fro cododd a chynhaliodd lu digon cryf i wrthsefyll pob ymgais i’w gipio i’r Senedd.[[cite:b3i-lewis-denbigh]] ‘Hen Hosanau Gleision’ oedd ei enw, ac ef biau’r capel bach yn y Rhug, gyda’i ddreigiau cerfiedig a’i do wedi’i baentio.[[cite:oc-rug-visit]]",
-        "## Y Brenin yn Ninbych",
-        "Daeth y rhyfel yn agos yn 1644. Yr hydref hwnnw cyfarfu Syr Thomas Myddelton a’r Cyrnol Thomas Mytton yn Llangollen, ac ar 20 Hydref ymosodasant ar gastell Rhuthun am ddeuddydd cyn rhoi’r gorau iddi a chilio. Yn Chwefror 1645 treuliodd y Tywysog Maurice noson yn y Waun ar ei ffordd i Gaer.[[cite:b3i-lewis-denbigh]]",
-        "Ym Medi 1645 roedd y Brenin ei hun yn y Waun. Roedd wedi gorchymyn na ddylai ei filwyr ‘ysbeilio dim yn Sir Ddinbych’, ac aeth ymlaen i Gaer. Wedi ei orchfygu yn Rowton Moor ciliodd i Ddinbych, a lletyodd am ddwy noson mewn tŵr yn y castell a elwir byth er hynny yn Siambr y Brenin.[[cite:b3i-lewis-denbigh]]",
-        "## Yr ymladd islaw’r muriau",
-        "Yn fuan wedyn cyfarfu marchoglu’r Brenin dan Syr William Vaughan â byddin Seneddol Mytton ger Dinbych. Mytton a orfu: lladdwyd tua chant o wŷr y Brenin, daliwyd naw cant, a gwasgarwyd y gweddill.[[cite:b3i-lewis-denbigh]] Mae archaeolegwyr Ymddiriedolaeth Archaeolegol Clwyd-Powys yn rhestru ‘brwydr yma yn 1645’ ymhlith digwyddiadau mawr hanes y dref.[[cite:b3i-cpat-denbigh]]",
-        "Mae’r tir yn cadw olion y blynyddoedd hynny o hyd. Gall gwrthgloddiau ger y castell fod yn waith y Rhyfel Cartref, ac mae synwyryddion metel wedi canfod ergyd bar, pelen fwsged, pelen bistol a darnau o blwm wedi’u gwastatáu lle trawsant.[[cite:b3i-cpat-denbigh]]",
-        "## Y castell yn dal",
-        "Ni chipiodd y frwydr y castell. Ildiodd Rhuthun ar 12 Ebrill 1646, a gadawsai llywodraethwr y Waun ei gastell rai wythnosau cynt, ond daliodd Dinbych ati.[[cite:b3i-lewis-denbigh]] Yn 1646 bu gwarchae ar Dŵr yr Ellyll, a godwyd i warchod y Ffynnon Waedlyd, prif gyflenwad dŵr y dref.[[cite:b3i-cpat-denbigh]]",
-        "Amddiffynnodd y gwarchodlu Ddinbych yn ddi-ildio hyd Fedi 1646, pan ddaeth gorchymyn arbennig oddi wrth y Brenin, a oedd yn Newcastle ar y pryd, yn dweud wrthynt am ildio. Gwnaeth y llywodraethwr delerau anrhydeddus, ac ar 26 Hydref rhoddodd yr allweddi i Mytton. Hon oedd bron yr olaf o’r caerau i ddal dros y Brenin; dilynodd Holt yn Ionawr 1647. Yng ngeiriau Samuel Lewis, roedd yr amddiffyn yn Ninbych yn nodedig am y dewrder a ddangoswyd, ac ildiodd y gwarchodlu ar y telerau mwyaf anrhydeddus yn unig.[[cite:b3i-lewis-denbigh]]",
-        "## Wedi’r rhyfel",
-        "Arhosodd Dinbych yn yr hanes. Yn 1648 cadwyd Syr John Owen o Glenennau, a ddaliwyd yn Y Dalar Hir ger Bangor, yn garcharor yng nghastell Dinbych.[[cite:bt4-owen-dwb]] Yr haf hwnnw dringodd tua thrigain o Gafaliriaid furiau’r castell liw nos ag ysgolion, a buont i mewn am hanner awr cyn i gapten y gwarchodlu, na allai gysgu, godi’r larwm.[[cite:bt4-phillips2-dalar,bt4-phillips1-1648]]",
-        "Bu William Salusbury fyw i weld mab y Brenin yn cael ei adfer i’r orsedd yn 1660, a bu farw yn bedwar ugain oed.[[cite:oc-rug-visit]] Yn fuan wedi’r Adferiad datgymalwyd amddiffynfeydd y castell ar orchymyn Siarl II.[[cite:b3i-lewis-denbigh]]",
-    ],
-)
-
 # ---------------------------------------------------------------- Harlech, the last castle, 1647
 
 # ---------------------------------------------------------------- The siege of Raglan, 1646

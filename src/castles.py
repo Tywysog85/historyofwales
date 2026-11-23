@@ -359,7 +359,8 @@ add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     ["person-gruffudd-ap-llywelyn.html"])
 add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarll Lincoln", "from 1282",
     "Built over the court of Dafydd ap Gruffudd, with a triple-towered gatehouse.",
-    "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.")
+    "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.",
+    ["place-denbigh-castle.html", "battle-denbigh-green.html", "person-humphrey-llwyd.html", "person-dafydd-ap-gruffudd.html"])
 add("Q3403676", "norman", "Begun by Dafydd ap Gruffudd; finished by Reginald de Grey", "Dechreuwyd gan Ddafydd ap Gruffudd; fe’i gorffennwyd gan Reginald de Grey", "from 1277",
     "Owain Glyndŵr’s rising began with an attack on Ruthin in September 1400.",
     "Dechreuodd gwrthryfel Owain Glyndŵr gydag ymosodiad ar Ruthun ym Medi 1400.",
