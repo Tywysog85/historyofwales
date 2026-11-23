@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Peter Roberts’s Sketch of the Early History of the Cymry, in full", "Sketch of the Early History of the Cymry gan Peter Roberts, yn llawn",
+     "A new book in full in the library: Peter Roberts’s Sketch of the Early History of the Cymry, or Ancient Britons (1803), the first English telling of the story of the Cymry from the Triads and the old poems, from Hu Gadarn and Prydain son of Aedd to Caswallon, Caradog and Arthur, the Cymry ‘not Celts’.",
+     "Llyfr newydd yn llawn yn y llyfrgell: Sketch of the Early History of the Cymry, or Ancient Britons (1803) gan Peter Roberts, yr adroddiad Saesneg cyntaf o hanes y Cymry o’r Trioedd a’r hen gerddi, o Hu Gadarn a Phrydain fab Aedd hyd Caswallon, Caradog ac Arthur, y Cymry ‘nid Celtiaid’.",
+     "library-sketch-of-the-cymry-first-colonies.html"),
     ("2026-11-23", "Twelve old books of the Cymry and the Ancient Britons in the library", "Deuddeg hen lyfr am y Cymry a’r Hen Frytaniaid yn y llyfrgell",
      "Twelve more old books to read in full as scans, from Humphrey Llwyd’s Breviary of Britayne and Sir John Price’s Defence of the British History, both of 1573, and John Davies’s Welsh grammar of 1621, to Peter Roberts’s Sketch of the Early History of the Cymry, or Ancient Britons (1803), Probert’s Ancient Laws of Cambria (1823), Drych y Prif Oesoedd in English (1834) and R. W. Morgan’s Hanes yr Hen Gymry (1860).",
      "Deuddeg hen lyfr arall i’w darllen yn llawn fel sganiau, o Breviary of Britayne Humphrey Llwyd ac Amddiffyn Hanes y Brytaniaid gan Syr John Prys, y ddau o 1573, a gramadeg Cymraeg John Davies o 1621, hyd Sketch of the Early History of the Cymry, or Ancient Britons gan Peter Roberts (1803), Ancient Laws of Cambria gan Probert (1823), Drych y Prif Oesoedd yn Saesneg (1834) a Hanes yr Hen Gymry R. W. Morgan (1860).",
