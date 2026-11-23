@@ -55,7 +55,6 @@ battles/craig-y-dorth
 battles/crecy
 battles/crogen
 battles/crug-mawr
-battles/cuneddas-sons-drive-out-the-irish
 battles/cymer-castle-burned
 battles/cymryd-dial-rhodri
 battles/cynfael-castle
@@ -127,7 +126,6 @@ battles/llanrhystud-castle
 battles/llansteffan
 battles/llanwenog
 battles/llawhaden-castle-razed
-battles/llechryd
 battles/llwchwr
 battles/llywelyns-campaign-of-1231
 battles/llywelyns-march-on-the-south
@@ -259,7 +257,6 @@ books/cwta-cyfarwydd
 books/de-trinitate
 books/drych
 books/gwyn-hergest
-books/hendregadredd
 books/historia
 books/jesus-20
 books/laws
@@ -294,7 +291,6 @@ events/a-university-for-wales
 events/a-welsh-grammar-in-milan
 events/a-welsh-king
 events/a-welsh-prime-minister
-events/a-world-record
 events/aberfan
 events/aberfans-money-returned
 events/agricola-completes-the-conquest
@@ -308,7 +304,6 @@ events/back-at-the-world-cup
 events/barclodiad-y-gawres
 events/barry-docks-open
 events/barti-ddu
-events/battle-of-bryn-glas
 events/battle-of-chester
 events/battle-of-mynydd-carn
 events/battle-of-st-fagans
@@ -324,7 +319,6 @@ events/bryn-terfel-in-cardiff
 events/builders-of-the-dolmens
 events/cadog-at-llancarfan
 events/cadwaladr
-events/cadwallon-defeats-northumbria
 events/caer-gybi
 events/caerwent-town-of-the-silures
 events/caesar-writes-of-the-druids-of-britain
@@ -357,7 +351,6 @@ events/devolution-rejected
 events/dinorwig-quarry-closes
 events/dowlais-biggest-in-the-world
 events/dr-william-price-and-cremation
-events/early-written-welsh
 events/epynt-remembered-85-years-on
 events/euro-2016
 events/fire-at-penyberth
@@ -366,7 +359,6 @@ events/footprints-in-the-severn-mud
 events/frances-hoggan-doctor
 events/freddie-welsh-world-champion
 events/frontinus-and-the-silures
-events/geraint-thomas-wins-the-tour
 events/gildas-writes
 events/glyndwrs-rising
 events/grand-slam
@@ -427,7 +419,6 @@ events/merfyn-frych
 events/mon-is-saved-by-boudica
 events/morgan-hen
 events/myfanwy
-events/national-library-and-museum
 events/natural-selection
 events/nest-and-the-night-at-cenarth-bychan
 events/offas-dyke
@@ -441,7 +432,6 @@ events/owain-tudur-and-the-queen
 events/padarn-at-llanbadarn-fawr
 events/pantycelyns-first-hymns
 events/parliament-at-machynlleth
-events/patrick-goes-to-ireland
 events/patrick-taken-by-irish-raiders
 events/pelagius
 events/penrhyn-quarry-opens-at-caebraichycafn
@@ -505,12 +495,10 @@ events/the-black-chair
 events/the-book-of-iorwerth
 events/the-book-of-llandaf
 events/the-book-of-taliesin
-events/the-book-of-the-three-birds
 events/the-bretons-at-the-gorsedd
 events/the-caergwrle-bowl
 events/the-caerwys-eisteddfod
 events/the-carmarthen-eisteddfod
-events/the-castles-become-world-heritage
 events/the-church-in-wales
 events/the-circulating-schools
 events/the-clearing-of-epynt
@@ -522,7 +510,6 @@ events/the-court-of-great-sessions
 events/the-curriculum-for-wales
 events/the-cymmrodorion
 events/the-deisi-in-dyfed
-events/the-depression
 events/the-druids-of-mon
 events/the-elan-valley-water-opens
 events/the-elegy-for-llywelyn
@@ -545,7 +532,6 @@ events/the-first-king-of-all-wales-falls
 events/the-first-map-of-wales
 events/the-first-million-pound-cheque
 events/the-first-old-age-pensions
-events/the-first-railway-locomotive
 events/the-first-welsh-book
 events/the-first-welsh-dictionary
 events/the-first-welsh-earl
@@ -611,7 +597,6 @@ events/the-red-dragon-made-official
 events/the-red-lady-is-found
 events/the-red-lady-of-paviland
 events/the-royal-charter-storm
-events/the-ryder-cup-in-wales
 events/the-school-of-illtud
 events/the-siege-of-harlech
 events/the-silures-defeat-a-legion
@@ -647,7 +632,6 @@ events/tinopolis
 events/tinplate-at-pontypool
 events/tintern-abbey
 events/trer-ceiri
-events/tryweryn
 events/twm-sion-cati
 events/tynged-yr-iaith
 events/urien-besieges-lindisfarne
@@ -684,9 +668,7 @@ kings/powys
 kings/rheged
 kings/rhos
 kings/ystrad-clud
-legends/arthur
 legends/cadair
-legends/cantre
 legends/culhwch
 legends/dwynwen
 legends/gwenffrewi
@@ -695,7 +677,6 @@ legends/llynyfan
 legends/macsen
 legends/melangell
 legends/owain
-legends/pwyll
 legends/taliesin
 legends/twm
 legends/tylwyth
@@ -831,7 +812,6 @@ people/daniel-rowland
 people/dannie-abse
 people/david-brunt
 people/david-davies-llandinam
-people/david-edward-hughes
 people/david-emanuel
 people/david-griffiths-missionary
 people/david-jones-artist
@@ -1174,7 +1154,6 @@ people/richard-wilson
 people/richey-edwards
 people/riothamus
 people/roald-dahl
-people/robert-jones-surgeon
 people/robert-owen
 people/robert-recorde
 people/ron-davies
@@ -1293,7 +1272,6 @@ places/cymer
 places/dale
 places/deganwy
 places/dinasemrys
-places/dinorwig
 places/dolaucothi
 places/dolforwyn
 places/dowlais-ironworks
@@ -1302,9 +1280,7 @@ places/dyfi-furnace
 places/elan
 places/eliseg
 places/enlli
-places/epynt
 places/erddig
-places/fishguard
 places/garthcelyn
 places/golden-grove
 places/greenfield
@@ -1322,7 +1298,6 @@ places/llanelwy
 places/llanfairpwll
 places/llangeitho
 places/llanmelin
-places/llanrhaeadr
 places/llanthony
 places/llanymddyfri
 places/llanystumdwy
@@ -1349,7 +1324,6 @@ places/penmynydd
 places/pennal
 places/pennantmelangell
 places/penrhyn-quarry
-places/penyberth
 places/penygwryd
 places/pilleth
 places/plasmawr
@@ -1813,7 +1787,6 @@ towns/borth
 towns/brecon
 towns/briton-ferry
 towns/brynmawr
-towns/builth-wells
 towns/caergwrle
 towns/caerleon
 towns/caernarfon
@@ -1836,7 +1809,6 @@ towns/cowbridge
 towns/criccieth
 towns/crickhowell
 towns/crumlin
-towns/crymych
 towns/cwmbran
 towns/deganwy
 towns/denbigh
@@ -1905,12 +1877,10 @@ towns/machynlleth
 towns/maesteg
 towns/manorbier
 towns/margam
-towns/meifod
 towns/menai-bridge
 towns/moelfre
 towns/mold
 towns/monmouth
-towns/montgomery
 towns/morriston
 towns/mumbles
 towns/myddfai
