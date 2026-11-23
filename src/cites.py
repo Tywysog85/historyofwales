@@ -1201,6 +1201,8 @@ from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, 
 S.update(_BTLONG)
 from celts import CITES as _CELTS  # noqa: E402  (Britons, not Celts, src/celts.py)
 S.update(_CELTS)
+from presidents import CITES as _USPC  # noqa: E402  (the presidents with Welsh roots, src/presidents.py)
+S.update(_USPC)
 from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
 S.update(_WILSONB)
 from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)

@@ -463,6 +463,26 @@ REFS = {
          "Papurau’r Tribiwnlys ei hun, a gedwir yn Kew.",
          "https://discovery.nationalarchives.gov.uk/details/r/C2828")]),
 
+    "welsh-presidents": dict(dwb=["richard-price", "morgan-john-rhys", "john-evans-waunfawr"], items=[
+        (P, "Thomas Jefferson", "Autobiography", "begun 6 January 1821; the Avalon Project, Yale Law School",
+         "Jefferson’s own account of his family’s tradition that they came from near Snowdon, and of the Snowden estate.",
+         "Hanes Jefferson ei hun am draddodiad ei deulu iddynt ddod o gyffiniau’r Wyddfa, ac am ystâd Snowden.", "https://avalon.law.yale.edu/19th_century/jeffauto.asp"),
+        (B, "Harlow Giles Unger", "The Last Founding Father: James Monroe and a Nation’s Call to Greatness", "Da Capo Press, 2009",
+         "A life of Monroe, whose mother came of a Welsh family.",
+         "Cofiant i Monroe, yr oedd ei fam o deulu Cymreig."),
+        (B, "J. Henry Lea and J. R. Hutchinson", "The Ancestry of Abraham Lincoln", "Houghton Mifflin, 1909",
+         "The standard study of the Lincoln family from Norfolk to Massachusetts, Pennsylvania and Virginia.",
+         "Yr astudiaeth safonol o deulu Lincoln o Norfolk i Massachusetts, Pensylfania a Virginia."),
+        (B, "Thomas Allen Glenn", "Merion in the Welsh Tract", "Norristown, 1896",
+         "The Welsh Quaker settlers west of Philadelphia, their farms and families.",
+         "Ymsefydlwyr Crynwyr Cymreig i’r gorllewin o Philadelphia, eu ffermydd a’u teuluoedd."),
+        (W, "Daniel Preston, Miller Center", "James Monroe: Life Before the Presidency", "University of Virginia",
+         "Monroe’s early life, and his mother of Welsh heritage.",
+         "Bywyd cynnar Monroe, a’i fam o dras Gymreig.", "https://millercenter.org/president/monroe/life-before-the-presidency"),
+        (W, "Doug Evans, The Herald", "The Welsh Presidents of the United States of America", "5 March 2021",
+         "The Welsh places and families named for each president on the list.",
+         "Y lleoedd a’r teuluoedd Cymreig a enwir ar gyfer pob arlywydd ar y rhestr.", "https://herald.wales/?p=65858")]),
+
     "madog": dict(dwb=["owain-gwynedd", "john-evans-waunfawr", "john-dee", "iolo-morganwg", "morgan-john-rhys"], items=[
         BRUT_Y_TYWYSOGYON,
         (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
