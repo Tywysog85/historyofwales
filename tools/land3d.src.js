@@ -158,14 +158,22 @@ function buildCastle(tex) {
   };
   wave(0);
   /* the crag */
-  const prof = [[0.01, 0.5], [22, 0.4], [28, 0], [31, -2.5], [33.5, -9], [37, -19], [43, -31], [52, -44], [66, -56], [90, -66], [130, -72]].map((q) => new THREE.Vector2(q[0], q[1]));
+  /* the crag runs out into a long, low skirt of the same ground as the moor, so castle, hill and land read as one picture (Ifan, 23 Nov 2026,
+     after a photograph of a castle on its crag at sunset): the skirt sinks under the moor at its edge, in a ragged line, not a rim */
+  const prof = [[0.01, 0.5], [22, 0.4], [28, 0], [31, -2.5], [33.5, -9], [37, -19], [43, -30], [52, -40], [66, -49], [88, -57], [120, -64], [170, -71], [240, -78], [330, -86]].map((q) => new THREE.Vector2(q[0], q[1]));
   const cg = new THREE.LatheGeometry(new THREE.SplineCurve(prof).getPoints(40), 96), cp = cg.attributes.position, cc = new Float32Array(cp.count * 3);
+  const RIDGE_A = 3.93; /* the ridge runs down to the left of the picture, towards the moor */
   const nz = (a, y) => Math.sin(a * 3 + 1) * 0.5 + Math.sin(a * 7 + y * 0.21) * 0.28 + Math.sin(a * 13 - y * 0.4 + 2) * 0.16 + Math.sin(a * 29 + y * 0.9) * 0.07;
   for (let i = 0; i < cp.count; i++) {
     const x = cp.getX(i), y = cp.getY(i), z = cp.getZ(i), r = Math.hypot(x, z), a = Math.atan2(x, z), d = Math.min(1, Math.max(0, (-y) / 12)), k = 1 + nz(a, y) * 0.2 * d + (r > 27 ? 0.04 * Math.sin(a * 5) : 0);
-    cp.setXYZ(i, x * k, y + nz(a + 2, y * 1.7) * 2.4 * d, z * k);
+    const out = Math.min(1, Math.max(0, (r - 60) / 140)); /* 0 on the crag, 1 out on the skirt */
+    /* behind the castle the hill runs back as a long ridge into the moor, so the crag is part of the land, not a lump set on it */
+    const back = Math.max(0, Math.cos(a - RIDGE_A)), ks = k * (1 + back * back * Math.min(1, Math.max(0, (r - 28) / 40)) * 3.6);
+    cp.setXYZ(i, x * ks, y + nz(a + 2, y * 1.7) * 2.4 * d + out * (nz(a * 3, r * 0.05) * 7 + Math.sin(a * 9 + r * 0.03) * 3), z * ks);
     const m = 1 - d, sh2 = 0.55 + 0.25 * nz(a * 2, y);
-    cc[i * 3] = sh2 * (1 - 0.35 * m); cc[i * 3 + 1] = sh2 * (1 - 0.1 * m); cc[i * 3 + 2] = sh2 * (1 - 0.45 * m);
+    /* the top is moss, the faces bare rock, and the skirt takes the warm heather colour of the moor */
+    const cr = sh2 * (1 - 0.18 * m), cgr = sh2 * (1 - 0.12 * m), cb = sh2 * (1 - 0.42 * m), mr = 0.78 * 1.1, mg = 0.72, mb = 0.62;
+    cc[i * 3] = cr + (mr - cr) * out; cc[i * 3 + 1] = cgr + (mg - cgr) * out; cc[i * 3 + 2] = cb + (mb - cb) * out;
   }
   cg.setAttribute("color", new THREE.BufferAttribute(cc, 3)); { const ix = cg.index.array; for (let i = 0; i < ix.length; i += 3) { const q = ix[i]; ix[i] = ix[i + 1]; ix[i + 1] = q; } } cg.computeVertexNormals();
   const cuv = cg.attributes.uv; for (let i = 0; i < cuv.count; i++) cuv.setXY(i, cuv.getX(i) * 14, cuv.getY(i) * 7);
