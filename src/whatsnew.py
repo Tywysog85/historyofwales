@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The Welsh Tract in Pennsylvania, in full", "Y Tir Cymreig ym Mhennsylvania, yn llawn",
+     "The Welsh Tract is now a ten-minute read: the Quakers of Meirionnydd and Maldwyn who held to their faith through prison, the voyage of the Lyon in 1682 and Dr Edward Jones’s letter home to Bala, Thomas Lloyd of Dolobran governing Pennsylvania, the fight for a Welsh Barony, Rowland Ellis of Bryn Mawr, Ellis Pugh’s Annerch i’r Cymru of 1721, the first Welsh book printed in America, and the Welsh names still on the map.",
+     "Mae’r Tir Cymreig bellach yn ddarlleniad deng munud: Crynwyr Meirionnydd a Maldwyn a ddaliodd at eu ffydd drwy garchar, mordaith y Lyon yn 1682 a llythyr Dr Edward Jones adref i’r Bala, Thomas Lloyd o Ddolobran yn llywodraethu Pennsylvania, yr ymdrech dros Farwniaeth Gymreig, Rowland Ellis o Fryn Mawr, Annerch i’r Cymru Ellis Pugh yn 1721, y llyfr Cymraeg cyntaf a argraffwyd yn America, a’r enwau Cymraeg sydd ar y map o hyd.",
+     "event-the-welsh-tract.html"),
     ("2026-11-23", "Joe Calzaghe and Johnny Owen, champions of Wales", "Joe Calzaghe a Johnny Owen, pencampwyr Cymru",
      "Two full pages on Welsh boxing champions. Joe Calzaghe of Newbridge, trained by his father Enzo, held the world title for more than ten years and retired unbeaten in 46 fights. Johnny Owen of Merthyr Tydfil, the Merthyr Matchstick, became champion of Wales, Britain, the Commonwealth and Europe, and his town remembers him with a bronze statue.",
      "Dwy dudalen lawn ar bencampwyr bocsio Cymru. Daliodd Joe Calzaghe o Drecelyn, a hyfforddwyd gan ei dad Enzo, deitl y byd am dros ddeng mlynedd ac ymddeol yn ddiguro mewn 46 gornest. Daeth Johnny Owen o Ferthyr Tudful, Matsien Merthyr, yn bencampwr Cymru, Prydain, y Gymanwlad ac Ewrop, ac mae ei dref yn ei gofio â cherflun efydd.",
