@@ -141,7 +141,7 @@ STORIES = [
          sumEn="The nights the ports of Wales burned: the Llanreath oil fire at Pembroke Dock, Cardiff’s worst night and the Three Nights’ Blitz on Swansea, and the people who stood their ground.",
          sumCy="Y nosweithiau y llosgodd porthladdoedd Cymru: tân olew Llanreath yn Noc Penfro, noson waethaf Caerdydd a Blitz y Tair Noson ar Abertawe, a’r bobl a safodd eu tir.",
          pEn=_BEN, pCy=_BCY),
-    dict(id="home-front-wales", era="modern", art="terrace", mins=9, figs=FIGS,
+    dict(id="home-front-wales", era="modern", art="terrace", mins=10, figs=FIGS,
          people=["gwynfor-evans", "ifan-ab-owen-edwards", "henry-richard", "lynette-roberts"],
          places=["epynt", "henllan-chapel"],
          events=["The evacuees arrive", "Welsh in the courts", "The clearing of Epynt"],
