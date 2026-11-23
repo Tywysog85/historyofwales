@@ -95,7 +95,7 @@ FIGS = {
                "Y pier wrth geg harbwr Amlwch", 1408, 1056),
 }
 
-STORY = dict(id="copper-kingdom", era="revival", art="pit", mins=6, figs=FIGS,
+STORY = dict(id="copper-kingdom", era="revival", art="pit", mins=11, figs=FIGS,
   people=["thomas-williams-llanidan", "jonathan-roose", "john-henry-vivian"],
   places=["parys", "amlwch-port", "hafod", "orme", "waterfront-museum"],
   events=["Copper from the Great Orme", "Copper at Parys Mountain", "The great copper lode at Parys", "Copper bolts for the navy",
