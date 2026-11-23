@@ -388,7 +388,7 @@ _cc("ct-cc-explore", "Explore the Castle",
      "mid-nineteenth century; a pineapple house against the wall, pulled down in the 1920s; in May 1940 the Home Guard built a "
      "concrete pillbox on the battlements to command the bridge over the Teifi; the nine-foot Eisteddfod Chair carved by Paul "
      "Clarke, with the three ravens of the Lord Rhys’s crest; a sculpture of the Lord Rhys with sword and spear by Simon Hedger "
-     "from the stump of a 220-year-old Turkey oak; the Sword of Peace sculpture, honouring the eisteddfod of 1176; the Regency "
+     "from the stump of a 220-year-old Turkey oak; the Sword of Peace sculpture, from the saying that the pen is mightier than the sword, honouring the eisteddfod of 1176; the Regency "
      "garden whose crops go to the restaurant, 1176.",
      "Dechreuwyd codi Castle Green House yn 1808 i John Bowen, bargyfreithiwr lleol, ar sylfeini’r castell ac un o’i dyrau crwn o’r "
      "drydedd ganrif ar ddeg, fe’i hymestynnwyd yn 1827 gan David Evans i Arthur Jones, Uchel Siryf Sir Aberteifi, a’i restru’n "
@@ -397,7 +397,7 @@ _cc("ct-cc-explore", "Explore the Castle",
      "ar bymtheg; tŷ pinafal yn erbyn y mur, a dynnwyd i lawr yn y 1920au; ym Mai 1940 cododd y Gwarchodlu Cartref flwch pils "
      "concrit ar y bylchfuriau i reoli’r bont dros y Teifi; Cadair yr Eisteddfod naw troedfedd a gerfiwyd gan Paul Clarke, gyda "
      "thair cigfran arfbais yr Arglwydd Rhys; cerflun o’r Arglwydd Rhys â chleddyf a gwaywffon gan Simon Hedger o fonyn derwen "
-     "Twrci 220 oed; cerflun Cleddyf Heddwch, er clod i eisteddfod 1176; yr ardd Rhaglywiaeth sy’n rhoi ei chnydau i’r bwyty, 1176."), _CCX)
+     "Twrci 220 oed; cerflun Cleddyf Heddwch, o’r dywediad fod y pin ysgrifennu’n gryfach na’r cleddyf, er clod i eisteddfod 1176; yr ardd Rhaglywiaeth sy’n rhoi ei chnydau i’r bwyty, 1176."), _CCX)
 _cc("ct-cc-misswood", "Miss Wood’s Room",
     ("Barbara Wood was the last private owner of Cardigan Castle and lived there for nearly six decades; she bought the castle "
      "in 1940 and moved into Castle Green House with her mother; by 1984 the house was declared unfit to live in, and she moved "
