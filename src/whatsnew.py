@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Dolwyddelan and Dolbadarn, castles of the princes, in full", "Dolwyddelan a Dolbadarn, cestyll y tywysogion, yn llawn",
+     "Nine more ten-minute pages on two castles of the princes of Gwynedd in Eryri: Dolwyddelan, with Llywelyn Fawr, his years as master of Wales, the fall of the castle in 1283 and Dafydd ap Gruffudd’s last fight; and Dolbadarn, with Llywelyn ap Gruffudd, the battle of Bryn Derwin in 1255 and Dafydd ap Gruffudd, Prince of Wales.",
+     "Naw tudalen deng munud arall ar ddau o gestyll tywysogion Gwynedd yn Eryri: Dolwyddelan, gyda Llywelyn Fawr, ei flynyddoedd yn feistr ar Gymru, cwymp y castell yn 1283 a brwydr olaf Dafydd ap Gruffudd; a Dolbadarn, gyda Llywelyn ap Gruffudd, brwydr Bryn Derwin yn 1255 a Dafydd ap Gruffudd, Tywysog Cymru.",
+     "place-dolwyddelan.html"),
     ("2026-11-23", "Dinefwr and Beaumaris castles, in full", "Cestyll Dinefwr a Biwmares, yn llawn",
      "Nine more ten-minute pages: Dinefwr, chief court of Deheubarth, with the Lord Rhys, Hywel Dda, the great Welsh victory at Coed Llathen and Cymerau in 1257 and the rising of Rhys ap Maredudd in 1287; and Beaumaris, with Siwan, Lady of Wales, the move from Llanfaes to Newborough in 1295 and the battle of Red Hill in 1648.",
      "Naw tudalen deng munud arall: Dinefwr, prif lys Deheubarth, gyda’r Arglwydd Rhys, Hywel Dda, buddugoliaeth fawr y Cymry yng Nghoed Llathen a Chymerau yn 1257 a gwrthryfel Rhys ap Maredudd yn 1287; a Biwmares, gyda Siwan, Arglwyddes Cymru, y symud o Lanfaes i Niwbwrch yn 1295 a brwydr y Bryn Coch yn 1648.",
