@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The Welsh at Monte Cassino, 1944", "Y Cymry yn Monte Cassino, 1944",
+     "A new long read on the soldiers of Wales in the four battles for Monte Cassino: the 3rd Welsh Guards in the snow on Monte Cerasola, in the ruins of the town and on Monte Piccolo, Theo Davies on Castle Hill, Welsh on the wireless, and the graves and memorials that keep their names.",
+     "Darlleniad hir newydd am filwyr Cymru ym mhedair brwydr Monte Cassino: 3ydd Bataliwn y Gwarchodlu Cymreig yn yr eira ar Monte Cerasola, yn adfeilion y dref ac ar Monte Piccolo, Theo Davies ar Fryn y Castell, Cymraeg ar y radio, a’r beddau a’r cofebion sy’n cadw eu henwau.",
+     "story-welsh-at-cassino.html"),
     ("2026-11-23", "Myrddin’s apple trees and six more Black Book poems, each on its own page", "Afallennau Myrddin a chwe cherdd arall o’r Llyfr Du, pob un ar ei thudalen ei hun",
      "Seven poems of the Black Book of Carmarthen now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the Apple Trees, the Birch Trees and the Oianau of Myrddin, the dialogue of Myrddin and Taliesin, the Tenby poem, Geraint son of Erbin at Llongborth, and Llym awel.",
      "Mae gan saith o gerddi Llyfr Du Caerfyrddin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Afallennau, Bedwenni ac Oianau Myrddin, ymddiddan Myrddin a Thaliesin, cerdd Dinbych, Geraint fab Erbin yn Llongborth, a Llym awel.",

@@ -1011,6 +1011,7 @@ PAGE["story-researching-the-war.html"] = "c:" + _WW2P.RESEARCH_TOP + "@50% 50%"
 PAGE["place-henllan-chapel.html"] = "c:" + _WW2P.FIGS["henllan"][0] + "@50% 50%"
 PAGE["person-lynette-roberts.html"] = "c:Beach and village houses at Llansteffan - geograph.org.uk - 4155352.jpg@50% 50%"
 PAGE["story-welsh-regiments-1944.html"] = "c:" + _WW2P.DDAY_TOP + "@50% 30%"
+PAGE["story-welsh-at-cassino.html"] = "c:" + _WW2P.CASSINO_TOP + "@50% 50%"
 
 import civilwar as _CWP  # The Civil War in Wales (src/civilwar.py): four long reads, the place and event pages
 import chapels as _CHPP
