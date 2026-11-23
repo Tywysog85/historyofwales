@@ -36,9 +36,10 @@ function buildLand(h, colour, normal, detail, rock, rockN) {
  vec3 oN = normalize(texture2D(normalMap, vNormalMapUv).xyz * 2.0 - 1.0); float steep = smoothstep(CRAG_LO, CRAG_HI, 1.0 - oN.y);
  vec2 bw = abs(oN.xz) / (abs(oN.x) + abs(oN.z) + 0.0001); vec2 ux = vWP.zy * vec2(1.0, 1.0 / ${VE.toFixed(2)}), uz = vWP.xy * vec2(1.0, 1.0 / ${VE.toFixed(2)});
  float rl = (texture2D(rockT, ux / 1300.0).g * bw.x + texture2D(rockT, uz / 1300.0).g * bw.y) * 0.6 + (texture2D(rockT, ux / 370.0 + 0.37).g * bw.x + texture2D(rockT, uz / 370.0 + 0.37).g * bw.y) * 0.4;
- diffuseColor.rgb *= mix(1.0, clamp(rl / 0.12, 0.2, 2.2), steep * (1.0 - 0.5 * snowK));`)
+ float rf = texture2D(rockT, ux / 115.0 + 0.71).g * bw.x + texture2D(rockT, uz / 115.0 + 0.71).g * bw.y; /* a third, finer grain, so the crags stay crisp up close (23 Nov 2026) */
+ diffuseColor.rgb *= mix(1.0, clamp(rl / 0.12, 0.2, 2.2), steep * (1.0 - 0.5 * snowK)) * mix(1.0, clamp(rf / 0.12, 0.45, 1.7), 0.35 * steep * (1.0 - 0.5 * snowK));`)
       .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
- { vec3 tx = texture2D(rockN, ux / 1300.0).xyz * 2.0 - 1.0 + 0.6 * (texture2D(rockN, ux / 370.0 + 0.37).xyz * 2.0 - 1.0), tz = texture2D(rockN, uz / 1300.0).xyz * 2.0 - 1.0 + 0.6 * (texture2D(rockN, uz / 370.0 + 0.37).xyz * 2.0 - 1.0);
+ { vec3 tx = texture2D(rockN, ux / 1300.0).xyz * 2.0 - 1.0 + 0.6 * (texture2D(rockN, ux / 370.0 + 0.37).xyz * 2.0 - 1.0) + 0.45 * (texture2D(rockN, ux / 115.0 + 0.71).xyz * 2.0 - 1.0), tz = texture2D(rockN, uz / 1300.0).xyz * 2.0 - 1.0 + 0.6 * (texture2D(rockN, uz / 370.0 + 0.37).xyz * 2.0 - 1.0) + 0.45 * (texture2D(rockN, uz / 115.0 + 0.71).xyz * 2.0 - 1.0);
    normal = normalize(normalMatrix * (oN + steep * CRAG_N * (bw.x * vec3(0.0, tx.y, tx.x) + bw.y * vec3(tz.x, tz.y, 0.0)))); }`)
       /* the low ground, the ground near the eye and the outlying spurs melt away, so that the horseshoe rises out of the valley mist */
       .replace("#include <premultiplied_alpha_fragment>", "gl_FragColor.rgb = mix(mist, gl_FragColor.rgb, 0.1 + 0.9 * smoothstep(610.0, 840.0, vH)); gl_FragColor.a *= smoothstep(900.0, 2200.0, length(vViewPosition)) * (1.0 - smoothstep(0.31, 0.44, distance(vMapUv, vec2(0.342, 0.494)))); if (gl_FragColor.a < 0.02) discard;\n#include <premultiplied_alpha_fragment>");
@@ -118,7 +119,7 @@ function buildCastle(tex) {
   }
   geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
   [tex.stone, tex.stoneN].forEach((t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; }); tex.stone.colorSpace = THREE.SRGBColorSpace;
-  const stone = new THREE.MeshStandardMaterial({ map: tex.stone, normalMap: tex.stoneN, normalScale: new THREE.Vector2(1.6, 1.6), roughness: 0.9, metalness: 0, vertexColors: true, side: THREE.DoubleSide });
+  const stone = new THREE.MeshStandardMaterial({ map: tex.stone, normalMap: tex.stoneN, normalScale: new THREE.Vector2(1.6, 1.6), roughness: 0.9, metalness: 0, vertexColors: true, side: THREE.DoubleSide, color: new THREE.Color(0.8, 0.85, 1.0) }); /* cooled towards the moonlight, so the stone sits in the night with the mountains (23 Nov 2026) */
   const body = new THREE.Mesh(geo, stone); body.castShadow = body.receiveShadow = true; g.add(body);
   /* windows: arrow loops, some with firelight behind them */
   const litM = new THREE.MeshBasicMaterial({ map: slitTex(true), toneMapped: false }), darkM = new THREE.MeshBasicMaterial({ map: slitTex(false) }), glowT = glowTex();
@@ -178,7 +179,7 @@ function buildCastle(tex) {
   cg.setAttribute("color", new THREE.BufferAttribute(cc, 3)); { const ix = cg.index.array; for (let i = 0; i < ix.length; i += 3) { const q = ix[i]; ix[i] = ix[i + 1]; ix[i + 1] = q; } } cg.computeVertexNormals();
   const cuv = cg.attributes.uv; for (let i = 0; i < cuv.count; i++) cuv.setXY(i, cuv.getX(i) * 14, cuv.getY(i) * 7);
   [tex.rock, tex.rockN].forEach((t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; }); tex.rock.colorSpace = THREE.SRGBColorSpace;
-  const crag = new THREE.Mesh(cg, new THREE.MeshStandardMaterial({ map: tex.rock, normalMap: tex.rockN, normalScale: new THREE.Vector2(2, 2), roughness: 0.95, vertexColors: true, color: new THREE.Color(2.6, 2.6, 2.6), side: THREE.DoubleSide })); crag.receiveShadow = true; crag.castShadow = true; g.add(crag);
+  const crag = new THREE.Mesh(cg, new THREE.MeshStandardMaterial({ map: tex.rock, normalMap: tex.rockN, normalScale: new THREE.Vector2(2, 2), roughness: 0.95, vertexColors: true, color: new THREE.Color(2.2, 2.3, 2.65), side: THREE.DoubleSide })); crag.receiveShadow = true; crag.castShadow = true; g.add(crag);
   return { group: g, wave, lights, glows, flagTex, litM, gate };
 }
 
@@ -194,7 +195,7 @@ function buildMoor(tex) {
     col[i * 3] = k * (1 + 0.25 * n); col[i * 3 + 1] = k; col[i * 3 + 2] = k * (0.95 - 0.2 * n);
   }
   geo.setAttribute("color", new THREE.BufferAttribute(col, 3)); geo.computeVertexNormals();
-  const mat = new THREE.MeshStandardMaterial({ map: tex.rock, normalMap: tex.rockN, normalScale: new THREE.Vector2(1.5, 1.5), roughness: 0.96, vertexColors: true, color: new THREE.Color(2.1, 2.1, 2.1), transparent: true });
+  const mat = new THREE.MeshStandardMaterial({ map: tex.rock, normalMap: tex.rockN, normalScale: new THREE.Vector2(1.5, 1.5), roughness: 0.96, vertexColors: true, color: new THREE.Color(1.8, 1.85, 2.1), transparent: true });
   mat.onBeforeCompile = (sh) => {
     sh.uniforms.fade = FADE;
     sh.fragmentShader = "uniform vec2 fade;\n" + sh.fragmentShader.replace("#include <map_fragment>", "#include <map_fragment>\n vec2 ru = mat2(0.766, 0.643, -0.643, 0.766) * vMapUv; diffuseColor.rgb = mix(diffuseColor.rgb, texture2D(map, ru * 0.31 + 0.17).rgb * vColor.rgb * diffuse, 0.5) * (0.5 + 1.0 * texture2D(map, ru * 0.047 + 0.31).g / 0.2);")
@@ -273,7 +274,7 @@ try {
       land.fog.color.set(st.fog); fort.fog.color.set(st.fog).multiplyScalar(0.8);
       hemiL.intensity = 0.4 + 0.25 * sun; moonL.intensity = 1.7 + 0.45 * sun; moonL.color.copy(cA.set(0xc4cdea)).lerp(cB.set(0xffe6c4), sun);
       hemiL.color.copy(cA.set(0x5a6a9a)).lerp(cB.set(0xa9c4ee), sun);
-      hemiF.intensity = 0.5 + 0.7 * sun; moonF.intensity = 1.9 + 1.3 * sun; moonF.color.copy(cA.set(0xbfcfff)).lerp(cB.set(0xffe9cc), sun);
+      hemiF.intensity = 0.5 + 0.7 * sun; moonF.intensity = 2.3 + 0.9 * sun; moonF.color.copy(cA.set(0xbfcfff)).lerp(cB.set(0xffe9cc), sun);
       place(camL, camL.position.distanceTo(SUMMIT), st.ppm, st.sumX, st.sumY);
       place(camF, Math.hypot(FD, 18), st.ground.ppm, st.ground.x, st.ground.y - 14 * st.ground.ppm);
       /* tilt lifts the far side of the moor (radians), so it rises to meet the mountains where they stand well above the castle (tablets, phones in desktop mode) */
