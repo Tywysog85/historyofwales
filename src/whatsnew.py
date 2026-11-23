@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Five Welsh lives: Lord Davies, Gwilym Davies, Thomas Jones of the Khasi Hills, Geraint H. Jenkins and William Morgan", "Pum bywyd Cymreig: yr Arglwydd Davies, Gwilym Davies, Thomas Jones Bryniau Khasia, Geraint H. Jenkins a William Morgan",
+     "New ten-minute lives of Lord Davies, who gave Wales the Temple of Peace; Gwilym Davies, who sent the first Message of Peace and Goodwill from the children of Wales; Thomas Jones, the miller from Montgomeryshire who gave the Khasi people their alphabet; and the historian Geraint H. Jenkins, with a fuller life of Bishop William Morgan and his Bible of 1588.",
+     "Hanesion deng munud newydd am yr Arglwydd Davies, a roddodd y Deml Heddwch i Gymru; Gwilym Davies, a anfonodd Neges Heddwch ac Ewyllys Da gyntaf plant Cymru; Thomas Jones, y melinydd o Sir Drefaldwyn a roddodd eu gwyddor i bobl Khasi; a’r hanesydd Geraint H. Jenkins, gyda hanes llawnach yr Esgob William Morgan a’i Feibl yn 1588.",
+     "person-lord-davies-llandinam.html"),
     ("2026-11-23", "The Welsh at Monte Cassino, 1944", "Y Cymry yn Monte Cassino, 1944",
      "A new long read on the soldiers of Wales in the four battles for Monte Cassino: the 3rd Welsh Guards in the snow on Monte Cerasola, in the ruins of the town and on Monte Piccolo, Theo Davies on Castle Hill, Welsh on the wireless, and the graves and memorials that keep their names.",
      "Darlleniad hir newydd am filwyr Cymru ym mhedair brwydr Monte Cassino: 3ydd Bataliwn y Gwarchodlu Cymreig yn yr eira ar Monte Cerasola, yn adfeilion y dref ac ar Monte Piccolo, Theo Davies ar Fryn y Castell, Cymraeg ar y radio, a’r beddau a’r cofebion sy’n cadw eu henwau.",

@@ -33,6 +33,7 @@ FILES.append(importlib.import_module("person_long_boxers"))  # Joe Calzaghe, Joh
 FILES.append(importlib.import_module("person_long_boxers_b"))  # Freddie Welsh, Jim Driscoll, Jimmy Wilde, Tommy Farr, Howard Winstone
 FILES.append(importlib.import_module("person_long_boxers_c"))  # Colin Jones, Steve Robinson, Robbie Regan
 FILES.append(importlib.import_module("person_long_boxers_d"))  # Enzo Maccarinelli, Nathan Cleverly
+FILES.append(importlib.import_module("person_long_five"))  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins
 for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones, Rachel Jenkins, Edwyn Cynrig Roberts, Love Jones-Parry
     try:
         FILES.append(importlib.import_module(f"person_long_overseas_{_s}"))
