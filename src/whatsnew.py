@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Lauren Price, undisputed champion of the world", "Lauren Price, pencampwraig ddiamheuol y byd",
+     "Lauren Price’s page is now a full ten-minute read: brought up by her grandparents in Ystrad Mynach, world kickboxing champion, footballer for Wales, the first Welsh boxer to win Olympic gold, and on 20 November 2026 in Cardiff, with a 100–90 sweep over Michaela Kotaskova, Wales’ first undisputed world champion, holding all four belts.",
+     "Mae tudalen Lauren Price bellach yn ddeg munud llawn o ddarllen: wedi’i magu gan ei thaid a’i nain yn Ystrad Mynach, pencampwraig cic-focsio’r byd, pêl-droedwraig i Gymru, y paffiwr cyntaf o Gymru i ennill aur Olympaidd, ac ar 20 Tachwedd 2026 yng Nghaerdydd, gyda buddugoliaeth 100–90 ar bob cerdyn dros Michaela Kotaskova, pencampwr diamheuol cyntaf Cymru, yn dal y pedwar gwregys.",
+     "person-lauren-price.html"),
     ("2026-11-20", "Iron at Llyn Fawr and the coming from Troy", "Haearn yn Llyn Fawr a’r dyfodiad o Gaerdroea",
      "A new part of the long read on where the first Britons came from: the Llyn Fawr hoard from the Rhondda, with some of the first iron in Britain, made about 675 BC; Alan Wilson and Baram Blackett’s dating of Troy to about 650 BC; and how the new metal and skills fit a smaller company of incomers from Troy.",
      "Rhan newydd o’r erthygl ar o ble y daeth y Brythoniaid cyntaf: celc Llyn Fawr o’r Rhondda, gyda pheth o’r haearn cyntaf ym Mhrydain, a wnaed tua 675 CC; dyddiad Alan Wilson a Baram Blackett i Gaerdroea, tua 650 CC; a sut mae’r metel a’r crefftau newydd yn cyd-fynd â chwmni llai o newydd-ddyfodiaid o Gaerdroea.",
