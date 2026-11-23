@@ -26,6 +26,7 @@
 # the site's launch (240,000 written out, 50,000 checked), Catrin Stevens's 412 organisers, crosses, 'No More War'.
 # The return date differs: the Library gives 5 April 2023, NPR 29 March (both said on the page).
 # The printable research record is record() below, put in at '!! record' by story_page() in build.py.
+# Same day: the guide moved to a page of its own, src/petitionguide.py (Ifan); this page keeps a short section linking there.
 
 from peace_en import P as _EN
 from peace_cy import P as _CY
@@ -60,7 +61,7 @@ TOP_CREDIT = ("Ham", "CC BY-SA 3.0", _SA3[1],
               "The Temple of Peace and Health in Cathays Park, Cardiff, built by Lord Davies and opened in 1938",
               "Y Deml Heddwch ac Iechyd ym Mharc Cathays, Caerdydd, a adeiladwyd gan yr Arglwydd Davies ac a agorwyd yn 1938")
 
-STORY = dict(id="voice-for-peace", era="modern", art="book", mins=14, figs=FIGS,
+STORY = dict(id="voice-for-peace", era="modern", art="book", mins=9, figs=FIGS,
   people=["henry-richard", "annie-hughes-griffiths", "gwendoline-margaret-davies", "david-davies-llandinam"],
   places=[],
   events=["The women’s peace petition", "The Urdd is founded"],

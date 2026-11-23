@@ -1127,6 +1127,8 @@ from christianity import CITES as _CHRC  # noqa: E402  (the long reads in src/ch
 S.update(_CHRC)
 from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace, src/peace.py)
 S.update(_PEACEC)
+from petitionguide import CITES as _PGUIDEC  # noqa: E402  (Find the women behind the peace petition, src/petitionguide.py)
+S.update(_PGUIDEC)
 from sunstones import CITES as _SUNSC  # noqa: E402  (Built to the sun, src/sunstones.py)
 S.update(_SUNSC)
 from againstrome import CITES as _AGRC  # noqa: E402  (Wales against Rome, src/againstrome.py)
