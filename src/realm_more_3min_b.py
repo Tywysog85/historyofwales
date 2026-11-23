@@ -116,16 +116,6 @@ ADD["gwy-a-hafren"] = dict(en=[
     "Mae Gerallt Gymro yn adrodd bod ffon Sant Curig yng Ngwrtheyrnion, yn eglwys Sant Garmon, a elwir heddiw yn St Harmon, ger Rhaeadr, wedi’i gorchuddio drosti ag aur ac arian, ac ar ffurf croes ar ei phen. Byddai’r cleifion a ddeuai ati gydag offrwm o geiniog, medd ef, yn cael eu hiacháu. Yn 1177 adeiladodd yr Arglwydd Rhys gastell yn Rhaeadr Gwy, yn yr un wlad.[[cite:r3b-gerald-gwrtheyrnion,r3b-brut-1176]]",
 ])
 
-ADD["dyfed"] = dict(en=[
-    "## The fairest land in Wales",
-    "Gerald of Wales grew up at Manorbier, a castle by the sea in Penfro, and no place in the world was so dear to him. He praised its corn, its sea-fish and the wines brought in by ship, and its healthy air, from its nearness to Ireland, and he wrote:[[cite:r3b-gerald-demetia]]",
-    "> Demetia, therefore, with its seven cantreds, is the most beautiful, as well as the most powerful district of Wales; Penbroch, the finest part of the province of Demetia; and the place I have just described, the most delightful part of Penbroch. | Gerald of Wales, The Itinerary through Wales",
-], cy=[
-    "## Y wlad decaf yng Nghymru",
-    "Cafodd Gerallt Gymro ei fagu ym Maenorbŷr, castell ar lan y môr ym Mhenfro, ac nid oedd unman yn y byd mor annwyl iddo. Canmolodd ei hŷd, ei physgod môr a’r gwin a ddeuai mewn llongau, a’i hawyr iach am ei bod yn agos at Iwerddon, ac ysgrifennodd:[[cite:r3b-gerald-demetia]]",
-    "> Dyfed, felly, gyda’i saith cantref, yw’r ardal harddaf, a’r gryfaf hefyd, yng Nghymru; Penfro yw rhan orau talaith Dyfed; a’r lle a ddisgrifiais newydd, rhan hyfrytaf Penfro. | Gerallt Gymro, Hanes y Daith trwy Gymru",
-])
-
 ADD["ystrad-clud"] = dict(en=[
     "## Owain son of Beli in the old poems",
     "Owain was the son of Beli ap Neithon, as the Harleian genealogy has it, and was born about 600. The Irish Annals of Tigernach call him ‘Ohan, king of the Britons’, under the year 642. The poems of Aneirin remember his victory too: they name the man who slew Dyfnwal Frych, Domnall Brecc of the Scots, as a grandson of Nwython, and that grandson was Owain. His sons Elffin and Dyfnwal are recorded, and after him, it seems, the Rock of the Clyde passed to a king named Gwriad.[[cite:r3b-wcd-owainbeli]]",
