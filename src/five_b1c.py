@@ -216,39 +216,6 @@ ADD["place:penrhyn"] = dict(
 )
 
 
-ADD["town:town-buckley"] = dict(
-    en=[
-        "## The battle in the wood",
-        "The ambush of 1157 shook a king. As Henry II plunged into the forest, the skirmishers of Dafydd and Cynan fell on him, and, in J. E. Lloyd’s words, ‘for a little while the fate of king and kingdom trembled in the balance’. Eustace fitz John, constable of Chester, and Robert of Courcy were killed, and when a rumour spread that the king himself was dead, Henry of Essex threw down the royal standard and fled.[[cite:b3f-lloyd-1157]]",
-        "The old writers place the fight in different woods: Gerald of Wales in a narrow wooded pass near Coleshill, the Peniarth 20 Brut in Hawarden Wood, and Powel at Coed Eulo. It most likely took place between Dinas Basing and Hawarden, near Ewloe.[[cite:g07-coflein-coleshill,b3f-lloyd-1157]] A plaque set in sandstone now marks the battle of Ewloe, in the wood near the ruins of the castle.[[cite:g07-bbc-ewloe-plaque]]",
-        "Owain fell back towards St Asaph, and in the end, ever prudent, he made peace: he did homage, gave hostages and gave up Tegeingl. He gave Glossop to Basingwerk Abbey, perhaps, Lloyd thought, in thanks for his escape in the woods of Coleshill, and within a few years Owain’s reign, in Lloyd’s words, ‘ends as brilliantly as it had begun’.[[cite:b3f-lloyd-1157]]",
-        "## Llywelyn’s castle in the wood",
-        "Ewloe Castle stands on a narrow ridge above the Wepre Brook, where two streams meet, built of the local yellow sandstone. Ewloe was the site of the princes’ manor, and the castle may stand on a place first fortified in earth and timber by Owain Gwynedd or by Llywelyn the Great.[[cite:g04-coflein-ewloe,g04-cadw-ewloe-lb]]",
-        "The only record of the castle from its own time is a report sent to Edward II in 1311 by Payn Tibotot, justice of Chester, who wrote that by 1257 Llywelyn ap Gruffudd had won Ewloe back from the English and built a castle in the wood. It was one of the last castles built by the native princes of Wales. Its curtain wall, once about fifteen feet high, enclosed an upper and a lower ward, and the Welsh Tower had two floors over a basement, with a hall lit by a single lancet window.[[cite:g77-castlewales-ewloe,g04-cadw-ewloe-lb]]",
-        "Llywelyn was master of this border for years. In 1264 he met Simon de Montfort at Hawarden to make peace, and the next year Montfort made Henry III hand Hawarden castle over to him.[[cite:t3a-lewis-hawarden]]",
-        "Today Cadw calls the castle by its Welsh name, Castell Ewloe, in English as well as in Welsh.[[cite:g04-cadw-names]] The ruins and their land have passed to a local farmer, but the castle stays in Cadw’s care and can still be reached freely on foot through Wepre Park.[[cite:g77-dp-ewloe]]",
-        "## Down to the Dee",
-        "Buckley’s wares went down to the river and beyond. In 1734 Kinderley and Company won an act of parliament to improve the navigation of the Dee, and a new channel from Chester to the estuary, through Saltney marsh, was finished in 1737; between 1754 and 1790 the company enclosed more than 3,000 acres north of the river, now the township of Sealand.[[cite:g24-lewis-hawarden-works]]",
-        "After the New Cut the trade passed to Connah’s Quay, which grew up on the Dee with a direct rail link to the coal mines and potteries of Buckley, and by the middle of Victoria’s reign it was a busy port with a thriving shipbuilding trade of its own.[[cite:g24-ports-cq]]",
-        "Jonathan Catherall, the potter who built Buckley’s chapel, carried his faith beyond the town as well: he helped to found the Independent causes at Bagillt and Holywell.[[cite:g24-dwb-catherall]]",
-    ],
-    cy=[
-        "## Y frwydr yn y coed",
-        "Ysgydwodd cyrch 1157 frenin. Wrth i Harri II blymio i’r goedwig, ymosododd ysgarmeswyr Dafydd a Chynan arno, ac, yng ngeiriau J. E. Lloyd, ‘am ychydig roedd tynged brenin a theyrnas yn y fantol’. Lladdwyd Eustace fitz John, cwnstabl Caer, a Robert of Courcy, a phan aeth si ar led fod y brenin ei hun wedi marw, taflodd Henry of Essex y faner frenhinol i lawr a ffoi.[[cite:b3f-lloyd-1157]]",
-        "Mae’r hen awduron yn gosod yr ymladd mewn coedwigoedd gwahanol: Gerallt Gymro mewn bwlch cul coediog ger Cwnsyllt, Brut Peniarth 20 yng Nghoed Penarlâg, a Powel yng Nghoed Eulo. Mae’n fwyaf tebyg mai rhwng Dinas Basing a Phenarlâg, ger Ewlo, y digwyddodd.[[cite:g07-coflein-coleshill,b3f-lloyd-1157]] Mae plac wedi’i osod mewn tywodfaen bellach yn nodi brwydr Ewlo, yn y coed ger adfeilion y castell.[[cite:g07-bbc-ewloe-plaque]]",
-        "Ciliodd Owain tua Llanelwy, ac yn y diwedd, yn ddoeth fel erioed, gwnaeth heddwch: talodd wrogaeth, rhoddodd wystlon ac ildiodd Degeingl. Rhoddodd Glossop i Abaty Dinas Basing, efallai, meddai Lloyd, i ddiolch am ddianc yng nghoedydd Cwnsyllt, ac o fewn ychydig flynyddoedd mae teyrnasiad Owain, yng ngeiriau Lloyd, ‘yn gorffen mor ddisglair ag y dechreuodd’.[[cite:b3f-lloyd-1157]]",
-        "## Castell Llywelyn yn y coed",
-        "Saif Castell Ewlo ar grib gul uwchben nant Wepre, lle mae dwy ffrwd yn cwrdd, wedi’i godi o’r tywodfaen melyn lleol. Ewlo oedd safle maenor y tywysogion, ac efallai fod y castell yn sefyll ar lle a gadarnhawyd gyntaf â phridd a phren gan Owain Gwynedd neu gan Lywelyn Fawr.[[cite:g04-coflein-ewloe,g04-cadw-ewloe-lb]]",
-        "Yr unig gofnod o’r castell o’i oes ei hun yw adroddiad a anfonwyd at Edward II yn 1311 gan Payn Tibotot, ustus Caer, a ysgrifennodd fod Llywelyn ap Gruffudd erbyn 1257 wedi ennill Ewlo yn ôl oddi ar y Saeson a chodi castell yn y coed. Roedd yn un o’r cestyll olaf a gododd tywysogion brodorol Cymru. Amgylchynai ei lenfur, tua phymtheg troedfedd o uchder ar un adeg, ward uchaf ac isaf, ac roedd gan y Tŵr Cymreig ddau lawr uwchben islawr, â neuadd wedi’i goleuo gan un ffenestr lansed.[[cite:g77-castlewales-ewloe,g04-cadw-ewloe-lb]]",
-        "Bu Llywelyn yn feistr ar y gororau hyn am flynyddoedd. Yn 1264 cyfarfu â Simon de Montfort ym Mhenarlâg i drafod heddwch, a’r flwyddyn wedyn gwnaeth Montfort i Harri III drosglwyddo castell Penarlâg iddo.[[cite:t3a-lewis-hawarden]]",
-        "Heddiw mae Cadw yn galw’r castell wrth ei enw Cymraeg, Castell Ewloe, yn Saesneg yn ogystal ag yn Gymraeg.[[cite:g04-cadw-names]] Mae’r adfeilion a’u tir wedi mynd i ffermwr lleol, ond mae’r castell yn dal yng ngofal Cadw a gellir cerdded ato’n rhydd o hyd drwy Barc Wepre.[[cite:g77-dp-ewloe]]",
-        "## I lawr at afon Dyfrdwy",
-        "Âi nwyddau Bwcle i lawr at yr afon a thu hwnt. Yn 1734 enillodd Kinderley a’i Gwmni ddeddf seneddol i wella mordwyo ar afon Dyfrdwy, a gorffennwyd sianel newydd o Gaer i’r aber, drwy gors Saltney, yn 1737; rhwng 1754 a 1790 amgaeodd y cwmni dros 3,000 o erwau i’r gogledd o’r afon, sef trefgordd Sealand heddiw.[[cite:g24-lewis-hawarden-works]]",
-        "Ar ôl y Toriad Newydd symudodd y fasnach i Gei Connah, a dyfodd ar lan afon Dyfrdwy â chyswllt rheilffordd uniongyrchol â phyllau glo a chrochendai Bwcle, ac erbyn canol oes Victoria roedd yn borthladd prysur â diwydiant adeiladu llongau ffyniannus ei hun.[[cite:g24-ports-cq]]",
-        "Aeth Jonathan Catherall, y crochenydd a gododd gapel Bwcle, â’i ffydd y tu hwnt i’r dref hefyd: helpodd i sefydlu achosion yr Annibynwyr ym Magillt a Threffynnon.[[cite:g24-dwb-catherall]]",
-    ],
-)
-
 
 ADD["town:town-llanrhaeadr-ym-mochnant"] = dict(
     en=[
