@@ -1201,6 +1201,10 @@ from welshtexts import CITES as _WTEXTS  # noqa: E402  (the old Welsh texts, src
 S.update(_WTEXTS)
 from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, src/battle_long_*.py)
 S.update(_BTLONG)
+from celts import CITES as _CELTS  # noqa: E402  (Britons, not Celts, src/celts.py)
+S.update(_CELTS)
+from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
+S.update(_WILSONB)
 
 
 def _proper():
