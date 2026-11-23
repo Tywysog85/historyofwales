@@ -2170,12 +2170,16 @@ def refd(det):
     return f'<span class="ref-d">({e(det)})</span>' if det else ""
 
 
+OFF_SHELF = {"Rowland Jones"}   # authors kept off the Books and authors shelf
+
+
 def bookshelf_page():
     import fnmatch
     lists = {}
     for k, v in list(REF.REFS.items()) + list(REF2.PAGES.items()):
         if v:
-            lists[k] = v
+            # Ifan, 23 Nov 2026: Rowland Jones called the Welsh Celts, so none of his books go on the shelf (his own page keeps them)
+            lists[k] = dict(v, items=[it for it in v.get("items", []) if it[1] not in OFF_SHELF]) if isinstance(v, dict) else v
     where = {}   # work -> pages that cite it
     for key, href, en, cy in _shelf_pages():
         for it in (lists.get(key) or {}).get("items", []):
