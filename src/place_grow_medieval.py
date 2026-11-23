@@ -141,25 +141,6 @@ GROW["strataflorida"] = dict(en=[
     "Drwy’r drydedd ganrif ar ddeg safai’r abaty’n gadarn dros achos y Cymry: yn 1238 galwodd Llywelyn Fawr y tywysogion yma i dyngu llw o ffyddlondeb i’w fab Dafydd, ac yma yr ysgrifennwyd Brut y Tywysogion. Claddwyd Dafydd ap Gwilym yma, ac ym mis Hydref 1401 daeth Harri IV i Ystrad Fflur ar ei ymgyrch yn erbyn Owain Glyndŵr.[[cite:lp-strataflorida-coflein,g07-cadw-strata,g07-dhi-strata,g06-cadw-lb-strata,gl-ogs-1401]]",
 ])
 
-GROW["dinefwr"] = dict(en=[
-    "## Dinefwr Park",
-    "The castle stands in Dinefwr Park, an 800-acre estate near Llandeilo cared for by the National Trust, with some of the oldest trees in Britain. Its ruins sit on a high wooded ridge above the winding Tywi, the traditional capital of the south-west.[[cite:g72-nt-dinefwr,lp-dinefwr-coflein]]",
-    "## The white cattle",
-    "The rare White Park cattle graze the park. They have been linked with Dinefwr since the ninth century and are probably the oldest breed of cattle native to these islands; in the early Middle Ages fines were paid to the lords of Dinefwr in these cattle, and folklore ties them to the Lady of the Lake and the Physicians of Myddfai.[[cite:g72-nt-dinefwr,g03-nt-whitepark]]",
-    "## Roman forts in the park",
-    "Between 2003 and 2007 survey and digging in the park found two Roman forts, one on top of the other, with their roads, a civilian settlement and perhaps a bath-house, all exceptionally well preserved.[[cite:g03-heneb-llandeilo-forts]]",
-    "## Newton House",
-    "The lower town of Newton, Y Drenewydd, is first recorded in 1297, beside the upper town by the castle, first named in 1281. Dinefwr Park and Newton House were later home for more than 300 years to the Rhys or Rice family, descendants of a powerful Welsh prince, and the great round tower of the castle is crowned by the remains of a summerhouse of the seventeenth century.[[cite:ct-gatehouse-dinefwr,g72-nt-dinefwr,lp-dinefwr-coflein]]",
-], cy=[
-    "## Parc Dinefwr",
-    "Saif y castell ym Mharc Dinefwr, ystâd 800 erw ger Llandeilo yng ngofal yr Ymddiriedolaeth Genedlaethol, gyda rhai o goed hynaf Prydain. Saif yr adfeilion ar grib uchel goediog uwchben troadau afon Tywi, prifddinas draddodiadol y de-orllewin.[[cite:g72-nt-dinefwr,lp-dinefwr-coflein]]",
-    "## Y gwartheg gwynion",
-    "Mae’r Gwartheg Gwynion prin yn pori’r parc. Fe’u cysylltir â Dinefwr ers y nawfed ganrif, ac mae’n debyg mai hwy yw’r brid hynaf o wartheg brodorol yr ynysoedd hyn; yn yr Oesoedd Canol cynnar telid dirwyon i arglwyddi Dinefwr yn y gwartheg hyn, ac mae llên gwerin yn eu cysylltu â Morwyn y Llyn a Meddygon Myddfai.[[cite:g72-nt-dinefwr,g03-nt-whitepark]]",
-    "## Caerau Rhufeinig yn y parc",
-    "Rhwng 2003 a 2007 daeth arolwg a chloddio yn y parc o hyd i ddwy gaer Rufeinig, y naill ar ben y llall, gyda’u ffyrdd, anheddiad sifil ac efallai faddondy, oll wedi’u cadw’n eithriadol o dda.[[cite:g03-heneb-llandeilo-forts]]",
-    "## Tŷ Newton",
-    "Cofnodir tref isaf y Drenewydd gyntaf yn 1297, ger y dref uchaf wrth y castell, a enwir gyntaf yn 1281. Yn ddiweddarach bu Parc Dinefwr a Thŷ Newton yn gartref am dros 300 mlynedd i deulu Rhys neu Rice, disgynyddion tywysog Cymreig grymus, ac mae olion tŷ haf o’r ail ganrif ar bymtheg ar ben tŵr crwn mawr y castell.[[cite:ct-gatehouse-dinefwr,g72-nt-dinefwr,lp-dinefwr-coflein]]",
-])
 
 GROW["dolbadarn"] = dict(en=[
     "## Llyn Padarn",
