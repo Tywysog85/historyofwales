@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Flint Castle, in full", "Castell y Fflint, yn llawn",
+     "Three more ten-minute pages: Flint, the first of Edward I’s castles in Wales, with its great tower standing apart; Dafydd ap Gruffudd’s rising on Palm Sunday 1282 at Hawarden, Flint and Rhuddlan; and Richard II taken at Flint in 1399, with Owain Glyndŵr’s attack on the town in 1400. All 24 big castles now have their ten-minute pages.",
+     "Tair tudalen deng munud arall: y Fflint, y cyntaf o gestyll Edward I yng Nghymru, a’i dŵr mawr yn sefyll ar wahân; gwrthryfel Dafydd ap Gruffudd ar Sul y Blodau 1282 ym Mhenarlâg, y Fflint a Rhuddlan; a dal Rhisiart II yn y Fflint yn 1399, gydag ymosodiad Owain Glyndŵr ar y dref yn 1400. Mae gan bob un o’r 24 castell mawr eu tudalennau deng munud bellach.",
+     "place-flint-castle.html"),
     ("2026-11-23", "Peter Roberts’s Sketch of the Early History of the Cymry, in full", "Sketch of the Early History of the Cymry gan Peter Roberts, yn llawn",
      "A new book in full in the library: Peter Roberts’s Sketch of the Early History of the Cymry, or Ancient Britons (1803), the first English telling of the story of the Cymry from the Triads and the old poems, from Hu Gadarn and Prydain son of Aedd to Caswallon, Caradog and Arthur, the Cymry ‘not Celts’.",
      "Llyfr newydd yn llawn yn y llyfrgell: Sketch of the Early History of the Cymry, or Ancient Britons (1803) gan Peter Roberts, yr adroddiad Saesneg cyntaf o hanes y Cymry o’r Trioedd a’r hen gerddi, o Hu Gadarn a Phrydain fab Aedd hyd Caswallon, Caradog ac Arthur, y Cymry ‘nid Celtiaid’.",

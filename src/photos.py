@@ -99,6 +99,7 @@ PLACE_PHOTOS.update({
  "montgomery-castle": ("Ruins of Montgomery Castle, from the Severn.jpeg", "The ruins of Montgomery Castle on their rock, seen from the Severn", "Adfeilion Castell Trefaldwyn ar eu craig, o lannau Hafren", "Frederick Calvert, Public domain"),
  "monmouth-castle": ("Monmouth_Castle_from_above.jpg", "Monmouth Castle from above, on its hill above the Monnow", "Castell Trefynwy oddi uchod, ar ei fryn uwchben afon Mynwy", "Scribwik, CC BY-SA 4.0"),
  "cardiff-castle": ("Cardiff Castle keep 2018.jpg", "The twelve-sided Norman keep of Cardiff Castle on its mound, inside the line of the Roman fort", "Gorthwr Normanaidd deuddeg ochr Castell Caerdydd ar ei fwnt, o fewn llinell y gaer Rufeinig", "DeFacto, CC BY-SA 4.0"),
+ "flint-castle": ("YFflintLB04.JPG", "The ruins of Flint Castle, Edward I’s first castle in Wales", "Adfeilion Castell y Fflint, castell cyntaf Edward I yng Nghymru", "Lesbardd, CC BY-SA 3.0"),
 })
 
 # Four places from the Coflein records (23 November 2026), pictures from _research/day1/pictures.json
