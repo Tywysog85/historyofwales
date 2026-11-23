@@ -842,46 +842,6 @@ LONG["cardigan1165"] = dict(
 )
 
 
-LONG["rhuddlan1167"] = dict(
-    people=["owain-gwynedd", "yr-arglwydd-rhys"],
-    refs=REFS,
-    en=[
-        "At the end of 1167 Owain Gwynedd, his brother Cadwaladr and the Lord Rhys of Deheubarth took the royal castle of Rhuddlan after a siege of three months, and destroyed it with the castle of Prestatyn. The Brut says they did it ‘to the glory of the Welsh’, and that each man went home ‘happy and victorious’. It gave Owain the whole of Tegeingl, from the Clwyd to the Dee.[[cite:b3f-brut-1167,b3f-lloyd-1165]]",
-        "## The castles of Tegeingl",
-        "Ten years before, Owain had made a wise peace with Henry II after the fighting of 1157. Its price was Tegeingl, the land between the Clwyd and the Dee. The king made Rhuddlan a border fortress once more and fortified Basingwerk beside it.[[cite:b3f-lloyd-1157,g07-dwb-owain]]",
-        "Rhuddlan was an old seat of power. The castle of the twelfth century stood on Twt Hill, the mound beside the Clwyd that is still called Mwnt y Castell, Twtil; the great stone castle that stands there now was begun by Edward I in 1277.[[cite:lp-rhuddlan-coflein,g11-cadw-names,g05-cadw-rhuddlan]]",
-        "In 1164 Owain’s son Dafydd ravaged Tegeingl and led its people and cattle away into the Vale of Clwyd. Henry hurried to Rhuddlan and stayed three nights, and then gathered the great army that the united princes of Wales faced at Corwen in 1165. The rain of the Berwyn sent him home, and the next spring he sailed for France and stayed away for four years.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",
-        "## Basingwerk falls",
-        "Owain then set himself, in Lloyd’s words, to destroy the royal castles of Tegeingl, which stood between him and the Dee. In 1166 he took Basingwerk, and the Brut records that it ‘was destroyed by Owain Gwynedd’. The troops the king sent that autumn to rebuild it were scattered by a sudden onset of the Welsh, and no castle was ever raised there again; the place was left to the monks of the abbey.[[cite:b3f-brut-1166,b3f-lloyd-1165,bk3b-lloyd2-basing]]",
-        "## Three months before Rhuddlan",
-        "Rhuddlan was a harder task, and Lloyd says the men of Gwynedd were thought hardly equal to it alone. So Rhys ap Gruffudd was called from the south. Earlier in 1167 Owain, Cadwaladr and Rhys had already fought side by side in Powys, taking Caereinion from Owain Cyfeiliog and winning Tafolwern for Rhys.[[cite:b3f-lloyd-1165,b3f-brut-1167]]",
-        "> In the close of that year, Owain and Cadwalader, princes of Gwynedd, and the lord Rhys, prince of South Wales, accompanied by their armies, came against the castle of Rhuddlan in Tegeingl and they sat before it three months. | Brut y Tywysogion, the year 1166 (1167)",
-        "For three months the garrison looked for help that never came, for Henry was abroad and deep in his troubles on the Continent. At the end of the year the defence broke down and the castle fell to Owain. The Welsh broke it and burned it, and with it the castle of Prestatyn, whose earthworks, a low motte within a walled and ditched enclosure, were dug in 1913 and showed clearly from the air in the dry summer of 2018.[[cite:b3f-lloyd-1165,b3f-brut-1167,g24-coflein-prestatyncastle]]",
-        "## Owain’s crowning victory",
-        "The Brut ends the year with a rare note of joy: they took the castle ‘to the glory of the Welsh’, and then went, ‘every one, happy and victorious, to his own country’. In the Welsh of the Red Book, ‘yr molyant y Gymry yn hyfryt uudugawl pawb yw gwlat’.[[cite:b3f-brut-1167]]",
-        "Lloyd gives Rhuddlan a high place in Owain’s life: ‘The victory was one which worthily closed his military career, for it was the culminating triumph of a long series of successes won by him and by his father, which had extended the bounds of Gwynedd to the Dovey and the Dee.’ Owain and Rhys, he adds, ‘remained firm friends and allies’.[[cite:b3f-lloyd-1165]]",
-        "The Dictionary of Welsh Biography says that after the rising of 1165 Owain destroyed the royal strongholds of Tegeingl and carried the power of Aberffraw to the Dee. He died on 28 November 1170. Cadwaladr, who had helped him take Rhuddlan and Prestatyn, died in 1172, and in 1188 Gerald of Wales saw the double tomb of the two brothers in Bangor cathedral, near the high altar.[[cite:g07-dwb-owain,g04-dwb-cadwaladr]]",
-    ],
-    cy=[
-        "Ar ddiwedd 1167 cipiodd Owain Gwynedd, ei frawd Cadwaladr a’r Arglwydd Rhys o Ddeheubarth gastell brenhinol Rhuddlan wedi gwarchae o dri mis, a’i ddinistrio gyda chastell Prestatyn. Dywed y Brut iddynt wneud hynny er moliant i Gymru, ac i bob un fynd adref yn hyfryd fuddugol. Rhoddodd hyn Degeingl gyfan i Owain, o Glwyd i Ddyfrdwy.[[cite:b3f-brut-1167,b3f-lloyd-1165]]",
-        "## Cestyll Tegeingl",
-        "Ddeng mlynedd ynghynt roedd Owain wedi gwneud heddwch doeth â Harri II wedi ymladd 1157. Ei bris oedd Tegeingl, y tir rhwng Clwyd a Dyfrdwy. Gwnaeth y brenin Ruddlan yn gaer ffin unwaith eto a chadarnhau Dinas Basing wrth ei hochr.[[cite:b3f-lloyd-1157,g07-dwb-owain]]",
-        "Roedd Rhuddlan yn hen sedd grym. Safai castell y ddeuddegfed ganrif ar Dwtil, y twmpath wrth ymyl Clwyd a elwir o hyd yn Fwnt y Castell, Twtil; dechreuwyd y castell carreg mawr sy’n sefyll yno heddiw gan Edward I yn 1277.[[cite:lp-rhuddlan-coflein,g11-cadw-names,g05-cadw-rhuddlan]]",
-        "Yn 1164 diffeithiodd Dafydd, mab Owain, Degeingl ac arwain ei phobl a’i gwartheg ymaith i Ddyffryn Clwyd. Brysiodd Harri i Ruddlan ac aros dair noson, ac yna casglu’r fyddin fawr a wynebodd tywysogion unedig Cymru yng Nghorwen yn 1165. Gyrrodd glaw’r Berwyn ef adref, a’r gwanwyn canlynol hwyliodd i Ffrainc ac aros i ffwrdd am bedair blynedd.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",
-        "## Cwymp Dinas Basing",
-        "Yna aeth Owain ati, yng ngeiriau Lloyd, i ddinistrio cestyll brenhinol Tegeingl, a safai rhyngddo a Dyfrdwy. Yn 1166 cipiodd Ddinas Basing, a chofnoda’r Brut iddi gael ei distrywio gan Owain Gwynedd. Gwasgarwyd y milwyr a anfonodd y brenin yr hydref hwnnw i’w hailgodi gan ruthr sydyn y Cymry, ac ni chodwyd castell yno byth wedyn; gadawyd y lle i fynaich yr abaty.[[cite:b3f-brut-1166,b3f-lloyd-1165,bk3b-lloyd2-basing]]",
-        "## Tri mis o flaen Rhuddlan",
-        "Roedd Rhuddlan yn dasg anos, a dywed Lloyd y tybid nad oedd gwŷr Gwynedd prin yn ddigon iddi ar eu pen eu hunain. Felly galwyd Rhys ap Gruffudd o’r De. Yn gynharach yn 1167 roedd Owain, Cadwaladr a Rhys eisoes wedi ymladd ochr yn ochr ym Mhowys, gan ddwyn Caereinion oddi ar Owain Cyfeiliog ac ennill Tafolwern i Rhys.[[cite:b3f-lloyd-1165,b3f-brut-1167]]",
-        "> Yn diwed y ulwydyn honno y kyrchawd Owein a Chatwaladyr tywyssogyon Gwyned, ar arglwyd Rys tywyssawc o Deheubarth ae lluoed y gyt ac wynt am benn castell Rudlan yn Tegeigyl, ac eisted wrthaw trimis aorugant. | Brut y Tywysogion, y flwyddyn 1166 (1167)",
-        "Am dri mis disgwyliodd y garsiwn am gymorth na ddaeth, oherwydd roedd Harri dramor ac yn ddwfn yn ei helyntion ar y Cyfandir. Ar ddiwedd y flwyddyn torrodd yr amddiffyn a syrthiodd y castell i Owain. Torrodd y Cymry ef a’i losgi, a chydag ef gastell Prestatyn, y cloddiwyd ei olion, mwnt isel o fewn clostir â mur a ffos, yn 1913, ac a ddangoswyd yn eglur o’r awyr yn haf sych 2018.[[cite:b3f-lloyd-1165,b3f-brut-1167,g24-coflein-prestatyncastle]]",
-        "## Buddugoliaeth goronog Owain",
-        "Gorffen y Brut y flwyddyn â nodyn prin o lawenydd: cipiasant y castell er moliant i Gymru, ac yna aeth pawb yn hyfryd fuddugol i’w wlad. Yng Nghymraeg y Llyfr Coch, ‘yr molyant y Gymry yn hyfryt uudugawl pawb yw gwlat’.[[cite:b3f-brut-1167]]",
-        "Rhydd Lloyd le uchel i Ruddlan ym mywyd Owain: bu’r fuddugoliaeth yn ddiweddglo teilwng i’w yrfa filwrol, oherwydd hi oedd uchafbwynt cyfres hir o lwyddiannau ganddo ef a’i dad a estynnodd ffiniau Gwynedd at Ddyfi a Dyfrdwy. Arhosodd Owain a Rhys, ychwanega, yn gyfeillion a chynghreiriaid cadarn.[[cite:b3f-lloyd-1165]]",
-        "Dywed y Bywgraffiadur i Owain, wedi codiad 1165, ddinistrio cadarnleoedd brenhinol Tegeingl a chario grym Aberffraw at Ddyfrdwy. Bu farw ar 28 Tachwedd 1170. Bu farw Cadwaladr, a’i helpodd i gipio Rhuddlan a Phrestatyn, yn 1172, ac yn 1188 gwelodd Gerallt Gymro feddrod dwbl y ddau frawd yn eglwys gadeiriol Bangor, ger yr allor fawr.[[cite:g07-dwb-owain,g04-dwb-cadwaladr]]",
-    ],
-)
-
-
 # ---------------------------------------------------------------- Pentraeth, 1170
 CITES.update({
     "b3f-brut-1170": brut(C1, "the years 1169 and 1170",

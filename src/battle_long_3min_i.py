@@ -540,47 +540,6 @@ LONG["denbighgreen"] = dict(
 # ---------------------------------------------------------------- Harlech, the last castle, 1647
 
 # ---------------------------------------------------------------- The siege of Raglan, 1646
-LONG["raglan1646"] = dict(
-    people=[],
-    refs=REFS,
-    en=[
-        "## The grandest castle built by Welshmen",
-        "Cadw calls Raglan ‘the grandest castle ever built by Welshmen’.[[cite:g80-cadw-raglan-visit]] Sir William ap Thomas, the ‘blue knight of Gwent’, who fought at Agincourt in 1415, bought the manor in 1432 and built the moated Great Tower, six-sided, the ‘Yellow Tower of Gwent’.[[cite:g80-cadw-raglan-visit,g80-cadw-raglan-lb]]",
-        "His son William Herbert, whose mother Gwladus was the daughter of Dafydd Gam, made his family by far the most powerful in Wales.[[cite:g46-dwb-herbert,g80-cadw-raglan-lb]] He added the great gatehouse and two courts of apartments round the Fountain Court and the Pitched Stone Court, and the poet Dafydd Llwyd praised its ‘hundred rooms filled with festive fare’. The young Harri Tudur was brought up at Raglan. In 1468 Herbert was made earl of Pembroke for taking Harlech, the first of the Welsh gentry to enter the English peerage.[[cite:gl-raglan-cadw,lp-rhaglan-coflein]] Guto’r Glyn called Herbert ‘brenin ein iaith’, ‘king of our language’.[[cite:pg-guto-herbert]]",
-        "Under the Somersets, earls of Worcester, Raglan became a great country house, with a long gallery, walled terraces, a lake, a water parterre and statues of Roman emperors along the moat walk: one of the finest Renaissance gardens in Britain.[[cite:lp-rhaglan-coflein,g80-cadw-raglan-visit]]",
-        "## The Marquess and his son",
-        "When the Civil War came, Raglan was held for the King by Henry Somerset, earl of Worcester and first Marquess of Worcester. The historian William Coxe called him ‘the gallant defender of Raglan castle’.[[cite:b3i-coxe-raglan]]",
-        "His son Edward, Lord Herbert, Earl of Glamorgan and later the second Marquess, was a noted inventor. His Century of Inventions, published in 1663, includes a foreshadowing of the steam engine.[[cite:g80-cadw-raglan-lb,b3i-coxe-raglan]]",
-        "By 1645 the war was closing in on Gwent. Monmouth Castle, held in turn by both sides, fell to Parliament for the last time that year, and when Cromwell came there in 1646 he ordered it to be slighted.[[cite:b3i-ggat-monmouth]]",
-        "## The long siege",
-        "In the summer of 1646 Parliament’s army came to Raglan. The castle had a garrison of 800 men, and it stood one of the longest sieges of the Civil War.[[cite:g80-cadw-raglan-visit]] For ten weeks it held out.[[cite:lp-rhaglan-coflein]]",
-        "By then almost every other place had given up. Raglan was one of the very last places in Britain still flying the King’s flag, and when at last it fell to General Fairfax in August 1646, its fall marked ‘the effective end of the first Civil War’.[[cite:g80-cadw-raglan-lb]] Coxe, writing in 1801, gave a whole part of his chapter on Raglan to its siege and surrender.[[cite:b3i-coxe-raglan]] After Raglan only a few strongholds in Wales still held for the King: Denbigh gave up its keys in October, Sir John Owen left Conwy in November, and Harlech held out into 1647.[[cite:b3i-lewis-denbigh,bt4-owen-dwb,b3i-cadw-harlech]]",
-        "## Pulled down",
-        "Parliament did not mean Raglan to be held against it again. The castle was ‘deliberately ruined’, and its treasures were carried off.[[cite:g80-cadw-raglan-lb,g80-cadw-raglan-visit]] One piece of the loot has come home: a length of Tudor wooden panelling, rescued from a cow shed in the 1950s, is now on show in the visitor centre.[[cite:g80-cadw-raglan-visit]]",
-        "The Somersets did not forget Gwent. In 1673 Henry Somerset, later the first Duke of Beaufort, built Great Castle House on the site of Monmouth Castle,[[cite:b3i-ggat-monmouth]] and in 1801 the Duke of Beaufort lent Coxe the family portraits, among them that of the defender of Raglan.[[cite:b3i-coxe-raglan]]",
-        "## Raglan today",
-        "Even in ruin Raglan is magnificent. The buildings of William ap Thomas and William Herbert, ‘united by their polygonal towers’, are still the greatest part of what stands.[[cite:g80-cadw-raglan-lb]] It was listed at Grade I on 19 November 1953, and Cadw cares for it and opens it to visitors.[[cite:g80-cadw-raglan-lb,g80-cadw-raglan-visit]]",
-    ],
-    cy=[
-        "## Y castell mwyaf mawreddog a godwyd gan Gymry",
-        "Geilw Cadw Raglan ‘y castell mwyaf mawreddog a godwyd erioed gan Gymry’.[[cite:g80-cadw-raglan-visit]] Prynodd Syr William ap Thomas, ‘marchog glas Gwent’, a fu’n ymladd yn Agincourt yn 1415, y faenor yn 1432 a chodi’r Tŵr Mawr chweochrog â’i ffos, ‘Tŵr Melyn Gwent’.[[cite:g80-cadw-raglan-visit,g80-cadw-raglan-lb]]",
-        "Gwnaeth ei fab William Herbert, yr oedd ei fam Gwladus yn ferch i Ddafydd Gam, ei deulu’n bell y mwyaf grymus yng Nghymru.[[cite:g46-dwb-herbert,g80-cadw-raglan-lb]] Ychwanegodd y porthdy mawr a dau gwrt o ystafelloedd o amgylch Cwrt y Ffynnon a’r Cwrt Coblog, a chanmolodd y bardd Dafydd Llwyd ei ‘gant o ystafelloedd yn llawn gwledda’. Magwyd Harri Tudur ifanc yn Rhaglan. Yn 1468 gwnaed Herbert yn iarll Penfro am gipio Harlech, y cyntaf o uchelwyr Cymru i fynd i bendefigaeth Lloegr.[[cite:gl-raglan-cadw,lp-rhaglan-coflein]] Galwodd Guto’r Glyn Herbert yn ‘brenin ein iaith’.[[cite:pg-guto-herbert]]",
-        "Dan y Somersetiaid, ieirll Caerwrangon, daeth Rhaglan yn blasty mawr, gydag oriel hir, terasau caerog, llyn, parterre dŵr a cherfluniau o ymerawdwyr Rhufain ar hyd llwybr y ffos: un o erddi Dadeni gorau Prydain.[[cite:lp-rhaglan-coflein,g80-cadw-raglan-visit]]",
-        "## Yr Ardalydd a’i fab",
-        "Pan ddaeth y Rhyfel Cartref, daliwyd Rhaglan dros y Brenin gan Henry Somerset, iarll Caerwrangon ac Ardalydd cyntaf Caerwrangon. Galwodd yr hanesydd William Coxe ef yn ‘amddiffynnydd dewr castell Rhaglan’.[[cite:b3i-coxe-raglan]]",
-        "Roedd ei fab Edward, yr Arglwydd Herbert, Iarll Morgannwg ac ail Ardalydd yn ddiweddarach, yn ddyfeisiwr nodedig. Mae ei Century of Inventions, a gyhoeddwyd yn 1663, yn rhagfynegi’r injan stêm.[[cite:g80-cadw-raglan-lb,b3i-coxe-raglan]]",
-        "Erbyn 1645 roedd y rhyfel yn cau am Went. Syrthiodd castell Trefynwy, a ddaliwyd bob yn ail gan y ddwy ochr, i’r Senedd am y tro olaf y flwyddyn honno, a phan ddaeth Cromwell yno yn 1646 gorchmynnodd ei chwalu.[[cite:b3i-ggat-monmouth]]",
-        "## Y gwarchae hir",
-        "Yn haf 1646 daeth byddin y Senedd i Raglan. Roedd gan y castell warchodlu o 800 o wŷr, a gwrthsafodd un o warchaeau hwyaf y Rhyfel Cartref.[[cite:g80-cadw-raglan-visit]] Am ddeng wythnos daliodd allan.[[cite:lp-rhaglan-coflein]]",
-        "Erbyn hynny roedd bron pob lle arall wedi ildio. Rhaglan oedd un o’r lleoedd olaf ym Mhrydain i ddal baner y Brenin, a phan syrthiodd o’r diwedd i’r Cadfridog Fairfax ym mis Awst 1646, nododd ei gwymp ddiwedd y Rhyfel Cartref cyntaf i bob pwrpas.[[cite:g80-cadw-raglan-lb]] Rhoddodd Coxe, a ysgrifennai yn 1801, ran gyfan o’i bennod ar Raglan i’r gwarchae a’r ildio.[[cite:b3i-coxe-raglan]] Wedi Rhaglan dim ond ychydig gadarnleoedd yng Nghymru a ddaliai dros y Brenin: rhoddodd Dinbych ei hallweddi ym mis Hydref, gadawodd Syr John Owen Gonwy ym mis Tachwedd, a daliodd Harlech allan i 1647.[[cite:b3i-lewis-denbigh,bt4-owen-dwb,b3i-cadw-harlech]]",
-        "## Ei dynnu i lawr",
-        "Nid oedd y Senedd am i Raglan gael ei ddal yn ei herbyn eto. Difethwyd y castell yn fwriadol, a chariwyd ei drysorau ymaith.[[cite:g80-cadw-raglan-lb,g80-cadw-raglan-visit]] Mae un darn o’r ysbail wedi dod adref: mae darn o baneli pren Tuduraidd, a achubwyd o feudy yn y 1950au, i’w weld heddiw yn y ganolfan ymwelwyr.[[cite:g80-cadw-raglan-visit]]",
-        "Nid anghofiodd y Somersetiaid Went. Yn 1673 cododd Henry Somerset, Dug cyntaf Beaufort yn ddiweddarach, Great Castle House ar safle castell Trefynwy,[[cite:b3i-ggat-monmouth]] ac yn 1801 rhoddodd Dug Beaufort fenthyg portreadau’r teulu i Coxe, gan gynnwys un o amddiffynnydd Rhaglan.[[cite:b3i-coxe-raglan]]",
-        "## Rhaglan heddiw",
-        "Hyd yn oed yn adfail mae Rhaglan yn odidog. Adeiladau William ap Thomas a William Herbert, ‘wedi’u huno gan eu tyrau amlochrog’, yw’r rhan fwyaf o’r hyn sy’n sefyll o hyd.[[cite:g80-cadw-raglan-lb]] Fe’i rhestrwyd yn Radd I ar 19 Tachwedd 1953, ac mae Cadw yn gofalu amdano ac yn ei agor i ymwelwyr.[[cite:g80-cadw-raglan-lb,g80-cadw-raglan-visit]]",
-    ],
-)
-
 # ---------------------------------------------------------------- St Fagans, 1648
 LONG["stfagans"] = dict(
     people=[],

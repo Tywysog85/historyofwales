@@ -230,4 +230,11 @@ PEOPLE = [
     "When Earl William tried to take his land, Ifor scaled Cardiff Castle at night with his men, seized the earl, the countess and their son, and held them in his woods until his land was restored. Gerald of Wales called him a man of short stature but great courage."],
    ["Daliai Ifor ap Meurig, a elwid Ifor Bach am ei fod yn fyr o gorff, y bryniau rhwng Taf a Rhymni, ac roedd ei wraig Nest yn chwaer i’r Arglwydd Rhys.",
     "Pan geisiodd yr iarll Wiliam ddwyn ei dir, dringodd Ifor Gastell Caerdydd liw nos gyda’i wŷr, cipio’r iarll, yr iarlles a’u mab, a’u cadw yn ei goedydd nes cael ei dir yn ôl. Galwodd Gerallt Gymro ef yn ŵr byr o gorff ond o wroldeb mawr."]),
+ P("william-ap-thomas", "medieval", "c. 1380s–1445", "Sir William ap Thomas", "Syr Wiliam ap Thomas", "The blue knight of Gwent", "Y marchog glas o Went", "", "rulers",
+   "The Welsh knight of Gwent who fought at Agincourt, bought Raglan in 1432 and raised its Great Tower, the Yellow Tower of Gwent; father of William Herbert, Earl of Pembroke.",
+   "Y marchog Cymreig o Went a ymladdodd yn Agincourt, a brynodd Raglan yn 1432 ac a gododd ei Dŵr Mawr, Tŵr Melyn Gwent; tad Wiliam Herbert, Iarll Penfro.",
+   ["A fifth son of Thomas ap Gwilym ap Siancyn of Perth-hir, he won Raglan by marriage, was knighted with the young Henry VI on Whit Sunday 1426, and served the great lords of the March as steward and sheriff.",
+    "Guto’r Glyn called him ‘Cymru walch, Cymro o Went’, the hawk of Wales, a Welshman of Gwent. He lies with his wife Gwladus, daughter of Dafydd Gam, in alabaster at St Mary’s, Abergavenny."],
+   ["Yn bumed mab i Domas ap Gwilym ap Siancyn o Berth-hir, cafodd Raglan drwy briodas, fe’i hurddwyd yn farchog gyda Harri VI ifanc ar Sul y Sulgwyn 1426, a gwasanaethodd arglwyddi mawr y Mers yn stiward ac yn siryf.",
+    "Galwodd Guto’r Glyn ef yn ‘Cymru walch, Cymro o Went’. Gorwedd gyda’i wraig Gwladus, merch Dafydd Gam, mewn alabastr yn y Santes Fair, y Fenni."]),
 ]
