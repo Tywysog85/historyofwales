@@ -144,10 +144,12 @@
     if (i < 0) n = e.shiftKey ? a.length - 1 : 0;
     e.preventDefault(); a[(n + a.length) % a.length].focus();
   });
-  /* the menu's groups are <details>, open in the HTML; every group starts open on phones too (Ifan, 19 Nov 2026), and a tap folds one */
+  /* the menu's groups are <details>, open in the HTML so wide screens and no-JavaScript readers see every link; on phones they start folded */
   if (menu) {
     var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
     Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
+      /* phones: the six headings (and the ages) start folded, one tap opens each (the mega menu plan, Ifan 21 Nov 2026) */
+      if (narrow && narrow.matches) el.open = false;
       el.addEventListener("toggle", function () { if (!el.open && !(narrow && narrow.matches)) el.open = true; });
     });
   }
