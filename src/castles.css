@@ -87,9 +87,8 @@
   .cm-wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tools" "map" "side"; grid-template-rows: auto }
   .cm-side { position: static }
   .cm-card { max-height: none }
-  .cm-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gut-l)) calc(-1 * var(--gut-r)); padding: .1rem var(--gut-r) .3rem var(--gut-l) }
-  .cm-chips::-webkit-scrollbar { display: none }
-  .cm-chip { font-size: .8rem; padding: .35rem .7rem; white-space: nowrap; flex: none }
+  .cm-chips { gap: .4rem }
+  .cm-chip { font-size: .8rem; padding: .35rem .7rem }
   .cm-btns .btn { padding: .55rem .8rem }
 }
 @media (max-width: 560px) {

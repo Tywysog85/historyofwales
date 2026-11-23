@@ -1895,6 +1895,7 @@ a.chap { text-decoration: none; color: inherit }
 .sheet-h { font-size: 1.6rem }
 .bank { font-size: .95rem; line-height: 1.9 }
 .qs { width: 100%; border-collapse: collapse; min-width: 22rem }
+@media (max-width: 600px) { .sheet-print { padding: 1rem } .qs { min-width: 0 } }
 .qs th, .qs td { text-align: left; border-bottom: 1px solid var(--line); padding: .55rem .5rem; vertical-align: top }
 .qs th { font-family: var(--f-mono); font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-weight: 500 }
 .qs td:first-child { width: 2rem; color: var(--muted) } .qs td.blank { width: 6rem; border-bottom: 1px solid var(--muted) }

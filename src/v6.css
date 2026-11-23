@@ -441,7 +441,7 @@ html.menu-open { overflow: hidden }
 
 /* ---------- gallery ---------- */
 .g-bar { position: sticky; top: var(--nav-h, 3.6rem); z-index: 20; background: color-mix(in srgb, var(--night) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line) }
-.g-chips { display: flex; gap: .45rem; overflow-x: auto; padding: .7rem 0; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent) ; mask-image: linear-gradient(90deg, #000 92%, transparent) }
+.g-chips { display: flex; flex-wrap: wrap; gap: .45rem; padding: .7rem 0 }
 .g-chips::-webkit-scrollbar { display: none }
 .g-chip { flex: none; font: 500 .85rem var(--f-body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: .42rem .85rem; cursor: pointer; white-space: nowrap; transition: background .2s, border-color .2s, color .2s }
 .g-chip i { font: 500 .75rem var(--f-mono); font-style: normal; color: var(--muted); margin-left: .2rem }
@@ -748,8 +748,7 @@ html.cy .news-item.is-new .n-t::after { content: "Newydd" }
 .cc:hover { transform: translateY(-3px); opacity: 1 } .cc.got:hover::after { background-position: 0 0 }
 .cc.here { outline: 2px solid var(--gold); outline-offset: 2px; opacity: 1 }
 @media (max-width: 700px) {
-  .cc-row { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 7.6rem; overflow-x: auto; scrollbar-width: none; padding: 4px 2px 6px; margin-inline: -2px; scroll-snap-type: x proximity }
-  .cc-row::-webkit-scrollbar { display: none } .cc { scroll-snap-align: start }
+  .cc-row { grid-template-columns: repeat(auto-fill, minmax(7.2rem, 1fr)); gap: .6rem }
   .cset { padding: 1rem .9rem 1.1rem }
 }
 @media (prefers-reduced-motion: reduce) { .cc, .cc.got::after { transition: none } .cc:hover { transform: none } }
@@ -1153,10 +1152,8 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .near-go { padding: .5rem .8rem; gap: .1rem }
   .near-go span { font-size: .7rem }
   #map .place-card.wl-card { position: relative; top: auto }
-  #map .map-legend { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-block: 7px; margin: .7rem 0 .2rem; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent) }
-  #map .map-legend::-webkit-scrollbar { display: none }
-  #map .map-legend .chip { flex: none; font-size: .82rem; padding: .34rem .8rem }
-  #map .map-legend .chip:last-child { margin-right: 2.5rem }
+  #map .map-legend { flex-wrap: wrap; gap: .4rem; margin: .7rem 0 .2rem }
+  #map .map-legend .chip { font-size: .82rem; padding: .34rem .8rem }
 }
 @media (pointer: coarse) {
   #pins .pin .dot { r: 9 }
@@ -1432,3 +1429,11 @@ section > .wrap > .l-jump + h2:not([class]) { margin-top: clamp(2rem, 5vw, 3rem)
 .pi-cite .ct-box { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-start; margin-top: .4rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card) }
 .pi-cite .ct-txt { flex: 1 1 18rem; min-width: 0; margin: 0; font-size: .95rem; line-height: 1.55; overflow-wrap: anywhere; user-select: all }
 @media print { .pi-cite { display: none } }
+
+/* Phones (Ifan, 23 Nov 2026): rows of chips and cards wrap down the page, never scroll sideways;
+   very long words (Llanfairpwll...) break instead of pushing the page wider */
+body { overflow-wrap: break-word }
+p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
+@media (max-width: 600px) { #map .map-legend .c-dates, .sf-row .c-dates { display: none } }
+.toast { width: max-content }
+@media (max-width: 700px) { .cc-row { grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr)); gap: .5rem } }
