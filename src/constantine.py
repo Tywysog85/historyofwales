@@ -188,6 +188,8 @@ SEE = {
     "rowland-jones": ["william-owen-pughe", "theophilus-evans", "edward-lhuyd"],   # src/rowlandjones.py
     "william-owen-pughe": ["rowland-jones"],
     "theophilus-evans": ["rowland-jones"],
+    "joe-calzaghe": ["lauren-price", "johnny-owen", "howard-winstone"],   # src/person_long_boxers.py
+    "johnny-owen": ["howard-winstone", "joe-calzaghe", "lauren-price"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {

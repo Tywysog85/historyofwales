@@ -140,15 +140,7 @@ CITES["p3d-wshof-jcal"] = dict(short=("Welsh Sports Hall of Fame", "Oriel Anfarw
     note=("He held the unified WBA (Super), WBC, IBF, WBO, Ring magazine and lineal super-middleweight titles, as well as the Ring light-heavyweight title; between 2006 and 2008 The Ring rated him one of the world’s top ten boxers pound for pound, reaching third in January 2009; British Young Boxer of the Year in 1995.",
           "Daliodd deitlau pwysau canol-uwch unedig WBA (Super), WBC, IBF, WBO, cylchgrawn Ring a’r teitl llinach, yn ogystal â theitl pwysau trwm-ysgafn Ring; rhwng 2006 a 2008 rhoddodd The Ring ef ymysg deg paffiwr gorau’r byd, pwys am bwys, gan gyrraedd y trydydd safle ym mis Ionawr 2009; Paffiwr Ifanc Prydain y Flwyddyn yn 1995."),
     url="https://welsh-sports-hall-of-fame.wales/hall-of-fame/joe-calzaghe/", lang="en")
-ADD["joe-calzaghe"] = dict(en=[
-    "## Enzo’s son",
-    "His father Enzo was a musician who sang and played the guitar; he once had a record contract, and he kept a recording studio in his boxing gym. He was Joe’s trainer and, Joe has said, his best friend: “I appreciate what I’ve achieved, and nearly all of that is because of my dad.” His mother could never bear to watch a fight live, and waited by the phone instead. His grandfather Joe kept his first title belt in his house.[[cite:p3d-guardian-jcal]]",
-    "At his peak he held the WBA, WBC, IBF, WBO and Ring magazine super-middleweight titles together. Between 2006 and 2008 The Ring rated him one of the ten best boxers in the world, pound for pound, and in January 2009 he stood third. He had been British Young Boxer of the Year in 1995.[[cite:p3d-wshof-jcal]]",
-], cy=[
-    "## Mab Enzo",
-    "Cerddor oedd ei dad Enzo, a ganai ac a chwaraeai’r gitâr; cafodd gytundeb recordio unwaith, a chadwai stiwdio recordio yn ei gampfa focsio. Ef oedd hyfforddwr Joe ac, meddai Joe, ei ffrind gorau: “Rwy’n gwerthfawrogi’r hyn a gyflawnais, ac mae bron y cyfan oherwydd fy nhad.” Ni allai ei fam oddef gwylio gornest yn fyw, ac arhosai wrth y ffôn yn lle hynny. Cadwai ei daid Joe ei wregys pencampwriaeth cyntaf yn ei dŷ.[[cite:p3d-guardian-jcal]]",
-    "Ar ei anterth daliai deitlau pwysau canol-uwch WBA, WBC, IBF, WBO a chylchgrawn Ring gyda’i gilydd. Rhwng 2006 a 2008 rhoddodd The Ring ef ymysg deg paffiwr gorau’r byd, pwys am bwys, ac ym mis Ionawr 2009 roedd yn drydydd. Bu’n Baffiwr Ifanc Prydain y Flwyddyn yn 1995.[[cite:p3d-wshof-jcal]]",
-])
+# Joe Calzaghe: the full ten-minute page lives in src/person_long_boxers.py (Ifan, 20 November 2026).
 
 # ---------------------------------------------------------------- Shane Williams
 CITES["p3d-bbc-swil-2008"] = dict(short=("BBC News, 2008", "BBC News, 2008"),

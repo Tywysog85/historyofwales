@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Joe Calzaghe and Johnny Owen, champions of Wales", "Joe Calzaghe a Johnny Owen, pencampwyr Cymru",
+     "Two full pages on Welsh boxing champions. Joe Calzaghe of Newbridge, trained by his father Enzo, held the world title for more than ten years and retired unbeaten in 46 fights. Johnny Owen of Merthyr Tydfil, the Merthyr Matchstick, became champion of Wales, Britain, the Commonwealth and Europe, and his town remembers him with a bronze statue.",
+     "Dwy dudalen lawn ar bencampwyr bocsio Cymru. Daliodd Joe Calzaghe o Drecelyn, a hyfforddwyd gan ei dad Enzo, deitl y byd am dros ddeng mlynedd ac ymddeol yn ddiguro mewn 46 gornest. Daeth Johnny Owen o Ferthyr Tudful, Matsien Merthyr, yn bencampwr Cymru, Prydain, y Gymanwlad ac Ewrop, ac mae ei dref yn ei gofio â cherflun efydd.",
+     "person-johnny-owen.html"),
     ("2026-11-23", "Cadw’s videos of the castles and princes of Wales", "Fideos Cadw am gestyll a thywysogion Cymru",
      "Seventy-four videos from Cadw are now on the Videos page: Castles from the Clouds over Caernarfon, Conwy, Beaumaris and Kidwelly, Bryn Celli Ddu and Neath Abbey rebuilt, Gerald of Wales, the Caerleon baths, and short lives of Hywel Dda, Gruffudd ap Llywelyn, the Lord Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian and Dwynwen, with the Welsh version of each on the Welsh page.",
      "Mae saith deg pedwar o fideos Cadw bellach ar y dudalen Fideos: Cestyll o’r Cymylau dros Gaernarfon, Conwy, Biwmares a Chydweli, Bryn Celli Ddu ac Abaty Nedd wedi’u hailgodi, Gerallt Gymro, baddonau Caerllion, a bywydau byr Hywel Dda, Gruffudd ap Llywelyn, yr Arglwydd Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian a Dwynwen, gyda fersiwn Gymraeg pob un ar y dudalen Gymraeg.",
