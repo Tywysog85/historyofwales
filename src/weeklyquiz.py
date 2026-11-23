@@ -62,7 +62,7 @@ def _leaks(name, *texts):
 
 def _span_cy(s):
     """A life span in Welsh, as the people pages write it."""
-    s = s.replace("fl. c. ", "fl. tua ").replace("c. ", "tua ").replace("d. ", "m. ").replace("b. ", "g. ").replace(" BC", " CC").replace(" AD", " OC")
+    s = s.replace("fl. c. ", "fl. tua ").replace("c. ", "tua ").replace("died ", "m. ").replace("d. ", "m. ").replace("b. ", "g. ").replace(" BC", " CC").replace(" AD", " OC")
     s = re.sub(r"\bAD (\d+)", r"\1 OC", s)   # "AD 560" becomes "560 OC"
     return "" if re.search(r"[A-Za-z]{4,}", s) else s   # "6th century", "born 1960": left out rather than half in English
 

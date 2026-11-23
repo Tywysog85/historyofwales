@@ -1168,6 +1168,7 @@ def date_cy(d):
     for a, b in (("from ", "o "), ("rebuilt ", "ailgodwyd "), (" onwards", " ymlaen"), ("keep ", "gorthwr "), ("(stone tower)", "(tŵr carreg)"), ("by ", "erbyn ")):
         t = re.sub(r"(?<![\w])" + re.escape(a.strip()) + (r"(?=\s|$)" if a.endswith(" ") or a.startswith(" ") else ""), b.strip(), t)
     t = re.sub(r"\bborn ", "ganed ", t)
+    t = re.sub(r"\bdied ", "bu farw ", t)
     t = re.sub(r"(^|[\s–(])b\. ", r"\1g. ", t)
     t = re.sub(r"(^|[\s–(])d\. ", r"\1m. ", t)
     t = re.sub(r"(^|[\s–(])c\. ", r"\1tua ", t)
@@ -1502,7 +1503,7 @@ def life_span(dates):
         return (nums[0] - 30, (nums[-1] if len(nums) > 1 else nums[0]) + 20)
     if t.startswith(("born", "b.")):
         return (nums[0], min(nums[0] + 85, datetime.date.today().year))
-    if t.startswith("d."):
+    if t.startswith(("d.", "died")):
         return (nums[0] - 60, nums[0])
     if len(nums) >= 2:
         return (nums[0], nums[-1])
@@ -1637,8 +1638,12 @@ def person_ld_dates(slug, dates):
         born, died = m.groups()
     elif re.fullmatch(r"born \d{3,4}", dates):
         born = dates[5:]
-    elif re.fullmatch(r"d\. \d{3,4}", dates):
-        died = dates[3:]
+    elif re.fullmatch(r"(?:d\.|died) \d{3,4}", dates):
+        died = dates.split()[-1]
+    elif re.fullmatch(r"c\. \d{3,4}–\d{3,4}", dates):   # "c. 1512–1558": the death year is sure (site check, 23 Nov 2026)
+        died = dates.split("–")[1]
+    elif re.fullmatch(r"\d{3,4}–c\. \d{3,4}", dates):
+        born = dates.split("–")[0]
     out = {}
     for key, y, kind in (("birthDate", born, "born"), ("deathDate", died, "died")):
         if not y:

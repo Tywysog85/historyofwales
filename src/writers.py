@@ -267,7 +267,7 @@ LONG["rhygyfarch"] = (
 
 # ---------------------------------------------------------------- the new people
 PEOPLE = [
- P("elfoddw", "kings", "d. 809", "Elfoddw", "Elfoddw", "Archbishop of Gwynedd", "Archesgob Gwynedd", "Elfodd", "faith",
+ P("elfoddw", "kings", "died 809", "Elfoddw", "Elfoddw", "Archbishop of Gwynedd", "Archesgob Gwynedd", "Elfodd", "faith",
    "The great churchman of Gwynedd who brought the Britons into line with Rome over the date of Easter in 768, and the teacher named in the History of the Britons.",
    "Eglwyswr mawr Gwynedd a ddaeth â’r Brythoniaid i gytundeb â Rhufain ar ddyddiad y Pasg yn 768, a’r athro a enwir yn Hanes y Brythoniaid.",
    ["Elfoddw was the leading churchman of north Wales at the end of the eighth century. The Annales Cambriae call him ‘archbishop in the land of Gwynedd’ when they record his death in 809, and Welsh tradition places him at Bangor.",

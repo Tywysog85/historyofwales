@@ -354,11 +354,28 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         cy = _with_switch_js(cy.replace(SWITCH_BUTTONS, _switch(en_href_from_cy, cy_href, "cy"), 1))  # after _cy_links, so EN stays English
         cy = cy.replace("<head>\n", "<head>\n" + CY_HEAD, 1)
         cy = cy.replace('<link rel="manifest" href="manifest.webmanifest">', '<link rel="manifest" href="manifest-cy.webmanifest">', 1)  # installs as Hanes Cymru, opens /cy/
+        # the one feed is in English; no hreflang on it (site check, 23 Nov 2026: search engines could read it as a second
+        # English version of the page). Its title already says "(yn Saesneg)".
         cy = cy.replace('<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day"',
-                        '<link rel="alternate" type="application/atom+xml" hreflang="en" title="Hanes Cymru: beth sy’n newydd (yn Saesneg)"', 1)  # the one feed is in English
+                        '<link rel="alternate" type="application/atom+xml" title="Hanes Cymru: beth sy’n newydd (yn Saesneg)"', 1)
+        cy = _cite_cy(cy, name, base_url, h1)
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out
+
+
+def _cite_cy(cy, name, base_url, h1):
+    """'Dyfynnu'r dudalen hon' on a Welsh page gives the Welsh title and the /cy/ address, even before site.js runs
+    (site check, 23 Nov 2026: it gave the English ones)."""
+    if 'class="ct-u"' not in cy:
+        return cy
+    import routes
+    url = base_url.rstrip("/") + routes.url_for("cy/" + name)
+    cy = re.sub(r'<span class="ct-u">[^<]*</span>', f'<span class="ct-u">{_html.escape(url)}</span>', cy)
+    t = _html.escape(h1 or "", quote=False)
+    if t:
+        cy = re.sub(r'<span class="ct-t">[^<]*</span>', lambda m: f'<span class="ct-t">{t}</span>', cy)
+    return cy
 
 
 # A Welsh title comes from the page's heading, so two pages on one subject shared a title: the person and their event
