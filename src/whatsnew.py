@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Dolwyddelan and Dolbadarn, castles of the princes, in full", "Dolwyddelan a Dolbadarn, cestyll y tywysogion, yn llawn",
+     "Nine more ten-minute pages on two castles of the princes of Gwynedd in Eryri: Dolwyddelan, with Llywelyn Fawr, his years as master of Wales, the fall of the castle in 1283 and Dafydd ap Gruffudd’s last fight; and Dolbadarn, with Llywelyn ap Gruffudd, the battle of Bryn Derwin in 1255 and Dafydd ap Gruffudd, Prince of Wales.",
+     "Naw tudalen deng munud arall ar ddau o gestyll tywysogion Gwynedd yn Eryri: Dolwyddelan, gyda Llywelyn Fawr, ei flynyddoedd yn feistr ar Gymru, cwymp y castell yn 1283 a brwydr olaf Dafydd ap Gruffudd; a Dolbadarn, gyda Llywelyn ap Gruffudd, brwydr Bryn Derwin yn 1255 a Dafydd ap Gruffudd, Tywysog Cymru.",
+     "place-dolwyddelan.html"),
     ("2026-11-23", "Fourteen more of the pages people search for, in full", "Pedair ar ddeg arall o’r tudalennau y mae pobl yn chwilio amdanynt, yn llawn",
      "Ten-minute reads in English and Welsh: Blaenau Ffestiniog, Rhayader, Pontypridd, Barry and Burry Port; Catherine Zeta-Jones and Cerys Matthews; St Patrick; Richard Pennant of Penrhyn; the kingdoms of the Gododdin and Dyfed; Tonypandy; Bethlehem in the Tywi valley; and Manawydan son of Llŷr.",
      "Deng munud o ddarllen yn Saesneg a Chymraeg: Blaenau Ffestiniog, Rhaeadr Gwy, Pontypridd, y Barri a Phorth Tywyn; Catherine Zeta-Jones a Cerys Matthews; Sant Padrig; Richard Pennant o’r Penrhyn; teyrnasoedd y Gododdin a Dyfed; Tonypandy; Bethlehem yn Nyffryn Tywi; a Manawydan fab Llŷr.",
