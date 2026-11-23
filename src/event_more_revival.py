@@ -71,35 +71,6 @@ ADD["Lhuyd shows Welsh has sister tongues"] = dict(en=[
     "Fe’i claddwyd yn ‘Eil y Cymry’ yn eglwys San Mihangel yn Rhydychen, ac yn 1905 gosodwyd llechen bres iddo yng nghapel Coleg Iesu.[[cite:pv-lhuyd-dwb]] Enwyd Cymdeithas Edward Llwyd, y gymdeithas i bawb sy’n caru byd natur a threftadaeth naturiol Cymru, ar ôl y naturiaethwr, yr ieithydd a’r hynafiaethydd, ac mae’n cynnal teithiau maes drwy Gymru bron bob dydd Sadwrn.[[cite:g12-cel]]",
 ])
 
-# ---------------------------------------------------------------- The Mirror of the First Ages
-ADD["The Mirror of the First Ages"] = dict(en=[
-    "## Captain Tory’s grandson",
-    "Theophilus Evans was christened in Llandygwydd church on 21 February 1693, the son of Charles Evans of Pen-y-wenallt, near Newcastle Emlyn, by his second wife.[[cite:pt-theo-dwb,g12-dwb-theo]] His grandfather, Evan Griffith Evans, was the ‘Captain Tory’ of Charles I’s army.[[cite:pt-theo-dwb]]",
-    "## Books for the press",
-    "In 1714–16 he was at home and at Shrewsbury, preparing books for the press.[[cite:pt-theo-dwb]] His other books include Llwybr hyffordd y plentyn bach, a guide for the little child, printed at Shrewsbury perhaps in 1715.[[cite:g12-dwb-theo]]",
-    "## The language of Gomer",
-    "The Drych tells the early history of Wales, woven together from old literature and legend; first published in 1716 and enlarged in 1740, it went on to shape how the Welsh of the nineteenth century told the story of their literature and their nation.[[cite:g12-cymm-drych]] Evans leans on ‘the learned Pezron’, and traces the Welsh back to Gomer, eldest son of Japheth, and the Britons on to Brutus of Troy.[[cite:g12-drych-1740]] ‘And who was speaking Welsh then, do you suppose,’ the Drych asks, ‘but Gomer, eldest son of Japheth son of Noah … Here for you is the blood and the lineage of the old Welsh.’[[cite:g12-drych-1740]]",
-    "## A parson of Breconshire",
-    "He was curate of Llanlleonfel, and then, under Moses Williams, of Devynnock. He became vicar of Llandyfrïog, near Newcastle Emlyn, in 1722, and rector of Llanynys with Llanddulas in 1728.[[cite:pt-theo-dwb]] From 1738 he held Llangamarch, joined with Llanwrtyd and Abergwesyn, and he was chaplain to Marmaduke Gwynne of Garth.[[cite:pt-theo-dwb]] In 1740 the young William Williams of Pantycelyn was appointed his curate.[[cite:g12-dwb-theo]]",
-    "## The waters of Llanwrtyd",
-    "The story is that he drank the water of the spring at Llanwrtyd when everyone said it was poisonous, and so cured himself of scurvy.[[cite:pt-theo-dwb]] In 1728 he married Alice, daughter of Morgan Bevan of Gelligaled, and they had five children.[[cite:pt-theo-dwb]] He was buried in Llangamarch churchyard.[[cite:pt-theo-dwb]]",
-    "## Books were his treasures",
-    "His grandson, the historian Theophilus Jones, spent much of his boyhood at Llwyn Einion, Llangamarch, his grandfather’s home, and inherited his historical papers.[[cite:g12-dwb-theojones]]",
-], cy=[
-    "## Ŵyr Capten Tory",
-    "Bedyddiwyd Theophilus Evans yn eglwys Llandygwydd ar 21 Chwefror 1693, yn fab i Charles Evans o Ben-y-wenallt, ger Castellnewydd Emlyn, o’i ail wraig.[[cite:pt-theo-dwb,g12-dwb-theo]] Ei daid, Evan Griffith Evans, oedd ‘Capten Tory’ byddin Siarl I.[[cite:pt-theo-dwb]]",
-    "## Llyfrau i’r wasg",
-    "Yn 1714–16 bu gartref ac yn Amwythig, yn paratoi llyfrau i’r wasg.[[cite:pt-theo-dwb]] Ymhlith ei lyfrau eraill mae Llwybr hyffordd y plentyn bach, a argraffwyd yn Amwythig efallai yn 1715.[[cite:g12-dwb-theo]]",
-    "## Iaith Gomer",
-    "Mae’r Drych yn adrodd hanes cynnar Cymru, wedi’i weu ynghyd o hen lenyddiaeth a chwedl; fe’i cyhoeddwyd gyntaf yn 1716 a’i ehangu yn 1740, ac aeth ymlaen i lunio’r modd yr adroddai Cymry’r bedwaredd ganrif ar bymtheg hanes eu llenyddiaeth a’u cenedl.[[cite:g12-cymm-drych]] Mae Evans yn pwyso ar ‘Pezron ddysgedig’, ac yn olrhain y Cymry yn ôl at Gomer, mab hynaf Jaffeth, a’r Brytaniaid ymlaen at Brutus o Gaerdroea.[[cite:g12-drych-1740]] ‘A phwy oedd yn siarad Cymraeg y dybiwch chwi y pryd hwnnw,’ gofynna’r Drych, ‘ond Gomer mab hynaf Japhet, ap Noah … Dyma i chwi Waedolaeth ac Ach yr hen Cymry.’[[cite:g12-drych-1740]]",
-    "## Person yn sir Frycheiniog",
-    "Bu’n gurad Llanlleonfel, ac yna, dan Moses Williams, yn Nefynnog. Daeth yn ficer Llandyfrïog, ger Castellnewydd Emlyn, yn 1722, ac yn rheithor Llanynys gyda Llanddulas yn 1728.[[cite:pt-theo-dwb]] O 1738 daliodd Langamarch, ynghyd â Llanwrtyd ac Abergwesyn, a bu’n gaplan i Marmaduke Gwynne o’r Garth.[[cite:pt-theo-dwb]] Yn 1740 penodwyd y William Williams ifanc o Bantycelyn yn gurad iddo.[[cite:g12-dwb-theo]]",
-    "## Dyfroedd Llanwrtyd",
-    "Yn ôl y stori yfodd ddŵr y ffynnon yn Llanwrtyd pan ddywedai pawb ei fod yn wenwynig, a thrwy hynny iacháu ei hun o’r llwg.[[cite:pt-theo-dwb]] Yn 1728 priododd Alice, merch Morgan Bevan o Gelligaled, a chawsant bump o blant.[[cite:pt-theo-dwb]] Fe’i claddwyd ym mynwent Llangamarch.[[cite:pt-theo-dwb]]",
-    "## Llyfrau oedd ei drysorau",
-    "Treuliodd ei ŵyr, yr hanesydd Theophilus Jones, lawer o’i blentyndod yn Llwyn Einion, Llangamarch, cartref ei daid, ac etifeddodd ei bapurau hanesyddol.[[cite:g12-dwb-theojones]]",
-])
-
 # ---------------------------------------------------------------- Printing comes to Wales
 CITES["k7-tjones-dwb"] = src("DWB", "Y Bywgraffiadur", "Jones, Thomas (1648? – 1713), almanack maker, bookseller, printer and publisher", "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig",
     "Born at Tre’r Ddôl near Corwen, possibly on 1 May 1648; said to have gone to London as a tailor at about eighteen; letters patent dated 1 January 1679 gave him the sole right to publish an almanack ‘in the British Language’, and the Company of Stationers gave him the right to publish almanacks each year ‘in the Welsh tongue’; in autumn 1679 he issued the first of his Welsh almanacks, for 1680, a series of 32 running to about 1712; he published Llyfr Plygain and a Welsh copybook (1683); in 1687–8 he published a Welsh Book of Common Prayer and Edmund Prys’s metrical psalms; in 1688 the Welsh–English dictionary Y Gymraeg yn ei Disgleirdeb; he ran a bookselling business with agents in Welsh and border towns; when he settled at Shrewsbury is not definitely known, but Attebion i’r Hôll Wâg Escusion (1698) and Taith y Pererin (1699) were printed there; his almanacks suggest he tried to found a Welsh newspaper in 1691–2, of which no copy survives; he died on 6 August 1713.",

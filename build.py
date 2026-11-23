@@ -341,8 +341,11 @@ SITE = bi("History of Wales", "Hanes Cymru")
 
 
 def paras(en_list, cy_list, cls="story"):
-    return (f'<div class="{cls} l-en" lang="en">' + "".join(f"<p>{e(a)}</p>" for a in en_list) + "</div>"
-            f'<div class="{cls} l-cy" lang="cy">' + "".join(f"<p>{e(a)}</p>" for a in cy_list) + "</div>")
+    # "## Heading" lines become sub-headings (the long age write-ups, e.g. Glyndŵr's Wales in src/ages12.py)
+    def one(a):
+        return f"<h2>{e(a[3:])}</h2>" if a.startswith("## ") else f"<p>{e(a)}</p>"
+    return (f'<div class="{cls} l-en" lang="en">' + "".join(one(a) for a in en_list) + "</div>"
+            f'<div class="{cls} l-cy" lang="cy">' + "".join(one(a) for a in cy_list) + "</div>")
 
 
 def year_label(ev, cy=False):
