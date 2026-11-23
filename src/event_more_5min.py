@@ -182,25 +182,6 @@ _c("e5-cadw-dryslwyn", ("Cadw", "Cadw"), "Castell Dryslwyn (visit page)", ("Cadw
    "Parhaodd gwarchae 1287 tua phythefnos, wrth i beiriannau gwarchae a chloddwyr weithio ar yr amddiffynfeydd; roedd y brenin wedi anfon 11,000 o wŷr.",
    "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn")
 
-ADD["The rising of Rhys ap Maredudd"] = dict(en=[
-    "## The king across the sea",
-    "Rhys chose his moment well. When he rose on 8 June 1287, Edward I was far away in Gascony, his duchy in France, and the kingdom was in the hands of his regent, the earl of Cornwall.[[cite:e5-cadw-gwynedd-plan,e5-dwb-rhys]]",
-    "## Old grievances",
-    "His quarrel with the Crown was not new. As long ago as 1282 Llywelyn ap Gruffudd, Prince of Wales, had set down Rhys’s grievances against the royal officers of west Wales among the wrongs he laid before the king. After the war the officials of the new shire went on troubling him, and he had a long feud with the Giffards, the English lords of Is Cennen, whose castle he took in the first days of the rising.[[cite:e5-dwb-rhys]]",
-    "## The great lords sent against him",
-    "It took the greatest lords of the March to face him. Gilbert de Clare, earl of Gloucester, was given wide powers to put the rising down, and Edmund Mortimer of Wigmore was called on again and again to act against Rhys through 1287 and 1288.[[cite:e5-dwb-clare,e5-dwb-mortimer]] Cadw tells how the siege of Dryslwyn itself went on for about two weeks, while the siege engines battered and the sappers dug at the walls.[[cite:e5-cadw-dryslwyn]]",
-    "## Whispers of Ireland",
-    "Even after Dryslwyn and Newcastle Emlyn had fallen, Rhys was not taken. There were whispers that Gilbert de Clare himself would let him slip away to the Clare lands in Ireland, and for years the lord of Ystrad Tywi stayed free in the land of his fathers.[[cite:e5-dwb-clare]] He was a great-grandson of the Lord Rhys, and he fought for the inheritance of Deheubarth to the end.[[cite:e5-dwb-rhys]]",
-], cy=[
-    "## Y brenin dros y môr",
-    "Dewisodd Rhys ei adeg yn dda. Pan gododd ar 8 Mehefin 1287 roedd Edward I ymhell i ffwrdd yng Ngasgwyn, ei ddugiaeth yn Ffrainc, a’r deyrnas yn nwylo’i raglaw, iarll Cernyw.[[cite:e5-cadw-gwynedd-plan,e5-dwb-rhys]]",
-    "## Hen gwynion",
-    "Nid oedd ei gweryl â’r Goron yn newydd. Mor bell yn ôl â 1282 roedd Llywelyn ap Gruffudd, Tywysog Cymru, wedi cofnodi cwynion Rhys yn erbyn swyddogion y brenin yng ngorllewin Cymru ymhlith y camweddau a osododd gerbron y brenin. Wedi’r rhyfel aeth swyddogion y sir newydd ati i’w flino o hyd, ac roedd ganddo gynnen hir â’r Giffardiaid, arglwyddi Seisnig Is Cennen, y cipiodd eu castell yn nyddiau cyntaf y gwrthryfel.[[cite:e5-dwb-rhys]]",
-    "## Yr arglwyddi mawr a anfonwyd yn ei erbyn",
-    "Bu’n rhaid cael arglwyddi mwyaf y Mers i’w wynebu. Rhoddwyd pwerau eang i Gilbert de Clare, iarll Caerloyw, i ddarostwng y gwrthryfel, a galwyd ar Edmund Mortimer o Wigmore dro ar ôl tro i weithredu yn erbyn Rhys drwy 1287 a 1288.[[cite:e5-dwb-clare,e5-dwb-mortimer]] Mae Cadw yn adrodd i warchae Dryslwyn ei hun bara tua phythefnos, tra bu’r peiriannau gwarchae yn pwnio a’r cloddwyr yn tyllu dan y muriau.[[cite:e5-cadw-dryslwyn]]",
-    "## Sibrydion am Iwerddon",
-    "Hyd yn oed wedi i Ddryslwyn a Chastellnewydd Emlyn syrthio, ni ddaliwyd Rhys. Sibrydwyd y byddai Gilbert de Clare ei hun yn gadael iddo ddianc i diroedd y Clareaid yn Iwerddon, ac am flynyddoedd arhosodd arglwydd Ystrad Tywi yn rhydd yng ngwlad ei dadau.[[cite:e5-dwb-clare]] Roedd yn or-ŵyr i’r Arglwydd Rhys, ac ymladdodd dros etifeddiaeth Deheubarth hyd y diwedd.[[cite:e5-dwb-rhys]]",
-])
 
 # ---------------------------------------------------------------- Welsh for every child
 _c("e5-carms-dewisant", ("Carmarthenshire County Council", "Cyngor Sir Gâr"), "Scrutiny report on Ysgol Gymraeg Dewi Sant, Llanelli", ("Carmarthenshire County Council, Democratic Services", "Cyngor Sir Gâr, Gwasanaethau Democrataidd"),
@@ -333,14 +314,6 @@ ADD["The Black Death"]["cy"] += [
     "Ysgrifennodd Ieuan Gethin tra oedd yr haint o’i gwmpas ym mhobman, a bu farw ym Mawrth neu Ebrill 1349. Mae ei gerdd yn un o’r ychydig iawn o leisiau o’r tu mewn i Gymru yn y gwanwyn hwnnw. Gwae fi o’r swllt yn y gesail, ysgrifennodd; mae’n berwi, yn ofnadwy, lle bynnag y daw. Cofnododd yr hyn a welodd â manylder crefftwr, y chwydd fel afal neu ben nionyn, fel y gall darllenydd, bron saith canrif yn ddiweddarach, weld y pla drwy lygaid bardd o Gymro a’i cyfarfu wyneb yn wyneb.[[cite:gl-carlin]]",
 ]
 
-ADD["The rising of Rhys ap Maredudd"]["en"] += [
-    "## Dryslwyn today",
-    "The ruins on the hill still tell the story of Rhys’s lordship. In the later thirteenth century, the Royal Commission records, two more walled courts were added on the north-east slopes, reaching down to the borough on the lower summit, so that castle and town together covered the whole long ridge above the Tywi.[[cite:e5-coflein-dryslwyn]] The castle has been excavated and its walls made safe for visitors, and Cadw now cares for it.[[cite:e5-coflein-dryslwyn,e5-cadw-dryslwyn]] From the top the visitor looks out over the Vale of Tywi, the heart of the old kingdom of Deheubarth, which Rhys ap Maredudd held for the line of the Lord Rhys and for which he fought until he could fight no more.[[cite:e5-dwb-rhys]]",
-]
-ADD["The rising of Rhys ap Maredudd"]["cy"] += [
-    "## Dryslwyn heddiw",
-    "Mae’r adfeilion ar y bryn yn dal i adrodd hanes arglwyddiaeth Rhys. Yn niwedd y drydedd ganrif ar ddeg, yn ôl y Comisiwn Brenhinol, ychwanegwyd dau gwrt caerog arall ar y llethrau gogledd-ddwyreiniol, yn ymestyn i lawr at y fwrdeistref ar y copa isaf, fel bod y castell a’r dref gyda’i gilydd yn gorchuddio’r grib hir gyfan uwchben Tywi.[[cite:e5-coflein-dryslwyn]] Cloddiwyd y castell a gwnaed ei furiau’n ddiogel i ymwelwyr, ac mae Cadw yn gofalu amdano heddiw.[[cite:e5-coflein-dryslwyn,e5-cadw-dryslwyn]] O’r copa mae’r ymwelydd yn edrych dros Ddyffryn Tywi, calon hen deyrnas Deheubarth, a ddaliodd Rhys ap Maredudd dros linach yr Arglwydd Rhys ac yr ymladdodd drosti nes na allai ymladd mwy.[[cite:e5-dwb-rhys]]",
-]
 
 ADD["Welsh for every child"]["en"] += [
     "## Schools by the Welsh they teach",

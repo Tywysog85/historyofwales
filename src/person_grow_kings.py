@@ -7,7 +7,7 @@ CITES = {}
 GROW = {}
 
 # Already three minutes or more: written up as they stand, so that they read like the other person pages.
-for _k in ("nennius", "rhodri-mawr", "hywel-dda", "gruffudd-ap-llywelyn", "gruffudd-ap-cynan"):
+for _k in ("nennius", "rhodri-mawr", "gruffudd-ap-llywelyn", "gruffudd-ap-cynan"):
     GROW[_k] = dict(en=[], cy=[])
 
 GROW["merfyn-frych"] = dict(en=[

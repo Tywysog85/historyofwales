@@ -46,22 +46,6 @@ GROW["machynlleth"] = dict(en=[
 ])
 
 
-GROW["beaumaris"] = dict(en=[
-    "## The town by the castle",
-    "Biwmares keeps old buildings from every age since the castle. Its parish church of St Mary and St Nicholas was built about 1330 to serve the borough, and the Tudor Rose on Castle Street is an exceptionally well-preserved town house of the late fifteenth century, timber-framed on the street. Ye Olde Bull’s Head Inn goes back to the seventeenth century and was rebuilt in 1766.[[cite:g23-cadw-beaumaris-church,g72-coflein-tudorrose,g72-cadw-tudorrose,g72-cadw-bullshead]]",
-    "## Court, school and pier",
-    "The courthouse facing the castle was built in 1614, as a tablet in its gable still says, and it stayed an assize court until 1971. David Hughes, remembered by a tablet in the parish church, founded the town’s first school in 1603, and in the 1840s the town council built a fine pier for the passengers and goods landed from the steamers.[[cite:g23-cadw-beaumaris-court,g23-cadw-beaumaris-church,g23-lewis-beaumaris]]",
-    "## Poet and botanist",
-    "The town counts among its people the poet and genealogist Richard Llwyd, the Bard of Snowdon, who was born at the King’s Head here in 1752 and died in 1835, and the botanist Hugh Davies, rector of Llandegfan from 1778, who retired to Beaumaris and wrote his Welsh Botanology here.[[cite:g72-dwb-rllwyd,g72-dwb-hdavies]]",
-], cy=[
-    "## Y dref wrth y castell",
-    "Mae Biwmares yn cadw hen adeiladau o bob oes er dyddiau’r castell. Codwyd ei heglwys blwyf, y Santes Fair a Sant Nicolas, tua 1330 i wasanaethu’r fwrdeistref, ac mae’r Tudor Rose ar Stryd y Castell yn dŷ tref o ddiwedd y bymthegfed ganrif sydd wedi’i gadw’n eithriadol o dda, â ffrâm bren ar y stryd. Mae tafarn y Bull’s Head yn mynd yn ôl i’r ail ganrif ar bymtheg ac fe’i hailgodwyd yn 1766.[[cite:g23-cadw-beaumaris-church,g72-coflein-tudorrose,g72-cadw-tudorrose,g72-cadw-bullshead]]",
-    "## Llys, ysgol a phier",
-    "Codwyd y llys barn gyferbyn â’r castell yn 1614, fel y dywed llechen yn ei dalcen o hyd, a bu’n llys brawdlys hyd 1971. Sefydlodd David Hughes, a gofir gan lechen yn eglwys y plwyf, ysgol gyntaf y dref yn 1603, ac yn y 1840au cododd cyngor y dref bier gwych i’r teithwyr a’r nwyddau a laniai o’r agerlongau.[[cite:g23-cadw-beaumaris-court,g23-cadw-beaumaris-church,g23-lewis-beaumaris]]",
-    "## Bardd a botanegydd",
-    "Ymhlith pobl y dref mae’r bardd a’r achyddwr Richard Llwyd, Bardd Eryri, a anwyd yn y King’s Head yma yn 1752 ac a fu farw yn 1835, a’r botanegydd Hugh Davies, rheithor Llandegfan o 1778, a ymddeolodd i Fiwmares ac a ysgrifennodd ei Welsh Botanology yma.[[cite:g72-dwb-rllwyd,g72-dwb-hdavies]]",
-])
-
 GROW["rhuddlan"] = dict(en=[
     "## The red bank",
     "Rhuddlan joins rhudd, red, and glan, a bank, for the town stands on the red banks of the Clwyd. People were here very early: in 2021 archaeologists announced more than 300 stone tools and other finds from a camp by the river more than 9,000 years old, on a par with the oldest Middle Stone Age site known in Wales.[[cite:g09-morgan-handbook,g72-bbc-rhuddlan-tools]]",

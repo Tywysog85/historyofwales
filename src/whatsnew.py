@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Dinefwr and Beaumaris castles, in full", "Cestyll Dinefwr a Biwmares, yn llawn",
+     "Nine more ten-minute pages: Dinefwr, chief court of Deheubarth, with the Lord Rhys, Hywel Dda, the great Welsh victory at Coed Llathen and Cymerau in 1257 and the rising of Rhys ap Maredudd in 1287; and Beaumaris, with Siwan, Lady of Wales, the move from Llanfaes to Newborough in 1295 and the battle of Red Hill in 1648.",
+     "Naw tudalen deng munud arall: Dinefwr, prif lys Deheubarth, gyda’r Arglwydd Rhys, Hywel Dda, buddugoliaeth fawr y Cymry yng Nghoed Llathen a Chymerau yn 1257 a gwrthryfel Rhys ap Maredudd yn 1287; a Biwmares, gyda Siwan, Arglwyddes Cymru, y symud o Lanfaes i Niwbwrch yn 1295 a brwydr y Bryn Coch yn 1648.",
+     "place-dinefwr.html"),
     ("2026-11-23", "Fifteen of the most-searched pages grow to ten minutes", "Pymtheg o’r tudalennau a chwilir amlaf yn tyfu i ddeng munud",
      "The pages people find most often on Google, now told in full as ten-minute reads in English and Welsh: the Tonypandy riots of 1910; the Britannia Bridge; the death of Owain Gwynedd; the protest at Trefechan Bridge; Cardiff named capital; Port Eynon, Milford Haven, Bridgend, Chepstow and Aberdare; Waldo Williams; Owain Glyndŵr’s French allies at Woodbury Hill; the national stadium; the red dragon; and the kingdom of Ergyng.",
      "Y tudalennau y mae pobl yn eu cael amlaf ar Google, bellach wedi’u hadrodd yn llawn yn ddeng munud o ddarllen yn Saesneg a Chymraeg: terfysgoedd Tonypandy 1910; Pont Britannia; marw Owain Gwynedd; y brotest ar Bont Trefechan; enwi Caerdydd yn brifddinas; Porth Einon, Aberdaugleddau, Pen-y-bont ar Ogwr, Cas-gwent ac Aberdâr; Waldo Williams; cynghreiriaid Ffrengig Owain Glyndŵr ar Fryn Woodbury; y stadiwm cenedlaethol; y ddraig goch; a theyrnas Erging.",
