@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The poetry of the Myvyrian Archaiology in full, in the library", "Barddoniaeth y Myvyrian Archaiology yn gyfan, yn y llyfrgell",
+     "The Myvyrian Archaiology of Wales, the great treasury of the old literature of Wales printed by Owain Myfyr, Iolo Morganwg and William Owen Pughe in 1801, is now in the library: all its poetry, in twenty parts, from the Gododin of Aneirin and the songs of Taliesin to the Poets of the Princes and the poets of the 1300s, in its own Welsh.",
+     "Mae’r Myvyrian Archaiology of Wales, trysorfa fawr hen lenyddiaeth Cymru a argraffwyd gan Owain Myfyr, Iolo Morganwg a William Owen Pughe yn 1801, yn y llyfrgell bellach: ei barddoniaeth i gyd, mewn ugain rhan, o Gododdin Aneirin a chaneuon Taliesin hyd Feirdd y Tywysogion a beirdd y 1300au, yn ei Chymraeg ei hun.",
+     "library-myvyrian-archaiology.html"),
     ("2026-11-23", "Find the women behind the peace petition: a guide", "Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch: canllaw",
      "A new page of its own: how to search the 390,296 names of the Welsh Women’s Peace Petition of 1923–24, read the old handwriting, check a match against the census of 1921 and the electoral registers, turn one street into a local history with a school or a chapel, and print a research record.",
      "Tudalen newydd ar ei phen ei hun: sut i chwilio 390,296 o enwau Deiseb Heddwch Menywod Cymru 1923–24, darllen yr hen lawysgrifen, gwirio cyfatebiaeth yn erbyn cyfrifiad 1921 a’r cofrestri etholwyr, troi un stryd yn hanes lleol gydag ysgol neu gapel, ac argraffu cofnod ymchwil.",
