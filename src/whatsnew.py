@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The Welsh overseas: Y Cymry tramor", "Y Cymry tramor",
+     "A new page on the Welsh who crossed the oceans, with five full lives from Y Wladfa: Michael D. Jones who dreamed it, Lewis Jones who founded Trelew, Edwyn Cynrig Roberts who flew the Red Dragon on the shore, Rachel Jenkins who saw how to bring the water, and Love Jones-Parry who gave Porth Madryn its name; plus thirteen new dates on the timeline.",
+     "Tudalen newydd ar y Cymry a groesodd y moroedd, gyda phum bywyd llawn o’r Wladfa: Michael D. Jones a’i breuddwydiodd, Lewis Jones a sefydlodd Drelew, Edwyn Cynrig Roberts a chwifiodd y Ddraig Goch ar y traeth, Rachel Jenkins a welodd sut i ddod â’r dŵr, a Love Jones-Parry a roddodd ei enw i Borth Madryn; a thri ar ddeg o ddyddiadau newydd ar y llinell amser.",
+     "welsh-overseas.html"),
     ("2026-11-23", "Madog: the poets, Humphrey Llwyd and John Dee", "Madog: y beirdd, Humphrey Llwyd a John Dee",
      "The story of Prince Madog’s voyage now has Maredudd ap Rhys’s own four lines of the 1400s, ‘Madog wych, mwyedig wedd’, the lost Madoc of the Flemish poet Willem, Humphrey Llwyd’s Cronica Walliae of 1559, and John Dee taking his rolls to the queen at Richmond in October 1580.",
      "Mae stori mordaith y Tywysog Madog bellach yn cynnwys pedair llinell Maredudd ap Rhys ei hun o’r 1400au, ‘Madog wych, mwyedig wedd’, Madoc coll y bardd Ffleminaidd Willem, Cronica Walliae Humphrey Llwyd yn 1559, a John Dee yn mynd â’i roliau at y frenhines yn Richmond ym mis Hydref 1580.",

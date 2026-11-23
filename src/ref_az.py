@@ -202,7 +202,7 @@ TERMS = [
  A("y-wladfa", "Y Wladfa", "Y Wladfa",
    "The Welsh settlement in Patagonia, Argentina, founded when the Mimosa landed in 1865. Welsh is still spoken in the Chubut valley.",
    "Y wladfa Gymreig ym Mhatagonia, yr Ariannin, a sefydlwyd pan laniodd y Mimosa yn 1865. Siaredir Cymraeg o hyd yn nyffryn Camwy.",
-   ["person-michael-d-jones.html", "person-lewis-jones-patagonia.html", "story-world.html"]),
+   ["welsh-overseas.html", "person-michael-d-jones.html", "person-lewis-jones-patagonia.html", "story-world.html"]),
  A("welsh-tract", "The Welsh Tract", "Y Tir Cymreig",
    "Land in Pennsylvania settled by Welsh Quakers from the 1680s, where they hoped to govern themselves in Welsh. Place names such as Bryn Mawr, Merion and Radnor still mark it.",
    "Tir ym Mhensylfania a wladychwyd gan Grynwyr Cymreig o’r 1680au, lle gobeithient lywodraethu eu hunain yn Gymraeg. Mae enwau fel Bryn Mawr, Merion a Radnor yn dal i’w nodi.",
