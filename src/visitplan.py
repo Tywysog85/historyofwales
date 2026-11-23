@@ -643,7 +643,7 @@ def pages():
     T = towns()
     ix = {s["id"]: i for i, s in enumerate(S)}
     out = {}
-    crumbs = f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Map", "Map")}</a>'
+    crumbs = f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a>'
     # the planner
     kinds = "".join(f'<label class="vp-chip"><input type="checkbox" name="k" value="{i}"><span><svg aria-hidden="true"><use href="#i-{k[3]}"/></svg>{bi(k[1], k[2])}</span></label>'
                     for i, k in enumerate(KINDS))

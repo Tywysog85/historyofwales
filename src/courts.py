@@ -1039,7 +1039,7 @@ def _still_v(cid, sid):
 def page(c):
     bi, section, hero, SITE, e = g["bi"], g["section"], g["hero"], g["SITE"], g["e"]
     cid = c["id"]
-    top = hero(c["era"], f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Map", "Map")}</a> / <a href="courts.html">{bi("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D")}</a>', "book",
+    top = hero(c["era"], f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a> / <a href="courts.html">{bi("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D")}</a>', "book",
                c["eyebrow"][0], c["eyebrow"][1], c["title"][0], c["title"][1], c["sub"][0], c["sub"][1], art="castle")
     stage = (f'<div class="ll-stage ct" id="ll-stage"><img class="ll-poster" src="court/{cid}-poster.webp?v={_still_v(cid, "poster")}" alt="" width="1200" height="675" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi("The court is drawn on your device, so it takes a moment to load. On a slow connection, look at it in pictures instead.", "Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho. Ar gysylltiad araf, edrychwch arno mewn lluniau yn lle hynny.")}</p>'

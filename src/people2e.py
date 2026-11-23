@@ -388,7 +388,7 @@ PEOPLE += [
    ["Ganed Lewis Valentine yn Llanddulas a bu’n gwasanaethu yn y Rhyfel Byd Cyntaf cyn dod yn weinidog gyda’r Bedyddwyr. Yn 1925 roedd yn un o sylfaenwyr Plaid Cymru a’i llywydd cyntaf, ac yn 1929 ei hymgeisydd cyntaf mewn etholiad cyffredinol.",
     "Yn 1936, gyda Saunders Lewis a D. J. Williams, rhoes yr ysgol fomio a oedd yn cael ei chodi ym Mhenyberth yn Llŷn ar dân, ac yna ildio’i hun i’r heddlu. Carcharwyd y tri a daethant yn arwyr i Gymru. Cenir ei emyn ‘Dros Gymru’n gwlad, O Dad, dyrchafwn gri’ hyd heddiw."],
    first=("wales", "The first president of Plaid Cymru", "Llywydd cyntaf Plaid Cymru", 1925)),
- P("tasker-watkins", "modern", "1918–2007", "Sir Tasker Watkins", "Syr Tasker Watkins", "Victoria Cross and judge", "Croes Victoria a barnwr", "Tasker_Watkins", "heroes",
+ P("tasker-watkins", "modern", "1918–2007", "Sir Tasker Watkins", "Syr Tasker Watkins", "Victoria Cross recipient and judge", "Enillydd Croes Victoria a barnwr", "Tasker_Watkins", "heroes",
    "Soldier from Nelson who won the Victoria Cross in Normandy in 1944, then rose to be one of Britain’s senior judges and president of the Welsh Rugby Union.",
    "Milwr o Nelson a enillodd Groes Victoria yn Normandi yn 1944, ac a gododd wedyn yn un o uwch farnwyr Prydain ac yn llywydd Undeb Rygbi Cymru.",
    ["Tasker Watkins, from Nelson in the Taff Bargoed valley, was a lieutenant in the Welch Regiment in August 1944 when his company came under heavy fire in the Normandy cornfields. Taking command, he led a bayonet charge, silenced a machine-gun post single-handed and brought his men back to safety. He was awarded the Victoria Cross.",

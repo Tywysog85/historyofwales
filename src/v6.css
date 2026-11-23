@@ -1505,3 +1505,11 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   .marquee .track a { display: flex; align-items: flex-end; min-height: 5.2rem; padding: .7rem .75rem; border: 1px solid var(--line); border-radius: 12px;
     background-color: var(--slate, #161b27); background-size: cover; background-position: center; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); transform: none }
 }
+.map-other { font-size: .95rem; margin: .7rem 0; max-width: 60ch } .map-other a { color: inherit; text-decoration: underline; text-underline-offset: 3px }
+/* the two long map names in the top bar fold onto two short lines, and the bar's words and gaps are a little smaller, with
+   the "read" and "Search" words left beside their icons, so every topic still fits the row beside the site name (23 Nov 2026) */
+.nav .nav-inline { align-items: center }
+.nav .nav-inline li.two { flex: none }
+.nav .nav-inline li.two a { white-space: normal; display: inline-block; max-width: 8em; line-height: 1.12; text-align: center; padding: .15rem 0 }
+@media (min-width: 1120px) { .nav .nav-inline, html.cy .nav .nav-inline { gap: 0 .6rem } .nav .nav-inline a, html.cy .nav .nav-inline a { font-size: .84rem } .journey-chip .jc-l, .search-btn .sb-l { display: none } }
+@media (min-width: 1120px) and (max-width: 1199px) { .nav .nav-inline, html.cy .nav .nav-inline { gap: 0 .45rem } .nav .nav-inline a, html.cy .nav .nav-inline a { font-size: .8rem } .nav .nav-inline li.two a { max-width: 8em } }

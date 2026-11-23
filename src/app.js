@@ -317,11 +317,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var fixed = reduce || SLOW, period = 26000, k = fixed ? 0.55 : ((t - DT0) % period) / period;
     var base = narrow ? W * 0.27 : Math.min(W * 0.17, 260);
     var sx = narrow ? W * 0.61 : W * 0.6, ex = narrow ? W * 0.72 : stacked ? W * 0.78 : sumX - W * 0.06;
-    var sy0 = narrow ? M.h1t + M.h1h * 0.3 : stacked ? M.h1t + M.h1h * 0.1 : H * 0.07, ey = narrow ? M.h1t + M.h1h * 0.42 : stacked ? M.h1t + M.h1h * 0.45 : sumY - H * 0.05;
-    var x = sx + (ex - sx) * k, y = sy0 + (ey - sy0) * k + Math.sin(t / 900) * Math.min(H * 0.008, 6);
+    var sy0 = narrow ? M.h1t + M.h1h * 0.18 : stacked ? M.h1t + M.h1h * 0.1 : H * 0.07, ey = narrow ? M.h1t + M.h1h * 0.18 : stacked ? M.h1t + M.h1h * 0.45 : sumY - H * 0.05;
+    /* on phones the dragon flies level beside the title, never down over the words below it (audit, 23 Nov 2026) */
+    var x = sx + (ex - sx) * k, y = sy0 + (ey - sy0) * k + Math.sin(t / 900) * Math.min(H * 0.008, narrow ? 2 : 6);
     var size = base * (1 - (narrow ? 0.18 : 0.3) * k), sc = size / 220;
     /* keep the whole dragon, wingtips included, below the menu bar */
-    var clear = M.nav + 10 + size * WING_UP - (y + 60 * sc); if (clear > 0) y += clear;
+    var clear = M.nav + 10 + size * (narrow ? 0.35 : WING_UP) - (y + 60 * sc); /* phones: the 3D dragon is drawn at 0.85 of size, so its wingtips rise less (audit, 23 Nov 2026) */ if (clear > 0) y += clear;
     var alpha = fixed ? 1 : Math.min(1, k / 0.08, (1 - k) / 0.12);
     DPOS.x = x + 110 * sc; DPOS.y = y + 60 * sc; DPOS.r = Math.max(44, 120 * sc);
     if (!fixed && t > nextFire && alpha >= 1) { fireAt = t; nextFire = t + 9000 + Math.random() * 7000; }

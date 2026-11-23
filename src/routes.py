@@ -259,6 +259,8 @@ def check(files, static):
             continue
         for h in _A.findall(_SCRIPTS.sub("", doc)):
             h = _html.unescape(h).split("#")[0].split("?")[0]
+            # The site's own full addresses (in source notes too) are checked like any other link (audit, 23 Nov 2026)
+            h = re.sub(r"^https?://(?:www\.)?historyofwales\.cymru(?=/|$)", "", h) or ("/" if h else h)
             if not h.startswith("/") or h.startswith("//"):
                 if h and not re.match(r"^[a-z][a-z0-9+.-]*:", h, re.I) and re.search(r"\.html$", h):
                     bad.append((f, h))   # an old-style page link that was not rewritten
