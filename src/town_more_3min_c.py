@@ -1535,21 +1535,6 @@ CITES["t3c-bbc-woodham"] = dict(short=("BBC Wales blogs", "Blogiau BBC Cymru"), 
           "Dechreuodd Woodham Brothers yn 1892 yn prynu hen raffau a phren o longau yn Noc y Barri; prynodd Dai Woodham, mab y sylfaenydd, injans stêm gan British Rail, 297 ohonynt erbyn 1968; o ddiwedd y 1960au daeth cymdeithasau cadwraeth i’w prynu; gadawodd yr olaf ym mis Ionawr 1990 am Reilffordd Gorllewin Gwlad yr Haf, ac achubwyd 213 o injans o’r iard i gyd."),
     url="https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F56f7f2e6-8a81-3acb-a3d3-0a9a6fd3caa6", lang="en")
 
-ADD["town-barry"] = dict(en=[
-    "## A second dock",
-    "The success was immediate. A second dock opened in 1898, and the next year 3,000 ships came in and 7 million tons of coal went out. The company also built lines of its own to the Rhymney Valley and into Cardiff, and worked the Vale of Glamorgan Railway to Bridgend.[[cite:t3c-bbc-birthofbarry]]",
-    "## The Dock Offices",
-    "In 1898 the Barry Railway Company raised its grand general offices above the docks, designed by Arthur E. Bell, whose father had been the railway’s resident engineer. On the stair stands a bronze bust of Edward Davies, David Davies’s son and the company’s managing director, and the building is counted among the most monumental commercial buildings in South Wales.[[cite:t3c-cadw-barrydockoffices]]",
-    "## Woodham’s engines",
-    "When British Rail gave up steam, the Barry scrap merchant Dai Woodham bought 297 engines by 1968, and for years they stood in long lines by the road to Barry Island. Preservation societies came from all over to buy them, and by the time the last one left in January 1990, 213 engines had been saved.[[cite:t3c-bbc-woodham]]",
-], cy=[
-    "## Ail ddoc",
-    "Bu’r llwyddiant yn syth. Agorodd ail ddoc yn 1898, a’r flwyddyn wedyn daeth 3,000 o longau i mewn ac aeth 7 miliwn tunnell o lo allan. Adeiladodd y cwmni hefyd ei reilffyrdd ei hun i Gwm Rhymni ac i Gaerdydd, a gweithiodd Reilffordd Bro Morgannwg i Ben-y-bont.[[cite:t3c-bbc-birthofbarry]]",
-    "## Swyddfeydd y Doc",
-    "Yn 1898 cododd Cwmni Rheilffordd y Barri ei brif swyddfeydd mawreddog uwchben y dociau, i gynllun Arthur E. Bell, yr oedd ei dad wedi bod yn beiriannydd preswyl y rheilffordd. Ar y grisiau saif penddelw efydd o Edward Davies, mab David Davies a rheolwr-gyfarwyddwr y cwmni, ac fe’i cyfrifir ymhlith adeiladau masnachol mwyaf urddasol De Cymru.[[cite:t3c-cadw-barrydockoffices]]",
-    "## Injans Woodham",
-    "Pan roddodd British Rail y gorau i stêm, prynodd Dai Woodham, masnachwr sgrap yn y Barri, 297 o injans erbyn 1968, a bu’r rhain am flynyddoedd yn sefyll yn rhesi hir ger y ffordd i Ynys y Barri. Daeth cymdeithasau cadwraeth o bob man i’w prynu, ac erbyn i’r olaf adael ym mis Ionawr 1990, roedd 213 o injans wedi’u hachub.[[cite:t3c-bbc-woodham]]",
-])
 
 # ---------------------------------------------------------------- Neath
 CITES["t3c-cadw-neathabbey"] = dict(short=("Cadw", "Cadw"), t="Neath Abbey", by=("Cadw", "Cadw"),
