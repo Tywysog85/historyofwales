@@ -14,7 +14,7 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 ## Tier 1: the most visited and most important (write first)
 
 - [ ] Castell Coch (Cardiff): castle [Cadw]
-- [ ] Cardiff Castle (Cardiff): Roman fort and castle
+- [x] Cardiff Castle (Cardiff): Roman fort and castle → done by the castles plan
 - [ ] Manorbier Castle (Pembrokeshire): castle, birthplace of Gerald of Wales
 - [ ] Denbigh Castle and town walls (Denbighshire): castle [Cadw]
 - [ ] Cilgerran Castle (Pembrokeshire): castle [Cadw]
@@ -30,11 +30,11 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] Flint Castle (Flintshire): castle [Cadw]
 - [ ] Swansea Castle (Swansea): castle [Cadw]
 - [ ] Ogmore Castle and stepping stones (Vale of Glamorgan): castle [Cadw]
-- [ ] Ewenny Priory (Vale of Glamorgan): priory [Cadw]
-- [ ] St Dogmaels Abbey (Pembrokeshire): abbey [Cadw]
+- [x] Ewenny Priory (Vale of Glamorgan): priory [Cadw] → https://historyofwales.cymru/en/places/ewenny-priory (23 Nov)
+- [x] St Dogmaels Abbey (Pembrokeshire): abbey [Cadw] → https://historyofwales.cymru/en/places/st-dogmaels-abbey (23 Nov)
 - [ ] Margam Abbey and Margam Castle (Neath Port Talbot): abbey and house
-- [ ] Brecon Cathedral (Powys): cathedral
-- [ ] Llangorse crannog (Powys): royal island of Brycheiniog
+- [x] Brecon Cathedral (Powys): cathedral → https://historyofwales.cymru/en/places/brecon-cathedral (23 Nov)
+- [x] Llangorse crannog (Powys): royal island of Brycheiniog → https://historyofwales.cymru/en/places/llangorse-crannog (23 Nov)
 - [ ] Dinas Powys hillfort (Vale of Glamorgan): early medieval court
 - [ ] Dyffryn Ardudwy burial chamber (Gwynedd): burial chamber [Cadw]
 - [ ] Capel Garmon burial chamber (Conwy): burial chamber [Cadw]

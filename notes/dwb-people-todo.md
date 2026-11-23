@@ -13,15 +13,15 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 
 ## Tier 1: the most important (write first)
 
-- [ ] Cadwgan ap Bleddyn (d. 1111): king of Powys
-- [ ] Gwalchmai ap Meilyr (fl. 1130–1180): poet of the princes
-- [ ] Ifor Bach (Ifor ap Meurig) (fl. 1158): lord of Senghennydd, took Cardiff Castle
-- [ ] Dafydd Benfras (fl. 1220–1258): poet of the princes
-- [ ] Rhys ap Maredudd (d. 1292): lord of Dryslwyn, rose in 1287
-- [ ] Madog Benfras (fl. 1320–1360): poet, friend of Dafydd ap Gwilym
-- [ ] Gruffudd Llwyd (Sir) (d. 1335): soldier and leader in Gwynedd
-- [ ] Siôn Cent (c. 1400–1430): poet
-- [ ] Gruffudd Young (c. 1370–1435): Owain Glyndŵr's chancellor
+- [x] Cadwgan ap Bleddyn (d. 1111): king of Powys → https://historyofwales.cymru/en/people/cadwgan-ap-bleddyn (23 Nov)
+- [x] Gwalchmai ap Meilyr (fl. 1130–1180): poet of the princes → https://historyofwales.cymru/en/people/gwalchmai-ap-meilyr (23 Nov)
+- [x] Ifor Bach (Ifor ap Meurig) (fl. 1158): lord of Senghennydd, took Cardiff Castle → https://historyofwales.cymru/en/people/ifor-bach (another thread)
+- [x] Dafydd Benfras (fl. 1220–1258): poet of the princes → https://historyofwales.cymru/en/people/dafydd-benfras (23 Nov)
+- [x] Rhys ap Maredudd (d. 1292): lord of Dryslwyn, rose in 1287 → https://historyofwales.cymru/en/people/rhys-ap-maredudd (23 Nov)
+- [x] Madog Benfras (fl. 1320–1360): poet, friend of Dafydd ap Gwilym → https://historyofwales.cymru/en/people/madog-benfras (23 Nov)
+- [x] Gruffudd Llwyd (Sir) (d. 1335): soldier and leader in Gwynedd → https://historyofwales.cymru/en/people/gruffudd-llwyd (23 Nov)
+- [x] Siôn Cent (c. 1400–1430): poet → https://historyofwales.cymru/en/people/sion-cent (23 Nov)
+- [x] Gruffudd Young (c. 1370–1435): Owain Glyndŵr's chancellor → https://historyofwales.cymru/en/people/gruffudd-young (23 Nov)
 - [ ] John Trefor (d. 1410): bishop of St Asaph, Glyndŵr's ally
 - [ ] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth)
 - [ ] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr
@@ -95,7 +95,7 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [ ] Edward Thomas (1878–1917): poet
 - [ ] W. J. Gruffydd (1881–1954): poet, scholar, editor
 - [ ] Elfed (H. Elvet Lewis) (1860–1953): poet and hymn writer
-- [ ] Jim Driscoll (1880–1925): boxer
+- [x] Jim Driscoll (1880–1925): boxer → https://historyofwales.cymru/en/people/jim-driscoll (another thread)
 - [ ] Gwyn Nicholls (1874–1939): rugby captain, 1905 victory
 - [ ] Thomas Jones CH (1870–1955): civil servant, founder of Coleg Harlech
 - [ ] Clement Davies (1884–1962): Liberal leader
@@ -110,7 +110,7 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [ ] Carwyn James (1929–1983): rugby coach, 1971 Lions
 - [ ] Nansi Richards (1888–1979): harpist
 - [ ] Wynford Vaughan-Thomas (1908–1987): broadcaster and writer
-- [ ] Johnny Owen (1956–1980): boxer
+- [x] Johnny Owen (1956–1980): boxer → https://historyofwales.cymru/en/people/johnny-owen (another thread)
 
 ## Tier 2: important
 
