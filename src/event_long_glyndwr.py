@@ -402,49 +402,6 @@ LONG["An English Prince of Wales"] = dict(
     refs=[R_R_DAVIES_AGE, JOHN_DAVIES, ENCYC],
 )
 
-LONG["Llywelyn Bren rises"] = dict(
-    top="south",
-    figs={
-        "south": fig("Caerphilly Castle south.jpg", "DeFacto", SA4,
-                     "Caerphilly Castle from the south, with its lakes and walls",
-                     "Castell Caerffili o’r de, gyda’i lynnoedd a’i furiau", 3841, 2667),
-        "wood": fig("Caerphilly castle (1131376).jpg", "John George Wood", CC0,
-                    "The ruins of Caerphilly Castle above the pastures, engraved by John George Wood about 1800",
-                    "Adfeilion castell Caerffili uwchben y porfeydd, engrafiad gan John George Wood tua 1800", 1000, 689),
-    },
-    en=[
-        "Llywelyn Bren was a lord in Senghenydd, a great-grandson of Ifor Bach. In 1316 he led the hillsmen of Glamorgan against the men who ruled them, and when it ended he gave himself up in person, so bravely that even a chronicler who was not Welsh admired him.[[cite:g19-dwb-bren,g19-cardiffcastle-bren]]",
-        "|| Lord of | Senghenydd, of the line of Ifor Bach",
-        "|| Rose | 28 January 1316",
-        "|| Buried | Greyfriars, Cardiff",
-        "## Famine and a hard master",
-        "In 1315 Payn de Turberville of Coity was made keeper of Glamorgan, and he treated the people very badly in a time of severe famine. Llywelyn spoke out against him. Summoned before the king under threat of hanging, he found no fair hearing, and he went home in secret.[[cite:g19-cardiffcastle-bren,g19-dwb-bren]]",
-        "## The attack on Caerphilly",
-        "On 28 January 1316 he laid siege to Caerphilly Castle. The rising swept through the Vale of Glamorgan and struck at several of the great strongholds.[[cite:g19-cardiffcastle-bren,g19-dwb-bren]]",
-        "!! south",
-        "## “I was the cause of the whole”",
-        "In March 1316 the earl of Hereford’s army met the Welsh at Castell Morgraig, north of Cardiff, and Llywelyn had to lift the siege of Caerphilly. Seeing that the fight was lost, he gave himself up at Ystradfellte, and asked that he alone be punished, not his followers.[[cite:g31-ogs-bren,g31-coflein-ystradfellte]]",
-        "Llywelyn was a man of culture, with a love of literature unusual for a man of his rank in that age. The Despensers seized his lands and had him put to death at Cardiff, where his remains were buried at the Grey Friars, and his murder was among the charges later brought against them. On 11 February 1327 his sons won back their lands in Senghenydd.[[cite:g19-dwb-bren,g31-ogs-bren]]",
-        "!! wood",
-    ],
-    cy=[
-        "Roedd Llywelyn Bren yn arglwydd yn Senghennydd, yn or-ŵyr i Ifor Bach. Yn 1316 arweiniodd wŷr bryniau Morgannwg yn erbyn y gwŷr a’u rheolai, a phan ddaeth i ben ildiodd ei hun yn bersonol, mor ddewr nes ennyn edmygedd hyd yn oed croniclydd nad oedd yn Gymro.[[cite:g19-dwb-bren,g19-cardiffcastle-bren]]",
-        "|| Arglwydd | Senghennydd, o linach Ifor Bach",
-        "|| Cododd | 28 Ionawr 1316",
-        "|| Claddwyd | Y Brodyr Llwydion, Caerdydd",
-        "## Newyn a meistr caled",
-        "Yn 1315 gwnaed Payn de Turberville o Goety yn geidwad Morgannwg, a bu’n greulon wrth y bobl mewn cyfnod o newyn mawr. Siaradodd Llywelyn yn ei erbyn. Wedi’i wysio gerbron y brenin dan fygythiad crogi, ni chafodd wrandawiad teg, ac aeth adref yn ddirgel.[[cite:g19-cardiffcastle-bren,g19-dwb-bren]]",
-        "## Yr ymosodiad ar Gaerffili",
-        "Ar 28 Ionawr 1316 gosododd warchae ar gastell Caerffili. Ysgubodd y gwrthryfel drwy Fro Morgannwg a tharo yn erbyn sawl un o’r cadarnleoedd mawr.[[cite:g19-cardiffcastle-bren,g19-dwb-bren]]",
-        "!! south",
-        "## “Myfi oedd achos y cyfan”",
-        "Ym mis Mawrth 1316 cyfarfu byddin iarll Henffordd â’r Cymry yng Nghastell Morgraig, i’r gogledd o Gaerdydd, a bu’n rhaid i Lywelyn godi’r gwarchae ar Gaerffili. Pan welodd fod y frwydr ar ben, ildiodd yn Ystradfellte, a gofynnodd am gael ei gosbi ef yn unig, nid ei ddilynwyr.[[cite:g31-ogs-bren,g31-coflein-ystradfellte]]",
-        "Roedd Llywelyn yn ŵr diwylliedig, gyda chariad at lenyddiaeth a oedd yn anarferol i ŵr o’i radd yn yr oes honno. Cipiodd y Despenseriaid ei diroedd a’i ddienyddio yng Nghaerdydd, lle claddwyd ei weddillion gyda’r Brodyr Llwydion, ac roedd ei lofruddio ymhlith y cyhuddiadau a ddygwyd yn eu herbyn wedyn. Ar 11 Chwefror 1327 adenillodd ei feibion eu tiroedd yn Senghennydd.[[cite:g19-dwb-bren,g31-ogs-bren]]",
-        "!! wood",
-    ],
-    refs=[R_R_DAVIES_AGE, JOHN_DAVIES, DWB],
-)
-
 LONG["The Book of Taliesin"] = dict(
     top="g:trea-book-taliesin",
     figs={

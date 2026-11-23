@@ -252,6 +252,12 @@ EVENTS_MORE = [
  ("medieval",1295,0,0,"","From Llanfaes to Newborough","O Lan-faes i Niwbwrch",
   "Edward I builds Beaumaris Castle beside the Welsh port of Llanfaes and moves its people across Môn to Rhosyr, where the new town of Newborough has its charter in 1303.",
   "Mae Edward I yn codi Castell Biwmares ger porthladd Cymreig Llan-faes ac yn symud ei bobl ar draws Môn i Rosyr, lle caiff tref newydd Niwbwrch ei siarter yn 1303.",0,"beaumaris",""),
+ ("medieval",1270,0,1271,"","Llywelyn ap Gruffudd at Caerphilly","Llywelyn ap Gruffudd yng Nghaerffili",
+  "Llywelyn ap Gruffudd, Prince of Wales, takes Gilbert de Clare’s half-built castle at Caerffili in October 1270, and besieges it again in November 1271 until two bishops make a truce.",
+  "Mae Llywelyn ap Gruffudd, Tywysog Cymru, yn cipio castell hanner-gorffenedig Gilbert de Clare yng Nghaerffili ym mis Hydref 1270, ac yn gwarchae arno eto ym mis Tachwedd 1271 nes i ddau esgob wneud cadoediad.",0,"caerffili",""),
+ ("medieval",1326,0,1327,"","The siege of Caerphilly","Gwarchae Caerffili",
+  "Edward II and Hugh le Despenser flee to Caerffili, then on to Neath; the castle holds out against Queen Isabella’s forces into 1327, long after the king is taken.",
+  "Mae Edward II a Hugh le Despenser yn ffoi i Gaerffili, yna ymlaen i Gastell-nedd; mae’r castell yn dal allan yn erbyn lluoedd y Frenhines Isabella hyd 1327, ymhell wedi dal y brenin.",0,"caerffili",""),
 ]
 
 # (slug, era, dates, nameEn, nameCy, epiEn, epiCy, bioEn, bioCy, wikiTitle, after_slug, moreEn, moreCy)
