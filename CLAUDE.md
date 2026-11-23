@@ -45,6 +45,6 @@ Every thread costs Ifan usage, so work lean:
 - **Phones: go down the page, not across** (Ifan, 23 Nov 2026): card rows, chip and filter rows and similar lists wrap down the page (a grid, e.g. two a row), never a row that scrolls sideways.
 - Close (resolve) every thread as soon as its work is finished.
 
-## The daily 7 PM tidy
+## The daily 6 PM tidy
 
-The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 40 KB by moving old entries word for word to the end of `notes/skills-archive.md` (adding them to `notes/skills-index.md`), and never deletes the archive or any editorial rule.
+The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 20 KB by moving old entries word for word to the end of `notes/skills-archive.md` (adding them to `notes/skills-index.md`), and never deletes the archive or any editorial rule.
