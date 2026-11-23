@@ -888,22 +888,6 @@ CITES["t3c-nmrs-garngoch"] = dict(short=NMRS, t="Garngoch Colliery", by=NMRS,
           "Roedd diddordebau John Glasbrook yn cynnwys masnachwyr coed yn Abertawe, gwaith brics a theils yn Fforest-fach a melinau llifio stêm yn y Doc Deheuol; prynodd Dŷ Brynmor yn Abertawe yn 1850; ym mis Mai 1950 ymddeolodd David Thomas, 82 oed, o Garngoch Rhif 3 wedi saith deg mlynedd dan ddaear, wedi dechrau’n ddeuddeg oed ym mhwll Worcester, Fforest-fach; bu’n is-reolwr yno ers ei suddo 43 mlynedd ynghynt, ac roedd ei fab yn oruchwyliwr yn yr un pwll; yn yr wythnos yn diweddu 24 Ionawr 1959 torrodd Pwll Rhif 3 ei record ei hun gyda 4,646 tunnell; caeodd ar 11 Chwefror 1966, gan fod angen dynion ar gyfer Glofa Brynlliw a adnewyddwyd; ailddefnyddiwyd ffrâm weindio Rhif 1 ym Mrynlliw Rhif 2."),
     url="https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/gorseinon/garngoch-colliery/", lang="en")
 
-ADD["town-gorseinon"] = dict(en=[
-    "## Dai Grenfell, miner and minister",
-    "Dai Grenfell taught himself mining, geology and mathematics at night school, and in 1903–05 he worked in Nova Scotia, where he gained his manager’s certificate and laid the foundation of his wide knowledge of languages: he came to speak Welsh, English, French and German. As Secretary for Mines from May 1940 to June 1942, at a most critical time of the war, he argued for bringing the coal industry into public hands, and pressed the case again in his book Coal in 1947. He died on 21 November 1968 and was laid to rest at Brynteg Cemetery in Gorseinon, and his bust stands in Swansea Guildhall.[[cite:t3c-dwb-grenfell]]",
-    "## Seventy years underground",
-    "In May 1950 David Thomas retired from Garngoch No. 3 Pit at the age of 82, after seventy years underground. He had started at twelve at the Worcester pit in Fforestfach, had been undermanager at No. 3 ever since it was sunk 43 years before, and his son worked beside him there as an overman.[[cite:t3c-nmrs-garngoch]]",
-    "## The last of Garngoch",
-    "In the week ending 24 January 1959 No. 3 Pit broke its own record, raising 4,646 tons of coal. It closed on 11 February 1966, when its men were needed at the rebuilt Brynlliw Colliery nearby, where the old headgear of No. 1 Pit already stood over a new shaft.[[cite:t3c-nmrs-garngoch]]",
-], cy=[
-    "## Dai Grenfell, glöwr a gweinidog",
-    "Dysgodd Dai Grenfell fwyngloddio, daeareg a mathemateg iddo’i hun mewn ysgol nos, ac yn 1903–05 bu’n gweithio yn Nova Scotia, lle cafodd ei dystysgrif rheolwr a gosod sylfaen ei wybodaeth eang o ieithoedd: daeth i siarad Cymraeg, Saesneg, Ffrangeg ac Almaeneg. Fel Ysgrifennydd y Mwyngloddiau o fis Mai 1940 hyd fis Mehefin 1942, ar adeg dyngedfennol iawn yn y rhyfel, dadleuodd dros roi’r diwydiant glo yn nwylo’r cyhoedd, a phwysodd yr achos eto yn ei lyfr Coal yn 1947. Bu farw ar 21 Tachwedd 1968 a’i roi i orffwys ym Mynwent Brynteg yng Ngorseinon, ac mae ei benddelw yn Neuadd y Ddinas Abertawe.[[cite:t3c-dwb-grenfell]]",
-    "## Saith deg mlynedd dan ddaear",
-    "Ym mis Mai 1950 ymddeolodd David Thomas o Bwll Rhif 3 Garngoch yn 82 oed, wedi saith deg mlynedd dan ddaear. Roedd wedi dechrau’n ddeuddeg oed ym mhwll Worcester yn Fforest-fach, bu’n is-reolwr yn Rhif 3 byth ers ei suddo 43 mlynedd ynghynt, a gweithiai ei fab wrth ei ochr yno fel goruchwyliwr.[[cite:t3c-nmrs-garngoch]]",
-    "## Diwedd Garngoch",
-    "Yn yr wythnos yn diweddu 24 Ionawr 1959 torrodd Pwll Rhif 3 ei record ei hun, gan godi 4,646 tunnell o lo. Caeodd ar 11 Chwefror 1966, pan oedd angen ei ddynion yng Nglofa Brynlliw gerllaw, a ailadeiladwyd, lle safai hen ffrâm weindio Pwll Rhif 1 eisoes uwchben siafft newydd.[[cite:t3c-nmrs-garngoch]]",
-])
-
 # ---------------------------------------------------------------- Pontardawe
 CITES["t3c-morgan-pontardawe"] = dict(short=MORGAN, t="Handbook of the Origin of Place-Names in Wales and Monmouthshire", by=MORGAN,
     note=("Pontardawe: pont, bridge; ar, on; Tawy, the river, which means the still or silent water; the bridge, built by William Edwards, connects the parishes of Llangiwg and Cilybebyll.",
@@ -1445,18 +1429,6 @@ CITES["t3c-bbc-freemen2024"] = dict(short=("BBC News", "BBC News"), t="Women tak
           "Âi teitl y rhyddfreinwyr o dad i fab a mab-yng-nghyfraith, ond mae ymddiriedolaeth y dref bellach yn derbyn merched; gorymdeithiodd Jen Thomas, yr oedd ei thaid Stanley yn rhyddfreiniwr, a gall fod yn rhyddfreiniwr ei hun; roedd dros hanner y rhai a dderbyniwyd yn y llys lît y flwyddyn honno yn ferched."),
     url="https://www.bbc.com/news/articles/cjmmy29l8evo", lang="en")
 
-ADD["town-llantrisant"] = dict(en=[
-    "## Through the living room",
-    "The bounds were walked so that no one but a freeman traded inside the borough. Today the old line runs past the Royal Mint and the Royal Glamorgan Hospital, and the Master of the Mint lets the walkers march alongside. At Cross Inn the sons and grandsons of freemen are bounced on the boundary stone, the Maen Llwyd, so that they will remember the way. The farmer Dewi John remembered that his family’s farmhouse at Talyfedw stood right on the line, so every seven years the Master of the Mace and the freemen walked through their living room.[[cite:t3c-bbc-bounds2010]]",
-    "## Freewomen",
-    "For centuries the title passed from father to son. Now it is open to women too: Jen Thomas, whose grandfather Stanley was a freeman, marched in her own right, and more than half of those admitted at that year’s court leet were women.[[cite:t3c-bbc-freemen2024]]",
-], cy=[
-    "## Drwy’r ystafell fyw",
-    "Cerddid y ffiniau fel na fyddai neb ond rhyddfreiniwr yn masnachu o fewn y fwrdeistref. Heddiw mae’r hen linell yn rhedeg heibio i’r Bathdy Brenhinol ac Ysbyty Brenhinol Morgannwg, ac mae Meistr y Bathdy yn gadael i’r cerddwyr orymdeithio ar ei hyd. Yn Cross Inn caiff meibion ac wyrion rhyddfreinwyr eu bownsio ar garreg y ffin, y Maen Llwyd, er mwyn iddynt gofio’r ffordd. Cofiai’r ffermwr Dewi John fod ffermdy ei deulu yn Nhalyfedw ar y llinell ei hun, felly bob saith mlynedd cerddai Meistr y Byrllysg a’r rhyddfreinwyr drwy eu hystafell fyw.[[cite:t3c-bbc-bounds2010]]",
-    "## Rhyddfreinwragedd",
-    "Am ganrifoedd âi’r teitl o dad i fab. Bellach mae’n agored i ferched hefyd: gorymdeithiodd Jen Thomas, yr oedd ei thaid Stanley yn rhyddfreiniwr, yn ei hawl ei hun, ac roedd dros hanner y rhai a dderbyniwyd yn llys lît y flwyddyn honno yn ferched.[[cite:t3c-bbc-freemen2024]]",
-])
-
 # ---------------------------------------------------------------- Bridgend
 CITES["t3c-coflein-newcastle"] = dict(short=COFLEIN, t="Newcastle Castle, Bridgend", by=COFLEIN,
     note=("The site is a roughly circular enclosure about 42.5 by 38 metres, walled in stone with projecting square towers and a finely finished late Romanesque gate, built entirely of ashlar, its round outer arch with roll moulding and capitals framing an inner arch decorated with panels of pellets; its last occupation seems to have been late in the 16th century, and in 1718 it was bought by Samuel Edwin of Llanmihangel Place.",
@@ -1615,15 +1587,3 @@ CITES["t3c-nation-passion"] = dict(short=("Nation.Cymru", "Nation.Cymru"), t="Re
     note=("A collaboration between National Theatre Wales and Wildworks, written by Owen Sheers and co-directed by Michael Sheen and Bill Mitchell; over 1,000 people of Port Talbot took part as cast and crew and over 25,000 watched; it began on Aberavon beach on Good Friday and ended on Aberavon seafront on Easter Sunday; Sheen played the Teacher; the Last Supper took place in the Seaside Social Club.",
           "Cydweithrediad rhwng Theatr Genedlaethol Cymru a Wildworks, a ysgrifennwyd gan Owen Sheers ac a gyd-gyfarwyddwyd gan Michael Sheen a Bill Mitchell; cymerodd dros 1,000 o bobl Port Talbot ran fel cast a chriw a gwyliodd dros 25,000; dechreuodd ar draeth Aberafan ar Ddydd Gwener y Groglith a daeth i ben ar lan môr Aberafan ar Sul y Pasg; chwaraeodd Sheen yr Athro; cynhaliwyd y Swper Olaf yn y Seaside Social Club."),
     url="https://nation.cymru/feature/revisiting-michael-sheens-groundbreaking-passion-of-port-talbot/", lang="en")
-
-ADD["town-port-talbot"] = dict(en=[
-    "## Hydraulics and concrete",
-    "The new Port Talbot Railway and Docks Company of 1894 had built three new railways by 1898 and set to work improving the docks. A reservoir at Brombil was made to supply water to drive the hydraulic dock machinery, and the company was one of the first to build its wharves of reinforced concrete.[[cite:t3c-coflein-ptdocks]]",
-    "## A town on stage",
-    "The Passion, written by Owen Sheers for National Theatre Wales and Wildworks, began on Aberavon beach on Good Friday and ended on the seafront on Easter Sunday. More than a thousand people of the town took part as cast and crew, more than 25,000 came to watch, Sheen played the Teacher, and the Last Supper was held in the Seaside Social Club.[[cite:t3c-nation-passion]]",
-], cy=[
-    "## Hydroleg a choncrid",
-    "Erbyn 1898 roedd Cwmni newydd Rheilffordd a Dociau Port Talbot, a ffurfiwyd yn 1894, wedi adeiladu tair rheilffordd newydd ac wedi mynd ati i wella’r dociau. Codwyd cronfa ddŵr ym Mrombil i gyflenwi dŵr i yrru peiriannau hydrolig y doc, ac roedd y cwmni ymhlith y cyntaf i godi ei geiau o goncrid cyfnerth.[[cite:t3c-coflein-ptdocks]]",
-    "## Tref ar lwyfan",
-    "Dechreuodd The Passion, a ysgrifennwyd gan Owen Sheers i Theatr Genedlaethol Cymru a Wildworks, ar draeth Aberafan ar Ddydd Gwener y Groglith a daeth i ben ar y glan môr ar Sul y Pasg. Cymerodd mwy na mil o bobl y dref ran fel cast a chriw, daeth mwy na 25,000 i wylio, chwaraeodd Sheen yr Athro, a chynhaliwyd y Swper Olaf yn y Seaside Social Club.[[cite:t3c-nation-passion]]",
-])
