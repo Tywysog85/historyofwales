@@ -216,4 +216,11 @@ PEOPLE = [
     "In The Celts: Origins, Myths and Inventions he traced how scholars gave the name ‘Celts’ to the ancient Britons, who never used it of themselves."],
    ["Ganed John Collis yng Nghaerwynt yn 1944, cloddiodd aneddiadau Oes yr Haearn yn Owslebury ac yn Aulnat yn Ffrainc, a bu’n dysgu yn Sheffield o 1972.",
     "Yn The Celts: Origins, Myths and Inventions olrheiniodd sut y rhoddodd ysgolheigion yr enw ‘Celtiaid’ ar yr hen Frythoniaid, na ddefnyddiodd mohono amdanynt eu hunain erioed."]),
+ P("james-of-st-george", "medieval", "c. 1235–1308/9", "James of St George", "James o St George", "Master builder of the castles of Gwynedd", "Prif adeiladydd cestyll Gwynedd", "", "enterprise",
+   "The master mason from Savoy who designed and built Conwy, Caernarfon, Harlech and Beaumaris, and lived as constable in the gatehouse of Harlech.",
+   "Y prif saer maen o Safwy a gynlluniodd ac a gododd Gonwy, Caernarfon, Harlech a Biwmares, ac a fu’n byw fel cwnstabl ym mhorthdy Harlech.",
+   ["Master James of St George learned his trade building castles for the Counts of Savoy in the Alps, and took his name from their palace of St Georges-d’Espéranche, which he built between 1268 and 1274.",
+    "He came to Wales in 1278, and as Master of the King’s Works in Wales he directed the building of Rhuddlan, Flint, Conwy, Caernarfon, Harlech and Beaumaris. From 1290 to 1293 he was constable of Harlech, living with his wife Ambrosia in its great gatehouse. UNESCO calls him the greatest military architect of the age."],
+   ["Dysgodd Meistr James o St George ei grefft yn codi cestyll i Iarllod Safwy yn yr Alpau, a chafodd ei enw o’u palas yn St Georges-d’Espéranche, a gododd rhwng 1268 a 1274.",
+    "Daeth i Gymru yn 1278, ac fel Meistr Gwaith y Brenin yng Nghymru cyfarwyddodd y gwaith o godi Rhuddlan, y Fflint, Conwy, Caernarfon, Harlech a Biwmares. O 1290 hyd 1293 bu’n gwnstabl Harlech, yn byw gyda’i wraig Ambrosia yn ei phorthdy mawr. Geilw UNESCO ef yn bensaer milwrol mwyaf yr oes."]),
 ]

@@ -234,15 +234,15 @@ add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century
 add("Q756830", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "1283–1287",
     "Built in four years with the town walls around it. On Good Friday 1401 the brothers Rhys and Gwilym ap Tudur, cousins of Owain Glyndŵr, took it while the garrison was at church.",
     "Fe’i codwyd mewn pedair blynedd gyda muriau’r dref o’i gwmpas. Ar Ddydd Gwener y Groglith 1401 cipiwyd ef gan y brodyr Rhys a Gwilym ap Tudur, cefndryd Owain Glyndŵr, tra oedd y gwarchodlu yn yr eglwys.",
-    ["place-conwy.html", "person-owain-glyndwr.html"])
+    ["place-conwy.html", "event-conwy-taken-on-good-friday.html", "person-rhys-gwilym-ap-tudur.html", "event-treaty-of-aberconwy.html", "event-edwards-ring-of-iron.html", "person-owain-glyndwr.html"])
 add("Q275128", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "from 1283",
     "Its banded towers echo the walls of Constantinople, beside Segontium, the Roman fort that Welsh tradition linked with Macsen Wledig.",
     "Mae ei dyrau rhesog yn adleisio muriau Caergystennin, wrth ymyl Segontium, y gaer Rufeinig a gysylltai traddodiad Cymru â Macsen Wledig.",
-    ["place-caernarfon.html", "place-segontium.html"])
+    ["place-caernarfon.html", "battle-caernarfon-taken.html", "battle-owains-banner-at-caernarfon.html", "event-investiture-at-caernarfon.html", "person-madog-ap-llywelyn.html", "place-segontium.html"])
 add("Q540964", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "1283–1289",
     "Owain Glyndŵr took Harlech in 1404 and made it his home and court. In the Wars of the Roses its garrison held out for seven years, the siege remembered in ‘Men of Harlech’.",
     "Cipiodd Owain Glyndŵr Harlech yn 1404 a’i wneud yn gartref ac yn llys iddo. Yn Rhyfeloedd y Rhosynnau daliodd y gwarchodlu allan am saith mlynedd, gwarchae a gofir yn ‘Rhyfelgyrch Gwŷr Harlech’.",
-    ["place-harlech.html", "person-owain-glyndwr.html"])
+    ["place-harlech.html", "battle-owain-takes-harlech-and-aberystwyth.html", "battle-the-long-siege-of-harlech.html", "battle-harlech-the-last-castle.html", "person-james-of-st-george.html", "person-owain-glyndwr.html"])
 add("Q756815", "crown", "Edward I, with Master James of St George", "Edward I, gyda Meistr James o St George", "from 1295",
     "Never finished, and the most perfectly planned castle in Britain: walls within walls, built on a marsh by the Menai Strait.",
     "Ni chafodd erioed ei orffen, a dyma’r castell â’r cynllun mwyaf perffaith ym Mhrydain: muriau o fewn muriau, wedi’u codi ar gors ger y Fenai.",

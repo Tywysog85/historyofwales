@@ -411,47 +411,6 @@ LONG["Bomb at the Temple of Peace"] = dict(
     refs=[HANDS_OFF, DREAM_FREEDOM, ENCYC],
 )
 
-LONG["Investiture at Caernarfon"] = dict(
-    top="dais",
-    figs={
-        'dais': fig('Dais and seating for Investiture of the Price of Wales - Caernarfon Castle - geograph.org.uk - 1606926.jpg', 'Donald Champion', SA2, 'The slate dais and seats for the investiture in Caernarfon Castle, July 1969', 'Y llwyfan llechi a’r seddau ar gyfer yr arwisgo yng Nghastell Caernarfon, Gorffennaf 1969', 640, 427),
-        'cofia': fig('Cofia 1282, a protest against the investiture (1537984).jpg', 'Geoff Charles', CC0, 'Cofia 1282: a protest against the investiture, photographed by Geoff Charles', 'Cofia 1282: protest yn erbyn yr arwisgo, wedi’i thynnu gan Geoff Charles', 1000, 656),
-        'gate': fig("Queen Eleanor's Gate, Caernarfon Castle (1574640).jpg", 'Geoff Charles', SA4, 'Queen Eleanor’s Gate, Caernarfon Castle, photographed by Geoff Charles', 'Porth y Frenhines Eleanor, Castell Caernarfon, wedi’i dynnu gan Geoff Charles', 1828, 1200),
-    },
-    en=[
-        "On 1 July 1969 Charles was invested as Prince of Wales inside the walls of Caernarfon Castle, with 19 million watching at home and 500 million around the world.[[cite:g16-bbc-history-investiture,g16-bbc-evans-investiture]]",
-        "|| Date | 1 July 1969",
-        "|| Place | Caernarfon Castle",
-        "|| On television | Some 19 million in the UK, 500 million worldwide",
-        "|| In the town | About 90,000 people, against 250,000 expected",
-        "## Staged for the cameras",
-        "Lord Snowdon designed much of the ceremony for television, setting it on a simple slate dais beneath a perspex canopy so that the cameras could see. The BBC carried it live from half past ten until half past four, in colour on BBC Two.[[cite:g16-bbc-evans-investiture,g16-bbc-history-investiture]]",
-        "## A term at Aberystwyth",
-        "Beforehand Charles spent a term at Aberystwyth, where Dr Tedi Millward taught him Welsh, and on the day he spoke first in Welsh and then in English.[[cite:g16-bbc-evans-investiture,g16-wo-crown]]",
-        "!! gate",
-        "## Cofia 1282",
-        "Not all of Wales was celebrating. Some 90,000 people filled the streets of Caernarfon, but on every campus of the University of Wales students held sit-ins and hunger strikes against the investiture.[[cite:g16-bbc-evans-investiture,g16-nation-dimcroeso]]",
-        "Dafydd Iwan, a leader of Cymdeithas yr Iaith, wrote and recorded ‘Carlo’, a popular satirical song, and by standing against the investiture the national movement won back some of the self-respect it had lost over Tryweryn.[[cite:g16-bbc-evans-investiture,g16-nation-dimcroeso]]",
-        "!! cofia",
-    ],
-    cy=[
-        "Ar 1 Gorffennaf 1969 arwisgwyd Charles yn Dywysog Cymru o fewn muriau Castell Caernarfon, a 19 miliwn yn gwylio gartref a 500 miliwn ledled y byd.[[cite:g16-bbc-history-investiture,g16-bbc-evans-investiture]]",
-        "|| Dyddiad | 1 Gorffennaf 1969",
-        "|| Lle | Castell Caernarfon",
-        "|| Ar y teledu | Tua 19 miliwn yn y Deyrnas Unedig, 500 miliwn drwy’r byd",
-        "|| Yn y dref | Tua 90,000 o bobl, yn erbyn 250,000 a ddisgwylid",
-        "## Wedi’i lwyfannu i’r camerâu",
-        "Cynlluniodd yr Arglwydd Snowdon lawer o’r seremoni ar gyfer y teledu, ar lwyfan syml o lechi dan ganopi perspex fel y gallai’r camerâu weld. Darlledodd y BBC hi’n fyw o hanner awr wedi deg hyd hanner awr wedi pedwar, mewn lliw ar BBC Two.[[cite:g16-bbc-evans-investiture,g16-bbc-history-investiture]]",
-        "## Tymor yn Aberystwyth",
-        "Cyn hynny treuliodd Charles dymor yn Aberystwyth, lle dysgodd Dr Tedi Millward Gymraeg iddo, ac ar y diwrnod siaradodd yn gyntaf yn Gymraeg ac yna yn Saesneg.[[cite:g16-bbc-evans-investiture,g16-wo-crown]]",
-        "!! gate",
-        "## Cofia 1282",
-        "Nid oedd Cymru gyfan yn dathlu. Llenwodd tua 90,000 o bobl strydoedd Caernarfon, ond ar bob un o gampysau Prifysgol Cymru cynhaliodd myfyrwyr eisteddiadau ac ymprydiau yn erbyn yr Arwisgo.[[cite:g16-bbc-evans-investiture,g16-nation-dimcroeso]]",
-        "Ysgrifennodd a recordiodd Dafydd Iwan, un o arweinwyr Cymdeithas yr Iaith, ‘Carlo’, cân ddychan boblogaidd, a thrwy sefyll yn erbyn yr Arwisgo adenillodd y mudiad cenedlaethol beth o’r hunan-barch a gollwyd dros Dryweryn.[[cite:g16-bbc-evans-investiture,g16-nation-dimcroeso]]",
-        "!! cofia",
-    ],
-    refs=[ELLIS_INVESTITURE, JOHN_DAVIES, DREAM_FREEDOM],
-)
 
 LONG["The Abergele Martyrs"] = dict(
     top="town",
