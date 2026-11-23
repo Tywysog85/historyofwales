@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Fourteen more towns, people and events told in full", "Pedair ar ddeg arall o drefi, pobl a digwyddiadau yn llawn",
+     "More of the pages people find on Google, now ten-minute reads in English and Welsh: Port Talbot, Pembroke, Gorseinon, Llantrisant and Llanwrtyd Wells; Overton-on-Dee, Y Felinheli, Talley, Buckley and Llanover; Phil Bennett; Sulien of Llanbadarn; Swansea lifting the League Cup; and William Robert Grove’s fuel cell.",
+     "Rhagor o’r tudalennau y mae pobl yn eu cael ar Google, bellach yn ddeng munud o ddarllen yn Saesneg a Chymraeg: Port Talbot, Penfro, Gorseinon, Llantrisant a Llanwrtyd; Owrtyn, Y Felinheli, Talyllychau, Bwcle a Llanofer; Phil Bennett; Sulien o Lanbadarn; Abertawe yn codi Cwpan y Gynghrair; a chell danwydd William Robert Grove.",
+     "person-phil-bennett.html"),
     ("2026-11-23", "Dolwyddelan and Dolbadarn, castles of the princes, in full", "Dolwyddelan a Dolbadarn, cestyll y tywysogion, yn llawn",
      "Nine more ten-minute pages on two castles of the princes of Gwynedd in Eryri: Dolwyddelan, with Llywelyn Fawr, his years as master of Wales, the fall of the castle in 1283 and Dafydd ap Gruffudd’s last fight; and Dolbadarn, with Llywelyn ap Gruffudd, the battle of Bryn Derwin in 1255 and Dafydd ap Gruffudd, Prince of Wales.",
      "Naw tudalen deng munud arall ar ddau o gestyll tywysogion Gwynedd yn Eryri: Dolwyddelan, gyda Llywelyn Fawr, ei flynyddoedd yn feistr ar Gymru, cwymp y castell yn 1283 a brwydr olaf Dafydd ap Gruffudd; a Dolbadarn, gyda Llywelyn ap Gruffudd, brwydr Bryn Derwin yn 1255 a Dafydd ap Gruffudd, Tywysog Cymru.",
