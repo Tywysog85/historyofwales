@@ -787,46 +787,6 @@ LONG["coedysbys"] = dict(
 )
 
 # ---------------------------------------------------------------- Montgomery castle taken, 1095
-LONG["montgomery1095"] = dict(
-    people=[],
-    refs=REFS,
-    en=[
-        "In 1095, in the second year of the great Welsh rising, the Welsh took the Norman castle of Montgomery on the border of Powys. Lloyd called it ‘the deed of daring which convinced Rufus that he must throw the power of the crown into the quivering balance’, and that autumn the king himself led an army into Wales.[[cite:b3e-lloyd-403]]",
-        "## The castle on the border",
-        "The castle the Welsh took was not the stone castle on the crag that visitors see today. That was begun about 1223 on the orders of Henry III.[[cite:g02-cadw-montgomery]] The first Montgomery was the timber castle now called Hen Domen, a motte about 8 metres high and 40 metres across with its bailey, a mile or so to the north.[[cite:g05-coflein-hendomen,g02-powys-hendomen]]",
-        "It was built by Roger of Montgomery, who had been given wide lands here in 1071. He named it after his family’s home in Calvados in Normandy, and some 150 years later the name passed to the stone castle and in time to the whole county.[[cite:g05-coflein-hendomen,g02-powys-hendomen]] Its tower watched over the Rhydwyman ford across the Severn.[[cite:g02-powys-hendomen]]",
-        "The Welsh name is Trefaldwyn, ‘Baldwin’s town’, which Thomas Morgan says was given in honour of Baldwin, a Norman who built a castle there.[[cite:b3e-morgan-montgomery]] On the hill above stands the great Iron Age fort of Ffridd Faldwyn, much older than any castle.[[cite:g11-coflein-ffridd]]",
-        "## The rising",
-        "The Welsh had risen in the spring of 1094, while the king was in Normandy. They threw down Earl Hugh’s castles west of the Conwy, won back Môn and beat a Norman army at Coed Yspwys. Then they took every castle in Ceredigion and Dyfed but Pembroke and Rhyd-y-gors.[[cite:b3e-lloyd-403,b3e-brut-1092]]",
-        "The king came back to England at the end of 1094, but most of 1095 went in putting down the rising of Earl Robert of Northumberland, and the Norman lords of the March did little. Then came the fall of Montgomery, ‘to the imminent danger of South-western Shropshire’.[[cite:b3e-lloyd-403]]",
-        "## What the sources say",
-        "The Welsh chronicle does not name Montgomery. Lloyd took the news from the Anglo-Saxon Chronicle, in the manuscript known as E, under the year 1095.[[cite:b3e-lloyd-403]] The Brut speaks of the whole year in one proud sentence: ‘the Britons, happy and unintimidated, defended their country’.[[cite:b3e-brut-1095]]",
-        "## The king’s army",
-        "The royal army entered North Wales in October in great strength, in several columns meant to meet in Snowdonia, with woodcutters clearing the thickets that gave the Welsh cover. About 1 November it gathered at Mur y Castell in northern Ardudwy.[[cite:b3e-lloyd-403]] Mur y Castell is the Roman fort of Tomen y Mur, the name the Mabinogion gives it.[[cite:g01-heneb-tomen]]",
-        "The History of Gruffudd ap Cynan says the king meant to leave not so much as a dog alive, and to cut down all the woods. Gruffudd gathered the host of the whole kingdom to meet him in the narrow places as he came down from the mountains.[[cite:b3e-hgc-9]]",
-        "The Welsh had moved their cattle and goods to Môn and Eryri, and they wore down the invaders with one ambush after another.[[cite:b3e-lloyd-403]] In the Brut’s words, ‘after the Britons had taken to their fastnesses in the woods and glens, William returned home empty, without having gained anything’.[[cite:b3e-brut-1093]]",
-        "## Montgomery after 1095",
-        "Montgomery stayed on the front line of the wars of Wales. Roger of Montgomery’s family name passed to the stone castle of Henry III, and that castle in its turn was attacked by Llywelyn ab Iorwerth in 1228 and 1231 and by his son Dafydd in 1245.[[cite:g02-powys-hendomen,g02-cadw-montgomery]]",
-    ],
-    cy=[
-        "Yn 1095, yn ail flwyddyn gwrthryfel mawr y Cymry, cipiodd y Cymry gastell Normanaidd Trefaldwyn ar ffin Powys. Galwodd Lloyd hi’n weithred feiddgar a argyhoeddodd Gwilym Goch fod rhaid iddo daflu grym y goron i’r glorian ansicr, a’r hydref hwnnw arweiniodd y brenin ei hun fyddin i Gymru.[[cite:b3e-lloyd-403]]",
-        "## Y castell ar y ffin",
-        "Nid y castell carreg ar y graig a wêl ymwelwyr heddiw oedd y castell a gipiodd y Cymry. Dechreuwyd hwnnw tua 1223 ar orchymyn Harri III.[[cite:g02-cadw-montgomery]] Y Drefaldwyn gyntaf oedd y castell pren a elwir heddiw Hen Domen, mwnt tua 8 metr o uchder a 40 metr ar draws gyda’i feili, filltir neu fwy i’r gogledd.[[cite:g05-coflein-hendomen,g02-powys-hendomen]]",
-        "Fe’i codwyd gan Roger o Montgomery, a gawsai diroedd eang yma yn 1071. Enwodd ef ar ôl cartref ei deulu yn Calvados yn Normandi, a rhyw 150 mlynedd yn ddiweddarach aeth yr enw i’r castell carreg ac ymhen amser i’r sir gyfan.[[cite:g05-coflein-hendomen,g02-powys-hendomen]] Gwyliai ei dŵr dros Ryd-y-wyman ar draws Hafren.[[cite:g02-powys-hendomen]]",
-        "Trefaldwyn yw’r enw Cymraeg, ‘tref Baldwin’, a roddwyd, medd Thomas Morgan, er anrhydedd i Baldwin, Norman a gododd gastell yno.[[cite:b3e-morgan-montgomery]] Ar y bryn uwchben saif caer fawr Oes yr Haearn Ffridd Faldwyn, yn llawer hŷn nag unrhyw gastell.[[cite:g11-coflein-ffridd]]",
-        "## Y gwrthryfel",
-        "Roedd y Cymry wedi codi yng ngwanwyn 1094, tra oedd y brenin yn Normandi. Bwriasant i lawr gestyll yr Iarll Hugh i’r gorllewin o Gonwy, adennill Môn a threchu byddin Normanaidd yng Nghoed Yspwys. Yna cipiasant bob castell yng Ngheredigion a Dyfed ond Penfro a Rhyd-y-gors.[[cite:b3e-lloyd-403,b3e-brut-1092]]",
-        "Daeth y brenin yn ôl i Loegr ar ddiwedd 1094, ond aeth y rhan fwyaf o 1095 ar lethu gwrthryfel yr Iarll Robert o Northumberland, ac ychydig a wnaeth arglwyddi Normanaidd y Mers. Yna daeth cwymp Trefaldwyn, er perygl mawr i dde-orllewin Swydd Amwythig.[[cite:b3e-lloyd-403]]",
-        "## Yr hyn a ddywed y ffynonellau",
-        "Nid yw’r cronicl Cymraeg yn enwi Trefaldwyn. O Gronicl yr Eingl-Sacsoniaid, yn y llawysgrif a elwir E, dan y flwyddyn 1095, y cymerodd Lloyd yr hanes.[[cite:b3e-lloyd-403]] Mae’r Brut yn sôn am y flwyddyn gyfan mewn un frawddeg falch: y Brytaniaid, yn llawen a diofn, yn amddiffyn eu gwlad.[[cite:b3e-brut-1095]]",
-        "## Byddin y brenin",
-        "Daeth byddin y brenin i’r Gogledd ym mis Hydref yn gryf iawn, mewn sawl colofn a oedd i gyfarfod yn Eryri, gyda thorwyr coed yn clirio’r drysni a roddai gysgod i’r Cymry. Tua 1 Tachwedd ymgasglodd ym Mur y Castell yng ngogledd Ardudwy.[[cite:b3e-lloyd-403]] Mur y Castell yw caer Rufeinig Tomen y Mur, yr enw a rydd y Mabinogi arni.[[cite:g01-heneb-tomen]]",
-        "Dywed Hanes Gruffudd ap Cynan fod y brenin yn bwriadu na adawai gymaint â chi yn fyw, a thorri’r holl goedydd. Casglodd Gruffudd lu’r holl deyrnas i’w gyfarfod yn y lleoedd cyfyng wrth iddo ddisgyn o’r mynyddoedd.[[cite:b3e-hgc-9]]",
-        "Roedd y Cymry wedi symud eu gwartheg a’u da i Fôn ac Eryri, a blinasant y goresgynwyr ag un cyrch cudd ar ôl y llall.[[cite:b3e-lloyd-403]] Yng ngeiriau’r Brut, ‘gwedy kymryt o’r Brytanyeit eu hamdiffyn yny coetyd a’r glynned yd ymchoelawd Gwilym adref yn orwac heb ennill dim’.[[cite:b3e-brut-1093]]",
-        "## Trefaldwyn wedi 1095",
-        "Arhosodd Trefaldwyn ar reng flaen rhyfeloedd Cymru. Aeth enw teulu Roger o Montgomery i gastell carreg Harri III, ac ymosodwyd ar y castell hwnnw yn ei dro gan Lywelyn ab Iorwerth yn 1228 a 1231 a chan ei fab Dafydd yn 1245.[[cite:g02-powys-hendomen,g02-cadw-montgomery]]",
-    ],
-)
 CITES["b3e-lloyd-452"] = _lloyd("chapter XIII § 1, pp. 451–452",
     "Bishop Wilfrid of St Davids gave his sympathy and countenance to the Welsh in the struggle for Dyfed: ‘During the siege of Pembroke by the Welsh in 1096 he was, as has already been mentioned, in the counsels of the besieging host, and his cantref of Pebidiog was raided in the following year by Gerald of Windsor by way of retaliation.’ He is said to have been seized once by the men of Arnulf Montgomery and held prisoner for forty days; Archbishop Anselm at first suspended him, but in the spring of 1095 the two came to an understanding and Wilfrid’s position was recognised.",
     "Rhoddodd yr Esgob Wilfrid o Dyddewi ei gydymdeimlad a’i gefnogaeth i’r Cymry yn y frwydr am Ddyfed: yn ystod gwarchae’r Cymry ar Benfro yn 1096 roedd yng nghynghorau’r llu gwarchae, ac anrheithiwyd ei gantref, Pebidiog, y flwyddyn ganlynol gan Gerallt o Windsor fel dial. Dywedir iddo gael ei ddal unwaith gan wŷr Arnulf Montgomery a’i gadw’n garcharor am ddeugain niwrnod; ataliodd yr Archesgob Anselm ef ar y cyntaf, ond yng ngwanwyn 1095 daeth y ddau i ddealltwriaeth a chydnabuwyd safle Wilfrid.")

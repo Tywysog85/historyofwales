@@ -265,7 +265,7 @@ add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar f
 add("Q3400816", "crown", "Henry III", "Harri III", "from 1223",
     "In the Treaty of Montgomery, 1267, Henry III recognised Llywelyn ap Gruffudd as Prince of Wales; Llywelyn did homage at the ford of Rhyd Chwima below.",
     "Yng Nghytundeb Trefaldwyn, 1267, cydnabu Harri III Lywelyn ap Gruffudd yn Dywysog Cymru; talodd Llywelyn wrogaeth wrth ryd Rhyd Chwima islaw.",
-    ["person-llywelyn-ap-gruffudd.html"])
+    ["place-montgomery-castle.html", "event-treaty-of-montgomery.html", "battle-montgomery.html", "battle-montgomery-castle-taken.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q18019468", "crown", "Henry III", "Harri III", "1241",
     "Built on a limestone crag to hold Tegeingl. Llywelyn ap Gruffudd took it and pulled it down in 1263.",
     "Fe’i codwyd ar graig galchfaen i ddal Tegeingl. Cipiodd Llywelyn ap Gruffudd ef a’i dynnu i lawr yn 1263.",
