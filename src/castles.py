@@ -298,7 +298,7 @@ add("Q1070187", "norman", "William FitzOsbern", "William FitzOsbern", "1067",
 add("Q525635", "norman", "William FitzOsbern", "William FitzOsbern", "c. 1067",
     "Henry V was born here in 1386. Geoffrey of Monmouth, who gave the world the story of Arthur, took his name from this town.",
     "Ganed Harri V yma yn 1386. Cymerodd Sieffre o Fynwy, a roddodd stori Arthur i’r byd, ei enw o’r dref hon.",
-    ["story-arthur.html"])
+    ["place-monmouth-castle.html", "battle-grosmont.html", "battle-agincourt.html", "person-henry-v.html", "person-geoffrey-of-monmouth.html", "story-arthur.html"])
 add("Q1422235", "norman", "Arnulf de Montgomery; the great keep by William Marshal", "Arnulf de Montgomery; y gorthwr mawr gan William Marshal", "1093; keep c. 1200",
     "Harri Tudur was born here in 1457, the Welshman who became King Henry VII.",
     "Ganed Harri Tudur yma yn 1457, y Cymro a ddaeth yn Frenin Harri VII.",
