@@ -255,9 +255,9 @@ add("Q1428846", "crown", "Edward I", "Edward I", "from 1277",
     "The first of Edward’s castles in Wales, a day’s march from Chester, with a great tower standing apart from the rest.",
     "Y cyntaf o gestyll Edward yng Nghymru, daith diwrnod o Gaer, gyda thŵr mawr yn sefyll ar wahân i’r gweddill.")
 add("Q319745", "crown", "Edward I", "Edward I", "from 1277",
-    "Owain Glyndŵr took it in 1404 and held it until 1408. In the Civil War it housed a royal mint for Welsh silver.",
-    "Cipiodd Owain Glyndŵr ef yn 1404 a’i ddal tan 1408. Yn y Rhyfel Cartref roedd bathdy brenhinol yma ar gyfer arian Cymru.",
-    ["person-owain-glyndwr.html"])
+    "The Welsh took it in 1282, and Owain Glyndŵr held it from 1404 until 1408. From 1637 to 1642 it housed a royal mint for Welsh silver.",
+    "Cipiodd y Cymry ef yn 1282, a daliodd Owain Glyndŵr ef o 1404 tan 1408. O 1637 hyd 1642 roedd bathdy brenhinol yma ar gyfer arian Cymru.",
+    ["place-aberystwyth-castle.html", "battle-aberystwyth-and-the-castles-of-the-south.html", "battle-aberystwyth-and-harlech-retaken.html", "battle-owain-takes-harlech-and-aberystwyth.html", "event-the-kings-mint-at-aberystwyth.html", "person-owain-glyndwr.html"])
 add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar fwnt Normanaidd cynharach", "1277",
     "Only the great earthworks remain. Llywelyn ap Gruffudd fell at Cilmeri, three miles away, on 11 December 1282.",
     "Dim ond y gwrthgloddiau mawr sy’n aros. Syrthiodd Llywelyn ap Gruffudd yng Nghilmeri, dair milltir i ffwrdd, ar 11 Rhagfyr 1282.",
