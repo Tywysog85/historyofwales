@@ -225,7 +225,7 @@ add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Ro
 add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Earl of Pembroke", "Syr William ap Thomas a’i fab William Herbert, Iarll Penfro", "from 1435",
     "A palace-castle raised by Welsh lords. William ap Thomas was the Blue Knight of Gwent; his son was the first Welshman made an earl, and young Harri Tudur grew up here.",
     "Castell-palas a godwyd gan arglwyddi o Gymry. William ap Thomas oedd y Marchog Glas o Went; ei fab oedd y Cymro cyntaf i’w wneud yn iarll, a magwyd Harri Tudur ifanc yma.",
-    ["place-rhaglan.html", "person-harri-tudur.html"])
+    ["place-rhaglan.html", "person-william-ap-thomas.html", "person-william-herbert.html", "person-henry-somerset-worcester.html", "battle-the-siege-of-raglan.html", "person-harri-tudur.html"])
 add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century",
     "A Welsh gentleman’s courtyard house beside the older castle. The Vaughans of Tretower were patrons of the Welsh poets.",
     "Tŷ cwrt bonheddwr o Gymro wrth ymyl yr hen gastell. Roedd Fychaniaid Tretŵr yn noddwyr i feirdd Cymru.")
@@ -250,7 +250,7 @@ add("Q756815", "crown", "Edward I, with Master James of St George", "Edward I, g
 add("Q1585938", "crown", "Edward I", "Edward I", "1277–1282",
     "The river Clwyd was straightened to bring ships to its walls. The Statute of Rhuddlan of 1284 was sealed here.",
     "Sythwyd afon Clwyd i ddod â llongau at ei muriau. Seliwyd Statud Rhuddlan 1284 yma.",
-    ["place-rhuddlan.html"])
+    ["place-rhuddlan.html", "battle-morfa-rhuddlan.html", "battle-harolds-war-on-gruffudd-ap-llywelyn.html", "battle-the-siege-of-rhuddlan.html", "event-statute-of-rhuddlan.html"])
 add("Q1428846", "crown", "Edward I", "Edward I", "from 1277",
     "The first of Edward’s castles in Wales, a day’s march from Chester, with a great tower standing apart from the rest.",
     "Y cyntaf o gestyll Edward yng Nghymru, daith diwrnod o Gaer, gyda thŵr mawr yn sefyll ar wahân i’r gweddill.")
