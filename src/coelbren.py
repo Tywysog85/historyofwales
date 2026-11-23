@@ -8,7 +8,7 @@
 # Cynddelw's line is not checked against Gwaith Cynddelw (print only), so the page gives it as Barddas prints it.
 # Paragraph codes (see prose() in build.py): "## Heading", "> Quote | Source", "|| Left | Right".
 
-STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=10,
+STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=11,
   people=["iolo-morganwg", "llywelyn-sion", "dafydd-ap-gwilym"],
   en="Coelbren y Beirdd: the letters cut on wood", cy="Coelbren y Beirdd: y llythrennau a dorrwyd ar bren",
   sumEn="The alphabet of the bards that Iolo Morganwg had from the old bards of Glamorgan, the wooden frame it was cut on, and what the old poets and the old word itself tell us about writing on wood in Wales.",
@@ -28,12 +28,15 @@ STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=10,
    "|| Iolo’s masters | Llywelyn Siôn, Meurig Dafydd and Gwilym Tew of Pen Rhys, in his own account",
    "|| First printed in full | Taliesin ab Iolo, Coelbren y Beirdd, 1840",
    "|| Iolo’s papers in print | Barddas, edited by John Williams ab Ithel, 1862",
+ "## A stonemason of Trefflemin",
+ "Iolo knew letters cut in stone from childhood. Edward Williams was born, by his own account, on 10 March 1747 at Pennon in the parish of Llancarfan, and grew up in the next village, Trefflemin, his home for the rest of his life. He learnt his father’s craft of stonemason, and he said that he learnt to read by watching his father cut inscriptions on gravestones. In the 1790s he held gorseddau on Primrose Hill in London, and at the Carmarthen eisteddfod of 1819 he made the Gorsedd an essential part of the proceedings.[[cite:lp-trefflemin-dwb]]",
    "## The alphabet of the bards",
    "Iolo set down the Coelbren in his papers, with the story of how it was kept. In his account, the Britons had ten letters before ever they came to this island. The bards added to them over the ages, to twenty, and at last to thirty-eight, when Gwilym Tew held the chair of song at the monastery of Pen Rhys, in the Rhondda, in the days of Owain Glyndŵr.[[cite:barddas-1862]] After Glyndŵr’s war, his papers say, the bards turned back to wood, and a bard who could not cut the Coelbren with his own hand was rare.",
    "The letters are made of straight cuts, so a knife can make them in wood without curves. Iolo’s papers tell how to make the frame, the peithynen. Split a young oak, hazel or willow into four, square each piece, dry it well, and cut the letters into its edges. Then set the staves side by side in a frame, with pegs at each end so each one can turn and show its other faces. The papers name the best time to cut the wood: the Feast of St Mary.",
    "> Many, besides the Poets, knew the Coelbren until within the memory of those now living; and many a one, in no remote times, used to keep their domestic accounts on wood, cut with a knife. | Llywelyn Siôn, in Barddas, 1862",
    "## Iolo’s son, and the eisteddfod",
    "The Coelbren went out into Wales through Iolo’s son, Taliesin ab Iolo. His essay on it, Coelbren y Beirdd, won the prize at the eisteddfod of the Cymreigyddion of Abergavenny and was printed in 1840. In 1862 John Williams ab Ithel brought out Iolo’s papers on the bards as Barddas, and the Coelbren took its place in the lore of the Gorsedd. The National Museum keeps a peithynen of the kind Iolo described, a wooden book of turning staves.[[cite:museum-peithynen]]",
+ "Taliesin was born on 9 July 1787 and, like his father, worked as a stonemason and a carver of gravestones before he became a schoolmaster; from 1816 until his death on 16 February 1847 he kept a school at Merthyr Tydfil. His prize essay, of 1838, was called Hynafiaeth ac Awdurdodaeth Coelbren y Beirdd, the antiquity and authority of the Coelbren of the bards. He spent years arranging his father’s manuscripts and binding them into volumes, and a selection from them came out in 1848 as the Iolo Manuscripts. In 1834 he won the chair at the Cardiff eisteddfod for an awdl on the Druids.[[cite:lr3-dwb-taliesin]]",
    "## Dafydd ap Gwilym and the wood",
    "Ab Ithel filled the footnotes of Barddas with lines from the poets of Wales about cutting verse in wood, from Taliesin to Siôn Tudur. One of them stands out, because it is in the old manuscripts for anyone to read. It comes from Dafydd ap Gwilym, the greatest poet of medieval Wales, writing around 1340, in his first poem in a famous war of verse with his fellow poet Gruffudd Gryg.[[cite:dg-poem24]]",
    "> Haws yw cael, lle bo gwael gwydd, / Siwrnai dwfn, saer no defnydd. / O myn gwawd, orddawd eurddof, / Aed i’r coed i dorri cof. | Dafydd ap Gwilym, about 1340",
@@ -70,12 +73,15 @@ STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=10,
    "|| Athrawon Iolo | Llywelyn Siôn, Meurig Dafydd a Gwilym Tew o Ben Rhys, yn ôl ei hanes ef",
    "|| Argraffwyd yn llawn gyntaf | Taliesin ab Iolo, Coelbren y Beirdd, 1840",
    "|| Papurau Iolo mewn print | Barddas, golygwyd gan John Williams ab Ithel, 1862",
+ "## Saer maen o Drefflemin",
+ "Roedd Iolo yn adnabod llythrennau wedi’u torri mewn carreg ers ei blentyndod. Ganed Edward Williams, yn ôl ei hanes ef ei hun, ar 10 Mawrth 1747 ym Mhennon ym mhlwyf Llancarfan, a magwyd ef yn y pentref nesaf, Trefflemin, ei gartref am weddill ei oes. Dysgodd grefft ei dad fel saer maen, a dywedodd iddo ddysgu darllen wrth wylio ei dad yn torri arysgrifau ar gerrig beddau. Yn y 1790au cynhaliodd orseddau ar Fryn y Briallu yn Llundain, ac yn eisteddfod Caerfyrddin yn 1819 gwnaeth yr Orsedd yn rhan hanfodol o’r gweithgareddau.[[cite:lp-trefflemin-dwb]]",
    "## Gwyddor y beirdd",
    "Cofnododd Iolo y Goelbren yn ei bapurau, gyda’r hanes am sut y’i cadwyd. Yn ôl ei hanes ef, roedd gan y Brythoniaid ddeg llythyren cyn iddynt erioed ddod i’r ynys hon. Ychwanegodd y beirdd atynt dros yr oesoedd, i ugain, ac yn y diwedd i ddeunaw ar hugain, pan oedd Gwilym Tew yn dal cadair cerdd dafod ym mynachlog Pen Rhys, yn y Rhondda, yn nyddiau Owain Glyndŵr.[[cite:barddas-1862]] Wedi rhyfel Glyndŵr, meddai ei bapurau, trodd y beirdd yn ôl at bren, a phrin oedd y bardd na allai dorri’r Goelbren â’i law ei hun.",
    "Llinellau syth yw’r llythrennau, fel y gall cyllell eu torri mewn pren heb gromliniau. Mae papurau Iolo yn dweud sut i wneud y ffrâm, y beithynen. Holltwch dderwen ifanc, collen neu helygen yn bedair, sgwariwch bob darn, sychwch ef yn dda, a thorrwch y llythrennau ar ei ymylon. Yna gosodwch y ffyn ochr yn ochr mewn ffrâm, â phegiau ar bob pen fel y gall pob un droi a dangos ei wynebau eraill. Mae’r papurau’n enwi’r amser gorau i dorri’r pren: Gŵyl Fair.",
    "> Roedd llawer, heblaw’r Beirdd, yn gwybod y Goelbren hyd o fewn cof y rhai sy’n fyw; a llawer un, mewn amser nid pell, a gadwai gyfrifon y tŷ ar bren, wedi’u torri â chyllell. | Llywelyn Siôn, yn Barddas, 1862",
    "## Mab Iolo, a’r eisteddfod",
    "Aeth y Goelbren allan i Gymru drwy fab Iolo, Taliesin ab Iolo. Enillodd ei draethawd arni, Coelbren y Beirdd, y wobr yn eisteddfod Cymreigyddion y Fenni, a chafodd ei argraffu yn 1840. Yn 1862 cyhoeddodd John Williams ab Ithel bapurau Iolo am y beirdd fel Barddas, a chymerodd y Goelbren ei lle yn nhraddodiad yr Orsedd. Mae’r Amgueddfa Genedlaethol yn cadw peithynen o’r math a ddisgrifiodd Iolo, llyfr pren o ffyn sy’n troi.[[cite:museum-peithynen]]",
+ "Ganed Taliesin ar 9 Gorffennaf 1787 ac, fel ei dad, gweithiodd yn saer maen ac yn gerfiwr cerrig beddau cyn dod yn ysgolfeistr; o 1816 hyd ei farw ar 16 Chwefror 1847 cadwodd ysgol ym Merthyr Tudful. Teitl ei draethawd buddugol, yn 1838, oedd Hynafiaeth ac Awdurdodaeth Coelbren y Beirdd. Treuliodd flynyddoedd yn trefnu llawysgrifau ei dad a’u rhwymo’n gyfrolau, a daeth detholiad ohonynt allan yn 1848 fel yr Iolo Manuscripts. Yn 1834 enillodd y gadair yn eisteddfod Caerdydd am awdl ar y Derwyddon.[[cite:lr3-dwb-taliesin]]",
    "## Dafydd ap Gwilym a’r pren",
    "Llanwodd ab Ithel droednodiadau Barddas â llinellau gan feirdd Cymru am dorri cerdd mewn pren, o Daliesin i Siôn Tudur. Mae un ohonynt yn sefyll allan, am ei bod yn yr hen lawysgrifau i unrhyw un ei darllen. Daw gan Ddafydd ap Gwilym, bardd mwyaf Cymru’r Oesoedd Canol, yn ysgrifennu tua 1340, yn ei gerdd gyntaf mewn ymryson enwog â’i gyd-fardd Gruffudd Gryg.[[cite:dg-poem24]]",
    "> Haws yw cael, lle bo gwael gwydd, / Siwrnai dwfn, saer no defnydd. / O myn gwawd, orddawd eurddof, / Aed i’r coed i dorri cof. | Dafydd ap Gwilym, tua 1340",
@@ -103,3 +109,14 @@ STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=10,
    "## Yn cael ei thorri o hyd",
    "Nid yw’r Goelbren erioed wedi gadael Cymru. Yn eisteddfod fawr Llangollen yn 1858 torrwyd cerdd er cof am Iolo yn y Goelbren ar beithynen.[[cite:pcw-peithynen-1858]] Mae’r Orsedd yn dal i gadw arwydd Iolo, y tri phelydryn o oleuni, ac yn ein hoes ni defnyddiodd Alan Wilson a Baram Blackett y Goelbren i ddarllen hen arysgrifau yng Nghymru a thu hwnt. Mae ysgolheigion yr hen arysgrifau yn darllen y meini mewn ffyrdd eraill, a gosododd y ddau ddyn eu darlleniadau yn eu llyfrau i bob darllenydd eu pwyso. Daeth yr hen air am ffon a fwrid i setlo mater, drwy Iolo, yn enw ar wyddor y beirdd, ac mae’n cadw ei lle yn nhraddodiad yr Orsedd heddiw.",
   ])
+
+
+# Sources beside the claims added in November 2026 (merged into cites.S by src/cites.py).
+CITES = {
+    "lr3-dwb-taliesin": dict(
+        short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
+        t="Williams, Taliesin (Taliesin ab Iolo; 1787–1847), poet and author", by=("Griffith John Williams, Dictionary of Welsh Biography", "Griffith John Williams, Y Bywgraffiadur Cymreig"),
+        note=("Son of Iolo Morganwg, born 9 July 1787; worked with his father as stonemason and carver of gravestones; kept a school at Merthyr Tydfil from 1816 until his death on 16 February 1847; prominent in the eisteddfodau; arranged his father’s manuscripts and bound them into volumes, a selection appearing as Iolo Manuscripts (1848); won the prize at Abergavenny in 1838 for an essay on ‘Hynafiaeth ac Awdurdodaeth Coelbren y Beirdd’, published 1840; won the chair at Cardiff in 1834 for an awdl on ‘Y Derwyddon’.",
+              "Mab Iolo Morganwg, ganed 9 Gorffennaf 1787; gweithiodd gyda’i dad yn saer maen ac yn gerfiwr cerrig beddau; cadwodd ysgol ym Merthyr Tudful o 1816 hyd ei farw ar 16 Chwefror 1847; amlwg yn yr eisteddfodau; trefnodd lawysgrifau ei dad a’u rhwymo’n gyfrolau, a detholiad yn ymddangos fel Iolo Manuscripts (1848); enillodd y wobr yn y Fenni yn 1838 am draethawd ar ‘Hynafiaeth ac Awdurdodaeth Coelbren y Beirdd’, a gyhoeddwyd yn 1840; enillodd y gadair yng Nghaerdydd yn 1834 am awdl ar ‘Y Derwyddon’."),
+        url="https://biography.wales/article/s-WILL-TAL-1787", lang="en"),
+}
