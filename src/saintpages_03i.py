@@ -44,7 +44,7 @@ PEOPLE = [
 
 LONG = {
     "edeyrn": dict(en=[
-        "Edeyrn was a saint of the south-east, the founder of the church of Llanedeyrn on the banks of the river Rhymni, a few miles from Cardiff. Welsh tradition makes him a son of Gwrtheyrn Gwrtheneu, the over-king of the Britons, and gives him a great community of three hundred members at Llanedeyrn, where he lies buried. Brittany honours him too, as Saint Edern, who is shown riding on a stag.[[cite:sp-edeyrn-lbs]]",
+        "Edeyrn was a saint of the south-east (Gwent and Morgannwg), the founder of the church of Llanedeyrn on the banks of the river Rhymni, a few miles from Cardiff. Welsh tradition makes him a son of Gwrtheyrn Gwrtheneu, the over-king of the Britons, and gives him a great community of three hundred members at Llanedeyrn, where he lies buried. Brittany honours him too, as Saint Edern, who is shown riding on a stag.[[cite:sp-edeyrn-lbs]]",
         "|| Father | Gwrtheyrn Gwrtheneu, in Welsh tradition",
         "|| Feast day | 11 November in the Welsh calendars; 23 November at Llanedeyrn",
         "|| Church in Wales | Llanedeyrn, on the Rhymni near Cardiff",
@@ -52,7 +52,7 @@ LONG = {
         "|| Name | Old Welsh Outegirn, later Eutigern",
         "## His name",
         "His name is the Old Welsh Outegirn, which became Eutigern. It is a different name from Edern, the Latin Aeternus, which is the name of the saint of Bodedern in Môn and of Edern in Llŷn, a grandson of Maelgwn Gwynedd. The two are easily mixed up, because Edern is often written Edeyrn in later Welsh.[[cite:sp-edeyrn-lbs,sp-edeyrn-edern]]",
-        "The same name appears in the old records of the south-east. Eutegyrn the lector is a witness in the cartulary of Llancarfan, and Eutigirn was abbot of Docunni, Llandough, in the time of Bishop Euddogwy. In the Book of Llandaf his church is spelt Lanedern.[[cite:sp-edeyrn-lbs]]",
+        "The same name appears in the old records of the south-east (Gwent and Morgannwg). Eutegyrn the lector is a witness in the cartulary of Llancarfan, and Eutigirn was abbot of Docunni, Llandough, in the time of Bishop Euddogwy. In the Book of Llandaf his church is spelt Lanedern.[[cite:sp-edeyrn-lbs]]",
         "## The community at Llanedeyrn",
         "The Welsh tradition gathered in the Iolo manuscripts makes Edeyrn a saint of the congregation of Cadog, who founded a cor, a religious community, at Llanedeyrn that had three hundred members. Another passage names the place Llaneurdeyrn in Glamorgan, where Eurdeyrn was the head, with a thousand saints. The same tradition holds that Edeyrn lies buried at Llanedeyrn, and that his cor stood until the time of Cadwaladr Fendigaid, when the Saxons pulled it down.[[cite:sp-edeyrn-lbs]]",
         "## The son whom Garmon taught",
@@ -74,7 +74,7 @@ LONG = {
         "|| Enw | Hen Gymraeg Outegirn, yn ddiweddarach Eutigern",
         "## Ei enw",
         "Ei enw yw’r Hen Gymraeg Outegirn, a aeth yn Eutigern. Mae’n enw gwahanol i Edern, y Lladin Aeternus, sef enw sant Bodedern ym Môn ac Edern yn Llŷn, ŵyr i Faelgwn Gwynedd. Mae’n hawdd cymysgu’r ddau, oherwydd mai Edeyrn yw’r ffurf a ysgrifennir yn aml am Edern mewn Cymraeg diweddarach.[[cite:sp-edeyrn-lbs,sp-edeyrn-edern]]",
-        "Mae’r un enw i’w weld yn hen gofnodion y de-ddwyrain. Mae Eutegyrn y darllenydd yn dyst yng nghartwlari Llancarfan, ac Eutigirn oedd abad Docunni, Llandochau, yn amser yr Esgob Euddogwy. Yn Llyfr Llandaf sillafir ei eglwys yn Lanedern.[[cite:sp-edeyrn-lbs]]",
+        "Mae’r un enw i’w weld yn hen gofnodion y de-ddwyrain (Gwent a Morgannwg). Mae Eutegyrn y darllenydd yn dyst yng nghartwlari Llancarfan, ac Eutigirn oedd abad Docunni, Llandochau, yn amser yr Esgob Euddogwy. Yn Llyfr Llandaf sillafir ei eglwys yn Lanedern.[[cite:sp-edeyrn-lbs]]",
         "## Y gymuned yn Llanedeyrn",
         "Mae’r traddodiad Cymreig a gasglwyd yn llawysgrifau Iolo yn gwneud Edeyrn yn sant o gynulleidfa Cadog, a sefydlodd gôr, cymuned grefyddol, yn Llanedeyrn a chanddi dri chant o aelodau. Mae darn arall yn enwi’r lle yn Llaneurdeyrn ym Morgannwg, lle’r oedd Eurdeyrn yn ben, gyda mil o saint. Yn ôl yr un traddodiad mae Edeyrn wedi’i gladdu yn Llanedeyrn, a safodd ei gôr hyd amser Cadwaladr Fendigaid, pan dynnwyd ef i lawr gan y Saeson.[[cite:sp-edeyrn-lbs]]",
         "## Y mab a ddysgodd Garmon",

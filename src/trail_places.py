@@ -89,7 +89,7 @@ LONG = {
    "## A Welsh way of life",
    "The slate villages were deeply Welsh. In the caban, the hut where they ate their midday meal, the quarrymen held debates, eisteddfodau and readings, and many were poets, singers and scholars. The chapels, choirs and brass bands of the slate country were famous across Wales. In 1900 the men of Penrhyn began a stand for their rights that lasted three years, one of the longest disputes in the history of British industry.",
    "Dinorwig quarry closed in 1969. Its workshops at Gilfach Ddu are now the National Slate Museum, where you can see the great water wheel and watch slate being split by hand. Deep inside the mountain is the Dinorwig power station, Electric Mountain."],
-  ["Mae tirwedd llechi gogledd-orllewin Cymru’n ymestyn o chwareli’r Penrhyn ym Methesda a Dinorwig yn Llanberis i fwyngloddiau mawr Blaenau Ffestiniog a dyffrynnoedd Nantlle ac Ogwen. Yn 2021 fe’i henwyd yn Safle Treftadaeth y Byd gan UNESCO: Tirwedd Llechi Gogledd-orllewin Cymru.",
+  ["Mae tirwedd llechi gogledd-orllewin Cymru (Gwynedd)’n ymestyn o chwareli’r Penrhyn ym Methesda a Dinorwig yn Llanberis i fwyngloddiau mawr Blaenau Ffestiniog a dyffrynnoedd Nantlle ac Ogwen. Yn 2021 fe’i henwyd yn Safle Treftadaeth y Byd gan UNESCO: Tirwedd Llechi Gogledd-orllewin Cymru.",
    "## Y chwarel ar y mynydd",
    "Mae chwarel Dinorwig yn dringo ochr Elidir Fawr uwchben Llyn Padarn, ponc uwchben ponc, fel grisiau wedi’u torri yn y mynydd. Fe’i gweithiwyd o ddiwedd y ddeunawfed ganrif gan deulu Assheton Smith, ac ar ei hanterth cyflogai tua 3,000 o ddynion, gan ei gwneud yn un o chwareli llechi mwyaf y byd. Roedd chwarel y Penrhyn ym Methesda yr un mor fawr.",
    "## Toi’r byd",

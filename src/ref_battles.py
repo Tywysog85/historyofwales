@@ -226,7 +226,7 @@ BATTLES += [
  B("silures52", "The Silures defeat a legion", "Y Silwriaid yn trechu lleng", 52, "c. AD 52", "tua 52 OC", None, "roman",
    "The Silures against the legion of Manlius Valens", "Y Silwriaid yn erbyn lleng Manlius Valens",
    "After Caradog was taken, the Silures of the south-east fought on. Tacitus tells how they beat a whole legion in the field, and how the Roman governor Ostorius died worn out by the war against them.",
-   "Wedi i Garadog gael ei ddal, ymladdodd Silwriaid y de-ddwyrain ymlaen. Mae Tacitus yn adrodd sut y trechasant leng gyfan mewn brwydr, a sut y bu farw’r llywodraethwr Rhufeinig Ostorius wedi’i lethu gan y rhyfel yn eu herbyn.",
+   "Wedi i Garadog gael ei ddal, ymladdodd Silwriaid y de-ddwyrain (Gwent a Morgannwg) ymlaen. Mae Tacitus yn adrodd sut y trechasant leng gyfan mewn brwydr, a sut y bu farw’r llywodraethwr Rhufeinig Ostorius wedi’i lethu gan y rhyfel yn eu herbyn.",
    ["a-z.html#az-silures", "era-roman.html"]),
  B("mon77", "Agricola and Môn", "Agricola a Môn", 77, "AD 77", "77 OC", (53.24, -4.15), "roman",
    "The Ordovices and the people of Môn against Agricola", "Yr Ordofigiaid a phobl Môn yn erbyn Agricola",

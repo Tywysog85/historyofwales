@@ -137,6 +137,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Top bar labels longer than 16 letters get `li.two` and fold onto two lines (`src/v6.css`); check 1120, 1280 and 1600 px in both languages, since the bar row is about 1185 px at most.
 - Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
 
+## Naming the Welsh region for compass areas (23 Nov 2026)
+- Bare "south-east Wales" / "de-ddwyrain Cymru" gets the region in brackets: south-east (Gwent and Morgannwg), south-west (Dyfed; Dyfed and Morgannwg round Swansea), north-west (Gwynedd), north-east (Clwyd).
+- Sweep with a script: match the phrase, skip it if a region name is within 250 characters, and skip URLs, `t=` titles, book titles and official names (UNESCO "Tirwedd Llechi Gogledd-orllewin Cymru"). "The south-east" alone needs a hand-picked list (often Britain or a castle corner).
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

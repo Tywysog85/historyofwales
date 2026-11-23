@@ -282,7 +282,7 @@ PAGES["red-diarhebion"] = _page([
     "It opens with ‘A vo da gan Duw, ys dir’, what God wills is sure, and runs through the letters to its last sayings and an ‘et cetera’. After it comes a note on where the proverbs came from: they are ‘the sayings of Hen Gyrys of Iâl, who was called Bach Budugre, and of Cato the wise, and Gwydfarch the wise’.[[cite:wt-rep-red]]",
     "‘And the old nobles spoke these proverbs from wisdom, so that they would be kept after them, to give teaching to whoever wished for it; for the gathering of many words, the sense of wise counsel, is shown in brief to whoever understands it in the proverbs.’",
     "## The second collection",
-    "A second, longer list fills columns 1057 to 1083, again in order of the alphabet and with the same words about Hen Gyrys of Iâl. Hen Gyrys was remembered as the father of Welsh proverbs, a wise man of Iâl in north-east Wales.[[cite:wt-rep-red]]",
+    "A second, longer list fills columns 1057 to 1083, again in order of the alphabet and with the same words about Hen Gyrys of Iâl. Hen Gyrys was remembered as the father of Welsh proverbs, a wise man of Iâl in north-east Wales (Clwyd).[[cite:wt-rep-red]]",
     _READ[0],
 ], [
     "|| Cedwir yn | Llyfr Coch Hergest, colofnau 960–975 a 1057–1083",
