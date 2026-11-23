@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Raglan and Rhuddlan castles, in full", "Cestyll Rhaglan a Rhuddlan, yn llawn",
+     "Ten more ten-minute pages: Raglan, the great Welsh house of Gwent, with William ap Thomas, the Blue Knight of Gwent, William Herbert, the first Welsh-born earl, the Marquess of Worcester and the siege of 1646; and Rhuddlan on the Clwyd, with the battle of Morfa Rhuddlan in AD 796, Gruffudd ap Llywelyn’s court and Harold’s war of 1063, Owain Gwynedd’s siege of 1167 and the Statute of Rhuddlan.",
+     "Deg tudalen deng munud arall: Rhaglan, plasty mawr Cymreig Gwent, gyda Wiliam ap Tomas, y Marchog Glas o Went, Wiliam Herbert, yr iarll cyntaf a aned yng Nghymru, Ardalydd Caerwrangon a gwarchae 1646; a Rhuddlan ar lan Clwyd, gyda brwydr Morfa Rhuddlan yn 796 OC, llys Gruffudd ap Llywelyn a rhyfel Harold yn 1063, gwarchae Owain Gwynedd yn 1167 a Statud Rhuddlan.",
+     "place-rhaglan.html"),
     ("2026-11-23", "Kidwelly and Carreg Cennen castles, in full", "Cestyll Cydweli a Charreg Cennen, yn llawn",
      "Eight more ten-minute pages: Kidwelly, with Gwenllian ferch Gruffudd, the battle of Maes Gwenllian in 1136, the great Welsh revolt of 1136 and 1137, and Owain Glyndŵr’s attacks of 1403; and Carreg Cennen on its crag, with Rhys Gryg, prince of Deheubarth, and Glyndŵr’s siege of 1403 told from the keeper’s own letter.",
      "Wyth tudalen deng munud arall: Cydweli, gyda Gwenllian ferch Gruffudd, brwydr Maes Gwenllian yn 1136, gwrthryfel mawr y Cymry yn 1136 a 1137, ac ymosodiadau Owain Glyndŵr yn 1403; a Charreg Cennen ar ei chraig, gyda Rhys Gryg, tywysog Deheubarth, a gwarchae Glyndŵr yn 1403 wedi’i adrodd o lythyr y ceidwad ei hun.",
