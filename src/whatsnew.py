@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Wales beat the All Blacks, 2026", "Cymru’n curo’r Crysau Duon, 2026",
+     "A new page on the afternoon of 14 November 2026, when Wales beat New Zealand 35–28 at the Principality Stadium with five tries, their first win over the All Blacks for seventy-three years; and the 1953 page now has its own title and the right ground, Cardiff Arms Park.",
+     "Tudalen newydd ar brynhawn 14 Tachwedd 2026, pan gurodd Cymru Seland Newydd 35–28 yn Stadiwm Principality gyda phum cais, eu buddugoliaeth gyntaf dros y Crysau Duon ers saith deg tair blynedd; ac mae gan dudalen 1953 ei theitl ei hun bellach a’r maes cywir, Parc yr Arfau.",
+     "event-wales-beat-the-all-blacks-2026.html"),
     ("2026-11-20", "Iron at Llyn Fawr and the coming from Troy", "Haearn yn Llyn Fawr a’r dyfodiad o Gaerdroea",
      "A new part of the long read on where the first Britons came from: the Llyn Fawr hoard from the Rhondda, with some of the first iron in Britain, made about 675 BC; Alan Wilson and Baram Blackett’s dating of Troy to about 650 BC; and how the new metal and skills fit a smaller company of incomers from Troy.",
      "Rhan newydd o’r erthygl ar o ble y daeth y Brythoniaid cyntaf: celc Llyn Fawr o’r Rhondda, gyda pheth o’r haearn cyntaf ym Mhrydain, a wnaed tua 675 CC; dyddiad Alan Wilson a Baram Blackett i Gaerdroea, tua 650 CC; a sut mae’r metel a’r crefftau newydd yn cyd-fynd â chwmni llai o newydd-ddyfodiaid o Gaerdroea.",

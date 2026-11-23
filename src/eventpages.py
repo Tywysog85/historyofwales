@@ -31,6 +31,17 @@ def _slugify(s):
 # An event whose title was changed keeps its old page name, so links from outside still work.
 KEEP_SLUG = {"The great copper lode at Parys": "copper-at-parys-mountain-1768"}
 
+# A ground or building that has no place page of its own: shown under "Where it happened", with the towns, castles and
+# map around it (Ifan, 21 November 2026: the 1953 win was at Cardiff Arms Park, not the Principality Stadium).
+ARMS_PARK = ("Cardiff Arms Park", "Parc yr Arfau, Caerdydd", 51.4794, -3.1846,
+             "The old ground on the bank of the Taff in the heart of Cardiff, home of Welsh rugby from the 1880s until the national stadium was built beside it in 1999.",
+             "Yr hen faes ar lan afon Taf yng nghanol Caerdydd, cartref rygbi Cymru o’r 1880au nes codi’r stadiwm cenedlaethol wrth ei ochr yn 1999.")
+VENUE = {"Wales beat the All Blacks": ARMS_PARK, "Wales beat the All Blacks, 1953": ARMS_PARK}
+
+# Events that belong together: each page links to the others (Ifan, 21 November 2026: Wales's wins over the All Blacks).
+SET_OF = [("Wales’s wins over the All Blacks", "Buddugoliaethau Cymru dros y Crysau Duon",
+           ["Wales beat the All Blacks", "Wales beat the All Blacks, 1953", "Wales beat the All Blacks, 2026"])]
+
 
 def _make_slugs():
     seen, out = set(), []
@@ -174,6 +185,10 @@ def event_page(i, ev):
     if place:  # the place, then the towns, castles and battles around it (Ifan, 17 Nov 2026: join places up)
         main += section(f'<div class="era-places">{g["place_tile"](place)}</div>' + TOWNP.around(place["lat"], place["lon"], place, f"map.html#lle-{place['id']}"),
                         "Where it happened", "Lle digwyddodd")
+    elif ev[5] in VENUE:
+        v = VENUE[ev[5]]
+        main += section(f'<div class="venue"><p><b>{bi(v[0], v[1])}</b> {bi(v[4], v[5])}</p></div>' + TOWNP.around(v[2], v[3], None, "map.html"),
+                        "Where it happened", "Lle digwyddodd")
     else:
         towns = TOWNP.named_towns(ev[5] + " " + ev[7])
         if towns:
@@ -185,6 +200,11 @@ def event_page(i, ev):
     if rel:
         main += section(_link_list(rel), "Battles and documents of the time", "Brwydrau a dogfennau’r cyfnod")
 
+    for set_en, set_cy, titles in SET_OF:
+        if ev[5] in titles:
+            others = [(j, x) for j, x in enumerate(D.EVENTS) if x[5] in titles and x[5] != ev[5]]
+            main += section(_link_list([(href(x), x[5], x[6], x[7], x[8]) for j, x in others]), set_en, set_cy)
+
     # just before and just after, on the timeline
     near = D.EVENTS[max(0, i - 2):i] + D.EVENTS[i + 1:i + 3]
     main += section(f'<ol class="era-events">{"".join(g["event_li"](x) for x in near)}</ol>', "Before and after", "Cyn ac wedyn")
@@ -193,11 +213,12 @@ def event_page(i, ev):
     main += section(f'<div class="pager">{pager}</div>')
 
     yr = g["year_label"](ev)
-    title = f"{ev[5]} ({yr}) · History of Wales"
+    head = ev[5] if yr in ev[5] else f"{ev[5]} ({yr})"   # "Wales beat the All Blacks, 1953" already has its year
+    title = f"{head} · History of Wales"
     desc = ev[7] if not more else ev[7] + " " + more[0][0]
     if long:
         desc = ev[7] + " " + next(a for a in long["en"] if not a.startswith(("## ", "!! ", "> ", "|| ")))
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": f"{ev[5]} ({yr})", "alternativeHeadline": ev[6], "description": ev[7],
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": head, "alternativeHeadline": ev[6], "description": ev[7],
           "inLanguage": ["en", "cy"], "about": {"@type": "Thing", "name": ev[5]}}
     if ev[11]:
         ld["about"]["sameAs"] = g["WIKI"] + ev[11]

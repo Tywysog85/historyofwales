@@ -477,7 +477,7 @@ LONG["The Abbey Works"] = dict(
     refs=[JOHNES, ENCYC],
 )
 
-LONG["Wales beat the All Blacks again"] = dict(
+LONG["Wales beat the All Blacks, 1953"] = dict(
     top="jones",
     figs={
         'jones': fig('Kenneth Jeffrey Jones 1950.jpg', 'Crown Studios, Wellington', PD, 'Ken Jones of Blaenavon, photographed on the 1950 Lions tour', 'Ken Jones o Flaenafon, wedi’i dynnu ar daith y Llewod yn 1950', 2893, 3905),
