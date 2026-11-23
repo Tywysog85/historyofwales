@@ -64,7 +64,6 @@ ADD["Statute of Rhuddlan"] = dict(en=[
     "Ymhell wedi i Ddeddfau’r 1530au gymryd ei lle, diddymwyd y Statud yn ffurfiol gan Ddeddf Diwygio Cyfraith Statud 1887.[[cite:g19-bowen-statute,g19-slra-1887]] Saif y castell lle y’i cyhoeddwyd wrth afon Clwyd, a pharodd Edward ddargyfeirio’r afon am fwy na dwy filltir fel y gallai llongau ei gyrraedd ar hyd sianel ddofn.[[cite:g19-cadw-rhuddlan-2017]]",
 ])
 
-
 ADD["Madog ap Llywelyn’s revolt"] = dict(en=[
     "## His father’s son",
     "Madog was the son of Llywelyn ap Maredudd, the last lord of Meirionnydd, who died in 1263. After 1282 Madog came home to Wales and was given lands in Anglesey.[[cite:pg-madog-dwb]]",
@@ -327,42 +326,6 @@ ADD["Green and white at Crécy"] = dict(en=[
     "Gwnaeth y Tywysog Du Gricieth yn fwrdeistref rydd, gyda chwnstabl y castell yn faer arni, a rhoddodd siarter newydd â breintiau ychwanegol i fwrdeisiaid y Fflint.[[cite:g19-lewis-criccieth,g19-lewis-flint]]",
 ])
 
-ADD["The Black Death"] = dict(en=[
-    "## The Great Pestilence",
-    "The Black Death swept through Wales in 1348 and 1349. The chronicler Geoffrey le Baker wrote that it ‘laid waste the Welsh as well as the English’, and the Welsh poet Ieuan Gethin, who died in the spring of 1349, saw death coming ‘like black smoke, a plague which cuts off the young’.[[cite:gl-carlin]] At Haverfordwest it brought a great loss of people and a decline in the town’s fortunes.[[cite:g19-coflein-tintern,g19-hwtc-1349]]",
-    "## The abbeys",
-    "The abbeys suffered with everyone else. At Margam the plague cut down the community of monks. At Tintern, where it took monks and local people alike, the granges had been farmed by the abbey’s own lay brothers, but now the land had to be let to tenants.[[cite:g19-margam-chronology,g19-coflein-tintern]]",
-    "## Did Wales escape?",
-    "It was long thought that Wales had largely escaped, because of its ‘isolated position and mountainous character’. In 1920 the historian William Rees traced the course of the disease through the records of the lordships. Before his study, he wrote, no considered attempt had been made to follow it within Wales.[[cite:k5-rees-1920]]",
-    "## Mills and empty farms",
-    "At Whittington, at Michaelmas 1349, two watermills were worth less because ‘the tenants are dead in the present pestilence’. In the commote of Malltraeth in Anglesey, rents were lost because lands were ‘in the lord’s hands for lack of tenants’.[[cite:k5-rees-1920]]",
-    "## The summer of 1349 at Ruthin",
-    "At Ruthin between a quarter and a third of the people of the town died in that summer of 1349. Most of the dead were aged between 10 and 35, while the very young and the very old were largely spared. The town took almost until the seventeenth century to recover.[[cite:k5-ruthin-1994]]",
-    "## The second pestilence",
-    "The plague came back, and at Ruthin a tenant is recorded as having ‘died in Secunda Pestilencia’, the second pestilence.[[cite:k5-rees-1920]]",
-    "## A poet’s grave",
-    "Tradition holds that Dafydd ap Gwilym, ‘supreme master of the Welsh language’, lies under a yew in the churchyard at Strata Florida, and a memorial to him stands in the north transept.[[cite:g06-cadw-strata,dg-dwb-parry]] The abbey’s richly carved west doorway still stands too.[[cite:g06-cadw-strata]]",
-    "## A changed world",
-    "With so many dead, the old way of working the land was gone: lords found their lands in their own hands for lack of tenants, and the abbeys let out the granges their lay brothers had farmed.[[cite:k5-rees-1920,g19-coflein-tintern]] By the time Margam was dissolved in 1536, only nine monks remained there.[[cite:g19-margam-chronology]]",
-], cy=[
-    "## Yr Haint Mawr",
-    "Ysgubodd y Pla Du drwy Gymru yn 1348 a 1349. Ysgrifennodd y croniclydd Geoffrey le Baker iddo ddifa’r Cymry yn ogystal â’r Saeson, a gwelodd y bardd Ieuan Gethin, a fu farw yng ngwanwyn 1349, angau’n dod yn ein plith ‘fel mwg du’, pla sy’n torri’r ifanc i lawr.[[cite:gl-carlin]] Yn Hwlffordd daeth â cholled fawr o bobl a dirywiad yn ffawd y dref.[[cite:g19-coflein-tintern,g19-hwtc-1349]]",
-    "## Yr abatai",
-    "Dioddefodd yr abatai gyda phawb arall. Ym Margam torrodd y pla gymuned y mynachod i lawr. Yn Nhyndyrn, lle cymerodd fynachod a phobl leol fel ei gilydd, roedd brodyr lleyg yr abaty ei hun wedi ffermio’r maenorydd, ond yn awr bu’n rhaid gosod y tir i denantiaid.[[cite:g19-margam-chronology,g19-coflein-tintern]]",
-    "## A ddihangodd Cymru?",
-    "Am amser hir credid i Gymru ddianc i raddau helaeth, oherwydd ei ‘safle anghysbell a’i natur fynyddig’. Yn 1920 olrheiniodd yr hanesydd William Rees hynt yr haint drwy gofnodion yr arglwyddiaethau. Cyn ei astudiaeth ef, meddai, ni wnaed ymgais ystyriol i’w dilyn o fewn Cymru.[[cite:k5-rees-1920]]",
-    "## Melinau a ffermydd gwag",
-    "Yn Whittington, ar Ŵyl Fihangel 1349, roedd dwy felin ddŵr yn werth llai am fod ‘y tenantiaid wedi marw yn y pla presennol’. Yng nghwmwd Malltraeth ym Môn collwyd rhenti am fod tiroedd ‘yn nwylo’r arglwydd am fod tenantiaid yn eisiau’.[[cite:k5-rees-1920]]",
-    "## Haf 1349 yn Rhuthun",
-    "Yn Rhuthun bu farw rhwng chwarter a thraean o bobl y dref yn ystod haf 1349. Roedd y rhan fwyaf o’r meirw rhwng 10 a 35 oed, a’r rhai ifanc iawn a’r hen iawn wedi’u harbed i raddau helaeth. Cymerodd y dref bron hyd yr ail ganrif ar bymtheg i adfer.[[cite:k5-ruthin-1994]]",
-    "## Yr ail haint",
-    "Daeth y pla yn ôl, ac yn Rhuthun cofnodir i denant ‘farw yn Secunda Pestilencia’, yr ail haint.[[cite:k5-rees-1920]]",
-    "## Bedd bardd",
-    "Yn ôl traddodiad gorwedd Dafydd ap Gwilym, ‘meistr pennaf yr iaith Gymraeg’, dan ywen ym mynwent Ystrad Fflur, a saif cofeb iddo yn y transept gogleddol.[[cite:g06-cadw-strata,dg-dwb-parry]] Mae drws gorllewinol cerfiedig cyfoethog yr abaty yn dal i sefyll hefyd.[[cite:g06-cadw-strata]]",
-    "## Byd newydd",
-    "Gyda chynifer wedi marw, darfu’r hen ffordd o weithio’r tir: cafodd arglwyddi eu tiroedd yn eu dwylo eu hunain o eisiau tenantiaid, a gosododd yr abatai’r maenorydd a ffermiwyd gan eu brodyr lleyg.[[cite:k5-rees-1920,g19-coflein-tintern]] Erbyn diddymu Margam yn 1536, dim ond naw mynach oedd ar ôl yno.[[cite:g19-margam-chronology]]",
-])
-
 ADD["The White Book of Rhydderch"] = dict(en=[
     "## Why ‘white’",
     "The book bears the name of its patron, Rhydderch, and was known by the late sixteenth century, probably earlier, as Llyfr Gwyn Rhydderch. It is a precious manuscript, and as well as prose it keeps some early Welsh poetry and traditional triads. It was most likely written for him by the scribes of Strata Florida, around the middle of the fourteenth century.[[cite:g19-dwb-rhydderch,nlw-white]]",
@@ -586,42 +549,6 @@ CITES["k5-wjec"] = src("WJEC", "CBAC", "Owain Glyndŵr’s reign as Prince of Wa
     "At Harlech the royal court was impressive, with feasts and tournaments; in July 1403 Henry Hotspur raised an army to ally with Owain against the king; in November 1403 a French fleet joined Owain at Caernarfon.",
     "Yn Harlech roedd y llys brenhinol yn drawiadol, gyda gwleddoedd a thwrnameintiau; ym mis Gorffennaf 1403 cododd Henry Hotspur fyddin i ymuno ag Owain yn erbyn y brenin; ym mis Tachwedd 1403 ymunodd llynges Ffrengig ag Owain yng Nghaernarfon.",
     url="https://resource.download.wjec.co.uk/vtc/2023-24/mfw/mfw23-24_8-9/pdf/en/owain-glyndwrs-reign-as-prince-of-wales.pdf")
-
-ADD["Owain writes to Scotland and Ireland"] = dict(en=[
-    "## A dangerous mood",
-    "On 21 February 1401 the English Parliament reported that the Welsh were ‘in a dangerous mood’. In August Owain probably attacked Abbey Cwm Hir, and then New Radnor, Montgomery and Welshpool. In October, in answer to his victory at Hyddgen, Henry IV came with his troops on a royal expedition to the abbey of Strata Florida, and on 2 November there was fighting at Twthill, by Caernarfon.[[cite:k5-ogs-1401]]",
-    "## Laws against the Welsh",
-    "The English Parliament answered the rising with harsh laws. Under those of 1401 no Welshman could buy land in England or in the English boroughs of Wales, or be made a burgess. In 1402 more followed: no Welshman was to bear arms in towns, markets or churches, hold a castle, or serve as justice, sheriff, constable or any other officer in Wales, and the Welsh were not to gather together to take counsel. No Welshman was to live in a walled town, and an English burgess who married a Welshwoman lost his rights in the town. The castles were to be held by ‘brave English persons’, not by men of ‘mixed blood’, and the Welsh could buy and sell goods only in the market towns.[[cite:k5-ogs-penal]]",
-    "## No rhymers or minstrels",
-    "One law of 1402 turned even on the poets. ‘No wasters, rhymers, minstrels or vagabonds should be tolerated in Wales’, it said, for they were ‘a cause of the present insurrection’.[[cite:k5-ogs-penal]]",
-    "## Owain’s envoy",
-    "In 1401 Owain sent Dafydd ab Ifan Goch as his envoy to the king of Scots, to speak for Wales at the Scottish court.[[cite:k5-ogs-statesman]]",
-    "## ‘Lord and cousin’",
-    "Owain wrote in French to the king of Scots as his ‘lord and cousin’, for both their lines came down from Brutus, and asked him for men-at-arms. To the lords of Ireland he wrote in Latin, as their kinsman. The messengers were caught in Ireland and beheaded.[[cite:g19-usk-owain]]",
-    "## The chronicler who joined Owain",
-    "Adam of Usk, who copied Owain’s letters into his chronicle, later joined Owain’s followers himself. Henry IV pardoned him in 1411.[[cite:k5-usk-thompson]]",
-    "## A comet in the sky",
-    "On 21 February 1402 a comet appeared, and it stayed in the sky until 10 April. It was taken as an important omen for Owain.[[cite:k5-ogs-1402]] The bards of Wales, led by Iolo Goch, hailed it, and Welshmen saw its tail curl into the shape of a dragon.[[cite:g19-bradley-pilleth]]",
-    "## Help from the sea",
-    "As news of the rising spread, help began to reach Owain from over the sea. By the end of 1403 French companies were landing in Carmarthen, and a few hundred Bretons joined him after an attempt on Caernarfon.[[cite:g19-bradley-french]] In 1405 a great French force sailed from Brest to join him.[[cite:k5-ogs-statesman]]",
-], cy=[
-    "## Hwyliau peryglus",
-    "Ar 21 Chwefror 1401 adroddodd Senedd Lloegr fod y Cymry ‘mewn hwyliau peryglus’. Ym mis Awst mae’n debyg i Owain ymosod ar Abaty Cwm-hir, ac yna ar Faesyfed, Trefaldwyn a’r Trallwng. Ym mis Hydref, mewn ateb i’w fuddugoliaeth yn Hyddgen, daeth Harri IV a’i filwyr ar daith frenhinol i abaty Ystrad Fflur, ac ar 2 Tachwedd bu ymladd yn Twthill, ger Caernarfon.[[cite:k5-ogs-1401]]",
-    "## Deddfau yn erbyn y Cymry",
-    "Atebodd Senedd Lloegr y gwrthryfel â deddfau llym. Dan rai 1401 ni allai’r un Cymro brynu tir yn Lloegr nac ym mwrdeistrefi Seisnig Cymru, na chael ei wneud yn fwrdais. Yn 1402 daeth rhagor: nid oedd yr un Cymro i ddwyn arfau mewn trefi, marchnadoedd nac eglwysi, dal castell, na bod yn ustus, siryf, cwnstabl nac unrhyw swyddog arall yng Nghymru, ac nid oedd y Cymry i ymgynnull i gymryd cyngor. Nid oedd yr un Cymro i fyw mewn tref gaerog, a chollai bwrdais Seisnig a briododd Gymraes ei hawliau yn y dref. Roedd y cestyll i’w dal gan ‘Saeson dewr’, nid gan wŷr o ‘waed cymysg’, a dim ond yn y trefi marchnad y gallai’r Cymry brynu a gwerthu nwyddau.[[cite:k5-ogs-penal]]",
-    "## Dim rhigymwyr na chlerwyr",
-    "Trodd un ddeddf yn 1402 hyd yn oed ar y beirdd. ‘Nid oes ofera, rhigymwyr, clerwyr na chrwydriaid i’w goddef yng Nghymru’, meddai, am eu bod yn ‘achos y gwrthryfel presennol’.[[cite:k5-ogs-penal]]",
-    "## Llysgennad Owain",
-    "Yn 1401 anfonodd Owain Ddafydd ab Ifan Goch yn llysgennad at frenin yr Alban, i siarad dros Gymru yn llys yr Alban.[[cite:k5-ogs-statesman]]",
-    "## ‘Arglwydd a chefnder’",
-    "Ysgrifennodd Owain yn Ffrangeg at frenin yr Alban fel ei ‘arglwydd a’i gefnder’, gan fod llinach y ddau’n disgyn o Brutus, a gofyn iddo am wŷr arfog. At arglwyddi Iwerddon ysgrifennodd yn Lladin, fel eu câr. Daliwyd y negeswyr yn Iwerddon a’u dienyddio.[[cite:g19-usk-owain]]",
-    "## Y croniclwr a ymunodd ag Owain",
-    "Ymunodd Adda o Frynbuga, a gopïodd lythyrau Owain i’w gronicl, â dilynwyr Owain ei hun yn ddiweddarach. Rhoddodd Harri IV bardwn iddo yn 1411.[[cite:k5-usk-thompson]]",
-    "## Seren gynffon yn yr awyr",
-    "Ar 21 Chwefror 1402 ymddangosodd seren gynffon, ac arhosodd yn yr awyr hyd 10 Ebrill. Fe’i cymerwyd yn arwydd pwysig i Owain.[[cite:k5-ogs-1402]] Croesawodd beirdd Cymru hi, dan arweiniad Iolo Goch, a gwelai’r Cymry ei chynffon yn cyrlio ar ffurf draig.[[cite:g19-bradley-pilleth]]",
-    "## Help o’r môr",
-    "Wrth i’r newydd am y gwrthryfel ledu, dechreuodd help gyrraedd Owain dros y môr. Erbyn diwedd 1403 roedd cwmnïau Ffrengig yn glanio yng Nghaerfyrddin, ac ymunodd ychydig gannoedd o Lydawyr ag ef wedi ymgais ar Gaernarfon.[[cite:g19-bradley-french]] Yn 1405 hwyliodd llu Ffrengig mawr o Brest i ymuno ag ef.[[cite:k5-ogs-statesman]]",
-])
 
 ADD["Victory at Hyddgen"] = dict(en=[
     "## The Welsh chronicle",

@@ -341,8 +341,11 @@ SITE = bi("History of Wales", "Hanes Cymru")
 
 
 def paras(en_list, cy_list, cls="story"):
-    return (f'<div class="{cls} l-en" lang="en">' + "".join(f"<p>{e(a)}</p>" for a in en_list) + "</div>"
-            f'<div class="{cls} l-cy" lang="cy">' + "".join(f"<p>{e(a)}</p>" for a in cy_list) + "</div>")
+    # "## Heading" lines become sub-headings (the long age write-ups, e.g. Glyndŵr's Wales in src/ages12.py)
+    def one(a):
+        return f"<h2>{e(a[3:])}</h2>" if a.startswith("## ") else f"<p>{e(a)}</p>"
+    return (f'<div class="{cls} l-en" lang="en">' + "".join(one(a) for a in en_list) + "</div>"
+            f'<div class="{cls} l-cy" lang="cy">' + "".join(one(a) for a in cy_list) + "</div>")
 
 
 def year_label(ev, cy=False):
@@ -1892,6 +1895,7 @@ a.chap { text-decoration: none; color: inherit }
 .sheet-h { font-size: 1.6rem }
 .bank { font-size: .95rem; line-height: 1.9 }
 .qs { width: 100%; border-collapse: collapse; min-width: 22rem }
+@media (max-width: 600px) { .sheet-print { padding: 1rem } .qs { min-width: 0 } }
 .qs th, .qs td { text-align: left; border-bottom: 1px solid var(--line); padding: .55rem .5rem; vertical-align: top }
 .qs th { font-family: var(--f-mono); font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-weight: 500 }
 .qs td:first-child { width: 2rem; color: var(--muted) } .qs td.blank { width: 6rem; border-bottom: 1px solid var(--muted) }

@@ -117,18 +117,6 @@ ADD["deheubarth"] = dict(en=[
     "Ei rheolwr mwyaf oedd Rhys ap Gruffudd, yr Arglwydd Rhys, a deyrnasodd o 1155 hyd 1197. Ailgododd Gastell Aberteifi mewn carreg, y castell carreg cyntaf a godwyd gan Gymro yn ôl y gred, ac roedd Carreg Cennen ar ei chlogwyn yn rhan o’i etifeddiaeth. Adeg Nadolig 1176 cynhaliodd yn Aberteifi ŵyl barddoniaeth a cherddoriaeth, a gyhoeddwyd flwyddyn ymlaen llaw, yr eisteddfod gyntaf a gofnodwyd, gyda dwy gadair yn wobrau, un i farddoniaeth ac un i gerddoriaeth. Sefydlodd Abaty Talyllychau, unig dŷ’r canoniaid Premonstratensaidd yng Nghymru, a Llanllŷr, tŷ i leianod Sistersaidd, a bu’n noddwr Hendy-gwyn a bron yn sylfaenydd Ystrad Fflur.[[cite:g07-dwb-rhys,g02-cardigancastle-history,g03-cadw-carregcennen,g07-bbc-1176,g04-bj-1171,g06-castlewales-talley,g04-lloyd-rhys]] Pan ddaeth yr Archesgob Baldwin i Faesyfed yn 1188 i bregethu’r Groesgad, cyfarfu Gerallt Gymro yno â ‘Rhys fab Gruffudd, tywysog y De’.[[cite:g04-gerald-radnor]] Mae’n gorwedd yn Eglwys Gadeiriol Tyddewi.[[cite:g07-dwb-rhys]]",
 ])
 
-ADD["dyfed"] = dict(en=[
-    "## Seven cantrefi",
-    "Dyfed was a land of seven cantrefi, the seven cantrefs that Pwyll rules from his chief court at Arberth in the First Branch of the Mabinogi.[[cite:g11-guest-pwyll]] They were Cemais, Pebidiog, Rhos, Penfro, Deugleddyf, Emlyn and Cantref Gwarthaf, from the rocky moors of Pebidiog to the sandy shores of Penfro, and they took in the whole of later Pembrokeshire and much of Carmarthenshire, between the sea, the Teifi and the Tywi. Dyfed had seven bishop-houses, among them St Ishmael’s in Rhos and Llandeulyddog within the old Roman walls of Carmarthen.[[cite:g81-lloyd1-dyfed]]",
-    "## Kings of two peoples",
-    "The royal pedigree of Dyfed, written down in the eighth century, runs back through Gwrthefyr and his father Aergol Lawhir to Triffyn, and an Irish tale, The Expulsion of the Déisi, names Triphun as the great-grandson of Eochaid Allmuir, who went over the sea to ‘Demed’. Some of its stones speak in two languages. The stone from Castelldwyran, on the border of Pembrokeshire and Carmarthenshire, honours the sixth-century king Vortiporius, Gwrthefyr, in Latin and in Ogham, and gives him the Roman title ‘protector’. The last of its old line of kings was Llywarch ap Hyfaidd, and his daughter Elen brought Dyfed to Hywel Dda.[[cite:g37-lloyd-vortipor,g64-wcd-gwerthefyr,g37-meyer-dessi,g43-lloyd-deisi,g50-lloyd1-cadell]]",
-], cy=[
-    "## Saith cantref",
-    "Gwlad saith cantref oedd Dyfed, y saith cantref y mae Pwyll yn eu rheoli o’i brif lys yn Arberth yng Nghainc Gyntaf y Mabinogi.[[cite:g11-guest-pwyll]] Y rhain oedd Cemais, Pebidiog, Rhos, Penfro, Deugleddyf, Emlyn a Chantref Gwarthaf, o rostiroedd creigiog Pebidiog i draethau tywodlyd Penfro, a chynhwysent Sir Benfro ddiweddarach i gyd a llawer o Sir Gaerfyrddin, rhwng y môr, Teifi a Thywi. Roedd gan Ddyfed saith esgobty, yn eu plith Llanisan yn Rhos a Llandeulyddog o fewn hen furiau Rhufeinig Caerfyrddin.[[cite:g81-lloyd1-dyfed]]",
-    "## Brenhinoedd dwy bobl",
-    "Mae ach frenhinol Dyfed, a ysgrifennwyd yn yr wythfed ganrif, yn mynd yn ôl drwy Wrthefyr a’i dad Aergol Lawhir at Driffyn, ac mae stori Wyddeleg, Alltudio’r Déisi, yn enwi Triphun yn or-ŵyr i Eochaid Allmuir, a aeth dros y môr i ‘Demed’. Mae rhai o’i cherrig yn llefaru mewn dwy iaith. Mae’r garreg o Gastelldwyran, ar y ffin rhwng Sir Benfro a Sir Gaerfyrddin, yn anrhydeddu’r brenin Vortiporius, Gwrthefyr, o’r chweched ganrif, yn Lladin ac mewn Ogam, ac yn rhoi iddo’r teitl Rhufeinig ‘amddiffynnydd’. Yr olaf o’i hen linach o frenhinoedd oedd Llywarch ap Hyfaidd, a daeth ei ferch Elen â Dyfed i Hywel Dda.[[cite:g37-lloyd-vortipor,g64-wcd-gwerthefyr,g37-meyer-dessi,g43-lloyd-deisi,g50-lloyd1-cadell]]",
-])
-
 ADD["ceredigion"] = dict(en=[
     "## Seisyllwg",
     "Seisyllwg was the old kingdom of Ceredigion joined with Ystrad Tywi, named after Seisyll, king of Ceredigion about 730. When it passed to Rhodri Mawr’s son Cadell, it became the inheritance of a new line that ruled in the south for many generations. Cadell died about 910, his sons Hywel and Clydog ruled it together, and when Clydog died in 920 Hywel joined it to Dyfed to make Deheubarth.[[cite:g10-lloyd-sea,g63-lloyd-morgannwg,g50-lloyd1-cadell,g82-dwb-hywel]]",
@@ -295,18 +283,6 @@ ADD["rheged"] = dict(en=[
     "Yn 2012 bu archaeolegwyr yn cloddio ar Trusty’s Hill, ger Gatehouse of Fleet yn Galloway, a chanfod bod ei gopa wedi’i gaerogi tua’r flwyddyn 600, gyda neuadd brenin a gweithdy aur, arian, efydd a haearn: sedd frenhinol Rheged yn ôl pob tebyg.[[cite:g45-guard-rheged,g45-oxbow-rheged]]",
 ])
 
-ADD["gododdin"] = dict(en=[
-    "## Traprain Law",
-    "On the hillfort of Traprain Law in East Lothian, beyond the edge of the Roman Empire, a great treasure was buried in the early fifth century: over 23 kilograms of hacksilver, the biggest hoard of chopped-up Roman silver found anywhere in the Roman world. It may have come north as diplomatic gifts or as pay for military service, and it is now in the care of National Museums Scotland.[[cite:fin3-nms-traprain]]",
-    "## Manaw and Catraeth",
-    "Manaw Gododdin lay near the Firth of Forth, on the northern border of the land of the Votadini, where Slamannan in Stirlingshire still keeps the name; from there, says the Historia Brittonum, Cunedda came to Gwynedd.[[cite:g81-lloyd1-manaw]] The Gododdin, the Votadinoi of Ptolemy, were the Britons around Edinburgh on the Forth. About the year 600 a war band of three hundred rode south from Din Eidyn to Catraeth, Catterick, and the poem Y Gododdin, given to Aneirin, honours them.[[cite:g05-dwb-aneirin-cy,g05-gtj-aneirin,g38-gododdin-w]]",
-], cy=[
-    "## Traprain Law",
-    "Ar fryngaer Traprain Law yn Nwyrain Lothian, y tu hwnt i ffin yr Ymerodraeth Rufeinig, claddwyd trysor mawr yn gynnar yn y bumed ganrif: dros 23 cilogram o arian darniog, y celc mwyaf o arian Rhufeinig wedi’i dorri a gafwyd yn unman yn y byd Rhufeinig. Efallai iddo ddod i’r gogledd yn rhoddion diplomyddol neu’n dâl am wasanaeth milwrol, ac mae heddiw yng ngofal Amgueddfeydd Cenedlaethol yr Alban.[[cite:fin3-nms-traprain]]",
-    "## Manaw a Chatraeth",
-    "Gorweddai Manaw Gododdin ger Moryd Forth, ar ffin ogleddol gwlad y Votadini, lle mae Slamannan yn Swydd Stirling yn dal i gadw’r enw; oddi yno, medd yr Historia Brittonum, y daeth Cunedda i Wynedd.[[cite:g81-lloyd1-manaw]] Y Gododdin, Votadinoi Ptolemi, oedd y Brythoniaid o gwmpas Caeredin ar lan Forth. Tua’r flwyddyn 600 marchogodd mintai o dri chant tua’r de o Ddin Eidyn i Gatraeth, Catterick, ac mae’r gerdd Y Gododdin, a briodolir i Aneirin, yn eu hanrhydeddu.[[cite:g05-dwb-aneirin-cy,g05-gtj-aneirin,g38-gododdin-w]]",
-])
-
 ADD["ystrad-clud"] = dict(en=[
     "## Rhydderch Hael and Owain son of Beli",
     "Rhydderch Hael, ‘the generous’, of the old royal line of Strathclyde, is named in Adomnán’s Life of Saint Columba as the king who reigned on the Rock of the Clyde.[[cite:g64-wcd-rhydderch]]",
@@ -342,7 +318,7 @@ ADD["efrog"] = dict(en=[
 # More for the kingdom pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least
 # a 3 minute read"): src/realm_more_3min.py (and _b) hold ADD[realm id] = dict(en, cy) plus CITES, added after the above.
 import importlib as _il  # noqa: E402
-for _s in ("", "_b", "_c"):
+for _s in ("", "_b", "_c", "_k3"):
     try:
         _m = _il.import_module(f"realm_more_3min{_s}")
     except ModuleNotFoundError as _err:
@@ -356,3 +332,7 @@ for _s in ("", "_b", "_c"):
         if _k in CITES:
             raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
         CITES[_k] = _v
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added after the text above
+import five as _five  # noqa: E402
+_five.merge(ADD, "realm")

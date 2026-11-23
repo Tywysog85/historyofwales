@@ -30,10 +30,12 @@
 @media (max-width: 860px) {
   .tl-ages { margin-bottom: 1rem; margin-inline: calc(var(--gut-l, 1rem) * -1) calc(var(--gut-r, 1rem) * -1) }
   .tl-ages-h { padding-inline: var(--gut-l, 1rem) var(--gut-r, 1rem) }
-  .tl-ages-row { display: flex; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding: 2px var(--gut-r, 1rem) 4px var(--gut-l, 1rem); scroll-padding-inline: var(--gut-l, 1rem) }
-  .tl-ages-row::-webkit-scrollbar { display: none }
-  .tl-ages-row li { flex: none; width: 10.5rem; scroll-snap-align: start }
-  .tl-ages-row a { min-height: 3.6rem }
+  /* phones: two cards a row going down the page, never a row to swipe sideways (Ifan, 23 Nov 2026) */
+  .tl-ages-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; padding-inline: var(--gut-l, 1rem) var(--gut-r, 1rem) }
+  .tl-ages-row a { min-height: 3.6rem; padding: .5rem .55rem; gap: .05rem .45rem }
+  .tl-ages-row i { width: 1.4rem; height: 1.4rem; font-size: .68rem }
+  .tl-ages-row b { font-size: .84rem }
+  .tl-ages-row small { font-size: .68rem }
 }
 #timeline .tl-tools { margin-bottom: 1.6rem }
 #tl-filter { min-width: 0 }
@@ -99,7 +101,7 @@
 .tl-pick { display: flex; align-items: center; gap: .4rem; flex: 0 1 22rem; font: inherit; font-size: .95rem; padding: .6rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--slate); color: var(--ink); cursor: pointer; text-align: left }
 .tl-pick b { font-weight: 700 } .tl-pick i { margin-left: auto; font-style: normal; transition: transform .2s }
 .tl-pick[aria-expanded="true"] i { transform: rotate(180deg) }
-#tl-filter.tl-folded, .tl-pick[hidden] { display: none }
+#tl-filter[hidden], #tl-filter.tl-folded, .tl-pick[hidden] { display: none !important }
 #tl-filter { flex: 1 1 100% }
 /* phones: the timeline's ages stack down the page, one full-width row each, so nobody has to swipe sideways (Ifan, 18 Nov 2026) */
 @media (max-width: 600px) {
@@ -111,4 +113,17 @@
   .tl-pick { width: 100% }
   /* the subject chips below still swipe, but each stays on one line instead of squashing to three */
   #tl-topic .chip { flex: none; white-space: nowrap }
+}
+
+/* Phones (Ifan, 23 Nov 2026): the search filter chips wrap down the page instead of one swiping row */
+@media (max-width: 860px) {
+  .sf-row { flex-wrap: wrap; overflow-x: visible; -webkit-mask-image: none; mask-image: none; padding-block: 0; margin-block: 0; gap: .4rem }
+  .sf-row .chip:last-child { margin-right: 0 }
+}
+
+/* phones: the timeline's subject buttons go down the page two a row, like the ages above them, not sideways (Ifan, 23 Nov 2026) */
+@media (max-width: 860px) {
+  #tl-topic { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; overflow: visible; -webkit-mask-image: none; mask-image: none; padding-block: 0; margin-block: 0 }
+  #tl-topic .chip { display: flex; align-items: center; justify-content: space-between; gap: .4rem; width: 100%; margin: 0; white-space: normal; text-align: left; font-size: .85rem; padding: .5rem .8rem }
+  #tl-topic .chip:last-child { margin-right: 0 }
 }

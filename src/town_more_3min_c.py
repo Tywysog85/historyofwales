@@ -522,25 +522,6 @@ CITES["t3c-wru-about"] = dict(short=("Welsh Rugby Union", "Undeb Rygbi Cymru"), 
     note=("Eleven clubs, Swansea, Lampeter, Llandeilo, Cardiff, Newport, Llanelli, Merthyr, Llandovery, Brecon, Pontypool and Bangor, met at the Castle Hotel, Neath, on 12 March 1881 to form the Welsh Rugby Football Union; among the Welsh greats of the 1970s was the Pontypool front row, Charlie Faulkner, Bobby Windsor and Graham Price.",
           "Cyfarfu un clwb ar ddeg, Abertawe, Llanbedr Pont Steffan, Llandeilo, Caerdydd, Casnewydd, Llanelli, Merthyr, Llanymddyfri, Aberhonddu, Pont-y-pŵl a Bangor, yng Ngwesty’r Castell, Castell-nedd, ar 12 Mawrth 1881 i ffurfio Undeb Rygbi Pêl-droed Cymru; ymhlith mawrion Cymru yn y 1970au roedd rheng flaen Pont-y-pŵl, Charlie Faulkner, Bobby Windsor a Graham Price."),
     url="https://wru.wales/about-the-wru/", lang="en")
-ADD["town-pontypool"] = dict(en=[
-    "## The name",
-    "Many take Pontypool to be the bridge over the pool in the Afon Lwyd. Thomas Morgan thought otherwise: he read it as Pont-ap-Howell, the bridge of the son of Hywel, after the man who built it, perhaps Dafydd ap Hywel, a parson of Trevethin.[[cite:t3c-morgan-pontypool]]",
-    "## A town of Chartists",
-    "Pontypool played its part in the Chartist rising of 1839. Among the men shot before the Westgate Hotel in Newport on 4 November was George Shell, a cabinet-maker of Pontypool, a lad of about nineteen, who was the first to bring Chartism to his town. He lies with the others in St Woolos churchyard.[[cite:g13-morden-woolos]]",
-    "## Preachers and Eisteddfod",
-    "Pontypool was a strong place of Welsh Nonconformity. Its Baptist minister Thomas Thomas (1805–81) was one of the leaders who taught the chapels to think for themselves and to take a part in the politics of Wales. In 1924 the National Eisteddfod came to the town.[[cite:t3c-vw-nonconf,t3c-eisteddfod-places]]",
-    "## A rugby town",
-    "Pontypool was one of the eleven clubs that met at the Castle Hotel in Neath on 12 March 1881 to found the Welsh Rugby Union. Among the Welsh greats of the 1970s were three men of the club, Charlie Faulkner, Bobby Windsor and Graham Price, remembered together as the Pontypool front row.[[cite:t3c-wru-about]]",
-], cy=[
-    "## Yr enw",
-    "Mae llawer yn cymryd mai’r bont dros y pwll yn yr Afon Lwyd yw Pont-y-pŵl. Credai Thomas Morgan yn wahanol: darllenai ef fel Pont-ap-Hywel, pont mab Hywel, ar ôl y gŵr a’i cododd, efallai Dafydd ap Hywel, person Trefddyn.[[cite:t3c-morgan-pontypool]]",
-    "## Tref y Siartwyr",
-    "Chwaraeodd Pont-y-pŵl ei rhan yng ngwrthryfel y Siartwyr yn 1839. Ymhlith y dynion a saethwyd o flaen Gwesty’r Westgate yng Nghasnewydd ar 4 Tachwedd roedd George Shell, saer celfi o Bont-y-pŵl, llanc tua phedair ar bymtheg oed, y cyntaf i ddod â Siartiaeth i’w dref. Gorwedd gyda’r lleill ym mynwent Gwynllyw.[[cite:g13-morden-woolos]]",
-    "## Pregethwyr ac Eisteddfod",
-    "Roedd Pont-y-pŵl yn gadarnle Anghydffurfiaeth Gymreig. Roedd ei gweinidog gyda’r Bedyddwyr, Thomas Thomas (1805–81), yn un o’r arweinwyr a ddysgodd y capeli i feddwl drostynt eu hunain ac i gymryd rhan yng ngwleidyddiaeth Cymru. Yn 1924 daeth yr Eisteddfod Genedlaethol i’r dref.[[cite:t3c-vw-nonconf,t3c-eisteddfod-places]]",
-    "## Tref rygbi",
-    "Roedd Pont-y-pŵl yn un o’r un clwb ar ddeg a gyfarfu yng Ngwesty’r Castell yng Nghastell-nedd ar 12 Mawrth 1881 i sefydlu Undeb Rygbi Cymru. Ymhlith mawrion Cymru yn y 1970au roedd tri dyn o’r clwb, Charlie Faulkner, Bobby Windsor a Graham Price, a gofir gyda’i gilydd fel rheng flaen Pont-y-pŵl.[[cite:t3c-wru-about]]",
-])
 
 # ---------------------------------------------------------------- Tonypandy
 ADD["town-tonypandy"] = dict(en=[
@@ -1554,21 +1535,6 @@ CITES["t3c-bbc-woodham"] = dict(short=("BBC Wales blogs", "Blogiau BBC Cymru"), 
           "Dechreuodd Woodham Brothers yn 1892 yn prynu hen raffau a phren o longau yn Noc y Barri; prynodd Dai Woodham, mab y sylfaenydd, injans stêm gan British Rail, 297 ohonynt erbyn 1968; o ddiwedd y 1960au daeth cymdeithasau cadwraeth i’w prynu; gadawodd yr olaf ym mis Ionawr 1990 am Reilffordd Gorllewin Gwlad yr Haf, ac achubwyd 213 o injans o’r iard i gyd."),
     url="https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F56f7f2e6-8a81-3acb-a3d3-0a9a6fd3caa6", lang="en")
 
-ADD["town-barry"] = dict(en=[
-    "## A second dock",
-    "The success was immediate. A second dock opened in 1898, and the next year 3,000 ships came in and 7 million tons of coal went out. The company also built lines of its own to the Rhymney Valley and into Cardiff, and worked the Vale of Glamorgan Railway to Bridgend.[[cite:t3c-bbc-birthofbarry]]",
-    "## The Dock Offices",
-    "In 1898 the Barry Railway Company raised its grand general offices above the docks, designed by Arthur E. Bell, whose father had been the railway’s resident engineer. On the stair stands a bronze bust of Edward Davies, David Davies’s son and the company’s managing director, and the building is counted among the most monumental commercial buildings in South Wales.[[cite:t3c-cadw-barrydockoffices]]",
-    "## Woodham’s engines",
-    "When British Rail gave up steam, the Barry scrap merchant Dai Woodham bought 297 engines by 1968, and for years they stood in long lines by the road to Barry Island. Preservation societies came from all over to buy them, and by the time the last one left in January 1990, 213 engines had been saved.[[cite:t3c-bbc-woodham]]",
-], cy=[
-    "## Ail ddoc",
-    "Bu’r llwyddiant yn syth. Agorodd ail ddoc yn 1898, a’r flwyddyn wedyn daeth 3,000 o longau i mewn ac aeth 7 miliwn tunnell o lo allan. Adeiladodd y cwmni hefyd ei reilffyrdd ei hun i Gwm Rhymni ac i Gaerdydd, a gweithiodd Reilffordd Bro Morgannwg i Ben-y-bont.[[cite:t3c-bbc-birthofbarry]]",
-    "## Swyddfeydd y Doc",
-    "Yn 1898 cododd Cwmni Rheilffordd y Barri ei brif swyddfeydd mawreddog uwchben y dociau, i gynllun Arthur E. Bell, yr oedd ei dad wedi bod yn beiriannydd preswyl y rheilffordd. Ar y grisiau saif penddelw efydd o Edward Davies, mab David Davies a rheolwr-gyfarwyddwr y cwmni, ac fe’i cyfrifir ymhlith adeiladau masnachol mwyaf urddasol De Cymru.[[cite:t3c-cadw-barrydockoffices]]",
-    "## Injans Woodham",
-    "Pan roddodd British Rail y gorau i stêm, prynodd Dai Woodham, masnachwr sgrap yn y Barri, 297 o injans erbyn 1968, a bu’r rhain am flynyddoedd yn sefyll yn rhesi hir ger y ffordd i Ynys y Barri. Daeth cymdeithasau cadwraeth o bob man i’w prynu, ac erbyn i’r olaf adael ym mis Ionawr 1990, roedd 213 o injans wedi’u hachub.[[cite:t3c-bbc-woodham]]",
-])
 
 # ---------------------------------------------------------------- Neath
 CITES["t3c-cadw-neathabbey"] = dict(short=("Cadw", "Cadw"), t="Neath Abbey", by=("Cadw", "Cadw"),

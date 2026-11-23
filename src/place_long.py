@@ -71,3 +71,13 @@ for _m in GROWN:
             LONG[_k] = dict(en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]), grown=True)
         else:
             GROW_REST[_k] = _v
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: to the end of the place's text, or of its GROW_REST text
+import five as _five  # noqa: E402
+for _k, _v in _five.adds("place").items():
+    if _k in LONG:
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+    elif _k in GROW_REST:
+        GROW_REST[_k] = dict(GROW_REST[_k], en=list(GROW_REST[_k]["en"]) + list(_v["en"]), cy=list(GROW_REST[_k]["cy"]) + list(_v["cy"]))
+    else:
+        GROW_REST[_k] = _v

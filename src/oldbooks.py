@@ -190,3 +190,13 @@ for _s in ("", "_b"):
         if _k in CITES:
             raise SystemExit(f"src/{_M3.__name__}: source key '{_k}' is used twice")
         CITES[_k] = _v
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, placed the same way, after the sections above
+import five as _five  # noqa: E402
+for _k, _a in _five.adds("book").items():
+    if _k not in PAGES:
+        raise SystemExit(f"src/five_*.py: book '{_k}' has no page in src/oldbooks.py")
+    for _lang, _key in (("en", "pEn"), ("cy", "pCy")):
+        _p = list(PAGES[_k][_key])
+        _at = next((i for i, x in enumerate(_p) if x.startswith("## ") and i == max(j for j, y in enumerate(_p) if y.startswith("## ")) and x[3:] in ("Read more", "Darllen mwy", "Darllen rhagor")), len(_p))
+        PAGES[_k][_key] = _p[:_at] + list(_a[_lang]) + _p[_at:]
