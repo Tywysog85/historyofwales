@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Owain Glyndŵr’s War of Independence, and the Pennal Letter", "Rhyfel Annibyniaeth Owain Glyndŵr, a Llythyr Pennal",
+     "Two new long reads: the whole story of Owain’s war from Glyndyfrdwy to the prince in the mountains, with the parliaments, the French alliance and the Tripartite Indenture, and the Pennal Letter of 1406 article by article, with its archbishop at St Davids, its Welsh-speaking clergy and its two universities.",
+     "Dwy erthygl newydd: holl hanes rhyfel Owain o Lyndyfrdwy hyd at y tywysog yn y mynyddoedd, gyda’r seneddau, y cynghrair â Ffrainc a’r Cytundeb Tridarn, a Llythyr Pennal 1406 fesul erthygl, gyda’i archesgob yn Nhyddewi, ei glerigwyr Cymraeg a’i ddwy brifysgol.",
+     "story-glyndwr-war.html"),
     ("2026-11-23", "Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia",
      "The page on Y Wladfa is now a full story: Michael D. Jones’s dream, the voyage of the Mimosa, Edwyn Cynrig Roberts flying the Red Dragon on the shore, Rachel Jenkins and the water that saved the colony, the ride to Cwm Hyfryd in the Andes and the settlers’ vote at the school in 1902.",
      "Mae’r dudalen ar y Wladfa bellach yn stori lawn: breuddwyd Michael D. Jones, mordaith y Mimosa, Edwyn Cynrig Roberts yn chwifio’r Ddraig Goch ar y traeth, Rachel Jenkins a’r dŵr a achubodd y Wladfa, y daith i Gwm Hyfryd yn yr Andes a phleidlais yr ymsefydlwyr yn yr ysgol yn 1902.",
