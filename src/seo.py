@@ -104,6 +104,10 @@ TITLES_CY = {
 }
 
 
+# Pages Google shows, retitled to be clicked (Ifan, 23 Nov 2026): src/seo_gsc.py wins over the entries above.
+from seo_gsc import T as _T, D as _D, TC as _TC, DC as DESCS_CY
+TITLES.update(_T); DESCS.update(_D); TITLES_CY.update(_TC)
+
 # First words of a "what they are known for" line that keep their capital after the name and a colon.
 _KEEP_CAP = set("""Alfred’s Arthur’s Augusta British Briton Cadog Cadog’s Cadwaladr Conwy’s Dracula Dracula’r Edward Falklands Germanus Garmon
 Gwerthefyr Hywel I International Jemima Lawrence Llanddowror Llywelyn Lynn MP AS Nobel Nye Olympic Paralympic Oscar Owain Plaid Q Rhodri

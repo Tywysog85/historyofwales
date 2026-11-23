@@ -28,6 +28,8 @@ def change(now, before):
     if not before:
         return "new this week" if now else "no change"
     pct = round((now - before) * 100 / before)
+    if pct >= 200:
+        return f"about {round(now / before)} times last week ({before:,})"
     if pct == 0:
         return "about the same as last week"
     return f"{'up' if pct > 0 else 'down'} {abs(pct)}% on last week ({before:,})"
@@ -38,7 +40,15 @@ def day(s):
 
 
 def link(page):
-    return f"[{page}]({SITE}{page})"
+    slug = page.rstrip("/").rsplit("/", 1)[-1] or "home"
+    name = slug.replace("-", " ").capitalize()
+    if page.startswith("/cy/"):
+        name += " (Welsh)"
+    return f"[{name}]({SITE}{page})"
+
+
+def n(k, word):
+    return f"{k} {word}" if k == 1 else f"{k} {word}s"
 
 
 def goat_weeks(g):
@@ -76,7 +86,7 @@ def report(sc, prev, goat):
 
     out.append("## Pages Google showed most")
     for p in sc["pages"][:10]:
-        c = f", {p['clicks']} clicks" if p["clicks"] else ""
+        c = f", {n(p['clicks'], 'click')}" if p["clicks"] else ""
         out.append(f"- {link(p['page'])}: seen {p['impressions']} times, place {p['position']}{c}")
     out.append("")
 
@@ -126,12 +136,17 @@ def report(sc, prev, goat):
     out.append("")
 
     out.append("## Suggestions")
-    tips = []
-    if noclick:
-        tips.append(f"Give {link(noclick[0]['page'])} a clearer Google title and description, as it is seen {noclick[0]['impressions']} times with no clicks.")
-    if near:
-        tips.append(f"Expand {link(near[0]['page'])} (place {near[0]['position']}) to a full 10-minute read to push it onto page one.")
-    top = [s for s in sc["searches"] if s["position"] > 10][:1]
+    tips, used = [], set()
+    nc = [p for p in noclick if p["position"] <= 10] or noclick
+    if nc:
+        used.add(nc[0]["page"])
+        tips.append(f"Give {link(nc[0]['page'])} a clearer Google title and description, as it is seen {nc[0]['impressions']} times with no clicks.")
+    nr = [p for p in near if p["page"] not in used]
+    if nr:
+        used.add(nr[0]["page"])
+        tips.append(f"Add more depth to {link(nr[0]['page'])} (place {nr[0]['position']}) to push it onto page one.")
+    slugs = " ".join(used).replace("-", " ")
+    top = [s for s in sc["searches"] if s["position"] > 10 and s["search"] not in slugs][:1]
     if top:
         tips.append(f"Write more on \"{top[0]['search']}\": people search for it ({top[0]['impressions']} times) but the site sits at place {top[0]['position']}.")
     tips.append("Ask one Welsh history group, school or society a week to link to the site; links from other sites are what lifts it most.")

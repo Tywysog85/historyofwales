@@ -74,7 +74,7 @@ def _text(fragment):
     return re.sub(r"\s+", " ", _html.unescape(t)).strip()
 
 
-from seo import CY as SEO_CY, TITLES_CY  # noqa: E402  (Welsh search titles: page(..., cy=...) and hub titles)
+from seo import CY as SEO_CY, TITLES_CY, DESCS_CY  # noqa: E402  (Welsh search titles: page(..., cy=...) and hub titles)
 
 
 def _lede_cy(doc):
@@ -326,7 +326,8 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         if name in TITLES_CY:   # hand-written ones win
             title = TITLES_CY[name] + _SUFFIX_CY
         title = tidy_title(title)
-        desc = tidy_desc(mine[1] or lede) if (mine[1] or lede) else None
+        desc = DESCS_CY.get(name) or mine[1] or lede
+        desc = tidy_desc(desc) if desc else None
         if name == "index.html":
             desc = ("Hanes Cymru o’r bobl gyntaf hyd y Senedd: brenhinoedd, tywysogion, cestyll, seintiau a beirdd, "
                     "gyda llinell amser, map a gemau. Yn Gymraeg ac yn Saesneg.")  # under 160 characters, so Google shows it all
