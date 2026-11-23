@@ -4,7 +4,7 @@ How things are done on History of Wales. Start with `CLAUDE.md`. This file has t
 
 **Using this file:** read the part you need, not the whole thing. For anything in the index, read only those lines of the archive (`sed -n 26,34p notes/skills-archive.md`). Never read the whole archive.
 
-**Adding to it (standing rule):** every new skill or technique gets a short entry under "New skills" below: a heading with the date, then at most 6 lines saying what and how, plus any gotcha. If a new entry replaces an older note, change the older note here or say in the new entry which archive entry is out of date. When this file goes over about 40 KB, move the oldest "New skills" entries word for word to the end of the archive and add them to the index.
+**Adding to it (standing rule):** every new skill or technique gets a short entry under "New skills" below: a heading with the date, then at most 6 lines saying what and how, plus any gotcha. If a new entry replaces an older note, change the older note here or say in the new entry which archive entry is out of date. When this file goes over about 20 KB, move the oldest "New skills" entries word for word to the end of the archive and add them to the index.
 
 ---
 
@@ -76,116 +76,13 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 ## Ifan's PC copy
 
-`D:\Website\historyofwales.cymru` is a real Git clone that updates itself daily at 19:15 UK (scheduled task, `_work\daily\update-historyofwales.ps1`, log `_work\daily\daily.log`). Work folders on the PC go in `_work\` inside it (git-excluded) and are deleted when finished. Git work on the PC needs a Remote Control session. Archive: "Keeping the PC copy updated and tidy".
+`D:\Website\historyofwales.cymru` is a real Git clone that updates itself daily at 6 PM UK (18:00) (scheduled task, `_work\daily\update-historyofwales.ps1`, log `_work\daily\daily.log`). Work folders on the PC go in `_work\` inside it (git-excluded) and are deleted when finished. Git work on the PC needs a Remote Control session. Archive: "Keeping the PC copy updated and tidy".
 
 ---
 
 ## New skills
 
 Add new entries here (newest at the bottom, at most 6 lines each).
-
-### Famous old poems, one file per poem (23 November 2026)
-- `src/welshtexts_fp.py` loads `src/famous_poems/fp_<id>.py` (dict `P`: titles, book, Skene number, `guideEn`/`guideCy` with `"!!POEM"` where the poem goes, `welsh`, `english`). Page = /en/texts/<id>.
-- Welsh text: Skene 1868 vol. 2, mended by voting five archive.org OCR scans line by line (fuzzy alignment, pick the reading most scans share; Google scans write w as 6, ( or O). Check lost drop caps by hand (Evans 1908 for Aneirin).
-- Then point the item in `src/welshtexts_poems.py` at `T("<id>")`.
-
-### Ifan's 3D reconstructions (23 November 2026)
-- Ifan makes them on his PC in `C:\Users\ifan_\Documents\ChatGPT\Interactive 3D Reconstructions\<name>\outputs` (one offline `<id>.html` with the model packed inside, plus `<id>-preview.jpg`). Only add one when he says it is finished.
-- Stage `<id>.html` and `<id>-preview.jpg`, then `python3 tools/add_recon.py "<staged outputs folder>" <id>`: it splits the file into pieces under 20 MB (Cloudflare takes no file over 25 MiB) in `src/static/recon/<id>/`, keeps his code word for word in `app.js`, and makes `poster.webp`.
-- Add its line to `RECONS` in `src/recon3d.py` (place id, title, card line, two paragraphs in "I", sources from his `website-embed.txt`). It then shows as an "In 3D" box on the place page (loads only on a tap) and a card on courts.html under Map. Add a NEWS line. To update one, run the tool again.
-
-### Five-minute build check (23 November 2026)
-- `src/short_reads.py` `check()` runs at the end of the build: an English content page under 1,100 words (`short_reads.words`) stops the build, unless it is on `src/short_reads_known.txt` (the 2,083 pages short on 23 Nov), which only warn.
-- The build takes a page off that list by itself once it reaches 1,100 words: commit the changed list. Never add pages to it.
-- Pages Ifan allows to be shorter (the ~100 shorter castle pages) go in `SHORT_OK` as "section/page"; they must still be 551+ words (3 min).
-
-### Keeping an author off the Books and authors shelf (23 November 2026)
-The shelf (books-and-authors*.html) gathers every page's reference list. To keep an author's books off it but still on their own person page, add the name exactly as written in the refs to `OFF_SHELF` in build.py (now: Rowland Jones, who called the Welsh Celts).
-
-### Fixing faults in a 3D court from screenshots (Llys Rhosyr, 23 November 2026)
-- Shoot views straight from the 3D: serve `_site`, Playwright with swiftshader, `LLYS3D.view(x, y, z, lookX, lookY, lookZ, fov)` (the first view after start is lost to the opening fly-in: shoot a dummy first). `LLYS3D.pick(nx, ny)` names the material under a point; to find a stray piece, list the vertices of each scene mesh inside a box.
-- Flicker (z-fighting) comes from two faces in the same place: the voussoir ring and the wall over an arched door, a footing's end and a doorway's side, a zero-height box over a full-height gap. Move one 1 to 3 cm, or don't make it.
-- Curved faces of an extruded arch: set their texture by angle times radius (and depth), or the stones stretch. Furniture: `chair()` and `trestle()` build real joinery; metal with high `metalness` and no reflections draws black, keep iron near .35.
-- A light at the height of a table top leaves the top black: raise it. Retake the stop pictures with `tools/court_stills.js ... llys` afterwards.
-
-### Ten-minute castle sets, one file per castle (23 November 2026)
-- Each big castle's pages live in `src/{place,event,battle,person}_long_castle_<castle>.py`, loaded by name from the `CASTLES` list in `place_long.py`, `event_long.py`, `battle_long.py` and `person_long.py`. Helpers each take one castle, so no two edit one file; old `LONG`/`GROW`/`ADD` entries are cut whole (CITES kept).
-- Brief for helpers: `/mnt/project-files/castles-plan/helper-brief.md`; plan and counts: `castles-plan.md` beside it. Several castles had place pages under other ids (`cricieth`, `ybere`, `caerffili`): grep data.py, places2.py, places3.py first. New castles go in `places2.py` MORE_PLACES with a `photos.py` PLACE_PHOTOS line and a link in the `castles.py` entry.
-- Merging helper branches: `whatsnew.py` NEWS and `person_grow_medieval.py`'s empty-GROW tuple conflict often; keep both NEWS lines, and drop every rewritten person from the tuple.
-
-### Deep-link sub-headings and link buttons in long text (23 November 2026)
-`prose()` (build.py) now takes `"### Heading {#anchor}"` (an h3 with a fixed id, same id in EN and CY, not in "On this page") and `"-> page.html#anchor | words"` (one link button inside the text). listen.py skips the link lines. Used for the Newport Rising "What the records tell us" section and its cross-links from A nation of protest and the Westgate. Hansard 1839 is at api.parliament.uk/historic-hansard (take slugs from the sitting index); Gwent Archives' Chartist guide PDF and People's Collection Wales "Newport Chartists vol./p." pages hold the trial papers.
-
-### A printable form inside a long read; sites that block robots; phone overflow (23 November 2026)
-- Ready-made HTML at `!! key` in a long read: set `x["figs"]["key"]` in `story_page()` (build.py), never in FIGS (pictures.py expects tuples). Print button: `data-print="1"`; `break-before: page` in `@media print` puts it on its own sheet (peace petition record, src/peace.py).
-- library.wales and peacepetition.library.wales give 403 to curl: confirm their help text from search-result snippets, and say so in the source file's notes.
-- Long reads wider than a phone: `.prose` grid needs `grid-template-columns: minmax(0, 1fr)`, and long source chips wrap on phones (`.cite` in src/cites.py).
-
-### Home hero and words band tidy (23 November 2026)
-The words band is MARQ in build.py (one row now; the gold MARQ2 row is gone): six Menu headings, each with a picture class `.mq-<key>` in v6.css that reuses a `src/static/mq/*.webp`. Hero gap under "Cymru" and intro size are the last block of v6.css. To check CSS only, append the changed rules to `_site/site.css` and screenshot, no rebuild.
-
-### Listing a YouTube channel from the cloud, and English/Welsh pairs (Cadw videos, 23 November 2026)
-YouTube now answers from the cloud: `pip install --user yt-dlp`, then `yt-dlp --flat-playlist -J <channel>/videos` gives ids, titles and lengths. Asking for many videos one by one (`-j`) soon hits "Sign in to confirm you're not a bot"; instead take each date from the watch page's `"dateText":{"simpleText":"Feb 19, 2026"}`, one a second. In `src/videos.json` a video can carry `cyId` (its Welsh version, shown on the Welsh page), `tCy` and `lenCy`; `item()` in `videos_page()` writes an `l-en` and an `l-cy` link.
-
-### Renaming an event, a ground with no place page, and events that link as a set (23 November 2026)
-- Rename an event by replacing its English and Welsh title in every `src/` file (`grep -rl`), rename its keys in `src/listen.json` and `src/source_links.json`, and add 301s for `/en/events/<old>` and `/cy/digwyddiadau/<old>` to `src/static/_redirects` (or keep the old address with `KEEP_SLUG` in `src/eventpages.py`). A title with its year in it is not given "(year)" again in the page title.
-- `VENUE` in `src/eventpages.py`: a ground with no place page (e.g. Cardiff Arms Park) shown under "Where it happened" with the towns and map around it. `SET_OF`: events that all link to each other (Wales's wins over the All Blacks).
-- One-off event write-ups can have their own `src/event_long_<name>.py` (e.g. `event_long_nz2026.py`), added to `FILES` in `src/event_long.py`.
-- To rewrite an event as one 10-minute story (e.g. `event_long_wladfa.py`), move its `LONG` entry out of the age file and delete its `ADD` in `event_more_<age>.py` (keep their `CITES`): an event written up twice stops the build. Its old Listen audio hides itself until re-recorded.
-
-### Mending broken outside links (23 November 2026)
-Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy; find one with `https://archive.org/wayback/available?url=...`), GONE (link taken off, source words kept). The build applies it to every page. Welsh Dictionary of Welsh Biography ids differ from English (s2- → c4-, s1- → c3-, s- → c1-): try c/c1–c15 prefixes on bywgraffiadur.cymru and add to DWB_CY. "No such website" can be the PC's name look-up hiccuping: test from the cloud before changing; the checker now asks twice.
-
-### Two long reads in one file, and the Pennal Letter's full text (23 November 2026)
-`src/glyndwrwar.py` holds two long reads as `STORIES` (like `civilwar.py`), with words in `_en.py`/`_cy.py` and its own CITES and REFS. A long read that lists event names in `events` is linked from those event pages automatically. The whole Pennal Letter, English and Welsh (translation of 1910), is on Canolfan Owain Glyndŵr's old site via `https://web.archive.org/web/2020/http://www.canolfanglyndwr.org/pennal-2.php` (add `?lang=cy&` for Welsh). Bradley's 1901 life of Owain is on archive.org as `owenglyndwrlasts00brad` (djvu.txt download works when Gutenberg is down).
-
-### "Use my location" that finds the real place (23 November 2026)
-- One helper, `hwFindMe(towns, ok, fail)` in `src/static/site.js`, serves the home map, the Map page and the day planner: it watches for up to 8 seconds with `enableHighAccuracy: true, maximumAge: 0` and keeps the closest fix (a quick cached call on a PC often gets an internet-connection guess miles out).
-- Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: if the fix is rough (over 5 km) it is an internet-connection guess, so it asks for a town instead; if precise, it starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
-- Test with Playwright `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`; no permissions = refused.
-
-### Naming the Welsh region beside a bare area (23 November 2026)
-- "South-east Wales" / "y de-ddwyrain" etc. get the region once per paragraph: (Gwent and Morgannwg / Gwent a Morgannwg), (Dyfed), (Gwynedd), (Clwyd). Welsh mutations count: ne-, dde-, ngogledd-, ogledd-.
-- Skip it when the paragraph already names a place or kingdom there, in directions (to the, from the, a wall or corner), headings, quotes, source titles, and when it means Britain, Cornwall/Devon or the Old North.
-- Script used: regex scan of `src/**/*.py` with those filters, then a hand check of every bare "the south-east" before writing (218 added on 23 Nov).
-
-### Phone-only rows in the Menu, numbers without gaps (23 November 2026)
-To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_one()` in `nav()`, build.py); v6.css hides `.menu-big .m-desk` up to 760 px. The row numbers on phones come from a CSS counter (`counter(mb, decimal-leading-zero)`), so hidden rows leave no gap. Bottom bar (`tabbar` in `nav()`) is Search, Ages (`index.html#chapters`, `AGES_SVG`), Timeline, Menu; the Menu list starts Home, Ages, Timeline (`FIRST` in `nav()`), then A to Z (23 Nov 2026).
-
-### Ages bar above the timeline; a swipe row that widened the phone page (23 November 2026)
-`<nav class="tl-ages">` in `src/timeline_section.html`, filled by `renderAgesBar()` in app.js ("Timeline: ages bar") from `ERAS`, so it follows ages12.py. Each tile links to `#era-<id>`; `agesJump()` clears a filter that hides that age, then scrolls; `agesMark()` (called from `setActive`) lights the age you are reading. The coloured strip in the year box (`#dial-bar`) jumps too. CSS in `src/browse.css`. Lesson: a `.vh` (position absolute) span inside an `overflow-x: auto` row escapes the row unless the row is `position: relative`, and on phones that silently zooms the whole page out (check `innerWidth` stays 390 on an iPhone 13). Later that day the old age filter and its "Choose an age" button were removed (`#tl-filter` stays, hidden, for app.js), and on phones the ages bar and subject buttons (`#tl-topic`) became two-a-row grids (rule: phones go down, not across).
-
-### A landing page outside the Menu, and timeline dates with no short page (Welsh overseas, 23 November 2026)
-- `src/overseas.py` builds `welsh-overseas.html` (/en/welsh-overseas): a top-level page needs no SECTIONS entry; findable() is met by links from the topic guide, A to Z and quick answers (titles in `refpages._GENERAL`). Its reading list is `refs2.PAGES["welsh-overseas"]`.
-- `eventpages.FOLD` {event title: slug}: a dated timeline event that is told in full elsewhere gets no short page; its links open that event page (every new page 10 minutes).
-- Person pages written by helpers in parallel each go in their own file (`person_long_overseas_a/b/c.py`, loaded by name in person_long.py), so no two edit one file.
-
-### Sport pages in their own file, and checking facts when news sites are blocked (Calzaghe, Johnny Owen, 23 November 2026)
-- Boxers' ten-minute pages live in `src/person_long_boxers.py` (loaded in `person_long.py` FILES); add Monday's boxers there. A person's old write-up and top-ups are removed when the page is rewritten, keeping their CITES for reuse.
-- BBC, WalesOnline, Guardian and biography.wales can't be opened or used as WebSearch `allowed_domains`; plain WebSearch (blocking wikipedia and its mirrors) still summarises them, and ESPN, Sky, Boxing 247, johnnyowen.com and martinjohnes.com come through. Commons API answers from the cloud only with a `-A` User-Agent; image downloads are blocked, so figures load from Commons.
-- More boxers go in `person_long_boxers_b/c/d.py` (one file per batch, listed in FILES). To drop an old LONG/ADD entry, cut the whole `LONG["id"] = dict(...)` by matching brackets in a short Python script, never by line numbers. With `curl -A Mozilla` welshboxers.com, welsh-sports-hall-of-fame.wales, The Ring, Olympedia, Boxing News, Nation.Cymru and FanSided open from the cloud. BoxRec gives 403, so it is cited by URL only. People's Collection Wales holds Gareth Harris's Freddie Welsh book as a full PDF. Commons search gives 429 errors when called quickly, so space the calls out and reuse files already in `photo_files.json` (a town picture can serve as a person's lead picture).
-
-### Ten-minute rewrite of an event page from an old book's own text (Welsh Tract, 23 November 2026)
-- `curl -sL https://archive.org/download/<id>/<id>_djvu.txt` worked straight from the cloud (Glenn's Merion in the Welsh Tract, 1896); grep the joined text for dates, letters and council records, and cite the book with a note saying exactly what it shows.
-- To make a page read like a book, rewrite `LONG[title]` whole in `event_long_<age>.py` and delete its `ADD[title]` top-up in `event_more_<age>.py` (keep the CITES). A `!! key` repeating the `top=` picture is skipped, so don't use it.
-- New cites for one page can sit in their own `src/proper_<prefix>.py` (`cites.py` loads every `proper_*.py`): here `proper_wt.py`, prefix wt-.
-
-### Third-review fixes: progress labels, Cite, per-language structured data (23 November 2026)
-- Reading progress: site.js keeps `hc-read` (address -> % read, both languages) on pages with `.prose`; cards get a `.rp` label (Visited / Continue · n% / Finished) inside `.txt`, never on top; a "Carry on reading" button sits above the contents. Badge pop-ups wait for the end of a long text; `hc-quiet` (× on a pop-up, or the journey page) turns them off.
-- Cite this page: `cite_box()` in src/about.py, on `og_type="article"` pages; site.js fills in the address, the h1 and today's date.
-- Structured data: `_ld_lang()` in src/welshpages.py sets inLanguage en-GB / cy and the Welsh headline and description on Welsh pages.
-- Search: results inside a bigger page carry `w` (that page's name), shown instead of "Page" (search_index in build.py).
-- The top bar's "Search" word shows from 470px (from 420px it pushed the page sideways).
-
-### Google titles and descriptions (23 November 2026)
-- `src/seo.py`: `TITLES`/`DESCS` hand-write an English page's search title and description (by page name, e.g. `town-port-eynon.html`); `TITLES_CY` does the Welsh title. Pick pages from `notes/searchconsole-latest.json` (most impressions, few clicks).
-- `page(..., cy=(Welsh title, Welsh description))` gives the cy/ twin its own; without it the Welsh page takes its h1 and first real paragraph (`_lede_cy` in welshpages.py skips crumbs and picture credits).
-- `SEO.with_role(name, tagline, suffix)` makes people's titles "Name: what they were known for". `tidy_desc` now ends on a whole sentence when one of 90+ characters fits.
-
-### Google pages to ten minutes; companion intros for old texts (23 November 2026)
-- Pick pages from `notes/searchconsole-latest.json` (`pages`, most impressions first); measure each English page's built words with `short_reads.words` (target 2,230+). Queue: project file `google-pages/queue.md`.
-- Helpers: 5 pages each, no build (one build per batch by the thread); they fold `ADD`/`GROW`/`five_b1*` add-ons into the main text. Check `git log origin/main` first: the castles thread may already have done a page.
-- Old texts (`/en/texts/`): never change the translation; add a companion intro in a new `src/textintro_<batch>.py` as `INTRO["<id>"] = dict(en=[...], cy=[...], at=None)` with its own `CITES`. `src/textintro.py` loads them and `welshtexts.py` inserts them after the opening `|| ` rows (`at=n`: after n lines).
 
 ### Bringing long reads to ten minutes with helpers (23 November 2026)
 - Measure with `short_reads.words` on the built page (it counts chip labels too, about 300–500 words over the bare text); aim for 2,300 built words and set `mins` = round(words/220). Old `mins` were set by hand and often wrong.
@@ -236,16 +133,3 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
-### Phone screenshots need a local server (23 Nov 2026)
-- Pages start with `<base href="/">`, so opening `_site/*.html` as `file://` loads no CSS (the page lays out 1,400px wide and every size looks wrong). Always serve `_site` with `python3 -m http.server` and screenshot `http://localhost:<port>/`.
-- Home intro text sizes live at the end of `src/v6.css` (`.hero .sub p.intro`): phones .88rem, computers 1.12rem/1.2rem. Change the size only; the words are Ifan's.
-
-### Sweeping archive.org for Library books (23 November 2026)
-- Search: `https://archive.org/advancedsearch.php` with `q=(title:(cymry) OR title:("ancient britons")) AND mediatype:texts AND date:[1500-01-01 TO 1899-12-31]`, `fl[]=identifier,title,creator,date`, `rows=200`, `output=json` (works straight from the cloud). Drop ids the repo already has (grep `archive.org/details/` in src).
-- No-Celts check: `python3 -I tools/library/celt_check.py <dir> <id> ...` uses the metadata API to find each `_djvu.txt` (the `bim_` scans have other file names), then prints the Celt/Kelt hits with their context. Read the context: Celts meaning only the Gauls, or a rebuttal (Roberts, Pughe, Morgan), passes.
-- Shortlist of 23 Nov: /mnt/project-files/library-sweep/cymry-books-shortlist-23nov.md.
-
-### Old books from the Bavarian State Library's own OCR (Peter Roberts 1803, 23 November 2026)
-- archive.org copies named `<number>bsb` come from the Bayerische Staatsbibliothek. Its own OCR, one hOCR page per leaf at `https://api.digitale-sammlungen.de/ocr/bsb<number>/<leaf>` (the leaf count is in the IIIF manifest `.../iiif/presentation/v2/bsb<number>/manifest`), reads far better than archive.org's. It works straight from the cloud.
-- `tools/library/make_roberts.py` reads it line by line. It drops the running head, catchword, signature and footnotes (below a wide gap, set closer), finds paragraphs by indent, follows the printer's running quote marks, mends scan slips with make_english2's Mender, puts in the printed errata, and leaves out unkind words with `CUTS`.
