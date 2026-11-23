@@ -155,8 +155,8 @@ def page():
              f'<div class="ll-start"><p>{bi(f"The court is drawn on your device, so it takes a moment to load ({size_en}). Sound on.", f"Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho ({size_cy}). Gyda sain.")}</p>'
              f'<p class="ll-slow-msg">{bi("Your connection looks slow, so here are pictures of the court instead.", "Mae’ch cysylltiad yn edrych yn araf, felly dyma luniau o’r llys yn lle hynny.")}</p>'
              f'<div class="ll-go-row"><button type="button" class="btn solid ll-go" id="ll-go">{bi("Enter the court", "Mynd i mewn i’r llys")} →</button>'
-             + (f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Gweld y llys mewn lluniau")}</button>' if stills else "")
-             + (f'<button type="button" class="btn solid ll-real" id="ll-real">{bi("See it as in real life (360°)", "Ei weld fel mewn bywyd go iawn (360°)")}</button>' if real else "") + '</div></div>'
+             + (f'<button type="button" class="btn solid ll-real" id="ll-real">{bi("See it as in real life (360°)", "Ei weld fel mewn bywyd go iawn (360°)")}</button>' if real else "")
+             + (f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Gweld y llys mewn lluniau")}</button>' if stills else "") + '</div></div>'
              f'<div class="ll-still" hidden><img alt="" width="1600" height="900"><div class="ll-panel"><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p>'
              f'<div class="ll-btns"><button type="button" class="btn" data-s="-1">← {bi("Back", "Yn ôl")}</button><button type="button" class="btn solid" data-s="1">{bi("Next", "Nesaf")} →</button></div></div></div>'
              f'<p class="ll-fail-msg">{bi("Your browser cannot show 3D here. The stops below tell the whole story.", "Ni all eich porwr ddangos 3D yma. Mae’r arosfannau isod yn adrodd yr holl hanes.")}</p></div>'
@@ -236,6 +236,7 @@ CSS = """
 .ll-rh .ll-still img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
 .ll-rh .ll-pano { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; background: #10141d }
 .ll-rh .ll-still [hidden] { display: none !important }
+.ll-rh .ll-load { position: absolute; left: 50%; top: 40%; transform: translateX(-50%); z-index: 2; margin: 0; padding: .35rem .9rem; border-radius: 99px; background: rgba(16, 20, 29, .75); color: #fff; font-size: .95rem; pointer-events: none }
 @media (max-width: 700px) { .ll-rh.pics { aspect-ratio: auto; display: block } .ll-rh.pics .ll-still { position: static } .ll-rh.pics .ll-still img, .ll-rh.pics .ll-pano { position: static; display: block; width: 100%; height: auto; aspect-ratio: 16 / 9 }
   .ll-rh.pics .ll-still .ll-panel { position: static; width: auto; max-height: none; border-radius: 0; border: 0 } }
 .ll-stage.pics .ll-start, .ll-stage.pics .ll-poster { display: none }
