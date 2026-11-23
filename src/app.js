@@ -710,8 +710,39 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#events").innerHTML = html;
     $("#tl-count").textContent = n + " " + T("events", "digwyddiad");
     evEls = $$("#events .ev"); active = -1;
-    $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '"><i></i></div>'; }).join("");
+    $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
+    renderAgesBar(counts);
     onScroll();
+  }
+  /* ---------- Timeline: ages bar (Ifan, 21 Nov 2026) ----------
+     The twelve ages (D.ERAS, so the count follows ages12.py) above the timeline, as links to #era-<id>. A tap shows every event
+     again if a filter hides that age, then scrolls to the age's heading; the age you are reading is marked (aria-current).
+     The coloured strip in the year box (#dial-bar) jumps the same way, so you can change age from anywhere down the page. */
+  var agesCur = "";
+  function renderAgesBar(counts) {
+    var el = $("#tl-ages"); if (!el) return;
+    var sl = el.scrollLeft;
+    el.innerHTML = ERAS.map(function (E, k) { return '<li><a href="#era-' + E.id + '" data-era="' + E.id + '" data-age="' + E.id + '"' + (agesCur === E.id ? ' aria-current="true"' : "") + '><i aria-hidden="true">' + (k + 1) + "</i><b>" + esc(T(E.en, E.cy)) + "</b><small>" + esc(T(E.spanEn, E.spanCy)) + '<span class="vh">, </span><span class="tl-ages-n">' + (counts[E.id] || 0) + " " + T("events", "digwyddiad") + "</span></small></a></li>"; }).join("");
+    el.scrollLeft = sl;
+  }
+  function agesJump(id) {
+    if (tlEra !== "all" && tlEra !== id) setTlEra("all");
+    if (!document.getElementById("era-" + id) && tlTopic) { tlTopic = ""; renderTimeline(); }
+    var h = document.getElementById("era-" + id); if (!h) return;
+    goTo(h); agesMark(id);
+    if (history.replaceState) history.replaceState(null, "", "#era-" + id);
+    var b = h.querySelector("button"); if (b) b.focus({ preventScroll: true });
+  }
+  function agesMark(id) {
+    if (id === agesCur) return; agesCur = id;
+    var el = $("#tl-ages"); if (!el) return;
+    $$("#tl-ages a").forEach(function (a) { if (a.dataset.age === id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    var on = el.querySelector('[aria-current="true"]');
+    if (on && el.scrollWidth > el.clientWidth) { var li = on.parentNode, l = li.offsetLeft - el.offsetLeft, r = l + li.offsetWidth; if (l < el.scrollLeft || r > el.scrollLeft + el.clientWidth) el.scrollTo({ left: Math.max(0, l - 24), behavior: reduce ? "auto" : "smooth" }); }
+  }
+  if (HAS_TL) {
+    $("#tl-ages").addEventListener("click", function (ev) { var a = ev.target.closest("[data-age]"); if (!a) return; ev.preventDefault(); agesJump(a.dataset.age); });
+    $("#dial-bar").addEventListener("click", function (ev) { var d = ev.target.closest("[data-era]"); if (d) agesJump(d.dataset.era); });
   }
   /* ---------- Timeline: jump to a year, person or event (November 2026) ----------
      A year ("1282", "500 BC", "c. 60 OC") lists the events nearest to it; words list the events whose title or text
@@ -788,6 +819,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var e = EVENTS[+el.dataset.i], E = ERA[e[E_ERA]];
     showYear(e);
     $("#dial").setAttribute("data-era", e[E_ERA]);
+    agesMark(e[E_ERA]);
     $("#dial-era").textContent = T(E.en, E.cy);
     $("#dial-now").textContent = T(e[E_TEN], e[E_TCY]);
     var seen = {}, tot = {}; EVENTS.forEach(function (x, j) { tot[x[E_ERA]] = (tot[x[E_ERA]] || 0) + 1; if (j <= +el.dataset.i) seen[x[E_ERA]] = (seen[x[E_ERA]] || 0) + 1; });
