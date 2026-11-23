@@ -258,6 +258,9 @@ EVENTS_MORE = [
  ("medieval",1326,0,1327,"","The siege of Caerphilly","Gwarchae Caerffili",
   "Edward II and Hugh le Despenser flee to Caerffili, then on to Neath; the castle holds out against Queen Isabella’s forces into 1327, long after the king is taken.",
   "Mae Edward II a Hugh le Despenser yn ffoi i Gaerffili, yna ymlaen i Gastell-nedd; mae’r castell yn dal allan yn erbyn lluoedd y Frenhines Isabella hyd 1327, ymhell wedi dal y brenin.",0,"caerffili",""),
+ ("industrial",1648,0,0,"","The siege of Chepstow","Gwarchae Cas-gwent",
+  "Sir Nicholas Kemeys of Cefn Mabli seizes Chepstow Castle for the king; Cromwell takes the town on 11 May, and on 25 May Colonel Ewer’s guns breach the wall and Kemeys is killed rather than yield.",
+  "Mae Syr Nicholas Kemeys o Gefn Mabli yn cipio Castell Cas-gwent dros y brenin; mae Cromwell yn cipio’r dref ar 11 Mai, ac ar 25 Mai mae gynnau’r Cyrnol Ewer yn torri’r mur a lleddir Kemeys yn hytrach nag ildio.",0,"chepstow",""),
 ]
 
 # (slug, era, dates, nameEn, nameCy, epiEn, epiCy, bioEn, bioCy, wikiTitle, after_slug, moreEn, moreCy)

@@ -294,7 +294,7 @@ add("Q1035742", "norman", "Robert Fitzhamon, inside a Roman fort", "Robert Fitzh
 add("Q1070187", "norman", "William FitzOsbern", "William FitzOsbern", "1067",
     "Begun within a year of the Norman conquest of England, on a cliff over the Wye. It is the oldest surviving stone castle in Britain.",
     "Fe’i dechreuwyd o fewn blwyddyn i goncwest Normanaidd Lloegr, ar glogwyn uwchben afon Gwy. Dyma’r castell carreg hynaf sy’n sefyll ym Mhrydain.",
-    ["place-chepstow.html"])
+    ["place-chepstow.html", "event-normans-at-chepstow.html", "event-the-siege-of-chepstow.html"])
 add("Q525635", "norman", "William FitzOsbern", "William FitzOsbern", "c. 1067",
     "Henry V was born here in 1386. Geoffrey of Monmouth, who gave the world the story of Arthur, took his name from this town.",
     "Ganed Harri V yma yn 1386. Cymerodd Sieffre o Fynwy, a roddodd stori Arthur i’r byd, ei enw o’r dref hon.",
