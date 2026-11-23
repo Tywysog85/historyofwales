@@ -9,7 +9,6 @@ battles/abergavenny
 battles/abergwili
 battles/aberllech
 battles/abermenai-the-dublin-fleet-driven-out
-battles/agincourt
 battles/agricola-and-mon
 battles/albuera
 battles/anarawd-in-ceredigion-and-ystrad-tywi
@@ -91,7 +90,6 @@ battles/gheluvelt
 battles/glasbury
 battles/glywysing-laid-waste
 battles/gothfriths-raid-on-mon
-battles/grosmont
 battles/grosmont-1405
 battles/gruffudd-and-magnus-raid-england
 battles/gruffudds-revenge-in-ystrad-tywi
@@ -102,7 +100,6 @@ battles/gwerthrynion-castle-taken
 battles/gweunytwl
 battles/gwrgystu-and-llanrwst
 battles/gwynedd-takes-meirionnydd
-battles/hawarden
 battles/hehil-garth-maelog-and-pencon
 battles/helmand
 battles/henry-i-invades-gwynedd-and-powys
@@ -1103,7 +1100,6 @@ people/lynn-davies
 people/mabon
 people/macsen-wledig
 people/madog
-people/madog-ap-gruffudd-maelor
 people/madog-ap-maredudd
 people/madog-ap-uthr
 people/maelgwn-ap-rhys
@@ -1339,7 +1335,6 @@ places/cyfarthfa-castle
 places/cymer
 places/dale
 places/deganwy
-places/dinasbran
 places/dinasemrys
 places/dinorwig
 places/dolaucothi
