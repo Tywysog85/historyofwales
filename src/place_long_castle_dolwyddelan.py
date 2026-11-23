@@ -227,7 +227,8 @@ CITES["dw-morris-dafydd"] = _s(
      "brother Edmund at Conwy, went up from Llanrwst and Betws into Snowdon with 7,000 foot, and through May and June 3,000 to "
      "4,000 were still kept searching for him; many hostages were given up; Edward announced the capture in writs of 28 June "
      "summoning his barons to Shrewsbury; early in September Dafydd was taken through Rhuddlan under escort, and his two sons, "
-     "Owain and Llywelyn, were sent to Bristol.",
+     "Owain and Llywelyn, were sent to Bristol; in the south, Gruffudd and Llywelyn Fychan, on the upper Tywi, surrendered to the "
+     "Earl of Hereford only in the summer, after news came of Dafydd’s capture.",
      "Torrodd Dafydd ‘yn sydyn o Eryri i wlad wylltach fyth Cadair Idris’ a gwneud canolfan wrthsafiad newydd yn y Bere; "
      "‘ymddangosai fel petai rhyfel arall wedi dechrau’, a gorchmynnodd Edward i’w arglwyddi ffiwdal ei gyfarfod yn "
      "Nhrefaldwyn ddechrau Mai; bu dwy fintai fechan yn chwilio’r mynyddoedd am Ddafydd, ‘nad oedd wedi’i gau ei hun yn y "
@@ -235,7 +236,8 @@ CITES["dw-morris-dafydd"] = _s(
      "Eryri; aeth Edward, gan adael ei frawd Edmwnd yng Nghonwy, i fyny o Lanrwst a Betws i Eryri gyda 7,000 o wŷr traed, a "
      "thrwy Fai a Mehefin cadwyd 3,000 i 4,000 yn chwilio amdano; rhoddwyd llawer o wystlon; cyhoeddodd Edward y dal mewn "
      "gwritiau ar 28 Mehefin yn galw ei farwniaid i Amwythig; ddechrau Medi aed â Dafydd dan osgordd drwy Ruddlan, ac anfonwyd "
-     "ei ddau fab, Owain a Llywelyn, i Fryste."),
+     "ei ddau fab, Owain a Llywelyn, i Fryste; yn y de, ildiodd Gruffudd a Llywelyn Fychan, ar flaenau’r Tywi, i Iarll Henffordd "
+     "dim ond yn yr haf, wedi i’r newydd am ddal Dafydd gyrraedd."),
     url=_ARCH + "welshwarsofedwar00morr")
 
 CITES["dw-ac-1283"] = _s(
@@ -304,6 +306,42 @@ CITES["dw-lloyd-1218"] = _s(
      "nag a welwyd ers blynyddoedd lawer’; o Gaerwrangon hyd ei farw yn 1240 roedd yn ‘dywysog goruchaf heb neb i’w herio yn ei "
      "diroedd etifeddol’, ‘y rheolwr cryfaf a welsai Cymru ers y Goresgyniad Normanaidd’; yn Amwythig ym Mai 1220 cydnabu cyngor "
      "y brenin ei fab Dafydd yn etifedd iddo."),
+    url=_ARCH + "historyofwalesfr02lloyuoft")
+
+CITES["dw-lloyd-1219"] = _s(
+    "Lloyd, 1911", "Lloyd, 1911",
+    "A History of Wales, vol. II, pp. 655–661",
+    "J. E. Lloyd (London: Longmans, Green, 1911), Internet Archive",
+    "J. E. Lloyd (Llundain: Longmans, Green, 1911), Internet Archive",
+    ("The Peace of Worcester rested on the idea that Llywelyn was to be won to loyalty ‘by the fullest recognition of his "
+     "predominance in Wales’; the legate Pandulf and the justiciar Hubert de Burgh kept that footing, and there was no breach "
+     "until 1223; Pandulf met him amicably at Shrewsbury on 10 July 1219; at a border council at Shrewsbury in May 1220 he was "
+     "granted a market for his manor of Bidford and his son Dafydd was recognised as his heir; in July 1221 at Shrewsbury he "
+     "yielded the point in a dispute with Rhys Ieuanc over Cardigan; when Rhys Ieuanc died in August 1222 he took charge of his "
+     "lands with royal authority and divided them between Maelgwn and Owain ap Gruffudd; ‘He was still treated by the crown as "
+     "its best friend and supporter in all dealings with the princes of Wales’; Earl Ranulf of Chester was his firm ally, they "
+     "met at Chester on 16 August 1220, and in 1222 Ranulf’s nephew and heir John the Scot married Llywelyn’s daughter Helen, "
+     "who was given Bidford, Suckley and Willington, with Ednyfed Fychan and his son Goronwy among the witnesses; in 1219 he gave "
+     "his daughter Margaret to John de Breos and gave John Gower; in 1220, after complaining of the earl’s tenants in "
+     "Pembrokeshire, who raided the Welsh of Dyfed, lifted their cattle and burned their churches, he marched south, destroyed "
+     "Narberth and Wiston, burned Haverford, and the men of Pembroke, ‘that fortress which had never yet been the prize of a "
+     "Welsh victory’, bought him off with a promise of £100; in 1223 he took Kinnerley and Whittington, and the Earl Marshal, "
+     "landing near St Davids on 15 April with an army from Ireland, took Cardigan on the 24th and then Carmarthen; Llywelyn sent "
+     "his son Gruffudd with an army to stop him.",
+     "Seiliwyd Heddwch Caerwrangon ar y syniad fod Llywelyn i’w ennill i ffyddlondeb ‘drwy’r gydnabyddiaeth lawnaf o’i "
+     "oruchafiaeth yng Nghymru’; cadwodd y llegad Pandulf a’r ustus Hubert de Burgh y sail honno, ac ni fu toriad hyd 1223; "
+     "cyfarfu Pandulf ag ef yn gyfeillgar yn Amwythig ar 10 Gorffennaf 1219; mewn cyngor ar y gororau yn Amwythig ym Mai 1220 "
+     "cafodd farchnad i’w faenor yn Bidford a chydnabuwyd ei fab Dafydd yn etifedd iddo; yng Ngorffennaf 1221 yn Amwythig ildiodd "
+     "y pwynt mewn anghydfod â Rhys Ieuanc ynghylch Aberteifi; pan fu farw Rhys Ieuanc yn Awst 1222 cymerodd ofal ei diroedd ag "
+     "awdurdod y brenin a’u rhannu rhwng Maelgwn ac Owain ap Gruffudd; ‘Fe’i trinnid o hyd gan y goron fel ei chyfaill a’i "
+     "chefnogwr gorau ym mhob ymwneud â thywysogion Cymru’; roedd yr Iarll Ranulf o Gaer yn gynghreiriad cadarn iddo, "
+     "cyfarfuont yng Nghaer ar 16 Awst 1220, ac yn 1222 priododd nai ac etifedd Ranulf, John yr Albanwr, ag Elen, merch "
+     "Llywelyn, a gafodd Bidford, Suckley a Willington, gydag Ednyfed Fychan a’i fab Goronwy ymhlith y tystion; yn 1219 rhoddodd "
+     "ei ferch Marged i John de Breos a rhoi Gŵyr i John; yn 1220, wedi cwyno am denantiaid yr iarll yn sir Benfro, a "
+     "ymosodai ar Gymry Dyfed, dwyn eu gwartheg a llosgi eu heglwysi, gorymdeithiodd i’r de, dinistrio Arberth a Chas-wis, llosgi "
+     "Hwlffordd, a phrynodd gwŷr Penfro, ‘y gaer honno na fu erioed yn wobr buddugoliaeth Gymreig’, ef i ffwrdd ag addewid o "
+     "£100; yn 1223 cipiodd Kinnerley a Whittington, a glaniodd yr Iarll Marsial ger Tyddewi ar 15 Ebrill gyda byddin o "
+     "Iwerddon, cymryd Aberteifi ar y 24ain ac wedyn Gaerfyrddin; anfonodd Llywelyn ei fab Gruffudd â byddin i’w atal."),
     url=_ARCH + "historyofwalesfr02lloyuoft")
 
 CITES["dw-lloyd-rule"] = _s(

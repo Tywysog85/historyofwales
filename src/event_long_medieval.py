@@ -1198,43 +1198,6 @@ LONG["The council at Aberdyfi"] = dict(
     refs=[DWB_LLEW, TURVEY, LLOYD],
 )
 
-LONG["Llywelyn Fawr supreme"] = dict(
-    top="map",
-    figs={
-        "map": fig("CymruLlywelyn.PNG", "Unknown mapmaker", PD,
-                   "Wales about 1217: the lands of Llywelyn Fawr and the princes who followed him.",
-                   "Cymru tua 1217: tiroedd Llywelyn Fawr a’r tywysogion a’i dilynai.", 514, 566),
-        "privy": fig("Impression of Llywelyn ab Iorwerth's privy seal, 1222.png", "Llywelyn ab Iorwerth’s chancery", PD,
-                     "An impression of Llywelyn’s privy seal, 1222.",
-                     "Argraff o sêl gudd Llywelyn, 1222.", 542, 379),
-    },
-    en=[
-        "In 1218, at Worcester, the government of the boy king Henry III made peace with Llywelyn. The treaty left him in charge of the lands and castles he had won.[[cite:me-llew-dwb]]",
-        "|| When | 1218",
-        "|| Where | Worcester",
-        "|| Who | Llywelyn ab Iorwerth and the council of Henry III",
-        "## The castles he had won",
-        "Llywelyn kept in his own hands the castles he had taken, among them Carmarthen, Cardigan and Montgomery.[[cite:me-llew-dwb]]",
-        "!! map",
-        "## The first power in Wales",
-        "From then until his death his place as the leading prince in Wales was never seriously threatened. From 1230 he styled himself Prince of Aberffraw and Lord of Snowdon.[[cite:me-llew-dwb]]",
-        "!! privy",
-    ],
-    cy=[
-        "Yn 1218, yng Nghaerwrangon, gwnaeth llywodraeth y brenin ifanc Harri III heddwch â Llywelyn. Gadawodd y cytundeb y tiroedd a’r cestyll a enillasai yn ei ofal.[[cite:me-llew-dwb]]",
-        "|| Pryd | 1218",
-        "|| Ble | Caerwrangon",
-        "|| Pwy | Llywelyn ab Iorwerth a chyngor Harri III",
-        "## Y cestyll a enillasai",
-        "Cadwodd Llywelyn yn ei ddwylo ei hun y cestyll a gipiasai, yn eu plith Caerfyrddin, Aberteifi a Threfaldwyn.[[cite:me-llew-dwb]]",
-        "!! map",
-        "## Prif rym Cymru",
-        "O hynny hyd ei farw ni fygythiwyd ei le fel prif dywysog Cymru o ddifrif. O 1230 galwai ei hun yn Dywysog Aberffraw ac Arglwydd Eryri.[[cite:me-llew-dwb]]",
-        "!! privy",
-    ],
-    refs=[DWB_LLEW, LLOYD, TURVEY],
-)
-
 LONG["Llywelyn Fawr dies"] = dict(
     top="coffin",
     figs={
@@ -1791,40 +1754,3 @@ LONG["The elegy for Llywelyn"] = dict(
 )
 
 
-LONG["Dafydd fights on"] = dict(
-    top="g:place-ybere",
-    figs={
-        "plaque": fig("Dafydd ap Gruffudd and Harry Hotspur execution place, Shrewsbury.jpg", "Tipcake", SA4,
-                      "The plaque in Shrewsbury that remembers Dafydd ap Gruffudd, the last prince of Wales of his line.",
-                      "Y plac yn Amwythig sy’n cofio Dafydd ap Gruffudd, tywysog olaf Cymru o’i linach.", 4974, 2450),
-    },
-    en=[
-        "When Llywelyn fell, his brother Dafydd ap Gruffudd fought on as Prince of Wales. He held out in the mountains of Eryri until the following June.[[cite:g07-dwb-dafyddg]]",
-        "|| Prince | Dafydd ap Gruffudd, from December 1282",
-        "|| Held out | Until June 1283",
-        "|| Castles lost | Dolwyddelan, January 1283; Castell y Bere, April 1283",
-        "## The castles fall",
-        "In January 1283 Edward’s forces took Dolwyddelan, one of the chief seats of Llywelyn ap Gruffudd. Castell y Bere, built by Llywelyn ab Iorwerth in 1221, surrendered in April.[[cite:g05-cadw-dolwyddelan,lp-ybere-coflein]]",
-        "!! place-ybere",
-        "## Betrayed",
-        "A month before he was betrayed, Dafydd was still writing letters as Prince of Wales from his mountain stronghold of Dolbadarn.[[cite:g07-dwb-dafyddg]]",
-        "!! plaque",
-        "## Shrewsbury",
-        "On 3 October 1283 Dafydd was put to death at Shrewsbury, suffering the death the English king gave to traitors. The Dictionary of Welsh Biography says his life shows “a man of exceptional courage”.[[cite:g07-dwb-dafyddg]]",
-    ],
-    cy=[
-        "Pan syrthiodd Llywelyn, ymladdodd ei frawd Dafydd ap Gruffudd yn ei flaen fel Tywysog Cymru. Daliodd ei dir ym mynyddoedd Eryri hyd y Mehefin canlynol.[[cite:g07-dwb-dafyddg]]",
-        "|| Tywysog | Dafydd ap Gruffudd, o Ragfyr 1282",
-        "|| Dal allan | Hyd Fehefin 1283",
-        "|| Cestyll a gollwyd | Dolwyddelan, Ionawr 1283; Castell y Bere, Ebrill 1283",
-        "## Y cestyll yn syrthio",
-        "Yn Ionawr 1283 cipiodd lluoedd Edward Ddolwyddelan, un o brif lysoedd Llywelyn ap Gruffudd. Ildiodd Castell y Bere, a godwyd gan Lywelyn ab Iorwerth yn 1221, ym mis Ebrill.[[cite:g05-cadw-dolwyddelan,lp-ybere-coflein]]",
-        "!! place-ybere",
-        "## Ei fradychu",
-        "Fis cyn ei fradychu roedd Dafydd yn dal i ysgrifennu llythyrau fel Tywysog Cymru o’i gadarnle yn y mynyddoedd, Dolbadarn.[[cite:g07-dwb-dafyddg]]",
-        "!! plaque",
-        "## Amwythig",
-        "Ar 3 Hydref 1283 dienyddiwyd Dafydd yn Amwythig, gan ddioddef y farwolaeth a roddai brenin Lloegr i fradwyr. Yn ôl y Bywgraffiadur dengys ei fywyd ŵr o ddewrder eithriadol.[[cite:g07-dwb-dafyddg]]",
-    ],
-    refs=[JBS, R_R_DAVIES_AGE, TURVEY],
-)
