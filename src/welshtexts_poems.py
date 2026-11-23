@@ -335,7 +335,7 @@ POEMS = [
                 ("Dafydd Benfras’s elegy for Gruffudd ab Ednyfed", "Marwnad Gruffudd ab Ednyfed gan Ddafydd Benfras", T("benfras-marwnad-gruffudd-ab-ednyfed")),
                 ("Einion ap Gwgon’s song to Llywelyn ab Iorwerth", "Canu Einion ap Gwgon i Lywelyn ab Iorwerth", T("einion-ap-gwgon-llywelyn")),
                 ("An awdl on taking the cross of Christ", "Awdl ar gymryd crefydd", T("awdl-cymryd-crefydd"))]),
-    dict(id="sons-of-gwalchmai", en="The poems of the sons of Gwalchmai, Einion Wan, Gwgon Brydydd and Seisyll Bryffwrch", cy="Cerddi meibion Gwalchmai, Einion Wan, Gwgon Brydydd a Seisyll Bryffwrch", book="person-gwalchmai",
+    dict(id="sons-of-gwalchmai", en="The poems of the sons of Gwalchmai, Einion Wan, Gwgon Brydydd and Seisyll Bryffwrch", cy="Cerddi meibion Gwalchmai, Einion Wan, Gwgon Brydydd a Seisyll Bryffwrch", book="person-gwalchmai-ap-meilyr",
          introEn="Meilir and Einion, sons of Gwalchmai and grandsons of Meilyr Brydydd, sang to God and to Llywelyn the Great; Einion Wan sang to Madog of Powys Fadog and to Llywelyn and his sons; Gwgon Brydydd to Llywelyn; and Seisyll Bryffwrch, a generation earlier, to Owain Gwynedd and the Lord Rhys. Every poem has its own page with the whole Welsh text and a guide.",
          introCy="Canodd Meilir ac Einion, meibion Gwalchmai ac wyrion Meilyr Brydydd, i Dduw ac i Lywelyn Fawr; canodd Einion Wan i Fadog o Bowys Fadog ac i Lywelyn a’i feibion; Gwgon Brydydd i Lywelyn; a Seisyll Bryffwrch, genhedlaeth ynghynt, i Owain Gwynedd a’r Arglwydd Rhys. Mae gan bob cerdd ei thudalen ei hun gyda’r testun Cymraeg cyfan ac arweiniad.",
          items=[

@@ -6682,7 +6682,7 @@ def main():
         print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
-    SHORT.warn(out)  # every content page at least a three-minute read (src/short_reads.py)
+    SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     print(f"Built {len(pages)} pages -> {out}")
     _court_stills_check()  # after the build, so _site is there to retake the pictures from
 

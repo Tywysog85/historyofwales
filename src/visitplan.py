@@ -181,7 +181,7 @@ AREAS = [
      "Y Llyfrgell Genedlaethol, Llanbadarn Fawr, Ystrad Fflur y tywysogion a’r beirdd, a Llangeitho’r Diwygiad.", "strataflorida", "library llanbadarn strataflorida llangeitho"),
     ("teifi", "Cardigan and the Teifi", "Aberteifi a Dyffryn Teifi", ("Cardigan", "Aberteifi", 52.083, -4.660),
      "Where the first eisteddfod was held in 1176, with Cilgerran, St Dogmaels, Nevern and the Iron Age village of Castell Henllys.",
-     "Lle cynhaliwyd yr eisteddfod gyntaf yn 1176, gyda Chilgerran, Llandudoch, Nanhyfer a phentref Oes yr Haearn Castell Henllys.", "cardigan", "cardigan c-castell-cilgerran c-st-dogmaels-abbey-and-coach-house castellhenllys pentreifan"),
+     "Lle cynhaliwyd yr eisteddfod gyntaf yn 1176, gyda Chilgerran, Llandudoch, Nanhyfer a phentref Oes yr Haearn Castell Henllys.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey castellhenllys pentreifan"),
     ("stdavids", "St Davids and north Pembrokeshire", "Tyddewi a gogledd Sir Benfro", ("St Davids", "Tyddewi", 51.882, -5.266),
      "The city of Dewi Sant, St Non’s chapel, Pentre Ifan and the coast where the last invasion of Britain landed.",
      "Dinas Dewi Sant, capel Non, Pentre Ifan a’r arfordir lle glaniodd y goresgyniad olaf ar Brydain.", "stdavids", "stdavids stnons carregsamson fishguard"),

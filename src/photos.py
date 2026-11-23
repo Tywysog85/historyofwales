@@ -100,3 +100,11 @@ PLACE_PHOTOS.update({
  "monmouth-castle": ("Monmouth_Castle_from_above.jpg", "Monmouth Castle from above, on its hill above the Monnow", "Castell Trefynwy oddi uchod, ar ei fryn uwchben afon Mynwy", "Scribwik, CC BY-SA 4.0"),
  "cardiff-castle": ("Cardiff Castle keep 2018.jpg", "The twelve-sided Norman keep of Cardiff Castle on its mound, inside the line of the Roman fort", "Gorthwr Normanaidd deuddeg ochr Castell Caerdydd ar ei fwnt, o fewn llinell y gaer Rufeinig", "DeFacto, CC BY-SA 4.0"),
 })
+
+# Four places from the Coflein records (23 November 2026), pictures from _research/day1/pictures.json
+PLACE_PHOTOS.update({
+ "ewenny-priory": ("Ewenny Priory Church.jpg", "Ewenny Priory church in the Vale of Glamorgan, the Norman priory whose nave is still the parish church", "Eglwys Priordy Ewenni ym Mro Morgannwg, y priordy Normanaidd y mae corff ei eglwys yn dal yn eglwys y plwyf", "Ruth Sharville, CC BY-SA 2.0"),
+ "st-dogmaels-abbey": ("St Dogmaels Abbey - geograph.org.uk - 4588185.jpg", "The ruins of St Dogmaels Abbey, the house of the monks of Tiron by the Teifi", "Adfeilion Abaty Llandudoch, tŷ mynaich Tiron ger afon Teifi", "Deborah Tilley, CC BY-SA 2.0"),
+ "brecon-cathedral": ("Brecon Cathedral - geograph.org.uk - 4251337.jpg", "Brecon Cathedral, once the priory church of St John the Evangelist", "Eglwys Gadeiriol Aberhonddu, eglwys priordy Sant Ioan yr Efengylydd gynt", "Philip Pankhurst, CC BY-SA 2.0"),
+ "llangorse-crannog": ("Crannog at Llangorse Lake.jpg", "The crannog, Ynys Bwlc, on Llyn Syfaddan, the royal island of the kings of Brycheiniog", "Y crannog, Ynys Bwlc, ar Lyn Syfaddan, ynys frenhinol brenhinoedd Brycheiniog", "Qcne, CC0"),
+})
