@@ -13,7 +13,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 | Which file holds what | the table in `README.md` |
 | Open jobs | `notes/master-list.md` (everything, by date), then `TODO.md` |
 
-`notes/skills-archive.md` is about 430 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
+`notes/skills-archive.md` is about 480 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
 
 ## Saving usage (Ifan's rule, 18 November 2026)
 
