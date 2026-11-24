@@ -83,7 +83,7 @@ def fix_stops(code):
     back where they were last. The point a stop looks at can sit over a gap in the land (the Harlech gatehouse), and on
     a phone the "Castle" view sits off the land, so a stop could be pulled back to wherever the reader had been. Now
     only the camera is checked, never while a stop's flight is running, and only once the camera has been on the land
-    (so a view that starts off the land can still turn). Returns the code and how many of the 4 changes it made."""
+    (so a view that starts off the land can still turn). Returns the code and how many changes it made (3 or 4 means all)."""
     n = 0
     code, k = re.subn(r"\((\w+)===-1/0\|\|(\w+)===-1/0\)&&(\w+)&&\((\w+)\.x=\3\.x,\4\.z=\3\.z,(\w+)\.x=(\w+)\.x,"
                       r"\5\.z=\6\.z,\2=(\w+)\(\5\.x,\5\.z\)\)",
@@ -102,6 +102,14 @@ def fix_stops(code):
                       r"let{end:\1,target:\2}=\3(\4),\5=\1.x!==\4.p[0]||\1.z!==\4.p[2]?\4.fov??39:__hwFov(\4.fov??39);",
                       code, count=1)
     n += k
+    # Newer viewers (Harlech, 24 Nov 2026 evening) jump straight to a stop instead of flying there, and pull back or
+    # widen some stops on phones themselves (cameraPose, landmarkFov). A jump must never be pulled back to the last
+    # spot, so the land check is skipped for the jump itself; and a stop his code neither pulls back nor widens gets
+    # the same wider phone view as above.
+    code, k = re.subn(r"(let\{end:(\w+),target:(\w+)\}=\w+\((\w+)\),(\w+)=\4\.fov\?\?39,(\w+)=([^;]*?)\?(\w+)\(\5,(\w+)\.aspect\):\5;)"
+                      r"(\9\.fov=\6,\9\.updateProjectionMatrix\(\),)",
+                      r"\1\6===\5&&Math.abs(\2.x-\4.p[0])+Math.abs(\2.z-\4.p[2])<.01&&(\6=__hwFov(\5));\10__hwCam.on=!1,", code, count=1)
+    n += 2 * k
     return ("self.__hwCam={on:!1,free:!1};self.__hwFov=f=>{let a=innerWidth/innerHeight;if(a>=1.25)return f;"
             "return Math.min(100,Math.max(f,Math.atan(Math.tan(f*Math.PI/360)*1.25/a)*360/Math.PI))};" + code, n)
 
@@ -130,8 +138,8 @@ def main(outdir, rid):
     j = s.find("</script>", i)
     with open(os.path.join(dest, "app.js"), "w", encoding="utf-8") as fh:
         code, k = fix_stops(s[i + 8:j])
-        if k != 4:
-            print(f"warning: the stop-button fix matched {k} of 4 places; check the stops by hand (SKILLS.md)")
+        if k < 3:
+            print(f"warning: the stop-button fix matched only {k} places; check the stops by hand (SKILLS.md)")
         fh.write(code)
     s = s[:i] + LOADER.replace("__V__", V) + s[j + 9:]
     mb = round(sum(os.path.getsize(os.path.join(dest, f)) for f in os.listdir(dest)) / 1e6)

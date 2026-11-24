@@ -7,7 +7,7 @@
 const {chromium}=require('playwright');
 (async()=>{
 const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
-for(const vp of [{width:412,height:900},{width:640,height:360}]){
+for(const vp of (process.env.VPS?JSON.parse(process.env.VPS):[{width:412,height:900},{width:640,height:360},{width:1366,height:768}])){
 const p=await b.newPage({viewport:vp});
 await p.goto(process.argv[2]);await p.click('#hw-go');
 await p.waitForFunction(()=>document.querySelector('canvas')?.dataset.ready==='true',null,{timeout:240000});

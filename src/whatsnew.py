@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "Harlech Castle in 3D, made new again", "Castell Harlech mewn 3D, wedi’i wneud o’r newydd",
+     "I have rebuilt my 3D Harlech of about 1325 with finer stonework, truer doors and windows, and the small postern gate between the northern towers, shut with its timber door above the worn track down onto Castle Rock. Walk round it, from the eastern bridge to the Water Gate on the sea.",
+     "Rwyf wedi ailadeiladu fy Harlech 3D o tua 1325 gyda gwaith cerrig manylach, drysau a ffenestri cywirach, a’r porth bach cefn rhwng y tyrau gogleddol, ar gau gyda’i ddrws pren uwchben y llwybr treuliedig i lawr at Graig y Castell. Crwydrwch o’i amgylch, o’r bont ddwyreiniol hyd at Borth y Dŵr ar y môr.",
+     "court-harlech.html"),
     ("2026-11-24", "Thirty more pages made fuller tonight", "Deg ar hugain yn rhagor o dudalennau yn llawnach heno",
      "Five-minute reads or more, in English and Welsh: Ernest Jones, Idris Davies, Steve Jones, Euddogwy, John Charles, Billy Meredith, Ieuan Fardd, Megan Lloyd George, Stepney Davies, Paul Aurelian and Isaac Roberts; Llyfr Ancr and the Oxford Ovid class-book; Twm Siôn Cati; Hen Wlad Fy Nhadau, Barclodiad y Gawres, the Message of Peace and Goodwill and the Wales Millennium Centre; Mynachlog-ddu and St Dogmaels; and battles from Brunanburh, Bryn Onnen and Rhodri’s win over the Vikings to Radnor, Builth, Caereinion and the Llanelli railway strike.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Ernest Jones, Idris Davies, Steve Jones, Euddogwy, John Charles, Billy Meredith, Ieuan Fardd, Megan Lloyd George, Stepney Davies, Pol Aurelian ac Isaac Roberts; Llyfr Ancr a llyfr dosbarth Ofydd Rhydychen; Twm Siôn Cati; Hen Wlad Fy Nhadau, Barclodiad y Gawres, Neges Heddwch ac Ewyllys Da a Chanolfan Mileniwm Cymru; Mynachlog-ddu a Llandudoch; a brwydrau o Brunanburh, Bryn Onnen a buddugoliaeth Rhodri ar y Llychlynwyr i Faesyfed, Llanfair-ym-Muallt, Caereinion a streic y rheilffordd yn Llanelli.",

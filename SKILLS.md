@@ -150,6 +150,11 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - `seo.tidy_title` never cuts inside brackets or quotes. `src/titlecheck.py` runs at the end of the build and warns on missing, repeated or half-cut titles; fix those in `TITLES` / `TITLES_CY` (`src/seo.py`) or `src/seo_gsc.py`.
 - To list every title after a build: walk `_site`, read `<title>` and `<h1>`, group by language, count repeats.
 
+### Updating one of Ifan's 3D models when his viewer changes (24 November 2026)
+- Re-run `tools/add_recon.py "<staged outputs>" <id>`; it warns if `fix_stops()` matched fewer than 3 places. Ifan's newer viewer (Harlech, 24 Nov evening) jumps straight to a stop (no flight) and widens Great gatehouse, Inner ward and Great Hall on phones itself (`landmarkFov`), so `fix_stops()` now also turns off the land check for the jump and gives the stops he leaves alone (Water Gate) the wider phone view.
+- Test: copy the folder to the scratchpad, add `window.__h={t,n};` after `let R=!0,C=0,P=0;` in the copy's `app.js`, then run `tools/recon_stops_test.js` once per screen size in parallel (`VPS='[{"width":412,"height":900}]'`); software 3D is slow, about 10+ minutes each.
+- The card picture is `poster.webp`; if his preview is older than his model, retake it from the Castle view at 1200×800 with everything but `#scene` hidden.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
