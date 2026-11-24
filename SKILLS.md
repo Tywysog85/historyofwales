@@ -12,13 +12,13 @@ One line per topic: **here** means a section of this file; anything else is an a
 
 - **Domain, DNS, email address:** DNS at Cloudflare, 123-reg is only the registrar (here, Publishing); "Custom domain", "Email address" (ImprovMX in, Brevo out, one SPF line).
 - **Publishing:** the PC publishes `main` every 2 h on the hour; publish at once with `schtasks /run`; IndexNow; stuck "git pull refused" (here, Publishing). Older: "Cloudflare Pages", "Publishing without GitHub Actions", "GitHub Pages via GitHub Actions", "Moving to a new repository".
-- **The Mini-PC:** PC copy and its 6 PM update (here); jobs pushed from the cloud with `tools/pc_jobs.json` (here); scheduled tasks need a PowerShell line from Ifan (here, New skills); Remote Control for git and long runs; reading blocked sites through its built-in browser ("Reading blocked sources through the PC's built-in browser").
+- **The Mini-PC:** PC copy and its 6 PM update (here); jobs pushed from the cloud with `tools/pc_jobs.json` (here); scheduled tasks need a PowerShell line from Ifan ("Scheduled tasks on the PC: Ifan runs one line"); Remote Control for git and long runs; reading blocked sites through its built-in browser ("Reading blocked sources through the PC's built-in browser").
 - **GitHub Actions and emails:** Actions off since 18 Nov; manual workflows only; `tools/tell_ifan.sh` for one issue on a real failure (here).
-- **Readers and Google:** GoatCounter and Search Console numbers through PC jobs, weekly Monday report (here, New skills); "Google Search Console", "Showing up in Google and Bing", "Google titles and descriptions", "Google Search Console warnings", "Checking page-not-found errors".
+- **Readers and Google:** GoatCounter and Search Console numbers through PC jobs, weekly Monday report ("Reader numbers and the weekly Monday search report"); "Google Search Console", "Showing up in Google and Bing", "Google titles and descriptions", "Google Search Console warnings", "Checking page-not-found errors".
 - **Addresses and the Menu:** `src/routes.py`, 301s, findable pages, moving a section, the Menu groups, the red "you are here" item (here); "Old addresses forward to the new ones".
 - **Building and checking:** `CARDS=0 python3 build.py`, Windows-safe code (here); five-minute build check ("Five-minute build check"); release check ("The release check"); phone screenshots through a local server ("Phone screenshots need a local server"); repeated wording, Cysill, LanguageTool (archive).
 - **Writing pages:** the checklist (here); long reads, person, event, place, battle, saint and castle pages, five- and ten-minute top-ups (archive, "Moved from New skills"); sources beside claims ("Sources beside the claims"); no Wikipedia.
-- **Pictures:** Commons, Geograph, old-book engravings, museum photos (here); tall pictures without black bars (here); "Photos from Wikimedia Commons", "Sharp pictures", "Copyright check and picture credits on every page".
+- **Pictures:** Commons, Geograph, old-book engravings, museum photos (here); tall pictures without black bars ("Tall pictures without black side bars"); "Photos from Wikimedia Commons", "Sharp pictures", "Copyright check and picture credits on every page".
 - **Library and old books:** archive.org text and hOCR, two-scan votes, EEBO-TCP, Bavarian State Library OCR (archive, "The library…" and the book entries).
 - **3D:** princes' courts in three.js and Blender, 360° pictures, stop pictures with `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's own models with `tools/add_recon.py` ("Ifan's 3D reconstructions"); the home dragon and mountains (archive, "The opening screen").
 - **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week.
@@ -102,28 +102,6 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
-### The mega menu and the new home opening (23 November 2026)
-- Menu headings live in `NAV_GROUPS` (build.py): the twelve ages, then nine (Ifan 24 Nov 2026): Start Here, People, Topics, Stories and Legends, Places and Maps, In 3D and Pictures, Books and Sources, Language and Learning, Play; 5 to 8 links each. Overlaps share one link (library holds texts, documents links the sources, quiz links the weekly quiz); Books and authors periods live on its own page (a 4th item `"sub"` still sets a link in, smaller). Phones: headings start folded (site.js).
-- Home ways in (`src/head.html`): two pill buttons, search box, three slim cards. The intro has no dark box, just a soft text-shadow.
-- Phones: the words band (`.marquee`) and timeline age chips are grids two a row, never a sideways strip.
-- The words band glides by a GPU transform on `.track` (app.js), never by scrollLeft: scrolling snaps to whole pixels and repaints the picture-painted words, which stuttered (Ifan, 23 Nov).
-- Night grade: castle stone `color` cooled (0.8, 0.85, 1.0), crag and moor colours cooled, moonlight on the castle 2.3 at night, and a third finer rock grain (/115) on the mountain crags for crispness.
-- Castle hill blended into the land: `RIDGE_A` and the long skirt in the crag part of `tools/land3d.src.js`; rebuild hero3d.js (`npx esbuild`, three 0.160), raise `hero3d.js?v=`, retake `hero-land-*.webp`.
-- "Read next on this subject" on every subject page (Ifan, 23 Nov 2026): `read_next()` in `build.py`, called from `page()` for article, profile and place pages. Picks the 3 long reads sharing the most rare names with the page (+ any it links to), then the age card. Skip a page with `_RN_SKIP`; long reads keep their own list (`src/related.py`).
-
-### Move a whole section to a new address (24 Nov 2026)
-- Change the folder names in `SECTIONS` in `src/routes.py` (e.g. `"court": ("3d", "3d", "courts")`); every page and link follows.
-- Add 301s for the old folder in `redirects()` there: `/en/old` , `/en/old/` and `/en/old/* /en/new/:splat` (Cloudflare splat), same for Welsh.
-- Update `SITEMAP_GROUPS` in `src/seo.py`. Build once; check `_site/_redirects` and that the old folder is gone.
-
-### A long read with a new Commons picture, from the cloud (24 November 2026)
-- Commons answered from the cloud this time: add an `EXTRA` line and a `PAGE` line in `src/pictures.py` ("c:<file>"), build, then `python3 tools/fetch_photos.py` saves the WebP copies; commit them with `src/photo_files.json`. If it gets 429, use the GitHub route.
-- A timeline event in a long read's `EVENTS` makes its own event page, which must pass the five-minute check too: leave `EVENTS` empty unless the event has a long text (src/wallace.py).
-
-### Tall pictures without black side bars (24 Nov 2026)
-- Article pictures use `width: auto; max-width: 100%; height: auto; max-height: …; margin: 0 auto` so a tall photo keeps its own shape, centred. Never `width: 100%` + `object-fit: contain` + dark background: that draws black bars beside tall photos.
-- When the Commons API answers 429 from the cloud, read it through the built-in browser on Ifan's PC (`api.php?action=query&list=categorymembers…`); `Special:FilePath` downloads and `tools/fetch_photos.py` still work from the cloud.
-
 ### Old books for a long read straight from archive.org (24 Nov 2026)
 - `https://archive.org/advancedsearch.php?q=title%3A(...)&fl[]=identifier&output=json` finds the scan; `/download/<id>/<id>_djvu.txt` gives its text from the cloud. Even rough EEBO scans (Charles Edwards, 1675) are readable enough to quote word pairs. Check every quoted line there before writing (src/losttribes.py).
 - Commons `Special:FilePath/<file>` and `index.php?title=File:<file>&action=raw` (author and licence) still answer when the API gives 429.
@@ -136,25 +114,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - `src/menuon.py` runs over every page before the English/Welsh split: it clears any old `class=on` marks, then turns red exactly one big-list item (the section) and one group link (the page, else its list page) plus that group heading. It works on old page names (`court-x.html`), so moves like /en/courts → /en/3d need no change.
 - New kind of page: add its name or prefix to `BIG` in `src/menuon.py` (longest prefix wins).
 
-### Scheduled tasks on the PC: Ifan runs one line (23 Nov 2026)
-- The PC refuses to let Claude make or change Windows scheduled tasks (even by Remote Control). Write one PowerShell line, e.g. `Set-ScheduledTask -TaskName "History of Wales publish" -Trigger (New-ScheduledTaskTrigger -Daily -At 00:00)` (plus a repeat every 2 h), and give Ifan click-by-click steps: Start, type PowerShell, open it, paste, Enter.
-- Running an existing task is allowed: `schtasks /run /tn "<task name>"`. Check with `schtasks /query /tn "<task name>" /v /fo list`.
-
-### Reader numbers and the weekly Monday search report (23 Nov 2026)
-- The cloud can't reach goatcounter.com or Google's API, so ask the PC: push `tools/pc_jobs.json` with `"do": ["stats", "search"]`. Within ~20 min it pushes `notes/goatcounter-latest.json` and `notes/searchconsole-latest.json` to your branch (keys live only on the PC: `notes/goatcounter.md`, `notes/searchconsole.md`).
-- `python3 tools/search_report.py --out report.md [--prev last-week.json]` turns both into a short plain-words report for Ifan (Mondays ~10 AM): clicks, searches, pages to improve. Google runs ~2 days behind.
-
-### Section pages: the big title is the section's name (23 Nov 2026)
-- In `hero(...)` in `build.py` the small line above comes first, the big white title second: a section page passes e.g. `"Legends of Wales", "Chwedlau Cymru", "Legends", "Chwedlau"`. Keep the big title the section's own name, as the Menu says it.
-
 ### 360° court pictures load first time, button order (24 Nov 2026)
 - Court page buttons (`src/llys.py`, `src/courts.py`): "Enter the court", then "See it as in real life (360°)", then "See it in pictures". The 360° view shows a "Loading…" pill (`.ll-load`) until its picture has loaded, then draws; never draw before `img.onload`, or the first tap shows black.
 
 ### Sweeping a phrase off the whole site (24 Nov 2026)
 - To take a wording off every page (e.g. "Ifan asked", now banned in page text: his name is only in the "By Ifan" byline), `grep -rn` in `src/`, `tools/` and `src/static/`, rewrite each line in the site's own "I" voice, add the rule to `EDITORIAL.md`, build once and grep `_site` to be sure none is left. Older: "Taking a word off the whole site".
-
-### One master list of open jobs (23 Nov 2026)
-- `notes/master-list.md` holds everything still to do, by date, linked from `TODO.md` and `CLAUDE.md`. When a job is done, delete its line; when Ifan asks for something new that waits, add it there.
 
 ### Feeds, grouped news and long lists (24 Nov 2026)
 - Feed ids: `news_ids()` in build.py gives each NEWS line date+link, and -2, -3 for repeats counted from the oldest, so old ids never change; the build stops on a clash. Welsh feed is `feed-cy.xml` (`feed_xml(cy=True)`); Welsh pages point to it.
@@ -165,57 +129,19 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 `src/cymraeg_rule.py` runs in build.py after the split, before Title Case: on English pages and the data files (data.js, search.json…) it turns the language into "Cymraeg" and "the Welsh" (people) into "the Cymry", with rules that fire only when the words around make the meaning sure (verb + Welsh, in Welsh + punctuation, Welsh word/spelling…). It skips lang="cy", quotes, <i>/<cite>/<blockquote>, source titles and the Library books' own words, like titlecase.py.
 The build log gives counts and lists leftover language uses ("Still says 'Welsh'…"): reword those in the source. To try a change fast without a rebuild, run the rules over `_site/en` (fix_page on each file) and diff.
 
+### Finding and closing empty gaps on a page (24 November 2026)
+- Measure, don't guess: a short Playwright script prints each block's top and bottom (`getBoundingClientRect` + `scrollY`); a gap is where one block ends well before the next starts.
+- Map pages (`/en/sites`, `/en/castles`, `src/castles.css`): the side panel beside the map was taller than the map, so a big gap opened under the map. Now the search and filters run across the top, the side card fills exactly the map's height (absolute inside a stretched `.cm-side`, scrolls inside), and the intro sits in `.cm-intro` straight under the map, full width.
+- Phones: tools, map, intro, then the side card, one column. Sections add 112px padding top and bottom on PC, so a page's last section before Further Reading can take `padding-bottom:2rem`.
+
+### "Use my location" never guesses (24 November 2026)
+- All "Use my location" buttons (home, Places map, Plan a day out) go through `hwFindMe` in `src/static/site.js`; the castles map has its own in `castles.js`.
+- A browser that was allowed once does not ask again, and a PC with Windows Location off answers with a rough guess from the internet connection (Ifan got Chepstow). So: a fix rougher than 3 km, or one outside Wales, fails with a plain "type your town" message; never start from a guessed town.
+- Test with Playwright: `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`, click the button, read the message.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
-### Fourth site check: scans, long lists, picture overflow (24 November 2026)
-- Plain scan mistakes in the Library's English (tbe/tlie, IVIay, "may he he", "in in", "some- what"): `python3 tools/library/fix_scan_errors.py --dry` to see, then without `--dry`. It never touches the translators' wording or the Welsh/Latin columns. Parts with 10+ garbled words show an "uncorrected scan" note by themselves (`scan_note` in `src/library.py`).
-- A picture with an inline `style="max-width:795px"` beats a stylesheet `max-width:100%`: use `!important` in narrow columns (`.lit-side`), or the page scrolls sideways.
-- Long lists: /en/people/ shows 60 at a time ("Show 60 more", `pStep` in `src/app.js`), On this day opens only this month (other months behind a button; #d-MM-DD links open theirs), picture credits show 20 a letter; searches still find everything.
-- Ifan's 3D models each get a site page `court-<id>.html` = /en/3d/<id>, /cy/3d/<id> (`recon_page` in build.py); the bare viewer /recon/<id>/ is noindex.
-
-### Title Case on every English heading (24 November 2026)
-- `src/titlecase.py`, run in build.py just after the English/Welsh split, on English pages only: h1–h4, `summary.eyebrow` (Menu group names), the Menu's big links, card titles (`st-t`, `cc-t`, `ct-t`).
-- It only capitalises words that start small, so names stay as written; small words (a, the, of, and, in…) stay small unless first, last or after a colon or dash; Welsh name words (ap, ferch, y, yr) stay small.
-- Left alone: anything in `lang="cy"`, quotes ‘…’ “…”, `<i>`/`<em>`/`<cite>`, `<small>`, `class="keep-case"`, and Library book text (headings above "Where these words come from").
-- To test one heading: `cd src && python3 -c 'import titlecase as T; print(T.title_case_html("Read next on this subject"))'`.
-
-### Stop buttons in Ifan's 3D always land on the same view (24 November 2026)
-- Bug: his viewer's "keep the camera over the land" check put camera AND aim point back to the last spot if either was off the land; the Harlech gatehouse aim point sits over a gap in the land, so Great gatehouse / Inner ward landed wherever the reader had last been (worst on phones, where the Castle view starts off the land).
-- Fix: `fix_stops()` in `tools/add_recon.py` (runs on every re-add; warns if it matches fewer than 3 places): only the camera is checked, never during a stop's flight, and only once the camera has been on the land. Ifan's model is untouched. On upright phones it also widens the view (to match a 5:4 PC screen, max 100°) so a stop's subject isn't cut off, except stops his code already pulls back.
-- Test: serve a copy, expose camera with `window.__h={t,n}`, click each stop from every other stop and from a random view with Playwright (swiftshader); the end position must be identical. Change `V` in index.html when app.js changes (cache).
-
-### Cysill rounds run on the PC itself (24 November 2026)
-- Running in a session on the Mini-PC, no branch hand-off is needed: build the site at an older commit in a clone, extract both with `tools/cysill/ext.py` and keep only the new Welsh (`pick.py`, `round.py`), then `cyrun.py` over `rhan-NN.txt`. 8,322 sentences gave 1,756 flags in 11 minutes; `triage.py` cut them to ~740 to read; 45 real fixes.
-- Make fixes in a fresh clone with `git config core.autocrlf false` set *before* checkout (`git clone --no-checkout`, set it, then `git checkout`), or every file shows as changed; `sed -i 's/\r$//'` the files if it happens.
-- A source string can be split over two lines in `src/*.py` (`"…ei "\n "fod yn…"`), so an exact find-and-replace can miss it: search with Python across the joined text and fix those by hand.
-- New real slips: `yn lochesau`/`y lochesau` (plurals and `ll` after `yn` never mutate), `y mur Rufeinig` (mur is masculine), `eglwys blwyf`, `y ddysg`, `y ddarfodedigaeth`, `y teyrnasiad hwnnw`, `ei phonciau` (a quarry), `pedwar porth`/`pedwar aradr`, `un droedfedd`, `a fu fyw`, `â Pharaguay`, `yn Nhrelew`, `o Wersyllt`, `i Feuno`. Keep: newspaper `Y Drafod`, `Fforest y Ddena`, `liw nos`, English place names after `i`/`o` (`i Birmingham`).
-
-### Security rules, hidden notes and the language switch (24 Nov 2026)
-- **Content-Security-Policy** lives in `src/static/_headers`. Before changing it, serve `_site` locally with the header added (a tiny Python server) and open home, a 3D tour (press its button), maps and the quiz in Playwright, listening for `securitypolicyviolation`; first prove the test catches a bad rule (`script-src 'self'` alone must report the inline scripts). The 3D models need `'wasm-unsafe-eval'` and `worker-src blob:`. `! Access-Control-Allow-Origin` drops Cloudflare's default `*`.
-- **Our `<!-- notes -->` never reach the public page:** `strip_notes()` in `build.py` `write()` removes comments that start with a space; markers with no space (`<!--read-next-->`, `<!--pi-->`) stay because later checks read them.
-- **Numbers in body.html come from the data** (`__NEVENTS__`, `__NPEOPLE__`…), never typed by hand, so they never fall behind.
-- **Language switch** shows English / Cymraeg at 800–1119 px and from 1260 px, EN / CY elsewhere (`.ln-s` / `.ln-l` in `v6.css`, `_switch()` in `src/welshpages.py`); checked with a Playwright width sweep that the bar never overflows.
-
-### Lighter CSS and JS, contents lists, tap targets (24 Nov 2026)
-- `src/cssmin.py`: site.css loses rules whose class no page or script uses, then comments and spaces (365 → 302 KB). Pages stay identical: check by screenshotting a few pages before and after and diffing the pixels (PIL `ImageChops.difference`).
-- `src/jsmin.py`: comments and spaces out of every script under 300 KB (line breaks kept, so nothing changes). Proved safe by `esbuild --minify` giving the same output for the old and new file.
-- `src/contents.py`: any page with 4+ of its own `<h2>` sections gets an "On this page / Ar y dudalen hon" box (long-read look), after the Welsh split.
-- `src/a11y.css` (loaded last): 44 px tap targets on phones; `:root :is(...)` so it beats page rules. The Cymru heading's letters are `aria-hidden`, one hidden line names it.
-
-### Truer "Last updated" dates, folded events, triad links (24 Nov 2026)
-- `src/seo.py` `_fingerprint2`: the date moves on only when the words (case ignored) or pictures in `<main>` change, not for markup, Title Case or the credits strip. Rows carry a third item `2`; older rows are compared the old way once (`OLD_DOC_FIXES` puts back markup changed in the same build).
-- If the live `seo-lastmod.json` can't be read, the build uses the last `_site` copy (`remember_local`) instead of dating every page today. Keep the file public: the build reads it.
-- Y Wladfa dates have no page of their own: `FOLD_AT` in `src/overseas.py` sends each to its heading's id on the story (`EP.href`, `D.EVA` in app.js).
-- Search items can carry `#id` (triads: `triads.html#tri-N`). Welsh dates: `date_cy` now turns "the 11th century" into "yr 11eg ganrif" (yr before 8 and 11).
-- `http://www.` 404 is a Cloudflare setting (Always Use HTTPS / redirect rule), not the repo.
-- Accessibility statement: `accessibility_page()` in `src/about.py` (/en/accessibility, /cy/accessibility), footer "Accessibility" link and About section. Keep its "what does not work" list true when features change.
-
-### Cysill round two (24 November 2026)
-- 15,160 sentences (new and changed people and places pages) gave 3,000+ flags; reading only flags with a grammar note, plus close misspellings, left ~1,500 lines and 80 fixes. Clone the fix copy with `git clone --no-checkout`, set `core.autocrlf false`, then check out: no line-ending noise.
-- A global find-and-replace must skip `src/library_texts/` (old books such as Cymru Fu keep their own spelling, e.g. `y darfodedigaeth`).
-- More slips: `o Orseinon`, `y ddarfodedigaeth`, `gyda thua`, `ym mhob`/`ym mhlwyf` (not `yn mhob`), `ym Mehefin`, `eu hiarll`, `y drydedd Gamp Lawn`, `pedwaredd fuddugoliaeth`, `dim gwrthwynebiad` (no mutation after `dim`), `tri phorthcwlis`, `tri llys`, `yn fyrdwn`, `y ddringfa`.
 
 ### Browser titles check (24 November 2026)
 - A tab shows only a title's first words, so the part that tells pages apart comes first. Library chapters: `ch_title()` in `src/library.py` puts the chapter before the book ("Robin Ddu Ddewin · Cymru Fu · History of Wales"), in both languages.

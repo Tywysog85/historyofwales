@@ -330,6 +330,8 @@
     nearBtn.disabled = true;
     navigator.geolocation.getCurrentPosition(function (p) {
       nearBtn.disabled = false;
+      /* a fix rougher than 3 km is only a guess from the internet connection: never pretend to know (24 Nov 2026) */
+      if ((p.coords.accuracy || 0) > 3000) return nearMsg("Sorry, I couldn’t find where you really are. Your device only made a rough guess from your internet connection. Turn on Location in your device’s settings, or pick a castle on the map instead.", "Mae’n ddrwg gen i, methais â chanfod ble rydych chi go iawn. Dim ond amcan bras o’ch cysylltiad rhyngrwyd a roddodd eich dyfais. Trowch Leoliad ymlaen yng ngosodiadau’ch dyfais, neu dewiswch gastell ar y map yn lle hynny.");
       you = { lat: p.coords.latitude, lon: p.coords.longitude };
       var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
       var pt = project(you.lat, you.lon);
