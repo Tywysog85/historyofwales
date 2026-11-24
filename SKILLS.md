@@ -139,6 +139,11 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - A browser that was allowed once does not ask again, and a PC with Windows Location off answers with a rough guess from the internet connection (Ifan got Chepstow). So: a fix rougher than 3 km, or one outside Wales, fails with a plain "type your town" message; never start from a guessed town.
 - Test with Playwright: `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`, click the button, read the message.
 
+### Castles and princes' courts in 3D, kept apart (24 November 2026)
+- Wales in 3D (`courts.html`, /en/3d/) has two groups: "Castles in 3D" (Ifan's reconstructions from `src/recon3d.py`, then Dolwyddelan, Dinefwr) and "Courts in 3D" / "Llysoedd mewn 3D" (Llys Rhosyr, Sycharth, Garth Celyn, Aberffraw, Glyndyfrdwy).
+- The groups are `CASTLE_IDS` in `src/courts.py` (and `MOUND_IDS`, empty now: Ifan tried "Courts on a Mound" and dropped it); `group(cid)` names a tour's group, `COURTS.games("castle"/"court")` gives each.
+- A tour page's "More … in 3D" row and its ← → buttons stay inside its own group. Addresses did not change.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
