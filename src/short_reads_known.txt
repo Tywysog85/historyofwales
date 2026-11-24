@@ -18,15 +18,11 @@ battles/blenheim
 battles/bosworth
 battles/boulogne
 battles/bron-yr-erw
-battles/brunanburh
 battles/bryn-glas-pilleth
-battles/bryn-onnen
-battles/builth-taken
 battles/bunker-hill
 battles/buttington
 battles/cadwallons-last-battle
 battles/cadwgan-in-dyfed
-battles/caereinion-castle
 battles/caergybi-and-llyn-raided
 battles/caerphilly
 battles/camddwr
@@ -159,7 +155,6 @@ battles/namur
 battles/nevern-castle-taken
 battles/newport-castle-broken
 battles/offas-raids
-battles/owain-in-gorwennydd
 battles/owain-lawgoch-on-guernsey
 battles/owain-takes-carmarthen
 battles/painscastle
@@ -172,8 +167,6 @@ battles/poitiers
 battles/pwll-melyn
 battles/pwlldyfach
 battles/pwllgwdig
-battles/radnor
-battles/rhodri-beats-the-vikings
 battles/rhyd-y-groes
 battles/rhys-ap-tewdwrs-last-battle
 battles/rorkes-drift
@@ -203,7 +196,6 @@ battles/the-flemings-take-rhos
 battles/the-great-redan
 battles/the-landing-in-mon
 battles/the-liberation-of-brussels
-battles/the-llanelli-railway-strike
 battles/the-lord-rhys-takes-the-castles
 battles/the-menai-1098
 battles/the-mercian-invasions
@@ -229,11 +221,9 @@ battles/the-sons-of-idwal-in-dyfed
 battles/the-tithe-war-mochdre
 battles/the-usk-raid
 battles/the-vale-of-clwyd-maes-maen-cymro
-battles/the-viking-fleet-in-the-severn
 battles/the-vyrnwy
 battles/tsingtao
 battles/twt-hill
-battles/tywyn-raided
 battles/victory-at-leominster
 battles/waterloo
 battles/william-rufus-in-wales
@@ -246,7 +236,6 @@ books/bardd-cwsc
 books/basingwerk
 books/black
 books/boston
-books/classbook
 books/cwta-cyfarwydd
 books/de-trinitate
 books/drych
@@ -257,7 +246,6 @@ books/laws
 books/lewys-glyn-cothi
 books/llandeilo
 books/llanstephan-1
-books/llyfr-ancr
 books/martianus
 books/myddfai
 books/myvyrian
@@ -291,7 +279,6 @@ events/another-grand-slam
 events/armes-prydein
 events/art-in-kendricks-cave
 events/asser-writes-alfreds-life
-events/barclodiad-y-gawres
 events/barry-docks-open
 events/barti-ddu
 events/battle-of-chester
@@ -360,7 +347,6 @@ events/gwynfor-evans-elected
 events/hafod
 events/half-and-half
 events/harlech-and-aberystwyth
-events/hen-wlad-fy-nhadau
 events/henry-ii-turned-back
 events/henry-morgan-at-panama
 events/hywel-dda-dies
@@ -533,7 +519,6 @@ events/the-lord-rhys-dies
 events/the-mabinogion-in-english
 events/the-mckinley-tariff
 events/the-merthyr-rising
-events/the-message-of-peace-and-goodwill
 events/the-methodists-break-away
 events/the-microphone
 events/the-millennium-stadium
@@ -579,7 +564,6 @@ events/the-university-of-wales
 events/the-victory-at-badon
 events/the-vikings-driven-from-mon
 events/the-visions-of-the-sleeping-bard
-events/the-wales-millennium-centre
 events/the-war-of-1282-begins
 events/the-welsh-bible
 events/the-welsh-not
@@ -637,7 +621,6 @@ legends/lludd
 legends/llynyfan
 legends/melangell
 legends/owain
-legends/twm
 legends/tylwyth
 mabinogion/geraint
 mabinogion/peredur
@@ -677,7 +660,6 @@ people/betty-campbell
 people/beuno
 people/bill-frost
 people/billy-hughes
-people/billy-meredith
 people/blanche-parry
 people/bleddyn-ap-cynfyn
 people/blodeuwedd
@@ -822,8 +804,6 @@ people/emlyn-williams
 people/emrys-ap-iwan
 people/emrys-wledig
 people/enid
-people/ernest-jones
-people/euddogwy
 people/eugrad
 people/evan-james
 people/evan-james-williams
@@ -902,19 +882,16 @@ people/hywel-ab-owain
 people/hywel-fychan
 people/hywyn
 people/ian-woosnam
-people/idris-davies
 people/idwal-foel
 people/iestyn
 people/iestyn-ap-gwrgant
 people/ieuan-ap-sulien
-people/ieuan-fardd
 people/ieuan-gwas-padrig
 people/ifor-williams
 people/ilar
 people/ioan-gruffudd
 people/iolo-goch
 people/iorwerth-peate
-people/isaac-roberts
 people/isho
 people/islwyn
 people/ivor-allchurch
@@ -928,7 +905,6 @@ people/jemima-nicholas
 people/jim-griffiths
 people/john-ap-john
 people/john-cale
-people/john-charles
 people/john-davies-mallwyd
 people/john-dee
 people/john-evans-waunfawr
@@ -1007,7 +983,6 @@ people/matholwch
 people/max-boyce
 people/meddygon-myddfai
 people/medrawd
-people/megan-lloyd-george
 people/meic-stephens
 people/meic-stevens
 people/meilyr-brydydd
@@ -1055,7 +1030,6 @@ people/peris
 people/peulin
 people/phil-campbell
 people/philip-jones-griffiths
-people/pol
 people/pryce-pryce-jones
 people/pryderi
 people/prydydd-y-moch
@@ -1113,8 +1087,6 @@ people/simon-weston
 people/sion-dafydd-rhys
 people/sir-john-owen
 people/stanley-baker
-people/stepney-davies
-people/steve-jones
 people/stinan
 people/sulien-sant
 people/t-e-lawrence
@@ -1777,7 +1749,6 @@ towns/mold
 towns/monmouth
 towns/morriston
 towns/mumbles
-towns/mynachlog-ddu
 towns/narberth
 towns/neath
 towns/nelson
@@ -1820,7 +1791,6 @@ towns/senghenydd
 towns/shotton
 towns/six-bells
 towns/st-davids
-towns/st-dogmaels
 towns/swansea
 towns/talgarth
 towns/talysarn
