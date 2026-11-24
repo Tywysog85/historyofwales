@@ -77,6 +77,28 @@ def gate(s, rid, mb):
     return s
 
 
+def fix_stops(code):
+    """Make every stop button land on the same view from wherever the reader was (Harlech, 24 Nov 2026).
+
+    His viewer keeps the camera over the land: if the camera OR the point it looks at is off the land, it puts both
+    back where they were last. The point a stop looks at can sit over a gap in the land (the Harlech gatehouse), and on
+    a phone the "Castle" view sits off the land, so a stop could be pulled back to wherever the reader had been. Now
+    only the camera is checked, never while a stop's flight is running, and only once the camera has been on the land
+    (so a view that starts off the land can still turn). Returns the code and how many of the 3 changes it made."""
+    n = 0
+    code, k = re.subn(r"\((\w+)===-1/0\|\|(\w+)===-1/0\)&&(\w+)&&\((\w+)\.x=\3\.x,\4\.z=\3\.z,(\w+)\.x=(\w+)\.x,"
+                      r"\5\.z=\6\.z,\2=(\w+)\(\5\.x,\5\.z\)\)",
+                      r"\1===-1/0&&\3&&__hwCam.on&&!__hwCam.free&&(\4.x=\3.x,\4.z=\3.z,\5.x=\6.x,\5.z=\6.z,"
+                      r"\2=\7(\5.x,\5.z),\1=0),__hwCam.on=\1!==-1/0", code, count=1)
+    n += k
+    code, k = re.subn(r"(let \w+=Math\.min\(\.065,[^;]*;)if\((\w+)=(\w+),(\w+)\)\{", r"\1__hwCam.free=!!\4;if(\2=\3,\4){",
+                      code, count=1)
+    n += k
+    code, k = re.subn(r"\?\((\w+)=null,(\w+)\.fov=", r"?(__hwCam.free=!0,\1=null,\2.fov=", code, count=1)
+    n += k
+    return "self.__hwCam={on:!1,free:!1};" + code, n
+
+
 def main(outdir, rid):
     html = [f for f in os.listdir(outdir) if f.endswith(".html")]
     src = os.path.join(outdir, f"{rid}.html") if f"{rid}.html" in html else os.path.join(outdir, html[0])
@@ -100,7 +122,10 @@ def main(outdir, rid):
     i = s.rfind("<script>")
     j = s.find("</script>", i)
     with open(os.path.join(dest, "app.js"), "w", encoding="utf-8") as fh:
-        fh.write(s[i + 8:j])
+        code, k = fix_stops(s[i + 8:j])
+        if k != 3:
+            print(f"warning: the stop-button fix matched {k} of 3 places; check the stops by hand (SKILLS.md)")
+        fh.write(code)
     s = s[:i] + LOADER.replace("__V__", V) + s[j + 9:]
     mb = round(sum(os.path.getsize(os.path.join(dest, f)) for f in os.listdir(dest)) / 1e6)
     s = gate(s, rid, mb)

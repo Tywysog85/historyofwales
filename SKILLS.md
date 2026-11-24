@@ -176,3 +176,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - It only capitalises words that start small, so names stay as written; small words (a, the, of, and, in…) stay small unless first, last or after a colon or dash; Welsh name words (ap, ferch, y, yr) stay small.
 - Left alone: anything in `lang="cy"`, quotes ‘…’ “…”, `<i>`/`<em>`/`<cite>`, `<small>`, `class="keep-case"`, and Library book text (headings above "Where these words come from").
 - To test one heading: `cd src && python3 -c 'import titlecase as T; print(T.title_case_html("Read next on this subject"))'`.
+
+### Stop buttons in Ifan's 3D always land on the same view (24 November 2026)
+- Bug: his viewer's "keep the camera over the land" check put camera AND aim point back to the last spot if either was off the land; the Harlech gatehouse aim point sits over a gap in the land, so Great gatehouse / Inner ward landed wherever the reader had last been (worst on phones, where the Castle view starts off the land).
+- Fix: `fix_stops()` in `tools/add_recon.py` (runs on every re-add; warns if it matches fewer than 3 places): only the camera is checked, never during a stop's flight, and only once the camera has been on the land. Ifan's model is untouched.
+- Test: serve a copy, expose camera with `window.__h={t,n}`, click each stop from every other stop and from a random view with Playwright (swiftshader); the end position must be identical. Change `V` in index.html when app.js changes (cache).
