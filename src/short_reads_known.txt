@@ -255,7 +255,6 @@ books/historia
 books/jesus-20
 books/laws
 books/lewys-glyn-cothi
-books/llandaf
 books/llandeilo
 books/llanstephan-1
 books/llyfr-ancr
@@ -412,7 +411,6 @@ events/owain-is-never-taken
 events/owain-sweeps-the-south
 events/owain-tudur-and-the-queen
 events/pantycelyns-first-hymns
-events/parliament-at-machynlleth
 events/patrick-taken-by-irish-raiders
 events/pelagius
 events/penrhyn-quarry-opens-at-caebraichycafn
@@ -649,12 +647,10 @@ people/alexander-cordell
 people/alfred-russel-wallace
 people/alun-hoddinott
 people/alun-lewis
-people/alun-wyn-jones
 people/amr
 people/amwn-ddu
 people/amy-dillwyn
 people/anarawd
-people/andrew-vicari
 people/aneirin
 people/aneurin-bevan
 people/ann-griffiths
@@ -702,7 +698,6 @@ people/cadwaladr
 people/cadwallon
 people/cadwallon-lawhir
 people/cai
-people/camber
 people/canna
 people/caradog-freichfras
 people/caradog-griffith-rhys-jones
@@ -794,7 +789,6 @@ people/dyfnwal-hen
 people/dyfnwal-moelmud
 people/dyfrig
 people/dylan-ail-don
-people/dylan-thomas
 people/edern
 people/edeyrn
 people/edgar-evans
@@ -816,7 +810,6 @@ people/elfoddw
 people/elgar
 people/elidir-mwynfawr
 people/eliffer-gosgorddfawr
-people/elihu-yale
 people/elined
 people/elis-gruffydd
 people/elisedd
@@ -902,14 +895,12 @@ people/henry-v
 people/henry-vaughan
 people/hopcyn-ap-tomos
 people/howell-harris
-people/hugh-griffith
 people/hugh-myddelton
 people/hugh-owen
 people/hugh-owen-thomas
 people/hywel-ab-owain
 people/hywel-fychan
 people/hywyn
-people/ian-rush
 people/ian-woosnam
 people/idris-davies
 people/idwal-foel
@@ -918,13 +909,11 @@ people/iestyn-ap-gwrgant
 people/ieuan-ap-sulien
 people/ieuan-fardd
 people/ieuan-gwas-padrig
-people/ifan-ab-owen-edwards
 people/ifor-williams
 people/ilar
 people/ioan-gruffudd
 people/iolo-goch
 people/iorwerth-peate
-people/isaac-carter
 people/isaac-roberts
 people/isho
 people/islwyn
@@ -1007,7 +996,6 @@ people/marchell
 people/maredudd-ab-owain
 people/margaret-price
 people/marged-ferch-ifan
-people/mark-drakeford
 people/mark-hughes
 people/martin-evans
 people/martyn-lloyd-jones
@@ -1043,7 +1031,6 @@ people/mwrog
 people/mynyddog-mwynfawr
 people/neil-kinnock
 people/nest
-people/neville-southall
 people/nicole-cooke
 people/nidan
 people/non
@@ -1062,7 +1049,6 @@ people/padarn
 people/padrig-ab-alfryd
 people/pantycelyn
 people/parri-ddall
-people/patrick-jones
 people/pedrog
 people/pelagius
 people/peris
@@ -1113,7 +1099,6 @@ people/ron-davies
 people/ross-lovegrove
 people/rowan-williams
 people/rowland-laugharne
-people/roy-jenkins
 people/ruth-jones
 people/ryan-davies
 people/sam-warburton
@@ -1127,7 +1112,6 @@ people/sian-phillips
 people/simon-weston
 people/sion-dafydd-rhys
 people/sir-john-owen
-people/sir-john-williams
 people/stanley-baker
 people/stepney-davies
 people/steve-jones
@@ -1152,7 +1136,6 @@ people/teyrnon
 people/theophilus-evans
 people/thomas-bushell
 people/thomas-button
-people/thomas-charles
 people/thomas-gee
 people/thomas-jones-pencerrig
 people/thomas-lewis
@@ -1163,7 +1146,6 @@ people/tori-james
 people/trillo
 people/tudful
 people/tudno
-people/tudur-aled
 people/tudur-sant
 people/tudwal
 people/twm-carnabwth
@@ -1190,7 +1172,6 @@ people/william-jones-orientalist
 people/william-mathias
 people/william-preece
 people/william-price
-people/william-salesbury
 people/william-wroth
 people/ynyr-gwent
 people/ysbaddaden
@@ -1250,7 +1231,6 @@ places/penmon
 places/penmynydd
 places/pennal
 places/pennantmelangell
-places/penygwryd
 places/plasmawr
 places/pontnewydd
 places/senghennydd
@@ -1717,18 +1697,15 @@ towns/carew
 towns/carmarthen
 towns/cemaes
 towns/chirk
-towns/clydach
 towns/clynnog-fawr
 towns/coedpoeth
 towns/colwyn-bay
-towns/connahs-quay
 towns/conwy
 towns/corwen
 towns/cowbridge
 towns/criccieth
 towns/crickhowell
 towns/crumlin
-towns/cwmbran
 towns/deganwy
 towns/denbigh
 towns/dinas-powys
@@ -1782,11 +1759,9 @@ towns/llangollen
 towns/llangrannog
 towns/llanidloes
 towns/llanrwst
-towns/llansanffraid-glan-conwy
 towns/llansteffan
 towns/llanthony
 towns/llantwit-major
-towns/llanuwchllyn
 towns/llanwddyn
 towns/llanybydder
 towns/llanymynech
@@ -1802,7 +1777,6 @@ towns/mold
 towns/monmouth
 towns/morriston
 towns/mumbles
-towns/myddfai
 towns/mynachlog-ddu
 towns/narberth
 towns/neath
@@ -1816,7 +1790,6 @@ towns/newport-pembrokeshire
 towns/newtown
 towns/neyland
 towns/ogmore-by-sea
-towns/pembroke-dock
 towns/penarth
 towns/pencader
 towns/penclawdd
@@ -1837,7 +1810,6 @@ towns/prestatyn
 towns/presteigne
 towns/pumsaint
 towns/pwllheli
-towns/raglan
 towns/rhosllannerchrugog
 towns/rhossili
 towns/rhuddlan
@@ -1879,8 +1851,6 @@ trails/firsts
 trails/language
 trails/mabinogi
 trails/poets
-trails/rebels
-trails/roman
 trails/sea
 trails/song
 trails/tudors
