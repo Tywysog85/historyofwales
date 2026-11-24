@@ -584,6 +584,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     });
   }
   // One row: its picture, when, the title and a line. The whole row is one link (see "Whole cards are links" in SKILLS.md); build.py draws the same.
+  function evHref(i) {  /* the page of an event; a moment told inside a bigger page opens at its part (D.EVA) */
+    return "event-" + D.EVS[i] + ".html" + (D.EVA && D.EVA[i] ? "#" + D.EVA[i] : "");
+  }
+  function otdDays() {  /* how many days of the year have at least one date */
+    var seen = {}, n = 0;
+    OTD.forEach(function (r) { if (!seen[r[0]]) { seen[r[0]] = 1; n++; } });
+    return n;
+  }
   function otdLi(r, showDate) {
     var tag = OTD_TAG[r[2]], bits = [];
     if (showDate) bits.push('<span class="dt">' + dayLabel(r[0], true) + "</span>");
@@ -626,7 +634,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       '<ul class="otd-rows">' + shown.map(function (r) { return otdLi(r, !hit.length); }).join("") + "</ul>" +
       (shown.length < list.length ? '<button type="button" class="otd-more" data-otd="more">+' + (list.length - shown.length) + " " + T("more on this day", "arall ar y dydd hwn") + "</button>" : "") + "</div>" +
       '<a class="otd-year" href="onthisday.html#d-' + (hit.length ? day : list[0] ? list[0][0] : day) + '"><span class="ic" aria-hidden="true"><b>' + OTD.length + "</b></span>" +
-      '<span class="t"><b>' + T("The whole year", "Y flwyddyn gyfan") + "</b><small>" + T(OTD.length + " dates, day by day", OTD.length + " o ddyddiadau, fesul diwrnod") + '</small></span><span class="ar" aria-hidden="true">→</span></a>';
+      '<span class="t"><b>' + T("The whole year", "Y flwyddyn gyfan") + "</b><small>" + T(OTD.length + " dates across " + otdDays() + " days", OTD.length + " o ddyddiadau ar draws " + otdDays() + " o ddiwrnodau") + '</small></span><span class="ar" aria-hidden="true">→</span></a>';
   }
 
   /* ---------- Evidence labels: archaeology, early chronicle, recorded (src/evidence.py) ---------- */
@@ -700,7 +708,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       n++;
       if (e[E_ERA] !== last) { var E = ERA[e[E_ERA]]; html += '<li class="era-head" id="era-' + E.id + '" data-era="' + E.id + '"><span class="eyebrow">' + T(E.spanEn, E.spanCy) + "</span><h3>" + T(E.en, E.cy) + '</h3><button type="button" data-open="' + E.id + '">' + T("Read the chapter", "Darllen y bennod") + "</button></li>"; last = e[E_ERA]; }
       html += '<li class="ev' + (D.EVS ? " wl-card" : "") + (e[E_KEY] ? " key" : "") + '" id="ev-' + i + '" data-i="' + i + '" data-era="' + e[E_ERA] + '"><time>' + yearLabel(e) + "</time><h4>" + esc(T(e[E_TEN], e[E_TCY])) + eviTag(D.EVK && D.EVK.charAt(i), D.EVSRC && D.EVSRC[i]) + "</h4><p>" + esc(T(e[E_BEN], e[E_BCY])) + '</p><div class="links">' +
-        (D.EVS ? '<a class="wl" href="event-' + D.EVS[i] + '.html">' + esc(T(e[E_TEN], e[E_TCY])) + "</a>" : "") +
+        (D.EVS ? '<a class="wl" href="' + evHref(i) + '">' + esc(T(e[E_TEN], e[E_TCY])) + "</a>" : "") +
         (e[E_PLACE] ? '<button type="button" class="maplink" data-map="' + e[E_PLACE] + '"><svg aria-hidden="true"><use href="#i-pin"/></svg>' + T("See it on the map", "Gweld ar y map") + "</button>" : "") + "</div></li>";
     });
     $("#events").innerHTML = html;
@@ -1206,7 +1214,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         // a line to take away, and the page that tells the rest (site audit, November 2026)
         if (q.k === "date") {
           var ev = EVENTS[q.ev];
-          learn = esc(yearLabel(ev)) + ": " + esc(T(ev[E_BEN], ev[E_BCY])) + (D.EVS ? ' <a href="event-' + D.EVS[q.ev] + '.html">' + T("Read about it", "Darllen amdano") + " →</a>" : "");
+          learn = esc(yearLabel(ev)) + ": " + esc(T(ev[E_BEN], ev[E_BCY])) + (D.EVS ? ' <a href="' + evHref(q.ev) + '">' + T("Read about it", "Darllen amdano") + " →</a>" : "");
         } else {
           var pp = PEOPLE[q.p];
           learn = '<a href="person-' + pp[0] + '.html">' + T("The story of ", "Hanes ") + esc(T(pp[3], pp[4])) + " →</a>";  // the clue was already their summary

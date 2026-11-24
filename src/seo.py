@@ -314,6 +314,45 @@ def _fingerprint(doc):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:16]
 
 
+FP_VERSION = 2   # the third item of each seo-lastmod.json row; rows without it were made by _fingerprint above
+
+
+def _fingerprint2(doc):
+    """Only the words and the pictures a reader sees in <main>, so the date moves on only when they change
+    (outside review, 24 Nov 2026): not for a new class or layout, not for a heading put into Title Case
+    (src/titlecase.py), not for the picture-credit strip. Letter case and spacing are ignored."""
+    m = re.search(r"<main\b.*?</main>", doc, re.S) or re.search(r"<body\b.*?</body>", doc, re.S)
+    s = m.group(0) if m else doc
+    for pat in (r"<script\b.*?</script>", r"<style\b.*?</style>", r"<!--pi-->.*?<!--/pi-->",
+                r' <span class="new-tag">.*?</span></span>', r'<section class="tight pic-cr">.*?</section>'):
+        s = re.sub(pat, "", s, flags=re.S)
+    pics = " ".join(re.sub(r"\?.*$", "", x) for x in re.findall(r'<img\b[^>]*?\ssrc="([^"]+)"', s))
+    words = re.sub(r"<[^>]+>", " ", s)
+    words = re.sub(r"\s+", " ", html.unescape(words)).strip().lower()
+    return hashlib.sha1((words + "\n" + pics).encode("utf-8")).hexdigest()[:16]
+
+
+_LOCAL_PREV = {}
+OLD_DOC_FIXES = []   # (now, before) pairs put back before the old fingerprint is taken, for markup changed in the same build
+
+
+def _legacy_fingerprint(doc):
+    for now, before in OLD_DOC_FIXES:
+        doc = doc.replace(now, before)
+    return _fingerprint(doc)
+
+
+def remember_local(path):
+    """The last build's own seo-lastmod.json, read before the output folder is emptied: used when the live one can't be
+    read, so a failed download no longer dates every page today."""
+    global _LOCAL_PREV
+    try:
+        with open(path, encoding="utf-8") as fh:
+            _LOCAL_PREV = json.load(fh)
+    except Exception:
+        _LOCAL_PREV = {}
+
+
 def _previous(base):
     """The dates from the live site, so unchanged pages keep their old date."""
     if os.environ.get("SEO_OFFLINE"):
@@ -327,6 +366,9 @@ def _previous(base):
                 return json.loads(r.read().decode("utf-8"))
         except Exception:
             continue
+    if _LOCAL_PREV:
+        print("Could not read the live " + LASTMOD_FILE + ": using the last build's own copy")
+        return _LOCAL_PREV
     print("Could not read the live " + LASTMOD_FILE + ": every page is dated today")
     return {}
 
@@ -339,10 +381,14 @@ def sitemap(base, pages, skip=("404.html",)):
     for p, doc in pages.items():
         if p in skip or 'name="robots" content="noindex' in doc:
             continue
-        fp = _fingerprint(doc)
+        fp = _fingerprint2(doc)
         old = prev.get(p)
-        when = old[1] if old and old[0] == fp else today
-        marks[p] = [fp, when]
+        if old and len(old) > 2 and old[2] == FP_VERSION:
+            same = old[0] == fp
+        else:   # a row from before the words-only fingerprint: compared the old way, once
+            same = bool(old) and old[0] == _legacy_fingerprint(doc)
+        when = old[1] if old and same else today
+        marks[p] = [fp, when, FP_VERSION]
         imgs = []
         m = re.search(r"<main\b.*?</main>", doc, re.S)
         for tag in re.findall(r"<img\b[^>]*>", m.group(0) if m else doc):

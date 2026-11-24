@@ -269,6 +269,8 @@ head = read("head.html")
 body = read("body.html")
 app = read("app.js")
 extra_css = read("extra.css") + read("browse.css") + read("v6.css") + read("onthisday.css") + read("people2.css") + read("weekly.css") + PN.css() + EVID.CSS
+import piccredits as _PCR_CSS  # noqa: E402  the picture-credit strip's rules live in site.css, not in a <style> in the body (HTML checker)
+extra_css += _PCR_CSS.CSS
 EVID.check(D.EVENTS, D.PEOPLE)
 geo = json.loads(read("geo", "map.json"))
 la = json.loads(read("geo", "la.json"))
@@ -713,14 +715,14 @@ def nav(active="", skip="#main", home=False):
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
               + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
-              f'<a class="tb" href="browse.html" data-menu role="button" aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
+              f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
-            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 pages read: your journey‖0 tudalen wedi’u darllen: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages read", "tudalen wedi’u darllen")}</span></a>'
+            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 pages read: your journey‖0 tudalen wedi’u darllen: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages read", "tudalen wedi’u darllen")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
-            f'<a class="menu-btn" id="menu-btn" href="browse.html" role="button" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
+            f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
             f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>' + tabbar)
 
@@ -1215,14 +1217,16 @@ def date_cy(d):
     def century(m):
         n = int(m.group(2))
         when = {"early": "dechrau’r", "mid": "canol y", "late": "diwedd y"}.get((m.group(1) or "").strip(), "y")
+        if n in (8, 11) and (when == "y" or when.endswith(" y")):  # yr wythfed, yr unfed ar ddeg
+            when += "r"
         return f"{when} ganrif {CENTURY_CY[n]}" if n == 1 else f"{when} {CENTURY_CY.get(n, str(n) + 'fed')} ganrif"
     whole = {"Every Christmas": "Bob Nadolig", "Iron Age": "Oes yr Haearn", "prehistoric": "cynhanesyddol"}
     if d in whole:
         return whole[d]
     # "12th–13th century" -> "y 12fed–13eg ganrif"
-    t = re.sub(r"\b(\d+)(?:st|nd|rd|th)–(\d+)(?:st|nd|rd|th) century\b",
+    t = re.sub(r"\b(?:the )?(\d+)(?:st|nd|rd|th)–(\d+)(?:st|nd|rd|th) century\b",
                lambda m: f"y {CENTURY_CY.get(int(m.group(1)), m.group(1))}–{CENTURY_CY.get(int(m.group(2)), m.group(2))} ganrif", d)
-    t = re.sub(r"\b(early |mid |late )?(\d+)(?:st|nd|rd|th) century\b", century, t)
+    t = re.sub(r"\b(?:the )?(early |mid |late )?(\d+)(?:st|nd|rd|th) century\b", century, t)  # "before the 11th century" -> "cyn yr 11eg ganrif"
     t = re.sub(r"\b(\d+0)s\b", r"\1au", t)  # 1580s -> 1580au
     for a, b in (("from ", "o "), ("rebuilt ", "ailgodwyd "), (" onwards", " ymlaen"), ("keep ", "gorthwr "), ("(stone tower)", "(tŵr carreg)"), ("by ", "erbyn ")):
         t = re.sub(r"(?<![\w])" + re.escape(a.strip()) + (r"(?=\s|$)" if a.endswith(" ") or a.startswith(" ") else ""), b.strip(), t)
@@ -5313,6 +5317,7 @@ DATA = dict(
     AUDIO=sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'static', 'audio')) if f.endswith('.mp3')) if os.path.isdir(os.path.join(SRC, 'static', 'audio')) else [],
     MAPC=dict(minx=geo["minx"], maxy=geo["maxy"], k=geo["k"], sc=geo["sc"]),
     EVS=EP.SLUG,  # the page of each event: event-<slug>.html (src/eventpages.py)
+    EVA={str(i): a for i, a in EP.ANCHOR.items()},  # ...and, for a moment told inside a bigger page, where on it
     KGLINK={"Gwynedd": "kings-gwynedd.html", "Powys": "kings-powys.html", "Ceredigion": "kings-ceredigion.html", "Dyfed": "kings-dyfed.html", "Brycheiniog": "kings-brycheiniog.html",
             "Rhwng Gwy a Hafren": "kings-gwy-a-hafren.html", "Glywysing": "kings-glywysing.html", "Morgannwg": "kings-glywysing.html", "Gwent": "kings-gwent.html", "Deheubarth": "kings-deheubarth.html",
             "Rhodri Mawr": "person-rhodri-mawr.html", "Hywel Dda": "person-hywel-dda.html", "Gruffudd ap Llywelyn": "kings.html", "Principality of Wales": "kings.html#princes",
@@ -5431,7 +5436,7 @@ def ssr_today():
             f'<div class="otd-week" role="group" aria-label="Choose a day‖Dewiswch ddiwrnod">{week}</div>'
             f'<div class="otd-body" aria-live="polite">{note}<ul class="otd-rows">{"".join(otd_home_row(r, near) for r in shown)}</ul>{more}</div>'
             f'<a class="otd-year" href="onthisday.html#d-{shown[0][0] if shown else md}"><span class="ic" aria-hidden="true"><b>{len(rows)}</b></span>'
-            f'<span class="t"><b>{bi("The whole year", "Y flwyddyn gyfan")}</b><small>{bi(f"{len(rows)} dates, day by day", f"{len(rows)} o ddyddiadau, fesul diwrnod")}</small></span><span class="ar" aria-hidden="true">→</span></a>')
+            f'<span class="t"><b>{bi("The whole year", "Y flwyddyn gyfan")}</b><small>{bi(f"{len(rows)} dates across {len({r[0] for r in rows})} days", f"{len(rows)} o ddyddiadau ar draws {len({r[0] for r in rows})} o ddiwrnodau")}</small></span><span class="ar" aria-hidden="true">→</span></a>')
 
 
 def ssr_tl_teaser():
@@ -5784,7 +5789,7 @@ ERA_Q = {
     "kings": ("How did Rhodri Mawr and Hywel Dda draw the kingdoms of Wales together?", "Sut y tynnodd Rhodri Mawr a Hywel Dda deyrnasoedd Cymru ynghyd?"),
     "medieval": ("How did Gwynedd’s rulers come to claim authority across Wales?", "Sut y daeth rheolwyr Gwynedd i hawlio awdurdod ledled Cymru?"),
     "tudor": ("How did the Welsh Bible of 1588 help the language survive?", "Sut y helpodd Beibl Cymraeg 1588 yr iaith i oroesi?"),
-    "industrial": ("How did Welsh coal, iron and slate come to power the world?", "Sut y daeth glo, haearn a llechi Cymru i bweru’r byd?"),
+    "industrial": ("How did Welsh coal, iron and slate power the world?", "Sut y daeth glo, haearn a llechi Cymru i bweru’r byd?"),
     "modern": ("How did the people of Wales fight to save their language?", "Sut y brwydrodd pobl Cymru i achub eu hiaith?"),
     "today": ("What has Wales done with a parliament of its own?", "Beth y mae Cymru wedi’i wneud â’i senedd ei hun?"),
 }
@@ -5890,7 +5895,7 @@ def _tl_ssr():
             E = ERA[ev[0]]
             out.append(f'<li class="era-head" id="era-{E["id"]}" data-era="{E["id"]}"><span class="eyebrow">{bi(E["spanEn"], E["spanCy"])}</span><h3>{bi(E["en"], E["cy"])}</h3></li>')
             last = ev[0]
-        out.append(f'<li class="ev" data-era="{ev[0]}"><time>{bi(year_label(ev), year_label(ev, True))}</time><h4><a href="event-{EP.SLUG[i]}.html">{bi(ev[5], ev[6])}</a></h4></li>')
+        out.append(f'<li class="ev" data-era="{ev[0]}"><time>{bi(year_label(ev), year_label(ev, True))}</time><h4><a href="{EP.href(ev)}">{bi(ev[5], ev[6])}</a></h4></li>')
     return "".join(out)
 
 
@@ -5964,7 +5969,9 @@ def search_index():
     items += [dict(k="page", t=b["en"], c=b["cy"], u=f"books.html#{b['id']}", y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e="medieval") for g in LT.BOOK_GROUPS for b in g["books"]]
     items.append(dict(k="page", t="The Welsh Triads", c="Trioedd Ynys Prydain", u="triads.html", y=["Triads", "Trioedd"],
                       b=["The memory of the Island of Britain in threes: the Three Generous Men, the Three Faithful War Bands, the Three Fortunate Concealments and more.", "Cof Ynys Prydain fesul tri."], e="saints"))
-    items += [dict(k="page", t=t["en"], c=t["cy"], u="triads.html", y=["Triad", "Triawd"], b=["; ".join(x[0] for x in t["three"]), "; ".join(x[1] for x in t["three"])], e="saints") for g in LT.TRIAD_GROUPS for t in g["triads"]]
+    # each triad opens at its own card (id="tri-N", triad_card): numbered in the same order as triads_page()
+    items += [dict(k="page", t=t["en"], c=t["cy"], u=f"triads.html#tri-{n}", y=["Triad", "Triawd"], b=["; ".join(x[0] for x in t["three"]), "; ".join(x[1] for x in t["three"])], e="saints")
+              for n, t in enumerate(t for g in LT.TRIAD_GROUPS for t in g["triads"])]
     items += [dict(k="page", t=s[3], c=s[1], u=f"symbols.html#{s[0]}", y=["Symbol", "Symbol"], b=[s[4], s[5]], e="modern") for s in F.SYMBOLS]
     items += [dict(k="page", t=g[2], c=g[3], u=g[0], y=["Game", "Gêm"], b=[g[4], g[5]], e=g[8]) for g in GAMES]
     items += [dict(k="page", t=g[2], c=g[3], u=g[0], y=["3D tour", "Taith 3D"], b=[g[4], g[5]], e=g[8]) for g in TOURS]
@@ -6670,6 +6677,7 @@ def no_new_wikipedia():
 def main():
     no_new_wikipedia()
     out = os.path.join(ROOT, "_site")
+    SEO.remember_local(os.path.join(out, SEO.LASTMOD_FILE))   # in case the live copy cannot be read (src/seo.py)
     shutil.rmtree(out, ignore_errors=True)
     pages = {"index.html": wrap_doc(index_fragment), "timeline.html": wrap_doc(tl_fragment), "quiz.html": wrap_doc(quiz_fragment),
              "people.html": wrap_doc(people_fragment), "map.html": wrap_doc(map_fragment)}
@@ -6781,6 +6789,8 @@ def main():
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
     pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg
+    # the picture-credit rules left the body for site.css on 24 Nov 2026: the old fingerprint still saw them (src/seo.py)
+    SEO.OLD_DOC_FIXES[:] = [('<section class="tight pic-cr"><div', f'<section class="tight pic-cr"><style>{PCR.CSS}</style><div')]
     sm, marks = SEO.sitemap(BASE_URL, pages)   # every page, with the date it last changed and its pictures
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     for name in pages:   # "Last updated" on each page, and dateModified for search engines (src/about.py)

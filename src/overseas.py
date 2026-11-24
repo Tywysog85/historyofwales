@@ -57,6 +57,23 @@ EVENTS = [
      "Mae Prif Weinidog Cymru, Carwyn Jones, yn mynd allan i Chubut ar gyfer pen-blwydd y glanio yn 150. Mae’n clywed y Gymraeg yn cael ei siarad yn eang, yn ymweld â thair ysgol ddwyieithog ac yn gosod torch ar fedd Lewis Jones.[[cite:g41-gov-fmpatagonia]]", 0, "", ""),
 ]
 FOLD = {ev[5]: "y-wladfa" for ev in EVENTS}   # each opens the full Y Wladfa story (src/eventpages.py)
+# ...at the part of the story that tells it (outside review, 24 Nov 2026): title -> the English heading of that part
+# in src/event_long_wladfa.py, whose id the page gives it (the build stops if one is missing).
+FOLD_AT = {
+    "Patagonia is named for a Welsh colony": "Why Patagonia?",
+    "Lewis Jones and Love Jones-Parry go to see Patagonia": "The scouting voyage",
+    "The advance party reaches New Bay": "Getting the shore ready",
+    "Caer Antur on the Camwy": "Landing at New Bay",
+    "Friends on the plain": "Friends on the plain",
+    "Water from the river": "Rachel Jenkins and the water",
+    "The land is theirs": "Rachel Jenkins and the water",
+    "Cwm Hyfryd, the pleasant valley": "Riding to the Andes",
+    "The railway to the valley, and Trelew": "Towns, chapels and a printing press",
+    "Y Drafod": "Towns, chapels and a printing press",
+    "The vote at the school": "The vote at the school, 1902",
+    "Teachers from Wales for Y Wladfa": "Welsh in Argentina today",
+    "A hundred and fifty years of Y Wladfa": "Welsh in Argentina today",
+}
 
 
 # ---------- On this day (same shape as OTD in src/onthisday.py, with sources) ----------

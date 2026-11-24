@@ -299,7 +299,7 @@ PEOPLE = [
    ["Deuai Harri Morgan o deulu bonheddig o Lanrhymni, rhwng Caerdydd a Chasnewydd. Aeth i Jamaica yn ŵr ifanc a chodi i arwain y preifatîriaid a amddiffynnai’r ynys dros goron Lloegr yn erbyn Sbaen.",
     "Gwnaeth ei gyrchoedd ar Puerto Príncipe, Porto Bello a Maracaibo ei enw, ac yn 1671 croesodd Gulfor Darién gyda dros fil o wŷr a chipio Panama, dinas gyfoethocaf y Main Sbaenaidd. Fe’i hurddwyd yn farchog a’i wneud yn Is-lywodraethwr Jamaica, lle bu’n berchen ar ystadau mawr. Mae ei enw’n hysbys drwy’r byd o hyd."]),
  P("elihu-yale", "tudor", "1649–1721", "Elihu Yale", "Elihu Yale", "Benefactor of Yale", "Noddwr Iâl", "Elihu_Yale", "enterprise",
-   "Of the family of Plas yn Iâl near Llandegla, merchant and governor of Madras, whose gift founded the name of Yale University. He is buried at Wrexham.",
+   "Of the family of Plas yn Iâl near Llandegla, merchant and governor of Madras, whose gift gave Yale University its name. He is buried at Wrexham.",
    "O deulu Plas yn Iâl ger Llandegla, masnachwr a llywodraethwr Madras, y rhoddodd ei rodd ei enw i Brifysgol Iâl. Mae wedi’i gladdu yn Wrecsam.",
    ["Elihu Yale’s family took its name from Iâl, the old commote of Yale in Denbighshire, where they held Plas yn Iâl. He was born in Boston, grew up in London and made his fortune with the East India Company, rising to be governor of Fort St George at Madras.",
     "In 1718 he sent books, a portrait of King George and goods worth £800 to the young Collegiate School of Connecticut, which gratefully renamed itself Yale College. It is now one of the great universities of the world. Yale is buried in the churchyard of St Giles, Wrexham, and his tomb carries the lines ‘Born in America, in Europe bred, in Africa travell’d and in Asia wed.’"],

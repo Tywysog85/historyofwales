@@ -45,7 +45,7 @@ SET_OF = [("Wales’s wins over the All Blacks", "Buddugoliaethau Cymru dros y C
 
 # A dated moment that is told in full on a bigger event page has no short page of its own: its link opens that page
 # (Ifan, 21 November 2026: every new page at least ten minutes). Title -> the slug of the page that tells it.
-from overseas import FOLD as _OV_FOLD  # the dates of Y Wladfa (src/overseas.py) -> the Y Wladfa story
+from overseas import FOLD as _OV_FOLD, FOLD_AT as _OV_AT  # the dates of Y Wladfa (src/overseas.py) -> the Y Wladfa story
 FOLD = dict(_OV_FOLD)
 
 
@@ -74,10 +74,13 @@ def _make_slugs():
 
 SLUG = _make_slugs()
 INDEX = {ev: i for i, ev in enumerate(D.EVENTS)}
+# A folded moment opens at its own part of the bigger page: index -> the id of that part's heading
+ANCHOR = {i: _slugify(_OV_AT[ev[5]]) for i, ev in enumerate(D.EVENTS) if ev[5] in FOLD and ev[5] in _OV_AT}
 
 
 def href(ev):
-    return f"event-{SLUG[INDEX[ev]]}.html"
+    i = INDEX[ev]
+    return f"event-{SLUG[i]}.html" + (f"#{ANCHOR[i]}" if i in ANCHOR else "")
 
 
 def setup(build_globals):
