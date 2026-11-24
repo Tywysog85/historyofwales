@@ -5715,11 +5715,13 @@ AGES_HTML = "".join(
 # (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). It drifts by itself (the gold second row was taken out,
 # Ifan 21 Nov 2026). Between the words fly a little red dragon and a daffodil,
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
-# Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the six headings of the Menu, each painted with one of the pictures;
+# Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the headings of the Menu (ten since 24 Nov 2026), each painted with one of the pictures;
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
-MARQ = [("People and History", "Pobl a Hanes", "people.html", "people"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
-        ("Books and Sources", "Llyfrau a Ffynonellau", "library.html", "books"), ("Family and Language", "Teulu ac Iaith", "family-history.html", "family"),
-        ("Play and Learning", "Chwarae a Dysgu", "play.html", "play"), ("Media and Site", "Cyfryngau a’r Wefan", "videos.html", "media")]
+MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Start Here", "Dechrau Yma", "timeline.html", "start"),
+        ("People", "Pobl", "people.html", "people"), ("Topics", "Pynciau", "castles.html", "topics"),
+        ("Stories and Legends", "Straeon a Chwedlau", "stories.html", "stories"), ("Places and Maps", "Lleoedd a Mapiau", "sites.html", "places"),
+        ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"), ("Books and Sources", "Llyfrau a Ffynonellau", "library.html", "books"),
+        ("Language and Learning", "Iaith a Dysgu", "welsh.html", "family"), ("Play", "Chwarae", "play.html", "play")]  # the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it")
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
