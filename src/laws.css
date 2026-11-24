@@ -2,11 +2,11 @@
 .lw-top .lw-fig.lead { margin: 0 0 2rem }
 .lw-fig { margin: 0 0 1.6rem; display: grid; gap: .55rem }
 .lw-fig img { width: 100%; height: auto; display: block; border-radius: var(--r); border: 1px solid var(--line); background: var(--slate) }
-.lw-fig.lead img { max-height: 36rem; object-fit: contain; background: #1d1710 }
+.lw-fig.lead img { width: auto; max-width: 100%; height: auto; max-height: 36rem; margin: 0 auto }
 .lw-fig figcaption { font-size: .88rem; line-height: 1.45; color: var(--muted) }
 .lw-cr, .lw-fig .lw-cr { display: block; font-size: .78rem; color: #8a909c; margin-top: .25rem } .lw-cr a { color: inherit }
-.lw-figs.n2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start } .lw-figs.n2 .lw-fig img { max-height: 26rem; object-fit: contain; background: #1d1710 }
-.lw-figs.n1 .lw-fig img { max-height: 34rem; object-fit: contain; background: #1d1710 }
+.lw-figs.n2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start } .lw-figs.n2 .lw-fig img { width: auto; max-width: 100%; height: auto; max-height: 26rem; margin: 0 auto }
+.lw-figs.n1 .lw-fig img { width: auto; max-width: 100%; height: auto; max-height: 34rem; margin: 0 auto }
 .lw-ch { scroll-margin-top: 4.5rem } .lw-ch + .lw-ch { border-top: 1px solid var(--line) }
 .lw-n { font: 500 .8rem var(--f-mono); letter-spacing: .12em; color: var(--c, var(--gold)); margin: 0 0 .3rem }
 .lw-h { font-family: var(--f-display); font-weight: 400; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.08; margin: 0 0 1.4rem }

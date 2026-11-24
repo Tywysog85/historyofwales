@@ -163,3 +163,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### A long read with a new Commons picture, from the cloud (24 November 2026)
 - Commons answered from the cloud this time: add an `EXTRA` line and a `PAGE` line in `src/pictures.py` ("c:<file>"), build, then `python3 tools/fetch_photos.py` saves the WebP copies; commit them with `src/photo_files.json`. If it gets 429, use the GitHub route.
 - A timeline event in a long read's `EVENTS` makes its own event page, which must pass the five-minute check too: leave `EVENTS` empty unless the event has a long text (src/wallace.py).
+
+### Tall pictures without black side bars (24 Nov 2026)
+- Article pictures use `width: auto; max-width: 100%; height: auto; max-height: …; margin: 0 auto` so a tall photo keeps its own shape, centred. Never `width: 100%` + `object-fit: contain` + dark background: that draws black bars beside tall photos.
+- When the Commons API answers 429 from the cloud, read it through the built-in browser on Ifan's PC (`api.php?action=query&list=categorymembers…`); `Special:FilePath` downloads and `tools/fetch_photos.py` still work from the cloud.

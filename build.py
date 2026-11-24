@@ -2864,7 +2864,7 @@ LIT_CSS = """
 .lit-age .span{font-family:var(--f-mono);font-size:.8rem;color:var(--c);letter-spacing:.06em}
 .lit-age h2{margin:.2rem 0 1rem}
 .lit-side figure.photo{margin:0}
-.lit-side figure.photo img{width:100%;height:auto;max-height:34rem;object-fit:contain;background:#0d1018;border-radius:10px}
+.lit-side figure.photo img{width:auto;max-width:100%;height:auto;max-height:34rem;margin:0 auto;border-radius:10px}
 .lit-people{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
 .lit-people a{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .8rem .3rem .3rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:inherit;font-size:.92rem;background:var(--slate)}
 .lit-people a:hover{border-color:var(--c)}
