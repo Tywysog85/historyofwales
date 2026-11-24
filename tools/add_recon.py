@@ -49,7 +49,6 @@ LOADER = """<script>
 
 GATE = """<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
-<p style="margin:0 0 4px;color:#f0cf98;font-size:.85rem;letter-spacing:.08em">My own 3D reconstruction</p>
 <p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">__TITLE__</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
 <p style="margin:10px 0 14px;font-size:.85rem">About __MB__ MB to load: best on Wi-Fi.</p>
@@ -84,7 +83,7 @@ def fix_stops(code):
     back where they were last. The point a stop looks at can sit over a gap in the land (the Harlech gatehouse), and on
     a phone the "Castle" view sits off the land, so a stop could be pulled back to wherever the reader had been. Now
     only the camera is checked, never while a stop's flight is running, and only once the camera has been on the land
-    (so a view that starts off the land can still turn). Returns the code and how many of the 3 changes it made."""
+    (so a view that starts off the land can still turn). Returns the code and how many of the 4 changes it made."""
     n = 0
     code, k = re.subn(r"\((\w+)===-1/0\|\|(\w+)===-1/0\)&&(\w+)&&\((\w+)\.x=\3\.x,\4\.z=\3\.z,(\w+)\.x=(\w+)\.x,"
                       r"\5\.z=\6\.z,\2=(\w+)\(\5\.x,\5\.z\)\)",
@@ -96,7 +95,15 @@ def fix_stops(code):
     n += k
     code, k = re.subn(r"\?\((\w+)=null,(\w+)\.fov=", r"?(__hwCam.free=!0,\1=null,\2.fov=", code, count=1)
     n += k
-    return "self.__hwCam={on:!1,free:!1};" + code, n
+    # A phone held upright shows a narrow slice of each stop's view, so the stop's subject (the bridge, the stair) can be
+    # cut off. Widen the view on narrow screens so it shows as much across as on Ifan's PC (about 5:4), at most 100°.
+    # (Stops his own code already pulls back on a phone, like Harlech's Castle view, are left as they are.)
+    code, k = re.subn(r"let\{end:(\w+),target:(\w+)\}=(\w+)\((\w+)\),(\w+)=\4\.fov\?\?39;",
+                      r"let{end:\1,target:\2}=\3(\4),\5=\1.x!==\4.p[0]||\1.z!==\4.p[2]?\4.fov??39:__hwFov(\4.fov??39);",
+                      code, count=1)
+    n += k
+    return ("self.__hwCam={on:!1,free:!1};self.__hwFov=f=>{let a=innerWidth/innerHeight;if(a>=1.25)return f;"
+            "return Math.min(100,Math.max(f,Math.atan(Math.tan(f*Math.PI/360)*1.25/a)*360/Math.PI))};" + code, n)
 
 
 def main(outdir, rid):
@@ -123,8 +130,8 @@ def main(outdir, rid):
     j = s.find("</script>", i)
     with open(os.path.join(dest, "app.js"), "w", encoding="utf-8") as fh:
         code, k = fix_stops(s[i + 8:j])
-        if k != 3:
-            print(f"warning: the stop-button fix matched {k} of 3 places; check the stops by hand (SKILLS.md)")
+        if k != 4:
+            print(f"warning: the stop-button fix matched {k} of 4 places; check the stops by hand (SKILLS.md)")
         fh.write(code)
     s = s[:i] + LOADER.replace("__V__", V) + s[j + 9:]
     mb = round(sum(os.path.getsize(os.path.join(dest, f)) for f in os.listdir(dest)) / 1e6)
