@@ -3656,7 +3656,7 @@ def recon_page(r):
     pid = r["place"]
     name_en, name_cy = r["title"][0].split(" in about")[0], r["title"][1].split(" tua")[0]
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")}</a>', "book",
-                 "My reconstruction", "Fy ailgread", r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D", r["card"][0], r["card"][1], art="castle")
+                 "Wales in 3D", "Cymru mewn 3D", r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D", r["card"][0], r["card"][1], art="castle")
             + section(R3D.place_block(pid, bi, e).replace(bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D"), bi("Walk round it", "Crwydrwch o’i amgylch"), 1), top=True)
             + section(f'<div class="pager"><a class="btn solid" href="place-{pid}.html">{bi(name_en + ": the full story", name_cy + ": yr hanes yn llawn")} →</a>'
                       f'<a class="btn" href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")} →</a><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a></div>'))

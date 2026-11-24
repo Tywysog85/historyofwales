@@ -67,11 +67,11 @@ def place_block(pid, bi, e):
     about = "".join(f"<p>{bi(a, b)}</p>" for a, b in r["about"])
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a></li>' for t, u in r["srcs"])
     return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D")}</h2>'
-            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp" alt="{e(r["title"][0])}, my 3D reconstruction" width="1200" height="800" loading="lazy" decoding="async">'
+            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp" alt="{e(r["title"][0])}, in 3D" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
-            f'<p class="muted rc-credit">{bi("My own 3D reconstruction, made for this site. The labels inside the 3D are in English.", "Fy ailgread 3D fy hun, a wnaed ar gyfer y wefan hon. Mae’r labeli yn y 3D yn Saesneg.")}</p>'
+            f'<p class="muted rc-credit">{bi("The labels inside the 3D are in English.", "Mae’r labeli yn y 3D yn Saesneg.")}</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
@@ -81,7 +81,7 @@ def cards(bi, e):
     for r in ready():
         out += (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
                 f'<img src="recon/{r["id"]}/poster.webp" alt="" loading="lazy" decoding="async"></span>'
-                f'<span class="p-ico" aria-hidden="true">3D</span><span class="tag">{bi("My reconstruction", "Fy ailgread")}</span>'
+                f'<span class="p-ico" aria-hidden="true">3D</span>'
                 f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
     return out
 

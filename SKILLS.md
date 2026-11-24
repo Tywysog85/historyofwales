@@ -179,7 +179,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 
 ### Stop buttons in Ifan's 3D always land on the same view (24 November 2026)
 - Bug: his viewer's "keep the camera over the land" check put camera AND aim point back to the last spot if either was off the land; the Harlech gatehouse aim point sits over a gap in the land, so Great gatehouse / Inner ward landed wherever the reader had last been (worst on phones, where the Castle view starts off the land).
-- Fix: `fix_stops()` in `tools/add_recon.py` (runs on every re-add; warns if it matches fewer than 3 places): only the camera is checked, never during a stop's flight, and only once the camera has been on the land. Ifan's model is untouched.
+- Fix: `fix_stops()` in `tools/add_recon.py` (runs on every re-add; warns if it matches fewer than 3 places): only the camera is checked, never during a stop's flight, and only once the camera has been on the land. Ifan's model is untouched. On upright phones it also widens the view (to match a 5:4 PC screen, max 100°) so a stop's subject isn't cut off, except stops his code already pulls back.
 - Test: serve a copy, expose camera with `window.__h={t,n}`, click each stop from every other stop and from a random view with Playwright (swiftshader); the end position must be identical. Change `V` in index.html when app.js changes (cache).
 
 ### Cysill rounds run on the PC itself (24 November 2026)
