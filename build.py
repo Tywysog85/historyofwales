@@ -521,7 +521,7 @@ NAV_GROUPS = [
     ("Places and Maps", "Lleoedd a Mapiau", [("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
                          ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
-    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("place-harlech.html#in-3d", "Harlech Castle in 3D", "Castell Harlech mewn 3D"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
+    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("courts.html", "Wales in 3D", "Cymru mewn 3D"),
                          ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
                          ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
     ("Books and Sources", "Llyfrau a Ffynonellau", [("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
@@ -696,7 +696,7 @@ def footer():
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
     explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
-               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
+               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
@@ -3584,17 +3584,19 @@ def play_index():
 
 
 def courts_page():
-    """/en/courts/ (/cy/llysoedd/): every court of the princes in 3D on one page, so the folder's own address is a real page
+    """/en/3d/ (/cy/3d/): every court of the princes in 3D on one page, so the folder's own address is a real page
     and the Menu has one place to send people (Ifan, 16 November 2026: every page easy to find)."""
     courts = TOURS
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a>', "book", "In 3D", "Mewn 3D",
-                 "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D",
-                 "Walk into the halls where the kings and princes of Wales held court, rebuilt in 3D from the excavations, the records and the poems.",
-                 "Cerddwch i mewn i’r neuaddau lle cynhaliodd brenhinoedd a thywysogion Cymru eu llys, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
-            + section(f'<h2 class="sr-only">{bi("The courts", "Y llysoedd")}</h2><div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', top=True)
-            + (section(f'<div class="play-grid">{R3D.cards(bi, e, lambda p: f"place-{p}.html")}</div>', "Castles in 3D: my own reconstructions", "Cestyll mewn 3D: fy ailgreadau fy hun") if R3D.ready() else "")
+                 "Wales in 3D", "Cymru mewn 3D",
+                 "Walk into the castles, the princes’ courts, the abbeys and the ancient monuments of Wales, rebuilt in 3D from the excavations, the records and the poems.",
+                 "Cerddwch i mewn i gestyll, llysoedd y tywysogion, abatai a henebion hynafol Cymru, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
+            # Castles in 3D first, then the courts (Ifan, 24 Nov 2026)
+            + (section(f'<div class="play-grid">{R3D.cards(bi, e, lambda p: f"place-{p}.html")}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready() else "")
+            + (section(f'<div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D") if R3D.ready()
+               else section(f'<h2 class="sr-only">{bi("The courts", "Y llysoedd")}</h2><div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', top=True))
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
-    return page("courts.html", "The princes’ courts in 3D · History of Wales", "Walk through the royal courts of medieval Wales in 3D: Llys Rhosyr, Aberffraw, Garth Celyn, Dinefwr, Dolwyddelan, Sycharth and Glyndyfrdwy.",
+    return page("courts.html", "Wales in 3D · History of Wales", "Walk through Wales in 3D: castles such as Harlech, and the princes’ courts of Llys Rhosyr, Aberffraw, Garth Celyn, Dinefwr, Dolwyddelan, Sycharth and Glyndyfrdwy.",
                 main, era="medieval", og_type="website", active="map.html")
 
 
@@ -5829,7 +5831,7 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
             '<p class="map-other"><span class="l-en" lang="en">This map holds the famous places of Welsh history with their stories, and the old kingdoms. For every scheduled (protected) monument in Wales, see </span><span class="l-cy" lang="cy">Mae’r map hwn yn dangos lleoedd enwog hanes Cymru a’u hanes, a’r hen deyrnasoedd. Am bob heneb gofrestredig (warchodedig) yng Nghymru, gweler </span><a href="sites.html"><span class="l-en" lang="en">the Scheduled Monuments Map</span><span class="l-cy" lang="cy">y Map Henebion Cofrestredig</span></a>.</p>'
-            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">The princes’ courts in 3D →</span><span class="l-cy" lang="cy">Llysoedd y tywysogion mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
+            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
 

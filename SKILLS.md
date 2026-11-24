@@ -171,3 +171,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Old books for a long read straight from archive.org (24 Nov 2026)
 - `https://archive.org/advancedsearch.php?q=title%3A(...)&fl[]=identifier&output=json` finds the scan; `/download/<id>/<id>_djvu.txt` gives its text from the cloud. Even rough EEBO scans (Charles Edwards, 1675) are readable enough to quote word pairs. Check every quoted line there before writing (src/losttribes.py).
 - Commons `Special:FilePath/<file>` and `index.php?title=File:<file>&action=raw` (author and licence) still answer when the API gives 429.
+
+## Move a whole section to a new address (24 Nov 2026)
+- Change the folder names in `SECTIONS` in `src/routes.py` (e.g. `"court": ("3d", "3d", "courts")`); every page and link follows.
+- Add 301s for the old folder in `redirects()` there: `/en/old` , `/en/old/` and `/en/old/* /en/new/:splat` (Cloudflare splat), same for Welsh.
+- Update `SITEMAP_GROUPS` in `src/seo.py`. Build once; check `_site/_redirects` and that the old folder is gone.

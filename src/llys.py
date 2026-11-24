@@ -137,7 +137,7 @@ def setup(build_globals):
 
 def page():
     bi, section, hero, SITE, e = g["bi"], g["section"], g["hero"], g["SITE"], g["e"]
-    top = hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a> / <a href="courts.html">{bi("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D")}</a>', "book",
+    top = hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a> / <a href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")}</a>', "book",
                "Walk through it in 3D", "Cerddwch drwyddo mewn 3D", "Llys Rhosyr: the court of the princes", "Llys Rhosyr: llys y tywysogion",
                "Step inside a royal court of Gwynedd as it might have looked in the days of Llywelyn Fawr. Walk the great hall, sit by the hearth and stand before the prince’s seat.",
                "Camwch i mewn i un o lysoedd brenhinol Gwynedd fel y gallai fod wedi edrych yn nyddiau Llywelyn Fawr. Cerddwch y neuadd fawr, eisteddwch wrth yr aelwyd a sefwch o flaen sedd y tywysog.",
