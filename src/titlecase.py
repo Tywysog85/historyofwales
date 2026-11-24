@@ -36,6 +36,8 @@ def case_words(tokens):
     if not words:
         return tokens
     last = max([k for k, m in enumerate(words) if tokens[owner[m.start()]][1] != "cy"] or [-1])   # Welsh words never count as the last word
+    if last >= 0 and re.search(r"\d", joined[words[last].end():]):   # "The Summer of 1926": a year ends it, so "of" stays small
+        last = -1
     subs = {}
     prev_end = 0
     for k, m in enumerate(words):
