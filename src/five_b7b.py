@@ -197,9 +197,9 @@ _c("f7b-lfc-rush", ("Liverpool FC", "Liverpool FC"), "Past players: Ian Rush",
 
 ADD["person:william-salesbury"] = dict(
     en=[
-        "## The Old Testament That Had to Wait",
+        "## The Old Testament that had to wait",
         "That great debt was owed for a reason. Salesbury did not finish the New Testament of 1567 alone: Thomas Huet, precentor of St Davids, put the Book of Revelation into Welsh, and Bishop Richard Davies translated 1 Timothy, Hebrews, James and the two letters of Peter.[[cite:f7b-dwb-salesbury]] The two friends then probably began on the Old Testament. The work stopped, and Sir John Wynn of Gwydir wrote that they had disagreed about the meaning and the root of a single word. So Wales waited twenty years more, until William Morgan gave it the whole Bible in 1588.[[cite:f7b-dwb-salesbury]]",
-        "## A Scholar to the End",
+        "## A scholar to the end",
         "Salesbury’s mind never rested. In 1552 he put a Latin book on rhetoric, the old art of fine and persuasive speaking, into Welsh, though he never published it, and in his last years came the herbal.[[cite:f7b-dwb-salesbury]] Sir John Wynn and others thought that he lived on almost to the end of the century, but it is all but certain that he died about 1584.[[cite:f7b-dwb-salesbury]] He had been born at Llansannan, in the hills of Denbighshire, and from that small parish he gave his whole nation, in its own tongue, its first printed scriptures.[[cite:f7b-dwb-salesbury]]",
     ],
     cy=[
@@ -212,7 +212,7 @@ ADD["person:william-salesbury"] = dict(
 
 ADD["person:ifan-ab-owen-edwards"] = dict(
     en=[
-        "## The Pen of the Urdd",
+        "## The pen of the Urdd",
         "Like his father before him, Sir Ifan built with the written word as well as with camps and clubs. For six years Cymru’r Plant carried Cronicl yr Urdd as an extra part, and in 1931 he began Y Capten, a magazine for older boys and girls. With E. Tegla Davies he wrote Llyfr y bobl bach, a book for little children, in 1924, and he told the movement’s own story in Yr Urdd 1922–43. In 1961 he looked back on his life in a short book of memories, Clych atgof.[[cite:f7b-dwb-ifan]]",
         "## From Neuadd Wen to Bryneithin",
         "His home followed his work. He married Eirys Phillips on 18 July 1923, and they lived at Neuadd Wen in Llanuwchllyn until 1930, then at Aberystwyth, close to the college and the Urdd’s offices.[[cite:f7b-dwb-ifan]] In 1949 the Urdd opened Pantyfedwen, at Borth, as a centre where thousands of young people and grown-ups came for courses of every kind. He served too as a magistrate from 1941 to 1958, and it was at Bryneithin, his house in Aberystwyth, that he died in 1970, with the movement he had begun in a single letter grown to serve all Wales.[[cite:f7b-dwb-ifan]]",
@@ -227,14 +227,14 @@ ADD["person:ifan-ab-owen-edwards"] = dict(
 
 ADD["book:llandaf"] = dict(
     en=[
-        "## The First State of the Church",
+        "## The first state of the church",
         "Open Evans’s printed text, and the book does not begin with Bishop Urban or his quarrels at all. It begins far further back, with the coming of the faith to the Britons. In the year AD 156, it says, Lucius, King of the Britons, sent two messengers, Elfan and Medwy, to Eleutherius, the twelfth pope. The pope gave thanks that a people heathen since Brutus first settled the island should so long for the faith. Elfan was made a bishop and Medwy a teacher, and through their preaching Lucius and the nobles of all Britain were baptised.[[cite:lr2-llandaf-lucius]]",
         "The faith was kept, the book goes on, until Germanus and Lupus came to Britain, and they made Dyfrig archbishop, with his see at Llandaf.[[cite:lr2-llandaf-lucius]] So from its first page the Book of Llandaf sets its church in a line that runs back, without a break, to the first Christian king of the Britons.",
         "## Dyfrig, Teilo and Euddogwy",
         "From Lucius the book passes to the three saints of its church, and to each it gives a Life. The Life of Dyfrig in the Book of Llandaf is the earliest of the three Lives of that saint. It makes him the grandson of Pepiau, king of Ergyng, born at Madley, west of Hereford, a great teacher who founded the monastery of Hentland on the Wye, where disciples came to him from far and wide, and then Moccas.[[cite:ps-dyfrig]] Among the grants of his time is one by King Pebiau son of Erb, who gave the manor of Garthbenni ‘to God, and Dubricius, Archbishop of the see of Llandaff’.[[cite:sp-custennin-gorneu-llandaf]]",
         "Teilo, the second saint, went to learn the hard places of scripture from a famous teacher named Paulinus, and there he had for a companion St David, to whom he was bound by so much love that the two were of one mind in all they did.[[cite:sp-peulin-teilo]] When Teilo died, his Life says, three churches claimed his body: Penally, where his fathers lay, Llandeilo Fawr, where he had lived and ended his days by the Tywi, and Llandaf, his see. They fasted and prayed through the night, and in the morning they found three bodies, alike in size and in the beauty of the face, so that each church carried one home.[[cite:t3b-teilo-threebodies]]",
         "The charters keep the kings beside the saints. About AD 577, when the Saxons crossed the Wye and marched towards Abergavenny, Iddon son of Ynyr, king of Gwent, barred their way at what is now Llantilio Crossenny. Teilo went with him to bless his men and watched the fight from the little hill where the White Castle now stands; Iddon won the day, and in thanks he gave the saint the land about the hill, where Teilo built a church.[[cite:b3a-lbs-teilo]]",
-        "## Elgar of Bardsey and the Return of Dyfrig",
+        "## Elgar of Bardsey and the return of Dyfrig",
         "The book’s first chapter tells of a later holy man, and through him it explains how Llandaf came to hold Dyfrig once more. Elgar was born in Devon and carried off as a child to Ireland, where he lived as a slave. Set free at last, he became a sailor, was shipwrecked on Bardsey, ‘the Rome of Britain’, where twenty thousand saints were said to lie buried, and stayed there as a hermit.[[cite:sp-elgar-llandaf]]",
         "Dyfrig himself lay buried on that holy island, and about 1120 Bishop Urban, a Welshman, brought his remains from Bardsey to Llandaf.[[cite:t3c-llandaff-history]] That same year Urban began to rebuild his cathedral on a far greater scale, and the first church of his building was finished about 1170.[[cite:g04-cadw-llandaf]] The book, the relics and the new stone church were all parts of one great work: to show that Llandaf was the church of Dyfrig and Teilo, and to keep what was theirs.",
         "## The Book of St Chad",
@@ -258,18 +258,18 @@ ADD["book:llandaf"] = dict(
 
 ADD["town:town-llansanffraid-glan-conwy"] = dict(
     en=[
-        "## The Parish of Diserth",
+        "## The parish of Diserth",
         "Ffraid’s church gave the parish its name, but the place had another name too. When Samuel Lewis described it in 1849, he called it Llansantfraid Glan Conway, ‘otherwise Diserth’, a parish of 1,286 people in the pleasant Vale of Conwy, with the river as its western bound.[[cite:f7b-lewis-llan]] It covered some 5,047 acres, most of it ploughland. The farmers grew wheat and barley, the woods were chiefly of oak, and from the higher ground there was a fine view out to sea.[[cite:f7b-lewis-llan]]",
         "The village stood, as it stands now, on the east bank of the river, on the road from Abergele to Llanrwst.[[cite:f7b-lewis-llan]] The Conwy beside it was a working river: ships could sail up it from its mouth below Conwy as far as Trefriw, higher up the valley.[[cite:f7b-lewis-llan]]",
         "Its neighbours ring it round. To the east lay Llandrillo-yn-Rhos and Llanelian-yn-Rhos, to the south Betws-yn-Rhos, Llangernyw and Eglwys-bach, and to the north Eglwys-rhos and Llangystennin, so that the parish filled the hilly ground between the river and the uplands of Rhos.[[cite:f7b-lewis-llan]]",
-        "## The Living of St Ffraid",
+        "## The living of St Ffraid",
         "The church was served by a rector, and the Bishop of St Asaph chose who he should be.[[cite:f7b-lewis-llan]] Like every parish, it was paid for by tithes, a tenth of the produce of the land, and by 1849 these had been turned into fixed payments of money. The bishop took £366 5s 1d, the rector £273 12s 7d, the parish clerk £18 15s 6d, and the vicar of Llandrillo-yn-Rhos £75 18s. The rector also had a glebe, his own farmland of some seventeen acres worth £35 a year, and a house to go with it.[[cite:f7b-lewis-llan]] So the farms of the parish, with their wheat and barley and their oak woods, kept its church and its clergy, as they had done for many centuries before.",
-        "## Old Houses of the Vale",
+        "## Old houses of the vale",
         "Besides the rectory, three houses stood out in the parish. Hendre Waelod, an ancient family mansion, looked over the Conwy from its bank. Plas Ucha, another fine old house, had once been the home of a landowner named Holland, and by Lewis’s day a farmer lived there. Bryn Eisteddfod was the family home of the Venerable Hugh Chambres Jones, Archdeacon of Essex.[[cite:f7b-lewis-llan]]",
         "It was the archdeacon who paid for most of the new church of 1839, a neat, plain building in the Norman style, in which the old stained glass was kept. When the walls of the old church came down, a coin of King Cnut was found in them, a sign of how long people had worshipped on this spot.[[cite:f7b-lewis-llan]]",
-        "## Chapels and Schools",
+        "## Chapels and schools",
         "Beside the church, the parish of 1849 had chapels for the Calvinistic Methodists, the Wesleyan Methodists, the Baptists and the Independents, two day schools and no fewer than seven Sunday schools.[[cite:f7b-lewis-llan]] Learning had deep roots here, and the people of the parish valued it. In 1773 a schoolroom was built with gifts from several people on a piece of open land called Brynrhys, and a Mr Thomas Roberts gave a small sum whose interest paid for the teaching of poor children until about 1813.[[cite:f7b-lewis-llan]]",
-        "## The Cromlech and the Springs",
+        "## The cromlech and the springs",
         "Older than any of this were the stones and the waters. In a wood near Bryn-y-Pobty stood a large cromlech, a stone burial chamber, then still whole. In the farmyard there rose a strong spring of salty water, and only a few feet from it a second spring, rich in iron, that left a crust of sulphur on the sides of its well.[[cite:f7b-lewis-llan]] So the parish keeps every age of its past close together: the cromlech of its first farmers, the coin of Cnut, the glass of the old church, and the river where, the people of the valley said, Ffraid threw her rushes and made the fish that still carry her name.",
     ],
     cy=[
@@ -291,15 +291,15 @@ ADD["town:town-llansanffraid-glan-conwy"] = dict(
 
 ADD["person:isaac-carter"] = dict(
     en=[
-        "## Before the Press Came to Wales",
+        "## Before the press came to Wales",
         "To see why Carter’s press mattered so much, it helps to go back to the first Welsh book of all. That was Yny lhyvyr hwnn, by Sir John Price of Brecon, and it was printed not in Wales but in London, by Edward Whitchurch, in 1546. It held the alphabet, a guide to reading Welsh, a calendar, the Creed and the Lord’s Prayer.[[cite:g49-pcw-ylh]]",
         "For the next century and a half, Welsh books were still printed across the border. In Carter’s own day the almanacs of John Rhydderch came out year after year, nearly all of them from Shrewsbury, from the one for 1715 onwards.[[cite:q5-dwb-rhydderch]] Shrewsbury too printed Morgan Llwyd’s Llyfr y Tri Aderyn in 1714, for Nicholas Thomas and Lewis Thomas, a travelling bookseller of Llangrannog.[[cite:q5-dwb-nthomas]]",
-        "## The Friends of Newcastle Emlyn",
+        "## The friends of Newcastle Emlyn",
         "Carter did not set up his press alone. Nicholas Thomas belonged to a group of men, most of them from around Newcastle Emlyn, who longed to see Welsh books printed and spread among the people. Together they persuaded Isaac Carter to start printing at Trefhedyn, and they stood by him in the first years.[[cite:q5-dwb-nthomas]]",
         "One of that circle was the poet Alban Thomas, born at Rhos in Blaen-porth and later curate of Blaen-porth and Tremain. He was a leading figure in the revival of letters around Newcastle Emlyn, and his song of scorn to Old Master Tobacco was one of the two ballads with which Carter’s press began in 1718.[[cite:k7-alban-dwb]] He also put into Welsh Dwysfawr Rym Buchedd Grefyddol, which Carter printed in 1722, and Llythyr Bugeilaidd, which Carter printed at Carmarthen in 1729. His son, also called Alban Thomas, became a physician and librarian of the Ashmolean Museum at Oxford, and in 1719 he gathered subscribers for Moses Williams’s planned collection of the early writings of Wales.[[cite:k7-alban-dwb]] Alban Thomas the father wrote poems in both the free and the strict metres, and they survive in the manuscripts.[[cite:k7-alban-dwb]]",
-        "## The Borough of Adpar",
+        "## The borough of Adpar",
         "The spot the friends chose was no mere village. Adpar, Samuel Lewis wrote, had once been a borough in its own right, governed by a portreeve, a recorder and two bailiffs, and it joined with Cardigan and other towns of the county in sending a member to Parliament. It lies on the north bank of the Teifi, joined to Newcastle Emlyn by a stone bridge, ‘the two places forming one town’.[[cite:g12-lewis-atpar]] From one side of that bridge to the other, books and buyers could pass with ease.",
-        "## Carmarthen, Town of Printers",
+        "## Carmarthen, town of printers",
         "When Carter moved to Carmarthen, he found a friend already at work there. Nicholas Thomas, who had been learning the printer’s craft at Shrewsbury in 1718, set up his own press at Carmarthen in 1721, the first in that town. It was there, with John Williams, that he printed John Rhydderch’s almanac for 1734, and so one of the great Shrewsbury series came home to Wales.[[cite:q5-dwb-nthomas]] Rhydderch himself had come down to Carmarthen by the end of 1733 to see it done.[[cite:q5-dwb-rhydderch]] Wales, which had once sent its books away to be printed, now printed them in its own towns.",
         "The two pioneers ended their days together. Nicholas Thomas was buried at St Peter’s, Carmarthen, on 30 June 1741, less than two months after Carter was laid to rest in the same church.[[cite:q5-dwb-nthomas]] Their work went on. In 1760 Rhys Thomas, one of the best Welsh printers of the century, set up at Carmarthen, and he later printed at Llandovery and Cowbridge. At Cowbridge, for some twenty years, he worked with the scholar John Walters, whose great English and Welsh dictionary came out in parts from 1770 to 1783.[[cite:q5-dwb-rthomas]] The press that Isaac Carter first brought to the bank of the Teifi in 1718 had become a lasting craft of Wales.",
     ],
@@ -320,17 +320,17 @@ ADD["person:isaac-carter"] = dict(
 
 ADD["town:town-cwmbran"] = dict(
     en=[
-        "## The Parish Before the Town",
+        "## The parish before the town",
         "Long before anyone spoke of a new town, Cwmbran lay in the old parish of Llanfihangel Llantarnam, the church of St Michael by the abbey. In 1848 Samuel Lewis described it as a parish in the hundred of Usk, two miles from Caerleon, with just 780 people. The living was in the gift of E. Blewitt, and Lewis still recalled the Cistercian abbey, valued at £71 3s 2d a year when it was closed.[[cite:f7b-lewis-llantarnam]]",
         "Yet the valley was not to stay quiet. Along its floor grew up the works of the industries that stretched between Newport and Pontypool, and it was mainly for the people employed in them that the new town would one day be built.[[cite:mb-cwmbran-council]]",
-        "## Nuts and Bolts at Cwm Bran",
+        "## Nuts and bolts at Cwm Bran",
         "One of the greatest of those works belonged to a firm from the Midlands. The Patent Nut and Bolt Company, founded at Smethwick in 1853 by Francis Watkins and Arthur Keen, became a company with shareholders in 1864, and in that same year it took over the business of Weston and Grice, with its works at Cwmbran.[[cite:f7b-grace-pnb]] By 1866 the firm was bargaining for the two blast furnaces beside the forge it already owned there, and its advertisements of 1869 named the Cwmbran Works, Newport, South Wales, among its three great works.[[cite:f7b-grace-pnb]]",
         "The firm’s bolts were known far beyond Wales. They won medals at the great exhibitions of London in 1862, Paris in 1867, Vienna in 1873, Philadelphia in 1876, Paris again in 1878 and Sydney in 1880, so that the work of Cwmbran’s furnaces went out across the world.[[cite:f7b-grace-pnb]]",
         "In 1900 Arthur Keen proposed that the company join with the Dowlais Iron Company and Guest and Company, to give it its own coal and iron. The new firm was to be called Guest, Keen and Company, and so the bolts of Cwmbran were to become part of Guest, Keen and Company, the great firm of iron and coal.[[cite:f7b-grace-pnb]]",
-        "## Homes for the Workers of the Valley",
+        "## Homes for the workers of the valley",
         "It was for the people of those works that the new town was made. Lewis Silkin put forward plans in 1948 for two new towns in Wales, and Cwmbran was the first of them to be named.[[cite:f7b-tcpa-cwmbran]] Most new towns of that time were built to bring in new jobs. Cwmbran was different. Its works were already there, and many of the men and women who worked in them travelled in each day from the valleys. The new town was built to give them homes close by.[[cite:f7b-tcpa-cwmbran]]",
         "About 12,000 people lived in the area when it was named, and the planners hoped it would one day hold 55,000. They had to fit the new streets around what was already there, for the land was hemmed in by railway lines and the canal.[[cite:f7b-tcpa-cwmbran]] The challenge was great: old buildings, worked-out clay pits, a river, a canal and railways all had to be brought into the plan, but the fine scenery of the valley gave room for bold and pleasing work.[[cite:mb-cwmbran-council]] The master plan was drawn by Anthony Minoprio, who had already planned the new town of Crawley.[[cite:mb-cwmbran-tcpa]]",
-        "## The Town Grown Up",
+        "## The town grown up",
         "The Development Corporation that built the town did its work for almost forty years, and it was wound up on 31 March 1988.[[cite:f7b-tcpa-cwmbran]] By then Cwmbran had become the largest town in Torfaen. In 2011 it was home to 48,535 people in 20,495 households, and those who plan it today count it a success and a popular place to live.[[cite:f7b-tcpa-cwmbran]] The parish where the monks of Llantarnam once prayed, and where the bolt works later rang, is now the home of a whole Welsh town, just as Huxley Turner hoped: a happy, friendly and pleasing place.",
     ],
     cy=[
@@ -354,7 +354,7 @@ ADD["person:hugh-griffith"] = dict(
         "## Angorfa, Marian-glas",
         "The plaque on the Old School brings the story back to where it began. Hugh grew up at Angorfa, the family home in Marian-glas, the youngest of the family. His father, William Griffith, served Anglesey as secretary of its Education Committee, and his mother Mary had a son, Thomas, from her first marriage to a sea captain lost in a storm. Then came Elen in 1908, Siarlot two years later, and Hugh two years after her.[[cite:f7b-dwb-elen]]",
         "It was a home full of music, for the family bought a piano, and the children went to school at Llanallgo nearby. The Old School in the village held concerts, plays and competitive meetings, and it was there that Elen saw her first play, The Hunchback of Notre Dame.[[cite:f7b-dwb-elen]] The love of the stage that took hold of the sister took hold of the brother too.",
-        "## A Family of Players",
+        "## A family of players",
         "Elen Roger Jones went on to give a lifetime to Welsh drama. She acted for forty years at Theatr Fach in Llangefni, played Lady Grey in the S4C film Owain Glyndŵr in 1983, and was received into the Gorsedd with the white robe in 1979. At the Anglesey Eisteddfod of 1983 she was given the Garmon prize as the best actress of the year.[[cite:f7b-dwb-elen]] To a whole generation watching S4C she was ‘Hannah Hallelujah’ in Minafon,[[cite:g55-dwb-elenroger]] and after her seventieth birthday she was seen more often on television than ever before.[[cite:f7b-dwb-elen]] Brother and sister, one in Hollywood and one in the theatres of Wales, both carried the gift of Marian-glas to the world.",
         "## Dolwyn and Stratford",
         "Hugh’s first great film part came in a story of Wales. The Last Days of Dolwyn was written by the Welsh actor and playwright Emlyn Williams, who wrote into it the first film part of a young Richard Burton.[[cite:pm-rbur-dwb]] Emlyn Williams, from Mostyn in Flintshire, wrote, directed and acted in the film himself, and its story was the story of a Welsh village threatened by a dam that would drown it under a lake.[[cite:g54-latimes-emwi]][[cite:pm-emwi-nlw]] The film came out in 1949, and for Hugh Griffith it was the start of a long and famous road on the screen.[[cite:pm-emwi-nlw]] On stage he took the greatest parts, and in 1949 he played King Lear at the Grand Theatre in Swansea.[[cite:g55-bbc-hgri]]",
@@ -380,15 +380,15 @@ ADD["person:hugh-griffith"] = dict(
 
 ADD["person:roy-jenkins"] = dict(
     en=[
-        "## First Steps to Westminster",
+        "## First steps to Westminster",
         "He was laid to rest far from Abersychan, yet his road to Westminster had begun with a choice about Wales. At twenty-four, just home from the war, he fought Solihull in 1945, in a mainly Conservative area, and cut the majority to 5,049.[[cite:f7b-dwb-roy]] Months later his father, the member for Pontypool, died, and Roy sought the Labour nomination to follow him. The local party chose instead the Pontypool solicitor Granville West. It was the only time Roy Jenkins really tried to stand for a seat in Wales.[[cite:f7b-dwb-roy]]",
         "He had learnt his politics at his father’s side. Arthur Jenkins had been a trade unionist before he went to Parliament, sat for Pontypool from 1935 until his death in 1946, and served Clement Attlee as his parliamentary aide. The friends Arthur had made in the labour movement often helped his son in the early years of his career, so that the son’s road to power began in the coalfield of Gwent.[[cite:f7b-dwb-roy]]",
         "While he waited for another chance, he worked as an economist for the Industrial and Commercial Finance Corporation and as a journalist. He gathered the speeches of Clement Attlee into a book and wrote a first life of Attlee, his first political biography, before he won Southwark Central in 1948.[[cite:f7b-dwb-roy]]",
-        "## Gaitskell’s Man",
+        "## Gaitskell’s man",
         "He had thrown himself into student politics at Oxford, and in the Labour Party of the 1950s he stood firmly with Hugh Gaitskell, the moderate former Chancellor. When Gaitskell became leader in 1955, Jenkins stayed close to him, though the two differed over Europe in the early 1960s.[[cite:f7b-dwb-roy]] In 1959 he set out his hopes for the reform of the law in an essay in The Labour Case, the plans he would later carry out at the Home Office.[[cite:f7b-dwb-roy]]",
         "## For Europe",
         "Europe was the cause that shaped the rest of his life. In 1971, when the Conservative government of Edward Heath applied to join the Common Market, Jenkins led sixty-nine Labour members of Parliament into the lobby to support it, against the wishes of most of his party.[[cite:f7b-dwb-roy]] He backed the party line as the law went through, but when Labour decided to call a referendum on membership, he would not support the policy, and in 1972 he resigned as Deputy Leader.[[cite:f7b-dwb-roy]] It cost him the hope of leading his party, but it led him to the Yes campaign of 1975 and to Brussels.",
-        "## Breaking the Mould",
+        "## Breaking the mould",
         "In Brussels he had time to think about the future of British politics. In 1981, with Shirley Williams, David Owen and Bill Rodgers, he issued the Limehouse Declaration, which set out the aims of the new Social Democratic Party.[[cite:f7b-dwb-roy]] He made an alliance with David Steel’s Liberals, and in the election of 1983 he was the Alliance’s ‘Prime Minister Designate’, as the two parties set out to ‘break the mould’ of British politics. They won 25.4 per cent of the vote, very close to Labour’s 27.6.[[cite:f7b-dwb-roy]] He led the new party until 1983, when David Owen took his place.[[cite:f7b-dwb-roy]]",
         "Even in his last years his advice was sought. He counselled Paddy Ashdown and Tony Blair, and Blair asked him to lead a commission on how Britain should vote.[[cite:f7b-dwb-roy]] His funeral was held on 10 January 2003 in the village church at East Hendred.[[cite:f7b-dwb-roy]] From a miner’s home in Abersychan, Roy Jenkins had risen to change the laws, the money and the politics of a whole kingdom, and to help keep it in Europe.",
     ],
@@ -409,14 +409,14 @@ ADD["person:roy-jenkins"] = dict(
 
 ADD["person:ian-rush"] = dict(
     en=[
-        "## A Slow Start at Anfield",
+        "## A slow start at Anfield",
         "From the cathedral city on the Elwy, the boy who would become Liverpool’s greatest goalscorer set out with no promise of glory. His first season at Anfield brought him just nine games and not a single goal. He was unhappy, but Bob Paisley had no wish to sell him, and the decision proved a wise one for them both.[[cite:f7b-lfc-rush]] Once he was in the first team, the goals came in floods: 30 in 1981–82 and 31 the season after, with two more trophies to show for them.[[cite:f7b-lfc-rush]] In 1983 his fellow professionals made him the PFA Young Player of the Year.[[cite:g60-wshof-rush]]",
         "Those were the years when Liverpool won trophies almost every spring. Rush’s medals from that time include four League Cups in a row, from 1981 to 1984, and league titles in 1982, 1983 and 1984, with the European Cup won in 1981 and again in 1984.[[cite:f7b-lfc-rush]] In the treble season of 1983–84, 32 of his 47 goals came in the league, and they made him the first British winner of the European Golden Shoe.[[cite:g60-uefa-rush]] For Wales, too, he had been a man to trust since the day in May 1980 when he first played for his country at the age of eighteen.[[cite:g60-uefa-rush]]",
         "## Partner of Dalglish",
         "Rush was not only a scorer. He was quick, nimble and wonderfully fit, strong in the air and able to strike the ball from any angle, though his special gift was lurking in the penalty area. With Kenny Dalglish he made a partnership that many Liverpool supporters count the finest they have ever seen.[[cite:f7b-lfc-rush]] He was also the team’s first line of defence, chasing and harrying the other side into mistakes with his tireless running, as Liverpool ruled English and European football through the whole of the 1980s.[[cite:f7b-lfc-rush]]",
-        "## Turin and Home Again",
+        "## Turin and home again",
         "In 1987 he agreed to join Juventus, the great club of Turin. He said goodbye to Anfield with 40 goals in 1986–87, and the Kop was heartbroken to see him go. Yet within a year he was back, taking up exactly where he had left off.[[cite:f7b-lfc-rush]] Everton felt it most. In the 1989 FA Cup final, another all-Merseyside final, his two goals beat them once again. He won his fifth league title in 1990, and in 1992 he scored in the 2–0 win over Sunderland in the FA Cup final, his fifth goal in FA Cup finals.[[cite:f7b-lfc-rush]]",
-        "## Captain and Record-Breaker",
+        "## Captain and record-breaker",
         "In October 1992, with a goal against Manchester United at Old Trafford, he passed Roger Hunt, a World Cup winner, to become the highest scorer in Liverpool’s history.[[cite:f7b-lfc-rush]] Graeme Souness made him captain, and in 1995 he climbed the Wembley steps to lift the League Cup, his fifth win in that competition and his last trophy with the club.[[cite:f7b-lfc-rush]]",
         "He also helped to shape the man who would follow him, the young Robbie Fowler. In May 1996 he scored his 346th and last goal for Liverpool, against Manchester City, and then left for Leeds United, knowing that his record might never be beaten.[[cite:f7b-lfc-rush]] The club itself calls him simply the greatest goalscorer in Anfield history: 346 goals in 660 games, a record that could stand for ever.[[cite:f7b-lfc-rush]] Through all those years he wore the red of Wales too, and the boy from St Asaph who began with nine games and no goals ended as the greatest scorer that Liverpool and, for a generation, Wales had ever known.[[cite:g60-wshof-rush]]",
     ],
@@ -436,17 +436,17 @@ ADD["person:ian-rush"] = dict(
 
 ADD["person:tudur-aled"] = dict(
     en=[
-        "## The Vale of the Aled",
+        "## The vale of the Aled",
         "Tudur was laid to rest among the friars of Carmarthen, far from the hills where he was born. His name, Aled, was the name of the river of his home. Llansannan stands at the head of the narrow vale of the Aled, which rises in Llyn Aled not far away and falls through a run of small waterfalls as it goes down the valley.[[cite:f7b-lewis-llan]] The parish church is dedicated to St Sannan, who, it was said, was a close friend of the father of St Winifred and lived there in a life of prayer.[[cite:f7b-lewis-llan]]",
         "It was a parish of wide moors and hill farms, with some 1,400 people in 1849 and four fairs a year for cattle, horses, sheep and wool. In the little vale near the village stood the old house of Dyffryn Aled, for generations a seat of the Wynne family, and opposite it a grand new mansion.[[cite:f7b-lewis-llan]] The same small parish gave Wales William Salesbury, born there some fifty years after Tudur, who translated the New Testament into Welsh.[[cite:f7b-dwb-salesbury]]",
-        "## Kin and Country",
+        "## Kin and country",
         "From that upland home Tudur was linked by blood to many of the great houses of the north. Besides his uncle Dafydd ab Edmwnd, he claimed kin with Gwenhwyfar, daughter of Rhys ab Einion and wife of Robert Salusbury of Llanrwst, and he was probably a kinsman of Gruffudd ap Dafydd ap Maredudd, mayor of Ruthin, for both came of the line of Llywelyn Chwith.[[cite:f7b-dwb-aled]] Dafydd ab Edmwnd lived in Flintshire, where he had land at Pwll Gwepra, so the young poet would not have far to go to learn from him.[[cite:f7b-dwb-aled]]",
-        "## The Young Poet",
+        "## The young poet",
         "No one knows for certain when Tudur began to sing. He wrote plainly of the battle of Blackheath, fought in 1497, and his editor thought he heard an echo of Bosworth, in 1485, in his cywydd to Sir William Gruffudd the Chamberlain.[[cite:f7b-dwb-aled]] By the custom of the bards a young poet’s first cywyddau were in praise of ladies, so Tudur probably began a little before Bosworth, and his song ran on for some forty years after.[[cite:f7b-dwb-aled]]",
-        "## The Town of the Summons",
+        "## The town of the summons",
         "His crowning day came at Caerwys, and the town was a fitting place for it. Its name is thought to come from caer, a fort, and gwys, a summons, and before the conquest it was, with Rhuddlan and Trefedwen, one of the chief courts of that part of Wales.[[cite:t3a-lewis-caerwys]] The men of Tegeingl held the right to be tried under Welsh law at Caerwys, and the county’s courts of assize still met there until 1672.[[cite:t3a-lewis-caerwys]]",
         "The town kept its link with music and verse. Samuel Lewis, writing of Caerwys, told of the little silver harp kept at Mostyn, about six inches long, with silver strings to match the number of the Muses, and in 1798 the Gwyneddigion Society held an eisteddfod in the town hall, carrying on the work that Tudur and his fellow masters had begun.[[cite:t3a-lewis-caerwys]]",
-        "## The Elegies",
+        "## The elegies",
         "When he died, the poets of Wales mourned him as one of their own masters. Huw ap Dafydd called him ‘Ail Iolo’, a second Iolo, of the line of Llywelyn Chwith.[[cite:f7b-dwb-aled]] Lewys Môn sang that he carried off ‘y ddwy gadair’, the two chairs, ‘fel dau grair’, like two treasures. Raff ap Robert began his lament: ‘Mae’n brudd llu am un bardd llwyd, O bur addysg, a briddwyd’, a host is sad for one grey bard of pure learning, laid in the earth.[[cite:f7b-dwb-aled]] So the boy from the vale of the Aled, who learnt his craft from his uncle, ended as the chaired poet whom the whole order of bards honoured, and his cywyddau are read still.",
     ],
     cy=[
