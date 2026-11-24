@@ -69,7 +69,7 @@ def place_block(pid, bi, e):
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
-            f'<p class="muted rc-credit">{bi("My own 3D reconstruction, made by Ifan for this site. The labels inside the 3D are in English.", "Fy ailgread 3D fy hun, a wnaed gan Ifan ar gyfer y wefan hon. Mae’r labeli yn y 3D yn Saesneg.")}</p>'
+            f'<p class="muted rc-credit">{bi("My own 3D reconstruction, made for this site. The labels inside the 3D are in English.", "Fy ailgread 3D fy hun, a wnaed ar gyfer y wefan hon. Mae’r labeli yn y 3D yn Saesneg.")}</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
@@ -79,7 +79,7 @@ def cards(bi, e, place_href):
     for r in ready():
         out += (f'<a class="p-card rv p-llys" href="{place_href(r["place"])}#in-3d" data-era="{r["era"]}"><span class="p-pic">'
                 f'<img src="recon/{r["id"]}/poster.webp" alt="" loading="lazy" decoding="async"></span>'
-                f'<span class="p-ico" aria-hidden="true">3D</span><span class="tag">{bi("Ifan’s reconstruction", "Ailgread Ifan")}</span>'
+                f'<span class="p-ico" aria-hidden="true">3D</span><span class="tag">{bi("My reconstruction", "Fy ailgread")}</span>'
                 f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
     return out
 
