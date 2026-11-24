@@ -292,9 +292,93 @@ def about_page():
             + sec("who", "Who writes it", "Pwy sy’n ei hysgrifennu", who)
             + sec("how", "How it is written", "Sut y caiff ei hysgrifennu", how_html)
             + sec("corrections", "Spotted a mistake?", "Wedi gweld camgymeriad?", fix)
-            + sec("privacy", "Your privacy", "Eich preifatrwydd", privacy))
+            + sec("privacy", "Your privacy", "Eich preifatrwydd", privacy)
+            + sec("access", "Accessibility", "Hygyrchedd",
+                  f'<p><a class="btn" href="accessibility.html">{bi("How the site works for everyone, and what does not work well yet", "Sut mae’r wefan yn gweithio i bawb, a beth nad yw’n gweithio’n dda eto")} →</a></p>'))
     ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": "About History of Wales", "inLanguage": ["en", "cy"],
           "description": "Who writes History of Wales, how it is written, and how to report a mistake."}
     return g["page"]("about.html", "About this site · History of Wales",
                      "Who writes History of Wales (Hanes Cymru), how the site is written and checked, and how to report a mistake.",
+                     main, era="today", og_type="website", ld=ld, active="about.html")
+
+
+# ---------- Accessibility statement (accessibility.html; outside review and Ifan, 24 November 2026) ----------
+# Keep it true: when something stops working for keyboard, screen reader or no-script readers, say so here.
+ACCESS_DATE = ("24 November 2026", "24 Tachwedd 2026")
+
+
+def accessibility_page():
+    site = g["SITE"]
+    mail = mail_link()
+    parts = [
+        ("aim", "What I aim for", "Fy nod", [
+            ("I want everyone to be able to read the history of Wales here, in English and in Welsh, whether they use a "
+             "screen reader, a keyboard alone, a phone, large text or a slow connection. I aim to meet the Web Content "
+             "Accessibility Guidelines (WCAG) 2.2 at level AA.",
+             "Rwyf am i bawb allu darllen hanes Cymru yma, yn Saesneg ac yn Gymraeg, boed yn defnyddio darllenydd sgrin, "
+             "bysellfwrdd yn unig, ffôn, testun mawr neu gysylltiad araf. Fy nod yw cyrraedd lefel AA Canllawiau "
+             "Hygyrchedd Cynnwys y We (WCAG) 2.2."),
+        ]),
+        ("works", "What works", "Beth sy’n gweithio", [
+            ("<b>Reading.</b> Every page is plain HTML, so the words, pictures and sources can be read without any scripts. "
+             "Text can be made larger in your browser, and pages fit a phone screen without "
+             "scrolling sideways.",
+             "<b>Darllen.</b> Mae pob tudalen yn HTML plaen, felly gellir darllen y geiriau, y lluniau a’r ffynonellau heb "
+             "unrhyw sgriptiau. Gellir gwneud y testun yn fwy yn eich porwr, ac mae’r tudalennau’n "
+             "ffitio sgrin ffôn heb sgrolio i’r ochr."),
+            ("<b>Keyboard.</b> Each page starts with a “Skip to content” link, every link and button can be reached with "
+             "the Tab key and shows a clear outline when it has focus, and the Menu keeps focus inside it while it is open.",
+             "<b>Bysellfwrdd.</b> Mae pob tudalen yn dechrau gyda dolen “Neidio i’r cynnwys”, gellir cyrraedd pob dolen a "
+             "botwm â’r fysell Tab ac mae amlinell glir o’u cwmpas pan fo ffocws arnynt, ac mae’r Ddewislen yn cadw’r "
+             "ffocws ynddi tra bo ar agor."),
+            ("<b>Screen readers.</b> Pages have one main heading and headings in order, pictures that carry meaning have "
+             "a written description, and English and Welsh words are marked with their language so they are read aloud "
+             "in the right voice.",
+             "<b>Darllenwyr sgrin.</b> Mae gan dudalennau un prif bennawd a phenawdau mewn trefn, mae disgrifiad ysgrifenedig "
+             "gan luniau sy’n cario ystyr, a chaiff geiriau Saesneg a Chymraeg eu marcio â’u hiaith fel eu bod yn cael eu "
+             "darllen yn y llais cywir."),
+            ("<b>Colour and movement.</b> Text and background pass the AA contrast test, colour is never the only way "
+             "something is shown, and if your device asks for less motion, the moving parts keep still.",
+             "<b>Lliw a symud.</b> Mae’r testun a’r cefndir yn pasio prawf cyferbyniad AA, nid lliw yw’r unig ffordd y "
+             "dangosir dim, ac os yw eich dyfais yn gofyn am lai o symud, mae’r rhannau symudol yn aros yn llonydd."),
+        ]),
+        ("limits", "What does not work well yet", "Beth nad yw’n gweithio’n dda eto", [
+            ("<b>Maps, 3D and games need JavaScript.</b> The maps, the 3D castles and courts, the games, the quiz and site "
+             "search only work with scripts turned on. Without them a note says so, and the Menu opens Browse everything instead. "
+             "The 3D tours are hard to use with a keyboard or screen reader; each one has written stops and pictures that tell the same story.",
+             "<b>Mae angen JavaScript ar y mapiau, y 3D a’r gemau.</b> Dim ond gyda sgriptiau ymlaen y mae’r mapiau, y "
+             "cestyll a’r llysoedd 3D, y gemau, y cwis a chwilio’r wefan yn gweithio. Hebddynt mae nodyn yn dweud hynny, ac "
+             "mae’r Ddewislen yn agor Pori popeth yn lle hynny. Mae’r teithiau 3D yn anodd eu defnyddio â bysellfwrdd neu "
+             "ddarllenydd sgrin; mae gan bob un arosfannau ysgrifenedig a lluniau sy’n adrodd yr un stori."),
+            ("<b>Old pages and manuscripts.</b> Some pictures show the pages of old books and manuscripts. Where the words "
+             "matter, they are written out beside the picture or in the Library, but not every old page has been written out yet.",
+             "<b>Hen dudalennau a llawysgrifau.</b> Mae rhai lluniau’n dangos tudalennau hen lyfrau a llawysgrifau. Lle mae’r "
+             "geiriau’n bwysig, maent wedi’u hysgrifennu wrth ymyl y llun neu yn y Llyfrgell, ond nid yw pob hen dudalen wedi’i hysgrifennu eto."),
+            ("<b>Big pages.</b> A few long lists, such as all the people, are large pages that can be slow on an older phone.",
+             "<b>Tudalennau mawr.</b> Mae ambell restr hir, fel yr holl bobl, yn dudalennau mawr a all fod yn araf ar ffôn hŷn."),
+        ]),
+        ("report", "Tell me about a problem", "Dywedwch wrthyf am broblem", [
+            (f"If something on the site is hard or impossible for you to use, please write to {mail} and say which page and "
+             "what went wrong. I read every message and will answer, and where I can I will fix it or send you the same "
+             "information in another way.",
+             f"Os yw rhywbeth ar y wefan yn anodd neu’n amhosibl i chi ei ddefnyddio, ysgrifennwch at {mail} a dywedwch pa "
+             "dudalen a beth aeth o’i le. Rwy’n darllen pob neges a byddaf yn ateb, a lle gallaf byddaf yn ei drwsio neu’n "
+             "anfon yr un wybodaeth atoch mewn ffordd arall."),
+            (f"I last checked this statement on {ACCESS_DATE[0]}.", f"Gwiriais y datganiad hwn ddiwethaf ar {ACCESS_DATE[1]}."),
+        ]),
+    ]
+    main = g["hero"]("today", f'<a href="about.html">{bi("About", "Am y wefan")}</a>', "book", "Accessibility", "Hygyrchedd",
+                     "Accessibility", "Hygyrchedd",
+                     "How this site works for people who use screen readers, keyboards or large text, what does not work well yet, and how to tell me.",
+                     "Sut mae’r wefan hon yn gweithio i bobl sy’n defnyddio darllenwyr sgrin, bysellfyrddau neu destun mawr, beth nad yw’n gweithio’n dda eto, a sut i ddweud wrthyf.",
+                     art="book")
+    for i, (sid, en_h, cy_h, rows) in enumerate(parts):
+        inner = ('<div class="ab-text l-en" lang="en">' + "".join(f"<p>{a}</p>" for a, _ in rows) + "</div>"
+                 '<div class="ab-text l-cy" lang="cy">' + "".join(f"<p>{b}</p>" for _, b in rows) + "</div>")
+        main += (f'<section id="{sid}" class="about-sec{"" if i == 0 else " tight"}"><div class="wrap narrow">'
+                 f'<h2 class="sub-h">{bi(en_h, cy_h)}</h2>{inner}</div></section>')
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "Accessibility statement", "inLanguage": ["en", "cy"],
+          "description": "How History of Wales works for people with disabilities, what does not work well yet, and how to report a problem."}
+    return g["page"]("accessibility.html", "Accessibility statement · History of Wales",
+                     "How History of Wales works with screen readers, keyboards and large text, what does not work well yet, and how to report a problem.",
                      main, era="today", og_type="website", ld=ld, active="about.html")
