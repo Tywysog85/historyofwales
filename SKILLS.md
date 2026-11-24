@@ -138,7 +138,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
 - **Weekly Monday search report** (23 Nov 2026): scheduled task "Weekly Monday search report" (Mon 9:35 UK) pushes `tools/pc_jobs.json` `"do": ["stats", "search"]` to a `claude/weekly-search-*` branch, waits for the PC, then `python3 tools/search_report.py --out /mnt/project-files/search-reports/<date>.md --prev <last file in search-reports/data/>`. Plain report: seen/clicks/place vs last week, GoatCounter readers, top searches and pages, biggest changes, pages seen but not clicked or at places 11-20, 3 suggestions. Branch deleted, never merged.
 
-- **Clickable Google titles from Search Console** (23 Nov 2026): `src/seo_gsc.py` holds hand-written titles/descriptions (T, D English; TC, DC Welsh, keyed by the old page name e.g. `town-x.html`) for pages Google shows; seo.py merges them over TITLES/DESCS and welshpages reads DESCS_CY. Name people search first, then the hook; under ~60/160 characters. Batch 1 = pages seen 5+ times.
+- **Clickable Google titles from Search Console** (23 Nov 2026): `src/seo_gsc.py` holds hand-written titles/descriptions (T, D English; TC, DC Welsh, keyed by the old page name e.g. `town-x.html`) for pages Google shows; seo.py merges them over TITLES/DESCS and welshpages reads DESCS_CY. Name people search first, then the hook; under ~60/160 characters. Batch 1 = pages seen 5+ times; batch 2 (T2, TC2) = the rest Google showed.
 
 ### Second site check fixes (23 November 2026)
 - Welsh "Cite this page": `_cite_cy()` in `src/welshpages.py` puts the Welsh heading and `/cy/` address into the box when the Welsh twin is made.
