@@ -13,6 +13,7 @@ A Welsh person anywhere in the world, or anyone with a link to Wales, should fin
 - **Proud and true.** Never invent evidence. Where a point is argued over, give it in the tradition's own words ("Welsh tradition holds", "Owain wrote", "it is told") and leave it there.
 - **Plain words.** Short sentences. No jargon.
 - **"I", not "we", when the site speaks for itself** (Ifan, 17 November 2026). The site is written by one person, Ifan: "I read every message", "please tell me", "I have drawn the hall", "my own picture" (Welsh: rwyf / rwy’n, fi / mi, fy). The everyday "we" that means all of us today stays ("the best picture we have", "what the sources tell us"). The footer byline is "By Ifan" / "Gan Ifan".
+- **Ifan's name only in the byline** (Ifan, 24 November 2026). Page text never names Ifan or says he asked, wanted or chose something ("Ifan asked whether…", "Gofynnodd Ifan…"). Put the question itself: "Was Wallace taught near Wales? No record says so." His name appears only in "By Ifan" / "Gan Ifan". Notes for helpers in code comments are fine.
 - **Both languages.** Every line of text has an English and a Welsh version.
 - **British English.** colour, centre, travelled, grey, towards; compass points take a hyphen (the north-west, south-east Wales). New English is checked with LanguageTool (see SKILLS.md, "Checking the English with LanguageTool").
 
