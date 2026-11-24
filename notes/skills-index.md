@@ -326,3 +326,23 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Outside audit fixes (23 November 2026): lines 1979–1986
 - Second site check fixes (23 November 2026): lines 1988–1992
 - The Myvyrian Archaiology (1870) in the library (23 November 2026): lines 1994–1998
+
+**Moved from New skills (24 November 2026, evening)**
+
+- Fourth site check: scans, long lists, picture overflow (24 November 2026): lines 2000–2004
+- Title Case on every English heading (24 November 2026): lines 2006–2010
+- Stop buttons in Ifan's 3D always land on the same view (24 November 2026): lines 2012–2015
+- Cysill rounds run on the PC itself (24 November 2026): lines 2017–2021
+- Security rules, hidden notes and the language switch (24 Nov 2026): lines 2023–2027
+- Lighter CSS and JS, contents lists, tap targets (24 Nov 2026): lines 2029–2033
+- Truer "Last updated" dates, folded events, triad links (24 Nov 2026): lines 2035–2041
+- Cysill round two (24 November 2026): lines 2043–2046
+- Castles, mound courts and princes' courts in 3D, kept apart (24 November 2026): lines 2048–2051
+- The mega menu and the new home opening (23 November 2026): lines 2053–2060
+- Scheduled tasks on the PC: Ifan runs one line (23 Nov 2026): lines 2062–2064
+- Reader numbers and the weekly Monday search report (23 Nov 2026): lines 2066–2068
+- Section pages: the big title is the section's name (23 Nov 2026): lines 2070–2071
+- One master list of open jobs (23 Nov 2026): lines 2073–2074
+- Move a whole section to a new address (24 Nov 2026): lines 2076–2079
+- A long read with a new Commons picture, from the cloud (24 November 2026): lines 2081–2083
+- Tall pictures without black side bars (24 Nov 2026): lines 2085–2087
