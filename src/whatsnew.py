@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "Thirty more pages made fuller", "Deg ar hugain yn rhagor o dudalennau yn llawnach",
+     "Five-minute reads or more, in English and Welsh: the Arthur trail; Riothamus, king of the Britons; the Four Branches, the History of the Kings of Britain, Canwyll y Cymry, John Davies’s dictionary and the Bible revised; Owain Gwynedd and Owain Lawgoch; Padarn and the saints of Brittany; Jan Morris, Joseph Parry, Tom Jones, T. Rowland Hughes and Thomas Williams of Llanidan; Llanddowror, Pilleth and Hafod; the circulating schools, Jesus College, Pontcysyllte, the General Strike, Keep the Home Fires Burning, the march to Liverpool, the first Assembly election, Wales at the World Cup and the first Grand Slam and the Grand Slam of 2008.",
+     "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: llwybr Arthur; Riothamus, brenin y Brythoniaid; y Pedair Cainc, Hanes Brenhinoedd Prydain, Canwyll y Cymry, geiriadur John Davies a’r Beibl diwygiedig; Owain Gwynedd ac Owain Lawgoch; Padarn a seintiau Llydaw; Jan Morris, Joseph Parry, Tom Jones, T. Rowland Hughes a Thomas Williams o Lanidan; Llanddowror, Pilleth a’r Hafod; yr ysgolion cylchynol, Coleg yr Iesu, Pontcysyllte, y Streic Gyffredinol, Keep the Home Fires Burning, yr orymdaith i Lerpwl, etholiad cyntaf y Cynulliad, Cymru yng Nghwpan y Byd a y Gamp Lawn gyntaf a Champ Lawn 2008.",
+     "trail-arthur.html"),
     ("2026-11-24", "The Cymry and the lost tribes of Israel", "Y Cymry a llwythau coll Israel",
      "A new long read on a famous old belief about Welsh beginnings: the Black Obelisk and the house of Omri, the Cimmerians, Gomer son of Japheth in Theophilus Evans’s Drych y Prif Oesoedd, Charles Edwards’s Welsh and Hebrew words side by side, and what the name Cymry means.",
      "Erthygl newydd am hen gred enwog am ddechreuadau’r Cymry: yr Obelisg Du a thŷ Omri, y Cimeriaid, Gomer fab Jaffeth yn Nrych y Prif Oesoedd Theophilus Evans, geiriau Cymraeg a Hebraeg Charles Edwards ochr yn ochr, a beth yw ystyr yr enw Cymry.",

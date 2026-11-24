@@ -278,7 +278,6 @@ events/a-bishop-of-the-britons-in-gaul
 events/a-cabinet-that-meets-in-welsh
 events/a-fortress-at-usk
 events/a-million-welsh-speakers
-events/a-prince-called-arthur
 events/a-society-for-welsh-in-the-schools
 events/a-university-for-wales
 events/a-welsh-grammar-in-milan
@@ -315,7 +314,6 @@ events/caer-gybi
 events/caerwent-town-of-the-silures
 events/caesar-writes-of-the-druids-of-britain
 events/camlann
-events/canwyll-y-cymry
 events/caradog-fights-the-invasion
 events/caratacus-speaks-in-rome
 events/caratacuss-last-stand
@@ -353,7 +351,6 @@ events/frontinus-and-the-silures
 events/gildas-writes
 events/glyndwrs-rising
 events/grand-slam
-events/grand-slam-2008
 events/green-and-white-at-crecy
 events/gresford
 events/gruffudd-ap-cynan-rebuilds-gwynedd
@@ -372,12 +369,9 @@ events/hywel-goes-to-rome
 events/hywel-rules-most-of-wales
 events/iron-at-merthyr
 events/its-not-unusual
-events/jesus-college-oxford
-events/john-daviess-dictionary
 events/john-evans-reaches-the-mandan
 events/julius-and-aaron
 events/justice-of-south-wales
-events/keep-the-home-fires-burning
 events/keir-hardie-for-merthyr
 events/king-lleurwg-sends-to-rome
 events/law-making-powers
@@ -414,12 +408,9 @@ events/nest-and-the-night-at-cenarth-bychan
 events/offas-dyke
 events/offerings-at-llyn-cerrig-bach
 events/one-king-for-all-wales
-events/owain-gwynedd
 events/owain-is-never-taken
-events/owain-lawgoch-sails
 events/owain-sweeps-the-south
 events/owain-tudur-and-the-queen
-events/padarn-at-llanbadarn-fawr
 events/pantycelyns-first-hymns
 events/parliament-at-machynlleth
 events/patrick-taken-by-irish-raiders
@@ -428,7 +419,6 @@ events/penrhyn-quarry-opens-at-caebraichycafn
 events/plaid-cymru-founded
 events/plaid-cymru-leads-wales
 events/pontcysyllte-opens
-events/pontcysyllte-world-heritage
 events/poyer-is-shot
 events/radio-across-the-sea
 events/radio-comes-to-wales
@@ -444,7 +434,6 @@ events/rhys-ap-tewdwr-falls
 events/richard-amerike-and-cabot
 events/richard-gwyn-executed
 events/richard-price-and-liberty
-events/riothamus-king-of-the-britons-crosses-to-gaul
 events/robert-owen-at-new-lanark
 events/roman-gold-at-dolaucothi
 events/rome-attacks-ynys-mon
@@ -477,7 +466,6 @@ events/the-axe-factory-at-graig-lwyd
 events/the-banc-tynddol-sun-disc
 events/the-battle-of-arfderydd
 events/the-beadmakers-of-nab-head
-events/the-bible-revised
 events/the-bishops-of-the-britons-stand-firm
 events/the-bishops-palace-at-st-davids
 events/the-black-book-of-carmarthen
@@ -489,7 +477,6 @@ events/the-bretons-at-the-gorsedd
 events/the-caergwrle-bowl
 events/the-caerwys-eisteddfod
 events/the-carmarthen-eisteddfod
-events/the-circulating-schools
 events/the-clearing-of-epynt
 events/the-coal-exchange-opens
 events/the-corwen-eisteddfod
@@ -510,12 +497,10 @@ events/the-family-at-trefeca
 events/the-fed
 events/the-ffestiniog-railway-carries-passengers
 events/the-ffestiniog-railway-opens
-events/the-first-assembly-election
 events/the-first-chapel-at-llanfaches
 events/the-first-copper-works-at-swansea
 events/the-first-farmers
 events/the-first-gorsedd
-events/the-first-grand-slam
 events/the-first-iron
 events/the-first-king-of-all-wales-falls
 events/the-first-map-of-wales
@@ -525,12 +510,10 @@ events/the-first-welsh-book
 events/the-first-welsh-dictionary
 events/the-first-welsh-earl
 events/the-fort-of-segontium
-events/the-four-branches-are-written
 events/the-free-wales-army-at-llyn-celyn
 events/the-free-wales-army-trial-ends
 events/the-french-land
 events/the-future-generations-act
-events/the-general-strike
 events/the-glamorganshire-canal-opens
 events/the-golden-era-begins
 events/the-gorsedd-joins-the-eisteddfod
@@ -541,7 +524,6 @@ events/the-guns-fall-silent
 events/the-henges-of-llandygai
 events/the-hillfort-tribes
 events/the-history-of-the-britons
-events/the-history-of-the-kings-of-britain
 events/the-ice-retreats
 events/the-kings-mint-at-aberystwyth
 events/the-language-petition
@@ -551,7 +533,6 @@ events/the-life-of-saint-david
 events/the-llanidloes-rising
 events/the-lord-rhys-dies
 events/the-mabinogion-in-english
-events/the-march-to-liverpool
 events/the-mckinley-tariff
 events/the-merthyr-rising
 events/the-message-of-peace-and-goodwill
@@ -634,7 +615,6 @@ events/victory-at-rhyd-y-groes
 events/votes-at-sixteen
 events/wales-accepts-the-roman-easter
 events/wales-and-france-make-a-treaty
-events/wales-at-the-world-cup
 events/wales-beat-the-all-blacks
 events/wales-in-magna-carta
 events/welsh-in-the-courts
@@ -955,7 +935,6 @@ people/j-geraint-jenkins
 people/jade-jones
 people/james-dean-bradfield
 people/james-mansergh
-people/jan-morris
 people/jemima-nicholas
 people/jim-griffiths
 people/john-ap-john
@@ -977,7 +956,6 @@ people/john-price
 people/john-rhys
 people/john-williams-archbishop
 people/jonathan-roose
-people/joseph-parry
 people/jpr-williams
 people/julia-gillard
 people/julien-macdonald
@@ -1158,7 +1136,6 @@ people/sulien-sant
 people/t-e-lawrence
 people/t-gwynn-jones
 people/t-llew-jones
-people/t-rowland-hughes
 people/talhaearn
 people/tangwn
 people/tanni-grey-thompson
@@ -1180,9 +1157,7 @@ people/thomas-gee
 people/thomas-jones-pencerrig
 people/thomas-lewis
 people/thomas-pennant
-people/thomas-williams-llanidan
 people/tom-ellis
-people/tom-jones
 people/tommy-cooper
 people/tori-james
 people/trillo
@@ -1249,11 +1224,9 @@ places/elan
 places/enlli
 places/erddig
 places/garthcelyn
-places/hafod
 places/kidwelly-tinplate
 places/lavernock
 places/llandaf
-places/llanddowror
 places/llanelwy
 places/llangeitho
 places/llanmelin
@@ -1278,7 +1251,6 @@ places/penmynydd
 places/pennal
 places/pennantmelangell
 places/penygwryd
-places/pilleth
 places/plasmawr
 places/pontnewydd
 places/senghennydd
@@ -1306,7 +1278,6 @@ places/yrysgwrn
 saints/brycheiniog
 saints/dyfed
 saints/gwent
-saints/llydaw
 saints/morgannwg
 saints/rhos
 saints/ystrad-tywi
@@ -1902,7 +1873,6 @@ towns/whitland
 towns/wrexham
 towns/ysbyty-ifan
 towns/ystradgynlais
-trails/arthur
 trails/coal
 trails/first-peoples
 trails/firsts
