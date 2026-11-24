@@ -18,10 +18,10 @@ RECONS = [
                "Crwydrwch o amgylch Harlech yn uchel ar ei graig uwchben y môr, fel yr oedd tua 1325."),
          about=[
              ("I made this 3D reconstruction of Harlech myself. It shows the castle in about 1325, with the great gatehouse, "
-              "the inner ward and its hall, the outer wall round Castle Rock, the steps down to the Water Gate on the shore, "
+              "the inner ward and its hall, the outer wall round Castle Rock, the steps down to the Water Gate on the shore, the small postern gate to Castle Rock, "
               "and the eastern bridge works of 1323 and 1324.",
               "Gwnes i’r ailgread 3D hwn o Harlech fy hun. Mae’n dangos y castell tua 1325, gyda’r porthdy mawr, "
-              "y ward fewnol a’i neuadd, y mur allanol o amgylch Craig y Castell, y grisiau i lawr at Borth y Dŵr ar y lan, "
+              "y ward fewnol a’i neuadd, y mur allanol o amgylch Craig y Castell, y grisiau i lawr at Borth y Dŵr ar y lan, y porth bach cefn i Graig y Castell, "
               "a gwaith y bont ddwyreiniol yn 1323 a 1324."),
              ("The towers, ranges, gateways and bridge piers stand where Cadw’s phased ground plan puts them, and the shape "
               "follows Cadw’s picture of Harlech in about 1325. I checked the stonework against photographs and films of the "
