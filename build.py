@@ -6606,6 +6606,7 @@ style += RIDE.CSS
 style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
+import titlecase as TC  # noqa: E402  (every English heading in Title Case)
 import about as AB  # noqa: E402  (the About page, the author and "last updated" lines, reporting a mistake)
 AB.setup(globals())
 SEO.AUTHOR = AB.author()[0] if AB.AUTHOR_EN else None
@@ -6736,6 +6737,7 @@ def main():
     unique_titles_en(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
+    pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims

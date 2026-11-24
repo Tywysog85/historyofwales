@@ -164,3 +164,9 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Title Case on every English heading (24 November 2026)
+- `src/titlecase.py`, run in build.py just after the English/Welsh split, on English pages only: h1–h4, `summary.eyebrow` (Menu group names), the Menu's big links, card titles (`st-t`, `cc-t`, `ct-t`).
+- It only capitalises words that start small, so names stay as written; small words (a, the, of, and, in…) stay small unless first, last or after a colon or dash; Welsh name words (ap, ferch, y, yr) stay small.
+- Left alone: anything in `lang="cy"`, quotes ‘…’ “…”, `<i>`/`<em>`/`<cite>`, `<small>`, `class="keep-case"`, and Library book text (headings above "Where these words come from").
+- To test one heading: `cd src && python3 -c 'import titlecase as T; print(T.title_case_html("Read next on this subject"))'`.
