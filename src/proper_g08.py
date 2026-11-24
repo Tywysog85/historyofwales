@@ -532,7 +532,7 @@ CITES["g08-vam-swanseaplate"] = dict(short=("V&A", "V&A"), t="Plate (3492-1901),
 CITES["g08-herald-gower"] = dict(short=("Herald.Wales", "Herald.Wales"), t="70 years on, the peninsula that helped shape a national movement is still setting the pace",
     by=("Niki Favorido, Herald.Wales, 2026", "Niki Favorido, Herald.Wales, 2026"),
     note=("In 1956 Gower became the UK’s first Area of Outstanding Natural Beauty, designated for its limestone cliffs, sandy bays, dunes, saltmarshes and habitats, after campaigning by local voices including the Gower Society; it holds the Red Lady of Paviland and the beaches of Rhossili, Three Cliffs and Oxwich.",
-          "Yn 1956 daeth Gŵyr yn Ardal o Harddwch Naturiol Eithriadol gyntaf y Deyrnas Unedig, am ei chlogwyni calchfaen, ei baeau tywodlyd, ei thwyni, ei morfeydd heli a’i chynefinoedd, wedi ymgyrchu gan leisiau lleol gan gynnwys Cymdeithas Gŵyr; ynddi mae Dynes Goch Pafiland a thraethau Rhosili, Three Cliffs ac Oxwich."),
+          "Yn 1956 daeth Gŵyr yn Ardal o Harddwch Naturiol Eithriadol gyntaf y Deyrnas Unedig, am ei chlogwyni calchfaen, ei baeau tywodlyd, ei thwyni, ei morfeydd heli a’i chynefinoedd, wedi ymgyrchu gan leisiau lleol gan gynnwys Cymdeithas Gŵyr; ynddi mae Dynes Goch Paviland a thraethau Rhosili, Three Cliffs ac Oxwich."),
     url="https://herald.wales/west-wales/swansea/70-years-on-the-peninsula-that-helped-shape-a-national-movement-is-still-setting-the-pace/", lang="en")
 CITES["g08-cadw-orangery"] = dict(short=("Cadw", "Cadw"), t="Margam Orangery (listed building 14152, Grade I)",
     by=("Cadw, listed building full report", "Cadw, adroddiad llawn adeilad rhestredig"),

@@ -11,11 +11,16 @@
 # Security (fourth audit, 19 Nov 2026): browsers always use https here; other sites may not show these pages inside a frame;
 # no camera or microphone; location only for the site's own "near me" buttons. No includeSubDomains, so a future
 # subdomain is not forced onto https before it has a certificate.
+# Fifth audit (24 Nov 2026): scripts may only come from this site, GoatCounter (gc.zgo.at) and Cloudflare's beacon;
+# 'unsafe-inline' is needed for the small scripts in each page, 'wasm-unsafe-eval' and blob: workers for the 3D models
+# (the dragon, the courts). Tested on home, 3D tours, maps, quiz. A new outside script host must be added here or it is blocked.
+# "! Access-Control-Allow-Origin" drops Cloudflare's default "*": nothing outside the site reads these files.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000
-  Content-Security-Policy: frame-ancestors 'self'
+  Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://gc.zgo.at https://static.cloudflareinsights.com; worker-src 'self' blob:; upgrade-insecure-requests
+  ! Access-Control-Allow-Origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=()
 

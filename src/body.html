@@ -14,7 +14,7 @@
       <div>
         <p class="eyebrow" data-cy="Y llinell amser">The timeline</p>
         <p class="tl-big"><span data-cy="230,000 CC">230,000 BC</span> <i>→</i> <span data-cy="heddiw">today</span></p>
-        <p class="muted" data-cy="Dros 450 o ddigwyddiadau mewn trefn, pob un â ffynhonnell wrth ei ochr.">Over 450 events in order, every one with a source beside it.</p>
+        <p class="muted" data-cy="__NEVENTS__ o ddigwyddiadau mewn trefn, pob un â ffynhonnell wrth ei ochr.">__NEVENTS__ events in order, every one with a source beside it.</p>
       </div>
       <div class="tl-band-r">
         <div class="chips" id="tl-teaser" role="group" aria-label="Ages‖Oesoedd">__TLTEASER__</div>
@@ -114,11 +114,12 @@
         </form>
         <div class="parts" id="dec-out"></div>
         <div class="samples" id="dec-samples"></div>
+        <noscript><p class="muted" data-cy="Mae angen JavaScript ar y datgodiwr. Mae’r Geiriau i’w dysgu isod yn gweithio hebddo.">The decoder needs JavaScript. The Words to Know below work without it.</p></noscript>
         <script src="placenames.js?v=__PNV__" defer></script>
       </div>
     </div>
     <div class="lang-wotd">
-      <div class="wotd" data-wotd aria-live="polite"></div>
+      <div class="wotd" data-wotd aria-live="polite"><noscript><p class="muted" data-cy="Mae angen JavaScript ar Air y dydd. Mae’r Geiriau i’w dysgu isod yn gweithio hebddo.">Word of the day needs JavaScript. The Words to Know below work without it.</p></noscript></div>
       <p class="more-row"><a class="btn" href="welsh.html" data-cy="Dysgu Cymraeg: ymadroddion i ddechreuwyr →">Learn Welsh: beginner’s phrases →</a></p>
     </div>
     <script src="welsh.js?v=__WELSHV__" defer></script>

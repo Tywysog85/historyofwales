@@ -170,7 +170,7 @@ GROUPS = [
  dict(id="ancient", en="Before history", cy="Cyn hanes", qs=[
   Q("first-people", "Who were the first people in Wales?", "Pwy oedd y bobl gyntaf yng Nghymru?",
     "Neanderthals lived at Pontnewydd Cave about 230,000 years ago; their teeth are the oldest human remains in Wales. Modern humans hunted here in the Ice Age, and the Red Lady of Paviland was buried in a cave on Gŵyr about 33,000 years ago.",
-    "Roedd Neanderthaliaid yn byw yn Ogof Bontnewydd tua 230,000 o flynyddoedd yn ôl; eu dannedd yw’r olion dynol hynaf yng Nghymru. Bu bodau dynol modern yn hela yma yn Oes yr Iâ, a chladdwyd Dynes Goch Pafiland mewn ogof ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl.",
+    "Roedd Neanderthaliaid yn byw yn Ogof Bontnewydd tua 230,000 o flynyddoedd yn ôl; eu dannedd yw’r olion dynol hynaf yng Nghymru. Bu bodau dynol modern yn hela yma yn Oes yr Iâ, a chladdwyd Dynes Goch Paviland mewn ogof ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl.",
     ["place-pontnewydd.html", "place-paviland.html"]),
   Q("stonehenge", "Did Welsh stones build Stonehenge?", "Ai cerrig o Gymru a gododd Gôr y Cewri?",
     "Yes. The bluestones of Stonehenge came from the Preseli hills in Pembrokeshire, about 150 miles away, and the great Altar Stone came from north-east Scotland. People moved them around 5,000 years ago.",

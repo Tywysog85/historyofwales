@@ -1544,3 +1544,6 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .news-item .n-group ul { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .35rem 1rem }
 .news-item .n-group li a { display: inline; padding: 0; border: 0; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-size: .9rem }
 @media (max-width: 560px) { .news-item .n-group { margin-left: 0 } .news-item .n-group ul { grid-template-columns: 1fr 1fr } }
+/* language switch: "English" / "Cymraeg" on computers, EN / CY on phones and where the topics row needs the room (Ifan, 24 Nov 2026) */
+.lang .ln-l { display: none }
+@media (min-width: 800px) and (max-width: 1119px), (min-width: 1260px) { .lang .ln-s { display: none } .lang .ln-l { display: inline } }

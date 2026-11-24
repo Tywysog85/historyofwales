@@ -181,7 +181,7 @@ S = {
         short=("Amgueddfa Cymru", "Amgueddfa Cymru"),
         t="Origins: in search of Early Wales", by=("Amgueddfa Cymru – Museum Wales, 2007", "Amgueddfa Cymru, 2007"),
         note=("The new dating of the Red Lady, “the oldest known ceremonial burial in western Europe”, a young man covered in red ochre.",
-              "Dyddio newydd ar Ddynes Goch Pafiland, y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop, sef gŵr ifanc wedi’i orchuddio ag ocr coch."),
+              "Dyddio newydd ar Ddynes Goch Paviland, y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop, sef gŵr ifanc wedi’i orchuddio ag ocr coch."),
         url="https://museum.wales/news/404/Origins-in-search-of-Early-Wales/", lang="en"),
     "paviland-oumnh": dict(
         short=("Oxford Museum of Natural History", "Amgueddfa Hanes Natur Rhydychen"),
