@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "Canu Heledd, the head of Urien and three more Red Book poems, each on its own page", "Canu Heledd, Pen Urien a thair cerdd arall o’r Llyfr Coch, pob un ar ei thudalen ei hun",
+     "The last of the famous old poems now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the songs of Heledd for Cynddylan and his hall, Llywarch Hen carrying the head of Urien, Llywarch and Maen, the camp of Cadwallon, and Taliesin’s Gift of Urien.",
+     "Mae gan yr olaf o’r hen gerddi enwog dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: canu Heledd i Gynddylan a’i stafell, Llywarch Hen yn cario pen Urien, Llywarch a Maen, lluest Cadwallon, ac Anrheg Urien gan Daliesin.",
+     "text-canu-heledd.html"),
     ("2026-11-24", "Llywarch Hen and Myrddin in the Red Book, each poem on its own page", "Llywarch Hen a Myrddin yn y Llyfr Coch, pob cerdd ar ei thudalen ei hun",
      "Six poems of the Red Book of Hergest now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: Myrddin and Gwenddydd foretelling the kings, Myrddin’s song from the grave, the sick man of Abercuawg, and Llywarch Hen’s song of the old man, his words with his son Gwên and his lament for his sons.",
      "Mae gan chwech o gerddi Llyfr Coch Hergest dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Cyfoesi Myrddin a Gwenddydd, Gwasgargerdd Fyrddin yn y Bedd, Claf Abercuawg, a Chân yr Henwr, ymddiddan Llywarch a Gwên a’i alar am ei feibion.",
