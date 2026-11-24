@@ -123,7 +123,7 @@ _s("rg-coxe-later", _CX, "An Historical Tour in Monmouthshire, chapter 15, pp. 1
    "in it he tells of a way to drive up water by fire, ‘I have seen the water run like a constant fountain stream forty "
    "feet high’; Granger thought him ‘one of the greatest mechanical geniuses that ever appeared in the world’; he died in "
    "1667 and was buried in the vault under the Beaufort chapel at Raglan.",
-   "Cariodd tenantiaid gerrig i godi ffermdai ac ysguboriau, a thynnwyd dim llai na thair grisiau ar hugain i lawr, nes i "
+   "Cariodd tenantiaid gerrig i godi ffermdai ac ysguboriau, a thynnwyd dim llai na thri gris ar hugain i lawr, nes i "
    "Ddug Beaufort orchymyn na symudid yr un garreg; yn ôl traddodiad roedd yng nghastell Rhaglan lyfrgell wych a chasgliad "
    "mawr o lawysgrifau Cymraeg, a gasglwyd gan iarll Penfro yn bennaf, a ddinistriwyd adeg yr ildio; yn eglwys Rhaglan "
    "gorwedd ieirll Caerwrangon: William, y trydydd iarll, m. 1589, dan feddrod marmor; Edward, y pedwerydd iarll, marchog "
@@ -607,7 +607,7 @@ LONG["rhaglan"] = dict(
         "-> battle-the-siege-of-raglan.html | Gwarchae Rhaglan, 1646",
         "## Ei chwalu",
         "Nid oedd y Senedd am i Raglan gael ei ddal yn ei herbyn eto, a difethwyd y castell yn fwriadol.[[cite:g80-cadw-raglan-lb]] Collodd yr ardalydd ei stadau, gwerth £20,000 y flwyddyn, ac ni fu neb yn byw yn y castell wedyn.[[cite:rg-coxe-marquis]] Yn ôl traddodiad collwyd llyfrgell fawr y llawysgrifau Cymraeg adeg yr ildio.[[cite:rg-coxe-later]]",
-        "Cariodd tenantiaid diweddarach ei gerrig ymaith i godi ffermdai ac ysguboriau, a thynnwyd tair grisiau ar hugain allan, nes i Ddug Beaufort orchymyn na symudid yr un garreg arall.[[cite:rg-coxe-later]] Mae un trysor wedi dod adref: darn o baneli pren Tuduraidd, a ysbeiliwyd o’r castell ac a achubwyd o feudy yn y 1950au, sydd i’w weld heddiw yn y ganolfan ymwelwyr.[[cite:g80-cadw-raglan-visit]]",
+        "Cariodd tenantiaid diweddarach ei gerrig ymaith i godi ffermdai ac ysguboriau, a thynnwyd tri gris ar hugain allan, nes i Ddug Beaufort orchymyn na symudid yr un garreg arall.[[cite:rg-coxe-later]] Mae un trysor wedi dod adref: darn o baneli pren Tuduraidd, a ysbeiliwyd o’r castell ac a achubwyd o feudy yn y 1950au, sydd i’w weld heddiw yn y ganolfan ymwelwyr.[[cite:g80-cadw-raglan-visit]]",
         "## Ymweld â Rhaglan",
         "Daeth William Coxe yma yn 1801 a chael yr adfeilion yn hardd a mawreddog dros ben, wedi’u hwynebu â cherrig llwyd llyfn a edrychai o hyd fel petaent wedi’u caboli.[[cite:rg-coxe-castle]] Rhestrwyd Rhaglan yn Radd I yn 1953, a Cadw sy’n gofalu amdano.[[cite:g80-cadw-raglan-lb]] Mae ymwelwyr yn croesi’r ffos i’r Tŵr Mawr, yn cerdded drwy borthdy William Herbert i Gwrt y Cerrig Palmant, yn gweld y neuadd fawr, y ceginau a’r selerydd gwin, ac yn edrych i lawr ar hen derasau’r ardd.[[cite:g80-cadw-raglan-visit,lp-rhaglan-coflein]]",
         "Mae gan y pentref islaw ei hanes ei hun. Mewn gardd bwthyn ar Broom Lane saif Croes Lwyd, croes ganoloesol y daeth ei choes a’i phen drwy’r Diwygiad, yn heneb gofrestredig ers 1962. Agorodd gorsaf reilffordd gyntaf Rhaglan yn 1857 ar gyfer ymwelwyr a ddeuai i weld y castell; caeodd yn 1955, a datgymalwyd yr adeilad a’i gadw yn Sain Ffagan.[[cite:fin3-cadw-croeslwyd,g20-bbc-raglanstation]]",

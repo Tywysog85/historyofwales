@@ -473,7 +473,7 @@ CITES["g17-bbc-ryder-sun"] = dict(short=("BBC Sport, 2010", "BBC Sport, 2010"), 
 CITES["g17-bbc-ryder-mon"] = dict(short=("BBC Sport, 2010", "BBC Sport, 2010"), t="McDowell seals dramatic win as Europe regain Ryder Cup",
     by=("BBC Sport, 4 October 2010", "BBC Sport, 4 Hydref 2010"),
     note=("Graeme McDowell won the final singles match against Hunter Mahan as Europe beat the United States 14½–13½ to regain the Ryder Cup, after four days at Celtic Manor, the last of them bathed in sunshine after the rain of Friday and Sunday; it was Europe’s fourth victory in the last five Ryder Cups and sixth in the last eight.",
-          "Enillodd Graeme McDowell y gêm sengl olaf yn erbyn Hunter Mahan wrth i Ewrop guro’r Unol Daleithiau 14½–13½ i adennill Cwpan Ryder, ar ôl pedwar diwrnod yn y Celtic Manor, a’r olaf ohonynt yn heulog ar ôl glaw dydd Gwener a dydd Sul; hon oedd pedwaredd buddugoliaeth Ewrop yn y pum Cwpan Ryder diwethaf a’r chweched yn yr wyth diwethaf."),
+          "Enillodd Graeme McDowell y gêm sengl olaf yn erbyn Hunter Mahan wrth i Ewrop guro’r Unol Daleithiau 14½–13½ i adennill Cwpan Ryder, ar ôl pedwar diwrnod yn y Celtic Manor, a’r olaf ohonynt yn heulog ar ôl glaw dydd Gwener a dydd Sul; hon oedd pedwaredd fuddugoliaeth Ewrop yn y pum Cwpan Ryder diwethaf a’r chweched yn yr wyth diwethaf."),
     url="https://news.bbc.co.uk/sport2/hi/golf/9056244.stm", lang="en")
 
 # ---------------------------------------------------------------- Law-making powers (2011)

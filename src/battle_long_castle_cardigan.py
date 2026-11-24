@@ -670,7 +670,7 @@ LONG["marshal1223"] = dict(
         "gyfnewid am siarter i bedwar cantref Ceredigion ac Emlyn.[[cite:ct-lloyd-sons,ct-lloyd-1199]] Galwodd y croniclwr ef, yn ei "
         "alar, yn ‘allwed holl Gymry’.[[cite:ct-brut-1200]]",
         "## Llywelyn yn ennill yr allwedd",
-        "Ym Rhagfyr 1215, blwyddyn y Magna Carta, arweiniodd Llywelyn ab Iorwerth dywysogion Cymru i’r de. Mae Lloyd yn ei alw’r tro "
+        "Ym mis Rhagfyr 1215, blwyddyn y Magna Carta, arweiniodd Llywelyn ab Iorwerth dywysogion Cymru i’r de. Mae Lloyd yn ei alw’r tro "
         "cyntaf iddo arwain holl benaethiaid Cymru i frwydr.[[cite:b3g-lloyd-1215]] Syrthiodd Caerfyrddin mewn pum niwrnod, ac yna "
         "Cydweli, Llansteffan, Sanclêr, Talacharn a Threfdraeth, ac ar 26 Rhagfyr Aberteifi a Chilgerran. Ni adawyd troedle i’r goron "
         "yn y de ond o gwmpas Penfro a Hwlffordd.[[cite:b3g-lloyd-1215,b3g-brut-1215]]",

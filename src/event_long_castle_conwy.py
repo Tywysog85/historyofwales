@@ -324,7 +324,7 @@ LONG["Conwy taken on Good Friday"] = dict(
     ],
     cy=[
         "Ar Ddydd Gwener y Groglith, 1 Ebrill 1401, tra oedd garsiwn Conwy yn gweddïo yn eglwys y dref, cipiodd dau frawd o Fôn gastell mwyaf Edward I yng ngogledd Cymru heb warchae a bron heb ergyd. Gwilym a Rhys ap Tudur o Benmynydd oeddent, o hen linach Ednyfed Fychan, ac am bron i dri mis daliasant Gonwy dros achos Cymru.[[cite:b3h-usk-conwy,cw-wylie-conwy,gl-ogs-1401]]",
-        "Roedd yn un o gampau mwyaf beiddgar holl ryfel Owain Glyndŵr. Cofnododd Adda o Frynbuga, Cymro a fu byw drwy’r blynyddoedd hynny ac a’u hysgrifennodd, y peth yn ei gronicl, ac mae llythyrau cadfridogion Lloegr, a gadwyd yng nghofnodion y goron, yn dangos cymaint y’u hysgydwyd.[[cite:b3h-usk-conwy,cw-wylie-conwy]]",
+        "Roedd yn un o gampau mwyaf beiddgar holl ryfel Owain Glyndŵr. Cofnododd Adda o Frynbuga, Cymro a fu fyw drwy’r blynyddoedd hynny ac a’u hysgrifennodd, y peth yn ei gronicl, ac mae llythyrau cadfridogion Lloegr, a gadwyd yng nghofnodion y goron, yn dangos cymaint y’u hysgydwyd.[[cite:b3h-usk-conwy,cw-wylie-conwy]]",
         "## Brodyr Penmynydd",
         "Meibion Tudur ap Goronwy o Benmynydd ym Môn oedd Gwilym a Rhys. Roeddent o linach Ednyfed Fychan, distain mawr Llywelyn Fawr, y daliai ei ddisgynyddion eu tir yn rhydd o bob gwasanaeth ond rhyfel, ac a ddaeth yn brif deulu Gwynedd Gymreig wedi 1282.[[cite:g19-dwb-ednyfed,pm-ednyfed-dwb]]",
         "Roedd gan Tudur bump o feibion: Goronwy o Benmynydd, Ednyfed o Drecastell, Rhys o Erddreiniog, Gwilym o Glorach a Maredudd. Gwasanaethai Goronwy, Rhys a Gwilym yng nghanlyn personol y Brenin Rhisiart II, a Maredudd, yr ieuengaf, oedd tad Owain Tudur a hen daid Harri VII.[[cite:g19-dwb-ednyfed]]",
