@@ -206,3 +206,4 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - Y Wladfa dates have no page of their own: `FOLD_AT` in `src/overseas.py` sends each to its heading's id on the story (`EP.href`, `D.EVA` in app.js).
 - Search items can carry `#id` (triads: `triads.html#tri-N`). Welsh dates: `date_cy` now turns "the 11th century" into "yr 11eg ganrif" (yr before 8 and 11).
 - `http://www.` 404 is a Cloudflare setting (Always Use HTTPS / redirect rule), not the repo.
+- Accessibility statement: `accessibility_page()` in `src/about.py` (/en/accessibility, /cy/accessibility), footer "Accessibility" link and About section. Keep its "what does not work" list true when features change.
