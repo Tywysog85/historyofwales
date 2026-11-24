@@ -1,6 +1,7 @@
 /* castles.html only (put inline by build.py). The map itself is drawn by src/static/castles.js. */
 .cm-sec { padding-block: 1.5rem 2rem }
-.cm-tools { grid-area: tools; display: grid; grid-template-columns: minmax(0, 1fr); gap: .7rem; align-items: center }
+.cm-tools { grid-area: tools; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .7rem 1rem; align-items: center }
+.cm-tools .cm-chips { grid-column: 1 / -1 }
 .cm-search { position: relative }
 .cm-search input { width: 100%; font: 500 1rem var(--f-body); color: var(--ink); background: var(--slate); border: 1px solid var(--line); border-radius: 999px; padding: .75rem 1.15rem; outline: none }
 .cm-search input:focus { border-color: var(--gold) }
@@ -12,7 +13,7 @@
 .cm-res i, .cm-chip i, .cm-lists i, .cm-near i, .cm-g i, .cm-legend i { flex: none; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gc); display: inline-block; box-shadow: 0 0 0 2px rgba(0,0,0,.35) }
 .cm-btns { display: flex; gap: .4rem; flex-wrap: wrap }
 .cm-btns .btn { flex: 1; justify-content: center }
-.cm-btns .btn { padding: .65rem 1.1rem; font-size: .9rem }
+.cm-btns .btn { padding: .65rem 1.1rem; font-size: .9rem; white-space: nowrap }
 .cm-chips { display: flex; flex-wrap: wrap; gap: .45rem }
 .cm-chip { font: 500 .85rem var(--f-body); color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: .4rem .85rem; cursor: pointer; display: inline-flex; gap: .5rem; align-items: center; transition: opacity .2s, border-color .2s, background .2s }
 .cm-chip b { font: 600 .75rem var(--f-mono); color: var(--muted) }
@@ -21,7 +22,7 @@
 .cm-chips:not(.is-all) .cm-chip:not(.on) i { background: transparent; box-shadow: inset 0 0 0 2px var(--gc) }
 .cm-allchip.on { background: var(--ink); color: var(--night); border-color: var(--ink) }
 
-.cm-wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-areas: "map tools" "map side"; grid-template-rows: auto 1fr; gap: 1rem 1.25rem; align-items: start }
+.cm-wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-areas: "tools tools" "map side" "intro intro"; grid-template-rows: auto; gap: 1rem 1.25rem; align-items: start }
 .cm-map { grid-area: map }
 .cm-side { grid-area: side }
 .cm-map { position: relative; aspect-ratio: 600 / 671; max-height: min(calc(100vh - 7rem), 56rem); width: 100%; border-radius: var(--r); overflow: hidden; background: #121a2a; border: 1px solid var(--line); touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; outline: none }
@@ -37,7 +38,13 @@
 .cm-hint { position: absolute; z-index: 2; left: 50%; bottom: .8rem; transform: translateX(-50%); margin: 0; padding: .4rem .85rem; border-radius: 999px; background: rgba(14,17,24,.8); color: var(--muted); font-size: .78rem; white-space: nowrap; pointer-events: none; transition: opacity .4s }
 .cm-hint.off { opacity: 0 }
 
-.cm-side { position: sticky; top: 5rem; align-self: start }
+/* the side card is never taller than the map, so no empty gap opens under the map (24 Nov 2026) */
+.cm-side { position: relative; align-self: stretch }
+.cm-side .cm-card { position: absolute; inset: 0; max-height: none }
+.cm-intro { grid-area: intro; margin-top: .6rem }
+.cm-intro p { margin: 0 0 1rem; line-height: 1.7 }
+.cm-intro p:last-child { margin-bottom: 0 }
+.cm-intro a { color: inherit; text-decoration: underline; text-underline-offset: 3px }
 .cm-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 1.3rem 1.35rem 1.4rem; max-height: calc(100vh - 6.5rem); overflow: auto }
 .cm-card.pop { animation: cm-pop .35s var(--ease) both }
 @keyframes cm-pop { from { opacity: 0; transform: translateY(8px) } }
@@ -84,8 +91,10 @@
 .cm-lists button { font-size: .92rem; padding: .3rem .3rem }
 
 @media (max-width: 899px) {
-  .cm-wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tools" "map" "side"; grid-template-rows: auto }
+  .cm-wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tools" "map" "intro" "side"; grid-template-rows: auto }
+  .cm-tools { grid-template-columns: minmax(0, 1fr) }
   .cm-side { position: static }
+  .cm-side .cm-card { position: static }
   .cm-card { max-height: none }
   .cm-chips { gap: .4rem }
   .cm-chip { font-size: .8rem; padding: .35rem .7rem }
