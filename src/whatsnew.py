@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "Llywarch Hen and Myrddin in the Red Book, each poem on its own page", "Llywarch Hen a Myrddin yn y Llyfr Coch, pob cerdd ar ei thudalen ei hun",
+     "Six poems of the Red Book of Hergest now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: Myrddin and Gwenddydd foretelling the kings, Myrddin’s song from the grave, the sick man of Abercuawg, and Llywarch Hen’s song of the old man, his words with his son Gwên and his lament for his sons.",
+     "Mae gan chwech o gerddi Llyfr Coch Hergest dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Cyfoesi Myrddin a Gwenddydd, Gwasgargerdd Fyrddin yn y Bedd, Claf Abercuawg, a Chân yr Henwr, ymddiddan Llywarch a Gwên a’i alar am ei feibion.",
+     "text-can-yr-henwr.html"),
     ("2026-11-24", "Arthur at the gate and four more Black Book poems, each on its own page", "Arthur wrth y porth a phedair cerdd arall o’r Llyfr Du, pob un ar ei thudalen ei hun",
      "Five more poems of the Black Book of Carmarthen now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: Pa Gŵr yw’r Porthor, where Arthur names his men at the gate, the dialogue of Gwyn ap Nudd and Gwyddno Garanhir, Taliesin and Ugnach, Seithennin and the drowned land, and the names of the sons of Llywarch Hen.",
      "Mae gan bump yn rhagor o gerddi Llyfr Du Caerfyrddin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Pa Gŵr yw’r Porthor, lle mae Arthur yn enwi ei wŷr wrth y porth, ymddiddan Gwyn ap Nudd a Gwyddno Garanhir, Taliesin ac Ugnach, Seithennin a’r tir a foddwyd, ac enwau meibion Llywarch Hen.",
