@@ -355,10 +355,12 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         cy = _with_switch_js(cy.replace(SWITCH_BUTTONS, _switch(en_href_from_cy, cy_href, "cy"), 1))  # after _cy_links, so EN stays English
         cy = cy.replace("<head>\n", "<head>\n" + CY_HEAD, 1)
         cy = cy.replace('<link rel="manifest" href="manifest.webmanifest">', '<link rel="manifest" href="manifest-cy.webmanifest">', 1)  # installs as Hanes Cymru, opens /cy/
-        # the one feed is in English; no hreflang on it (site check, 23 Nov 2026: search engines could read it as a second
-        # English version of the page). Its title already says "(yn Saesneg)".
-        cy = cy.replace('<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day"',
-                        '<link rel="alternate" type="application/atom+xml" title="Hanes Cymru: beth sy’n newydd (yn Saesneg)"', 1)
+        # Welsh pages offer the Welsh feed, feed-cy.xml (site check, 24 Nov 2026), and the English one labelled as English.
+        # No hreflang on feed links (site check, 23 Nov 2026: search engines could read one as another version of the page).
+        cy = cy.replace('<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day" href="' + base_url + 'feed.xml">',
+                        '<link rel="alternate" type="application/atom+xml" title="Hanes Cymru: beth sy’n newydd a’r dydd hwn (yn Gymraeg)" href="' + base_url + 'feed-cy.xml">\n'
+                        '<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new (in English)" href="' + base_url + 'feed.xml">', 1)
+        cy = cy.replace('<a class="btn" href="feed.xml">', '<a class="btn" href="feed-cy.xml" hreflang="cy" type="application/atom+xml">')
         cy = _cite_cy(cy, name, base_url, h1)
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)

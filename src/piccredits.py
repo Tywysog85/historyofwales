@@ -203,7 +203,28 @@ def page_main(g):
     """The main part of picture-credits.html: every picture kept on the site, with its maker and licence."""
     bi, hero, section = g["bi"], g["hero"], g["section"]
     files = all_files()
-    rows = "".join(f'<li><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in files)
+    # In groups by first letter, each with its own address (#pc-a), a row of letters to jump to, and a box that filters by
+    # picture or maker as you type (site check, 24 Nov 2026: one list of 4,700 links was hard to find a way through).
+    groups = {}
+    for f in files:
+        k = _title(f, False)[:1].upper()
+        groups.setdefault(k if "A" <= k <= "Z" else "#", []).append(f)
+    keys = sorted(groups, key=lambda k: (k == "#", k))
+    gid = lambda k: "pc-" + ("other" if k == "#" else k.lower())
+    jump = '<nav class="pc-jump" aria-label="Jump to a letter‖Neidio at lythyren">' + "".join(f'<a href="#{gid(k)}">{k}</a>' for k in keys) + "</nav>"
+    find = (f'<div class="pc-find" id="pc-find" hidden><label for="pc-q">{bi("Find a picture, page subject or maker", "Chwilio am lun, pwnc neu wneuthurwr")}</label>'
+            f'<input type="search" id="pc-q" autocomplete="off" placeholder="e.g. Harlech, Geograph‖e.e. Harlech, Geograph">'
+            '<p class="pc-n" id="pc-n" role="status" aria-live="polite"></p></div>')
+    rows = "".join(f'<section class="pc-g" id="{gid(k)}" aria-labelledby="{gid(k)}-h"><h2 id="{gid(k)}-h">{k}</h2><ul class="pc-list">'
+                   + "".join(f'<li><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
+                   + "</ul></section>" for k in keys)
+    js = ('<script>(function(){var b=document.getElementById("pc-find"),q=document.getElementById("pc-q"),n=document.getElementById("pc-n");if(!b)return;b.hidden=false;'
+          'var li=[].slice.call(document.querySelectorAll(".pc-g li")),gs=[].slice.call(document.querySelectorAll(".pc-g")),t=0,cy=function(){return document.documentElement.classList.contains("cy")};'
+          'li.forEach(function(x){x._t=x.textContent.toLowerCase()});'
+          'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=!v||x._t.indexOf(v)>=0;x.hidden=!ok;if(ok)c++});'
+          'gs.forEach(function(g){g.hidden=!g.querySelector("li:not([hidden])")});'
+          'n.textContent=v?(cy()?c+" llun yn cyfateb":c+(c===1?" picture matches":" pictures match")):""}'
+          'q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(go,150)})})()</script>')
     intro = bi(f"All {len(files):,} pictures kept on this site, with the person or collection that made each one and the licence it is shared under. "
                "Almost all come from Wikimedia Commons; each title links to the picture’s page there. The words of this site are shared under CC BY-NC 4.0 (see the foot of any page); "
                "these pictures keep their own licences, so if you reuse one, credit it as shown here. Anything wrong? Email hello@historyofwales.cymru and it will be put right or taken down straight away.",
@@ -223,7 +244,13 @@ def page_main(g):
                "clipiau llais Cymraeg gan siaradwyr Lingua Libre (CC BY-SA) a llais Cymraeg Prifysgol Bangor (CC BY); sain darllen yn uchel a wnaed â lleisiau Microsoft Azure.",
                "p")
     css = (f"<style>{CSS}.pc-list{{margin:0;padding-left:1.2rem;columns:24rem auto;column-gap:2.4rem}}"
-           ".pc-list li{font-size:.85rem;line-height:1.5;margin:0 0 .45rem;break-inside:avoid;color:var(--muted)}.pc-list a{color:var(--ink)}</style>")
+           ".pc-list li{font-size:.85rem;line-height:1.5;margin:0 0 .45rem;break-inside:avoid;color:var(--muted)}.pc-list a{color:var(--ink)}"
+           ".pc-find{margin:1.4rem 0 .6rem;display:grid;gap:.4rem;max-width:32rem}.pc-find label{font-weight:700}"
+           ".pc-find input{font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--night);color:var(--ink)}"
+           ".pc-n{margin:0;color:var(--muted);font-size:.9rem}.pc-n:empty{display:none}"
+           ".pc-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0 1.2rem}.pc-jump a{display:inline-grid;place-items:center;min-width:2.2rem;height:2.2rem;"
+           "border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700}"
+           ".pc-g h2{font-size:1.3rem;margin:1.6rem 0 .6rem;scroll-margin-top:5rem}</style>")
     return (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="about.html">{bi("About", "Amdani")}</a>', "", "About this site", "Am y wefan hon",
                  "Picture credits", "Cydnabod y lluniau")
-            + section(f'{css}<div class="ab-text">{intro}{other}</div><ul class="pc-list">{rows}</ul>'))
+            + section(f'{css}<div class="ab-text">{intro}{other}</div>{find}{jump}{rows}{js}'))

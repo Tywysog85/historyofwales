@@ -20,7 +20,7 @@
     pool = shuffle(pool, seeded(20261110));
     var now = new Date(), key = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
     var dayN = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 10, 10)) / 864e5);
-    var ev = pool[((dayN % pool.length) + pool.length) % pool.length], ANS = ev[0], MAX = 6;
+    var ev = pool[((dayN % pool.length) + pool.length) % pool.length], ANS = ev[0], MAX = 6, LO = 500, HI = Math.max(now.getFullYear(), ANS);
     var j = HC() ? HC().load() : { d: {} }, st = j.daily && j.daily.date === key ? j.daily : { date: key, g: [], done: false, win: false };
     var blank = function (s) { return esc(s).replace(/\b(1[0-9]{3}|20[0-9]{2}|[5-9][0-9]{2})\b/g, "<b>____</b>"); };
     function grade(g) { var a = Math.abs(g - ANS); return a === 0 ? ["#7cc495", "🟩", T("Correct!", "Cywir!")] : a <= 5 ? ["#e8c65a", "🟨", T("So close", "Agos iawn")] : a <= 25 ? ["#f0975a", "🟧", T("Close", "Agos")] : a <= 100 ? ["#f26a62", "🟥", T("Within a century", "O fewn canrif")] : ["#6b7385", "⬛", T("Far off", "Ymhell")]; }
@@ -43,7 +43,7 @@
       var hint = st.g.length >= 3 && !st.done ? '<p class="g-note">' + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + "<b>" + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "</b>.</p>" : "";
       var h = '<div class="q-top"><span>' + T("Challenge", "Her") + " #" + (dayN + 1) + "</span><span>" + T("Guess", "Cynnig") + " " + Math.min(st.g.length + (st.done ? 0 : 1), MAX) + " / " + MAX + "</span></div>" +
         "<h2>" + blank(T(ev[2], ev[3])) + '</h2><p class="g-ctx">' + blank(T(ev[5], ev[6])) + "</p>";
-      if (!st.done) h += '<form class="g-form" id="d-form" autocomplete="off"><label for="d-in" class="sr-only">' + T("Year", "Blwyddyn") + '</label><input class="g-in" id="d-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="' + T("Year", "Blwyddyn") + '" required><button class="btn solid" type="submit">' + T("Guess", "Cynnig") + "</button></form>" + hint;
+      if (!st.done) h += '<form class="g-form" id="d-form" autocomplete="off"><label for="d-in" class="sr-only">' + T("Year", "Blwyddyn") + '</label><input class="g-in" id="d-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="' + T("Year", "Blwyddyn") + '" aria-describedby="d-range d-msg" required><button class="btn solid" type="submit">' + T("Guess", "Cynnig") + '</button><span class="g-range" id="d-range">' + T("A year from ", "Blwyddyn o ") + LO + T(" to ", " hyd ") + HI + '</span></form><p class="g-msg" id="d-msg" role="status" aria-live="polite"></p>' + hint;
       h += '<ol class="g-rows">' + rows + "</ol>";
       if (st.done) {
         var jj = HC() ? HC().load() : { d: {} }, squares = st.g.map(function (g) { return grade(g)[1]; }).join("");
@@ -55,7 +55,12 @@
       root.innerHTML = h;
       var f = $("#d-form");
       if (f) f.onsubmit = function (e) {
-        e.preventDefault(); var v = parseInt($("#d-in").value, 10); if (!(v > 0 && v < 2100)) return;
+        /* a guess is used only by a new year in range (site check, 24 Nov 2026): a repeat or a year outside the range is
+           explained beside the box, read out to screen readers, and the count stays the same */
+        e.preventDefault(); var raw = $("#d-in").value.trim(), v = parseInt(raw, 10), msg = $("#d-msg");
+        var say = function (t) { if (msg) { msg.textContent = ""; setTimeout(function () { msg.textContent = t; }, 30); } var n = $("#d-in"); if (n) { n.select(); n.focus(); } };
+        if (!/^[0-9]{1,4}$/.test(raw) || v < LO || v > HI) return say(T("Please enter a year from ", "Rhowch flwyddyn o ") + LO + T(" to ", " hyd ") + HI + ".");
+        if (st.g.indexOf(v) >= 0) return say(T("You’ve already tried ", "Rydych wedi cynnig ") + v + T(".", " eisoes."));
         st.g.push(v); if (v === ANS) { st.done = true; st.win = true; } else if (st.g.length >= MAX) st.done = true;
         persist(); render(); var n = $("#d-in"); if (n) n.focus();
       };

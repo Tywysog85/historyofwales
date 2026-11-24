@@ -134,10 +134,12 @@
     if (open) { menu.scrollTop = 0; opener = from || mb; }
     else if (was && opener && ae !== opener && (!ae || ae === d.body || menu.contains(ae))) { try { opener.focus(); } catch (e) {} }
   }
-  if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden, mb); });
+  /* the top Menu is a link to Browse everything for readers without scripts (site check, 24 Nov 2026): with scripts it opens the menu */
+  if (mb) mb.addEventListener("click", function (e) { e.preventDefault(); setMenu(menu.hidden, mb); });
+  if (mb) mb.addEventListener("keydown", function (e) { if (e.key === " ") { e.preventDefault(); setMenu(menu.hidden, mb); } });
   /* the phone bar along the bottom (Search, Timeline, Map, Menu): its Menu button opens and closes the same menu */
   if (tbm) tbm.addEventListener("click", function (e) { e.preventDefault(); setMenu(menu.hidden, tbm); });
-  /* it is a link to the A to Z for phones without scripts: Space opens it like a button */
+  /* it is a link to Browse everything for phones without scripts: Space opens it like a button */
   if (tbm) tbm.addEventListener("keydown", function (e) { if (e.key === " ") { e.preventDefault(); setMenu(menu.hidden, tbm); } });
   d.addEventListener("keydown", function (e) {
     if (e.key !== "Tab" || !menu || menu.hidden) return;
