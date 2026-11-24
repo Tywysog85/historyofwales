@@ -319,7 +319,7 @@ PEOPLE += [
     "In 1703 he published Gweledigaetheu y Bardd Cwsc, the Visions of the Sleeping Bard, in which a dreaming poet is led through the City of Destruction, the land of Death and Hell itself. Its vivid, funny, biting Welsh has made it a classic, and Y Lasynys is now open to visitors."],
    ["Ganed Ellis Wynne yn Y Lasynys, ffermdy ger Harlech, ac astudiodd yn Rhydychen cyn dod yn rheithor Llanfair ger Harlech.",
     "Yn 1703 cyhoeddodd Gweledigaetheu y Bardd Cwsc, lle mae bardd yn breuddwydio ac yn cael ei arwain drwy Ddinas Distryw, gwlad Angau ac Uffern ei hun. Mae ei Gymraeg byw, doniol a llym wedi’i wneud yn glasur, ac mae’r Lasynys bellach ar agor i ymwelwyr."]),
- P("theophilus-evans", "tudor", "1693–1767", "Theophilus Evans", "Theophilus Evans", "Historian of the Welsh", "Hanesydd y Cymry", "Theophilus_Evans", "words",
+ P("theophilus-evans", "tudor", "1693–1767", "Theophilus Evans", "Theophilus Evans", "Historian of the Cymry", "Hanesydd y Cymry", "Theophilus_Evans", "words",
    "Clergyman whose Drych y Prif Oesoedd (1716) told the story of the ancient Britons with pride and became one of the most popular Welsh books ever written.",
    "Clerigwr yr adroddodd ei Ddrych y Prif Oesoedd (1716) stori’r hen Frythoniaid gyda balchder. Daeth yn un o’r llyfrau Cymraeg mwyaf poblogaidd erioed.",
    ["Theophilus Evans was born at Penywenallt in Ceredigion and served as a clergyman in Breconshire, where he also wrote about the healing waters of Llanwrtyd Wells.",

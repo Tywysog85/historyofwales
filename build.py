@@ -16,6 +16,7 @@ SRC = os.path.join(ROOT, "src")
 sys.path.insert(0, SRC)
 import data as D  # noqa: E402
 import short_reads as SHORT  # noqa: E402
+import titlecheck as TCHK  # noqa: E402
 import long as L  # noqa: E402
 import towns as TW  # noqa: E402
 import photos as PH  # noqa: E402
@@ -6922,6 +6923,7 @@ def main():
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
+    TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     print(f"Built {len(pages)} pages -> {out}")
     _court_stills_check()  # after the build, so _site is there to retake the pictures from
 

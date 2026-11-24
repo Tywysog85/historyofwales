@@ -137,7 +137,7 @@ PAGES["sages"] = dict(pEn=[
     "Mae ymerawdwr Rhufain yn anfon ei fab i ddysgu’r saith gelfyddyd gan saith athro doeth. Pan ddaw’r gŵr ifanc adref, mae’r sêr yn rhybuddio bod ei fywyd mewn perygl, ac mae’n cadw’n ddistaw tra bo’i athrawon yn ei amddiffyn. Mae ei lysfam yn ei gyhuddo ar gam wrth yr ymerawdwr, a phob dydd mae hi’n adrodd chwedl i’w gael i’w ladd. Bob dydd mae un o’r saith doethion yn ateb â chwedl ei hun i’w achub, nes i’r seithfed dydd fynd heibio, i’r tywysog siarad, ac i’r gwir ddod i’r golwg.[[cite:g83-evans-sages]]",
     "## Fersiwn Gymraeg",
     "Nid copi gair am air yw’r fersiwn Gymraeg. Mae’n cytuno yn ei phrif nodweddion â’r Lladin ac â’r Seven Sages Ffrangeg a Saesneg, ond yn wahanol iddynt oll mewn rhai pethau, wedi’i hadrodd yn null chwedleua Cymru.[[cite:g83-evans-sages]] Carwyd y chwedl yng Nghymru: fe’i copïwyd eto i Lawysgrif Coleg Iesu 20 yn gynnar yn y bymthegfed ganrif, wrth ochr englynion, diarhebion ac achau’r saint.[[cite:sevensages-j20]]",
-], people=["elis-gruffydd"], links=[("book-red.html", "The Red Book of Hergest", "Llyfr Coch Hergest"), ("text-six-ages.html", "Elis Gruffydd’s chronicle", "Cronicl Elis Gruffydd"), ("text-charlemagne.html", "Charlemagne in Welsh", "Siarlymaen yn Gymraeg")])
+], people=["elis-gruffydd"], links=[("book-red.html", "The Red Book of Hergest", "Llyfr Coch Hergest"), ("text-six-ages.html", "Elis Gruffydd’s chronicle", "Cronicl Elis Gruffydd"), ("text-charlemagne.html", "Charlemagne in Cymraeg", "Siarlymaen yn Gymraeg")])
 
 PAGES["greal"] = dict(pEn=[
     "|| Copied | about 1400, in Peniarth MS 11",
