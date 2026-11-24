@@ -171,3 +171,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Old books for a long read straight from archive.org (24 Nov 2026)
 - `https://archive.org/advancedsearch.php?q=title%3A(...)&fl[]=identifier&output=json` finds the scan; `/download/<id>/<id>_djvu.txt` gives its text from the cloud. Even rough EEBO scans (Charles Edwards, 1675) are readable enough to quote word pairs. Check every quoted line there before writing (src/losttribes.py).
 - Commons `Special:FilePath/<file>` and `index.php?title=File:<file>&action=raw` (author and licence) still answer when the API gives 429.
+
+### Menu shows the section you are in (24 Nov 2026)
+- `src/menuon.py` runs over every page before the English/Welsh split and turns the Menu item red (`class=on`) for the page's section, its own link and its group heading. It works on old page names (`court-x.html`), so moves like /en/courts → /en/3d need no change.
+- New kind of page: add its name or prefix to `BIG` in `src/menuon.py` (longest prefix wins).
