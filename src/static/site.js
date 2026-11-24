@@ -601,16 +601,17 @@
       var la = best.coords.latitude, lo = best.coords.longitude, acc = best.coords.accuracy || 0, at = { lat: la, lon: lo, name: T("you", "chi"), mine: true, note: "" };
       var near = null, nd = 1e9;
       (towns || []).forEach(function (t) { if (/^(Chester|Shrewsbury|Hereford)$/.test(t[0])) return; var d = km(la, lo, t[2], t[3]); if (d < nd) { nd = d; near = t; } });
-      /* A rough fix outside Wales is almost always a computer guessing from its internet connection (the internet company's
-         address, often in England), not the reader really being there (Ifan, near Llanwrtyd Wells, was sent to Chepstow, 23 Nov 2026). */
-      if (near && nd > 35 && acc > 5000) return fail(T("Your device couldn’t tell where you really are. It only guessed from your internet connection, and that guess is outside Wales, which is usually the internet company’s address, not yours. Please type your town instead. On a computer, turning on Location (Windows: Settings, Privacy & security, Location) and using Wi-Fi gives a better fix; phones use GPS.",
-        "Methodd eich dyfais â dweud ble rydych chi go iawn. Dim ond dyfalu o’ch cysylltiad rhyngrwyd wnaeth hi, ac mae’r dyfaliad hwnnw y tu allan i Gymru, sef cyfeiriad y cwmni rhyngrwyd fel arfer, nid eich un chi. Teipiwch eich tref yn lle hynny. Ar gyfrifiadur, mae troi Lleoliad ymlaen (Windows: Settings, Privacy & security, Location) a defnyddio Wi-Fi yn rhoi gwell canlyniad; mae ffonau’n defnyddio GPS."));
-      if (near && nd > 35) {
-        var tn = T(near[0], near[1]);
-        at = { lat: near[2], lon: near[3], name: tn, mine: false, note: T("You seem to be outside Wales, so I’ve started from " + tn + ", the nearest town in Wales.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dw i wedi dechrau o’r dref agosaf yng Nghymru: " + tn + ".") };
-      }
-      if (acc > 2000) at.note += (at.note ? " " : "") + T("Your device could only give a rough guess of where you are (to within about " + Math.round(acc / 1000) + " km), so it may be wrong. If it is, type your town instead.",
-        "Dim ond amcan bras o ble rydych chi y gallai eich dyfais ei roi (o fewn tua " + Math.round(acc / 1000) + " km), felly gall fod yn anghywir. Os felly, teipiwch eich tref yn lle hynny.");
+      /* A fix rougher than 3 km is a guess from the internet connection, not the reader's real place: the internet company's
+         address, which can be anywhere (Ifan, near Llanwrtyd Wells, was sent to Chepstow on 23 and 24 Nov 2026, the second time
+         inside Wales, so a check for "outside Wales" was not enough). Never pretend to know: say so and ask for the town. */
+      if (acc > 3000) return fail(T("Sorry, I couldn’t find where you really are. Your device only made a rough guess from your internet connection, which is often many miles out. Please type your town instead. On a computer, turning on Location (Windows: Settings, Privacy & security, Location) and using Wi-Fi gives a real fix; phones use GPS.",
+        "Mae’n ddrwg gen i, methais â chanfod ble rydych chi go iawn. Dim ond amcan bras o’ch cysylltiad rhyngrwyd a roddodd eich dyfais, ac mae hwnnw’n aml filltiroedd allan. Teipiwch eich tref yn lle hynny. Ar gyfrifiadur, mae troi Lleoliad ymlaen (Windows: Settings, Privacy & security, Location) a defnyddio Wi-Fi yn rhoi lleoliad go iawn; mae ffonau’n defnyddio GPS."));
+      /* Outside Wales: never quietly start from the nearest Welsh town (Ifan, in Wales, was told "You seem to be outside Wales,
+         so I've started from Chepstow", 24 Nov 2026). Say what happened and ask for the town. */
+      if (near && nd > 35) return fail(T("Your device says you are outside Wales. If that’s wrong, it has only guessed from your internet connection. Please type your town instead (or the Welsh town you plan to visit).",
+        "Mae’ch dyfais yn dweud eich bod y tu allan i Gymru. Os yw hynny’n anghywir, dim ond dyfalu o’ch cysylltiad rhyngrwyd wnaeth hi. Teipiwch eich tref yn lle hynny (neu’r dref yng Nghymru rydych chi am ymweld â hi)."));
+      if (acc > 1000) at.note += (at.note ? " " : "") + T("Your device could only find you to within about " + Math.max(1, Math.round(acc / 1000)) + " km, so if this looks wrong, type your town instead.",
+        "Dim ond o fewn tua " + Math.max(1, Math.round(acc / 1000)) + " km y gallai eich dyfais ddod o hyd i chi, felly os yw hyn yn edrych yn anghywir, teipiwch eich tref yn lle hynny.");
       ok(at);
     }
     function failed(e) {

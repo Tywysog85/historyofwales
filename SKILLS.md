@@ -134,6 +134,11 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - Map pages (`/en/sites`, `/en/castles`, `src/castles.css`): the side panel beside the map was taller than the map, so a big gap opened under the map. Now the search and filters run across the top, the side card fills exactly the map's height (absolute inside a stretched `.cm-side`, scrolls inside), and the intro sits in `.cm-intro` straight under the map, full width.
 - Phones: tools, map, intro, then the side card, one column. Sections add 112px padding top and bottom on PC, so a page's last section before Further Reading can take `padding-bottom:2rem`.
 
+### "Use my location" never guesses (24 November 2026)
+- All "Use my location" buttons (home, Places map, Plan a day out) go through `hwFindMe` in `src/static/site.js`; the castles map has its own in `castles.js`.
+- A browser that was allowed once does not ask again, and a PC with Windows Location off answers with a rough guess from the internet connection (Ifan got Chepstow). So: a fix rougher than 3 km, or one outside Wales, fails with a plain "type your town" message; never start from a guessed town.
+- Test with Playwright: `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`, click the button, read the message.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
