@@ -1,0 +1,217 @@
+"""The language is "Cymraeg", the people are "the Cymry", on every English page (Ifan, 24 Nov 2026:
+"the Welsh language should always be called Cymraeg ... make sure it applies to new pages too"; then "Yeah do that version":
+"the Welsh" meaning the people becomes "the Cymry").
+
+Run by build.py on each English page after the split, before Title Case (src/titlecase.py), so new pages follow the rule
+without anyone remembering it. Only the LANGUAGE and the PEOPLE as a noun change:
+  the Welsh language → Cymraeg · Learn Welsh → Learn Cymraeg · in Welsh → in Cymraeg · Welsh-speaking → Cymraeg-speaking
+  Welsh word / spelling / translation / name for … → Cymraeg word … · the Welsh rose → the Cymry rose · a Welshman → a Cymro
+"Welsh" as a describing word stays: Welsh history, Welsh castles, Welsh princes, Welsh names, the Welsh Government.
+Left alone, like Title Case: Welsh text (lang="cy") and all of cy/; anything inside <i>, <em>, <cite>, <q>, <blockquote>,
+<code>; words inside quote marks (‘…’, “…”); source titles and authors (cite-t, cite-by, ref-w, ref-d); class="keep-case";
+the old books' own words in the Library; organisation names with a capital (Welsh Language Society, Welsh Language Act).
+The rules only fire where the words around "Welsh" make the meaning sure; anything doubtful is left as written.
+"""
+import re
+
+TAG = re.compile(r"<(/?)([a-zA-Z][a-zA-Z0-9]*)([^>]*)>|<!--.*?-->", re.S)
+SKIP_TAGS = {"i", "em", "cite", "q", "code", "script", "style", "blockquote", "svg", "textarea", "head", "title", "pre"}
+SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|lib-text|verse)\b')
+VOID = {"br", "img", "wbr", "input", "meta", "link", "hr", "source", "area", "col", "embed", "param", "track"}
+BLOCK_END = {"p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "div", "td", "th", "figcaption", "dd", "dt", "summary", "section"}
+
+P = r"(?=\s*[.,;:!?)’”]|\s*$|\s+[—–]|\s*\()"          # punctuation or the end of the text next
+OTHER_LANGS = r"(?:English|Latin|Breton|Cornish|Irish|French|Greek|Hebrew|Gaelic|Manx|German|Spanish)"
+LANG_NEXT = (r"(?=\s*[.,;:!?)’”]|\s*$|\s+[—–]|\s*\(| (?:as|with|by|only|too|is|was|it|means|meaning|called|known|first|alone|instead|until|"
+             r"before|after|since|for|then|but|so|on|at|when|while|because|if|today|still|again|also|here|there|now|every|each|daily|"
+             r"fluently|well|properly|throughout|all|until|nor|in|and (?:one|a|an|it|its|is|was|then|so|also|has|had|now)|or (?:in )?" + OTHER_LANGS + r"|and (?:in )?" + OTHER_LANGS + r"(?=\s*[.,;:!?)’”]|\s*$| (?:and|as|with|by|on|in|side|alike|both|too|is|are|was|were|from|for|at|to|only|together)\b))\b)")
+VERBS = (r"learn|learns|learned|learnt|learning|speak|speaks|spoke|spoken|speaking|teach|teaches|taught|teaching|know|knew|knows|knowing|"
+         r"understand|understands|understood|write|wrote|writes|writing|written|read|reads|preach|preached|preaching|preaches|"
+         r"sing|sang|sung|singing|printed|translated|use|used|using|uses|banned|ban|forbade|forbidden|treated|love|loved|loves|study|studied|"
+         r"studying|studies|master|mastered|save|saved|saving|revive|revived|reviving|hear|heard|hearing|keep|kept|keeping|talk|talked|talking|"
+         r"pray|prayed|praying|publish|published|publishing|teach|spell|spelt|spelled")
+OWN = r"(?:no|little|good|fluent|some|any|much|perfect|only|plain|simple|everyday|modern|literary|written|spoken|their own|his own|her own|its own|their|his|her|its|our|my|your|beautiful|rich|pure|clear|excellent|fine)"
+LANG_NOUNS = (r"words?|word-|phrases?|spellings?|grammars?|dictionary|dictionaries|vocabulary|orthography|pronunciation|alphabet|sounds?|vowels?|"
+              r"consonants?|verbs?|nouns?|adjectives?|mutations?|sentences?|idioms?|dialects?|translations?|versions?|forms? of|lessons?|classes|"
+              r"learners?|lexicon|glosses|gloss|tongue|speech|original|wording|equivalent|terms? for|text|title|lyrics|edition|subtitles|letters? of the alphabet")
+PEOPLE_NEXT = (r"(?=\s*[.,;:!?)’”]|\s*$|\s+[—–]| (?:were|had|have|would|could|should|might|must|did|do|rose|rise|fought|fight|won|win|lost|took|take|came|come|called|call|"
+               r"kept|keep|made|make|gave|give|held|hold|still|never|always|also|then|now|themselves|who|whom|whose|attacked|marched|burned|"
+               r"burnt|captured|destroyed|defeated|beat|routed|drove|stormed|besieged|killed|slew|retook|recovered|seized|chose|crowned|refused|"
+               r"rebelled|resisted|swore|agreed|knew|believed|remembered|celebrated|sang|built|named|gathered|fled|retreated|returned|went|joined|"
+               r"lived|settled|sailed|reached|wrote|learnt|learned|loved|honoured|regarded|saw|say|said|tell|told|all|alone|too|again|soon|got|began|"
+               r"continued|struck|broke|poured|crossed|charged|ever|are|feared|followed|looked|owed|paid|preferred|prized|raided|rallied|"
+               r"remained|stood|thought|tried|turned|used|waited|wanted|were|won|later|back|out|off|away|home|down|up|forward|"
+               r"often|usually|once|together|both|"
+               r"(?!learned\b|united\b|wooded\b|printed\b|translated\b|illustrated\b|unified\b|celebrated\b|wounded\b|armed\b|mounted\b|landed\b|crowned\b|revised\b)[a-z]+ed|of|in|at|under|against|as|from|to|for|with|on|by|into|across|"
+               r"after|before|around|over|behind|during|beyond|abroad|overseas|everywhere|across|and (?:the )?(?:English|Normans|Saxons|Scots|Irish|"
+               r"Bretons|French|Flemings|Danes|Vikings|Cornish|Romans|Mercians|Picts)(?=\s*[.,;:!?)’”]|\s*$| (?:were|had|have|fought|met|made|both|"
+               r"alike|together|who|on|in|at|of|for|to|against|from|starved|agreed|signed|held|joined|lived|stood|alike)\b))\b)")
+SUBJ_PREV = r"(?:(?<=^)|(?<=[.!?:;—–] )|(?<=\bthat )|(?<=\bhow )|(?<=\bwhere )|(?<=\bwhen )|(?<=\bbecause )|(?<=\bbut )|(?<=\bwhile )|(?<=\buntil )|(?<=\bwhy )|(?<=\bif )|(?<=\bso )|(?<=\bsaid )|(?<=\bsays )|(?<=, ))"
+SUBJ_NEXT = (r"(?= (?:is|was|has|would|will|survived|survives|became|becomes|remained|remains|lives|lived|still|dies|died|grew|spread|kept|keeps|"
+             r"stayed|stays|borrowed|could|must|should|can|cannot|does|did|needs|needed|belongs|belonged|comes|came down|took|takes)\b)")
+
+RULES = [   # (name, pattern, replacement); order matters
+    ("menu", re.compile(r"^(?:The )?Welsh language$"), "The Cymraeg Language"),
+    ("label", re.compile(r"^Welsh$"), "Cymraeg"),
+    ("(Welsh ‘", re.compile(r"(?<=\()((?:Old |Middle )?)Welsh(?=\s*$)"), r"\1Cymraeg"),
+    ("the Welsh language", re.compile(r"\b[Tt]he Welsh language\b(?!-)"), "Cymraeg"),
+    ("Welsh language", re.compile(r"\b(of|for|in|and|our|its|their|his|her|my|your|own|to|with|on|about|into|everyday|living|celebrate|strengthen|promote|promoting|protect|save|use|healthy|modern|spoken|written|literary|beautiful|ancient|old) Welsh language\b(?!-)(?! [a-z]+ing\b)"), r"\1 Cymraeg"),
+    ("Welsh-language", re.compile(r"\bWelsh-language\b"), "Cymraeg-language"),
+    ("Welsh language +noun", re.compile(r"\bWelsh language(?= [a-z])"), "Cymraeg-language"),
+    ("Welsh-speaking", re.compile(r"\b(non-)?Welsh([- ])(speaking|speakers?)\b"), lambda m: (m.group(1) or "") + "Cymraeg" + m.group(2) + m.group(3)),
+    ("Welsh-medium", re.compile(r"\bWelsh-medium\b"), "Cymraeg-medium"),
+    ("Learn Welsh", re.compile(r"\bLearn Welsh\b"), "Learn Cymraeg"),
+    ("Welsh-English", re.compile(r"\bWelsh-English(?= (?:dictionary|dictionaries|glossary|word|words|vocabulary|translation))"), "Cymraeg-English"),
+    ("Welsh–Latin", re.compile(r"\bWelsh(?=[–-](?:Latin|Breton|Cornish|Irish|French|Greek|Hebrew)\b)"), "Cymraeg"),
+    ("Latin–Welsh", re.compile(r"\b(Latin|Breton|Cornish|Irish|French|Greek|Hebrew|English)([–-])Welsh\b(?=(?:[–-]\w+)? (?:dictionary|dictionaries|glossary|vocabulary|word|words|translation)\b)"), r"\1\2Cymraeg"),
+    ("English-Welsh", re.compile(r"\bEnglish-Welsh(?= (?:dictionary|dictionaries|glossary|word|words|vocabulary|translation))"), "English-Cymraeg"),
+    ("verb + Welsh", re.compile(r"\b(" + VERBS + r")((?: " + OWN + r")?) Welsh(?=" + LANG_NEXT[3:-1] + r"| (?:and|to|in|under|with|at|from|of|for|but|until|or|instead|better|again|every)\b)"), r"\1\2 Cymraeg"),
+    ("verb + Welsh (cap)", re.compile(r"\b(Learning|Speaking|Teaching|Reading|Writing|Singing|Preaching) Welsh" + LANG_NEXT), r"\1 Cymraeg"),
+    ("Learning Welsh", re.compile(r"\b([Ll]earning|[Ss]peaking|[Tt]eaching|[Rr]eading|[Ww]riting) Welsh(?= (?:is|was|at|in|from|with|as|today|online|now|took|became|helped|gave)\b)"), r"\1 Cymraeg"),
+    ("in Welsh", re.compile(r"\b([Ii]n|[Ii]nto|from|of|than|like|to|about|for|through|against|Cymraeg or) Welsh" + LANG_NEXT), r"\1 Cymraeg"),
+    ("in English and Welsh", re.compile(r"\b([Ii]n|[Ii]nto|from|of|both) (" + OTHER_LANGS + r") (and|or) Welsh" + P), r"\1 \2 \3 Cymraeg"),
+    ("in the Welsh", re.compile(r"(?<!come )(?<!taken )(?<!took )(?<!won )(?<!seized )(?<!captured )(?<!wrested )\b([Ii]n|[Ii]nto|from) the (printed |original |old |medieval |Middle |Old )?Welsh" + P), lambda m: m.group(1) + " " + ("the " + m.group(2) if m.group(2) else "") + "Cymraeg"),
+    ("the Welsh = the text", re.compile(r"\b([Tt]he) (printed )?Welsh(?= (?:is the|beside|of this|of these|of the (?:poem|text|book|volume|manuscripts?|page|original|edition|laws|song|verse|hymn)|these pages|on the left|on the right|reads|follows|has been|text)\b|, then\b)"), r"\1 \2Cymraeg"),
+    ("The Welsh is", re.compile(r"\bThe Welsh(?= is\b)|(?<=\bthe )Welsh(?= and the Latin\b| that (?:sounds|reads|says|means)\b| of the (?:medieval|old|oldest|early|Red|White|Black|Book|Mabinogion|laws|poets|manuscripts?)\b)"), "Cymraeg"),
+    ("became Welsh", re.compile(r"\b(became|becomes|become|into) Welsh(?=\s*[.,;:]|\s*$)"), r"\1 Cymraeg"),
+    ("(Welsh:", re.compile(r"(?:(?<=\()|(?<=^))Welsh(?=: )"), "Cymraeg"),
+    ("spoken Welsh", re.compile(r"\b(spoken|written|colloquial|literary|everyday|printed|plain|standard|classical|biblical|fluent|perfect|marginal|good|broken|simple|rich|pure|correct) Welsh(?= (?:of|is|was|and|in|that|which|as|for)\b|\s*[.,;:]|\s*$)"), r"\1 Cymraeg"),
+    ("2,600 Welsh", re.compile(r"\b(\d[\d,]*) Welsh(?= (?:of|were|had|who|in|under|from|fought|died|fell|marched|came)\b|\s*[.,;])"), r"\1 Cymry"),
+    ("Old/Middle Welsh", re.compile(r"(?:(?<=[a-z,] )|(?<=^))(Old|Middle|Modern) Welsh(?=\s*[.,;:!?)’”]|\s*$| [a-z])"), r"\1 Cymraeg"),
+    ("Welsh + language noun", re.compile(r"\bWelsh (?=(?:" + LANG_NOUNS + r")\b)"), "Cymraeg "),
+    ("Welsh name", re.compile(r"\b(the|The|its|Its|their|his|her|a|own|old|modern) Welsh name\b(?!s)"), r"\1 Cymraeg name"),
+    ("Welsh name for", re.compile(r"\bWelsh names? for\b"), lambda m: m.group(0).replace("Welsh", "Cymraeg")),
+    ("Welsh for", re.compile(r"\b(is|was|are|were|the|The|in|means|meaning|’s|old|Old|modern|plain|simply|just|literally) Welsh for\b"), r"\1 Cymraeg for"),
+    ("Welsh is / was", re.compile(SUBJ_PREV + r"Welsh" + SUBJ_NEXT), "Cymraeg"),
+    # the people
+    ("the Welsh (people)", re.compile(r"\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
+    ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),
+    ("Welshman", re.compile(r"\b(?<!The )(?<!’)Welshman\b"), "Cymro"),
+    ("Welshwoman", re.compile(r"\b(?<!The )Welshwoman\b"), "Cymraes"),
+    ("Welshwomen", re.compile(r"\b(?<!The )Welshwomen\b"), "Cymraesau"),
+]
+ARTICLE = re.compile(r"\b([Aa]n?) (Cymro|Cymraes)\b")
+COUNT = {}
+EXAMPLES = {}
+WATCH = re.compile(r"(?<!thriving )\bWelsh\b(?= (?:language|speakers?|word|words|spelling)\b)|\b(?:speak|spoke|speaks|in|into) Welsh\b" + P)
+LEFT = {}
+
+
+def fix_text(t, page=""):
+    """Apply the rules to one piece of plain English text (no tags inside)."""
+    if "Welsh" not in t:
+        return t
+    for name, rx, rep in RULES:
+        new, n = rx.subn(rep, t)
+        if n:
+            COUNT[name] = COUNT.get(name, 0) + n
+            EXAMPLES.setdefault(name, []).append((page, t.strip()[:160], new.strip()[:160])) if len(EXAMPLES.get(name, [])) < 400 else None
+            t = new
+    t = ARTICLE.sub(lambda m: m.group(1)[0] + " " + m.group(2), t)   # "an Cymro" never; "a Cymro"
+    for m in WATCH.finditer(t):   # what is left that still looks like the language, for the build to list
+        LEFT.setdefault(page, []).append(t[max(0, m.start() - 50):m.end() + 30].strip())
+    return t
+
+
+def _split_quotes(s, quote):
+    """Yield (piece, outside_quotes) and the new quote depth, as src/titlecase.py does."""
+    out, buf = [], ""
+    for i, ch in enumerate(s):
+        if ch in "‘“":
+            if buf:
+                out.append((buf, quote == 0))
+            buf, quote = ch, quote + 1
+            continue
+        if ch in "’”" and quote:
+            if ch == "’" and i + 1 < len(s) and s[i + 1].isalpha():   # an apostrophe, not a closing quote
+                buf += ch
+                continue
+            buf += ch
+            out.append((buf, False))
+            buf, quote = "", quote - 1
+            continue
+        buf += ch
+    if buf:
+        out.append((buf, quote == 0))
+    return out, quote
+
+
+def fix_html(html, page="", skip_ranges=()):
+    parts, stack, pos, quote = [], [], 0, 0
+
+    def text(a, b):
+        nonlocal quote
+        s = html[a:b]
+        if any(x <= a < y for x, y in skip_ranges) or any(sk for _, sk in stack) or "Welsh" not in s and "‘" not in s and "“" not in s and "’" not in s and "”" not in s:
+            if not any(sk for _, sk in stack) and not any(x <= a < y for x, y in skip_ranges):
+                _, quote = _split_quotes(s, quote)
+            parts.append(s)
+            return
+        pieces, quote = _split_quotes(s, quote)
+        parts.append("".join(fix_text(p, page) if ok else p for p, ok in pieces))
+
+    for m in TAG.finditer(html):
+        if m.start() > pos:
+            text(pos, m.start())
+        parts.append(m.group(0))
+        pos = m.end()
+        if m.group(0).startswith("<!--"):
+            continue
+        close, name, attrs = m.group(1), m.group(2).lower(), m.group(3)
+        if close:
+            for i in range(len(stack) - 1, -1, -1):
+                if stack[i][0] == name:
+                    del stack[i:]
+                    break
+            if name in BLOCK_END:
+                quote = 0
+        elif name not in VOID and not attrs.rstrip().endswith("/"):
+            stack.append((name, name in SKIP_TAGS or 'lang="cy"' in attrs or bool(SKIP_CLS.search(attrs))))
+    if pos < len(html):
+        text(pos, len(html))
+    return "".join(parts)
+
+
+HEADBITS = re.compile(r'(<title>)(.*?)(</title>)|(<meta (?:name="description"|property="og:(?:title|description)"|name="twitter:(?:title|description)") content=")([^"]*)(")', re.S)
+
+
+def fix_page(name, html):
+    """The rule on one English page (name before the routes move it; cy/ pages are left alone)."""
+    if name.startswith("cy/") or not name.endswith(".html") or "Welsh" not in html:
+        return html
+    b = html.find("<body")
+    head, body = (html[:b], html[b:]) if b >= 0 else ("", html)
+    head = HEADBITS.sub(lambda m: (m.group(1) + fix_text(m.group(2), name) + m.group(3)) if m.group(1) else (m.group(4) + fix_text(m.group(5), name) + m.group(6)), head)
+    skip = []
+    if name.startswith("library-"):   # an old book: its own words (from the end of the page head to the editor's notes) stay as printed
+        s, e = body.find("</header>"), body.find('class="lib-ed-h"')
+        if s >= 0:
+            skip.append((s, e if e > s else len(body)))
+    return head + fix_html(body, name, skip)
+
+
+DATA_FILES = {"data.js", "data-home.js", "search.json", "whatsnew.json", "onthisday.json", "weekly.js", "play.js", "placenames.js", "welsh.js"}
+JSTR = re.compile(r'"((?:[^"\\\n]|\\.)*)"')
+
+
+def fix_data(name, text):
+    """The same rule inside the English strings of the data files the pages read (timeline, home, search, What's new)."""
+    if name not in DATA_FILES or "Welsh" not in text:
+        return text
+    def one(m):
+        if "Welsh" not in m.group(1):
+            return m.group(0)
+        return '"' + fix_html(m.group(1).replace('\\"', '"'), name).replace('"', '\\"') + '"'
+    return JSTR.sub(one, text)
+
+
+def report():
+    """A few lines for the build log."""
+    total = sum(COUNT.values())
+    if not total:
+        return ""
+    top = ", ".join(f"{k} {v}" for k, v in sorted(COUNT.items(), key=lambda kv: -kv[1])[:8])
+    lines = [f"Cymraeg / Cymry rule (src/cymraeg_rule.py): {total} changes on English pages ({top})."]
+    if LEFT:
+        lines.append(f"  Still says 'Welsh' for the language on {len(LEFT)} page(s), please reword: " + "; ".join(f"{p}: …{v[0]}…" for p, v in list(LEFT.items())[:5]))
+    return "\n".join(lines)

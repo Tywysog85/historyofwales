@@ -6259,6 +6259,8 @@ def write(path, text):
     if path.endswith(".html"):
         text = SH.polish(text)  # honest picture sizes, long thin pictures shown whole (src/sharp.py)
         text = strip_notes(text)  # our own notes in <!-- --> never reach the public page (site check, 24 Nov 2026)
+    if os.path.basename(path) in CYR.DATA_FILES and os.path.basename(os.path.dirname(path)) != "cy":
+        text = CYR.fix_data(os.path.basename(path), text)   # Cymraeg and the Cymry in the English words the pages read (src/cymraeg_rule.py)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
@@ -6657,6 +6659,7 @@ style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
+import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
 import cssmin as CSSMIN  # noqa: E402  (a smaller site.css: src/cssmin.py)
 import jsmin as JSMIN  # noqa: E402  (smaller scripts: src/jsmin.py)
@@ -6796,11 +6799,15 @@ def main():
     unique_titles_en(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
+    pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
+    pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # again for the notes in the sources beside the claims
+    if CYR.report():
+        print(CYR.report())
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
     pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg

@@ -101,7 +101,7 @@ def full(title, lines, tr, where, url="", **kw):
 
 
 def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
-         labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg")), olang="cy"):
+         labels=(("Cymraeg", "Y Gymraeg"), ("English", "Saesneg")), olang="cy"):
     """A whole poem printed in full: the Welsh in one column and an old English translation in the other (side by side on a
     computer, one under the other on a phone). The lines are not paired, because an old translation does not always keep
     the poet's lines. Both columns show on the English and the Welsh page. title, where, key and labels are (en, cy) pairs.
