@@ -504,29 +504,33 @@ BA_TOPICS = [("start", "Start here: the whole story", "Dechrau yma: yr hanes cyf
 NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
-    # The six headings (Ifan, 21 Nov 2026: every main section page in the Menu, in organised subjects; agreed 23 Nov 2026).
-    # The same six words make the band under the home page hero (MARQ). The Welsh overseas page sits under Places and maps (Ifan, 23 Nov 2026).
-    ("People and History", "Pobl a Hanes", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
-                         ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"),
-                         ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
-                         ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("journey.html", "Your journey", "Eich taith"),
-                         ("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("stories.html", "Long reads", "Erthyglau"),
-                         ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
+    # Nine headings after the ages (Ifan, 24 Nov 2026: "organise the menu better"), about 5 to 8 links each. Nothing was taken out:
+    # the overlapping pairs share one link here (library.html holds the old texts too, documents.html the sources, quiz.html the weekly quiz),
+    # and the Books and authors periods are one click away on books-and-authors.html. The Welsh overseas page sits under Places and maps (Ifan, 23 Nov 2026).
+    ("Start Here", "Dechrau Yma", [("timeline.html", "Timeline", "Llinell amser"), ("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("onthisday.html", "On this day", "Ar y dydd hwn"),
+                         ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("browse.html", "Browse everything", "Pori popeth"),
+                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
+    ("People", "Pobl", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
+                         ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig")]),
+    ("Topics", "Pynciau", [("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
+                         ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau")]),
+    ("Stories and Legends", "Straeon a Chwedlau", [("stories.html", "Long reads", "Erthyglau"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("legends.html", "Legends", "Chwedlau"),
+                         ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
     ("Places and Maps", "Lleoedd a Mapiau", [("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
-                         ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("place-harlech.html#in-3d", "Harlech Castle in 3D", "Castell Harlech mewn 3D"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
-                         ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
-    ("Books and Sources", "Llyfrau a Ffynonellau", [("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
-                         ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("documents.html", "Key documents", "Dogfennau allweddol"),
-                         ("further-reading.html", "Further reading", "Darllen pellach"), ("online-sources.html", "The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("index.html#sources", "Sources", "Ffynonellau"),
-                         ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron")] + [(f"books-and-authors-{k}.html", a, b, "sub") for k, a, b in BA_TOPICS]),
-    ("Family and Language", "Teulu ac Iaith", [("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
-                         ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]),
-    ("Play and Learning", "Chwarae a Dysgu", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("weekly-quiz.html", "The weekly quiz", "Cwis yr wythnos"),
+                         ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
+    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("place-harlech.html#in-3d", "Harlech Castle in 3D", "Castell Harlech mewn 3D"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
+                         ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
+                         ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
+    ("Books and Sources", "Llyfrau a Ffynonellau", [("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
+                         ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("documents.html", "Sources and key documents", "Ffynonellau a dogfennau allweddol"),
+                         ("further-reading.html", "Further reading", "Darllen pellach"), ("online-sources.html", "The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru"),
+                         ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron")]),
+    ("Language and Learning", "Iaith a Dysgu", [("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
+                         ("questions.html", "Quick answers", "Atebion cyflym"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("teachers.html", "For teachers", "I athrawon")]),
+    ("Play", "Chwarae", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quizzes", "Cwisiau"),
                          ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("pairs.html", "Word pairs", "Parau geiriau"), ("hero.html", "Which figure from history are you?", "Pa ffigwr o hanes ydych chi?"),
-                         ("questions.html", "Quick answers", "Atebion cyflym"), ("teachers.html", "For teachers", "I athrawon")]),
-    ("Media and Site", "Cyfryngau a’r Wefan", [("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"),
-                         ("browse.html", "Browse everything", "Pori popeth"), ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
+                         ("journey.html", "Your journey", "Eich taith")]),
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2] if len(x) != 4]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
@@ -5805,7 +5809,7 @@ tl_fragment = tl_fragment.replace('<ol class="events" id="events"></ol>', f'<ol 
 tl_fragment = tl_fragment.replace('<h3 id="tlm-h"></h3>', f'<h3 id="tlm-h">{bi("On the map", "Ar y map")}</h3>', 1)
 _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("book", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="play.html" data-cy="Chwarae">Play</a></p>'
             '<p class="span" data-cy="Cwis">Quiz</p>'
-            '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl. Mae pob cwis yn wahanol.">Ten questions drawn from the timeline and the people. Every round is different.</p></div></header>')
+            '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl. Mae pob cwis yn wahanol.">Ten questions drawn from the timeline and the people. Every round is different.</p><p class="lede"><a href="weekly-quiz.html" data-cy="Cwis yr wythnos: deg cwestiwn newydd bob dydd Llun →">The weekly quiz: ten new questions every Monday →</a></p></div></header>')
 quiz_fragment = app_page("quiz.html", "Quiz · History of Wales", "A quiz on the history of Wales: ten questions, different every time, plus the timeline challenge.", _qz_hero, "quiz_section.html", "play.html", "#quiz")
 _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><div class="hero-art">{A.scene("terrace", COL["industrial"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="people.html" aria-current="page" data-cy="Pobl">People</a></p>'
             '<p class="span" data-cy="Y rhai a luniodd Gymru, o tua 31,000 CC hyd heddiw">The people who shaped Wales, from c. 31,000 BC to today</p>'
