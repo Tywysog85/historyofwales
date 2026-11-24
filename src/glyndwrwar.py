@@ -126,7 +126,7 @@ BRADLEY = (_O, "A. G. Bradley", "Owen Glyndwr and the Last Struggle for Welsh In
            _IA + "owenglyndwrlasts00brad")
 _USK = (_O, "Adam of Usk, ed. and trans. E. Maunde Thompson", "Chronicon Adae de Usk, A.D. 1377–1421", "Henry Frowde, 1904",
         "The chronicle of a Welshman who lived through the war, with Owain’s letters to Scotland and Ireland.",
-        "Cronicl Cymro a fu byw drwy’r rhyfel, gyda llythyrau Owain at yr Alban ac Iwerddon.",
+        "Cronicl Cymro a fu fyw drwy’r rhyfel, gyda llythyrau Owain at yr Alban ac Iwerddon.",
         _IA + "chroniconadaedeu00adamuoft")
 _CANOLFAN = (_W, "Canolfan Owain Glyndŵr, Machynlleth", "The Pennal Letter / Llythyr Pennal", "canolfanglyndwr.org (archived)",
              "The whole letter in English and in Welsh, from the translation of 1910.",

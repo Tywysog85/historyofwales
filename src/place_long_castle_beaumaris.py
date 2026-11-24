@@ -120,7 +120,7 @@ CITES["bm-pennant-newborough"] = _s(
      "y maerdrefwyr a ofalai am ei dir a’r garddwyr a ddaliai leiniau bychain a elwid gerddi, ac wyth gafael a ddelid gan "
      "rydd-ddeiliaid yr oedd eu disgynyddion yn eu dal o hyd; dyma lys barn cwmwd Menai i gyd, ymhell wedi iddo ddod dan y "
      "Saeson; gwnaeth Edward I y dref yn gorfforaeth gyda gild masnach a breintiau eraill, a gadarnhawyd gan y senedd ym "
-     "mlwyddyn gyntaf Edward III, ac o hynny ymlaen fe’i gelwid yn Niwbwrch; yn ddiweddarach yn y deyrnasiad honno roedd "
+     "mlwyddyn gyntaf Edward III, ac o hynny ymlaen fe’i gelwid yn Niwbwrch; yn ddiweddarach yn y teyrnasiad hwnnw roedd "
      "ganddi naw deg tri o dai, tair gardd ar ddeg, un berllan, deuddeg crofft a thrigain o leiniau caeedig; safai’r llys a’r "
      "capel brenhinol o hyd dan Edward III, oherwydd gorchmynnodd ymchwiliad yn 1329 i denantiaid Menai eu trwsio; anfonai "
      "Niwbwrch aelodau i’r senedd dan Harri VIII ac Edward VI nes i’r hawl fynd i Fiwmares; bellach roedd yn byw ar wneud "

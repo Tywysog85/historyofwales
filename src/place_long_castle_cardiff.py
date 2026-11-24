@@ -266,7 +266,7 @@ _s("cf-lloyd1-77", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
     "period; the fort covered about 10 acres, and in the hills to the north was a smaller station near the church of "
     "Gelligaer.",
     "Roedd hir amau, o’r safle, yr enw a’r olion gweladwy, i Gaerdydd ddechrau fel gorsaf Rufeinig, a phrofwyd hynny gan y "
-    "cloddio a gychwynnwyd gan y diweddar Ardalydd Bute; cafwyd y mur Rufeinig, dros 10 troedfedd o drwch, wedi’i gladdu "
+    "cloddio a gychwynnwyd gan y diweddar Ardalydd Bute; cafwyd y mur Rhufeinig, dros 10 troedfedd o drwch, wedi’i gladdu "
     "yn y clawdd pridd mawr a daflwyd drosto gan amddiffynwyr diweddarach am bron i ddwy ran o dair o’i hyd, gyda "
     "chadarnfeydd amlochrog yn rheolaidd ar ei hyd a’r porth gogleddol a’i gelloedd gwarchod wedi goroesi’n eithriadol o "
     "dda; roedd yn ôl pob golwg wedi’i dal am amser hir a’i newid trwy ychwanegu’r cadarnfeydd ar ddiwedd y cyfnod "
@@ -303,7 +303,7 @@ _s("cf-ward-find", "Ward, Archaeologia", "Ward, Archaeologia", _WARD_T + ", pp. 
     "gryfder y safle o safbwynt Rhufeinig; yn 1889 symudodd Arglwydd Bute ran o’r clawdd dwyreiniol ar gyfer rhodfa uchel "
     "i’w erddi, a daeth mur anferth i’r golwg, tua 10 troedfedd o drwch, a oedd eisoes yn hen pan daflwyd y clawdd drosto; "
     "erbyn dechrau 1890 roedd darn hir o’r ochr ddwyreiniol a thair cadarnfa yn y golwg a chyhoeddodd Clark ar unwaith ei "
-    "fod yn Rufeinig; ataliwyd y gwaith yn 1890 a’i ailddechrau yn 1897 trwy ailgodi’r mur Rufeinig yn fur cynnal ag oriel "
+    "fod yn Rhufeinig; ataliwyd y gwaith yn 1890 a’i ailddechrau yn 1897 trwy ailgodi’r mur Rhufeinig yn fur cynnal ag oriel "
     "ynddo; yn Ionawr 1898 daeth y gornel ogledd-ddwyreiniol a’i chadarnfa i’r golwg, a chloddiodd Ward, gyda dynion a "
     "fenthycodd Arglwydd Bute, ar hyd yr ochr ogleddol hyd hydref 1900, gan ddod o hyd i’r porth Rhufeinig gogleddol."), _WARD)
 _s("cf-ward-wall", "Ward, Archaeologia", "Ward, Archaeologia", _WARD_T + ", pp. 340–345", _WARD_BY,
@@ -593,9 +593,9 @@ _cc("cf-cc-butes", "history/butes/", "The Butes, 1776–1947",
      "cadarnfa Rufeinig; yn 1872 priododd Bute â Gwendolen Fitzalan Howard a chynlluniodd Burges Feithrinfa i’w pedwar "
      "plentyn; wedyn tyrau Bute, Herbert, y Gwesteion a’r Tanc, y Tŵr Wythonglog wedi’i adfer â’i bigdwr pren, a’r "
      "Llyfrgell a’r Neuadd Wledda yn y rhes ganoloesol; ar ôl marw Burges yn 1881 cododd William Frame Fur yr Anifeiliaid "
-     "ac adfer yr olion Rhufeinig newydd eu darganfod; yn 1922–5 ailgododd y 4ydd Ardalydd y mur Rufeinig ar hyd Stryd Duke "
+     "ac adfer yr olion Rhufeinig newydd eu darganfod; yn 1922–5 ailgododd y 4ydd Ardalydd y mur Rhufeinig ar hyd Stryd Duke "
      "a chodi Tŵr y Barbican i gynllun John Grant, ac ychwanegwyd cyntedd newydd yn 1927; yn yr Ail Ryfel Byd dihangodd y "
-     "castell rhag y gelyn fwy neu lai, er i ddwy borthordy gael eu dinistrio, a daliai’r muriau allanol lochesau cyrch awyr "
+     "castell rhag y gelyn fwy neu lai, er i ddau borthordy gael eu dinistrio, a daliai’r muriau allanol lochesau cyrch awyr "
      "i bron i 2,000 o bobl; yn 1947 rhoddwyd y castell i bobl Caerdydd gan 5ed Ardalydd Bute."))
 _cc("cf-cc-history", "explore/history/", "History of Cardiff Castle: a 2,000-year-old story on one site",
     ("For nearly 2,000 years the same site has been adapted, rebuilt and reimagined; the Romans first built a fort here at "
@@ -608,7 +608,7 @@ _cc("cf-cc-history", "explore/history/", "History of Cardiff Castle: a 2,000-yea
      "Am bron i 2,000 o flynyddoedd mae’r un safle wedi’i addasu, ei ailgodi a’i ail-ddychmygu; cododd y Rhufeiniaid gaer "
      "yma gyntaf ddiwedd y 50au OC, a safodd cyfres o bedair caer o feintiau gwahanol ar y safle; ar ôl y Goncwest "
      "Normanaidd codwyd mwnt a beili pren o fewn yr hen gaer Rufeinig; yn rhyfel 1939–45 cynigiodd 4ydd Ardalydd Bute y "
-     "castell ar gyfer ei waith amddiffyn olaf mae’n debyg, gyda lochesau cyrch awyr mewn twneli o fewn y muriau lle gallai "
+     "castell ar gyfer ei waith amddiffyn olaf mae’n debyg, gyda llochesau cyrch awyr mewn twneli o fewn y muriau lle gallai "
      "bron i 2,000 o drigolion a gweithwyr lleol gysgodi; pan fu farw’r 4ydd Ardalydd yn 1947 rhoddwyd y castell a’r "
      "parcdir oedd ar ôl i ddinas Caerdydd a’i phobl; ar ôl cyfnod yn gartref i Goleg Brenhinol Cerdd a Drama Cymru daeth "
      "yn atyniad mawr i ymwelwyr."))
@@ -631,7 +631,7 @@ _cc("cf-cc-hidden", "explore/hidden/", "Hidden Cardiff Castle: wartime shelters"
      "metallic gold paint, commissioned by Cardiff City Council in the 1980s, showing the Roman invasion and the fight with "
      "the Silures.",
      "Y tu mewn i’r muriau Rhufeinig a ailgodwyd mae twneli a wnaed i’r 4ydd Ardalydd, er mwyn iddo gael cerdded bob dydd "
-     "beth bynnag fyddai tywydd Cymru, mae’n debyg; yn 1939–45 rhoddodd hwy’n lochesau cyrch awyr i bron i 2,000 o "
+     "beth bynnag fyddai tywydd Cymru, mae’n debyg; yn 1939–45 rhoddodd hwy’n llochesau cyrch awyr i bron i 2,000 o "
      "drigolion a gweithwyr lleol, dan gysgod y cloddiau pridd a’r gwaith maen uwchben; dan y tŵr de-ddwyreiniol, gyferbyn "
      "ag un o’r darnau o’r gaer Rufeinig o’r drydedd ganrif sydd ar ôl, mae Cornel y Cerbyd, murlun sment a phlastr wedi’i "
      "orffen ag aur metelig, a gomisiynwyd gan Gyngor Dinas Caerdydd yn y 1980au, yn dangos y goresgyniad Rhufeinig a’r "
@@ -647,7 +647,7 @@ _cc("cf-cc-visit", "visit/see-do/", "See and do",
      "amgueddfa Firing Line a’r Teithiau ar y Bylchfuriau ar hyd bron i dair ochr y muriau allanol; mae’n bosibl mai "
      "Gwilym Goncwerwr ei hun a sefydlodd y mwnt a beili cyntaf ar ei ffordd yn ôl o bererindod i Dyddewi, a daeth gorthwr "
      "cragen carreg Robert o Gaerloyw yn lle’r pren yn gynnar yn y 1100au; mae craidd y tŷ o’r 1400au; dengys ymchwil fod "
-     "gan y lochesau ystafelloedd cysgu â bynciau, ceginau, toiledau a mannau cymorth cyntaf; teithiau tywys bob dydd; copi "
+     "gan y llochesau ystafelloedd cysgu â bynciau, ceginau, toiledau a mannau cymorth cyntaf; teithiau tywys bob dydd; copi "
      "o drebuchet; Cornel y Cerbyd."))
 _cc("cf-cc-today", "explore/today/", "Cardiff Castle today",
     ("The castle is owned by the city and open to the public, with concerts and events in its grounds; during the COVID-19 "
@@ -814,14 +814,14 @@ LONG["cardiff-castle"] = dict(
         "Yn 1865 cyfarfu’r ardalydd ifanc â’r pensaer William Burges, a gofyn iddo am adroddiad ar y castell. Dechreuodd bartneriaeth un mlynedd ar bymtheg a drodd yr hen gaer yn balas breuddwydion Gothig.[[cite:cf-cc-timeline]] Sefydlodd Arglwydd Bute ei weithdai ei hun yn y castell a chyflogi’r crefftwyr Cymreig gorau.[[cite:cf-cc-butes]] Dechreuwyd ar y Tŵr Cloc yn 1869 a’i orffen yn 1874, ar safle cadarnfa Rufeinig.[[cite:cf-cc-timeline,g43-cardiffcastle-timeline]]",
         "Mae pob ystafell yn adrodd stori. Mae’r Neuadd Wledda, yn rhan hynaf y tŷ, yn dangos Robert, iarll Caerloyw, yn marchogaeth i ryfel uwchben ei lle tân. Yn y Llyfrgell mae pum ffigur cerfiedig yn dal llechau mewn Groeg, Hebraeg, Asyreg, hieroglyffau a rhedau. Mae Ystafell Ysmygu’r Haf ar ben y Tŵr Cloc wedi’i pheintio fel y nefoedd, ac mae gan yr Ystafell Arabaidd o 1881, un o gynlluniau olaf Burges, nenfwd o gerfwaith diliau euraid.[[cite:cf-cc-rooms]]",
         "Mae edau Gymreig yn y tŷ hefyd. Roedd gan bedwar plentyn Bute forwyn feithrin Gymraeg ac un Ffrangeg, a dysgasant siarad y ddwy iaith yn y Feithrinfa a gynlluniodd Burges ar eu cyfer.[[cite:cf-cc-rooms]]",
-        "Bu farw Burges yn 1881, ar ôl annwyd a gafodd wrth archwilio Castell Coch, y castell yr oedd yn ei ailgodi i Bute ar y bryn uwchben afon Taf.[[cite:cf-cc-timeline,fin2-cadw-moreccoch]] Parhaodd ei gynorthwywr William Frame â’r gwaith. Cododd Frame Fur yr Anifeiliaid, a osodwyd yn 1892, ac ailgododd y muriau Rhufeinig newydd eu darganfod.[[cite:cf-cc-butes,cf-cc-timeline]] Yn 1922–5 ailgododd y 4ydd Ardalydd y mur Rufeinig ar hyd Stryd Duke hefyd.[[cite:cf-cc-butes]]",
+        "Bu farw Burges yn 1881, ar ôl annwyd a gafodd wrth archwilio Castell Coch, y castell yr oedd yn ei ailgodi i Bute ar y bryn uwchben afon Taf.[[cite:cf-cc-timeline,fin2-cadw-moreccoch]] Parhaodd ei gynorthwywr William Frame â’r gwaith. Cododd Frame Fur yr Anifeiliaid, a osodwyd yn 1892, ac ailgododd y muriau Rhufeinig newydd eu darganfod.[[cite:cf-cc-butes,cf-cc-timeline]] Yn 1922–5 ailgododd y 4ydd Ardalydd y mur Rhufeinig ar hyd Stryd Duke hefyd.[[cite:cf-cc-butes]]",
         "## Lloches yn y muriau",
-        "Roedd gan y castell un gwaith amddiffyn arall. Yn yr Ail Ryfel Byd agorodd y 4ydd Ardalydd y twneli y tu mewn i’r muriau Rhufeinig a ailgodwyd yn lochesau cyrch awyr, a phan seiniai’r seirenau cysgodai bron i ddwy fil o bobl Caerdydd yno.[[cite:cf-cc-hidden,cf-cc-history]] Roedd ystafelloedd cysgu â bynciau, ceginau, toiledau a mannau cymorth cyntaf.[[cite:cf-cc-visit]] Dihangodd y castell ei hun rhag y bomiau fwy neu lai.[[cite:cf-cc-butes]]",
+        "Roedd gan y castell un gwaith amddiffyn arall. Yn yr Ail Ryfel Byd agorodd y 4ydd Ardalydd y twneli y tu mewn i’r muriau Rhufeinig a ailgodwyd yn llochesau cyrch awyr, a phan seiniai’r seirenau cysgodai bron i ddwy fil o bobl Caerdydd yno.[[cite:cf-cc-hidden,cf-cc-history]] Roedd ystafelloedd cysgu â bynciau, ceginau, toiledau a mannau cymorth cyntaf.[[cite:cf-cc-visit]] Dihangodd y castell ei hun rhag y bomiau fwy neu lai.[[cite:cf-cc-butes]]",
         "## Rhodd i Gaerdydd",
         "Ar ôl marw’r 4ydd Ardalydd yn 1947, rhoddodd y teulu’r castell a llawer o’i barcdir i ddinas Caerdydd a’i phobl.[[cite:cf-cc-family,cf-cc-history]] Am bum mlynedd ar hugain bu’n gartref i’r coleg cerdd a drama, ac ers 1974 mae’n un o’r lleoedd yr ymwelir â nhw fwyaf yng Nghymru.[[cite:cf-cc-family]] Rhodd i’r ddinas ydyw o hyd: gall pobl sy’n byw ac yn gweithio yng Nghaerdydd ofyn am Allwedd y Castell sy’n eu gadael i mewn am ddim.[[cite:cf-cc-today]]",
         "## Ymweld heddiw",
         "Y ddinas biau Castell Caerdydd ac mae’n agored i bawb.[[cite:cf-cc-today]] Mae tocyn yn eich tywys i’r ystafelloedd Fictoraidd, i fyny’r grisiau i’r gorthwr Normanaidd, heibio’r muriau Rhufeinig ac i mewn i lochesau’r rhyfel, ac ar hyd y bylchfuriau ar bron i dair ochr y castell. Mae Firing Line, amgueddfa’r milwr Cymreig, o fewn y muriau.[[cite:cf-cc-visit,rg-firingline]]",
-        "Dan y tŵr de-ddwyreiniol, gyferbyn â darn o’r mur Rufeinig, mae Cornel y Cerbyd yn dangos mewn plastr wedi’i beintio’n aur y goresgyniad Rhufeinig a brwydr hir y Silwriaid.[[cite:cf-cc-hidden]] Ar y tir mae’r ddinas yn cynnal cyngherddau a chynulliadau, fel bod yr hen gaer ar afon Taf, fel erioed, yn fan cyfarfod i Gaerdydd.[[cite:cf-cc-today]]",
+        "Dan y tŵr de-ddwyreiniol, gyferbyn â darn o’r mur Rhufeinig, mae Cornel y Cerbyd yn dangos mewn plastr wedi’i beintio’n aur y goresgyniad Rhufeinig a brwydr hir y Silwriaid.[[cite:cf-cc-hidden]] Ar y tir mae’r ddinas yn cynnal cyngherddau a chynulliadau, fel bod yr hen gaer ar afon Taf, fel erioed, yn fan cyfarfod i Gaerdydd.[[cite:cf-cc-today]]",
         "## Rhagor am Gastell Caerdydd",
         "-> event-a-fort-at-cardiff.html | Y caerau Rhufeinig yng Nghaerdydd",
         "-> person-ifor-bach.html | Ifor Bach a’i gyrch liw nos yn 1158",

@@ -848,7 +848,7 @@ LONG["Llangrannog"] = dict(
 LONG["Gresford"] = dict(
     top="wheel",
     figs={
-        'wheel': fig('Gresford Memorial - geograph.org.uk - 65630.jpg', 'Roger May', SA2, 'The pithead wheel memorial at Gresford', 'Y gofeb olwyn pen pwll yn Gresffordd', 640, 480),
+        'wheel': fig('Gresford Memorial - geograph.org.uk - 65630.jpg', 'Roger May', SA2, 'The pithead wheel memorial at Gresford', 'Y gofeb olwyn pen pwll yng Ngresffordd', 640, 480),
         'painting': fig('Gresford, All Saints Church, Painting of the Gresford Colliery Disaster (1934) when 266 men died - geograph.org.uk - 7781142.jpg', 'Michael Garlick', SA2, 'A painting of the Gresford disaster in All Saints Church, Gresford', 'Paentiad o drychineb Gresffordd yn Eglwys yr Holl Saint, Gresffordd', 7862, 4761),
     },
     en=[

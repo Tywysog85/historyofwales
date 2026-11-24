@@ -267,7 +267,7 @@ _lewis("mg-lewis-town",
        "kneeling; the county gaol was built of stone from the rock on which the castle stood.",
        "Gwnaeth siarter Harri III, yn unfed flwyddyn ar ddeg ei deyrnasiad, Drefaldwyn yn fwrdeistref rydd heb doll drwy ei "
        "holl diroedd, gyda marchnad ar ddydd Iau a dwy ffair; yn y flwyddyn hanner cant ac un, ar gais ei fab Edward, "
-       "rhyddhaodd y bwrdeisiaid rhag tâl murio drwy Loegr gyfan; roedd tyrau crwn a sgwâr ar fur y dref a phedair porth, "
+       "rhyddhaodd y bwrdeisiaid rhag tâl murio drwy Loegr gyfan; roedd tyrau crwn a sgwâr ar fur y dref a phedwar porth, "
        "porth Arthur, Cedewen, Ceri a Chirbury; llosgwyd y Neuadd Ddu, hen blasty croesawgar teulu Herbert, ac ehangwyd y "
        "porthordy ym Mharc Lymore i’r teulu; yn yr eglwys mae cofeb Richard Herbert, tad yr Arglwydd Herbert, a’i ddelw mewn "
        "arfwisg a’i wraig wrth ei ochr, a’u plant ar eu gliniau; codwyd carchar y sir o gerrig o’r graig y safai’r castell "
@@ -282,7 +282,7 @@ _lewis("mg-lewis-ruins",
        "Nid oedd o’r castell ond ychydig weddillion, yn bennaf darn o dŵr ar y gornel dde-orllewinol a muriau isel; safai ym "
        "mhen draw crib hir, serth iawn ar ochr ogleddol y dref, wedi’i amddiffyn gan bedair ffos ddofn wedi’u naddu o’r graig "
        "solet, gyda phontydd codi drostynt gynt; cafodd gweithiwr lwyau arian ymhlith muriau a syrthiodd, a chafwyd hen arfau, "
-       "cleddyfau toredig, pennau saethau a pheli canon; islaw’r bryn, ar y ffordd i Garthmyl, credid mai safle â ffos a "
+       "cleddyfau toredig, pennau saethau a pheli canon; islaw’r bryn, ar y ffordd i Arthmyl, credid mai safle â ffos a "
        "thwmpath oedd y castell cyntaf; mae Clawdd Offa tua hanner milltir islaw’r dref; o’r bryniau gwelir Dyffryn Hafren, "
        "Castell Powys, Pumlumon, Cadair Idris a’r Aran.")
 _lewis("mg-lewis-herberts",

@@ -206,7 +206,7 @@ LONG["treffynnon"] = dict(
         "|| Pererinion | Ers o leiaf 1115[[cite:pl-cadw-treffynnon]]",
         "|| Capel | Rhestredig Gradd I, yng ngofal Cadw[[cite:g29-cadw-426,g63-cadw-holywell]]",
         "## Gwenffrewi a Beuno",
-        "Roedd Gwenffrewi yn ddisgybl i Beuno Sant, a oedd wedi codi eglwys yn Nhegeingl. Dywed ei hanes, a adroddir mewn dwy Fuchedd o’r ddeuddegfed ganrif, i ffynnon darddu o’r ddaear lle syrthiodd, ac i Beuno ei hadfer yn fyw. Aeth ymlaen i arwain cymuned eglwysig yng Ngwytherin, lle’i claddwyd. Mae darn o’i chreirfa o Wytherin yn dangos ei bod yn cael ei hanrhydeddu’n santes erbyn yr wythfed ganrif.[[cite:g63-lbs-gwenfrewi,g38-bg-gwenfrewi,ps-gwenfrewi,g29-pcw-archgwenfrewi]]",
+        "Roedd Gwenffrewi yn ddisgybl i Feuno Sant, a oedd wedi codi eglwys yn Nhegeingl. Dywed ei hanes, a adroddir mewn dwy Fuchedd o’r ddeuddegfed ganrif, i ffynnon darddu o’r ddaear lle syrthiodd, ac i Beuno ei hadfer yn fyw. Aeth ymlaen i arwain cymuned eglwysig yng Ngwytherin, lle’i claddwyd. Mae darn o’i chreirfa o Wytherin yn dangos ei bod yn cael ei hanrhydeddu’n santes erbyn yr wythfed ganrif.[[cite:g63-lbs-gwenfrewi,g38-bg-gwenfrewi,ps-gwenfrewi,g29-pcw-archgwenfrewi]]",
         "## Pob iarll, pob brenin",
         "Deuai pererinion o bob gradd o bob rhan o’r deyrnas am y dyfroedd iachusol, a denwyd brenin ar ôl brenin i’r ffynnon, a’r olaf o waed brenhinol oedd Iago II.[[cite:g24-lewis-holywell,g29-cadw-426,g63-shrews-holywell]] Canodd y brawd Ffransisgaidd a’r bardd Tudur Aled gywydd er anrhydedd iddi, yn adrodd ei hanes a’r gwyrthiau a wnaed wedi ei marw.[[cite:g79-lbs-gwenfrewi-aled]]",
         "## Y capel dros y ffynnon",
