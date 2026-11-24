@@ -1064,12 +1064,17 @@ def page(c):
     others = [o for o in COURTS if o["id"] != cid]
     other = ('<p class="more-row">' + f'<a class="btn" href="llys-rhosyr.html">{bi("Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D")} →</a> '
              + " ".join(f'<a class="btn" href="court-{o["id"]}.html">{bi(o["card"][0], o["card"][1])} →</a>' for o in others) + "</p>")
+    k = COURTS.index(c)   # the courts in order, one after another (outside review, 24 Nov 2026)
+    pv, nx = COURTS[k - 1], COURTS[(k + 1) % len(COURTS)]
+    pager = (f'<div class="pager"><a class="btn" href="court-{pv["id"]}.html">← {bi(pv["card"][0], pv["card"][1])}</a>'
+             f'<a class="btn solid" href="court-{nx["id"]}.html">{bi(nx["card"][0], nx["card"][1])} →</a></div>')
     n = len(c["stops"])
     main = (top + f'<section class="game-sec"><div class="wrap">{stage}</div></section>'
             + section(f'<ol class="ll-stops">{words}</ol>{more}', f"The {n} stops", f"Y {n} arhosfan")
             + section(f'<ul class="ct-known">{known}</ul>', "What is known, and what I have imagined", "Yr hyn sy’n hysbys, a’r hyn a ddychmygais")
             + section(f'<ol class="ct-srcs">{srcs}</ol>', "How we know", "Sut y gwyddom")
-            + section(other, "More courts in 3D", "Rhagor o lysoedd mewn 3D"))
+            + section(other, "More courts in 3D", "Rhagor o lysoedd mewn 3D")
+            + section(pager))
     data = dict(name=list(c["name"]),
                 stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), pv=_pano_v(cid, s["id"]), t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
                             src=[[_src_name(k, False) for k in s["src"]], [_src_name(k, True) for k in s["src"]]]) for s in c["stops"]],

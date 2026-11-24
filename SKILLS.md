@@ -193,3 +193,9 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - **Our `<!-- notes -->` never reach the public page:** `strip_notes()` in `build.py` `write()` removes comments that start with a space; markers with no space (`<!--read-next-->`, `<!--pi-->`) stay because later checks read them.
 - **Numbers in body.html come from the data** (`__NEVENTS__`, `__NPEOPLE__`…), never typed by hand, so they never fall behind.
 - **Language switch** shows English / Cymraeg at 800–1119 px and from 1260 px, EN / CY elsewhere (`.ln-s` / `.ln-l` in `v6.css`, `_switch()` in `src/welshpages.py`); checked with a Playwright width sweep that the bar never overflows.
+
+### Lighter CSS and JS, contents lists, tap targets (24 Nov 2026)
+- `src/cssmin.py`: site.css loses rules whose class no page or script uses, then comments and spaces (365 → 302 KB). Pages stay identical: check by screenshotting a few pages before and after and diffing the pixels (PIL `ImageChops.difference`).
+- `src/jsmin.py`: comments and spaces out of every script under 300 KB (line breaks kept, so nothing changes). Proved safe by `esbuild --minify` giving the same output for the old and new file.
+- `src/contents.py`: any page with 4+ of its own `<h2>` sections gets an "On this page / Ar y dudalen hon" box (long-read look), after the Welsh split.
+- `src/a11y.css` (loaded last): 44 px tap targets on phones; `:root :is(...)` so it beats page rules. The Cymru heading's letters are `aria-hidden`, one hidden line names it.
