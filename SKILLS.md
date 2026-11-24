@@ -123,7 +123,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Quick check without a 4-minute rebuild: `git diff src/app.js | patch _site/app.js`, then Playwright on `python3 -m http.server`.
 
 ### The mega menu and the new home opening (23 November 2026)
-- Menu headings live in `NAV_GROUPS` (build.py): the twelve ages, then Ifan's six (People and history, Places and maps, Books and sources, Family and language, Play and learning, Media and site), every section page under one. A 4th item `"sub"` sets a link in under the one above, smaller (the Books and authors topics, `BA_TOPICS`). Wide screens: three columns; phones: headings start folded (site.js).
+- Menu headings live in `NAV_GROUPS` (build.py): the twelve ages, then nine (Ifan 24 Nov 2026): Start Here, People, Topics, Stories and Legends, Places and Maps, In 3D and Pictures, Books and Sources, Language and Learning, Play; 5 to 8 links each. Overlaps share one link (library holds texts, documents links the sources, quiz links the weekly quiz); Books and authors periods live on its own page (a 4th item `"sub"` still sets a link in, smaller). Phones: headings start folded (site.js).
 - Home ways in (`src/head.html`): two pill buttons, search box, three slim cards. The intro has no dark box, just a soft text-shadow.
 - Phones: the words band (`.marquee`) and timeline age chips are grids two a row, never a sideways strip.
 - The words band glides by a GPU transform on `.track` (app.js), never by scrollLeft: scrolling snaps to whole pixels and repaints the picture-painted words, which stuttered (Ifan, 23 Nov).
