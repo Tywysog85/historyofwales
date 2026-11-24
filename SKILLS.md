@@ -165,6 +165,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 `src/cymraeg_rule.py` runs in build.py after the split, before Title Case: on English pages and the data files (data.js, search.json…) it turns the language into "Cymraeg" and "the Welsh" (people) into "the Cymry", with rules that fire only when the words around make the meaning sure (verb + Welsh, in Welsh + punctuation, Welsh word/spelling…). It skips lang="cy", quotes, <i>/<cite>/<blockquote>, source titles and the Library books' own words, like titlecase.py.
 The build log gives counts and lists leftover language uses ("Still says 'Welsh'…"): reword those in the source. To try a change fast without a rebuild, run the rules over `_site/en` (fix_page on each file) and diff.
 
+### Finding and closing empty gaps on a page (24 November 2026)
+- Measure, don't guess: a short Playwright script prints each block's top and bottom (`getBoundingClientRect` + `scrollY`); a gap is where one block ends well before the next starts.
+- Map pages (`/en/sites`, `/en/castles`, `src/castles.css`): the side panel beside the map was taller than the map, so a big gap opened under the map. Now the search and filters run across the top, the side card fills exactly the map's height (absolute inside a stretched `.cm-side`, scrolls inside), and the intro sits in `.cm-intro` straight under the map, full width.
+- Phones: tools, map, intro, then the side card, one column. Sections add 112px padding top and bottom on PC, so a page's last section before Further Reading can take `padding-bottom:2rem`.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

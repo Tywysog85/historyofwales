@@ -6232,8 +6232,7 @@ def castles_page():
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "castle", f"{n_all} castle sites", f"{n_all} o safleoedd cestyll", "The castles of Wales", "Cestyll Cymru",
                  "Every recorded castle site in Wales on one map, from great stone castles to earth mottes, ringworks and tower houses: who built it, when, and the story it tells. The castles of the Welsh princes are in red.",
                  "Pob safle castell a gofnodwyd yng Nghymru ar un map, o gestyll mawr o gerrig i fwntiau pridd, cylchfuriau a thai tŵr: pwy a’i cododd, pryd, a’r stori sydd ganddo. Mae cestyll tywysogion Cymru mewn coch.", art="castle")
-            + f'<style>{read("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}</div></section>'
-            + section(paras(intro_en, intro_cy), top=True)
+            + f'<style>{read("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox[:-len("</div>")]}<div class="cm-intro">{"".join(f"<p>{bi(a, b)}</p>" for a, b in zip(intro_en, intro_cy))}</div></div></div></section>'
             + section(f'<p class="lede">{bi("From Dolwyddelan to Dinas Brân, the princes of Wales built in stone to guard their lands. These are the castles they left.", "O Ddolwyddelan i Ddinas Brân, cododd tywysogion Cymru mewn carreg i warchod eu tiroedd. Dyma’r cestyll a adawsant.")}</p><div class="cm-feats">{feat}</div>',
                       "Castles of the Welsh princes", "Cestyll tywysogion Cymru")
             + section(f'<p class="lede">{bi("Every castle site on the map, area by area.", "Pob safle castell ar y map, fesul ardal.")}</p><div class="cm-lists">{lists}</div><p class="note-box" style="margin-top:2rem">{note}</p>',
