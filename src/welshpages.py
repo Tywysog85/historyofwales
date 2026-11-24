@@ -348,7 +348,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
             cy = cy.replace(f'"@id":"{base_url}#webpage","url":"{base_url}","name":"History of Wales · Hanes Cymru"',
                             f'"@id":"{cy_url}#webpage","url":"{cy_url}","name":"Hanes Cymru · History of Wales"', 1)
             cy = cy.replace('"inLanguage":["en-GB","cy"],"primaryImageOfPage"', '"inLanguage":"cy","primaryImageOfPage"', 1)
-            cy = cy.replace('aria-label="Cymru: the history of Wales"><em class="sr-only">The history of Wales: </em>', 'aria-label="Cymru: hanes Cymru"><em class="sr-only">Hanes Cymru: </em>', 1)
+            cy = cy.replace('<em class="sr-only">Cymru: the history of Wales</em>', '<em class="sr-only">Cymru: hanes Cymru</em>', 1)
         cy = _cy_bread(cy, base_url)
         cy = _ld_lang(cy, "cy", cy_url, h1 if h1 and name != "index.html" else (title[:-len(_SUFFIX_CY)] if title.endswith(_SUFFIX_CY) else title), desc)
         cy = _cy_links(cy, name)

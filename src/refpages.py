@@ -595,6 +595,9 @@ def topic_page(t, have):
         out += g["section"](more, "Documents, battles and places", "Dogfennau, brwydrau a lleoedd")
     others = "".join(f'<a href="topic-{o["id"]}.html" style="--c:{g["COL"][o["era"]]}"><b>{bi(o["en"], o["cy"])}</b></a>' for o in TP.TOPICS if o["id"] != t["id"])
     out += g["section"](f'<div class="tp-others">{others}</div>', "More topic guides", "Rhagor o ganllawiau pwnc")
+    k = TP.TOPICS.index(t)   # the guides in order, one after another (outside review, 24 Nov 2026)
+    pv, nx = TP.TOPICS[k - 1], TP.TOPICS[(k + 1) % len(TP.TOPICS)]
+    out += g["section"](f'<div class="pager"><a class="btn" href="topic-{pv["id"]}.html">← {bi(pv["en"], pv["cy"])}</a><a class="btn solid" href="topic-{nx["id"]}.html">{bi(nx["en"], nx["cy"])} →</a></div>')
     crumb = crumbs() + f' / <a href="topics.html">{bi("Topic guides", "Canllawiau pwnc")}</a>'
     main = g["hero"](t["era"], crumb, "book", "Topic guide", "Canllaw pwnc", t["en"], t["cy"], t["sEn"], t["sCy"], art=t["art"]) + out
     return g["page"](f"topic-{t['id']}.html", f"{t['en']}: a guide · History of Wales", f"{t['en']} in Welsh history: {t['sEn']} The people, key moments, words, documents and places in one guide.",

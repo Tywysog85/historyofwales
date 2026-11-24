@@ -4847,7 +4847,7 @@ PN_SCRIPT = f'<script src="placenames.js?v={PN_VER}" defer></script>\n'
 def placenames_js():
     """The decoder's words, every town in towns.html (so a whole name can be matched), then the decoder itself."""
     towns = [[r["en"], r["cy"], r["mEn"], r["mCy"], r["id"], 1 if TOWNP.has_page(r["id"]) else 0] for r in RP.town_rows()]
-    return "var PND = " + json.dumps(PNM.data(towns), ensure_ascii=False, separators=(",", ":")) + ";\n" + read("placenames.js")
+    return "var PND = " + json.dumps(PNM.data(towns), ensure_ascii=False, separators=(",", ":")) + ";\n" + JSMIN.minify(read("placenames.js"))
 
 
 def welsh_js():
@@ -4860,7 +4860,7 @@ def welsh_js():
     order = [i for i in range(len(ids)) if i not in set(fixed.values())]
     random.Random(1176).shuffle(order)  # seeded, so the order only changes when words are added
     data = dict(W=[list(w) for w in CYM.WORDS], ORDER=order, DAYS=fixed, AUDIO=AUDIO_FILES)
-    return "var CYW = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n" + read("welsh.js")
+    return "var CYW = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n" + JSMIN.minify(read("welsh.js"))
 
 
 def hear_btn(text, guide):
@@ -5851,7 +5851,8 @@ _bare_head = index_head
 index_head = (head_tags("History of Wales: Welsh history from the first people to today",
                         "The history of Wales from the first people to the Senedd: kings, princes, castles, saints and poets, with a timeline, map and games. In English and Cymraeg.",
                         "", "website", card_for("index.html", "Cymru", "")) + SEO.ld_script(SEO.home_ld(BASE_URL)) + "\n" + index_head)
-_body_filled = (body.replace("__WALES__", geo["outline"]).replace("__WELSHV__", str(WELSH_JS_VER)).replace("__PNV__", PN_VER)
+_body_filled = (body.replace("__TL_N__", f"{len(D.EVENTS):,}")   # counted from the data, so it never drifts (outside review, 24 Nov 2026)
+                .replace("__WALES__", geo["outline"]).replace("__WELSHV__", str(WELSH_JS_VER)).replace("__PNV__", PN_VER)
                 .replace("__DATA__", json.dumps(DATA, ensure_ascii=False, separators=(",", ":")))
                 .replace("__TOWNS__", json.dumps(TW.TOWNS, ensure_ascii=False, separators=(",", ":")))
                 .replace("__APP__", app)
@@ -6452,8 +6453,14 @@ def shared_assets(pages):
         pages[name] = text.replace(symbols + "\n", "").replace(symbols, "").replace('href="#i-', f'href="{SPRITE_URL}#i-')
     css = style + PRINT_CSS
     _css_braces(css)
-    css_tag = f'<link rel="stylesheet" href="site.css?v={_fp(css)}">\n'
-    files["site.css"] = css
+    # smaller: rules no page or script can use left out, then comments and spare spaces (src/cssmin.py). Every page, every
+    # script, and the steps that still change the pages after this (the Welsh split, sources, credits) count as "used".
+    late = [read(f) for f in ("welshpages.py", "routes.py", "titlecase.py", "cites.py", "piccredits.py", "linkfix.py", "about.py", "contents.py", "menuon.py", "app.js")]
+    late += [read("static", f) for f in os.listdir(os.path.join(SRC, "static")) if f.endswith(".js") and not f.startswith("court-") and f != "llys3d.js"]
+    small_css, n_dead = CSSMIN.shrink(css, [_SCRIPTS_STYLE.sub("", t) for t in pages.values() if isinstance(t, str)] + late)
+    print(f"site.css: {len(css) // 1024} KB -> {len(small_css) // 1024} KB ({n_dead} unused selectors left out)")
+    css_tag = f'<link rel="stylesheet" href="site.css?v={_fp(small_css)}">\n'
+    files["site.css"] = small_css
     data_re = re.compile(r'<script>var DATA = (.*?);</script>\n<script>var TOWNS = (.*?);</script>\n<script>(.*?)</script>', re.S)
     data_js = app_js = None
     for name, text in list(pages.items()):
@@ -6476,7 +6483,7 @@ def shared_assets(pages):
         pages[name] = text
     if data_js is not None:
         files["data.js"] = data_js
-        files["app.js"] = app_js
+        files["app.js"] = JSMIN.minify(app_js)
     return files
 
 
@@ -6630,6 +6637,10 @@ style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
+import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
+import cssmin as CSSMIN  # noqa: E402  (a smaller site.css: src/cssmin.py)
+import jsmin as JSMIN  # noqa: E402  (smaller scripts: src/jsmin.py)
+_SCRIPTS_STYLE = re.compile(r"<style\b.*?</style>", re.S)
 import about as AB  # noqa: E402  (the About page, the author and "last updated" lines, reporting a mistake)
 AB.setup(globals())
 SEO.AUTHOR = AB.author()[0] if AB.AUTHOR_EN else None
@@ -6638,6 +6649,7 @@ style += LSN.CSS
 style += CITE.CSS
 style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
+style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
 
 
 def no_new_wikipedia():
@@ -6763,6 +6775,7 @@ def main():
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
+    pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
@@ -6806,6 +6819,9 @@ def main():
         make_today(out)
     for f in os.listdir(os.path.join(SRC, "static")):
         sp = os.path.join(SRC, "static", f)
+        if f.endswith(".js") and os.path.getsize(sp) < 300_000:   # the site's own scripts, smaller (src/jsmin.py); the 3D bundles are already packed
+            write(os.path.join(out, f), JSMIN.minify(read("static", f)))
+            continue
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
     # The dragon, gzipped (851 KB -> about 450 KB): Cloudflare sends 3D models as they are, so hero3d.js fetches this
     # copy and unzips it in the browser (tools/dragon3d.src.js). mtime=0 keeps the file the same from build to build.

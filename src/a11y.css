@@ -1,0 +1,19 @@
+
+/* ---------- Every tap target at least 44 px on phones (outside review, 24 Nov 2026) ----------
+   Loaded last, so it wins. Phones and other touch screens only; computers look the same as before.
+   Lists of links one under another really grow to 44 px tall (an invisible area there would overlap the next link).
+   Buttons and pills grow to 44 px. Small links in a row (crumbs, pills of links, the # beside a heading) keep their look
+   and get an invisible 44 px tap area (an empty ::before centred on them), like the Menu and Search buttons already do.
+   Links inside running text are left alone, as the guidelines allow. ":root" in front makes these win over the page's own rules. */
+@media (pointer: coarse), (max-width: 700px) {
+  :root :is(.site-foot .fcol li > a, .clip-list li > a, .toc-list a, details.n-group > summary, .home details > summary, details.census-fig > summary) { display: flex; align-items: center; min-height: 44px }
+  :root :is(.btn, .chip, .cm-chip, .cm-show, .go, .maplink, .share-btn, .bt-chips button, .era-head > button, .hear, .samples button, .tw-try button, .otd-nav button, .wotd-nav button, .cm-zoom button, .toast-x, .ls-row button) { min-height: 44px }
+  :root :is(.otd-nav button, .wotd-nav button, .cm-zoom button, .toast-x, .search-btn, .ls-row button) { min-width: 44px }
+  :root :is(.menu-btn, .search-btn, details.pi-cite > summary) { min-height: 44px }
+  :is(.ref-see a, .crumbs a, .h-link, .pi-links a, .person-meta a, .refs-all a, .bt-card h3 > a, h3 > a, .brand, .fact-actions a, .ref-jump a, .n-all, .toast a) { position: relative }
+  :is(.ref-see a, .crumbs a, .h-link, .pi-links a, .person-meta a, .refs-all a, h3 > a, .brand, .fact-actions a, .ref-jump a, .toast a)::before { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%) }
+  /* the skip link, when a keyboard reaches it */
+  .skip { min-height: 44px; display: flex; align-items: center }
+}
+/* "Skip to content" shows on top of everything the moment a keyboard reaches it */
+.skip:focus, .skip:focus-visible { left: 0; z-index: 1000; outline: 3px solid var(--gold, #e8c65a); outline-offset: -3px }
