@@ -27,8 +27,8 @@ def _f(file, by, lic, en, cy, w, h):
 # Pictures: Commons copies the site already keeps (src/photo_files.json), credits from src/commons_credits.json.
 FIGS = {
     "pi": _f("William_Jones_by_William_Hogarth.jpg", "William Hogarth", _PD,
-             "William Jones of Anglesey, the first to use π for the ratio of a circle, painted by William Hogarth",
-             "William Jones o Fôn, y cyntaf i ddefnyddio π am gymhareb cylch, wedi’i baentio gan William Hogarth", 790, 1000),
+             "William Jones of Anglesey, the first to use π for the ratio of a circle’s circumference to its diameter, painted by William Hogarth",
+             "William Jones o Fôn, y cyntaf i ddefnyddio π am gymhareb cylchedd cylch i’w ddiamedr, wedi’i baentio gan William Hogarth", 790, 1000),
     "wjo": _f("Sir_William_Jones_(1746–1794).jpg", "Joshua Reynolds", _PD,
               "Sir William Jones, founder of the Asiatic Society, who showed that the languages of Europe and India are one family",
               "Syr William Jones, sylfaenydd y Gymdeithas Asiatig, a ddangosodd fod ieithoedd Ewrop ac India yn un teulu", 858, 1000),

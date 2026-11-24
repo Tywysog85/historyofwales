@@ -32,7 +32,7 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 .nav .nav-inline a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease) }
 .nav .nav-inline a:hover::after, .nav .nav-inline a.on::after { transform: none }
 .search-btn { margin-right: 0 }
-.menu-btn { display: inline-flex; align-items: center; gap: .55rem; background: var(--ink); color: var(--night); border: 0; border-radius: 999px; padding: .55rem 1rem .55rem .85rem; font-weight: 700; font-size: .88rem; cursor: pointer; flex: none }
+.menu-btn { text-decoration: none; display: inline-flex; align-items: center; gap: .55rem; background: var(--ink); color: var(--night); border: 0; border-radius: 999px; padding: .55rem 1rem .55rem .85rem; font-weight: 700; font-size: .88rem; cursor: pointer; flex: none }
 .menu-btn .bars { display: grid; gap: 4px; width: 16px }
 .menu-btn .bars i { height: 2px; background: currentColor; border-radius: 2px; transition: transform .3s var(--ease) }
 .menu-btn[aria-expanded="true"] .bars i:first-child { transform: translateY(3px) rotate(45deg) }
@@ -528,6 +528,9 @@ footer .big span { color: var(--red) }
 .g-big { font: 400 clamp(3.5rem, 12vw, 6.5rem)/.9 var(--f-display); color: var(--dragon) }
 .g-row { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center }
 .g-note { color: var(--muted); font-size: .92rem }
+.g-range { flex-basis: 100%; color: var(--muted); font-size: .86rem }
+.g-msg { margin: .5rem 0 0; font-weight: 700; color: var(--ink) }
+.g-msg:empty { display: none }
 .g-result { display: grid; gap: .9rem; border-top: 1px solid var(--line); padding-top: 1.2rem; animation: up .5s var(--ease) both }
 .g-share { font: 500 1rem/1.5 var(--f-mono); background: var(--night); border: 1px solid var(--line); border-radius: 12px; padding: .8rem 1rem; white-space: pre-wrap }
 .g-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem }
@@ -1528,3 +1531,16 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .menu-big a { overflow-wrap: normal; word-break: normal; hyphens: manual }
 .menu-big .n { flex: none; white-space: nowrap; overflow-wrap: normal }
 .menu-groups a, .menu-more a { overflow-wrap: normal; word-break: normal }
+/* the census chart's figures, folded under it (site check, 24 Nov 2026) */
+.census-fig { margin: .8rem 0 0 }
+.census-fig summary { cursor: pointer; font-weight: 700; color: var(--ink) }
+.census-fig table { border-collapse: collapse; margin: .7rem 0 .4rem; font-size: .92rem; min-width: 14rem }
+.census-fig th, .census-fig td { padding: .25rem .9rem .25rem 0; border-bottom: 1px solid var(--line); text-align: left }
+.census-fig td { font-variant-numeric: tabular-nums }
+.census-src { color: var(--muted); font-size: .85rem }
+/* the pages of a grouped What's new line (site check, 24 Nov 2026): two a row on phones, more on wide screens, never sideways */
+.news-item .n-group { margin: .2rem 0 .8rem 8.5rem }
+.news-item .n-group summary { cursor: pointer; font-weight: 700; color: var(--ink); font-size: .92rem }
+.news-item .n-group ul { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .35rem 1rem }
+.news-item .n-group li a { display: inline; padding: 0; border: 0; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-size: .9rem }
+@media (max-width: 560px) { .news-item .n-group { margin-left: 0 } .news-item .n-group ul { grid-template-columns: 1fr 1fr } }

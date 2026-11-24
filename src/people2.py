@@ -102,7 +102,7 @@ FIELD.update({
 FIRSTS = {p["id"]: p["first"] for p in ALL if p["first"]}
 FIRSTS.update({
  "robert-recorde": ("world", "Invented the equals sign, 1557", "Dyfeisiodd yr hafalnod, 1557", 1557),
- "william-jones": ("world", "First to use π for the ratio of a circle, 1706", "Y cyntaf i ddefnyddio π am gymhareb cylch, 1706", 1706),
+ "william-jones": ("world", "First to use π for the ratio of a circle’s circumference to its diameter, 1706", "Y cyntaf i ddefnyddio π am gymhareb cylchedd cylch i’w ddiamedr, 1706", 1706),
  "edward-lhuyd": ("world", "First to show that Welsh, Cornish, Breton, Irish and Gaelic are one family of languages, 1707", "Y cyntaf i ddangos fod y Gymraeg, y Gernyweg, y Llydaweg, y Wyddeleg a’r Aeleg yn un teulu o ieithoedd, 1707", 1707),
  "william-grove": ("world", "Built the first fuel cell, 1842", "Adeiladodd y gell danwydd gyntaf, 1842", 1842),
  "alfred-russel-wallace": ("world", "Discovered evolution by natural selection, alongside Darwin, 1858", "Darganfu esblygiad drwy ddethol naturiol, ochr yn ochr â Darwin, 1858", 1858),

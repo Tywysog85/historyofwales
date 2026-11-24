@@ -584,12 +584,39 @@ def follow_box(where):
             f'<div class="f-row"><a class="btn solid" href="whatsnew.html">{bi("What’s new", "Beth sy’n newydd")}</a><a class="btn" href="feed.xml">{bi("News feed", "Ffrwd newyddion")}</a></div></div>')
 
 
+_NEWS_TITLES = {}
+
+
+def _old_name(addr):
+    """'events/the-swansea-blitz' -> 'event-the-swansea-blitz.html' (the page names the build uses)."""
+    sec, _, slug = addr.partition("/")
+    pre = {v[0]: k for k, v in ROUTES.SECTIONS.items()}[sec]
+    return f"{pre}-{slug}.html"
+
+
+def news_group(link):
+    """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
+    names = [_old_name(a) for a in WN.GROUPS.get(link, [])]
+    if not names:
+        return ""
+    if not _NEWS_TITLES:
+        _NEWS_TITLES.update({x["u"]: (x["t"], x["c"]) for x in search_index()})
+    def one(nm):
+        t = _NEWS_TITLES.get(nm)
+        if not t:
+            raise SystemExit(f"src/whatsnew.py GROUPS: no page title found for {nm}")
+        return f'<li><a href="{nm}">{bi(*t)}</a></li>'
+    k = len(names)
+    return (f'<details class="n-group"><summary>{bi(f"The {k} pages in this update", f"Y {k} tudalen yn y diweddariad hwn")}</summary>'
+            f'<ul>{"".join(one(nm) for nm in names)}</ul></details>')
+
+
 def news_item(n, big=False):
     d, te, tc, se, sc, link = n
     pic = card_pic(link)
     pic = f'<span class="n-pic" aria-hidden="true">{pic_img(pic)}</span>' if pic else ""
     return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
-            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a></li>")
+            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link) if big else "") + "</li>")
 
 
 def news_strip():
@@ -606,23 +633,45 @@ def whatsnew_page():
                 era="today", og_type="website", active="whatsnew.html")
 
 
-def feed_xml(otd):
-    """An Atom feed: today's anniversaries (the site is rebuilt every morning) and everything new, for feed readers and email services."""
+def news_ids():
+    """A permanent, different Atom <id> and time for each line of NEWS (site check, 24 Nov 2026: seven ids were shared).
+    The id is the date and link, as it always was; when two lines share both, the later ones get -2, -3... counted from
+    the oldest, so adding lines at the top never changes an id already sent, and each gets its own minute past noon."""
+    seen, out = {}, {}
+    for k in range(len(WN.NEWS) - 1, -1, -1):
+        d, link = WN.NEWS[k][0], WN.NEWS[k][5]
+        n = seen[(d, link)] = seen.get((d, link), 0) + 1
+        out[k] = (f"{d}-{link}" + ("" if n == 1 else f"-{n}"), f"{d}T12:{n - 1:02d}:00Z")
+    ids = [v[0] for v in out.values()]
+    assert len(ids) == len(set(ids)), "two news lines would share a feed id"
+    return out
+
+
+def feed_xml(otd, cy=False):
+    """An Atom feed: today's anniversaries (the site is rebuilt every morning) and everything new, for feed readers and email
+    services. cy=True: the Welsh feed (feed-cy.xml), with the Welsh titles, words and pages (site check, 24 Nov 2026)."""
     now = datetime.datetime.now(datetime.timezone.utc)
     md = now.strftime("%m-%d")
     today = [r for r in otd if r[0] == md]
+    pre = "cy/" if cy else ""
     entries = []
     if today:
-        body = "".join(f"<p><b>{xesc(str(r[1]) + ': ' if r[1] is not None else '')}{xesc(r[3])}.</b> {xesc(r[5])}</p>" for r in today)
+        body = "".join(f"<p><b>{xesc(str(r[1]) + ': ' if r[1] is not None else '')}{xesc(r[4] if cy else r[3])}.</b> {xesc(r[6] if cy else r[5])}</p>" for r in today)
         stamp = now.strftime("%Y-%m-%dT06:00:00Z")
-        entries.append(("On this day in Welsh history: " + f"{now.day} {now.strftime('%B')}", BASE_URL + "onthisday.html", f"{BASE_URL}onthisday.html#{now.strftime('%Y-%m-%d')}", stamp, body))
-    for d, te, tc, se, sc, link in WN.NEWS:
-        entries.append((te, BASE_URL + link, f"{BASE_URL}whatsnew.html#{d}-{link}", d + "T12:00:00Z", f"<p>{xesc(se)}</p>"))
+        title = (f"Ar y dydd hwn yn hanes Cymru: {now.day} {MONTHS_CY[now.month - 1]}" if cy else f"On this day in Welsh history: {now.day} {now.strftime('%B')}")
+        # the link opens the day itself in the year's calendar (site check, 24 Nov 2026); the id stays as it was
+        entries.append((title, f"{BASE_URL}{pre}onthisday.html#d-{md}", f"{BASE_URL}{pre}onthisday.html#{now.strftime('%Y-%m-%d')}", stamp, body))
+    ids = news_ids()
+    for k, (d, te, tc, se, sc, link) in enumerate(WN.NEWS):
+        nid, when = ids[k]
+        entries.append((tc if cy else te, BASE_URL + pre + link, f"{BASE_URL}{pre}whatsnew.html#{nid}", when, f"<p>{xesc(sc if cy else se)}</p>"))
     updated = max(x[3] for x in entries)
-    out = ['<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">',
-           "<title>History of Wales</title>", "<subtitle>New on the site, and this day in Welsh history</subtitle>",
-           f'<link href="{BASE_URL}"/>', f'<link rel="self" href="{BASE_URL}feed.xml"/>', f"<id>{BASE_URL}</id>", f"<updated>{updated}</updated>",
-           "<author><name>History of Wales</name></author>", f"<icon>{BASE_URL}icon-192.png</icon>"]
+    name = "feed-cy.xml" if cy else "feed.xml"
+    out = [f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{"cy" if cy else "en-GB"}">',
+           f"<title>{'Hanes Cymru' if cy else 'History of Wales'}</title>",
+           f"<subtitle>{'Newydd ar y wefan, a’r dydd hwn yn hanes Cymru' if cy else 'New on the site, and this day in Welsh history'}</subtitle>",
+           f'<link href="{BASE_URL}{pre}"/>', f'<link rel="self" href="{BASE_URL}{name}"/>', f"<id>{BASE_URL}{pre}</id>", f"<updated>{updated}</updated>",
+           f"<author><name>{'Hanes Cymru' if cy else 'History of Wales'}</name></author>", f"<icon>{BASE_URL}icon-192.png</icon>"]
     for t, link, i, when, body in entries:
         out.append(f'<entry><title>{xesc(t)}</title><link href="{xesc(link)}"/><id>{xesc(i)}</id><updated>{when}</updated><content type="html">{xesc(body)}</content></entry>')
     return "\n".join(out) + "\n</feed>\n"
@@ -664,14 +713,14 @@ def nav(active="", skip="#main", home=False):
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
               + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
-              f'<a class="tb" href="a-z.html" data-menu role="button" aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
-    # Menu on the phone bar is a link to the A to Z, so it still works when scripts do not run (audit, 23 Nov 2026); site.js opens the menu instead
+              f'<a class="tb" href="browse.html" data-menu role="button" aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
+    # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 read: your journey‖0 wedi’u darllen: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("read", "wedi’u darllen")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
-            f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
+            f'<a class="menu-btn" id="menu-btn" href="browse.html" role="button" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
             f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>' + tabbar)
 
@@ -5392,6 +5441,17 @@ def ssr_chart():
     return s + "</svg>"
 
 
+def census_table():
+    """The chart's figures as a table, folded under it, so every census year can be read or found (site check, 24 Nov 2026)."""
+    rows = "".join(f"<tr><th scope=row>{y}</th><td>{v}%</td></tr>" for y, v in D.CENSUS)
+    src = "https://www.gov.wales/welsh-language-wales-census-2021-html"
+    return (f'<details class="census-fig"><summary>{bi("View figures by census year", "Gweld y ffigurau fesul cyfrifiad")}</summary>'
+            f'<table><caption class="sr-only">{bi("Welsh speakers by census, Wales, people aged three and over", "Siaradwyr Cymraeg yn ôl y cyfrifiad, Cymru, pobl tair oed a hŷn")}</caption>'
+            f'<thead><tr><th scope=col>{bi("Census", "Cyfrifiad")}</th><th scope=col>{bi("Could speak Welsh", "Yn gallu siarad Cymraeg")}</th></tr></thead><tbody>{rows}</tbody></table>'
+            f'<p class="census-src">{bi("No census was taken in 1941. Figures from the census, 1891 to 2021 (Office for National Statistics);", "Ni chynhaliwyd cyfrifiad yn 1941. Ffigurau’r cyfrifiad, 1891 hyd 2021 (y Swyddfa Ystadegau Gwladol);")} '
+            f'<a href="{src}" target="_blank" rel="noopener">{bi("Welsh Government, Welsh language in Wales (Census 2021)", "Llywodraeth Cymru, y Gymraeg yng Nghymru (Cyfrifiad 2021)")} ↗</a></p></details>')
+
+
 def revival_chart():
     """The census chart again, larger, for the long read on the revival (src/welshrevival.py, '!! chart'): the same figures
     as the home page chart (D.CENSUS), with three moments of the fight back marked on the line."""
@@ -5753,7 +5813,7 @@ def fill(fragment, active="", skip="#main", home=False):
             .replace("__STORIES__", "".join(story_card(x, k == 0) for k, x in enumerate(home_stories())))
             .replace("__NSTORIES__", str(len(F.STORIES))).replace("__NPEOPLE__", str(len(D.PEOPLE))).replace("__NPLACES__", str(len(D.PLACES)))
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))
-            .replace("__TODAY__", ssr_today()).replace("__FACT__", ssr_fact()).replace("__FACTHREF__", ssr_fact_href()).replace("__TLTEASER__", ssr_tl_teaser()).replace("__CHART__", ssr_chart())
+            .replace("__TODAY__", ssr_today()).replace("__FACT__", ssr_fact()).replace("__FACTHREF__", ssr_fact_href()).replace("__TLTEASER__", ssr_tl_teaser()).replace("__CHART__", ssr_chart()).replace("__CENSUSTABLE__", census_table())
             .replace("__BOOKS__", ssr_books()).replace("__ONLINE__", ssr_online()).replace("__WORDS__", ssr_words())
             .replace("__PEOPLEHOME__", ssr_people(home_people())).replace("__PEOPLEALL__", ssr_people()).replace("__MAPTEASER__", ssr_map_teaser()).replace("__MAPCARDS__", map_link_cards()).replace("__STORIESMORE__", stories_more())
             .replace("__WALES__", geo["outline"]).replace("__GRAT__", ssr_grat()).replace("__PINS__", ssr_pins()).replace("__PLACECARD__", ssr_place_card())
@@ -6743,6 +6803,7 @@ def main():
         write(os.path.join(out, name), text)
     write(os.path.join(out, "onthisday.json"), json.dumps(otd_rows(), ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "feed.xml"), ROUTES.rewrite_text(feed_xml(otd_rows()), pages, BASE_URL))
+    write(os.path.join(out, "feed-cy.xml"), ROUTES.rewrite_text(feed_xml(otd_rows(), cy=True), pages, BASE_URL))
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
     write(os.path.join(out, "search.json"), json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
