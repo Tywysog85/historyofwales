@@ -188,7 +188,7 @@ def add(doc, cy=False):
             '<a href="picture-credits.html">Gweld pob llun ar y wefan a’i gydnabyddiaeth</a>') if cy else (
            'Each picture belongs to the person named and is used under the licence shown. '
            '<a href="picture-credits.html">See every picture on the site, with its credit</a>')
-    block = (f'<section class="tight pic-cr"><style>{CSS}</style><div class="wrap"><details><summary>{head} ({len(rows)})</summary>'
+    block = (f'<section class="tight pic-cr"><div class="wrap"><details><summary>{head} ({len(rows)})</summary>'
              f'<ul>{"".join(f"<li>{r}</li>" for r in rows)}</ul><p>{more}</p></details></div></section>\n')
     i = doc.rfind("</main>", 0, at)
     i = i if i >= 0 else at

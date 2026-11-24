@@ -207,7 +207,7 @@ def home_ld(base):
             {"@type": "WebPage", "@id": base + "#webpage", "url": base, "name": "History of Wales · Hanes Cymru",
              "isPartOf": {"@id": base + "#website"}, "about": {"@type": "Country", "name": "Wales", "alternateName": "Cymru",
                                                                "sameAs": "https://en.wikipedia.org/wiki/Wales"},
-             "inLanguage": ["en-GB", "cy"], "primaryImageOfPage": {"@type": "ImageObject", "url": base + "og.png"}, "license": LICENSE}]}
+             "inLanguage": ["en-GB", "cy"], "primaryImageOfPage": {"@type": "ImageObject", "url": base + "cards/index.jpg"}, "license": LICENSE}]}
 
 
 def _crumbs(base, path, main_html, title):
@@ -297,7 +297,17 @@ def page_ld(base, path, title, desc, og_type, ld, main_html, card=None, publishe
     return {"@context": "https://schema.org", "@graph": graph}
 
 
+def _no_echo(o):
+    """Drops an alternateName that only repeats the name (outside review, 24 Nov 2026)."""
+    if isinstance(o, dict):
+        return {k: _no_echo(v) for k, v in o.items() if not (k == "alternateName" and v == o.get("name"))}
+    if isinstance(o, list):
+        return [_no_echo(v) for v in o]
+    return o
+
+
 def ld_script(obj):
+    obj = _no_echo(obj)
     s = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return f'<script type="application/ld+json">{s}</script>'
 
@@ -314,6 +324,56 @@ def _fingerprint(doc):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:16]
 
 
+FP_VERSION = 2   # the third item of each seo-lastmod.json row; rows without it were made by _fingerprint above
+
+
+def _fingerprint2(doc):
+    """Only the words and the pictures a reader sees in <main>, so the date moves on only when they change
+    (outside review, 24 Nov 2026): not for a new class or layout, not for a heading put into Title Case
+    (src/titlecase.py), not for the picture-credit strip. Letter case and spacing are ignored."""
+    m = re.search(r"<main\b.*?</main>", doc, re.S) or re.search(r"<body\b.*?</body>", doc, re.S)
+    s = m.group(0) if m else doc
+    for pat in (r"<script\b.*?</script>", r"<style\b.*?</style>", r"<!--pi-->.*?<!--/pi-->",
+                r' <span class="new-tag">.*?</span></span>', r'<section class="tight pic-cr">.*?</section>',
+                r'<nav class="toc page-toc".*?</nav>'):   # the contents list only repeats the headings
+        s = re.sub(pat, "", s, flags=re.S)
+    pics = " ".join(re.sub(r"\?.*$", "", x) for x in re.findall(r'<img\b[^>]*?\ssrc="([^"]+)"', s))
+    words = re.sub(r"<[^>]+>", " ", s)
+    words = re.sub(r"\s+", " ", html.unescape(words)).strip().lower()
+    return hashlib.sha1((words + "\n" + pics).encode("utf-8")).hexdigest()[:16]
+
+
+_LOCAL_PREV = {}
+OLD_DOC_FIXES = []   # (now, before) pairs put back before the old fingerprint is taken, for markup changed in the same build
+
+
+def _no_toc(doc):
+    """The page as it was before the contents list (src/contents.py, 24 Nov 2026): no list, and no heading ids it added."""
+    m = re.search(r'<nav class="toc page-toc".*?</nav>', doc, re.S)
+    if not m:
+        return doc
+    for hid in re.findall(r'href="[^"#]*#([^"]+)"', m.group(0)):
+        doc = doc.replace(f'<h2 id="{hid}"', "<h2", 1)
+    return doc[:m.start()] + doc[m.end():]
+
+
+def _legacy_fingerprint(doc):
+    for now, before in OLD_DOC_FIXES:
+        doc = doc.replace(now, before)
+    return _fingerprint(_no_toc(doc))
+
+
+def remember_local(path):
+    """The last build's own seo-lastmod.json, read before the output folder is emptied: used when the live one can't be
+    read, so a failed download no longer dates every page today."""
+    global _LOCAL_PREV
+    try:
+        with open(path, encoding="utf-8") as fh:
+            _LOCAL_PREV = json.load(fh)
+    except Exception:
+        _LOCAL_PREV = {}
+
+
 def _previous(base):
     """The dates from the live site, so unchanged pages keep their old date."""
     if os.environ.get("SEO_OFFLINE"):
@@ -327,6 +387,9 @@ def _previous(base):
                 return json.loads(r.read().decode("utf-8"))
         except Exception:
             continue
+    if _LOCAL_PREV:
+        print("Could not read the live " + LASTMOD_FILE + ": using the last build's own copy")
+        return _LOCAL_PREV
     print("Could not read the live " + LASTMOD_FILE + ": every page is dated today")
     return {}
 
@@ -339,10 +402,14 @@ def sitemap(base, pages, skip=("404.html",)):
     for p, doc in pages.items():
         if p in skip or 'name="robots" content="noindex' in doc:
             continue
-        fp = _fingerprint(doc)
+        fp = _fingerprint2(doc)
         old = prev.get(p)
-        when = old[1] if old and old[0] == fp else today
-        marks[p] = [fp, when]
+        if old and len(old) > 2 and old[2] == FP_VERSION:
+            same = old[0] == fp
+        else:   # a row from before the words-only fingerprint: compared the old way, once
+            same = bool(old) and old[0] == _legacy_fingerprint(doc)
+        when = old[1] if old and same else today
+        marks[p] = [fp, when, FP_VERSION]
         imgs = []
         m = re.search(r"<main\b.*?</main>", doc, re.S)
         for tag in re.findall(r"<img\b[^>]*>", m.group(0) if m else doc):

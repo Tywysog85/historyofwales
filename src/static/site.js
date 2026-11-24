@@ -99,7 +99,7 @@
     $("#journey-n").textContent = n;
     chip.setAttribute("aria-label", n + T(" pages read: your journey", " tudalen wedi’u darllen: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
     chip.title = T("Pages you have read. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u darllen. Tapiwch i weld eich taith a’ch bathodynnau.");
-    $("#journey-ring").setAttribute("stroke-dasharray", Math.min(100, n / tot * 100).toFixed(1) + " 100");
+    $("#journey-ring").setAttribute("stroke-dasharray", (Math.min(1, n / tot) * 94.25).toFixed(1) + " 94.25");  // 94.25 = the ring's length (r 15); no pathLength (SVG 1.1)
   }
   var J = load();
   var track = d.body.getAttribute("data-track");
@@ -115,6 +115,8 @@
 
   /* ---------- menu ---------- */
   var mb = $("#menu-btn"), menu = $("#menu"), tbm = $(".tabbar [data-menu]");
+  /* Without scripts the Menu is a plain link to Browse; with them it becomes a button (outside review, 24 Nov 2026). */
+  if (menu) [mb, tbm].forEach(function (b) { if (b) { b.setAttribute("role", "button"); b.setAttribute("aria-expanded", "false"); } });
   /* While the menu is open, Tab stays among its links and the buttons that close it (outside review, 19 Nov 2026);
      closing it puts focus back on the button that opened it. */
   var opener = null;
