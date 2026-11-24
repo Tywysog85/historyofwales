@@ -150,6 +150,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Bare "south-east Wales" / "de-ddwyrain Cymru" gets the region in brackets: south-east (Gwent and Morgannwg), south-west (Dyfed; Dyfed and Morgannwg round Swansea), north-west (Gwynedd), north-east (Clwyd).
 - Sweep with a script: match the phrase, skip it if a region name is within 250 characters, and skip URLs, `t=` titles, book titles and official names (UNESCO "Tirwedd Llechi Gogledd-orllewin Cymru"). "The south-east" alone needs a hand-picked list (often Britain or a castle corner).
 
+## Move a whole section to a new address (24 Nov 2026)
+- Change the folder names in `SECTIONS` in `src/routes.py` (e.g. `"court": ("3d", "3d", "courts")`); every page and link follows.
+- Add 301s for the old folder in `redirects()` there: `/en/old` , `/en/old/` and `/en/old/* /en/new/:splat` (Cloudflare splat), same for Welsh.
+- Update `SITEMAP_GROUPS` in `src/seo.py`. Build once; check `_site/_redirects` and that the old folder is gone.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

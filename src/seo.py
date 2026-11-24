@@ -366,7 +366,7 @@ def _x(s):
 
 # Search Console shows how many pages of each sitemap are indexed, so the sitemap is split by kind of page
 # (people, places, events...): sitemap.xml is then an index that lists the smaller sitemaps.
-SITEMAP_GROUPS = [("people", ("en/people/", "cy/pobl/")), ("places", ("en/places/", "cy/lleoedd/", "en/courts/", "cy/llysoedd/")),
+SITEMAP_GROUPS = [("people", ("en/people/", "cy/pobl/")), ("places", ("en/places/", "cy/lleoedd/", "en/3d/", "cy/3d/")),
                   ("events", ("en/events/", "cy/digwyddiadau/")), ("towns", ("en/towns/", "cy/trefi/")),
                   ("long-reads", ("en/long-reads/", "cy/erthyglau/")),
                   ("legends", ("en/legends/", "cy/chwedlau/", "en/mabinogion/", "cy/mabinogion/"))]

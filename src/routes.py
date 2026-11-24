@@ -37,7 +37,7 @@ SECTIONS = {
     "era": ("ages", "oesoedd", None),
     "topic": ("topics", "pynciau", "topics"),
     "saints": ("saints", "seintiau", "saints"),
-    "court": ("courts", "llysoedd", "courts"),
+    "court": ("3d", "3d", "courts"),   # the princes' courts in 3D: /en/3d/, /cy/3d/ (Ifan, 24 Nov 2026; was /en/courts/, /cy/llysoedd/)
     "text": ("texts", "testunau", "texts"),
     "battle": ("battles", "brwydrau", None),
     "library": ("library", "llyfrgell", "library"),   # the old books in full (src/library.py): /en/library/, /en/library/mabinogion-pwyll   # the list stays at /en/battles (battles.html); each battle at /en/battles/<slug>
@@ -386,6 +386,10 @@ def redirects(names):
     # The Places and Kingdoms map moved from /en/map to /en/places/ (Ifan, 23 Nov 2026)
     if "map.html" in names:
         rules += ["/en/map /en/places/ 301"]   # /cy/map comes from the old Welsh name, above
+    # The princes' courts in 3D moved from /en/courts/ and /cy/llysoedd/ to /en/3d/ and /cy/3d/ (Ifan, 24 Nov 2026)
+    if "courts.html" in names:
+        rules += ["/en/courts /en/3d/ 301", "/en/courts/ /en/3d/ 301", "/en/courts/* /en/3d/:splat 301",
+                  "/cy/llysoedd /cy/3d/ 301", "/cy/llysoedd/ /cy/3d/ 301", "/cy/llysoedd/* /cy/3d/:splat 301"]
     # Library books taken off the site because they call the Welsh Celts (Ifan, 18 November 2026): their pages go to the
     # library's own page. Never add these books back (EDITORIAL.md, "Britons, not Celts").
     if "library.html" in names:
