@@ -42,7 +42,7 @@ EVENTS = [
      "Mae’r Rifleros del Chubut, 19 o ymsefydlwyr Cymreig gyda’r Llywodraethwr Luis Jorge Fontana ac ychydig eraill, yn marchogaeth tua’r gorllewin i’r Andes ac yn dod i lawr i ddyffryn gwyrdd llydan dan y mynyddoedd. Cwm Hyfryd yw enw’r Cymry arno; yno y tyf Trevelin.[[cite:wl-chubut-1902,wl-dwb-jde]]", 0, "", ""),
     ("industrial", 1886, 0, 0, "", "The railway to the valley, and Trelew", "Y rheilffordd i’r dyffryn, a Threlew",
      "Work begins on the railway Lewis Jones pressed for, from Porth Madryn to the Chubut valley. It opens three years later, and the town at the end of the line is named Trelew, Lewis’s town, in his honour.[[cite:g33-pcw-lewisjones]]",
-     "Dechreuir ar y rheilffordd y bu Lewis Jones yn pwyso amdani, o Borth Madryn i ddyffryn Camwy. Fe’i hagorir dair blynedd wedyn, ac enwir y dref ar ben y lein yn Drelew, tref Lewis, er anrhydedd iddo.[[cite:g33-pcw-lewisjones]]", 0, "", ""),
+     "Dechreuir ar y rheilffordd y bu Lewis Jones yn pwyso amdani, o Borth Madryn i ddyffryn Camwy. Fe’i hagorir dair blynedd wedyn, ac enwir y dref ar ben y lein yn Nhrelew, tref Lewis, er anrhydedd iddo.[[cite:g33-pcw-lewisjones]]", 0, "", ""),
     ("industrial", 1891, 0, 0, "", "Y Drafod", "Y Drafod",
      "Lewis Jones starts Y Drafod, the Welsh newspaper of Y Wladfa, printed in the colony on its own press. It long outlives him.[[cite:pi-ljp-dwb,g33-pcw-lewisjones]]",
      "Mae Lewis Jones yn cychwyn Y Drafod, papur newydd Cymraeg y Wladfa, a argraffwyd yn y Wladfa ar ei gwasg ei hun. Mae’n byw ymhell ar ei ôl.[[cite:pi-ljp-dwb,g33-pcw-lewisjones]]", 0, "", ""),

@@ -631,7 +631,7 @@ EVENTS2 = [
   "Mae Cymru’n curo Seland Newydd 35–28 yn Stadiwm Principality, eu buddugoliaeth gyntaf dros y Crysau Duon ers 1953.", 0, "stadiwm", "Wales_national_rugby_union_team"),
  ("ancient", -3000, 1, 0, "", "The henges of Llandygái", "Henebion Llandygái",
   "Near Bangor, people dig two great circular henges, places of gathering and ceremony.",
-  "Ger Bangor, mae pobl yn cloddio dwy heneb gron mawr, mannau i ymgynnull a chynnal defodau.", 0, "", "Llandygai"),
+  "Ger Bangor, mae pobl yn cloddio dwy heneb gron fawr, mannau i ymgynnull a chynnal defodau.", 0, "", "Llandygai"),
  ("ancient", -2000, 1, 0, "", "Bryn Cader Faner", "Bryn Cader Faner",
   "On a lonely ridge above Harlech, a ring of slanting stones is set around a burial cairn, like a crown of thorns.",
   "Ar grib unig uwchben Harlech, gosodir cylch o feini ar ogwydd o amgylch carnedd gladdu, fel coron ddrain.", 0, "", "Bryn_Cader_Faner"),

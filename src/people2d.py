@@ -310,7 +310,7 @@ PEOPLE = [
    first=("wales", "The first Welsh woman to win Olympic boxing gold, 2021", "Y fenyw gyntaf o Gymru i ennill aur bocsio Olympaidd, 2021", 2021)),
  P("colin-jones", "modern", "born 1959", "Colin Jones", "Colin Jones", "Jones the Punch", "Jones the Punch", "Colin_Jones_(boxer)", "sport",
    "Gorseinon welterweight, Britain’s youngest Olympic boxer in 1976, champion of Britain, the Commonwealth and Europe, who twice fought Milton McCrory for the world title in 1983 and later coached Wales.",
-   "Pwysau welter o Gorseinon, bocsiwr Olympaidd ieuengaf Prydain yn 1976, pencampwr Prydain, y Gymanwlad ac Ewrop, a ymladdodd Milton McCrory ddwywaith am deitl y byd yn 1983 ac a hyfforddodd Gymru wedyn.",
+   "Pwysau welter o Orseinon, bocsiwr Olympaidd ieuengaf Prydain yn 1976, pencampwr Prydain, y Gymanwlad ac Ewrop, a ymladdodd Milton McCrory ddwywaith am deitl y byd yn 1983 ac a hyfforddodd Gymru wedyn.",
    ["Colin Jones was born in Gorseinon in 1959, one of eight children of a miner, and boxed for Britain at the Montreal Olympics at seventeen. Under Eddie Thomas of Merthyr he became British, Commonwealth and European welterweight champion.",
     "In 1983 he drew with Milton McCrory for the world title in Reno and lost the rematch in Las Vegas on a split decision. He was BBC Wales Sports Personality of 1983, later Welsh national coach, and was made an MBE in 2020."],
    ["Ganed Colin Jones yng Ngorseinon yn 1959, yn un o wyth o blant glöwr, a bocsiodd dros Brydain yng Ngemau Olympaidd Montreal yn ddwy ar bymtheg. Dan Eddie Thomas o Ferthyr daeth yn bencampwr pwysau welter Prydain, y Gymanwlad ac Ewrop.",

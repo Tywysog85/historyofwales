@@ -133,7 +133,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - To measure gaps, serve `_site` over `python3 -m http.server` (file:// loses the CSS) and compare each box's `getBoundingClientRect()` top with the one above's bottom.
 
 ### Menu shows the section you are in (24 Nov 2026)
-- `src/menuon.py` runs over every page before the English/Welsh split and turns the Menu item red (`class=on`) for the page's section, its own link and its group heading. It works on old page names (`court-x.html`), so moves like /en/courts → /en/3d need no change.
+- `src/menuon.py` runs over every page before the English/Welsh split: it clears any old `class=on` marks, then turns red exactly one big-list item (the section) and one group link (the page, else its list page) plus that group heading. It works on old page names (`court-x.html`), so moves like /en/courts → /en/3d need no change.
 - New kind of page: add its name or prefix to `BIG` in `src/menuon.py` (longest prefix wins).
 
 ### Scheduled tasks on the PC: Ifan runs one line (23 Nov 2026)
@@ -181,3 +181,9 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - Bug: his viewer's "keep the camera over the land" check put camera AND aim point back to the last spot if either was off the land; the Harlech gatehouse aim point sits over a gap in the land, so Great gatehouse / Inner ward landed wherever the reader had last been (worst on phones, where the Castle view starts off the land).
 - Fix: `fix_stops()` in `tools/add_recon.py` (runs on every re-add; warns if it matches fewer than 3 places): only the camera is checked, never during a stop's flight, and only once the camera has been on the land. Ifan's model is untouched.
 - Test: serve a copy, expose camera with `window.__h={t,n}`, click each stop from every other stop and from a random view with Playwright (swiftshader); the end position must be identical. Change `V` in index.html when app.js changes (cache).
+
+### Cysill rounds run on the PC itself (24 November 2026)
+- Running in a session on the Mini-PC, no branch hand-off is needed: build the site at an older commit in a clone, extract both with `tools/cysill/ext.py` and keep only the new Welsh (`pick.py`, `round.py`), then `cyrun.py` over `rhan-NN.txt`. 8,322 sentences gave 1,756 flags in 11 minutes; `triage.py` cut them to ~740 to read; 45 real fixes.
+- Make fixes in a fresh clone with `git config core.autocrlf false` set *before* checkout (`git clone --no-checkout`, set it, then `git checkout`), or every file shows as changed; `sed -i 's/\r$//'` the files if it happens.
+- A source string can be split over two lines in `src/*.py` (`"…ei "\n "fod yn…"`), so an exact find-and-replace can miss it: search with Python across the joined text and fix those by hand.
+- New real slips: `yn lochesau`/`y lochesau` (plurals and `ll` after `yn` never mutate), `y mur Rufeinig` (mur is masculine), `eglwys blwyf`, `y ddysg`, `y ddarfodedigaeth`, `y teyrnasiad hwnnw`, `ei phonciau` (a quarry), `pedwar porth`/`pedwar aradr`, `un droedfedd`, `a fu fyw`, `â Pharaguay`, `yn Nhrelew`, `o Wersyllt`, `i Feuno`. Keep: newspaper `Y Drafod`, `Fforest y Ddena`, `liw nos`, English place names after `i`/`o` (`i Birmingham`).

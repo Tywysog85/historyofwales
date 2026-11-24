@@ -50,26 +50,35 @@ _A = re.compile(r'<a href="([^"]+)"( class=on aria-current=page)?')
 
 
 def mark(name, text):
-    """Turn on the Menu items for this page."""
+    """Turn on the Menu items for this page: one item in the big list (its section) and one link in the groups
+    (the page itself, or if it has no link of its own, its section's list page). Any older marks from nav(active=...)
+    are cleared first, so a page never shows two red links (24 Nov 2026: Browse showed Look it up too)."""
     if not isinstance(text, str) or not name.endswith(".html") or 'id="menu"' not in text:
         return text
-    on = {name}
-    big = big_for(name)
-    if big:
-        on.add(big)
-    lp = _list_page(name)
-    if lp:
-        on.add(lp)
     m = _MENU.search(text)
     if not m:
         return text
+    block = m.group(1).replace(" class=on aria-current=page", "").replace(" aria-current=page", "")
+    n = name[3:] if name.startswith("cy/") else name
+    big = big_for(name)
+    cut = block.find('<div class="menu-side">')
+    head, side = (block[:cut], block[cut:]) if cut >= 0 else (block, "")
+    links = {h for h, _ in _A.findall(side)}
+    own = n if n in links else _list_page(n) if _list_page(n) in links else None
+    done = []
 
-    def one(a):
-        h, has = a.group(1), a.group(2)
-        if has or h not in on:
+    def on_big(a):
+        h = a.group(1)
+        return f'<a href="{h}" class=on aria-current=page' if h in (n, big) else a.group(0)
+
+    def on_side(a):
+        h = a.group(1)
+        if h != own or done:
             return a.group(0)
+        done.append(h)
         return f'<a href="{h}" class=on aria-current=page'
-    block = _A.sub(one, m.group(1))
+    head = _A.sub(on_big, head)
+    side = _A.sub(on_side, side)
     # the phone bar's Ages and Timeline too
-    block = re.sub(r'<a class="tb" href="([^"]+)">', lambda a: f'<a class="tb" href="{a.group(1)}" aria-current=page>' if a.group(1) in on else a.group(0), block)
-    return text[:m.start()] + block + text[m.end():]
+    side = re.sub(r'<a class="tb" href="([^"]+)">', lambda a: f'<a class="tb" href="{a.group(1)}" aria-current=page>' if a.group(1) in (n, big) else a.group(0), side)
+    return text[:m.start()] + head + side + text[m.end():]

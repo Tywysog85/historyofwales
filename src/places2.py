@@ -105,7 +105,7 @@ MORE_PLACES = [
     "Abaty mynaich Tiron wrth aber afon Teifi, a godwyd ar hen eglwys Dogfael Sant. Cysgodd Gerallt Gymro yma yn 1188 yn westai i’r Arglwydd Rhys, a saif carreg Sagranus wrth ymyl yr adfeilion."),
  _p("brecon-cathedral", "Brecon Cathedral", "Eglwys Gadeiriol Aberhonddu", "medieval", 51.951, -3.393, "1093", "cross", "",
     "The priory church of St John, founded in 1093, which became Brecon’s parish church in 1537 and a cathedral in 1923. Its walled close of old monastic buildings is the only one of its kind in Wales.",
-    "Eglwys priordy Sant Ioan, a sefydlwyd yn 1093, a ddaeth yn eglwys plwyf Aberhonddu yn 1537 ac yn eglwys gadeiriol yn 1923. Ei chlos muriog o hen adeiladau mynachaidd yw’r unig un o’i fath yng Nghymru."),
+    "Eglwys priordy Sant Ioan, a sefydlwyd yn 1093, a ddaeth yn eglwys blwyf Aberhonddu yn 1537 ac yn eglwys gadeiriol yn 1923. Ei chlos muriog o hen adeiladau mynachaidd yw’r unig un o’i fath yng Nghymru."),
  _p("llangorse-crannog", "Llangorse Crannog", "Crannog Llan-gors", "kings", 51.933, -3.269, "c. AD 890", "crown", "",
     "A man-made island on Llyn Syfaddan, built in the 890s as the royal court of the kings of Brycheiniog: the only crannog known in Wales. A fine linen garment embroidered with silk was found in the silt around it.",
     "Ynys wneud ar Lyn Syfaddan, a godwyd yn yr 890au yn llys brenhinol i frenhinoedd Brycheiniog: yr unig grannog y gwyddys amdano yng Nghymru. Cafwyd dilledyn lliain main wedi’i frodio â sidan yn y silt o’i chwmpas."),
