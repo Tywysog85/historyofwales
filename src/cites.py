@@ -1081,6 +1081,8 @@ from hen_ogledd import CITES as _HENOGLEDD  # noqa: E402  (the Old North, src/he
 S.update(_HENOGLEDD)
 from wallace import CITES as _WALLACE  # noqa: E402  (William Wallace and the Britons, src/wallace.py)
 S.update(_WALLACE)
+from losttribes import CITES as _LOSTT  # noqa: E402  (the Cymry and the lost tribes, src/losttribes.py)
+S.update(_LOSTT)
 from druids import CITES as _DRUIDS  # noqa: E402  (the Druids, src/druids.py)
 S.update(_DRUIDS)
 from stones import CITES as _STONES  # noqa: E402  (the standing stones of Wales, src/stones.py)

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "The Cymry and the lost tribes of Israel", "Y Cymry a llwythau coll Israel",
+     "A new long read on a famous old belief about Welsh beginnings: the Black Obelisk and the house of Omri, the Cimmerians, Gomer son of Japheth in Theophilus Evans’s Drych y Prif Oesoedd, Charles Edwards’s Welsh and Hebrew words side by side, and what the name Cymry means.",
+     "Erthygl newydd am hen gred enwog am ddechreuadau’r Cymry: yr Obelisg Du a thŷ Omri, y Cimeriaid, Gomer fab Jaffeth yn Nrych y Prif Oesoedd Theophilus Evans, geiriau Cymraeg a Hebraeg Charles Edwards ochr yn ochr, a beth yw ystyr yr enw Cymry.",
+     "story-lost-tribes.html"),
     ("2026-11-24", "William Wallace and the Britons: the Scottish hero called “the Welshman”", "William Wallace a’r Brythoniaid: arwr yr Alban a elwid “y Cymro”",
      "A new long read: the hero of Stirling Bridge signed himself Willelmus Wallensis, William the Welshman. The Britons of Strathclyde who spoke the sister tongue of Welsh, the family that may have come north from Oswestry, the seal that names his father, and the king who fought Wales and Scotland alike.",
      "Erthygl newydd: llofnododd arwr Pont Stirling ei hun yn Willelmus Wallensis, Gwilym y Cymro. Brythoniaid Ystrad Clud a siaradai chwaer-iaith y Gymraeg, y teulu a allai fod wedi dod i’r gogledd o Groesoswallt, y sêl sy’n enwi ei dad, a’r brenin a ymladdodd yn erbyn Cymru a’r Alban fel ei gilydd.",

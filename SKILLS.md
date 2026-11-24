@@ -167,3 +167,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Tall pictures without black side bars (24 Nov 2026)
 - Article pictures use `width: auto; max-width: 100%; height: auto; max-height: …; margin: 0 auto` so a tall photo keeps its own shape, centred. Never `width: 100%` + `object-fit: contain` + dark background: that draws black bars beside tall photos.
 - When the Commons API answers 429 from the cloud, read it through the built-in browser on Ifan's PC (`api.php?action=query&list=categorymembers…`); `Special:FilePath` downloads and `tools/fetch_photos.py` still work from the cloud.
+
+### Old books for a long read straight from archive.org (24 Nov 2026)
+- `https://archive.org/advancedsearch.php?q=title%3A(...)&fl[]=identifier&output=json` finds the scan; `/download/<id>/<id>_djvu.txt` gives its text from the cloud. Even rough EEBO scans (Charles Edwards, 1675) are readable enough to quote word pairs. Check every quoted line there before writing (src/losttribes.py).
+- Commons `Special:FilePath/<file>` and `index.php?title=File:<file>&action=raw` (author and licence) still answer when the API gives 429.

@@ -707,6 +707,10 @@ EVENTS = sorted(EVENTS + _PTE, key=lambda ev: ev[1])
 from wallace import EVENTS as _WLE
 EVENTS = sorted(EVENTS + _WLE, key=lambda ev: ev[1])
 
+# ---------- The Cymry and the lost tribes of Israel (src/losttribes.py) ----------
+from losttribes import EVENTS as _LTE
+EVENTS = sorted(EVENTS + _LTE, key=lambda ev: ev[1])
+
 # ---------- The Aberfan disaster, 1966 (src/aberfan.py) ----------
 from aberfan import EVENTS as _AFE
 EVENTS = sorted(EVENTS + _AFE, key=lambda ev: ev[1])

@@ -760,6 +760,9 @@ EXTRA.update({k: v for k, v in _TP.EXTRA.items() if k not in EXTRA})
 # The Juvencus manuscript itself, for its book page and its card (Ifan, 16 November 2026)
 EXTRA["Wallace Monument, Stirling, Scotland-LCCN2002695056.jpg"] = ("Detroit Publishing Company, Library of Congress", "Public domain", _PD,
     "The Wallace Monument above Stirling, a photochrom of about 1890 to 1900", "Cofeb Wallace uwchben Stirling, ffotocrom tua 1890 i 1900")
+import losttribes as _LTP  # noqa: E402
+EXTRA[_LTP.TOP] = _LTP.TOP_CREDIT
+PAGE["story-lost-tribes.html"] = "c:" + _LTP.TOP + "@50% 40%"
 EXTRA["Juvencus cryptogram.jpg"] = ("Cambridge University Library, MS Ff.4.42", "Public domain", _PD,
     "A page of the Juvencus manuscript, with the cryptogram of Bishop Cyfeilliog, 9th century",
     "Tudalen o lawysgrif Juvencus, gyda chryptogram yr Esgob Cyfeilliog, y nawfed ganrif")
