@@ -440,9 +440,14 @@ def sitemap(base, pages, skip=("404.html",)):
                     imgs.append(u)
         loc = base + re.sub(r"(^|/)index\.html$", r"\1", p)   # the home pages are / and /cy/, as their canonical says
         img_xml = "".join(f"<image:image><image:loc>{_x(u)}</image:loc></image:image>" for u in imgs[:30])
-        rows.append(f"  <url><loc>{_x(loc)}</loc><lastmod>{when}</lastmod>{img_xml}</url>\n")
+        # The page's English/Cymraeg twins, also in the sitemap: a second hreflang signal, so Google shows English
+        # searchers the English page and Welsh searchers the Cymraeg one (24 Nov 2026).
+        alt_xml = "".join(f'<xhtml:link rel="alternate" hreflang="{lang}" href="{href}"/>' for lang, href in
+                          re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', doc))
+        rows.append(f"  <url><loc>{_x(loc)}</loc><lastmod>{when}</lastmod>{alt_xml}{img_xml}</url>\n")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "".join(rows) + "</urlset>\n")
+           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+           + "".join(rows) + "</urlset>\n")
     return xml, marks
 
 
