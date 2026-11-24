@@ -154,7 +154,7 @@ a.chip { text-decoration: none; color: inherit }
 
 /* pictures inside a long read ("!! key" in the text, src/welshnot.py) */
 .prose figure.lr-fig { margin: 1.8rem 0 }
-.prose figure.lr-fig img { display: block; width: 100%; height: auto; max-height: 30rem; aspect-ratio: auto; object-fit: contain; background: #0d1018; border-radius: 10px }
+.prose figure.lr-fig img { display: block; width: auto; max-width: 100%; height: auto; max-height: 30rem; aspect-ratio: auto; margin: 0 auto; border-radius: 10px }
 .prose figure.lr-fig figcaption { margin-top: .55rem; line-height: 1.45 }
 
 /* kingdoms map: the "Move through time" slider. --th is the thumb size; --f (0 to 1) is set by app.js.
