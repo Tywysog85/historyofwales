@@ -1476,6 +1476,11 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .begin .begin-card i { top: 50%; translate: 0 -50% }
 @media (max-width: 640px) { .begin-pills { flex-direction: column; align-items: flex-start } .begin .pill { font-size: 1.05rem } }
 @media (prefers-reduced-motion: reduce) { .begin .pill, .begin .pill i { transition: none } }
+/* one equal gap between every stacked part of the home "ways in" (Ifan, 24 Nov 2026): both pills, the search box and the cards, phone and computer */
+.begin { --begin-gap: .75rem }
+.begin .begin-pills { gap: var(--begin-gap); margin-bottom: var(--begin-gap) }
+.begin .sfield { margin: 0 0 var(--begin-gap) }
+.begin .begin-row { gap: var(--begin-gap) }
 /* the intro sits straight on the picture, with no dark box behind it (Ifan, 23 Nov 2026); a soft shadow round the letters keeps it easy to read */
 .hero .sub p.intro { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; box-shadow: none; padding-inline: 0;
   text-shadow: 0 1px 2px rgba(5,7,12,.95), 0 0 12px rgba(5,7,12,.85), 0 0 28px rgba(5,7,12,.7) }
