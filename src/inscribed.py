@@ -13,6 +13,7 @@
 # "Celts" (the CISP project's own name is given as published).
 
 import html as _html
+import json
 import os
 import re
 from urllib.parse import quote as _q
@@ -22,6 +23,7 @@ from inscribed_cy import P as _CY
 
 MIRROR = "https://linkedopenogham.github.io/cisp-recovery/cisp/database/"
 COMMONS = "https://commons.wikimedia.org/wiki/"
+_LOCAL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_files.json"), encoding="utf-8"))
 
 COUNTIES = [  # north to south; (CISP name, English, Welsh)
     ("Anglesey", "Anglesey (Môn)", "Môn"),
@@ -175,7 +177,9 @@ def figs(bi, e):
             if r["commons_file"]:
                 f = r["commons_file"]
                 w = min(500, int(r["width"] or 500))
-                src = f"{COMMONS}Special:FilePath/{_q(f, safe='')}?width={w}"
+                loc = _LOCAL.get(f) or _LOCAL.get(f.replace(" ", "_")) or _LOCAL.get(f.replace("_", " "))
+                # our own copy (src/photo_files.json, tools/fetch_photos.py): no pictures loaded from Wikimedia (fourth site check)
+                src = f"photos/{loc[0]}-s.webp" if loc else f"{COMMONS}Special:FilePath/{_q(f, safe='')}?width={w}"
                 note = r["match_note"]
                 kind = ("", "")
                 if "illustration" in note or "drawing" in note or "engraving" in note:

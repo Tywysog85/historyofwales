@@ -296,6 +296,7 @@ PAGE = {
     "court-dinefwr.html": "g:place-dinefwr",
     "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",
+    "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
     "story-mabinogi.html": "g:trea-red-book",
     # the Mabinogi tale guides (src/mabinogi_tales.py)
     "mabinogi-pwyll.html": "c:Narberth castle pembrokeshire.jpg@50% 55%",

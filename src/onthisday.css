@@ -21,7 +21,7 @@
 .otd-wd .n { font: 400 1.25rem/1.1 var(--f-display); color: var(--ink) }
 .otd-wd i { display: flex; gap: 2px; height: 4px }
 .otd-wd i b { width: 4px; height: 4px; border-radius: 50%; background: var(--gold) }
-.otd-wd:not(.has) .n { opacity: .45 }
+.otd-wd:not(.has) .n { opacity: .6 }
 .otd-wd:hover { background: rgba(255,255,255,.07) }
 .otd-wd.is-today { border-color: rgba(226,69,61,.55) }
 .otd-wd.on { background: var(--ink); color: var(--night); border-color: var(--ink) }
@@ -61,8 +61,8 @@
 .otd-list .when { display: grid; gap: .15rem; align-content: start; margin: 0 }
 .otd-list .when .y { font-family: var(--f-display); font-size: 1.6rem; line-height: 1; color: var(--c) }
 .otd-list .when .k { font: 600 .75rem var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
-.otd-list h4 a { color: inherit; text-decoration: none; padding-block: 3px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .3s }
-.otd-list h4 a:hover { background-size: 100% 1px }
+.otd-list h4 a, .otd-list h3 a { color: inherit; text-decoration: none; padding-block: 3px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .3s }
+.otd-list h4 a:hover, .otd-list h3 a:hover { background-size: 100% 1px }
 
 .otd-jump { padding-block: 1rem 0 !important }
 .otd-chips { display: flex; flex-wrap: wrap; gap: .4rem; padding-bottom: 2px }
@@ -82,7 +82,7 @@ html.cy .otd-day.is-today h3::after { content: "Heddiw" }
 .otd-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem }
 .otd-list li { display: grid; grid-template-columns: 4.4rem minmax(0,1fr); gap: .8rem; align-items: baseline }
 .otd-list li + li { border-top: 1px solid var(--line); padding-top: .9rem }
-.otd-list h4 { font: 700 1rem/1.3 var(--f-body); margin: 0 0 .2rem }
+.otd-list h4, .otd-list h3 { font: 700 1rem/1.3 var(--f-body); margin: 0 0 .2rem }
 .otd-list li p { color: var(--muted); font-size: .92rem; margin: 0 }
 /* the long Llanfair… place name in "Did you know?" must wrap instead of running off the card */
 .b-fact .fact { overflow-wrap: anywhere }
