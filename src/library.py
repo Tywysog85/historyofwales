@@ -1061,7 +1061,7 @@ def chapter_page(b, k):
     c = b["chapters"][k]
     hero, section = g["hero"], g["section"]
     cym, eng = c.get("welsh", []), c.get("english", [])
-    lab_cy = c.get("labCy") or b.get("labCy") or ("The Welsh", "Y Gymraeg")
+    lab_cy = c.get("labCy") or b.get("labCy") or ("Cymraeg", "Y Gymraeg")
     lab_en = c.get("labEn") or b.get("labEn") or ("The English of " + b.get("translator", "Lady Charlotte Guest"), "Saesneg " + b.get("translatorCy", "yr Arglwyddes Charlotte Guest"))
     cols = ""
     if cym:
