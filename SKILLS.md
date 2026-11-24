@@ -139,12 +139,12 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - A browser that was allowed once does not ask again, and a PC with Windows Location off answers with a rough guess from the internet connection (Ifan got Chepstow). So: a fix rougher than 3 km, or one outside Wales, fails with a plain "type your town" message; never start from a guessed town.
 - Test with Playwright: `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`, click the button, read the message.
 
-## Older entries
-
-Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
 ### Browser titles check (24 November 2026)
 - A tab shows only a title's first words, so the part that tells pages apart comes first. Library chapters: `ch_title()` in `src/library.py` puts the chapter before the book ("Robin Ddu Ddewin · Cymru Fu · History of Wales"), in both languages.
 - English `<title>`, `og:title` and `twitter:title` get Title Case like the h1 (`src/titlecase.py`, not Library books). Welsh pages never get an English title in brackets: repeats get the year in Welsh or a kind word (`_unique_titles` in `src/welshpages.py`).
 - `seo.tidy_title` never cuts inside brackets or quotes. `src/titlecheck.py` runs at the end of the build and warns on missing, repeated or half-cut titles; fix those in `TITLES` / `TITLES_CY` (`src/seo.py`) or `src/seo_gsc.py`.
 - To list every title after a build: walk `_site`, read `<title>` and `<h1>`, group by language, count repeats.
+
+## Older entries
+
+Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
