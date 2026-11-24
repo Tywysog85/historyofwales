@@ -956,6 +956,17 @@ COURTS = [
 ]
 
 BY_ID = {c["id"]: c for c in COURTS}
+CASTLE_IDS = ("dolwyddelan", "dinefwr")  # stone castles: shown with the castles in 3D on courts.html (Ifan, 24 Nov 2026)
+MOUND_IDS = ("sycharth", "glyndyfrdwy")   # Owain Glyndŵr's courts on a motte mound: their own group "Courts on a Mound" (Ifan, 24 Nov 2026)
+
+
+GROUP_MORE = {"castle": ("More castles in 3D", "Rhagor o gestyll mewn 3D"), "mound": ("More courts on a mound in 3D", "Rhagor o lysoedd ar domen mewn 3D"),
+              "court": ("More courts in 3D", "Rhagor o lysoedd mewn 3D")}
+
+
+def group(cid):
+    """'castle', 'mound' or 'court': which group of Wales in 3D (courts.html) a tour belongs to."""
+    return "castle" if cid in CASTLE_IDS else "mound" if cid in MOUND_IDS else "court"
 
 UI = dict(
     drag=("Drag to look all round you", "Llusgwch i edrych o’ch cwmpas"),
@@ -1002,9 +1013,11 @@ def setup(build_globals):
     g.update(build_globals)
 
 
-def games():
-    """Rows for TOURS in build.py (courts.html, under Map), one per court."""
-    return [(f"court-{c['id']}.html", "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in COURTS]
+def games(grp=None):
+    """Rows for TOURS in build.py (courts.html, under Map), one per court. grp="castle", "mound" or "court" gives only
+    that group (see group()), None all of them."""
+    return [(f"court-{c['id']}.html", "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in COURTS
+            if grp is None or group(c["id"]) == grp]
 
 
 def _src_name(k, cy):
@@ -1061,19 +1074,28 @@ def page(c):
         f'<li><a href="{e(S[k]["url"])}" target="_blank" rel="noopener"><cite>{e(S[k]["t"])}</cite> ↗</a>, {bi(*S[k]["by"])}. {bi(*S[k]["note"])}</li>' if S[k].get("url")
         else f'<li><cite>{e(S[k]["t"])}</cite>, {bi(*S[k]["by"])}. {bi(*S[k]["note"])}</li>' for k in keys if k in S)
     more = '<p class="more-row">' + " ".join(f'<a class="btn" href="{h}">{bi(a, b)} →</a>' for h, a, b in c["more"]) + "</p>"
-    others = [o for o in COURTS if o["id"] != cid]
-    other = ('<p class="more-row">' + f'<a class="btn" href="llys-rhosyr.html">{bi("Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D")} →</a> '
-             + " ".join(f'<a class="btn" href="court-{o["id"]}.html">{bi(o["card"][0], o["card"][1])} →</a>' for o in others) + "</p>")
-    k = COURTS.index(c)   # the courts in order, one after another (outside review, 24 Nov 2026)
-    pv, nx = COURTS[k - 1], COURTS[(k + 1) % len(COURTS)]
-    pager = (f'<div class="pager"><a class="btn" href="court-{pv["id"]}.html">← {bi(pv["card"][0], pv["card"][1])}</a>'
-             f'<a class="btn solid" href="court-{nx["id"]}.html">{bi(nx["card"][0], nx["card"][1])} →</a></div>')
+    # Each tour sits in its group: castles (with Harlech), courts on a mound, or the princes' courts (Ifan, 24 Nov 2026)
+    grp = group(cid)
+    mine = [(f"court-{o['id']}.html", o["card"][0], o["card"][1]) for o in COURTS if group(o["id"]) == grp]
+    if grp == "castle":
+        R3D = g.get("R3D")
+        chain = ([(f"court-{r['id']}.html", r["title"][0].split(" in about")[0] + " in 3D", r["title"][1].split(" tua")[0] + " mewn 3D") for r in R3D.ready()] if R3D else []) + mine
+    elif grp == "court":
+        chain = [("llys-rhosyr.html", "Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D")] + mine
+    else:
+        chain = mine
+    here = f"court-{cid}.html"
+    other = '<p class="more-row">' + " ".join(f'<a class="btn" href="{h}">{bi(a, b)} →</a>' for h, a, b in chain if h != here) + "</p>"
+    k = [h for h, a, b in chain].index(here)   # the courts (or the castles) in order, one after another (outside review, 24 Nov 2026)
+    pv, nx = chain[k - 1], chain[(k + 1) % len(chain)]
+    pager = (f'<div class="pager"><a class="btn" href="{pv[0]}">← {bi(pv[1], pv[2])}</a>'
+             f'<a class="btn solid" href="{nx[0]}">{bi(nx[1], nx[2])} →</a></div>')
     n = len(c["stops"])
     main = (top + f'<section class="game-sec"><div class="wrap">{stage}</div></section>'
             + section(f'<ol class="ll-stops">{words}</ol>{more}', f"The {n} stops", f"Y {n} arhosfan")
             + section(f'<ul class="ct-known">{known}</ul>', "What is known, and what I have imagined", "Yr hyn sy’n hysbys, a’r hyn a ddychmygais")
             + section(f'<ol class="ct-srcs">{srcs}</ol>', "How we know", "Sut y gwyddom")
-            + section(other, "More courts in 3D", "Rhagor o lysoedd mewn 3D")
+            + section(other, *GROUP_MORE[grp])
             + section(pager))
     data = dict(name=list(c["name"]),
                 stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), pv=_pano_v(cid, s["id"]), t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
