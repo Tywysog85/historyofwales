@@ -199,3 +199,10 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - `src/jsmin.py`: comments and spaces out of every script under 300 KB (line breaks kept, so nothing changes). Proved safe by `esbuild --minify` giving the same output for the old and new file.
 - `src/contents.py`: any page with 4+ of its own `<h2>` sections gets an "On this page / Ar y dudalen hon" box (long-read look), after the Welsh split.
 - `src/a11y.css` (loaded last): 44 px tap targets on phones; `:root :is(...)` so it beats page rules. The Cymru heading's letters are `aria-hidden`, one hidden line names it.
+
+### Truer "Last updated" dates, folded events, triad links (24 Nov 2026)
+- `src/seo.py` `_fingerprint2`: the date moves on only when the words (case ignored) or pictures in `<main>` change, not for markup, Title Case or the credits strip. Rows carry a third item `2`; older rows are compared the old way once (`OLD_DOC_FIXES` puts back markup changed in the same build).
+- If the live `seo-lastmod.json` can't be read, the build uses the last `_site` copy (`remember_local`) instead of dating every page today. Keep the file public: the build reads it.
+- Y Wladfa dates have no page of their own: `FOLD_AT` in `src/overseas.py` sends each to its heading's id on the story (`EP.href`, `D.EVA` in app.js).
+- Search items can carry `#id` (triads: `triads.html#tri-N`). Welsh dates: `date_cy` now turns "the 11th century" into "yr 11eg ganrif" (yr before 8 and 11).
+- `http://www.` 404 is a Cloudflare setting (Always Use HTTPS / redirect rule), not the repo.

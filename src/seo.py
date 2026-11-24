@@ -207,7 +207,7 @@ def home_ld(base):
             {"@type": "WebPage", "@id": base + "#webpage", "url": base, "name": "History of Wales · Hanes Cymru",
              "isPartOf": {"@id": base + "#website"}, "about": {"@type": "Country", "name": "Wales", "alternateName": "Cymru",
                                                                "sameAs": "https://en.wikipedia.org/wiki/Wales"},
-             "inLanguage": ["en-GB", "cy"], "primaryImageOfPage": {"@type": "ImageObject", "url": base + "og.png"}, "license": LICENSE}]}
+             "inLanguage": ["en-GB", "cy"], "primaryImageOfPage": {"@type": "ImageObject", "url": base + "cards/index.jpg"}, "license": LICENSE}]}
 
 
 def _crumbs(base, path, main_html, title):
@@ -297,7 +297,17 @@ def page_ld(base, path, title, desc, og_type, ld, main_html, card=None, publishe
     return {"@context": "https://schema.org", "@graph": graph}
 
 
+def _no_echo(o):
+    """Drops an alternateName that only repeats the name (outside review, 24 Nov 2026)."""
+    if isinstance(o, dict):
+        return {k: _no_echo(v) for k, v in o.items() if not (k == "alternateName" and v == o.get("name"))}
+    if isinstance(o, list):
+        return [_no_echo(v) for v in o]
+    return o
+
+
 def ld_script(obj):
+    obj = _no_echo(obj)
     s = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return f'<script type="application/ld+json">{s}</script>'
 
@@ -324,7 +334,8 @@ def _fingerprint2(doc):
     m = re.search(r"<main\b.*?</main>", doc, re.S) or re.search(r"<body\b.*?</body>", doc, re.S)
     s = m.group(0) if m else doc
     for pat in (r"<script\b.*?</script>", r"<style\b.*?</style>", r"<!--pi-->.*?<!--/pi-->",
-                r' <span class="new-tag">.*?</span></span>', r'<section class="tight pic-cr">.*?</section>'):
+                r' <span class="new-tag">.*?</span></span>', r'<section class="tight pic-cr">.*?</section>',
+                r'<nav class="toc page-toc".*?</nav>'):   # the contents list only repeats the headings
         s = re.sub(pat, "", s, flags=re.S)
     pics = " ".join(re.sub(r"\?.*$", "", x) for x in re.findall(r'<img\b[^>]*?\ssrc="([^"]+)"', s))
     words = re.sub(r"<[^>]+>", " ", s)
@@ -336,10 +347,20 @@ _LOCAL_PREV = {}
 OLD_DOC_FIXES = []   # (now, before) pairs put back before the old fingerprint is taken, for markup changed in the same build
 
 
+def _no_toc(doc):
+    """The page as it was before the contents list (src/contents.py, 24 Nov 2026): no list, and no heading ids it added."""
+    m = re.search(r'<nav class="toc page-toc".*?</nav>', doc, re.S)
+    if not m:
+        return doc
+    for hid in re.findall(r'href="[^"#]*#([^"]+)"', m.group(0)):
+        doc = doc.replace(f'<h2 id="{hid}"', "<h2", 1)
+    return doc[:m.start()] + doc[m.end():]
+
+
 def _legacy_fingerprint(doc):
     for now, before in OLD_DOC_FIXES:
         doc = doc.replace(now, before)
-    return _fingerprint(doc)
+    return _fingerprint(_no_toc(doc))
 
 
 def remember_local(path):
