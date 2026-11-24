@@ -312,3 +312,17 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Phone screenshots need a local server (23 Nov 2026): lines 1924–1926
 - Sweeping archive.org for Library books (23 November 2026): lines 1928–1931
 - Old books from the Bavarian State Library's own OCR (Peter Roberts 1803, 23 November 2026): lines 1933–1935
+
+**Moved from New skills (24 November 2026)**
+
+- Bringing long reads to ten minutes with helpers (23 November 2026): lines 1937–1941
+- Dictionary of Welsh Biography and Coflein texts from the PC (23 November 2026): lines 1943–1946
+- The five-minute floor: one top-up file per helper (23 November 2026): lines 1948–1950
+- Checking every kind of page on phones (23 November 2026): lines 1952–1954
+- Mending scan slips in library poems by asking other scans (23 November 2026): lines 1956–1960
+- A chart page drawn from data already on the site (Who ruled Wales when?, 23 November 2026): lines 1962–1966
+- Poems from a modern (copyright) edition, with permission (23 November 2026): lines 1968–1972
+- Filter buttons that visibly do something (timeline subjects, 23 November 2026): lines 1974–1977
+- Outside audit fixes (23 November 2026): lines 1979–1986
+- Second site check fixes (23 November 2026): lines 1988–1992
+- The Myvyrian Archaiology (1870) in the library (23 November 2026): lines 1994–1998

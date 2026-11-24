@@ -15,7 +15,7 @@ Ifan's one list of everything still to do or add to the site (made 23 November 2
 
 - Every page to at least 5 minutes, reading like a book (146 done, about 1,520 to go, plus the old texts). About 3 to 4% of the week a day.
 - Famous old poems pages (38 of about 70 done), each morning, one helper.
-- Automatic on Ifan's PC: publish every 2 hours (even hours, x:15), 9:30 AM live-site check, picture fetcher every 20 minutes, 6 PM tidy (PC and cloud notes). Monday 7 AM weekly email, Monday 10 AM broken-link check.
+- Automatic on Ifan's PC: publish every 2 hours on the hour (midnight, 2 AM, 4 AM …), 9:30 AM live-site check, picture fetcher every 20 minutes, 6 PM tidy (PC and cloud notes). Monday 7 AM weekly email, Monday 10 AM broken-link check.
 
 ## 3. Booked in, by date
 

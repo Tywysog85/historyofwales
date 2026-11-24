@@ -4,13 +4,31 @@ How things are done on History of Wales. Start with `CLAUDE.md`. This file has t
 
 **Using this file:** read the part you need, not the whole thing. For anything in the index, read only those lines of the archive (`sed -n 26,34p notes/skills-archive.md`). Never read the whole archive.
 
-**Adding to it (standing rule):** every new skill or technique gets a short entry under "New skills" below: a heading with the date, then at most 6 lines saying what and how, plus any gotcha. If a new entry replaces an older note, change the older note here or say in the new entry which archive entry is out of date. When this file goes over about 20 KB, move the oldest "New skills" entries word for word to the end of the archive and add them to the index.
+**Adding to it (standing rule, Ifan 10 and 24 Nov 2026): always, in every thread,** every new skill or technique gets a short entry under "New skills" below: a heading with the date, then at most 6 lines saying what and how, plus any gotcha. If a new entry replaces an older note, change the older note here or say in the new entry which archive entry is out of date. When this file goes over about 20 KB, move the oldest "New skills" entries word for word to the end of the archive and add them to the index.
+
+## Every skill by topic (where to find it)
+
+One line per topic: **here** means a section of this file; anything else is an archive entry name (find its lines in `notes/skills-index.md`).
+
+- **Domain, DNS, email address:** DNS at Cloudflare, 123-reg is only the registrar (here, Publishing); "Custom domain", "Email address" (ImprovMX in, Brevo out, one SPF line).
+- **Publishing:** the PC publishes `main` every 2 h on the hour; publish at once with `schtasks /run`; IndexNow; stuck "git pull refused" (here, Publishing). Older: "Cloudflare Pages", "Publishing without GitHub Actions", "GitHub Pages via GitHub Actions", "Moving to a new repository".
+- **The Mini-PC:** PC copy and its 6 PM update (here); jobs pushed from the cloud with `tools/pc_jobs.json` (here); scheduled tasks need a PowerShell line from Ifan (here, New skills); Remote Control for git and long runs; reading blocked sites through its built-in browser ("Reading blocked sources through the PC's built-in browser").
+- **GitHub Actions and emails:** Actions off since 18 Nov; manual workflows only; `tools/tell_ifan.sh` for one issue on a real failure (here).
+- **Readers and Google:** GoatCounter and Search Console numbers through PC jobs, weekly Monday report (here, New skills); "Google Search Console", "Showing up in Google and Bing", "Google titles and descriptions", "Google Search Console warnings", "Checking page-not-found errors".
+- **Addresses and the Menu:** `src/routes.py`, 301s, findable pages, moving a section, the Menu groups, the red "you are here" item (here); "Old addresses forward to the new ones".
+- **Building and checking:** `CARDS=0 python3 build.py`, Windows-safe code (here); five-minute build check ("Five-minute build check"); release check ("The release check"); phone screenshots through a local server ("Phone screenshots need a local server"); repeated wording, Cysill, LanguageTool (archive).
+- **Writing pages:** the checklist (here); long reads, person, event, place, battle, saint and castle pages, five- and ten-minute top-ups (archive, "Moved from New skills"); sources beside claims ("Sources beside the claims"); no Wikipedia.
+- **Pictures:** Commons, Geograph, old-book engravings, museum photos (here); tall pictures without black bars (here); "Photos from Wikimedia Commons", "Sharp pictures", "Copyright check and picture credits on every page".
+- **Library and old books:** archive.org text and hOCR, two-scan votes, EEBO-TCP, Bavarian State Library OCR (archive, "The library…" and the book entries).
+- **3D:** princes' courts in three.js and Blender, 360° pictures, stop pictures with `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's own models with `tools/add_recon.py` ("Ifan's 3D reconstructions"); the home dragon and mountains (archive, "The opening screen").
+- **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week.
+- **Working with Ifan:** plain words, click-by-click steps, at most 3 helpers, one branch and PR per job, go live at once ("How Ifan works…", `CLAUDE.md`).
 
 ---
 
 ## Publishing (as of 18 November 2026)
 
-- **Ifan's Mini-PC publishes the live site** to Cloudflare Pages (project `historyofwales`) every 2 hours from 00:15 UK when `main` changed, and always after midnight: scheduled task "History of Wales publish" (`_work\publish\publish.ps1` in the PC copy, log `publish.log` beside it). GitHub Actions is off and GitHub won't let Cloudflare connect (account flagged, 18 Nov 2026). **Merged work goes live within about 2 hours.** To publish at once: Remote Control on the PC, `schtasks /run /tn "History of Wales publish"`. 20,000 files per deploy (about 15,900 now). Archive: "Publishing without GitHub Actions", "Cloudflare Pages".
+- **Ifan's Mini-PC publishes the live site** to Cloudflare Pages (project `historyofwales`) every 2 hours on the hour from midnight UK (00:00, 02:00, 04:00 …; was x:15 until 23 Nov 2026) when `main` changed, and always after midnight: scheduled task "History of Wales publish" (`_work\publish\publish.ps1` in the PC copy, log `publish.log` beside it). GitHub Actions is off and GitHub won't let Cloudflare connect (account flagged, 18 Nov 2026). **Merged work goes live within about 2 hours.** To publish at once: Remote Control on the PC, `schtasks /run /tn "History of Wales publish"`. 20,000 files per deploy (about 15,900 now). Archive: "Publishing without GitHub Actions", "Cloudflare Pages".
 - **The weekly email is sent from the Mini-PC too** (20 Nov 2026): task "History of Wales weekly email", Mondays 07:00 UK, runs `_work\email\weekly-email.ps1` (pull, `CARDS=0` build, `tools/weekly_email.py` to Brevo list 3 from `hello@historyofwales.cymru`; log `email.log`). Key: Windows user env var `BREVO_API_KEY` (restricted key "Mini-PC weekly email": Email campaigns All, Contacts Read; expires 20 Nov 2027 or after 90 days unused). Sends only on a Monday, once (`last-sent.txt`). Test to one address: `powershell -File _work\email\weekly-email.ps1 -TestTo you@example.com`. PC must be on and logged in. Python code must avoid Linux-only `strftime` codes like `%-d`.
 - **IndexNow (Bing etc.) runs from the PC publish** (20 Nov 2026): after each upload `publish.ps1` runs `tools/indexnow.py <site> --state _work\publish\indexnow-sent.json`, which sends only pages whose fingerprint changed since the last good send (lists of up to 10,000; no state file = every page). Delete that file to resend everything. Result is in `publish.log` ("IndexNow: ..."). Key file `<key>.txt` at the site root (`INDEXNOW_KEY` in `src/seo.py`).
 - **Publish stuck on "git pull refused"** (23 Nov 2026): the build writes `src/quiz_weeks.json` and `src/added.json` on the PC, and when main changes the same file the pull stops and nothing goes live. `publish.ps1` and `weekly-email.ps1` now run `git checkout -- src/quiz_weeks.json src/added.json` before pulling (commit those files to main as usual). If the site looks stale, read `_work\publish\publish.log` first.
@@ -25,7 +43,7 @@ How things are done on History of Wales. Start with `CLAUDE.md`. This file has t
 Scripts in `_work\jobs\` on the PC (not in git; `register-tasks.ps1` makes the tasks, log `jobs.log`). Each works in its own clone `_work\jobs\clone`, never in the PC copy. Only emails Ifan (Brevo test-send, `tell-ifan.py`) on a real problem, at most once a day per problem.
 - **Daily 09:30 live check** (`live-check.ps1`): publish uploaded in the last 26 h, every page of the last published commit opens live (`tools/live_check.py`), and on Mondays that the weekly email went. Silent when all is fine.
 - **Mondays 10:00 link check** (`link-check.ps1`): `tools/check_links.py`, commits `notes/link-report.md` to `main` when the broken list changes (replaces the GitHub issue). **Monthly**: `fetch_sources.py` on the 1st, `sites_fetch.py` on the 2nd, committed to `main` (`monthly.ps1`; retries the next 2 days).
-- **Pictures, licences, sources from the cloud: ask the PC.** Fill the job's input file as before (`tools/commons_research_in.json`, `tools/licence_check_in.json`, `tools/book_pictures_in.json`), then push `tools/pc_jobs.json` to your `claude/` branch: `{"branch": "claude/your-branch", "id": "new-text-each-time", "do": ["research"]}`. Jobs: `research`, `bookpics`, `licences`, `photos`, `audio`, `sources`, `sites`. Within ~20 min (PC on) the results are pushed to your branch with `tools/pc_jobs_done.json` (ok/FAILED per job); pull to see them. By hand on the PC: `powershell -File _work\jobs\pc-fetch.ps1 -Branch claude/x -Do photos,licences`. **Commons research: categories use up `max` first** (300 files), so the searches never run: put at most one or two small categories in a job, or a separate job for searches (five people, 23 Nov 2026).
+- **Pictures, licences, sources from the cloud: ask the PC.** Fill the job's input file as before (`tools/commons_research_in.json`, `tools/licence_check_in.json`, `tools/book_pictures_in.json`), then push `tools/pc_jobs.json` to your `claude/` branch: `{"branch": "claude/your-branch", "id": "new-text-each-time", "do": ["research"]}`. Jobs: `research`, `bookpics`, `licences`, `photos`, `audio`, `sources`, `sites`, `stats` (GoatCounter), `search` (Search Console). Within ~20 min (PC on) the results are pushed to your branch with `tools/pc_jobs_done.json` (ok/FAILED per job); pull to see them. By hand on the PC: `powershell -File _work\jobs\pc-fetch.ps1 -Branch claude/x -Do photos,licences`. **Commons research: categories use up `max` first** (300 files), so the searches never run: put at most one or two small categories in a job, or a separate job for searches (five people, 23 Nov 2026).
 
 ## More picture sources when Commons has nothing (20 November 2026, Ifan agreed)
 
@@ -84,44 +102,6 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
-### Bringing long reads to ten minutes with helpers (23 November 2026)
-- Measure with `short_reads.words` on the built page (it counts chip labels too, about 300–500 words over the bare text); aim for 2,300 built words and set `mins` = round(words/220). Old `mins` were set by hand and often wrong.
-- Helpers in their own worktrees, grouped so no two edit one file; each merges the thread branch first (worktrees start on an old base). A module with no `CITES` needs one plus an import in `src/cites.py`, or put keys in a new `src/proper_<name>.py` (loaded automatically).
-- Grep existing cite notes first: most claims already have a key. Rewrite in place so the read flows; fold add-on blocks (e.g. `event_more_*` ADD) into the main text.
-- Revert `src/quiz_weeks.json` after a build. Only one build at a time (memory).
-
-### Dictionary of Welsh Biography and Coflein texts from the PC (23 November 2026)
-- biography.wales, coflein.gov.uk, cadw.gov.wales and archive.org can all be blocked from a cloud session (curl and WebFetch alike). Write the list of people and sites into `_research/request-<name>.md` on your branch, push, and start Remote Control on `D:\Website` asking it to clone the branch into `_work\<name>`, save each article as plain text (URL on line 1) in `_research/<name>/`, push, and delete the folder. 12 items took about 15 minutes.
-- The Dictionary's search page doesn't answer scripts, but its A–Z browse pages do (the PC found article ids there). Each article has an English and a Welsh version: fetch both, and write the Welsh page from the Welsh one. Cite the article with `src()` and its own URL (`dwb()` needs a `source_links.json` entry).
-- Daily lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (castles there are left to the castles plan).
-
-### The five-minute floor: one top-up file per helper (23 November 2026)
-- `src/five_<batch>.py` holds `ADD["<kind>:<key>"] = dict(en, cy)` + `CITES`; `src/five.py` loads them all and each page type's loader appends them (kinds: person, event (English title), place, town (town-<slug>), battle (id), book, legend, realm (/kings/), saints (region), trail). Cites are registered by `_five()` in cites.py.
-- One file per helper means helpers never touch the same file. Target 1,200 built words (`short_reads.words`); measure every page with it after one build.
-### Checking every kind of page on phones (23 November 2026)
-- Serve `_site` (`python3 -m http.server` inside it) and run a Playwright script at 320 and 360px over every top-level page plus one page from each folder, EN and CY (~150 pages, about a minute). Flag: page wider than the screen, elements past the right edge, any box with `overflow-x: auto` that is wider than itself (a sideways row), and buttons/links under 30px tall.
-- Rule (Ifan): chip and card rows wrap down the page on phones, never one swiping row. Fixes live at the end of `src/v6.css` and `src/browse.css`; very long words break via `overflow-wrap`. Before/after pictures: screenshot the live site first, then the local build.
-### Mending scan slips in library poems by asking other scans (23 November 2026)
-- `tools/library/vote_slips.py <book> <welsh|english> <mode> <other scans' djvu.txt...>`: each word is found in the other scans of the SAME edition by its two neighbours each side; only that scan's reading of the same printed word can replace it (never new wording). `--dry --log x.tsv` first, read the log in context, put wrong votes in `HAND`.
-- English: needs a word list (dwyl `words_alpha.txt`, fetched to scratch); long s (f) mended where only the s word is English; line-break hyphens joined. Welsh: two or more other scans must agree; Skene's special w (d, C, O, G, 6) and c/e swaps are left alone; `--nu` for books already made by voting.
-- Other scans: archive.org advancedsearch by title (Google copies `...skengoog`, ECCO `bim_eighteenth-century_...`). Check a doubtful vote on the page picture: `BookReader/BookReaderImages.php?zip=...&file=..._NNNN.jp2&scale=2`, page found by `fulltext/inside.php?item_id=..&q=word`.
-- Re-run it after any make_*.py rebuild of four-ancient-books, iolo-poems-1794 or barddoniaeth-dafydd-ab-gwilym.
-### A chart page drawn from data already on the site (Who ruled Wales when?, 23 November 2026)
-- `chart_page()` in `build.py` reads `src/royal.py` only (REALMS, MOST, PRINCES): no ruler is typed twice. Page `kings-chart.html` = /en/kings/chart.
-- Bars: CSS only, `left`/`width` as % of AD 400 to 1420; an overlay box (`.rc-ov`) starts where the track starts, so a band (1055–1063) lines up on PC and phone.
-- Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
-- Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
-
-### Poems from a modern (copyright) edition, with permission (23 November 2026)
-- The Centre (CAWCS, Angharad Elias) agreed, 23 Nov 2026, that the site may give the Welsh text of the cywyddau Ifan asked about, if the Welsh editions' authorship is acknowledged.
-- Whole poem = three files in `src/poems_full/` (see `src/welshtexts_full.py`); the `.json` `note` is an [en, cy] pair that names the edition, the editor and the Centre, and `where` names the text's source and the edition.
-- Welsh fetched from cy.wikisource with `index.php?title=...&action=render` (the raw page only transcludes djvu pages), a few seconds apart: the API rate-limits fast (429).
-- maryjones.us has no texts of the cywyddwyr; web.archive.org is blocked from the cloud.
-### Filter buttons that visibly do something (timeline subjects, 23 November 2026)
-- A filter whose results sit far below the buttons looks broken on a phone: after a tap, scroll to the first result (`goTo($("#events li"))` in `topicChips()`, `src/app.js`), and make other counts on screen (the age cards) follow the filter.
-- Order: "All" first, then any special button, then A to Z in the page's language (`localeCompare(.., lang)`, skipping "The"/"Y"/"Yr"; in Welsh "Ch" sorts after "Cy"). One chosen at a time; tapping the chosen one again does nothing.
-- Quick check without a 4-minute rebuild: `git diff src/app.js | patch _site/app.js`, then Playwright on `python3 -m http.server`.
-
 ### The mega menu and the new home opening (23 November 2026)
 - Menu headings live in `NAV_GROUPS` (build.py): the twelve ages, then nine (Ifan 24 Nov 2026): Start Here, People, Topics, Stories and Legends, Places and Maps, In 3D and Pictures, Books and Sources, Language and Learning, Play; 5 to 8 links each. Overlaps share one link (library holds texts, documents links the sources, quiz links the weekly quiz); Books and authors periods live on its own page (a 4th item `"sub"` still sets a link in, smaller). Phones: headings start folded (site.js).
 - Home ways in (`src/head.html`): two pill buttons, search box, three slim cards. The intro has no dark box, just a soft text-shadow.
@@ -131,39 +111,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Castle hill blended into the land: `RIDGE_A` and the long skirt in the crag part of `tools/land3d.src.js`; rebuild hero3d.js (`npx esbuild`, three 0.160), raise `hero3d.js?v=`, retake `hero-land-*.webp`.
 - "Read next on this subject" on every subject page (Ifan, 23 Nov 2026): `read_next()` in `build.py`, called from `page()` for article, profile and place pages. Picks the 3 long reads sharing the most rare names with the page (+ any it links to), then the age card. Skip a page with `_RN_SKIP`; long reads keep their own list (`src/related.py`).
 
-### Outside audit fixes (23 November 2026)
-- The build now checks the site's own full addresses (`https://historyofwales.cymru/...`) in source notes too (`check()` in `src/routes.py`); a wrong spelling stops the build. Old wrong addresses get a 301 line in `src/static/_redirects`.
-- No-script fallbacks: put `<noscript>` with `l-en`/`l-cy` spans (not `data-cy`, which only takes plain text). The phone bar's Menu is a link to the A to Z; `site.js` stops the link and opens the menu.
-- Top bar labels longer than 16 letters get `li.two` and fold onto two lines (`src/v6.css`); check 1120, 1280 and 1600 px in both languages, since the bar row is about 1185 px at most.
-- Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
-- **Weekly Monday search report** (23 Nov 2026): scheduled task "Weekly Monday search report" (Mon 9:35 UK) pushes `tools/pc_jobs.json` `"do": ["stats", "search"]` to a `claude/weekly-search-*` branch, waits for the PC, then `python3 tools/search_report.py --out /mnt/project-files/search-reports/<date>.md --prev <last file in search-reports/data/>`. Plain report: seen/clicks/place vs last week, GoatCounter readers, top searches and pages, biggest changes, pages seen but not clicked or at places 11-20, 3 suggestions. Branch deleted, never merged.
-
-- **Clickable Google titles from Search Console** (23 Nov 2026): `src/seo_gsc.py` holds hand-written titles/descriptions (T, D English; TC, DC Welsh, keyed by the old page name e.g. `town-x.html`) for pages Google shows; seo.py merges them over TITLES/DESCS and welshpages reads DESCS_CY. Name people search first, then the hook; under ~60/160 characters. Batch 1 = pages seen 5+ times; batch 2 (T2, TC2) = the rest Google showed.
-
-### Second site check fixes (23 November 2026)
-- Welsh "Cite this page": `_cite_cy()` in `src/welshpages.py` puts the Welsh heading and `/cy/` address into the box when the Welsh twin is made.
-- Ifan's 3D viewers wait for a tap when opened on their own: `tools/add_recon.py` adds a poster screen (`GATE`) and a canonical; inside the place-page box, or with `#go`, they start at once. His model and code are untouched.
-- Year-long cache: add a file to the bottom of `src/static/_headers` only if EVERY link to it carries a `?v=` fingerprint.
-- Search titles that clash: give each its own words in `TITLES` / `TITLES_CY` in `src/seo.py`.
-
-## Naming the Welsh region for compass areas (23 Nov 2026)
-- Bare "south-east Wales" / "de-ddwyrain Cymru" gets the region in brackets: south-east (Gwent and Morgannwg), south-west (Dyfed; Dyfed and Morgannwg round Swansea), north-west (Gwynedd), north-east (Clwyd).
-- Sweep with a script: match the phrase, skip it if a region name is within 250 characters, and skip URLs, `t=` titles, book titles and official names (UNESCO "Tirwedd Llechi Gogledd-orllewin Cymru"). "The south-east" alone needs a hand-picked list (often Britain or a castle corner).
-
-## Move a whole section to a new address (24 Nov 2026)
+### Move a whole section to a new address (24 Nov 2026)
 - Change the folder names in `SECTIONS` in `src/routes.py` (e.g. `"court": ("3d", "3d", "courts")`); every page and link follows.
 - Add 301s for the old folder in `redirects()` there: `/en/old` , `/en/old/` and `/en/old/* /en/new/:splat` (Cloudflare splat), same for Welsh.
 - Update `SITEMAP_GROUPS` in `src/seo.py`. Build once; check `_site/_redirects` and that the old folder is gone.
-
-## Older entries
-
-Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
-### The Myvyrian Archaiology (1870) in the library (23 November 2026)
-- archive.org opened straight from the cloud this time (metadata, djvu.txt and the 144 MB hOCR), so no PC fetch was needed: try `curl https://archive.org/metadata/<id>` first.
-- `tools/library/make_myvyrian.py <myvyrianarchaiol00joneuoft_hocr.html>` makes Division I (poetry, pp. 1–382, `PARTS` by printed page). Page numbers from the running heads (leaf = page + 37); notes are smaller type (x_size < 42); the right column starts near 0.44 W; a wider gap is a new stanza; a line in small letters ends the line before.
-- Then `vote_slips.py myvyrian-archaiology welsh poem <jone_djvu.txt> <jone00_djvu.txt> --freq`: the three scans share slips, so `--freq` keeps a vote only where the book and the library's Welsh back the new word. Small-caps titles and "ai cant" lines are mended by hand (`HEAD_WORDS`, `HEAD_FIX`, `PARA_FIX`).
-- Still to do: Division II (Triads, Bonedd y Saint, the Bruts, pp. 383–750) and III (wisdom, proverbs, laws, music, pp. 751–1270); Brut Tysilio is already its own book.
 
 ### A long read with a new Commons picture, from the cloud (24 November 2026)
 - Commons answered from the cloud this time: add an `EXTRA` line and a `PAGE` line in `src/pictures.py` ("c:<file>"), build, then `python3 tools/fetch_photos.py` saves the WebP copies; commit them with `src/photo_files.json`. If it gets 429, use the GitHub route.
@@ -184,3 +135,27 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Menu shows the section you are in (24 Nov 2026)
 - `src/menuon.py` runs over every page before the English/Welsh split and turns the Menu item red (`class=on`) for the page's section, its own link and its group heading. It works on old page names (`court-x.html`), so moves like /en/courts → /en/3d need no change.
 - New kind of page: add its name or prefix to `BIG` in `src/menuon.py` (longest prefix wins).
+
+### Scheduled tasks on the PC: Ifan runs one line (23 Nov 2026)
+- The PC refuses to let Claude make or change Windows scheduled tasks (even by Remote Control). Write one PowerShell line, e.g. `Set-ScheduledTask -TaskName "History of Wales publish" -Trigger (New-ScheduledTaskTrigger -Daily -At 00:00)` (plus a repeat every 2 h), and give Ifan click-by-click steps: Start, type PowerShell, open it, paste, Enter.
+- Running an existing task is allowed: `schtasks /run /tn "<task name>"`. Check with `schtasks /query /tn "<task name>" /v /fo list`.
+
+### Reader numbers and the weekly Monday search report (23 Nov 2026)
+- The cloud can't reach goatcounter.com or Google's API, so ask the PC: push `tools/pc_jobs.json` with `"do": ["stats", "search"]`. Within ~20 min it pushes `notes/goatcounter-latest.json` and `notes/searchconsole-latest.json` to your branch (keys live only on the PC: `notes/goatcounter.md`, `notes/searchconsole.md`).
+- `python3 tools/search_report.py --out report.md [--prev last-week.json]` turns both into a short plain-words report for Ifan (Mondays ~10 AM): clicks, searches, pages to improve. Google runs ~2 days behind.
+
+### Section pages: the big title is the section's name (23 Nov 2026)
+- In `hero(...)` in `build.py` the small line above comes first, the big white title second: a section page passes e.g. `"Legends of Wales", "Chwedlau Cymru", "Legends", "Chwedlau"`. Keep the big title the section's own name, as the Menu says it.
+
+### 360° court pictures load first time, button order (24 Nov 2026)
+- Court page buttons (`src/llys.py`, `src/courts.py`): "Enter the court", then "See it as in real life (360°)", then "See it in pictures". The 360° view shows a "Loading…" pill (`.ll-load`) until its picture has loaded, then draws; never draw before `img.onload`, or the first tap shows black.
+
+### Sweeping a phrase off the whole site (24 Nov 2026)
+- To take a wording off every page (e.g. "Ifan asked", now banned in page text: his name is only in the "By Ifan" byline), `grep -rn` in `src/`, `tools/` and `src/static/`, rewrite each line in the site's own "I" voice, add the rule to `EDITORIAL.md`, build once and grep `_site` to be sure none is left. Older: "Taking a word off the whole site".
+
+### One master list of open jobs (23 Nov 2026)
+- `notes/master-list.md` holds everything still to do, by date, linked from `TODO.md` and `CLAUDE.md`. When a job is done, delete its line; when Ifan asks for something new that waits, add it there.
+
+## Older entries
+
+Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
