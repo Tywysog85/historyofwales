@@ -525,7 +525,7 @@ PAGES["llafurwr"] = dict(pEn=[
     "Daw’r prawf balchaf yn olaf. Daliodd Hu Gadarn, ymerawdwr Caergystennin yn stori Gymraeg pererindod Siarlymaen, aradr ei hun, ac ni fwytaodd erioed fara na weithiodd amdano, i ddangos i’r balch a’r difalch fel ei gilydd mai aredig yw’r orau o’r crefftau. Mae Iolo’n gorffen â gweddi: llaw Duw a llaw Mair dros bob llafurwr.[[cite:cw-llafurwr-ws]]",
     "!! cw-llafurwr-hu",
 ], people=["iolo-goch"],
-    links=[("person-iolo-goch.html", "Iolo Goch", "Iolo Goch"), ("text-charlemagne.html", "Charlemagne in Welsh, and Hu Gadarn", "Siarlymaen yn Gymraeg, a Hu Gadarn"),
+    links=[("person-iolo-goch.html", "Iolo Goch", "Iolo Goch"), ("text-charlemagne.html", "Charlemagne in Cymraeg, and Hu Gadarn", "Siarlymaen yn Gymraeg, a Hu Gadarn"),
            ("text-sycharth.html", "Iolo Goch’s Sycharth", "Sycharth, gan Iolo Goch")])
 
 PAGES["marwnad-dafydd"] = dict(pEn=[

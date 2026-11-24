@@ -172,7 +172,7 @@ T2 = {
     "event-geralds-journey.html": "Gerald of Wales’s Journey Through Wales, 1188",
     "event-harri-tudur-is-born.html": "Harri Tudur Born at Pembroke Castle, 1457: the Son of Prophecy",
     "event-john-jenkins-sentenced.html": "John Jenkins and MAC: the Trial at Mold, 1970",
-    "event-nests-sons-sail-for-ireland.html": "Nest’s Sons Sail for Ireland, 1169: the Welsh Who Went First",
+    "event-nests-sons-sail-for-ireland.html": "Nest’s Sons Sail for Ireland, 1169: the Cymry Who Went First",
     "event-newport-and-rebecca.html": "The Newport Rising and the Rebecca Riots, 1839",
     "event-pembroke-dock.html": "Pembroke Dock, 1814: the Royal Dockyard of 250 Ships",
     "event-the-abbey-works.html": "The Abbey Steelworks, Port Talbot, 1951: Biggest in Europe",

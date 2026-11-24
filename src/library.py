@@ -19,6 +19,7 @@ import json
 import os
 import re
 import bookorder as BO
+import seo as SEO
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 g = {}
@@ -1092,9 +1093,32 @@ def chapter_page(b, k):
             + body + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Chapter", "name": c["en"] if eo else c["cy"], "alternateName": c["cy"] if eo else c["en"], "inLanguage": ["la"] if b.get("latinOnly") else ["en"] if eo else ["cy", "en"],
           "isPartOf": {"@type": "Book", "name": b["en"], "alternateName": b["cy"]}}
-    title = f'{b["en"]}: {c["en"]} · History of Wales'   # book first, the chapter after; seo.tidy_title cuts it to fit (fourth audit, 19 Nov 2026)
-    return g["page"](ch_href(b, c), title, sub_en, main, era=b["era"], ld=ld, active="library.html",
+    title = ch_title(c["en"], b["en"], " · History of Wales")
+    cy_title = ch_title(c["cy"], b["cy"], " · Hanes Cymru")
+    return g["page"](ch_href(b, c), title, sub_en, main, era=b["era"], ld=ld, active="library.html", cy=(cy_title, None),
                      track=f'library:{b["id"]}:{c["id"]}', extra=SWITCH_JS if switch else "")
+
+
+def ch_title(chap, book, suffix, limit=65):
+    """A chapter's browser title: the chapter first, so a narrow tab and a Google result show which part it is,
+    then the book's short name ("Robin Ddu Ddewin · Cymru Fu · History of Wales"). Before 24 Nov 2026 the book came
+    first and every chapter of one book looked the same in a tab (titles check, 24 Nov 2026)."""
+    short = re.split(r": | \(", book, 1)[0].strip()
+    chap = re.sub(r"\s+", " ", chap).strip()
+    if short.lower() in chap.lower():
+        return chap + suffix
+    for t in (f"{chap} · {short}{suffix}", f"{chap} · {short}"):
+        if len(t) <= limit:
+            return t
+    if len(chap) <= limit:   # the whole chapter name matters more than the book's ("…, rhan 2")
+        return chap + suffix
+    # too long with the book: the longest piece of the chapter's name, up to a natural break, that still leaves room for it
+    heads = [chap[:m.start()] for m in re.finditer(r", | – |: | \(", chap) if m.start() >= max(20, len(chap) // 2) and SEO._closed(chap[:m.start()])]
+    heads = [h for h in heads if len(f"{h} · {short}") <= limit]
+    if heads:
+        h = heads[-1]
+        return f"{h} · {short}" + (suffix if len(f"{h} · {short}{suffix}") <= limit else "")
+    return chap + suffix   # seo.tidy_title cuts a long chapter name at a natural break
 
 
 def bi_plain(s):

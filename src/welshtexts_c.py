@@ -98,7 +98,7 @@ TEXTS = [
          sumEn="A Welsh play of about 1600, made from Chaucer and Henryson: one of the earliest plays written in Welsh.",
          sumCy="Drama Gymraeg o tua 1600, wedi’i llunio o Chaucer a Henryson: un o’r dramâu cynharaf a ysgrifennwyd yn Gymraeg.",
          kept=("National Library of Wales, Peniarth MS 106", "Llyfrgell Genedlaethol Cymru, Llawysgrif Peniarth 106"), pic="g:trea-red-book"),
-    dict(id="charlemagne", en="Charlemagne in Welsh", cy="Siarlymaen yn Gymraeg", date="Thirteenth century", dateCy="Y drydedd ganrif ar ddeg", era="medieval",
+    dict(id="charlemagne", en="Charlemagne in Cymraeg", cy="Siarlymaen yn Gymraeg", date="Thirteenth century", dateCy="Y drydedd ganrif ar ddeg", era="medieval",
          sumEn="Four tales of Charlemagne and his peers put into Welsh: the Chronicle of Turpin, Otuel, the Song of Roland and the Pilgrimage, where Charlemagne meets Hu Gadarn.",
          sumCy="Pedair chwedl am Siarlymaen a’i gyfoedion wedi’u rhoi yn Gymraeg: Cronicl Turpin, Otfel, Cân Rolant a’r Bererindod, lle mae Siarlymaen yn cyfarfod â Hu Gadarn.",
          kept=("The Red Book of Hergest and other manuscripts", "Llyfr Coch Hergest a llawysgrifau eraill"), pic="book-red.html"),
@@ -174,7 +174,7 @@ PAGES["amlyn"] = dict(pEn=[
     "Mae’r chwedl Gymraeg yn dechrau ‘yn yr amser yr oedd Pepin Hen yn frenin yng ngwlad Ffrainc’. Genir dau fachgen ar yr un dydd, un yn fab i farchog bonheddig o’r Almaen yng nghastell Berigan, ac maent yn tyfu mor debyg o ran wyneb a ffurf fel na all neb ddweud y naill oddi wrth y llall. Maent yn tyngu cyfeillgarwch i’w gilydd, ac yn gwasanaethu yn llys Siarlymaen.[[cite:wt-rhyddiaith-amlyn]]",
     "## Llyfr Cymraeg Ewrop",
     "Gosododd Llyfr Coch Hergest, a wnaed tua 1400 i Hopcyn ap Tomas o Ynysforgan, y chwedl hon wrth ochr y Mabinogion, hanesion y Brythoniaid a cherddi’r tywysogion. I’w wneuthurwyr roedd storïau mawr Ewrop yn perthyn i’r Gymraeg gymaint â’u rhai eu hunain.",
-], people=[], links=[("book-red.html", "The Red Book of Hergest", "Llyfr Coch Hergest"), ("text-charlemagne.html", "Charlemagne in Welsh", "Siarlymaen yn Gymraeg")])
+], people=[], links=[("book-red.html", "The Red Book of Hergest", "Llyfr Coch Hergest"), ("text-charlemagne.html", "Charlemagne in Cymraeg", "Siarlymaen yn Gymraeg")])
 
 PAGES["bown"] = dict(pEn=[
     "|| Kept in | the White Book of Rhydderch and the Red Book of Hergest",

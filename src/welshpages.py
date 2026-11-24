@@ -388,11 +388,14 @@ def _cite_cy(cy, name, base_url, h1):
 # Where titles clash, each page of these kinds says what it is; an event gives its year, as the English title does.
 _KIND_CY = {"battle-": "brwydr", "pack-": "pecyn i athrawon", "trail-": "llwybr", "story-": "erthygl", "legend-": "y chwedl",
             "mabinogi-": "canllaw i’r chwedl", "topic-": "canllaw"}
+_KIND_CY_MORE = {"event-": "y digwyddiad", "book-": "y llawysgrif", "text-": "y testun", "place-": "y safle", "town-": "y dref", **_KIND_CY}
 _SUFFIX_CY = " · Hanes Cymru"
 
 
-def _year_cy(en_title):
+def _year_cy(en_title, desc_cy=""):
     m = re.search(r"\(([^()]*\d[^()]*)\)(?: · [^·]*)?$", en_title)
+    if not m:   # "The Book of Llandaf Written, c. 1125", "Owain Gwynedd Becomes King, 1137: …": the year inside the words
+        m = re.search(r"\b((?:c\. )?(?:AD )?\d{3,4}(?:–\d{2,4})?(?: BC)?)\b", en_title) or re.search(r"\b((?:tua )?\d{3,4}(?: CC)?)\b", desc_cy)
     if not m:
         return ""
     y = m.group(1).replace("c. ", "tua ").replace(" BC", " CC").replace("AD ", "OC ")
@@ -426,7 +429,7 @@ def _unique_titles(out, tidy_title):
                 if _round == 0:
                     kind = next((v for k, v in _KIND_CY.items() if page.startswith(k)), None)
                     if page.startswith("event-"):
-                        new = head + _year_cy(en)
+                        new = head + _year_cy(en, _first(out[name], r'<meta name="description" content="([^"]*)"'))
                     elif kind:
                         new = f"{head}: {kind}"
                     else:
@@ -438,6 +441,11 @@ def _unique_titles(out, tidy_title):
                     book = re.search(r" o ([^.:]{4,60})\.$", _first(out[name], r'<meta name="description" content="([^"]*)"'))
                     if page.startswith("library-") and book:   # one chapter in two old histories: say which book
                         new = f"{head} ({book.group(1)})"
+                    elif not page.startswith("person-"):   # never an English title in brackets on a Welsh page (titles check, 24 Nov 2026)
+                        kind = next((v for k, v in _KIND_CY_MORE.items() if page.startswith(k)), None)
+                        if not kind:
+                            continue
+                        new = f"{head}: {kind}"
                     elif not en_name or en_name == head:
                         continue
                     else:

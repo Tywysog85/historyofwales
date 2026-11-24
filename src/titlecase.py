@@ -14,7 +14,7 @@ import re
 SMALL = set("a an the and but or nor for yet as at by in of on per to via vs v from into onto with upon than".split())
 NAME_SMALL = set("ap ab ferch verch fab vab y yr ’r 'r de du la le van von der da fy dy ei ein eich eu yn ar o ac ag â gan gyda mewn dros heb".split())   # Welsh small words, in names and Welsh phrases
 SKIP_TAGS = {"i", "em", "cite", "q", "code", "svg", "script", "style", "small"}
-BREAK = re.compile(r"[:—–?!.]|\s-\s")
+BREAK = re.compile(r"[:—–?!.·]|\s-\s")
 WORD = re.compile(r"[^\W\d_](?:[^\W\d_]|[’'\-])*")   # any letters, Welsh â ŵ ŷ too
 
 
@@ -134,6 +134,7 @@ def _texts(s, tokens, skip, quote):
 
 HEAD = re.compile(r"(<(h[1-4])\b([^>]*)>)(.*?)(</\2>)", re.S)
 # other headings that are not h1-h4: the Menu's group names and big links, and the titles on cards
+TITLEBITS = re.compile(r'(<title>|<meta (?:property="og:title"|name="twitter:title") content=")(.*?)(</title>|")', re.S)
 OTHER = re.compile(r'(<(summary|span|b|strong|div|p|a)\b([^>]*\bclass="(?:[^"]*\s)?(?:st-t|cc-t|card-title|ct-t)(?:\s[^"]*)?"[^>]*)>)([^<]*(?:<(?!/?\2\b)[^<]*)*?)(</\2>)', re.S)
 
 
@@ -163,6 +164,9 @@ def fix_page(name, html):
         return m.group(1) + title_case_html(m.group(4)) + m.group(5)
 
     body = HEAD.sub(one, body)
+    if not library and head_end >= 0 and not re.search(r'<h1\b[^>]*keep-case', body):   # the browser tab and Google title too (titles check, 24 Nov 2026)
+        head = TITLEBITS.sub(lambda m: m.group(1) + title_case_html(m.group(2)) + m.group(3), html[:head_end])
+        html = head + html[head_end:]
     body = re.sub(r'(<ul class="menu-big">)(.*?)(</ul>)', lambda m: m.group(1) + re.sub(r"(<a\b[^>]*>)(.*?)(</a>)", lambda a: a.group(1) + title_case_html(a.group(2)) + a.group(3), m.group(2), flags=re.S) + m.group(3), body, count=1, flags=re.S)
     body = OTHER.sub(other, body)
     body = re.sub(r'(<summary class="eyebrow">)(.*?)(</summary>)', lambda m: m.group(1) + title_case_html(m.group(2)) + m.group(3), body, flags=re.S)   # the Menu's group names

@@ -36,6 +36,11 @@ def _strip(s):
 # Hub pages get titles in the words people type into Google ("Welsh history timeline", "Welsh legends").
 # The page itself is unchanged; only the title in the browser tab and in search results.
 TITLES = {
+    # one chapter in two old histories: the title says which book (titles check, 24 Nov 2026)
+    "library-historie-cambria-dafydd-ab-owain.html": "Dafydd ab Owain and Young Llywelyn (Historie of Cambria)",
+    "library-wynne-history-wales-dafydd-ab-owain.html": "Dafydd ab Owain and Young Llywelyn (William Wynne, 1697)",
+    "library-historie-cambria-llywelyn-ab-iorwerth.html": "Llywelyn the Great (The Historie of Cambria, 1584)",
+    "library-wynne-history-wales-llywelyn-ab-iorwerth.html": "Llywelyn the Great (William Wynne’s History of Wales, 1697)",
     "timeline.html": "Welsh history timeline: 230,000 BC to today",
     "quiz.html": "Welsh history quiz",
     "people.html": "Famous Welsh people from every age",
@@ -102,6 +107,12 @@ TITLES_CY = {
     # one chapter in two old histories: the title says which book (site check, 23 Nov 2026)
     "library-historie-cambria-dafydd-ab-owain.html": "Dafydd ab Owain a Llywelyn ab Iorwerth (Historie of Cambria, 1584)",
     "library-wynne-history-wales-dafydd-ab-owain.html": "Dafydd ab Owain a Llywelyn ab Iorwerth (William Wynne, 1697)",
+    # two pages with one Welsh title: the poet or the kind of page says which (titles check, 24 Nov 2026)
+    "text-meilyr-gruffudd.html": "Marwnad Gruffudd ap Cynan gan Feilyr Brydydd",
+    "text-prydydd-moch-marwnad-gruffudd.html": "Marwnad Gruffudd ap Cynan gan Brydydd y Moch",
+    "text-pb-maredudd-aestromrut.html": "‘Maredut aestromrut’: englynion y Prydydd Bychan i Faredudd",
+    "text-pb-maredudd-gwalch.html": "‘Gwalch o lin dewdwr’: englynion y Prydydd Bychan i Faredudd",
+    "books-and-authors-law.html": "Llyfrau ac awduron: Cyfreithiau Hywel Dda",
     "timeline.html": "Llinell amser hanes Cymru: 230,000 CC hyd heddiw",
     "people.html": "Pobl enwog Cymru o bob oes",
     "map.html": "Map hanes Cymru: safleoedd hanesyddol a theyrnasoedd",
@@ -137,7 +148,7 @@ def with_role(name, role, suffix, limit=65):
         return t + suffix if len(t + suffix) <= limit else (t if len(t) <= limit else name + suffix)
     if first in ("Who", "To", "Those", "Roeddwn"):
         return name + suffix
-    if first not in _KEEP_CAP and not (first.isupper() and len(first) > 1):
+    if first not in _KEEP_CAP and not (first.isupper() and len(first) > 1) and first not in name.split():   # "Colin Jones: Jones the Punch"
         role = role[0].lower() + role[1:]
     t = f"{name}: {role}"
     if len(t + suffix) <= limit:
@@ -164,12 +175,20 @@ def tidy_title(title, limit=65):
         if len(title) > limit and title.endswith(end):
             title = title[: -len(end)]
     if len(title) > limit + 1:
-        cuts = [m.start() for m in re.finditer(r"(?:, |: | and )(?=[a-zà-ÿŵŷ’])| \(| – ", title) if 20 <= m.start() <= limit]  # not inside a list of names
+        cuts = [m.start() for m in re.finditer(r"(?:, |: | and )(?=[a-zà-ÿŵŷ’])| \(| – ", title) if 20 <= m.start() <= limit and _closed(title[: m.start()])]  # not inside a list of names, brackets or quotes
         if cuts:
             title = title[: max(cuts)]
     if len(title) > limit + 1:   # no natural break: cut at a word (fourth audit, 19 Nov 2026: library titles ran to 201 characters)
-        title = title[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:–—-·(") + "…"
+        title = title[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:–—-·(")
+        while not _closed(title) and " " in title:   # never end inside ‘…’ or (…): go back to before it opened (titles check, 24 Nov 2026)
+            i = max(title.rfind("‘"), title.rfind("("), title.rfind("“"))
+            title = title[:i].rstrip(" ,;:–—-·(") if i > 10 else title.rsplit(" ", 1)[0]
+        title += "…"
     return title
+
+
+def _closed(t):
+    return t.count("(") <= t.count(")") and t.count("‘") <= t.count("’") - len(re.findall(r"\w’\w", t)) and t.count("“") <= t.count("”")
 
 
 def tidy_desc(desc, limit=160):
