@@ -80,6 +80,8 @@ import patrick as _PTR  # noqa: E402
 REF.REFS.update(_PTR.REFS)  # reading list for the Saint Patrick long read
 import wallace as _WALR  # noqa: E402
 REF.REFS.update(_WALR.REFS)  # reading list for the William Wallace long read
+import losttribes as _LTR  # noqa: E402
+REF.REFS.update(_LTR.REFS)  # reading list for the lost tribes long read
 import mac as _MACR  # noqa: E402
 REF.REFS.update(_MACR.REFS)  # reading lists for the MAC and Free Wales Army long reads
 import writers as WRT  # noqa: E402  (the writers who recorded early Wales: their block, long read and reading list)
@@ -2140,7 +2142,7 @@ def page_refs(path):
 # ---------- the Bookshelf (bookshelf.html): every work from every reading list, gathered and grouped ----------
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
-    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "first-britons", "pytheas", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort"]),
+    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
