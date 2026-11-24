@@ -150,6 +150,12 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - `seo.tidy_title` never cuts inside brackets or quotes. `src/titlecheck.py` runs at the end of the build and warns on missing, repeated or half-cut titles; fix those in `TITLES` / `TITLES_CY` (`src/seo.py`) or `src/seo_gsc.py`.
 - To list every title after a build: walk `_site`, read `<title>` and `<h1>`, group by language, count repeats.
 
+### English searchers shown the Cymraeg page (24 Nov 2026)
+- Search Console "Pages" shows which address Google gave a search: "port eynon" went to /cy/trefi/port-eynon, so English searchers saw Welsh and never clicked.
+- Fix: every sitemap row now lists its English/Cymraeg twins (`xhtml:link hreflang`, `seo.sitemap`), a second signal beside the page's own hreflang links; then "Request indexing" for the English page in Search Console.
+- Zero-click searches: put the searcher's words and the page's best-known sights first in the title (`T3`/`D3` at the end of `src/seo_gsc.py`).
+- Daily visited-pages 5-minute check: scheduled task "Daily 5-minute check of visited pages" (25–29 Nov); helper brief in project files `google-pages/five-topup-brief.md`.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

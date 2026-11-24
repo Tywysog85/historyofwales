@@ -331,7 +331,6 @@ events/euro-2016
 events/fire-at-penyberth
 events/football-association-of-wales
 events/footprints-in-the-severn-mud
-events/frances-hoggan-doctor
 events/freddie-welsh-world-champion
 events/frontinus-and-the-silures
 events/gildas-writes
@@ -428,7 +427,6 @@ events/saint-dyfrig
 events/samson-sails-to-brittany
 events/sarn-helen
 events/schools-for-every-county
-events/senedd-cymru
 events/senghenydd
 events/seren-gomer
 events/sion-dafydd-rhyss-grammar
@@ -614,7 +612,6 @@ kings/powys
 kings/rhos
 kings/ystrad-clud
 legends/cadair
-legends/culhwch
 legends/dwynwen
 legends/gwenffrewi
 legends/lludd
@@ -633,10 +630,8 @@ people/alun-lewis
 people/amr
 people/amwn-ddu
 people/amy-dillwyn
-people/anarawd
 people/aneirin
 people/aneurin-bevan
-people/ann-griffiths
 people/annie-hughes-griffiths
 people/anthony-hopkins
 people/arafon
@@ -663,7 +658,6 @@ people/billy-hughes
 people/blanche-parry
 people/bleddyn-ap-cynfyn
 people/blodeuwedd
-people/bonnie-tyler
 people/bran-fendigaid
 people/branwen
 people/brian-josephson
@@ -980,7 +974,6 @@ people/mary-hopkin
 people/mary-jones
 people/math
 people/matholwch
-people/max-boyce
 people/meddygon-myddfai
 people/medrawd
 people/meic-stephens
@@ -1625,7 +1618,6 @@ texts/vortigern
 texts/walter-map
 texts/y-drindod-dragwyddol
 texts/y-gofeisws-byd
-texts/yn-enw-domni
 texts/ystorie
 topics/buildings
 topics/science
@@ -1797,7 +1789,6 @@ towns/talysarn
 towns/tenby
 towns/tintern
 towns/tongwynlais
-towns/tonypandy
 towns/tredegar
 towns/trefriw
 towns/tregaron
@@ -1813,7 +1804,6 @@ towns/valley
 towns/welshpool
 towns/whitland
 towns/wrexham
-towns/ysbyty-ifan
 towns/ystradgynlais
 trails/coal
 trails/first-peoples

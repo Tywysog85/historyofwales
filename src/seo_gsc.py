@@ -555,3 +555,42 @@ TC2 = {
     "town-raglan.html": "Hanes Rhaglan (Raglan): y castell mawr",
 }
 T.update(T2); TC.update(TC2)
+
+
+# Batch 3 (24 Nov 2026): the searches with many impressions and no clicks (Search Console, week to 23 Nov) and the
+# pages people visited (GoatCounter 21-24 Nov). The searcher's own words first, then a reason to open the page.
+T3 = {
+    "town-port-eynon.html": "Port Eynon, Gower: Salt House, Culver Hole and Its History",
+    "person-waldo-williams.html": "Waldo Williams: the Poet of Peace, Dail Pren and Preseli",
+    "person-owain-gwynedd.html": "Owain Gwynedd: the King Who Turned Back Henry II",
+    "event-owain-gwynedd-dies.html": "Owain Gwynedd (Died 1170): His Life, Wars and Legacy",
+    "town-aberdare.html": "Aberdare History: the Athens of Wales, Iron and Keir Hardie",
+    "story-longbow.html": "Welsh Longbow Archers: the Bow of Gwent That Won Agincourt",
+    "battle-irfon-bridge-cilmeri.html": "Cilmeri 1282: Where Llywelyn the Last Fell at Irfon Bridge",
+    "place-chirk.html": "Chirk Castle History: Castell y Waun, the Border Castle of 1295",
+    "town-tonypandy.html": "Tonypandy History: the Rhondda Town Behind the 1910 Riots",
+    "person-max-boyce.html": "Max Boyce: ‘I Was There’, the Miner Who Sang Welsh Rugby",
+    "person-anarawd.html": "Anarawd ap Rhodri: Avenger of Rhodri Mawr at Conwy, 881",
+    "person-ann-griffiths.html": "Ann Griffiths of Dolwar Fach: the Great Hymn Writer of Wales",
+    "person-bonnie-tyler.html": "Bonnie Tyler: From Skewen to ‘Total Eclipse of the Heart’",
+    "event-frances-hoggan-doctor.html": "Frances Hoggan of Brecon: First British Woman MD, 1870",
+    "event-senedd-cymru.html": "Senedd Cymru 2020: the Assembly Becomes a Welsh Parliament",
+    "town-ysbyty-ifan.html": "Ysbyty Ifan: the Knights of St John’s Hospice in the Hills",
+    "town-port-talbot.html": "Port Talbot History: Steel, Richard Burton and Anthony Hopkins",
+    "battle-hawarden.html": "Hawarden, Palm Sunday 1282: Dafydd Strikes and the War Begins",
+    "event-the-act-of-uniformity.html": "The Act of Uniformity, 1662: the Great Ejection in Wales",
+    "place-dinlligwy.html": "Din Lligwy, Anglesey: a Walled Village of Roman Times",
+    "person-owain-glyndwr.html": "Owain Glyndŵr: Prince of Wales, His Rising and Parliament",
+    "text-llyfr-iorwerth.html": "The Book of Iorwerth: the Welsh Law of Gwynedd in English",
+    "text-yn-enw-domni.html": "‘In the Name of the Lord’ (Yn Enw Domni): an Old Welsh Hymn",
+    "story-aberfan.html": "Aberfan, 21 October 1966: the Disaster and the Village",
+}
+D3 = {
+    "town-port-eynon.html": "The story of Port Eynon on Gower: the Salt House, Culver Hole, the oyster boats, the lifeboat of 1916 and the Red Lady of Paviland nearby.",
+    "person-waldo-williams.html": "Waldo Williams (1904–1971), the Preseli poet of Dail Pren and ‘Mewn Dau Gae’, a man of peace who went to prison rather than pay tax for war.",
+    "person-owain-gwynedd.html": "Son of Gruffudd ap Cynan, he won at Crug Mawr, turned back Henry II in 1165 and was the first to call himself Prince of the Cymry. His life.",
+    "event-owain-gwynedd-dies.html": "The life of Owain Gwynedd, King of Gwynedd: Crug Mawr, Henry II turned back in 1165, Basingwerk, his poets and his death in 1170.",
+    "town-gorseinon.html": "Gorseinon history: the pits, the tinplate works, the strike of 1899 and the 1904 Revival next door at Loughor. The town on the Llwchwr and its people.",
+    "town-tonypandy.html": "The history of Tonypandy in the Rhondda: what its name means, the coal that built it, and the 1910 Cambrian Combine strike and riots.",
+}
+T.update(T3); D.update(D3)
