@@ -139,6 +139,11 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - A browser that was allowed once does not ask again, and a PC with Windows Location off answers with a rough guess from the internet connection (Ifan got Chepstow). So: a fix rougher than 3 km, or one outside Wales, fails with a plain "type your town" message; never start from a guessed town.
 - Test with Playwright: `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`, click the button, read the message.
 
+### Castles and princes' courts in 3D, kept apart (24 November 2026)
+- Wales in 3D (`courts.html`, /en/3d/) has two groups: "Castles in 3D" (Ifan's reconstructions from `src/recon3d.py`, then Dolwyddelan, Dinefwr) and "Courts in 3D" / "Llysoedd mewn 3D" (Llys Rhosyr, Sycharth, Garth Celyn, Aberffraw, Glyndyfrdwy).
+- The groups are `CASTLE_IDS` in `src/courts.py` (and `MOUND_IDS`, empty now: Ifan tried "Courts on a Mound" and dropped it); `group(cid)` names a tour's group, `COURTS.games("castle"/"court")` gives each.
+- A tour page's "More … in 3D" row and its ← → buttons stay inside its own group. Addresses did not change.
+
 ### Browser titles check (24 November 2026)
 - A tab shows only a title's first words, so the part that tells pages apart comes first. Library chapters: `ch_title()` in `src/library.py` puts the chapter before the book ("Robin Ddu Ddewin · Cymru Fu · History of Wales"), in both languages.
 - English `<title>`, `og:title` and `twitter:title` get Title Case like the h1 (`src/titlecase.py`, not Library books). Welsh pages never get an English title in brackets: repeats get the year in Welsh or a kind word (`_unique_titles` in `src/welshpages.py`).

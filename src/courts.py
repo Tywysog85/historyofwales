@@ -957,7 +957,7 @@ COURTS = [
 
 BY_ID = {c["id"]: c for c in COURTS}
 CASTLE_IDS = ("dolwyddelan", "dinefwr")  # stone castles: shown with the castles in 3D on courts.html (Ifan, 24 Nov 2026)
-MOUND_IDS = ("sycharth", "glyndyfrdwy")   # Owain Glyndŵr's courts on a motte mound: their own group "Courts on a Mound" (Ifan, 24 Nov 2026)
+MOUND_IDS = ()   # Sycharth and Glyndyfrdwy were a "Courts on a Mound" group for a while; Ifan put them back with the princes' courts (24 Nov 2026)
 
 
 GROUP_MORE = {"castle": ("More castles in 3D", "Rhagor o gestyll mewn 3D"), "mound": ("More courts on a mound in 3D", "Rhagor o lysoedd ar domen mewn 3D"),
