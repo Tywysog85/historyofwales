@@ -2084,7 +2084,7 @@ LONG["town-holt"] = dict(rich=True, en=[
     "## Y bont a’r fwrdeistref",
     "Codwyd y bont i Farndon, sy’n cysylltu Cymru a Lloegr, gyntaf yn 1338 yn lle fferi, ac mae’r bont bresennol o wyth bwa o’r 1400au neu ddechrau’r 1500au. Ar ei thrydydd bwa, ar ochr Cymru, roedd tŵr amddiffynnol gyda phont godi a oedd yno o hyd yn 1767.[[cite:g24-cpat-holt]]",
     "## Eglwys Sant Chad",
-    "Codwyd Eglwys Sant Chad gyntaf ddiwedd y 1200au yn gapel i Gresffordd. Ailgododd ac ehangodd Syr William Stanley hi rhwng 1483 ac 1495, ac mae ei bedyddfaen o’r un cyfnod.[[cite:g24-cpat-holt]]",
+    "Codwyd Eglwys Sant Chad gyntaf ddiwedd y 1200au yn gapel i Resffordd. Ailgododd ac ehangodd Syr William Stanley hi rhwng 1483 ac 1495, ac mae ei bedyddfaen o’r un cyfnod.[[cite:g24-cpat-holt]]",
 ])
 LONG["town-coedpoeth"] = dict(rich=True, en=[
     "Coedpoeth, ‘burnt wood’, stands on the hills west of Wrexham, between Brymbo and Minera. Coal was dug here as early as 1412, and a son of the village, Harold Tudor, helped to bring about the Llangollen International Eisteddfod.[[cite:g24-cpat-holt,g15-lime-origins]]",

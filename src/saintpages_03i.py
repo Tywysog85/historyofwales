@@ -32,7 +32,7 @@ PEOPLE = [
        "Yn fab i Sant Cenydd ac yn ŵyr i Gildas, roedd gan Ffili ei eglwys yn Rhos Ffili, Rhosili heddiw, ger eglwys ei dad yng Ngŵyr. Mae Cernyw yn ei gofio yn Philleigh, a dywedir bod Caerffili yn dwyn ei enw."),
     _p("llorcan-wyddel", "fl. early 7th century", "Saint Llorcan Wyddel", "Sant Llorcan Wyddel",
        "The Irishman of Llanllugan whom Beuno raised to life",
-       "Y Gwyddel o Lanllugan a godwyd yn fyw gan Beuno",
+       "Y Gwyddel o Lanllugan a godwyd yn fyw gan Feuno",
        "Llorcan Wyddel, Lorcan the Irishman, is named first of the six people whom Saint Beuno raised from the dead. His name lives on in Llanllugan in Powys, the church that Cynddelw sang of as Llanllugyrn.",
        "Llorcan Wyddel yw’r cyntaf o’r chwech a godwyd o farw’n fyw gan Sant Beuno. Mae ei enw’n fyw yn Llanllugan ym Mhowys, yr eglwys y canodd Cynddelw iddi fel Llanllugyrn."),
     _p("elgar", "d. c. 1100", "Saint Elgar", "Sant Elgar",

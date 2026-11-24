@@ -101,7 +101,7 @@ _coxe("mm-coxe-castle", "chapter 32, pp. 302–313",
       "goch ar grib uwchben Mynwy; llawr uchaf oedd yr ystafell lle ganed arwr Gwent, wyth troedfedd a deugain a deg o hyd a "
       "phedair ar hugain o led, gyda ffenestri Gothig addurnedig, a thrawstiau’r llawr yn dal i ymwthio o furiau deg "
       "troedfedd o drwch; wrth ei hymyl neuadd 63 wrth 46 troedfedd, a ddefnyddid o fewn cof i’r brawdlysoedd; Llyfr Domesday: "
-      "pedair aradr o dir yn y castell yn eiddo’r brenin, dan ofal William fab Baderon; cyfenwyd ei fab William a’i holl "
+      "pedwar aradr o dir yn y castell yn eiddo’r brenin, dan ofal William fab Baderon; cyfenwyd ei fab William a’i holl "
       "olynwyr yn de Monmouth; yn rhyfeloedd cartref Harri III gwarchaewyd a meddiannwyd y castell gan y ddwy ochr; Lambarde: "
       "ymladdodd Richard yr Iarll Marshal â gwŷr y brenin yno, ac wedyn cipiodd Simon de Montfort ef a’i fwrw i’r llawr; "
       "ildiodd John o Drefynwy, heb etifedd gwryw, y castell a’r anrhydedd i’r Tywysog Edward; yn 1267 rhoddodd Harri III ef "
@@ -211,7 +211,7 @@ _wylie("mm-wylie1-wales", "I", "chapter X, pp. 107–114 and notes",
        "Bromfield and around Oswestry.",
        "Yn hydref 1413 anfonwyd Hugh Huls a’r Prif Ustus Hankford i Ogledd a De Cymru i estyn y pardynau a gynigiwyd pan "
        "ddaeth y brenin i’r orsedd, a rhoddwyd pardynau’n hael ac adfer tiroedd a fforffedwyd; talwyd £120 am gyflog 10 gŵr "
-       "arfog ac 20 saethwr yn Nhrefynwy (apud Montho in Wales) ar ddechrau’r deyrnasiad; cyn i’r brenin hwylio i Ffrainc ym "
+       "arfog ac 20 saethwr yn Nhrefynwy (apud Montho in Wales) ar ddechrau’r teyrnasiad; cyn i’r brenin hwylio i Ffrainc ym "
        "mis Awst 1415 awdurdododd Gilbert Talbot i drafod ag Owain Glyndŵr pe bai’n fodlon gofyn am bardwn, ac nid oes cofnod "
        "fod pardwn wedi ei dderbyn na gwrogaeth wedi ei rhoi; cafodd Maredudd fab Owain ei bardwn ar 30 Ebrill 1417 ac aeth "
        "i wasanaethu yn Ffrainc yn 1419; arwyddocaol yw cael llawer o yswain Cymreig a 500 o saethwyr o Dde Cymru ag enwau "
@@ -587,7 +587,7 @@ LONG["monmouth-castle"] = dict(
         "Ni chafodd weld llawer o’i waith. Gadawodd Loegr ddiwedd 1070 a’i ladd ger Cassel yn Fflandrys ar 20 Chwefror 1071. Cynllwyniodd ei fab Roger yn erbyn y brenin yn 1075, a’i gosbi â charchar am oes a cholli ei holl diroedd.[[cite:cs-lloyd-375]]",
         "## Wihenoc y Llydawr",
         "Wedi cwymp yr Iarll Roger rhoddodd y brenin Drefynwy yng ngofal Llydawr, Wihenoc.[[cite:mm-lloyd-wihenoc]] Gwnaeth rywbeth a nododd y dref am byth. Rhoddodd yr eglwys yn Nhrefynwy, gyda llawer o dir, i abaty mawr Sant Fflorens yn Saumur ar afon Loire, ac yna dangosodd mor ddifrifol oedd drwy ymwrthod â’i arglwyddiaeth a mynd yn fynach i Sant Fflorens ei hun.[[cite:mm-lloyd-wihenoc]] Felly y dechreuodd Priordy Trefynwy, tŷ o fynaich Benedictaidd, ac ymddengys i hen eglwys Sant Cadog ddod yn rhan ohono o tua 1075.[[cite:mm-ggat-hlca,mm-coxe-town]]",
-        "Trosglwyddodd Wihenoc ei le i fab ei frawd, William fab Baderon, a ddaeth arglwyddi diweddarach Trefynwy ohono.[[cite:mm-lloyd-wihenoc]] Yn 1086 mae Llyfr Domesday yn cofnodi pedair aradr o dir y brenin ei hun yng nghastell Trefynwy dan ofal William, ac erbyn hynny roedd tref yn ffynnu ar hyd Stryd Mynwy islaw’r castell.[[cite:mm-coxe-castle,mm-ggat-hlca]] Dilynwyd William gan ei fab Baderon tua 1125, a chymerodd ei etifeddion yr enw ‘de Monmouth’ o’r castell.[[cite:mm-lloyd-wihenoc,mm-coxe-castle]]",
+        "Trosglwyddodd Wihenoc ei le i fab ei frawd, William fab Baderon, a ddaeth arglwyddi diweddarach Trefynwy ohono.[[cite:mm-lloyd-wihenoc]] Yn 1086 mae Llyfr Domesday yn cofnodi pedwar aradr o dir y brenin ei hun yng nghastell Trefynwy dan ofal William, ac erbyn hynny roedd tref yn ffynnu ar hyd Stryd Mynwy islaw’r castell.[[cite:mm-coxe-castle,mm-ggat-hlca]] Dilynwyd William gan ei fab Baderon tua 1125, a chymerodd ei etifeddion yr enw ‘de Monmouth’ o’r castell.[[cite:mm-lloyd-wihenoc,mm-coxe-castle]]",
         "Parhaodd y priordy hyd y Diddymiad, pan brisiwyd ef ychydig dros £56 y flwyddyn, a chafodd ei brior olaf, Richard Taltbush, bensiwn.[[cite:mm-coxe-town]] Pan ddaeth Coxe, roedd tŵr a rhan isaf meindwr y Santes Fair, eglwys y plwyf, yn dal yn hen eglwys y priordy.[[cite:mm-coxe-town]]",
         "## Sieffre o Fynwy",
         "Rhoddodd tref y priordy un o’i hawduron enwocaf i’r byd. Ganed Sieffre o Fynwy rhwng 1090 a 1100 a’i fagu yn Nhrefynwy.[[cite:g07-dwb-geoffrey]] Yn ei ddydd ei hun fe’i gelwid yn aml yn Sieffre Arthur, Gaufridus Artur, a defnyddiai’r enw hwnnw cyn dod yn enwog. Tybiai J. E. Lloyd mai Arthur oedd enw ei dad, a bod Sieffre yn fab, yn ôl pob tebyg, i un o’r Llydawyr a ddilynodd Wihenoc i Drefynwy.[[cite:mm-lloyd-geoffrey]] Byddai hynny, meddai Lloyd, yn egluro ei gariad dwfn at hanes hen frenhinoedd y Brythoniaid, a pham y mae Brythoniaid yr ynys yn ei lyfr mor aml yn troi am gymorth at Frythoniaid Llydaw.[[cite:mm-lloyd-geoffrey]]",

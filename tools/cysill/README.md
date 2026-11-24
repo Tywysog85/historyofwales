@@ -14,3 +14,8 @@ On the PC (Python with pywinauto and the Windows OCR package, run by a Remote Co
 - `summ.py`: counts the flags in each log.
 
 Set `WORK` in `cyrun.py` and `summ.py` to the work folder (inside `D:\Website\historyofwales.cymru\_work\`, deleted when the check is done).
+
+Rounds on the PC itself (24 November 2026), no cloud needed:
+- Build the site as it was at an older commit in a clone (`_work\cysill\old`, `CARDS=0 python build.py`), then `ext.py <site>/cy new.tsv` and `ext.py old/_site/cy old.tsv` (walks every folder; marks lines inside blockquotes, `lang` other than cy and poem/quote classes as quoted, and those are skipped).
+- `pick.py` keeps the Welsh sentences that are on the home page, timeline, ages and menu, or are new since the old build (`picked.tsv`). `split.py` lists brand-new pages (`newpages.txt`). `round.py <categories> <first-number>` writes `rhan-NN.txt` (UTF-8 with BOM, CRLF: Cysill reads that fine) and `src-NN.tsv` (which page each line came from). Categories: `core`, `new-<section>`, `changed-<section>`.
+- `cyrun.py --pid <Cysill pid> rhan-01.txt …` (about 1–2 minutes a file), then `triage.py log-*.tsv` cuts the flags to the ones worth reading (drops names, URLs, glued text, 'r-after-vowel style notes).

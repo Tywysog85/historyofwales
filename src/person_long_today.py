@@ -116,7 +116,7 @@ LONG["martin-evans"] = dict(
         "In 2007, with Mario Capecchi and Oliver Smithies, he was awarded the Nobel Prize in Physiology or Medicine. Cardiff University inaugurated him as its President in 2009 and made him its Chancellor in 2012, and he was elected a Fellow of the Learned Society of Wales.[[cite:g66-christs-evans,g66-cardiff-evans-2017,g66-lsw-evans]]",
     ],
     cy=[
-        "Enillodd Syr Martin Evans Wobr Nobel am Feddygaeth yn 2007 tra’n gweithio ym Mhrifysgol Caerdydd, yr unig Wobr Nobel hyd yma i wyddonydd yn gweithio yng Nghymru. Yn 1981 tyfodd fôn-gelloedd embryonig o lygod yn y labordy, ac agorodd ei waith y ffordd i’r llygod wedi’u haddasu’n enetig a ddefnyddir ar draws ymchwil feddygol heddiw.[[cite:g66-nobel-evans-facts,g66-cardiff-evans-2017]]",
+        "Enillodd Syr Martin Evans Wobr Nobel am Feddygaeth yn 2007 wrth weithio ym Mhrifysgol Caerdydd, yr unig Wobr Nobel hyd yma i wyddonydd yn gweithio yng Nghymru. Yn 1981 tyfodd fôn-gelloedd embryonig o lygod yn y labordy, ac agorodd ei waith y ffordd i’r llygod wedi’u haddasu’n enetig a ddefnyddir ar draws ymchwil feddygol heddiw.[[cite:g66-nobel-evans-facts,g66-cardiff-evans-2017]]",
         "|| Ganed | 1 Ionawr 1941, Stroud[[cite:g66-nobel-evans-facts]]",
         "|| Maes | Geneteg a bôn-gelloedd[[cite:g66-nobel-evans-facts]]",
         "|| Gwobr | Gwobr Nobel mewn Ffisioleg neu Feddygaeth, 2007[[cite:g66-nobel-evans-facts]]",

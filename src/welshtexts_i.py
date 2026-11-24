@@ -327,7 +327,7 @@ TEXTS = [
          kept=("The Book of the Anchorite of Llanddewibrefi", "Llyfr Ancr Llanddewibrefi"), pic="p:beuno"),
     dict(id="vita-gwenfrewi", en="The Life of Gwenfrewi", cy="Buchedd Gwenfrewi", date="Written in the 1100s", dateCy="Ysgrifennwyd yn y 1100au", era="saints",
          sumEn="The maiden of Tegeingl, restored to life by Beuno, and the spring that burst from the ground where she fell: the holy well of Treffynnon, still visited today.",
-         sumCy="Morwyn Tegeingl, a godwyd yn fyw gan Beuno, a’r ffynnon a darddodd o’r ddaear lle syrthiodd: ffynnon sanctaidd Treffynnon, a ymwelir â hi hyd heddiw.",
+         sumCy="Morwyn Tegeingl, a godwyd yn fyw gan Feuno, a’r ffynnon a darddodd o’r ddaear lle syrthiodd: ffynnon sanctaidd Treffynnon, a ymwelir â hi hyd heddiw.",
          kept=_REES_KEPT, pic="g:place-treffynnon"),
     dict(id="vita-cadoci", en="Lifris’s Life of Cadog", cy="Buchedd Cadog gan Lifris", date="Written about 1100", dateCy="Ysgrifennwyd tua 1100", era="saints",
          sumEn="The longest of the Lives: Cadog son of Gwynllyw, King Arthur and his men at the start of the story, the school of Llancarfan, and the wolves turned to stone.",
