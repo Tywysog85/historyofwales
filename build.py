@@ -3639,17 +3639,21 @@ def play_index():
 def courts_page():
     """/en/3d/ (/cy/3d/): every court of the princes in 3D on one page, so the folder's own address is a real page
     and the Menu has one place to send people (Ifan, 16 November 2026: every page easy to find)."""
-    courts = TOURS
+    # Three groups (Ifan, 24 Nov 2026): castles (Harlech, Dolwyddelan, Dinefwr), courts on a mound (Sycharth, Glyndyfrdwy), the princes' courts
+    in_grp = {k: set(h for h, *_ in COURTS.games(k)) for k in ("castle", "mound")}
+    courts = [x for x in TOURS if not any(x[0] in v for v in in_grp.values())]
+    castle_cards = "".join(play_card(x) for x in TOURS if x[0] in in_grp["castle"])
+    mound_cards = "".join(play_card(x) for x in TOURS if x[0] in in_grp["mound"])
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a>', "book", "In 3D", "Mewn 3D",
                  "Wales in 3D", "Cymru mewn 3D",
                  "Walk into the castles, the princes’ courts, the abbeys and the ancient monuments of Wales, rebuilt in 3D from the excavations, the records and the poems.",
                  "Cerddwch i mewn i gestyll, llysoedd y tywysogion, abatai a henebion hynafol Cymru, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
-            # Castles in 3D first, then the courts (Ifan, 24 Nov 2026)
-            + (section(f'<div class="play-grid">{R3D.cards(bi, e)}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready() else "")
-            + (section(f'<div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D") if R3D.ready()
-               else section(f'<h2 class="sr-only">{bi("The courts", "Y llysoedd")}</h2><div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', top=True))
+            # Castles in 3D first, then Courts on a Mound, then the princes' courts (Ifan, 24 Nov 2026)
+            + (section(f'<div class="play-grid">{R3D.cards(bi, e)}{castle_cards}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready() else "")
+            + section(f'<div class="play-grid">{mound_cards}</div>', "Courts on a Mound", "Llysoedd ar Domen", top=not R3D.ready())
+            + section(f'<div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D")
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
-    return page("courts.html", "Wales in 3D · History of Wales", "Walk through Wales in 3D: castles such as Harlech, and the princes’ courts of Llys Rhosyr, Aberffraw, Garth Celyn, Dinefwr, Dolwyddelan, Sycharth and Glyndyfrdwy.",
+    return page("courts.html", "Wales in 3D · History of Wales", "Walk through Wales in 3D: the castles of Harlech, Dolwyddelan and Dinefwr, Owain Glyndŵr’s courts on a mound at Sycharth and Glyndyfrdwy, and the princes’ courts of Llys Rhosyr, Aberffraw and Garth Celyn.",
                 main, era="medieval", og_type="website", active="map.html")
 
 

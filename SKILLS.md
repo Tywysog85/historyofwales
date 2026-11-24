@@ -216,3 +216,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - 15,160 sentences (new and changed people and places pages) gave 3,000+ flags; reading only flags with a grammar note, plus close misspellings, left ~1,500 lines and 80 fixes. Clone the fix copy with `git clone --no-checkout`, set `core.autocrlf false`, then check out: no line-ending noise.
 - A global find-and-replace must skip `src/library_texts/` (old books such as Cymru Fu keep their own spelling, e.g. `y darfodedigaeth`).
 - More slips: `o Orseinon`, `y ddarfodedigaeth`, `gyda thua`, `ym mhob`/`ym mhlwyf` (not `yn mhob`), `ym Mehefin`, `eu hiarll`, `y drydedd Gamp Lawn`, `pedwaredd fuddugoliaeth`, `dim gwrthwynebiad` (no mutation after `dim`), `tri phorthcwlis`, `tri llys`, `yn fyrdwn`, `y ddringfa`.
+
+### Castles, mound courts and princes' courts in 3D, kept apart (24 November 2026)
+- Wales in 3D (`courts.html`, /en/3d/) has three groups, in this order: "Castles in 3D" (Ifan's reconstructions from `src/recon3d.py`, then Dolwyddelan, Dinefwr), "Courts on a Mound" / "Llysoedd ar Domen" (Sycharth, Glyndyfrdwy), "The princes’ courts in 3D" (Llys Rhosyr, Garth Celyn, Aberffraw).
+- The groups are `CASTLE_IDS` and `MOUND_IDS` in `src/courts.py`; `group(cid)` names a tour's group and `COURTS.games("castle"/"mound"/"court")` gives each.
+- A tour page's "More … in 3D" row and its ← → buttons stay inside its own group. Addresses did not change.
