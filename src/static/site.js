@@ -471,7 +471,7 @@
   if (det && phone && phone.matches && !location.hash) det.open = false;
   toc.addEventListener("click", function (e) { if (e.target.closest(".toc-list a") && det && phone && phone.matches) det.open = false; });
   var heads = Array.prototype.slice.call(d.querySelectorAll(".prose h2[id]"));
-  if (heads.length < 2) return;
+  if (heads.length < 2 || heads.length !== links.length) return;   /* the bar only where every section is in the list */
   var ends = d.querySelectorAll("section.article"), end = ends[ends.length - 1];
   var pill = d.createElement("a");
   pill.className = "toc-pill no-print"; pill.href = "#contents"; pill.hidden = true;
