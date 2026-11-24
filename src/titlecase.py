@@ -172,4 +172,4 @@ def fix_page(name, html):
 def _is_chrome(inner):
     """The site's own h2s on a library page ("The English of W. J. Rees", "The Welsh"): not the book's words."""
     t = re.sub(r"<[^>]+>", "", inner).strip()
-    return t.startswith(("The English", "The Welsh", "The Latin")) or t.endswith("’s words")
+    return t.startswith(("The English", "The Welsh", "Cymraeg", "The Latin")) or t.endswith("’s words")

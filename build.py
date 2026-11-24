@@ -751,7 +751,7 @@ def footer():
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
-            ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau")]
+            ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau"), ("accessibility.html", "Accessibility", "Hygyrchedd")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
     yr = datetime.date.today().year
@@ -5948,6 +5948,8 @@ def search_index():
     items += [dict(k="trail", t=t["en"], c=t["cy"], u=f"trail-{t['id']}.html", y=["Trail", "Llwybr"], b=[t["introEn"][0], t["introCy"][0]], e="medieval") for t in L.TRAILS]
     items += [dict(k="story", t=x["en"], c=x["cy"], u=f"story-{x['id']}.html", y=[f"{x['mins']} min", f"{x['mins']} mun"], b=[x["sumEn"], x["sumCy"]], e=x["era"]) for x in F.STORIES]
     items += [dict(k="legend", t=x["en"], c=x["cy"], u=f"legend-{x['id']}.html", y=[x["place"], x["place"]], b=[x["sumEn"], x["sumCy"]], e=x["era"]) for x in F.LEGENDS]
+    items.append(dict(k="page", t="Accessibility statement", c="Datganiad hygyrchedd", u="accessibility.html", y=["Accessibility", "Hygyrchedd"],
+                      b=["How the site works with screen readers, keyboards and large text, and how to report a problem.", "Sut mae’r wefan yn gweithio gyda darllenwyr sgrin, bysellfyrddau a thestun mawr, a sut i roi gwybod am broblem."], e="today"))
     items.append(dict(k="page", t="About this site", c="Am y wefan hon", u="about.html", y=["About", "Amdanom"],
                       b=["Who writes History of Wales, how it is written, and how to report a mistake or a correction.", "Pwy sy’n ysgrifennu Hanes Cymru, sut y caiff ei hysgrifennu, a sut i roi gwybod am gamgymeriad neu gywiriad."], e="today"))
     items.append(dict(k="page", t="The Mabinogion", c="Y Mabinogion", u="mabinogion.html", y=["Eleven tales", "Un chwedl ar ddeg"],
@@ -6257,6 +6259,8 @@ def write(path, text):
     if path.endswith(".html"):
         text = SH.polish(text)  # honest picture sizes, long thin pictures shown whole (src/sharp.py)
         text = strip_notes(text)  # our own notes in <!-- --> never reach the public page (site check, 24 Nov 2026)
+    if os.path.basename(path) in CYR.DATA_FILES and os.path.basename(os.path.dirname(path)) != "cy":
+        text = CYR.fix_data(os.path.basename(path), text)   # Cymraeg and the Cymry in the English words the pages read (src/cymraeg_rule.py)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
@@ -6655,6 +6659,7 @@ style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
+import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
 import cssmin as CSSMIN  # noqa: E402  (a smaller site.css: src/cssmin.py)
 import jsmin as JSMIN  # noqa: E402  (smaller scripts: src/jsmin.py)
@@ -6766,6 +6771,7 @@ def main():
     pages["404.html"] = not_found_page()
     pages["whatsnew.html"] = whatsnew_page()
     pages["about.html"] = AB.about_page()
+    pages["accessibility.html"] = AB.accessibility_page()
     PCR.setup()   # picture credits: every picture's maker and licence (src/piccredits.py)
     pages["picture-credits.html"] = page("picture-credits.html", "Picture credits", "Every picture on History of Wales, with the person who made it and the licence it is shared under.", PCR.page_main(globals()), era="modern")
     pages["llys-rhosyr.html"] = LLYS.page()  # Llys Rhosyr in 3D (src/llys.py)
@@ -6793,11 +6799,15 @@ def main():
     unique_titles_en(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
+    pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
+    pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # again for the notes in the sources beside the claims
+    if CYR.report():
+        print(CYR.report())
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
     pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg

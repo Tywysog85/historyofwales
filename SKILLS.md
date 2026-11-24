@@ -161,6 +161,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - A grouped NEWS line ("Thirty more pages…") lists its pages in `GROUPS` in src/whatsnew.py (addresses like `events/x`); What's new shows them under the line. Page lists for a five-minute batch: the lines that batch's commit removed from `src/short_reads_known.txt`.
 - Both Menu controls are links to `browse.html`; site.js turns them into the menu. Picture credits: letter groups (#pc-a) and a filter box.
 
+### Cymraeg and the Cymry on every English page (24 Nov 2026)
+`src/cymraeg_rule.py` runs in build.py after the split, before Title Case: on English pages and the data files (data.js, search.json…) it turns the language into "Cymraeg" and "the Welsh" (people) into "the Cymry", with rules that fire only when the words around make the meaning sure (verb + Welsh, in Welsh + punctuation, Welsh word/spelling…). It skips lang="cy", quotes, <i>/<cite>/<blockquote>, source titles and the Library books' own words, like titlecase.py.
+The build log gives counts and lists leftover language uses ("Still says 'Welsh'…"): reword those in the source. To try a change fast without a rebuild, run the rules over `_site/en` (fix_page on each file) and diff.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
@@ -206,6 +210,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - Y Wladfa dates have no page of their own: `FOLD_AT` in `src/overseas.py` sends each to its heading's id on the story (`EP.href`, `D.EVA` in app.js).
 - Search items can carry `#id` (triads: `triads.html#tri-N`). Welsh dates: `date_cy` now turns "the 11th century" into "yr 11eg ganrif" (yr before 8 and 11).
 - `http://www.` 404 is a Cloudflare setting (Always Use HTTPS / redirect rule), not the repo.
+- Accessibility statement: `accessibility_page()` in `src/about.py` (/en/accessibility, /cy/accessibility), footer "Accessibility" link and About section. Keep its "what does not work" list true when features change.
 
 ### Cysill round two (24 November 2026)
 - 15,160 sentences (new and changed people and places pages) gave 3,000+ flags; reading only flags with a grammar note, plus close misspellings, left ~1,500 lines and 80 fixes. Clone the fix copy with `git clone --no-checkout`, set `core.autocrlf false`, then check out: no line-ending noise.

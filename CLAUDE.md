@@ -44,6 +44,7 @@ Every thread costs Ifan usage, so work lean:
 - Whenever a 3D court tour changes, retake its stop pictures with `tools/court_stills.js` (the build stops otherwise).
 - Listen audio is recorded at most once a week.
 - **Every English heading in Title Case** (Ifan, 24 Nov 2026): h1–h4, card titles, Menu names. The build does it (`src/titlecase.py`); write new headings in Title Case anyway. Welsh pages keep Welsh capitalisation; quoted or italic titles of old texts and the Library books' own headings are left as written (`class="keep-case"` opts a heading out).
+- **The language is "Cymraeg", the people "the Cymry"** (Ifan, 24 Nov 2026), on English pages: "Learn Cymraeg", "in Cymraeg", "Cymraeg-speaking", "the Cymry rose"; "Welsh" stays as a describing word (Welsh history, Welsh castles, Welsh names). Quotes, titles, translators' words and organisation names stay as written. The build does it (`src/cymraeg_rule.py`) and lists leftovers; write new text that way anyway.
 - **Phones: go down the page, not across** (Ifan, 23 Nov 2026): card rows, chip and filter rows and similar lists wrap down the page (a grid, e.g. two a row), never a row that scrolls sideways.
 - Close (resolve) every thread as soon as its work is finished.
 

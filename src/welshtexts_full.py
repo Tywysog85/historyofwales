@@ -58,7 +58,7 @@ for _f in sorted(os.listdir(_DIR)):
     elif _prose:
         _kw["key"] = _OLD_KEY_P
     _lang = _m.get("lang", "cy")
-    _lab = (("The original", "Y gwreiddiol") if _lang != "cy" else ("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))
+    _lab = (("The original", "Y gwreiddiol") if _lang != "cy" else ("Cymraeg", "Y Gymraeg"), ("English", "Saesneg"))
     if not _en:      # written in English (Iolo's 1794 poems): one column, no translation
         _kw["key"] = ("The whole text, in English as it was written", "Y testun cyfan, yn Saesneg fel yr ysgrifennwyd ef")
         _lab = (("As printed", "Fel yr argraffwyd"), _lab[1])
