@@ -156,6 +156,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### One master list of open jobs (23 Nov 2026)
 - `notes/master-list.md` holds everything still to do, by date, linked from `TODO.md` and `CLAUDE.md`. When a job is done, delete its line; when Ifan asks for something new that waits, add it there.
 
+### Feeds, grouped news and long lists (24 Nov 2026)
+- Feed ids: `news_ids()` in build.py gives each NEWS line date+link, and -2, -3 for repeats counted from the oldest, so old ids never change; the build stops on a clash. Welsh feed is `feed-cy.xml` (`feed_xml(cy=True)`); Welsh pages point to it.
+- A grouped NEWS line ("Thirty more pages…") lists its pages in `GROUPS` in src/whatsnew.py (addresses like `events/x`); What's new shows them under the line. Page lists for a five-minute batch: the lines that batch's commit removed from `src/short_reads_known.txt`.
+- Both Menu controls are links to `browse.html`; site.js turns them into the menu. Picture credits: letter groups (#pc-a) and a filter box.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
