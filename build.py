@@ -2918,8 +2918,8 @@ LIT_CSS = """
 @media (min-width:60rem){.lit-age{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.lit-age .lit-side{position:sticky;top:5.5rem}}
 .lit-age .span{font-family:var(--f-mono);font-size:.8rem;color:var(--c);letter-spacing:.06em}
 .lit-age h2{margin:.2rem 0 1rem}
-.lit-side figure.photo{margin:0}
-.lit-side figure.photo img{width:auto;max-width:100%;height:auto;max-height:34rem;margin:0 auto;border-radius:10px}
+.lit-side figure.photo{margin:0;grid-template-columns:minmax(0,1fr);min-width:0;max-width:100%}
+.lit-side figure.photo img{width:auto;max-width:100% !important;height:auto;max-height:34rem;margin:0 auto;border-radius:10px}
 .lit-people{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
 .lit-people a{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .8rem .3rem .3rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:inherit;font-size:.92rem;background:var(--slate)}
 .lit-people a:hover{border-color:var(--c)}
@@ -3641,13 +3641,27 @@ def courts_page():
                  "Walk into the castles, the princes’ courts, the abbeys and the ancient monuments of Wales, rebuilt in 3D from the excavations, the records and the poems.",
                  "Cerddwch i mewn i gestyll, llysoedd y tywysogion, abatai a henebion hynafol Cymru, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
             # Castles in 3D first, then the courts (Ifan, 24 Nov 2026)
-            + (section(f'<div class="play-grid">{R3D.cards(bi, e, lambda p: f"place-{p}.html")}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready() else "")
+            + (section(f'<div class="play-grid">{R3D.cards(bi, e)}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready() else "")
             + (section(f'<div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D") if R3D.ready()
                else section(f'<h2 class="sr-only">{bi("The courts", "Y llysoedd")}</h2><div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', top=True))
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
     return page("courts.html", "Wales in 3D · History of Wales", "Walk through Wales in 3D: castles such as Harlech, and the princes’ courts of Llys Rhosyr, Aberffraw, Garth Celyn, Dinefwr, Dolwyddelan, Sycharth and Glyndyfrdwy.",
                 main, era="medieval", og_type="website", active="map.html")
 
+
+
+def recon_page(r):
+    """/en/3d/<id> (/cy/3d/<id>): one of Ifan's own 3D reconstructions on a page of its own, with the site's header,
+    footer and Welsh twin (fourth site check, 24 November 2026). The viewer itself stays at /recon/<id>/ (noindex)."""
+    pid = r["place"]
+    name_en, name_cy = r["title"][0].split(" in about")[0], r["title"][1].split(" tua")[0]
+    main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")}</a>', "book",
+                 "My reconstruction", "Fy ailgread", r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D", r["card"][0], r["card"][1], art="castle")
+            + section(R3D.place_block(pid, bi, e).replace(bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D"), bi("Walk round it", "Crwydrwch o’i amgylch"), 1), top=True)
+            + section(f'<div class="pager"><a class="btn solid" href="place-{pid}.html">{bi(name_en + ": the full story", name_cy + ": yr hanes yn llawn")} →</a>'
+                      f'<a class="btn" href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")} →</a><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a></div>'))
+    return page(f"court-{r['id']}.html", f"{r['title'][0]}, in 3D · History of Wales", r["card"][0], main, era=r["era"], og_type="website",
+                active="map.html", extra=R3D.JS, cy=(f"{r['title'][1]}, mewn 3D · Hanes Cymru", r["card"][1]))
 
 # ---------- the weekly quiz (src/weeklyquiz.py writes the weeks, src/static/weekly.js runs it, worker/ keeps the leaderboard) ----------
 import weeklyquiz as WQ  # noqa: E402
@@ -3966,7 +3980,7 @@ def otd_bg(r):
     return theme_bg(f"{r[3]} | {r[5]}", zlib.crc32(r[3].encode()))
 
 
-def otd_item(r):
+def otd_item(r, h=4):  # h=3 on the Today page, which has no day heading above (fourth site check)
     md, y, k, te, tc, le, lc, link, era = r[:9]
     tag = OTD_TAG.get(k)
     when = (f'<span class="y">{y}</span>' if y is not None else "") + (f'<span class="k">{bi(*tag)}</span>' if tag else "")
@@ -3977,7 +3991,7 @@ def otd_item(r):
     cite = f"[[cite:{src}]]" if src else ""  # the build turns it into a § source chip (src/cites.py)
     pic = r[9] if len(r) > 9 and r[9] else ""
     pic = otd_pic_html(pic if pic.startswith("i:") else TH.thumb(pic), "otd-pic otd-rp") if pic else ""
-    return f'<li data-era="{era}" class="k-{k}{" has-pic" if pic else ""}"><p class="when">{when}</p><div><h4>{title}</h4><p>{bi(le, lc)}{cite}</p></div>{pic}</li>'
+    return f'<li data-era="{era}" class="k-{k}{" has-pic" if pic else ""}"><p class="when">{when}</p><div><h{h}>{title}</h{h}><p>{bi(le, lc)}{cite}</p></div>{pic}</li>'
 
 
 def onthisday_page():
@@ -4003,7 +4017,16 @@ def onthisday_page():
             + months)
     extra = ('<script>(function(){var n=new Date(),md=("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2),el=document.getElementById("d-"+md),b=document.getElementById("otd-today");'
              'if(!el){var all=[].slice.call(document.querySelectorAll(".otd-day"));el=all.filter(function(a){return a.id.slice(2)>=md})[0]||all[0]}'
-             'if(el){el.classList.add("is-today");b.href="#"+el.id}else b.hidden=true})()</script>\n')
+             'if(el){el.classList.add("is-today");b.href="#"+el.id}else b.hidden=true;'
+             # a shorter page on phones and computers (fourth site check, 24 Nov 2026): only this month open, the others behind a button;
+             # a month chip, a #d-MM-DD or #m-MM link opens its month first
+             'var cy=document.documentElement.classList.contains("cy"),ms=[].slice.call(document.querySelectorAll(".otd-month"));'
+             'function open(m){if(m&&m._b){m._d.hidden=false;m._b.remove();m._b=null}}'
+             'function want(){var h=decodeURIComponent(location.hash.slice(1)),t=h&&document.getElementById(h);if(t){var m=t.closest(".otd-month");if(m&&m._b){open(m);t.scrollIntoView()}}}'
+             'ms.forEach(function(m){if(el&&m.contains(el))return;var d=m.querySelector(".otd-days"),n=d.children.length,h=m.querySelector("h2").textContent,k=document.createElement("button");'
+             'k.type="button";k.className="btn otd-open";k.textContent=cy?"Dangos y "+n+" diwrnod ym mis "+h:"Show the "+n+" days of "+h;'
+             'k.onclick=function(){open(m)};d.hidden=true;d.parentNode.insertBefore(k,d);m._d=d;m._b=k});'
+             'window.addEventListener("hashchange",want);document.addEventListener("click",function(v){if(v.target.closest(\'a[href*="#"]\'))setTimeout(want,0)});want()})()</script>\n')
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "On this day in Welsh history", "inLanguage": ["en", "cy"], "url": BASE_URL + "onthisday.html"}
     return page("onthisday.html", "On this day in Welsh history · History of Wales", "What happened on each day of the year in the history of Wales: events, saints’ days, traditions, births and deaths, in English and Cymraeg.",
                 main, era="medieval", og_type="website", ld=ld, extra=extra)
@@ -4055,7 +4078,7 @@ def today_page():
                 f'<figcaption><p class="eyebrow">{label}</p><textarea readonly rows="7" id="cap-{lang}" aria-label="{e(label)}" lang="{"en" if lang == "en" else "cy"}">{e(txt)}</textarea>'
                 f'<p class="more-row"><a class="btn solid" href="cards/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
                 f'<button type="button" class="btn" data-copytext="cap-{lang}">{bi("Copy the words", "Copïo’r geiriau")}</button></p></figcaption></figure>')
-    more = "".join(otd_item(x) for x in todays[1:])
+    more = "".join(otd_item(x, 3) for x in todays[1:])
     main = (hero(r[8] if r[8] in ERA else "medieval", f'<a href="index.html">{SITE}</a> / <a href="onthisday.html">{bi("On this day", "Ar y dydd hwn")}</a>', "book",
                  f"{dnum} {MONTHS[m - 1][0]}", f"{dnum} {MONTHS[m - 1][1]}", "Today’s picture to share", "Llun heddiw i’w rannu",
                  "A new picture every morning from On this day in Welsh history, in English and in Cymraeg, with the words ready to paste. Share it on Facebook, Instagram, X or WhatsApp.",
@@ -6695,6 +6718,8 @@ def main():
     pages["then-and-now.html"] = then_and_now_page()
     pages["play.html"] = play_index()
     pages["courts.html"] = courts_page()  # every court in 3D on one page
+    for _r in R3D.ready():
+        pages[f"court-{_r['id']}.html"] = recon_page(_r)  # Ifan's own 3D reconstructions, each with a Welsh twin
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["journey.html"] = journey_page()
     pages["onthisday.html"] = onthisday_page()

@@ -64,12 +64,14 @@ def gate(s, rid, mb):
     import routes
     r = recon3d.BY_ID.get(rid, {})
     title = (r.get("title") or (rid.title(), ""))[0]
-    back = "https://historyofwales.cymru" + routes.url_for(f"place-{r.get('place', rid)}.html") + "#in-3d"
-    back_txt = title.split(" in about")[0].split(" in ")[0] + " page"
+    back = "https://historyofwales.cymru" + routes.url_for(f"court-{rid}.html")   # its own site page, /en/3d/<id>
+    back_txt = title.split(" in about")[0].split(" in ")[0] + " in 3D: about this model"
     html = (GATE.replace("__TITLE__", title).replace("__MB__", str(mb)).replace("__BACK__", back).replace("__BACKTXT__", back_txt))
     s = s.replace('<head>\n<base target="_blank">', "<head>", 1)   # every outside link in the notes already opens a new tab
-    if 'rel="canonical"' not in s:
-        s = s.replace("<title>", f'<link rel="canonical" href="https://historyofwales.cymru/recon/{rid}/">\n<title>', 1)
+    # The bare viewer is noindex: search engines show its site page /en/3d/<id> (and the Welsh twin) instead (24 Nov 2026)
+    s = re.sub(r'<link rel="canonical"[^>]*>\n?', "", s)
+    if 'name="robots"' not in s:
+        s = s.replace("<title>", '<meta name="robots" content="noindex">\n<title>', 1)
     if 'id="hw-gate"' not in s:
         s = s.replace("<body>", "<body>\n" + html, 1)
     return s

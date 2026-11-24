@@ -165,6 +165,12 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 
+### Fourth site check: scans, long lists, picture overflow (24 November 2026)
+- Plain scan mistakes in the Library's English (tbe/tlie, IVIay, "may he he", "in in", "some- what"): `python3 tools/library/fix_scan_errors.py --dry` to see, then without `--dry`. It never touches the translators' wording or the Welsh/Latin columns. Parts with 10+ garbled words show an "uncorrected scan" note by themselves (`scan_note` in `src/library.py`).
+- A picture with an inline `style="max-width:795px"` beats a stylesheet `max-width:100%`: use `!important` in narrow columns (`.lit-side`), or the page scrolls sideways.
+- Long lists: /en/people/ shows 60 at a time ("Show 60 more", `pStep` in `src/app.js`), On this day opens only this month (other months behind a button; #d-MM-DD links open theirs), picture credits show 20 a letter; searches still find everything.
+- Ifan's 3D models each get a site page `court-<id>.html` = /en/3d/<id>, /cy/3d/<id> (`recon_page` in build.py); the bare viewer /recon/<id>/ is noindex.
+
 ### Title Case on every English heading (24 November 2026)
 - `src/titlecase.py`, run in build.py just after the English/Welsh split, on English pages only: h1–h4, `summary.eyebrow` (Menu group names), the Menu's big links, card titles (`st-t`, `cc-t`, `ct-t`).
 - It only capitalises words that start small, so names stay as written; small words (a, the, of, and, in…) stay small unless first, last or after a colon or dash; Welsh name words (ap, ferch, y, yr) stay small.

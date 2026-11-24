@@ -4,7 +4,9 @@
 Each one lives in src/static/recon/<id>/ (written by tools/add_recon.py from his outputs folder) and is shown:
 - on its place page, in a box "In 3D" (place_block), which loads the viewer only when the reader taps the button,
   because the model is 20 MB or more;
-- as a card on courts.html, under Map, with the other places in 3D (cards).
+- as a card on courts.html, under Map, with the other places in 3D (cards);
+- on a page of its own, court-<id>.html = /en/3d/<id> and /cy/3d/<id>, with the site's header, footer and Welsh twin
+  (build.py recon_page). The bare viewer at /recon/<id>/ is noindex, so search engines show the site pages instead.
 To add one: run tools/add_recon.py, then add its line below. Text in "I" (EDITORIAL.md): it is Ifan's own work.
 """
 import os
@@ -73,11 +75,11 @@ def place_block(pid, bi, e):
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
-def cards(bi, e, place_href):
-    """Cards for courts.html, one per reconstruction, linking to the 3D box on its place page."""
+def cards(bi, e):
+    """Cards for courts.html, one per reconstruction, linking to its own page court-<id>.html (/en/3d/<id>)."""
     out = ""
     for r in ready():
-        out += (f'<a class="p-card rv p-llys" href="{place_href(r["place"])}#in-3d" data-era="{r["era"]}"><span class="p-pic">'
+        out += (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
                 f'<img src="recon/{r["id"]}/poster.webp" alt="" loading="lazy" decoding="async"></span>'
                 f'<span class="p-ico" aria-hidden="true">3D</span><span class="tag">{bi("My reconstruction", "Fy ailgread")}</span>'
                 f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')

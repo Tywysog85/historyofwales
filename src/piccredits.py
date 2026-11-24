@@ -221,7 +221,12 @@ def page_main(g):
     js = ('<script>(function(){var b=document.getElementById("pc-find"),q=document.getElementById("pc-q"),n=document.getElementById("pc-n");if(!b)return;b.hidden=false;'
           'var li=[].slice.call(document.querySelectorAll(".pc-g li")),gs=[].slice.call(document.querySelectorAll(".pc-g")),t=0,cy=function(){return document.documentElement.classList.contains("cy")};'
           'li.forEach(function(x){x._t=x.textContent.toLowerCase()});'
-          'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=!v||x._t.indexOf(v)>=0;x.hidden=!ok;if(ok)c++});'
+          # a shorter page (fourth site check, 24 Nov 2026): the first 20 of each letter, then a "Show all" button; a search finds them all
+          'gs.forEach(function(g){var xs=g.querySelectorAll("li");if(xs.length<=24)return;[].forEach.call(xs,function(x,i){if(i>=20){x._m=g;x.hidden=true}});'
+          'var m=document.createElement("button");m.type="button";m.className="btn pc-more";m.textContent=cy()?"Dangos pob un o’r "+xs.length+" dan "+g.querySelector("h2").textContent:"Show all "+xs.length+" under "+g.querySelector("h2").textContent;'
+          'm.onclick=function(){g._o=true;m.remove();go()};g._b=m;g.appendChild(m)});'
+          'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=v?x._t.indexOf(v)>=0:!(x._m&&!x._m._o);x.hidden=!ok;if(ok)c++});'
+          'gs.forEach(function(g){if(g._b)g._b.hidden=!!v});'
           'gs.forEach(function(g){g.hidden=!g.querySelector("li:not([hidden])")});'
           'n.textContent=v?(cy()?c+" llun yn cyfateb":c+(c===1?" picture matches":" pictures match")):""}'
           'q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(go,150)})})()</script>')
@@ -250,7 +255,7 @@ def page_main(g):
            ".pc-n{margin:0;color:var(--muted);font-size:.9rem}.pc-n:empty{display:none}"
            ".pc-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0 1.2rem}.pc-jump a{display:inline-grid;place-items:center;min-width:2.2rem;height:2.2rem;"
            "border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700}"
-           ".pc-g h2{font-size:1.3rem;margin:1.6rem 0 .6rem;scroll-margin-top:5rem}</style>")
+           ".pc-g h2{font-size:1.3rem;margin:1.6rem 0 .6rem;scroll-margin-top:5rem}.pc-more{margin:.4rem 0 0}</style>")
     return (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="about.html">{bi("About", "Amdani")}</a>', "", "About this site", "Am y wefan hon",
                  "Picture credits", "Cydnabod y lluniau")
             + section(f'{css}<div class="ab-text">{intro}{other}</div>{find}{jump}{rows}{js}'))

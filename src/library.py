@@ -17,6 +17,7 @@ written here (the introductions); the old texts themselves are printed as they w
 """
 import json
 import os
+import re
 import bookorder as BO
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
@@ -1043,6 +1044,19 @@ def _paras(ps):
     return out
 
 
+_GARBLE = re.compile(r"\b[A-Za-z]+[\(\)\[\]\\|^{}][A-Za-z]+\b|\b[a-z]+\d[a-z]+\b")
+
+
+def scan_note(c):
+    """A short note on a part whose old scan still has many garbled words (10 or more, such as "iosej)h"), fourth site
+    check, 24 November 2026. The plain mistakes are mended by tools/library/fix_scan_errors.py; these need a proofreader."""
+    t = " ".join(p for key in ("welsh", "english") for p in (c.get(key) or []) if isinstance(p, str))
+    if len(_GARBLE.findall(t)) < 10:
+        return ""
+    return ('<p class="muted lib-scan">' + bi("I copied this text from a scan of the old printed book and have not yet corrected it fully, so a few words are garbled.",
+                                            "Copïais y testun hwn o sgan o’r hen lyfr printiedig, ac nid wyf wedi’i gywiro’n llawn eto, felly mae ambell air yn aneglur.") + "</p>")
+
+
 def chapter_page(b, k):
     c = b["chapters"][k]
     hero, section = g["hero"], g["section"]
@@ -1062,6 +1076,7 @@ def chapter_page(b, k):
     about = f'<a class="btn" href="{c["about"]}">{bi(*(c.get("aboutLab") or b.get("aboutLab", ("About this text", "Am y testun hwn"))))} →</a> ' if c.get("about") else ""
     note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
             f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
+    note += scan_note(c)
     body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'
             f'{switch}<div class="lib-cols{"" if cym and eng else " one"}">{cols}</div>{editions(b)}</div></section>')
     chs = b["chapters"]

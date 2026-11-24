@@ -1007,7 +1007,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
 
   /* ---------- People ---------- */
   var P_PAGE = !!(document.getElementById("people-grid") && document.getElementById("people-grid").dataset.all);  /* people.html: show everyone */
-  var pEra = "all", pAll = P_PAGE, pField = "all";
+  var pEra = "all", pAll = P_PAGE, pField = "all", pStep = 60, pLimit = pStep, pKey = "";   /* the full list shows 60 at a time (fourth site check, 24 Nov 2026) */
   try { var qf = new URLSearchParams(location.search).get("field"); if (qf && (qf === "first" || (D.PFIELDS || []).some(function (f) { return f[0] === qf; }))) pField = qf; } catch (e) {}
   /* Search these people (outside review, 19 Nov 2026): part of a name, in English or Welsh, accents optional; kept in the
      address (?q=) so it is still there on coming back from a biography, and on the other language's page */
@@ -1038,16 +1038,20 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     fieldChips();
     var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p) && nameOk(p); }), total = list.length;
     var short = pEra === "all" && pField === "all" && !pAll && !pQ.trim();
+    var key = pEra + "|" + pField + "|" + pQ.trim(); if (key !== pKey) { pKey = key; pLimit = pStep; }
+    var paged = P_PAGE && !pQ.trim() && total > pLimit; if (paged) list = list.slice(0, pLimit);
     if (short) list = D.FEATURED.slice(0, matchMedia("(max-width: 700px)").matches ? 6 : 12).map(function (s) { return PEOPLE.filter(function (p) { return p[0] === s; })[0]; }).filter(Boolean);
-    $("#people-count").textContent = short ? T(list.length + " of " + total + " people", list.length + " o " + total + " o bobl") : total + " " + T("people", "o bobl");
-    var more = $("#people-more"); more.hidden = P_PAGE || pEra !== "all" || pField !== "all"; more.textContent = pAll ? T("Show fewer", "Dangos llai") : T("Show all " + PEOPLE.length + " people", "Dangos pob un o’r " + PEOPLE.length);
+    $("#people-count").textContent = short || paged ? T(list.length + " of " + total + " people", list.length + " o " + total + " o bobl") : total + " " + T("people", "o bobl");
+    var more = $("#people-more"), left = total - list.length;
+    if (P_PAGE) { more.hidden = !paged; more.textContent = T("Show " + Math.min(pStep, left) + " more (" + left + " still to see)", "Dangos " + Math.min(pStep, left) + " arall (" + left + " ar ôl)"); }
+    else { more.hidden = pEra !== "all" || pField !== "all"; more.textContent = pAll ? T("Show fewer", "Dangos llai") : T("Show all " + PEOPLE.length + " people", "Dangos pob un o’r " + PEOPLE.length); }
     if (!list.length && pQ.trim()) { $("#people-grid").innerHTML = '<p class="muted">' + esc(T("No one here matches “" + pQ.trim() + "”. Try fewer letters, or choose Every age and Every field.", "Does neb yma’n cyfateb i “" + pQ.trim() + "”. Rhowch gynnig ar lai o lythrennau, neu dewiswch Pob oes a Pob maes.")) + "</p>"; return; }
     $("#people-grid").innerHTML = list.map(function (p) {
       var name = T(p[3], p[4]), other = lang === "en" ? p[4] : p[3], link = "person-" + p[0] + ".html", ph = D.PPH[p[0]];
       return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
     }).join("");
   }
-  $("#people-more").onclick = function () { pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };
+  $("#people-more").onclick = function () { if (P_PAGE) { pLimit += pStep; renderPeople(); return; } pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };
 
   /* ---------- Did you know? + daily streak ---------- */
   var factI = dayNo() % D.FACTS.length;  /* a new fact each day; Another gives the next */

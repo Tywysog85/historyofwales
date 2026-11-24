@@ -776,3 +776,5 @@ if _repeats(p[0] for p in PEOPLE):
     raise SystemExit(f"data.py: the same person is listed twice: {_repeats(p[0] for p in PEOPLE)}")
 if _repeats(ev[5] for ev in EVENTS):
     raise SystemExit(f"data.py: two events share a title, give each its own: {_repeats(ev[5] for ev in EVENTS)}")
+# Plain words in page headers (fourth site check, 24 November 2026): "d. 878" -> "died 878" ("b." went earlier).
+PEOPLE = [p[:2] + (_re.sub(r"^d\. ", "died ", p[2]),) + p[3:] if isinstance(p[2], str) else p for p in PEOPLE]
