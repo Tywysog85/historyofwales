@@ -164,3 +164,7 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Reorder the home section cards (24 Nov 2026)
+The home page's section cards (and the words band) come from `MARQ` in `build.py`; the Menu's headings come from `NAV_GROUPS`.
+Keep both in the same order: move the tuple in each list, then build. The list must stay an even length (dragon/daffodil rule).
