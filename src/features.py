@@ -534,7 +534,7 @@ FACTS = [
   "Castell Caerffili yw castell mwyaf Cymru a’r ail fwyaf ym Mhrydain. Mae un o’i dyrau’n gwyro’n fwy na Thŵr Pisa.[[cite:caerphilly-cadw]]",
   "place-caerffili.html"),
  ("The oldest known ceremonial burial in western Europe is the ‘Red Lady’ of Paviland on Gower: in fact a young man, buried about 33,000 years ago.[[cite:paviland-museum,paviland-oumnh]]",
-  "Y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop yw ‘Dynes Goch’ Pafiland ar Benrhyn Gŵyr: dyn ifanc mewn gwirionedd, a gladdwyd tua 33,000 o flynyddoedd yn ôl.[[cite:paviland-museum,paviland-oumnh]]",
+  "Y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop yw ‘Dynes Goch’ Paviland ar Benrhyn Gŵyr: dyn ifanc mewn gwirionedd, a gladdwyd tua 33,000 o flynyddoedd yn ôl.[[cite:paviland-museum,paviland-oumnh]]",
   "place-paviland.html"),
  ("Wales has a place called Bethlehem, in Carmarthenshire. Thousands of people send their Christmas cards through its post office for the postmark.[[cite:bethlehem-radio]]",
   "Mae pentref o’r enw Bethlehem yn Sir Gaerfyrddin. Mae miloedd o bobl yn anfon eu cardiau Nadolig drwy ei swyddfa bost er mwyn cael y marc post.[[cite:bethlehem-radio]]",

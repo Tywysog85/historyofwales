@@ -196,7 +196,7 @@ AREAS = [
      "Caer Rufeinig Y Gaer, Llys Tretŵr, Priordy Llanddewi Nant Hodni a Threfeca Howell Harris.", "tretower", "ygaer tretower llanthony trefeca"),
     ("gower", "Swansea and Gower", "Abertawe a Gŵyr", ("Swansea", "Abertawe", 51.620, -3.944),
      "Paviland, Maen Ceti and Parc le Breos, the castles of Gower and the copperworks that made Swansea ‘Copperopolis’.",
-     "Pafiland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle c-castell-oxwich"),
+     "Paviland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle c-castell-oxwich"),
     ("cardiff", "Cardiff and the Vale", "Caerdydd a’r Fro", ("Cardiff", "Caerdydd", 51.481, -3.179),
      "The capital’s castle and museums, St Fagans, Llandaf, Tinkinswood and the old schools of Llanilltud Fawr.",
      "Castell ac amgueddfeydd y brifddinas, Sain Ffagan, Llandaf, Tinkinswood a hen ysgolion Llanilltud Fawr.", "stfagans", "x-cardiffcastle llandaf stfagans"),

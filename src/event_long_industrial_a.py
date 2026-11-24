@@ -598,9 +598,9 @@ LONG["The Gorsedd joins the Eisteddfod"] = dict(
 LONG["The Red Lady is found"] = dict(
     top="cave",
     figs={
-        'cave': fig("Goat's Hole Paviland.jpg", 'Unknown artist', PD, 'Goat’s Hole, Paviland, as drawn in 1823, the year of the dig', 'Twll yr Afr, Pafiland, fel y’i lluniwyd yn 1823, blwyddyn y cloddio', 590, 441),
+        'cave': fig("Goat's Hole Paviland.jpg", 'Unknown artist', PD, 'Goat’s Hole, Paviland, as drawn in 1823, the year of the dig', 'Twll yr Afr, Paviland, fel y’i lluniwyd yn 1823, blwyddyn y cloddio', 590, 441),
         'head': fig('Red Lady of Paviland from head.jpg', 'Ethan Doyle White', SA3, 'The red bones of the young man', 'Esgyrn coch y gŵr ifanc', 727, 981),
-        'mouth': fig('Looking out from the entrance of Paviland Cave - geograph.org.uk - 5497574.jpg', 'David Tyers', SA2, 'Looking out to sea from the mouth of Paviland Cave', 'Edrych allan i’r môr o geg Ogof Pafiland', 4000, 3000),
+        'mouth': fig('Looking out from the entrance of Paviland Cave - geograph.org.uk - 5497574.jpg', 'David Tyers', SA2, 'Looking out to sea from the mouth of Paviland Cave', 'Edrych allan i’r môr o geg Ogof Paviland', 4000, 3000),
     },
     en=[
         "In 1823 William Buckland, the Oxford geologist, dug in Goat’s Hole on the cliffs of Gower and found a skeleton stained red with ochre: the Red Lady of Paviland.[[cite:pav-geolsoc,g13-buckland-1823]]",
@@ -619,9 +619,9 @@ LONG["The Red Lady is found"] = dict(
         "!! mouth",
     ],
     cy=[
-        "Yn 1823 cloddiodd William Buckland, daearegwr Rhydychen, yn Nhwll yr Afr ar glogwyni Gŵyr a chael sgerbwd wedi’i liwio’n goch gan ocr: Dynes Goch Pafiland.[[cite:pav-geolsoc,g13-buckland-1823]]",
+        "Yn 1823 cloddiodd William Buckland, daearegwr Rhydychen, yn Nhwll yr Afr ar glogwyni Gŵyr a chael sgerbwd wedi’i liwio’n goch gan ocr: Dynes Goch Paviland.[[cite:pav-geolsoc,g13-buckland-1823]]",
         "|| Cloddiwyd | 1823",
-        "|| Ble | Twll yr Afr, Pafiland, Gŵyr",
+        "|| Ble | Twll yr Afr, Paviland, Gŵyr",
         "|| Gan | William Buckland o Rydychen",
         "|| Beth a gafodd | Gŵr ifanc, tua 33,000 oed",
         "## Y darganfyddiadau cyntaf",

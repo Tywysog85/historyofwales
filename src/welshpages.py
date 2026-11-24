@@ -120,7 +120,9 @@ def _switch(en_href, cy_href, here):
     def one(code, label, href, lang, title):
         cur = ' aria-current="true"' if code == here else ""
         return (f'<a id="lang-{code}" href="{href}" hreflang="{lang}" lang="{lang}" data-lang="{code}" title="{title}"{cur}>{label}</a>')
-    return one("en", "EN", en_href, "en", "Read this page in English") + one("cy", "CY", cy_href, "cy", "Darllen y dudalen hon yn Gymraeg")
+    # computers show the full names, phones keep EN / CY (Ifan, 24 Nov 2026; v6.css ".ln-l")
+    return (one("en", '<span class="ln-s">EN</span><span class="ln-l">English</span>', en_href, "en", "Read this page in English")
+            + one("cy", '<span class="ln-s">CY</span><span class="ln-l">Cymraeg</span>', cy_href, "cy", "Darllen y dudalen hon yn Gymraeg"))
 
 
 SWITCH_JS = ('<script>(function(){var d=document,here=d.documentElement.lang==="cy"?"cy":"en",want=null;'
