@@ -177,6 +177,11 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - Left alone: anything in `lang="cy"`, quotes ‘…’ “…”, `<i>`/`<em>`/`<cite>`, `<small>`, `class="keep-case"`, and Library book text (headings above "Where these words come from").
 - To test one heading: `cd src && python3 -c 'import titlecase as T; print(T.title_case_html("Read next on this subject"))'`.
 
+### Stop buttons in Ifan's 3D always land on the same view (24 November 2026)
+- Bug: his viewer's "keep the camera over the land" check put camera AND aim point back to the last spot if either was off the land; the Harlech gatehouse aim point sits over a gap in the land, so Great gatehouse / Inner ward landed wherever the reader had last been (worst on phones, where the Castle view starts off the land).
+- Fix: `fix_stops()` in `tools/add_recon.py` (runs on every re-add; warns if it matches fewer than 3 places): only the camera is checked, never during a stop's flight, and only once the camera has been on the land. Ifan's model is untouched.
+- Test: serve a copy, expose camera with `window.__h={t,n}`, click each stop from every other stop and from a random view with Playwright (swiftshader); the end position must be identical. Change `V` in index.html when app.js changes (cache).
+
 ### Cysill rounds run on the PC itself (24 November 2026)
 - Running in a session on the Mini-PC, no branch hand-off is needed: build the site at an older commit in a clone, extract both with `tools/cysill/ext.py` and keep only the new Welsh (`pick.py`, `round.py`), then `cyrun.py` over `rhan-NN.txt`. 8,322 sentences gave 1,756 flags in 11 minutes; `triage.py` cut them to ~740 to read; 45 real fixes.
 - Make fixes in a fresh clone with `git config core.autocrlf false` set *before* checkout (`git clone --no-checkout`, set it, then `git checkout`), or every file shows as changed; `sed -i 's/\r$//'` the files if it happens.
