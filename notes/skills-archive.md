@@ -1933,3 +1933,66 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 ### Old books from the Bavarian State Library's own OCR (Peter Roberts 1803, 23 November 2026)
 - archive.org copies named `<number>bsb` come from the Bayerische Staatsbibliothek. Its own OCR, one hOCR page per leaf at `https://api.digitale-sammlungen.de/ocr/bsb<number>/<leaf>` (the leaf count is in the IIIF manifest `.../iiif/presentation/v2/bsb<number>/manifest`), reads far better than archive.org's. It works straight from the cloud.
 - `tools/library/make_roberts.py` reads it line by line. It drops the running head, catchword, signature and footnotes (below a wide gap, set closer), finds paragraphs by indent, follows the printer's running quote marks, mends scan slips with make_english2's Mender, puts in the printed errata, and leaves out unkind words with `CUTS`.
+
+### Bringing long reads to ten minutes with helpers (23 November 2026)
+- Measure with `short_reads.words` on the built page (it counts chip labels too, about 300–500 words over the bare text); aim for 2,300 built words and set `mins` = round(words/220). Old `mins` were set by hand and often wrong.
+- Helpers in their own worktrees, grouped so no two edit one file; each merges the thread branch first (worktrees start on an old base). A module with no `CITES` needs one plus an import in `src/cites.py`, or put keys in a new `src/proper_<name>.py` (loaded automatically).
+- Grep existing cite notes first: most claims already have a key. Rewrite in place so the read flows; fold add-on blocks (e.g. `event_more_*` ADD) into the main text.
+- Revert `src/quiz_weeks.json` after a build. Only one build at a time (memory).
+
+### Dictionary of Welsh Biography and Coflein texts from the PC (23 November 2026)
+- biography.wales, coflein.gov.uk, cadw.gov.wales and archive.org can all be blocked from a cloud session (curl and WebFetch alike). Write the list of people and sites into `_research/request-<name>.md` on your branch, push, and start Remote Control on `D:\Website` asking it to clone the branch into `_work\<name>`, save each article as plain text (URL on line 1) in `_research/<name>/`, push, and delete the folder. 12 items took about 15 minutes.
+- The Dictionary's search page doesn't answer scripts, but its A–Z browse pages do (the PC found article ids there). Each article has an English and a Welsh version: fetch both, and write the Welsh page from the Welsh one. Cite the article with `src()` and its own URL (`dwb()` needs a `source_links.json` entry).
+- Daily lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (castles there are left to the castles plan).
+
+### The five-minute floor: one top-up file per helper (23 November 2026)
+- `src/five_<batch>.py` holds `ADD["<kind>:<key>"] = dict(en, cy)` + `CITES`; `src/five.py` loads them all and each page type's loader appends them (kinds: person, event (English title), place, town (town-<slug>), battle (id), book, legend, realm (/kings/), saints (region), trail). Cites are registered by `_five()` in cites.py.
+- One file per helper means helpers never touch the same file. Target 1,200 built words (`short_reads.words`); measure every page with it after one build.
+
+### Checking every kind of page on phones (23 November 2026)
+- Serve `_site` (`python3 -m http.server` inside it) and run a Playwright script at 320 and 360px over every top-level page plus one page from each folder, EN and CY (~150 pages, about a minute). Flag: page wider than the screen, elements past the right edge, any box with `overflow-x: auto` that is wider than itself (a sideways row), and buttons/links under 30px tall.
+- Rule (Ifan): chip and card rows wrap down the page on phones, never one swiping row. Fixes live at the end of `src/v6.css` and `src/browse.css`; very long words break via `overflow-wrap`. Before/after pictures: screenshot the live site first, then the local build.
+
+### Mending scan slips in library poems by asking other scans (23 November 2026)
+- `tools/library/vote_slips.py <book> <welsh|english> <mode> <other scans' djvu.txt...>`: each word is found in the other scans of the SAME edition by its two neighbours each side; only that scan's reading of the same printed word can replace it (never new wording). `--dry --log x.tsv` first, read the log in context, put wrong votes in `HAND`.
+- English: needs a word list (dwyl `words_alpha.txt`, fetched to scratch); long s (f) mended where only the s word is English; line-break hyphens joined. Welsh: two or more other scans must agree; Skene's special w (d, C, O, G, 6) and c/e swaps are left alone; `--nu` for books already made by voting.
+- Other scans: archive.org advancedsearch by title (Google copies `...skengoog`, ECCO `bim_eighteenth-century_...`). Check a doubtful vote on the page picture: `BookReader/BookReaderImages.php?zip=...&file=..._NNNN.jp2&scale=2`, page found by `fulltext/inside.php?item_id=..&q=word`.
+- Re-run it after any make_*.py rebuild of four-ancient-books, iolo-poems-1794 or barddoniaeth-dafydd-ab-gwilym.
+
+### A chart page drawn from data already on the site (Who ruled Wales when?, 23 November 2026)
+- `chart_page()` in `build.py` reads `src/royal.py` only (REALMS, MOST, PRINCES): no ruler is typed twice. Page `kings-chart.html` = /en/kings/chart.
+- Bars: CSS only, `left`/`width` as % of AD 400 to 1420; an overlay box (`.rc-ov`) starts where the track starts, so a band (1055–1063) lines up on PC and phone.
+- Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
+- Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
+
+### Poems from a modern (copyright) edition, with permission (23 November 2026)
+- The Centre (CAWCS, Angharad Elias) agreed, 23 Nov 2026, that the site may give the Welsh text of the cywyddau Ifan asked about, if the Welsh editions' authorship is acknowledged.
+- Whole poem = three files in `src/poems_full/` (see `src/welshtexts_full.py`); the `.json` `note` is an [en, cy] pair that names the edition, the editor and the Centre, and `where` names the text's source and the edition.
+- Welsh fetched from cy.wikisource with `index.php?title=...&action=render` (the raw page only transcludes djvu pages), a few seconds apart: the API rate-limits fast (429).
+- maryjones.us has no texts of the cywyddwyr; web.archive.org is blocked from the cloud.
+
+### Filter buttons that visibly do something (timeline subjects, 23 November 2026)
+- A filter whose results sit far below the buttons looks broken on a phone: after a tap, scroll to the first result (`goTo($("#events li"))` in `topicChips()`, `src/app.js`), and make other counts on screen (the age cards) follow the filter.
+- Order: "All" first, then any special button, then A to Z in the page's language (`localeCompare(.., lang)`, skipping "The"/"Y"/"Yr"; in Welsh "Ch" sorts after "Cy"). One chosen at a time; tapping the chosen one again does nothing.
+- Quick check without a 4-minute rebuild: `git diff src/app.js | patch _site/app.js`, then Playwright on `python3 -m http.server`.
+
+### Outside audit fixes (23 November 2026)
+- The build now checks the site's own full addresses (`https://historyofwales.cymru/...`) in source notes too (`check()` in `src/routes.py`); a wrong spelling stops the build. Old wrong addresses get a 301 line in `src/static/_redirects`.
+- No-script fallbacks: put `<noscript>` with `l-en`/`l-cy` spans (not `data-cy`, which only takes plain text). The phone bar's Menu is a link to the A to Z; `site.js` stops the link and opens the menu.
+- Top bar labels longer than 16 letters get `li.two` and fold onto two lines (`src/v6.css`); check 1120, 1280 and 1600 px in both languages, since the bar row is about 1185 px at most.
+- Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
+- **Weekly Monday search report** (23 Nov 2026): scheduled task "Weekly Monday search report" (Mon 9:35 UK) pushes `tools/pc_jobs.json` `"do": ["stats", "search"]` to a `claude/weekly-search-*` branch, waits for the PC, then `python3 tools/search_report.py --out /mnt/project-files/search-reports/<date>.md --prev <last file in search-reports/data/>`. Plain report: seen/clicks/place vs last week, GoatCounter readers, top searches and pages, biggest changes, pages seen but not clicked or at places 11-20, 3 suggestions. Branch deleted, never merged.
+
+- **Clickable Google titles from Search Console** (23 Nov 2026): `src/seo_gsc.py` holds hand-written titles/descriptions (T, D English; TC, DC Welsh, keyed by the old page name e.g. `town-x.html`) for pages Google shows; seo.py merges them over TITLES/DESCS and welshpages reads DESCS_CY. Name people search first, then the hook; under ~60/160 characters. Batch 1 = pages seen 5+ times; batch 2 (T2, TC2) = the rest Google showed.
+
+### Second site check fixes (23 November 2026)
+- Welsh "Cite this page": `_cite_cy()` in `src/welshpages.py` puts the Welsh heading and `/cy/` address into the box when the Welsh twin is made.
+- Ifan's 3D viewers wait for a tap when opened on their own: `tools/add_recon.py` adds a poster screen (`GATE`) and a canonical; inside the place-page box, or with `#go`, they start at once. His model and code are untouched.
+- Year-long cache: add a file to the bottom of `src/static/_headers` only if EVERY link to it carries a `?v=` fingerprint.
+- Search titles that clash: give each its own words in `TITLES` / `TITLES_CY` in `src/seo.py`.
+
+### The Myvyrian Archaiology (1870) in the library (23 November 2026)
+- archive.org opened straight from the cloud this time (metadata, djvu.txt and the 144 MB hOCR), so no PC fetch was needed: try `curl https://archive.org/metadata/<id>` first.
+- `tools/library/make_myvyrian.py <myvyrianarchaiol00joneuoft_hocr.html>` makes Division I (poetry, pp. 1–382, `PARTS` by printed page). Page numbers from the running heads (leaf = page + 37); notes are smaller type (x_size < 42); the right column starts near 0.44 W; a wider gap is a new stanza; a line in small letters ends the line before.
+- Then `vote_slips.py myvyrian-archaiology welsh poem <jone_djvu.txt> <jone00_djvu.txt> --freq`: the three scans share slips, so `--freq` keeps a vote only where the book and the library's Welsh back the new word. Small-caps titles and "ai cant" lines are mended by hand (`HEAD_WORDS`, `HEAD_FIX`, `PARA_FIX`).
+- Still to do: Division II (Triads, Bonedd y Saint, the Bruts, pp. 383–750) and III (wisdom, proverbs, laws, music, pp. 751–1270); Brut Tysilio is already its own book.
