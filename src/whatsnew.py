@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "Thirty more pages made fuller", "Deg ar hugain yn rhagor o dudalennau yn llawnach",
+     "Five-minute reads or more, in English and Welsh: Dylan Thomas, William Salesbury, Thomas Charles, Tudur Aled, Isaac Carter, Ifan ab Owen Edwards, Sir John Williams, Elihu Yale, Hugh Griffith, Andrew Vicari, Roy Jenkins, Mark Drakeford, Alun Wyn Jones, Ian Rush, Neville Southall, Patrick Jones and Camber; Owain Glyndŵr’s parliament at Machynlleth and the Book of Llandaf; the Roman and rebels trails; and Raglan, Clydach, Myddfai, Llanuwchllyn, Llansanffraid Glan Conwy, Cwmbran, Connah’s Quay, Pembroke Dock and Pen-y-Gwryd.",
+     "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Dylan Thomas, William Salesbury, Thomas Charles, Tudur Aled, Isaac Carter, Ifan ab Owen Edwards, Syr John Williams, Elihu Yale, Hugh Griffith, Andrew Vicari, Roy Jenkins, Mark Drakeford, Alun Wyn Jones, Ian Rush, Neville Southall, Patrick Jones a Chamber; senedd Owain Glyndŵr ym Machynlleth a Llyfr Llandaf; llwybrau’r Rhufeiniaid a’r gwrthryfelwyr; a Rhaglan, Clydach, Myddfai, Llanuwchllyn, Llansanffraid Glan Conwy, Cwmbrân, Cei Connah, Doc Penfro a Phen-y-Gwryd.",
+     "person-dylan-thomas.html"),
     ("2026-11-24", "Canu Heledd, the head of Urien and three more Red Book poems, each on its own page", "Canu Heledd, Pen Urien a thair cerdd arall o’r Llyfr Coch, pob un ar ei thudalen ei hun",
      "The last of the famous old poems now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the songs of Heledd for Cynddylan and his hall, Llywarch Hen carrying the head of Urien, Llywarch and Maen, the camp of Cadwallon, and Taliesin’s Gift of Urien.",
      "Mae gan yr olaf o’r hen gerddi enwog dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: canu Heledd i Gynddylan a’i stafell, Llywarch Hen yn cario pen Urien, Llywarch a Maen, lluest Cadwallon, ac Anrheg Urien gan Daliesin.",
