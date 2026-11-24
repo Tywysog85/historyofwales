@@ -174,7 +174,7 @@ CITES["cr-morris-1295"] = _s(
      "tt. 259–260: rhwng Ionawr ac Ebrill 1295 anfonwyd teithiau i achub Cricieth a Harlech; roedd Robert de Staundon, yr "
      "ustus, wedi’i dorri i ffwrdd o Loegr ond ar y môr, gyda’r garsiynau’n unig, ymsefydlwyr Seisnig trefi bach Cricieth a "
      "Harlech, a chwech o farchogion Gwyddelig a naw Cymreig; Robert Hacket oedd is-gwnstabl Cricieth; dadlwythodd llong a "
-     "thair bad Richard de Havering o Iwerddon, gyda bwyd a bolltau bwa croes, yng Nghricieth ar 3 ac 11 Ebrill; roedd yng "
+     "thri bad Richard de Havering o Iwerddon, gyda bwyd a bolltau bwa croes, yng Nghricieth ar 3 ac 11 Ebrill; roedd yng "
      "Nghricieth hefyd ddeg ar hugain o garcasau eidion a 109 o rai cig dafad wrth gefn; t. 263: toddodd y Cymry a fu’n "
      "pwyso ar Gricieth a Harlech ymaith o flaen byddin Lloegr; t. 265: ym mis Gorffennaf 1295 cafodd John de Havering fod "
      "gan Robert Hacket dri deg chwech o wŷr yng Nghricieth, pump ohonynt yn ddinasyddion y dref Seisnig a dau’n unig yn "
@@ -341,7 +341,7 @@ CITES["cr-gsr-marwnad"] = _s(
      "and only hints at Cricieth; Henry Lewis suggested he may have left Cricieth for Chwilog, the old family home, shortly "
      "before his death; Gruffudd ap Maredudd’s elegy also says he lies ‘yn llawr eglwys Veuno’.",
      "Mae’r farwnad yn agor ‘Rhy-gudd llew arfrudd … / Yng nghongl gwyngor Beuno’, ac mae’r bedd yng Nghlynnog Fawr yn Arfon "
-     "yn byrdwn iddi; geilw ef yn ‘Eiddionydd lorf’, ‘Colofn Gwynedd’, ‘Cadr fab Gruffydd, gwawr Eiddionydd’ a ‘llorf Chwilog’; "
+     "yn fyrdwn iddi; geilw ef yn ‘Eiddionydd lorf’, ‘Colofn Gwynedd’, ‘Cadr fab Gruffydd, gwawr Eiddionydd’ a ‘llorf Chwilog’; "
      "mae’r bardd yn cymharu huodledd Hywel â huodledd Aneirin a’i alar ei hun â thristwch Myrddin, ac yn cymharu ei "
      "noddwyr â Nudd, Clydno Eiddin a Chynon o’r Hen Ogledd ac â hen arwyr y Cymry; mae pedair adran i’r "
      "gerdd, cadwyn o dri englyn ar ddeg, toddeidiau, rhupunt ac englyn clo, a’i gair olaf yn cyrchu’r cyntaf; dywed y "

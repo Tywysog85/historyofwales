@@ -272,7 +272,7 @@ _br("ct-brut-1231",
      "spoil, and broke down the bridge of Aberteivi; then he came with Owain ap Gruffudd, his cousin, and the men of Llywelyn "
      "ab Iorwerth, to fight against the castle, ‘and before the end of a few days, they broke the castle with engines and the "
      "garrison was compelled to quit the walls, and to deliver up the castle’.",
-     "Dan 1231: llosgodd Maelgwn ieuanc, mab Maelgwn ap Rhys, Aberteifi hyd at borth y castell a dychwelyd ag ysbail mawr, a "
+     "Dan 1231: llosgodd Maelgwn ieuanc, mab Maelgwn ap Rhys, Aberteifi hyd at borth y castell a dychwelyd ag ysbail fawr, a "
      "thorri pont Aberteifi; yna daeth gydag Owain ap Gruffudd, ei gefnder, a gwŷr Llywelyn ab Iorwerth, i ymladd yn erbyn y "
      "castell, a chyn pen ychydig ddyddiau torasant y castell â pheiriannau a gorfu i’r garsiwn adael y muriau ac ildio’r castell."), _BRUT3)
 _br("ct-brut-1240",
@@ -702,7 +702,7 @@ LONG["cardigan"] = dict(
         "Emlyn i Faelgwn drwy siarter, ar yr amod ei fod yn ildio castell Aberteifi i’r goron, ac ymhen ychydig fisoedd fe’i gwnaed.[[cite:ct-lloyd-1199]] "
         "Galarodd y croniclwr, ac mae ei enw ar y castell wedi aros gydag ef: Aberteifi, ‘allwedd holl Gymry’.[[cite:ct-brut-1200,ct-lloyd-1199]]",
         "## Llywelyn Fawr yn ennill yr allwedd",
-        "Nid arhosodd yr allwedd yn hir yn nwylo’r brenin. Ym Rhagfyr 1215, blwyddyn y Magna Carta, arweiniodd Llywelyn ab Iorwerth "
+        "Nid arhosodd yr allwedd yn hir yn nwylo’r brenin. Ym mis Rhagfyr 1215, blwyddyn y Magna Carta, arweiniodd Llywelyn ab Iorwerth "
         "dywysogion Cymru gyfan i’r de. Syrthiodd Caerfyrddin mewn pum niwrnod, yna Cydweli, Llansteffan, Sanclêr, Talacharn a "
         "Threfdraeth, ac ar 26 Rhagfyr Aberteifi a Chilgerran.[[cite:b3g-lloyd-1215,b3g-brut-1215]] Rhestrodd y croniclwr y cestyll "
         "yn falch, ac ysgrifennu am y tywydd gaeaf tyner, teg, na welwyd ei fath erioed o’r blaen.[[cite:b3g-brut-1215]]",

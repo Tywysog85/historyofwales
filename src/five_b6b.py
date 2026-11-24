@@ -318,7 +318,7 @@ ADD["person:thomas-williams-llanidan"] = dict(
         "Cernyw ag ef i beidio â chystadlu. Pan fethodd y cwmni hwnnw yn 1787 cymerodd ei redeg yntau, ac felly "
         "daliodd gopr Cernyw yn ogystal â chopr Môn nes i’w rym wanhau yn 1792.[[cite:cu-graces]]",
         "Arhosodd yr hen Jonathan Roose ym Mharys am flynyddoedd lawer, yn goruchwylio’r gwaith agored mawr dan "
-        "Thomas Williams, ac mae ei garreg fedd yn eglwys plwyf Amlwch.[[cite:cu-roose]]",
+        "Thomas Williams, ac mae ei garreg fedd yn eglwys blwyf Amlwch.[[cite:cu-roose]]",
         "## Copr i lynges Nelson",
         "Y cwsmer mwyaf oll oedd y Llynges Frenhinol. O 1761 dechreuodd orchuddio ei llongau â chopr, ond rhydai’r "
         "bolltau haearn lle y cyffyrddent â’r copr, a phydru’r coed.[[cite:cu-bolts]]",

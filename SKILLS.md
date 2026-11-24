@@ -211,3 +211,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - Search items can carry `#id` (triads: `triads.html#tri-N`). Welsh dates: `date_cy` now turns "the 11th century" into "yr 11eg ganrif" (yr before 8 and 11).
 - `http://www.` 404 is a Cloudflare setting (Always Use HTTPS / redirect rule), not the repo.
 - Accessibility statement: `accessibility_page()` in `src/about.py` (/en/accessibility, /cy/accessibility), footer "Accessibility" link and About section. Keep its "what does not work" list true when features change.
+
+### Cysill round two (24 November 2026)
+- 15,160 sentences (new and changed people and places pages) gave 3,000+ flags; reading only flags with a grammar note, plus close misspellings, left ~1,500 lines and 80 fixes. Clone the fix copy with `git clone --no-checkout`, set `core.autocrlf false`, then check out: no line-ending noise.
+- A global find-and-replace must skip `src/library_texts/` (old books such as Cymru Fu keep their own spelling, e.g. `y darfodedigaeth`).
+- More slips: `o Orseinon`, `y ddarfodedigaeth`, `gyda thua`, `ym mhob`/`ym mhlwyf` (not `yn mhob`), `ym Mehefin`, `eu hiarll`, `y drydedd Gamp Lawn`, `pedwaredd fuddugoliaeth`, `dim gwrthwynebiad` (no mutation after `dim`), `tri phorthcwlis`, `tri llys`, `yn fyrdwn`, `y ddringfa`.

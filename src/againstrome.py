@@ -144,7 +144,7 @@ CITES = dict([
          url="https://intarch.ac.uk/journal/issue23/1/4.html"),
     _src("rr-cadw-dinlligwy", "Cadw", "Cadw", "More about Din Lligwy Hut Group", "Cadw, Welsh Government", "Cadw, Llywodraeth Cymru",
          "A Romano-British enclosure of stone-built huts, with coins and pottery of the third and fourth centuries; its people were local Britons who lived in round houses while taking up much of the Roman way of life.",
-         "Lloc Brythonig-Rufeinig o gytiau cerrig, gyda darnau arian a chrochenwaith o’r drydedd a’r bedwaredd ganrif; Brythoniaid lleol oedd ei phobl, a oedd yn byw mewn tai crwn tra’n mabwysiadu llawer o’r ffordd Rufeinig o fyw.",
+         "Lloc Brythonig-Rufeinig o gytiau cerrig, gyda darnau arian a chrochenwaith o’r drydedd a’r bedwaredd ganrif; Brythoniaid lleol oedd ei phobl, a oedd yn byw mewn tai crwn gan fabwysiadu llawer o’r ffordd Rufeinig o fyw.",
          url="https://cadw.gov.wales/more-about-din-lligwy-hut-group"),
     _src("rr-chester", "Cheshire West and Chester Council", "Cyngor Gorllewin Swydd Gaer a Chaer", "A brief history of Chester",
          "Cheshire West and Chester Council", "Cyngor Gorllewin Swydd Gaer a Chaer",

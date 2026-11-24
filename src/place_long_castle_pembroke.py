@@ -77,7 +77,7 @@ _laws("pb-laws-jasper", "chapter XVII, pp. 214–217", (
     "Rhoddodd Harri VI iarllaeth Penfro i’w hanner brawd Siasbar Tudur; hyd hynny bu’r castell yn ‘farics mawr y gellid ei "
     "amddiffyn’, ond gwnaeth yr Iarll Siasbar ef yn gartref iddo, a bu Margaret Beaufort yn westai iddo; gwelodd Leland yr "
     "ystafell lle ganed y Brenin Harri VII, gyda simnai newydd yn dwyn ei arfbais a’i fathodynnau; disgrifiodd Clark yr ystafell a ddangosid fel man y geni, ym mhen dwyreiniol tŵr ar y mur gogleddol, fel siambr fach 18 troedfedd wrth 20, gyda ffenestr ddwyreiniol dda, capel efallai gynt; gwnaeth Siasbar furiau "
-    "Dinbych-y-pysgod yn chwe throedfedd o led, gyda ffos ddeg troedfedd ar hugain (y freinlen dyddiedig 1 Rhagfyr 1457); "
+    "Dinbych-y-pysgod yn chwe throedfedd o led, gyda ffos ddeg troedfedd ar hugain (y freinlen ddyddiedig 1 Rhagfyr 1457); "
     "cipiodd Ddinbych ddiwedd 1460, dychwelodd i Benfro i godi llu newydd, ac ymladdodd ym Mortimer’s Cross, lle daliwyd ei "
     "dad Owain a’i ddienyddio; rhoddwyd Harri yng ngofal William Herbert, a wnaed yn iarll Penfro yn 1468; wedi Tewkesbury, "
     "lle marchogai Harri wrth ochr Siasbar, daethant i Benfro, lle gwarchaewyd hwy gan Forgan ap Tomas; achubwyd hwy gan ei "
@@ -406,7 +406,7 @@ _ev("pb-evans-exile", "chapter X: Henry Tudor, pp. 212–219", (
     "Seisnig yr alltudion pe cadwai hwy dan warchodaeth; enwodd cyhoeddiad Rhisiart ym Mehefin 1485 Siasbar, iarll Oxford a "
     "Syr Edward Woodville fel rhai a ffodd o Lydaw i Ffrainc a dewis Harri’n arweinydd; hwyliodd Harri, gyda Siasbar, John "
     "Morton ac iarll Oxford, o’r Seine ar 1 Awst gydag ychydig longau a thua 2,000 o wŷr dan Philibert de Shaunde; wedi’r "
-    "glanio daeth Arnold Butler â’r newydd fod pobl Penfro yn barod i gefnogi Siasbar eu iarll."))
+    "glanio daeth Arnold Butler â’r newydd fod pobl Penfro yn barod i gefnogi Siasbar eu hiarll."))
 
 # ---------------------------------------------------------------- Cadw and the Pembroke Castle Trust
 CITES["pb-cadw-list"] = _s(
