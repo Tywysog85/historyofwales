@@ -25,7 +25,7 @@ Three fonts, kept on the site in `src/static/fonts/`:
 - **Figtree** (`--f-body`) for all running text and buttons.
 - **JetBrains Mono** (`--f-mono`) only for small upper-case labels (`.eyebrow`).
 
-Headings in sibling cards or list rows must all have the same size and font: no bigger style for "key" items. A drop cap only catches a page's first paragraph (`.story > p:first-child`).
+English headings are in Title Case ("Where These Words Come From"), done by the build in `src/titlecase.py`; Welsh headings keep Welsh capitalisation. Headings in sibling cards or list rows must all have the same size and font: no bigger style for "key" items. A drop cap only catches a page's first paragraph (`.story > p:first-child`).
 
 ## Cards and links
 
