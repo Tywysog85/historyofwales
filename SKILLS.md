@@ -175,3 +175,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Equal gaps between stacked home buttons (24 Nov 2026)
 - The home "ways in" (`.begin` in `src/v6.css`) uses one `--begin-gap` for the pills, the search box and the cards; change that one value to move them all.
 - To measure gaps, serve `_site` over `python3 -m http.server` (file:// loses the CSS) and compare each box's `getBoundingClientRect()` top with the one above's bottom.
+
+### Menu shows the section you are in (24 Nov 2026)
+- `src/menuon.py` runs over every page before the English/Welsh split and turns the Menu item red (`class=on`) for the page's section, its own link and its group heading. It works on old page names (`court-x.html`), so moves like /en/courts → /en/3d need no change.
+- New kind of page: add its name or prefix to `BIG` in `src/menuon.py` (longest prefix wins).

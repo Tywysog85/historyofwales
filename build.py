@@ -6543,6 +6543,7 @@ style += VP.CSS
 style += RIDE.CSS
 style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
+import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import about as AB  # noqa: E402  (the About page, the author and "last updated" lines, reporting a mistake)
 AB.setup(globals())
 SEO.AUTHOR = AB.author()[0] if AB.AUTHOR_EN else None
@@ -6668,6 +6669,7 @@ def main():
     if os.environ.get("LISTEN_PAGES_ONLY") == "1":   # .github/workflows/listen.yml needs only that
         print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
         return
+    pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/

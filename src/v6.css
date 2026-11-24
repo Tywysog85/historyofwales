@@ -62,6 +62,8 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 .menu-big a { display: flex; align-items: baseline; gap: 1.2rem; text-decoration: none; font-family: var(--f-display); font-size: clamp(2rem, 5.2vw, 3.7rem); line-height: 1.12; padding: .28rem 0; border-bottom: 1px solid rgba(46,54,71,.6); word-spacing: .1em; transition: color .2s, padding-left .35s var(--ease) }
 .menu-big a:hover, .menu-big a:focus-visible { color: var(--dragon); padding-left: .6rem }
 .menu-big a.on { color: var(--dragon) }
+.menu-more a.on { color: var(--dragon) }   /* the page you are on, or its section, in the menu groups (src/menuon.py) */
+.menu .menu-group:has(a.on) > summary { color: var(--dragon) }   /* its heading too, so it shows while the group is folded on phones */
 .menu-big .n { font: 500 .75rem var(--f-mono); color: var(--muted); letter-spacing: .1em; width: 1.6rem }
 .menu-big li { animation: menu-in .5s var(--ease) both; animation-delay: calc(var(--k, 0) * 40ms) }
 .menu-big li:nth-child(1) { --k: 1 } .menu-big li:nth-child(2) { --k: 2 } .menu-big li:nth-child(3) { --k: 3 } .menu-big li:nth-child(4) { --k: 4 } .menu-big li:nth-child(5) { --k: 5 } .menu-big li:nth-child(6) { --k: 6 } .menu-big li:nth-child(7) { --k: 7 } .menu-big li:nth-child(8) { --k: 8 } .menu-big li:nth-child(9) { --k: 9 }
