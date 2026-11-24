@@ -394,7 +394,7 @@ EVENTS2 = [
  ("industrial", 1814, 0, 0, "01-01", "Seren Gomer", "Seren Gomer",
   "The first issue of Seren Gomer appears in Swansea, the first weekly newspaper in Welsh.",
   "Cyhoeddir rhifyn cyntaf Seren Gomer yn Abertawe, y papur newydd wythnosol cyntaf yn Gymraeg.", 0, "", "Seren_Gomer"),
- ("industrial", 1823, 0, 0, "", "The Red Lady is found", "Darganfod Dynes Goch Pafiland",
+ ("industrial", 1823, 0, 0, "", "The Red Lady is found", "Darganfod Dynes Goch Paviland",
   "William Buckland digs in Goat’s Hole cave on Gower and finds a skeleton stained red. It is the oldest ceremonial burial known in western Europe.",
   "Mae William Buckland yn cloddio yn ogof Goat’s Hole ar Benrhyn Gŵyr ac yn dod o hyd i sgerbwd wedi’i liwio’n goch. Dyma’r gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop.", 0, "paviland", "Red_Lady_of_Paviland"),
  ("industrial", 1830, 1, 0, "", "Copperopolis", "Copperopolis",

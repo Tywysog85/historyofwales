@@ -341,7 +341,7 @@ ADD["The Red Lady is found"] = dict(en=[
     "## Ogof sawl oes",
     "Goat’s Hole yw safle cyfoethocaf yr Hen Oes Gerrig Uchaf Gynnar yn Ynysoedd Prydain, ac ynddi mae unig gladdedigaeth seremonïol yr oes honno ym Mhrydain.[[cite:g13-antiquity-1998]] Mae Amgueddfa Cymru wedi galw’r Ddynes Goch y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop.[[cite:paviland-museum]]",
     "## Balchder Gŵyr",
-    "Heddiw cedwir yr esgyrn yn Amgueddfa Hanes Natur Prifysgol Rhydychen, yn y brifysgol lle bu Buckland yn athro.[[cite:paviland-oumnh,g13-buckland-1823]] Mae’r ogof ar Benrhyn Gŵyr, a ddaeth yn 1956 yn Ardal o Harddwch Naturiol Eithriadol gyntaf y Deyrnas Unedig, ac mae Dynes Goch Pafiland yn un o drysorau’r penrhyn.[[cite:g08-herald-gower]]",
+    "Heddiw cedwir yr esgyrn yn Amgueddfa Hanes Natur Prifysgol Rhydychen, yn y brifysgol lle bu Buckland yn athro.[[cite:paviland-oumnh,g13-buckland-1823]] Mae’r ogof ar Benrhyn Gŵyr, a ddaeth yn 1956 yn Ardal o Harddwch Naturiol Eithriadol gyntaf y Deyrnas Unedig, ac mae Dynes Goch Paviland yn un o drysorau’r penrhyn.[[cite:g08-herald-gower]]",
 ])
 
 # ---------------------------------------------------------------- The Menai Bridge

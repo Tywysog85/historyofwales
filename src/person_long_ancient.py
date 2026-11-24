@@ -40,9 +40,9 @@ LONG["red-lady-of-paviland"] = dict(
         "He was taken straight to Oxford in 1823, and he is still on display there. In December 2007 he came back to Wales for a new exhibition at the National Museum in Cardiff, and for two centuries there have been calls for him to come back to Wales, and to Swansea, for good.[[cite:g46-bbc-paviland-2023,g46-bbc-paviland-2007,paviland-museum,g46-conv-paviland]]",
     ],
     cy=[
-        "Nid boneddiges o gwbl yw Dynes Goch Pafiland, ond gŵr ifanc a roddwyd i orffwys yn ofalus iawn mewn ogof ar arfordir Gŵyr tua 33,000 o flynyddoedd yn ôl. Lliwiwyd ei esgyrn ag ocr coch a’i gladdu gydag addurniadau o gregyn ac ifori. Ef yw’r gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop, ac un o bobl gyntaf Cymru y gallwn adrodd eu hanes.[[cite:paviland-museum,paviland-oumnh,g13-buckland-1823]]",
+        "Nid boneddiges o gwbl yw Dynes Goch Paviland, ond gŵr ifanc a roddwyd i orffwys yn ofalus iawn mewn ogof ar arfordir Gŵyr tua 33,000 o flynyddoedd yn ôl. Lliwiwyd ei esgyrn ag ocr coch a’i gladdu gydag addurniadau o gregyn ac ifori. Ef yw’r gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop, ac un o bobl gyntaf Cymru y gallwn adrodd eu hanes.[[cite:paviland-museum,paviland-oumnh,g13-buckland-1823]]",
         "|| Pryd | Tua 33,000 i 34,000 o flynyddoedd yn ôl, yn Oes yr Iâ ddiwethaf",
-        "|| Ble | Twll yr Afr, Pafiland, rhwng Porth Einon a Rhosili yng Ngŵyr",
+        "|| Ble | Twll yr Afr, Paviland, rhwng Porth Einon a Rhosili yng Ngŵyr",
         "|| Fe’i cafwyd | 1823, gan William Buckland",
         "|| Fe’i claddwyd gyda | Ocr coch, cregyn gwichiaid, rhodenni a modrwyau o ifori mamoth",
         "|| Heddiw | Amgueddfa Hanes Natur Prifysgol Rhydychen",

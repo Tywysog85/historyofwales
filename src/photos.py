@@ -2,7 +2,7 @@
 # key -> (Commons file name, caption EN, caption CY)
 PLACE_PHOTOS = {
  "pontnewydd": ("Ogof_Bontnewydd_Pontnewydd_Cave_Sir_Ddinbych_08.JPG", "The mouth of Pontnewydd Cave", "Ceg Ogof Bontnewydd"),
- "paviland": ("Goat's_Hole_Paviland.jpg", "Goat’s Hole, Paviland, on the Gower cliffs", "Twll yr Afr, Pafiland, ar glogwyni Gŵyr"),
+ "paviland": ("Goat's_Hole_Paviland.jpg", "Goat’s Hole, Paviland, on the Gower cliffs", "Twll yr Afr, Paviland, ar glogwyni Gŵyr"),
  "pentreifan": ("Pentre_Ifan_-neolithic_dolmen_-Wales-1June2009.jpg", "Pentre Ifan cromlech", "Cromlech Pentre Ifan"),
  "orme": ("Great_Orme_Copper_Mines_-_geograph.org.uk_-_2427624.jpg", "The Bronze Age copper mines on the Great Orme", "Mwyngloddiau copr Oes yr Efydd ar y Gogarth"),
  "stdavids": ("St_Davids_Cathedral_Wales_Pembrokeshire.jpg", "St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"),

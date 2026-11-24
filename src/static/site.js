@@ -97,7 +97,7 @@
     var chip = $("#journey-chip"); if (!chip) return;
     var n = count(j), tot = +chip.dataset.total || 118;
     $("#journey-n").textContent = n;
-    chip.setAttribute("aria-label", n + T(" read: your journey", " wedi’u darllen: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
+    chip.setAttribute("aria-label", n + T(" pages read: your journey", " tudalen wedi’u darllen: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
     chip.title = T("Pages you have read. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u darllen. Tapiwch i weld eich taith a’ch bathodynnau.");
     $("#journey-ring").setAttribute("stroke-dasharray", Math.min(100, n / tot * 100).toFixed(1) + " 100");
   }

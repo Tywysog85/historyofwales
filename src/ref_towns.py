@@ -315,7 +315,7 @@ TOWNS = {
     "Rhedodd rheilffordd deithwyr gyntaf y byd o Abertawe i’r Mwmbwls o 1807.", ["firsts.html"]),
   T("Rhossili", "Rhosili", "probably ‘Sulien’s moor’", "‘rhos Sulien’ yn ôl pob tebyg",
     "At the tip of Gŵyr, near Paviland cave where the Red Lady was buried about 33,000 years ago.",
-    "Ar flaen Gŵyr, ger ogof Pafiland lle claddwyd y Ddynes Goch tua 33,000 o flynyddoedd yn ôl.", ["place-paviland.html"], (51.5690, -4.2910)),
+    "Ar flaen Gŵyr, ger ogof Paviland lle claddwyd y Ddynes Goch tua 33,000 o flynyddoedd yn ôl.", ["place-paviland.html"], (51.5690, -4.2910)),
   T("Gorseinon", "Gorseinon", "Einon’s marsh (cors + Einon)", "cors Einon",
     "A coal and tinplate town of the 1800s, where the Revival of 1904 began at nearby Loughor under Evan Roberts.",
     "Tref glo a thunplat yn yr 1800au, lle dechreuodd Diwygiad 1904 yng Nghasllwchwr gerllaw dan Evan Roberts.", ["person-evan-roberts.html"]),
