@@ -216,3 +216,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - 15,160 sentences (new and changed people and places pages) gave 3,000+ flags; reading only flags with a grammar note, plus close misspellings, left ~1,500 lines and 80 fixes. Clone the fix copy with `git clone --no-checkout`, set `core.autocrlf false`, then check out: no line-ending noise.
 - A global find-and-replace must skip `src/library_texts/` (old books such as Cymru Fu keep their own spelling, e.g. `y darfodedigaeth`).
 - More slips: `o Orseinon`, `y ddarfodedigaeth`, `gyda thua`, `ym mhob`/`ym mhlwyf` (not `yn mhob`), `ym Mehefin`, `eu hiarll`, `y drydedd Gamp Lawn`, `pedwaredd fuddugoliaeth`, `dim gwrthwynebiad` (no mutation after `dim`), `tri phorthcwlis`, `tri llys`, `yn fyrdwn`, `y ddringfa`.
+
+### "Use my location" never guesses (24 November 2026)
+- All "Use my location" buttons (home, Places map, Plan a day out) go through `hwFindMe` in `src/static/site.js`; the castles map has its own in `castles.js`.
+- A browser that was allowed once does not ask again, and a PC with Windows Location off answers with a rough guess from the internet connection (Ifan got Chepstow). So: a fix rougher than 3 km, or one outside Wales, fails with a plain "type your town" message; never start from a guessed town.
+- Test with Playwright: `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`, click the button, read the message.
