@@ -14,9 +14,10 @@ except ImportError:  # pragma: no cover
 SHORT = 220          # short side of a small copy, in pixels (a 72 px picture on a phone with a sharp screen)
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _WANT = {}           # "t/<name>.webp" -> picture in src/static
+_SHORT = {}          # "t/<name>.webp" -> its short side, when not SHORT (the 3D page's cards, 400)
 
 
-def thumb(rel):
+def thumb(rel, short=SHORT):
     """The small copy of a picture kept on the site (gallery/x-s.webp, photos/y-s.webp, legends/z-s.webp ...)."""
     if not OK or not rel or rel.startswith(("http:", "https:", "t/")):
         return rel
@@ -24,8 +25,9 @@ def thumb(rel):
     if not os.path.exists(src):
         return rel
     name = "t/" + rel.rsplit(".", 1)[0].replace("/", "-")
-    name = (name[:-2] if name.endswith("-s") else name) + ".webp"
+    name = (name[:-2] if name.endswith("-s") else name) + ("" if short == SHORT else f"-{short}") + ".webp"
     _WANT[name] = src
+    _SHORT[name] = short
     return name
 
 
@@ -33,10 +35,11 @@ def write(out):
     """Make every small copy asked for during the build. Returns how many."""
     os.makedirs(os.path.join(out, "t"), exist_ok=True)
     for name, src in _WANT.items():
+        short = _SHORT.get(name, SHORT)
         with Image.open(src) as im:
             im.load()
             w, h = im.size
-            k = SHORT / min(w, h)
+            k = short / min(w, h)
             if k < 1:
                 im = im.resize((max(1, round(w * k)), max(1, round(h * k))), Image.LANCZOS)
             im.save(os.path.join(out, name), "WEBP", quality=74, method=5)

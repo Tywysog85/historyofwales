@@ -111,6 +111,29 @@ THE SOFTWARE.
   if (!gate || framed || location.hash === "#go") go();
   else document.getElementById("hw-go").addEventListener("click", go);
 })();
-</script></body></html>
+</script><script id="hw-cy">(function () {
+  var cy = /[?#&]cy\b/.test(location.search + location.hash); try { cy = cy || /\/cy\//.test(document.referrer); } catch (e) {}
+  if (!cy) return;
+  var T = {"Explore in 3D": "Crwydro mewn 3D", "Orbit": "Troi", "Map": "Map", "Fullscreen": "Sgrin gyfan", "Close": "Cau",
+    "Reconstruction notes": "Nodiadau’r ailgread", "Terrain credits": "Cydnabod y tir", "History of Wales": "Hanes Cymru",
+    "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", "Caerphilly Castle in about 1326": "Castell Caerffili tua 1326", "Caerphilly Castle": "Castell Caerffili",
+    "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
+  function one(n) {
+    var t = n.nodeValue, k = t.trim(), m;
+    if (T[k]) n.nodeValue = t.replace(k, T[k]);
+    else if ((m = k.match(/^About (\d+) MB to load: best on Wi-Fi\.$/))) n.nodeValue = "Tua " + m[1] + " MB i’w lwytho: gorau ar Wi-Fi.";
+    else if (/ in 3D: about this model$/.test(k)) n.nodeValue = t.replace(k, "← Castell Caerffili mewn 3D: am y model hwn");
+  }
+  function all(root) { var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) one(n); }
+  function go() {
+    document.documentElement.lang = "cy";
+    [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
+    all(document.body);
+    new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { n.nodeType === 3 ? one(n) : n.nodeType === 1 && all(n); }); }); })
+      .observe(document.body, {childList: true, subtree: true});
+  }
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", go) : go();
+})();</script>
+</body></html>
 
 

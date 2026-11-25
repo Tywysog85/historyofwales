@@ -10,6 +10,7 @@ Each one lives in src/static/recon/<id>/ (written by tools/add_recon.py from his
 To add one: run tools/add_recon.py, then add its line below. Text in "I" (EDITORIAL.md): it is Ifan's own work.
 """
 import os
+import thumbs as TH   # 600 x 400 copies of the posters for the cards (seventh site check, 25 Nov 2026)
 
 RECONS = [
     dict(id="harlech", place="harlech", era="medieval", mb=24,
@@ -264,7 +265,7 @@ def place_block(pid, bi, e):
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
-            f'<p class="muted rc-credit">{bi("The labels inside the 3D are in English.", "Mae’r labeli yn y 3D yn Saesneg.")}</p>'
+            f'<p class="muted rc-credit l-cy" lang="cy">Mae’r botymau yn y 3D yn Gymraeg; mae’r nodiadau ynddo yn Saesneg.</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
@@ -289,7 +290,7 @@ def near_cards(lat, lon, places, bi, e, within=10):
 
 def cards_one(r, bi, e):
     return (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
-            f'<img src="recon/{r["id"]}/poster.webp" alt="" loading="lazy" decoding="async"></span>'
+            f'<img src="{TH.thumb(f"recon/{r["id"]}/poster.webp", 400)}" alt="" loading="lazy" decoding="async"></span>'
             f'<span class="p-ico" aria-hidden="true">3D</span>'
             f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
 

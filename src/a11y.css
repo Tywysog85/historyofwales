@@ -17,3 +17,8 @@
 }
 /* "Skip to content" shows on top of everything the moment a keyboard reaches it */
 .skip:focus, .skip:focus-visible { left: 0; z-index: 1000; outline: 3px solid var(--gold, #e8c65a); outline-offset: -3px }
+
+/* The dates beside the age you are in, in the Menu and footer lists, at full strength: 4.45:1 was just under 4.5:1 (seventh site check, 25 Nov 2026) */
+:root :is(.menu-more, .foot-cols) a:is(.on, [aria-current]) .m-dates { opacity: 1 }
+/* The same on person pages: the dates on the highlighted card of the person you are reading, in "Living at the same time" */
+:root .same-time .st-row a[aria-current] .st-t :not(b) { color: #d7dae0 }

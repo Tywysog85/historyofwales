@@ -56,6 +56,34 @@ GATE = """<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:gri
 </div></div>"""
 
 
+# Welsh buttons in the viewer for readers who come from a Welsh page (seventh site check, 25 Nov 2026): when the page
+# that opened it is under /cy/ (or the address has #cy / ?cy), the gate, the buttons and the back link switch to
+# Cymraeg. Ifan's own notes and stop words stay in English. __TCY__ / __TEN__: the model's Welsh and English titles.
+CY_JS = r"""<script id="hw-cy">(function () {
+  var cy = /[?#&]cy\b/.test(location.search + location.hash); try { cy = cy || /\/cy\//.test(document.referrer); } catch (e) {}
+  if (!cy) return;
+  var T = {"Explore in 3D": "Crwydro mewn 3D", "Orbit": "Troi", "Map": "Map", "Fullscreen": "Sgrin gyfan", "Close": "Cau",
+    "Reconstruction notes": "Nodiadau’r ailgread", "Terrain credits": "Cydnabod y tir", "History of Wales": "Hanes Cymru",
+    "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", "__TEN__": "__TCY__", "__TENS__": "__TCYS__",
+    "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
+  function one(n) {
+    var t = n.nodeValue, k = t.trim(), m;
+    if (T[k]) n.nodeValue = t.replace(k, T[k]);
+    else if ((m = k.match(/^About (\d+) MB to load: best on Wi-Fi\.$/))) n.nodeValue = "Tua " + m[1] + " MB i’w lwytho: gorau ar Wi-Fi.";
+    else if (/ in 3D: about this model$/.test(k)) n.nodeValue = t.replace(k, "← __TCYS__ mewn 3D: am y model hwn");
+  }
+  function all(root) { var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) one(n); }
+  function go() {
+    document.documentElement.lang = "cy";
+    [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
+    all(document.body);
+    new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { n.nodeType === 3 ? one(n) : n.nodeType === 1 && all(n); }); }); })
+      .observe(document.body, {childList: true, subtree: true});
+  }
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", go) : go();
+})();</script>"""
+
+
 def gate(s, rid, mb):
     """The tap-to-start screen and the site's own head tags. Ifan's model and code are not touched."""
     sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -73,6 +101,9 @@ def gate(s, rid, mb):
         s = s.replace("<title>", '<meta name="robots" content="noindex">\n<title>', 1)
     if 'id="hw-gate"' not in s:
         s = s.replace("<body>", "<body>\n" + html, 1)
+    s = re.sub(r'<script id="hw-cy">.*?</script>\n?', "", s, flags=re.S)   # always the newest copy
+    t_en, t_cy = (r.get("title") or (title, title))[:2]
+    s = s.replace("</body>", CY_JS.replace("__TENS__", t_en.split(" in about")[0].split(" in ")[0]).replace("__TEN__", t_en).replace("__TCYS__", t_cy.split(" tua ")[0].split(" yn ")[0]).replace("__TCY__", t_cy) + "\n</body>", 1)
     return s
 
 

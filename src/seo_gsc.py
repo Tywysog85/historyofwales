@@ -658,7 +658,7 @@ T5 = {
     "text-ystorie.html": "Ystorie Kymru: A Welsh History From Brutus",
     "person-dennis-coslett.html": "Dennis Coslett: Free Wales Army Commandant and Rebel Poet",
     "person-gwydre.html": "Gwydre Son of Arthur: Who Fell on the Preseli Hills",
-    "person-nest.html": "Nest Ferch Rhys: The Helen of Wales and Her Sons",
+    "person-nest.html": "Nest ferch Rhys: The Helen of Wales and Her Sons",
     "person-r-s-thomas.html": "R. S. Thomas: Poet-Priest of Llŷn Nominated for the Nobel",
     "person-thomas-gee.html": "Thomas Gee of Denbigh: Y Faner and the Tithe War",
     "person-urien-rheged.html": "Urien Rheged: Greatest King of the Old North",

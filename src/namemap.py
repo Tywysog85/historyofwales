@@ -87,7 +87,7 @@ def card(r, have):
     words = N.words_html(r["cy"], bi)
     go = (bi(f"Read the history of {r['en']}", f"Darllen hanes {r['cy']}") if own else bi(f"{r['en']} in the list of towns and villages", f"{r['cy']} yn rhestr y trefi a’r pentrefi"))
     return (f'<article class="nm-card" id="n-{r["id"][5:]}" data-card hidden><p class="eyebrow">{bi(r["la"], r["laCy"])}</p>'
-            f'<h3 class="keep-case" lang="cy">{_e(r["cy"])}</h3>{sub}'
+            f'<h2 class="keep-case" lang="cy">{_e(r["cy"])}</h2>{sub}'
             f'<p class="nm-m"><b>{bi("Means", "Ystyr")}:</b> {bi(r["mEn"], r["mCy"])}</p>{words}'
             f'<p class="nm-go"><a class="btn" href="{href}">{go} →</a></p></article>')
 
@@ -152,7 +152,7 @@ CSS = """
 .nm-pin text{font:600 19px var(--f-display);fill:var(--ink,#fff);text-anchor:middle;paint-order:stroke;stroke:var(--night);stroke-width:5px}
 .nm-side{min-width:0}
 .nm-card,.nm-start{background:var(--slate);border:1px solid var(--line);border-top:3px solid var(--gold,#e8c65a);border-radius:14px;padding:1.1rem 1.2rem 1.2rem;scroll-margin-top:5.5rem}
-.nm-card h3{font:600 clamp(1.6rem,5vw,2.1rem)/1.15 var(--f-display);margin:.1rem 0 0;overflow-wrap:anywhere}
+.nm-card h2{font:600 clamp(1.6rem,5vw,2.1rem)/1.15 var(--f-display);margin:.1rem 0 0;overflow-wrap:anywhere}
 .nm-en{margin:.2rem 0 0;font:500 .85rem var(--f-mono);color:var(--muted)}
 .nm-m{margin:.7rem 0 0;color:var(--gold,#e8c65a);font-size:1.05rem}.nm-m b{color:var(--muted);font-weight:500}
 .nm-card .tn-parts{margin-top:.9rem}.nm-card .tn-n{display:none}.nm-card .tw-parts{margin:0}
@@ -167,7 +167,7 @@ function show(n,scroll){var c=document.getElementById("n-"+n),d=map.querySelecto
 [].forEach.call(document.querySelectorAll("[data-card]"),function(x){x.hidden=x!==c});start.hidden=true;
 if(cur)cur.classList.remove("sel");cur=d;d.classList.add("sel");
 var x=+d.getAttribute("data-x"),y=+d.getAttribute("data-y");pin.setAttribute("transform","translate("+x+" "+y+")");pin.classList.add("on");
-label.textContent=c.querySelector("h3").textContent;var a=x<90?"start":x>510?"end":"middle";label.setAttribute("text-anchor",a);
+label.textContent=c.querySelector("h2").textContent;var a=x<90?"start":x>510?"end":"middle";label.setAttribute("text-anchor",a);
 d.parentNode.appendChild(d);
 try{history.replaceState(null,"","#n-"+n)}catch(err){}
 if(scroll){var r=c.getBoundingClientRect();if(r.top>innerHeight-80||r.bottom<0)c.scrollIntoView({behavior:"smooth",block:"start"})}}
