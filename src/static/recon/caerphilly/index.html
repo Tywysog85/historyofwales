@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Caerphilly Castle · Castell Caerffili</title><style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:#c5d0c5;color:white;font-family:"Segoe UI",Arial,sans-serif}canvas{display:block;width:100%;height:100%;touch-action:none}
+header,footer{position:absolute;left:0;right:0;pointer-events:none;text-shadow:0 1px 10px #19261b88}header{top:0;padding:29px clamp(18px,3.1vw,48px) 65px;background:linear-gradient(180deg,#101b1be8,#111d1b59 67%,transparent);text-shadow:0 2px 14px #091210c0}
+header p{font-family:system-ui,sans-serif;font-size:.875rem;letter-spacing:.09em;margin:0 0 5px;color:#f0cf98}
+h1{font:normal clamp(2rem,4.3vw,4.35rem)/.98 Georgia,'Times New Roman',serif;margin:0;letter-spacing:-.038em;color:#f1eadb}footer{bottom:0;padding:50px clamp(12px,3.5vw,48px) 18px;background:linear-gradient(transparent,#14231dd4);}.controls-row{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}.controls-row nav{min-width:0}.controls-row .tools{flex:none}nav,.tools{display:flex;gap:4px;pointer-events:auto;flex-wrap:wrap}button{font:inherit;font-size:12px;cursor:pointer;border:1px solid #ffffff56;border-radius:5px;background:#192a24d9;color:#f1f2e9;padding:9px 12px}button[aria-pressed=true]{background:#f1eee3;color:#25372f;border-color:#f1eee3}button:hover{border-color:white}button:focus-visible,canvas:focus-visible{outline:3px solid #f7c97c;outline-offset:-3px}.tools button{min-width:34px}#loading{position:absolute;top:45%;left:50%;transform:translateX(-50%);background:#25392e;color:white;border-radius:5px;padding:15px;max-width:85%}@media(max-width:640px){footer{padding:25px 12px 12px}nav{gap:3px}button{font-size:11px;padding:8px}.tools{margin-left:auto}}@media(max-height:340px){footer{padding:12px}}
+
+.view-hint{margin:9px 0 0;font-size:13px;line-height:1.45;color:#fff;text-shadow:0 1px 3px #102019,0 1px 7px #102019}
+.view-hint .touch{display:none}
+@media(pointer:coarse){.view-hint .mouse{display:none}.view-hint .touch{display:inline}}
+footer{background:linear-gradient(transparent 0%,#14231dd9 42%,#14231def)}
+#view-caption{display:flex;flex-wrap:wrap;align-items:center;gap:5px 20px;margin:0 0 12px;color:#fff8e9;text-shadow:0 1px 5px #07120f}
+#view-caption[hidden]{display:none}
+#view-title{font:400 clamp(21px,2.4vw,32px)/1.1 Baskerville,Georgia,serif;margin:0}
+#view-description{flex:1 1 360px;max-width:68ch;margin:0;font-size:15px;line-height:1.4}
+@media(max-width:640px){#view-caption{flex-direction:column;align-items:flex-start;gap:4px;margin-bottom:9px}#view-description{flex:0 1 auto;font-size:13px;line-height:1.3}}
+@media(max-height:400px){#view-caption{gap:3px 12px;margin-bottom:6px}#view-title{font-size:19px}#view-description{font-size:12px;line-height:1.2}footer{padding-top:15px}}
+@media(max-width:810px){header{padding-top:20px;padding-bottom:37px}}
+@media(max-width:560px){header p{font-size:.78rem}}
+@media(max-height:560px) and (orientation:landscape){header{padding:12px 16px 25px}h1{font-size:1.9rem}header p{font-size:.75rem}}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.header-tools{position:relative;max-width:100%;pointer-events:auto}
+.header-buttons{display:flex;align-items:center;gap:8px}
+.header-buttons button,#notes .close{font:400 .875rem/1.25 system-ui,sans-serif;color:#f1eadb;background:#18211de8;border:1px solid #d9ccb44b;border-radius:5px;min-height:42px;padding:.5rem .75rem;white-space:nowrap}
+.header-buttons button:hover,#notes .close:hover,.header-buttons [aria-expanded=true]{border-color:#e4c18a}
+.header-buttons button:disabled{opacity:.65;cursor:default}
+#map-panel{position:absolute;right:0;top:calc(100% + 8px);width:min(292px,calc(100vw - 36px),65vh);box-sizing:border-box;padding:6px;background:#17211ef5;border:1px solid #d9ccb477;border-radius:6px;box-shadow:0 6px 16px #10181360;z-index:2}
+#plan{width:100%;height:auto;border-radius:3px}
+#viewer-status:not(:empty){position:absolute;top:calc(100% + 6px);right:0;background:#17211e;color:#f1eadb;border-radius:4px;padding:6px 10px}
+#notes{box-sizing:border-box;width:min(565px,calc(100% - 28px));max-height:calc(100dvh - 36px);overflow:auto;padding:24px clamp(18px,4vw,30px);color:#f1eadb;background:#19241e;border:1px solid #a79d83;border-radius:8px;box-shadow:0 16px 70px #10151088}
+#notes::backdrop{background:#09120eb3}
+#notes .close{float:right;margin:0 0 8px 12px}
+#notes h2{font:normal 1.8rem/1.1 Georgia,'Times New Roman',serif;margin:0 0 16px}
+#notes h3{font-size:1rem;margin:18px 0 7px}
+#notes p,#notes li{font-size:.94rem;line-height:1.5}
+#notes ul{padding-left:1.25rem}#notes a{color:#f0cf98}
+@media(max-width:680px){header{display:block}.header-tools{width:fit-content;margin-top:9px}.header-buttons{gap:5px}.header-buttons button{font-size:.8rem;min-height:36px;padding:.36rem .54rem}#map-panel{left:0;right:auto}}
+@media(max-height:400px) and (min-width:561px){header{display:flex}.header-tools{margin:0}.header-buttons{gap:4px}.header-buttons button{min-height:31px;font-size:.78rem;padding:.35rem .48rem}#map-panel{left:auto;right:0;width:min(240px,52vh)}}
+.controls-row nav,.controls-row .tools{gap:6px}
+.controls-row .tools{margin-left:auto}
+.controls-row button{font:400 .875rem/normal system-ui,sans-serif;min-height:42px;padding:.5rem .75rem;white-space:nowrap}
+.controls-row .tools button{width:43px;padding:0;font-size:1.2rem;line-height:1}
+.controls-row #spin{width:auto;font-size:.875rem;padding:0 .85rem}
+@media(max-width:560px){
+ .controls-row nav{gap:4px}
+ .controls-row nav button{font-size:.78rem;min-height:35px;padding:.31rem .51rem}
+ .controls-row .tools button{width:39px;min-height:37px}
+}
+</style><!-- Three.js license
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+--></head><body>
+<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
+<div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Caerphilly Castle in about 1326</p>
+<button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
+<p style="margin:10px 0 14px;font-size:.85rem">About 55 MB to load: best on Wi-Fi.</p>
+<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/caerphilly" style="color:#edca90">← Caerphilly Castle in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+</div></div><canvas tabindex="0" id="scene" aria-describedby="view-hint" aria-label="Interactive 3D reconstruction of Caerphilly Castle. Use the view buttons for keyboard navigation."></canvas><header>
+  <div class="identity"><p><span lang="cy">Castell Caerffili</span> · c. 1326</p><h1>Caerphilly Castle</h1></div>
+  <div class="header-tools">
+    <div class="header-buttons" role="group" aria-label="Viewer tools">
+      <button type="button" id="map-toggle" aria-expanded="false" aria-controls="map-panel">Map</button>
+      <button type="button" id="notes-open" aria-haspopup="dialog" aria-controls="notes">Reconstruction notes</button>
+      <button type="button" id="fullscreen" aria-label="Enter fullscreen">Fullscreen</button>
+    </div>
+    <div id="map-panel" hidden><canvas id="plan" width="560" height="390" role="img" aria-label="Plan of Caerphilly Castle"></canvas></div>
+    <span id="viewer-status" role="status"></span>
+  </div>
+</header>
+<dialog id="notes" aria-labelledby="notes-title"></dialog><div id="loading" role="status">Loading the castle…</div><footer><div id="view-caption" aria-live="polite" aria-atomic="true" hidden><h2 id="view-title"></h2><p id="view-description"></p></div><div class="controls-row"><nav aria-label="Camera views"><button data-view="Castle island">Castle island</button><button data-view="East gatehouse">East gatehouse</button><button data-view="Great Hall">Great Hall</button><button data-view="Western island">Western island</button><button data-view="Water defences">Water defences</button></nav><div class="tools"><button id="spin" aria-pressed="false">Orbit</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button></div></div><p class="view-hint" id="view-hint"><span class="mouse">Hold the left mouse button and drag to rotate around the castle. Hold the right mouse button and drag to move the view sideways or up and down. Scroll up to zoom in or down to zoom out.</span><span class="touch">Drag with one finger to rotate the view. Pinch with two fingers to zoom in or out.</span></p></footer><script type="application/octet-stream" id="skydata" data-parts="1"></script><script type="application/octet-stream" id="data" data-parts="3"></script><script>
+/* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
+   the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
+   tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
+(function () {
+  var V = "87530468fb", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  async function go() {
+    if (gate) gate.remove();
+    try {
+      await Promise.all([].map.call(el, async function (s) {
+        var n = +s.dataset.parts, bits = [];
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
+        s.textContent = (await Promise.all(bits)).join("");
+      }));
+    } catch (err) {
+      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;
+    }
+    var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
+  }
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!gate || framed || location.hash === "#go") go();
+  else document.getElementById("hw-go").addEventListener("click", go);
+})();
+</script></body></html>
+
+

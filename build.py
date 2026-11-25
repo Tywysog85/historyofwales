@@ -3644,7 +3644,7 @@ def play_index():
 def courts_page():
     """/en/3d/ (/cy/3d/): every court of the princes in 3D on one page, so the folder's own address is a real page
     and the Menu has one place to send people (Ifan, 16 November 2026: every page easy to find)."""
-    # Three groups (Ifan, 24 Nov 2026): castles (Harlech, Dolwyddelan, Dinefwr), courts on a mound (Sycharth, Glyndyfrdwy), the princes' courts
+    # Groups (Ifan, 24 and 25 Nov 2026): castles, abbeys and ancient sites, the princes' courts. Was: castles (Harlech, Dolwyddelan, Dinefwr), courts on a mound (Sycharth, Glyndyfrdwy), the princes' courts
     in_grp = {k: set(h for h, *_ in COURTS.games(k)) for k in ("castle", "mound")}
     courts = [x for x in TOURS if not any(x[0] in v for v in in_grp.values())]
     castle_cards = "".join(play_card(x) for x in TOURS if x[0] in in_grp["castle"])
@@ -3655,10 +3655,12 @@ def courts_page():
                  "Cerddwch i mewn i gestyll, llysoedd y tywysogion, abatai a henebion hynafol Cymru, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
             # Castles in 3D first, then the princes' courts (Ifan, 24 Nov 2026; Courts on a Mound removed again the same day)
             + (section(f'<div class="play-grid">{R3D.cards(bi, e)}{castle_cards}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready() else "")
+            # Ifan's Strata Florida and Pentre Ifan (25 Nov 2026): an abbey and a tomb of about 3600 BC, in a group of their own
+            + (section(f'<div class="play-grid">{R3D.cards(bi, e, "abbey")}</div>', "Abbeys and Ancient Sites in 3D", "Abatai a Safleoedd Hynafol mewn 3D") if R3D.ready("abbey") else "")
             + (section(f'<div class="play-grid">{mound_cards}</div>', "Courts on a Mound", "Llysoedd ar Domen") if mound_cards else "")
             + section(f'<div class="play-grid">{"".join(play_card(x) for x in courts)}</div>', "Courts in 3D", "Llysoedd mewn 3D", top=not R3D.ready())
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
-    return page("courts.html", "Wales in 3D · History of Wales", "Walk through Wales in 3D: the castles of Harlech, Dolwyddelan and Dinefwr, and the princes’ courts of Llys Rhosyr, Aberffraw, Garth Celyn, Sycharth and Glyndyfrdwy.",
+    return page("courts.html", "Wales in 3D · History of Wales", "Walk through Wales in 3D: the castles of Harlech, Caerphilly, Conwy, Dinefwr, Dolbadarn and Dolwyddelan, Strata Florida Abbey, the Pentre Ifan tomb, and the princes’ courts of Llys Rhosyr, Aberffraw, Garth Celyn, Sycharth and Glyndyfrdwy.",
                 main, era="medieval", og_type="website", active="map.html")
 
 

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Explore an interactive reconstruction of Strata Florida Abbey and its cloister around 1270.">
+<meta name="robots" content="noindex">
+<title>Strata Florida Abbey, circa 1270</title>
+<style>
+:root{color-scheme:dark;--paper:#f1eadb;--muted:#cdc4b5;--bronze:#e5ba79;--panel:#1a211c;--edge:#d9ccb44b;--sans:system-ui,sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#27342f;color:var(--paper);font-family:var(--sans)}button,a{font:inherit}button{cursor:pointer;color:inherit;background:none;border:1px solid transparent}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}button:hover{background:#e7d5b322}button[aria-pressed=true]{background:#e4c18a;color:#221e17;border-color:#e4c18a}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#scene:focus-visible{outline-offset:-4px}
+header{pointer-events:none;position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:29px clamp(18px,3.1vw,48px) 65px;background:linear-gradient(180deg,#101b1be8,#111d1b59 67%,transparent)}
+.identity{margin:0;text-shadow:0 2px 14px #091210c0}
+.identity p{margin:0 0 5px;color:#f0cf98;font-size:.875rem;letter-spacing:.09em}
+h1{font:normal clamp(2rem,4.3vw,4.35rem)/.98 var(--serif);margin:0;letter-spacing:-.038em}
+.header-actions{pointer-events:auto;display:flex;gap:8px;align-items:center}
+.chip,.tool,.tour button,.close{border:1px solid var(--edge);background:#18211de8;border-radius:5px;min-height:42px;padding:.5rem .75rem}
+.chip{font-size:.875rem;white-space:nowrap}
+#map-toggle{min-width:55px}
+#map-panel{position:absolute;top:88px;right:clamp(18px,3.1vw,48px);background:#17211eee;border:1px solid var(--edge);border-radius:6px;width:min(282px,calc(100vw - 36px));padding:8px;box-shadow:0 12px 32px #1018136e}
+#plan{width:100%;height:auto;display:block;border-radius:3px}
+.footer-actions{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:flex-end}.controls{pointer-events:auto;display:flex;gap:6px;flex:none;margin-left:auto}
+.tool{width:43px;padding:0;font-size:1.2rem;line-height:1}
+#spin{font-size:.875rem;width:auto;padding:0 .85rem}.tour button[aria-pressed=true],.tool[aria-pressed=true]{background:#e4c18a;color:#221e17;border-color:#e4c18a}
+footer{position:absolute;inset:auto 0 0;pointer-events:none;padding:53px clamp(18px,3.1vw,48px) calc(21px + env(safe-area-inset-bottom));background:linear-gradient(0deg,#101918fa,#101918b9 68%,transparent)}
+.caption{display:grid;grid-template-columns:max-content minmax(0,66ch);align-items:center;gap:6px 17px;margin-bottom:11px;text-shadow:0 2px 10px #081310}
+.caption h2{font:normal clamp(1.25rem,2.3vw,1.85rem)/1.05 var(--serif);margin:0}
+.caption p{margin:0;color:#f3e8d5;font-size:.91rem;max-width:66ch}
+.tour{display:flex;flex-wrap:wrap;gap:6px;width:fit-content;pointer-events:auto}
+.tour button{white-space:nowrap;font-size:.875rem}
+.hint{margin:9px 0 0;color:#f4eddf;font-size:.875rem}.touch-hint{display:none}@media(pointer:coarse){.mouse-hint{display:none}.touch-hint{display:inline}}
+#loading{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);padding:18px 24px;background:#16221fed;border:1px solid var(--edge);border-radius:6px;text-align:center;width:min(360px,90%)}
+dialog{border:1px solid var(--edge);border-radius:9px;background:#19241e;color:var(--paper);width:min(600px,calc(100% - 28px));max-height:calc(100dvh - 48px);padding:25px 28px;box-shadow:0 16px 70px #0b120c99}
+dialog::backdrop{background:#09120eb3}
+dialog h2{font:normal 2rem/1 var(--serif);margin:0 0 .9rem}
+dialog p,dialog ul{color:#e5dccd;line-height:1.55}
+dialog a{color:#edca90}dialog li{margin:.28rem 0}.close{float:right}
+[hidden]{display:none!important}
+@media(max-width:810px){.caption{grid-template-columns:minmax(0,1fr);justify-items:start;gap:4px;text-align:left}header{padding-top:20px;padding-bottom:37px}.caption p{font-size:.84rem;max-width:60ch}footer{padding-top:43px}}
+@media(max-width:560px){header{display:block}.identity p{font-size:.78rem}.header-actions{margin-top:10px;gap:5px}.chip{min-height:35px;padding:.33rem .54rem;font-size:.83rem}#map-panel{top:112px;right:18px;width:216px}.tool{width:39px;min-height:37px}.tour{gap:4px}.tour button{font-size:.78rem;min-height:35px;padding:.31rem .51rem}.caption{gap:3px;margin-bottom:9px}.caption p{display:block;max-width:100%;line-height:1.28}.hint{margin-top:6px}footer{padding:45px 14px calc(14px + env(safe-area-inset-bottom))}}
+@media(max-height:560px) and (orientation:landscape){header{padding:12px 16px 25px}h1{font-size:1.9rem}.identity p{font-size:.75rem}.caption p{font-size:.78rem;line-height:1.2}.hint{font-size:.77rem;margin-top:4px}footer{padding:24px 15px 10px}#map-panel{right:15px;top:61px;width:203px}}
+</style>
+<!-- Three.js license
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+</head>
+<body>
+<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
+<div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Strata Florida Abbey in about 1270</p>
+<button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
+<p style="margin:10px 0 14px;font-size:.85rem">About 33 MB to load: best on Wi-Fi.</p>
+<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/strata-florida" style="color:#edca90">← Strata Florida Abbey in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+</div></div>
+<canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Strata Florida Abbey. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
+<header>
+  <div class="identity"><p>Abaty Ystrad Fflur · c. 1270</p><h1>Strata Florida Abbey</h1></div>
+  <div class="header-actions">
+    <button class="chip" type="button" id="map-toggle" aria-expanded="false" aria-controls="map-panel">Map</button>
+    <button class="chip" type="button" id="notes-open">Reconstruction notes</button>
+    <button class="chip" type="button" id="fullscreen" aria-label="Enter fullscreen">Fullscreen</button>
+  </div>
+</header>
+<div id="map-panel" hidden>
+  <canvas id="plan" width="540" height="386" role="img" aria-label="Schematic map of the church and cloister with the selected viewpoint marked in gold"></canvas>
+</div>
+<footer>
+  <div class="caption" aria-live="polite"><h2 id="view-title">The abbey beside the Teifi</h2><p id="view-description">The church and the cloister stand on a meadow beside the Teifi.</p></div>
+  <div class="footer-actions">
+    <nav class="tour" id="tour" aria-label="Landmark views"></nav>
+    <div class="controls" role="group" aria-label="Camera controls">
+      <button class="tool" type="button" id="spin" aria-pressed="false" aria-label="Automatic orbit">Orbit</button>
+      <button class="tool" type="button" id="minus" aria-label="Zoom out">−</button>
+      <button class="tool" type="button" id="plus" aria-label="Zoom in">+</button>
+    </div>
+  </div>
+  <p class="hint" id="hint"><span class="mouse-hint">Hold the left mouse button and drag to rotate around the abbey. Hold the right mouse button and drag to move the view sideways or up and down. Scroll up to zoom in or down to zoom out.</span><span class="touch-hint">Drag with one finger to rotate around the abbey. Drag with two fingers to move the view. Pinch to zoom.</span></p>
+</footer>
+<p id="loading" role="status">Loading the 3D reconstruction…</p>
+<dialog id="notes" aria-labelledby="notes-title">
+  <form method="dialog"><button class="close" aria-label="Close reconstruction notes">Close</button></form>
+  <h2 id="notes-title">Reconstruction notes</h2>
+  <p>This view places the community at Strata Florida around 1270. The church was complete by about 1201 and a great bell was bought in 1255. War and fire damaged the abbey later in the thirteenth century.</p>
+  <p>The surviving west doorway, nave pier bases, six transept chapels and chapter house establish the layout. Excavated ribs give evidence for stone vaults. The heights, crossing belfry, roofs, glazing, cloister walks and furnishings are reconstructed. The Teifi and surrounding meadows show the setting in an approximate form.</p>
+  <p>Modern tours show the carved bands of the west doorway and the change from rough walling to dressed stone at the openings. The figured tiles visible under shelters today belong to the fourteenth century. Here the earlier church has a plain stone floor.</p>
+  <ul>
+    <li><a href="https://cadw.gov.wales/visit/places-to-visit/strata-florida-abbey" target="_blank" rel="noopener">Cadw · Strata Florida Abbey</a></li>
+    <li><a href="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9913" target="_blank" rel="noopener">Cadw · architectural record</a></li>
+    <li><a href="https://www.strataflorida.org.uk/uploads/1/4/1/7/141719033/sfafs_excavation_2025_-_interim_report_-_v2_-compressed.pdf" target="_blank" rel="noopener">Strata Florida Archaeology Field School · 2025 excavation report</a></li>
+  </ul>
+</dialog>
+<script type="application/octet-stream" id="model-data" data-parts="2"></script>
+<script type="application/octet-stream" id="sky-data" data-parts="1"></script>
+<script>
+/* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
+   the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
+   tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
+(function () {
+  var V = "32d1488bd8", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  async function go() {
+    if (gate) gate.remove();
+    try {
+      await Promise.all([].map.call(el, async function (s) {
+        var n = +s.dataset.parts, bits = [];
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
+        s.textContent = (await Promise.all(bits)).join("");
+      }));
+    } catch (err) {
+      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;
+    }
+    var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
+  }
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!gate || framed || location.hash === "#go") go();
+  else document.getElementById("hw-go").addEventListener("click", go);
+})();
+</script>
+</body>
+</html>

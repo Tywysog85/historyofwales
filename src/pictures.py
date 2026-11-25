@@ -299,6 +299,11 @@ PAGE = {
     "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
+    "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
+    "court-conwy.html": "g:place-conwy",
+    "court-dolbadarn.html": "g:place-dolbadarn",
+    "court-strata-florida.html": "g:place-strataflorida",
+    "court-pentre-ifan.html": "g:place-pentreifan",
     "story-mabinogi.html": "g:trea-red-book",
     # the Mabinogi tale guides (src/mabinogi_tales.py)
     "mabinogi-pwyll.html": "c:Narberth castle pembrokeshire.jpg@50% 55%",

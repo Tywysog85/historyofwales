@@ -110,8 +110,20 @@ def fix_stops(code):
                       r"(\9\.fov=\6,\9\.updateProjectionMatrix\(\),)",
                       r"\1\6===\5&&Math.abs(\2.x-\4.p[0])+Math.abs(\2.z-\4.p[2])<.01&&(\6=__hwFov(\5));\10__hwCam.on=!1,", code, count=1)
     n += 2 * k
+    # Viewers of 25 Nov 2026 (Conwy, Strata Florida, Pentre Ifan) jump too, but set the view another way: a stop his code
+    # leaves alone (not pulled back, not widened) gets the wider phone view through __hwStop.
+    if not k:
+        code, k = re.subn(r"(let\{end:(\w+),target:\w+\}=\w+\((\w+)\),(\w+)=\3\.fov\?\?\d+[^{}]*?)"
+                          r"(\w+)\.fov=((?:(?!\.fov=)[^;])*?),\5\.updateProjectionMatrix\(\),\5\.position\.copy\(\2\)",
+                          r"\1\5.fov=__hwStop(\6,\4,\2,\3),\5.updateProjectionMatrix(),\5.position.copy(\2)", code, count=1)
+        n += 2 * k
+    # Any jump to a stop must never be pulled back by the land check (Caerphilly sets the view by its title, 25 Nov 2026).
+    code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),(\1\.position\.copy\(\w+\),\w+\.target\.copy\()",
+                      r"\1.updateProjectionMatrix(),__hwCam.on=!1,\2", code)
+    n += k
     return ("self.__hwCam={on:!1,free:!1};self.__hwFov=f=>{let a=innerWidth/innerHeight;if(a>=1.25)return f;"
-            "return Math.min(100,Math.max(f,Math.atan(Math.tan(f*Math.PI/360)*1.25/a)*360/Math.PI))};" + code, n)
+            "return Math.min(100,Math.max(f,Math.atan(Math.tan(f*Math.PI/360)*1.25/a)*360/Math.PI))};"
+            "self.__hwStop=(f,v,e,s)=>f===v&&Math.abs(e.x-s.p[0])+Math.abs(e.z-s.p[2])<.01?__hwFov(v):f;" + code, n)
 
 
 def main(outdir, rid):
@@ -138,6 +150,7 @@ def main(outdir, rid):
     j = s.find("</script>", i)
     with open(os.path.join(dest, "app.js"), "w", encoding="utf-8") as fh:
         code, k = fix_stops(s[i + 8:j])
+        print(f"{rid}: the stop-button fix made {k} changes")
         if k < 3:
             print(f"warning: the stop-button fix matched only {k} places; check the stops by hand (SKILLS.md)")
         fh.write(code)
