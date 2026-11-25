@@ -130,7 +130,7 @@ _c("f3b-gerald-circle", ("Gerald of Wales", "Gerallt Gymro"), "The Itinerary thr
     "lances, and versed in military matters’.",
     "O’r Amwythig i Wenlock, heibio castell Llwydlo, drwy Lanllieni i Henffordd, gan adael Maelienydd ac Elfael ar y llaw dde: ‘felly "
     "(fel petaem yn tynnu cylch) daethom i’r un man ag y dechreuasom y daith lafurus hon drwy Gymru’; yn ystod y daith arwyddwyd tua "
-    "tair mil o wŷr â’r groes, ‘yn fedrus yn nefnydd saethau a gwaywffyn, ac yn gyfarwydd â materion milwrol’."),
+    "thair mil o wŷr â’r groes, ‘yn fedrus yn nefnydd saethau a gwaywffyn, ac yn gyfarwydd â materion milwrol’."),
    _GERU)
 
 _c("f3b-lewis-tenby", ("Lewis, 1849", "Lewis, 1849"), "Tenby (Dynbych-y-Pyscod), in A Topographical Dictionary of Wales", _LEWIS,
@@ -399,7 +399,7 @@ ADD["town:town-st-clears"] = dict(
         "Roedd y cei hwnnw’n bwysig, oherwydd porthladd oedd Sanclêr. Saif y dref lle cyfarfydd Cynin a Thaf, y mae ei dyfroedd yn "
         "rhedeg heibio Talacharn i Fae Caerfyrddin, ac yn 1849 câi ŷd a menyn y ffermydd bras o amgylch eu cludo oddi yma i Fryste, "
         "Caerdydd, Bridgwater, Southampton a phorthladdoedd eraill." + _SC,
-        "Roedd dwy long hanner cant a phump tunnell yn brysur yn y fasnach honno, a chariai wyth llestr bychan o ryw bum tunnell ar "
+        "Roedd dwy long hanner cant a phum tunnell yn brysur yn y fasnach honno, a chariai wyth llestr bychan o ryw bum tunnell ar "
         "hugain lo, cwlm a chalchfaen rhwng Sanclêr ac Aberdaugleddau; âi caws a rhisgl allan hefyd. Roedd cei newydd, 150 llath o "
         "hyd, newydd ei godi, a’r bwriad oedd i Reilffordd fawr De Cymru basio ychydig i’r gogledd o’r dref." + _SC,
         "Nid oedd marchnad fwyd, ac eto gelwid dydd Mawrth a dydd Gwener yn ddyddiau marchnad, oherwydd ar y dyddiau hynny agorai’r "
@@ -525,7 +525,7 @@ ADD["event:The Ricemarch Psalter"] = dict(
         "eto enillodd fri eang fel gŵr dysgedig, a bu farw yn 1099, yn ddim ond dwy a deugain oed." + _SU,
         "O’r un ysgol yn Llanbadarn y daeth Buchedd Dewi sy’n dwyn ei enw, Ricemarchus. Mae cerdd arall o’i eiddo, a gedwir mewn "
         "llawysgrif sydd bellach yn y Llyfrgell Brydeinig, yn galaru am y gofidiau a ddaeth ar Gymry Deheubarth wedi i’r Normaniaid "
-        "dorri i mewn i’r de yn 1093: dyma’r Galarnad a argraffodd Lawlor wrth ochr y sallwyr." + _SU,
+        "dorri i mewn i’r de yn 1093: dyma’r Alarnad a argraffodd Lawlor wrth ochr y sallwyr." + _SU,
         "## Y teulu ar eu hôl",
         "Parhaodd dysg tŷ Sulien ymhell wedi gwneud y sallwyr. Daeth Daniel yn archddiacon Powys ac am flynyddoedd lawer, yn uchel ei "
         "barch gan bawb, ef oedd y cymodwr rhwng Gwynedd a Phowys. Cyfrifai clerigwyr Tyddewi ef ymhlith y gwŷr dysgedig a "

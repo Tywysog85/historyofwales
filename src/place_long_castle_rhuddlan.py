@@ -242,7 +242,7 @@ _s("rh-pen-town", "Pennant, Tours, ii. 121–127", "Pennant, Tours, ii. 121–12
    "roedd comisiwn dan Thomas Bek, esgob Tyddewi, wedi’i sefydlu’r flwyddyn cynt i adrodd ar lw am gyfreithiau’r ddwy "
    "wlad, ac o’i gasgliadau y daeth Statud Rhuddlan, a gyflwynodd siryfion a chrwneriaid a diffinio’u grym; safai hen "
    "adeilad o’r enw Tŷ’r Senedd yn y dref o hyd. Oddi yma yr addawodd y brenin dywysog a aned yng Nghymru heb air o "
-   "Saesneg, gan olygu ei fab bach a aned yng Nghaernarfon. Ailgodwyd neu atgyweiriwyd y bont ddwy fwa yn 1595, ag "
+   "Saesneg, gan olygu ei fab bach a aned yng Nghaernarfon. Ailgodwyd neu atgyweiriwyd y bont ddau fwa yn 1595, ag "
    "arfau Llanelwy a llythrennau’r Esgob William Hughes ar y canllawiau; dôi’r llanw â llongau tua saith deg tunnell "
    "ati, a’r porthladd oedd y Foryd, rhyd y môr, dair milltir ymlaen. Deisebodd Edward a’r Esgob Anian y pab i symud "
    "esgobaeth Llanelwy i Ruddlan, yn ofer.", _PEN_URL)
@@ -403,7 +403,7 @@ _bow("rh-bowen-courts", "pp. xxxii–xxxv",
      "troseddau yn adran 4, yn eu plith y ‘gwynwyr crwyn’ a wynnai grwyn ychen a cheffylau gan wybod eu bod wedi’u dwyn, "
      "y rhai a ail-wnâi frethyn wedi’i ddwyn gan droi clogyn yn gôt, y rhai a gneifiai ddefaid liw nos yn y corlannau, y "
      "rhai a gymerai’r tywysennau liw nos yn yr hydref, a’r rhai a letyai ddieithriaid am fwy na dwy noson. Dewisid o "
-     "leiaf un crwner ym mhob cwmwd; mewn cwest gelwid pawb deuddeg oed a hŷn o’r drefgordd a’r pedair drefgordd nesaf. "
+     "leiaf un crwner ym mhob cwmwd; mewn cwest gelwid pawb deuddeg oed a hŷn o’r drefgordd a’r pedair trefgordd nesaf. "
      "Tyngai ffelon a gymerai noddfa i adael y deyrnas wrth ddrws yr eglwys, a’i yrru i borthladd penodol yn cario croes.")
 _bow("rh-bowen-writs", "pp. xxxv–xxxvi",
      "Section 5 sets out the writs, such as novel disseisin and mort d’ancestor, on the English model. Trespasses up to "

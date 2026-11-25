@@ -400,7 +400,7 @@ _s("kw-gerald-park", "Gerald of Wales, Itinerary", "Gerallt Gymro, y Daith",
    "the sea, and had wool put inside two stags to prove it, so that he let his dogs loose on them. The translator’s note "
    "derives Cydweli from cyd, a junction, and wyl, a flow, near the meeting of the Gwendraeth Fawr and Fach, and gives "
    "Leland’s story that the name came from a cat that made its bed in an oak.",
-   "Yn 1188 croesodd Gerallt a’r Archesgob Baldwin y Llwchwr a’r Wendraeth a ‘chyrraedd castell Cydweli’; yn "
+   "Yn 1188 croesodd Gerallt a’r Archesgob Baldwin y Llwchwr a’r Wendraeth a ‘chyrraedd castell Cydweli’; ym "
    "mlynyddoedd heddychlon Harri I roedd gan Maurice de Londres goedwig gerllaw, yn llawn ceirw, a gwarchodai ei gig "
    "carw’n ofalus; roedd ei wraig am weld llai o geirw, a dywedodd wrtho eu bod yn ymosod ar y defaid ar ei borfeydd ger y "
    "môr, a rhoi gwlân y tu mewn i ddau garw i’w brofi, fel y gollyngodd ei gŵn arnynt. Mae nodyn y cyfieithydd yn tarddu "

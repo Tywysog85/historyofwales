@@ -122,7 +122,7 @@ _ll("mg-lloyd-1267b", "pp. 738–739, with notes 108–114",
     "later spoke of the peace as made at ‘Rhydchwima’.",
     "Cyrhaeddodd y Cardinal Ottobon, llegad y Pab, Loegr ar 29 Hydref 1265 gan obeithio cymodi rhwng ‘y ddwy bobl’; ar 15 "
     "Mai 1266 trechwyd Roger Mortimer yn llwyr wrth geisio meddiannu Brycheiniog; roedd Llywelyn wedi codi iddo’i hun rym a "
-    "allai sefyll ar ei ben ei hun; yn hydref 1267 daeth rhyfel yr un mlynedd ar ddeg i ben o’r diwedd: cytunodd Harri a’r "
+    "allai sefyll ar ei ben ei hun; yn hydref 1267 daeth rhyfel yr un flynedd ar ddeg i ben o’r diwedd: cytunodd Harri a’r "
     "cardinal yn Amwythig, wedi mis o drafod, ar 25 Medi ar delerau a oedd wrth fodd Llywelyn; ar y 29ain gwnaeth tywysog "
     "Cymru wrogaeth a thyngu llw yn Rhyd Chwima, rhyd Trefaldwyn, a chyhoeddodd Ottobon, yn llawenhau’n fawr, ddogfen yn "
     "gosod y cytundeb allan; cafodd y cardinal awdurdod i drefnu heddwch ar 21 Medi; soniodd yr Archesgob Peckham yn "
@@ -150,7 +150,7 @@ _ll("mg-lloyd-peace", "pp. 741–743",
     "Gwynedd’; his brother Tudur followed him as ‘steward of Wales’; Einion ap Caradog, often in the prince’s business, "
     "seems to have been lord of Penychen in Eifionydd.",
     "‘O ddyfodiad y Normaniaid hyd Heddwch Trefaldwyn, ni fu Cymru erioed dan un tywysog’, a naw mlynedd grym diwrthwynebiad "
-    "Llywelyn sy’n darlun o’r hyn a allasai fod yn hanes y wlad am genedlaethau pe bai’r tynged wedi edrych yn garedicach ar "
+    "Llywelyn sy’n ddarlun o’r hyn a allasai fod yn hanes y wlad am genedlaethau pe bai’r dynged wedi edrych yn garedicach ar "
     "annibyniaeth Cymru; tystiodd Goronwy ab Ednyfed, distain Gwynedd, i’r cytundeb â’r Albanwyr, Cytundeb Pipton a Heddwch "
     "Trefaldwyn, a bu farw ar 17 Hydref 1268, wedi’i alaru gan Fleddyn Fardd a’r Prydydd Bychan fel ‘post Gwynedd’; dilynodd "
     "ei frawd Tudur ef fel ‘distain Cymru’; ymddengys mai Einion ap Caradog, a fu’n aml ar neges y tywysog, oedd arglwydd "
