@@ -178,6 +178,10 @@ def town_page(r, i, rows):
     mean_en, mean_cy = f'{r["cy"]}: {r["mEn"]}', f'{r["cy"]}: {r["mCy"]}'
     listen = LSN.page_player("town", tid.removeprefix("town-"), h_en, h_cy, r["hEn"], r["hCy"], [mean_en] + list(rec["en"]), [mean_cy] + list(rec["cy"]), g["e"])
     main = top + section(listen + meta + name_box + body + chips + _map(r), top=True)
+    # Ifan's own 3D reconstructions near the town (src/recon3d.py), e.g. Caerphilly Castle on the Caerphilly page
+    in3d = g["R3D"].near_cards(r["lat"], r["lon"], g["PLACE"], bi, g["e"])
+    if in3d:
+        main += section(in3d, "Nearby, in 3D", "Gerllaw, mewn 3D")
     then_now = g["TN"].place_block(None, page=href(r))  # an old picture beside today's (src/thennow.py)
     if then_now:
         main += section(then_now, "Then and now", "Ddoe a heddiw")

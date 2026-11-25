@@ -102,6 +102,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Six more of Ifan's 3D models at once, and a group for abbeys (25 Nov 2026)
+- Stage `<id>.html`, `<id>-preview.jpg` and `website-embed.txt` from each `outputs` folder in one call, write each `RECONS` line first (title, card, two paragraphs in "I", sources from the embed file), then run `tools/add_recon.py` for each; it now prints how many stop fixes it made.
+- His 25 Nov viewers set the stop view in other ways: `fix_stops()` also wraps the fov in `__hwStop()` (wider phone view only for stops his code leaves alone) and turns the land check off before every jump (`X.updateProjectionMatrix(),X.position.copy(`). Caerphilly pulls back on phones itself, so 2 fixes there is right.
+- `group="abbey"` in `RECONS` puts a model under "Abbeys and Ancient Sites in 3D" on courts.html; `REPLACED` in `src/courts.py` drops an old tour (Dinefwr) whose address Ifan's own model now takes. Town pages show nearby models (`R3D.near_cards`, 10 km).
+- Test copies: `python3 tools/recon_test_copy.py <id> <dir>` adds `window.__h` for `tools/recon_stops_test.js` (which now finds any `button[data-view]`).
+
 ### A tap-to-read map of place-names (25 Nov 2026)
 - `src/namemap.py` makes `town-place-name-map.html` (/en/towns/place-name-map, /cy/trefi/map-enwau-lleoedd): the towns.html rows (`town_rows()`), word boxes from `namemeaning.words_html`, one hidden card per place shown by a small script; word buttons from `ELEMENTS` (shown when 2+ places use the word).
 - Dots in an SVG must not be `<a>`: the site's click script reads `a.href.split` and SVG links break it. Use `<g tabindex="0" role="button">` with click + Enter/Space.
