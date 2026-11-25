@@ -173,3 +173,9 @@ Keep both in the same order: move the tuple in each list, then build. The list m
 Each home card (`MARQ` in `build.py`) opens a page titled with its section's name. Six are made by `section_pages()` in
 `src/refpages.py` from the Menu's `NAV_GROUPS` (`SECTION_PAGES` maps heading to page, colour and picture), at /en/explore-topics etc.
 A new Menu link shows on its section page by itself. Each Menu group starts with an "Overview" link to its section page.
+
+### Phones: no sideways chip rows, checked by the build (25 Nov 2026)
+- `src/phone_rows.py` (run at the top of build.py) reads every stylesheet and CSS string in src/ and build.py, walking the braces once (a regex over the big data files hung for minutes), and stops on a chip/filter/tab/-row selector with `nowrap`, `overflow-x: auto` or `scroll-snap-type: x`. A real exception puts `/* sideways-ok */` in the rule.
+- Why the People page slipped through: its own phone rule in v6.css (`#people .chips`) still swiped after the Timeline and Search were fixed by ID. head.html now also has a catch-all: on phones `.chips` and any box holding `.chip`s wraps.
+- To sweep built pages: serve `_site` on port 8765, then `node tools/phone_rows_test.js pages.txt` (390 px wide; lists anything wider than its box). Include each section's index.html: a random sample of article pages missed every filter page.
+- Two-a-row chip with dates: chip `display: grid; grid-template-columns: auto 1fr auto`, dates `grid-column: 2; grid-row: 2`, count `grid-column: 3`.

@@ -64,56 +64,10 @@
 .sf-none { color: var(--muted); padding: 1.5rem 0 }
 
 @media (max-width: 860px) {
-  /* one row to swipe instead of six stacked rows (the same as the map's age chips) */
-  #tl-filter, #tl-topic, .sf-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; padding-block: 7px; margin-block: -7px; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent) }
-  #tl-filter::-webkit-scrollbar, #tl-topic::-webkit-scrollbar, .sf-row::-webkit-scrollbar { display: none }
-  #tl-filter .chip, .sf-row .chip { flex: none; font-size: .82rem; padding: .34rem .8rem }
-  #tl-filter .chip:last-child, #tl-topic .chip:last-child, .sf-row .chip:last-child { margin-right: 2.5rem }
+  /* phones: chip rows wrap down the page, never one row that scrolls sideways (Ifan, 23 and 25 Nov 2026) */
+  #tl-filter, #tl-topic, .sf-row { flex-wrap: wrap; overflow: visible; max-width: 100% }
+  #tl-filter .chip, .sf-row .chip { font-size: .82rem; padding: .34rem .8rem }
   #tl-filter { flex: 1 1 100% }
-  #timeline .tl-tools { gap: .4rem; margin-bottom: 1.1rem }
-  #timeline .head { margin-bottom: 1.4rem }
-  .tl-find { margin-bottom: 1rem }
-  .tl-jump .btn { padding: .6rem 1rem }
-  .tl-jump input { flex: 1 1 9rem; padding: .65rem 1rem }
-  .tl-hits .near-go { padding: .5rem .8rem; gap: .1rem }
-  .tl-hits .near-go span { font-size: .7rem }
-  .sf { gap: .55rem; margin-bottom: 1.3rem }
-  .sf-group { grid-template-columns: minmax(0, 1fr); gap: .25rem }
-  .sf-lbl { margin: 0; font-size: .7rem }
-}
-@media print { .tl-find, .sf { display: none } }
-
-/* the timeline's small map (site audit, November 2026): opens over the page, so the reader keeps their place */
-.tl-map { border: 1px solid rgba(236,233,225,.18); border-radius: 14px; padding: 0; background: var(--bg-2, #141925); color: var(--ink); width: min(44rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem) }
-.tl-map::backdrop { background: rgba(5,7,12,.7) }
-.tlm-in { display: grid; grid-template-columns: minmax(0, 15rem) 1fr; gap: 1.2rem; padding: 1.2rem; position: relative; align-items: center }
-.tlm-svg { width: 100%; height: auto; display: block }
-.tlm-svg .land { fill: #232b3c; stroke: #55617a; stroke-width: 1.5 }
-.tlm-svg .tlm-dot { fill: var(--red, #e2453d); stroke: #fff; stroke-width: 3 }
-.tlm-svg .tlm-ring { fill: none; stroke: var(--red, #e2453d); stroke-width: 3; opacity: .55 }
-.tlm-txt h3 { margin: .2rem 0 .5rem }
-.tlm-txt #tlm-d { color: var(--muted); line-height: 1.55 }
-.tlm-go { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem }
-.tlm-x { position: absolute; top: .5rem; right: .6rem; width: 44px; height: 44px; border: 0; background: none; color: var(--ink); font-size: 1.7rem; cursor: pointer }
-@media (max-width: 560px) { .tlm-in { grid-template-columns: 1fr } .tlm-svg { max-width: 11rem; margin: 0 auto } }
-
-/* the "Choose an age" button that folds the age filter (app.js tlPick); on every screen since 23 Nov 2026, when the
-   "Jump to an age" bar took over the big row of age buttons (Ifan) */
-.tl-pick { display: flex; align-items: center; gap: .4rem; flex: 0 1 22rem; font: inherit; font-size: .95rem; padding: .6rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--slate); color: var(--ink); cursor: pointer; text-align: left }
-.tl-pick b { font-weight: 700 } .tl-pick i { margin-left: auto; font-style: normal; transition: transform .2s }
-.tl-pick[aria-expanded="true"] i { transform: rotate(180deg) }
-#tl-filter[hidden], #tl-filter.tl-folded, .tl-pick[hidden] { display: none !important }
-#tl-filter { flex: 1 1 100% }
-/* phones: the timeline's ages stack down the page, one full-width row each, so nobody has to swipe sideways (Ifan, 18 Nov 2026) */
-@media (max-width: 600px) {
-  #tl-filter { display: grid; grid-template-columns: minmax(0, 1fr); gap: .4rem; overflow: visible; -webkit-mask-image: none; mask-image: none; padding-block: 0; margin-block: 0 }
-  #tl-filter .chip { display: flex; align-items: center; gap: .5rem; width: 100%; text-align: left; font-size: .9rem; padding: .55rem .95rem; margin: 0 }
-  #tl-filter .chip:last-child { margin-right: 0 }
-  #tl-filter .chip .c-dates { margin-left: auto }
-  #tl-filter .chip[data-v="all"] { justify-content: center }
-  .tl-pick { width: 100% }
-  /* the subject chips below still swipe, but each stays on one line instead of squashing to three */
-  #tl-topic .chip { flex: none; white-space: nowrap }
 }
 
 /* Phones (Ifan, 23 Nov 2026): the search filter chips wrap down the page instead of one swiping row */

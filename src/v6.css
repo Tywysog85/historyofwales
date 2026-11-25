@@ -726,9 +726,6 @@ html.cy .news-item.is-new .n-t::after { content: "Newydd" }
 .lang-words { margin-top: clamp(2rem, 5vw, 3.5rem); display: grid; gap: 1.25rem }
 @media (max-width: 700px) {
   #stories .s-grid > .s-card:nth-child(n+5), #legends .l-grid > .l-card:nth-child(n+5), #play .play-grid > .p-card:nth-child(n+5):not(.p-all), #language .lang-words { display: none }
-  #people .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; -webkit-mask-image: linear-gradient(90deg, #000 90%, transparent); mask-image: linear-gradient(90deg, #000 90%, transparent); padding-bottom: 2px }
-  #people .chips::-webkit-scrollbar { display: none }
-  #people .chips .chip { flex: none }
   #people .tl-tools { display: grid; gap: .6rem }
 }
 
@@ -951,7 +948,7 @@ a.wl-go:focus-visible { outline: none }
   .lang a:first-child::before { right: 0 }
   .lang a:last-child::before { left: 0 }
   /* scrolling chip rows would clip the taller tap areas, so they get room above and below (taken back with a negative margin) */
-  #tl-teaser, #people .chips { padding-block: 7px; margin-block: -7px }
+  #tl-teaser { padding-block: 7px; margin-block: -7px }
 }
 
 /* ---------- A shorter home page on phones (November 2026) ---------- */
@@ -1547,3 +1544,13 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 /* language switch: "English" / "Cymraeg" on computers, EN / CY on phones and where the topics row needs the room (Ifan, 24 Nov 2026) */
 .lang .ln-l { display: none }
 @media (min-width: 800px) and (max-width: 1119px), (min-width: 1260px) { .lang .ln-s { display: none } .lang .ln-l { display: inline } }
+
+/* Phones (Ifan, 25 Nov 2026): the People page's age and field buttons go down the page two a row, like the Timeline's,
+   never one row that scrolls sideways. Each age button: dot and name on top, its dates below, the count on the right. */
+@media (max-width: 860px) {
+  #people .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; flex-wrap: wrap; overflow: visible; max-width: 100%; -webkit-mask-image: none; mask-image: none; padding: 0; margin-block: 0 }
+  #people .chips .chip { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: .45rem; row-gap: .05rem; width: 100%; margin: 0; min-height: 2.75rem; white-space: normal; text-align: left; line-height: 1.25; border-radius: 16px; padding: .45rem .75rem; font-size: .84rem }
+  #people .chips .chip > .c-dates { grid-column: 2; grid-row: 2; font-size: .7rem; opacity: .75 }
+  #people .chips .chip > span:not(.c-dates) { grid-column: 3; grid-row: 1 / span 2 }
+  #people .chips .chip > i { grid-column: 1; grid-row: 1 }
+}

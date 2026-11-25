@@ -17,6 +17,8 @@ sys.path.insert(0, SRC)
 import data as D  # noqa: E402
 import short_reads as SHORT  # noqa: E402
 import titlecheck as TCHK  # noqa: E402
+import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page, never sideways: src/phone_rows.py)
+PROWS.check(ROOT)  # stops at once, before the long build
 import long as L  # noqa: E402
 import towns as TW  # noqa: E402
 import photos as PH  # noqa: E402

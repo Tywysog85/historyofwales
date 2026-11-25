@@ -62,6 +62,8 @@ button { font: inherit; color: inherit }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--night); border-color: var(--ink) }
 .chip i { width: .55rem; height: .55rem; border-radius: 50%; background: var(--c, var(--muted)); display: inline-block }
 .chips { display: flex; flex-wrap: wrap; gap: .5rem }
+/* phones: every row of chips wraps down the page, never one row that scrolls sideways (Ifan, 23 and 25 Nov 2026; src/phone_rows.py checks) */
+@media (max-width: 860px) { .chips, .vp-chips, .sf-row, :is(div, ul, p, nav, fieldset):has(> .chip) { flex-wrap: wrap !important; overflow-x: visible !important; -webkit-mask-image: none; mask-image: none } }
 [data-era="ancient"] { --c: var(--e-ancient) } [data-era="saints"] { --c: var(--e-saints) } [data-era="kings"] { --c: var(--e-kings) } [data-era="medieval"] { --c: var(--e-medieval) }
 [data-era="roman"] { --c: var(--e-roman) } [data-era="tudor"] { --c: var(--e-tudor) } [data-era="today"] { --c: var(--e-today) }
 [data-era="britons"] { --c: var(--e-britons) } [data-era="glyndwr"] { --c: var(--e-glyndwr) } [data-era="revival"] { --c: var(--e-revival) }
