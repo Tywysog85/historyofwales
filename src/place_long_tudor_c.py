@@ -9,7 +9,7 @@ LONG = {}
 CITES["cw-cadw-goldengrove"] = src("Cadw listed building record", "Cofnod adeilad rhestredig Cadw", "Golden Grove Mansion, Llanfihangel Aberbythych (Grade II*)",
     "Cadw, listed building record (as published by British Listed Buildings)", "Cadw, cofnod adeilad rhestredig (fel y’i cyhoeddir gan British Listed Buildings)",
     "The present mansion was commissioned by John Frederick Campbell, who was made first Earl Cawdor in 1827, to designs of Sir Jeffry Wyatville, then also at work on Windsor Castle; the main part was begun by 1826, and the clock and bells are dated 1830; listed Grade II* as an exceptionally complete early nineteenth-century mansion.",
-    "Comisiynwyd y plasty presennol gan John Frederick Campbell, a wnaed yn Iarll Cawdor cyntaf yn 1827, i gynlluniau Syr Jeffry Wyatville, a oedd hefyd wrth ei waith yng Nghastell Windsor ar y pryd; dechreuwyd y prif ran erbyn 1826, a dyddiad y cloc a’r clychau yw 1830; rhestredig Gradd II* fel plasty eithriadol o gyflawn o ddechrau’r bedwaredd ganrif ar bymtheg.",
+    "Comisiynwyd y plasty presennol gan John Frederick Campbell, a wnaed yn Iarll Cawdor cyntaf yn 1827, i gynlluniau Syr Jeffry Wyatville, a oedd hefyd wrth ei waith yng Nghastell Windsor ar y pryd; dechreuwyd y brif ran erbyn 1826, a dyddiad y cloc a’r clychau yw 1830; rhestredig Gradd II* fel plasty eithriadol o gyflawn o ddechrau’r bedwaredd ganrif ar bymtheg.",
     url="https://britishlistedbuildings.co.uk/300010926-golden-grove-mansion-llanfihangel-aberbythych")
 
 LONG["golden-grove"] = dict(

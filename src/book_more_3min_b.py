@@ -105,7 +105,7 @@ ADD["brut-tywysogion"] = dict(en=[
 ], cy=[
     "## Yn Llyfr Coch Hergest",
     "Yn Llyfr Coch Hergest mae’r cronicl yn llenwi colofnau 230 i 376, yn union wedi hanes brenhinoedd y Brytaniaid, fel bod un hanes yn rhedeg ymlaen i’r llall. Mae’n agor: ‘Pedwar ugeinmlynedd a chwechant oed Crist pan fu’r farwolaeth fawr drwy ynys Prydain’, ac mae’n cloi gyda Rhys ap Maelgwn yn goresgyn cantref Penweddig a Gruffudd ap Maredudd gwmwd Mefenydd, a’r geiriau ‘Benedicamus domino. Deo gracias’, ‘Bendithiwn yr Arglwydd. Diolch i Dduw.’[[cite:bk3b-evans-red]]",
-    "## Caradog o Lancarfan a’r ddwy abaty",
+    "## Caradog o Lancarfan a’r ddau abaty",
     "Mae traddodiad Cymru yn rhoi dechrau balch i’r cronicl. Ar ddiwedd ei hanes y brenhinoedd, gadawodd Sieffre o Fynwy y brenhinoedd a ddaeth wedyn yng Nghymru i ‘Garadog o Lancarfan, fy nghyd-efrydydd’. Cofnododd Gutun Owain, hanesydd a bardd herodr abatai Dinas Basing ac Ystrad Fflur, a enwyd gan Harri VII ymhlith y rhai a olrheiniodd ach Owain Tudur, i Garadog orffen ei waith yn 1156, ac wedi hynny i weithredoedd y tywysogion gael eu hysgrifennu flwyddyn wrth flwyddyn yn Ystrad Fflur ac yng Nghonwy. Tua phob trydedd flwyddyn, meddai, cymherid y ddau gofnod, pan âi beirdd y ddau abaty o’r naill i’r llall ar eu cylch.[[cite:bk3b-ithel-preface]]",
 ])
 

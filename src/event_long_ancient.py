@@ -1045,7 +1045,7 @@ LONG["The bluestones of Preseli"] = dict(
     ],
     cy=[
         "Daeth cerrig lleiaf Côr y Cewri, y cerrig gleision, o Fynydd Preseli yn Sir Benfro. Tua phum mil o flynyddoedd yn ôl fe’u chwarelwyd gan bobl Cymru, a’u cario tua 150 milltir i Wastadedd Caersallog. Codwyd y cylch cyntaf yng Nghôr y Cewri â cherrig o Gymru.[[cite:bluestones-antiquity]]",
-        "|| Pryd | Chwarelwyd yn y bedwaredd fileniwm CC; yng Nghôr y Cewri o tua 3000 CC",
+        "|| Pryd | Chwarelwyd yn y pedwerydd mileniwm CC; yng Nghôr y Cewri o tua 3000 CC",
         "|| Ble | Carn Goedog a Chraig Rhos-y-felin, Mynydd Preseli, Sir Benfro",
         "|| Y garreg | Dolerit brith yn bennaf, gyda rhyolit a thwff folcanig",
         "|| Y daith | Tua 150 milltir (240 km) i Wastadedd Caersallog",

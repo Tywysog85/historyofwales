@@ -172,11 +172,11 @@ GROW["carewcross"] = dict(en=[
     "Across the inlet runs the causeway of Carew Tidal Mill, also called the French Mill, the only tidal mill left in Wales. Its two undershot wheels each drove three pairs of millstones, the north wheel is dated 1801, and the mill worked until 1937; the National Park restored it and opened it in 1985.[[cite:g06-cadw-lb-carewmill,g06-coflein-carewmill]]",
 ], cy=[
     "## Caeriw",
-    "Mae Caeriw ar afon lanw Caeriw, cangen o Aberdaugleddau, rhyw ddeng milltir i fyny’r dyfrffordd o Benfro. Roedd ei gastell yn ganolfan i arglwyddiaeth ganoloesol fawr.[[cite:g06-pcnp-carewhistory,g06-coflein-carewcastle]]",
+    "Mae Caeriw ar afon lanw Caeriw, cangen o Aberdaugleddau, rhyw ddeng milltir i fyny’r ddyfrffordd o Benfro. Roedd ei gastell yn ganolfan i arglwyddiaeth ganoloesol fawr.[[cite:g06-pcnp-carewhistory,g06-coflein-carewcastle]]",
     "## Castell Nest",
     "Wrth ymyl y groes saif Castell Caeriw, lle cafwyd wrth gloddio gaer bentir o Oes yr Haearn â phum ffos. Cododd Gerallt o Windsor, cwnstabl Penfro, ei amddiffynfa ei hun yma, a thua 1100 priododd Nest, merch Rhys ap Tewdwr; daeth Caeriw yn gartref i’r teulu, a chymerodd eu meibion William a Maurice le eu tad.[[cite:g06-pcnp-carewhistory,g50-lloyd2-nest,g04-lloyd-1100]]",
     "## Syr Rhys ap Thomas",
     "Tua 1480 aeth y castell i Rys ap Thomas, a safodd gyda Harri Tudur ac a urddwyd yn farchog ar faes Bosworth. Wedi’i gyfoethogi gan y brenin newydd, gwnaeth Gaeriw yn fwy o balas nag o gaer: ail-luniodd y neuadd fawr â ffenestr fawr, cododd neuadd lai ac ystafell fwyta, a chynhaliodd y Twrnamaint Mawr yno yn 1507. Yn 1983 cymerodd Parc Cenedlaethol Arfordir Penfro brydles 99 mlynedd ar y castell a’i adfer gyda help Cadw.[[cite:g39-cadw-carew,tu-rhys-dwb,g26-cadw-carew,g06-pcnp-carewhistory]]",
     "## Y felin lanw",
-    "Ar draws y gilfach mae sarn Melin Lanw Caeriw, a elwir hefyd y Felin Ffrengig, yr unig felin lanw sydd ar ôl yng Nghymru. Trôi pob un o’i dwy olwyn ddŵr dair pâr o feini melin, mae’r olwyn ogleddol wedi’i dyddio 1801, a bu’r felin yn gweithio hyd 1937; adferodd y Parc Cenedlaethol hi a’i hagor yn 1985.[[cite:g06-cadw-lb-carewmill,g06-coflein-carewmill]]",
+    "Ar draws y gilfach mae sarn Melin Lanw Caeriw, a elwir hefyd y Felin Ffrengig, yr unig felin lanw sydd ar ôl yng Nghymru. Trôi pob un o’i dwy olwyn ddŵr dri phâr o feini melin, mae’r olwyn ogleddol wedi’i dyddio 1801, a bu’r felin yn gweithio hyd 1937; adferodd y Parc Cenedlaethol hi a’i hagor yn 1985.[[cite:g06-cadw-lb-carewmill,g06-coflein-carewmill]]",
 ])

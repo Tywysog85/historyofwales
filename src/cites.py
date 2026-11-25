@@ -74,7 +74,7 @@ S = {
         t="Craig Rhos-y-felin: a Welsh bluestone megalith quarry for Stonehenge",
         by=("Mike Parker Pearson and others, Antiquity 89 (2015), pp. 1331–1352", "Mike Parker Pearson ac eraill, Antiquity 89 (2015), tt. 1331–1352"),
         note=("The excavation of the bluestone quarry in the Preseli hills, with radiocarbon dates for the stones being taken out in the fourth millennium BC, and the route to Stonehenge.",
-              "Cloddio’r chwarel cerrig gleision ym mynyddoedd y Preseli, gyda dyddiadau radiocarbon i’r meini gael eu tynnu yn y bedwaredd fileniwm CC, a’r llwybr i Gôr y Cewri."),
+              "Cloddio’r chwarel cerrig gleision ym mynyddoedd y Preseli, gyda dyddiadau radiocarbon i’r meini gael eu tynnu yn y pedwerydd mileniwm CC, a’r llwybr i Gôr y Cewri."),
         url="https://doi.org/10.15184/aqy.2015.177", lang="en"),
     "stdavids-wiki": dict(
         short=("Wikipedia", "Wikipedia"),

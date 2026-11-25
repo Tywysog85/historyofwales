@@ -242,7 +242,7 @@ _c("t5-coflein-vaynol", ("Coflein", "Coflein"), "Vaynol Hall, Vaynol Park", COFL
 _c("t5-cpat-maelor-transport", ("CPAT, Maelor Saesneg", "CPAT, Maelor Saesneg"), "Maelor Saesneg: transport and communication",
    ("Clwyd-Powys Archaeological Trust, Historic Landscapes", "Ymddiriedolaeth Archaeolegol Clwyd-Powys, Tirweddau Hanesyddol"),
    "Overton Bridge is a two-arched road bridge of red sandstone over the Dee, built in 1813, replacing an earlier ferry; a ferry also joined Erbistock to the eastern bank near a ford by the church, in use into the early twentieth century.",
-   "Pont ffordd ddwy fwa o dywodfaen coch dros afon Dyfrdwy yw Pont Owrtyn, a godwyd yn 1813 yn lle fferi gynharach; roedd fferi hefyd yn cysylltu Erbistog â’r lan ddwyreiniol ger rhyd wrth yr eglwys, a fu’n cael ei defnyddio hyd ddechrau’r ugeinfed ganrif.",
+   "Pont ffordd ddau fwa o dywodfaen coch dros afon Dyfrdwy yw Pont Owrtyn, a godwyd yn 1813 yn lle fferi gynharach; roedd fferi hefyd yn cysylltu Erbistog â’r lan ddwyreiniol ger rhyd wrth yr eglwys, a fu’n cael ei defnyddio hyd ddechrau’r ugeinfed ganrif.",
    "https://cpat.org.uk/projects/longer/histland/maelor/mstransp.htm")
 
 _c("t5-dwb-llywelyn2", ("DWB", "Y Bywgraffiadur"), "Llywelyn ap Gruffudd (‘Llywelyn the Last’), Prince of Wales (died 1282)", DWB,

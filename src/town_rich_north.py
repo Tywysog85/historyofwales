@@ -722,7 +722,7 @@ LONG["town-aberdyfi"] = dict(rich=True, en=[
     "## Y clychau dan y môr",
     "Allan ym Mae Ceredigion, yn ôl traddodiad Cymru, gorweddai Cantre’r Gwaelod, tir o ffrwythlondeb a harddwch mawr gydag un ar bymtheg o drefi caerog, dan Wyddno Garanhir, a lyncwyd gan y môr tua’r flwyddyn 500.[[cite:g23-lewis-aberdovey]] Dywedir bod clychau ei eglwysi’n dal i ganu ar nosweithiau di-wynt, ac yn 1785 ysgrifennodd Charles Dibdin y gân The Bells of Aberdovey.[[cite:g05-countryfile-aberdovey,g05-bbc-aberdyfibell]]",
     "## Y porthladd",
-    "Erbyn 1849 roedd gan y porthladd fasnach arfordirol sylweddol, yn dod â glo, calch, brics a choed i mewn ac yn anfon allan risgl, mwyn plwm, llechi a pholion coed i’r glofeydd, ac yn 1831 gosododd Trinity House ddwy fwi ar y bar.[[cite:g23-lewis-aberdovey]] Mab i Aberdyfi oedd y bardd Ieuan Dyfi, o ddiwedd y bymthegfed ganrif.[[cite:g23-lewis-aberdovey]]",
+    "Erbyn 1849 roedd gan y porthladd fasnach arfordirol sylweddol, yn dod â glo, calch, brics a choed i mewn ac yn anfon allan risgl, mwyn plwm, llechi a pholion coed i’r glofeydd, ac yn 1831 gosododd Trinity House ddau fwi ar y bar.[[cite:g23-lewis-aberdovey]] Mab i Aberdyfi oedd y bardd Ieuan Dyfi, o ddiwedd y bymthegfed ganrif.[[cite:g23-lewis-aberdovey]]",
     "## Ymweld",
     "Heddiw mae Aberdyfi yn ganolfan brysur i hwylio a chwaraeon dŵr, gyda thraeth o dywod a thwyni yn ymestyn i Dywyn.[[cite:g05-visitwales-aberdyfi]] Yma yr agorodd yr Outward Bound Trust ei chanolfan gyntaf un, ac mae Cloch Amser a Llanw yn crogi dan y lanfa.[[cite:g05-countryfile-aberdovey]] Yma, yn 1941, ynghanol yr Ail Ryfel Byd, y cynhaliwyd y cwrs Outward Bound cyntaf, i helpu morwyr ifanc y llynges fasnach i oroesi’r Iwerydd.[[cite:g23-outwardbound]]",
 ])

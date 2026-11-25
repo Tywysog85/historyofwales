@@ -146,7 +146,7 @@ CITES = dict([
     _src("pz-pcw-statue", "People’s Collection Wales", "Casgliad y Werin Cymru", "The unveiling of the Henry Richard statue, Tregaron, 18 August 1893",
          "People’s Collection Wales, from the National Library of Wales", "Casgliad y Werin Cymru, o Lyfrgell Genedlaethol Cymru",
          "A photograph by John Thomas of the crowd in Tregaron at the unveiling of Henry Richard’s statue, by Albert Toft, on 18 August 1893.",
-         "Ffotograff gan John Thomas o’r dorf yn Nhregaron yn nadorchuddio cerflun Henry Richard, gan Albert Toft, ar 18 Awst 1893.",
+         "Ffotograff gan John Thomas o’r dorf yn Nhregaron adeg dadorchuddio cerflun Henry Richard, gan Albert Toft, ar 18 Awst 1893.",
          url="https://www.peoplescollection.wales/items/9423"),
     _src("pz-aber-dept", "Aberystwyth University", "Prifysgol Aberystwyth", "Department of International Politics: about us", *_ABER,
          "Founded in 1919 with an endowment of £20,000 from David Davies, as a memorial to the students of the college killed and wounded in the First World War; the first department of International Politics in the world, with the Woodrow Wilson Chair.",

@@ -332,7 +332,7 @@ LONG["ybala"] = dict(
         "## Tref y gwlân",
         "Bu’r Bala’n enwog ers tro byd am ei sanau, ei hosanau byr a’i menig gwlân wedi’u gwau, ac yn 1830 gwnaeth y dref 32,000 dwsin o barau o sanau, 10,000 dwsin o barau o hosanau byr a 5,500 dwsin o barau o fenig.[[cite:g23-lewis-bala]]",
         "## Thomas Charles o’r Bala",
-        "Yn 1783 priododd Thomas Charles Sally Jones, merch siopwr o’r Bala, ac yn 1784 ymunodd â seiat y Methodistiaid yn y Bala. Hyfforddodd athrawon i aros chwe neu naw mis mewn ardal, yn dysgu darllen a’r ffydd, a gosododd yr ysgolion Sul Cymreig ar sylfaen gadarn. Deuai Methodistiaid o bell ac agos i’w gymun misol yn y Bala.[[cite:pv-charles-dwb,rv-charles-dwb,g13-james-bala]]",
+        "Yn 1783 priododd Thomas Charles Sally Jones, merch siopwr o’r Bala, ac yn 1784 ymunodd â seiat y Methodistiaid yn y Bala. Hyfforddodd athrawon i aros chwech neu naw mis mewn ardal, yn dysgu darllen a’r ffydd, a gosododd yr ysgolion Sul Cymreig ar sylfaen gadarn. Deuai Methodistiaid o bell ac agos i’w gymun misol yn y Bala.[[cite:pv-charles-dwb,rv-charles-dwb,g13-james-bala]]",
         "## Mary Jones a’i Beibl",
         "Yn 1800 cerddodd Mary Jones, yn bymtheg oed, a oedd wedi cynilo am chwe blynedd, yn droednoeth am y rhan fwyaf o’r ffordd o’i chartref yn Llanfihangel-y-Pennant i’r Bala i brynu Beibl Cymraeg gan Thomas Charles. Dan ysbrydoliaeth ei hesiampl hi a gwaith Charles, sefydlwyd Cymdeithas y Beibl Brydeinig a Thramor yn 1804.[[cite:g78-james-walk,g13-james-bala,g13-cadw-maryjones]]",
         "## Y Bala a Phatagonia",

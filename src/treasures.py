@@ -241,7 +241,7 @@ _CY = [
     "## Dau dlws a ychwanegwyd wedyn",
     "!! later",
     "Mewn ychydig o gopïau diweddarach mae dau dlws arall yn ymuno â’r rhestr, a’r ddau’n perthyn i lys Arthur.[[cite:g71-mj-treasures]] Ni weddai mantell Tegau Eurfron, gwraig Caradog Freichfras, i unrhyw wraig a fu’n anffyddlon i’w gŵr, ond fe weddai i Degau, ac am ganrifoedd canmolai beirdd Cymru wraig ffyddlon fel ‘ail Degau’.[[cite:g71-wcd-tegau]]",
-    "Y llall yw maen a modrwy Eluned. Yn y testun Cymraeg Owain, mae Luned yn rhoi’r fodrwy i Owain fab Urien pan fydd wedi’i ddal rhwng dwy borth castell: ei gwisgo ar ei fys gyda’r maen o fewn ei law, a thra cuddiai ef y maen, fe’i cuddiai’r maen yntau.[[cite:g65-owain-luned,g65-wcd-luned]]",
+    "Y llall yw maen a modrwy Eluned. Yn y testun Cymraeg Owain, mae Luned yn rhoi’r fodrwy i Owain fab Urien pan fydd wedi’i ddal rhwng dau borth castell: ei gwisgo ar ei fys gyda’r maen o fewn ei law, a thra cuddiai ef y maen, fe’i cuddiai’r maen yntau.[[cite:g65-owain-luned,g65-wcd-luned]]",
     "## Myrddin a’r Tŷ Gwydr",
     "!! enlli",
     "Ni adawodd yr ysgrifwyr y tlysau ar wasgar. Mae nodyn yn y llawysgrifau’n adrodd sut yr aeth Myrddin at bob perchennog i ofyn am ei dlws. Cytunodd pawb, pe gallai ennill corn Brân Galed, y câi eu tlysau hwythau hefyd, gan feddwl na lwyddai byth. Ond enillodd Myrddin y corn, ac yna’r gweddill i gyd, ac aeth â hwy i’r Tŷ Gwydr, ‘ac yno y maent byth’.[[cite:wt-mj-branhorn,g71-wcd-glasshouse]]",

@@ -74,7 +74,7 @@ GROW["llanilltud"] = dict(en=[
     "## Illtud Farchog",
     "Mae Buchedd Samson yn galw Illtud yn ddisgybl i’r Esgob Garmon, yn meddu ar y ddawn i ragweld yr hyn oedd i ddod.[[cite:g08-dwb-illtud]] Mae Buchedd Illtud yn ei wneud yn filwr a wasanaethodd y Brenin Arthur cyn troi at yr Eglwys, a chredir i’w ddysgeidiaeth lunio Dewi Sant a Sant Padrig ill dau.[[cite:sl-rees-illtud,g08-vale-stilltud]] Fe’i cofir yn Illtud Farchog, a’i ŵyl yw 6 Tachwedd.[[cite:g38-bg-illtud,g28-liturgy-wales]]",
     "## Eglwys o lawer oes",
-    "Sefydlodd Illtud ei fynachlog a’i goleg yma tua 500, a daeth yn gartref i fyfyrwyr o bob rhan o Ewrop: mynaich, ysgolheigion, a phlant uchelwyr a brenhinoedd.[[cite:g08-vale-stilltud,g08-dwb-illtud]] Codwyd yr eglwys sy’n sefyll heddiw yn y drydedd ganrif ar ddeg yn agos at lle bu’r coleg.[[cite:g08-vale-stilltud]]",
+    "Sefydlodd Illtud ei fynachlog a’i goleg yma tua 500, a daeth yn gartref i fyfyrwyr o bob rhan o Ewrop: mynaich, ysgolheigion, a phlant uchelwyr a brenhinoedd.[[cite:g08-vale-stilltud,g08-dwb-illtud]] Codwyd yr eglwys sy’n sefyll heddiw yn y drydedd ganrif ar ddeg yn agos at y fan lle bu’r coleg.[[cite:g08-vale-stilltud]]",
     "## Capel Galilea",
     "Mae capel Galilea yn y pen gorllewinol bellach yn dal y casgliad gorau o groesau a cherrig cerfiedig Cristnogol cynnar yng Nghymru y tu allan i’r Amgueddfa Genedlaethol.[[cite:g83-nct-llanilltud]] Mae’r cerrig rhwng 1,100 a 1,200 o flynyddoedd oed. Yn eu plith mae Croes Houelt, a godwyd gan y Brenin Hywel ap Rhys er enaid ei dad, a Philer Samson, a godwyd gan Samson yr abad er ei enaid ei hun ac eneidiau Ithel y brenin, Artmail a Thecan.[[cite:g08-vale-stilltud,st-houelt,st-samson-pillar]]",
 ])

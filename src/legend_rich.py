@@ -746,7 +746,7 @@ RICH["afanc"] = dict(hEn=[
     "## Llynnoedd yr afanc",
     "Adroddir y stori am lawer o lynnoedd Cymru, yn eu plith Llyn Llion a Llyn Barfog uwchlaw Aberdyfi, a dywedid bod yr afanc yn achosi llifogydd. Yn Llyn Barfog Arthur sy’n tynnu’r bwystfil o’r llyn, a gerllaw, ar Garn March Arthur, mae ôl carn ei geffyl yn y garreg i gofio’r gamp.[[cite:g44-coflein-barfog,g44-bbc-afanc]]",
     "## Ychen Hu Gadarn",
-    "Yn y fersiwn a wnaeth Iolo Morganwg yn hysbys, dau ychen hirgorn Hu Gadarn a dynnodd yr afanc o’r llyn er mwyn ei ladd, ac yn Peredur fab Efrog mae’r addanc yn byw mewn ogof ac yn lladd tri thywysog bob dydd.[[cite:g44-bbc-afanc,g44-coflein-barfog]]",
+    "Yn y fersiwn a wnaeth Iolo Morganwg yn hysbys, dau ych hirgorn Hu Gadarn a dynnodd yr afanc o’r llyn er mwyn ei ladd, ac yn Peredur fab Efrog mae’r addanc yn byw mewn ogof ac yn lladd tri thywysog bob dydd.[[cite:g44-bbc-afanc,g44-coflein-barfog]]",
     "## Afancod ar y Teifi",
     "Ysgrifennodd Gerallt Gymro mai Teifi oedd yr unig afon yng Nghymru, neu hyd yn oed yn Lloegr, lle’r oedd afancod.[[cite:lg-gerald-teifi]]",
     "## Yr afanc yn dod adref",
