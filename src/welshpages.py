@@ -101,9 +101,10 @@ def _first(doc, pattern):
 _STORED_OLD = 'try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}'
 # It follows the page's own <link rel="alternate" hreflang="cy"> (never string surgery on the address, which once sent
 # readers to /cy/cy/), and does nothing on a Welsh page or when the Welsh address is this one.
-HOME_PREF = ('<script>(function(){try{var r=document.referrer,a=document.querySelector(\'link[rel="alternate"][hreflang="cy"]\');'
-             'if(document.documentElement.lang==="en"&&a&&a.href.split("#")[0]!==location.href.split(/[?#]/)[0]&&localStorage.getItem("hc-lang")==="cy"&&!(r&&r.indexOf(location.origin+"/")===0))'
-             'location.replace(a.href+location.search+location.hash)}catch(e){}})()</script>')
+HOME_PREF = ('<script>(function(){try{var r=document.referrer,a=document.querySelector(\'link[rel="alternate"][hreflang="cy"]\'),'
+             'u=a?a.href:location.origin+"/cy/";'   # this runs above the alternate links on the home page, so the Welsh home is the fallback
+             'if(document.documentElement.lang==="en"&&/^\\/(index\\.html)?$/.test(location.pathname)&&localStorage.getItem("hc-lang")==="cy"&&!(r&&r.indexOf(location.origin+"/")===0))'
+             'location.replace(u+location.search+location.hash)}catch(e){}})()</script>')
 CY_HEAD = ('<base href="../">\n<script>(function(){var P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState;'
            'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
            'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'

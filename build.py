@@ -5481,7 +5481,7 @@ def census_table():
             f'<table><caption class="sr-only">{bi("Welsh speakers by census, Wales, people aged three and over", "Siaradwyr Cymraeg yn ôl y cyfrifiad, Cymru, pobl tair oed a hŷn")}</caption>'
             f'<thead><tr><th scope=col>{bi("Census", "Cyfrifiad")}</th><th scope=col>{bi("Could speak Welsh", "Yn gallu siarad Cymraeg")}</th></tr></thead><tbody>{rows}</tbody></table>'
             f'<p class="census-src">{bi("No census was taken in 1941. Figures from the census, 1891 to 2021 (Office for National Statistics);", "Ni chynhaliwyd cyfrifiad yn 1941. Ffigurau’r cyfrifiad, 1891 hyd 2021 (y Swyddfa Ystadegau Gwladol);")} '
-            f'<a href="{src}" target="_blank" rel="noopener">{bi("Welsh Government, <cite>Welsh language in Wales (Census 2021)</cite>", "Llywodraeth Cymru, y Gymraeg yng Nghymru (Cyfrifiad 2021)")} ↗</a></p></details>')
+            f'<a href="{src}" target="_blank" rel="noopener">{bi("Welsh Government,", "Llywodraeth Cymru,")} <cite>{bi("Welsh language in Wales (Census 2021)", "y Gymraeg yng Nghymru (Cyfrifiad 2021)")}</cite> ↗</a></p></details>')
 
 
 def revival_chart():
