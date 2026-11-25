@@ -84,7 +84,6 @@ battles/gruffudds-revenge-in-ystrad-tywi
 battles/gwaed-erw
 battles/gwaith-dydd-sul-the-sunday-battle
 battles/gwen-ystrad
-battles/gwerthrynion-castle-taken
 battles/gweunytwl
 battles/gwynedd-takes-meirionnydd
 battles/hehil-garth-maelog-and-pencon
@@ -122,7 +121,6 @@ battles/llywelyns-march-on-the-south
 battles/llywelyns-siege-of-brecon
 battles/loos
 battles/lord-grey-taken
-battles/loughor-castle-burned
 battles/lucknow
 battles/maes-garmon
 battles/maes-hyfaidd
@@ -247,9 +245,7 @@ books/red
 books/ricemarch-psalter
 books/talgarth
 books/testament
-books/vespasian
 books/white
-events/18-poems
 events/a-bigger-senedd
 events/a-bishop-of-the-britons-in-gaul
 events/a-cabinet-that-meets-in-welsh
@@ -376,7 +372,6 @@ events/plaid-cymru-leads-wales
 events/pontcysyllte-opens
 events/poyer-is-shot
 events/radio-across-the-sea
-events/radio-comes-to-wales
 events/radio-cymru
 events/rebecca-rides
 events/revenge-for-rhodri
@@ -610,7 +605,6 @@ people/betty-campbell
 people/beuno
 people/bill-frost
 people/billy-hughes
-people/blanche-parry
 people/bleddyn-ap-cynfyn
 people/blodeuwedd
 people/bran-fendigaid
@@ -631,7 +625,6 @@ people/cadwallon-lawhir
 people/cai
 people/canna
 people/caradog-freichfras
-people/caradog-griffith-rhys-jones
 people/caradog-llancarfan
 people/caradog-prichard
 people/carannog
@@ -645,7 +638,6 @@ people/cawrdaf
 people/ceinwen
 people/ceiriog
 people/celer
-people/cennydd
 people/ceredig-ap-gwallog
 people/ceri-richards
 people/ceridwen
@@ -686,7 +678,6 @@ people/d-j-williams
 people/dafydd-ab-edmwnd
 people/dafydd-ap-gwilym
 people/dafydd-ap-llywelyn
-people/dafydd-elis-thomas
 people/dafydd-iwan
 people/dafydd-wigley
 people/dai-rees
@@ -694,7 +685,6 @@ people/daniel-rowland
 people/dannie-abse
 people/david-brunt
 people/david-davies-llandinam
-people/david-emanuel
 people/david-griffiths-missionary
 people/david-jones-artist
 people/david-roberts-swimmer
@@ -715,7 +705,6 @@ people/dyfrig
 people/dylan-ail-don
 people/edern
 people/edeyrn
-people/edgar-evans
 people/edmund-tudor
 people/edmwnd-prys
 people/ednyfed-fychan
@@ -738,7 +727,6 @@ people/elined
 people/elis-gruffydd
 people/elisedd
 people/elizabeth-andrews
-people/elli
 people/ellis-wynne
 people/emlyn-williams
 people/emrys-ap-iwan
@@ -845,7 +833,6 @@ people/john-hanbury
 people/john-henry-vivian
 people/john-hughes-yuzovka
 people/john-jones-seryddwr
-people/john-meurig-thomas
 people/john-morris-jones
 people/john-penry
 people/john-price
@@ -899,7 +886,6 @@ people/manawydan
 people/marchell
 people/maredudd-ab-owain
 people/margaret-price
-people/marged-ferch-ifan
 people/martyn-lloyd-jones
 people/mary-dillwyn
 people/mary-jones
@@ -958,7 +944,6 @@ people/prydydd-y-moch
 people/pwyll
 people/r-williams-parry
 people/rachel-barrett
-people/ralph-steadman
 people/ray-gravell
 people/ray-reardon
 people/raymond-williams
@@ -993,7 +978,6 @@ people/ron-davies
 people/ross-lovegrove
 people/rowan-williams
 people/rowland-laugharne
-people/ruth-jones
 people/ryan-davies
 people/sam-warburton
 people/samson
@@ -1033,7 +1017,6 @@ people/tom-ellis
 people/tommy-cooper
 people/tori-james
 people/trillo
-people/tudful
 people/tudno
 people/tudur-sant
 people/tudwal
@@ -1078,7 +1061,6 @@ places/cofiwch-dryweryn
 places/cwmhir
 places/cwmystwyth
 places/cyfarthfa-castle
-places/cymer
 places/dale
 places/deganwy
 places/dinasemrys
@@ -1525,9 +1507,7 @@ towns/aberaeron
 towns/abercynon
 towns/aberdyfi
 towns/aberfan
-towns/abermule
 towns/aberystwyth
-towns/amlwch
 towns/ammanford
 towns/bala
 towns/bargoed
@@ -1539,7 +1519,6 @@ towns/betws-y-coed
 towns/blackwood
 towns/blaenavon
 towns/bodelwyddan
-towns/borth
 towns/brecon
 towns/caergwrle
 towns/caerleon
@@ -1547,13 +1526,9 @@ towns/caernarfon
 towns/caerphilly
 towns/caerwent
 towns/caerwys
-towns/caldicot
 towns/carew
 towns/carmarthen
-towns/cemaes
-towns/chirk
 towns/clynnog-fawr
-towns/coedpoeth
 towns/colwyn-bay
 towns/conwy
 towns/corwen
@@ -1563,16 +1538,11 @@ towns/crickhowell
 towns/crumlin
 towns/deganwy
 towns/denbigh
-towns/dinas-powys
 towns/dolgellau
-towns/dolwyddelan
 towns/dowlais
-towns/dyffryn-ardudwy
 towns/dyserth
 towns/fishguard
-towns/flemingston
 towns/gelligaer
-towns/goodwick
 towns/greenfield
 towns/gresford
 towns/haverfordwest
@@ -1588,7 +1558,6 @@ towns/llanbadarn-fawr
 towns/llanberis
 towns/llandaff
 towns/llanddewi-brefi
-towns/llanddowror
 towns/llandeilo
 towns/llandovery
 towns/llandrindod-wells
@@ -1603,7 +1572,6 @@ towns/llangollen
 towns/llangrannog
 towns/llanidloes
 towns/llanthony
-towns/llanwddyn
 towns/llanybydder
 towns/llanymynech
 towns/llanystumdwy
@@ -1622,7 +1590,6 @@ towns/narberth
 towns/neath
 towns/nelson
 towns/nevern
-towns/new-quay
 towns/newborough
 towns/newcastle-emlyn
 towns/newport
@@ -1636,41 +1603,29 @@ towns/penmaenmawr
 towns/penmynydd
 towns/pennal
 towns/penrhyndeudraeth
-towns/penygroes
 towns/pontardawe
-towns/pontrhydfendigaid
-towns/pontrhydyfen
 towns/porth
 towns/porthcawl
 towns/porthmadog
 towns/prestatyn
-towns/pumsaint
 towns/pwllheli
 towns/rhosllannerchrugog
 towns/rhossili
 towns/ruabon
 towns/ruthin
 towns/senghenydd
-towns/shotton
 towns/st-davids
 towns/swansea
 towns/talgarth
 towns/talysarn
-towns/tenby
 towns/tintern
-towns/tongwynlais
 towns/tredegar
-towns/trefriw
 towns/tregaron
-towns/tregynon
 towns/trehafod
-towns/treharris
-towns/treherbert
 towns/trellech
 towns/tywyn
 towns/welshpool
 towns/wrexham
-towns/ystradgynlais
 trails/coal
 trails/first-peoples
 trails/firsts
