@@ -452,7 +452,6 @@ events/the-nhs
 events/the-parys-druid-pennies
 events/the-peak-of-coal
 events/the-pennal-letter
-events/the-penrhyn-lockout
 events/the-pillar-of-eliseg
 events/the-propagation-act
 events/the-psalms-in-song
@@ -500,7 +499,6 @@ events/victory-at-rhyd-y-groes
 events/votes-at-sixteen
 events/wales-accepts-the-roman-easter
 events/wales-beat-the-all-blacks
-events/wales-in-magna-carta
 events/welsh-in-the-courts
 events/welsh-language-act
 events/welsh-language-act-1993
@@ -514,7 +512,6 @@ kings/gwent
 kings/powys
 legends/cadair
 legends/dwynwen
-legends/gwenffrewi
 legends/lludd
 legends/melangell
 legends/owain
@@ -714,7 +711,6 @@ people/gwerthefyr-fendigaid
 people/gwladys
 people/gwrhyr
 people/gwrthefyr
-people/gwrtheyrn
 people/gwyddfarch
 people/gwyddno-garanhir
 people/gwydion
@@ -875,7 +871,6 @@ people/rachel-barrett
 people/ray-gravell
 people/ray-reardon
 people/raymond-williams
-people/red-lady-of-paviland
 people/rhain
 people/rhiainfellt
 people/rhiannon
@@ -937,7 +932,6 @@ people/thomas-bushell
 people/thomas-button
 people/thomas-jones-pencerrig
 people/thomas-lewis
-people/thomas-pennant
 people/tom-ellis
 people/tommy-cooper
 people/tori-james
@@ -1005,7 +999,6 @@ places/llanymddyfri
 places/llanystumdwy
 places/llechwedd
 places/llysrhosyr
-places/llywernog
 places/machynlleth
 places/maenachwyfan
 places/maenceti
