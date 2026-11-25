@@ -80,7 +80,7 @@ LONG["cerrigbach"] = dict(
         "## Y gadwyn a dynnai lorïau",
         "Yn ystod y rhyfel roedd rhedfeydd RAF y Fali yn cael eu hymestyn, a chodwyd mawn o’r corsydd i’w daenu dros y tir tywodlyd. Pan aeth lori’n sownd yn y mwd, defnyddiodd y prif dirmon, William Owen Roberts, hen gadwyn a welsai’n gorwedd gerllaw i’w thynnu’n rhydd, ddwy neu dair gwaith y diwrnod hwnnw. Er ei bod yn ddwy fil oed, gwnaeth y gwaith heb drafferth.[[cite:fin2-dp-cerrigbach]]",
         "## Rhoddion i’r dŵr",
-        "Daeth rhagor o drysorau o’r mawn, ambell un yn y fan a’r lle a’r gweddill ar y maes awyr lle taenwyd y mawn. Roedd yno saith cleddyf, chwe phen gwaywffon, darnau tarian, rhan o utgorn efydd, dwy gadwyn caethion, teiars haearn wageni, offer ceffylau, offer gof, darnau dau grochan, barrau haearn masnach ac esgyrn anifeiliaid.[[cite:g25-museum-cerrigbach,g25-museum-gangchain]]",
+        "Daeth rhagor o drysorau o’r mawn, ambell un yn y fan a’r lle a’r gweddill ar y maes awyr lle taenwyd y mawn. Roedd yno saith cleddyf, chwe phen gwaywffon, darnau tarian, rhan o utgorn efydd, dwy gadwyn gaethion, teiars haearn wageni, offer ceffylau, offer gof, darnau dau grochan, barrau haearn masnach ac esgyrn anifeiliaid.[[cite:g25-museum-cerrigbach,g25-museum-gangchain]]",
         "## Llyn sanctaidd",
         "Mae utgorn, cadwyni caethion a chymaint o offer rhyfel yn awgrymu nad lle o fri lleol yn unig oedd y llyn sanctaidd hwn. Ni roddwyd y trysorau i gyd ar unwaith, ond mewn llawer o offrymau bach dros gyfnod hir, o tua 300 CC hyd OC 100.[[cite:g25-museum-cerrigbach]]",
         "## Môn y derwyddon",

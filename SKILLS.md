@@ -224,3 +224,8 @@ Add its line to `MARQ` in `build.py` (English, Cymraeg, page, key; keep an even 
 
 ### Cysill round five, part three (25 November 2026)
 - Battles added 15–22 Nov: 12,239 sentences, 21 fixes. Most flags are quoted Middle Welsh from the Brut (`y gwr`, `ar llu`), which stays as written. Slips: `yr oruchafiaeth`, `yr afael`, `y wasgfa`, `y wahanfa`, `y gulffordd`, `ysbail ddifesur`, `chwe ugain`, `gan lengoedd`, `ym mis Ionawr` (never `ym Ionawr`).
+
+### Cysill round five, part four (25 November 2026)
+- Long reads, towns, places and the rest added 15–22 Nov: about 30,000 sentences, 58 fixes. That finishes the whole Welsh check of everything added since 15 Nov.
+- If a Cysill run stops part-way (the session ended), the logs written so far are kept: run `cyrun.py` again on the remaining `rhan-NN.txt` files only.
+- Slips: `wrth astudio`/`wrth aros` (not `tra’n`), `ym mudiad`, `ei phyrth`, `a phantri`, `pum argraffiad`, `y bumed ran`, `yr argae hwnnw`, `tri chilomedr`, `y brif groesffordd`, `yr un flynedd ar ddeg`, `tra fu fyw`, `a fu fyw`.

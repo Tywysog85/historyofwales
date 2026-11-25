@@ -139,7 +139,7 @@ LONG["blaenavon"] = dict(
         "## Haearn i’r byd",
         "Yn 1789 prydlesodd Cwmni Blaenafon y tir ac agor ei waith haearn. Ar draws de Cymru, tyfodd yr haearn crai o 39,600 tunnell yn 1796 i 666,000 tunnell yn 1852, a chododd haearn Cymru reilffyrdd, ffatrïoedd a pheiriannau ar bum cyfandir.[[cite:g76-cadw-blaenavon]]",
         "## Y ffwrneisi a’r tŵr cydbwysedd dŵr",
-        "Mae’r gwaith haearn yn cadw olion chwe ffwrnais chwyth, y tai bwrw a sylfaen adfeiliedig simnai tŷ’r injan. Codai ac ostyngai ei dŵr cydbwysedd dŵr, a godwyd rywbryd wedi 1839, dramiau llawn drwy bwysau dŵr, a ger y gwaith saif tai gweithwyr Stack Square.[[cite:g76-cadw-blaenavon,te-stack-cadw,g72-ggat-blaenavon]]",
+        "Mae’r gwaith haearn yn cadw olion chwe ffwrnais chwyth, y tai bwrw a sylfaen adfeiliedig simnai tŷ’r injan. Codai a gostyngai ei dŵr cydbwysedd dŵr, a godwyd rywbryd wedi 1839, dramiau llawn drwy bwysau dŵr, a ger y gwaith saif tai gweithwyr Stack Square.[[cite:g76-cadw-blaenavon,te-stack-cadw,g72-ggat-blaenavon]]",
         "## Tramffyrdd a’r gamlas",
         "Cariai rheilffyrdd ceffylau, twneli ac incleiniau fwyn, glo a chalchfaen i’r ffwrneisi a haearn crai i Efail Garnddyrys, ac oddi yno âi haearn gyr i lawr i Lan-ffwyst ar Gamlas Brycheiniog a’r Fenni, i’w gario i weddill Prydain a’r byd.[[cite:g76-cadw-blaenavon,g72-ggat-blaenavon]]",
         "## Dur o Flaenafon",

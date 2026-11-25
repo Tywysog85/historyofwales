@@ -1243,7 +1243,7 @@ ADD["The elegy for Llywelyn"] = dict(en=[
     "## Yn y Llyfr Coch",
     "Awdl yw’r farwnad sy’n cadw un brif odl, -aw, o’r dechrau i’r diwedd.[[cite:me-elegy-hunter]] Fe’i cedwir yn Llyfr Coch Hergest, ac mae yng ngholofn 1417 o The Poetry in the Red Book of Hergest, a argraffwyd yn 1911.[[cite:me-elegy-dwb]]",
     "## Yn cael ei darllen a’i charu heddiw",
-    "Golygodd Rhian M. Andrews ei gerddi yn Gwaith Bleddyn Fardd a beirdd eraill ail hanner y drydedd ganrif ar ddeg, a gyhoeddwyd yng Nghaerdydd yn 1996.[[cite:k4-elegy-nation]] Ysgrifennodd Lloyd mai i genhedlaeth bell y perthynai gweld na fu byw’r Tywysog olaf yn ofer, ond iddo, drwy waith ei fywyd, helpu i adeiladu’n gadarn wead parhaol cenedligrwydd Cymru.[[cite:bt-irfon-lloyd]]",
+    "Golygodd Rhian M. Andrews ei gerddi yn Gwaith Bleddyn Fardd a beirdd eraill ail hanner y drydedd ganrif ar ddeg, a gyhoeddwyd yng Nghaerdydd yn 1996.[[cite:k4-elegy-nation]] Ysgrifennodd Lloyd mai i genhedlaeth bell y perthynai gweld na fu’r Tywysog olaf fyw yn ofer, ond iddo, drwy waith ei fywyd, helpu i adeiladu’n gadarn wead parhaol cenedligrwydd Cymru.[[cite:bt-irfon-lloyd]]",
 ])
 
 

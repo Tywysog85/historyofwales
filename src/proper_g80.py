@@ -54,7 +54,7 @@ CITES["g80-dwb-morgan"] = dict(short=_DWB, t="MORGAN, WILLIAM (c. 1545 - 1604), 
 CITES["g80-bbc-bible1588"] = dict(short=("BBC News", "BBC News"), t="Rare Welsh Bible from 1588 displayed for first time (16 June 2025)",
     by=("Rowenna Hoskin, BBC News", "Rowenna Hoskin, BBC News"),
     note=("A rare copy of the first complete translation of the Bible into Welsh, made by Bishop William Morgan and printed in 1588, went on show at St Davids Cathedral; Morgan oversaw the printing in London while staying with Gabriel Goodman, dean of Westminster, and the plan was to print 900 copies so that every church and chapel in Wales would have one.",
-          "Aeth copi prin o’r cyfieithiad cyflawn cyntaf o’r Beibl i’r Gymraeg, gwaith yr Esgob William Morgan a argraffwyd yn 1588, i’w arddangos yn Eglwys Gadeiriol Tyddewi; goruchwyliodd Morgan yr argraffu yn Llundain tra’n aros gyda Gabriel Goodman, deon Westminster, a’r bwriad oedd argraffu 900 o gopïau fel y câi pob eglwys a chapel yng Nghymru un."),
+          "Aeth copi prin o’r cyfieithiad cyflawn cyntaf o’r Beibl i’r Gymraeg, gwaith yr Esgob William Morgan a argraffwyd yn 1588, i’w arddangos yn Eglwys Gadeiriol Tyddewi; goruchwyliodd Morgan yr argraffu yn Llundain wrth aros gyda Gabriel Goodman, deon Westminster, a’r bwriad oedd argraffu 900 o gopïau fel y câi pob eglwys a chapel yng Nghymru un."),
     url="https://www.bbc.com/news/articles/c5y5y0yp149o", lang="en")
 
 # ---------- National Botanic Garden ----------
