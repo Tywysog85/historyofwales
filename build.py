@@ -1706,7 +1706,7 @@ def person_ld_dates(slug, dates):
         born, died = m.groups()
     elif re.fullmatch(r"born \d{3,4}", dates):
         born = dates[5:]
-    elif re.fullmatch(r"(?:d\.|died) \d{3,4}", dates):
+    elif re.fullmatch(r"(?:d\.|died) (?:AD )?\d{2,4}", dates):   # "died AD 61" too (seventh site check)
         died = dates.split()[-1]
     elif re.fullmatch(r"c\. \d{3,4}–\d{3,4}", dates):   # "c. 1512–1558": the death year is sure (site check, 23 Nov 2026)
         died = dates.split("–")[1]
@@ -3583,9 +3583,9 @@ GAMES = AD.newest("game", GAMES, key=lambda g: g[0], ties="keep")  # a new game 
 GAME_ICON = {"weekly": "7", "llys": "3D", "ride": "♞", "daily": "?", "quiz": "10", "map": "⌖", "order": "1→5", "names": "ap", "hero": "♛", "pairs": "Aa"}
 
 
-def play_card(g):
+def play_card(g, small=False):
     """One game: its real picture (src/pictures.py), a badge, what kind of game, its name and one line. The card is one link."""
-    pic = PX.card_img(g[0] if "#" not in g[0] else "", g[8]) or ""  # the timeline game (quiz.html#game) takes its age's picture
+    pic = PX.card_img(g[0] if "#" not in g[0] else "", g[8], small=small) or ""  # the timeline game (quiz.html#game) takes its age's picture
     return (f'<a class="p-card rv p-{g[1]}" href="{g[0]}" data-era="{g[8]}"><span class="p-pic">{pic}</span>'
             f'<span class="p-ico" aria-hidden="true">{GAME_ICON.get(g[1], "")}</span><span class="tag">{bi(g[6], g[7])}</span>'
             f'<div class="p-txt"><h3>{bi(g[2], g[3])}</h3><p>{bi(g[4], g[5])}</p></div></a>')
@@ -3649,7 +3649,7 @@ def courts_page():
     # Castles first, then the courts, each in its usual order.
     order = {"castle": 0, "tour": 1, "mound": 2}
     tours = sorted(TOURS, key=lambda x: min([order[k] for k in order if x[0] in set(h for h, *_ in COURTS.games(k))] or [3]))
-    tour_cards = "".join(play_card(x) for x in tours)
+    tour_cards = "".join(play_card(x, small=True) for x in tours)   # 600 px pictures only (seventh site check)
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a>', "book", "In 3D", "Mewn 3D",
                  "Wales in 3D", "Cymru mewn 3D",
                  "Walk into the castles, the princes’ courts, the abbeys and the ancient monuments of Wales, rebuilt in 3D from the excavations, the records and the poems.",
@@ -6487,7 +6487,7 @@ def shared_assets(pages):
     _css_braces(css)
     # smaller: rules no page or script can use left out, then comments and spare spaces (src/cssmin.py). Every page, every
     # script, and the steps that still change the pages after this (the Welsh split, sources, credits) count as "used".
-    late = [read(f) for f in ("welshpages.py", "routes.py", "titlecase.py", "cites.py", "piccredits.py", "linkfix.py", "about.py", "contents.py", "menuon.py", "app.js")]
+    late = [read(f) for f in ("welshpages.py", "routes.py", "titlecase.py", "cites.py", "piccredits.py", "linkfix.py", "about.py", "contents.py", "menuon.py", "app.js", "welsh.js", "placenames.js", "wales10.js")]   # welsh.js draws the word of the day: its rules were being left out (seventh site check)
     late += [read("static", f) for f in os.listdir(os.path.join(SRC, "static")) if f.endswith(".js") and not f.startswith("court-") and f != "llys3d.js"]
     small_css, n_dead = CSSMIN.shrink(css, [_SCRIPTS_STYLE.sub("", t) for t in pages.values() if isinstance(t, str)] + late)
     print(f"site.css: {len(css) // 1024} KB -> {len(small_css) // 1024} KB ({n_dead} unused selectors left out)")

@@ -1049,10 +1049,10 @@ _GARBLE = re.compile(r"\b[A-Za-z]+[\(\)\[\]\\|^{}][A-Za-z]+\b|\b[a-z]+\d[a-z]+\b
 
 
 def scan_note(c):
-    """A short note on a part whose old scan still has many garbled words (10 or more, such as "iosej)h"), fourth site
+    """A short note on a part whose old scan still has many garbled words (4 or more, such as "iosej)h"), fourth site
     check, 24 November 2026. The plain mistakes are mended by tools/library/fix_scan_errors.py; these need a proofreader."""
     t = " ".join(p for key in ("welsh", "english") for p in (c.get(key) or []) if isinstance(p, str))
-    if len(_GARBLE.findall(t)) < 10:
+    if len(_GARBLE.findall(t)) < 4:   # 4 or more (seventh site check, 25 Nov 2026: was 10)
         return ""
     return ('<p class="muted lib-scan">' + bi("I copied this text from a scan of the old printed book and have not yet corrected it fully, so a few words are garbled.",
                                             "Copïais y testun hwn o sgan o’r hen lyfr printiedig, ac nid wyf wedi’i gywiro’n llawn eto, felly mae ambell air yn aneglur.") + "</p>")

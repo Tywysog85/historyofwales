@@ -126,6 +126,7 @@ TITLES_CY = {
 
 # Pages Google shows, retitled to be clicked (Ifan, 23 Nov 2026): src/seo_gsc.py wins over the entries above.
 from seo_gsc import T as _T, D as _D, TC as _TC, DC as DESCS_CY
+import titlecase as TC   # name_words: ferch, ap, ab stay small in titles
 TITLES.update(_T); DESCS.update(_D); TITLES_CY.update(_TC)
 
 # First words of a "what they are known for" line that keep their capital after the name and a colon.
@@ -170,7 +171,7 @@ def tidy_title(title, limit=65):
     """Google shows about 60 characters. Long titles lose the ' · History of Wales' (or ' · Hanes Cymru') ending first.
     One still too long is cut at its last natural break (a comma, a colon or "and") that fits, so the long reads'
     titles read whole in search results: "The Welsh Not: how they tried to wipe out our language"."""
-    title = title.strip()
+    title = TC.name_words(title.strip())   # ferch, ap, ab stay small in titles (src/titlecase.py)
     for end in ENDINGS:   # in this order, so "… · The old books of Wales · History of Wales" can lose both
         if len(title) > limit and title.endswith(end):
             title = title[: -len(end)]

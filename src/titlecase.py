@@ -13,6 +13,15 @@ import re
 
 SMALL = set("a an the and but or nor for yet as at by in of on per to via vs v from into onto with upon than".split())
 NAME_SMALL = set("ap ab ferch verch fab vab y yr ’r 'r de du la le van von der da fy dy ei ein eich eu yn ar o ac ag â gan gyda mewn dros heb".split())   # Welsh small words, in names and Welsh phrases
+NAME_WORD = re.compile(r"(?<=[A-Za-zÀ-ÿŵŷ]) (Ferch|Verch|Ap|Ab|Fab|Vab) (?=[A-ZÀ-ÝŴŶ])")
+
+
+def name_words(t):
+    """'Nest Ferch Rhys' → 'Nest ferch Rhys', 'Rhys Ap Gruffudd' → 'Rhys ap Gruffudd' in any title, hand-written or not
+    (seventh site check, 25 Nov 2026: browser titles in src/seo_gsc.py had capitals)."""
+    return NAME_WORD.sub(lambda m: " " + m.group(1).lower() + " ", t)
+
+
 SKIP_TAGS = {"i", "em", "cite", "q", "code", "svg", "script", "style", "small"}
 BREAK = re.compile(r"[:—–?!.·]|\s-\s")
 WORD = re.compile(r"[^\W\d_](?:[^\W\d_]|[’'\-])*")   # any letters, Welsh â ŵ ŷ too

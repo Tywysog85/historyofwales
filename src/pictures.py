@@ -672,13 +672,15 @@ def _alt(p):
     return f"{en}‖{cy}" if en else ""
 
 
-def card_img(path, era=None, sizes="(max-width: 700px) 100vw, 40vw"):
+def card_img(path, era=None, sizes="(max-width: 700px) 100vw, 40vw", small=False):
     """The picture for a card that links to a page (a long read, a legend, an age), or None.
     sizes tells the browser how wide the card is drawn, so phones fetch the 600 px picture when that is enough."""
     ref = for_page(path, era) or (ERA.get(era) if era and not path else None)  # a card with no page of its own (quiz.html#game) may take its age's
     if not ref:
         return None
     p = _parse(ref)
+    if small:   # only the 600 px copy, for pages of many cards (the 3D page, seventh site check, 25 Nov 2026)
+        return (f'<img class="scene photo" src="{p["small"]}" alt="" loading="lazy" decoding="async" style="object-fit:cover;object-position:{p["pos"]}">')
     return (f'<img class="scene photo" src="{p["small"]}" srcset="{p["small"]} 600w, {p["src"]} {p["w"]}w" sizes="{sizes}" '
             f'width="{p["w"]}" height="{p["h"]}" alt="" loading="lazy" decoding="async" style="object-fit:cover;object-position:{p["pos"]}">')
 

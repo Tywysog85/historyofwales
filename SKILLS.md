@@ -128,6 +128,13 @@ GoatCounter's `pages` list covers 30 days and Search Console's covers the week, 
 - Bing reads `<meta http-equiv="content-language">` (now on every EN and CY page, `src/welshpages.py`) more than hreflang.
 - Measure many searched pages at once: map `/cy/<folder>/` to its English twin with `routes.SECTIONS`, then `short_reads.words`.
 
+### Seventh site check fixes (25 Nov 2026)
+- CSS a script draws (word of the day in `src/welsh.js`) was cut by the unused-CSS shrinker: list such scripts in `late` in `build.py` `shared_assets()`.
+- `titlecase.name_words()` keeps ferch/ap/ab small in every `<title>` (run in `seo.tidy_title`), hand-written ones too.
+- Card pictures: `TH.thumb(rel, 400)` makes a 600 x 400 copy at build; `PX.card_img(..., small=True)` gives only the 600 px copy.
+- 3D viewers: `tools/add_recon.py` adds `CY_JS`: Welsh buttons when opened from a `/cy/` page (or `#cy`).
+- Library scan note (`scan_note`) now shows on parts with 4+ garbled words.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
