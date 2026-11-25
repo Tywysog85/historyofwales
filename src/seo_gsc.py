@@ -873,3 +873,40 @@ D6 = {
     "mabinogi-peredur.html": "Peredur, one of the three Welsh romances: the bleeding spear, the head on a platter, and the real Peredur of the year 580.",
 }
 T.update(T6); D.update(D6)
+
+# Batch 7 (daily check, 25 Nov 2026 evening): seven pages lengthened to 5+ minutes.
+T7 = {
+    "person-thomas-pennant.html": "Thomas Pennant: The Naturalist Who Toured Wales",
+    "legend-gwenffrewi.html": "St Gwenffrewi’s Well, Holywell: The Saint and Her Spring",
+    "person-red-lady-of-paviland.html": "Red Lady of Paviland: Wales’s 33,000-Year-Old Gower Burial",
+    "event-wales-in-magna-carta.html": "Wales in Magna Carta: The Three Welsh Clauses of 1215",
+    "event-the-penrhyn-lockout.html": "The Penrhyn Lockout 1900–1903: Bethesda’s Great Strike",
+    "person-gwrtheyrn.html": "Gwrtheyrn (Vortigern): Forefather of the Kings of Powys",
+    "place-llywernog.html": "Llywernog Silver-Lead Mine: The Waterwheels of Ponterwyd",
+}
+D7 = {
+    "person-thomas-pennant.html": "Flintshire naturalist whose Tours in Wales (1778–81) told Owain Glyndŵr’s life. Johnson called him the best traveller he ever read.",
+    "legend-gwenffrewi.html": "Beuno raised her up, and the spring that burst where she fell still flows at Treffynnon, a place of pilgrimage for over 1,300 years.",
+    "person-red-lady-of-paviland.html": "Not a lady but a young man, buried with red ochre and mammoth ivory in Goat’s Hole on Gower about 33,000 years ago.",
+    "event-wales-in-magna-carta.html": "How Llywelyn won Welsh law, his son Gruffudd and the hostages into Magna Carta in 1215, and the Peace of Worcester that followed.",
+    "event-the-penrhyn-lockout.html": "Some 2,800 Bethesda quarrymen stayed out three years, 1900–1903: window cards, touring choirs and a Commons debate in 1903.",
+    "person-gwrtheyrn.html": "Gwrtheyrn, king of the Britons after Rome, named on the Pillar of Eliseg as forefather of the kings of Powys; his line ruled Gwrtheyrnion.",
+    "place-llywernog.html": "The Llywernog mine near Ponterwyd: 60 miners in 1791, great waterwheels, and a steam engine first run on Christmas Day 1869.",
+}
+T.update(T7); D.update(D7)
+
+# Batch 8 (25 Nov 2026 evening, Search Console last 24 hours): three plain titles made click-worthy.
+T8 = {
+    "event-the-general-strike.html": "The General Strike of 1926: The Welsh Miners Who Held Out",
+    "saints-llydaw.html": "Welsh Saints Across the Sea: Brittany, Cornwall and Ireland",
+    "library-liber-landavensis-appendix.html": "The Book of St Chad’s Welsh Margins: The Llandaf Grants",
+}
+D8 = {
+    "event-the-general-strike.html": "May 1926: the country stopped for nine days, and the miners of the south Wales coalfield stayed out for six months more.",
+    "saints-llydaw.html": "Samson, Paul Aurelian, Petroc and more: the saints of Wales who sailed to Brittany, Cornwall and Ireland and left their names there.",
+    "library-liber-landavensis-appendix.html": "The Welsh grants written in the margins of the Book of St Chad, in full: the Latin beside W. J. Rees’s English of 1840.",
+}
+TC8 = {
+    "event-keep-the-home-fires-burning.html": "Keep the Home Fires Burning (1914): cân Ivor Novello",
+}
+T.update(T8); D.update(D8); TC.update(TC8)

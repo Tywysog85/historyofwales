@@ -346,3 +346,29 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Move a whole section to a new address (24 Nov 2026): lines 2076–2079
 - A long read with a new Commons picture, from the cloud (24 November 2026): lines 2081–2083
 - Tall pictures without black side bars (24 Nov 2026): lines 2085–2087
+
+**Moved from New skills (25 November 2026)**
+
+- Reorder the home section cards (24 Nov 2026): lines 2089–2091
+- Section pages for the home cards (25 Nov 2026): lines 2093–2096
+- Phones: no sideways chip rows, checked by the build (25 Nov 2026): lines 2098–2102
+- Ten-minute top-ups for the most-searched pages (25 Nov 2026): lines 2104–2108
+- Cysill round three (25 November 2026): lines 2110–2113
+- Every card has a full thin border (25 Nov 2026): lines 2115–2118
+- Cysill round five, part one (25 November 2026): lines 2120–2123
+- A new home card (25 Nov 2026): lines 2125–2127
+- Cysill round five, part two (25 November 2026): lines 2129–2130
+- Cysill round five, part three (25 November 2026): lines 2132–2133
+- Cysill round five, part four (25 November 2026): lines 2135–2138
+- Old books for a long read straight from archive.org (24 Nov 2026): lines 2140–2142
+- Equal gaps between stacked home buttons (24 Nov 2026): lines 2144–2146
+- Menu shows the section you are in (24 Nov 2026): lines 2148–2150
+- 360° court pictures load first time, button order (24 Nov 2026): lines 2152–2153
+- Sweeping a phrase off the whole site (24 Nov 2026): lines 2155–2156
+- Feeds, grouped news and long lists (24 Nov 2026): lines 2158–2161
+- Cymraeg and the Cymry on every English page (24 Nov 2026): lines 2163–2165
+- Finding and closing empty gaps on a page (24 November 2026): lines 2167–2170
+- "Use my location" never guesses (24 November 2026): lines 2172–2175
+- Castles and princes' courts in 3D, kept apart (24 November 2026): lines 2177–2180
+- Browser titles check (24 November 2026): lines 2182–2186
+- Updating one of Ifan's 3D models when his viewer changes (24 November 2026): lines 2188–2191

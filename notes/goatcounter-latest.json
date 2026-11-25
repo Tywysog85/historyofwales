@@ -1,16 +1,8 @@
 {
- "from": "2026-10-24T00:00:00Z",
- "to": "2026-11-23T20:32:32Z",
- "total_visitors": 212,
+ "from": "2026-10-26T00:00:00Z",
+ "to": "2026-11-25T17:45:09Z",
+ "total_visitors": 218,
  "days": [
-  {
-   "day": "2026-10-24",
-   "visitors": 0
-  },
-  {
-   "day": "2026-10-25",
-   "visitors": 0
-  },
   {
    "day": "2026-10-26",
    "visitors": 0
@@ -126,13 +118,21 @@
   {
    "day": "2026-11-23",
    "visitors": 3
+  },
+  {
+   "day": "2026-11-24",
+   "visitors": 5
+  },
+  {
+   "day": "2026-11-25",
+   "visitors": 1
   }
  ],
  "pages": [
   {
    "path": "/",
    "title": "History of Wales",
-   "visitors": 86
+   "visitors": 88
   },
   {
    "path": "/cy",
@@ -213,6 +213,26 @@
    "path": "/cy/event-neanderthals-at-pontnewydd.html",
    "title": "Neanderthaliaid Pontnewydd · Hanes Cymru",
    "visitors": 2
+  },
+  {
+   "path": "/en/documents",
+   "title": "Key Documents of Welsh History · History of Wales",
+   "visitors": 1
+  },
+  {
+   "path": "/en/people/max-boyce",
+   "title": "Max Boyce: I was there · History of Wales",
+   "visitors": 1
+  },
+  {
+   "path": "/cy/pobl/anarawd",
+   "title": "Anarawd ap Rhodri: dialydd Rhodri Mawr · Hanes Cymru",
+   "visitors": 1
+  },
+  {
+   "path": "/cy/llyfrgell/brut-tywysogion-1241-1282",
+   "title": "1241–1282: Llywelyn ap Gruffudd, Tywysog Cymru · Hanes Cymru",
+   "visitors": 1
   },
   {
    "path": "/en/events/the-act-of-uniformity",
@@ -605,11 +625,11 @@
  "referrers": [
   {
    "from": "(direct or unknown)",
-   "visitors": 143
+   "visitors": 148
   },
   {
    "from": "Google",
-   "visitors": 37
+   "visitors": 38
   },
   {
    "from": "historyofwales.cymru",
@@ -683,11 +703,11 @@
  "countries": [
   {
    "country": "United Kingdom",
-   "visitors": 115
+   "visitors": 116
   },
   {
    "country": "United States",
-   "visitors": 78
+   "visitors": 83
   },
   {
    "country": "Poland",
