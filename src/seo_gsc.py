@@ -800,7 +800,7 @@ T6 = {
     "place-tomenymur.html": "Tomen y Mur: Roman Fort and Mur y Castell of the Mabinogi",
     "saints-rhos.html": "Saints of North-East Wales: St Asaph, Holywell and More",
     "battle-abergwili.html": "Battle of Abergwili 1022: Llywelyn ap Seisyll Wins",
-    "topic-science.html": "Welsh Inventors and Scientists: π, Radar and the Internet",
+    "topic-science.html": "Welsh Inventors and Scientists: Pi, Radar and the Internet",
     "topic-sport.html": "Welsh Sport History: 1905, Grand Slams and World Champions",
     "topic-women.html": "Famous Welsh Women in History: Princesses to Pioneers",
     "visit-conwy.html": "A Day Out in Conwy: Castle, Plas Mawr and the Great Orme",
