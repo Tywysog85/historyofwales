@@ -141,6 +141,9 @@ The home page language redirect only runs on the bare home address and goes to /
 - 3D viewers: `tools/add_recon.py` adds `CY_JS`: Welsh buttons when opened from a `/cy/` page (or `#cy`).
 - Library scan note (`scan_note`) now shows on parts with 4+ garbled words.
 
+### Welsh names for castle sites (25 Nov 2026)
+Sites in `src/castles_data.json` with only an English name get a hand-made `cy`: the standard Welsh place name where one exists (Rumney → Tredelerch, Bishopston → Llandeilo Ferwallt, St Lythans → Llwyneliddon), with the kind of site in Welsh (motte/mound → tomen, ringwork → cylchfur, moat → ffos, tump → twmpath, manor → maenor, tower house → tŵr-dŷ). Proper names with no Welsh form stay as they are. `tools/castles_from_wikidata.py` keeps these when it makes the list again.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

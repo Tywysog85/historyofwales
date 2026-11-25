@@ -1766,7 +1766,7 @@
 {
 "q": "Q24661899",
 "en": "Penmark Castle",
-"cy": "Penmark Castle",
+"cy": "Castell Pen-marc",
 "lat": 51.41126,
 "lon": -3.355,
 "la": "Vale of Glamorgan",
@@ -2126,7 +2126,7 @@
 {
 "q": "Q5050203",
 "en": "Castle Nimble",
-"cy": "Castle Nimble",
+"cy": "Castell Nimble",
 "lat": 52.22791,
 "lon": -3.1027,
 "la": "Powys",
@@ -2330,7 +2330,7 @@
 {
 "q": "Q24183410",
 "en": "St Illtyd's Motte",
-"cy": "St Illtyd's Motte",
+"cy": "Tomen Sant Illtud",
 "lat": 51.71044,
 "lon": -3.13436,
 "la": "Blaenau Gwent",
@@ -2558,7 +2558,7 @@
 {
 "q": "Q24661756",
 "en": "Bishopston Old Castle",
-"cy": "Bishopston Old Castle",
+"cy": "Hen Gastell Llandeilo Ferwallt",
 "lat": 51.59095,
 "lon": -4.04851,
 "la": "Swansea",
@@ -2582,7 +2582,7 @@
 {
 "q": "Q24659814",
 "en": "Boughrood Motte",
-"cy": "Boughrood Motte",
+"cy": "Tomen Bochrwyd",
 "lat": 52.04272,
 "lon": -3.26603,
 "la": "Powys",
@@ -2858,7 +2858,7 @@
 {
 "q": "Q5050318",
 "en": "Castle Tump",
-"cy": "Castle Tump",
+"cy": "Twmpath y Castell",
 "lat": 51.9491,
 "lon": -3.63102,
 "la": "Powys",
@@ -2870,7 +2870,7 @@
 {
 "q": "Q38909330",
 "en": "Castlebythe",
-"cy": "Castlebythe",
+"cy": "Casfuwch",
 "lat": 51.92418,
 "lon": -4.8786,
 "la": "Pembrokeshire",
@@ -3338,7 +3338,7 @@
 {
 "q": "Q15260127",
 "en": "Moynes Court",
-"cy": "Moynes Court",
+"cy": "Cwrt Moynes",
 "lat": 51.61442,
 "lon": -2.69492,
 "la": "Monmouthshire",
@@ -3470,7 +3470,7 @@
 {
 "q": "Q122217860",
 "en": "Penmaen Burrows Ringwork",
-"cy": "Penmaen Burrows Ringwork",
+"cy": "Cylchfur Twyni Pen-maen",
 "lat": 51.57205,
 "lon": -4.11665,
 "la": "Swansea",
@@ -3866,7 +3866,7 @@
 {
 "q": "Q38621089",
 "en": "Aberafan Castle",
-"cy": "Aberafan Castle",
+"cy": "Castell Aberafan",
 "lat": 51.5961,
 "lon": -3.78871,
 "la": "Neath Port Talbot",
@@ -3878,7 +3878,7 @@
 {
 "q": "Q24659341",
 "en": "Aberedw Motte",
-"cy": "Aberedw Motte",
+"cy": "Tomen Aberedw",
 "lat": 52.11528,
 "lon": -3.34732,
 "la": "Powys",
@@ -3902,7 +3902,7 @@
 {
 "q": "Q24659819",
 "en": "Aberyscir Ringwork",
-"cy": "Aberyscir Ringwork",
+"cy": "Cylchfur Aberysgyr",
 "lat": 51.95785,
 "lon": -3.45596,
 "la": "Powys",
@@ -3950,7 +3950,7 @@
 {
 "q": "Q24659571",
 "en": "Angle Castle",
-"cy": "Angle Castle",
+"cy": "Castell Angl",
 "lat": 51.68386,
 "lon": -5.08915,
 "la": "Pembrokeshire",
@@ -3962,7 +3962,7 @@
 {
 "q": "Q24659805",
 "en": "Bailey Farm",
-"cy": "Bailey Farm",
+"cy": "Fferm y Beili",
 "lat": 52.33868,
 "lon": -3.14919,
 "la": "Powys",
@@ -3998,7 +3998,7 @@
 {
 "q": "Q24661723",
 "en": "Battle Tump",
-"cy": "Battle Tump",
+"cy": "Twmpath y Frwydr",
 "lat": 51.8339,
 "lon": -3.09566,
 "la": "Monmouthshire",
@@ -4022,7 +4022,7 @@
 {
 "q": "Q24659817",
 "en": "Beili Helyg Motte",
-"cy": "Beili Helyg Motte",
+"cy": "Tomen Beili Helyg",
 "lat": 51.93552,
 "lon": -3.39953,
 "la": "Powys",
@@ -4034,7 +4034,7 @@
 {
 "q": "Q24659336",
 "en": "Blackwood Enclosure",
-"cy": "Blackwood Enclosure",
+"cy": "Clostir Coed-duon",
 "lat": 52.08285,
 "lon": -3.28431,
 "la": "Powys",
@@ -4046,7 +4046,7 @@
 {
 "q": "Q24661845",
 "en": "Bogs Mount Castle",
-"cy": "Bogs Mount Castle",
+"cy": "Castell Bogs Mount",
 "lat": 52.24345,
 "lon": -3.06229,
 "la": "Powys",
@@ -4058,7 +4058,7 @@
 {
 "q": "Q24659554",
 "en": "Bovehill Castle",
-"cy": "Bovehill Castle",
+"cy": "Castell Bovehill",
 "lat": 51.61689,
 "lon": -4.21955,
 "la": "Swansea",
@@ -4070,7 +4070,7 @@
 {
 "q": "Q17744314",
 "en": "Boverton Place",
-"cy": "Boverton Place",
+"cy": "Plas Trebefered",
 "lat": 51.40497,
 "lon": -3.46409,
 "la": "Vale of Glamorgan",
@@ -4082,7 +4082,7 @@
 {
 "q": "Q24659547",
 "en": "Briton Ferry Motte",
-"cy": "Briton Ferry Motte",
+"cy": "Tomen Llansawel",
 "lat": 51.63074,
 "lon": -3.83414,
 "la": "Neath Port Talbot",
@@ -4094,7 +4094,7 @@
 {
 "q": "Q24660332",
 "en": "Broney Castle",
-"cy": "Broney Castle",
+"cy": "Castell Broney",
 "lat": 52.86648,
 "lon": -3.16993,
 "la": "Powys",
@@ -4214,7 +4214,7 @@
 {
 "q": "Q24659826",
 "en": "Cae Wall Wood Motte",
-"cy": "Cae Wall Wood Motte",
+"cy": "Tomen Coed Cae Wall",
 "lat": 51.59766,
 "lon": -2.86257,
 "la": "Newport",
@@ -4226,7 +4226,7 @@
 {
 "q": "Q24659369",
 "en": "Caer Dommon Mound",
-"cy": "Caer Dommon Mound",
+"cy": "Tomen Caer Dommon",
 "lat": 52.11832,
 "lon": -3.54955,
 "la": "Powys",
@@ -4298,7 +4298,7 @@
 {
 "q": "Q24659468",
 "en": "Caerwent Motte",
-"cy": "Caerwent Motte",
+"cy": "Tomen Caer-went",
 "lat": 51.60912,
 "lon": -2.76575,
 "la": "Monmouthshire",
@@ -4418,7 +4418,7 @@
 {
 "q": "Q24661669",
 "en": "Castell Cottage",
-"cy": "Castell Cottage",
+"cy": "Bwthyn Castell",
 "lat": 52.16626,
 "lon": -4.40181,
 "la": "Ceredigion",
@@ -4730,7 +4730,7 @@
 {
 "q": "Q24659300",
 "en": "Castle Kinsey",
-"cy": "Castle Kinsey",
+"cy": "Castell Kinsey",
 "lat": 52.09563,
 "lon": -3.14685,
 "la": "Powys",
@@ -4742,7 +4742,7 @@
 {
 "q": "Q38600423",
 "en": "Castle Pill",
-"cy": "Castle Pill",
+"cy": "Castell y Pil",
 "lat": 51.71777,
 "lon": -5.01448,
 "la": "Pembrokeshire",
@@ -4754,7 +4754,7 @@
 {
 "q": "Q24659467",
 "en": "Castle Tump",
-"cy": "Castle Tump",
+"cy": "Twmpath y Castell",
 "lat": 51.61663,
 "lon": -2.75908,
 "la": "Monmouthshire",
@@ -4790,7 +4790,7 @@
 {
 "q": "Q24659572",
 "en": "Castles Bay Camp",
-"cy": "Castles Bay Camp",
+"cy": "Gwersyll Bae'r Cestyll",
 "lat": 51.67354,
 "lon": -5.1177,
 "la": "Pembrokeshire",
@@ -4814,7 +4814,7 @@
 {
 "q": "Q24661875",
 "en": "Cefn Barn Ringwork",
-"cy": "Cefn Barn Ringwork",
+"cy": "Cylchfur Cefn Barn",
 "lat": 51.97447,
 "lon": -3.24584,
 "la": "Powys",
@@ -4850,7 +4850,7 @@
 {
 "q": "Q24659339",
 "en": "Cefnllys Old Castle",
-"cy": "Cefnllys Old Castle",
+"cy": "Hen Gastell Cefn-llys",
 "lat": 52.25793,
 "lon": -3.33172,
 "la": "Powys",
@@ -4862,7 +4862,7 @@
 {
 "q": "Q24659450",
 "en": "Chepstow Park Wood Earthwork",
-"cy": "Chepstow Park Wood Earthwork",
+"cy": "Gwrthglawdd Coed Parc Cas-gwent",
 "lat": 51.67826,
 "lon": -2.73885,
 "la": "Monmouthshire",
@@ -4874,7 +4874,7 @@
 {
 "q": "Q24659549",
 "en": "Cil Ifor Top",
-"cy": "Cil Ifor Top",
+"cy": "Pen Cil Ifor",
 "lat": 51.60878,
 "lon": -4.15749,
 "la": "Swansea",
@@ -5018,7 +5018,7 @@
 {
 "q": "Q24659507",
 "en": "Cosmeston Castle",
-"cy": "Cosmeston Castle",
+"cy": "Castell Cosmeston",
 "lat": 51.41329,
 "lon": -3.18565,
 "la": "Vale of Glamorgan",
@@ -5042,7 +5042,7 @@
 {
 "q": "Q24659340",
 "en": "Crickadarn Ringwork",
-"cy": "Crickadarn Ringwork",
+"cy": "Cylchfur Crucadarn",
 "lat": 52.06957,
 "lon": -3.33234,
 "la": "Powys",
@@ -5054,7 +5054,7 @@
 {
 "q": "Q24661429",
 "en": "Crogen Motte",
-"cy": "Crogen Motte",
+"cy": "Tomen Crogen",
 "lat": 52.92118,
 "lon": -3.48005,
 "la": "Gwynedd",
@@ -5090,7 +5090,7 @@
 {
 "q": "Q24661653",
 "en": "Crugyn Tump",
-"cy": "Crugyn Tump",
+"cy": "Twmpath Crugyn",
 "lat": 52.42307,
 "lon": -3.22404,
 "la": "Powys",
@@ -5126,7 +5126,7 @@
 {
 "q": "Q24659504",
 "en": "Cwrt-Y-Vil Grange",
-"cy": "Cwrt-Y-Vil Grange",
+"cy": "Cwrt-y-Fil",
 "lat": 51.42514,
 "lon": -3.18185,
 "la": "Vale of Glamorgan",
@@ -5138,7 +5138,7 @@
 {
 "q": "Q24661717",
 "en": "Deepweir Tump",
-"cy": "Deepweir Tump",
+"cy": "Twmpath Deepweir",
 "lat": 51.58897,
 "lon": -2.74015,
 "la": "Monmouthshire",
@@ -5174,7 +5174,7 @@
 {
 "q": "Q24659564",
 "en": "Dingstopple Castle Mound",
-"cy": "Dingstopple Castle Mound",
+"cy": "Tomen Castell Dingstopple",
 "lat": 51.83217,
 "lon": -4.81567,
 "la": "Pembrokeshire",
@@ -5198,7 +5198,7 @@
 {
 "q": "Q24659302",
 "en": "Dolbedwin Motte",
-"cy": "Dolbedwin Motte",
+"cy": "Tomen Dolbedwyn",
 "lat": 52.1344,
 "lon": -3.16201,
 "la": "Powys",
@@ -5222,7 +5222,7 @@
 {
 "q": "Q24659269",
 "en": "Dunn's Lane Motte",
-"cy": "Dunn's Lane Motte",
+"cy": "Tomen Lôn Dunn",
 "lat": 52.25612,
 "lon": -3.07659,
 "la": "Powys",
@@ -5258,7 +5258,7 @@
 {
 "q": "Q24661847",
 "en": "Evancoyd Mound",
-"cy": "Evancoyd Mound",
+"cy": "Tomen Evancoyd",
 "lat": 52.26136,
 "lon": -3.08404,
 "la": "Powys",
@@ -5270,7 +5270,7 @@
 {
 "q": "Q24661846",
 "en": "Evenjobb Motte",
-"cy": "Evenjobb Motte",
+"cy": "Tomen Einsiob",
 "lat": 52.25491,
 "lon": -3.08139,
 "la": "Powys",
@@ -5282,7 +5282,7 @@
 {
 "q": "Q24659338",
 "en": "Fforest Wood Castle",
-"cy": "Fforest Wood Castle",
+"cy": "Castell Coed y Fforest",
 "lat": 52.16693,
 "lon": -3.31615,
 "la": "Powys",
@@ -5294,7 +5294,7 @@
 {
 "q": "Q39006488",
 "en": "Ffynogion Earthwork",
-"cy": "Ffynogion Earthwork",
+"cy": "Gwrthglawdd Ffynogion",
 "lat": 53.09585,
 "lon": -3.30319,
 "la": "Denbighshire",
@@ -5318,7 +5318,7 @@
 {
 "q": "Q24661659",
 "en": "Ford Motte",
-"cy": "Ford Motte",
+"cy": "Tomen Ford",
 "lat": 52.43794,
 "lon": -3.28859,
 "la": "Powys",
@@ -5342,7 +5342,7 @@
 {
 "q": "Q24661650",
 "en": "Garn Coch Motte",
-"cy": "Garn Coch Motte",
+"cy": "Tomen Garn Goch",
 "lat": 51.8524,
 "lon": -3.14504,
 "la": "Powys",
@@ -5366,7 +5366,7 @@
 {
 "q": "Q24660512",
 "en": "Gelli Garn Castle",
-"cy": "Gelli Garn Castle",
+"cy": "Castell Gelli-garn",
 "lat": 51.50631,
 "lon": -3.46818,
 "la": "Vale of Glamorgan",
@@ -5378,7 +5378,7 @@
 {
 "q": "Q24659500",
 "en": "Gelli Garn Ringwork",
-"cy": "Gelli Garn Ringwork",
+"cy": "Cylchfur Gelli-garn",
 "lat": 51.49756,
 "lon": -3.49887,
 "la": "Vale of Glamorgan",
@@ -5402,7 +5402,7 @@
 {
 "q": "Q24661651",
 "en": "Glasbury Motte",
-"cy": "Glasbury Motte",
+"cy": "Tomen y Clas-ar-Wy",
 "lat": 52.04459,
 "lon": -3.20376,
 "la": "Powys",
@@ -5414,7 +5414,7 @@
 {
 "q": "Q24659289",
 "en": "Goytre Wood Motte",
-"cy": "Goytre Wood Motte",
+"cy": "Tomen Coed y Goetre",
 "lat": 51.90447,
 "lon": -2.94155,
 "la": "Monmouthshire",
@@ -5450,7 +5450,7 @@
 {
 "q": "Q24661662",
 "en": "Grugyn Llawr Llan Mound",
-"cy": "Grugyn Llawr Llan Mound",
+"cy": "Tomen Grugyn Llawr Llan",
 "lat": 52.3495,
 "lon": -3.48539,
 "la": "Powys",
@@ -5498,7 +5498,7 @@
 {
 "q": "Q24660381",
 "en": "Hendom Mound",
-"cy": "Hendom Mound",
+"cy": "Tomen Hendom",
 "lat": 52.97717,
 "lon": -3.28864,
 "la": "Denbighshire",
@@ -5510,7 +5510,7 @@
 {
 "q": "Q24661715",
 "en": "Hendre Hafaidd Ringwork",
-"cy": "Hendre Hafaidd Ringwork",
+"cy": "Cylchfur Hendre Hafaidd",
 "lat": 51.80969,
 "lon": -2.95336,
 "la": "Monmouthshire",
@@ -5522,7 +5522,7 @@
 {
 "q": "Q24661761",
 "en": "Hook Tump",
-"cy": "Hook Tump",
+"cy": "Twmpath Hook",
 "lat": 51.73261,
 "lon": -5.22837,
 "la": "Pembrokeshire",
@@ -5534,7 +5534,7 @@
 {
 "q": "Q24659523",
 "en": "Howe Mill Enclosure",
-"cy": "Howe Mill Enclosure",
+"cy": "Clostir Melin Howe",
 "lat": 51.43939,
 "lon": -3.43309,
 "la": "Vale of Glamorgan",
@@ -5546,7 +5546,7 @@
 {
 "q": "Q24659569",
 "en": "Howells Castle",
-"cy": "Howells Castle",
+"cy": "Castell Hywel, Penfro",
 "lat": 51.684,
 "lon": -4.71068,
 "la": "Pembrokeshire",
@@ -5582,7 +5582,7 @@
 {
 "q": "Q24659298",
 "en": "Huntington Mound",
-"cy": "Huntington Mound",
+"cy": "Tomen Huntington",
 "lat": 52.15745,
 "lon": -3.10096,
 "la": "Powys",
@@ -5606,7 +5606,7 @@
 {
 "q": "Q24659272",
 "en": "Knapp Farm Mound",
-"cy": "Knapp Farm Mound",
+"cy": "Tomen Fferm y Cnap",
 "lat": 52.23281,
 "lon": -3.10572,
 "la": "Powys",
@@ -5654,7 +5654,7 @@
 {
 "q": "Q24660256",
 "en": "Leeswood Hall Mound",
-"cy": "Leeswood Hall Mound",
+"cy": "Tomen Neuadd Coed-llai",
 "lat": 53.14538,
 "lon": -3.11874,
 "la": "Flintshire",
@@ -5690,7 +5690,7 @@
 {
 "q": "Q24659334",
 "en": "Llandelio Graben Motte",
-"cy": "Llandelio Graben Motte",
+"cy": "Tomen Llandeilo Graban",
 "lat": 52.09577,
 "lon": -3.27789,
 "la": "Powys",
@@ -5714,7 +5714,7 @@
 {
 "q": "Q24659435",
 "en": "Llandre Entrenchment",
-"cy": "Llandre Entrenchment",
+"cy": "Gwrthglawdd Llandre",
 "lat": 51.84861,
 "lon": -4.76779,
 "la": "Pembrokeshire",
@@ -5810,7 +5810,7 @@
 {
 "q": "Q24659375",
 "en": "Llanllwni Mount",
-"cy": "Llanllwni Mount",
+"cy": "Tomen Llanllwni",
 "lat": 52.04902,
 "lon": -4.22677,
 "la": "Ceredigion",
@@ -5822,7 +5822,7 @@
 {
 "q": "Q24659521",
 "en": "Llantrithyd Ringwork",
-"cy": "Llantrithyd Ringwork",
+"cy": "Cylchfur Llantriddyd",
 "lat": 51.4454,
 "lon": -3.37485,
 "la": "Vale of Glamorgan",
@@ -5834,7 +5834,7 @@
 {
 "q": "Q24660486",
 "en": "Llanvaches Castle",
-"cy": "Llanvaches Castle",
+"cy": "Castell Llanfaches",
 "lat": 51.62443,
 "lon": -2.81948,
 "la": "Newport",
@@ -5846,7 +5846,7 @@
 {
 "q": "Q24659351",
 "en": "Lle'r Prior Earthwork",
-"cy": "Lle'r Prior Earthwork",
+"cy": "Gwrthglawdd Lle'r Prior",
 "lat": 52.1892,
 "lon": -3.5131,
 "la": "Powys",
@@ -5918,7 +5918,7 @@
 {
 "q": "Q24659465",
 "en": "Madocs Castle",
-"cy": "Madocs Castle",
+"cy": "Castell Madog",
 "lat": 51.77649,
 "lon": -3.35807,
 "la": "Merthyr Tydfil",
@@ -5990,7 +5990,7 @@
 {
 "q": "Q24659522",
 "en": "Marcross Castle",
-"cy": "Marcross Castle",
+"cy": "Castell Marcroes",
 "lat": 51.41156,
 "lon": -3.54969,
 "la": "Vale of Glamorgan",
@@ -6002,7 +6002,7 @@
 {
 "q": "Q39006702",
 "en": "Martletwy Upper Castle and Hallwalls",
-"cy": "Martletwy Upper Castle and Hallwalls",
+"cy": "Castell Uchaf Martletwy a Hallwalls",
 "lat": 51.75845,
 "lon": -4.85586,
 "la": "Pembrokeshire",
@@ -6014,7 +6014,7 @@
 {
 "q": "Q24661737",
 "en": "Middlecross Ringwork",
-"cy": "Middlecross Ringwork",
+"cy": "Cylchfur Middlecross",
 "lat": 51.42105,
 "lon": -3.37268,
 "la": "Vale of Glamorgan",
@@ -6026,7 +6026,7 @@
 {
 "q": "Q24659563",
 "en": "Minwear Ringwork",
-"cy": "Minwear Ringwork",
+"cy": "Cylchfur Minwear",
 "lat": 51.78634,
 "lon": -4.81152,
 "la": "Pembrokeshire",
@@ -6050,7 +6050,7 @@
 {
 "q": "Q24659546",
 "en": "Mount Vernon Motte",
-"cy": "Mount Vernon Motte",
+"cy": "Tomen Mount Vernon",
 "lat": 51.6312,
 "lon": -3.82736,
 "la": "Neath Port Talbot",
@@ -6146,7 +6146,7 @@
 {
 "q": "Q24660411",
 "en": "Nefyn Castle",
-"cy": "Nefyn Castle",
+"cy": "Castell Nefyn",
 "lat": 52.93574,
 "lon": -4.52116,
 "la": "Gwynedd",
@@ -6206,7 +6206,7 @@
 {
 "q": "Q24661762",
 "en": "Newton Mount Meadow",
-"cy": "Newton Mount Meadow",
+"cy": "Tomen Gweirglodd Newton",
 "lat": 51.70368,
 "lon": -4.99644,
 "la": "Pembrokeshire",
@@ -6218,7 +6218,7 @@
 {
 "q": "Q24659555",
 "en": "North Hill Tor Camp",
-"cy": "North Hill Tor Camp",
+"cy": "Gwersyll North Hill Tor",
 "lat": 51.62179,
 "lon": -4.23612,
 "la": "Swansea",
@@ -6230,7 +6230,7 @@
 {
 "q": "Q24659265",
 "en": "Norton Motte",
-"cy": "Norton Motte",
+"cy": "Tomen Norton",
 "lat": 52.29945,
 "lon": -3.02237,
 "la": "Powys",
@@ -6254,7 +6254,7 @@
 {
 "q": "Q24659827",
 "en": "Old Castle upon Alun",
-"cy": "Old Castle upon Alun",
+"cy": "Yr Hen Gastell ar Alun",
 "lat": 51.46194,
 "lon": -3.56853,
 "la": "Vale of Glamorgan",
@@ -6290,7 +6290,7 @@
 {
 "q": "Q24659306",
 "en": "Oldcastle",
-"cy": "Oldcastle",
+"cy": "Yr Hen Gastell, Mynwy",
 "lat": 51.91518,
 "lon": -2.9835,
 "la": "Monmouthshire",
@@ -6302,7 +6302,7 @@
 {
 "q": "Q24660343",
 "en": "Padeswood Mound",
-"cy": "Padeswood Mound",
+"cy": "Tomen Padeswood",
 "lat": 53.15104,
 "lon": -3.09047,
 "la": "Flintshire",
@@ -6362,7 +6362,7 @@
 {
 "q": "Q24661757",
 "en": "Park Mill",
-"cy": "Park Mill",
+"cy": "Melin y Parc",
 "lat": 51.5829,
 "lon": -4.09708,
 "la": "Swansea",
@@ -6374,7 +6374,7 @@
 {
 "q": "Q24659348",
 "en": "Pen Llys Ringwork",
-"cy": "Pen Llys Ringwork",
+"cy": "Cylchfur Pen Llys",
 "lat": 52.21518,
 "lon": -3.46741,
 "la": "Powys",
@@ -6434,7 +6434,7 @@
 {
 "q": "Q24661877",
 "en": "Pencelli Castle",
-"cy": "Pencelli Castle",
+"cy": "Castell Pencelli",
 "lat": 51.91579,
 "lon": -3.31734,
 "la": "Powys",
@@ -6542,7 +6542,7 @@
 {
 "q": "Q24659476",
 "en": "Red Castle",
-"cy": "Red Castle",
+"cy": "Y Castell Coch, Tor-faen",
 "lat": 51.6341,
 "lon": -3.01715,
 "la": "Torfaen",
@@ -6554,7 +6554,7 @@
 {
 "q": "Q24659553",
 "en": "Reynoldston Camp",
-"cy": "Reynoldston Camp",
+"cy": "Gwersyll Reynoldston",
 "lat": 51.58758,
 "lon": -4.19055,
 "la": "Swansea",
@@ -6578,7 +6578,7 @@
 {
 "q": "Q24659531",
 "en": "Roche Castle",
-"cy": "Roche Castle",
+"cy": "Castell y Garn",
 "lat": 51.7646,
 "lon": -4.47347,
 "la": "Carmarthenshire",
@@ -6590,7 +6590,7 @@
 {
 "q": "Q24661706",
 "en": "Rockfield Castle",
-"cy": "Rockfield Castle",
+"cy": "Castell Llanoronwy",
 "lat": 51.82329,
 "lon": -2.75211,
 "la": "Monmouthshire",
@@ -6602,7 +6602,7 @@
 {
 "q": "Q24659457",
 "en": "Rockfield Farm Motte",
-"cy": "Rockfield Farm Motte",
+"cy": "Tomen Fferm Llanoronwy",
 "lat": 51.70567,
 "lon": -2.83452,
 "la": "Monmouthshire",
@@ -6614,7 +6614,7 @@
 {
 "q": "Q24660249",
 "en": "Roft Motte",
-"cy": "Roft Motte",
+"cy": "Tomen Roft",
 "lat": 53.09938,
 "lon": -2.96147,
 "la": "Wrexham",
@@ -6626,7 +6626,7 @@
 {
 "q": "Q24661721",
 "en": "Rogerstone Castle",
-"cy": "Rogerstone Castle",
+"cy": "Castell Tŷ-du",
 "lat": 51.58432,
 "lon": -3.0537,
 "la": "Newport",
@@ -6638,7 +6638,7 @@
 {
 "q": "Q24659440",
 "en": "Rudbaxton Motte",
-"cy": "Rudbaxton Motte",
+"cy": "Tomen Rudbaxton",
 "lat": 51.84603,
 "lon": -4.96189,
 "la": "Pembrokeshire",
@@ -6650,7 +6650,7 @@
 {
 "q": "Q24660389",
 "en": "Rug Park Motte",
-"cy": "Rug Park Motte",
+"cy": "Tomen Parc y Rhug",
 "lat": 52.98383,
 "lon": -3.40756,
 "la": "Denbighshire",
@@ -6662,7 +6662,7 @@
 {
 "q": "Q24659491",
 "en": "Rumney Castle",
-"cy": "Rumney Castle",
+"cy": "Castell Tredelerch",
 "lat": 51.50377,
 "lon": -3.13916,
 "la": "Cardiff",
@@ -6674,7 +6674,7 @@
 {
 "q": "Q24660218",
 "en": "Scrape Cottage Mound",
-"cy": "Scrape Cottage Mound",
+"cy": "Tomen Bwthyn Scrape",
 "lat": 52.94438,
 "lon": -2.83376,
 "la": "Wrexham",
@@ -6698,7 +6698,7 @@
 {
 "q": "Q24659562",
 "en": "Sentence Castle",
-"cy": "Sentence Castle",
+"cy": "Castell Sentence",
 "lat": 51.77146,
 "lon": -4.73984,
 "la": "Pembrokeshire",
@@ -6710,7 +6710,7 @@
 {
 "q": "Q24660506",
 "en": "St Georges Castle",
-"cy": "St Georges Castle",
+"cy": "Castell Sain Siorys",
 "lat": 51.48286,
 "lon": -3.29936,
 "la": "Vale of Glamorgan",
@@ -6722,7 +6722,7 @@
 {
 "q": "Q24659568",
 "en": "St Ishmaels Tump",
-"cy": "St Ishmaels Tump",
+"cy": "Twmpath Llanisan-yn-Rhos",
 "lat": 51.72521,
 "lon": -5.13617,
 "la": "Pembrokeshire",
@@ -6758,7 +6758,7 @@
 {
 "q": "Q24659556",
 "en": "Stormy Castle",
-"cy": "Stormy Castle",
+"cy": "Castell Stormy, Gŵyr",
 "lat": 51.61225,
 "lon": -4.24562,
 "la": "Swansea",
@@ -6770,7 +6770,7 @@
 {
 "q": "Q24660989",
 "en": "Stradmore Enclosure",
-"cy": "Stradmore Enclosure",
+"cy": "Clostir Stradmore",
 "lat": 52.04624,
 "lon": -4.54617,
 "la": "Carmarthenshire",
@@ -6794,7 +6794,7 @@
 {
 "q": "Q24659466",
 "en": "The Berries Mound & Bailey Castle",
-"cy": "The Berries Mound & Bailey Castle",
+"cy": "Tomen a Beili Berries",
 "lat": 51.602,
 "lon": -2.74065,
 "la": "Monmouthshire",
@@ -6842,7 +6842,7 @@
 {
 "q": "Q24661660",
 "en": "Tomen Bryn Dadlau Mound",
-"cy": "Tomen Bryn Dadlau Mound",
+"cy": "Tomen Bryn Dadlau",
 "lat": 52.44929,
 "lon": -3.37441,
 "la": "Powys",
@@ -6854,7 +6854,7 @@
 {
 "q": "Q24659275",
 "en": "Tomen Castle",
-"cy": "Tomen Castle",
+"cy": "Tomen y Castell, Powys",
 "lat": 52.22198,
 "lon": -3.21264,
 "la": "Powys",
@@ -6914,7 +6914,7 @@
 {
 "q": "Q24661420",
 "en": "Tower House Mound",
-"cy": "Tower House Mound",
+"cy": "Tomen y Tŵr-dŷ",
 "lat": 52.97655,
 "lon": -3.17588,
 "la": "Denbighshire",
@@ -6926,7 +6926,7 @@
 {
 "q": "Q24659543",
 "en": "Towy Castle",
-"cy": "Towy Castle",
+"cy": "Castell Tywi",
 "lat": 51.80293,
 "lon": -4.31383,
 "la": "Carmarthenshire",
@@ -6986,7 +6986,7 @@
 {
 "q": "Q24661892",
 "en": "Treoda Castle Mound",
-"cy": "Treoda Castle Mound",
+"cy": "Tomen Castell Treoda",
 "lat": 51.51619,
 "lon": -3.21772,
 "la": "Cardiff",
@@ -6998,7 +6998,7 @@
 {
 "q": "Q24659451",
 "en": "Treowen Ringwork",
-"cy": "Treowen Ringwork",
+"cy": "Cylchfur Tre-owen",
 "lat": 51.79504,
 "lon": -2.78296,
 "la": "Monmouthshire",
@@ -7010,7 +7010,7 @@
 {
 "q": "Q24659824",
 "en": "Trostrey Castle",
-"cy": "Trostrey Castle",
+"cy": "Castell Trostre",
 "lat": 51.73374,
 "lon": -2.92888,
 "la": "Monmouthshire",
@@ -7022,7 +7022,7 @@
 {
 "q": "Q24660341",
 "en": "Trueman's Hill Motte",
-"cy": "Trueman's Hill Motte",
+"cy": "Tomen Bryn Trueman",
 "lat": 53.18636,
 "lon": -3.03016,
 "la": "Flintshire",
@@ -7046,7 +7046,7 @@
 {
 "q": "Q24659274",
 "en": "Twiscob Moat",
-"cy": "Twiscob Moat",
+"cy": "Ffos Twiscob",
 "lat": 52.28311,
 "lon": -3.13207,
 "la": "Powys",
@@ -7142,7 +7142,7 @@
 {
 "q": "Q24661428",
 "en": "Ucheldre Mound",
-"cy": "Ucheldre Mound",
+"cy": "Tomen Ucheldre",
 "lat": 52.99574,
 "lon": -3.41838,
 "la": "Denbighshire",
@@ -7166,7 +7166,7 @@
 {
 "q": "Q24659478",
 "en": "Wentloog Castle",
-"cy": "Wentloog Castle",
+"cy": "Castell Gwynllŵg",
 "lat": 51.54516,
 "lon": -3.08096,
 "la": "Newport",
@@ -7190,7 +7190,7 @@
 {
 "q": "Q24659268",
 "en": "Womaston Castle",
-"cy": "Womaston Castle",
+"cy": "Castell Womaston",
 "lat": 52.23833,
 "lon": -3.0744,
 "la": "Powys",
@@ -7202,7 +7202,7 @@
 {
 "q": "Q24660472",
 "en": "Woodcastle Castle",
-"cy": "Woodcastle Castle",
+"cy": "Castell Woodcastle",
 "lat": 52.21083,
 "lon": -3.42983,
 "la": "Powys",
@@ -7214,7 +7214,7 @@
 {
 "q": "Q24659439",
 "en": "Woodstock Ring",
-"cy": "Woodstock Ring",
+"cy": "Cylch Woodstock",
 "lat": 51.89406,
 "lon": -4.87492,
 "la": "Pembrokeshire",
@@ -7250,7 +7250,7 @@
 {
 "q": "Q24662682",
 "en": "Ynyscrug Castle",
-"cy": "Ynyscrug Castle",
+"cy": "Castell Ynys-crug",
 "lat": 51.62474,
 "lon": -3.45365,
 "la": "Rhondda Cynon Taf",
@@ -7262,7 +7262,7 @@
 {
 "q": "Q24659482",
 "en": "Ysgubor Wen Motte",
-"cy": "Ysgubor Wen Motte",
+"cy": "Tomen Ysgubor Wen",
 "lat": 51.5352,
 "lon": -3.20526,
 "la": "Cardiff",
@@ -7286,7 +7286,7 @@
 {
 "q": "Q39011426",
 "en": "Aberllynfi Church Hall Mound",
-"cy": "Aberllynfi Church Hall Mound",
+"cy": "Tomen Neuadd yr Eglwys, Aberllynfi",
 "lat": 52.03668,
 "lon": -3.20324,
 "la": "Powys",
@@ -7310,7 +7310,7 @@
 {
 "q": "Q38614027",
 "en": "Amroth Castle Park",
-"cy": "Amroth Castle Park",
+"cy": "Parc Castell Amroth",
 "lat": 51.73767,
 "lon": -4.66059,
 "la": "Pembrokeshire",
@@ -7334,7 +7334,7 @@
 {
 "q": "Q38622375",
 "en": "Barmouth Tower House",
-"cy": "Barmouth Tower House",
+"cy": "Tŵr-dŷ Abermaw",
 "lat": 52.71882,
 "lon": -4.05285,
 "la": "Gwynedd",
@@ -7358,7 +7358,7 @@
 {
 "q": "Q38601305",
 "en": "Biglis Old Court",
-"cy": "Biglis Old Court",
+"cy": "Hen Gwrt Biglis",
 "lat": 51.41606,
 "lon": -3.23102,
 "la": "Vale of Glamorgan",
@@ -7382,7 +7382,7 @@
 {
 "q": "Q38600984",
 "en": "Boat Inn Mound",
-"cy": "Boat Inn Mound",
+"cy": "Tomen Tafarn y Cwch",
 "lat": 52.08402,
 "lon": -3.32434,
 "la": "Powys",
@@ -7394,7 +7394,7 @@
 {
 "q": "Q38621662",
 "en": "Bonville's Castle",
-"cy": "Bonville's Castle",
+"cy": "Castell Bonville",
 "lat": 51.71413,
 "lon": -4.7148,
 "la": "Pembrokeshire",
@@ -7406,7 +7406,7 @@
 {
 "q": "Q29490317",
 "en": "Boulston Manor",
-"cy": "Boulston Manor",
+"cy": "Maenor Boulston",
 "lat": 51.77348,
 "lon": -4.92843,
 "la": "Pembrokeshire",
@@ -7514,7 +7514,7 @@
 {
 "q": "Q38614158",
 "en": "Cadoxton Court",
-"cy": "Cadoxton Court",
+"cy": "Cwrt Tregatwg",
 "lat": 51.41157,
 "lon": -3.25578,
 "la": "Vale of Glamorgan",
@@ -7610,7 +7610,7 @@
 {
 "q": "Q38621862",
 "en": "Cae Fan Domen, Abbey Cwmhir",
-"cy": "Cae Fan Domen, Abbey Cwmhir",
+"cy": "Cae Fan Domen, Abaty Cwm-hir",
 "lat": 52.33859,
 "lon": -3.40752,
 "la": "Powys",
@@ -7658,7 +7658,7 @@
 {
 "q": "Q38600045",
 "en": "Cae y Castle",
-"cy": "Cae y Castle",
+"cy": "Cae'r Castell, Wrecsam",
 "lat": 52.96204,
 "lon": -3.0138,
 "la": "Wrexham",
@@ -8090,7 +8090,7 @@
 {
 "q": "Q38599511",
 "en": "Castle Hill",
-"cy": "Castle Hill",
+"cy": "Bryn y Castell, Powys",
 "lat": 52.41763,
 "lon": -3.45121,
 "la": "Powys",
@@ -8102,7 +8102,7 @@
 {
 "q": "Q38621709",
 "en": "Castle Hill",
-"cy": "Castle Hill",
+"cy": "Bryn y Castell, Powys",
 "lat": 52.5795,
 "lon": -3.33258,
 "la": "Powys",
@@ -8114,7 +8114,7 @@
 {
 "q": "Q39006564",
 "en": "Castle Hill",
-"cy": "Castle Hill",
+"cy": "Bryn y Castell, Powys",
 "lat": 52.71808,
 "lon": -3.15825,
 "la": "Powys",
@@ -8138,7 +8138,7 @@
 {
 "q": "Q39009827",
 "en": "Castle Ring",
-"cy": "Castle Ring",
+"cy": "Cylch y Castell",
 "lat": 51.73255,
 "lon": -4.72706,
 "la": "Pembrokeshire",
@@ -8150,7 +8150,7 @@
 {
 "q": "Q122221671",
 "en": "Castle Ringwork 850m ENE of Ty'n-y-Coed",
-"cy": "Castle Ringwork 850m ENE of Ty'n-y-Coed",
+"cy": "Cylchfur 850m i'r dwyrain o Dyn-y-coed",
 "lat": 51.45149,
 "lon": -3.33901,
 "la": "Vale of Glamorgan",
@@ -8162,7 +8162,7 @@
 {
 "q": "Q38598583",
 "en": "Castle Tump mound",
-"cy": "Castle Tump mound",
+"cy": "Twmpath y Castell, Powys",
 "lat": 52.40782,
 "lon": -3.28918,
 "la": "Powys",
@@ -8258,7 +8258,7 @@
 {
 "q": "Q122217872",
 "en": "Cottrell Ringwork",
-"cy": "Cottrell Ringwork",
+"cy": "Cylchfur Cottrell",
 "lat": 51.46408,
 "lon": -3.31895,
 "la": "Vale of Glamorgan",
@@ -8270,7 +8270,7 @@
 {
 "q": "Q38621584",
 "en": "Court Moat Eglwyswrw",
-"cy": "Court Moat Eglwyswrw",
+"cy": "Cwrt y Ffos, Eglwyswrw",
 "lat": 52.02175,
 "lon": -4.71897,
 "la": "Pembrokeshire",
@@ -8318,7 +8318,7 @@
 {
 "q": "Q39011292",
 "en": "Cwm Mound, Llansantffraed in Elvel",
-"cy": "Cwm Mound, Llansantffraed in Elvel",
+"cy": "Tomen y Cwm, Llansanffraid-yn-Elfael",
 "lat": 52.19897,
 "lon": -3.31224,
 "la": "Powys",
@@ -8354,7 +8354,7 @@
 {
 "q": "Q38603564",
 "en": "Denbigh Old Castle, Crown Hotel Mount",
-"cy": "Denbigh Old Castle, Crown Hotel Mount",
+"cy": "Hen Gastell Dinbych, Tomen Gwesty'r Goron",
 "lat": 53.1835,
 "lon": -3.42157,
 "la": "Denbighshire",
@@ -8390,7 +8390,7 @@
 {
 "q": "Q38621077",
 "en": "Eastington Manor House",
-"cy": "Eastington Manor House",
+"cy": "Maenordy Eastington",
 "lat": 51.68219,
 "lon": -5.03794,
 "la": "Pembrokeshire",
@@ -8450,7 +8450,7 @@
 {
 "q": "Q17744399",
 "en": "Flemingston Court",
-"cy": "Flemingston Court",
+"cy": "Cwrt Trefflemin",
 "lat": 51.4207,
 "lon": -3.41519,
 "la": "Vale of Glamorgan",
@@ -8462,7 +8462,7 @@
 {
 "q": "Q39009917",
 "en": "Glantowy",
-"cy": "Glantowy",
+"cy": "Glan-tywi",
 "lat": 51.86895,
 "lon": -4.12707,
 "la": "Carmarthenshire",
@@ -8474,7 +8474,7 @@
 {
 "q": "Q39011764",
 "en": "Gowerton Castle",
-"cy": "Gowerton Castle",
+"cy": "Castell Tre-gŵyr",
 "lat": 51.65329,
 "lon": -4.08298,
 "la": "Swansea",
@@ -8486,7 +8486,7 @@
 {
 "q": "Q38611588",
 "en": "Granvilles Castle",
-"cy": "Granvilles Castle",
+"cy": "Castell Granville",
 "lat": 51.66321,
 "lon": -3.81014,
 "la": "Neath Port Talbot",
@@ -8498,7 +8498,7 @@
 {
 "q": "Q39011021",
 "en": "Grugyn Mound",
-"cy": "Grugyn Mound",
+"cy": "Tomen Grugyn",
 "lat": 52.33967,
 "lon": -3.4949,
 "la": "Powys",
@@ -8522,7 +8522,7 @@
 {
 "q": "Q39006678",
 "en": "Haroldston Mansion",
-"cy": "Haroldston Mansion",
+"cy": "Plasty Haroldston",
 "lat": 51.79236,
 "lon": -4.96285,
 "la": "Pembrokeshire",
@@ -8534,7 +8534,7 @@
 {
 "q": "Q39009830",
 "en": "Hean Castle Motte",
-"cy": "Hean Castle Motte",
+"cy": "Tomen Castell Hean",
 "lat": 51.72083,
 "lon": -4.6971,
 "la": "Pembrokeshire",
@@ -8582,7 +8582,7 @@
 {
 "q": "Q38603112",
 "en": "Hodgeston Moat",
-"cy": "Hodgeston Moat",
+"cy": "Ffos Hodgeston",
 "lat": 51.65919,
 "lon": -4.85091,
 "la": "Pembrokeshire",
@@ -8594,7 +8594,7 @@
 {
 "q": "Q39012003",
 "en": "Kemeys House",
-"cy": "Kemeys House",
+"cy": "Tŷ Cemais",
 "lat": 51.62862,
 "lon": -2.89437,
 "la": "Newport",
@@ -8606,7 +8606,7 @@
 {
 "q": "Q39011689",
 "en": "King's Leat",
-"cy": "King's Leat",
+"cy": "Ffrwd y Brenin",
 "lat": 51.64957,
 "lon": -5.00212,
 "la": "Pembrokeshire",
@@ -8618,7 +8618,7 @@
 {
 "q": "Q39011975",
 "en": "Kings Castle",
-"cy": "Kings Castle",
+"cy": "Castell y Brenin, Caerdydd",
 "lat": 51.48152,
 "lon": -3.19635,
 "la": "Cardiff",
@@ -8654,7 +8654,7 @@
 {
 "q": "Q39006680",
 "en": "Little Newcastle",
-"cy": "Little Newcastle",
+"cy": "Casnewydd-bach",
 "lat": 51.92233,
 "lon": -4.93884,
 "la": "Pembrokeshire",
@@ -8666,7 +8666,7 @@
 {
 "q": "Q38621513",
 "en": "Llandaff Archdeacons Castle",
-"cy": "Llandaff Archdeacons Castle",
+"cy": "Castell Archddiacon Llandaf",
 "lat": 51.49667,
 "lon": -3.21836,
 "la": "Cardiff",
@@ -8702,7 +8702,7 @@
 {
 "q": "Q38599528",
 "en": "Llanelli New Castle",
-"cy": "Llanelli New Castle",
+"cy": "Castell Newydd Llanelli",
 "lat": 51.68151,
 "lon": -4.16384,
 "la": "Carmarthenshire",
@@ -8714,7 +8714,7 @@
 {
 "q": "Q38613898",
 "en": "Llanfilo moat 1",
-"cy": "Llanfilo moat 1",
+"cy": "Ffos Llanfilo 1",
 "lat": 51.9843,
 "lon": -3.28441,
 "la": "Powys",
@@ -8726,7 +8726,7 @@
 {
 "q": "Q39011311",
 "en": "Llanfilo moat 2",
-"cy": "Llanfilo moat 2",
+"cy": "Ffos Llanfilo 2",
 "lat": 51.99011,
 "lon": -3.284,
 "la": "Powys",
@@ -8738,7 +8738,7 @@
 {
 "q": "Q39011705",
 "en": "Llangennith Castle, Barraston",
-"cy": "Llangennith Castle, Barraston",
+"cy": "Castell Llangynydd, Barraston",
 "lat": 51.59866,
 "lon": -4.26964,
 "la": "Swansea",
@@ -8786,7 +8786,7 @@
 {
 "q": "Q38598699",
 "en": "Llantwit Major Tower",
-"cy": "Llantwit Major Tower",
+"cy": "Tŵr Llanilltud Fawr",
 "lat": 51.40717,
 "lon": -3.48642,
 "la": "Vale of Glamorgan",
@@ -8810,7 +8810,7 @@
 {
 "q": "Q39011270",
 "en": "Lower Penwaun moat",
-"cy": "Lower Penwaun moat",
+"cy": "Ffos Penwaun Isaf",
 "lat": 51.97942,
 "lon": -3.33537,
 "la": "Powys",
@@ -8822,7 +8822,7 @@
 {
 "q": "Q38614041",
 "en": "Maes Hywaid Motte, Welsh St Donats",
-"cy": "Maes Hywaid Motte, Welsh St Donats",
+"cy": "Tomen Maes Hywaid, Llanddunwyd",
 "lat": 51.46639,
 "lon": -3.39448,
 "la": "Vale of Glamorgan",
@@ -8870,7 +8870,7 @@
 {
 "q": "Q39009812",
 "en": "Moat Meadow, East Williamston",
-"cy": "Moat Meadow, East Williamston",
+"cy": "Gweirglodd y Ffos, East Williamston",
 "lat": 51.70954,
 "lon": -4.75723,
 "la": "Pembrokeshire",
@@ -8882,7 +8882,7 @@
 {
 "q": "Q42145632",
 "en": "Moulton Castle",
-"cy": "Moulton Castle",
+"cy": "Castell Moulton",
 "lat": 51.42139,
 "lon": -3.33601,
 "la": "Vale of Glamorgan",
@@ -8894,7 +8894,7 @@
 {
 "q": "Q38599381",
 "en": "Mound, Llansamlet",
-"cy": "Mound, Llansamlet",
+"cy": "Tomen Llansamlet",
 "lat": 51.68664,
 "lon": -3.84782,
 "la": "Neath Port Talbot",
@@ -8906,7 +8906,7 @@
 {
 "q": "Q39011069",
 "en": "Mount Mound, Llananno",
-"cy": "Mount Mound, Llananno",
+"cy": "Tomen y Mownt, Llananno",
 "lat": 52.38955,
 "lon": -3.39371,
 "la": "Powys",
@@ -8930,7 +8930,7 @@
 {
 "q": "Q39011041",
 "en": "Nantmel Castle Hill",
-"cy": "Nantmel Castle Hill",
+"cy": "Bryn y Castell, Nantmel",
 "lat": 52.30563,
 "lon": -3.45635,
 "la": "Powys",
@@ -8942,7 +8942,7 @@
 {
 "q": "Q38611713",
 "en": "Nash Mound",
-"cy": "Nash Mound",
+"cy": "Tomen yr As",
 "lat": 51.44522,
 "lon": -3.49212,
 "la": "Vale of Glamorgan",
@@ -8954,7 +8954,7 @@
 {
 "q": "Q39011812",
 "en": "Nash Point Old Castle",
-"cy": "Nash Point Old Castle",
+"cy": "Hen Gastell Trwyn yr As",
 "lat": 51.40493,
 "lon": -3.56154,
 "la": "Vale of Glamorgan",
@@ -8966,7 +8966,7 @@
 {
 "q": "Q39009796",
 "en": "New Moat The Mote",
-"cy": "New Moat The Mote",
+"cy": "Y Mwnt, Y Mot",
 "lat": 51.89118,
 "lon": -4.81922,
 "la": "Pembrokeshire",
@@ -8990,7 +8990,7 @@
 {
 "q": "Q39011755",
 "en": "Nicholaston Castle",
-"cy": "Nicholaston Castle",
+"cy": "Castell Nicholaston",
 "lat": 51.57524,
 "lon": -4.13295,
 "la": "Swansea",
@@ -9002,7 +9002,7 @@
 {
 "q": "Q39011792",
 "en": "North Cornelly, The Hall",
-"cy": "North Cornelly, The Hall",
+"cy": "Y Neuadd, Corneli",
 "lat": 51.52114,
 "lon": -3.70144,
 "la": "Bridgend",
@@ -9014,7 +9014,7 @@
 {
 "q": "Q17743414",
 "en": "Northop Hall Farm (llaneurgain)",
-"cy": "Northop Hall Farm (llaneurgain)",
+"cy": "Fferm Neuadd Llaneurgain",
 "lat": 53.20788,
 "lon": -3.09746,
 "la": "Flintshire",
@@ -9026,7 +9026,7 @@
 {
 "q": "Q38621491",
 "en": "Nunnery",
-"cy": "Nunnery",
+"cy": "Y Lleiandy",
 "lat": 51.88087,
 "lon": -5.26617,
 "la": "Pembrokeshire",
@@ -9038,7 +9038,7 @@
 {
 "q": "Q39011516",
 "en": "Old Church Stoke Castle Ring",
-"cy": "Old Church Stoke Castle Ring",
+"cy": "Cylch Castell yr Hen Ystog",
 "lat": 52.54702,
 "lon": -3.05007,
 "la": "Powys",
@@ -9050,7 +9050,7 @@
 {
 "q": "Q39011711",
 "en": "Old Henllys Moat, Llanddewi",
-"cy": "Old Henllys Moat, Llanddewi",
+"cy": "Ffos Hen Henllys, Llanddewi",
 "lat": 51.57839,
 "lon": -4.23904,
 "la": "Swansea",
@@ -9062,7 +9062,7 @@
 {
 "q": "Q39006608",
 "en": "Old Mills Moat",
-"cy": "Old Mills Moat",
+"cy": "Ffos yr Hen Felinau",
 "lat": 52.70883,
 "lon": -3.07083,
 "la": "Powys",
@@ -9074,7 +9074,7 @@
 {
 "q": "Q38600028",
 "en": "Oldcastle Bridgend",
-"cy": "Oldcastle Bridgend",
+"cy": "Yr Hen Gastell, Pen-y-bont ar Ogwr",
 "lat": 51.50289,
 "lon": -3.57901,
 "la": "Bridgend",
@@ -9098,7 +9098,7 @@
 {
 "q": "Q39006623",
 "en": "Overton Castle",
-"cy": "Overton Castle",
+"cy": "Castell Owrtyn",
 "lat": 52.98451,
 "lon": -2.95936,
 "la": "Wrexham",
@@ -9146,7 +9146,7 @@
 {
 "q": "Q39006672",
 "en": "Parc Moat, Letterston",
-"cy": "Parc Moat, Letterston",
+"cy": "Ffos y Parc, Treletert",
 "lat": 51.92553,
 "lon": -5.00102,
 "la": "Pembrokeshire",
@@ -9206,7 +9206,7 @@
 {
 "q": "Q38599417",
 "en": "Pen Vain Mound",
-"cy": "Pen Vain Mound",
+"cy": "Tomen Pen Fain",
 "lat": 52.14396,
 "lon": -3.15645,
 "la": "Powys",
@@ -9230,7 +9230,7 @@
 {
 "q": "Q38612348",
 "en": "Penmark Place",
-"cy": "Penmark Place",
+"cy": "Plas Pen-marc",
 "lat": 51.40885,
 "lon": -3.36297,
 "la": "Vale of Glamorgan",
@@ -9242,7 +9242,7 @@
 {
 "q": "Q39011274",
 "en": "Pentre Mound, Llandrindod Wells",
-"cy": "Pentre Mound, Llandrindod Wells",
+"cy": "Tomen y Pentre, Llandrindod",
 "lat": 52.24664,
 "lon": -3.34294,
 "la": "Powys",
@@ -9302,7 +9302,7 @@
 {
 "q": "Q39011935",
 "en": "Porthkerry Castle",
-"cy": "Porthkerry Castle",
+"cy": "Castell Porthceri",
 "lat": 51.38381,
 "lon": -3.31911,
 "la": "Vale of Glamorgan",
@@ -9314,7 +9314,7 @@
 {
 "q": "Q38598592",
 "en": "Powis Middle Park Mound",
-"cy": "Powis Middle Park Mound",
+"cy": "Tomen Parc Canol Powis",
 "lat": 52.64359,
 "lon": -3.18126,
 "la": "Powys",
@@ -9338,7 +9338,7 @@
 {
 "q": "Q17743003",
 "en": "Priory Farmhouse",
-"cy": "Priory Farmhouse",
+"cy": "Ffermdy'r Priordy",
 "lat": 51.67562,
 "lon": -4.92486,
 "la": "Pembrokeshire",
@@ -9386,7 +9386,7 @@
 {
 "q": "Q39011367",
 "en": "Rhiwau Mound, New Radnor",
-"cy": "Rhiwau Mound, New Radnor",
+"cy": "Tomen Rhiwau, Maesyfed",
 "lat": 52.20763,
 "lon": -3.24371,
 "la": "Powys",
@@ -9398,7 +9398,7 @@
 {
 "q": "Q38611565",
 "en": "Rhoose Old Castle",
-"cy": "Rhoose Old Castle",
+"cy": "Hen Gastell y Rhws",
 "lat": 51.38861,
 "lon": -3.34756,
 "la": "Vale of Glamorgan",
@@ -9434,7 +9434,7 @@
 {
 "q": "Q38614048",
 "en": "Rhuallt mound",
-"cy": "Rhuallt mound",
+"cy": "Tomen Rhuallt",
 "lat": 53.26484,
 "lon": -3.38529,
 "la": "Denbighshire",
@@ -9446,7 +9446,7 @@
 {
 "q": "Q122219291",
 "en": "Ringwork & Bailey at Gelligarn",
-"cy": "Ringwork & Bailey at Gelligarn",
+"cy": "Cylchfur a Beili Gelli-garn",
 "lat": 51.49754,
 "lon": -3.49878,
 "la": "Vale of Glamorgan",
@@ -9458,7 +9458,7 @@
 {
 "q": "Q122218629",
 "en": "Ringwork NE of New House",
-"cy": "Ringwork NE of New House",
+"cy": "Cylchfur i'r gogledd-ddwyrain o'r Tŷ Newydd",
 "lat": 51.70572,
 "lon": -2.83454,
 "la": "Monmouthshire",
@@ -9482,7 +9482,7 @@
 {
 "q": "Q38622308",
 "en": "Runston Manor House",
-"cy": "Runston Manor House",
+"cy": "Maenordy Runston",
 "lat": 51.62121,
 "lon": -2.73056,
 "la": "Monmouthshire",
@@ -9494,7 +9494,7 @@
 {
 "q": "Q39011883",
 "en": "Ruthin Castle, St Mary Hill",
-"cy": "Ruthin Castle, St Mary Hill",
+"cy": "Castell Rhuthun, Eglwys Fair y Mynydd",
 "lat": 51.50893,
 "lon": -3.48195,
 "la": "Vale of Glamorgan",
@@ -9506,7 +9506,7 @@
 {
 "q": "Q39006481",
 "en": "Ruthin Old Castle",
-"cy": "Ruthin Old Castle",
+"cy": "Hen Gastell Rhuthun",
 "lat": 53.11464,
 "lon": -3.31172,
 "la": "Denbighshire",
@@ -9518,7 +9518,7 @@
 {
 "q": "Q38611905",
 "en": "Sandyhaven Tower",
-"cy": "Sandyhaven Tower",
+"cy": "Tŵr Sandyhaven",
 "lat": 51.726,
 "lon": -5.11334,
 "la": "Pembrokeshire",
@@ -9542,7 +9542,7 @@
 {
 "q": "Q39011719",
 "en": "Scurlage Castle, Port Eynon",
-"cy": "Scurlage Castle, Port Eynon",
+"cy": "Castell Scurlage, Porth Einon",
 "lat": 51.57165,
 "lon": -4.21995,
 "la": "Swansea",
@@ -9554,7 +9554,7 @@
 {
 "q": "Q38601281",
 "en": "Silverwood Castle, Oystermouth",
-"cy": "Silverwood Castle, Oystermouth",
+"cy": "Castell Silverwood, Ystumllwynarth",
 "lat": 51.57657,
 "lon": -3.99576,
 "la": "Swansea",
@@ -9566,7 +9566,7 @@
 {
 "q": "Q39011026",
 "en": "St Harmon Church Mound",
-"cy": "St Harmon Church Mound",
+"cy": "Tomen yr Eglwys, Sain Harmon",
 "lat": 52.34437,
 "lon": -3.48581,
 "la": "Powys",
@@ -9578,7 +9578,7 @@
 {
 "q": "Q39011943",
 "en": "St Lythans Ringwork",
-"cy": "St Lythans Ringwork",
+"cy": "Cylchfur Llwyneliddon",
 "lat": 51.45199,
 "lon": -3.29373,
 "la": "Vale of Glamorgan",
@@ -9590,7 +9590,7 @@
 {
 "q": "Q38622196",
 "en": "Stanlo Tump Mound",
-"cy": "Stanlo Tump Mound",
+"cy": "Tomen Stanlo",
 "lat": 52.26744,
 "lon": -3.13416,
 "la": "Powys",
@@ -9602,7 +9602,7 @@
 {
 "q": "Q39011702",
 "en": "Stormy Castle",
-"cy": "Stormy Castle",
+"cy": "Castell Stormy, Abertawe",
 "lat": 51.59481,
 "lon": -4.27811,
 "la": "Swansea",
@@ -9614,7 +9614,7 @@
 {
 "q": "Q38599615",
 "en": "Stow Hill Motte",
-"cy": "Stow Hill Motte",
+"cy": "Tomen Bryn Stow",
 "lat": 51.58114,
 "lon": -3.00586,
 "la": "Newport",
@@ -9626,7 +9626,7 @@
 {
 "q": "Q39011956",
 "en": "Sully Castle",
-"cy": "Sully Castle",
+"cy": "Castell Sili",
 "lat": 51.40771,
 "lon": -3.22117,
 "la": "Vale of Glamorgan",
@@ -9638,7 +9638,7 @@
 {
 "q": "Q38598914",
 "en": "Swansea, The Mount",
-"cy": "Swansea, The Mount",
+"cy": "Y Mwnt, Abertawe",
 "lat": 51.6189,
 "lon": -3.93839,
 "la": "Swansea",
@@ -9674,7 +9674,7 @@
 {
 "q": "Q39006638",
 "en": "The Abbey, St Brides",
-"cy": "The Abbey, St Brides",
+"cy": "Yr Abaty, Sain Ffraid",
 "lat": 51.75237,
 "lon": -5.18297,
 "la": "Pembrokeshire",
@@ -9686,7 +9686,7 @@
 {
 "q": "Q17741623",
 "en": "The Fortified Rectory",
-"cy": "The Fortified Rectory",
+"cy": "Y Rheithordy Caerog",
 "lat": 51.6892,
 "lon": -4.83049,
 "la": "Pembrokeshire",
@@ -9734,7 +9734,7 @@
 {
 "q": "Q39011694",
 "en": "Trefloyne Manor",
-"cy": "Trefloyne Manor",
+"cy": "Maenor Trefloyne",
 "lat": 51.66456,
 "lon": -4.73874,
 "la": "Pembrokeshire",
@@ -9746,7 +9746,7 @@
 {
 "q": "Q39011339",
 "en": "Tump house mound, Glascwm",
-"cy": "Tump house mound, Glascwm",
+"cy": "Tomen Tŷ'r Twmp, Glasgwm",
 "lat": 52.16758,
 "lon": -3.27243,
 "la": "Powys",
@@ -9770,7 +9770,7 @@
 {
 "q": "Q39009803",
 "en": "Twmpath, New Moat",
-"cy": "Twmpath, New Moat",
+"cy": "Twmpath, Y Mot",
 "lat": 51.90786,
 "lon": -4.80601,
 "la": "Pembrokeshire",
@@ -9806,7 +9806,7 @@
 {
 "q": "Q17738821",
 "en": "Tythegston Court",
-"cy": "Tythegston Court",
+"cy": "Cwrt Llandudwg",
 "lat": 51.4977,
 "lon": -3.64823,
 "la": "Bridgend",
@@ -9818,7 +9818,7 @@
 {
 "q": "Q39011512",
 "en": "Upper Aldress Moated Site",
-"cy": "Upper Aldress Moated Site",
+"cy": "Safle Ffos Aldress Uchaf",
 "lat": 52.55543,
 "lon": -3.05561,
 "la": "Powys",
@@ -9830,7 +9830,7 @@
 {
 "q": "Q17742427",
 "en": "Upper Lamphey tower house",
-"cy": "Upper Lamphey tower house",
+"cy": "Tŵr-dŷ Llandyfái Uchaf",
 "lat": 51.6758,
 "lon": -4.8576,
 "la": "Pembrokeshire",
@@ -9842,7 +9842,7 @@
 {
 "q": "Q39006306",
 "en": "Vortigern Castle, Pistyll",
-"cy": "Vortigern Castle, Pistyll",
+"cy": "Castell Gwrtheyrn, Pistyll",
 "lat": 52.97848,
 "lon": -4.45974,
 "la": "Gwynedd",
@@ -9854,7 +9854,7 @@
 {
 "q": "Q39006585",
 "en": "Welshpool Station Mound",
-"cy": "Welshpool Station Mound",
+"cy": "Tomen yr Orsaf, y Trallwng",
 "lat": 52.65751,
 "lon": -3.13758,
 "la": "Powys",
@@ -9866,7 +9866,7 @@
 {
 "q": "Q38622251",
 "en": "West Orchard Manor House",
-"cy": "West Orchard Manor House",
+"cy": "Maenordy West Orchard",
 "lat": 51.40352,
 "lon": -3.42854,
 "la": "Vale of Glamorgan",
@@ -9878,7 +9878,7 @@
 {
 "q": "Q39006695",
 "en": "Wiston Manor",
-"cy": "Wiston Manor",
+"cy": "Maenor Cas-wis",
 "lat": 51.82664,
 "lon": -4.86976,
 "la": "Pembrokeshire",
@@ -9890,7 +9890,7 @@
 {
 "q": "Q39011949",
 "en": "Wrinstone Castle",
-"cy": "Wrinstone Castle",
+"cy": "Castell Wrinstone",
 "lat": 51.44585,
 "lon": -3.24593,
 "la": "Vale of Glamorgan",
@@ -9914,7 +9914,7 @@
 {
 "q": "Q38619853",
 "en": "Ynysawdre Mound, St Brides Minor",
-"cy": "Ynysawdre Mound, St Brides Minor",
+"cy": "Tomen Ynysawdre, Llansanffraid-ar-Ogwr",
 "lat": 51.55123,
 "lon": -3.59511,
 "la": "Bridgend",
