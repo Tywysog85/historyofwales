@@ -130,7 +130,7 @@ def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then
 
 CSS = """
 /* poems and cynghanedd on the page (src/poembox.py) */
-.prose figure.pb { margin: 2rem 0; padding: 1.2rem 1.3rem 1rem; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; background: color-mix(in srgb, var(--card, #151a25) 70%, transparent) }
+.prose figure.pb { margin: 2rem 0; padding: 1.2rem 1.3rem 1rem; border: 1px solid var(--edge); border-radius: 14px; background: color-mix(in srgb, var(--card, #151a25) 70%, transparent) }
 .prose .pb-h { margin: 0 0 .2rem; font: 600 1.05rem/1.35 var(--f-body); color: var(--ink) }
 .prose .pb-key { margin: 0 0 .9rem; font: 500 .72rem var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
 .pb-lines { display: grid; gap: .55rem }
