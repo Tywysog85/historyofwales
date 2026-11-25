@@ -172,7 +172,7 @@ def tidy_title(title, limit=65):
     titles read whole in search results: "The Welsh Not: how they tried to wipe out our language"."""
     title = title.strip()
     for end in ENDINGS:   # in this order, so "… · The old books of Wales · History of Wales" can lose both
-        if len(title) > limit and title.endswith(end):
+        if len(title) > min(limit, 60) and title.endswith(end):   # the ending goes past 60 (outside review, 25 Nov 2026)
             title = title[: -len(end)]
     if len(title) > limit + 1:
         cuts = [m.start() for m in re.finditer(r"(?:, |: | and )(?=[a-zà-ÿŵŷ’])| \(| – ", title) if 20 <= m.start() <= limit and _closed(title[: m.start()])]  # not inside a list of names, brackets or quotes

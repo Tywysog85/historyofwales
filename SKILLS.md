@@ -128,6 +128,11 @@ GoatCounter's `pages` list covers 30 days and Search Console's covers the week, 
 - Bing reads `<meta http-equiv="content-language">` (now on every EN and CY page, `src/welshpages.py`) more than hreflang.
 - Measure many searched pages at once: map `/cy/<folder>/` to its English twin with `routes.SECTIONS`, then `short_reads.words`.
 
+### Dates in `<time>`, and "Cymraeg" never as "Cymraeg-language" (25 Nov 2026)
+A bare `<time>` must hold only a machine date, so `src/timetag.py` (run in `write()`) turns each into `<time datetime="1282">` for a plain AD year, else `<span class="tm">`; `fix_css` makes every `time` selector also match `.tm`, so nothing looks different. Write `<time>` as before.
+`src/cymraeg_rule.py`: "Welsh-language X" → "Cymraeg X", "Welsh-medium education" → "education in Cymraeg", "Welsh-medium school" → "Cymraeg school"; the build log lists any "Cymraeg-language"/"Cymraeg-medium" left. Put a publication's exact title in `<cite>` so the rule leaves it alone.
+Language redirect on the home page follows `<link rel="alternate" hreflang="cy">`, never string edits on the address.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

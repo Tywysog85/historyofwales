@@ -960,6 +960,15 @@ SECTION_INTRO = {
     "Language and Learning": ("Cymraeg, the oldest living language of Britain, and ways to learn more: first words, the meaning of Welsh surnames, quick answers, a reference desk and help for teachers.",
                               "Y Gymraeg, iaith fyw hynaf Prydain, a ffyrdd o ddysgu rhagor: geiriau cyntaf, ystyr cyfenwau Cymreig, atebion cyflym, desg gyfeirio a help i athrawon."),
 }
+# the search-result line for each section page (outside review, 25 Nov 2026: no more "every page on in 3d ...")
+SECTION_DESC = {
+    "Topics": "Battles, castles, the laws of Hywel Dda, Welsh symbols, world firsts and old buildings: the big subjects of Welsh history, each with its own page.",
+    "Stories and Legends": "Long reads on the big questions of Welsh history, the legends of the land with the history behind them, the Mabinogion and the Triads.",
+    "Places and Maps": "The old kingdoms on a map, how the borders of Wales changed, what place names mean, every scheduled monument, towns, trails and days out.",
+    "In 3D and Pictures": "Walk the courts and castles of the Welsh princes rebuilt in 3D, ride with Owain Glyndŵr in 1400, and browse photographs and videos of Wales.",
+    "Books and Sources": "The old books and manuscripts of Wales in full, the great works of Welsh literature, key documents, and the best books and websites to read next.",
+    "Language and Learning": "Cymraeg, the oldest living language of Britain: first words, the meaning of Welsh surnames, quick answers, a reference desk and free teacher packs.",
+}
 SECTION_LINES = {
     "battles.html": ("Every recorded battle on a map, from the Roman wars to modern times.", "Pob brwydr a gofnodwyd ar fap, o ryfeloedd Rhufain hyd heddiw."),
     "castles.html": ("Every castle site in Wales on one map, from great stone fortresses to earth mounds.", "Pob safle castell yng Nghymru ar un map, o gaerau mawr o gerrig i fwntiau pridd."),
@@ -1018,6 +1027,6 @@ def section_pages(have):
         main = (g["hero"](era, f'<a href="index.html">{g["SITE"]}</a>', "book", "Section", "Adran", en, cy,
                           *SECTION_INTRO[en])
                 + g["section"](f'<div class="ref-desk">{cards}</div>', top=True))
-        out[name] = g["page"](name, f"{en} · History of Wales", f"Every page on {en.lower()} in Welsh history, in one place.",
-                              main, era=era, og_type="website", ld=ld_article(en, f"Every page on {en.lower()} in Welsh history"), active=name, track=f"page:{name[:-5]}")
+        out[name] = g["page"](name, f"{en} · History of Wales", SECTION_DESC[en],
+                              main, era=era, og_type="website", ld=ld_article(en, SECTION_DESC[en]), active=name, track=f"page:{name[:-5]}")
     return out
