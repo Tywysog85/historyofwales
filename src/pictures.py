@@ -282,6 +282,7 @@ PAGE = {
     "maps.html": "g:place-offasdyke",
     "sites.html": "g:anci-maen-ceti",
     "towns.html": "g:buil-tenby",
+    "town-place-name-map.html": "g:buil-llanfairpwll",
     "welsh.html": "g:trea-black-book",
     "wales-in-10.html": "g:land-yr-wyddfa",
     "castles.html": "g:place-harlech",
