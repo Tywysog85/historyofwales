@@ -151,7 +151,7 @@ REF_CSS = """
 .ref-see a:hover{border-color:var(--gold,#e8c65a);color:var(--ink)}
 .ref-none{color:var(--muted);padding:1rem 0}
 .ref-desk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
-.ref-desk a{display:grid;gap:.4rem;align-content:start;background:var(--slate);border:1px solid var(--line);border-left:3px solid var(--c,var(--gold,#e8c65a));border-radius:12px;padding:1.1rem 1.2rem 1.2rem;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.ref-desk a{display:grid;gap:.4rem;align-content:start;background:var(--slate);border:1px solid var(--edge);border-radius:12px;padding:1.1rem 1.2rem 1.2rem;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
 .ref-desk a:hover{transform:translateY(-2px);border-color:var(--gold,#e8c65a)}
 .ref-desk b{font:600 1.3rem/1.2 var(--f-display)}
 .ref-desk span.n{font:500 .75rem var(--f-mono);color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
@@ -446,7 +446,7 @@ BATTLE_CSS = """
 .bt-legend{list-style:none;padding:0;margin:.6rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.82rem;color:var(--muted)}
 .bt-legend li::before{content:"✕";font-weight:700;margin-right:.35rem;color:var(--gold,#e8c65a)}.bt-legend li.bt-l::before{color:#e9d9c6}.bt-legend li.bt-o::before{color:#93a0e0}
 .bt-list{display:grid;gap:1rem;max-width:52rem}
-.bt-card{background:var(--slate);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
+.bt-card{background:var(--slate);border:1px solid var(--edge);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
 .bt-card:target{border-color:var(--gold,#e8c65a);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold,#e8c65a) 35%,transparent)}
 .bt-card h3{font:600 1.4rem/1.2 var(--f-display);margin:.2rem 0 .3rem}
 .bt-card p{margin:.35rem 0 0;line-height:1.6}
@@ -515,7 +515,7 @@ def documents_page(have):
 
 
 DOC_CSS = """
-.dc-card{background:var(--slate);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
+.dc-card{background:var(--slate);border:1px solid var(--edge);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
 .dc-card:target{border-color:var(--gold,#e8c65a)}
 .dc-card h3{font:600 1.4rem/1.2 var(--f-display);margin:.2rem 0 .3rem}.dc-card p{margin:.45rem 0 0;line-height:1.6}
 .dc-words{margin:.8rem 0 .2rem;padding:.8rem 1rem;border-radius:10px;background:color-mix(in srgb,var(--c) 10%,transparent)}
@@ -632,7 +632,7 @@ TOPIC_CSS = """
 .tp-h{font:600 1.35rem var(--f-display);margin:0 0 .6rem}
 .tp-az dt{font-weight:600;margin:.8rem 0 .15rem}.tp-az dt a{color:var(--ink)}.tp-az dd{margin:0;color:var(--muted);line-height:1.55}
 .tp-others{display:flex;flex-wrap:wrap;gap:.5rem}
-.tp-others a{border:1px solid var(--line);border-left:3px solid var(--c);border-radius:10px;padding:.5rem .9rem;text-decoration:none;color:var(--ink)}
+.tp-others a{border:1px solid var(--edge);border-radius:10px;padding:.5rem .9rem;text-decoration:none;color:var(--ink)}
 .tp-others a:hover{border-color:var(--gold,#e8c65a)}
 """
 
@@ -945,6 +945,63 @@ SECTION_PAGES = {   # Menu heading (English) -> (page, era colour, picture taken
     "Language and Learning": ("explore-learning.html", "today", "welsh.html"),
 }
 
+# what each section covers, and one line on every page listed on it (Ifan, 25 Nov 2026: "explain briefly")
+SECTION_INTRO = {
+    "Topics": ("The big subjects of Welsh history, each with a page of its own: the battles the Cymry fought, the castles they built and won, the laws of Hywel Dda, and the symbols, firsts and buildings that make Wales what it is.",
+               "Pynciau mawr hanes Cymru, pob un â’i dudalen ei hun: y brwydrau a ymladdodd y Cymry, y cestyll a godwyd ac a enillwyd ganddynt, cyfreithiau Hywel Dda, a’r symbolau, y pethau cyntaf a’r adeiladau sy’n gwneud Cymru yr hyn ydyw."),
+    "Stories and Legends": ("The story of Wales told at length: long reads on the big questions, guides to the great themes, the legends of the land, and the old texts the Cymry kept, the Mabinogion and the Triads.",
+                            "Hanes Cymru wedi’i adrodd yn llawn: erthyglau ar y cwestiynau mawr, canllawiau i’r themâu mawr, chwedlau’r wlad, a’r hen destunau a gadwodd y Cymry, y Mabinogion a’r Trioedd."),
+    "Places and Maps": ("Wales on the map: the old kingdoms, how the borders changed, what place names mean, every scheduled monument, and the towns, trails and days out where the history still stands.",
+                        "Cymru ar y map: yr hen deyrnasoedd, sut y newidiodd y ffiniau, ystyr enwau lleoedd, pob heneb gofrestredig, a’r trefi, y llwybrau a’r diwrnodau allan lle mae’r hanes yn dal i sefyll."),
+    "In 3D and Pictures": ("See the history as well as read it: walk the courts and castles of the princes in 3D, ride with Glyndŵr in 1400, and look through the photographs and videos.",
+                           "Gweld yr hanes yn ogystal â’i ddarllen: cerdded llysoedd a chestyll y tywysogion mewn 3D, marchogaeth gyda Glyndŵr yn 1400, ac edrych drwy’r lluniau a’r fideos."),
+    "Books and Sources": ("Where the history comes from: the old books and manuscripts themselves, the great works of Welsh literature, the key documents, and the best books and websites to read next.",
+                          "O ble daw’r hanes: yr hen lyfrau a’r llawysgrifau eu hunain, gweithiau mawr llenyddiaeth Gymraeg, y dogfennau allweddol, a’r llyfrau a’r gwefannau gorau i’w darllen nesaf."),
+    "Language and Learning": ("Cymraeg, the oldest living language of Britain, and ways to learn more: first words, the meaning of Welsh surnames, quick answers, a reference desk and help for teachers.",
+                              "Y Gymraeg, iaith fyw hynaf Prydain, a ffyrdd o ddysgu rhagor: geiriau cyntaf, ystyr cyfenwau Cymreig, atebion cyflym, desg gyfeirio a help i athrawon."),
+}
+SECTION_LINES = {
+    "battles.html": ("Every recorded battle on a map, from the Roman wars to modern times.", "Pob brwydr a gofnodwyd ar fap, o ryfeloedd Rhufain hyd heddiw."),
+    "castles.html": ("Every castle site in Wales on one map, from great stone fortresses to earth mounds.", "Pob safle castell yng Nghymru ar un map, o gaerau mawr o gerrig i fwntiau pridd."),
+    "laws.html": ("The laws Hywel Dda gathered for all Wales, and what they say about life in his time.", "Y cyfreithiau a gasglodd Hywel Dda i Gymru gyfan, a’r hyn a ddywedant am fywyd ei oes."),
+    "symbols.html": ("The red dragon, the leek, the daffodil and the other signs and customs of Wales.", "Y ddraig goch, y genhinen, y genhinen Bedr a symbolau ac arferion eraill Cymru."),
+    "firsts.html": ("Things Wales gave the world first, from ideas to inventions.", "Pethau a roddodd Cymru i’r byd yn gyntaf, o syniadau i ddyfeisiadau."),
+    "topic-buildings.html": ("The houses, halls, chapels and buildings of Wales through the ages.", "Tai, neuaddau, capeli ac adeiladau Cymru drwy’r oesoedd."),
+    "stories.html": ("Essays on the big questions of Welsh history, each with its reading time.", "Erthyglau ar gwestiynau mawr hanes Cymru, pob un â’i amser darllen."),
+    "topics.html": ("Guides to the great themes: faith, industry, law, music, women, war and the Cymry abroad.", "Canllawiau i’r themâu mawr: ffydd, diwydiant, cyfraith, cerddoriaeth, menywod, rhyfel a’r Cymry ar wasgar."),
+    "legends.html": ("The legends of Wales, each with the real history behind it.", "Chwedlau Cymru, pob un â’r hanes go iawn y tu ôl iddi."),
+    "mabinogion.html": ("The Four Branches of the Mabinogi and the other stories kept in the White Book and the Red Book.", "Pedair Cainc y Mabinogi a’r storïau eraill a gadwyd yn y Llyfr Gwyn a’r Llyfr Coch."),
+    "triads.html": ("The Triads of the Island of Britain: the old lore of the Britons, kept in threes.", "Trioedd Ynys Prydain: hen ddysg y Brythoniaid, wedi’i chadw fesul tri."),
+    "map.html": ("The old kingdoms and the places of Welsh history on one map.", "Yr hen deyrnasoedd a lleoedd hanes Cymru ar un map."),
+    "maps.html": ("Watch the map of Wales change from the time of Rome to today.", "Gwyliwch fap Cymru’n newid o oes Rhufain hyd heddiw."),
+    "town-place-name-map.html": ("What the place names of Wales mean, shown on a map.", "Ystyr enwau lleoedd Cymru, wedi’u dangos ar fap."),
+    "sites.html": ("Every protected ancient monument in Wales on one map.", "Pob heneb hynafol warchodedig yng Nghymru ar un map."),
+    "visit.html": ("Ready-made days out to the castles, courts and sites of Welsh history.", "Diwrnodau allan parod i gestyll, llysoedd a safleoedd hanes Cymru."),
+    "towns.html": ("The history of each town and village, and what its name means.", "Hanes pob tref a phentref, ac ystyr ei enw."),
+    "trails.html": ("Routes that follow one story across Wales, place by place.", "Llwybrau sy’n dilyn un stori ar draws Cymru, fesul lle."),
+    "then-and-now.html": ("Old pictures beside the same places today.", "Hen luniau wrth ochr yr un lleoedd heddiw."),
+    "welsh-overseas.html": ("The Cymry who made their mark across the world.", "Y Cymry a wnaeth eu marc ar draws y byd."),
+    "library.html": ("The old Welsh books printed in full, the Cymraeg beside the old translations.", "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, y Gymraeg wrth ochr yr hen gyfieithiadau."),
+    "literature.html": ("The poets and writers of Wales, from Taliesin onwards.", "Beirdd ac awduron Cymru, o Daliesin ymlaen."),
+    "books.html": ("The great old books of Wales, such as the Black Book of Carmarthen.", "Hen lyfrau mawr Cymru, fel Llyfr Du Caerfyrddin."),
+    "manuscripts.html": ("The medieval manuscripts that kept Welsh history and poetry alive.", "Y llawysgrifau canoloesol a gadwodd hanes a barddoniaeth Cymru yn fyw."),
+    "documents.html": ("The words of the treaties, letters and laws that shaped Wales.", "Geiriau’r cytundebau, y llythyrau a’r deddfau a luniodd Gymru."),
+    "further-reading.html": ("The best books to read next on each part of Welsh history.", "Y llyfrau gorau i’w darllen nesaf ar bob rhan o hanes Cymru."),
+    "online-sources.html": ("The most useful websites for Welsh history, in one list.", "Y gwefannau mwyaf defnyddiol ar hanes Cymru, mewn un rhestr."),
+    "books-and-authors.html": ("Books and their authors, period by period.", "Llyfrau a’u hawduron, fesul cyfnod."),
+    "index.html#language": ("The story of Cymraeg, the oldest living language of Britain.", "Hanes y Gymraeg, iaith fyw hynaf Prydain."),
+    "welsh.html": ("Start speaking Cymraeg, with a word of the day and words you can hear.", "Dechrau siarad Cymraeg, gyda gair y dydd a geiriau i’w clywed."),
+    "names.html": ("Where Welsh surnames come from and what they mean.", "O ble daw cyfenwau Cymreig a beth yw eu hystyr."),
+    "questions.html": ("The questions people ask most about Welsh history, answered.", "Y cwestiynau a ofynnir amlaf am hanes Cymru, wedi’u hateb."),
+    "reference.html": ("Every way to look something up on this site, in one place.", "Pob ffordd o chwilio rhywbeth ar y wefan hon, mewn un lle."),
+    "teachers.html": ("Free teacher packs, lesson ideas and quiz sheets for each age of Welsh history.", "Pecynnau athrawon am ddim, syniadau gwersi a thaflenni cwis ar gyfer pob oes yn hanes Cymru."),
+    "courts.html": ("Walk the courts and castles of the princes, rebuilt in 3D.", "Cerdded llysoedd a chestyll y tywysogion, wedi’u hailgodi mewn 3D."),
+    "ride-glyndwr.html": ("Ride across Wales with Owain Glyndŵr in the year of the rising.", "Marchogaeth ar draws Cymru gydag Owain Glyndŵr ym mlwyddyn y gwrthryfel."),
+    "gallery.html": ("Photographs of the places and treasures of Welsh history.", "Lluniau o leoedd a thrysorau hanes Cymru."),
+    "videos.html": ("Videos on King Arthur, the old kings, the Britons, the castles and the hidden places of Wales.", "Fideos am y Brenin Arthur, yr hen frenhinoedd, y Brythoniaid, cestyll a lleoedd cudd Cymru."),
+    "picture-credits.html": ("Who took each picture on this site, and its licence.", "Pwy dynnodd bob llun ar y wefan hon, a’i drwydded."),
+}
+
 
 def section_pages(have):
     out = {}
@@ -953,11 +1010,13 @@ def section_pages(have):
             continue
         name, era, _ = SECTION_PAGES[en]
         era = era if era in g["COL"] else "kings"
-        cards = "".join(f'<a href="{x[0]}" style="--c:{g["COL"][era]}"><span class="n">{bi(en, cy)}</span><b>{bi(x[1], x[2])}</b></a>'
+        def line(h):
+            t = SECTION_LINES.get(h)
+            return f'<span class="d">{bi(*t)}</span>' if t else ""
+        cards = "".join(f'<a href="{x[0]}" style="--c:{g["COL"][era]}"><span class="n">{bi(en, cy)}</span><b>{bi(x[1], x[2])}</b>{line(x[0])}</a>'
                         for x in links if x[0] != name and exists(x[0], have))
         main = (g["hero"](era, f'<a href="index.html">{g["SITE"]}</a>', "book", "Section", "Adran", en, cy,
-                          f"Every page under {en} on this site, in one place. Pick one to begin.",
-                          f"Pob tudalen o dan {cy} ar y wefan hon, mewn un lle. Dewiswch un i ddechrau.")
+                          *SECTION_INTRO[en])
                 + g["section"](f'<div class="ref-desk">{cards}</div>', top=True))
         out[name] = g["page"](name, f"{en} · History of Wales", f"Every page on {en.lower()} in Welsh history, in one place.",
                               main, era=era, og_type="website", ld=ld_article(en, f"Every page on {en.lower()} in Welsh history"), active=name, track=f"page:{name[:-5]}")

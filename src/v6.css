@@ -2,7 +2,7 @@
 /* ================= v6: the redesign =================
    Shared by every page. Adds the full-screen menu, scroll progress, reveal-on-scroll,
    page transitions, illustrated headers, article layout, games and the journey page. */
-:root { --gold: #e8c65a; --red: #e2453d; --card: #151a25; --r: 22px; --ease: cubic-bezier(.2,.7,.1,1) }
+:root { --gold: #e8c65a; --edge: color-mix(in srgb, #e8c65a 55%, transparent); --red: #e2453d; --card: #151a25; --r: 22px; --ease: cubic-bezier(.2,.7,.1,1) }
 ::selection { background: var(--red); color: #fff }
 @view-transition { navigation: auto }
 ::view-transition-old(root) { animation: vt-out .22s ease both }
@@ -437,7 +437,7 @@ html.menu-open { overflow: hidden }
 .prose table.kv th { width: 42%; font-weight: 600; color: #9aa0ad }
 .prose table.kv td { color: var(--ink) }
 .prose table.kv .cite-w, .prose table.kv .cite { white-space: normal }  /* long source names wrap inside a table on phones, never push the page sideways */
-.behind { margin-top: 2.5rem; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem; display: grid; gap: .7rem }
+.behind { margin-top: 2.5rem; background: var(--card); border: 1px solid var(--edge); border-radius: 16px; padding: 1.4rem 1.6rem; display: grid; gap: .7rem }
 .behind .eyebrow { color: var(--c) }
 .behind p:last-child { color: #d0d3da; line-height: 1.7 }
 .behind + .byline { margin: 1.5rem 0 0 }
@@ -522,7 +522,7 @@ footer .big span { color: var(--red) }
 .g-in.txt { font: 500 1.1rem var(--f-body); letter-spacing: 0 }
 .g-in:focus { outline: 2px solid var(--dragon); outline-offset: 1px }
 .g-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem }
-.g-rows li { display: grid; grid-template-columns: 5.5rem 1fr auto; gap: .8rem; align-items: center; background: var(--night); border: 1px solid var(--line); border-left: 4px solid var(--k, var(--line)); border-radius: 12px; padding: .6rem .9rem; animation: pop .35s var(--ease) both }
+.g-rows li { display: grid; grid-template-columns: 5.5rem 1fr auto; gap: .8rem; align-items: center; background: var(--night); border: 1px solid var(--edge); border-radius: 12px; padding: .6rem .9rem; animation: pop .35s var(--ease) both }
 .g-rows li b { font: 600 1.25rem var(--f-mono) } .g-rows li span { color: var(--muted); font-size: .95rem } .g-rows li i { font-style: normal; font-size: 1.3rem }
 .g-rows li.empty { border-style: dashed; border-left-width: 1px; min-height: 2.9rem; animation: none; opacity: .5 }
 .g-big { font: 400 clamp(3.5rem, 12vw, 6.5rem)/.9 var(--f-display); color: var(--dragon) }
@@ -556,7 +556,7 @@ footer .big span { color: var(--red) }
 .sn-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); gap: .4rem }
 .sn-list button { background: none; border: 1px dashed var(--line); border-radius: 8px; padding: .3rem .6rem; font-size: .88rem; color: var(--muted); cursor: pointer; text-align: left }
 .sn-list button:hover { color: var(--ink); border-color: var(--muted) }
-.sn-out { background: var(--night); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 0 14px 14px 0; padding: 1.1rem 1.3rem; display: grid; gap: .35rem; min-height: 5.5rem }
+.sn-out { background: var(--night); border: 1px solid var(--edge); border-radius: 14px; padding: 1.1rem 1.3rem; display: grid; gap: .35rem; min-height: 5.5rem }
 .sn-out b { font: 400 clamp(1.7rem, 5vw, 2.6rem)/1.1 var(--f-display); color: var(--gold); word-spacing: .08em } .sn-out span { color: #c9ccd4 }
 .g-sub { font-size: 1.5rem; margin-top: 1rem; padding-top: 1.4rem; border-top: 1px solid var(--line) }
 .seg2 { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px }
@@ -694,7 +694,7 @@ html.cy .news-item.is-new .n-t::after { content: "Newydd" }
 .f-busy button { opacity: .7; cursor: progress }
 .f-msg { margin: 0; font-size: .95rem; line-height: 1.5 }
 .f-msg:empty { display: none }
-.f-msg.ok { color: var(--ink); background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 12px; padding: .8rem 1rem }
+.f-msg.ok { color: var(--ink); background: var(--card); border: 1px solid var(--edge); border-radius: 12px; padding: .8rem 1rem }
 .f-msg.err { color: var(--dragon) }
 .f-done .f-row { display: none }
 .follow .f-priv { color: var(--muted); font-size: .85rem; line-height: 1.45; margin: 0 }
@@ -1190,7 +1190,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .prose h2:hover .h-link, .h-link:focus-visible, .h-link.done { opacity: 1 }
 @media (hover: none) { .h-link { opacity: .55 } }
 .h-link.done::after { content: attr(data-done); margin-left: .4rem; font: 500 .75rem var(--f-mono); letter-spacing: .03em; color: var(--muted) }
-.toc { margin: 0 0 2.2rem; border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; background: var(--card); scroll-margin-top: 5rem }
+.toc { margin: 0 0 2.2rem; border: 1px solid var(--edge); border-radius: 16px; background: var(--card); scroll-margin-top: 5rem }
 .toc summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; padding: .85rem 1.1rem; min-height: 44px }
 .toc summary::-webkit-details-marker { display: none }
 .toc summary b { font: 600 .8rem var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--c) }
