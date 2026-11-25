@@ -74,7 +74,8 @@ def main():
     countries = paged("/stats/locations", token, "stats", **rng)
     out = {"from": rng["start"], "to": rng["end"], "total_visitors": total.get("total"),
            "days": [{"day": d.get("day"), "visitors": d.get("daily")} for d in total.get("stats", [])],
-           "pages": [{"path": p["path"], "title": p.get("title", ""), "visitors": p["count"]} for p in views],
+           "pages": [{"path": p["path"], "title": p.get("title", ""), "visitors": p["count"],
+                      "by_day": {d["day"]: d["daily"] for d in p.get("stats") or [] if d.get("daily")}} for p in views],
            "events": [{"event": p["path"], "count": p["count"]} for p in events],
            "referrers": [{"from": r.get("name") or "(direct or unknown)", "visitors": r["count"]} for r in refs],
            "countries": [{"country": r.get("name") or r.get("id"), "visitors": r["count"]} for r in countries]}
