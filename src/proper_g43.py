@@ -112,7 +112,7 @@ CITES["g43-lloyd-ordovices"] = dict(short=_LLOYD_SHORT, t=_LLOYD_T + ", pp. 39â€
 CITES["g43-coflein-dinorwig"] = dict(short=("Coflein: Dinas Dinorwig", "Coflein: Dinas Dinorwig"), t="Dinas Dinorwig Hillfort, NPRN 95283",
     by=("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein (from the Caernarvonshire Inventory, vol. II, no. 1170)", "Comisiwn Brenhinol Henebion Cymru, Coflein (o Restr Henebion Sir Gaernarfon, cyf. II, rhif 1170)"),
     note=("An Iron Age hillfort on a ridge between a tributary of the Seiont and the head of the Cegin valley: an inner wall closing in about one hectare, surrounded by two massive ramparts of earth and rubble and a ditch about four metres wide, with an annexe on the north side.",
-          "Bryngaer o Oes yr Haearn ar grib rhwng un o lednentydd y Seiont a blaen dyffryn y Cegin: mur mewnol yn cau tua hectar, wedi ei amgylchynu gan ddwy ragfur anferth o bridd a rwbel a ffos tua phedwar metr o led, gydag atodiad ar yr ochr ogleddol."),
+          "Bryngaer o Oes yr Haearn ar grib rhwng un o lednentydd y Seiont a blaen dyffryn y Cegin: mur mewnol yn cau tua hectar, wedi ei amgylchynu gan ddau ragfur anferth o bridd a rwbel a ffos tua phedwar metr o led, gydag atodiad ar yr ochr ogleddol."),
     url="https://coflein.gov.uk/en/site/95283/", lang="en")
 
 CITES["g43-lloyd-segontium"] = dict(short=_LLOYD_SHORT, t=_LLOYD_T + ", chapter III, pp. 66â€“67",

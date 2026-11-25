@@ -209,3 +209,6 @@ Cards and panels use `border: 1px solid var(--edge)` (soft gold, `:root` in `src
 - Welsh added 15–22 Nov had never been checked: build the site at the last main commit of 15 Nov (`git log --first-parent main --before=2026-11-16`) and at a7abd0a7, and keep sentences that are on today's site and the 22 Nov site but not the 15 Nov one: 85,947 sentences, done in parts by section. Part one, people pages: 23,750 sentences, 53 fixes.
 - `fe’i` takes `h` before a vowel only when "her/it (feminine)": `fe’i haddysgwyd hi`, but `fe’i addysgwyd` (him). Round three wrongly gave `fe’i hunwyd` for Harri; put back.
 - `pick.py` runs on import (writes `rhan-*.txt` and `picked.tsv`), so never `from pick import welsh` in another script without deleting those files after.
+
+### Cysill round five, part two (25 November 2026)
+- Events added 15–22 Nov: 19,971 sentences, 30 fixes. More slips: `dau ragfur`, `dwy rigol`, `tri phaladr`, `tri phorth`, `pum ynys`, `degfed fuddugoliaeth`, `yr unig orseddau`, `y tyst`, `â phropiau`, `o ryolit`, `yn ddeddfwr`.

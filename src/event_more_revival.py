@@ -555,7 +555,7 @@ ADD["The first Gorsedd"] = dict(en=[
     "## Gosod cleddyf i lawr",
     "Roedd hyd yn oed Sgrôl y Cyhoeddi yn 1791, a ddarllenwyd cyn yr Orsedd gyntaf, yn addo na fyddai arf noeth yn erbyn y beirdd.[[cite:g12-mw-gorsedd]] Yn yr Orsedd gyntaf yn 1792 mynnai Iolo, gŵr heddwch, ddangos bod y beirdd yn cyfarfod mewn heddwch, a gosodwyd cleddyf noeth i lawr a’i wainio, yn arwydd o heddwch.[[cite:g12-mw-gorsedd]] Hyd heddiw ni thynnir y Cleddyf Mawr ond yn rhannol o’i wain, a Hubert Herkomer a gynlluniodd y cleddyf presennol yn 1899.[[cite:g12-mw-gorsedd]]",
     "## Y Nod Cyfrin",
-    "Arwydd yr Orsedd, /|\\, yw’r Nod Cyfrin, ac fel y mae iddo dair paladr, felly mae gan yr Orsedd dair urdd, yr Ofyddion mewn gwyrdd, y Beirdd mewn glas a’r Derwyddon mewn gwyn.[[cite:g12-bbc-gorsedd,g12-mw-robes]] Ychwanegodd Taliesin ab Iolo, mab Iolo, ef at Sgrôl y Cyhoeddi yn 1833, ac erbyn 1884 gwisgai’r beirdd ef ar eu sashiau.[[cite:g12-mw-gorsedd,g12-mw-robes]]",
+    "Arwydd yr Orsedd, /|\\, yw’r Nod Cyfrin, ac fel y mae iddo dri phaladr, felly mae gan yr Orsedd dair urdd, yr Ofyddion mewn gwyrdd, y Beirdd mewn glas a’r Derwyddon mewn gwyn.[[cite:g12-bbc-gorsedd,g12-mw-robes]] Ychwanegodd Taliesin ab Iolo, mab Iolo, ef at Sgrôl y Cyhoeddi yn 1833, ac erbyn 1884 gwisgai’r beirdd ef ar eu sashiau.[[cite:g12-mw-gorsedd,g12-mw-robes]]",
     "## Bardic Lodge, Flimston",
     "Trefflemin oedd y pentref lle gwnaeth Iolo ei gartref, magu ei blant ac ysgrifennu llawer o’i lythyrau, ei gerddi a’i ysgrifau. Cyfeiriwyd llythyrau ato weithiau at ‘Bardic Lodge, Flimston’.[[cite:lp-trefflemin-iolo]] Mae cofeb i Iolo a’i fab Taliesin ar fur y tu mewn i’r eglwys yno.[[cite:lp-trefflemin-iolo]]",
     "## Y seremoni heddiw",

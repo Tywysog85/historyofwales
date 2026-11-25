@@ -99,7 +99,7 @@ FIGS = {
     "card": CARD,
     "engraving": ("The Slate Quarry Penrhyn.jpeg", "Thomas Hosmer Shepherd, National Library of Wales", *_PD,
                   "The Penrhyn quarry about 1850, its galleries cut like giant steps into the mountain, with men working and blasting on every level.",
-                  "Chwarel y Penrhyn tua 1850, a’i ponciau wedi’u torri fel grisiau anferth yn y mynydd, gyda dynion yn gweithio ac yn ffrwydro ar bob lefel.", 900, 618),
+                  "Chwarel y Penrhyn tua 1850, a’i phonciau wedi’u torri fel grisiau anferth yn y mynydd, gyda dynion yn gweithio ac yn ffrwydro ar bob lefel.", 900, 618),
     "braich": ("A view of the Penrhyn quarry from Braich Melyn mountain NLW3361187.jpg", "John Thomas, National Library of Wales", *_PD,
                "The Penrhyn quarry from Braich Melyn, photographed by John Thomas about 1885.",
                "Chwarel y Penrhyn o Fraich Melyn, wedi’i thynnu gan John Thomas tua 1885.", 592, 452),

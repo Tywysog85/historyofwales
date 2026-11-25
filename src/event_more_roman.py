@@ -221,7 +221,7 @@ ADD["Agricola completes the conquest"] = dict(en=[
     "## Cadfridog a adwaenai’r ynys",
     "Roedd Agricola wedi gweld Môn o’r blaen. Ddwy flynedd ar bymtheg ynghynt, yn swyddog ifanc, bu’n gwasanaethu’n dribiwn milwrol ac yn uchel yn ymddiriedaeth Suetonius Paulinus, y llywodraethwr a arweiniodd y llengoedd gyntaf at y Fenai.[[cite:g43-lloyd-mona,ro-agricola]] Yn awr daeth yn ôl yn llywodraethwr ei hun i orffen yr hyn a ddechreuodd Paulinus.",
     "## Dinas Dinorwig",
-    "Nid oes neb yn gwybod ble ymladdodd Agricola â’r Ordoficiaid. Clywodd Syr John Rhŷs, a’r hanesydd J. E. Lloyd ar ei ôl, eu henw yn Dinorwig, fel yn Rhyd Orddwy ger y Rhyl a Chantref Orddwyf ym Meirionnydd.[[cite:g43-lloyd-ordovices]] Mae’r enw ar Ddinas Dinorwig, bryngaer y mae ei mur mewnol yn cau tua hectar o dir o fewn dwy ragfur anferth.[[cite:g43-coflein-dinorwig]] Os oeddynt yn iawn, cofir yr Ordoficiaid ar fap Arfon o hyd.",
+    "Nid oes neb yn gwybod ble ymladdodd Agricola â’r Ordoficiaid. Clywodd Syr John Rhŷs, a’r hanesydd J. E. Lloyd ar ei ôl, eu henw yn Dinorwig, fel yn Rhyd Orddwy ger y Rhyl a Chantref Orddwyf ym Meirionnydd.[[cite:g43-lloyd-ordovices]] Mae’r enw ar Ddinas Dinorwig, bryngaer y mae ei mur mewnol yn cau tua hectar o dir o fewn dau ragfur anferth.[[cite:g43-coflein-dinorwig]] Os oeddynt yn iawn, cofir yr Ordoficiaid ar fap Arfon o hyd.",
 ])
 
 ADD["The fort of Segontium"] = dict(en=[
@@ -251,7 +251,7 @@ ADD["Roman gold at Dolaucothi"] = dict(en=[
 ], cy=[
     "## Aur cyn Rhufain",
     "Efallai fod aur y Cothi wedi’i ennill cyn i’r Rhufeiniaid ddod. Credir bod llawer o’r hen weithfeydd yma yn Rhufeinig neu’n gynharach, ac mae archaeolegwyr o Ffrainc a Phrydain wedi chwilio am olion cloddio cyn Rhufain.[[cite:g03-coflein-ogofau-early,g43-nt-dolaucothi]] Ceir aur Cymru yn bennaf mewn dau le, yma ym Mhumsaint ac yng ngwregys aur Dolgellau, o ble daeth y rhan fwyaf o’r aur brenhinol.[[cite:g03-imperial-dolau,g43-nt-dolaucothi]]",
-    "Cododd y Rhufeiniaid gaer lle mae pentref Pumsaint heddiw yn fuan wedi iddynt gyrraedd Sir Gaerfyrddin, tua OC 70, a rhwng OC 70 ac 80 dechreuasant y cloddio mawr cyntaf yma.[[cite:g43-nt-dolaucothi]] Mae’n debyg mai’r gaer, dwy hectar o faint, a oruchwyliai’r mwyngloddiau, arwydd fod yr ymerawdwr yn cadw’r aur yn ei law ei hun. Rhedai cangen o’r ffordd Rufeinig o’r gaer yn Llanio hyd at hen fwyngloddiau Gogofau ar y Cothi.[[cite:g03-oxrep-dolau,g43-lloyd-roads]]",
+    "Cododd y Rhufeiniaid gaer lle mae pentref Pumsaint heddiw yn fuan wedi iddynt gyrraedd Sir Gaerfyrddin, tua OC 70, a rhwng OC 70 ac 80 dechreuasant y cloddio mawr cyntaf yma.[[cite:g43-nt-dolaucothi]] Mae’n debyg mai’r gaer, dau hectar o faint, a oruchwyliai’r mwyngloddiau, arwydd fod yr ymerawdwr yn cadw’r aur yn ei law ei hun. Rhedai cangen o’r ffordd Rufeinig o’r gaer yn Llanio hyd at hen fwyngloddiau Gogofau ar y Cothi.[[cite:g03-oxrep-dolau,g43-lloyd-roads]]",
     "## Breichledau neidr",
     "Yn 1797 cafodd ffermwr wrth aredig ger y mwyngloddiau gelc o addurniadau aur, yn eu plith ran o freichled Rufeinig â phen sarff; mae mwclis aur, clesbyn a breichledau o Ddolaucothi bellach yn yr Amgueddfa Brydeinig. Yn 1844 cafwyd aur yma eto, yr ‘ailddarganfod’ a arweiniodd at gloddio’r oes fodern.[[cite:g43-nt-dolaucothi,g03-imperial-dolau]]",
     "## Melin y milwyr",

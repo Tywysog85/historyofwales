@@ -252,7 +252,7 @@ CITES["g19-dwb-ieuanrhydderch"] = dict(short=("Dictionary of Welsh Biography", "
 CITES["g19-cadw-porthytwr"] = dict(short=("Cadw listed building 12541", "Adeilad rhestredig Cadw 12541"), t="Porth-y-Twr, including Gateway & South Tower, St Davids (listed building 12541)",
     by=("Cadw, listed building full report", "Cadw, adroddiad llawn adeilad rhestredig"),
     note=("Grade I; at the entrance to the Cathedral Close from The Pebbles: a large fourteenth-century bell tower with an attached, possibly fifteenth-century, fortified gate with two portcullis slots; the bell tower, ruinous and roofless in old photographs, was substantially restored in 1929 by W. D. Caröe.",
-          "Gradd I; wrth y fynedfa i Glos yr Eglwys Gadeiriol o’r Pebbles: tŵr cloch mawr o’r bedwaredd ganrif ar ddeg gyda phorth caerog wrtho, o’r bymthegfed ganrif efallai, a dau rigol porthcwlis; adferwyd y tŵr cloch, a oedd yn adfail heb do mewn hen ffotograffau, yn helaeth yn 1929 gan W. D. Caröe."),
+          "Gradd I; wrth y fynedfa i Glos yr Eglwys Gadeiriol o’r Pebbles: tŵr cloch mawr o’r bedwaredd ganrif ar ddeg gyda phorth caerog wrtho, o’r bymthegfed ganrif efallai, a dwy rigol porthcwlis; adferwyd y tŵr cloch, a oedd yn adfail heb do mewn hen ffotograffau, yn helaeth yn 1929 gan W. D. Caröe."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12541", lang="en")
 CITES["g19-stdavids-citystatus"] = dict(short=("St Davids City Council", "Cyngor Dinas Tyddewi"), t="St Davids City Status",
     by=("St Davids City Council", "Cyngor Dinas Tyddewi"),
