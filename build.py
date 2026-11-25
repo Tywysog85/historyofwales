@@ -5817,10 +5817,10 @@ AGES_HTML = "".join(
 # Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the headings of the Menu (ten since 24 Nov 2026), each painted with one of the pictures;
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
 MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Timeline", "Llinell Amser", "timeline.html", "start"),
-        ("People", "Pobl", "people.html", "people"), ("Topics", "Pynciau", "explore-topics.html", "topics"),
-        ("Stories and Legends", "Straeon a Chwedlau", "explore-stories.html", "stories"), ("Places and Maps", "Lleoedd a Mapiau", "explore-places.html", "places"),
-        ("Books and Sources", "Llyfrau a Ffynonellau", "explore-books.html", "books"), ("Language and Learning", "Iaith a Dysgu", "explore-learning.html", "family"),
-        ("In 3D and Pictures", "Mewn 3D a Lluniau", "explore-3d.html", "in3d"), ("Play", "Chwarae", "play.html", "play")]  # the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
+        ("People", "Pobl", "people.html", "people"), ("Castles", "Cestyll", "castles.html", "topics"),
+        ("Long Reads", "Erthyglau", "stories.html", "stories"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
+        ("Library", "Llyfrgell", "library.html", "books"), ("Learn Cymraeg", "Dysgu Cymraeg", "welsh.html", "family"),
+        ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"), ("Play", "Chwarae", "play.html", "play")]  # each card is named after the page it opens (Ifan, 25 Nov 2026); was the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
