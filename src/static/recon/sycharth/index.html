@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Explore an interactive reconstruction of the court of Owain Glyndŵr at Sycharth in summer 1400.">
+<meta name="robots" content="noindex">
+<title>Sycharth · Summer 1400</title>
+<style>
+:root{color-scheme:dark;--paper:#f1eadb;--muted:#cdc4b5;--bronze:#e5ba79;--panel:#1a211c;--edge:#d9ccb44b;--sans:system-ui,sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#27342f;color:var(--paper);font-family:var(--sans)}button,a{font:inherit}button{cursor:pointer;color:inherit;background:none;border:1px solid transparent}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}button:hover{background:#e7d5b322}button[aria-pressed=true]{background:#e4c18a;color:#221e17;border-color:#e4c18a}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#scene:focus-visible{outline-offset:-4px}
+header{pointer-events:none;position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:29px clamp(18px,3.1vw,48px) 65px;background:linear-gradient(180deg,#101b1be8,#111d1b59 67%,transparent)}
+.identity{margin:0;text-shadow:0 2px 14px #091210c0}
+.identity p{margin:0 0 5px;color:#f0cf98;font-size:.875rem;letter-spacing:.09em}
+h1{font:normal clamp(2rem,4.3vw,4.35rem)/.98 var(--serif);margin:0;letter-spacing:-.038em}
+.header-actions{pointer-events:auto;display:flex;gap:8px;align-items:center}
+.chip,.tool,.tour button,.close{border:1px solid var(--edge);background:#18211de8;border-radius:5px;min-height:42px;padding:.5rem .75rem}
+.chip{font-size:.875rem;white-space:nowrap}
+#map-toggle{min-width:55px}
+#map-panel{position:absolute;top:88px;right:clamp(18px,3.1vw,48px);background:#17211eee;border:1px solid var(--edge);border-radius:6px;width:min(282px,calc(100vw - 36px));padding:8px;box-shadow:0 12px 32px #1018136e}
+#plan{width:100%;height:auto;display:block;border-radius:3px}
+.footer-actions{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:flex-end}.controls{pointer-events:auto;display:flex;gap:6px;flex:none;margin-left:auto}
+.tool{width:43px;padding:0;font-size:1.2rem;line-height:1}
+#spin{font-size:.875rem;width:auto;padding:0 .85rem}.tour button[aria-pressed=true],.tool[aria-pressed=true]{background:#e4c18a;color:#221e17;border-color:#e4c18a}
+footer{position:absolute;inset:auto 0 0;pointer-events:none;padding:53px clamp(18px,3.1vw,48px) calc(21px + env(safe-area-inset-bottom));background:linear-gradient(0deg,#101918fa,#101918b9 68%,transparent)}
+.caption{display:grid;grid-template-columns:max-content minmax(0,66ch);align-items:center;gap:6px 17px;margin-bottom:11px;text-shadow:0 2px 10px #081310}
+.caption h2{font:normal clamp(1.25rem,2.3vw,1.85rem)/1.05 var(--serif);margin:0}
+.caption p{margin:0;color:#f3e8d5;font-size:.91rem;max-width:66ch}
+.tour{display:flex;flex-wrap:wrap;gap:6px;width:fit-content;pointer-events:auto}
+.tour button{white-space:nowrap;font-size:.875rem}
+.hint{margin:9px 0 0;color:#f4eddf;font-size:.875rem}.touch-hint{display:none}@media(pointer:coarse){.mouse-hint{display:none}.touch-hint{display:inline}}
+#loading{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);padding:18px 24px;background:#16221fed;border:1px solid var(--edge);border-radius:6px;text-align:center;width:min(360px,90%)}
+dialog{border:1px solid var(--edge);border-radius:9px;background:#19241e;color:var(--paper);width:min(600px,calc(100% - 28px));max-height:calc(100dvh - 48px);padding:25px 28px;box-shadow:0 16px 70px #0b120c99}
+dialog::backdrop{background:#09120eb3}
+dialog h2{font:normal 2rem/1 var(--serif);margin:0 0 .9rem}
+dialog p,dialog ul{color:#e5dccd;line-height:1.55}
+dialog a{color:#edca90}dialog li{margin:.28rem 0}.close{float:right}
+[hidden]{display:none!important}
+@media(max-width:810px){.caption{grid-template-columns:minmax(0,1fr);justify-items:start;gap:4px;text-align:left}header{padding-top:20px;padding-bottom:37px}.caption p{font-size:.84rem;max-width:60ch}footer{padding-top:43px}}
+@media(max-width:560px){header{display:block}.identity p{font-size:.78rem}.header-actions{margin-top:10px;gap:5px}.chip{min-height:35px;padding:.33rem .54rem;font-size:.83rem}#map-panel{top:112px;right:18px;width:216px}.tool{width:39px;min-height:37px}.tour{gap:4px}.tour button{font-size:.78rem;min-height:35px;padding:.31rem .51rem}.caption{gap:3px;margin-bottom:9px}.caption p{display:block;max-width:100%;line-height:1.28}.hint{margin-top:6px}footer{padding:45px 14px calc(14px + env(safe-area-inset-bottom))}}
+@media(max-height:560px) and (orientation:landscape){header{padding:12px 16px 25px}h1{font-size:1.9rem}.identity p{font-size:.75rem}.caption p{font-size:.78rem;line-height:1.2}.hint{font-size:.77rem;margin-top:4px}footer{padding:24px 15px 10px}#map-panel{right:15px;top:61px;width:203px}}
+@media(max-width:810px){.tour{flex-wrap:nowrap;width:100%;max-width:100%;overflow-x:auto;padding:2px 0 5px;scrollbar-width:thin}.tour button{flex:none}}
+</style>
+<!-- Three.js license
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+</head>
+<body>
+<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
+<div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Sycharth in about 1400</p>
+<button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
+<p style="margin:10px 0 14px;font-size:.85rem">About 71 MB to load: best on Wi-Fi.</p>
+<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/sycharth" style="color:#edca90">← Sycharth in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+</div></div>
+<canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Sycharth. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
+<header>
+  <div class="identity"><p>Llys Owain Glyndŵr · Summer 1400</p><h1>Sycharth</h1></div>
+  <div class="header-actions">
+    <button class="chip" type="button" id="map-toggle" aria-expanded="false" aria-controls="map-panel">Map</button>
+    <button class="chip" type="button" id="notes-open">Reconstruction notes</button>
+    <button class="chip" type="button" id="fullscreen" aria-label="Enter fullscreen">Fullscreen</button>
+  </div>
+</header>
+<div id="map-panel" hidden>
+  <canvas id="plan" width="540" height="386" role="img" aria-label="Schematic map of the earthworks and household with the selected viewpoint marked in gold"></canvas>
+</div>
+<footer>
+  <div class="caption" aria-live="polite"><h2 id="view-title">The court above the water</h2><p id="view-description">The lower court curves around the green mound.</p></div>
+  <div class="footer-actions">
+    <nav class="tour" id="tour" aria-label="Landmark views"></nav>
+    <div class="controls" role="group" aria-label="Camera controls">
+      <button class="tool" type="button" id="spin" aria-pressed="false" aria-label="Automatic orbit">Orbit</button>
+      <button class="tool" type="button" id="minus" aria-label="Zoom out">−</button>
+      <button class="tool" type="button" id="plus" aria-label="Zoom in">+</button>
+    </div>
+  </div>
+  <p class="hint" id="hint"><span class="mouse-hint">Hold the left mouse button and drag to rotate around the court. Hold the right mouse button and drag to move the view sideways or up and down. Scroll up to zoom in or down to zoom out.</span><span class="touch-hint">Drag with one finger to rotate around the court. Drag with two fingers to move the view. Pinch to zoom.</span></p>
+</footer>
+<p id="loading" role="status">Loading the 3D reconstruction…</p>
+<dialog id="notes" aria-labelledby="notes-title">
+  <form method="dialog"><button class="close" aria-label="Close reconstruction notes">Close</button></form>
+  <h2 id="notes-title">Reconstruction notes</h2>
+  <p>In summer 1400 Owain Glyndŵr and Margaret Hanmer’s household occupied this court in the Cynllaith valley. The poet Iolo Goch praised its welcome a decade earlier. Crown forces burned Sycharth in 1403.</p>
+  <p><strong>The earthworks.</strong> Present-day drone footage shows the rounded mound, flat crown and adjoining crescent. Cadw records a mound about 50 metres wide, rising 10.6 metres, with a 26-metre summit and a lower court about 64 metres across on its southwest side. The distant slopes, summer planting and water levels are interpretive.</p>
+  <p><strong>The buildings.</strong> Excavations sampled part of the summit and identified two timber buildings. Window glass, lead, nails and blue roofing slate survived. The model follows Cadw’s interpretation of a great hall in the lower court. Its position there, the upper chambers’ arrangement and the roof pitches remain uncertain.</p>
+  <p><strong>The poet’s household.</strong> Iolo describes joined roof timbers, chambers, chimneys, a bridge, a single gate and an oven. His orchard, vines, dovecote, mill and fishpond appear in the estate views. His comparisons with famous religious buildings and his repeated counts leave room for interpretation. The wider estate follows the poem’s nine halls with nine wardrobes apiece, four upper chambers over four lower rooms, a cross-shaped church, deer enclosure, warren, birds, fish and plough team. Their layout and contents are illustrative. The hall hangings borrow the four lions from Owain’s later Great Seal.</p>
+  <p><strong>The defences.</strong> Excavators found a possible foundation timber for a gatehouse in the bailey. The roofed gateway and palisades around the two courts show one possible arrangement. Their heights and profiles remain uncertain, and separate guard towers are unconfirmed. <a href="https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOwainGlyndwr_EN.pdf#page=36" target="_blank" rel="noopener">Cadw interpretation plan, section 9.2.1</a>.</p>
+  <p>The ploughman’s face adapts the <a href="https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith">Infinite 3D Head Scan by Lee Perry-Smith</a>, from Triplegangers, under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The pose, eyes and linen coif were adapted for this scene.</p>
+  <ul><li><a href="https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/" target="_blank" rel="noopener">Museum Wales · four lions on Owain’s seal</a></li><li><a href="https://www.owain-glyndwr.wales/pdf_files/IoloGochPoemSycharth.pdf" target="_blank" rel="noopener">Read Iolo Goch’s poem in English</a></li><li><a href="https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3668&amp;lang=en" target="_blank" rel="noopener">Cadw · measured earthworks</a></li><li><a href="https://rcahmw.gov.uk/on-the-trail-of-owain-glyndwr-sycharth-and-machynlleth/" target="_blank" rel="noopener">Royal Commission · excavation plan, aerial photographs and finds</a></li></ul>
+</dialog>
+<script type="application/octet-stream" id="model-data" data-parts="4"></script>
+<script type="application/octet-stream" id="sky-data" data-parts="1"></script>
+<script>
+/* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
+   the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
+   tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
+(function () {
+  var V = "9a733d342c", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  async function go() {
+    if (gate) gate.remove();
+    try {
+      await Promise.all([].map.call(el, async function (s) {
+        var n = +s.dataset.parts, bits = [];
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
+        s.textContent = (await Promise.all(bits)).join("");
+      }));
+    } catch (err) {
+      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;
+    }
+    var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
+  }
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!gate || framed || location.hash === "#go") go();
+  else document.getElementById("hw-go").addEventListener("click", go);
+})();
+</script>
+</body>
+</html>
+

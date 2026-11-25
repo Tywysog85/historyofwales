@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-25", "Sycharth in 3D: Owain Glyndŵr’s court in the summer of 1400", "Sycharth mewn 3D: llys Owain Glyndŵr yn haf 1400",
+     "I have built Sycharth in 3D as it stood in the summer of 1400, the year Owain rose: the bridge and gate, the great hall in the lower court, the chambers on the green mound, the mill, the fishpond and the estate Iolo Goch sang about.",
+     "Rwyf wedi adeiladu Sycharth mewn 3D fel yr oedd yn haf 1400, y flwyddyn y cododd Owain: y bont a’r porth, y neuadd fawr yn y llys isaf, yr ystafelloedd ar y domen werdd, y felin, y pysgodlyn a’r ystad y canodd Iolo Goch iddi.",
+     "court-sycharth.html"),
     ("2026-11-25", "Six more places in 3D: Caerphilly, Conwy, Dinefwr, Dolbadarn, Strata Florida and Pentre Ifan", "Chwe lle arall mewn 3D: Caerffili, Conwy, Dinefwr, Dolbadarn, Ystrad Fflur a Phentre Ifan",
      "I have built six more of the great places of Wales in 3D: Caerphilly in its lakes in about 1326, Conwy and its walled town in about 1290, Dinefwr high above the Tywi in about 1257, Dolbadarn over the lakes of Llanberis in about 1270, the abbey of Strata Florida in about 1270, and the Pentre Ifan tomb whole in its long cairn, in about 3600 BC.",
      "Rwyf wedi adeiladu chwech arall o leoedd mawr Cymru mewn 3D: Caerffili yn ei llynnoedd tua 1326, Conwy a’i thref gaerog tua 1290, Dinefwr yn uchel uwchben Tywi tua 1257, Dolbadarn uwchben llynnoedd Llanberis tua 1270, abaty Ystrad Fflur tua 1270, a siambr Pentre Ifan yn gyfan yn ei charnedd hir, tua 3600 CC.",
