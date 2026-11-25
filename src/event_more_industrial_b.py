@@ -61,7 +61,7 @@ ADD["Rebecca rides"] = dict(en=[
     "## Amser caled ar y tir",
     "Daeth cyfres o gynaeafau gwael â’r prisiau i lawr yn sydyn, ac eto roedd rhaid i’r ffermwyr dalu rhenti uchel, y degwm, trethi’r tlodion a thollau’r ffyrdd tyrpeg.[[cite:g41-pcw-rebecca]] Roedd llawer yn casáu Deddf y Tlodion newydd 1834 hefyd, a anfonai’r tlodion i’r tlotai, lle gwahenid teuluoedd.[[cite:g41-bangor-rebecca]]",
     "## Pyrth ar bob ffordd",
-    "Safai’r tollbyrth hyd yn oed ar ffyrdd bach cefn gwlad, fel nad oedd modd teithio’n bell heb dalu, yn ddrud ac yn aml. Ar un adeg roedd tair porth o fewn tair milltir yng Nghaerfyrddin, a thalai ceffyl a chert bum ceiniog, a deuddeg o wartheg naw ceiniog.[[cite:g41-stdavids-rebecca]] Anwybyddwyd cwynion i’r ynadon am y modd y rheolid y tollau gan mwyaf.[[cite:g41-bangor-rebecca]]",
+    "Safai’r tollbyrth hyd yn oed ar ffyrdd bach cefn gwlad, fel nad oedd modd teithio’n bell heb dalu, yn ddrud ac yn aml. Ar un adeg roedd tri phorth o fewn tair milltir yng Nghaerfyrddin, a thalai ceffyl a chert bum ceiniog, a deuddeg o wartheg naw ceiniog.[[cite:g41-stdavids-rebecca]] Anwybyddwyd cwynion i’r ynadon am y modd y rheolid y tollau gan mwyaf.[[cite:g41-bangor-rebecca]]",
     "## Y Fam Rebecca wrth y porth",
     "‘Rebecca’ oedd yr enw a roddwyd ar yr arweinydd, ac wrth bob porth galwai ar ei ‘phlant’ i dynnu i lawr beth bynnag a safai yn ei ffordd.[[cite:g41-bangor-rebecca]] Yn Efail-wen ymgasglodd tua 400 o ddynion yn hwyr y nos mewn dillad merched, â’u hwynebau wedi’u duo, yn cario picweirch, barrau haearn a bwyelli.[[cite:g41-stdavids-rebecca]]",
     "## Y Ceffyl Pren",

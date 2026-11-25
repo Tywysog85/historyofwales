@@ -128,7 +128,7 @@ CITES = dict([
          url=_NLWX + "manuscripts/the-middle-ages/the-black-book-of-carmarthen"),
     _src("lt-nlw-hendre", "National Library", "Y Llyfrgell Genedlaethol", "The Hendregadredd Manuscript (NLW MS 6680B)", *_NLW,
          "The earliest witness of the works of the court poets; probably copied at Strata Florida, begun after 1282 by one main scribe, with nearly forty other hands adding to it into the mid fourteenth century; one poem possibly in the hand of Dafydd ap Gwilym.",
-         "Y dyst cynharaf i waith beirdd y llys; fe’i copïwyd yn Ystrad Fflur yn ôl pob tebyg, fe’i dechreuwyd ar ôl 1282 gan un prif gopïwr, a bron i ddeugain llaw arall yn ychwanegu ati hyd ganol y bedwaredd ganrif ar ddeg; un gerdd efallai yn llaw Dafydd ap Gwilym.",
+         "Y tyst cynharaf i waith beirdd y llys; fe’i copïwyd yn Ystrad Fflur yn ôl pob tebyg, fe’i dechreuwyd ar ôl 1282 gan un prif gopïwr, a bron i ddeugain llaw arall yn ychwanegu ati hyd ganol y bedwaredd ganrif ar ddeg; un gerdd efallai yn llaw Dafydd ap Gwilym.",
          url=_NLWX + "manuscripts/the-middle-ages/hendregadredd-manuscript"),
     _src("lt-nlw-nt", "National Library", "Y Llyfrgell Genedlaethol", "William Salesbury’s New Testament", *_NLW,
          "The 1563 Act; the Prayer Book (6 May 1567) and New Testament (7 October 1567), mostly Salesbury’s work, with parts by Richard Davies and Thomas Huet; Salesbury born at Llansannan, lived at Llanrwst; the first Welsh dictionary (1547) and Kynniver llith a ban (1551); he changed the spelling of Welsh words to make them more like Latin; his Testament was the basis of William Morgan’s Bible.",

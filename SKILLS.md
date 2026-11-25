@@ -219,3 +219,8 @@ Cards keep their coloured left strip (`border-left: 3-4px solid var(--c)`, the c
 ### A new home card (25 Nov 2026)
 Add its line to `MARQ` in `build.py` (English, Cymraeg, page, key; keep an even number), its picture strip to `STRIPS` in
 `tools/make_marquee_pictures.py` (a gallery picture and the part to keep), run that tool, and add `.mq-<key>` in `src/v6.css`.
+### Cysill round five, part two (25 November 2026)
+- Events added 15–22 Nov: 19,971 sentences, 29 fixes. More slips: `dau ragfur`, `dwy rigol`, `tri phaladr`, `tri phorth`, `pum ynys`, `degfed fuddugoliaeth`, `yr unig orseddau`, `y tyst`, `â phropiau`, `o ryolit`, `yn ddeddfwr`.
+
+### Cysill round five, part three (25 November 2026)
+- Battles added 15–22 Nov: 12,239 sentences, 21 fixes. Most flags are quoted Middle Welsh from the Brut (`y gwr`, `ar llu`), which stays as written. Slips: `yr oruchafiaeth`, `yr afael`, `y wasgfa`, `y wahanfa`, `y gulffordd`, `ysbail ddifesur`, `chwe ugain`, `gan lengoedd`, `ym mis Ionawr` (never `ym Ionawr`).

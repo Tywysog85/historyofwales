@@ -580,7 +580,7 @@ LONG["Another Grand Slam"] = dict(
         "|| Capten | Alun Wyn Jones",
         "|| Hyfforddwr | Warren Gatland",
         "## O 16–0 ar ei hôl hi ym Mharis",
-        "Dechreuodd yr ymgyrch ym Mharis ar 1 Chwefror, lle daeth Cymru’n ôl i ennill 24–19 wedi bod 16–0 ar ei hôl hi ar hanner amser, y dychweliad mwyaf yn eu hanes. Ar 23 Chwefror curasant Loegr 21–13 yng Nghaerdydd, deuddegfed buddugoliaeth yn olynol a dorrodd record a oedd yn fwy na chanrif oed.[[cite:g18-guardian-fra-wal19,g18-guardian-eng19]]",
+        "Dechreuodd yr ymgyrch ym Mharis ar 1 Chwefror, lle daeth Cymru’n ôl i ennill 24–19 wedi bod 16–0 ar ei hôl hi ar hanner amser, y dychweliad mwyaf yn eu hanes. Ar 23 Chwefror curasant Loegr 21–13 yng Nghaerdydd, deuddegfed fuddugoliaeth yn olynol a dorrodd record a oedd yn fwy na chanrif oed.[[cite:g18-guardian-fra-wal19,g18-guardian-eng19]]",
         "Yn erbyn Iwerddon, daliodd Hadleigh Parkes gic fach Gareth Anscombe am gais yn y munudau cyntaf un, ac roedd Cymru 16–0 ar y blaen ar hanner amser.[[cite:g17-bbc-wales-2019]]",
         "!! gatland",
         "## Recordiau",

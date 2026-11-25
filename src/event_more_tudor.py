@@ -424,7 +424,7 @@ ADD["Twm Siôn Cati"] = dict(en=[
     "## Ar y sgrin",
     "Ysgrifennodd yr hanesydd Lynn Hughes ei anturiaethau ar gyfer cyfres deledu’r BBC yn y 1970au, ac mae’n cofio ei nain yn adrodd straeon am Dwm, a drosglwyddwyd ar lafar.[[cite:g26-walesonline-twm]]",
     "## Yr ogof",
-    "Mae ei ogof ar ochr ogledd-orllewinol Bryn Dinas ger Ystrad-ffin. Fe’i cyrhaeddir drwy ddringo’n serth, gyda mynedfa gul rhwng dwy graig a thramwyfa fel simnai, a dywedir i Dwm guddio yno tra’n caru gweddw Ystrad-ffin.[[cite:lg-twmcave-coflein]] Islaw’r bryn mae Tywi’n cwrdd â Doethie mewn pwll dwfn, ymysg hen goed derw lle mae’r gwybedog brith a’r barcud coch yn byw.[[cite:lg-dinas-walk]]",
+    "Mae ei ogof ar ochr ogledd-orllewinol Bryn Dinas ger Ystrad-ffin. Fe’i cyrhaeddir drwy ddringo’n serth, gyda mynedfa gul rhwng dwy graig a thramwyfa fel simnai, a dywedir i Dwm guddio yno wrth garu gweddw Ystrad-ffin.[[cite:lg-twmcave-coflein]] Islaw’r bryn mae Tywi’n cwrdd â Doethie mewn pwll dwfn, ymysg hen goed derw lle mae’r gwybedog brith a’r barcud coch yn byw.[[cite:lg-dinas-walk]]",
     "## Tregaron",
     "Cafodd Tregaron siarter frenhinol i gynnal marchnad yn 1292, ac yno y casglai’r porthmyn eu gwartheg i’w gyrru dros Fynyddoedd Cambria i farchnadoedd Lloegr. Saif ei heglwys, ar dir uchel ger afon Brenig, wedi’i chysegru i Sant Caron.[[cite:g02-discover-tregaron]]",
 ])

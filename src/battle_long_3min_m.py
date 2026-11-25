@@ -137,7 +137,7 @@ LONG["boulogne1940"] = dict(
         f"Felly y gwelai pencadlys y corfflu Almaenig y Gwarchodlu y prynhawn hwnnw: roeddent yn ymladd yn ddygn am bob modfedd o dir i gadw’r harbwr pwysig, ac felly, yn ôl y dyddiadur ei hun, ‘dim ond yn araf’ y symudai ymosodiad yr 2il Adran Arfog.[[cite:{E}]]",
         "## Ymaith dros y môr, a’r safiad ar y morglawdd",
         f"Tua hanner awr wedi chwech y noson honno gorchmynnodd y Swyddfa Ryfel y frigâd adref. Gyda’r harbwr i gyd dan dân, aeth y llongau distryw Whitshed a Vimiera i mewn yn gyntaf, yna Wild Swan, Venomous a Venetia, gan danio’n syth at danciau a gynnau ychydig gannoedd o lathenni i ffwrdd tra dôi’r Gwarchodlu ar fwrdd. Yn olaf oll, tua 1.40 fore 24 Mai, daeth y Vimiera yn ôl am ail daith a chludo 1,400 o ddynion i Loegr.[[cite:{E}]]",
-        f"Roedd tua 300 o’r Gwarchodlu Cymreig yn dal ar y lan pan na allai rhagor o longau ddod. Dan yr Uwchgapten J. C. Windsor Lewis, daliodd gweddill ei gwmni, gyda dynion o gatrodau eraill a mintai o droedfilwyr Ffrengig, ben môr morglawdd yr harbwr am dri deg chwech awr arall, wedi’u hamgylchynu a than dân tanciau, magnelau a morterau. Dim ond pan oedd yn amlwg na allai’r un llong ddod i mewn, a’u bwyd a’u bwledi’n darfod, yr ildiasant.[[cite:{E},{BB}]]",
+        f"Roedd tua 300 o’r Gwarchodlu Cymreig yn dal ar y lan pan na allai rhagor o longau ddod. Dan yr Uwchgapten J. C. Windsor Lewis, daliodd gweddill ei gwmni, gyda dynion o gatrodau eraill a mintai o droedfilwyr Ffrengig, ben môr morglawdd yr harbwr am dri deg chwe awr arall, wedi’u hamgylchynu a than dân tanciau, magnelau a morterau. Dim ond pan oedd yn amlwg na allai’r un llong ddod i mewn, a’u bwyd a’u bwledi’n darfod, yr ildiasant.[[cite:{E},{BB}]]",
         f"Arafodd amddiffyn Boulogne a Calais ymdaith yr Almaen tua Dunkirk a helpu i gludo’r byddinoedd oddi yno.[[cite:{BB}]] Yng ngeiriau’r hanesydd swyddogol, daliwyd adran arfog yr Almaen yn Boulogne drwy waith milwyr Prydain a Ffrainc ynghyd.[[cite:{E}]] Bedair blynedd yn ddiweddarach roedd J. C. Windsor Lewis, yn is-gyrnol erbyn hynny, gyda’r Gwarchodlu Cymreig pan yrron nhw i mewn i Frwsel.[[cite:b3m-nation-brussels]]",
     ],
 )
@@ -259,7 +259,7 @@ CITES["b3m-kwm-maindy"] = dict(
           "friend John Hawkins who fell; a wireless operator recalls J. S. Williams, about 19, buried when a bunker collapsed on him.",
           "Bu’r Gatrawd Gymreig yng Nghorea o Fedi 1951 hyd Dachwedd 1952, gyda chwmni o’r Ffiwsilwyr Brenhinol Cymreig a phlatŵn o "
           "Gyffinwyr De Cymru, yn 29ain Brigâd Adran 1af y Gymanwlad; lladdwyd 32; mae arysgrif Rhyfel Corea ar gofeb Barics Maindy. Atgofion "
-          "y cyn-filwyr: ymunodd y Rhingyll (yr Uwchgapten wedyn) Tudor Price ym Ionawr 1952 gyferbyn â Bryn 169, clywodd am farw’r Brenin "
+          "y cyn-filwyr: ymunodd y Rhingyll (yr Uwchgapten wedyn) Tudor Price ym mis Ionawr 1952 gyferbyn â Bryn 169, clywodd am farw’r Brenin "
           "wedi patrôl 12 awr mewn eira dwfn ar 6 Chwefror 1952, mae’n disgrifio llinellau llonydd fel 1914–15, patrolau yn nhir neb, "
           "ymosodiad Cwmni B ar Fryn 270 o Fryn 355, trosglwyddo i’r Duke of Wellington’s a gwasanaeth ym mynwent ryfel y Gymanwlad yn Busan; "
           "hyfforddodd Emerest Moore yn Aberhonddu, hwyliodd ar yr Empire Windrush, ymunodd â’r Bataliwn 1af yng Ngorffennaf 1952 ac mae’n "
