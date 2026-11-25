@@ -5822,8 +5822,9 @@ AGES_HTML = "".join(
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
 MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Timeline", "Llinell Amser", "timeline.html", "start"),
         ("People", "Pobl", "people.html", "people"), ("Library", "Llyfrgell", "library.html", "books"),
-        ("Long Reads", "Erthyglau", "stories.html", "stories"), ("Castles", "Cestyll", "castles.html", "topics"),
-        ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"), ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"),
+        ("Long Reads", "Erthyglau", "stories.html", "stories"), ("Battles", "Brwydrau", "battles.html", "battles"),
+        ("Castles", "Cestyll", "castles.html", "topics"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
+        ("Towns and Villages", "Trefi a Phentrefi", "towns.html", "towns"), ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"),
         ("Learn Cymraeg", "Dysgu Cymraeg", "welsh.html", "family"), ("Play", "Chwarae", "play.html", "play")]  # Ifan's order (25 Nov 2026); each card is named after the page it opens (Ifan, 25 Nov 2026); was the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
