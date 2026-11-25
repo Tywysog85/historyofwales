@@ -185,3 +185,9 @@ A new Menu link shows on its section page by itself. Each Menu group starts with
 - Why the People page slipped through: its own phone rule in v6.css (`#people .chips`) still swiped after the Timeline and Search were fixed by ID. head.html now also has a catch-all: on phones `.chips` and any box holding `.chip`s wraps.
 - To sweep built pages: serve `_site` on port 8765, then `node tools/phone_rows_test.js pages.txt` (390 px wide; lists anything wider than its box). Include each section's index.html: a random sample of article pages missed every filter page.
 - Two-a-row chip with dates: chip `display: grid; grid-template-columns: auto 1fr auto`, dates `grid-column: 2; grid-row: 2`, count `grid-column: 3`.
+
+### Ten-minute top-ups for the most-searched pages (25 Nov 2026)
+Rank pages by Search Console impressions + 10×clicks (notes/searchconsole-latest.json; join each /cy/ page to its /en/ twin via hreflang, strip old github.io prefixes, follow `_redirects`), measure with `short_reads.words()`, top up those under 2,200 words.
+Files named `src/five_ten*.py` may add to a page an earlier five_ file already topped up (five.py appends them after). Brief: /mnt/project-files/google-pages/ten-topup-brief.md.
+Cite keys must be lower case (`ta10-…`): an upper-case key like `tA-` is not turned into a source mark and shows as raw `[[cite:…]]`.
+In-text pictures: a line `!! <gallery id>` (same in en and cy). Weak Google titles of the top 100: `T4` in src/seo_gsc.py.

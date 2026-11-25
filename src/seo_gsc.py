@@ -594,3 +594,21 @@ D3 = {
     "town-tonypandy.html": "The history of Tonypandy in the Rhondda: what its name means, the coal that built it, and the 1910 Cambrian Combine strike and riots.",
 }
 T.update(T3); D.update(D3)
+
+# Batch 4 (25 Nov 2026, thread "Make top 100 searched pages 10-minute reads"): the weakest English titles among the
+# 100 pages Google shows most (Search Console week to 23 Nov), so the name people type comes first, then why to click.
+T4 = {
+    "person-cerys-matthews.html": "Cerys Matthews: the Voice of Catatonia and ‘International Velvet’",
+    "person-phil-bennett.html": "Phil Bennett: Felinfoel’s Fly-Half and the Greatest Try",
+    "person-gwyn-thomas.html": "Gwyn Thomas (1913–1981): the Rhondda Novelist and Wit",
+    "person-ray-milland.html": "Ray Milland: the Neath Actor Who Won the Oscar in 1946",
+    "person-iolo-morganwg.html": "Iolo Morganwg: Founder of the Gorsedd of the Bards, 1792",
+    "town-overton-on-dee.html": "Overton-on-Dee: the Yews, One of the Seven Wonders of Wales",
+    "town-llanfair-caereinion.html": "Llanfair Caereinion History: the Welshpool Light Railway",
+    "text-llywelyn-fardd-cadfan.html": "Canu Cadfan: Llywelyn Fardd’s Poem to Saint Cadfan of Tywyn",
+    "place-menai.html": "Menai Bridge History: Telford’s Suspension Bridge of 1826",
+    "place-aberfan.html": "Aberfan Disaster, 21 October 1966: the Village Remembers",
+    "library-enwogion-cymru.html": "Enwogion Cymru (1852): 2,000 Famous Welsh Lives, in Full",
+    "era-kings.html": "The Age of Kings in Wales, 800–1100: Rhodri, Hywel, Gruffudd",
+}
+T.update(T4)

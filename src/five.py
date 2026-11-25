@@ -7,7 +7,8 @@ place (place id), town (town-<slug>), battle (battle id), book (book id), legend
 /kings/ pages), saints (region id) or trail (trail id): the page's name in its address for the last five. The text is
 added to the end of that page's write-up by its own loader (person_long, event_long, place_long, town_long,
 battle_long, book_rich, legend_rich, realm_rich, saints_rich, trail_rich); CITES are added in src/cites.py.
-One file per helper batch, so no two helpers ever edit the same file.
+One file per helper batch, so no two helpers ever edit the same file. A five_ten*.py file may add to a page an earlier
+file topped up (its lines go after the earlier ones).
 """
 import glob
 import importlib
@@ -20,6 +21,10 @@ KINDS = ("person", "event", "place", "town", "battle", "book", "legend", "realm"
 ADD, CITES = {}, {}
 for _m in MODS:
     for _k, _v in _m.ADD.items():
+        if _k in ADD and _m.__name__.startswith("five_ten") and len(_v["en"]) == len(_v["cy"]):
+            # the ten-minute files (top searched pages, 25 Nov 2026) carry on a page an earlier file topped up
+            ADD[_k] = dict(en=list(ADD[_k]["en"]) + list(_v["en"]), cy=list(ADD[_k]["cy"]) + list(_v["cy"]))
+            continue
         if _k in ADD:
             raise SystemExit(f"src/{_m.__name__}: '{_k}' is topped up twice")
         if ":" not in _k or _k.split(":", 1)[0] not in KINDS:

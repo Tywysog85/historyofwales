@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-25", "Twenty-five of the most-read pages, now ten-minute reads", "Pump ar hugain o’r tudalennau a ddarllenir fwyaf, yn ddeg munud bellach",
+     "The pages people find most on Google, each now a ten-minute read with new chapters, pictures and sources: Wales beat the All Blacks in 1953, Cardiff City’s Cup of 1927, Wales women at the Euros, the Urdd, Under Milk Wood, Gwyn Thomas, Ray Milland and the National Library; Y Gododdin and the Book of Aneirin, Gelert, the kings of Deheubarth, Owain Gwynedd the first prince, Harlech and Penrhyn; and Merthyr Tydfil, Cardigan, St Fagans, Holt, Llanrhaeadr-ym-Mochnant, Llanfihangel-yng-Ngwynfa, Llanfair Caereinion, Talley and Overton-on-Dee.",
+     "Y tudalennau y mae pobl yn eu canfod amlaf ar Google, pob un yn ddarlleniad deg munud bellach gyda phenodau, lluniau a ffynonellau newydd: Cymru’n curo’r Crysau Duon yn 1953, Cwpan Caerdydd yn 1927, merched Cymru yn yr Ewros, yr Urdd, Dan y Wenallt, Gwyn Thomas, Ray Milland a’r Llyfrgell Genedlaethol; Y Gododdin a Llyfr Aneirin, Gelert, brenhinoedd Deheubarth, Owain Gwynedd y tywysog cyntaf, Harlech a’r Penrhyn; a Merthyr Tudful, Aberteifi, Sain Ffagan, Holt, Llanrhaeadr-ym-Mochnant, Llanfihangel-yng-Ngwynfa, Llanfair Caereinion, Talyllychau ac Owrtyn.",
+     "town-merthyr-tydfil.html"),
     ("2026-11-25", "The place-name map of Wales: tap a town to see what its name means", "Map enwau lleoedd Cymru: tapiwch dref i weld ystyr ei henw",
      "A new map of the towns and villages of Wales: tap any of them to see what its Welsh name means, word by word, or pick a word such as Llan, Aber or Caer to light up every place that uses it. Underneath, a long read on how the Cymry named their land, from the llannau of the saints to the caerau of the Britons.",
      "Map newydd o drefi a phentrefi Cymru: tapiwch unrhyw un i weld ystyr ei enw Cymraeg, gair wrth air, neu dewiswch air fel Llan, Aber neu Caer i oleuo pob lle sy’n ei ddefnyddio. Oddi tano, erthygl hir ar sut yr enwodd y Cymry eu tir, o lannau’r seintiau i gaerau’r Brythoniaid.",
