@@ -200,7 +200,7 @@ html.menu-open { overflow: hidden }
 /* the Menu headings (Ifan, 21 Nov 2026; ten since 24 Nov 2026), each painted with one of the band pictures */
 .mq-people { --mq: url(mq/princes.webp) } .mq-places { --mq: url(mq/slate.webp) } .mq-books { --mq: url(mq/poets.webp) }
 .mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/dragons.webp?v=2) } .mq-media { --mq: url(mq/song.webp) }
-.mq-ages { --mq: url(mq/kings.webp) } .mq-start { --mq: url(mq/rebels.webp) } .mq-topics { --mq: url(mq/coal.webp) }
+.mq-ages { --mq: url(mq/kings.webp) } .mq-start { --mq: url(mq/rebels.webp) } .mq-topics { --mq: url(mq/castles.webp) }
 .mq-stories { --mq: url(mq/legends.webp) } .mq-in3d { --mq: url(mq/saints.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
