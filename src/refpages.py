@@ -925,3 +925,33 @@ def search_items():
     items.append(dict(k="page", t="Look it up: the reference desk", c="Chwilio’r hanes: y ddesg gyfeirio", u="reference.html", y=["Reference", "Cyfeirlyfr"],
                       b=["Every way to look up Welsh history on this site in one place.", "Pob ffordd o chwilio hanes Cymru ar y wefan hon mewn un lle."], e="kings"))
     return items
+
+
+# ---------- section pages: one for each Menu heading that had none (Ifan, 25 Nov 2026) ----------
+# Each home card opens a page whose big title is the section's name, listing every page under that heading in the Menu.
+SECTION_PAGES = {   # Menu heading (English) -> (page, era colour, picture taken from this page)
+    "Topics": ("explore-topics.html", "medieval", "castles.html"),
+    "Stories and Legends": ("explore-stories.html", "saints", "legends.html"),
+    "Places and Maps": ("explore-places.html", "roman", "map.html"),
+    "In 3D and Pictures": ("explore-3d.html", "glyndwr", "courts.html"),
+    "Books and Sources": ("explore-books.html", "tudor", "library.html"),
+    "Language and Learning": ("explore-learning.html", "today", "welsh.html"),
+}
+
+
+def section_pages(have):
+    out = {}
+    for en, cy, links in g["NAV_GROUPS"]:
+        if en not in SECTION_PAGES:
+            continue
+        name, era, _ = SECTION_PAGES[en]
+        era = era if era in g["COL"] else "kings"
+        cards = "".join(f'<a href="{x[0]}" style="--c:{g["COL"][era]}"><span class="n">{bi(en, cy)}</span><b>{bi(x[1], x[2])}</b></a>'
+                        for x in links if x[0] != name and exists(x[0], have))
+        main = (g["hero"](era, f'<a href="index.html">{g["SITE"]}</a>', "book", "Section", "Adran", en, cy,
+                          f"Every page under {en} on this site, in one place. Pick one to begin.",
+                          f"Pob tudalen o dan {cy} ar y wefan hon, mewn un lle. Dewiswch un i ddechrau.")
+                + g["section"](f'<div class="ref-desk">{cards}</div>', top=True))
+        out[name] = g["page"](name, f"{en} · History of Wales", f"Every page on {en.lower()} in Welsh history, in one place.",
+                              main, era=era, og_type="website", ld=ld_article(en, f"Every page on {en.lower()} in Welsh history"), active=name, track=f"page:{name[:-5]}")
+    return out

@@ -169,6 +169,11 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 The home page's section cards (and the words band) come from `MARQ` in `build.py`; the Menu's headings come from `NAV_GROUPS`.
 Keep both in the same order: move the tuple in each list, then build. The list must stay an even length (dragon/daffodil rule).
 
+### Section pages for the home cards (25 Nov 2026)
+Each home card (`MARQ` in `build.py`) opens a page titled with its section's name. Six are made by `section_pages()` in
+`src/refpages.py` from the Menu's `NAV_GROUPS` (`SECTION_PAGES` maps heading to page, colour and picture), at /en/explore-topics etc.
+A new Menu link shows on its section page by itself. Each Menu group starts with an "Overview" link to its section page.
+
 ### Phones: no sideways chip rows, checked by the build (25 Nov 2026)
 - `src/phone_rows.py` (run at the top of build.py) reads every stylesheet and CSS string in src/ and build.py, walking the braces once (a regex over the big data files hung for minutes), and stops on a chip/filter/tab/-row selector with `nowrap`, `overflow-x: auto` or `scroll-snap-type: x`. A real exception puts `/* sideways-ok */` in the rule.
 - Why the People page slipped through: its own phone rule in v6.css (`#people .chips`) still swiped after the Timeline and Search were fixed by ID. head.html now also has a catch-all: on phones `.chips` and any box holding `.chip`s wraps.
