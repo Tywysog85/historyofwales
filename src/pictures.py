@@ -296,6 +296,7 @@ PAGE = {
     "court-aber.html": "g:person-siwan",
     "court-dolwyddelan.html": "g:cast-dolwyddelan",
     "court-dinefwr.html": "g:place-dinefwr",
+    "court-dinefwr-tour.html": "g:place-dinefwr",  # the older Dinefwr tour, kept beside Ifan's own model
     "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)

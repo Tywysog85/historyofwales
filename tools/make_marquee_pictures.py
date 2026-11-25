@@ -20,6 +20,8 @@ W, H = 512, 160
 
 STRIPS = {
     "castles": ("gallery/place-caernarfon.webp", (0.0, 0.12, 1.0, 0.55)),
+    "battles": ("gallery/person-owain-glyndwr.webp", (0.04, 0.14, 0.96, 0.42)),   # Glyndŵr on his warhorse at Corwen (home card, 25 Nov 2026)
+    "towns": ("gallery/buil-tenby.webp", (0.0, 0.04, 1.0, 0.42)),   # Tenby harbour and the old town
     "kings": ("gallery/trea-laws-hywel.webp", (0.22, 0.22, 0.95, 0.52)),
     "poets": ("gallery/trea-black-book.webp", (0.08, 0.10, 0.92, 0.48)),
     "saints": ("gallery/person-dewi-sant.webp", (0.12, 0.24, 0.88, 0.50)),
