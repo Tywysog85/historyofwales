@@ -16,10 +16,12 @@ const ids=[...new Set(await p.$$eval('button[data-view]',bs=>bs.map(b=>b.dataset
 const go=async id=>{await p.evaluate(i=>document.querySelector(`button[data-view="${i}"]`).click(),id);await p.waitForFunction(()=>!window.__h.A,null,{timeout:300000});await p.waitForTimeout(200);};
 const res={};
 for(const to of ids){ res[to]=new Set();
-  for(const from of ids){ if(from===to)continue; await go(from); await go(to); res[to].add(await st()); }
+  // FROMS=k: start from only k other stops (big models like Sycharth are slow on software 3D)
+  const froms=ids.filter(x=>x!==to);for(const from of (process.env.FROMS?froms.sort(()=>Math.random()-.5).slice(0,+process.env.FROMS):froms)){ await go(from); await go(to); res[to].add(await st()); }
   // random wander then go
   await p.evaluate(()=>{const{t,n}=window.__h;n.target.set(20,50,10);t.position.set(150,90,160);n.update();});
   await go(to); res[to].add(await st());
+  if(process.env.FROMS) console.log(to, res[to].size===1?'SAME':'DIFF', [...res[to]].join(' || '));
 }
 console.log(JSON.stringify(vp)); for(const k in res) console.log(k, res[k].size===1?'SAME':'DIFF', [...res[k]].join(' || '));
 await p.close();}
