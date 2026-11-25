@@ -19,6 +19,8 @@ import short_reads as SHORT  # noqa: E402
 import titlecheck as TCHK  # noqa: E402
 import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page, never sideways: src/phone_rows.py)
 PROWS.check(ROOT)  # stops at once, before the long build
+import card_borders as CBORD  # noqa: E402
+CBORD.check(ROOT)  # every card has the same thin border all round, no thick left edge (src/card_borders.py)
 import long as L  # noqa: E402
 import towns as TW  # noqa: E402
 import photos as PH  # noqa: E402
@@ -4674,7 +4676,7 @@ FT_CSS = """
 .ft-kids.one > li::after { display: none }
 .ft-card { position: relative; max-width: 36rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: .65rem .9rem .7rem; cursor: pointer;
   transition: opacity .3s, border-color .3s, box-shadow .3s; scroll-margin-top: 6rem }
-.ft-card.crown { border-left: 3px solid var(--c) }
+.ft-card.crown { border-color: var(--edge) }
 .ft-card.gap { background: transparent; border-style: dashed }
 .ft-card.gap .ft-nm { font-style: italic; color: var(--muted) }
 .ft-d { display: block; font: 500 .75rem var(--f-mono); letter-spacing: .05em; color: var(--muted) }
@@ -5067,7 +5069,7 @@ a.chip.ll { cursor: pointer } a.chip.ll:hover { border-color: var(--c) }
 .sm-side { display: grid; gap: 1.2rem }
 .sm-pick { display: grid; gap: .4rem; font: 500 .8rem var(--f-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .08em }
 .sm-pick select { font: 500 1rem var(--f-body); color: var(--ink); background: var(--slate); border: 1px solid var(--line); border-radius: 12px; padding: .7rem .9rem; text-transform: none; letter-spacing: 0; width: 100% }
-.sm-card { background: var(--slate); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--e-saints)); border-radius: 0 16px 16px 0; padding: 1.1rem 1.3rem; min-height: 6rem; display: grid; gap: .5rem; align-content: start }
+.sm-card { background: var(--slate); border: 1px solid var(--edge); border-radius: 16px; padding: 1.1rem 1.3rem; min-height: 6rem; display: grid; gap: .5rem; align-content: start }
 .sm-card h3 { font-family: var(--f-display); font-weight: 400; font-size: 1.7rem; line-height: 1.1 }
 .sm-card .en { color: var(--muted); font-size: .9rem }
 .sm-card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem }
@@ -5082,7 +5084,7 @@ a.chip.ll { cursor: pointer } a.chip.ll:hover { border-color: var(--c) }
 .ll-dec { display: grid; gap: .6rem; margin-top: 1rem }
 .ll-dec > label { font: 500 .8rem var(--f-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .08em }
 .ll-out:empty { display: none }
-.ll-out { background: var(--slate); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; padding: 1.1rem 1.3rem; display: grid; gap: .4rem; animation: up .4s var(--ease) both }
+.ll-out { background: var(--slate); border: 1px solid var(--edge); border-radius: 16px; padding: 1.1rem 1.3rem; display: grid; gap: .4rem; animation: up .4s var(--ease) both }
 .ll-out .eq { font: 400 clamp(1.5rem, 4vw, 2.2rem)/1.15 var(--f-display) } .ll-out .eq em { color: var(--c); font-style: normal }
 .today-card { margin-top: 2rem; display: grid; gap: .4rem; background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--e-saints) 22%, transparent), transparent 60%), var(--slate); border: 1px solid color-mix(in srgb, var(--e-saints) 40%, var(--line)); border-radius: 18px; padding: 1.3rem 1.5rem }
 .today-card .eyebrow { color: var(--e-saints) }
@@ -5817,10 +5819,10 @@ AGES_HTML = "".join(
 # Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the headings of the Menu (ten since 24 Nov 2026), each painted with one of the pictures;
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
 MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Timeline", "Llinell Amser", "timeline.html", "start"),
-        ("People", "Pobl", "people.html", "people"), ("Topics", "Pynciau", "explore-topics.html", "topics"),
-        ("Stories and Legends", "Straeon a Chwedlau", "explore-stories.html", "stories"), ("Places and Maps", "Lleoedd a Mapiau", "explore-places.html", "places"),
-        ("Books and Sources", "Llyfrau a Ffynonellau", "explore-books.html", "books"), ("Language and Learning", "Iaith a Dysgu", "explore-learning.html", "family"),
-        ("In 3D and Pictures", "Mewn 3D a Lluniau", "explore-3d.html", "in3d"), ("Play", "Chwarae", "play.html", "play")]  # the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
+        ("People", "Pobl", "people.html", "people"), ("Castles", "Cestyll", "castles.html", "topics"),
+        ("Long Reads", "Erthyglau", "stories.html", "stories"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
+        ("Library", "Llyfrgell", "library.html", "books"), ("Learn Cymraeg", "Dysgu Cymraeg", "welsh.html", "family"),
+        ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"), ("Play", "Chwarae", "play.html", "play")]  # each card is named after the page it opens (Ifan, 25 Nov 2026); was the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'

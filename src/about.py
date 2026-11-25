@@ -94,7 +94,7 @@ CSS = """
 .about-facts span { font-size: .85rem; color: var(--muted) }
 .about-how { margin: 1.2rem 0 0; padding-left: 1.2rem }
 .about-how li { margin: .55rem 0 }
-.fix-box { background: var(--slate); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: 14px; padding: 1.3rem 1.4rem; margin-top: 1.4rem }
+.fix-box { background: var(--slate); border: 1px solid var(--edge); border-radius: 14px; padding: 1.3rem 1.4rem; margin-top: 1.4rem }
 .fix-box ol { margin: .6rem 0 0; padding-left: 1.2rem } .fix-box li { margin: .35rem 0 }
 .fix-box .btn { margin-top: 1rem }
 .fix-log { list-style: none; padding: 0; margin: 1rem 0 0 } .fix-log li { padding: .7rem 0; border-top: 1px solid var(--line) }

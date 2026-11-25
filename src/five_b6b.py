@@ -410,7 +410,7 @@ ADD["event:Grand Slam 2008"] = dict(
         "Iwerddon yng Nghaerdydd gyda chais cynnar gan Hadleigh Parkes a throsiad a chwe chic gosb gan Gareth "
         "Anscombe, mewn rhediad o bedair buddugoliaeth brawf ar ddeg a dorrodd bob record.[[cite:g18-bbc-slam19]]",
         "Roedd y cyfan wedi dechrau ar ddiwrnod ym mis Mawrth 2008, gyda thîm a adeiladwyd ar dri ar ddeg o Weilch, "
-        "amddiffyn newydd a chapten a ddywedodd yn syml iddynt amddiffyn yn wych. Daeth degfed Camp Lawn Cymru union "
+        "amddiffyn newydd a chapten a ddywedodd yn syml iddynt amddiffyn yn wych. Daeth degfed Gamp Lawn Cymru union "
         "gan mlynedd ar ôl y gyntaf.[[cite:tx-08-mg,f6b-wru-slams]]",
     ],
 )

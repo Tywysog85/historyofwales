@@ -595,9 +595,26 @@ D3 = {
 }
 T.update(T3); D.update(D3)
 
-
-# Batch 4 (25 Nov 2026): searched pages brought up to five minutes, each with a title people want to click.
+# Batch 4 (25 Nov 2026, thread "Make top 100 searched pages 10-minute reads"): the weakest English titles among the
+# 100 pages Google shows most (Search Console week to 23 Nov), so the name people type comes first, then why to click.
 T4 = {
+    "person-cerys-matthews.html": "Cerys Matthews: the Voice of Catatonia and ‘International Velvet’",
+    "person-phil-bennett.html": "Phil Bennett: Felinfoel’s Fly-Half and the Greatest Try",
+    "person-gwyn-thomas.html": "Gwyn Thomas (1913–1981): the Rhondda Novelist and Wit",
+    "person-ray-milland.html": "Ray Milland: the Neath Actor Who Won the Oscar in 1946",
+    "person-iolo-morganwg.html": "Iolo Morganwg: Founder of the Gorsedd of the Bards, 1792",
+    "town-overton-on-dee.html": "Overton-on-Dee: the Yews, One of the Seven Wonders of Wales",
+    "town-llanfair-caereinion.html": "Llanfair Caereinion History: the Welshpool Light Railway",
+    "text-llywelyn-fardd-cadfan.html": "Canu Cadfan: Llywelyn Fardd’s Poem to Saint Cadfan of Tywyn",
+    "place-menai.html": "Menai Bridge History: Telford’s Suspension Bridge of 1826",
+    "place-aberfan.html": "Aberfan Disaster, 21 October 1966: the Village Remembers",
+    "library-enwogion-cymru.html": "Enwogion Cymru (1852): 2,000 Famous Welsh Lives, in Full",
+    "era-kings.html": "The Age of Kings in Wales, 800–1100: Rhodri, Hywel, Gruffudd",
+}
+T.update(T4)
+
+# Batch 5 (25 Nov 2026): searched pages brought up to five minutes, each with a title people want to click.
+T5 = {
     "text-annales-glyndwr.html": "Annals of Owain Glyndŵr: The Rising Told by the Cymry",
     "text-sages.html": "The Seven Sages of Rome in Cymraeg: A Priest’s Retelling",
     "text-dares.html": "Ystorya Dared: The Fall of Troy in Medieval Wales",
@@ -660,7 +677,7 @@ T4 = {
     "event-gruffudd-ap-cynan-rebuilds-gwynedd.html": "Gruffudd ap Cynan: White Churches and a Stronger Gwynedd",
     "event-gwynfor-and-s4c.html": "Gwynfor Evans and S4C: the Fast That Won a Welsh Channel",
 }
-D4 = {
+D5 = {
     "text-annales-glyndwr.html": "Year by year from Hyddgant to 1415, when the seers said Owain never died. The Welsh-side chronicle, with the man who copied it.",
     "text-sages.html": "Fourteen stories to save a prince, put into Cymraeg by Llewelyn Offeiriad about 1400, with a witch from Culhwch ac Olwen.",
     "text-dares.html": "The ‘eyewitness’ history of Troy that opened Welsh histories, copied by Gutun Owain at Basingwerk. Read it with notes.",
@@ -723,4 +740,4 @@ D4 = {
     "event-gruffudd-ap-cynan-rebuilds-gwynedd.html": "After years of exile, Gruffudd ap Cynan made Gwynedd glitter with limewashed churches like stars, and his sons spread its rule to Meirionnydd.",
     "event-gwynfor-and-s4c.html": "Gwynfor Evans’s pledge to fast to death won the Welsh channel. S4C opened on 1 November 1982, with SuperTed on its very first night.",
 }
-T.update(T4); D.update(D4)
+T.update(T5); D.update(D5)

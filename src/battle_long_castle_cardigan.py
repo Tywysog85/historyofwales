@@ -464,7 +464,7 @@ LONG["cardigan1165"] = dict(
         "yn ysgrifennu i’r Cymry ddod ynghyd mewn undeb a chynghrair clòs na all hanes cynharach Cymru prin ddangos ei fath, ac Owain "
         "Gwynedd yn arweinydd iddynt.[[cite:b3f-lloyd-1165]]",
         "Mae’r Brut yn eu henwi i gyd. Yn erbyn y brenin daeth Owain Gwynedd a Chadwaladr â holl Wynedd, yr Arglwydd Rhys â holl Ddeheudir "
-        "Cymru, a thywysogion Powys a’r wlad rhwng Gwy a Hafren, ac yn unol a di-ofn daethant i Edeirnion a gwersyllu yng Nghorwen.[[cite:b3f-brut-1165]]",
+        "Cymru, a thywysogion Powys a’r wlad rhwng Gwy a Hafren, ac yn unol ac yn ddi-ofn daethant i Edeirnion a gwersyllu yng Nghorwen.[[cite:b3f-brut-1165]]",
         "Ni chyrhaeddodd y brenin hwy erioed. Ymladdodd ychydig o Gymry dethol â’i wŷr yng nghoedwigoedd dyffryn Ceiriog, ac ar "
         "rostiroedd moel y Berwyn daeth y storm a’r glaw a phallodd ei fwyd. Aeth yn ôl i Loegr, a barn Lloyd yw iddo, o hynny ymlaen, "
         "roi’r gorau i’r syniad o goncro Cymru. I Owain Gwynedd dyma uchafbwynt ei yrfa.[[cite:b3f-brut-1165,b3f-lloyd-1165]]",

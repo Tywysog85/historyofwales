@@ -147,7 +147,7 @@ LONG["The Lord Rhys"] = dict(
         "## Yr ŵyl yn Aberteifi, 1176",
         "Adeg y Nadolig 1176 cynhaliodd Rhys ŵyl fawr yn ei gastell newydd yn Aberteifi. Mae’r Brut yn ei disgrifio:[[cite:g07-brut-1176,g07-bbc-1176]]",
         "> Cynhaliodd yr arglwydd Rhys ŵyl arbennig yng nghastell Aberteifi, a gosododd ddau fath o ymryson: un rhwng y beirdd a’r prydyddion, a’r llall rhwng telynorion, crythorion, pibyddion a cherddorion o bob math; a gosododd ddwy gadair i’r buddugwyr. | Brut y Tywysogion, y flwyddyn 1176 (cyfieithiad)",
-        "Cyhoeddwyd hi flwyddyn ymlaen llaw, drwy Gymru a Lloegr a Phrydyn ac Iwerddon a llawer gwlad arall. Gwŷr Gwynedd a enillodd gadair y prydyddiaeth, ac aeth cadair y gerdd dant i ŵr ieuanc o lys Rhys ei hun, mab Cibon y crythor.[[cite:g07-brut-1176,g04-bj-1171]]",
+        "Cyhoeddwyd hi flwyddyn ymlaen llaw, drwy Gymru a Lloegr a Phrydyn ac Iwerddon a llawer gwlad arall. Gwŷr Gwynedd a enillodd gadair y brydyddiaeth, ac aeth cadair y gerdd dant i ŵr ieuanc o lys Rhys ei hun, mab Cibon y crythor.[[cite:g07-brut-1176,g04-bj-1171]]",
         "Fe’i cofir fel yr eisteddfod gyntaf. Daeth y gair ei hun i ddefnydd cyffredin yn y bymthegfed ganrif yn unig, ond mae’r ddwy gadair ac ymrysonau’r beirdd a’r cerddorion yno o’r dechrau.[[cite:g07-bbc-1176]]",
         "## Abatai’r Cymry",
         "Roedd Rhys yn gyfaill mawr i’r eglwys. Cafodd Hendy-gwyn ei nawdd, Ystrad Fflur oedd bron yn greadigaeth iddo, a Thalyllychau oedd ei sefydliad ef ei hun.[[cite:g07-dwb-rhys]]",
