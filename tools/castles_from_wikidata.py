@@ -150,6 +150,14 @@ for line in open(os.path.join(cache, "castle.tsv"), encoding="utf-8"):
     kind = next((v for t, v in KIND if t in types), "")
     out.append(dict(q=q, en=en or cy, cy=cy or en, lat=round(lat, 5), lon=round(lon, 5), la=la, kind=kind,
                     y=(f[3][:4] if len(f) > 3 and f[3][:1] in "012" else ""), sl=sl, wp="Welsh princes' castles" in types))
+# Welsh names given by hand (25 Nov 2026: about 200 sites had only an English name) are kept when the list is made again
+try:
+    _old = {r["q"]: r["cy"] for r in json.load(open(os.path.join(ROOT, "src", "castles_data.json"), encoding="utf-8")) if r["cy"] != r["en"]}
+except (OSError, ValueError):
+    _old = {}
+for r in out:
+    if r["cy"] == r["en"] and r["q"] in _old:
+        r["cy"] = _old[r["q"]]
 out.sort(key=lambda r: (-r["sl"], r["en"]))
 json.dump(out, open(os.path.join(ROOT, "src", "castles_data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(len(out), "castle sites")
