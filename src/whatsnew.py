@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-25", "Forty-five more pages made fuller", "Pedwar deg pump yn rhagor o dudalennau yn llawnach",
+     "Five-minute reads or more, in English and Welsh: Tanni Grey-Thompson, Augustus John, Richard Wilson, Mary Hopkin, Martin Evans, Henry Morgan, Elizabeth Phillips Hughes, Twm Siôn Cati, Daniel James (Gwyrosydd) and the saints Ilar, Mor, Dona and Gwytherin; the saints of Brycheiniog; the Tylwyth Teg; the Gresford disaster; and towns and villages from Bangor, Ebbw Vale, Rhymney, Treorchy and Six Bells to Llanfairpwllgwyngyll, Aberffraw, Llanrwst, Usk, Llantwit Major, Presteigne and Llansteffan.",
+     "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Tanni Grey-Thompson, Augustus John, Richard Wilson, Mary Hopkin, Martin Evans, Harri Morgan, Elizabeth Phillips Hughes, Twm Siôn Cati, Daniel James (Gwyrosydd) a’r seintiau Ilar, Mor, Dona a Gwytherin; seintiau Brycheiniog; y Tylwyth Teg; trychineb Gresffordd; a threfi a phentrefi o Fangor, Glynebwy, Rhymni, Treorci a Six Bells i Lanfairpwllgwyngyll, Aberffro, Llanrwst, Brynbuga, Llanilltud Fawr, Llanandras a Llansteffan.",
+     "person-tanni-grey-thompson.html"),
     ("2026-11-25", "The place-name map of Wales: tap a town to see what its name means", "Map enwau lleoedd Cymru: tapiwch dref i weld ystyr ei henw",
      "A new map of the towns and villages of Wales: tap any of them to see what its Welsh name means, word by word, or pick a word such as Llan, Aber or Caer to light up every place that uses it. Underneath, a long read on how the Cymry named their land, from the llannau of the saints to the caerau of the Britons.",
      "Map newydd o drefi a phentrefi Cymru: tapiwch unrhyw un i weld ystyr ei enw Cymraeg, gair wrth air, neu dewiswch air fel Llan, Aber neu Caer i oleuo pob lle sy’n ei ddefnyddio. Oddi tano, erthygl hir ar sut yr enwodd y Cymry eu tir, o lannau’r seintiau i gaerau’r Brythoniaid.",
