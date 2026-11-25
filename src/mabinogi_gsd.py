@@ -1,0 +1,19 @@
+"""More for the guide pages of the Mabinogion (Ifan, 23 and 25 November 2026: every page people search for at least a
+5-minute read). MORE[id] = dict(en, cy), prose lines ("## " heading, paragraphs with [[cite:...]] marks) added to the
+end of that page's pEn/pCy in src/mabinogi_tales3.py. Peredur is one of the three romances. Sources already on the site."""
+
+MORE = {}
+
+MORE["peredur"] = dict(en=[
+    "## Peredur of the Old North",
+    "The hero’s name reaches back to the real kings of the North. The Welsh annals record that in 573 the battle of Arfderydd was fought between the sons of Eliffer and Gwenddolau son of Ceidio, in which Gwenddolau fell, and that in 580 ‘Gwrgi and Peredur, sons of Eliffer, died’.[[cite:b3a-ac-arfderydd,r3a-ac]] The old genealogies trace Eliffer of the Great Warband back to Coel Hen, and the Descent of the Men of the North names Gwrgi and Peredur among the great lines of the Britons of the North.[[cite:r3a-wcd-eliffer,ho-bonedd]]",
+    "The triads remember the family well. One says that Eliffer’s wife Efrddyl bore Gwrgi, Peredur and their sister Arddun at one birth, one of the Three Fair Womb-Burdens of the Island of Britain; another, that the brothers’ horse Corvan carried them to see the battle-fog of Gwenddolau’s host at Arfderydd. The Black Book of Carmarthen speaks of ‘the seven sons of Eliffer, seven men when put to the test’.[[cite:r3a-wcd-eliffer]] It is hard not to hear an echo of them at the opening of the romance, where Efrog, an earl in the North, has seven sons, and only the youngest, Peredur, is left.",
+    "## The Book That Kept Peredur",
+    "Peredur comes down to us in the White Book of Rhydderch, written in the middle of the fourteenth century by five scribes, probably at Strata Florida, for Rhydderch ab Ieuan Llwyd of Glyn Aeron near Llangeitho, a lawman descended from the royal line of Ceredigion and from the Lord Rhys.[[cite:nlw-white,g11-dwb-rhydderch]] The White Book holds the earliest complete texts of the Mabinogi and of all but one of the works now gathered with it in the Mabinogion, and it is kept today in two parts in the National Library of Wales, as Peniarth MS 4 and Peniarth MS 5.[[cite:g11-dwb-rhydderch]]",
+], cy=[
+    "## Peredur yr Hen Ogledd",
+    "Mae enw’r arwr yn cyrraedd yn ôl at frenhinoedd go iawn y Gogledd. Mae Annales Cambriae yn cofnodi i frwydr Arfderydd gael ei hymladd yn 573 rhwng meibion Eliffer a Gwenddolau fab Ceidio, lle syrthiodd Gwenddolau, ac i Wrgi a Pheredur, meibion Eliffer, farw yn 580.[[cite:b3a-ac-arfderydd,r3a-ac]] Mae’r hen achau yn olrhain Eliffer Gosgorddfawr yn ôl at Goel Hen, ac mae Bonedd Gwŷr y Gogledd yn enwi Gwrgi a Pheredur ymhlith llinachau mawr Brythoniaid y Gogledd.[[cite:r3a-wcd-eliffer,ho-bonedd]]",
+    "Mae’r trioedd yn cofio’r teulu’n dda. Dywed un i Efrddyl, gwraig Eliffer, eni Gwrgi, Peredur a’u chwaer Arddun ar yr un enedigaeth, un o Dri Gwyndorllwyth Ynys Prydain; a dywed un arall i Gorfan, march y brodyr, eu cario i weld mwg brwydr llu Gwenddolau yn Arfderydd. Mae Llyfr Du Caerfyrddin yn sôn am saith mab Eliffer, saith gŵr pan roddid hwy ar brawf.[[cite:r3a-wcd-eliffer]] Mae’n anodd peidio â chlywed adlais ohonynt ar ddechrau’r rhamant, lle mae gan Efrog, iarll yn y Gogledd, saith mab, a dim ond yr ieuengaf, Peredur, sydd ar ôl.",
+    "## Y llyfr a gadwodd Peredur",
+    "Daw Peredur atom yn Llyfr Gwyn Rhydderch, a ysgrifennwyd yng nghanol y bedwaredd ganrif ar ddeg gan bum copïydd, yn Ystrad Fflur mae’n debyg, i Rydderch ab Ieuan Llwyd o Lyn Aeron ger Llangeitho, cyfreithiwr o linach frenhinol Ceredigion ac o dras yr Arglwydd Rhys.[[cite:nlw-white,g11-dwb-rhydderch]] Mae’r Llyfr Gwyn yn cadw testunau cyflawn cynharaf y Mabinogi a phob un ond un o’r gweithiau a gesglir gyda hi yn y Mabinogion, ac fe’i cedwir heddiw mewn dwy ran yn Llyfrgell Genedlaethol Cymru, yn Llawysgrif Peniarth 4 a Llawysgrif Peniarth 5.[[cite:g11-dwb-rhydderch]]",
+])

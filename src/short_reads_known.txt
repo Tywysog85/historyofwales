@@ -1,11 +1,9 @@
 # Pages already under a five-minute read on 23 November 2026 (src/short_reads.py). Only a warning
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
-ages/ancient
 battles/aber-tywi
 battles/aberafan-castle-stormed
 battles/aberconwy
 battles/aberffraw-laid-waste
-battles/abergwili
 battles/aberllech
 battles/abermenai-the-dublin-fleet-driven-out
 battles/agricola-and-mon
@@ -235,7 +233,6 @@ books/lewys-glyn-cothi
 books/llandeilo
 books/llanstephan-1
 books/martianus
-books/myddfai
 books/myvyrian
 books/peniarth
 books/peniarth-17
@@ -315,7 +312,6 @@ events/gwynfor-evans-elected
 events/hafod
 events/half-and-half
 events/harlech-and-aberystwyth
-events/henry-ii-turned-back
 events/henry-morgan-at-panama
 events/hywel-dda-dies
 events/hywel-goes-to-rome
@@ -325,12 +321,10 @@ events/its-not-unusual
 events/john-evans-reaches-the-mandan
 events/julius-and-aaron
 events/justice-of-south-wales
-events/keir-hardie-for-merthyr
 events/king-lleurwg-sends-to-rome
 events/law-making-powers
 events/lhuyd-shows-welsh-has-sister-tongues
 events/little-wonder
-events/liverpool-says-sorry
 events/llanelwy
 events/llangrannog
 events/llanwddyn-drowned-for-liverpool
@@ -344,14 +338,11 @@ events/mac-strikes-at-tryweryn
 events/macsen-wledig
 events/madog-sails-west
 events/madogs-voyage-in-print
-events/maelgwn-and-the-yellow-plague
 events/mail-order-is-born
 events/mametz-wood
 events/maredudd-ab-owain
 events/maredudd-ransoms-his-people
-events/mary-joness-walk
 events/melangell-at-pennant
-events/merfyn-frych
 events/mon-is-saved-by-boudica
 events/morgan-hen
 events/myfanwy
@@ -365,16 +356,12 @@ events/owain-sweeps-the-south
 events/owain-tudur-and-the-queen
 events/pantycelyns-first-hymns
 events/patrick-taken-by-irish-raiders
-events/pelagius
 events/penrhyn-quarry-opens-at-caebraichycafn
 events/plaid-cymru-founded
-events/plaid-cymru-leads-wales
-events/pontcysyllte-opens
 events/poyer-is-shot
 events/radio-across-the-sea
 events/radio-cymru
 events/rebecca-rides
-events/revenge-for-rhodri
 events/rhodri-ap-merfyn
 events/rhodri-gains-powys
 events/rhodri-gains-seisyllwg
@@ -387,7 +374,6 @@ events/richard-price-and-liberty
 events/robert-owen-at-new-lanark
 events/roman-gold-at-dolaucothi
 events/rome-attacks-ynys-mon
-events/rome-lets-go
 events/rome-meets-the-deceangli
 events/s4c-goes-on-air
 events/saint-dyfrig
@@ -402,20 +388,15 @@ events/sunday-closing-act
 events/taliesin-sings-for-urien
 events/teilo-of-llandeilo
 events/tertullian-britons-subject-to-christ
-events/tewdrig-at-tintern
 events/that-try
 events/the-1868-election
-events/the-aberfan-tribunal-reports
 events/the-alleluia-victory
-events/the-ambush-at-coed-eulo
 events/the-amphitheatre-at-caerleon
 events/the-annals-of-wales
-events/the-axe-factory-at-graig-lwyd
 events/the-banc-tynddol-sun-disc
 events/the-battle-of-arfderydd
 events/the-beadmakers-of-nab-head
 events/the-bishops-of-the-britons-stand-firm
-events/the-bishops-palace-at-st-davids
 events/the-black-book-of-carmarthen
 events/the-black-chair
 events/the-book-of-iorwerth
@@ -428,10 +409,8 @@ events/the-coal-exchange-opens
 events/the-corwen-eisteddfod
 events/the-council-at-ludlow-falls-silent
 events/the-council-of-the-silures
-events/the-court-of-great-sessions
 events/the-curriculum-for-wales
 events/the-cymmrodorion
-events/the-deisi-in-dyfed
 events/the-druids-of-mon
 events/the-elan-valley-water-opens
 events/the-elegy-for-llywelyn
@@ -439,7 +418,6 @@ events/the-empire-games-in-cardiff
 events/the-evacuees-arrive
 events/the-faith-of-christ-reaches-britain
 events/the-fed
-events/the-ffestiniog-railway-carries-passengers
 events/the-ffestiniog-railway-opens
 events/the-first-chapel-at-llanfaches
 events/the-first-farmers
@@ -450,20 +428,17 @@ events/the-first-map-of-wales
 events/the-first-million-pound-cheque
 events/the-first-old-age-pensions
 events/the-first-welsh-book
-events/the-first-welsh-dictionary
 events/the-first-welsh-earl
 events/the-fort-of-segontium
 events/the-free-wales-army-at-llyn-celyn
 events/the-free-wales-army-trial-ends
 events/the-french-land
-events/the-future-generations-act
 events/the-glamorganshire-canal-opens
 events/the-golden-era-begins
 events/the-government-of-wales-act
 events/the-great-copper-smoke-trial
 events/the-great-revival
 events/the-guns-fall-silent
-events/the-henges-of-llandygai
 events/the-hillfort-tribes
 events/the-history-of-the-britons
 events/the-ice-retreats
@@ -479,7 +454,6 @@ events/the-mckinley-tariff
 events/the-merthyr-rising
 events/the-methodists-break-away
 events/the-microphone
-events/the-millennium-stadium
 events/the-mills-of-the-west
 events/the-miners-buy-tower
 events/the-miners-strike
@@ -487,7 +461,6 @@ events/the-mold-gold-cape
 events/the-mumbles-railway
 events/the-national-eisteddfod
 events/the-national-wool-museum-is-founded
-events/the-nato-summit
 events/the-new-river
 events/the-new-testament-in-welsh
 events/the-nhs
@@ -495,7 +468,6 @@ events/the-parys-druid-pennies
 events/the-peak-of-coal
 events/the-pennal-letter
 events/the-penrhyn-lockout
-events/the-peoples-of-wales
 events/the-pillar-of-eliseg
 events/the-propagation-act
 events/the-psalms-in-song
@@ -506,8 +478,6 @@ events/the-red-lady-is-found
 events/the-red-lady-of-paviland
 events/the-royal-charter-storm
 events/the-school-of-illtud
-events/the-siege-of-harlech
-events/the-silures-defeat-a-legion
 events/the-slate-landscape-world-heritage
 events/the-slate-museum-opens-at-llanberis
 events/the-slate-tax-abolished
@@ -515,12 +485,10 @@ events/the-synod-at-llanddewi-brefi
 events/the-taff-vale-railway
 events/the-tournament-at-carew
 events/the-treachery-of-the-blue-books
-events/the-tripartite-indenture
 events/the-tryweryn-act
 events/the-university-of-wales
 events/the-victory-at-badon
 events/the-vikings-driven-from-mon
-events/the-visions-of-the-sleeping-bard
 events/the-war-of-1282-begins
 events/the-welsh-not
 events/the-welsh-office
@@ -531,15 +499,12 @@ events/the-white-book-of-rhydderch
 events/the-wisest-of-kings
 events/thomas-button-in-hudson-bay
 events/thomas-charless-schools
-events/tinkinswood
 events/tinopolis
 events/tinplate-at-pontypool
 events/trer-ceiri
-events/tynged-yr-iaith
 events/urien-besieges-lindisfarne
 events/victory-at-bosworth
 events/victory-at-bryn-derwin
-events/victory-at-cadfan
 events/victory-at-crug-mawr
 events/victory-at-glasbury
 events/victory-at-hyddgen
@@ -572,7 +537,6 @@ legends/llynyfan
 legends/melangell
 legends/owain
 mabinogion/geraint
-mabinogion/peredur
 people/aelhaearn
 people/alexander-cordell
 people/alfred-russel-wallace
@@ -699,7 +663,6 @@ people/duffy
 people/dunod-fawr
 people/dwynwen
 people/dyfnog
-people/dyfnwal-hen
 people/dyfnwal-moelmud
 people/dyfrig
 people/dylan-ail-don
@@ -816,7 +779,6 @@ people/isho
 people/islwyn
 people/ivor-allchurch
 people/ivor-novello
-people/j-e-lloyd
 people/j-geraint-jenkins
 people/jade-jones
 people/james-dean-bradfield
@@ -872,7 +834,6 @@ people/llywelyn-ap-gruffudd-fychan
 people/llywelyn-ap-seisyll
 people/lucy-thomas
 people/luke-evans
-people/luned
 people/lynette-roberts
 people/lynn-davies
 people/mabon
@@ -921,7 +882,6 @@ people/nudd-hael
 people/olwen
 people/om-edwards
 people/onbrawst
-people/owain-ap-beli
 people/owain-ap-hywel
 people/owain-cyfeiliog
 people/owain-foel
@@ -1066,7 +1026,6 @@ places/deganwy
 places/dinasemrys
 places/dolaucothi
 places/dolforwyn
-places/dowlais-ironworks
 places/dryslwyn
 places/dyfi-furnace
 places/elan
@@ -1075,7 +1034,6 @@ places/erddig
 places/garthcelyn
 places/kidwelly-tinplate
 places/lavernock
-places/llandaf
 places/llanelwy
 places/llangeitho
 places/llanmelin
@@ -1088,10 +1046,8 @@ places/llywernog
 places/machynlleth
 places/maenachwyfan
 places/maenceti
-places/margam
 places/mathrafal
 places/moridunum
-places/neathabbey
 places/newtown-textile-museum
 places/pantycelyn
 places/parclebreos
@@ -1107,7 +1063,6 @@ places/sycharth
 places/talacharn
 places/talley
 places/tintern
-places/tomenymur
 places/trefflemin
 places/treffynnon
 places/tretower
@@ -1124,7 +1079,6 @@ places/yrysgwrn
 saints/dyfed
 saints/gwent
 saints/morgannwg
-saints/rhos
 saints/ystrad-tywi
 texts/achau-owain
 texts/ad-duw-meiddad
@@ -1149,7 +1103,6 @@ texts/benfras-englynion-angau
 texts/benfras-gwr-a-wnaeth
 texts/benfras-hanbych-well
 texts/benfras-mab-duw
-texts/benfras-marwnad-dafydd
 texts/benfras-marwnad-gruffudd
 texts/benfras-marwnad-gruffudd-ab-ednyfed
 texts/benfras-marwnad-llywelyn
@@ -1221,7 +1174,6 @@ texts/cynddelw-dadolwch-rhys
 texts/cynddelw-dygynnelw
 texts/cynddelw-ednyfed
 texts/cynddelw-englynion-madog
-texts/cynddelw-englynion-owain-fychan
 texts/cynddelw-englynion-rhirid
 texts/cynddelw-gwelais-forwyn
 texts/cynddelw-gwenwynwyn-awdl
@@ -1301,7 +1253,6 @@ texts/graves
 texts/greal
 texts/gruffudd-ap-gwrgenau-englynion
 texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan
-texts/gwagedd
 texts/gwalchmai-arwyrain-madog
 texts/gwalchmai-dafydd
 texts/gwalchmai-efa
@@ -1328,7 +1279,6 @@ texts/harleian
 texts/hen-gyfreithiau
 texts/hirlas
 texts/horses
-texts/huail
 texts/hywel-asswynaf
 texts/hywel-caraf-amser-haf
 texts/hywel-caraf-gaer-falch
@@ -1338,7 +1288,6 @@ texts/hywel-foel-twr
 texts/hywel-fy-newis
 texts/hywel-gorfynwy
 texts/iolo-poems
-texts/kervit-vrten
 texts/kyd-karhwine-morva
 texts/kynaenad-keluit
 texts/leges-wallicae
@@ -1355,7 +1304,6 @@ texts/llygad-gwr-gruffudd-maelor
 texts/llygad-gwr-hywel-ap-madog
 texts/llygad-gwr-llywelyn-maelor
 texts/llynges-fon
-texts/llywelyn-fardd-arwyrain-owain
 texts/llywelyn-fardd-brawd
 texts/llywelyn-fardd-cedifor
 texts/llywelyn-fardd-llywelyn
@@ -1387,7 +1335,6 @@ texts/melwas
 texts/mochdaw-byd
 texts/modron
 texts/moli-duw
-texts/months
 texts/mor-yw-gwael-gweled
 texts/mostyn
 texts/myrddin-wyllt
@@ -1417,7 +1364,6 @@ texts/pb-marwnad-rhys-ieuanc
 texts/pb-owain-ap-gruffudd
 texts/pb-owain-goch
 texts/peirian
-texts/pen54
 texts/phylip-amrysson
 texts/phylip-dadolwch-rhys-gryg
 texts/phylip-englynion-rhys-ieuanc
@@ -1426,7 +1372,6 @@ texts/phylip-marwnad-rhys-ieuanc
 texts/phylip-rhys-gryg
 texts/plaau-yr-aifft
 texts/prester
-texts/prydydd-moch-arwyrain-llywelyn
 texts/prydydd-moch-arwyrain-rhodri
 texts/prydydd-moch-arwyrain-rhodri-2
 texts/prydydd-moch-awdl-rhodri
@@ -1500,9 +1445,6 @@ texts/vortigern
 texts/walter-map
 texts/y-drindod-dragwyddol
 topics/buildings
-topics/science
-topics/sport
-topics/women
 towns/aberaeron
 towns/abercynon
 towns/aberdyfi
@@ -1640,10 +1582,8 @@ trails/world
 visit/brecon
 visit/cardiff
 visit/ceredigion
-visit/conwy
 visit/eryri
 visit/gower
-visit/gwent
 visit/llyn
 visit/maldwyn
 visit/meirionnydd
@@ -1662,8 +1602,6 @@ places/pontcysyllte
 places/parys
 places/llanddewibrefi
 places/hendygwyn
-places/greenfield
-places/golden-grove
 places/paviland
 places/penrhyn-quarry
 places/barclodiad
