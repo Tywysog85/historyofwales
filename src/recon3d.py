@@ -171,7 +171,7 @@ RECONS = [
                 "https://www.academia.edu/28394643/_Cistercian_Cloisters_in_England_and_Wales_Journal_of_the_British_Archaeological_Association_159_2006_131_207"),
                ("Strata Florida Archaeology Field School, 2025 excavation report",
                 "https://www.strataflorida.org.uk/uploads/1/4/1/7/141719033/sfafs_excavation_2025_-_interim_report_-_v2_-compressed.pdf")]),
-    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=36, group="abbey",
+    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=36, group="ancient",
          title=("Pentre Ifan in about 3600 BC", "Pentre Ifan tua 3600 CC"),
          card=("See Pentre Ifan whole, its great capstone crowning a long stone cairn on the slopes of Preseli, in about 3600 BC.",
                "Gwelwch Bentre Ifan yn gyfan, ei faen capan mawr ar ben carnedd hir o gerrig ar lethrau’r Preseli, tua 3600 CC."),
@@ -215,7 +215,7 @@ def _v(rid):
 
 
 def ready(grp=None):
-    """The reconstructions whose files are in place. grp "castle" or "abbey" (abbeys and ancient sites) gives one group."""
+    """The reconstructions whose files are in place. grp "castle", "abbey" or "ancient" gives one group."""
     return [r for r in RECONS if os.path.exists(os.path.join(_STATIC, r["id"], "index.html"))
             and (grp is None or r.get("group", "castle") == grp)]
 

@@ -655,14 +655,14 @@ COURTS = [
     dict(
         id="dinefwr", era="medieval", lat=51.8768, lon=-4.0184, year="c. 1250",
         name=("Dinefwr", "Dinefwr"),
-        title=("Dinefwr: the seat of the south", "Dinefwr: llys y de"),
+        title=("Dinefwr: the seat of the south, a walk-through tour", "Dinefwr: llys y de, taith gerdded"),
         eyebrow=("Walk through it in 3D", "Cerddwch drwyddo mewn 3D"),
         sub=("Ride along the ridge to the chief seat of Deheubarth, pass under the great round keep into the inner ward, and look down the Tywi from its top.",
              "Marchogwch ar hyd y grib at brif lys Deheubarth, ewch heibio i’r gorthwr crwn mawr i’r beili mewnol, ac edrychwch i lawr dyffryn Tywi o’i ben."),
         crumbs=("era-medieval.html", "The age of the princes", "Oes y tywysogion"),
-        seo=("Dinefwr Castle in 3D: the seat of the kings of Deheubarth · History of Wales",
+        seo=("Dinefwr Castle: a Walk-Through Tour in 3D · History of Wales",
              "Walk through Dinefwr Castle in 3D as it might have looked about 1250: the royal seat of the south, the round keep of Rhys Gryg, the long passage to the inner gate, the outer ward, the white cattle of the park and the Tywi below."),
-        card=("Dinefwr in 3D", "Dinefwr mewn 3D",
+        card=("Dinefwr: a Walk-Through Tour", "Dinefwr: Taith Gerdded",
               "Walk into the seat of the Lord Rhys’s line on its crag above the Tywi, and climb the round keep.",
               "Cerddwch i lys llinach yr Arglwydd Rhys ar ei graig uwchben Tywi, a dringwch y gorthwr crwn."),
         more=[("person-yr-arglwydd-rhys.html", "The Lord Rhys", "Yr Arglwydd Rhys"), ("person-rhys-gryg.html", "Rhys Gryg", "Rhys Gryg"),
@@ -956,21 +956,27 @@ COURTS = [
 ]
 
 BY_ID = {c["id"]: c for c in COURTS}
-# Tours that one of Ifan's own 3D reconstructions (src/recon3d.py) now replaces at the same address (Ifan, 25 Nov 2026:
-# his Dinefwr of about 1257 takes over /en/3d/dinefwr). The tour's code, words and pictures stay here, off the site.
-REPLACED = {"dinefwr"}
-LIVE = [c for c in COURTS if c["id"] not in REPLACED]
+# Ifan's own Dinefwr model (src/recon3d.py) took /en/3d/dinefwr on 25 Nov 2026; he kept the older tour too, at its own
+# address /en/3d/dinefwr-tour, in a group "Walk-Through Tours" at the foot of Wales in 3D (group "tour").
+TOUR_IDS = ("dinefwr",)
+PAGE_OF = {"dinefwr": "court-dinefwr-tour.html"}
+LIVE = COURTS
+
+
+def pname(cid):
+    """The page a tour is built as (court-<id>.html, unless PAGE_OF gives another)."""
+    return PAGE_OF.get(cid, f"court-{cid}.html")
 CASTLE_IDS = ("dolwyddelan", "dinefwr")  # stone castles: shown with the castles in 3D on courts.html (Ifan, 24 Nov 2026)
 MOUND_IDS = ()   # Sycharth and Glyndyfrdwy were a "Courts on a Mound" group for a while; Ifan put them back with the princes' courts (24 Nov 2026)
 
 
-GROUP_MORE = {"castle": ("More castles in 3D", "Rhagor o gestyll mewn 3D"), "mound": ("More courts on a mound in 3D", "Rhagor o lysoedd ar domen mewn 3D"),
+GROUP_MORE = {"castle": ("More castles in 3D", "Rhagor o gestyll mewn 3D"), "tour": ("More castles in 3D", "Rhagor o gestyll mewn 3D"), "mound": ("More courts on a mound in 3D", "Rhagor o lysoedd ar domen mewn 3D"),
               "court": ("More courts in 3D", "Rhagor o lysoedd mewn 3D")}
 
 
 def group(cid):
     """'castle', 'mound' or 'court': which group of Wales in 3D (courts.html) a tour belongs to."""
-    return "castle" if cid in CASTLE_IDS else "mound" if cid in MOUND_IDS else "court"
+    return "tour" if cid in TOUR_IDS else "castle" if cid in CASTLE_IDS else "mound" if cid in MOUND_IDS else "court"
 
 UI = dict(
     drag=("Drag to look all round you", "Llusgwch i edrych o’ch cwmpas"),
@@ -1020,7 +1026,7 @@ def setup(build_globals):
 def games(grp=None):
     """Rows for TOURS in build.py (courts.html, under Map), one per court. grp="castle", "mound" or "court" gives only
     that group (see group()), None all of them."""
-    return [(f"court-{c['id']}.html", "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in LIVE
+    return [(pname(c["id"]), "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in LIVE
             if grp is None or group(c["id"]) == grp]
 
 
@@ -1080,15 +1086,17 @@ def page(c):
     more = '<p class="more-row">' + " ".join(f'<a class="btn" href="{h}">{bi(a, b)} →</a>' for h, a, b in c["more"]) + "</p>"
     # Each tour sits in its group: castles (with Harlech), courts on a mound, or the princes' courts (Ifan, 24 Nov 2026)
     grp = group(cid)
-    mine = [(f"court-{o['id']}.html", o["card"][0], o["card"][1]) for o in LIVE if group(o["id"]) == grp]
-    if grp == "castle":
+    mine = [(pname(o["id"]), o["card"][0], o["card"][1]) for o in LIVE if group(o["id"]) == grp]
+    if grp == "tour":  # the walk-through tours come after the castles, one after another
+        mine = [(pname(o["id"]), o["card"][0], o["card"][1]) for o in LIVE if group(o["id"]) == "castle"] + mine
+    if grp in ("castle", "tour"):
         R3D = g.get("R3D")
         chain = ([(f"court-{r['id']}.html", r["title"][0].split(" in about")[0] + " in 3D", r["title"][1].split(" tua")[0] + " mewn 3D") for r in R3D.ready("castle")] if R3D else []) + mine
     elif grp == "court":
         chain = [("llys-rhosyr.html", "Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D")] + mine
     else:
         chain = mine
-    here = f"court-{cid}.html"
+    here = pname(cid)
     other = '<p class="more-row">' + " ".join(f'<a class="btn" href="{h}">{bi(a, b)} →</a>' for h, a, b in chain if h != here) + "</p>"
     k = [h for h, a, b in chain].index(here)   # the courts (or the castles) in order, one after another (outside review, 24 Nov 2026)
     pv, nx = chain[k - 1], chain[(k + 1) % len(chain)]
@@ -1110,11 +1118,11 @@ def page(c):
              '<script>' + START_JS.replace("__JS__", f"./court-{cid}.js?v={v}") + '</script>\n')
     ld = {"@context": "https://schema.org", "@type": "LandmarksOrHistoricalBuildings", "name": c["ld"]["name"], "description": c["ld"]["description"],
           "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]}}
-    return g["page"](f"court-{cid}.html", c["seo"][0], c["seo"][1], main, era=c["era"], ld=ld, active="map.html", track=f"game:court-{cid}", extra=extra)
+    return g["page"](pname(cid), c["seo"][0], c["seo"][1], main, era=c["era"], ld=ld, active="map.html", track=f"game:court-{cid}", extra=extra)
 
 
 def pages():
-    return {f"court-{c['id']}.html": page(c) for c in LIVE}
+    return {pname(c["id"]): page(c) for c in LIVE}
 
 
 CSS = """

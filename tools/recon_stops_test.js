@@ -10,7 +10,7 @@ const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader',
 for(const vp of (process.env.VPS?JSON.parse(process.env.VPS):[{width:412,height:900},{width:640,height:360},{width:1366,height:768}])){
 const p=await b.newPage({viewport:vp});
 await p.goto(process.argv[2]);await p.click('#hw-go');
-await p.waitForFunction(()=>document.querySelector('canvas')?.dataset.ready==='true',null,{timeout:240000});
+await p.waitForFunction(()=>document.querySelector('canvas')?.dataset.ready==='true'||(document.getElementById('loading')?.hidden&&!document.getElementById('hw-gate')),null,{timeout:240000});
 const st=()=>p.evaluate(()=>{const{t,n}=window.__h;const f=v=>v.toArray().map(x=>+x.toFixed(1)).join(',');return f(t.position)+' | '+f(n.target)});
 const ids=[...new Set(await p.$$eval('button[data-view]',bs=>bs.map(b=>b.dataset.view)))];  // Caerphilly's names have spaces (25 Nov 2026)
 const go=async id=>{await p.evaluate(i=>document.querySelector(`button[data-view="${i}"]`).click(),id);await p.waitForFunction(()=>!window.__h.A,null,{timeout:60000});await p.waitForTimeout(200);};
