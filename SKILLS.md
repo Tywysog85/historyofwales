@@ -186,6 +186,10 @@ A new Menu link shows on its section page by itself. Each Menu group starts with
 - To sweep built pages: serve `_site` on port 8765, then `node tools/phone_rows_test.js pages.txt` (390 px wide; lists anything wider than its box). Include each section's index.html: a random sample of article pages missed every filter page.
 - Two-a-row chip with dates: chip `display: grid; grid-template-columns: auto 1fr auto`, dates `grid-column: 2; grid-row: 2`, count `grid-column: 3`.
 
+### Cysill round three (25 November 2026)
+- 17,755 sentences (changed events, battles, towns, long reads), 46 fixes. `tools/cysill/fixengine.py` `run(FIX, root, apply)` applies (old, new) pairs across `src/` (never `src/library_texts/`) and names phrases split over a Python string break, to fix by hand.
+- Cysill's auto-correct can change the text it shows (`gros mont` became `gros mhont`), so check a flag against the source before "fixing" it.
+- More slips: `ym mlynyddoedd`, `fe’i hunwyd`, `y Ddeddf hon`, `un flynedd a deugain`, `pum troedfedd`/`phum tunnell` (pum before a noun), `dau o Duduriaid`, `y cadarnle`, `y floedd`, `y burfa`, `y wlanen`, `y dynged`, `yr wrogaeth`, `y brydyddiaeth`.
 ### Every card has a full thin border (25 Nov 2026)
 Cards and panels use `border: 1px solid var(--edge)` (soft gold, `:root` in `src/v6.css`) all round, never a thick coloured `border-left`.
 `src/card_borders.py` runs at the start of the build and stops it on any rule with a full border plus a thick left edge
