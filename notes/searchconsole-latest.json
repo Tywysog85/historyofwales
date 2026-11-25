@@ -2,9 +2,9 @@
  "site": "https://historyofwales.cymru/",
  "newest_day": "2026-11-25",
  "this_week": {
-  "impressions": 1041,
+  "impressions": 1045,
   "clicks": 19,
-  "ctr_percent": 1.83,
+  "ctr_percent": 1.82,
   "avg_position": 19.8,
   "start": "2026-11-19",
   "end": "2026-11-25"
@@ -18,7 +18,7 @@
   "end": "2026-11-18"
  },
  "since_start": {
-  "impressions": 2277,
+  "impressions": 2281,
   "clicks": 33,
   "ctr_percent": 1.45,
   "avg_position": 19.8,
@@ -124,9 +124,9 @@
   },
   {
    "day": "2026-11-25",
-   "impressions": 0,
+   "impressions": 4,
    "clicks": 0,
-   "position": 0
+   "position": 28.8
   }
  ],
  "searches": [
@@ -303,6 +303,12 @@
    "clicks": 0,
    "impressions": 3,
    "position": 70.3
+  },
+  {
+   "search": "woodbury hill battle",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 6.5
   },
   {
    "search": "abercarn",
@@ -506,12 +512,6 @@
    "search": "woodbury hill owain glyndwr",
    "clicks": 0,
    "impressions": 2,
-   "position": 2
-  },
-  {
-   "search": "woodbury hill battle",
-   "clicks": 1,
-   "impressions": 1,
    "position": 2
   },
   {
@@ -1341,8 +1341,8 @@
   {
    "page": "/en/battles/woodbury-hill",
    "clicks": 2,
-   "impressions": 14,
-   "position": 3.1
+   "impressions": 15,
+   "position": 3.7
   },
   {
    "page": "/",
@@ -2713,6 +2713,12 @@
    "position": 39
   },
   {
+   "page": "/cy/pobl/gwrtheyrn",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 93
+  },
+  {
    "page": "/cy/pobl/ian-rush",
    "clicks": 0,
    "impressions": 1,
@@ -3391,6 +3397,12 @@
    "position": 1
   },
   {
+   "page": "/en/library/liber-landavensis-appendix",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
    "page": "/en/library/lives-of-the-saints-padarn",
    "clicks": 0,
    "impressions": 1,
@@ -3613,6 +3625,12 @@
    "position": 4
   },
   {
+   "page": "/en/places/llywernog",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
    "page": "/en/places/margam",
    "clicks": 0,
    "impressions": 1,
@@ -3797,20 +3815,20 @@
   {
    "country": "gbr",
    "clicks": 15,
-   "impressions": 449,
-   "position": 21.6
+   "impressions": 451,
+   "position": 21.5
   },
   {
    "country": "usa",
    "clicks": 4,
-   "impressions": 111,
-   "position": 15.7
+   "impressions": 112,
+   "position": 15.6
   },
   {
    "country": "bra",
    "clicks": 0,
-   "impressions": 69,
-   "position": 21.8
+   "impressions": 70,
+   "position": 22.8
   },
   {
    "country": "bgd",
@@ -4441,13 +4459,13 @@
   {
    "device": "DESKTOP",
    "clicks": 8,
-   "impressions": 703,
-   "position": 24.8
+   "impressions": 705,
+   "position": 24.9
   },
   {
    "device": "MOBILE",
    "clicks": 10,
-   "impressions": 326,
+   "impressions": 328,
    "position": 9.2
   },
   {
