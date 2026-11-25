@@ -33,7 +33,6 @@ battles/carno
 battles/catraeth
 battles/cefn-digoll
 battles/cefn-rhestr-the-earls-turn-back
-battles/cefnllys-taken
 battles/ceri
 battles/chester
 battles/cilcennin-the-night-attack
@@ -67,7 +66,6 @@ battles/dyrham
 battles/edgecote
 battles/edwin-ab-einions-raid
 battles/eilaf-in-dyfed
-battles/einion-ab-anarawd-takes-humphreys-castle
 battles/einion-ab-owain-in-gower
 battles/ewloe-coed-eulo
 battles/ffinnant
@@ -121,7 +119,6 @@ battles/llawhaden-castle-razed
 battles/llwchwr
 battles/llywelyns-campaign-of-1231
 battles/llywelyns-march-on-the-south
-battles/llywelyns-rising-of-1212
 battles/llywelyns-siege-of-brecon
 battles/loos
 battles/lord-grey-taken
@@ -138,7 +135,6 @@ battles/meigen-hatfield-chase
 battles/minden
 battles/mocetauc
 battles/moel-y-don
-battles/mold-castle-taken
 battles/mon-laid-waste
 battles/mon-raided-again
 battles/monte-cassino
@@ -153,7 +149,6 @@ battles/newport-castle-broken
 battles/offas-raids
 battles/owain-lawgoch-on-guernsey
 battles/owain-takes-carmarthen
-battles/painscastle
 battles/pencader
 battles/penmon-raided
 battles/pentraeth
@@ -273,10 +268,7 @@ events/an-english-prince-of-wales
 events/another-grand-slam
 events/art-in-kendricks-cave
 events/asser-writes-alfreds-life
-events/barry-docks-open
 events/barti-ddu
-events/battle-of-chester
-events/battle-of-mynydd-carn
 events/battle-of-st-fagans
 events/beuno-at-clynnog-fawr
 events/bleddyn-ap-cynfyn
@@ -294,10 +286,8 @@ events/caerwent-town-of-the-silures
 events/caesar-writes-of-the-druids-of-britain
 events/camlann
 events/caradog-fights-the-invasion
-events/caratacus-speaks-in-rome
 events/caratacuss-last-stand
 events/cardiffs-first-dock
-events/castell-henllys
 events/charts-of-the-welsh-coast
 events/cofiwch-dryweryn-across-wales
 events/colleges-at-cardiff-and-bangor
@@ -308,11 +298,7 @@ events/copper-bolts-for-the-navy
 events/copper-from-the-great-orme
 events/copperopolis
 events/cranogwen-edits-y-frythones
-events/cunedda-comes-to-gwynedd
-events/cwmbran
 events/cyfarthfa
-events/cymru-fydd
-events/death-of-saint-david
 events/deiniol-at-bangor
 events/devolution-rejected
 events/dinorwig-quarry-closes
@@ -321,18 +307,14 @@ events/dr-william-price-and-cremation
 events/epynt-remembered-85-years-on
 events/euro-2016
 events/fire-at-penyberth
-events/football-association-of-wales
 events/footprints-in-the-severn-mud
 events/freddie-welsh-world-champion
 events/frontinus-and-the-silures
 events/gildas-writes
-events/glyndwrs-rising
 events/grand-slam
 events/green-and-white-at-crecy
-events/gruffudd-ap-cynan-rebuilds-gwynedd
 events/gruffudd-ap-rhys-comes-home
 events/gwenfrewis-well
-events/gwynfor-and-s4c
 events/gwynfor-evans-elected
 events/hafod
 events/half-and-half
@@ -358,7 +340,6 @@ events/llangrannog
 events/llanwddyn-drowned-for-liverpool
 events/lloyd-george-elected
 events/llywelyn-ap-seisyll-wins-at-abergwili
-events/llywelyn-fawr-dies
 events/llywelyn-marries-eleanor
 events/llywelyn-marries-siwan
 events/llywelyn-strikes-back
@@ -446,7 +427,6 @@ events/the-book-of-iorwerth
 events/the-book-of-taliesin
 events/the-bretons-at-the-gorsedd
 events/the-caergwrle-bowl
-events/the-caerwys-eisteddfod
 events/the-carmarthen-eisteddfod
 events/the-clearing-of-epynt
 events/the-coal-exchange-opens
@@ -467,7 +447,6 @@ events/the-fed
 events/the-ffestiniog-railway-carries-passengers
 events/the-ffestiniog-railway-opens
 events/the-first-chapel-at-llanfaches
-events/the-first-copper-works-at-swansea
 events/the-first-farmers
 events/the-first-gorsedd
 events/the-first-iron
@@ -548,7 +527,6 @@ events/the-victory-at-badon
 events/the-vikings-driven-from-mon
 events/the-visions-of-the-sleeping-bard
 events/the-war-of-1282-begins
-events/the-welsh-bible
 events/the-welsh-not
 events/the-welsh-office
 events/the-welsh-revolt
@@ -561,7 +539,6 @@ events/thomas-charless-schools
 events/tinkinswood
 events/tinopolis
 events/tinplate-at-pontypool
-events/tintern-abbey
 events/trer-ceiri
 events/tynged-yr-iaith
 events/urien-besieges-lindisfarne
@@ -577,7 +554,6 @@ events/victory-at-moel-y-don
 events/victory-at-rhyd-y-groes
 events/votes-at-sixteen
 events/wales-accepts-the-roman-easter
-events/wales-and-france-make-a-treaty
 events/wales-beat-the-all-blacks
 events/wales-in-magna-carta
 events/welsh-in-the-courts
@@ -588,7 +564,6 @@ events/william-at-st-davids
 events/y-beibl-bach
 events/yale
 events/yes-to-devolution
-kings/brycheiniog
 kings/glywysing
 kings/gwent
 kings/powys
@@ -603,7 +578,6 @@ legends/melangell
 legends/owain
 mabinogion/geraint
 mabinogion/peredur
-people/adam-of-usk
 people/aelhaearn
 people/alexander-cordell
 people/alfred-russel-wallace
@@ -686,7 +660,6 @@ people/clive-sullivan
 people/clough-williams-ellis
 people/clydno-eidyn
 people/clydog
-people/coel-hen
 people/colin-jackson
 people/collen
 people/cranogwen
@@ -727,8 +700,6 @@ people/david-jones-artist
 people/david-roberts-swimmer
 people/david-thomas-iron
 people/deifer
-people/deiniol
-people/dennis-coslett
 people/derfel
 people/dic-aberdaron
 people/doged
@@ -766,7 +737,6 @@ people/eliffer-gosgorddfawr
 people/elined
 people/elis-gruffydd
 people/elisedd
-people/eliwlod
 people/elizabeth-andrews
 people/elli
 people/ellis-wynne
@@ -776,7 +746,6 @@ people/emrys-wledig
 people/enid
 people/eugrad
 people/evan-james
-people/evan-james-williams
 people/ffili
 people/ffinan
 people/ffraid
@@ -824,7 +793,6 @@ people/gwrtheyrn
 people/gwyddfarch
 people/gwyddno-garanhir
 people/gwydion
-people/gwydre
 people/gwyn-alf-williams
 people/gwyn-ap-nudd
 people/gwyn-sant
@@ -922,7 +890,6 @@ people/lynette-roberts
 people/lynn-davies
 people/mabon
 people/macsen-wledig
-people/madog
 people/madog-ap-maredudd
 people/madog-ap-uthr
 people/maelgwn-ap-rhys
@@ -961,7 +928,6 @@ people/morgan-mwynfawr
 people/mwrog
 people/mynyddog-mwynfawr
 people/neil-kinnock
-people/nest
 people/nicole-cooke
 people/nidan
 people/non
@@ -990,7 +956,6 @@ people/pryce-pryce-jones
 people/pryderi
 people/prydydd-y-moch
 people/pwyll
-people/r-s-thomas
 people/r-williams-parry
 people/rachel-barrett
 people/ralph-steadman
@@ -1061,7 +1026,6 @@ people/teyrnon
 people/theophilus-evans
 people/thomas-bushell
 people/thomas-button
-people/thomas-gee
 people/thomas-jones-pencerrig
 people/thomas-lewis
 people/thomas-pennant
@@ -1081,7 +1045,6 @@ people/tyrnog
 people/tysilio
 people/tysul
 people/ufelwy
-people/urien-rheged
 people/ursula
 people/uthr-bendragon
 people/vernon-watkins
@@ -1189,7 +1152,6 @@ texts/amaethon
 texts/amlyn
 texts/angar-cyfyndawd
 texts/animals
-texts/annales-glyndwr
 texts/ar-clawr-elfydd
 texts/ardwyreaf
 texts/arfon
@@ -1213,7 +1175,6 @@ texts/benfras-marwnad-tri
 texts/benfras-moliant-llywelyn
 texts/benfras-saesneg
 texts/bid-goch-crib-ceiliog
-texts/bidiau
 texts/bleddyn-dafydd-ap-gruffudd
 texts/bleddyn-dafydd-ap-gruffudd-powys
 texts/bleddyn-dafydd-benfras
@@ -1269,7 +1230,6 @@ texts/cyfraith-y-gwragedd
 texts/cynddelw-amryson
 texts/cynddelw-arwyrain-madog
 texts/cynddelw-arwyrain-owain-fychan
-texts/cynddelw-arwyrain-rhys
 texts/cynddelw-awdl-owain-fychan
 texts/cynddelw-canu-i-dduw
 texts/cynddelw-cledd-rhirid
@@ -1312,7 +1272,6 @@ texts/cynddelw-un-arglwydd
 texts/cynddylan
 texts/cyntaf-gair
 texts/daniel-marwnad-owain
-texts/dares
 texts/daronwy
 texts/demensuris
 texts/deus-duw
@@ -1321,7 +1280,6 @@ texts/dinas-maon
 texts/drudwas
 texts/du-dy-farch
 texts/dunod
-texts/duran
 texts/duw-yn-cymorth
 texts/einion-ap-gwgon-llywelyn
 texts/einion-ap-madog-gruffudd
@@ -1349,13 +1307,11 @@ texts/elidir-mawr-o-wr
 texts/elidir-rhodri-ab-owain
 texts/eneid-kid-im-guneit
 texts/geni-crist
-texts/giants
 texts/glaswawd-taliesin
 texts/glasynys
 texts/gnawd-gwynt
 texts/gofyn-march
 texts/gogoneddog-arglwydd
-texts/gorhoffedd-gwalchmai
 texts/gorhoffedd-hywel
 texts/gorwyn-blaen-onn
 texts/gosymddaith-llefoed
@@ -1391,24 +1347,19 @@ texts/hen-gyfreithiau
 texts/hirlas
 texts/horses
 texts/huail
-texts/huan
 texts/hywel-asswynaf
 texts/hywel-caraf-amser-haf
 texts/hywel-caraf-gaer-falch
 texts/hywel-caraf-gaer-wen
 texts/hywel-foel-dillwg
 texts/hywel-foel-twr
-texts/hywel-fwyall
 texts/hywel-fy-newis
 texts/hywel-gorfynwy
-texts/hywel-rhuddlan
 texts/iolo-poems
 texts/kervit-vrten
-texts/knights
 texts/kyd-karhwine-morva
 texts/kynaenad-keluit
 texts/leges-wallicae
-texts/lhuyd
 texts/llafurwr
 texts/llath-moesen
 texts/lleucu-llwyd
@@ -1537,23 +1488,17 @@ texts/red-llychlyn
 texts/red-nef
 texts/red-tri-dyn
 texts/rhagoriaeth-gwallawg
-texts/rhieingerdd-efa
 texts/rhydyrchafwy-duw
 texts/rhyfeddaf-na-chiawr
 texts/romani-kar
-texts/sages
 texts/saints-descent
-texts/segrave
 texts/seisyll-arglwydd-rhys
 texts/seisyll-marwnad-iorwerth
 texts/seisyll-marwnad-owain
 texts/sibyl
 texts/sion-eos
 texts/sion-y-glyn
-texts/six-ages
-texts/sycharth
 texts/teilo
-texts/third-triads
 texts/tra-vom-kyd-keredd
 texts/troell-y-gwir
 texts/troelus
@@ -1572,8 +1517,6 @@ texts/vita-tathyw
 texts/vortigern
 texts/walter-map
 texts/y-drindod-dragwyddol
-texts/y-gofeisws-byd
-texts/ystorie
 topics/buildings
 topics/science
 topics/sport
@@ -1582,7 +1525,6 @@ towns/aberaeron
 towns/abercynon
 towns/aberdyfi
 towns/aberfan
-towns/abergavenny
 towns/abermule
 towns/aberystwyth
 towns/amlwch
@@ -1644,7 +1586,6 @@ towns/lampeter
 towns/laugharne
 towns/llanbadarn-fawr
 towns/llanberis
-towns/llancarfan
 towns/llandaff
 towns/llanddewi-brefi
 towns/llanddowror
@@ -1707,7 +1648,6 @@ towns/pumsaint
 towns/pwllheli
 towns/rhosllannerchrugog
 towns/rhossili
-towns/rhuddlan
 towns/ruabon
 towns/ruthin
 towns/senghenydd
