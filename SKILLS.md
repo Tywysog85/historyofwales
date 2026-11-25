@@ -218,3 +218,6 @@ Cards keep their coloured left strip (`border-left: 3-4px solid var(--c)`, the c
 
 ### Cysill round five, part two (25 November 2026)
 - Events added 15–22 Nov: 19,971 sentences, 29 fixes. More slips: `dau ragfur`, `dwy rigol`, `tri phaladr`, `tri phorth`, `pum ynys`, `degfed fuddugoliaeth`, `yr unig orseddau`, `y tyst`, `â phropiau`, `o ryolit`, `yn ddeddfwr`.
+
+### Cysill round five, part three (25 November 2026)
+- Battles added 15–22 Nov: 12,239 sentences, 21 fixes. Most flags are quoted Middle Welsh from the Brut (`y gwr`, `ar llu`), which stays as written. Slips: `yr oruchafiaeth`, `yr afael`, `y wasgfa`, `y wahanfa`, `y gulffordd`, `ysbail ddifesur`, `chwe ugain`, `gan lengoedd`, `ym mis Ionawr` (never `ym Ionawr`).
