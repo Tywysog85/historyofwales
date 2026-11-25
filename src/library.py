@@ -776,7 +776,7 @@ CSS = """
 .lib-toc .n{font-family:var(--f-mono);color:var(--gold);font-size:.85rem}
 .lib-toc b{font-family:var(--f-display);font-weight:600;font-size:1.08rem}.lib-toc small{display:block;color:var(--muted);font-style:italic}
 .lib-toc .w{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);white-space:nowrap}
-.lib-ed{margin:1.4rem 0 0;padding:1rem 1.1rem;border:1px solid var(--edge);border-radius:var(--r);background:var(--card);font-size:.93rem}
+.lib-ed{margin:1.4rem 0 0;padding:1rem 1.1rem;border:1px solid var(--edge);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--card);font-size:.93rem}
 .lib-ed .lib-ed-h{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
 .lib-ed p{margin:.3rem 0}
 .lib-switch{display:none;gap:.4rem;margin:1.2rem 0 1rem;flex-wrap:wrap}

@@ -201,9 +201,9 @@ In-text pictures: a line `!! <gallery id>` (same in en and cy). Weak Google titl
 - Cysill's auto-correct can change the text it shows (`gros mont` became `gros mhont`), so check a flag against the source before "fixing" it.
 - More slips: `ym mlynyddoedd`, `fe’i hunwyd`, `y Ddeddf hon`, `un flynedd a deugain`, `pum troedfedd`/`phum tunnell` (pum before a noun), `dau o Duduriaid`, `y cadarnle`, `y floedd`, `y burfa`, `y wlanen`, `y dynged`, `yr wrogaeth`, `y brydyddiaeth`.
 ### Every card has a full thin border (25 Nov 2026)
-Cards and panels use `border: 1px solid var(--edge)` (soft gold, `:root` in `src/v6.css`) all round, never a thick coloured `border-left`.
-`src/card_borders.py` runs at the start of the build and stops it on any rule with a full border plus a thick left edge
-(`python3 src/card_borders.py` lists them; `/* edge-ok */` inside a rule for a real exception). Quote bars are left alone.
+Cards keep their coloured left strip (`border-left: 3-4px solid var(--c)`, the colour of their age or section) and also draw
+`border: 1px solid var(--edge)` (soft gold, `:root` in `src/v6.css`) all round (Ifan: "put the thicker bit back and keep the borders").
+`src/card_borders.py` stops the build on a strip card whose full border is the faint `var(--line)` (`/* edge-ok */` for an exception).
 
 ### Cysill round five, part one (25 November 2026)
 - Welsh added 15–22 Nov had never been checked: build the site at the last main commit of 15 Nov (`git log --first-parent main --before=2026-11-16`) and at a7abd0a7, and keep sentences that are on today's site and the 22 Nov site but not the 15 Nov one: 85,947 sentences, done in parts by section. Part one, people pages: 23,750 sentences, 53 fixes.
