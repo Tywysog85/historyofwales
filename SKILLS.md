@@ -102,6 +102,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### A tap-to-read map of place-names (25 Nov 2026)
+- `src/namemap.py` makes `town-place-name-map.html` (/en/towns/place-name-map, /cy/trefi/map-enwau-lleoedd): the towns.html rows (`town_rows()`), word boxes from `namemeaning.words_html`, one hidden card per place shown by a small script; word buttons from `ELEMENTS` (shown when 2+ places use the word).
+- Dots in an SVG must not be `<a>`: the site's click script reads `a.href.split` and SVG links break it. Use `<g tabindex="0" role="button">` with click + Enter/Space.
+- Sources for word meanings: Thomas Morgan, *The Place-Names of Wales* (1912), full text on archive.org (cu31924028086621); cite chips link straight to the page (`/page/N/mode/1up`). Never quote his lines that say "Celtic".
+- Local check: serve `_site` on 8765 and open the `.html` file (the plain server does not add `.html`).
+
 ### Old books for a long read straight from archive.org (24 Nov 2026)
 - `https://archive.org/advancedsearch.php?q=title%3A(...)&fl[]=identifier&output=json` finds the scan; `/download/<id>/<id>_djvu.txt` gives its text from the cloud. Even rough EEBO scans (Charles Edwards, 1675) are readable enough to quote word pairs. Check every quoted line there before writing (src/losttribes.py).
 - Commons `Special:FilePath/<file>` and `index.php?title=File:<file>&action=raw` (author and licence) still answer when the API gives 429.

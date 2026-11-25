@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-25", "The place-name map of Wales: tap a town to see what its name means", "Map enwau lleoedd Cymru: tapiwch dref i weld ystyr ei henw",
+     "A new map of the towns and villages of Wales: tap any of them to see what its Welsh name means, word by word, or pick a word such as Llan, Aber or Caer to light up every place that uses it. Underneath, a long read on how the Cymry named their land, from the llannau of the saints to the caerau of the Britons.",
+     "Map newydd o drefi a phentrefi Cymru: tapiwch unrhyw un i weld ystyr ei enw Cymraeg, gair wrth air, neu dewiswch air fel Llan, Aber neu Caer i oleuo pob lle sy’n ei ddefnyddio. Oddi tano, erthygl hir ar sut yr enwodd y Cymry eu tir, o lannau’r seintiau i gaerau’r Brythoniaid.",
+     "town-place-name-map.html"),
     ("2026-11-25", "Thirty more pages made fuller", "Deg ar hugain yn rhagor o dudalennau yn llawnach",
      "Five-minute reads or more, in English and Welsh: Evan Roberts, Daniel Owen, Kyffin Williams, Grace Williams, Ifor Williams, Talhaearn, John Dee, Catrin Glyndŵr, Archbishop John Williams and Mark Hughes; Flint, Bala, Caerdrewyn and Trefeca; Armes Prydein, the Book of Llandaf, Twm Siôn Cati, the women’s peace petition, the Gorsedd joining the Eisteddfod, Welsh county names, the equals sign, the Mines Royal Act, the Abergele Martyrs and the Temple of Peace; and battles at Usk, Campstone Hill, Maes Cogwy, Glywysing and Llanrwst.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Evan Roberts, Daniel Owen, Kyffin Williams, Grace Williams, Ifor Williams, Talhaearn, John Dee, Catrin Glyndŵr, yr Archesgob John Williams a Mark Hughes; y Fflint, y Bala, Caerdrewyn a Threfeca; Armes Prydein, Llyfr Llandaf, Twm Siôn Cati, deiseb heddwch y menywod, yr Orsedd yn ymuno â’r Eisteddfod, enwau Cymraeg y siroedd, yr arwydd hafal, Deddf y Mwynfeydd Brenhinol, Merthyron Abergele a’r Deml Heddwch; a brwydrau Brynbuga, Campstone, Maes Cogwy, Glywysing a Llanrwst.",
