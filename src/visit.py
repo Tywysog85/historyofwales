@@ -253,7 +253,7 @@ for _k, (_who, _url, _pc, _entry, _note) in _A12.VISIT.items():
 
 
 CSS = """
-.visit-box{margin:2rem 0 0;padding:1.2rem 1.3rem 1rem;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;background:var(--card)}
+.visit-box{margin:2rem 0 0;padding:1.2rem 1.3rem 1rem;border:1px solid var(--edge);border-radius:14px;background:var(--card)}
 .visit-box h2{margin:0 0 .7rem;font-size:1.2rem}
 .visit-box dl{margin:0;display:grid;gap:.55rem}
 .visit-box dl>div{display:grid;grid-template-columns:9.5rem 1fr;gap:.2rem 1rem}

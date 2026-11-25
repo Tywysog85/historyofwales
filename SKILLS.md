@@ -185,3 +185,8 @@ A new Menu link shows on its section page by itself. Each Menu group starts with
 - Why the People page slipped through: its own phone rule in v6.css (`#people .chips`) still swiped after the Timeline and Search were fixed by ID. head.html now also has a catch-all: on phones `.chips` and any box holding `.chip`s wraps.
 - To sweep built pages: serve `_site` on port 8765, then `node tools/phone_rows_test.js pages.txt` (390 px wide; lists anything wider than its box). Include each section's index.html: a random sample of article pages missed every filter page.
 - Two-a-row chip with dates: chip `display: grid; grid-template-columns: auto 1fr auto`, dates `grid-column: 2; grid-row: 2`, count `grid-column: 3`.
+
+### Every card has a full thin border (25 Nov 2026)
+Cards and panels use `border: 1px solid var(--edge)` (soft gold, `:root` in `src/v6.css`) all round, never a thick coloured `border-left`.
+`src/card_borders.py` runs at the start of the build and stops it on any rule with a full border plus a thick left edge
+(`python3 src/card_borders.py` lists them; `/* edge-ok */` inside a rule for a real exception). Quote bars are left alone.

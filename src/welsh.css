@@ -59,7 +59,7 @@
 .letters span { color: #cfd2d8; font-size: .95rem }
 .letters em { font-style: normal; font: 500 .78rem var(--f-mono); color: var(--muted) }
 .letters em i { font-style: normal; color: var(--ink) }
-.cyw-note { border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 0 14px 14px 0; padding: 1.1rem 1.3rem; color: #cfd2d8; display: grid; gap: .5rem; max-width: 52rem }
+.cyw-note { border: 1px solid var(--edge); border-radius: 14px; padding: 1.1rem 1.3rem; color: #cfd2d8; display: grid; gap: .5rem; max-width: 52rem }
 .cyw-note p { margin: 0 }
 .lang-wotd { margin-top: clamp(2rem, 5vw, 3.5rem); display: grid; gap: 1rem }
 .lang-wotd .more-row { margin: 0 }
