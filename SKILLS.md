@@ -217,4 +217,4 @@ Cards keep their coloured left strip (`border-left: 3-4px solid var(--c)`, the c
 - `pick.py` runs on import (writes `rhan-*.txt` and `picked.tsv`), so never `from pick import welsh` in another script without deleting those files after.
 
 ### Cysill round five, part two (25 November 2026)
-- Events added 15–22 Nov: 19,971 sentences, 30 fixes. More slips: `dau ragfur`, `dwy rigol`, `tri phaladr`, `tri phorth`, `pum ynys`, `degfed fuddugoliaeth`, `yr unig orseddau`, `y tyst`, `â phropiau`, `o ryolit`, `yn ddeddfwr`.
+- Events added 15–22 Nov: 19,971 sentences, 29 fixes. More slips: `dau ragfur`, `dwy rigol`, `tri phaladr`, `tri phorth`, `pum ynys`, `degfed fuddugoliaeth`, `yr unig orseddau`, `y tyst`, `â phropiau`, `o ryolit`, `yn ddeddfwr`.
