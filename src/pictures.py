@@ -292,7 +292,8 @@ PAGE = {
     "laws.html": "g:trea-laws-hywel",
     "llys-rhosyr.html": "g:anci-llys-rhosyr",
     "courts.html": "g:anci-llys-rhosyr",  # every court in 3D on one page
-    "court-sycharth.html": "g:place-sycharth",  # the courts in 3D (src/courts.py)
+    "court-sycharth.html": "g:place-sycharth",  # the courts in 3D (src/courts.py); Ifan's own Sycharth model since 25 Nov 2026
+    "court-sycharth-tour.html": "g:place-sycharth",  # the older Sycharth walk-through tour
     "court-aber.html": "g:person-siwan",
     "court-dolwyddelan.html": "g:cast-dolwyddelan",
     "court-dinefwr.html": "g:place-dinefwr",
