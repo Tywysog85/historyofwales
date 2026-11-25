@@ -956,6 +956,10 @@ COURTS = [
 ]
 
 BY_ID = {c["id"]: c for c in COURTS}
+# Tours that one of Ifan's own 3D reconstructions (src/recon3d.py) now replaces at the same address (Ifan, 25 Nov 2026:
+# his Dinefwr of about 1257 takes over /en/3d/dinefwr). The tour's code, words and pictures stay here, off the site.
+REPLACED = {"dinefwr"}
+LIVE = [c for c in COURTS if c["id"] not in REPLACED]
 CASTLE_IDS = ("dolwyddelan", "dinefwr")  # stone castles: shown with the castles in 3D on courts.html (Ifan, 24 Nov 2026)
 MOUND_IDS = ()   # Sycharth and Glyndyfrdwy were a "Courts on a Mound" group for a while; Ifan put them back with the princes' courts (24 Nov 2026)
 
@@ -1016,7 +1020,7 @@ def setup(build_globals):
 def games(grp=None):
     """Rows for TOURS in build.py (courts.html, under Map), one per court. grp="castle", "mound" or "court" gives only
     that group (see group()), None all of them."""
-    return [(f"court-{c['id']}.html", "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in COURTS
+    return [(f"court-{c['id']}.html", "llys", c["card"][0], c["card"][1], c["card"][2], c["card"][3], "Explore in 3D", "Crwydro mewn 3D", c["era"]) for c in LIVE
             if grp is None or group(c["id"]) == grp]
 
 
@@ -1076,10 +1080,10 @@ def page(c):
     more = '<p class="more-row">' + " ".join(f'<a class="btn" href="{h}">{bi(a, b)} →</a>' for h, a, b in c["more"]) + "</p>"
     # Each tour sits in its group: castles (with Harlech), courts on a mound, or the princes' courts (Ifan, 24 Nov 2026)
     grp = group(cid)
-    mine = [(f"court-{o['id']}.html", o["card"][0], o["card"][1]) for o in COURTS if group(o["id"]) == grp]
+    mine = [(f"court-{o['id']}.html", o["card"][0], o["card"][1]) for o in LIVE if group(o["id"]) == grp]
     if grp == "castle":
         R3D = g.get("R3D")
-        chain = ([(f"court-{r['id']}.html", r["title"][0].split(" in about")[0] + " in 3D", r["title"][1].split(" tua")[0] + " mewn 3D") for r in R3D.ready()] if R3D else []) + mine
+        chain = ([(f"court-{r['id']}.html", r["title"][0].split(" in about")[0] + " in 3D", r["title"][1].split(" tua")[0] + " mewn 3D") for r in R3D.ready("castle")] if R3D else []) + mine
     elif grp == "court":
         chain = [("llys-rhosyr.html", "Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D")] + mine
     else:
@@ -1110,7 +1114,7 @@ def page(c):
 
 
 def pages():
-    return {f"court-{c['id']}.html": page(c) for c in COURTS}
+    return {f"court-{c['id']}.html": page(c) for c in LIVE}
 
 
 CSS = """

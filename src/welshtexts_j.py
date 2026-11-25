@@ -247,7 +247,7 @@ PAGES["llyfr-blegywryd"] = dict(pEn=[
     "Llyfrau bach yw rhai o gopïau Blegywryd. Teithiodd un ohonynt, llawysgrif Boston, a ysgrifennwyd rhwng tua 1350 a 1425 ac nad yw’n fwy na llaw, cyn belled ag America cyn dod adref i Lyfrgell Genedlaethol Cymru.[[cite:nlw-boston-cat]]",
 ], people=["hywel-dda"],
     links=[("laws.html", "The laws of Hywel Dda", "Cyfraith Hywel Dda"), ("place-hendygwyn.html", "Whitland, the White House on the Taf", "Hendy-gwyn, y Tŷ Gwyn ar Daf"),
-           ("court-dinefwr.html", "The court of Dinefwr in 3D", "Llys Dinefwr mewn 3D"), ("text-llyfr-iorwerth.html", "The Book of Iorwerth", "Llyfr Iorwerth")])
+           ("court-dinefwr.html", "Dinefwr Castle in 3D", "Castell Dinefwr mewn 3D"), ("text-llyfr-iorwerth.html", "The Book of Iorwerth", "Llyfr Iorwerth")])
 
 PAGES["llyfr-cyfnerth"] = dict(pEn=[
     "|| Family | the oldest of the three families of lawbooks",

@@ -38,6 +38,166 @@ RECONS = [
                ("Cadw, listed building record 25500", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500&lang=en"),
                ("Jeremy Ashbee, ‘The Great Gatehouse at Harlech Castle’, Archaeologia Cambrensis 170",
                 "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-3493-1%2Fdissemination%2F169-170%2F08-Arch_Camb_170_Ashbee_193-229.pdf")]),
+    dict(id="caerphilly", place="caerffili", era="medieval", mb=55,
+         title=("Caerphilly Castle in about 1326", "Castell Caerffili tua 1326"),
+         card=("Cross the lakes and the great dams to Caerphilly, the largest castle in Wales, as it stood in about 1326.",
+               "Croeswch y llynnoedd a’r argaeau mawr i Gaerffili, castell mwyaf Cymru, fel yr oedd tua 1326."),
+         about=[
+             ("I made this 3D reconstruction of Caerphilly myself. It shows the castle in about 1326, when the Great Hall was being "
+              "made new: the two rings of walls on the castle island, the great east gatehouse, the hall seen from the courtyard, the "
+              "western island with its earthwork, and the dams and lakes that held every approach under water.",
+              "Gwnes i’r ailgread 3D hwn o Gaerffili fy hun. Mae’n dangos y castell tua 1326, pan oedd y Neuadd Fawr yn cael ei "
+              "gwneud o’r newydd: dau gylch y muriau ar ynys y castell, y porthdy dwyreiniol mawr, y neuadd o’r cwrt, yr ynys "
+              "orllewinol a’i gwrthglawdd, a’r argaeau a’r llynnoedd a gadwai bob ffordd i mewn dan ddŵr."),
+             ("The walls, the four corner towers of the inner ward, the gates, the ranges, the well and the fortified dams stand where "
+              "Cadw’s ground plan puts them, and the water follows Derek Renn’s plan of the site. The south-east tower is shown upright "
+              "and the ranges roofed. The heights, the roofs, the bridges’ timberwork and the small group of houses to the east are my "
+              "reconstruction; the cart, the windlass on the well and the yard fences show how the place may have been used.",
+              "Mae’r muriau, pedwar tŵr cornel y ward fewnol, y pyrth, y rhesi adeiladau, y ffynnon a’r argaeau caerog yn sefyll lle mae "
+              "cynllun llawr Cadw yn eu rhoi, ac mae’r dŵr yn dilyn cynllun Derek Renn o’r safle. Dangosir y tŵr de-ddwyreiniol yn "
+              "syth a’r rhesi adeiladau gyda’u toeau. Fy ailgread i yw’r uchderau, y toeau, gwaith pren y pontydd a’r tai bach i’r "
+              "dwyrain; mae’r drol, y dirwynydd ar y ffynnon a ffensys yr iard yn dangos sut y gallai’r lle fod wedi’i ddefnyddio."),
+         ],
+         srcs=[("Cadw, listed building record 13539", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13539"),
+               ("Cadw, scheduled monument record (the water defences)", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2848&lang=en"),
+               ("Cadw, ground plan of Caerphilly Castle", "https://cadw.gov.wales/media/1115"),
+               ("Derek Renn, Caerphilly Castle (1997), plan reproduced in the Castle Studies Trust’s Leybourne survey, figure 110",
+                "https://castlestudiestrust.org/docs/CST-Leybourne-building-survey-final.pdf#page=118"),
+               ("Heneb, the Great Hall (remodelled in 1325 and 1326)", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGATE008294"),
+               ("Archaeology Wales, Caerphilly Castle", "https://coflein.gov.uk/media/7/614/565/aent74.pdf")]),
+    dict(id="conwy", place="conwy", era="medieval", mb=50,
+         title=("Conwy Castle in about 1290", "Castell Conwy tua 1290"),
+         card=("Walk round Conwy and its walled town above the estuary, new-built in about 1290.",
+               "Crwydrwch o amgylch Conwy a’i thref gaerog uwchben yr aber, newydd ei chodi tua 1290."),
+         about=[
+             ("I made this 3D reconstruction of Conwy myself. It shows the castle and town in about 1290, soon after they were finished: "
+              "the eight round towers on the rock above the estuary, the West Barbican, the Great Hall, the royal apartments of the inner "
+              "ward, the lost Water Gate down to the river, and the town inside its walls, with twenty-one towers and three gates.",
+              "Gwnes i’r ailgread 3D hwn o Gonwy fy hun. Mae’n dangos y castell a’r dref tua 1290, yn fuan wedi iddynt gael eu "
+              "gorffen: yr wyth tŵr crwn ar y graig uwchben yr aber, y Barbican Gorllewinol, y Neuadd Fawr, ystafelloedd brenhinol y "
+              "ward fewnol, Porth y Dŵr a gollwyd i lawr at yr afon, a’r dref o fewn ei muriau, gydag un tŵr ar hugain a thri phorth."),
+             ("The towers, the barbicans, the wards and the line of the hall and the royal ranges follow Cadw’s measured plans, and the "
+              "town wall follows its circuit. The Great Hall has a steep timber roof, since its stone arches came only in 1346 and 1347. "
+              "The roofs, the upper floors, the banners, the Water Gate and the path to the shore are my reconstruction; the houses, the "
+              "gardens, the market stalls, the quay and the boats show how the borough may have looked. The parish church stands for "
+              "the church of the old abbey of Aberconwy.",
+              "Mae’r tyrau, y barbicanau, y wardiau a llinell y neuadd a’r rhesi brenhinol yn dilyn cynlluniau mesur Cadw, ac mae mur y "
+              "dref yn dilyn ei gylch. Mae gan y Neuadd Fawr do pren serth, gan mai dim ond yn 1346 a 1347 y daeth ei bwâu cerrig. Fy "
+              "ailgread i yw’r toeau, y lloriau uchaf, y baneri, Porth y Dŵr a’r llwybr at y lan; mae’r tai, y gerddi, stondinau’r "
+              "farchnad, y cei a’r cychod yn dangos sut y gallai’r fwrdeistref fod wedi edrych. Mae eglwys y plwyf yn sefyll yn lle "
+              "eglwys hen abaty Aberconwy."),
+         ],
+         srcs=[("Cadw, Castles and Town Walls of King Edward in Gwynedd: Management Plan (castle and town-wall plans)",
+                "https://cadw.gov.wales/sites/default/files/2019-05/Castles%20and%20Town%20Walls%20of%20King%20Edward%20-%20MP%20-%20ENG.pdf#page=182"),
+               ("Cadw, listed building record 3250", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3250"),
+               ("Cadw, scheduled monument CN004", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3411&lang=en"),
+               ("Royal Commission (Coflein), Conwy town walls, 95280", "https://coflein.gov.uk/en/sites/95280"),
+               ("Royal Commission (Coflein), St Mary and All Saints, Conwy, 43768", "https://coflein.gov.uk/en/sites/43768")]),
+    dict(id="dinefwr", place="dinefwr", era="medieval", mb=24,
+         title=("Dinefwr Castle in about 1257", "Castell Dinefwr tua 1257"),
+         card=("Climb to Dinefwr, the royal seat of Deheubarth, high on its crag above the Tywi, as it stood in about 1257.",
+               "Dringwch i Ddinefwr, llys brenhinol Deheubarth, yn uchel ar ei graig uwchben Tywi, fel yr oedd tua 1257."),
+         about=[
+             ("I made this 3D reconstruction of Dinefwr myself. It shows the castle in about 1257, when it was a stronghold of the princes "
+              "of Deheubarth: the great round keep at one end of the five-sided inner ward, the Welsh gateway beside it, the outer ward "
+              "along the ridge, and the wide Tywi valley below. The keep and the gate are usually given to Rhys Gryg, who died in 1233.",
+              "Gwnes i’r ailgread 3D hwn o Ddinefwr fy hun. Mae’n dangos y castell tua 1257, pan oedd yn gadarnle i dywysogion "
+              "Deheubarth: y gorthwr crwn mawr ar un pen i’r ward fewnol bum ochr, y porth Cymreig wrth ei ymyl, y beili allanol ar "
+              "hyd y grib, a dyffryn llydan Tywi islaw. Rhoddir y gorthwr a’r porth fel arfer i Rys Gryg, a fu farw yn 1233."),
+             ("The ridge, the wards and the walls that still stand guide the plan: an inner ward of about 50 by 28 metres and a keep "
+              "about 13.5 metres across, with its raised doorway and sloping base. The smaller north-west tower is shown in its early round "
+              "form. The upper storeys, the roofs, the wall tops, the timber hall, the gates and the buildings of the outer ward are my "
+              "reconstruction; the river, the woods and the banks show how the land may have looked before the later park.",
+              "Mae’r grib, y wardiau a’r muriau sy’n dal i sefyll yn arwain y cynllun: ward fewnol tua 50 wrth 28 metr a gorthwr tua "
+              "13.5 metr ar draws, gyda’i ddrws uchel a’i waelod ar oledd. Dangosir y tŵr llai yn y gogledd-orllewin ar ei ffurf gron "
+              "gynnar. Fy ailgread i yw’r lloriau uchaf, y toeau, pennau’r muriau, y neuadd bren, y pyrth ac adeiladau’r beili "
+              "allanol; mae’r afon, y coed a’r cloddiau yn dangos sut y gallai’r tir fod wedi edrych cyn y parc diweddarach."),
+         ],
+         srcs=[("Cadw, Castell Dinefwr", "https://cadw.gov.wales/visit/places-to-visit/castell-dinefwr"),
+               ("Cadw, scheduled monument CM029", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=678&lang=en"),
+               ("Siân Rees and Chris Caple, the Cadw guide to Dinefwr and Dryslwyn, at Castles of Wales", "https://www.castlewales.com/dinefwr.html"),
+               ("Royal Commission (Coflein), Dinefwr Castle, 425", "https://coflein.gov.uk/en/sites/425"),
+               ("Medieval Heritage, Dinefwr Castle (phased plan)", "https://medievalheritage.eu/en/main-page/heritage/wales/dinefwr-castle/")]),
+    dict(id="dolbadarn", place="dolbadarn", era="medieval", mb=33,
+         title=("Dolbadarn Castle in about 1270", "Castell Dolbadarn tua 1270"),
+         card=("Stand on the rock above the lakes at Dolbadarn, the castle of the princes of Gwynedd, in about 1270.",
+               "Safwch ar y graig uwchben y llynnoedd yn Nolbadarn, castell tywysogion Gwynedd, tua 1270."),
+         about=[
+             ("I made this 3D reconstruction of Dolbadarn myself. It shows the castle in about 1270, when it belonged to the princes of "
+              "Gwynedd and guarded the road through the Llanberis Pass: the round keep, probably built in the 1230s, its timber stair "
+              "to the raised door, the upper chamber with its fireplace, the hall on the north side, and the lakes below.",
+              "Gwnes i’r ailgread 3D hwn o Ddolbadarn fy hun. Mae’n dangos y castell tua 1270, pan oedd yn eiddo i dywysogion Gwynedd "
+              "ac yn gwarchod y ffordd drwy Fwlch Llanberis: y gorthwr crwn, a godwyd yn y 1230au yn ôl pob tebyg, ei risiau pren at y "
+              "drws uchel, yr ystafell uchaf a’i lle tân, y neuadd ar yr ochr ogleddol, a’r llynnoedd islaw."),
+             ("The walls follow Cadw’s plan of the castle, with the hall, two smaller square towers and the keep; the later building "
+              "on the east is left out. The Royal Commission’s record gives the timber stair, the portcullis, the floors and the "
+              "fireplaces. In 1284 timber from Dolbadarn was taken to Caernarfon. The roofs, the battlements, the height of the walls, "
+              "the gate and the furnishings are my reconstruction, and the valley is shown as it was before the quarries.",
+              "Mae’r muriau yn dilyn cynllun Cadw o’r castell, gyda’r neuadd, dau dŵr sgwâr llai a’r gorthwr; gadewir yr adeilad "
+              "diweddarach ar y dwyrain allan. Mae cofnod y Comisiwn Brenhinol yn rhoi’r grisiau pren, y porthcwlis, y lloriau a’r "
+              "lleoedd tân. Yn 1284 aed â choed o Ddolbadarn i Gaernarfon. Fy ailgread i yw’r toeau, y murfylchau, uchder y muriau, y "
+              "porth a’r dodrefn, a dangosir y dyffryn fel yr oedd cyn y chwareli."),
+         ],
+         srcs=[("Cadw, Castell Dolbadarn", "https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn"),
+               ("Royal Commission (Coflein), Dolbadarn Castle, 93541", "https://coflein.gov.uk/en/sites/93541"),
+               ("Heneb, Dolbadarn Castle", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT5550"),
+               ("The Spiral Stair: Origins and Role (Cadw’s plan, figure 62)", "https://castellscatalans.cat/documents/The_spiral_stair_origins_and_role.pdf#page=185")]),
+    dict(id="strata-florida", place="strataflorida", era="medieval", mb=33, group="abbey",
+         title=("Strata Florida Abbey in about 1270", "Abaty Ystrad Fflur tua 1270"),
+         card=("Walk into Strata Florida beside the Teifi, the great abbey of the princes of Deheubarth, as it stood in about 1270.",
+               "Cerddwch i mewn i Ystrad Fflur ger Teifi, abaty mawr tywysogion Deheubarth, fel yr oedd tua 1270."),
+         about=[
+             ("I made this 3D reconstruction of Strata Florida myself. It shows the abbey in about 1270: the church, finished by about "
+              "1201, with its great west doorway of round mouldings, the seven-bay nave, the square-ended presbytery and three chapels in "
+              "each transept; the cloister beside it; and the chapter house with the monks’ benches. The community bought a great bell "
+              "in 1255.",
+              "Gwnes i’r ailgread 3D hwn o Ystrad Fflur fy hun. Mae’n dangos yr abaty tua 1270: yr eglwys, a orffennwyd tua 1201, "
+              "gyda’i drws gorllewinol mawr o fowldiau crwn, corff yr eglwys o saith bae, y gangell sgwâr a thri chapel ym mhob "
+              "croes; y clas wrth ei hymyl; a’r cabidyldy gyda meinciau’r mynaich. Prynodd y gymuned gloch fawr yn 1255."),
+             ("The church is about 65 metres long, and its plan, the west doorway, the bases of the nave piers, the six chapels and the "
+              "chapter house follow what survives and what has been dug. Carved ribs found on the site show the church had stone vaults. "
+              "The heights, the belfry over the crossing, the roofs, the glass, the cloister walks and the furnishings are my "
+              "reconstruction. The famous figured tiles came in the 1300s, so here the church has a plain stone floor.",
+              "Mae’r eglwys tua 65 metr o hyd, ac mae ei chynllun, y drws gorllewinol, gwaelodion pileri’r corff, y chwe chapel a’r "
+              "cabidyldy yn dilyn yr hyn sydd wedi goroesi a’r hyn a gloddiwyd. Mae asennau cerfiedig a gafwyd ar y safle yn dangos bod "
+              "gan yr eglwys gromenni carreg. Fy ailgread i yw’r uchderau, y clochdy dros y groesfa, y toeau, y gwydr, rhodfeydd y clas "
+              "a’r dodrefn. Daeth y teils enwog â lluniau arnynt yn y 1300au, felly yma mae gan yr eglwys lawr carreg plaen."),
+         ],
+         srcs=[("Cadw, Strata Florida Abbey", "https://cadw.gov.wales/visit/places-to-visit/strata-florida-abbey"),
+               ("Cadw, listed building record 9913", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9913"),
+               ("Royal Commission (Coflein), fieldwork report on the church", "https://coflein.gov.uk/media/340/753/hrs011_003_009.pdf"),
+               ("Monastic Wales, Strata Florida", "https://monasticwales.org/article/showarticle.php?articleID=30&func=showarticle"),
+               ("S. Harrison and D. M. Robinson, ‘Cistercian Cloisters in England and Wales’ (2006), pp. 201–202",
+                "https://www.academia.edu/28394643/_Cistercian_Cloisters_in_England_and_Wales_Journal_of_the_British_Archaeological_Association_159_2006_131_207"),
+               ("Strata Florida Archaeology Field School, 2025 excavation report",
+                "https://www.strataflorida.org.uk/uploads/1/4/1/7/141719033/sfafs_excavation_2025_-_interim_report_-_v2_-compressed.pdf")]),
+    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=36, group="abbey",
+         title=("Pentre Ifan in about 3600 BC", "Pentre Ifan tua 3600 CC"),
+         card=("See Pentre Ifan whole, its great capstone crowning a long stone cairn on the slopes of Preseli, in about 3600 BC.",
+               "Gwelwch Bentre Ifan yn gyfan, ei faen capan mawr ar ben carnedd hir o gerrig ar lethrau’r Preseli, tua 3600 CC."),
+         about=[
+             ("I made this 3D reconstruction of Pentre Ifan myself. It shows the tomb in about 3600 BC, when the chamber had been made "
+              "into a long cairn: the five-metre capstone on its three pointed uprights, the doorway facing south with its blocking slab, "
+              "the curved stone-faced forecourt, the long mound running back up the hill, and the wooded slopes around. The Chamber "
+              "cutaway button lifts away half the mound so you can see the stones holding up the capstone.",
+              "Gwnes i’r ailgread 3D hwn o Bentre Ifan fy hun. Mae’n dangos y siambr tua 3600 CC, pan oedd wedi’i gwneud yn garnedd "
+              "hir: y maen capan pum metr ar ei dri maen unionsyth pigfain, y drws yn wynebu’r de gyda’i lech gau, y blaengwrt crwm "
+              "â wyneb o gerrig, y twmpath hir yn rhedeg yn ôl i fyny’r bryn, a’r llethrau coediog o amgylch. Mae’r botwm Chamber "
+              "cutaway yn codi hanner y twmpath i ffwrdd er mwyn i chi weld y cerrig sy’n dal y maen capan."),
+             ("The stones that still stand anchor the model, as Cadw’s record describes them. Timothy Darvill and Geoffrey Wainwright "
+              "date the long cairn to about 3600 BC and give it about 40 metres; the Royal Commission gives about 30, and I have made it "
+              "about 34. Excavators found traces of the mound and its front. Its full height, its covering and the woods are my "
+              "reconstruction.",
+              "Mae’r cerrig sy’n dal i sefyll yn angori’r model, fel y mae cofnod Cadw yn eu disgrifio. Mae Timothy Darvill a Geoffrey "
+              "Wainwright yn dyddio’r garnedd hir i tua 3600 CC ac yn rhoi tua 40 metr iddi; mae’r Comisiwn Brenhinol yn rhoi tua 30, "
+              "ac rwyf wedi’i gwneud tua 34. Cafodd y cloddwyr olion o’r twmpath a’i flaen. Fy ailgread i yw ei huchder llawn, ei "
+              "gorchudd a’r coed."),
+         ],
+         srcs=[("Cadw, scheduled monument PE008", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3705&lang=en"),
+               ("Cadw, Pentre Ifan Burial Chamber", "https://cadw.gov.wales/visit/places-to-visit/pentre-ifan-chambered-tomb"),
+               ("Timothy Darvill and Geoffrey Wainwright, Neolithic and Bronze Age Pembrokeshire (2016), pp. 85–87",
+                "https://eprints.bournemouth.ac.uk/26806/1/Darvill%20%26%20Wainwright%202016.pdf"),
+               ("Royal Commission (Coflein), Pentre Ifan, 101450", "https://coflein.gov.uk/en/sites/101450")]),
 ]
 BY_PLACE = {r["place"]: r for r in RECONS}
 BY_ID = {r["id"]: r for r in RECONS}
@@ -54,8 +214,10 @@ def _v(rid):
         return hashlib.md5(fh.read()).hexdigest()[:10]
 
 
-def ready():
-    return [r for r in RECONS if os.path.exists(os.path.join(_STATIC, r["id"], "index.html"))]
+def ready(grp=None):
+    """The reconstructions whose files are in place. grp "castle" or "abbey" (abbeys and ancient sites) gives one group."""
+    return [r for r in RECONS if os.path.exists(os.path.join(_STATIC, r["id"], "index.html"))
+            and (grp is None or r.get("group", "castle") == grp)]
 
 
 def place_block(pid, bi, e):
@@ -75,15 +237,30 @@ def place_block(pid, bi, e):
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
-def cards(bi, e):
-    """Cards for courts.html, one per reconstruction, linking to its own page court-<id>.html (/en/3d/<id>)."""
+def cards(bi, e, grp="castle"):
+    """Cards for courts.html, one per reconstruction in the group, linking to its own page court-<id>.html (/en/3d/<id>)."""
+    return "".join(cards_one(r, bi, e) for r in ready(grp))
+
+
+def near_cards(lat, lon, places, bi, e, within=10):
+    """Town pages: a card for each reconstruction within `within` km of the town (Ifan, 25 Nov 2026: put each one on its
+    relevant pages). places maps place id -> place row (lat, lon). '' when none is near."""
+    import math
     out = ""
     for r in ready():
-        out += (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
-                f'<img src="recon/{r["id"]}/poster.webp" alt="" loading="lazy" decoding="async"></span>'
-                f'<span class="p-ico" aria-hidden="true">3D</span>'
-                f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
-    return out
+        p = places.get(r["place"])
+        if not p or p.get("lat") is None:
+            continue
+        if math.hypot((lat - p["lat"]) * 111.2, (lon - p["lon"]) * 111.2 * math.cos(math.radians(lat))) <= within:
+            out += cards_one(r, bi, e)
+    return f'<div class="play-grid">{out}</div>' if out else ""
+
+
+def cards_one(r, bi, e):
+    return (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
+            f'<img src="recon/{r["id"]}/poster.webp" alt="" loading="lazy" decoding="async"></span>'
+            f'<span class="p-ico" aria-hidden="true">3D</span>'
+            f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
 
 
 JS = """<script>document.querySelectorAll('.rc-stage').forEach(function(s){var b=s.querySelector('button');b&&b.addEventListener('click',function(){

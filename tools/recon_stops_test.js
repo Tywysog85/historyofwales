@@ -3,7 +3,7 @@
 //   cp -r src/static/recon/<id> /tmp/r && python3 -m http.server 8765 --directory /tmp &
 //   (in /tmp/r/app.js add after "let A=null,C=!0,P=0,v=0;":  window.__h={t,n,get A(){return A}};  — names may differ)
 //   node tools/recon_stops_test.js http://localhost:8765/r/index.html
-// Every line must say SAME, at phone and computer sizes.
+// Every line must say SAME, at phone and computer sizes. tools/recon_test_copy.py <id> <dir> makes the test copy for you.
 const {chromium}=require('playwright');
 (async()=>{
 const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
@@ -12,8 +12,8 @@ const p=await b.newPage({viewport:vp});
 await p.goto(process.argv[2]);await p.click('#hw-go');
 await p.waitForFunction(()=>document.querySelector('canvas')?.dataset.ready==='true',null,{timeout:240000});
 const st=()=>p.evaluate(()=>{const{t,n}=window.__h;const f=v=>v.toArray().map(x=>+x.toFixed(1)).join(',');return f(t.position)+' | '+f(n.target)});
-const ids=await p.$$eval('#tour button',bs=>bs.map(b=>b.dataset.view));
-const go=async id=>{await p.evaluate(i=>document.querySelector(`[data-view=${i}]`).click(),id);await p.waitForFunction(()=>!window.__h.A,null,{timeout:60000});await p.waitForTimeout(200);};
+const ids=[...new Set(await p.$$eval('button[data-view]',bs=>bs.map(b=>b.dataset.view)))];  // Caerphilly's names have spaces (25 Nov 2026)
+const go=async id=>{await p.evaluate(i=>document.querySelector(`button[data-view="${i}"]`).click(),id);await p.waitForFunction(()=>!window.__h.A,null,{timeout:60000});await p.waitForTimeout(200);};
 const res={};
 for(const to of ids){ res[to]=new Set();
   for(const from of ids){ if(from===to)continue; await go(from); await go(to); res[to].add(await st()); }
