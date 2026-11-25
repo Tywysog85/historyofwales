@@ -176,7 +176,7 @@ The home page's section cards (and the words band) come from `MARQ` in `build.py
 Keep both in the same order: move the tuple in each list, then build. The list must stay an even length (dragon/daffodil rule).
 
 ### Section pages for the home cards (25 Nov 2026)
-Each home card (`MARQ` in `build.py`) opens a page titled with its section's name. Six are made by `section_pages()` in
+Each home card (`MARQ` in `build.py`) is named after the page it opens (Ifan, 25 Nov: rename the card, never the page); the section pages stay for the Menu's "Overview" links. Six are made by `section_pages()` in
 `src/refpages.py` from the Menu's `NAV_GROUPS` (`SECTION_PAGES` maps heading to page, colour and picture), at /en/explore-topics etc.
 A new Menu link shows on its section page by itself. Each Menu group starts with an "Overview" link to its section page.
 
@@ -191,3 +191,11 @@ Rank pages by Search Console impressions + 10×clicks (notes/searchconsole-lates
 Files named `src/five_ten*.py` may add to a page an earlier five_ file already topped up (five.py appends them after). Brief: /mnt/project-files/google-pages/ten-topup-brief.md.
 Cite keys must be lower case (`ta10-…`): an upper-case key like `tA-` is not turned into a source mark and shows as raw `[[cite:…]]`.
 In-text pictures: a line `!! <gallery id>` (same in en and cy). Weak Google titles of the top 100: `T4` in src/seo_gsc.py.
+### Cysill round three (25 November 2026)
+- 17,755 sentences (changed events, battles, towns, long reads), 46 fixes. `tools/cysill/fixengine.py` `run(FIX, root, apply)` applies (old, new) pairs across `src/` (never `src/library_texts/`) and names phrases split over a Python string break, to fix by hand.
+- Cysill's auto-correct can change the text it shows (`gros mont` became `gros mhont`), so check a flag against the source before "fixing" it.
+- More slips: `ym mlynyddoedd`, `fe’i hunwyd`, `y Ddeddf hon`, `un flynedd a deugain`, `pum troedfedd`/`phum tunnell` (pum before a noun), `dau o Duduriaid`, `y cadarnle`, `y floedd`, `y burfa`, `y wlanen`, `y dynged`, `yr wrogaeth`, `y brydyddiaeth`.
+### Every card has a full thin border (25 Nov 2026)
+Cards and panels use `border: 1px solid var(--edge)` (soft gold, `:root` in `src/v6.css`) all round, never a thick coloured `border-left`.
+`src/card_borders.py` runs at the start of the build and stops it on any rule with a full border plus a thick left edge
+(`python3 src/card_borders.py` lists them; `/* edge-ok */` inside a rule for a real exception). Quote bars are left alone.
