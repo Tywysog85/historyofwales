@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-25", "Sycharth in 3D: Owain Glyndŵr’s court in the summer of 1400", "Sycharth mewn 3D: llys Owain Glyndŵr yn haf 1400",
+     "I have built Sycharth in 3D as it stood in the summer of 1400, the year Owain rose: the bridge and gate, the great hall in the lower court, the chambers on the green mound, the mill, the fishpond and the estate Iolo Goch sang about.",
+     "Rwyf wedi adeiladu Sycharth mewn 3D fel yr oedd yn haf 1400, y flwyddyn y cododd Owain: y bont a’r porth, y neuadd fawr yn y llys isaf, yr ystafelloedd ar y domen werdd, y felin, y pysgodlyn a’r ystad y canodd Iolo Goch iddi.",
+     "court-sycharth.html"),
     ("2026-11-25", "Forty-five more pages made fuller: JPR Williams, Ray Reardon, Meic Stevens and the White Book", "Pedwar deg pump yn rhagor o dudalennau yn llawnach: JPR Williams, Ray Reardon, Meic Stevens a’r Llyfr Gwyn",
      "Five-minute reads or more, in English and Welsh: JPR Williams, Ray Reardon, Alun Hoddinott, Meic Stevens, R. Williams Parry, Emrys ap Iwan, Cynddelw, Gruffudd ab yr Ynad Coch, Parry the blind harpist, Thomas Button, Mary Dillwyn, Lucy Thomas, Clara Novello Davies and the saints Cynin and Mordeyrn; the White Book, the Peniarth manuscripts, Cwta Cyfarwydd and Martianus; the language, poets, sea and coal trails; Llangrannog; old battles from Cyngen’s fall to Iâl and Llanrhystud; and towns from Criccieth, Denbigh, Welshpool, Llanelli and Fishguard to Mumbles, Caerwys, Llanfyllin, Bargoed and Penmynydd.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: JPR Williams, Ray Reardon, Alun Hoddinott, Meic Stevens, R. Williams Parry, Emrys ap Iwan, Cynddelw, Gruffudd ab yr Ynad Coch, Parri Ddall y telynor, Thomas Button, Mary Dillwyn, Lucy Thomas, Clara Novello Davies a’r seintiau Cynin a Mordeyrn; y Llyfr Gwyn, llawysgrifau Peniarth, Cwta Cyfarwydd a Martianus; llwybrau’r iaith, y beirdd, y môr a’r glo; Llangrannog; hen frwydrau o gwymp Cyngen i Iâl a Llanrhystud; a threfi o Gricieth, Dinbych, y Trallwng, Llanelli ac Abergwaun i’r Mwmbwls, Caerwys, Llanfyllin, Bargod a Phenmynydd.",
