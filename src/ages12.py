@@ -560,3 +560,6 @@ def refs(R):
                        "The Methodist revival of Harris, Rowland and Pantycelyn.", "Diwygiad Methodistaidd Harris, Rowland a Phantycelyn."),
                       R.DWB),
     }
+
+import ages_gsd as _AG  # noqa: E402  more for the Stone Age, five-minute top-up, 25 Nov 2026 (src/ages_gsd.py)
+STONE["storyEn"], STONE["storyCy"] = list(STONE["storyEn"]) + _AG.EN, list(STONE["storyCy"]) + _AG.CY

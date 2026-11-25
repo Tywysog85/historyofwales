@@ -167,6 +167,11 @@ The build log gives counts and lists leftover language uses ("Still says 'Welsh'
 - Zero-click searches: put the searcher's words and the page's best-known sights first in the title (`T3`/`D3` at the end of `src/seo_gsc.py`).
 - Daily visited-pages 5-minute check: scheduled task "Daily 5-minute check of visited pages" (25–29 Nov); helper brief in project files `google-pages/five-topup-brief.md`.
 
+### Topping up pages the five-minute files can't reach (25 Nov 2026)
+- `src/five.py` covers person/event/place/town/battle/book/legend/realm/saints/trail. Topic, visit, age and Mabinogion pages take extra prose from small hooks: `ref_topics_gsd.py` (MORE_GSD), `visit_gsd.py`, `ages_gsd.py`, `mabinogi_gsd.py`; their sources sit in a `five_*.py` with `ADD = {}` so cites resolve.
+- Bing reads `<meta http-equiv="content-language">` (now on every EN and CY page, `src/welshpages.py`) more than hreflang.
+- Measure many searched pages at once: map `/cy/<folder>/` to its English twin with `routes.SECTIONS`, then `short_reads.words`.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
@@ -186,6 +191,11 @@ A new Menu link shows on its section page by itself. Each Menu group starts with
 - To sweep built pages: serve `_site` on port 8765, then `node tools/phone_rows_test.js pages.txt` (390 px wide; lists anything wider than its box). Include each section's index.html: a random sample of article pages missed every filter page.
 - Two-a-row chip with dates: chip `display: grid; grid-template-columns: auto 1fr auto`, dates `grid-column: 2; grid-row: 2`, count `grid-column: 3`.
 
+### Ten-minute top-ups for the most-searched pages (25 Nov 2026)
+Rank pages by Search Console impressions + 10×clicks (notes/searchconsole-latest.json; join each /cy/ page to its /en/ twin via hreflang, strip old github.io prefixes, follow `_redirects`), measure with `short_reads.words()`, top up those under 2,200 words.
+Files named `src/five_ten*.py` may add to a page an earlier five_ file already topped up (five.py appends them after). Brief: /mnt/project-files/google-pages/ten-topup-brief.md.
+Cite keys must be lower case (`ta10-…`): an upper-case key like `tA-` is not turned into a source mark and shows as raw `[[cite:…]]`.
+In-text pictures: a line `!! <gallery id>` (same in en and cy). Weak Google titles of the top 100: `T4` in src/seo_gsc.py.
 ### Cysill round three (25 November 2026)
 - 17,755 sentences (changed events, battles, towns, long reads), 46 fixes. `tools/cysill/fixengine.py` `run(FIX, root, apply)` applies (old, new) pairs across `src/` (never `src/library_texts/`) and names phrases split over a Python string break, to fix by hand.
 - Cysill's auto-correct can change the text it shows (`gros mont` became `gros mhont`), so check a flag against the source before "fixing" it.

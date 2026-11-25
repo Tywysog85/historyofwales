@@ -310,6 +310,8 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         en = en.replace(lang_boot, boot_en + (HOME_PREF if name == "index.html" else ""), 1).replace(lang_js, SWITCH_JS, 1)
         en = _with_switch_js(en.replace(SWITCH_BUTTONS, _switch(en_href, cy_href_from_en, "en"), 1))
         en = en.replace('<meta property="og:locale:alternate" content="cy_GB">\n', "", 1)
+        # Bing reads the page language from this tag more than from hreflang (Ifan, 25 Nov 2026: English searchers to English pages)
+        en = en.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta http-equiv="content-language" content="en">\n', 1)
         out[name] = _ld_lang(en, "en", en_url)
 
         # Cymraeg
@@ -334,6 +336,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
             desc = ("Hanes Cymru o’r bobl gyntaf hyd y Senedd: brenhinoedd, tywysogion, cestyll, seintiau a beirdd, "
                     "gyda llinell amser, map a gemau. Yn Gymraeg ac yn Saesneg.")  # under 160 characters, so Google shows it all
         cy = re.sub(r"<html lang=\"en\"([^>]*)>", lambda m: '<html lang="cy" class="cy"' + m.group(1) + ">", cy, count=1)
+        cy = cy.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta http-equiv="content-language" content="cy">\n', 1)
         cy = re.sub(r"<title>.*?</title>", lambda m: f"<title>{_html.escape(title, quote=False)}</title>", cy, count=1, flags=re.S)
         cy = re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{_html.escape(title)}">', cy, count=1)
         if desc:
