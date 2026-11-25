@@ -215,3 +215,7 @@ Cards keep their coloured left strip (`border-left: 3-4px solid var(--c)`, the c
 - Welsh added 15–22 Nov had never been checked: build the site at the last main commit of 15 Nov (`git log --first-parent main --before=2026-11-16`) and at a7abd0a7, and keep sentences that are on today's site and the 22 Nov site but not the 15 Nov one: 85,947 sentences, done in parts by section. Part one, people pages: 23,750 sentences, 53 fixes.
 - `fe’i` takes `h` before a vowel only when "her/it (feminine)": `fe’i haddysgwyd hi`, but `fe’i addysgwyd` (him). Round three wrongly gave `fe’i hunwyd` for Harri; put back.
 - `pick.py` runs on import (writes `rhan-*.txt` and `picked.tsv`), so never `from pick import welsh` in another script without deleting those files after.
+
+### A new home card (25 Nov 2026)
+Add its line to `MARQ` in `build.py` (English, Cymraeg, page, key; keep an even number), its picture strip to `STRIPS` in
+`tools/make_marquee_pictures.py` (a gallery picture and the part to keep), run that tool, and add `.mq-<key>` in `src/v6.css`.
