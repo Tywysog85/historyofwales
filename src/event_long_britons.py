@@ -932,7 +932,7 @@ LONG["The peoples of Wales"] = dict(
                      "Carreg y Silwriaid yn eglwys Caer-went. Torrwyd ei Lladin ar orchymyn cyngor pobl y Silwriaid.", 480, 640),
     },
     en=[
-        "Two thousand years ago Wales was the land of four great peoples of the Britons. In the south-east lived the Silures, in the mountains of mid and north Wales the Ordovices, in the south-west the Demetae, and in the north-east the Deceangli. We know their names because the writers of Rome put them on record, and because some of them are still written in the land.[[cite:g31-lloyd-tribes]]",
+        "Two thousand years ago Wales was the land of four great peoples of the Britons. In the south-east lived the Silures, in the mountains of mid and north Wales the Ordovices, in the south-west the Demetae, and in the north-east the Deceangli. Their names are known because the writers of Rome put them on record, and because some of them are still written in the land.[[cite:g31-lloyd-tribes]]",
         "|| The Silures | The south-east: Gwent and Morgannwg",
         "|| The Ordovices | The north-west and the heart of Wales",
         "|| The Demetae | The south-west: the land that became Dyfed",

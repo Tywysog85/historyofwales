@@ -24,6 +24,7 @@ import json
 import math
 import os
 from treiglo import o_lle
+import visit_gsd as VG  # the story behind a day out, five-minute top-ups (src/visit_gsd.py)
 
 g = {}
 
@@ -699,6 +700,7 @@ def pages():
         lede_cy = f"Diwrnod allan {o_lle(st[1])}: {len(route)} o leoedd hanesyddol yn y drefn orau, gydag amseroedd gyrru, sut i fynd i mewn, a map i’w argraffu."
         body = (hero("medieval", f'{crumbs} / <a href="visit.html">{bi("Plan a day out", "Cynllunio diwrnod allan")}</a>', "castle", "A day out", "Diwrnod allan", en, cy, len_, lcy, art="castle")
                 + section(f'<h2 class="vh">{bi("The day, stop by stop", "Y diwrnod, fesul lle")}</h2><p class="lede">{bi(lede_en, lede_cy)}</p>{day}{acts}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
+                + VG.html(aid, section, g["prose_bi"])  # the story behind the day (src/visit_gsd.py)
                 + (section(f'<ul class="vp-nears">{more}</ul>', "More to see nearby", "Mwy i’w weld gerllaw") if more else "")
                 + section(area_cards(skip=aid), "More days out", "Mwy o ddiwrnodau allan"))
         ld = {"@context": "https://schema.org", "@type": "TouristTrip", "name": f"A day out in {en}", "description": len_,
