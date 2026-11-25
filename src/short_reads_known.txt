@@ -27,7 +27,6 @@ battles/caergybi-and-llyn-raided
 battles/caerphilly
 battles/camddwr
 battles/camlan
-battles/campstone-hill
 battles/caradogs-last-stand
 battles/carmarthen-burned
 battles/carno
@@ -80,7 +79,6 @@ battles/gelli-carnant
 battles/gerald-of-windsors-raid
 battles/gheluvelt
 battles/glasbury
-battles/glywysing-laid-waste
 battles/gothfriths-raid-on-mon
 battles/grosmont-1405
 battles/gruffudd-and-magnus-raid-england
@@ -90,7 +88,6 @@ battles/gwaith-dydd-sul-the-sunday-battle
 battles/gwen-ystrad
 battles/gwerthrynion-castle-taken
 battles/gweunytwl
-battles/gwrgystu-and-llanrwst
 battles/gwynedd-takes-meirionnydd
 battles/hehil-garth-maelog-and-pencon
 battles/helmand
@@ -130,7 +127,6 @@ battles/loos
 battles/lord-grey-taken
 battles/loughor-castle-burned
 battles/lucknow
-battles/maes-cogwy
 battles/maes-garmon
 battles/maes-hyfaidd
 battles/maes-moydog
@@ -219,7 +215,6 @@ battles/the-silures-defeat-a-legion
 battles/the-slaughter-of-the-severn
 battles/the-sons-of-idwal-in-dyfed
 battles/the-tithe-war-mochdre
-battles/the-usk-raid
 battles/the-vale-of-clwyd-maes-maen-cymro
 battles/the-vyrnwy
 battles/tsingtao
@@ -276,7 +271,6 @@ events/agricola-completes-the-conquest
 events/an-act-for-the-bible-in-welsh
 events/an-english-prince-of-wales
 events/another-grand-slam
-events/armes-prydein
 events/art-in-kendricks-cave
 events/asser-writes-alfreds-life
 events/barry-docks-open
@@ -286,7 +280,6 @@ events/battle-of-mynydd-carn
 events/battle-of-st-fagans
 events/beuno-at-clynnog-fawr
 events/bleddyn-ap-cynfyn
-events/bomb-at-the-temple-of-peace
 events/bran-fendigaid-brings-the-faith-from-rome
 events/british-bishops-at-arles
 events/brutus-comes-to-the-island-of-britain
@@ -314,7 +307,6 @@ events/copper-at-parys-mountain-1768
 events/copper-bolts-for-the-navy
 events/copper-from-the-great-orme
 events/copperopolis
-events/counties-with-welsh-names
 events/cranogwen-edits-y-frythones
 events/cunedda-comes-to-gwynedd
 events/cwmbran
@@ -439,7 +431,6 @@ events/tewdrig-at-tintern
 events/that-try
 events/the-1868-election
 events/the-aberfan-tribunal-reports
-events/the-abergele-martyrs
 events/the-alleluia-victory
 events/the-ambush-at-coed-eulo
 events/the-amphitheatre-at-caerleon
@@ -453,7 +444,6 @@ events/the-bishops-palace-at-st-davids
 events/the-black-book-of-carmarthen
 events/the-black-chair
 events/the-book-of-iorwerth
-events/the-book-of-llandaf
 events/the-book-of-taliesin
 events/the-bretons-at-the-gorsedd
 events/the-caergwrle-bowl
@@ -472,10 +462,8 @@ events/the-druids-of-mon
 events/the-elan-valley-water-opens
 events/the-elegy-for-llywelyn
 events/the-empire-games-in-cardiff
-events/the-equals-sign
 events/the-evacuees-arrive
 events/the-faith-of-christ-reaches-britain
-events/the-family-at-trefeca
 events/the-fed
 events/the-ffestiniog-railway-carries-passengers
 events/the-ffestiniog-railway-opens
@@ -498,7 +486,6 @@ events/the-french-land
 events/the-future-generations-act
 events/the-glamorganshire-canal-opens
 events/the-golden-era-begins
-events/the-gorsedd-joins-the-eisteddfod
 events/the-government-of-wales-act
 events/the-great-copper-smoke-trial
 events/the-great-revival
@@ -523,7 +510,6 @@ events/the-millennium-stadium
 events/the-mills-of-the-west
 events/the-miners-buy-tower
 events/the-miners-strike
-events/the-mines-royal-act-frees-the-mines-of-wales
 events/the-mold-gold-cape
 events/the-mumbles-railway
 events/the-national-eisteddfod
@@ -571,7 +557,6 @@ events/the-welsh-rise-against-the-normans
 events/the-welsh-rugby-union
 events/the-white-book-of-rhydderch
 events/the-wisest-of-kings
-events/the-womens-peace-petition
 events/thomas-button-in-hudson-bay
 events/thomas-charless-schools
 events/tinkinswood
@@ -579,7 +564,6 @@ events/tinopolis
 events/tinplate-at-pontypool
 events/tintern-abbey
 events/trer-ceiri
-events/twm-sion-cati
 events/tynged-yr-iaith
 events/urien-besieges-lindisfarne
 events/victory-at-bosworth
@@ -684,7 +668,6 @@ people/carbery-pryse
 people/carnhuanawc
 people/carwyn-jones
 people/caswallon
-people/catrin-glyndwr
 people/catrin-o-ferain
 people/caw-o-brydyn
 people/cawrdaf
@@ -738,7 +721,6 @@ people/dafydd-iwan
 people/dafydd-wigley
 people/dai-rees
 people/daniel-james-gwyrosydd
-people/daniel-owen
 people/daniel-rowland
 people/dannie-abse
 people/david-brunt
@@ -801,7 +783,6 @@ people/enid
 people/eugrad
 people/evan-james
 people/evan-james-williams
-people/evan-roberts
 people/ffili
 people/ffinan
 people/ffraid
@@ -820,7 +801,6 @@ people/glyn-jones
 people/goewin
 people/gofan
 people/goronwy-owen
-people/grace-williams
 people/griffith-jones
 people/gronw-pebr
 people/gruff-rhys
@@ -881,7 +861,6 @@ people/iestyn
 people/iestyn-ap-gwrgant
 people/ieuan-ap-sulien
 people/ieuan-gwas-padrig
-people/ifor-williams
 people/ilar
 people/ioan-gruffudd
 people/iolo-goch
@@ -900,7 +879,6 @@ people/jim-griffiths
 people/john-ap-john
 people/john-cale
 people/john-davies-mallwyd
-people/john-dee
 people/john-evans-waunfawr
 people/john-frost
 people/john-gibson
@@ -913,7 +891,6 @@ people/john-morris-jones
 people/john-penry
 people/john-price
 people/john-rhys
-people/john-williams-archbishop
 people/jonathan-roose
 people/jpr-williams
 people/julia-gillard
@@ -925,7 +902,6 @@ people/katherine-jenkins
 people/keir-hardie
 people/kelly-jones
 people/ken-follett
-people/kyffin-williams
 people/lady-llanover
 people/lady-rhondda
 people/laura-ashley
@@ -966,7 +942,6 @@ people/marchell
 people/maredudd-ab-owain
 people/margaret-price
 people/marged-ferch-ifan
-people/mark-hughes
 people/martin-evans
 people/martyn-lloyd-jones
 people/mary-dillwyn
@@ -1085,7 +1060,6 @@ people/sulien-sant
 people/t-e-lawrence
 people/t-gwynn-jones
 people/t-llew-jones
-people/talhaearn
 people/tangwn
 people/tanni-grey-thompson
 people/taron-egerton
@@ -1146,7 +1120,6 @@ places/bangor
 places/basingwerk
 places/bigpit
 places/blaenavon
-places/caerdrewyn
 places/caergybi
 places/caerytwr
 places/carewcross
@@ -1205,7 +1178,6 @@ places/talacharn
 places/talley
 places/tintern
 places/tomenymur
-places/trefeca
 places/trefflemin
 places/treffynnon
 places/tretower
@@ -1217,7 +1189,6 @@ places/waterfront-museum
 places/westgate
 places/wmc
 places/wool-museum
-places/ybala
 places/ygaer
 places/yrysgwrn
 saints/brycheiniog
@@ -1682,7 +1653,6 @@ towns/ebbw-vale
 towns/ferndale
 towns/fishguard
 towns/flemingston
-towns/flint
 towns/gelligaer
 towns/goodwick
 towns/greenfield

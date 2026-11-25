@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-25", "Thirty more pages made fuller", "Deg ar hugain yn rhagor o dudalennau yn llawnach",
+     "Five-minute reads or more, in English and Welsh: Evan Roberts, Daniel Owen, Kyffin Williams, Grace Williams, Ifor Williams, Talhaearn, John Dee, Catrin Glyndŵr, Archbishop John Williams and Mark Hughes; Flint, Bala, Caerdrewyn and Trefeca; Armes Prydein, the Book of Llandaf, Twm Siôn Cati, the women’s peace petition, the Gorsedd joining the Eisteddfod, Welsh county names, the equals sign, the Mines Royal Act, the Abergele Martyrs and the Temple of Peace; and battles at Usk, Campstone Hill, Maes Cogwy, Glywysing and Llanrwst.",
+     "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Evan Roberts, Daniel Owen, Kyffin Williams, Grace Williams, Ifor Williams, Talhaearn, John Dee, Catrin Glyndŵr, yr Archesgob John Williams a Mark Hughes; y Fflint, y Bala, Caerdrewyn a Threfeca; Armes Prydein, Llyfr Llandaf, Twm Siôn Cati, deiseb heddwch y menywod, yr Orsedd yn ymuno â’r Eisteddfod, enwau Cymraeg y siroedd, yr arwydd hafal, Deddf y Mwynfeydd Brenhinol, Merthyron Abergele a’r Deml Heddwch; a brwydrau Brynbuga, Campstone, Maes Cogwy, Glywysing a Llanrwst.",
+     "person-evan-roberts.html"),
     ("2026-11-24", "Harlech Castle in 3D, made new again", "Castell Harlech mewn 3D, wedi’i wneud o’r newydd",
      "I have rebuilt my 3D Harlech of about 1325 with finer stonework, truer doors and windows, and the small postern gate between the northern towers, shut with its timber door above the worn track down onto Castle Rock. Walk round it, from the eastern bridge to the Water Gate on the sea.",
      "Rwyf wedi ailadeiladu fy Harlech 3D o tua 1325 gyda gwaith cerrig manylach, drysau a ffenestri cywirach, a’r porth bach cefn rhwng y tyrau gogleddol, ar gau gyda’i ddrws pren uwchben y llwybr treuliedig i lawr at Graig y Castell. Crwydrwch o’i amgylch, o’r bont ddwyreiniol hyd at Borth y Dŵr ar y môr.",
