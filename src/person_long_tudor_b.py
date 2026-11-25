@@ -125,7 +125,7 @@ LONG["john-dee"] = dict(
         "## Mordwywr a’r Ymerodraeth Brydeinig",
         "O’r 1560au dysgai Dee fordwyo i fasnachwyr Cwmni Muscovy ac i fyfyrwyr yn ei dŷ ym Mortlake, a chefnogodd a chynghorodd fordeithiau darganfod Frobisher. Ef oedd y cyntaf i fathu’r ymadrodd “Ymerodraeth Brydeinig”, ac yn 1577 cyhoeddodd General and Rare Memorials pertayning to the Perfect Arte of Navigation, ei weledigaeth o lynges fawr, gydag Elisabeth wrth y llyw ar long ar ei wynebddalen.[[cite:g68-rmg-dee]]",
         "## Euclid yn Saesneg",
-        "Dengys ei ragymadrodd dysgedig i’r argraffiad Saesneg cyntaf o Euclid, yn 1570, ei fedr a’i ddysg mawr mewn mathemateg. Ysgrifennodd saith deg naw o weithiau i gyd, a’r rhan fwyaf ohonynt mewn llawysgrif o hyd.[[cite:pt-dee-dwb]]",
+        "Dengys ei ragymadrodd dysgedig i’r argraffiad Saesneg cyntaf o Euclid, yn 1570, ei fedr a’i ddysg fawr mewn mathemateg. Ysgrifennodd saith deg naw o weithiau i gyd, a’r rhan fwyaf ohonynt mewn llawysgrif o hyd.[[cite:pt-dee-dwb]]",
         "## Ei flynyddoedd olaf",
         "Yn 1595 gwnaeth y frenhines ef yn warden y coleg ym Manceinion, lle bu hyd 1604. Bu farw ym mis Rhagfyr 1608, gŵr o fedr a dysg diamheuol mewn mathemateg a seryddiaeth.[[cite:pt-dee-dwb]]",
     ],

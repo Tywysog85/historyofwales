@@ -86,7 +86,7 @@ LONG["town-brecon"] = dict(rich=True, en=[
     "|| Sefydlu’r castell Normanaidd | 1093[[cite:g02-cadw-breconcathedral]]",
     "|| Eglwys gadeiriol | er 1923[[cite:g02-cadw-breconcathedral]]",
     "## Teyrnas Brychan",
-    "Olynodd Brychan, yn y 5ed ganrif, i deyrnas Garthmadryn, a ailenwyd wedyn yn Frycheiniog ar ei ôl. Mae hen hanes ei linach, De Situ Brecheniauc, yn rhoi iddo un mab ar ddeg a phump merch ar hugain, Cynog a Gwladys yn eu plith, ac mae ei deulu yn un o dri llwyth saint Cymru.[[cite:g02-dwb-brychan]]",
+    "Olynodd Brychan, yn y 5ed ganrif, i deyrnas Garthmadryn, a ailenwyd wedyn yn Frycheiniog ar ei ôl. Mae hen hanes ei linach, De Situ Brecheniauc, yn rhoi iddo un mab ar ddeg a phum merch ar hugain, Cynog a Gwladys yn eu plith, ac mae ei deulu yn un o dri llwyth saint Cymru.[[cite:g02-dwb-brychan]]",
     "## Y Gaer",
     "I’r gorllewin o’r dref mae’r Gaer, caer Rufeinig a ddaliwyd gan uned o wŷr meirch tua 500 o gryfder ar ddiwedd y ganrif gyntaf a dechrau’r ail. Cloddiodd Mortimer Wheeler hi yn 1924–25, ac mae ei phyrth gorllewinol, deheuol a dwyreiniol i’w gweld o hyd.[[cite:g02-coflein-ygaer]]",
     "## Castell a phriordy",

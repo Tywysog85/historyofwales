@@ -276,5 +276,5 @@ ADD["daniel-rowland"] = dict(en=[
     "## Llangeitho heddiw",
     "Daliai tad Daniel fywoliaeth Nantcwnlle a Llangeitho, a daeth Daniel yn gurad yno i’w frawd John. Dan ei weinidogaeth daeth Llangeitho yn ganolfan Methodistiaeth Cymru, gyda miloedd yn ymgynnull ar Suliau cymun. Fe’i bwriwyd o’i guradiaeth tua 1763, ond daliodd y bobl i ddod, a phan fu farw ar 16 Hydref 1790 fe’i claddwyd yn Llangeitho.[[cite:pt-rowland-dwb,ag-dwb-rowland]]",
     "## Cwrt Mawr",
-    "Yng Nghwrt Mawr, ger Llangeitho, y ganed Annie Jane Hughes Griffiths yn 1873, un o ddeg o blant. Yn 1924 cariodd hi a thair cydymaith i America, mewn cist dderw, ddeiseb heddwch 390,296 o fenywod Cymru, yn galw ar fenywod America i bwyso ar eu gwlad i ymuno â Chynghrair y Cenhedloedd, a chawsant gwrdd â’r Arlywydd Calvin Coolidge yn y Tŷ Gwyn.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
+    "Yng Nghwrt Mawr, ger Llangeitho, y ganed Annie Jane Hughes Griffiths yn 1873, un o ddeg o blant. Yn 1924 cariodd hi a thri chydymaith i America, mewn cist dderw, ddeiseb heddwch 390,296 o fenywod Cymru, yn galw ar fenywod America i bwyso ar eu gwlad i ymuno â Chynghrair y Cenhedloedd, a chawsant gwrdd â’r Arlywydd Calvin Coolidge yn y Tŷ Gwyn.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
 ])

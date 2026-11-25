@@ -210,7 +210,7 @@ LONG["ifan-ab-owen-edwards"] = dict(
         "Yn rhifyn Ionawr 1922 o Cymru’r Plant ysgrifennodd lythyr at blant Cymru, yn gofyn iddynt ymuno â mudiad newydd i ieuenctid Cymru. Y llythyr hwnnw a sefydlodd Urdd Gobaith Cymru.[[cite:pm-iaoe-dwb,ma-urdd-history]] Cyfarfu clwb ieuenctid cyntaf yr Urdd yr un flwyddyn yn Nhreuddyn, sir y Fflint.[[cite:g53-hlf-treuddyn]]",
         "## Gwersylloedd ac eisteddfodau",
         "Yn 1928 arweiniodd wersyll cyntaf yr Urdd yn Llanuwchllyn. Daeth gwersylloedd parhaol yn Llangrannog yn 1932 a Glan-llyn yn 1950. Dechreuodd Eisteddfod yr Urdd yn 1929, yna mabolgampau, mordeithiau, gwersyll i ddysgwyr Cymraeg, gwersyll rhyngwladol, a chynghrair bêl-droed gyda’i chwpan Urdd ei hun.[[cite:pm-iaoe-dwb]]",
-        "Galwodd ei gofiannydd ef yn ŵr o weledigaeth ac yn realydd, arweinydd a allai ennill pob math o bobl i’w gynlluniau beiddgar, a gam o flaen ei oes bob amser.[[cite:pm-iaoe-dwb]]",
+        "Galwodd ei gofiannydd ef yn ŵr o weledigaeth ac yn realydd, arweinydd a allai ennill pob math o bobl i’w gynlluniau beiddgar, a cham o flaen ei oes bob amser.[[cite:pm-iaoe-dwb]]",
         "## Yr ysgol Gymraeg",
         "Yn 1939, trwy ei ymdrechion ef, agorodd yr Urdd ysgol Gymraeg yn Aberystwyth, Ysgol Gymraeg yr Urdd. Beth bynnag a ddywedai eraill, cyfrifai mai hwn oedd y peth mwyaf llwyddiannus a gwerthfawr y bu ganddo ran ynddo erioed.[[cite:pm-iaoe-dwb]]",
         "## Lluniau a ffilmiau",
