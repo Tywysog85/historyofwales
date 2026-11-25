@@ -227,3 +227,6 @@ MORE["science"] = dict(en=[
     "Aeth William Preece, a aned yng Nghaernarfon yn 1834, i ddarlithoedd Michael Faraday ar drydan yn ŵr ifanc, a daeth yn brif beiriannydd Swyddfa’r Post. Cefnogodd y Guglielmo Marconi ifanc, ac ym mis Mai 1897 anfonodd Marconi y signal radio cyntaf ar draws y môr agored, rhwng Trwyn Larnog ac Ynys Echni.[[cite:g21-graces-preece,g08-bbc-marconi]] Mae’r Gymdeithas Frenhinol yn dal i roi Medal Hughes, a ddyfarnwyd gyntaf yn 1902, am waith mawr ym maes ynni, er cof am David Edward Hughes.[[cite:g33-rs-hughesmedal]]",
     "Yn 1967 daeth y prawf anadl ar ochr y ffordd i rym, a sefydlodd Tom Parry Jones Lion Laboratories yng Nghaerdydd. Rhoddodd ei Alcolmeter electronig cludadwy, maint paced sigaréts, brawf mwy dibynadwy i’r heddlu ar ymyl y ffordd, ac enillodd Wobr y Frenhines am Gyflawniad Technolegol yn 1980.[[cite:g57-tel-tpj]]",
 ])
+from ref_topics_gsd import MORE_GSD as _MORE_GSD  # noqa: E402  five-minute top-ups, 25 Nov 2026 (src/ref_topics_gsd.py)
+for _k, _v in _MORE_GSD.items():
+    MORE[_k] = dict(en=list(MORE.get(_k, {}).get("en", [])) + _v["en"], cy=list(MORE.get(_k, {}).get("cy", [])) + _v["cy"])

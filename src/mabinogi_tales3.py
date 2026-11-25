@@ -254,3 +254,8 @@ TALES = [
     ("Morfa Rhianedd", "Morfa Rhianedd", 53.315, -3.81, "The shore near Llandudno where Elffin’s horse won the race and the cauldron of gold was found.", "Y morfa ger Llandudno lle enillodd march Elffin y ras a lle cafwyd y pair aur.", ""),
    ]),
 ]
+
+import mabinogi_gsd as _MG  # noqa: E402  five-minute top-ups, 25 Nov 2026 (src/mabinogi_gsd.py)
+for _t in TALES:
+    if _t["id"] in _MG.MORE:
+        _t["pEn"], _t["pCy"] = list(_t["pEn"]) + _MG.MORE[_t["id"]]["en"], list(_t["pCy"]) + _MG.MORE[_t["id"]]["cy"]
