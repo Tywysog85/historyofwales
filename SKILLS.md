@@ -185,3 +185,8 @@ A new Menu link shows on its section page by itself. Each Menu group starts with
 - Why the People page slipped through: its own phone rule in v6.css (`#people .chips`) still swiped after the Timeline and Search were fixed by ID. head.html now also has a catch-all: on phones `.chips` and any box holding `.chip`s wraps.
 - To sweep built pages: serve `_site` on port 8765, then `node tools/phone_rows_test.js pages.txt` (390 px wide; lists anything wider than its box). Include each section's index.html: a random sample of article pages missed every filter page.
 - Two-a-row chip with dates: chip `display: grid; grid-template-columns: auto 1fr auto`, dates `grid-column: 2; grid-row: 2`, count `grid-column: 3`.
+
+### Cysill round three (25 November 2026)
+- 17,755 sentences (changed events, battles, towns, long reads), 46 fixes. `tools/cysill/fixengine.py` `run(FIX, root, apply)` applies (old, new) pairs across `src/` (never `src/library_texts/`) and names phrases split over a Python string break, to fix by hand.
+- Cysill's auto-correct can change the text it shows (`gros mont` became `gros mhont`), so check a flag against the source before "fixing" it.
+- More slips: `ym mlynyddoedd`, `fe’i hunwyd`, `y Ddeddf hon`, `un flynedd a deugain`, `pum troedfedd`/`phum tunnell` (pum before a noun), `dau o Duduriaid`, `y cadarnle`, `y floedd`, `y burfa`, `y wlanen`, `y dynged`, `yr wrogaeth`, `y brydyddiaeth`.

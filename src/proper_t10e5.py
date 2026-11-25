@@ -95,7 +95,7 @@ CITES = {
         t="Census of England and Wales, 1911: Welsh language report",
         by=("Census report on the University of Portsmouth’s Vision of Britain site", "Adroddiad y cyfrifiad ar wefan Vision of Britain Prifysgol Portsmouth"),
         note=("Of persons over three years of age in Wales and Monmouthshire, 43.5 per cent were returned as Welsh speakers: 35.0 per cent speaking Welsh and English and 8.5 per cent Welsh only.",
-              "O bobl dros dair oed yng Nghymru a Mynwy, cofnodwyd 43.5 y cant yn siaradwyr Cymraeg: 35.0 y cant yn siarad Cymraeg a Saesneg ac 8.5 y cant Gymraeg yn unig."),
+              "O bobl dros dair oed yng Nghymru a Mynwy, cofnodwyd 43.5 y cant yn siaradwyr Cymraeg: 35.0 y cant yn siarad Cymraeg a Saesneg ac 8.5 y cant Cymraeg yn unig."),
         url="https://www.visionofbritain.org.uk/census/EW1911WEL/4",
         lang="en",
     ),
