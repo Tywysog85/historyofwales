@@ -102,6 +102,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Daily check: which visited pages to measure (25 Nov 2026)
+GoatCounter's `pages` list covers 30 days and Search Console's covers the week, with no per-day page split, so the daily check measures the union of both (about 480 paths; ~385 are content pages) after one build. Merge them into `{path: count}` and measure the English twin of each (/cy/ via `routes.SECTIONS`). The build takes about 25 minutes; start it while the PC fetches. Top-ups go in `src/five_gsc<ddmm><a-c>.py`, titles in the next `seo_gsc.py` batch.
+
 ### Six more of Ifan's 3D models at once, and a group for abbeys (25 Nov 2026)
 - Stage `<id>.html`, `<id>-preview.jpg` and `website-embed.txt` from each `outputs` folder in one call, write each `RECONS` line first (title, card, two paragraphs in "I", sources from the embed file), then run `tools/add_recon.py` for each; it now prints how many stop fixes it made.
 - His 25 Nov viewers set the stop view in other ways: `fix_stops()` also wraps the fov in `__hwStop()` (wider phone view only for stops his code leaves alone) and turns the land check off before every jump (`X.updateProjectionMatrix(),X.position.copy(`). Caerphilly pulls back on phones itself, so 2 fixes there is right.
