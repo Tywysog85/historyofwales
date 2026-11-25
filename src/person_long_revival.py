@@ -471,7 +471,7 @@ LONG["william-edwards"] = dict(
         "## Bachgen o’r Groes-wen",
         "Ganed William yn Nhŷ Canol, fferm yn y Groes-wen ym mhlwyf Eglwysilan, a’i fedyddio ar 8 Chwefror 1719, mab Edward Dafydd. Bu farw ei dad yn 1726 a magodd ei fam ef ym Mryn-tail, fferm arall yn y Groes-wen, a fu’n gartref iddo weddill ei oes. Ychydig o amser a fu i’r ysgol, ond câi wersi rhifyddeg gan gymydog gyda’r nos.[[cite:pv-wedwards-dwb,g61-smiles-edwards]]",
         "## Y codwr waliau a’i dysgodd ei hun",
-        "Roedd ganddo ddawn i adeiladu. Roedd ei waliau cerrig sychion mor daclus nes bod ffermwyr yr holl ardal am iddo godi a thrwsio’u rhai hwy. Tua un ar hugain oed cododd efail haearn yng Nghaerdydd, gan ddysgu Saesneg yno gan ei landlord, pobydd dall o’r enw Rosser, a chyn hir roedd yn codi plastai, melinau ac efeiliau ym mhobman cyn i’w gyfle mawr ddod.[[cite:g61-smiles-edwards,pv-wedwards-dwb]]",
+        "Roedd ganddo ddawn i adeiladu. Roedd ei waliau cerrig sychion mor daclus nes bod ffermwyr yr holl ardal am iddo godi a thrwsio’u rhai hwy. Tua un ar hugain oed cododd efail haearn yng Nghaerdydd, gan ddysgu Saesneg yno gan ei landlord, pobydd dall o’r enw Rosser, a chyn hir roedd yn codi plastai, melinau a gefeiliau ym mhobman cyn i’w gyfle mawr ddod.[[cite:g61-smiles-edwards,pv-wedwards-dwb]]",
         "## Gweinidog y Groes-wen",
         "Tua dwy ar hugain oed dechreuodd bregethu, dan ddylanwad Edmund Jones, yr “Hen Broffwyd”. Yn 1743 codwyd tŷ cwrdd bychan yn y Groes-wen, ac yn 1745 daeth y gynulleidfa’n eglwys Annibynnol a William Edwards yn un o’i gweinidogion. Gwasanaethodd hi weddill ei oes, o’i fferm ym Mryn-tail, a bu’n weinidog arni hyd y diwedd.[[cite:pv-wedwards-dwb]]",
         "## Y bont dros afon Taf",

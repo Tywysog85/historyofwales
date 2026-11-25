@@ -194,3 +194,8 @@ A new Menu link shows on its section page by itself. Each Menu group starts with
 Cards and panels use `border: 1px solid var(--edge)` (soft gold, `:root` in `src/v6.css`) all round, never a thick coloured `border-left`.
 `src/card_borders.py` runs at the start of the build and stops it on any rule with a full border plus a thick left edge
 (`python3 src/card_borders.py` lists them; `/* edge-ok */` inside a rule for a real exception). Quote bars are left alone.
+
+### Cysill round five, part one (25 November 2026)
+- Welsh added 15–22 Nov had never been checked: build the site at the last main commit of 15 Nov (`git log --first-parent main --before=2026-11-16`) and at a7abd0a7, and keep sentences that are on today's site and the 22 Nov site but not the 15 Nov one: 85,947 sentences, done in parts by section. Part one, people pages: 23,750 sentences, 53 fixes.
+- `fe’i` takes `h` before a vowel only when "her/it (feminine)": `fe’i haddysgwyd hi`, but `fe’i addysgwyd` (him). Round three wrongly gave `fe’i hunwyd` for Harri; put back.
+- `pick.py` runs on import (writes `rhan-*.txt` and `picked.tsv`), so never `from pick import welsh` in another script without deleting those files after.

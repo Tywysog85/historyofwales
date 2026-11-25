@@ -91,7 +91,7 @@ LONG["james-mansergh"] = dict(
         "The lakes he made in Cwm Elan are now loved by walkers and bird watchers, but the old valley is remembered too. Its story, and the story of Llanwddyn and Capel Celyn, is told in my long read Water and the drowned valleys.[[cite:dv-evt-lost]]",
     ],
     cy=[
-        "James Mansergh oedd y peiriannydd a ddaeth â dŵr Cwm Elan, yn y bryniau i’r gorllewin o Raeadr Gwy, dri milltir a saith deg i Birmingham. Mae ei argaeau’n sefyll o hyd, mae’r llynnoedd y tu ôl iddynt ymhlith y prydferthaf yng Nghymru, ac mae’r dŵr yn dal i redeg i’r ddinas drwy ei draphont heb un pwmp.[[cite:dv-graces-mansergh,dv-evt-building]]",
+        "James Mansergh oedd y peiriannydd a ddaeth â dŵr Cwm Elan, yn y bryniau i’r gorllewin o Raeadr Gwy, dair milltir a saith deg i Birmingham. Mae ei argaeau’n sefyll o hyd, mae’r llynnoedd y tu ôl iddynt ymhlith y prydferthaf yng Nghymru, ac mae’r dŵr yn dal i redeg i’r ddinas drwy ei draphont heb un pwmp.[[cite:dv-graces-mansergh,dv-evt-building]]",
         "|| Ganed | 1834, Caerhirfryn[[cite:dv-graces-mansergh]]",
         "|| Gwaith | Peiriannydd sifil cyflenwadau dŵr a charthffosiaeth[[cite:dv-graces-mansergh]]",
         "|| Ei gamp fawr | Cynllun dŵr Cwm Elan i Birmingham, a agorwyd 21 Gorffennaf 1904[[cite:dv-graces-mansergh,dv-evt-building]]",
@@ -107,7 +107,7 @@ LONG["james-mansergh"] = dict(
         "Cynllun Mansergh oedd cadwyn o argaeau i fyny Cwm Elan: Caban Coch, Garreg Ddu, Pen-y-garreg a Chraig Goch. Gosodwyd rheilffordd o Raeadr i gludo cerrig a dynion, a chodwyd pentref o gytiau i’r gweithwyr, gydag ysbyty, ysgol, llyfrgell, a llety lle câi pob newydd-ddyfodiad ei olchi a’i archwilio cyn cael dod i mewn.[[cite:dv-evt-building]]",
         "Y cwm a dalodd y pris. Aeth ei ffermydd, ysgol, eglwys, a’r ddau dŷ lle bu’r bardd Shelley yn aros, Cwm Elan a Nantgwyllt, dan y dŵr, a bu’n rhaid i tua chant o bobl adael.[[cite:dv-evt-lost,dv-pcw-elan]]",
         "## Dŵr drwy ddisgyrchiant yn unig",
-        "Ni ellir gweld rhan glyfraf y cynllun. O dŵr y Foel yng Nghaban Coch mae’r dŵr yn cychwyn am gronfa Frankley ar gyrion Birmingham, tua thri milltir a saith deg i ffwrdd, drwy dwneli a phibellau. Gosododd Mansergh y draphont gyfan ar oledd ysgafn, 1 mewn 2,300 ar gyfartaledd, fel bod y dŵr yn llifo yr holl ffordd drwy ddisgyrchiant yn unig. Dros ganrif yn ddiweddarach mae’n dal i wneud hynny.[[cite:dv-evt-building,dv-pcw-elan]]",
+        "Ni ellir gweld rhan glyfraf y cynllun. O dŵr y Foel yng Nghaban Coch mae’r dŵr yn cychwyn am gronfa Frankley ar gyrion Birmingham, tua thair milltir a saith deg i ffwrdd, drwy dwneli a phibellau. Gosododd Mansergh y draphont gyfan ar oledd ysgafn, 1 mewn 2,300 ar gyfartaledd, fel bod y dŵr yn llifo yr holl ffordd drwy ddisgyrchiant yn unig. Dros ganrif yn ddiweddarach mae’n dal i wneud hynny.[[cite:dv-evt-building,dv-pcw-elan]]",
         "Ar 21 Gorffennaf 1904 daeth y Brenin Edward VII a’r Frenhines Alexandra i Gwm Elan i agor y cyflenwad, a Mansergh a’u tywysodd o amgylch y gweithfeydd. Ryw wythnos yn ddiweddarach dechreuodd y dŵr lifo i Birmingham yn ddi-dor.[[cite:dv-graces-mansergh,dv-evt-building]]",
         "## Ei flynyddoedd olaf",
         "Erbyn hynny roedd Mansergh ar frig ei broffesiwn. Bu’n Llywydd Sefydliad y Peirianwyr Sifil yn 1900–1901, ac yn 1901 fe’i gwnaed yn Gymrawd y Gymdeithas Frenhinol. Bu farw yn ei gartref yn Hampstead ar 15 Mehefin 1905, yn un ar ddeg a thrigain oed, a chariodd ei feibion ei gwmni yn ei flaen.[[cite:dv-ice-presidents,dv-graces-mansergh,dv-graces-wlmansergh]]",
