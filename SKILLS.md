@@ -109,6 +109,7 @@ GoatCounter's `pages` list covers 30 days and Search Console's covers the week, 
 - Stage `<id>.html`, `<id>-preview.jpg` and `website-embed.txt` from each `outputs` folder in one call, write each `RECONS` line first (title, card, two paragraphs in "I", sources from the embed file), then run `tools/add_recon.py` for each; it now prints how many stop fixes it made.
 - His 25 Nov viewers set the stop view in other ways: `fix_stops()` also wraps the fov in `__hwStop()` (wider phone view only for stops his code leaves alone) and turns the land check off before every jump (`X.updateProjectionMatrix(),X.position.copy(`). Caerphilly pulls back on phones itself, so 2 fixes there is right.
 - `group="abbey"` / `group="ancient"` in `RECONS` puts a model under "Abbeys in 3D" / "Ancient Sites in 3D" on courts.html (Ifan split them); Ifan's Dinefwr took /en/3d/dinefwr, so the older tour moved to /en/3d/dinefwr-tour (`PAGE_OF`, `pname()` and group "tour" in `src/courts.py`) . Since 25 Nov (Ifan) Wales in 3D shows only his own models in the "… in 3D" groups, and every other 3D page (Llys Rhosyr, the courts, Dolwyddelan, the older Dinefwr) under "Walk-Through Tours" at the foot (`courts_page` in build.py). Town pages show nearby models (`R3D.near_cards`, 10 km).
+- Sycharth (25 Nov evening) is `group="court"` ("Courts in 3D", just under the castles); the older Sycharth tour moved to /en/3d/sycharth-tour the same way as Dinefwr (`PAGE_OF`). His Sycharth had no `website-embed.txt`: the sources are the links in the viewer's own notes.
 - Test copies: `python3 tools/recon_test_copy.py <id> <dir>` adds `window.__h` for `tools/recon_stops_test.js` (which now finds any `button[data-view]`).
 
 ### A tap-to-read map of place-names (25 Nov 2026)
@@ -127,6 +128,11 @@ GoatCounter's `pages` list covers 30 days and Search Console's covers the week, 
 - `src/five.py` covers person/event/place/town/battle/book/legend/realm/saints/trail. Topic, visit, age and Mabinogion pages take extra prose from small hooks: `ref_topics_gsd.py` (MORE_GSD), `visit_gsd.py`, `ages_gsd.py`, `mabinogi_gsd.py`; their sources sit in a `five_*.py` with `ADD = {}` so cites resolve.
 - Bing reads `<meta http-equiv="content-language">` (now on every EN and CY page, `src/welshpages.py`) more than hreflang.
 - Measure many searched pages at once: map `/cy/<folder>/` to its English twin with `routes.SECTIONS`, then `short_reads.words`.
+
+### Dates in `<time>`, and "Cymraeg" never as "Cymraeg-language" (25 Nov 2026)
+A bare `<time>` must hold only a machine date, so `src/timetag.py` (run in `write()`) turns each into `<time datetime="1282">` for a plain AD year, else `<span class="tm">`; `fix_css` makes every `time` selector also match `.tm`, so nothing looks different. Write `<time>` as before.
+`src/cymraeg_rule.py`: "Welsh-language X" → "Cymraeg X", "Welsh-medium education" → "education in Cymraeg", "Welsh-medium school" → "Cymraeg school"; the build log lists any "Cymraeg-language"/"Cymraeg-medium" left. Put a publication's exact title in `<cite>` so the rule leaves it alone.
+The home page language redirect only runs on the bare home address and goes to /cy/ (never string edits on other addresses, which made /cy/cy/).
 
 ### Seventh site check fixes (25 Nov 2026)
 - CSS a script draws (word of the day in `src/welsh.js`) was cut by the unused-CSS shrinker: list such scripts in `late` in `build.py` `shared_assets()`.

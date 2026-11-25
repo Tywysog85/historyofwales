@@ -199,6 +199,37 @@ RECONS = [
                ("Timothy Darvill and Geoffrey Wainwright, Neolithic and Bronze Age Pembrokeshire (2016), pp. 85–87",
                 "https://eprints.bournemouth.ac.uk/26806/1/Darvill%20%26%20Wainwright%202016.pdf"),
                ("Royal Commission (Coflein), Pentre Ifan, 101450", "https://coflein.gov.uk/en/sites/101450")]),
+    dict(id="sycharth", place="sycharth", era="glyndwr", mb=71, group="court",
+         title=("Sycharth in about 1400", "Sycharth tua 1400"),
+         card=("Cross the bridge into Owain Glyndŵr’s court on its green mound, with its hall, mill and fishpond, in the summer of 1400.",
+               "Croeswch y bont i lys Owain Glyndŵr ar ei domen werdd, gyda’i neuadd, ei felin a’i bysgodlyn, yn haf 1400."),
+         about=[
+             ("I made this 3D reconstruction of Sycharth myself. It shows the court of Owain Glyndŵr and Marred, his wife, in the "
+              "summer of 1400, in the Cynllaith valley: the bridge and the gate, the great hall in the lower court, the upper chambers "
+              "and the lodging on the mound, the kitchen and bakehouse, the barn, the corn mill and the wider estate. Iolo Goch had "
+              "praised its welcome some ten years before, and the court was burned in 1403.",
+              "Gwnes i’r ailgread 3D hwn o Sycharth fy hun. Mae’n dangos llys Owain Glyndŵr a Marred ei wraig yn haf 1400, yn "
+              "nyffryn Cynllaith: y bont a’r porth, y neuadd fawr yn y llys isaf, yr ystafelloedd uchaf a’r llety ar y domen, y gegin "
+              "a’r popty, yr ysgubor, y felin ŷd a’r ystad ehangach. Roedd Iolo Goch wedi canmol ei chroeso ryw ddeng mlynedd "
+              "ynghynt, a llosgwyd y llys yn 1403."),
+             ("The earthworks follow Cadw’s record: a mound about 50 metres across and 10.6 metres high, with a summit of 26 metres and "
+              "a lower court about 64 metres across on its south-west side. Digging on the summit found two timber buildings, with "
+              "window glass, lead, nails and blue roofing slate, and the great hall stands in the lower court as Cadw reads it. Iolo’s "
+              "poem gives the joined roof timbers, the chambers, the chimneys, the bridge, the gate and the oven, the orchard, the "
+              "vineyard, the dovecote, the mill, the fishpond and the deer park. The heights, the roofs, the palisades and the "
+              "layout of the estate are my reconstruction; the hangings in the hall carry the four lions of Owain’s Great Seal.",
+              "Mae’r gwrthgloddiau yn dilyn cofnod Cadw: tomen tua 50 metr ar draws a 10.6 metr o uchder, gyda chopa o 26 metr a "
+              "llys isaf tua 64 metr ar draws ar ei hochr dde-orllewinol. Cafodd cloddio ar y copa hyd i ddau adeilad pren, gyda "
+              "gwydr ffenestri, plwm, hoelion a llechi to glas, ac mae’r neuadd fawr yn sefyll yn y llys isaf fel y mae Cadw yn ei "
+              "ddarllen. Mae cerdd Iolo yn rhoi’r coed to cydiedig, yr ystafelloedd, y simneiau, y bont, y porth a’r popty, y "
+              "berllan, y winllan, y golomendy, y felin, y pysgodlyn a’r parc ceirw. Fy ailgread i yw’r uchderau, y toeau, y "
+              "pyst-ffensys a chynllun yr ystad; mae’r llenni yn y neuadd yn dwyn pedwar llew Sêl Fawr Owain."),
+         ],
+         srcs=[("Cadw, scheduled monument record (the earthworks measured)", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3668&lang=en"),
+               ("Cadw, Owain Glyndŵr interpretation plan, section 9.2.1", "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOwainGlyndwr_EN.pdf#page=36"),
+               ("Royal Commission, On the trail of Owain Glyndŵr: Sycharth and Machynlleth", "https://rcahmw.gov.uk/on-the-trail-of-owain-glyndwr-sycharth-and-machynlleth/"),
+               ("Iolo Goch, his poem to Sycharth, in English", "https://www.owain-glyndwr.wales/pdf_files/IoloGochPoemSycharth.pdf"),
+               ("Museum Wales, the Great Seal of Owain Glyndŵr", "https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/")]),
 ]
 BY_PLACE = {r["place"]: r for r in RECONS}
 BY_ID = {r["id"]: r for r in RECONS}
@@ -216,7 +247,7 @@ def _v(rid):
 
 
 def ready(grp=None):
-    """The reconstructions whose files are in place. grp "castle", "abbey" or "ancient" gives one group."""
+    """The reconstructions whose files are in place. grp "castle", "court", "abbey" or "ancient" gives one group."""
     return [r for r in RECONS if os.path.exists(os.path.join(_STATIC, r["id"], "index.html"))
             and (grp is None or r.get("group", "castle") == grp)]
 

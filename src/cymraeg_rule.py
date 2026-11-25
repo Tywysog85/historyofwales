@@ -56,10 +56,13 @@ RULES = [   # (name, pattern, replacement); order matters
     ("(Welsh ‘", re.compile(r"(?<=\()((?:Old |Middle )?)Welsh(?=\s*$)"), r"\1Cymraeg"),
     ("the Welsh language", re.compile(r"\b[Tt]he Welsh language\b(?!-)"), "Cymraeg"),
     ("Welsh language", re.compile(r"\b(of|for|in|and|our|its|their|his|her|my|your|own|to|with|on|about|into|everyday|living|celebrate|strengthen|promote|promoting|protect|save|use|healthy|modern|spoken|written|literary|beautiful|ancient|old) Welsh language\b(?!-)(?! [a-z]+ing\b)"), r"\1 Cymraeg"),
-    ("Welsh-language", re.compile(r"\bWelsh-language\b"), "Cymraeg-language"),
-    ("Welsh language +noun", re.compile(r"\bWelsh language(?= [a-z])"), "Cymraeg-language"),
-    ("Welsh-speaking", re.compile(r"\b(non-)?Welsh([- ])(speaking|speakers?)\b"), lambda m: (m.group(1) or "") + "Cymraeg" + m.group(2) + m.group(3)),
-    ("Welsh-medium", re.compile(r"\bWelsh-medium\b"), "Cymraeg-medium"),
+    # "Cymraeg-language", "Cymraeg-medium" are not English (outside review, 25 Nov 2026): Cymraeg is a noun, so it stands
+    # before the noun on its own ("a Cymraeg poet", "Cymraeg television") or the phrase says "in Cymraeg".
+    ("Welsh-language", re.compile(r"\b[Ww]elsh[- ]language(?= [a-z])"), "Cymraeg"),
+    ("Welsh-language (end)", re.compile(r"\b[Ww]elsh-language\b"), "in Cymraeg"),
+    ("Welsh-speaking", re.compile(r"\b(non-)?Welsh([- ])(speaking|speakers?)\b"), lambda m: (m.group(1) or "") + "Cymraeg" + (m.group(2) if m.group(3) == "speaking" else " ") + m.group(3)),
+    ("Welsh-medium education", re.compile(r"\bWelsh-medium (education|teaching|learning|instruction)\b"), r"\1 in Cymraeg"),
+    ("Welsh-medium", re.compile(r"\b([Ww])elsh-medium\b"), "Cymraeg"),
     ("Learn Welsh", re.compile(r"\bLearn Welsh\b"), "Learn Cymraeg"),
     ("Welsh-English", re.compile(r"\bWelsh-English(?= (?:dictionary|dictionaries|glossary|word|words|vocabulary|translation))"), "Cymraeg-English"),
     ("Welsh–Latin", re.compile(r"\bWelsh(?=[–-](?:Latin|Breton|Cornish|Irish|French|Greek|Hebrew)\b)"), "Cymraeg"),
@@ -95,6 +98,8 @@ COUNT = {}
 EXAMPLES = {}
 WATCH = re.compile(r"(?<!thriving )\bWelsh\b(?= (?:language|speakers?|word|words|spelling)\b)|\b(?:speak|spoke|speaks|in|into) Welsh\b" + P)
 LEFT = {}
+COMPOUND = re.compile(r"\bCymraeg-(?:language|medium)\b")   # never English; the build lists any that come back
+COMPOUNDS = {}
 
 
 def fix_text(t, page=""):
@@ -108,6 +113,8 @@ def fix_text(t, page=""):
             EXAMPLES.setdefault(name, []).append((page, t.strip()[:160], new.strip()[:160])) if len(EXAMPLES.get(name, [])) < 400 else None
             t = new
     t = ARTICLE.sub(lambda m: m.group(1)[0] + " " + m.group(2), t)   # "an Cymro" never; "a Cymro"
+    for m in COMPOUND.finditer(t):
+        COMPOUNDS.setdefault(page, []).append(t[max(0, m.start() - 40):m.end() + 30].strip())
     for m in WATCH.finditer(t):   # what is left that still looks like the language, for the build to list
         LEFT.setdefault(page, []).append(t[max(0, m.start() - 50):m.end() + 30].strip())
     return t
@@ -214,4 +221,6 @@ def report():
     lines = [f"Cymraeg / Cymry rule (src/cymraeg_rule.py): {total} changes on English pages ({top})."]
     if LEFT:
         lines.append(f"  Still says 'Welsh' for the language on {len(LEFT)} page(s), please reword: " + "; ".join(f"{p}: …{v[0]}…" for p, v in list(LEFT.items())[:5]))
+    if COMPOUNDS:
+        lines.append(f"  'Cymraeg-language' / 'Cymraeg-medium' is not English, please reword on {len(COMPOUNDS)} page(s): " + "; ".join(f"{p}: …{v[0]}…" for p, v in list(COMPOUNDS.items())[:5]))
     return "\n".join(lines)
