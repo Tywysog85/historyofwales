@@ -521,20 +521,20 @@ NAV_GROUPS = [
                          ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
     ("People", "Pobl", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
                          ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig")]),
-    ("Topics", "Pynciau", [("explore-topics.html", "Overview", "Trosolwg"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
+    ("Topics", "Pynciau", [("explore-topics.html", "Topics Overview", "Trosolwg o’r Pynciau"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                          ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau")]),
-    ("Stories and Legends", "Straeon a Chwedlau", [("explore-stories.html", "Overview", "Trosolwg"), ("stories.html", "Long reads", "Erthyglau"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("legends.html", "Legends", "Chwedlau"),
+    ("Stories and Legends", "Straeon a Chwedlau", [("explore-stories.html", "Stories Overview", "Trosolwg o’r Straeon"), ("stories.html", "Long reads", "Erthyglau"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("legends.html", "Legends", "Chwedlau"),
                          ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
-    ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Overview", "Trosolwg"), ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("town-place-name-map.html", "Place-Name Map", "Map Enwau Lleoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
+    ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"), ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("town-place-name-map.html", "Place-Name Map", "Map Enwau Lleoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
                          ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
-    ("Books and Sources", "Llyfrau a Ffynonellau", [("explore-books.html", "Overview", "Trosolwg"), ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
+    ("Books and Sources", "Llyfrau a Ffynonellau", [("explore-books.html", "Books Overview", "Trosolwg o’r Llyfrau"), ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
                          ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("documents.html", "Sources and key documents", "Ffynonellau a dogfennau allweddol"),
                          ("further-reading.html", "Further reading", "Darllen pellach"), ("online-sources.html", "The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru"),
                          ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron")]),
-    ("Language and Learning", "Iaith a Dysgu", [("explore-learning.html", "Overview", "Trosolwg"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
+    ("Language and Learning", "Iaith a Dysgu", [("explore-learning.html", "Learning Overview", "Trosolwg o’r Dysgu"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
                          ("questions.html", "Quick answers", "Atebion cyflym"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("teachers.html", "For teachers", "I athrawon")]),
-    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("explore-3d.html", "Overview", "Trosolwg"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"),
+    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("explore-3d.html", "3D and Pictures Overview", "Trosolwg 3D a Lluniau"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"),
                          ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
                          ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
     ("Play", "Chwarae", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quizzes", "Cwisiau"),
@@ -3592,21 +3592,14 @@ def play_card(g):
 
 
 def play_cards(home=False):
-    """The games. On the home page the Daily challenge already has its own card beside On this day, so it is left out here,
-    and the last tile leads to all the games."""
-    games = [g for g in GAMES if not (home and g[1] == "daily")]
+    """The games. On the home page all of them, a different game in the big spot each day; a plain "See all games" link
+    sits under the grid (src/body.html), so no card pretends to be a game (outside review, 25 Nov 2026)."""
+    games = list(GAMES)
     if home:  # a different game in the big spot each day, and the rest in a new order (src/daily.py)
         order = DY.shuffled(games, 1282)
         k = HOME_DAY % len(order)
         games = order[k:] + order[:k]
-    out = "".join(play_card(g) for g in games)
-    if home:
-        faces = "".join(f'<span>{PX.card_img(g[0] if "#" not in g[0] else "", g[8]) or ""}</span>' for g in GAMES[:5])
-        out += (f'<a class="p-card p-all rv" href="play.html"><span class="p-faces" aria-hidden="true">{faces}</span>'
-                f'<div class="p-txt"><h3>{bi(f"All {len(GAMES)} games", f"Pob un o’r {len(GAMES)} gêm")}</h3>'
-                f'<p>{bi("Quizzes, a map game, Welsh names and more, with badges to collect.", "Cwisiau, gêm fap, enwau Cymraeg a mwy, gyda bathodynnau i’w casglu.")}</p></div>'
-                f'<span class="ar" aria-hidden="true">→</span></a>')
-    return out
+    return "".join(play_card(g) for g in games)
 
 
 PLAY_DATA = dict(
@@ -5488,7 +5481,7 @@ def census_table():
             f'<table><caption class="sr-only">{bi("Welsh speakers by census, Wales, people aged three and over", "Siaradwyr Cymraeg yn ôl y cyfrifiad, Cymru, pobl tair oed a hŷn")}</caption>'
             f'<thead><tr><th scope=col>{bi("Census", "Cyfrifiad")}</th><th scope=col>{bi("Could speak Welsh", "Yn gallu siarad Cymraeg")}</th></tr></thead><tbody>{rows}</tbody></table>'
             f'<p class="census-src">{bi("No census was taken in 1941. Figures from the census, 1891 to 2021 (Office for National Statistics);", "Ni chynhaliwyd cyfrifiad yn 1941. Ffigurau’r cyfrifiad, 1891 hyd 2021 (y Swyddfa Ystadegau Gwladol);")} '
-            f'<a href="{src}" target="_blank" rel="noopener">{bi("Welsh Government, Welsh language in Wales (Census 2021)", "Llywodraeth Cymru, y Gymraeg yng Nghymru (Cyfrifiad 2021)")} ↗</a></p></details>')
+            f'<a href="{src}" target="_blank" rel="noopener">{bi("Welsh Government,", "Llywodraeth Cymru,")} <cite>{bi("Welsh language in Wales (Census 2021)", "y Gymraeg yng Nghymru (Cyfrifiad 2021)")}</cite> ↗</a></p></details>')
 
 
 def revival_chart():
@@ -6270,6 +6263,7 @@ def write(path, text):
     if path.endswith(".html"):
         text = SH.polish(text)  # honest picture sizes, long thin pictures shown whole (src/sharp.py)
         text = strip_notes(text)  # our own notes in <!-- --> never reach the public page (site check, 24 Nov 2026)
+        text = TIMETAG.fix_html(text)  # <time datetime> only for real years, <span class="tm"> for the rest (src/timetag.py)
     if os.path.basename(path) in CYR.DATA_FILES and os.path.basename(os.path.dirname(path)) != "cy":
         text = CYR.fix_data(os.path.basename(path), text)   # Cymraeg and the Cymry in the English words the pages read (src/cymraeg_rule.py)
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -6491,6 +6485,7 @@ def shared_assets(pages):
     late = [read(f) for f in ("welshpages.py", "routes.py", "titlecase.py", "cites.py", "piccredits.py", "linkfix.py", "about.py", "contents.py", "menuon.py", "app.js")]
     late += [read("static", f) for f in os.listdir(os.path.join(SRC, "static")) if f.endswith(".js") and not f.startswith("court-") and f != "llys3d.js"]
     small_css, n_dead = CSSMIN.shrink(css, [_SCRIPTS_STYLE.sub("", t) for t in pages.values() if isinstance(t, str)] + late)
+    small_css = TIMETAG.fix_css(small_css)  # ".tm" dates look the same as <time> ones (src/timetag.py)
     print(f"site.css: {len(css) // 1024} KB -> {len(small_css) // 1024} KB ({n_dead} unused selectors left out)")
     css_tag = f'<link rel="stylesheet" href="site.css?v={_fp(small_css)}">\n'
     files["site.css"] = small_css
@@ -6675,6 +6670,7 @@ import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you 
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
+import timetag as TIMETAG  # noqa: E402  (<time> only for real dates: src/timetag.py)
 import cssmin as CSSMIN  # noqa: E402  (a smaller site.css: src/cssmin.py)
 import jsmin as JSMIN  # noqa: E402  (smaller scripts: src/jsmin.py)
 _SCRIPTS_STYLE = re.compile(r"<style\b.*?</style>", re.S)

@@ -99,8 +99,12 @@ def _first(doc, pattern):
 # everyone. The one exception is the bare home page (typing historyofwales.cymru), which takes a reader who chose Cymraeg
 # to cy/, unless they came from another page of the site. On any other page a small bar offers the page in their language.
 _STORED_OLD = 'try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}'
-HOME_PREF = ('<script>(function(){try{var r=document.referrer;if(localStorage.getItem("hc-lang")==="cy"&&!(r&&r.indexOf(location.origin+"/")===0))'
-             'location.replace(location.pathname.replace(/\\/(index\\.html)?$/,"/cy/")+location.search+location.hash)}catch(e){}})()</script>')
+# It follows the page's own <link rel="alternate" hreflang="cy"> (never string surgery on the address, which once sent
+# readers to /cy/cy/), and does nothing on a Welsh page or when the Welsh address is this one.
+HOME_PREF = ('<script>(function(){try{var r=document.referrer,a=document.querySelector(\'link[rel="alternate"][hreflang="cy"]\'),'
+             'u=a?a.href:location.origin+"/cy/";'   # this runs above the alternate links on the home page, so the Welsh home is the fallback
+             'if(document.documentElement.lang==="en"&&/^\\/(index\\.html)?$/.test(location.pathname)&&localStorage.getItem("hc-lang")==="cy"&&!(r&&r.indexOf(location.origin+"/")===0))'
+             'location.replace(u+location.search+location.hash)}catch(e){}})()</script>')
 CY_HEAD = ('<base href="../">\n<script>(function(){var P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState;'
            'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
            'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
@@ -353,7 +357,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
             cy = cy.replace(f'"@id":"{base_url}#webpage","url":"{base_url}","name":"History of Wales · Hanes Cymru"',
                             f'"@id":"{cy_url}#webpage","url":"{cy_url}","name":"Hanes Cymru · History of Wales"', 1)
             cy = cy.replace('"inLanguage":["en-GB","cy"],"primaryImageOfPage"', '"inLanguage":"cy","primaryImageOfPage"', 1)
-            cy = cy.replace('<em class="sr-only">Cymru: the history of Wales</em>', '<em class="sr-only">Cymru: hanes Cymru</em>', 1)
+            cy = cy.replace('aria-label="Cymru: the history of Wales"', 'aria-label="Cymru: hanes Cymru"', 1).replace('<span class="sr-only">: the history of Wales</span></h1>', '<span class="sr-only">: hanes Cymru</span></h1>', 1)
         cy = _cy_bread(cy, base_url)
         cy = _ld_lang(cy, "cy", cy_url, h1 if h1 and name != "index.html" else (title[:-len(_SUFFIX_CY)] if title.endswith(_SUFFIX_CY) else title), desc)
         cy = _cy_links(cy, name)
