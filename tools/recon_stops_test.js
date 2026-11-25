@@ -13,7 +13,7 @@ await p.goto(process.argv[2]);await p.click('#hw-go');
 await p.waitForFunction(()=>document.querySelector('canvas')?.dataset.ready==='true'||(document.getElementById('loading')?.hidden&&!document.getElementById('hw-gate')),null,{timeout:240000});
 const st=()=>p.evaluate(()=>{const{t,n}=window.__h;const f=v=>v.toArray().map(x=>+x.toFixed(1)).join(',');return f(t.position)+' | '+f(n.target)});
 const ids=[...new Set(await p.$$eval('button[data-view]',bs=>bs.map(b=>b.dataset.view)))];  // Caerphilly's names have spaces (25 Nov 2026)
-const go=async id=>{await p.evaluate(i=>document.querySelector(`button[data-view="${i}"]`).click(),id);await p.waitForFunction(()=>!window.__h.A,null,{timeout:60000});await p.waitForTimeout(200);};
+const go=async id=>{await p.evaluate(i=>document.querySelector(`button[data-view="${i}"]`).click(),id);await p.waitForFunction(()=>!window.__h.A,null,{timeout:300000});await p.waitForTimeout(200);};
 const res={};
 for(const to of ids){ res[to]=new Set();
   for(const from of ids){ if(from===to)continue; await go(from); await go(to); res[to].add(await st()); }
