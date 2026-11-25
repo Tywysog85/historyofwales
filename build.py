@@ -3655,6 +3655,7 @@ def courts_page():
                  "Walk into the castles, the princes’ courts, the abbeys and the ancient monuments of Wales, rebuilt in 3D from the excavations, the records and the poems.",
                  "Cerddwch i mewn i gestyll, llysoedd y tywysogion, abatai a henebion hynafol Cymru, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
             + (section(f'<div class="play-grid">{R3D.cards(bi, e)}</div>', "Castles in 3D", "Cestyll mewn 3D", top=True) if R3D.ready("castle") else "")
+            + (section(f'<div class="play-grid">{R3D.cards(bi, e, "court")}</div>', "Courts in 3D", "Llysoedd mewn 3D") if R3D.ready("court") else "")  # Ifan's Sycharth (25 Nov 2026), just under the castles
             + (section(f'<div class="play-grid">{R3D.cards(bi, e, "abbey")}</div>', "Abbeys in 3D", "Abatai mewn 3D") if R3D.ready("abbey") else "")
             + (section(f'<div class="play-grid">{R3D.cards(bi, e, "ancient")}</div>', "Ancient Sites in 3D", "Safleoedd Hynafol mewn 3D") if R3D.ready("ancient") else "")
             + section(f'<div class="play-grid">{tour_cards}</div>', "Walk-Through Tours", "Teithiau Cerdded", top=not R3D.ready())

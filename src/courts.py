@@ -332,14 +332,14 @@ COURTS = [
     dict(
         id="sycharth", era="medieval", lat=52.8245, lon=-3.1808, year="c. 1390",
         name=("Sycharth", "Sycharth"),
-        title=("Sycharth: the court of Owain Glyndŵr", "Sycharth: llys Owain Glyndŵr"),
+        title=("Sycharth: the court of Owain Glyndŵr, a walk-through tour", "Sycharth: llys Owain Glyndŵr, taith gerdded"),
         eyebrow=("Walk through it in 3D", "Cerddwch drwyddo mewn 3D"),
         sub=("Cross the moat, climb the green hill and step inside the timber court that Iolo Goch sang about, as it stood around 1390, before the rising.",
              "Croeswch y ffos, dringwch y bryn gwyrdd a chamwch i mewn i’r llys pren y canodd Iolo Goch iddo, fel y safai tua 1390, cyn y gwrthryfel."),
         crumbs=("era-medieval.html", "The age of the princes", "Oes y tywysogion"),
-        seo=("Sycharth in 3D: walk through Owain Glyndŵr’s court · History of Wales",
+        seo=("Sycharth: a Walk-Through Tour of Owain Glyndŵr’s Court in 3D · History of Wales",
              "Walk through Sycharth, the moated timber court of Owain Glyndŵr, Prince of Wales, in 3D: the bridge, the bailey, the house on the motte, the fishpond and the deer park, with Iolo Goch’s poem and what the excavators found."),
-        card=("Sycharth in 3D", "Sycharth mewn 3D",
+        card=("Sycharth: a Walk-Through Tour", "Sycharth: Taith Gerdded",
               "Cross the moat into Owain Glyndŵr’s timber court on its green hill, as Iolo Goch sang it.",
               "Croeswch y ffos i lys pren Owain Glyndŵr ar ei fryn gwyrdd, fel y canodd Iolo Goch iddo."),
         more=[("person-owain-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr"), ("person-iolo-goch.html", "Iolo Goch", "Iolo Goch"),
@@ -959,7 +959,7 @@ BY_ID = {c["id"]: c for c in COURTS}
 # Ifan's own Dinefwr model (src/recon3d.py) took /en/3d/dinefwr on 25 Nov 2026; he kept the older tour too, at its own
 # address /en/3d/dinefwr-tour, in a group "Walk-Through Tours" at the foot of Wales in 3D (group "tour").
 TOUR_IDS = ("dinefwr",)
-PAGE_OF = {"dinefwr": "court-dinefwr-tour.html"}
+PAGE_OF = {"dinefwr": "court-dinefwr-tour.html", "sycharth": "court-sycharth-tour.html"}  # Ifan's Sycharth model took /en/3d/sycharth too (25 Nov)
 LIVE = COURTS
 
 
