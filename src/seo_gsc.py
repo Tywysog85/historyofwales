@@ -894,3 +894,19 @@ D7 = {
     "place-llywernog.html": "The Llywernog mine near Ponterwyd: 60 miners in 1791, great waterwheels, and a steam engine first run on Christmas Day 1869.",
 }
 T.update(T7); D.update(D7)
+
+# Batch 8 (25 Nov 2026 evening, Search Console last 24 hours): three plain titles made click-worthy.
+T8 = {
+    "event-the-general-strike.html": "The General Strike of 1926: The Welsh Miners Who Held Out",
+    "saints-llydaw.html": "Welsh Saints Across the Sea: Brittany, Cornwall and Ireland",
+    "library-liber-landavensis-appendix.html": "The Book of St Chad’s Welsh Margins: The Llandaf Grants",
+}
+D8 = {
+    "event-the-general-strike.html": "May 1926: the country stopped for nine days, and the miners of the south Wales coalfield stayed out for six months more.",
+    "saints-llydaw.html": "Samson, Paul Aurelian, Petroc and more: the saints of Wales who sailed to Brittany, Cornwall and Ireland and left their names there.",
+    "library-liber-landavensis-appendix.html": "The Welsh grants written in the margins of the Book of St Chad, in full: the Latin beside W. J. Rees’s English of 1840.",
+}
+TC8 = {
+    "event-keep-the-home-fires-burning.html": "Keep the Home Fires Burning (1914): cân Ivor Novello",
+}
+T.update(T8); D.update(D8); TC.update(TC8)
