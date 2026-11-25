@@ -792,9 +792,10 @@ html.cy .vp-town .l-en, html:not(.cy) .vp-town .l-cy { display: none }
   .vp-n { width: 2rem; height: 2rem }
   .vp-pic { display: none }
   .vp-form { padding: 1.05rem 1rem }
-  .vp-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; scroll-padding-inline: 1rem }
-  .vp-chips::-webkit-scrollbar { display: none }
-  .vp-chip { flex: none }
+  /* phones: two choices a row going down the page, never a row that scrolls sideways (Ifan, 25 Nov 2026) */
+  .vp-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem }
+  .vp-kall, .vp-chip > span { width: 100%; box-sizing: border-box; border-radius: 16px; text-align: left; justify-content: flex-start; font-size: .88rem; padding: .45rem .75rem }
+  .vp-chip { display: flex }
 }
 @media print {
   .vp-form, .vp-acts, .vp-add, .vp-links button, .vp-areas, .vp-nears, .share-row, .vp-intro, section:has(.vp-areas), section:has(.vp-nears) { display: none !important }
