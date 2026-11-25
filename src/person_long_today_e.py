@@ -173,7 +173,7 @@ LONG["duffy"] = dict(
         "## Merch o Nefyn",
         "Cafodd Duffy ei magu yn nhref fach Nefyn, lle byddai hi a’i ffrindiau’n adrodd straeon ysbryd yn sied ei thad. Ni phrynai ei rhieni lawer o recordiau, a’i hunig gyswllt cerddorol yn y teulu oedd ei nain, a chwaraeai’r acordion ac a ddawnsiai.[[cite:g67-observer-duffy,g23-bbc-duffy2008,g67-dp-duffy-brits]]",
         "## Wawffactor",
-        "Cyn troi at soul canodd ar Wawffactor, y sioe dalent ar deledu Cymru. Yna gadawodd gartref ei theulu yng Ngwynedd am Lundain, a thra’n ysgrifennu ei halbwm cyntaf gweithiai’n rhan-amser mewn siop ail-law.[[cite:g67-dp-duffy-brits,g67-observer-duffy]]",
+        "Cyn troi at soul canodd ar Wawffactor, y sioe dalent ar deledu Cymru. Yna gadawodd gartref ei theulu yng Ngwynedd am Lundain, ac wrth ysgrifennu ei halbwm cyntaf gweithiai’n rhan-amser mewn siop ail-law.[[cite:g67-dp-duffy-brits,g67-observer-duffy]]",
         "## Addysg soul",
         "Sylwodd Jeanette Lee, gynt o Public Image Ltd, arni a dod yn rheolwraig ac yn fentor iddi, ac yn y stiwdio y darganfu Duffy holl rym ei llais. Ysgrifennodd ganeuon gyda’r gitarydd Bernard Butler, gyda Jimmy Hogarth a gyda Steve Booker, daeth y gantores soul Bettye Swann yn un o’i hysbrydoliaethau mwyaf, ac adroddai’r albwm hanes ei thaith bedair blynedd o dref fach i ddinas fawr.[[cite:g23-bbc-duffy2008,g67-observer-duffy]]",
         "## Rockferry",

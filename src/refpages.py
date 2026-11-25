@@ -151,7 +151,7 @@ REF_CSS = """
 .ref-see a:hover{border-color:var(--gold,#e8c65a);color:var(--ink)}
 .ref-none{color:var(--muted);padding:1rem 0}
 .ref-desk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
-.ref-desk a{display:grid;gap:.4rem;align-content:start;background:var(--slate);border:1px solid var(--edge);border-radius:12px;padding:1.1rem 1.2rem 1.2rem;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.ref-desk a{display:grid;gap:.4rem;align-content:start;background:var(--slate);border:1px solid var(--edge);border-left:3px solid var(--c,var(--gold,#e8c65a));border-radius:12px;padding:1.1rem 1.2rem 1.2rem;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
 .ref-desk a:hover{transform:translateY(-2px);border-color:var(--gold,#e8c65a)}
 .ref-desk b{font:600 1.3rem/1.2 var(--f-display)}
 .ref-desk span.n{font:500 .75rem var(--f-mono);color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
@@ -446,7 +446,7 @@ BATTLE_CSS = """
 .bt-legend{list-style:none;padding:0;margin:.6rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.82rem;color:var(--muted)}
 .bt-legend li::before{content:"✕";font-weight:700;margin-right:.35rem;color:var(--gold,#e8c65a)}.bt-legend li.bt-l::before{color:#e9d9c6}.bt-legend li.bt-o::before{color:#93a0e0}
 .bt-list{display:grid;gap:1rem;max-width:52rem}
-.bt-card{background:var(--slate);border:1px solid var(--edge);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
+.bt-card{background:var(--slate);border:1px solid var(--edge);border-left:4px solid var(--c);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
 .bt-card:target{border-color:var(--gold,#e8c65a);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold,#e8c65a) 35%,transparent)}
 .bt-card h3{font:600 1.4rem/1.2 var(--f-display);margin:.2rem 0 .3rem}
 .bt-card p{margin:.35rem 0 0;line-height:1.6}
@@ -515,7 +515,7 @@ def documents_page(have):
 
 
 DOC_CSS = """
-.dc-card{background:var(--slate);border:1px solid var(--edge);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
+.dc-card{background:var(--slate);border:1px solid var(--edge);border-left:4px solid var(--c);border-radius:12px;padding:1rem 1.2rem 1.15rem;scroll-margin-top:5.5rem}
 .dc-card:target{border-color:var(--gold,#e8c65a)}
 .dc-card h3{font:600 1.4rem/1.2 var(--f-display);margin:.2rem 0 .3rem}.dc-card p{margin:.45rem 0 0;line-height:1.6}
 .dc-words{margin:.8rem 0 .2rem;padding:.8rem 1rem;border-radius:10px;background:color-mix(in srgb,var(--c) 10%,transparent)}
@@ -632,7 +632,7 @@ TOPIC_CSS = """
 .tp-h{font:600 1.35rem var(--f-display);margin:0 0 .6rem}
 .tp-az dt{font-weight:600;margin:.8rem 0 .15rem}.tp-az dt a{color:var(--ink)}.tp-az dd{margin:0;color:var(--muted);line-height:1.55}
 .tp-others{display:flex;flex-wrap:wrap;gap:.5rem}
-.tp-others a{border:1px solid var(--edge);border-radius:10px;padding:.5rem .9rem;text-decoration:none;color:var(--ink)}
+.tp-others a{border:1px solid var(--edge);border-left:3px solid var(--c);border-radius:10px;padding:.5rem .9rem;text-decoration:none;color:var(--ink)}
 .tp-others a:hover{border-color:var(--gold,#e8c65a)}
 """
 

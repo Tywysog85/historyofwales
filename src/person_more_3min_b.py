@@ -95,7 +95,7 @@ ADD["richard-roberts-engineer"] = dict(en=[
     "## Llanymynech, pentref dwy wlad",
     "Mae man geni Richard ar y ffin ei hun: rhennir Llanymynech rhwng Powys a Swydd Amwythig, a heddiw mae eglwys Sant Agatha yn Lloegr a’r gofeb ryfel yng Nghymru.[[cite:g06-bbc-llanymynech]]",
     "Uwchben y pentref cyfyd Mynydd Llanymynech, a bryngaer gyfuchlin o tua 57 hectar ar ei gopa, un o’r mwyaf ym Mhrydain. Bu’n ffynhonnell bwysig o gopr o Oes yr Haearn hyd gyfnod y Rhufeiniaid, a chloddiwyd mwyn yno, mae’n debyg, o ddiwedd Oes yr Efydd. Mwynglawdd Rhufeinig, mae’n debyg, oedd yr ogof a elwir yr Ogof, y tu mewn i’r gaer, a daeth celc o 33 o ddarnau arian o 30 CC hyd 161 OC ohoni. Yn ddiweddarach cymerwyd rhagfur y gaer ar yr ochr ddeheuol a gorllewinol i mewn i Glawdd Offa.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
-    "Bu cloddio a chwarela ar raddfa fach am fwy na 2,000 o flynyddoedd yn y chwareli calchfaen lle gweithiai’r Richard ifanc, a pharhaodd y gwaith hyd y Rhyfel Byd Cyntaf. Cludai cychod y gamlas galchfaen Llanymynech i’r odynau calch ar hyd y dyfrffordd, ac er 1972 bu’r hen chwareli’n warchodfa natur, lle tyf tegeirian y gwenyn, cor-rosyn a theim dan y clogwyn.[[cite:g06-swt-llanymynech,g13-crt-llangollen]]",
+    "Bu cloddio a chwarela ar raddfa fach am fwy na 2,000 o flynyddoedd yn y chwareli calchfaen lle gweithiai’r Richard ifanc, a pharhaodd y gwaith hyd y Rhyfel Byd Cyntaf. Cludai cychod y gamlas galchfaen Llanymynech i’r odynau calch ar hyd y ddyfrffordd, ac er 1972 bu’r hen chwareli’n warchodfa natur, lle tyf tegeirian y gwenyn, cor-rosyn a theim dan y clogwyn.[[cite:g06-swt-llanymynech,g13-crt-llangollen]]",
 ])
 
 # ---------------------------------------------------------------- Llwyd ap Iwan
