@@ -328,6 +328,7 @@ def towns_page(have):
                f'<input id="tw-in" class="ref-filter" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Aberdaugleddau, Pen-y-groes, Llanelli">'
                f'<p class="tw-try">{bi("Try:", "Rhowch gynnig ar:")} {tries}</p><div id="tw-out" aria-live="polite"></div>{data}'
                f'<p class="more-row"><a class="btn" href="story-place-names-2026.html">{bi("New light on old names: place-name research in 2026", "Goleuni newydd ar hen enwau: ymchwil 2026")} →</a> '
+               f'<a class="btn solid" href="town-place-name-map.html">{bi("The place-name map: tap a town to see what its name means", "Map enwau lleoedd: tapiwch dref i weld ystyr ei henw")} →</a> '
                f'<a class="btn" href="story-welsh-names-return.html">{bi("Yr Wyddfa, Eryri and the Bannau: the Welsh names come home", "Yr Wyddfa, Eryri a’r Bannau: yr enwau Cymraeg yn dod adref")} →</a></p></div>')
     groups = ""
     for la in g["CS"].LA_ORDER:
@@ -697,7 +698,7 @@ def maps_page(have):
                       f"{len(stages)} o fapiau o Gymru, o’r pedwar llwyth a wynebodd Rufain i’r Senedd heddiw: y teyrnasoedd, y tywysogion, y Mers, y siroedd a’r cynghorau.", art="roman")
             + g["section"](defs + f'<p class="ref-intro">{bi("Scroll down to watch the map of Wales change, or jump to a year. Borders before 1974 are drawn with modern council areas as building blocks, so they are close rather than exact.", "Sgroliwch i lawr i wylio map Cymru’n newid, neu neidiwch i flwyddyn. Mae’r ffiniau cyn 1974 wedi’u llunio gydag ardaloedd cynghorau modern fel blociau adeiladu, felly maent yn agos yn hytrach nag yn union.")}</p>'
                            f'<nav class="dc-jump mp-jump" aria-label="Maps‖Mapiau">{jump}</nav>'
-                           f'<p><a class="btn" href="map.html">{bi("Play the moving map", "Chwarae’r map symudol")} →</a></p>'
+                           f'<p><a class="btn" href="map.html">{bi("Play the moving map", "Chwarae’r map symudol")} →</a> <a class="btn" href="town-place-name-map.html">{bi("The place-name map: what every town’s name means", "Map enwau lleoedd: ystyr enw pob tref")} →</a></p>'
                            f'<div class="mp-list">{cards}</div>', top=True))
     return g["page"]("maps.html", "Maps of Wales through time · History of Wales",
                      "Historical maps of Wales: the four peoples, Roman Wales, the early kingdoms, Rhodri Mawr, Hywel Dda, Gruffudd ap Llywelyn, Pura Wallia and the March, 1267, 1284, Glyndŵr, the 13 shires, 1974, 1996 and today.",
@@ -847,6 +848,7 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("a-z.html", "The A–Z", "Yr A–Y", "Words, laws and ideas, each explained in a few lines.", "Geiriau, cyfreithiau a syniadau, pob un wedi’i egluro mewn ychydig linellau.", "kings"),
     ("questions.html", "Quick answers", "Atebion cyflym", "The questions people ask most about Welsh history, answered.", "Y cwestiynau a ofynnir amlaf am hanes Cymru, wedi’u hateb.", "today"),
     ("towns.html", "Towns and villages", "Trefi a phentrefi", "What every place name means, and what happened there.", "Beth mae pob enw lle’n ei olygu, a beth ddigwyddodd yno.", "saints"),
+    ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd", "Tap any town or village to see what its Welsh name means, word by word.", "Tapiwch unrhyw dref neu bentref i weld ystyr ei enw Cymraeg, gair wrth air.", "saints"),
     ("battles.html", "Battles of Wales", "Brwydrau Cymru", "Every recorded battle and raid, from the Romans to Helmand, and who it was against.", "Pob brwydr a chyrch a gofnodwyd, o’r Rhufeiniaid i Helmand, ac yn erbyn pwy.", "medieval"),
     ("documents.html", "Key documents", "Dogfennau allweddol", "The words of the treaties, letters and laws that shaped Wales.", "Geiriau’r cytundebau, y llythyrau a’r deddfau a luniodd Gymru.", "tudor"),
     ("sites.html", "Historic sites map", "Map safleoedd hanesyddol", "Hillforts, burial chambers, standing stones, Roman forts, abbeys and holy wells.", "Bryngaerau, cromlechi, meini hirion, caerau Rhufeinig, abatai a ffynhonnau sanctaidd.", "ancient"),
@@ -893,16 +895,19 @@ def pages(have):
     """have: the set of page names build.py is making (so links to pages that do not exist yet are left out)."""
     _titles()
     have = set(have) | set(PAGE_NAMES)
+    import namemap as NM  # the place-name map (src/namemap.py)
+    NM.setup(g, town_rows=town_rows, wales_xy=wales_xy, ld_article=ld_article, slug=slug)
     out = {"a-z.html": az_page(have), "questions.html": questions_page(have), "towns.html": towns_page(have), "battles.html": battles_page(have), "documents.html": documents_page(have), "topics.html": topics_page(have), "maps.html": maps_page(have), "reference.html": desk_page(have)}
     for t in TP.TOPICS:
         out[f"topic-{t['id']}.html"] = topic_page(t, have)
+    out[NM.PAGE] = NM.page(have)
     sites = sites_page(have)
     if sites:
         out["sites.html"] = sites
     return out
 
 
-PAGE_NAMES = ["a-z.html", "questions.html", "towns.html", "battles.html", "documents.html", "topics.html", "maps.html", "sites.html", "reference.html"] + [f"topic-{t['id']}.html" for t in TP.TOPICS]
+PAGE_NAMES = ["a-z.html", "questions.html", "towns.html", "town-place-name-map.html", "battles.html", "documents.html", "topics.html", "maps.html", "sites.html", "reference.html"] + [f"topic-{t['id']}.html" for t in TP.TOPICS]
 
 
 def search_items():
@@ -911,6 +916,8 @@ def search_items():
     items += [dict(k="town", t=r["cy"], c=r["cy"], u=f"towns.html#{r['id']}", y=[r["en"] if r["en"] != r["cy"] else r["la"], r["laCy"]], b=[r["mEn"].capitalize() + ". " + r["hEn"], r["mCy"].capitalize() + ". " + r["hCy"]], e="saints", a=r["en"]) for r in town_rows() if not __import__("townpages").has_page(r["id"])]
     items.append(dict(k="page", t="Towns and villages: what Welsh place names mean", c="Trefi a phentrefi: ystyr enwau lleoedd", u="towns.html", y=["Place names", "Enwau lleoedd"],
                       b=["What Welsh place names mean, with a decoder for any name: aber, llan, caer, pen, tre and more.", "Ystyr enwau lleoedd Cymru, gyda datgodiwr i unrhyw enw: aber, llan, caer, pen, tre a rhagor."], e="saints"))
+    items.append(dict(k="page", t="The place-name map of Wales", c="Map enwau lleoedd Cymru", u="town-place-name-map.html", y=["Map", "Map"],
+                      b=["Tap any town or village on the map to see what its Welsh name means, broken into its words: aber, llan, caer, pen, tre and more.", "Tapiwch unrhyw dref neu bentref ar y map i weld ystyr ei enw Cymraeg, wedi’i rannu’n eiriau: aber, llan, caer, pen, tre a rhagor."], e="saints"))
     items += [dict(k="battle", t=b["en"], c=b["cy"], u=BP.href(b["id"]), y=[b["dEn"], b["dCy"]], b=[b["sEn"] + ". " + b["tEn"], b["sCy"] + ". " + b["tCy"]], e=b["era"]) for b in BT.BATTLES]
     items.append(dict(k="page", t="Battles of Wales", c="Brwydrau Cymru", u="battles.html", y=["Map", "Map"], b=["Every battle of Welsh history on a map, from Catraeth to Mametz Wood.", "Pob brwydr yn hanes Cymru ar fap, o Gatraeth i Goed Mametz."], e="medieval"))
     items += [dict(k="doc", t=d["en"], c=d["cy"], u=f"documents.html#doc-{d['id']}", y=[d["dEn"], d["dCy"]], b=[d["aEn"] + " " + d["wEn"], d["aCy"] + " " + d["wCy"]], e=d["era"]) for d in DC.DOCS]
