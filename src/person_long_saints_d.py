@@ -635,7 +635,7 @@ LONG["mabon"] = dict(
         "## Yr Anifeiliaid Hynaf",
         "Felly anfonodd Arthur Gai, Bedwyr, Gwrhyr Gwalstawd Ieithoedd ac Eidoel i holi creaduriaid hynaf y byd. Aethant at Fwyalch Cilgwri, yna Carw Rhedynfre, Tylluan Cwm Cawlwyd ac Eryr Gwernabwy, a phob un yn hŷn na’r llall, ond ni wyddai’r un. Anfonodd yr eryr hwy o’r diwedd at Eog Llyn Llyw, yr hynaf o’r holl greaduriaid, ac fe wyddai’r eog.[[cite:g65-wcd-mabon,g45-mj-culhwch]]",
         "## Y carchar yng Nghaerloyw",
-        "Marchogodd Cai a Gwrhyr ar ysgwyddau’r eog i fyny’r afon at furiau Caerloyw, a thrwy’r meini clywsant Fabon yn galaru yn ei garchar. Yna ymosododd Arthur a’i wŷr ar y gaer, tra aeth Cai a Bedwyr ar ysgwyddau’r pysgodyn, a thorrodd Cai drwy’r mur i’r daeargell a chario Mabon allan ar ei gefn, yn rhydd.[[cite:g65-cul-mabon,g65-wcd-mabon]]",
+        "Marchogodd Cai a Gwrhyr ar ysgwyddau’r eog i fyny’r afon at furiau Caerloyw, a thrwy’r meini clywsant Fabon yn galaru yn ei garchar. Yna ymosododd Arthur a’i wŷr ar y gaer, tra aeth Cai a Bedwyr ar ysgwyddau’r pysgodyn, a thorrodd Cai drwy’r mur i’r ddaeargell a chario Mabon allan ar ei gefn, yn rhydd.[[cite:g65-cul-mabon,g65-wcd-mabon]]",
         "## Hela’r Twrch Trwyth",
         "Cadwodd Mabon ei ran ef o’r fargen. Yn helfa fawr y Twrch Trwyth marchogodd Wyn Mygdwn, march Gweddw, i Hafren ar ôl y baedd, a Mabon a gipiodd yr ellyn oddi arno, un o’r trysorau a fynnodd Ysbaddaden. Ym Mreuddwyd Rhonabwy mae’n un o ddau gynghorwr a deugain Arthur, ac yn Pa Gŵr, un o’r cerddi Arthuraidd hynaf, fe’i henwir yn ‘was Uthr Bendragon’.[[cite:g65-cul-mabon,g65-wcd-mabon,g45-mj-bbc31]]",
     ],
