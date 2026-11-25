@@ -517,20 +517,20 @@ NAV_GROUPS = [
                          ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
     ("People", "Pobl", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
                          ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig")]),
-    ("Topics", "Pynciau", [("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
+    ("Topics", "Pynciau", [("explore-topics.html", "Overview", "Trosolwg"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                          ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau")]),
-    ("Stories and Legends", "Straeon a Chwedlau", [("stories.html", "Long reads", "Erthyglau"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("legends.html", "Legends", "Chwedlau"),
+    ("Stories and Legends", "Straeon a Chwedlau", [("explore-stories.html", "Overview", "Trosolwg"), ("stories.html", "Long reads", "Erthyglau"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("legends.html", "Legends", "Chwedlau"),
                          ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
-    ("Places and Maps", "Lleoedd a Mapiau", [("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
+    ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Overview", "Trosolwg"), ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
                          ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
-    ("Books and Sources", "Llyfrau a Ffynonellau", [("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
+    ("Books and Sources", "Llyfrau a Ffynonellau", [("explore-books.html", "Overview", "Trosolwg"), ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
                          ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("documents.html", "Sources and key documents", "Ffynonellau a dogfennau allweddol"),
                          ("further-reading.html", "Further reading", "Darllen pellach"), ("online-sources.html", "The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru"),
                          ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron")]),
-    ("Language and Learning", "Iaith a Dysgu", [("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
+    ("Language and Learning", "Iaith a Dysgu", [("explore-learning.html", "Overview", "Trosolwg"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
                          ("questions.html", "Quick answers", "Atebion cyflym"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("teachers.html", "For teachers", "I athrawon")]),
-    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("courts.html", "Wales in 3D", "Cymru mewn 3D"),
+    ("In 3D and Pictures", "Mewn 3D a Lluniau", [("explore-3d.html", "Overview", "Trosolwg"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"),
                          ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
                          ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
     ("Play", "Chwarae", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quizzes", "Cwisiau"),
@@ -5815,10 +5815,10 @@ AGES_HTML = "".join(
 # Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the headings of the Menu (ten since 24 Nov 2026), each painted with one of the pictures;
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
 MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Timeline", "Llinell Amser", "timeline.html", "start"),
-        ("People", "Pobl", "people.html", "people"), ("Topics", "Pynciau", "castles.html", "topics"),
-        ("Stories and Legends", "Straeon a Chwedlau", "stories.html", "stories"), ("Places and Maps", "Lleoedd a Mapiau", "sites.html", "places"),
-        ("Books and Sources", "Llyfrau a Ffynonellau", "library.html", "books"), ("Language and Learning", "Iaith a Dysgu", "welsh.html", "family"),
-        ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"), ("Play", "Chwarae", "play.html", "play")]  # the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
+        ("People", "Pobl", "people.html", "people"), ("Topics", "Pynciau", "explore-topics.html", "topics"),
+        ("Stories and Legends", "Straeon a Chwedlau", "explore-stories.html", "stories"), ("Places and Maps", "Lleoedd a Mapiau", "explore-places.html", "places"),
+        ("Books and Sources", "Llyfrau a Ffynonellau", "explore-books.html", "books"), ("Language and Learning", "Iaith a Dysgu", "explore-learning.html", "family"),
+        ("In 3D and Pictures", "Mewn 3D a Lluniau", "explore-3d.html", "in3d"), ("Play", "Chwarae", "play.html", "play")]  # the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
@@ -6785,7 +6785,10 @@ def main():
     pages.update(TPK.pages())  # teacher packs, one for each age (src/teachpacks.py)
     pages.update(EP.pages())  # a page for every event on the timeline (src/eventpages.py)
     pages.update(TOWNP.pages(pages.keys()))  # a history page for every town and village (src/townpages.py)
-    pages.update(RP.pages(pages.keys()))  # the reference pages: look-it-up desk, A–Z and the rest (src/refpages.py)
+    pages.update(RP.pages(pages.keys()))
+    for _en, (_pg, _era, _pic) in RP.SECTION_PAGES.items():   # the section pages take the picture of their main page
+        PX.PAGE.setdefault(_pg, PX.for_page(_pic) or "g:trea-red-book")
+    pages.update(RP.section_pages(pages.keys()))  # one page per Menu heading, opened by the home cards (Ifan, 25 Nov 2026)  # the reference pages: look-it-up desk, A–Z and the rest (src/refpages.py)
     pages.update(BP.pages(pages.keys()))  # a page for every battle (src/battlepages.py)
     pages.update(LIB.pages())  # the old books in full (src/library.py)
     pages = {name: BP.relink(name, text) for name, text in pages.items()}  # links to a battle's card on the list open its own page

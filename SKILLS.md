@@ -168,3 +168,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Reorder the home section cards (24 Nov 2026)
 The home page's section cards (and the words band) come from `MARQ` in `build.py`; the Menu's headings come from `NAV_GROUPS`.
 Keep both in the same order: move the tuple in each list, then build. The list must stay an even length (dragon/daffodil rule).
+
+### Section pages for the home cards (25 Nov 2026)
+Each home card (`MARQ` in `build.py`) opens a page titled with its section's name. Six are made by `section_pages()` in
+`src/refpages.py` from the Menu's `NAV_GROUPS` (`SECTION_PAGES` maps heading to page, colour and picture), at /en/explore-topics etc.
+A new Menu link shows on its section page by itself. Each Menu group starts with an "Overview" link to its section page.
