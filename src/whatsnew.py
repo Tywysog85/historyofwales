@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "In the Library: Gildas and Nennius in English, beside the Latin", "Yn y Llyfrgell: Gildas a Nennius yn Saesneg, wrth ochr y Lladin",
+     "Gildas’s On the Ruin of Britain and the History of the Britons of Nennius, with Arthur’s twelve battles and the wonders of Britain, now have J. A. Giles’s English of 1848 beside the Latin.",
+     "Mae Am Ddinistr Prydain gan Gildas a Hanes y Brythoniaid Nennius, gyda deuddeg brwydr Arthur a rhyfeddodau Prydain, bellach â Saesneg J. A. Giles o 1848 wrth ochr y Lladin.",
+     "library-giles-documents-nennius-1.html"),
     ("2026-11-26", "Four who stood up for the old Welsh records: Peter Roberts, Acton Griscom, John Morris and Bill Cooper", "Pedwar a safodd dros yr hen gofnodion Cymraeg: Peter Roberts, Acton Griscom, John Morris a Bill Cooper",
      "Four new long reads: Peter Roberts, who first put the Brut of Tysilio into English in 1811; Acton Griscom, whose 1929 Geoffrey matched the History to the ogham stones of Ireland and the skulls of the Walbrook; John Morris, for whom Arthur ‘was as real as Alfred the Great’; and Bill Cooper’s After the Flood.",
      "Pedair erthygl hir newydd: Peter Roberts, a roes Frut Tysilio yn Saesneg gyntaf yn 1811; Acton Griscom, a gysylltodd yr Hanes â cherrig ogam Iwerddon a phenglogau’r Walbrook yn 1929; John Morris, i’r hwn yr oedd Arthur ‘as real as Alfred the Great’; ac After the Flood Bill Cooper.",
