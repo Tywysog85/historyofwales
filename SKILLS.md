@@ -147,6 +147,13 @@ The home page language redirect only runs on the bare home address and goes to /
 ### Welsh names for castle sites (25 Nov 2026)
 Sites in `src/castles_data.json` with only an English name get a hand-made `cy`: the standard Welsh place name where one exists (Rumney → Tredelerch, Bishopston → Llandeilo Ferwallt, St Lythans → Llwyneliddon), with the kind of site in Welsh (motte/mound → tomen, ringwork → cylchfur, moat → ffos, tump → twmpath, manor → maenor, tower house → tŵr-dŷ). Proper names with no Welsh form stay as they are. `tools/castles_from_wikidata.py` keeps these when it makes the list again.
 
+### Five-minute batches back to back (26 Nov 2026)
+- Queue: `queue5` rows minus done batches, filtered by `src/short_reads_known.txt`, skipping pages other threads hold (their lists in project files). 45 pages a batch, 3 helpers × 15.
+- Agent `isolation: worktree` fails when the shell sits outside the repo: make `git worktree add -B five-bN<x> ../wt-bN<x> origin/main` by hand and point each helper at its folder. Helpers start from main and merge nothing.
+- Each batch's What's new line needs a link no other line uses, plus a `GROUPS[link]` list of its pages (`src/whatsnew.py`), so What's new shows them.
+- Measure with `short_reads.words()` after one build; commit the trimmed `short_reads_known.txt` (on a merge conflict take main's copy, rebuild).
+- About 1M tokens (~2% of Ifan's weekly usage) per 45-page batch.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
