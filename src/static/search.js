@@ -64,7 +64,7 @@
 
   function load() {
     if (data) return Promise.resolve(data);
-    return fetch("search.json").then(function (r) { return r.json(); }).then(function (d) {
+    return fetch("search.json").then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }).then(function (d) {
       var v = {}; tv = {};
       d.forEach(function (x) {
         x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
@@ -228,7 +228,15 @@
     shut = [].filter.call(document.body.children, function (el) { return el !== box && !el.inert; });
     shut.forEach(function (el) { el.inert = true; });
     box.hidden = false; document.body.style.overflow = "hidden"; inp.focus(); inp.select();
-    load().then(render, function () { box.querySelector(".sx-list").innerHTML = '<li class="sx-empty">' + T("Search isn’t available offline.", "Nid yw chwilio ar gael all-lein.") + "</li>"; });
+    /* a failed load says what went wrong and offers to try again (site check, 26 Nov 2026): offline only when the browser is offline */
+    (function tryLoad() {
+      load().then(render, function () {
+        var off = navigator.onLine === false, li = box.querySelector(".sx-list");
+        li.innerHTML = '<li class="sx-empty">' + (off ? T("You seem to be offline, so search can’t load.", "Mae’n ymddangos eich bod all-lein, felly nid yw’r chwilio’n gallu llwytho.")
+          : T("Search couldn’t load just now.", "Nid oedd y chwilio’n gallu llwytho ar hyn o bryd.")) + ' <button type="button" class="btn sx-retry">' + T("Try again", "Rhoi cynnig arall arni") + "</button></li>";
+        var b = li.querySelector(".sx-retry"); if (b) b.addEventListener("click", function () { li.innerHTML = ""; tryLoad(); });
+      });
+    })();
   }
   function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
   /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */

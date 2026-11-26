@@ -10,7 +10,17 @@
   var HC = function () { return window.HC; };
   function shuffle(a, rnd) { a = a.slice(); rnd = rnd || Math.random; for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function seeded(seed) { return function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
-  function copy(btn, txt) { var done = function () { var o = btn.textContent; btn.textContent = T("Copied", "Wedi copïo"); setTimeout(function () { btn.textContent = o; }, 1600); }; try { navigator.clipboard.writeText(txt).then(done, function () {}); } catch (e) {} }
+  /* copying can fail (no permission, an old browser): then the result is shown as text to select and copy by hand (site check, 26 Nov 2026) */
+  function copy(btn, txt) {
+    var done = function () { var o = btn.textContent; btn.textContent = T("Copied", "Wedi copïo"); setTimeout(function () { btn.textContent = o; }, 1600); };
+    var failed = function () {
+      var box = btn.parentNode && btn.parentNode.querySelector(".copy-fallback");
+      if (!box) { box = document.createElement("div"); box.className = "copy-fallback"; btn.parentNode.insertBefore(box, btn.nextSibling); }
+      box.innerHTML = '<p role="status">' + T("I couldn’t copy it for you. Select the text below and copy it yourself:", "Allwn i ddim ei gopïo i chi. Dewiswch y testun isod a’i gopïo eich hun:") + '</p><textarea readonly rows="4" style="width:100%"></textarea>';
+      var ta = box.querySelector("textarea"); ta.value = txt; ta.focus(); ta.select();
+    };
+    try { navigator.clipboard.writeText(txt).then(done, failed); } catch (e) { failed(); }
+  }
   var ERA_NAMES = P.ERAN || {};  /* the age names, from build.py (the twelve ages, src/ages12.py) */
   var render;
 
@@ -20,8 +30,12 @@
     pool = shuffle(pool, seeded(20261110));
     var now = new Date(), key = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
     var dayN = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 10, 10)) / 864e5);
-    var ev = pool[((dayN % pool.length) + pool.length) % pool.length], ANS = ev[0], MAX = 6, LO = 500, HI = Math.max(now.getFullYear(), ANS);
+    /* each date has a fixed puzzle, written once by the build (src/dailyfix.py); the old shuffle is only a spare */
+    var fx = P.DAY && P.DAY[key], ev = fx ? [fx[0], 0, fx[1], fx[2], fx[3], fx[4], fx[5], fx[6]] : pool[((dayN % pool.length) + pool.length) % pool.length];
     var j = HC() ? HC().load() : { d: {} }, st = j.daily && j.daily.date === key ? j.daily : { date: key, g: [], done: false, win: false };
+    /* the attempt keeps the puzzle it was started on, so a later change to the site can't spoil it */
+    if (st.ev && st.ev.length === 8) ev = st.ev; else st.ev = ev;
+    var ANS = ev[0], MAX = 6, LO = 500, HI = Math.max(now.getFullYear(), ANS);
     var blank = function (s) { return esc(s).replace(/\b(1[0-9]{3}|20[0-9]{2}|[5-9][0-9]{2})\b/g, "<b>____</b>"); };
     function grade(g) { var a = Math.abs(g - ANS); return a === 0 ? ["#7cc495", "🟩", T("Correct!", "Cywir!")] : a <= 5 ? ["#e8c65a", "🟨", T("So close", "Agos iawn")] : a <= 25 ? ["#f0975a", "🟧", T("Close", "Agos")] : a <= 100 ? ["#f26a62", "🟥", T("Within a century", "O fewn canrif")] : ["#6b7385", "⬛", T("Far off", "Ymhell")]; }
     function persist() {
@@ -63,6 +77,11 @@
         if (st.g.indexOf(v) >= 0) return say(T("You’ve already tried ", "Rydych wedi cynnig ") + v + T(".", " eisoes."));
         st.g.push(v); if (v === ANS) { st.done = true; st.win = true; } else if (st.g.length >= MAX) st.done = true;
         persist(); render(); var n = $("#d-in"); if (n) n.focus();
+        /* each guess read out to screen readers, from a box that stays put when the game redraws (site check, 26 Nov 2026) */
+        var live = d.getElementById("d-live");
+        if (!live) { live = d.createElement("p"); live.id = "d-live"; live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite"); root.parentNode.insertBefore(live, root.nextSibling); }
+        var left = MAX - st.g.length;
+        live.textContent = v + ": " + (v === ANS ? T("correct!", "cywir!") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.")));
       };
       var sb = $("#d-share"); if (sb) sb.onclick = function () { copy(sb, share); };
     };

@@ -100,6 +100,8 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 ## New skills
 
+- **A text rule must be safe to run twice** (26 Nov 2026): build.py runs `cymraeg_rule.fix_page` twice (again after the source notes), which made "Cymry (the Cymry (the Welsh))" on 1,301 pages. Now `fix_text` hides the "(Welsh)" / "(the Welsh)" it added before its rules run, and a page that already has one gets no second. `CYR.check(pages)` stops the build on a bracket inside a bracket or "in the Cymry of …" for the language. Test any new rule with `fix_page(fix_page(x)) == fix_page(x)`.
+- **Daily challenge has a fixed puzzle per date** (26 Nov 2026): `src/dailyfix.py` writes `src/daily_schedule.json` (date → "year|English title"), never rewritten, and gives `daily.html` the puzzles for a few days either side of the build (`PLAY.DAY`); a saved attempt keeps its own puzzle (`st.ev`). Correction emails are made per page in the HTML (`about.fix_report_links`).
 - **"Welsh" for Google beside Cymraeg** (26 Nov 2026): `src/cymraeg_rule.py` no longer turns "Welsh" into Cymraeg in `<title>` and meta descriptions (`head_text` adds "(Welsh)" to one that only says Cymraeg/the Cymry, within 66/160 characters), and `fix_html(..., first=True)` makes the first "Cymraeg" and "the Cymry" in a `<p>` inside `<main>` read "Cymraeg (Welsh)" / "the Cymry (the Welsh)". The build log line "'Welsh' for Google" gives the counts. Cymraeg pages untouched.
 
 Add new entries here (newest at the bottom, at most 6 lines each).

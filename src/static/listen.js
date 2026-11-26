@@ -11,7 +11,13 @@
   var id = box.dataset.id, lang = box.lang || (cy ? "cy" : "en"), total = parseFloat(box.dataset.secs) || 0;
   var marks = (box.dataset.marks || "").split(",").filter(Boolean).map(parseFloat);
   var heads = Array.prototype.slice.call(d.querySelectorAll(".prose h2[id]"));
+  var older = heads.length !== marks.length && marks.length > 0;
   if (heads.length !== marks.length) heads = [];             // the words changed since the sound was made: no jumping to headings
+  if (older) {   // site check, 26 Nov 2026: say so, and drop the section marks, which belong to the older words
+    marks = []; box.classList.add("ls-flat");
+    var sm = box.querySelector(".ls-txt small");
+    if (sm) sm.insertAdjacentHTML("beforeend", ' · <span class="ls-old">' + T("recorded from an earlier, shorter version of this page", "wedi’i recordio o fersiwn cynharach, byrrach o’r dudalen hon") + "</span>");
+  }
   var starts = [0].concat(marks);
   var KEY = "hc-listen:" + id + ":" + lang, RATES = [0.8, 1, 1.15, 1.3, 1.5, 1.75, 2];
   var $ = function (s) { return box.querySelector(s); };
@@ -72,8 +78,8 @@
         var p = audio.play(); if (p && p.catch) p.catch(function () {});
         return;
       }
-      if (navigator.onLine === false) { box.classList.add("err"); box.querySelector(".ls-txt small").setAttribute("data-err", T("the sound could not be loaded", "methwyd llwytho’r sain")); return; }
-      gone();
+      if (navigator.onLine === false) { box.classList.add("err"); box.querySelector(".ls-txt small").setAttribute("data-err", T("you seem to be offline, so the sound could not be loaded", "mae’n ymddangos eich bod all-lein, felly methwyd llwytho’r sain")); return; }
+      failed();
     });
     more.hidden = false;
     addHere(); makeMini(); session();
@@ -126,7 +132,7 @@
     top.setAttribute("aria-label", label);
     top.addEventListener("click", function () {
       toggle();
-      if (audio && !audio.paused) box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      if (audio && !audio.paused) box.scrollIntoView({ behavior: still() ? "auto" : "smooth", block: "nearest" });
     });
     row.insertBefore(top, row.firstChild);
   }
@@ -167,13 +173,27 @@
       + '<a href="#"><b></b><small></small></a><span class="ls-mbar"><i></i></span>';
     mini.querySelector("b").textContent = box.dataset.title;
     mini.querySelector("button").addEventListener("click", toggle);
-    mini.querySelector("a").addEventListener("click", function (e) { e.preventDefault(); box.scrollIntoView({ behavior: "smooth", block: "center" }); });
+    mini.querySelector("a").addEventListener("click", function (e) { e.preventDefault(); box.scrollIntoView({ behavior: still() ? "auto" : "smooth", block: "center" }); });
     d.body.appendChild(mini);
     if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { boxSeen = es[0].isIntersecting; spy(); }).observe(box);
   }
   // the sound file is missing (or its host is down): take the Listen box and buttons away rather than show a
   // player that cannot play (19 Nov 2026)
   var dead = false;
+  function still() { return !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); }
+  /* the sound would not play after a second try: say so in the box, with a button to try again (site check, 26 Nov 2026),
+     rather than take the player away with no word */
+  function failed() {
+    try { audio.pause(); } catch (e) {}
+    box.classList.add("err");
+    var sm = box.querySelector(".ls-txt small");
+    if (sm) sm.setAttribute("data-err", T("the recording couldn’t be played just now", "nid oedd modd chwarae’r recordiad ar hyn o bryd"));
+    if (!box.querySelector(".ls-retry")) {
+      var b = d.createElement("button"); b.type = "button"; b.className = "btn ls-retry"; b.textContent = T("Try again", "Rhoi cynnig arall arni");
+      b.addEventListener("click", function () { box.classList.remove("err"); b.remove(); audio.src = box.dataset.src + (box.dataset.src.indexOf("?") < 0 ? "?" : "&") + "r=" + Date.now(); var p = audio.play(); if (p && p.catch) p.catch(function () {}); });
+      box.appendChild(b);
+    }
+  }
   function gone() {
     dead = true;
     try { audio.pause(); } catch (e) {}
