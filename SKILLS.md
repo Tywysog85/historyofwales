@@ -174,3 +174,9 @@ Village history societies often put their whole printed guide online (e.g. llang
 ### Kilometres to miles across the whole site (26 Nov 2026)
 A script turned about 500 written-as-numbers distances into miles (km × 0.621371; under 10 miles to the nearest half, else whole), choosing "miles" or "milltir" by the words of the string around it ("1 filltir", "2 filltir"); "X km (Y miles)" kept Y only; km² went to square miles. About 180 written in words ("tua dau gilometr" → "tua milltir", "dri chilometr" → "ddwy filltir") went through a hand-made table that keeps the Cymraeg mutations.
 Distance buttons (History Near You in `app.js`, castle map, town pages `_km`, ley lines, the map game) now show miles. `src/miles_rule.py` stops the build on any km left in `src/`.
+
+### Add a new town page (26 Nov 2026)
+Four places: a `T(...)` line in `src/ref_towns.py` (with geo), a short `LONG["town-<slug>"]` entry and a PEOPLE line in `src/town_long_mid.py`, a picture in `src/town_pics.py` (`'p:<person>'` reuses a person's picture). Then a `five_ten_*.py` top-up `ADD["town:town-<slug>"]` brings it to 10 minutes; the build stops if the top-up comes before the LONG entry exists.
+
+### Old books as sources (26 Nov 2026)
+archive.org gives the plain text of public-domain books: `https://archive.org/download/<id>/<id>_djvu.txt`. Grep it for the facts and quotes you need, cite the book's archive.org page, and quote old spelling exactly as printed.

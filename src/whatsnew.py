@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "Llangammarch Wells and John Penry of Cefn Brith", "Llangamarch a John Penry o Gefn Brith",
+     "A new ten-minute page on Llangammarch Wells under Mynydd Epynt: the Roman fort at Caerau, the drovers, the great pony fair, the barium spa, Ioan Buallt and Dr Mary ‘Eppynt’ Phillips. John Penry’s own page now tells of the farm where he was born, the book he wrote there for Wales, and the four Bibles he left his daughters.",
+     "Tudalen newydd deg munud ar Langamarch dan Fynydd Epynt: y gaer Rufeinig yng Nghaerau, y porthmyn, y ffair ferlod fawr, y sba fariwm, Ioan Buallt a Dr Mary ‘Eppynt’ Phillips. Mae tudalen John Penry bellach yn sôn am y fferm lle ganed ef, y llyfr a ysgrifennodd yno dros Gymru, a’r pedwar Beibl a adawodd i’w ferched.",
+     "town-llangammarch-wells.html"),
     ("2026-11-26", "Mynydd Epynt: the farms, the families and the ponies", "Mynydd Epynt: y ffermydd, y teuluoedd a’r merlod",
      "The Epynt place page and the three Epynt days on the Timeline are now ten-minute reads: the names of the farms and Cilieni school, where every family went in 1940, the fire at Glandŵr, the ponies ordered off the mountain, and how Wales remembers.",
      "Mae tudalen Epynt a thri diwrnod Epynt ar y Llinell Amser bellach yn ddeg munud o ddarllen: enwau’r ffermydd ac ysgol Cilieni, i ble’r aeth pob teulu yn 1940, y tân yng Nglandŵr, y merlod a orfodwyd oddi ar y mynydd, a sut y mae Cymru’n cofio.",
