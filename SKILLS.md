@@ -150,3 +150,6 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Long reads (story pages) to ten minutes (26 Nov 2026)
+`five.adds()` has no "story" kind, so a long read (story-*.html) is lengthened in its own module (`src/tryweryn.py`, `src/mac.py`): insert the new paragraphs into `pEn` and `pCy` at the same index (the two lists run in step), new sources in a `five_ten_*` file with `ADD = {}`. Set the story's hand-written `mins=` to the real count (words ÷ 220). Measure with `short_reads.words()` on the built page. DWB and Daily Post pages can be fetched from the cloud with curl; Commons cannot, so pictures must be gallery ids already in `gallery_photos.py`.
