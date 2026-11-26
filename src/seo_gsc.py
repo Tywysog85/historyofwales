@@ -951,3 +951,14 @@ TC10 = {
     "story-fwa.html": "Byddin Rhyddid Cymru: Cayo Evans, yr Eryr Gwyn ac achos 1969",
 }
 T.update(T10); D.update(D10); TC.update(TC10)
+
+# Batch 10 (26 Nov 2026 afternoon): visited pages raised to 10 minutes.
+T10 = {
+    "legend-culhwch.html": "Culhwch and Olwen: Arthur and the Hunt for Twrch Trwyth",
+    "person-david-edward-hughes.html": "David Edward Hughes: The Bala Inventor of the Microphone",
+}
+D10 = {
+    "legend-culhwch.html": "The oldest prose about Arthur’s court: Culhwch’s forty tasks and the boar hunt from Porth Clais over Preseli to the Severn, valley by valley.",
+    "person-david-edward-hughes.html": "A printing telegraph used across Europe, the 1878 microphone he gave freely to the world, and radio waves heard in a London street in 1879.",
+}
+T.update(T10); D.update(D10)
