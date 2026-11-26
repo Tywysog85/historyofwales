@@ -150,3 +150,6 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Check one page's read time fast (26 Nov 2026)
+After a build, `python3 -c "import sys;sys.path.insert(0,'src');import short_reads as s;print(s.words(open('_site/en/long-reads/epynt.html').read()))"` gives the counted words (÷220 = minutes; 2,200 = 10 min). Long-read Google titles go in `src/seo_gsc.py` T/TC as `"story-<id>.html"`; keep under about 60 characters or Google cuts them.
