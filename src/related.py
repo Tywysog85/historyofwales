@@ -110,6 +110,8 @@ RELATED = {
     "eisteddfod": ["iolo", "writers", "language"],
     "world": ["madog", "firsts", "industry"],
     "welsh-presidents": ["world", "madog", "changed-the-world"],
+    "tolkien-and-cymraeg": ["language", "welsh-revival", "writers"],
+    "neglected-british-history": ["brutus", "bruts", "writers"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
     "tryweryn": ["drowned-valleys", "mac", "epynt", "revival"],
@@ -236,6 +238,8 @@ STORY_SUBJECTS = {
     "firsts": ["industry"],
     "world": ["overseas", "industry"],
     "welsh-presidents": ["overseas", "modern"],
+    "tolkien-and-cymraeg": ["language", "books"],
+    "neglected-british-history": ["britons", "books"],
     "protest": ["modern"],
     "aberfan": ["modern", "industry"],
     "tryweryn": ["modern"],

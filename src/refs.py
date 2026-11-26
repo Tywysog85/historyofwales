@@ -859,3 +859,30 @@ REFS["mabinogi"] = dict(dwb=["lady-charlotte-guest", "rhydderch-ab-ieuan-llwyd",
     (B, "Revel Guest and Angela V. John", "Lady Charlotte: A Biography of the Nineteenth Century", "Weidenfeld and Nicolson, 1989",
      "The life of Lady Charlotte Guest, from her own journals.", "Bywyd yr Arglwyddes Charlotte Guest, o’i dyddiaduron ei hun."),
 ])
+
+REFS["tolkien-and-cymraeg"] = dict(dwb=["john-morris-jones"], items=[  # Tolkien and Cymraeg (src/tolkien.py)
+    (P, "J. R. R. Tolkien", "‘English and Welsh’, in Angles and Britons: O’Donnell Lectures", "University of Wales Press, Cardiff, 1963",
+     "Tolkien’s own lecture of 21 October 1955 on Cymraeg, ‘the senior language of the men of Britain’.",
+     "Darlith Tolkien ei hun, 21 Hydref 1955, ar y Gymraeg, ‘the senior language of the men of Britain’.", "https://archive.org/details/anglesbritonsodo0000jrrt"),
+    (P, "J. R. R. Tolkien, ed. Christopher Tolkien", "The Monsters and the Critics and Other Essays", "George Allen & Unwin, 1983",
+     "The lecture reprinted among Tolkien’s essays, with his son’s note on when it was given.",
+     "Y ddarlith wedi’i hailargraffu ymhlith ysgrifau Tolkien, gyda nodyn ei fab ar pryd y’i rhoddwyd."),
+    (P, "Humphrey Carpenter (ed.)", "The Letters of J. R. R. Tolkien", "George Allen & Unwin, 1981",
+     "Tolkien’s letters, where he says Sindarin was built to sound like Welsh, and tells of his Welsh grammar.",
+     "Llythyrau Tolkien, lle dywed iddo lunio Sindarin i swnio fel y Gymraeg, a sôn am ei ramadeg Cymraeg."),
+    (B, "Humphrey Carpenter", "J. R. R. Tolkien: A Biography", "George Allen & Unwin, 1977",
+     "The life of Tolkien, with the Welsh names on the coal-trucks of King’s Heath.",
+     "Cofiant Tolkien, gyda’r enwau Cymraeg ar wagenni glo King’s Heath."),
+])
+REFS["neglected-british-history"] = dict(dwb=["geoffrey-of-monmouth", "gutun-owain"], items=[  # Petrie (src/petrie.py)
+    (P, "W. M. Flinders Petrie", "Neglected British History", "Proceedings of the British Academy, vol. VIII (1917–18), Oxford University Press",
+     "Petrie’s paper of 7 November 1917 on the Welsh Brut of Tysilio, free to read in full.",
+     "Papur Petrie, 7 Tachwedd 1917, ar Frut Tysilio, i’w ddarllen yn llawn am ddim.", "https://archive.org/details/neglectedbritish00petr"),
+    (P, "Peter Roberts (trans.)", "The Chronicle of the Kings of Britain, translated from the Welsh copy attributed to Tysilio", "E. Williams, London, 1811",
+     "The English translation of Tysilio that Petrie worked from.",
+     "Y cyfieithiad Saesneg o Dysilio y gweithiodd Petrie ohono.", "https://archive.org/details/chronicleofkings00tysiuoft"),
+    GEOFFREY,
+    (B, "W. M. Flinders Petrie", "Seventy Years in Archaeology", "Sampson Low, 1931",
+     "Petrie’s memoirs, with his own short account of his work on British history.",
+     "Atgofion Petrie, gyda’i hanes byr ei hun am ei waith ar hanes Prydain."),
+])

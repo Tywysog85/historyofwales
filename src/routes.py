@@ -57,6 +57,8 @@ CY_NAMES = {
     "story-welsh-regiments-1944": "catrodau-cymru-1944",
     "story-welsh-at-cassino": "y-cymry-yn-cassino",
     "story-welsh-presidents": "arlywyddion-o-dras-gymreig",
+    "story-tolkien-and-cymraeg": "tolkien-a-r-gymraeg",
+    "story-neglected-british-history": "hanes-brythonig-a-esgeuluswyd",
     "story-researching-the-war": "olrhain-rhyfel-teulu",
     "story-iron-and-tinplate": "haearn-a-thunplat",
     "story-civil-war": "y-rhyfel-cartref",
