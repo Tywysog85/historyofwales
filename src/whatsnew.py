@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "How the Cymry learnt and kept their language", "Sut y dysgodd ac y cadwodd y Cymry eu hiaith",
+     "A new ten-minute story on the Language and Learning page: the poets of the princes, William Morgan’s Bible, Griffith Jones’s circulating schools, the Sunday schools, the Welsh Not, the Urdd and the first schools in Cymraeg.",
+     "Stori ddeng munud newydd ar dudalen Iaith a Dysgu: beirdd y tywysogion, Beibl William Morgan, ysgolion cylchynol Griffith Jones, yr ysgolion Sul, y Welsh Not, yr Urdd a’r ysgolion Cymraeg cyntaf.",
+     "explore-learning.html"),
+    ("2026-11-26", "A year of Welsh memory: why the days matter", "Blwyddyn o gof y Cymry: pam mae’r dyddiau’n bwysig",
+     "A new ten-minute story on the On This Day page: how the Cymry counted their years, St David’s Day, Cilmeri and Glyndŵr’s Day, the Mimosa, Tryweryn and Aberfan, and the days the language won its rights.",
+     "Stori ddeng munud newydd ar dudalen Ar y Dydd Hwn: sut y cyfrifai’r Cymry eu blynyddoedd, Gŵyl Dewi, Cilmeri a Dydd Glyndŵr, y Mimosa, Tryweryn ac Aberfan, a’r dyddiau y cafodd yr iaith ei hawliau.",
+     "onthisday.html"),
     ("2026-11-25", "Sycharth in 3D: Owain Glyndŵr’s court in the summer of 1400", "Sycharth mewn 3D: llys Owain Glyndŵr yn haf 1400",
      "I have built Sycharth in 3D as it stood in the summer of 1400, the year Owain rose: the bridge and gate, the great hall in the lower court, the chambers on the green mound, the mill, the fishpond and the estate Iolo Goch sang about.",
      "Rwyf wedi adeiladu Sycharth mewn 3D fel yr oedd yn haf 1400, y flwyddyn y cododd Owain: y bont a’r porth, y neuadd fawr yn y llys isaf, yr ystafelloedd ar y domen werdd, y felin, y pysgodlyn a’r ystad y canodd Iolo Goch iddi.",

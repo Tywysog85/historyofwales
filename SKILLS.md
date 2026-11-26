@@ -151,5 +151,9 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 
+### Ten-minute stories below hub pages (26 Nov 2026)
+- A section or list page (cards at the top) gets a flowing story BELOW its cards: add `READS["page.html"] = dict(en=[...], cy=[...])` to `src/hub_reads.py` (same `## `, `!! gallery-id`, `[[cite:key]]` lines as top-ups); `hub_read(name)` in build.py adds it. Wired for the `explore-*` section pages (src/refpages.py) and `onthisday.html`.
+- Reuse existing source keys: `python3 -c` over `cites.S` (search titles and notes, skip `-wiki` and `-cy`, which are Wikipedia/Wicipedia) and read each note before citing.
+- The home page is never made a ten-minute read (Ifan, 26 Nov 2026).
 ### Long reads (story pages) to ten minutes (26 Nov 2026)
 `five.adds()` has no "story" kind, so a long read (story-*.html) is lengthened in its own module (`src/tryweryn.py`, `src/mac.py`): insert the new paragraphs into `pEn` and `pCy` at the same index (the two lists run in step), new sources in a `five_ten_*` file with `ADD = {}`. Set the story's hand-written `mins=` to the real count (words ÷ 220). Measure with `short_reads.words()` on the built page. DWB and Daily Post pages can be fetched from the cloud with curl; Commons cannot, so pictures must be gallery ids already in `gallery_photos.py`.
