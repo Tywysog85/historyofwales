@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "Llandovery, Caerphilly, Abermule and Sir John Price: ten-minute reads", "Llanymddyfri, Caerffili, Aber-miwl a Syr John Price: deg munud o ddarllen",
+     "Four much-visited pages now read like a book: Llandovery of the drovers, Williams Pantycelyn and the Bank of the Black Ox; Sir John Price and the first book printed in Cymraeg; Caerphilly and its great castle; and Abermule on the Severn.",
+     "Mae pedair tudalen boblogaidd bellach yn darllen fel llyfr: Llanymddyfri’r porthmyn, Williams Pantycelyn a Banc yr Eidion Du; Syr John Price a’r llyfr cyntaf a argraffwyd yn Gymraeg; Caerffili a’i chastell mawr; ac Aber-miwl ar lan Hafren.",
+     "town-llandovery.html"),
     ("2026-11-26", "Mynydd Epynt: the farms, the families and the ponies", "Mynydd Epynt: y ffermydd, y teuluoedd a’r merlod",
      "The Epynt place page and the three Epynt days on the Timeline are now ten-minute reads: the names of the farms and Cilieni school, where every family went in 1940, the fire at Glandŵr, the ponies ordered off the mountain, and how Wales remembers.",
      "Mae tudalen Epynt a thri diwrnod Epynt ar y Llinell Amser bellach yn ddeg munud o ddarllen: enwau’r ffermydd ac ysgol Cilieni, i ble’r aeth pob teulu yn 1940, y tân yng Nglandŵr, y merlod a orfodwyd oddi ar y mynydd, a sut y mae Cymru’n cofio.",
