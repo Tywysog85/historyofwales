@@ -925,3 +925,21 @@ D9 = {
     "era-roman.html": "How the Silures and Ordovices fought Rome for thirty years, and the Caerwent stone set up by the Silures’ own council about AD 220.",
 }
 T.update(T9); D.update(D9)
+
+# Batch 10 (26 Nov 2026): the Tryweryn, MAC and Free Wales Army long reads raised to 10+ minutes.
+T10 = {
+    "story-tryweryn.html": "Cofiwch Dryweryn: The Welsh Village Drowned for Liverpool’s Water",
+    "story-mac.html": "MAC: The Secret War Over Welsh Water, 1963–69",
+    "story-fwa.html": "Free Wales Army: Cayo Evans and the White Eagle",
+}
+D10 = {
+    "story-tryweryn.html": "Capel Celyn’s march on Liverpool, 35 of 36 Welsh MPs against, the last Christmas in the valley and the wall at Llanrhystud, told in full.",
+    "story-mac.html": "Born of Tryweryn: the pipeline bombs, John Jenkins, Abergele, the investiture and the peaceful road that ran beside them.",
+    "story-fwa.html": "Green uniforms, the white eagle of Eryri, David Frost, the 53-day trial at Swansea and the verdicts on investiture day, 1 July 1969.",
+}
+TC10 = {
+    "story-tryweryn.html": "Cofiwch Dryweryn: y pentref Cymraeg a foddwyd er mwyn dŵr Lerpwl",
+    "story-mac.html": "MAC: y rhyfel cudd dros ddŵr Cymru, 1963–69",
+    "story-fwa.html": "Byddin Rhyddid Cymru: Cayo Evans, yr Eryr Gwyn ac achos 1969",
+}
+T.update(T10); D.update(D10); TC.update(TC10)
