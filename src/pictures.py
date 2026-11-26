@@ -145,6 +145,8 @@ PAGE = {
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
+    "story-tolkien-and-cymraeg.html": "g:trea-red-book",  # Tolkien and Cymraeg: the old Welsh books he loved
+    "story-neglected-british-history.html": "g:holy-basingwerk",  # Petrie: the best text of Tysilio is in the Book of Basingwerk
     "story-welsh-presidents.html": "g:land-yr-wyddfa",  # Jefferson: "from near the mountain of Snowdon"
     "story-madog.html": "g:land-south-stack",
     "story-caradog.html": "g:person-caratacus",

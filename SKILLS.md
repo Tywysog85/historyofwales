@@ -137,3 +137,6 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Checking old texts and in-copyright quotes on archive.org (26 Nov 2026)
+A book's whole text: `archive.org/download/<id>/<id>_djvu.txt` (find the id with `advancedsearch.php?q=title:(...)&output=json`); grep it for the exact quote and page. Books archive.org only lends (Tolkien's Letters, his lecture) can still be checked word for word with the full-text search API: `archive.org/services/search/beta/page_production/?service_backend=fts&user_query=identifier:<id> AND "<phrase>"`. Quote only short passages of in-copyright books. Before citing an old book, grep it for "celt" and prefer a cleaner one with the same facts. Old Quaker dates ("5th of 1st mo. 1681") are in March. Lengthening pages and making new long reads at once: 3 git worktrees by hand, one `five_ten_*` file or story module each, cherry-picked.

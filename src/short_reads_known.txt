@@ -49,7 +49,6 @@ battles/edgecote
 battles/eilaf-in-dyfed
 battles/einion-ab-owain-in-gower
 battles/ewloe-coed-eulo
-battles/fishguard-the-last-invasion
 battles/fitzroy-and-the-sir-galahad
 battles/frontinus-and-the-silures
 battles/gaza-and-jerusalem
@@ -442,7 +441,6 @@ people/betty-campbell
 people/beuno
 people/bleddyn-ap-cynfyn
 people/blodeuwedd
-people/bran-fendigaid
 people/branwen
 people/brochwel-ysgithrog
 people/brychan
@@ -579,7 +577,6 @@ people/iorwerth-peate
 people/ivor-novello
 people/j-geraint-jenkins
 people/james-mansergh
-people/jemima-nicholas
 people/jim-griffiths
 people/john-ap-john
 people/john-davies-mallwyd
@@ -646,7 +643,6 @@ people/onbrawst
 people/owain-ap-hywel
 people/owain-cyfeiliog
 people/owain-foel
-people/owain-lawgoch
 people/pabo-post-prydain
 people/padarn
 people/padrig-ab-alfryd
@@ -677,7 +673,6 @@ people/richard-price
 people/richard-vaughan-carbery
 people/roald-dahl
 people/robert-owen
-people/robert-recorde
 people/rowland-laugharne
 people/ryan-davies
 people/samson
@@ -710,7 +705,6 @@ people/w-h-davies
 people/w-j-parry
 people/walter-map
 people/william-crawshay-ii
-people/william-grove
 people/william-jones
 people/william-jones-orientalist
 people/william-wroth
