@@ -372,3 +372,24 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Castles and princes' courts in 3D, kept apart (24 November 2026): lines 2177–2180
 - Browser titles check (24 November 2026): lines 2182–2186
 - Updating one of Ifan's 3D models when his viewer changes (24 November 2026): lines 2188–2191
+
+**Moved from New skills (26 November 2026)**
+
+- Ten-minute top-ups for single pages (26 Nov 2026): lines 2193–2195
+- Site-wide wording sweep (26 Nov 2026): lines 2197–2199
+- Ten-minute stories below hub pages (26 Nov 2026): lines 2201–2204
+- Long reads (story pages) to ten minutes (26 Nov 2026): lines 2206–2207
+- Check one page's read time fast (26 Nov 2026): lines 2209–2210
+- The Myvyrian Archaiology prose, chunk by chunk (26 November 2026): lines 2212–2213
+- Local history society pages as sources (26 Nov 2026): lines 2215–2216
+- Kilometres to miles across the whole site (26 Nov 2026): lines 2218–2220
+- Add a new town page (26 Nov 2026): lines 2222–2223
+- Old books as sources (26 Nov 2026): lines 2225–2227
+- A number counted at build time on the home page (26 Nov 2026): lines 2229–2230
+- Commons file names and licences from the cloud, through Ifan's PC browser (26 Nov 2026): lines 2232–2233
+- English searchers shown the Cymraeg page (24 Nov 2026): lines 2235–2239
+- Daily check: which visited pages to measure (25 Nov 2026): lines 2241–2242
+- Six more of Ifan's 3D models at once, and a group for abbeys (25 Nov 2026): lines 2244–2249
+- A tap-to-read map of place-names (25 Nov 2026): lines 2251–2255
+- Topping up pages the five-minute files can't reach (25 Nov 2026): lines 2257–2260
+- Dates in `<time>`, and "Cymraeg" never as "Cymraeg-language" (25 Nov 2026): lines 2262–2265

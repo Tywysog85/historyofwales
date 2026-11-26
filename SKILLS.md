@@ -107,38 +107,6 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### Age pages to ten minutes, and pictures in top-ups (26 Nov 2026)
 Age pages: append ROMAN_EN/ROMAN_CY-style lists in `src/ages_gsd.py` (it adds them to `ages9.<AGE>` story once, guarded); sources go in a five_ten_* file with `ADD = {}`. Age stories use `paras()`, so no `!! <id>` pictures there. On person/event/place top-ups, `!! <gallery id>` lines (same in en and cy) become in-text pictures. Use only ids from gallery_photos.py that aren't on the page yet.
 
-### Daily check: which visited pages to measure (25 Nov 2026)
-GoatCounter's `pages` list covers 30 days and Search Console's covers the week, with no per-day page split, so the daily check measures the union of both (about 480 paths; ~385 are content pages) after one build. Merge them into `{path: count}` and measure the English twin of each (/cy/ via `routes.SECTIONS`). The build takes about 25 minutes; start it while the PC fetches. Top-ups go in `src/five_gsc<ddmm><a-c>.py`, titles in the next `seo_gsc.py` batch.
-
-### Six more of Ifan's 3D models at once, and a group for abbeys (25 Nov 2026)
-- Stage `<id>.html`, `<id>-preview.jpg` and `website-embed.txt` from each `outputs` folder in one call, write each `RECONS` line first (title, card, two paragraphs in "I", sources from the embed file), then run `tools/add_recon.py` for each; it now prints how many stop fixes it made.
-- His 25 Nov viewers set the stop view in other ways: `fix_stops()` also wraps the fov in `__hwStop()` (wider phone view only for stops his code leaves alone) and turns the land check off before every jump (`X.updateProjectionMatrix(),X.position.copy(`). Caerphilly pulls back on phones itself, so 2 fixes there is right.
-- `group="abbey"` / `group="ancient"` in `RECONS` puts a model under "Abbeys in 3D" / "Ancient Sites in 3D" on courts.html (Ifan split them); Ifan's Dinefwr took /en/3d/dinefwr, so the older tour moved to /en/3d/dinefwr-tour (`PAGE_OF`, `pname()` and group "tour" in `src/courts.py`) . Since 25 Nov (Ifan) Wales in 3D shows only his own models in the "… in 3D" groups, and every other 3D page (Llys Rhosyr, the courts, Dolwyddelan, the older Dinefwr) under "Walk-Through Tours" at the foot (`courts_page` in build.py). Town pages show nearby models (`R3D.near_cards`, 10 km).
-- Sycharth (25 Nov evening) is `group="court"` ("Courts in 3D", just under the castles); the older Sycharth tour moved to /en/3d/sycharth-tour the same way as Dinefwr (`PAGE_OF`). His Sycharth had no `website-embed.txt`: the sources are the links in the viewer's own notes.
-- Test copies: `python3 tools/recon_test_copy.py <id> <dir>` adds `window.__h` for `tools/recon_stops_test.js` (which now finds any `button[data-view]`).
-
-### A tap-to-read map of place-names (25 Nov 2026)
-- `src/namemap.py` makes `town-place-name-map.html` (/en/towns/place-name-map, /cy/trefi/map-enwau-lleoedd): the towns.html rows (`town_rows()`), word boxes from `namemeaning.words_html`, one hidden card per place shown by a small script; word buttons from `ELEMENTS` (shown when 2+ places use the word).
-- Dots in an SVG must not be `<a>`: the site's click script reads `a.href.split` and SVG links break it. Use `<g tabindex="0" role="button">` with click + Enter/Space.
-- Sources for word meanings: Thomas Morgan, *The Place-Names of Wales* (1912), full text on archive.org (cu31924028086621); cite chips link straight to the page (`/page/N/mode/1up`). Never quote his lines that say "Celtic".
-- Local check: serve `_site` on 8765 and open the `.html` file (the plain server does not add `.html`).
-
-### English searchers shown the Cymraeg page (24 Nov 2026)
-- Search Console "Pages" shows which address Google gave a search: "port eynon" went to /cy/trefi/port-eynon, so English searchers saw Welsh and never clicked.
-- Fix: every sitemap row now lists its English/Cymraeg twins (`xhtml:link hreflang`, `seo.sitemap`), a second signal beside the page's own hreflang links; then "Request indexing" for the English page in Search Console.
-- Zero-click searches: put the searcher's words and the page's best-known sights first in the title (`T3`/`D3` at the end of `src/seo_gsc.py`).
-- Daily visited-pages 5-minute check: scheduled task "Daily 5-minute check of visited pages" (25–29 Nov); helper brief in project files `google-pages/five-topup-brief.md`.
-
-### Topping up pages the five-minute files can't reach (25 Nov 2026)
-- `src/five.py` covers person/event/place/town/battle/book/legend/realm/saints/trail. Topic, visit, age and Mabinogion pages take extra prose from small hooks: `ref_topics_gsd.py` (MORE_GSD), `visit_gsd.py`, `ages_gsd.py`, `mabinogi_gsd.py`; their sources sit in a `five_*.py` with `ADD = {}` so cites resolve.
-- Bing reads `<meta http-equiv="content-language">` (now on every EN and CY page, `src/welshpages.py`) more than hreflang.
-- Measure many searched pages at once: map `/cy/<folder>/` to its English twin with `routes.SECTIONS`, then `short_reads.words`.
-
-### Dates in `<time>`, and "Cymraeg" never as "Cymraeg-language" (25 Nov 2026)
-A bare `<time>` must hold only a machine date, so `src/timetag.py` (run in `write()`) turns each into `<time datetime="1282">` for a plain AD year, else `<span class="tm">`; `fix_css` makes every `time` selector also match `.tm`, so nothing looks different. Write `<time>` as before.
-`src/cymraeg_rule.py`: "Welsh-language X" → "Cymraeg X", "Welsh-medium education" → "education in Cymraeg", "Welsh-medium school" → "Cymraeg school"; the build log lists any "Cymraeg-language"/"Cymraeg-medium" left. Put a publication's exact title in `<cite>` so the rule leaves it alone.
-The home page language redirect only runs on the bare home address and goes to /cy/ (never string edits on other addresses, which made /cy/cy/).
-
 ### Seventh site check fixes (25 Nov 2026)
 - CSS a script draws (word of the day in `src/welsh.js`) was cut by the unused-CSS shrinker: list such scripts in `late` in `build.py` `shared_assets()`.
 - `titlecase.name_words()` keeps ferch/ap/ab small in every `<title>` (run in `seo.tidy_title`), hand-written ones too.
@@ -164,41 +132,3 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
-### Ten-minute top-ups for single pages (26 Nov 2026)
-- Write the new chapters in a scratch text file split by `=== kind:key` lines, EN and CY with the same number of lines, then turn it into `src/five_ten_<batch>.py`; five_ten files add to the end of a page another file already topped up.
-- Measure with `short_reads.words(open(built_page).read())` (it takes the HTML, not a path); 2,200 English words = 10 minutes.
-
-### Site-wide wording sweep (26 Nov 2026)
-- To make one fact read the same everywhere (e.g. "Cymraeg grew from Brittonic, the language of the ancient Britons"), grep `src/` for the old phrasing in EN and CY, list each sentence first, then replace with a short script that asserts each old string occurs once.
-- Leave historians' words inside quote marks as written; change only paraphrase. Ask Ifan before changing a second, related fact (he kept the Cymry wording as it was).
-
-### Ten-minute stories below hub pages (26 Nov 2026)
-- A section or list page (cards at the top) gets a flowing story BELOW its cards: add `READS["page.html"] = dict(en=[...], cy=[...])` to `src/hub_reads.py` (same `## `, `!! gallery-id`, `[[cite:key]]` lines as top-ups); `hub_read(name)` in build.py adds it. Wired for the `explore-*` section pages (src/refpages.py) and `onthisday.html`.
-- Reuse existing source keys: `python3 -c` over `cites.S` (search titles and notes, skip `-wiki` and `-cy`, which are Wikipedia/Wicipedia) and read each note before citing.
-- The home page is never made a ten-minute read (Ifan, 26 Nov 2026).
-### Long reads (story pages) to ten minutes (26 Nov 2026)
-`five.adds()` has no "story" kind, so a long read (story-*.html) is lengthened in its own module (`src/tryweryn.py`, `src/mac.py`): insert the new paragraphs into `pEn` and `pCy` at the same index (the two lists run in step), new sources in a `five_ten_*` file with `ADD = {}`. Set the story's hand-written `mins=` to the real count (words ÷ 220). Measure with `short_reads.words()` on the built page. DWB and Daily Post pages can be fetched from the cloud with curl; Commons cannot, so pictures must be gallery ids already in `gallery_photos.py`.
-
-### Check one page's read time fast (26 Nov 2026)
-After a build, `python3 -c "import sys;sys.path.insert(0,'src');import short_reads as s;print(s.words(open('_site/en/long-reads/epynt.html').read()))"` gives the counted words (÷220 = minutes; 2,200 = 10 min). Long-read Google titles go in `src/seo_gsc.py` T/TC as `"story-<id>.html"`; keep under about 60 characters or Google cuts them.
-
-### The Myvyrian Archaiology prose, chunk by chunk (26 November 2026)
-- `make_myvyrian.py` (see `notes/skills-archive.md` via the index): `blocks_prose` reads the prose; a line set in from its neighbours opens a paragraph, notes are smaller than the page's commonest type size, English paragraphs skip the Welsh Mender (`EN_FIX` instead). Add page ranges to `PROSE_PAGES` and parts to `PROSE_PARTS`, then rerun `vote_slips.py ... --freq`. Done: pp. 383–431 (Triads, Bonedd y Saint).
-
-### Local history society pages as sources (26 Nov 2026)
-Village history societies often put their whole printed guide online (e.g. llangammarchhistory.co.uk, from *Llangammarch Wells Past and Present*, 2000): rich, first-hand memories, fetchable from the cloud with `curl -A "Mozilla/5.0"` and a `<p>`-stripping one-liner. Cite the chapter's author and the book. Check old cite URLs while there: a lapsed local domain can be taken over by spam (llangammarch.wales was); point the cite at a `web.archive.org/web/2024/<url>` copy.
-
-### Kilometres to miles across the whole site (26 Nov 2026)
-A script turned about 500 written-as-numbers distances into miles (km × 0.621371; under 10 miles to the nearest half, else whole), choosing "miles" or "milltir" by the words of the string around it ("1 filltir", "2 filltir"); "X km (Y miles)" kept Y only; km² went to square miles. About 180 written in words ("tua dau gilometr" → "tua milltir", "dri chilometr" → "ddwy filltir") went through a hand-made table that keeps the Cymraeg mutations.
-Distance buttons (History Near You in `app.js`, castle map, town pages `_km`, ley lines, the map game) now show miles. `src/miles_rule.py` stops the build on any km left in `src/`.
-
-### Add a new town page (26 Nov 2026)
-Four places: a `T(...)` line in `src/ref_towns.py` (with geo), a short `LONG["town-<slug>"]` entry and a PEOPLE line in `src/town_long_mid.py`, a picture in `src/town_pics.py` (`'p:<person>'` reuses a person's picture). Then a `five_ten_*.py` top-up `ADD["town:town-<slug>"]` brings it to 10 minutes; the build stops if the top-up comes before the LONG entry exists.
-
-### Old books as sources (26 Nov 2026)
-archive.org gives the plain text of public-domain books: `https://archive.org/download/<id>/<id>_djvu.txt`. Grep it for the facts and quotes you need, cite the book's archive.org page, and quote old spelling exactly as printed.
-- Myvyrian chunk 2 (26 Nov): Brut G. ab Arthur, pp. 476–554, 7 parts. A prose part with no titles begins by page (`brut-*` ids); long paragraphs parted with make_tysilio's `split_long`. The notes on the Bruts (pp. 555–601) are all small type and are left out.
-
-### A number counted at build time on the home page (26 Nov 2026)
-The home page's page count (`__NPAGES__`/`__NPAGES_FMT__` in `src/head.html`) is filled in `build.py` straight after `WP.split`, when both languages exist: every `.html` page with `<main`, not 404, not noindex (the Google/Yandex check files are static copies, never counted). The build prints "Pages on the site: N". To check the split by hand, count `_site` html files under `cy/` and outside it. Home layout for the computer view on phones (641–1099 px) lives at the end of `src/v6.css`; measure with Playwright at 980x1650 (Ifan's phone in desktop view) as well as 1920x1080.

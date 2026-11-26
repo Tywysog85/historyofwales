@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "Oliver Cromwell’s Welsh roots: the Williams family of Glamorgan", "Gwreiddiau Cymreig Oliver Cromwell: teulu Williams o Forgannwg",
+     "A new long read: Oliver Cromwell’s family name was Williams. His great-great-grandfather Morgan ap William of Llanishen and Whitchurch married Thomas Cromwell’s sister, their son took his uncle’s name, and the lawyers still wrote ‘Oliver Cromwell alias Williams’ in 1620.",
+     "Erthygl newydd: Williams oedd enw teulu Oliver Cromwell. Priododd ei hen hen daid Morgan ap William o Lanisien a’r Eglwys Newydd chwaer Thomas Cromwell, cymerodd eu mab enw ei ewythr, ac roedd y cyfreithwyr yn dal i ysgrifennu ‘Oliver Cromwell alias Williams’ yn 1620.",
+     "story-cromwell-welsh-roots.html"),
     ("2026-11-26", "Llywelyn’s campaign of 1231, the siege of Brecon and King John’s invasion: ten-minute reads", "Ymgyrch Llywelyn 1231, gwarchae Aberhonddu a goresgyniad y Brenin John: deg munud o ddarllen",
      "Three of Llywelyn Fawr’s wars now read like a book: the summer of 1231, when he rode from Montgomery to the Teifi and won Cardigan back, with the king’s army stuck building at Painscastle and the monk of Cwm Hir; the month of engines before Brecon in 1233 and the Pact of Middle; and King John’s two marches of 1211, from hunger at Degannwy and the bishop seized at Bangor to Joan’s peace and Magna Carta. Abermule and Caerphilly gain the Welsh lords of Cedewain and the sons of Ifor Bach.",
      "Mae tri o ryfeloedd Llywelyn Fawr bellach yn darllen fel llyfr: haf 1231, pan farchogodd o Drefaldwyn i Deifi ac ennill Aberteifi’n ôl, a byddin y brenin yn sownd yn adeiladu yng Nghastell Paen a mynach Cwm Hir; y mis o beiriannau o flaen Aberhonddu yn 1233 a Chytundeb Middle; a dwy ymgyrch y Brenin John yn 1211, o’r newyn yn Negannwy a chipio’r esgob ym Mangor i heddwch Siwan a’r Magna Carta. Mae Aber-miwl a Chaerffili’n ennill arglwyddi Cymreig Cedewain a meibion Ifor Bach.",
