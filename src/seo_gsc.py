@@ -869,7 +869,7 @@ D6 = {
     "topic-science.html": "The equals sign, π, the fuel cell, airborne radar and packet switching: the Welsh minds who changed science, from Myddfai to the Nobel Prize.",
     "topic-sport.html": "From the 1905 win over the All Blacks to the 35–28 win of November 2026: Welsh rugby, boxing champions, John Charles and Olympic gold.",
     "topic-women.html": "Siwan the envoy, Ann Griffiths, Cranogwen the sailor-poet, Lady Rhondda and the 390,296-name peace petition: the women who led Wales.",
-    "visit-conwy.html": "One day from Conwy: Edward I’s castle built in four years, Plas Mawr, the princes’ court at Aber and 8 km of Bronze Age copper mines.",
+    "visit-conwy.html": "One day from Conwy: Edward I’s castle built in four years, Plas Mawr, the princes’ court at Aber and 5 miles of Bronze Age copper mines.",
     "visit-gwent.html": "From Monmouth: Tintern, the first Cistercian abbey in Wales, Raglan of the poets, White Castle and Skenfrith, with drive times and a map.",
     "era-ancient.html": "230,000-year-old Neanderthal teeth, the Red Lady of Paviland, Bryn Celli Ddu’s midsummer sunrise and the Preseli bluestones of Stonehenge.",
     "mabinogi-peredur.html": "Peredur, one of the three Welsh romances: the bleeding spear, the head on a platter, and the real Peredur of the year 580.",

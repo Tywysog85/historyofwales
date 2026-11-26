@@ -130,7 +130,7 @@ NOT_SITE = {"pilckem", "bosworth", "edgecote"}  # fought outside Wales: the plac
 
 
 def place_of(b):
-    """The place page of a battle: one it names, else the nearest place within about 3 km of where it was fought."""
+    """The place page of a battle: one it names, else the nearest place within about 2 miles of where it was fought."""
     P = g["PLACE"]
     if b["id"] in NOT_SITE:
         return None
@@ -521,7 +521,7 @@ def for_person(slug):
 
 
 def for_place(pl):
-    """The battles fought at or near a place (named in the battle's links, or within about 3 km)."""
+    """The battles fought at or near a place (named in the battle's links, or within about 2 miles)."""
     out = []
     for b in ROWS:
         if b["id"] not in NOT_SITE and f'place-{pl["id"]}.html' in b["see"]:

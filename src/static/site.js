@@ -585,7 +585,7 @@
    Shared by the home map, the Map page and the day planner. It asks for the device's best fix (GPS on phones, Wi-Fi on computers)
    instead of taking a quick cached guess, waits up to 8 seconds for a close one, and says plainly when the fix is only rough
    (a computer with no location service often only knows its internet connection, which can be many miles out).
-   hwFindMe(towns, ok, fail): towns are [en, cy, lat, lon]. If the nearest town in Wales is over 35 km away you are outside Wales,
+   hwFindMe(towns, ok, fail): towns are [en, cy, lat, lon]. If the nearest town in Wales is over 35 km away you are outside Wales,  // miles-ok
    so it starts from that town instead and says so. ok({lat, lon, name, mine, note}); fail(message). */
 (function () {
   var cy = function () { return document.documentElement.classList.contains("cy"); };
@@ -610,8 +610,8 @@
          so I've started from Chepstow", 24 Nov 2026). Say what happened and ask for the town. */
       if (near && nd > 35) return fail(T("Your device says you are outside Wales. If that’s wrong, it has only guessed from your internet connection. Please type your town instead (or the Welsh town you plan to visit).",
         "Mae’ch dyfais yn dweud eich bod y tu allan i Gymru. Os yw hynny’n anghywir, dim ond dyfalu o’ch cysylltiad rhyngrwyd wnaeth hi. Teipiwch eich tref yn lle hynny (neu’r dref yng Nghymru rydych chi am ymweld â hi)."));
-      if (acc > 1000) at.note += (at.note ? " " : "") + T("Your device could only find you to within about " + Math.max(1, Math.round(acc / 1000)) + " km, so if this looks wrong, type your town instead.",
-        "Dim ond o fewn tua " + Math.max(1, Math.round(acc / 1000)) + " km y gallai eich dyfais ddod o hyd i chi, felly os yw hyn yn edrych yn anghywir, teipiwch eich tref yn lle hynny.");
+      if (acc > 1000) at.note += (at.note ? " " : "") + T("Your device could only find you to within about " + Math.max(1, Math.round(acc / 1609)) + " miles, so if this looks wrong, type your town instead.",
+        "Dim ond o fewn tua " + Math.max(1, Math.round(acc / 1609)) + " milltir y gallai eich dyfais ddod o hyd i chi, felly os yw hyn yn edrych yn anghywir, teipiwch eich tref yn lle hynny.");
       ok(at);
     }
     function failed(e) {

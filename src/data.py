@@ -7,10 +7,10 @@ ERAS = [
     blurbCy="Helwyr oes yr iâ, codwyr beddrodau, llwythau’r bryngaerau a chysgod hir Rhufain.",
     storyEn=[
       "People lived in the land we call Wales long before Britain became an island. Neanderthals sheltered at Pontnewydd Cave in Denbighshire around 230,000 years ago, and modern humans buried a young man in red ochre at Paviland on Gower some 33,000 years ago. As the ice retreated, farmers arrived, cleared woodland and raised great stone tombs such as Pentre Ifan and Bryn Celli Ddu.",
-      "Bronze Age miners dug kilometres of tunnels for copper on the Great Orme, and by the Iron Age the hills were crowned with forts held by tribes the Romans would name: the Silures, Ordovices, Demetae and Deceangli. Rome needed some thirty years to subdue them, attacking the druids on Ynys Môn in AD 60. When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh."],
+      "Bronze Age miners dug miles of tunnels for copper on the Great Orme, and by the Iron Age the hills were crowned with forts held by tribes the Romans would name: the Silures, Ordovices, Demetae and Deceangli. Rome needed some thirty years to subdue them, attacking the druids on Ynys Môn in AD 60. When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh."],
     storyCy=[
       "Roedd pobl yn byw yn y tir a alwn yn Gymru ymhell cyn i Brydain ddod yn ynys. Cysgododd Neanderthaliaid yn Ogof Bontnewydd yn Sir Ddinbych tua 230,000 o flynyddoedd yn ôl, a chladdodd bodau dynol modern ddyn ifanc mewn ocr coch ym Mhaviland ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl. Wrth i’r iâ gilio, daeth ffermwyr i glirio’r coedwigoedd a chodi beddrodau mawr o gerrig fel Pentre Ifan a Bryn Celli Ddu.",
-      "Cloddiodd mwynwyr Oes yr Efydd gilometrau o dwneli i chwilio am gopr ar y Gogarth, ac erbyn Oes yr Haearn roedd caerau ar ben y bryniau, yn nwylo llwythau y byddai’r Rhufeiniaid yn eu henwi: y Silwriaid, yr Ordofigiaid, y Demetae a’r Deceangli. Cymerodd Rhufain tua deng mlynedd ar hugain i’w trechu, gan ymosod ar y derwyddon ar Ynys Môn yn 60 OC. Pan adawodd y llengoedd, sefydlodd seintiau fel Dewi eglwysi, a dechreuodd iaith Frythoneg y bobl hyn droi’n Gymraeg."]),
+      "Cloddiodd mwynwyr Oes yr Efydd filltiroedd o dwneli i chwilio am gopr ar y Gogarth, ac erbyn Oes yr Haearn roedd caerau ar ben y bryniau, yn nwylo llwythau y byddai’r Rhufeiniaid yn eu henwi: y Silwriaid, yr Ordofigiaid, y Demetae a’r Deceangli. Cymerodd Rhufain tua deng mlynedd ar hugain i’w trechu, gan ymosod ar y derwyddon ar Ynys Môn yn 60 OC. Pan adawodd y llengoedd, sefydlodd seintiau fel Dewi eglwysi, a dechreuodd iaith Frythoneg y bobl hyn droi’n Gymraeg."]),
   dict(id="medieval", en="The Age of Princes", cy="Oes y Tywysogion", spanEn="600 – 1485", spanCy="600 – 1485", ill="castle",
     blurbEn="Kingdoms, law, poetry and the long struggle against Norman and English power.",
     blurbCy="Teyrnasoedd, cyfraith, barddoniaeth a’r frwydr hir yn erbyn grym y Normaniaid a Lloegr.",
@@ -277,8 +277,8 @@ PLACES = [
   dEn="A burial chamber whose 16-tonne capstone still balances on three uprights, looking out over the Preseli Hills where Stonehenge’s bluestones were quarried.",
   dCy="Siambr gladdu y mae ei maen capan 16 tunnell yn dal i gydbwyso ar dair carreg, gan edrych dros y Preseli lle chwarelwyd cerrig gleision Côr y Cewri."),
  dict(id="orme", en="Great Orme Mines", cy="Mwyngloddiau’r Gogarth", era="ancient", lat=53.333, lon=-3.851, year="c. 2000 BC", ill="cave", src="Great_Orme_Mines",
-  dEn="Bronze Age miners dug kilometres of tunnels for copper ore, using bone and stone tools.[[cite:orme-antiquity,orme-guinness]] Many passages can still be walked.",
-  dCy="Cloddiodd mwynwyr Oes yr Efydd gilometrau o dwneli am fwyn copr gydag offer asgwrn a charreg.[[cite:orme-antiquity,orme-guinness]] Gellir cerdded llawer o’r twneli hyd heddiw."),
+  dEn="Bronze Age miners dug miles of tunnels for copper ore, using bone and stone tools.[[cite:orme-antiquity,orme-guinness]] Many passages can still be walked.",
+  dCy="Cloddiodd mwynwyr Oes yr Efydd filltiroedd o dwneli am fwyn copr gydag offer asgwrn a charreg.[[cite:orme-antiquity,orme-guinness]] Gellir cerdded llawer o’r twneli hyd heddiw."),
  dict(id="stdavids", en="St Davids", cy="Tyddewi", era="ancient", lat=51.882, lon=-5.269, year="6th century", ill="cross", src="St_Davids_Cathedral",
   dEn="Dewi Sant founded his monastery here. Two pilgrimages to St Davids were once said to equal one to Rome.",
   dCy="Sefydlodd Dewi Sant ei fynachlog yma. Dywedid gynt fod dwy bererindod i Dyddewi gystal ag un i Rufain."),

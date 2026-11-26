@@ -35,7 +35,7 @@
 #    coastal steelworks at East Moors, Cardiff, 1891 (GGAT) and the Gilchrist Thomas experiments at Blaenavon (DWB) are.
 #  - Kidwelly Industrial Museum closed in 2017 and has not reopened (Carmarthenshire backed a plan to restore it in
 #    November 2024), so it is listed as closed. Cyfarthfa Castle is open, with restoration work going on (2026).
-#  - Map: the Kidwelly tinplate works is at 51.7467 N, 4.2887 W (the draft's 4.303 W is about a kilometre to the west);
+#  - Map: the Kidwelly tinplate works is at 51.7467 N, 4.2887 W (the draft's 4.303 W is about half a mile to the west);
 #    the Dowlais Blast Engine House at 51.7606 N, 3.3502 W (Cadw listing 11491; the draft's 51.762, -3.356 is some 450 m
 #    off); Cyfarthfa Castle at 51.7567 N, 3.3901 W (the draft's 51.758, -3.391 is close). Blaenavon already had its pin.
 #  - The draft's "debate" section is not used: the long read tells what happened.

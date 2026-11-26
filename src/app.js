@@ -1232,6 +1232,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      in the chosen age, oldest first. The list grows a few at a time and follows the age chips. ---------- */
   var TW = window.TOWNS || [], nearAt = null, NEAR_STEP = innerWidth < 700 ? 5 : 8, nearN = NEAR_STEP, nearOpen = false;
   function km(a, b, c, d) { var R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); }
+  function hwMi(k) { var m = Math.round(k * 0.621371); return m < 1 ? T("under a mile", "llai na milltir") : m + " " + (lang === "cy" ? (m < 3 ? "filltir" : "milltir") : (m === 1 ? "mile" : "miles")); }
   function findTown(q) { q = q.trim().toLowerCase(); if (!q) return null; var hit = null; TW.forEach(function (t) { if (!hit && (t[0].toLowerCase() === q || t[1].toLowerCase() === q)) hit = t; }); if (!hit) TW.forEach(function (t) { if (!hit && (t[0].toLowerCase().indexOf(q) === 0 || t[1].toLowerCase().indexOf(q) === 0)) hit = t; }); return hit; }
   function nearRows() {
     var rows = PLACES.filter(function (p) { return mapEra === "all" || p.era === mapEra; }).map(function (p) { return [nearAt ? km(nearAt.lat, nearAt.lon, p.lat, p.lon) : 0, p]; });
@@ -1261,7 +1262,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     msg.textContent = nearAt ? (lang === "cy" ? (nearAt.name === "chi" ? "Y lleoedd hanesyddol agosaf atoch chi" : "Y lleoedd hanesyddol agosaf (" + nearAt.name + ")") : "Nearest historic places to " + nearAt.name) + (age ? " (" + age + ")" : "") + ":"
                              : (age ? age + ": " : "") + T(rows.length + " places, oldest first:", rows.length + " lle, yr hynaf yn gyntaf:");
     list.innerHTML = shown.map(function (x) {
-      var p = x[1], E = ERA[p.era], d = nearAt ? (x[0] < 1 ? T("under 1 km", "llai nag 1 km") : Math.round(x[0]) + " km") + " · " : "";
+      var p = x[1], E = ERA[p.era], d = nearAt ? hwMi(x[0]) + " · " : "";
       return '<li data-era="' + p.era + '"><button type="button" class="near-go' + (p.id === sel ? " on" : "") + '" data-pid="' + p.id + '"><b>' + esc(T(p.en, p.cy)) + "</b><span>" + d + esc(p.year) + (age ? "" : " · " + esc(T(E.en, E.cy))) + "</span></button></li>";
     }).join("");
     more.hidden = rows.length <= nearN;
@@ -1330,7 +1331,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var near = PLACES.map(function (p) { return [km(mhAt.lat, mhAt.lon, p.lat, p.lon), p]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 3);
     $("#mh-msg").textContent = lang === "cy" ? (mhAt.name === "chi" ? "Y lleoedd hanesyddol agosaf atoch chi:" : "Y lleoedd hanesyddol agosaf (" + mhAt.name + "):") : "The nearest historic places to " + mhAt.name + ":";   /* "at" would mutate the town name, so brackets */
     res.innerHTML = near.map(function (x) {
-      var p = x[1], d = x[0] < 1 ? T("under 1 km", "llai nag 1 km") : Math.round(x[0]) + " km", name = esc(T(p.en, p.cy));
+      var p = x[1], d = hwMi(x[0]), name = esc(T(p.en, p.cy));
       var pin = document.querySelector('.map-teaser .pin[data-pid="' + p.id + '"]'); if (pin) pin.classList.add("hl");
       return '<li class="mh-place wl-card" data-era="' + p.era + '"><span class="mh-ph">' + (p.ph ? '<img src="' + esc(p.ph[0]) + '" alt="" loading="lazy" decoding="async">' : "") + '</span><span class="mh-pt"><b>' + name + "</b><small>" + d + " · " + esc(p.year) + '</small></span><a class="wl" href="place-' + p.id + '.html">' + name + "</a></li>";
     }).join("");

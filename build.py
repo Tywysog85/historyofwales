@@ -19,6 +19,8 @@ import short_reads as SHORT  # noqa: E402
 import titlecheck as TCHK  # noqa: E402
 import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page, never sideways: src/phone_rows.py)
 PROWS.check(ROOT)  # stops at once, before the long build
+import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
+MILES.check(ROOT)  # stops at once if a distance in km has crept back in
 import card_borders as CBORD  # noqa: E402
 CBORD.check(ROOT)  # every card has the same thin border all round, no thick left edge (src/card_borders.py)
 import long as L  # noqa: E402

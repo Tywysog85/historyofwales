@@ -320,7 +320,7 @@ CITES = dict([
          url="https://biography.wales/article/s-MORR-LEW-1701"),
     _src("lr3-nrw-mines", "Natural Resources Wales", "Cyfoeth Naturiol Cymru", "Metal mine water pollution",
          "Natural Resources Wales", "Cyfoeth Naturiol Cymru",
-         "Wales has some 1,300 abandoned metal mines; the industry peaked in the nineteenth century and most mining had stopped by the 1920s. Over 500 tonnes of zinc, lead, cadmium and iron reach Welsh rivers each year, and 6% of rivers (nearly 700 km) fail good status.",
-         "Mae tua 1,300 o fwynfeydd metel segur yng Nghymru; roedd y diwydiant ar ei anterth yn y bedwaredd ganrif ar bymtheg ac roedd y rhan fwyaf o fwyngloddio wedi dod i ben erbyn yr 1920au. Mae dros 500 tunnell o sinc, plwm, cadmiwm a haearn yn cyrraedd afonydd Cymru bob blwyddyn, ac mae 6% o afonydd (bron i 700 km) yn methu statws da.",
+         "Wales has some 1,300 abandoned metal mines; the industry peaked in the nineteenth century and most mining had stopped by the 1920s. Over 500 tonnes of zinc, lead, cadmium and iron reach Welsh rivers each year, and 6% of rivers (nearly 435 miles) fail good status.",
+         "Mae tua 1,300 o fwynfeydd metel segur yng Nghymru; roedd y diwydiant ar ei anterth yn y bedwaredd ganrif ar bymtheg ac roedd y rhan fwyaf o fwyngloddio wedi dod i ben erbyn yr 1920au. Mae dros 500 tunnell o sinc, plwm, cadmiwm a haearn yn cyrraedd afonydd Cymru bob blwyddyn, ac mae 6% o afonydd (bron i 435 milltir) yn methu statws da.",
          url="https://naturalresourceswales.gov.uk/about-us/what-we-do/our-roles-and-responsibilities/water/metal-mine-water-pollution/?lang=en"),
 ])

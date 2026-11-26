@@ -14,11 +14,11 @@ _CADW = ("Cadw, Welsh Government", "Cadw, Llywodraeth Cymru")
 _c("g4d-cadw-conwy", ("Cadw", "Cadw"), "Conwy Castle", _CADW,
    ("Edward I and his architect Master James of St George built the castle and the town walls in ‘a barely believable four "
     "years between 1283 and 1287’; the castle has eight lofty towers and the most intact set of medieval royal apartments "
-    "in Wales, and the town is still enclosed by an unbroken 1,400-yard (1.3 km) ring of walls; part of the World Heritage "
+    "in Wales, and the town is still enclosed by an unbroken 1,400-yard (0.8 miles) ring of walls; part of the World Heritage "
     "Site of the castles of Edward I.",
     "Cododd Edward I a’i bensaer Meistr James o St George y castell a muriau’r dref mewn pedair blynedd ryfeddol rhwng 1283 "
     "a 1287; mae gan y castell wyth tŵr uchel a’r set fwyaf cyflawn o fflatiau brenhinol canoloesol yng Nghymru, ac mae "
-    "cylch di-dor o furiau 1,400 llath (1.3 km) yn amgylchynu’r dref o hyd; rhan o Safle Treftadaeth y Byd cestyll Edward I."),
+    "cylch di-dor o furiau 1,400 llath (0.8 milltir) yn amgylchynu’r dref o hyd; rhan o Safle Treftadaeth y Byd cestyll Edward I."),
    "https://cadw.gov.wales/visit/places-to-visit/conwy-castle")
 
 _c("g4d-cadw-whitecastle", ("Cadw", "Cadw"), "White Castle", _CADW,

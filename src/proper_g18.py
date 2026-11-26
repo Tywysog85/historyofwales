@@ -9,8 +9,8 @@ CITES["g18-bbc-nato-logo"] = dict(short=("BBC News, 2014", "BBC News, 2014"), t=
     url="https://www.bbc.co.uk/news/uk-wales-south-east-wales-28012633", lang="en")
 CITES["g18-bbc-nato-final"] = dict(short=("BBC News, 2014", "BBC News, 2014"), t="Final preparations for Nato summit in Newport",
     by=("BBC News, September 2014", "BBC News, Medi 2014"),
-    note=("The two-day summit at the Celtic Manor began on a Thursday, with Barack Obama among 60 world leaders and 4,000 delegates; a “ring of steel” fence of 13.5km (eight miles) circled the area around the Celtic Manor; a structure of a Typhoon jet was placed outside the entrance to greet the world leaders; pictures of the Brecon Beacons formed the backdrop to the main conference room.",
-          "Dechreuodd yr uwchgynhadledd ddeuddydd yn y Celtic Manor ar ddydd Iau, gyda Barack Obama ymhlith 60 o arweinwyr y byd a 4,000 o gynrychiolwyr; roedd ffens “cylch o ddur” 13.5km (wyth milltir) o gwmpas yr ardal o amgylch y Celtic Manor; gosodwyd model o awyren Typhoon y tu allan i’r fynedfa i groesawu arweinwyr y byd; lluniau o Fannau Brycheiniog oedd y cefndir i’r brif ystafell gynadledda."),
+    note=("The two-day summit at the Celtic Manor began on a Thursday, with Barack Obama among 60 world leaders and 4,000 delegates; a “ring of steel” fence of 8.4 miles (eight miles) circled the area around the Celtic Manor; a structure of a Typhoon jet was placed outside the entrance to greet the world leaders; pictures of the Brecon Beacons formed the backdrop to the main conference room.",
+          "Dechreuodd yr uwchgynhadledd ddeuddydd yn y Celtic Manor ar ddydd Iau, gyda Barack Obama ymhlith 60 o arweinwyr y byd a 4,000 o gynrychiolwyr; roedd ffens “cylch o ddur” 8.4 milltir (wyth milltir) o gwmpas yr ardal o amgylch y Celtic Manor; gosodwyd model o awyren Typhoon y tu allan i’r fynedfa i groesawu arweinwyr y byd; lluniau o Fannau Brycheiniog oedd y cefndir i’r brif ystafell gynadledda."),
     url="https://www.bbc.co.uk/news/uk-wales-29042106", lang="en")
 CITES["g18-bbc-nato-numbers"] = dict(short=("BBC News, 2014", "BBC News, 2014"), t="Nato Wales 2014: Newport summit in numbers",
     by=("BBC News, August 2014", "BBC News, Awst 2014"),
@@ -90,13 +90,13 @@ CITES["g18-bbc-gt-wins"] = dict(short=("BBC Sport, 2018", "BBC Sport, 2018"), t=
     url="https://www.bbc.co.uk/sport/cycling/44998961", lang="en")
 CITES["g18-bbc-gt-stage20"] = dict(short=("BBC Sport, 2018", "BBC Sport, 2018"), t="Tour de France: Geraint Thomas set to win after maintaining lead on stage 20",
     by=("Peter Scrivener, BBC Sport, July 2018", "Peter Scrivener, BBC Sport, Gorffennaf 2018"),
-    note=("Thomas finished third in the 31km time trial on the penultimate stage, behind Tom Dumoulin, and still led him by one minute 51 seconds; Froome’s second place in the time trial lifted him to third overall; Thomas would be the first Welshman to win one of cycling’s three Grand Tours.",
-          "Gorffennodd Thomas yn drydydd yn y treial amser 31km ar y cymal olaf ond un, y tu ôl i Tom Dumoulin, ac roedd yn dal funud a 51 eiliad ar y blaen iddo; cododd ail safle Froome yn y treial amser ef i’r trydydd safle; Thomas fyddai’r Cymro cyntaf i ennill un o dair Taith Fawr seiclo."),
+    note=("Thomas finished third in the 19-mile time trial on the penultimate stage, behind Tom Dumoulin, and still led him by one minute 51 seconds; Froome’s second place in the time trial lifted him to third overall; Thomas would be the first Welshman to win one of cycling’s three Grand Tours.",
+          "Gorffennodd Thomas yn drydydd yn y treial amser 19 milltir ar y cymal olaf ond un, y tu ôl i Tom Dumoulin, ac roedd yn dal funud a 51 eiliad ar y blaen iddo; cododd ail safle Froome yn y treial amser ef i’r trydydd safle; Thomas fyddai’r Cymro cyntaf i ennill un o dair Taith Fawr seiclo."),
     url="https://www.bbc.co.uk/sport/cycling/44992130", lang="en")
 CITES["g18-bbc-tdf18-guide"] = dict(short=("BBC Sport, 2018", "BBC Sport, 2018"), t="Tour de France: Chris Froome, Mark Cavendish, Peter Sagan – all you need to know",
     by=("Peter Scrivener, BBC Sport, July 2018", "Peter Scrivener, BBC Sport, Gorffennaf 2018"),
-    note=("The 105th Tour de France ran from 7 to 29 July 2018, a three-week, 21-stage race over a 3,351 km route, starting in north-western France; Geraint Thomas had said he wanted to challenge his Team Sky leader Chris Froome, and would lead the team if Froome dropped out.",
-          "Rhedodd y 105fed Tour de France o 7 i 29 Gorffennaf 2018, ras dair wythnos o 21 cymal dros lwybr 3,351 km, gan gychwyn yng ngogledd-orllewin Ffrainc; roedd Geraint Thomas wedi dweud ei fod am herio arweinydd Team Sky, Chris Froome, ac y byddai’n arwain y tîm pe bai Froome yn tynnu’n ôl."),
+    note=("The 105th Tour de France ran from 7 to 29 July 2018, a three-week, 21-stage race over a 2,080-mile route, starting in north-western France; Geraint Thomas had said he wanted to challenge his Team Sky leader Chris Froome, and would lead the team if Froome dropped out.",
+          "Rhedodd y 105fed Tour de France o 7 i 29 Gorffennaf 2018, ras dair wythnos o 21 cymal dros lwybr 2,080 milltir, gan gychwyn yng ngogledd-orllewin Ffrainc; roedd Geraint Thomas wedi dweud ei fod am herio arweinydd Team Sky, Chris Froome, ac y byddai’n arwain y tîm pe bai Froome yn tynnu’n ôl."),
     url="https://www.bbc.co.uk/sport/cycling/44701953", lang="en")
 
 # ---------------------------------------------------------------- Another Grand Slam (2019)
@@ -346,8 +346,8 @@ CITES["g18-guardian-gt2014"] = dict(short=("The Guardian, 2014", "The Guardian, 
     url="https://www.theguardian.com/sport/2014/aug/03/geraint-thomas-commonwealth-games-cycling-gold-wales", lang="en")
 CITES["g18-cw-gt2017"] = dict(short=("Cycling Weekly, 2017", "Cycling Weekly, 2017"), t="Geraint Thomas wins Tour de France 2017 stage one time trial to wear yellow jersey",
     by=("Nigel Wynn, Cycling Weekly, July 2017", "Nigel Wynn, Cycling Weekly, Gorffennaf 2017"),
-    note=("Geraint Thomas won the 14km opening time trial of the 2017 Tour de France on wet roads in Düsseldorf, his first Grand Tour stage win, and wore the yellow jersey of race leader for the first time in his career.",
-          "Enillodd Geraint Thomas dreial amser agoriadol 14km Tour de France 2017 ar ffyrdd gwlyb Düsseldorf, ei fuddugoliaeth gyntaf ar gymal mewn Grand Tour, a gwisgodd grys melyn arweinydd y ras am y tro cyntaf yn ei yrfa."),
+    note=("Geraint Thomas won the 8.5-mile opening time trial of the 2017 Tour de France on wet roads in Düsseldorf, his first Grand Tour stage win, and wore the yellow jersey of race leader for the first time in his career.",
+          "Enillodd Geraint Thomas dreial amser agoriadol 8.5 milltir Tour de France 2017 ar ffyrdd gwlyb Düsseldorf, ei fuddugoliaeth gyntaf ar gymal mewn Grand Tour, a gwisgodd grys melyn arweinydd y ras am y tro cyntaf yn ei yrfa."),
     url="https://www.cyclingweekly.com/news/racing/tour-de-france/geraint-thomas-wins-tour-de-france-2017-stage-one-time-trial-to-wear-yellow-jersey-338228", lang="en")
 CITES["g18-bbc-spoty18"] = dict(short=("BBC Sport, 2018", "BBC Sport, 2018"), t="Sports Personality of the Year winner: Geraint Thomas triumphs after Tour de France success",
     by=("BBC Sport, December 2018", "BBC Sport, Rhagfyr 2018"),
@@ -601,12 +601,12 @@ CITES["g18-cw-gt21"] = dict(short=("Cycling Weekly", "Cycling Weekly"), t="21 th
     url="https://www.cyclingweekly.com/news/21-things-you-didnt-know-about-geraint-thomas", lang="en")
 CITES["g18-cw-gt-stage11"] = dict(short=("Cycling Weekly, 2018", "Cycling Weekly, 2018"), t="Geraint Thomas storms to yellow jersey and Tour de France 2018 stage 11 victory",
     by=("Cycling Weekly, July 2018", "Cycling Weekly, Gorffennaf 2018"),
-    note=("Thomas won stage 11, a 108.5 km stage from Albertville to the summit finish at La Rosière, and moved into the overall lead; he attacked from the elite group with around 6 km to go, bridged to Tom Dumoulin, attacked again with 700 m to go and passed the lone breakaway rider Mikel Nieve in the final few hundred metres; Dumoulin was second and Chris Froome third.",
-          "Enillodd Thomas gymal 11, cymal 108.5 km o Albertville i’r copa yn La Rosière, a chymryd y blaen yn y ras; ymosododd o’r grŵp blaen gyda thua 6 km i fynd, croesi at Tom Dumoulin, ymosod eto gyda 700 m i fynd a phasio Mikel Nieve, a oedd ar ei ben ei hun ar y blaen, yn yr ychydig gannoedd o fetrau olaf; Dumoulin oedd yn ail a Chris Froome yn drydydd."),
+    note=("Thomas won stage 11, a 67-mile stage from Albertville to the summit finish at La Rosière, and moved into the overall lead; he attacked from the elite group with around 3.5 miles to go, bridged to Tom Dumoulin, attacked again with 700 m to go and passed the lone breakaway rider Mikel Nieve in the final few hundred metres; Dumoulin was second and Chris Froome third.",
+          "Enillodd Thomas gymal 11, cymal 67 milltir o Albertville i’r copa yn La Rosière, a chymryd y blaen yn y ras; ymosododd o’r grŵp blaen gyda thua 3.5 milltir i fynd, croesi at Tom Dumoulin, ymosod eto gyda 700 m i fynd a phasio Mikel Nieve, a oedd ar ei ben ei hun ar y blaen, yn yr ychydig gannoedd o fetrau olaf; Dumoulin oedd yn ail a Chris Froome yn drydydd."),
     url="https://www.cyclingweekly.com/news/racing/tour-de-france/geraint-thomas-storms-yellow-jersey-tour-de-france-2018-stage-11-victory-387120", lang="en")
 CITES["g18-rte-stage11"] = dict(short=("RTÉ Sport, 2018", "RTÉ Sport, 2018"), t="Thomas sprints into Tour de France lead, Martin sixth",
     by=("RTÉ Sport, 18 July 2018", "RTÉ Sport, 18 Gorffennaf 2018"),
-    note=("Thomas won stage 11 at La Rosière to take the overall lead and the yellow jersey, attacking six kilometres from the top of the final climb; Chris Froome and Tom Dumoulin came home 20 seconds after him.",
+    note=("Thomas won stage 11 at La Rosière to take the overall lead and the yellow jersey, attacking four miles from the top of the final climb; Chris Froome and Tom Dumoulin came home 20 seconds after him.",
           "Enillodd Thomas gymal 11 yn La Rosière i gymryd y blaen a’r crys melyn, gan ymosod chwe chilomedr o gopa’r ddringfa olaf; daeth Chris Froome a Tom Dumoulin adref 20 eiliad ar ei ôl."),
     url="https://www.rte.ie/sport/cycling/2018/0718/979586-thomas-sprints-into-tour-de-france-lead-martin-sixth/", lang="en")
 CITES["g18-getreading-hrk"] = dict(short=("getreading, 2010", "getreading, 2010"), t="Hal Robson-Kanu gets Wales Under-21s call-up",

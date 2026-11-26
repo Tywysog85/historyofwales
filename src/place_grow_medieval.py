@@ -43,7 +43,7 @@ GROW["cilmeri"] = dict(en=[
     "## Cefn-y-Bedd",
     "The place where he fell, on 11 December 1282, is also called Cefn-y-Bedd, the ridge of the grave. His head was sent to London, and his body was buried by the Cistercians of Cwm Hir, an order he held dear.[[cite:bt-cilmeri-org,g07-dwb-llywg,bt-irfon-lloyd]]",
     "## Around Cilmeri",
-    "Cilmeri lies some 3 km west of Builth Wells. The spot where Llywelyn is said to have fallen was marked in 1902 by a stone obelisk, replaced in 1956 by a block of granite from Trefor Quarry in his native Caernarfonshire.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
+    "Cilmeri lies some 2 miles west of Builth Wells. The spot where Llywelyn is said to have fallen was marked in 1902 by a stone obelisk, replaced in 1956 by a block of granite from Trefor Quarry in his native Caernarfonshire.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
 ], cy=[
     "## Tywysog Cymru trwy gytundeb",
     "Roedd Llywelyn yn ŵyr i Lywelyn Fawr, yn fab i Ruffudd ac i Senena. Yn 1257 trechodd y Cymry fyddin Seisnig yng Nghoed Llathen a Chymerau, ac yn 1258 talodd y tywysogion eraill wrogaeth iddo a chymerodd y teitl Tywysog Cymru. Trwy Gytundeb Trefaldwyn yn 1267 cydnabu Harri III ef yn Dywysog Cymru; yn gyfnewid cytunodd Llywelyn i dalu 25,000 o forciau i’r Goron fesul rhandaliad blynyddol.[[cite:g05-dwb-llew2,g07-coflein-llathen,g07-lloyd-montgomery,g72-lloyd-montgomery]]",
@@ -54,7 +54,7 @@ GROW["cilmeri"] = dict(en=[
     "## Cefn-y-Bedd",
     "Gelwir y fan lle syrthiodd, ar 11 Rhagfyr 1282, hefyd yn Gefn-y-Bedd. Anfonwyd ei ben i Lundain, a chladdwyd ei gorff gan Sistersiaid Cwm Hir, urdd a oedd yn annwyl iddo.[[cite:bt-cilmeri-org,g07-dwb-llywg,bt-irfon-lloyd]]",
     "## O gwmpas Cilmeri",
-    "Mae Cilmeri ryw 3 km i’r gorllewin o Lanfair-ym-Muallt. Nodwyd y fan lle dywedir i Lywelyn syrthio yn 1902 gan obelisg carreg, a ddisodlwyd yn 1956 gan floc o wenithfaen o Chwarel Trefor yn ei sir enedigol, Sir Gaernarfon.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
+    "Mae Cilmeri ryw 2 filltir i’r gorllewin o Lanfair-ym-Muallt. Nodwyd y fan lle dywedir i Lywelyn syrthio yn 1902 gan obelisg carreg, a ddisodlwyd yn 1956 gan floc o wenithfaen o Chwarel Trefor yn ei sir enedigol, Sir Gaernarfon.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
 ])
 
 GROW["tintern"] = dict(en=[

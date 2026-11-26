@@ -86,8 +86,8 @@ _c("b3h-wylie-1401", _WY_S, _WY_T + " (pp. 242–245)", _WY_BY,
    _WY_URL)
 _c("b3h-nt-glyndwrsway", ("National Trails", "Llwybrau Cenedlaethol"), "Glyndŵr’s Way",
    ("National Trails", "Llwybrau Cenedlaethol"),
-   ("Glyndŵr’s Way is a 135-mile (217 km) National Trail through the moorland, farmland and forest of mid Wales, starting in Knighton and ending in Welshpool, named after Owain Glyndŵr, Prince of Wales, and walking in his footsteps.",
-    "Mae Llwybr Glyndŵr yn Llwybr Cenedlaethol 135 milltir (217 km) drwy rostir, tir fferm a choedwigoedd canolbarth Cymru, yn cychwyn yn Nhrefyclo ac yn gorffen yn y Trallwng, wedi’i enwi ar ôl Owain Glyndŵr, Tywysog Cymru, ac yn dilyn ôl ei droed."),
+   ("Glyndŵr’s Way is a 135-mile National Trail through the moorland, farmland and forest of mid Wales, starting in Knighton and ending in Welshpool, named after Owain Glyndŵr, Prince of Wales, and walking in his footsteps.",
+    "Mae Llwybr Glyndŵr yn Llwybr Cenedlaethol 135 milltir drwy rostir, tir fferm a choedwigoedd canolbarth Cymru, yn cychwyn yn Nhrefyclo ac yn gorffen yn y Trallwng, wedi’i enwi ar ôl Owain Glyndŵr, Tywysog Cymru, ac yn dilyn ôl ei droed."),
    "https://www.nationaltrail.co.uk/en_GB/trails/glyndwrs-way/")
 _c("b3h-owen-guernsey", ("Transactions of the Cymmrodorion", "Trafodion y Cymmrodorion"),
    "Owain Lawgoch – Yeuain de Galles (pp. 10–11 and 62–66, with Froissart and the Chronique des Quatre Premiers Valois)",
