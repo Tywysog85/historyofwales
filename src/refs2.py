@@ -513,6 +513,9 @@ SHELF_EXTRA = {
          "The Chartist rising at Newport and the valleys behind it.", "Gwrthryfel y Siartwyr yng Nghasnewydd a’r cymoedd y tu ôl iddo."),
     ],
     "modern": [
+    (B, "Ronald Davies", "Epynt Without People", "1971",
+     "The first record of the farms of Epynt and the families who lived on them in 1940, with photographs of the people of the mountain; Herbert Hughes reprints its list of farms.",
+     "Y cofnod cyntaf o ffermydd Epynt a’r teuluoedd a oedd yn byw arnynt yn 1940, gyda lluniau o bobl y mynydd; mae Herbert Hughes yn ailargraffu ei restr o ffermydd."),
         (B, "Gwynfor Evans", "For the Sake of Wales: The Memoirs of Gwynfor Evans", "Welsh Academic Press, 1996; first published in Welsh by Gwasg Gwynedd, 1982",
          "Gwynfor’s own story, from Barry to the first Plaid Cymru seat at Westminster and the fight for S4C.",
          "Stori Gwynfor ei hun, o’r Barri i sedd gyntaf Plaid Cymru yn San Steffan a’r frwydr dros S4C.",
