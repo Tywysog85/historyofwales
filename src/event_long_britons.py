@@ -948,7 +948,7 @@ LONG["The peoples of Wales"] = dict(
         "## The Demetae and the Deceangli",
         "The Demetae lived in the far south-west, and their name lives on: the land of the Demetae became Dyfed. The Deceangli held the north-east, a land of lead, and their name was stamped on the pigs of lead that came from them under Rome. Their lead was being mined within a few years of the founding of Chester, while the Ordovices and the Silures fought on.[[cite:g31-lloyd-tribes]]",
         "## Forefathers of the Cymry",
-        "These peoples were Britons. Their language was the British tongue from which Welsh grew, and their hillforts, their farms and their holy places are all over Wales to this day. When Rome left, kingdoms rose in their lands, and the land of the Demetae became Dyfed. The Cymry are their children.",
+        "These peoples were Britons. Their language was Brittonic, the language of the ancient Britons, from which Cymraeg grew, and their hillforts, their farms and their holy places are all over Wales to this day. When Rome left, kingdoms rose in their lands, and the land of the Demetae became Dyfed. The Cymry are their children.",
     ],
     cy=[
         "Ddwy fil o flynyddoedd yn ôl Cymru oedd gwlad pedair o bobloedd mawr y Brythoniaid. Yn y de-ddwyrain (Gwent a Morgannwg) trigai’r Silwriaid, ym mynyddoedd canolbarth a gogledd Cymru yr Ordofigiaid, yn y de-orllewin y Demetiaid, ac yn y gogledd-ddwyrain y Decangli. Gwyddom eu henwau oherwydd i awduron Rhufain eu cofnodi, ac am fod rhai ohonynt yn dal wedi’u hysgrifennu yn y tir.[[cite:g31-lloyd-tribes]]",

@@ -22,7 +22,7 @@ KINGDOMS = [
   nCy="Roedd Cymru o fewn talaith Rufeinig Britannia, dan lygad y caerau mawr yng Nghaerllion a Chaer. Parhaodd yr hen lwythau, a llywodraethai’r Silwriaid a’r Demetae eu hunain o Gaer-went a Chaerfyrddin.",
   groups=[["Britannia (Roman province)", "Britannia (talaith Rufeinig)", PINK, "*", ["Britannia", "Britannia"]]]),
  dict(id="c600", en="c. 600: the first Welsh kingdoms", cy="tua 600: y teyrnasoedd Cymreig cyntaf",
-  nEn="After Rome, the Britons of the west built kingdoms of their own. In these years their speech became Welsh and they began to call themselves Cymry.",
+  nEn="After Rome, the Britons of the west built kingdoms of their own. In these years their speech, Brittonic, became Cymraeg and they began to call themselves Cymry.",
   nCy="Ar ôl Rhufain, cododd Brythoniaid y gorllewin eu teyrnasoedd eu hunain. Yn y blynyddoedd hyn y trodd eu hiaith yn Gymraeg ac y dechreuasant alw’u hunain yn Gymry.",
   groups=[["Gwynedd", "Gwynedd", RED, NORTH], ["Powys", "Powys", OCHRE, [MON, WRE, FLI]], ["Ceredigion", "Ceredigion", TEAL, [CER]],
           ["Dyfed", "Dyfed", GREEN, [PEM, CAR]], ["Brycheiniog", "Brycheiniog", GOLD, [BRE]], ["Rhwng Gwy a Hafren", "Rhwng Gwy a Hafren", GREY, [RAD], ["Gwy a Hafren", "Gwy a Hafren"]],

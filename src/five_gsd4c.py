@@ -101,7 +101,7 @@ ADD["person:dyfnwal-hen"] = dict(
         "Wedi i frenhinoedd Llychlynnaidd Dulyn dorri’r Graig yn 870, ni ddaeth y deyrnas i ben. Mae gwaith Prifysgol Glasgow yn Govan Old yn dangos bod canolfan grym y Brythoniaid fel petai wedi symud i fyny afon Clud, i Govan, a oedd yn ôl pob tebyg yn brif ganolfan wleidyddol teyrnas Ystrad Clud. Dros yr afon yn Partick roedd ystad frenhinol.[[cite:g4c-govan]]",
         "Yn eglwys Govan Old mae saith ar ddeugain o feini cerfiedig o’r nawfed i’r unfed ganrif ar ddeg yno o hyd: sarcoffagws, coesau croesau, slabiau croes a phum carreg cefn mochyn fawr. Maent yn nodi’r blynyddoedd y daeth yr eglwys yn lle nawdd a chladdu brenhinol i frenhinoedd diweddarach Clud, etifeddion y teulu a gychwynnodd Dyfnwal Hen.[[cite:g4c-govan]]",
         "## Ei gofio yng Nghymru",
-        "Yng Nghymru y cadwyd enw Dyfnwal. Yng Nghymru yr ysgrifennai’r dynion a gopïodd achau Harley a’r Bonedd, a thrinient frenhinoedd Clud fel eu tylwyth eu hunain, Brythoniaid a siaradai’r iaith a ddaeth yn Gymraeg. Drwyddynt hwy mae Dyfnwal Hen yn sefyll o hyd lle y’i gosododd yr achau, ar ben llinach frenhinol o Wŷr y Gogledd.",
+        "Yng Nghymru y cadwyd enw Dyfnwal. Yng Nghymru yr ysgrifennai’r dynion a gopïodd achau Harley a’r Bonedd, a thrinient frenhinoedd Clud fel eu tylwyth eu hunain, Brythoniaid a siaradai’r Frythoneg, a ddaeth yn Gymraeg. Drwyddynt hwy mae Dyfnwal Hen yn sefyll o hyd lle y’i gosododd yr achau, ar ben llinach frenhinol o Wŷr y Gogledd.",
     ])
 
 # ================================================================ Owain ap Beli

@@ -156,7 +156,7 @@ TERMS = [
 
  # ---------- peoples, kingdoms and places ----------
  A("britons", "Britons (Brythoniaid)", "Brythoniaid",
-   "The people of this island in Roman times and before, in Caesar’s own word. Their language became Welsh, Cornish and Breton. They never called themselves Celts. ‘Celtic’ was the name Edward Lhuyd of Oxford gave their languages in 1707, and it was put on the people only later.",
+   "The people of this island in Roman times and before, in Caesar’s own word. Their language, Brittonic, became Cymraeg, Cornish and Breton. They never called themselves Celts. ‘Celtic’ was the name Edward Lhuyd of Oxford gave their languages in 1707, and it was put on the people only later.",
    "Pobl yr ynys hon yn oes y Rhufeiniaid a chynt, yng ngair Cesar ei hun. Trodd eu hiaith yn Gymraeg, Cernyweg a Llydaweg. Ni alwasant eu hunain yn Geltiaid erioed. ‘Celtaidd’ oedd yr enw a roddodd Edward Lhuyd o Rydychen ar eu hieithoedd yn 1707, ac yn ddiweddarach y rhoddwyd ef ar y bobl.",
    ["story-celts.html", "person-edward-lhuyd.html", "era-ancient.html"]),
  A("cymry", "Cymry and Cymru", "Cymry a Chymru",
@@ -420,8 +420,8 @@ TERMS = [
    "Un o ieithoedd byw hynaf Ewrop, a dyfodd o iaith y Brythoniaid. Mae cerddi yn Gymraeg wedi goroesi o’r 500au, ac fe’i siaredir heddiw gan dros hanner miliwn o bobl yng Nghymru.",
    ["story-language.html", "welsh.html"]),
  A("brythonic", "Brythonic", "Brythoneg",
-   "The language of the Britons, from which Welsh, Cornish, Breton and the lost Cumbric of the Old North all grew.",
-   "Iaith y Brythoniaid, y tyfodd y Gymraeg, y Gernyweg, y Llydaweg a Chymbrieg goll yr Hen Ogledd ohoni.",
+   "The language of the ancient Britons, from which Cymraeg, Cornish, Breton and the lost Cumbric of the Old North all grew.",
+   "Iaith yr hen Frythoniaid, y tyfodd y Gymraeg, y Gernyweg, y Llydaweg a Chymbrieg goll yr Hen Ogledd ohoni.",
    ["story-language.html", "story-brittany.html"]),
  A("mutations", "Mutations", "Treigladau",
    "The changes to the first letter of a Welsh word after certain words: Cymru becomes ‘yng Nghymru’, ‘i Gymru’ and ‘a Chymru’. They are one of the oldest features of the language.",
