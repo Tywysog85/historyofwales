@@ -171,7 +171,7 @@ CITES["dw-cadw-visit"] = dict(
           "Willoughby de Eresby; the inside is open from April to September on Fridays, Saturdays, Sundays and bank holidays, "
           "10am to 4pm, and seen from outside on other days; no car park of its own, but a layby on the A470 about 500 m to the "
           "east, a walk of about fifteen minutes by farm tracks and small wooden bridges, and a steep stone stair to the wall walks; "
-          "the railway station of Dolwyddelan, on the line from Llandudno to Blaenau Ffestiniog, is 2 km away.",
+          "the railway station of Dolwyddelan, on the line from Llandudno to Blaenau Ffestiniog, is 1 mile away.",
           "‘Mae Dolwyddelan mor Gymreig â mynyddoedd garw Eryri sy’n gefndir ysblennydd iddo’; cofeb barhaol i Lywelyn Fawr, "
           "‘rheolwr diamheuol Gwynedd o 1201 hyd ei farw yn 1240’; wedi iddo syrthio yn 1283 rhoddodd Edward diwnigau gwyn i’r "
           "garsiwn ar gyfer rhyfel gaeaf, codi’r gorthwr yn uwch, adeiladu tŵr newydd a gosod peiriant gwarchae â pheli carreg; "
@@ -179,7 +179,7 @@ CITES["dw-cadw-visit"] = dict(
           "Arglwydd Willoughby de Eresby; mae’r tu mewn ar agor o Ebrill i Fedi ar ddyddiau Gwener, Sadwrn, Sul a gwyliau banc, "
           "10am i 4pm, a gellir ei weld o’r tu allan ar ddyddiau eraill; dim maes parcio iddo’i hun, ond cilfan ar yr A470 tua 500 m "
           "i’r dwyrain, taith gerdded o tua chwarter awr ar hyd llwybrau fferm a phontydd pren bach, a grisiau carreg serth i’r "
-          "llwybrau ar ben y muriau; mae gorsaf reilffordd Dolwyddelan, ar y lein o Landudno i Flaenau Ffestiniog, 2 km i ffwrdd."),
+          "llwybrau ar ben y muriau; mae gorsaf reilffordd Dolwyddelan, ar y lein o Landudno i Flaenau Ffestiniog, 1 filltir i ffwrdd."),
     url="https://cadw.gov.wales/visit/places-to-visit/castell-dolwyddelan", lang="en")
 
 CITES["dw-morris-1277"] = _s(
@@ -502,8 +502,8 @@ _P = [
      "Heddiw mae’r castell wedi’i restru’n Radd I fel castell brenhinol Cymreig sydd â chysylltiad agos â Llywelyn Fawr a’i linach. Er 2024 mae Cadw yn ei alw wrth ei enw Cymraeg, Castell Dolwyddelan, yn Saesneg hefyd.[[cite:g05-cadw-dolwyddelan,g77-gov-cadwnames]]"),
     ("## Visiting Dolwyddelan",
      "## Ymweld â Dolwyddelan"),
-    ("The castle stands high above the A470 between Betws-y-Coed and Blaenau Ffestiniog. There is no car park of its own: Cadw asks visitors to use the layby on the A470 about 500 metres to the east, and not the farm’s yard. From there a walk of about a quarter of an hour by farm tracks and small wooden bridges leads up to the castle. The station of Dolwyddelan, on the line from Llandudno to Blaenau Ffestiniog, is about two kilometres away.[[cite:dw-cadw-visit]]",
-     "Saif y castell yn uchel uwchben yr A470 rhwng Betws-y-coed a Blaenau Ffestiniog. Nid oes maes parcio iddo’i hun: mae Cadw yn gofyn i ymwelwyr ddefnyddio’r gilfan ar yr A470 tua 500 metr i’r dwyrain, nid buarth y fferm. Oddi yno mae taith o tua chwarter awr ar hyd llwybrau fferm a phontydd pren bach yn arwain i fyny at y castell. Mae gorsaf Dolwyddelan, ar y lein o Landudno i Flaenau Ffestiniog, tua dau gilometr i ffwrdd.[[cite:dw-cadw-visit]]"),
+    ("The castle stands high above the A470 between Betws-y-Coed and Blaenau Ffestiniog. There is no car park of its own: Cadw asks visitors to use the layby on the A470 about 500 metres to the east, and not the farm’s yard. From there a walk of about a quarter of an hour by farm tracks and small wooden bridges leads up to the castle. The station of Dolwyddelan, on the line from Llandudno to Blaenau Ffestiniog, is about a mile away.[[cite:dw-cadw-visit]]",
+     "Saif y castell yn uchel uwchben yr A470 rhwng Betws-y-coed a Blaenau Ffestiniog. Nid oes maes parcio iddo’i hun: mae Cadw yn gofyn i ymwelwyr ddefnyddio’r gilfan ar yr A470 tua 500 metr i’r dwyrain, nid buarth y fferm. Oddi yno mae taith o tua chwarter awr ar hyd llwybrau fferm a phontydd pren bach yn arwain i fyny at y castell. Mae gorsaf Dolwyddelan, ar y lein o Landudno i Flaenau Ffestiniog, tua milltir i ffwrdd.[[cite:dw-cadw-visit]]"),
     ("The inside of the castle is open from April to September on Fridays, Saturdays, Sundays and bank holidays, from 10am to 4pm, and on other days it can be seen from outside. Inside, a steep stone stair climbs to the wall walks, and from there the whole valley lies below you, with Moel Siabod above. The ground around belongs to the farm, so take care among the sheep.[[cite:dw-cadw-visit]]",
      "Mae tu mewn y castell ar agor o Ebrill i Fedi ar ddyddiau Gwener, Sadwrn, Sul a gwyliau banc, o 10am hyd 4pm, ac ar ddyddiau eraill gellir ei weld o’r tu allan. Y tu mewn, mae grisiau carreg serth yn dringo at y llwybrau ar ben y muriau, ac oddi yno mae’r dyffryn i gyd odanoch, a Moel Siabod uwchben. Mae’r tir o gwmpas yn perthyn i’r fferm, felly cymerwch ofal ymysg y defaid.[[cite:dw-cadw-visit]]"),
     ("I have built the castle again in 3D, as it might have looked about 1280, in the days of Llywelyn ap Gruffudd: the ditches cut in the rock, the bridge and gate, the keep with its stair, and Tomen Castell in the valley below. You can walk through it stop by stop.",

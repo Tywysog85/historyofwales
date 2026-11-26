@@ -462,11 +462,11 @@ CITES["g07-coflein-llathen"] = _coflein(
     "the reach and power of Llywelyn ap Gruffudd (d. 1282) as Prince of Wales”; an English-led force of knights and Welsh infantry "
     "from the Marcher lordships was defeated by forces led by members of the royal line of Deheubarth; the Breviate Chronicle says "
     "that at Coed Llathen the English lost all their victuals, packhorses and palfreys, “and the Welsh on account of this were "
-    "gladdened”; the site lies some 5 km west of Llandeilo.",
+    "gladdened”; the site lies some 3 miles west of Llandeilo.",
     "Bu brwydr Coed Llathen a brwydr gysylltiedig Cymerau ar 2 Mehefin 1257, a nododd gam pwysig yn ymestyn cyrhaeddiad a grym "
     "Llywelyn ap Gruffudd fel Tywysog Cymru; trechwyd llu o farchogion dan arweiniad Saeson, a gwŷr traed o Gymry o arglwyddiaethau’r "
     "Mers, gan luoedd dan arweiniad aelodau o linach frenhinol Deheubarth; yn ôl y Breviate Chronicle collodd y Saeson eu holl "
-    "fwyd, eu pynfeirch a’u palffreiod yng Nghoed Llathen, a llawenhaodd y Cymry o’r herwydd; mae’r safle tua 5 km i’r gorllewin o "
+    "fwyd, eu pynfeirch a’u palffreiod yng Nghoed Llathen, a llawenhaodd y Cymry o’r herwydd; mae’r safle tua 3 milltir i’r gorllewin o "
     "Landeilo.",
     url="https://coflein.gov.uk/en/site/403587")
 

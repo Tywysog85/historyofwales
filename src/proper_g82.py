@@ -187,8 +187,8 @@ CITES["g82-dwb-llanover"] = dict(short=("Dictionary of Welsh Biography", "Y Bywg
     url="https://biography.wales/article/s10-HALL-AUG-1802", lang="en")
 CITES["g82-cadw-llanoverpark"] = dict(short=("Cadw", "Cadw"), t="Historic Parks and Gardens: Llanover Park (PGW(Gt)41(MON)), Grade II*",
     by=("Cadw, Register of Historic Parks and Gardens", "Cadw, Cofrestr Parciau a Gerddi Hanesyddol"),
-    note=("Llanover Park, registered at Grade II*, lies in the Usk valley about 6km south of Abergavenny; it was formed in 1826 from the estates of Tŷ Uchaf and Llanover; the gardens of Llanover House, built in 1837 by Thomas Hopper and demolished in 1936, were laid out in the 1830s by Benjamin Hall.",
-          "Mae Parc Llanofer, sydd ar y gofrestr ar Radd II*, yn nyffryn Wysg tua 6km i’r de o’r Fenni; fe’i ffurfiwyd yn 1826 o stadau Tŷ Uchaf a Llanofer; gosodwyd gerddi Tŷ Llanofer, a godwyd yn 1837 gan Thomas Hopper ac a ddymchwelwyd yn 1936, gan Benjamin Hall yn y 1830au."),
+    note=("Llanover Park, registered at Grade II*, lies in the Usk valley about 3.5 miles south of Abergavenny; it was formed in 1826 from the estates of Tŷ Uchaf and Llanover; the gardens of Llanover House, built in 1837 by Thomas Hopper and demolished in 1936, were laid out in the 1830s by Benjamin Hall.",
+          "Mae Parc Llanofer, sydd ar y gofrestr ar Radd II*, yn nyffryn Wysg tua 3.5 milltir i’r de o’r Fenni; fe’i ffurfiwyd yn 1826 o stadau Tŷ Uchaf a Llanofer; gosodwyd gerddi Tŷ Llanofer, a godwyd yn 1837 gan Thomas Hopper ac a ddymchwelwyd yn 1936, gan Benjamin Hall yn y 1830au."),
     url="https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=294", lang="en")
 CITES["g82-cadw-llanoverchurch"] = dict(short=("Cadw", "Cadw"), t="Listed Buildings: Church of St Bartholomew, Llanover (1992), Grade II*",
     by=("Cadw, listed buildings report", "Cadw, adroddiad adeiladau rhestredig"),

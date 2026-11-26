@@ -37,7 +37,7 @@ LONG["Llanwddyn drowned for Liverpool"] = dict(
         "The dead of the old village were moved as well. More than two thousand of them were taken from the old churchyard, and most lie together in the new cemetery; only six were buried again on their own elsewhere. In recent years the people of Llanwddyn have raised a memorial to them.[[cite:dv-mywelshpool-graves]]",
         "## The valves close",
         "The new church was consecrated in November 1888. The very next day the valves at the base of the dam were closed, and the river began to fill the valley behind it.[[cite:dv-lakevyrnwy,dv-shropstar-vyrnwy]] The old houses, the inns and the church of St John disappeared under the water, and by November 1889 the lake was pouring over the top of the dam.[[cite:dv-coflein-llanwddyn,dv-shropstar-vyrnwy]]",
-        "In 1892 the first water from Llyn Efyrnwy reached Liverpool, drawn off at the straining tower in the lake and carried about 110 km through the aqueduct. It was the first of the long-distance water schemes of Victorian Britain.[[cite:g06-cadw-lb-vyrnwytower,g06-cadw-lb-vyrnwydam]]",
+        "In 1892 the first water from Llyn Efyrnwy reached Liverpool, drawn off at the straining tower in the lake and carried about 68 miles through the aqueduct. It was the first of the long-distance water schemes of Victorian Britain.[[cite:g06-cadw-lb-vyrnwytower,g06-cadw-lb-vyrnwydam]]",
         "## What followed",
         "Llanwddyn was not the last. Birmingham soon looked to Cwm Elan, and in the 1950s and 1960s Liverpool came back to Wales for the valley of Capel Celyn. The loss of these Welsh-speaking farming communities, between the 1880s and the 1960s, became bound up with the rise of the Welsh national movement.[[cite:g06-pcw-reservoirs,nlw-tryweryn]]",
         "Today the lake is a nature reserve loved by walkers and bird watchers, and in dry summers the walls of old Llanwddyn come up out of the water for a while.[[cite:g06-rspb-vyrnwy,dv-shropstar-vyrnwy]] The whole story, from Llanwddyn to Cwm Elan and Capel Celyn, is told in my long read Water and the drowned valleys.",
@@ -59,7 +59,7 @@ LONG["Llanwddyn drowned for Liverpool"] = dict(
         "Symudwyd meirw’r hen bentref hefyd. Codwyd mwy na dwy fil ohonynt o’r hen fynwent, ac mae’r rhan fwyaf yn gorwedd gyda’i gilydd yn y fynwent newydd; dim ond chwech a ailgladdwyd ar eu pennau eu hunain mewn mannau eraill. Yn y blynyddoedd diwethaf mae pobl Llanwddyn wedi codi cofeb iddynt.[[cite:dv-mywelshpool-graves]]",
         "## Cau’r falfiau",
         "Cysegrwyd yr eglwys newydd ym mis Tachwedd 1888. Drannoeth caewyd y falfiau ar waelod yr argae, a dechreuodd yr afon lenwi’r cwm y tu ôl iddo.[[cite:dv-lakevyrnwy,dv-shropstar-vyrnwy]] Diflannodd yr hen dai, y tafarndai ac eglwys Sant Ioan dan y dŵr, ac erbyn Tachwedd 1889 roedd y llyn yn llifo dros ben yr argae.[[cite:dv-coflein-llanwddyn,dv-shropstar-vyrnwy]]",
-        "Yn 1892 cyrhaeddodd y dŵr cyntaf o Lyn Efyrnwy Lerpwl, wedi’i dynnu yn y tŵr hidlo yn y llyn a’i gludo tua 110 km drwy’r draphont ddŵr. Hwn oedd y cyntaf o gynlluniau dŵr pell Prydain Oes Victoria.[[cite:g06-cadw-lb-vyrnwytower,g06-cadw-lb-vyrnwydam]]",
+        "Yn 1892 cyrhaeddodd y dŵr cyntaf o Lyn Efyrnwy Lerpwl, wedi’i dynnu yn y tŵr hidlo yn y llyn a’i gludo tua 68 milltir drwy’r draphont ddŵr. Hwn oedd y cyntaf o gynlluniau dŵr pell Prydain Oes Victoria.[[cite:g06-cadw-lb-vyrnwytower,g06-cadw-lb-vyrnwydam]]",
         "## Yr hyn a ddilynodd",
         "Nid Llanwddyn oedd yr olaf. Cyn hir trodd Birmingham at Gwm Elan, ac yn y 1950au a’r 1960au daeth Lerpwl yn ôl i Gymru am gwm Capel Celyn. Daeth colli’r cymunedau ffermio Cymraeg hyn, rhwng yr 1880au a’r 1960au, yn rhan annatod o dwf y mudiad cenedlaethol Cymreig.[[cite:g06-pcw-reservoirs,nlw-tryweryn]]",
         "Heddiw mae’r llyn yn warchodfa natur a gerir gan gerddwyr a gwylwyr adar, ac mewn hafau sych mae muriau’r hen Lanwddyn yn codi o’r dŵr am ychydig.[[cite:g06-rspb-vyrnwy,dv-shropstar-vyrnwy]] Adroddir yr hanes cyfan, o Lanwddyn i Gwm Elan a Chapel Celyn, yn fy stori hir Dŵr a’r cymoedd a foddwyd.",
@@ -78,7 +78,7 @@ LONG["Llanwddyn drowned for Liverpool"] = dict(
 
 LONG["The Elan Valley water opens"] = dict(
     en=[
-        "On 21 July 1904 King Edward VII and Queen Alexandra came to Cwm Elan, in the hills west of Rhaeadr Gwy, to open the great water scheme that the city of Birmingham had built there. A week later the water of the Elan began to flow, without a break and without a pump, along an aqueduct of about 117 km to Birmingham, as it still does today.[[cite:dv-evt-building,dv-pcw-elan]]",
+        "On 21 July 1904 King Edward VII and Queen Alexandra came to Cwm Elan, in the hills west of Rhaeadr Gwy, to open the great water scheme that the city of Birmingham had built there. A week later the water of the Elan began to flow, without a break and without a pump, along an aqueduct of about 73 miles to Birmingham, as it still does today.[[cite:dv-evt-building,dv-pcw-elan]]",
         "|| When | 21 July 1904[[cite:dv-evt-building,dv-graces-mansergh]]",
         "|| Where | Cwm Elan, near Rhaeadr Gwy, Radnorshire[[cite:g02-powys-elan]]",
         "|| Opened by | King Edward VII and Queen Alexandra[[cite:dv-evt-building]]",
@@ -99,7 +99,7 @@ LONG["The Elan Valley water opens"] = dict(
         "Cwm Elan stands between Llanwddyn, drowned for Liverpool in 1888, and Capel Celyn, drowned for Liverpool again in 1965. The story of all three is told in my long read Water and the drowned valleys.",
     ],
     cy=[
-        "Ar 21 Gorffennaf 1904 daeth y Brenin Edward VII a’r Frenhines Alexandra i Gwm Elan, yn y bryniau i’r gorllewin o Raeadr Gwy, i agor y cynllun dŵr mawr a gododd dinas Birmingham yno. Wythnos yn ddiweddarach dechreuodd dŵr Elan lifo, yn ddi-dor a heb bwmp, ar hyd traphont o tua 117 km i Birmingham, fel y mae’n dal i wneud heddiw.[[cite:dv-evt-building,dv-pcw-elan]]",
+        "Ar 21 Gorffennaf 1904 daeth y Brenin Edward VII a’r Frenhines Alexandra i Gwm Elan, yn y bryniau i’r gorllewin o Raeadr Gwy, i agor y cynllun dŵr mawr a gododd dinas Birmingham yno. Wythnos yn ddiweddarach dechreuodd dŵr Elan lifo, yn ddi-dor a heb bwmp, ar hyd traphont o tua 73 milltir i Birmingham, fel y mae’n dal i wneud heddiw.[[cite:dv-evt-building,dv-pcw-elan]]",
         "|| Pryd | 21 Gorffennaf 1904[[cite:dv-evt-building,dv-graces-mansergh]]",
         "|| Ble | Cwm Elan, ger Rhaeadr Gwy, Sir Faesyfed[[cite:g02-powys-elan]]",
         "|| Agorwyd gan | y Brenin Edward VII a’r Frenhines Alexandra[[cite:dv-evt-building]]",

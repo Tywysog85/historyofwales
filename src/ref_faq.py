@@ -270,8 +270,8 @@ GROUPS = [
 _MORE = {
  "wales": [
   Q("size", "How big is Wales?", "Pa mor fawr yw Cymru?",
-    "About 20,800 square kilometres (8,000 square miles), with about 3.1 million people. ‘The size of Wales’ is used around the world as a measure of area.",
-    "Tua 20,800 cilometr sgwâr (8,000 milltir sgwâr), gyda thua 3.1 miliwn o bobl. Defnyddir ‘maint Cymru’ ledled y byd fel mesur arwynebedd.",
+    "About 8,000 square miles, with about 3.1 million people. ‘The size of Wales’ is used around the world as a measure of area.",
+    "Tua 8,000 milltir sgwâr, gyda thua 3.1 miliwn o bobl. Defnyddir ‘maint Cymru’ ledled y byd fel mesur arwynebedd.",
     ["maps.html"]),
   Q("highest", "What is the highest mountain in Wales?", "Beth yw mynydd uchaf Cymru?",
     "Yr Wyddfa, 1,085 metres, in Eryri. Welsh tradition holds that the giant Rhita Gawr was buried on its summit, and that Arthur himself laid him there.",

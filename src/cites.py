@@ -33,8 +33,8 @@ S = {
         short=("Antiquity, 2019", "Antiquity, 2019"),
         t="Boom and bust in Bronze Age Britain: major copper production from the Great Orme mine and European trade, c. 1600–1400 BC",
         by=("R. Alan Williams and Cécile Le Carlier de Veslud, Antiquity 93 (2019), pp. 1178–1196", "R. Alan Williams a Cécile Le Carlier de Veslud, Antiquity 93 (2019), tt. 1178–1196"),
-        note=("The archaeological study of the mine: radiocarbon dates, several kilometres of workings, and Orme copper traced in metalwork across Europe. It calls the mine one of Europe’s largest.",
-              "Astudiaeth archaeolegol o’r mwynglawdd: dyddiadau radiocarbon, sawl cilometr o weithfeydd, a chopr y Gogarth wedi’i olrhain mewn gwaith metel ar draws Ewrop. Mae’n galw’r mwynglawdd yn un o’r mwyaf yn Ewrop."),
+        note=("The archaeological study of the mine: radiocarbon dates, several miles of workings, and Orme copper traced in metalwork across Europe. It calls the mine one of Europe’s largest.",
+              "Astudiaeth archaeolegol o’r mwynglawdd: dyddiadau radiocarbon, sawl milltir o weithfeydd, a chopr y Gogarth wedi’i olrhain mewn gwaith metel ar draws Ewrop. Mae’n galw’r mwynglawdd yn un o’r mwyaf yn Ewrop."),
         url="https://doi.org/10.15184/aqy.2019.130", lang="en"),
     "orme-gsl": dict(
         short=("Geological Society", "Cymdeithas Ddaearegol"),
@@ -45,8 +45,8 @@ S = {
     "orme-guinness": dict(
         short=("Guinness World Records", "Guinness World Records"),
         t="Largest Bronze Age copper mine", by=("Guinness World Records, 2003", "Guinness World Records, 2003"),
-        note=("The record: the Great Orme Mines, with at least 8 km of accessible tunnels, mined from about 1800 BC.",
-              "Y record: Mwyngloddiau’r Gogarth, ag o leiaf 8 km o dwneli hygyrch, a gloddiwyd o tua 1800 CC."),
+        note=("The record: the Great Orme Mines, with at least 5 miles of accessible tunnels, mined from about 1800 BC.",
+              "Y record: Mwyngloddiau’r Gogarth, ag o leiaf 5 milltir o dwneli hygyrch, a gloddiwyd o tua 1800 CC."),
         url="https://www.guinnessworldrecords.com/world-records/79151-largest-bronze-age-copper-mine", lang="en"),
 
     # ---------- the facts on the home page ----------

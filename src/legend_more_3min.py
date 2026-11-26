@@ -293,8 +293,8 @@ CITES["lg3-cpat-melangell"] = dict(short=("Clwyd-Powys Archaeological Trust", "Y
     url="https://cpat.org.uk/Archive/churches/montgom/19470.htm", lang="en")
 CITES["lg3-pererindod"] = dict(short=("Visit Mid Wales", "Croeso Canolbarth Cymru"), t="Pererindod Melangell Walk",
     by=("Visit Mid Wales; the walk is managed by Powys County Council", "Croeso Canolbarth Cymru; Cyngor Sir Powys sy’n rheoli’r daith"),
-    note=("The Pererindod Melangell Walk traces a route between the Vyrnwy and Tanat valleys, trodden in centuries past by pilgrims, quarrymen and drovers; it starts by the Pont Llogel car park in the Dyfnant Forest and finishes at Llangynog, 15 miles (24 km), passing Lake Vyrnwy and leading to the shrine at Pennant Melangell.",
-          "Mae Taith Pererindod Melangell yn dilyn llwybr rhwng dyffrynnoedd Efyrnwy a Thanat, a gerddwyd ers canrifoedd gan bererinion, chwarelwyr a phorthmyn; mae’n cychwyn wrth faes parcio Pont Llogel yng Nghoedwig Dyfnant ac yn gorffen yn Llangynog, 15 milltir (24 km), heibio i Lyn Efyrnwy ac at y gysegrfa ym Mhennant Melangell."),
+    note=("The Pererindod Melangell Walk traces a route between the Vyrnwy and Tanat valleys, trodden in centuries past by pilgrims, quarrymen and drovers; it starts by the Pont Llogel car park in the Dyfnant Forest and finishes at Llangynog, 15 miles, passing Lake Vyrnwy and leading to the shrine at Pennant Melangell.",
+          "Mae Taith Pererindod Melangell yn dilyn llwybr rhwng dyffrynnoedd Efyrnwy a Thanat, a gerddwyd ers canrifoedd gan bererinion, chwarelwyr a phorthmyn; mae’n cychwyn wrth faes parcio Pont Llogel yng Nghoedwig Dyfnant ac yn gorffen yn Llangynog, 15 milltir, heibio i Lyn Efyrnwy ac at y gysegrfa ym Mhennant Melangell."),
     url="https://www.visitmidwales.co.uk/things-to-do/pererindod-melangell-walk-p1740421", lang="en")
 ADD["melangell"] = dict(en=[
     "## Her family and her feast",

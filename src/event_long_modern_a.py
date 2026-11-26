@@ -1043,7 +1043,7 @@ LONG["The clearing of Epynt"] = dict(
         "Some fields were ploughed that spring, in the belief that the families would one day return. Euros Lewis called the clearing “the death blow to Welsh-speaking Breconshire”, and the boundary of the Welsh-speaking country moved west.[[cite:g14-bbc-epynt2020,g18-wo-epynt-lewis,ep-nfu]]",
         "!! across",
         "## Epynt remembered",
-        "Today the Epynt Way, a 65-kilometre path, runs round the edge of the range, and Disgwylfa, one of the old farmhouses, is the visitor centre.[[cite:ep-epyntway]]",
+        "Today the Epynt Way, a 40-mile path, runs round the edge of the range, and Disgwylfa, one of the old farmhouses, is the visitor centre.[[cite:ep-epyntway]]",
     ],
     cy=[
         "Ddydd Sul 30 Mehefin 1940 gadawodd y teulu olaf Fynydd Epynt. Roedd y Swyddfa Ryfel wedi cymryd y mynydd yn faes tanio, a bu’n rhaid i 219 o bobl o 54 o gartrefi fynd. Dechreuodd y gynnau drannoeth.[[cite:ep-nfu,ep-llangammarch]]",

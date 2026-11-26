@@ -88,7 +88,7 @@ GROW["dinorwig"] = dict(en=[
     "The railway closed on 27 October 1961 and the quarry in July 1969, and today the Llanberis Lake Railway runs on part of the old course along the lake.[[cite:g16-irr-firequeen,g16-llechi-dinorwig]]",
     "## A power station in the mountain",
     "Deep inside Elidir Fawr, in the old quarry, lies the Dinorwig power station. It was ten years in the building, from 1974 until it was fully commissioned in 1984, and at £425 million it was the largest civil engineering contract the government had given up to that time.[[cite:g72-geolsoc-dinorwig,g72-coflein-dinorwigpower]]",
-    "About 12 million tonnes of rock were taken out to make its sixteen kilometres of tunnels and its caverns, and its greatest cavern, the ‘concert hall’, is 51 metres high and 180 metres long. Water from Marchlyn Mawr runs through six pump-turbines to Llyn Peris 500 metres below and is pumped back by night, and the station, of 1,728 megawatts, gives a fast response to sudden changes in demand.[[cite:g72-geolsoc-dinorwig,g72-coflein-dinorwigpower]]",
+    "About 12 million tonnes of rock were taken out to make its ten miles of tunnels and its caverns, and its greatest cavern, the ‘concert hall’, is 51 metres high and 180 metres long. Water from Marchlyn Mawr runs through six pump-turbines to Llyn Peris 500 metres below and is pumped back by night, and the station, of 1,728 megawatts, gives a fast response to sudden changes in demand.[[cite:g72-geolsoc-dinorwig,g72-coflein-dinorwigpower]]",
 ], cy=[
     "## I lawr i’r môr ar reilffordd",
     "Yn y 1840au gosodwyd rheilffordd ar hyd glan Llyn Padarn i gludo’r llechi i lawr i’r Felinheli ar Afon Menai, ac o 1848 fe’i gweithiwyd ag ager, y rheilffordd chwarel lechi gyntaf i ddefnyddio injans stêm; roedd ei chynllunwyr wedi dysgu’r grefft yn gweithio gyda Robert Stephenson ac Isambard Brunel.[[cite:g16-llechi-dinorwig,g16-irr-firequeen,g13-mw-slatetimeline]]",
@@ -96,7 +96,7 @@ GROW["dinorwig"] = dict(en=[
     "Caeodd y rheilffordd ar 27 Hydref 1961 a’r chwarel ym mis Gorffennaf 1969, a heddiw mae Rheilffordd Llyn Llanberis yn rhedeg ar ran o’r hen gwrs ar hyd y llyn.[[cite:g16-irr-firequeen,g16-llechi-dinorwig]]",
     "## Gorsaf bŵer yn y mynydd",
     "Yn ddwfn y tu mewn i Elidir Fawr, yn yr hen chwarel, mae gorsaf bŵer Dinorwig. Bu ddeng mlynedd yn cael ei hadeiladu, o 1974 hyd nes ei chomisiynu’n llawn yn 1984, ac ar £425 miliwn hwn oedd y contract peirianneg sifil mwyaf a roddasai’r llywodraeth hyd hynny.[[cite:g72-geolsoc-dinorwig,g72-coflein-dinorwigpower]]",
-    "Tynnwyd tua 12 miliwn tunnell o graig i wneud ei hun cilometr ar bymtheg o dwneli a’i cheudyllau, ac mae ei cheudwll mwyaf, y ‘neuadd gyngerdd’, yn 51 metr o uchder a 180 metr o hyd. Mae dŵr o Farchlyn Mawr yn rhedeg drwy chwe phwmp-dyrbin i Lyn Peris 500 metr islaw ac yn cael ei bwmpio’n ôl liw nos, ac mae’r orsaf, o 1,728 megawat, yn ymateb yn gyflym i newidiadau sydyn yn y galw.[[cite:g72-geolsoc-dinorwig,g72-coflein-dinorwigpower]]",
+    "Tynnwyd tua 12 miliwn tunnell o graig i wneud ei deng milltir o dwneli a’i cheudyllau, ac mae ei cheudwll mwyaf, y ‘neuadd gyngerdd’, yn 51 metr o uchder a 180 metr o hyd. Mae dŵr o Farchlyn Mawr yn rhedeg drwy chwe phwmp-dyrbin i Lyn Peris 500 metr islaw ac yn cael ei bwmpio’n ôl liw nos, ac mae’r orsaf, o 1,728 megawat, yn ymateb yn gyflym i newidiadau sydyn yn y galw.[[cite:g72-geolsoc-dinorwig,g72-coflein-dinorwigpower]]",
 ])
 
 CITES["pg-menaitown-wiki"] = wp("Menai Bridge", "Menai_Bridge",

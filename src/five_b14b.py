@@ -448,11 +448,11 @@ _c("f14b-coflein-llangynin", ("Coflein", "Coflein"), "St Cynin’s Church, Llang
    ("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales",
     "Coflein, Comisiwn Brenhinol Henebion Cymru"),
    ("A medieval chapelry of St Clears in the deanery of Carmarthen, a possession of the Cluniacs of St Clears Priory, "
-    "and a parish by 1833; it stands in an isolated position about 2 km south of the village; a statuette lying loose in "
+    "and a parish by 1833; it stands in an isolated position about 1 mile south of the village; a statuette lying loose in "
     "the stoup of the south aisle is thought to have come from the restoration of St Peter’s Church, Carmarthen, and is "
     "reportedly a 15th-century weeper from the tomb of Rhys ap Thomas.",
     "Capelaniaeth ganoloesol i Sanclêr yn neoniaeth Caerfyrddin, eiddo i Gliwniaid Priordy Sanclêr, a phlwyf erbyn "
-    "1833; saif mewn man unig tua 2 km i’r de o’r pentref; credir bod delw fach sy’n gorwedd yn rhydd yn llestr dŵr "
+    "1833; saif mewn man unig tua 1 filltir i’r de o’r pentref; credir bod delw fach sy’n gorwedd yn rhydd yn llestr dŵr "
     "sanctaidd yr ystlys ddeheuol wedi dod o adfer Eglwys San Pedr, Caerfyrddin, a dywedir mai galarwr o’r 15fed ganrif "
     "o feddrod Rhys ap Thomas ydyw."),
    "https://coflein.gov.uk/en/site/309914/details/st-cynins-church-llangynin")
@@ -866,7 +866,7 @@ ADD["battle:aberllech"] = dict(
 ADD["person:cynin"] = dict(
     en=[
         "## The Church in the Fields",
-        "Cynin’s own church stands apart from the village that bears his name, in a lonely spot on a minor road some two kilometres to the south of Llangynin, and Cadw lists it at Grade II* as a church that is still largely medieval.[[cite:f14b-coflein-llangynin,f14b-cadw-llangynin]]",
+        "Cynin’s own church stands apart from the village that bears his name, in a lonely spot on a minor road some a mile to the south of Llangynin, and Cadw lists it at Grade II* as a church that is still largely medieval.[[cite:f14b-coflein-llangynin,f14b-cadw-llangynin]]",
         "Its nave may be the oldest part. A great west tower of large squared stones was raised in the fifteenth century, with an embattled parapet on corbels and a stair turret, and a south aisle was added beside the nave, perhaps in the same century, opening to it through an arcade of three bays on eight-sided piers.[[cite:f14b-cadw-llangynin]]",
         "The north transept has a vault of stone, and on one of the corner stones outside are old sword cuts. The church was restored in 1842–3 and again in 1874–5 by John Prichard of Llandaf, who gave it new roofs and windows, a floor of Glogue slate and pine pews, all for £600.[[cite:f14b-cadw-llangynin]]",
         "## A Chapel of St Clears",
@@ -883,7 +883,7 @@ ADD["person:cynin"] = dict(
     ],
     cy=[
         "## Yr eglwys yn y caeau",
-        "Saif eglwys Cynin ei hun ar wahân i’r pentref sy’n dwyn ei enw, mewn man unig ar ffordd fach tua dau gilometr i’r de o Langynin, ac mae Cadw yn ei rhestru’n Radd II* fel eglwys sy’n ganoloesol i raddau helaeth o hyd.[[cite:f14b-coflein-llangynin,f14b-cadw-llangynin]]",
+        "Saif eglwys Cynin ei hun ar wahân i’r pentref sy’n dwyn ei enw, mewn man unig ar ffordd fach tua milltir i’r de o Langynin, ac mae Cadw yn ei rhestru’n Radd II* fel eglwys sy’n ganoloesol i raddau helaeth o hyd.[[cite:f14b-coflein-llangynin,f14b-cadw-llangynin]]",
         "Efallai mai’r corff yw’r rhan hynaf. Codwyd tŵr gorllewinol mawr o gerrig sgwâr yn y bymthegfed ganrif, gyda pharapet bylchog ar gorbelau a thŵr grisiau, ac ychwanegwyd ystlys ddeheuol wrth ochr y corff, yn yr un ganrif efallai, yn agor iddo drwy arcêd o dri bwa ar bileri wythochrog.[[cite:f14b-cadw-llangynin]]",
         "Mae cromen o gerrig ar y transept gogleddol, ac ar un o’r cerrig cornel y tu allan mae hen olion cleddyf. Adferwyd yr eglwys yn 1842–3 ac eto yn 1874–5 gan John Prichard o Landaf, a roddodd iddi doeau a ffenestri newydd, llawr o lechi’r Glôg a seddau pinwydd, y cyfan am £600.[[cite:f14b-cadw-llangynin]]",
         "## Capel i Sanclêr",

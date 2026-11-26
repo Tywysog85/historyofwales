@@ -1421,13 +1421,13 @@ LONG.update({
 
  "conwy": (
   ["## Built in four years",
-   "Edward I and his master mason James of St George built Conwy Castle and the town walls between 1283 and 1287, in a barely believable four years. Eight tall towers rise from the rock, and the town is still ringed by 1.3 kilometres of walls.[[cite:pl-cadw-conwy]] Inside are the most complete set of medieval royal rooms in Wales.[[cite:pl-cadw-conwy]]",
+   "Edward I and his master mason James of St George built Conwy Castle and the town walls between 1283 and 1287, in a barely believable four years. Eight tall towers rise from the rock, and the town is still ringed by 0.8 miles of walls.[[cite:pl-cadw-conwy]] Inside are the most complete set of medieval royal rooms in Wales.[[cite:pl-cadw-conwy]]",
    "## Good Friday, 1401",
    "On Good Friday 1401, while the garrison was at church, Rhys and Gwilym ap Tudur of Penmynydd, Owain Glyndŵr’s cousins, took Conwy Castle with a handful of men and held it for weeks.",
    "## Visiting",
    "Cadw cares for the castle, part of the World Heritage Site of Edward’s castles in Gwynedd with Beaumaris, Harlech and Caernarfon.[[cite:pl-cadw-conwy]] You can walk much of the town walls, and Plas Mawr is a few minutes away."],
   ["## Ei godi mewn pedair blynedd",
-   "Cododd Edward I a’i brif saer maen Iago o San Siôr Gastell Conwy a muriau’r dref rhwng 1283 ac 1287, mewn pedair blynedd anhygoel. Mae wyth tŵr uchel yn codi o’r graig, ac mae 1.3 cilometr o furiau’n dal i amgylchynu’r dref.[[cite:pl-cadw-conwy]] Y tu mewn mae’r set fwyaf cyflawn o ystafelloedd brenhinol canoloesol yng Nghymru.[[cite:pl-cadw-conwy]]",
+   "Cododd Edward I a’i brif saer maen Iago o San Siôr Gastell Conwy a muriau’r dref rhwng 1283 ac 1287, mewn pedair blynedd anhygoel. Mae wyth tŵr uchel yn codi o’r graig, ac mae 0.8 milltir o furiau’n dal i amgylchynu’r dref.[[cite:pl-cadw-conwy]] Y tu mewn mae’r set fwyaf cyflawn o ystafelloedd brenhinol canoloesol yng Nghymru.[[cite:pl-cadw-conwy]]",
    "## Dydd Gwener y Groglith, 1401",
    "Ar Ddydd Gwener y Groglith 1401, tra oedd y gwarchodlu yn yr eglwys, cipiodd Rhys a Gwilym ap Tudur o Benmynydd, cefndryd Owain Glyndŵr, Gastell Conwy gyda llond llaw o wŷr a’i ddal am wythnosau.",
    "## Ymweld",
@@ -1679,8 +1679,8 @@ def _nt(key, title, slug, note_en, note_cy):
 
 CITES.update(dict([
  _cadw("pl-cadw-conwy", "Conwy Castle", "Castell Conwy", "conwy-castle",
-       "Cadw’s page: built with the town walls by Edward I and James of St George in 1283–87, a ‘barely believable four years’; eight towers; 1.3km of walls; the most intact medieval royal apartments in Wales; World Heritage Site.",
-       "Tudalen Cadw: codwyd gyda muriau’r dref gan Edward I ac Iago o San Siôr yn 1283–87, mewn pedair blynedd; wyth tŵr; 1.3km o furiau; yr ystafelloedd brenhinol canoloesol mwyaf cyflawn yng Nghymru; Safle Treftadaeth y Byd."),
+       "Cadw’s page: built with the town walls by Edward I and James of St George in 1283–87, a ‘barely believable four years’; eight towers; 0.8 miles of walls; the most intact medieval royal apartments in Wales; World Heritage Site.",
+       "Tudalen Cadw: codwyd gyda muriau’r dref gan Edward I ac Iago o San Siôr yn 1283–87, mewn pedair blynedd; wyth tŵr; 0.8 milltir o furiau; yr ystafelloedd brenhinol canoloesol mwyaf cyflawn yng Nghymru; Safle Treftadaeth y Byd."),
  _cadw("pl-cadw-plasmawr", "Plas Mawr", "Plas Mawr", "plas-mawr",
        "Cadw’s page: Robert Wynn made his fortune serving Tudor diplomats; bought a Conwy house for £200 and transformed it in 1576–85; painted plasterwork with his initials; later a courthouse, school and gallery; Elizabethan garden recreated; opens March to early November.",
        "Tudalen Cadw: gwnaeth Robert Wynn ei ffortiwn yn gwasanaethu diplomyddion y Tuduriaid; prynodd dŷ yng Nghonwy am £200 a’i drawsnewid yn 1576–85; gwaith plastr wedi’i baentio â’i lythrennau; ail-grewyd yr ardd Elisabethaidd."),

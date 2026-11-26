@@ -324,7 +324,7 @@ CITES["lp-tymawrw-coflein"] = src("Coflein", "Coflein", "Ty-Mawr, Wybrnant",
                           url="https://coflein.gov.uk/en/site/16966")
 LONG["tymawrwybrnant"] = dict(
     en=[
-        "Tŷ Mawr Wybrnant stands at the head of the quiet valley of the Wybrnant, about two and a half kilometres north-west of Penmachno. Here, about 1545, William Morgan was born, the man who gave the Welsh the whole Bible in their own language.[[cite:g80-cadw-tymawr,lp-tymawrw-coflein,g80-dwb-morgan]]",
+        "Tŷ Mawr Wybrnant stands at the head of the quiet valley of the Wybrnant, about a mile and a half north-west of Penmachno. Here, about 1545, William Morgan was born, the man who gave the Welsh the whole Bible in their own language.[[cite:g80-cadw-tymawr,lp-tymawrw-coflein,g80-dwb-morgan]]",
         "|| William Morgan born | About 1545[[cite:g80-dwb-morgan,lp-tymawrw-coflein]]",
         "|| Y Beibl cyssegr-lan | 1588[[cite:lp-tymawrw-coflein,g80-bbc-bible1588]]",
         "|| Cared for by | The National Trust[[cite:g80-cadw-tymawr,g80-s4c-tymawr]]",
@@ -340,7 +340,7 @@ LONG["tymawrwybrnant"] = dict(
         "Inside is a collection of Bibles, some of them given by visitors, with notes and letters telling of their own bond with Tŷ Mawr, and in 2024 the house was promised more than £250,000, the biggest investment in it for over thirty years. It is reached by a signposted lane that leaves the Penmachno–Glasgwm road just west of Penmachno.[[cite:g80-s4c-tymawr,g80-cadw-tymawr]]",
     ],
     cy=[
-        "Saif Tŷ Mawr Wybrnant ym mhen uchaf cwm tawel Wybrnant, tua dau gilometr a hanner i’r gogledd-orllewin o Benmachno. Yma, tua 1545, y ganed William Morgan, y gŵr a roddodd y Beibl cyfan i’r Cymry yn eu hiaith eu hunain.[[cite:g80-cadw-tymawr,lp-tymawrw-coflein,g80-dwb-morgan]]",
+        "Saif Tŷ Mawr Wybrnant ym mhen uchaf cwm tawel Wybrnant, tua milltir a hanner i’r gogledd-orllewin o Benmachno. Yma, tua 1545, y ganed William Morgan, y gŵr a roddodd y Beibl cyfan i’r Cymry yn eu hiaith eu hunain.[[cite:g80-cadw-tymawr,lp-tymawrw-coflein,g80-dwb-morgan]]",
         "|| Ganed William Morgan | Tua 1545[[cite:g80-dwb-morgan,lp-tymawrw-coflein]]",
         "|| Y Beibl cyssegr-lan | 1588[[cite:lp-tymawrw-coflein,g80-bbc-bible1588]]",
         "|| Yng ngofal | Yr Ymddiriedolaeth Genedlaethol[[cite:g80-cadw-tymawr,g80-s4c-tymawr]]",

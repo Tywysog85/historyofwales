@@ -72,8 +72,8 @@ FAW_SITE = (W, "Football Association of Wales", "Cymdeithas Bêl-droed Cymru", "
 CITES = {
     "tb-coast-wiki": _wiki(
         "Wales Coast Path",
-        "Officially launched on 5 May 2012; 870 miles (1,400 km) long, from Chepstow in the south to the border with England near Chester in the north; “the world’s first coastal path to cover an entire country”; with Offa’s Dyke Path it makes a walking route of 1,030 miles around almost the whole of Wales; it cost £14.6 million; earlier in 2012 Lonely Planet put the coast of Wales first in its top ten regions of the world to visit.",
-        "Fe’i lansiwyd yn swyddogol ar 5 Mai 2012; 870 milltir (1,400 km) o hyd, o Gas-gwent yn y de hyd y ffin â Lloegr ger Caer yn y gogledd; y llwybr arfordir cyntaf yn y byd i gwmpasu gwlad gyfan; gyda Llwybr Clawdd Offa mae’n gwneud taith gerdded o 1,030 milltir o amgylch bron y cyfan o Gymru; costiodd £14.6 miliwn; yn gynharach yn 2012 rhoddodd Lonely Planet arfordir Cymru ar frig ei deg rhanbarth gorau yn y byd i ymweld â hwy.",
+        "Officially launched on 5 May 2012; 870 miles long, from Chepstow in the south to the border with England near Chester in the north; “the world’s first coastal path to cover an entire country”; with Offa’s Dyke Path it makes a walking route of 1,030 miles around almost the whole of Wales; it cost £14.6 million; earlier in 2012 Lonely Planet put the coast of Wales first in its top ten regions of the world to visit.",
+        "Fe’i lansiwyd yn swyddogol ar 5 Mai 2012; 870 milltir o hyd, o Gas-gwent yn y de hyd y ffin â Lloegr ger Caer yn y gogledd; y llwybr arfordir cyntaf yn y byd i gwmpasu gwlad gyfan; gyda Llwybr Clawdd Offa mae’n gwneud taith gerdded o 1,030 milltir o amgylch bron y cyfan o Gymru; costiodd £14.6 miliwn; yn gynharach yn 2012 rhoddodd Lonely Planet arfordir Cymru ar frig ei deg rhanbarth gorau yn y byd i ymweld â hwy.",
         "Wales_Coast_Path"),
     "tb-swansea-itv": dict(
         short=("ITV Wales", "ITV Cymru"), t="Swansea City thrash Bradford to win first major trophy",
@@ -216,7 +216,7 @@ LONG["The Wales Coast Path"] = dict(
     en=[
         "On 5 May 2012 the Wales Coast Path was opened: 870 miles of walking, from Chepstow in the south to the mouth of the Dee in Flintshire in the north. It was the world’s first coastal path to cover a whole country.[[cite:g17-bbc-coast-2012,g17-guardian-coast-2012]]",
         "|| Opened | 5 May 2012",
-        "|| Length | 870 miles, or 1,400 km",
+        "|| Length | 870 miles",
         "|| From and to | Chepstow to the border near Chester",
         "|| Cost | £14.6 million",
         "## A walk around a whole nation",
@@ -230,7 +230,7 @@ LONG["The Wales Coast Path"] = dict(
     cy=[
         "Ar 5 Mai 2012 agorwyd Llwybr Arfordir Cymru: 870 milltir o gerdded, o Gas-gwent yn y de hyd aber afon Dyfrdwy yn Sir y Fflint yn y gogledd. Hwn oedd llwybr arfordir cyntaf y byd i gwmpasu gwlad gyfan.[[cite:g17-bbc-coast-2012,g17-guardian-coast-2012]]",
         "|| Agorwyd | 5 Mai 2012",
-        "|| Hyd | 870 milltir, neu 1,400 km",
+        "|| Hyd | 870 milltir",
         "|| O ac i | Cas-gwent hyd y ffin ger Caer",
         "|| Cost | £14.6 miliwn",
         "## Taith o amgylch cenedl gyfan",

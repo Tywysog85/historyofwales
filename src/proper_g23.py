@@ -167,8 +167,8 @@ CITES["g23-bbc-enwau"] = dict(short=("BBC Cymru: Beth sy mewn enw?", "BBC Cymru:
 
 CITES["g23-cadw-conwy-visit"] = dict(short=("Cadw: Conwy Castle", "Cadw: Castell Conwy"), t="Conwy Castle",
     by=("Cadw, the Welsh Government’s historic environment service: places to visit", "Cadw, gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru: lleoedd i ymweld â nhw"),
-    note=("From the castle the mountains of Eryri rise in the distance, and below lie the harbour and narrow streets of Conwy, still protected by an unbroken 1,400-yard (1.3 km) ring of town walls; the Conwy town walls are part of the Castles and Town Walls of King Edward in Gwynedd World Heritage Site.",
-          "O’r castell mae mynyddoedd Eryri’n codi yn y pellter, ac oddi tano mae harbwr a strydoedd cul Conwy, a’r rheini’n dal i gael eu gwarchod gan gylch di-dor o furiau tref, 1,400 llath (1.3 km) o hyd; mae muriau tref Conwy yn rhan o Safle Treftadaeth y Byd Cestyll a Muriau Tref y Brenin Edward yng Ngwynedd."),
+    note=("From the castle the mountains of Eryri rise in the distance, and below lie the harbour and narrow streets of Conwy, still protected by an unbroken 1,400-yard (0.8 miles) ring of town walls; the Conwy town walls are part of the Castles and Town Walls of King Edward in Gwynedd World Heritage Site.",
+          "O’r castell mae mynyddoedd Eryri’n codi yn y pellter, ac oddi tano mae harbwr a strydoedd cul Conwy, a’r rheini’n dal i gael eu gwarchod gan gylch di-dor o furiau tref, 1,400 llath (0.8 milltir) o hyd; mae muriau tref Conwy yn rhan o Safle Treftadaeth y Byd Cestyll a Muriau Tref y Brenin Edward yng Ngwynedd."),
     url="https://cadw.gov.wales/visit/places-to-visit/castell-conwy", lang="en")
 
 CITES["g23-cadw-plasmawr"] = dict(short=("Cadw, listed building 3634", "Cadw, adeilad rhestredig 3634"), t="Plas Mawr, High Street, Conwy (listed building 3634)",
@@ -220,8 +220,8 @@ CITES["g23-lewis-holyhead"] = dict(short=("Lewis, Topographical Dictionary, 1849
     url="https://www.british-history.ac.uk/topographical-dict/wales/pp418-430", lang="en")
 CITES["g23-coflein-breakwater"] = dict(short=("Coflein: Holyhead Breakwater", "Coflein: Morglawdd Caergybi"), t="Holyhead Breakwater (NPRN 41258)",
     by=("J. Hill and B. A. Malaws, RCAHMW, Coflein", "J. Hill a B. A. Malaws, CBHC, Coflein"),
-    note=("Begun in 1848 and completed in 1873, the breakwater runs some 2.16 km from its landing stage to the lighthouse at its north-east end, enclosing the New Harbour; a railway along it brought stone from the quarries.",
-          "Dechreuwyd y morglawdd yn 1848 a’i orffen yn 1873; mae’n rhedeg tua 2.16 km o’r lanfa i’r goleudy yn ei ben gogledd-ddwyreiniol, gan gau’r Harbwr Newydd; daeth rheilffordd ar ei hyd â cherrig o’r chwareli."),
+    note=("Begun in 1848 and completed in 1873, the breakwater runs some 1.3 miles from its landing stage to the lighthouse at its north-east end, enclosing the New Harbour; a railway along it brought stone from the quarries.",
+          "Dechreuwyd y morglawdd yn 1848 a’i orffen yn 1873; mae’n rhedeg tua 1.3 milltir o’r lanfa i’r goleudy yn ei ben gogledd-ddwyreiniol, gan gau’r Harbwr Newydd; daeth rheilffordd ar ei hyd â cherrig o’r chwareli."),
     url="https://coflein.gov.uk/en/site/41258", lang="en")
 CITES["g23-cadw-georgeiv"] = dict(short=("Cadw: George IV Arch", "Cadw: Bwa Siôr IV"), t="George IV Arch, Salt Island, Holyhead (listed building 5773, Grade II*)",
     by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),

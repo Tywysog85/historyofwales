@@ -55,8 +55,8 @@ _c("td2611c-spofforth", ("Colin Spofforth", "Colin Spofforth"), "Owain Glyndŵr,
 
 _c("td2611c-way", ("GOV.UK / Natural Resources Wales", "GOV.UK / Cyfoeth Naturiol Cymru"), "Glyndŵr’s Way National Trail",
    ("Visit a National Trail in Wales, GOV.UK", "Ymweld â Llwybr Cenedlaethol yng Nghymru, GOV.UK"),
-   ("Glyndŵr’s Way is a 135-mile (217 km) National Trail in mid-Wales between Knighton, Machynlleth and Welshpool, all in Powys, named after Owain Glyndŵr, Prince of Wales; it passes Llanidloes, Llanbrynmair, Llanwddyn and Meifod, and takes about nine days at some 15 miles a day; most walkers start at the town clock in Knighton and finish by the canal in Welshpool.",
-    "Llwybr Cenedlaethol 135 milltir (217 km) yng nghanolbarth Cymru yw Llwybr Glyndŵr, rhwng Trefyclo, Machynlleth a’r Trallwng, i gyd ym Mhowys, ac wedi’i enwi ar ôl Owain Glyndŵr, Tywysog Cymru; mae’n mynd heibio i Lanidloes, Llanbrynmair, Llanwddyn a Meifod, ac yn cymryd tua naw diwrnod ar ryw 15 milltir y dydd; mae’r rhan fwyaf yn cychwyn wrth gloc y dref yn Nhrefyclo ac yn gorffen wrth y gamlas yn y Trallwng."),
+   ("Glyndŵr’s Way is a 135-mile National Trail in mid-Wales between Knighton, Machynlleth and Welshpool, all in Powys, named after Owain Glyndŵr, Prince of Wales; it passes Llanidloes, Llanbrynmair, Llanwddyn and Meifod, and takes about nine days at some 15 miles a day; most walkers start at the town clock in Knighton and finish by the canal in Welshpool.",
+    "Llwybr Cenedlaethol 135 milltir yng nghanolbarth Cymru yw Llwybr Glyndŵr, rhwng Trefyclo, Machynlleth a’r Trallwng, i gyd ym Mhowys, ac wedi’i enwi ar ôl Owain Glyndŵr, Tywysog Cymru; mae’n mynd heibio i Lanidloes, Llanbrynmair, Llanwddyn a Meifod, ac yn cymryd tua naw diwrnod ar ryw 15 milltir y dydd; mae’r rhan fwyaf yn cychwyn wrth gloc y dref yn Nhrefyclo ac yn gorffen wrth y gamlas yn y Trallwng."),
    "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/glyndwrs-way-national-trail")
 
 # ---------------------------------------------------------------- Pontnewydd sources
@@ -128,7 +128,7 @@ ADD["person:owain-glyndwr"] = dict(
         "## Remembering Owain Today",
         "The stage carried Owain’s name far beyond Wales, but at home his memory has never needed reviving. Every year 16 September, the anniversary of his proclamation as Prince of Wales in 1400, is kept as Owain Glyndŵr Day. In Corwen, close to Glyndyfrdwy where he was proclaimed, the people gather beside his statue, lay a wreath on his memorial and fly the flags of Wales and of Glyndŵr throughout the town.[[cite:td2611c-corwen]]",
         "The statue itself is a life-size bronze by the sculptor Colin Spofforth, put up in 2007 after a four-year campaign by the sculptor and the people of the town. It shows Owain on horseback in battle dress, on a horse true to his time, and it stands on Welsh granite.[[cite:td2611c-spofforth,td2611c-corwen]]",
-        "His name also runs across the heart of Wales. Glyndŵr’s Way is a National Trail of 135 miles, or 217 kilometres, named after Owain Glyndŵr, Prince of Wales. It runs from the town clock in Knighton by way of Llanidloes and Llanbrynmair to Machynlleth, the town of his parliament, and back east through Llanwddyn and Meifod to the canal at Welshpool, a walk of about nine days.[[cite:td2611c-way]]",
+        "His name also runs across the heart of Wales. Glyndŵr’s Way is a National Trail of 135 miles, named after Owain Glyndŵr, Prince of Wales. It runs from the town clock in Knighton by way of Llanidloes and Llanbrynmair to Machynlleth, the town of his parliament, and back east through Llanwddyn and Meifod to the canal at Welshpool, a walk of about nine days.[[cite:td2611c-way]]",
         "So the prince who was never captured is met today in the square at Corwen, on the hills of Powys, and in the poems that first sang his praise.",
     ],
     cy=[
@@ -152,7 +152,7 @@ ADD["person:owain-glyndwr"] = dict(
         "## Cofio Owain heddiw",
         "Cludodd y llwyfan enw Owain ymhell y tu hwnt i Gymru, ond gartref ni fu erioed angen adfywio’r cof amdano. Bob blwyddyn cedwir 16 Medi, dyddiad ei gyhoeddi’n Dywysog Cymru yn 1400, yn Ddiwrnod Owain Glyndŵr. Yng Nghorwen, gerllaw Glyndyfrdwy lle y’i cyhoeddwyd, mae’r bobl yn ymgasglu wrth ei gerflun, yn gosod torch ar ei gofeb ac yn chwifio baneri Cymru a baneri Glyndŵr drwy’r dref.[[cite:td2611c-corwen]]",
         "Cerflun efydd maint llawn gan y cerflunydd Colin Spofforth yw’r cerflun ei hun, a godwyd yn 2007 wedi ymgyrch bedair blynedd gan y cerflunydd a phobl y dref. Mae’n dangos Owain ar gefn ei farch yn ei wisg frwydr, ar farch sy’n driw i’w oes, ac mae’n sefyll ar wenithfaen Cymreig.[[cite:td2611c-spofforth,td2611c-corwen]]",
-        "Mae ei enw hefyd yn rhedeg ar draws calon Cymru. Llwybr Cenedlaethol 135 milltir, neu 217 cilometr, yw Llwybr Glyndŵr, wedi’i enwi ar ôl Owain Glyndŵr, Tywysog Cymru. Mae’n rhedeg o gloc y dref yn Nhrefyclo heibio i Lanidloes a Llanbrynmair i Fachynlleth, tref ei senedd, ac yn ôl tua’r dwyrain drwy Lanwddyn a Meifod at y gamlas yn y Trallwng, taith o ryw naw diwrnod.[[cite:td2611c-way]]",
+        "Mae ei enw hefyd yn rhedeg ar draws calon Cymru. Llwybr Cenedlaethol 135 milltir, yw Llwybr Glyndŵr, wedi’i enwi ar ôl Owain Glyndŵr, Tywysog Cymru. Mae’n rhedeg o gloc y dref yn Nhrefyclo heibio i Lanidloes a Llanbrynmair i Fachynlleth, tref ei senedd, ac yn ôl tua’r dwyrain drwy Lanwddyn a Meifod at y gamlas yn y Trallwng, taith o ryw naw diwrnod.[[cite:td2611c-way]]",
         "Felly gellir cwrdd heddiw â’r tywysog na ddaliwyd erioed yn sgwâr Corwen, ar fryniau Powys, ac yn y cerddi a ganodd ei glod gyntaf.",
     ],
 )
