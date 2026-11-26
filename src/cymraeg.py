@@ -99,7 +99,7 @@ WORDS = [
   "symbols.html"),
  ("cymry", "Cymry", "KUM-ree", "the Welsh people",
   "Rydyn ni’n Gymry.", "We are Welsh.",
-  "Cymry is the people and Cymru the land, and they sound the same. Both come from the old British word combrogi, ‘fellow countrymen’.",
+  "Cymry is the people and Cymru the land, and they sound the same. Both come from the Brittonic word combrogi, ‘fellow countrymen’.",
   "Cymry yw’r bobl a Cymru yw’r wlad, ac mae’r ddau’n swnio’r un fath. Daw’r ddau o’r hen air Brythoneg combrogi, ‘cyd-wladwyr’.",
   "era-saints.html"),
  ("brython", "Brython", "BRUTH-on", "a Briton (plural Brythoniaid)",

@@ -160,7 +160,7 @@ TERMS = [
    "Pobl yr ynys hon yn oes y Rhufeiniaid a chynt, yng ngair Cesar ei hun. Trodd eu hiaith yn Gymraeg, Cernyweg a Llydaweg. Ni alwasant eu hunain yn Geltiaid erioed. ‘Celtaidd’ oedd yr enw a roddodd Edward Lhuyd o Rydychen ar eu hieithoedd yn 1707, ac yn ddiweddarach y rhoddwyd ef ar y bobl.",
    ["story-celts.html", "person-edward-lhuyd.html", "era-ancient.html"]),
  A("cymry", "Cymry and Cymru", "Cymry a Chymru",
-   "The Welsh name for the people and the land, from the old British word *combrogi, ‘fellow countrymen’. It is first found in a poem of about 633 in praise of Cadwallon.",
+   "The Welsh name for the people and the land, from the Brittonic word *combrogi, in the language of the ancient Britons, ‘fellow countrymen’. It is first found in a poem of about 633 in praise of Cadwallon.",
    "Yr enw Cymraeg ar y bobl a’r wlad, o’r hen air Brythoneg *combrogi, ‘cyd-wladwyr’. Fe’i ceir gyntaf mewn cerdd o tua 633 i ganmol Cadwallon.",
    ["person-cadwallon.html", "questions.html"]),
  A("wales-name", "Wales (the name)", "Wales (yr enw)",

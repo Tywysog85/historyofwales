@@ -234,7 +234,7 @@ GROW["gwallog"] = dict(en=[
     "His kingdom of Elfed lasted until Edwin of Northumbria seized it and drove out its king, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
     "## The Men of the North",
     "Sir John Edward Lloyd dates the reign of Hussa, the king of Bernicia whom the four kings fought, from 585 to 592. Gwallog, Urien, Rhydderch and Morgan were leaders of the men remembered in Welsh as Gwŷr y Gogledd, the Men of the North, and Lloyd judged that they seem to be real historical people.[[cite:p3c-lloyd-north]]",
-    "Lloyd believed, after John Rhŷs, that this long war gave our nation its name. Facing the English advance, the Britons between the Severn and the Forth seem to have set aside old differences and called one another Combroges, ‘fellow-countrymen’: the Cymry. The name lives on in the north still, in Cumberland, ‘the land of the Cymry’.[[cite:p3c-lloyd-north]]",
+    "Lloyd believed, after John Rhŷs, that this long war gave our nation its name. Facing the English advance, the Britons between the Severn and the Forth seem to have set aside old differences and called one another Combroges, Brittonic for ‘fellow-countrymen’: the Cymry. The name lives on in the north still, in Cumberland, ‘the land of the Cymry’.[[cite:p3c-lloyd-north]]",
 ], cy=[
     "## Barnwr dros Elfed",
     "Cedwir cerddi i Wallog yn Llyfr Taliesin, y llawysgrif a gopïwyd yn hanner cyntaf y bedwaredd ganrif ar ddeg ac sydd heddiw yn Llyfrgell Genedlaethol Cymru. Cyfrifodd Ifor Williams foliant i Wallawg ap Lleenawg ymhlith y dwsin neu fwy o hen gerddi yn y llyfr a all fod yn waith Taliesin ei hun.[[cite:g10-dwb-taliesin,nlw-taliesin]]",
@@ -248,7 +248,7 @@ GROW["gwallog"] = dict(en=[
     "Parhaodd ei deyrnas, Elfed, nes i Edwin o Northumbria ei chipio a gyrru allan ei brenin, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
     "## Gwŷr y Gogledd",
     "Mae Syr John Edward Lloyd yn dyddio teyrnasiad Hussa, brenin Bernicia y bu’r pedwar brenin yn ymladd yn ei erbyn, o 585 i 592. Roedd Gwallog, Urien, Rhydderch a Morgan yn arweinwyr ar y gwŷr a gofir yn Gymraeg fel Gwŷr y Gogledd, a barnai Lloyd eu bod yn ymddangos yn bobl hanesyddol go iawn.[[cite:p3c-lloyd-north]]",
-    "Credai Lloyd, gan ddilyn John Rhŷs, mai’r rhyfel hir hwn a roddodd i’n cenedl ei henw. Yn wyneb ymosodiad y Saeson, ymddengys i’r Brythoniaid rhwng Hafren a Gweryd roi hen wahaniaethau o’r neilltu a galw ei gilydd yn Combroges, ‘cyd-wladwyr’: y Cymry. Mae’r enw’n fyw yn y gogledd o hyd, yn Cumberland, ‘gwlad y Cymry’.[[cite:p3c-lloyd-north]]",
+    "Credai Lloyd, gan ddilyn John Rhŷs, mai’r rhyfel hir hwn a roddodd i’n cenedl ei henw. Yn wyneb ymosodiad y Saeson, ymddengys i’r Brythoniaid rhwng Hafren a Gweryd roi hen wahaniaethau o’r neilltu a galw ei gilydd yn Combroges, gair Brythoneg am ‘cyd-wladwyr’: y Cymry. Mae’r enw’n fyw yn y gogledd o hyd, yn Cumberland, ‘gwlad y Cymry’.[[cite:p3c-lloyd-north]]",
 ])
 
 GROW["rhiainfellt"] = dict(en=[

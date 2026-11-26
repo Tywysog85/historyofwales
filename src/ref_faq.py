@@ -17,7 +17,7 @@ GROUPS = [
     "Ydy. Mae Cymru’n genedl gyda’i hiaith ei hun, ei senedd ei hun (y Senedd), ei chyfreithiau ei hun ar lawer o faterion, ei baner ei hun a’i thimau cenedlaethol ei hun. Mae’n un o bedair cenedl y Deyrnas Unedig.",
     ["place-senedd.html", "a-z.html#az-senedd"]),
   Q("name-cymru", "What does Cymru mean?", "Beth yw ystyr Cymru?",
-    "Cymru comes from the old British word combrogi, ‘fellow countrymen’ or ‘people of the same land’. The Welsh have called themselves Cymry since at least the 600s; the name first appears in a poem of about 633.",
+    "Cymru comes from the Brittonic word combrogi, in the language of the ancient Britons, ‘fellow countrymen’ or ‘people of the same land’. The Welsh have called themselves Cymry since at least the 600s; the name first appears in a poem of about 633.",
     "Daw Cymru o’r hen air Brythoneg combrogi, ‘cyd-wladwyr’ neu ‘pobl o’r un wlad’. Mae’r Cymry wedi galw’u hunain yn Gymry ers y 600au o leiaf; mae’r enw i’w gael gyntaf mewn cerdd o tua 633.",
     ["a-z.html#az-cymry"]),
   Q("name-wales", "Where does the name Wales come from?", "O ble daw’r enw Wales?",
