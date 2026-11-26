@@ -1215,6 +1215,8 @@ from tolkien import CITES as _TOLKC  # noqa: E402  (Tolkien and Cymraeg, src/tol
 S.update(_TOLKC)
 from petrie import CITES as _PETRC  # noqa: E402  (Petrie, Neglected British History, src/petrie.py)
 S.update(_PETRC)
+from defenders import CITES as _DEFC  # noqa: E402  (defenders of the old records, src/defenders.py)
+S.update(_DEFC)
 from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
 S.update(_WILSONB)
 from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)

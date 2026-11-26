@@ -11,6 +11,10 @@ Ifan's one list of everything still to do or add to the site (made 23 November 2
 - New page: the Welsh at Monte Cassino.
 - Going live at 10:15 PM: top bar section links removed, Harlech's newest 3D model, the renamed maps (Places and Kingdoms; Scheduled Monuments Map).
 
+## 1b. Writers who defended the old records (Ifan 26 Nov; Monday 30 Nov, or the weekend if usage allows)
+
+Done 26 Nov: long reads for Peter Roberts, Acton Griscom, John Morris, Bill Cooper (src/defenders.py); Carnhuanawc already had a page. Still to do (page EN+CY 10 min, Library text if pre-1900, else Books and Authors only; ask before any post-1900 Library exception): Theophilus Evans, Henry Rowlands (Mona Antiqua Restaurata 1723), Sharon Turner (Vindication 1803), E. O. Gordon (Prehistoric London 1914), Sir John Price (Defensio 1573), Humphrey Llwyd, David Powel, John Lewis of Llynwene, Arthur Kelton (1547), John Williams (Madog Enquiry 1791), Richard Deacon (1966), Sir Ifor Williams (Canu Aneirin), Aneurin Owen, Lionel Smithett Lewis (1922; no-theology rule), Evan Evans (Specimens 1764), William Probert (1823), Rice Rees (Welsh Saints 1836), John Williams ab Ithel. These have no page of their own: Rowlands, Gordon, Lewis of Llynwene, Kelton, John Williams, Deacon, Smithett Lewis, Powel, Aneurin Owen, Probert, Rice Rees, ab Ithel (start with these); the rest have person pages to grow.
+
 ## 2. Every day this week
 
 - Every page to at least 5 minutes, reading like a book (146 done, about 1,520 to go, plus the old texts). About 3 to 4% of the week a day.

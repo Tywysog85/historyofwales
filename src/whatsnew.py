@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "Four who stood up for the old Welsh records: Peter Roberts, Acton Griscom, John Morris and Bill Cooper", "Pedwar a safodd dros yr hen gofnodion Cymraeg: Peter Roberts, Acton Griscom, John Morris a Bill Cooper",
+     "Four new long reads: Peter Roberts, who first put the Brut of Tysilio into English in 1811; Acton Griscom, whose 1929 Geoffrey matched the History to the ogham stones of Ireland and the skulls of the Walbrook; John Morris, for whom Arthur ‘was as real as Alfred the Great’; and Bill Cooper’s After the Flood.",
+     "Pedair erthygl hir newydd: Peter Roberts, a roes Frut Tysilio yn Saesneg gyntaf yn 1811; Acton Griscom, a gysylltodd yr Hanes â cherrig ogam Iwerddon a phenglogau’r Walbrook yn 1929; John Morris, i’r hwn yr oedd Arthur ‘as real as Alfred the Great’; ac After the Flood Bill Cooper.",
+     "story-peter-roberts-chronicle.html"),
     ("2026-11-26", "In the Library: Flinders Petrie’s Neglected British History (1917)", "Yn y Llyfrgell: Neglected British History Flinders Petrie (1917)",
      "Sir Flinders Petrie’s whole paper to the British Academy, in his own words: the Brut of Tysilio set beside Caesar, the date of the Brut, Lucius and Carausius, the Saxon coming, the Triads and the laws of Dyfnwal Moelmud.",
      "Papur cyfan Syr Flinders Petrie i’r Academi Brydeinig, yn ei eiriau ei hun: Brut Tysilio wrth ochr Cesar, dyddiad y Brut, Lles a Carausius, dyfodiad y Saeson, y Trioedd a chyfreithiau Dyfnwal Moelmud.",
@@ -1647,6 +1651,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-peter-roberts-chronicle.html": ['long-reads/peter-roberts-chronicle', 'long-reads/acton-griscom-geoffrey', 'long-reads/john-morris-age-of-arthur', 'long-reads/bill-cooper-after-the-flood'],
     "story-tolkien-and-cymraeg.html": ['long-reads/tolkien-and-cymraeg', 'long-reads/neglected-british-history', 'people/elihu-yale', 'people/john-dee', 'people/robert-recorde', 'people/william-grove', 'people/owain-lawgoch', 'people/jemima-nicholas', 'battles/fishguard-the-last-invasion', 'events/the-welsh-tract'],
     "battle-llywelyns-campaign-of-1231.html": ['battles/llywelyns-campaign-of-1231', 'battles/llywelyns-siege-of-brecon', 'battles/king-johns-invasion', 'towns/abermule', 'towns/caerphilly'],
     "person-daniel-rowland.html": ['people/edeyrn', 'battles/maes-hyfaidd', 'battles/the-norman-castles-thrown-down', 'battles/llandinam-the-men-of-arwystli-routed', 'towns/llangollen', 'towns/llanidloes', 'people/thomas-bushell', 'people/llorcan-wyddel', 'people/nicole-cooke', 'people/ceiriog', 'places/llangeitho', 'battles/edwin-ab-einions-raid', 'battles/dinas-newydd', 'people/t-gwynn-jones', 'battles/gheluvelt', 'people/riothamus', 'battles/hereford-1055', 'battles/the-fall-of-cadwgan-ab-owain', 'battles/st-davids-raided-by-the-english', 'people/daniel-rowland', 'people/ednyfed-fychan', 'people/bertrand-russell', 'towns/caergwrle', 'people/jonathan-roose', 'people/celer', 'events/a-welsh-prime-minister', 'events/seren-gomer', 'people/llywelyn-ap-gruffudd-fychan', 'events/a-million-welsh-speakers', 'battles/doiran', 'battles/driefontein', 'battles/hywel-and-cynan', 'people/ceinwen', 'people/gwyneth-lewis', 'events/schools-for-every-county', 'battles/victory-at-leominster', 'battles/blenheim', 'people/rowan-williams', 'people/gwendoline-margaret-davies', 'battles/the-perfeddwlad-won-back', 'towns/beaumaris', 'people/dogfael', 'people/cynan-garwyn', 'events/senghenydd', 'battles/the-siege-of-alt-clut-dumbarton-rock'],

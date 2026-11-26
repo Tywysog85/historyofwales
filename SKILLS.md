@@ -104,6 +104,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Several long reads in one module, and checking lent books (26 Nov 2026)
+Four related long reads (defenders of the old records) live in one `src/defenders.py` with `STORIES = [...]` and one `CITES`; features.py adds `+ _DEF.STORIES`, cites.py `S.update`, plus routes, related (two dicts), pictures, added.json, refs, the build.py SHELF ids and authors.py (`match` is a substring: use "John Morris (1913" so John Morris-Jones is not caught). For a lent-only archive.org book, find phrases with the full-text API first, quote only those hits, and drop any claim the search cannot find. Check word counts with a one-line `len(re.sub(r'\[\[.*?\]\]','',text).split())` before building.
+
 ### Audio and pictures without GitHub (26 Nov 2026)
 - Count pages whose Listen audio still matches: build once (writes `_listen/pages.json`), then `tools/make_listen.py` `jobs()` (hash per page). 26 Nov: 12 of 1,767 matched; full re-record ~£285 (£12.50 per million characters).
 - Pictures still loaded from Commons: `grep -rhoE "Special:FilePath/[^\"'?<> ]+" _site | sort -u`. Fix with the PC `photos` job (`tools/pc_jobs.json`). The PC writes `src/photo_files.json` with Windows line endings: run `sed -i 's/\r$//' src/photo_files.json` before merging.
