@@ -51,13 +51,21 @@ PARTS = [
      "Englynion Eiry Mynydd, y daroganau, Officium B. Mariae ac awdlau’r Llyfr Du"),
 ]
 LAST_PAGE = 382
+# Divisions II and III, the prose: (first page, id, English title, Welsh title), and the page ranges done so far
+PROSE_PARTS = [
+    (383, "prose-01", "The preface and the Triads of the Island of Britain", "Y rhagymadrodd a Thrioedd Ynys Prydain"),
+    (400, "prose-02", "The Triads of the third series, and their various readings", "Trioedd y drydedd gyfres, a’u hamrywiaethau"),
+    (415, "prose-03", "Bonedd y Saint: the descent of the saints of the Island of Britain", "Bonedd Saint Ynys Prydain"),
+]
+PROSE_PAGES = [(383, 431)]
 # the site's own pages about a part: (about, also)
 LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-02": ("person-taliesin.html", ["legend-taliesin.html"]),
          "poems-03": ("person-taliesin.html", ["event-armes-prydein.html", "event-taliesin-sings-for-urien.html"]),
          "poems-04": ("person-taliesin.html", []), "poems-05": ("person-llywarch-hen.html", []),
          "poems-06": ("person-myrddin.html", []), "poems-08": ("person-gwalchmai.html", []), "poems-09": ("person-cynddelw.html", []),
          "poems-10": ("person-owain-cyfeiliog.html", []), "poems-11": ("person-prydydd-y-moch.html", []),
-         "poems-15": ("person-gruffudd-ab-yr-ynad-coch.html", [])}
+         "poems-15": ("person-gruffudd-ab-yr-ynad-coch.html", []), "prose-01": ("triads.html", []),
+         "prose-02": ("text-third-triads.html", []), "prose-03": ("text-bonedd.html", [])}
 SMALL = {"a", "ac", "ab", "ap", "ai", "a’i", "am", "ar", "at", "i", "ir", "i’r", "o", "or", "o’r", "y", "yr", "yn", "yng", "ym",
          "ae", "a’u", "mab", "uab", "vab", "fab", "ferch", "verch", "and", "the", "of", "to", "on", "in", "with", "ei", "eu", "gan", "dros", "rhwng", "wrth"}
 
@@ -163,6 +171,45 @@ def blocks(pages, nums, lo, hi):
     return out
 
 
+def blocks_prose(pages, nums, ranges):
+    """Paragraphs of the prose: ('head', text, page) or ('prose', [lines], page); a line set in from its neighbours opens one."""
+    out, cur = [], None
+    for p in pages:
+        n = nums.get(p["leaf"])
+        if n is None or not any(a <= n <= b for a, b in ranges):
+            continue
+        lines = page_lines(p)
+        body = statistics.mode([round(l[2]) for l in lines]) if lines else 50
+        lines = [l for l in lines if l[2] >= body * 0.93 or is_caps(l[0])]   # notes are set smaller than the page's text
+        for c in (0, 1):
+            col = [l for l in lines if l[3] == c]
+            for k, (text, y, size, _, x) in enumerate(col):
+                if is_caps(text) and re.search(r"[A-Z]{4}", text) and len(text) < 70:
+                    if out and out[-1][0] == "head" and out[-1][2] == n and cur is None:
+                        a = out[-1][1]
+                        out[-1] = ("head", a[:-1] + text.lower() if a.endswith("-") else a + " " + text, n)
+                    else:
+                        out.append(("head", text, n))
+                    cur = None
+                    continue
+                if re.fullmatch(r"[ivxlcnrmIVXLCNRM]{1,6}[.,»:;]?", text):
+                    continue
+                here = min(m[4] for m in col[max(0, k - 3):k + 4])
+                if cur is None or x - here > 30:
+                    cur = ("prose", [], n)
+                    out.append(cur)
+                cur[1].append(text)
+    return out
+
+
+EN_FIX = {"Abaob. ": "", "fonns": "forms", "volnme": "volume", "Saiats axe": "Saints are", "TMs ": "This ", "Editobs": "Editors",
+          "volume/ the": "volume, the", "A rchaiology": "Archaiology", "conmdered": "considered", "centuiy": "century",
+          "Tysuio wi-ote": "Tysilio wrote", "difiSculty": "difficulty", "meagi-e": "meagre", "Arthui.": "Arthur.", "Llangai-van": "Llangarvan",
+          "histoiy": "history", "ciixnimstance": "circumstance", "dialect'of": "dialect of", "accoimt": "account", "contempoi-ary": "contemporary",
+          "intei-polations": "interpolations", "wovdd": "would", "observationTherefore": "observation. Therefore", "variety ( the": "variety of the"}
+ENGLISH = re.compile(r"\b(the|and|of|which|is|to|that|with|was)\b")
+
+
 def title_case(t):
     t = re.sub(r"\s+", " ", t).strip(" .,:;")
     words = t.lower().split(" ")
@@ -237,14 +284,15 @@ HEAD_WORDS = {"Mamvnad": "Marwnad", "Mabwnad": "Marwnad", "Maewnad": "Marwnad", 
               "Fva": "Fwa", "Ihopcyn": "i Hopcyn", "Iorwth": "Iorwerth", "Aewyrein": "Arwyrein", "Eirid": "Ririd",
               "Varwtiad": "Varwnad", "Varynat": "Varwnat", "Iton": "Idon", "Dduvv": "Dduw", "Dduv": "Dduw", "Gennilltn": "Gennillyn",
               "Grufful": "Gruffut", "Marunad": "Marwnad", "Ynglynion": "Englynion", "Ddull": "Dduw", "Ddu'w": "Dduw"}
-HEAD_FIX = {"Waht": None, "Der": None, "Xxru": None, "Viti": None, "Môu": None, "I Anrhyfeddodau Alexan-": "Anrhyfeddodau Alexander",
+HEAD_FIX = {"Drioedd Ynys Peydain": "Llyma Drioedd Ynys Prydain", "Llyma": None, "A Collection Historical Documents": "A Collection of Historical Documents",
+            "Amr Ywi Aeth Au Pr Trioedd Blaenorol": "Amrywiaethau i’r Trioedd Blaenorol", "Waht": None, "Der": None, "Xxru": None, "Viti": None, "Môu": None, "I Anrhyfeddodau Alexan-": "Anrhyfeddodau Alexander",
             "Khas Wjutuxok Dschrkxt Gwarchan Maelderw": "Gwarchan Maelderw", "Breud D Gwalchmai": "Breuddwyd Gwalchmai",
             "Canu y y Vein Kyueilyawc": "Canu y Ywein Kyueilyawc", "Ail Vyrein": "Arwyrein", "Aw Dyl": "Awdyl",
             "Awdl Farwnad Lorw Erth fab Owain": "Awdl Farwnad Iorwerth fab Owain", "Marwnad Oron Yy Fychan a Foddoüd": "Marwnad Oronwy Fychan a Foddodd",
             "G. M. D. i Wenh ar o Fon. Marwnad. o L. E. D": "G. M. D. i Wenhwyfar o Fon. Marwnad. o L. E. D",
             "Madawg D Gratg ir Un Gwr. o L. E. D": "Madawg Dwygraig i’r Un Gwr. o L. E. D", "Dr Ndawd": "Drindawd",
             "O Saith W:eddi y Pader": "O Saith Weddi y Pader", "Attodia.d": "Attodiad", "Gwalch Iai ai Cant i Owain Gwyned": "Gwalchmai ai Cant i Owain Gwyned", "Marwnad y Tri Meib Gruffut uab Ll Velyn": "Marwnad y Tri Meib Gruffut uab Llywelyn"}
-PARA_FIX = {"Lltwakch Hen t ddau hyn.": "Llywarch Hen y ddau hyn.", "Ctitdelw Bbydtd ai Cant.": "Cyndelw Brydydd ai Cant.",
+PARA_FIX = {"Division n.— PROSE.": "Division II. Prose.", "Lltwakch Hen t ddau hyn.": "Llywarch Hen y ddau hyn.", "Ctitdelw Bbydtd ai Cant.": "Cyndelw Brydydd ai Cant.",
             "Ctkdslw ax cakt.": "Cyndelw ai Cant.", "Cnrdklw Ai Cant.": "Cyndelw ai Cant.", "Ktsdelw Bbtdtt ai Caht.": "Kyndelw Brydyt ai Cant.",
             "Ktkdelw ae Ca:;t.": "Kyndelw ae Cant.", "A Gant Kyndelw t Htwel vab yeuaf.": "A Gant Kyndelw y Hywel vab Ieuaf.",
             "Fktdtt t Moch aje Cast.": "Prydyt y Moch ae Cant.", "A Gant Peydtd t Moch t Euffut ab Howel": "A Gant Prydyd y Moch y Ruffut ab Howel",
@@ -282,18 +330,19 @@ def fix_head(t):
 
 def build(pages):
     nums = page_numbers(pages)
-    bl = blocks(pages, nums, 1, LAST_PAGE)
+    bl = blocks(pages, nums, 1, LAST_PAGE) + blocks_prose(pages, nums, PROSE_PAGES)
+    PARTS_ALL = PARTS + PROSE_PARTS
     toks = []
     for kind, val, n in bl:
-        for s in (val if kind == "verse" else [val]):
+        for s in (val if kind in ("verse", "prose") else [val]):
             toks += [T.sure(w) for w in re.findall(r"[^\W\d_]+", strip_marks(s))]
     M = T.Mender(toks, T.lexicon())
-    starts = [p[0] for p in PARTS]
+    starts = [p[0] for p in PARTS_ALL]
     chapters = [dict(id=p[1], en=p[2], cy=p[3], **({"about": LINKS[p[1]][0], "also": LINKS[p[1]][1]} if p[1] in LINKS else {}), welsh=[])
-                for p in PARTS]
+                for p in PARTS_ALL]
     k = 0
     for kind, val, n in bl:
-        if kind == "head" and k + 1 < len(PARTS) and n >= starts[k + 1]:
+        if kind == "head" and k + 1 < len(PARTS_ALL) and n >= starts[k + 1]:
             k += 1
         ch = chapters[k]
         if kind == "head":
@@ -305,6 +354,20 @@ def build(pages):
             t = PARA_FIX.get(t, t)
             if t:
                 ch["welsh"].append(re.sub(*IORW, " ".join(HEAD_WORDS.get(w, w) for w in t.split(" "))))
+        elif kind == "prose":
+            text = " ".join(strip_marks(x) for x in val)
+            text = re.sub(r"(\w)- (\w)", r"\1\2", text)
+            if len(ENGLISH.findall(text)) >= 3:
+                for a, b in EN_FIX.items():
+                    text = text.replace(a, b)
+            else:
+                text = mend_line(text, M)
+            text = PARA_FIX.get(text, text)
+            if not text:
+                continue
+            text = re.sub(*IORW, text)
+            if re.search(r"[A-Za-z]{2}", text):
+                ch["welsh"].append(text)
         else:
             ls = [mend_line(strip_marks(s), M) for s in val]
             ls = [s for s in ls if re.search(r"[A-Za-z]{2}", s)]
@@ -321,10 +384,10 @@ def main(argv):
     pages = load(argv[1])
     if "--heads" in argv:
         nums = page_numbers(pages)
-        bl = blocks(pages, nums, 1, LAST_PAGE)
+        bl = blocks_prose(pages, nums, PROSE_PAGES)
         words = {}
         for kind, val, n in bl:
-            words[n] = words.get(n, 0) + len(" ".join(val if kind == "verse" else [val]).split())
+            words[n] = words.get(n, 0) + len(" ".join(val if kind in ("verse", "prose") else [val]).split())
             if kind == "head":
                 print(n, val)
         print("words", sum(words.values()))
