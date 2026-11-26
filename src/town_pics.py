@@ -81,6 +81,7 @@ PICS = {
     "town-hay-on-wye": 'c:Hay-on-Wye Clock Tower (2).jpg',
     "town-crickhowell": 'c:Main A-road junction in the town centre - geograph.org.uk - 1395444.jpg',
     "town-llanwrtyd-wells": 'c:Llanwrtyd Wells.jpg',
+    "town-llangammarch-wells": 'p:john-penry',
     "town-llanrhaeadr-ym-mochnant": 'c:Village of Llanrhaeadr ym Mochnant - geograph.org.uk - 193294.jpg',
     "town-knighton": 'c:Knighton - Broad Street - geograph.org.uk - 876640.jpg',
     "town-presteigne": 'c:Presteigne.jpg',
