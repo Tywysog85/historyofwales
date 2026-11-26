@@ -143,19 +143,51 @@ def _split_quotes(s, quote):
     return out, quote
 
 
-def fix_html(html, page="", skip_ranges=()):
+# "Welsh" for Google (Ifan, 26 Nov 2026): Cymraeg and the Cymry stay in the text, but the first mention of each in a
+# page's own paragraphs says what they are in the word English searchers type: "Cymraeg (Welsh)", "the Cymry (the Welsh)".
+FIRST_LANG = re.compile(r"\bCymraeg\b(?![-‑\w’']|\s*\()")
+FIRST_PEOPLE = re.compile(r"\b([Tt])he Cymry\b(?![-‑\w’']|\s*\()")
+FIRSTS = {"lang": 0, "people": 0}
+
+
+def fix_html(html, page="", skip_ranges=(), first=False):
     parts, stack, pos, quote = [], [], 0, 0
+    need = {"lang": first, "people": first}
+
+    def firsts(t):
+        """The first "Cymraeg" and "the Cymry" in the page's own paragraphs (inside <main>, in a <p>) get "(Welsh)"."""
+        if not (need["lang"] or need["people"]) or not stack or stack[-1][0] not in ("p", "a", "strong", "b", "span") \
+                or not any(n == "p" for n, _ in stack) or not any(n == "main" for n, _ in stack):
+            return t
+        if need["lang"] and "Cymraeg" in t:
+            if re.search(r"\bWelsh (?:language|speakers?)\b|\(Welsh\)", t):
+                need["lang"] = False
+            else:
+                t, n = FIRST_LANG.subn("Cymraeg (Welsh)", t, count=1)
+                if n:
+                    need["lang"] = False
+                    FIRSTS["lang"] += 1
+        if need["people"] and "Cymry" in t:
+            t, n = FIRST_PEOPLE.subn(lambda m: m.group(1) + "he Cymry (the Welsh)", t, count=1)
+            if n:
+                need["people"] = False
+                FIRSTS["people"] += 1
+        return t
 
     def text(a, b):
         nonlocal quote
         s = html[a:b]
+        if first and not any(x <= a < y for x, y in skip_ranges) and not any(sk for _, sk in stack) and "Welsh" not in s and "Cymr" in s:
+            pieces, quote = _split_quotes(s, quote)
+            parts.append("".join(firsts(p) if ok else p for p, ok in pieces))
+            return
         if any(x <= a < y for x, y in skip_ranges) or any(sk for _, sk in stack) or "Welsh" not in s and "‘" not in s and "“" not in s and "’" not in s and "”" not in s:
             if not any(sk for _, sk in stack) and not any(x <= a < y for x, y in skip_ranges):
                 _, quote = _split_quotes(s, quote)
             parts.append(s)
             return
         pieces, quote = _split_quotes(s, quote)
-        parts.append("".join(fix_text(p, page) if ok else p for p, ok in pieces))
+        parts.append("".join(firsts(fix_text(p, page)) if ok else p for p, ok in pieces))
 
     for m in TAG.finditer(html):
         if m.start() > pos:
@@ -184,17 +216,39 @@ HEADBITS = re.compile(r'(<title>)(.*?)(</title>)|(<meta (?:name="description"|pr
 
 def fix_page(name, html):
     """The rule on one English page (name before the routes move it; cy/ pages are left alone)."""
-    if name.startswith("cy/") or not name.endswith(".html") or "Welsh" not in html:
+    if name.startswith("cy/") or not name.endswith(".html") or ("Welsh" not in html and "Cymr" not in html):
         return html
     b = html.find("<body")
     head, body = (html[:b], html[b:]) if b >= 0 else ("", html)
-    head = HEADBITS.sub(lambda m: (m.group(1) + fix_text(m.group(2), name) + m.group(3)) if m.group(1) else (m.group(4) + fix_text(m.group(5), name) + m.group(6)), head)
+    head = HEADBITS.sub(lambda m: (m.group(1) + head_text(m.group(2), 66) + m.group(3)) if m.group(1) else (m.group(4) + head_text(m.group(5), 66 if "title" in m.group(4) else 160) + m.group(6)), head)
     skip = []
     if name.startswith("library-"):   # an old book: its own words (from the end of the page head to the editor's notes) stay as printed
         s, e = body.find("</header>"), body.find('class="lib-ed-h"')
         if s >= 0:
             skip.append((s, e if e > s else len(body)))
-    return head + fix_html(body, name, skip)
+    return head + fix_html(body, name, skip, first=True)
+
+
+HEAD_FIXED = {}
+
+
+def head_text(t, limit):
+    """Search titles and descriptions keep the word "Welsh", which is what English searchers type (Ifan, 26 Nov 2026):
+    they are not changed to Cymraeg / the Cymry, and one written with Cymraeg or the Cymry and no "Welsh" gets it added."""
+    if "Welsh" in t or "Cymr" not in t:
+        return t
+    new = FIRST_LANG.sub("Cymraeg (Welsh)", t, count=1)
+    if new == t:
+        new = FIRST_PEOPLE.sub(lambda m: m.group(1) + "he Cymry (the Welsh)", t, count=1)
+    if new != t and len(new) > limit and limit < 100 and new.endswith(" · History of Wales"):
+        new = new[: -len(" · History of Wales")]
+    if new != t and len(new) > limit and limit >= 100:   # a description: whole sentences, as src/seo.py tidies them
+        import seo
+        new = seo.tidy_desc(new, limit)
+    if new != t and len(new) <= limit + 1:
+        HEAD_FIXED[t] = new
+        return new
+    return t
 
 
 DATA_FILES = {"data.js", "data-home.js", "search.json", "whatsnew.json", "onthisday.json", "weekly.js", "play.js", "placenames.js", "welsh.js"}
@@ -218,7 +272,8 @@ def report():
     if not total:
         return ""
     top = ", ".join(f"{k} {v}" for k, v in sorted(COUNT.items(), key=lambda kv: -kv[1])[:8])
-    lines = [f"Cymraeg / Cymry rule (src/cymraeg_rule.py): {total} changes on English pages ({top})."]
+    lines = [f"Cymraeg / Cymry rule (src/cymraeg_rule.py): {total} changes on English pages ({top}).",
+             f"  'Welsh' for Google: first mention in the text on {FIRSTS['lang']} page(s) 'Cymraeg (Welsh)', on {FIRSTS['people']} 'the Cymry (the Welsh)'; {len(HEAD_FIXED)} search title(s)/description(s) given 'Welsh'."]
     if LEFT:
         lines.append(f"  Still says 'Welsh' for the language on {len(LEFT)} page(s), please reword: " + "; ".join(f"{p}: …{v[0]}…" for p, v in list(LEFT.items())[:5]))
     if COMPOUNDS:
