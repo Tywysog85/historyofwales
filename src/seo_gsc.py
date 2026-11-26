@@ -919,12 +919,14 @@ T9 = {
     "person-anarawd.html": "Anarawd ap Rhodri: King of Gwynedd Who Avenged Rhodri Mawr",
     "event-neanderthals-at-pontnewydd.html": "Pontnewydd Cave: The Neanderthals, the First People in Wales",
     "era-roman.html": "Roman Wales: Silures, Ordovices, Caerleon and Segontium",
+    "person-aneurin-bevan.html": "Aneurin Bevan: The Tredegar Miner Who Founded the NHS",
 }
 D9 = {
     "person-max-boyce.html": "From Glynneath’s pits to a No. 1 album: Max Boyce, Hymns and Arias, Llanelli’s 9–3 and the Grand Slams of 1971–78, told in full.",
     "person-anarawd.html": "Eldest son of Rhodri Mawr, he beat the Mercians by the Conwy in AD 881 (Dial Rhodri) and held Anglesey against the Viking settlers.",
     "event-neanderthals-at-pontnewydd.html": "Neanderthal teeth and a child’s jaw, about 230,000 years old, from a cave above the Elwy: the oldest human remains found in Wales.",
     "era-roman.html": "How the Silures and Ordovices fought Rome for thirty years, and the Caerwent stone set up by the Silures’ own council about AD 220.",
+    "person-aneurin-bevan.html": "Nye Bevan, collier from Tredegar, opened the NHS on 5 July 1948: his march on the workhouse, In Place of Fear and the stones on Waun-y-Pound.",
 }
 T.update(T9); D.update(D9)
 

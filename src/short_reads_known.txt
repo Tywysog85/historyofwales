@@ -500,7 +500,6 @@ people/amr
 people/amwn-ddu
 people/amy-dillwyn
 people/aneirin
-people/aneurin-bevan
 people/annie-hughes-griffiths
 people/anthony-hopkins
 people/arawn
