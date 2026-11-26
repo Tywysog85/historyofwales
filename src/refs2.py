@@ -911,3 +911,55 @@ SHELF_EXTRA["lit"] += [
      "Iolo’s own hymns for the Unitarians of Glamorgan, a book of faith and freedom. No scan is online yet; the National Library of Wales holds copies.",
      "Emynau Iolo ei hun i Undodiaid Morgannwg, llyfr ffydd a rhyddid. Nid oes sgan ar-lein eto; mae copïau gan Lyfrgell Genedlaethol Cymru."),
 ]
+
+# ---------- main books of Welsh history that the shelf did not have yet (Ifan, 26 Nov 2026) ----------
+SHELF_EXTRA["start"] += [
+    (B, "Jon Gower", "The Story of Wales", "BBC Books, 2012",
+     "The whole story of Wales, from the first people to the Senedd, written with the BBC television series.",
+     "Stori gyfan Cymru, o’r bobl gyntaf i’r Senedd, wedi’i hysgrifennu gyda chyfres deledu’r BBC."),
+    (B, "A. H. Williams", "An Introduction to the History of Wales", "University of Wales Press, 1941 and 1948",
+     "Two volumes on Wales from the earliest times to the age of the princes, long the first book for students of Welsh history.",
+     "Dwy gyfrol ar Gymru o’r cychwyn cyntaf i oes y tywysogion, am amser hir y llyfr cyntaf i fyfyrwyr hanes Cymru."),
+    (B, "Owen M. Edwards", "A Short History of Wales", "T. Fisher Unwin, 1906",
+     "O. M. Edwards’s short history of his country for young readers, told with love from the Britons onwards.",
+     "Hanes byr O. M. Edwards o’i wlad i ddarllenwyr ifanc, wedi’i adrodd gyda chariad o’r Brythoniaid ymlaen.",
+     "https://www.gutenberg.org/ebooks/3260"),
+    (B, "John Davies", "The Making of Wales", "Alan Sutton and Cadw, 1996",
+     "How the land of Wales was shaped by the people who lived on it, from the first farms to the towns of today, with many pictures.",
+     "Sut y lluniwyd tir Cymru gan y bobl a fu’n byw arno, o’r ffermydd cyntaf i drefi heddiw, gyda llawer o luniau."),
+]
+SHELF_EXTRA["kings"] += [
+    (B, "Caleb Howells", "The Trojan Kings of Britain: Myth or History?", "Amberley, 2024",
+     "Brutus and the Trojan kings of Britain weighed against chronology, archaeology, language and genetics, and found to rest on real history.",
+     "Brutus a brenhinoedd Troea ym Mhrydain wedi’u pwyso yn erbyn amseryddiaeth, archaeoleg, iaith a geneteg, a’u cael yn seiliedig ar hanes go iawn."),
+    (B, "Owen Rhoscomyl", "Flame-Bearers of Welsh History", "Welsh Educational Publishing Company, Merthyr Tydfil, 1905",
+     "The story of the sons of Cunedda and the heroes of Wales, written for the schools of Wales with prefaces by John Rhŷs and Kuno Meyer.",
+     "Hanes meibion Cunedda ac arwyr Cymru, wedi’i ysgrifennu i ysgolion Cymru gyda rhagymadroddion gan John Rhŷs a Kuno Meyer.",
+     "https://openlibrary.org/works/OL1795016W"),
+]
+SHELF_EXTRA["princes"] += [
+    (B, "T. Jones Pierce", "Medieval Welsh Society", "edited by J. Beverley Smith, University of Wales Press, 1972",
+     "Essays on the land, law and people of Wales under the princes and after, by the master of Welsh medieval society.",
+     "Ysgrifau ar dir, cyfraith a phobl Cymru dan y tywysogion ac wedyn, gan feistr cymdeithas Cymru’r Oesoedd Canol."),
+]
+SHELF_EXTRA["tudor"] += [
+    (B, "Glanmor Williams", "Wales and the Reformation", "University of Wales Press, 1997",
+     "How the Reformation came to Wales and how it gave the Cymry the Bible in their own tongue.",
+     "Sut y daeth y Diwygiad Protestannaidd i Gymru a sut y rhoddodd y Beibl i’r Cymry yn eu hiaith eu hunain."),
+    (B, "A. H. Dodd", "Studies in Stuart Wales", "University of Wales Press, 1952",
+     "Wales in the seventeenth century: its gentry, its trade, its part in the Civil War and its first Puritans.",
+     "Cymru yn yr ail ganrif ar bymtheg: ei bonedd, ei masnach, ei rhan yn y Rhyfel Cartref a’i Phiwritaniaid cyntaf."),
+    (B, "R. T. Jenkins", "Hanes Cymru yn y Ddeunawfed Ganrif", "Gwasg Prifysgol Cymru, 1928",
+     "The classic history of Wales in the eighteenth century, in Cymraeg: the schools, the Methodists and the scholars of the age.",
+     "Clasur o hanes Cymru yn y ddeunawfed ganrif: yr ysgolion, y Methodistiaid ac ysgolheigion yr oes."),
+]
+SHELF_EXTRA["lit"] += [
+    (B, "Emyr Humphreys", "The Taliesin Tradition", "Black Raven Press, 1983",
+     "The novelist’s account of how the poets of Wales kept the nation alive, from Taliesin to the twentieth century.",
+     "Hanes y nofelydd am sut y cadwodd beirdd Cymru’r genedl yn fyw, o Daliesin i’r ugeinfed ganrif."),
+]
+SHELF_EXTRA["britons"] += [
+    (B, "Robert Shaw", "Traces of Troinovantum", "Cymroglyphics shop",
+     "London before Rome, the Troinovantum of the old British histories, traced in its fords, stones and river.",
+     "Llundain cyn Rhufain, Troinofantwm yr hen hanesion Brythonig, wedi’i holrhain yn ei rhydau, ei cherrig a’i hafon."),
+]
