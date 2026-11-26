@@ -157,3 +157,6 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - The home page is never made a ten-minute read (Ifan, 26 Nov 2026).
 ### Long reads (story pages) to ten minutes (26 Nov 2026)
 `five.adds()` has no "story" kind, so a long read (story-*.html) is lengthened in its own module (`src/tryweryn.py`, `src/mac.py`): insert the new paragraphs into `pEn` and `pCy` at the same index (the two lists run in step), new sources in a `five_ten_*` file with `ADD = {}`. Set the story's hand-written `mins=` to the real count (words ÷ 220). Measure with `short_reads.words()` on the built page. DWB and Daily Post pages can be fetched from the cloud with curl; Commons cannot, so pictures must be gallery ids already in `gallery_photos.py`.
+
+### Check one page's read time fast (26 Nov 2026)
+After a build, `python3 -c "import sys;sys.path.insert(0,'src');import short_reads as s;print(s.words(open('_site/en/long-reads/epynt.html').read()))"` gives the counted words (÷220 = minutes; 2,200 = 10 min). Long-read Google titles go in `src/seo_gsc.py` T/TC as `"story-<id>.html"`; keep under about 60 characters or Google cuts them.
