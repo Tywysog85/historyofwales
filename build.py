@@ -6820,6 +6820,12 @@ def main():
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
+    # the number of pages on the site, in the home page's row of figures (Ifan, 26 Nov 2026): every page a reader can open, English and Cymraeg
+    n_pages = sum(1 for n, t in pages.items() if n.endswith(".html") and isinstance(t, str) and n not in ("404.html", "cy/404.html") and "<main" in t and 'name="robots" content="noindex' not in t)   # "<main": not the Google and Yandex check files
+    for n in ("index.html", "cy/index.html"):
+        if n in pages:
+            pages[n] = pages[n].replace("__NPAGES_FMT__", f"{n_pages:,}").replace("__NPAGES__", str(n_pages))
+    print(f"Pages on the site: {n_pages:,}")
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)

@@ -110,7 +110,7 @@ button { font: inherit; color: inherit }
 :where(p:has(> .btn ~ .btn)) { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem }
 .btn:hover { background: var(--dragon-deep); border-color: var(--dragon-deep); color: #fff }
 .ticker { position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid rgba(236,233,225,.12); background: rgba(14,17,24,.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px) }
-.ticker .wrap { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1rem; padding-block: 1rem }
+.ticker .wrap { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 1rem; padding-block: 1rem }
 .ticker b { display: block; font-family: var(--f-display); font-weight: 400; font-size: clamp(1.5rem, 3.6vw, 2.4rem); line-height: 1; font-variant-numeric: tabular-nums }
 .ticker span { font-family: var(--f-mono); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
 @media (max-width: 640px) { .ticker { position: relative } .ticker .wrap { grid-template-columns: repeat(2, minmax(0,1fr)) } .hero .wrap { padding-bottom: 7rem } }
@@ -353,6 +353,8 @@ __NAV__
       <div><b data-count="1400" data-suffix="+">1,400+</b> <span data-cy="o flynyddoedd o farddoniaeth">years of Welsh poetry</span></div>
       <div><b data-count="__NCASTLES__">__NCASTLES_FMT__</b> <span data-cy="o safleoedd cestyll yng Nghymru">castle sites in Wales</span></div>
       <div><b data-count="538300">538,300</b> <span data-cy="o siaradwyr Cymraeg (2021)">Welsh speakers (2021)</span></div>
+      <!-- the number of pages on the site, counted by build.py each time it builds (Ifan, 26 Nov 2026) -->
+      <div class="t-pages"><b data-count="__NPAGES__">__NPAGES_FMT__</b> <span data-cy="o dudalennau yn Gymraeg ac yn Saesneg">pages in English and Cymraeg</span></div>
     </div>
   </div>
 </header>

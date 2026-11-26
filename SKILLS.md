@@ -192,3 +192,6 @@ Four places: a `T(...)` line in `src/ref_towns.py` (with geo), a short `LONG["to
 ### Old books as sources (26 Nov 2026)
 archive.org gives the plain text of public-domain books: `https://archive.org/download/<id>/<id>_djvu.txt`. Grep it for the facts and quotes you need, cite the book's archive.org page, and quote old spelling exactly as printed.
 - Myvyrian chunk 2 (26 Nov): Brut G. ab Arthur, pp. 476–554, 7 parts. A prose part with no titles begins by page (`brut-*` ids); long paragraphs parted with make_tysilio's `split_long`. The notes on the Bruts (pp. 555–601) are all small type and are left out.
+
+### A number counted at build time on the home page (26 Nov 2026)
+The home page's page count (`__NPAGES__`/`__NPAGES_FMT__` in `src/head.html`) is filled in `build.py` straight after `WP.split`, when both languages exist: every `.html` page with `<main`, not 404, not noindex (the Google/Yandex check files are static copies, never counted). The build prints "Pages on the site: N". To check the split by hand, count `_site` html files under `cy/` and outside it. Home layout for the computer view on phones (641–1099 px) lives at the end of `src/v6.css`; measure with Playwright at 980x1650 (Ifan's phone in desktop view) as well as 1920x1080.
