@@ -156,6 +156,11 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 - Measure with `short_reads.words()` after one build; commit the trimmed `short_reads_known.txt` (on a merge conflict take main's copy, rebuild).
 - About 1M tokens (~2% of Ifan's weekly usage) per 45-page batch.
 
+### Lloyd's History of Wales as a full text, and order of ten-minute files (26 Nov 2026)
+- The cloud can fetch Lloyd vol. II whole: `curl -sL -o lloyd2.txt https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt` (scratch folder). `grep -n "^6[0-9][0-9]  HISTORY"` gives page lines; read only those pages. Cite with a page range and a note in Lloyd's own words.
+- `five_ten_*.py` files load in name order and each adds after the last: name a later top-up so it sorts after the earlier one (`five_ten_e…` after `five_ten_d…`), or insert paragraphs into the earlier file before its closing line.
+- Cymraeg runs about 7% fewer words than the English: aim the Welsh at 2,250+ so the `/cy/` page passes 10 minutes too.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
