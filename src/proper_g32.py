@@ -55,8 +55,8 @@ CITES["g32-penderyn"] = dict(short=("Penderyn Distillery", "Distyllfa Penderyn")
 
 CITES["g32-cha-barrage"] = dict(short=("Cardiff Harbour Authority", "Awdurdod Harbwr Caerdydd"), t="Barrage story",
     by=("Cardiff Harbour Authority", "Awdurdod Harbwr Caerdydd"),
-    note=("The Cardiff Bay Barrage, 1.1 km long from Cardiff docks to Penarth, was begun in 1994 and completed in 1999 at a cost of £220 million, and impounded the Bay; its five sluice gates close when the estuary is higher than the Bay, to keep seawater out of the freshwater lake; its fish pass lets salmon and sea trout return to the Taff and the Ely.",
-          "Dechreuwyd Morglawdd Bae Caerdydd, 1.1 km o hyd o ddociau Caerdydd i Benarth, yn 1994 a’i gwblhau yn 1999 am £220 miliwn, a chronnodd y Bae; mae ei bum llifddor yn cau pan fo’r aber yn uwch na’r Bae, i gadw dŵr y môr allan o’r llyn dŵr croyw; mae ei ysgol bysgod yn gadael i eogiaid a sewin ddychwelyd i Daf ac Elái."),
+    note=("The Cardiff Bay Barrage, 0.7 miles long from Cardiff docks to Penarth, was begun in 1994 and completed in 1999 at a cost of £220 million, and impounded the Bay; its five sluice gates close when the estuary is higher than the Bay, to keep seawater out of the freshwater lake; its fish pass lets salmon and sea trout return to the Taff and the Ely.",
+          "Dechreuwyd Morglawdd Bae Caerdydd, 0.7 milltir o hyd o ddociau Caerdydd i Benarth, yn 1994 a’i gwblhau yn 1999 am £220 miliwn, a chronnodd y Bae; mae ei bum llifddor yn cau pan fo’r aber yn uwch na’r Bae, i gadw dŵr y môr allan o’r llyn dŵr croyw; mae ei ysgol bysgod yn gadael i eogiaid a sewin ddychwelyd i Daf ac Elái."),
     url="https://www.cardiffharbour.com/barrage-story/", lang="en")
 
 CITES["g32-railways-1921"] = dict(short=("Railways Act 1921", "Deddf y Rheilffyrdd 1921"), t="Railways Act 1921, First Schedule",

@@ -81,12 +81,12 @@ CITES["lp-vallecrucis-cy"] = src("Wicipedia", "Wicipedia", "Abaty Glyn y Groes",
                           url="https://cy.wikipedia.org/wiki/Abaty_Glyn_y_Groes", lang="cy")
 CITES["lp-vallecrucis-coflein"] = src("Coflein", "Coflein", "Valle Crucis Abbey",
                           "Royal Commission on the Ancient and Historical Monuments of Wales", "Comisiwn Brenhinol Henebion Cymru",
-                          "Coflein record (NPRN 95205): the great Cistercian abbey of Glyn y Groes, founded in 1201 by Madog ap Gruffudd Maelor, prince of Powys Fadog, 2 km north of Llangollen; there was a fire in 1236, and an inscription high above the west window records that this part was finished by Abbot Adda (1330–44); in the second half of the 15th century Glyn y Groes became famous for its scholarship, its patronage of the poets and its collection of Welsh literary manuscripts; excavations began in the 1850s, and the site is now in Cadw’s care.",
-                          "Cofnod Coflein (NPRN 95205): sefydlwyd abaty Sistersaidd helaeth Glyn y Groes yn 1201 gan Fadog ap Gruffudd Maelor, tywysog Powys Fadog, 2 km i’r gogledd o Langollen; bu tân yn yr abaty yn 1236, ac mae arysgrif yn uchel uwchben y ffenestr orllewinol yn nodi i’r rhan hon gael ei chwblhau gan yr Abad Adda (1330–44); yn ystod ail hanner y bymthegfed ganrif daeth Glyn y Groes i fri ar sail ei hysgolheictod, ei nawdd i’r beirdd a’i chasgliad o lawysgrifau llenyddol Cymraeg; dechreuwyd cloddio yn y 1850au, ac mae’r safle yng ngofal Cadw yn awr.",
+                          "Coflein record (NPRN 95205): the great Cistercian abbey of Glyn y Groes, founded in 1201 by Madog ap Gruffudd Maelor, prince of Powys Fadog, 1 mile north of Llangollen; there was a fire in 1236, and an inscription high above the west window records that this part was finished by Abbot Adda (1330–44); in the second half of the 15th century Glyn y Groes became famous for its scholarship, its patronage of the poets and its collection of Welsh literary manuscripts; excavations began in the 1850s, and the site is now in Cadw’s care.",
+                          "Cofnod Coflein (NPRN 95205): sefydlwyd abaty Sistersaidd helaeth Glyn y Groes yn 1201 gan Fadog ap Gruffudd Maelor, tywysog Powys Fadog, 1 filltir i’r gogledd o Langollen; bu tân yn yr abaty yn 1236, ac mae arysgrif yn uchel uwchben y ffenestr orllewinol yn nodi i’r rhan hon gael ei chwblhau gan yr Abad Adda (1330–44); yn ystod ail hanner y bymthegfed ganrif daeth Glyn y Groes i fri ar sail ei hysgolheictod, ei nawdd i’r beirdd a’i chasgliad o lawysgrifau llenyddol Cymraeg; dechreuwyd cloddio yn y 1850au, ac mae’r safle yng ngofal Cadw yn awr.",
                           url="https://coflein.gov.uk/en/site/95205")
 LONG["vallecrucis"] = dict(
     en=[
-        "Abaty Glyn y Groes, Valle Crucis, lies in a valley 2 km north of Llangollen. Founded in 1201 by Madog ap Gruffudd Maelor, Prince of Powys Fadog, it became famous in the 15th century for its learning, its welcome to the poets and its library of Welsh manuscripts.[[cite:lp-vallecrucis-coflein,g70-cadw-lb-vallecrucis]]",
+        "Abaty Glyn y Groes, Valle Crucis, lies in a valley 1 mile north of Llangollen. Founded in 1201 by Madog ap Gruffudd Maelor, Prince of Powys Fadog, it became famous in the 15th century for its learning, its welcome to the poets and its library of Welsh manuscripts.[[cite:lp-vallecrucis-coflein,g70-cadw-lb-vallecrucis]]",
         "|| Founded | 1201, by Madog ap Gruffudd Maelor[[cite:lp-vallecrucis-coflein,g50-lloyd2-madoggm]]",
         "|| Name | The Valley of the Cross, after the Pillar of Eliseg[[cite:g50-lloyd2-madoggm,g70-cadw-vallecrucis]]",
         "|| Monks | Cistercians, the white monks[[cite:g70-cadw-vallecrucis]]",
@@ -102,7 +102,7 @@ LONG["vallecrucis"] = dict(
         "Excavations began in the 1850s, and the abbey is now in Cadw’s care, a short way along the valley from the Pillar of Eliseg that gave it its name.[[cite:lp-vallecrucis-coflein,g70-cadw-vallecrucis]]",
     ],
     cy=[
-        "Gorwedd Abaty Glyn y Groes mewn cwm 2 km i’r gogledd o Langollen. Fe’i sefydlwyd yn 1201 gan Fadog ap Gruffudd Maelor, Tywysog Powys Fadog, a daeth i fri yn y 15fed ganrif am ei ddysg, ei groeso i’r beirdd a’i lyfrgell o lawysgrifau Cymraeg.[[cite:lp-vallecrucis-coflein,g70-cadw-lb-vallecrucis]]",
+        "Gorwedd Abaty Glyn y Groes mewn cwm 1 filltir i’r gogledd o Langollen. Fe’i sefydlwyd yn 1201 gan Fadog ap Gruffudd Maelor, Tywysog Powys Fadog, a daeth i fri yn y 15fed ganrif am ei ddysg, ei groeso i’r beirdd a’i lyfrgell o lawysgrifau Cymraeg.[[cite:lp-vallecrucis-coflein,g70-cadw-lb-vallecrucis]]",
         "|| Sefydlwyd | 1201, gan Fadog ap Gruffudd Maelor[[cite:lp-vallecrucis-coflein,g50-lloyd2-madoggm]]",
         "|| Enw | Glyn y Groes, ar ôl Colofn Eliseg[[cite:g50-lloyd2-madoggm,g70-cadw-vallecrucis]]",
         "|| Mynaich | Sistersiaid, y mynaich gwynion[[cite:g70-cadw-vallecrucis]]",

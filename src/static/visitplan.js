@@ -359,7 +359,7 @@
       b.disabled = false; b.innerHTML = label;
       var q = document.getElementById("vp-q");
       if (at.mine) {
-        var ll = "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2);   // to about a kilometre: enough for a day out, and kept on your device
+        var ll = "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2);   // to about half a mile: enough for a day out, and kept on your device
         q.value = T("My location", "Fy lleoliad"); q.dataset.at = ll;
         fromForm(); st.from = ll;
       } else {

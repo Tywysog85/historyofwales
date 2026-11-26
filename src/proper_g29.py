@@ -79,8 +79,8 @@ CITES["g29-lloyd-merfyn"] = dict(short=("J. E. Lloyd, History of Wales", "J. E. 
 # ---- Offa’s Dyke ----
 CITES["g29-bbc-coastpath"] = dict(short=("BBC News, 2012", "BBC News, 2012"), t="Wales Coast Path officially opens with events in Cardiff, Aberystwyth and Flint",
     by=("BBC News, May 2012", "BBC News, Mai 2012"),
-    note=("‘The world’s first coastal path to cover an entire country’ was opened in Wales; it runs 870 miles (1,400 km) from the mouth of the Dee in Flintshire to Chepstow, and links with the Offa’s Dyke Path to make a route of 1,030 miles (1,660 km) around the whole of Wales.",
-          "Agorwyd ‘llwybr arfordir cyntaf y byd i gwmpasu gwlad gyfan’ yng Nghymru; mae’n rhedeg 870 milltir (1,400 km) o aber Dyfrdwy yn Sir y Fflint hyd Gas-gwent, ac yn cysylltu â Llwybr Clawdd Offa i wneud llwybr o 1,030 milltir (1,660 km) o gwmpas Cymru gyfan."),
+    note=("‘The world’s first coastal path to cover an entire country’ was opened in Wales; it runs 870 miles from the mouth of the Dee in Flintshire to Chepstow, and links with the Offa’s Dyke Path to make a route of 1,030 miles around the whole of Wales.",
+          "Agorwyd ‘llwybr arfordir cyntaf y byd i gwmpasu gwlad gyfan’ yng Nghymru; mae’n rhedeg 870 milltir o aber Dyfrdwy yn Sir y Fflint hyd Gas-gwent, ac yn cysylltu â Llwybr Clawdd Offa i wneud llwybr o 1,030 milltir o gwmpas Cymru gyfan."),
     url="https://www.bbc.co.uk/news/uk-wales-17968524", lang="en")
 
 CITES["g29-walesonline-lonelyplanet"] = dict(short=("WalesOnline", "WalesOnline"), t="Wales’ coastline named ‘the greatest region on Earth in 2012’ by traveller’s bible Lonely Planet",

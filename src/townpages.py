@@ -105,7 +105,7 @@ def _named(text, names):
 
 
 def town_events(r):
-    """Timeline events that name the town, or whose place is in the town (2 km)."""
+    """Timeline events that name the town, or whose place is in the town (1 mile)."""
     names = _names(r)
     place_ids = {p["id"] for d, p in near_places(r, 2)}
     out = []
@@ -137,7 +137,7 @@ def town_people(r):
 
 
 def _dist(d):
-    return f"{d:.0f} km" if d >= 1.5 else bi("in the town", "yn y dref")
+    return _km(d) if d >= 1.5 else bi("in the town", "yn y dref")
 
 
 def bi(en, cy, *a, **k):
@@ -213,7 +213,7 @@ def town_page(r, i, rows):
     nxt = sorted([x for x in rows if x is not r], key=lambda x: km(r["lat"], r["lon"], x["lat"], x["lon"]))[:6]
     if nxt:
         main += section('<ul class="tn-list">' + "".join(
-            f'<li><a href="{href(x)}"><b>{bi(x["en"].replace(" (Pembrokeshire)", ""), x["cy"])}</b><small>{km(r["lat"], r["lon"], x["lat"], x["lon"]):.0f} km</small></a></li>'
+            f'<li><a href="{href(x)}"><b>{bi(x["en"].replace(" (Pembrokeshire)", ""), x["cy"])}</b><small>{_km(km(r["lat"], r["lon"], x["lat"], x["lon"]))}</small></a></li>'
             for x in nxt) + "</ul>", "Towns nearby", "Trefi gerllaw")
 
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="{href(r)}">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
@@ -265,7 +265,12 @@ def named_towns(text, n=4):
 
 
 def _km(d):
-    return f"{d:.0f} km" if d >= 1 else bi("under 1 km", "llai nag 1 km")
+    """A distance given in km, shown in miles (the site always uses miles)."""
+    m = d * 0.621371
+    if m < 1:
+        return bi("under a mile", "llai na milltir")
+    v = f"{m:.0f}"
+    return bi(f"{v} mile" if v == "1" else f"{v} miles", f"{v} filltir" if v in ("1", "2") else f"{v} milltir")
 
 
 def town_items(rows):

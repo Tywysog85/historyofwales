@@ -95,7 +95,7 @@ ADD["book:peniarth-28"] = dict(
 ADD["town:town-ruabon"] = dict(
     en=[
         "## Between Two Dykes",
-        "The story of Ruabon begins long before Wynnstay and the Football Association, with two great earthworks. The village grew up between the dykes of the old English kings, Offa’s Dyke about 600 metres to its west and Wat’s Dyke less than a kilometre to its east, and Samuel Lewis noted that near the village the two come within a quarter of a mile of each other.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
+        "The story of Ruabon begins long before Wynnstay and the Football Association, with two great earthworks. The village grew up between the dykes of the old English kings, Offa’s Dyke about 600 metres to its west and Wat’s Dyke less than a mile to its east, and Samuel Lewis noted that near the village the two come within a quarter of a mile of each other.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
         "Offa was king of Mercia from AD 757 to 796, one of the most powerful of the early English kings. J. E. Lloyd traced his dyke from Treuddyn by Adwy’r Clawdd, ‘the Gap in the Dyke’, past Ruabon and through Chirk Castle Park, and on to Knighton, whose Welsh name, Tref-y-clawdd, means the town on the dyke. In AD 796, the year Offa died, a battle was fought at Rhuddlan.[[cite:f5c-lloyd1-offa]]",
         "The dyke did not hold the Cymry back for ever. In Flintshire, Lloyd showed, the Cymry won back the land, and English names were made Welsh: Preston became Prestatyn, Westbury became Gwespyr and Bishopstree became Bistre.[[cite:f5c-lloyd1-offa]]",
         "## Wynnstay and Its Park",
@@ -112,7 +112,7 @@ ADD["town:town-ruabon"] = dict(
     ],
     cy=[
         "## Rhwng dau glawdd",
-        "Mae stori Rhiwabon yn dechrau ymhell cyn Wynnstay a’r Gymdeithas Bêl-droed, gyda dau glawdd mawr. Tyfodd y pentref rhwng cloddiau hen frenhinoedd Lloegr, Clawdd Offa tua 600 metr i’r gorllewin a Chlawdd Wat lai na chilometr i’r dwyrain, a nododd Samuel Lewis fod y ddau, ger y pentref, yn dod o fewn chwarter milltir i’w gilydd.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
+        "Mae stori Rhiwabon yn dechrau ymhell cyn Wynnstay a’r Gymdeithas Bêl-droed, gyda dau glawdd mawr. Tyfodd y pentref rhwng cloddiau hen frenhinoedd Lloegr, Clawdd Offa tua 600 metr i’r gorllewin a Chlawdd Wat lai na milltir i’r dwyrain, a nododd Samuel Lewis fod y ddau, ger y pentref, yn dod o fewn chwarter milltir i’w gilydd.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
         "Roedd Offa yn frenin Mersia o 757 hyd 796 OC, un o’r grymusaf o frenhinoedd cynnar Lloegr. Olrheiniodd J. E. Lloyd ei glawdd o Dreuddyn heibio i Adwy’r Clawdd, heibio i Riwabon a thrwy Barc Castell y Waun, ac ymlaen i Drefyclawdd, y dref ar y clawdd. Yn 796 OC, y flwyddyn y bu farw Offa, ymladdwyd brwydr yn Rhuddlan.[[cite:f5c-lloyd1-offa]]",
         "Ni ddaliodd y clawdd y Cymry yn ôl am byth. Yn sir y Fflint, dangosodd Lloyd, enillodd y Cymry’r tir yn ôl, a throwyd enwau Saesneg yn Gymraeg: aeth Preston yn Brestatyn, Westbury yn Wespyr a Bishopstree yn Fistre.[[cite:f5c-lloyd1-offa]]",
         "## Wynnstay a’i barc",
@@ -133,7 +133,7 @@ ADD["town:town-ruabon"] = dict(
 ADD["town:town-caerwent"] = dict(
     en=[
         "## Llanmelin, the Hillfort Above",
-        "Long before the council of the Silures set up its stone, their forebears lived on the hill above. Llanmelin Wood hillfort lies about 2 km north of Caerwent, and Cadw thinks it may well have been home to the people who moved down to the new town when it was founded about AD 75–80. The hillfort itself seems to have been left about AD 75.[[cite:g43-cadw-llanmelin,g40-guest-2022]]",
+        "Long before the council of the Silures set up its stone, their forebears lived on the hill above. Llanmelin Wood hillfort lies about 1 mile north of Caerwent, and Cadw thinks it may well have been home to the people who moved down to the new town when it was founded about AD 75–80. The hillfort itself seems to have been left about AD 75.[[cite:g43-cadw-llanmelin,g40-guest-2022]]",
         "Digging has shown how its people lived: in round houses of timber and mud, keeping cattle, sheep and pigs, using pottery, smelting copper and carving the antler of the red deer. Its earthworks are a main camp, an annexe of rectangular enclosures and an outpost 250 metres away in the wood. Digs in the 1930s and in 2012 showed that it was lived in during the second half of the first century, though, as Peter Guest points out, other hillforts in south Wales are much like it.[[cite:g43-cadw-llanmelin,g40-guest-2022]]",
         "## The God of the Silures",
         "In the town below, the Silures honoured their own gods beside those of Rome. In 1904 the excavators found, built into a later wall of a house at Caerwent, a sandstone statue base with the feet of a god, presumably Mars, and of a bird, probably a goose. Its inscription is to ‘the god Mars Lenus or Ocelus Vellaunus and to the Divinity of the Emperor’, the gift of Marcus Nonius Romanus, and it is dated 23 August AD 152. It is now in Newport Museum.[[cite:g40-rib-309-310]]",
@@ -148,7 +148,7 @@ ADD["town:town-caerwent"] = dict(
     ],
     cy=[
         "## Llanmelin, y fryngaer uwchben",
-        "Ymhell cyn i gyngor y Silwriaid godi ei garreg, roedd eu cyndeidiau’n byw ar y bryn uwchben. Mae bryngaer Coed Llanmelin tua 2 km i’r gogledd o Gaer-went, ac mae Cadw yn credu y gallai’n hawdd fod yn gartref i’r bobl a symudodd i lawr i’r dref newydd pan sefydlwyd hi tua 75–80 OC. Mae’n ymddangos i’r fryngaer ei hun gael ei gadael tua 75 OC.[[cite:g43-cadw-llanmelin,g40-guest-2022]]",
+        "Ymhell cyn i gyngor y Silwriaid godi ei garreg, roedd eu cyndeidiau’n byw ar y bryn uwchben. Mae bryngaer Coed Llanmelin tua 1 filltir i’r gogledd o Gaer-went, ac mae Cadw yn credu y gallai’n hawdd fod yn gartref i’r bobl a symudodd i lawr i’r dref newydd pan sefydlwyd hi tua 75–80 OC. Mae’n ymddangos i’r fryngaer ei hun gael ei gadael tua 75 OC.[[cite:g43-cadw-llanmelin,g40-guest-2022]]",
         "Mae cloddio wedi dangos sut y byddai ei phobl yn byw: mewn tai crwn o bren a llaid, yn cadw gwartheg, defaid a moch, yn defnyddio crochenwaith, yn mwyndoddi copr ac yn cerfio cyrn y carw coch. Ei gwrthgloddiau yw prif wersyll, atodiad o gaeau petryal a gwylfa 250 metr i ffwrdd yn y coed. Dangosodd cloddio yn y 1930au ac yn 2012 fod pobl yn byw yno yn ail hanner y ganrif gyntaf, er bod bryngaerau eraill yn ne Cymru yn debyg iawn iddi, fel y nododd Peter Guest.[[cite:g43-cadw-llanmelin,g40-guest-2022]]",
         "## Duw’r Silwriaid",
         "Yn y dref islaw, anrhydeddai’r Silwriaid eu duwiau eu hunain wrth ochr duwiau Rhufain. Yn 1904 cafodd y cloddwyr, wedi’i chodi i mewn i fur diweddarach mewn tŷ yng Nghaer-went, sylfaen cerflun o dywodfaen gyda thraed duw, Mawrth yn ôl pob tebyg, a thraed aderyn, gŵydd mae’n debyg. Mae’r arysgrif i’r duw Mawrth Lenus neu Ocelus Vellaunus ac i Dduwdod yr Ymerawdwr, rhodd Marcus Nonius Romanus, ac fe’i dyddiwyd 23 Awst 152 OC. Mae bellach yn Amgueddfa Casnewydd.[[cite:g40-rib-309-310]]",

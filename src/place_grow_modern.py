@@ -62,7 +62,7 @@ GROW["epynt"] = dict(en=[
     "## The range today",
     "The Sennybridge Training Area covers about 31,000 acres, the third largest military training area in the United Kingdom. Almost all the old buildings of the mountain have been destroyed, apart from the Drovers Arms.[[cite:g73-bbc-sennybridge,g18-nfu-epynt]]",
     "## Remembering Epynt",
-    "The Epynt Way, a 65-kilometre path, goes round the edge of the range, and its centre is at Disgwylfa, one of the old farmhouses. In 2020, eighty years on, Angharad Tomos wrote of the clearing, and the National Poet Ifor ap Glyn wrote a poem to remember Epynt.[[cite:ep-epyntway,g14-coflein-disgwylfa,ep-tomos,ep-lw-poem]]",
+    "The Epynt Way, a 40-mile path, goes round the edge of the range, and its centre is at Disgwylfa, one of the old farmhouses. In 2020, eighty years on, Angharad Tomos wrote of the clearing, and the National Poet Ifor ap Glyn wrote a poem to remember Epynt.[[cite:ep-epyntway,g14-coflein-disgwylfa,ep-tomos,ep-lw-poem]]",
 ], cy=[
     "## Ffordd y ceffylau",
     "Ystyr yr enw Epynt yw ‘ffordd y ceffylau’. Saif y mynydd rhwng Llanfair-ym-Muallt a Llanwrtyd i’r gogledd a Phontsenni ac Aberhonddu i’r de.[[cite:g14-nation-epynt]]",
@@ -75,7 +75,7 @@ GROW["epynt"] = dict(en=[
     "## Y maes tanio heddiw",
     "Mae Maes Hyfforddi Pontsenni yn cwmpasu tua 31,000 erw, y trydydd maes hyfforddi milwrol mwyaf yn y Deyrnas Unedig. Dinistriwyd bron pob un o hen adeiladau’r mynydd, ar wahân i’r Drovers Arms.[[cite:g73-bbc-sennybridge,g18-nfu-epynt]]",
     "## Cofio Epynt",
-    "Mae Ffordd Epynt, llwybr 65 cilometr, yn mynd o amgylch ymyl y maes, ac mae ei chanolfan yn Nisgwylfa, un o’r hen ffermdai. Yn 2020, bedwar ugain mlynedd yn ddiweddarach, ysgrifennodd Angharad Tomos am y clirio, ac ysgrifennodd y Bardd Cenedlaethol Ifor ap Glyn gerdd i gofio Epynt.[[cite:ep-epyntway,g14-coflein-disgwylfa,ep-tomos,ep-lw-poem]]",
+    "Mae Ffordd Epynt, llwybr 40 milltir, yn mynd o amgylch ymyl y maes, ac mae ei chanolfan yn Nisgwylfa, un o’r hen ffermdai. Yn 2020, bedwar ugain mlynedd yn ddiweddarach, ysgrifennodd Angharad Tomos am y clirio, ac ysgrifennodd y Bardd Cenedlaethol Ifor ap Glyn gerdd i gofio Epynt.[[cite:ep-epyntway,g14-coflein-disgwylfa,ep-tomos,ep-lw-poem]]",
 ])
 
 CITES["pg-llangollentown-wiki"] = wp("Llangollen", "Llangollen",

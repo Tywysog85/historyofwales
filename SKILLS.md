@@ -166,3 +166,7 @@ After a build, `python3 -c "import sys;sys.path.insert(0,'src');import short_rea
 
 ### Local history society pages as sources (26 Nov 2026)
 Village history societies often put their whole printed guide online (e.g. llangammarchhistory.co.uk, from *Llangammarch Wells Past and Present*, 2000): rich, first-hand memories, fetchable from the cloud with `curl -A "Mozilla/5.0"` and a `<p>`-stripping one-liner. Cite the chapter's author and the book. Check old cite URLs while there: a lapsed local domain can be taken over by spam (llangammarch.wales was); point the cite at a `web.archive.org/web/2024/<url>` copy.
+
+### Kilometres to miles across the whole site (26 Nov 2026)
+A script turned about 500 written-as-numbers distances into miles (km × 0.621371; under 10 miles to the nearest half, else whole), choosing "miles" or "milltir" by the words of the string around it ("1 filltir", "2 filltir"); "X km (Y miles)" kept Y only; km² went to square miles. About 180 written in words ("tua dau gilometr" → "tua milltir", "dri chilometr" → "ddwy filltir") went through a hand-made table that keeps the Cymraeg mutations.
+Distance buttons (History Near You in `app.js`, castle map, town pages `_km`, ley lines, the map game) now show miles. `src/miles_rule.py` stops the build on any km left in `src/`.

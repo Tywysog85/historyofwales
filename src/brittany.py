@@ -18,7 +18,7 @@
 #   Iudual; written between 610 and 820); Wrmonoc's Life of Paul Aurelian, 884 (Penychen, Illtud, Lampaul on Ushant,
 #   Saint-Pol, Batz); Book of Llandaff, Life of Teilo (Dol, seven years and seven months, the orchard; Landeleau and
 #   Saint-Thélo); Wrdisten's Life of Winwaloe (Fracan and Gwen, Budoc, Landévennec); the seven founder saints and the
-#   Tro Breizh (about 600 km, relaunched 1994); Lanildut "from lann and Ildut" (Patrimoine Iroise); Thomas Price
+#   Tro Breizh (about 373 miles, relaunched 1994); Lanildut "from lann and Ildut" (Patrimoine Iroise); Thomas Price
 #   (Carnhuanawc) and Le Gonidec's New Testament, 1827; the Gorsedd of Brittany (twenty Bretons received at the Gorsedd
 #   of Wales, Cardiff, 1899; first assembly Guingamp, 1 September 1900); Bro Gozh ma Zadoù (Taldir, 1897; adopted at
 #   Lesneven, 1903; tune of James James); Breton speakers 107,000 (2024); Diwan 1977.
@@ -171,7 +171,7 @@ STORY = dict(id="brittany", era="saints", art="ship", mins=24,
    "## The Seven Saints and the Tro Breizh",
    "Brittany counts seven founding saints, one for each of its seven old bishoprics: Samson at Dol, Malo at Saint-Malo, Brioc at Saint-Brieuc, Tudwal at Tréguier, Paul Aurelian at Saint-Pol-de-Léon, Corentin at Quimper and Padarn at Vannes. Breton tradition holds that most of the seven came from Britain, and five of them, Samson, Paul Aurelian, Tudwal, Brioc and Malo, are remembered as men of Wales or pupils of its schools.",
    "!! kreisker",
-   "In the Middle Ages every Breton was expected to walk the Tro Breizh, the tour of Brittany, from the tomb of one founding saint to the next, around all seven cathedrals: a walk of about six hundred kilometres. It was said that anyone who did not make it in their lifetime would have to make it after death, moving one coffin’s length every seven years. The pilgrimage was relaunched in 1994, and every summer pilgrims set out again on the road of the saints from Wales.",
+   "In the Middle Ages every Breton was expected to walk the Tro Breizh, the tour of Brittany, from the tomb of one founding saint to the next, around all seven cathedrals: a walk of about 370 miles. It was said that anyone who did not make it in their lifetime would have to make it after death, moving one coffin’s length every seven years. The pilgrimage was relaunched in 1994, and every summer pilgrims set out again on the road of the saints from Wales.",
    "!! trobreizh",
    "## The same words",
    "The settlers brought their language, and in Llydaw it lived. Old Breton, Old Cornish and Old Welsh were so close in the eighth and ninth centuries that they were really one language, the speech of the Britons, with different accents on the two shores. Even today a Welsh speaker in Brittany sees home on every signpost. A llan in Wales is a lan in Brittany: Landévennec, Lannion, Lanildut. A plwyf, a parish, is a plou: Plougastel, Plouguerneau, Plouzané. A tref is a tre, a caer is a ker, a pen is a penn, and aber is aber in both.",
@@ -258,7 +258,7 @@ STORY = dict(id="brittany", era="saints", art="ship", mins=24,
    "## Y Saith Sant a’r Tro Breizh",
    "Mae Llydaw’n cyfrif saith sant sylfaen, un i bob un o’i saith hen esgobaeth: Samson yn Dol, Malo yn Sant-Maloù, Briog yn Sant-Brieg, Tudwal yn Landreger, Pol Aurelian yn Kastell-Paol, Corentin yn Kemper a Phadarn yng Ngwened. Yn ôl traddodiad Llydaw daeth y rhan fwyaf o’r saith o Brydain, a chofir am bump ohonynt, Samson, Pol Aurelian, Tudwal, Briog a Malo, fel gwŷr o Gymru neu ddisgyblion ei hysgolion.",
    "!! kreisker",
-   "Yn yr Oesoedd Canol disgwylid i bob Llydawr gerdded y Tro Breizh, taith o gwmpas Llydaw, o fedd un sant sylfaen i’r nesaf, o amgylch y saith eglwys gadeiriol: taith o tua chwe chan cilometr. Dywedid y byddai’n rhaid i unrhyw un na’i gwnâi yn ystod ei oes ei gwneud wedi marw, gan symud hyd un arch bob saith mlynedd. Ailgychwynnwyd y bererindod yn 1994, a phob haf mae pererinion yn cychwyn eto ar ffordd y saint o Gymru.",
+   "Yn yr Oesoedd Canol disgwylid i bob Llydawr gerdded y Tro Breizh, taith o gwmpas Llydaw, o fedd un sant sylfaen i’r nesaf, o amgylch y saith eglwys gadeiriol: taith o tua 370 milltir. Dywedid y byddai’n rhaid i unrhyw un na’i gwnâi yn ystod ei oes ei gwneud wedi marw, gan symud hyd un arch bob saith mlynedd. Ailgychwynnwyd y bererindod yn 1994, a phob haf mae pererinion yn cychwyn eto ar ffordd y saint o Gymru.",
    "!! trobreizh",
    "## Yr un geiriau",
    "Daeth yr ymsefydlwyr â’u hiaith gyda hwy, ac yn Llydaw bu fyw. Roedd Hen Lydaweg, Hen Gernyweg a Hen Gymraeg mor agos yn yr wythfed a’r nawfed ganrif nes eu bod mewn gwirionedd yn un iaith, lleferydd y Brythoniaid, gydag acenion gwahanol ar y ddwy lan. Hyd heddiw mae siaradwr Cymraeg yn Llydaw’n gweld cartref ar bob arwyddbost. Lan yw llan yn Llydaw: Landevenneg, Lannuon, Lanildut. Plou yw plwyf: Plougastell, Plougerne, Plouzane. Tre yw tref, ker yw caer, penn yw pen, ac aber yw aber yn y ddwy iaith.",

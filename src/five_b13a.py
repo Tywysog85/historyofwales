@@ -990,7 +990,7 @@ ADD["trail:first-peoples"] = dict(
         "professor of geology at Oxford, dug again and showed that the body was a man’s, buried with worked ivory and "
         "pierced shells under red ochre.[[cite:g46-coflein-paviland,g46-ba61-paviland]]",
         "The bones tell much about him. He was a healthy young man of twenty-five to thirty, about 1.74 metres tall, "
-        "and he liked seafood, gathered on a coast then some 100 kilometres away or fished as salmon from the old Severn. "
+        "and he liked seafood, gathered on a coast then some 62 miles away or fished as salmon from the old Severn. "
         "His was a ceremonial burial of a kind found across Europe in his time, and it is one of the oldest known in "
         "western Europe, about 33,000 to 34,000 years old.[[cite:g46-ba61-paviland,g46-coflein-paviland]]",
         "## The Miners of the Orme",
@@ -1028,7 +1028,7 @@ ADD["trail:first-peoples"] = dict(
         "cloddiodd William Sollas, yntau’n athro daeareg yn Rhydychen, eto a dangos mai corff dyn ydoedd, wedi’i gladdu gydag "
         "ifori wedi’i weithio a chregyn tyllog dan ocr coch.[[cite:g46-coflein-paviland,g46-ba61-paviland]]",
         "Mae’r esgyrn yn dweud llawer amdano. Gŵr ifanc iach rhwng pump ar hugain a deg ar hugain oed ydoedd, tua 1.74 metr "
-        "o daldra, a hoffai fwyd môr, a gasglwyd ar arfordir a oedd tua 100 cilometr i ffwrdd bryd hynny neu a ddaliwyd yn "
+        "o daldra, a hoffai fwyd môr, a gasglwyd ar arfordir a oedd tua 62 milltir i ffwrdd bryd hynny neu a ddaliwyd yn "
         "eogiaid o’r hen Hafren. Claddedigaeth seremonïol oedd ei un ef, o fath a geid ar draws Ewrop yn ei oes, ac mae’n un "
         "o’r hynaf y gwyddys amdani yng ngorllewin Ewrop, tua 33,000 i 34,000 o flynyddoedd oed.[[cite:g46-ba61-paviland,"
         "g46-coflein-paviland]]",

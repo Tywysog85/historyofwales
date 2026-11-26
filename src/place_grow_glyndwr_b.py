@@ -29,7 +29,7 @@ CITES["pg-tretowercourt-wiki"] = wp("Tretower Court", "Tretower_Court",
 
 GROW["sycharth"] = dict(en=[
     "## In the valley of the Cynllaith",
-    "Sycharth lies in the parish of Llangedwyn, in the quiet south-eastern corner of north Wales, a bare kilometre from the border with England. Beyond the farm rise the earthworks of the motte and bailey where Owain kept his court.[[cite:g72-castlewales-sycharth,ct-coflein-sycharth]]",
+    "Sycharth lies in the parish of Llangedwyn, in the quiet south-eastern corner of north Wales, a bare half-mile from the border with England. Beyond the farm rise the earthworks of the motte and bailey where Owain kept his court.[[cite:g72-castlewales-sycharth,ct-coflein-sycharth]]",
     "## The mound and the bailey",
     "The flat top of the mound is about 26 metres across, and the crescent-shaped bailey below it measures about 64 metres by 32.[[cite:ct-coflein-sycharth]]",
     "## The parish of Llansilin",

@@ -102,10 +102,10 @@ _c("td2611h-foxhole", ("Antiquaries Journal, 2013", "Antiquaries Journal, 2013")
     "The Antiquaries Journal 93 (2013), tt. 1–23"),
    ("Digs in 2008 and 2010 found at least six people; two of the Late Mesolithic and two of the earlier Neolithic; isotopes "
     "show the Mesolithic people took about half their protein from the sea, the Neolithic people little or none, matching "
-    "Caldey Island about 30 km to the west; a gap of some two thousand years between Mesolithic and Neolithic burial in caves.",
+    "Caldey Island about 19 miles to the west; a gap of some two thousand years between Mesolithic and Neolithic burial in caves.",
     "Cafwyd o leiaf chwech o bobl yng nghloddiadau 2008 a 2010; dau o ddiwedd Oes Ganol y Cerrig a dau o ddechrau Oes Newydd y "
     "Cerrig; dengys isotopau i bobl Oes Ganol y Cerrig gael tua hanner eu protein o’r môr, a phobl Oes Newydd y Cerrig fawr "
-    "ddim, fel ar Ynys Bŷr tua 30 km i’r gorllewin; bwlch o ryw ddwy fil o flynyddoedd rhwng claddu’r ddwy oes mewn ogofâu."),
+    "ddim, fel ar Ynys Bŷr tua 19 milltir i’r gorllewin; bwlch o ryw ddwy fil o flynyddoedd rhwng claddu’r ddwy oes mewn ogofâu."),
    "https://www.cambridge.org/core/journals/antiquaries-journal/article/mesolithic-and-neolithic-human-remains-from-foxhole-cave-gower-south-wales/09665CACEF2DC8CB662942B3E397852B")
 
 _c("td2611h-caldey", ("Antiquity, 2002", "Antiquity, 2002"),

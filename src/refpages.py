@@ -283,7 +283,7 @@ def towns_map(rows):
 
 
 def town_pic(r):
-    """A photo for a town's card: a place on the site with a photo of its own, in or right by the town (2.5 km)."""
+    """A photo for a town's card: a place on the site with a photo of its own, in or right by the town (1.6 miles)."""
     import math
     best = None
     for p in g["D"].PLACES:

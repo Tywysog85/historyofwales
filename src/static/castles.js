@@ -233,7 +233,7 @@
     if (r[7]) h += "<dt>" + bi("When", "Pryd") + "</dt><dd>" + bi(r[7], cyDate(r[7])) + "</dd>";
     h += "<dt>" + bi("What it is", "Beth yw e") + "</dt><dd>" + bi(k[0], k[1]) + "</dd>";
     h += "<dt>" + bi("Where", "Ble") + "</dt><dd>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</dd>";
-    if (you) h += "<dt>" + bi("From you", "O’ch lle chi") + "</dt><dd>" + Math.round(kmFrom(you.lat, you.lon, r[9], r[10])) + " km</dd>";
+    if (you) h += "<dt>" + bi("From you", "O’ch lle chi") + "</dt><dd>" + Math.round(kmFrom(you.lat, you.lon, r[9], r[10]) * 0.621371) + " " + bi("miles", "milltir") + "</dd>";
     h += "</dl>";
     if (d.n) h += '<p class="cm-note">' + bi(d.n, d.nc) + "</p>";
     else if (k[2] && r[6] !== "stone") h += '<p class="cm-note muted">' + bi(k[2], k[3]) + "</p>";
@@ -337,7 +337,7 @@
       var pt = project(you.lat, you.lon);
       youG.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")"); youG.setAttribute("opacity", 1);
       var h = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><h2>" + tx("near", "The ten castles nearest to you", "Y deg castell agosaf atoch") + '</h2><ol class="cm-near">';
-      list.forEach(function (x) { var r = rows[x[1]]; h += '<li><button type="button" class="cm-show" data-i="' + x[1] + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (x[0] < 10 ? x[0].toFixed(1) : Math.round(x[0])) + " km</small></button></li>"; });
+      list.forEach(function (x) { var r = rows[x[1]]; h += '<li><button type="button" class="cm-show" data-i="' + x[1] + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (x[0] < 16 ? (x[0] * 0.621371).toFixed(1) : Math.round(x[0] * 0.621371)) + " " + bi("miles", "milltir") + "</small></button></li>"; });
       h += "</ol>";
       if (list[0][0] > 60) h += '<p class="muted">' + tx("far", "You look to be a long way from Wales. Here are the nearest castles all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r cestyll agosaf er hynny.") + "</p>";
       card.innerHTML = h;

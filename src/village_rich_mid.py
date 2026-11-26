@@ -18,8 +18,8 @@ CITES["vl-tregynon-wiki"] = wp("Tregynon", "Tregynon",
                           "A village and community in Powys, home of Gregynog Hall, held by the Blayney family and then the Hanbury-Tracy family before the Davies sisters, and left by them to the University of Wales; the church of St Cynon dates from before the Reformation; 892 people in 2011.",
                           "Pentref a chymuned ym Mhowys, cartref Neuadd Gregynog, a fu’n eiddo i deulu Blayney ac yna i deulu Hanbury-Tracy cyn y chwiorydd Davies, ac a adawyd ganddynt i Brifysgol Cymru; mae eglwys Sant Cynon yn hŷn na’r Diwygiad Protestannaidd; 892 o bobl yn 2011.")
 CITES["vl-vyrnwy-wiki"] = wp("Lake Vyrnwy", "Lake_Vyrnwy",
-                          "A reservoir made for Liverpool; the dam, built 1881–1888, is 44 m high and 358 m long and listed Grade I; the lake is 7.64 km long; the old village of Llanwddyn was flooded, with its church, two chapels, three inns, ten farmhouses and 37 houses; the residents were not consulted and opposed the scheme; Liverpool built a new village down the valley; the water leaves by a straining tower into a pipeline of 109 km (68 miles) to Liverpool, built 1881–1892; about 90 species of bird breed around the lake.",
-                          "Cronfa ddŵr a wnaed i Lerpwl; mae’r argae, a godwyd 1881–1888, yn 44 m o uchder a 358 m o hyd ac yn rhestredig Gradd I; mae’r llyn yn 7.64 km o hyd; boddwyd hen bentref Llanwddyn, gyda’i eglwys, dau gapel, tair tafarn, deg ffermdy a 37 o dai; ni ofynnwyd i’r trigolion ac roeddent yn erbyn y cynllun; cododd Lerpwl bentref newydd i lawr y cwm; mae’r dŵr yn gadael drwy dŵr hidlo i bibell 109 km (68 milltir) i Lerpwl, a godwyd 1881–1892; mae tua 90 o rywogaethau o adar yn nythu o gwmpas y llyn.")
+                          "A reservoir made for Liverpool; the dam, built 1881–1888, is 44 m high and 358 m long and listed Grade I; the lake is 4.7 miles long; the old village of Llanwddyn was flooded, with its church, two chapels, three inns, ten farmhouses and 37 houses; the residents were not consulted and opposed the scheme; Liverpool built a new village down the valley; the water leaves by a straining tower into a pipeline of 68 miles to Liverpool, built 1881–1892; about 90 species of bird breed around the lake.",
+                          "Cronfa ddŵr a wnaed i Lerpwl; mae’r argae, a godwyd 1881–1888, yn 44 m o uchder a 358 m o hyd ac yn rhestredig Gradd I; mae’r llyn yn 4.7 milltir o hyd; boddwyd hen bentref Llanwddyn, gyda’i eglwys, dau gapel, tair tafarn, deg ffermdy a 37 o dai; ni ofynnwyd i’r trigolion ac roeddent yn erbyn y cynllun; cododd Lerpwl bentref newydd i lawr y cwm; mae’r dŵr yn gadael drwy dŵr hidlo i bibell 68 milltir i Lerpwl, a godwyd 1881–1892; mae tua 90 o rywogaethau o adar yn nythu o gwmpas y llyn.")
 CITES["vl-meifod-wiki"] = wp("Meifod", "Meifod",
                           "A village in the Vyrnwy valley; Gwyddfarch founded a church here in the 6th century and Tysilio in the 7th, and three churches once stood in the churchyard; St Mary’s church, of Madog ap Maredudd, was consecrated in 1156, and tombs in it are said to be of Madog (died 1160) and Gruffydd Maelor (died 1191); the Meifod slab, a carved stone of the late 9th or early 10th century; Mathrafal about two miles away; the National Eisteddfod was held here in 2003 and 2015; 1,322 people in the community.",
                           "Pentref yn nyffryn Efyrnwy; sefydlodd Gwyddfarch eglwys yma yn y 6g a Thysilio yn y 7g, a safai tair eglwys unwaith yn y fynwent; cysegrwyd eglwys y Santes Fair, eglwys Madog ap Maredudd, yn 1156, a dywedir mai beddau Madog (bu farw 1160) a Gruffudd Maelor (bu farw 1191) sydd ynddi; maen Meifod, carreg gerfiedig o ddiwedd y 9g neu ddechrau’r 10g; Mathrafal tua dwy filltir i ffwrdd; cynhaliwyd yr Eisteddfod Genedlaethol yma yn 2003 a 2015; 1,322 o bobl yn y gymuned.")
@@ -129,26 +129,26 @@ LONG["town-llanwddyn"] = dict(rich=True, en=[
     "Llanwddyn is the village Liverpool built below the dam of Lake Vyrnwy, after the old village was drowned under the new reservoir.[[cite:g06-pcw-reservoirs,g06-cadw-lb-vyrnwydam]]",
     "|| Dam built | 1881–1890[[cite:g06-cadw-lb-vyrnwydam]]",
     "|| Dam | 44 m high, 358 m long[[cite:g06-cadw-lb-vyrnwydam,g06-pcw-reservoirs]]",
-    "|| Aqueduct to Liverpool | 110 km[[cite:g06-cadw-lb-vyrnwydam,g06-cadw-lb-vyrnwytower]]",
+    "|| Aqueduct to Liverpool | 68 miles[[cite:g06-cadw-lb-vyrnwydam,g06-cadw-lb-vyrnwytower]]",
     "## The old village",
     "Liverpool bought ten farms and the whole village, with its church, two chapels, three inns, shops, post office and about 37 houses, and its people were moved to the new village below the dam. The loss of Welsh-speaking farming communities like this one became a cause of the Welsh national movement.[[cite:g06-pcw-reservoirs]]",
     "## The dam",
     "The dam, the first large masonry dam in Britain, is listed Grade I, and the reservoir behind it was the largest in Europe when it was finished.[[cite:g06-cadw-lb-vyrnwydam]]",
     "## The straining tower",
-    "The water leaves the lake by the straining tower, built from 1881 to 1892 and said to be modelled on the castle of Chillon, into an aqueduct 110 km long to Liverpool, which first received its water in 1892.[[cite:g06-cadw-lb-vyrnwytower]]",
+    "The water leaves the lake by the straining tower, built from 1881 to 1892 and said to be modelled on the castle of Chillon, into an aqueduct 68 miles long to Liverpool, which first received its water in 1892.[[cite:g06-cadw-lb-vyrnwytower]]",
     "## Birds",
     "The RSPB looks after some 5,000 hectares around the lake, home to dippers, goosanders, peregrines, black grouse and pied flycatchers.[[cite:g06-rspb-vyrnwy]]",
 ], cy=[
     "Llanwddyn yw’r pentref a gododd Lerpwl islaw argae Llyn Efyrnwy, wedi i’r hen bentref gael ei foddi o dan y gronfa newydd.[[cite:g06-pcw-reservoirs,g06-cadw-lb-vyrnwydam]]",
     "|| Codi’r argae | 1881–1890[[cite:g06-cadw-lb-vyrnwydam]]",
     "|| Yr argae | 44 m o uchder, 358 m o hyd[[cite:g06-cadw-lb-vyrnwydam,g06-pcw-reservoirs]]",
-    "|| Traphont ddŵr i Lerpwl | 110 km[[cite:g06-cadw-lb-vyrnwydam,g06-cadw-lb-vyrnwytower]]",
+    "|| Traphont ddŵr i Lerpwl | 68 milltir[[cite:g06-cadw-lb-vyrnwydam,g06-cadw-lb-vyrnwytower]]",
     "## Yr hen bentref",
     "Prynodd Lerpwl ddeg fferm a’r pentref cyfan, gyda’i eglwys, dau gapel, tair tafarn, siopau, swyddfa bost a thua 37 o dai, a symudwyd ei bobl i’r pentref newydd islaw’r argae. Daeth colli cymunedau ffermio Cymraeg fel hon yn achos i’r mudiad cenedlaethol Cymreig.[[cite:g06-pcw-reservoirs]]",
     "## Yr argae",
     "Mae’r argae, yr argae maen mawr cyntaf ym Mhrydain, yn adeilad rhestredig Gradd I, a’r gronfa y tu ôl iddo oedd y fwyaf yn Ewrop pan orffennwyd hi.[[cite:g06-cadw-lb-vyrnwydam]]",
     "## Y tŵr hidlo",
-    "Mae’r dŵr yn gadael y llyn drwy’r tŵr hidlo, a godwyd o 1881 i 1892 ac a fodelwyd, meddir, ar gastell Chillon, i draphont ddŵr 110 km o hyd i Lerpwl, a gafodd ei dŵr gyntaf yn 1892.[[cite:g06-cadw-lb-vyrnwytower]]",
+    "Mae’r dŵr yn gadael y llyn drwy’r tŵr hidlo, a godwyd o 1881 i 1892 ac a fodelwyd, meddir, ar gastell Chillon, i draphont ddŵr 68 milltir o hyd i Lerpwl, a gafodd ei dŵr gyntaf yn 1892.[[cite:g06-cadw-lb-vyrnwytower]]",
     "## Adar",
     "Mae’r RSPB yn gofalu am ryw 5,000 hectar o gwmpas y llyn, cartref i fronwen y dŵr, yr hwyaden ddanheddog, yr hebog tramor, y rugiar ddu a’r gwybedog brith.[[cite:g06-rspb-vyrnwy]]",
 ])
@@ -273,7 +273,7 @@ LONG["town-llanddewi-brefi"] = dict(rich=True, en=[
 ])
 
 LONG["town-pontrhydfendigaid"] = dict(rich=True, en=[
-    "Pontrhydfendigaid, on the Teifi, is the village of Strata Florida, Ystrad Fflur, whose abbey ruins stand about 1.5 km to the east.[[cite:g06-cadw-lb-strata,g06-cadw-strata]]",
+    "Pontrhydfendigaid, on the Teifi, is the village of Strata Florida, Ystrad Fflur, whose abbey ruins stand about 0.9 miles to the east.[[cite:g06-cadw-lb-strata,g06-cadw-strata]]",
     "|| Abbey founded | 1164[[cite:g06-dhi-strata]]",
     "|| The Lord Rhys’s charter | 1184[[cite:g06-dhi-strata]]",
     "## The abbey",
@@ -285,7 +285,7 @@ LONG["town-pontrhydfendigaid"] = dict(rich=True, en=[
     "## Eisteddfod Pantyfedwen",
     "Late in the 1950s Sir David James, whose family home was Pantyfedwen in the village, founded the Pantyfedwen Eisteddfod here, to give competitors a stage between the local eisteddfodau and the National.[[cite:g06-dwb-djjames]]",
 ], cy=[
-    "Pontrhydfendigaid, ar afon Teifi, yw pentref Ystrad Fflur, y mae adfeilion ei abaty tua 1.5 km i’r dwyrain.[[cite:g06-cadw-lb-strata,g06-cadw-strata]]",
+    "Pontrhydfendigaid, ar afon Teifi, yw pentref Ystrad Fflur, y mae adfeilion ei abaty tua 0.9 milltir i’r dwyrain.[[cite:g06-cadw-lb-strata,g06-cadw-strata]]",
     "|| Sefydlu’r abaty | 1164[[cite:g06-dhi-strata]]",
     "|| Siarter yr Arglwydd Rhys | 1184[[cite:g06-dhi-strata]]",
     "## Yr abaty",

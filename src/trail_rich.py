@@ -97,10 +97,10 @@ ADD["world"] = dict(en=[
 
 ADD["first-peoples"] = dict(en=[
     "## The oldest Welsh",
-    "From 1978 to 1995 the National Museum dug Pontnewydd Cave in the Elwy valley and found 19 teeth, the oldest human remains known from Wales, about 230,000 years old, from at least five people, from young children to adults.[[cite:pont-museum]] On the Great Orme, Bronze Age miners dug for copper from about 1800 BC, leaving at least 8 kilometres of tunnels, the largest Bronze Age copper mine known.[[cite:orme-guinness]]",
+    "From 1978 to 1995 the National Museum dug Pontnewydd Cave in the Elwy valley and found 19 teeth, the oldest human remains known from Wales, about 230,000 years old, from at least five people, from young children to adults.[[cite:pont-museum]] On the Great Orme, Bronze Age miners dug for copper from about 1800 BC, leaving at least 5 miles of tunnels, the largest Bronze Age copper mine known.[[cite:orme-guinness]]",
 ], cy=[
     "## Y Cymry hynaf",
-    "O 1978 hyd 1995 cloddiodd yr Amgueddfa Genedlaethol Ogof Bontnewydd yn nyffryn Elwy a chael 19 dant, yr olion dynol hynaf y gwyddys amdanynt o Gymru, tua 230,000 o flynyddoedd oed, o o leiaf bump o bobl, o blant ifanc i oedolion.[[cite:pont-museum]] Ar y Gogarth bu mwynwyr yr Oes Efydd yn cloddio am gopr o tua 1800 CC, gan adael o leiaf 8 cilometr o dwneli, y gloddfa gopr fwyaf o’r Oes Efydd y gwyddys amdani.[[cite:orme-guinness]]",
+    "O 1978 hyd 1995 cloddiodd yr Amgueddfa Genedlaethol Ogof Bontnewydd yn nyffryn Elwy a chael 19 dant, yr olion dynol hynaf y gwyddys amdanynt o Gymru, tua 230,000 o flynyddoedd oed, o o leiaf bump o bobl, o blant ifanc i oedolion.[[cite:pont-museum]] Ar y Gogarth bu mwynwyr yr Oes Efydd yn cloddio am gopr o tua 1800 CC, gan adael o leiaf 5 milltir o dwneli, y gloddfa gopr fwyaf o’r Oes Efydd y gwyddys amdani.[[cite:orme-guinness]]",
 ])
 
 ADD["firsts"] = dict(en=[

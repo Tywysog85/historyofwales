@@ -143,7 +143,7 @@ GROW["penmynydd"] = dict(en=[
 
 GROW["tymawrwybrnant"] = dict(en=[
     "## The house",
-    "Tŷ Mawr stands at the head of the Wybrnant valley, about two and a half kilometres north-west of Penmachno. The farmhouse was rebuilt in the late sixteenth or early seventeenth century around parts of an older house on the site.[[cite:g80-cadw-tymawr]]",
+    "Tŷ Mawr stands at the head of the Wybrnant valley, about a mile and a half north-west of Penmachno. The farmhouse was rebuilt in the late sixteenth or early seventeenth century around parts of an older house on the site.[[cite:g80-cadw-tymawr]]",
     "## Lowri’s son",
     "William Morgan’s father was John ap Morgan ap Llywelyn, who held his land from the Gwydir estate, and his mother was Lowri, daughter of William ap John ap Madog. He is said to have been taught first by a former monk.[[cite:pt-morgan-dwb,g74-dwb-wmorgan]]",
     "## At Cambridge",
@@ -154,7 +154,7 @@ GROW["tymawrwybrnant"] = dict(en=[
     "The village keeps its woollen mill, where Geoff Charles photographed a worker in 1952.[[cite:g25-pc-penmachnomill]] In 2019 the UK Government’s new building in Cardiff was named Tŷ William Morgan in honour of the boy from the Wybrnant.[[cite:g27-govuk-tywm2019]]",
 ], cy=[
     "## Y tŷ",
-    "Saif Tŷ Mawr ym mhen uchaf cwm Wybrnant, tua dau gilometr a hanner i’r gogledd-orllewin o Benmachno. Ailgodwyd y ffermdy ddiwedd yr unfed ganrif ar bymtheg neu ddechrau’r ail ganrif ar bymtheg gan gynnwys rhannau o dŷ hŷn ar y safle.[[cite:g80-cadw-tymawr]]",
+    "Saif Tŷ Mawr ym mhen uchaf cwm Wybrnant, tua milltir a hanner i’r gogledd-orllewin o Benmachno. Ailgodwyd y ffermdy ddiwedd yr unfed ganrif ar bymtheg neu ddechrau’r ail ganrif ar bymtheg gan gynnwys rhannau o dŷ hŷn ar y safle.[[cite:g80-cadw-tymawr]]",
     "## Mab Lowri",
     "Tad William Morgan oedd John ap Morgan ap Llywelyn, a ddaliai ei dir gan stad Gwydir, a’i fam oedd Lowri, merch William ap John ap Madog. Dywedir iddo gael ei ddysgu gyntaf gan gyn-fynach.[[cite:pt-morgan-dwb,g74-dwb-wmorgan]]",
     "## Yng Nghaergrawnt",

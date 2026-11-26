@@ -388,7 +388,7 @@ ADD["person:stanley-baker"] = dict(
 # ================================================================ people/ciwa
 _c("f16c-cadw-llangua", ("Cadw", "Cadw"), "Church of St James, Llangua (listed building 1958, Grade II*)",
    ("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
-   ("On the south bank of the Monnow about 1 km south-west of Llangua Bridge; the original dedication to the Welsh saint Ciwa "
+   ("On the south bank of the Monnow about 0.6 miles south-west of Llangua Bridge; the original dedication to the Welsh saint Ciwa "
     "implies pre-Norman origins; after William fitz Osbern’s conquest of Gwent the church was given to the Benedictine "
     "abbey of Lire in Normandy, which set up a cell, said to have stood near the Great House; the church is late medieval, "
     "nave roof and Perpendicular windows late fifteenth century, the chancel built separately and perhaps earlier; timber "
@@ -396,7 +396,7 @@ _c("f16c-cadw-llangua", ("Cadw", "Cadw"), "Church of St James, Llangua (listed b
     "eighteenth-century pulpit and reading desk; carved figure of St James; restored 1889 by Thomas Nicholson of Hereford and "
     "in 1954–5 by E. A. Roiser for Ivor Bulmer-Thomas as a memorial to his wife Dilys; the painted screen said to come from "
     "Whitford, Devon; designated 9 January 1956.",
-    "Ar lan ddeheuol Mynwy tua 1 km i’r de-orllewin o Bont Llangiwa; mae’r cysegriad gwreiddiol i’r santes Gymreig Ciwa yn "
+    "Ar lan ddeheuol Mynwy tua 0.6 milltir i’r de-orllewin o Bont Llangiwa; mae’r cysegriad gwreiddiol i’r santes Gymreig Ciwa yn "
     "awgrymu tarddiad cyn y Normaniaid; wedi i William fitz Osbern oresgyn Gwent rhoddwyd yr eglwys i abaty Benedictaidd "
     "Lire yn Normandi, a sefydlodd gell, a safai, meddir, ger y Great House; eglwys o ddiwedd yr Oesoedd Canol yw hi, to’r "
     "corff a’r ffenestri Perpendicwlar o ddiwedd y bymthegfed ganrif, y gangell wedi’i chodi ar wahân ac efallai’n hŷn; "
@@ -521,13 +521,13 @@ _c("f16c-dwb-wedwards", ("DWB", "Y Bywgraffiadur"), "EDWARDS, WILLIAM (1719–17
    "https://biography.wales/article/s-EDWA-WIL-1719")
 _c("f16c-cadw-dolauhirion", ("Cadw", "Cadw"), "Dolauhirion Bridge (partly in Llandovery community) (listed building 16996, Grade I)",
    ("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
-   ("Road bridge across the Tywi about 1.5 km from Llandovery, built in 1773 by Thomas Edwards, one of the outstanding works "
+   ("Road bridge across the Tywi about 0.9 miles from Llandovery, built in 1773 by Thomas Edwards, one of the outstanding works "
     "of the Edwards family of Pontypridd, with the weight-reducing pierced spandrels his father William introduced at "
     "Pontypridd in 1756, one of the very few post-Roman advances in masonry bridge building; perhaps the most elegant of the "
     "Edwards bridges, a broad elliptical arch of some 25 m span from natural rock abutments; a slate coping stone marked "
     "‘Thomas Edward 1773’; attributed to William by Thomas Rees (1815) and Samuel Lewis (1833); Grade I and Scheduled Ancient "
     "Monument CM005.",
-    "Pont ffordd dros Dywi tua 1.5 km o Lanymddyfri, a godwyd yn 1773 gan Thomas Edwards, un o weithiau gorau teulu Edwards "
+    "Pont ffordd dros Dywi tua 0.9 milltir o Lanymddyfri, a godwyd yn 1773 gan Thomas Edwards, un o weithiau gorau teulu Edwards "
     "o Bontypridd, â’r tyllau yn y bwâu ysgwydd a gyflwynodd ei dad William ym Mhontypridd yn 1756 i ysgafnhau’r pwysau, un "
     "o’r ychydig iawn o ddatblygiadau ym maes codi pontydd carreg ers oes y Rhufeiniaid; efallai’r fwyaf gosgeiddig o "
     "bontydd Edwards, bwa eliptig llydan o tua 25 m o rychwant o ategion o graig naturiol; carreg gopa o lechen â’r geiriau "
@@ -556,7 +556,7 @@ ADD["person:william-edwards"] = dict(
         "design, rare beauty and technical secrets, in the Dictionary’s words, brought its designer lasting "
         "fame.[[cite:f16c-dwb-wedwards]]",
         "## Dolauhirion",
-        "The idea of the holes lived on in his sons. Across the Tywi, about a kilometre and a half from Llandovery, stands "
+        "The idea of the holes lived on in his sons. Across the Tywi, about about a mile from Llandovery, stands "
         "Dolauhirion Bridge, built in 1773 by Thomas Edwards. It has the round holes through the spandrels that his father had "
         "first used at Pontypridd in 1756 to lighten the load, which Cadw counts among the very few advances in masonry bridge "
         "building since Roman times.[[cite:f16c-cadw-dolauhirion]]",

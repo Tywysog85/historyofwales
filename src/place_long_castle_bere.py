@@ -65,7 +65,7 @@ CITES["yb-cadw-visit"] = _s(
      "‘especially good at evoking the spirit and atmosphere of Wales’s native castles’; built by Llywelyn ap Iorwerth to protect "
      "Gwynedd’s southern frontier, begun in 1221 and in use until 1294; free entry, open all year in reasonable daylight hours, "
      "closed 24, 25, 26 December and 1 January; postcode LL36 9TS; near Llanfihangel y Pennant, off the B4405, 6.5 miles "
-     "(10.5 km) north-east of Tywyn; rail: Tywyn, 7 miles; bike: National Cycle Route 8, 2.1 miles; a small car park near the "
+     "(6.5 miles) north-east of Tywyn; rail: Tywyn, 7 miles; bike: National Cycle Route 8, 2.1 miles; a small car park near the "
      "entrance; a trail through secluded woodland to the main entrance steps; terrain level 4, strenuous; the monument is set "
      "at various heights with steps and short climbs, slippery when wet, with small archways; the well is fenced and filled with "
      "water; dogs welcome.",
@@ -74,7 +74,7 @@ CITES["yb-cadw-visit"] = _s(
      "arbennig o dda am gyfleu ysbryd ac awyrgylch cestyll brodorol Cymru; codwyd gan Lywelyn ap Iorwerth i amddiffyn ffin "
      "ddeheuol Gwynedd, a’i ddechrau yn 1221 a’i ddefnyddio hyd 1294; mynediad am ddim, ar agor drwy’r flwyddyn yn ystod oriau "
      "golau dydd rhesymol, ar gau 24, 25, 26 Rhagfyr ac 1 Ionawr; cod post LL36 9TS; ger Llanfihangel-y-Pennant, oddi ar y "
-     "B4405, 6.5 milltir (10.5 km) i’r gogledd-ddwyrain o Dywyn; trên: Tywyn, 7 milltir; beic: Llwybr Beicio Cenedlaethol 8, "
+     "B4405, 6.5 milltir i’r gogledd-ddwyrain o Dywyn; trên: Tywyn, 7 milltir; beic: Llwybr Beicio Cenedlaethol 8, "
      "2.1 milltir; maes parcio bach ger y fynedfa; llwybr drwy goetir diarffordd at brif risiau’r fynedfa; tir lefel 4, "
      "egnïol; mae’r heneb ar wahanol uchderau gyda grisiau a dringfeydd byr, yn llithrig pan fo’n wlyb, a bwâu bach; mae’r "
      "ffynnon wedi’i ffensio ac yn llawn dŵr; croeso i gŵn."),

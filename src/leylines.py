@@ -156,7 +156,8 @@ def line(lid):
 
 
 def _km(v):
-    return f"{v:.1f}".rstrip("0").rstrip(".")
+    """A length in km from the data, shown in miles (the site always uses miles)."""
+    return f"{v * 0.621371:.1f}".rstrip("0").rstrip(".")
 
 
 def sites_list(lid):
@@ -175,10 +176,10 @@ def sites_list(lid):
             kcy = ""
         kind = f'<span class="k">{_bi(ken, kcy)}</span>' if ken or kcy else ""
         items += (f'<li><b>{_bi(en, cy)}</b>{kind}'
-                  f'<span class="g"><code>{_e(p["ngr"])}</code> · {_bi(f"{_km(p["km"])} km along", f"{_km(p["km"])} km ar hyd")} · '
+                  f'<span class="g"><code>{_e(p["ngr"])}</code> · {_bi(f"{_km(p["km"])} miles along", f"{_km(p["km"])} milltir ar hyd")} · '
                   f'{_bi(f"{off} m from the line", f"{off} m o’r llinell")}</span></li>')
-    head = _bi(f"{len(d['pts'])} monuments in {_km(d['km'])} km, every one within {d['maxoff']} metres of one straight line",
-               f"{len(d['pts'])} heneb mewn {_km(d['km'])} km, pob un o fewn {d['maxoff']} metr i’r un llinell syth")
+    head = _bi(f"{len(d['pts'])} monuments in {_km(d['km'])} miles, every one within {d['maxoff']} metres of one straight line",
+               f"{len(d['pts'])} heneb mewn {_km(d['km'])} milltir, pob un o fewn {d['maxoff']} metr i’r un llinell syth")
     return f'<div class="ley-sites" id="sites-{lid}"><p class="ley-sum">{head}</p><ol>{items}</ol></div>'
 
 
@@ -244,7 +245,7 @@ def wales_map(geo):
         svg += (f'<a href="{href}" class="ar-pin"><circle cx="{mx + off[0]:.0f}" cy="{my + off[1]:.0f}" r="12"/>'
                 f'<text x="{mx + off[0]:.0f}" y="{my + off[1] + 5:.0f}">{i}</text><title>{_e(ln["en"])}</title></a>')
         items += (f'<li class="wl-card"><b>{_bi(ln["en"], ln["cy"])}</b><p>'
-                  f'{_bi(f"{len(d["pts"])} monuments in {_km(d["km"])} km, all within {d["maxoff"]} m of the line", f"{len(d["pts"])} heneb mewn {_km(d["km"])} km, pob un o fewn {d["maxoff"]} m i’r llinell")}'
+                  f'{_bi(f"{len(d["pts"])} monuments in {_km(d["km"])} miles, all within {d["maxoff"]} m of the line", f"{len(d["pts"])} heneb mewn {_km(d["km"])} milltir, pob un o fewn {d["maxoff"]} m i’r llinell")}'
                   f'<a class="wl" href="{href}">{_bi(ln["en"], ln["cy"])}</a></p></li>')
     label = "The ley lines measured across Wales‖Y llinellau ley a fesurwyd ar draws Cymru"
     return (f'<div class="ar-grid ley-wales"><div class="ar-mapbox"><svg class="ar-map" viewBox="-10 -10 630 691" role="img" aria-label="{_e(label)}">'
@@ -265,8 +266,8 @@ def figs(geo):
                        "Yn nes: mae’r llinell yn rhedeg ar hyd pen Mynydd Preseli, o’r carneddau ar Foel Cwmcerwyn, man uchaf y mynydd, i Garn Menyn, craig y cerrig gleision."),
         "coast": ("The Pencaer line: from the fort of Garn Fechan, past four cromlechi and two standing stones, almost due east to Carreg Coetan Arthur at Newport.",
                   "Llinell Pencaer: o gaer Garn Fechan, heibio i bedair cromlech a dau faen hir, bron yn union tua’r dwyrain i Garreg Coetan Arthur yn Nhrefdraeth."),
-        "elan": ("The Elan and Radnor line: ten monuments in 29 kilometres, from the stone row on Rhos y Gelynnen to the barrow by Gilwern Brook.",
-                 "Llinell Elan a Maesyfed: deg heneb mewn 29 cilometr, o’r rhes gerrig ar Ros y Gelynnen i’r crug ger Nant Gilwern."),
+        "elan": ("The Elan and Radnor line: ten monuments in 18 miles, from the stone row on Rhos y Gelynnen to the barrow by Gilwern Brook.",
+                 "Llinell Elan a Maesyfed: deg heneb mewn 18 milltir, o’r rhes gerrig ar Ros y Gelynnen i’r crug ger Nant Gilwern."),
         "elan-near": ("Closer: the first six monuments of the line, the stone row and ring cairn of Rhos y Gelynnen, the cairns of Nant y Gro, the stone circle of Crugian Bach and its fallen stone, and the cairns on Y Gamriw.",
                       "Yn nes: chwe heneb gyntaf y llinell, rhes gerrig a charnedd gylchog Rhos y Gelynnen, carneddau Nant y Gro, cylch cerrig Crugian Bach a’i faen gorwedd, a’r carneddau ar y Gamriw."),
         "pumlumon": ("The Pumlumon line: from the barrows west of Staylittle, over the summit cairns of Pen Pumlumon Fawr, past the stones of Buwch a’r Llo to the hillfort above Goginan.",
@@ -457,8 +458,8 @@ CITES = dict([
               "Mapiau modfedd i’r filltir Cymru a Lloegr a argraffwyd rhwng 1919 a 1926, yr argraffiad a ddefnyddiodd Watkins, wedi’u sganio gan y Llyfrgell."),
         url="https://maps.nls.uk/os/", lang="en")),
     _wp("ley-preseli", "Preseli Mountains", "the Preseli hills", "Mynydd Preseli",
-        "Foel Cwmcerwyn, 536 m, the highest point; the Golden Road, about 13 km of old track along the top; Bedd Arthur and Carn Menyn.",
-        "Foel Cwmcerwyn, 536 m, y man uchaf; y Ffordd Aur, tua 13 km o hen ffordd ar hyd y pen; Bedd Arthur a Charn Menyn."),
+        "Foel Cwmcerwyn, 536 m, the highest point; the Golden Road, about 8 miles of old track along the top; Bedd Arthur and Carn Menyn.",
+        "Foel Cwmcerwyn, 536 m, y man uchaf; y Ffordd Aur, tua 8 milltir o hen ffordd ar hyd y pen; Bedd Arthur a Charn Menyn."),
     _wp("ley-drygarn", "Foel Drygarn", "Foel Drygarn", "Foel Drygarn",
         "Three Bronze Age cairns inside an Iron Age hillfort with at least 227 hut platforms; the cairns were never plundered for their stone.",
         "Tair carnedd o’r Oes Efydd y tu mewn i fryngaer o Oes yr Haearn ag o leiaf 227 llwyfan cwt; ni ladratawyd cerrig y carneddau erioed."),
