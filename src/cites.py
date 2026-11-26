@@ -1209,6 +1209,8 @@ from celts import CITES as _CELTS  # noqa: E402  (Britons, not Celts, src/celts.
 S.update(_CELTS)
 from presidents import CITES as _USPC  # noqa: E402  (the presidents with Welsh roots, src/presidents.py)
 S.update(_USPC)
+from cromwell import CITES as _OCWC  # noqa: E402  (Oliver Cromwell's Welsh roots, src/cromwell.py)
+S.update(_OCWC)
 from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
 S.update(_WILSONB)
 from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)
