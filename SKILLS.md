@@ -160,3 +160,6 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 
 ### Check one page's read time fast (26 Nov 2026)
 After a build, `python3 -c "import sys;sys.path.insert(0,'src');import short_reads as s;print(s.words(open('_site/en/long-reads/epynt.html').read()))"` gives the counted words (÷220 = minutes; 2,200 = 10 min). Long-read Google titles go in `src/seo_gsc.py` T/TC as `"story-<id>.html"`; keep under about 60 characters or Google cuts them.
+
+### Local history society pages as sources (26 Nov 2026)
+Village history societies often put their whole printed guide online (e.g. llangammarchhistory.co.uk, from *Llangammarch Wells Past and Present*, 2000): rich, first-hand memories, fetchable from the cloud with `curl -A "Mozilla/5.0"` and a `<p>`-stripping one-liner. Cite the chapter's author and the book. Check old cite URLs while there: a lapsed local domain can be taken over by spam (llangammarch.wales was); point the cite at a `web.archive.org/web/2024/<url>` copy.
