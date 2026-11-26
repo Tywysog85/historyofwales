@@ -151,6 +151,10 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 
+### Site-wide wording sweep (26 Nov 2026)
+- To make one fact read the same everywhere (e.g. "Cymraeg grew from Brittonic, the language of the ancient Britons"), grep `src/` for the old phrasing in EN and CY, list each sentence first, then replace with a short script that asserts each old string occurs once.
+- Leave historians' words inside quote marks as written; change only paraphrase. Ask Ifan before changing a second, related fact (he kept the Cymry wording as it was).
+
 ### Ten-minute stories below hub pages (26 Nov 2026)
 - A section or list page (cards at the top) gets a flowing story BELOW its cards: add `READS["page.html"] = dict(en=[...], cy=[...])` to `src/hub_reads.py` (same `## `, `!! gallery-id`, `[[cite:key]]` lines as top-ups); `hub_read(name)` in build.py adds it. Wired for the `explore-*` section pages (src/refpages.py) and `onthisday.html`.
 - Reuse existing source keys: `python3 -c` over `cites.S` (search titles and notes, skip `-wiki` and `-cy`, which are Wikipedia/Wicipedia) and read each note before citing.
