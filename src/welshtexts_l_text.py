@@ -1167,6 +1167,7 @@ FULL = {
         'Glev diwal hygar hael huyscur.',
         'Yscinvaen beirt bit butic clydur.',
         'Goruc clod heilin benffic awirtul.',
+        'Hid brand parahaud y ertiwul.',
         'Kyd carhiuwe morua cassaaue ton.',
         'Digones ton treis oer cleis y ron.',
         'Ew kuynhiw iny wuiw in hervit hon.',
