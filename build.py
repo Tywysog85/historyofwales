@@ -90,6 +90,8 @@ import wallace as _WALR  # noqa: E402
 REF.REFS.update(_WALR.REFS)  # reading list for the William Wallace long read
 import losttribes as _LTR  # noqa: E402
 REF.REFS.update(_LTR.REFS)  # reading list for the lost tribes long read
+import cromwell as _OCWR  # noqa: E402
+REF.REFS.update(_OCWR.REFS)  # reading list for Oliver Cromwell's Welsh roots
 import mac as _MACR  # noqa: E402
 REF.REFS.update(_MACR.REFS)  # reading lists for the MAC and Free Wales Army long reads
 import writers as WRT  # noqa: E402  (the writers who recorded early Wales: their block, long read and reading list)
@@ -2215,7 +2217,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
-    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war"]),
+    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
@@ -2420,11 +2422,28 @@ def bookshelf_page():
             out += yl_chip + cg_chip
         return f'<nav class="chips shelf-chips" aria-label="Periods‖Cyfnodau">{out}</nav>'
 
+    shelf_era = dict(start="ancient", britons="britons", kings="kings", saints="saints", law="kings", princes="medieval", tudor="tudor",
+                     industry="industrial", modern="modern", lit="medieval", lang="today", life="revival", online="today")
+
+    def shelf_cards():   # the main page: every period's shelf as a big card, so the books are easy to find (Ifan, 26 Nov 2026)
+        out = ""
+        for sid in shelves:
+            na, nb = counts[sid]
+            names = [a["name"] for a in AU.AUTHORS if a.get("shelf") == sid][:4]
+            who = ", ".join(names)
+            sub_en = (f"{na} writer{'s' if na != 1 else ''} and {nb} books" if na else f"{nb} books and old texts") if sid != "online" else f"{nb} websites, free to read"
+            sub_cy = (f"{na} o awduron a {nb} o lyfrau" if na else f"{nb} o lyfrau a hen destunau") if sid != "online" else f"{nb} o wefannau, am ddim"
+            p = f'<p>{bi(who + " and more", who + " a rhagor")}</p>' if who else ""
+            out += (f'<a class="s-card rv" href="books-and-authors-{sid}.html" data-era="{shelf_era.get(sid, "tudor")}"><div class="txt">'
+                    f'<span class="span">{bi(sub_en, sub_cy)}</span><h3>{bi(*heads[sid])}</h3>{p}</div></a>')
+        return (f'<h2 class="sub-h" id="shelves">{bi("The Shelves, Period by Period", "Y silffoedd, fesul cyfnod")}</h2>'
+                f'<div class="s-grid four">{out}</div>')
+
     def ld_for(name, items):
         return {"@context": "https://schema.org", "@type": "CollectionPage", "name": name, "inLanguage": ["en", "cy"],
                 "hasPart": [{"@type": "Book" if it[0] == "b" else "CreativeWork", "name": it[2], "author": it[1]} for it in items]}
     crumbs = f'<a href="index.html">{SITE}</a>'
-    intro = bi(f"{n_auth} writers who told the story of Wales and {total} books and old texts, from the Britons to today, grouped by period. In each period you meet the authors first, then their books. Under a book you will find the pages of this site that use it. Any library in Wales can find them for you. Choose a period to open its shelf.",
+    intro = bi(f"{n_auth} writers who told the story of Wales and {total} books and old texts, from the Britons to today, grouped by period. In each period you meet the authors first, then their books. Under a book you will find the pages of this site that use it. Any library in Wales can find them for you. Choose a period below to open its shelf of books.",
                f"{n_auth} o awduron a adroddodd stori Cymru a {total} o lyfrau a hen destunau, o’r Brythoniaid hyd heddiw, wedi’u trefnu fesul cyfnod. Ym mhob cyfnod fe gwrddwch â’r awduron yn gyntaf, ac yna eu llyfrau. O dan lyfr fe welwch dudalennau’r wefan hon sy’n ei ddefnyddio. Gall unrhyw lyfrgell yng Nghymru eu cael i chi. Dewiswch gyfnod i agor ei silff.")
     # Old links to a book or author on the one long page (books-and-authors#b-...) still find it on its period's page.
     moved = {**{k[2:]: shelves.index(v) for k, v in book_page.items()}, **{f"a-{a}": shelves.index(sid) for sid in cards for a in [re.search(r'id="a-([^"]+)"', c).group(1) for c in cards[sid]]}}
@@ -2434,7 +2453,7 @@ def bookshelf_page():
                 'if(M[k]!=null)location.replace(hcRoute("books-and-authors-"+S[M[k]]+".html")+(S[M[k]]===h?"":"#"+h))})()</script>')
     main = (hero("tudor", crumbs, "book", "Books and authors", "Llyfrau ac awduron", "Books and authors of Welsh history", "Llyfrau ac awduron hanes Cymru",
                  "The old sources and the historians’ books behind this site, chosen to read next.", "Yr hen ffynonellau a llyfrau’r haneswyr y tu ôl i’r wefan hon, i’w darllen nesaf.", art="book")
-            + section(f'<div class="narrow"><p class="lede">{intro}</p>{chips()}<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a> <a class="btn" href="library.html">{bi("The old books in full", "Yr hen lyfrau yn llawn")} →</a></p>{bookshelf_old_writers()}{yl_sec}{cg_sec}</div>{find_old}', top=True))
+            + section(f'<div class="narrow"><p class="lede">{intro}</p>{chips()}<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a> <a class="btn" href="library.html">{bi("The old books in full", "Yr hen lyfrau yn llawn")} →</a></p></div><div class="shelf-cards">{shelf_cards()}</div><div class="narrow">{bookshelf_old_writers()}{yl_sec}{cg_sec}</div>{find_old}', top=True))
     out = {"books-and-authors.html": page("books-and-authors.html", "Books and authors of Welsh history · History of Wales",
                 f"Every book and old source in the reading lists of History of Wales, {total} in all, from John Davies and R. R. Davies to the Mabinogion and the laws of Hywel Dda.", main, era="tudor",
                 ld=ld_for("Books and authors of Welsh history", [it for v in works.values() for it in v]), track="books-and-authors")}

@@ -682,10 +682,11 @@ import firstchurch as _FCH  # Among the first churches in the world (src/firstch
 import worldchangers as _WCH  # Welsh people who changed the world (src/worldchangers.py)
 import hillforts as _HF  # The hill forts of Wales (src/hillforts.py)
 import presidents as _USP  # The presidents of America with Welsh roots (src/presidents.py)
+import cromwell as _OCW  # Oliver Cromwell's Welsh roots (src/cromwell.py)
 import tolkien as _TOLK  # Tolkien and Cymraeg (src/tolkien.py)
 import petrie as _PETR  # Flinders Petrie and the neglected British history (src/petrie.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _WAL.STORY, _LT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY, _PGUIDE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY] + _GWAR.STORIES + [_USP.STORY] + [_TOLK.STORY, _PETR.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _WAL.STORY, _LT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY, _PGUIDE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY] + _GWAR.STORIES + [_USP.STORY] + [_OCW.STORY] + [_TOLK.STORY, _PETR.STORY]
 for _s in STORIES:  # the long reads on the language and its revival point on to Tolkien and Cymraeg (src/tolkien.py)
     if _s["id"] in ("language", "welsh-revival", "writers"):
         _s["links"] = _s.get("links", []) + [("story-tolkien-and-cymraeg.html", "Tolkien and Cymraeg", "Tolkien a’r Gymraeg")]
@@ -695,6 +696,9 @@ for _s in STORIES:  # the long reads on Brutus and the Bruts point on to Petrie�
 for _s in STORIES:  # the long reads on Wales and the world and on Madog point on to the presidents with Welsh roots (src/presidents.py)
     if _s["id"] in ("world", "madog", "changed-the-world"):
         _s["links"] = _s.get("links", []) + [("story-welsh-presidents.html", "The presidents of America with Welsh roots", "Arlywyddion America o dras Gymreig")]
+for _s in STORIES:  # the Civil War long reads, the Laws in Wales Acts and the presidents point on to Cromwell's Welsh roots (src/cromwell.py)
+    if _s["id"] in ("civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "laws-in-wales-acts", "welsh-presidents"):
+        _s["links"] = _s.get("links", []) + [("story-cromwell-welsh-roots.html", "Oliver Cromwell’s Welsh roots", "Gwreiddiau Cymreig Oliver Cromwell")]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):

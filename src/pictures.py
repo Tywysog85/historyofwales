@@ -776,6 +776,9 @@ EXTRA["Wallace Monument, Stirling, Scotland-LCCN2002695056.jpg"] = ("Detroit Pub
     "The Wallace Monument above Stirling, a photochrom of about 1890 to 1900", "Cofeb Wallace uwchben Stirling, ffotocrom tua 1890 i 1900")
 import losttribes as _LTP  # noqa: E402
 EXTRA[_LTP.TOP] = _LTP.TOP_CREDIT
+import cromwell as _OCWP  # noqa: E402  (Oliver Cromwell's Welsh roots: the Cooper portrait)
+EXTRA[_OCWP.TOP] = _OCWP.TOP_CREDIT
+PAGE["story-cromwell-welsh-roots.html"] = "c:" + _OCWP.TOP + "@50% 30%"
 PAGE["story-lost-tribes.html"] = "c:" + _LTP.TOP + "@50% 40%"
 EXTRA["Juvencus cryptogram.jpg"] = ("Cambridge University Library, MS Ff.4.42", "Public domain", _PD,
     "A page of the Juvencus manuscript, with the cryptogram of Bishop Cyfeilliog, 9th century",

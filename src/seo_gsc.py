@@ -962,3 +962,21 @@ D10 = {
     "person-david-edward-hughes.html": "A printing telegraph used across Europe, the 1878 microphone he gave freely to the world, and radio waves heard in a London street in 1879.",
 }
 T.update(T10); D.update(D10)
+
+# Batch 11 (26 Nov 2026 evening, Search Console list): pages raised to 10 minutes.
+T11 = {
+    "battle-the-lord-rhys-takes-the-castles.html": "The Lord Rhys Takes the Castles, 1189: A Welsh Victory",
+    "battle-the-tithe-war-mochdre.html": "The Tithe War at Mochdre, 1887: Welsh Farmers Stand Firm",
+    "place-pantycelyn.html": "Pantycelyn: Home of William Williams, the Great Hymn Writer",
+}
+D11 = {
+    "battle-the-lord-rhys-takes-the-castles.html": "In 1189 the Lord Rhys took St Clears, Laugharne and Llansteffan, then in 1196 burned Carmarthen and beat the Marcher lords at Radnor.",
+    "battle-the-tithe-war-mochdre.html": "Chapel farmers refused tithes to the Church. At Mochdre in June 1887 they stood firm; Llanefydd and Cardiganshire followed until the 1891 Act.",
+    "place-pantycelyn.html": "The farmhouse near Llandovery where William Williams wrote Guide Me, O Thou Great Redeemer, from 1748 to his death in 1791.",
+    "event-keep-the-home-fires-burning.html": "How a Cardiff boy of 21 wrote the Great War’s best-loved song, and how Wales gave the war Pack Up Your Troubles too.",
+    "battle-abergavenny.html": "Seisyll ap Dyfnwal and the men of Gwent at Abergavenny Castle in 1175, how Gwent took it back in 1182, and the town’s Welsh eisteddfodau.",
+}
+T.update(T11); D.update(D11)
+T11b = {"text-kyd-karhwine-morva.html": "Kyd Karhwine Morva: An Old Welsh Lament for Men Lost at Sea"}
+D11b = {"text-kyd-karhwine-morva.html": "‘Though I love the strand, I hate the sea’: a lament from the Black Book of Carmarthen, c. 1250, linked to Llywarch Hen, with full text."}
+T.update(T11b); D.update(D11b)

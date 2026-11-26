@@ -229,7 +229,10 @@ REFS = {
          "Arthur yn yr hen gerddi, y chwedlau, y trioedd a bucheddau’r saint."),
         (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
          "The case for Arthur as a king of Gwent and Glamorgan, set out at length.",
-         "Yr achos dros Arthur fel brenin Gwent a Morgannwg, wedi’i osod allan yn llawn.")]),
+         "Yr achos dros Arthur fel brenin Gwent a Morgannwg, wedi’i osod allan yn llawn."),
+        (B, "Caleb Howells", "King Arthur: The Man Who Conquered Europe", "Amberley, 2019",
+         "The case that Arthur was a real king of the Britons, and that Geoffrey of Monmouth’s story of his wars across Europe rests on true events.",
+         "Yr achos mai brenin go iawn ar y Brythoniaid oedd Arthur, a bod hanes Sieffre o Fynwy am ei ryfeloedd ar draws Ewrop yn seiliedig ar ddigwyddiadau gwir.")]),
 
     "glyndwr": dict(dwb=["owain-glyndwr"], items=[
         ADAM_USK, ADAM_USK_GW,
@@ -419,6 +422,9 @@ REFS = {
 
     "brutus": dict(dwb=["geoffrey-of-monmouth", "gerallt-gymro", "harri-tudur"], items=[
         NENNIUS, GEOFFREY,
+        (B, "Caleb Howells", "The Trojan Kings of Britain: Myth or History?", "Amberley, 2024",
+         "A full study of Brutus and the Trojan kings of Britain, weighing the old texts with chronology, archaeology, language and genetics, and finding real history behind them.",
+         "Astudiaeth lawn o Brutus a brenhinoedd Troea ym Mhrydain, yn pwyso’r hen destunau ochr yn ochr ag amseryddiaeth, archaeoleg, iaith a geneteg, ac yn canfod hanes go iawn y tu ôl iddynt."),
         (P, "Sebastian Evans (trans.)", "Histories of the Kings of Britain, by Geoffrey of Monmouth", "J. M. Dent, 1904",
          "The translation quoted in the long read on Brutus.",
          "Y cyfieithiad a ddyfynnir yn yr erthygl ar Brutus."),
