@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "Mynydd Epynt: the farms, the families and the ponies", "Mynydd Epynt: y ffermydd, y teuluoedd a’r merlod",
+     "The Epynt place page and the three Epynt days on the Timeline are now ten-minute reads: the names of the farms and Cilieni school, where every family went in 1940, the fire at Glandŵr, the ponies ordered off the mountain, and how Wales remembers.",
+     "Mae tudalen Epynt a thri diwrnod Epynt ar y Llinell Amser bellach yn ddeg munud o ddarllen: enwau’r ffermydd ac ysgol Cilieni, i ble’r aeth pob teulu yn 1940, y tân yng Nglandŵr, y merlod a orfodwyd oddi ar y mynydd, a sut y mae Cymru’n cofio.",
+     "event-the-clearing-of-epynt.html"),
     ("2026-11-26", "Forty-five more pages made fuller at midday", "Pedwar deg pump yn rhagor o dudalennau yn llawnach ganol dydd",
      "Five-minute reads or more, in English and Welsh: Gareth Edwards, Ian Woosnam, Jade Jones, Cliff Morgan, Ivor Allchurch, Tori James, Gwyn Alf Williams, Tom Ellis, Samuel Griffith, Thomas Lewis, Rhys Davies, Bill Frost, Ron Davies, Catrin of Berain, John Hughes of Yuzovka, Carbery Pryse, Beli Mawr, Helig and the saints Ffinan and Ffinnant; the Senghenydd disaster; old battles from the Mercian invasions and Ælfhere in Gwynedd to Wiston and Llansteffan; and towns from Haverfordwest, Kidwelly, Laugharne, Dolgellau, Tredegar and Hawarden to Nevern, Margam, Bethesda, Menai Bridge, Newborough and Corwen.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Gareth Edwards, Ian Woosnam, Jade Jones, Cliff Morgan, Ivor Allchurch, Tori James, Gwyn Alf Williams, Tom Ellis, Samuel Griffith, Thomas Lewis, Rhys Davies, Bill Frost, Ron Davies, Catrin o Ferain, John Hughes o Yuzovka, Carbery Pryse, Beli Mawr, Helig a’r seintiau Ffinan a Ffinnant; trychineb Senghennydd; hen frwydrau o oresgyniadau Mersia ac Ælfhere yng Ngwynedd i Gas-wis a Llansteffan; a threfi o Hwlffordd, Cydweli, Talacharn, Dolgellau, Tredegar a Phenarlâg i Nanhyfer, Margam, Bethesda, Porthaethwy, Niwbwrch a Chorwen.",

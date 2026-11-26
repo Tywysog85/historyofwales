@@ -244,7 +244,6 @@ events/devolution-rejected
 events/dinorwig-quarry-closes
 events/dowlais-biggest-in-the-world
 events/dr-william-price-and-cremation
-events/epynt-remembered-85-years-on
 events/euro-2016
 events/fire-at-penyberth
 events/footprints-in-the-severn-mud
@@ -348,7 +347,6 @@ events/the-book-of-taliesin
 events/the-bretons-at-the-gorsedd
 events/the-caergwrle-bowl
 events/the-carmarthen-eisteddfod
-events/the-clearing-of-epynt
 events/the-coal-exchange-opens
 events/the-corwen-eisteddfod
 events/the-council-at-ludlow-falls-silent
@@ -388,7 +386,6 @@ events/the-ice-retreats
 events/the-kings-mint-at-aberystwyth
 events/the-language-petition
 events/the-last-invasion-of-britain
-events/the-letters-come-to-epynt
 events/the-life-of-saint-david
 events/the-llanidloes-rising
 events/the-lord-rhys-dies

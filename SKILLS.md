@@ -163,3 +163,6 @@ After a build, `python3 -c "import sys;sys.path.insert(0,'src');import short_rea
 
 ### The Myvyrian Archaiology prose, chunk by chunk (26 November 2026)
 - `make_myvyrian.py` (see `notes/skills-archive.md` via the index): `blocks_prose` reads the prose; a line set in from its neighbours opens a paragraph, notes are smaller than the page's commonest type size, English paragraphs skip the Welsh Mender (`EN_FIX` instead). Add page ranges to `PROSE_PAGES` and parts to `PROSE_PARTS`, then rerun `vote_slips.py ... --freq`. Done: pp. 383–431 (Triads, Bonedd y Saint).
+
+### Local history society pages as sources (26 Nov 2026)
+Village history societies often put their whole printed guide online (e.g. llangammarchhistory.co.uk, from *Llangammarch Wells Past and Present*, 2000): rich, first-hand memories, fetchable from the cloud with `curl -A "Mozilla/5.0"` and a `<p>`-stripping one-liner. Cite the chapter's author and the book. Check old cite URLs while there: a lapsed local domain can be taken over by spam (llangammarch.wales was); point the cite at a `web.archive.org/web/2024/<url>` copy.
