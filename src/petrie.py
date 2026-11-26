@@ -13,7 +13,8 @@ from refs import P as _P, B as _B, W as _W
 
 STORY = dict(id="neglected-british-history", era="britons", art="book", mins=13,
   people=["geoffrey-of-monmouth", "gutun-owain", "bran-fendigaid"],
-  links=[("story-brutus.html", "Brutus, the first king of Britain", "Brutus, brenin cyntaf Prydain"),
+  links=[("library-neglected-british-history.html", "Read Petrie’s paper in full in the Library", "Darllen papur Petrie yn gyfan yn y Llyfrgell"),
+         ("story-brutus.html", "Brutus, the first king of Britain", "Brutus, brenin cyntaf Prydain"),
          ("story-bruts.html", "The Bruts: the Welsh chronicles of the kings", "Y Brutiau: croniclau Cymraeg y brenhinoedd"),
          ("person-geoffrey-of-monmouth.html", "Geoffrey of Monmouth", "Sieffre o Fynwy"),
          ("book-historia.html", "The History of the Kings of Britain", "Hanes Brenhinoedd Prydain"),

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "In the Library: Flinders Petrie’s Neglected British History (1917)", "Yn y Llyfrgell: Neglected British History Flinders Petrie (1917)",
+     "Sir Flinders Petrie’s whole paper to the British Academy, in his own words: the Brut of Tysilio set beside Caesar, the date of the Brut, Lucius and Carausius, the Saxon coming, the Triads and the laws of Dyfnwal Moelmud.",
+     "Papur cyfan Syr Flinders Petrie i’r Academi Brydeinig, yn ei eiriau ei hun: Brut Tysilio wrth ochr Cesar, dyddiad y Brut, Lles a Carausius, dyfodiad y Saeson, y Trioedd a chyfreithiau Dyfnwal Moelmud.",
+     "library-neglected-british-history.html"),
     ("2026-11-26", "Little-known Welsh stories: Tolkien and Cymraeg, Petrie’s Neglected British History, and eight more", "Straeon Cymreig llai adnabyddus: Tolkien a’r Gymraeg, Hanes Brythonig Petrie, ac wyth arall",
      "Two new long reads: how J. R. R. Tolkien loved Cymraeg, from the names on the coal trucks to the Elvish of The Lord of the Rings, and how Flinders Petrie stood before the British Academy in 1917 to show that the old history of the Britons, from Brutus on, rests on genuine early sources. And now ten-minute reads: Elihu Yale of Plas yn Iâl, John Dee and the British Empire, Robert Recorde and the equals sign, Sir William Grove and the first fuel cell, Owain Lawgoch, Jemima Nicholas, the last invasion of Britain at Fishguard, and William Penn’s wish to call his province New Wales.",
      "Dwy erthygl hir newydd: sut y carodd J. R. R. Tolkien y Gymraeg, o’r enwau ar wagenni glo i iaith yr Ellyllon yn The Lord of the Rings, a sut y safodd Flinders Petrie gerbron yr Academi Brydeinig yn 1917 i ddangos bod hen hanes y Brythoniaid, o Brutus ymlaen, yn gorffwys ar ffynonellau cynnar dilys. A bellach yn ddeg munud o ddarllen: Elihu Yale o Blas yn Iâl, John Dee a’r Ymerodraeth Brydeinig, Robert Recorde a’r hafalnod, Syr William Grove a’r gell danwydd gyntaf, Owain Lawgoch, Jemima Nicholas, y goresgyniad olaf ar Brydain yn Abergwaun, a dymuniad William Penn i alw ei dalaith yn New Wales.",
