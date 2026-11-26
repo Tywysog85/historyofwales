@@ -150,3 +150,8 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Ten-minute stories below hub pages (26 Nov 2026)
+- A section or list page (cards at the top) gets a flowing story BELOW its cards: add `READS["page.html"] = dict(en=[...], cy=[...])` to `src/hub_reads.py` (same `## `, `!! gallery-id`, `[[cite:key]]` lines as top-ups); `hub_read(name)` in build.py adds it. Wired for the `explore-*` section pages (src/refpages.py) and `onthisday.html`.
+- Reuse existing source keys: `python3 -c` over `cites.S` (search titles and notes, skip `-wiki` and `-cy`, which are Wikipedia/Wicipedia) and read each note before citing.
+- The home page is never made a ten-minute read (Ifan, 26 Nov 2026).

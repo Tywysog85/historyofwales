@@ -29,6 +29,7 @@ import welshpages as WP  # noqa: E402
 import routes as ROUTES  # noqa: E402  (page addresses like /en/places/caernarfon: src/routes.py)
 import listen as LSN  # noqa: E402  (long reads read aloud: src/listen.py, src/static/listen.js)
 import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] markers, src/cites.py)
+import hub_reads as HR  # noqa: E402  (ten-minute stories below Language and Learning and On This Day, src/hub_reads.py)
 import linkfix as LF  # noqa: E402  (mends broken links to other websites: src/linkfix.py)
 import booklinks as BL  # noqa: E402  (a checked web page for books in the reading lists, src/booklinks.py)
 import llys as LLYS  # noqa: E402  (Llys Rhosyr in 3D: llys-rhosyr.html, src/llys.py, tools/llys3d.src.js -> src/static/llys3d.js)
@@ -2084,6 +2085,12 @@ def prose_bi(en, cy, cls="prose", figs=None):
     return f'<div class="{cls} l-en" lang="en">{prose(en, figs=figs)}</div><div class="{cls} l-cy" lang="cy">{prose(cy, figs=figs)}</div>'
 
 
+def hub_read(name):
+    """The flowing ten-minute story below a section page's cards or lists (src/hub_reads.py); "" for other pages."""
+    r = HR.READS.get(name)
+    return section(f'<div class="hub-read" id="read">{prose_bi(r["en"], r["cy"], "story prose")}</div>') if r else ""
+
+
 def story_card(x, lead=False, attrs=""):
     return (f'<a class="s-card rv{" lead" if lead else ""}" href="story-{x["id"]}.html" data-era="{x["era"]}"{attrs}><span class="art">{PX.card_img(f"story-{x['id']}.html", x["era"]) or A.scene(x["art"], COL[x["era"]])}</span>'
             f'<div class="txt"><span class="span">{bi("Long read", "Erthygl")} · {x["mins"]} {bi("min", "mun")}{new_tag("story", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p>'
@@ -4022,7 +4029,7 @@ def onthisday_page():
                  f"{len(rows)} dates from the history of Wales, across {n_days} days of the year: battles and treaties, saints’ days and old customs, and the births of the people who made Wales.",
                  f"{len(rows)} o ddyddiadau o hanes Cymru, ar draws {n_days} o ddyddiau’r flwyddyn: brwydrau a chytundebau, gwyliau’r saint a hen arferion, a geni’r bobl a wnaeth Gymru.", art="book")
             + f'<section class="tight otd-jump"><div class="wrap"><div class="otd-chips"><a class="chip solid" id="otd-today" href="#">{bi("Today", "Heddiw")}</a>{jump}</div><p class="otd-share"><a href="today.html">{bi("Today’s picture to share on social media", "Llun heddiw i’w rannu ar y cyfryngau cymdeithasol")} →</a></p></div></section>'
-            + months)
+            + months + hub_read("onthisday.html"))
     extra = ('<script>(function(){var n=new Date(),md=("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2),el=document.getElementById("d-"+md),b=document.getElementById("otd-today");'
              'if(!el){var all=[].slice.call(document.querySelectorAll(".otd-day"));el=all.filter(function(a){return a.id.slice(2)>=md})[0]||all[0]}'
              'if(el){el.classList.add("is-today");b.href="#"+el.id}else b.hidden=true;'

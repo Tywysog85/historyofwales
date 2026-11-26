@@ -1026,7 +1026,7 @@ def section_pages(have):
                         for x in links if x[0] != name and exists(x[0], have))
         main = (g["hero"](era, f'<a href="index.html">{g["SITE"]}</a>', "book", "Section", "Adran", en, cy,
                           *SECTION_INTRO[en])
-                + g["section"](f'<div class="ref-desk">{cards}</div>', top=True))
+                + g["section"](f'<div class="ref-desk">{cards}</div>', top=True) + g["hub_read"](name))
         out[name] = g["page"](name, f"{en} · History of Wales", SECTION_DESC[en],
                               main, era=era, og_type="website", ld=ld_article(en, SECTION_DESC[en]), active=name, track=f"page:{name[:-5]}")
     return out
