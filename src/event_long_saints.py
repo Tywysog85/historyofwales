@@ -1234,7 +1234,7 @@ LONG["Battle of Chester"] = dict(
         "!! church",
         "## Wales and the North",
         "Æthelfrith’s victory cost him dear: he withdrew from the district, and in 616 he fell by the river Idle fighting Rædwald of East Anglia. Selyf son of Cynan, who led the Cymry and fell at Chester, is counted in a Triad among the heroes avenged from their graves. Chester is the only battle of its age to have left a ‘battle cemetery’, at Heronbridge, just to the south of the city.[[cite:g29-lloyd-chester,g38-tolley-chester]]",
-        "In the long struggle against the English, the Britons came to share a common name, Combroges, ‘fellow countrymen’, from which comes Cymry, the name still kept in the North in Cumberland, ‘the land of the Cymry’.[[cite:g29-lloyd-cymry]]",
+        "In the long struggle against the English, the Britons came to share a common name, Combroges, a word in Brittonic, the language of the ancient Britons, meaning ‘fellow countrymen’, from which comes Cymry, the name still kept in the North in Cumberland, ‘the land of the Cymry’.[[cite:g29-lloyd-cymry]]",
     ],
     cy=[
         "Tua 613 trechodd Æthelfrith, brenin Northumbria, y Brythoniaid yng Nghaer, hen Ddinas y Llengoedd. Mae Blwyddnodau Cymru yn cofnodi brwydr Caerlleon, lle syrthiodd Selyf fab Cynan, brenin Powys.[[cite:g29-lloyd-chester,sa-ac]]",
@@ -1247,7 +1247,7 @@ LONG["Battle of Chester"] = dict(
         "!! church",
         "## Cymru a’r Gogledd",
         "Costiodd y fuddugoliaeth yn ddrud i Æthelfrith: enciliodd o’r ardal, ac yn 616 syrthiodd ger afon Idle yn ymladd yn erbyn Rædwald o East Anglia. Cyfrifir Selyf fab Cynan, a arweiniodd y Cymry ac a syrthiodd yng Nghaer, mewn Triad ymhlith yr arwyr a ddialwyd o’u beddau. Brwydr Caer yw’r unig frwydr o’i hoes a adawodd ‘fynwent brwydr’, yn Heronbridge, ychydig i’r de o’r ddinas.[[cite:g29-lloyd-chester,g38-tolley-chester]]",
-        "Yn y frwydr hir yn erbyn y Saeson, daeth y Brythoniaid i rannu enw cyffredin, Combroges, ‘cyd-wladwyr’, a ddaeth yn Cymry, yr enw a gedwir o hyd yn y Gogledd yn Cumberland, ‘gwlad y Cymry’.[[cite:g29-lloyd-cymry]]",
+        "Yn y frwydr hir yn erbyn y Saeson, daeth y Brythoniaid i rannu enw cyffredin, Combroges, gair Brythoneg, iaith yr hen Frythoniaid, sy’n golygu ‘cyd-wladwyr’, a ddaeth yn Cymry, yr enw a gedwir o hyd yn y Gogledd yn Cumberland, ‘gwlad y Cymry’.[[cite:g29-lloyd-cymry]]",
     ],
     refs=[BEDE, ANNALES, CHARLES_EDWARDS, LLOYD],
 )
