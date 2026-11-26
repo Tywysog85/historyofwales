@@ -102,6 +102,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Age pages to ten minutes, and pictures in top-ups (26 Nov 2026)
+Age pages: append ROMAN_EN/ROMAN_CY-style lists in `src/ages_gsd.py` (it adds them to `ages9.<AGE>` story once, guarded); sources go in a five_ten_* file with `ADD = {}`. Age stories use `paras()`, so no `!! <id>` pictures there. On person/event/place top-ups, `!! <gallery id>` lines (same in en and cy) become in-text pictures. Use only ids from gallery_photos.py that aren't on the page yet.
+
 ### Daily check: which visited pages to measure (25 Nov 2026)
 GoatCounter's `pages` list covers 30 days and Search Console's covers the week, with no per-day page split, so the daily check measures the union of both (about 480 paths; ~385 are content pages) after one build. Merge them into `{path: count}` and measure the English twin of each (/cy/ via `routes.SECTIONS`). The build takes about 25 minutes; start it while the PC fetches. Top-ups go in `src/five_gsc<ddmm><a-c>.py`, titles in the next `seo_gsc.py` batch.
 
