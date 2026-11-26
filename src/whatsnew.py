@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-26", "Llandovery, Caerphilly, Abermule and Sir John Price: ten-minute reads", "Llanymddyfri, Caerffili, Aber-miwl a Syr John Price: deg munud o ddarllen",
+     "Four much-visited pages now read like a book: Llandovery of the drovers, Williams Pantycelyn and the Bank of the Black Ox; Sir John Price and the first book printed in Cymraeg; Caerphilly and its great castle; and Abermule on the Severn.",
+     "Mae pedair tudalen boblogaidd bellach yn darllen fel llyfr: Llanymddyfri’r porthmyn, Williams Pantycelyn a Banc yr Eidion Du; Syr John Price a’r llyfr cyntaf a argraffwyd yn Gymraeg; Caerffili a’i chastell mawr; ac Aber-miwl ar lan Hafren.",
+     "town-llandovery.html"),
     ("2026-11-26", "Llangammarch Wells and John Penry of Cefn Brith", "Llangamarch a John Penry o Gefn Brith",
      "A new ten-minute page on Llangammarch Wells under Mynydd Epynt: the Roman fort at Caerau, the drovers, the great pony fair, the barium spa, Ioan Buallt and Dr Mary ‘Eppynt’ Phillips. John Penry’s own page now tells of the farm where he was born, the book he wrote there for Wales, and the four Bibles he left his daughters.",
      "Tudalen newydd deg munud ar Langamarch dan Fynydd Epynt: y gaer Rufeinig yng Nghaerau, y porthmyn, y ffair ferlod fawr, y sba fariwm, Ioan Buallt a Dr Mary ‘Eppynt’ Phillips. Mae tudalen John Penry bellach yn sôn am y fferm lle ganed ef, y llyfr a ysgrifennodd yno dros Gymru, a’r pedwar Beibl a adawodd i’w ferched.",

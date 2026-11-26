@@ -151,6 +151,10 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 
+### Ten-minute top-ups for single pages (26 Nov 2026)
+- Write the new chapters in a scratch text file split by `=== kind:key` lines, EN and CY with the same number of lines, then turn it into `src/five_ten_<batch>.py`; five_ten files add to the end of a page another file already topped up.
+- Measure with `short_reads.words(open(built_page).read())` (it takes the HTML, not a path); 2,200 English words = 10 minutes.
+
 ### Site-wide wording sweep (26 Nov 2026)
 - To make one fact read the same everywhere (e.g. "Cymraeg grew from Brittonic, the language of the ancient Britons"), grep `src/` for the old phrasing in EN and CY, list each sentence first, then replace with a short script that asserts each old string occurs once.
 - Leave historians' words inside quote marks as written; change only paraphrase. Ask Ifan before changing a second, related fact (he kept the Cymry wording as it was).

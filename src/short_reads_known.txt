@@ -676,7 +676,6 @@ people/john-henry-vivian
 people/john-jones-seryddwr
 people/john-morris-jones
 people/john-penry
-people/john-price
 people/john-rhys
 people/jonathan-roose
 people/julia-gillard
@@ -1279,12 +1278,10 @@ towns/beaumaris
 towns/caergwrle
 towns/caerleon
 towns/caernarfon
-towns/caerphilly
 towns/carew
 towns/carmarthen
 towns/conwy
 towns/gelligaer
-towns/llandovery
 towns/llandudno
 towns/llangollen
 towns/llanidloes
