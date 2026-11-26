@@ -100,6 +100,8 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 ## New skills
 
+- **"Welsh" for Google beside Cymraeg** (26 Nov 2026): `src/cymraeg_rule.py` no longer turns "Welsh" into Cymraeg in `<title>` and meta descriptions (`head_text` adds "(Welsh)" to one that only says Cymraeg/the Cymry, within 66/160 characters), and `fix_html(..., first=True)` makes the first "Cymraeg" and "the Cymry" in a `<p>` inside `<main>` read "Cymraeg (Welsh)" / "the Cymry (the Welsh)". The build log line "'Welsh' for Google" gives the counts. Cymraeg pages untouched.
+
 Add new entries here (newest at the bottom, at most 6 lines each).
 
 ### Age pages to ten minutes, and pictures in top-ups (26 Nov 2026)
