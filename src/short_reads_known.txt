@@ -127,7 +127,6 @@ battles/the-flemings-take-rhos
 battles/the-great-redan
 battles/the-landing-in-mon
 battles/the-liberation-of-brussels
-battles/the-lord-rhys-takes-the-castles
 battles/the-menai-1098
 battles/the-mold-riot
 battles/the-raids-on-ceredigion
@@ -142,7 +141,6 @@ battles/the-siege-of-ynys-metcaut-lindisfarne
 battles/the-silures-defeat-a-legion
 battles/the-slaughter-of-the-severn
 battles/the-sons-of-idwal-in-dyfed
-battles/the-tithe-war-mochdre
 battles/the-vale-of-clwyd-maes-maen-cymro
 battles/the-vyrnwy
 battles/twt-hill
@@ -753,7 +751,6 @@ places/maenceti
 places/mathrafal
 places/moridunum
 places/newtown-textile-museum
-places/pantycelyn
 places/parclebreos
 places/penmon
 places/penmynydd
@@ -988,7 +985,6 @@ texts/hywel-foel-twr
 texts/hywel-fy-newis
 texts/hywel-gorfynwy
 texts/iolo-poems
-texts/kyd-karhwine-morva
 texts/kynaenad-keluit
 texts/leges-wallicae
 texts/llafurwr
