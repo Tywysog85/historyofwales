@@ -910,3 +910,18 @@ TC8 = {
     "event-keep-the-home-fires-burning.html": "Keep the Home Fires Burning (1914): cân Ivor Novello",
 }
 T.update(T8); D.update(D8); TC.update(TC8)
+
+# Batch 9 (26 Nov 2026): visited pages raised to 10 minutes.
+T9 = {
+    "person-max-boyce.html": "Max Boyce: The Glynneath Miner Who Sang Welsh Rugby",
+    "person-anarawd.html": "Anarawd ap Rhodri: King of Gwynedd Who Avenged Rhodri Mawr",
+    "event-neanderthals-at-pontnewydd.html": "Pontnewydd Cave: The Neanderthals, the First People in Wales",
+    "era-roman.html": "Roman Wales: Silures, Ordovices, Caerleon and Segontium",
+}
+D9 = {
+    "person-max-boyce.html": "From Glynneath’s pits to a No. 1 album: Max Boyce, Hymns and Arias, Llanelli’s 9–3 and the Grand Slams of 1971–78, told in full.",
+    "person-anarawd.html": "Eldest son of Rhodri Mawr, he beat the Mercians by the Conwy in AD 881 (Dial Rhodri) and held Anglesey against the Viking settlers.",
+    "event-neanderthals-at-pontnewydd.html": "Neanderthal teeth and a child’s jaw, about 230,000 years old, from a cave above the Elwy: the oldest human remains found in Wales.",
+    "era-roman.html": "How the Silures and Ordovices fought Rome for thirty years, and the Caerwent stone set up by the Silures’ own council about AD 220.",
+}
+T.update(T9); D.update(D9)
