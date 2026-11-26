@@ -104,6 +104,10 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Audio and pictures without GitHub (26 Nov 2026)
+- Count pages whose Listen audio still matches: build once (writes `_listen/pages.json`), then `tools/make_listen.py` `jobs()` (hash per page). 26 Nov: 12 of 1,767 matched; full re-record ~£285 (£12.50 per million characters).
+- Pictures still loaded from Commons: `grep -rhoE "Special:FilePath/[^\"'?<> ]+" _site | sort -u`. Fix with the PC `photos` job (`tools/pc_jobs.json`). The PC writes `src/photo_files.json` with Windows line endings: run `sed -i 's/\r$//' src/photo_files.json` before merging.
+
 ### Myvyrian Archaiology prose by page ranges (26 Nov 2026)
 `tools/library/make_myvyrian.py`: `PROSE_PAGES` lists page ranges, `PROSE_PARTS` starts each chapter by page from p. 476 (the Bruts have no headings). Add garbled headings to `HEAD_FIX` (None drops a line). Then `vote_slips.py --freq` and build. Chunk 3 = pp. 602–750 (Chronicle of the Princes to the parishes).
 
