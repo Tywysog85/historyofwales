@@ -135,8 +135,8 @@ GROUPS = [
  ]),
  dict(id="language", en="The Welsh language", cy="Yr iaith Gymraeg", qs=[
   Q("how-old", "How old is the Welsh language?", "Pa mor hen yw’r Gymraeg?",
-    "Welsh grew from the language of the Britons and had become a language of its own by about 550. The poems of Taliesin and Aneirin are from the late 500s, which makes Welsh poetry the oldest in any living language of Britain.",
-    "Tyfodd y Gymraeg o iaith y Brythoniaid ac roedd wedi dod yn iaith ar ei phen ei hun erbyn tua 550. Mae cerddi Taliesin ac Aneirin o ddiwedd y 500au, sy’n gwneud barddoniaeth Gymraeg yr hynaf mewn unrhyw iaith fyw ym Mhrydain.",
+    "Cymraeg grew from Brittonic, the language of the ancient Britons, and had become a language of its own by about 550. The poems of Taliesin and Aneirin are from the late 500s, which makes Welsh poetry the oldest in any living language of Britain.",
+    "Tyfodd y Gymraeg o’r Frythoneg, iaith yr hen Frythoniaid, ac roedd wedi dod yn iaith ar ei phen ei hun erbyn tua 550. Mae cerddi Taliesin ac Aneirin o ddiwedd y 500au, sy’n gwneud barddoniaeth Gymraeg yr hynaf mewn unrhyw iaith fyw ym Mhrydain.",
     ["story-language.html", "person-taliesin.html"]),
   Q("speakers", "How many people speak Welsh?", "Faint o bobl sy’n siarad Cymraeg?",
     "The 2021 census counted 538,300 Welsh speakers aged three and over in Wales, with many more learning and many more around the world. The Welsh Government aims for a million speakers by 2050.",

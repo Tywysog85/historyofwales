@@ -1315,7 +1315,7 @@ ADD["realm:ystrad-clud"] = dict(
         "Brythoniaid, un o’r gogledd ac un o’r de, eu tiroedd i deithio i ddinas yr apostolion.[[cite:f13b-ac-strat,f13b-au-strat]]",
         "Wedi Dyfnwal parhaodd llinach y brenhinoedd, hyd Owain Foel, brenin olaf hysbys Ystrad Clud, a ymladdodd gyda "
         "Malcolm brenin yr Albanwyr yn Carham ar afon Tweed yn 1018. Am chwe chan mlynedd, o Graig Clud i feini Govan, cadwodd brenhinoedd Ystrad Clud deyrnas lle siaradai’r Brythoniaid "
-        "yr iaith a ddaeth yn Gymraeg.[[cite:f13b-au-strat,f13b-ac-strat]]",
+        "y Frythoneg, iaith yr hen Frythoniaid, a ddaeth yn Gymraeg.[[cite:f13b-au-strat,f13b-ac-strat]]",
     ],
 )
 
