@@ -200,6 +200,15 @@ def main():
     devices = row_list(query(token, site, this_from, last, ["device"]), "device")
     for p in pages:
         p["page"] = p["page"].replace("https://historyofwales.cymru", "") or "/"
+    # Which searches showed a Cymraeg page, and the Cymraeg share of each day (English-first check, 26 Nov 2026)
+    cy_searches = [{"search": r["keys"][0], "page": r["keys"][1].replace("https://historyofwales.cymru", ""),
+                    "impressions": int(r["impressions"]), "position": round(r["position"], 1)}
+                   for r in query(token, site, this_from, last, ["query", "page"]) if "/cy/" in r["keys"][1]]
+    cy_searches.sort(key=lambda r: -r["impressions"])
+    cy_share = {}
+    for r in query(token, site, last - dt.timedelta(days=13), last, ["date", "page"]):
+        d = cy_share.setdefault(r["keys"][0], {"en": 0, "cy": 0})
+        d["cy" if "/cy/" in r["keys"][1] else "en"] += int(r["impressions"])
 
     out = {"site": site, "newest_day": str(last),
            "this_week": dict(this_w, start=str(this_from), end=str(last)),
@@ -207,7 +216,8 @@ def main():
            "since_start": dict(all_t, start=days[0]["keys"][0], end=str(last)),
            "days": [{"day": r["keys"][0], "impressions": int(r["impressions"]), "clicks": int(r["clicks"]),
                      "position": round(r["position"], 1)} for r in days],
-           "searches": queries, "pages": pages, "countries": countries, "devices": devices}
+           "searches": queries, "pages": pages, "cy_searches": cy_searches[:100],
+           "cy_share_by_day": dict(sorted(cy_share.items())), "countries": countries, "devices": devices}
 
     def line(name, w):
         return (f"{name:<11}{w['start']} to {w['end']}:  {w['impressions']:>7,} impressions  {w['clicks']:>5,} clicks"
@@ -225,6 +235,8 @@ def main():
     print(f"\nTop {a.top} pages this week (of {len(pages)}):")
     for p in pages[:a.top]:
         print(f"  {p['impressions']:>6} seen  {p['clicks']:>4} clicks  place {p['position']:>5}  {p['page']}")
+    print("\nCymraeg pages' share of impressions, each day:  " +
+          ", ".join(f"{k[5:]} {v['cy']}/{v['cy'] + v['en']}" for k, v in out["cy_share_by_day"].items()))
     print("\nCountries:  " + ", ".join(f"{c['country'].upper()} {c['impressions']}" for c in countries[:10]))
     print("Devices:    " + ", ".join(f"{c['device'].lower()} {c['impressions']}" for c in devices))
     if a.json:
