@@ -104,6 +104,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### English beside an old Latin text (26 Nov 2026)
+Giles's Latin (giles-documents.json) got his 1848 English (Six Old English Chronicles, archive.org sixoldenglishchr00gileuoft): parse the djvu text into paragraphs (drop running heads and all-capital lines, cut each page at its first footnote line, join paragraphs split across pages), split at the same § numbers as the Latin parts, and add `english` plus `labEn`/`labCy` to each chapter; the chapter page then shows two columns with the phone switch. Keep the book's `latinOnly` flag.
+
 ### Several long reads in one module, and checking lent books (26 Nov 2026)
 Four related long reads (defenders of the old records) live in one `src/defenders.py` with `STORIES = [...]` and one `CITES`; features.py adds `+ _DEF.STORIES`, cites.py `S.update`, plus routes, related (two dicts), pictures, added.json, refs, the build.py SHELF ids and authors.py (`match` is a substring: use "John Morris (1913" so John Morris-Jones is not caught). For a lent-only archive.org book, find phrases with the full-text API first, quote only those hits, and drop any claim the search cannot find. Check word counts with a one-line `len(re.sub(r'\[\[.*?\]\]','',text).split())` before building.
 
