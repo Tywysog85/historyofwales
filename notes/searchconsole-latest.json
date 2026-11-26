@@ -3274,63 +3274,123 @@
  "english_twins_in_google": [
   {
    "cy": "/cy/trefi/port-eynon",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/towns/port-eynon",
+   "verdict": "NEUTRAL",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-11-24T21:06:15Z",
+   "google_canonical": "https://historyofwales.cymru/en/towns/port-eynon"
   },
   {
    "cy": "/cy/pobl/waldo-williams",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/people/waldo-williams",
+   "verdict": "NEUTRAL",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-11-24T21:07:17Z",
+   "google_canonical": "https://historyofwales.cymru/en/people/waldo-williams"
   },
   {
    "cy": "/cy/trefi/aberdare",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/towns/aberdare",
+   "verdict": "NEUTRAL",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-11-24T21:14:26Z",
+   "google_canonical": "https://historyofwales.cymru/en/towns/aberdare"
   },
   {
    "cy": "/cy/trefi/brymbo",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/towns/brymbo",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": null,
+   "google_canonical": null
   },
   {
    "cy": "/cy/digwyddiadau/owain-gwynedd-dies",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/events/owain-gwynedd-dies",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-16T13:35:35Z",
+   "google_canonical": "https://historyofwales.cymru/en/events/owain-gwynedd-dies"
   },
   {
    "cy": "/cy/pobl/cerys-matthews",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/people/cerys-matthews",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": null,
+   "google_canonical": null
   },
   {
    "cy": "/cy/llyfrgell/enwogion-cymru",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/library/enwogion-cymru",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": null,
+   "google_canonical": null
   },
   {
    "cy": "/cy/trefi/gorseinon",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/towns/gorseinon",
+   "verdict": "NEUTRAL",
+   "coverage": "Crawled - currently not indexed",
+   "last_crawl": "2026-11-16T12:35:14Z",
+   "google_canonical": "https://historyofwales.cymru/en/towns/gorseinon"
   },
   {
    "cy": "/cy/pobl/iolo-morganwg",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/people/iolo-morganwg",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": null,
+   "google_canonical": null
   },
   {
    "cy": "/cy/lleoedd/menai",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/places/menai",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-16T12:58:46Z",
+   "google_canonical": "https://historyofwales.cymru/en/places/menai"
   },
   {
    "cy": "/cy/trefi/aberdaron",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/towns/aberdaron",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": null,
+   "google_canonical": null
   },
   {
    "cy": "/cy/lleoedd/aberfan",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/places/aberfan",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-16T12:23:56Z",
+   "google_canonical": "https://historyofwales.cymru/en/places/aberfan"
   },
   {
    "cy": "/cy/trefi/port-talbot",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/towns/port-talbot",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-19T03:12:12Z",
+   "google_canonical": "https://historyofwales.cymru/en/towns/port-talbot"
   },
   {
    "cy": "/cy/lleoedd/chepstow",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/places/chepstow",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-16T12:46:48Z",
+   "google_canonical": "https://historyofwales.cymru/en/places/chepstow"
   },
   {
    "cy": "/cy/pobl/catherine-zeta-jones",
-   "error": "HTTP Error 403: Forbidden"
+   "en": "/en/people/catherine-zeta-jones",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-17T00:57:22Z",
+   "google_canonical": "https://historyofwales.cymru/en/people/catherine-zeta-jones"
   }
  ],
  "countries": [
