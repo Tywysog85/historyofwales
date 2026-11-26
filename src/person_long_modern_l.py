@@ -110,7 +110,7 @@ CITES["pm-rond-cy"] = src("Wicipedia", "Wicipedia", "Ron Davies", "Welsh Wikiped
                           url="https://cy.wikipedia.org/wiki/Ron_Davies", lang="cy")
 LONG["ron-davies"] = dict(
     en=[
-        "Ron Davies of Machen is remembered as the architect of devolution. As Secretary of State for Wales he led the Yes campaign of 1997 and steered through Parliament the law that created the National Assembly for Wales.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes,g17-bbc-davies-2003]]",
+        "Ron Davies of Machen is remembered as the architect of devolution. As Secretary of State for Wales he led the Yes campaign of 1997 and steered through Parliament the law that created the National Assembly for Wales.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]",
         "|| Born | 1946, Machen[[cite:g59-bbc-rdavies-1998,g59-bbc-rdavies-2002]]",
         "|| Offices | MP for Caerphilly from 1983; Secretary of State for Wales from 1997; Assembly Member for Caerphilly from 1999[[cite:g17-bbc-davies-quits,g16-bbc-devo20]]",
         "|| Bardic name | Ron o Vachen, Gorsedd of the Bards, 1998[[cite:g59-bbc-rdavies-1998]]",
@@ -128,7 +128,7 @@ LONG["ron-davies"] = dict(
         "In 1999 his native Caerphilly elected him to the new Assembly.[[cite:g59-bbc-rdavies-2002]] His saying that devolution is “a process, not an event” meant that more powers would come to Wales over time.[[cite:g17-senedd-20quotes]] Later he served Caerphilly again as a councillor.[[cite:g59-bbc-rdavies-2010]]",
     ],
     cy=[
-        "Cofir Ron Davies o Fachen fel pensaer datganoli. Fel Ysgrifennydd Gwladol Cymru arweiniodd ymgyrch Ie 1997 a llywio drwy’r Senedd y gyfraith a greodd Gynulliad Cenedlaethol Cymru.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes,g17-bbc-davies-2003]]",
+        "Cofir Ron Davies o Fachen fel pensaer datganoli. Fel Ysgrifennydd Gwladol Cymru arweiniodd ymgyrch Ie 1997 a llywio drwy’r Senedd y gyfraith a greodd Gynulliad Cenedlaethol Cymru.[[cite:g17-bbc-davies-quits,g17-senedd-20quotes]]",
         "|| Ganed | 1946, Machen[[cite:g59-bbc-rdavies-1998,g59-bbc-rdavies-2002]]",
         "|| Swyddi | Aelod Seneddol Caerffili o 1983; Ysgrifennydd Gwladol Cymru o 1997; Aelod Cynulliad Caerffili o 1999[[cite:g17-bbc-davies-quits,g16-bbc-devo20]]",
         "|| Enw barddol | Ron o Vachen, Gorsedd y Beirdd, 1998[[cite:g59-bbc-rdavies-1998]]",
