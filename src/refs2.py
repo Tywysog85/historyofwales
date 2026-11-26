@@ -385,6 +385,7 @@ PAGES = {
 PAGES["topic-law"] = PAGES["laws"]
 PAGES["welsh-overseas"] = dict(REFS["world"], dwb=["michael-d-jones", "lewis-jones-patagonia", "edwyn-cynrig-roberts"])  # the Welsh overseas landing page (src/overseas.py)
 PAGES["trail-song"] = PAGES["topic-music"]
+PAGES["explore-learning"] = PAGES["welsh"]  # Language and Learning, with its story of Cymraeg (src/hub_reads.py)
 PAGES["trail-women"] = PAGES["topic-women"]
 
 # kings-<realm>.html -> which list
