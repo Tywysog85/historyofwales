@@ -90,6 +90,8 @@ import wallace as _WALR  # noqa: E402
 REF.REFS.update(_WALR.REFS)  # reading list for the William Wallace long read
 import losttribes as _LTR  # noqa: E402
 REF.REFS.update(_LTR.REFS)  # reading list for the lost tribes long read
+import cromwell as _OCWR  # noqa: E402
+REF.REFS.update(_OCWR.REFS)  # reading list for Oliver Cromwell's Welsh roots
 import mac as _MACR  # noqa: E402
 REF.REFS.update(_MACR.REFS)  # reading lists for the MAC and Free Wales Army long reads
 import writers as WRT  # noqa: E402  (the writers who recorded early Wales: their block, long read and reading list)
@@ -2215,7 +2217,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
-    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war"]),
+    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
