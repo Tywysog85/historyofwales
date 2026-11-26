@@ -892,3 +892,41 @@ REFS["neglected-british-history"] = dict(dwb=["geoffrey-of-monmouth", "gutun-owa
      "Petrie’s memoirs, with his own short account of his work on British history.",
      "Atgofion Petrie, gyda’i hanes byr ei hun am ei waith ar hanes Prydain."),
 ])
+REFS["peter-roberts-chronicle"] = dict(dwb=["geoffrey-of-monmouth"], items=[  # Peter Roberts (src/defenders.py)
+    (P, "Peter Roberts (trans.)", "The Chronicle of the Kings of Britain; translated from the Welsh copy attributed to Tysilio", "E. Williams, London, 1811",
+     "Roberts’s translation, with his preface and dissertations in defence of the Welsh history; free to read in full.",
+     "Cyfieithiad Roberts, gyda’i ragair a’i draethodau yn amddiffyn yr hanes Cymraeg; i’w ddarllen yn llawn am ddim.", "https://archive.org/details/chronicleofkings00tysiuoft"),
+    (P, "Peter Roberts", "A Sketch of the Early History of the Cymry, or Ancient Britons, from the Year 700 before Christ to A.D. 500", "London, 1803",
+     "His first history of the Cymry from their own records, in full in this site’s Library.",
+     "Ei hanes cyntaf o’r Cymry o’u cofnodion eu hunain, yn llawn yn Llyfrgell y wefan hon."),
+    (P, "Peter Roberts", "Cambrian Popular Antiquities", "London, 1815",
+     "The customs, games and old ways of the people of Wales, with coloured plates.",
+     "Arferion, chwaraeon a hen ffyrdd pobl Cymru, gyda phlatiau lliw."),
+    (P, "W. M. Flinders Petrie", "Neglected British History", "Proceedings of the British Academy, vol. VIII (1917–18)",
+     "Petrie’s paper, worked from Roberts’s translation.", "Papur Petrie, a weithiwyd o gyfieithiad Roberts.", "https://archive.org/details/neglectedbritish00petr"),
+])
+REFS["acton-griscom-geoffrey"] = dict(dwb=["geoffrey-of-monmouth"], items=[  # Acton Griscom (src/defenders.py)
+    (P, "Acton Griscom and Robert Ellis Jones", "The Historia Regum Britanniae of Geoffrey of Monmouth, with Contributions to the Study of its Place in Early British History", "Longmans, Green and Co., London and New York, 1929",
+     "Geoffrey’s Latin, Canon Jones’s literal English of the Welsh chronicle in Jesus College MS LXI, and Griscom’s case for the ancient British book; free to read in full.",
+     "Lladin Sieffre, Saesneg llythrennol y Canon Jones o’r cronicl Cymraeg yn llawysgrif LXI Coleg Iesu, ac achos Griscom dros yr hen lyfr Brythonig; i’w ddarllen yn llawn am ddim.", "https://archive.org/details/thehistoriaregumgriscom"),
+    (P, "W. M. Flinders Petrie", "Neglected British History", "Proceedings of the British Academy, vol. VIII (1917–18)",
+     "The appeal that Griscom answered.", "Yr apêl a atebodd Griscom.", "https://archive.org/details/neglectedbritish00petr"),
+    GEOFFREY,
+])
+REFS["john-morris-age-of-arthur"] = dict(dwb=[], items=[  # John Morris (src/defenders.py)
+    (P, "John Morris (1913–1977)", "The Age of Arthur: A History of the British Isles from 350 to 650", "Weidenfeld and Nicolson, London, 1973",
+     "Morris’s history of the islands from 350 to 650, built around Arthur, from the Welsh poems, annals and genealogies and the finds in the ground.",
+     "Hanes Morris o’r ynysoedd o 350 hyd 650, wedi’i adeiladu o gwmpas Arthur, o’r cerddi, yr annalau a’r achau Cymraeg a’r darganfyddiadau yn y ddaear.", "https://archive.org/details/ageofarthurhisto0000morr_u7x0"),
+    (P, "John Morris (1913–1977), ed. and trans.", "Nennius: British History and the Welsh Annals", "Phillimore, Chichester, 1980",
+     "His own edition and English translation of the Historia Brittonum and the Annales Cambriae.",
+     "Ei argraffiad a’i gyfieithiad Saesneg ei hun o’r Historia Brittonum a’r Annales Cambriae."),
+])
+REFS["bill-cooper-after-the-flood"] = dict(dwb=["geoffrey-of-monmouth"], items=[  # Bill Cooper (src/defenders.py)
+    (P, "Bill Cooper", "After the Flood: The Early Post-Flood History of Europe Traced Back to Noah", "New Wine Press, Chichester, 1995",
+     "Cooper’s book on Nennius, the Welsh chronicles and the line of the British kings.",
+     "Llyfr Cooper ar Nennius, y croniclau Cymraeg a llinach brenhinoedd y Brythoniaid.", "https://archive.org/details/afterfloodearlyp0000coop"),
+    (P, "Acton Griscom and Robert Ellis Jones", "The Historia Regum Britanniae of Geoffrey of Monmouth", "Longmans, Green and Co., 1929",
+     "The list of Welsh chronicles that Cooper reprinted.", "Y rhestr o groniclau Cymraeg a ailargraffodd Cooper.", "https://archive.org/details/thehistoriaregumgriscom"),
+    (P, "Peter Roberts (trans.)", "The Chronicle of the Kings of Britain", "E. Williams, London, 1811",
+     "The English of the Welsh Brut of Tysilio.", "Saesneg Brut Tysilio.", "https://archive.org/details/chronicleofkings00tysiuoft"),
+])

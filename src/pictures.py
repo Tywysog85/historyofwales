@@ -147,6 +147,10 @@ PAGE = {
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
     "story-tolkien-and-cymraeg.html": "g:trea-red-book",  # Tolkien and Cymraeg: the old Welsh books he loved
     "story-neglected-british-history.html": "g:holy-basingwerk",  # Petrie: the best text of Tysilio is in the Book of Basingwerk
+    "story-peter-roberts-chronicle.html": "g:trea-red-book",  # Roberts: the Welsh Brut of the kings (src/defenders.py)
+    "story-acton-griscom-geoffrey.html": "c:Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg",  # Griscom: the Welsh chronicles at Jesus College
+    "story-john-morris-age-of-arthur.html": "g:person-arthur",  # Morris: Arthur
+    "story-bill-cooper-after-the-flood.html": "c:Catgualart fili' catguolaum obiit.png",  # Cooper: Harley MS 3859, the manuscript of Nennius
     "story-welsh-presidents.html": "g:land-yr-wyddfa",  # Jefferson: "from near the mountain of Snowdon"
     "story-madog.html": "g:land-south-stack",
     "story-caradog.html": "g:person-caratacus",
