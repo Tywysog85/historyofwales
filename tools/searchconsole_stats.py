@@ -133,7 +133,9 @@ def inspect_twins(token, site, cy_pages, most=15):
             continue
         seen.add(page)
         try:
-            with urllib.request.urlopen("https://historyofwales.cymru" + page, timeout=30) as r:
+            req = urllib.request.Request("https://historyofwales.cymru" + page,
+                                         headers={"User-Agent": "Mozilla/5.0 (History of Wales stats)"})
+            with urllib.request.urlopen(req, timeout=30) as r:
                 html = r.read(20000).decode("utf-8", "replace")
             en = re.search(r'hreflang="en" href="([^"]+)"', html).group(1)
             d = call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", token,
