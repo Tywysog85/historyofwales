@@ -104,6 +104,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Myvyrian Archaiology prose by page ranges (26 Nov 2026)
+`tools/library/make_myvyrian.py`: `PROSE_PAGES` lists page ranges, `PROSE_PARTS` starts each chapter by page from p. 476 (the Bruts have no headings). Add garbled headings to `HEAD_FIX` (None drops a line). Then `vote_slips.py --freq` and build. Chunk 3 = pp. 602–750 (Chronicle of the Princes to the parishes).
+
 ### Age pages to ten minutes, and pictures in top-ups (26 Nov 2026)
 Age pages: append ROMAN_EN/ROMAN_CY-style lists in `src/ages_gsd.py` (it adds them to `ages9.<AGE>` story once, guarded); sources go in a five_ten_* file with `ADD = {}`. Age stories use `paras()`, so no `!! <id>` pictures there. On person/event/place top-ups, `!! <gallery id>` lines (same in en and cy) become in-text pictures. Use only ids from gallery_photos.py that aren't on the page yet.
 

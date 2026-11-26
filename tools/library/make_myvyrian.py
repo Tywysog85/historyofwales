@@ -63,8 +63,17 @@ PROSE_PARTS = [
     (517, "brut-5", "Brut Gruffudd ab Arthur V: Emrys, Myrddin and Uthr Bendragon", "Brut Gruffudd ab Arthur V: Emrys, Myrddin ac Uthr Bendragon"),
     (529, "brut-6", "Brut Gruffudd ab Arthur VI: Arthur", "Brut Gruffudd ab Arthur VI: Arthur"),
     (544, "brut-7", "Brut Gruffudd ab Arthur VII: from Arthur to Cadwaladr", "Brut Gruffudd ab Arthur VII: o Arthur hyd Gadwaladr"),
+    (602, "tywysogion-1", "Brut y Tywysogion, the Chronicle of the Princes, part 1", "Brut y Tywysogion, rhan 1"),
+    (619, "tywysogion-2", "Brut y Tywysogion, the Chronicle of the Princes, part 2", "Brut y Tywysogion, rhan 2"),
+    (636, "tywysogion-3", "Brut y Tywysogion, the Chronicle of the Princes, part 3", "Brut y Tywysogion, rhan 3"),
+    (652, "saeson-1", "Brut y Saeson, the Chronicle of the Saxons, part 1", "Brut y Saeson, rhan 1"),
+    (669, "saeson-2", "Brut y Saeson, the Chronicle of the Saxons, part 2", "Brut y Saeson, rhan 2"),
+    (685, "aberpergwm-1", "Brut y Tywysogion as the wars were (the Aberpergwm copy), part 1", "Brut y Tywysogion val y bu ryfeloedd (llyfr Aberpergwm), rhan 1"),
+    (701, "aberpergwm-2", "Brut y Tywysogion as the wars were (the Aberpergwm copy), part 2", "Brut y Tywysogion val y bu ryfeloedd (llyfr Aberpergwm), rhan 2"),
+    (716, "brechfa-gruffudd", "Brut Ieuan Brechfa and the Life of Gruffudd ap Cynan", "Brut Ieuan Brechfa a Buchedd Gruffudd ap Cynan"),
+    (735, "parthau", "Parthau Cymru and the names of the parishes of Wales", "Parthau Cymru a Henwau Plwyvau Cymru"),
 ]
-PROSE_PAGES = [(383, 431), (476, 601)]
+PROSE_PAGES = [(383, 431), (476, 601), (602, 750)]
 # the site's own pages about a part: (about, also)
 LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-02": ("person-taliesin.html", ["legend-taliesin.html"]),
          "poems-03": ("person-taliesin.html", ["event-armes-prydein.html", "event-taliesin-sings-for-urien.html"]),
@@ -74,7 +83,8 @@ LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-
          "poems-15": ("person-gruffudd-ab-yr-ynad-coch.html", []), "prose-01": ("triads.html", []),
          "prose-02": ("text-third-triads.html", []), "prose-03": ("text-bonedd.html", []),
          "brut-1": ("story-brutus.html", []), "brut-5": ("person-myrddin.html", []), "brut-6": ("person-arthur.html", []),
-         "brut-7": ("person-cadwaladr.html", [])}
+         "brut-7": ("person-cadwaladr.html", []), "tywysogion-1": ("book-brut-tywysogion.html", []),
+         "brechfa-gruffudd": ("person-gruffudd-ap-cynan.html", [])}
 SMALL = {"a", "ac", "ab", "ap", "ai", "a’i", "am", "ar", "at", "i", "ir", "i’r", "o", "or", "o’r", "y", "yr", "yn", "yng", "ym",
          "ae", "a’u", "mab", "uab", "vab", "fab", "ferch", "verch", "and", "the", "of", "to", "on", "in", "with", "ei", "eu", "gan", "dros", "rhwng", "wrth"}
 
@@ -293,7 +303,9 @@ HEAD_WORDS = {"Mamvnad": "Marwnad", "Mabwnad": "Marwnad", "Maewnad": "Marwnad", 
               "Fva": "Fwa", "Ihopcyn": "i Hopcyn", "Iorwth": "Iorwerth", "Aewyrein": "Arwyrein", "Eirid": "Ririd",
               "Varwtiad": "Varwnad", "Varynat": "Varwnat", "Iton": "Idon", "Dduvv": "Dduw", "Dduv": "Dduw", "Gennilltn": "Gennillyn",
               "Grufful": "Gruffut", "Marunad": "Marwnad", "Ynglynion": "Englynion", "Ddull": "Dduw", "Ddu'w": "Dduw"}
-HEAD_FIX = {"Drioedd Ynys Peydain": "Llyma Drioedd Ynys Prydain", "Llyma": None, "A Collection Historical Documents": "A Collection of Historical Documents",
+HEAD_FIX = {"Beut y Saeson": "Brut y Saeson", "Vrut y Tywysogion": None, "Brut Leuan Brechfa": "Brut Ieuan Brechfa",
+            "Buchedd Hanes Geuffudd ab Cynan": "Buchedd neu Hanes Gruffudd ab Cynan", "Parthaü Cymru": "Parthau Cymru", "Par Thau Cymru": None,
+            "Henwau Plwyvau Cymrü": "Henwau Plwyvau Cymru", "Drioedd Ynys Peydain": "Llyma Drioedd Ynys Prydain", "Llyma": None, "A Collection Historical Documents": "A Collection of Historical Documents",
             "Amr Ywi Aeth Au Pr Trioedd Blaenorol": "Amrywiaethau i’r Trioedd Blaenorol", "Waht": None, "Der": None, "Xxru": None, "Viti": None, "Môu": None, "I Anrhyfeddodau Alexan-": "Anrhyfeddodau Alexander",
             "Khas Wjutuxok Dschrkxt Gwarchan Maelderw": "Gwarchan Maelderw", "Breud D Gwalchmai": "Breuddwyd Gwalchmai",
             "Canu y y Vein Kyueilyawc": "Canu y Ywein Kyueilyawc", "Ail Vyrein": "Arwyrein", "Aw Dyl": "Awdyl",
@@ -351,8 +363,8 @@ def build(pages):
                 for p in PARTS_ALL]
     k = 0
     for kind, val, n in bl:
-        if (kind == "head" or (kind == "prose" and PARTS_ALL[k + 1 if k + 1 < len(PARTS_ALL) else k][1].startswith("brut"))) \
-                and k + 1 < len(PARTS_ALL) and n >= starts[k + 1]:   # the Brut has no titles: its parts begin by page
+        if (kind == "head" or (kind == "prose" and starts[min(k + 1, len(starts) - 1)] >= 476)) \
+                and k + 1 < len(PARTS_ALL) and n >= starts[k + 1]:   # the chronicles have few titles: from p. 476 parts begin by page
             k += 1
         ch = chapters[k]
         if kind == "head":
