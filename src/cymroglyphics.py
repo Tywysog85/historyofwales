@@ -8,7 +8,8 @@ authors page, linked to its page in the shop, so a new Cymroglyphics book needs 
 
 Checked 2026-11-16 from the shop's own product pages as search engines list them, with Blackwell's, Google Books and
 Amazon for authors, editions and years. Left out at Ifan's request: Architecture of Power, and Honest to God by Tony
-John. Not books, so not listed: the Wales History in Bondage DVD and the Garth 1921 map.
+John. Not books, so not listed: the Wales History in Bondage DVD and the Garth 1921 map. The section is the shop's shelf (Ifan, 26 Nov 2026): Orton's St Patrick Identified and Robert Shaw's Traces of
+Troinovantum are sold there; Thomas Jones's 1688 dictionary is not Wilson and Blackett's and stays on its own shelf.
 """
 B = "b"   # a book by a historian (same as refs.B)
 
@@ -27,19 +28,19 @@ SHOP = {
     "Empress Helen, the True Cross and the Star Map of West Wales": 99,
     "Why Set Out to Find King Arthur Anyway?": 100,
     "The Military Campaigns of King Arthur II": 101,
-    "The British Language in its Lustre, or a Copious Dictionary of Welsh and English": 106,
     "Arthur the War King": 111,
     "Pyramid: Secrets of an Ancient Marvel": 115,
+    "Traces of Troinovantum": URL.replace("product/product&product_id=", "product/search&search=Troinovantum"),  # product number not known yet: the shop's search
 }
 
 
 def shop(title):
     """The book's page in the Cymroglyphics shop, or "" when the shop does not sell it."""
     n = SHOP.get(title)
-    return f"{URL}{n}" if n else ""
+    return n if isinstance(n, str) else f"{URL}{n}" if n else ""
 
 
-SECTION = ("Cymroglyphics: the books of Wilson and Blackett", "Cymroglyphics: llyfrau Wilson a Blackett")
+SECTION = ("Cymroglyphics: books from the store of Wilson and Blackett", "Cymroglyphics: llyfrau o siop Wilson a Blackett")
 INTRO = ("Cymroglyphics keeps the work of Alan Wilson and Baram Blackett in print: their books on Arthur, the kings of "
          "the Britons, the first Christians of Britain and the old tongue of the Britons, with the essays and books "
          "of those who carry their work on, Ross Broadstock among them. Its shop is the online store of Britain’s Hidden "
