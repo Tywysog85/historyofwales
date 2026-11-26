@@ -232,10 +232,17 @@ def fix_page(name, html):
 HEAD_FIXED = {}
 
 
+# Descriptions Ifan approved word for word: left exactly as written
+HEAD_AS_WRITTEN = {
+    "The history of Wales told from the original records: the Brut, Nennius, Gildas and the old poets, "
+    "with over 6,000 pages in English and Cymraeg.",   # home page (Ifan, 26 Nov 2026)
+}
+
+
 def head_text(t, limit):
     """Search titles and descriptions keep the word "Welsh", which is what English searchers type (Ifan, 26 Nov 2026):
     they are not changed to Cymraeg / the Cymry, and one written with Cymraeg or the Cymry and no "Welsh" gets it added."""
-    if "Welsh" in t or "Cymr" not in t:
+    if "Welsh" in t or "Cymr" not in t or t in HEAD_AS_WRITTEN:
         return t
     new = FIRST_LANG.sub("Cymraeg (Welsh)", t, count=1)
     if new == t:

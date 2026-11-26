@@ -14,7 +14,7 @@ property. Details: notes/searchconsole.md.
 Standard library only (it signs Google's RS256 token itself), so it runs with any Python 3 on Windows or Linux.
 Google's numbers run about 2 days behind, so "this week" is the 7 newest days Google has.
 """
-import argparse, base64, datetime as dt, hashlib, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, base64, datetime as dt, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
 API = "https://searchconsole.googleapis.com/webmasters/v3"
@@ -124,6 +124,31 @@ def query(token, site, start, end, dims, limit=1000):
             return rows
 
 
+def inspect_twins(token, site, cy_pages, most=15):
+    """For the Cymraeg pages English searches landed on, ask URL Inspection whether Google has the English twin
+    (read from the live page's hreflang="en" link). A failure here only skips the check."""
+    out, seen = [], set()
+    for page in cy_pages:
+        if page in seen or len(out) >= most:
+            continue
+        seen.add(page)
+        try:
+            req = urllib.request.Request("https://historyofwales.cymru" + page,
+                                         headers={"User-Agent": "Mozilla/5.0 (History of Wales stats)"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                html = r.read(20000).decode("utf-8", "replace")
+            en = re.search(r'hreflang="en" href="([^"]+)"', html).group(1)
+            d = call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", token,
+                     {"inspectionUrl": en, "siteUrl": site})
+            ix = d.get("inspectionResult", {}).get("indexStatusResult", {})
+            out.append({"cy": page, "en": en.replace("https://historyofwales.cymru", ""),
+                        "verdict": ix.get("verdict"), "coverage": ix.get("coverageState"),
+                        "last_crawl": ix.get("lastCrawlTime"), "google_canonical": ix.get("googleCanonical")})
+        except (SystemExit, Exception) as e:
+            out.append({"cy": page, "error": str(e)[:200]})
+    return out
+
+
 def sums(rows):
     imp = sum(r["impressions"] for r in rows)
     clk = sum(r["clicks"] for r in rows)
@@ -200,6 +225,16 @@ def main():
     devices = row_list(query(token, site, this_from, last, ["device"]), "device")
     for p in pages:
         p["page"] = p["page"].replace("https://historyofwales.cymru", "") or "/"
+    # Which searches showed a Cymraeg page, and the Cymraeg share of each day (English-first check, 26 Nov 2026)
+    cy_searches = [{"search": r["keys"][0], "page": r["keys"][1].replace("https://historyofwales.cymru", ""),
+                    "impressions": int(r["impressions"]), "position": round(r["position"], 1)}
+                   for r in query(token, site, this_from, last, ["query", "page"]) if "/cy/" in r["keys"][1]]
+    cy_searches.sort(key=lambda r: -r["impressions"])
+    twins = inspect_twins(token, site, [r["page"] for r in cy_searches])
+    cy_share = {}
+    for r in query(token, site, last - dt.timedelta(days=13), last, ["date", "page"]):
+        d = cy_share.setdefault(r["keys"][0], {"en": 0, "cy": 0})
+        d["cy" if "/cy/" in r["keys"][1] else "en"] += int(r["impressions"])
 
     out = {"site": site, "newest_day": str(last),
            "this_week": dict(this_w, start=str(this_from), end=str(last)),
@@ -207,7 +242,9 @@ def main():
            "since_start": dict(all_t, start=days[0]["keys"][0], end=str(last)),
            "days": [{"day": r["keys"][0], "impressions": int(r["impressions"]), "clicks": int(r["clicks"]),
                      "position": round(r["position"], 1)} for r in days],
-           "searches": queries, "pages": pages, "countries": countries, "devices": devices}
+           "searches": queries, "pages": pages, "cy_searches": cy_searches[:100],
+           "cy_share_by_day": dict(sorted(cy_share.items())),
+           "english_twins_in_google": twins, "countries": countries, "devices": devices}
 
     def line(name, w):
         return (f"{name:<11}{w['start']} to {w['end']}:  {w['impressions']:>7,} impressions  {w['clicks']:>5,} clicks"
@@ -225,6 +262,10 @@ def main():
     print(f"\nTop {a.top} pages this week (of {len(pages)}):")
     for p in pages[:a.top]:
         print(f"  {p['impressions']:>6} seen  {p['clicks']:>4} clicks  place {p['position']:>5}  {p['page']}")
+    print("\nCymraeg pages' share of impressions, each day:  " +
+          ", ".join(f"{k[5:]} {v['cy']}/{v['cy'] + v['en']}" for k, v in out["cy_share_by_day"].items()))
+    for t in out["english_twins_in_google"]:
+        print(f"  English twin of {t['cy']}: {t.get('coverage') or t.get('error')}")
     print("\nCountries:  " + ", ".join(f"{c['country'].upper()} {c['impressions']}" for c in countries[:10]))
     print("Devices:    " + ", ".join(f"{c['device'].lower()} {c['impressions']}" for c in devices))
     if a.json:
