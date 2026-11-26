@@ -86,6 +86,7 @@ RULES = [   # (name, pattern, replacement); order matters
     ("Welsh name for", re.compile(r"\bWelsh names? for\b"), lambda m: m.group(0).replace("Welsh", "Cymraeg")),
     ("Welsh for", re.compile(r"\b(is|was|are|were|the|The|in|means|meaning|’s|old|Old|modern|plain|simply|just|literally) Welsh for\b"), r"\1 Cymraeg for"),
     ("Welsh is / was", re.compile(SUBJ_PREV + r"Welsh" + SUBJ_NEXT), "Cymraeg"),
+    ("in the Welsh of", re.compile(r"\b([Ii]n|[Ii]nto|from) the (printed |original |old |medieval |Middle |Old )?Welsh(?= of (?:the )?[A-Z])(?! of (?:the )?(?:North|South|West|East|Marches|March|Borders?|Valleys?|Hills?|Uplands?|Lowlands?|Gwent|Gwynedd|Powys|Dyfed|Deheubarth|Morgannwg|Glamorgan|Ceredigion|Brycheiniog|Wales|Patagonia|America|London|Liverpool|Pennsylvania)\b)"), lambda m: m.group(1) + " the " + (m.group(2) or "") + "Cymraeg"),
     # the people
     ("the Welsh (people)", re.compile(r"\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
     ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),
@@ -106,6 +107,11 @@ def fix_text(t, page=""):
     """Apply the rules to one piece of plain English text (no tags inside)."""
     if "Welsh" not in t:
         return t
+    # run twice, the rule must change nothing more (site check, 26 Nov 2026: "Cymry (the Cymry (the Welsh))" on 1,301 pages):
+    # the "(Welsh)" and "(the Welsh)" that the first mention adds are kept out of the rules
+    t = t.replace("(the Welsh)", "\x00P").replace("(Welsh)", "\x00L")
+    if "Welsh" not in t:
+        return t.replace("\x00P", "(the Welsh)").replace("\x00L", "(Welsh)")
     for name, rx, rep in RULES:
         new, n = rx.subn(rep, t)
         if n:
@@ -113,6 +119,7 @@ def fix_text(t, page=""):
             EXAMPLES.setdefault(name, []).append((page, t.strip()[:160], new.strip()[:160])) if len(EXAMPLES.get(name, [])) < 400 else None
             t = new
     t = ARTICLE.sub(lambda m: m.group(1)[0] + " " + m.group(2), t)   # "an Cymro" never; "a Cymro"
+    t = t.replace("\x00P", "(the Welsh)").replace("\x00L", "(Welsh)").replace("Cymraeg (Cymraeg)", "Cymraeg (Welsh)")   # "Welsh (Cymraeg)" in a glossary
     for m in COMPOUND.finditer(t):
         COMPOUNDS.setdefault(page, []).append(t[max(0, m.start() - 40):m.end() + 30].strip())
     for m in WATCH.finditer(t):   # what is left that still looks like the language, for the build to list
@@ -145,14 +152,15 @@ def _split_quotes(s, quote):
 
 # "Welsh" for Google (Ifan, 26 Nov 2026): Cymraeg and the Cymry stay in the text, but the first mention of each in a
 # page's own paragraphs says what they are in the word English searchers type: "Cymraeg (Welsh)", "the Cymry (the Welsh)".
-FIRST_LANG = re.compile(r"\bCymraeg\b(?![-‑\w’']|\s*\()")
+FIRST_LANG = re.compile(r"(?<!\()\bCymraeg\b(?![-‑\w’']|\s*\()")   # not "(Cymraeg: ‘…’)", already a bracket
 FIRST_PEOPLE = re.compile(r"\b([Tt])he Cymry\b(?![-‑\w’']|\s*\()")
 FIRSTS = {"lang": 0, "people": 0}
 
 
 def fix_html(html, page="", skip_ranges=(), first=False):
     parts, stack, pos, quote = [], [], 0, 0
-    need = {"lang": first, "people": first}
+    # once a page has its "(Welsh)" it never gets a second one, however often the rule runs (build.py runs it twice)
+    need = {"lang": first and "Cymraeg (Welsh)" not in html, "people": first and "Cymry (the Welsh)" not in html}
 
     def firsts(t):
         """The first "Cymraeg" and "the Cymry" in the page's own paragraphs (inside <main>, in a <p>) get "(Welsh)"."""
@@ -286,3 +294,21 @@ def report():
     if COMPOUNDS:
         lines.append(f"  'Cymraeg-language' / 'Cymraeg-medium' is not English, please reword on {len(COMPOUNDS)} page(s): " + "; ".join(f"{p}: …{v[0]}…" for p, v in list(COMPOUNDS.items())[:5]))
     return "\n".join(lines)
+
+
+# The build stops on these (site check, 26 Nov 2026): an explanation inside an explanation, or the people's name
+# where the language is meant ("in the Cymry of the Myvyrian ... and the English of Peter Roberts").
+NESTED = re.compile(r"\((?:the )?(?:Cymry|Cymraeg|Welsh) \((?:the )?(?:Welsh|Cymry|Cymraeg)\)|(?:Cymry|Cymraeg) \((?:the )?(?:Cymry|Cymraeg)\b|\((?:the )?Welsh\)\s*\((?:the )?Welsh\)")
+WRONG_LANG = re.compile(r"\b(?:in|into) the Cymry(?: \(the Welsh\))? of (?:the )?(?!Scandinavia|North|South|West|East|March|Valleys|Hills|Wales|Patagonia|America)[A-Z]|\b(?:in|into|from) the Cymry(?: \(the Welsh\))? (?:and|or) the (?:English|Latin)\b(?! (?:were|had|fought|met|made|lived|alike|both|together))|\bthe Cymry (?:text|original|translation|words?|version)\b")
+
+
+def check(pages):
+    """Problems in the built English pages: a list of (page, bit of text). build.py stops if any are found."""
+    bad = []
+    for name, html in pages.items():
+        if not isinstance(html, str) or not name.endswith(".html") or name.startswith("cy/"):
+            continue
+        for rx in (NESTED, WRONG_LANG):
+            for m in rx.finditer(html):
+                bad.append((name, html[max(0, m.start() - 40):m.end() + 30].replace("\n", " ")))
+    return bad

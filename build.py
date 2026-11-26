@@ -3643,6 +3643,10 @@ PLAY_DATA = dict(
 
 def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, with_map=False):
     data = dict(PLAY_DATA)
+    if kind == "daily":   # a fixed puzzle for each date (src/dailyfix.py, site check 26 Nov 2026)
+        import dailyfix
+        from zoneinfo import ZoneInfo
+        data["DAY"] = dailyfix.window(PLAY_DATA["EV"], datetime.datetime.now(ZoneInfo("Europe/London")).date())
     if with_map:
         data["OUT"] = geo["outline"]
     main = (hero(era, f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae", title_en, title_cy, sub_en, sub_cy, art=art)
@@ -4097,6 +4101,10 @@ def _today_text(day, r, lang):
     y = f" {r[1]}" if r[1] is not None else ""
     title, line = (r[3], r[5]) if lang == "en" else (r[4], r[6])
     url = BASE_URL + (r[7] if r[7] else "onthisday.html")
+    if lang != "en":   # the Welsh text links the Welsh page (site check, 26 Nov 2026), not the English one
+        import routes as _R
+        pg, _, frag = (r[7] or "onthisday.html").partition("#")
+        url = BASE_URL.rstrip("/") + _R.url_for("cy/" + pg) + ("#" + frag if frag else "")
     if lang == "en":
         return f"On this day in Welsh history, {dnum} {mon}{y}: {title}.\n\n{line}\n\nRead more: {url}\n\n#WelshHistory #OnThisDay #HanesCymru #Wales"
     return f"Ar y dydd hwn yn hanes Cymru, {dnum} {mon}{y}: {title}.\n\n{line}\n\nDarllenwch fwy: {url}\n\n#HanesCymru #ArYDyddHwn #Cymru #WelshHistory"
@@ -6853,6 +6861,10 @@ def main():
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # again for the notes in the sources beside the claims
+    pages = {name: AB.fix_report_links(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # "Spotted a mistake?" names its own page and language (site check, 26 Nov 2026)
+    _cyr_bad = CYR.check(pages)   # never "Cymry (the Cymry (the Welsh))", never the Cymry for the language (site check, 26 Nov 2026)
+    if _cyr_bad:
+        sys.exit(f"Cymraeg / Cymry wording broken on {len(_cyr_bad)} place(s), fix src/cymraeg_rule.py or the text: " + "; ".join(f"{p}: …{t}…" for p, t in _cyr_bad[:10]))
     if CYR.report():
         print(CYR.report())
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)

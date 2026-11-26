@@ -11,6 +11,7 @@ The settings below are the only things that ever need changing by hand.
 (src/seo.py keeps a fingerprint of every page in seo-lastmod.json) and the date moves on only when the words or
 pictures on that page really change. Menus, styles, the "New" badges and this author line do not count.
 """
+import re
 import urllib.parse
 
 # ---------- settings ----------
@@ -267,7 +268,7 @@ def about_page():
         "<b>The weekly email.</b> If you sign up, your email address is kept by Brevo, a French company that sends the email for me, so it stays under European data protection law. I use it only to send that email, and never pass it on or sell it. Every email has a link to leave the list at once. Like most email services, Brevo can record whether an email is opened and which of its links are clicked.",
         "<b>The weekly quiz leaderboard.</b> If you put your score on the leaderboard, I keep the nickname you choose, your score, your time and a random code your browser makes so that each player counts once a week. Nothing else: no name, no email address, and your computer’s address is not stored. It is kept by Cloudflare, which runs the leaderboard for me, and each week’s board is deleted twelve weeks after that week ends. Looking at the leaderboard only reads it, and playing without adding your score stores nothing.",
         "<b>Pictures from YouTube and Wikimedia.</b> The fonts and code, and nearly all the pictures, come from this site itself. There are two exceptions. The Videos page shows each video’s small picture straight from YouTube (Google), so loading that small picture tells YouTube your computer’s address and that the picture was shown. No YouTube player or YouTube cookies are loaded on this site: clicking a picture opens the video on YouTube’s own website. A few photographs, including some on the home page, are shown straight from Wikimedia Commons, the free picture library, which can likewise see that the picture was loaded. Apart from these pictures and the services named above (GoatCounter, Cloudflare, Brevo and the leaderboard), nothing is fetched from other companies. The site is hosted by Cloudflare Pages; like any web host, Cloudflare keeps short server logs, including addresses of the computers that visit, for security.",
-        "<b>On your own device.</b> Your progress in the games, your choice of language, and your journey through the site are kept only in your own browser and are never sent to me.",
+        "<b>On your own device.</b> Your progress in the games, your choice of language, and your journey through the site are kept only in your own browser and are never sent to me. The one exception is a count without names: when someone starts or finishes the weekly quiz, GoatCounter is told the score (for example “weekly-score-7”), with nothing to say who played, so I can see how hard each week’s quiz was.",
         f"<b>Your rights.</b> Under UK data protection law you can ask what I hold about you, or ask me to delete it, including your email address: write to {mail}. If you are not happy with the answer, you can complain to the Information Commissioner’s Office at <a href=\"https://ico.org.uk/make-a-complaint/\">ico.org.uk</a>.",
     ]
     priv_cy = [
@@ -275,7 +276,7 @@ def about_page():
         "<b>Yr e-bost wythnosol.</b> Os ymunwch, caiff eich cyfeiriad e-bost ei gadw gan Brevo, cwmni o Ffrainc sy’n anfon yr e-bost ar fy rhan, felly mae’n aros dan gyfraith diogelu data Ewrop. Dim ond i anfon yr e-bost hwnnw y defnyddiaf ef, ac ni fyddaf byth yn ei roi i neb arall na’i werthu. Mae dolen ym mhob e-bost i adael y rhestr ar unwaith. Fel y rhan fwyaf o wasanaethau e-bost, gall Brevo gofnodi a agorwyd e-bost a pha ddolenni ynddo a gliciwyd.",
         "<b>Tabl cwis yr wythnos.</b> Os rhowch eich sgôr ar y tabl, rwy’n cadw’r llysenw a ddewiswch, eich sgôr, eich amser a chod ar hap y mae eich porwr yn ei wneud fel bod pob chwaraewr yn cyfrif unwaith yr wythnos. Dim byd arall: dim enw, dim cyfeiriad e-bost, ac ni chedwir cyfeiriad eich cyfrifiadur. Cloudflare sy’n ei gadw, gan redeg y tabl ar fy rhan, a chaiff tabl pob wythnos ei ddileu ddeuddeg wythnos ar ôl i’r wythnos honno ddod i ben. Dim ond darllen y tabl a wna edrych arno, ac nid yw chwarae heb ychwanegu eich sgôr yn cadw dim.",
         "<b>Lluniau gan YouTube a Wikimedia.</b> Daw’r ffontiau a’r cod, a bron pob llun, o’r wefan hon ei hun. Mae dau eithriad. Mae’r dudalen Fideos yn dangos llun bach pob fideo yn syth gan YouTube (Google), felly mae llwytho’r llun bach hwnnw yn dweud wrth YouTube gyfeiriad eich cyfrifiadur a bod y llun wedi’i ddangos. Nid oes chwaraewr YouTube na chwcis YouTube yn cael eu llwytho ar y wefan hon: mae clicio ar lun yn agor y fideo ar wefan YouTube ei hun. Mae ambell ffotograff, gan gynnwys rhai ar yr hafan, yn cael ei ddangos yn syth o Wikimedia Commons, y llyfrgell luniau rydd, a all yn yr un modd weld bod y llun wedi’i lwytho. Ar wahân i’r lluniau hyn a’r gwasanaethau a enwir uchod (GoatCounter, Cloudflare, Brevo a’r tabl cwis), does dim byd yn cael ei nôl gan gwmnïau eraill. Caiff y wefan ei chynnal gan Cloudflare Pages; fel unrhyw westeiwr gwe, mae Cloudflare yn cadw cofnodion gweinydd byr, gan gynnwys cyfeiriadau’r cyfrifiaduron sy’n ymweld, er mwyn diogelwch.",
-        "<b>Ar eich dyfais eich hun.</b> Dim ond yn eich porwr eich hun y cedwir eich cynnydd yn y gemau, eich dewis o iaith, a’ch taith drwy’r wefan, ac ni chânt byth eu hanfon ataf.",
+        "<b>Ar eich dyfais eich hun.</b> Dim ond yn eich porwr eich hun y cedwir eich cynnydd yn y gemau, eich dewis o iaith, a’ch taith drwy’r wefan, ac ni chânt byth eu hanfon ataf. Yr unig eithriad yw cyfrif heb enwau: pan fydd rhywun yn dechrau neu’n gorffen cwis yr wythnos, caiff GoatCounter wybod y sgôr (er enghraifft “weekly-score-7”), heb ddim i ddweud pwy a chwaraeodd, er mwyn i mi weld pa mor anodd oedd cwis pob wythnos.",
         f"<b>Eich hawliau.</b> Dan gyfraith diogelu data’r DU gallwch ofyn beth rwy’n ei gadw amdanoch, neu ofyn i mi ei ddileu, gan gynnwys eich cyfeiriad e-bost: ysgrifennwch at {mail}. Os nad ydych yn fodlon â’r ateb, gallwch gwyno i Swyddfa’r Comisiynydd Gwybodaeth yn <a href=\"https://ico.org.uk/make-a-complaint/\">ico.org.uk</a>.",
     ]
     privacy = ('<div class="ab-text l-en" lang="en">' + "".join(f"<p>{x}</p>" for x in priv_en) + "</div>"
@@ -382,3 +383,26 @@ def accessibility_page():
     return g["page"]("accessibility.html", "Accessibility statement · History of Wales",
                      "How History of Wales works with screen readers, keyboards and large text, what does not work well yet, and how to report a problem.",
                      main, era="today", og_type="website", ld=ld, active="about.html")
+
+
+_CANON = re.compile(r'<link rel="canonical" href="([^"]+)"')
+_TITLE = re.compile(r"<title>(.*?)</title>", re.S)
+
+
+def fix_report_links(name, doc):
+    """Every "Spotted a mistake?" email link names its own page, in the page's language, in the HTML itself (site check,
+    26 Nov 2026), so a copied link or a reader without JavaScript gets the right address and the Welsh prompts too."""
+    if not CORRECTIONS_EMAIL or not isinstance(doc, str) or "mailto:" + CORRECTIONS_EMAIL + "?subject=" not in doc:
+        return doc
+    import html as _h
+    import routes
+    url = g["BASE_URL"].rstrip("/") + routes.url_for(name)   # the page's real address (/cy/erthyglau/…), from its name
+    tm = _TITLE.search(doc)
+    title = _h.unescape(tm.group(1)).split(" · ")[0].strip() if tm else ""
+    if name.startswith("cy/"):
+        subj, body = "Cywiriad: " + (title or "Hanes Cymru"), f"Tudalen: {url}\n\nBeth sy’n anghywir:\n\n\nLle darllenais yr ateb cywir (llyfr, ffynhonnell neu ddolen), os oes gennych un:\n\n"
+    else:
+        subj, body = "Correction: " + (title or "History of Wales"), f"Page: {url}\n\nWhat is wrong:\n\n\nWhere I read the right answer (a book, a source or a link), if you have one:\n\n"
+    href = e("mailto:" + CORRECTIONS_EMAIL + "?" + urllib.parse.urlencode({"subject": subj, "body": body}, quote_via=urllib.parse.quote))
+    rx = re.compile(r'href="mailto:' + re.escape(CORRECTIONS_EMAIL) + r'\?subject=(?:Correction|Cywiriad)[^"]*"')
+    return rx.sub(lambda m: 'href="' + href + '"', doc)

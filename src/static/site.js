@@ -393,8 +393,9 @@
     function unsure() {
       /* sent, but no answer could be read: keep the address in the box so the reader can try again (outside review, 20 Nov 2026) */
       busy = false; btn.disabled = false; f.classList.remove("f-busy");
-      say(T("Your address has been sent, but I couldn’t confirm it from here. If no email arrives on Monday, please try again.",
-            "Mae’ch cyfeiriad wedi’i anfon, ond allwn i ddim cadarnhau hynny o’r fan hon. Os na ddaw e-bost ddydd Llun, rhowch gynnig arall arni."), "");
+      /* not "sent": a dropped connection may mean it never arrived (site check, 26 Nov 2026) */
+      say(T("I couldn’t confirm your sign-up. Please try again, or if the first email arrives on Monday you’re on the list.",
+            "Allwn i ddim cadarnhau eich bod wedi ymuno. Rhowch gynnig arall arni, neu os daw’r e-bost cyntaf ddydd Llun rydych chi ar y rhestr."), "");
     }
     function fail() {
       busy = false; btn.disabled = false; f.classList.remove("f-busy");
