@@ -75,7 +75,6 @@ battles/hirbarth
 battles/hywel-and-cynan
 battles/inkerman
 battles/isandlwana
-battles/king-johns-invasion
 battles/korea
 battles/lfhere-in-brycheiniog
 battles/llan-gors-crannog
@@ -88,9 +87,7 @@ battles/llanidloes
 battles/llansteffan
 battles/llanwenog
 battles/llwchwr
-battles/llywelyns-campaign-of-1231
 battles/llywelyns-march-on-the-south
-battles/llywelyns-siege-of-brecon
 battles/loos
 battles/lucknow
 battles/maes-garmon
