@@ -191,3 +191,4 @@ Four places: a `T(...)` line in `src/ref_towns.py` (with geo), a short `LONG["to
 
 ### Old books as sources (26 Nov 2026)
 archive.org gives the plain text of public-domain books: `https://archive.org/download/<id>/<id>_djvu.txt`. Grep it for the facts and quotes you need, cite the book's archive.org page, and quote old spelling exactly as printed.
+- Myvyrian chunk 2 (26 Nov): Brut G. ab Arthur, pp. 476–554, 7 parts. A prose part with no titles begins by page (`brut-*` ids); long paragraphs parted with make_tysilio's `split_long`. The notes on the Bruts (pp. 555–601) are all small type and are left out.

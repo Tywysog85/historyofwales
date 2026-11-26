@@ -56,8 +56,15 @@ PROSE_PARTS = [
     (383, "prose-01", "The preface and the Triads of the Island of Britain", "Y rhagymadrodd a Thrioedd Ynys Prydain"),
     (400, "prose-02", "The Triads of the third series, and their various readings", "Trioedd y drydedd gyfres, a’u hamrywiaethau"),
     (415, "prose-03", "Bonedd y Saint: the descent of the saints of the Island of Britain", "Bonedd Saint Ynys Prydain"),
+    (476, "brut-1", "Brut Gruffudd ab Arthur I: Brutus and the coming of the Britons to the Island", "Brut Gruffudd ab Arthur I: Brutus a dyfodiad y Brythoniaid i’r Ynys"),
+    (486, "brut-2", "Brut Gruffudd ab Arthur II: the kings of Britain, from Locrinus to Beli, Brân and Lludd", "Brut Gruffudd ab Arthur II: brenhinoedd Prydain, o Locrinus hyd Feli, Brân a Lludd"),
+    (497, "brut-3", "Brut Gruffudd ab Arthur III: Caswallon and the Romans", "Brut Gruffudd ab Arthur III: Caswallon a’r Rhufeiniaid"),
+    (508, "brut-4", "Brut Gruffudd ab Arthur IV: Macsen, Constantine and the coming of the Saxons", "Brut Gruffudd ab Arthur IV: Macsen, Cystennin a dyfodiad y Saeson"),
+    (517, "brut-5", "Brut Gruffudd ab Arthur V: Emrys, Myrddin and Uthr Bendragon", "Brut Gruffudd ab Arthur V: Emrys, Myrddin ac Uthr Bendragon"),
+    (529, "brut-6", "Brut Gruffudd ab Arthur VI: Arthur", "Brut Gruffudd ab Arthur VI: Arthur"),
+    (544, "brut-7", "Brut Gruffudd ab Arthur VII: from Arthur to Cadwaladr", "Brut Gruffudd ab Arthur VII: o Arthur hyd Gadwaladr"),
 ]
-PROSE_PAGES = [(383, 431)]
+PROSE_PAGES = [(383, 431), (476, 601)]
 # the site's own pages about a part: (about, also)
 LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-02": ("person-taliesin.html", ["legend-taliesin.html"]),
          "poems-03": ("person-taliesin.html", ["event-armes-prydein.html", "event-taliesin-sings-for-urien.html"]),
@@ -65,7 +72,9 @@ LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-
          "poems-06": ("person-myrddin.html", []), "poems-08": ("person-gwalchmai.html", []), "poems-09": ("person-cynddelw.html", []),
          "poems-10": ("person-owain-cyfeiliog.html", []), "poems-11": ("person-prydydd-y-moch.html", []),
          "poems-15": ("person-gruffudd-ab-yr-ynad-coch.html", []), "prose-01": ("triads.html", []),
-         "prose-02": ("text-third-triads.html", []), "prose-03": ("text-bonedd.html", [])}
+         "prose-02": ("text-third-triads.html", []), "prose-03": ("text-bonedd.html", []),
+         "brut-1": ("story-brutus.html", []), "brut-5": ("person-myrddin.html", []), "brut-6": ("person-arthur.html", []),
+         "brut-7": ("person-cadwaladr.html", [])}
 SMALL = {"a", "ac", "ab", "ap", "ai", "a’i", "am", "ar", "at", "i", "ir", "i’r", "o", "or", "o’r", "y", "yr", "yn", "yng", "ym",
          "ae", "a’u", "mab", "uab", "vab", "fab", "ferch", "verch", "and", "the", "of", "to", "on", "in", "with", "ei", "eu", "gan", "dros", "rhwng", "wrth"}
 
@@ -342,7 +351,8 @@ def build(pages):
                 for p in PARTS_ALL]
     k = 0
     for kind, val, n in bl:
-        if kind == "head" and k + 1 < len(PARTS_ALL) and n >= starts[k + 1]:
+        if (kind == "head" or (kind == "prose" and PARTS_ALL[k + 1 if k + 1 < len(PARTS_ALL) else k][1].startswith("brut"))) \
+                and k + 1 < len(PARTS_ALL) and n >= starts[k + 1]:   # the Brut has no titles: its parts begin by page
             k += 1
         ch = chapters[k]
         if kind == "head":
@@ -366,8 +376,8 @@ def build(pages):
             if not text:
                 continue
             text = re.sub(*IORW, text)
-            if re.search(r"[A-Za-z]{2}", text):
-                ch["welsh"].append(text)
+            if re.search(r"[A-Za-z]{2}", text):   # the Brut is printed in very long paragraphs: part them at an "Ac ..." sentence
+                ch["welsh"] += T.split_long(text) if len(text.split()) > 260 and not ENGLISH.findall(text)[2:] else [text]
         else:
             ls = [mend_line(strip_marks(s), M) for s in val]
             ls = [s for s in ls if re.search(r"[A-Za-z]{2}", s)]
