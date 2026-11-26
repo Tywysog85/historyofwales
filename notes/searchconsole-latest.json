@@ -3271,6 +3271,68 @@
    "cy": 2
   }
  },
+ "english_twins_in_google": [
+  {
+   "cy": "/cy/trefi/port-eynon",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/pobl/waldo-williams",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/trefi/aberdare",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/trefi/brymbo",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/digwyddiadau/owain-gwynedd-dies",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/pobl/cerys-matthews",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/llyfrgell/enwogion-cymru",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/trefi/gorseinon",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/pobl/iolo-morganwg",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/lleoedd/menai",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/trefi/aberdaron",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/lleoedd/aberfan",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/trefi/port-talbot",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/lleoedd/chepstow",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "cy": "/cy/pobl/catherine-zeta-jones",
+   "error": "HTTP Error 403: Forbidden"
+  }
+ ],
  "countries": [
   {
    "country": "gbr",
