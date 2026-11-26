@@ -1,18 +1,15 @@
 # Pages already under a five-minute read on 23 November 2026 (src/short_reads.py). Only a warning
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
-battles/aber-tywi
 battles/aberconwy
 battles/aberffraw-laid-waste
 battles/abermenai-the-dublin-fleet-driven-out
 battles/agricola-and-mon
-battles/albuera
 battles/anarawd-in-ceredigion-and-ystrad-tywi
 battles/arfderydd
 battles/argoed-llwyfain
 battles/blenheim
 battles/bosworth
 battles/boulogne
-battles/bron-yr-erw
 battles/bryn-glas-pilleth
 battles/bunker-hill
 battles/buttington
@@ -66,9 +63,6 @@ battles/gheluvelt
 battles/glasbury
 battles/gothfriths-raid-on-mon
 battles/grosmont-1405
-battles/gruffudd-and-magnus-raid-england
-battles/gwaed-erw
-battles/gwaith-dydd-sul-the-sunday-battle
 battles/gwen-ystrad
 battles/gwynedd-takes-meirionnydd
 battles/hehil-garth-maelog-and-pencon
@@ -90,7 +84,6 @@ battles/llandeilo-fawr
 battles/llandinam-the-men-of-arwystli-routed
 battles/llandovery-castle-taken
 battles/llandudoch-st-dogmaels
-battles/llangwm
 battles/llanidloes
 battles/llansteffan
 battles/llanwenog
@@ -99,7 +92,6 @@ battles/llywelyns-campaign-of-1231
 battles/llywelyns-march-on-the-south
 battles/llywelyns-siege-of-brecon
 battles/loos
-battles/lord-grey-taken
 battles/lucknow
 battles/maes-garmon
 battles/maes-hyfaidd
@@ -133,7 +125,6 @@ battles/rhyd-y-groes
 battles/rhys-ap-tewdwrs-last-battle
 battles/rorkes-drift
 battles/ruthin
-battles/shrewsbury
 battles/shrewsbury-1403
 battles/slaughter-in-gwent
 battles/st-davids-burned
@@ -142,7 +133,6 @@ battles/strathcarron
 battles/suvla-bay-gallipoli
 battles/tenby-taken-by-night
 battles/the-alma
-battles/the-arrow-at-henry-i
 battles/the-attack-on-ynys-mon
 battles/the-fall-of-cadwgan-ab-owain
 battles/the-fall-of-degannwy
@@ -161,7 +151,6 @@ battles/the-raids-on-ceredigion
 battles/the-raids-on-st-davids
 battles/the-rebecca-riots
 battles/the-reichswald
-battles/the-relief-of-ladysmith
 battles/the-second-battle-of-badon
 battles/the-siege-of-alt-clut-dumbarton-rock
 battles/the-siege-of-carmarthen-and-the-bridge-on-the-tywi
@@ -182,7 +171,6 @@ battles/winwaed-maes-gai
 battles/y-dalar-hir
 battles/ystrad-peithyll
 books/myvyrian
-books/talgarth
 events/a-bigger-senedd
 events/a-bishop-of-the-britons-in-gaul
 events/a-cabinet-that-meets-in-welsh
@@ -320,7 +308,6 @@ events/senghenydd
 events/seren-gomer
 events/sion-dafydd-rhyss-grammar
 events/sulien-the-wise
-events/sunday-closing-act
 events/taliesin-sings-for-urien
 events/teilo-of-llandeilo
 events/tertullian-britons-subject-to-christ
@@ -387,7 +374,6 @@ events/the-mckinley-tariff
 events/the-merthyr-rising
 events/the-methodists-break-away
 events/the-microphone
-events/the-mills-of-the-west
 events/the-miners-buy-tower
 events/the-miners-strike
 events/the-mold-gold-cape
@@ -423,7 +409,6 @@ events/the-vikings-driven-from-mon
 events/the-war-of-1282-begins
 events/the-welsh-not
 events/the-welsh-office
-events/the-welsh-revolt
 events/the-welsh-rise-against-the-normans
 events/the-welsh-rugby-union
 events/the-white-book-of-rhydderch
@@ -465,7 +450,6 @@ people/alfred-russel-wallace
 people/alun-lewis
 people/amr
 people/amwn-ddu
-people/amy-dillwyn
 people/aneirin
 people/annie-hughes-griffiths
 people/anthony-hopkins
@@ -487,7 +471,6 @@ people/bleddyn-ap-cynfyn
 people/blodeuwedd
 people/bran-fendigaid
 people/branwen
-people/briog
 people/brochwel-ysgithrog
 people/brychan
 people/bryn-terfel
@@ -497,7 +480,6 @@ people/cadell-ap-rhodri
 people/cadfan
 people/cadog
 people/cadwaladr
-people/cadwallon
 people/cadwallon-lawhir
 people/cai
 people/canna
@@ -514,11 +496,9 @@ people/celer
 people/ceredig-ap-gwallog
 people/ceridwen
 people/cewydd
-people/christmas-evans
 people/cigfa
 people/clydno-eidyn
 people/clydog
-people/colin-jackson
 people/collen
 people/cranogwen
 people/culhwch
@@ -550,7 +530,6 @@ people/doged
 people/dogfael
 people/donald-davies
 people/dunod-fawr
-people/dyfnwal-moelmud
 people/dyfrig
 people/dylan-ail-don
 people/edern
@@ -563,7 +542,6 @@ people/efnysien
 people/eigr
 people/eileen-beasley
 people/eilian
-people/einion-frenin
 people/elaine-morgan
 people/eleanor-de-montfort
 people/elffin
@@ -579,7 +557,6 @@ people/emlyn-williams
 people/emrys-wledig
 people/enid
 people/eugrad
-people/evan-james
 people/ffili
 people/ffraid
 people/frances-hoggan
@@ -618,7 +595,6 @@ people/gwyn-ap-nudd
 people/gwyn-sant
 people/gwyneth-lewis
 people/gwynllyw
-people/gwynog
 people/harri-tudur
 people/harry-secombe
 people/heledd
@@ -627,7 +603,6 @@ people/henry-v
 people/henry-vaughan
 people/hopcyn-ap-tomos
 people/howell-harris
-people/hugh-myddelton
 people/hugh-owen
 people/hugh-owen-thomas
 people/hywel-ab-owain
@@ -638,7 +613,6 @@ people/ieuan-ap-sulien
 people/ieuan-gwas-padrig
 people/iolo-goch
 people/iorwerth-peate
-people/isho
 people/ivor-novello
 people/j-geraint-jenkins
 people/james-mansergh
@@ -649,7 +623,6 @@ people/john-davies-mallwyd
 people/john-evans-waunfawr
 people/john-frost
 people/john-gibson
-people/john-hanbury
 people/john-henry-vivian
 people/john-jones-seryddwr
 people/john-morris-jones
@@ -660,7 +633,6 @@ people/julius-and-aaron
 people/kate-roberts
 people/lady-llanover
 people/lady-rhondda
-people/laura-ashley
 people/lewis-morris
 people/lewis-valentine
 people/lewsyn-yr-heliwr
@@ -688,7 +660,6 @@ people/maelgwn-ap-rhys
 people/maelog
 people/malo
 people/manawydan
-people/marchell
 people/maredudd-ab-owain
 people/martyn-lloyd-jones
 people/mary-jones
@@ -705,12 +676,10 @@ people/meurig-ap-tewdrig
 people/mordaf-hael
 people/morfydd-owen
 people/morgan-hen
-people/morgan-john-rhys
 people/morgan-llwyd
 people/morgan-mwynfawr
 people/mynyddog-mwynfawr
 people/nicole-cooke
-people/non
 people/nudd-hael
 people/olwen
 people/om-edwards
@@ -729,7 +698,6 @@ people/peris
 people/peulin
 people/pryce-pryce-jones
 people/pryderi
-people/prydydd-y-moch
 people/pwyll
 people/ray-gravell
 people/raymond-williams
@@ -745,7 +713,6 @@ people/rhydderch-hael
 people/rhygyfarch
 people/rhys-ap-thomas
 people/rhys-prichard
-people/richard-crawshay
 people/richard-davies
 people/richard-price
 people/richard-vaughan-carbery
@@ -758,7 +725,6 @@ people/rowland-laugharne
 people/ryan-davies
 people/samson
 people/selyf
-people/sian-phillips
 people/sir-john-owen
 people/stinan
 people/sulien-sant
@@ -775,7 +741,6 @@ people/tewdrig
 people/teyrnon
 people/theophilus-evans
 people/thomas-bushell
-people/tommy-cooper
 people/trillo
 people/tudur-sant
 people/tudwal
@@ -783,7 +748,6 @@ people/twm-carnabwth
 people/twm-or-nant
 people/tydecho
 people/tyrnog
-people/ufelwy
 people/ursula
 people/uthr-bendragon
 people/vernon-watkins
@@ -794,14 +758,12 @@ people/william-crawshay-ii
 people/william-grove
 people/william-jones
 people/william-jones-orientalist
-people/william-mathias
 people/william-wroth
 people/ynyr-gwent
 people/ysbaddaden
 places/amlwch-port
 places/bangor
 places/basingwerk
-places/bigpit
 places/blaenavon
 places/caergybi
 places/caerytwr
@@ -812,7 +774,6 @@ places/clynnog
 places/cofiwch-dryweryn
 places/cwmhir
 places/cwmystwyth
-places/cyfarthfa-castle
 places/dale
 places/deganwy
 places/dinasemrys
@@ -821,7 +782,6 @@ places/dolforwyn
 places/dryslwyn
 places/elan
 places/enlli
-places/erddig
 places/garthcelyn
 places/kidwelly-tinplate
 places/llanelwy
@@ -831,7 +791,6 @@ places/llanthony
 places/llanymddyfri
 places/llanystumdwy
 places/llechwedd
-places/llysrhosyr
 places/machynlleth
 places/maenachwyfan
 places/maenceti
@@ -861,7 +820,6 @@ places/vyrnwy
 places/waterfront-museum
 places/westgate
 places/wool-museum
-places/yrysgwrn
 saints/dyfed
 saints/gwent
 saints/morgannwg
@@ -1238,14 +1196,11 @@ towns/caerleon
 towns/caernarfon
 towns/carmarthen
 towns/conwy
-towns/gelligaer
 towns/llandudno
 towns/llangollen
 towns/llanidloes
-towns/neath
 towns/newcastle-emlyn
 towns/porth
-towns/pwllheli
 towns/st-davids
 towns/swansea
 towns/wrexham
