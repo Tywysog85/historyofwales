@@ -101,7 +101,7 @@ def fig_style(path, w, h, kind="", where=""):
     if not cap or cap >= widest:
         return ""
     SMALL[path] = (w, cap, where)
-    return f' style="max-width:{cap}px"'
+    return f' style="max-width:min(100%,{cap}px)"'
 
 
 def hero_small(w, h):

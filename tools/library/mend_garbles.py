@@ -6,6 +6,8 @@ Two kinds, and only where the right word is certain:
    when the result is a word at least 4 letters long and printed at least 5 times elsewhere in the Library's English ("place", "had", "top", "And").
 2. Welsh column: a word printed twice with a scan mark between ("gwyrdd^vyrdd", "mewn\\vn", "dairgwaith^waith"):
    the second, broken copy is dropped. The old spelling is never changed.
+3. Myvyrian scans (twelfth site check, 27 Nov 2026): "6" read inside a Welsh word ("6rth", "sa6l", "h6nn")
+   becomes "w", the letter these two books print everywhere else (the old "ỽ" is printed as w in them); "IVI" read for "M" before small letters ("IVIaredud") becomes "M", in either column.
 Anything else is left for a proofreader; those pages keep the "uncorrected scan" note (scan_note in src/library.py).
 Run: python3 tools/library/mend_garbles.py [--dry]
 """
@@ -65,7 +67,36 @@ def mend_hand(p, log):
     return p
 
 
+SIX = re.compile(r"(?<![\w])[^\W\d_]*6(?:[^\W\d_]|6)*(?![\w])")
+ORD = re.compile(r"^6(ed|eg|fed|ain|th|st|nd|rd|s)$", re.I)
+IVI = re.compile(r"\bIVI(?=[a-zŵŷâêîôû])")
+
+
+def mend_m(p, log):
+    def one(m):
+        log.append("IVI -> M")
+        return "M"
+    return IVI.sub(one, p)
+
+
+SIX_FILES = {"myvyrian-archaiology.json", "red-book-histories.json"}   # the books whose scans read w as 6
+CUR = [""]
+
+
+def mend_six(p, log):
+    if CUR[0] not in SIX_FILES:
+        return p
+    def one(m):
+        w = m.group(0)
+        if ORD.match(w) or not re.search(r"[a-zŵŷ]", w.replace("6", "")):
+            return w
+        log.append(f"{w} -> {w.replace('6', 'w')}")
+        return w.replace("6", "w")
+    return SIX.sub(one, p)
+
+
 def mend_welsh(p, log):
+    p = mend_six(mend_m(p, log), log)
     def one(m):
         a, b = m.group(1), m.group(2)
         if a.lower().endswith(b.replace("v", "w")) or a.lower().endswith(b):
@@ -82,9 +113,10 @@ def main(dry):
     for f in files:
         raw = open(f, encoding="utf-8").read()
         b = json.loads(raw)
+        CUR[0] = os.path.basename(f)
         log = []
         for ch in b.get("chapters", []):
-            for key, fn in (("english", lambda p: mend_english(mend_hand(p, log), v, log)), ("welsh", lambda p: mend_welsh(mend_hand(p, log), log))):
+            for key, fn in (("english", lambda p: mend_english(mend_m(mend_hand(p, log), log), v, log)), ("welsh", lambda p: mend_welsh(mend_hand(p, log), log))):
                 if ch.get(key):
                     ch[key] = [fn(p) if isinstance(p, str) else p for p in ch[key]]
         if log:
