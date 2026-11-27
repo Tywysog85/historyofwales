@@ -140,6 +140,12 @@ A brief, plan or to-do list whose work is done (or copied into `notes/master-lis
 - A scanned PDF with no text layer (no tesseract here): `pdftoppm -r 150 -f N -l N -png` and read the page image (Dumville's Annales Cambriae 2002 from the ASNC site).
 - A text page with no companion introduction gets its own `textintro_*` file; check `grep 'INTRO\["<id>"\]' src/*.py` first.
 
+### Full Lists on the age pages (27 Nov 2026)
+`age_lists()` in build.py (above `era_page`) puts a "Full Lists" card grid at the top of every age page: the age's own
+timeline (`timeline.html#era-<id>`) and people (`people.html?era=<id>`, read in app.js), then every whole list, with
+the age's most useful lists first (`AGE_LIST_FIRST`). Add a list to `AGE_LIST_ALL`; style is `.age-lists` in browse.css.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
