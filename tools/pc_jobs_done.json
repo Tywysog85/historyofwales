@@ -1,9 +1,9 @@
 {
-    "id":  "last-six-commons-pictures-26nov",
+    "id":  "listencheck-27nov-1",
     "branch":  "claude/project-thread-6sl6nq",
-    "finished":  "2026-11-26T20:54:44",
+    "finished":  "2026-11-27T10:27:01",
     "results":  {
-                    "photos":  "ok, pushed. failed 0"
+                    "listencheck":  "FAILED, nothing. no Microsoft voice key on this PC (AZURE_SPEECH_KEY); ffmpeg OK; Cloudflare upload OK; next recording: 94 files, about GBP 14.97, 3423 left for later weeks; wait_for_5min is True (true = recording not started)"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }

@@ -118,6 +118,10 @@ Giles's Latin (giles-documents.json) got his 1848 English (Six Old English Chron
 ### Several long reads in one module, and checking lent books (26 Nov 2026)
 Four related long reads (defenders of the old records) live in one `src/defenders.py` with `STORIES = [...]` and one `CITES`; features.py adds `+ _DEF.STORIES`, cites.py `S.update`, plus routes, related (two dicts), pictures, added.json, refs, the build.py SHELF ids and authors.py (`match` is a substring: use "John Morris (1913" so John Morris-Jones is not caught). For a lent-only archive.org book, find phrases with the full-text API first, quote only those hits, and drop any claim the search cannot find. Check word counts with a one-line `len(re.sub(r'\[\[.*?\]\]','',text).split())` before building.
 
+### Listen audio recorded on the PC (27 Nov 2026)
+- PC jobs `listencheck` (free: voice key, ffmpeg, Cloudflare sign-in, next run's cost) and `listen` (records 8 at once within `max_pounds`, copies to `_work\audio`, uploads to Pages `historyofwales-audio`, then commits `src/listen.json`). Ask with `tools/pc_jobs.json` as usual.
+- `listen` refuses while `wait_for_5min` is true in `tools/listen_request.json`: set it false only when Ifan says start. Key: Windows user env `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`. Script copy before the change: `_work\jobs\pc-fetch-before-27nov.ps1`.
+
 ### Audio and pictures without GitHub (26 Nov 2026)
 - Count pages whose Listen audio still matches: build once (writes `_listen/pages.json`), then `tools/make_listen.py` `jobs()` (hash per page). 26 Nov: 12 of 1,767 matched; full re-record ~£285 (£12.50 per million characters).
 - Pictures still loaded from Commons: `grep -rhoE "Special:FilePath/[^\"'?<> ]+" _site | sort -u`. Fix with the PC `photos` job (`tools/pc_jobs.json`). The PC writes `src/photo_files.json` with Windows line endings: run `sed -i 's/\r$//' src/photo_files.json` before merging.
