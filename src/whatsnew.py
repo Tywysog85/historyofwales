@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-27", "Glyndyfrdwy in 3D: where Owain Glyndŵr was proclaimed Prince of Wales", "Glyndyfrdwy mewn 3D: lle cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru",
+     "I have built Glyndyfrdwy in 3D as it was on 16 September 1400, the day Owain was proclaimed Prince of Wales: his moated manor and its gate, the hall, the farmyard, the harvest field, the deer park and Owain Glyndŵr’s Mount above the Dee.",
+     "Rwyf wedi adeiladu Glyndyfrdwy mewn 3D fel yr oedd ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain yn Dywysog Cymru: ei faenor yn ei ffos a’i phorth, y neuadd, y buarth, cae’r cynhaeaf, y parc ceirw a Mwnt Owain Glyndŵr uwchben Dyfrdwy.",
+     "court-glyndyfrdwy.html"),
     ("2026-11-27", "Thirteen more pages Google showed today, ten minutes each", "Tair tudalen ar ddeg arall a ddangosodd Google heddiw, deg munud yr un",
      "Ten-minute reads, in English and Cymraeg: Caledfwlch, Arthur’s sword; Rhygyfarch’s Life of Saint David; Dyfed raided and Carmarthen won back; Saint Ciwa, Lynette Roberts and Clive Sullivan; Welsh sport from cnapan to Cardiff 1958; Llanfairpwll, Dyfi Furnace and the copper of the Great Orme; the Aberfan Tribunal; and Nest and the night at Cenarth Bychan.",
      "Darlleniadau deg munud, yn Saesneg a Chymraeg: Caledfwlch, cleddyf Arthur; Buchedd Dewi gan Rygyfarch; anrheithio Dyfed ac ennill Caerfyrddin yn ôl; Santes Ciwa, Lynette Roberts a Clive Sullivan; chwaraeon Cymru o’r cnapan i Gaerdydd 1958; Llanfairpwll, Ffwrnais Dyfi a chopr y Gogarth; Tribiwnlys Aberfan; a Nest a’r noson yng Nghenarth Bychan.",

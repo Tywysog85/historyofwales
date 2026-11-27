@@ -305,7 +305,8 @@ PAGE = {
     "court-dinefwr.html": "g:place-dinefwr",
     "court-dinefwr-tour.html": "g:place-dinefwr",  # the older Dinefwr tour, kept beside Ifan's own model
     "court-aberffraw.html": "g:place-aberffraw",
-    "court-glyndyfrdwy.html": "g:person-owain-glyndwr",
+    "court-glyndyfrdwy-tour.html": "g:person-owain-glyndwr",  # the older Glyndyfrdwy walk-through tour, kept beside Ifan's own model
+    "court-glyndyfrdwy.html": "g:person-owain-glyndwr",  # Ifan's own Glyndyfrdwy model (27 Nov 2026)
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
     "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
     "court-conwy.html": "g:place-conwy",

@@ -131,6 +131,11 @@ The topic guides and each whole-list page get the same box from `page()` (`full_
 ### Daily check: Search Console's 24-hour pages, and when the PC is silent (27 Nov 2026)
 `tools/searchconsole_stats.py` also saves `pages_last_2_days` (the pages behind Search Console's "24 hours" view) beside `cy_searches` and `english_twins_in_google`. If the PC doesn't answer a pc_jobs request in 40 minutes, ask Ifan for screenshots of Performance → 24 hours → Top pages (tap > for each page of ten) and work from those; a Remote Control session sent to start the job can hang on a PC prompt, so stop it after 15 quiet minutes. Topic guides take ten-minute lines by extending `MORE_GSD[id]` in `src/ref_topics_gsd.py`, with the CITES in a five_ten file.
 
+### One of Ifan's 3D models where there is no place page (Glyndyfrdwy, 27 Nov 2026)
+- Glyndyfrdwy has no `place-` page, so its line in `RECONS` (`src/recon3d.py`) carries its own `lat`/`lon` (for "Nearby, in 3D" on town pages) and `story=(page, EN, CY)`: `recon_page` in `build.py` links that page instead of `place-<id>.html`.
+- When his model takes an address an older court tour had (`/en/3d/<id>`), move the old tour with `PAGE_OF` in `src/courts.py` (`court-<id>-tour.html`), rename its card "…: a Walk-Through Tour", and move its `src/pictures.py` key to the new name.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
