@@ -3748,7 +3748,7 @@ def courts_page():
             + (section(f'<div class="play-grid">{R3D.cards(bi, e, "ancient")}</div>', "Ancient Sites in 3D", "Safleoedd Hynafol mewn 3D") if R3D.ready("ancient") else "")
             + section(f'<div class="play-grid">{tour_cards}</div>', "Walk-Through Tours", "Teithiau Cerdded", top=not R3D.ready())
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
-    return page("courts.html", "Wales in 3D · History of Wales", "Wales in 3D: the castles of Harlech, Caerphilly, Conwy, Dinefwr and Dolbadarn, Strata Florida Abbey and the Pentre Ifan tomb, and walk-through tours of Dolwyddelan, Dinefwr and the princes’ courts of Llys Rhosyr, Aberffraw, Garth Celyn, Sycharth and Glyndyfrdwy.",
+    return page("courts.html", "Wales in 3D · History of Wales", "Wales in 3D: the castles of Harlech, Caerphilly, Conwy, Dinefwr and Dolbadarn, Owain Glyndŵr’s Sycharth and Glyndyfrdwy, Strata Florida Abbey and the Pentre Ifan tomb, and walk-through tours of Dolwyddelan and the princes’ courts of Llys Rhosyr, Aberffraw and Garth Celyn.",
                 main, era="medieval", og_type="website", active="map.html")
 
 
@@ -6771,7 +6771,7 @@ def _court_stills_check():
     records each 3D bundle's fingerprint in tools/court_stills.json when it retakes the pictures; stop if one no longer matches."""
     import json as _j
     stamp = _j.load(open(os.path.join(ROOT, "tools", "court_stills.json"), encoding="utf-8"))
-    stale = [cid for cid in [c["id"] for c in COURTS.COURTS] + ["llys"]
+    stale = [cid for cid in [c["id"] for c in COURTS.LIVE] + ["llys"]
              if stamp.get(cid) != _static_fp("llys3d.js" if cid == "llys" else f"court-{cid}.js")]
     if stale:
         raise SystemExit("STOP: the 3D of " + ", ".join(stale) + " changed but its stop pictures were not retaken. Serve _site and run "
