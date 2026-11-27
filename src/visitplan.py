@@ -209,8 +209,8 @@ AREAS = [
      "The capital’s castle and museums, St Fagans, Llandaf, Tinkinswood and the old schools of Llanilltud Fawr.",
      "Castell ac amgueddfeydd y brifddinas, Sain Ffagan, Llandaf, Tinkinswood a hen ysgolion Llanilltud Fawr.", "stfagans", "x-cardiffcastle llandaf stfagans"),
     ("valleys", "The Valleys", "Y Cymoedd", ("Merthyr Tydfil", "Merthyr Tudful", 51.746, -3.378),
-     "The iron and coal that made the modern world: Merthyr, Big Pit, Blaenavon, and the castle of Caerphilly.",
-     "Yr haearn a’r glo a wnaeth y byd modern: Merthyr, y Pwll Mawr, Blaenafon, a chastell Caerffili.", "bigpit", "merthyr aberfan bigpit blaenavon"),
+     "The iron and coal that made the modern world: Blaenavon Ironworks, Big Pit, Aberfan and Merthyr Tydfil.",
+     "Yr haearn a’r glo a wnaeth y byd modern: Gwaith Haearn Blaenafon, y Pwll Mawr, Aberfan a Merthyr Tudful.", "bigpit", "merthyr aberfan bigpit blaenavon"),
     ("gwent", "Monmouth and the Wye", "Trefynwy a Gwy", ("Monmouth", "Trefynwy", 51.811, -2.716),
      "Raglan, Tintern, the Three Castles, Chepstow, and Roman Caerwent and Caerleon.",
      "Rhaglan, Tyndyrn, y Tri Chastell, Cas-gwent, a Chaer-went a Chaerllion Rhufeinig.", "rhaglan", "rhaglan tintern c-white-castle c-skenfrith-castle"),
@@ -485,7 +485,7 @@ def timeline(sites, route, start, t0=600, length="day"):
         road += d
         mi += miles(k)
         if lunch and t >= 690 and t + sites[j]["m"] > 810:   # a long visit across lunchtime: eat first (outside review, 20 Nov 2026)
-            rows.append(("lunch", t))
+            rows.append(("lunch", t, "pre"))   # shown after the drive to this stop, as visitplan.js does (site check, 27 Nov 2026)
             t += LUNCH
             lunch = False
         rows.append(("stop", j, t, t + sites[j]["m"], d, miles(k)))
@@ -496,6 +496,8 @@ def timeline(sites, route, start, t0=600, length="day"):
             lunch = False
         prev = p
     d, k = drive(prev, start), road_km(prev, start)
+    if k < 0.3:   # the last stop is the start itself (Merthyr): no drive back (site check, 27 Nov 2026)
+        d, k = 0, 0
     t += d
     road += d
     mi += miles(k)
@@ -587,11 +589,16 @@ def day_html(sites, route, start, start_name, t0=600, length="day", town_list=()
     summ = (f'<p class="vp-sum"><b>{bi(f"{n} stops", f"{n} arhosfan")}</b><span>{bi(f"{dur(road)} on the road, about {mi} miles", f"{dur(road, True)} ar y ffordd, tua {mi} milltir")}</span>'
             f'<span>{bi(f"Leave at {hm(t0)}, back by about {hm(back)}", f"Gadael am {hm(t0)}, yn ôl erbyn tua {hm(back)}")}</span></p>')
     lis = []
+    pre = None
     for r in rows:
         if r[0] == "leave":
             lis.append(f'<li class="vp-mark"><time>{hm(r[1])}</time><span>{bi(f"Leave {start_name[0]}", f"Gadael {start_name[1]}")}</span></li>')
+        elif r[0] == "lunch" and len(r) > 2:
+            pre = r
         elif r[0] == "lunch":
             lis.append(f'<li class="vp-mark vp-lunch"><time>{hm(r[1])}</time><span>{bi(f"Lunch break, {LUNCH} min", f"Egwyl ginio, {LUNCH} munud")}</span></li>')
+        elif r[0] == "back" and r[2] == 0:
+            lis.append(f'<li class="vp-mark"><time>{hm(r[1])}</time><span>{bi(f"Finish in {start_name[0]}", f"Gorffen yn {start_name[1]}")}</span></li>')
         elif r[0] == "back":
             lis.append(f'<li class="vp-drive">{bi(f"{r[2]} min drive, about {r[3]} mile{'s' if r[3] > 1 else ''}", f"{r[2]} munud yn y car, tua {r[3]} milltir")}</li>'
                        f'<li class="vp-mark"><time>{hm(r[1])}</time><span>{bi(f"Back at {start_name[0]}", f"Yn ôl i’r man cychwyn, {start_name[1]}")}</span></li>')
@@ -599,6 +606,9 @@ def day_html(sites, route, start, start_name, t0=600, length="day", town_list=()
             _, j, ta, tl, d, m = r
             s = sites[j]
             lis.append(f'<li class="vp-drive">{bi(f"{d} min drive, about {m} mile{'s' if m > 1 else ''}", f"{d} munud yn y car, tua {m} milltir")}</li>')
+            if pre:
+                lis.append(f'<li class="vp-mark vp-lunch"><time>{hm(pre[1])}</time><span>{bi(f"Lunch break, {LUNCH} min", f"Egwyl ginio, {LUNCH} munud")}</span></li>')
+                pre = None
             lis.append(stop_li(s, route.index(j) + 1, ta, tl))
     return (f'<div class="vp-day">{summ}<div class="vp-cols"><figure class="vp-map">{map_svg(sites, route, start, start_name, town_list)}'
             f'<figcaption>{bi("The lines show the order of the day, not the roads.", "Mae’r llinellau’n dangos trefn y diwrnod, nid y ffyrdd.")}</figcaption></figure>'

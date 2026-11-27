@@ -2976,7 +2976,7 @@ def laws_page():
             + section(f'<p class="note-box">{bi(LW.SOURCES_EN, LW.SOURCES_CY)}</p>' + set_block("page:laws")
                       + f'<div class="pager" style="margin-top:2rem"><a class="btn" href="story-hywel.html">← {bi("Hywel Dda and the laws of Wales", "Hywel Dda a chyfraith Cymru")}</a><a class="btn solid" href="kings.html">{bi("Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru")} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The Laws of Hywel Dda", "alternativeHeadline": "Cyfraith Hywel", "inLanguage": ["en", "cy"],
-          "image": f"{COMMONS}Special:FilePath/{_q(LW.FIGS['kingc'][0], safe='')}", "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+          "image": BASE_URL + photo_url(LW.FIGS['kingc'][0]), "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("laws.html", "The Laws of Hywel Dda · History of Wales",
                 "The Laws of Hywel Dda, Cyfraith Hywel: the gathering at Whitland, the three lawbooks, galanas and sarhaed, the king’s court, women and marriage, land, the worth of everything, the manuscripts and their pictures, and a quiz.",
                 main, era="kings", ld=ld, active="kings.html", track="page:laws", extra=LAWS_JS + WELSH_SCRIPT)

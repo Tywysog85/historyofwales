@@ -107,9 +107,9 @@ def library_scans():
         b = json.load(open(os.path.join(HERE, "library_texts", f), encoding="utf-8"))
         log = []
         for ch in b.get("chapters", []) if isinstance(b, dict) else []:
-            for p in (ch.get("welsh") or []) + (ch.get("english") or []):
+            for p in (ch.get("welsh") or []):
                 if isinstance(p, str):
-                    MG.mend_six(MG.mend_m(MG.mend_hand(p, log), log), log)
+                    MG.mend_six(MG.mend_m(p, log), log)
         if log:
             out.append(f"library {f}: {len(log)} scan slips ({'; '.join(log[:3])}): run python3 tools/library/mend_garbles.py")
     return out
