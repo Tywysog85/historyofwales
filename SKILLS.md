@@ -102,6 +102,10 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Putting back a cut quotation (27 Nov 2026)
+- Find what was cut with `git log -- <file>` and `git show <commit>`; long one-line JSON diffs: save the -/+ lines and compare them in Python.
+- Check both the Library copy and the long read: one may already be restored. Quote word for word with "> Words | Source" and a [[cite:]]; a Cymraeg page gives the English quote, then "Yn Gymraeg:" with a Welsh rendering. Quotations may keep "Celtic" (EDITORIAL.md exception).
+
 ### Archiving finished notes (27 Nov 2026)
 A brief, plan or to-do list whose work is done (or copied into `notes/master-list.md`) moves with `git mv` to `notes/archive/` in the repo, or to `archive/` in the project shared folder; never delete it. `CLAUDE.md` says not to read either unless a job needs it. Keep live: EDITORIAL, STYLE, SOURCES, SKILLS, README, TODO, master-list, skills-index, and the daily-batch lists until those batches end. The 6 PM tidy does this daily for files changed since its last run.
 
