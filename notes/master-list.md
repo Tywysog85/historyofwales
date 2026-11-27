@@ -48,7 +48,7 @@ Pages:
 - Civil War trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech), with the next set of six trails.
 
 Finding things and look of the site:
-- Links at the top of every age page (and similar topic pages) to the full lists: all kings, princes, saints, battles, castles, people, towns, legends. English and Welsh. (`briefs/site-organisation-21nov.md`)
+- DONE 27 Nov 2026: "Full Lists" cards at the top of all twelve age pages (this age's timeline and people, then kings, princes, saints, battles, castles, people, towns, legends, long reads, old texts, monuments map), English and Cymraeg. Other topic pages not done yet. (`briefs/site-organisation-21nov.md`)
 - Twelve ages above the timeline, tap to jump (check if fully done).
 - Long pages: "In this chapter" contents and a short summary at the top.
 - Calmer reading surface (dark header, warm ivory page), dark mode optional.

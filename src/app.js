@@ -1016,6 +1016,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* ---------- People ---------- */
   var P_PAGE = !!(document.getElementById("people-grid") && document.getElementById("people-grid").dataset.all);  /* people.html: show everyone */
   var pEra = "all", pAll = P_PAGE, pField = "all", pStep = 60, pLimit = pStep, pKey = "";   /* the full list shows 60 at a time (fourth site check, 24 Nov 2026) */
+  try { var qe = new URLSearchParams(location.search).get("era"); if (qe && ERA[qe]) pEra = qe; } catch (e) {}  /* people.html?era=kings: from an age page's Full Lists */
   try { var qf = new URLSearchParams(location.search).get("field"); if (qf && (qf === "first" || (D.PFIELDS || []).some(function (f) { return f[0] === qf; }))) pField = qf; } catch (e) {}
   /* Search these people (outside review, 19 Nov 2026): part of a name, in English or Welsh, accents optional; kept in the
      address (?q=) so it is still there on coming back from a biography, and on the other language's page */

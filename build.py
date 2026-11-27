@@ -1160,6 +1160,44 @@ def place_tile(p):
 
 
 # ---------- era pages ----------
+# Every age page opens with links to the full lists (Ifan, 21 Nov 2026: "People need to be able to find what they want
+# easier"): this age's own timeline and people first, then every whole list on the site, the ones that matter most to
+# the age first. Whole cards are the links; the grid wraps two a row on phones (browse.css, .age-lists).
+AGE_LIST_ALL = [
+    ("kings.html", "Every King and Prince", "Pob Brenin a Thywysog", "In order, from the first kings", "Yn eu trefn, o’r brenhinoedd cyntaf"),
+    ("kings.html#princes", "The Princes of Wales", "Tywysogion Cymru", "Every prince who led the Cymry", "Pob tywysog a arweiniodd y Cymry"),
+    ("saints.html", "Every Saint", "Pob Sant", "Region by region, with their llannau", "Fesul rhanbarth, gyda’u llannau"),
+    ("battles.html", "Every Battle", "Pob Brwydr", "On the map, each with its own page", "Ar y map, pob un â’i thudalen"),
+    ("castles.html", "Every Castle", "Pob Castell", "All the castle sites on one map", "Pob safle castell ar un map"),
+    ("people.html", "Every Person", "Pawb", "All the famous Welsh people", "Holl enwogion Cymru"),
+    ("towns.html", "Every Town and Village", "Pob Tref a Phentref", "Their stories, from the records", "Eu hanes, o’r cofnodion"),
+    ("legends.html", "Every Legend", "Pob Chwedl", "The old stories of Wales", "Hen hanesion Cymru"),
+    ("stories.html", "Every Long Read", "Pob Erthygl", "The long reads, age by age", "Yr erthyglau, oes wrth oes"),
+    ("texts.html", "The Old Welsh Texts", "Yr Hen Destunau", "The chronicles, poems and laws", "Y croniclau, y cerddi a’r cyfreithiau"),
+    ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig", "Every ancient site on one map", "Pob hen safle ar un map"),
+]
+AGE_LIST_FIRST = {  # the lists that matter most to each age come first (ages from src/ages12.py)
+    "ancient": ["sites.html", "legends.html"], "britons": ["sites.html", "kings.html", "legends.html"],
+    "roman": ["battles.html", "kings.html", "sites.html"], "saints": ["saints.html", "kings.html", "texts.html"],
+    "kings": ["kings.html", "battles.html", "texts.html"], "medieval": ["kings.html#princes", "castles.html", "battles.html"],
+    "glyndwr": ["battles.html", "castles.html", "kings.html#princes"], "tudor": ["castles.html", "towns.html", "kings.html"],
+    "revival": ["people.html", "towns.html", "stories.html"], "industrial": ["towns.html", "people.html", "stories.html"],
+    "modern": ["people.html", "towns.html", "stories.html"], "today": ["people.html", "towns.html", "stories.html"],
+}
+
+
+def age_lists(era, n_ev, n_pp):
+    eid = era["id"]
+    first = AGE_LIST_FIRST.get(eid, [])
+    rest = sorted(AGE_LIST_ALL, key=lambda x: first.index(x[0]) if x[0] in first else len(first))
+    own = [(f"timeline.html#era-{eid}", "This Age on the Timeline", "Yr Oes Hon ar y Llinell Amser", f"{n_ev} events, in order", f"{n_ev} digwyddiad, yn eu trefn")]
+    if n_pp:
+        own.append((f"people.html?era={eid}", "The People of This Age", "Pobl yr Oes Hon", f"{n_pp} people, each with a page", f"{n_pp} o bobl, pob un â’i dudalen"))
+    cards = "".join(f'<li><a href="{u}"{" class=own" if k < len(own) else ""}><b>{bi(te, tc)}</b><small>{bi(de, dc)}</small></a></li>'
+                    for k, (u, te, tc, de, dc) in enumerate(own + rest))
+    return f'<ul class="age-lists">{cards}</ul>'
+
+
 def era_page(i, era):
     eid = era["id"]
     prev_e = D.ERAS[i - 1] if i > 0 else None
@@ -1170,7 +1208,8 @@ def era_page(i, era):
     pager = (f'<a class="btn" href="era-{prev_e["id"]}.html">← {bi(prev_e["en"], prev_e["cy"])} <span class="m-dates">{bi(prev_e["spanEn"], prev_e["spanCy"])}</span></a>' if prev_e else f'<a class="btn" href="index.html">← {bi("History of Wales", "Hanes Cymru")}</a>') + \
             (f'<a class="btn solid" href="era-{next_e["id"]}.html">{bi(next_e["en"], next_e["cy"])} <span class="m-dates">{bi(next_e["spanEn"], next_e["spanCy"])}</span> →</a>' if next_e else f'<a class="btn solid" href="trails.html">{bi("Follow a trail", "Dilyn llwybr")} →</a>')
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / {bi("Chapter", "Pennod")} {i + 1}', era["ill"], era["spanEn"], era["spanCy"], era["en"], era["cy"], era["blurbEn"], era["blurbCy"], art=ERA_ART[eid])
-            + section(paras(era["storyEn"], era["storyCy"]), top=True)
+            + section(age_lists(era, len(evs), len(ppl)), "Full Lists", "Y Rhestrau Llawn", top=True)
+            + section(paras(era["storyEn"], era["storyCy"]))
             + section(f'<ol class="era-events">{"".join(event_li(ev) for ev in evs)}</ol>', "Timeline", "Llinell amser")
             + section(f'<div class="people">{"".join(plaque(p) for p in ppl)}</div>', "People", "Pobl")
             + (section(f'<div class="era-places">{"".join(place_tile(p) for p in plc)}</div>', "Places to visit", "Lleoedd i ymweld â nhw") if plc else "")
