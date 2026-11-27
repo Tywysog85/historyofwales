@@ -230,6 +230,42 @@ RECONS = [
                ("Royal Commission, On the trail of Owain Glyndŵr: Sycharth and Machynlleth", "https://rcahmw.gov.uk/on-the-trail-of-owain-glyndwr-sycharth-and-machynlleth/"),
                ("Iolo Goch, his poem to Sycharth, in English", "https://www.owain-glyndwr.wales/pdf_files/IoloGochPoemSycharth.pdf"),
                ("Museum Wales, the Great Seal of Owain Glyndŵr", "https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/")]),
+    dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=66, group="court",
+         story=("court-glyndyfrdwy-tour.html", "Glyndyfrdwy: the walk-through tour", "Glyndyfrdwy: y daith gerdded"),
+         title=("Glyndyfrdwy in about 1400", "Glyndyfrdwy tua 1400"),
+         card=("Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales, with his moated manor beyond the lane.",
+               "Safwch yn nyffryn Dyfrdwy ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru, gyda’i faenor yn ei ffos y tu hwnt i’r lôn."),
+         about=[
+             ("I made this 3D reconstruction of Glyndyfrdwy myself. It shows Owain Glyndŵr’s manor in the Dee valley on 16 September "
+              "1400, the day he was proclaimed Prince of Wales here. The tour opens across the valley, with the sheep on the left, the "
+              "moated manor beyond the lane and the harvest field in front of you. From there you can walk to the gate of the manor, "
+              "the stream that feeds its moat, the farmyard, the deer in the park and Owain Glyndŵr’s Mount, the old mound to the west. "
+              "Prince Henry burned the house and the lodge in its park in 1403.",
+              "Gwnes i’r ailgread 3D hwn o Lyndyfrdwy fy hun. Mae’n dangos maenor Owain Glyndŵr yn nyffryn Dyfrdwy ar 16 Medi 1400, y "
+              "diwrnod y cyhoeddwyd ef yn Dywysog Cymru yma. Mae’r daith yn agor ar draws y dyffryn, gyda’r defaid ar y chwith, y faenor "
+              "yn ei ffos y tu hwnt i’r lôn a chae’r cynhaeaf o’ch blaen. Oddi yno gallwch gerdded at borth y faenor, y nant sy’n bwydo’r "
+              "ffos, y buarth, y ceirw yn y parc a Mwnt Owain Glyndŵr, yr hen domen i’r gorllewin. Llosgodd y Tywysog Harri y tŷ a’r "
+              "porthordy yn ei barc yn 1403."),
+             ("The earthworks follow Cadw’s record: a mound rising about 6.5 metres above the field to the north, with an oval summit "
+              "about 12 metres across, and about 180 metres to the east, in a hollow, a wet moat round a platform some 40 metres across, "
+              "fed by a leat from the north-east. Cadw reads that platform as the site of the timber house burned in 1403, and the "
+              "plaque at the site gives it a palisade and a gate. The hall is drawn after Llwyn Celyn in Monmouthshire, a hall house of "
+              "about 1420, with its screens passage, service rooms and private wing, and its hangings carry the four lions of Owain’s "
+              "Great Seal, as at Sycharth. The heights, the roofs, the rooms, the farms and the bounds of the park are my reconstruction.",
+              "Mae’r gwrthgloddiau yn dilyn cofnod Cadw: tomen yn codi tua 6.5 metr uwchben y cae i’r gogledd, gyda chopa hirgrwn tua 12 "
+              "metr ar draws, a thua 180 metr i’r dwyrain, mewn pant, ffos wlyb o gwmpas llwyfan tua 40 metr ar draws, wedi’i bwydo gan "
+              "ffrwd o’r gogledd-ddwyrain. Mae Cadw yn darllen y llwyfan hwnnw fel safle’r tŷ pren a losgwyd yn 1403, ac mae’r plac ar y "
+              "safle yn rhoi palis a phorth iddo. Mae’r neuadd wedi’i thynnu ar batrwm Llwyn Celyn yn Sir Fynwy, neuadd-dŷ o tua 1420, "
+              "gyda’i chyntedd, ei hystafelloedd gwasanaeth a’i hadain breifat, ac mae’r llenni yn dwyn pedwar llew Sêl Fawr Owain, fel "
+              "yn Sycharth. Fy ailgread i yw’r uchderau, y toeau, yr ystafelloedd, y ffermydd a therfynau’r parc."),
+         ],
+         srcs=[("Cadw, scheduled monument ME017, Owain Glyndŵr’s Mount", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3665"),
+               ("Cadw, Owain Glyndŵr interpretation plan", "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOwainGlyndwr_EN.pdf"),
+               ("Royal Commission, In the steps of Owain Glyndŵr", "https://rcahmw.gov.uk/in-the-steps-of-owain-glyndwr/"),
+               ("Llangollen Museum, Glyndŵr’s mound and lodge", "https://llangollenmuseum.org.uk/glyndwrs-mound-and-lodge/"),
+               ("The Landmark Trust, the history of Llwyn Celyn", "https://www.landmarktrust.org.uk/search-and-book/historic-llwyn-celyn/history-of-llwyn-celyn/"),
+               ("Heneb, Glyndyfrdwy Park, historic environment record", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT130095"),
+               ("The Glyndyfrdwy site plaque, transcribed (page 4)", "https://castlewales.com/Wales%202006.pdf#page=4")]),
 ]
 BY_PLACE = {r["place"]: r for r in RECONS}
 BY_ID = {r["id"]: r for r in RECONS}
@@ -280,7 +316,7 @@ def near_cards(lat, lon, places, bi, e, within=10):
     import math
     out = ""
     for r in ready():
-        p = places.get(r["place"])
+        p = places.get(r["place"]) or (r if "lat" in r else None)  # a model with no place page gives its own lat/lon
         if not p or p.get("lat") is None:
             continue
         if math.hypot((lat - p["lat"]) * 111.2, (lon - p["lon"]) * 111.2 * math.cos(math.radians(lat))) <= within:

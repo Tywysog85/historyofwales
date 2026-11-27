@@ -3761,7 +3761,9 @@ def recon_page(r):
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")}</a>', "book",
                  "Wales in 3D", "Cymru mewn 3D", r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D", r["card"][0], r["card"][1], art="castle")
             + section(R3D.place_block(pid, bi, e).replace(bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D"), bi("Walk round it", "Crwydrwch o’i amgylch"), 1), top=True)
-            + section(f'<div class="pager"><a class="btn solid" href="place-{pid}.html">{bi(name_en + ": the full story", name_cy + ": yr hanes yn llawn")} →</a>'
+            + section(f'<div class="pager">' + (f'<a class="btn solid" href="place-{pid}.html">{bi(name_en + ": the full story", name_cy + ": yr hanes yn llawn")} →</a>' if pid in PLACE_BY_ID
+                      else f'<a class="btn solid" href="{r["story"][0]}">{bi(*r["story"][1:])} →</a>')  # Glyndyfrdwy has no place page: its older tour tells the story
+                      +
                       f'<a class="btn" href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")} →</a><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a></div>'))
     return page(f"court-{r['id']}.html", f"{r['title'][0]}, in 3D · History of Wales", r["card"][0], main, era=r["era"], og_type="website",
                 active="map.html", extra=R3D.JS, cy=(f"{r['title'][1]}, mewn 3D · Hanes Cymru", r["card"][1]))

@@ -156,3 +156,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 
 ### Changing the home page Google description (27 Nov 2026)
 The home description lives in three places that must match: `build.py` (`head_tags(...)` for `index.html`, which fills meta, og and twitter), `HEAD_AS_WRITTEN` in `src/cymraeg_rule.py` (so the Cymraeg/Welsh rule leaves it word for word), and the Welsh one in `src/welshpages.py` (`if name == "index.html"`). Keep each under 160 characters so Google shows it all.
+
+### One of Ifan's 3D models where there is no place page (Glyndyfrdwy, 27 Nov 2026)
+- Glyndyfrdwy has no `place-` page, so its line in `RECONS` (`src/recon3d.py`) carries its own `lat`/`lon` (for "Nearby, in 3D" on town pages) and `story=(page, EN, CY)`: `recon_page` in `build.py` links that page instead of `place-<id>.html`.
+- When his model takes an address an older court tour had (`/en/3d/<id>`), move the old tour with `PAGE_OF` in `src/courts.py` (`court-<id>-tour.html`), rename its card "…: a Walk-Through Tour", and move its `src/pictures.py` key to the new name.

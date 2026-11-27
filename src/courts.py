@@ -860,13 +860,13 @@ COURTS = [
         sub=("Come down the Dee valley to Owain Glyndŵr’s house in its moat, on the day in September 1400 when his people proclaimed him Prince of Wales.",
              "Dewch i lawr dyffryn Dyfrdwy at dŷ Owain Glyndŵr yn ei ffos, ar y diwrnod ym mis Medi 1400 pan gyhoeddodd ei bobl ef yn Dywysog Cymru."),
         crumbs=("era-medieval.html", "The age of the princes", "Oes y tywysogion"),
-        seo=("Glyndyfrdwy in 3D: where Owain Glyndŵr was proclaimed Prince of Wales · History of Wales",
+        seo=("Glyndyfrdwy: a Walk-Through Tour of Where Owain Glyndŵr Was Proclaimed Prince of Wales · History of Wales",
              "Walk through Glyndyfrdwy in the Dee valley as it might have looked on 16 September 1400, when Owain Glyndŵr was proclaimed Prince of Wales: Owain Glyndŵr’s Mount, the moated platform of his house, the hall, the gathering, the ford, the park and the Dee."),
-        card=("Glyndyfrdwy in 3D", "Glyndyfrdwy mewn 3D",
+        card=("Glyndyfrdwy: a Walk-Through Tour", "Glyndyfrdwy: Taith Gerdded",
               "Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales.",
               "Safwch yn nyffryn Dyfrdwy ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru."),
         more=[("person-owain-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr"), ("court-sycharth.html", "Sycharth in 3D", "Sycharth mewn 3D"),
-              ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("place-caerdrewyn.html", "Caer Drewyn", "Caer Drewyn")],
+              ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("place-caerdrewyn.html", "Caer Drewyn", "Caer Drewyn"), ("court-glyndyfrdwy.html", "Glyndyfrdwy in about 1400, in 3D", "Glyndyfrdwy tua 1400, mewn 3D")],
         stops=[
             dict(id="arrive", t=("Down the Dee valley", "I lawr dyffryn Dyfrdwy"), src=["ct-castlewales-glyn", "ct-coflein-glyn-moat", "gl-owain-dwb", "g19-bradley-sycharth"],
                  p=(["You come down the Dee valley on the old road from Corwen towards Llangollen, the way the A5 runs today. Ahead, on a terrace above the river, is Glyndyfrdwy.[[cite:ct-castlewales-glyn,ct-coflein-glyn-moat]]",
@@ -959,7 +959,8 @@ BY_ID = {c["id"]: c for c in COURTS}
 # Ifan's own Dinefwr model (src/recon3d.py) took /en/3d/dinefwr on 25 Nov 2026; he kept the older tour too, at its own
 # address /en/3d/dinefwr-tour, in a group "Walk-Through Tours" at the foot of Wales in 3D (group "tour").
 TOUR_IDS = ("dinefwr",)
-PAGE_OF = {"dinefwr": "court-dinefwr-tour.html", "sycharth": "court-sycharth-tour.html"}  # Ifan's Sycharth model took /en/3d/sycharth too (25 Nov)
+PAGE_OF = {"dinefwr": "court-dinefwr-tour.html", "sycharth": "court-sycharth-tour.html",  # Ifan's Sycharth model took /en/3d/sycharth too (25 Nov)
+           "glyndyfrdwy": "court-glyndyfrdwy-tour.html"}  # and his Glyndyfrdwy model /en/3d/glyndyfrdwy (27 Nov 2026)
 LIVE = COURTS
 
 
