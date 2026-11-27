@@ -235,8 +235,13 @@ SEE = {
     "colin-jones": ["howard-winstone", "johnny-owen", "enzo-maccarinelli", "steve-robinson", "joe-calzaghe"],   # src/person_long_boxers_c.py, _d.py
     "steve-robinson": ["robbie-regan", "howard-winstone", "jim-driscoll", "colin-jones", "joe-calzaghe"],
     "robbie-regan": ["nathan-cleverly", "steve-robinson", "johnny-owen", "jimmy-wilde", "joe-calzaghe"],
-    "enzo-maccarinelli": ["joe-calzaghe", "nathan-cleverly", "colin-jones", "freddie-welsh", "steve-robinson"],
-    "nathan-cleverly": ["joe-calzaghe", "robbie-regan", "enzo-maccarinelli", "freddie-welsh", "lauren-price"],
+    "enzo-maccarinelli": ["joe-calzaghe", "nathan-cleverly", "gavin-rees", "colin-jones", "jay-harris"],
+    "nathan-cleverly": ["joe-calzaghe", "robbie-regan", "enzo-maccarinelli", "freddie-welsh", "liam-williams"],
+    "gavin-rees": ["joe-calzaghe", "enzo-maccarinelli", "nathan-cleverly", "liam-williams", "jimmy-wilde"],   # src/person_long_boxers_e.py
+    "lee-selby": ["jim-driscoll", "howard-winstone", "steve-robinson", "joe-cordina", "freddie-welsh"],
+    "joe-cordina": ["lee-selby", "jim-driscoll", "steve-robinson", "nathan-cleverly", "lauren-price"],
+    "jay-harris": ["jimmy-wilde", "robbie-regan", "colin-jones", "enzo-maccarinelli", "gavin-rees"],
+    "liam-williams": ["tommy-farr", "jimmy-wilde", "gavin-rees", "enzo-maccarinelli", "nathan-cleverly"],
     "lord-davies-llandinam": ["gwilym-davies", "david-davies-llandinam", "gwendoline-margaret-davies", "henry-richard"],   # src/fivepeople.py
     "gwilym-davies": ["lord-davies-llandinam", "ifan-ab-owen-edwards", "henry-richard", "gwendoline-margaret-davies"],
     "thomas-jones-khasi": ["william-morgan", "pantycelyn"],

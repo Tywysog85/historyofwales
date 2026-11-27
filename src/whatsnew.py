@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-27", "The last five Welsh boxing champions, in full", "Y pum pencampwr bocsio olaf o Gymru, yn llawn",
+     "Ten-minute pages for five more Welsh champions: Gavin Rees of Newbridge, who outboxed Souleymane M’baye in Cardiff to become champion of the world in 2007; Lee Selby of Barry, who went from small shows in Newport to the IBF featherweight crown; Joe Cordina of Cardiff, the Olympian who twice won the world title in his own city; Jay Harris of Swansea, champion of Britain and twice of Europe; and Liam Williams of the Rhondda, the Valleys Fighter, who went twelve brave rounds for the middleweight championship of the world.",
+     "Tudalennau deng munud ar gyfer pum pencampwr arall o Gymru: Gavin Rees o Drecelyn, a drechodd Souleymane M’baye yng Nghaerdydd i ddod yn bencampwr y byd yn 2007; Lee Selby o’r Barri, a aeth o nosweithiau bach yng Nghasnewydd i goron pwysau plu’r IBF; Joe Cordina o Gaerdydd, yr Olympiad a enillodd deitl y byd ddwywaith yn ei ddinas ei hun; Jay Harris o Abertawe, pencampwr Prydain a dwywaith pencampwr Ewrop; a Liam Williams o’r Rhondda, Ymladdwr y Cymoedd, a aeth ddeuddeg rownd ddewr am bencampwriaeth pwysau canol y byd.",
+     "person-gavin-rees.html"),
     ("2026-11-27", "Forty-five more pages made fuller this morning", "Pedwar deg pump yn rhagor o dudalennau yn llawnach y bore yma",
      "Five-minute reads or more, in English and Welsh: Guto’r Glyn, Ellis Wynne, Goronwy Owen, John Morris-Jones, W. H. Davies, Emlyn Williams, Meic Stephens, Betty Campbell, Ray Gravell, Julia Gillard, Mynyddog Mwynfawr and Elffin; the saints Ffili and Cewydd; the kingdom of Glywysing; the Red Book of Hergest and Radio Cymru; Bryn Cader Faner, Carreg Samson and Maen Ceti; battles from Mount Carno, Grosmont and the Vyrnwy to Lucknow, Gallipoli and Helmand; and Caerleon, Llanystumdwy, Llechwedd and Newcastle Emlyn.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Guto’r Glyn, Ellis Wynne, Goronwy Owen, John Morris-Jones, W. H. Davies, Emlyn Williams, Meic Stephens, Betty Campbell, Ray Gravell, Julia Gillard, Mynyddog Mwynfawr ac Elffin; y seintiau Ffili a Chewydd; teyrnas Glywysing; Llyfr Coch Hergest a Radio Cymru; Bryn Cader Faner, Carreg Samson a Maen Ceti; brwydrau o Fynydd Carno, Grysmwnt a’r Efyrnwy i Lucknow, Gallipoli a Helmand; a Chaerllion, Llanystumdwy, Llechwedd a Chastellnewydd Emlyn.",
@@ -1659,6 +1663,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-gavin-rees.html": ['people/gavin-rees', 'people/lee-selby', 'people/joe-cordina', 'people/jay-harris', 'people/liam-williams'],
     "story-peter-roberts-chronicle.html": ['long-reads/peter-roberts-chronicle', 'long-reads/acton-griscom-geoffrey', 'long-reads/john-morris-age-of-arthur', 'long-reads/bill-cooper-after-the-flood'],
     "story-tolkien-and-cymraeg.html": ['long-reads/tolkien-and-cymraeg', 'long-reads/neglected-british-history', 'people/elihu-yale', 'people/john-dee', 'people/robert-recorde', 'people/william-grove', 'people/owain-lawgoch', 'people/jemima-nicholas', 'battles/fishguard-the-last-invasion', 'events/the-welsh-tract'],
     "battle-llywelyns-campaign-of-1231.html": ['battles/llywelyns-campaign-of-1231', 'battles/llywelyns-siege-of-brecon', 'battles/king-johns-invasion', 'towns/abermule', 'towns/caerphilly'],

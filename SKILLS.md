@@ -169,3 +169,9 @@ A short English paper for the Library (Petrie 1917): copy the `anwyl-prolegomena
 
 ### Which searches show a Cymraeg page (26 Nov 2026)
 `tools/searchconsole_stats.py` now also saves `cy_searches` (search + /cy/ page, this week) and `cy_share_by_day` (Cymraeg vs English impressions, 14 days) in notes/searchconsole-latest.json, and prints the daily share. Use it in the daily check: an English search on a /cy/ page means Google has not yet taken the English twin; hreflang, x-default and canonicals were all checked correct on 3,083 Cymraeg pages. Give Ifan those English addresses for URL Inspection → Request indexing. A `site:` search lists every indexed page in both languages; it is not an English search.
+
+### Modern sport pages when Wikimedia and the BBC are hard to reach (27 Nov 2026)
+- WebSearch refuses bbc.co.uk; use ESPN, Sky Sports, Boxing News, The Ring, FightPost and welshboxers.com instead (all fetch with `curl -A "Mozilla/5.0"`; pull `<p>` text with a tiny regex script). Never cite the Wikipedia copies (wikiwand, grokipedia).
+- The Commons API rate-limits after 2–3 searches: wait 6–8 s between calls with a named User-Agent, or use a picture already in `gallery_photos.py` (`g:<id>` in `pictures.py`) for people with no free photo (Jay Harris, Liam Williams).
+- A new `c:<file>` page picture needs an `EXTRA["<file>"]` credit line in `pictures.py`, or the build stops with a KeyError.
+- Write each page into its own scratch part file, count words with the one-line regex, top up with a small insert-before-anchor script, then `cat` the parts onto the module.
