@@ -149,3 +149,6 @@ the age's most useful lists first (`AGE_LIST_FIRST`). Add a list to `AGE_LIST_AL
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 
+
+### Changing the home page Google description (27 Nov 2026)
+The home description lives in three places that must match: `build.py` (`head_tags(...)` for `index.html`, which fills meta, og and twitter), `HEAD_AS_WRITTEN` in `src/cymraeg_rule.py` (so the Cymraeg/Welsh rule leaves it word for word), and the Welsh one in `src/welshpages.py` (`if name == "index.html"`). Keep each under 160 characters so Google shows it all.

@@ -242,8 +242,8 @@ HEAD_FIXED = {}
 
 # Descriptions Ifan approved word for word: left exactly as written
 HEAD_AS_WRITTEN = {
-    "The history of Wales told from the original records: the Brut, Nennius, Gildas and the old poets, "
-    "with over 6,000 pages in English and Cymraeg.",   # home page (Ifan, 26 Nov 2026)
+    "The history of Wales told from the original records: the Bruts, Nennius, Gildas and more, "
+    "with over 6,000 pages in English and Cymraeg.",   # home page (Ifan, 27 Nov 2026)
 }
 
 
