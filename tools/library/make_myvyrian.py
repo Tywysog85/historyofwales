@@ -72,10 +72,26 @@ PROSE_PARTS = [
     (701, "aberpergwm-2", "Brut y Tywysogion as the wars were (the Aberpergwm copy), part 2", "Brut y Tywysogion val y bu ryfeloedd (llyfr Aberpergwm), rhan 2"),
     (716, "brechfa-gruffudd", "Brut Ieuan Brechfa and the Life of Gruffudd ap Cynan", "Brut Ieuan Brechfa a Buchedd Gruffudd ap Cynan"),
     (735, "parthau", "Parthau Cymru and the names of the parishes of Wales", "Parthau Cymru a Henwau Plwyvau Cymru"),
+    (751, "doethineb-1", "The preface to the third division, and the Wisdom of Cadog the Wise, part 1", "Rhagair y trydydd rhaniad, a Doethineb Catwg Ddoeth, rhan 1"),
+    (771, "doethineb-2", "The Wisdom of Cadog the Wise, part 2", "Doethineb Catwg Ddoeth, rhan 2"),
+    (789, "doethineb-3", "The Wisdom of Cadog the Wise, part 3", "Doethineb Catwg Ddoeth, rhan 3"),
+    (811, "geraint", "Thomas ab Ieuan, and the Teaching of Geraint the Blue Bard", "Thomas ab Ievan, ac Athrawiaeth Geraint Vardd Glas"),
+    (838, "diarhebion-1", "The Welsh proverbs, part 1", "Y Diarhebion Cymraeg, rhan 1"),
+    (860, "diarhebion-2", "More proverbs, the triads of conduct and of song, the twenty-four feats and the nine huntings", "Ereill Ddiarhebion, Trioedd Moes a Cherdd, y Pedair Camp ar Ugain a’r Naw Helwriaeth"),
+    (874, "trioedd-beirdd-1", "The Book of the Triads of the Bards of the Island of Britain (Thomas ab Ieuan, 1680), part 1", "Llyfr Trioedd Beirdd Ynys Prydain (Thomas ab Ievan, 1680), rhan 1"),
+    (890, "trioedd-beirdd-2", "The Book of the Triads of the Bards of the Island of Britain, part 2", "Llyfr Trioedd Beirdd Ynys Prydain, rhan 2"),
+    (904, "trioedd-beirdd-3", "The Book of the Triads of the Bards of the Island of Britain, part 3", "Llyfr Trioedd Beirdd Ynys Prydain, rhan 3"),
+    (918, "dyfnwal-1", "The Triads of Dyfnwal Moelmud, called the Triads of the Crafts and of the Privileges, part 1", "Trioedd Dyfnwal Moelmud, a elwir Trioedd y Cludau a Thrioedd y Breiniau, rhan 1"),
+    (932, "dyfnwal-2", "The Triads of Dyfnwal Moelmud, part 2", "Trioedd Dyfnwal Moelmud, rhan 2"),
+    (944, "dyfnwal-3", "The Triads of Dyfnwal Moelmud, part 3, and Dosparth Cyfraith, from the laws of Hywel Dda", "Trioedd Dyfnwal Moelmud, rhan 3, a Dosparth Cyfraith, o gyfreithiau Hywel Dda"),
 ]
-PROSE_PAGES = [(383, 431), (476, 601), (602, 750)]
+PROSE_PAGES = [(383, 431), (476, 601), (602, 750), (751, 963)]
 # the site's own pages about a part: (about, also)
-LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-02": ("person-taliesin.html", ["legend-taliesin.html"]),
+LINKS = {"doethineb-1": ("person-cadog.html", []), "doethineb-2": ("person-cadog.html", []), "doethineb-3": ("person-cadog.html", []),
+         "geraint": ("person-iolo-morganwg.html", []), "trioedd-beirdd-1": ("person-iolo-morganwg.html", ["triads.html"]),
+         "dyfnwal-1": ("person-dyfnwal-moelmud.html", []), "dyfnwal-2": ("person-dyfnwal-moelmud.html", []),
+         "dyfnwal-3": ("person-dyfnwal-moelmud.html", ["person-hywel-dda.html"]),
+         "poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-02": ("person-taliesin.html", ["legend-taliesin.html"]),
          "poems-03": ("person-taliesin.html", ["event-armes-prydein.html", "event-taliesin-sings-for-urien.html"]),
          "poems-04": ("person-taliesin.html", []), "poems-05": ("person-llywarch-hen.html", []),
          "poems-06": ("person-myrddin.html", []), "poems-08": ("person-gwalchmai.html", []), "poems-09": ("person-cynddelw.html", []),
@@ -313,6 +329,22 @@ HEAD_FIX = {"Beut y Saeson": "Brut y Saeson", "Vrut y Tywysogion": None, "Brut L
             "G. M. D. i Wenh ar o Fon. Marwnad. o L. E. D": "G. M. D. i Wenhwyfar o Fon. Marwnad. o L. E. D",
             "Madawg D Gratg ir Un Gwr. o L. E. D": "Madawg Dwygraig i’r Un Gwr. o L. E. D", "Dr Ndawd": "Drindawd",
             "O Saith W:eddi y Pader": "O Saith Weddi y Pader", "Attodia.d": "Attodiad", "Gwalch Iai ai Cant i Owain Gwyned": "Gwalchmai ai Cant i Owain Gwyned", "Marwnad y Tri Meib Gruffut uab Ll Velyn": "Marwnad y Tri Meib Gruffut uab Llywelyn"}
+# Division III heading slips, mended inside a heading (pp. 751-963)
+HEAD_SUBS = [("Elw]r", "Elwir"), ("Elwib", "Elwir"), ("Catwo ", "Catwg "), ("Catwu ", "Catwg "), ("Ddobth", "Ddoeth"),
+             ("Gobeuau", "Goreuau"), ("Lolo ", "Iolo "), ("Mokganwg", "Morganwg"), ("B.b.d.", "B.B.D."), ("Hwk", "Hwn"),
+             ("Diaehebion", "Diarhebion"), ("at Ye Hawddgar", "at yr Hawddgar"), ("ab Levan", "ab Ievan"), ("Babdd", "Bardd"),
+             ("Ddewisbethaü", "Ddewisbethau"), ("Gw2íaethbwyd", "Gwnaethbwyd"), ("Ebeill", "Ereill"), ("Ctngb Orion Ereilu", "Cynghorion Ereill"),
+             ("Eito", "Etto"), ("Araix", "Arall"), ("Ajball", "Arall"), ("a Ball Ünrhyw", "Arall Unrhyw"), ("Deuxaw", "Deuddaw"),
+             ("A Collection Aphorisms", "A Collection of Aphorisms"), ("Cadell Deyrnliww", "Cadell Deyrnllwg"),
+             ("Xlyma Ddoethineb Catwg Ddoeth o Lancmyáií;", "Llyma Ddoethineb Catwg Ddoeth o Lancarvan,"), ("ac Ev a Hlwiŵ", "ac Ev a Elwir"),
+             ("A. Gwireddau", "1. Gwireddau"), ("Elwir Xldiau", "a Elwir Nidiau"), ("Goddegau Catwg a Elwir Ddoeth, Niau", "Goddegau Catwg Ddoeth, a Elwir Niau"),
+             ("Digaid a Weles", "a Weles"), ("Lyvyr Triodd", "Llyvyr Triodd")]
+HEAD_FIX.update({"Catwg Sant.i": "Catwg Sant", "Iolo Morganwg.]": None, "Gasgliadau": None,
+                 "Ereill Ddiarhebion a Chwaneged Allan o Amryw": "Ereill Ddiarhebion a Chwaneged Allan o Amryw Gasgliadau",
+                 "I 1. Tbiodd Doethineb, o Lyvyr Mfl Lelyvrau Tre Bryn": "1. Triodd Doethineb, o Lyvrau Tre Bryn",
+                 "127. Unodd yn Mhejí Calíodd Catwg": None,
+                 "A Elwir Triodd y Cludau, a Thriodd": "Llyma Driodd Dyfnwal Moelmud, a Elwir Triodd y Cludau",
+                 "Un Gwlad ac Un Genedyl ar Gymru Ben-": "=un gwlad ac un genedyl ar Gymru ben"})
 PARA_FIX = {"Division n.— PROSE.": "Division II. Prose.", "Lltwakch Hen t ddau hyn.": "Llywarch Hen y ddau hyn.", "Ctitdelw Bbydtd ai Cant.": "Cyndelw Brydydd ai Cant.",
             "Ctkdslw ax cakt.": "Cyndelw ai Cant.", "Cnrdklw Ai Cant.": "Cyndelw ai Cant.", "Ktsdelw Bbtdtt ai Caht.": "Kyndelw Brydyt ai Cant.",
             "Ktkdelw ae Ca:;t.": "Kyndelw ae Cant.", "A Gant Kyndelw t Htwel vab yeuaf.": "A Gant Kyndelw y Hywel vab Ieuaf.",
@@ -346,6 +378,8 @@ def fix_head(t):
     t = re.sub(r"(\w)- (\w)", lambda m: m.group(1) + m.group(2).lower(), t)
     t = " ".join(HEAD_WORDS.get(w, w) for w in t.split(" "))
     t = re.sub(*IORW, t)
+    for x, y in HEAD_SUBS:
+        t = t.replace(x, y)
     return HEAD_FIX.get(t, t)
 
 
@@ -361,7 +395,7 @@ def build(pages):
     starts = [p[0] for p in PARTS_ALL]
     chapters = [dict(id=p[1], en=p[2], cy=p[3], **({"about": LINKS[p[1]][0], "also": LINKS[p[1]][1]} if p[1] in LINKS else {}), welsh=[])
                 for p in PARTS_ALL]
-    k = 0
+    k, carry = 0, ""
     for kind, val, n in bl:
         if (kind == "head" or (kind == "prose" and starts[min(k + 1, len(starts) - 1)] >= 476)) \
                 and k + 1 < len(PARTS_ALL) and n >= starts[k + 1]:   # the chronicles have few titles: from p. 476 parts begin by page
@@ -369,7 +403,9 @@ def build(pages):
         ch = chapters[k]
         if kind == "head":
             t = fix_head(title_case(mend_line(strip_marks(val), M)))
-            if t:
+            if t and t.startswith("="):   # not a heading: words of the next paragraph set in capitals
+                carry = t[1:]
+            elif t:
                 ch["welsh"].append("## " + t)
         elif kind == "poet":
             t = mend_line(strip_marks(val), M)
@@ -379,6 +415,9 @@ def build(pages):
         elif kind == "prose":
             text = " ".join(strip_marks(x) for x in val)
             text = re.sub(r"(\w)- (\w)", r"\1\2", text)
+            if carry:
+                prev = ch["welsh"].pop() if ch["welsh"] and not ch["welsh"][-1].startswith("## ") else ""
+                text, carry = (prev + " " + carry + re.sub(r"^[A-Z]{3,}", lambda m: m.group(0).lower(), text)).strip(), ""
             if len(ENGLISH.findall(text)) >= 3:
                 for a, b in EN_FIX.items():
                     text = text.replace(a, b)

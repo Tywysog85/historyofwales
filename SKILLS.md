@@ -123,7 +123,7 @@ Four related long reads (defenders of the old records) live in one `src/defender
 - Pictures still loaded from Commons: `grep -rhoE "Special:FilePath/[^\"'?<> ]+" _site | sort -u`. Fix with the PC `photos` job (`tools/pc_jobs.json`). The PC writes `src/photo_files.json` with Windows line endings: run `sed -i 's/\r$//' src/photo_files.json` before merging.
 
 ### Myvyrian Archaiology prose by page ranges (26 Nov 2026)
-`tools/library/make_myvyrian.py`: `PROSE_PAGES` lists page ranges, `PROSE_PARTS` starts each chapter by page from p. 476 (the Bruts have no headings). Add garbled headings to `HEAD_FIX` (None drops a line). Then `vote_slips.py --freq` and build. Chunk 3 = pp. 602–750 (Chronicle of the Princes to the parishes).
+`tools/library/make_myvyrian.py`: `PROSE_PAGES` lists page ranges, `PROSE_PARTS` starts each chapter by page from p. 476 (the Bruts have no headings). Add garbled headings to `HEAD_FIX` (None drops a line). Then `vote_slips.py --freq` and build. Chunk 3 = pp. 602–750 (Chronicle of the Princes to the parishes). Chunk 4 = pp. 751–963: `HEAD_SUBS` mends words inside headings; a `HEAD_FIX` value starting "=" is not a heading but words joined back into the paragraph. Votes shift with the lexicon, so keep earlier chapters as they are on `main` and add only the new ones.
 
 ### Age pages to ten minutes, and pictures in top-ups (26 Nov 2026)
 Age pages: append ROMAN_EN/ROMAN_CY-style lists in `src/ages_gsd.py` (it adds them to `ages9.<AGE>` story once, guarded); sources go in a five_ten_* file with `ADD = {}`. Age stories use `paras()`, so no `!! <id>` pictures there. On person/event/place top-ups, `!! <gallery id>` lines (same in en and cy) become in-text pictures. Use only ids from gallery_photos.py that aren't on the page yet.
