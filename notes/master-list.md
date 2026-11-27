@@ -25,6 +25,7 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 - **Mon 30 Nov: daily batches start again**: Welsh saints (about 45 a day, all by 1 Dec; `notes/saints-master.md`), Dictionary of Welsh Biography people (8 a day, then 20 a day from 1 Dec; `notes/dwb-people-todo.md`), Coflein sites (4 a day, then 10 a day from 1 Dec; `notes/coflein-sites-todo.md`).
 - **Mon 30 Nov: the other castle pages**: the rest of the 84 one-page castles (group B; 4 done: Chirk, Powis, Castell Coch, Holt; next Laugharne, Carew, Llansteffan, Manorbier), then the ~100 shorter 3 to 5 minute castle pages.
 - **Mon 30 Nov: Listen recording**: re-record the coal long read (Senghenydd fine corrected). Audio at most once a week.
+- **Mon 30 Nov 10 AM: Dams and reservoirs of Wales** (Ifan 27 Nov): Llyn Brianne and every other big or historic dam and reservoir, 34 new pages at 10 minutes, EN+CY. 3 are on the site already (Vyrnwy, Elan, Celyn). List and rules: `notes/dams-reservoirs-todo.md`.
 - **Tue 1 Dec: School trails and quizzes**: ready-made walks through the site for pupils, by age or topic, each ending in a short quiz.
 - **Tue 1 Dec: GitHub support ticket 5022655** (Actions): send a nudge.
 - **Tue 15 Dec (and the 15th of each month)**: check whether the old-address forwarding can be taken out (under 10 a day).
