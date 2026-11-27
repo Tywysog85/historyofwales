@@ -397,11 +397,11 @@ def main():
     if cmd == "plan":
         n = int(sys.argv[2])
         js, left = jobs(), []
-        # a week's reading stops at the cap ("max_pounds"): pages with no sound at all first, then long reads, then
-        # pages whose words changed; each page's English and Welsh go together. The rest waits for next week's run.
+        # a week's reading stops at the cap ("max_pounds"): long reads first (Ifan, 27 Nov 2026), then pages with no
+        # sound at all, then pages whose words changed; each page's English and Welsh go together. The rest waits.
         cap_chars = float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6
         if sum(L.chars(by_id[x], lang) for x, lang in js) > cap_chars:
-            ids = sorted({x for x, _ in js}, key=lambda x: (bool(L.MANIFEST.get(x)), not x in {s["id"] for s in F.STORIES}, x))
+            ids = sorted({x for x, _ in js}, key=lambda x: (x not in {s["id"] for s in F.STORIES}, bool(L.MANIFEST.get(x)), x))
             keep, used = set(), 0
             for x in ids:
                 c = sum(L.chars(by_id[x], lang) for y, lang in js if y == x)
