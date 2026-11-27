@@ -17,7 +17,7 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 
 ## 2. Every day this week
 
-- Every page to at least 5 minutes, reading like a book (851 done by 27 Nov noon; then 8 minutes, then 10+).
+- Every page to at least 5 minutes, reading like a book (941 done by 27 Nov evening, ~586 left). Ifan 27 Nov: restarts Mon 30 Nov 1:30 AM, batches back to back until every page is at least 5 minutes; then the ~195 Owain Glyndŵr and Llywelyn the Last pages to 10 minutes (EN+CY, list in the project folder ten-princes/list.txt); the week after, every page to 8 minutes.
 - Automatic on Ifan's PC: publish every 2 hours on the hour (midnight, 2 AM, 4 AM …), 9:30 AM live-site check, picture fetcher every 20 minutes, 6 PM tidy (PC and cloud notes). Monday 7 AM weekly email, Monday 10 AM broken-link check.
 
 ## 3. Booked in, by date
