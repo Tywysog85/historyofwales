@@ -1130,3 +1130,17 @@ PAGE["person-steve-robinson.html"] = "c:Cardiff Arms Park (25551339775).jpg"
 PAGE["person-robbie-regan.html"] = "c:Blackwood from the air.jpg"
 PAGE["person-enzo-maccarinelli.html"] = "c:Enzo Maccarinelli.jpg@50% 30%"
 PAGE["person-nathan-cleverly.html"] = "c:Nathan Cleverly 2010.jpg@50% 20%"
+EXTRA["Gavin Rees.jpg"] = ("Vintagekits", "CC BY 3.0", _BY + "3.0",
+    "Gavin Rees of Newbridge, world light-welterweight champion in 2007",
+    "Gavin Rees o Drecelyn, pencampwr pwysau welter ysgafn y byd yn 2007")
+EXTRA["Lee Selby 2015 (cropped).png"] = ("Be Real TV", "CC BY 3.0", _BY + "3.0",
+    "Lee Selby in 2015, the year he became champion of the world",
+    "Lee Selby yn 2015, y flwyddyn y daeth yn bencampwr y byd")
+EXTRA["Joe Cordina (2016).jpg"] = ("Senedd Cymru / Welsh Parliament", "CC BY 2.0", _BY + "2.0",
+    "Joe Cordina in 2016, the year he boxed at the Rio Olympics",
+    "Joe Cordina yn 2016, y flwyddyn y bocsiodd yng Ngemau Olympaidd Rio")
+PAGE["person-gavin-rees.html"] = "c:Gavin Rees.jpg@50% 30%"
+PAGE["person-lee-selby.html"] = "c:Lee Selby 2015 (cropped).png@50% 20%"
+PAGE["person-joe-cordina.html"] = "c:Joe Cordina (2016).jpg@50% 20%"
+PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
+PAGE["person-liam-williams.html"] = "g:place-tonypandy"
