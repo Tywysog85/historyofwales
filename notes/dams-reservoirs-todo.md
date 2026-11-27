@@ -1,6 +1,6 @@
 # Dams and reservoirs of Wales: pages to add
 
-Ifan, 27 Nov 2026: "I want Llyn Brianne and all the other dams and reservoirs on the site." Writing starts **Mon 30 Nov 10 AM**, paced to the weekly ~90% usage.
+Ifan, 27 Nov 2026: "I want Llyn Brianne and all the other dams and reservoirs on the site." **On hold (Ifan 27 Nov):** writing starts only once every page on the site is at least 5 minutes, then paced to the weekly ~90% usage.
 
 Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, a real picture, sources beside the claims and a reference list, findable (`src/routes.py`, linked from the drowned valleys long read, the Industrial age and the town pages nearby), miles not km (metres only for dam heights), a NEWS line in `src/whatsnew.py`. Sources: Dŵr Cymru Welsh Water, Natural Resources Wales, Coflein (RCAHMW), Cadw listings, Hansard, Welsh Newspapers Online, the owners of the hydro schemes (First Hydro, Statkraft, Magnox). Never Wikipedia. Coflein is blocked from the cloud: read it through the PC. Every date and figure below is from memory and must be checked against those sources before it goes on a page.
 
@@ -52,4 +52,4 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [ ] Llyn Cwellyn (raised for drinking water)
 - [ ] Rosebush and Llys-y-frân's neighbours in Pembrokeshire (one page)
 
-Pace: about 4 pages a day (EN+CY) from Mon 30 Nov, slowed if usage heads past 90% by Saturday; about 9 working days.
+Pace, once started: about 4 pages a day (EN+CY), slowed if usage heads past 90% by Saturday; about 9 working days.

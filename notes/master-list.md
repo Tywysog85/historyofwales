@@ -25,7 +25,6 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 - **Mon 30 Nov: daily batches start again**: Welsh saints (about 45 a day, all by 1 Dec; `notes/saints-master.md`), Dictionary of Welsh Biography people (8 a day, then 20 a day from 1 Dec; `notes/dwb-people-todo.md`), Coflein sites (4 a day, then 10 a day from 1 Dec; `notes/coflein-sites-todo.md`).
 - **Mon 30 Nov: the other castle pages**: the rest of the 84 one-page castles (group B; 4 done: Chirk, Powis, Castell Coch, Holt; next Laugharne, Carew, Llansteffan, Manorbier), then the ~100 shorter 3 to 5 minute castle pages.
 - **Mon 30 Nov: Listen recording**: re-record the coal long read (Senghenydd fine corrected). Audio at most once a week.
-- **Mon 30 Nov 10 AM: Dams and reservoirs of Wales** (Ifan 27 Nov): Llyn Brianne and every other big or historic dam and reservoir, 34 new pages at 10 minutes, EN+CY. 3 are on the site already (Vyrnwy, Elan, Celyn). List and rules: `notes/dams-reservoirs-todo.md`.
 - **Tue 1 Dec: School trails and quizzes**: ready-made walks through the site for pupils, by age or topic, each ending in a short quiz.
 - **Tue 1 Dec: GitHub support ticket 5022655** (Actions): send a nudge.
 - **Tue 15 Dec (and the 15th of each month)**: check whether the old-address forwarding can be taken out (under 10 a day).
@@ -35,6 +34,7 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 - Eighth site check (26 Nov), still to do: People page (~900 KB) and its data file (~980 KB), picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
 
 Pages:
+- **Dams and reservoirs of Wales, after every page is at least 5 minutes** (Ifan 27 Nov, don't forget): Llyn Brianne and every other big or historic dam and reservoir, 34 new pages at 10 minutes, EN+CY. 3 are on the site already (Vyrnwy, Elan, Celyn). List and rules: `notes/dams-reservoirs-todo.md`.
 - Every page to 8 minutes, then 10 minutes or more.
 - The pages from Ifan's stats to 10 minutes (English and Welsh): Joseph of Arimathea (title "c. AD 63"), Printing comes to Wales, Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton-on-Dee, Book of Aneirin, Black Death, Rising of Rhys ap Maredudd, Welsh for every child, Strata Florida, Council at Aberdyfi, Phil Bennett, Waldo Williams, Owain Gwynedd, Gododdin, Tonypandy, Coins, Coal, Gwenffrewi.
 - Every page Google shows (about 314) to 10 minutes, biggest first; with better search titles and descriptions for the pages nearest the top 10 (Tonypandy riots, Welsh Tract, Welsh bow, Britannia Bridge, Owain Gwynedd, Chirk Castle).
