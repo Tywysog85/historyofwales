@@ -122,7 +122,6 @@ events/colleges-at-cardiff-and-bangor
 events/copper-at-parys-mountain
 events/copper-at-parys-mountain-1768
 events/copper-bolts-for-the-navy
-events/copper-from-the-great-orme
 events/copperopolis
 events/cranogwen-edits-y-frythones
 events/cyfarthfa
@@ -172,7 +171,6 @@ events/mon-is-saved-by-boudica
 events/morgan-hen
 events/myfanwy
 events/natural-selection
-events/nest-and-the-night-at-cenarth-bychan
 events/offas-dyke
 events/offerings-at-llyn-cerrig-bach
 events/one-king-for-all-wales
