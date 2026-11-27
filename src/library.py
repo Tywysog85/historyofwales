@@ -612,6 +612,11 @@ BOOKS = [
     dict(id="myvyrian-archaiology", en="The Myvyrian Archaiology of Wales", cy="The Myvyrian Archaiology of Wales", era="medieval",
          date="c. 550–1400, printed 1801–1807", dateCy="tua 550–1400, argraffwyd 1801–1807", welshOnly=True,
          welshIn=("the Welsh of 1870", "Cymraeg 1870"),
+         headEn="The Myvyrian Archaiology of Wales: a Reading Edition", headCy="The Myvyrian Archaiology of Wales: Argraffiad i’w Ddarllen",
+         shortEn="Myvyrian Archaiology", shortCy="Myvyrian Archaiology",
+         coverEn="All the poetry (Division I), the histories and chronicles (Division II) and the wisdom literature (Division III) are here in the Welsh of 1870, with my English introductions. Still to come: the laws, which are being added next, and English translations of the Welsh. Left out on purpose: the editors’ variant readings at the foot of the pages and their notes on the two Bruts (pp. 555–601).",
+         coverCy="Mae’r farddoniaeth i gyd (Rhaniad I), yr hanesion a’r croniclau (Rhaniad II) a’r llên doethineb (Rhaniad III) yma yng Nghymraeg 1870, gyda fy nghyflwyniadau Saesneg. I ddod: y cyfreithiau, sy’n cael eu hychwanegu nesaf, a chyfieithiadau Saesneg o’r Gymraeg. Gadawyd allan yn fwriadol: darlleniadau amrywiol y golygyddion ar waelod y tudalennau a’u nodiadau ar y ddau Frut (tt. 555–601).",
+         transEn="with my English introduction; an English translation is on its way", transCy="gyda fy nghyflwyniad Saesneg; mae cyfieithiad Saesneg ar y ffordd",
          about="book-myvyrian.html", pic="book-myvyrian.html", aboutBookLab=("About the Myvyrian Archaiology", "Am y Myvyrian Archaiology"),
          also=["person-william-owen-pughe.html"], claims=["person-owain-myfyr.html"],
          partEn="this part of the Myvyrian Archaiology", partCy="y rhan hon o’r Myvyrian Archaiology",
@@ -627,6 +632,8 @@ BOOKS = [
               "The Myvyrian Archaiology of Wales, collected out of ancient manuscripts, gan Owen Jones (Myvyr), Edward Williams (Iolo Morganwg) a William Owen Pughe; ail argraffiad (Dinbych: Thomas Gee, 1870), Rhaniad I, y farddoniaeth, tt. 1–382, a Rhaniad II, tt. 383–431, 476–554 a 602–750, a Rhaniad III, tt. 751–963. Argraffwyd gyntaf yn Llundain, 1801–1807. Sganiau: archive.org/details/myvyrianarchaiol00joneuoft, wedi’i wirio yn erbyn archive.org/details/myvyrianarchaiol00jone ac archive.org/details/myvyrianarchaio00jone")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
+# a book's short name for browser titles (shortEn/shortCy), keyed by its full name
+SHORT = {k: v for b in BOOKS for k, v in ((b["en"], b.get("shortEn")), (b["cy"], b.get("shortCy"))) if v}
 
 
 def _load(bid):
@@ -778,6 +785,7 @@ def read_btn(page):
 
 
 CSS = """
+.lib-cover{border:1px solid var(--edge);border-left:4px solid var(--gold);border-radius:var(--r);padding:.6rem .9rem;background:var(--card);margin:0 0 1.2rem}
 .lib-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr));gap:1rem;margin:1.2rem 0 0}
 .lib-book{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden;text-decoration:none;color:inherit}
 .lib-book .th{aspect-ratio:16/7;background:var(--line);overflow:hidden}.lib-book .th img{width:100%;height:100%;object-fit:cover;display:block}
@@ -842,11 +850,35 @@ def register_pictures():
     PX.PAGE.setdefault("library.html", PX.for_page(BY_ID["mabinogion"]["pic"]) if "mabinogion" in BY_ID else "g:trea-red-book")
 
 
-def editions(b):
-    rows = "".join(f'<p><b>{bi(w, {"Welsh": "Cymraeg", "English": "Saesneg", "Latin": "Lladin"}.get(w, w))}:</b> {bi(en, cy)}</p>' for w, en, cy in b["ed"])
+_SCAN = re.compile(r"(?:https?://)?archive\.org/details/[\w.\-]+(?:/page/n?\d+)?")
+
+
+def _linked(s):
+    """e() of a sources line, with every archive.org address made a link (twelfth site check, 27 Nov 2026)."""
+    out, at = "", 0
+    for m in _SCAN.finditer(s):
+        u = m.group(0).rstrip(".")
+        out += e(s[at:m.start()]) + f'<a href="https://{u.split("://")[-1]}" target="_blank" rel="noopener">{e(u.split("://")[-1])}</a>'
+        at = m.start() + len(u)
+    return out + e(s[at:])
+
+
+def _bil(en, cy):
+    """bi() for lines that hold links: the same two spans bi() makes, the text already escaped."""
+    if en == cy:
+        return _linked(en)
+    return bi("\x00", "\x01").replace("\x00", _linked(en)).replace("\x01", _linked(cy))
+
+
+def editions(b, c=None):
+    rows = "".join(f'<p><b>{bi(w, {"Welsh": "Cymraeg", "English": "Saesneg", "Latin": "Lladin"}.get(w, w))}:</b> {_bil(en, cy)}</p>' for w, en, cy in b["ed"])
+    if c and c.get("scan"):   # the printed pages of this part: {"scan": ["<archive id>", first leaf, "pp. 751–790"]}
+        sid, leaf, pp = c["scan"]
+        u = f"archive.org/details/{sid}/page/n{leaf}/mode/1up"
+        rows += f'<p><b>{bi("This part in the scan", "Y rhan hon yn y sgan")}:</b> {bi(pp, pp.replace("pp.", "tt.").replace("p.", "t."))}, <a href="https://{u}" target="_blank" rel="noopener">{e(u)}</a></p>'
     return (f'<div class="lib-ed"><h2 class="lib-ed-h">{bi("Where these words come from", "O ble daw’r geiriau hyn")}</h2>{rows}'
             + (f'<p>{bi("It was printed long ago and is out of copyright. It is printed here as it was printed then, old spellings and all; the introductions are my own.", "Fe’i hargraffwyd amser maith yn ôl ac mae y tu hwnt i hawlfraint. Fe’i hargreffir yma fel yr argraffwyd ef bryd hynny, gyda’r hen sillafu a’r cyfan; fy rhai i yw’r cyflwyniadau.")}</p></div>'
-               if b.get("englishOnly") or b.get("latinOnly") else
+               if b.get("englishOnly") or b.get("latinOnly") or b.get("welshOnly") else
                f'<p>{bi("Both were printed long ago and are out of copyright. They are printed here as they were printed then, old spellings and all; the introductions are my own.", "Argraffwyd y ddau amser maith yn ôl ac maent y tu hwnt i hawlfraint. Fe’u hargreffir yma fel yr argraffwyd hwy bryd hynny, gyda’r hen sillafu a’r cyfan; fy rhai i yw’r cyflwyniadau.")}</p></div>'))
 
 
@@ -1028,23 +1060,39 @@ def book_page(i):
     if sib and sib.get("chapters"):
         about += f'<a class="btn" href="library-{sib["id"]}.html">{bi("Also in the library: " + sib["en"], "Hefyd yn y llyfrgell: " + sib["cy"])} →</a> '
     first = b["chapters"][0]
-    body = section(g["paras"](b["introEn"], b["introCy"])
+    cover = (f'<p class="lib-cover"><b>{bi("What is here so far", "Beth sydd yma hyd yn hyn")}:</b> {bi(b["coverEn"], b["coverCy"])}</p>' if b.get("coverEn") else "")
+    body = section(cover + g["paras"](b["introEn"], b["introCy"])
                    + f'<p class="l-links"><a class="btn solid" href="{ch_href(b, first)}">{bi("Start reading: " + first["en"], "Dechrau darllen: " + first["cy"])} →</a> {about}</p>'
                    + editions(b), top=True)
     contents = section(f'<ol class="lib-toc">{toc}</ol>', "Contents", "Cynnwys")
     prev_b, next_b = (BOOKS[i - 1] if i > 0 else None), (BOOKS[i + 1] if i + 1 < len(BOOKS) else None)
     pager = ((f'<a class="btn" href="library-{prev_b["id"]}.html">← {bi(prev_b["en"], prev_b["cy"])}</a>' if prev_b else f'<a class="btn" href="library.html">← {bi("The library", "Y llyfrgell")}</a>')
              + (f'<a class="btn solid" href="library-{next_b["id"]}.html">{bi(next_b["en"], next_b["cy"])} →</a>' if next_b else f'<a class="btn solid" href="library.html">{bi("The library", "Y llyfrgell")} →</a>'))
-    main = (hero(b["era"], crumbs(), "book", b["date"], b["dateCy"], b["en"] + " in full", b["cy"] + " yn llawn", b["sumEn"], b["sumCy"], art="book")
+    main = (hero(b["era"], crumbs(), "book", b["date"], b["dateCy"], b.get("headEn") or b["en"] + " in full", b.get("headCy") or b["cy"] + " yn llawn", b["sumEn"], b["sumCy"], art="book")
             + body + contents + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Book", "name": b["en"], "alternateName": b["cy"], "inLanguage": ["la"] if b.get("latinOnly") else ["en"] if eo else ["cy", "en"], "description": b["sumEn"]}
     langs = "in Welsh" if b.get("welshOnly") else "in Latin" if b.get("latinOnly") else "in English" if eo else f'{b.get("orig", ("Welsh",))[0]} and English'
-    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, {langs} · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="library.html", track=f'library:{b["id"]}')
+    return g["page"](f'library-{b["id"]}.html', (f'{b["headEn"]} · History of Wales' if b.get("headEn") else f'{b["en"]} in full, {langs} · History of Wales'), b["sumEn"], main, era=b["era"], ld=ld, active="library.html", track=f'library:{b["id"]}')
 
 
-def _paras(ps):
+_EN_WORDS = re.compile(r"\b(the|of|and|which|that|with|from|this|have|been|were|is|was|by|to|in|it|are|for|on|as|not|or|be)\b", re.I)
+
+
+def _english(p):
+    """True for an English paragraph or heading (an editor's preface) inside a Welsh column, so it can carry
+    lang="en" for screen readers (twelfth site check, 27 Nov 2026). Welsh rarely uses these little English words."""
+    w = re.findall(r"[A-Za-zÀ-ÿŵŷŴŶ’']+", p)
+    if len(w) < 3:
+        return False
+    return len(_EN_WORDS.findall(p)) / len(w) >= (0.2 if len(w) >= 8 else 0.34)
+
+
+def _paras(ps, lang=None):
     out = ""
     for p in ps:
+        if lang == "cy" and not p.startswith("@@") and _english(p[3:] if p.startswith("## ") else p):
+            out += _paras([p]).replace("<h3>", '<h3 lang="en">', 1).replace('<p class="verse">', '<p class="verse" lang="en">', 1).replace("<p>", '<p lang="en">', 1)
+            continue
         if p.startswith("@@modern "):   # the same poem in a modern edition (link_dafydd.py)
             n, en, cy = p[9:].split("|")
             out += (f'<p class="lib-mod"><a href="{e(en)}" target="_blank" rel="noopener">{bi(f"The modern Swansea edition: poem {n}", f"Golygiad modern Abertawe: cerdd {n}")} ↗</a></p>')
@@ -1080,7 +1128,7 @@ def chapter_page(b, k):
     lab_en = c.get("labEn") or b.get("labEn") or ("The English of " + b.get("translator", "Lady Charlotte Guest"), "Saesneg " + b.get("translatorCy", "yr Arglwyddes Charlotte Guest"))
     cols = ""
     if cym:
-        cols += f'<div class="lib-col cym" lang="{c.get("lang", "cy")}"><h2>{bi(*lab_cy)}</h2>{_paras(cym)}</div>'
+        cols += f'<div class="lib-col cym" lang="{c.get("lang", "cy")}"><h2>{bi(*lab_cy)}</h2>{_paras(cym, c.get("lang", "cy"))}</div>'
     if eng:
         cols += f'<div class="lib-col eng" lang="en"><h2>{bi(*lab_en)}</h2>{_paras(eng)}</div>'
     switch = ""
@@ -1093,7 +1141,7 @@ def chapter_page(b, k):
             f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
     note += scan_note(c)
     body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'
-            f'{switch}<div class="lib-cols{"" if cym and eng else " one"}">{cols}</div>{editions(b)}</div></section>')
+            f'{switch}<div class="lib-cols{"" if cym and eng else " one"}">{cols}</div>{editions(b, c)}</div></section>')
     chs = b["chapters"]
     prev_c, next_c = (chs[k - 1] if k > 0 else None), (chs[k + 1] if k + 1 < len(chs) else None)
     pager = ((f'<a class="btn" href="{ch_href(b, prev_c)}">← {bi(prev_c["en"], prev_c["cy"])}</a>' if prev_c else f'<a class="btn" href="library-{b["id"]}.html">← {bi(b["en"], b["cy"])}</a>')
@@ -1101,23 +1149,62 @@ def chapter_page(b, k):
     part_en, part_cy = b.get("partEn", "the whole text"), b.get("partCy", "y testun cyfan")
     eo = b.get("englishOnly") or b.get("latinOnly")
     lw_en, lw_cy = ("Latin", "Lladin") if b.get("latinOnly") else ("English", "Saesneg")
-    sub_en = c.get("sumEn") or (f'{c["en"]}: {part_en}, in {lw_en}, from {b["en"]}.' if eo else f'{c["en"]}: {part_en}, the Welsh beside the English, from {b["en"]}.')
-    sub_cy = c.get("sumCy") or (f'{c["cy"]}: {part_cy}, yn {lw_cy}, o {b["cy"]}.' if eo else f'{c["cy"]}: {part_cy}, y Gymraeg wrth ochr y Saesneg, o {b["cy"]}.')
+    sub_en, sub_cy = sub_lines(b, c)
     main = (hero(b["era"], crumbs(b), "book", bi_plain(b["en"]), b["cy"], c["en"] if eo else c["cy"], c["cy"], sub_en, sub_cy, art="book")
             + body + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Chapter", "name": c["en"] if eo else c["cy"], "alternateName": c["cy"] if eo else c["en"], "inLanguage": ["la"] if b.get("latinOnly") else ["en"] if eo else ["cy", "en"],
           "isPartOf": {"@type": "Book", "name": b["en"], "alternateName": b["cy"]}}
-    title = ch_title(c["en"], b["en"], " · History of Wales")
-    cy_title = ch_title(c["cy"], b["cy"], " · Hanes Cymru")
+    title = ch_title(c.get("titleEn") or c["en"], b["en"], " · History of Wales")   # titleEn: a shorter name for a long one
+    cy_title = ch_title(c.get("titleCy") or c["cy"], b["cy"], " · Hanes Cymru")
     return g["page"](ch_href(b, c), title, sub_en, main, era=b["era"], ld=ld, active="library.html", cy=(cy_title, None),
                      track=f'library:{b["id"]}:{c["id"]}', extra=SWITCH_JS if switch else "")
+
+
+def sub_lines(b, c):
+    """The line under a part's title, which is also its search and social description. A book in Welsh alone
+    (welshOnly) never promises an English beside it (twelfth site check, 27 Nov 2026); transEn/transCy on the book
+    say when a translation is on its way."""
+    if c.get("sumEn"):
+        return c["sumEn"], c.get("sumCy") or c["sumEn"]
+    part_en, part_cy = b.get("partEn", "the whole text"), b.get("partCy", "y testun cyfan")
+    if b.get("englishOnly") or b.get("latinOnly"):
+        lw_en, lw_cy = ("Latin", "Lladin") if b.get("latinOnly") else ("English", "Saesneg")
+        return f'{c["en"]}: {part_en}, in {lw_en}, from {b["en"]}.', f'{c["cy"]}: {part_cy}, yn {lw_cy}, o {b["cy"]}.'
+    if b.get("welshOnly") or not c.get("english"):
+        en = f'{c["en"]}: {part_en}, the Welsh original as it was printed, from {b["en"]}.'
+        cy = f'{c["cy"]}: {part_cy}, y Gymraeg wreiddiol fel yr argraffwyd hi, o {b["cy"]}.'
+        if b.get("transEn"):
+            en, cy = en[:-1] + ", " + b["transEn"] + ".", cy[:-1] + ", " + b["transCy"] + "."
+        return en, cy
+    return (f'{c["en"]}: {part_en}, the Welsh beside the English, from {b["en"]}.',
+            f'{c["cy"]}: {part_cy}, y Gymraeg wrth ochr y Saesneg, o {b["cy"]}.')
+
+
+def search_items():
+    """Every library book and every part, for search.json (twelfth site check, 27 Nov 2026), under both its
+    English and its Welsh name so a search for either finds it."""
+    out = []
+    for b in BOOKS:
+        out.append(dict(k="book", t=b["en"], c=b["cy"], u=f'library-{b["id"]}.html', y=["Library", "Llyfrgell"],
+                        b=[f'{b.get("headEn") or b["en"] + " in full"}. {b["sumEn"]}', f'{b.get("headCy") or b["cy"] + " yn llawn"}. {b["sumCy"]}'], e=b["era"]))
+        for c in b["chapters"]:
+            en, cy = sub_lines(b, c)
+            alias_en = f' ({c["cy"]})' if c["cy"] != c["en"] else ""
+            alias_cy = f' ({c["en"]})' if c["cy"] != c["en"] else ""
+            out.append(dict(k="text", t=c["en"] + alias_en, c=c["cy"] + alias_cy, u=ch_href(b, c), y=[_short(b["en"]), _short(b["cy"])],
+                            b=[en[:220], cy[:220]], e=b["era"]))
+    return out
+
+
+def _short(book):
+    return re.split(r": | \(", book, 1)[0].strip()
 
 
 def ch_title(chap, book, suffix, limit=65):
     """A chapter's browser title: the chapter first, so a narrow tab and a Google result show which part it is,
     then the book's short name ("Robin Ddu Ddewin · Cymru Fu · History of Wales"). Before 24 Nov 2026 the book came
     first and every chapter of one book looked the same in a tab (titles check, 24 Nov 2026)."""
-    short = re.split(r": | \(", book, 1)[0].strip()
+    short = SHORT.get(book) or re.split(r": | \(", book, 1)[0].strip()
     chap = re.sub(r"\s+", " ", chap).strip()
     if short.lower() in chap.lower():
         return chap + suffix
@@ -1129,6 +1216,9 @@ def ch_title(chap, book, suffix, limit=65):
     # too long with the book: the longest piece of the chapter's name, up to a natural break, that still leaves room for it
     heads = [chap[:m.start()] for m in re.finditer(r", | – |: | \(", chap) if m.start() >= max(20, len(chap) // 2) and SEO._closed(chap[:m.start()])]
     heads = [h for h in heads if len(f"{h} · {short}") <= limit]
+    if not heads:   # twelfth site check, 27 Nov 2026: "The preface to the third division" lost the work and its part
+        heads = [chap[:m.start()] for m in re.finditer(r", (?!part\b|rhan\b)| – |: | \(", chap) if m.start() >= 20 and SEO._closed(chap[:m.start()])]
+        heads = [h for h in heads if len(f"{h} · {short}") <= limit]
     if heads:
         h = heads[-1]
         return f"{h} · {short}" + (suffix if len(f"{h} · {short}{suffix}") <= limit else "")
