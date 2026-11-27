@@ -407,3 +407,11 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Checking old texts and in-copyright quotes on archive.org (26 Nov 2026): lines 2306–2308
 - Which searches show a Cymraeg page (26 Nov 2026): lines 2310–2311
 - Modern sport pages when Wikimedia and the BBC are hard to reach (27 Nov 2026): lines 2313–2317
+
+**Moved from New skills (27 November 2026, evening tidy)**
+
+- Changing the home page Google description (27 Nov 2026): lines 2319–2320
+- Audio and pictures without GitHub (26 Nov 2026): lines 2322–2324
+- Myvyrian Archaiology prose by page ranges (26 Nov 2026): lines 2326–2327
+- Five-minute batches back to back (26 Nov 2026): lines 2329–2334
+- Putting back a cut quotation (27 Nov 2026): lines 2336–2338
