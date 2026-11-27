@@ -50,6 +50,7 @@ Every thread costs Ifan usage, so work lean:
 - **Miles, never kilometres** (Ifan, 26 Nov 2026, every page, English and Cymraeg "milltir"): distances in miles, areas in square miles; metres only for heights and small sizes. The build stops on any km/kilometre/cilometr in `src/` (`src/miles_rule.py`; `miles-ok` on a line for a quoted old text).
 - **Phones: go down the page, not across** (Ifan, 23 and 25 Nov 2026, every page): card rows, chip and filter rows and similar lists wrap down the page (a two-a-row grid like the Timeline's filters, "All" first), never a row that scrolls sideways. The build stops on any chip/filter/tab row given `nowrap` or `overflow-x: auto` (`src/phone_rows.py`); `node tools/phone_rows_test.js` checks built pages at phone width.
 - **A new 3D replaces the old one** (Ifan, 27 Nov 2026): when Ifan's own model of a place goes on, take the older tour of it off the site (`RETIRED` in `src/courts.py`) and forward its old addresses to the new page in `src/static/_redirects`.
+- **Test in a browser before every merge** (Ifan, 27 Nov 2026, after the timeline, quiz, People and map pages went live with no scripts): build, then `node tools/key_pages_test.js <pages you changed>` (key pages work, nothing scrolls sideways at phone width) and open the changed pages yourself. Never merge on a failed build or test.
 - Close (resolve) every thread as soon as its work is finished.
 
 ## The daily 6 PM tidy

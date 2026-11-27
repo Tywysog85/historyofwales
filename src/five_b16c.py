@@ -556,7 +556,7 @@ ADD["person:william-edwards"] = dict(
         "design, rare beauty and technical secrets, in the Dictionary’s words, brought its designer lasting "
         "fame.[[cite:f16c-dwb-wedwards]]",
         "## Dolauhirion",
-        "The idea of the holes lived on in his sons. Across the Tywi, about about a mile from Llandovery, stands "
+        "The idea of the holes lived on in his sons. Across the Tywi, about a mile from Llandovery, stands "
         "Dolauhirion Bridge, built in 1773 by Thomas Edwards. It has the round holes through the spandrels that his father had "
         "first used at Pontypridd in 1756 to lighten the load, which Cadw counts among the very few advances in masonry bridge "
         "building since Roman times.[[cite:f16c-cadw-dolauhirion]]",

@@ -15,6 +15,9 @@ DAILY = {"/", "/cy/", "/en/daily", "/cy/daily", "/en/onthisday", "/cy/onthisday"
 # The weekly quiz says more when the live build has the leaderboard address (LEADERBOARD_URL), which this check has not.
 DAILY |= {"/en/weekly-quiz", "/cy/weekly-quiz"}
 
+KEY = {"timeline", "quiz", "people", "pobl", "places", "lleoedd"}   # pages that need app.js to work
+
+
 def words(page):
     m = re.search(r"<main\b.*?</main>", page, re.S)
     s = m.group(0) if m else page
@@ -34,7 +37,14 @@ def check(rel):
         try:
             req = urllib.request.Request(LIVE + a, headers={"User-Agent": "history-of-wales-live-check"})
             with urllib.request.urlopen(req, timeout=30) as r:
-                got = words(r.read().decode("utf-8", "replace"))
+                raw = r.read().decode("utf-8", "replace")
+            # a live page with no scripts or no footer is broken even when its words match (27 Nov 2026: the timeline,
+            # quiz, People and map pages went live like that, with dead search boxes and buttons)
+            if "<main" in raw and ("site.js?v=" not in raw or "</footer>" not in raw):
+                return a, "missing scripts or footer", ""
+            if a.rstrip("/").split("/")[-1] in KEY and "app.js?v=" not in raw:
+                return a, "missing its app.js", ""
+            got = words(raw)
             break
         except urllib.error.HTTPError as e:
             if e.code == 404: return a, "missing", ""
@@ -65,5 +75,5 @@ if summary:
                 f"{len(bad)} not the same.\n\n" + "".join(f"- {k}: `{a}`\n" for a, k, _ in bad[:200]))
 # Only a page that is missing from the live site counts as a failure (and opens an issue for Ifan, see tools/tell_ifan.sh).
 # A page that differs is listed in the summary as a note: it is usually a deploy still on its way.
-missing = [r for r in bad if r[1] == "missing"]
+missing = [r for r in bad if r[1].startswith("missing")]
 sys.exit(1 if missing else 0)

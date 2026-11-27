@@ -56,11 +56,18 @@ def stop(pages, today=None):
                 bad.append(f"{name}: no site.js / search.js, so its menu, search and buttons would not work")
             elif "</footer>" not in html:
                 bad.append(f"{name}: no footer")
+    # a picture's own width cap must still fit a phone screen (27 Nov 2026: 98 pages ran off the side at 375 px)
+    for name, html in pages.items():
+        if isinstance(html, str) and name.endswith(".html"):
+            m = re.search(r'<img[^>]*style="[^"]*(?<![\w-])max-width:\s*\d+px', html)
+            if m:
+                bad.append(f"{name}: a picture has max-width in px without a 100% cap, so it can run off a phone screen")
     for name in ("timeline.html", "quiz.html", "people.html", "map.html"):
         for k in (name, "cy/" + name):
             h = pages.get(k)
             if isinstance(h, str) and "app.js?v=" not in h and "var DATA = " not in h:
                 bad.append(f"{k}: the timeline/quiz/people/map script (app.js) is missing")
+    bad += library_scans()
     t = pages.get("today.html")
     if isinstance(t, str) and today:   # today's picture never calls another day "on this day" (twelfth site check, 27 Nov 2026)
         m = re.search(r"On this day in Welsh history, (\d+) ([A-Z][a-z]+)", t)
@@ -83,6 +90,29 @@ def stop(pages, today=None):
         if re.search(r"\bkeep(?:Page)?\(req, res\)", line) and "function keep" not in line and "waitUntil" not in line:
             bad.append("sw.js: a copy is stored without event.waitUntil: " + line.strip()[:80])
     return bad
+
+
+def library_scans():
+    """New Library scans are mended before they go live (27 Nov 2026): the slips tools/library/mend_garbles.py mends by
+    itself ("IVI" for M, "6" for w in the Myvyrian and Red Book) stop the build until it has been run."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("mend_garbles", os.path.join(os.path.dirname(HERE), "tools", "library", "mend_garbles.py"))
+    MG = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(MG)
+    out = []
+    for f in sorted(os.listdir(os.path.join(HERE, "library_texts"))):
+        if not f.endswith(".json"):
+            continue
+        MG.CUR[0] = f
+        b = json.load(open(os.path.join(HERE, "library_texts", f), encoding="utf-8"))
+        log = []
+        for ch in b.get("chapters", []) if isinstance(b, dict) else []:
+            for p in (ch.get("welsh") or []) + (ch.get("english") or []):
+                if isinstance(p, str):
+                    MG.mend_six(MG.mend_m(MG.mend_hand(p, log), log), log)
+        if log:
+            out.append(f"library {f}: {len(log)} scan slips ({'; '.join(log[:3])}): run python3 tools/library/mend_garbles.py")
+    return out
 
 
 MARKS = re.compile(r'data-marks="([^"]*)"')

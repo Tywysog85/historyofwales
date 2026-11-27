@@ -88,6 +88,7 @@ footer nav a:hover { color: var(--ink) }
 .era-places b { display: block; font-family: var(--f-display); font-weight: 400; font-size: 1.3rem; line-height: 1.15 }
 .era-places span span { font-size: .85rem; color: var(--muted) }
 .pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap }
+.pager .btn { white-space: normal; max-width: 100%; min-width: 0; flex-wrap: wrap }  /* a long name wraps instead of running off a phone (27 Nov 2026) */
 .sub-h { font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 1.5rem }
 
 .trails-strip { margin-top: 2rem; display: grid; gap: 1rem }
