@@ -82,6 +82,15 @@
     var st = S.w[WEEK.wk];
     PRACTICE = false;
     if (st && st.done) return results();
+    /* every question answered but the page reloaded before "See my score" (twelfth site check, 27 Nov 2026):
+       the go is finished and kept, not lost and not started again */
+    if (S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length >= WEEK.qs.length) {
+      var fa = S.cur.ans.slice(0, WEEK.qs.length), fsc = scoreOf(WEEK, fa);
+      S = load(); S.w[WEEK.wk] = { ans: fa, secs: Math.round(+S.cur.secs || 0), score: fsc, done: true }; delete S.cur; save(S);
+      if (window.HC) { HC.flag("weekly"); if (fsc === 10) HC.flag("weekly10"); }
+      count("weekly-score-" + fsc);
+      return results();
+    }
     var cur = S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length < WEEK.qs.length ? S.cur : null;
     root.innerHTML = '<div class="wq-card wq-open"><p class="eyebrow">' + T("Week ", "Wythnos ") + WEEK.n + " · " + esc(weekLabel(WEEK.wk)) + "</p>" +
       "<h2>" + T("This week’s quiz", "Cwis yr wythnos hon") + "</h2>" +

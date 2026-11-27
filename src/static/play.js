@@ -64,7 +64,10 @@
         var share = T("History of Wales daily challenge #", "Her y dydd Hanes Cymru #") + (dayN + 1) + " · " + (st.win ? st.g.length : "X") + "/" + MAX + "\n" + squares + "\nhttps://historyofwales.cymru" + (window.hcRoute ? window.hcRoute("daily.html") : "/");
         h += '<div class="g-result"><p class="eyebrow">' + (st.win ? T("You got it", "Fe’i cawsoch") : T("The answer", "Yr ateb")) + '</p><p class="g-big">' + ANS + '</p><p class="g-ctx"><b>' + esc(T(ev[2], ev[3])) + ".</b> " + esc(T(ev[5], ev[6])) + "</p>" +
           '<div class="g-stats"><div><b>' + (jj.d.streak || 0) + "</b><span>" + T("Day streak", "Rhediad") + "</span></div><div><b>" + (jj.d.best || 0) + "</b><span>" + T("Best streak", "Rhediad gorau") + "</span></div><div><b>" + (jj.d.wins || 0) + "/" + (jj.d.played || 0) + "</b><span>" + T("Solved", "Datryswyd") + "</span></div></div>" +
-          '<p class="g-share">' + esc(share) + '</p><div class="g-row"><button type="button" class="btn solid" id="d-share">' + T("Copy my result", "Copïo fy nghanlyniad") + '</button><a class="btn" href="timeline.html#ev-' + ev[7] + '">' + T("See it on the timeline", "Gweld ar y llinell amser") + ' →</a></div><p class="g-note">' + T("A new challenge appears at midnight. Come back tomorrow to keep your streak.", "Daw her newydd am hanner nos. Dewch yn ôl yfory i gadw’ch rhediad.") + "</p></div>";
+          '<p class="g-share">' + esc(share) + '</p><div class="g-row"><button type="button" class="btn solid" id="d-share">' + T("Copy my result", "Copïo fy nghanlyniad") + '</button><a class="btn" href="timeline.html#ev-' + ev[7] + '">' + T("See it on the timeline", "Gweld ar y llinell amser") + ' →</a></div>' + (NEWDAY
+            /* yesterday's challenge finished after midnight (twelfth site check, 27 Nov 2026): a clear way on to today's */
+            ? '<p class="g-note">' + T("Today’s challenge is ready.", "Mae her heddiw yn barod.") + '</p><p><button type="button" class="btn solid" id="d-today">' + T("Start today’s challenge", "Dechrau her heddiw") + " →</button></p>"
+            : '<p class="g-note">' + T("A new challenge appears at midnight. Come back tomorrow to keep your streak.", "Daw her newydd am hanner nos. Dewch yn ôl yfory i gadw’ch rhediad.") + "</p>") + "</div>";
       }
       root.innerHTML = h;
       var f = $("#d-form");
@@ -81,9 +84,10 @@
         var live = d.getElementById("d-live");
         if (!live) { live = d.createElement("p"); live.id = "d-live"; live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite"); root.parentNode.insertBefore(live, root.nextSibling); }
         var left = MAX - st.g.length;
-        live.textContent = v + ": " + (v === ANS ? T("correct!", "cywir!") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.")));
+        live.textContent = v + ": " + (v === ANS ? T("correct! Solved in " + st.g.length + (st.g.length === 1 ? " guess." : " guesses."), "cywir! Wedi’i datrys mewn " + st.g.length + " cynnig.") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.")));
       };
       var sb = $("#d-share"); if (sb) sb.onclick = function () { copy(sb, share); };
+      var tb = $("#d-today"); if (tb) tb.onclick = function () { location.reload(); };
       if (NEWDAY && !st.done) { var nd = d.createElement("p"); nd.className = "g-note"; nd.setAttribute("role", "status"); nd.textContent = T("It is past midnight, so a new challenge is out. Finish this one, then reload the page for today’s.", "Mae hi wedi hanner nos, felly mae her newydd allan. Gorffennwch hon, yna ail-lwythwch y dudalen i gael her heddiw."); root.appendChild(nd); }
     };
     /* the read-out box is there from the start, so the first guess is heard as well as the rest */

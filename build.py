@@ -3646,7 +3646,10 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
     if kind == "daily":   # a fixed puzzle for each date (src/dailyfix.py, site check 26 Nov 2026)
         import dailyfix
         import daily as _daily
-        data["DAY"] = dailyfix.window(PLAY_DATA["EV"], _daily.wales_today())
+        data["DAY"] = dailyfix.window(PLAY_DATA["EV"], _daily.wales_today(), after=60)   # two months ahead, so a missed rebuild never runs it out (twelfth site check)
+        _ahead = (datetime.date.fromisoformat(max(data["DAY"])) - _daily.wales_today()).days if data["DAY"] else 0
+        if _ahead < 30:
+            sys.exit(f"Daily challenge: the fixed puzzles run out in {_ahead} days (src/dailyfix.py, src/daily_schedule.json)")
     if with_map:
         data["OUT"] = geo["outline"]
     main = (hero(era, f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae", title_en, title_cy, sub_en, sub_cy, art=art)
@@ -4116,9 +4119,10 @@ def _today_text(day, r, lang):
         import routes as _R
         pg, _, frag = (r[7] or "onthisday.html").partition("#")
         url = BASE_URL.rstrip("/") + _R.url_for("cy/" + pg) + ("#" + frag if frag else "")
+    ahead = day != TODAY.strftime("%m-%d")   # no anniversary today: say it is coming up, never "on this day" (twelfth site check)
     if lang == "en":
-        return f"On this day in Welsh history, {dnum} {mon}{y}: {title}.\n\n{line}\n\nRead more: {url}\n\n#WelshHistory #OnThisDay #HanesCymru #Wales"
-    return f"Ar y dydd hwn yn hanes Cymru, {dnum} {mon}{y}: {title}.\n\n{line}\n\nDarllenwch fwy: {url}\n\n#HanesCymru #ArYDyddHwn #Cymru #WelshHistory"
+        return f"{'Coming up in Welsh history' if ahead else 'On this day in Welsh history'}, {dnum} {mon}{y}: {title}.\n\n{line}\n\nRead more: {url}\n\n#WelshHistory #OnThisDay #HanesCymru #Wales"
+    return f"{'I ddod yn hanes Cymru' if ahead else 'Ar y dydd hwn yn hanes Cymru'}, {dnum} {mon}{y}: {title}.\n\n{line}\n\nDarllenwch fwy: {url}\n\n#HanesCymru #ArYDyddHwn #Cymru #WelshHistory"
 
 
 def today_page():
@@ -4134,16 +4138,21 @@ def today_page():
                 f'<p class="more-row"><a class="btn solid" href="cards/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
                 f'<button type="button" class="btn" data-copytext="cap-{lang}">{bi("Copy the words", "Copïo’r geiriau")}</button></p></figcaption></figure>')
     more = "".join(otd_item(x, 3) for x in todays[1:])
+    tm, td = TODAY.month, TODAY.day
+    note = ("" if day == TODAY.strftime("%m-%d") else section(f'<p class="today-note"><b>{bi(f"Nothing is recorded yet for {td} {MONTHS[tm - 1][0]}", f"Does dim wedi’i gofnodi eto ar gyfer {td} {MONTHS[tm - 1][1]}")}</b>, '
+            f'{bi(f"so here is the next day in Welsh history, {dnum} {MONTHS[m - 1][0]}, ready to share ahead of time.", f"felly dyma’r diwrnod nesaf yn hanes Cymru, {dnum} {MONTHS[m - 1][1]}, yn barod i’w rannu ymlaen llaw.")}</p>', top=True))
     main = (hero(r[8] if r[8] in ERA else "medieval", f'<a href="index.html">{SITE}</a> / <a href="onthisday.html">{bi("On this day", "Ar y dydd hwn")}</a>', "book",
                  f"{dnum} {MONTHS[m - 1][0]}", f"{dnum} {MONTHS[m - 1][1]}", "Today’s picture to share", "Llun heddiw i’w rannu",
                  "A new picture every morning from On this day in Welsh history, in English and in Cymraeg, with the words ready to paste. Share it on Facebook, Instagram, X or WhatsApp.",
                  "Llun newydd bob bore o Ar y dydd hwn yn hanes Cymru, yn Saesneg ac yn Gymraeg, gyda’r geiriau’n barod i’w gludo. Rhannwch ef ar Facebook, Instagram, X neu WhatsApp.", art="book")
-            + section(f'<div class="today-grid">{fig("en", "English")}{fig("cy", "Cymraeg")}</div>', top=True)
+            + note + section(f'<div class="today-grid">{fig("en", "English")}{fig("cy", "Cymraeg")}</div>', top=not note)
             + (section(f'<ul class="otd-list">{more}</ul>', "Also on this day", "Hefyd ar y dydd hwn") if more else "")
             + section(f'<div class="pager"><a class="btn" href="onthisday.html">← {bi("The whole year", "Y flwyddyn gyfan")}</a></div>'))
     extra = ('<script>document.addEventListener("click",function(e){var b=e.target.closest("[data-copytext]");if(!b)return;var t=document.getElementById(b.dataset.copytext);'
-             't.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).catch(function(){document.execCommand("copy")});'
-             'var o=b.innerHTML;b.textContent=document.documentElement.classList.contains("cy")?"Wedi’i gopïo ✓":"Copied ✓";setTimeout(function(){b.innerHTML=o},1800)})</script>\n')
+             'var cy=document.documentElement.classList.contains("cy"),o=b.dataset.o||(b.dataset.o=b.innerHTML);t.focus();t.select();'
+             'function say(ok){b.textContent=ok?(cy?"Wedi’i gopïo ✓":"Copied ✓"):(cy?"Methu copïo: mae’r geiriau wedi’u dewis, pwyswch Ctrl+C":"Could not copy: the words are selected, press Ctrl+C");setTimeout(function(){b.innerHTML=o},ok?1800:5000)}'
+             'function old(){var ok=false;try{ok=document.execCommand("copy")}catch(x){}say(ok)}'
+             'if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t.value).then(function(){say(true)},old)}else old()})</script>\n')
     return page("today.html", "Today’s picture to share · History of Wales", "A new picture every morning from On this day in Welsh history, ready to share on social media, in English and Cymraeg.",
                 main, era=r[8] if r[8] in ERA else "medieval", og_type="website", extra=extra)
 
@@ -4157,7 +4166,8 @@ def make_today(out):
     col = COL.get(r[8], "#f26a62")
     for lang in ("en", "cy"):
         title, line = (r[3], r[5]) if lang == "en" else (r[4], r[6])
-        eyebrow = ("On this day" if lang == "en" else "Ar y dydd hwn") + (f" · {r[1]}" if r[1] is not None else "")
+        ahead = day != TODAY.strftime("%m-%d")   # the picture says "Coming up" when today has no anniversary (twelfth site check)
+        eyebrow = (("Coming up" if ahead else "On this day") if lang == "en" else ("I ddod" if ahead else "Ar y dydd hwn")) + (f" · {r[1]}" if r[1] is not None else "")
         CARDS.make_square(os.path.join(out, "cards", f"today-{lang}.jpg"), eyebrow, f"{dnum} {MONTHS[m - 1][0 if lang == 'en' else 1]}", title, line, col, photo, dragon,
                           name="History of Wales" if lang == "en" else "Hanes Cymru")
 
