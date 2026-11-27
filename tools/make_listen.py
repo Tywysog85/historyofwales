@@ -460,7 +460,7 @@ def main():
             m.setdefault(j.pop("id"), {})[j.pop("lang")] = j
         # long reads and pages that no longer exist drop out (pages only when the build's list of them is here)
         m = {k: m[k] for k in sorted(m) if k in by_id or (PAGES is None and any(v.get("release") for v in m[k].values()))}
-        with open(L.MANIFEST_PATH, "w", encoding="utf-8") as f:
+        with open(L.MANIFEST_PATH, "w", encoding="utf-8", newline="\n") as f:  # LF on the PC too
             json.dump(m, f, ensure_ascii=False, indent=1)
             f.write("\n")
         print(f"src/listen.json: {sum(len(v) for v in m.values())} files for {len(m)} long reads and pages")
