@@ -139,3 +139,7 @@ The topic guides and each whole-list page get the same box from `page()` (`full_
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 
+
+**Pages with no scripts (27 Nov 2026).** A `#` comment typed into the middle of a Python line in `app_page` (build.py) swallowed the footer and every script of the timeline, quiz, People and map pages (EN+CY) for an evening. Quick test on the built site: `grep -L 'site.js?v=' $(grep -rl '<main' _site --include=*.html)`. The build now stops on it (`src/site_checks.py`: no site.js/search.js, no footer, or no app.js on those four pages). When editing a long expression, put the comment on its own line above.
+
+**Day-out planner (27 Nov 2026).** An estuary in `BARRIERS` (src/visitplan.py) can be several short pieces with the same bridges, so a crooked shore (Menai at Beaumaris) is on the right side. `CLOSES` gives a latest leaving time per stop; a ready-made day runs the other way round if that gets there in time. Days with more than 3 stops get morning and afternoon Google Maps links (phones take only 3 waypoints).

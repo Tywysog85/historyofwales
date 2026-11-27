@@ -633,7 +633,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       '<div class="otd-body" aria-live="polite">' + (hit.length ? "" : '<p class="otd-near">' + T("Nothing we know of happened on exactly this day. Here are the nearest dates.", "Ni wyddom am ddim a ddigwyddodd ar union y diwrnod hwn. Dyma’r dyddiadau agosaf.") + "</p>") +
       '<ul class="otd-rows">' + shown.map(function (r) { return otdLi(r, !hit.length); }).join("") + "</ul>" +
       (shown.length < list.length ? '<button type="button" class="otd-more" data-otd="more">+' + (list.length - shown.length) + " " + T("more on this day", "arall ar y dydd hwn") + "</button>" : "") + "</div>" +
-      '<a class="otd-year" href="onthisday.html#d-' + (hit.length ? day : list[0] ? list[0][0] : day) + '"><span class="ic" aria-hidden="true"><b>' + OTD.length + "</b></span>" +
+      '<a class="otd-year" href="onthisday.html#d-' + (hit.length ? day : (OTD.map(function (r) { return r[0]; }).filter(function (x) { return x > day; }).sort()[0] || (OTD[0] || [day])[0])) + '"><span class="ic" aria-hidden="true"><b>' + OTD.length + "</b></span>" +
       '<span class="t"><b>' + T("The whole year", "Y flwyddyn gyfan") + "</b><small>" + T(OTD.length + " dates across " + otdDays() + " days", OTD.length + " o ddyddiadau ar draws " + otdDays() + " o ddiwrnodau") + '</small></span><span class="ar" aria-hidden="true">→</span></a>';
   }
 

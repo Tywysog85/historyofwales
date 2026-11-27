@@ -193,7 +193,8 @@ def pack_page(i, era):
     SITE, ERA_ART = g["SITE"], g["ERA_ART"]
     evs = [ev for ev in D.EVENTS if ev[0] == eid]
     keys = [ev for ev in evs if ev[9]]
-    tl = sorted(keys + [ev for ev in evs if not ev[9]][:max(0, 12 - len(keys))], key=lambda ev: ev[1])[:12]
+    order = {id(ev): n for n, ev in enumerate(D.EVENTS)}   # same year: the timeline's own order (Caratacus's last stand before Rome)
+    tl = sorted(keys + [ev for ev in evs if not ev[9]][:max(0, 12 - len(keys))], key=lambda ev: (ev[1], order[id(ev)]))[:12]
     people = [p for p in D.PEOPLE if p[1] == eid][:6]
     places = [p for p in D.PLACES if p["era"] == eid][:6]
     terms = {t["id"]: t for t in AZ.TERMS}
@@ -238,8 +239,8 @@ def pack_page(i, era):
     nxt = D.ERAS[(i + 1) % len(D.ERAS)]
     main = '<div class="pk-page">' + (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="teachers.html">{bi("For teachers", "I athrawon")}</a>', era["ill"],
                  f'Teacher pack {i + 1} of {len(D.ERAS)} · {era["spanEn"]}', f'Pecyn athrawon {i + 1} o {len(D.ERAS)} · {era["spanCy"]}', era["en"], era["cy"],
-                 "A printable pack for the Curriculum for Wales: questions, key words, a timeline, people, places, a source to study, activities for each progression step and a quiz.",
-                 "Pecyn i’w argraffu ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell i’w hastudio, gweithgareddau ar gyfer pob cam cynnydd a chwis.",
+                 "A printable pack for the Curriculum for Wales: questions, key words, a timeline, people, places, " + ("a source to study, " if src_html else "") + "activities for progression steps 2 to 4 and a quiz.",
+                 "Pecyn i’w argraffu ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, " + ("ffynhonnell i’w hastudio, " if src_html else "") + "gweithgareddau ar gyfer camau cynnydd 2 i 4 a chwis.",
                  art=ERA_ART[eid])
             + section(top, top=True)
             + section(timeline, "Timeline", "Llinell amser")
@@ -257,7 +258,7 @@ def pack_page(i, era):
           "educationalLevel": "Primary and secondary", "inLanguage": ["en", "cy"], "teaches": era["en"],
           "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/"}
     return page(f"pack-{eid}.html", f'{era["en"]}: teacher pack, Curriculum for Wales · History of Wales',
-                f'A free printable pack on {era["en"]} ({era["spanEn"]}) for the Curriculum for Wales: enquiry questions, key words, a timeline, people, places, a source and activities for each progression step.',
+                f'A free printable pack on {era["en"]} ({era["spanEn"]}) for the Curriculum for Wales: enquiry questions, key words, a timeline, people, places' + (', a source' if src_html else '') + ' and activities for progression steps 2 to 4.',
                 main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}",
                 cy=(f'{era["cy"]}: pecyn i athrawon, y Cwricwlwm i Gymru · Hanes Cymru',
                     f'Pecyn am ddim i’w argraffu ar {era["cy"]} ({era.get("spanCy") or era["spanEn"]}) ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell a gweithgareddau.'))

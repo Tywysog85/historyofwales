@@ -4136,7 +4136,11 @@ def onthisday_page():
             + months + hub_read("onthisday.html"))
     extra = ('<script>(function(){var n=new Date(),md=("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2),el=document.getElementById("d-"+md),b=document.getElementById("otd-today");'
              'if(!el){var all=[].slice.call(document.querySelectorAll(".otd-day"));el=all.filter(function(a){return a.id.slice(2)>=md})[0]||all[0]}'
-             'if(el){el.classList.add("is-today");b.href="#"+el.id}else b.hidden=true;'
+             'if(el){el.classList.add("is-today");b.href="#"+el.id;'
+             # no entry today: the button says which day it opens, the same day as the home page link (site check, 27 Nov 2026)
+             'if(el.id!=="d-"+md){var w=document.documentElement,c=w.lang==="cy"||w.classList.contains("cy"),k=el.id.slice(2).split("-"),'
+             'M=c?["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"]:["January","February","March","April","May","June","July","August","September","October","November","December"];'
+             'b.textContent=(c?"Y diwrnod nesaf â chofnod: ":"Next recorded day: ")+(+k[1])+" "+M[+k[0]-1]}}else b.hidden=true;'
              # a shorter page on phones and computers (fourth site check, 24 Nov 2026): only this month open, the others behind a button;
              # a month chip, a #d-MM-DD or #m-MM link opens its month first
              'var cy=document.documentElement.classList.contains("cy"),ms=[].slice.call(document.querySelectorAll(".otd-month"));'
@@ -5558,8 +5562,14 @@ def ssr_today():
             f'<span class="otd-nav"><button type="button" data-otd="-1" aria-label="Day before‖Y diwrnod cynt">‹</button><button type="button" data-otd="1" aria-label="Next day‖Y diwrnod nesaf">›</button></span></div>'
             f'<div class="otd-week" role="group" aria-label="Choose a day‖Dewiswch ddiwrnod">{week}</div>'
             f'<div class="otd-body" aria-live="polite">{note}<ul class="otd-rows">{"".join(otd_home_row(r, near) for r in shown)}</ul>{more}</div>'
-            f'<a class="otd-year" href="onthisday.html#d-{shown[0][0] if shown else md}"><span class="ic" aria-hidden="true"><b>{len(rows)}</b></span>'
+            f'<a class="otd-year" href="onthisday.html#d-{_next_day(by_day, md)}"><span class="ic" aria-hidden="true"><b>{len(rows)}</b></span>'
             f'<span class="t"><b>{bi("The whole year", "Y flwyddyn gyfan")}</b><small>{bi(f"{len(rows)} dates across {len({r[0] for r in rows})} days", f"{len(rows)} o ddyddiadau ar draws {len({r[0] for r in rows})} o ddiwrnodau")}</small></span><span class="ar" aria-hidden="true">→</span></a>')
+
+
+def _next_day(by_day, md):
+    """Today, or the next day after it with an entry: the same day the calendar's button opens (site check, 27 Nov 2026)."""
+    days = sorted(by_day)
+    return md if md in by_day else next((d for d in days if d > md), days[0] if days else md)
 
 
 def ssr_tl_teaser():
@@ -5993,7 +6003,8 @@ def app_page(path, title, desc, hero_html, section_file, active, skip):
     hero_html = PX.dress(path, None, hero_html)
     h = re.sub(r'<header class="hero" id="top">.*?</header>', lambda m: hero_html, _bare_head, count=1, flags=re.S)
     h = head_tags(title, desc, path, image=card_for(path, title, desc)) + SEO.ld_script(SEO.page_ld(BASE_URL, path, title, desc, "website", None, hero_html)) + "\n" + h
-    b = "<main>\n" + full_lists_box(path, None) + read(section_file) + "</main>\n"  # Full Lists on people.html + _body_filled[_body_filled.index("__FOOTER__"):]
+    # Full Lists box on people.html etc.; then the footer and the page's scripts (a comment once swallowed these, 27 Nov 2026)
+    b = "<main>\n" + full_lists_box(path, None) + read(section_file) + "</main>\n" + _body_filled[_body_filled.index("__FOOTER__"):]
     return fill(h + b, active, skip)
 
 

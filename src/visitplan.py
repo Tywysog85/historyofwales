@@ -63,7 +63,11 @@ BARRIERS = [
     ((51.695, -5.160), (51.708, -4.945), [(51.709, -4.943)]),                      # Milford Haven: the Cleddau Bridge
     ((52.115, -4.700), (52.084, -4.663), [(52.083, -4.660)]),                      # Teifi: Cardigan
     ((53.300, -3.850), (53.226, -3.817), [(53.281, -3.827), (53.226, -3.812)]),    # Conwy: Conwy or Tal-y-cafn
-    ((53.130, -4.330), (53.310, -4.030), [(53.222, -4.163), (53.216, -4.186)]),    # Menai: the two bridges
+    # Menai: the two bridges. In three pieces, so Beaumaris and Penmon are on the Anglesey side (site check, 27 Nov 2026:
+    # one straight line put Beaumaris on the mainland side and sent the 4-mile trip to Penmon round by the bridges)
+    ((53.130, -4.330), (53.222, -4.163), [(53.222, -4.163), (53.216, -4.186)]),
+    ((53.222, -4.163), (53.252, -4.090), [(53.222, -4.163), (53.216, -4.186)]),
+    ((53.252, -4.090), (53.285, -3.930), [(53.222, -4.163), (53.216, -4.186)]),
 ]
 
 
@@ -152,6 +156,9 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # ---------- the ready-made days out ----------
 # id, English, Welsh, start (English, Welsh, lat, lon), a line about the area (en, cy), its picture (a place id), its stops (stop ids;
 # the planner puts them in the best order and works out the times)
+# Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
+CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60}
+
 AREAS = [
     ("mon", "Anglesey", "Ynys Môn", ("Llangefni", "Llangefni", 53.256, -4.311),
      "Môn Mam Cymru: tombs older than the pyramids, the courts of the princes of Gwynedd and the last of Edward I’s castles.",
@@ -502,6 +509,20 @@ def gmaps(start, pts):
     return f"https://www.google.com/maps/dir/?api=1&origin={o}&destination={o}&travelmode=driving" + (f"&waypoints={w.replace('|', '%7C')}" if w else "")
 
 
+def gmaps_leg(a, b, pts):
+    """One Google Maps link from a to b through pts (at most three, the limit in phone browsers)."""
+    f = lambda x: f"{x[0]:.5f},{x[1]:.5f}"
+    w = "%7C".join(f(x) for x in pts[:3])
+    return f"https://www.google.com/maps/dir/?api=1&origin={f(a)}&destination={f(b)}&travelmode=driving" + (f"&waypoints={w}" if w else "")
+
+
+def gmaps_halves(start, pts):
+    """Morning and afternoon links that meet at the same stop, for days with more than three stops between home and home
+    (Google allows only three waypoints in phone browsers; site check, 27 Nov 2026)."""
+    k = (len(pts) - 1) // 2
+    return gmaps_leg(start, pts[k], pts[:k]), gmaps_leg(pts[k], start, pts[k + 1:])
+
+
 def directions(s):
     return f'https://www.google.com/maps/dir/?api=1&destination={s["lat"]},{s["lon"]}'
 
@@ -685,10 +706,22 @@ def pages():
         if bad:
             raise SystemExit(f"visitplan: area {aid} names stops that do not exist: {bad}")
         route = plan(S, start, "day", pins=[ix[x] for x in picks.split()], fill=False)
+        # a stop that shuts early is reached in time: the same loop the other way round if that helps (site check, 27 Nov 2026)
+        def late(rt):
+            return sum(max(0, r[3] - CLOSES[S[r[1]]["id"]]) for r in timeline(S, rt, start)[0] if r[0] == "stop" and S[r[1]]["id"] in CLOSES)
+        if late(route) and late(route[::-1]) < late(route):
+            route = route[::-1]
         day, pts = day_html(S, route, start, (st[0], st[1]), 600, "day", T)
         ids = ",".join(S[j]["id"] for j in route)
         from_q = st[0].replace(" ", "+")
-        acts = (f'<p class="vp-acts no-print"><a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
+        if len(pts) > 3:
+            am, pm = gmaps_halves(start, pts)
+            meet = S[route[(len(pts) - 1) // 2]]
+            gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("Morning route in Google Maps", "Taith y bore yn Google Maps")} ↗</a>'
+                  f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Afternoon route, from " + meet["en"], "Taith y prynhawn, o " + meet["cy"])} ↗</a>')
+        else:
+            gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
+        acts = (f'<p class="vp-acts no-print">{gm}'
                 f'<button type="button" class="btn" data-print="1">{bi("Print this day", "Argraffu’r diwrnod")}</button>'
                 f'<a class="btn" href="visit.html?from={e(from_q)}&amp;p={ids}&amp;nf=1">{bi("Change this day", "Newid y diwrnod")} →</a></p>')
         others = sorted((i for i, s in enumerate(S) if i not in route and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
