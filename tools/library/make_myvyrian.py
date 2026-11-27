@@ -84,10 +84,20 @@ PROSE_PARTS = [
     (918, "dyfnwal-1", "The Triads of Dyfnwal Moelmud, called the Triads of the Crafts and of the Privileges, part 1", "Trioedd Dyfnwal Moelmud, a elwir Trioedd y Cludau a Thrioedd y Breiniau, rhan 1"),
     (932, "dyfnwal-2", "The Triads of Dyfnwal Moelmud, part 2", "Trioedd Dyfnwal Moelmud, rhan 2"),
     (944, "dyfnwal-3", "The Triads of Dyfnwal Moelmud, part 3, and Dosparth Cyfraith, from the laws of Hywel Dda", "Trioedd Dyfnwal Moelmud, rhan 3, a Dosparth Cyfraith, o gyfreithiau Hywel Dda"),
+    (964, "cyfraith-1", "The Laws of Hywel Dda in Welsh, part 1", "Cyfreithiau Hywel Dda, rhan 1"),
+    (975, "cyfraith-2", "The Laws of Hywel Dda in Welsh, part 2", "Cyfreithiau Hywel Dda, rhan 2"),
+    (985, "cyfraith-3", "The Laws of Hywel Dda in Welsh, part 3", "Cyfreithiau Hywel Dda, rhan 3"),
+    (997, "cyfraith-4", "The Laws of Hywel Dda in Welsh, part 4", "Cyfreithiau Hywel Dda, rhan 4"),
+    (1011, "laws-1", "The Laws of Hywel Dda in English (Aneurin Owen): the preface and Book the First", "Cyfreithiau Hywel Dda yn Saesneg (Aneurin Owen): y rhagair a’r Llyfr Cyntaf"),
+    (1026, "laws-2", "The Laws of Hywel Dda in English: Book the Second, part 1", "Cyfreithiau Hywel Dda yn Saesneg: yr Ail Lyfr, rhan 1"),
+    (1037, "laws-3", "The Laws of Hywel Dda in English: Book the Second, part 2", "Cyfreithiau Hywel Dda yn Saesneg: yr Ail Lyfr, rhan 2"),
+    (1047, "laws-4", "The Laws of Hywel Dda in English: Book the Third, part 1", "Cyfreithiau Hywel Dda yn Saesneg: y Trydydd Llyfr, rhan 1"),
+    (1057, "laws-5", "The Laws of Hywel Dda in English: Book the Third, part 2, and the glossary", "Cyfreithiau Hywel Dda yn Saesneg: y Trydydd Llyfr, rhan 2, a’r eirfa"),
 ]
-PROSE_PAGES = [(383, 431), (476, 601), (602, 750), (751, 963)]
+PROSE_PAGES = [(383, 431), (476, 601), (602, 750), (751, 963), (964, 1070)]
 # the site's own pages about a part: (about, also)
-LINKS = {"doethineb-1": ("person-cadog.html", []), "doethineb-2": ("person-cadog.html", []), "doethineb-3": ("person-cadog.html", []),
+LINKS = {"cyfraith-1": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "cyfraith-2": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "cyfraith-3": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "cyfraith-4": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "laws-1": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "laws-2": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "laws-3": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "laws-4": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), "laws-5": ("person-hywel-dda.html", ["event-the-laws-of-hywel-dda.html"]), 
+         "doethineb-1": ("person-cadog.html", []), "doethineb-2": ("person-cadog.html", []), "doethineb-3": ("person-cadog.html", []),
          "geraint": ("person-iolo-morganwg.html", []), "trioedd-beirdd-1": ("person-iolo-morganwg.html", ["triads.html"]),
          "dyfnwal-1": ("person-dyfnwal-moelmud.html", []), "dyfnwal-2": ("person-dyfnwal-moelmud.html", []),
          "dyfnwal-3": ("person-dyfnwal-moelmud.html", ["person-hywel-dda.html"]),
@@ -242,6 +252,11 @@ EN_FIX = {"Abaob. ": "", "fonns": "forms", "volnme": "volume", "Saiats axe": "Sa
           "Tysuio wi-ote": "Tysilio wrote", "difiSculty": "difficulty", "meagi-e": "meagre", "Arthui.": "Arthur.", "Llangai-van": "Llangarvan",
           "histoiy": "history", "ciixnimstance": "circumstance", "dialect'of": "dialect of", "accoimt": "account", "contempoi-ary": "contemporary",
           "intei-polations": "interpolations", "wovdd": "would", "observationTherefore": "observation. Therefore", "variety ( the": "variety of the"}
+# Aneurin Owen's English of the laws (pp. 1011-1070)
+EN_FIX.update({"Ho-WTEL": "HOWEL", "prince of alli> Cymru": "prince of all Cymru", "Tvith": "with", "wiUi": "with", "coontry": "country",
+               "countky": "country", " bo found": " be found", "Godlmows": "God knows", "land and sou,": "land and soil,", "> evidences": "evidences",
+               "h s own": "his own", "hia feet": "his feet", "Those three homa": "Those three horns", "himasdaered": "him as daered"})
+
 ENGLISH = re.compile(r"\b(the|and|of|which|is|to|that|with|was)\b")
 
 
@@ -339,6 +354,12 @@ HEAD_SUBS = [("Elw]r", "Elwir"), ("Elwib", "Elwir"), ("Catwo ", "Catwg "), ("Cat
              ("Xlyma Ddoethineb Catwg Ddoeth o Lancmyáií;", "Llyma Ddoethineb Catwg Ddoeth o Lancarvan,"), ("ac Ev a Hlwiŵ", "ac Ev a Elwir"),
              ("A. Gwireddau", "1. Gwireddau"), ("Elwir Xldiau", "a Elwir Nidiau"), ("Goddegau Catwg a Elwir Ddoeth, Niau", "Goddegau Catwg Ddoeth, a Elwir Niau"),
              ("Digaid a Weles", "a Weles"), ("Lyvyr Triodd", "Llyvyr Triodd")]
+HEAD_FIX.update({"Hygwel Da mab Cadel, Ty-": "=+Hywel Da mab Cadel, ty", "Hen Gyeysgrif": None,
+                 "Diw Do Cyyaeituiau Ii)íyfkl Dda": "Diwedd Cyvreithiau Hywel Dda",
+                 "Preface Translation of the Laws Op Howel Dda": "Preface: Translation of the Laws of Howel Dda",
+                 "The Venédotlan Code. Preface": "The Venedotian Code. Preface",
+                 "Glossary Welsh and Other Terms Which Oucub in the English Version Laws Op Howel Dda":
+                     "Glossary of Welsh and Other Terms Which Occur in the English Version of the Laws of Howel Dda"})
 HEAD_FIX.update({"Catwg Sant.i": "Catwg Sant", "Iolo Morganwg.]": None, "Gasgliadau": None,
                  "Ereill Ddiarhebion a Chwaneged Allan o Amryw": "Ereill Ddiarhebion a Chwaneged Allan o Amryw Gasgliadau",
                  "I 1. Tbiodd Doethineb, o Lyvyr Mfl Lelyvrau Tre Bryn": "1. Triodd Doethineb, o Lyvrau Tre Bryn",
@@ -416,7 +437,11 @@ def build(pages):
             text = " ".join(strip_marks(x) for x in val)
             text = re.sub(r"(\w)- (\w)", r"\1\2", text)
             if carry:
-                prev = ch["welsh"].pop() if ch["welsh"] and not ch["welsh"][-1].startswith("## ") else ""
+                prev = ""
+                if carry.startswith("+"):   # "=+": words that open the next paragraph only
+                    carry = carry[1:]
+                elif ch["welsh"] and not ch["welsh"][-1].startswith("## "):
+                    prev = ch["welsh"].pop()
                 text, carry = (prev + " " + carry + re.sub(r"^[A-Z]{3,}", lambda m: m.group(0).lower(), text)).strip(), ""
             if len(ENGLISH.findall(text)) >= 3:
                 for a, b in EN_FIX.items():
