@@ -372,10 +372,22 @@ def render(x, lang, key, out_path, sections=None):
     return len(pcm) / eng.rate, marks
 
 
+def words(x, lang="en"):
+    return sum(len(t.split()) for sec in L.spoken(x, lang) for _, t in sec["parts"])
+
+
+def ready(x, req):
+    """Ifan, 27 Nov 2026: only pages that are at least a 10-minute read ("min_words", 2,200 English words) and have
+    pictures in the text ("need_pictures": a "!! " picture line) are read aloud. Long reads are always read."""
+    if req.get("need_pictures") and not any(p.startswith("!! ") for p in x.get("pEn", [])):
+        return False
+    return words(x) >= int(req.get("min_words") or 0)
+
+
 def jobs():
     """Every (id, lang) whose file is missing, out of date, read by another voice, or asked for again."""
     req, out, by_id = request(), [], everything()
-    for x in list(F.STORIES) + [by_id[k] for k in wanted_pages()]:
+    for x in list(F.STORIES) + [by_id[k] for k in wanted_pages() if ready(by_id[k], req)]:
         for lang in ("en", "cy"):
             key = req.get(lang)
             if not key:
