@@ -13,7 +13,7 @@
     secs.forEach(function (s) { s.hidden = cat !== "all" && s.dataset.cat !== cat; });
     if (scroll) {
       var bar = document.querySelector(".g-secs");
-      if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - 130, behavior: "smooth" });
+      if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - 130, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
   }
   chips.forEach(function (c) {

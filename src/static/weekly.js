@@ -20,6 +20,8 @@
     word: ["A Welsh word", "Gair Cymraeg"], first: ["Which came first?", "Pa un ddaeth gyntaf?"], tale: ["A tale from Wales", "Chwedl o Gymru"]
   };
 
+  var ANNIV = { year: 1, what: 1, born: 1, feast: 1 };   /* the questions on the week's anniversaries, counted from the quiz itself */
+
   /* ---------- this device: one go a week, the nickname, and a random code for the leaderboard ---------- */
   var KEY = "hc-weekly";
   function load() { try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); s.w = s.w || {}; return s; } catch (e) { return { w: {} }; } }
@@ -37,12 +39,23 @@
     return a.getMonth() === b.getMonth() ? a.getDate() + "–" + dayLabel(b, true) : dayLabel(a, a.getFullYear() !== b.getFullYear()) + " – " + dayLabel(b, true);
   }
   function clock(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + pad(s % 60); }
+  /* scripted scrolling keeps to the reader's reduced-motion setting (site check 27 Nov 2026) */
+  function motion() { try { return matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; } catch (e) { return "auto"; } }
+  /* a share or copy that can't be done shows the text to select and copy by hand */
+  function showCopy(btn, txt) {
+    var box = btn.parentNode.querySelector(".wq-copy");
+    if (!box) { box = d.createElement("div"); box.className = "wq-copy"; btn.parentNode.appendChild(box); }
+    box.innerHTML = '<p role="status">' + T("Copy your score from here:", "Copïwch eich sgôr o fan hyn:") + '</p><textarea readonly rows="4" style="width:100%">' + esc(txt) + "</textarea>";
+    var ta = box.querySelector("textarea"); ta.focus(); ta.select();
+  }
   function count(ev) { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: ev, title: "Weekly quiz", event: true }); } catch (e) {} }
 
-  var THIS = iso(mondayOf(new Date())), INDEX = [], WEEK = null, PRACTICE = false;
+  var THIS, NOWWK, INDEX = [], WEEK = null, PRACTICE = false, PLAYING = false;
 
   function get(url) { return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }
 
+  function init() {
+  THIS = NOWWK = iso(mondayOf(new Date()));
   get("quiz/index.json").then(function (ix) {
     INDEX = ix.weeks || [];
     if (!LB && ix.lb) LB = ix.lb;
@@ -52,38 +65,50 @@
     if (k !== THIS) THIS = k;   /* a clock that is wrong, or a week not yet published: the newest there is */
     return get("quiz/" + k + ".json");
   }).then(function (w) { WEEK = w; start(); renderPast(); }).catch(function () {
-    root.innerHTML = '<p class="wq-msg">' + T("The quiz could not be loaded. Check your connection and try again.", "Methwyd llwytho’r cwis. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.") + "</p>";
+    root.innerHTML = '<p class="wq-msg">' + T("The quiz could not be loaded. Check your connection and try again.", "Methwyd llwytho’r cwis. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.") +
+      ' <button type="button" class="btn wq-retry">' + T("Try again", "Rhoi cynnig arall") + "</button></p>";
+    var rb = root.querySelector(".wq-retry"); if (rb) rb.onclick = init;
   });
+  }
+  init();
+  /* a tab left open over Monday midnight: when it is looked at again (or the hour comes), the new week loads, unless a
+     quiz is being played, which finishes and is kept under its own week (site check 27 Nov 2026) */
+  function rollover() { if (!PLAYING && NOWWK && iso(mondayOf(new Date())) !== NOWWK) init(); }
+  d.addEventListener("visibilitychange", function () { if (!d.hidden) rollover(); });
+  setInterval(rollover, 60e3);
 
   /* ---------- the opening card ---------- */
   function start() {
     var st = S.w[WEEK.wk];
     PRACTICE = false;
     if (st && st.done) return results();
+    var cur = S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length < WEEK.qs.length ? S.cur : null;
     root.innerHTML = '<div class="wq-card wq-open"><p class="eyebrow">' + T("Week ", "Wythnos ") + WEEK.n + " · " + esc(weekLabel(WEEK.wk)) + "</p>" +
       "<h2>" + T("This week’s quiz", "Cwis yr wythnos hon") + "</h2>" +
-      '<ul class="wq-facts"><li><b>10</b>' + T("questions", "cwestiwn") + "</li><li><b>3</b>" + T("on this week’s anniversaries", "ar ben-blwyddi’r wythnos") + "</li><li><b>1</b>" + T("go each week", "cynnig yr wythnos") + "</li></ul>" +
+      '<ul class="wq-facts"><li><b>' + WEEK.qs.length + "</b>" + T("questions", "cwestiwn") + "</li><li><b>" + WEEK.qs.filter(function (q) { return ANNIV[q.k]; }).length + "</b>" + T("on this week’s anniversaries", "ar ben-blwyddi’r wythnos") + "</li><li><b>1</b>" + T("go each week", "cynnig yr wythnos") + "</li></ul>" +
       "<p>" + T("Your score counts first; if two players tie, the quicker one goes higher. The clock only runs while a question is waiting for your answer.",
         "Eich sgôr sy’n cyfrif gyntaf; os bydd dau’n gyfartal, yr un cyflymaf sy’n uwch. Dim ond tra bo cwestiwn yn aros am eich ateb y mae’r cloc yn rhedeg.") + "</p>" +
-      '<p><button type="button" class="btn solid wq-go">' + T("Start the quiz", "Dechrau’r cwis") + " →</button></p></div>";
-    root.querySelector(".wq-go").onclick = function () { begin(false); };
+      (cur ? '<p class="wq-on">' + T("You have answered " + cur.ans.length + " of " + WEEK.qs.length + " questions. Your answers so far are kept.", "Rydych wedi ateb " + cur.ans.length + " o " + WEEK.qs.length + " cwestiwn. Mae’ch atebion hyd yma wedi’u cadw.") + "</p>" : "") +
+      '<p><button type="button" class="btn solid wq-go">' + (cur ? T("Carry on from question ", "Parhau o gwestiwn ") + (cur.ans.length + 1) : T("Start the quiz", "Dechrau’r cwis")) + " →</button></p></div>";
+    root.querySelector(".wq-go").onclick = function () { begin(false, null, cur); };
     showBoard(WEEK.wk, null);
   }
 
   /* ---------- playing ---------- */
   var G = null;
-  function begin(practice, week) {
-    PRACTICE = practice;
+  function begin(practice, week, cur) {
+    PRACTICE = practice; PLAYING = true;
     G = { w: week || WEEK, i: 0, ans: [], secs: 0, t0: 0 };
+    if (cur) { G.ans = cur.ans.slice(); G.secs = +cur.secs || 0; G.i = G.ans.length; }   /* carrying on an unfinished go (saved after each answer) */
     count(practice ? "weekly-practice" : "weekly-start");
     if (!practice) board.hidden = true;
     ask();
-    root.scrollIntoView({ block: "start", behavior: "smooth" });
+    root.scrollIntoView({ block: "start", behavior: motion() });
   }
   function ask() {
     var q = G.w.qs[G.i], n = G.w.qs.length, score = G.ans.filter(function (a, i) { return a === G.w.qs[i].a; }).length;
     var eyebrow = L(KIND[q.k]) + (q.tw ? " · " + esc(L(q.tw)) : "");
-    var pic = q.ph ? '<figure class="wq-ph"><img src="' + esc(q.ph) + '" alt="' + T("A photograph of the place to name", "Llun o’r lle i’w enwi") + '" loading="eager" decoding="async">' +
+    var pic = q.ph ? '<figure class="wq-ph"><img src="' + esc(q.ph) + '" alt="' + esc(q.alt ? L(q.alt) : T("A photograph of the place to name", "Llun o’r lle i’w enwi")) + '" loading="eager" decoding="async">' +
       (q.cr ? '<figcaption>' + T("Photo: ", "Llun: ") + esc(q.cr[0]) + (q.cr[1] ? ", " + (q.cr[2] ? '<a href="' + esc(q.cr[2]) + '" target="_blank" rel="noopener license">' + esc(q.cr[1]) + "</a>" : esc(q.cr[1])) : "") + "</figcaption>" : "") + "</figure>" : "";
     root.innerHTML = '<div class="wq-card"><div class="q-top"><span>' + T("Question ", "Cwestiwn ") + (G.i + 1) + " / " + n + "</span><span>" + T("Score ", "Sgôr ") + score +
       (PRACTICE ? " · " + T("practice", "ymarfer") : "") + '</span></div><div class="q-bar"><i style="width:' + (G.i / n * 100) + '%"></i></div>' +
@@ -95,12 +120,13 @@
     var bs = root.querySelectorAll(".wq-ans button");
     Array.prototype.forEach.call(bs, function (b) { b.onclick = function () { answer(+b.dataset.a); }; });
     if (G.i > 0 && bs[0]) bs[0].focus({ preventScroll: true });
-    if (G.i > 0 && root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start", behavior: "smooth" });
+    if (G.i > 0 && root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start", behavior: motion() });
   }
   function answer(a) {
     var q = G.w.qs[G.i], ok = a === q.a;
     G.secs += (performance.now() - G.t0) / 1000;
     G.ans.push(a);
+    if (!PRACTICE) { S = load(); S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); }   /* a reload or a closed tab loses nothing */
     Array.prototype.forEach.call(root.querySelectorAll(".wq-ans button"), function (x, i) { x.disabled = true; if (i === q.a) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
     var last = G.i === G.w.qs.length - 1;
     var fb = root.querySelector(".wq-fb");
@@ -108,7 +134,7 @@
       "<div><p><b>" + (ok ? T("Correct.", "Cywir.") : T("Not quite. ", "Dim cweit. ") + T("The answer is ", "Yr ateb yw ") + esc(L(q.o[q.a])) + ".") + "</b></p><p>" + esc(L(q.x)) + "</p></div></div>" +
       '<p><button type="button" class="btn solid wq-next">' + (last ? T("See my score", "Gweld fy sgôr") : T("Next question", "Cwestiwn nesaf")) + " →</button></p>";
     var nx = fb.querySelector(".wq-next"); nx.focus({ preventScroll: true });
-    try { nx.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
+    try { nx.scrollIntoView({ block: "nearest", behavior: motion() }); } catch (e) {}
     nx.onclick = function () {
       G.i++;
       if (G.i < G.w.qs.length) { ask(); return; }
@@ -118,10 +144,11 @@
   function scoreOf(w, ans) { return ans.filter(function (a, i) { return a === w.qs[i].a; }).length; }
   function finish() {
     var score = scoreOf(G.w, G.ans), secs = Math.round(G.secs);
+    PLAYING = false;
     if (window.HC) { HC.flag("weekly"); if (score === 10) HC.flag("weekly10"); }
     count((PRACTICE ? "weekly-practice-" : "weekly-score-") + score);
     if (PRACTICE) return results(G.w, { ans: G.ans, secs: secs, score: score, done: true });
-    S = load(); S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; save(S);
+    S = load(); S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; delete S.cur; save(S);
     results();
   }
 
@@ -160,8 +187,14 @@
   function share(w, st, btn) {
     var url = location.origin + (window.hcRoute ? window.hcRoute("weekly-quiz.html") : "/weekly-quiz.html");
     var txt = T("History of Wales weekly quiz, week ", "Cwis yr wythnos Hanes Cymru, wythnos ") + w.n + ": " + st.score + "/10 " + T("in ", "mewn ") + clock(st.secs) + "\n" + squares(w, st.ans) + "\n";
-    if (navigator.share) { navigator.share({ text: txt, url: url }).catch(function () {}); return; }
-    try { navigator.clipboard.writeText(txt + url).then(function () { var o = btn.textContent; btn.textContent = T("Copied, ready to paste", "Wedi copïo, yn barod i’w ludo"); setTimeout(function () { btn.textContent = o; }, 2200); }); } catch (e) {}
+    var copy = function () {
+      try {
+        navigator.clipboard.writeText(txt + url).then(function () { var o = btn.textContent; btn.textContent = T("Copied, ready to paste", "Wedi copïo, yn barod i’w ludo"); setTimeout(function () { btn.textContent = o; }, 2200); },
+          function () { showCopy(btn, txt + url); });
+      } catch (e) { showCopy(btn, txt + url); }
+    };
+    if (navigator.share) { navigator.share({ text: txt, url: url }).catch(function (e) { if (!e || e.name !== "AbortError") copy(); }); return; }
+    copy();
   }
 
   /* nicknames: letters (any language), numbers, spaces and - ' . _ ; no web or email addresses */
@@ -181,8 +214,10 @@
       if (!nickOk(nick)) { err.textContent = T("Use 2 to 24 letters or numbers, with no web or email address.", "Defnyddiwch 2 i 24 llythyren neu rif, heb gyfeiriad gwe nac e-bost."); f.nick.focus(); return; }
       var btn = f.querySelector("button"); btn.disabled = true; err.textContent = "";
       fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
-        .then(function (r) { return r.json(); }).then(function (r) {
-          if (r.error) {
+        .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, j: j || {} }; }); }).then(function (o) {
+          var r = o.j;
+          /* only a real answer from the leaderboard counts: a 200 for this week with this player's place on it (site check 27 Nov 2026) */
+          if (r.error || !o.ok || r.week !== w.wk || !r.you) {
             btn.disabled = false;
             err.textContent = r.error === "nick" ? T("Please choose another nickname.", "Dewiswch lysenw arall, os gwelwch yn dda.") :
               r.error === "week" ? T("This week’s leaderboard has closed. A new quiz is out.", "Mae tabl yr wythnos hon wedi cau. Mae cwis newydd allan.") :

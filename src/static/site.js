@@ -312,14 +312,15 @@
 (function () {
   var d = document, root = d.documentElement;
   var T = function (en, c) { return root.classList.contains("cy") ? c : en; };
-  var pop = null;
+  var pop = null, noShare = false;
   function close() { if (pop) { pop.remove(); pop = null; } }
   d.addEventListener("click", function (e) {
     var b = e.target.closest("[data-share]");
     if (!b) { if (pop && !e.target.closest(".share-pop")) close(); return; }
     var can = d.querySelector('link[rel="canonical"]'), url = can ? can.href : location.href.split("#")[0];
     var title = d.title.replace(/ · History of Wales$/, ""), text = b.dataset.shareText || title + " · History of Wales";
-    if (navigator.share) { navigator.share(b.dataset.shareText ? { title: title, text: text, url: url } : { title: text, url: url }).catch(function () {}); return; }
+    /* a share sheet that fails (not one the reader closed) falls back to the menu below, with its Copy button (site check 27 Nov 2026) */
+    if (navigator.share && !noShare) { navigator.share(b.dataset.shareText ? { title: title, text: text, url: url } : { title: text, url: url }).catch(function (er) { if (er && er.name === "AbortError") return; noShare = true; b.click(); }); return; }
     if (pop) { close(); return; }
     var u = encodeURIComponent(url), t = encodeURIComponent(text);
     pop = d.createElement("div"); pop.className = "share-pop"; pop.setAttribute("role", "menu");
@@ -394,8 +395,10 @@
       /* sent, but no answer could be read: keep the address in the box so the reader can try again (outside review, 20 Nov 2026) */
       busy = false; btn.disabled = false; f.classList.remove("f-busy");
       /* not "sent": a dropped connection may mean it never arrived (site check, 26 Nov 2026) */
-      say(T("I couldn’t confirm your sign-up. Please try again, or if the first email arrives on Monday you’re on the list.",
-            "Allwn i ddim cadarnhau eich bod wedi ymuno. Rhowch gynnig arall arni, neu os daw’r e-bost cyntaf ddydd Llun rydych chi ar y rhestr."), "");
+      /* neutral, with the button ready: signing up twice with the same address does no harm (site check, 27 Nov 2026) */
+      say(T("I couldn’t confirm your sign-up, so it may not have gone through. Your address is still in the box: press the button to try again now.",
+            "Allwn i ddim cadarnhau eich bod wedi ymuno, felly efallai na weithiodd. Mae’ch cyfeiriad yn dal yn y blwch: pwyswch y botwm i roi cynnig arall arni nawr."), "");
+      try { btn.focus(); } catch (e) {}
     }
     function fail() {
       busy = false; btn.disabled = false; f.classList.remove("f-busy");
@@ -464,7 +467,9 @@
     var a = e.target.closest(".h-link"); if (!a) return;
     var url = location.origin + location.pathname + location.search + a.getAttribute("href").replace(/^[^#]*/, "");
     function done() { a.setAttribute("data-done", T("Link copied", "Wedi copïo")); a.classList.add("done"); setTimeout(function () { a.classList.remove("done"); }, 1800); }
-    try { if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {}); } catch (err) {}
+    /* copying refused: the link goes in the address bar instead, and the reader is told (site check 27 Nov 2026) */
+    function manual() { try { history.replaceState(null, "", url); } catch (er) {} a.setAttribute("data-done", T("Link in the address bar", "Dolen ym mar y cyfeiriad")); a.classList.add("done"); setTimeout(function () { a.classList.remove("done"); }, 2600); }
+    try { if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, manual); else manual(); } catch (err) { manual(); }
   });
   if (!toc) return;
   var det = toc.querySelector("details"), links = toc.querySelectorAll(".toc-list a");
@@ -538,7 +543,7 @@
       var spot = d.querySelector("nav.toc") || prose;
       spot.parentNode.insertBefore(b, spot);
       b.addEventListener("click", function () {
-        var h = root.scrollHeight - innerHeight; window.scrollTo({ top: h * saved / 100, behavior: "smooth" }); b.remove();
+        var h = root.scrollHeight - innerHeight; window.scrollTo({ top: h * saved / 100, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); b.remove();
       });
       addEventListener("scroll", function gone() { if (frac() >= saved) { b.remove(); removeEventListener("scroll", gone); } }, { passive: true });
     }
@@ -576,9 +581,8 @@
   btn.addEventListener("click", function () {
     var s = box.querySelector(".ct-txt > span:not([hidden])"), txt = (s ? s.textContent : box.querySelector(".ct-txt").textContent).trim();
     function done() { var o = btn.innerHTML; btn.textContent = cy ? btn.dataset.doneCy : btn.dataset.doneEn; setTimeout(function () { btn.innerHTML = o; }, 1800); }
-    try { navigator.clipboard.writeText(txt).then(done, function () {}); } catch (e) {
-      var r = d.createRange(); r.selectNodeContents(box.querySelector(".ct-txt")); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
-    }
+    function pick() { var r = d.createRange(); r.selectNodeContents(box.querySelector(".ct-txt")); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }   /* copying refused: the text is selected, ready to copy */
+    try { navigator.clipboard.writeText(txt).then(done, pick); } catch (e) { pick(); }
   });
 })();
 

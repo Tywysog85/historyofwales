@@ -19,12 +19,14 @@ self.addEventListener("activate", (e) => {
 });
 
 let puts = 0;
+// keep() and keepPage() hand back their promise, and the fetch event waits on it (event.waitUntil), so the worker is not
+// stopped before the copy is stored (site check 27 Nov 2026)
 function keep(req, res) {
-  if (!res || !res.ok || res.type !== "basic" || res.status !== 200) return;
+  if (!res || !res.ok || res.type !== "basic" || res.status !== 200) return Promise.resolve();
   const copy = res.clone();
-  caches.open(FILES).then((c) => c.put(req, copy).then(() => {
+  return caches.open(FILES).then((c) => c.put(req, copy).then(() => {
     if (++puts % 25) return;
-    c.keys().then((ks) => { for (let i = 0; i < ks.length - MAX_FILES; i++) c.delete(ks[i]); });
+    return c.keys().then((ks) => Promise.all(ks.slice(0, Math.max(0, ks.length - MAX_FILES)).map((k) => c.delete(k))));
   })).catch(() => {}); // storage full or refused: the file still shows, it just isn't kept
 }
 
@@ -37,17 +39,17 @@ self.addEventListener("fetch", (e) => {
   const versioned = url.searchParams.has("v");
   if (versioned || ASSET.test(url.pathname)) {
     // Look in the cache before touching the network: a versioned file found there is used as it is, with no request at all.
-    const get = () => fetch(req).then((res) => { keep(req, res); return res; });
+    const get = () => fetch(req).then((res) => { e.waitUntil(keep(req, res)); return res; });
     e.respondWith(caches.open(FILES).then((c) => c.match(req)).then((hit) => {
       if (!hit) return get();
-      if (!versioned) e.waitUntil(get().catch(() => {})); // refresh in the background
+      if (!versioned) e.waitUntil(fetch(req).then((res) => keep(req, res)).catch(() => {})); // refresh in the background
       return hit;
     }));
     return;
   }
   const isPage = req.mode === "navigate" || (req.headers.get("accept") || "").includes("text/html");
   e.respondWith(fetch(req).then((res) => {
-    if (res.ok && res.type === "basic") keepPage(req, res);
+    if (res.ok && res.type === "basic") e.waitUntil(keepPage(req, res));
     return res;
   }).catch(() => caches.match(req).then((r) => {
     if (r) return r;
@@ -79,11 +81,11 @@ function offlinePage(cy) {
 let pagePuts = 0;
 function keepPage(req, res) {
   const copy = res.clone();
-  caches.open(PAGES).then((c) => c.put(req, copy).then(() => {
+  return caches.open(PAGES).then((c) => c.put(req, copy).then(() => {
     if (++pagePuts % 20) return;
     return c.keys().then((ks) => {
       const old = ks.filter((k) => { const p = new URL(k.url).pathname; return p !== "/" && p !== "/cy/"; });
-      for (let i = 0; i < old.length - MAX_PAGES; i++) c.delete(old[i]);
+      return Promise.all(old.slice(0, Math.max(0, old.length - MAX_PAGES)).map((k) => c.delete(k)));
     });
   })).catch(() => {}); // storage full or refused: the page still shows, it just isn't kept
 }

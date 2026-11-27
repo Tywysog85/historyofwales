@@ -84,7 +84,21 @@
         live.textContent = v + ": " + (v === ANS ? T("correct!", "cywir!") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.")));
       };
       var sb = $("#d-share"); if (sb) sb.onclick = function () { copy(sb, share); };
+      if (NEWDAY && !st.done) { var nd = d.createElement("p"); nd.className = "g-note"; nd.setAttribute("role", "status"); nd.textContent = T("It is past midnight, so a new challenge is out. Finish this one, then reload the page for today’s.", "Mae hi wedi hanner nos, felly mae her newydd allan. Gorffennwch hon, yna ail-lwythwch y dudalen i gael her heddiw."); root.appendChild(nd); }
     };
+    /* the read-out box is there from the start, so the first guess is heard as well as the rest */
+    if (!d.getElementById("d-live") && root.parentNode) { var lv = d.createElement("p"); lv.id = "d-live"; lv.className = "sr-only"; lv.setAttribute("role", "status"); lv.setAttribute("aria-live", "polite"); root.parentNode.insertBefore(lv, root.nextSibling); }
+    /* a tab left open past midnight (site check 27 Nov 2026): with nothing half done, today's challenge loads; a challenge
+       part-played keeps its own puzzle and guesses, and a note says a new one is out */
+    var NEWDAY = false;
+    var dayCheck = function () {
+      var n2 = new Date(), k2 = n2.getFullYear() + "-" + ("0" + (n2.getMonth() + 1)).slice(-2) + "-" + ("0" + n2.getDate()).slice(-2);
+      if (k2 === key || NEWDAY) return;
+      if (st.done || !st.g.length) { location.reload(); return; }
+      NEWDAY = true; render();
+    };
+    d.addEventListener("visibilitychange", function () { if (!d.hidden) dayCheck(); });
+    setInterval(dayCheck, 60e3);
   }
 
   /* ================= Where in Wales? ================= */
