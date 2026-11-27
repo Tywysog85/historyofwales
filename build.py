@@ -853,6 +853,10 @@ def unique_titles_en(pages):
 
 def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra="", cy=None):
     """cy=(Welsh title, Welsh description) for the cy/ twin's <title> and description (either may be None)."""
+    box = full_lists_box(path, era)
+    if box:  # the Full Lists cards just under the heading (lists_grid above)
+        k = main_html.find("</header>")
+        main_html = main_html[:k + 9] + box + main_html[k + 9:] if k >= 0 else box + main_html
     if cy:
         SEO.CY[path] = cy
     main_html = PX.dress(path, era, main_html)
@@ -1186,16 +1190,33 @@ AGE_LIST_FIRST = {  # the lists that matter most to each age come first (ages fr
 }
 
 
-def age_lists(era, n_ev, n_pp):
-    eid = era["id"]
-    first = AGE_LIST_FIRST.get(eid, [])
-    rest = sorted(AGE_LIST_ALL, key=lambda x: first.index(x[0]) if x[0] in first else len(first))
-    own = [(f"timeline.html#era-{eid}", "This Age on the Timeline", "Yr Oes Hon ar y Llinell Amser", f"{n_ev} events, in order", f"{n_ev} digwyddiad, yn eu trefn")]
-    if n_pp:
-        own.append((f"people.html?era={eid}", "The People of This Age", "Pobl yr Oes Hon", f"{n_pp} people, each with a page", f"{n_pp} o bobl, pob un â’i dudalen"))
+def lists_grid(first, own=(), skip=None):
+    """The Full Lists cards: own (this page's own lists) first, then every whole list, those in `first` first, leaving
+    out `skip` (the list page it is on)."""
+    rest = sorted((x for x in AGE_LIST_ALL if x[0] != skip), key=lambda x: first.index(x[0]) if x[0] in first else len(first))
+    own = list(own)
     cards = "".join(f'<li><a href="{u}"{" class=own" if k < len(own) else ""}><b>{bi(te, tc)}</b><small>{bi(de, dc)}</small></a></li>'
                     for k, (u, te, tc, de, dc) in enumerate(own + rest))
     return f'<ul class="age-lists">{cards}</ul>'
+
+
+def age_lists(era, n_ev, n_pp):
+    eid = era["id"]
+    own = [(f"timeline.html#era-{eid}", "This Age on the Timeline", "Yr Oes Hon ar y Llinell Amser", f"{n_ev} events, in order", f"{n_ev} digwyddiad, yn eu trefn")]
+    if n_pp:
+        own.append((f"people.html?era={eid}", "The People of This Age", "Pobl yr Oes Hon", f"{n_pp} people, each with a page", f"{n_pp} o bobl, pob un â’i dudalen"))
+    return lists_grid(AGE_LIST_FIRST.get(eid, []), own)
+
+
+# The same box on the topic guides and at the top of each whole list, so every list is one tap from the others
+# (Ifan, 27 Nov 2026: "yes give them the same box"). page() puts it straight under the page's heading.
+FULL_LIST_PAGES = {x[0] for x in AGE_LIST_ALL if "#" not in x[0]}
+
+
+def full_lists_box(path, era):
+    if not (path in FULL_LIST_PAGES or (path.startswith("topic-") and path.endswith(".html"))):
+        return ""
+    return section(lists_grid(AGE_LIST_FIRST.get(era or "", []), skip=path), "Full Lists", "Y Rhestrau Llawn", top=True)
 
 
 def era_page(i, era):
@@ -5970,7 +5991,7 @@ def app_page(path, title, desc, hero_html, section_file, active, skip):
     hero_html = PX.dress(path, None, hero_html)
     h = re.sub(r'<header class="hero" id="top">.*?</header>', lambda m: hero_html, _bare_head, count=1, flags=re.S)
     h = head_tags(title, desc, path, image=card_for(path, title, desc)) + SEO.ld_script(SEO.page_ld(BASE_URL, path, title, desc, "website", None, hero_html)) + "\n" + h
-    b = "<main>\n" + read(section_file) + "</main>\n" + _body_filled[_body_filled.index("__FOOTER__"):]
+    b = "<main>\n" + full_lists_box(path, None) + read(section_file) + "</main>\n"  # Full Lists on people.html + _body_filled[_body_filled.index("__FOOTER__"):]
     return fill(h + b, active, skip)
 
 
