@@ -393,3 +393,17 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - A tap-to-read map of place-names (25 Nov 2026): lines 2251–2255
 - Topping up pages the five-minute files can't reach (25 Nov 2026): lines 2257–2260
 - Dates in `<time>`, and "Cymraeg" never as "Cymraeg-language" (25 Nov 2026): lines 2262–2265
+
+**Moved from New skills (27 November 2026)**
+
+- Short entries from the top of New skills (24–27 Nov 2026): lines 2267–2275
+- English beside an old Latin text (26 Nov 2026): lines 2277–2278
+- Several long reads in one module, and checking lent books (26 Nov 2026): lines 2280–2281
+- Age pages to ten minutes, and pictures in top-ups (26 Nov 2026): lines 2283–2284
+- Seventh site check fixes (25 Nov 2026): lines 2286–2291
+- Welsh names for castle sites (25 Nov 2026): lines 2293–2294
+- Lloyd's History of Wales as a full text, and order of ten-minute files (26 Nov 2026): lines 2296–2299
+- Books and Authors: shelves, extra books, Cymroglyphics box (26 Nov 2026): lines 2301–2304
+- Checking old texts and in-copyright quotes on archive.org (26 Nov 2026): lines 2306–2308
+- Which searches show a Cymraeg page (26 Nov 2026): lines 2310–2311
+- Modern sport pages when Wikimedia and the BBC are hard to reach (27 Nov 2026): lines 2313–2317

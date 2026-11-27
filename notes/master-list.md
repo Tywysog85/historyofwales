@@ -1,15 +1,11 @@
 # Master list: everything still to do
 
-Ifan's one list of everything still to do or add to the site (made 23 November 2026, evening). Take a line off when it goes live; add new asks here. Detail for single jobs stays in `TODO.md`, `notes/later-batches.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday.
+Ifan's one list of everything still to do or add to the site (made 23 November 2026, evening). Take a line off when it goes live; add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday.
 
-## 1. Running now (Monday 23 November, tonight)
+## 1. Still open from Monday 23 November
 
-- Weekly search report from Search Console, every Monday at 10 AM (Search Console is already linked; only the weekly task is to set up).
+- Weekly search report from Search Console, every Monday at 10 AM from 30 November.
 - "South-east" check: every "south-east" (and other bare areas) names its Welsh region (for example north-east = Clwyd).
-- New page: the Welsh Bible and how it made Wales one of the most literate nations (10 minutes, English and Welsh; check the claim against sources; link the Bible and Griffith Jones pages).
-- New page: the peace petition research guide (brief: project file `briefs/peace-petition-research-guide.md`).
-- New page: the Welsh at Monte Cassino.
-- Going live at 10:15 PM: top bar section links removed, Harlech's newest 3D model, the renamed maps (Places and Kingdoms; Scheduled Monuments Map).
 
 ## 1b. Writers who defended the old records (Ifan 26 Nov; Monday 30 Nov, or the weekend if usage allows)
 
@@ -21,14 +17,11 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 
 ## 2. Every day this week
 
-- Every page to at least 5 minutes, reading like a book (146 done, about 1,520 to go, plus the old texts). About 3 to 4% of the week a day.
-- Famous old poems pages (38 of about 70 done), each morning, one helper.
+- Every page to at least 5 minutes, reading like a book (851 done by 27 Nov noon; then 8 minutes, then 10+).
 - Automatic on Ifan's PC: publish every 2 hours on the hour (midnight, 2 AM, 4 AM …), 9:30 AM live-site check, picture fetcher every 20 minutes, 6 PM tidy (PC and cloud notes). Monday 7 AM weekly email, Monday 10 AM broken-link check.
 
 ## 3. Booked in, by date
 
-- **Wed 25 Nov: Place-name map.** A map of Wales where you tap a town or village to see what its Welsh name means (Aber, Llan, Pen and so on). Uses the place-name decoder words in `src/placenames.py`.
-- **Fri 27 Nov: the remaining five boxers**, 10-minute pages: Gavin Rees, Lee Selby, Jay Harris, Joe Cordina, Liam Williams (next file `src/person_long_boxers_e.py`).
 - **Mon 30 Nov: daily batches start again**: Welsh saints (about 45 a day, all by 1 Dec; `notes/saints-master.md`), Dictionary of Welsh Biography people (8 a day, then 20 a day from 1 Dec; `notes/dwb-people-todo.md`), Coflein sites (4 a day, then 10 a day from 1 Dec; `notes/coflein-sites-todo.md`).
 - **Mon 30 Nov: the other castle pages**: the rest of the 84 one-page castles (group B; 4 done: Chirk, Powis, Castell Coch, Holt; next Laugharne, Carew, Llansteffan, Manorbier), then the ~100 shorter 3 to 5 minute castle pages.
 - **Mon 30 Nov: Listen recording**: re-record the coal long read (Senghenydd fine corrected). Audio at most once a week.

@@ -13,7 +13,9 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 | Which file holds what | the table in `README.md` |
 | Open jobs | `notes/master-list.md` (everything, by date), then `TODO.md` |
 
-`notes/skills-archive.md` is about 480 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
+`notes/skills-archive.md` is about 510 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
+
+**Don't read unless a job needs it:** `notes/archive/` (finished briefs and plans, kept for history), `notes/link-report.md` (630 KB, the PC link check writes it; grep it), and the daily-batch lists `notes/saints-master.md`, `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (only for those batches). Finished notes are moved to `notes/archive/`, never deleted (SKILLS.md, "Archiving finished notes").
 
 ## Saving usage (Ifan's rule, 18 November 2026)
 
@@ -51,4 +53,4 @@ Every thread costs Ifan usage, so work lean:
 
 ## The daily 6 PM tidy
 
-The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 20 KB by moving old entries word for word to the end of `notes/skills-archive.md` (adding them to `notes/skills-index.md`), and never deletes the archive or any editorial rule.
+The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 20 KB by moving old entries word for word to the end of `notes/skills-archive.md` (adding them to `notes/skills-index.md`), moves finished briefs, plans and to-do lists to `notes/archive/` (and in the project shared folder to `archive/`), and never deletes the archive or any editorial rule.
