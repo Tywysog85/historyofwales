@@ -12,7 +12,7 @@ NEWS = [
      "I have built Glyndyfrdwy in 3D as it was on 16 September 1400, the day Owain was proclaimed Prince of Wales: his moated manor and its gate, the hall, the farmyard, the harvest field, the deer park and Owain Glyndŵr’s Mount above the Dee.",
      "Rwyf wedi adeiladu Glyndyfrdwy mewn 3D fel yr oedd ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain yn Dywysog Cymru: ei faenor yn ei ffos a’i phorth, y neuadd, y buarth, cae’r cynhaeaf, y parc ceirw a Mwnt Owain Glyndŵr uwchben Dyfrdwy.",
      "court-glyndyfrdwy.html"),
-    ("2026-11-27", "Thirteen more pages Google showed today, ten minutes each", "Tair tudalen ar ddeg arall a ddangosodd Google heddiw, deg munud yr un",
+    ("2026-11-27", "Caledfwlch, the Life of Saint David, Clive Sullivan and nine more pages, ten minutes each", "Caledfwlch, Buchedd Dewi, Clive Sullivan a naw tudalen arall, deg munud yr un",
      "Ten-minute reads, in English and Cymraeg: Caledfwlch, Arthur’s sword; Rhygyfarch’s Life of Saint David; Dyfed raided and Carmarthen won back; Saint Ciwa, Lynette Roberts and Clive Sullivan; Welsh sport from cnapan to Cardiff 1958; Llanfairpwll, Dyfi Furnace and the copper of the Great Orme; the Aberfan Tribunal; and Nest and the night at Cenarth Bychan.",
      "Darlleniadau deg munud, yn Saesneg a Chymraeg: Caledfwlch, cleddyf Arthur; Buchedd Dewi gan Rygyfarch; anrheithio Dyfed ac ennill Caerfyrddin yn ôl; Santes Ciwa, Lynette Roberts a Clive Sullivan; chwaraeon Cymru o’r cnapan i Gaerdydd 1958; Llanfairpwll, Ffwrnais Dyfi a chopr y Gogarth; Tribiwnlys Aberfan; a Nest a’r noson yng Nghenarth Bychan.",
      "text-caledfwlch.html"),
@@ -1687,6 +1687,8 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "text-caledfwlch.html": ['texts/caledfwlch', 'texts/vita-davidis', 'battles/dinweiler-and-carmarthen-won-back', 'people/ciwa', 'people/lynette-roberts', 'people/clive-sullivan', 'topics/sport', 'places/llanfairpwll', 'places/dyfi-furnace', 'events/copper-from-the-great-orme', 'events/the-aberfan-tribunal-reports', 'events/nest-and-the-night-at-cenarth-bychan'],
+    "book-annales.html": ['books/annales', 'books/computus', 'texts/drudwas', 'people/dwynwen', 'battles/namur', 'battles/dettingen', 'towns/porthcawl', 'towns/whitland'],
     "person-gavin-rees.html": ['people/gavin-rees', 'people/lee-selby', 'people/joe-cordina', 'people/jay-harris', 'people/liam-williams'],
     "story-peter-roberts-chronicle.html": ['long-reads/peter-roberts-chronicle', 'long-reads/acton-griscom-geoffrey', 'long-reads/john-morris-age-of-arthur', 'long-reads/bill-cooper-after-the-flood'],
     "story-tolkien-and-cymraeg.html": ['long-reads/tolkien-and-cymraeg', 'long-reads/neglected-british-history', 'people/elihu-yale', 'people/john-dee', 'people/robert-recorde', 'people/william-grove', 'people/owain-lawgoch', 'people/jemima-nicholas', 'battles/fishguard-the-last-invasion', 'events/the-welsh-tract'],

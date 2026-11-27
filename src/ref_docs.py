@@ -26,7 +26,7 @@ DOCS = [
    "The Roman historian’s account of the attack on Ynys Môn by Suetonius Paulinus.", "Hanes yr hanesydd Rhufeinig am yr ymosodiad ar Ynys Môn gan Suetonius Paulinus.",
    ("quote", "On the shore stood the opposing army with its dense array of armed warriors, while between the ranks dashed women, in black attire like the Furies, with hair dishevelled, waving brands. All around, the Druids, lifting up their hands to heaven, and pouring forth dreadful imprecations, scared our soldiers by the unfamiliar sight.",
     "Ar y lan safai’r fyddin wrthwynebus yn rhengoedd tynn o ryfelwyr arfog, a rhwng y rhengoedd rhuthrai menywod mewn gwisg ddu fel y Ffwrïau, â’u gwallt yn rhydd, yn chwifio ffaglau. O amgylch, codai’r Derwyddon eu dwylo i’r nef gan dywallt melltithion ofnadwy, a dychryn ein milwyr â’r olwg ddieithr."),
-   "The first eyewitness picture of the people of Wales, standing for their land.", "Y darlun llygad-dyst cyntaf o bobl Cymru, yn sefyll dros eu tir.",
+   "Tacitus’s later Roman account of the attack on Anglesey: the first written picture of the people of Wales, standing for their land.", "Hanes Rhufeinig diweddarach Tacitus am yr ymosodiad ar Ynys Môn: y darlun ysgrifenedig cyntaf o bobl Cymru, yn sefyll dros eu tir.",
    "Tacitus, Annals, XIV.30 (translation by Church and Brodribb, 1876)", "Tacitus, Annales, XIV.30 (cyfieithiad Church a Brodribb, 1876)",
    ["story-druids.html", "battles.html#b-mon60", "a-z.html#az-druids"], "roman"),
  D("historia", 830, "829–830", "829–830", "Historia Brittonum: Arthur, leader of battles", "Historia Brittonum: Arthur, arweinydd brwydrau",

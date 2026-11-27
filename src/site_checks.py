@@ -48,6 +48,19 @@ def stop(pages, today=None):
             head = html[:html.find("</h1>") + 600] if "</h1>" in html else html[:4000]
             if re.search(r"beside the English|wrth ochr y Saesneg", head):
                 bad.append(f"{name}: promises the English beside the Welsh, but no English is given")
+    # every real page ships its footer and its scripts (27 Nov 2026: a comment in app_page swallowed them, and the
+    # timeline, quiz, People list and map went live with dead search boxes and buttons)
+    for name, html in pages.items():
+        if isinstance(html, str) and name.endswith(".html") and "<main" in html:
+            if "site.js?v=" not in html or "search.js?v=" not in html:
+                bad.append(f"{name}: no site.js / search.js, so its menu, search and buttons would not work")
+            elif "</footer>" not in html:
+                bad.append(f"{name}: no footer")
+    for name in ("timeline.html", "quiz.html", "people.html", "map.html"):
+        for k in (name, "cy/" + name):
+            h = pages.get(k)
+            if isinstance(h, str) and "app.js?v=" not in h and "var DATA = " not in h:
+                bad.append(f"{k}: the timeline/quiz/people/map script (app.js) is missing")
     t = pages.get("today.html")
     if isinstance(t, str) and today:   # today's picture never calls another day "on this day" (twelfth site check, 27 Nov 2026)
         m = re.search(r"On this day in Welsh history, (\d+) ([A-Z][a-z]+)", t)
