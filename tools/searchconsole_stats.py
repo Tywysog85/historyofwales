@@ -225,6 +225,10 @@ def main():
     devices = row_list(query(token, site, this_from, last, ["device"]), "device")
     for p in pages:
         p["page"] = p["page"].replace("https://historyofwales.cymru", "") or "/"
+    # Pages Google showed on its newest two days (Search Console's "24 hours" view), for the daily check
+    pages_day = row_list(query(token, site, last - dt.timedelta(days=1), last, ["page"]), "page")
+    for p in pages_day:
+        p["page"] = p["page"].replace("https://historyofwales.cymru", "") or "/"
     # Which searches showed a Cymraeg page, and the Cymraeg share of each day (English-first check, 26 Nov 2026)
     cy_searches = [{"search": r["keys"][0], "page": r["keys"][1].replace("https://historyofwales.cymru", ""),
                     "impressions": int(r["impressions"]), "position": round(r["position"], 1)}
@@ -242,7 +246,7 @@ def main():
            "since_start": dict(all_t, start=days[0]["keys"][0], end=str(last)),
            "days": [{"day": r["keys"][0], "impressions": int(r["impressions"]), "clicks": int(r["clicks"]),
                      "position": round(r["position"], 1)} for r in days],
-           "searches": queries, "pages": pages, "cy_searches": cy_searches[:100],
+           "searches": queries, "pages": pages, "pages_last_2_days": pages_day, "cy_searches": cy_searches[:100],
            "cy_share_by_day": dict(sorted(cy_share.items())),
            "english_twins_in_google": twins, "countries": countries, "devices": devices}
 
