@@ -989,6 +989,5 @@ places/llanbadarn
 places/eliseg
 places/henllan-chapel
 places/aberffraw
-topics/abroad
 visit/clwyd
 visit/llangollen

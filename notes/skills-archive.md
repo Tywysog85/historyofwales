@@ -2315,3 +2315,24 @@ A short English paper for the Library (Petrie 1917): copy the `anwyl-prolegomena
 - The Commons API rate-limits after 2–3 searches: wait 6–8 s between calls with a named User-Agent, or use a picture already in `gallery_photos.py` (`g:<id>` in `pictures.py`) for people with no free photo (Jay Harris, Liam Williams).
 - A new `c:<file>` page picture needs an `EXTRA["<file>"]` credit line in `pictures.py`, or the build stops with a KeyError.
 - Write each page into its own scratch part file, count words with the one-line regex, top up with a small insert-before-anchor script, then `cat` the parts onto the module.
+
+### Changing the home page Google description (27 Nov 2026)
+The home description lives in three places that must match: `build.py` (`head_tags(...)` for `index.html`, which fills meta, og and twitter), `HEAD_AS_WRITTEN` in `src/cymraeg_rule.py` (so the Cymraeg/Welsh rule leaves it word for word), and the Welsh one in `src/welshpages.py` (`if name == "index.html"`). Keep each under 160 characters so Google shows it all.
+
+### Audio and pictures without GitHub (26 Nov 2026)
+- Count pages whose Listen audio still matches: build once (writes `_listen/pages.json`), then `tools/make_listen.py` `jobs()` (hash per page). 26 Nov: 12 of 1,767 matched; full re-record ~£285 (£12.50 per million characters).
+- Pictures still loaded from Commons: `grep -rhoE "Special:FilePath/[^\"'?<> ]+" _site | sort -u`. Fix with the PC `photos` job (`tools/pc_jobs.json`). The PC writes `src/photo_files.json` with Windows line endings: run `sed -i 's/\r$//' src/photo_files.json` before merging.
+
+### Myvyrian Archaiology prose by page ranges (26 Nov 2026)
+`tools/library/make_myvyrian.py`: `PROSE_PAGES` lists page ranges, `PROSE_PARTS` starts each chapter by page from p. 476 (the Bruts have no headings). Add garbled headings to `HEAD_FIX` (None drops a line). Then `vote_slips.py --freq` and build. Chunk 3 = pp. 602–750 (Chronicle of the Princes to the parishes). Chunk 4 = pp. 751–963: `HEAD_SUBS` mends words inside headings; a `HEAD_FIX` value starting "=" is not a heading but words joined back into the paragraph. Votes shift with the lexicon, so keep earlier chapters as they are on `main` and add only the new ones. Chunk 5 (laws, pp. 964–1070) finished the book: `"=+"` in `HEAD_FIX` opens the next paragraph only; give new chapters `"scan"` [id, leaf, label] (leaf = page + 37, from p. 1011 + 39).
+
+### Five-minute batches back to back (26 Nov 2026)
+- Queue: `queue5` rows minus done batches, filtered by `src/short_reads_known.txt`, skipping pages other threads hold (their lists in project files). 45 pages a batch, 3 helpers × 15.
+- Agent `isolation: worktree` fails when the shell sits outside the repo: make `git worktree add -B five-bN<x> ../wt-bN<x> origin/main` by hand and point each helper at its folder. Helpers start from main and merge nothing.
+- Each batch's What's new line needs a link no other line uses, plus a `GROUPS[link]` list of its pages (`src/whatsnew.py`), so What's new shows them.
+- Measure with `short_reads.words()` after one build; commit the trimmed `short_reads_known.txt` (on a merge conflict take main's copy, rebuild).
+- About 1M tokens (~2% of Ifan's weekly usage) per 45-page batch.
+
+### Putting back a cut quotation (27 Nov 2026)
+- Find what was cut with `git log -- <file>` and `git show <commit>`; long one-line JSON diffs: save the -/+ lines and compare them in Python.
+- Check both the Library copy and the long read: one may already be restored. Quote word for word with "> Words | Source" and a [[cite:]]; a Cymraeg page gives the English quote, then "Yn Gymraeg:" with a Welsh rendering. Quotations may keep "Celtic" (EDITORIAL.md exception).

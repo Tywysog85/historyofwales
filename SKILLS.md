@@ -102,10 +102,6 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
-### Putting back a cut quotation (27 Nov 2026)
-- Find what was cut with `git log -- <file>` and `git show <commit>`; long one-line JSON diffs: save the -/+ lines and compare them in Python.
-- Check both the Library copy and the long read: one may already be restored. Quote word for word with "> Words | Source" and a [[cite:]]; a Cymraeg page gives the English quote, then "Yn Gymraeg:" with a Welsh rendering. Quotations may keep "Celtic" (EDITORIAL.md exception).
-
 ### Archiving finished notes (27 Nov 2026)
 A brief, plan or to-do list whose work is done (or copied into `notes/master-list.md`) moves with `git mv` to `notes/archive/` in the repo, or to `archive/` in the project shared folder; never delete it. `CLAUDE.md` says not to read either unless a job needs it. Keep live: EDITORIAL, STYLE, SOURCES, SKILLS, README, TODO, master-list, skills-index, and the daily-batch lists until those batches end. The 6 PM tidy does this daily for files changed since its last run.
 
@@ -119,20 +115,6 @@ A brief, plan or to-do list whose work is done (or copied into `notes/master-lis
 - PC jobs `listencheck` (free: voice key, ffmpeg, Cloudflare sign-in, next run's cost) and `listen` (records 8 at once within `max_pounds`, copies to `_work\audio`, uploads to Pages `historyofwales-audio`, then commits `src/listen.json`). Ask with `tools/pc_jobs.json` as usual.
 - Weekly from 30 Nov (Ifan): only pages with `min_words` 2,200+ and a `!! ` picture line (`ready()` in make_listen.py), up to `max_pounds` 20; long reads always first.
 - `listen` refuses while `wait_for_5min` is true in `tools/listen_request.json`: set it false only when Ifan says start. Key: Windows user env `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`. Script copy before the change: `_work\jobs\pc-fetch-before-27nov.ps1`.
-
-### Audio and pictures without GitHub (26 Nov 2026)
-- Count pages whose Listen audio still matches: build once (writes `_listen/pages.json`), then `tools/make_listen.py` `jobs()` (hash per page). 26 Nov: 12 of 1,767 matched; full re-record ~£285 (£12.50 per million characters).
-- Pictures still loaded from Commons: `grep -rhoE "Special:FilePath/[^\"'?<> ]+" _site | sort -u`. Fix with the PC `photos` job (`tools/pc_jobs.json`). The PC writes `src/photo_files.json` with Windows line endings: run `sed -i 's/\r$//' src/photo_files.json` before merging.
-
-### Myvyrian Archaiology prose by page ranges (26 Nov 2026)
-`tools/library/make_myvyrian.py`: `PROSE_PAGES` lists page ranges, `PROSE_PARTS` starts each chapter by page from p. 476 (the Bruts have no headings). Add garbled headings to `HEAD_FIX` (None drops a line). Then `vote_slips.py --freq` and build. Chunk 3 = pp. 602–750 (Chronicle of the Princes to the parishes). Chunk 4 = pp. 751–963: `HEAD_SUBS` mends words inside headings; a `HEAD_FIX` value starting "=" is not a heading but words joined back into the paragraph. Votes shift with the lexicon, so keep earlier chapters as they are on `main` and add only the new ones. Chunk 5 (laws, pp. 964–1070) finished the book: `"=+"` in `HEAD_FIX` opens the next paragraph only; give new chapters `"scan"` [id, leaf, label] (leaf = page + 37, from p. 1011 + 39).
-
-### Five-minute batches back to back (26 Nov 2026)
-- Queue: `queue5` rows minus done batches, filtered by `src/short_reads_known.txt`, skipping pages other threads hold (their lists in project files). 45 pages a batch, 3 helpers × 15.
-- Agent `isolation: worktree` fails when the shell sits outside the repo: make `git worktree add -B five-bN<x> ../wt-bN<x> origin/main` by hand and point each helper at its folder. Helpers start from main and merge nothing.
-- Each batch's What's new line needs a link no other line uses, plus a `GROUPS[link]` list of its pages (`src/whatsnew.py`), so What's new shows them.
-- Measure with `short_reads.words()` after one build; commit the trimmed `short_reads_known.txt` (on a merge conflict take main's copy, rebuild).
-- About 1M tokens (~2% of Ifan's weekly usage) per 45-page batch.
 
 ### Sources for old books and old texts (27 Nov 2026)
 - Gwenogvryn Evans's Report on Manuscripts in the Welsh Language, vol. I (archive.org `repmanuscwelsh01greauoft`, full text) lists each Mostyn and Peniarth manuscript page by page: grep its djvu text for a name to find every copy of an old text.
