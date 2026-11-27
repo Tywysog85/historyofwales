@@ -9,11 +9,47 @@ before any comes round again, and neighbours in the source list (one age, one au
 """
 import datetime
 
+def _last_sunday(year, month):
+    d = datetime.date(year, month, 31)
+    return d - datetime.timedelta(days=(d.weekday() + 1) % 7)
+
+
+class _UKTime(datetime.tzinfo):
+    """UK clock without time zone data (Windows Python has none unless tzdata is installed):
+    summer time from 01:00 UTC on the last Sunday of March to 01:00 UTC on the last Sunday of October."""
+    def utcoffset(self, dt):
+        if dt is None:
+            return datetime.timedelta(0)
+        y = dt.year
+        start = datetime.datetime.combine(_last_sunday(y, 3), datetime.time(1))
+        end = datetime.datetime.combine(_last_sunday(y, 10), datetime.time(1))
+        naive = dt.replace(tzinfo=None)
+        return datetime.timedelta(hours=1) if start <= naive < end else datetime.timedelta(0)
+
+    def dst(self, dt):
+        return self.utcoffset(dt)
+
+    def tzname(self, dt):
+        return "BST" if self.utcoffset(dt) else "GMT"
+
+    def fromutc(self, dt):
+        y = dt.year
+        start = datetime.datetime.combine(_last_sunday(y, 3), datetime.time(1))
+        end = datetime.datetime.combine(_last_sunday(y, 10), datetime.time(1))
+        naive = dt.replace(tzinfo=None)
+        return dt + (datetime.timedelta(hours=1) if start <= naive < end else datetime.timedelta(0))
+
+
 try:
     from zoneinfo import ZoneInfo
     _WALES = ZoneInfo("Europe/London")
-except Exception:  # no time zone data: UTC is at most an hour out
-    _WALES = datetime.timezone.utc
+except Exception:  # no time zone data (Windows without tzdata): our own UK clock rule
+    _WALES = _UKTime()
+
+
+def wales_today():
+    """Today's date in Wales; works on a PC with no time zone data (publish failed 27 Nov 2026 without it)."""
+    return datetime.datetime.now(_WALES).date()
 
 
 def day_no(now=None):

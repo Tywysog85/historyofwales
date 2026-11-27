@@ -3645,8 +3645,8 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
     data = dict(PLAY_DATA)
     if kind == "daily":   # a fixed puzzle for each date (src/dailyfix.py, site check 26 Nov 2026)
         import dailyfix
-        from zoneinfo import ZoneInfo
-        data["DAY"] = dailyfix.window(PLAY_DATA["EV"], datetime.datetime.now(ZoneInfo("Europe/London")).date())
+        import daily as _daily
+        data["DAY"] = dailyfix.window(PLAY_DATA["EV"], _daily.wales_today())
     if with_map:
         data["OUT"] = geo["outline"]
     main = (hero(era, f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae", title_en, title_cy, sub_en, sub_cy, art=art)
@@ -4073,11 +4073,8 @@ def onthisday_page():
 
 # ---------- today's picture: the daily "On this day" post for social media (remade by the daily rebuild) ----------
 def _today():
-    try:
-        from zoneinfo import ZoneInfo
-        return datetime.datetime.now(ZoneInfo("Europe/London")).date()
-    except Exception:  # noqa: BLE001
-        return datetime.date.today()
+    import daily as _daily
+    return _daily.wales_today()
 
 
 TODAY = _today()
