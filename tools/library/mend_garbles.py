@@ -1,0 +1,102 @@
+"""Mend scanned (OCR) words in the Library that were garbled by stray brackets (tenth site check, 27 Nov 2026).
+
+Two kinds, and only where the right word is certain:
+1. English column: a word with a stray bracket or slash ("y)lace", "ha(l", "t(jp", "x\\nd", "L)amascus") is tried with
+   the usual scan swaps (y) or i) -> p, (l or (i -> d, (j -> o, V) -> B, I) L) J) -> D, x\\ -> A, c -> e) and changed only
+   when the result is a word at least 4 letters long and printed at least 5 times elsewhere in the Library's English ("place", "had", "top", "And").
+2. Welsh column: a word printed twice with a scan mark between ("gwyrdd^vyrdd", "mewn\\vn", "dairgwaith^waith"):
+   the second, broken copy is dropped. The old spelling is never changed.
+Anything else is left for a proofreader; those pages keep the "uncorrected scan" note (scan_note in src/library.py).
+Run: python3 tools/library/mend_garbles.py [--dry]
+"""
+import collections, glob, itertools, json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+WORD = re.compile(r"\b[A-Za-z]+[\(\)\[\]\\|^{}][A-Za-z]+\b")
+SWAPS = [("y)", "p"), ("i)", "p"), ("(l", "d"), ("(i", "d"), ("(j", "o"), ("(J", "e"), ("V)", "B"), ("I)", "D"), ("L)", "D"),
+         ("J)", "D"), ("x\\", "A"), ("n)", "m")]
+HAND = {"iosej)h": "ioseph", "conse(iuence": "consequence", "ne[)llew": "nephew"}   # checked one by one against the line (Welsh "ioseph" in the old spelling)
+SKIP = {"y)ear"}   # "among the y)ear": "poor"? not certain, left for a proofreader
+ECHO = re.compile(r"\b([A-Za-zŵŷâêîôû]{3,})[\^\\}]([a-zŵŷ]{2,})\b")
+
+
+def vocab(files):
+    v = collections.Counter()
+    for f in files:
+        for ch in json.load(open(f, encoding="utf-8")).get("chapters", []):
+            for p in ch.get("english") or []:
+                if isinstance(p, str):
+                    v.update(w for w in re.findall(r"[A-Za-z]+", p))
+    return v
+
+
+def candidates(w):
+    """Every way of applying the scan swaps to w, plus c -> e after them ("re(lceme" -> "redeeme")."""
+    out = {w}
+    for a, b in SWAPS:
+        out |= {x.replace(a, b) for x in out}
+    more = set()
+    for x in out:
+        idx = [i for i, ch in enumerate(x) if ch == "c"][:4]
+        for r in range(1, len(idx) + 1):
+            for pick in itertools.combinations(idx, r):
+                more.add("".join("e" if i in pick else ch for i, ch in enumerate(x)))
+    return {x for x in out | more if x.isalpha()}
+
+
+def mend_english(p, v, log):
+    def one(m):
+        w = m.group(0)
+        if w in SKIP:
+            return w
+        good = sorted({c for c in candidates(w) if len(c) >= 4 and (v[c] >= 5 or (c[:1].isupper() and v[c.lower()] >= 5))}, key=lambda c: -v[c])
+        if len(good) == 1 or (good and v[good[0]] >= 10 * max(1, v[good[1]])):
+            log.append(f"{w} -> {good[0]}")
+            return good[0]
+        return w
+    return WORD.sub(one, p)
+
+
+def mend_hand(p, log):
+    for a, b in HAND.items():
+        if a in p:
+            log.append(f"{a} -> {b}")
+            p = p.replace(a, b)
+    return p
+
+
+def mend_welsh(p, log):
+    def one(m):
+        a, b = m.group(1), m.group(2)
+        if a.lower().endswith(b.replace("v", "w")) or a.lower().endswith(b):
+            log.append(f"{m.group(0)} -> {a}")
+            return a
+        return m.group(0)
+    return ECHO.sub(one, p)
+
+
+def main(dry):
+    files = sorted(glob.glob(os.path.join(ROOT, "src", "library_texts", "*.json")))
+    v = vocab(files)
+    total = 0
+    for f in files:
+        raw = open(f, encoding="utf-8").read()
+        b = json.loads(raw)
+        log = []
+        for ch in b.get("chapters", []):
+            for key, fn in (("english", lambda p: mend_english(mend_hand(p, log), v, log)), ("welsh", lambda p: mend_welsh(mend_hand(p, log), log))):
+                if ch.get(key):
+                    ch[key] = [fn(p) if isinstance(p, str) else p for p in ch[key]]
+        if log:
+            total += len(log)
+            print(os.path.basename(f), len(log), "; ".join(log[:12]))
+            if not dry:
+                with open(f, "w", encoding="utf-8") as fh:
+                    json.dump(b, fh, ensure_ascii=False, indent=1 if raw.startswith("{\n ") else 0 if raw.startswith("{\n") else None)   # as the file was
+                    if raw.endswith("\n"):
+                        fh.write("\n")
+    print("mended", total)
+
+
+if __name__ == "__main__":
+    main("--dry" in sys.argv)

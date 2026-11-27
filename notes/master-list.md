@@ -37,6 +37,7 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 - **Tue 15 Dec (and the 15th of each month)**: check whether the old-address forwarding can be taken out (under 10 a day).
 
 ## 4. Later, in batches
+- Tenth site check (27 Nov), still to do: home page lighter on phones (the 3D land's height map eryri-h.webp, 342 KB, is lossless and needs a re-bake at a smaller size for phones); the timeline's ~1 s of start-up script at phone speed; about 1,100 garbled scan words in old Library texts that need a proofreader (worst: Cyfraith Hywel, Meddygon Myddfai, Seren Foreu, Campeu Charlymaen, Purdan Padric), the pages carry the "uncorrected scan" note.
 - Eighth site check (26 Nov), still to do: People page (~900 KB) and its data file (~980 KB), picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
 
 Pages:
