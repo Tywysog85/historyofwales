@@ -1,9 +1,9 @@
 {
-    "id":  "listen-longreads-27nov",
-    "branch":  "claude/project-thread-6sl6nq",
-    "finished":  "2026-11-27T14:19:41",
+    "id":  "photos-lee-selby-27nov",
+    "branch":  "claude/project-thread-qens5o",
+    "finished":  "2026-11-27T19:54:45",
     "results":  {
-                    "listen":  "ok, pushed. 211 of 211 files recorded and uploaded"
+                    "photos":  "ok, pushed. failed 0"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
