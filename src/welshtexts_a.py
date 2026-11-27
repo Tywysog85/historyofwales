@@ -87,8 +87,8 @@ CITES = {
     "wt-mj-drudwas": src("Mary Jones, Drudwas", "Mary Jones, Drudwas", "The Death of Drudwas",
                          "Mary Jones’s library of old texts (maryjones.us), from Mostyn MS 146, early seventeenth century",
                          "Llyfrgell hen destunau Mary Jones (maryjones.us), o Lawysgrif Mostyn 146, dechrau’r ail ganrif ar bymtheg",
-                         "The tale and its two englynion, in the Welsh of the manuscript.",
-                         "Y chwedl a’i dau englyn, yng Nghymraeg y llawysgrif.",
+                         "The story and its two englynion, in the Welsh of the manuscript.",
+                         "Yr hanes a’i dau englyn, yng Nghymraeg y llawysgrif.",
                          "https://www.maryjones.us/ctexts/drudwas.html"),
 }
 
@@ -375,12 +375,12 @@ PAGES["drudwas"] = dict(pEn=[
     "|| People | Drudwas son of Tryffin, his sister Erdudfyl, Arthur, Llywarch Hen",
     "|| Creatures | the Adar Llwch Gwin, great birds like griffins",
     "Drudwas son of Tryffin rides through the old Welsh tradition. He is named among Arthur’s men in Culhwch and Olwen, his sister Erdudfyl is one of the gold-torqued ladies of Arthur’s court, and a later triad counts him among the three golden-tongued knights of the court, with Eliwlod and Gwalchmai: no king or lord ever refused to listen to them, and whatever they sought, they won.[[cite:g82-wcd-drudwas,g65-knights]]",
-    "## The tale",
+    "## The Story",
     "Drudwas had three great birds, the Adar Llwch Gwin, given him by his wife, and they would do whatever their master asked. A day and a field were set for Drudwas and Arthur to meet in single combat, and no one else was to come. Drudwas sent his birds ahead and told them to kill the first man to step onto the field. But his sister, who loved them both, held Arthur back on his way. At last Drudwas came onto the field himself, believing Arthur dead, and the birds swooped on him. High in the air they knew their master, and they came down to the ground with the most pitiful cry ever heard.[[cite:wt-mj-drudwas]]",
     "## The song of the birds",
-    "The tale says that the lament of the birds over Drudwas was remembered, and that from it Llywarch Hen took the theme of an englyn. Two englynion follow in the manuscript.[[cite:wt-mj-drudwas]]",
+    "The manuscript says that the lament of the birds over Drudwas was remembered, and that from it Llywarch Hen took the theme of an englyn. Two englynion follow in the manuscript.[[cite:wt-mj-drudwas]]",
     "!! drudwas-poem",
-    "## An old tale in a young book",
+    "## An Old Story in a Young Book",
     "The manuscript is of the early 1600s, and the antiquary Robert Vaughan knew the story in 1655, but the poets knew the birds before then: Lewys Glyn Cothi and Tudur Aled both name the Adar Llwch Gwin. The scholar Rachel Bromwich discussed the tale in her edition of the triads.[[cite:g82-wcd-drudwas]]",
 ], pCy=[
     "|| Ysgrifennwyd | ddechrau’r ail ganrif ar bymtheg, yn Llawysgrif Mostyn 146",
@@ -388,12 +388,12 @@ PAGES["drudwas"] = dict(pEn=[
     "|| Pobl | Drudwas fab Tryffin, ei chwaer Erdudfyl, Arthur, Llywarch Hen",
     "|| Creaduriaid | Adar Llwch Gwin, adar mawr tebyg i griffwniaid",
     "Mae Drudwas fab Tryffin yn marchogaeth drwy’r hen draddodiad Cymreig. Fe’i henwir ymhlith gwŷr Arthur yn Culhwch ac Olwen, mae ei chwaer Erdudfyl yn un o arglwyddesau eurdorchog llys Arthur, ac mae triawd diweddarach yn ei gyfrif ymhlith tri marchog eurdafodiog y llys, gydag Eliwlod a Gwalchmai: ni wrthododd unrhyw frenin nac arglwydd wrando arnynt, a beth bynnag a geisient, fe’i caent.[[cite:g82-wcd-drudwas,g65-knights]]",
-    "## Y chwedl",
+    "## Yr Hanes",
     "Roedd gan Drudwas dri aderyn mawr, Adar Llwch Gwin, a roddwyd iddo gan ei wraig, a gwnaent beth bynnag a archai eu meistr. Pennwyd diwrnod a maes i Drudwas ac Arthur gyfarfod mewn ymladd un-ac-un, ac nid oedd neb arall i ddod. Anfonodd Drudwas ei adar o’i flaen a dweud wrthynt am ladd y cyntaf a ddeuai i’r maes. Ond daliodd ei chwaer, a garai’r ddau, Arthur yn ôl ar ei ffordd. O’r diwedd daeth Drudwas ei hun i’r maes, gan dybio bod Arthur wedi marw, a disgynnodd yr adar arno. Yn uchel yn yr awyr adnabuont eu meistr, a daethant i lawr i’r ddaear gyda’r oernad dostaf a glywyd erioed.[[cite:wt-mj-drudwas]]",
     "## Cân yr adar",
-    "Dywed y chwedl i alarnad yr adar dros Drudwas gael ei chofio, ac i Lywarch Hen gymryd ohoni destun englyn. Mae dau englyn yn dilyn yn y llawysgrif.[[cite:wt-mj-drudwas]]",
+    "Dywed y llawysgrif i alarnad yr adar dros Drudwas gael ei chofio, ac i Lywarch Hen gymryd ohoni destun englyn. Mae dau englyn yn dilyn yn y llawysgrif.[[cite:wt-mj-drudwas]]",
     "!! drudwas-poem",
-    "## Hen chwedl mewn llyfr ifanc",
+    "## Hen Hanes mewn Llyfr Ifanc",
     "O ddechrau’r 1600au y mae’r llawysgrif, ac roedd yr hynafiaethydd Robert Vaughan yn gwybod y stori yn 1655, ond roedd y beirdd yn adnabod yr adar cyn hynny: mae Lewys Glyn Cothi a Thudur Aled ill dau’n enwi Adar Llwch Gwin. Trafododd yr ysgolhaig Rachel Bromwich y chwedl yn ei hargraffiad o’r trioedd.[[cite:g82-wcd-drudwas]]",
 ], people=["arthur", "llywarch-hen", "gwalchmai"], links=[("mabinogi-culhwch.html", "Culhwch and Olwen", "Culhwch ac Olwen"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")])
 

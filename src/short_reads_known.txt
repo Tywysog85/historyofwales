@@ -30,7 +30,6 @@ battles/crogen
 battles/crug-mawr
 battles/cymryd-dial-rhodri
 battles/degannwy
-battles/dettingen
 battles/dinmeir-and-st-davids-broken
 battles/dinweiler-and-carmarthen-won-back
 battles/dryslwyn
@@ -71,7 +70,6 @@ battles/mortimers-cross
 battles/mount-badon-mynydd-baddon
 battles/mynydd-carn
 battles/mynydd-hyddgen
-battles/namur
 battles/nevern-castle-taken
 battles/offas-raids
 battles/owain-lawgoch-on-guernsey
@@ -814,7 +812,6 @@ texts/demensuris
 texts/deus-duw
 texts/deus-ren
 texts/dinas-maon
-texts/drudwas
 texts/du-dy-farch
 texts/dunod
 texts/duw-yn-cymorth
