@@ -146,6 +146,9 @@ timeline (`timeline.html#era-<id>`) and people (`people.html?era=<id>`, read in 
 the age's most useful lists first (`AGE_LIST_FIRST`). Add a list to `AGE_LIST_ALL`; style is `.age-lists` in browse.css.
 The topic guides and each whole-list page get the same box from `page()` (`full_lists_box`, under the first `</header>`); people.html via `app_page`.
 
+### Daily check: Search Console's 24-hour pages, and when the PC is silent (27 Nov 2026)
+`tools/searchconsole_stats.py` also saves `pages_last_2_days` (the pages behind Search Console's "24 hours" view) beside `cy_searches` and `english_twins_in_google`. If the PC doesn't answer a pc_jobs request in 40 minutes, ask Ifan for screenshots of Performance → 24 hours → Top pages (tap > for each page of ten) and work from those; a Remote Control session sent to start the job can hang on a PC prompt, so stop it after 15 quiet minutes. Topic guides take ten-minute lines by extending `MORE_GSD[id]` in `src/ref_topics_gsd.py`, with the CITES in a five_ten file.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

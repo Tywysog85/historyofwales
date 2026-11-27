@@ -23,7 +23,6 @@ battles/crug-mawr
 battles/cymryd-dial-rhodri
 battles/degannwy
 battles/dinmeir-and-st-davids-broken
-battles/dinweiler-and-carmarthen-won-back
 battles/dryslwyn
 battles/dyfed-struck-and-st-davids-burned
 battles/dyrham
@@ -123,7 +122,6 @@ events/colleges-at-cardiff-and-bangor
 events/copper-at-parys-mountain
 events/copper-at-parys-mountain-1768
 events/copper-bolts-for-the-navy
-events/copper-from-the-great-orme
 events/copperopolis
 events/cranogwen-edits-y-frythones
 events/cyfarthfa
@@ -173,7 +171,6 @@ events/mon-is-saved-by-boudica
 events/morgan-hen
 events/myfanwy
 events/natural-selection
-events/nest-and-the-night-at-cenarth-bychan
 events/offas-dyke
 events/offerings-at-llyn-cerrig-bach
 events/one-king-for-all-wales
@@ -460,7 +457,6 @@ people/llwchaiarn
 people/llwyd-fab-cil-coed
 people/llywarch-hen
 people/llywelyn-ap-seisyll
-people/lynette-roberts
 people/mabon
 people/macsen-wledig
 people/madog-ap-maredudd
@@ -653,7 +649,6 @@ texts/cadau-gwallawg
 texts/cadwallon
 texts/calan-gaeaf
 texts/calchfynydd
-texts/caledfwlch
 texts/canu-dewi
 texts/canu-gwallawg
 texts/canu-llywelyn
@@ -946,7 +941,6 @@ texts/vita-brynach
 texts/vita-cadoci
 texts/vita-carannog
 texts/vita-cybi
-texts/vita-davidis
 texts/vita-gwenfrewi
 texts/vita-gwynllyw
 texts/vita-illtud
