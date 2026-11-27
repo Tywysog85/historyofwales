@@ -166,6 +166,12 @@ Sites in `src/castles_data.json` with only an English name get a hand-made `cy`:
 - Add a book with no page yet to `SHELF_EXTRA["<shelf>"]` at the end of `src/refs2.py`; an author note goes in `src/authors.py` (`shelf=`).
 - The Cymroglyphics box lists every shelf book sold in that store (`SHOP` in `src/cymroglyphics.py`; a value can be a full URL when the product number is unknown).
 
+### Sources for old books and old texts (27 Nov 2026)
+- Gwenogvryn Evans's Report on Manuscripts in the Welsh Language, vol. I (archive.org `repmanuscwelsh01greauoft`, full text) lists each Mostyn and Peniarth manuscript page by page: grep its djvu text for a name to find every copy of an old text.
+- Zeitschrift für celtische Philologie volumes are on archive.org as `zeitschrift_fuer_celtische_philologie_<year>_<vol>` (Quiggin's Computus 1912, vol. 8). Bede's De temporum ratione: `CompleteWorksOfVenerableBedeV06`.
+- A scanned PDF with no text layer (no tesseract here): `pdftoppm -r 150 -f N -l N -png` and read the page image (Dumville's Annales Cambriae 2002 from the ASNC site).
+- A text page with no companion introduction gets its own `textintro_*` file; check `grep 'INTRO\["<id>"\]' src/*.py` first.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
