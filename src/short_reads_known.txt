@@ -23,7 +23,6 @@ battles/crug-mawr
 battles/cymryd-dial-rhodri
 battles/degannwy
 battles/dinmeir-and-st-davids-broken
-battles/dinweiler-and-carmarthen-won-back
 battles/dryslwyn
 battles/dyfed-struck-and-st-davids-burned
 battles/dyrham
@@ -653,7 +652,6 @@ texts/cadau-gwallawg
 texts/cadwallon
 texts/calan-gaeaf
 texts/calchfynydd
-texts/caledfwlch
 texts/canu-dewi
 texts/canu-gwallawg
 texts/canu-llywelyn
@@ -946,7 +944,6 @@ texts/vita-brynach
 texts/vita-cadoci
 texts/vita-carannog
 texts/vita-cybi
-texts/vita-davidis
 texts/vita-gwenfrewi
 texts/vita-gwynllyw
 texts/vita-illtud
