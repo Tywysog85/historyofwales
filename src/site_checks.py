@@ -48,6 +48,11 @@ def stop(pages, today=None):
             head = html[:html.find("</h1>") + 600] if "</h1>" in html else html[:4000]
             if re.search(r"beside the English|wrth ochr y Saesneg", head):
                 bad.append(f"{name}: promises the English beside the Welsh, but no English is given")
+    t = pages.get("today.html")
+    if isinstance(t, str) and today:   # today's picture never calls another day "on this day" (twelfth site check, 27 Nov 2026)
+        m = re.search(r"On this day in Welsh history, (\d+) ([A-Z][a-z]+)", t)
+        if m and (int(m.group(1)), m.group(2)) != (today.day, today.strftime("%B")):
+            bad.append(f"today.html: says 'On this day' for {m.group(1)} {m.group(2)}, but today is {today.day} {today.strftime('%B')}")
     for f in JS:
         p = os.path.join(STATIC, f)
         if not os.path.exists(p):

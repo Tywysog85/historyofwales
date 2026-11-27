@@ -88,7 +88,7 @@ RULES = [   # (name, pattern, replacement); order matters
     ("Welsh is / was", re.compile(SUBJ_PREV + r"Welsh" + SUBJ_NEXT), "Cymraeg"),
     ("in the Welsh of", re.compile(r"\b([Ii]n|[Ii]nto|from) the (printed |original |old |medieval |Middle |Old )?Welsh(?= of (?:the )?[A-Z])(?! of (?:the )?(?:North|South|West|East|Marches|March|Borders?|Valleys?|Hills?|Uplands?|Lowlands?|Gwent|Gwynedd|Powys|Dyfed|Deheubarth|Morgannwg|Glamorgan|Ceredigion|Brycheiniog|Wales|Patagonia|America|London|Liverpool|Pennsylvania)\b)"), lambda m: m.group(1) + " the " + (m.group(2) or "") + "Cymraeg"),
     # the people
-    ("the Welsh (people)", re.compile(r"\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
+    ("the Welsh (people)", re.compile(r"(?<!edited )(?<!translated )(?<!printed )(?<!read )(?<!copied )\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
     ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),
     ("Welshman", re.compile(r"\b(?<!The )(?<!’)Welshman\b"), "Cymro"),
     ("Welshwoman", re.compile(r"\b(?<!The )Welshwoman\b"), "Cymraes"),
