@@ -1,11 +1,11 @@
 {
  "branch": "weekly-only",
- "wait_for_5min": true,
+ "wait_for_5min": false,
  "en": "azure:en-GB-AdaMultilingualNeural+cy2",
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 15,
+ "max_pounds": 35,
  "sample": null,
  "pages": [
   "event-*",
