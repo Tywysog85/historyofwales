@@ -113,6 +113,7 @@ A brief, plan or to-do list whose work is done (or copied into `notes/master-lis
 
 ### Listen audio recorded on the PC (27 Nov 2026)
 - PC jobs `listencheck` (free: voice key, ffmpeg, Cloudflare sign-in, next run's cost) and `listen` (records 8 at once within `max_pounds`, copies to `_work\audio`, uploads to Pages `historyofwales-audio`, then commits `src/listen.json`). Ask with `tools/pc_jobs.json` as usual.
+- Weekly from 30 Nov (Ifan): only pages with `min_words` 2,200+ and a `!! ` picture line (`ready()` in make_listen.py), up to `max_pounds` 20; long reads always first.
 - `listen` refuses while `wait_for_5min` is true in `tools/listen_request.json`: set it false only when Ifan says start. Key: Windows user env `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`. Script copy before the change: `_work\jobs\pc-fetch-before-27nov.ps1`.
 
 ### Audio and pictures without GitHub (26 Nov 2026)
