@@ -460,7 +460,6 @@ people/llwchaiarn
 people/llwyd-fab-cil-coed
 people/llywarch-hen
 people/llywelyn-ap-seisyll
-people/lynette-roberts
 people/mabon
 people/macsen-wledig
 people/madog-ap-maredudd
