@@ -11,7 +11,7 @@ PC job `stats`, see notes/goatcounter.md).
 
 Standard library only, so it runs with any Python 3 on Windows or Linux.
 """
-import argparse, datetime as dt, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, http.client, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 BASE = "https://historyofwales.goatcounter.com/api/v0"
 
@@ -31,6 +31,12 @@ def get(path, token, **params):
                 continue
             body = e.read().decode("utf-8", "replace")[:300]
             sys.exit(f"GoatCounter said {e.code} for {path}: {body}")
+        except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError) as e:
+            # GoatCounter sometimes drops the connection (27 Nov 2026: RemoteDisconnected): wait and try again
+            if attempt < 4:
+                time.sleep(5 + attempt * 5)
+                continue
+            sys.exit(f"GoatCounter could not be reached for {path}: {e}")
         finally:
             time.sleep(0.3)
 
