@@ -6,7 +6,9 @@ stop():  problems that must never go live (build.py stops):
   - scripted scrolling that ignores the reduced-motion setting (behavior: "smooth" written straight in);
   - the weekly quiz's opening card with a fixed number of anniversary questions;
   - the offline helper (sw.js) storing copies without event.waitUntil;
-  - a share or copy whose failure is swallowed with no message.
+  - a share or copy whose failure is swallowed with no message;
+  - a library part that promises the English beside the Welsh but has no English column (twelfth check, 27 Nov 2026);
+  - a library book or part missing from search.json (search_missing(), twelfth check).
 warn():  worth a look, printed only: pages whose recording has a different number of sections from the page.
 """
 import datetime, json, os, re, subprocess
@@ -42,6 +44,10 @@ def stop(pages, today=None):
         if isinstance(html, str) and name.startswith("cy/") and name.endswith(".html"):
             for m in SHARE_CY.finditer(html):
                 bad.append(f"{name}: Welsh share text points at an English page ({m.group(0)[:80]})")
+        if isinstance(html, str) and name.startswith("library-") and 'class="lib-col cym"' in html and 'class="lib-col eng"' not in html:
+            head = html[:html.find("</h1>") + 600] if "</h1>" in html else html[:4000]
+            if re.search(r"beside the English|wrth ochr y Saesneg", head):
+                bad.append(f"{name}: promises the English beside the Welsh, but no English is given")
     for f in JS:
         p = os.path.join(STATIC, f)
         if not os.path.exists(p):
@@ -77,3 +83,9 @@ def warn(pages):
         if marks and heads != marks:
             out.append(f"{name} ({heads} sections, {marks} in the recording)")
     return out
+
+
+def search_missing(pages, urls):
+    """Library books and parts with no entry in search.json (twelfth site check, 27 Nov 2026: none of the twelve new
+    Myvyrian parts could be found)."""
+    return [f"{n}: not in search.json" for n in pages if n.startswith("library-") and n.endswith(".html") and n not in urls]

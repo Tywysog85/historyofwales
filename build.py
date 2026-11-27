@@ -6065,6 +6065,7 @@ def search_index():
     items.append(dict(k="page", t="Welsh world firsts", c="Cymru oedd y cyntaf", u="firsts.html", y=["Firsts", "Y cyntaf"], b=["The equals sign, π, the fuel cell, the microphone, packet switching, mail order and more: everything Wales and the Welsh did first. " + ", ".join(PERSON[k][3] for k in P2.FIRSTS if k in PERSON), "Yr hafalnod, π, y gell danwydd, y meicroffon, newid pecynnau, archebu drwy’r post a rhagor: popeth a wnaeth Cymru a’r Cymry gyntaf."], e="industrial"))
     items += RP.search_items()  # the reference pages (src/refpages.py)
     items += TOWNP.search_items()  # the town pages (src/townpages.py)
+    items += LIB.search_items()  # every library book and part (twelfth site check, 27 Nov 2026: the new parts were missing)
     items.append(dict(k="page", t="Finding your Welsh family", c="Dod o hyd i’ch teulu Cymreig", u="family-history.html", y=["Family history", "Hanes teulu"],
                       b=["Welsh surnames, ap and ferch, and how to trace your Welsh ancestors: census, parish and chapel registers, wills, tithe maps, newspapers", "Cyfenwau Cymreig, ap a ferch, a sut i olrhain eich hynafiaid: cyfrifiad, cofrestri plwyf a chapel, ewyllysiau, mapiau’r degwm, papurau newydd"], e="revival"))
     items.append(dict(k="page", t="For teachers", c="I athrawon", u="teachers.html", y=["", ""], b=["Lesson ideas and printable quizzes", "Syniadau gwersi a chwisiau i’w hargraffu"], e="industrial"))
@@ -6879,7 +6880,7 @@ def main():
     if CYR.report():
         print(CYR.report())
     import site_checks as SCHK   # small checks from the outside site checks (src/site_checks.py, 27 Nov 2026)
-    _sc_bad = SCHK.stop(pages, _wales_today())
+    _sc_bad = SCHK.stop(pages, _wales_today()) + SCHK.search_missing(pages, {x["u"] for x in search_index()})
     if _sc_bad:
         sys.exit(f"Site checks failed on {len(_sc_bad)} point(s) (src/site_checks.py): " + "; ".join(_sc_bad[:10]))
     _sc_warn = SCHK.warn(pages)
