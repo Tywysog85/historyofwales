@@ -231,7 +231,7 @@ RECONS = [
                ("Iolo Goch, his poem to Sycharth, in English", "https://www.owain-glyndwr.wales/pdf_files/IoloGochPoemSycharth.pdf"),
                ("Museum Wales, the Great Seal of Owain Glyndŵr", "https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/")]),
     dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=66, group="court",
-         story=("court-glyndyfrdwy-tour.html", "Glyndyfrdwy: the walk-through tour", "Glyndyfrdwy: y daith gerdded"),
+         story=("person-owain-glyndwr.html", "Owain Glyndŵr: the full story", "Owain Glyndŵr: yr hanes yn llawn"),
          title=("Glyndyfrdwy in about 1400", "Glyndyfrdwy tua 1400"),
          card=("Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales, with his moated manor beyond the lane.",
                "Safwch yn nyffryn Dyfrdwy ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru, gyda’i faenor yn ei ffos y tu hwnt i’r lôn."),

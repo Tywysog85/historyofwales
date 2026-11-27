@@ -961,7 +961,10 @@ BY_ID = {c["id"]: c for c in COURTS}
 TOUR_IDS = ("dinefwr",)
 PAGE_OF = {"dinefwr": "court-dinefwr-tour.html", "sycharth": "court-sycharth-tour.html",  # Ifan's Sycharth model took /en/3d/sycharth too (25 Nov)
            "glyndyfrdwy": "court-glyndyfrdwy-tour.html"}  # and his Glyndyfrdwy model /en/3d/glyndyfrdwy (27 Nov 2026)
-LIVE = COURTS
+# When one of Ifan's own models replaces a tour, the old tour comes off the site (Ifan, 27 Nov 2026); its data stays here,
+# and its old addresses forward to his model (src/static/_redirects).
+RETIRED = ("dinefwr", "sycharth", "glyndyfrdwy")
+LIVE = [c for c in COURTS if c["id"] not in RETIRED]
 
 
 def pname(cid):

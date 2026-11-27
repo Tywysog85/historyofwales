@@ -299,13 +299,10 @@ PAGE = {
     "llys-rhosyr.html": "g:anci-llys-rhosyr",
     "courts.html": "g:anci-llys-rhosyr",  # every court in 3D on one page
     "court-sycharth.html": "g:place-sycharth",  # the courts in 3D (src/courts.py); Ifan's own Sycharth model since 25 Nov 2026
-    "court-sycharth-tour.html": "g:place-sycharth",  # the older Sycharth walk-through tour
     "court-aber.html": "g:person-siwan",
     "court-dolwyddelan.html": "g:cast-dolwyddelan",
     "court-dinefwr.html": "g:place-dinefwr",
-    "court-dinefwr-tour.html": "g:place-dinefwr",  # the older Dinefwr tour, kept beside Ifan's own model
     "court-aberffraw.html": "g:place-aberffraw",
-    "court-glyndyfrdwy-tour.html": "g:person-owain-glyndwr",  # the older Glyndyfrdwy walk-through tour, kept beside Ifan's own model
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",  # Ifan's own Glyndyfrdwy model (27 Nov 2026)
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
     "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
