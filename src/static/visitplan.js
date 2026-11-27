@@ -118,6 +118,19 @@
   }
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
   function directions(s) { return "https://www.google.com/maps/dir/?api=1&destination=" + s.lat + "," + s.lon; }
+  /* more than three stops: a morning and an afternoon link that meet at the same stop, as on the ready-made days
+     (Google takes only three waypoints in phone browsers; site check, 27 Nov 2026) */
+  function leg(a, b, js) {
+    var f = function (p) { return p[0].toFixed(5) + "," + p[1].toFixed(5); };
+    var w = js.slice(0, 3).map(function (j) { return f([S[j].lat, S[j].lon]); }).join("%7C");
+    return "https://www.google.com/maps/dir/?api=1&origin=" + f(a) + "&destination=" + f(b) + "&travelmode=driving" + (w ? "&waypoints=" + w : "");
+  }
+  function mapLinks(start, route) {
+    if (route.length <= 3) return '<a class="btn solid" href="' + esc(gmaps(start, route)) + '" target="_blank" rel="noopener">' + T("Open the route in Google Maps", "Agor y daith yn Google Maps") + ' ↗</a>';
+    var k = Math.floor((route.length - 1) / 2), m = S[route[k]], mp = [m.lat, m.lon];
+    return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("Morning route in Google Maps", "Taith y bore yn Google Maps") + ' ↗</a>' +
+      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Afternoon route, from " + m.en, "Taith y prynhawn, o " + m.cy)) + ' ↗</a>';
+  }
   function gmaps(start, route) {
     var o = start[0].toFixed(5) + "," + start[1].toFixed(5);
     var w = route.slice(0, 9).map(function (j) { return S[j].lat.toFixed(5) + "," + S[j].lon.toFixed(5); }).join("%7C");
@@ -220,9 +233,10 @@
       prev = p;
     });
     var d = drive(prev, start), m = miles(roadKm(prev, start));
+    if (roadKm(prev, start) < 0.3) { d = 0; m = 0; }   /* the last stop is the start itself: no drive back (keep in step with visitplan.py) */
     t += d; road += d; mi += m;
-    lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
-    lis.push('<li class="vp-mark"><time>' + hm(t) + "</time><span>" + esc(T("Back at " + startName[0], "Yn ôl i’r man cychwyn, " + startName[1])) + "</span></li>");
+    if (d) lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
+    lis.push('<li class="vp-mark"><time>' + hm(t) + "</time><span>" + esc(d ? T("Back at " + startName[0], "Yn ôl i’r man cychwyn, " + startName[1]) : T("Finish in " + startName[0], "Gorffen yn " + startName[1])) + "</span></li>");
     var n = route.length;
     var sum = '<p class="vp-sum"><b>' + T(n + " stops", n + " arhosfan") + "</b><span>" + T(dur(road) + " on the road, about " + mi + " miles", dur(road) + " ar y ffordd, tua " + mi + " milltir") +
       "</span><span>" + T("Leave at " + hm(t0) + ", back by about " + hm(t), "Gadael am " + hm(t0) + ", yn ôl erbyn tua " + hm(t)) + "</span></p>";
@@ -234,7 +248,7 @@
       '<form class="vp-add" id="vp-add"><label class="sr-only" for="vp-addq">' + T("Add a place", "Ychwanegu lle") + '</label><input id="vp-addq" list="vp-addl" placeholder="' +
       T("Add a place to the day…", "Ychwanegu lle at y diwrnod…") + '"><datalist id="vp-addl">' + addOpts + '</datalist><button class="btn" type="submit">' + T("Add", "Ychwanegu") + "</button></form>" +
       "</div></div></div>" +
-      '<p class="vp-acts"><a class="btn solid" href="' + esc(gmaps(start, route)) + '" target="_blank" rel="noopener">' + T("Open the route in Google Maps", "Agor y daith yn Google Maps") + ' ↗</a>' +
+      '<p class="vp-acts">' + mapLinks(start, route) +
       '<button type="button" class="btn" id="vp-print">' + T("Print this day", "Argraffu’r diwrnod") + "</button>" +
       '<button type="button" class="btn" id="vp-copy">' + T("Copy the link to this day", "Copïo’r ddolen i’r diwrnod") + "</button></p>";
   }

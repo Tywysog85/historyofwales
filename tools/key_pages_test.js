@@ -60,7 +60,11 @@ function sample(all) {   // a few of each kind: the first part of the address (e
     await go((lang === 'en' ? 'en/places/' : 'cy/lleoedd/') + '#kingdoms');
     if (!(await p.evaluate(() => [...document.querySelectorAll('button[aria-pressed="true"]')].some(x => /Kingdoms|Teyrnasoedd/.test(x.textContent))))) bad.push(lang + ': the map does not open on Kingdoms');
   }
-  const list = ALL ? pages() : sample(pages()).concat(extra);
+  // pages that once ran off a phone: always checked (long source names, the longest place name, wide pictures)
+  const ALWAYS = ['cy/pobl/hugh-owen-thomas.html', 'en/people/ernest-jones.html', 'cy/pobl/jimmy-wilde.html', 'en/people/mary-dillwyn.html',
+    'en/towns/llanfairpwllgwyngyll.html', 'cy/trefi/llanfairpwllgwyngyll.html', 'en/places/llanfairpwll.html', 'en/events/the-welsh-not.html',
+    'en/events/cwmbran.html', 'cy/brwydrau/slaughter-in-gwent.html'].filter(u => fs.existsSync(path.join(SITE, u)));
+  const list = ALL ? pages() : [...new Set(sample(pages()).concat(ALWAYS, extra))];
   let n = 0;
   for (const u of list) {
     await p.goto(BASE + u, { waitUntil: 'domcontentloaded' }).catch(() => {});

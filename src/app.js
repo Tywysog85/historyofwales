@@ -1201,7 +1201,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     } else {
       var p = PEOPLE[q.p];
       head = T("Who is this?", "Pwy yw hwn?");
-      ctx = esc(p[2]) + " · " + esc(T(p[7], p[8]));
+      ctx = esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + " · " + esc(T(p[7], p[8]));   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
     box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +

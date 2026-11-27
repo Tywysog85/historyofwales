@@ -1355,10 +1355,11 @@ def render(doc, cy=False):
 
 CSS = """
 .cite-w { position: relative; display: inline; white-space: nowrap }
+@media (max-width: 600px) { .cite-w { white-space: normal } }  /* a long source name wraps on phones (27 Nov 2026) */
 .cite { display: inline-block; margin-left: .3em; padding: .05em .5em .1em; border: 1px solid var(--line); border-radius: 999px;
   font-family: var(--f-mono); font-size: .62rem; font-weight: 500; line-height: 1.5; letter-spacing: .02em; vertical-align: .2em;
   color: var(--muted); background: rgba(255,255,255,.03); text-decoration: none; white-space: nowrap; cursor: pointer; -webkit-appearance: none; appearance: none; font-style: normal; text-transform: none;
-  display: inline-flex; align-items: center; min-height: 24px; min-width: 24px; box-sizing: border-box }  /* 24 px, the smallest tap target (site check, 27 Nov 2026) */
+  display: inline-flex; align-items: center; min-height: 24px; min-width: 24px; box-sizing: border-box; white-space: normal; max-width: 100%; text-align: left }  /* 24 px, the smallest tap target (site check, 27 Nov 2026) */
 .cite::before { content: "§"; margin-right: .3em; color: var(--dragon) }
 .cite:hover, .cite[aria-expanded="true"] { color: var(--ink); border-color: var(--dragon) }
 .cite:focus-visible { outline: 2px solid var(--dragon); outline-offset: 2px }

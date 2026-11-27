@@ -79,7 +79,7 @@ def mend_m(p, log):
     return IVI.sub(one, p)
 
 
-SIX_FILES = {"myvyrian-archaiology.json", "red-book-histories.json"}   # the books whose scans read w as 6
+SIX_FILES = {"myvyrian-archaiology.json", "red-book-histories.json", "cyfraith-hywel.json", "anwyl-prolegomena.json", "iolo-manuscripts.json", "iolo-poems-1794.json", "british-kymry.json"}   # the books whose scans read w as 6
 CUR = [""]
 
 

@@ -304,3 +304,7 @@ a.chip { text-decoration: none; color: inherit }
 .ins-num { font-size: .75rem; font-weight: 400; opacity: .7; white-space: nowrap }
 .ins-read { font-family: Georgia, "Times New Roman", serif; letter-spacing: .04em; overflow-wrap: anywhere; margin: .2rem 0 }
 .ins-meta, .ins-now { margin: .15rem 0; opacity: .85 }
+/* one very long word (Llanfairpwllgwyngyll…) breaks instead of running off a phone (27 Nov 2026) */
+h1, h2, h3, p, li, dd, figcaption, .lede { overflow-wrap: anywhere }
+.first-row > * { min-width: 0 }
+.cite { overflow-wrap: anywhere }
