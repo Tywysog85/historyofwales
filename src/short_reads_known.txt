@@ -812,7 +812,6 @@ texts/demensuris
 texts/deus-duw
 texts/deus-ren
 texts/dinas-maon
-texts/drudwas
 texts/du-dy-farch
 texts/dunod
 texts/duw-yn-cymorth
