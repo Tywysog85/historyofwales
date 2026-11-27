@@ -107,7 +107,7 @@
       var s = 0;
       for (var i = 0; i < groups.length; i++) { var g = score(x, groups[i]); if (g < 0) return null; s += g; }
       return [s + titleBonus(x, phrases) - rank[x.k] * 0.1, x];
-    }).filter(Boolean).sort(function (a, b) { return b[0] - a[0]; }).slice(0, 40).map(function (r) { return r[1]; });
+    }).filter(Boolean).sort(function (a, b) { return b[0] - a[0]; }).map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
@@ -161,17 +161,27 @@
       "Mae’r chwilio’n cynnwys pob person, lle, castell, tref, brwydr, digwyddiad, sant a gair ar y wefan. Mae camsillafu, hen sillafiadau fel ‘Llewellyn’ neu ‘Caernarvon’ a threigladau fel ‘Nghymru’ i gyd yn gweithio.") + "</li>";
     return out;
   }
-  function render() {
+  /* 40 results at a time, with a "Show more" button for the rest (site check 27 Nov 2026) */
+  var SHOW = 40, lastQ = "";
+  function render(keep) {
     var q = box.querySelector("input").value, list = box.querySelector(".sx-list");
+    if (!keep || q !== lastQ) SHOW = 40;
+    lastQ = q;
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); return; }
     if (!data) { list.innerHTML = '<li class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</li>"; return; }  // typed before the index arrived: load() renders again
-    var r = search(q);
+    var all = search(q), r = all.slice(0, SHOW), left = all.length - r.length;
     list.innerHTML = (fixed && r.length ? '<li class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></li>" : "") + (r.length ? r.map(function (x, i) {
       return '<li><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + (x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1])) + (x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
-    }).join("") : '<li class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</li>");
-    if (r.length) active(0);
-    say(r.length ? T(r.length === 1 ? "1 result" : r.length + (r.length === 40 ? "+" : "") + " results", r.length === 1 ? "1 canlyniad" : r.length + (r.length === 40 ? "+" : "") + " canlyniad") : T("Nothing found", "Dim byd wedi’i ganfod"));
+    }).join("") : '<li class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</li>") +
+      (left > 0 ? '<li class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></li>" : "");
+    var mb = list.querySelector(".sx-more");
+    if (mb) mb.onclick = function () {
+      var at = SHOW; SHOW += 40; render(true);
+      var nx = box.querySelector("#sx-o" + at); if (nx) { active(at); nx.focus(); }
+    };
+    if (r.length && !keep) active(0);
+    say(all.length ? T(all.length === 1 ? "1 result" : all.length + " results" + (left > 0 ? ", showing " + r.length : ""), all.length === 1 ? "1 canlyniad" : all.length + " canlyniad" + (left > 0 ? ", yn dangos " + r.length : "")) : T("Nothing found", "Dim byd wedi’i ganfod"));
   }
   /* For screen readers: the input points at the highlighted result, and the number of results is read out. */
   function active(i) {
@@ -194,7 +204,7 @@
         '<ul class="sx-list" id="sx-list" role="listbox"></ul><p class="sx-sr" role="status" aria-live="polite"></p></div>';
       document.body.appendChild(box);
       var inp = box.querySelector("input");
-      inp.addEventListener("input", render);
+      inp.addEventListener("input", function () { render(); });
       inp.addEventListener("keydown", function (ev) {
         var links = [].slice.call(box.querySelectorAll(".sx-list a[role=option]")), i = links.findIndex(function (a) { return a.getAttribute("aria-selected") === "true"; });
         if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); if (!links.length) return; i = (i + (ev.key === "ArrowDown" ? 1 : -1) + links.length) % links.length; active(i); links[i].scrollIntoView({ block: "nearest" }); }
@@ -230,7 +240,7 @@
     box.hidden = false; document.body.style.overflow = "hidden"; inp.focus(); inp.select();
     /* a failed load says what went wrong and offers to try again (site check, 26 Nov 2026): offline only when the browser is offline */
     (function tryLoad() {
-      load().then(render, function () {
+      load().then(function () { render(); }, function () {
         var off = navigator.onLine === false, li = box.querySelector(".sx-list");
         li.innerHTML = '<li class="sx-empty">' + (off ? T("You seem to be offline, so search can’t load.", "Mae’n ymddangos eich bod all-lein, felly nid yw’r chwilio’n gallu llwytho.")
           : T("Search couldn’t load just now.", "Nid oedd y chwilio’n gallu llwytho ar hyn o bryd.")) + ' <button type="button" class="btn sx-retry">' + T("Try again", "Rhoi cynnig arall arni") + "</button></li>";

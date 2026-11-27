@@ -283,7 +283,7 @@ CSS = """
 .share-row .ls-top svg { fill: currentColor }
 .ls-top .i-pause, .ls-top.playing .i-play { display: none }
 .ls-top.playing .i-pause { display: inline }
-.listen.err .ls-txt small::after { content: " · " attr(data-err) }
+.listen .ls-errmsg { margin: .4rem 0 0; font-size: .9rem; color: var(--ink) }
 /* a small bar at the foot of the screen while the sound plays and the box is out of sight */
 .ls-mini { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 25; width: min(34rem, calc(100vw - 32px)); display: flex; align-items: center; gap: .6rem; padding: .4rem .5rem .4rem .4rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(21,26,37,.95); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: var(--ink); font-size: .86rem; animation: fade .3s both }
 .ls-mini[hidden] { display: none }

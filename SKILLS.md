@@ -106,6 +106,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Dates on the PC, and the site checks file (27 Nov 2026)
+- Windows Python has no time zone data: never call `ZoneInfo("Europe/London")` directly. Use `daily.wales_today()` (src/daily.py has its own UK summer-time rule). It stopped every publish on 27 Nov until fixed.
+- If fixes "aren't live", read the PC's `_work\publish\publish.log` first: a failed build means nothing uploads.
+- `src/site_checks.py`: build stops on a changed past daily puzzle, Welsh share links to English pages, `behavior: "smooth"` without the reduced-motion check, swallowed share/copy failures, sw.js copies without `waitUntil`; prints recordings whose sections differ from the page.
+- Weekly quiz keeps an unfinished go in `hc-weekly.cur` (resume offer); picture questions get a text clue (`alt`) made in build.py `_pic_clue`.
+
 ### English beside an old Latin text (26 Nov 2026)
 Giles's Latin (giles-documents.json) got his 1848 English (Six Old English Chronicles, archive.org sixoldenglishchr00gileuoft): parse the djvu text into paragraphs (drop running heads and all-capital lines, cut each page at its first footnote line, join paragraphs split across pages), split at the same § numbers as the Latin parts, and add `english` plus `labEn`/`labCy` to each chapter; the chapter page then shows two columns with the phone switch. Keep the book's `latinOnly` flag.
 

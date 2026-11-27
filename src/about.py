@@ -332,6 +332,12 @@ def accessibility_page():
              "<b>Bysellfwrdd.</b> Mae pob tudalen yn dechrau gyda dolen “Neidio i’r cynnwys”, gellir cyrraedd pob dolen a "
              "botwm â’r fysell Tab ac mae amlinell glir o’u cwmpas pan fo ffocws arnynt, ac mae’r Ddewislen yn cadw’r "
              "ffocws ynddi tra bo ar agor."),
+            ("<b>Less movement.</b> If your device is set to reduce motion, the buttons that move you "
+             "down the page (in the quizzes, the audio player, the castles map and the "
+             "pictures) jump straight there instead of scrolling smoothly.",
+             "<b>Llai o symud.</b> Os yw’ch dyfais wedi’i gosod i leihau symud, mae’r botymau "
+             "sy’n eich symud i lawr y dudalen (yn y cwisiau, y chwaraewr sain, map y cestyll "
+             "a’r lluniau) yn neidio’n syth yno yn lle sgrolio’n llyfn."),
             ("<b>Screen readers.</b> Pages have one main heading and headings in order, pictures that carry meaning have "
              "a written description, and English and Welsh words are marked with their language so they are read aloud "
              "in the right voice.",

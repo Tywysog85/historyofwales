@@ -78,7 +78,7 @@
         var p = audio.play(); if (p && p.catch) p.catch(function () {});
         return;
       }
-      if (navigator.onLine === false) { box.classList.add("err"); box.querySelector(".ls-txt small").setAttribute("data-err", T("you seem to be offline, so the sound could not be loaded", "mae’n ymddangos eich bod all-lein, felly methwyd llwytho’r sain")); return; }
+      if (navigator.onLine === false) return failed(T("You seem to be offline, so the sound could not be loaded.", "Mae’n ymddangos eich bod all-lein, felly methwyd llwytho’r sain."));
       failed();
     });
     more.hidden = false;
@@ -183,14 +183,23 @@
   function still() { return !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); }
   /* the sound would not play after a second try: say so in the box, with a button to try again (site check, 26 Nov 2026),
      rather than take the player away with no word */
-  function failed() {
+  /* the message is real text in a status box (read out by screen readers), with a Try again button that goes back to
+     the same place in the recording (site check 27 Nov 2026) */
+  function failed(why) {
+    var at = (audio && audio.currentTime) || saved || 0;
     try { audio.pause(); } catch (e) {}
     box.classList.add("err");
-    var sm = box.querySelector(".ls-txt small");
-    if (sm) sm.setAttribute("data-err", T("the recording couldn’t be played just now", "nid oedd modd chwarae’r recordiad ar hyn o bryd"));
+    var msg = box.querySelector(".ls-errmsg");
+    if (!msg) { msg = d.createElement("p"); msg.className = "ls-errmsg"; msg.setAttribute("role", "status"); box.appendChild(msg); }
+    msg.textContent = why || T("The recording couldn’t be played just now. Try again in a moment.", "Nid oedd modd chwarae’r recordiad ar hyn o bryd. Rhowch gynnig arall arni mewn munud.");
     if (!box.querySelector(".ls-retry")) {
       var b = d.createElement("button"); b.type = "button"; b.className = "btn ls-retry"; b.textContent = T("Try again", "Rhoi cynnig arall arni");
-      b.addEventListener("click", function () { box.classList.remove("err"); b.remove(); audio.src = box.dataset.src + (box.dataset.src.indexOf("?") < 0 ? "?" : "&") + "r=" + Date.now(); var p = audio.play(); if (p && p.catch) p.catch(function () {}); });
+      b.addEventListener("click", function () {
+        box.classList.remove("err"); b.remove(); if (msg.parentNode) msg.remove();
+        audio.src = box.dataset.src + (box.dataset.src.indexOf("?") < 0 ? "?" : "&") + "r=" + Date.now();
+        audio.addEventListener("loadedmetadata", function () { try { audio.currentTime = at; } catch (e) {} }, { once: true });
+        var p = audio.play(); if (p && p.catch) p.catch(function () {});
+      });
       box.appendChild(b);
     }
   }

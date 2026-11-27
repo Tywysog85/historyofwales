@@ -170,7 +170,7 @@ var x=+d.getAttribute("data-x"),y=+d.getAttribute("data-y");pin.setAttribute("tr
 label.textContent=c.querySelector("h2").textContent;var a=x<90?"start":x>510?"end":"middle";label.setAttribute("text-anchor",a);
 d.parentNode.appendChild(d);
 try{history.replaceState(null,"","#n-"+n)}catch(err){}
-if(scroll){var r=c.getBoundingClientRect();if(r.top>innerHeight-80||r.bottom<0)c.scrollIntoView({behavior:"smooth",block:"start"})}}
+if(scroll){var r=c.getBoundingClientRect();if(r.top>innerHeight-80||r.bottom<0)c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})}}
 function pick(k){el=k;var on=0;chips.forEach(function(b){var s=b.getAttribute("data-el")===k;b.classList.toggle("on",s);b.setAttribute("aria-pressed",s?"true":"false")});
 dots.forEach(function(d){var hit=!k||(" "+d.getAttribute("data-t")+" ").indexOf(" "+k+" ")>=0;d.classList.toggle("off",!hit);if(hit)on++});
 if(cur&&cur.classList.contains("off")){cur.classList.remove("sel");pin.classList.remove("on");cur=null}

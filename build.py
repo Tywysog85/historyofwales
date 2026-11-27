@@ -3742,6 +3742,18 @@ def quiz_weeks():
     return _WQ["w"]
 
 
+def _pic_clue(q):
+    """A fair text clue for a "Which place is this?" question: the place's own description when it doesn't name the place,
+    otherwise just what kind of place it is."""
+    en, cy = q["o"][q["a"]]
+    x = q.get("x") or ["", ""]
+    if x[0] and not WQ._leaks(en, *x) and not WQ._leaks(cy, *x):
+        return [f"A photograph of the place to name. Clue: {x[0]}", f"Llun o’r lle i’w enwi. Cliw: {x[1]}"]
+    kind = WQ._kind(en)
+    return [f"A photograph of the place to name: a {kind.lower()} in Wales." if kind else "A photograph of the place to name, somewhere in Wales.",
+            "Llun o’r lle i’w enwi, rhywle yng Nghymru."]
+
+
 def quiz_week_files(pages):
     """quiz/<Monday>.json for every week up to next week, and quiz/index.json listing them. Links to pages that no longer
     exist are dropped here (the weeks themselves stay as they were written)."""
@@ -3755,6 +3767,8 @@ def quiz_week_files(pages):
         for q in w["qs"]:
             if q.get("l") and q["l"].split("#")[0] not in pages:
                 del q["l"]
+            if q.get("k") == "pic" and q.get("ph"):
+                q["alt"] = _pic_clue(q)   # a text clue, so the picture question can be answered without seeing it (site check 27 Nov 2026)
         out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k), ensure_ascii=False, separators=(",", ":"))
         idx.append([k, w["n"]])
     out["quiz/index.json"] = json.dumps(dict(weeks=idx, lb=LEADERBOARD), separators=(",", ":"))
@@ -6610,7 +6624,7 @@ NOT_FOUND_JS = r"""(function () {
         '</ul><p style="margin:1rem 0 2.2rem"><button type="button" class="btn" id="nf-more">' + T("See every result for these words", "Gweld pob canlyniad ar gyfer y geiriau hyn") + '</button></p>';
       box.hidden = false;
       var jump = document.getElementById("nf-jump");
-      if (jump) { jump.hidden = false; jump.querySelector("button").addEventListener("click", function () { box.scrollIntoView({ behavior: "smooth", block: "start" }); var a = box.querySelector(".nf-list a"); if (a) a.focus({ preventScroll: true }); }); }
+      if (jump) { jump.hidden = false; jump.querySelector("button").addEventListener("click", function () { box.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); var a = box.querySelector(".nf-list a"); if (a) a.focus({ preventScroll: true }); }); }
       document.getElementById("nf-more").addEventListener("click", function () { S.open(q); });
     }, function () {});
   }
@@ -6864,6 +6878,13 @@ def main():
         sys.exit(f"Cymraeg / Cymry wording broken on {len(_cyr_bad)} place(s), fix src/cymraeg_rule.py or the text: " + "; ".join(f"{p}: …{t}…" for p, t in _cyr_bad[:10]))
     if CYR.report():
         print(CYR.report())
+    import site_checks as SCHK   # small checks from the outside site checks (src/site_checks.py, 27 Nov 2026)
+    _sc_bad = SCHK.stop(pages, _wales_today())
+    if _sc_bad:
+        sys.exit(f"Site checks failed on {len(_sc_bad)} point(s) (src/site_checks.py): " + "; ".join(_sc_bad[:10]))
+    _sc_warn = SCHK.warn(pages)
+    if _sc_warn:
+        print(f"Recordings with a different number of sections from their page ({len(_sc_warn)}; the player plays them whole, re-record only when Ifan says): " + ", ".join(_sc_warn[:8]) + (" …" if len(_sc_warn) > 8 else ""))
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
     pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg

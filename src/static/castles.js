@@ -250,7 +250,7 @@
     else redraw();
     if (matchMedia("(max-width: 899px)").matches && fly !== "nos") {
       var bx = card.getBoundingClientRect();
-      if (bx.top > innerHeight - 80) card.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (bx.top > innerHeight - 80) card.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     }
   }
 
