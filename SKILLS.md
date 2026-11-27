@@ -144,6 +144,7 @@ A brief, plan or to-do list whose work is done (or copied into `notes/master-lis
 `age_lists()` in build.py (above `era_page`) puts a "Full Lists" card grid at the top of every age page: the age's own
 timeline (`timeline.html#era-<id>`) and people (`people.html?era=<id>`, read in app.js), then every whole list, with
 the age's most useful lists first (`AGE_LIST_FIRST`). Add a list to `AGE_LIST_ALL`; style is `.age-lists` in browse.css.
+The topic guides and each whole-list page get the same box from `page()` (`full_lists_box`, under the first `</header>`); people.html via `app_page`.
 
 ## Older entries
 
