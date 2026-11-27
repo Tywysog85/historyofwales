@@ -1703,7 +1703,7 @@ def person_page(p):
 
 def person_ld_dates(slug, dates):
     """birthDate and deathDate for a person page's structured data (third audit, 17 November 2026): only from plain
-    dates ("1878–1961", "born 1940", "d. 1283"), never from "c." or "fl.", and the full day when On this day has the
+    dates ("1878–1961", "born 1940", "d. 1283"), "c. 1359–c. 1415" as plain years, never from "fl.", and the full day when On this day has the
     birth or death on the person's own page in the same year ("1878-01-04")."""
     born = died = None
     m = re.fullmatch(r"(\d{3,4})–(\d{3,4})", dates)
@@ -1713,10 +1713,10 @@ def person_ld_dates(slug, dates):
         born = dates[5:]
     elif re.fullmatch(r"(?:d\.|died) (?:AD )?\d{2,4}", dates):   # "died AD 61" too (seventh site check)
         died = dates.split()[-1]
-    elif re.fullmatch(r"c\. \d{3,4}–\d{3,4}", dates):   # "c. 1512–1558": the death year is sure (site check, 23 Nov 2026)
-        died = dates.split("–")[1]
-    elif re.fullmatch(r"\d{3,4}–c\. \d{3,4}", dates):
-        born = dates.split("–")[0]
+    elif re.fullmatch(r"(?:c\. )?\d{3,4}–(?:c\. )?\d{3,4}", dates):   # "c. 1512–1558", "c. 1359–c. 1415": the year as the page gives it,
+        born, died = (x.replace("c. ", "") for x in dates.split("–"))   # year only, which search engines read as "that year" (tenth site check, 27 Nov 2026)
+    elif re.fullmatch(r"died c\. (?:AD )?\d{2,4}", dates):
+        died = dates.split()[-1]
     out = {}
     for key, y, kind in (("birthDate", born, "born"), ("deathDate", died, "died")):
         if not y:
