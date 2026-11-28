@@ -136,9 +136,10 @@ Azure billed £222.94 for November Speech (about £84 covered by credit; the 14�
 ### Tidying the notes and the PC folder (28 Nov 2026)
 Move old "New skills" entries word for word to the end of `notes/skills-archive.md` with a script (never by retyping), then add index lines with their new line numbers. In `TODO.md` drop jobs already done (check memory and `notes/master-list.md`) and work folders that no longer exist on the PC (`device_list_dir` on `_work`; a recursive listing of `_work` is too big, list one folder at a time).
 
-## Older entries
-
-Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 ### Topic guides to ten minutes (28 Nov 2026)
 - Topic guides (/en/topics/<id>) are not a `five.py` kind. Add `src/ref_topics_ten<date>.py` with `MORE_TEN["<id>"] = dict(en, cy)`; `src/ref_topics.py` loads every such file after `MORE_GSD`. New sources go in the CITES of a `five_ten*` file.
 - Old-text companion intros: a new `src/textintro_ten<date>.py` (INTRO[id], at=N). Fix a clashing generic note with a per-id replace in `src/welshtexts.py` (as for Gwalchmai, Evan Evans 1764).
+
+## Older entries
+
+Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
