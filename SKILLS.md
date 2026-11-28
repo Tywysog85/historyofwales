@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Home dragon start position (28 Nov 2026)
+- The hero dragon's flight is `drawDragon()` in `src/app.js`: start `sx`, end `ex` (26 s loop). On wide screens `sx` is set from `M.subR` (right edge of the intro words) so the tail starts clear of the text; phones use `W * 0.64`.
+- To check a frame: build, serve `_site`, wait for `HCD3.ready` in Playwright (with `--use-gl=swiftshader`), screenshot ~1.5 s later at 1920, 1440, 1280 and 390 wide.
+
 ### Newcomer navigation (28 Nov 2026)
 - Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
 - One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
