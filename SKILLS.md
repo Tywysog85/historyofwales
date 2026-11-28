@@ -159,3 +159,8 @@ The djvu text mixes footnotes into the page; the archive.org `<id>_hocr.html` gi
 ### Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders)
 Each helper writes its own `src/defenders_<x>.py` (STORIES, CITES and a `WIRE` entry per page: cy_slug, picture, related, subjects, dwb, refs, author card) in its own git worktree; `src/defenders.py` gathers them, and routes, pictures, related, refs, authors and build.py's Bookshelf read `defenders.WIRE` in a few lines each, so no shared file is edited by two helpers. A refs author name must contain the author card's `match` text, or the build warns "no books on the shelf".
 
+
+### Welsh words in a 3D viewer, winter days, book scan habits (28 Nov 2026)
+- **3D viewer in Cymraeg:** put the model's Welsh in `tools/recon_cy/<id>.json` (`text`: exact English → Welsh, for stop names and words the viewer writes in; `attr`: aria-labels; `html`: element id → whole Welsh inner HTML, for notes and help), then `python3 tools/add_recon.py --cy <id>`. It shows when the viewer is opened from a /cy/ page or with `?cy`.
+- **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
+- **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.

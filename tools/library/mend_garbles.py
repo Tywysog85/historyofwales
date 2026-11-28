@@ -8,6 +8,7 @@ Two kinds, and only where the right word is certain:
    the second, broken copy is dropped. The old spelling is never changed.
 3. Myvyrian scans (twelfth site check, 27 Nov 2026): "6" read inside a Welsh word ("6rth", "sa6l", "h6nn")
    becomes "w", the letter these two books print everywhere else (the old "ỽ" is printed as w in them); "IVI" read for "M" before small letters ("IVIaredud") becomes "M", in either column.
+4. A few books' own habits (BOOK below: Cyfraith Hywel, Meddygon Myddfai, Seren Foreu, 28 Nov 2026).
 Anything else is left for a proofreader; those pages keep the "uncorrected scan" note (scan_note in src/library.py).
 Run: python3 tools/library/mend_garbles.py [--dry]
 """
@@ -95,8 +96,29 @@ def mend_six(p, log):
     return SIX.sub(one, p)
 
 
+# 4. One book's own scan habit, checked against its lines (28 Nov 2026): Cyfraith Hywel prints the old "ỽ" as "(" inside
+#    a word ("keina(c", "kyureitha(l", "g(erth"), which the edition's other copies print as w; Meddygon Myddfai repeats
+#    a letter after an apostrophe ("phwya'n^n", "a'r^r"), reads "yw" as "y\v" and "mêl" as "m^l"; Seren Foreu reads
+#    "Duw" as "L)uw" / "I)uw". A "(" before an "e" at a word's end ("keinna(e", c or e?) is left for a proofreader.
+BOOK = {
+    "cyfraith-hywel.json": [(re.compile(r"(?<=[a-zŵŷ])\((?=[a-df-zŵŷ]|e\w)"), "w")],
+    "meddygon-myddfai.json": [(re.compile(r"'n\^n\b"), "'n"), (re.compile(r"'r\^r\b"), "'r"), (re.compile(r"\bm\^l\b"), "mêl"),
+                              (re.compile(r"\bgw\^(?=[ey])"), "gw"), (re.compile(r"\bgwayw\\vay\\v"), "gwayw"), (re.compile(r"\by\\v\b"), "yw")],
+    "seren-foreu.json": [(re.compile(r"\b[LIl]\)uw\b"), "Duw")],
+}
+
+
+def mend_book(p, log):
+    for rx, to in BOOK.get(CUR[0], []):
+        def one(m):
+            log.append(f"{m.group(0)} -> {to}")
+            return to
+        p = rx.sub(one, p)
+    return p
+
+
 def mend_welsh(p, log):
-    p = mend_six(mend_m(p, log), log)
+    p = mend_book(mend_six(mend_m(p, log), log), log)
     def one(m):
         a, b = m.group(1), m.group(2)
         if a.lower().endswith(b.replace("v", "w")) or a.lower().endswith(b):

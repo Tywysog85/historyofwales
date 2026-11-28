@@ -182,6 +182,24 @@ import ages12 as _A12  # the twelve ages: new packs and the packs that changed s
 PACKS.update(_A12.PACKS)
 
 
+# An object to study (by age; ages12.py's packs replace PACKS but not this) beside the written source (27 Nov 2026 site check): a Pontnewydd tooth, from the museum's
+# own catalogue record. The museum's photograph is used by its permission only, so the pack links to it.
+OBJ = {"ancient": dict(
+    title=("A Neanderthal tooth from Pontnewydd Cave", "Dant Neanderthal o Ogof Bontnewydd"),
+    record="https://museum.wales/collections/online/object/5fcf263a-b7b1-324f-81b2-e66090071da7/Lower-Palaeolithic-Neanderthal-molar",
+    record_cy="https://amgueddfa.cymru/casgliadau/arlein/object/5fcf263a-b7b1-324f-81b2-e66090071da7",
+    facts=("Amgueddfa Cymru, item 93.40H/1.F3346 and F3597. Two fragments of one molar that fit together. The whole crown survives, with very little of the root, and it is stained yellow. It is 12.0 mm long, 11.9 mm wide and weighs 1.7 g. It was found in an excavation at Pontnewydd Cave, near St Asaph in Clwyd, and given to the museum in 1993.",
+           "Amgueddfa Cymru, eitem 93.40H/1.F3346 a F3597. Dau ddarn o un cilddant sy’n ffitio i’w gilydd. Mae’r goron gyfan wedi goroesi, gydag ychydig iawn o’r gwreiddyn, ac mae wedi’i staenio’n felyn. Mae’n 12.0 mm o hyd, 11.9 mm o led ac yn pwyso 1.7 g. Fe’i cafwyd mewn cloddiad yn Ogof Bontnewydd, ger Llanelwy yng Nghlwyd, a’i roi i’r amgueddfa yn 1993."),
+    credit=("Photograph and record: Amgueddfa Cymru – Museum Wales, shown on its Collections Online page by permission of the museum.",
+            "Ffotograff a chofnod: Amgueddfa Cymru, ar ei thudalen Casgliadau Ar-lein, drwy ganiatâd yr amgueddfa."),
+    qs=[("What can you see directly? Look at the photograph and the record: the shape, the colour, the size, what is broken and what is missing.",
+         "Beth allwch chi ei weld yn uniongyrchol? Edrychwch ar y ffotograff a’r cofnod: y siâp, y lliw, y maint, beth sydd wedi torri a beth sydd ar goll."),
+        ("What do archaeologists infer from it? From teeth like this one they work out who the person was (a Neanderthal), roughly how old they were, what they ate and when they lived in Wales, more than 200,000 years ago. Which of these can you see, and which have to be worked out?",
+         "Beth mae archaeolegwyr yn ei gasglu ohono? O ddannedd fel hwn maen nhw’n gweithio allan pwy oedd y person (Neanderthal), tua faint oedd ei oed, beth roedd yn ei fwyta a phryd roedd yn byw yng Nghymru, dros 200,000 o flynyddoedd yn ôl. Pa rai o’r rhain allwch chi eu gweld, a pha rai sy’n rhaid eu gweithio allan?"),
+        ("Why is a tooth more likely to survive for 200,000 years than a bone, a wooden tool or a piece of clothing?",
+         "Pam mae dant yn fwy tebygol o oroesi am 200,000 o flynyddoedd nag asgwrn, offeryn pren neu ddilledyn?")])}
+
+
 def setup(build_globals):
     g.update(build_globals)
 
@@ -233,6 +251,14 @@ def pack_page(i, era):
                     + f'<p>{bi(doc["wEn"], doc["wCy"])}</p>'
                     + '<ol>' + "".join(f"<li>{bi(a, b)}</li>" for a, b in SOURCE_QS) + "</ol>"
                     + f'<p><a href="documents.html#doc-{doc["id"]}">{bi("More about this document", "Rhagor am y ddogfen hon")} →</a></p>')
+    ob = P.get("obj") or OBJ.get(eid)
+    if ob:
+        src_html += (f'<h3>{bi("An object to study", "Gwrthrych i’w astudio")}: {bi(*ob["title"])}</h3>'
+                     f'<p>{bi(*ob["facts"])}</p>'
+                     f'<p><a class="btn l-en" lang="en" href="{ob["record"]}">See the photograph and museum record →</a>'
+                     f'<a class="btn l-cy" lang="cy" href="{ob["record_cy"]}">Gweld y ffotograff a chofnod yr amgueddfa →</a></p>'
+                     f'<p class="muted">{bi(*ob["credit"])} <span class="l-en" lang="en">{e(ob["record"])}</span><span class="l-cy" lang="cy">{e(ob["record_cy"])}</span></p>'
+                     + '<ol>' + "".join(f"<li>{bi(a, b)}</li>" for a, b in ob["qs"]) + "</ol>")
     reads = [x for x in g["F"].STORIES if x["era"] == eid]
     more = ('<ul class="pk-places">' + "".join(f'<li><a href="story-{x["id"]}.html"><b>{bi(x["en"], x["cy"])}</b></a> · {bi(x["sumEn"], x["sumCy"])}</li>' for x in reads[:6]) + "</ul>") if reads else ""
 
