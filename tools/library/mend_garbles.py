@@ -60,8 +60,39 @@ def mend_english(p, v, log):
     return WORD.sub(one, p)
 
 
+# 5. Read one by one in their lines (28 Nov 2026): the bracket slips in Campeu Charlymaen and Purdan Padric whose word is
+#    certain (English translation and Welsh text; the Welsh keeps its old spelling). Uncertain ones are left.
+FIX = {
+ "campeu-charlymaen.json": {
+  "re(lceme(l": "redeemed", "y)atriai'ch": "patriarch", "the)ike": "the like", "no i)Lace": "no place", "their i)prayer": "their prayer",
+  "n(jr one": "nor one", "with h)ve": "with love", "thanks(l God": "thanked God", "piloTÌma<re": "pilgrimage", "at h\\st": "at last",
+  "temptatit>n": "temptation", "P)Ourgcs": "Bourges", "])rcccy)ts": "precepts", "V)battle": "battle", "O (nod": "O God",
+  "ha(l sent": "had sent", "i)orcoivo(l": "perceived", "his:iruis,;ui(l": "his arms, and", "A\\ith": "with", "y)risen": "prison",
+  "oI>taiticd": "obtained", "iuvokc(l": "invoked", "h\\ow\\": "blow.", "ho(l recovered": "had recovered", "li:iii(l": "hand",
+  "líolau<l": "Roland", ";ui(l": " and", ":ui(l": " and", "agrcciugal)out": "agreeing about", "covcu:tutc(l": "covenanted",
+  "o])))rcssc(l": "oppressed", "thcrcu)ion": "thereupon", "a(X'ount": "account", "aer\\iludc": "servitude", "v>has ])art": "what part",
+  "an<l dykes": "and dykes", "y)Cople": "people", "l<ing": "king", "l>rcastplate": "breastplate", "beckone(i": "beckoned",
+  "s[)un-e(l": "spurred", "'rnry)in": "Turpin", "y)saltcr": "psalter", "y)promise": "promise", "]K)wcrful": "powerful",
+  "thercupi)n": "thereupon", "h\\mner": "hanner", "a\\leugeint": "a deugeint", "i\\Iegis": "Megis"},
+ "seren-foreu.json": {"E^hagymadrodd": "Rhagymadrodd", "Ysj)ryd": "Ysbryd", "J^drych": "Edrych", "j)wll": "pwll", "P^wl": "Pawl"},
+ "purdan-padric.json": {
+  "I)ope": "Pope", "tl>c while": "the while", "i\\Ieekness": "Meekness", "L)se": "lose", "kin(lied": "kindled", "i[uires": "quires",
+  "theglori(jus": "the glorious", "t<i him": "to him", "t(nny)lc": "temple", "walk(l": "walked", "X\\nd": "And", "rcnìend)cr": "remember",
+  "y)ui\"pie": "purple", "th(w called": "they called", "wor<is": "words", "A\\ hen i\\hiry": "When Mary", "trcnd)led": "trembled",
+  "i\\nd all": "And all", "cxtinguislic(l": "extinguished", "An(i there": "And there", "y)ruphet S])ake": "prophet spake",
+  "s;ri(l unto": "said unto", "t(dd": "told", "e\\alted": "exalted", "sr)ake": "snake", "t(i raraJi.so": "to Paradise",
+  "pru]forty": "property", "disciy)ica": "disciples", "s\\ir as": "far as", "'riicrouy)on": "Thereupon", "n(it afraid": "not afraid",
+  "look(l": "looked", "bk)tted": "blotted", "l\\iul": "Paul", "V)ofore": "before", "king(loins": "kingdoms", "api)cariiii;'": "appearing",
+  "splcu(h)ur": "splendour", "si\\th": "sixth", "])assiug": "passing", "rouudal)out": "round about", "rcuowncd ])C()i)lc": "renowned people",
+  "p(x)r": "poor", "gcucra(iou": "generation", "n:itiün,:ui(l": "nation, and", "kii)gs": "kings", "kin<jdoins": "kingdoms",
+  "s\\d)dued": "subdued", "a[)])carancc": "appearance", "splcn(bd ])rcscncc": "splendid presence", "chatterin<i": "chattering",
+  "E>ei ohonunt": "Rei ohonunt", "ma\\A'r": "mawr", "anffydk)nder": "anffydlonder", "dyw\\awt": "dywawt", "dy(L": "dyd",
+  "j)erued": "perued", "j\\lawr": "Mawr", "hcr\\Ayd": "herwyd", "h(jll": "holl"},
+}
+
+
 def mend_hand(p, log):
-    for a, b in HAND.items():
+    for a, b in list(HAND.items()) + list(FIX.get(CUR[0], {}).items()):
         if a in p:
             log.append(f"{a} -> {b}")
             p = p.replace(a, b)
