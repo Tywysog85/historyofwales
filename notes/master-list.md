@@ -7,13 +7,13 @@ Ifan's one list of everything still to do or add to the site (made 23 November 2
 - Weekly search report from Search Console, every Monday at 10 AM from 30 November.
 - "South-east" check: every "south-east" (and other bare areas) names its Welsh region (for example north-east = Clwyd).
 
-## 1b. Writers who defended the old records: DONE 28 Nov 2026
+## 1b. Writers who defended the old records (all 22 pages done 28 Nov 2026)
 
-All 22 done: Roberts, Griscom, Morris, Cooper (26 Nov); 12 new long reads in src/defenders_a/b/c.py and six person pages grown to 10 minutes (Price, Llwyd, Theophilus Evans, Ieuan Fardd, Sharon Turner, Ifor Williams), 28 Nov. Still open: Library full texts of the pre-1900 books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd) if Ifan wants them.
+Still open, if Ifan wants them: Library full texts of the pre-1900 books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd).
 
-## 1d. Outside navigation review (28 Nov 2026): DONE
+## 1d. Outside navigation review (items 1–17 done 28 Nov 2026)
 
-Items 1–17 live 28 Nov (PRs 1041–1044): simpler Menu, home starting points, one Browse by Topic page, search Start here and filters, start boxes, Read Next reasons, names in long reads linked, orphan audit (none). Item 18, testing with people new to the site, is for Ifan.
+Item 18, testing with people new to the site, is for Ifan.
 
 ## 1e. Every cathedral, abbey and church (Ifan 27 Nov; from Mon 30 Nov 10 AM, paced to usage)
 

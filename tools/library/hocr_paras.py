@@ -2,7 +2,7 @@
 footnotes (lines in a smaller type than the body) are dropped, paragraphs split across pages and words broken at line
 ends are joined. Usage: hocr_paras.py book_hocr.html first_page last_page out.json [page-head regex]   (pages counted
 from 0; the regex keeps only pages whose head matches, e.g. the English pages of a book with Latin facing English).
-Run with python3 -I on a downloaded file; then fix the OCR slips by hand (SKILLS.md, 'English from an hOCR scan')."""
+Run with python3 -I on a downloaded file; then fix the OCR slips by hand (notes/skills-index.md, 'English from an hOCR scan')."""
 import html, json, re, sys
 from collections import Counter
 f, a, b, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
