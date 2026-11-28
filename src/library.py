@@ -492,8 +492,8 @@ BOOKS = [
          also=["person-gildas.html", "person-nennius.html", "book-historia.html", "person-caradog-llancarfan.html"],
          sibling="giles-ancient-britons", labCy=("The Latin and Greek", "Y Lladin a’r Roeg"),
          partEn="this part of the book", partCy="y rhan hon o’r llyfr",
-         sumEn="J. A. Giles’s Historical Documents concerning the Ancient Britons (1847): every early written source on the Britons, in its own Latin and Greek, from the Greek and Roman writers to Gildas, Nennius, Bede, the two Lives of Gildas and the Roman inscriptions of Britain.",
-         sumCy="Historical Documents concerning the Ancient Britons gan J. A. Giles (1847): pob ffynhonnell ysgrifenedig gynnar am y Brythoniaid, yn ei Lladin a’i Groeg ei hun, o awduron Groeg a Rhufain hyd Gildas, Nennius, Beda, dwy Fuchedd Gildas ac arysgrifau Rhufeinig Prydain.",
+         sumEn="J. A. Giles’s Historical Documents concerning the Ancient Britons (1847): every early written source on the Britons, in its own Latin and Greek, from the Greek and Roman writers to Gildas, Nennius, Bede, the two Lives of Gildas and the Roman inscriptions of Britain, with old English translations beside Gildas, Nennius, Bede, Richard of Cirencester and the Lives of Gildas.",
+         sumCy="Historical Documents concerning the Ancient Britons gan J. A. Giles (1847): pob ffynhonnell ysgrifenedig gynnar am y Brythoniaid, yn ei Lladin a’i Groeg ei hun, o awduron Groeg a Rhufain hyd Gildas, Nennius, Beda, dwy Fuchedd Gildas ac arysgrifau Rhufeinig Prydain, gyda hen gyfieithiadau Saesneg wrth ochr Gildas, Nennius, Beda, Richard o Cirencester a Bucheddau Gildas.",
          introEn=["John Allen Giles (1808–1884), Fellow of Corpus Christi College, Oxford, and one of the busiest editors of old texts in his age, gathered into one volume in 1847 every early written word he could find about the ancient Britons, as the companion to his History of the Ancient Britons. First come the passages on Britain from more than a hundred Greek and Latin writers, set in order of time, from Herodotus, Aristotle and Caesar to Tacitus, Ptolemy, Dio, Ammianus and Procopius.",
                   "Then come the writers of the Britons themselves: Gildas’s On the Ruin of Britain, with his letter to the kings of his day; the History of the Britons that bears the name of Nennius, with the wonders of Britain and of Môn and the twelve battles of Arthur; Bede’s chapters on the Britons; the book On the Situation of Britain printed under the name of Richard of Cirencester, a description of the island, its peoples and its Roman roads; the two Lives of Gildas, one of them by Caradog of Llancarfan; the Roman coins that name Britain, the inscriptions on its stones, and Giles’s own Latin notes on Gildas and Nennius.",
                   "Here is the whole volume in its Latin and Greek, in fifteen parts, without Giles’s English preface and his index of places. Gildas, Nennius and Richard of Cirencester now have Giles’s own English of 1848, from his Six Old English Chronicles, beside the Latin; Bede’s chapters have the English of Giles’s edition of Bede’s Ecclesiastical History (1847); and the two Lives of Gildas have the English of Hugh Williams (1901), in the Cymmrodorion’s edition of Gildas. Giles left the Roman road lists of Richard’s book in Latin only, as I have too. Giles’s English of many of the Greek and Latin writers is in his History of the Ancient Britons, also in this library. The text is read from two scans of the 1847 printing, which vote where they differ. The scanner often lost the joined letter æ, so you will sometimes read e for it (Gallie for Galliæ); where it was sure I have put the æ back. In about thirty places where it could not read a Greek passage, I have left the note [Greek text: see the scan], and the scan on archive.org shows the page. The inscriptions are rough, with | where a line of the stone ends. If you see a word that is wrong, please tell me."],
@@ -796,7 +796,7 @@ CSS = """
 .lib-book p{margin:0;color:var(--muted)}
 .lib-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin:.25rem 0 .45rem}.lib-tag{font:600 .72rem/1.2 var(--f-body);padding:.18rem .5rem;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:color-mix(in srgb,var(--gold,#c9a14a) 14%,transparent)}
 .lib-start{margin:0 0 1.8rem;padding:1.1rem 1.2rem;border:1px solid var(--edge);border-left:4px solid var(--gold,#c9a14a);border-radius:var(--r);background:var(--card)}.lib-start h2{margin:0 0 .3rem}.lib-start>p{margin:0 0 .9rem;color:var(--muted)}
-.lib-start-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.8rem}
+.lib-start-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(14rem,100%),1fr));gap:.8rem}
 .lib-start-card{display:grid;align-content:start;gap:.2rem;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:inherit}.lib-start-card b{font-family:var(--f-display);font-size:1.15rem}
 .lib-start-card .d{color:var(--muted);font-size:.92rem}.lib-start-card .go{font-weight:600;font-size:.88rem;margin-top:.3rem;color:var(--gold,#c9a14a)}.lib-start-card:hover b{text-decoration:underline}
 .lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
@@ -1019,15 +1019,26 @@ def _dicts_html():
 
 def lang_tags(b):
     """Easy-to-scan labels for what language a book is in (outside navigation review, Ifan 28 Nov 2026, item 16)."""
-    if b.get("welshOnly"):
-        t = [("Welsh original", "Y Gymraeg wreiddiol")]
-    elif b.get("latinOnly"):
-        t = [("Latin original", "Y Lladin wreiddiol")]
-    elif b.get("englishOnly"):
+    # worked out part by part (outside review, 28 Nov 2026, item 6): each original language the parts are in, and
+    # whether every part, or only some, has an English translation beside it
+    if b.get("englishOnly"):
         t = [("Written in English", "Wedi’i ysgrifennu yn Saesneg")]
     else:
-        o = b.get("orig", ("Welsh",))[0]
-        t = [(f"{o} original", "Y Lladin wreiddiol" if o == "Latin" else "Y Gymraeg wreiddiol"), ("English translation", "Cyfieithiad Saesneg")]
+        chs = b.get("chapters") or []
+        base = "la" if b.get("latinOnly") or b.get("orig", ("Welsh",))[0] == "Latin" else "cy"
+        langs = []
+        for c in chs:
+            if c.get("welsh") and (c.get("lang") or base) not in langs:
+                langs.append(c.get("lang") or base)
+        names = {"cy": ("Welsh original", "Y Gymraeg wreiddiol"), "la": ("Latin original", "Y Lladin wreiddiol")}
+        t = [names[x] for x in (langs or [base]) if x in names]
+        n_en = sum(1 for c in chs if c.get("english"))
+        if b.get("welshOnly") or not n_en:
+            pass
+        elif n_en == len(chs):
+            t.append(("English translation", "Cyfieithiad Saesneg"))
+        else:
+            t.append((f"English beside {n_en} of {len(chs)} parts", f"Saesneg wrth ochr {n_en} o {len(chs)} rhan"))
     return '<span class="lib-tags">' + "".join(f'<span class="lib-tag">{bi(en, cy)}</span>' for en, cy in t) + "</span>"
 
 
@@ -1069,7 +1080,7 @@ def hub_page():
         n = len(b["chapters"])
         w = sum(words(c) for c in b["chapters"])
         cards += (f'<a class="lib-book" href="library-{b["id"]}.html"><span class="th">{img}</span><span class="tx"><h3>{bi(b["en"], b["cy"])}</h3>{lang_tags(b)}'
-                  f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
+                  f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} part" if n == 1 else f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
                 "Where no old English translation was ever printed, as with the shorter histories of the Red Book of Hergest, the Welsh is given alone. A few are old books written in English about Wales, its history, its folklore and its poetry, and these are given in English alone. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
@@ -1213,6 +1224,9 @@ def sub_lines(b, c):
     if c.get("sumEn"):
         return c["sumEn"], c.get("sumCy") or c["sumEn"]
     part_en, part_cy = b.get("partEn", "the whole text"), b.get("partCy", "y testun cyfan")
+    if b.get("latinOnly") and c.get("english"):   # a Latin part that now has its English beside it (outside review, 28 Nov 2026, item 6)
+        return (f'{c["en"]}: {part_en}, the Latin beside the English, from {b["en"]}.',
+                f'{c["cy"]}: {part_cy}, y Lladin wrth ochr y Saesneg, o {b["cy"]}.')
     if b.get("englishOnly") or b.get("latinOnly"):
         lw_en, lw_cy = ("Latin", "Lladin") if b.get("latinOnly") else ("English", "Saesneg")
         return f'{c["en"]}: {part_en}, in {lw_en}, from {b["en"]}.', f'{c["cy"]}: {part_cy}, yn {lw_cy}, o {b["cy"]}.'

@@ -107,6 +107,13 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Newcomer review fixes (28 Nov 2026)
+- Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
+- Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
+- Library language tags come from the parts (`lang_tags()`): each original language, then "English translation" or "English beside N of M parts". Starters are checked against both archive.org scans (`_djvu.txt`), keeping old spellings.
+- Topic guides: "Start With These" sits before any long MORE story, Key Moments link to event pages (`EP.href`), jump chips to People/Key Moments/Places. Browse everything keeps `?q=` in the address.
+- Phone header: `em` media queries (`max-width: 24em`) so a bigger text setting counts; test it with CDP `Page.setFontSizes` in Playwright. Every multi-page What's New line needs a `GROUPS` entry in `src/whatsnew.py`.
+
 ### Paid services: cost first (28 Nov 2026, Azure Speech)
 Azure billed £222.94 for November Speech (about £84 covered by credit; the 14–16 Nov recording was not), £138.62 charged on 28 Nov. Before any paid run, work out the cost from the characters to be read (Neural voices are billed per million characters) and get Ifan's yes to that sum; `max_pounds` in `tools/listen_request.json` caps a PC run. Safer: Azure's free F0 tier (500,000 characters a month), and a budget alert (Azure portal, Cost Management, Budgets, £20, email). A refund is asked for in the portal under Help + support. All recording is off until Ifan says (`wait_for_5min` true, Monday task off).
 
