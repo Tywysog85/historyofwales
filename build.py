@@ -493,6 +493,20 @@ PRINT_CSS = """
 NAV_TOP = [("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
            ("literature.html", "Literature", "Llenyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("people.html", "People", "Pobl"),
            ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"), ("legends.html", "Legends", "Chwedlau")]
+# The Menu's big list, simpler for newcomers (outside navigation review, Ifan 28 Nov 2026, items 3 and 4): Start Here and
+# Browse by Topic near the top, then the Ages, the Timeline, People, Places, Books and Stories; each with a short line on
+# what is there. Literature and the two maps stay one tap away under their headings below.
+NAV_BIG = [("wales-in-10.html", "Start Here", "Dechrau Yma", "Wales in 10 minutes, then where to go next", "Cymru mewn 10 munud, yna ble i fynd nesaf"),
+           ("topics.html", "Browse by Topic", "Pori fesul Pwnc", "Mining, sport, women, faith, castles and more", "Mwyngloddio, chwaraeon, menywod, ffydd, cestyll a mwy"),
+           ("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", "The whole story, age by age", "Yr hanes cyfan, fesul oes"),
+           ("timeline.html", "Timeline", "Llinell amser", "Every event, year by year", "Pob digwyddiad, fesul blwyddyn"),
+           ("people.html", "People", "Pobl", "Kings, saints, poets and heroes", "Brenhinoedd, seintiau, beirdd ac arwyr"),
+           ("explore-places.html", "Places", "Lleoedd", "Your town, castles, maps and days out", "Eich tref, cestyll, mapiau a diwrnodau allan"),
+           ("stories.html", "Long Reads", "Erthyglau", "The big stories, told in full", "Y straeon mawr, yn llawn"),
+           ("library.html", "Library", "Llyfrgell", "The old Welsh books in full", "Yr hen lyfrau Cymraeg yn llawn"),
+           ("legends.html", "Legends", "Chwedlau", "Arthur, the Mabinogi and the old tales", "Arthur, y Mabinogi a’r hen chwedlau"),
+           ("welsh.html", "Learn Welsh", "Dysgu Cymraeg", "First words of Cymraeg", "Geiriau cyntaf y Gymraeg"),
+           ("play.html", "Play", "Chwarae", "Quizzes and games", "Cwisiau a gemau")]
 NAV_TOP_CY = [h for h, a, b in NAV_TOP]  # same order as English (Ifan, 23 Nov 2026)
 # The Menu's big list: the top bar plus Ages, Play and Learn Welsh ("Cymraeg" read as "switch to Welsh", Ifan 19 Nov 2026), sorted per language in nav()
 NAV_MAIN = NAV_TOP + [("play.html", "Play", "Chwarae"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
@@ -516,19 +530,20 @@ BA_TOPICS = [("start", "Start here: the whole story", "Dechrau yma: yr hanes cyf
              ("life", "Women and everyday life", "Menywod a bywyd bob dydd"), ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau"), ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd"), ("online", "Online", "Ar-lein")]
 # the Menu's side panel: (heading EN, heading CY, links)
 NAV_GROUPS = [
+    # Start Here first, ahead of the ages, so a newcomer meets it first on a phone (outside navigation review, Ifan 28 Nov 2026)
+    ("Start Here", "Dechrau Yma", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Browse by topic", "Pori fesul pwnc"), ("explore-places.html", "Explore a place", "Archwilio lle"), ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"),
+                         ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("browse.html", "Browse everything", "Pori popeth"),
+                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
     # Nine headings after the ages (Ifan, 24 Nov 2026: "organise the menu better"), about 5 to 8 links each. Nothing was taken out:
     # the overlapping pairs share one link here (library.html holds the old texts too, documents.html the sources, quiz.html the weekly quiz),
     # and the Books and authors periods are one click away on books-and-authors.html. The Welsh overseas page sits under Places and maps (Ifan, 23 Nov 2026).
-    ("Start Here", "Dechrau Yma", [("timeline.html", "Timeline", "Llinell amser"), ("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("onthisday.html", "On this day", "Ar y dydd hwn"),
-                         ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("browse.html", "Browse everything", "Pori popeth"),
-                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
     ("People", "Pobl", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
                          ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig")]),
-    ("Topics", "Pynciau", [("explore-topics.html", "Topics Overview", "Trosolwg o’r Pynciau"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
+    ("Topics", "Pynciau", [("topics.html", "Browse by topic", "Pori fesul pwnc"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                          ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau")]),
-    ("Stories and Legends", "Straeon a Chwedlau", [("explore-stories.html", "Stories Overview", "Trosolwg o’r Straeon"), ("stories.html", "Long reads", "Erthyglau"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("legends.html", "Legends", "Chwedlau"),
+    ("Stories and Legends", "Straeon a Chwedlau", [("explore-stories.html", "Stories Overview", "Trosolwg o’r Straeon"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"),
                          ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
     ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"), ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("town-place-name-map.html", "Place-Name Map", "Map Enwau Lleoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
@@ -627,8 +642,11 @@ def news_item(n, big=False):
     d, te, tc, se, sc, link = n
     pic = card_pic(link)
     pic = f'<span class="n-pic" aria-hidden="true">{pic_img(pic)}</span>' if pic else ""
-    return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
-            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link) if big else "") + "</li>")
+    k = len(WN.GROUPS.get(link, []))
+    # on the home page a grouped line says how many pages it brings and opens the list of them (outside navigation review, Ifan 28 Nov 2026)
+    more = "" if big or k < 2 else f'<a class="n-more" href="whatsnew.html#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
+    return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
+            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link) if big else more) + "</li>")
 
 
 def news_strip():
@@ -708,14 +726,13 @@ def nav(active="", skip="#main", home=False):
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
     # Home, Ages and Timeline first (Ifan, 23 Nov 2026). On phones Play is left out of this list: CSS hides .m-desk up to 760 px.
-    def big_one(h, t, lang, n):
-        desk = " m-desk" if h == "play.html" else ""
-        return f'<li class="l-{lang}{desk}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>{e(t)}</a></li>'
-    # A fixed order, the same in both languages (Ifan, 23 Nov 2026): Home, Ages, Timeline, Library, Literature, Long reads, People, Map, Places, Legends, Learn Welsh.
-    ORDER = ["index.html#chapters", "timeline.html", "library.html", "literature.html", "stories.html", "people.html", "map.html", "sites.html", "legends.html", "welsh.html", "play.html"]  # Ifan's own order, 23 Nov 2026 (Play, computers only, last)
-    main_sorted = sorted(NAV_MAIN, key=lambda x: ORDER.index(x[0]) if x[0] in ORDER else 99)
-    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(main_sorted))
-    big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(main_sorted))
+    def big_one(h, t, why, lang, n):
+        desk = " m-desk" if h == "play.html" else ""   # on phones Play is left out of this list: CSS hides .m-desk up to 760 px
+        return (f'<li class="l-{lang}{desk}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>'
+                f'<span class="m-t">{e(t)}<small class="m-why">{e(why)}</small></span></a></li>')
+    # Home first, then NAV_BIG in the same order in both languages (outside navigation review, Ifan 28 Nov 2026)
+    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, de, "en", i + 2) for i, (h, a, b, de, dc) in enumerate(NAV_BIG))
+    big += "".join(big_one(h, b, dc, "cy", i + 2) for i, (h, a, b, de, dc) in enumerate(NAV_BIG))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
@@ -757,7 +774,7 @@ def footer():
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
     explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
-               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
+               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
@@ -854,7 +871,9 @@ def unique_titles_en(pages):
 def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra="", cy=None):
     """cy=(Welsh title, Welsh description) for the cy/ twin's <title> and description (either may be None)."""
     box = full_lists_box(path, era)
-    if box:  # the Full Lists cards just under the heading (lists_grid above)
+    if box and "<!--full-lists-->" in main_html:   # a topic guide: lower down, after its own subject (outside navigation review, Ifan 28 Nov 2026)
+        main_html = main_html.replace("<!--full-lists-->", box, 1)
+    elif box:  # the Full Lists cards just under the heading (lists_grid above)
         k = main_html.find("</header>")
         main_html = main_html[:k + 9] + box + main_html[k + 9:] if k >= 0 else box + main_html
     if cy:
@@ -2155,9 +2174,11 @@ def hub_read(name):
     return section(f'<div class="hub-read" id="read">{prose_bi(r["en"], r["cy"], "story prose")}</div>') if r else ""
 
 
-def story_card(x, lead=False, attrs=""):
+def story_card(x, lead=False, attrs="", why=None):
+    """why=(English, Welsh): why to read it next, in place of "Long read" (outside navigation review, Ifan 28 Nov 2026, item 13)."""
+    kind = bi(*why) if why else bi("Long read", "Erthygl")
     return (f'<a class="s-card rv{" lead" if lead else ""}" href="story-{x["id"]}.html" data-era="{x["era"]}"{attrs}><span class="art">{PX.card_img(f"story-{x['id']}.html", x["era"]) or A.scene(x["art"], COL[x["era"]])}</span>'
-            f'<div class="txt"><span class="span">{bi("Long read", "Erthygl")} · {x["mins"]} {bi("min", "mun")}{new_tag("story", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p>'
+            f'<div class="txt"><span class="span">{kind} · {x["mins"]} {bi("min", "mun")}{new_tag("story", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p>'
             f'</div></a>')
 
 
@@ -2633,8 +2654,53 @@ def era_card(eid):
     """A card for one of the twelve ages, in the long-read card's style (whole card is the link)."""
     era = ERA[eid]
     return (f'<a class="s-card rv" href="era-{eid}.html" data-era="{eid}"><span class="art">{PX.card_img(f"era-{eid}.html", eid) or A.scene(ERA_ART[eid], COL[eid])}</span>'
-            f'<div class="txt"><span class="span">{bi("The age", "Yr oes")} · {bi(era["spanEn"], era["spanCy"])}</span><h3>{bi(era["en"], era["cy"])}</h3><p>{bi(era["blurbEn"], era["blurbCy"])}</p>'
+            f'<div class="txt"><span class="span">{bi("Understand the age", "Deall yr oes")} · {bi(era["spanEn"], era["spanCy"])}</span><h3>{bi(era["en"], era["cy"])}</h3><p>{bi(era["blurbEn"], era["blurbCy"])}</p>'
             f'</div></a>')
+
+
+def next_card(href, why, en, cy, sen, scy, eid):
+    """A Read next card for a person or a topic guide, in the long-read card's style, with why to read it."""
+    return (f'<a class="s-card rv" href="{href}" data-era="{eid}"><span class="art">{PX.card_img(href, eid) or A.scene(ERA_ART[eid], COL[eid])}</span>'
+            f'<div class="txt"><span class="span">{bi(*why)}</span><h3>{bi(en, cy)}</h3><p>{bi(sen, scy)}</p></div></a>')
+
+
+_RN_PEOPLE = []
+
+
+def story_person(x):
+    """The person a long read names first who has a page of their own (a full name of three words or more is surer)."""
+    if not _RN_PEOPLE:
+        _RN_PEOPLE.extend(p for p in D.PEOPLE if len(p[3]) >= 8 and " " in p[3])
+    text = " ".join(t for t in x.get("pEn", []) if isinstance(t, str))
+    best = None
+    for p in _RN_PEOPLE:
+        i = text.find(p[3])
+        if i >= 0 and (best is None or i < best[0]):
+            best = (i, p)
+    return best[1] if best else None
+
+
+def story_topic(x):
+    """The topic guide that lists this long read among its reads, if any."""
+    h = f'story-{x["id"]}.html'
+    return next((t for t in _RT.TOPICS if h in t["reads"]), None)
+
+
+def story_next_row(x, others):
+    """Four cards after a long read, each saying why: two more long reads on the subject, a person from the story,
+    and the topic guide it belongs to, or the age (outside navigation review, Ifan 28 Nov 2026, item 13)."""
+    p, t = story_person(x), story_topic(x)
+    why = ("Next on this subject", "Nesaf ar y pwnc hwn")
+    cards = [story_card(y, why=why if k == 0 else ("More on this subject", "Rhagor ar y pwnc hwn")) for k, y in enumerate(others[:2])]
+    if p:
+        cards.append(next_card(f"person-{p[0]}.html", ("Meet a person from this story", "Cwrdd â rhywun o’r stori hon"), p[3], p[4], f"{p[2]}. {p[7] if len(p) > 7 else p[5]}", f"{p[2]}. {p[8] if len(p) > 8 else p[6]}", p[1] if p[1] in ERA else x["era"]))
+    elif len(others) > 2:
+        cards.append(story_card(others[2], why=("More on this subject", "Rhagor ar y pwnc hwn")))
+    if t:
+        cards.append(next_card(f'topic-{t["id"]}.html', ("Follow the whole subject", "Dilyn y pwnc cyfan"), t["en"], t["cy"], t["sEn"], t["sCy"], t["era"] if t["era"] in ERA else x["era"]))
+    else:
+        cards.append(era_card(x["era"]))
+    return "".join(cards)
 
 
 _RN_SKIP = {"404.html", "kings-chart.html", "a-z.html", "browse.html", "picture-credits.html", "journey.html"}  # lists and tools, not subjects
@@ -2675,13 +2741,13 @@ def read_next(path, era, main_html):
     picks = sorted(F.STORIES, key=score, reverse=True)[:4 if (own or era not in ERA) else 3]
     if not picks or score(picks[-1]) < 0.3:
         return ""
-    cards = "".join(story_card(y) for y in picks) + (era_card(era) if len(picks) == 3 else "")
+    cards = "".join(story_card(y, why=("A long read on this subject", "Erthygl ar y pwnc hwn")) for y in picks) + (era_card(era) if len(picks) == 3 else "")
     # the marker stops the five-minute word count here, so the cards never count as the page's own words (src/short_reads.py)
     return "<!--read-next-->" + section(f'<div class="s-grid four">{cards}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
 
 
 def story_page(x, i):
-    nxt = F.STORIES[(i + 1) % len(F.STORIES)]
+    nxt = (related_ids(x) or [F.STORIES[(i + 1) % len(F.STORIES)]])[0]   # the next read on the same subject (Ifan, 28 Nov 2026)
     after = ""  # a section between the article and the pictures
     if x["id"] == "hen-ogledd":  # the map of the Old North goes at '!! map' in the text, its list of places after the article
         x["figs"]["map"], after = north_map()
@@ -2711,8 +2777,9 @@ def story_page(x, i):
               + story_more_links(x)
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
-            + section(f'<div class="s-grid four">{"".join(story_card(y) for y in others)}{era_card(x["era"])}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
-            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
+            + section(f'<div class="s-grid four">{story_next_row(x, others)}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
+            # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
+            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     if refs_ld(x["id"]):
         ld["citation"] = refs_ld(x["id"])

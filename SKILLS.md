@@ -100,6 +100,13 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Newcomer navigation (28 Nov 2026)
+- Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
+- One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
+- Topic guides: `<!--full-lists-->` in the page tells `page()` where the Full Lists box goes. Long reads' Read Next row: `story_next_row()` (why-labels, a person, the topic guide); "next" button follows the subject.
+- Browse everything names same-title pages by kind (`_tell_apart` in `src/browse.py`); bare book parts get the book's name (`standalone()` in `src/library.py`).
+- A What's new line naming several pages needs its `GROUPS` entry in `src/whatsnew.py` (home shows "See all N pages").
+
 ### Menu and phone bar names (28 Nov 2026)
 The big Menu list names come from `NAV_TOP` in `build.py` (English, Cymraeg); the phone bottom bar uses `tab(...)` a little lower. Change both together (e.g. "The Twelve Ages" / "Y Deuddeg Oes"). Screenshot the open Menu by calling `document.getElementById("menu-btn").click()` in Playwright (a normal click follows the /en/browse link).
 

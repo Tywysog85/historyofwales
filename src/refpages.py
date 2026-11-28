@@ -56,7 +56,7 @@ _GENERAL = {
     "a-z.html": ("The A–Z of Welsh history", "A–Y hanes Cymru"), "questions.html": ("Quick answers", "Atebion cyflym"), "towns.html": ("Towns and villages", "Trefi a phentrefi"),
     "battles.html": ("Battles of Wales", "Brwydrau Cymru"), "documents.html": ("Key documents", "Dogfennau allweddol"), "sites.html": ("Scheduled Monuments Map", "Map Henebion Cofrestredig"),
     "maps.html": ("Maps through time", "Mapiau drwy’r oesoedd"), "reference.html": ("Look it up", "Chwilio’r hanes"),
-    "topics.html": ("Topic guides", "Canllawiau pwnc"),
+    "topics.html": ("Browse by topic", "Pori fesul pwnc"),
 }
 TITLES = {}  # href -> (English, Welsh), filled in pages()
 MISSING = set()
@@ -561,7 +561,7 @@ def topic_page(t, have):
             MISSING.add(h)
     if t["id"] in TP.MORE:  # more for a short guide (src/ref_topics.py MORE)
         intro += g["prose_bi"](TP.MORE[t["id"]]["en"], TP.MORE[t["id"]]["cy"], "story prose")
-    body = f'<div class="tp-intro">{intro}</div>' + (f'<div class="ref-desk tp-reads">{reads}</div>' if reads else "")
+    body = f'<div class="tp-intro">{intro}</div>' + (f'<h2 class="tp-start">{bi("Start With These", "Dechrau Gyda’r Rhain")}</h2><div class="ref-desk tp-reads">{reads}</div>' if reads else "")
     out = g["section"](body, top=True)
     ppl = [person[s] for s in t["people"] if s in person and exists(f"person-{s}.html", have)]
     if ppl:
@@ -595,25 +595,49 @@ def topic_page(t, have):
     if more:
         out += g["section"](more, "Documents, battles and places", "Dogfennau, brwydrau a lleoedd")
     others = "".join(f'<a href="topic-{o["id"]}.html" style="--c:{g["COL"][o["era"]]}"><b>{bi(o["en"], o["cy"])}</b></a>' for o in TP.TOPICS if o["id"] != t["id"])
+    out += "<!--full-lists-->"   # page() puts the Full Lists box here, below the guide's own subject (outside navigation review, Ifan 28 Nov 2026, item 5)
     out += g["section"](f'<div class="tp-others">{others}</div>', "More topic guides", "Rhagor o ganllawiau pwnc")
     k = TP.TOPICS.index(t)   # the guides in order, one after another (outside review, 24 Nov 2026)
     pv, nx = TP.TOPICS[k - 1], TP.TOPICS[(k + 1) % len(TP.TOPICS)]
     out += g["section"](f'<div class="pager"><a class="btn" href="topic-{pv["id"]}.html">← {bi(pv["en"], pv["cy"])}</a><a class="btn solid" href="topic-{nx["id"]}.html">{bi(nx["en"], nx["cy"])} →</a></div>')
-    crumb = crumbs() + f' / <a href="topics.html">{bi("Topic guides", "Canllawiau pwnc")}</a>'
+    crumb = crumbs() + f' / <a href="topics.html">{bi("Browse by topic", "Pori fesul pwnc")}</a>'
     main = g["hero"](t["era"], crumb, "book", "Topic guide", "Canllaw pwnc", t["en"], t["cy"], t["sEn"], t["sCy"], art=t["art"]) + out
     return g["page"](f"topic-{t['id']}.html", f"{t['en']}: a guide · History of Wales", f"{t['en']} in Welsh history: {t['sEn']} The people, key moments, words, documents and places in one guide.",
                      main, era=t["era"], ld=ld_article(f"{t['en']} in Welsh history", t["sEn"]), active="reference.html", track=f"page:topic-{t['id']}")
 
 
+# Browse by Topic (topics.html): the one place for every subject, the topic guides and the big subject pages together
+# (outside navigation review, Ifan 28 Nov 2026, item 2: "Topics Overview" and "Topic guides" were two pages; the old
+# Topics Overview address, /en/explore-topics, now forwards here).
+TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "topic-buildings.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html"]
+TOPIC_SUBJECT_NAMES = {"battles.html": ("Battles of Wales", "Brwydrau Cymru"), "castles.html": ("Castles of Wales", "Cestyll Cymru"), "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
+                       "symbols.html": ("Symbols and traditions", "Symbolau a thraddodiadau"), "firsts.html": ("Welsh world firsts", "Cymru oedd y cyntaf"), "topic-buildings.html": ("Houses and buildings", "Tai ac adeiladau"),
+                       "towns.html": ("Towns and villages", "Trefi a phentrefi"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
+                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("The Welsh language", "Yr iaith Gymraeg")}
+TOPIC_SUBJECT_LINES = {"towns.html": ("Find your own town or village: its history and what its name means.", "Dewch o hyd i’ch tref neu’ch pentref: ei hanes ac ystyr ei enw."),
+                       "saints.html": ("The saints of Wales, from Dewi to Dwynwen, and the churches named after them.", "Seintiau Cymru, o Ddewi i Ddwynwen, a’r eglwysi a enwyd ar eu hôl."),
+                       "kings.html": ("Every kingdom of Wales and the kings and princes who ruled it.", "Pob teyrnas yng Nghymru a’r brenhinoedd a’r tywysogion a’i rheolodd.")}
+
+
 def topics_page(have):
     cards = "".join(f'<a href="topic-{t["id"]}.html" style="--c:{g["COL"][t["era"]]}"><span class="n">{bi("Topic guide", "Canllaw pwnc")}{g["new_tag"]("topic", t["id"])}</span><b>{bi(t["en"], t["cy"])}</b><span class="d">{bi(t["sEn"], t["sCy"])}</span></a>' for t in g["AD"].newest("topic", TP.TOPICS, ties="keep"))
-    main = (g["hero"]("industrial", crumbs(), "book", "Reference", "Cyfeirlyfr", "Topic guides", "Canllawiau pwnc",
-                      "Follow one thread through the whole of Welsh history: the language, faith, law, war, industry, the countryside, women, music and poetry, the Welsh abroad, science and sport.",
-                      "Dilynwch un edefyn drwy hanes Cymru i gyd: yr iaith, ffydd, cyfraith, rhyfel, diwydiant, cefn gwlad, menywod, cerdd a barddoniaeth, y Cymry ar wasgar, gwyddoniaeth a chwaraeon.", art="book")
-            + g["section"](f'<div class="ref-desk">{cards}</div>', top=True))
-    return g["page"]("topics.html", "Topic guides to Welsh history · History of Wales",
-                     "Guides to the big themes of Welsh history: the Welsh language, faith, law, war, industry, farming, women, music and poetry, the Welsh abroad, science and sport.",
-                     main, era="industrial", og_type="website", ld=ld_article("Topic guides to Welsh history", "The big themes of Welsh history"), active="reference.html", track="page:topics")
+    def line(h):
+        t = TOPIC_SUBJECT_LINES.get(h) or SECTION_LINES.get(h)
+        return f'<span class="d">{bi(*t)}</span>' if t else ""
+    subj = "".join(f'<a href="{h}" style="--c:{g["COL"]["medieval"]}"><span class="n">{bi("Subject page", "Tudalen pwnc")}</span><b>{bi(*TOPIC_SUBJECT_NAMES[h])}</b>{line(h)}</a>'
+                   for h in TOPIC_SUBJECTS if exists(h, have))
+    jump = (f'<nav class="chips tp-jump" aria-label="On this page‖Ar y dudalen hon"><a class="chip" href="#guides">{bi("Topic guides", "Canllawiau pwnc")}</a>'
+            f'<a class="chip" href="#subjects">{bi("Subject pages", "Tudalennau pwnc")}</a><a class="chip" href="browse.html">{bi("Every page, A to Z", "Pob tudalen, A i Y")}</a></nav>')
+    main = (g["hero"]("industrial", crumbs(), "book", "Start here", "Dechrau yma", "Browse by Topic", "Pori fesul Pwnc",
+                      "Pick the subject that interests you and follow it through the whole of Welsh history: coal and industry, sport, women, music and poetry, faith, law, war, the language, the Welsh abroad, science, castles, battles and your own town.",
+                      "Dewiswch y pwnc sydd o ddiddordeb i chi a’i ddilyn drwy hanes Cymru i gyd: glo a diwydiant, chwaraeon, menywod, cerdd a barddoniaeth, ffydd, cyfraith, rhyfel, yr iaith, y Cymry ar wasgar, gwyddoniaeth, cestyll, brwydrau a’ch tref eich hun.", art="book")
+            + g["section"](jump + f'<h2 id="guides">{bi("Topic Guides", "Canllawiau Pwnc")}</h2><p>{bi("Each guide follows one thread from the beginning to today, with the long reads to start with, the people, the key moments and the places to visit.", "Mae pob canllaw yn dilyn un edefyn o’r dechrau hyd heddiw, gyda’r erthyglau i ddechrau â nhw, y bobl, yr eiliadau allweddol a’r lleoedd i ymweld â nhw.")}</p>'
+                           f'<div class="ref-desk">{cards}</div>'
+                           f'<h2 id="subjects">{bi("Subject Pages", "Tudalennau Pwnc")}</h2><p>{bi("The big subjects that each have a page, a map or a list of their own.", "Y pynciau mawr sydd â thudalen, map neu restr eu hunain.")}</p>'
+                           f'<div class="ref-desk">{subj}</div>', top=True))
+    return g["page"]("topics.html", "Browse Welsh history by topic · History of Wales",
+                     "Browse Welsh history by topic: coal and industry, sport, women, music, faith, law, war, the Welsh language, the Welsh abroad, science, castles, battles and towns.",
+                     main, era="industrial", og_type="website", ld=ld_article("Browse Welsh history by topic", "The big themes of Welsh history"), active="topics.html", track="page:topics")
 
 
 TOPIC_CSS = """
@@ -853,7 +877,7 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("documents.html", "Key documents", "Dogfennau allweddol", "The words of the treaties, letters and laws that shaped Wales.", "Geiriau’r cytundebau, y llythyrau a’r deddfau a luniodd Gymru.", "tudor"),
     ("sites.html", "Historic sites map", "Map safleoedd hanesyddol", "Hillforts, burial chambers, standing stones, Roman forts, abbeys and holy wells.", "Bryngaerau, cromlechi, meini hirion, caerau Rhufeinig, abatai a ffynhonnau sanctaidd.", "ancient"),
     ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd", "Watch the map of Wales change from the four peoples to today.", "Gwyliwch fap Cymru’n newid o’r pedwar llwyth hyd heddiw.", "roman"),
-    ("topics.html", "Topic guides", "Canllawiau pwnc", "Faith, industry, law, music, women, war and the Welsh abroad.", "Ffydd, diwydiant, cyfraith, cerddoriaeth, menywod, rhyfel a’r Cymry ar wasgar.", "industrial"),
+    ("topics.html", "Browse by topic", "Pori fesul pwnc", "Topic guides and subject pages: industry, sport, women, music, faith, law, war, castles and more.", "Canllawiau a thudalennau pwnc: diwydiant, chwaraeon, menywod, cerddoriaeth, ffydd, cyfraith, rhyfel, cestyll a mwy.", "industrial"),
     ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The old Welsh poems, tales, laws and chronicles, each with its own page.", "Yr hen gerddi, chwedlau, cyfreithiau a chroniclau Cymraeg, pob un â’i dudalen ei hun.", "medieval"),
     ("courts.html", "Wales in 3D", "Cymru mewn 3D", "Castles, princes’ courts, abbeys and ancient monuments, rebuilt in 3D.", "Cestyll, llysoedd y tywysogion, abatai a henebion hynafol, wedi’u hailgodi mewn 3D.", "medieval"),
     ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion", "Every ruler of every Welsh kingdom, in order.", "Pob rheolwr ym mhob teyrnas Gymreig, yn eu trefn.", "kings"),
@@ -937,7 +961,7 @@ def search_items():
 # ---------- section pages: one for each Menu heading that had none (Ifan, 25 Nov 2026) ----------
 # Each home card opens a page whose big title is the section's name, listing every page under that heading in the Menu.
 SECTION_PAGES = {   # Menu heading (English) -> (page, era colour, picture taken from this page)
-    "Topics": ("explore-topics.html", "medieval", "castles.html"),
+    # "Topics" has no section page of its own now: its heading opens Browse by Topic, topics.html (Ifan, 28 Nov 2026)
     "Stories and Legends": ("explore-stories.html", "saints", "legends.html"),
     "Places and Maps": ("explore-places.html", "roman", "map.html"),
     "In 3D and Pictures": ("explore-3d.html", "glyndwr", "courts.html"),

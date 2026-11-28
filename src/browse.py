@@ -86,8 +86,39 @@ def items(index, pages):
         seen.add(u)
         kind = next(k for k, _, _, test in KINDS if test(x))
         era = "" if kind == "towns" else (x.get("e") or "")  # a town has no single age (its search entry only borrows a colour)
-        out.append(dict(u=u, kind=kind, era=era, en=x["t"], cy=x["c"] or x["t"], yen=x["y"][0], ycy=x["y"][1]))
+        out.append(dict(u=u, kind=kind, k=x["k"], era=era, en=x["t"], cy=x["c"] or x["t"], yen=x["y"][0], ycy=x["y"][1]))
+    _tell_apart(out)
     return out
+
+
+# What a page is, said after its name when two or more pages share one ("Aberfan, the event", "Aberfan, the village",
+# "Aberfan, long read"): different pages to tell apart, not copies (outside navigation review, Ifan 28 Nov 2026, item 9).
+WHAT = {"person": ("person", "person"), "event": ("event", "digwyddiad"), "place": ("historic place", "lle hanesyddol"), "town": ("town or village", "tref neu bentref"),
+        "story": ("long read", "erthygl"), "topic": ("topic guide", "canllaw pwnc"), "era": ("age", "oes"), "trail": ("trail", "llwybr"), "legend": ("legend", "chwedl"),
+        "text": ("old text", "hen destun"), "book": ("old book", "hen lyfr"), "battle": ("battle", "brwydr"), "mabinogi": ("Mabinogion tale", "chwedl y Mabinogion"),
+        "saint": ("saint", "sant"), "kingdom": ("kingdom", "teyrnas"), "visit": ("day out", "diwrnod allan"), "pack": ("teacher pack", "pecyn athrawon"), "court": ("in 3D", "mewn 3D")}
+
+
+def _what(x, cy):
+    k = "battle" if x["u"].startswith("battle-") else "mabinogi" if x["u"].startswith("mabinogi-") else x["u"].split("-")[0] if x["k"] == "page" else x["k"]
+    w = WHAT.get(k) or WHAT.get(x["k"])
+    return (w[1] if cy else w[0]) if w else ""
+
+
+def _tell_apart(entries):
+    for lang, key in (("en", _key_en), ("cy", _key_cy)):
+        same = {}
+        for x in entries:
+            same.setdefault(key(x[lang]), []).append(x)
+        for xs in same.values():
+            if len(xs) < 2:
+                continue
+            labels = [_what(x, lang == "cy") for x in xs]
+            for x, w in zip(xs, labels):
+                if not w or labels.count(w) > 1:   # two of the same kind as well: their dates or book tell them apart
+                    w = ", ".join(v for v in (w, x["ycy" if lang == "cy" else "yen"]) if v)
+                if w:
+                    x[lang] = f"{x[lang]} ({w})"
 
 
 def _list(entries, lang):
@@ -143,13 +174,31 @@ def page(index, pages):
                       f"All {n:,} people, events, places, towns, long reads, tales and old texts on the site in one list. Tap a letter, choose a kind or an age, or type to narrow it down.",
                       f"Pob un o’r {n:,} o bobl, digwyddiadau, lleoedd, trefi, erthyglau, chwedlau a hen destunau ar y wefan mewn un rhestr. Tapiwch lythyren, dewiswch fath neu oes, neu teipiwch i’w chulhau.",
                       art="book")
-            + g["section"](tools + _list(entries, "en") + _list(entries, "cy") + none, top=True))
+            + g["section"](begin(n) + tools + _list(entries, "en") + _list(entries, "cy") + none, top=True))
     return g["page"]("browse.html", "Browse everything, A to Z · History of Wales",
                      f"Every page on History of Wales in one A to Z: {n_kind['people']} people, {n_kind['events']} events, {n_kind['places']} historic places, {n_kind['towns']} towns and villages, long reads, tales and old Welsh texts.",
                      main, era="kings", active="reference.html", track="page:browse", extra=JS)
 
 
+# "Not sure where to begin?": a few ways in above the long list (outside navigation review, Ifan 28 Nov 2026, item 11)
+BEGIN = [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud", "The whole story in one short read, with a map that changes as you go.", "Yr hanes cyfan mewn un darn byr, gyda map sy’n newid wrth i chi fynd."),
+         ("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", "From the Ice Age to the Senedd, one age at a time.", "O Oes yr Iâ i’r Senedd, fesul oes."),
+         ("topics.html", "Browse by topic", "Pori fesul pwnc", "Follow one subject: coal, sport, women, faith, castles, music and more.", "Dilyn un pwnc: glo, chwaraeon, menywod, ffydd, cestyll, cerddoriaeth a mwy."),
+         ("towns.html", "Your town or village", "Eich tref neu bentref", "Find the history of where you live, and what its name means.", "Dewch o hyd i hanes eich bro, ac ystyr ei henw."),
+         ("people.html", "People", "Pobl", "Kings, saints, poets, rebels and sporting heroes.", "Brenhinoedd, seintiau, beirdd, gwrthryfelwyr ac arwyr y byd chwaraeon."),
+         ("stories.html", "Long reads", "Erthyglau", "The big stories of Welsh history, each told in full.", "Straeon mawr hanes Cymru, pob un yn llawn.")]
+
+
+def begin(n):
+    bi, e = g["bi"], g["e"]
+    cards = "".join(f'<a href="{h}"><b>{bi(te, tc)}</b><span class="d">{bi(de, dc)}</span></a>' for h, te, tc, de, dc in BEGIN)
+    return (f'<div class="bz-begin"><h2>{bi("Not Sure Where to Begin?", "Ddim yn Siŵr Ble i Ddechrau?")}</h2>'
+            f'<p>{bi(f"There are {n:,} pages in the list below. If you are new here, start with one of these.", f"Mae {n:,} o dudalennau yn y rhestr isod. Os ydych chi’n newydd yma, dechreuwch gydag un o’r rhain.")}</p>'
+            f'<div class="ref-desk">{cards}</div></div>')
+
+
 CSS = """
+.bz-begin{margin:0 0 1.6rem}.bz-begin h2{margin:0 0 .3rem}.bz-begin p{margin:0 0 .8rem;color:var(--muted)}
 .ref-letters.bz-letters{position:sticky;top:3.6rem;z-index:5;background:var(--night,#0b0e16);padding:.5rem 0;margin-bottom:1rem}
 .bz-list{list-style:none;margin:0;padding:0;columns:3 16rem;column-gap:2rem}
 .bz-list li{break-inside:avoid;padding:.32rem 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);display:flex;flex-wrap:wrap;gap:.1rem .5rem;align-items:baseline}

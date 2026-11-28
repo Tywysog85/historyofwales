@@ -1578,3 +1578,19 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   .marquee .track { font-size: 2.3rem }
   main.home > #chapters { padding-top: 1.5rem }
 }
+/* The Menu's big list: each choice has a short line on what is there (outside navigation review, Ifan 28 Nov 2026) */
+.menu-big .m-t { display: grid; gap: .1rem }
+.menu-big .m-why { font: 500 .8rem/1.3 var(--f-body); color: var(--muted); letter-spacing: 0; word-spacing: 0 }
+.menu-big a:hover .m-why, .menu-big a.on .m-why { color: var(--muted) }
+@media (max-width: 760px) { .menu-big .m-why { font-size: .78rem } }
+/* Home: the ways in beside "Read Wales in 10 minutes" (outside navigation review, Ifan 28 Nov 2026): wrap down the page on phones */
+.begin .begin-ways { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: var(--begin-gap) }
+.begin .pill-small { min-height: 44px; padding: .5rem 1.05rem; font-size: .95rem }
+@media (max-width: 640px) { .begin .begin-ways { grid-template-columns: 1fr 1fr; width: 100% } .begin .pill-small { justify-content: center; font-size: .92rem; padding: .5rem .7rem } .begin .begin-ways .pill-small:first-child { grid-column: 1 / -1 } }
+/* the long read's "next" button says it carries on the subject (outside navigation review, Ifan 28 Nov 2026) */
+.pager .pg-why { display: block; font-size: .72rem; font-weight: 500; opacity: .8; letter-spacing: .02em }
+/* What's new on the home page: the pages an update names, each a link */
+.news-box .n-group { margin: .1rem 0 .5rem; font-size: .88rem }
+.news-box .n-group summary { cursor: pointer; color: var(--muted) }
+.news-box .n-group ul { margin: .3rem 0 0; padding-left: 1.1rem; display: grid; gap: .15rem }
+.news-box .n-more { display: inline-block; margin: .1rem 0 .5rem; font-size: .88rem; font-weight: 600 }

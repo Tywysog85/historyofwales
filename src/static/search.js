@@ -145,10 +145,9 @@
     try { localStorage.setItem(RECENT, JSON.stringify(r.slice(0, 7))); } catch (e) {}
   })();
   /* Words to try: each one is a search, so a tap fills the box and shows what search can do. */
-  var TRY = [["Owain Glyndŵr", "Owain Glyndŵr"], ["Llywelyn", "Llywelyn"], ["Hywel Dda", "Hywel Dda"], ["Arthur", "Arthur"], ["Castles of Wales", "Cestyll Cymru"],
+  var TRY = [["Coal mining", "Glo"], ["Welsh castles", "Cestyll Cymru"], ["Owain Glyndŵr", "Owain Glyndŵr"], ["Llywelyn", "Llywelyn"], ["Hywel Dda", "Hywel Dda"], ["Arthur", "Arthur"], ["Women", "Menywod"], ["Rugby", "Rygbi"],
     ["Mabinogion", "Mabinogi"], ["Saint David", "Dewi Sant"], ["Merthyr", "Merthyr"], ["Tryweryn", "Tryweryn"], ["1282", "1282"]];
-  var BROWSE = [["browse.html", "Everything, A to Z", "Popeth, A i Y"], ["timeline.html", "Timeline", "Llinell amser"], ["people.html", "People", "Pobl"], ["map.html", "Map", "Map"], ["stories.html", "Long reads", "Erthyglau"],
-    ["topics.html", "Topic guides", "Canllawiau pwnc"], ["a-z.html", "A–Z of words", "Geiriau A–Y"], ["towns.html", "Towns and villages", "Trefi a phentrefi"]];
+  var BROWSE = [["browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"], ["topics.html", "Browse by topic", "Pori fesul pwnc"], ["wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"], ["timeline.html", "Timeline", "Llinell amser"], ["people.html", "People", "Pobl"], ["map.html", "Map", "Map"], ["stories.html", "Long reads", "Erthyglau"], ["a-z.html", "A–Z of words", "Geiriau A–Y"], ["towns.html", "Towns and villages", "Trefi a phentrefi"]];
   function start() {
     var here = location.pathname, out = "", r = recent().filter(function (x) { return x.p !== here; }).slice(0, 5);
     if (r.length) out += '<li class="sx-sec"><p class="sx-h">' + T("Pages you looked at recently", "Tudalennau a welsoch yn ddiweddar") + '</p><div class="sx-recent">' +
@@ -238,6 +237,8 @@
     shut = [].filter.call(document.body.children, function (el) { return el !== box && !el.inert; });
     shut.forEach(function (el) { el.inert = true; });
     box.hidden = false; document.body.style.overflow = "hidden"; inp.focus(); inp.select();
+    /* the suggestions show straight away, before the search index has loaded (outside navigation review, Ifan 28 Nov 2026: the panel was empty at first) */
+    if (!inp.value.trim()) box.querySelector(".sx-list").innerHTML = start();
     /* a failed load says what went wrong and offers to try again (site check, 26 Nov 2026): offline only when the browser is offline */
     (function tryLoad() {
       load().then(function () { render(); }, function () {

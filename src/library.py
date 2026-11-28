@@ -794,6 +794,11 @@ CSS = """
 .lib-book .tx{padding:.9rem 1rem 1rem}.lib-book h3{font-family:var(--f-display);font-size:1.3rem;margin:0 0 .15rem}.lib-book:hover h3{text-decoration:underline}
 .lib-book .meta{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 .45rem}
 .lib-book p{margin:0;color:var(--muted)}
+.lib-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin:.25rem 0 .45rem}.lib-tag{font:600 .72rem/1.2 var(--f-body);padding:.18rem .5rem;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:color-mix(in srgb,var(--gold,#c9a14a) 14%,transparent)}
+.lib-start{margin:0 0 1.8rem;padding:1.1rem 1.2rem;border:1px solid var(--edge);border-left:4px solid var(--gold,#c9a14a);border-radius:var(--r);background:var(--card)}.lib-start h2{margin:0 0 .3rem}.lib-start>p{margin:0 0 .9rem;color:var(--muted)}
+.lib-start-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.8rem}
+.lib-start-card{display:grid;align-content:start;gap:.2rem;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:inherit}.lib-start-card b{font-family:var(--f-display);font-size:1.15rem}
+.lib-start-card .d{color:var(--muted);font-size:.92rem}.lib-start-card .go{font-weight:600;font-size:.88rem;margin-top:.3rem;color:var(--gold,#c9a14a)}.lib-start-card:hover b{text-decoration:underline}
 .lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
 .lib-toc a{display:grid;grid-template-columns:2.4rem 1fr auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
 .lib-toc a:hover b{text-decoration:underline}
@@ -1012,6 +1017,45 @@ def _dicts_html():
             f'<div class="lib-books">{_cards(BO.oldest_first(SCANS, lambda x: x[2]))}</div>')
 
 
+def lang_tags(b):
+    """Easy-to-scan labels for what language a book is in (outside navigation review, Ifan 28 Nov 2026, item 16)."""
+    if b.get("welshOnly"):
+        t = [("Welsh original", "Y Gymraeg wreiddiol")]
+    elif b.get("latinOnly"):
+        t = [("Latin original", "Y Lladin wreiddiol")]
+    elif b.get("englishOnly"):
+        t = [("Written in English", "Wedi’i ysgrifennu yn Saesneg")]
+    else:
+        o = b.get("orig", ("Welsh",))[0]
+        t = [(f"{o} original", "Y Lladin wreiddiol" if o == "Latin" else "Y Gymraeg wreiddiol"), ("English translation", "Cyfieithiad Saesneg")]
+    return '<span class="lib-tags">' + "".join(f'<span class="lib-tag">{bi(en, cy)}</span>' for en, cy in t) + "</span>"
+
+
+# "New to these books? Start here": four books that are easy to begin, each with why (outside navigation review, item 16)
+START = [("mabinogion", "The famous tales of Wales. Begin with the first, Pwyll, Prince of Dyfed: a story you can read in one sitting.",
+          "Chwedlau enwog Cymru. Dechreuwch gyda’r gyntaf, Pwyll Pendefig Dyfed: stori i’w darllen ar un eisteddiad."),
+         ("hanes-gruffudd-ap-cynan", "The shortest life of a Welsh king in the library, in three parts: Gruffudd ap Cynan’s wars to win back Gwynedd.",
+          "Buchedd fyrraf brenin Cymreig yn y llyfrgell, mewn tair rhan: rhyfeloedd Gruffudd ap Cynan i ennill Gwynedd yn ôl."),
+         ("brut-tywysogion", "The chronicle of the princes, year by year from AD 681 to 1282. Dip into any century you like.",
+          "Cronicl y tywysogion, fesul blwyddyn o 681 OC hyd 1282. Ewch i unrhyw ganrif a fynnwch."),
+         ("meddygon-myddfai", "The Lady of the Lake and the remedies of the old healers of Myddfai, in short entries.",
+          "Arglwyddes y Llyn a meddyginiaethau hen feddygon Myddfai, mewn cofnodion byr.")]
+
+
+def start_box():
+    cards = ""
+    for i, en, cy in START:
+        b = BY_ID.get(i)
+        if not b or not b.get("chapters"):
+            continue
+        first = b["chapters"][0]
+        cards += (f'<a class="lib-start-card" href="{ch_href(b, first)}"><b>{bi(b["en"], b["cy"])}</b>{lang_tags(b)}'
+                  f'<span class="d">{bi(en, cy)}</span><span class="go">{bi("Start reading: " + first["en"], "Dechrau darllen: " + first["cy"])} →</span></a>')
+    return (f'<div class="lib-start"><h2 id="start">{bi("New to These Books? Start Here", "Yn Newydd i’r Llyfrau Hyn? Dechreuwch Yma")}</h2>'
+            f'<p>{bi("Every book below is printed whole, so some are very long. These four are the easiest to begin, and each opens at its first part.", "Mae pob llyfr isod wedi’i argraffu’n gyfan, felly mae rhai yn hir iawn. Y pedwar hyn yw’r hawsaf i ddechrau arnynt, ac mae pob un yn agor ar ei ran gyntaf.")}</p>'
+            f'<div class="lib-start-row">{cards}</div></div>')
+
+
 def hub_page():
     hero, section, page, card_pic = g["hero"], g["section"], g["page"], g["card_pic"]
     cards, shelf = "", None
@@ -1024,7 +1068,7 @@ def hub_page():
         img = f'<img src="{pic[0]}" alt="" loading="lazy" decoding="async" style="object-position:{pic[1]}" onerror="this.remove()">' if pic else ""
         n = len(b["chapters"])
         w = sum(words(c) for c in b["chapters"])
-        cards += (f'<a class="lib-book" href="library-{b["id"]}.html"><span class="th">{img}</span><span class="tx"><h3>{bi(b["en"], b["cy"])}</h3>'
+        cards += (f'<a class="lib-book" href="library-{b["id"]}.html"><span class="th">{img}</span><span class="tx"><h3>{bi(b["en"], b["cy"])}</h3>{lang_tags(b)}'
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
@@ -1035,7 +1079,7 @@ def hub_page():
                  "Library", "Llyfrgell",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
                  "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, Cymraeg y llawysgrifau wrth ochr yr hen gyfieithiadau Saesneg.", art="book")
-            + section(g["paras"](intro_en, intro_cy)
+            + section(start_box() + g["paras"](intro_en, intro_cy)
                       + '<nav class="chips l-jump" aria-label="Kinds of book‖Mathau o lyfr">' + "".join(f'<a class="chip" href="#{sid}">{bi(en, cy)}</a>' for sid, en, cy, _ in SHELVES if any(b["shelf"] == sid for b in BOOKS))
                       + f'<a class="chip" href="#dictionaries">{bi("Dictionaries", "Geiriaduron")}</a><a class="chip" href="#scans">{bi("Scans", "Sganiau")}</a></nav>'
                       + cards + "</div>" + _dicts_html()
@@ -1193,9 +1237,32 @@ def search_items():
             en, cy = sub_lines(b, c)
             alias_en = f' ({c["cy"]})' if c["cy"] != c["en"] else ""
             alias_cy = f' ({c["en"]})' if c["cy"] != c["en"] else ""
-            out.append(dict(k="text", t=c["en"] + alias_en, c=c["cy"] + alias_cy, u=ch_href(b, c), y=[_short(b["en"]), _short(b["cy"])],
+            ten, tcy = standalone(b, c)
+            out.append(dict(k="text", t=ten + alias_en, c=tcy + alias_cy, u=ch_href(b, c), y=[_short(b["en"]), _short(b["cy"])],
                             b=[en[:220], cy[:220]], e=b["era"]))
     return out
+
+
+# A part's name that means nothing outside its book ("A", "Preface", "Part 2"): search and Browse everything name the
+# book as well, "Enwogion Cymru: A entries" (outside navigation review, Ifan 28 Nov 2026, item 10).
+_BARE = re.compile(r"^(?:[A-ZÂÊÎÔÛŴŶ]{1,2}|[A-Z][a-z]?|(?:preface|introduction|rhagymadrodd|rhagair|cyflwyniad|contents|index|appendix|notes|chapter|book|part|rhan|pennod|llyfr)\b.{0,12}|[IVXLC]+\.?)$", re.I)
+
+
+def standalone(b, c):
+    """(English, Welsh) names of a book's part that make sense on their own, in a list of the whole site."""
+    letter = re.compile(r"^[A-ZÂŴŶ](?:\s*[–-]\s*[A-ZÂŴŶ])?$")
+    dictionary = any(letter.match(x["en"].strip()) for x in b["chapters"])   # a book in alphabetical parts (Enwogion Cymru)
+    out = []
+    for n, book, word in ((c["en"].strip(), _short(b["en"]), "{b}: {n} entries"), (c["cy"].strip(), _short(b["cy"]), "{b}: cofnodion {n}")):
+        if book.lower() in n.lower():
+            out.append(n)
+        elif letter.match(n):
+            out.append(word.format(b=book, n=n))
+        elif dictionary or _BARE.match(n):
+            out.append(f"{book}: {n}")
+        else:
+            out.append(n)
+    return out[0], out[1]
 
 
 def _short(book):
