@@ -163,3 +163,6 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 
 ### A new dam or reservoir page (28 Nov 2026)
 Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.
+
+### A hub page in the Menu (28 Nov 2026)
+Copy `src/damshub.py` (setup(globals()) + page(), cards at the top with `see_pic`, story below with `prose_bi`): import and `setup` it in build.py beside `overseas`, add `pages["x.html"] = M.page()`, put the link in `NAV_GROUPS` and the footer `explore` list, its section prefix in `src/menuon.py` BIG, a line in `SECTION_LINES` (src/refpages.py) and a picture in `src/pictures.py`. A new dam page joins the hub by adding its id to `damshub.PLACES`.
