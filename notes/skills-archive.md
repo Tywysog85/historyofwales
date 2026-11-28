@@ -2393,7 +2393,7 @@ Add its map entry, links, people and picture to `src/dams.py` (places3.py and pi
 - One file per place: `src/place_long_cathedral_<placeid>.py` (LONG + CITES, place_long format), named in `CATHEDRALS` in `src/place_long.py`.
 - An older place page is rebuilt there: delete its LONG in `place_long_<age>.py` and GROW in `place_grow_<age>.py`; rename the place in `src/data.py` if needed.
 - Cadw full listing reports (`cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`) and British History Online (Lewis 1833) download fine from the cloud; Coflein gives 403.
-- List and progress: `notes/cathedrals-abbeys-todo.md`.
+- Hub page /en/churches is `src/churches.py` (cards in `GROUPS`, story below). List and progress: `notes/cathedrals-abbeys-todo.md`.
 
 ### Newcomer navigation (28 Nov 2026)
 - Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
