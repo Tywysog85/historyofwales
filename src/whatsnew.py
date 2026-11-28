@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Gwenllian ferch Llywelyn: the lost princess of Wales", "Gwenllian ferch Llywelyn: tywysoges goll Cymru",
+     "A ten-minute read on Gwenllian, the only child of Llywelyn the Last and Eleanor de Montfort: born at Aber in 1282, carried as a baby to Sempringham in Lincolnshire, where she lived for fifty-four years, and given back her name by Wales on Carnedd Gwenllian.",
+     "Darlleniad deg munud am Gwenllian, unig blentyn Llywelyn ein Llyw Olaf ac Eleanor de Montfort: ei geni yn Aber yn 1282, ei chludo’n faban i Sempringham yn swydd Lincoln, lle bu fyw am bum deg pedair blynedd, a Chymru’n rhoi ei henw yn ôl iddi ar Garnedd Gwenllian.",
+     "person-gwenllian-ferch-llywelyn.html"),
     ("2026-11-27", "Glyndyfrdwy in 3D: where Owain Glyndŵr was proclaimed Prince of Wales", "Glyndyfrdwy mewn 3D: lle cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru",
      "I have built Glyndyfrdwy in 3D as it was on 16 September 1400, the day Owain was proclaimed Prince of Wales: his moated manor and its gate, the hall, the farmyard, the harvest field, the deer park and Owain Glyndŵr’s Mount above the Dee.",
      "Rwyf wedi adeiladu Glyndyfrdwy mewn 3D fel yr oedd ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain yn Dywysog Cymru: ei faenor yn ei ffos a’i phorth, y neuadd, y buarth, cae’r cynhaeaf, y parc ceirw a Mwnt Owain Glyndŵr uwchben Dyfrdwy.",

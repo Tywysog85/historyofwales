@@ -412,7 +412,6 @@ people/gwallog
 people/gwenallt
 people/gwenddolau
 people/gwenhwyfar
-people/gwenllian-ferch-llywelyn
 people/gwrhyr
 people/gwyddfarch
 people/gwyddno-garanhir

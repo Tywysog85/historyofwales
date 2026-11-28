@@ -19,14 +19,4 @@ GROW["dafydd-ap-llywelyn"] = dict(en=[
     "Mewn cam beiddgar apeliodd at y Pab Innocent IV, gan bledio bod ei rieni wedi’i osod dan nawdd arbennig y Sanctaidd Le, a chymerodd y Pab ei ochr yn erbyn brenin Lloegr. Wedi ei farw rhannodd ei neiaint Llywelyn ap Gruffudd ac Owain Goch Wynedd rhyngddyn nhw, ac ar 30 Ebrill 1247 cyfarfuant â Harri III yn Woodstock i wneud telerau.[[cite:g45-lloyd2-dafydd,g05-dwb-dafydd1]]",
 ])
 
-GROW["gwenllian-ferch-llywelyn"] = dict(en=[
-    "## The court of her birth",
-    "Aber, where Gwenllian was born, was the seat of her father, Llywelyn ap Gruffudd. It guarded the old crossing over the Lafan Sands to Ynys Môn, where the Roman road from Chester crossed the river. Archaeologists digging beside the castle mound of Pen y Mwd in 1993 and 2010 found the walls and floor plan of a great medieval hall with large wings either side, a high-status building of the time of the princes; the Royal Commission identifies it as the llys, the princely court recorded at Aber through the thirteenth century.[[cite:ct-coflein-aber,g05-coflein-penymwd,g45-bbc-aber2010]]",
-    "It was at Aber, at Garth Celyn, in November 1282, when Gwenllian was five months old, that her father dated his proud answers to the Archbishop of Canterbury, and refused to give up the people his forefathers had protected since the days of Kamber son of Brutus.[[cite:ct-peckham,ct-hurlock]]",
-    "Her uncle Dafydd was taken in June 1283, and his family too fell into the king’s hands. Like Gwenllian, who was kept in the priory of Sempringham in Lincolnshire until she died in 1337, his many daughters ended their days in nunneries.[[cite:g05-stephenson,g05-dwb-dafydd3,g07-bbc-gwenllian]]",
-], cy=[
-    "## Llys ei geni",
-    "Aber, lle ganwyd Gwenllian, oedd llys ei thad, Llywelyn ap Gruffudd. Gwarchodai’r hen groesfan dros Draeth Lafan i Ynys Môn, lle croesai’r ffordd Rufeinig o Gaer yr afon. Wrth gloddio ger tomen gastell Pen y Mwd yn 1993 a 2010 daeth archaeolegwyr o hyd i waliau a chynllun llawr neuadd ganoloesol fawr gydag adenydd mawr bob ochr, adeilad statws uchel o oes y tywysogion; mae’r Comisiwn Brenhinol yn ei hadnabod fel y llys, llys y tywysogion a gofnodir yn Aber drwy’r drydedd ganrif ar ddeg.[[cite:ct-coflein-aber,g05-coflein-penymwd,g45-bbc-aber2010]]",
-    "Yn Aber, yng Ngarth Celyn, ym mis Tachwedd 1282, pan oedd Gwenllian yn bum mis oed, y dyddiodd ei thad ei atebion balch i Archesgob Caergaint, a gwrthod cefnu ar y bobl a amddiffynnodd ei gyndadau ers dyddiau Camber fab Brutus.[[cite:ct-peckham,ct-hurlock]]",
-    "Daliwyd ei hewythr Dafydd ym mis Mehefin 1283, a syrthiodd ei deulu yntau i ddwylo’r brenin. Fel Gwenllian, a gadwyd ym mhriordy Sempringham yn swydd Lincoln hyd ei marw yn 1337, gorffennodd ei ferched niferus eu dyddiau mewn lleiandai.[[cite:g05-stephenson,g05-dwb-dafydd3,g07-bbc-gwenllian]]",
-])
+GROW["gwenllian-ferch-llywelyn"] = dict(en=[], cy=[])  # 28 Nov 2026: folded into her full page in src/princes3.py
