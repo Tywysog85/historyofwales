@@ -59,7 +59,10 @@
     ".sx-chips button{font:inherit;font-size:.92rem;color:var(--ink);background:var(--slate-2);border:1px solid var(--line);border-radius:999px;padding:.4rem .85rem;cursor:pointer}" +
     ".sx-chips button:hover,.sx-chips button:focus-visible{border-color:var(--ink);outline:none}" +
     ".sx-list .sx-browse a{display:inline-block;padding:.35rem .1rem;border:0;border-radius:0;font-size:.95rem;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);margin-right:.6rem}" +
-    ".sx-list .sx-browse a:hover{background:none;text-decoration-color:var(--ink)}.sx-tip{font-size:.88rem;padding-top:.6rem}";
+    ".sx-list .sx-browse a:hover{background:none;text-decoration-color:var(--ink)}.sx-tip{font-size:.88rem;padding-top:.6rem}" +
+    ".sx-f{display:flex;flex-wrap:wrap;gap:.4rem;padding:.5rem .8rem .3rem}.sx-f button{font:inherit;font-size:.85rem;color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;cursor:pointer}" +
+    ".sx-f button[aria-pressed=true]{background:var(--ink);color:var(--night);border-color:var(--ink)}.sx-f button .n{opacity:.7;margin-left:.3rem;font-size:.78rem}" +
+    ".sx-start{margin:.2rem 0 .4rem;padding:.3rem 0 .4rem;border-bottom:1px solid var(--line)}.sx-start .sx-h{padding:.4rem .8rem 0;margin-bottom:.2rem}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   function load() {
@@ -162,6 +165,21 @@
   }
   /* 40 results at a time, with a "Show more" button for the rest (site check 27 Nov 2026) */
   var SHOW = 40, lastQ = "";
+  /* Filters on the results by kind, All first (outside navigation review, Ifan 28 Nov 2026, item 8) */
+  var FILT = [["", "All", "Y cyfan"], ["over", "Overviews", "Trosolygon", ["topic", "story", "era", "page", "map", "trail", "term", "question"]], ["people", "People", "Pobl", ["person", "ruler"]],
+    ["places", "Places", "Lleoedd", ["place", "town", "site"]], ["events", "Events", "Digwyddiadau", ["event", "battle", "doc"]], ["books", "Books and tales", "Llyfrau a chwedlau", ["text", "book", "legend"]]];
+  var kf = "";
+  function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && g[3].indexOf(x.k) >= 0; }
+  /* "Start here" for a broad search (item 6): the topic guide and the best long read or age among the results, so "coal" leads with Industry and Work */
+  function starters(all) {
+    if (all.length < 12 || ["person", "ruler", "place", "town", "battle", "site", "text", "book"].indexOf(all[0].k) >= 0) return [];   // a name was searched: it stays first
+    var out = [], take = function (ks) { for (var i = 0; i < all.length && i < 150; i++) if (ks.indexOf(all[i].k) >= 0 && out.indexOf(all[i]) < 0) { out.push(all[i]); return; } };
+    take(["story"]); take(["topic"]); take(["era"]);
+    return out.slice(0, 3);
+  }
+  function item(x, i) {
+    return '<li><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + (x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1])) + (x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
+  }
   function render(keep) {
     var q = box.querySelector("input").value, list = box.querySelector(".sx-list");
     if (!keep || q !== lastQ) SHOW = 40;
@@ -169,9 +187,19 @@
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); return; }
     if (!data) { list.innerHTML = '<li class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</li>"; return; }  // typed before the index arrived: load() renders again
-    var all = search(q), r = all.slice(0, SHOW), left = all.length - r.length;
-    list.innerHTML = (fixed && r.length ? '<li class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></li>" : "") + (r.length ? r.map(function (x, i) {
-      return '<li><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + (x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1])) + (x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
+    var found = search(q), counts = FILT.map(function (f) { return found.filter(function (x) { return inF(x, f[0]); }).length; });
+    if (kf && !counts[FILT.map(function (f) { return f[0]; }).indexOf(kf)]) kf = "";   // nothing of that kind for these words: show all
+    var all = found.filter(function (x) { return inF(x, kf); }), top = kf ? [] : starters(all);
+    all = top.concat(all.filter(function (x) { return top.indexOf(x) < 0; }));
+    var r = all.slice(0, SHOW), left = all.length - r.length;
+    var chips = found.length > 5 ? '<li class="sx-f" role="group" aria-label="' + T("Show only", "Dangos dim ond") + '">' + FILT.map(function (f, j) {
+      return counts[j] || !f[0] ? '<button type="button" data-kf="' + f[0] + '" aria-pressed="' + (kf === f[0]) + '">' + T(f[1], f[2]) + '<span class="n">' + counts[j] + "</span></button>" : "";
+    }).join("") + "</li>" : "";
+    list.innerHTML = chips + (fixed && r.length ? '<li class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></li>" : "") + (r.length ? r.map(function (x, i) {
+      var h = "";
+      if (top.length && i === 0) h = '<li class="sx-start"><p class="sx-h">' + T("Start here", "Dechrau yma") + "</p></li>";
+      if (top.length && i === top.length) h = '<li class="sx-start"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
+      return h + item(x, i);
     }).join("") : '<li class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</li>") +
       (left > 0 ? '<li class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></li>" : "");
     var mb = list.querySelector(".sx-more");
@@ -217,7 +245,7 @@
         if (ev.key === "ArrowUp" && i === 0) { box.querySelector("input").focus(); return; }
         var n = links[Math.min(links.length - 1, i + (ev.key === "ArrowDown" ? 1 : -1))]; n.focus(); active(links.indexOf(n));
       });
-      box.addEventListener("click", function (ev) { var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) setTimeout(close, 0); });
+      box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) setTimeout(close, 0); });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */
       box.addEventListener("keydown", function (ev) {
         if (ev.key === "Escape") { ev.preventDefault(); close(); return; }
