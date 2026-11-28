@@ -1,7 +1,7 @@
 {
-    "id":  "voicetrial-polly-28nov-2051",
+    "id":  "voicetrial-polly-28nov-2118",
     "branch":  "claude/project-thread-6sl6nq",
-    "finished":  "2026-11-28T21:05:11",
+    "finished":  "2026-11-28T21:25:10",
     "results":  {
                     "voicetrial":  "ok, pushed.   cymraeg-gwyneth: refused (UnrecognizedClientException) |   english-amy-respelt: refused (UnrecognizedClientException) |   english-brian-names-marked-cymraeg: refused (UnrecognizedClientException)"
                 },
