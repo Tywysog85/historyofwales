@@ -181,3 +181,7 @@ For a place the site already covers (e.g. Llanwddyn), grep `src/` for its cite k
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Town pages: a twin-named town does not take the other town's people (28 Nov 2026)
+- `_names()` in `src/townpages.py` no longer uses an English name with a county in brackets ("Newport (Pembrokeshire)"): the bare "Newport" had pulled W. H. Davies, Michael Sheen and the Chartists onto Trefdraeth. Add any real extra names to `TL.ALSO`.
+- Samuel Lewis's 1849 Wales dictionary has no Monmouthshire: for Rhymney, Bedwellty, Tredegar and the rest use his Topographical Dictionary of England (1848) on British History Online (`topographical-dict/england/pp…`).
