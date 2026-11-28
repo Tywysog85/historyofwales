@@ -227,25 +227,6 @@ GROW["bangor"] = dict(en=[
     "Gofynnodd yr Esgob Skevington, a gododd gorff yr eglwys a’r tŵr gorllewinol yn 1532, am gladdu ei galon ger delw Deiniol. Adferodd George Gilbert Scott y rhan ddwyreiniol rhwng 1868 a 1880, a gorffennwyd y tŵr canolog presennol gan A. D. R. Caroe yn 1966 a 1967.[[cite:lp-bangor-coflein,g23-cadw-bangorcath]]",
 ])
 
-GROW["llandaf"] = dict(en=[
-    "## The Book of Llandaf",
-    "The Book of Llandaf was written at Llandaf between about 1120 and 1140, in the days of Bishop Urban, and its compiler is said to have been Galfrid, Urban’s brother. It holds the Lives of Dyfrig, Teilo and Euddogwy, with the charters that go with them.[[cite:llandav-nlw,g74-rees-liber,g38-life-dubricius,g38-teilo-ll,ps-euddogwy]]",
-    "## Teilo of Penally",
-    "Teilo, also called Eliud, was born at Penally near Tenby, and as a pupil of Paulinus he became a close friend of Dewi. When the yellow plague came, about 547, he went with his monks through Cornwall, where King Geraint made him his confessor, to Samson at Dol in Brittany. The great orchard they planted there, some three miles long, is still called the orchards of Teilo and Samson.[[cite:ps-teilo,g63-lbs-teilo,g28-teilo-life]]",
-    "## Three bodies",
-    "Teilo died at Llandeilo Fawr, and his day is 9 February. On the night of his burial, the Life says, his body became three, so that Penally, Llandeilo Fawr and Llandaf could each keep him. His reputed skull is kept in a reliquary in the Teilo Chapel at Llandaf, brought back to the cathedral in 1994, and old glass shows him riding a stag.[[cite:g63-lbs-teilo,g38-teilo-ll,g28-llandaff-chapels,g28-bg-teilo]]",
-    "## Ffagan and the well",
-    "Bishop Urban began to rebuild the cathedral on a greater scale in 1120, and the first building was finished about 1170. After the Great Storm of 1703 and the fall of the roof in 1723, the old cathedral was restored from 1841 and reopened for worship in 1857. A German land-mine wrecked its roofs in January 1941, and it was restored again by 1960.[[cite:g04-cadw-llandaf,lp-llandaf-coflein]]",
-], cy=[
-    "## Llyfr Llandaf",
-    "Ysgrifennwyd Llyfr Llandaf yn Llandaf rhwng tua 1120 a 1140, yn nyddiau’r Esgob Urban, a dywedir mai Galfrid, brawd Urban, a’i lluniodd. Mae’n cynnwys bucheddau Dyfrig, Teilo ac Euddogwy, gyda’r siarteri sy’n perthyn iddynt.[[cite:llandav-nlw,g74-rees-liber,g38-life-dubricius,g38-teilo-ll,ps-euddogwy]]",
-    "## Teilo o Benalun",
-    "Ganed Teilo, a elwid hefyd yn Eliud, ym Mhenalun ger Dinbych-y-pysgod, ac yn ddisgybl i Bawlinus daeth yn gyfaill agos i Ddewi. Pan ddaeth y fad felen, tua 547, aeth gyda’i fynaich drwy Gernyw, lle gwnaeth y Brenin Geraint ef yn gyffeswr iddo, at Samson yn Dol yn Llydaw. Gelwir y berllan fawr a blannwyd ganddynt yno, rhyw dair milltir o hyd, yn berllannau Teilo a Samson hyd heddiw.[[cite:ps-teilo,g63-lbs-teilo,g28-teilo-life]]",
-    "## Tri chorff",
-    "Bu farw Teilo yn Llandeilo Fawr, a’i ddydd yw 9 Chwefror. Ar noson ei gladdu, medd y Fuchedd, trodd ei gorff yn dri, fel y gallai Penalun, Llandeilo Fawr a Llandaf bob un ei gadw. Cedwir ei benglog, yn ôl y gred, mewn creirfa yng Nghapel Teilo yn Llandaf, a ddygwyd yn ôl i’r eglwys gadeiriol yn 1994, ac mae hen wydr yn ei ddangos yn marchogaeth carw.[[cite:g63-lbs-teilo,g38-teilo-ll,g28-llandaff-chapels,g28-bg-teilo]]",
-    "## Ffagan a’r ffynnon",
-    "Dechreuodd yr Esgob Urban ailgodi’r eglwys gadeiriol ar raddfa fwy yn 1120, a gorffennwyd yr adeilad cyntaf tua 1170. Wedi Storm Fawr 1703 a chwymp y to yn 1723, adferwyd yr hen eglwys gadeiriol o 1841 ymlaen a’i hailagor i addoli yn 1857. Drylliodd ffrwydryn tir Almaenig ei thoeau ym mis Ionawr 1941, ac fe’i hadferwyd eto erbyn 1960.[[cite:g04-cadw-llandaf,lp-llandaf-coflein]]",
-])
 
 GROW["llanelwy"] = dict(en=[
     "## Cyndeyrn of Glasgow",

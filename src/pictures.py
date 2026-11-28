@@ -127,7 +127,9 @@ PAGE = {
     "story-coal.html": "g:place-blaenavon",
     "story-protest.html": "g:place-westgate",
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
+    "churches.html": "g:place-stdavids",  # Cathedrals Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
+    "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
     "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
     "person-love-jones-parry.html": "c:Vista de Gaiman.JPG",  # until the PC keeps his portrait (photos2.py); then take this out
@@ -145,6 +147,8 @@ PAGE = {
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
+    "story-pen-gwyn.html": "c:Robert Havell after John James Audubon, Great Auk, 1836, NGA 32482.jpg",  # the great auk, the first penguin (src/penguin.py)
+    "story-david-samwell.html": "c:Captainjamescookportrait.jpg@50% 25%",  # Cook, whose death Samwell saw (src/samwell.py)
     "story-tolkien-and-cymraeg.html": "g:trea-red-book",  # Tolkien and Cymraeg: the old Welsh books he loved
     "story-neglected-british-history.html": "g:holy-basingwerk",  # Petrie: the best text of Tysilio is in the Book of Basingwerk
     "story-peter-roberts-chronicle.html": "g:trea-red-book",  # Roberts: the Welsh Brut of the kings (src/defenders.py)
@@ -309,6 +313,7 @@ PAGE = {
     "court-conwy.html": "g:place-conwy",
     "court-dolbadarn.html": "g:place-dolbadarn",
     "court-strata-florida.html": "g:place-strataflorida",
+    "court-cwmhir.html": "g:holy-cwmhir",  # Ifan’s own Abbey Cwmhir in 3D (28 Nov 2026)
     "court-pentre-ifan.html": "g:place-pentreifan",
     "story-mabinogi.html": "g:trea-red-book",
     # the Mabinogi tale guides (src/mabinogi_tales.py)
@@ -370,6 +375,14 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Pen gwyn (src/penguin.py): the great auk, the first bird to be called the penguin
+    "Robert Havell after John James Audubon, Great Auk, 1836, NGA 32482.jpg": ("Robert Havell after John James Audubon, National Gallery of Art, Washington", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "The great auk, the first bird to be called the penguin, with the white mark on its black head: Robert Havell’s engraving of 1836 after John James Audubon",
+           "Y carfil mawr, yr aderyn cyntaf i’w alw’n bengwin, gyda’r nod gwyn ar ei ben du: ysgythriad Robert Havell yn 1836 ar ôl John James Audubon"),
+    # David Samwell (src/samwell.py): Captain James Cook by Nathaniel Dance, 1775
+    "Captainjamescookportrait.jpg": ("Nathaniel Dance-Holland", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Captain James Cook, painted by Nathaniel Dance in 1775, the year before he sailed on the voyage that David Samwell joined",
+           "Y Capten James Cook, wedi’i baentio gan Nathaniel Dance yn 1775, y flwyddyn cyn iddo hwylio ar y fordaith yr ymunodd David Samwell â hi"),
     # How Welsh Slate Roofed the World (src/slate.py): Dinorwig from the air
     "Chwarel Dinorwig World Heritage Site, from a drone 02.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
            "The Dinorwig quarry above Llanberis at sunset, seen from a drone in November 2022: its galleries and tips are part of the Slate Landscape World Heritage Site",

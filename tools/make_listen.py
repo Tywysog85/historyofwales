@@ -23,7 +23,8 @@ the player can jump to a heading. Pauses between paragraphs, before headings and
 voices are paced alike. The finished file is evened out in loudness (ffmpeg loudnorm) and saved as AAC (.m4a), which
 every browser plays, at 32 kbit/s mono: clear speech at about 14 MB an hour.
 
-Keys (GitHub repository secrets, never in the code): AZURE_SPEECH_KEY and AZURE_SPEECH_REGION for Microsoft;
+Keys (never in the code): AZURE_F0_KEY (+ AZURE_F0_REGION) for Microsoft, the FREE F0 resource only (Ifan, 28 Nov 2026:
+it cannot charge; 500,000 characters a month, 20 requests a minute, so one shard); the paid key is never read;
 ELEVENLABS_API_KEY for ElevenLabs. Kokoro and Piper are free and need none.
 """
 import array, glob, http.client, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, wave
@@ -232,7 +233,7 @@ class Azure(Engine):
         voice, _, mode = voice.partition("+")
         self.voice, self.lang, self.mode = voice, voice[:5], mode
         self.welsh = mode in ("cy", "cy2", "nia", "slow")
-        self.key, self.region = os.environ["AZURE_SPEECH_KEY"], os.environ.get("AZURE_SPEECH_REGION", "uksouth")
+        self.key, self.region = os.environ["AZURE_F0_KEY"], os.environ.get("AZURE_F0_REGION", "uksouth")  # free F0 only
         self.last = 0.0
 
     def ssml(self, parts):
@@ -411,7 +412,8 @@ def main():
         js, left = jobs(), []
         # a week's reading stops at the cap ("max_pounds"): long reads first (Ifan, 27 Nov 2026), then pages with no
         # sound at all, then pages whose words changed; each page's English and Welsh go together. The rest waits.
-        cap_chars = float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6
+        # free F0 (Ifan, 28 Nov 2026): "max_chars" a run keeps a month of weekly runs inside the 500,000 free characters
+        cap_chars = float(request().get("max_chars") or float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6)
         if sum(L.chars(by_id[x], lang) for x, lang in js) > cap_chars:
             ids = sorted({x for x, _ in js}, key=lambda x: (x not in {s["id"] for s in F.STORIES}, bool(L.MANIFEST.get(x)), x))
             keep, used = set(), 0
@@ -433,6 +435,12 @@ def main():
         return
     if cmd == "cap":  # stop a run that would cost more than "max_pounds" in listen_request.json (default £15)
         p = json.load(open(sys.argv[2], encoding="utf-8"))
+        if request().get("max_chars"):  # the free F0 key: nothing to pay, only the free characters to keep within
+            mc = int(request()["max_chars"])
+            print(f"This run: {p['count']} files, {p['chars']:,} characters on the FREE Azure key (cap {mc:,} a run, £0).")
+            if p["chars"] > mc:
+                raise SystemExit(f"STOPPED: {p['chars']:,} characters is over the {mc:,} cap. Nothing was recorded.")
+            return
         cap = float(request().get("max_pounds", 15))
         print(f"This run: {p['count']} files, {p['chars']:,} characters, about £{p['pounds']:.2f} (cap £{cap:.0f}).")
         if p.get("left_for_next_week"):
@@ -487,10 +495,10 @@ def main():
                  "sumEn": t["en"][0], "sumCy": (t.get("cy") or t["en"])[0], "pEn": t["en"][1:], "pCy": (t.get("cy") or t["en"])[1:]}
         else:
             x = by_id[s.get("id", "glyndwr")]
-        if os.environ.get("AZURE_SPEECH_KEY"):  # what Microsoft offers for English and Welsh, to choose from
-            region = os.environ.get("AZURE_SPEECH_REGION", "uksouth")
+        if os.environ.get("AZURE_F0_KEY"):  # what Microsoft offers for English and Welsh, to choose from
+            region = os.environ.get("AZURE_F0_REGION", "uksouth")
             req = urllib.request.Request(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
-                                         headers={"Ocp-Apim-Subscription-Key": os.environ["AZURE_SPEECH_KEY"]})
+                                         headers={"Ocp-Apim-Subscription-Key": os.environ["AZURE_F0_KEY"]})
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
                     vs = [v for v in json.loads(r.read()) if v.get("Locale") in ("en-GB", "cy-GB") or "cy-GB" in (v.get("SecondaryLocaleList") or [])]

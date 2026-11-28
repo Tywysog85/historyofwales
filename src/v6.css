@@ -54,6 +54,11 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 /* the narrowest phones (320 px): a smaller name and tighter spacing so the Menu button is never cut off (outside review, 19 Nov 2026) */
 @media (max-width: 360px) { .nav .wrap { gap: .3rem; padding-inline: 10px } .brand { font-size: 1rem } .brand svg { width: 1.1rem; height: 1.1rem } .lang button, .lang a { padding: .2rem .4rem } .menu-btn { padding: .65rem .65rem } }
 @media (max-width: 400px) { .journey-chip { display: none } }
+/* the narrowest phones, and bigger text on a phone (em, so a larger text setting counts): only the other language's
+   button shows, so Menu always fits (outside review, 28 Nov 2026, item 4: Menu was cut off at 320 px) */
+@media (max-width: 24em) { .nav .lang a[aria-current="true"] { display: none !important } .nav .wrap { gap: .3rem } }
+@media (max-width: 21em) { .nav .wrap { padding-inline: 8px } .brand { font-size: .95rem } .menu-btn { padding: .6rem .6rem } }
+@media (max-width: 17.5em) { .nav .brand { font-size: .8rem } .nav .brand svg { width: 1rem; height: 1rem } }
 
 .menu { position: fixed; inset: 0; z-index: 29; background: rgba(9,12,19,.97); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); overflow-y: auto; padding: calc(env(safe-area-inset-top, 0px) + 5.5rem) 0 3rem; animation: fade .25s ease both }
 .menu .wrap { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: start }
@@ -198,10 +203,10 @@ html.menu-open { overflow: hidden }
 .mq-coal { --mq: url(mq/coal.webp) } .mq-slate { --mq: url(mq/slate.webp) } .mq-song { --mq: url(mq/song.webp) }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 /* the Menu headings (Ifan, 21 Nov 2026; ten since 24 Nov 2026), each painted with one of the band pictures */
-.mq-people { --mq: url(mq/princes.webp) } .mq-places { --mq: url(mq/slate.webp) } .mq-books { --mq: url(mq/poets.webp) }
-.mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/dragons.webp?v=2) } .mq-media { --mq: url(mq/song.webp) }
+.mq-people { --mq: url(mq/princes.webp) } .mq-places { --mq: url(mq/towns.webp) } .mq-books { --mq: url(mq/poets.webp) }
+.mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/song.webp) } .mq-home { --mq: url(mq/dragons.webp?v=2) } .mq-media { --mq: url(mq/song.webp) }
 .mq-ages { --mq: url(mq/kings.webp) } .mq-start { --mq: url(mq/rebels.webp) } .mq-topics { --mq: url(mq/castles.webp) }
-.mq-stories { --mq: url(mq/legends.webp) } .mq-in3d { --mq: url(mq/saints.webp) } .mq-battles { --mq: url(mq/battles.webp) } .mq-towns { --mq: url(mq/towns.webp) }
+.mq-stories { --mq: url(mq/saints.webp) } .mq-in3d { --mq: url(mq/saints.webp) } .mq-battles { --mq: url(mq/battles.webp) } .mq-towns { --mq: url(mq/towns.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
 /* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
@@ -827,7 +832,7 @@ html:not(.cy) .map-teaser .mlab .l-cy, html.cy .map-teaser .mlab .l-en { display
 .map-teaser:hover .land { fill: #2a3244 }
 @media (prefers-reduced-motion: reduce) { .map-teaser .pins .dot, .map-teaser .you circle.ring { animation: none } }
 /* the town finder */
-.mh-near { display: grid; gap: .55rem }
+.mh-near { display: grid; grid-template-columns: minmax(0, 1fr); gap: .55rem }
 .mh-near > label { font: 600 .75rem var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold) }
 .mh-row { display: flex; gap: .45rem; padding: .35rem; border-radius: 999px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14); transition: border-color .2s, box-shadow .2s }
 .mh-row:focus-within { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(232,198,90,.15) }
@@ -858,7 +863,7 @@ html:not(.cy) .map-teaser .mlab .l-cy, html.cy .map-teaser .mlab .l-en { display
 .mh-card .ar, .more-tile .ar { position: absolute; right: 1.1rem; bottom: 1.1rem; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); color: #fff; display: grid; place-items: center; font-size: 1.1rem; transition: transform .3s var(--ease), background .3s }
 .mh-card:hover .ar { transform: translateX(4px); background: var(--gold); color: var(--night); border-color: var(--gold) }
 @media (max-width: 900px) {
-  .mh { grid-template-columns: 1fr } .mh-map { order: 2 } .mh-side { order: 1 } .map-teaser { max-width: 19rem }
+  .mh { grid-template-columns: minmax(0, 1fr) } .mh-map { order: 2 } .mh-side { order: 1 } .map-teaser { max-width: 19rem }
   .mh .head { margin-bottom: 1.1rem }
 }
 @media (max-width: 700px) {

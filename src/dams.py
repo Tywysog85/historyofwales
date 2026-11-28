@@ -15,8 +15,9 @@ PLACES = [
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
         "Dŵr a’r cymoedd a foddwyd: o Efyrnwy a Chwm Elan i Gapel Celyn")
+_HUB = ("dams-and-reservoirs.html", "Dams and Reservoirs of Wales", "Argaeau a Chronfeydd Dŵr Cymru")
 LINKS = {
- "brianne": [_DRV, ("town-llandovery.html", "Llandovery", "Llanymddyfri"), ("town-tregaron.html", "Tregaron", "Tregaron"),
+ "brianne": [_HUB, _DRV, ("town-llandovery.html", "Llandovery", "Llanymddyfri"), ("town-tregaron.html", "Tregaron", "Tregaron"),
              ("place-elan.html", "The Elan Valley dams", "Argaeau Cwm Elan"), ("place-vyrnwy.html", "Lake Vyrnwy and Llanwddyn", "Llyn Efyrnwy a Llanwddyn")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}

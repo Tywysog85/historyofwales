@@ -230,6 +230,8 @@ PARTS = {
  "Caer-went": [W(_FORT), W(("went", "Venta, the Roman town whose name became Gwent", "Venta, y dref Rufeinig a roes ei henw i Went"))],
  "Caerwent": [W(_FORT, ("went", "Venta, the Roman town whose name became Gwent", "Venta, y dref Rufeinig a roes ei henw i Went"))],
  "Llansawel": [W(_LLAN, ("sawel", "Saint Sawyl", "Sawyl Sant"))],
+ # Newport in Pembrokeshire is Trefdraeth in Welsh; the decoder's "Newport" entry (Casnewydd) is the city on the Usk
+ "Newport (Pembrokeshire)": [W(("Newport", "English, ‘new market town’; in Welsh this Newport is Trefdraeth, ‘town on the beach’", "Saesneg, ‘tref farchnad newydd’; Trefdraeth yw’r Newport hwn yn Gymraeg", "", "", "n"))],
 }
 
 

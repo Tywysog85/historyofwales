@@ -547,6 +547,8 @@ NAV_GROUPS = [
                          ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
     ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"), ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("town-place-name-map.html", "Place-Name Map", "Map Enwau Lleoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
+                         ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
+                         ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
                          ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
     ("Books and Sources", "Llyfrau a Ffynonellau", [("explore-books.html", "Books Overview", "Trosolwg o’r Llyfrau"), ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
                          ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("documents.html", "Sources and key documents", "Ffynonellau a dogfennau allweddol"),
@@ -632,6 +634,8 @@ def news_group(link):
         t = _NEWS_TITLES.get(nm)
         if not t:
             raise SystemExit(f"src/whatsnew.py GROUPS: no page title found for {nm}")
+        if nm.startswith("library-"):   # a Library part's search title carries its other-language name: "Bede on the Britons (Beda ...)"
+            t = tuple(re.sub(r"\s*\([^()]*\)$", "", x) for x in t)
         return f'<li><a href="{nm}">{bi(*t)}</a></li>'
     k = len(names)
     return (f'<details class="n-group"><summary>{bi(f"The {k} pages in this update", f"Y {k} tudalen yn y diweddariad hwn")}</summary>'
@@ -773,7 +777,7 @@ def footer():
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
-    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
+    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
@@ -1886,7 +1890,7 @@ def place_page(pl):
     related = [ev for ev in D.EVENTS if ev[10] == pid]
     # and the events that name the place, though they are pinned elsewhere (Ifan, 17 Nov 2026: join places up)
     pnames = [n for n in {pl["en"], pl["cy"]} if len(n) > 4]
-    related += [ev for ev in D.EVENTS if ev[10] != pid and pnames and TOWNP._named(ev[5] + " " + ev[7], pnames)]
+    related += [ev for ev in D.EVENTS if ev[10] != pid and pnames and TOWNP._named(ev[5] + ". " + ev[7], pnames)]
     related = sorted(related, key=lambda ev: D.EVENTS.index(ev))[:14]
     near = sorted([x for x in D.PLACES if x["id"] != pid], key=lambda x: (x["lat"] - pl["lat"]) ** 2 + ((x["lon"] - pl["lon"]) * 0.61) ** 2)[:3]
     osm = f'https://www.openstreetmap.org/?mlat={pl["lat"]}&mlon={pl["lon"]}#map=14/{pl["lat"]}/{pl["lon"]}'
@@ -2300,7 +2304,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
-    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
+    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
@@ -6012,12 +6016,13 @@ AGES_HTML = "".join(
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
 # Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the headings of the Menu (ten since 24 Nov 2026), each painted with one of the pictures;
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
-MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Timeline", "Llinell Amser", "timeline.html", "start"),
-        ("People", "Pobl", "people.html", "people"), ("Library", "Llyfrgell", "library.html", "books"),
-        ("Long Reads", "Erthyglau", "stories.html", "stories"), ("Battles", "Brwydrau", "battles.html", "battles"),
-        ("Castles", "Cestyll", "castles.html", "topics"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
-        ("Towns and Villages", "Trefi a Phentrefi", "towns.html", "towns"), ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"),
-        ("Learn Cymraeg", "Dysgu Cymraeg", "welsh.html", "family"), ("Play", "Chwarae", "play.html", "play")]  # Ifan's order (25 Nov 2026); each card is named after the page it opens (Ifan, 25 Nov 2026); was the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
+# Since 28 Nov 2026 (Ifan: "update the scrolling text so its got those 12 in it") the band shows exactly the Menu's 12 big
+# headings in the Menu's order, Home first, taken from NAV_BIG so the two never drift apart. Each word keeps its own picture.
+_MQ_KEY = {"wales-in-10.html": "start", "topics.html": "topics", "index.html#chapters": "ages", "timeline.html": "battles",
+           "people.html": "people", "explore-places.html": "places", "stories.html": "stories", "library.html": "books",
+           "legends.html": "legends", "welsh.html": "family", "play.html": "play"}
+MARQ = [("Home", "Hafan", "index.html", "home")] + [
+    ("Learn Cymraeg" if en == "Learn Welsh" else en, cy, h, _MQ_KEY[h]) for h, en, cy, de, dc in NAV_BIG]
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
@@ -6824,6 +6829,10 @@ EP.setup(globals())
 style += EP.CSS
 import overseas as OV  # noqa: E402  (the Welsh overseas landing page, src/overseas.py)
 OV.setup(globals())
+import damshub as DAMH  # noqa: E402  (Dams and Reservoirs hub, src/damshub.py)
+DAMH.setup(globals())
+import churches as CHU  # noqa: E402  (Cathedrals Abbeys and Churches, the section page: src/churches.py)
+CHU.setup(globals())
 style += OV.CSS
 import battlepages as BP  # noqa: E402  (a page for every battle: battle-<slug>.html, src/battlepages.py, src/battle_long_*.py)
 BP.setup(globals())
@@ -6967,7 +6976,9 @@ def main():
     pages["courts.html"] = courts_page()  # every court in 3D on one page
     for _r in R3D.ready():
         pages[f"court-{_r['id']}.html"] = recon_page(_r)  # Ifan's own 3D reconstructions, each with a Welsh twin
+    pages["churches.html"] = CHU.page()  # Cathedrals Abbeys and Churches (src/churches.py), under Places and Maps
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
+    pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
     pages["journey.html"] = journey_page()
     pages["onthisday.html"] = onthisday_page()
     pages["today.html"] = today_page()

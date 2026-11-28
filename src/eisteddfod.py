@@ -275,7 +275,7 @@ PLACES = {  # key: (English, Welsh, lat, lon, town page id or None); lat None = 
     'rhyl': ('Rhyl', 'Y Rhyl', 53.3193, -3.4923, 'town-rhyl'),
     'pontypridd': ('Pontypridd', 'Pontypridd', 51.6021, -3.3421, 'town-pontypridd'),
     'llanelli': ('Llanelli', 'Llanelli', 51.682, -4.1619, 'town-llanelli'),
-    'newport': ('Newport', 'Casnewydd', 52.0167, -4.8333, 'town-newport'),
+    'newport': ('Newport', 'Casnewydd', 51.5842, -2.9977, 'town-newport'),
     'blaenau-ffestiniog': ('Blaenau Ffestiniog', 'Blaenau Ffestiniog', 52.9946, -3.937, 'town-blaenau-ffestiniog'),
     'mountain-ash': ('Mountain Ash', 'Aberpennar', 51.681, -3.379, 'town-mountain-ash'),
     'llangollen': ('Llangollen', 'Llangollen', 52.9683, -3.1713, 'town-llangollen'),
