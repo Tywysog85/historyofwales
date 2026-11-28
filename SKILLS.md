@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Finding why Google traffic fell (28 Nov 2026)
+- First rule out faults: `curl -A Googlebot` a page (200, canonical, no noindex), robots.txt, sitemap.xml; in the built-in browser search `site:historyofwales.cymru` and an exact quoted sentence (indexed if it comes up).
+- Then search "Google core update <month> <year>": the Nov 2026 core update (10–24 Nov) explained the 20–24 Nov drop.
+- Measure repeated text Google reads: strip tags, count lines that appear more than once (script in the thread; Waldo Williams was 77% repeats).
+- `cites.render()` now writes each source card once per page; later chips point at it and `site.js` moves the card beside the chip that opened it.
+
 ### Knowing a publish went live (28 Nov 2026)
 - Each PC upload carries `/version.txt` (commit, time); `publish.ps1` writes `_work\publish\status.json` (result ok/nothing-new/failed/skipped, plain message, last good upload). Repo copy of the script: `tools/pc_publish.ps1` (copy changes to the PC with the folder tools).
 - A lock older than 50 minutes, or whose run has gone, is cleared by the next run (a stuck run is stopped). 28 Nov: a run killed at 7:13 PM blocked 8 and 10 PM.
