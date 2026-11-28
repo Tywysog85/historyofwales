@@ -415,3 +415,14 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Myvyrian Archaiology prose by page ranges (26 Nov 2026): lines 2326–2327
 - Five-minute batches back to back (26 Nov 2026): lines 2329–2334
 - Putting back a cut quotation (27 Nov 2026): lines 2336–2338
+
+**Moved from New skills (28 November 2026, notes tidy)**
+
+- Sources for old books and old texts (27 Nov 2026): lines 2340–2344
+- Full Lists on the age pages (27 Nov 2026): lines 2346–2350
+- Daily check: Search Console's 24-hour pages, and when the PC is silent (27 Nov 2026): lines 2352–2353
+- One of Ifan's 3D models where there is no place page (Glyndyfrdwy, 27 Nov 2026): lines 2355–2357
+- Pages with no scripts (27 Nov 2026): lines 2359–2359
+- Day-out planner (27 Nov 2026): lines 2361–2361
+- Browser test before merge (27 Nov 2026): lines 2363–2363
+- Planner editor and day order (27 Nov 2026, evening): lines 2365–2365

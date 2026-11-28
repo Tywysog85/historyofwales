@@ -21,7 +21,8 @@ One line per topic: **here** means a section of this file; anything else is an a
 - **Pictures:** Commons, Geograph, old-book engravings, museum photos (here); tall pictures without black bars ("Tall pictures without black side bars"); "Photos from Wikimedia Commons", "Sharp pictures", "Copyright check and picture credits on every page".
 - **Library and old books:** archive.org text and hOCR, two-scan votes, EEBO-TCP, Bavarian State Library OCR (archive, "The library…" and the book entries).
 - **3D:** princes' courts in three.js and Blender, 360° pictures, stop pictures with `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's own models with `tools/add_recon.py` ("Ifan's 3D reconstructions"); the home dragon and mountains (archive, "The opening screen").
-- **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week.
+- **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week and only on pages of 10 minutes or more; Azure costs (here, "Paid services").
+- **Paid services and money:** never use a paid service (Azure Speech, anything billed) before Ifan has agreed a clear cost (here, "Paid services: cost first").
 - **Working with Ifan:** plain words, click-by-click steps, at most 3 helpers, one branch and PR per job, go live at once ("How Ifan works…", `CLAUDE.md`).
 
 ---
@@ -34,7 +35,6 @@ One line per topic: **here** means a section of this file; anything else is an a
 - **Publish stuck on "git pull refused"** (23 Nov 2026): the build writes `src/quiz_weeks.json` and `src/added.json` on the PC, and when main changes the same file the pull stops and nothing goes live. `publish.ps1` and `weekly-email.ps1` now run `git checkout -- src/quiz_weeks.json src/added.json` before pulling (commit those files to main as usual). If the site looks stale, read `_work\publish\publish.log` first.
 - Nothing commits back after a build now, so **commit `src/added.json` yourself** after building (the build log says "commit it").
 - Pictures are cached 30 days (`src/static/_headers`): **a replaced picture needs a new file name.**
-- `deploy.yml` no longer runs on push: daily, and by hand. Since 18 Nov 2026 it publishes to Cloudflare only (the GitHub Pages copy, kept two days while the .cymru nameserver change spread, is gone, with `CNAME` and `.nojekyll`); IndexNow runs in the build job, after the upload (or on its own on the daily run).
 - DNS records are edited at Cloudflare (dash.cloudflare.com → historyofwales.cymru → DNS); 123-reg is only the registrar. One SPF line only: `v=spf1 include:spf.improvmx.com include:spf.brevo.com ~all`. Archive: "Email address", "Custom domain".
 - Changes are made on a `claude/` branch and published by merging a pull request into `main` (go-live rule: merge finished work straight away, then tell Ifan).
 
@@ -63,9 +63,7 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 ## Emails from GitHub: only real problems (17 November 2026)
 
-- Ifan switched off Actions emails. Only `deploy.yml`, `live-check.yml` and `weekly-email.yml` tell him about a real failure, by opening ONE GitHub issue assigned to him with `tools/tell_ifan.sh "Title" "Plain words" [log]` (needs `issues: write` and `GH_TOKEN`). Whoever fixes the problem closes the issue.
-- Every other workflow has `continue-on-error: true` on every job, so look at the jobs or the log, not the run's colour. New workflows follow the same rule.
-- The release check never ends as failed. Its real result is the **"Release check result"** commit status on the commit or PR; the daily tidy's auto-merge must check that. Run it locally: `CARDS=0 python3 build.py`, then `node tools/release_check.js _site release-shots`. Archive: "The release check".
+Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`, `live-check.yml`, `weekly-email.yml`) that open ONE issue for Ifan with `tools/tell_ifan.sh` on a real failure. On the PC, `_work\jobs\tell-ifan.py` does the same, at most once a day per problem. Release check result: the "Release check result" commit status. Archive: "Emails from GitHub", "The release check".
 
 ## Building
 
@@ -96,6 +94,8 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 `D:\Website\historyofwales.cymru` is a real Git clone that updates itself daily at 6 PM UK (18:00) (scheduled task, `_work\daily\update-historyofwales.ps1`, log `_work\daily\daily.log`). Work folders on the PC go in `_work\` inside it (git-excluded) and are deleted when finished. Git work on the PC needs a Remote Control session. Git worktrees go in `_work\` too, never beside the clone; the tidy removes any leftover `D:\Website\_wt-*` worktree whose branch is merged and has no unsaved work (`git worktree remove <path>`, then `git worktree prune`). Archive: "Keeping the PC copy updated and tidy".
 
+**What the PC folder holds (28 Nov 2026), keep all of it:** `_work\publish` (publish task, `site` copy, IndexNow state), `_work\jobs` (jobs, `clone`, logs), `_work\daily`, `_work\email`, `_work\audio` (the whole folder is uploaded to the audio site, so never remove a part of it), `_listen\pages.json` (Listen), `.cache\cards` (share pictures), `.wrangler` (Cloudflare sign-in). Folder tools can list the PC but not delete: deletes go through Remote Control, to the Recycle Bin, after Ifan's yes. Ifan's own files in `D:\Website` outside the clone are his: leave them.
+
 ---
 
 ## New skills
@@ -116,37 +116,6 @@ A brief, plan or to-do list whose work is done (or copied into `notes/master-lis
 - Weekly from 30 Nov (Ifan): only pages with `min_words` 2,200+ and a `!! ` picture line (`ready()` in make_listen.py), up to `max_pounds` 20; long reads always first.
 - `listen` refuses while `wait_for_5min` is true in `tools/listen_request.json`: set it false only when Ifan says start. Key: Windows user env `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`. Script copy before the change: `_work\jobs\pc-fetch-before-27nov.ps1`.
 
-### Sources for old books and old texts (27 Nov 2026)
-- Gwenogvryn Evans's Report on Manuscripts in the Welsh Language, vol. I (archive.org `repmanuscwelsh01greauoft`, full text) lists each Mostyn and Peniarth manuscript page by page: grep its djvu text for a name to find every copy of an old text.
-- Zeitschrift für celtische Philologie volumes are on archive.org as `zeitschrift_fuer_celtische_philologie_<year>_<vol>` (Quiggin's Computus 1912, vol. 8). Bede's De temporum ratione: `CompleteWorksOfVenerableBedeV06`.
-- A scanned PDF with no text layer (no tesseract here): `pdftoppm -r 150 -f N -l N -png` and read the page image (Dumville's Annales Cambriae 2002 from the ASNC site).
-- A text page with no companion introduction gets its own `textintro_*` file; check `grep 'INTRO\["<id>"\]' src/*.py` first.
-
-### Full Lists on the age pages (27 Nov 2026)
-`age_lists()` in build.py (above `era_page`) puts a "Full Lists" card grid at the top of every age page: the age's own
-timeline (`timeline.html#era-<id>`) and people (`people.html?era=<id>`, read in app.js), then every whole list, with
-the age's most useful lists first (`AGE_LIST_FIRST`). Add a list to `AGE_LIST_ALL`; style is `.age-lists` in browse.css.
-The topic guides and each whole-list page get the same box from `page()` (`full_lists_box`, under the first `</header>`); people.html via `app_page`.
-
-### Daily check: Search Console's 24-hour pages, and when the PC is silent (27 Nov 2026)
-`tools/searchconsole_stats.py` also saves `pages_last_2_days` (the pages behind Search Console's "24 hours" view) beside `cy_searches` and `english_twins_in_google`. If the PC doesn't answer a pc_jobs request in 40 minutes, ask Ifan for screenshots of Performance → 24 hours → Top pages (tap > for each page of ten) and work from those; a Remote Control session sent to start the job can hang on a PC prompt, so stop it after 15 quiet minutes. Topic guides take ten-minute lines by extending `MORE_GSD[id]` in `src/ref_topics_gsd.py`, with the CITES in a five_ten file.
-
-### One of Ifan's 3D models where there is no place page (Glyndyfrdwy, 27 Nov 2026)
-- Glyndyfrdwy has no `place-` page, so its line in `RECONS` (`src/recon3d.py`) carries its own `lat`/`lon` (for "Nearby, in 3D" on town pages) and `story=(page, EN, CY)`: `recon_page` in `build.py` links that page instead of `place-<id>.html`.
-- When his model takes an address an older court tour had (`/en/3d/<id>`), move the old tour with `PAGE_OF` in `src/courts.py` (`court-<id>-tour.html`), rename its card "…: a Walk-Through Tour", and move its `src/pictures.py` key to the new name.
-
-## Older entries
-
-Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
-
-**Pages with no scripts (27 Nov 2026).** A `#` comment typed into the middle of a Python line in `app_page` (build.py) swallowed the footer and every script of the timeline, quiz, People and map pages (EN+CY) for an evening. Quick test on the built site: `grep -L 'site.js?v=' $(grep -rl '<main' _site --include=*.html)`. The build now stops on it (`src/site_checks.py`: no site.js/search.js, no footer, or no app.js on those four pages). When editing a long expression, put the comment on its own line above.
-
-**Day-out planner (27 Nov 2026).** An estuary in `BARRIERS` (src/visitplan.py) can be several short pieces with the same bridges, so a crooked shore (Menai at Beaumaris) is on the right side. `CLOSES` gives a latest leaving time per stop; a ready-made day runs the other way round if that gets there in time. Days with more than 3 stops get morning and afternoon Google Maps links (phones take only 3 waypoints).
-
-**Browser test before merge (27 Nov 2026).** `node tools/key_pages_test.js [pages…]` serves `_site` itself and, at 375 px, checks People filter (EN+CY), timeline search 1282, the Search button, quiz buttons and map Kingdoms, then that sampled pages (or `--all`) don't scroll sideways. The daily PC live check (`tools/live_check.py`) also flags a live page with no site.js/footer. Picture caps are `max-width:min(100%,Npx)` (src/sharp.py); `mend_garbles.py` also mends "IVI"→M and "6"→w in the Myvyrian/Red Book, and the build stops until it has been run.
-
-**Planner editor and day order (27 Nov 2026, evening).** `visitplan.js` `mapLinks()` gives the same morning/afternoon Google Maps split as the ready-made days. A lunch taken before a long visit (`("lunch", t, "pre")` in `timeline()`) is shown after the drive. A last stop at the start itself has no drive back ("Finish in …"), in both the Python and the JS. The Welsh quiz takes people's dates from `DATA.PDCY`.
 ### Counting what a topic already has (27 Nov 2026)
 Before a "put every X on the site" job, count cheaply: grep `src/` for the names (`grep -rhoiE "name1|name2" src --include=*.py | sort | uniq -c`), then list the real page ids with `python3 -c "import data; ..."` from `src/` and grep the town ids (`town-<name>`). Mentions are not pages: only ids count. Write the to-add list as a `notes/<topic>-todo.md` with tick boxes and point to it from `notes/master-list.md`.
 
@@ -160,6 +129,16 @@ The djvu text mixes footnotes into the page; the archive.org `<id>_hocr.html` gi
 Each helper writes its own `src/defenders_<x>.py` (STORIES, CITES and a `WIRE` entry per page: cy_slug, picture, related, subjects, dwb, refs, author card) in its own git worktree; `src/defenders.py` gathers them, and routes, pictures, related, refs, authors and build.py's Bookshelf read `defenders.WIRE` in a few lines each, so no shared file is edited by two helpers. A refs author name must contain the author card's `match` text, or the build warns "no books on the shelf".
 
 
+
+### Paid services: cost first (28 Nov 2026, Azure Speech)
+Azure billed £222.94 for November Speech (about £84 covered by credit; the 14–16 Nov recording was not), £138.62 charged on 28 Nov. Before any paid run, work out the cost from the characters to be read (Neural voices are billed per million characters) and get Ifan's yes to that sum; `max_pounds` in `tools/listen_request.json` caps a PC run. Safer: Azure's free F0 tier (500,000 characters a month), and a budget alert (Azure portal, Cost Management, Budgets, £20, email). A refund is asked for in the portal under Help + support. All recording is off until Ifan says (`wait_for_5min` true, Monday task off).
+
+### Tidying the notes and the PC folder (28 Nov 2026)
+Move old "New skills" entries word for word to the end of `notes/skills-archive.md` with a script (never by retyping), then add index lines with their new line numbers. In `TODO.md` drop jobs already done (check memory and `notes/master-list.md`) and work folders that no longer exist on the PC (`device_list_dir` on `_work`; a recursive listing of `_work` is too big, list one folder at a time).
+
+## Older entries
+
+Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
 ### Topic guides to ten minutes (28 Nov 2026)
 - Topic guides (/en/topics/<id>) are not a `five.py` kind. Add `src/ref_topics_ten<date>.py` with `MORE_TEN["<id>"] = dict(en, cy)`; `src/ref_topics.py` loads every such file after `MORE_GSD`. New sources go in the CITES of a `five_ten*` file.
 - Old-text companion intros: a new `src/textintro_ten<date>.py` (INTRO[id], at=N). Fix a clashing generic note with a per-id replace in `src/welshtexts.py` (as for Gwalchmai, Evan Evans 1764).
