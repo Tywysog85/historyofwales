@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Degannwy, Morgan Hen and Tal Moelfre grown to ten minutes", "Degannwy, Morgan Hen a Thal Moelfre wedi tyfu i ddeg munud",
+     "Eight pages people read today, now full ten-minute reads in English and Cymraeg: the rock of Degannwy and its fall in AD 822, Morgan Hen of Morgannwg, the White Book of Rhydderch, Gwalchmai’s poem on Tal Moelfre, the taking of Builth in 1260, the Welsh at Gaza and Jerusalem in 1917, and War and Defence.",
+     "Wyth tudalen a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: craig Degannwy a’i chwymp yn 822 OC, Morgan Hen o Forgannwg, Llyfr Gwyn Rhydderch, cerdd Gwalchmai am Dal Moelfre, cipio Llanfair-ym-Muallt yn 1260, y Cymry yn Gaza a Jerwsalem yn 1917, a Rhyfel ac Amddiffyn.",
+     "place-deganwy.html"),
     ("2026-11-28", "Eighteen more who stood up for the old Welsh records", "Deunaw arall a safodd dros yr hen gofnodion Cymraeg",
      "Twelve new ten-minute reads and six grown pages, in English and Cymraeg, on the writers who defended the old Welsh records: Sir John Price, Arthur Kelton, Humphrey Llwyd, David Powel, John Lewis of Llynwene, Henry Rowlands, Theophilus Evans, Evan Evans, John Williams on Madog, Sharon Turner, William Probert, Aneurin Owen, Rice Rees, ab Ithel, Lionel Smithett Lewis, E. O. Gordon, Richard Deacon and Sir Ifor Williams.",
      "Deuddeg darlleniad deg munud newydd a chwe thudalen wedi tyfu, yn Saesneg a Chymraeg, am yr awduron a amddiffynnodd yr hen gofnodion Cymraeg: Syr John Prys, Arthur Kelton, Humphrey Llwyd, David Powel, John Lewis o Lynwene, Henry Rowlands, Theophilus Evans, Ieuan Fardd, John Williams ar Fadog, Sharon Turner, William Probert, Aneurin Owen, Rice Rees, ab Ithel, Lionel Smithett Lewis, E. O. Gordon, Richard Deacon a Syr Ifor Williams.",

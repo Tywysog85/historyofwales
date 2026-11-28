@@ -84,6 +84,10 @@ for _f in sorted(_os.listdir(_EN_DIR)) if _os.path.isdir(_EN_DIR) else []:
                                      "No English translation was printed before 1925, so the English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.") for x in PAGES[_id]["pEn"]],
                       pCy=[x.replace("Nid oes cyfieithiad Saesneg wrth ei ochr: mae’r arweiniad ar ben y dudalen yn dweud am beth y mae’r gerdd.",
                                      "Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.") for x in PAGES[_id]["pCy"]])
+if "gwalchmai-tal-moelfre" in PAGES:  # Evan Evans printed an English prose version in 1764 (28 Nov 2026)
+    PAGES["gwalchmai-tal-moelfre"] = dict(PAGES["gwalchmai-tal-moelfre"],
+        pEn=[x.replace("No English translation was printed before 1925, so", "Evan Evans printed an English prose version in 1764, but no full modern English translation was printed before 1925, so") for x in PAGES["gwalchmai-tal-moelfre"]["pEn"]],
+        pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly", "Argraffodd Evan Evans fersiwn Saesneg mewn rhyddiaith yn 1764, ond ni argraffwyd cyfieithiad Saesneg modern llawn cyn 1925, felly") for x in PAGES["gwalchmai-tal-moelfre"]["pCy"]])
 import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had only a guide (Ifan, 18 Nov 2026)
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():

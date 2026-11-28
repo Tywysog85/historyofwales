@@ -230,3 +230,8 @@ MORE["science"] = dict(en=[
 from ref_topics_gsd import MORE_GSD as _MORE_GSD  # noqa: E402  five-minute top-ups, 25 Nov 2026 (src/ref_topics_gsd.py)
 for _k, _v in _MORE_GSD.items():
     MORE[_k] = dict(en=list(MORE.get(_k, {}).get("en", [])) + _v["en"], cy=list(MORE.get(_k, {}).get("cy", [])) + _v["cy"])
+# Ten-minute top-ups of topic guides (28 Nov 2026): each src/ref_topics_ten*.py holds MORE_TEN[topic id] = dict(en, cy)
+import glob as _glob, importlib as _il, os as _os  # noqa: E402,E401
+for _f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "ref_topics_ten*.py"))):
+    for _k, _v in _il.import_module(_os.path.basename(_f)[:-3]).MORE_TEN.items():
+        MORE[_k] = dict(en=list(MORE.get(_k, {}).get("en", [])) + _v["en"], cy=list(MORE.get(_k, {}).get("cy", [])) + _v["cy"])
