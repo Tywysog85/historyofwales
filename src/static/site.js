@@ -353,6 +353,13 @@
     var pop = d.getElementById(chip.getAttribute("aria-controls"));
     if (!pop) return false;
     shut();
+    var w = chip.closest(".cite-w");   /* one card per source on a page (src/cites.py): move it beside the chip that opened it */
+    if (w && pop.parentNode !== w) w.appendChild(pop);
+    Array.prototype.forEach.call(pop.querySelectorAll(".cite-i[data-k]"), function (it) {   /* fill in a note written earlier on the page */
+      if (it.querySelector(".cite-n")) return;
+      var src = d.querySelector('.cite-i[data-k="' + it.getAttribute("data-k").replace(/["\\]/g, "\\$&") + '"] .cite-n');
+      if (src) it.appendChild(src.cloneNode(true));
+    });
     pop.hidden = false; pop.style.left = ""; chip.setAttribute("aria-expanded", "true");
     open = { chip: chip, pop: pop };
     if (getComputedStyle(pop).position === "absolute") {   /* keep the card on the screen */
