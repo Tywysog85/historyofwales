@@ -71,7 +71,7 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 ## Publishing
 
-Changes are made on a branch and published by merging a pull request into `main`. Ifan's Mini-PC builds `main` and publishes it to Cloudflare Pages every two hours when `main` has changed, so merged work goes live within about two hours (see SKILLS.md, "Publishing"). `deploy.yml` runs daily and by hand, not on every push.
+Changes are made on a branch and published by merging a pull request into `main`. Ifan's Mini-PC builds `main` and publishes it to Cloudflare Pages every hour on the hour when `main` has changed, so merged work goes live within about an hour (see SKILLS.md, "Publishing"). `deploy.yml` runs daily and by hand, not on every push.
 
 GitHub Actions emails are switched off in Ifan's settings. Only three real problems reach him, as a GitHub issue assigned to him (`tools/tell_ifan.sh`): the website did not go live, a page is missing from the live site, or the weekly email did not go out. Every other workflow always ends as passed (see SKILLS.md, "Emails from GitHub: only real problems").
 

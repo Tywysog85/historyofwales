@@ -4,7 +4,7 @@ The challenge used to pick its event by shuffling the whole list of events in th
 puzzle for a date already played. Now each date is written once into src/daily_schedule.json (date -> the event's year and
 English title, which do not change) and never rewritten. The first dates were filled with the puzzles the old shuffle gave,
 so nobody's saved attempt changed. build.py adds new dates at the end when the list runs low, and gives the page a copy of
-the puzzles for a few days either side of the build (the site is rebuilt every two hours).
+the puzzles for a few days either side of the build (the site is rebuilt every hour).
 """
 import datetime, json, os
 
