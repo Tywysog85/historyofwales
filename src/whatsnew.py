@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Llandaf Cathedral, the church on the Taf", "Eglwys Gadeiriol Llandaf, yr eglwys ar y Taf",
+     "The second of the cathedrals of Wales, now a full ten-minute read in English and Cymraeg: Lleurwg’s first church of the Cymry, Dyfrig and Teilo, King Meurig’s grave, Bledri the Wise, Urban bringing Dyfrig home from Enlli, the Book of Llandaf, Jasper’s tower, the temple in the ruins, Prichard’s restoration, the land-mine of 1941 and Epstein’s Christ in Majesty.",
+     "Yr ail o eglwysi cadeiriol Cymru, bellach yn ddarlleniad deg munud llawn yn Saesneg a Chymraeg: eglwys gyntaf y Cymry gan Leurwg, Dyfrig a Theilo, bedd y Brenin Meurig, Bledri Ddoeth, Urban yn dod â Dyfrig adref o Enlli, Llyfr Llandaf, tŵr Siasbar, y deml yn yr adfeilion, adferiad Prichard, ffrwydryn tir 1941 a Christ mewn Mawrhydi gan Epstein.",
+     "place-llandaf.html"),
     ("2026-11-28", "Llyn Brianne, the tallest dam in Britain", "Llyn Brianne, yr argae talaf ym Mhrydain",
      "The first of the dams and reservoirs of Wales: the lake at the head of the Tywi, built 1968 to 1972 to send water down the river to Swansea, with Soar-y-Mynydd chapel at its head, Twm Siôn Cati’s cave below it, the red kites of Dinas and forty years of study of its streams.",
      "Y cyntaf o argaeau a chronfeydd dŵr Cymru: y llyn ym mlaenau’r Tywi, a godwyd rhwng 1968 a 1972 i anfon dŵr i lawr yr afon i Abertawe, gyda chapel Soar-y-Mynydd yn ei ben, ogof Twm Siôn Cati islaw iddo, barcutiaid Dinas a deugain mlynedd o astudio ei nentydd.",

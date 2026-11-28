@@ -3,13 +3,13 @@
 Ifan, 27 Nov 2026: "add all the cathedrals, abbeys, and churches in Wales", from Monday 30 Nov 10 AM, paced to weekly usage.
 Order: cathedrals, then abbeys and priories, then the most historic churches (list to be made when the abbeys are done).
 Each one a ten-minute page (2,200 built English words), EN + CY, reads like a book, real picture, sources (no Wikipedia).
-How: one file per place, `src/place_long_cathedral_<placeid>.py`, listed in `CATHEDRALS` in `src/place_long.py`
+How: one file per place, `src/place_long_cathedral_<placeid>.py`, listed in `CATHEDRALS` in `src/place_long.py`, and its card added to `GROUPS` in `src/churches.py` (the hub page /en/churches)
 (St Davids is the model). An existing place page is rebuilt there and its old LONG/GROW entry deleted; a new place needs
 a place line first (src/data.py or places2/3, with picture). Words in brackets = English words on the page on 28 Nov.
 
-## Cathedrals (9): 1 done, 5 on the site but short, 3 to add
+## Cathedrals (9): 2 done, 4 on the site but short, 3 to add
 - [x] St Davids (places/stdavids) DONE 28 Nov, 10 min
-- [ ] Llandaf (places/llandaf, 1,419)
+- [x] Llandaf (places/llandaf) DONE 28 Nov, 10 min
 - [ ] St Asaph, Llanelwy (places/llanelwy, 1,207; town page towns/st-asaph too)
 - [ ] Bangor (places/bangor, 799)
 - [ ] Brecon (places/brecon-cathedral, 1,351)
