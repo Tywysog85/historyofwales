@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Newport Cathedral, the church of St Woolos", "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw",
+     "The cathedral on Stow Hill: Gwynllyw, the king who became a saint, his Galilee chapel, the Norman arch on Roman columns from Caerleon, Jasper Tudor’s tower, the Chartists of 1839 in its churchyard and John Piper’s east window.",
+     "Yr eglwys gadeiriol ar Allt Stow: Gwynllyw, y brenin a ddaeth yn sant, ei gapel Galilea, y bwa Normanaidd ar golofnau Rhufeinig o Gaerllion, tŵr Siasbar Tudur, Siartwyr 1839 yn ei mynwent a ffenestr ddwyreiniol John Piper.",
+     "place-newport-cathedral.html"),
     ("2026-11-28", "Rhymney, Hirwaun and Trefdraeth grown to ten minutes", "Rhymni, Hirwaun a Threfdraeth wedi tyfu i ddeg munud",
      "Five more pages people read today, now full ten-minute reads in English and Cymraeg: the iron town of Rhymney and its poet Idris Davies, Hirwaun and Lewsyn yr Heliwr, Newport (Trefdraeth) under Carn Ingli, and the night Tommy Farr ran from the ring in London.",
      "Pum tudalen arall a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: tref haearn Rhymni a’i bardd Idris Davies, Hirwaun a Lewsyn yr Heliwr, Trefdraeth dan Garn Ingli, a’r noson y rhedodd Tommy Farr o’r sgwâr yn Llundain.",
