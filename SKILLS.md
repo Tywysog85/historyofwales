@@ -157,6 +157,10 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
 - **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.
 
+### Second OCR for a book with only one scan (28 Nov 2026)
+`tools/library/reocr_garbles.py <book> <archive.org id>` finds each bracket-garbled word ("])lace") on its page by the scan's `_hocr_searchtext.txt.gz` + `_hocr_pageindex.json.gz`, reads that page image (`/download/<id>/page/n<N>.jpg`) again with Tesseract (`apt-get install tesseract-ocr tesseract-ocr-cym`; eng or cym) and takes the new word only when 2+ neighbours match on each side and it is a known word (Welsh: already in the Library's Welsh). Check the log by hand: about 1 in 20 lines up wrong (SKIP/HAND in the script).
+Gotchas: set `OMP_THREAD_LIMIT=1` (two Tesseracts at once took 30 min a page, not 5 s); archive.org's `_hocr` is the same old ABBYY reading as `_djvu.txt`, not a second one. Tesseract's medieval Welsh is too rough to print whole pages from (Purdan pp. 334–335 left out).
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
