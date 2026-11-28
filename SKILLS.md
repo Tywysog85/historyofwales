@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
+Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
+
 ### Newcomer review fixes (28 Nov 2026)
 - Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
 - Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
