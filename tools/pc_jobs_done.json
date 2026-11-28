@@ -1,9 +1,9 @@
 {
-    "id":  "voicetrial-polly-28nov-2227",
-    "branch":  "claude/project-thread-6sl6nq",
-    "finished":  "2026-11-28T22:45:10",
+    "id":  "research-brianne-28nov",
+    "branch":  "claude/project-thread-2ef22y",
+    "finished":  "2026-11-28T17:06:51",
     "results":  {
-                    "voicetrial":  "ok, pushed.   cymraeg-gwyneth: refused (AccessDeniedException) |   english-amy-respelt: refused (AccessDeniedException) |   english-brian-names-marked-cymraeg: refused (AccessDeniedException)"
+                    "research":  "ok, pushed. Category:Llyn Brianne subcats: [\u0027Category:Llyn Brianne Dam\u0027] | 112 files"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
