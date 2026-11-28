@@ -172,7 +172,7 @@ RECONS = [
                 "https://www.academia.edu/28394643/_Cistercian_Cloisters_in_England_and_Wales_Journal_of_the_British_Archaeological_Association_159_2006_131_207"),
                ("Strata Florida Archaeology Field School, 2025 excavation report",
                 "https://www.strataflorida.org.uk/uploads/1/4/1/7/141719033/sfafs_excavation_2025_-_interim_report_-_v2_-compressed.pdf")]),
-    dict(id="cwmhir", place="cwmhir", era="medieval", mb=72, group="abbey",
+    dict(id="cwmhir", place="cwmhir", era="medieval", mb=74, group="abbey",
          title=("Abbey Cwmhir in 1282", "Abaty Cwm-hir yn 1282"),
          card=("Walk into the great nave of Abbey Cwmhir, fourteen bays long, in the summer of 1282, the year Llywelyn ap Gruffudd was killed.",
                "Cerddwch i mewn i gorff mawr Abaty Cwm-hir, pedwar bae ar ddeg o hyd, yn haf 1282, y flwyddyn y lladdwyd Llywelyn ap Gruffudd."),
