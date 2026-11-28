@@ -1,6 +1,6 @@
 {
  "branch": "weekly-only",
- "wait_for_5min": false,
+ "wait_for_5min": true,
  "en": "azure:en-GB-AdaMultilingualNeural+cy2",
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
