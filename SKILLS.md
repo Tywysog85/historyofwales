@@ -133,6 +133,9 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
 - Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
 
+### Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell)
+Hakluyt's Principal Navigations (MacLehose reprint, 1903–05) is on the Internet Archive with full text: `principalnavigat08hakl` (Newfoundland, Gilbert 1583), `principalnavigat11hakl` (Cavendish, Drake); fetch `https://archive.org/download/<id>/<id>_djvu.txt` and grep, then find the voyage's heading a few hundred lines up. Herbert's travels: `bub_gb_hNn7DbdAKVAC` (1638), `b30322996` (1677). Commons' API often answers 429 to plain curl: send a User-Agent naming the site and retry later; `Special:FilePath/<name>` (302 = the file exists) checks a name without the API. `python3 tools/fetch_photos.py` after a build worked from the cloud on 28 Nov (3 photos, no Actions run needed). Before writing about a person, grep `src/people*.py` for `P("slug"`: Hugh Myddelton turned out to have a full page already.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
