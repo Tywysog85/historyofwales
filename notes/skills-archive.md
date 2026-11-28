@@ -2381,3 +2381,39 @@ A brief, plan or to-do list whose work is done (or copied into `notes/master-lis
 ### Counting what a topic already has (27 Nov 2026)
 Before a "put every X on the site" job, count cheaply: grep `src/` for the names (`grep -rhoiE "name1|name2" src --include=*.py | sort | uniq -c`), then list the real page ids with `python3 -c "import data; ..."` from `src/` and grep the town ids (`town-<name>`). Mentions are not pages: only ids count. Write the to-add list as a `notes/<topic>-todo.md` with tick boxes and point to it from `notes/master-list.md`.
 
+
+### A new dam or reservoir page (28 Nov 2026)
+Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.
+
+### Home dragon start position (28 Nov 2026)
+- The hero dragon's flight is `drawDragon()` in `src/app.js`: start `sx`, end `ex` (26 s loop). On wide screens `sx` is set from `M.subR` (where the intro words really end, measured with a Range) so the tail starts just after "Cymry"; phones use `W * 0.64`.
+- To check a frame: build, serve `_site`, wait for `HCD3.ready` in Playwright (with `--use-gl=swiftshader`), screenshot ~1.5 s later at 1920, 1440, 1280 and 390 wide.
+
+### Cathedral and abbey pages (28 Nov 2026)
+- One file per place: `src/place_long_cathedral_<placeid>.py` (LONG + CITES, place_long format), named in `CATHEDRALS` in `src/place_long.py`.
+- An older place page is rebuilt there: delete its LONG in `place_long_<age>.py` and GROW in `place_grow_<age>.py`; rename the place in `src/data.py` if needed.
+- Cadw full listing reports (`cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`) and British History Online (Lewis 1833) download fine from the cloud; Coflein gives 403.
+- List and progress: `notes/cathedrals-abbeys-todo.md`.
+
+### Newcomer navigation (28 Nov 2026)
+- Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
+- One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
+- Topic guides: `<!--full-lists-->` in the page tells `page()` where the Full Lists box goes. Long reads' Read Next row: `story_next_row()` (why-labels, a person, the topic guide); "next" button follows the subject.
+- Browse everything names same-title pages by kind (`_tell_apart` in `src/browse.py`); bare book parts get the book's name (`standalone()` in `src/library.py`).
+- Long reads link the first mention of each person, place and town with a page, EN and CY, and end with a "People and Places in This Story" panel (`src/mentions.py`; `SKIP_ONE_WORD` keeps out words like Valley, Nelson). Orphan audit 28 Nov: every content page already linked from another page's text.
+- Search (`src/static/search.js`): kind filters are `FILT` (All first); `starters()` pins a "Start here" long read, topic guide and age for broad words, never when the top hit is a named person or place.
+- A What's new line naming several pages needs its `GROUPS` entry in `src/whatsnew.py` (home shows "See all N pages").
+
+### Menu and phone bar names (28 Nov 2026)
+The big Menu list names come from `NAV_TOP` in `build.py` (English, Cymraeg); the phone bottom bar uses `tab(...)` a little lower. Change both together (e.g. "The Twelve Ages" / "Y Deuddeg Oes"). Screenshot the open Menu by calling `document.getElementById("menu-btn").click()` in Playwright (a normal click follows the /en/browse link).
+
+Add new entries here (newest at the bottom, at most 6 lines each).
+
+### English medieval records from the cloud (28 Nov 2026, Gwenllian)
+British History Online answers plain `curl` from the cloud (Wikipedia does not). The Victoria County History volumes there (e.g. `british-history.ac.uk/vch/lincs/vol2/pp179-187`, the priory of Sempringham) give exact records of Welsh royal prisoners in English houses, with footnotes to the Patent Rolls: strip the tags with a short Python one-liner and grep for the name (English clerks' spellings, e.g. "Wencilian", "Gladys, daughter of David"). When a person page has both a `LONG` text and a `GROW` text, fold GROW into LONG and leave `GROW[id] = dict(en=[], cy=[])`, so the page reads as one story.
+
+### English from an hOCR scan: footnotes out by type size (28 Nov 2026, Giles's Bede and Richard)
+The djvu text mixes footnotes into the page; the archive.org `<id>_hocr.html` gives every line its type size (`x_fsize`). `tools/library/hocr_paras.py` keeps the body size, drops running heads and smaller-type footnotes, joins split paragraphs and broken words; a 5th argument keeps only pages whose head matches (Hugh Williams's Lives of Gildas: Latin left, English right). Verse is in small type too, so look for paragraphs ending "verse: —" or ":" and put the lines back from the djvu text. Then list odd words against the Library's English vocabulary and fix by hand (italic h read "Ji", "vv" for w, margin line numbers 5, 10, 15 in Williams).
+
+### Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders)
+Each helper writes its own `src/defenders_<x>.py` (STORIES, CITES and a `WIRE` entry per page: cy_slug, picture, related, subjects, dwb, refs, author card) in its own git worktree; `src/defenders.py` gathers them, and routes, pictures, related, refs, authors and build.py's Bookshelf read `defenders.WIRE` in a few lines each, so no shared file is edited by two helpers. A refs author name must contain the author card's `match` text, or the build warns "no books on the shelf".
