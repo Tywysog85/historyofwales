@@ -1,9 +1,9 @@
 {
-    "id":  "research-brianne-28nov",
-    "branch":  "claude/project-thread-2ef22y",
-    "finished":  "2026-11-28T17:06:51",
+    "id":  "voicetrial-polly-28nov-1931",
+    "branch":  "claude/project-thread-6sl6nq",
+    "finished":  "2026-11-28T19:45:19",
     "results":  {
-                    "research":  "ok, pushed. Category:Llyn Brianne subcats: [\u0027Category:Llyn Brianne Dam\u0027] | 112 files"
+                    "voicetrial":  "ok, pushed.   cymraeg-gwyneth: refused (An error occurred (IncompleteSignatureException) when calling the SynthesizeSpeech operation: Credential must have exactly 5 slash-delimited elements, e.g. keyid/date/region/service/term, got \u0027UeCAj3oq0kfOBU8ThQUN8HvH7VzF1exQvPmYspB//20261128/eu-west-2/polly/aws4_request\u0027) |   english-amy-respelt: refused (An error occurred (IncompleteSignatureException) when calling the SynthesizeSpeech operation: Credential must have exactly 5 slash-delimited elements, e.g. keyid/date/region/service/term, got \u0027UeCAj3oq0kfOBU8ThQUN8HvH7VzF1exQvPmYspB//20261128/eu-west-2/polly/aws4_request\u0027) |   english-brian-names-marked-cymraeg: refused (An error occurred (IncompleteSignatureException) when calling the SynthesizeSpeech operation: Credential must have exactly 5 slash-delimited elements, e.g. keyid/date/region/service/term, got \u0027UeCAj3oq0kfOBU8ThQUN8HvH7VzF1exQvPmYspB//20261128/eu-west-2/polly/aws4_request\u0027)"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
