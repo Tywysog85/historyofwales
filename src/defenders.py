@@ -578,3 +578,13 @@ CITES = {
         "The motto on the Chronicle’s title page, from Myrsilus Lesbius: on the antiquity and origin of a nation, more trust is given to the nation itself and its neighbours than to the remote and foreign; the Sketch: the Cymry ‘certainly the descendants of Japhet, and not improbably those of Gomer in particular.’",
         "Arwyddair wynebddalen y Cronicl, o Myrsilus Lesbius: am hynafiaeth a tharddiad cenedl, credir y genedl ei hun a’i chymdogion yn fwy na’r pell a’r dieithr; y Sketch: y Cymry ‘certainly the descendants of Japhet, and not improbably those of Gomer in particular.’", _RB),
 }
+
+# The eighteen more defenders of the old records (28 November 2026): new long reads in defenders_a/b/c.py, each with a
+# WIRE entry (Welsh address, picture, related reads, reading list, Books and Authors card) that routes, pictures,
+# related, refs, authors and build.py's Bookshelf read from here.
+import defenders_a as _DA, defenders_b as _DB, defenders_c as _DC  # noqa: E402
+WIRE = {}
+for _m in (_DA, _DB, _DC):
+    STORIES += _m.STORIES
+    CITES.update(_m.CITES)
+    WIRE.update(_m.WIRE)

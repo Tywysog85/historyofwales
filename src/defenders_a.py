@@ -633,7 +633,7 @@ WIRE = {  # one entry per new story id; the lead wires these into the site
     "john-lewis-history-of-great-britain": dict(cy_slug="john-lewis-llynwene-a-hanes-prydain-fawr", picture="c:Hergest Court, near Kington, Herefordshire. - geograph.org.uk - 3818403.jpg",
         related=["brutus", "arthur", "bruts"], subjects=["britons", "books"],
         dwb=["geoffrey-of-monmouth", "nennius", "taliesin", "humphrey-llwyd"],
-        refs=[("p", "John Lewis", "The History of Great-Britain, from the first Inhabitants thereof, ’till the Death of Cadwalader", "F. Gyles and others, London, 1729",
+        refs=[("p", "John Lewis of Llynwene", "The History of Great-Britain, from the first Inhabitants thereof, ’till the Death of Cadwalader", "F. Gyles and others, London, 1729",
                "Lewis’s history of the Britons, edited by Hugh Thomas, with Llwyd’s Breviary of Britayne; a scan of the old printed copy.",
                "Hanes Lewis o’r Brythoniaid, golygwyd gan Hugh Thomas, gyda Breviary of Britayne Llwyd; sgan o’r hen gopi printiedig.", _JL)],
         author=dict(id="john-lewis-llynwene", name="John Lewis of Llynwene", match=["John Lewis of Llynwene", "John Lewis, of Llynwene"], dates="died 1616", shelf="britons",

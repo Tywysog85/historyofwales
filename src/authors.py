@@ -319,3 +319,17 @@ AUTHORS = [
          en="He followed the trail of Twm Carnabwth, the first Rebecca, in a book in Welsh and in English.",
          cy="Dilynodd drywydd Twm Carnabwth, y Beca cyntaf, mewn llyfr yn Gymraeg ac yn Saesneg."),
 ]
+import defenders as _DFA  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
+_HAVE = {_a["id"] for _a in AUTHORS}
+for _k, _w in _DFA.WIRE.items():
+    _a = dict(_w["author"])
+    _a.setdefault("link", "story-%s.html" % _k)
+    if not _a.get("link"):
+        _a["link"] = "story-%s.html" % _k
+    if _a["id"] not in _HAVE:
+        AUTHORS.append(_a)
+        _HAVE.add(_a["id"])
+    else:  # already on the shelf (Richard Deacon): give the card its new page
+        for _o in AUTHORS:
+            if _o["id"] == _a["id"]:
+                _o["link"] = _a["link"]

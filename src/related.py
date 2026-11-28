@@ -258,3 +258,7 @@ STORY_SUBJECTS = {
     "mac": ["modern"],
     "fwa": ["modern"],
 }
+import defenders as _DFL  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
+for _k, _w in _DFL.WIRE.items():
+    RELATED[_k] = _w["related"]
+    STORY_SUBJECTS[_k] = _w["subjects"]

@@ -930,3 +930,6 @@ REFS["bill-cooper-after-the-flood"] = dict(dwb=["geoffrey-of-monmouth"], items=[
     (P, "Peter Roberts (trans.)", "The Chronicle of the Kings of Britain", "E. Williams, London, 1811",
      "The English of the Welsh Brut of Tysilio.", "Saesneg Brut Tysilio.", "https://archive.org/details/chronicleofkings00tysiuoft"),
 ])
+import defenders as _DFF  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
+for _k, _w in _DFF.WIRE.items():
+    REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])

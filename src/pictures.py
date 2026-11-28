@@ -1142,3 +1142,5 @@ PAGE["person-lee-selby.html"] = "c:Lee Selby 2015 (cropped).png@50% 20%"
 PAGE["person-joe-cordina.html"] = "c:Joe Cordina (2016).jpg@50% 20%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
+import defenders as _DFP  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
+PAGE.update({"story-%s.html" % _k: _w["picture"] for _k, _w in _DFP.WIRE.items()})

@@ -318,7 +318,6 @@ people/alfred-russel-wallace
 people/alun-lewis
 people/amr
 people/amwn-ddu
-people/aneirin
 people/anthony-hopkins
 people/arawn
 people/arianrhod
@@ -337,7 +336,6 @@ people/brynach
 people/buddug
 people/cadell-ap-rhodri
 people/cadfan
-people/cadog
 people/cadwaladr
 people/cai
 people/canna
@@ -508,7 +506,6 @@ people/richard-vaughan-carbery
 people/roald-dahl
 people/robert-owen
 people/rowland-laugharne
-people/samson
 people/selyf
 people/sir-john-owen
 people/stinan
@@ -522,7 +519,6 @@ people/tegla
 people/teilo
 people/tewdrig
 people/teyrnon
-people/theophilus-evans
 people/trillo
 people/tudur-sant
 people/twm-carnabwth
