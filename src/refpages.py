@@ -559,18 +559,25 @@ def topic_page(t, have):
     for h in t["reads"]:
         if not exists(h, have):
             MISSING.add(h)
+    # the pages to start with come straight after the short introduction, before any long story (outside review,
+    # 28 Nov 2026, item 12: on the Sport guide 2,300 words came first), with a row of links to the lists further down
+    start = (f'<h2 class="tp-start" id="start">{bi("Start With These", "Dechrau Gyda’r Rhain")}</h2><div class="ref-desk tp-reads">{reads}</div>' if reads else "")
+    body = f'<div class="tp-intro">{intro}</div>' + start + "<!--tp-jump-->"
     if t["id"] in TP.MORE:  # more for a short guide (src/ref_topics.py MORE)
-        intro += g["prose_bi"](TP.MORE[t["id"]]["en"], TP.MORE[t["id"]]["cy"], "story prose")
-    body = f'<div class="tp-intro">{intro}</div>' + (f'<h2 class="tp-start">{bi("Start With These", "Dechrau Gyda’r Rhain")}</h2><div class="ref-desk tp-reads">{reads}</div>' if reads else "")
+        body += '<div class="tp-intro">' + g["prose_bi"](TP.MORE[t["id"]]["en"], TP.MORE[t["id"]]["cy"], "story prose") + "</div>"
     out = g["section"](body, top=True)
     ppl = [person[s] for s in t["people"] if s in person and exists(f"person-{s}.html", have)]
     if ppl:
         cards = "".join(f'<a href="person-{p[0]}.html" data-era="{p[1]}">{g["see_pic"]([f"person-{p[0]}.html"])}<b>{bi(p[3], p[4])}</b><span class="dt">{g["e"](p[2])}</span><span class="d">{bi(p[5], p[6])}</span></a>' for p in ppl)
-        out += g["section"](f'<div class="tp-people">{cards}</div>', "People", "Pobl")
+        out += g["section"](f'<div class="tp-people" id="tp-people">{cards}</div>', "People", "Pobl")
     evs = _topic_events(t)
     if evs:
-        lis = "".join(f'<li><time>{bi(g["year_label"](ev), g["year_label"](ev, True))}</time><div><b>{bi(ev[5], ev[6])}</b><p>{bi(ev[7], ev[8])}</p></div></li>' for ev in evs)
-        out += g["section"](f'<ol class="tp-ev">{lis}</ol><p><a class="btn" href="timeline.html">{bi("The whole timeline", "Y llinell amser gyfan")} →</a></p>', "Key moments", "Eiliadau allweddol")
+        import eventpages as EP   # each moment opens its own page (outside review, 28 Nov 2026, item 11)
+        def evlink(ev):
+            h = EP.href(ev)
+            return f'<a href="{h}">{bi(ev[5], ev[6])}</a>' if exists(h.split("#")[0], have) else bi(ev[5], ev[6])
+        lis = "".join(f'<li><time>{bi(g["year_label"](ev), g["year_label"](ev, True))}</time><div><b>{evlink(ev)}</b><p>{bi(ev[7], ev[8])}</p></div></li>' for ev in evs)
+        out += g["section"](f'<ol class="tp-ev" id="tp-moments">{lis}</ol><p><a class="btn" href="timeline.html">{bi("The whole timeline", "Y llinell amser gyfan")} →</a></p>', "Key moments", "Eiliadau allweddol")
     side = ""
     dl = [terms[i] for i in t["az"] if i in terms]
     if dl:
@@ -593,7 +600,9 @@ def topic_page(t, have):
     if pp:
         more += f'<div><h3 class="tp-h">{bi("Places to visit", "Lleoedd i ymweld â nhw")}</h3><p class="ref-see">' + "".join(f'<a href="place-{p["id"]}.html">{bi(p["en"], p["cy"])}</a>' for p in pp) + "</p></div>"
     if more:
-        out += g["section"](more, "Documents, battles and places", "Dogfennau, brwydrau a lleoedd")
+        out += g["section"](f'<div id="tp-more">{more}</div>', "Documents, battles and places", "Dogfennau, brwydrau a lleoedd")
+    jump = "".join(f'<a class="chip" href="#{i}">{bi(en, cy)}</a>' for i, en, cy in (("tp-people", "People", "Pobl"), ("tp-moments", "Key Moments", "Eiliadau Allweddol"), ("tp-more", "Documents, Battles and Places", "Dogfennau, Brwydrau a Lleoedd")) if f'id="{i}"' in out)
+    out = out.replace("<!--tp-jump-->", f'<nav class="chips tp-jump" aria-label="On this page‖Ar y dudalen hon">{jump}</nav>' if jump else "", 1)
     others = "".join(f'<a href="topic-{o["id"]}.html" style="--c:{g["COL"][o["era"]]}"><b>{bi(o["en"], o["cy"])}</b></a>' for o in TP.TOPICS if o["id"] != t["id"])
     out += "<!--full-lists-->"   # page() puts the Full Lists box here, below the guide's own subject (outside navigation review, Ifan 28 Nov 2026, item 5)
     out += g["section"](f'<div class="tp-others">{others}</div>', "More topic guides", "Rhagor o ganllawiau pwnc")
@@ -609,11 +618,11 @@ def topic_page(t, have):
 # Browse by Topic (topics.html): the one place for every subject, the topic guides and the big subject pages together
 # (outside navigation review, Ifan 28 Nov 2026, item 2: "Topics Overview" and "Topic guides" were two pages; the old
 # Topics Overview address, /en/explore-topics, now forwards here).
-TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "topic-buildings.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html"]
+TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html"]
 TOPIC_SUBJECT_NAMES = {"battles.html": ("Battles of Wales", "Brwydrau Cymru"), "castles.html": ("Castles of Wales", "Cestyll Cymru"), "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                        "symbols.html": ("Symbols and traditions", "Symbolau a thraddodiadau"), "firsts.html": ("Welsh world firsts", "Cymru oedd y cyntaf"), "topic-buildings.html": ("Houses and buildings", "Tai ac adeiladau"),
                        "towns.html": ("Towns and villages", "Trefi a phentrefi"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
-                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("The Welsh language", "Yr iaith Gymraeg")}
+                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("Learn Cymraeg", "Dysgu Cymraeg")}   # not the same name as the language's history guide (item 13)
 TOPIC_SUBJECT_LINES = {"towns.html": ("Find your own town or village: its history and what its name means.", "Dewch o hyd i’ch tref neu’ch pentref: ei hanes ac ystyr ei enw."),
                        "saints.html": ("The saints of Wales, from Dewi to Dwynwen, and the churches named after them.", "Seintiau Cymru, o Ddewi i Ddwynwen, a’r eglwysi a enwyd ar eu hôl."),
                        "kings.html": ("Every kingdom of Wales and the kings and princes who ruled it.", "Pob teyrnas yng Nghymru a’r brenhinoedd a’r tywysogion a’i rheolodd.")}
