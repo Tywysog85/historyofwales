@@ -1163,3 +1163,9 @@ PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
 import defenders as _DFP  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 PAGE.update({"story-%s.html" % _k: _w["picture"] for _k, _w in _DFP.WIRE.items()})
+
+# Newport Cathedral, St Woolos (28 Nov 2026): TuK Bassler's photograph on Wikimedia Commons, August 2017
+EXTRA["St Woolos Cathedral, Newport.jpg"] = ("TuK Bassler", "CC BY-SA 4.0", _BYSA + "4.0",
+    "Newport Cathedral, the church of St Woolos, on Stow Hill",
+    "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw, ar Allt Stow")
+PAGE["place-newport-cathedral.html"] = "c:St Woolos Cathedral, Newport.jpg@50% 45%"

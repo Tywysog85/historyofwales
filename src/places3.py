@@ -1916,3 +1916,12 @@ NEW += [P(*_p) for _p in _CWPL.PLACES]
 LINKS["golden-grove"] = [("story-civil-war.html", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660"),
                          ("person-richard-vaughan-carbery.html", "Richard Vaughan, Earl of Carbery", "Richard Vaughan, Iarll Carbery"),
                          ("story-kingdom-divided.html", "A kingdom divided: Wales and the coming of the Civil War", "Teyrnas ranedig: Cymru a dyfodiad y Rhyfel Cartref")]
+# Newport Cathedral, St Woolos (outside audit, 28 Nov 2026: the Cathedrals list lacked it); text in place_long_cathedral_newport.py
+NEW += [P("newport-cathedral", "Newport Cathedral, St Woolos", "Eglwys Gadeiriol Casnewydd, Gwynllyw", "saints", 51.5831, -2.9985, "c. AD 500", "cross", "",
+          "The cathedral of the Diocese of Monmouth on Stow Hill, the church of Gwynllyw, king of Gwynllŵg, whose name became Woolos. A Norman arch on Roman columns from Caerleon, the tower of Jasper Tudor, and the graves of the Chartists of 1839.",
+          "Eglwys gadeiriol Esgobaeth Mynwy ar Allt Stow, eglwys Gwynllyw, brenin Gwynllŵg. Bwa Normanaidd ar golofnau Rhufeinig o Gaerllion, tŵr Siasbar Tudur, a beddau Siartwyr 1839.")]
+LINKS["newport-cathedral"] = [("churches.html", "Cathedrals, abbeys and churches of Wales", "Eglwysi cadeiriol, abatai ac eglwysi Cymru"),
+                              ("place-westgate.html", "The Westgate and the Newport Rising of 1839", "Y Westgate a Gwrthryfel Casnewydd 1839"),
+                              ("place-caerleon.html", "Caerleon, where the arch’s Roman columns came from", "Caerllion, o ble daeth colofnau Rhufeinig y bwa")]
+PEOPLE["newport-cathedral"] = ["gwynllyw", "gwladys", "cadog", "tathan", "jasper-tudor", "john-frost"]
+LINKS["westgate"] = LINKS.get("westgate", []) + [("place-newport-cathedral.html", "Newport Cathedral, where ten of the Chartists lie", "Eglwys Gadeiriol Casnewydd, lle gorwedd deg o’r Siartwyr")]

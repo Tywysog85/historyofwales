@@ -122,6 +122,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - A ready-made day still late after `CLOSES`: every order of its stops is tried; the in-time one keeping most of the planned start wins.
 - Ifan's 3D models go into the search index (`R3D.ready()` in `search_index()`), so Search and Browse Everything list them.
 - Family trees: never fade other names with opacity (fails 4.5:1); light the chosen line with gold borders and thicker joining lines.
+- A new cathedral page: text in `src/place_long_cathedral_<x>.py` (add to `CATHEDRALS` in place_long.py), map entry in places3.py, card in `GROUPS` (churches.py), `V(...)` in visit.py, picture in photos.py + pictures.py `PAGE`. Cadw's full listing report (cadwpublic-api …/FullReport?id=N) loads from the cloud; Coflein does not.
 
 ### Audit of 28 Nov: lost scan lines, winter endings, map search (28 Nov 2026)
 - Lost lines in a Library text: diff its words against the scan's `_djvu.txt` (difflib on 5-letter word stems) and put back only the runs the scan has and the page lacks; fix glued words by hand (Richard of Cirencester got 884 words back).

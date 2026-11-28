@@ -244,6 +244,8 @@ VISIT = {
                        note=("Ewenny Priory house beside the church is a private home, not in Cadw’s care: please respect the privacy of the people who live there.", "Cartref preifat yw tŷ Ewenny Priory wrth ymyl yr eglwys, nid yng ngofal Cadw: parchwch breifatrwydd y bobl sy’n byw yno, os gwelwch yn dda.")),
     "st-dogmaels-abbey": V("cadw", CADW + "st-dogmaels-abbey-and-coach-house", "", "free",
                            also=[(("St Dogmaels Abbey Coach House", "Tŷ Coets Abaty Llandudoch"), "https://www.stdogmaelsabbey.org.uk", "the museum and visitor centre in the Coach House, run independently", "yr amgueddfa a’r ganolfan ymwelwyr yn y Tŷ Coets, dan reolaeth annibynnol")]),
+    "newport-cathedral": V(("Newport Cathedral", "Eglwys Gadeiriol Casnewydd"), "https://www.newportcathedral.org.uk/", "NP20 4ED", "church",
+                           note=("At the top of Stow Hill, a steep walk up from the Westgate.", "Ar ben Allt Stow, taith gerdded serth i fyny o’r Westgate.")),
     "brecon-cathedral": V(("Brecon Cathedral", "Eglwys Gadeiriol Aberhonddu"), "https://www.breconcathedral.org.uk/", "", "church",
                           note=("The Pilgrims Café is in the old Tithe Barn in the cathedral close.", "Mae Caffi’r Pererinion yn yr hen Ysgubor Ddegwm yng nghlos yr eglwys gadeiriol.")),
     "senedd": V(("the Senedd", "y Senedd"), "https://senedd.wales/visit/our-estate/plan-your-visit/", "", "free",
