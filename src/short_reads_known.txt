@@ -961,7 +961,6 @@ visit/penfro
 visit/stdavids
 visit/teifi
 visit/tywi
-visit/valleys
 places/castellhenllys
 places/trerceiri
 places/cerrigbach
@@ -980,5 +979,4 @@ places/llanbadarn
 places/eliseg
 places/henllan-chapel
 places/aberffraw
-visit/clwyd
 visit/llangollen

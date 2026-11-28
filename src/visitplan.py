@@ -157,7 +157,18 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # id, English, Welsh, start (English, Welsh, lat, lon), a line about the area (en, cy), its picture (a place id), its stops (stop ids;
 # the planner puts them in the best order and works out the times)
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
-CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60}
+CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60}
+
+# A second day for a winter weekday (Monday to Thursday, November to March), where a ready-made day's sites close then
+# (27 Nov 2026 site check): every stop open on those days, each visited once, with its own times and map links.
+WINTER = {
+    "clwyd": ("c-denbigh-friary-church llanelwy treffynnon basingwerk c-flint-castle",
+              "From November to March, Rhuddlan Castle is closed and Denbigh Castle opens only from Friday to Sunday. On a weekday, start at Denbigh Friary, below the castle walls you can see from the town, and end at Flint, the first of Edward I’s castles in Wales, which is free and open all year. Rhuddlan’s towers can be seen from the bridge on the A525 as you pass.",
+              "O fis Tachwedd hyd fis Mawrth, mae Castell Rhuddlan ar gau a Chastell Dinbych ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cychwynnwch ym Mrodordy Dinbych, islaw muriau’r castell a welwch o’r dref, a gorffennwch yn y Fflint, y cyntaf o gestyll Edward I yng Nghymru, sydd am ddim ac ar agor drwy’r flwyddyn. Gallwch weld tyrau Rhuddlan o’r bont ar yr A525 wrth basio."),
+    "valleys": ("merthyr aberfan bigpit",
+                "From November to March, Blaenavon Ironworks opens only from Friday to Sunday. On a weekday, keep Merthyr Tydfil and Aberfan for the morning and give the afternoon to Big Pit, which is open all year: there is time for the underground tour, and the furnaces of the ironworks can be seen from the road beside them on the way.",
+                "O fis Tachwedd hyd fis Mawrth, mae Gwaith Haearn Blaenafon ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cadwch Ferthyr Tudful ac Aberfan ar gyfer y bore a rhowch y prynhawn i’r Pwll Mawr, sydd ar agor drwy’r flwyddyn: mae amser i’r daith dan ddaear, a gallwch weld ffwrneisi’r gwaith haearn o’r ffordd wrth eu hymyl wrth basio."),
+}
 
 AREAS = [
     ("mon", "Anglesey", "Ynys Môn", ("Llangefni", "Llangefni", 53.256, -4.311),
@@ -715,26 +726,37 @@ def pages():
         bad = [x for x in picks.split() if x not in ix]
         if bad:
             raise SystemExit(f"visitplan: area {aid} names stops that do not exist: {bad}")
-        route = plan(S, start, "day", pins=[ix[x] for x in picks.split()], fill=False)
-        # a stop that shuts early is reached in time: the same loop the other way round if that helps (site check, 27 Nov 2026)
-        def late(rt):
-            return sum(max(0, r[3] - CLOSES[S[r[1]]["id"]]) for r in timeline(S, rt, start)[0] if r[0] == "stop" and S[r[1]]["id"] in CLOSES)
-        if late(route) and late(route[::-1]) < late(route):
-            route = route[::-1]
-        day, pts = day_html(S, route, start, (st[0], st[1]), 600, "day", T)
-        ids = ",".join(S[j]["id"] for j in route)
-        from_q = st[0].replace(" ", "+")
-        if len(pts) > 3:
-            am, pm = gmaps_halves(start, pts)
-            meet = S[route[(len(pts) - 1) // 2]]
-            gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("Morning route in Google Maps", "Taith y bore yn Google Maps")} ↗</a>'
-                  f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Afternoon route, from " + meet["en"], "Taith y prynhawn, o " + meet["cy"])} ↗</a>')
-        else:
-            gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
-        acts = (f'<p class="vp-acts no-print">{gm}'
-                f'<button type="button" class="btn" data-print="1">{bi("Print this day", "Argraffu’r diwrnod")}</button>'
-                f'<a class="btn" href="visit.html?from={e(from_q)}&amp;p={ids}&amp;nf=1">{bi("Change this day", "Newid y diwrnod")} →</a></p>')
-        others = sorted((i for i, s in enumerate(S) if i not in route and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
+        def one_day(pk):
+            for x in pk.split():
+                if x not in ix:
+                    raise SystemExit(f"visitplan: area {aid} names a stop that does not exist: {x}")
+            route = plan(S, start, "day", pins=[ix[x] for x in pk.split()], fill=False)
+            # a stop that shuts early is reached in time: the same loop the other way round if that helps (site check, 27 Nov 2026)
+            def late(rt):
+                return sum(max(0, r[3] - CLOSES[S[r[1]]["id"]]) for r in timeline(S, rt, start)[0] if r[0] == "stop" and S[r[1]]["id"] in CLOSES)
+            if late(route) and late(route[::-1]) < late(route):
+                route = route[::-1]
+            day, pts = day_html(S, route, start, (st[0], st[1]), 600, "day", T)
+            ids = ",".join(S[j]["id"] for j in route)
+            from_q = st[0].replace(" ", "+")
+            if len(pts) > 3:
+                am, pm = gmaps_halves(start, pts)
+                meet = S[route[(len(pts) - 1) // 2]]
+                gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("Morning route in Google Maps", "Taith y bore yn Google Maps")} ↗</a>'
+                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Afternoon route, from " + meet["en"], "Taith y prynhawn, o " + meet["cy"])} ↗</a>')
+            else:
+                gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
+            acts = (f'<p class="vp-acts no-print">{gm}'
+                    f'<button type="button" class="btn" data-print="1">{bi("Print this day", "Argraffu’r diwrnod")}</button>'
+                    f'<a class="btn" href="visit.html?from={e(from_q)}&amp;p={ids}&amp;nf=1">{bi("Change this day", "Newid y diwrnod")} →</a></p>')
+            return route, day, acts
+        route, day, acts = one_day(picks)
+        winter = ""
+        if aid in WINTER:
+            w_route, w_day, w_acts = one_day(WINTER[aid][0])
+            winter = section(f'<p class="lede">{bi(WINTER[aid][1], WINTER[aid][2])}</p>{w_day}{w_acts}', "On a Winter Weekday", "Ar Ddiwrnod Gwaith yn y Gaeaf")
+        w_in = set(w_route) if aid in WINTER else set()
+        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]
         more = "".join(f'<li class="vp-near{" wl-card" if (S[i]["href"] or S[i]["url"]) else ""}"><b>{bi(S[i]["en"], S[i]["cy"])}</b><span>{bi(f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} mile{"" if miles(road_km(start, (S[i]["lat"], S[i]["lon"]))) == 1 else "s"} · {ENTRY[S[i]["e"]][0]}", f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} milltir · {ENTRY[S[i]["e"]][1]}")}</span>'
                        + (f'<a class="wl" href="{S[i]["href"]}">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["href"] else
@@ -743,6 +765,7 @@ def pages():
         lede_cy = f"Diwrnod allan {o_lle(st[1])}: {len(route)} o leoedd hanesyddol yn y drefn orau, gydag amseroedd gyrru, sut i fynd i mewn, a map i’w argraffu."
         body = (hero("medieval", f'{crumbs} / <a href="visit.html">{bi("Plan a day out", "Cynllunio diwrnod allan")}</a>', "castle", "A day out", "Diwrnod allan", en, cy, len_, lcy, art="castle")
                 + section(f'<h2 class="vh">{bi("The day, stop by stop", "Y diwrnod, fesul lle")}</h2><p class="lede">{bi(lede_en, lede_cy)}</p>{day}{acts}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
+                + winter
                 + VG.html(aid, section, g["prose_bi"])  # the story behind the day (src/visit_gsd.py)
                 + (section(f'<ul class="vp-nears">{more}</ul>', "More to see nearby", "Mwy i’w weld gerllaw") if more else "")
                 + section(area_cards(skip=aid), "More days out", "Mwy o ddiwrnodau allan"))

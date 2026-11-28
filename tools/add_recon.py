@@ -58,7 +58,8 @@ GATE = """<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:gri
 
 # Welsh buttons in the viewer for readers who come from a Welsh page (seventh site check, 25 Nov 2026): when the page
 # that opened it is under /cy/ (or the address has #cy / ?cy), the gate, the buttons and the back link switch to
-# Cymraeg. Ifan's own notes and stop words stay in English. __TCY__ / __TEN__: the model's Welsh and English titles.
+# Cymraeg. A model's own notes, stop words and help switch too when tools/recon_cy/<id>.json gives their Welsh (27 Nov
+# 2026 site check; Glyndyfrdwy first). __TCY__ / __TEN__: the model's Welsh and English titles.
 CY_JS = r"""<script id="hw-cy">(function () {
   var cy = /[?#&]cy\b/.test(location.search + location.hash); try { cy = cy || /\/cy\//.test(document.referrer); } catch (e) {}
   if (!cy) return;
@@ -66,9 +67,11 @@ CY_JS = r"""<script id="hw-cy">(function () {
     "Reconstruction notes": "Nodiadau’r ailgread", "Terrain credits": "Cydnabod y tir", "History of Wales": "Hanes Cymru",
     "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", "__TEN__": "__TCY__", "__TENS__": "__TCYS__",
     "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
+  var X = __CYX__;   // the model's own Welsh words (tools/recon_cy/<id>.json): stop words, notes, help, labels
+  for (var k0 in (X.text || {})) T[k0] = X.text[k0];
   function one(n) {
     var t = n.nodeValue, k = t.trim(), m;
-    if (T[k]) n.nodeValue = t.replace(k, T[k]);
+    if (T[k]) { if (T[k] !== k) n.nodeValue = t.replace(k, T[k]); }
     else if ((m = k.match(/^About (\d+) MB to load: best on Wi-Fi\.$/))) n.nodeValue = "Tua " + m[1] + " MB i’w lwytho: gorau ar Wi-Fi.";
     else if (/ in 3D: about this model$/.test(k)) n.nodeValue = t.replace(k, "← __TCYS__ mewn 3D: am y model hwn");
   }
@@ -76,6 +79,10 @@ CY_JS = r"""<script id="hw-cy">(function () {
   function go() {
     document.documentElement.lang = "cy";
     [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
+    for (var id in (X.html || {})) { var e = document.getElementById(id); if (e) e.innerHTML = X.html[id]; }
+    function attrs() { [].forEach.call(document.querySelectorAll("[aria-label]"), function (e) { var a = (X.attr || {})[e.getAttribute("aria-label")]; if (a) e.setAttribute("aria-label", a); }); }
+    attrs();
+    new MutationObserver(attrs).observe(document.body, {attributes: true, attributeFilter: ["aria-label"], subtree: true});
     all(document.body);
     new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { n.nodeType === 3 ? one(n) : n.nodeType === 1 && all(n); }); }); })
       .observe(document.body, {childList: true, subtree: true});
@@ -103,7 +110,14 @@ def gate(s, rid, mb):
         s = s.replace("<body>", "<body>\n" + html, 1)
     s = re.sub(r'<script id="hw-cy">.*?</script>\n?', "", s, flags=re.S)   # always the newest copy
     t_en, t_cy = (r.get("title") or (title, title))[:2]
-    s = s.replace("</body>", CY_JS.replace("__TENS__", t_en.split(" in about")[0].split(" in ")[0]).replace("__TEN__", t_en).replace("__TCYS__", t_cy.split(" tua ")[0].split(" yn ")[0]).replace("__TCY__", t_cy) + "\n</body>", 1)
+    cyx = os.path.join(ROOT, "tools", "recon_cy", rid + ".json")
+    x = {}
+    if os.path.exists(cyx):
+        import json
+        x = json.load(open(cyx, encoding="utf-8"))
+        x.pop("_about", None)
+    xs = json.dumps(x, ensure_ascii=False) if x else "{}"
+    s = s.replace("</body>", CY_JS.replace("__CYX__", xs).replace("__TENS__", t_en.split(" in about")[0].split(" in ")[0]).replace("__TEN__", t_en).replace("__TCYS__", t_cy.split(" tua ")[0].split(" yn ")[0]).replace("__TCY__", t_cy) + "\n</body>", 1)
     return s
 
 
@@ -203,5 +217,17 @@ def main(outdir, rid):
           + ("" if pics else "  (no picture found: add poster.webp by hand)"))
 
 
+def cy_only(rid):
+    """Refresh only the Welsh words of a viewer already on the site: python3 tools/add_recon.py --cy <id>."""
+    p = os.path.join(ROOT, "src", "static", "recon", rid, "index.html")
+    s = open(p, encoding="utf-8").read()
+    mb = int(re.search(r"About (\d+) MB", s).group(1)) if re.search(r"About (\d+) MB", s) else 0
+    open(p, "w", encoding="utf-8").write(gate(s, rid, mb))
+    print("Welsh words refreshed:", p)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    if sys.argv[1] == "--cy":
+        cy_only(sys.argv[2])
+    else:
+        main(sys.argv[1], sys.argv[2])

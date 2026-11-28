@@ -140,6 +140,11 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - Topic guides (/en/topics/<id>) are not a `five.py` kind. Add `src/ref_topics_ten<date>.py` with `MORE_TEN["<id>"] = dict(en, cy)`; `src/ref_topics.py` loads every such file after `MORE_GSD`. New sources go in the CITES of a `five_ten*` file.
 - Old-text companion intros: a new `src/textintro_ten<date>.py` (INTRO[id], at=N). Fix a clashing generic note with a per-id replace in `src/welshtexts.py` (as for Gwalchmai, Evan Evans 1764).
 
+### Welsh words in a 3D viewer, winter days, book scan habits (28 Nov 2026)
+- **3D viewer in Cymraeg:** put the model's Welsh in `tools/recon_cy/<id>.json` (`text`: exact English → Welsh, for stop names and words the viewer writes in; `attr`: aria-labels; `html`: element id → whole Welsh inner HTML, for notes and help), then `python3 tools/add_recon.py --cy <id>`. It shows when the viewer is opened from a /cy/ page or with `?cy`.
+- **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
+- **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
