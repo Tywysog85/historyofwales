@@ -220,6 +220,8 @@ JS = """<script>
   var params = new URLSearchParams(location.search);
   if (params.get("kind")) want.kind = params.get("kind");
   if (params.get("age")) want.age = params.get("age");
+  /* the typed words live in the address too, so Back, a refresh or a shared link show the same results (outside review, 28 Nov 2026, item 5) */
+  if (params.get("q")) q.value = params.get("q");
   function press() {
     [].forEach.call(d.querySelectorAll(".bz-f .chip"), function (b) { b.setAttribute("aria-pressed", String((want[b.dataset.f] || "") === b.dataset.v)); });
   }
@@ -251,6 +253,7 @@ JS = """<script>
     none.hidden = shown > 0;
     var u = new URL(location.href);
     ["kind", "age"].forEach(function (k) { if (want[k]) u.searchParams.set(k, want[k]); else u.searchParams.delete(k); });
+    if (q.value.trim()) u.searchParams.set("q", q.value.trim()); else u.searchParams.delete("q");
     history.replaceState(null, "", u.pathname + u.search + u.hash);
   }
   d.addEventListener("click", function (ev) {
@@ -258,6 +261,8 @@ JS = """<script>
     want[b.dataset.f] = b.dataset.v; press(); run();
   });
   q.addEventListener("input", run);
+  /* a page brought back from the browser's memory, or a box the browser refilled: show what the box says */
+  addEventListener("pageshow", function () { run(); });
   new MutationObserver(run).observe(d.documentElement, { attributes: true, attributeFilter: ["class"] });
   press(); run();
 })();

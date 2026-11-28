@@ -1707,6 +1707,24 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    # every line that brings two pages or more lists them (outside review, 28 Nov 2026, item 8)
+    "library-giles-documents-lives-of-gildas.html": ['library/giles-documents-bede', 'library/giles-documents-richard', 'library/giles-documents-lives-of-gildas'],
+    "battle-ceri.html": ['battles/ceri', 'battles/radnor'],
+    "library-giles-documents-nennius-1.html": ['library/giles-documents-gildas-1', 'library/giles-documents-gildas-2', 'library/giles-documents-gildas-3', 'library/giles-documents-nennius-1', 'library/giles-documents-nennius-2'],
+    "town-llandovery.html": ['towns/llandovery', 'towns/caerphilly', 'towns/abermule', 'people/john-price'],
+    "town-llangammarch-wells.html": ['towns/llangammarch-wells', 'people/john-penry'],
+    "person-lord-davies-llandinam.html": ['people/lord-davies-llandinam', 'people/gwilym-davies', 'people/thomas-jones-khasi', 'people/geraint-h-jenkins', 'people/william-morgan'],
+    "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "place-castell-coch.html": ['places/chirk', 'places/powis', 'places/castell-coch', 'places/holt-castle'],
+    "place-monmouth-castle.html": ['places/dinasbran', 'places/monmouth-castle'],
+    "place-cardigan.html": ['places/cardigan', 'places/montgomery-castle'],
+    "place-denbigh-castle.html": ['places/denbigh-castle', 'places/aberystwyth-castle'],
+    "place-rhaglan.html": ['places/rhaglan', 'places/rhuddlan'],
+    "place-kidwelly.html": ['places/kidwelly', 'places/carregcennen'],
+    "place-penfro.html": ['places/penfro', 'places/chepstow'],
+    "place-caerffili.html": ['places/cardiff-castle', 'places/caerffili'],
+    "place-cricieth.html": ['places/cricieth', 'places/ybere'],
+    "place-dolwyddelan.html": ['places/dolwyddelan', 'places/dolbadarn'],
     "place-deganwy.html": ['places/deganwy', 'battles/the-fall-of-degannwy', 'people/morgan-hen', 'books/white', 'texts/gwalchmai-tal-moelfre', 'battles/builth-taken', 'battles/gaza-and-jerusalem', 'topics/war'],
     "story-david-powel-historie-of-cambria.html": ['long-reads/arthur-kelton-chronicle', 'long-reads/david-powel-historie-of-cambria', 'long-reads/john-lewis-history-of-great-britain', 'long-reads/henry-rowlands-mona-antiqua', 'long-reads/john-williams-madog-enquiry', 'long-reads/william-probert-ancient-laws', 'long-reads/aneurin-owen-ancient-laws', 'long-reads/rice-rees-welsh-saints', 'long-reads/ab-ithel-old-records', 'long-reads/smithett-lewis-joseph-glastonbury', 'long-reads/eo-gordon-prehistoric-london', 'long-reads/richard-deacon-madoc', 'people/john-price', 'people/humphrey-llwyd', 'people/theophilus-evans', 'people/ieuan-fardd', 'people/sharon-turner', 'people/ifor-williams'],
     "text-caledfwlch.html": ['texts/caledfwlch', 'texts/vita-davidis', 'battles/dinweiler-and-carmarthen-won-back', 'people/ciwa', 'people/lynette-roberts', 'people/clive-sullivan', 'topics/sport', 'places/llanfairpwll', 'places/dyfi-furnace', 'events/copper-from-the-great-orme', 'events/the-aberfan-tribunal-reports', 'events/nest-and-the-night-at-cenarth-bychan'],

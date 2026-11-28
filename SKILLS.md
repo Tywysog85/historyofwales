@@ -107,6 +107,13 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Newcomer review fixes (28 Nov 2026)
+- Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
+- Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
+- Library language tags come from the parts (`lang_tags()`): each original language, then "English translation" or "English beside N of M parts". Starters are checked against both archive.org scans (`_djvu.txt`), keeping old spellings.
+- Topic guides: "Start With These" sits before any long MORE story, Key Moments link to event pages (`EP.href`), jump chips to People/Key Moments/Places. Browse everything keeps `?q=` in the address.
+- Phone header: `em` media queries (`max-width: 24em`) so a bigger text setting counts; test it with CDP `Page.setFontSizes` in Playwright. Every multi-page What's New line needs a `GROUPS` entry in `src/whatsnew.py`.
+
 ### Newcomer navigation (28 Nov 2026)
 - Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
 - One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).

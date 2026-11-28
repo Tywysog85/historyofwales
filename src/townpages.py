@@ -101,7 +101,8 @@ def _names(r):
 
 
 def _named(text, names):
-    return any(re.search(r"(?<![\w’'-])" + re.escape(n) + r"(?![\w-])", text) for n in names)
+    # not inside a longer place name: "Clydach" in "Clydach Vale" is another place (outside review, 28 Nov 2026)
+    return any(re.search(r"(?<![\w’'-])" + re.escape(n) + r"(?![\w-])(?!\s+[A-Z])", text) for n in names)
 
 
 def town_events(r):
@@ -110,7 +111,7 @@ def town_events(r):
     place_ids = {p["id"] for d, p in near_places(r, 2)}
     out = []
     for ev in D.EVENTS:
-        if ev[10] in place_ids or _named(ev[5] + " " + ev[7], names):
+        if ev[10] in place_ids or _named(ev[5] + ". " + ev[7], names):
             out.append(ev)
     return out
 
@@ -126,7 +127,7 @@ def town_people(r):
         if s in g["PERSON"] and g["PERSON"][s] not in out:
             out.append(g["PERSON"][s])
     names = _names(r)
-    pat = re.compile(BORN_RE + "(?:" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")(?![\w-])")
+    pat = re.compile(BORN_RE + "(?:" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")(?![\w-])(?!\s+[A-Z])")   # "born in Clydach Vale" is not Clydach
     for p in D.PEOPLE:
         if p in out:
             continue
@@ -168,7 +169,8 @@ def town_page(r, i, rows):
             + f'<span>{r["lat"]:.3f}° N, {abs(r["lon"]):.3f}° W</span><a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a></div>')
 
     # the name: the meaning in words, then its words one by one, hand-checked or fully decoded (src/namemeaning.py)
-    names = [r["cy"]] + ([en_name] if two and not _english_only(r) else [])
+    # a name written out by hand for this town ("Newport (Pembrokeshire)", which is not the Newport of the decoder) wins
+    names = [r["cy"]] + ([r["en"] if r["en"] in NM.PARTS else en_name] if two and not _english_only(r) else [])
     name_box = NM.box(r["cy"], r["mEn"], r["mCy"], bi, names)
 
     # a fuller story (rich=True) uses the long-read format: "## heading", "|| label | value", "> quote | who" and [[cite:key]]
