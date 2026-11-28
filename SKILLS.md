@@ -155,3 +155,7 @@ British History Online answers plain `curl` from the cloud (Wikipedia does not).
 
 ### English from an hOCR scan: footnotes out by type size (28 Nov 2026, Giles's Bede and Richard)
 The djvu text mixes footnotes into the page; the archive.org `<id>_hocr.html` gives every line its type size (`x_fsize`). `tools/library/hocr_paras.py` keeps the body size, drops running heads and smaller-type footnotes, joins split paragraphs and broken words; a 5th argument keeps only pages whose head matches (Hugh Williams's Lives of Gildas: Latin left, English right). Verse is in small type too, so look for paragraphs ending "verse: —" or ":" and put the lines back from the djvu text. Then list odd words against the Library's English vocabulary and fix by hand (italic h read "Ji", "vv" for w, margin line numbers 5, 10, 15 in Williams).
+
+### Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders)
+Each helper writes its own `src/defenders_<x>.py` (STORIES, CITES and a `WIRE` entry per page: cy_slug, picture, related, subjects, dwb, refs, author card) in its own git worktree; `src/defenders.py` gathers them, and routes, pictures, related, refs, authors and build.py's Bookshelf read `defenders.WIRE` in a few lines each, so no shared file is edited by two helpers. A refs author name must contain the author card's `match` text, or the build warns "no books on the shelf".
+
