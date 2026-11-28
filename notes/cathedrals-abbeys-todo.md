@@ -1,0 +1,53 @@
+# Cathedrals, abbeys, priories and churches of Wales: to do
+
+Ifan, 27 Nov 2026: "add all the cathedrals, abbeys, and churches in Wales", from Monday 30 Nov 10 AM, paced to weekly usage.
+Order: cathedrals, then abbeys and priories, then the most historic churches (list to be made when the abbeys are done).
+Each one a ten-minute page (2,200 built English words), EN + CY, reads like a book, real picture, sources (no Wikipedia).
+How: one file per place, `src/place_long_cathedral_<placeid>.py`, listed in `CATHEDRALS` in `src/place_long.py`
+(St Davids is the model). An existing place page is rebuilt there and its old LONG/GROW entry deleted; a new place needs
+a place line first (src/data.py or places2/3, with picture). Words in brackets = English words on the page on 28 Nov.
+
+## Cathedrals (9): 1 done, 5 on the site but short, 3 to add
+- [x] St Davids (places/stdavids) DONE 28 Nov, 10 min
+- [ ] Llandaf (places/llandaf, 1,419)
+- [ ] St Asaph, Llanelwy (places/llanelwy, 1,207; town page towns/st-asaph too)
+- [ ] Bangor (places/bangor, 799)
+- [ ] Brecon (places/brecon-cathedral, 1,351)
+- [ ] Newport, St Woolos / Gwynllyw (new)
+- [ ] Cardiff, Metropolitan Cathedral of St David, Catholic (new)
+- [ ] Wrexham, Our Lady of Sorrows, Catholic (new)
+- [ ] Swansea, St Joseph's, Catholic (new)
+
+## Abbeys (Cistercian and others): 11 on the site, 9 to add
+- [ ] Tintern (places/tintern, 801)
+- [ ] Strata Florida, Ystrad Fflur (places/strataflorida, 1,316)
+- [ ] Valle Crucis, Glyn y Groes (places/vallecrucis, 883)
+- [ ] Neath (places/neathabbey, 1,329)
+- [ ] Margam (places/margam, 1,392)
+- [ ] Basingwerk, Dinas Basing (places/basingwerk, 765)
+- [ ] Cymer (places/cymer, 1,211)
+- [ ] Abbey Cwmhir, Cwm Hir (places/cwmhir, 794)
+- [ ] Talley, Talyllychau (places/talley, 1,217; town page too)
+- [ ] St Dogmaels, Llandudoch (places/st-dogmaels-abbey, 1,395)
+- [ ] Bardsey, Enlli (places/enlli)
+- [ ] Whitland, Hendy-gwyn (new)
+- [ ] Strata Marcella, Ystrad Marchell (new)
+- [ ] Aberconwy and Maenan (new)
+- [ ] Llantarnam (new)
+- [ ] Grace Dieu (new)
+- [ ] Caldey, Ynys Bŷr (new; old priory and the monks' abbey of today)
+- [ ] Llanllugan and Llanllyr, the nunneries (new, perhaps one page)
+- [ ] Beddgelert (new)
+- [ ] Ynys Seiriol, Puffin Island (new, or with Penmon)
+
+## Priories: 3 on the site, about 15 to add
+- [ ] Ewenny (places/ewenny-priory, 1,369)
+- [ ] Llanthony (places/llanthony, 860)
+- [ ] Penmon (places/penmon, 839)
+- [ ] Brecon Priory (with Brecon Cathedral), Abergavenny, Monmouth, Usk, Chepstow, Goldcliff, Malpas,
+      Kidwelly, Carmarthen, Pembroke (Monkton), Pill, Haverfordwest, St Clears (town page has it), Cardigan, Llangenydd (new)
+- [ ] The friaries, perhaps one page: Llanfaes, Bangor, Rhuddlan, Denbigh, Carmarthen, Cardiff, Brecon, Haverfordwest, Newport
+
+## Count on 28 Nov 2026
+About 50 places in all. On the site already: 20 (1 at ten minutes: St Davids; 19 shorter). To add: about 30.
+Then: the most historic churches (Partrishow, Llangar, Rug, Pennant Melangell, St Teilo's and more; see long read old-churches).

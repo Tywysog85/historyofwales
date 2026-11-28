@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "St Davids Cathedral, the house of Dewi", "Eglwys Gadeiriol Tyddewi, tŷ Dewi",
+     "The first of the cathedrals of Wales, now a full ten-minute read in English and Cymraeg: Dewi, son of Non, and his monks who ploughed with their own hands, the little things, Asser and Sulien’s house of learning, the raiders from the sea, two pilgrimages to equal Rome, Peter de Leia’s nave, Gerald’s fight for St Davids, Henry de Gower’s screen and palace, and the Lord Rhys and Edmund Tudor at rest.",
+     "Y gyntaf o eglwysi cadeiriol Cymru, bellach yn ddarlleniad deg munud llawn yn Saesneg a Chymraeg: Dewi, mab Non, a’i fynachod a aredai â’u dwylo eu hunain, y pethau bychain, tŷ dysg Asser a Sulien, yr herwyr o’r môr, dwy bererindod gystal â Rhufain, corff eglwys Peter de Leia, brwydr Gerallt dros Dyddewi, sgrin a phlas Henry de Gower, a’r Arglwydd Rhys ac Edmwnd Tudur yn gorffwys.",
+     "place-stdavids.html"),
     ("2026-11-28", "Degannwy, Morgan Hen and Tal Moelfre grown to ten minutes", "Degannwy, Morgan Hen a Thal Moelfre wedi tyfu i ddeg munud",
      "Eight pages people read today, now full ten-minute reads in English and Cymraeg: the rock of Degannwy and its fall in AD 822, Morgan Hen of Morgannwg, the White Book of Rhydderch, Gwalchmai’s poem on Tal Moelfre, the taking of Builth in 1260, the Welsh at Gaza and Jerusalem in 1917, and War and Defence.",
      "Wyth tudalen a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: craig Degannwy a’i chwymp yn 822 OC, Morgan Hen o Forgannwg, Llyfr Gwyn Rhydderch, cerdd Gwalchmai am Dal Moelfre, cipio Llanfair-ym-Muallt yn 1260, y Cymry yn Gaza a Jerwsalem yn 1917, a Rhyfel ac Amddiffyn.",

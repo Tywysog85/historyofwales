@@ -111,6 +111,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - The hero dragon's flight is `drawDragon()` in `src/app.js`: start `sx`, end `ex` (26 s loop). On wide screens `sx` is set from `M.subR` (right edge of the intro words) so the tail starts clear of the text; phones use `W * 0.64`.
 - To check a frame: build, serve `_site`, wait for `HCD3.ready` in Playwright (with `--use-gl=swiftshader`), screenshot ~1.5 s later at 1920, 1440, 1280 and 390 wide.
 
+### Cathedral and abbey pages (28 Nov 2026)
+- One file per place: `src/place_long_cathedral_<placeid>.py` (LONG + CITES, place_long format), named in `CATHEDRALS` in `src/place_long.py`.
+- An older place page is rebuilt there: delete its LONG in `place_long_<age>.py` and GROW in `place_grow_<age>.py`; rename the place in `src/data.py` if needed.
+- Cadw full listing reports (`cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`) and British History Online (Lewis 1833) download fine from the cloud; Coflein gives 403.
+- List and progress: `notes/cathedrals-abbeys-todo.md`.
+
 ### Newcomer navigation (28 Nov 2026)
 - Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
 - One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
