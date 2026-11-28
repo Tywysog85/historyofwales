@@ -2363,3 +2363,21 @@ The topic guides and each whole-list page get the same box from `page()` (`full_
 **Browser test before merge (27 Nov 2026).** `node tools/key_pages_test.js [pages…]` serves `_site` itself and, at 375 px, checks People filter (EN+CY), timeline search 1282, the Search button, quiz buttons and map Kingdoms, then that sampled pages (or `--all`) don't scroll sideways. The daily PC live check (`tools/live_check.py`) also flags a live page with no site.js/footer. Picture caps are `max-width:min(100%,Npx)` (src/sharp.py); `mend_garbles.py` also mends "IVI"→M and "6"→w in the Myvyrian/Red Book, and the build stops until it has been run.
 
 **Planner editor and day order (27 Nov 2026, evening).** `visitplan.js` `mapLinks()` gives the same morning/afternoon Google Maps split as the ready-made days. A lunch taken before a long visit (`("lunch", t, "pre")` in `timeline()`) is shown after the drive. A last stop at the start itself has no drive back ("Finish in …"), in both the Python and the JS. The Welsh quiz takes people's dates from `DATA.PDCY`.
+
+### Archiving finished notes (27 Nov 2026)
+A brief, plan or to-do list whose work is done (or copied into `notes/master-list.md`) moves with `git mv` to `notes/archive/` in the repo, or to `archive/` in the project shared folder; never delete it. `CLAUDE.md` says not to read either unless a job needs it. Keep live: EDITORIAL, STYLE, SOURCES, SKILLS, README, TODO, master-list, skills-index, and the daily-batch lists until those batches end. The 6 PM tidy does this daily for files changed since its last run.
+
+### Dates on the PC, and the site checks file (27 Nov 2026)
+- Windows Python has no time zone data: never call `ZoneInfo("Europe/London")` directly. Use `daily.wales_today()` (src/daily.py has its own UK summer-time rule). It stopped every publish on 27 Nov until fixed.
+- If fixes "aren't live", read the PC's `_work\publish\publish.log` first: a failed build means nothing uploads.
+- `src/site_checks.py`: build stops on a changed past daily puzzle, Welsh share links to English pages, `behavior: "smooth"` without the reduced-motion check, swallowed share/copy failures, sw.js copies without `waitUntil`; prints recordings whose sections differ from the page.
+- Weekly quiz keeps an unfinished go in `hc-weekly.cur` (resume offer); picture questions get a text clue (`alt`) made in build.py `_pic_clue`.
+
+### Listen audio recorded on the PC (27 Nov 2026)
+- PC jobs `listencheck` (free: voice key, ffmpeg, Cloudflare sign-in, next run's cost) and `listen` (records 8 at once within `max_pounds`, copies to `_work\audio`, uploads to Pages `historyofwales-audio`, then commits `src/listen.json`). Ask with `tools/pc_jobs.json` as usual.
+- Weekly from 30 Nov (Ifan): only pages with `min_words` 2,200+ and a `!! ` picture line (`ready()` in make_listen.py), up to `max_pounds` 20; long reads always first.
+- `listen` refuses while `wait_for_5min` is true in `tools/listen_request.json`: set it false only when Ifan says start. Key: Windows user env `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`. Script copy before the change: `_work\jobs\pc-fetch-before-27nov.ps1`.
+
+### Counting what a topic already has (27 Nov 2026)
+Before a "put every X on the site" job, count cheaply: grep `src/` for the names (`grep -rhoiE "name1|name2" src --include=*.py | sort | uniq -c`), then list the real page ids with `python3 -c "import data; ..."` from `src/` and grep the town ids (`town-<name>`). Mentions are not pages: only ids count. Write the to-add list as a `notes/<topic>-todo.md` with tick boxes and point to it from `notes/master-list.md`.
+

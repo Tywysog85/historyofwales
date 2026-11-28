@@ -15,7 +15,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 
 `notes/skills-archive.md` is about 510 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
 
-**Don't read unless a job needs it:** `notes/archive/` (finished briefs and plans, kept for history), `notes/link-report.md` (630 KB, the PC link check writes it; grep it), and the daily-batch lists `notes/saints-master.md`, `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (only for those batches). Finished notes are moved to `notes/archive/`, never deleted (SKILLS.md, "Archiving finished notes").
+**Don't read unless a job needs it:** `notes/archive/` (finished briefs and plans, kept for history), `notes/link-report.md` (630 KB, the PC link check writes it; grep it), and the daily-batch lists `notes/saints-master.md`, `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (only for those batches). Finished notes are moved to `notes/archive/`, never deleted (SKILLS.md archive, "Archiving finished notes").
 
 ## Saving usage (Ifan's rule, 18 November 2026)
 

@@ -426,3 +426,10 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Day-out planner (27 Nov 2026): lines 2361–2361
 - Browser test before merge (27 Nov 2026): lines 2363–2363
 - Planner editor and day order (27 Nov 2026, evening): lines 2365–2365
+
+**Moved from New skills (28 November 2026, evening tidy)**
+
+- Archiving finished notes (27 Nov 2026): lines 2367–2368
+- Dates on the PC, and the site checks file (27 Nov 2026): lines 2370–2374
+- Listen audio recorded on the PC (27 Nov 2026): lines 2376–2379
+- Counting what a topic already has (27 Nov 2026): lines 2381–2382
