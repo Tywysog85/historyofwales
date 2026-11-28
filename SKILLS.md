@@ -105,6 +105,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
 - Topic guides: `<!--full-lists-->` in the page tells `page()` where the Full Lists box goes. Long reads' Read Next row: `story_next_row()` (why-labels, a person, the topic guide); "next" button follows the subject.
 - Browse everything names same-title pages by kind (`_tell_apart` in `src/browse.py`); bare book parts get the book's name (`standalone()` in `src/library.py`).
+- Search (`src/static/search.js`): kind filters are `FILT` (All first); `starters()` pins a "Start here" long read, topic guide and age for broad words, never when the top hit is a named person or place.
 - A What's new line naming several pages needs its `GROUPS` entry in `src/whatsnew.py` (home shows "See all N pages").
 
 ### Menu and phone bar names (28 Nov 2026)
