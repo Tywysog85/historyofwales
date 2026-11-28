@@ -18,6 +18,8 @@
     holyhead: "caergybi", neath: "nedd", bridgend: "pen y bont", mold: "wyddgrug", chepstow: "cas gwent", abergavenny: "fenni", welshpool: "trallwng", llandovery: "llanymddyfri",
     beaumaris: "biwmares", builth: "buallt", radnor: "maesyfed", ruthin: "rhuthun", asaph: "llanelwy", milford: "aberdaugleddau", haverfordwest: "hwlffordd", fishguard: "abergwaun",
     tenby: "dinbych pysgod", barmouth: "abermaw", lampeter: "llanbedr", druid: "derwydd", druids: "derwyddon derwydd", bard: "bardd", bards: "beirdd bardd", saint: "sant", saints: "seintiau sant",
+    mining: "mine mines miners colliery collieries coal glo", miners: "miner mining colliery coal glowyr", colliery: "collieries pit coal glofa", coalfield: "coal glo maes",
+    glo: "glofa glofeydd glowyr glowr", glowyr: "glowr glo", mwyngloddio: "mwynglawdd mwyngloddiau", castles: "castle castell cestyll", cestyll: "castell", women: "woman menywod merched", menywod: "menyw merched",
     law: "cyfraith", laws: "cyfraith cyfreithiau", king: "brenin", prince: "tywysog", castle: "castell", battle: "brwydr", chapel: "capel", welsh: "cymraeg cymru wales", wales: "cymru welsh" };
   /* Soft, nasal and aspirate mutations undone, so "Gaerdydd", "Nghymru" or "Fangor" find Caerdydd, Cymru and Bangor. */
   var MUT = [["ngh", "c"], ["mh", "p"], ["nh", "t"], ["ng", "g"], ["ch", "c"], ["ph", "p"], ["th", "t"], ["dd", "d"], ["f", "b m"], ["g", "c"], ["b", "p"], ["d", "t"], ["l", "ll"], ["r", "rh"], ["m", "b"], ["n", "d"], ["", "g"]];
@@ -44,7 +46,7 @@
   var href = function (u) { return cy() && /^[^:\/?#]+\.html([?#].*)?$/.test(u) ? "cy/" + u.replace(/^index\.html/, "") : u; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var css = ".sx{position:fixed;inset:0;z-index:100;background:color-mix(in srgb,var(--night) 82%,transparent);backdrop-filter:blur(6px);display:flex;justify-content:center;align-items:flex-start;padding:calc(env(safe-area-inset-top,0px) + 8vh) var(--gut-r,16px) 16px var(--gut-l,16px)}" +
-    ".sx-panel{width:min(44rem,100%);max-height:80vh;display:grid;grid-template-rows:auto 1fr;background:var(--slate);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}" +
+    ".sx-panel{width:min(44rem,100%);max-height:80vh;display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr);background:var(--slate);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}" +
     ".sx-top{display:flex;gap:.6rem;align-items:center;padding:.8rem 1rem;border-bottom:1px solid var(--line)}.sx-top svg{width:1.2rem;height:1.2rem;color:var(--muted);flex:none}" +
     ".sx-top input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:1.15rem;padding:.4rem 0;outline:none}" +
     ".sx-close{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:.25rem .55rem;font:500 .75rem var(--f-mono);cursor:pointer}" +
@@ -82,7 +84,9 @@
   function score(x, alts) {  // alts: the spellings one query word may take; best one counts
     var best = -1;
     alts.forEach(function (w) {
-      var s = (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? 10 : x.n.indexOf(w) >= 0 ? 6 : x.m.indexOf(w) >= 0 ? 2 : -1;
+      /* a whole word counts most; a short word (3 letters or fewer) at the start of a longer one counts little, so "glo" finds
+         coal before Cyngen Glodrydd (outside review, 28 Nov 2026, item 9) */
+      var s = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? (w.length > 3 ? 10 : 1.5) : x.n.indexOf(w) >= 0 ? (w.length > 3 ? 6 : 1) : x.m.indexOf(w) >= 0 ? 2 : -1;
       if (s > best) best = s;
     });
     return best;
@@ -91,7 +95,7 @@
      then the words together in the title, then the words in the same order. Checked on the English and Welsh titles. */
   function inOrder(t, ws) {
     var at = 0;
-    for (var i = 0; i < ws.length; i++) { var j = t.indexOf(" " + ws[i], at); if (j < 0) return false; at = j + ws[i].length + 1; }
+    for (var i = 0; i < ws.length; i++) { var j = t.indexOf(" " + ws[i] + (ws[i].length > 3 ? "" : " "), at); if (j < 0) return false; at = j + ws[i].length + 1; }   // a short word must be a whole word ("glo" is not Glodrydd)
     return true;
   }
   function titleBonus(x, phrases) {
@@ -105,12 +109,18 @@
     });
     return Math.max(got[0], got[1]) + (got[0] && got[1] ? 1 : 0);  // a match in both languages wins a tie
   }
+  /* Pages with every word come first; when only a few have them all, pages missing one word follow (outside review,
+     28 Nov 2026, item 3: "coal mining" had found only two pages) */
   function run(groups, phrases) {
-    return data.map(function (x) {
-      var s = 0;
-      for (var i = 0; i < groups.length; i++) { var g = score(x, groups[i]); if (g < 0) return null; s += g; }
-      return [s + titleBonus(x, phrases) - rank[x.k] * 0.1, x];
-    }).filter(Boolean).sort(function (a, b) { return b[0] - a[0]; }).map(function (r) { return r[1]; });
+    var full = [], part = [];
+    data.forEach(function (x) {
+      var s = 0, miss = 0;
+      for (var i = 0; i < groups.length; i++) { var g = score(x, groups[i]); if (g < 0) { miss++; if (miss > 1 || groups.length < 2) return; } else s += g; }
+      (miss ? part : full).push([s + titleBonus(x, phrases) - rank[x.k] * 0.1, x]);
+    });
+    var by = function (a, b) { return b[0] - a[0]; };
+    full.sort(by); if (full.length < 12) { part.sort(by); full = full.concat(part); }
+    return full.map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
@@ -178,7 +188,8 @@
     return out.slice(0, 3);
   }
   function item(x, i) {
-    return '<li><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + (x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1])) + (x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
+    var lab = x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1]);   // the kind once: never "Topic guide · Topic guide" (item 14)
+    return '<li><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + lab + (x.y[0] && norm(T(x.y[0], x.y[1])) !== norm(lab) ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
   }
   function render(keep) {
     var q = box.querySelector("input").value, list = box.querySelector(".sx-list");

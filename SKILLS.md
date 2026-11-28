@@ -110,6 +110,13 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
 Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
 
+### Newcomer review fixes (28 Nov 2026)
+- Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
+- Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
+- Library language tags come from the parts (`lang_tags()`): each original language, then "English translation" or "English beside N of M parts". Starters are checked against both archive.org scans (`_djvu.txt`), keeping old spellings.
+- Topic guides: "Start With These" sits before any long MORE story, Key Moments link to event pages (`EP.href`), jump chips to People/Key Moments/Places. Browse everything keeps `?q=` in the address.
+- Phone header: `em` media queries (`max-width: 24em`) so a bigger text setting counts; test it with CDP `Page.setFontSizes` in Playwright. Every multi-page What's New line needs a `GROUPS` entry in `src/whatsnew.py`.
+
 ### Paid services: cost first (28 Nov 2026, Azure Speech)
 Azure billed £222.94 for November Speech (about £84 covered by credit; the 14–16 Nov recording was not), £138.62 charged on 28 Nov. Before any paid run, work out the cost from the characters to be read (Neural voices are billed per million characters) and get Ifan's yes to that sum; `max_pounds` in `tools/listen_request.json` caps a PC run. Safer: Azure's free F0 tier (500,000 characters a month), and a budget alert (Azure portal, Cost Management, Budgets, £20, email). A refund is asked for in the portal under Help + support. All recording is off until Ifan says (`wait_for_5min` true, Monday task off).
 
@@ -124,6 +131,10 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - **3D viewer in Cymraeg:** put the model's Welsh in `tools/recon_cy/<id>.json` (`text`: exact English → Welsh, for stop names and words the viewer writes in; `attr`: aria-labels; `html`: element id → whole Welsh inner HTML, for notes and help), then `python3 tools/add_recon.py --cy <id>`. It shows when the viewer is opened from a /cy/ page or with `?cy`.
 - **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
 - **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.
+
+### Voice trial on free allowances (28 Nov 2026)
+- `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
+- Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
 
 ## Older entries
 
