@@ -167,7 +167,7 @@
   var SHOW = 40, lastQ = "";
   /* Filters on the results by kind, All first (outside navigation review, Ifan 28 Nov 2026, item 8) */
   var FILT = [["", "All", "Y cyfan"], ["over", "Overviews", "Trosolygon", ["topic", "story", "era", "page", "map", "trail", "term", "question"]], ["people", "People", "Pobl", ["person", "ruler"]],
-    ["places", "Places", "Lleoedd", ["place", "town", "site"]], ["events", "Events", "Digwyddiadau", ["event", "battle", "doc"]], ["books", "Books and tales", "Llyfrau a chwedlau", ["text", "book", "legend"]]];
+    ["places", "Places", "Lleoedd", ["place", "town", "site"]], ["events", "Events", "Digwyddiadau", ["event", "battle", "doc"]], ["books", "Books", "Llyfrau", ["text", "book", "legend"]]];
   var kf = "";
   function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && g[3].indexOf(x.k) >= 0; }
   /* "Start here" for a broad search (item 6): the topic guide and the best long read or age among the results, so "coal" leads with Industry and Work */
