@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "In the Library: Bede, Richard of Cirencester and the two Lives of Gildas in English", "Yn y Llyfrgell: Beda, Richard o Cirencester a dwy Fuchedd Gildas yn Saesneg",
+     "Bede’s chapters on the Britons, from Lucius and Saint Alban to Germanus, the Alleluia victory and the council at Augustine’s Oak, Richard of Cirencester’s Ancient State of Britain, and the Lives of Gildas by Caradog of Llancarfan and a monk of Ruys, with Gildas, Arthur and Cadog at Llancarfan, now have their old English beside the Latin.",
+     "Mae penodau Beda am y Brythoniaid, o Lles a Sant Alban i Garmon, buddugoliaeth yr Haleliwia a’r cyngor yn Nerwen Awstin, Am Sefyllfa Prydain gan Richard o Cirencester, a Bucheddau Gildas gan Garadog o Lancarfan a mynach o Ruys, gyda Gildas, Arthur a Chadog yn Llancarfan, bellach â’u hen Saesneg wrth ochr y Lladin.",
+     "library-giles-documents-lives-of-gildas.html"),
     ("2026-11-28", "Gwenllian ferch Llywelyn: the lost princess of Wales", "Gwenllian ferch Llywelyn: tywysoges goll Cymru",
      "A ten-minute read on Gwenllian, the only child of Llywelyn the Last and Eleanor de Montfort: born at Aber in 1282, carried as a baby to Sempringham in Lincolnshire, where she lived for fifty-four years, and given back her name by Wales on Carnedd Gwenllian.",
      "Darlleniad deg munud am Gwenllian, unig blentyn Llywelyn ein Llyw Olaf ac Eleanor de Montfort: ei geni yn Aber yn 1282, ei chludo’n faban i Sempringham yn swydd Lincoln, lle bu fyw am bum deg pedair blynedd, a Chymru’n rhoi ei henw yn ôl iddi ar Garnedd Gwenllian.",
