@@ -31,6 +31,7 @@ ENTRY = {
     "open": ("Open land: free, at any reasonable time", "Tir agored: am ddim, ar unrhyw adeg resymol"),
     "outside": ("Private land: see it from the road or public footpath", "Tir preifat: gwelwch ef o’r ffordd neu’r llwybr cyhoeddus"),
     "partfree": ("Grounds free; some parts paid", "Y tir am ddim; tâl am rai rhannau"),
+    "estate": ("Wider estate free; admission required for the castle and garden", "Yr ystâd ehangach am ddim; tâl mynediad i’r castell a’r ardd"),
     "church": ("Free; open in daytime, services permitting", "Am ddim; ar agor yn ystod y dydd, pan nad oes gwasanaeth"),
 }
 
@@ -179,7 +180,7 @@ VISIT = {
     "penfro": V(("Pembroke Castle Trust", "Ymddiriedolaeth Castell Penfro"), "https://pembrokecastle.co.uk/opening-times-prices/", "SA71 4LA", "ticket",
                 note=("Free guided tours at 11am and 1pm.", "Teithiau tywys am ddim am 11am ac 1pm.")),
     "penmynydd": V("private", "", "", "outside", note=("Plas Penmynydd is a private house; the church and almshouses are in the village.", "Tŷ preifat yw Plas Penmynydd; mae’r eglwys a’r elusendai yn y pentref.")),
-    "chirk": V("nt", NT + "chirk-castle", "LL14 5AF", "partfree"),
+    "chirk": V("nt", NT + "chirk-castle", "LL14 5AF", "estate"),
     "erddig": V("nt", NT + "erddig", "LL13 0YT", "partfree"),
     "penrhyn": V("nt", NT + "penrhyn-castle-and-garden", "LL57 4HT", "ticket"),
     "tymawrwybrnant": V("nt", NT + "ty-mawr-wybrnant", "LL25 0HJ", "free",
@@ -196,7 +197,7 @@ VISIT = {
     # ---------- the other places on the map ----------
     "pontnewydd": V("private", "", "", "outside", note=("The cave is not open to visitors.", "Nid yw’r ogof ar agor i ymwelwyr.")),
     "paviland": V("land", "", "", "open", note=("Reached only at low tide over rough rocks below the Gower cliffs: check the tide times and take great care.", "Dim ond ar drai y gellir ei chyrraedd, dros greigiau garw dan glogwyni Gŵyr: gwiriwch amser y llanw a byddwch yn ofalus iawn.")),
-    "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "", "", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r dramffordd yn aros gerllaw.")),
+    "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "https://www.greatormemines.info/", "LL30 2XG", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby. They close for the winter except a few December weekends, last entry 3:30 PM: check the opening dates on the mines’ own page.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r dramffordd yn aros gerllaw. Maen nhw’n cau dros y gaeaf ac eithrio ambell benwythnos ym mis Rhagfyr, mynediad olaf 3:30 y prynhawn: gwelwch y dyddiadau agor ar dudalen y mwyngloddiau eu hunain.")),
     "stdavids": V(("St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"), "https://stdavidscathedral.org.uk/visit-us", "", "church",
                   also=[("cadw", CADW + "st-davids-bishops-palace", "the Bishop’s Palace next door (paid)", "Llys yr Esgob drws nesaf (tâl)")]),
     "machynlleth": V("town", "", "", "open", note=("Owain Glyndŵr’s Parliament House is on Heol Maengwyn in the town centre.", "Mae Senedd-dy Owain Glyndŵr ar Heol Maengwyn yng nghanol y dref.")),

@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Audit of 28 Nov: lost scan lines, winter endings, map search (28 Nov 2026)
+- Lost lines in a Library text: diff its words against the scan's `_djvu.txt` (difflib on 5-letter word stems) and put back only the runs the scan has and the page lacks; fix glued words by hand (Richard of Cirencester got 884 words back).
+- A ready-made day's winter version can have its own heading: a 4th item in `WINTER` (src/visitplan.py). Check each stop's winter hours on the operator's own page; a stop that opens late (Carew, 11 AM) must not be first.
+- One-place entry wording: add a key to `ENTRY` in both src/visit.py and src/visitplan.py (e.g. "estate" for Chirk). A part's own note above its text: `PART_NOTES` in src/library.py.
+- castles.js serves both maps: the search box is a combobox, "no match" is a separate status line. Never reuse a name (`pick`) for a var and a function in one scope.
+
 ### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
 Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
 

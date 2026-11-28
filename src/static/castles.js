@@ -284,7 +284,16 @@
   function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`]/g, ""); }
   var keys = rows.map(function (r) { return norm(r[1] + " " + r[2]); });
   var hits = [], act = -1;
+  // the results list has a name, the box says it opens it, and "no match" is a separate status message (outside audit, 28 Nov 2026)
+  var resLab = function () { return cy() ? "Lleoedd sy’n cyfateb" : "Matching places"; };
+  var stat = document.createElement("p");
+  stat.className = "cm-none"; stat.id = "cm-stat"; stat.setAttribute("role", "status"); stat.setAttribute("aria-live", "polite");
+  stat.hidden = true;
+  res.parentNode.insertBefore(stat, res.nextSibling);
+  q.setAttribute("role", "combobox"); q.setAttribute("aria-autocomplete", "list"); q.setAttribute("aria-controls", "cm-res"); q.setAttribute("aria-expanded", "false");
+  function openRes(on) { res.hidden = !on; q.setAttribute("aria-expanded", on ? "true" : "false"); if (!on) q.removeAttribute("aria-activedescendant"); }
   function showRes() {
+    res.setAttribute("aria-label", resLab());
     var t = norm(q.value.trim());
     hits = [];
     if (t.length >= 2) {
@@ -293,24 +302,26 @@
       hits = hits.slice(0, 8);
     }
     act = -1;
-    if (!hits.length) { res.hidden = true; res.innerHTML = t.length >= 2 ? "" : ""; if (t.length >= 2) { res.innerHTML = '<li class="none">' + tx("none", "No castle by that name", "Dim castell o’r enw hwnnw") + "</li>"; res.hidden = false; } return; }
+    if (!hits.length) { res.innerHTML = ""; openRes(false); stat.innerHTML = t.length >= 2 ? tx("none", "No castle by that name", "Dim castell o’r enw hwnnw") : ""; stat.hidden = t.length < 2; return; }
+    stat.innerHTML = ""; stat.hidden = true;
     res.innerHTML = hits.map(function (i, k) { var r = rows[i]; return '<li role="option" id="cm-o' + k + '" data-i="' + i + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</small></li>"; }).join("");
-    res.hidden = false;
+    openRes(true);
   }
   q.addEventListener("input", showRes);
   q.addEventListener("keydown", function (ev) {
     if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
       if (!hits.length) return; ev.preventDefault();
       act = (act + (ev.key === "ArrowDown" ? 1 : -1) + hits.length) % hits.length;
-      Array.prototype.forEach.call(res.children, function (li, k) { li.classList.toggle("act", k === act); });
+      Array.prototype.forEach.call(res.children, function (li, k) { li.classList.toggle("act", k === act); li.setAttribute("aria-selected", k === act ? "true" : "false"); });
+      q.setAttribute("aria-activedescendant", "cm-o" + act);
     } else if (ev.key === "Enter") {
-      ev.preventDefault(); var i = hits[act >= 0 ? act : 0]; if (i != null) pick(i);
-    } else if (ev.key === "Escape") { res.hidden = true; }
+      ev.preventDefault(); var i = hits[act >= 0 ? act : 0]; if (i != null) pickHit(i);
+    } else if (ev.key === "Escape") { openRes(false); }
   });
-  res.addEventListener("click", function (ev) { var li = ev.target.closest("li[data-i]"); if (li) pick(+li.getAttribute("data-i")); });
-  document.addEventListener("click", function (ev) { if (!ev.target.closest(".cm-search")) res.hidden = true; });
-  function pick(i) {
-    res.hidden = true; q.value = cy() ? rows[i][2] : rows[i][1]; q.blur();
+  res.addEventListener("click", function (ev) { var li = ev.target.closest("li[data-i]"); if (li) pickHit(+li.getAttribute("data-i")); });
+  document.addEventListener("click", function (ev) { if (!ev.target.closest(".cm-search")) { openRes(false); stat.hidden = true; } });
+  function pickHit(i) {   // not "pick": that name is the chips' choice above (it broke choosing a search result)
+    openRes(false); stat.innerHTML = ""; stat.hidden = true; q.value = cy() ? rows[i][2] : rows[i][1]; q.blur();
     if (!shown[rows[i][5]]) document.querySelector('.cm-chip[data-g="' + rows[i][5] + '"]').click();
     toMapView(); select(i, true);
   }
