@@ -136,6 +136,12 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
 - Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
 
+### A new dam or reservoir page (28 Nov 2026)
+Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.
+
+### A hub page in the Menu (28 Nov 2026)
+Copy `src/damshub.py` (setup(globals()) + page(), cards at the top with `see_pic`, story below with `prose_bi`): import and `setup` it in build.py beside `overseas`, add `pages["x.html"] = M.page()`, put the link in `NAV_GROUPS` and the footer `explore` list, its section prefix in `src/menuon.py` BIG, a line in `SECTION_LINES` (src/refpages.py) and a picture in `src/pictures.py`. A new dam page joins the hub by adding its id to `damshub.PLACES`.
+
 ### Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell)
 Hakluyt's Principal Navigations (MacLehose reprint, 1903–05) is on the Internet Archive with full text: `principalnavigat08hakl` (Newfoundland, Gilbert 1583), `principalnavigat11hakl` (Cavendish, Drake); fetch `https://archive.org/download/<id>/<id>_djvu.txt` and grep, then find the voyage's heading a few hundred lines up. Herbert's travels: `bub_gb_hNn7DbdAKVAC` (1638), `b30322996` (1677). Commons' API often answers 429 to plain curl: send a User-Agent naming the site and retry later; `Special:FilePath/<name>` (302 = the file exists) checks a name without the API. `python3 tools/fetch_photos.py` after a build worked from the cloud on 28 Nov (3 photos, no Actions run needed). Before writing about a person, grep `src/people*.py` for `P("slug"`: Hugh Myddelton turned out to have a full page already.
 

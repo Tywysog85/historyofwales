@@ -1850,6 +1850,8 @@ for _k, _v in _DAMS.LINKS.items():
     LINKS[_k] = _v
 for _k, _v in _DAMS.PEOPLE.items():
     PEOPLE[_k] = _v
+for _k in ("vyrnwy", "elan", "celyn"):
+    LINKS[_k] = LINKS[_k] + [_DAMS.LINKS["brianne"][0]]
 LINKS["elan"] = LINKS["elan"] + [("place-brianne.html", "Llyn Brianne, the tallest dam in Britain", "Llyn Brianne, yr argae talaf ym Mhrydain")]
 # Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
 import wool as _WOOLPL

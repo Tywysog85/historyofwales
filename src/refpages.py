@@ -1023,6 +1023,7 @@ SECTION_LINES = {
     "trails.html": ("Routes that follow one story across Wales, place by place.", "Llwybrau sy’n dilyn un stori ar draws Cymru, fesul lle."),
     "then-and-now.html": ("Old pictures beside the same places today.", "Hen luniau wrth ochr yr un lleoedd heddiw."),
     "welsh-overseas.html": ("The Cymry who made their mark across the world.", "Y Cymry a wnaeth eu marc ar draws y byd."),
+    "dams-and-reservoirs.html": ("The dams and reservoirs of Wales and the valleys under the water.", "Argaeau a chronfeydd dŵr Cymru a’r cymoedd dan y dŵr."),
     "library.html": ("The old Welsh books printed in full, the Cymraeg beside the old translations.", "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, y Gymraeg wrth ochr yr hen gyfieithiadau."),
     "literature.html": ("The poets and writers of Wales, from Taliesin onwards.", "Beirdd ac awduron Cymru, o Daliesin ymlaen."),
     "books.html": ("The great old books of Wales, such as the Black Book of Carmarthen.", "Hen lyfrau mawr Cymru, fel Llyfr Du Caerfyrddin."),
