@@ -138,6 +138,10 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - On the PC, Node has no Playwright: a shim `module.exports=require('<Python312>/Lib/site-packages/playwright/driver/package')` in `nm/playwright/index.js` with `NODE_PATH=nm` runs `recon_stops_test.js` with the browsers already in ms-playwright.
 - On Windows a `_work` clone can get CRLF files from the system Git config: set `core.autocrlf false`, then rewrite only the `w/crlf` files from HEAD (`git ls-files --eol`) before editing, or the build's 3D fingerprint check stops. `add_recon.py` now always writes LF.
 
+### Second OCR for a book with only one scan (28 Nov 2026)
+`tools/library/reocr_garbles.py <book> <archive.org id>` finds each bracket-garbled word ("])lace") on its page by the scan's `_hocr_searchtext.txt.gz` + `_hocr_pageindex.json.gz`, reads that page image (`/download/<id>/page/n<N>.jpg`) again with Tesseract (`apt-get install tesseract-ocr tesseract-ocr-cym`; eng or cym) and takes the new word only when 2+ neighbours match on each side and it is a known word (Welsh: already in the Library's Welsh). Check the log by hand: about 1 in 20 lines up wrong (SKIP/HAND in the script).
+Gotchas: set `OMP_THREAD_LIMIT=1` (two Tesseracts at once took 30 min a page, not 5 s); archive.org's `_hocr` is the same old ABBYY reading as `_djvu.txt`, not a second one. Tesseract's medieval Welsh is too rough to print whole pages from (Purdan pp. 334–335 left out).
+
 ### Voice trial on free allowances (28 Nov 2026)
 - `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
 - Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
