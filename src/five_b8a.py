@@ -539,34 +539,6 @@ ADD["person:billy-meredith"] = dict(
 )
 
 # ---------------------------------------------------------------- Ieuan Fardd
-ADD["person:ieuan-fardd"] = dict(
-    en=[
-        "## In Honour of His Country",
-        "The book that made his name opens with his own reasons, and they are a scholar’s and a patriot’s together. Evan wrote that he had long been convinced that no nation in Europe held greater remains of ancient and genuine poetry than the Welsh, and so, ‘in honour to my country’, he set out to give a specimen of them in English. The work, he said, was first thought of and encouraged some years before the name of Ossian was known in England.[[cite:f8a-evans-specimens]] The bards, he explained, had sung of the brave deeds of warriors in the field, of hospitality and generosity at home, and in elegies on great men, sung to the harp at feasts before a great company of friends and kin, just as the Greek and Roman writers had described them.[[cite:f8a-evans-specimens]]",
-        "He was honest about how hard it was. The poems of Taliesin, Llywarch Hen and Aneirin, from about AD 560, were hardly understood even by the best critics in Wales, and the poets of the princes were full of old words found in no dictionary.[[cite:f8a-evans-specimens]]",
-        "## The Book Behind the Book",
-        "His poems came from a manuscript of Dr John Davies of Mallwyd, the maker of the great dictionary, who had copied them from an old vellum book holding the work of the poets from the Norman Conquest to the death of Llywelyn, the last prince. Evan called it ‘a noble treasure, and very rare to be met with’.[[cite:f8a-evans-specimens]]",
-        "He tried, he said, to give the sense of the poets faithfully, without too servile a version and without wandering from the originals, and where he could not understand a line, having only one copy beside him, he left a blank rather than guess.[[cite:f8a-evans-specimens]] That care, and that honesty, were what made the book last.",
-        "## Hirlas Owain",
-        "The first poem in the book is Hirlas Owain, by Owain Cyfeiliog, prince of Powys, named after the great drinking horn of his hall. It was made after a battle at Maelor, and in it the prince calls on his cup-bearer to honour each of his warriors in turn: ‘Fill, Cup-bearer, fill with alacrity the horn of Rhys, in the generous prince’s hall.’[[cite:f8a-evans-specimens]] So the English reader of 1764 met the poets of the princes first through the voice of a Welsh prince who was a poet himself.",
-        "## A Latin Treatise on the Bards",
-        "Bound with the translations was his Latin essay on the bards, De Bardis Dissertatio, written so that the learned of all Europe could read it. He dedicated it to William Vaughan of Corsygedol, member of Parliament for Meirionnydd and president of the Cymmrodorion Society of London, and in it he quoted the Gododdin of Aneirin and the poems of Cynddelw Brydydd Mawr.[[cite:f8a-evans-specimens]]",
-        "It was the same work he did all his life, in curacy after curacy and library after library: finding the old poems, copying them, and showing the world what Wales had kept.[[cite:pv-ieuan-dwb]] The tall poet of Lledrod did it for his country, and the treasure he saved went on to feed the Myvyrian Archaiology and every Welsh scholar who came after him.",
-    ],
-    cy=[
-        "## Er anrhydedd i’w wlad",
-        "Mae’r llyfr a wnaeth ei enw yn agor â’i resymau ei hun, ac maent yn eiddo ysgolhaig a gwladgarwr ynghyd. Ysgrifennodd Ieuan ei fod wedi hen gredu nad oedd gan yr un genedl yn Ewrop well gweddillion o farddoniaeth hen a dilys na’r Cymry, ac felly, ‘er anrhydedd i’m gwlad’, aeth ati i roi sampl ohonynt yn Saesneg. Daeth y syniad, meddai, a’r anogaeth iddo, rai blynyddoedd cyn i enw Ossian fod yn hysbys yn Lloegr.[[cite:f8a-evans-specimens]] Canu a wnâi’r beirdd, eglurodd, am wrhydri rhyfelwyr yn y maes, am letygarwch a haelioni gartref, ac mewn marwnadau i wŷr mawr, a genid i’r delyn mewn gwleddoedd gerbron cwmni mawr o ffrindiau a thylwyth, yn union fel y disgrifiodd awduron Groeg a Rhufain hwy.[[cite:f8a-evans-specimens]]",
-        "Roedd yn onest ynghylch mor anodd oedd y gwaith. Prin y deallai hyd yn oed beirniaid gorau Cymru gerddi Taliesin, Llywarch Hen ac Aneirin, o tua 560 OC, ac roedd Beirdd y Tywysogion yn llawn hen eiriau nad oeddent mewn unrhyw eiriadur.[[cite:f8a-evans-specimens]]",
-        "## Y llyfr y tu ôl i’r llyfr",
-        "Daeth ei gerddi o lawysgrif y Dr John Davies o Fallwyd, awdur y geiriadur mawr, a oedd wedi eu copïo o hen lyfr memrwn yn dal gwaith y beirdd o’r Goresgyniad Normanaidd hyd farw Llywelyn, y tywysog olaf. Galwodd Ieuan ef yn drysor nobl a phrin iawn.[[cite:f8a-evans-specimens]]",
-        "Ceisiodd, meddai, roi ystyr y beirdd yn ffyddlon, heb fod yn rhy gaeth a heb grwydro oddi wrth y gwreiddiol, a lle na allai ddeall llinell, ac yntau heb ond un copi wrth law, gadawodd fwlch yn hytrach na dyfalu.[[cite:f8a-evans-specimens]] Y gofal hwnnw, a’r gonestrwydd hwnnw, a wnaeth i’r llyfr bara.",
-        "## Hirlas Owain",
-        "Y gerdd gyntaf yn y llyfr yw Hirlas Owain, gan Owain Cyfeiliog, tywysog Powys, a enwyd ar ôl corn yfed mawr ei neuadd. Fe’i lluniwyd wedi brwydr ym Maelor, ac ynddi mae’r tywysog yn galw ar ei fenestr i anrhydeddu pob un o’i ryfelwyr yn ei dro, gan ofyn iddo lenwi corn Rhys yn gyflym yn neuadd y tywysog hael.[[cite:f8a-evans-specimens]] Felly cyfarfu darllenydd Saesneg 1764 â Beirdd y Tywysogion gyntaf drwy lais tywysog Cymreig a oedd yn fardd ei hun.",
-        "## Traethawd Lladin ar y beirdd",
-        "Wedi’i rwymo gyda’r cyfieithiadau roedd ei draethawd Lladin ar y beirdd, De Bardis Dissertatio, wedi’i ysgrifennu er mwyn i ddysgedigion Ewrop gyfan ei ddarllen. Cyflwynodd ef i William Vaughan o Gorsygedol, aelod seneddol Meirionnydd a llywydd Cymdeithas y Cymmrodorion yn Llundain, ac ynddo dyfynnodd Gododdin Aneirin a cherddi Cynddelw Brydydd Mawr.[[cite:f8a-evans-specimens]]",
-        "Dyna’r un gwaith a wnaeth ar hyd ei oes, mewn curadiaeth ar ôl curadiaeth a llyfrgell ar ôl llyfrgell: canfod yr hen gerddi, eu copïo, a dangos i’r byd yr hyn a gadwodd Cymru.[[cite:pv-ieuan-dwb]] Gwnaeth Prydydd Hir Lledrod hyn dros ei wlad, ac aeth y trysor a achubodd ymlaen i fwydo’r Myvyrian Archaiology a phob ysgolhaig Cymraeg a ddaeth ar ei ôl.",
-    ],
-)
 
 # ---------------------------------------------------------------- the Stepney brothers
 ADD["person:stepney-davies"] = dict(
