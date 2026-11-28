@@ -1,0 +1,8 @@
+Amazon Polly (free tier):
+  key ID starts AKIA, 20 characters; secret 40 characters
+  english-amy-neural: refused (AccessDeniedException)
+  english-arthur-neural: refused (AccessDeniedException)
+  english-geraint-welsh-english: refused (AccessDeniedException)
+  cymraeg-gwyneth: refused (AccessDeniedException)
+  english-amy-respelt: refused (AccessDeniedException)
+  english-brian-names-marked-cymraeg: refused (AccessDeniedException)
