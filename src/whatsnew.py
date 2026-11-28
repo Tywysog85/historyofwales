@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Gwenllian ferch Llywelyn: the lost princess of Wales", "Gwenllian ferch Llywelyn: tywysoges goll Cymru",
+     "A ten-minute read on Gwenllian, the only child of Llywelyn the Last and Eleanor de Montfort: born at Aber in 1282, carried as a baby to Sempringham in Lincolnshire, where she lived for fifty-four years, and given back her name by Wales on Carnedd Gwenllian.",
+     "Darlleniad deg munud am Gwenllian, unig blentyn Llywelyn ein Llyw Olaf ac Eleanor de Montfort: ei geni yn Aber yn 1282, ei chludo’n faban i Sempringham yn swydd Lincoln, lle bu fyw am bum deg pedair blynedd, a Chymru’n rhoi ei henw yn ôl iddi ar Garnedd Gwenllian.",
+     "person-gwenllian-ferch-llywelyn.html"),
     ("2026-11-28", "Ceri and Radnor, ten minutes each", "Ceri a Maesyfed, deg munud yr un",
      "Two border battles told in full, in English and Cymraeg: Llywelyn ab Iorwerth’s stand against Henry III and Hubert de Burgh in the forest of Ceri in 1228, and the Lord Rhys’s last great victory at Radnor in 1196.",
      "Dwy frwydr y gororau yn llawn, yn Saesneg a Chymraeg: safiad Llywelyn ab Iorwerth yn erbyn Harri III a Hubert de Burgh yn fforest Ceri yn 1228, a buddugoliaeth fawr olaf yr Arglwydd Rhys ym Maesyfed yn 1196.",
