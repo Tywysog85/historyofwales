@@ -96,7 +96,9 @@ def near_battles(r, within):
 
 def _names(r):
     """The names the town is known by, for finding it in other text: English, Welsh and any extra forms in src/town_long.py."""
-    ns = {r["en"].replace(" (Pembrokeshire)", ""), r["cy"]} | set(TL.ALSO.get(r["id"], ()))
+    # a name with its county in brackets ("Newport (Pembrokeshire)") is shared with another town: the bare English name
+    # would pull in the other town's people and events (W. H. Davies of Newport, Gwent, on Trefdraeth, 28 Nov 2026)
+    ns = ({r["en"]} if "(" not in r["en"] else set()) | {r["cy"]} | set(TL.ALSO.get(r["id"], ()))
     return [n for n in ns if len(n) > 3]
 
 
