@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "The Drowning of Llanwddyn and Lake Vyrnwy", "Boddi Llanwddyn a Llyn Efyrnwy",
+     "A new ten-minute long read in English and Cymraeg: the first Welsh village drowned for an English city, its chapels and yews, the great stone dam Liverpool built below it, the graves that were moved, and the day in November 1888 the water began to rise.",
+     "Erthygl ddeg munud newydd yn Saesneg a Chymraeg: y pentref Cymreig cyntaf a foddwyd i ddinas yn Lloegr, ei gapeli a’i goed yw, yr argae maen mawr a gododd Lerpwl islaw iddo, y beddau a symudwyd, a’r diwrnod ym mis Tachwedd 1888 y dechreuodd y dŵr godi.",
+     "story-llanwddyn.html"),
     ("2026-11-28", "Abbey Cwmhir in 3D: the great Cistercian nave in 1282", "Abaty Cwm-hir mewn 3D: corff mawr yr eglwys Sistersaidd yn 1282",
      "I have built Abbey Cwmhir in 3D as it was in the summer of 1282, months before Llywelyn ap Gruffudd was killed: the abbey in its valley, the west door, the nave of fourteen bays with its carved capitals, the carved doorway and the monks at work. I have also brought my other nine 3D models up to date.",
      "Rwyf wedi adeiladu Abaty Cwm-hir mewn 3D fel yr oedd yn haf 1282, fisoedd cyn lladd Llywelyn ap Gruffudd: yr abaty yn ei ddyffryn, y drws gorllewinol, corff yr eglwys o bedwar bae ar ddeg gyda’i bennau colofn cerfiedig, y drws cerfiedig a’r mynaich wrth eu gwaith. Rwyf hefyd wedi diweddaru fy naw model 3D arall.",

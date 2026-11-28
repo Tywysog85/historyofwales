@@ -157,6 +157,9 @@ Copy `src/damshub.py` (setup(globals()) + page(), cards at the top with `see_pic
 ### Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell)
 Hakluyt's Principal Navigations (MacLehose reprint, 1903–05) is on the Internet Archive with full text: `principalnavigat08hakl` (Newfoundland, Gilbert 1583), `principalnavigat11hakl` (Cavendish, Drake); fetch `https://archive.org/download/<id>/<id>_djvu.txt` and grep, then find the voyage's heading a few hundred lines up. Herbert's travels: `bub_gb_hNn7DbdAKVAC` (1638), `b30322996` (1677). Commons' API often answers 429 to plain curl: send a User-Agent naming the site and retry later; `Special:FilePath/<name>` (302 = the file exists) checks a name without the API. `python3 tools/fetch_photos.py` after a build worked from the cloud on 28 Nov (3 photos, no Actions run needed). Before writing about a person, grep `src/people*.py` for `P("slug"`: Hugh Myddelton turned out to have a full page already.
 
+### A new long read from facts the site already holds (28 Nov 2026)
+For a place the site already covers (e.g. Llanwddyn), grep `src/` for its cite keys (place, town and event pages) and reuse them, so only the new facts need fresh sources. Wire a story module like `src/llanwddyn.py`: STORY into `src/features.py` STORIES, REFS into build.py `REF.REFS`, CITES into `src/cites.py`, a Welsh slug in `routes.CY_NAMES`, its id in a build.py long-read group, and both lists in `src/related.py`.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

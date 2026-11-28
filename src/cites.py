@@ -1109,6 +1109,8 @@ from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copp
 S.update(_COPPER)
 from copperopolis import CITES as _COPPEROPOLIS  # noqa: E402  (Copperopolis, src/copperopolis.py)
 from drowned import CITES as _DROWNED  # noqa: E402  (Water and the drowned valleys, src/drowned.py)
+from llanwddyn import CITES as _LLANWDDYN  # noqa: E402  (The Drowning of Llanwddyn, src/llanwddyn.py)
+S.update(_LLANWDDYN)
 S.update(_COPPEROPOLIS)
 from rebecca import CITES as _REBECCA  # noqa: E402  (Rebecca’s Roads, src/rebecca.py)
 S.update(_REBECCA)
