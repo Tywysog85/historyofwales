@@ -129,6 +129,7 @@ PAGE = {
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
     "churches.html": "g:place-stdavids",  # Cathedrals Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
+    "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
     "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
     "person-love-jones-parry.html": "c:Vista de Gaiman.JPG",  # until the PC keeps his portrait (photos2.py); then take this out
@@ -312,6 +313,7 @@ PAGE = {
     "court-conwy.html": "g:place-conwy",
     "court-dolbadarn.html": "g:place-dolbadarn",
     "court-strata-florida.html": "g:place-strataflorida",
+    "court-cwmhir.html": "g:holy-cwmhir",  # Ifan’s own Abbey Cwmhir in 3D (28 Nov 2026)
     "court-pentre-ifan.html": "g:place-pentreifan",
     "story-mabinogi.html": "g:trea-red-book",
     # the Mabinogi tale guides (src/mabinogi_tales.py)

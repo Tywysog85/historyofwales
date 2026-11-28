@@ -417,7 +417,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hold = true; });
     nav.addEventListener("pointerleave", function () { hold = false; rest(600); });
-    nav.addEventListener("focusin", function (e) { hold = true; if (!H) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
+    /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
+       the click land on a different word (Ifan, 28 Nov 2026: "it jumps to another word when i click") */
+    nav.addEventListener("focusin", function (e) { hold = true; if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
     nav.addEventListener("focusout", function () { hold = false; rest(); });
     m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off += e.deltaX; put(); rest(); }, { passive: false });
     /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */

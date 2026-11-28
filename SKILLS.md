@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
+Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
+
 ### Newcomer review fixes (28 Nov 2026)
 - Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
 - Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
@@ -129,9 +132,21 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
 - **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.
 
+### Updating all of Ifan's 3D at once, and testing on the PC (28 Nov 2026)
+- Which changed: md5 of each `outputs\<id>.html` (first 10 hex) against `var V = "…"` in `src/static/recon/<id>/index.html`; then `python tools/add_recon.py <outputs> <id>` for each. No `<id>-preview.jpg`? Stage the html with the best stop picture renamed to it (Cwmhir: precinct).
+- Viewers that work out a stop's fov first and set it later (Strata Florida, Cwmhir) get the phone widening from a new fallback in `fix_stops`; aim for 4 changes (Caerphilly stays at 2).
+- On the PC, Node has no Playwright: a shim `module.exports=require('<Python312>/Lib/site-packages/playwright/driver/package')` in `nm/playwright/index.js` with `NODE_PATH=nm` runs `recon_stops_test.js` with the browsers already in ms-playwright.
+- On Windows a `_work` clone can get CRLF files from the system Git config: set `core.autocrlf false`, then rewrite only the `w/crlf` files from HEAD (`git ls-files --eol`) before editing, or the build's 3D fingerprint check stops. `add_recon.py` now always writes LF.
+
 ### Voice trial on free allowances (28 Nov 2026)
 - `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
 - Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
+
+### A new dam or reservoir page (28 Nov 2026)
+Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.
+
+### A hub page in the Menu (28 Nov 2026)
+Copy `src/damshub.py` (setup(globals()) + page(), cards at the top with `see_pic`, story below with `prose_bi`): import and `setup` it in build.py beside `overseas`, add `pages["x.html"] = M.page()`, put the link in `NAV_GROUPS` and the footer `explore` list, its section prefix in `src/menuon.py` BIG, a line in `SECTION_LINES` (src/refpages.py) and a picture in `src/pictures.py`. A new dam page joins the hub by adding its id to `damshub.PLACES`.
 
 ### Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell)
 Hakluyt's Principal Navigations (MacLehose reprint, 1903–05) is on the Internet Archive with full text: `principalnavigat08hakl` (Newfoundland, Gilbert 1583), `principalnavigat11hakl` (Cavendish, Drake); fetch `https://archive.org/download/<id>/<id>_djvu.txt` and grep, then find the voyage's heading a few hundred lines up. Herbert's travels: `bub_gb_hNn7DbdAKVAC` (1638), `b30322996` (1677). Commons' API often answers 429 to plain curl: send a User-Agent naming the site and retry later; `Special:FilePath/<name>` (302 = the file exists) checks a name without the API. `python3 tools/fetch_photos.py` after a build worked from the cloud on 28 Nov (3 photos, no Actions run needed). Before writing about a person, grep `src/people*.py` for `P("slug"`: Hugh Myddelton turned out to have a full page already.
