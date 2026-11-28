@@ -7,9 +7,9 @@ How: one file per place, `src/place_long_cathedral_<placeid>.py`, listed in `CAT
 (St Davids is the model). An existing place page is rebuilt there and its old LONG/GROW entry deleted; a new place needs
 a place line first (src/data.py or places2/3, with picture). Words in brackets = English words on the page on 28 Nov.
 
-## Cathedrals (9): 1 done, 5 on the site but short, 3 to add
+## Cathedrals (9): 2 done, 4 on the site but short, 3 to add
 - [x] St Davids (places/stdavids) DONE 28 Nov, 10 min
-- [ ] Llandaf (places/llandaf, 1,419)
+- [x] Llandaf (places/llandaf) DONE 28 Nov, 10 min
 - [ ] St Asaph, Llanelwy (places/llanelwy, 1,207; town page towns/st-asaph too)
 - [ ] Bangor (places/bangor, 799)
 - [ ] Brecon (places/brecon-cathedral, 1,351)
