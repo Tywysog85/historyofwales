@@ -246,13 +246,6 @@ ADD["barti-ddu"] = dict(en=[
 CITES["pxt-the-lw"] = wp("Llanwrtyd Wells", "Llanwrtyd_Wells",
     "Llanwrtyd Wells, on the River Irfon, grew into a spa town after Theophilus Evans’s discovery of the healing water; its spring is known as Ffynnon Ddrewllyd, the Stinking Well; the Belle Vue Hotel dates from 1843; the town is known today for bog snorkelling and the Man versus Horse race.",
     "Tyfodd Llanwrtyd, ar afon Irfon, yn dref ffynhonnau ar ôl i Theophilus Evans ddarganfod y dŵr iachusol; gelwir ei ffynnon yn Ffynnon Ddrewllyd; mae Gwesty’r Belle Vue yn dyddio o 1843; mae’r dref yn adnabyddus heddiw am snorclo mewn cors a’r ras Dyn yn erbyn Ceffyl.")
-ADD["theophilus-evans"] = dict(en=[
-    "## Llanwrtyd Wells",
-    "Llanwrtyd grew into a spa town, and Theophilus himself is said to have found the virtue of its waters. From 1738 he held Llangamarch, joined with Llanwrtyd and Abergwesyn, and his curate there until 1743 was William Williams of Pantycelyn, the chief hymn-writer of the Methodist awakening.[[cite:rv-theo-dwb,pt-theo-dwb,g12-dwb-pantycelyn]]",
-], cy=[
-    "## Llanwrtyd",
-    "Tyfodd Llanwrtyd yn dref ffynhonnau, a dywedir mai Theophilus ei hun a ddarganfu rinwedd ei dyfroedd. O 1738 daliai Langamarch, ynghyd â Llanwrtyd ac Abergwesyn, a’i gurad yno hyd 1743 oedd William Williams Pantycelyn, prif emynydd y diwygiad Methodistaidd.[[cite:rv-theo-dwb,pt-theo-dwb,g12-dwb-pantycelyn]]",
-])
 
 # ---------------------------------------------------------------- Lewis Morris
 ADD["lewis-morris"] = dict(en=[

@@ -2283,6 +2283,9 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
+import defenders as _DFS  # the more defenders of the old records (src/defenders.py WIRE) go on their shelf
+for _k, _w in _DFS.WIRE.items():
+    next((_s for _s in SHELF if _s[0] == _w.get("author", {}).get("shelf")), SHELF[1])[3].append(_k)
 
 
 next(g for g in SHELF if g[0] == "lit")[3].extend(["writers", "bruts", "book-*"])  # the writers, the Bruts and the old books (src/writers.py, bruts.py, oldbooks.py)

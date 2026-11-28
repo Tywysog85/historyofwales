@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Eighteen more who stood up for the old Welsh records", "Deunaw arall a safodd dros yr hen gofnodion Cymraeg",
+     "Twelve new ten-minute reads and six grown pages, in English and Cymraeg, on the writers who defended the old Welsh records: Sir John Price, Arthur Kelton, Humphrey Llwyd, David Powel, John Lewis of Llynwene, Henry Rowlands, Theophilus Evans, Evan Evans, John Williams on Madog, Sharon Turner, William Probert, Aneurin Owen, Rice Rees, ab Ithel, Lionel Smithett Lewis, E. O. Gordon, Richard Deacon and Sir Ifor Williams.",
+     "Deuddeg darlleniad deg munud newydd a chwe thudalen wedi tyfu, yn Saesneg a Chymraeg, am yr awduron a amddiffynnodd yr hen gofnodion Cymraeg: Syr John Prys, Arthur Kelton, Humphrey Llwyd, David Powel, John Lewis o Lynwene, Henry Rowlands, Theophilus Evans, Ieuan Fardd, John Williams ar Fadog, Sharon Turner, William Probert, Aneurin Owen, Rice Rees, ab Ithel, Lionel Smithett Lewis, E. O. Gordon, Richard Deacon a Syr Ifor Williams.",
+     "story-david-powel-historie-of-cambria.html"),
+    ("2026-11-28", "In the Library: Bede, Richard of Cirencester and the two Lives of Gildas in English", "Yn y Llyfrgell: Beda, Richard o Cirencester a dwy Fuchedd Gildas yn Saesneg",
+     "Bede’s chapters on the Britons, from Lucius and Saint Alban to Germanus, the Alleluia victory and the council at Augustine’s Oak, Richard of Cirencester’s Ancient State of Britain, and the Lives of Gildas by Caradog of Llancarfan and a monk of Ruys, with Gildas, Arthur and Cadog at Llancarfan, now have their old English beside the Latin.",
+     "Mae penodau Beda am y Brythoniaid, o Lles a Sant Alban i Garmon, buddugoliaeth yr Haleliwia a’r cyngor yn Nerwen Awstin, Am Sefyllfa Prydain gan Richard o Cirencester, a Bucheddau Gildas gan Garadog o Lancarfan a mynach o Ruys, gyda Gildas, Arthur a Chadog yn Llancarfan, bellach â’u hen Saesneg wrth ochr y Lladin.",
+     "library-giles-documents-lives-of-gildas.html"),
     ("2026-11-28", "Gwenllian ferch Llywelyn: the lost princess of Wales", "Gwenllian ferch Llywelyn: tywysoges goll Cymru",
      "A ten-minute read on Gwenllian, the only child of Llywelyn the Last and Eleanor de Montfort: born at Aber in 1282, carried as a baby to Sempringham in Lincolnshire, where she lived for fifty-four years, and given back her name by Wales on Carnedd Gwenllian.",
      "Darlleniad deg munud am Gwenllian, unig blentyn Llywelyn ein Llyw Olaf ac Eleanor de Montfort: ei geni yn Aber yn 1282, ei chludo’n faban i Sempringham yn swydd Lincoln, lle bu fyw am bum deg pedair blynedd, a Chymru’n rhoi ei henw yn ôl iddi ar Garnedd Gwenllian.",
@@ -1695,6 +1703,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-david-powel-historie-of-cambria.html": ['long-reads/arthur-kelton-chronicle', 'long-reads/david-powel-historie-of-cambria', 'long-reads/john-lewis-history-of-great-britain', 'long-reads/henry-rowlands-mona-antiqua', 'long-reads/john-williams-madog-enquiry', 'long-reads/william-probert-ancient-laws', 'long-reads/aneurin-owen-ancient-laws', 'long-reads/rice-rees-welsh-saints', 'long-reads/ab-ithel-old-records', 'long-reads/smithett-lewis-joseph-glastonbury', 'long-reads/eo-gordon-prehistoric-london', 'long-reads/richard-deacon-madoc', 'people/john-price', 'people/humphrey-llwyd', 'people/theophilus-evans', 'people/ieuan-fardd', 'people/sharon-turner', 'people/ifor-williams'],
     "text-caledfwlch.html": ['texts/caledfwlch', 'texts/vita-davidis', 'battles/dinweiler-and-carmarthen-won-back', 'people/ciwa', 'people/lynette-roberts', 'people/clive-sullivan', 'topics/sport', 'places/llanfairpwll', 'places/dyfi-furnace', 'events/copper-from-the-great-orme', 'events/the-aberfan-tribunal-reports', 'events/nest-and-the-night-at-cenarth-bychan'],
     "book-annales.html": ['books/annales', 'books/computus', 'texts/drudwas', 'people/dwynwen', 'battles/namur', 'battles/dettingen', 'towns/porthcawl', 'towns/whitland'],
     "person-gavin-rees.html": ['people/gavin-rees', 'people/lee-selby', 'people/joe-cordina', 'people/jay-harris', 'people/liam-williams'],

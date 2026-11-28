@@ -108,6 +108,8 @@ CY_NAMES = {
     "story-place-names-2026": "enwau-lleoedd-2026",
     "story-welsh-names-return": "yr-enwau-cymraeg-adref",
 }
+import defenders as _DFR  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
+CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _DFR.WIRE.items()})
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
 
