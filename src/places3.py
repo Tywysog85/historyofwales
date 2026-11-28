@@ -1832,7 +1832,7 @@ NEW += [P(*_p) for _p in _DROWNED.PLACES]
 _DRV_LINK = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
              "Dŵr a’r cymoedd a foddwyd: o Efyrnwy a Chwm Elan i Gapel Celyn")
 _TRY_LINK = ("story-tryweryn.html", "Cofiwch Dryweryn: the drowning of Capel Celyn", "Cofiwch Dryweryn: boddi Capel Celyn")
-LINKS["vyrnwy"] = [_DRV_LINK, ("event-llanwddyn-drowned-for-liverpool.html", "Llanwddyn drowned for Liverpool, 1888", "Boddi Llanwddyn i Lerpwl, 1888"),
+LINKS["vyrnwy"] = [_DRV_LINK, ("story-llanwddyn.html", "The Drowning of Llanwddyn and Lake Vyrnwy", "Boddi Llanwddyn a Llyn Efyrnwy"), ("event-llanwddyn-drowned-for-liverpool.html", "Llanwddyn drowned for Liverpool, 1888", "Boddi Llanwddyn i Lerpwl, 1888"),
                    ("place-elan.html", "The Elan Valley dams", "Argaeau Cwm Elan")]
 LINKS["elan"] = [_DRV_LINK, ("event-the-elan-valley-water-opens.html", "The Elan Valley water opens, 1904", "Agor dŵr Cwm Elan, 1904"),
                  ("town-rhayader.html", "Rhayader", "Rhaeadr Gwy"), ("place-vyrnwy.html", "Lake Vyrnwy and Llanwddyn", "Llyn Efyrnwy a Llanwddyn")]

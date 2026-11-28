@@ -658,6 +658,7 @@ import dustveil as _DUSTV  # The dust veil and the Yellow Plague (src/dustveil.p
 import drovers as _DROV  # The drovers: three long reads (src/drovers.py)
 import blackox as _BOX  # The Black Ox Bank and the Black Sheep Bank (src/blackox.py)
 import drowned as _DRV  # Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn (src/drowned.py)
+import llanwddyn as _LLW  # The Drowning of Llanwddyn and Lake Vyrnwy (src/llanwddyn.py)
 import longhouse as _LH  # The Welsh longhouse: people and cattle under one roof (src/longhouse.py)
 import hallhouse as _HH  # Halls of the uchelwyr: the great medieval houses of Wales (src/hallhouse.py)
 import cottages as _COT  # Cottages of Wales: the croglofft, the clom wall and the tŷ unnos (src/cottages.py)
@@ -690,6 +691,7 @@ import samwell as _SAMW  # David Samwell, the Welsh surgeon who saw Captain Cook
 import defenders as _DEF  # Peter Roberts, Acton Griscom, John Morris, Bill Cooper: defenders of the old records (src/defenders.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
 STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _WAL.STORY, _LT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY, _PGUIDE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY] + _GWAR.STORIES + [_USP.STORY] + [_OCW.STORY] + [_TOLK.STORY, _PETR.STORY] + _DEF.STORIES + [_PNG.STORY, _SAMW.STORY]
+STORIES = STORIES + [_LLW.STORY]  # The Drowning of Llanwddyn (Ifan, 28 Nov 2026)
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
     if _s["id"] == "madog":
         _s["links"] = _s.get("links", []) + [("story-pen-gwyn.html", "Pen Gwyn: how a Welsh word named the penguin", "Pen Gwyn: sut y rhoddodd gair Cymraeg ei enw i’r pengwin"),

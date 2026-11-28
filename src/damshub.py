@@ -14,6 +14,9 @@ def setup(build_globals):
 PLACES = ["vyrnwy", "elan", "celyn", "brianne"]   # oldest first
 
 READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)
+    ("story-llanwddyn.html", "Long read", "Erthygl", "The Drowning of Llanwddyn and Lake Vyrnwy", "Boddi Llanwddyn a Llyn Efyrnwy",
+     "The first Welsh village drowned for an English city, and the great stone dam Liverpool built below it in the 1880s.",
+     "Y pentref Cymreig cyntaf a foddwyd i ddinas yn Lloegr, a’r argae maen mawr a gododd Lerpwl islaw iddo yn yr 1880au."),
     ("story-drowned-valleys.html", "Long read", "Erthygl", "Water and the drowned valleys", "Dŵr a’r cymoedd a foddwyd",
      "From Llanwddyn and Cwm Elan to Capel Celyn: the Welsh valleys drowned to give water to the cities of England.",
      "O Lanwddyn a Chwm Elan i Gapel Celyn: y cymoedd Cymreig a foddwyd i roi dŵr i ddinasoedd Lloegr."),
