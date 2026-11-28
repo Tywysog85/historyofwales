@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
+Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
+
 ### Paid services: cost first (28 Nov 2026, Azure Speech)
 Azure billed £222.94 for November Speech (about £84 covered by credit; the 14–16 Nov recording was not), £138.62 charged on 28 Nov. Before any paid run, work out the cost from the characters to be read (Neural voices are billed per million characters) and get Ifan's yes to that sum; `max_pounds` in `tools/listen_request.json` caps a PC run. Safer: Azure's free F0 tier (500,000 characters a month), and a budget alert (Azure portal, Cost Management, Budgets, £20, email). A refund is asked for in the portal under Help + support. All recording is off until Ifan says (`wait_for_5min` true, Monday task off).
 
