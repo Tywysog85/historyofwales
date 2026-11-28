@@ -66,7 +66,6 @@ battles/slaughter-in-gwent
 battles/strathcarron
 battles/tenby-taken-by-night
 battles/the-attack-on-ynys-mon
-battles/the-fall-of-degannwy
 battles/the-fall-of-rhodri-mawr
 battles/the-landing-in-mon
 battles/the-liberation-of-brussels
@@ -475,7 +474,6 @@ people/merfyn-frych
 people/meugan
 people/meurig-ap-tewdrig
 people/mordaf-hael
-people/morgan-hen
 people/morgan-llwyd
 people/morgan-mwynfawr
 people/nudd-hael
@@ -546,7 +544,6 @@ places/clynnog
 places/cofiwch-dryweryn
 places/cwmhir
 places/cwmystwyth
-places/deganwy
 places/dinasemrys
 places/dolaucothi
 places/dryslwyn
@@ -764,7 +761,6 @@ texts/gwalchmai-o-hil-gruffudd
 texts/gwalchmai-o-hil-iago
 texts/gwalchmai-o-hil-rhun
 texts/gwalchmai-rhodri
-texts/gwalchmai-tal-moelfre
 texts/gwallt-llio
 texts/gwelygorddau-powys
 texts/gwernen-englynion
