@@ -55,13 +55,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     { y: 0.70, a: 0.12, c: "#171d2a", s: 0.2 }, { y: 0.80, a: 0.09, c: "#121722", s: 0.3 }, { y: 0.92, a: 0.06, c: "#0e1118", s: 0.42 }
   ];
   /* where the words sit, so the scene can keep clear of them */
-  var M = { h1t: 40, h1h: 80, sub: 0, cta: 0, tick: 0, nav: 0 }, hEl = HERO ? document.getElementById("top") : null;
+  var M = { h1t: 40, h1h: 80, sub: 0, subR: 0, cta: 0, tick: 0, nav: 0 }, hEl = HERO ? document.getElementById("top") : null;
   function measure() {
     if (!HERO) return false;
     var r = cv.getBoundingClientRect(), q = function (sel) { var el = hEl.querySelector(sel); return el ? el.getBoundingClientRect() : null; };
     var a = q("h1"), b = q(".sub"), c = q(".ticker"), e = q(".begin"), old = M.h1t + "," + M.h1h + "," + M.sub + "," + M.tick + "," + M.cta;
     if (a) { M.h1t = a.top - r.top; M.h1h = a.height; } var nv = document.querySelector(".nav"); M.nav = nv && window.scrollY < 4 ? Math.max(0, nv.getBoundingClientRect().bottom - r.top) : M.nav;
-    if (b) M.sub = b.bottom - r.top; if (e) { /* the buttons slide up as they arrive, so their resting place is read from the layout, not from where they are mid-slide */ var ce = hEl.querySelector(".begin"), cy = ce.offsetHeight, cn = ce; while (cn && cn !== hEl) { cy += cn.offsetTop; cn = cn.offsetParent; } M.cta = cn === hEl ? cy + hEl.getBoundingClientRect().top - r.top : e.bottom - r.top; } M.tick = c ? c.top - r.top : r.height;
+    if (b) { M.sub = b.bottom - r.top; M.subR = b.right - r.left; } if (e) { /* the buttons slide up as they arrive, so their resting place is read from the layout, not from where they are mid-slide */ var ce = hEl.querySelector(".begin"), cy = ce.offsetHeight, cn = ce; while (cn && cn !== hEl) { cy += cn.offsetTop; cn = cn.offsetParent; } M.cta = cn === hEl ? cy + hEl.getBoundingClientRect().top - r.top : e.bottom - r.top; } M.tick = c ? c.top - r.top : r.height;
     return old !== M.h1t + "," + M.h1h + "," + M.sub + "," + M.tick + "," + M.cta;
   }
   /* the land waits for the lettering: when the fonts arrive the words reflow, and land drawn before that would shift */
@@ -316,7 +316,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (DT0 < 0 && !reduce) { if (window.HCD3_WANT && !(window.HCD3 && HCD3.ready)) return; if (window.HCL3_WANT && !(LANDT && t > LANDT + 1700)) return; DT0 = t; nextFire = t + 5000; }
     var fixed = reduce || SLOW, period = 26000, k = fixed ? 0.55 : ((t - DT0) % period) / period;
     var base = narrow ? W * 0.27 : Math.min(W * 0.17, 260);
-    var sx = narrow ? W * 0.61 : W * 0.6, ex = narrow ? W * 0.72 : stacked ? W * 0.78 : sumX - W * 0.06;
+    var ex0 = narrow ? W * 0.72 : stacked ? W * 0.78 : sumX - W * 0.06;
+    /* wide screens: it starts far enough right that its tail begins clear of the words, never behind them (Ifan, 28 Nov 2026) */
+    var sx = narrow ? W * 0.64 : stacked ? W * 0.6 : Math.min(Math.max(W * 0.6, M.subR + 20 + base * 0.2), W - base * 1.3), ex = narrow || stacked ? ex0 : Math.max(ex0, sx + W * 0.03);
     var sy0 = narrow ? M.h1t + M.h1h * 0.18 : stacked ? M.h1t + M.h1h * 0.1 : H * 0.07, ey = narrow ? M.h1t + M.h1h * 0.18 : stacked ? M.h1t + M.h1h * 0.45 : sumY - H * 0.05;
     /* on phones the dragon flies level beside the title, never down over the words below it (audit, 23 Nov 2026) */
     var x = sx + (ex - sx) * k, y = sy0 + (ey - sy0) * k + Math.sin(t / 900) * Math.min(H * 0.008, narrow ? 2 : 6);

@@ -15,6 +15,10 @@ All 22 done: Roberts, Griscom, Morris, Cooper (26 Nov); 12 new long reads in src
 
 Items 1–17 live 28 Nov (PRs 1041–1044): simpler Menu, home starting points, one Browse by Topic page, search Start here and filters, start boxes, Read Next reasons, names in long reads linked, orphan audit (none). Item 18, testing with people new to the site, is for Ifan.
 
+## 1e. Every cathedral, abbey and church (Ifan 27 Nov; from Mon 30 Nov 10 AM, paced to usage)
+
+Cathedrals first, then abbeys and priories, then the most historic churches. St Davids Cathedral done 28 Nov (10 min, EN + CY). List and progress: `notes/cathedrals-abbeys-todo.md`.
+
 ## 1c. English for every Library book (Ifan 26 Nov; from next week, after 1b and the rest of Giles)
 
 Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose) and Nennius (PR 993). Done 28 Nov: Bede (Giles 1847), Richard of Cirencester (Giles 1848; its "Celt" lines are only about Gaul and the Belgae) and the two Lives of Gildas (Hugh Williams 1901). The Greek and Latin writers have no single old translation, so ask Ifan first. Then the six Cymraeg-only books (Ifan said yes): Dagrau yr Awen (1 part), the Red Book histories of Troy and the Saxons (5), Dafydd ap Gwilym 1789 (7), Seren Foreu (16), Cymru Fu (20), the Myvyrian Archaiology (39). Use an old published English where one exists, word for word (to check first: Skene 1868 for some Myvyrian poems, Arthur Johnes 1834 for Dafydd ap Gwilym, any old English of Rhys Prichard); otherwise a new, faithful English, labelled "A new English translation" on the column, the Cymraeg untouched. Chunks: about 3,000 to 5,000 words a sitting, one part per commit, smallest books first.
