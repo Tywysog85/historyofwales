@@ -1,7 +1,0 @@
-Amazon Polly (free tier):
-  english-amy-neural: refused (UnrecognizedClientException)
-  english-arthur-neural: refused (UnrecognizedClientException)
-  english-geraint-welsh-english: refused (UnrecognizedClientException)
-  cymraeg-gwyneth: refused (UnrecognizedClientException)
-  english-amy-respelt: refused (UnrecognizedClientException)
-  english-brian-names-marked-cymraeg: refused (UnrecognizedClientException)

@@ -157,6 +157,9 @@ def polly():
         import boto3
     p = boto3.client("polly", region_name=os.environ.get("POLLY_REGION", "eu-west-2"), aws_access_key_id=kid, aws_secret_access_key=sec)
     say("Amazon Polly (free tier):")
+    # the shape of the keys only, never the keys: an access key ID is 20 characters starting AKIA, a secret 40
+    say(f"  key ID {'starts AKIA' if kid.strip().startswith('AKIA') else 'does NOT start AKIA'}, {len(kid.strip())} characters; "
+        f"secret {len(sec.strip())} characters{'; key ID has spaces or quotes' if kid != kid.strip(' \"') else ''}")
     for name, voice, engine, text in (("english-amy-neural", "Amy", "neural", EN), ("english-arthur-neural", "Arthur", "neural", EN),
                                       ("english-geraint-welsh-english", "Geraint", "standard", EN),
                                       ("cymraeg-gwyneth", "Gwyneth", "standard", CY),
