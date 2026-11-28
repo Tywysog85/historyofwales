@@ -13,7 +13,7 @@ sends every page instead (in lists of up to 10,000), for when every address has 
     python3 tools/indexnow.py https://historyofwales.cymru/ --state path/to/indexnow-sent.json
 is what the Mini-PC publish (_work\\publish\\publish.ps1) runs after each upload: it sends only the pages
 whose content changed since the last successful send (it keeps the fingerprints it sent in that file),
-so the same pages are not sent again every 2 hours. With no state file yet it sends every page once.
+so the same pages are not sent again every hour. With no state file yet it sends every page once.
 Works on Windows and Linux; prints plain UTF-8.
 """
 import datetime, json, os, sys, time, urllib.error, urllib.request
