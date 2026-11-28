@@ -880,6 +880,34 @@ REFS["tolkien-and-cymraeg"] = dict(dwb=["john-morris-jones"], items=[  # Tolkien
      "The life of Tolkien, with the Welsh names on the coal-trucks of King’s Heath.",
      "Cofiant Tolkien, gyda’r enwau Cymraeg ar wagenni glo King’s Heath."),
 ])
+REFS["pen-gwyn"] = dict(dwb=["madog"], items=[  # Pen gwyn, the Welsh name of the penguin (src/penguin.py)
+    (P, "Richard Hakluyt", "The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation, vol. VIII", "1598–1600; reprinted by James MacLehose, Glasgow, 1904",
+     "Master Hore’s voyage of 1536, Anthony Parkhurst’s letter of 1578, and Sir George Peckham, Edward Hayes and Stephen Parmenius on Gilbert’s voyage of 1583, all naming the Island of Penguin; free to read in full.",
+     "Mordaith Master Hore yn 1536, llythyr Anthony Parkhurst yn 1578, a Syr George Peckham, Edward Hayes a Stephen Parmenius ar fordaith Gilbert yn 1583, i gyd yn enwi Ynys Penguin; i’w ddarllen yn llawn am ddim.", "https://archive.org/details/principalnavigat08hakl"),
+    (P, "Richard Hakluyt", "The Principal Navigations, vol. XI", "1598–1600; reprinted by James MacLehose, Glasgow, 1904",
+     "Thomas Cavendish’s voyage round the world, with the pengwins of Port Desire and Pengwin Iland in the Strait of Magellan.",
+     "Mordaith Thomas Cavendish o amgylch y byd, gyda phengwiniaid Port Desire a Pengwin Iland yng Nghulfor Magellan.", "https://archive.org/details/principalnavigat11hakl"),
+    (P, "Thomas Herbert", "Some Yeares Travels into Divers Parts of Asia and Afrique", "London, 1638",
+     "Herbert’s pages on Madog’s voyage and the Welsh words found beyond the ocean, pen gwyn among them.",
+     "Tudalennau Herbert ar fordaith Madog a’r geiriau Cymraeg a gafwyd dros y cefnfor, pen gwyn yn eu plith.", "https://archive.org/details/bub_gb_hNn7DbdAKVAC"),
+    (P, "Sir Thomas Herbert", "Some Years Travels into Divers Parts of Africa, and Asia the Great", "London, 1677",
+     "The later edition, with the fullest list of Welsh words and Madog’s verse in Welsh and English.",
+     "Yr argraffiad diweddarach, gyda’r rhestr lawnaf o eiriau Cymraeg ac englyn Madog yn Gymraeg a Saesneg.", "https://archive.org/details/b30322996"),
+    (P, "David Powel", "The Historie of Cambria, now called Wales", "London, 1584",
+     "The Welsh tradition of Madog’s voyage of 1170, from the work of Humphrey Llwyd of Denbigh.",
+     "Traddodiad Cymru am fordaith Madog yn 1170, o waith Humphrey Llwyd o Ddinbych."),
+])
+REFS["david-samwell"] = dict(dwb=["twm-or-nant"], items=[  # David Samwell (src/samwell.py)
+    (P, "David Samwell", "A Narrative of the Death of Captain James Cook", "G. G. J. and J. Robinson, London, 1786; Hawaiian Historical Society reprint, Honolulu, 1917",
+     "Samwell’s own account of Kealakekua Bay in February 1779 and his portrait of Cook; free to read in full.",
+     "Hanes Samwell ei hun am Fae Kealakekua ym mis Chwefror 1779 a’i bortread o Cook; i’w ddarllen yn llawn am ddim.", "https://archive.org/details/anarrativeofthed34634gut"),
+    (B, "William Llewelyn Davies", "SAMWELL (SAMWEL, SAMUEL), DAVID (1751–1798), naval surgeon and poet", "Dictionary of Welsh Biography, National Library of Wales",
+     "His life, from Nantglyn and the voyage with Cook to the Gwyneddigion and the eisteddfodau.",
+     "Ei fywyd, o Nantglyn a’r fordaith gyda Cook i’r Gwyneddigion a’r eisteddfodau.", "https://biography.wales/article/s-SAMW-DAV-1751"),
+    (B, "William Llewelyn Davies", "David Samwell (1751–98), Surgeon of the Discovery, London-Welshman and Poet", "Transactions of the Honourable Society of Cymmrodorion, 1926–27, pp. 70–133",
+     "The full study of his life and verse, with his portrait.",
+     "Yr astudiaeth lawn o’i fywyd a’i farddoniaeth, gyda’i bortread."),
+])
 REFS["neglected-british-history"] = dict(dwb=["geoffrey-of-monmouth", "gutun-owain"], items=[  # Petrie (src/petrie.py)
     (P, "W. M. Flinders Petrie", "Neglected British History", "Proceedings of the British Academy, vol. VIII (1917–18), Oxford University Press",
      "Petrie’s paper of 7 November 1917 on the Welsh Brut of Tysilio, free to read in full.",

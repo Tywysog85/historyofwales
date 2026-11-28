@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Little-known Welsh stories: the Welsh name of the penguin, and the surgeon who saw Captain Cook fall", "Straeon Cymreig llai adnabyddus: enw Cymraeg y pengwin, a’r llawfeddyg a welodd y Capten Cook yn syrthio",
+     "Two new ten-minute reads in English and Cymraeg: how pen gwyn, ‘white head’, became the penguin, from the Island of Penguin off Newfoundland in 1536 to Sir George Peckham and Sir Thomas Herbert, who said Madog’s people gave the bird its name; and David Samwell of Nantglyn, who sailed with Captain Cook, kept St David’s Day at sea in 1777, wrote the account of Cook’s death at Kealakekua Bay and led the Gwyneddigion.",
+     "Dau ddarlleniad deg munud newydd yn Saesneg a Chymraeg: sut y daeth pen gwyn yn bengwin, o Ynys Penguin oddi ar Newfoundland yn 1536 i Syr George Peckham a Syr Thomas Herbert, a ddywedodd mai pobl Madog a roddodd i’r aderyn ei enw; a David Samwell o Nantglyn, a hwyliodd gyda’r Capten Cook, a gadwodd Ŵyl Dewi ar y môr yn 1777, a ysgrifennodd hanes marw Cook ym Mae Kealakekua ac a arweiniodd y Gwyneddigion.",
+     "story-pen-gwyn.html"),
     ("2026-11-28", "Llyn Brianne, the tallest dam in Britain", "Llyn Brianne, yr argae talaf ym Mhrydain",
      "The first of the dams and reservoirs of Wales: the lake at the head of the Tywi, built 1968 to 1972 to send water down the river to Swansea, with Soar-y-Mynydd chapel at its head, Twm Siôn Cati’s cave below it, the red kites of Dinas and forty years of study of its streams.",
      "Y cyntaf o argaeau a chronfeydd dŵr Cymru: y llyn ym mlaenau’r Tywi, a godwyd rhwng 1968 a 1972 i anfon dŵr i lawr yr afon i Abertawe, gyda chapel Soar-y-Mynydd yn ei ben, ogof Twm Siôn Cati islaw iddo, barcutiaid Dinas a deugain mlynedd o astudio ei nentydd.",
