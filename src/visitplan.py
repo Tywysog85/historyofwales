@@ -147,7 +147,11 @@ NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasd
 # How long to spend, where the rule of thumb is wrong (minutes)
 MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
-        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 75, "pontcysyllte": 45, "yrysgwrn": 75}
+        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75}
+# Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
+# drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
+PARK_AT = {"dinasbran": (52.97029, -3.17211)}   # East Street car park, Llangollen (OpenStreetMap)
+
 # The best known: these win a place in a day before smaller sites nearby
 FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavids", "tintern", "rhaglan", "stfagans", "bigpit", "pentreifan",
             "brynceliddu", "chepstow", "pembroke", "penfro", "carregcennen", "strataflorida", "powis", "chirk", "penrhyn", "kidwelly", "caerleon",
@@ -157,7 +161,9 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # id, English, Welsh, start (English, Welsh, lat, lon), a line about the area (en, cy), its picture (a place id), its stops (stop ids;
 # the planner puts them in the best order and works out the times)
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
-CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60, "orme": 16 * 60 + 45}
+CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60, "orme": 16 * 60 + 45,
+          "dinasbran": 16 * 60,   # a hilltop walk: down again before a winter dusk
+          "chirk": 17 * 60}   # Chirk: last entry to the castle 4 PM, gardens shut at 4 in winter (National Trust; audit, 28 Nov 2026)
 
 # A second day for a winter weekday (Monday to Thursday, November to March), where a ready-made day's sites close then
 # (27 Nov 2026 site check): every stop open on those days, each visited once, with its own times and map links.
@@ -195,8 +201,8 @@ AREAS = [
      "Dafydd ap Gruffudd’s Denbigh, the cathedral of St Asaph, Rhuddlan and the holy well of St Winefride.",
      "Dinbych Dafydd ap Gruffudd, eglwys gadeiriol Llanelwy, Rhuddlan a ffynnon sanctaidd Gwenfrewi.", "rhuddlan", "c-denbigh-castle llanelwy rhuddlan treffynnon basingwerk"),
     ("llangollen", "Llangollen and the Dee", "Llangollen a’r Ddyfrdwy", ("Llangollen", "Llangollen", 52.970, -3.170),
-     "Castell Dinas Brân, the Pillar of Eliseg, Valle Crucis, Glyndŵr’s Sycharth and Telford’s aqueduct.",
-     "Castell Dinas Brân, Piler Eliseg, Glyn y Groes, Sycharth Glyndŵr a thraphont ddŵr Telford.", "dinasbran", "dinasbran vallecrucis eliseg pontcysyllte chirk"),
+     "Castell Dinas Brân, the Pillar of Eliseg, Valle Crucis, Telford’s aqueduct and Chirk Castle, with Glyndŵr’s Sycharth as an extra detour.",
+     "Castell Dinas Brân, Piler Eliseg, Glyn y Groes, traphont ddŵr Telford a Chastell y Waun, gyda Sycharth Glyndŵr yn ddargyfeiriad ychwanegol.", "dinasbran", "dinasbran vallecrucis eliseg pontcysyllte chirk"),
     ("meirionnydd", "Meirionnydd", "Meirionnydd", ("Dolgellau", "Dolgellau", 52.743, -3.885),
      "Harlech and Castell y Bere, the abbey of Cymer, and the old farmhouses and tombs of Ardudwy.",
      "Harlech a Chastell y Bere, abaty Cymer, a hen ffermdai a beddrodau Ardudwy.", "ybere", "cymer ybere harlech c-dyffryn-ardudwy-chambered-tomb"),
@@ -395,7 +401,8 @@ def stops():
         kind = _place_kind(p)
         m, w = _mins_weight(pid, who, v["entry"], kind)
         pic = card_pic(f"place-{pid}.html")
-        out.append(dict(id=pid, en=p["en"], cy=p["cy"], lat=p["lat"], lon=p["lon"], k=KIX[kind], m=m, w=w + .3, e=v["entry"],
+        la, lo = PARK_AT.get(pid, (p["lat"], p["lon"]))   # a hilltop you walk up to: drive to its car park
+        out.append(dict(id=pid, en=p["en"], cy=p["cy"], lat=la, lon=lo, k=KIX[kind], m=m, w=w + .3, e=v["entry"],
                         who=list(wn), url=v["url"], pc=v["pc"], href=f"place-{pid}.html", dEn=p["dEn"], dCy=p["dCy"],
                         pic=TH.thumb(pic[0]) if pic else "", ill=p["ill"], note=list(v["note"]) if v.get("note") else None))
     # the Cadw sites with no place page yet
@@ -745,6 +752,16 @@ def pages():
                 return sum(max(0, r[3] - CLOSES[S[r[1]]["id"]]) for r in timeline(S, rt, start)[0] if r[0] == "stop" and S[r[1]]["id"] in CLOSES)
             if late(route) and late(route[::-1]) < late(route):
                 route = route[::-1]
+            if late(route) and len(route) <= 6:   # still late: the in-time order that keeps most of the planned start, then least driving
+                import itertools
+                def keep(rt):
+                    n = 0
+                    while n < len(rt) and rt[n] == route[n]:
+                        n += 1
+                    return n
+                best = min(itertools.permutations(route), key=lambda rt: (late(list(rt)), -keep(rt), timeline(S, list(rt), start)[1]))
+                if late(list(best)) < late(route):
+                    route = list(best)
             day, pts = day_html(S, route, start, (st[0], st[1]), 600, "day", T)
             ids = ",".join(S[j]["id"] for j in route)
             from_q = st[0].replace(" ", "+")

@@ -13,7 +13,7 @@ a place line first (src/data.py or places2/3, with picture). Words in brackets =
 - [ ] St Asaph, Llanelwy (places/llanelwy, 1,207; town page towns/st-asaph too)
 - [ ] Bangor (places/bangor, 799)
 - [ ] Brecon (places/brecon-cathedral, 1,351)
-- [ ] Newport, St Woolos / Gwynllyw (new)
+- [ ] Newport, St Woolos / Gwynllyw (new) — DO FIRST on Mon 30 Nov: outside audit 28 Nov says the hub's Cathedrals row lacks it (cathedral of the Diocese of Monmouth); add its card to GROUPS in src/churches.py
 - [ ] Cardiff, Metropolitan Cathedral of St David, Catholic (new)
 - [ ] Wrexham, Our Lady of Sorrows, Catholic (new)
 - [ ] Swansea, St Joseph's, Catholic (new)

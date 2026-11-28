@@ -310,8 +310,9 @@ RECORDS = [
      "Through the government’s probate search.", "Drwy chwiliad profiant y llywodraeth.",
      "https://probatesearch.service.gov.uk/"),
     (1939, 1939, "The 1939 Register", "Cofrestr 1939",
-     "Taken on the eve of war in place of a census, free to search on FamilySearch.", "Fe’i cymerwyd ar drothwy’r rhyfel yn lle cyfrifiad, i’w chwilio am ddim ar FamilySearch.",
-     "https://www.familysearch.org/"),
+     "Taken on 29 September 1939, weeks after the war began, in place of a census: every civilian in England and Wales, used for identity cards and rationing. Index free on FamilySearch.",
+     "Fe’i cymerwyd ar 29 Medi 1939, wythnosau ar ôl dechrau’r rhyfel, yn lle cyfrifiad: pob sifiliad yng Nghymru a Lloegr, i drefnu cardiau adnabod a dogni. Mynegai am ddim ar FamilySearch.",
+     "https://www.familysearch.org/search/collection/2836130"),
 ]
 
 TIPS = [
@@ -411,10 +412,12 @@ def page():
         f'<a href="{u}" rel="noopener" target="_blank"><b>{bi(t, tc)}</b><span>{bi(x, xc)}</span></a></li>'
         for a, b, t, tc, x, xc, u in RECORDS)
     finder = (f'<div class="fh-find" id="fh-find"><label for="fh-year" class="fh-q">{bi("When did your ancestor live?", "Pryd roedd eich hynafiad yn byw?")}</label>'
-              f'<div class="fh-slide"><input type="range" id="fh-year" min="1100" max="1950" step="10" value="1850" aria-describedby="fh-count">'
-              f'<output for="fh-year" id="fh-out">1850</output></div>'
-              f'<p class="fh-count" id="fh-count" aria-live="polite">{bi("Every kind of record is listed below. Move the slider to see which cover your year.", "Mae pob math o gofnod wedi’i restru isod. Symudwch y llithrydd i weld pa rai sy’n cwmpasu eich blwyddyn.")}</p>'
-              f'<ul class="fh-recs" id="fh-recs">{recs}</ul></div>')
+              f'<div class="fh-slide"><input type="range" id="fh-year" min="1100" max="1950" step="1" value="1850" aria-describedby="fh-count">'
+              f'<input type="number" id="fh-out" class="fh-num" min="1100" max="1950" step="1" value="1850" inputmode="numeric" aria-label="Type an exact year‖Teipiwch union flwyddyn"></div>'
+              f'<p class="fh-count" id="fh-count" aria-live="polite">{bi("Every kind of record is listed below. Move the slider or type a year to see which cover it.", "Mae pob math o gofnod wedi’i restru isod. Symudwch y llithrydd neu teipiwch flwyddyn i weld pa rai sy’n ei chwmpasu.")}</p>'
+              f'<ul class="fh-recs" id="fh-recs">{recs}</ul>'
+              f'<p class="fh-near-h" id="fh-near-h" hidden>{bi("Close to that year, but not covering it:", "Yn agos at y flwyddyn honno, ond heb ei chwmpasu:")}</p>'
+              f'<ul class="fh-recs fh-near" id="fh-near"></ul></div>')
 
     tips = '<div class="fh-tips">' + "".join(f'<div><h3>{bi(t, tc)}</h3><p>{bi(x, xc)}</p></div>' for t, tc, x, xc in TIPS) + "</div>"
     words = ('<dl class="fh-words">' + "".join(f'<div><dt lang="cy">{e(w)}</dt><dd>{e(m)}</dd></div>' for w, m in WORDS) + "</dl>")
@@ -447,11 +450,15 @@ def page():
 
 
 JS = r"""<script>(function(){
-var r=document.getElementById("fh-year");if(!r)return;var o=document.getElementById("fh-out"),c=document.getElementById("fh-count"),li=document.querySelectorAll("#fh-recs li");
+var r=document.getElementById("fh-year");if(!r)return;var o=document.getElementById("fh-out"),c=document.getElementById("fh-count"),A=document.getElementById("fh-recs"),N=document.getElementById("fh-near"),nh=document.getElementById("fh-near-h"),li=[].slice.call(A.querySelectorAll("li"));
 function cy(){return document.documentElement.lang==="cy"||document.documentElement.classList.contains("cy")}
-function show(){var y=+r.value,n=0;o.textContent=y;[].forEach.call(li,function(x){var a=+x.dataset.from,b=+x.dataset.to;var on=y>=a-10&&y<=b+10;x.hidden=!on;if(on)n++});
-c.textContent=n?(cy()?n+" math o gofnod ar gyfer "+y+":":n+(n===1?" kind of record":" kinds of record")+" for "+y+":"):(cy()?"Ychydig iawn o gofnodion sydd wedi goroesi o "+y+". Rhowch gynnig ar flwyddyn ddiweddarach.":"Very few records survive from "+y+". Try a later year.")}
-r.addEventListener("input",show);show()})()</script>
+function show(y){var n=0,m=0;li.forEach(function(x){var a=+x.dataset.from,b=+x.dataset.to;x.hidden=false;
+if(y>=a&&y<=b){A.appendChild(x);n++}else if(y>=a-10&&y<=b+10){N.appendChild(x);m++}else{A.appendChild(x);x.hidden=true}});
+nh.hidden=!m;
+c.textContent=n?(cy()?n+" math o gofnod sy’n cwmpasu "+y+":":n+(n===1?" kind of record covers ":" kinds of record cover ")+y+":"):(cy()?"Does dim un math o gofnod yn cwmpasu "+y+(m?". Dyma rai sy’n agos:":". Rhowch gynnig ar flwyddyn ddiweddarach."):"No kind of record covers "+y+(m?". These are close:":". Try a later year."))}
+function fromR(){o.value=r.value;show(+r.value)}
+function fromO(){var y=parseInt(o.value,10);if(isNaN(y)||y<1100||y>1950)return;r.value=y;show(y)}
+r.addEventListener("input",fromR);o.addEventListener("input",fromO);o.addEventListener("change",function(){var y=parseInt(o.value,10);if(isNaN(y))y=1850;y=Math.max(1100,Math.min(1950,y));o.value=y;r.value=y;show(y)});fromR()})()</script>
 """
 
 
@@ -492,7 +499,9 @@ CSS = """
 .fh-q{display:block;font-family:var(--f-display);font-size:1.3rem;margin-bottom:.6rem}
 .fh-slide{display:flex;align-items:center;gap:1rem}
 .fh-slide input{flex:1;min-width:0;accent-color:var(--c,var(--gold));height:2.75rem}
-.fh-slide output{font-family:var(--f-mono);font-size:1.4rem;min-width:3.5rem;text-align:right;color:var(--c,var(--gold))}
+.fh-slide .fh-num{font-family:var(--f-mono);font-size:1.3rem;width:5.6rem;text-align:center;color:var(--c,var(--gold));background:var(--card,transparent);border:1px solid var(--line);border-radius:10px;padding:.35rem .4rem;min-height:2.75rem}
+.fh-near-h{color:var(--muted);margin:1rem 0 .5rem;font-weight:600}
+.fh-near a{border-style:dashed}
 .fh-count{color:var(--muted);margin:.4rem 0 .8rem}
 .fh-recs{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
 .fh-recs li{display:grid;grid-template-columns:6.5rem 1fr;gap:.8rem;align-items:start}
