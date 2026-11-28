@@ -2336,3 +2336,30 @@ The home description lives in three places that must match: `build.py` (`head_ta
 ### Putting back a cut quotation (27 Nov 2026)
 - Find what was cut with `git log -- <file>` and `git show <commit>`; long one-line JSON diffs: save the -/+ lines and compare them in Python.
 - Check both the Library copy and the long read: one may already be restored. Quote word for word with "> Words | Source" and a [[cite:]]; a Cymraeg page gives the English quote, then "Yn Gymraeg:" with a Welsh rendering. Quotations may keep "Celtic" (EDITORIAL.md exception).
+
+### Sources for old books and old texts (27 Nov 2026)
+- Gwenogvryn Evans's Report on Manuscripts in the Welsh Language, vol. I (archive.org `repmanuscwelsh01greauoft`, full text) lists each Mostyn and Peniarth manuscript page by page: grep its djvu text for a name to find every copy of an old text.
+- Zeitschrift für celtische Philologie volumes are on archive.org as `zeitschrift_fuer_celtische_philologie_<year>_<vol>` (Quiggin's Computus 1912, vol. 8). Bede's De temporum ratione: `CompleteWorksOfVenerableBedeV06`.
+- A scanned PDF with no text layer (no tesseract here): `pdftoppm -r 150 -f N -l N -png` and read the page image (Dumville's Annales Cambriae 2002 from the ASNC site).
+- A text page with no companion introduction gets its own `textintro_*` file; check `grep 'INTRO\["<id>"\]' src/*.py` first.
+
+### Full Lists on the age pages (27 Nov 2026)
+`age_lists()` in build.py (above `era_page`) puts a "Full Lists" card grid at the top of every age page: the age's own
+timeline (`timeline.html#era-<id>`) and people (`people.html?era=<id>`, read in app.js), then every whole list, with
+the age's most useful lists first (`AGE_LIST_FIRST`). Add a list to `AGE_LIST_ALL`; style is `.age-lists` in browse.css.
+The topic guides and each whole-list page get the same box from `page()` (`full_lists_box`, under the first `</header>`); people.html via `app_page`.
+
+### Daily check: Search Console's 24-hour pages, and when the PC is silent (27 Nov 2026)
+`tools/searchconsole_stats.py` also saves `pages_last_2_days` (the pages behind Search Console's "24 hours" view) beside `cy_searches` and `english_twins_in_google`. If the PC doesn't answer a pc_jobs request in 40 minutes, ask Ifan for screenshots of Performance → 24 hours → Top pages (tap > for each page of ten) and work from those; a Remote Control session sent to start the job can hang on a PC prompt, so stop it after 15 quiet minutes. Topic guides take ten-minute lines by extending `MORE_GSD[id]` in `src/ref_topics_gsd.py`, with the CITES in a five_ten file.
+
+### One of Ifan's 3D models where there is no place page (Glyndyfrdwy, 27 Nov 2026)
+- Glyndyfrdwy has no `place-` page, so its line in `RECONS` (`src/recon3d.py`) carries its own `lat`/`lon` (for "Nearby, in 3D" on town pages) and `story=(page, EN, CY)`: `recon_page` in `build.py` links that page instead of `place-<id>.html`.
+- When his model takes an address an older court tour had (`/en/3d/<id>`), move the old tour with `PAGE_OF` in `src/courts.py` (`court-<id>-tour.html`), rename its card "…: a Walk-Through Tour", and move its `src/pictures.py` key to the new name.
+
+**Pages with no scripts (27 Nov 2026).** A `#` comment typed into the middle of a Python line in `app_page` (build.py) swallowed the footer and every script of the timeline, quiz, People and map pages (EN+CY) for an evening. Quick test on the built site: `grep -L 'site.js?v=' $(grep -rl '<main' _site --include=*.html)`. The build now stops on it (`src/site_checks.py`: no site.js/search.js, no footer, or no app.js on those four pages). When editing a long expression, put the comment on its own line above.
+
+**Day-out planner (27 Nov 2026).** An estuary in `BARRIERS` (src/visitplan.py) can be several short pieces with the same bridges, so a crooked shore (Menai at Beaumaris) is on the right side. `CLOSES` gives a latest leaving time per stop; a ready-made day runs the other way round if that gets there in time. Days with more than 3 stops get morning and afternoon Google Maps links (phones take only 3 waypoints).
+
+**Browser test before merge (27 Nov 2026).** `node tools/key_pages_test.js [pages…]` serves `_site` itself and, at 375 px, checks People filter (EN+CY), timeline search 1282, the Search button, quiz buttons and map Kingdoms, then that sampled pages (or `--all`) don't scroll sideways. The daily PC live check (`tools/live_check.py`) also flags a live page with no site.js/footer. Picture caps are `max-width:min(100%,Npx)` (src/sharp.py); `mend_garbles.py` also mends "IVI"→M and "6"→w in the Myvyrian/Red Book, and the build stops until it has been run.
+
+**Planner editor and day order (27 Nov 2026, evening).** `visitplan.js` `mapLinks()` gives the same morning/afternoon Google Maps split as the ready-made days. A lunch taken before a long visit (`("lunch", t, "pre")` in `timeline()`) is shown after the drive. A last stop at the start itself has no drive back ("Finish in …"), in both the Python and the JS. The Welsh quiz takes people's dates from `DATA.PDCY`.
