@@ -143,7 +143,7 @@ RECONS = [
                ("Royal Commission (Coflein), Dolbadarn Castle, 93541", "https://coflein.gov.uk/en/sites/93541"),
                ("Heneb, Dolbadarn Castle", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT5550"),
                ("The Spiral Stair: Origins and Role (Cadw’s plan, figure 62)", "https://castellscatalans.cat/documents/The_spiral_stair_origins_and_role.pdf#page=185")]),
-    dict(id="strata-florida", place="strataflorida", era="medieval", mb=33, group="abbey",
+    dict(id="strata-florida", place="strataflorida", era="medieval", mb=34, group="abbey",
          title=("Strata Florida Abbey in about 1270", "Abaty Ystrad Fflur tua 1270"),
          card=("Walk into Strata Florida beside the Teifi, the great abbey of the princes of Deheubarth, as it stood in about 1270.",
                "Cerddwch i mewn i Ystrad Fflur ger Teifi, abaty mawr tywysogion Deheubarth, fel yr oedd tua 1270."),
@@ -172,7 +172,37 @@ RECONS = [
                 "https://www.academia.edu/28394643/_Cistercian_Cloisters_in_England_and_Wales_Journal_of_the_British_Archaeological_Association_159_2006_131_207"),
                ("Strata Florida Archaeology Field School, 2025 excavation report",
                 "https://www.strataflorida.org.uk/uploads/1/4/1/7/141719033/sfafs_excavation_2025_-_interim_report_-_v2_-compressed.pdf")]),
-    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=36, group="ancient",
+    dict(id="cwmhir", place="cwmhir", era="medieval", mb=72, group="abbey",
+         title=("Abbey Cwmhir in 1282", "Abaty Cwm-hir yn 1282"),
+         card=("Walk into the great nave of Abbey Cwmhir, fourteen bays long, in the summer of 1282, the year Llywelyn ap Gruffudd was killed.",
+               "Cerddwch i mewn i gorff mawr Abaty Cwm-hir, pedwar bae ar ddeg o hyd, yn haf 1282, y flwyddyn y lladdwyd Llywelyn ap Gruffudd."),
+         about=[
+             ("I made this 3D reconstruction of Abbey Cwmhir myself. It shows the abbey in the summer of 1282, a few months before "
+              "Llywelyn ap Gruffudd was killed: the abbey grounds in their valley above the Clywedog Brook, the west door, the nave of "
+              "fourteen bays with its clustered piers and carved capitals, the wall that closed off the monks’ choir, and the cloister "
+              "to the south.",
+              "Gwnes i’r ailgread 3D hwn o Abaty Cwm-hir fy hun. Mae’n dangos yr abaty yn haf 1282, ychydig fisoedd cyn lladd "
+              "Llywelyn ap Gruffudd: tir yr abaty yn ei ddyffryn uwchben Nant Clywedog, y drws gorllewinol, corff yr eglwys o bedwar "
+              "bae ar ddeg gyda’i phileri clwstwr a’i phennau colofn cerfiedig, y mur a gaeai gôr y mynaich, a’r clas i’r de."),
+             ("The nave, about 75 metres long, follows the arcade bases and wall shafts that survive and the surveys of the site, and the "
+              "piers and capitals follow the five arches and six capitals taken to St Idloes church in Llanidloes. The carved doorway "
+              "copies the worn stone thought to show the Ascension, though no one knows where it first stood. The roof, the windows, the "
+              "way the east end was closed, the cloister buildings, the monks and the furnishings are my reconstruction.",
+              "Mae corff yr eglwys, tua 75 metr o hyd, yn dilyn gwaelodion yr arcêd a’r siafftiau sydd wedi goroesi ac arolygon o’r "
+              "safle, ac mae’r pileri a phennau’r colofnau yn dilyn y pum bwa a’r chwe phen colofn a aeth i eglwys Sant Idloes yn "
+              "Llanidloes. Mae’r drws cerfiedig yn copïo’r garreg dreuliedig y credir ei bod yn dangos yr Esgyniad, er na ŵyr neb lle "
+              "y safai gyntaf. Fy ailgread i yw’r to, y ffenestri, y ffordd y caewyd y pen dwyreiniol, adeiladau’r clas, y mynaich "
+              "a’r dodrefn."),
+         ],
+         srcs=[("Cadw, listed building record 8717", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8717"),
+               ("Cadw, scheduled monument record 2578", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2578&lang=en"),
+               ("Heneb, historic environment record CPAT245", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT245"),
+               ("CPAT, survey of St Idloes church, Llanidloes", "https://heneb.org.uk/archive/cpat/Archive/churches/montgom/16880.htm"),
+               ("Roger Coward, catalogue of the carved stones (Abbey Cwmhir Heritage Trust, 2022)",
+                "https://abbeycwmhir.org/wp-content/uploads/2024/04/TRS-2022-Roger-Coward-Carvings-copy.pdf"),
+               ("Abbey Cwmhir Heritage Trust, the death of Llywelyn ap Gruffudd", "https://abbeycwmhir.org/discussion/the-death-of-llywelyn-ap-gruffudd/"),
+               ("The monks’ faces adapt Lee Perry-Smith’s Infinite 3D Head Scan (CC BY 3.0)", "https://creativecommons.org/licenses/by/3.0/")]),
+    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=37, group="ancient",
          title=("Pentre Ifan in about 3600 BC", "Pentre Ifan tua 3600 CC"),
          card=("See Pentre Ifan whole, its great capstone crowning a long stone cairn on the slopes of Preseli, in about 3600 BC.",
                "Gwelwch Bentre Ifan yn gyfan, ei faen capan mawr ar ben carnedd hir o gerrig ar lethrau’r Preseli, tua 3600 CC."),
@@ -199,7 +229,7 @@ RECONS = [
                ("Timothy Darvill and Geoffrey Wainwright, Neolithic and Bronze Age Pembrokeshire (2016), pp. 85–87",
                 "https://eprints.bournemouth.ac.uk/26806/1/Darvill%20%26%20Wainwright%202016.pdf"),
                ("Royal Commission (Coflein), Pentre Ifan, 101450", "https://coflein.gov.uk/en/sites/101450")]),
-    dict(id="sycharth", place="sycharth", era="glyndwr", mb=71, group="court",
+    dict(id="sycharth", place="sycharth", era="glyndwr", mb=80, group="court",
          title=("Sycharth in about 1400", "Sycharth tua 1400"),
          card=("Cross the bridge into Owain Glyndŵr’s court on its green mound, with its hall, mill and fishpond, in the summer of 1400.",
                "Croeswch y bont i lys Owain Glyndŵr ar ei domen werdd, gyda’i neuadd, ei felin a’i bysgodlyn, yn haf 1400."),

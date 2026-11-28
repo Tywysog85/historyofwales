@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Abbey Cwmhir in 3D: the great Cistercian nave in 1282", "Abaty Cwm-hir mewn 3D: corff mawr yr eglwys Sistersaidd yn 1282",
+     "I have built Abbey Cwmhir in 3D as it was in the summer of 1282, months before Llywelyn ap Gruffudd was killed: the abbey in its valley, the west door, the nave of fourteen bays with its carved capitals, the carved doorway and the monks at work. I have also brought my other nine 3D models up to date.",
+     "Rwyf wedi adeiladu Abaty Cwm-hir mewn 3D fel yr oedd yn haf 1282, fisoedd cyn lladd Llywelyn ap Gruffudd: yr abaty yn ei ddyffryn, y drws gorllewinol, corff yr eglwys o bedwar bae ar ddeg gyda’i bennau colofn cerfiedig, y drws cerfiedig a’r mynaich wrth eu gwaith. Rwyf hefyd wedi diweddaru fy naw model 3D arall.",
+     "court-cwmhir.html"),
     ("2026-11-28", "Little-known Welsh stories: the Welsh name of the penguin, and the surgeon who saw Captain Cook fall", "Straeon Cymreig llai adnabyddus: enw Cymraeg y pengwin, a’r llawfeddyg a welodd y Capten Cook yn syrthio",
      "Two new ten-minute reads in English and Cymraeg: how pen gwyn, ‘white head’, became the penguin, from the Island of Penguin off Newfoundland in 1536 to Sir George Peckham and Sir Thomas Herbert, who said Madog’s people gave the bird its name; and David Samwell of Nantglyn, who sailed with Captain Cook, kept St David’s Day at sea in 1777, wrote the account of Cook’s death at Kealakekua Bay and led the Gwyneddigion.",
      "Dau ddarlleniad deg munud newydd yn Saesneg a Chymraeg: sut y daeth pen gwyn yn bengwin, o Ynys Penguin oddi ar Newfoundland yn 1536 i Syr George Peckham a Syr Thomas Herbert, a ddywedodd mai pobl Madog a roddodd i’r aderyn ei enw; a David Samwell o Nantglyn, a hwyliodd gyda’r Capten Cook, a gadwodd Ŵyl Dewi ar y môr yn 1777, a ysgrifennodd hanes marw Cook ym Mae Kealakekua ac a arweiniodd y Gwyneddigion.",

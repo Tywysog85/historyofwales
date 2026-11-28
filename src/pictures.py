@@ -313,6 +313,7 @@ PAGE = {
     "court-conwy.html": "g:place-conwy",
     "court-dolbadarn.html": "g:place-dolbadarn",
     "court-strata-florida.html": "g:place-strataflorida",
+    "court-cwmhir.html": "g:holy-cwmhir",  # Ifan’s own Abbey Cwmhir in 3D (28 Nov 2026)
     "court-pentre-ifan.html": "g:place-pentreifan",
     "story-mabinogi.html": "g:trea-red-book",
     # the Mabinogi tale guides (src/mabinogi_tales.py)

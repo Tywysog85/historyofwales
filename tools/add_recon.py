@@ -162,6 +162,13 @@ def fix_stops(code):
                           r"(\w+)\.fov=((?:(?!\.fov=)[^;])*?),\5\.updateProjectionMatrix\(\),\5\.position\.copy\(\2\)",
                           r"\1\5.fov=__hwStop(\6,\4,\2,\3),\5.updateProjectionMatrix(),\5.position.copy(\2)", code, count=1)
         n += 2 * k
+    # Viewers of 28 Nov 2026 (Strata Florida, Cwmhir) work out the stop's view first (a wider one for some stops on a
+    # phone) and then set it: a stop whose view his code left at its own fov gets the wider phone view too.
+    if not k:
+        code, k = re.subn(r"(let\{end:(\w+),target:\w+\}=\w+\((\w+)\),(\w+)=[^;]*?(\3\.fov\?\?\d+);(?:(?!\.fov=).){0,400}?)"
+                          r"(\w+)\.fov=\4,\6\.updateProjectionMatrix\(\),\6\.position\.copy\(\2\)",
+                          r"\1\6.fov=__hwStop(\4,\5,\2,\3),\6.updateProjectionMatrix(),\6.position.copy(\2)", code, count=1, flags=re.S)
+        n += 2 * k
     # Any jump to a stop must never be pulled back by the land check (Caerphilly sets the view by its title, 25 Nov 2026).
     code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),(\1\.position\.copy\(\w+\),\w+\.target\.copy\()",
                       r"\1.updateProjectionMatrix(),__hwCam.on=!1,\2", code)
@@ -185,7 +192,7 @@ def main(outdir, rid):
         sid, data = m.group(1), m.group(2).strip()
         parts = [data[i:i + PART] for i in range(0, len(data), PART)]
         for i, p in enumerate(parts):
-            with open(os.path.join(dest, f"{sid}.{i}.txt"), "w", encoding="ascii") as fh:
+            with open(os.path.join(dest, f"{sid}.{i}.txt"), "w", encoding="ascii", newline=chr(10)) as fh:
                 fh.write(p)
         return f'<script type="application/octet-stream" id="{sid}" data-parts="{len(parts)}"></script>'
 
@@ -193,7 +200,7 @@ def main(outdir, rid):
     # his own code: the last plain <script> in the page
     i = s.rfind("<script>")
     j = s.find("</script>", i)
-    with open(os.path.join(dest, "app.js"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(dest, "app.js"), "w", encoding="utf-8", newline=chr(10)) as fh:
         code, k = fix_stops(s[i + 8:j])
         print(f"{rid}: the stop-button fix made {k} changes")
         if k < 3:
@@ -202,7 +209,7 @@ def main(outdir, rid):
     s = s[:i] + LOADER.replace("__V__", V) + s[j + 9:]
     mb = round(sum(os.path.getsize(os.path.join(dest, f)) for f in os.listdir(dest)) / 1e6)
     s = gate(s, rid, mb)
-    with open(os.path.join(dest, "index.html"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(dest, "index.html"), "w", encoding="utf-8", newline=chr(10)) as fh:
         fh.write(s)
     pics = [f for f in os.listdir(outdir) if f.endswith("-preview.jpg")] or [f for f in os.listdir(outdir) if f.endswith(".jpg")]
     if pics:
@@ -222,7 +229,7 @@ def cy_only(rid):
     p = os.path.join(ROOT, "src", "static", "recon", rid, "index.html")
     s = open(p, encoding="utf-8").read()
     mb = int(re.search(r"About (\d+) MB", s).group(1)) if re.search(r"About (\d+) MB", s) else 0
-    open(p, "w", encoding="utf-8").write(gate(s, rid, mb))
+    open(p, "w", encoding="utf-8", newline=chr(10)).write(gate(s, rid, mb))
     print("Welsh words refreshed:", p)
 
 

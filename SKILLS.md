@@ -132,6 +132,12 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
 - **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.
 
+### Updating all of Ifan's 3D at once, and testing on the PC (28 Nov 2026)
+- Which changed: md5 of each `outputs\<id>.html` (first 10 hex) against `var V = "…"` in `src/static/recon/<id>/index.html`; then `python tools/add_recon.py <outputs> <id>` for each. No `<id>-preview.jpg`? Stage the html with the best stop picture renamed to it (Cwmhir: precinct).
+- Viewers that work out a stop's fov first and set it later (Strata Florida, Cwmhir) get the phone widening from a new fallback in `fix_stops`; aim for 4 changes (Caerphilly stays at 2).
+- On the PC, Node has no Playwright: a shim `module.exports=require('<Python312>/Lib/site-packages/playwright/driver/package')` in `nm/playwright/index.js` with `NODE_PATH=nm` runs `recon_stops_test.js` with the browsers already in ms-playwright.
+- On Windows a `_work` clone can get CRLF files from the system Git config: set `core.autocrlf false`, then rewrite only the `w/crlf` files from HEAD (`git ls-files --eol`) before editing, or the build's 3D fingerprint check stops. `add_recon.py` now always writes LF.
+
 ### Voice trial on free allowances (28 Nov 2026)
 - `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
 - Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
