@@ -129,6 +129,10 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - **Winter weekday day out:** `WINTER` in `src/visitplan.py` gives an area a second day (stops open Mon–Thu in winter, each once), with its own times and map links; `CLOSES` keeps early-closing stops in time.
 - **One book's scan habit:** `BOOK` in `tools/library/mend_garbles.py` (e.g. "(" for the old ỽ in Cyfraith Hywel); check every change in its line first.
 
+### Voice trial on free allowances (28 Nov 2026)
+- `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
+- Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
