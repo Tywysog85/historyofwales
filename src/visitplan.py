@@ -157,14 +157,22 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # id, English, Welsh, start (English, Welsh, lat, lon), a line about the area (en, cy), its picture (a place id), its stops (stop ids;
 # the planner puts them in the best order and works out the times)
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
-CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60}
+CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60, "orme": 16 * 60 + 45}
 
 # A second day for a winter weekday (Monday to Thursday, November to March), where a ready-made day's sites close then
 # (27 Nov 2026 site check): every stop open on those days, each visited once, with its own times and map links.
 WINTER = {
-    "clwyd": ("c-denbigh-friary-church llanelwy treffynnon basingwerk c-flint-castle",
-              "From November to March, Rhuddlan Castle is closed and Denbigh Castle opens only from Friday to Sunday. On a weekday, start at Denbigh Friary, below the castle walls you can see from the town, and end at Flint, the first of Edward I’s castles in Wales, which is free and open all year. Rhuddlan’s towers can be seen from the bridge on the A525 as you pass.",
-              "O fis Tachwedd hyd fis Mawrth, mae Castell Rhuddlan ar gau a Chastell Dinbych ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cychwynnwch ym Mrodordy Dinbych, islaw muriau’r castell a welwch o’r dref, a gorffennwch yn y Fflint, y cyntaf o gestyll Edward I yng Nghymru, sydd am ddim ac ar agor drwy’r flwyddyn. Gallwch weld tyrau Rhuddlan o’r bont ar yr A525 wrth basio."),
+    "clwyd": ("llanelwy treffynnon basingwerk c-flint-castle",
+              "From November to March, Rhuddlan Castle is closed and Denbigh Castle opens only from Friday to Sunday, and Denbigh Friary church is closed for now. On a weekday, this day visits Flint, the first of Edward I’s castles in Wales, free and open all year, the abbey of Basingwerk and St Winefride’s Well at Holywell, and the cathedral of St Asaph, the smallest in Britain. Rhuddlan’s towers can be seen from the bridge on the A525 as you pass.",
+              "O fis Tachwedd hyd fis Mawrth, mae Castell Rhuddlan ar gau a Chastell Dinbych ar agor o ddydd Gwener i ddydd Sul yn unig, ac mae eglwys Brodordy Dinbych ar gau am y tro. Ar ddiwrnod gwaith, mae’r diwrnod hwn yn ymweld â’r Fflint, y cyntaf o gestyll Edward I yng Nghymru, sydd am ddim ac ar agor drwy’r flwyddyn, abaty Dinas Basing a Ffynnon Gwenfrewi yn Nhreffynnon, ac eglwys gadeiriol Llanelwy, y lleiaf ym Mhrydain. Gallwch weld tyrau Rhuddlan o’r bont ar yr A525 wrth basio."),
+    "conwy": ("conwy deganwy garthcelyn c-capel-garmon-chambered-tomb",
+              "From November to March, the Great Orme Mines are closed except on a few weekends (in December 2026: the 4th to 6th, 11th to 13th and 18th to 20th, from 9:30 AM, last entry 3:30 PM), and Plas Mawr is closed until March. On those December weekends, go to the mines first, so you are in by 3:30. On any other winter day, this day keeps Conwy Castle, open all year, and adds the hill of Deganwy, the court of Maelgwn Gwynedd, Garth Celyn and the great stone tomb of Capel Garmon above Llanrwst.",
+              "O fis Tachwedd hyd fis Mawrth, mae Mwyngloddiau’r Gogarth ar gau ac eithrio ambell benwythnos (ym mis Rhagfyr 2026: y 4ydd i’r 6ed, yr 11eg i’r 13eg a’r 18fed i’r 20fed, o 9:30 y bore, mynediad olaf 3:30 y prynhawn), ac mae Plas Mawr ar gau hyd fis Mawrth. Ar y penwythnosau hynny ym mis Rhagfyr, ewch i’r mwyngloddiau yn gyntaf, er mwyn bod i mewn erbyn 3:30. Ar unrhyw ddiwrnod arall yn y gaeaf, mae’r diwrnod hwn yn cadw Castell Conwy, sydd ar agor drwy’r flwyddyn, ac yn ychwanegu bryn Degannwy, llys Maelgwn Gwynedd, Garth Celyn a beddrod mawr Capel Garmon uwchben Llanrwst.",
+              ("In Winter", "Yn y Gaeaf")),
+    "penfro": ("penfro c-lamphey-bishops-palace x-carew",
+               "Manorbier Castle closes for the winter on 1 November, and Carew Castle opens from 11 AM to 3 PM in winter. So in winter this day keeps Pembroke Castle and the bishops’ palace at Lamphey for the morning and gives the afternoon to Carew Castle, with the Carew Cross by the road at its entrance, while the castle is open. Lamphey, the country palace of the bishops of St Davids, is free and open all year from 10 AM to 4 PM. Manorbier’s walls can still be seen from the beach and the coast path below them.",
+               "Mae Castell Maenorbŷr yn cau am y gaeaf ar 1 Tachwedd, ac mae Castell Caeriw ar agor o 11 y bore hyd 3 y prynhawn yn y gaeaf. Felly yn y gaeaf mae’r diwrnod hwn yn cadw Castell Penfro a llys yr esgobion yn Llandyfái ar gyfer y bore ac yn rhoi’r prynhawn i Gastell Caeriw, gyda Chroes Caeriw wrth y ffordd ger ei fynedfa, tra bo’r castell ar agor. Mae Llandyfái, plas gwledig esgobion Tyddewi, am ddim ac ar agor drwy’r flwyddyn o 10 y bore hyd 4 y prynhawn. Gallwch weld muriau Maenorbŷr o hyd o’r traeth a llwybr yr arfordir islaw iddynt.",
+               ("In Winter", "Yn y Gaeaf")),
     "valleys": ("merthyr aberfan bigpit",
                 "From November to March, Blaenavon Ironworks opens only from Friday to Sunday. On a weekday, keep Merthyr Tydfil and Aberfan for the morning and give the afternoon to Big Pit, which is open all year: there is time for the underground tour, and the furnaces of the ironworks can be seen from the road beside them on the way.",
                 "O fis Tachwedd hyd fis Mawrth, mae Gwaith Haearn Blaenafon ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cadwch Ferthyr Tudful ac Aberfan ar gyfer y bore a rhowch y prynhawn i’r Pwll Mawr, sydd ar agor drwy’r flwyddyn: mae amser i’r daith dan ddaear, a gallwch weld ffwrneisi’r gwaith haearn o’r ffordd wrth eu hymyl wrth basio."),
@@ -357,7 +365,7 @@ def _mins_weight(pid, who, entry, kind):
         m, w = (120, 3) if who in ("nt", "amg") else (90, 3)
     elif entry == "church":
         m, w = 30, 1.5
-    elif entry in ("free", "partfree"):
+    elif entry in ("free", "partfree", "estate"):
         m, w = (45, 2) if big else (40, 1.5)
         if who in ("nt", "amg"):
             m, w = 120, 3
@@ -466,6 +474,7 @@ def towns():
 # ---------- a day, laid out (the same rows as render() in src/static/visitplan.js) ----------
 ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
+         "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
          "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd")}
 
 
@@ -754,7 +763,8 @@ def pages():
         winter = ""
         if aid in WINTER:
             w_route, w_day, w_acts = one_day(WINTER[aid][0])
-            winter = section(f'<p class="lede">{bi(WINTER[aid][1], WINTER[aid][2])}</p>{w_day}{w_acts}', "On a Winter Weekday", "Ar Ddiwrnod Gwaith yn y Gaeaf")
+            w_head = WINTER[aid][3] if len(WINTER[aid]) > 3 else ("On a Winter Weekday", "Ar Ddiwrnod Gwaith yn y Gaeaf")
+            winter = section(f'<p class="lede">{bi(WINTER[aid][1], WINTER[aid][2])}</p>{w_day}{w_acts}', *w_head)
         w_in = set(w_route) if aid in WINTER else set()
         others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]

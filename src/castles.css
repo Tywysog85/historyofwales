@@ -9,6 +9,8 @@
 .cm-res li { display: flex; align-items: baseline; gap: .55rem; padding: .55rem .7rem; border-radius: 10px; cursor: pointer }
 .cm-res li:hover, .cm-res li.act { background: rgba(255,255,255,.07) }
 .cm-res li.none { color: var(--muted); cursor: default }
+.cm-none { position: absolute; z-index: 6; left: 0; right: 0; top: calc(100% + .35rem); margin: 0; padding: .9rem 1rem; background: #161c2a; border: 1px solid var(--line); border-radius: 14px; color: var(--muted) }
+.cm-none[hidden] { display: none }
 .cm-res small { margin-left: auto; color: var(--muted); font-size: .78rem; white-space: nowrap }
 .cm-res i, .cm-chip i, .cm-lists i, .cm-near i, .cm-g i, .cm-legend i { flex: none; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gc); display: inline-block; box-shadow: 0 0 0 2px rgba(0,0,0,.35) }
 .cm-btns { display: flex; gap: .4rem; flex-wrap: wrap }

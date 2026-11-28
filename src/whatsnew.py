@@ -1731,6 +1731,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-pen-gwyn.html": ['long-reads/pen-gwyn', 'long-reads/david-samwell'],
     # every line that brings two pages or more lists them (outside review, 28 Nov 2026, item 8)
     "library-giles-documents-lives-of-gildas.html": ['library/giles-documents-bede', 'library/giles-documents-richard', 'library/giles-documents-lives-of-gildas'],
     "battle-ceri.html": ['battles/ceri', 'battles/radnor'],

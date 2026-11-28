@@ -4674,7 +4674,7 @@ def chart_page():
         bars += (f'<a class="rc-row" href="kings-{r["id"]}.html" data-era="{r["era"]}"><b>{bi(r["en"], r["cy"])} <small>{bi(r["span"], cy_dates(r["span"]))}</small></b>'
                  f'<span class="rc-track"><span class="rc-bar" style="left:{pc(a)};width:calc({pc(b)} - {pc(a)})">{ticks}</span></span></a>')
     one = f'<span class="rc-ov" aria-hidden="true"><span class="rc-one" style="left:{pc(1055)};width:calc({pc(1063)} - {pc(1055)})" title="1055–1063"></span></span>'
-    chart = (f'<div class="rc-chart" role="img" aria-label="{e("The kingdoms of Wales through time, AD 400 to 1415")}">'
+    chart = (f'<div class="rc-chart" role="group" aria-label="{e("The kingdoms of Wales through time, AD 400 to 1415: a link to each kingdom‖Teyrnasoedd Cymru dros amser, 400 OC hyd 1415: dolen i bob teyrnas")}">'
              f'<div class="rc-axis" aria-hidden="true">{axis}</div><div class="rc-rows">{one}{bars}</div></div>'
              f'<p class="rc-key"><span class="rc-k1"></span>{bi("a kingdom, from its first king to its last; each mark is a new reign", "teyrnas, o’i brenin cyntaf i’w olaf; mae pob marc yn deyrnasiad newydd")}'
              f'<span class="rc-k2"></span>{bi("1055–1063: Gruffudd ap Llywelyn, one king of all Wales", "1055–1063: Gruffudd ap Llywelyn, un brenin ar Gymru gyfan")}</p>')
