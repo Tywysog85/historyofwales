@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Ceri and Radnor, ten minutes each", "Ceri a Maesyfed, deg munud yr un",
+     "Two border battles told in full, in English and Cymraeg: Llywelyn ab Iorwerth’s stand against Henry III and Hubert de Burgh in the forest of Ceri in 1228, and the Lord Rhys’s last great victory at Radnor in 1196.",
+     "Dwy frwydr y gororau yn llawn, yn Saesneg a Chymraeg: safiad Llywelyn ab Iorwerth yn erbyn Harri III a Hubert de Burgh yn fforest Ceri yn 1228, a buddugoliaeth fawr olaf yr Arglwydd Rhys ym Maesyfed yn 1196.",
+     "battle-ceri.html"),
     ("2026-11-27", "Glyndyfrdwy in 3D: where Owain Glyndŵr was proclaimed Prince of Wales", "Glyndyfrdwy mewn 3D: lle cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru",
      "I have built Glyndyfrdwy in 3D as it was on 16 September 1400, the day Owain was proclaimed Prince of Wales: his moated manor and its gate, the hall, the farmyard, the harvest field, the deer park and Owain Glyndŵr’s Mount above the Dee.",
      "Rwyf wedi adeiladu Glyndyfrdwy mewn 3D fel yr oedd ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain yn Dywysog Cymru: ei faenor yn ei ffos a’i phorth, y neuadd, y buarth, cae’r cynhaeaf, y parc ceirw a Mwnt Owain Glyndŵr uwchben Dyfrdwy.",
