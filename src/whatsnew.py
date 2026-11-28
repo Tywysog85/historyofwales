@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Abbey Cwmhir in 3D: the great Cistercian nave in 1282", "Abaty Cwm-hir mewn 3D: corff mawr yr eglwys Sistersaidd yn 1282",
+     "I have built Abbey Cwmhir in 3D as it was in the summer of 1282, months before Llywelyn ap Gruffudd was killed: the abbey in its valley, the west door, the nave of fourteen bays with its carved capitals, the carved doorway and the monks at work. I have also brought my other nine 3D models up to date.",
+     "Rwyf wedi adeiladu Abaty Cwm-hir mewn 3D fel yr oedd yn haf 1282, fisoedd cyn lladd Llywelyn ap Gruffudd: yr abaty yn ei ddyffryn, y drws gorllewinol, corff yr eglwys o bedwar bae ar ddeg gyda’i bennau colofn cerfiedig, y drws cerfiedig a’r mynaich wrth eu gwaith. Rwyf hefyd wedi diweddaru fy naw model 3D arall.",
+     "court-cwmhir.html"),
     ("2026-11-28", "St Davids Cathedral, the house of Dewi", "Eglwys Gadeiriol Tyddewi, tŷ Dewi",
      "The first of the cathedrals of Wales, now a full ten-minute read in English and Cymraeg: Dewi, son of Non, and his monks who ploughed with their own hands, the little things, Asser and Sulien’s house of learning, the raiders from the sea, two pilgrimages to equal Rome, Peter de Leia’s nave, Gerald’s fight for St Davids, Henry de Gower’s screen and palace, and the Lord Rhys and Edmund Tudor at rest.",
      "Y gyntaf o eglwysi cadeiriol Cymru, bellach yn ddarlleniad deg munud llawn yn Saesneg a Chymraeg: Dewi, mab Non, a’i fynachod a aredai â’u dwylo eu hunain, y pethau bychain, tŷ dysg Asser a Sulien, yr herwyr o’r môr, dwy bererindod gystal â Rhufain, corff eglwys Peter de Leia, brwydr Gerallt dros Dyddewi, sgrin a phlas Henry de Gower, a’r Arglwydd Rhys ac Edmwnd Tudur yn gorffwys.",
