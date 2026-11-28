@@ -171,7 +171,8 @@ def polly():
                 r = p.synthesize_speech(Text=text, VoiceId=voice, Engine=engine, OutputFormat="mp3")
             save(f"polly-{name}.mp3", r["AudioStream"].read())
         except Exception as ex:  # noqa: BLE001
-            say(f"  {name}: refused ({ex})")
+            code = getattr(ex, "response", {}).get("Error", {}).get("Code", type(ex).__name__)
+            say(f"  {name}: refused ({code})")  # only the error's name: AWS messages can quote the key
 
 
 # tools/voice_trial_only.txt (one service name a line, e.g. "polly") runs just those, so nothing else is redone
