@@ -32,6 +32,11 @@ for _c in CASTLES:
         if _err.name != "place_long_castle_" + _c:
             raise
 
+# The cathedrals, abbeys and churches (Ifan, 27 November 2026), one file per place: place_long_cathedral_<place>.py
+CATHEDRALS = ("stdavids", "llandaf")
+for _c in CATHEDRALS:
+    FILES.append(importlib.import_module("place_long_cathedral_" + _c))
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in _m.LONG.items():

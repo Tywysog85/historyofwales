@@ -127,6 +127,7 @@ PAGE = {
     "story-coal.html": "g:place-blaenavon",
     "story-protest.html": "g:place-westgate",
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
+    "churches.html": "g:place-stdavids",  # Cathedrals Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
     "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
@@ -897,6 +898,11 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     _fig = _DRVP.FIGS[_k]
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
+
+import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
+for _k, _fig in _DAMP.FIGS.items():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
 import letters as _LTRSP
 EXTRA[_LTRSP.TOP] = _LTRSP.TOP_CREDIT
