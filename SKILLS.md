@@ -141,6 +141,8 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 ### Voice trial on free allowances (28 Nov 2026)
 - `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
 - Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
+- Chosen (Ifan, 28 Nov): English `azure:en-GB-AdaMultilingualNeural+cy2` (Welsh names marked Cymraeg), Cymraeg `azure:cy-GB-AledNeural`, on the FREE F0 key only: `make_listen.py` reads `AZURE_F0_KEY`/`AZURE_F0_REGION`, never the paid key. F0 = 500,000 characters a month, 20 requests a minute, so ONE shard; `"max_chars": 85000` a weekly run (SSML is ~1.28x). Recording stays locked (`wait_for_5min`) until Ifan says go.
+- Lesson (16 Nov): never say a run was free from the credit alone; check Azure Cost analysis first. The "covered" recording cost £138.62.
 
 ### A new dam or reservoir page (28 Nov 2026)
 Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.
