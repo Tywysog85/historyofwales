@@ -57,8 +57,8 @@ LONG["The Llanidloes rising"] = dict(
         "Roedd dynion Llanidloes wedi sefyll dros y bleidlais mewn oes pan nad oedd gan bobl gyffredin yr un. Wedi’r cyfarfod Siartaidd cyntaf yn y Drenewydd, arhosodd milwyr yn y dref honno am rai blynyddoedd.[[cite:g02-coflein-newtown]] Ym mis Tachwedd yr un flwyddyn gorymdeithiodd Siartwyr y de ar Gasnewydd. Daeth y bleidlais i bob dyn yn y diwedd, ac roedd gwehyddion blaenau Hafren ymhlith y cyntaf yng Nghymru i ofyn amdani. Adroddir eu hanes, a hanes y fasnach wlanen y bywient arni, yn fy stori hir Gwlân, gwlanen a gwyddiau Cymru.",
     ],
     refs=[_SPEC,
-          ("w", "Hwb", "Chartism", "Welsh Government", "Chartism in Wales, for schools.", "Siartiaeth yng Nghymru, i ysgolion.",
-           "https://resources.hwb.gov.wales/VTC/chartism/eng/NewportRising/default.htm"),
+          ("w", "People’s Collection Wales", "The Newport Uprising", "People’s Collection Wales", "Primary sources on the Newport Rising of 1839.", "Ffynonellau gwreiddiol ar Wrthryfel Casnewydd 1839.",
+           "https://www.peoplescollection.wales/collections/1549941"),
           JOHN_DAVIES, ENCYC],
 )
 

@@ -31,6 +31,7 @@ ENTRY = {
     "open": ("Open land: free, at any reasonable time", "Tir agored: am ddim, ar unrhyw adeg resymol"),
     "outside": ("Private land: see it from the road or public footpath", "Tir preifat: gwelwch ef o’r ffordd neu’r llwybr cyhoeddus"),
     "partfree": ("Grounds free; some parts paid", "Y tir am ddim; tâl am rai rhannau"),
+    "estate": ("Wider estate free; admission required for the castle and garden", "Yr ystâd ehangach am ddim; tâl mynediad i’r castell a’r ardd"),
     "church": ("Free; open in daytime, services permitting", "Am ddim; ar agor yn ystod y dydd, pan nad oes gwasanaeth"),
 }
 
@@ -65,7 +66,7 @@ VISIT = {
     "ewloe": V("cadw", CADW + "castell-ewloe", "CH5 3BZ", "free"),
     "deganwy": V("town", "", "", "open", note=("Footpaths climb to the two summits from the town.", "Mae llwybrau’n dringo i’r ddau gopa o’r dref.")),
     "dinasbran": V(("Denbighshire County Council, with Cadw", "Cyngor Sir Ddinbych, gyda Cadw"), "", "", "open",
-                   note=("A steep, exposed climb from Llangollen: wear good shoes.", "Dringfa serth ac agored o Langollen: gwisgwch esgidiau da.")),
+                   note=("Park at East Street car park in Llangollen (long stay), walk over the Dee bridge and up Wharf Hill to the canal, and take the signed footpath up from the canal bridge: about 45 minutes of steep, exposed climbing, so allow about two hours there and back with time at the top. Wear good shoes.", "Parciwch ym maes parcio Stryd y Dwyrain yn Llangollen (arhosiad hir), cerddwch dros bont Dyfrdwy ac i fyny Wharf Hill at y gamlas, a chymerwch y llwybr ag arwyddion o bont y gamlas: tua 45 munud o ddringo serth ac agored, felly caniatewch tua dwy awr yno ac yn ôl gydag amser ar y copa. Gwisgwch esgidiau da.")),
     "cwmhir": V(("Abbey Cwmhir Hall and the village", "Neuadd Abaty Cwm-hir a’r pentref"), "", "", "open"),
     "powis": V("nt", NT + "powis-castle-and-garden", "SY21 8RF", "ticket"),
     "kidwelly": V("cadw", CADW + "kidwelly-castle", "SA17 5BQ", "ticket"),
@@ -179,7 +180,7 @@ VISIT = {
     "penfro": V(("Pembroke Castle Trust", "Ymddiriedolaeth Castell Penfro"), "https://pembrokecastle.co.uk/opening-times-prices/", "SA71 4LA", "ticket",
                 note=("Free guided tours at 11am and 1pm.", "Teithiau tywys am ddim am 11am ac 1pm.")),
     "penmynydd": V("private", "", "", "outside", note=("Plas Penmynydd is a private house; the church and almshouses are in the village.", "Tŷ preifat yw Plas Penmynydd; mae’r eglwys a’r elusendai yn y pentref.")),
-    "chirk": V("nt", NT + "chirk-castle", "LL14 5AF", "partfree"),
+    "chirk": V("nt", NT + "chirk-castle", "LL14 5AF", "estate"),
     "erddig": V("nt", NT + "erddig", "LL13 0YT", "partfree"),
     "penrhyn": V("nt", NT + "penrhyn-castle-and-garden", "LL57 4HT", "ticket"),
     "tymawrwybrnant": V("nt", NT + "ty-mawr-wybrnant", "LL25 0HJ", "free",
@@ -196,7 +197,7 @@ VISIT = {
     # ---------- the other places on the map ----------
     "pontnewydd": V("private", "", "", "outside", note=("The cave is not open to visitors.", "Nid yw’r ogof ar agor i ymwelwyr.")),
     "paviland": V("land", "", "", "open", note=("Reached only at low tide over rough rocks below the Gower cliffs: check the tide times and take great care.", "Dim ond ar drai y gellir ei chyrraedd, dros greigiau garw dan glogwyni Gŵyr: gwiriwch amser y llanw a byddwch yn ofalus iawn.")),
-    "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "", "", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r dramffordd yn aros gerllaw.")),
+    "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "https://www.greatormemines.info/", "LL30 2XG", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby. They close for the winter except a few December weekends, last entry 3:30 PM: check the opening dates on the mines’ own page.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r dramffordd yn aros gerllaw. Maen nhw’n cau dros y gaeaf ac eithrio ambell benwythnos ym mis Rhagfyr, mynediad olaf 3:30 y prynhawn: gwelwch y dyddiadau agor ar dudalen y mwyngloddiau eu hunain.")),
     "stdavids": V(("St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"), "https://stdavidscathedral.org.uk/visit-us", "", "church",
                   also=[("cadw", CADW + "st-davids-bishops-palace", "the Bishop’s Palace next door (paid)", "Llys yr Esgob drws nesaf (tâl)")]),
     "machynlleth": V("town", "", "", "open", note=("Owain Glyndŵr’s Parliament House is on Heol Maengwyn in the town centre.", "Mae Senedd-dy Owain Glyndŵr ar Heol Maengwyn yng nghanol y dref.")),
@@ -243,6 +244,8 @@ VISIT = {
                        note=("Ewenny Priory house beside the church is a private home, not in Cadw’s care: please respect the privacy of the people who live there.", "Cartref preifat yw tŷ Ewenny Priory wrth ymyl yr eglwys, nid yng ngofal Cadw: parchwch breifatrwydd y bobl sy’n byw yno, os gwelwch yn dda.")),
     "st-dogmaels-abbey": V("cadw", CADW + "st-dogmaels-abbey-and-coach-house", "", "free",
                            also=[(("St Dogmaels Abbey Coach House", "Tŷ Coets Abaty Llandudoch"), "https://www.stdogmaelsabbey.org.uk", "the museum and visitor centre in the Coach House, run independently", "yr amgueddfa a’r ganolfan ymwelwyr yn y Tŷ Coets, dan reolaeth annibynnol")]),
+    "newport-cathedral": V(("Newport Cathedral", "Eglwys Gadeiriol Casnewydd"), "https://www.newportcathedral.org.uk/", "NP20 4ED", "church",
+                           note=("At the top of Stow Hill, a steep walk up from the Westgate.", "Ar ben Allt Stow, taith gerdded serth i fyny o’r Westgate.")),
     "brecon-cathedral": V(("Brecon Cathedral", "Eglwys Gadeiriol Aberhonddu"), "https://www.breconcathedral.org.uk/", "", "church",
                           note=("The Pilgrims Café is in the old Tithe Barn in the cathedral close.", "Mae Caffi’r Pererinion yn yr hen Ysgubor Ddegwm yng nghlos yr eglwys gadeiriol.")),
     "senedd": V(("the Senedd", "y Senedd"), "https://senedd.wales/visit/our-estate/plan-your-visit/", "", "free",

@@ -33,7 +33,7 @@ Every thread costs Ifan usage, so work lean:
 
 ## Standing rules
 
-- **Go live straight away:** merge finished work into `main` without asking, then tell Ifan, with the addresses of any new pages. Ifan's PC publishes `main` to Cloudflare every 2 hours (SKILLS.md, Publishing).
+- **Go live straight away:** merge finished work into `main` without asking, then tell Ifan, with the addresses of any new pages. Ifan's PC publishes `main` to Cloudflare every hour on the hour (SKILLS.md, Publishing).
 - Work on a `claude/` branch; one pull request per job.
 - Every page must be easy to find: linked from its section page and related pages, and its section in the Menu and footer (the build checks).
 - New history content that goes live gets a line at the top of `NEWS` in `src/whatsnew.py` (history only, with a picture).
@@ -51,6 +51,7 @@ Every thread costs Ifan usage, so work lean:
 - **Phones: go down the page, not across** (Ifan, 23 and 25 Nov 2026, every page): card rows, chip and filter rows and similar lists wrap down the page (a two-a-row grid like the Timeline's filters, "All" first), never a row that scrolls sideways. The build stops on any chip/filter/tab row given `nowrap` or `overflow-x: auto` (`src/phone_rows.py`); `node tools/phone_rows_test.js` checks built pages at phone width.
 - **A new 3D replaces the old one** (Ifan, 27 Nov 2026): when Ifan's own model of a place goes on, take the older tour of it off the site (`RETIRED` in `src/courts.py`) and forward its old addresses to the new page in `src/static/_redirects`.
 - **Test in a browser before every merge** (Ifan, 27 Nov 2026, after the timeline, quiz, People and map pages went live with no scripts): build, then `node tools/key_pages_test.js <pages you changed>` (key pages work, nothing scrolls sideways at phone width) and open the changed pages yourself. Never merge on a failed build or test.
+- **Tell Ifan whenever a publish doesn't go live** (Ifan, 28 Nov 2026), in the thread, never by email. Never say work is "live" until it is: after the next hourly publish, check `https://historyofwales.cymru/version.txt` (the live commit) holds your merge, and say so plainly if not. The hourly check `tools/publish_watch.py` (scheduled, xx:50, 7:50 AM to 11:50 PM) reports misses in the "Alert me when a publish fails" thread (SKILLS.md, Publishing).
 - Close (resolve) every thread as soon as its work is finished.
 
 ## The daily 6 PM tidy

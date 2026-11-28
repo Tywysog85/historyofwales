@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Newport Cathedral, the church of St Woolos", "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw",
+     "The cathedral on Stow Hill: Gwynllyw, the king who became a saint, his Galilee chapel, the Norman arch on Roman columns from Caerleon, Jasper Tudor’s tower, the Chartists of 1839 in its churchyard and John Piper’s east window.",
+     "Yr eglwys gadeiriol ar Allt Stow: Gwynllyw, y brenin a ddaeth yn sant, ei gapel Galilea, y bwa Normanaidd ar golofnau Rhufeinig o Gaerllion, tŵr Siasbar Tudur, Siartwyr 1839 yn ei mynwent a ffenestr ddwyreiniol John Piper.",
+     "place-newport-cathedral.html"),
+    ("2026-11-28", "Rhymney, Hirwaun and Trefdraeth grown to ten minutes", "Rhymni, Hirwaun a Threfdraeth wedi tyfu i ddeg munud",
+     "Five more pages people read today, now full ten-minute reads in English and Cymraeg: the iron town of Rhymney and its poet Idris Davies, Hirwaun and Lewsyn yr Heliwr, Newport (Trefdraeth) under Carn Ingli, and the night Tommy Farr ran from the ring in London.",
+     "Pum tudalen arall a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: tref haearn Rhymni a’i bardd Idris Davies, Hirwaun a Lewsyn yr Heliwr, Trefdraeth dan Garn Ingli, a’r noson y rhedodd Tommy Farr o’r sgwâr yn Llundain.",
+     "town-rhymney.html"),
     ("2026-11-28", "The Drowning of Llanwddyn and Lake Vyrnwy", "Boddi Llanwddyn a Llyn Efyrnwy",
      "A new ten-minute long read in English and Cymraeg: the first Welsh village drowned for an English city, its chapels and yews, the great stone dam Liverpool built below it, the graves that were moved, and the day in November 1888 the water began to rise.",
      "Erthygl ddeg munud newydd yn Saesneg a Chymraeg: y pentref Cymreig cyntaf a foddwyd i ddinas yn Lloegr, ei gapeli a’i goed yw, yr argae maen mawr a gododd Lerpwl islaw iddo, y beddau a symudwyd, a’r diwrnod ym mis Tachwedd 1888 y dechreuodd y dŵr godi.",
@@ -1731,6 +1739,8 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "town-rhymney.html": ['towns/rhymney', 'people/idris-davies', 'towns/hirwaun', 'towns/newport-pembrokeshire', 'people/tommy-farr'],
+    "story-pen-gwyn.html": ['long-reads/pen-gwyn', 'long-reads/david-samwell'],
     # every line that brings two pages or more lists them (outside review, 28 Nov 2026, item 8)
     "library-giles-documents-lives-of-gildas.html": ['library/giles-documents-bede', 'library/giles-documents-richard', 'library/giles-documents-lives-of-gildas'],
     "battle-ceri.html": ['battles/ceri', 'battles/radnor'],

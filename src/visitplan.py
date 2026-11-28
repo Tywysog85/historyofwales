@@ -147,7 +147,11 @@ NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasd
 # How long to spend, where the rule of thumb is wrong (minutes)
 MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
-        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 75, "pontcysyllte": 45, "yrysgwrn": 75}
+        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75}
+# Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
+# drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
+PARK_AT = {"dinasbran": (52.97029, -3.17211)}   # East Street car park, Llangollen (OpenStreetMap)
+
 # The best known: these win a place in a day before smaller sites nearby
 FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavids", "tintern", "rhaglan", "stfagans", "bigpit", "pentreifan",
             "brynceliddu", "chepstow", "pembroke", "penfro", "carregcennen", "strataflorida", "powis", "chirk", "penrhyn", "kidwelly", "caerleon",
@@ -157,14 +161,24 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # id, English, Welsh, start (English, Welsh, lat, lon), a line about the area (en, cy), its picture (a place id), its stops (stop ids;
 # the planner puts them in the best order and works out the times)
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
-CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60}
+CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60, "orme": 16 * 60 + 45,
+          "dinasbran": 16 * 60,   # a hilltop walk: down again before a winter dusk
+          "chirk": 17 * 60}   # Chirk: last entry to the castle 4 PM, gardens shut at 4 in winter (National Trust; audit, 28 Nov 2026)
 
 # A second day for a winter weekday (Monday to Thursday, November to March), where a ready-made day's sites close then
 # (27 Nov 2026 site check): every stop open on those days, each visited once, with its own times and map links.
 WINTER = {
-    "clwyd": ("c-denbigh-friary-church llanelwy treffynnon basingwerk c-flint-castle",
-              "From November to March, Rhuddlan Castle is closed and Denbigh Castle opens only from Friday to Sunday. On a weekday, start at Denbigh Friary, below the castle walls you can see from the town, and end at Flint, the first of Edward I’s castles in Wales, which is free and open all year. Rhuddlan’s towers can be seen from the bridge on the A525 as you pass.",
-              "O fis Tachwedd hyd fis Mawrth, mae Castell Rhuddlan ar gau a Chastell Dinbych ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cychwynnwch ym Mrodordy Dinbych, islaw muriau’r castell a welwch o’r dref, a gorffennwch yn y Fflint, y cyntaf o gestyll Edward I yng Nghymru, sydd am ddim ac ar agor drwy’r flwyddyn. Gallwch weld tyrau Rhuddlan o’r bont ar yr A525 wrth basio."),
+    "clwyd": ("llanelwy treffynnon basingwerk c-flint-castle",
+              "From November to March, Rhuddlan Castle is closed and Denbigh Castle opens only from Friday to Sunday, and Denbigh Friary church is closed for now. On a weekday, this day visits Flint, the first of Edward I’s castles in Wales, free and open all year, the abbey of Basingwerk and St Winefride’s Well at Holywell, and the cathedral of St Asaph, the smallest in Britain. Rhuddlan’s towers can be seen from the bridge on the A525 as you pass.",
+              "O fis Tachwedd hyd fis Mawrth, mae Castell Rhuddlan ar gau a Chastell Dinbych ar agor o ddydd Gwener i ddydd Sul yn unig, ac mae eglwys Brodordy Dinbych ar gau am y tro. Ar ddiwrnod gwaith, mae’r diwrnod hwn yn ymweld â’r Fflint, y cyntaf o gestyll Edward I yng Nghymru, sydd am ddim ac ar agor drwy’r flwyddyn, abaty Dinas Basing a Ffynnon Gwenfrewi yn Nhreffynnon, ac eglwys gadeiriol Llanelwy, y lleiaf ym Mhrydain. Gallwch weld tyrau Rhuddlan o’r bont ar yr A525 wrth basio."),
+    "conwy": ("conwy deganwy garthcelyn c-capel-garmon-chambered-tomb",
+              "From November to March, the Great Orme Mines are closed except on a few weekends (in December 2026: the 4th to 6th, 11th to 13th and 18th to 20th, from 9:30 AM, last entry 3:30 PM), and Plas Mawr is closed until March. On those December weekends, go to the mines first, so you are in by 3:30. On any other winter day, this day keeps Conwy Castle, open all year, and adds the hill of Deganwy, the court of Maelgwn Gwynedd, Garth Celyn and the great stone tomb of Capel Garmon above Llanrwst.",
+              "O fis Tachwedd hyd fis Mawrth, mae Mwyngloddiau’r Gogarth ar gau ac eithrio ambell benwythnos (ym mis Rhagfyr 2026: y 4ydd i’r 6ed, yr 11eg i’r 13eg a’r 18fed i’r 20fed, o 9:30 y bore, mynediad olaf 3:30 y prynhawn), ac mae Plas Mawr ar gau hyd fis Mawrth. Ar y penwythnosau hynny ym mis Rhagfyr, ewch i’r mwyngloddiau yn gyntaf, er mwyn bod i mewn erbyn 3:30. Ar unrhyw ddiwrnod arall yn y gaeaf, mae’r diwrnod hwn yn cadw Castell Conwy, sydd ar agor drwy’r flwyddyn, ac yn ychwanegu bryn Degannwy, llys Maelgwn Gwynedd, Garth Celyn a beddrod mawr Capel Garmon uwchben Llanrwst.",
+              ("In Winter", "Yn y Gaeaf")),
+    "penfro": ("penfro c-lamphey-bishops-palace x-carew",
+               "Manorbier Castle closes for the winter on 1 November, and Carew Castle opens from 11 AM to 3 PM in winter. So in winter this day keeps Pembroke Castle and the bishops’ palace at Lamphey for the morning and gives the afternoon to Carew Castle, with the Carew Cross by the road at its entrance, while the castle is open. Lamphey, the country palace of the bishops of St Davids, is free and open all year from 10 AM to 4 PM. Manorbier’s walls can still be seen from the beach and the coast path below them.",
+               "Mae Castell Maenorbŷr yn cau am y gaeaf ar 1 Tachwedd, ac mae Castell Caeriw ar agor o 11 y bore hyd 3 y prynhawn yn y gaeaf. Felly yn y gaeaf mae’r diwrnod hwn yn cadw Castell Penfro a llys yr esgobion yn Llandyfái ar gyfer y bore ac yn rhoi’r prynhawn i Gastell Caeriw, gyda Chroes Caeriw wrth y ffordd ger ei fynedfa, tra bo’r castell ar agor. Mae Llandyfái, plas gwledig esgobion Tyddewi, am ddim ac ar agor drwy’r flwyddyn o 10 y bore hyd 4 y prynhawn. Gallwch weld muriau Maenorbŷr o hyd o’r traeth a llwybr yr arfordir islaw iddynt.",
+               ("In Winter", "Yn y Gaeaf")),
     "valleys": ("merthyr aberfan bigpit",
                 "From November to March, Blaenavon Ironworks opens only from Friday to Sunday. On a weekday, keep Merthyr Tydfil and Aberfan for the morning and give the afternoon to Big Pit, which is open all year: there is time for the underground tour, and the furnaces of the ironworks can be seen from the road beside them on the way.",
                 "O fis Tachwedd hyd fis Mawrth, mae Gwaith Haearn Blaenafon ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cadwch Ferthyr Tudful ac Aberfan ar gyfer y bore a rhowch y prynhawn i’r Pwll Mawr, sydd ar agor drwy’r flwyddyn: mae amser i’r daith dan ddaear, a gallwch weld ffwrneisi’r gwaith haearn o’r ffordd wrth eu hymyl wrth basio."),
@@ -187,8 +201,8 @@ AREAS = [
      "Dafydd ap Gruffudd’s Denbigh, the cathedral of St Asaph, Rhuddlan and the holy well of St Winefride.",
      "Dinbych Dafydd ap Gruffudd, eglwys gadeiriol Llanelwy, Rhuddlan a ffynnon sanctaidd Gwenfrewi.", "rhuddlan", "c-denbigh-castle llanelwy rhuddlan treffynnon basingwerk"),
     ("llangollen", "Llangollen and the Dee", "Llangollen a’r Ddyfrdwy", ("Llangollen", "Llangollen", 52.970, -3.170),
-     "Castell Dinas Brân, the Pillar of Eliseg, Valle Crucis, Glyndŵr’s Sycharth and Telford’s aqueduct.",
-     "Castell Dinas Brân, Piler Eliseg, Glyn y Groes, Sycharth Glyndŵr a thraphont ddŵr Telford.", "dinasbran", "dinasbran vallecrucis eliseg pontcysyllte chirk"),
+     "Castell Dinas Brân, the Pillar of Eliseg, Valle Crucis, Telford’s aqueduct and Chirk Castle, with Glyndŵr’s Sycharth as an extra detour.",
+     "Castell Dinas Brân, Piler Eliseg, Glyn y Groes, traphont ddŵr Telford a Chastell y Waun, gyda Sycharth Glyndŵr yn ddargyfeiriad ychwanegol.", "dinasbran", "dinasbran vallecrucis eliseg pontcysyllte chirk"),
     ("meirionnydd", "Meirionnydd", "Meirionnydd", ("Dolgellau", "Dolgellau", 52.743, -3.885),
      "Harlech and Castell y Bere, the abbey of Cymer, and the old farmhouses and tombs of Ardudwy.",
      "Harlech a Chastell y Bere, abaty Cymer, a hen ffermdai a beddrodau Ardudwy.", "ybere", "cymer ybere harlech c-dyffryn-ardudwy-chambered-tomb"),
@@ -357,7 +371,7 @@ def _mins_weight(pid, who, entry, kind):
         m, w = (120, 3) if who in ("nt", "amg") else (90, 3)
     elif entry == "church":
         m, w = 30, 1.5
-    elif entry in ("free", "partfree"):
+    elif entry in ("free", "partfree", "estate"):
         m, w = (45, 2) if big else (40, 1.5)
         if who in ("nt", "amg"):
             m, w = 120, 3
@@ -387,7 +401,8 @@ def stops():
         kind = _place_kind(p)
         m, w = _mins_weight(pid, who, v["entry"], kind)
         pic = card_pic(f"place-{pid}.html")
-        out.append(dict(id=pid, en=p["en"], cy=p["cy"], lat=p["lat"], lon=p["lon"], k=KIX[kind], m=m, w=w + .3, e=v["entry"],
+        la, lo = PARK_AT.get(pid, (p["lat"], p["lon"]))   # a hilltop you walk up to: drive to its car park
+        out.append(dict(id=pid, en=p["en"], cy=p["cy"], lat=la, lon=lo, k=KIX[kind], m=m, w=w + .3, e=v["entry"],
                         who=list(wn), url=v["url"], pc=v["pc"], href=f"place-{pid}.html", dEn=p["dEn"], dCy=p["dCy"],
                         pic=TH.thumb(pic[0]) if pic else "", ill=p["ill"], note=list(v["note"]) if v.get("note") else None))
     # the Cadw sites with no place page yet
@@ -466,6 +481,7 @@ def towns():
 # ---------- a day, laid out (the same rows as render() in src/static/visitplan.js) ----------
 ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
+         "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
          "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd")}
 
 
@@ -736,6 +752,16 @@ def pages():
                 return sum(max(0, r[3] - CLOSES[S[r[1]]["id"]]) for r in timeline(S, rt, start)[0] if r[0] == "stop" and S[r[1]]["id"] in CLOSES)
             if late(route) and late(route[::-1]) < late(route):
                 route = route[::-1]
+            if late(route) and len(route) <= 6:   # still late: the in-time order that keeps most of the planned start, then least driving
+                import itertools
+                def keep(rt):
+                    n = 0
+                    while n < len(rt) and rt[n] == route[n]:
+                        n += 1
+                    return n
+                best = min(itertools.permutations(route), key=lambda rt: (late(list(rt)), -keep(rt), timeline(S, list(rt), start)[1]))
+                if late(list(best)) < late(route):
+                    route = list(best)
             day, pts = day_html(S, route, start, (st[0], st[1]), 600, "day", T)
             ids = ",".join(S[j]["id"] for j in route)
             from_q = st[0].replace(" ", "+")
@@ -754,7 +780,8 @@ def pages():
         winter = ""
         if aid in WINTER:
             w_route, w_day, w_acts = one_day(WINTER[aid][0])
-            winter = section(f'<p class="lede">{bi(WINTER[aid][1], WINTER[aid][2])}</p>{w_day}{w_acts}', "On a Winter Weekday", "Ar Ddiwrnod Gwaith yn y Gaeaf")
+            w_head = WINTER[aid][3] if len(WINTER[aid]) > 3 else ("On a Winter Weekday", "Ar Ddiwrnod Gwaith yn y Gaeaf")
+            winter = section(f'<p class="lede">{bi(WINTER[aid][1], WINTER[aid][2])}</p>{w_day}{w_acts}', *w_head)
         w_in = set(w_route) if aid in WINTER else set()
         others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]

@@ -957,7 +957,6 @@ visit/llyn
 visit/maldwyn
 visit/meirionnydd
 visit/mon
-visit/penfro
 visit/stdavids
 visit/teifi
 visit/tywi

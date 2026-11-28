@@ -11,7 +11,7 @@ How things are done on History of Wales. Start with `CLAUDE.md`. This file has t
 One line per topic: **here** means a section of this file; anything else is an archive entry name (find its lines in `notes/skills-index.md`).
 
 - **Domain, DNS, email address:** DNS at Cloudflare, 123-reg is only the registrar (here, Publishing); "Custom domain", "Email address" (ImprovMX in, Brevo out, one SPF line).
-- **Publishing:** the PC publishes `main` every 2 h on the hour; publish at once with `schtasks /run`; IndexNow; stuck "git pull refused" (here, Publishing). Older: "Cloudflare Pages", "Publishing without GitHub Actions", "GitHub Pages via GitHub Actions", "Moving to a new repository".
+- **Publishing:** the PC publishes `main` every hour on the hour; publish at once with `schtasks /run`; IndexNow; stuck "git pull refused" (here, Publishing). Older: "Cloudflare Pages", "Publishing without GitHub Actions", "GitHub Pages via GitHub Actions", "Moving to a new repository".
 - **The Mini-PC:** PC copy and its 6 PM update (here); jobs pushed from the cloud with `tools/pc_jobs.json` (here); scheduled tasks need a PowerShell line from Ifan ("Scheduled tasks on the PC: Ifan runs one line"); Remote Control for git and long runs; reading blocked sites through its built-in browser ("Reading blocked sources through the PC's built-in browser").
 - **GitHub Actions and emails:** Actions off since 18 Nov; manual workflows only; `tools/tell_ifan.sh` for one issue on a real failure (here).
 - **Readers and Google:** GoatCounter and Search Console numbers through PC jobs, weekly Monday report ("Reader numbers and the weekly Monday search report"); "Google Search Console", "Showing up in Google and Bing", "Google titles and descriptions", "Google Search Console warnings", "Checking page-not-found errors".
@@ -36,7 +36,7 @@ One line per topic: **here** means a section of this file; anything else is an a
 
 ## Publishing (as of 18 November 2026)
 
-- **Ifan's Mini-PC publishes the live site** to Cloudflare Pages (project `historyofwales`) every 2 hours on the hour from midnight UK (00:00, 02:00, 04:00 …; was x:15 until 23 Nov 2026) when `main` changed, and always after midnight: scheduled task "History of Wales publish" (`_work\publish\publish.ps1` in the PC copy, log `publish.log` beside it). GitHub Actions is off and GitHub won't let Cloudflare connect (account flagged, 18 Nov 2026). **Merged work goes live within about 2 hours.** To publish at once: Remote Control on the PC, `schtasks /run /tn "History of Wales publish"`. 20,000 files per deploy (about 15,900 now). Archive: "Publishing without GitHub Actions", "Cloudflare Pages".
+- **Ifan's Mini-PC publishes the live site** to Cloudflare Pages (project `historyofwales`) every hour on the hour (00:00, 01:00, 02:00 …; every 2 hours until 28 Nov 2026, x:15 until 23 Nov) when `main` changed, and always after midnight: scheduled task "History of Wales publish" (`_work\publish\publish.ps1` in the PC copy, log `publish.log` and `status.json` beside it; did it go live? `tools/publish_watch.py`, "Knowing a publish went live"). GitHub Actions is off and GitHub won't let Cloudflare connect (account flagged, 18 Nov 2026). **Merged work goes live within about an hour.** To publish at once: Remote Control on the PC, `schtasks /run /tn "History of Wales publish"`. 20,000 files per deploy (about 15,900 now). Archive: "Publishing without GitHub Actions", "Cloudflare Pages".
 - **The weekly email is sent from the Mini-PC too** (20 Nov 2026): task "History of Wales weekly email", Mondays 07:00 UK, runs `_work\email\weekly-email.ps1` (pull, `CARDS=0` build, `tools/weekly_email.py` to Brevo list 3 from `hello@historyofwales.cymru`; log `email.log`). Key: Windows user env var `BREVO_API_KEY` (restricted key "Mini-PC weekly email": Email campaigns All, Contacts Read; expires 20 Nov 2027 or after 90 days unused). Sends only on a Monday, once (`last-sent.txt`). Test to one address: `powershell -File _work\email\weekly-email.ps1 -TestTo you@example.com`. PC must be on and logged in. Python code must avoid Linux-only `strftime` codes like `%-d`.
 - **IndexNow (Bing etc.) runs from the PC publish** (20 Nov 2026): after each upload `publish.ps1` runs `tools/indexnow.py <site> --state _work\publish\indexnow-sent.json`, which sends only pages whose fingerprint changed since the last good send (lists of up to 10,000; no state file = every page). Delete that file to resend everything. Result is in `publish.log` ("IndexNow: ..."). Key file `<key>.txt` at the site root (`INDEXNOW_KEY` in `src/seo.py`).
 - **Publish stuck on "git pull refused"** (23 Nov 2026): the build writes `src/quiz_weeks.json` and `src/added.json` on the PC, and when main changes the same file the pull stops and nothing goes live. `publish.ps1` and `weekly-email.ps1` now run `git checkout -- src/quiz_weeks.json src/added.json` before pulling (commit those files to main as usual). If the site looks stale, read `_work\publish\publish.log` first.
@@ -107,6 +107,29 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Knowing a publish went live (28 Nov 2026)
+- Each PC upload carries `/version.txt` (commit, time); `publish.ps1` writes `_work\publish\status.json` (result ok/nothing-new/failed/skipped, plain message, last good upload). Repo copy of the script: `tools/pc_publish.ps1` (copy changes to the PC with the folder tools).
+- A lock older than 50 minutes, or whose run has gone, is cleared by the next run (a stuck run is stopped). 28 Nov: a run killed at 7:13 PM blocked 8 and 10 PM.
+- `python3 tools/publish_watch.py` says if anything merged before the last xx:00 is not live, or nothing uploaded for 26 h. A scheduled task (trig_01By5ftLdTQxQhTPTBF79zi5, xx:50 UK, 7:50 AM to 11:50 PM) runs it in the "Alert me when a publish fails" thread, which tells Ifan once per problem, and again when fixed.
+
+### Changing how often the PC publishes (28 Nov 2026)
+- The timing lives only in the Windows Task Scheduler task "History of Wales publish" (Triggers, Edit, "Repeat task every"); `publish.ps1` has no hour rules, so nothing in the repo needs changing. Now every 1 hour from 00:00.
+- Ifan can change it himself in Task Scheduler; from the cloud it needs Remote Control (`schtasks /change /tn "History of Wales publish" /ri 60`). The PC jobs route can't run arbitrary commands.
+
+### Second audit of 28 Nov: year finder, hill walks, 3D in Browse (28 Nov 2026)
+- Family-history finder: slider in single years plus a number box; records covering the year first, near ones (±10) under their own label (`src/family.py` JS).
+- Hilltops you walk up: `PARK_AT` in `src/visitplan.py` sends the drive and Directions to the car park; the stop's note (src/visit.py) names the path and time.
+- A ready-made day still late after `CLOSES`: every order of its stops is tried; the in-time one keeping most of the planned start wins.
+- Ifan's 3D models go into the search index (`R3D.ready()` in `search_index()`), so Search and Browse Everything list them.
+- Family trees: never fade other names with opacity (fails 4.5:1); light the chosen line with gold borders and thicker joining lines.
+- A new cathedral page: text in `src/place_long_cathedral_<x>.py` (add to `CATHEDRALS` in place_long.py), map entry in places3.py, card in `GROUPS` (churches.py), `V(...)` in visit.py, picture in photos.py + pictures.py `PAGE`. Cadw's full listing report (cadwpublic-api …/FullReport?id=N) loads from the cloud; Coflein does not.
+
+### Audit of 28 Nov: lost scan lines, winter endings, map search (28 Nov 2026)
+- Lost lines in a Library text: diff its words against the scan's `_djvu.txt` (difflib on 5-letter word stems) and put back only the runs the scan has and the page lacks; fix glued words by hand (Richard of Cirencester got 884 words back).
+- A ready-made day's winter version can have its own heading: a 4th item in `WINTER` (src/visitplan.py). Check each stop's winter hours on the operator's own page; a stop that opens late (Carew, 11 AM) must not be first.
+- One-place entry wording: add a key to `ENTRY` in both src/visit.py and src/visitplan.py (e.g. "estate" for Chirk). A part's own note above its text: `PART_NOTES` in src/library.py.
+- castles.js serves both maps: the search box is a combobox, "no match" is a separate status line. Never reuse a name (`pick`) for a var and a function in one scope.
+
 ### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
 Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
 
@@ -164,3 +187,7 @@ For a place the site already covers (e.g. Llanwddyn), grep `src/` for its cite k
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Town pages: a twin-named town does not take the other town's people (28 Nov 2026)
+- `_names()` in `src/townpages.py` no longer uses an English name with a county in brackets ("Newport (Pembrokeshire)"): the bare "Newport" had pulled W. H. Davies, Michael Sheen and the Chartists onto Trefdraeth. Add any real extra names to `TL.ALSO`.
+- Samuel Lewis's 1849 Wales dictionary has no Monmouthshire: for Rhymney, Bedwellty, Tredegar and the rest use his Topographical Dictionary of England (1848) on British History Online (`topographical-dict/england/pp…`).
