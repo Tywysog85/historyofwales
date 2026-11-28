@@ -100,6 +100,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Menu and phone bar names (28 Nov 2026)
+The big Menu list names come from `NAV_TOP` in `build.py` (English, Cymraeg); the phone bottom bar uses `tab(...)` a little lower. Change both together (e.g. "The Twelve Ages" / "Y Deuddeg Oes"). Screenshot the open Menu by calling `document.getElementById("menu-btn").click()` in Playwright (a normal click follows the /en/browse link).
+
 Add new entries here (newest at the bottom, at most 6 lines each).
 
 ### Archiving finished notes (27 Nov 2026)
