@@ -23,6 +23,13 @@ One line per topic: **here** means a section of this file; anything else is an a
 - **3D:** princes' courts in three.js and Blender, 360° pictures, stop pictures with `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's own models with `tools/add_recon.py` ("Ifan's 3D reconstructions"); the home dragon and mountains (archive, "The opening screen").
 - **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week and only on pages of 10 minutes or more; Azure costs (here, "Paid services").
 - **Paid services and money:** never use a paid service (Azure Speech, anything billed) before Ifan has agreed a clear cost (here, "Paid services: cost first").
+- **House-rule build checks:** miles never km (`src/miles_rule.py`), phone rows wrap (`src/phone_rows.py`), Title Case headings (`src/titlecase.py`), Cymraeg/the Cymry wording (`src/cymraeg_rule.py`), card borders (`src/card_borders.py`), five-minute floor (`src/short_reads.py`), small outside-check rules (`src/site_checks.py`), broken links and findable pages (`src/routes.py`); browser test with `tools/key_pages_test.js` before every merge.
+- **Old scans and OCR slips:** mend only certain scan slips, read one by one, old spelling kept (here, "English from an hOCR scan"); Cysill for modern Welsh ("Cysill check"), LanguageTool for English.
+- **Pictures on the PC:** the picture fetcher runs every 20 min and fills pictures the cloud can't reach (here, "Jobs on the Mini-PC"; archive "More picture sources when Commons has nothing").
+- **Search Console API:** a service account whose key stays on the Mini-PC; the PC job "search" fetches the numbers into `notes/searchconsole-latest.json` (`notes/searchconsole.md`).
+- **Maps:** pin maps and kingdom maps (`pin_map` in `build.py`), Cadw data drawn on old OS maps ("Ley lines"), the place-name decoder in `src/placenames.py`.
+- **Search, Browse everything, the Menu and links in long reads:** here, "Newcomer navigation" (search.js filters and Start here, `src/browse.py`, `NAV_BIG`, `src/mentions.py`).
+- **Notes and memory:** `CLAUDE.md` under 150 lines, memory 60–80 lines, the daily 6 PM tidy moves old entries word for word to the archive ("Archiving finished notes" in the archive; here, "Tidying the notes and the PC folder"); usage rules in `CLAUDE.md`, "Saving usage".
 - **Working with Ifan:** plain words, click-by-click steps, at most 3 helpers, one branch and PR per job, go live at once ("How Ifan works…", `CLAUDE.md`).
 
 ---
@@ -105,6 +112,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
 - Topic guides: `<!--full-lists-->` in the page tells `page()` where the Full Lists box goes. Long reads' Read Next row: `story_next_row()` (why-labels, a person, the topic guide); "next" button follows the subject.
 - Browse everything names same-title pages by kind (`_tell_apart` in `src/browse.py`); bare book parts get the book's name (`standalone()` in `src/library.py`).
+- Long reads link the first mention of each person, place and town with a page, EN and CY, and end with a "People and Places in This Story" panel (`src/mentions.py`; `SKIP_ONE_WORD` keeps out words like Valley, Nelson). Orphan audit 28 Nov: every content page already linked from another page's text.
 - Search (`src/static/search.js`): kind filters are `FILT` (All first); `starters()` pins a "Start here" long read, topic guide and age for broad words, never when the top hit is a named person or place.
 - A What's new line naming several pages needs its `GROUPS` entry in `src/whatsnew.py` (home shows "See all N pages").
 
@@ -112,23 +120,6 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 The big Menu list names come from `NAV_TOP` in `build.py` (English, Cymraeg); the phone bottom bar uses `tab(...)` a little lower. Change both together (e.g. "The Twelve Ages" / "Y Deuddeg Oes"). Screenshot the open Menu by calling `document.getElementById("menu-btn").click()` in Playwright (a normal click follows the /en/browse link).
 
 Add new entries here (newest at the bottom, at most 6 lines each).
-
-### Archiving finished notes (27 Nov 2026)
-A brief, plan or to-do list whose work is done (or copied into `notes/master-list.md`) moves with `git mv` to `notes/archive/` in the repo, or to `archive/` in the project shared folder; never delete it. `CLAUDE.md` says not to read either unless a job needs it. Keep live: EDITORIAL, STYLE, SOURCES, SKILLS, README, TODO, master-list, skills-index, and the daily-batch lists until those batches end. The 6 PM tidy does this daily for files changed since its last run.
-
-### Dates on the PC, and the site checks file (27 Nov 2026)
-- Windows Python has no time zone data: never call `ZoneInfo("Europe/London")` directly. Use `daily.wales_today()` (src/daily.py has its own UK summer-time rule). It stopped every publish on 27 Nov until fixed.
-- If fixes "aren't live", read the PC's `_work\publish\publish.log` first: a failed build means nothing uploads.
-- `src/site_checks.py`: build stops on a changed past daily puzzle, Welsh share links to English pages, `behavior: "smooth"` without the reduced-motion check, swallowed share/copy failures, sw.js copies without `waitUntil`; prints recordings whose sections differ from the page.
-- Weekly quiz keeps an unfinished go in `hc-weekly.cur` (resume offer); picture questions get a text clue (`alt`) made in build.py `_pic_clue`.
-
-### Listen audio recorded on the PC (27 Nov 2026)
-- PC jobs `listencheck` (free: voice key, ffmpeg, Cloudflare sign-in, next run's cost) and `listen` (records 8 at once within `max_pounds`, copies to `_work\audio`, uploads to Pages `historyofwales-audio`, then commits `src/listen.json`). Ask with `tools/pc_jobs.json` as usual.
-- Weekly from 30 Nov (Ifan): only pages with `min_words` 2,200+ and a `!! ` picture line (`ready()` in make_listen.py), up to `max_pounds` 20; long reads always first.
-- `listen` refuses while `wait_for_5min` is true in `tools/listen_request.json`: set it false only when Ifan says start. Key: Windows user env `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`. Script copy before the change: `_work\jobs\pc-fetch-before-27nov.ps1`.
-
-### Counting what a topic already has (27 Nov 2026)
-Before a "put every X on the site" job, count cheaply: grep `src/` for the names (`grep -rhoiE "name1|name2" src --include=*.py | sort | uniq -c`), then list the real page ids with `python3 -c "import data; ..."` from `src/` and grep the town ids (`town-<name>`). Mentions are not pages: only ids count. Write the to-add list as a `notes/<topic>-todo.md` with tick boxes and point to it from `notes/master-list.md`.
 
 ### English medieval records from the cloud (28 Nov 2026, Gwenllian)
 British History Online answers plain `curl` from the cloud (Wikipedia does not). The Victoria County History volumes there (e.g. `british-history.ac.uk/vch/lincs/vol2/pp179-187`, the priory of Sempringham) give exact records of Welsh royal prisoners in English houses, with footnotes to the Patent Rolls: strip the tags with a short Python one-liner and grep for the name (English clerks' spellings, e.g. "Wencilian", "Gladys, daughter of David"). When a person page has both a `LONG` text and a `GROW` text, fold GROW into LONG and leave `GROW[id] = dict(en=[], cy=[])`, so the page reads as one story.

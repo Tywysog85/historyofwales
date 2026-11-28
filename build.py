@@ -7001,6 +7001,9 @@ def main():
     pages = {name: BP.relink(name, text) for name, text in pages.items()}  # links to a battle's card on the list open its own page
     PX.PAGE.setdefault("browse.html", PX.for_page("reference.html") or "g:trea-red-book")
     pages["browse.html"] = BZ.page(search_index(), pages)  # Browse everything, A to Z (src/browse.py)
+    import mentions as MEN   # people and places named in a long read link to their pages (outside navigation review, Ifan 28 Nov 2026)
+    MEN.setup(search_index(), pages)
+    pages = {name: MEN.add(name, text, bi) for name, text in pages.items()}
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
     # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)
