@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Llyn Brianne, the tallest dam in Britain", "Llyn Brianne, yr argae talaf ym Mhrydain",
+     "The first of the dams and reservoirs of Wales: the lake at the head of the Tywi, built 1968 to 1972 to send water down the river to Swansea, with Soar-y-Mynydd chapel at its head, Twm Siôn Cati’s cave below it, the red kites of Dinas and forty years of study of its streams.",
+     "Y cyntaf o argaeau a chronfeydd dŵr Cymru: y llyn ym mlaenau’r Tywi, a godwyd rhwng 1968 a 1972 i anfon dŵr i lawr yr afon i Abertawe, gyda chapel Soar-y-Mynydd yn ei ben, ogof Twm Siôn Cati islaw iddo, barcutiaid Dinas a deugain mlynedd o astudio ei nentydd.",
+     "place-brianne.html"),
     ("2026-11-28", "Degannwy, Morgan Hen and Tal Moelfre grown to ten minutes", "Degannwy, Morgan Hen a Thal Moelfre wedi tyfu i ddeg munud",
      "Eight pages people read today, now full ten-minute reads in English and Cymraeg: the rock of Degannwy and its fall in AD 822, Morgan Hen of Morgannwg, the White Book of Rhydderch, Gwalchmai’s poem on Tal Moelfre, the taking of Builth in 1260, the Welsh at Gaza and Jerusalem in 1917, and War and Defence.",
      "Wyth tudalen a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: craig Degannwy a’i chwymp yn 822 OC, Morgan Hen o Forgannwg, Llyfr Gwyn Rhydderch, cerdd Gwalchmai am Dal Moelfre, cipio Llanfair-ym-Muallt yn 1260, y Cymry yn Gaza a Jerwsalem yn 1917, a Rhyfel ac Amddiffyn.",

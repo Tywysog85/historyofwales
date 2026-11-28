@@ -150,3 +150,6 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### A new dam or reservoir page (28 Nov 2026)
+Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.

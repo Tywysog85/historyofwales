@@ -1843,6 +1843,14 @@ PEOPLE["vyrnwy"] = []
 PEOPLE["elan"] = ["james-mansergh"]
 PEOPLE["cofiwch-dryweryn"] = ["meic-stephens"]
 PEOPLE["celyn"] = PEOPLE.get("celyn", []) + ["meic-stephens"]
+# The dams and reservoirs of Wales (src/dams.py, Ifan 27 Nov 2026): Llyn Brianne first
+import dams as _DAMS
+NEW += [P(*_p) for _p in _DAMS.PLACES]
+for _k, _v in _DAMS.LINKS.items():
+    LINKS[_k] = _v
+for _k, _v in _DAMS.PEOPLE.items():
+    PEOPLE[_k] = _v
+LINKS["elan"] = LINKS["elan"] + [("place-brianne.html", "Llyn Brianne, the tallest dam in Britain", "Llyn Brianne, yr argae talaf ym Mhrydain")]
 # Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
 import wool as _WOOLPL
 NEW += [P(*_p) for _p in _WOOLPL.PLACES]

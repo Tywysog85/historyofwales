@@ -13,7 +13,7 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 ## To add: 34 pages (tick `- [x]` with the address when live)
 
 ### Tier 1: the big and the historic (first)
-- [ ] Llyn Brianne (1972; the tallest dam in Britain, about 90 m; feeds the Tywi for Swansea and Llanelli)
+- [x] Llyn Brianne, live 28 Nov: /en/places/brianne (1972; the tallest dam in Britain, about 90 m; feeds the Tywi for Swansea and Llanelli)
 - [ ] Claerwen (1952; opened by Queen Elizabeth II, one of her first duties as Queen)
 - [ ] Llyn Clywedog (1967; tall concrete buttress dam; the 1966 bomb on the works)
 - [ ] Llyn Brenig (1976; the Bronze Age cairns dug before the flooding)
