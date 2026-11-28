@@ -66,7 +66,7 @@ VISIT = {
     "ewloe": V("cadw", CADW + "castell-ewloe", "CH5 3BZ", "free"),
     "deganwy": V("town", "", "", "open", note=("Footpaths climb to the two summits from the town.", "Mae llwybrau’n dringo i’r ddau gopa o’r dref.")),
     "dinasbran": V(("Denbighshire County Council, with Cadw", "Cyngor Sir Ddinbych, gyda Cadw"), "", "", "open",
-                   note=("A steep, exposed climb from Llangollen: wear good shoes.", "Dringfa serth ac agored o Langollen: gwisgwch esgidiau da.")),
+                   note=("Park at East Street car park in Llangollen (long stay), walk over the Dee bridge and up Wharf Hill to the canal, and take the signed footpath up from the canal bridge: about 45 minutes of steep, exposed climbing, so allow about two hours there and back with time at the top. Wear good shoes.", "Parciwch ym maes parcio Stryd y Dwyrain yn Llangollen (arhosiad hir), cerddwch dros bont Dyfrdwy ac i fyny Wharf Hill at y gamlas, a chymerwch y llwybr ag arwyddion o bont y gamlas: tua 45 munud o ddringo serth ac agored, felly caniatewch tua dwy awr yno ac yn ôl gydag amser ar y copa. Gwisgwch esgidiau da.")),
     "cwmhir": V(("Abbey Cwmhir Hall and the village", "Neuadd Abaty Cwm-hir a’r pentref"), "", "", "open"),
     "powis": V("nt", NT + "powis-castle-and-garden", "SY21 8RF", "ticket"),
     "kidwelly": V("cadw", CADW + "kidwelly-castle", "SA17 5BQ", "ticket"),

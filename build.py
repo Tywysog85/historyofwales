@@ -3947,7 +3947,7 @@ def journey_page():
         dict(k="place", en="Places", cy="Lleoedd", items=[[p["id"], p["en"], p["cy"], f'place-{p["id"]}.html'] for p in D.PLACES]),
     ]
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "Your journey", "Eich taith", "Your journey through Welsh history", "Eich taith drwy hanes Cymru",
-                 "Every page you read is ticked off here, every person, place and legend is a card to collect in sets, and games earn badges. Nothing leaves your device.", "Mae pob tudalen a ddarllenwch yn cael ei thicio yma, mae pob person, lle a chwedl yn gerdyn i’w gasglu mewn setiau, ac mae gemau’n ennill bathodynnau. Nid oes dim yn gadael eich dyfais.", art="sword")
+                 "Every page you read is ticked off here, selected people, places and legends are cards to collect in sets, and games earn badges. Nothing leaves your device.", "Mae pob tudalen a ddarllenwch yn cael ei thicio yma, mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Nid oes dim yn gadael eich dyfais.", art="sword")
             + f'<section><div class="wrap"><div id="journey-root"><noscript>Your journey needs JavaScript.</noscript></div></div></section>' + cards_section())
     extra = f'<script>var JOURNEY={json.dumps(groups, ensure_ascii=False, separators=(",", ":"))};</script>\n'
     return page("journey.html", "Your journey · History of Wales", "Track what you have read and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
@@ -4025,8 +4025,8 @@ def set_block(key):
 def cards_section():
     return (f'<section class="tight" id="cards"><div class="wrap"><h2 class="j-h">{bi("Your cards", "Eich cardiau")}</h2>'
             f'<p class="cset-lead" id="cards-sum" data-total="{CARD_TOTAL}" data-sets="{len(SETS.SETS)}">'
-            + bi(f"Every person, place and legend you read is a card. There are {CARD_TOTAL} cards in {len(SETS.SETS)} sets.",
-                 f"Mae pob person, lle a chwedl a ddarllenwch yn gerdyn. Mae {CARD_TOTAL} o gardiau mewn {len(SETS.SETS)} set.")
+            + bi(f"Collect {CARD_TOTAL} selected people, places and legends across {len(SETS.SETS)} sets. A page that counts says so at its foot, under “Collect the set”.",
+                 f"Casglwch {CARD_TOTAL} o bobl, lleoedd a chwedlau dethol mewn {len(SETS.SETS)} set. Mae tudalen sy’n cyfrif yn dweud hynny ar ei gwaelod, dan “Casglwch y set”.")
             + '</p>' + "".join(set_html(st) for st in SETS.SETS) + '</div></section>')
 
 
@@ -4881,8 +4881,9 @@ FT_CSS = """
 .ft-note { margin: .35rem 0 0; font-size: .9rem; line-height: 1.55; color: #c9ccd4 }
 .ft-links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin-top: .4rem; font-size: .85rem }
 .ft-links a { font-weight: 600 }
-.ft-tree.tracing .ft-card:not(.lit) { opacity: .4 }
-.ft-card.lit { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 6px 26px rgba(232,198,90,.18) }
+.ft-tree.tracing .ft-card:not(.lit) { background: transparent; border-color: var(--line) }  /* the other names stay readable (4.5:1): no fading, only a plainer card (audit, 28 Nov 2026) */
+.ft-card.lit { border-color: var(--gold); border-width: 2px; box-shadow: 0 0 0 2px var(--gold), 0 6px 26px rgba(232,198,90,.22) }
+.ft-tree.tracing .ft-kids > li:has(> .ft-card.lit)::before, .ft-tree.tracing .ft-kids > li:has(> .ft-card.lit)::after { border-color: var(--gold); border-width: 3px }
 .ft-card.me { box-shadow: 0 0 0 2px var(--gold), 0 8px 34px rgba(232,198,90,.3) }
 .ft-card:target { animation: ftpulse 2.2s var(--ease) 1 }
 @keyframes ftpulse { 0%, 60% { box-shadow: 0 0 0 3px var(--gold) } 100% { box-shadow: none } }
@@ -6189,6 +6190,8 @@ def search_index():
     items += [dict(k="page", t=s[3], c=s[1], u=f"symbols.html#{s[0]}", y=["Symbol", "Symbol"], b=[s[4], s[5]], e="modern") for s in F.SYMBOLS]
     items += [dict(k="page", t=g[2], c=g[3], u=g[0], y=["Game", "Gêm"], b=[g[4], g[5]], e=g[8]) for g in GAMES]
     items += [dict(k="page", t=g[2], c=g[3], u=g[0], y=["3D tour", "Taith 3D"], b=[g[4], g[5]], e=g[8]) for g in TOURS]
+    # Ifan's own 3D reconstructions (src/recon3d.py), so every one is in Search and Browse Everything (audit, 28 Nov 2026, item 7)
+    items += [dict(k="page", t=r["title"][0], c=r["title"][1], u=f"court-{r['id']}.html", y=["In 3D", "Mewn 3D"], b=list(r["card"]), e=r["era"]) for r in R3D.ready()]
     items.append(dict(k="page", t="Kings and princes of Wales", c="Brenhinoedd a thywysogion Cymru", u="kings.html", y=["Kings", "Brenhinoedd"], b=["Every king and prince of Wales, and Gruffudd ap Llywelyn, king of all Wales", "Pob brenin a thywysog yng Nghymru, a Gruffudd ap Llywelyn, brenin Cymru gyfan"], e="kings"))
     items += [dict(k="page", t=realm_title(r)[0], c=realm_title(r)[1], u=f"kings-{r['id']}.html", y=[r["span"], cy_dates(r["span"])], b=[r["subEn"] + " " + ", ".join(x["name"] for x in r["rulers"] if x["k"] == "r"), r["subCy"]], e=r["era"]) for r in RY.REALMS]
     items.append(dict(k="page", t="Who ruled Wales when?", c="Pwy oedd yn rheoli Cymru, a phryd?", u="kings-chart.html", y=["Chart", "Siart"], b=["Every Welsh kingdom and its rulers side by side, century by century", "Pob teyrnas yng Nghymru a’i rheolwyr ochr yn ochr, ganrif wrth ganrif"], e="kings"))

@@ -212,7 +212,7 @@ CITES = dict([
     _src("wl-hwb-chartism", "Hwb", "Hwb", "Chartism: the Newport Rising", "Hwb, Welsh Government", "Hwb, Llywodraeth Cymru",
          "When Parliament rejected the Chartist petition there was rioting across Britain; at Llanidloes the local Chartists took control of the town for about a week.",
          "Pan wrthododd y Senedd ddeiseb y Siartwyr bu terfysg ar draws Prydain; yn Llanidloes cymerodd y Siartwyr lleol reolaeth ar y dref am ryw wythnos.",
-         url="https://resources.hwb.gov.wales/VTC/chartism/eng/NewportRising/default.htm"),
+         url="https://web.archive.org/web/20251207001047/https://resources.hwb.gov.wales/VTC/chartism/eng/NewportRising/default.htm"),
     _src("wl-drapers", "Shrewsbury Drapers", "Drapers yr Amwythig", "Our History", "The Shrewsbury Drapers Company", "Cwmni Drapers yr Amwythig",
          "The staple, the official trading centre for woollen cloth, was at Oswestry, sixteen miles north-west of Shrewsbury, until it was moved to Shrewsbury in 1620; the Drapers bought cloth at the weekly market in Oswestry and, back in Shrewsbury, put it out to shearmen to be finished.",
          "Roedd y stapl, man masnachu swyddogol brethyn gwlân, yng Nghroesoswallt, un filltir ar bymtheg i’r gogledd-orllewin o’r Amwythig, nes ei symud i’r Amwythig yn 1620; prynai’r Drapers frethyn ym marchnad wythnosol Croesoswallt ac, yn ôl yn yr Amwythig, ei roi i gneifwyr i’w orffen.",

@@ -84,8 +84,8 @@
     });
     if (changed) save(j);
     var sum = $("#cards-sum");
-    if (sum) sum.innerHTML = T("Every person, place and legend you read is a card. You have <b>" + nGot + "</b> of " + sum.dataset.total + " cards, and <b>" + nSets + "</b> of " + sum.dataset.sets + " sets are complete.",
-      "Mae pob person, lle a chwedl a ddarllenwch yn gerdyn. Mae gennych <b>" + nGot + "</b> o " + sum.dataset.total + " o gardiau, ac mae <b>" + nSets + "</b> o " + sum.dataset.sets + " set yn gyflawn.");
+    if (sum) sum.innerHTML = T("Collect " + sum.dataset.total + " selected people, places and legends across " + sum.dataset.sets + " sets: a page that counts says so at its foot. You have <b>" + nGot + "</b> of " + sum.dataset.total + " cards, and <b>" + nSets + "</b> of " + sum.dataset.sets + " sets are complete.",
+      "Casglwch " + sum.dataset.total + " o bobl, lleoedd a chwedlau dethol mewn " + sum.dataset.sets + " set: mae tudalen sy’n cyfrif yn dweud hynny ar ei gwaelod. Mae gennych <b>" + nGot + "</b> o " + sum.dataset.total + " o gardiau, ac mae <b>" + nSets + "</b> o " + sum.dataset.sets + " set yn gyflawn.");
   }
   function check(j, quiet) {
     var fresh = [];

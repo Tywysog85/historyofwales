@@ -107,6 +107,13 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Second audit of 28 Nov: year finder, hill walks, 3D in Browse (28 Nov 2026)
+- Family-history finder: slider in single years plus a number box; records covering the year first, near ones (±10) under their own label (`src/family.py` JS).
+- Hilltops you walk up: `PARK_AT` in `src/visitplan.py` sends the drive and Directions to the car park; the stop's note (src/visit.py) names the path and time.
+- A ready-made day still late after `CLOSES`: every order of its stops is tried; the in-time one keeping most of the planned start wins.
+- Ifan's 3D models go into the search index (`R3D.ready()` in `search_index()`), so Search and Browse Everything list them.
+- Family trees: never fade other names with opacity (fails 4.5:1); light the chosen line with gold borders and thicker joining lines.
+
 ### Audit of 28 Nov: lost scan lines, winter endings, map search (28 Nov 2026)
 - Lost lines in a Library text: diff its words against the scan's `_djvu.txt` (difflib on 5-letter word stems) and put back only the runs the scan has and the page lacks; fix glued words by hand (Richard of Cirencester got 884 words back).
 - A ready-made day's winter version can have its own heading: a 4th item in `WINTER` (src/visitplan.py). Check each stop's winter hours on the operator's own page; a stop that opens late (Carew, 11 AM) must not be first.

@@ -213,7 +213,7 @@ CITES["bk3-taylor-salesbury"] = dict(
     by=("Taylor Editions, Taylor Institution, University of Oxford", "Taylor Editions, Sefydliad Taylor, Prifysgol Rhydychen"),
     note=("The apogee of William Salesbury’s career was undoubtedly the translation of the New Testament into Welsh for the first time (Y Testament Newydd, 1567), but he never ceased to display an avid love for language and languages, part of his determination to bring cultural prosperity to Wales in a new Europe.",
           "Uchafbwynt gyrfa William Salesbury yn ddiau oedd cyfieithu’r Testament Newydd i’r Gymraeg am y tro cyntaf (Y Testament Newydd, 1567), ond ni pheidiodd â dangos cariad angerddol at iaith ac ieithoedd, yn rhan o’i benderfyniad i ddwyn ffyniant diwylliannol i Gymru mewn Ewrop newydd."),
-    url="https://editions.mml.ox.ac.uk/editions/dictengwel/", lang="en")
+    url="https://ora.ox.ac.uk/objects/uuid:189be6e9-f62e-4727-bcc2-d3252a34928e", lang="en")
 CITES["bk3-pughe-1861"] = dict(
     short=("Wellcome Collection", "Wellcome Collection"),
     t="The physicians of Myddvai: Meddygon Myddvai (1861), catalogue record",
