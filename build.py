@@ -634,6 +634,8 @@ def news_group(link):
         t = _NEWS_TITLES.get(nm)
         if not t:
             raise SystemExit(f"src/whatsnew.py GROUPS: no page title found for {nm}")
+        if nm.startswith("library-"):   # a Library part's search title carries its other-language name: "Bede on the Britons (Beda ...)"
+            t = tuple(re.sub(r"\s*\([^()]*\)$", "", x) for x in t)
         return f'<li><a href="{nm}">{bi(*t)}</a></li>'
     k = len(names)
     return (f'<details class="n-group"><summary>{bi(f"The {k} pages in this update", f"Y {k} tudalen yn y diweddariad hwn")}</summary>'
@@ -1888,7 +1890,7 @@ def place_page(pl):
     related = [ev for ev in D.EVENTS if ev[10] == pid]
     # and the events that name the place, though they are pinned elsewhere (Ifan, 17 Nov 2026: join places up)
     pnames = [n for n in {pl["en"], pl["cy"]} if len(n) > 4]
-    related += [ev for ev in D.EVENTS if ev[10] != pid and pnames and TOWNP._named(ev[5] + " " + ev[7], pnames)]
+    related += [ev for ev in D.EVENTS if ev[10] != pid and pnames and TOWNP._named(ev[5] + ". " + ev[7], pnames)]
     related = sorted(related, key=lambda ev: D.EVENTS.index(ev))[:14]
     near = sorted([x for x in D.PLACES if x["id"] != pid], key=lambda x: (x["lat"] - pl["lat"]) ** 2 + ((x["lon"] - pl["lon"]) * 0.61) ** 2)[:3]
     osm = f'https://www.openstreetmap.org/?mlat={pl["lat"]}&mlon={pl["lon"]}#map=14/{pl["lat"]}/{pl["lon"]}'
