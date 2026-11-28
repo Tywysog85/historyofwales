@@ -490,7 +490,7 @@ PRINT_CSS = """
 # The top bar (Ifan, 23 Nov 2026): Ages, Timeline, Library, Literature, Long reads, People, Places and Kingdoms, Scheduled
 # Monuments Map (renamed from Map and Places, Ifan 23 Nov 2026), Legends, left to right,
 # the same order in both languages. Play and Learn Welsh stay in the Menu.
-NAV_TOP = [("index.html#chapters", "Ages", "Oesoedd"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
+NAV_TOP = [("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
            ("literature.html", "Literature", "Llenyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("people.html", "People", "Pobl"),
            ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"), ("legends.html", "Legends", "Chwedlau")]
 NAV_TOP_CY = [h for h, a, b in NAV_TOP]  # same order as English (Ifan, 23 Nov 2026)
@@ -724,7 +724,7 @@ def nav(active="", skip="#main", home=False):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
-              + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
+              + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
               f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
