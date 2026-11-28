@@ -159,3 +159,7 @@ The djvu text mixes footnotes into the page; the archive.org `<id>_hocr.html` gi
 ### Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders)
 Each helper writes its own `src/defenders_<x>.py` (STORIES, CITES and a `WIRE` entry per page: cy_slug, picture, related, subjects, dwb, refs, author card) in its own git worktree; `src/defenders.py` gathers them, and routes, pictures, related, refs, authors and build.py's Bookshelf read `defenders.WIRE` in a few lines each, so no shared file is edited by two helpers. A refs author name must contain the author card's `match` text, or the build warns "no books on the shelf".
 
+
+### Topic guides to ten minutes (28 Nov 2026)
+- Topic guides (/en/topics/<id>) are not a `five.py` kind. Add `src/ref_topics_ten<date>.py` with `MORE_TEN["<id>"] = dict(en, cy)`; `src/ref_topics.py` loads every such file after `MORE_GSD`. New sources go in the CITES of a `five_ten*` file.
+- Old-text companion intros: a new `src/textintro_ten<date>.py` (INTRO[id], at=N). Fix a clashing generic note with a per-id replace in `src/welshtexts.py` (as for Gwalchmai, Evan Evans 1764).
