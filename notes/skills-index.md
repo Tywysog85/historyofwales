@@ -433,3 +433,14 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Dates on the PC, and the site checks file (27 Nov 2026): lines 2370–2374
 - Listen audio recorded on the PC (27 Nov 2026): lines 2376–2379
 - Counting what a topic already has (27 Nov 2026): lines 2381–2382
+
+**Moved from New skills (28 November 2026, evening tidy)**
+
+- A new dam or reservoir page (28 Nov 2026): lines 2385–2386
+- Home dragon start position (28 Nov 2026): lines 2388–2390
+- Cathedral and abbey pages (28 Nov 2026): lines 2392–2396
+- Newcomer navigation (28 Nov 2026): lines 2398–2405
+- Menu and phone bar names (28 Nov 2026): lines 2407–2410
+- English medieval records from the cloud (28 Nov 2026, Gwenllian): lines 2412–2413
+- English from an hOCR scan: footnotes out by type size (28 Nov 2026, Giles's Bede and Richard): lines 2415–2416
+- Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders): lines 2418–2419

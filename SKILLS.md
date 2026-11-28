@@ -24,11 +24,11 @@ One line per topic: **here** means a section of this file; anything else is an a
 - **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week and only on pages of 10 minutes or more; Azure costs (here, "Paid services").
 - **Paid services and money:** never use a paid service (Azure Speech, anything billed) before Ifan has agreed a clear cost (here, "Paid services: cost first").
 - **House-rule build checks:** miles never km (`src/miles_rule.py`), phone rows wrap (`src/phone_rows.py`), Title Case headings (`src/titlecase.py`), Cymraeg/the Cymry wording (`src/cymraeg_rule.py`), card borders (`src/card_borders.py`), five-minute floor (`src/short_reads.py`), small outside-check rules (`src/site_checks.py`), broken links and findable pages (`src/routes.py`); browser test with `tools/key_pages_test.js` before every merge.
-- **Old scans and OCR slips:** mend only certain scan slips, read one by one, old spelling kept (here, "English from an hOCR scan"); Cysill for modern Welsh ("Cysill check"), LanguageTool for English.
+- **Old scans and OCR slips:** mend only certain scan slips, read one by one, old spelling kept ("English from an hOCR scan"); Cysill for modern Welsh ("Cysill check"), LanguageTool for English.
 - **Pictures on the PC:** the picture fetcher runs every 20 min and fills pictures the cloud can't reach (here, "Jobs on the Mini-PC"; archive "More picture sources when Commons has nothing").
 - **Search Console API:** a service account whose key stays on the Mini-PC; the PC job "search" fetches the numbers into `notes/searchconsole-latest.json` (`notes/searchconsole.md`).
 - **Maps:** pin maps and kingdom maps (`pin_map` in `build.py`), Cadw data drawn on old OS maps ("Ley lines"), the place-name decoder in `src/placenames.py`.
-- **Search, Browse everything, the Menu and links in long reads:** here, "Newcomer navigation" (search.js filters and Start here, `src/browse.py`, `NAV_BIG`, `src/mentions.py`).
+- **Search, Browse everything, the Menu and links in long reads:** "Newcomer navigation" (search.js filters and Start here, `src/browse.py`, `NAV_BIG`, `src/mentions.py`).
 - **Notes and memory:** `CLAUDE.md` under 150 lines, memory 60–80 lines, the daily 6 PM tidy moves old entries word for word to the archive ("Archiving finished notes" in the archive; here, "Tidying the notes and the PC folder"); usage rules in `CLAUDE.md`, "Saving usage".
 - **Working with Ifan:** plain words, click-by-click steps, at most 3 helpers, one branch and PR per job, go live at once ("How Ifan works…", `CLAUDE.md`).
 
@@ -107,40 +107,15 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
-### Home dragon start position (28 Nov 2026)
-- The hero dragon's flight is `drawDragon()` in `src/app.js`: start `sx`, end `ex` (26 s loop). On wide screens `sx` is set from `M.subR` (where the intro words really end, measured with a Range) so the tail starts just after "Cymry"; phones use `W * 0.64`.
-- To check a frame: build, serve `_site`, wait for `HCD3.ready` in Playwright (with `--use-gl=swiftshader`), screenshot ~1.5 s later at 1920, 1440, 1280 and 390 wide.
+### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
+Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
 
-### Cathedral and abbey pages (28 Nov 2026)
-- One file per place: `src/place_long_cathedral_<placeid>.py` (LONG + CITES, place_long format), named in `CATHEDRALS` in `src/place_long.py`.
-- An older place page is rebuilt there: delete its LONG in `place_long_<age>.py` and GROW in `place_grow_<age>.py`; rename the place in `src/data.py` if needed.
-- Cadw full listing reports (`cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`) and British History Online (Lewis 1833) download fine from the cloud; Coflein gives 403.
-- List and progress: `notes/cathedrals-abbeys-todo.md`.
-
-### Newcomer navigation (28 Nov 2026)
-- Menu's big list is `NAV_BIG` in `build.py` (name + one-line "what's there", EN/CY); Start Here group is first in `NAV_GROUPS`.
-- One "Browse by Topic" page: `topics_page()` in `src/refpages.py` (guides + subject pages); `/en/explore-topics` forwards there (`src/static/_redirects`).
-- Topic guides: `<!--full-lists-->` in the page tells `page()` where the Full Lists box goes. Long reads' Read Next row: `story_next_row()` (why-labels, a person, the topic guide); "next" button follows the subject.
-- Browse everything names same-title pages by kind (`_tell_apart` in `src/browse.py`); bare book parts get the book's name (`standalone()` in `src/library.py`).
-- Long reads link the first mention of each person, place and town with a page, EN and CY, and end with a "People and Places in This Story" panel (`src/mentions.py`; `SKIP_ONE_WORD` keeps out words like Valley, Nelson). Orphan audit 28 Nov: every content page already linked from another page's text.
-- Search (`src/static/search.js`): kind filters are `FILT` (All first); `starters()` pins a "Start here" long read, topic guide and age for broad words, never when the top hit is a named person or place.
-- A What's new line naming several pages needs its `GROUPS` entry in `src/whatsnew.py` (home shows "See all N pages").
-
-### Menu and phone bar names (28 Nov 2026)
-The big Menu list names come from `NAV_TOP` in `build.py` (English, Cymraeg); the phone bottom bar uses `tab(...)` a little lower. Change both together (e.g. "The Twelve Ages" / "Y Deuddeg Oes"). Screenshot the open Menu by calling `document.getElementById("menu-btn").click()` in Playwright (a normal click follows the /en/browse link).
-
-Add new entries here (newest at the bottom, at most 6 lines each).
-
-### English medieval records from the cloud (28 Nov 2026, Gwenllian)
-British History Online answers plain `curl` from the cloud (Wikipedia does not). The Victoria County History volumes there (e.g. `british-history.ac.uk/vch/lincs/vol2/pp179-187`, the priory of Sempringham) give exact records of Welsh royal prisoners in English houses, with footnotes to the Patent Rolls: strip the tags with a short Python one-liner and grep for the name (English clerks' spellings, e.g. "Wencilian", "Gladys, daughter of David"). When a person page has both a `LONG` text and a `GROW` text, fold GROW into LONG and leave `GROW[id] = dict(en=[], cy=[])`, so the page reads as one story.
-
-### English from an hOCR scan: footnotes out by type size (28 Nov 2026, Giles's Bede and Richard)
-The djvu text mixes footnotes into the page; the archive.org `<id>_hocr.html` gives every line its type size (`x_fsize`). `tools/library/hocr_paras.py` keeps the body size, drops running heads and smaller-type footnotes, joins split paragraphs and broken words; a 5th argument keeps only pages whose head matches (Hugh Williams's Lives of Gildas: Latin left, English right). Verse is in small type too, so look for paragraphs ending "verse: —" or ":" and put the lines back from the djvu text. Then list odd words against the Library's English vocabulary and fix by hand (italic h read "Ji", "vv" for w, margin line numbers 5, 10, 15 in Williams).
-
-### Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders)
-Each helper writes its own `src/defenders_<x>.py` (STORIES, CITES and a `WIRE` entry per page: cy_slug, picture, related, subjects, dwb, refs, author card) in its own git worktree; `src/defenders.py` gathers them, and routes, pictures, related, refs, authors and build.py's Bookshelf read `defenders.WIRE` in a few lines each, so no shared file is edited by two helpers. A refs author name must contain the author card's `match` text, or the build warns "no books on the shelf".
-
-
+### Newcomer review fixes (28 Nov 2026)
+- Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
+- Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
+- Library language tags come from the parts (`lang_tags()`): each original language, then "English translation" or "English beside N of M parts". Starters are checked against both archive.org scans (`_djvu.txt`), keeping old spellings.
+- Topic guides: "Start With These" sits before any long MORE story, Key Moments link to event pages (`EP.href`), jump chips to People/Key Moments/Places. Browse everything keeps `?q=` in the address.
+- Phone header: `em` media queries (`max-width: 24em`) so a bigger text setting counts; test it with CDP `Page.setFontSizes` in Playwright. Every multi-page What's New line needs a `GROUPS` entry in `src/whatsnew.py`.
 
 ### Paid services: cost first (28 Nov 2026, Azure Speech)
 Azure billed £222.94 for November Speech (about £84 covered by credit; the 14–16 Nov recording was not), £138.62 charged on 28 Nov. Before any paid run, work out the cost from the characters to be read (Neural voices are billed per million characters) and get Ifan's yes to that sum; `max_pounds` in `tools/listen_request.json` caps a PC run. Safer: Azure's free F0 tier (500,000 characters a month), and a budget alert (Azure portal, Cost Management, Budgets, £20, email). A refund is asked for in the portal under Help + support. All recording is off until Ifan says (`wait_for_5min` true, Monday task off).
@@ -163,9 +138,13 @@ Move old "New skills" entries word for word to the end of `notes/skills-archive.
 - On the PC, Node has no Playwright: a shim `module.exports=require('<Python312>/Lib/site-packages/playwright/driver/package')` in `nm/playwright/index.js` with `NODE_PATH=nm` runs `recon_stops_test.js` with the browsers already in ms-playwright.
 - On Windows a `_work` clone can get CRLF files from the system Git config: set `core.autocrlf false`, then rewrite only the `w/crlf` files from HEAD (`git ls-files --eol`) before editing, or the build's 3D fingerprint check stops. `add_recon.py` now always writes LF.
 
+### Voice trial on free allowances (28 Nov 2026)
+- `tools/voice_trial.py` reads `tools/voice_trial_en.txt`/`_cy.txt` (full of Welsh names) with ElevenLabs, Azure F0, Google and Polly, each only if its key is in the PC's user env (PC job `voicetrial` -> `_research/voice-trial`). ElevenLabs is skipped if its free characters run short. Polly uses its own `POLLY_*` key names, so it never picks up another AWS key.
+- Free voices in the cloud: `pip install kokoro-onnx piper-tts` (Python 3.13 can't install `kokoro`). Models come from the kokoro-onnx GitHub release and rhasspy/piper-voices (Bangor's `cy_GB-bu_tts`).
+
+### Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell)
+Hakluyt's Principal Navigations (MacLehose reprint, 1903–05) is on the Internet Archive with full text: `principalnavigat08hakl` (Newfoundland, Gilbert 1583), `principalnavigat11hakl` (Cavendish, Drake); fetch `https://archive.org/download/<id>/<id>_djvu.txt` and grep, then find the voyage's heading a few hundred lines up. Herbert's travels: `bub_gb_hNn7DbdAKVAC` (1638), `b30322996` (1677). Commons' API often answers 429 to plain curl: send a User-Agent naming the site and retry later; `Special:FilePath/<name>` (302 = the file exists) checks a name without the API. `python3 tools/fetch_photos.py` after a build worked from the cloud on 28 Nov (3 photos, no Actions run needed). Before writing about a person, grep `src/people*.py` for `P("slug"`: Hugh Myddelton turned out to have a full page already.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
-
-### A new dam or reservoir page (28 Nov 2026)
-Add its map entry, links, people and picture to `src/dams.py` (places3.py and pictures.py read it), its fuller text to a `src/place_long_<era>_*.py` file (the era must match the map entry), and a `V(...)` line in `src/visit.py`. Pictures: the cloud gets 429 from Commons, so put the searches in `tools/commons_research_in.json` and a `research` job in `tools/pc_jobs.json`, then pull the PC's results. Tick the place in `notes/dams-reservoirs-todo.md`.

@@ -463,7 +463,7 @@ TOWNS = {
  "Newport": [
   T("Newport", "Casnewydd", "the new castle", "y castell newydd",
     "The Chartists marched on the Westgate Hotel here in November 1839. A city since 2002.",
-    "Gorymdeithiodd y Siartwyr ar Westy’r Westgate yma ym mis Tachwedd 1839. Dinas ers 2002.", ["place-westgate.html", "person-john-frost.html"]),
+    "Gorymdeithiodd y Siartwyr ar Westy’r Westgate yma ym mis Tachwedd 1839. Dinas ers 2002.", ["place-westgate.html", "person-john-frost.html"], (51.5842, -2.9977)),
   T("Llanfaches", "Llanfaches", "church of Saint Maches", "llan Maches",
     "The first Nonconformist chapel in Wales was gathered here in 1639.",
     "Casglwyd y capel Anghydffurfiol cyntaf yng Nghymru yma yn 1639.", ["place-llanfaches.html"], (51.6200, -2.8210)),
