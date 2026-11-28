@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-28", "Little-known Welsh stories: the Welsh name of the penguin, and the surgeon who saw Captain Cook fall", "Straeon Cymreig llai adnabyddus: enw Cymraeg y pengwin, a’r llawfeddyg a welodd y Capten Cook yn syrthio",
+     "Two new ten-minute reads in English and Cymraeg: how pen gwyn, ‘white head’, became the penguin, from the Island of Penguin off Newfoundland in 1536 to Sir George Peckham and Sir Thomas Herbert, who said Madog’s people gave the bird its name; and David Samwell of Nantglyn, who sailed with Captain Cook, kept St David’s Day at sea in 1777, wrote the account of Cook’s death at Kealakekua Bay and led the Gwyneddigion.",
+     "Dau ddarlleniad deg munud newydd yn Saesneg a Chymraeg: sut y daeth pen gwyn yn bengwin, o Ynys Penguin oddi ar Newfoundland yn 1536 i Syr George Peckham a Syr Thomas Herbert, a ddywedodd mai pobl Madog a roddodd i’r aderyn ei enw; a David Samwell o Nantglyn, a hwyliodd gyda’r Capten Cook, a gadwodd Ŵyl Dewi ar y môr yn 1777, a ysgrifennodd hanes marw Cook ym Mae Kealakekua ac a arweiniodd y Gwyneddigion.",
+     "story-pen-gwyn.html"),
     ("2026-11-28", "Llandaf Cathedral, the church on the Taf", "Eglwys Gadeiriol Llandaf, yr eglwys ar y Taf",
      "The second of the cathedrals of Wales, now a full ten-minute read in English and Cymraeg: Lleurwg’s first church of the Cymry, Dyfrig and Teilo, King Meurig’s grave, Bledri the Wise, Urban bringing Dyfrig home from Enlli, the Book of Llandaf, Jasper’s tower, the temple in the ruins, Prichard’s restoration, the land-mine of 1941 and Epstein’s Christ in Majesty.",
      "Yr ail o eglwysi cadeiriol Cymru, bellach yn ddarlleniad deg munud llawn yn Saesneg a Chymraeg: eglwys gyntaf y Cymry gan Leurwg, Dyfrig a Theilo, bedd y Brenin Meurig, Bledri Ddoeth, Urban yn dod â Dyfrig adref o Enlli, Llyfr Llandaf, tŵr Siasbar, y deml yn yr adfeilion, adferiad Prichard, ffrwydryn tir 1941 a Christ mewn Mawrhydi gan Epstein.",

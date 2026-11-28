@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Moving strips: never move on a mouse press (28 Nov 2026, home words band)
+Clicking a link focuses it; the band's `focusin` slid that word to the left, so the click landed on another word. Only bring a word into view when it `:focus-visible` (Tab key). Test: hover a moving word, press, measure its box before and after (`mouse.down()`), it must not move and the click must open that word. The band's words come from `NAV_BIG` (Home first), so it always matches the Menu.
+
 ### Newcomer review fixes (28 Nov 2026)
 - Same-name places: a town's `geo` in `src/ref_towns.py` beats `src/towns_geo.json` (GeoNames gives the first "Newport" it meets); name boxes for a qualified name go in `PARTS` (`src/namemeaning.py`). Name matching in `townpages.py` and `mentions.py` skips a name followed by a capital word ("Clydach" in "Clydach Vale").
 - Search: whole words score most; 3-letter words inside names score little ("glo" vs Glodrydd); subject words have aliases (`mining` → coal); when fewer than 12 pages have every word, pages missing one word follow.
@@ -138,6 +141,9 @@ Add its map entry, links, people and picture to `src/dams.py` (places3.py and pi
 
 ### A hub page in the Menu (28 Nov 2026)
 Copy `src/damshub.py` (setup(globals()) + page(), cards at the top with `see_pic`, story below with `prose_bi`): import and `setup` it in build.py beside `overseas`, add `pages["x.html"] = M.page()`, put the link in `NAV_GROUPS` and the footer `explore` list, its section prefix in `src/menuon.py` BIG, a line in `SECTION_LINES` (src/refpages.py) and a picture in `src/pictures.py`. A new dam page joins the hub by adding its id to `damshub.PLACES`.
+
+### Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell)
+Hakluyt's Principal Navigations (MacLehose reprint, 1903–05) is on the Internet Archive with full text: `principalnavigat08hakl` (Newfoundland, Gilbert 1583), `principalnavigat11hakl` (Cavendish, Drake); fetch `https://archive.org/download/<id>/<id>_djvu.txt` and grep, then find the voyage's heading a few hundred lines up. Herbert's travels: `bub_gb_hNn7DbdAKVAC` (1638), `b30322996` (1677). Commons' API often answers 429 to plain curl: send a User-Agent naming the site and retry later; `Special:FilePath/<name>` (302 = the file exists) checks a name without the API. `python3 tools/fetch_photos.py` after a build worked from the cloud on 28 Nov (3 photos, no Actions run needed). Before writing about a person, grep `src/people*.py` for `P("slug"`: Hugh Myddelton turned out to have a full page already.
 
 ## Older entries
 

@@ -2304,7 +2304,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
-    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
+    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
@@ -6016,12 +6016,13 @@ AGES_HTML = "".join(
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
 # Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the headings of the Menu (ten since 24 Nov 2026), each painted with one of the pictures;
 # the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
-MARQ = [("The Twelve Ages", "Y Deuddeg Oes", "index.html#chapters", "ages"), ("Timeline", "Llinell Amser", "timeline.html", "start"),
-        ("People", "Pobl", "people.html", "people"), ("Library", "Llyfrgell", "library.html", "books"),
-        ("Long Reads", "Erthyglau", "stories.html", "stories"), ("Battles", "Brwydrau", "battles.html", "battles"),
-        ("Castles", "Cestyll", "castles.html", "topics"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
-        ("Towns and Villages", "Trefi a Phentrefi", "towns.html", "towns"), ("In 3D and Pictures", "Mewn 3D a Lluniau", "courts.html", "in3d"),
-        ("Learn Cymraeg", "Dysgu Cymraeg", "welsh.html", "family"), ("Play", "Chwarae", "play.html", "play")]  # Ifan's order (25 Nov 2026); each card is named after the page it opens (Ifan, 25 Nov 2026); was the Menu's headings since 24 Nov 2026 (Ifan: "Yes change it"); In 3D sits beside Play (Ifan, 24 Nov 2026)
+# Since 28 Nov 2026 (Ifan: "update the scrolling text so its got those 12 in it") the band shows exactly the Menu's 12 big
+# headings in the Menu's order, Home first, taken from NAV_BIG so the two never drift apart. Each word keeps its own picture.
+_MQ_KEY = {"wales-in-10.html": "start", "topics.html": "topics", "index.html#chapters": "ages", "timeline.html": "battles",
+           "people.html": "people", "explore-places.html": "places", "stories.html": "stories", "library.html": "books",
+           "legends.html": "legends", "welsh.html": "family", "play.html": "play"}
+MARQ = [("Home", "Hafan", "index.html", "home")] + [
+    ("Learn Cymraeg" if en == "Learn Welsh" else en, cy, h, _MQ_KEY[h]) for h, en, cy, de, dc in NAV_BIG]
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'

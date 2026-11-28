@@ -58,6 +58,8 @@ CY_NAMES = {
     "story-welsh-at-cassino": "y-cymry-yn-cassino",
     "story-welsh-presidents": "arlywyddion-o-dras-gymreig",
     "story-tolkien-and-cymraeg": "tolkien-a-r-gymraeg",
+    "story-pen-gwyn": "pen-gwyn-enw-cymraeg-y-pengwin",
+    "story-david-samwell": "david-samwell-llawfeddyg-cook",
     "story-neglected-british-history": "hanes-brythonig-a-esgeuluswyd",
     "story-peter-roberts-chronicle": "peter-roberts-a-chronicl-y-brenhinoedd",
     "story-acton-griscom-geoffrey": "acton-griscom-a-sieffre",
