@@ -1,9 +1,9 @@
 {
-    "id":  "voicetrial-polly-28nov-2118",
+    "id":  "voicetrial-polly-28nov-2155",
     "branch":  "claude/project-thread-6sl6nq",
-    "finished":  "2026-11-28T21:25:10",
+    "finished":  "2026-11-28T22:05:10",
     "results":  {
-                    "voicetrial":  "ok, pushed.   cymraeg-gwyneth: refused (UnrecognizedClientException) |   english-amy-respelt: refused (UnrecognizedClientException) |   english-brian-names-marked-cymraeg: refused (UnrecognizedClientException)"
+                    "voicetrial":  "ok, pushed.   cymraeg-gwyneth: refused (AccessDeniedException) |   english-amy-respelt: refused (AccessDeniedException) |   english-brian-names-marked-cymraeg: refused (AccessDeniedException)"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
