@@ -181,7 +181,7 @@ def polly():
 # tools/voice_trial_only.txt (one service name a line, e.g. "polly") runs just those, so nothing else is redone
 _only = os.path.join(ROOT, "tools", "voice_trial_only.txt")
 ONLY = set(open(_only, encoding="utf-8").read().split()) if os.path.exists(_only) else None
-for f in (elevenlabs, azure_f0, google, polly):
+for f in (elevenlabs, azure_f0, google):  # Amazon Polly dropped (Ifan, 28 Nov 2026: refused on the AWS free plan)
     if ONLY and f.__name__ not in ONLY:
         continue
     try:
