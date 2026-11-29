@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
+     "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
+     "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",
+     "place-stilltud-church.html"),
     ("2026-11-28", "Newport Cathedral, the church of St Woolos", "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw",
      "The cathedral on Stow Hill: Gwynllyw, the king who became a saint, his Galilee chapel, the Norman arch on Roman columns from Caerleon, Jasper Tudor’s tower, the Chartists of 1839 in its churchyard and John Piper’s east window.",
      "Yr eglwys gadeiriol ar Allt Stow: Gwynllyw, y brenin a ddaeth yn sant, ei gapel Galilea, y bwa Normanaidd ar golofnau Rhufeinig o Gaerllion, tŵr Siasbar Tudur, Siartwyr 1839 yn ei mynwent a ffenestr ddwyreiniol John Piper.",

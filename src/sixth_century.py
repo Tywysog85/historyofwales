@@ -393,3 +393,8 @@ LONG = {
    "Daeth Dewi yn sant Cymru gyfan. Mae’r cyntaf o’r Trioedd yn enwi Mynyw yn gyntaf o dair gorsedd frenhinol yr ynys, gydag Arthur yn ben teyrn a Dewi yn ben esgob. Yn y gerdd o’r ddegfed ganrif Armes Prydain, mae’r bardd yn rhagweld y dydd y cyfyd y Cymry ‘dan lumman glân Dewi’. Tua 1123 cyhoeddodd y Pab Callixtus II fod dwy bererindod i Dyddewi’n gyfwerth ag un i Rufain, a thair ag un i Gaersalem, a dilynodd brenhinoedd a phererinion y ffordd tua’r gorllewin am ganrifoedd. Mae’r eglwys gadeiriol fawr, a ddechreuwyd yn 1181, yn eistedd ym mhant Glyn Rhosyn, o’r golwg i ysbeilwyr ar y môr, a Thyddewi yw’r ddinas leiaf ym Mhrydain.",
    "Ar 1 Mawrth, Dydd Gŵyl Dewi, mae Cymru’n dathlu ei sant: â chennin Pedr a chennin, â chawl a bara brith, â phlant mewn gwisg Gymreig ac eisteddfodau ysgol, ac â gorymdeithiau drwy strydoedd Caerdydd a threfi ar draws y wlad. Roedd Shakespeare yn adnabod yr arfer bedwar can mlynedd yn ôl: yn Henry V, mae’r capten Cymreig Fluellen yn gwisgo ei genhinen ‘upon Saint Davy’s day’."]),
 }
+
+
+# St Illtud's Church has its own page (Ifan, 29 Nov 2026): a link line at the end of Illtud's page
+LONG["illtud"][0].append("-> place-stilltud-church.html | St Illtud’s Church, Llantwit Major")
+LONG["illtud"][1].append("-> place-stilltud-church.html | Eglwys Sant Illtud, Llanilltud Fawr")
