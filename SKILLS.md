@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Site-search words in GoatCounter (29 Nov 2026)
+- `src/static/search.js` `logQ()` sends `search: <words>` as a GoatCounter event (lower-cased, trimmed, max 60 letters) 1.5 s after typing stops, on Enter or on a result click; once per term per page view, nothing about who.
+- See them: GoatCounter dashboard, type "search" in Filter paths. Privacy line on /en/about and /cy/about.
+
 ### Audit fixes of 29 Nov 2026: four small tools
 - Census in the family-history finder: `data-every="10"` on a record makes only its exact years match; other years show it under "nearby" with "Nearest: 1901 and 1911" (`src/family.py`).
 - A battle linked from a place where it wasn't fought: add it to `CONNECTED` in `src/battlepages.py` (own label, "Events connected with this place").
