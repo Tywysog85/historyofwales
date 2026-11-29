@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Never .capitalize() visitor text (29 Nov 2026)
+- Python `.capitalize()` lowercases everything after the first letter ("river Taf" became "river taf" in search). Use `s[:1].upper() + s[1:]`.
+- Topic "Start With These" links only show if the page is in `TITLES`; event pages go in `_GENERAL` in `src/refpages.py`.
+
 ### Archive links never wrapped twice (29 Nov 2026)
 - `src/linkfix.py` MOVED now runs as one regex pass, longest address first, skipping any address already inside a `web.archive.org/web/<digits>/` copy. Replacing one by one wrapped the UCL stone links (database/ prefix) inside a second archive copy.
 - Check: `grep -c "/web/[0-9]*/https://web.archive" _site/en/places/stilltud-church.html` gives 0.

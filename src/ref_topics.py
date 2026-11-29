@@ -199,7 +199,7 @@ TOPICS = [
     "Daeth oes aur y 1970au â Gareth Edwards, Barry John, Phil Bennett a JPR Williams, a thair Camp Lawn; enillodd Cymru ragor yn 2005, 2008, 2012 a 2019. Mewn pêl-droed daeth Billy Meredith, John Charles, Ian Rush a Gareth Bale yn arwyr, a chyrhaeddodd Cymru rownd gynderfynol Ewro 2016.",
     "Mae Cymru wedi cael pencampwyr byd mewn bocsio o Jimmy Wilde i Joe Calzaghe, a phencampwyr Olympaidd a Pharalympaidd fel Lynn Davies, Tanni Grey-Thompson, Nicole Cooke a Jade Jones. Yn 2018 daeth Geraint Thomas y Cymro cyntaf i ennill y Tour de France."],
    people=["billy-meredith", "freddie-welsh", "jimmy-wilde", "tommy-farr", "john-charles", "ray-reardon", "lynn-davies", "barry-john", "gareth-edwards", "phil-bennett", "jpr-williams", "ian-woosnam", "neville-southall", "ian-rush", "colin-jackson", "tanni-grey-thompson", "joe-calzaghe", "shane-williams", "nicole-cooke", "alun-wyn-jones", "geraint-thomas", "gareth-bale", "jade-jones", "lauren-price"],
-   reads=["firsts.html"],
+   reads=["event-wales-beat-the-all-blacks.html", "event-the-first-grand-slam.html", "person-gareth-edwards.html", "person-john-charles.html", "person-tommy-farr.html", "person-tanni-grey-thompson.html", "firsts.html"],
    faq=["rugby", "anthem"],
    docs=["anthem"],
    places=["stadiwm"],
