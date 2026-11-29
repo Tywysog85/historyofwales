@@ -76,7 +76,6 @@ battles/the-rebecca-riots
 battles/the-reichswald
 battles/the-siege-of-coity
 battles/the-siege-of-ynys-lannog
-battles/the-siege-of-ynys-metcaut-lindisfarne
 battles/twt-hill
 battles/waterloo
 battles/william-rufus-in-wales
@@ -289,7 +288,6 @@ events/the-wisest-of-kings
 events/thomas-charless-schools
 events/tinopolis
 events/trer-ceiri
-events/urien-besieges-lindisfarne
 events/victory-at-bosworth
 events/victory-at-bryn-derwin
 events/victory-at-crug-mawr
@@ -404,7 +402,6 @@ people/gronw-pebr
 people/gruffudd-ap-cynan
 people/gruffudd-ap-rhys
 people/gutun-owain
-people/gwalchmai
 people/gwallog
 people/gwenallt
 people/gwenddolau
@@ -631,7 +628,6 @@ texts/branhorn
 texts/breiniau-gwyr-powys
 texts/brenhin-guirthvin
 texts/breuddwyd-gwalchmai
-texts/buarth-beirdd
 texts/buchedd-beuno
 texts/buchedd-dewi
 texts/burial

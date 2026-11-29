@@ -1079,3 +1079,25 @@ DC12b = {
     "person-ciwa.html": "Santes wyryf Llangiwa yng Ngwent, a gedwir ar 8 Chwefror yn y calendrau Cymraeg. Hi yw Saint Kew yng Nghernyw.",
 }
 T.update(T12b); TC.update(TC12b); DC.update(DC12b)
+# Batch 13 (29 Nov 2026, GoatCounter + Search Console list): pages raised to 10 minutes.
+T13 = {
+    "person-gwalchmai.html": "Gwalchmai ap Gwyar: Arthur’s Nephew, the Welsh Gawain",
+    "text-buarth-beirdd.html": "Buarth Beirdd: Taliesin’s Poem of the Bardic Chair",
+    "event-the-laws-in-wales-acts.html": "Laws in Wales Acts 1536 and 1543: How Wales Endured",
+    "place-parclebreos.html": "Parc le Breos Burial Chamber, Gower: 5,800-Year-Old Tomb",
+    "battle-korea.html": "The Welch Regiment in Korea 1951–52: Welsh Soldiers",
+    "battle-the-siege-of-ynys-metcaut-lindisfarne.html": "Siege of Lindisfarne c. 590: Urien Traps the Angles",
+    "event-urien-besieges-lindisfarne.html": "Urien of Rheged: Taliesin’s King at Lindisfarne",
+    "person-john-jones-seryddwr.html": "John Jones Seryddwr: Bangor’s Slate-Quay Astronomer",
+}
+D13 = {
+    "person-gwalchmai.html": "Arthur’s most courteous warrior: how Gwalchmai won Peredur with gentle words, fell beside his uncle, and lies at Castell Gwalchmai in Pembrokeshire.",
+    "text-buarth-beirdd.html": "Taliesin mocks the false bards in this Book of Taliesin poem. Read the Welsh text and English, with the story of the chaired bard and Peniarth 2.",
+    "event-the-laws-in-wales-acts.html": "Thirteen shires, 27 MPs, the Great Sessions on four circuits and the Council at Ludlow: how Wales kept its voice after the Acts of Union.",
+    "place-parclebreos.html": "A Neolithic tomb hidden in a Gower valley: bones of 40 people, dug by Sir John Lubbock in 1869, rebuilt in 1961, beside Cathole Cave.",
+    "battle-korea.html": "Young national servicemen from Wales held Hill 355 through a bitter winter; 32 never came home. Patrols, a Military Cross and the memorials.",
+    "battle-the-siege-of-ynys-metcaut-lindisfarne.html": "Four British kings led by Urien of Rheged penned the Angles of Bernicia on Lindisfarne for three days and nights as the tide cut the island off.",
+    "event-urien-besieges-lindisfarne.html": "Taliesin swore he would not smile in old age if he failed to praise Urien. Read the poems of Argoed Llwyfain, Owain and ‘A head I bear’.",
+    "person-john-jones-seryddwr.html": "A farm boy from Dwyran who loaded slate at Port Penrhyn, read Greek and Hebrew, and had his own hand-ground mirror silvered by George Calver.",
+}
+T.update(T13); D.update(D13)
