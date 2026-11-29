@@ -232,6 +232,15 @@
   /* Everything Tab can reach inside the box, in order. */
   function tabbables() { return [].slice.call(box.querySelectorAll("input,button,a[href]")).filter(function (el) { return el.offsetParent !== null || el === document.activeElement; }); }
   var shut = [];  // the rest of the page, made inert while search is open
+  /* Count the words people search for in GoatCounter ("search: <words>"), once per word per page view, never who searched. */
+  var qT, qSent = {};
+  function logQ() {
+    clearTimeout(qT);
+    var q = box ? box.querySelector("input").value.toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60) : "";
+    if (q.length < 2 || qSent[q]) return;
+    qSent[q] = 1;
+    try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "search: " + q, title: "Site search" + (cy() ? " (CY)" : ""), event: true }); } catch (e) {}
+  }
   function open() {
     if (box && !box.hidden) { box.querySelector("input").focus(); return; }  // already open ("/" pressed on Close or a result): opening again would lose what to give back on close
     last = document.activeElement;
@@ -242,10 +251,11 @@
         '<ul class="sx-list" id="sx-list" role="listbox"></ul><p class="sx-sr" role="status" aria-live="polite"></p></div>';
       document.body.appendChild(box);
       var inp = box.querySelector("input");
-      inp.addEventListener("input", function () { render(); });
+      inp.addEventListener("input", function () { render(); clearTimeout(qT); qT = setTimeout(logQ, 1500); });
       inp.addEventListener("keydown", function (ev) {
         var links = [].slice.call(box.querySelectorAll(".sx-list a[role=option]")), i = links.findIndex(function (a) { return a.getAttribute("aria-selected") === "true"; });
         if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); if (!links.length) return; i = (i + (ev.key === "ArrowDown" ? 1 : -1) + links.length) % links.length; active(i); links[i].scrollIntoView({ block: "nearest" }); }
+        if (ev.key === "Enter") logQ();
         if (ev.key === "Enter" && links.length && (inp.value.trim() || i >= 0)) { ev.preventDefault(); var to = links[Math.max(0, i)].href; close(); location.href = to; }
       });
       /* A result that has focus (reached with Tab): the arrows move between results, and up from the first goes back to the box. */
@@ -256,7 +266,7 @@
         if (ev.key === "ArrowUp" && i === 0) { box.querySelector("input").focus(); return; }
         var n = links[Math.min(links.length - 1, i + (ev.key === "ArrowDown" ? 1 : -1))]; n.focus(); active(links.indexOf(n));
       });
-      box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) setTimeout(close, 0); });
+      box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) { logQ(); setTimeout(close, 0); } });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */
       box.addEventListener("keydown", function (ev) {
         if (ev.key === "Escape") { ev.preventDefault(); close(); return; }
