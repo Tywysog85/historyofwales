@@ -64,7 +64,7 @@ CITES["sic-lewis-church"] = src(
 LONG["stilltud-church"] = dict(
     en=[
         "St Illtud’s Church, Eglwys Sant Illtud, stands in a hollow below the old town of Llanilltud Fawr, Llantwit Major, "
-        "in the Vale of Glamorgan. It stands in Llantwit Major, home of Illtud’s community, where he founded his monastery and school about AD 500, "
+        "in the Vale of Glamorgan. This is the home of Illtud’s community, where he founded his monastery and school about AD 500, "
         "believed to be the earliest centre of learning in Britain, and in its Galilee Chapel it keeps the finest "
         "collection of early Christian crosses and carved stones in Wales outside the National Museum.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Founded | By Illtud, about AD 500[[cite:g08-vale-stilltud,g08-dwb-illtud]]",
@@ -185,7 +185,7 @@ LONG["stilltud-church"] = dict(
         "across the sea in Brittany, where he is honoured as one of the saints who came from Wales.[[cite:g08-dwb-illtud]] "
         "His day is 6 November.[[cite:g38-bg-illtud]] But this is his own church, the mother of them all.",
         "## Visiting St Illtud’s",
-        "The church stands in its hollow below the town, in Llantwit Major, home of Illtud’s community, where his scholars gathered fifteen centuries ago. Nearby, on the edge of the town, are the remains of the Caermead Roman "
+        "Come down into the hollow where his scholars gathered fifteen centuries ago. Nearby, on the edge of the town, are the remains of the Caermead Roman "
         "villa, the largest in Glamorgan, found in 1887–88. It was a house built round two courtyards, about 78 metres by 73, with painted walls and a patterned mosaic floor in its north range and a suite of baths in its west, and its coins and pottery run from the second century to the fourth: the Britons of this coast were living in comfort here long before Illtud came.[[cite:g08-coflein-caermead]] Go inside, find the Galilee Chapel, and "
         "read the names cut in the stones: Illtud, Samson, Hywel, Ithel. They are some of the oldest written words in Wales, still standing in the church of the saint they name.",
         "Fifteen centuries after Illtud gathered his scholars here, his church still stands in their town. Kings and "
@@ -195,7 +195,7 @@ LONG["stilltud-church"] = dict(
         "-> place-llanilltud.html | Llantwit Major, Illtud’s monastery and town",
     ],
     cy=[
-        "Saif Eglwys Sant Illtud mewn pant islaw hen dref Llanilltud Fawr, ym Mro Morgannwg. Saif yn Llanilltud Fawr, cartref cymuned Illtud, lle sefydlodd "
+        "Saif Eglwys Sant Illtud mewn pant islaw hen dref Llanilltud Fawr, ym Mro Morgannwg. Dyma gartref cymuned Illtud, lle sefydlodd "
         "ef ei fynachlog a’i ysgol tua 500 OC, y credir mai hi oedd canolfan ddysg gynharaf Prydain, ac yn ei Chapel "
         "Galilea mae’n cadw’r casgliad gorau o groesau a meini cerfiedig Cristnogol cynnar yng Nghymru y tu allan i’r "
         "Amgueddfa Genedlaethol.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
@@ -312,7 +312,7 @@ LONG["stilltud-church"] = dict(
         "y môr yn Llydaw, lle caiff ei anrhydeddu’n un o’r saint a ddaeth o Gymru.[[cite:g08-dwb-illtud]] Ei ddydd yw 6 "
         "Tachwedd.[[cite:g38-bg-illtud]] Ond hon yw ei eglwys ei hun, mam y cyfan.",
         "## Ymweld ag Eglwys Illtud",
-        "Saif yr eglwys yn ei phant islaw’r dref, yn Llanilltud Fawr, cartref cymuned Illtud, lle ymgasglai ei ysgolheigion bymtheg canrif yn ôl. Gerllaw, ar gyrion y dref, mae olion fila Rufeinig Caermead, y fwyaf ym "
+        "Dewch i lawr i’r pant lle ymgasglai ei ysgolheigion bymtheg canrif yn ôl. Gerllaw, ar gyrion y dref, mae olion fila Rufeinig Caermead, y fwyaf ym "
         "Morgannwg, a gafwyd yn 1887–88. Tŷ wedi’i godi o gwmpas dau gwrt ydoedd, tua 78 metr wrth 73, gyda muriau peintiedig a llawr mosaig patrymog yn ei res ogleddol a chyfres o faddonau yn ei res orllewinol, ac mae ei ddarnau arian a’i grochenwaith yn rhedeg o’r ail ganrif i’r bedwaredd: roedd Brythoniaid yr arfordir hwn yn byw’n gysurus yma ymhell cyn i Illtud ddod.[[cite:g08-coflein-caermead]] Ewch i mewn, chwiliwch am Gapel Galilea, a darllenwch yr "
         "enwau a dorrwyd yn y meini: Illtud, Samson, Hywel, Ithel. Maent ymhlith y geiriau ysgrifenedig hynaf yng Nghymru, yn dal i sefyll yn eglwys y sant a enwant.",
         "Bymtheg canrif wedi i Illtud gasglu ei ysgolheigion yma, mae ei eglwys yn dal i sefyll yn eu tref. Cododd brenhinoedd "
