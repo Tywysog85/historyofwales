@@ -444,3 +444,29 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - English medieval records from the cloud (28 Nov 2026, Gwenllian): lines 2412–2413
 - English from an hOCR scan: footnotes out by type size (28 Nov 2026, Giles's Bede and Richard): lines 2415–2416
 - Many long reads from helpers: one WIRE dict (28 Nov 2026, 18 defenders): lines 2418–2419
+
+**Moved from New skills (29 November 2026, evening tidy)**
+
+- Town pages: a twin-named town does not take the other town's people (28 Nov 2026): lines 2421–2423
+- Finding why Google traffic fell (28 Nov 2026): lines 2425–2429
+- Knowing a publish went live (28 Nov 2026): lines 2431–2434
+- Changing how often the PC publishes (28 Nov 2026): lines 2436–2438
+- Second audit of 28 Nov: year finder, hill walks, 3D in Browse (28 Nov 2026): lines 2440–2446
+- Audit of 28 Nov: lost scan lines, winter endings, map search (28 Nov 2026): lines 2448–2452
+- Moving strips: never move on a mouse press (28 Nov 2026, home words band): lines 2454–2455
+- Newcomer review fixes (28 Nov 2026): lines 2457–2462
+- Paid services: cost first (28 Nov 2026, Azure Speech): lines 2464–2465
+- Tidying the notes and the PC folder (28 Nov 2026): lines 2467–2468
+- Topic guides to ten minutes (28 Nov 2026): lines 2470–2472
+- Welsh words in a 3D viewer, winter days, book scan habits (28 Nov 2026): lines 2474–2477
+- Updating all of Ifan's 3D at once, and testing on the PC (28 Nov 2026): lines 2479–2483
+- Second OCR for a book with only one scan (28 Nov 2026): lines 2485–2487
+- Voice trial on free allowances (28 Nov 2026): lines 2489–2494
+- A hub page in the Menu (28 Nov 2026): lines 2496–2497
+- Old voyages and travel books as sources (28 Nov 2026, pen gwyn and David Samwell): lines 2499–2500
+- A new long read from facts the site already holds (28 Nov 2026): lines 2502–2503
+- Never .capitalize() visitor text (29 Nov 2026): lines 2505–2507
+- Archive links never wrapped twice (29 Nov 2026): lines 2509–2511
+- Print one plan, keyboard games (29 Nov 2026): lines 2513–2517
+- Site-search words in GoatCounter (29 Nov 2026): lines 2519–2521
+- Audit fixes of 29 Nov 2026: four small tools: lines 2523–2527
