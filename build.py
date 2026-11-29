@@ -465,7 +465,7 @@ LANG_TOGGLE = '''<script>(function(){var d=document.documentElement;function s(l
 s(d.classList.contains("cy")?"cy":"en");document.getElementById("lang-en").onclick=function(){s("en",1)};document.getElementById("lang-cy").onclick=function(){s("cy",1)}})()</script>'''
 LANG_JS = LANG_TOGGLE + '''
 <script>(function(){var d=document.documentElement;
-document.addEventListener("click",function(ev){var p=ev.target.closest("[data-print]");if(p){window.print();return}var b=ev.target.closest("[data-copy]");if(!b)return;var u=new URL(b.dataset.copy,location.href).href,o=b.innerHTML;try{navigator.clipboard.writeText(u).then(function(){b.textContent=d.classList.contains("cy")?"Wedi copïo":"Copied";setTimeout(function(){b.innerHTML=o},1600)})}catch(e){}});})();</script>'''
+document.addEventListener("click",function(ev){var p=ev.target.closest("[data-print]");if(p){var one=p.dataset.print==="day"&&p.closest("section");if(one){one.classList.add("print-me");document.body.classList.add("print-one");addEventListener("afterprint",function(){one.classList.remove("print-me");document.body.classList.remove("print-one")},{once:true})}window.print();return}var b=ev.target.closest("[data-copy]");if(!b)return;var u=new URL(b.dataset.copy,location.href).href,o=b.innerHTML;try{navigator.clipboard.writeText(u).then(function(){b.textContent=d.classList.contains("cy")?"Wedi copïo":"Copied";setTimeout(function(){b.innerHTML=o},1600)})}catch(e){}});})();</script>'''
 
 PRINT_CSS = """
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
@@ -4156,7 +4156,7 @@ def otd_rows():
             rows.append([ev[4], ev[1], "ev", ev[5], ev[6], ev[7], ev[8], link, ev[0], otd_pic(link, ev[0], ev[10])])
             seen.add((ev[4], ev[1], ev[5]))
             same_day.setdefault((ev[4], ev[1]), []).append((ev[5], otd_words(ev[5] + " " + ev[7])))
-    covered = {r[7][6:] for r in OTD.OTD if r[7].startswith("saint:")}
+    covered = {r[7][6:] for r in OTD.OTD if r[7].startswith("saint:")} | {r[7][7:-5] for r in OTD.OTD if r[2] == "feast" and r[7].startswith("person-")}  # a feast row linking the saint's own page stands for the plain entry too (Mwrog, follow-up audit, 29 Nov 2026)
     for md, y, k, te, tc, le, lc, link, *src in OTD.OTD:
         if (md, y, te) in seen:  # the same day already comes from the timeline (11 November 1918 was in twice)
             continue
