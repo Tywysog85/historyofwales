@@ -1,9 +1,10 @@
 {
-    "id":  "research-brianne-28nov",
-    "branch":  "claude/project-thread-2ef22y",
-    "finished":  "2026-11-28T17:06:51",
+    "id":  "daily-29nov",
+    "branch":  "claude/project-thread-79oq5g",
+    "finished":  "2026-11-29T17:45:46",
     "results":  {
-                    "research":  "ok, pushed. Category:Llyn Brianne subcats: [\u0027Category:Llyn Brianne Dam\u0027] | 112 files"
+                    "stats":  "FAILED, nothing. GoatCounter said 404 for /stats/total: {\"error\":\"not found\"}",
+                    "search":  "ok, pushed. Devices:    desktop 60, mobile 57, tablet 1 |  | Saved notes/searchconsole-latest.json"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
