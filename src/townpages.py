@@ -325,7 +325,7 @@ def pages(have=()):
 
 def search_items():
     return [dict(k="town", t=r["cy"], c=r["cy"], u=href(r), y=[r["en"].replace(" (Pembrokeshire)", "") if r["en"] != r["cy"] else r["la"], r["laCy"]],
-                 b=[r["mEn"].capitalize() + ". " + r["hEn"], r["mCy"].capitalize() + ". " + r["hCy"]], e="saints", a=r["en"]) for r in pages_rows()]
+                 b=[r["mEn"][:1].upper() + r["mEn"][1:] + ". " + r["hEn"], r["mCy"][:1].upper() + r["mCy"][1:] + ". " + r["hCy"]], e="saints", a=r["en"]) for r in pages_rows()]
 
 
 CSS = """

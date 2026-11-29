@@ -46,6 +46,7 @@ def e(s):
 # ---------- links between pages ----------
 _GENERAL = {
     "welsh-overseas.html": ("The Welsh overseas", "Y Cymry tramor"), "event-y-wladfa.html": ("Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia"),
+    "event-wales-beat-the-all-blacks.html": ("Wales beat the All Blacks, 1905", "Cymru’n curo’r Crysau Duon, 1905"), "event-the-first-grand-slam.html": ("The first Grand Slam, 1908", "Y Gamp Lawn gyntaf, 1908"),
     "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
     "castles.html": ("Castles map", "Map y cestyll"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "family-trees.html": ("Royal family trees", "Coed teulu brenhinol"),
     "mabinogion.html": ("The Mabinogion", "Y Mabinogion"), "symbols.html": ("Symbols and traditions", "Symbolau a thraddodiadau"), "welsh.html": ("Learn Welsh", "Dysgu Cymraeg"),
@@ -946,7 +947,7 @@ PAGE_NAMES = ["a-z.html", "questions.html", "towns.html", "town-place-name-map.h
 def search_items():
     items = [dict(k="term", t=t["en"], c=t["cy"], u=f"a-z.html#az-{t['id']}", y=["A–Z", "A–Y"], b=[t["dEn"], t["dCy"]], e="kings") for t in AZ.TERMS]
     items += [dict(k="question", t=q["qEn"], c=q["qCy"], u=f"questions.html#q-{q['id']}", y=["Quick answer", "Ateb cyflym"], b=[q["aEn"], q["aCy"]], e="today") for gr in FAQ.GROUPS for q in gr["qs"]]
-    items += [dict(k="town", t=r["cy"], c=r["cy"], u=f"towns.html#{r['id']}", y=[r["en"] if r["en"] != r["cy"] else r["la"], r["laCy"]], b=[r["mEn"].capitalize() + ". " + r["hEn"], r["mCy"].capitalize() + ". " + r["hCy"]], e="saints", a=r["en"]) for r in town_rows() if not __import__("townpages").has_page(r["id"])]
+    items += [dict(k="town", t=r["cy"], c=r["cy"], u=f"towns.html#{r['id']}", y=[r["en"] if r["en"] != r["cy"] else r["la"], r["laCy"]], b=[(r["mEn"][:1].upper() + r["mEn"][1:]) + ". " + r["hEn"], (r["mCy"][:1].upper() + r["mCy"][1:]) + ". " + r["hCy"]], e="saints", a=r["en"]) for r in town_rows() if not __import__("townpages").has_page(r["id"])]
     items.append(dict(k="page", t="Towns and villages: what Welsh place names mean", c="Trefi a phentrefi: ystyr enwau lleoedd", u="towns.html", y=["Place names", "Enwau lleoedd"],
                       b=["What Welsh place names mean, with a decoder for any name: aber, llan, caer, pen, tre and more.", "Ystyr enwau lleoedd Cymru, gyda datgodiwr i unrhyw enw: aber, llan, caer, pen, tre a rhagor."], e="saints"))
     items.append(dict(k="page", t="The place-name map of Wales", c="Map enwau lleoedd Cymru", u="town-place-name-map.html", y=["Map", "Map"],
