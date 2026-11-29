@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Print one plan, keyboard games (29 Nov 2026)
+- A print button with `data-print="day"` prints only its own `<section>`: the click handler in build.py adds `print-me` to the section and `print-one` to body until `afterprint`; print CSS hides other sections and shows its hidden `h2.vh` as the heading (Conwy day plans).
+- Games in `src/static/play.js`: a `role="status"` line outside `root` (it survives re-renders) reads out results; Word Pairs puts focus back on the card just played; Where in Wales reads the marker's grid square (A–F, 1–7).
+- No harp emoji exists (🪕 is a banjo): the telyn card uses a small inline SVG harp.
+- On This Day: a feast row linking `person-<id>.html` also stands in for that saint's plain entry (no duplicate).
+
 ### Site-search words in GoatCounter (29 Nov 2026)
 - `src/static/search.js` `logQ()` sends `search: <words>` as a GoatCounter event (lower-cased, trimmed, max 60 letters) 1.5 s after typing stops, on Enter or on a result click; once per term per page view, nothing about who.
 - See them: GoatCounter dashboard, type "search" in Filter paths. Privacy line on /en/about and /cy/about.

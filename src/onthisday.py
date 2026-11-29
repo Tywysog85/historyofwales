@@ -989,7 +989,7 @@ OTD += [
  ("04-02", 1502, "died", "Arthur, Prince of Wales", "Arthur, Tywysog Cymru",
   "Harri Tudur’s eldest son dies at Ludlow, aged 15. His father named him Arthur to show the Welsh roots of the Tudors.",
   "Bu farw mab hynaf Harri Tudur yn Llwydlo, yn 15 oed. Enwodd ei dad ef yn Arthur i ddangos gwreiddiau Cymreig y Tuduriaid.",
-  "person-harri-tudur.html", "g39-artnews-arthur,g26-worcester-arthur,g26-bacon-h7"),
+  "event-a-prince-called-arthur.html", "g39-artnews-arthur,g26-worcester-arthur,g26-bacon-h7"),
  ("04-19", 1791, "died", "Richard Price", "Richard Price",
   "The philosopher from Llangeinor dies. He spoke up for American liberty, and he has been called Wales’s most original thinker.",
   "Bu farw’r athronydd o Langeinor. Siaradodd dros ryddid America, ac fe’i galwyd yn feddyliwr mwyaf gwreiddiol Cymru.",
@@ -1637,9 +1637,9 @@ CITES.update({
 
 OTD += [
  ("09-24", None, "feast", "Saint Mwrog", "Sant Mwrog",
-  "A traditional feast day of Mwrog, who first preached the Gospel in the Vale of Clwyd. People have worshipped at his church, Llanfwrog by Ruthin, since the 6th century.",
-  "Un o wyliau traddodiadol Mwrog, a bregethodd yr Efengyl gyntaf yn Nyffryn Clwyd. Mae pobl wedi addoli yn ei eglwys, Llanfwrog ger Rhuthun, ers y 6ed ganrif.",
-  "", "g84-lbs-mwrog,otd-llanfwrog"),
+  "A traditional feast day of Mwrog, who first preached the Gospel in the Vale of Clwyd and is counted among the twelve ‘seamen’ of Saint Cybi’s family. Two churches bear his name: Llanfwrog by Ruthin, where people have worshipped since the 6th century, and Llanfwrog in the west of Môn.",
+  "Un o wyliau traddodiadol Mwrog, a bregethodd yr Efengyl gyntaf yn Nyffryn Clwyd ac a gyfrifir ymhlith deuddeg ‘morwr’ teulu Sant Cybi. Mae dwy eglwys yn dwyn ei enw: Llanfwrog ger Rhuthun, lle mae pobl wedi addoli ers y 6ed ganrif, a Llanfwrog yng ngorllewin Môn.",
+  "person-mwrog.html", "g84-lbs-mwrog,otd-llanfwrog"),
 ]
 
 CITES.update({
