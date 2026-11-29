@@ -782,7 +782,7 @@ def pages():
             else:
                 gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
             acts = (f'<p class="vp-acts no-print">{gm}'
-                    f'<button type="button" class="btn" data-print="1">{bi("Print this day", "Argraffu’r diwrnod")}</button>'
+                    f'<button type="button" class="btn" data-print="day">{bi("Print this day", "Argraffu’r diwrnod")}</button>'
                     f'<a class="btn" href="visit.html?from={e(from_q)}&amp;p={ids}&amp;nf=1">{bi("Change this day", "Newid y diwrnod")} →</a></p>')
             return route, day, acts
         route, day, acts = one_day(picks)
@@ -906,6 +906,9 @@ html.cy .vp-town .l-en, html:not(.cy) .vp-town .l-cy { display: none }
   .vp-chip { display: flex }
 }
 @media print {
+  /* "Print this day" prints only its own plan, under its own heading (follow-up audit, 29 Nov 2026) */
+  body.print-one section:not(.print-me) { display: none !important }
+  body.print-one .print-me h2.vh { position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; margin: 0 0 .4rem }
   .vp-form, .vp-acts, .vp-add, .vp-links button, .vp-areas, .vp-nears, .share-row, .vp-intro, section:has(.vp-areas), section:has(.vp-nears) { display: none !important }
   section:has(.vp-day), section:has(.vp-form) { break-inside: auto }
   .vp-cols { grid-template-columns: 1fr }
