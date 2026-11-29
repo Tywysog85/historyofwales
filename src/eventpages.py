@@ -115,7 +115,11 @@ def _people(ev):
 def _battles(ev):
     BT = g["RP"].BT
     t = ev[5].lower()
-    return [b for b in BT.BATTLES if b["year"] == ev[1] or (len(b["en"]) > 6 and b["en"].lower().replace("battle of ", "") in t)][:4]
+    # a battle that shares a name only counts if it is of the same time (outside review, 29 Nov 2026: the 1883
+    # Cardiff and Bangor colleges page offered the Cardiff battle of 1404)
+    def near(b):
+        return isinstance(b.get("year"), int) and isinstance(ev[1], int) and abs(b["year"] - ev[1]) <= 25
+    return [b for b in BT.BATTLES if b["year"] == ev[1] or (len(b["en"]) > 6 and near(b) and re.search(r"\b" + re.escape(b["en"].lower().replace("battle of ", "")) + r"\b", t))][:4]
 
 
 def _docs(ev):
