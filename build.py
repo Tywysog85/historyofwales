@@ -81,6 +81,7 @@ import sets as SETS  # noqa: E402
 import seo as SEO  # noqa: E402  (search engine extras for every page)
 import added as AD  # noqa: E402  (when each item was added: newest first, "Just added" strips, "New" badges)
 import refs as REF  # noqa: E402  (further reading and references for every long read)
+import bookshop as BKS  # noqa: E402  (Bookshop.org buy links for in-print books, src/bookshop.py)
 import refs2 as REF2  # noqa: E402  (the same for every other content page)
 import christianity as _CHR  # noqa: E402
 REF.REFS.update(_CHR.REFS)  # reading lists for the four long reads on the coming of Christianity
@@ -2227,6 +2228,20 @@ REF_AGE_INTRO = ("Books on this age of Welsh history, for anyone who wants to go
                  "Llyfrau ar yr oes hon yn hanes Cymru, i unrhyw un sydd am fynd ymhellach. Gall unrhyw lyfrgell yng Nghymru eu cael i chi.")
 
 
+def buy_books(items):
+    """"Buy the Books Behind This Page": Bookshop.org UK links (with Ifan's affiliate ID) for the in-print books in a
+    page's reference list (src/bookshop.py). Nothing when none of its books are listed there."""
+    bs = BKS.find(items)
+    if not bs:
+        return ""
+    lis = "".join(f'<li><span class="ref-w">{e(who)}</span>, <cite>{e(title)}</cite> {refd(det)}'
+                  f'<a class="btn" href="{BKS.url(isbn)}" target="_blank" rel="noopener sponsored">{bi("Buy on Bookshop.org", "Prynu ar Bookshop.org")} →</a></li>'
+                  for who, title, det, isbn in bs)
+    return (f'<aside class="buy-books" aria-labelledby="buy-h"><h2 id="buy-h">{bi("Buy the books behind this page", "Prynu’r llyfrau y tu ôl i’r dudalen hon")}</h2>'
+            f'<p class="bb-i">{bi("Books this page draws on that are still in print. Bookshop.org shares its money with independent bookshops, and this site earns a small amount from each book bought through these links, at no extra cost to you.", "Llyfrau y mae’r dudalen hon yn tynnu arnynt sydd ar werth o hyd. Mae Bookshop.org yn rhannu ei arian â siopau llyfrau annibynnol, ac mae’r wefan hon yn ennill swm bach o bob llyfr a brynir drwy’r dolenni hyn, heb gost ychwanegol i chi.")}</p>'
+            f'<ul>{lis}</ul></aside>')
+
+
 def refs_block(key, intro=None):
     """The "Further reading and references" list (src/refs.py for long reads, src/refs2.py for other pages), with the
     Dictionary of Welsh Biography articles for the people in it. Prints for teachers too."""
@@ -2256,7 +2271,7 @@ def refs_block(key, intro=None):
             out.append(f'<h3>{bi(en, cy)}</h3><ul>{"".join(lis)}</ul>')
     if not out:
         return ""
-    return (f'<aside class="refs" id="references" aria-labelledby="refs-h"><h2 id="refs-h">{bi("Further reading and references", "Darllen pellach a chyfeiriadau")}</h2>'
+    return (buy_books(r["items"]) + f'<aside class="refs" id="references" aria-labelledby="refs-h"><h2 id="refs-h">{bi("Further reading and references", "Darllen pellach a chyfeiriadau")}</h2>'
             f'<p class="refs-i">{bi(*(intro or ("The old texts and the historians’ books behind this page, for anyone who wants to go further. Any library in Wales can find them for you.", "Yr hen destunau a llyfrau’r haneswyr y tu ôl i’r dudalen hon, i unrhyw un sydd am fynd ymhellach. Gall unrhyw lyfrgell yng Nghymru eu cael i chi.")))}</p>'
             + "".join(out) + f'<p class="refs-all"><a href="books-and-authors.html">{bi("Every book on the site, with its authors", "Pob llyfr ar y wefan, gyda’u hawduron")} →</a></p></aside>')
 
