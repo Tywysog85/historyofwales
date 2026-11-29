@@ -13,8 +13,8 @@ NEWS = [
      "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",
      "place-stilltud-church.html"),
     ("2026-11-29", "Urien at Lindisfarne and seven more pages grown to ten minutes", "Urien yn Lindisfarne a saith tudalen arall wedi tyfu i ddeg munud",
-     "Eight pages people read today, now full ten-minute reads in English and Cymraeg: Urien of Rheged and the siege of Lindisfarne, Taliesin’s Buarth Beirdd, Gwalchmai ap Gwyar, the Laws in Wales Acts, Parc le Breos on Gower, the Welch Regiment in Korea and John Jones Seryddwr, the astronomer of the slate quay at Bangor.",
-     "Wyth tudalen a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: Urien Rheged a’r gwarchae ar Lindisfarne, Buarth Beirdd Taliesin, Gwalchmai ap Gwyar, y Deddfau Uno, Parc le Breos yng Ngŵyr, y Gatrawd Gymreig yng Nghorea a John Jones Seryddwr, seryddwr cei llechi Bangor.",
+     "Eight pages people read today, now full ten-minute reads in English and Cymraeg: Urien of Rheged besieging Lindisfarne, the siege of Ynys Metcaut (Lindisfarne) on its own battle page, Taliesin’s Buarth Beirdd, Gwalchmai ap Gwyar, the Laws in Wales Acts, Parc le Breos on Gower, the Welch Regiment in Korea and John Jones Seryddwr, the astronomer of the slate quay at Bangor.",
+     "Wyth tudalen a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: Urien Rheged yn gwarchae ar Lindisfarne, gwarchae Ynys Metcaut (Lindisfarne) ar ei thudalen frwydr ei hun, Buarth Beirdd Taliesin, Gwalchmai ap Gwyar, y Deddfau Uno, Parc le Breos yng Ngŵyr, y Gatrawd Gymreig yng Nghorea a John Jones Seryddwr, seryddwr cei llechi Bangor.",
      "event-urien-besieges-lindisfarne.html"),
     ("2026-11-28", "Newport Cathedral, the church of St Woolos", "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw",
      "The cathedral on Stow Hill: Gwynllyw, the king who became a saint, his Galilee chapel, the Norman arch on Roman columns from Caerleon, Jasper Tudor’s tower, the Chartists of 1839 in its churchyard and John Piper’s east window.",
@@ -1749,6 +1749,8 @@ NEWS = [
 GROUPS = {
     "town-rhymney.html": ['towns/rhymney', 'people/idris-davies', 'towns/hirwaun', 'towns/newport-pembrokeshire', 'people/tommy-farr'],
     "story-pen-gwyn.html": ['long-reads/pen-gwyn', 'long-reads/david-samwell'],
+    "event-urien-besieges-lindisfarne.html": ['events/urien-besieges-lindisfarne', 'battles/the-siege-of-ynys-metcaut-lindisfarne', 'texts/buarth-beirdd', 'people/gwalchmai',
+                                               'events/the-laws-in-wales-acts', 'places/parclebreos', 'battles/korea', 'people/john-jones-seryddwr'],
     # every line that brings two pages or more lists them (outside review, 28 Nov 2026, item 8)
     "library-giles-documents-lives-of-gildas.html": ['library/giles-documents-bede', 'library/giles-documents-richard', 'library/giles-documents-lives-of-gildas'],
     "battle-ceri.html": ['battles/ceri', 'battles/radnor'],

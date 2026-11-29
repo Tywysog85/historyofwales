@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Audit fixes of 29 Nov 2026: four small tools
+- Census in the family-history finder: `data-every="10"` on a record makes only its exact years match; other years show it under "nearby" with "Nearest: 1901 and 1911" (`src/family.py`).
+- A battle linked from a place where it wasn't fought: add it to `CONNECTED` in `src/battlepages.py` (own label, "Events connected with this place").
+- A second special-dates plan on a day out: `DECEMBER` in `src/visitplan.py` (same shape as `WINTER`).
+- Source chips work without scripts: `cites.chip()` adds a `<noscript>` link per source; quiz-sheet tradition notes are `QUIZ_TRAD` in `build.py`.
+
 ### Bookshop.org buy links (29 Nov 2026)
 - In-print books get a "Buy the books behind this page" card above the reference list: add a line (author part, exact refs title, ISBN-13) to `BOOKS` in `src/bookshop.py`.
 - Links are `https://uk.bookshop.org/a/18907/<ISBN>` (18907 = Ifan's affiliate ID); `rel="sponsored"`; the card says the site earns a small amount.

@@ -1302,8 +1302,12 @@ def chip(ks, cy=False, prefix="cite", seen=None):
     word = ("Ffynhonnell" if len(srcs) == 1 else "Ffynonellau") if cy else ("Source" if len(srcs) == 1 else "Sources")
     aria = f"{word}: " + "; ".join(s["short"][i] for s in srcs)
     key = tuple(ks)
+    # without scripts the button does nothing, so each source with an address also gets a plain link (audit, 29 Nov 2026);
+    # the button is hidden then (html has no "js" class), and readers with scripts see only the button and its card
+    nj = [f'<a class="cite-nj" href="{e((s.get("url_cy") or s["url"]) if cy else s["url"])}" rel="noopener">{e(s["short"][i])} ↗</a>' for s in srcs if s.get("url")]
+    nj, njc = (f'<noscript>{" ".join(nj)}</noscript>', " has-nj") if nj else ("", "")
     if seen is not None and key in seen:
-        return (f'<span class="cite-w"><button type="button" class="cite" aria-expanded="false" aria-controls="{seen[key]}" aria-label="{e(aria)}" data-cite>{e(label)}</button></span>')
+        return (f'<span class="cite-w"><button type="button" class="cite{njc}" aria-expanded="false" aria-controls="{seen[key]}" aria-label="{e(aria)}" data-cite>{e(label)}</button>{nj}</span>')
     _n[0] += 1
     pid = f"{prefix}-{_n[0]}"
     if seen is not None:
@@ -1320,7 +1324,7 @@ def chip(ks, cy=False, prefix="cite", seen=None):
         items += (f'<span class="cite-i" data-k="{e(k)}"><span class="cite-t">{title}</span><span class="cite-by">{e(s["by"][i] if isinstance(s["by"], tuple) else s["by"])}{eng}</span>'
                   f'{note}</span>')
     # a real button (it opens the card; the card holds the links), so Space and Enter both work and screen readers hear "button, collapsed"
-    return (f'<span class="cite-w"><button type="button" class="cite" aria-expanded="false" aria-controls="{pid}" aria-label="{e(aria)}" data-cite>{e(label)}</button>'
+    return (f'<span class="cite-w"><button type="button" class="cite{njc}" aria-expanded="false" aria-controls="{pid}" aria-label="{e(aria)}" data-cite>{e(label)}</button>{nj}'
             f'<span class="cite-pop" id="{pid}" role="note" hidden><span class="cite-h">{e(word)}</span>{items}'
             f'<button type="button" class="cite-x" aria-label="{"Cau" if cy else "Close"}">×</button></span></span>')
 
@@ -1387,6 +1391,8 @@ CSS = """
   background: var(--slate-2); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 40px rgba(0,0,0,.45);
   font-family: var(--f-body); font-size: .86rem; line-height: 1.45; font-weight: 400; letter-spacing: 0; word-spacing: 0; color: var(--ink) }
 .cite-pop[hidden] { display: none }
+html:not(.js) .cite.has-nj { display: none }
+.cite-nj { font-size: .78em; white-space: nowrap }
 .cite-h { font-family: var(--f-mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted) }
 .cite-i { display: grid; gap: .2rem }
 .cite-i + .cite-i { padding-top: .7rem; border-top: 1px solid var(--line) }

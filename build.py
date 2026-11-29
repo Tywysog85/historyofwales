@@ -1909,7 +1909,7 @@ def place_page(pl):
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
-            + BP.section_for(BP.for_place(pl), "Battles fought here", "Brwydrau a ymladdwyd yma")  # src/battlepages.py
+            + BP.section_for(BP.for_place(pl), "Battles fought here", "Brwydrau a ymladdwyd yma") + BP.connected_for(pl)  # src/battlepages.py
             + set_block(f"place:{pid}")
             + section(f'<div class="era-places">{"".join(place_tile(x) for x in near)}</div>', "Historic places nearby", "Lleoedd hanesyddol gerllaw")
             + section(TOWNP.around(pl["lat"], pl["lon"], pl, f"map.html#lle-{pid}"), "Around here", "O amgylch y lle"))
@@ -1991,6 +1991,17 @@ def trails_index():
 
 
 # ---------- teachers ----------
+# Events dated by later tradition: the quiz sheet says so beside the question, with when the account was written (audit and Ifan, 29 Nov 2026)
+QUIZ_TRAD = {
+    "Brân Fendigaid brings the faith from Rome": (
+        "according to tradition, told in the Welsh Triads and Achau y Saint, printed in the Myvyrian Archaiology in 1801; Rice Rees dated it from AD 58 in 1836",
+        "yn ôl traddodiad, a adroddir yn y Trioedd ac Achau y Saint, a argraffwyd yn y Myvyrian Archaiology yn 1801; dyddiodd Rice Rees ef o 58 OC yn 1836"),
+    "Joseph of Arimathea comes to Ynys Wydrin": (
+        "according to tradition, told in the additions made at Glastonbury to William of Malmesbury’s history in the 1200s, and by John of Glastonbury in the 1300s",
+        "yn ôl traddodiad, a adroddir yn yr ychwanegiadau a wnaed yn Glastonbury at hanes William o Malmesbury yn y 1200au, a chan John o Glastonbury yn y 1300au"),
+}
+
+
 def quiz_sheet(era, n=10):
     evs = [ev for ev in D.EVENTS if ev[0] == era["id"]]
     pick, seen = [], set()
@@ -2001,7 +2012,7 @@ def quiz_sheet(era, n=10):
     pick = sorted(pick, key=lambda x: x[5])  # mixed order: alphabetical by title, not by date
     years = sorted(pick, key=lambda x: x[1])
     letters = "ABCDEFGHIJKL"
-    rows = "".join(f'<tr><td>{k + 1}</td><td>{bi(ev[5], ev[6])} {EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))}</td><td class="blank"></td></tr>' for k, ev in enumerate(pick))
+    rows = "".join(f'<tr><td>{k + 1}</td><td>{bi(ev[5], ev[6])}{f' <small class="muted">({bi(*QUIZ_TRAD[ev[5]])})</small>' if ev[5] in QUIZ_TRAD else ""} {EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))}</td><td class="blank"></td></tr>' for k, ev in enumerate(pick))
     bank = " · ".join(f"<b>{letters[k]}</b> {bi(year_label(ev), year_label(ev, True))}" for k, ev in enumerate(years))
     key = ", ".join(f"{k + 1}{letters[years.index(ev)]}" for k, ev in enumerate(pick))
     return (f'<div class="sheet-print"><h3 class="sheet-h">{bi(era["en"], era["cy"])}: {bi("match the event to the date", "parwch y digwyddiad â’r dyddiad")}</h3>'

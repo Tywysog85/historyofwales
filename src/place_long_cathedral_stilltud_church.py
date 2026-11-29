@@ -12,6 +12,17 @@ from person_long_common import src
 
 LONG, CITES = {}, {}
 
+CITES["sil-cadw-listing"] = src(
+    "Cadw listed building 13259", "Adeilad rhestredig Cadw 13259", "Church of St Illtud, Llantwit Major (listed building 13259)",
+    "Cadw, Welsh Government", "Cadw, Llywodraeth Cymru",
+    "The church consists of two sections, the eastern church with nave, aisles, chancel and west tower, and the west "
+    "parochial nave; a large chapel, the Galilee, now partly ruinous, is built against the west end; the most important "
+    "stones are the Samson Cross, rescued from the churchyard, and the Houelt stone.",
+    "Mae’r eglwys yn ddwy ran, yr eglwys ddwyreiniol â chorff, eiliau, cangell a thŵr gorllewinol, a chorff plwyf y gorllewin; "
+    "mae capel mawr, y Galilea, yn rhannol adfeiliedig, wedi’i godi yn erbyn y pen gorllewinol; y meini pwysicaf yw Croes "
+    "Samson, a achubwyd o’r fynwent, a maen Houelt.",
+    url="https://britishlistedbuildings.co.uk/300013259-church-of-st-illtud-llantwit-major")
+
 CITES["sic-lewis-church"] = src(
     "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary",
     "Lantwit-Major, or Llanilltydvawr: the college, the church and its stones, in A Topographical Dictionary of Wales",
@@ -53,7 +64,7 @@ CITES["sic-lewis-church"] = src(
 LONG["stilltud-church"] = dict(
     en=[
         "St Illtud’s Church, Eglwys Sant Illtud, stands in a hollow below the old town of Llanilltud Fawr, Llantwit Major, "
-        "in the Vale of Glamorgan. It stands on the place where Illtud founded his monastery and school about AD 500, "
+        "in the Vale of Glamorgan. It stands in Llantwit Major, home of Illtud’s community, where he founded his monastery and school about AD 500, "
         "believed to be the earliest centre of learning in Britain, and in its Galilee Chapel it keeps the finest "
         "collection of early Christian crosses and carved stones in Wales outside the National Museum.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Founded | By Illtud, about AD 500[[cite:g08-vale-stilltud,g08-dwb-illtud]]",
@@ -118,7 +129,7 @@ LONG["stilltud-church"] = dict(
         "Two of the stones carry the name of an abbot Samson, a later abbot than the saint of Dol, who held his name in "
         "honour. One, called St Illtud’s Cross, once stood on the north side of the church. On its western face it reads "
         "‘Crux Iltuti’, the cross of Illtud, with ‘Samson regis’ and ‘Samuel egisar’, Samuel the carver; on its eastern face, "
-        "‘Samson posuit hanc crucem pro anima ejus’, Samson set up this cross for his soul.[[cite:sic-lewis-church,g38-bg-illtud]] It belongs to a century or two after Illtud himself.[[cite:g38-bg-illtud]]",
+        "‘Samson posuit hanc crucem pro anima ejus’, Samson set up this cross for his soul.[[cite:sic-lewis-church,g38-bg-illtud]] This is the Samson Cross, also called the Illtyd Stone, and it was carved in the early tenth century, some four hundred years after Illtud himself.[[cite:g08-vale-stilltud]] It is a separate stone from the pillar that names Abbot Samson with Ithel the king, and the two are recorded apart.[[cite:sil-cadw-listing]]",
         "The other is the pillar of Samson, a stone nine feet tall. Its words say that in the name of God most high Samson "
         "the abbot prepared this cross of the Saviour for his own soul, and for the souls of Ithel the king, Artmail and "
         "Tecan.[[cite:st-samson-pillar,g08-vale-stilltud]] Together with the cross of Hywel, they are some 1,100 to 1,200 years "
@@ -152,7 +163,7 @@ LONG["stilltud-church"] = dict(
         "the stone that guarded the one who lay beneath. Behind the altar was a great figure carved in freestone, in the dress "
         "of the time of Henry VIII, said to be ‘Prince Richard Hopkins’.[[cite:sic-lewis-church]]",
         "## The Galilee Chapel",
-        "The old west church is now called the Galilee Chapel, and it has become the home of the stones. Here, out of the "
+        "The Galilee Chapel, built against the west end of the West Church, now houses the early medieval stones.[[cite:sil-cadw-listing]] Here, out of the "
         "weather, stand the Houelt Cross, the Samson Cross and the Samson Pillar, with the other carved stones of the old "
         "monastery.[[cite:g08-vale-stilltud]] The National Churches Trust calls it the finest collection of early Christian "
         "crosses and stones in Wales outside the National Museum, among them crosses to Welsh kings and to Saints Illtud and "
@@ -174,18 +185,18 @@ LONG["stilltud-church"] = dict(
         "across the sea in Brittany, where he is honoured as one of the saints who came from Wales.[[cite:g08-dwb-illtud]] "
         "His day is 6 November.[[cite:g38-bg-illtud]] But this is his own church, the mother of them all.",
         "## Visiting St Illtud’s",
-        "The church stands in its hollow below the town, on the ground where the scholars of Illtud gathered fifteen centuries ago. Nearby, on the edge of the town, are the remains of the Caermead Roman "
+        "The church stands in its hollow below the town, in Llantwit Major, home of Illtud’s community, where his scholars gathered fifteen centuries ago. Nearby, on the edge of the town, are the remains of the Caermead Roman "
         "villa, the largest in Glamorgan, found in 1887–88. It was a house built round two courtyards, about 78 metres by 73, with painted walls and a patterned mosaic floor in its north range and a suite of baths in its west, and its coins and pottery run from the second century to the fourth: the Britons of this coast were living in comfort here long before Illtud came.[[cite:g08-coflein-caermead]] Go inside, find the Galilee Chapel, and "
         "read the names cut in the stones: Illtud, Samson, Hywel, Ithel. They are some of the oldest written words in Wales, still standing in the church of the saint they name.",
-        "Fifteen centuries after Illtud gathered his scholars here, his church still stands on their ground. Kings and "
+        "Fifteen centuries after Illtud gathered his scholars here, his church still stands in their town. Kings and "
         "abbots raised their crosses in it, raiders burned it, the Normans gave its wealth away and Iolo dug its buried pillar "
         "out of the earth, and still it keeps the name of the knight who became the teacher of the saints. Llanilltud Fawr, "
         "the great church of Illtud, is rightly called the first school of Britain.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "-> place-llanilltud.html | Llantwit Major, Illtud’s monastery and town",
     ],
     cy=[
-        "Saif Eglwys Sant Illtud mewn pant islaw hen dref Llanilltud Fawr, ym Mro Morgannwg. Saif ar y fan lle sefydlodd "
-        "Illtud ei fynachlog a’i ysgol tua 500 OC, y credir mai hi oedd canolfan ddysg gynharaf Prydain, ac yn ei Chapel "
+        "Saif Eglwys Sant Illtud mewn pant islaw hen dref Llanilltud Fawr, ym Mro Morgannwg. Saif yn Llanilltud Fawr, cartref cymuned Illtud, lle sefydlodd "
+        "ef ei fynachlog a’i ysgol tua 500 OC, y credir mai hi oedd canolfan ddysg gynharaf Prydain, ac yn ei Chapel "
         "Galilea mae’n cadw’r casgliad gorau o groesau a meini cerfiedig Cristnogol cynnar yng Nghymru y tu allan i’r "
         "Amgueddfa Genedlaethol.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Sefydlwyd | Gan Illtud, tua 500 OC[[cite:g08-vale-stilltud,g08-dwb-illtud]]",
@@ -248,7 +259,7 @@ LONG["stilltud-church"] = dict(
         "Mae dau o’r meini’n dwyn enw abad o’r enw Samson, abad diweddarach na sant Dol, a anrhydeddai ei enw. Safai un, a "
         "elwir yn Groes Illtud, gynt ar ochr ogleddol yr eglwys. Ar ei hwyneb gorllewinol mae’n darllen ‘Crux Iltuti’, croes "
         "Illtud, gyda ‘Samson regis’ a ‘Samuel egisar’, Samuel y cerfiwr; ar ei hwyneb dwyreiniol, ‘Samson posuit hanc crucem "
-        "pro anima ejus’, gosododd Samson y groes hon er mwyn ei enaid.[[cite:sic-lewis-church,g38-bg-illtud]] Mae’n perthyn i ganrif neu ddwy ar ôl Illtud ei hun.[[cite:g38-bg-illtud]]",
+        "pro anima ejus’, gosododd Samson y groes hon er mwyn ei enaid.[[cite:sic-lewis-church,g38-bg-illtud]] Dyma Groes Samson, a elwir hefyd yn Garreg Illtud, ac fe’i cerfiwyd yn gynnar yn y ddegfed ganrif, ryw bedwar can mlynedd ar ôl Illtud ei hun.[[cite:g08-vale-stilltud]] Maen gwahanol yw hi i’r piler sy’n enwi’r Abad Samson gydag Ithel y brenin, a chofnodir y ddau ar wahân.[[cite:sil-cadw-listing]]",
         "Y llall yw piler Samson, maen naw troedfedd o uchder. Dywed ei eiriau i Samson yr abad, yn enw’r Duw goruchaf, "
         "baratoi’r groes hon i’r Gwaredwr er mwyn ei enaid ei hun, ac eneidiau Ithel y brenin, Artmail a Thecan.[[cite:st-samson-pillar,g08-vale-stilltud]] "
         "Ynghyd â chroes Hywel, maent rhwng 1,100 a 1,200 o flynyddoedd oed.[[cite:g08-vale-stilltud]]",
@@ -280,7 +291,7 @@ LONG["stilltud-church"] = dict(
         "heibio beidio â sathru’r maen a warchodai’r un a orweddai dano. Y tu ôl i’r allor roedd delw fawr wedi’i cherfio "
         "mewn carreg rydd, yng ngwisg oes Harri VIII, y dywedid mai ‘y Tywysog Richard Hopkins’ ydoedd.[[cite:sic-lewis-church]]",
         "## Capel Galilea",
-        "Gelwir yr hen eglwys orllewinol yn Gapel Galilea heddiw, ac mae wedi dod yn gartref i’r meini. Yma, allan o’r "
+        "Capel Galilea, a godwyd yn erbyn pen gorllewinol yr Eglwys Orllewinol, sy’n gartref heddiw i’r meini canoloesol cynnar.[[cite:sil-cadw-listing]] Yma, allan o’r "
         "tywydd, saif Croes Houelt, Croes Samson a Philer Samson, gyda meini cerfiedig eraill yr hen fynachlog.[[cite:g08-vale-stilltud]] "
         "Dywed yr Ymddiriedolaeth Eglwysi Genedlaethol mai hwn yw’r casgliad gorau o groesau a meini Cristnogol cynnar yng "
         "Nghymru y tu allan i’r Amgueddfa Genedlaethol, ac yn eu plith groesau i frenhinoedd Cymru ac i Illtud a Samson.[[cite:g83-nct-llanilltud]] "
@@ -301,10 +312,10 @@ LONG["stilltud-church"] = dict(
         "y môr yn Llydaw, lle caiff ei anrhydeddu’n un o’r saint a ddaeth o Gymru.[[cite:g08-dwb-illtud]] Ei ddydd yw 6 "
         "Tachwedd.[[cite:g38-bg-illtud]] Ond hon yw ei eglwys ei hun, mam y cyfan.",
         "## Ymweld ag Eglwys Illtud",
-        "Saif yr eglwys yn ei phant islaw’r dref, ar y tir lle ymgasglai ysgolheigion Illtud bymtheg canrif yn ôl. Gerllaw, ar gyrion y dref, mae olion fila Rufeinig Caermead, y fwyaf ym "
+        "Saif yr eglwys yn ei phant islaw’r dref, yn Llanilltud Fawr, cartref cymuned Illtud, lle ymgasglai ei ysgolheigion bymtheg canrif yn ôl. Gerllaw, ar gyrion y dref, mae olion fila Rufeinig Caermead, y fwyaf ym "
         "Morgannwg, a gafwyd yn 1887–88. Tŷ wedi’i godi o gwmpas dau gwrt ydoedd, tua 78 metr wrth 73, gyda muriau peintiedig a llawr mosaig patrymog yn ei res ogleddol a chyfres o faddonau yn ei res orllewinol, ac mae ei ddarnau arian a’i grochenwaith yn rhedeg o’r ail ganrif i’r bedwaredd: roedd Brythoniaid yr arfordir hwn yn byw’n gysurus yma ymhell cyn i Illtud ddod.[[cite:g08-coflein-caermead]] Ewch i mewn, chwiliwch am Gapel Galilea, a darllenwch yr "
         "enwau a dorrwyd yn y meini: Illtud, Samson, Hywel, Ithel. Maent ymhlith y geiriau ysgrifenedig hynaf yng Nghymru, yn dal i sefyll yn eglwys y sant a enwant.",
-        "Bymtheg canrif wedi i Illtud gasglu ei ysgolheigion yma, mae ei eglwys yn dal i sefyll ar eu tir. Cododd brenhinoedd "
+        "Bymtheg canrif wedi i Illtud gasglu ei ysgolheigion yma, mae ei eglwys yn dal i sefyll yn eu tref. Cododd brenhinoedd "
         "ac abadau eu croesau ynddi, llosgodd herwyr hi, rhoddodd y Normaniaid ei chyfoeth i ffwrdd a chloddiodd Iolo ei "
         "philer claddedig o’r ddaear, ac mae’n dal i gadw enw’r marchog a ddaeth yn athro’r saint. Gelwir Llanilltud Fawr, "
         "llan fawr Illtud, yn gywir yn ysgol gyntaf Prydain.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
