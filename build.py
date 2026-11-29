@@ -5821,11 +5821,13 @@ VIDEO_BLURBS = {
                                  "Sianel hanes a wnaed ym Mhowys: teyrnasoedd canoloesol Cymru, brenhinoedd coll, tiroedd a foddwyd a chorneli anghofiedig o hanes Cymru."),
     "UChaSOVV7bgdKCalTUCBOtKg": ("Cadw is the Welsh Government’s historic environment service, which cares for the castles, abbeys, courts and ancient monuments of Wales. Its videos fly over the great castles, rebuild lost buildings and tell of the princes, saints and women of Welsh history. Cadw makes almost every video in English and in Welsh, and the Welsh pages of this site show the Welsh one.",
                                  "Cadw yw gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru, sy’n gofalu am gestyll, abatai, llysoedd a henebion hynafol Cymru. Mae ei fideos yn hedfan dros y cestyll mawr, yn ailgodi adeiladau coll ac yn adrodd hanes tywysogion, seintiau a merched hanes Cymru. Mae Cadw yn gwneud bron pob fideo yn Gymraeg ac yn Saesneg, ac ar dudalennau Cymraeg y wefan hon fe welwch y fersiwn Gymraeg."),
+    "UCHrn5lixSN1Ru6yZK6Y7XMg": ("Graham Loveluck-Edwards, author of Historic Pubs of Wales and a broadcaster on Bro Radio, tells the history on the doorstep of Glamorgan: the saints Cadog and Dwynwen, Owain Glyndŵr at Coity, the lost towns of Kenfig and Candleston, King Arthur’s Stone on Gower, the Mari Lwyd and the old Welsh Christmas, and the folklore, pubs and churches of the Vale.",
+                                 "Mae Graham Loveluck-Edwards, awdur Historic Pubs of Wales a darlledwr ar Radio Bro, yn adrodd yr hanes ar garreg drws Morgannwg: y seintiau Cadog a Dwynwen, Owain Glyndŵr yng Nghoety, trefi coll Cynffig a Candleston, Maen Ceti ar Benrhyn Gŵyr, y Fari Lwyd a’r hen Nadolig Cymreig, a llên gwerin, tafarnau ac eglwysi’r Fro."),
 }
 
 
 def videos_page():
-    """videos.html: videos on the history of Wales from five YouTube channels Ifan chose (Cadw added 23 Nov 2026). Each video is a link to YouTube
+    """videos.html: videos on the history of Wales from six YouTube channels Ifan chose (Cadw added 23 Nov 2026, Graham Loveluck-Edwards 29 Nov 2026). Each video is a link to YouTube
     (nothing is embedded, so no YouTube cookies); the pictures are YouTube's own small stills, loaded only when seen."""
     chans = json.loads(read("videos.json"))
     first = 12   # newest videos shown as pictures; the rest in a plain list under them
@@ -5868,7 +5870,7 @@ def videos_page():
                     f'<ul class="vid-list">{"".join(item(v, False) for v in rest)}</ul></details>' if rest else "")
                  + "</section>")
     jump = "".join(f'<a href="#{e(c["id"])}">{e(c["name"])}</a>' for c in chans)
-    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from five channels on YouTube that I enjoy, among them Cadw’s own videos of the castles, abbeys and ancient sites of Wales. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o bum sianel ar YouTube rwy’n eu mwynhau, yn eu plith fideos Cadw ei hun am gestyll, abatai a safleoedd hynafol Cymru. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
+    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from six channels on YouTube that I enjoy, among them Cadw’s own videos of the castles, abbeys and ancient sites of Wales. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o chwe sianel ar YouTube rwy’n eu mwynhau, yn eu plith fideos Cadw ei hun am gestyll, abatai a safleoedd hynafol Cymru. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
              f'<p>{bi("The videos are the work of their makers, and the views in them are theirs. For the story told on this site, start with", "Gwaith eu gwneuthurwyr yw’r fideos, a’u barn hwy sydd ynddynt. Am yr hanes a adroddir ar y wefan hon, dechreuwch gyda")} '
              f'<a href="wales-in-10.html">{bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</a>{bi(", the", ", y")} <a href="timeline.html">{bi("Timeline", "Llinell amser")}</a> '
              f'{bi("or", "neu")} <a href="person-arthur.html">{bi("King Arthur", "y Brenin Arthur")}</a>.</p>'
@@ -5879,11 +5881,11 @@ def videos_page():
           'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li.getAttribute("data-t").indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
           'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});document.querySelector(".vid-none").hidden=n>0})})()</script>')
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Watch", "Gwylio", "Videos on the history of Wales", "Fideos am hanes Cymru",
-                 f"{total} videos from five YouTube channels: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
-                 f"{total} o fideos o bum sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid, cestyll Cymru a’i lleoedd cudd.", art="book")
+                 f"{total} videos from six YouTube channels: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
+                 f"{total} o fideos o chwe sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid, cestyll Cymru a’i lleoedd cudd.", art="book")
             + section(f'<div class="narrow vid-intro">{intro}</div>{body}{js}', top=True))
     return page("videos.html", "Videos on the history of Wales · History of Wales",
-                f"{total} videos on the history of Wales from five YouTube channels, Cadw among them: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
+                f"{total} videos on the history of Wales from six YouTube channels, Cadw among them: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
                 main, era="today", track="videos")
 
 

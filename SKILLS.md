@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Adding a YouTube channel when watch pages are blocked (29 Nov 2026)
+`yt-dlp --flat-playlist -J <channel>/videos` still lists ids, titles and lengths, but watch pages now answer the cloud with Google's "sorry" page, so dates come only from the RSS feed (`feeds/videos.xml?channel_id=`, newest 15); older videos go in with no `date` (the page then shows only the length). Leave out non-history videos, add the blurb to `VIDEO_BLURBS`, and change "five/six channels" wording in `videos_page()`.
+
 ### Bookshop.org buy links (29 Nov 2026)
 - In-print books get a "Buy the books behind this page" card above the reference list: add a line (author part, exact refs title, ISBN-13) to `BOOKS` in `src/bookshop.py`.
 - Links are `https://uk.bookshop.org/a/18907/<ISBN>` (18907 = Ifan's affiliate ID); `rel="sponsored"`; the card says the site earns a small amount.
