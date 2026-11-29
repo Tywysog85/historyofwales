@@ -1747,6 +1747,9 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "text-canu-heledd.html": ['texts/canu-heledd', 'texts/pen-urien', 'texts/llywarch-a-maen', 'texts/lluest-cadwallon', 'texts/anrheg-urien'],
+    "text-preiddeu-annwfn.html": ['texts/preiddeu-annwfn', 'texts/cad-goddau', 'texts/armes-prydein-fawr', 'texts/armes-prydein-fechan', 'texts/prif-gyfarch-taliesin', 'texts/cadair-teyrnon', 'texts/cadair-ceridwen', 'texts/edmyg-dinbych', 'texts/trawsganu-cynan-garwyn', 'texts/marwnad-cunedda', 'texts/marwnad-uthr-pendragon', 'texts/marwnad-dylan', 'texts/mabgyfreu-taliesin', 'texts/gwawd-lludd-y-mawr', 'texts/ymarwar-lludd-bychan', 'texts/cerdd-am-feib-llyr'],
+    "text-y-gododdin.html": ['texts/y-gododdin', 'texts/pais-dinogad', 'texts/gwarchan-adebon', 'texts/gwarchan-cynfelyn', 'texts/gwarchan-maelderw', 'texts/gwarchan-tudfwlch', 'texts/gwaith-argoed-llwyfain', 'texts/gwaith-gwenystrad', 'texts/urien-yrechwydd', 'texts/canu-i-urien', 'texts/dadolwch-urien', 'texts/yspeil-taliesin', 'texts/eg-gorffowys', 'texts/marwnad-owain'],
     "town-rhymney.html": ['towns/rhymney', 'people/idris-davies', 'towns/hirwaun', 'towns/newport-pembrokeshire', 'people/tommy-farr'],
     "story-pen-gwyn.html": ['long-reads/pen-gwyn', 'long-reads/david-samwell'],
     "event-urien-besieges-lindisfarne.html": ['events/urien-besieges-lindisfarne', 'battles/the-siege-of-ynys-metcaut-lindisfarne', 'texts/buarth-beirdd', 'people/gwalchmai',
