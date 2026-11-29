@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
+     "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
+     "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",
+     "place-stilltud-church.html"),
     ("2026-11-29", "Urien at Lindisfarne and seven more pages grown to ten minutes", "Urien yn Lindisfarne a saith tudalen arall wedi tyfu i ddeg munud",
      "Eight pages people read today, now full ten-minute reads in English and Cymraeg: Urien of Rheged and the siege of Lindisfarne, Taliesin’s Buarth Beirdd, Gwalchmai ap Gwyar, the Laws in Wales Acts, Parc le Breos on Gower, the Welch Regiment in Korea and John Jones Seryddwr, the astronomer of the slate quay at Bangor.",
      "Wyth tudalen a ddarllenwyd heddiw, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: Urien Rheged a’r gwarchae ar Lindisfarne, Buarth Beirdd Taliesin, Gwalchmai ap Gwyar, y Deddfau Uno, Parc le Breos yng Ngŵyr, y Gatrawd Gymreig yng Nghorea a John Jones Seryddwr, seryddwr cei llechi Bangor.",

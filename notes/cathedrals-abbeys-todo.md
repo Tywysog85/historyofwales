@@ -50,4 +50,5 @@ a place line first (src/data.py or places2/3, with picture). Words in brackets =
 
 ## Count on 28 Nov 2026
 About 50 places in all. On the site already: 20 (1 at ten minutes: St Davids; 19 shorter). To add: about 30.
+Churches done: St Illtud’s, Llantwit Major (place stilltud-church, 29 Nov, 10 min).
 Then: the most historic churches (Partrishow, Llangar, Rug, Pennant Melangell, St Teilo's and more; see long read old-churches).

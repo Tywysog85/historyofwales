@@ -1601,3 +1601,8 @@ LONG["Offa’s Dyke"] = dict(
     ],
     refs=[FOX_OFFA, HILL_WORTHINGTON, ANNALES, CADW],
 )
+
+
+# St Illtud's Church has its own page (Ifan, 29 Nov 2026)
+LONG["The school of Illtud"]["en"].append("-> place-stilltud-church.html | St Illtud’s Church, where the school stood")
+LONG["The school of Illtud"]["cy"].append("-> place-stilltud-church.html | Eglwys Sant Illtud, lle safai’r ysgol")
