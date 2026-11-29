@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Ten-minute top-ups: check which person an id means (29 Nov 2026)
+- Some ids are not who the name suggests: `person:gwalchmai` is Arthur's nephew Gwalchmai ap Gwyar; the poet is `gwalchmai-ap-meilyr` (see `src/people2k.py`). Read the built page (`page.py people/<id>`) before briefing helpers.
+- Event keys are the exact title in `src/events2.py`/`data.py` (`event:Urien besieges Lindisfarne`, lower-case b), not the Title-Cased h1.
+- Battle titles in `src/seo_gsc.py` use the page's slug (`battle-korea.html`), not the battle id (`korea1951`).
+
 ### Reordering the Menu and phone bottom bar (29 Nov 2026)
 - Phone bottom bar: `tabbar` in `nav()` in `build.py` (the `tab(...)` calls, left to right). Menu big list and the home words band: `NAV_BIG` order; old top-bar order: `NAV_TOP`.
 - Swap all three together so phone and PC agree (Timeline now before The Twelve Ages). Home cards (`index` cards) are Ifan's own order: leave them unless he asks.
