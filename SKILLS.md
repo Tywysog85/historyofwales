@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Archive links never wrapped twice (29 Nov 2026)
+- `src/linkfix.py` MOVED now runs as one regex pass, longest address first, skipping any address already inside a `web.archive.org/web/<digits>/` copy. Replacing one by one wrapped the UCL stone links (database/ prefix) inside a second archive copy.
+- Check: `grep -c "/web/[0-9]*/https://web.archive" _site/en/places/stilltud-church.html` gives 0.
+
 ### Site-search words in GoatCounter (29 Nov 2026)
 - `src/static/search.js` `logQ()` sends `search: <words>` as a GoatCounter event (lower-cased, trimmed, max 60 letters) 1.5 s after typing stops, on Enter or on a result click; once per term per page view, nothing about who.
 - See them: GoatCounter dashboard, type "search" in Filter paths. Privacy line on /en/about and /cy/about.
