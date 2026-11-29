@@ -1,29 +1,29 @@
 {
  "site": "https://historyofwales.cymru/",
- "newest_day": "2026-11-26",
+ "newest_day": "2026-11-29",
  "this_week": {
-  "impressions": 620,
-  "clicks": 15,
-  "ctr_percent": 2.42,
-  "avg_position": 21.8,
-  "start": "2026-11-20",
-  "end": "2026-11-26"
+  "impressions": 116,
+  "clicks": 2,
+  "ctr_percent": 1.72,
+  "avg_position": 25.3,
+  "start": "2026-11-23",
+  "end": "2026-11-29"
  },
  "last_week": {
-  "impressions": 1669,
-  "clicks": 18,
-  "ctr_percent": 1.08,
+  "impressions": 2220,
+  "clicks": 33,
+  "ctr_percent": 1.49,
   "avg_position": 19.2,
-  "start": "2026-11-13",
-  "end": "2026-11-19"
+  "start": "2026-11-16",
+  "end": "2026-11-22"
  },
  "since_start": {
-  "impressions": 2295,
-  "clicks": 33,
-  "ctr_percent": 1.44,
-  "avg_position": 19.9,
+  "impressions": 2355,
+  "clicks": 35,
+  "ctr_percent": 1.49,
+  "avg_position": 19.7,
   "start": "2026-11-09",
-  "end": "2026-11-26"
+  "end": "2026-11-29"
  },
  "days": [
   {
@@ -130,263 +130,41 @@
   },
   {
    "day": "2026-11-26",
-   "impressions": 3,
+   "impressions": 9,
    "clicks": 0,
-   "position": 80
+   "position": 40.9
+  },
+  {
+   "day": "2026-11-27",
+   "impressions": 31,
+   "clicks": 0,
+   "position": 8.0
+  },
+  {
+   "day": "2026-11-28",
+   "impressions": 23,
+   "clicks": 2,
+   "position": 15.5
+  },
+  {
+   "day": "2026-11-29",
+   "impressions": 0,
+   "clicks": 0,
+   "position": 0
   }
  ],
  "searches": [
   {
-   "search": "port eynon",
-   "clicks": 0,
-   "impressions": 41,
-   "position": 6
-  },
-  {
-   "search": "cad goddeu",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 6.9
-  },
-  {
-   "search": "waldo williams",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 3.9
-  },
-  {
-   "search": "aberdare",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 81.4
-  },
-  {
-   "search": "brymbo",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 11.2
-  },
-  {
-   "search": "milford haven",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 57
-  },
-  {
-   "search": "aberdare wales uk",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 13.2
-  },
-  {
-   "search": "aberdaugleddau",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 8.5
-  },
-  {
-   "search": "blaenau ffestiniog",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 71.5
-  },
-  {
-   "search": "llantrisant",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 29.5
-  },
-  {
-   "search": "owain gwynedd",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 8.2
-  },
-  {
-   "search": "cas-gwent",
+   "search": "history of wales",
    "clicks": 0,
    "impressions": 3,
-   "position": 54.7
+   "position": 74.7
   },
   {
-   "search": "cerys matthews",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 8
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 2.3
-  },
-  {
-   "search": "gorseinon",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 11
-  },
-  {
-   "search": "iolo morganwg",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 3.3
-  },
-  {
-   "search": "milford haven wales",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 46.7
-  },
-  {
-   "search": "pont y borth",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 46.7
-  },
-  {
-   "search": "saint patrick welsh",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 24.7
-  },
-  {
-   "search": "welsh prince",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 70.3
-  },
-  {
-   "search": "woodbury hill battle",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 6.5
-  },
-  {
-   "search": "abercarn",
+   "search": "wales history",
    "clicks": 0,
    "impressions": 2,
-   "position": 3
-  },
-  {
-   "search": "aberdaron",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 65
-  },
-  {
-   "search": "aberfan",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 66
-  },
-  {
-   "search": "briton ferry port talbot",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 67.5
-  },
-  {
-   "search": "catherine zeta",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 42.5
-  },
-  {
-   "search": "cetill",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6.5
-  },
-  {
-   "search": "chepstow wales",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 73.5
-  },
-  {
-   "search": "cilmeri",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 19
-  },
-  {
-   "search": "dolwyddelan",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 79.5
-  },
-  {
-   "search": "dolwyddelan castle",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 49
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau *",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau * *",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "search": "ewloe",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 89.5
-  },
-  {
-   "search": "llangollen eisteddfod",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 40.5
-  },
-  {
-   "search": "pen-y-bont ar ogwr",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 52
-  },
-  {
-   "search": "pont y berem",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 62
-  },
-  {
-   "search": "rhayader",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 67.5
-  },
-  {
-   "search": "rob brydon son",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 59.5
-  },
-  {
-   "search": "swansea bombing ww2",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 70.5
-  },
-  {
-   "search": "woodbury hill owain glyndwr",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 2
-  },
-  {
-   "search": "aberdaugleddau meaning",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
+   "position": 84
   },
   {
    "search": "ann griffiths",
@@ -395,184 +173,10 @@
    "position": 76
   },
   {
-   "search": "barclodiad y gawres",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 68
-  },
-  {
-   "search": "blaenau ffestiniog united kingdom",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 36
-  },
-  {
-   "search": "blaenau ffestiniog wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 89
-  },
-  {
-   "search": "bridgend",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 19
-  },
-  {
-   "search": "bridgend in wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 64
-  },
-  {
-   "search": "bridgend wales united kingdom",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 63
-  },
-  {
    "search": "caernarfon archives",
    "clicks": 0,
    "impressions": 1,
    "position": 75
-  },
-  {
-   "search": "caernarfon castle wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 90
-  },
-  {
-   "search": "caernarfonshire",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 72
-  },
-  {
-   "search": "cambria wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 62
-  },
-  {
-   "search": "cardigan wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 18
-  },
-  {
-   "search": "cas gwent",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 14
-  },
-  {
-   "search": "casgwent",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 13
-  },
-  {
-   "search": "castell y bere",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 71
-  },
-  {
-   "search": "catherine zeta jones ethnicity",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 68
-  },
-  {
-   "search": "catherine zeta jones parents",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "catherine zeta jones wiek",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 82
-  },
-  {
-   "search": "catherine zeta-jones",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 58
-  },
-  {
-   "search": "catherine zeta-jones ethnicity",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 68
-  },
-  {
-   "search": "ceindrech",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 69
-  },
-  {
-   "search": "coedlan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "crymych",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "cwm einion",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 88
-  },
-  {
-   "search": "cymru wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 90
-  },
-  {
-   "search": "daffyd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau * * * * *",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "ffestiniog blaenau",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 14
-  },
-  {
-   "search": "gellinudd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "search": "geraint thomas tour de france win",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "search": "green lane ewloe",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 85
   },
   {
    "search": "gweriniaeth cymru",
@@ -581,10 +185,10 @@
    "position": 93
   },
   {
-   "search": "haven milford haven",
+   "search": "history about wales",
    "clicks": 0,
    "impressions": 1,
-   "position": 12
+   "position": 83
   },
   {
    "search": "history of the welsh",
@@ -593,256 +197,10 @@
    "position": 84
   },
   {
-   "search": "history of wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 78
-  },
-  {
-   "search": "history of wales uk",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "history of welsh",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 85
-  },
-  {
-   "search": "ian rush wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 63
-  },
-  {
-   "search": "library of wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 22
-  },
-  {
-   "search": "llancarfan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 91
-  },
-  {
-   "search": "llanfairpwll",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 13
-  },
-  {
-   "search": "llanfihangel talyllyn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 67
-  },
-  {
-   "search": "llangollen wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 14
-  },
-  {
-   "search": "llangollen wales uk",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 66
-  },
-  {
-   "search": "llanvihangel crucorney",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "search": "llewelyn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "llyfrgell genedlaethol cymru national library of wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "lord rhys eisteddfod",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "search": "madog",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 57
-  },
-  {
-   "search": "mark williams snooker club",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "search": "mark williams snooker player",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 71
-  },
-  {
-   "search": "merthyr tydfil merthyr tudful",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "milford haven in welsh",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 56
-  },
-  {
-   "search": "milford haven waterway",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 69
-  },
-  {
-   "search": "milford wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 60
-  },
-  {
-   "search": "mynydd drumau",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "search": "myuwed",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "search": "pembroke wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 54
-  },
-  {
    "search": "pen talar",
    "clicks": 0,
    "impressions": 1,
    "position": 2
-  },
-  {
-   "search": "penyberth fire",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "search": "phil bennett",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "search": "pilleth",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 44
-  },
-  {
-   "search": "pontypool",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 56
-  },
-  {
-   "search": "pontypool united kingdom",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 16
-  },
-  {
-   "search": "port talbot",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "port talbot in welsh",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "port talbot port",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 74
-  },
-  {
-   "search": "port talbot port talbot",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 79
-  },
-  {
-   "search": "rhayader wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 86
-  },
-  {
-   "search": "rhuddlan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 15
-  },
-  {
-   "search": "rob brydon",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 13
-  },
-  {
-   "search": "sentence castle",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 62
-  },
-  {
-   "search": "sir terry matthews",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "st patrick was welsh",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "search": "tjuren från wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 63
-  },
-  {
-   "search": "tonypandy",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
   },
   {
    "search": "was st patrick welsh",
@@ -851,468 +209,150 @@
    "position": 76
   },
   {
-   "search": "welsh history",
+   "search": "woodbury hill battle",
    "clicks": 0,
    "impressions": 1,
-   "position": 77
-  },
-  {
-   "search": "welsh queens",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 46
-  },
-  {
-   "search": "welsh tour de france winner",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "search": "william salesbury",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "wysg",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 67
-  },
-  {
-   "search": "y felinheli",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 78
-  },
-  {
-   "search": "zeta jones catherine",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 61
+   "position": 11
   }
  ],
  "pages": [
   {
-   "page": "/cy/trefi/port-eynon",
-   "clicks": 0,
-   "impressions": 41,
-   "position": 6
-  },
-  {
-   "page": "/en/towns/milford-haven",
-   "clicks": 0,
-   "impressions": 25,
-   "position": 28
-  },
-  {
-   "page": "/cy/trefi/aberdare",
-   "clicks": 0,
-   "impressions": 16,
-   "position": 49.6
-  },
-  {
-   "page": "/en/battles/woodbury-hill",
-   "clicks": 2,
-   "impressions": 15,
-   "position": 3.7
-  },
-  {
-   "page": "/en/towns/blaenau-ffestiniog",
-   "clicks": 0,
-   "impressions": 13,
-   "position": 41.6
-  },
-  {
-   "page": "/en/towns/chepstow",
-   "clicks": 0,
-   "impressions": 12,
-   "position": 18.4
-  },
-  {
    "page": "/",
-   "clicks": 1,
-   "impressions": 10,
-   "position": 41.2
-  },
-  {
-   "page": "/en/timeline",
    "clicks": 0,
-   "impressions": 10,
-   "position": 8.1
+   "impressions": 42,
+   "position": 16.3
   },
   {
-   "page": "/cy/pobl/waldo-williams",
+   "page": "/en/books/annales",
    "clicks": 0,
-   "impressions": 9,
-   "position": 13.3
+   "impressions": 34,
+   "position": 5.4
   },
   {
-   "page": "/cy/trefi/port-talbot",
+   "page": "/en/legends/dwynwen",
    "clicks": 0,
-   "impressions": 9,
-   "position": 73.2
+   "impressions": 34,
+   "position": 7.6
   },
   {
-   "page": "/en/towns/rhayader",
+   "page": "/en/places/rhuddlan",
    "clicks": 0,
-   "impressions": 9,
-   "position": 28.7
-  },
-  {
-   "page": "/en/towns/pontypool",
-   "clicks": 1,
-   "impressions": 8,
-   "position": 13.1
-  },
-  {
-   "page": "/cy/llyfrgell/enwogion-cymru",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 1.5
-  },
-  {
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 61.9
-  },
-  {
-   "page": "/en/texts/llywelyn-fardd-cadfan",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 6.9
-  },
-  {
-   "page": "/en/towns/bridgend",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 38.4
-  },
-  {
-   "page": "/cy/lleoedd/menai",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 25.8
-  },
-  {
-   "page": "/cy/trefi/gorseinon",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 23.2
-  },
-  {
-   "page": "/en/battles/abergavenny",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 1
-  },
-  {
-   "page": "/en/people/patrick",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 28.5
-  },
-  {
-   "page": "/en/texts/maelgwn",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 7.3
-  },
-  {
-   "page": "/en/events/welsh-in-the-census",
-   "clicks": 1,
-   "impressions": 5,
-   "position": 6.4
-  },
-  {
-   "page": "/cy/lleoedd/caernarfon",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 31.6
-  },
-  {
-   "page": "/cy/trefi/brymbo",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 11.2
-  },
-  {
-   "page": "/en/battles/dyfed-raided",
-   "clicks": 0,
-   "impressions": 5,
+   "impressions": 34,
    "position": 6.6
   },
   {
-   "page": "/en/towns/llantrisant",
+   "page": "/en/texts/drudwas",
    "clicks": 0,
-   "impressions": 5,
-   "position": 25.2
+   "impressions": 34,
+   "position": 2.8
   },
   {
-   "page": "/en/texts/bleddyn",
-   "clicks": 2,
-   "impressions": 4,
-   "position": 2.5
-  },
-  {
-   "page": "/cy/digwyddiadau/owain-gwynedd-dies",
+   "page": "/cy/brwydrau/dettingen",
    "clicks": 0,
-   "impressions": 4,
-   "position": 8.2
+   "impressions": 31,
+   "position": 3.9
   },
   {
-   "page": "/cy/digwyddiadau/the-menai-bridge",
+   "page": "/en/battles/kidwelly",
    "clicks": 0,
-   "impressions": 4,
-   "position": 20.5
+   "impressions": 30,
+   "position": 8.8
   },
   {
-   "page": "/cy/lleoedd/dolwyddelan",
+   "page": "/cy/trefi/porthcawl",
    "clicks": 0,
-   "impressions": 4,
-   "position": 64.2
+   "impressions": 28,
+   "position": 2
   },
   {
-   "page": "/cy/pobl/cerys-matthews",
+   "page": "/cy/trefi/whitland",
    "clicks": 0,
-   "impressions": 4,
-   "position": 7.8
+   "impressions": 20,
+   "position": 5.2
   },
   {
-   "page": "/cy/pobl/iolo-morganwg",
+   "page": "/cy/pynciau/sport",
+   "clicks": 0,
+   "impressions": 17,
+   "position": 9.2
+  },
+  {
+   "page": "/en/towns/talley",
+   "clicks": 0,
+   "impressions": 13,
+   "position": 8.8
+  },
+  {
+   "page": "/cy/pobl/ciwa",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 9.7
+  },
+  {
+   "page": "/en/places/parclebreos",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 7.6
+  },
+  {
+   "page": "/en/texts/buarth-beirdd",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 9.5
+  },
+  {
+   "page": "/cy/brwydrau/namur",
    "clicks": 0,
    "impressions": 4,
    "position": 5
   },
   {
-   "page": "/cy/trefi/aberdaron",
+   "page": "/cy/llyfrau/computus",
    "clicks": 0,
    "impressions": 4,
-   "position": 34.8
+   "position": 8
   },
   {
-   "page": "/cy/trefi/llanfihangel-yng-ngwynfa",
+   "page": "/en/books-and-authors",
    "clicks": 0,
    "impressions": 4,
-   "position": 40.8
+   "position": 9
   },
   {
-   "page": "/cy/trefi/overton-on-dee",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 2.2
-  },
-  {
-   "page": "/cy/trefi/pontypool",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 31.8
-  },
-  {
-   "page": "/en/texts/dares",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 9.8
-  },
-  {
-   "page": "/en/kings/ergyng",
-   "clicks": 2,
-   "impressions": 3,
-   "position": 6.7
-  },
-  {
-   "page": "/cy/brwydrau/llechryd",
-   "clicks": 0,
+   "page": "/en/battles/woodbury-hill",
+   "clicks": 1,
    "impressions": 3,
    "position": 4.3
   },
   {
-   "page": "/cy/digwyddiadau/the-tywyn-stone",
+   "page": "/en/battles/abergavenny",
    "clicks": 0,
    "impressions": 3,
-   "position": 8.7
+   "position": 1
   },
   {
-   "page": "/cy/oesoedd/kings",
+   "page": "/en/long-reads/protest",
    "clicks": 0,
    "impressions": 3,
-   "position": 9.3
+   "position": 10
   },
   {
-   "page": "/cy/pobl/rob-brydon",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 44
-  },
-  {
-   "page": "/cy/trefi/bridgend",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 39
-  },
-  {
-   "page": "/cy/trefi/llanfair-caereinion",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 3.7
-  },
-  {
-   "page": "/en/battles/cuneddas-sons-drive-out-the-irish",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 7.7
-  },
-  {
-   "page": "/en/books/aneirin",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 15.3
-  },
-  {
-   "page": "/en/events/geraint-thomas-wins-the-tour",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 17
-  },
-  {
-   "page": "/en/events/the-king-who-became-prince",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 70.3
-  },
-  {
-   "page": "/en/further-reading",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 8.3
-  },
-  {
-   "page": "/en/kings/meirionnydd",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6.3
-  },
-  {
-   "page": "/en/laws",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6.3
-  },
-  {
-   "page": "/en/library/lives-of-the-saints-illtud",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 5.3
-  },
-  {
-   "page": "/en/places/ewloe",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 88
-  },
-  {
-   "page": "/en/places/strataflorida",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 2
-  },
-  {
-   "page": "/en/teachers/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 3.3
-  },
-  {
-   "page": "/en/texts/annales-glyndwr",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 3.3
-  },
-  {
-   "page": "/en/texts/third-triads",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 9
-  },
-  {
-   "page": "/person-yr-arglwydd-rhys.html",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 12.7
-  },
-  {
-   "page": "/en/texts/eagle",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 2
-  },
-  {
-   "page": "/cy/brwydrau/bryn-derwin",
+   "page": "/cy/brwydrau/caernarfon-taken",
    "clicks": 0,
    "impressions": 2,
-   "position": 8
-  },
-  {
-   "page": "/cy/castles",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 33.5
-  },
-  {
-   "page": "/cy/digwyddiadau/keep-the-home-fires-burning",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5.5
-  },
-  {
-   "page": "/cy/digwyddiadau/the-general-strike",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 34
-  },
-  {
-   "page": "/cy/digwyddiadau/the-swansea-blitz",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 70.5
-  },
-  {
-   "page": "/cy/lleoedd/aberfan",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 66
-  },
-  {
-   "page": "/cy/lleoedd/chepstow",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 77.5
+   "position": 48
   },
   {
    "page": "/cy/lleoedd/llanfairpwll",
    "clicks": 0,
    "impressions": 2,
-   "position": 48.5
+   "position": 48
   },
   {
-   "page": "/cy/lleoedd/llangollen",
+   "page": "/cy/llyfrgell/lives-of-the-saints-padarn",
    "clicks": 0,
    "impressions": 2,
-   "position": 9.5
-  },
-  {
-   "page": "/cy/lleoedd/offasdyke",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9.5
-  },
-  {
-   "page": "/cy/oesoedd/modern",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 2
+   "position": 75
   },
   {
    "page": "/cy/pobl/bonnie-tyler",
@@ -1321,286 +361,22 @@
    "position": 78
   },
   {
-   "page": "/cy/pobl/david-edward-hughes",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8.5
-  },
-  {
-   "page": "/cy/pobl/gwenllian",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 39.5
-  },
-  {
-   "page": "/cy/pobl/gwyn-thomas",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 71.5
-  },
-  {
-   "page": "/cy/pobl/madog",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 33.5
-  },
-  {
-   "page": "/cy/pobl/mark-williams-snooker",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 40.5
-  },
-  {
-   "page": "/cy/pobl/phil-bennett",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5.5
-  },
-  {
-   "page": "/cy/pobl/ray-milland",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 49.5
-  },
-  {
-   "page": "/cy/seintiau/llydaw",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 45.5
-  },
-  {
-   "page": "/cy/testunau/cynddelw-arwyrain-rhys",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 38.5
-  },
-  {
-   "page": "/cy/trefi/blaenau-ffestiniog",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 2.5
-  },
-  {
-   "page": "/cy/trefi/crymych",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 40
-  },
-  {
-   "page": "/cy/trefi/llanrhaeadr-ym-mochnant",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "page": "/cy/trefi/mynachlog-ddu",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5
-  },
-  {
    "page": "/cy/trefi/raglan",
    "clicks": 0,
    "impressions": 2,
    "position": 4
   },
   {
-   "page": "/cy/trefi/tonypandy",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 39
-  },
-  {
-   "page": "/cy/ymweld/conwy",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10
-  },
-  {
-   "page": "/en/battles/cetill",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6.5
-  },
-  {
-   "page": "/en/daily",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5
-  },
-  {
-   "page": "/en/events/battle-of-bryn-glas",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 24.5
-  },
-  {
-   "page": "/en/events/early-written-welsh",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 7
-  },
-  {
-   "page": "/en/events/the-history-of-the-kings-of-britain",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "page": "/en/events/the-llangollen-international-eisteddfod",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 40.5
-  },
-  {
-   "page": "/en/events/the-rising-of-rhys-ap-maredudd",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 11
-  },
-  {
-   "page": "/en/events/under-milk-wood",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 2
-  },
-  {
-   "page": "/en/library/lives-of-the-saints-david-latin",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 19
-  },
-  {
-   "page": "/en/long-reads/bruts",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3
-  },
-  {
-   "page": "/en/online-sources",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4.5
-  },
-  {
-   "page": "/en/places/caerwent",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 2
-  },
-  {
-   "page": "/en/places/library",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 16
-  },
-  {
-   "page": "/en/saints/ceredigion",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "page": "/en/texts/duran",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "page": "/en/texts/rhieingerdd-efa",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "page": "/en/texts/sages",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9
-  },
-  {
-   "page": "/en/texts/sycharth",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10
-  },
-  {
-   "page": "/en/towns/pembroke",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 39.5
-  },
-  {
-   "page": "/teachers.html",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3.5
-  },
-  {
-   "page": "/cy/llyfrau/juvencus",
+   "page": "/en/towns/llanfair-caereinion",
    "clicks": 1,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/en/kings/dyfed",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/library/meddygon-myddfai",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/en/people/richard-pennant",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/people/sulien",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/cy/brwydrau/brunanburh",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/cy/brwydrau/bryn-onnen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/brwydrau/cardiff",
-   "clicks": 0,
    "impressions": 1,
    "position": 9
   },
   {
-   "page": "/cy/brwydrau/coed-llathen-and-cymerau",
+   "page": "/cy/brwydrau/dinweiler-and-carmarthen-won-back",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/cy/brwydrau/einion-ab-anarawd-takes-humphreys-castle",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 88
-  },
-  {
-   "page": "/cy/brwydrau/glywysing-laid-waste",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 36
+   "position": 55
   },
   {
    "page": "/cy/brwydrau/hawarden",
@@ -1609,82 +385,10 @@
    "position": 2
   },
   {
-   "page": "/cy/brwydrau/narberth-and-wiston",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/cy/brwydrau/painscastle",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/cy/brwydrau/the-usk-raid",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 67
-  },
-  {
-   "page": "/cy/brwydrau/tywyn-raided",
+   "page": "/cy/digwyddiadau/keep-the-home-fires-burning",
    "clicks": 0,
    "impressions": 1,
    "position": 2
-  },
-  {
-   "page": "/cy/brwydrau/william-marshal-retakes-cardigan-and-carmarthen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/cy/chwedlau/macsen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/cy/daily",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/cy/digwyddiadau/barclodiad-y-gawres",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 68
-  },
-  {
-   "page": "/cy/digwyddiadau/castell-henllys",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 98
-  },
-  {
-   "page": "/cy/digwyddiadau/cunedda-comes-to-gwynedd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/cy/digwyddiadau/dafydd-prince-of-wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/cy/digwyddiadau/national-library-and-museum",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "page": "/cy/digwyddiadau/prince-of-wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 30
   },
   {
    "page": "/cy/digwyddiadau/senedd-cymru",
@@ -1693,58 +397,16 @@
    "position": 93
   },
   {
-   "page": "/cy/digwyddiadau/the-caerwys-eisteddfod",
+   "page": "/cy/digwyddiadau/the-aberfan-tribunal-reports",
    "clicks": 0,
    "impressions": 1,
-   "position": 59
+   "position": 51
   },
   {
-   "page": "/cy/digwyddiadau/the-first-copper-works-at-swansea",
+   "page": "/cy/digwyddiadau/the-general-strike",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/cy/digwyddiadau/the-llangollen-international-eisteddfod",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/cy/digwyddiadau/the-message-of-peace-and-goodwill",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/cy/digwyddiadau/tintern-abbey",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/cy/digwyddiadau/wales-and-france-make-a-treaty",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 69
-  },
-  {
-   "page": "/cy/erthyglau/glyndwr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/cy/erthyglau/welsh-not",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
+   "position": 61
   },
   {
    "page": "/cy/erthyglau/world",
@@ -1753,52 +415,16 @@
    "position": 93
   },
   {
-   "page": "/cy/family-history",
+   "page": "/cy/lleoedd/caernarfon",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 75
   },
   {
-   "page": "/cy/lleoedd/epynt",
+   "page": "/cy/lleoedd/dyfi-furnace",
    "clicks": 0,
    "impressions": 1,
-   "position": 88
-  },
-  {
-   "page": "/cy/lleoedd/golden-grove",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/lleoedd/merthyr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "page": "/cy/lleoedd/penrhyn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/cy/lleoedd/rhuddlan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 15
-  },
-  {
-   "page": "/cy/llwybrau/saints",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/llyfrau/bible",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 18
+   "position": 17
   },
   {
    "page": "/cy/llyfrgell/brut-tywysogion-1241-1282",
@@ -1813,64 +439,22 @@
    "position": 4
   },
   {
-   "page": "/cy/llyfrgell/cyfraith-hywel-v2-1",
+   "page": "/cy/llyfrgell/lives-of-the-saints-epitome",
    "clicks": 0,
    "impressions": 1,
-   "position": 6
+   "position": 56
   },
   {
-   "page": "/cy/llyfrgell/four-ancient-books-6",
+   "page": "/cy/llyfrgell/red-book-histories-saesson",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/cy/llyfrgell/lives-of-the-saints-bonedd-saint-cymru",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/llyfrgell/lives-of-the-saints-bonedd-y-saint",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/llyfrgell/lives-of-the-saints-padarn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 96
-  },
-  {
-   "page": "/cy/llyfrgell/mabinogion-culhwch",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/mabinogion/macsen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
+   "position": 52
   },
   {
    "page": "/cy/oesoedd/ancient",
    "clicks": 0,
    "impressions": 1,
    "position": 55
-  },
-  {
-   "page": "/cy/oesoedd/today",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 90
-  },
-  {
-   "page": "/cy/pobl/?field=learning",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
   },
   {
    "page": "/cy/pobl/alun-wyn-jones",
@@ -1885,28 +469,16 @@
    "position": 76
   },
   {
-   "page": "/cy/pobl/billy-meredith",
+   "page": "/cy/pobl/clive-sullivan",
    "clicks": 0,
    "impressions": 1,
-   "position": 6
+   "position": 18
   },
   {
-   "page": "/cy/pobl/camber",
+   "page": "/cy/pobl/gwenllian",
    "clicks": 0,
    "impressions": 1,
-   "position": 62
-  },
-  {
-   "page": "/cy/pobl/desmond-llewelyn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "page": "/cy/pobl/edward-lhuyd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
+   "position": 40
   },
   {
    "page": "/cy/pobl/gwrtheyrn",
@@ -1915,22 +487,10 @@
    "position": 93
   },
   {
-   "page": "/cy/pobl/hywel-dda",
+   "page": "/cy/pobl/gwyn-thomas",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/pobl/ian-rush",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 63
-  },
-  {
-   "page": "/cy/pobl/ifan-ab-owen-edwards",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
+   "position": 59
   },
   {
    "page": "/cy/pobl/j-e-lloyd",
@@ -1939,40 +499,16 @@
    "position": 74
   },
   {
-   "page": "/cy/pobl/john-charles",
+   "page": "/cy/pobl/lynette-roberts",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
+   "position": 16
   },
   {
-   "page": "/cy/pobl/john-williams-archbishop",
+   "page": "/cy/pobl/owain-lawgoch",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
-  },
-  {
-   "page": "/cy/pobl/kyffin-williams",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/cy/pobl/mark-hughes",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/pobl/nennius",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 25
-  },
-  {
-   "page": "/cy/pobl/neville-southall",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 26
+   "position": 20
   },
   {
    "page": "/cy/pobl/r-s-thomas",
@@ -1981,82 +517,22 @@
    "position": 94
   },
   {
-   "page": "/cy/pobl/richard-pennant",
+   "page": "/cy/seintiau/llydaw",
    "clicks": 0,
    "impressions": 1,
-   "position": 2
+   "position": 87
   },
   {
-   "page": "/cy/pobl/roy-jenkins",
+   "page": "/cy/testunau/caledfwlch",
    "clicks": 0,
    "impressions": 1,
-   "position": 6
+   "position": 11
   },
   {
-   "page": "/cy/pobl/sir-john-williams",
+   "page": "/cy/testunau/cynddelw-arwyrain-rhys",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
-  },
-  {
-   "page": "/cy/pobl/terry-matthews",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/cy/pobl/thomas-charles",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "page": "/cy/pobl/thomas-williams-llanidan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "page": "/cy/pobl/tom-jones",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 63
-  },
-  {
-   "page": "/cy/pobl/urien-rheged",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/pobl/william-salesbury",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/cy/pynciau/law",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "page": "/cy/testunau/bidiau",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/testunau/hywel-rhuddlan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/cy/testunau/knights",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
+   "position": 66
   },
   {
    "page": "/cy/testunau/kyd-karhwine-morva",
@@ -2065,88 +541,34 @@
    "position": 90
   },
   {
-   "page": "/cy/testunau/lhuyd",
+   "page": "/cy/testunau/vita-davidis",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 15
   },
   {
-   "page": "/cy/testunau/segrave",
+   "page": "/cy/trefi/gorseinon",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 96
+  },
+  {
+   "page": "/cy/trefi/port-talbot",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 100
+  },
+  {
+   "page": "/cy/trefi/tonypandy",
    "clicks": 0,
    "impressions": 1,
    "position": 5
-  },
-  {
-   "page": "/cy/testunau/y-gofeisws-byd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "page": "/cy/then-and-now",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/cy/trefi/abergavenny",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/trefi/builth-wells",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/cy/trefi/clydach",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 98
-  },
-  {
-   "page": "/cy/trefi/llancarfan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 91
-  },
-  {
-   "page": "/cy/trefi/llanfihangel-crucorney",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/cy/trefi/rhuddlan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 53
-  },
-  {
-   "page": "/cy/trefi/y-felinheli",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 78
   },
   {
    "page": "/cy/trefi/ysbyty-ifan",
    "clicks": 0,
    "impressions": 1,
    "position": 88
-  },
-  {
-   "page": "/en/ages/glyndwr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/ages/industrial",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
   },
   {
    "page": "/en/battles/abergwili",
@@ -2158,25 +580,7 @@
    "page": "/en/battles/builth-taken",
    "clicks": 0,
    "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/battles/caereinion-castle",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "page": "/en/battles/campstone-hill",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/battles/castell-y-bere",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 71
+   "position": 3
   },
   {
    "page": "/en/battles/cefnllys-taken",
@@ -2185,28 +589,22 @@
    "position": 8
   },
   {
-   "page": "/en/battles/gwrgystu-and-llanrwst",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/battles/irfon-bridge-cilmeri",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 33
-  },
-  {
-   "page": "/en/battles/llywelyns-rising-of-1212",
+   "page": "/en/battles/ceri",
    "clicks": 0,
    "impressions": 1,
    "position": 1
   },
   {
-   "page": "/en/battles/maes-cogwy",
+   "page": "/en/battles/dyfed-raided",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 47
+  },
+  {
+   "page": "/en/battles/korea",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "page": "/en/battles/mold-castle-taken",
@@ -2215,28 +613,10 @@
    "position": 1
   },
   {
-   "page": "/en/battles/narberth-and-wiston",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
    "page": "/en/battles/radnor",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/battles/rhodri-beats-the-vikings",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/battles/the-llanelli-railway-strike",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "position": 8
   },
   {
    "page": "/en/battles/the-lord-rhys-takes-the-castles",
@@ -2245,10 +625,10 @@
    "position": 2
   },
   {
-   "page": "/en/battles/the-siege-of-pembroke-1648",
+   "page": "/en/battles/the-siege-of-ynys-metcaut-lindisfarne",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 1
   },
   {
    "page": "/en/battles/the-tithe-war-mochdre",
@@ -2257,52 +637,10 @@
    "position": 1
   },
   {
-   "page": "/en/battles/the-viking-fleet-in-the-severn",
+   "page": "/en/events/copper-from-the-great-orme",
    "clicks": 0,
    "impressions": 1,
-   "position": 26
-  },
-  {
-   "page": "/en/battles/william-marshal-retakes-cardigan-and-carmarthen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/books/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/documents",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "page": "/en/events/armes-prydein",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/en/events/barry-docks-open",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/events/bryn-celli-ddu",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/events/cymru-fydd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "position": 53
   },
   {
    "page": "/en/events/frances-hoggan-doctor",
@@ -2311,124 +649,22 @@
    "position": 1
   },
   {
-   "page": "/en/events/gwynfor-and-s4c",
+   "page": "/en/events/nest-and-the-night-at-cenarth-bychan",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 57
   },
   {
-   "page": "/en/events/john-daviess-dictionary",
+   "page": "/en/events/urien-besieges-lindisfarne",
    "clicks": 0,
    "impressions": 1,
    "position": 8
-  },
-  {
-   "page": "/en/events/keep-the-home-fires-burning",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/events/nests-sons-sail-for-ireland",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/events/pelagius",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/events/silex-scintillans",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/en/events/swansea-lift-the-league-cup",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 12
-  },
-  {
-   "page": "/en/events/the-abergele-martyrs",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/events/the-ambush-at-coed-eulo",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/en/events/the-book-of-aneirin",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 39
-  },
-  {
-   "page": "/en/events/the-fuel-cell",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 12
-  },
-  {
-   "page": "/en/events/the-peoples-of-wales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/en/events/the-ricemarch-psalter",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/events/the-siege-of-harlech",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
   },
   {
    "page": "/en/journey",
    "clicks": 0,
    "impressions": 1,
    "position": 39
-  },
-  {
-   "page": "/en/kings/efrog",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/kings/elfed",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/kings/gwy-a-hafren",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/en/library/enwogion-cymru-part-7",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/library/hanes-gruffudd-ap-cynan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
   },
   {
    "page": "/en/library/liber-landavensis-appendix",
@@ -2449,64 +685,16 @@
    "position": 9
   },
   {
-   "page": "/en/long-reads/copper-kingdom",
+   "page": "/en/library/meddygon-myddfai-remedies-101-200",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
+   "position": 2
   },
   {
-   "page": "/en/long-reads/joseph",
+   "page": "/en/long-reads/lost-letters",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/long-reads/stones",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/en/long-reads/tryweryn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/long-reads/world",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/en/people/adam-of-usk",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/en/people/catrin-glyndwr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "page": "/en/people/coel-hen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/people/david-edward-hughes",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "page": "/en/people/dyfnwal-hen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 75
+   "position": 14
   },
   {
    "page": "/en/people/evan-james-williams",
@@ -2515,52 +703,22 @@
    "position": 9
   },
   {
-   "page": "/en/people/evan-roberts",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "page": "/en/people/idris-davies",
+   "page": "/en/people/john-jones-seryddwr",
    "clicks": 0,
    "impressions": 1,
    "position": 1
   },
   {
-   "page": "/en/people/michael-d-jones",
+   "page": "/en/people/patrick",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
+   "position": 76
   },
   {
-   "page": "/en/people/patrick-jones",
+   "page": "/en/places/dinlligwy",
    "clicks": 0,
    "impressions": 1,
    "position": 6
-  },
-  {
-   "page": "/en/people/robert-jones-surgeon",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/people/talhaearn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/en/people/tommy-farr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "page": "/en/places/bethlehem",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
   },
   {
    "page": "/en/places/dowlais-ironworks",
@@ -2575,16 +733,10 @@
    "position": 4
   },
   {
-   "page": "/en/places/llandaf",
+   "page": "/en/places/kidwelly",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/en/places/llangollen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 66
+   "position": 1
   },
   {
    "page": "/en/places/llywernog",
@@ -2593,40 +745,16 @@
    "position": 1
   },
   {
-   "page": "/en/places/margam",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
    "page": "/en/places/pantycelyn",
    "clicks": 0,
    "impressions": 1,
    "position": 4
   },
   {
-   "page": "/en/texts/benfras-marwnad-dafydd",
+   "page": "/en/texts/eagle",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/texts/cynddelw-englynion-owain-fychan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/texts/gwagedd",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "page": "/en/texts/huan",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
+   "position": 1
   },
   {
    "page": "/en/texts/hywel-fwyall",
@@ -2635,22 +763,16 @@
    "position": 6
   },
   {
-   "page": "/en/texts/kervit-vrten",
+   "page": "/en/texts/rhieingerdd-efa",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
+   "position": 1
   },
   {
-   "page": "/en/texts/pen54",
+   "page": "/en/texts/sages",
    "clicks": 0,
    "impressions": 1,
-   "position": 2
-  },
-  {
-   "page": "/en/texts/prydydd-moch-arwyrain-llywelyn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "position": 1
   },
   {
    "page": "/en/texts/six-ages",
@@ -2659,246 +781,140 @@
    "position": 10
   },
   {
-   "page": "/en/topics/",
+   "page": "/en/timeline",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
-  },
+   "position": 10
+  }
+ ],
+ "pages_last_2_days": [
   {
-   "page": "/en/topics/women",
+   "page": "/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 46
+   "impressions": 16,
+   "position": 21.2
   },
   {
-   "page": "/en/towns/",
+   "page": "/en/battles/kidwelly",
    "clicks": 0,
-   "impressions": 1,
-   "position": 5
+   "impressions": 12,
+   "position": 7.2
   },
   {
-   "page": "/en/towns/barry",
+   "page": "/en/books/annales",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 4.2
+  },
+  {
+   "page": "/en/legends/dwynwen",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 6.2
+  },
+  {
+   "page": "/en/places/rhuddlan",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 5.2
+  },
+  {
+   "page": "/en/texts/drudwas",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 2.5
+  },
+  {
+   "page": "/en/towns/talley",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 8.8
+  },
+  {
+   "page": "/cy/brwydrau/dettingen",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 3.7
+  },
+  {
+   "page": "/en/places/parclebreos",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 7.6
+  },
+  {
+   "page": "/cy/pobl/ciwa",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 9
+  },
+  {
+   "page": "/cy/trefi/porthcawl",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 2
+  },
+  {
+   "page": "/en/texts/buarth-beirdd",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 9.5
+  },
+  {
+   "page": "/en/long-reads/protest",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 10
+  },
+  {
+   "page": "/en/battles/woodbury-hill",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "/en/towns/llanfair-caereinion",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "page": "/en/battles/korea",
    "clicks": 0,
    "impressions": 1,
    "position": 1
   },
   {
-   "page": "/en/towns/cardigan",
+   "page": "/en/battles/the-siege-of-ynys-metcaut-lindisfarne",
    "clicks": 0,
    "impressions": 1,
-   "position": 18
+   "position": 1
   },
   {
-   "page": "/en/towns/llanover",
+   "page": "/en/events/urien-besieges-lindisfarne",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 8
   },
   {
-   "page": "/en/trails/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "page": "/en/trails/rebels",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 11
-  },
-  {
-   "page": "/en/trails/roman",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "page": "/en/wales-in-10",
+   "page": "/en/library/meddygon-myddfai-remedies-101-200",
    "clicks": 0,
    "impressions": 1,
    "position": 2
   },
   {
-   "page": "/en/whatsnew",
+   "page": "/en/people/john-jones-seryddwr",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
-  },
-  {
-   "page": "/person-gwenwynwyn.html",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "page": "/place-caernarfon.html",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 90
+   "position": 1
   }
  ],
  "cy_searches": [
-  {
-   "search": "port eynon",
-   "page": "/cy/trefi/port-eynon",
-   "impressions": 41,
-   "position": 6
-  },
-  {
-   "search": "waldo williams",
-   "page": "/cy/pobl/waldo-williams",
-   "impressions": 8,
-   "position": 3.9
-  },
-  {
-   "search": "aberdare",
-   "page": "/cy/trefi/aberdare",
-   "impressions": 7,
-   "position": 81.4
-  },
-  {
-   "search": "brymbo",
-   "page": "/cy/trefi/brymbo",
-   "impressions": 5,
-   "position": 11.2
-  },
-  {
-   "search": "aberdare wales uk",
-   "page": "/cy/trefi/aberdare",
-   "impressions": 4,
-   "position": 13.2
-  },
-  {
-   "search": "owain gwynedd",
-   "page": "/cy/digwyddiadau/owain-gwynedd-dies",
-   "impressions": 4,
-   "position": 8.2
-  },
-  {
-   "search": "cerys matthews",
-   "page": "/cy/pobl/cerys-matthews",
-   "impressions": 3,
-   "position": 8
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau",
-   "page": "/cy/llyfrgell/enwogion-cymru",
-   "impressions": 3,
-   "position": 2.3
-  },
-  {
-   "search": "gorseinon",
-   "page": "/cy/trefi/gorseinon",
-   "impressions": 3,
-   "position": 11
-  },
-  {
-   "search": "iolo morganwg",
-   "page": "/cy/pobl/iolo-morganwg",
-   "impressions": 3,
-   "position": 3.3
-  },
-  {
-   "search": "pont y borth",
-   "page": "/cy/lleoedd/menai",
-   "impressions": 3,
-   "position": 47.7
-  },
-  {
-   "search": "abercarn",
-   "page": "/cy/trefi/aberdare",
-   "impressions": 2,
-   "position": 3
-  },
-  {
-   "search": "aberdaron",
-   "page": "/cy/trefi/aberdaron",
-   "impressions": 2,
-   "position": 65
-  },
-  {
-   "search": "aberfan",
-   "page": "/cy/lleoedd/aberfan",
-   "impressions": 2,
-   "position": 66
-  },
-  {
-   "search": "briton ferry port talbot",
-   "page": "/cy/trefi/port-talbot",
-   "impressions": 2,
-   "position": 67.5
-  },
-  {
-   "search": "cas-gwent",
-   "page": "/cy/lleoedd/chepstow",
-   "impressions": 2,
-   "position": 77.5
-  },
-  {
-   "search": "catherine zeta",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 2,
-   "position": 42.5
-  },
-  {
-   "search": "dolwyddelan",
-   "page": "/cy/lleoedd/dolwyddelan",
-   "impressions": 2,
-   "position": 79.5
-  },
-  {
-   "search": "dolwyddelan castle",
-   "page": "/cy/lleoedd/dolwyddelan",
-   "impressions": 2,
-   "position": 49
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau *",
-   "page": "/cy/llyfrgell/enwogion-cymru",
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau * *",
-   "page": "/cy/llyfrgell/enwogion-cymru",
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "search": "pont y berem",
-   "page": "/cy/trefi/pontypool",
-   "impressions": 2,
-   "position": 62
-  },
-  {
-   "search": "pont y borth",
-   "page": "/cy/digwyddiadau/the-menai-bridge",
-   "impressions": 2,
-   "position": 39
-  },
-  {
-   "search": "rob brydon son",
-   "page": "/cy/pobl/rob-brydon",
-   "impressions": 2,
-   "position": 59.5
-  },
-  {
-   "search": "swansea bombing ww2",
-   "page": "/cy/digwyddiadau/the-swansea-blitz",
-   "impressions": 2,
-   "position": 70.5
-  },
   {
    "search": "ann griffiths",
    "page": "/cy/pobl/ann-griffiths",
    "impressions": 1,
    "position": 76
-  },
-  {
-   "search": "barclodiad y gawres",
-   "page": "/cy/digwyddiadau/barclodiad-y-gawres",
-   "impressions": 1,
-   "position": 68
   },
   {
    "search": "caernarfon archives",
@@ -2907,325 +923,19 @@
    "position": 75
   },
   {
-   "search": "caernarfonshire",
-   "page": "/cy/lleoedd/caernarfon",
-   "impressions": 1,
-   "position": 72
-  },
-  {
-   "search": "cambria wales",
-   "page": "/cy/pobl/camber",
-   "impressions": 1,
-   "position": 62
-  },
-  {
-   "search": "catherine zeta jones ethnicity",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 1,
-   "position": 68
-  },
-  {
-   "search": "catherine zeta jones parents",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "catherine zeta jones wiek",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 1,
-   "position": 82
-  },
-  {
-   "search": "catherine zeta-jones",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 1,
-   "position": 58
-  },
-  {
-   "search": "catherine zeta-jones ethnicity",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 1,
-   "position": 68
-  },
-  {
-   "search": "ceindrech",
-   "page": "/cy/digwyddiadau/wales-and-france-make-a-treaty",
-   "impressions": 1,
-   "position": 69
-  },
-  {
-   "search": "cilmeri",
-   "page": "/cy/castles",
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "search": "coedlan",
-   "page": "/cy/brwydrau/coed-llathen-and-cymerau",
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "crymych",
-   "page": "/cy/trefi/crymych",
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "cwm einion",
-   "page": "/cy/brwydrau/einion-ab-anarawd-takes-humphreys-castle",
-   "impressions": 1,
-   "position": 88
-  },
-  {
-   "search": "cymru wales",
-   "page": "/cy/oesoedd/today",
-   "impressions": 1,
-   "position": 90
-  },
-  {
-   "search": "daffyd",
-   "page": "/cy/digwyddiadau/dafydd-prince-of-wales",
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "search": "enwogion site:bbc.co.uk/cymrufyw/erthyglau * * * * *",
-   "page": "/cy/llyfrgell/enwogion-cymru",
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "gellinudd",
-   "page": "/cy/pobl/hywel-dda",
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "search": "gellinudd",
-   "page": "/cy/testunau/hywel-rhuddlan",
-   "impressions": 1,
-   "position": 3
-  },
-  {
    "search": "gweriniaeth cymru",
    "page": "/cy/erthyglau/world",
    "impressions": 1,
    "position": 93
   },
   {
-   "search": "ian rush wales",
-   "page": "/cy/pobl/ian-rush",
-   "impressions": 1,
-   "position": 63
-  },
-  {
-   "search": "llancarfan",
-   "page": "/cy/trefi/llancarfan",
-   "impressions": 1,
-   "position": 91
-  },
-  {
-   "search": "llanfairpwll",
-   "page": "/cy/lleoedd/llanfairpwll",
-   "impressions": 1,
-   "position": 13
-  },
-  {
-   "search": "llanfihangel talyllyn",
-   "page": "/cy/trefi/llanfihangel-yng-ngwynfa",
-   "impressions": 1,
-   "position": 67
-  },
-  {
-   "search": "llangollen wales",
-   "page": "/cy/lleoedd/llangollen",
-   "impressions": 1,
-   "position": 14
-  },
-  {
-   "search": "llanvihangel crucorney",
-   "page": "/cy/trefi/llanfihangel-crucorney",
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "search": "llewelyn",
-   "page": "/cy/pobl/desmond-llewelyn",
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "llyfrgell genedlaethol cymru national library of wales",
-   "page": "/cy/digwyddiadau/national-library-and-museum",
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "madog",
-   "page": "/cy/pobl/madog",
-   "impressions": 1,
-   "position": 57
-  },
-  {
-   "search": "mark williams snooker club",
-   "page": "/cy/pobl/mark-williams-snooker",
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "search": "mark williams snooker player",
-   "page": "/cy/pobl/mark-williams-snooker",
-   "impressions": 1,
-   "position": 71
-  },
-  {
-   "search": "merthyr tydfil merthyr tudful",
-   "page": "/cy/lleoedd/merthyr",
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "mynydd drumau",
-   "page": "/cy/seintiau/llydaw",
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "search": "myuwed",
-   "page": "/cy/testunau/y-gofeisws-byd",
-   "impressions": 1,
-   "position": 7
-  },
-  {
    "search": "pen talar",
    "page": "/cy/brwydrau/hawarden",
    "impressions": 1,
    "position": 2
-  },
-  {
-   "search": "pen-y-bont ar ogwr",
-   "page": "/cy/trefi/bridgend",
-   "impressions": 1,
-   "position": 58
-  },
-  {
-   "search": "penyberth fire",
-   "page": "/cy/digwyddiadau/keep-the-home-fires-burning",
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "search": "phil bennett",
-   "page": "/cy/pobl/phil-bennett",
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "search": "port talbot",
-   "page": "/cy/trefi/port-talbot",
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "port talbot in welsh",
-   "page": "/cy/trefi/port-talbot",
-   "impressions": 1,
-   "position": 70
-  },
-  {
-   "search": "port talbot port",
-   "page": "/cy/trefi/port-talbot",
-   "impressions": 1,
-   "position": 74
-  },
-  {
-   "search": "port talbot port talbot",
-   "page": "/cy/trefi/port-talbot",
-   "impressions": 1,
-   "position": 79
-  },
-  {
-   "search": "rhuddlan",
-   "page": "/cy/lleoedd/rhuddlan",
-   "impressions": 1,
-   "position": 15
-  },
-  {
-   "search": "rhuddlan",
-   "page": "/cy/trefi/rhuddlan",
-   "impressions": 1,
-   "position": 53
-  },
-  {
-   "search": "rob brydon",
-   "page": "/cy/pobl/rob-brydon",
-   "impressions": 1,
-   "position": 13
-  },
-  {
-   "search": "sentence castle",
-   "page": "/cy/castles",
-   "impressions": 1,
-   "position": 62
-  },
-  {
-   "search": "sir terry matthews",
-   "page": "/cy/pobl/terry-matthews",
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "tjuren från wales",
-   "page": "/cy/pobl/tom-jones",
-   "impressions": 1,
-   "position": 63
-  },
-  {
-   "search": "tonypandy",
-   "page": "/cy/trefi/tonypandy",
-   "impressions": 1,
-   "position": 73
-  },
-  {
-   "search": "william salesbury",
-   "page": "/cy/pobl/william-salesbury",
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "search": "wysg",
-   "page": "/cy/brwydrau/the-usk-raid",
-   "impressions": 1,
-   "position": 67
-  },
-  {
-   "search": "y felinheli",
-   "page": "/cy/trefi/y-felinheli",
-   "impressions": 1,
-   "position": 78
-  },
-  {
-   "search": "zeta jones catherine",
-   "page": "/cy/pobl/catherine-zeta-jones",
-   "impressions": 1,
-   "position": 61
   }
  ],
  "cy_share_by_day": {
-  "2026-11-13": {
-   "en": 4,
-   "cy": 0
-  },
-  "2026-11-14": {
-   "en": 3,
-   "cy": 0
-  },
-  "2026-11-15": {
-   "en": 6,
-   "cy": 0
-  },
   "2026-11-16": {
    "en": 28,
    "cy": 4
@@ -3267,408 +977,130 @@
    "cy": 5
   },
   "2026-11-26": {
-   "en": 1,
-   "cy": 2
+   "en": 24,
+   "cy": 38
+  },
+  "2026-11-27": {
+   "en": 122,
+   "cy": 71
+  },
+  "2026-11-28": {
+   "en": 111,
+   "cy": 21
   }
  },
  "english_twins_in_google": [
   {
-   "cy": "/cy/trefi/port-eynon",
-   "error": "HTTP Error 403: Forbidden"
+   "cy": "/cy/pobl/ann-griffiths",
+   "en": "/en/people/ann-griffiths",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": null,
+   "google_canonical": null
   },
   {
-   "cy": "/cy/pobl/waldo-williams",
-   "error": "HTTP Error 403: Forbidden"
+   "cy": "/cy/lleoedd/caernarfon",
+   "en": "/en/places/caernarfon",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-16T12:24:35Z",
+   "google_canonical": "https://historyofwales.cymru/en/places/caernarfon"
   },
   {
-   "cy": "/cy/trefi/aberdare",
-   "error": "HTTP Error 403: Forbidden"
+   "cy": "/cy/erthyglau/world",
+   "en": "/en/long-reads/world",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-16T13:04:50Z",
+   "google_canonical": "https://historyofwales.cymru/en/long-reads/world"
   },
   {
-   "cy": "/cy/trefi/brymbo",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/digwyddiadau/owain-gwynedd-dies",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/pobl/cerys-matthews",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/llyfrgell/enwogion-cymru",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/trefi/gorseinon",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/pobl/iolo-morganwg",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/lleoedd/menai",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/trefi/aberdaron",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/lleoedd/aberfan",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/trefi/port-talbot",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/lleoedd/chepstow",
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "cy": "/cy/pobl/catherine-zeta-jones",
-   "error": "HTTP Error 403: Forbidden"
+   "cy": "/cy/brwydrau/hawarden",
+   "en": "/en/battles/hawarden",
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "last_crawl": "2026-11-19T14:39:08Z",
+   "google_canonical": "https://historyofwales.cymru/en/battles/hawarden"
   }
  ],
  "countries": [
   {
    "country": "gbr",
-   "clicks": 11,
-   "impressions": 252,
-   "position": 23.6
+   "clicks": 2,
+   "impressions": 61,
+   "position": 4.8
   },
   {
    "country": "usa",
-   "clicks": 4,
-   "impressions": 83,
-   "position": 14.0
+   "clicks": 0,
+   "impressions": 15,
+   "position": 22.5
   },
   {
    "country": "bra",
    "clicks": 0,
-   "impressions": 39,
-   "position": 30.8
-  },
-  {
-   "country": "ind",
-   "clicks": 0,
-   "impressions": 13,
-   "position": 13.9
-  },
-  {
-   "country": "ukr",
-   "clicks": 0,
-   "impressions": 13,
-   "position": 10.2
-  },
-  {
-   "country": "bgd",
-   "clicks": 0,
-   "impressions": 12,
-   "position": 16.7
+   "impressions": 9,
+   "position": 85.4
   },
   {
    "country": "can",
    "clicks": 0,
-   "impressions": 12,
-   "position": 42.2
+   "impressions": 4,
+   "position": 59.5
   },
   {
-   "country": "idn",
+   "country": "ukr",
    "clicks": 0,
-   "impressions": 11,
-   "position": 22.9
-  },
-  {
-   "country": "rus",
-   "clicks": 0,
-   "impressions": 11,
-   "position": 19.6
-  },
-  {
-   "country": "deu",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 21.3
-  },
-  {
-   "country": "nld",
-   "clicks": 0,
-   "impressions": 9,
-   "position": 55.8
+   "impressions": 3,
+   "position": 25.3
   },
   {
    "country": "aus",
    "clicks": 0,
-   "impressions": 8,
-   "position": 50
-  },
-  {
-   "country": "ecu",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 5.4
-  },
-  {
-   "country": "pol",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 33
-  },
-  {
-   "country": "vnm",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 7
-  },
-  {
-   "country": "che",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 36.8
-  },
-  {
-   "country": "pak",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 21.6
-  },
-  {
-   "country": "per",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 22.4
-  },
-  {
-   "country": "fin",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 47.5
-  },
-  {
-   "country": "fra",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 8
-  },
-  {
-   "country": "irl",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 8
-  },
-  {
-   "country": "ken",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 20
-  },
-  {
-   "country": "mex",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 41.5
-  },
-  {
-   "country": "rou",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 6.8
-  },
-  {
-   "country": "arm",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 5
-  },
-  {
-   "country": "bgr",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 2.3
-  },
-  {
-   "country": "ita",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 2.3
-  },
-  {
-   "country": "kor",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 8.3
-  },
-  {
-   "country": "nga",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6.7
-  },
-  {
-   "country": "npl",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 11
-  },
-  {
-   "country": "swe",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 41
-  },
-  {
-   "country": "arg",
-   "clicks": 0,
    "impressions": 2,
-   "position": 42.5
-  },
-  {
-   "country": "bel",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9.5
-  },
-  {
-   "country": "chn",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "country": "esp",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 21
-  },
-  {
-   "country": "gtm",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3
-  },
-  {
-   "country": "hkg",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4.5
-  },
-  {
-   "country": "hun",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 40
-  },
-  {
-   "country": "jpn",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6.5
-  },
-  {
-   "country": "mwi",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 50
-  },
-  {
-   "country": "mys",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 18.5
-  },
-  {
-   "country": "phl",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "country": "srb",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6.5
-  },
-  {
-   "country": "twn",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1
-  },
-  {
-   "country": "ven",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 64.5
-  },
-  {
-   "country": "ago",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 25
-  },
-  {
-   "country": "alb",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "country": "aut",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 90
-  },
-  {
-   "country": "bol",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "country": "brb",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "country": "bwa",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "country": "cmr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "country": "cod",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
+   "position": 77.5
   },
   {
    "country": "col",
    "clicks": 0,
-   "impressions": 1,
-   "position": 93
+   "impressions": 2,
+   "position": 92.5
   },
   {
-   "country": "cym",
+   "country": "idn",
    "clicks": 0,
-   "impressions": 1,
-   "position": 6
+   "impressions": 2,
+   "position": 48
   },
   {
-   "country": "dom",
+   "country": "ind",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 67.5
+  },
+  {
+   "country": "rus",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 72.5
+  },
+  {
+   "country": "chn",
    "clicks": 0,
    "impressions": 1,
-   "position": 89
+   "position": 8
+  },
+  {
+   "country": "deu",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "country": "fra",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "country": "grc",
@@ -3677,10 +1109,16 @@
    "position": 6
   },
   {
-   "country": "hnd",
+   "country": "hkg",
    "clicks": 0,
    "impressions": 1,
-   "position": 12
+   "position": 1
+  },
+  {
+   "country": "irl",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 11
   },
   {
    "country": "isr",
@@ -3689,162 +1127,66 @@
    "position": 2
   },
   {
-   "country": "jam",
+   "country": "ken",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 59
+  },
+  {
+   "country": "mex",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 75
+  },
+  {
+   "country": "mwi",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 96
+  },
+  {
+   "country": "pak",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 93
+  },
+  {
+   "country": "per",
    "clicks": 0,
    "impressions": 1,
    "position": 88
   },
   {
-   "country": "jor",
+   "country": "ven",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 66
+  },
+  {
+   "country": "vnm",
    "clicks": 0,
    "impressions": 1,
    "position": 1
-  },
-  {
-   "country": "ltu",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "country": "lux",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "country": "mar",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "country": "mda",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "country": "mlt",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 11
-  },
-  {
-   "country": "nor",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "country": "pry",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "country": "rwa",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "country": "sau",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "country": "sen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "country": "som",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "country": "svn",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 24
-  },
-  {
-   "country": "syr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "country": "tha",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "country": "tls",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "country": "tto",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 17
-  },
-  {
-   "country": "tza",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "country": "uga",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "country": "uzb",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "country": "zaf",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "country": "zmb",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
   }
  ],
  "devices": [
   {
    "device": "DESKTOP",
-   "clicks": 5,
-   "impressions": 435,
-   "position": 27.3
+   "clicks": 0,
+   "impressions": 60,
+   "position": 40.8
   },
   {
    "device": "MOBILE",
-   "clicks": 9,
-   "impressions": 179,
-   "position": 8.6
+   "clicks": 2,
+   "impressions": 55,
+   "position": 8.8
   },
   {
    "device": "TABLET",
-   "clicks": 1,
-   "impressions": 6,
-   "position": 19.3
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   }
  ]
 }
