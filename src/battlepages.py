@@ -520,10 +520,24 @@ def for_person(slug):
     return [b for b in ROWS if f"person-{slug}.html" in b["see"] or slug in (BL.LONG.get(b["id"]) or {}).get("people", [])]
 
 
+# A battle linked from a place where it was not fought (audit, 29 Nov 2026): listed under "Events connected with this place"
+# with its own label, not under "Battles fought here". Newport Rising: the shooting was at the Westgate Hotel; ten of the
+# Chartists who died were buried in St Woolos churchyard.
+CONNECTED = {("newport-cathedral", "newport"): ("Burial of ten Chartists after the Newport Rising", "Claddu deg o’r Siartwyr wedi Gwrthryfel Casnewydd")}
+
+
+def connected_for(pl):
+    """The "Events connected with this place" list for a place page (CONNECTED), or ""."""
+    rows = [(href(b["id"]), *CONNECTED[(pl["id"], b["id"])], b["dEn"], b["dCy"], None) for b in ROWS if (pl["id"], b["id"]) in CONNECTED]
+    return g["section"](_link_list(rows), "Events connected with this place", "Digwyddiadau sy’n gysylltiedig â’r lle hwn") if rows else ""
+
+
 def for_place(pl):
     """The battles fought at or near a place (named in the battle's links, or within about 2 miles)."""
     out = []
     for b in ROWS:
+        if (pl["id"], b["id"]) in CONNECTED:
+            continue
         if b["id"] not in NOT_SITE and f'place-{pl["id"]}.html' in b["see"]:
             out.append(b)
         elif b["geo"]:

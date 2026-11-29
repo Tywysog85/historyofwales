@@ -101,7 +101,7 @@ CITES["nc-britex"] = src(
 
 LONG["newport-cathedral"] = dict(
     en=[
-        "Eglwys Gadeiriol Casnewydd, Newport Cathedral, stands on the crown of Stow Hill, looking down over the city to the river Usk. Its proper name is the Cathedral Church of St Woolos, and Woolos is only the English way of saying Gwynllyw, the king of Gwynllŵg who gave up his crown and built the first church on this hill some fifteen hundred years ago. It is the mother church of Newport and of the Diocese of Monmouth, and it is the smallest of the cathedrals of Wales, but few churches in the land hold so long a story in so small a space.[[cite:g63-newport-cathedral,nc-cadw]]",
+        "Eglwys Gadeiriol Casnewydd, Newport Cathedral, stands on the crown of Stow Hill, looking down over the city to the river Usk. Its proper name is the Cathedral Church of St Woolos, and Woolos is only the English way of saying Gwynllyw, the king of Gwynllŵg who gave up his crown and built the first church on this hill some fifteen hundred years ago. It is the mother church of Newport and of the Diocese of Monmouth, and it keeps the size of a parish church, but few churches in the land hold so long a story in so small a space.[[cite:g63-newport-cathedral,nc-cadw]]",
         "|| Founded | About AD 500, by Gwynllyw, king of Gwynllŵg[[cite:nc-cadw,g63-woolos-history]]",
         "|| Oldest part | St Mary’s Chapel, the Galilee, with stonework from before 1066[[cite:nc-cadw,nc-britex]]",
         "|| Norman nave | Five bays, twelfth century[[cite:nc-cadw,nc-medieval]]",
@@ -156,7 +156,7 @@ LONG["newport-cathedral"] = dict(
         "The cathedral stands at the top of Stow Hill, NP20 4ED, a steep walk up from the Westgate and the city centre. It is open for worship, and it is wise to check the cathedral’s own website for opening times before you go.[[cite:nc-chc,g63-newport-cathedral]]",
     ],
     cy=[
-        "Saif Eglwys Gadeiriol Casnewydd ar gopa Allt Stow, yn edrych i lawr dros y ddinas at afon Wysg. Ei henw priodol yw Eglwys Gadeiriol Gwynllyw, a ffordd y Saeson o ddweud Gwynllyw yw Woolos, sef brenin Gwynllŵg a roddodd ei goron heibio a chodi’r eglwys gyntaf ar y bryn hwn tua mil a hanner o flynyddoedd yn ôl. Hi yw mam-eglwys Casnewydd ac Esgobaeth Mynwy, a hi yw’r leiaf o eglwysi cadeiriol Cymru, ond ychydig o eglwysi’r wlad sy’n dal hanes mor hir mewn lle mor fach.[[cite:g63-newport-cathedral,nc-cadw]]",
+        "Saif Eglwys Gadeiriol Casnewydd ar gopa Allt Stow, yn edrych i lawr dros y ddinas at afon Wysg. Ei henw priodol yw Eglwys Gadeiriol Gwynllyw, a ffordd y Saeson o ddweud Gwynllyw yw Woolos, sef brenin Gwynllŵg a roddodd ei goron heibio a chodi’r eglwys gyntaf ar y bryn hwn tua mil a hanner o flynyddoedd yn ôl. Hi yw mam-eglwys Casnewydd ac Esgobaeth Mynwy, ac mae iddi faint eglwys blwyf, ond ychydig o eglwysi’r wlad sy’n dal hanes mor hir mewn lle mor fach.[[cite:g63-newport-cathedral,nc-cadw]]",
         "|| Sefydlwyd | Tua 500 OC, gan Wynllyw, brenin Gwynllŵg[[cite:nc-cadw,g63-woolos-history]]",
         "|| Y rhan hynaf | Capel y Santes Fair, y Galilea, â gwaith maen o’r cyfnod cyn 1066[[cite:nc-cadw,nc-britex]]",
         "|| Corff Normanaidd | Pum bae, y ddeuddegfed ganrif[[cite:nc-cadw,nc-medieval]]",

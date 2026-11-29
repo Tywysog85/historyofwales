@@ -136,7 +136,7 @@ DOC_SECTIONS = [
     (248, 324, "gildas", "Gildas, On the Ruin of Britain", "Gildas, Am Ddinistr Prydain"),
     (324, 369, "nennius", "Nennius, The History of the Britons", "Nennius, Hanes y Brythoniaid"),
     (369, 403, "bede", "Bede on the Britons", "Beda am y Brythoniaid"),
-    (403, 443, "richard", "Richard of Cirencester, On the Situation of Britain", "Richard o Cirencester, Am Sefyllfa Prydain"),
+    (403, 443, "richard", "On the Situation of Britain: Charles Bertram’s Eighteenth-Century Forgery Attributed to Richard of Cirencester", "Am Sefyllfa Prydain: ffugiad Charles Bertram o’r ddeunawfed ganrif a briodolwyd i Richard o Cirencester"),
     (444, 450, "vita1", "The Life of Gildas by Caradog of Llancarfan", "Buchedd Gildas gan Garadog o Lancarfan"),
     (450, 478, "vita2", "The Life of Gildas by an unknown author", "Buchedd Gildas gan awdur anhysbys"),
     (480, 503, "inscr", "Inscriptions on coins and stones", "Arysgrifau ar ddarnau arian a meini"),

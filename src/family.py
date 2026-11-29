@@ -408,7 +408,7 @@ def page():
     # chips are still made at the end of the build (CITE.render works on the finished page).
 
     recs = "".join(
-        f'<li data-from="{a}" data-to="{b}"><span class="fh-yrs">{_span(a, b)}</span>'
+        f'<li data-from="{a}" data-to="{b}"' + (' data-every="10"' if t == "The census" else "") + f'><span class="fh-yrs">{_span(a, b)}</span>'
         f'<a href="{u}" rel="noopener" target="_blank"><b>{bi(t, tc)}</b><span>{bi(x, xc)}</span></a></li>'
         for a, b, t, tc, x, xc, u in RECORDS)
     finder = (f'<div class="fh-find" id="fh-find"><label for="fh-year" class="fh-q">{bi("When did your ancestor live?", "Pryd roedd eich hynafiad yn byw?")}</label>'
@@ -452,8 +452,9 @@ def page():
 JS = r"""<script>(function(){
 var r=document.getElementById("fh-year");if(!r)return;var o=document.getElementById("fh-out"),c=document.getElementById("fh-count"),A=document.getElementById("fh-recs"),N=document.getElementById("fh-near"),nh=document.getElementById("fh-near-h"),li=[].slice.call(A.querySelectorAll("li"));
 function cy(){return document.documentElement.lang==="cy"||document.documentElement.classList.contains("cy")}
-function show(y){var n=0,m=0;li.forEach(function(x){var a=+x.dataset.from,b=+x.dataset.to;x.hidden=false;
-if(y>=a&&y<=b){A.appendChild(x);n++}else if(y>=a-10&&y<=b+10){N.appendChild(x);m++}else{A.appendChild(x);x.hidden=true}});
+function show(y){var n=0,m=0;li.forEach(function(x){var a=+x.dataset.from,b=+x.dataset.to,ev=+x.dataset.every||0,s=x.querySelector(".fh-yrs");x.hidden=false;
+if(ev){if(!x.dataset.span)x.dataset.span=s.textContent;var p=a+Math.floor((y-a)/ev)*ev,q=p+ev;s.textContent=(y>a&&y<b&&(y-a)%ev)?(cy()?"Agosaf: "+p+" a "+q:"Nearest: "+p+" and "+q):x.dataset.span}
+if(y>=a&&y<=b&&(!ev||(y-a)%ev===0)){A.appendChild(x);n++}else if(y>=a-10&&y<=b+10){N.appendChild(x);m++}else{A.appendChild(x);x.hidden=true}});
 nh.hidden=!m;
 c.textContent=n?(cy()?n+" math o gofnod sy’n cwmpasu "+y+":":n+(n===1?" kind of record covers ":" kinds of record cover ")+y+":"):(cy()?"Does dim un math o gofnod yn cwmpasu "+y+(m?". Dyma rai sy’n agos:":". Rhowch gynnig ar flwyddyn ddiweddarach."):"No kind of record covers "+y+(m?". These are close:":". Try a later year."))}
 function fromR(){o.value=r.value;show(+r.value)}
