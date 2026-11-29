@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Checking every Google page's title against its searches (29 Nov 2026)
+- Union of all Search Console pages: `notes/searchconsole-latest.json` plus the weekly copies in the project folder `search-reports/data/` (the site began showing ~16 Nov). Build once, read each page's `<title>` and description from `_site`, flag: no sentence end (Google cuts "…"), under 80 characters, bare "Name · History of Wales", and searches whose words are not in any title.
+- Searches in Cymraeg for English pages (Cas-gwent, Aberdaugleddau): put the Welsh name in brackets in the English title. Leave good titles alone (core update: no churn). New batch at the end of `src/seo_gsc.py` (T12/D12/TC12/DC12).
+
 ### Reordering the Menu and phone bottom bar (29 Nov 2026)
 - Phone bottom bar: `tabbar` in `nav()` in `build.py` (the `tab(...)` calls, left to right). Menu big list and the home words band: `NAV_BIG` order; old top-bar order: `NAV_TOP`.
 - Swap all three together so phone and PC agree (Timeline now before The Twelve Ages). Home cards (`index` cards) are Ifan's own order: leave them unless he asks.

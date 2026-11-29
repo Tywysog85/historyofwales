@@ -980,3 +980,102 @@ T.update(T11); D.update(D11)
 T11b = {"text-kyd-karhwine-morva.html": "Kyd Karhwine Morva: An Old Welsh Lament for Men Lost at Sea"}
 D11b = {"text-kyd-karhwine-morva.html": "‘Though I love the strand, I hate the sea’: a lament from the Black Book of Carmarthen, c. 1250, linked to Llywarch Hen, with full text."}
 T.update(T11b); D.update(D11b)
+
+# Batch 12 (29 Nov 2026, Ifan: "go over every title that has come up on Google"): every page in Search Console
+# since the site began (weeks to 23 and 26 Nov), checked against the searches. Good titles were left alone (the
+# November core update: no needless churn). Changed: the Welsh name people search beside the English one
+# (Cas-gwent, Aberdaugleddau, Pont-y-pŵl, Rhaeadr Gwy, Aberteifi, Merthyr Tudful), bare "Name · History of Wales"
+# titles, and descriptions Google would have cut off mid-sentence.
+T12 = {
+    "town-milford-haven.html": "Milford Haven (Aberdaugleddau): Harri Tudur and the Whalers",
+    "town-chepstow.html": "Chepstow (Cas-gwent) History: Britain’s Oldest Stone Castle",
+    "town-pontypool.html": "Pontypool (Pont-y-pŵl) History: Japanned Tin and the Front Row",
+    "town-rhayader.html": "Rhayader (Rhaeadr Gwy): The Lord Rhys’s Castle and Rebecca",
+    "town-cardigan.html": "Cardigan (Aberteifi): Home of the First Eisteddfod, 1176",
+    "town-merthyr-tydfil.html": "Merthyr Tydfil (Merthyr Tudful): Iron Town and the 1831 Rising",
+    "person-catherine-zeta-jones.html": "Catherine Zeta-Jones: Her Swansea Family and Her Oscar",
+    "person-ernest-jones.html": "Ernest Jones: The Gowerton Doctor Who Saved Freud in 1938",
+    "era-industrial.html": "Industrial Wales, 1800–1914: Iron, Coal, Slate and Chapel",
+    "laws.html": "The Laws of Hywel Dda: Cyfraith Hywel, the Old Welsh Law",
+    "wales-in-10.html": "The History of Wales in 10 Minutes: The Whole Story, Short",
+    "battle-cuneddas-sons-drive-out-the-irish.html": "Cunedda’s Sons Drive the Irish Out of Gwynedd, c. AD 450",
+    # the screenshot pages of 29 Nov that were already ten minutes long
+    "place-rhuddlan.html": "Rhuddlan Castle History: From Gruffudd ap Llywelyn to 1284",
+    "legend-dwynwen.html": "Santes Dwynwen: The Welsh Saint of Lovers and Her Three Wishes",
+    "battle-kidwelly.html": "Kidwelly Castle, 1403: Owain Glyndŵr’s Men and the French",
+    "battle-dettingen.html": "Dettingen, 1743: The Royal Welch Fusiliers in the First Line",
+    "town-porthcawl.html": "Porthcawl History: The Coal Harbour That Became a Seaside Town",
+    "town-llanfair-caereinion.html": "Llanfair Caereinion History: The Welshpool Light Railway",
+    "text-drudwas.html": "The Death of Drudwas: Arthur’s Knight and the Three Birds",
+    "book-annales.html": "Annales Cambriae, the Annals of Wales: Badon and Camlann",
+    "story-protest.html": "A Nation of Protest: Merthyr, Rebecca and the Chartists",
+    "library-meddygon-myddfai-remedies-101-200.html": "The Physicians of Myddfai: Remedies 101–200, Welsh and English",
+}
+D12 = {
+    "battle-woodbury-hill.html": "In August 1405 Owain Glyndŵr led a Welsh and French army to Woodbury Hill, nine miles from Worcester, faced the king for eight days and marched home unbeaten.",
+    "text-maelgwn.html": "The kings of the Cymry (the Welsh) meet on the sands at Aberdyfi to choose a chief king, and Maelgwn of Gwynedd sits fast in his chair of waxed wings.",
+    "town-cardigan.html": "The Lord Rhys held the first recorded eisteddfod at his castle here at Christmas 1176. The history of Cardigan (Aberteifi), and what its name means.",
+    "town-buckley.html": "A town of potteries and brickworks since the Middle Ages, using the local clay. The history of Buckley (Bwcle), Flintshire, and what its name means.",
+    "town-llanover.html": "Augusta Hall, Lady Llanover, made her home here a centre of Welsh life in the 1800s: a Welsh-speaking household with its own harpist and the triple harp.",
+    "place-penrhyn.html": "A vast neo-Norman castle near Bangor, built in 1820–37 on slate and sugar money. Its story is also the story of the quarrymen of Bethesda.",
+    "town-holt.html": "The Roman legion at Chester made its tiles and pottery by the Dee at Holt. Its castle was built after 1282, and its medieval bridge still crosses the river.",
+    "laws.html": "Cyfraith Hywel, the Laws of Hywel Dda: the gathering at Whitland, the three lawbooks, galanas and sarhaed, the king’s court, women and marriage, and land.",
+    "event-owain-writes-to-scotland-and-ireland.html": "In 1401 Owain Glyndŵr writes to Robert III of Scotland as a cousin, both of the line of Brutus, and to the lords of Ireland, asking them to stand with Wales.",
+    "book-yny.html": "The first book printed in Welsh, 1546, by Sir John Price of Brecon: the alphabet, a calendar, the Creed, the Lord’s Prayer and the Ten Commandments.",
+    "town-talley.html": "The Lord Rhys founded an abbey at Talley in the 1180s for the White Canons, the only house of their order in Wales, between the two lakes of the village.",
+    "book-brut-brenhinedd.html": "The Welsh History of the Kings of Britain, from Brutus to Cadwaladr: the Welsh versions, made from the 13th century on, of Geoffrey of Monmouth’s Latin.",
+    "event-free-prescriptions.html": "On 1 April 2007 Wales abolished prescription charges, the first part of Britain to make every prescription free.",
+    "event-the-abbey-works.html": "In 1951 the Abbey Works opened on the coast at Port Talbot: for a time the largest steelworks in Europe, and work for generations of the town.",
+    "town-llanrhaeadr-ym-mochnant.html": "Here the vicar, William Morgan, translated the whole Bible into Welsh, published in 1588. The history of Llanrhaeadr-ym-Mochnant and what its name means.",
+    "event-nests-sons-sail-for-ireland.html": "In 1169 Robert FitzStephen, son of Nest ferch Rhys, lands at Bannow Bay with longbowmen and knights from the south of Wales, the first to cross to Ireland.",
+    "battle-cetill.html": "In the year Merfyn Frych died, 844, the Welsh Annals record ‘the battle of Cetill’: four words of Latin in the oldest copy, read here line by line.",
+    "story-bruts.html": "Brut y Brenhinedd, from Brutus to Cadwaladr, and Brut y Tywysogion, from Cadwaladr to the last prince: the great chronicles of the Welsh, told in full.",
+    "place-caerwent.html": "Venta Silurum, market town of the Silures: its Roman walls, still five metres high in places, are the finest in Britain.",
+    "book-annales.html": "The oldest chronicle of Wales, kept at St Davids: Badon and Camlann, where Arthur fell, and the deaths of Maelgwn, Rhodri Mawr and Hywel Dda.",
+    "battle-cuneddas-sons-drive-out-the-irish.html": "Cunedda came from Manaw Gododdin with his sons and drove the Irish out with great slaughter, the Historia Brittonum says: and how Gwynedd began.",
+    "person-catherine-zeta-jones.html": "Born in Swansea in 1969 to Dai Jones of a sweet factory and Patricia, named after her grandmothers: from Annie at the Grand Theatre to an Oscar.",
+    "person-ernest-jones.html": "The Gowerton doctor who became the first English-speaking psychoanalyst, wrote Freud’s great life and in 1938 brought Freud and Anna safely out of Vienna.",
+    "place-llanrhaeadr.html": "William Morgan was vicar here while he translated the whole Bible into Welsh, published in 1588: the book that kept Cymraeg (Welsh) alive.",
+}
+TC12 = {
+    "event-cwmbran.html": "Cwmbrân (1949): tref newydd gyntaf Cymru",
+    "event-senedd-cymru.html": "Senedd Cymru (2020): y Cynulliad yn dod yn Senedd",
+    "town-mynachlog-ddu.html": "Mynachlog-ddu: cartref Waldo Williams a Thwm Carnabwth",
+    "town-clydach.html": "Hanes Clydach: purfa nicel Ludwig Mond (1902)",
+    "town-llancarfan.html": "Llancarfan: mynachlog ac ysgol fawr Sant Cadog",
+    "town-llanuwchllyn.html": "Llanuwchllyn: bro O. M. Edwards a’r Urdd",
+    "town-ysbyty-ifan.html": "Ysbyty Ifan: ysbyty Marchogion Sant Ioan",
+    "person-ann-griffiths.html": "Ann Griffiths: emynyddes fawr Dolwar Fach",
+    "person-r-s-thomas.html": "R. S. Thomas: bardd ac offeiriad Pen Llŷn",
+    "person-madog-ap-gruffudd-maelor.html": "Madog ap Gruffudd Maelor: tywysog Powys Fadog",
+    "text-kyd-karhwine-morva.html": "Kyd karhwine morva: hen alarnad am y môr",
+    "text-giants.html": "Cewri Cymru: Idris a chewri’r bryniau",
+    "text-six-ages.html": "Cronicl Chwe Oes y Byd: Elis Gruffydd, milwr Calais",
+    "text-ystorie.html": "Ystorie Kymru: hanes y Brythoniaid o Brutus i Gadwaladr",
+    "book-juvencus.html": "Englynion y Juvencus: rhai o’r cerddi Cymraeg hynaf",
+    "era-saints.html": "Oes y Seintiau yng Nghymru: Dewi, Teilo a’r teyrnasoedd",
+    "person-catherine-zeta-jones.html": "Catherine Zeta-Jones: ei theulu yn Abertawe a’r Oscar",
+}
+DC12 = {
+    "event-cwmbran.html": "Ar 4 Tachwedd 1949 dynodwyd Cwmbrân yn dref newydd gyntaf Cymru, tref wedi’i chynllunio i deuluoedd gweithio’r cymoedd dwyreiniol.",
+    "event-senedd-cymru.html": "Ar 6 Mai 2020 daeth y Cynulliad Cenedlaethol yn Senedd Cymru, a chafodd pobl 16 ac 17 oed y bleidlais.",
+}
+T.update(T12); D.update(D12); TC.update(TC12); DC.update(DC12)
+
+# Batch 12b (29 Nov 2026): pages new in Search Console's week to 29 Nov.
+T12b = {
+    "place-kidwelly.html": "Kidwelly Castle History: Gwenllian, the Lord Rhys and Glyndŵr",
+    "battle-ceri.html": "Ceri, 1228: Llywelyn the Great Sends Henry III Home in Shame",
+}
+TC12b = {
+    "town-porthcawl.html": "Hanes Porthcawl: harbwr glo a ddaeth yn dref glan môr",
+    "town-whitland.html": "Hendy-gwyn ar Daf (Whitland): lle gosodwyd cyfreithiau Hywel Dda",
+    "battle-dettingen.html": "Dettingen (1743): y Ffiwsilwyr Brenhinol Cymreig yn y rheng flaen",
+    "battle-namur.html": "Namur (1695): anrhydedd brwydr gyntaf y Ffiwsilwyr Cymreig",
+    "person-ciwa.html": "Santes Ciwa: santes wyryf Llangiwa yng Ngwent",
+    "book-computus.html": "Y Darn Computus: Cymraeg cynnar am y lleuad a’r Pasg",
+}
+DC12b = {
+    "person-ciwa.html": "Santes wyryf Llangiwa yng Ngwent, a gedwir ar 8 Chwefror yn y calendrau Cymraeg. Hi yw Saint Kew yng Nghernyw.",
+}
+T.update(T12b); TC.update(TC12b); DC.update(DC12b)
