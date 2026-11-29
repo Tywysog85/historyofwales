@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Reordering the Menu and phone bottom bar (29 Nov 2026)
+- Phone bottom bar: `tabbar` in `nav()` in `build.py` (the `tab(...)` calls, left to right). Menu big list and the home words band: `NAV_BIG` order; old top-bar order: `NAV_TOP`.
+- Swap all three together so phone and PC agree (Timeline now before The Twelve Ages). Home cards (`index` cards) are Ifan's own order: leave them unless he asks.
+
 ### Finding why Google traffic fell (28 Nov 2026)
 - First rule out faults: `curl -A Googlebot` a page (200, canonical, no noindex), robots.txt, sitemap.xml; in the built-in browser search `site:historyofwales.cymru` and an exact quoted sentence (indexed if it comes up).
 - Then search "Google core update <month> <year>": the Nov 2026 core update (10–24 Nov) explained the 20–24 Nov drop.
