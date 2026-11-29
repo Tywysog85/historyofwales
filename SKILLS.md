@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Bookshop.org buy links (29 Nov 2026)
+- In-print books get a "Buy the books behind this page" card above the reference list: add a line (author part, exact refs title, ISBN-13) to `BOOKS` in `src/bookshop.py`.
+- Links are `https://uk.bookshop.org/a/18907/<ISBN>` (18907 = Ifan's affiliate ID); `rel="sponsored"`; the card says the site earns a small amount.
+- Bookshop.org blocks the cloud (403), so check new ISBNs some other way (ISBN-13 check digit at least).
+
 ### Ten-minute top-ups: check which person an id means (29 Nov 2026)
 - Some ids are not who the name suggests: `person:gwalchmai` is Arthur's nephew Gwalchmai ap Gwyar; the poet is `gwalchmai-ap-meilyr` (see `src/people2k.py`). Read the built page (`page.py people/<id>`) before briefing helpers.
 - Event keys are the exact title in `src/events2.py`/`data.py` (`event:Urien besieges Lindisfarne`, lower-case b), not the Title-Cased h1.

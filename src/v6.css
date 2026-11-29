@@ -1606,3 +1606,10 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .mentions-box .eyebrow{margin:0 0 .5rem}.mentions-row{display:flex;flex-wrap:wrap;gap:.45rem;margin:0}
 .mentions-row a{display:inline-block;padding:.3rem .75rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-size:.92rem}
 .mentions-row a:hover{border-color:var(--ink)}
+/* Bookshop.org "Buy the books behind this page" card (src/bookshop.py) */
+.buy-books{margin-top:3rem;padding:1.6rem clamp(1.1rem,3vw,1.8rem);border:1px solid var(--edge);border-left:5px solid var(--dragon);border-radius:var(--r);background:var(--card)}
+.buy-books h2{margin:0 0 .5rem}
+.buy-books .bb-i{color:var(--muted);margin:0 0 1rem;line-height:1.6;font-size:.92rem}
+.buy-books ul{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.buy-books li{padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--slate)}
+.buy-books li .btn{display:flex;width:fit-content;margin-top:.6rem;padding:.45rem 1rem;font-size:.85rem}
