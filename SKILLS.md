@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Archive links never wrapped twice (29 Nov 2026)
+- `src/linkfix.py` MOVED now runs as one regex pass, longest address first, skipping any address already inside a `web.archive.org/web/<digits>/` copy. Replacing one by one wrapped the UCL stone links (database/ prefix) inside a second archive copy.
+- Check: `grep -c "/web/[0-9]*/https://web.archive" _site/en/places/stilltud-church.html` gives 0.
+
 ### Print one plan, keyboard games (29 Nov 2026)
 - A print button with `data-print="day"` prints only its own `<section>`: the click handler in build.py adds `print-me` to the section and `print-one` to body until `afterprint`; print CSS hides other sections and shows its hidden `h2.vh` as the heading (Conwy day plans).
 - Games in `src/static/play.js`: a `role="status"` line outside `root` (it survives re-renders) reads out results; Word Pairs puts focus back on the card just played; Where in Wales reads the marker's grid square (A–F, 1–7).

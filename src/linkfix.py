@@ -163,6 +163,7 @@ GONE = [
     "https://www.storipowys.org.uk/merged-treasures/pryce-jones-and-britains-first-mail-order-company",
 ]
 
+_MOVED = re.compile(r"(?<![0-9]/)(?:" + "|".join(re.escape(u) for u in sorted(MOVED, key=len, reverse=True)) + ")")
 _DWB = re.compile(r"(bywgraffiadur\.cymru/article/)([a-z0-9]+-[A-Z0-9]+-[A-Z0-9]+-\d+)(?![A-Za-z0-9-])")
 _GONE = [re.compile(r'<a\b[^>]*\bhref="' + re.escape(u) + r'"[^>]*>(.*?)</a>', re.S) for u in GONE]
 
@@ -172,9 +173,10 @@ def fix(text):
         return text
     if "bywgraffiadur.cymru/article/" in text:
         text = _DWB.sub(lambda m: m.group(1) + DWB_CY.get(m.group(2), m.group(2)), text)
-    for old, new in MOVED.items():
-        if old in text:
-            text = text.replace(old, new)
+    if any(old in text for old in MOVED):
+        # One pass, longest address first, never inside an address that is already an archive copy
+        # (".../web/2025.../https://..."): replacing one by one wrapped archive copies inside archive copies.
+        text = _MOVED.sub(lambda m: MOVED[m.group(0)], text)
     for u, rx in zip(GONE, _GONE):
         if u in text:
             text = rx.sub(lambda m: m.group(1).replace(" ↗", "").replace("↗", ""), text)
