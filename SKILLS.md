@@ -111,6 +111,16 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - `src/static/search.js` `wb()`: a 1–3 letter word matches a description only as a whole word (3) or a short word starting with it (0.5); mid-word hits are dropped. Welsh "glo": 168 results to 112, coal pages first.
 - Slow-phone check: Playwright + CDP `Network.emulateNetworkConditions` (1.6 Mbps, 150 ms) and `Emulation.setCPUThrottlingRate` 4, gzip served; read first-contentful-paint. Big directories (picture credits 950 KB, cy/pobl 900 KB) painted in 1.8–2.5 s, like an ordinary page, so left as they are.
 
+### Lifelike dragon fire (30 Nov 2026)
+- `flames()` in `src/app.js` paints the home dragon's fire on its small canvas (320x128, handed to `hero3d.js` as a glowing sheet; no bundle rebuild needed). It is ~64 soft "puffs" that fly out, grow and cool white→yellow→orange→red (pre-drawn gradient pictures, stamped with `drawImage` and `lighter` blending), a ragged two-pass core tongue (wide soft + narrow bright, so the edge looks soft without a blur filter) and ~22 sparks that drift up.
+- Turbulence is `wob()` (three sines at unrelated speeds); keep every puff inside ±31 units or it is cut off at the canvas edge. The firelight on the dragon flickers via `fireGlow()` passed as `fire` to `HCD3.frame`.
+- Try changes fast without the 3D: draw `flames()` on a plain page with Playwright (no WebGL), then check the real page with `?sky=night&fire=1` under swiftshader. Cost ~0.25 ms a frame, only while it breathes.
+
+### Ko-fi, Patreon and the Shop page (30 Nov 2026)
+- Links and wording live in `src/support.py` (KOFI, PATREON): end card on every long read, line under the long-read byline, footer box, Shop page `shop.html` (/en/shop, /cy/siop, items "coming soon").
+- A top-level page can have its own Welsh address via `CY_TOP` in `src/routes.py`.
+- `short_reads.py` stops counting words at the support card, so it never props up a short page.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
