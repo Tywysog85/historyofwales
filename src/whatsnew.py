@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Zephaniah Williams and Dafydd Gam: two new lives", "Zephaniah Williams a Dafydd Gam: dau fywyd newydd",
+     "Two new ten-minute pages in English and Cymraeg. Zephaniah Williams, the master collier of Blaina who led the men of the northern valleys to Newport in 1839 and, sent to Tasmania for life, found coal there and built homes for Welsh colliers. And Dafydd Gam of Brecon, the squire who served the house of Lancaster all his life, joked before Agincourt that there were enough French to be slain, taken and chased away, and fell there a knight, forefather of the Herberts.",
+     "Dwy dudalen ddeg munud newydd yn Saesneg a Chymraeg. Zephaniah Williams, meistr glo Blaenau a arweiniodd wŷr y cymoedd gogleddol i Gasnewydd yn 1839 ac a gafodd, wedi’i alltudio am oes i Tasmania, lo yno a chodi cartrefi i lowyr o Gymru. A Dafydd Gam o Aberhonddu, yr yswain a wasanaethodd dŷ Lancaster ar hyd ei oes, a gellweiriodd cyn Agincourt fod yno ddigon o Ffrancod i’w lladd, eu dal a’u hela ymaith, ac a syrthiodd yno’n farchog, hynafiad yr Herbertiaid.",
+     "person-zephaniah-williams.html"),
     ("2026-11-30", "Sixty more pages made fuller as the sun came up", "Chwe deg yn rhagor o dudalennau yn llawnach wrth i’r haul godi",
      "Five-minute reads or more, in English and Cymraeg: Robert Owen, Vernon Watkins, John Davies of Mallwyd, Bleddyn ap Cynfyn, Rhydderch ab Ieuan Llwyd, Buddug and Gronw Pebr; Branwen, Pryderi, Manawydan and Llwyd fab Cil Coed; the saints Curig, Collen, Carannog, Llwchaiarn and Tangwn; Conwy, Llanthony, Valle Crucis, Treffynnon, Penmynydd, Pennant Melangell, Dolaucothi and the Wool Museum; the History of the Britons, the Annals of Wales, the Book of Iorwerth, the elegy for Llywelyn, the Black Chair, Rebecca and Welsh made official; and battles from Camlan and Bryn Derwin to Hyddgen, Mortimer’s Cross and Pilckem Ridge.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Robert Owen, Vernon Watkins, John Davies o Fallwyd, Bleddyn ap Cynfyn, Rhydderch ab Ieuan Llwyd, Buddug a Gronw Pebr; Branwen, Pryderi, Manawydan a Llwyd fab Cil Coed; y seintiau Curig, Collen, Carannog, Llwchaearn a Thangwn; Conwy, Llanddewi Nant Hodni, Glyn y Groes, Treffynnon, Penmynydd, Pennant Melangell, Dolaucothi ac Amgueddfa Wlân; Hanes y Brytaniaid, Annales Cambriae, Llyfr Iorwerth, marwnad Llywelyn, y Gadair Ddu, Beca a’r Gymraeg yn swyddogol; a brwydrau o Gamlan a Bryn Derwin i Hyddgen, Mortimer’s Cross a Chrib Pilckem.",
@@ -1826,6 +1830,7 @@ GROUPS = {
     "town-llandovery.html": ['towns/llandovery', 'towns/caerphilly', 'towns/abermule', 'people/john-price'],
     "town-llangammarch-wells.html": ['towns/llangammarch-wells', 'people/john-penry'],
     "person-lord-davies-llandinam.html": ['people/lord-davies-llandinam', 'people/gwilym-davies', 'people/thomas-jones-khasi', 'people/geraint-h-jenkins', 'people/william-morgan'],
+    "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
     "place-castell-coch.html": ['places/chirk', 'places/powis', 'places/castell-coch', 'places/holt-castle'],
     "place-monmouth-castle.html": ['places/dinasbran', 'places/monmouth-castle'],
