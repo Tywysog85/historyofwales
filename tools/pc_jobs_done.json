@@ -1,0 +1,10 @@
+{
+    "id":  "daily-3011",
+    "branch":  "claude/project-thread-79oq5g",
+    "finished":  "2026-11-30T17:45:34",
+    "results":  {
+                    "stats":  "FAILED, nothing. GoatCounter said 404 for /stats/total: {\"error\":\"not found\"}",
+                    "search":  "ok, pushed. Devices:    mobile 56, desktop 50, tablet 1 |  | Saved notes/searchconsole-latest.json"
+                },
+    "log":  "_work\\jobs\\jobs.log on the PC"
+}
