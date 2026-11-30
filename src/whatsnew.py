@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Cad Goddeu: the Battle of the Trees", "Cad Goddeu: Brwydr y Coed",
+     "A new long read in English and Cymraeg on Cad Goddeu, the great poem of the Book of Taliesin: the forest that marched to war under Gwydion, the alder at the head of the line and the oak that made heaven and earth tremble, the poet made from flowers, the Battle of Achren over the white roebuck, Goddeu in the Old North, and how its lines reached Robert Graves and the music of Star Wars.",
+     "Erthygl newydd yn Saesneg a Chymraeg ar Gad Goddeu, cerdd fawr Llyfr Taliesin: y fforest a aeth i ryfel dan Wydion, y wernen ar ben y rheng a’r dderwen a wnâi i nef a daear grynu, y bardd a wnaed o flodau, Cad Achren am yr iwrch gwyn, Goddeu yn yr Hen Ogledd, a sut y cyrhaeddodd ei llinellau Robert Graves a cherddoriaeth Star Wars.",
+     "story-cad-goddeu.html"),
     ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
      "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
      "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",

@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### A long read on a searched old poem, from sources the cloud can reach (30 Nov 2026, Cad Goddeu)
+When a site search has no page of its own, give it a long read titled with the searched words first (`src/cadgoddeu.py`: CITES, FIGS, P_EN/P_CY paired line by line, STORY, REFS) and link it from the poem's Library page and its book. archive.org `_djvu.txt` works for Skene (`fourancientbooks01skenuoft`, `02`), Edward Davies 1809 (`mythologyritesof00davirich`), Nash 1858; university repositories (e.g. repository.uwtsd.ac.uk) give whole theses as PDF (`pdftotext -layout`). Commons is 429 from the cloud, so take pictures already in `src/photo_files.json` (local copies) as FIGS tuples.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
