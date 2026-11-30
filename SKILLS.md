@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Re-recording one page's audio (30 Nov 2026)
+- Free Azure F0 key only (Ada EN, Aled CY; entry "Voice trial on free allowances" in the archive). On the branch, set `"wait_for_5min": false`, `"just": ["<id>"]` and `"only": ["<id>"]` in `tools/listen_request.json`, then push a `listen` PC job. Only that page is made.
+- Master copy of the PC job script: `/mnt/project-files/pc-audio/pc-fetch.ps1`. An older copy came back on the PC on 28 Nov, so first check the PC copy reads `AZURE_F0_KEY`.
+
 ### Group B castles: map entries and photos in the castle's own file (30 Nov 2026)
 - Each `src/place_long_castle_bNN.py` can hold `PLACES = [(id, en, cy, era, lat, lon, year, "castle", "", dEn, dCy)]` and `PHOTOS = {id: (file, cap en, cap cy, credit)}`; `places2.py` and `photos.py` read b01–b30, so three helpers never edit the same shared file. Brief: `/mnt/project-files/castles-plan/group-b-brief.md`; 4 castles per helper, worktrees `/home/user/wt-bNN`.
 
