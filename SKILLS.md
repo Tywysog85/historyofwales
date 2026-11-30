@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Commons look-ups through the PC's built-in browser (30 Nov 2026)
+The cloud can't reach the Commons API, so for a long read's pictures open `https://commons.wikimedia.org` in the PC's built-in browser and run `fetch("/w/api.php?action=query&list=search&srnamespace=6&srsearch=...")` with the browser's JavaScript tool (several searches in one go), then `prop=imageinfo&iiprop=size|extmetadata` for author, licence and size. Geograph copies on Commons are CC BY-SA 2.0. A story whose top picture is a Commons file needs `EXTRA[TOP]` set in `src/pictures.py` (credit tuple from its FIGS), or the build stops with a KeyError. Used for `src/arthurs_battles.py`.
 ### English place names on English pages (30 Nov 2026)
 `src/placename_rule.py` (run in build.py after the region rule, before Title Case) swaps Welsh forms for English ones in the words people read on English pages: text, link text, `<title>` and descriptions, never addresses. It walks the text like `src/cymraeg_rule.py` (reuses its tag and quote walker), so quotes, `<i>`, `<blockquote>`, `lang="cy"`, source lists and the Library are skipped. Glosses ("Cardiff (Caerdydd)", "the Cymraeg name Abertawe") and bardic names stay. To add a place, add `("Welsh", "English")` to `NAMES` (longer names first); `class="keep-place"` opts a span out. The build log line "English place names rule" lists the counts.
 ### Checking a page's audio matches its text (30 Nov 2026)

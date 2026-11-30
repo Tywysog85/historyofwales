@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Where Were King Arthur’s Battles? Badon, Llongborth and Camlann in Wales", "Ble Bu Brwydrau’r Brenin Arthur? Baddon, Llongborth a Chamlan yng Nghymru",
+     "A new long read in English and Cymraeg: where Alan Wilson and Baram Blackett place the wars of Arthur II, son of Meurig: Badon on Mynydd Baedan above Maesteg, the landing in the surf at Llongborth on Cardigan Bay, three days of fighting in the Camlan valley by Mallwyd, the twelve battles in the North, and the thirty-three years of the old British reckoning that put the dates right.",
+     "Erthygl newydd yn Saesneg a Chymraeg: ble mae Alan Wilson a Baram Blackett yn gosod rhyfeloedd Arthur II, mab Meurig: Baddon ar Fynydd Baedan uwchben Maesteg, y glanio yn yr ewyn yn Llongborth ar Fae Ceredigion, tri diwrnod o ymladd yng nghwm Camlan ger Mallwyd, y deuddeg brwydr yn y Gogledd, a thair blynedd ar ddeg ar hugain yr hen gyfrif Brythonig sy’n cywiro’r dyddiadau.",
+     "story-arthurs-battles.html"),
     ("2026-11-30", "Six more lives grown into ten-minute reads", "Chwe bywyd arall wedi tyfu’n ddarlleniadau deg munud",
      "Full lives in English and Cymraeg: Alfred Russel Wallace of Usk and his years in the Vale of Neath; Mark Williams of Cwm, three times champion of the world; Sir Clough Williams-Ellis and how he built Portmeirion; Sir William Jones and the one family of languages; Thomas Williams, the Copper King of Parys Mountain; and Constantine the Great, made emperor in Britain in 306.",
      "Bywydau llawn yn Saesneg a Chymraeg: Alfred Russel Wallace o Frynbuga a’i flynyddoedd yng Nghwm Nedd; Mark Williams o’r Cwm, pencampwr y byd deirgwaith; Syr Clough Williams-Ellis a sut y cododd Bortmeirion; Syr William Jones ac un teulu’r ieithoedd; Thomas Williams, Brenin Copr Mynydd Parys; a Chystennin Fawr, a wnaed yn ymerawdwr ym Mhrydain yn 306.",
