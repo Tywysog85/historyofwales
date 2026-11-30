@@ -53,6 +53,8 @@ CY_NAMES = {
     "story-drowned-valleys": "y-cymoedd-boddedig",
     "story-llanwddyn": "boddi-llanwddyn",
     "story-cad-goddeu": "cad-goddeu-brwydr-y-coed",
+    "story-andragathius": "andragathius-arthur-cyntaf",
+    "story-two-king-arthurs": "y-ddau-frenin-arthur",
     "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
     "story-wales-at-war": "cymru-yn-y-rhyfel",
     "story-blitz-on-wales": "blits-cymru",

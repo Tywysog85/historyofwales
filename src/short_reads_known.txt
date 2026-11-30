@@ -116,7 +116,6 @@ events/lloyd-george-elected
 events/llywelyn-ap-seisyll-wins-at-abergwili
 events/llywelyn-wins-at-aberconwy
 events/mac-strikes-at-tryweryn
-events/macsen-wledig
 events/madog-sails-west
 events/madogs-voyage-in-print
 events/melangell-at-pennant
@@ -366,7 +365,6 @@ people/llwchaiarn
 people/llwyd-fab-cil-coed
 people/llywarch-hen
 people/mabon
-people/macsen-wledig
 people/madog-ap-maredudd
 people/madog-ap-uthr
 people/malo
