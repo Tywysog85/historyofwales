@@ -128,6 +128,7 @@ PAGE = {
     "story-protest.html": "g:place-westgate",
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
     "churches.html": "g:place-stdavids",
+    "place-mynydd-y-gaer.html": "c:Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg",  # the mountain from the north (Alan Hughes, geograph)
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
@@ -450,6 +451,9 @@ PAGE.update({
 # The Bruts (src/bruts.py) and the old books of Wales, one page each (src/oldbooks.py): the picture at the top of each page.
 _CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 EXTRA.update({
+    "Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg": ("Alan Hughes", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Mynydd y Gaer, the mountain of the fort, in the hills of Morgannwg between Bridgend and Llantrisant",
+        "Mynydd y Gaer ym mryniau Morgannwg rhwng Pen-y-bont ar Ogwr a Llantrisant"),
     "Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg": ("Hywel Fychan ap Hywel Goch and others; Jesus College, Oxford", "CC BY 4.0", _BY + "4.0/",
         "The chronicle of the princes in the Red Book of Hergest, written about 1400", "Cronicl y tywysogion yn Llyfr Coch Hergest, a ysgrifennwyd tua 1400"),
     "Chronical of the Princes (f.260).jpg": ("Medieval scribe; National Library of Wales, Peniarth MS 20", "CC0", _CC0,
