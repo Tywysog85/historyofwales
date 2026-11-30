@@ -110,6 +110,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - `SEO` in `src/battlepages.py`: `{"<battle id>": dict(title=, desc=, about=[...])}` replaces the made-up title (" · History of Wales" is added), the description (keep under 155 characters) and the JSON-LD `about` list.
 - A battle write-up (`LONG[...]` in `src/battle_long*.py`) can carry `figs` and put `"!! key"` in its text; set `top="g:place-<id>"` to keep the old picture behind the title, or the first fig takes its place.
 - Facts from pasted research: check each against a proper source first (DWB, inquest papers on People's Collection, town council local histories all fetch from the cloud with curl). The Rebecca material had Shoni and Dai caught at Pontarddulais: wrong (John Hughes, David Jones, John Hugh were).
+
 ### A pasted page brief for a page that already exists (30 Nov 2026)
 Before making a page from a pasted AI checklist, grep `src/` for the subject: the Laws in Wales Acts long read already had the map, links both ways and Article JSON-LD (`src/seo.py` adds it to every page). Measure it with `short_reads.words()` on the built page (2,836 words is 13 min, already 10+), then only reword and retitle. A long read's search title and description go in `T`/`D` (and Welsh `TC`/`DC`) in `src/seo_gsc.py`; give it a different angle from the event page on the same subject so the two don't compete.
 
