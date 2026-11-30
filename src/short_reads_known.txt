@@ -517,7 +517,6 @@ places/waterfront-museum
 places/wool-museum
 saints/dyfed
 saints/gwent
-saints/morgannwg
 saints/ystrad-tywi
 texts/achau-owain
 texts/ad-duw-meiddad

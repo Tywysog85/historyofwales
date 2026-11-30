@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### A group of saint pages that share sources (30 Nov 2026)
+- Put the shared `CITES`, `_c()`/`_p()` helpers and the reading list `REFS` in the first file (`src/saintpages_04la.py`); the others `from saintpages_04la import _p, REFS`. Each file still needs `PEOPLE`, `PICS`, `REGION`, `LL`, `LONG`.
+- Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.
+- A Welsh translation by a helper is checked item by item: same count, same `##`/`||`/`>`/`!!`/`->` prefixes, same `[[cite:]]` markers.
+- Cloud can't reach Coflein or the Commons API; read them in the PC's built-in browser (`get_page_text`, or `fetch()` to the Commons API in `javascript_tool`).
+
 ### Site search: misspellings and famous names (30 Nov 2026)
 - `src/static/search.js`: `ALIAS` puts old or wrong spellings right ("cultch" → Culhwch, "eisteddford"); a word with no hits takes the nearest site word (2 letters off from 6 letters up).
 - `PIN` sends a well-known name that isn't in a page's title to that page first ("Llewelyn the Last", "ein Llyw Olaf" → Llywelyn ap Gruffudd); keys are the plain words after `ALIAS`, without "the"/"of".
