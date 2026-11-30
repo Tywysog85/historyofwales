@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Five Lives from the 1400s and Four Stone Tombs", "Pum Bywyd o'r 1400au a Phedwar Beddrod Carreg",
+     "New pages in English and Cymraeg: John Trefor, Owain Glyndŵr's bishop of St Asaph; Gruffudd ap Nicolas of Dinefwr; Dafydd ab Ifan ab Einion, who held Harlech to the last; the poets Dafydd Nanmor and Dafydd Llwyd of Mathafarn; and the stone tombs of the first farmers at Dyffryn Ardudwy, Capel Garmon, St Lythans and Carreg Coetan Arthur.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: John Trefor, esgob Llanelwy dan Owain Glyndŵr; Gruffudd ap Nicolas o Ddinefwr; Dafydd ab Ifan ab Einion, a ddaliodd Harlech hyd y diwedd; y beirdd Dafydd Nanmor a Dafydd Llwyd o Fathafarn; a beddrodau carreg y ffermwyr cyntaf yn Nyffryn Ardudwy, Capel Garmon, Llwyneliddon a Charreg Coetan Arthur.",
+     "person-dafydd-ab-ifan-ab-einion.html"),
     ("2026-11-30", "The Welsh Guards at Monte Cassino, 1944", "Y Gwarchodlu Cymreig yn Monte Cassino, 1944",
      "A full page in English and Cymraeg on the 3rd Battalion, Welsh Guards, at Monte Cassino in 1944: the Gustav Line, Monte Cerasola, the ruins of the town, Operation Diadem and Monte Piccolo, and the graves in the Commonwealth cemetery; and more on Geraint son of Erbin in the Mabinogion.",
      "Tudalen lawn yn Saesneg a Chymraeg am 3ydd Bataliwn y Gwarchodlu Cymreig yn Monte Cassino yn 1944: Llinell Gustav, Monte Cerasola, adfeilion y dref, Ymgyrch Diadem a Monte Piccolo, a’r beddau ym mynwent y Gymanwlad; a rhagor am Geraint fab Erbin yn y Mabinogion.",
