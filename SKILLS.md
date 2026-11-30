@@ -106,6 +106,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### A pasted page brief for a page that already exists (30 Nov 2026)
+Before making a page from a pasted AI checklist, grep `src/` for the subject: the Laws in Wales Acts long read already had the map, links both ways and Article JSON-LD (`src/seo.py` adds it to every page). Measure it with `short_reads.words()` on the built page (2,836 words is 13 min, already 10+), then only reword and retitle. A long read's search title and description go in `T`/`D` (and Welsh `TC`/`DC`) in `src/seo_gsc.py`; give it a different angle from the event page on the same subject so the two don't compete.
+
 ### Daily Dictionary people and Coflein sites batch (30 Nov 2026)
 Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `/mnt/project-files/dwb-coflein/helper-brief.md`. Texts come from the PC by Remote Control into `_research/<day>/` (the Dictionary A–Z browse pages give article ids; Coflein gives scripts a 403, its built-in browser works; Commons wants ~8 s between requests). Skip anyone with no Dictionary article of their own (mark `- [~]`). Cadw sites keep the id `src/visitplan.py` already gives them; swap the `c-` stop for the new page. Launch worktree helpers from inside the repo folder (from `/home/user` they fail: "not in a git repository"). A running Remote Control session can't be sent new jobs from the thread: ask for pictures with `tools/pc_jobs.json` (`"do": ["photos"]`) and delete it before merging.
 
