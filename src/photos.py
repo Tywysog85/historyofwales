@@ -112,3 +112,11 @@ PLACE_PHOTOS.update({
  "brecon-cathedral": ("Brecon Cathedral - geograph.org.uk - 4251337.jpg", "Brecon Cathedral, once the priory church of St John the Evangelist", "Eglwys Gadeiriol Aberhonddu, eglwys priordy Sant Ioan yr Efengylydd gynt", "Philip Pankhurst, CC BY-SA 2.0"),
  "llangorse-crannog": ("Crannog at Llangorse Lake.jpg", "The crannog, Ynys Bwlc, on Llyn Syfaddan, the royal island of the kings of Brycheiniog", "Y crannog, Ynys Bwlc, ar Lyn Syfaddan, ynys frenhinol brenhinoedd Brycheiniog", "Qcne, CC0"),
 })
+
+# Four chambered tombs from the Coflein records (day 2, 30 November 2026), pictures from _research/day2/pictures.json
+PLACE_PHOTOS.update({
+ "dyffryn-ardudwy-chambered-tomb": ("Dyffryn Ardudwy Burial Chamber - geograph.org.uk - 4819764.jpg", "The two stone tombs of the first farmers at Dyffryn Ardudwy, above Cardigan Bay", "Dau feddrod carreg y ffermwyr cyntaf yn Nyffryn Ardudwy, uwchben Bae Ceredigion", "Chris Andrews, CC BY-SA 2.0"),
+ "capel-garmon-chambered-tomb": ("Capel Garmon Chambered Tomb - geograph.org.uk - 7048759.jpg", "Capel Garmon chambered tomb, a tomb of the Cotswold-Severn family above the Conwy valley", "Beddrod siambr Capel Garmon, beddrod o deulu Cotswold-Hafren uwchben dyffryn Conwy", "Sandy Gerrard, CC BY-SA 2.0"),
+ "st-lythans-chambered-tomb": ("St Lythans Burial Chamber (1) - geograph.org.uk - 2242241.jpg", "St Lythans chambered tomb, Gwal y Filiast, its capstone on three tall stones", "Beddrod siambr Llwyneliddon, Gwâl y Filiast, a’i faen capan ar dri maen tal", "John Lord, CC BY-SA 2.0"),
+ "carreg-coetan-arthur-chambered-tomb": ("Carreg Coetan Arthur H2a.jpg", "Carreg Coetan Arthur at Newport, Pembrokeshire, its capstone balanced on two stones", "Carreg Coetan Arthur yn Nhrefdraeth, Sir Benfro, a’i maen capan yn cydbwyso ar ddau faen", "Helge Klaus Rieder, CC0"),
+})
