@@ -159,6 +159,18 @@ MORE_PLACES = [
     "Castell pumochrog John de Warenne a naddwyd o’r graig goch wrth Ddyfrdwy, pen arglwyddiaeth Brwmffild ac Iâl wedi 1282, cell drysor Rhisiart II, cartref Syr William Stanley, ac a ddaliwyd dros Siarl I hyd 1647."),
 ]
 
+# Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
+# PLACES = [(id, en, cy, era, lat, lon, year, icon, wiki title, dEn, dCy), ...], so helpers never edit this file at once.
+import importlib as _il
+for _i in range(1, 31):
+    try:
+        _m = _il.import_module("place_long_castle_b%02d" % _i)
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_castle_b%02d" % _i:
+            raise
+        continue
+    MORE_PLACES.extend(_p(*_t) for _t in getattr(_m, "PLACES", []))
+
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
 import iolo as _IO
 MORE_PLACES.append(_p(*_IO.FLEMINGSTON))
