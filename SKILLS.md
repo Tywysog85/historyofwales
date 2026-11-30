@@ -115,8 +115,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ### The forum and YesCymru News (30 Nov 2026)
 Ifan's GitHub account is flagged, so his repo (and any GitHub Discussions/giscus forum) is hidden from the public: logged-out `raw.githubusercontent.com` gives 404. So the forum runs on the quiz Worker instead (`worker/src/forum.js`, Durable Object `Forum`, secret `FORUM_KEY`); every message waits for Ifan at `<worker>/forum/admin?key=…`. Page: `src/forum.py` + `src/static/forum.js`, address from `FORUM_URL` or `LEADERBOARD_URL`.
 Test it for real: `npx wrangler dev --local` in `worker/` (needs `python3 src/weeklyquiz.py worker` and `worker/.dev.vars` with `FORUM_KEY=…`), build with `FORUM_URL=http://127.0.0.1:8787`, serve `_site` on 127.0.0.1:8000 (an allowed CORS origin).
-
 YesCymru headlines come from their public feed `https://www.yes.cymru/latest.rss` (their pages block robots; the feed and sitemap don't) at build time, saved copy `src/yescymru_news.json`; headlines only, linking out, "Celt" ones dropped. Hidden until `YESCYMRU_NEWS=1`.
+
 ### Five-minute top-ups on every kind of page (30 Nov 2026)
 - `src/five_<batch>.py` now also takes `text:<id>` (old text pages; goes in before "The Whole Poem/Text/Manuscript"), `mabinogion:<tale id>`, `battle-new:<battle id>` (a first write-up for a battle with none), and `person:<id>` for people with only a short text (it starts from that text).
 - Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
