@@ -469,7 +469,7 @@ def page():
             f'<a class="btn" href="play.html">← {bi("All games", "Pob gêm")}</a></p>')
     main = intro + f'<section class="game-sec"><div class="wrap">{game}</div></section>' + section(real, "The real history, 1400 to 1415", "Yr hanes go iawn, 1400 i 1415")
     extra = (f'<script>var RIDE={json.dumps(data(), ensure_ascii=False, separators=(",", ":"))};</script>\n'
-             f'<script src="ride.js?v={_fp_static("ride.js")}" defer></script>\n')
+             f'<script src="ride.js?v={_js_fp("ride.js")}" defer></script>\n')
     ld = {"@context": "https://schema.org", "@type": "Game", "name": "Ride with Glyndŵr, 1400", "alternateName": "Marchogaeth gyda Glyndŵr, 1400",
           "description": "An interactive story: follow Owain Glyndŵr’s rising from 1400 to 1415 as a longbowman, a bard or a rider.", "inLanguage": ["en", "cy"],
           "about": {"@type": "Person", "name": "Owain Glyndŵr", "sameAs": g["WIKI"] + "Owain_Glynd%C5%B5r"}}
@@ -527,9 +527,8 @@ CSS = """
 """
 
 
-def _fp_static(name):
-    """A fingerprint of a script in src/static for its ?v=, so it changes whenever the script does (second 30 Nov 2026 review)."""
-    import hashlib
-    import os
+def _js_fp(name):
+    """Fingerprint of src/static/<name> for its ?v= (changes whenever the file does; see _static_fp in build.py)."""
+    import hashlib, os
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "static", name), "rb") as fh:
         return hashlib.md5(fh.read()).hexdigest()[:10]

@@ -107,7 +107,6 @@ texts/cynddelw-marwnad-cadwallon
 texts/cynddelw-marwnad-einion
 texts/cynddelw-marwnad-iorwerth-goch
 texts/cynddelw-marwnad-ithel
-texts/cynddelw-marwnad-owain
 texts/cynddelw-marwnad-owain-fychan
 texts/cynddelw-marwnad-rhirid
 texts/cynddelw-meibion-dwywg
@@ -162,7 +161,6 @@ texts/geni-crist
 texts/glaswawd-taliesin
 texts/glasynys
 texts/gnawd-gwynt
-texts/gofyn-march
 texts/gogoneddog-arglwydd
 texts/gorhoffedd-hywel
 texts/gorwyn-blaen-onn
