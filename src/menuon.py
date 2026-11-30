@@ -19,7 +19,7 @@ BIG = {
     "stories.html": ["stories", "story-", "topic-", "topics", "long-read"],
     "people.html": ["people", "person-", "kings", "saints", "family-", "princes", "figure-"],
     "map.html": ["map.html", "maps", "place-", "places", "town-", "towns", "court-", "courts", "3d", "castle", "battle", "visit",
-                 "trail", "llys-", "then-and-now", "welsh-overseas", "dams-and-reservoirs", "ride-", "kingdom", "region-"],
+                 "trail", "llys-", "then-and-now", "welsh-overseas", "dams-and-reservoirs", "royal-palaces", "ride-", "kingdom", "region-"],
     "sites.html": ["sites", "site-", "monument"],
     "legends.html": ["legend", "mabinogi", "arthur"],
     "welsh.html": ["welsh.html", "welsh-", "names", "name-", "language", "placenames"],

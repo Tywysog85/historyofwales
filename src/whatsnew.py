@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru",
+     "A new section and ten-minute read in English and Cymraeg on the courts of the kings and princes of Wales: the stone forts and houses built before the Romans, the Roman villas of the south, and new pages on Dinas Powys, Dindryfan, Mathern, Portskewett, Caer Wrgan, Pengwern and Caer Seion.",
+     "Adran newydd a darlleniad deg munud yn Saesneg a Chymraeg am lysoedd brenhinoedd a thywysogion Cymru: y caerau a’r tai carreg a godwyd cyn y Rhufeiniaid, filâu Rhufeinig y de, a thudalennau newydd am Ddinas Powys, Dindryfan, Mathern, Porthsgiwed, Caer Wrgan, Pengwern a Chaer Seion.",
+     "royal-palaces.html"),
     ("2026-11-30", "Sixty more pages made fuller overnight", "Chwe deg yn rhagor o dudalennau yn llawnach dros nos",
      "Five-minute reads or more, in English and Cymraeg: Walter Map, Twm Carnabwth, T. Llew Jones, John Evans of Waunfawr, Lewys Glyn Cothi, Harry Secombe, Donald Davies, Maelgwn ap Rhys and Merêd; the saints Melangell, Derfel, Tudur, Tyrnog, Cynhafal and Elfoddw; Wrexham and Carmarthen; the Corwen eisteddfod, the Coal Exchange, the Cymmrodorion, the Taff Vale Railway, Penyberth and the Grand Slam; Sycharth, Cilmeri, Basingwerk, Vyrnwy and Elan; and battles from Catraeth, Carno and Mynydd Carn to Shrewsbury 1403, Edgecote and Poitiers.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Gwallter Map, Twm Carnabwth, T. Llew Jones, John Evans o’r Waunfawr, Lewys Glyn Cothi, Harry Secombe, Donald Davies, Maelgwn ap Rhys a Merêd; y seintiau Melangell, Derfel, Tudur, Tyrnog, Cynhafal ac Elfoddw; Wrecsam a Chaerfyrddin; eisteddfod Corwen, y Gyfnewidfa Lo, y Cymmrodorion, Rheilffordd Cwm Taf, Penyberth a’r Gamp Lawn; Sycharth, Cilmeri, Basingwerk, Efyrnwy ac Elan; a brwydrau o Gatraeth, Carno a Mynydd Carn i Amwythig 1403, Edgecote a Poitiers.",
