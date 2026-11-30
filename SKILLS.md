@@ -200,6 +200,9 @@ A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
+### One main page per search (30 Nov 2026)
+When several pages compete for one search (four Tonypandy pages for "Tonypandy riots"), keep the event page's title for that search and give the others a different angle in a new `T<n>/D<n>` batch at the end of `src/seo_gsc.py` (the battle page became "Churchill, the Troops and the Rhondda Valley"). Then ask Ifan to Request indexing on the main page only.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

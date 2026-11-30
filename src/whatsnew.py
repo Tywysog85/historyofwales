@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Thirteen pages Google showed this week, ten minutes each", "Tair tudalen ar ddeg a ddangosodd Google yr wythnos hon, deg munud yr un",
+     "Ten-minute reads, in English and Cymraeg: the Merthyr Rising and the iron of Merthyr; Howell Harris’s Family at Trefeca; the cathedral city of St Asaph; Saint Richard Gwyn; the British bishops at Arles in AD 314; Maes Osfeilion, Glywysing and Penweddig; and Tom Parry Jones, Sir Thomas Button, Evan Roberts and Sir Robert Jones.",
+     "Darlleniadau deg munud, yn Saesneg a Chymraeg: Gwrthryfel Merthyr a haearn Merthyr; Teulu Howell Harris yn Nhrefeca; dinas gadeiriol Llanelwy; Sant Richard Gwyn; esgobion y Brythoniaid yn Arles yn 314 OC; Maes Osfeilion, Glywysing a Phenweddig; a Tom Parry Jones, Syr Thomas Button, Evan Roberts a Syr Robert Jones.",
+     "event-the-merthyr-rising.html"),
     ("2026-11-30", "Twelve more castles, each a ten-minute read", "Deuddeg castell arall, pob un yn ddeng munud o ddarllen",
      "Full pages in English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Laugharne, Carew, Llansteffan, Manorbier, Castell Aberlleiniog, Cilgerran, Deganwy, Grosmont, Carmarthen, Coity, Kenfig and Llandovery.",
      "Tudalennau llawn yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Talacharn, Caeriw, Llansteffan, Maenorbŷr, Castell Aberlleiniog, Cilgerran, Degannwy, y Grysmwnt, Caerfyrddin, Coety, Cynffig a Llanymddyfri.",
