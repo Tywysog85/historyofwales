@@ -1043,7 +1043,7 @@ PLACES = [
 
 PHOTOS = {
     "skenfrith-castle": ("SKENFRITH_CASTLE.jpg", "The round keep of Skenfrith Castle inside its curtain walls", "Gorthwr crwn Castell Ynysgynwraidd o fewn ei lenfuriau",
-                         "Wikimedia Commons"),
+                         "Davidmholmes51, CC BY-SA 4.0"),
     "white-castle": ("White_Castle,_Cadw_image.jpg", "White Castle above its water-filled moat", "Y Castell Gwyn uwchben ei ffos ddŵr", "Wikimedia Commons"),
     "swansea-castle": ("Swansea_Castle_2018.jpg", "The south block of Swansea Castle with its arcaded parapet", "Bloc deheuol Castell Abertawe a’i barapet bwaog",
                        "Tiia Monto, CC BY-SA 4.0"),

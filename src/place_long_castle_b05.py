@@ -979,3 +979,12 @@ PLACES = [
      "A small walled castle on the cliff above Three Cliffs Bay in Gower, where the county court of Gower once sat, slowly buried by blown sand.",
      "Castell bychan â mur ar y clogwyn uwchben Bae y Tri Chlogwyn yng Ngŵyr, lle bu llys sir Gŵyr yn eistedd unwaith, ac sy’n cael ei gladdu’n araf gan dywod."),
 ]
+
+
+# Pictures (chosen by the lead, 30 Nov 2026; author and licence read from each Commons file page)
+PHOTOS = {
+    "llawhaden-castle": ("Approaching Llawhaden Castle from the village - geograph.org.uk - 1019890.jpg", "Llawhaden Castle, the bishops' castle, seen from the village", "Castell Llanhuadain, castell yr esgobion, o'r pentref", "Andrew Hill, CC BY-SA 2.0"),
+    "ogmore-castle": ("Ogmore Castle 5085.jpg", "Ogmore Castle beside the river, with its stepping stones", "Castell Ogwr wrth yr afon, gyda'i gerrig camu", "Ewan Topping, CC BY 2.0"),
+    "pennard-castle": ("Pennard Castle - geograph.org.uk - 870027.jpg", "The ruins of Pennard Castle above Three Cliffs Bay in Gower", "Adfeilion Castell Pennard uwchben Bae y Tri Chlogwyn yng Ngŵyr", "Graham Taylor, CC BY-SA 2.0"),
+    "newcastle-castle-bridgend": ("Newcastle Castle Bridgend.jpg", "Newcastle Castle on its hill above Bridgend", "Castell y Castellnewydd ar ei fryn uwchben Pen-y-bont ar Ogwr", "MRNasher, public domain"),
+}
