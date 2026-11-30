@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc)
+Skene's Four Ancient Books of Wales, vol. 1 (1868) reads free as `archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt`: grep `Prydwen` for Preiddeu Annwn (pp. 264–6) or `Maelderw` for the Gwarchan (p. 414). The Annales Cambriae (Fordham) answers curl; grep the year. Commons answered 429 from the cloud, so the pictures were reused from FIGS already on the site (grep the file name in `src/` for its credit tuple). Text cites from other modules (`thomas-1894`) work on any page.
 ### Region beside a bare "in the south-east" too (30 Nov 2026, evening)
 - `src/region_rule.py` also names the region after a bare place-phrase: "in/of/across the north-east" (EN) or "yn/o y de-ddwyrain" (CY), only before a full stop, comma, "and", "a’r", "where" and similar; "the south-west of Wales" gets it after "of Wales".
 - Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.

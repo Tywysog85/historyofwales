@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Earlier Madoc: Arthur’s Brother Who Sailed to America in AD 562", "Y Madog Cynharach: Brawd Arthur a Hwyliodd i America yn 562 OC",
+     "A new long read in English and Cymraeg on Madoc Morfran, son of King Meurig of Gwent and brother of Arthur II, who sailed west when the Great Disaster of 562 struck Britain, came home after ten years with word of a land across the ocean, and sailed again with the great fleet of 575.",
+     "Erthygl newydd yn Saesneg a Chymraeg ar Fadog Morfran, mab y Brenin Meurig o Went a brawd Arthur II, a hwyliodd i’r gorllewin pan drawodd Trychineb Fawr 562 Brydain, a ddaeth adref wedi deng mlynedd â hanes gwlad dros y cefnfor, ac a hwyliodd eto gyda llynges fawr 575.",
+     "story-earlier-madoc.html"),
     ("2026-11-30", "Six more lives grown into ten-minute reads", "Chwe bywyd arall wedi tyfu’n ddarlleniadau deg munud",
      "Full lives in English and Cymraeg: Alfred Russel Wallace of Usk and his years in the Vale of Neath; Mark Williams of Cwm, three times champion of the world; Sir Clough Williams-Ellis and how he built Portmeirion; Sir William Jones and the one family of languages; Thomas Williams, the Copper King of Parys Mountain; and Constantine the Great, made emperor in Britain in 306.",
      "Bywydau llawn yn Saesneg a Chymraeg: Alfred Russel Wallace o Frynbuga a’i flynyddoedd yng Nghwm Nedd; Mark Williams o’r Cwm, pencampwr y byd deirgwaith; Syr Clough Williams-Ellis a sut y cododd Bortmeirion; Syr William Jones ac un teulu’r ieithoedd; Thomas Williams, Brenin Copr Mynydd Parys; a Chystennin Fawr, a wnaed yn ymerawdwr ym Mhrydain yn 306.",
@@ -1943,6 +1947,7 @@ GROUPS = {
     "place-dinasemrys.html": ['places/dinasemrys', 'places/trerceiri'],
     "story-andragathius.html": ['long-reads/andragathius', 'long-reads/two-king-arthurs'],
     "story-arthur-ii.html": ['long-reads/arthur-ii', 'long-reads/two-king-arthurs', 'long-reads/andragathius'],
+    "story-earlier-madoc.html": ['long-reads/earlier-madoc', 'long-reads/madog', 'long-reads/arthur-ii'],
     "library-giles-documents-nennius-1.html": ['library/giles-documents-gildas-1', 'library/giles-documents-gildas-2', 'library/giles-documents-gildas-3', 'library/giles-documents-nennius-1', 'library/giles-documents-nennius-2'],
     "town-llandovery.html": ['towns/llandovery', 'towns/caerphilly', 'towns/abermule', 'people/john-price'],
     "town-llangammarch-wells.html": ['towns/llangammarch-wells', 'people/john-penry'],

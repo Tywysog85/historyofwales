@@ -56,6 +56,7 @@ CY_NAMES = {
     "story-andragathius": "andragathius-arthur-cyntaf",
     "story-two-king-arthurs": "y-ddau-frenin-arthur",
     "story-arthur-ii": "arthur-ii-athrwys-fab-meurig",
+    "story-earlier-madoc": "madog-morfran-562",
     "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
     "story-wales-at-war": "cymru-yn-y-rhyfel",
     "story-blitz-on-wales": "blits-cymru",
