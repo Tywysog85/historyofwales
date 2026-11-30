@@ -21,7 +21,7 @@
 #  7. The share pictures (about 6,400) are built into _cards and uploaded to their own free Pages project,
 #     historyofwales-cards, before the site (30 Nov 2026: with them inside, the site passed Cloudflare's
 #     20,000-files-per-upload limit and the 1 PM publish failed). The project is made on the first run if missing.
-#     A failed cards upload is logged but does not stop the site going up.
+#     (wrangler 4.150 needs --force to make a classic Pages project from a script.) A failed cards upload is logged but does not stop the site going up.
 # A lock older than 50 minutes is cleared (and its run stopped if it is still hanging), so a killed or
 # stuck run can never block later publishes (28 Nov 2026: a run killed at 19:13 blocked 20:00 and 22:00).
 # Log: publish.log next to this script (trimmed to stay under ~1 MB).
@@ -159,9 +159,9 @@ try {
         for ($try = 1; $try -le 3; $try++) {
             $cout = npx --yes $Wrangler pages deploy $CardCopy --project-name historyofwales-cards --branch main --commit-dirty=true --commit-hash $head 2>&1 | Out-String
             if ($LASTEXITCODE -eq 0 -and $cout -match 'Deployment complete') { $cardsOk = $true; break }
-            if ($cout -match 'not found|does not exist|8000007') {
+            if ($cout -match 'not found|does not exist|8000007|non-interactive') {
                 Log 'Making the Cloudflare Pages project historyofwales-cards (first run).'
-                npx --yes $Wrangler pages project create historyofwales-cards --production-branch main 2>&1 | Out-Null
+                npx --yes $Wrangler pages project create historyofwales-cards --production-branch main --force 2>&1 | Out-Null
                 continue
             }
             Start-Sleep -Seconds (20 * $try)
