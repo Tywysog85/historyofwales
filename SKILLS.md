@@ -108,6 +108,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ## New skills
 ### Reordering the Menu (30 Nov 2026)
 The Menu's side panel (phone and computer, English and Cymraeg) is `NAV_GROUPS` in `build.py`: one list of (address, English, Cymraeg) per heading, shown in list order. Move the tuples to reorder; a link may sit under two headings. The Twelve Ages link is `index.html#chapters` and always comes before Timeline. Check the order in a built page by listing the link texts after `Dechrau Yma` in any `_site/cy/` page.
+
+### Hub cards only for what the hub is about (30 Nov 2026)
+A hub's cards list only pages of its own kind: the Royal Palaces hub (`GROUPS` in `src/palaces.py`) carries royal seats and courts, not tombs or plain hillforts, even when the story below mentions them. Before taking a card off, check the page is still linked from its own hub (`grep -rn '"<id>"' src/`), then build.
 ### Changing the author name everywhere (30 Nov 2026)
 The byline on every page, the About page and the search-engine author details all come from `AUTHOR_EN`/`AUTHOR_CY` in `src/about.py` (now "Ifan Davies"), so one edit plus a build changes all 6,000+ pages. The ebook names him in `tools/make_ebook.py` (cover, title page, © line); `set_info()` writes Author/Title into the PDF's own details with pypdf after printing. Remake the cover preview with `pdftoppm -png -f 1 -l 1 -scale-to-x 660 -scale-to-y 990`.
 ### The Book of Llandaf charters from the cloud (30 Nov 2026, Arthur II)
