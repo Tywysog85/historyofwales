@@ -3794,7 +3794,7 @@ def gallery_page():
                       f'<p class="muted">{bi("Every photograph is from Wikimedia Commons under a free licence. Thank you to each photographer.", "Daw pob ffotograff o Wikimedia Commons dan drwydded rydd. Diolch i bob ffotograffydd.")}</p><ol>{credits}</ol></details>')
             + box)
     return page("gallery.html", "Photo gallery · History of Wales", f"{total} photographs of the castles, churches, ancient sites, landscapes, treasures and people of Wales.", main,
-                era="industrial", og_type="website", extra='<script src="gallery.js?v=1" defer></script>\n')
+                era="industrial", og_type="website", extra=f'<script src="gallery.js?v={_static_fp("gallery.js")}" defer></script>\n')
 
 
 TN_JS = f'<script src="thennow.js?v={_static_fp("thennow.js")}" defer></script>\n'
@@ -5344,7 +5344,7 @@ def feasts_json():
     return json.dumps(sorted(out), ensure_ascii=False, separators=(",", ":"))
 
 
-SAINTS_JS = '<script src="saints.js?v=2" defer></script>\n'
+SAINTS_JS = f'<script src="saints.js?v={_static_fp("saints.js")}" defer></script>\n'
 SAINTS_CSS = """
 .ll-chips { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem }
 .chip.ll { font: 500 .8rem var(--f-body); padding: .22rem .7rem; cursor: default; color: var(--ink); border-color: color-mix(in srgb, var(--c) 45%, var(--line)) }
@@ -6606,7 +6606,7 @@ def castles_page():
             + section(f'<p class="lede">{bi("Every castle site on the map, area by area.", "Pob safle castell ar y map, fesul ardal.")}</p><div class="cm-lists">{lists}</div><p class="note-box" style="margin-top:2rem">{note}</p>',
                       "Every castle, by county", "Pob castell, fesul sir")
             + section(f'<div class="pager"><a class="btn" href="kings.html">← {bi("Kings and princes", "Brenhinoedd a thywysogion")}</a><a class="btn solid" href="map-game.html">{bi("Play: Where in Wales?", "Chwarae: Ble yng Nghymru?")} →</a></div>'))
-    extra = (f'<script>var CASTLES={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};</script>\n<script src="castles.js?v=4" defer></script>\n')
+    extra = (f'<script>var CASTLES={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};</script>\n<script src="castles.js?v={_static_fp("castles.js")}" defer></script>\n')
     ld = {"@context": "https://schema.org", "@type": "Map", "name": "The castles of Wales", "inLanguage": ["en", "cy"], "description": f"An interactive map of {n_all} castle sites in Wales, with who built them.",
           "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("castles.html", "The castles of Wales: interactive map · History of Wales",

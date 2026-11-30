@@ -869,7 +869,7 @@ def sites_page(have):
             + f'<section class="tight sites-visit" style="padding-bottom:2rem"><div class="wrap"><h2 class="sub-h">{bi("Places you can visit", "Lleoedd y gallwch ymweld â nhw")}</h2><p class="lede">{bi(f"The {n_visit} sites in the care of Cadw, open to visit, area by area.", f"Y {n_visit} o safleoedd yng ngofal Cadw, ar agor i ymwelwyr, fesul ardal.")}</p><div class="cm-lists">{lists}</div>'
               f'<p style="margin-top:1.4rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="maps.html">{bi("Maps through time", "Mapiau drwy’r oesoedd")} →</a></p>'
               f'<p class="note-box" style="margin-top:2rem">{note}</p></div></section>')
-    extra = f'<script>var CMAP={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};</script>\n<script src="castles.js?v=3" defer></script>\n'
+    extra = f'<script>var CMAP={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};</script>\n<script src="castles.js?v={_js_fp("castles.js")}" defer></script>\n'
     ld = {"@context": "https://schema.org", "@type": "Map", "name": "The historic sites of Wales", "inLanguage": ["en", "cy"],
           "description": f"An interactive map of {n_all} scheduled monuments in Wales.", "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": g["BASE_URL"]}}
     return g["page"]("sites.html", "Historic sites of Wales: interactive map · History of Wales",
@@ -1067,3 +1067,10 @@ def section_pages(have):
         out[name] = g["page"](name, f"{en} · History of Wales", SECTION_DESC[en],
                               main, era=era, og_type="website", ld=ld_article(en, SECTION_DESC[en]), active=name, track=f"page:{name[:-5]}")
     return out
+
+
+def _js_fp(name):
+    """Fingerprint of src/static/<name> for its ?v= (changes whenever the file does; see _static_fp in build.py)."""
+    import hashlib, os
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "static", name), "rb") as fh:
+        return hashlib.md5(fh.read()).hexdigest()[:10]
