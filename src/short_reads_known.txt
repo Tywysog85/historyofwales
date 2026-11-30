@@ -325,7 +325,6 @@ people/ysbaddaden
 places/blaenavon
 places/carewcross
 places/cwmystwyth
-places/dinasemrys
 places/dolaucothi
 places/enlli
 places/llanthony
@@ -717,7 +716,6 @@ visit/stdavids
 visit/teifi
 visit/tywi
 places/castellhenllys
-places/trerceiri
 places/cerrigbach
 places/mold
 places/tinkinswood
