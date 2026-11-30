@@ -1,0 +1,161 @@
+"""English place names on English pages (Ifan, 30 Nov 2026: "On English pages, place names etc (Llandaff) should be in English").
+
+Run by build.py on each English page after the split, like the Cymraeg rule (src/cymraeg_rule.py), so new pages follow it
+without anyone remembering: "the church of Llandaf" reads "the church of Llandaff", Caerdydd reads Cardiff, Abertawe Swansea.
+Only places with a common English form are in NAMES; a place with none (Aberffraw, Dinefwr, Caernarfon) keeps its own name,
+and so do the old kingdoms (Gwynedd, Powys, Deheubarth, Morgannwg). Cymraeg pages (cy/) keep every Welsh form.
+Left alone, like the Cymraeg rule: Welsh text (lang="cy"); anything inside <i>, <em>, <cite>, <q>, <blockquote>, <code>;
+words inside quote marks (an old text's or translator's own wording); source titles and lists (cite-t, cite-by, ref-w,
+ref-d); class="keep-case" or "keep-place"; the Library's old books; a Welsh form given as a gloss ("Cardiff (Caerdydd)",
+"the Cymraeg name Abertawe"); and bards' names made from places (Dafydd Ddu Eryri, Hwfa Môn).
+Addresses (links, slugs) never change, only the words people read.
+"""
+import re
+
+import cymraeg_rule as CYR
+
+# (Welsh form, English form). Longer names first, so "Dinbych-y-pysgod" is Tenby before "Dinbych" is Denbigh.
+NAMES = [
+    # counties
+    ("Sir Benfro", "Pembrokeshire"), ("Sir Gaerfyrddin", "Carmarthenshire"), ("Sir Fôn", "Anglesey"), ("Sir Ddinbych", "Denbighshire"),
+    ("Sir y Fflint", "Flintshire"), ("Sir Fynwy", "Monmouthshire"), ("Sir Frycheiniog", "Brecknockshire"), ("Sir Drefaldwyn", "Montgomeryshire"),
+    ("Sir Feirionnydd", "Merionethshire"), ("Sir Gaernarfon", "Caernarfonshire"), ("Sir Aberteifi", "Cardiganshire"), ("Sir Faesyfed", "Radnorshire"),
+    ("Sir Forgannwg", "Glamorgan"), ("Bro Morgannwg", "Vale of Glamorgan"),
+    # towns, cities and villages
+    ("Dinbych-y-pysgod", "Tenby"), ("Dinbych-y-Pysgod", "Tenby"), ("Caerdydd", "Cardiff"), ("Abertawe", "Swansea"), ("Llandaf", "Llandaff"),
+    ("Casnewydd", "Newport"), ("Caerfyrddin", "Carmarthen"), ("Aberhonddu", "Brecon"), ("Aberteifi", "Cardigan"), ("Caergybi", "Holyhead"),
+    ("Dinbych", "Denbigh"), ("Abergwaun", "Fishguard"), ("Hwlffordd", "Haverfordwest"), ("Penfro", "Pembroke"), ("Trefynwy", "Monmouth"),
+    ("Y Fenni", "Abergavenny"), ("Cas-gwent", "Chepstow"), ("Wrecsam", "Wrexham"), ("Yr Wyddgrug", "Mold"), ("Tyddewi", "St Davids"),
+    ("Llanelwy", "St Asaph"), ("Caerllion", "Caerleon"), ("Llanilltud Fawr", "Llantwit Major"), ("Cydweli", "Kidwelly"),
+    ("Biwmares", "Beaumaris"), ("Rhuthun", "Ruthin"), ("Treffynnon", "Holywell"), ("Y Fflint", "Flint"), ("Merthyr Tudful", "Merthyr Tydfil"),
+    ("Arberth", "Narberth"), ("Talacharn", "Laugharne"), ("Llanymddyfri", "Llandovery"), ("Trefaldwyn", "Montgomery"),
+    ("Y Drenewydd", "Newtown"), ("Y Trallwng", "Welshpool"), ("Llanandras", "Presteigne"), ("Trefyclo", "Knighton"),
+    ("Y Gelli Gandryll", "Hay-on-Wye"), ("Maesyfed", "Radnor"), ("Llanfair-ym-Muallt", "Builth Wells"), ("Llanfair ym Muallt", "Builth Wells"),
+    ("Abermaw", "Barmouth"), ("Cricieth", "Criccieth"), ("Caerffili", "Caerphilly"), ("Penarlâg", "Hawarden"), ("Castell-nedd", "Neath"),
+    ("Pen-y-bont ar Ogwr", "Bridgend"), ("Aberdaugleddau", "Milford Haven"), ("Llanbedr Pont Steffan", "Lampeter"), ("Casllwchwr", "Loughor"),
+    ("Pont-y-pŵl", "Pontypool"), ("Pontypŵl", "Pontypool"), ("Glynebwy", "Ebbw Vale"), ("Aberpennar", "Mountain Ash"), ("Aberdâr", "Aberdare"),
+    ("Abertyleri", "Abertillery"), ("Y Barri", "Barry"), ("Bae Colwyn", "Colwyn Bay"), ("Y Rhyl", "Rhyl"), ("Y Bala", "Bala"),
+    ("Castell y Waun", "Chirk Castle"), ("Y Waun", "Chirk"), ("Rhiwabon", "Ruabon"), ("Brynbuga", "Usk"), ("Cil-y-coed", "Caldicot"),
+    ("Llandudoch", "St Dogmaels"), ("Porth Tywyn", "Burry Port"),
+    # abbeys and churches with a common English name
+    ("Ystrad Fflur", "Strata Florida"), ("Glyn y Groes", "Valle Crucis"), ("Glyn-y-groes", "Valle Crucis"), ("Tyndyrn", "Tintern"),
+    ("Dinas Basing", "Basingwerk"), ("Llanddewi Nant Hodni", "Llanthony"),
+    # islands, land, rivers and mountains
+    ("Ynys Môn", "Anglesey"), ("Ynys Enlli", "Bardsey Island"), ("Ynys Bŷr", "Caldey Island"), ("Ynys Dewi", "Ramsey Island"), ("Enlli", "Bardsey"), ("Môn", "Anglesey"),
+    ("Penrhyn Gŵyr", "the Gower Peninsula"), ("Gŵyr", "Gower"),
+    # official names now in English too (Ifan, 30 Nov 2026): the English page says the Cymraeg name
+    ("Brecon Beacons", "Bannau Brycheiniog"), ("Snowdonia", "Eryri"), ("Snowdon", "Yr Wyddfa"),
+    ("Afon Hafren", "the River Severn"), ("Afon Gwy", "the River Wye"), ("Afon Dyfrdwy", "the River Dee"),
+    ("Afon Wysg", "the River Usk"), ("Afon Taf", "the River Taff"), ("Dyfrdwy", "Dee"), ("Dyffryn Clwyd", "the Vale of Clwyd"),
+    # over the border
+    ("Amwythig", "Shrewsbury"), ("Llundain", "London"), ("Caerloyw", "Gloucester"), ("Henffordd", "Hereford"), ("Croesoswallt", "Oswestry"),
+    ("Llwydlo", "Ludlow"), ("Caerwrangon", "Worcester"), ("Caerlŷr", "Leicester"),
+]
+NAMES = [(w, e) for w, e in NAMES if w != e]
+ENGLISH = {w: e for w, e in NAMES}
+_ALT = "|".join(re.escape(w) for w, _ in sorted(NAMES, key=lambda x: -len(x[0])))
+WORD = re.compile(r"(?<![\w’'-])(?:(the )|(The ))?(" + _ALT + r")(?![\w-])")   # no "the" before an English form that brings its own
+# A Welsh form given as a gloss stays: just after "(", or after "Cymraeg", "Welsh name", "called" and the like.
+GLOSS_BEFORE = re.compile(r"(?:\(\s*|\b(?:Cymraeg|Welsh|Welsh name|name|named|names|called|calls|call|spelt|spelled|spelling|form|word|"
+                          r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
+GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
+# bards' names made from places, and books named after them, keep the Welsh form
+KEEP_AFTER = re.compile(r"^ (?:Mam|Fam|Mountain Railway|Ranger|Lily)\b")
+NO_THE = {"Bannau Brycheiniog"}   # "the Brecon Beacons" reads "Bannau Brycheiniog", with no "the"
+
+
+def _talks_of_both(before, after, eng):
+    """A sentence that names the place both ways ("chose Yr Wyddfa and Eryri over Snowdon and Snowdonia") is about the names: left as written."""
+    a = re.split(r"(?<=[.!?])\s", before)[-1]
+    z = re.split(r"(?<=[.!?])\s", after)[0]
+    e = eng[4:] if eng.startswith("the ") else eng
+    return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
+
+
+KEEP_BEFORE = re.compile(r"(?:\bLord |\bEarl of |\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
+
+SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
+COUNT = {}
+EXAMPLES = []
+
+
+def fix_text(s, page=""):
+    def one(m):
+        before, after = s[:m.start()], s[m.end():]
+        lead = m.group(1) or m.group(2) or ""
+        welsh = m.group(3)
+        b = before + lead
+        eng = ENGLISH[welsh]
+        if after.startswith(" (" + eng.replace("the ", "", 1) + ")") or after.startswith(" (" + eng + ")"):
+            pass   # "Llandaf (Llandaff)" becomes "Llandaff (Llandaff)", then plain "Llandaff" below
+        elif GLOSS_BEFORE.search(b) or _talks_of_both(before, after, eng) or GLOSS_AFTER.match(after) or KEEP_AFTER.match(after) or KEEP_BEFORE.search(b):
+            return m.group(0)
+        if eng.startswith("the "):   # "the Brecon Beacons": the sentence's own "the" or "The" is kept, not doubled
+            eng = eng[4:] if lead else ("The " + eng[4:] if not before.strip() or before.rstrip()[-1:] in ".!?:" else eng)
+        if eng in NO_THE and lead:
+            lead = ""
+        COUNT[welsh] = COUNT.get(welsh, 0) + 1
+        if len(EXAMPLES) < 12 and page:
+            EXAMPLES.append(f"{page}: {welsh} → {eng}")
+        return lead + eng
+    out = WORD.sub(one, s)
+    # "Cardiff (Cardiff)" or "Llandaff, Llandaff" after a change: once is enough
+    return re.sub(r"\b([A-Z][\w’' -]{2,30}?) \(\1\)", r"\1", out)
+
+
+def fix_html(html, page="", skip_ranges=()):
+    parts, stack, pos, quote = [], [], 0, 0
+
+    def text(a, b):
+        nonlocal quote
+        s = html[a:b]
+        skipped = any(x <= a < y for x, y in skip_ranges) or any(sk for _, sk in stack)
+        if skipped:
+            parts.append(s)
+            return
+        pieces, quote = CYR._split_quotes(s, quote)
+        parts.append("".join(fix_text(p, page) if ok and WORD.search(p) else p for p, ok in pieces))
+
+    for m in CYR.TAG.finditer(html):
+        if m.start() > pos:
+            text(pos, m.start())
+        parts.append(m.group(0))
+        pos = m.end()
+        if m.group(0).startswith("<!--"):
+            continue
+        close, name, attrs = m.group(1), m.group(2).lower(), m.group(3)
+        if close:
+            for i in range(len(stack) - 1, -1, -1):
+                if stack[i][0] == name:
+                    del stack[i:]
+                    break
+            if name in CYR.BLOCK_END:
+                quote = 0
+        elif name not in CYR.VOID and not attrs.rstrip().endswith("/"):
+            stack.append((name, name in CYR.SKIP_TAGS or 'lang="cy"' in attrs or bool(SKIP_CLS.search(attrs))))
+    if pos < len(html):
+        text(pos, len(html))
+    return "".join(parts)
+
+
+# Pages that teach the Welsh names themselves keep them (place-name guides, the Cymraeg lessons)
+SKIP_PAGES = re.compile(r"^(?:place-?names|placenames|learn-|welsh-|cymraeg|glossary|names-|library-)")
+HEADBITS = re.compile(r'(<title>)(.*?)(</title>)|(<meta (?:name="description"|property="og:(?:title|description)"|name="twitter:(?:title|description)") content=")([^"]*)(")', re.S)
+
+
+def fix_page(name, html):
+    """The rule on one English page (cy/ pages and pages that teach the names are left alone)."""
+    if name.startswith("cy/") or not name.endswith(".html") or SKIP_PAGES.match(name) or not WORD.search(html):
+        return html
+    b = html.find("<body")
+    head, body = (html[:b], html[b:]) if b >= 0 else ("", html)
+    head = HEADBITS.sub(lambda m: (m.group(1) + fix_text(m.group(2)) + m.group(3)) if m.group(1) else (m.group(4) + fix_text(m.group(5)) + m.group(6)), head)
+    return head + fix_html(body, name)
+
+
+def report():
+    total = sum(COUNT.values())
+    if not total:
+        return ""
+    top = ", ".join(f"{k} {v}" for k, v in sorted(COUNT.items(), key=lambda kv: -kv[1])[:10])
+    return f"English place names rule (src/placename_rule.py): {total} Welsh forms given their English name on English pages ({top})."

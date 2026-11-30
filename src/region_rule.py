@@ -4,7 +4,9 @@
 once in each paragraph, on every page, as the build makes it, so new pages never miss it.
 Left alone: headings, links, quotes and old texts, source titles and lists (cite, ref and keep-case classes),
 a phrase already followed by "(", and a paragraph that already names the region or a county or kingdom in it.
-Only the full phrase with "Wales" / "Cymru" is changed: a bare "the south-east" can mean England or a castle's corner."""
+A bare "in the south-east" / "yn y de-ddwyrain" (Ifan, 30 Nov: "finish them") gets its region too, but only as a place
+("in/of/across the north-east" before a full stop, comma, "and", "where" ...), never "to/from the south-east" (a direction),
+and never in a paragraph about a castle's towers, a county's or parish's own corners, or a land outside Wales."""
 import re
 
 EN = [
@@ -21,6 +23,16 @@ CY = [
     (re.compile(r"\b((?:[Dd]e|[Nn]e|[Dd]de)[- ]ddwyrain " + _CY_W + ")"), "Gwent a Morgannwg", ("Gwent", "Morgannwg", "Glywysing", "Mynwy")),
 ]
 
+_EN_BARE = r"\b(?:in|of|across|through|into|over|throughout|and|held|ruled|whole) the (?:far )?{}(?: of Wales)?(?=[.,;:)!?’]| and | where | who | was | were | had | of the country|\s*$)"
+EN_BARE = [(re.compile(_EN_BARE.format(d)), r, n) for d, (_, r, n) in zip(
+    (r"[Nn]orth-east", r"[Nn]orth-west", r"[Ss]outh-west", r"[Ss]outh-east"), EN)]
+_CY_BARE = r"\b(?:yn|o|i|trwy|ar draws|dros|ac|a) (?:y|yr) {}(?=[.,;:)!?’]| a | ac | a’r | lle | Cymru|\s*$)"
+CY_BARE = [(re.compile(_CY_BARE.format(d)), r, n) for d, (_, r, n) in zip(
+    (r"gogledd-ddwyrain", r"gogledd-orllewin", r"de-orllewin", r"de-ddwyrain"), CY)]
+# a paragraph about a building's corners, a county's own parts, or a land outside Wales keeps a bare compass word
+_BARE_SKIP = re.compile(r"\b(?:tower|towers|ward|gatehouse|corner|bailey|slope|rampart|wall|nave|chancel|tŵr|thŵr|dŵr|ward|cornel|porthdy|beili|llethr|mur|"
+                        r"of the county|of the parish|of the island|of the town|of the forest|coalfield|y sir|y plwyf|yr ynys|maes glo|"
+                        r"England|Lloegr|Dumnonia|Cornwall|Cernyw|Devon|Dyfnaint|Scotland|Alban|Ireland|Iwerddon|Europe|Ewrop|America|Brittany|Llydaw|Gaul|Dyrham|Deorham|West Saxons|Sacsoniaid y Gorllewin|their kin|eu tylwyth|Dumnonii)\b")
 _MAIN = re.compile(r"<main\b.*?</main>", re.S)
 _BLOCK = re.compile(r"<(p|li|td|dd|figcaption)(\s[^>]*)?>(.*?)</\1>", re.S)
 _SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|refs?|keep-case|lib-text|verse|toc)\b')
@@ -30,8 +42,10 @@ _TAG = re.compile(r"<[^>]+>")
 COUNT = [0]
 
 
-def _fix_block(inner, rules):
+def _fix_block(inner, rules, bare=()):
     plain = _TAG.sub(" ", inner)
+    if _BARE_SKIP.search(plain):
+        bare = ()
     parts, last, out = [], 0, []
     for m in _INNER_SKIP.finditer(inner):   # text between tags and skipped spans
         parts.append((inner[last:m.start()], True))
@@ -41,7 +55,7 @@ def _fix_block(inner, rules):
     done = set()
     for text, ok in parts:
         if ok and text.strip():
-            for rx, region, names in rules:
+            for rx, region, names in list(rules) + list(bare):
                 if region in done or any(n in plain for n in names):
                     continue
                 m = rx.search(text)
@@ -53,13 +67,13 @@ def _fix_block(inner, rules):
     return "".join(out)
 
 
-def _fix_main(main, rules):
+def _fix_main(main, rules, bare):
     skip = [(m.start(), m.end()) for m in _QUOTE.finditer(main)]
 
     def blk(m):
         if (m.group(2) and _SKIP_CLS.search(m.group(2))) or any(a <= m.start() < b for a, b in skip):
             return m.group(0)
-        new = _fix_block(m.group(3), rules)
+        new = _fix_block(m.group(3), rules, bare)
         return m.group(0) if new == m.group(3) else f"<{m.group(1)}{m.group(2) or ''}>{new}</{m.group(1)}>"
     return _BLOCK.sub(blk, main)
 
@@ -67,8 +81,11 @@ def _fix_main(main, rules):
 def fix_page(name, text):
     if not name.endswith(".html") or "<main" not in text:
         return text
-    rules = CY if name.startswith("cy/") else EN
-    return _MAIN.sub(lambda m: _fix_main(m.group(0), rules), text, count=1)
+    cy = name.startswith("cy/")
+    rules, bare = (CY, CY_BARE) if cy else (EN, EN_BARE)
+    if "/library/" in name or name.startswith(("en/texts/", "cy/testunau/")):
+        bare = ()   # old texts keep their own words
+    return _MAIN.sub(lambda m: _fix_main(m.group(0), rules, bare), text, count=1)
 
 
 def report():

@@ -138,6 +138,10 @@ import two_arthurs as TWOA  # noqa: E402  (The Two King Arthurs: its reading lis
 REF.REFS.update(TWOA.REFS)
 import arthur_ii as ART2  # noqa: E402  (Arthur II: its reading list)
 REF.REFS.update(ART2.REFS)
+import earlier_madoc as EMAD  # noqa: E402  (The Earlier Madoc: its reading list)
+REF.REFS.update(EMAD.REFS)
+import arthurs_battles as ABAT  # noqa: E402  (Arthur's battles: its reading list)
+REF.REFS.update(ABAT.REFS)
 REF.REFS.update(CGD.REFS)
 import wool as WOOL  # noqa: E402  (Wool, flannel and the looms of Wales: its reading list)
 REF.REFS.update(WOOL.REFS)
@@ -860,8 +864,9 @@ def footer():
     copy_cy = (f"© {yrs} {COPYRIGHT_OWNER_CY}. Rhennir testun y wefan hon dan {cc}drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0)</a>: "
                f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. "
                "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
-    return ('<footer class="site-foot"><div class="wrap"><div class="foot-top"><p class="big">Diolch<span>.</span></p>'
-            f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{SUP.foot_box()}{follow_box("foot")}</div>'
+    return ('<footer class="site-foot"><div class="wrap"><div class="foot-top">'
+            f'{follow_box("foot")}{SUP.foot_box()}<p class="big">Diolch<span>.</span></p>'
+            f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p></div>'
             f'<div class="foot-cols">{eras_col}{col("Explore", "Archwilio", explore)}{col("Read", "Darllen", read)}{col("Play", "Chwarae", play)}</div>'
             f'<div class="foot-base"><span>{bi("History of Wales · Hanes Cymru", "Hanes Cymru · History of Wales")}</span>'
             f'<span>{bi("Sources are shown beside the claims they back and listed at the foot of each page. Dates marked c. are approximate. Original illustrations; photographs from Wikimedia Commons, credited on each page.", "Dangosir y ffynonellau wrth ymyl yr honiadau a gefnogant a’u rhestru ar waelod pob tudalen. Dyddiadau bras yw’r rhai a nodir c. Darluniau gwreiddiol; ffotograffau o Wikimedia Commons, gyda chydnabyddiaeth ar bob tudalen.")}</span></div><p class="foot-copy"><span class="l-en" lang="en">{copy_en}</span><span class="l-cy" lang="cy">{copy_cy}</span></p></div></footer>'
@@ -2435,7 +2440,7 @@ def page_refs(path):
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
-    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
+    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
@@ -7134,6 +7139,7 @@ import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
 import region_rule as REGION  # noqa: E402  (north-east Wales (Clwyd) and the rest)
+import placename_rule as PLN  # noqa: E402  (English place names on English pages, Ifan 30 Nov 2026)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
 import timetag as TIMETAG  # noqa: E402  (<time> only for real dates: src/timetag.py)
@@ -7301,6 +7307,9 @@ def main():
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
     print(REGION.report())
+    pages = {name: PLN.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # English place names on English pages (src/placename_rule.py, Ifan 30 Nov 2026)
+    if PLN.report():
+        print(PLN.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day

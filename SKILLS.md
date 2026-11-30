@@ -108,6 +108,23 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ## New skills
 ### Swapping in all of Ifan's edited 3D at once (30 Nov 2026)
 Stage only `<id>.html` (and `<id>-preview.jpg` if there is one) from each outputs folder: other `.jpg`s there (Caerphilly's `bridge-road.jpg`, Strata's `burials.jpg`) are not previews, and `add_recon.py` would use them as the poster, so copy the old `poster.webp` back when no preview exists. Garth Celyn's file is `garth-celyn.html` but its id is `aber`. Compare `md5sum <file> | cut -c1-10` with `var V` in the site's `index.html` to see which changed. Then: update `mb=` in `src/recon3d.py`, rebuild (the miles rule catches "kilometres" in his notes), list new English strings against `git show HEAD:` and add their Welsh to `tools/recon_cy/<id>.json`, then `add_recon.py --cy <id>`. Stop tests: `recon_test_copy.py` for each, then ONE `recon_stops_test.js` at a time (`FROMS=1`, phone size only: two or three at once starve the CPU and time out). Newer viewers change the camera's near plane with distance a frame late, so a stop reached from the far opening view landed metres higher; `fix_stops` now sets the stop's near plane first.
+### Footer order and previewing the live sign-up (30 Nov 2026)
+The page-bottom block (newsletter, Support the Site, Diolch) is one line in `footer()` in build.py. A cloud build has no `EMAIL_FORM`, so it shows "Keep up with the site" instead of the sign-up; for pictures, copy the live `.follow-foot` block from historyofwales.cymru into the built page with Playwright.
+### Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc)
+Skene's Four Ancient Books of Wales, vol. 1 (1868) reads free as `archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt`: grep `Prydwen` for Preiddeu Annwn (pp. 264–6) or `Maelderw` for the Gwarchan (p. 414). The Annales Cambriae (Fordham) answers curl; grep the year. Commons answered 429 from the cloud, so the pictures were reused from FIGS already on the site (grep the file name in `src/` for its credit tuple). Text cites from other modules (`thomas-1894`) work on any page.
+### Commons look-ups through the PC's built-in browser (30 Nov 2026)
+The cloud can't reach the Commons API, so for a long read's pictures open `https://commons.wikimedia.org` in the PC's built-in browser and run `fetch("/w/api.php?action=query&list=search&srnamespace=6&srsearch=...")` with the browser's JavaScript tool (several searches in one go), then `prop=imageinfo&iiprop=size|extmetadata` for author, licence and size. Geograph copies on Commons are CC BY-SA 2.0. A story whose top picture is a Commons file needs `EXTRA[TOP]` set in `src/pictures.py` (credit tuple from its FIGS), or the build stops with a KeyError. Used for `src/arthurs_battles.py`.
+### Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026)
+The cloud can fetch the whole dictionary: `curl -sL -o wcd.txt "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt"` (scratch folder), then `grep -n "^NAME"` for the entry (headwords are in capitals) and read only those lines. Good for dating people by their pedigrees (it is where the two Brychans, I c. 400 and II c. 470, are set out). earlybritishkingdoms.com refuses curl unless a browser User-Agent is sent.
+### Region beside a bare "in the south-east" too (30 Nov 2026, evening)
+- `src/region_rule.py` also names the region after a bare place-phrase: "in/of/across the north-east" (EN) or "yn/o y de-ddwyrain" (CY), only before a full stop, comma, "and", "a’r", "where" and similar; "the south-west of Wales" gets it after "of Wales".
+- Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.
+- Check: grep `_site` for `the south-west (Dyfed)` and read the sentences; 339 places in all after the change.
+
+### English place names on English pages (30 Nov 2026)
+`src/placename_rule.py` (run in build.py after the region rule, before Title Case) swaps Welsh forms for English ones in the words people read on English pages: text, link text, `<title>` and descriptions, never addresses. It walks the text like `src/cymraeg_rule.py` (reuses its tag and quote walker), so quotes, `<i>`, `<blockquote>`, `lang="cy"`, source lists and the Library are skipped. Glosses ("Cardiff (Caerdydd)", "the Cymraeg name Abertawe") and bardic names stay. The same list also turns Snowdon, Snowdonia and the Brecon Beacons into Yr Wyddfa, Eryri and Bannau Brycheiniog (their official names). To add a place, add `("Welsh", "English")` to `NAMES` (longer names first); `class="keep-place"` opts a span out. The build log line "English place names rule" lists the counts.
+### Checking a page's audio matches its text (30 Nov 2026)
+Run `python3 -c "import sys;sys.path[:0]=['tools','src','.'];import make_listen as M;x=M.everything()['coal'];print([(l,M.L.words_hash(x,l),M.L.MANIFEST['coal'][l]['hash']) for l in ('en','cy')])"` (swap `coal` for the page id; long reads are in `M.F.STORIES`). Matching hashes mean the recording reads today's words; a mismatch means it gets re-recorded at the next run. Then `curl -sI https://audio.historyofwales.cymru/listen/<id>-en.m4a` should answer 200 with the manifest's `bytes`.
 
 ### Reordering the Menu (30 Nov 2026)
 The Menu's side panel (phone and computer, English and Cymraeg) is `NAV_GROUPS` in `build.py`: one list of (address, English, Cymraeg) per heading, shown in list order. Move the tuples to reorder; a link may sit under two headings. The Twelve Ages link is `index.html#chapters` and always comes before Timeline. Check the order in a built page by listing the link texts after `Dechrau Yma` in any `_site/cy/` page.
@@ -120,6 +137,12 @@ To take a topic out of every What's New line (Google, searches, visits), grep `s
 
 ### Short old poems to ten minutes (30 Nov 2026)
 A poem page under 3 minutes can still reach ten when Ifan asks: give it a companion introduction (`src/textintro_*.py`, INTRO[id]) of about 2,000 words, on the poet, the patron, the form and the manuscripts, leaving the poem and translation untouched. Run at most two helper builds at once: three together ran out of memory.
+
+### Answer the search in the title (30 Nov 2026)
+For question searches (Bing: "what is portmeirion who built it", "did constantine the great go to britain"), put the answer in the page's search title and description (a `T<n>/D<n>` batch in `src/seo_gsc.py`, titles under about 60 characters or the build cuts them with "…") and a one-sentence direct answer at the start of the page's first paragraph, EN and CY.
+
+### GoatCounter "not found" (30 Nov 2026)
+`/api/v0/stats/total` began answering 404 while the key still worked; `tools/goatcounter_stats.py` now rounds times to the hour and adds up the pages when the total fails, so the PC still sends numbers.
 
 ## Older entries
 
