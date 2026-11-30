@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Llanmelin, Stronghold of the Silures", "Llanmelin, Cadarnle’r Silwriaid",
+     "Llanmelin is now a ten-minute read: the plan of the camp and its Outpost, Nash-Williams’s digs of 1930 to 1932, the pottery and bronzes of the Silures, the annexe and its dead, and Llan y Gelli, the church of the grove that gave the hill its name.",
+     "Mae Llanmelin bellach yn ddarlleniad deg munud: cynllun y gaer a’i Gwylfa, cloddio Nash-Williams o 1930 hyd 1932, crochenwaith ac efydd y Silwriaid, yr atodiad a’i feirw, a Llan y Gelli, eglwys y gelli a roddodd ei henw i’r bryn.",
+     "place-llanmelin.html"),
     ("2026-11-30", "Garth Celyn in 3D: Llywelyn the Last’s court at Aber, 11 November 1282", "Garth Celyn mewn 3D: llys Llywelyn ein Llyw Olaf yn Aber, 11 Tachwedd 1282",
      "I have built Llywelyn ap Gruffudd’s court at Abergwyngregyn in 3D on the day he wrote his answer to Archbishop Peckham, dated at Garth Celyn: up from the ford through the gatehouse, into the limewashed hall with the four lions of Gwynedd above the high table, the clerk at his letter, the chamber, kitchen, stable, chapel, barn and kiln, the falls of Rhaeadr Fawr, the Lafan Sands, and across the river the stone hall found beside Pen y Mwd.",
      "Rwyf wedi adeiladu llys Llywelyn ap Gruffudd yn Abergwyngregyn mewn 3D ar y diwrnod yr ysgrifennodd ei ateb i’r Archesgob Peckham, wedi’i ddyddio yng Ngarth Celyn: i fyny o’r rhyd drwy’r porthdy, i mewn i’r neuadd wyngalchog a phedwar llew Gwynedd uwchben y bwrdd uchel, y clerc wrth ei lythyr, yr ystafell, y gegin, y stabl, y capel, yr ysgubor a’r odyn, Rhaeadr Fawr, Traeth Lafan, ac ar draws yr afon y neuadd gerrig a gafwyd ger Pen y Mwd.",
