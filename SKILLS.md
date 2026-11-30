@@ -107,6 +107,24 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Group B castles: map entries and photos in the castle's own file (30 Nov 2026)
+- Each `src/place_long_castle_bNN.py` can hold `PLACES = [(id, en, cy, era, lat, lon, year, "castle", "", dEn, dCy)]` and `PHOTOS = {id: (file, cap en, cap cy, credit)}`; `places2.py` and `photos.py` read b01–b30, so three helpers never edit the same shared file. Brief: `/mnt/project-files/castles-plan/group-b-brief.md`; 4 castles per helper, worktrees `/home/user/wt-bNN`.
+
+### The Twelve Ages before Timeline everywhere (30 Nov 2026)
+- Ifan's order now: The Twelve Ages, then Timeline, everywhere. Four places hold it in `build.py`: `NAV_TOP`, `NAV_BIG` (Menu big list and the home words band), the phone `tabbar` in `nav()`, and the Wales in 10 end box (`w10-more`).
+- Before changing an order, grep both hrefs together (`index.html#chapters` and `timeline.html`) so no row is missed.
+
+### Reading a Search Console "Crawled - currently not indexed" export (30 Nov 2026)
+- Unzip the export into its own folder; `Table.csv` is URL + last crawled (capped at 1,000 rows), `Chart.csv` the count by day. Count rows by `/en|cy/<section>` to see which kinds Google skips.
+- Compare each Cymraeg page with its English twin in `_site` (share of 5-word runs on both): over 60% means Google sees two copies. Old books and poems (`library-`, `text-`) now give their Cymraeg copy a canonical to the English page, no hreflang, and leave it out of the sitemap (`src/welshpages.py` `SAME_WORDS_KINDS`, `src/seo.py`).
+- Sitemap dates use `_fingerprint3` (`src/seo.py`): the page's own words only, not the Read Next / Nearby rows, byline box or book card, so a new page elsewhere no longer re-dates every page.
+- "Crawled - currently not indexed" on a young site is mostly Google waiting: say so; Validate Fix only after a change has gone live.
+
+### Logo from the 3D scene (30 Nov 2026)
+Pieces of the home-page 3D are captured on their own with Playwright (swiftshader WebGL): wrap `HCL3.frame`/`HCD3.frame` to set summit, castle (`ground`) and dragon place/size/time, hide every other element, screenshot each canvas with `omitBackground`. The castle alone = difference of shots with `castle` true and false. `?sky=day&fire=1` gives the blue sky and steady fire.
+Flat shapes: trace a mask with `potracer` (pip; pass the inverted bitmap). Icons and `og.png`: `tools/logo/README.md`; scripts in project files `logo-options/work/`. `tools/make_images.js` is old: don't run it.
+
+
 ### A new English beside a Welsh-only Library book (30 Nov 2026)
 - Fill each part's `english` list in `src/library_texts/<book>.json`, one English paragraph per Welsh paragraph, `## ` headings and verse line breaks matching (check counts with python); helpers write `@@`-separated text files that a script merges.
 - On the book in `src/library.py`: drop `welshOnly`, add `newEn=True` and `labEn=("A new English translation", "Cyfieithiad Saesneg newydd")`, an `("English", ...)` row in `ed`, and say so in `sumEn/Cy` and the last intro paragraph. `newEn` gives the right copyright line under the text.

@@ -344,7 +344,7 @@ def _fingerprint(doc):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:16]
 
 
-FP_VERSION = 2   # the third item of each seo-lastmod.json row; rows without it were made by _fingerprint above
+FP_VERSION = 3   # the third item of each seo-lastmod.json row: 3 = _fingerprint3, 2 = _fingerprint2, none = _fingerprint
 
 
 def _fingerprint2(doc):
@@ -361,6 +361,36 @@ def _fingerprint2(doc):
     words = re.sub(r"<[^>]+>", " ", s)
     words = re.sub(r"\s+", " ", html.unescape(words)).strip().lower()
     return hashlib.sha1((words + "\n" + pics).encode("utf-8")).hexdigest()[:16]
+
+
+def _drop_blocks(s, tag, cls):
+    """Remove every <tag class="cls"> (that exact class list) with all it holds, counting nested tags of the same kind."""
+    opener = re.compile(rf'<{tag}\s+class="{cls}"[^>]*>')
+    any_tag = re.compile(rf"<(/?){tag}\b[^>]*>")
+    while True:
+        m = opener.search(s)
+        if not m:
+            return s
+        depth, end = 0, len(s)
+        for t in any_tag.finditer(s, m.start()):
+            depth += -1 if t.group(1) else 1
+            if depth == 0:
+                end = t.end()
+                break
+        s = s[:m.start()] + s[end:]
+
+
+def _fingerprint3(doc):
+    """As _fingerprint2, without the rows of links to other pages (Read Next, Nearby, Before and After, the pager, the
+    People of the Text: <section class="tight">), the byline box and the book-shop card. Those change whenever any
+    page is added, so before this nearly every page's "last changed" date moved every day and Google stopped trusting
+    the sitemap dates (Search Console, 30 Nov 2026). Now the date moves only when the page's own words change."""
+    m = re.search(r"<main\b.*?</main>", doc, re.S)
+    s = m.group(0) if m else doc
+    s = _drop_blocks(s, "section", "tight")
+    s = _drop_blocks(s, "section", "pinfo")
+    s = _drop_blocks(s, "div", "buy-books")
+    return _fingerprint2(s)
 
 
 _LOCAL_PREV = {}
@@ -422,10 +452,14 @@ def sitemap(base, pages, skip=("404.html",)):
     for p, doc in pages.items():
         if p in skip or 'name="robots" content="noindex' in doc:
             continue
-        fp = _fingerprint2(doc)
+        if p.startswith("cy/") and re.search(r'<link rel="canonical" href="(?![^"]*/cy/)', doc):
+            continue   # a Cymraeg copy that points Google to its English page (src/welshpages.py, SAME_WORDS_KINDS)
+        fp = _fingerprint3(doc)
         old = prev.get(p)
         if old and len(old) > 2 and old[2] == FP_VERSION:
             same = old[0] == fp
+        elif old and len(old) > 2 and old[2] == 2:   # a row from before _fingerprint3: compared the 2 way, once
+            same = old[0] == _fingerprint2(doc)
         else:   # a row from before the words-only fingerprint: compared the old way, once
             same = bool(old) and old[0] == _legacy_fingerprint(doc)
         when = old[1] if old and same else today
