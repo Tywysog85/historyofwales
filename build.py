@@ -554,7 +554,7 @@ NAV_GROUPS = [
     # Start Here first, ahead of the ages, so a newcomer meets it first on a phone (outside navigation review, Ifan 28 Nov 2026)
     ("Start Here", "Dechrau Yma", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Browse by topic", "Pori fesul pwnc"), ("explore-places.html", "Explore a place", "Archwilio lle"), ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"),
                          ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("browse.html", "Browse everything", "Pori popeth"),
-                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon"), ("shop.html", "Shop and support the site", "Siop a chefnogi’r wefan")]),
+                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon"), ("shop.html", "Shop and support the site", "Siop a chefnogi’r wefan"), ("forum.html", "The forum: ask and share", "Y fforwm: gofyn a rhannu")]),
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
     # Nine headings after the ages (Ifan, 24 Nov 2026: "organise the menu better"), about 5 to 8 links each. Nothing was taken out:
