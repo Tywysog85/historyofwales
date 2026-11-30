@@ -106,6 +106,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Region beside a bare "in the south-east" too (30 Nov 2026, evening)
+- `src/region_rule.py` also names the region after a bare place-phrase: "in/of/across the north-east" (EN) or "yn/o y de-ddwyrain" (CY), only before a full stop, comma, "and", "a’r", "where" and similar; "the south-west of Wales" gets it after "of Wales".
+- Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.
+- Check: grep `_site` for `the south-west (Dyfed)` and read the sentences; 339 places in all after the change.
+
 ### Reordering the Menu (30 Nov 2026)
 The Menu's side panel (phone and computer, English and Cymraeg) is `NAV_GROUPS` in `build.py`: one list of (address, English, Cymraeg) per heading, shown in list order. Move the tuples to reorder; a link may sit under two headings. The Twelve Ages link is `index.html#chapters` and always comes before Timeline. Check the order in a built page by listing the link texts after `Dechrau Yma` in any `_site/cy/` page.
 
