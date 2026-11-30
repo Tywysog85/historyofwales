@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Five Lives from the 1400s and Four Stone Tombs", "Pum Bywyd o'r 1400au a Phedwar Beddrod Carreg",
+     "New pages in English and Cymraeg: John Trefor, Owain Glyndŵr's bishop of St Asaph; Gruffudd ap Nicolas of Dinefwr; Dafydd ab Ifan ab Einion, who held Harlech to the last; the poets Dafydd Nanmor and Dafydd Llwyd of Mathafarn; and the stone tombs of the first farmers at Dyffryn Ardudwy, Capel Garmon, St Lythans and Carreg Coetan Arthur.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: John Trefor, esgob Llanelwy dan Owain Glyndŵr; Gruffudd ap Nicolas o Ddinefwr; Dafydd ab Ifan ab Einion, a ddaliodd Harlech hyd y diwedd; y beirdd Dafydd Nanmor a Dafydd Llwyd o Fathafarn; a beddrodau carreg y ffermwyr cyntaf yn Nyffryn Ardudwy, Capel Garmon, Llwyneliddon a Charreg Coetan Arthur.",
+     "person-dafydd-ab-ifan-ab-einion.html"),
     ("2026-11-30", "Eight more lives, from Custennin Fendigaid to Gareth Jones", "Wyth bywyd arall, o Gustennin Fendigaid i Gareth Jones",
      "Eight new ten-minute pages in English and Cymraeg: Custennin Fendigaid, the king of the Britons after Rome and grandfather of Arthur; Gwladus Ddu, daughter of Llywelyn the Great; Arthur, Prince of Wales, the Tudor heir named for Arthur; Sir John Wynn of Gwydir; Sir Thomas Picton, who fell at Waterloo; William Jones, the Pontypool Chartist; Paul Robeson and the Welsh miners; and Gareth Jones of Barry, who told the world of the famine in Ukraine.",
      "Wyth tudalen ddeg munud newydd yn Saesneg a Chymraeg: Custennin Fendigaid, brenin y Brythoniaid wedi Rhufain a thaid Arthur; Gwladus Ddu, merch Llywelyn Fawr; Arthur, Tywysog Cymru, etifedd y Tuduriaid a enwyd ar ôl Arthur; Syr John Wynn o Wydir; Syr Thomas Picton, a syrthiodd yn Waterloo; William Jones, Siartydd Pont-y-pŵl; Paul Robeson a glowyr Cymru; a Gareth Jones o’r Barri, a ddywedodd wrth y byd am y newyn yn Wcráin.",

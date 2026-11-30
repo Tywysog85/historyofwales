@@ -256,6 +256,14 @@ VISIT = {
                           note=("The Pilgrims Café is in the old Tithe Barn in the cathedral close.", "Mae Caffi’r Pererinion yn yr hen Ysgubor Ddegwm yng nghlos yr eglwys gadeiriol.")),
     "senedd": V(("the Senedd", "y Senedd"), "https://senedd.wales/visit/our-estate/plan-your-visit/", "", "free",
                 note=("Open to visitors, with security checks at the door.", "Ar agor i ymwelwyr, gyda gwiriadau diogelwch wrth y drws.")),
+    "dyffryn-ardudwy-chambered-tomb": V("cadw", CADW + "dyffryn-ardudwy-chambered-tomb", "LL44 2EP", "free",
+                                        note=("In the village beside the A496, half a mile from Dyffryn Ardudwy station; no car park of its own.", "Yn y pentref wrth ymyl yr A496, hanner milltir o orsaf Dyffryn Ardudwy; dim maes parcio penodol.")),
+    "capel-garmon-chambered-tomb": V("cadw", CADW + "capel-garmon-chambered-tomb", "", "free",
+                                     note=("Reached only by a public footpath over farmland, from Capel Garmon village or the A5; little parking, and Cadw advises great care because of reports of loose dogs on the path.", "Dim ond ar hyd llwybr cyhoeddus dros dir fferm y gellir ei gyrraedd, o bentref Capel Garmon neu’r A5; ychydig o le parcio, ac mae Cadw yn cynghori gofal mawr oherwydd adroddiadau am gŵn rhydd ar y llwybr.")),
+    "st-lythans-chambered-tomb": V("cadw", CADW + "st-lythans-chambered-tomb", "", "free",
+                                   note=("Off the A48, 1½ miles south of St Nicholas; no car park of its own, and livestock in the fields, so dogs on leads.", "Oddi ar yr A48, 1½ milltir i’r de o Sain Nicolas; dim maes parcio penodol, ac anifeiliaid yn y caeau, felly cŵn ar dennyn.")),
+    "carreg-coetan-arthur-chambered-tomb": V("cadw", CADW + "carreg-coetan-arthur-chambered-tomb", "SA42 0LT", "free",
+                                             note=("On private land among houses in Newport, on foot only; park about 0.2 miles away.", "Ar dir preifat ymhlith tai yn Nhrefdraeth, ar droed yn unig; parciwch tua 0.2 milltir i ffwrdd.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)
