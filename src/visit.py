@@ -39,6 +39,16 @@ CADW = "https://cadw.gov.wales/visit/places-to-visit/"
 NT = "https://www.nationaltrust.org.uk/visit/wales/"
 
 
+# Places closed to visitors for now. Stored once: the Visiting box, the museum cards and Plan a Day Out all read it,
+# and the day planner leaves these places out (their history pages stay). Take a place off when it reopens.
+#   status (en, cy), the official page for news, the day it was last checked (en, cy)
+STATUS = {
+    "slate-museum": dict(status=("Closed for redevelopment; check Museum Wales for reopening updates",
+                                 "Ar gau i’w hailddatblygu; gwiriwch Amgueddfa Cymru am newyddion am ailagor"),
+                         url="https://museum.wales/slate/", checked=("30 November 2026", "30 Tachwedd 2026")),
+}
+
+
 def V(who, url, pc, entry, also=(), note=None):
     return dict(who=who, url=url, pc=pc, entry=entry, also=list(also), note=note)
 
@@ -233,7 +243,7 @@ VISIT = {
     "amlwch-port": V("town", "", "LL68 9DB", "open", note=("The harbour, its quays and the old copper bins are open to walk round; the Copper Kingdom museum here closed in 2022, and a new centre is planned on Mynydd Parys.", "Mae’r harbwr, ei geiau a’r hen finiau copr yn agored i gerdded o’u cwmpas; caeodd amgueddfa Teyrnas y Copr yma yn 2022, ac mae canolfan newydd yn cael ei chynllunio ar Fynydd Parys.")),
     "waterfront-museum": V("amg", "https://museum.wales/swansea/", "SA1 3RD", "free"),
     "national-museum-cardiff": V("amg", "https://museum.wales/cardiff/", "CF10 3NP", "free"),
-    "slate-museum": V("amg", "https://museum.wales/slate/", "LL55 4TY", "free", note=("Closed for its great renewal since autumn 2024 and planned to open again in 2026, so check before you go; Padarn Country Park round it is open all year.", "Ar gau i’w hadnewyddu ers hydref 2024 a’r bwriad yw agor eto yn 2026, felly gwiriwch cyn mynd; mae Parc Gwledig Padarn o’i hamgylch ar agor drwy’r flwyddyn.")),
+    "slate-museum": V("amg", "https://museum.wales/slate/", "LL55 4TY", "free", note=("Padarn Country Park round it is open all year, with the Dinorwig quarry terraces above.", "Mae Parc Gwledig Padarn o’i hamgylch ar agor drwy’r flwyddyn, gyda phonciau chwarel Dinorwig uwchben.")),
     "greenfield": V(("Greenfield Valley Heritage Park, a charity", "Parc Treftadaeth Dyffryn Maes-glas, elusen"), "https://www.greenfieldvalley.com/", "CH8 7GR", "ticket",
                     note=("The ruins of the Battery Works and the Meadow Mill are on the woodland walks, between Basingwerk Abbey and Holywell.", "Mae adfeilion y Battery Works a’r Meadow Mill ar y llwybrau drwy’r coed, rhwng Abaty Dinas Basing a Threffynnon.")),
     "westgate": V("town", "", "", "open"),
@@ -281,6 +291,8 @@ CSS = """
 .visit-box a{color:var(--gold)}
 .visit-box b{letter-spacing:.03em}
 .visit-note{margin:.8rem 0 0}
+.visit-status b{color:var(--gold,#e0b85a)}
+.visit-status small{opacity:.8}
 .visit-small{margin:.6rem 0 0;font-size:.85rem;color:var(--muted)}
 @media(max-width:560px){.visit-box dl>div{grid-template-columns:1fr}}
 .pl-links{margin-top:1.6rem;display:grid;gap:.5rem}

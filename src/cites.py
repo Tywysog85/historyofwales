@@ -117,7 +117,7 @@ S = {
         t="Menai Bridge", by=("Grace’s Guide to British Industrial History", "Grace’s Guide, hanes diwydiannol Prydain"),
         note=("Opened on 30 January 1826; when it was completed “it was the largest suspension bridge in the world”.",
               "Agorwyd ar 30 Ionawr 1826; pan orffennwyd hi, hi oedd y bont grog fwyaf yn y byd."),
-        url="https://gracesguide.co.uk/Menai_Bridge", lang="en"),
+        url="https://www.gracesguide.co.uk/Menai_Bridge", lang="en"),
     "menai-ice": dict(
         short=("Institution of Civil Engineers", "Sefydliad y Peirianwyr Sifil"),
         t="Menai crossings", by=("Institution of Civil Engineers", "Sefydliad y Peirianwyr Sifil"),
@@ -545,7 +545,7 @@ S = {
         t='Richard Trevithick: Merthyr Tramroad Trial', by=('Grace’s Guide to British Industrial History', 'Grace’s Guide, hanes diwydiannol Prydain'),
         note=('Homfray bet Crawshay 500 guineas; on 21 February 1804 the engine took 10 tons of iron in five wagons and 70 men the 9¾ miles from Penydarren to Abercynon in 4 hours 5 minutes.',
               'Rhoddodd Homfray fet o 500 gini â Crawshay; ar 21 Chwefror 1804 cariodd yr injan 10 tunnell o haearn mewn pum wagen a 70 o ddynion y 9¾ milltir o Benydarren i Abercynon mewn 4 awr a 5 munud.'),
-        url='https://gracesguide.co.uk/Richard_Trevithick:_Merthyr_Tramroad_Trial', lang='en'),
+        url='https://www.gracesguide.co.uk/Richard_Trevithick:_Merthyr_Tramroad_Trial', lang='en'),
     "tfw-trevithick": dict(
         short=('Transport for Wales', 'Trafnidiaeth Cymru'),
         t='Richard Trevithick', by=('Transport for Wales, Railway 200', 'Trafnidiaeth Cymru, Rheilffordd 200'),
