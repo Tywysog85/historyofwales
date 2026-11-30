@@ -1166,3 +1166,8 @@ D15 = {
     "battle-tonypandy.html": "Why soldiers and Metropolitan police were sent into the Rhondda in November 1910, where they stood, and what Churchill decided.",
 }
 T.update(T15); D.update(D15)
+
+# Ifan, 30 Nov 2026: his own title and description for the Tryweryn long read.
+T.update({"story-tryweryn.html": "Capel Celyn and the Tryweryn Controversy (1955–1965)"})
+D.update({"story-tryweryn.html": "The flooding of Capel Celyn and the Tryweryn controversy (1955–1965): the 1957 Westminster vote, Cofiwch Dryweryn, primary sources and political legacy."})
+TC.update({"story-tryweryn.html": "Boddi Capel Celyn a Dadl Tryweryn (1955–1965)"})

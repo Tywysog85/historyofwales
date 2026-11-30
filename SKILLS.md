@@ -228,6 +228,9 @@ When several pages compete for one search (four Tonypandy pages for "Tonypandy r
 ### Check a new src file name is free in main first (30 Nov 2026)
 Before writing a new `src/place_long_<era>_<x>.py`, run `git ls-tree --name-only origin/main src/ | grep place_long_<era>` after a fetch: another thread may have taken the suffix since your branch began (I nearly overwrote the museums' `place_long_modern_d.py`). Dams now use `_g` and `_h`; `place_long.py` only loads `""`, `_b` … `_h`, so add a suffix there when those run out.
 
+### Commons and Hansard through a web-fetch helper (30 Nov 2026)
+When the PC's picture job is slow, a web-fetch helper can read the Commons API from the cloud (`generator=search&gsrnamespace=6&prop=imageinfo&iiprop=extmetadata|size`): file, author, licence and size in one go; `Special:FilePath/<file>?width=500` then gives a thumbnail to look at (space the requests ~8 s apart or it returns 429). Old Commons debates: `api.parliament.uk/historic-hansard/sittings/<yyyy>/<mon>/<dd>` lists the day; a long debate runs on under the next heading. Geoff Charles's NLW photographs (CC BY-SA 4.0) cover most of Wales 1940s–70s.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
