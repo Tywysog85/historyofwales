@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Three Cathedrals: St Asaph, Bangor and Brecon", "Tair Eglwys Gadeiriol: Llanelwy, Bangor ac Aberhonddu",
+     "Full ten-minute pages in English and Cymraeg on three more cathedrals: St Asaph, where Geoffrey of Monmouth and William Morgan were bishops; Bangor, Deiniol’s church and the resting place of Gruffudd ap Cynan and Owain Gwynedd; and Brecon, the old priory of St John with its Golden Rood and Norman font.",
+     "Tudalennau deng munud llawn yn Saesneg a Chymraeg ar dair eglwys gadeiriol arall: Llanelwy, lle bu Sieffre o Fynwy a William Morgan yn esgobion; Bangor, eglwys Deiniol a gorweddfan Gruffudd ap Cynan ac Owain Gwynedd; ac Aberhonddu, hen briordy Sant Ioan gyda’i Grog Aur a’i bedyddfaen Normanaidd.",
+     "place-llanelwy.html"),
     ("2026-11-30", "The Welsh Guards at Monte Cassino, 1944", "Y Gwarchodlu Cymreig yn Monte Cassino, 1944",
      "A full page in English and Cymraeg on the 3rd Battalion, Welsh Guards, at Monte Cassino in 1944: the Gustav Line, Monte Cerasola, the ruins of the town, Operation Diadem and Monte Piccolo, and the graves in the Commonwealth cemetery; and more on Geraint son of Erbin in the Mabinogion.",
      "Tudalen lawn yn Saesneg a Chymraeg am 3ydd Bataliwn y Gwarchodlu Cymreig yn Monte Cassino yn 1944: Llinell Gustav, Monte Cerasola, adfeilion y dref, Ymgyrch Diadem a Monte Piccolo, a’r beddau ym mynwent y Gymanwlad; a rhagor am Geraint fab Erbin yn y Mabinogion.",

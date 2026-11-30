@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Cathedral pages from Cadw's full report (30 Nov 2026)
+- One file per place, `src/place_long_cathedral_<name>.py`, named in `CATHEDRALS` in `src/place_long.py`; cut the old LONG/GROW/ADD for that id (keep their CITES) and add the card to `GROUPS` in `src/churches.py`.
+- Best free source: Cadw's full listed-building report, `cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N` (N from the old Cadw cite's url), plus Lewis's Topographical Dictionary on British History Online. Both download from the cloud; Coflein gives 403.
+- Moving a long block that sits at the end of a file: slice from its comment header to the end, insert new sections before a known heading line, then write the slice into the new file.
+
 ### Five-minute top-ups on every kind of page (30 Nov 2026)
 - `src/five_<batch>.py` now also takes `text:<id>` (old text pages; goes in before "The Whole Poem/Text/Manuscript"), `mabinogion:<tale id>`, `battle-new:<battle id>` (a first write-up for a battle with none), and `person:<id>` for people with only a short text (it starts from that text).
 - Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
