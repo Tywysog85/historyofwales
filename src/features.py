@@ -701,6 +701,8 @@ for _s in STORIES:  # the two Arthurs from Macsen, Arthur, and Wilson and Blacke
     if _s["id"] in ("macsen", "arthur", "wilson-blackett", "brittany"):
         _s["links"] = [("story-two-king-arthurs.html", "The Two King Arthurs: Arthur I and Arthur II", "Y Ddau Frenin Arthur: Arthur I ac Arthur II"),
                        ("story-andragathius.html", "Andragathius: Arthur I, the general of Macsen Wledig", "Andragathius: Arthur I, cadfridog Macsen Wledig")] + _s.get("links", [])
+import firsthome as _FHM  # The first home of the faith: south-east Wales (src/firsthome.py, 30 Nov 2026)
+STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
     if _s["id"] == "madog":
         _s["links"] = _s.get("links", []) + [("story-pen-gwyn.html", "Pen Gwyn: how a Welsh word named the penguin", "Pen Gwyn: sut y rhoddodd gair Cymraeg ei enw i’r pengwin"),

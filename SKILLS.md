@@ -109,6 +109,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ### Old Welsh genealogies and Roman histories from the cloud (30 Nov 2026, Andragathius and the Two Arthurs)
 Phillimore's editions read free as archive.org `_djvu.txt`: Harleian 3859 genealogies `ycymmrodor09cymmuoft`, Jesus College 20 `ycymmrodor08cymmuoft` (OCR splits columns: grep a name, then read the lines around it). Bartrum's Welsh Classical Dictionary `_djvu.txt` gives each name's sources (HG, JC numbers). Rees's Cambro-British Saints `livesofthecambro00reesuoft`. Zosimus at tertullian.org, Socrates/Sozomen at newadvent.org, Orosius Latin at thelatinlibrary.com. Giles's Historia Brittonum numbers Arthur's battles §50 (fordham `nennius-full.asp`), not 56.
+### A group of saint pages that share sources (30 Nov 2026)
+- Put the shared `CITES`, `_c()`/`_p()` helpers and the reading list `REFS` in the first file (`src/saintpages_04la.py`); the others `from saintpages_04la import _p, REFS`. Each file still needs `PEOPLE`, `PICS`, `REGION`, `LL`, `LONG`.
+- Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.
+- A Welsh translation by a helper is checked item by item: same count, same `##`/`||`/`>`/`!!`/`->` prefixes, same `[[cite:]]` markers.
+- Cloud can't reach Coflein or the Commons API; read them in the PC's built-in browser (`get_page_text`, or `fetch()` to the Commons API in `javascript_tool`).
 ### Reading old Archaeologia Cambrensis digs from the cloud (30 Nov 2026)
 Welsh Journals (journals.library.wales) blocks the cloud and its page text will not load by script, but its **search results** show the OCR text of each matching page. In the built-in browser on Ifan's PC, search the report's title plus a few words you need (e.g. `"Dinas Emrys" Chi-Rho amphora`, year range set), and read the snippets with `get_page_text`. Cite the report (author, volume, year) with the search link. Used for Savory's Dinas Emrys (1960) and the Tre'r Ceiri digs of 1903 and 1906.
 

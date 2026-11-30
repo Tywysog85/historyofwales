@@ -93,6 +93,7 @@ CY_NAMES = {
     "story-first-britons": "y-brythoniaid-cyntaf",
     "story-pytheas": "pytheas-a-r-brythoniaid",
     "story-first-church": "yr-eglwys-gyntaf",
+    "story-first-home": "cartref-cyntaf-y-ffydd",
     "story-wallace": "william-wallace-a-r-brythoniaid",
     "town-place-name-map": "map-enwau-lleoedd",
     "story-lost-tribes": "y-cymry-a-llwythau-coll-israel",

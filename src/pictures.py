@@ -975,6 +975,15 @@ EXTRA[_FCHP.TOP] = _FCHP.TOP_CREDIT
 PAGE["story-first-church.html"] = "c:" + _FCHP.TOP + "@50% 50%"
 for _fig in _FCHP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import firsthome as _FHP  # The first home of the faith (src/firsthome.py, 30 Nov 2026)
+EXTRA[_FHP.TOP] = _FHP.TOP_CREDIT
+PAGE["story-first-home.html"] = "c:" + _FHP.TOP + "@50% 50%"
+for _fig in _FHP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+EXTRA["St Peters Church - geograph.org.uk - 3140531.jpg"] = ("John Finch", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The ruin of St Peter’s, Llanbedr-ar-fynydd, the church of St Peter on the mountain above Llanharan",
+    "Adfail Eglwys Sant Pedr, Llanbedr-ar-fynydd, eglwys Sant Pedr ar y mynydd uwchben Llanharan")
+PAGE["place-llanbedr-mynydd.html"] = "c:St Peters Church - geograph.org.uk - 3140531.jpg"
 import pytheas as _PYTP
 EXTRA[_PYTP.TOP] = _PYTP.TOP_CREDIT
 PAGE["story-pytheas.html"] = "c:" + _PYTP.TOP + "@50% 50%"
