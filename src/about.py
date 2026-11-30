@@ -15,9 +15,9 @@ import re
 import urllib.parse
 
 # ---------- settings ----------
-# The name shown as the author on every page, in English and in Welsh ("By Ifan" / "Gan Ifan").
-AUTHOR_EN = "Ifan"   # Ifan's choice (12 November 2026); while empty the byline says "History of Wales"
-AUTHOR_CY = "Ifan"
+# The name shown as the author on every page, in English and in Welsh ("By Ifan Davies" / "Gan Ifan Davies").
+AUTHOR_EN = "Ifan Davies"   # Ifan's choice (12 November 2026; full name "Ifan Davies" 30 November 2026); while empty the byline says "History of Wales"
+AUTHOR_CY = "Ifan Davies"
 # A line or two about the author for the About page (English, Welsh). Leave empty for none.
 BIO_EN = ""
 BIO_CY = ""

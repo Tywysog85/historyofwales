@@ -370,16 +370,16 @@ def assemble(chapters, pages):
             last = chap
         cred.append(f"<p>{H.escape(alt)}. {H.escape(who)}. {H.escape(lic)}.</p>")
     logo = (ROOT / "src/static/icon-512.png").as_uri()
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Twelve Ages of Wales</title>
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Twelve Ages of Wales</title><meta name="author" content="Ifan Davies">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
 <style>@font-face {{ font-family: 'Gloock'; src: url('{(ROOT / "src/static/fonts/gloock-latin-400-normal.woff2").as_uri()}'); }}
 @font-face {{ font-family: 'Gloock'; src: url('{(ROOT / "src/static/fonts/gloock-latin-ext-400-normal.woff2").as_uri()}'); unicode-range: U+0100-024F, U+1E00-1EFF; }}
 {CSS}</style></head><body>
 <section class="cover"><img src="{small_jpeg(COVER, 1800)}" alt=""><div class="t"><div class="k">Hanes Cymru</div><h1>The Twelve Ages<br>of Wales</h1>
-<div class="s">The story of Wales and the Cymry, from the first people to today</div><div class="by">By Ifan</div></div></section>
+<div class="s">The story of Wales and the Cymry, from the first people to today</div><div class="by">By Ifan Davies</div></div></section>
 <section class="front title-page"><h1>The Twelve Ages of Wales</h1><p class="s" style="text-align:center">The story of Wales and the Cymry, from the first people to today</p>
-<p class="by" style="text-align:center">Ifan</p><img src="{logo}" alt=""><p style="text-align:center;margin-top:8pt;font-size:9.5pt">historyofwales.cymru</p></section>
-<section class="front copy"><p><b>The Twelve Ages of Wales</b></p><p>Text © Ifan, 2026. All rights reserved. This edition is for the buyer’s own reading; please do not share the file.</p>
+<p class="by" style="text-align:center">Ifan Davies</p><img src="{logo}" alt=""><p style="text-align:center;margin-top:8pt;font-size:9.5pt">historyofwales.cymru</p></section>
+<section class="front copy"><p><b>The Twelve Ages of Wales</b></p><p>Text © Ifan Davies, 2026. All rights reserved. This edition is for the buyer’s own reading; please do not share the file.</p>
 <p>The cover picture is the author’s own. Every other picture is in the public domain or under an open licence that allows this use (CC0, CC BY or CC BY-SA); each is credited at the back of the book, with its licence.</p>
 <p>The full story, with maps, timelines and the old texts of Wales, is free to read at historyofwales.cymru.</p><p>Distances are given in miles.</p></section>
 <section class="front toc"><h2>Contents</h2>{"".join(toc)}</section>
@@ -398,6 +398,15 @@ await p.pdf({{path:'{pdf_path}',preferCSSPageSize:true,printBackground:true,time
     subprocess.run(["node", "-e", js], check=True)
 
 
+def set_info(pdf_path):
+    """Put the author and title in the PDF's own details (File > Properties), which the browser's print leaves blank."""
+    from pypdf import PdfReader, PdfWriter
+    w = PdfWriter(clone_from=PdfReader(pdf_path))
+    w.add_metadata({"/Author": "Ifan Davies", "/Title": "The Twelve Ages of Wales"})
+    with open(pdf_path, "wb") as f:
+        w.write(f)
+
+
 def main():
     WORK.mkdir(parents=True, exist_ok=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -410,6 +419,7 @@ def main():
     final = re.sub(r"@@(CH\d+|INTRO|CREDITS)@@", "", assemble(chapters, pages))   # markers only for finding pages
     h.write_text(final, encoding="utf-8")
     render(h, OUT)
+    set_info(OUT)
     print("pictures used:", len(credits_all), "->", OUT)
 
 
