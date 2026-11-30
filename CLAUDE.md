@@ -11,7 +11,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 | Which sources to trust, how to cite | `SOURCES.md` |
 | How things are done, step by step | `SKILLS.md` (current how-tos); older entries via `notes/skills-index.md` |
 | Which file holds what | the table in `README.md` |
-| Open jobs | `notes/master-list.md` (everything, by date), then `TODO.md` |
+| Open jobs | `notes/master-list.md` (the one list; `TODO.md` holds detail it points to) |
 
 `notes/skills-archive.md` is about 510 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
 
@@ -29,7 +29,7 @@ Every thread costs Ifan usage, so work lean:
 - Group the work: one branch and one pull request per job, commits pushed in batches.
 - Keep GitHub Actions runs low (Actions was switched off on 18 Nov 2026 after 2,300+ runs): nothing runs on a push to a `claude/` branch, research workflows are started by hand once per batch, never add a `push:` trigger on `claude/**`. See `SKILLS.md`, "Keep Actions runs low".
 - **Size limits (Ifan, 23 November 2026, always):** `CLAUDE.md` stays under 150 lines; project memory (`MEMORY.md`) stays at 60 to 80 short lines. Move detail to side files (`SKILLS.md`, `notes/`), read only when needed.
-- Keep these notes short. New skills go in `SKILLS.md` as short entries (at most 6 lines); detail that is no longer needed goes to the archive, not into this file.
+- Keep these notes short; detail no longer needed goes to the archive, not into this file.
 
 ## Standing rules
 
@@ -46,7 +46,7 @@ Every thread costs Ifan usage, so work lean:
 - Whenever a 3D court tour changes, retake its stop pictures with `tools/court_stills.js` (the build stops otherwise).
 - Listen audio is recorded at most once a week.
 - **Every English heading in Title Case** (Ifan, 24 Nov 2026): h1–h4, card titles, Menu names. The build does it (`src/titlecase.py`); write new headings in Title Case anyway. Welsh pages keep Welsh capitalisation; quoted or italic titles of old texts and the Library books' own headings are left as written (`class="keep-case"` opts a heading out).
-- **The language is "Cymraeg", the people "the Cymry"** (Ifan, 24 Nov 2026), on English pages: "Learn Cymraeg", "in Cymraeg", "Cymraeg-speaking", "the Cymry rose"; "Welsh" stays as a describing word (Welsh history, Welsh castles, Welsh names). Quotes, titles, translators' words and organisation names stay as written. **For Google** (Ifan, 26 Nov 2026): search titles and descriptions keep "Welsh", and the first mention in a page's text reads "Cymraeg (Welsh)" / "the Cymry (the Welsh)". The build does it (`src/cymraeg_rule.py`) and lists leftovers; write new text that way anyway.
+- **The language is "Cymraeg", the people "the Cymry"** (Ifan, 24 Nov 2026), on English pages ("Learn Cymraeg", "the Cymry rose"); "Welsh" stays as a describing word (Welsh history, Welsh castles). Quotes, titles, translators' words and organisation names stay as written. **For Google** (26 Nov): search titles and descriptions keep "Welsh"; the first mention in a page's text reads "Cymraeg (Welsh)" / "the Cymry (the Welsh)". The build does it (`src/cymraeg_rule.py`); full rule in `EDITORIAL.md`.
 - **Miles, never kilometres** (Ifan, 26 Nov 2026, every page, English and Cymraeg "milltir"): distances in miles, areas in square miles; metres only for heights and small sizes. The build stops on any km/kilometre/cilometr in `src/` (`src/miles_rule.py`; `miles-ok` on a line for a quoted old text).
 - **Phones: go down the page, not across** (Ifan, 23 and 25 Nov 2026, every page): card rows, chip and filter rows and similar lists wrap down the page (a two-a-row grid like the Timeline's filters, "All" first), never a row that scrolls sideways. The build stops on any chip/filter/tab row given `nowrap` or `overflow-x: auto` (`src/phone_rows.py`); `node tools/phone_rows_test.js` checks built pages at phone width.
 - **A new 3D replaces the old one** (Ifan, 27 Nov 2026): when Ifan's own model of a place goes on, take the older tour of it off the site (`RETIRED` in `src/courts.py`) and forward its old addresses to the new page in `src/static/_redirects`.

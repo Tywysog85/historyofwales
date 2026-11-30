@@ -7,9 +7,9 @@ Ifan's one list of everything still to do or add to the site (made 23 November 2
 - Weekly search report from Search Console, every Monday at 10 AM from 30 November.
 - "South-east" check: every "south-east" (and other bare areas) names its Welsh region (for example north-east = Clwyd).
 
-## 1b. Writers who defended the old records (all 22 pages done 28 Nov 2026)
+## 1b. Writers who defended the old records (22 pages done 28 Nov 2026)
 
-Still open, if Ifan wants them: Library full texts of the pre-1900 books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd).
+If Ifan wants them: Library full texts of the pre-1900 books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd).
 
 ## 1d. Outside navigation review (items 1–17 done 28 Nov 2026)
 
@@ -17,7 +17,7 @@ Item 18, testing with people new to the site, is for Ifan.
 
 ## 1e. Every cathedral, abbey and church (Ifan 27 Nov; from Mon 30 Nov 10 AM, paced to usage)
 
-Cathedrals first, then abbeys and priories, then the most historic churches. St Davids Cathedral done 28 Nov (10 min, EN + CY). List and progress: `notes/cathedrals-abbeys-todo.md`.
+Cathedrals first, then abbeys and priories, then the most historic churches (10 min, EN + CY). Done: St Davids, Llandaf, Newport, St Illtud's Llantwit; hub /en/churches. List and progress: `notes/cathedrals-abbeys-todo.md`.
 
 ## 1c. English for every Library book (Ifan 26 Nov; from next week, after 1b and the rest of Giles)
 
@@ -33,7 +33,7 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 - **Mon 30 Nov: daily batches start again**: Welsh saints (about 45 a day, all by 1 Dec; `notes/saints-master.md`), Dictionary of Welsh Biography people (8 a day, then 20 a day from 1 Dec; `notes/dwb-people-todo.md`), Coflein sites (4 a day, then 10 a day from 1 Dec; `notes/coflein-sites-todo.md`).
 - **Mon 30 Nov: the other castle pages**: the rest of the 84 one-page castles (group B; 4 done: Chirk, Powis, Castell Coch, Holt; next Laugharne, Carew, Llansteffan, Manorbier), then the ~100 shorter 3 to 5 minute castle pages.
 - **Mon 30 Nov: Listen recording**: re-record the coal long read (Senghenydd fine corrected). Audio at most once a week.
-- **Mon 30 Nov after 10 AM: Dams and reservoirs of Wales** (Ifan 27 Nov 23:47; runs alongside the 5-minute pages that start at 1:30 AM): Llyn Brianne and every other big or historic dam and reservoir, 34 new pages at 10 minutes, EN+CY. 3 are on the site already (Vyrnwy, Elan, Celyn). List and rules: `notes/dams-reservoirs-todo.md`.
+- **Mon 30 Nov after 10 AM: Dams and reservoirs of Wales** (Ifan 27 Nov 23:47; runs alongside the 5-minute pages that start at 1:30 AM): Llyn Brianne and every other big or historic dam and reservoir, 34 new pages at 10 minutes, EN+CY. On the site: Vyrnwy, Elan, Celyn, Llyn Brianne, and the hub /en/dams-and-reservoirs. List and rules: `notes/dams-reservoirs-todo.md`.
 - **Tue 1 Dec: School trails and quizzes**: ready-made walks through the site for pupils, by age or topic, each ending in a short quiz.
 - **Tue 1 Dec: GitHub support ticket 5022655** (Actions): send a nudge.
 - **Tue 15 Dec (and the 15th of each month)**: check whether the old-address forwarding can be taken out (under 10 a day).
@@ -63,12 +63,11 @@ Finding things and look of the site:
 - Cadw's YouTube videos on the Videos page (English and Welsh).
 - Move the home page daily block (On this day, Did you know?, New on the site, Daily challenge) down to just above Play.
 - Bigger phone buttons, and a font preview (pictures only, for Ifan to choose).
-- Set up IndexNow so Bing finds every page (the site is not in Bing yet).
 - Llys Rhosyr 3D fixes; bug fixes left from the third review.
 - Fix the broken outside links (124 at the 21 Nov count; the weekly PC check fixes them in batches).
 - Ifan's own 3D reconstructions, each one only when he says it is finished.
-- From the 23 Nov outside review, if Ifan wants: split the People and Picture Credits pages; the census table.
-- From the second 23 Nov site check: copy the 157 Wikimedia pictures onto the site (`tools/fetch_photos.py`); split or "show more" on the longest lists (People, Picture credits, On this day); lighter home page pictures (smaller thumbnails, fewer at first on phones). Detail in `TODO.md`.
+- From the 23 Nov outside review, if Ifan wants: the census table.
+- From the second 23 Nov site check: the 157 Wikimedia pictures, the longest lists, lighter home pictures (detail in `TODO.md`).
 
 Checks and tidying:
 - Cysill checks of the Welsh: Eisteddfod, Wales for peace, Changed the world, the day-out planner, the Civil War pages, the inscribed stones.
@@ -78,7 +77,7 @@ Checks and tidying:
 
 ## 5. Last
 
-- The Listen audio, once every page is at least 10 minutes (Azure budget $260).
+- The Listen audio, once every page is at least 10 minutes, on the free Azure voices (Ada in English, Aled in Cymraeg), only when Ifan says go.
 - Then visit audio guides, days out, Ask a historian, and zoomable maps.
 
 ## 6. Waiting on Ifan
