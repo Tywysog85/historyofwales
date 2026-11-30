@@ -918,7 +918,10 @@ for _fx in (_ANDRP.FIGS["solidus"], _TWOAP.FIGS["llandaf"]):
 PAGE["story-andragathius.html"] = "c:" + _ANDRP.TOP + "@50% 50%"   # Andragathius, Arthur I (src/andragathius.py)
 PAGE["story-two-king-arthurs.html"] = "c:" + _TWOAP.TOP + "@50% 30%"   # The Two King Arthurs (src/two_arthurs.py)
 import arthur_ii as _ART2P
-PAGE["story-arthur-ii.html"] = "c:" + _ART2P.TOP + "@50% 70%"   # Arthur II: Athrwys son of Meurig (src/arthur_ii.py)
+PAGE["story-arthur-ii.html"] = "c:" + _ART2P.TOP + "@50% 70%"
+import arthurs_battles as _ABATP
+EXTRA[_ABATP.TOP] = _ABATP.FIGS["baeden"][1:6]
+PAGE["story-arthurs-battles.html"] = "c:" + _ABATP.TOP + "@50% 50%"   # Where were King Arthur's battles? (src/arthurs_battles.py)   # Arthur II: Athrwys son of Meurig (src/arthur_ii.py)
 import earlier_madoc as _EMADP
 EXTRA.setdefault(_EMADP.TOP, _EMADP.TOP_CREDIT)
 PAGE["story-earlier-madoc.html"] = "c:" + _EMADP.TOP + "@50% 50%"   # The Earlier Madoc, AD 562 (src/earlier_madoc.py)

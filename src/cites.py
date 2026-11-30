@@ -1127,6 +1127,8 @@ from arthur_ii import CITES as _ART2  # noqa: E402  (Arthur II, src/arthur_ii.py
 S.update(_ART2)
 from earlier_madoc import CITES as _EMAD  # noqa: E402  (The Earlier Madoc, src/earlier_madoc.py)
 S.update(_EMAD)
+from arthurs_battles import CITES as _ABAT  # noqa: E402  (Arthur's battles, src/arthurs_battles.py)
+S.update(_ABAT)
 S.update(_COPPEROPOLIS)
 from rebecca import CITES as _REBECCA  # noqa: E402  (Rebecca’s Roads, src/rebecca.py)
 S.update(_REBECCA)
