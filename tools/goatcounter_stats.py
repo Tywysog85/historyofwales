@@ -45,7 +45,7 @@ def get(path, token, **params):
             time.sleep(0.3)
 
 
-def paged(path, token, key, limit=100, **params):
+def paged(path, token, key, limit=200, **params):
     """Follow GoatCounter's 'more' flag until every row is in."""
     rows, offset = [], 0
     while True:
@@ -58,7 +58,10 @@ def paged(path, token, key, limit=100, **params):
         got = d.get(key) or []
         rows += got
         offset += len(got)
-        if not d.get("more") or not got or len(rows) >= 5000:
+        # /stats/hits pages by listing every path already seen in the address, which grew so long (30 Nov 2026)
+        # that GoatCounter closed the connection: stop at 400 pages with visitors, plenty for the daily check
+        cap = 400 if path == "/stats/hits" else 5000
+        if not d.get("more") or not got or len(rows) >= cap:
             return rows
 
 
