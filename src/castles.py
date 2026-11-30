@@ -309,11 +309,11 @@ add("Q1422235", "norman", "Arnulf de Montgomery; the great keep by William Marsh
 add("Q1508342", "norman", "The de Barri family", "Teulu de Barri", "12th century",
     "Birthplace of Gerallt Gymro, Gerald of Wales, about 1146. He called Manorbier the pleasantest spot in Wales.",
     "Man geni Gerallt Gymro tua 1146. Galwodd Faenorbŷr y llecyn hyfrytaf yng Nghymru.",
-    ["person-gerallt-gymro.html"])
+    ["place-manorbier-castle.html", "person-gerallt-gymro.html"])
 add("Q752721", "norman", "Gerald of Windsor; rebuilt by the Carews", "Gerallt o Windsor; fe’i hailgodwyd gan deulu Carew", "c. 1100; 1280s",
     "Home of the princess Nest, daughter of Rhys ap Tewdwr. In 1507 Sir Rhys ap Thomas, who helped Harri Tudur to the throne, held a great tournament here.",
     "Cartref y dywysoges Nest, merch Rhys ap Tewdwr. Yn 1507 cynhaliodd Syr Rhys ap Thomas, a helpodd Harri Tudur i’r orsedd, dwrnamaint mawr yma.",
-    ["person-nest.html", "person-harri-tudur.html"])
+    ["place-carew-castle.html", "person-nest.html", "person-harri-tudur.html"])
 add("Q1774870", "norman", "Gerald of Windsor; rebuilt by William Marshal the younger", "Gerallt o Windsor; fe’i hailgodwyd gan William Marshal yr ieuengaf", "c. 1110; 1223",
     "High over the Teifi gorge. The Lord Rhys took it in 1164, and Turner painted its towers.",
     "Yn uchel uwchben ceunant afon Teifi. Cipiodd yr Arglwydd Rhys ef yn 1164, a pheintiodd Turner ei dyrau.",
@@ -325,11 +325,11 @@ add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog
 add("Q911714", "norman", "Norman lords; made a Tudor mansion by Sir John Perrot", "Arglwyddi Normanaidd; fe’i gwnaed yn blasty Tuduraidd gan Syr John Perrot", "12th century; 1580s",
     "The Lord Rhys met Henry II here in 1172 and was made justice of all south Wales.",
     "Cyfarfu’r Arglwydd Rhys â Harri II yma yn 1172 a’i wneud yn ustus ar holl dde Cymru.",
-    ["place-talacharn.html", "person-yr-arglwydd-rhys.html"])
+    ["place-laugharne-castle.html", "place-talacharn.html", "person-yr-arglwydd-rhys.html"])
 add("Q1936320", "norman", "Norman lords, inside an Iron Age fort", "Arglwyddi Normanaidd, o fewn caer o’r Oes Haearn", "early 12th century",
     "On a headland at the mouth of the Tywi. The Welsh princes Maredudd and Rhys ap Gruffudd took it in 1146.",
     "Ar bentir wrth aber afon Tywi. Cipiodd y tywysogion Maredudd a Rhys ap Gruffudd ef yn 1146.",
-    ["person-yr-arglwydd-rhys.html"])
+    ["place-llansteffan-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q1493071", "norman", "Richard fitz Pons", "Richard fitz Pons", "c. 1116",
     "Below the castle stands a statue of Llywelyn ap Gruffudd Fychan, put to death here in 1401 because he would not betray Owain Glyndŵr.",
     "O dan y castell saif cerflun o Llywelyn ap Gruffudd Fychan, a ddienyddiwyd yma yn 1401 am na fynnai fradychu Owain Glyndŵr.",
