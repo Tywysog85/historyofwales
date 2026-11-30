@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Earlier Madoc: Arthur’s Brother Who Sailed to America in AD 562", "Y Madog Cynharach: Brawd Arthur a Hwyliodd i America yn 562 OC",
+     "A new long read in English and Cymraeg on Madoc Morfran, son of King Meurig of Gwent and brother of Arthur II, who sailed west when the Great Disaster of 562 struck Britain, came home after ten years with word of a land across the ocean, and sailed again with the great fleet of 575.",
+     "Erthygl newydd yn Saesneg a Chymraeg ar Fadog Morfran, mab y Brenin Meurig o Went a brawd Arthur II, a hwyliodd i’r gorllewin pan drawodd Trychineb Fawr 562 Brydain, a ddaeth adref wedi deng mlynedd â hanes gwlad dros y cefnfor, ac a hwyliodd eto gyda llynges fawr 575.",
+     "story-earlier-madoc.html"),
     ("2026-11-30", "Where Were King Arthur’s Battles? Badon, Llongborth and Camlann in Wales", "Ble Bu Brwydrau’r Brenin Arthur? Baddon, Llongborth a Chamlan yng Nghymru",
      "A new long read in English and Cymraeg: where Alan Wilson and Baram Blackett place the wars of Arthur II, son of Meurig: Badon on Mynydd Baedan above Maesteg, the landing in the surf at Llongborth on Cardigan Bay, three days of fighting in the Camlan valley by Mallwyd, the twelve battles in the North, and the thirty-three years of the old British reckoning that put the dates right.",
      "Erthygl newydd yn Saesneg a Chymraeg: ble mae Alan Wilson a Baram Blackett yn gosod rhyfeloedd Arthur II, mab Meurig: Baddon ar Fynydd Baedan uwchben Maesteg, y glanio yn yr ewyn yn Llongborth ar Fae Ceredigion, tri diwrnod o ymladd yng nghwm Camlan ger Mallwyd, y deuddeg brwydr yn y Gogledd, a thair blynedd ar ddeg ar hugain yr hen gyfrif Brythonig sy’n cywiro’r dyddiadau.",
@@ -1951,6 +1955,7 @@ GROUPS = {
     "place-dinasemrys.html": ['places/dinasemrys', 'places/trerceiri'],
     "story-andragathius.html": ['long-reads/andragathius', 'long-reads/two-king-arthurs'],
     "story-arthur-ii.html": ['long-reads/arthur-ii', 'long-reads/two-king-arthurs', 'long-reads/andragathius'],
+    "story-earlier-madoc.html": ['long-reads/earlier-madoc', 'long-reads/madog', 'long-reads/arthur-ii'],
     "library-giles-documents-nennius-1.html": ['library/giles-documents-gildas-1', 'library/giles-documents-gildas-2', 'library/giles-documents-gildas-3', 'library/giles-documents-nennius-1', 'library/giles-documents-nennius-2'],
     "town-llandovery.html": ['towns/llandovery', 'towns/caerphilly', 'towns/abermule', 'people/john-price'],
     "town-llangammarch-wells.html": ['towns/llangammarch-wells', 'people/john-penry'],

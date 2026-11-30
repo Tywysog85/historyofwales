@@ -138,6 +138,8 @@ import two_arthurs as TWOA  # noqa: E402  (The Two King Arthurs: its reading lis
 REF.REFS.update(TWOA.REFS)
 import arthur_ii as ART2  # noqa: E402  (Arthur II: its reading list)
 REF.REFS.update(ART2.REFS)
+import earlier_madoc as EMAD  # noqa: E402  (The Earlier Madoc: its reading list)
+REF.REFS.update(EMAD.REFS)
 import arthurs_battles as ABAT  # noqa: E402  (Arthur's battles: its reading list)
 REF.REFS.update(ABAT.REFS)
 REF.REFS.update(CGD.REFS)
@@ -2437,7 +2439,7 @@ def page_refs(path):
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
-    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
+    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),

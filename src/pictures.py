@@ -922,6 +922,9 @@ PAGE["story-arthur-ii.html"] = "c:" + _ART2P.TOP + "@50% 70%"
 import arthurs_battles as _ABATP
 EXTRA[_ABATP.TOP] = _ABATP.FIGS["baeden"][1:6]
 PAGE["story-arthurs-battles.html"] = "c:" + _ABATP.TOP + "@50% 50%"   # Where were King Arthur's battles? (src/arthurs_battles.py)   # Arthur II: Athrwys son of Meurig (src/arthur_ii.py)
+import earlier_madoc as _EMADP
+EXTRA.setdefault(_EMADP.TOP, _EMADP.TOP_CREDIT)
+PAGE["story-earlier-madoc.html"] = "c:" + _EMADP.TOP + "@50% 50%"   # The Earlier Madoc, AD 562 (src/earlier_madoc.py)
 PAGE["story-cad-goddeu.html"] = "g:trea-book-taliesin"   # Cad Goddeu: the page of the Book of Taliesin with the end of the poem (src/cadgoddeu.py)
 PAGE["story-llanwddyn.html"] = "c:" + _DRVP.FIGS["llanwddyn"][0] + "@50% 50%"   # The Drowning of Llanwddyn (src/llanwddyn.py)
 for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),

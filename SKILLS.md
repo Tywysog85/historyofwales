@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc)
+Skene's Four Ancient Books of Wales, vol. 1 (1868) reads free as `archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt`: grep `Prydwen` for Preiddeu Annwn (pp. 264–6) or `Maelderw` for the Gwarchan (p. 414). The Annales Cambriae (Fordham) answers curl; grep the year. Commons answered 429 from the cloud, so the pictures were reused from FIGS already on the site (grep the file name in `src/` for its credit tuple). Text cites from other modules (`thomas-1894`) work on any page.
 ### Commons look-ups through the PC's built-in browser (30 Nov 2026)
 The cloud can't reach the Commons API, so for a long read's pictures open `https://commons.wikimedia.org` in the PC's built-in browser and run `fetch("/w/api.php?action=query&list=search&srnamespace=6&srsearch=...")` with the browser's JavaScript tool (several searches in one go), then `prop=imageinfo&iiprop=size|extmetadata` for author, licence and size. Geograph copies on Commons are CC BY-SA 2.0. A story whose top picture is a Commons file needs `EXTRA[TOP]` set in `src/pictures.py` (credit tuple from its FIGS), or the build stops with a KeyError. Used for `src/arthurs_battles.py`.
 ### Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026)

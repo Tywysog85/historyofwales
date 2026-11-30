@@ -711,6 +711,11 @@ for _s in STORIES:  # Arthur I and the Two Arthurs point on to Arthur II (src/ar
         _s["links"] = [("story-arthurs-battles.html", "Where were King Arthur’s battles? Badon, Llongborth and Camlann", "Ble bu brwydrau’r Brenin Arthur? Baddon, Llongborth a Chamlan")] + _s.get("links", [])
     if _s["id"] in ("andragathius", "two-king-arthurs"):
         _s["links"] = [("story-arthur-ii.html", "Arthur II: Athrwys son of Meurig, king of Gwent and Glamorgan", "Arthur II: Athrwys fab Meurig, brenin Gwent a Morgannwg")] + _s.get("links", [])
+import earlier_madoc as _EMAD  # The Earlier Madoc: Madoc Morfran, AD 562 (src/earlier_madoc.py, 30 Nov 2026)
+STORIES = STORIES + [_EMAD.STORY]
+for _s in STORIES:  # Madog (1170) and Arthur II point on to the earlier Madoc (src/earlier_madoc.py)
+    if _s["id"] in ("madog", "arthur-ii"):
+        _s["links"] = [('story-earlier-madoc.html', 'The Earlier Madoc: Arthur’s brother who sailed to America in AD 562', 'Y Madog cynharach: brawd Arthur a hwyliodd i America yn 562 OC')] + _s.get("links", [])
 import firsthome as _FHM  # The first home of the faith: south-east Wales (src/firsthome.py, 30 Nov 2026)
 STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
