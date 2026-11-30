@@ -14,21 +14,21 @@ One line per topic: **here** means a section of this file; anything else is an a
 - **Publishing:** the PC publishes `main` every hour on the hour; publish at once with `schtasks /run`; IndexNow; stuck "git pull refused" (here, Publishing). Older: "Cloudflare Pages", "Publishing without GitHub Actions", "GitHub Pages via GitHub Actions", "Moving to a new repository".
 - **The Mini-PC:** PC copy and its 6 PM update (here); jobs pushed from the cloud with `tools/pc_jobs.json` (here); scheduled tasks need a PowerShell line from Ifan ("Scheduled tasks on the PC: Ifan runs one line"); Remote Control for git and long runs; reading blocked sites through its built-in browser ("Reading blocked sources through the PC's built-in browser").
 - **GitHub Actions and emails:** Actions off since 18 Nov; manual workflows only; `tools/tell_ifan.sh` for one issue on a real failure (here).
-- **Readers and Google:** GoatCounter and Search Console numbers through PC jobs, weekly Monday report ("Reader numbers and the weekly Monday search report"); "Google Search Console", "Showing up in Google and Bing", "Google titles and descriptions", "Google Search Console warnings", "Checking page-not-found errors".
-- **Addresses and the Menu:** `src/routes.py`, 301s, findable pages, the Menu groups (here); moving a section, the red "you are here" item ("Move a whole section to a new address", "Menu shows the section you are in"); "Old addresses forward to the new ones".
+- **Readers and Google:** GoatCounter and Search Console numbers through PC jobs, weekly Monday report ("Reader numbers and the weekly Monday search report"); "Google Search Console", "Showing up in Google and Bing", "Google titles and descriptions", "Google Search Console warnings", "Checking page-not-found errors", "Checking every Google page's title against its searches"; videos from YouTube ("Adding a YouTube channel when watch pages are blocked").
+- **Addresses and the Menu:** `src/routes.py`, 301s, findable pages, the Menu groups (here); Menu, phone bottom bar and home band order ("Reordering the Menu and phone bottom bar"); moving a section, the red "you are here" item ("Move a whole section to a new address", "Menu shows the section you are in"); "Old addresses forward to the new ones".
 - **Building and checking:** `CARDS=0 python3 build.py`, Windows-safe code (here); five-minute build check ("Five-minute build check"); release check ("The release check"); phone screenshots through a local server ("Phone screenshots need a local server"); repeated wording, Cysill, LanguageTool (archive).
-- **Writing pages:** the checklist (here); long reads, person, event, place, battle, saint and castle pages, five- and ten-minute top-ups (archive, "Moved from New skills"); sources beside claims ("Sources beside the claims"); no Wikipedia.
+- **Writing pages:** the checklist (here); long reads, person, event, place, battle, saint and castle pages, hillforts (here), a long read on a searched old poem ("A long read on a searched old poem"), five- and ten-minute top-ups (archive, "Moved from New skills"); sources beside claims ("Sources beside the claims"); no Wikipedia.
 - **Pictures:** Commons, Geograph, old-book engravings, museum photos (here); tall pictures without black bars ("Tall pictures without black side bars"); "Photos from Wikimedia Commons", "Sharp pictures", "Copyright check and picture credits on every page".
 - **Library and old books:** archive.org text and hOCR, two-scan votes, EEBO-TCP, Bavarian State Library OCR (archive, "The library…" and the book entries).
-- **3D:** princes' courts in three.js and Blender, 360° pictures, stop pictures with `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's own models with `tools/add_recon.py` ("Ifan's 3D reconstructions"); the home dragon and mountains (archive, "The opening screen").
+- **3D:** princes' courts in three.js and Blender, 360° pictures, stop pictures with `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's own models with `tools/add_recon.py` ("Ifan's 3D reconstructions"); the home dragon and mountains (archive, "The opening screen"; its fire: "Lifelike dragon fire").
 - **Audio:** Welsh voices and Listen ("Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"); at most once a week and only on pages of 10 minutes or more; Azure costs ("Paid services: cost first").
-- **Paid services and money:** never use a paid service (Azure Speech, anything billed) before Ifan has agreed a clear cost ("Paid services: cost first").
+- **Paid services and money:** never use a paid service (Azure Speech, anything billed) before Ifan has agreed a clear cost ("Paid services: cost first"); Bookshop.org buy links (`src/bookshop.py`, affiliate 18907) and Ko-fi/Patreon/Shop (`src/support.py`, here and "Bookshop.org buy links").
 - **House-rule build checks:** miles never km (`src/miles_rule.py`), phone rows wrap (`src/phone_rows.py`), Title Case headings (`src/titlecase.py`), Cymraeg/the Cymry wording (`src/cymraeg_rule.py`), card borders (`src/card_borders.py`), five-minute floor (`src/short_reads.py`), small outside-check rules (`src/site_checks.py`), broken links and findable pages (`src/routes.py`); browser test with `tools/key_pages_test.js` before every merge.
 - **Old scans and OCR slips:** mend only certain scan slips, read one by one, old spelling kept ("English from an hOCR scan"); Cysill for modern Welsh ("Cysill check"), LanguageTool for English.
 - **Pictures on the PC:** the picture fetcher runs every 20 min and fills pictures the cloud can't reach (here, "Jobs on the Mini-PC"; archive "More picture sources when Commons has nothing").
 - **Search Console API:** a service account whose key stays on the Mini-PC; the PC job "search" fetches the numbers into `notes/searchconsole-latest.json` (`notes/searchconsole.md`).
 - **Maps:** pin maps and kingdom maps (`pin_map` in `build.py`), Cadw data drawn on old OS maps ("Ley lines"), the place-name decoder in `src/placenames.py`.
-- **Search, Browse everything, the Menu and links in long reads:** "Newcomer navigation" (search.js filters and Start here, `src/browse.py`, `NAV_BIG`, `src/mentions.py`).
+- **Search, Browse everything, the Menu and links in long reads:** "Newcomer navigation", short search words and slow-phone timing ("Short search words and slow-phone timing") (search.js filters and Start here, `src/browse.py`, `NAV_BIG`, `src/mentions.py`).
 - **Notes and memory:** `CLAUDE.md` under 150 lines, memory 60–80 lines, the daily 6 PM tidy moves old entries word for word to the archive ("Archiving finished notes" in the archive; "Tidying the notes and the PC folder"); usage rules in `CLAUDE.md`, "Saving usage".
 - **Working with Ifan:** plain words, click-by-click steps, at most 3 helpers, one branch and PR per job, go live at once ("How Ifan works…", `CLAUDE.md`).
 
@@ -112,20 +112,18 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - `PIN` sends a well-known name that isn't in a page's title to that page first ("Llewelyn the Last", "ein Llyw Olaf" → Llywelyn ap Gruffudd); keys are the plain words after `ALIAS`, without "the"/"of".
 - Test against a built site: serve `_site`, open the search box with Playwright, type, read `.sx-list a` (copy `src/static/search.js` over `_site/search.js` to try a change without a rebuild).
 
+### Tidying the notes so threads read less (30 Nov 2026)
+Every thread reads `CLAUDE.md` and often `SKILLS.md`, `TODO.md`, `notes/master-list.md`: keep them short. Move old "New skills" entries word for word to the end of `notes/skills-archive.md` with a Python script that also appends `- <heading>: lines A–B` to `notes/skills-index.md` (check with `sed -n A,Bp`). One open-jobs list (`notes/master-list.md`); `TODO.md` holds only detail the list points to. Never drop a rule: shorten wording or point to `EDITORIAL.md`.
+
+### Small checks from the 29 Nov outside review (30 Nov 2026)
+- Event pages' "battles of the time" (`src/eventpages.py`): a battle matched by name counts only within 25 years of the event and as a whole word (`re.search(r"\b…\b")`), so Cardiff 1883 no longer offers Cardiff 1404.
+- What's New page lists for old batches: add `"<page>.html": [ids…]` to the page-lists dict in `src/whatsnew.py`.
+
+### Coflein and Commons from the cloud, through the PC's built-in browser (30 Nov 2026)
+Coflein and Wikimedia Commons answer the cloud with 403/429, but the Claude desktop app's built-in browser on Ifan's PC reads them (no approval prompt needed). Coflein: navigate to `https://coflein.gov.uk/en/site/<NPRN>/` and read the page text. Commons: on any commons.wikimedia.org page, run a JS `fetch` of the API (`generator=search&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=Artist|LicenseShortName&origin=*`) to list file, author, licence and size in one go; use them as `"c:<file>"` with an `EXTRA` line in `src/pictures.py` (the PC fetcher keeps a copy later). New hub pages copy `src/palaces.py` (cards on top, story below; own `rp-` cites gathered by `src/place_long.py`).
+
 ### Hillfort pages, and reading Coflein and Commons when the cloud is blocked (30 Nov 2026)
 A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `src/place_long_hillfort_<id>.py`, listed in `HILLFORTS` in `src/place_long.py` (Mynydd y Gaer first). Coflein and the Commons API refuse the cloud; with Ifan's PC linked, open them in the built-in browser (`Claude_Browser__navigate` then `get_page_text`). Coflein search: `coflein.gov.uk/en/search?term=<name>`. Commons pictures near a fort: run `fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=geosearch&ggscoord=<lat>|<lon>&ggsradius=2500&ggsnamespace=6&prop=imageinfo|coordinates&iiprop=extmetadata|size')` with `javascript_tool` and check each file's coordinates (several hills share a name). A "c:<file>" picture needs its credit in `EXTRA` in `src/pictures.py`.
-
-### Short search words and slow-phone timing (30 Nov 2026)
-- `src/static/search.js` `wb()`: a 1–3 letter word matches a description only as a whole word (3) or a short word starting with it (0.5); mid-word hits are dropped. Welsh "glo": 168 results to 112, coal pages first.
-- Slow-phone check: Playwright + CDP `Network.emulateNetworkConditions` (1.6 Mbps, 150 ms) and `Emulation.setCPUThrottlingRate` 4, gzip served; read first-contentful-paint. Big directories (picture credits 950 KB, cy/pobl 900 KB) painted in 1.8–2.5 s, like an ordinary page, so left as they are.
-
-### A long read on a searched old poem, from sources the cloud can reach (30 Nov 2026, Cad Goddeu)
-When a site search has no page of its own, give it a long read titled with the searched words first (`src/cadgoddeu.py`: CITES, FIGS, P_EN/P_CY paired line by line, STORY, REFS) and link it from the poem's Library page and its book. archive.org `_djvu.txt` works for Skene (`fourancientbooks01skenuoft`, `02`), Edward Davies 1809 (`mythologyritesof00davirich`), Nash 1858; university repositories (e.g. repository.uwtsd.ac.uk) give whole theses as PDF (`pdftotext -layout`). Commons is 429 from the cloud, so take pictures already in `src/photo_files.json` (local copies) as FIGS tuples.
-
-### Lifelike dragon fire (30 Nov 2026)
-- `flames()` in `src/app.js` paints the home dragon's fire on its small canvas (320x128, handed to `hero3d.js` as a glowing sheet; no bundle rebuild needed). It is ~64 soft "puffs" that fly out, grow and cool white→yellow→orange→red (pre-drawn gradient pictures, stamped with `drawImage` and `lighter` blending), a ragged two-pass core tongue (wide soft + narrow bright, so the edge looks soft without a blur filter) and ~22 sparks that drift up.
-- Turbulence is `wob()` (three sines at unrelated speeds); keep every puff inside ±31 units or it is cut off at the canvas edge. The firelight on the dragon flickers via `fireGlow()` passed as `fire` to `HCD3.frame`.
-- Try changes fast without the 3D: draw `flames()` on a plain page with Playwright (no WebGL), then check the real page with `?sky=night&fire=1` under swiftshader. Cost ~0.25 ms a frame, only while it breathes.
 
 ### Ko-fi, Patreon and the Shop page (30 Nov 2026)
 - Links and wording live in `src/support.py` (KOFI, PATREON): end card on every long read, line under the long-read byline, footer box, Shop page `shop.html` (/en/shop, /cy/siop, items "coming soon").
@@ -134,27 +132,6 @@ When a site search has no page of its own, give it a long read titled with the s
 
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
-
-### Adding a YouTube channel when watch pages are blocked (29 Nov 2026)
-`yt-dlp --flat-playlist -J <channel>/videos` still lists ids, titles and lengths, but watch pages now answer the cloud with Google's "sorry" page, so dates come only from the RSS feed (`feeds/videos.xml?channel_id=`, newest 15); older videos go in with no `date` (the page then shows only the length). Leave out non-history videos, add the blurb to `VIDEO_BLURBS`, and change "five/six channels" wording in `videos_page()`.
-
-### Bookshop.org buy links (29 Nov 2026)
-- In-print books get a "Buy the books behind this page" card above the reference list: add a line (author part, exact refs title, ISBN-13) to `BOOKS` in `src/bookshop.py`.
-- Links are `https://uk.bookshop.org/a/18907/<ISBN>` (18907 = Ifan's affiliate ID); `rel="sponsored"`; the card says the site earns a small amount.
-- Bookshop.org blocks the cloud (403), so check new ISBNs some other way (ISBN-13 check digit at least).
-
-### Ten-minute top-ups: check which person an id means (29 Nov 2026)
-- Some ids are not who the name suggests: `person:gwalchmai` is Arthur's nephew Gwalchmai ap Gwyar; the poet is `gwalchmai-ap-meilyr` (see `src/people2k.py`). Read the built page (`page.py people/<id>`) before briefing helpers.
-- Event keys are the exact title in `src/events2.py`/`data.py` (`event:Urien besieges Lindisfarne`, lower-case b), not the Title-Cased h1.
-- Battle titles in `src/seo_gsc.py` use the page's slug (`battle-korea.html`), not the battle id (`korea1951`).
-
-### Checking every Google page's title against its searches (29 Nov 2026)
-- Union of all Search Console pages: `notes/searchconsole-latest.json` plus the weekly copies in the project folder `search-reports/data/` (the site began showing ~16 Nov). Build once, read each page's `<title>` and description from `_site`, flag: no sentence end (Google cuts "…"), under 80 characters, bare "Name · History of Wales", and searches whose words are not in any title.
-- Searches in Cymraeg for English pages (Cas-gwent, Aberdaugleddau): put the Welsh name in brackets in the English title. Leave good titles alone (core update: no churn). New batch at the end of `src/seo_gsc.py` (T12/D12/TC12/DC12).
-
-### Reordering the Menu and phone bottom bar (29 Nov 2026)
-- Phone bottom bar: `tabbar` in `nav()` in `build.py` (the `tab(...)` calls, left to right). Menu big list and the home words band: `NAV_BIG` order; old top-bar order: `NAV_TOP`.
-- Swap all three together so phone and PC agree (Timeline now before The Twelve Ages). Home cards (`index` cards) are Ifan's own order: leave them unless he asks.
 
 ## Older entries
 

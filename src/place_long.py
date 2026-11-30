@@ -37,6 +37,16 @@ CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church")
 for _c in CATHEDRALS:
     FILES.append(importlib.import_module("place_long_cathedral_" + _c))
 
+# The royal palaces and courts (Ifan, 29 November 2026), one file per place: place_long_palace_<place>.py, and the
+# hub page's own sources (src/palaces.py, keys rp-)
+PALACES = ("dinaspowys_fort", "dindryfan", "mathern", "portskewett", "caerwrgan", "pengwern", "caerseion")
+for _c in PALACES:
+    try:
+        FILES.append(importlib.import_module("place_long_palace_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_palace_" + _c:
+            raise
+FILES.append(importlib.import_module("palaces"))
 # The hillforts that can be ten-minute reads (Ifan, 29 November 2026), one file per fort: place_long_hillfort_<place>.py
 HILLFORTS = ("mynydd_y_gaer",)
 for _c in HILLFORTS:
@@ -44,7 +54,7 @@ for _c in HILLFORTS:
 
 LONG, CITES = {}, {}
 for _m in FILES:
-    for _k, _v in _m.LONG.items():
+    for _k, _v in getattr(_m, "LONG", {}).items():
         if _k in LONG:
             raise SystemExit(f"src/place_long: the place '{_k}' is written up twice")
         if len(_v["en"]) != len(_v["cy"]):
@@ -54,6 +64,14 @@ for _m in FILES:
         if _k in CITES:
             raise SystemExit(f"src/place_long: source key '{_k}' is used twice")
         CITES[_k] = _v
+
+# Every court and stronghold on The Royal Palaces of Wales (src/palaces.py) links back to it (29 November 2026)
+for _k in ("aberffraw", "llysrhosyr", "garthcelyn", "deganwy", "dinasemrys", "mathrafal", "sycharth", "dinefwr", "hendygwyn",
+           "llangorse-crannog", "caerleon", "caerwent", "trerceiri", "caerytwr", "llanmelin", "castellhenllys", "caerdrewyn",
+           "dolwyddelan", "cardiff-castle", "mynydd-y-gaer"):
+    if _k in LONG and not any("royal-palaces.html" in _x for _x in LONG[_k]["en"]):
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + ["-> royal-palaces.html | The Royal Palaces of Wales"],
+                        cy=list(LONG[_k]["cy"]) + ["-> royal-palaces.html | Llysoedd Brenhinol Cymru"])
 
 # More text for the place pages (Ifan, 17 November 2026: every place page to a 3-minute read). Each place_grow_<group>.py
 # holds GROW[place id] = dict(en=[...], cy=[...]), added after the text above, and its own CITES. A place whose text

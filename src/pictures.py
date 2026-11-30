@@ -131,6 +131,7 @@ PAGE = {
     "place-mynydd-y-gaer.html": "c:Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg",  # the mountain from the north (Alan Hughes, geograph)
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
+    "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
     "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
     "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
@@ -1176,3 +1177,33 @@ EXTRA["St Woolos Cathedral, Newport.jpg"] = ("TuK Bassler", "CC BY-SA 4.0", _BYS
     "Newport Cathedral, the church of St Woolos, on Stow Hill",
     "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw, ar Allt Stow")
 PAGE["place-newport-cathedral.html"] = "c:St Woolos Cathedral, Newport.jpg@50% 45%"
+
+# The Royal Palaces of Wales (30 Nov 2026, src/palaces.py): the new palace and court pages, photographs on Wikimedia Commons
+EXTRA["Old Castle Dynas Powis (4641427).jpg"] = ("Unknown artist; National Library of Wales", "Public domain", _PD,
+    "The old castle of Dinas Powys, in an old print: the stronghold of the lords of Dinas Powys, in the woods below the hill of the early court",
+    "Hen gastell Dinas Powys, mewn hen brint: cadarnle arglwyddi Dinas Powys, yn y coed islaw bryn y llys cynnar")
+EXTRA["Trwyn Y Witch (19098563456).jpg"] = ("Reading Tom", "CC BY 2.0", _BY + "2.0",
+    "Trwyn y Witch above Dunraven Bay, the headland of Dindryfan",
+    "Trwyn y Witch uwchben Bae Dunraven, pentir Dindryfan")
+EXTRA["Mathern Palace.jpg"] = ("Martinevans123", "CC BY-SA 4.0", _BYSA + "4.0",
+    "Mathern Palace, the house of the bishops of Llandaf at Merthyr Tewdrig, where King Tewdrig died",
+    "Plas Mathern, tŷ esgobion Llandaf ym Merthyr Tewdrig, lle bu farw’r Brenin Tewdrig")
+EXTRA["Sudbrook Camp - geograph.org.uk - 7316516.jpg"] = ("M J Roscoe", "CC BY-SA 2.0", _BYSA + "2.0",
+    "Sudbrook Camp, the great fort of the Silures on the shore of the Severn by Portskewett",
+    "Gwersyll Sudbrook, caer fawr y Silwriaid ar lan Hafren ger Porthsgiwed")
+EXTRA["Boverton manor house.jpg"] = ("Mick Lobb", "CC BY-SA 2.0", _BYSA + "2.0",
+    "The old manor house at Boverton, Trebeferad, beside Llanilltud Fawr",
+    "Yr hen faenordy yn Nhrebeferad, ger Llanilltud Fawr")
+EXTRA["Shrewsbury, English Bridge and the River Severn - geograph.org.uk - 6342649.jpg"] = ("Michael Garlick", "CC BY-SA 2.0", _BYSA + "2.0",
+    "The Severn at Shrewsbury, Amwythig, which tradition holds was Pengwern, the court of Cynddylan",
+    "Hafren yn Amwythig, y mae traddodiad yn dweud mai Pengwern ydoedd, llys Cynddylan")
+EXTRA["Castell Caer Seion hillfort, Conwy Mountain - geograph.org.uk - 6596617.jpg"] = ("Kevin Williams", "CC BY-SA 2.0", _BYSA + "2.0",
+    "The stone walls of Caer Seion on Conwy Mountain, Mynydd y Dref",
+    "Muriau carreg Caer Seion ar Fynydd y Dref, Conwy")
+PAGE["place-dinaspowys-fort.html"] = "c:Old Castle Dynas Powis (4641427).jpg"
+PAGE["place-dindryfan.html"] = "c:Trwyn Y Witch (19098563456).jpg"
+PAGE["place-mathern.html"] = "c:Mathern Palace.jpg"
+PAGE["place-portskewett.html"] = "c:Sudbrook Camp - geograph.org.uk - 7316516.jpg"
+PAGE["place-caerwrgan.html"] = "c:Boverton manor house.jpg"
+PAGE["place-pengwern.html"] = "c:Shrewsbury, English Bridge and the River Severn - geograph.org.uk - 6342649.jpg"
+PAGE["place-caerseion.html"] = "c:Castell Caer Seion hillfort, Conwy Mountain - geograph.org.uk - 6596617.jpg"

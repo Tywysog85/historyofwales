@@ -4,27 +4,9 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 
 ## What is on it
 
-- **Twelve ages**, from the first people in the caves to Wales today, each with its own page.
-- **A timeline** of 453 events, each with its own full page, sources and pictures.
-- **A map** of 143 historic places, and a Kingdoms view showing Wales at 13 moments in time.
-- **539 people**, from the Red Lady of Paviland to today, each with a field (kings, poets, scientists, sport and more), and a **Welsh world firsts** page (`firsts.html`).
-- **Kings and princes**: every royal line, kingdom by kingdom (12 kingdoms of Wales and 5 of the Old North), and the kings and princes of all Wales.
-- **Saints of Wales**: 68 saints in ten regions, with the 130 llannau and holy places named after them on a map, a llan name decoder and a saints’ calendar.
-- **47 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
-- **On this day in Welsh history**: 523 entries covering every day of the year, on the home page and on `onthisday.html`.
-- **Games**: a daily challenge, a quiz, a map game, Welsh names, word pairs and more, plus **Ride with Glyndŵr, 1400** (a story where you choose) and a walk through **Llys Rhosyr in 3D**.
-- **For teachers**: twelve teacher packs for the Curriculum for Wales, one per age.
-- **Books and authors**: every book in the reading lists, with notes on the authors.
-- Every page in **English and Cymraeg**; at tidy addresses by language and kind (`/en/people/…`, `/cy/pobl/…`; see SKILLS.md, `src/routes.py`).
+Over 6,000 pages in English and Cymraeg: the twelve ages, a timeline with a page for every event, people, places, towns, castles, battles, kings and princes, saints, long reads, the Library of old texts, maps, 3D tours, games and quizzes, and teacher packs. Addresses are tidy by language and kind (`/en/people/…`, `/cy/pobl/…`; `src/routes.py`).
 
-## The other notes in this folder
-
-- `EDITORIAL.md`: the rules for how the site is written. Read this before changing any text.
-- `STYLE.md`: how the site looks: colours, fonts, cards, spacing, pictures and movement.
-- `SOURCES.md`: which sources to trust first, and how to check and cite them.
-- `TODO.md`: the open jobs.
-- `CLAUDE.md`: start here: the key rules on one page, and how to save usage.
-- `SKILLS.md`: how things are done, step by step, added to each time something new is learnt. Older, longer notes are in `notes/skills-archive.md` (read only the part you need, found through `notes/skills-index.md`).
+The notes in this folder (`EDITORIAL.md`, `STYLE.md`, `SOURCES.md`, `SKILLS.md`, `TODO.md`, `notes/`) are listed in `CLAUDE.md`, which is the place to start.
 
 ## How it is built
 
@@ -71,9 +53,7 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 ## Publishing
 
-Changes are made on a branch and published by merging a pull request into `main`. Ifan's Mini-PC builds `main` and publishes it to Cloudflare Pages every hour on the hour when `main` has changed, so merged work goes live within about an hour (see SKILLS.md, "Publishing"). `deploy.yml` runs daily and by hand, not on every push.
-
-GitHub Actions emails are switched off in Ifan's settings. Only three real problems reach him, as a GitHub issue assigned to him (`tools/tell_ifan.sh`): the website did not go live, a page is missing from the live site, or the weekly email did not go out. Every other workflow always ends as passed (see SKILLS.md, "Emails from GitHub: only real problems").
+Changes are made on a branch and published by merging a pull request into `main`. Ifan's Mini-PC builds `main` and publishes it to Cloudflare Pages every hour on the hour when `main` has changed, so merged work goes live within about an hour (see SKILLS.md, "Publishing"). GitHub Actions has been off since 18 November 2026; the PC runs the checks instead, and only real problems reach Ifan (SKILLS.md, "Emails from GitHub: only real problems").
 
 ## Visitor statistics
 

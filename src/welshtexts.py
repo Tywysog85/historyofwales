@@ -366,3 +366,13 @@ for _g in GROUPS:
         _p = _it[2].split("#")[0]
         if _p.startswith("text-"):
             assert _p[5:] in BY_ID, f"welshtexts: {_p} is named in GROUPS but has no TEXTS entry"
+
+# Five-minute top-ups for the old text pages (src/five_*.py, kind "text", key = the text's id; 30 Nov 2026):
+# put before the page's "The whole poem / text" or "The manuscript" part, so the story comes first and the text last.
+import five as _five  # noqa: E402
+for _k, _v in _five.adds("text").items():
+    if _k not in PAGES:
+        raise SystemExit(f"src/five_*.py: text '{_k}' has no page in src/welshtexts_*.py to add to")
+    _en, _cy = PAGES[_k]["pEn"], PAGES[_k]["pCy"]
+    _at = next((j for j, x in enumerate(_en) if x.startswith(("## The whole", "## The manuscript", "## The full", "## The text", "## The original"))), len(_en))
+    PAGES[_k] = dict(PAGES[_k], pEn=_en[:_at] + list(_v["en"]) + _en[_at:], pCy=_cy[:_at] + list(_v["cy"]) + _cy[_at:])

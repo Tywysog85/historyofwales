@@ -1,34 +1,37 @@
-# To do
+# To do: detail for some jobs
 
-Open jobs for History of Wales. Tick a job off by deleting it. Keep this list short and current.
+**The one list of everything still to do is `notes/master-list.md`** (Ifan, 23 November 2026). This file only holds detail that a line there points to. Delete a section when its job is done.
 
-**The whole list of everything still to do, by date, is `notes/master-list.md`** (Ifan, 23 November 2026). Start there.
+## Coal long read audio
 
-## Waiting on the owner
+Re-record the coal long read (EN and CY) when Listen recording starts again (off until Ifan says, 28 Nov 2026): on 20 Nov 2026 the Senghenydd line became "the manager was fined £24 and the owners £10"; the old audio says the owners were fined £24.
 
-- **Photo check.** The photos of places, people and castles were picked by file name and have not been looked at. Any that are wrong should be swapped. The owner's own photos are welcome.
+## Inscribed stones photos (`story-inscribed.html`)
 
-## Checking and sources
+59 of 213 have one (two Commons sweeps, 19 Nov 2026). Unsure, left out: Penmachno PMCH2/1 (Iustinus stone, which photo?), Llanddew (photo does not read WALMIE), Llangaffo group, Margam and Carmarthenshire Museum group shots. New photos need Ifan or museum open-access images.
 
-- **Record the coal long read again** (EN and CY) when Listen recording starts again (all recording is off until Ifan says, 28 Nov 2026): on 20 Nov 2026 the Senghenydd line was corrected to "the manager was fined £24 and the owners £10", and the old audio still says the owners were fined £24.
-- **More photos of the inscribed stones** (`story-inscribed.html`): 59 of 213 have one (19 November 2026: two Commons sweeps of every Welsh stone category found 6 more). Still unsure, left out: Penmachno PMCH2/1 (Iustinus stone, which photo?), Llanddew (photo inscription does not read WALMIE), Llangaffo group, Margam and Carmarthenshire Museum group shots. Commons has little more: new photos would need Ifan or museum open-access images.
-- **Take out the old-address forwarding** (added 17 November 2026) once fewer than 10 a day ask for the old `.html` addresses (Ifan's rule; about 9,800 a day on 17 November). Checked monthly on the 15th. How to check and how to remove it: `SKILLS.md`, "Old addresses forward to the new ones".
-- **More photos.** 461 of the 516 people pages have a picture of their own (November 2026). The 55 left have no free picture on Commons that is certainly them: Ifan's own photos of their graves, plaques or places, or pictures from the National Library of Wales, would fill them.
-- **Real recordings for the word buttons.** The words of the day, the phrases on `welsh.html` and the home page words use the device's own voice for now. MP3 files go in `src/static/audio/` (naming rules in `SKILLS.md`, "Welsh word of the day"). Own recordings, or free ones from Lingua Libre on Wikimedia Commons with credits.
-- **After the Wikipedia swap** (18 November 2026, PR #654; full list in project file `wikipedia-swap/full-list.md`):
-  - A few chips still use weak or changed sites: britishlistedbuildings copies (use Cadw), Wikisource and Commons links, Grace's Guide, a BBC mirror on pages.dev, and old addresses now spam (byig-wlb.org.uk, pmsa.org.uk, wrexhamdiocese.org.uk, GTJ). Grep the chip urls and replace them.
-  - Famous facts dropped for want of a page (Bassey's Banana Boat Song, Burton's Tony, Cale's Hallelujah, Samuel Griffith's High Court and others in the list): put each back as soon as a proper page is found.
-  - The unused `wp()` chip definitions (about 3,250) can be deleted, then run `tools/wikipedia_left.py`.
+## People pages without a picture
 
-- **Left for later from the site check of 23 November 2026:** copy the 157 pictures that still load from commons.wikimedia.org (202 pages: saints, the people list, the inscribed stones, some home cards) onto the site with `tools/fetch_photos.py`; split or add "show more" to the longest lists (`/en/people/`, `/en/picture-credits`, `/en/onthisday`); trim the home page's picture weight (about 1 MB without the 3D: smaller thumbnails, fewer at first on phones). Also the Harlech 3D viewer has no Welsh version and no site header (its labels are Ifan's, English only).
+461 of 516 had their own (Nov 2026). The rest have no free Commons picture that is certainly them: Ifan's photos of graves, plaques or places, or National Library of Wales pictures, would fill them. Better pictures wanted for Camber (MS Roll 1066), Edmund Tudor (his tomb) and Tudful (St Tydfil's church).
 
-## In progress
+## Old-address forwarding
 
-- **Daily batches** (Welsh saints, Dictionary of Welsh Biography people, Coflein historic sites): resume on Mon 30 Nov 2026; dates, numbers and order are in `notes/master-list.md`. Work queues: `notes/saints-master.md`, `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; how: SKILLS.md "A page for every Welsh saint".
-- **Offered person pages** (from the Changed the World and Peace long reads): Thomas Jones (1810–1849), who first wrote down the Khasi language; William Morgan (1750–1833), Richard Price's nephew; Gwilym Davies (1879–1955) and Lord Davies (1880–1944); timeline events for 1873 (arbitration motion) and 1938 (Temple of Peace opens).
+Take out the 301s (added 17 Nov 2026) once fewer than 10 a day ask for old `.html` addresses (about 9,800 a day on 17 Nov). Checked on the 15th of each month; how: archive "Old addresses forward to the new ones".
 
-## Ideas, not started
+## Welsh word buttons
 
-- More people, events and places for every age.
-- **Civil War trail** (19 November 2026): the Civil War long reads (`src/civilwar.py`) are live; a trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech) waits for the Monday trails batch, as trails go in sixes. Portrait licences of Owen, Worcester, Williams and Carbery taken as public domain (old prints); the Commons pages could not be opened from the cloud to confirm.
-- **People still missing** (audit of 18 November 2026; the next to write, most important first): Arthur, Prince of Wales (son of Henry VII, named for Arthur); Zephaniah Williams and William Jones (the Chartist leaders beside John Frost); Gareth Jones of Barry (the journalist who told the world of the Ukrainian famine); Custennin Fendigaid (Constantine of Armorica); Paul Robeson and the Welsh miners; Dafydd Gam; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir. Better pictures for Camber (MS Roll 1066), Edmund Tudor (his tomb) and Tudful (St Tydfil’s church) once Commons lets the cloud download them.
+Words of the day, `welsh.html` phrases and home-page words use the device's voice. MP3s go in `src/static/audio/` (naming: archive "Welsh word of the day"): own recordings or Lingua Libre files on Commons, with credits.
+
+## After the Wikipedia swap (PR #654, 18 Nov 2026; list in project file `wikipedia-swap/full-list.md`)
+
+- Weak chip sites to replace: britishlistedbuildings copies (use Cadw), Wikisource and Commons links, Grace's Guide, a BBC mirror on pages.dev, and dead addresses now spam (byig-wlb.org.uk, pmsa.org.uk, wrexhamdiocese.org.uk, GTJ). Grep the chip urls.
+- Facts dropped for want of a page (Bassey's Banana Boat Song, Burton's Tony, Cale's Hallelujah, Samuel Griffith's High Court and others in the list): put back when a proper page is found.
+- Delete the ~3,250 unused `wp()` chip definitions, then run `tools/wikipedia_left.py`.
+
+## Site check of 23 Nov 2026, left for later
+
+Copy the 157 pictures still loading from commons.wikimedia.org (202 pages: saints, people list, inscribed stones, some home cards) with `tools/fetch_photos.py`; split or "show more" on the longest lists (`/en/people/`, `/en/picture-credits`, `/en/onthisday`); lighter home-page pictures (about 1 MB without the 3D). The Harlech 3D viewer has no Welsh version and no site header (its labels are Ifan's, English only).
+
+## Civil War trail
+
+The Civil War long reads (`src/civilwar.py`) are live; the trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech) waits for the next set of six trails. Portraits of Owen, Worcester, Williams and Carbery taken as public domain (old prints), not confirmed on Commons from the cloud.
