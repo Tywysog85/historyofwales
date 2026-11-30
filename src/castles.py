@@ -279,7 +279,8 @@ add("Q14906524", "crown", "Henry I and the English kings", "Harri I a brenhinoed
     ["place-carmarthen-castle.html", "person-llywelyn-fawr.html", "person-owain-glyndwr.html"])
 add("Q1985853", "crown", "Rebuilt for the Lord Edward, later Edward I", "Fe’i hailgodwyd i’r Arglwydd Edward, Edward I yn ddiweddarach", "1260s",
     "One of the Three Castles of Gwent, strengthened in the 1260s against Llywelyn ap Gruffudd. Its moat is still full of water.",
-    "Un o Dri Chastell Gwent, a gryfhawyd yn y 1260au yn erbyn Llywelyn ap Gruffudd. Mae ei ffos yn llawn dŵr o hyd.")
+    "Un o Dri Chastell Gwent, a gryfhawyd yn y 1260au yn erbyn Llywelyn ap Gruffudd. Mae ei ffos yn llawn dŵr o hyd.",
+    ["place-white-castle.html", "place-grosmont-castle.html", "place-skenfrith-castle.html"])
 add("Q12071213", "crown", "Probably William Rufus, inside a Roman fort", "Gwilym Goch yn ôl pob tebyg, o fewn caer Rufeinig", "1095",
     "In the Fourth Branch of the Mabinogi, Mur Castell here is the court of Lleu Llaw Gyffes, where Blodeuwedd lived.",
     "Ym Mhedwaredd Gainc y Mabinogi, Mur Castell yma yw llys Lleu Llaw Gyffes, lle bu Blodeuwedd yn byw.",
@@ -340,7 +341,7 @@ add("Q1107288", "norman", "Payn de Turberville", "Payn de Turberville", "early 1
     ["place-coity-castle.html"])
 add("Q1789059", "norman", "William de Londres", "William de Londres", "c. 1106",
     "Reached by stepping stones over the Ewenni river.",
-    "Cyrhaeddir ef ar gerrig sarn dros afon Ewenni.")
+    "Cyrhaeddir ef ar gerrig sarn dros afon Ewenni.", ["place-ogmore-castle.html"])
 add("Q2614463", "norman", "Robert, Earl of Gloucester", "Robert, Iarll Caerloyw", "c. 1140",
     "The castle and its town were slowly buried by the sand dunes.",
     "Claddwyd y castell a’i dref yn araf gan y twyni tywod.",
@@ -348,7 +349,7 @@ add("Q2614463", "norman", "Robert, Earl of Gloucester", "Robert, Iarll Caerloyw"
 add("Q7653666", "norman", "Henry de Beaumont; the new castle by Bishop Henry de Gower", "Henry de Beaumont; y castell newydd gan yr Esgob Henry de Gower", "1107; 14th century",
     "Its arcaded parapet is the mark of Bishop Gower, who built the same at St Davids.",
     "Mae ei barapet bwaog yn nod yr Esgob Gower, a gododd yr un peth yn Nhyddewi.",
-    ["place-stdavids.html"])
+    ["place-swansea-castle.html", "place-stdavids.html"])
 add("Q6686227", "norman", "Henry de Beaumont, inside a Roman fort", "Henry de Beaumont, o fewn caer Rufeinig", "c. 1106",
     "Welsh forces took it in 1151, and again in 1215.",
     "Cipiwyd ef gan luoedd Cymru yn 1151, ac eto yn 1215.")
@@ -412,16 +413,17 @@ add("Q7699534", "norman", "Norman lords of Pembroke", "Arglwyddi Normanaidd Penf
 add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
     "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.")
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
-    "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-stdavids.html"])
+    "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-llawhaden-castle.html", "place-stdavids.html"])
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
     "A tower on a volcanic rock, seen for miles across St Brides Bay.", "Tŵr ar graig folcanig, i’w weld am filltiroedd ar draws Bae Sain Ffraid.")
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
     "", "")
 add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.",
-    ["place-grosmont-castle.html", "battle-grosmont.html"])
+    ["place-grosmont-castle.html", "battle-grosmont.html", "place-skenfrith-castle.html", "place-white-castle.html"])
 add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
-    "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.")
+    "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.",
+    ["place-skenfrith-castle.html", "place-grosmont-castle.html", "place-white-castle.html"])
 add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "")
 add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "")
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
@@ -461,7 +463,11 @@ add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
     "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
 add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Morgannwg", "12th century",
-    "Its carved Norman doorway is one of the finest in Wales.", "Mae ei ddrws Normanaidd cerfiedig ymhlith y gorau yng Nghymru.")
+    "Its carved Norman doorway is one of the finest in Wales.", "Mae ei ddrws Normanaidd cerfiedig ymhlith y gorau yng Nghymru.", ["place-newcastle-castle-bridgend.html"])
+add("Q4185855", "norman", "The lords of Gower", "Arglwyddi Gŵyr", "13th century",
+    "A small castle of one walled court on the cliff above Three Cliffs Bay, slowly buried by blown sand.",
+    "Castell bychan o un cwrt â mur ar y clogwyn uwchben Bae y Tri Chlogwyn, sy’n cael ei gladdu’n araf gan dywod.",
+    ["place-pennard-castle.html"])
 
 # ---- tower houses and later castles ----
 add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval ruins", "William Burges i Ardalydd Bute, ar adfeilion canoloesol", "1875–1891",
@@ -473,7 +479,8 @@ add("Q3402621", "later", "Thomas Hopper for George Hay Dawkins-Pennant", "Thomas
     "Castell neo-Normanaidd a godwyd ar gyfoeth chwarel lechi’r Penrhyn. Y tu mewn mae gwely wedi’i gerfio o lechen.",
     ["place-dinorwig.html"])
 add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "")
-add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "")
+add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
+    ["place-bodelwyddan-castle.html"])
 add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
 add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "")
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",

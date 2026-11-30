@@ -106,6 +106,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Closed places, script versions and search ranking (second 30 Nov 2026 review)
+- A place closed to visitors: one line in `STATUS` in `src/visit.py` (status EN/CY, official link, date checked). The Visiting box, the museum cards and Plan a Day Out all read it; the planner leaves it out. Take it off when it reopens.
+- Scripts: every `?v=` should be a fingerprint (`_fp`/`_static_fp`); a hand-set number is recorded in `src/script_versions.json` and the build stops if the file changes without a new number (`SCHK.cache_urls`). Raise it, then `RECORD_SCRIPT_VERSIONS=1`.
+- Search: every Menu page is in search and Browse Everything (`menu_search_items`, lines in `HUB_LINES`). Matches only inside another word count only when nothing better is found. `node tools/search_test.js` after a build checks Museums, Forum, Shop, Royal Palaces and Welsh searches.
+- Forum: each post carries its own `lang`, chosen by the writer; headings take the focus after a click. Test it offline by answering the worker with `ctx.route` in Playwright.
 ### Exact map pins from Cadw's own grid reference (30 Nov 2026)
 Coflein blocks the cloud, but Cadw's full listed-building report (`cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`) gives Easting and Northing. Convert with `pip install pyproj`, then `Transformer.from_crs(27700, 4326, always_xy=True).transform(e, n)`; put the result in the place's lat/lon (`src/places2.py`), which moves both the OpenStreetMap link and the interactive map pin.
 Quiz sheets: `QUIZ_CLUE` in `build.py` gives a clearer clue than an event's short title without renaming the event. What's New grouped lines list their pages from `GROUPS` in `src/whatsnew.py` (key = the line's link).
@@ -133,6 +138,7 @@ Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `
 
 ### Reading look: what Ifan liked (30 Nov 2026)
 - An ivory page for the words (with a dark/ivory switch) was tried and taken off the same day: Ifan wants the site's own dark page. Show any change to the look as before/after phone pictures first, and publish only on his yes.
+- Ifan said yes to a gentler dark page (end of `src/reading.css`): text #d8d4c9, paragraphs 1.5rem apart, lines at most 40rem, first capital 3.2em, thinner gold quote line.
 - Contents boxes read "In this chapter" / "Yn y bennod hon" (`story_toc`, `src/contents.py`). Phone buttons 48 px with 1rem words (`src/reading.css`).
 
 ### Region beside a bare area, and lighter People and home pages (30 Nov 2026)

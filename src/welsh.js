@@ -126,7 +126,7 @@
       var k = +b.getAttribute("data-wotd-pick");
       cards.forEach(function (go) { go(k); });
       var c = document.querySelector("[data-wotd]");
-      if (c && c.scrollIntoView) c.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      if (c && c.scrollIntoView) c.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
   });
 })();
