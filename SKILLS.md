@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Commons look-ups through the PC's built-in browser (30 Nov 2026)
+The cloud can't reach the Commons API, so for a long read's pictures open `https://commons.wikimedia.org` in the PC's built-in browser and run `fetch("/w/api.php?action=query&list=search&srnamespace=6&srsearch=...")` with the browser's JavaScript tool (several searches in one go), then `prop=imageinfo&iiprop=size|extmetadata` for author, licence and size. Geograph copies on Commons are CC BY-SA 2.0. A story whose top picture is a Commons file needs `EXTRA[TOP]` set in `src/pictures.py` (credit tuple from its FIGS), or the build stops with a KeyError. Used for `src/arthurs_battles.py`.
 ### Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026)
 The cloud can fetch the whole dictionary: `curl -sL -o wcd.txt "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt"` (scratch folder), then `grep -n "^NAME"` for the entry (headwords are in capitals) and read only those lines. Good for dating people by their pedigrees (it is where the two Brychans, I c. 400 and II c. 470, are set out). earlybritishkingdoms.com refuses curl unless a browser User-Agent is sent.
 ### Region beside a bare "in the south-east" too (30 Nov 2026, evening)

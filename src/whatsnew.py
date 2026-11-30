@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Where Were King Arthur’s Battles? Badon, Llongborth and Camlann in Wales", "Ble Bu Brwydrau’r Brenin Arthur? Baddon, Llongborth a Chamlan yng Nghymru",
+     "A new long read in English and Cymraeg: where Alan Wilson and Baram Blackett place the wars of Arthur II, son of Meurig: Badon on Mynydd Baedan above Maesteg, the landing in the surf at Llongborth on Cardigan Bay, three days of fighting in the Camlan valley by Mallwyd, the twelve battles in the North, and the thirty-three years of the old British reckoning that put the dates right.",
+     "Erthygl newydd yn Saesneg a Chymraeg: ble mae Alan Wilson a Baram Blackett yn gosod rhyfeloedd Arthur II, mab Meurig: Baddon ar Fynydd Baedan uwchben Maesteg, y glanio yn yr ewyn yn Llongborth ar Fae Ceredigion, tri diwrnod o ymladd yng nghwm Camlan ger Mallwyd, y deuddeg brwydr yn y Gogledd, a thair blynedd ar ddeg ar hugain yr hen gyfrif Brythonig sy’n cywiro’r dyddiadau.",
+     "story-arthurs-battles.html"),
     ("2026-11-30", "Brychan Brycheiniog, and the two Brychans", "Brychan Brycheiniog, a’r ddau Frychan",
      "Brychan’s life is now a ten-minute read: the old account kept at Brecon, and the two kings of one name, the earlier Brychan of Garthmadrun and the later Brychan of the north, whose daughters were the mothers of Urien Rheged and Llywarch Hen.",
      "Mae bywyd Brychan bellach yn ddarlleniad deg munud: yr hen hanes a gadwyd yn Aberhonddu, a’r ddau frenin o’r un enw, Brychan cynharaf Garthmadrun a Brychan diweddarach y gogledd, yr oedd ei ferched yn famau i Urien Rheged a Llywarch Hen.",

@@ -918,7 +918,10 @@ for _fx in (_ANDRP.FIGS["solidus"], _TWOAP.FIGS["llandaf"]):
 PAGE["story-andragathius.html"] = "c:" + _ANDRP.TOP + "@50% 50%"   # Andragathius, Arthur I (src/andragathius.py)
 PAGE["story-two-king-arthurs.html"] = "c:" + _TWOAP.TOP + "@50% 30%"   # The Two King Arthurs (src/two_arthurs.py)
 import arthur_ii as _ART2P
-PAGE["story-arthur-ii.html"] = "c:" + _ART2P.TOP + "@50% 70%"   # Arthur II: Athrwys son of Meurig (src/arthur_ii.py)
+PAGE["story-arthur-ii.html"] = "c:" + _ART2P.TOP + "@50% 70%"
+import arthurs_battles as _ABATP
+EXTRA[_ABATP.TOP] = _ABATP.FIGS["baeden"][1:6]
+PAGE["story-arthurs-battles.html"] = "c:" + _ABATP.TOP + "@50% 50%"   # Where were King Arthur's battles? (src/arthurs_battles.py)   # Arthur II: Athrwys son of Meurig (src/arthur_ii.py)
 PAGE["story-cad-goddeu.html"] = "g:trea-book-taliesin"   # Cad Goddeu: the page of the Book of Taliesin with the end of the poem (src/cadgoddeu.py)
 PAGE["story-llanwddyn.html"] = "c:" + _DRVP.FIGS["llanwddyn"][0] + "@50% 50%"   # The Drowning of Llanwddyn (src/llanwddyn.py)
 for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),
