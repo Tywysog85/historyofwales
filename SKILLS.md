@@ -112,6 +112,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.
 - A Welsh translation by a helper is checked item by item: same count, same `##`/`||`/`>`/`!!`/`->` prefixes, same `[[cite:]]` markers.
 - Cloud can't reach Coflein or the Commons API; read them in the PC's built-in browser (`get_page_text`, or `fetch()` to the Commons API in `javascript_tool`).
+### Reading old Archaeologia Cambrensis digs from the cloud (30 Nov 2026)
+Welsh Journals (journals.library.wales) blocks the cloud and its page text will not load by script, but its **search results** show the OCR text of each matching page. In the built-in browser on Ifan's PC, search the report's title plus a few words you need (e.g. `"Dinas Emrys" Chi-Rho amphora`, year range set), and read the snippets with `get_page_text`. Cite the report (author, volume, year) with the search link. Used for Savory's Dinas Emrys (1960) and the Tre'r Ceiri digs of 1903 and 1906.
 
 ### Site search: misspellings and famous names (30 Nov 2026)
 - `src/static/search.js`: `ALIAS` puts old or wrong spellings right ("cultch" → Culhwch, "eisteddford"); a word with no hits takes the nearest site word (2 letters off from 6 letters up).
