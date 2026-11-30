@@ -132,6 +132,10 @@ REF.REFS.update(DRV.REFS)
 import llanwddyn as LLW  # noqa: E402  (The Drowning of Llanwddyn: its reading list)
 REF.REFS.update(LLW.REFS)
 import cadgoddeu as CGD  # noqa: E402  (Cad Goddeu, the Battle of the Trees: its reading list)
+import andragathius as ANDR  # noqa: E402  (Andragathius, Arthur I: its reading list)
+REF.REFS.update(ANDR.REFS)
+import two_arthurs as TWOA  # noqa: E402  (The Two King Arthurs: its reading list)
+REF.REFS.update(TWOA.REFS)
 REF.REFS.update(CGD.REFS)
 import wool as WOOL  # noqa: E402  (Wool, flannel and the looms of Wales: its reading list)
 REF.REFS.update(WOOL.REFS)
@@ -2330,7 +2334,7 @@ def page_refs(path):
 # ---------- the Bookshelf (bookshelf.html): every work from every reading list, gathered and grouped ----------
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
-    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
+    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),

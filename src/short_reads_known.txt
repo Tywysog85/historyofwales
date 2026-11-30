@@ -75,7 +75,6 @@ events/little-wonder
 events/llanelwy
 events/lloyd-george-elected
 events/mac-strikes-at-tryweryn
-events/macsen-wledig
 events/madogs-voyage-in-print
 events/melangell-at-pennant
 events/mon-is-saved-by-boudica
@@ -271,7 +270,6 @@ people/lloyd-george
 people/llwchaiarn
 people/llwyd-fab-cil-coed
 people/mabon
-people/macsen-wledig
 people/madog-ap-maredudd
 people/madog-ap-uthr
 people/malo
