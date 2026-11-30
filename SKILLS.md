@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Hillfort pages, and reading Coflein and Commons when the cloud is blocked (30 Nov 2026)
+A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `src/place_long_hillfort_<id>.py`, listed in `HILLFORTS` in `src/place_long.py` (Mynydd y Gaer first). Coflein and the Commons API refuse the cloud; with Ifan's PC linked, open them in the built-in browser (`Claude_Browser__navigate` then `get_page_text`). Coflein search: `coflein.gov.uk/en/search?term=<name>`. Commons pictures near a fort: run `fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=geosearch&ggscoord=<lat>|<lon>&ggsradius=2500&ggsnamespace=6&prop=imageinfo|coordinates&iiprop=extmetadata|size')` with `javascript_tool` and check each file's coordinates (several hills share a name). A "c:<file>" picture needs its credit in `EXTRA` in `src/pictures.py`.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 

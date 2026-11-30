@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Mynydd y Gaer: was it Caradog’s fortress?", "Mynydd y Gaer: ai caer Caradog oedd hi?",
+     "A new ten-minute read in English and Cymraeg on Mynydd y Gaer in Morgannwg, whose hillfort is marked Caer Caradog on old maps: what Tacitus recorded of Caradog and the Silures, what the ground shows, the soldiers’ graveyard and the soldiers’ ford, St Peter’s on the mountain, and what the evidence adds up to.",
+     "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Fynydd y Gaer ym Morgannwg, y nodir ei bryngaer yn Gaer Caradog ar hen fapiau: yr hyn a gofnododd Tacitus am Garadog a’r Silwriaid, yr hyn a ddengys y tir, Mynwent y Milwyr a Rhyd y Milwyr, Llanbedr-ar-fynydd, a beth yw swm y dystiolaeth.",
+     "place-mynydd-y-gaer.html"),
     ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
      "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
      "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",
