@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026)
+The cloud can fetch the whole dictionary: `curl -sL -o wcd.txt "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt"` (scratch folder), then `grep -n "^NAME"` for the entry (headwords are in capitals) and read only those lines. Good for dating people by their pedigrees (it is where the two Brychans, I c. 400 and II c. 470, are set out). earlybritishkingdoms.com refuses curl unless a browser User-Agent is sent.
 ### Checking a page's audio matches its text (30 Nov 2026)
 Run `python3 -c "import sys;sys.path[:0]=['tools','src','.'];import make_listen as M;x=M.everything()['coal'];print([(l,M.L.words_hash(x,l),M.L.MANIFEST['coal'][l]['hash']) for l in ('en','cy')])"` (swap `coal` for the page id; long reads are in `M.F.STORIES`). Matching hashes mean the recording reads today's words; a mismatch means it gets re-recorded at the next run. Then `curl -sI https://audio.historyofwales.cymru/listen/<id>-en.m4a` should answer 200 with the manifest's `bytes`.
 
