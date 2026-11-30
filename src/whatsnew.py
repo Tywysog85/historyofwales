@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Caer y Tŵr and Caer Drewyn, Two Great Stone Forts", "Caer y Tŵr a Chaer Drewyn, Dwy Gaer Gerrig Fawr",
+     "Two great stone-walled hillforts are now ten-minute reads: Caer y Tŵr on Holyhead Mountain, with Gardner’s survey of its wall, its water, its name and the villages below, and Caer Drewyn above Corwen, with the Roman camp in the valley and Prince Henry’s letter of 1403.",
+     "Mae dwy fryngaer fawr â muriau cerrig bellach yn ddarlleniadau deg munud: Caer y Tŵr ar Fynydd Twr, gydag arolwg Gardner o’i mur, ei dŵr, ei henw a’r pentrefi islaw, a Chaer Drewyn uwchben Corwen, gyda’r gwersyll Rhufeinig yn y dyffryn a llythyr y Tywysog Harri yn 1403.",
+     "place-caerytwr.html"),
     ("2026-11-30", "Roman Wales: Caradog, the Silures and Four Centuries Beside Rome", "Cymru Rufeinig: Caradog, y Silwriaid a Phedair Canrif Ochr yn Ochr â Rhufain",
      "The Roman Wales chapter is now a full sixteen-minute story in English and Cymraeg: Caradog’s stand and his words to Claudius, the Silures who beat a legion, Môn and the druids, Caerleon, Caerwent and Carmarthen, Sarn Helen, the gold of Dolaucothi, the Latin words Cymraeg kept, Julius and Aaron, Macsen Wledig, and a new map of the Roman forts, roads and towns.",
      "Mae pennod Cymru Rufeinig bellach yn stori lawn un munud ar bymtheg yn Saesneg a Chymraeg: safiad Caradog a’i eiriau wrth Clawdiws, y Silwriaid a drechodd leng, Môn a’r derwyddon, Caerllion, Caer-went a Chaerfyrddin, Sarn Helen, aur Dolau Cothi, y geiriau Lladin a gadwodd y Gymraeg, Iŵl ac Aaron, Macsen Wledig, a map newydd o’r caerau, y ffyrdd a’r trefi Rhufeinig.",

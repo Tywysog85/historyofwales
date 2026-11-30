@@ -478,5 +478,3 @@ ADD["place:caerdrewyn"] = dict(
     ],
 )
 
-# Caer Drewyn is being written up by the hillforts work: leave it to that
-ADD.pop("place:caerdrewyn", None)
