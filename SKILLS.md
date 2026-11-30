@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### The ivory reading page and its dark switch (30 Nov 2026)
+- `src/reading.css` (loaded after a11y.css): `.prose` and `.story` get an ivory page with the site's colour variables set again inside it, so links, sources and tables follow; `.cite-pop` inside sets the dark ones back.
+- `html.read-dark` (head script reads localStorage "hc-read") brings back the dark page; the switch is made by site.js above the first `.prose`/`.story`.
+- Contents boxes now read "In this chapter" / "Yn y bennod hon" (`story_toc`, `src/contents.py`). Phone buttons 48 px with 1rem words.
+
 ### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
 - `src/region_rule.py` (run by build.py on every page): the first "north-east Wales" / "gogledd-ddwyrain Cymru" in a paragraph gets "(Clwyd)", and north-west (Gwynedd), south-west (Dyfed), south-east (Gwent and Morgannwg). Skips headings, links, quotes, source titles, a "(" already there, and paragraphs that already name the region or its counties. Never put the region inside a source's own title (BBC "South East Wales" is a name).
 - People page: `ssr_people_all()` writes 60 cards and the rest as plain links; `people_data()` gives it `data-people.js` (events, places and age stories emptied). 2.8 MB to 1.7 MB on a phone.

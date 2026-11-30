@@ -56,9 +56,7 @@ Pages:
 - Civil War trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech), with the next set of six trails.
 
 Finding things and look of the site:
-- Long pages: "In this chapter" contents and a short summary at the top.
-- Calmer reading surface (dark header, warm ivory page), dark mode optional.
-- Bigger phone buttons, and a font preview (pictures only, for Ifan to choose).
+- A font preview (pictures only, for Ifan to choose).
 - Llys Rhosyr 3D fixes; bug fixes left from the third review.
 - Fix the broken outside links (124 at the 21 Nov count; the weekly PC check fixes them in batches).
 - Ifan's own 3D reconstructions, each one only when he says it is finished.
