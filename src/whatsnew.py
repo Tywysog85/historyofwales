@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Edward II, Taken in the Hills of Glamorgan", "Edward II, a Ddaliwyd ym Mryniau Morgannwg",
+     "A new ten-minute long read: how Edward of Caernarfon fled into south Wales in 1326, trusted the Cymry at Neath Abbey, and was taken at Pant-y-Brâd near Llantrisant on 16 November, and the Welsh who stood by him to the end.",
+     "Darlleniad hir newydd deg munud: sut y ffodd Edward o Gaernarfon i dde Cymru yn 1326, ymddiried yn y Cymry yn Abaty Nedd, a’i ddal ym Mhant-y-Brâd ger Llantrisant ar 16 Tachwedd, a’r Cymry a safodd gydag ef hyd y diwedd.",
+     "event-the-capture-of-edward-ii-in-wales.html"),
     ("2026-11-30", "Sixty more pages made fuller at first light", "Chwe deg yn rhagor o dudalennau yn llawnach gyda’r wawr",
      "Five-minute reads or more, in English and Cymraeg: Ivor Novello, Geraint Evans, Tasker Watkins, David Jones, Iolo Goch, Rhys Prichard, Morgan Llwyd, Cynan, Llywarch Hen, Emrys Wledig, Eleanor de Montfort, Arianrhod and Blodeuwedd; the saints Deiniol, Beuno, Trillo, Cyndeyrn, Baruc and Tewdrig; Pontnewydd, Amlwch Port, Senghennydd, Laugharne and Cofiwch Dryweryn; Roman gold at Dolaucothi, Offa’s Dyke, the first map of Wales, the Royal Charter storm, the Elan Valley water, Euro 2016 and another Grand Slam; and battles from Chester and Twt Hill to Owain Lawgoch on Guernsey and Rorke’s Drift.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Ivor Novello, Geraint Evans, Tasker Watkins, David Jones, Iolo Goch, Rhys Prichard, Morgan Llwyd, Cynan, Llywarch Hen, Emrys Wledig, Elinor de Montfort, Arianrhod a Blodeuwedd; y seintiau Deiniol, Beuno, Trillo, Cyndeyrn, Barrwg a Thewdrig; Pontnewydd, Porth Amlwch, Senghennydd, Talacharn a Cofiwch Dryweryn; aur y Rhufeiniaid yn Nolaucothi, Clawdd Offa, y map cyntaf o Gymru, storm y Royal Charter, dŵr Cwm Elan, Euro 2016 a Champ Lawn arall; a brwydrau o Gaer a Thwt Hill i Owain Lawgoch ar Guernsey a Rorke’s Drift.",
