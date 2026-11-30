@@ -909,6 +909,11 @@ PAGE["story-coins.html"] = "c:" + _CNSP.TOP + "@50% 50%"
 import drowned as _DRVP
 EXTRA[_DRVP.TOP] = _DRVP.TOP_CREDIT
 PAGE["story-drowned-valleys.html"] = "c:" + _DRVP.TOP + "@50% 55%"
+import andragathius as _ANDRP, two_arthurs as _TWOAP
+for _fx in (_ANDRP.FIGS["solidus"], _TWOAP.FIGS["llandaf"]):
+    EXTRA.setdefault(_fx[0], (_fx[1], _fx[2], _fx[3], _fx[4], _fx[5]))
+PAGE["story-andragathius.html"] = "c:" + _ANDRP.TOP + "@50% 50%"   # Andragathius, Arthur I (src/andragathius.py)
+PAGE["story-two-king-arthurs.html"] = "c:" + _TWOAP.TOP + "@50% 30%"   # The Two King Arthurs (src/two_arthurs.py)
 PAGE["story-cad-goddeu.html"] = "g:trea-book-taliesin"   # Cad Goddeu: the page of the Book of Taliesin with the end of the poem (src/cadgoddeu.py)
 PAGE["story-llanwddyn.html"] = "c:" + _DRVP.FIGS["llanwddyn"][0] + "@50% 50%"   # The Drowning of Llanwddyn (src/llanwddyn.py)
 for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),
