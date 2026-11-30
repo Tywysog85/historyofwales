@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "English beside the Red Book’s histories and Dagrau yr Awen", "Saesneg wrth ochr hanesion y Llyfr Coch a Dagrau yr Awen",
+     "The Library’s Red Book histories, the fall of Troy in Ystorya Dared, the Chronicle of the Saxons, the count of years from Gwrtheyrn and Arthur’s victory at Badon to King John, and the Prophecy of the Eagle, now have a new English translation beside the medieval Welsh; so does Iolo Morganwg’s elegy for Lewis Hopcyn, Dagrau yr Awen.",
+     "Mae gan hanesion y Llyfr Coch yn y Llyfrgell, cwymp Troea yn Ystorya Dared, Brut y Saesson, cyfrif y blynyddoedd o oes Gwrtheyrn a buddugoliaeth Arthur ym Maddon hyd y Brenin Ieuan, a Phroffwydoliaeth yr Eryr, gyfieithiad Saesneg newydd wrth ochr y Gymraeg ganoloesol bellach; felly hefyd farwnad Iolo Morganwg i Lewis Hopcyn, Dagrau yr Awen.",
+     "library-red-book-histories.html"),
     ("2026-11-30", "Three Cathedrals: St Asaph, Bangor and Brecon", "Tair Eglwys Gadeiriol: Llanelwy, Bangor ac Aberhonddu",
      "Full ten-minute pages in English and Cymraeg on three more cathedrals: St Asaph, where Geoffrey of Monmouth and William Morgan were bishops; Bangor, Deiniol’s church and the resting place of Gruffudd ap Cynan and Owain Gwynedd; and Brecon, the old priory of St John with its Golden Rood and Norman font.",
      "Tudalennau deng munud llawn yn Saesneg a Chymraeg ar dair eglwys gadeiriol arall: Llanelwy, lle bu Sieffre o Fynwy a William Morgan yn esgobion; Bangor, eglwys Deiniol a gorweddfan Gruffudd ap Cynan ac Owain Gwynedd; ac Aberhonddu, hen briordy Sant Ioan gyda’i Grog Aur a’i bedyddfaen Normanaidd.",
