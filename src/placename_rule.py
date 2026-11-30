@@ -42,8 +42,10 @@ NAMES = [
     ("Dinas Basing", "Basingwerk"), ("Llanddewi Nant Hodni", "Llanthony"),
     # islands, land, rivers and mountains
     ("Ynys Môn", "Anglesey"), ("Ynys Enlli", "Bardsey Island"), ("Ynys Bŷr", "Caldey Island"), ("Ynys Dewi", "Ramsey Island"), ("Enlli", "Bardsey"), ("Môn", "Anglesey"),
-    ("Penrhyn Gŵyr", "the Gower Peninsula"), ("Gŵyr", "Gower"), ("Bannau Brycheiniog", "the Brecon Beacons"), ("Yr Wyddfa", "Snowdon"),
-    ("Eryri", "Snowdonia"), ("Afon Hafren", "the River Severn"), ("Afon Gwy", "the River Wye"), ("Afon Dyfrdwy", "the River Dee"),
+    ("Penrhyn Gŵyr", "the Gower Peninsula"), ("Gŵyr", "Gower"),
+    # official names now in English too (Ifan, 30 Nov 2026): the English page says the Cymraeg name
+    ("Brecon Beacons", "Bannau Brycheiniog"), ("Snowdonia", "Eryri"), ("Snowdon", "Yr Wyddfa"),
+    ("Afon Hafren", "the River Severn"), ("Afon Gwy", "the River Wye"), ("Afon Dyfrdwy", "the River Dee"),
     ("Afon Wysg", "the River Usk"), ("Afon Taf", "the River Taff"), ("Dyfrdwy", "Dee"), ("Dyffryn Clwyd", "the Vale of Clwyd"),
     # over the border
     ("Amwythig", "Shrewsbury"), ("Llundain", "London"), ("Caerloyw", "Gloucester"), ("Henffordd", "Hereford"), ("Croesoswallt", "Oswestry"),
@@ -58,7 +60,8 @@ GLOSS_BEFORE = re.compile(r"(?:\(\s*|\b(?:Cymraeg|Welsh|Welsh name|name|named|na
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
 GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
 # bards' names made from places, and books named after them, keep the Welsh form
-KEEP_AFTER = re.compile(r"^ (?:Mam|Fam)\b")
+KEEP_AFTER = re.compile(r"^ (?:Mam|Fam|Mountain Railway|Ranger|Lily)\b")
+NO_THE = {"Bannau Brycheiniog"}   # "the Brecon Beacons" reads "Bannau Brycheiniog", with no "the"
 
 
 def _talks_of_both(before, after, eng):
@@ -69,7 +72,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
+KEEP_BEFORE = re.compile(r"(?:\bLord |\bEarl of |\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -89,6 +92,8 @@ def fix_text(s, page=""):
             return m.group(0)
         if eng.startswith("the "):   # "the Brecon Beacons": the sentence's own "the" or "The" is kept, not doubled
             eng = eng[4:] if lead else ("The " + eng[4:] if not before.strip() or before.rstrip()[-1:] in ".!?:" else eng)
+        if eng in NO_THE and lead:
+            lead = ""
         COUNT[welsh] = COUNT.get(welsh, 0) + 1
         if len(EXAMPLES) < 12 and page:
             EXAMPLES.append(f"{page}: {welsh} → {eng}")
