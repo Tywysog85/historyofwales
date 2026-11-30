@@ -142,8 +142,8 @@ def search_missing(pages, urls):
 # ---------- a changed script never keeps its old ?v= (second 30 Nov 2026 review, item 2) ----------
 # The offline helper (src/static/sw.js) serves a file with ?v= from its cache with no network check, so a script whose
 # contents change while its ?v= stays the same reaches returning visitors only when their cache is cleared. Most scripts
-# carry a fingerprint made from their own text by the build (ten hex characters), which can never go stale. A few still
-# carry a hand-set number; their contents are recorded in src/script_versions.json, and the build stops if one changes
+# carry a fingerprint made from their own text by the build (ten hex characters), which can never go stale. A hand-set
+# number (none today; avoid them) has its contents recorded in src/script_versions.json, and the build stops if one changes
 # without its number being raised (then raise the number in the code and run with RECORD_SCRIPT_VERSIONS=1 to record it).
 SCRIPT_V = re.compile(r'src="/?((?:[\w-]+/)*[\w.-]+\.js)\?v=([\w.@-]+)"')
 
@@ -166,7 +166,7 @@ def cache_urls(out):
                 full = os.path.join(out, path) if os.path.exists(os.path.join(out, path)) else os.path.join(root, path)
                 if not os.path.exists(full):
                     continue
-                seen[(path, v)] = hashlib.md5(open(full, "rb").read()).hexdigest()
+                seen[(path, v)] = hashlib.md5(open(full, "rb").read().replace(b"\r\n", b"\n")).hexdigest()   # the same on Windows (CRLF) and Linux
     record = os.environ.get("RECORD_SCRIPT_VERSIONS") == "1"
     for (path, v), h in sorted(seen.items()):
         if h.startswith(v) or re.fullmatch(r"[0-9a-f]{10}", v):
