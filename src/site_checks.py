@@ -137,3 +137,49 @@ def search_missing(pages, urls):
     """Library books and parts with no entry in search.json (twelfth site check, 27 Nov 2026: none of the twelve new
     Myvyrian parts could be found)."""
     return [f"{n}: not in search.json" for n in pages if n.startswith("library-") and n.endswith(".html") and n not in urls]
+
+
+# ---------- a changed script never keeps its old ?v= (second 30 Nov 2026 review, item 2) ----------
+# The offline helper (src/static/sw.js) serves a file with ?v= from its cache with no network check, so a script whose
+# contents change while its ?v= stays the same reaches returning visitors only when their cache is cleared. Most scripts
+# carry a fingerprint made from their own text by the build (ten hex characters), which can never go stale. A few still
+# carry a hand-set number; their contents are recorded in src/script_versions.json, and the build stops if one changes
+# without its number being raised (then raise the number in the code and run with RECORD_SCRIPT_VERSIONS=1 to record it).
+SCRIPT_V = re.compile(r'src="/?((?:[\w-]+/)*[\w.-]+\.js)\?v=([\w.@-]+)"')
+
+
+def cache_urls(out):
+    import hashlib
+    import json
+    rec_path = os.path.join(HERE, "script_versions.json")
+    rec = json.load(open(rec_path, encoding="utf-8")) if os.path.exists(rec_path) else {}
+    seen, bad = {}, []
+    for root, _dirs, files in os.walk(out):
+        for f in files:
+            if not f.endswith(".html"):
+                continue
+            with open(os.path.join(root, f), encoding="utf-8", errors="ignore") as fh:
+                html = fh.read()
+            for path, v in SCRIPT_V.findall(html):
+                if (path, v) in seen:
+                    continue
+                full = os.path.join(out, path) if os.path.exists(os.path.join(out, path)) else os.path.join(root, path)
+                if not os.path.exists(full):
+                    continue
+                seen[(path, v)] = hashlib.md5(open(full, "rb").read()).hexdigest()
+    record = os.environ.get("RECORD_SCRIPT_VERSIONS") == "1"
+    for (path, v), h in sorted(seen.items()):
+        if h.startswith(v) or re.fullmatch(r"[0-9a-f]{10}", v):
+            continue   # a fingerprint, made from the script's own text by the build (_fp, _static_fp in build.py): it changes with it
+        key = f"{path}?v={v}"
+        if record:
+            rec[key] = h
+        elif rec.get(key) != h:
+            bad.append(f"{key}: " + ("its contents changed but its ?v= did not; raise the number (or use a fingerprint)" if key in rec
+                                    else "a hand-set ?v= that is not recorded; use a fingerprint, or record it with RECORD_SCRIPT_VERSIONS=1"))
+    if record:
+        with open(rec_path, "w", encoding="utf-8") as fh:
+            json.dump(dict(sorted(rec.items())), fh, indent=1)
+        print(f"Recorded {len(rec)} hand-set script versions in src/script_versions.json")
+    if bad:
+        raise SystemExit(f"Scripts whose cache address did not change with them ({len(bad)}): " + "; ".join(bad[:10]))

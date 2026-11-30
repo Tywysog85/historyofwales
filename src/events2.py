@@ -421,7 +421,7 @@ EVENTS2 = [
  ("industrial", 1875, 0, 0, "", "Myfanwy", "Myfanwy",
   "Joseph Parry of Merthyr, once a boy in the puddling furnaces, composes Myfanwy, among the best-loved Welsh songs.",
   "Mae Joseph Parry o Ferthyr, a fu’n fachgen yn y ffwrneisi pwdlo, yn cyfansoddi Myfanwy, ymhlith y caneuon Cymraeg mwyaf poblogaidd.", 0, "", "Myfanwy"),
- ("industrial", 1884, 0, 0, "", "Colleges at Cardiff and Bangor", "Colegau yng Nghaerdydd a Bangor",
+ ("industrial", 1883, 0, 1884, "", "Colleges at Cardiff and Bangor", "Colegau yng Nghaerdydd a Bangor",
   "Cardiff’s university college opens in 1883; Bangor follows on 18 October 1884. Both were built partly with pennies given by quarrymen, miners and chapel congregations.",
   "Mae coleg prifysgol Caerdydd yn agor yn 1883, a Bangor yn ei ddilyn ar 18 Hydref 1884. Codwyd y ddau’n rhannol gyda cheiniogau a roddwyd gan chwarelwyr, glowyr a chynulleidfaoedd capel.", 0, "", "Bangor_University"),
  ("industrial", 1886, 0, 0, "", "Cymru Fydd", "Cymru Fydd",

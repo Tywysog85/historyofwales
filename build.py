@@ -1886,6 +1886,15 @@ def map_visit(p):
     return list(v) + [directions_url(p)] if v else None
 
 
+def status_line(pid):
+    """The one stored "closed for now" line for a place (src/visit.py STATUS), with its official link and the day it was checked."""
+    st = VS.STATUS.get(pid)
+    if not st:
+        return ""
+    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> <a href="{e(st["url"])}" target="_blank" rel="noopener">{bi("Museum Wales", "Amgueddfa Cymru")} ↗</a>'
+            f' <small>({bi("checked " + st["checked"][0], "gwiriwyd " + st["checked"][1])})</small></span>')
+
+
 def visit_box(pl):
     """The Visiting box: who looks after the place, the official page for times and prices, entry, postcode, directions."""
     pid = pl["id"]
@@ -1900,10 +1909,13 @@ def visit_box(pl):
         rows += (f'<div><dt>{bi("Also", "Hefyd")}</dt><dd>{bi(e(wn[0][0].upper() + wn[0][1:] + ": " + wen), e(wn[1][0].upper() + wn[1][1:] + ": " + wcy))}'
                  + (f' <a href="{e(u)}" target="_blank" rel="noopener">{bi("Their page", "Eu tudalen")} ↗</a>' if u else "") + "</dd></div>")
     rows += f'<div><dt>{bi("Entry", "Mynediad")}</dt><dd>{bi(ent_en, ent_cy)}</dd></div>'
+    st = status_line(pid)
+    if st:
+        rows = f'<div><dt>{bi("Now", "Nawr")}</dt><dd>{st}</dd></div>' + rows
     where = (f'{bi("Postcode", "Cod post")} <b>{e(pc)}</b> · ' if pc else "") + \
         (f'<a href="{directions_url(pl)}" target="_blank" rel="noopener">{bi("Directions", "Cyfarwyddiadau")} ↗</a> · '
          f'<a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a>'
-         + (f' · <a href="visit.html?from=s:{pid}">{bi("Plan a day out from here", "Cynllunio diwrnod allan o’r fan hon")} →</a>' if pid not in VP.NOT_A_STOP else ""))
+         + (f' · <a href="visit.html?from=s:{pid}">{bi("Plan a day out from here", "Cynllunio diwrnod allan o’r fan hon")} →</a>' if pid not in VP.NOT_A_STOP and pid not in VS.STATUS else ""))
     rows += f'<div><dt>{bi("Getting there", "Cyrraedd")}</dt><dd>{where}</dd></div>'
     note = f'<p class="visit-note">{bi(*v["note"])}</p>' if v.get("note") else ""
     pic = card_pic(f"place-{pid}.html")  # the place's own photo behind the box (src/panels.py)
@@ -5108,13 +5120,11 @@ def family_trees_page():
                 main, era="kings", ld=ld, og_type="website", active="kings.html", track="kings:trees", extra=FT_JS)
 
 # ---------- Welsh word of the day and beginner's phrases (src/cymraeg.py, src/welsh.js) ----------
-WELSH_JS_VER = 5  # raise whenever src/welsh.js changes, so browsers fetch the new copy
 AUDIO_DIR = os.path.join(SRC, "static", "audio")
 AUDIO_FILES = sorted(f[:-4] for f in os.listdir(AUDIO_DIR) if f.endswith(".mp3")) if os.path.isdir(AUDIO_DIR) else []
 LL_CREDITS = json.loads(read("audio_credits.json")) if os.path.exists(os.path.join(SRC, "audio_credits.json")) else {}
 HEAR_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>'
             '<path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>')
-WELSH_SCRIPT = f'<script src="welsh.js?v={WELSH_JS_VER}" defer></script>\n'
 
 
 # ---------- the place-name decoder (src/placenames.py, src/placenames.js), on the home page and towns.html ----------
@@ -5151,6 +5161,14 @@ def welsh_js():
     random.Random(1176).shuffle(order)  # seeded, so the order only changes when words are added
     data = dict(W=[list(w) for w in CYM.WORDS], ORDER=order, DAYS=fixed, AUDIO=AUDIO_FILES)
     return "var CYW = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n" + JSMIN.minify(read("welsh.js"))
+
+
+# welsh.js?v= is a fingerprint of the script the build makes, so it changes whenever src/welsh.js, the words or the recordings do
+# (second 30 Nov 2026 review: the file changed but kept v=5, and the offline helper kept serving the old copy).
+import jsmin as JSMIN  # noqa: E402
+import hashlib as _hl  # noqa: E402
+WELSH_JS_VER = _hl.md5(welsh_js().encode("utf-8")).hexdigest()[:10]
+WELSH_SCRIPT = f'<script src="welsh.js?v={WELSH_JS_VER}" defer></script>\n'
 
 
 def hear_btn(text, guide):
@@ -6244,6 +6262,48 @@ def _role_bio(role, bio):
     return role + ". " + bio
 
 
+# The pages people come to the site for, with a line for search and Browse Everything. Every page in the Menu (NAV_GROUPS)
+# is in search and so in Browse Everything (src/browse.py reads the search index): the shared list of pages to be found
+# is the Menu itself, and a new hub added to the Menu is found in both without another list to keep (second review of
+# 30 Nov 2026, items 3 and 4: Museums, Royal Palaces, the Forum and the Shop were missing). A line here gives a page its
+# description; a Menu page with no line here gets its Menu name. Pages left out on purpose are in SEARCH_SKIP.
+HUB_LINES = {
+    "museums.html": ("The Museums of Wales", "Amgueddfeydd Cymru", "Museums", "Amgueddfeydd",
+                     "Every museum of Wales on the site, from National Museum Cardiff and St Fagans to Big Pit and the National Slate Museum.",
+                     "Pob amgueddfa yng Nghymru ar y wefan, o Amgueddfa Genedlaethol Caerdydd a Sain Ffagan i’r Pwll Mawr ac Amgueddfa Lechi Cymru."),
+    "royal-palaces.html": ("The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru", "Palaces", "Llysoedd",
+                           "The courts of the kings and princes of Wales, from Aberffraw and Dinefwr to Garth Celyn and Sycharth.",
+                           "Llysoedd brenhinoedd a thywysogion Cymru, o Aberffraw a Dinefwr i Sycharth a Garth Celyn."),
+    "forum.html": ("The Forum", "Y Fforwm", "Forum", "Fforwm",
+                   "Ask a question about the history of Wales, share what you know, and talk with other readers.",
+                   "Gofynnwch gwestiwn am hanes Cymru, rhannwch yr hyn a wyddoch, a sgwrsiwch â darllenwyr eraill."),
+    "shop.html": ("Shop and Support the Site", "Siop a Chefnogi’r Wefan", "Shop", "Siop",
+                  "Prints, ebooks and how to support History of Wales on Ko-fi and Patreon.",
+                  "Printiau, e-lyfrau a sut i gefnogi Hanes Cymru ar Ko-fi a Patreon."),
+    "churches.html": ("Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi", "Churches", "Eglwysi",
+                      "The cathedrals, abbeys and churches of Wales, with the story of each.",
+                      "Eglwysi cadeiriol, abatai ac eglwysi Cymru, gyda hanes pob un."),
+    "dams-and-reservoirs.html": ("Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr", "Reservoirs", "Cronfeydd dŵr",
+                                 "The dams and reservoirs of Wales, and the valleys drowned to fill them.",
+                                 "Argaeau a chronfeydd dŵr Cymru, a’r cymoedd a foddwyd i’w llenwi."),
+}
+SEARCH_SKIP = {"index.html", "browse.html"}   # the home page and Browse Everything itself
+
+
+def menu_search_items(items):
+    have = {x["u"] for x in items}
+    out = []
+    for _h, _hc, links in NAV_GROUPS:
+        for link in links:
+            u, en, cy = link[0], link[1], link[2]
+            if "#" in u or not u.endswith(".html") or u in have or u in SEARCH_SKIP:
+                continue
+            have.add(u)
+            t, c, yen, ycy, ben, bcy = HUB_LINES.get(u, (en, cy, "Page", "Tudalen", en, cy))
+            out.append(dict(k="page", t=t, c=c, u=u, y=[yen, ycy], b=[ben, bcy], e="modern"))
+    return out
+
+
 def search_index():
     def yl(ev):
         return [year_label(ev), year_label(ev, True)]
@@ -6331,6 +6391,7 @@ def search_index():
     # Clearer results (third outside review, 20 Nov 2026): a result that is one part of a bigger page ("Saint Dyfrig" on
     # Saints of Gwent, a castle on the castles map) names that page in its top line instead of a bare "Page" or "Place",
     # so two results with the same title can be told apart. search.js shows w in place of the kind.
+    items += menu_search_items(items)   # every page in the Menu is in search and Browse Everything too (second 30 Nov 2026 review)
     whole = {x["u"]: (x["t"], x["c"]) for x in items if "#" not in x["u"]}
     whole["castles.html"] = ("On the castles map", "Ar fap y cestyll")
     for x in items:
@@ -7332,6 +7393,7 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
+    SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
     print(f"Built {len(pages)} pages -> {out}")
     _court_stills_check()  # after the build, so _site is there to retake the pictures from

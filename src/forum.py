@@ -1,7 +1,7 @@
 """The forum page forum.html (/en/forum, /cy/forum) and the YesCymru News headlines.
 
 The forum runs on the free Cloudflare Worker that keeps the quiz leaderboard (worker/src/forum.js). Its address comes
-from FORUM_URL (or, failing that, the leaderboard's LEADERBOARD_URL); without one the page says the forum opens soon.
+from FORUM_URL (or, failing that, the leaderboard's LEADERBOARD_URL); without one the page says the forum cannot be reached.
 Every message waits until Ifan has read it on the moderation page (SKILLS.md, "The forum").
 
 YesCymru News: headlines only, each linking to the story on yes.cymru, nothing of the stories copied. They come from
@@ -153,7 +153,9 @@ def page():
             + "".join(f'<button type="button" class="fm-cat" data-cat="{k}" aria-pressed="false"><b>{bi(en, cy)}</b><span class="d">{bi(d, dcy)}</span></button>'
                       for (k, en, cy, d), dcy in zip(CATS, CATS_CY)))
     data = json.dumps({k: [en, cy] for k, en, cy, _ in CATS}, ensure_ascii=False)
-    closed = (f'<p class="fm-empty">{bi("The forum opens soon. Until then, you can write to me from any page with “Report a mistake”.", "Bydd y fforwm yn agor cyn bo hir. Tan hynny, gallwch ysgrifennu ataf o unrhyw dudalen gyda “Rhoi gwybod am gamgymeriad”.")}</p>')
+    # what shows before the script has drawn the forum: a plain loading line, never a launch promise (second 30 Nov 2026 review, item 12)
+    closed = (f'<p class="fm-empty" role="status">{bi("Loading the forum…", "Wrthi’n llwytho’r fforwm…")}</p>' if a else
+              f'<p class="fm-empty">{bi("The forum cannot be reached just now. You can write to me from any page with “Report a mistake”.", "Nid oes modd cyrraedd y fforwm ar hyn o bryd. Gallwch ysgrifennu ataf o unrhyw dudalen gyda “Rhoi gwybod am gamgymeriad”.")}</p>')
     app = (f'<div id="fm-root" data-api="{e(a)}" data-cats="{e(data)}">'
            f'<div class="fm-cats" role="group" aria-label="Topics‖Pynciau">{cats}</div>'
            f'<div id="fm-view">{closed}</div></div>'
