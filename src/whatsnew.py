@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Catholic Cathedrals of Wales: Cardiff, Wrexham and Swansea", "Eglwysi Cadeiriol Catholig Cymru: Caerdydd, Wrecsam ac Abertawe",
+     "Three new ten-minute pages in English and Cymraeg: St David’s Metropolitan Cathedral in Cardiff, named for the patron saint of Wales and rebuilt after the bombs of 1941; Our Lady of Sorrows in Wrexham, with the shrine of St Richard Gwyn; and St Joseph’s on Greenhill in Swansea, built by the Benedictines.",
+     "Tair tudalen ddeng munud newydd yn Saesneg a Chymraeg: Eglwys Gadeiriol Fetropolitan Dewi Sant yng Nghaerdydd, a enwyd ar ôl nawddsant Cymru ac a ailgodwyd wedi bomiau 1941; Mair Ofidus yn Wrecsam, gyda chysegrfa Sant Richard Gwyn; a Sant Joseff ar Greenhill yn Abertawe, a godwyd gan y Benedictiaid.",
+     "place-cardiff-rc-cathedral.html"),
     ("2026-11-30", "Twelve more castles, each a ten-minute read", "Deuddeg castell arall, pob un yn ddeng munud o ddarllen",
      "Full pages in English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Laugharne, Carew, Llansteffan, Manorbier, Castell Aberlleiniog, Cilgerran, Deganwy, Grosmont, Carmarthen, Coity, Kenfig and Llandovery.",
      "Tudalennau llawn yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Talacharn, Caeriw, Llansteffan, Maenorbŷr, Castell Aberlleiniog, Cilgerran, Degannwy, y Grysmwnt, Caerfyrddin, Coety, Cynffig a Llanymddyfri.",

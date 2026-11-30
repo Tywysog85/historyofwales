@@ -14,7 +14,9 @@ def setup(glob):
 # (heading EN, heading CY, [page, ...]); a "place-<id>" page takes its name, age and line from src/data.py
 GROUPS = [
     ("Cathedrals", "Eglwysi Cadeiriol", ["place-stdavids.html", "place-llandaf.html", "place-llanelwy.html", "place-bangor.html",
-                                         "place-brecon-cathedral.html", "place-newport-cathedral.html"]),
+                                         "place-brecon-cathedral.html", "place-newport-cathedral.html",
+                                         "place-cardiff-rc-cathedral.html", "place-wrexham-rc-cathedral.html",
+                                         "place-swansea-rc-cathedral.html"]),
     ("Abbeys", "Abatai", ["place-strataflorida.html", "place-tintern.html", "place-vallecrucis.html", "place-neathabbey.html",
                           "place-margam.html", "place-basingwerk.html", "place-cymer.html", "place-cwmhir.html", "place-talley.html",
                           "place-st-dogmaels-abbey.html", "place-enlli.html"]),
