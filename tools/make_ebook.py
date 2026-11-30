@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"
 OUT = Path(os.environ.get("OUT", "/mnt/project-files/ebooks/the-twelve-ages-of-wales.pdf"))
 WORK = Path(os.environ.get("WORK", "/tmp/ebook-work"))
-COVER = Path(os.environ.get("COVER", "/mnt/project-files/kofi/ifan-view-3.png"))
+COVER = Path(os.environ.get("COVER", "/mnt/project-files/ebooks/cover-scene-new-flame.png"))
 
 # (age page, long reads that tell that age best: the age page's own "Read Next" picks)
 BOOK = [("ancient", ["sun-stones"]), ("britons", ["druids"]), ("roman", []), ("saints", ["arthur", "hen-ogledd"]),
@@ -282,7 +282,7 @@ figure { margin: 1em 0; break-inside: avoid; text-align: center; }
 figure img { max-width: 100%; max-height: 3.4in; object-fit: contain; }
 figcaption { font-size: 8.6pt; color: #555; font-style: italic; margin-top: 4pt; text-align: center; }
 .cover { page: cover; width: 6in; height: 9in; position: relative; background: #0d1a33; overflow: hidden; }
-.cover img { width: 100%; height: 6.4in; object-fit: cover; object-position: 50% 40%; display: block; }
+.cover img { width: 100%; height: 6.4in; object-fit: cover; object-position: 80% 50%; display: block; }
 .cover .t { position: absolute; left: 0; right: 0; top: 6.25in; text-align: center; color: #fff; }
 .cover .t .k { font: 10pt 'EB Garamond', serif; letter-spacing: 0.3em; text-transform: uppercase; color: #e9c46a; }
 .cover .t h1 { color: #fff; font-size: 31pt; margin: 6pt 0 4pt; line-height: 1.05; }
