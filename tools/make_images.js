@@ -1,4 +1,5 @@
-// Renders the share image and app icons. Run: node tools/make_images.js (needs Playwright)
+// OLD (before 30 Nov 2026): rendered the first share image and the mountain-and-moon app icons. Do NOT run it now: it
+// would overwrite the new logo icons and og.png. The logo and its icons are made as tools/logo/README.md says.
 const { chromium } = require('playwright');
 const path = require('path');
 const out = path.join(__dirname, '..', 'src', 'static');

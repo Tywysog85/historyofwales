@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Logo from the 3D scene (30 Nov 2026)
+Pieces of the home-page 3D are captured on their own with Playwright (swiftshader WebGL): wrap `HCL3.frame`/`HCD3.frame` to set summit, castle (`ground`) and dragon place/size/time, hide every other element, screenshot each canvas with `omitBackground`. The castle alone = difference of shots with `castle` true and false. `?sky=day&fire=1` gives the blue sky and steady fire.
+Flat shapes: trace a mask with `potracer` (pip; pass the inverted bitmap). Icons and `og.png`: `tools/logo/README.md`; scripts in project files `logo-options/work/`. `tools/make_images.js` is old: don't run it.
+
+
 ### A new English beside a Welsh-only Library book (30 Nov 2026)
 - Fill each part's `english` list in `src/library_texts/<book>.json`, one English paragraph per Welsh paragraph, `## ` headings and verse line breaks matching (check counts with python); helpers write `@@`-separated text files that a script merges.
 - On the book in `src/library.py`: drop `welshOnly`, add `newEn=True` and `labEn=("A new English translation", "Cyfieithiad Saesneg newydd")`, an `("English", ...)` row in `ed`, and say so in `sumEn/Cy` and the last intro paragraph. `newEn` gives the right copyright line under the text.
