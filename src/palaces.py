@@ -63,9 +63,9 @@ CITES["rp-her-penygaer"] = src(
 
 # (heading EN, heading CY, [page, ...]); a "place-<id>" page takes its name, age and line from src/data.py
 GROUPS = [
-    ("Before the Romans: Stone Forts and Tombs", "Cyn y Rhufeiniaid: Caerau a Beddau o Garreg",
-     ["place-trerceiri.html", "place-caerseion.html", "place-caerytwr.html", "place-caerdrewyn.html", "place-castellhenllys.html", "place-llanmelin.html",
-      "place-pentreifan.html", "place-tinkinswood.html", "place-brynceliddu.html"]),
+    # Only royal seats get a card (Ifan, 30 Nov 2026): no tombs or plain hillforts; those stay in the story below.
+    ("Before the Romans: Seats of the Chiefs", "Cyn y Rhufeiniaid: Seddau’r Penaethiaid",
+     ["place-castellhenllys.html", "place-llanmelin.html"]),
     ("Gwent and Morgannwg", "Gwent a Morgannwg",
      ["place-caerleon.html", "place-caerwent.html", "place-portskewett.html", "place-mathern.html", "place-caerwrgan.html",
       "place-dindryfan.html", "place-mynydd-y-gaer.html", "place-dinaspowys-fort.html", "place-cardiff-castle.html"]),
