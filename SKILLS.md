@@ -133,6 +133,7 @@ Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `
 
 ### Reading look: what Ifan liked (30 Nov 2026)
 - An ivory page for the words (with a dark/ivory switch) was tried and taken off the same day: Ifan wants the site's own dark page. Show any change to the look as before/after phone pictures first, and publish only on his yes.
+- Ifan said yes to a gentler dark page (end of `src/reading.css`): text #d8d4c9, paragraphs 1.5rem apart, lines at most 40rem, first capital 3.2em, thinner gold quote line.
 - Contents boxes read "In this chapter" / "Yn y bennod hon" (`story_toc`, `src/contents.py`). Phone buttons 48 px with 1rem words (`src/reading.css`).
 
 ### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
