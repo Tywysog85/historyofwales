@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Four more dams of Wales, and the Dolgarrog disaster", "Pedwar argae arall yng Nghymru, a thrychineb Dolgarrog",
+     "Four new ten-minute pages in English and Cymraeg: Llyn Eigiau and the Dolgarrog dam disaster of 1925, which gave Britain its first dam-safety law; Claerwen, the last of the Elan dams, faced by Italian masons; Llyn Clywedog, the tallest concrete dam in Britain; and Llyn Brenig, with its Bronze Age cairns dug before the flood.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn Eigiau a thrychineb argae Dolgarrog yn 1925, a roddodd i Brydain ei chyfraith gyntaf ar ddiogelwch argaeau; Claerwen, yr olaf o argaeau Elan, a wynebwyd gan seiri maen o’r Eidal; Llyn Clywedog, yr argae concrit talaf ym Mhrydain; a Llyn Brenig, gyda’i garneddau o Oes yr Efydd a gloddiwyd cyn y llif.",
+     "place-eigiau.html"),
     ("2026-11-30", "Twelve more castles, each a ten-minute read", "Deuddeg castell arall, pob un yn ddeng munud o ddarllen",
      "Full pages in English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Laugharne, Carew, Llansteffan, Manorbier, Castell Aberlleiniog, Cilgerran, Deganwy, Grosmont, Carmarthen, Coity, Kenfig and Llandovery.",
      "Tudalennau llawn yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Talacharn, Caeriw, Llansteffan, Maenorbŷr, Castell Aberlleiniog, Cilgerran, Degannwy, y Grysmwnt, Caerfyrddin, Coety, Cynffig a Llanymddyfri.",
