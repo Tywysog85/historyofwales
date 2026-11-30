@@ -942,7 +942,6 @@ towns/caernarfon
 towns/carmarthen
 towns/conwy
 towns/llandudno
-towns/swansea
 towns/wrexham
 visit/brecon
 visit/cardiff
