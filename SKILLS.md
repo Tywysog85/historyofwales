@@ -107,6 +107,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Old Welsh genealogies and Roman histories from the cloud (30 Nov 2026, Andragathius and the Two Arthurs)
+Phillimore's editions read free as archive.org `_djvu.txt`: Harleian 3859 genealogies `ycymmrodor09cymmuoft`, Jesus College 20 `ycymmrodor08cymmuoft` (OCR splits columns: grep a name, then read the lines around it). Bartrum's Welsh Classical Dictionary `_djvu.txt` gives each name's sources (HG, JC numbers). Rees's Cambro-British Saints `livesofthecambro00reesuoft`. Zosimus at tertullian.org, Socrates/Sozomen at newadvent.org, Orosius Latin at thelatinlibrary.com. Giles's Historia Brittonum numbers Arthur's battles §50 (fordham `nennius-full.asp`), not 56.
 ### A group of saint pages that share sources (30 Nov 2026)
 - Put the shared `CITES`, `_c()`/`_p()` helpers and the reading list `REFS` in the first file (`src/saintpages_04la.py`); the others `from saintpages_04la import _p, REFS`. Each file still needs `PEOPLE`, `PICS`, `REGION`, `LL`, `LONG`.
 - Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.

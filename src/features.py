@@ -694,6 +694,13 @@ STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STO
 STORIES = STORIES + [_LLW.STORY]  # The Drowning of Llanwddyn (Ifan, 28 Nov 2026)
 import cadgoddeu as _CGD  # Cad Goddeu, the Battle of the Trees (src/cadgoddeu.py, 30 Nov 2026)
 STORIES = STORIES + [_CGD.STORY]
+import andragathius as _ANDR  # Andragathius, Arthur I (src/andragathius.py, 30 Nov 2026)
+import two_arthurs as _TWOA  # The Two King Arthurs (src/two_arthurs.py, 30 Nov 2026)
+STORIES = STORIES + [_ANDR.STORY, _TWOA.STORY]
+for _s in STORIES:  # the two Arthurs from Macsen, Arthur, and Wilson and Blackett
+    if _s["id"] in ("macsen", "arthur", "wilson-blackett", "brittany"):
+        _s["links"] = [("story-two-king-arthurs.html", "The Two King Arthurs: Arthur I and Arthur II", "Y Ddau Frenin Arthur: Arthur I ac Arthur II"),
+                       ("story-andragathius.html", "Andragathius: Arthur I, the general of Macsen Wledig", "Andragathius: Arthur I, cadfridog Macsen Wledig")] + _s.get("links", [])
 import firsthome as _FHM  # The first home of the faith: south-east Wales (src/firsthome.py, 30 Nov 2026)
 STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
