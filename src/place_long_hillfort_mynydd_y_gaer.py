@@ -237,6 +237,7 @@ LONG["mynydd-y-gaer"] = dict(
         "-> story-wales-against-rome.html | Wales against Rome: thirty years of war",
         "-> story-hillforts.html | The hill forts of Wales",
         "-> story-wilson-blackett.html | Alan Wilson and Baram Blackett, and St Peter’s on Mynydd y Gaer",
+        "-> place-llanbedr-mynydd.html | St Peter’s, Llanbedr-ar-fynydd: the evidence for one of the first churches in Britain",
     ],
     cy=[
         "Mae Mynydd y Gaer yn gefnen hir, uchel o dir comin ym mryniau Morgannwg, rhyw bum milltir i’r gogledd-ddwyrain o "
@@ -379,5 +380,6 @@ LONG["mynydd-y-gaer"] = dict(
         "-> story-wales-against-rome.html | Cymru yn erbyn Rhufain: deng mlynedd ar hugain o ryfel",
         "-> story-hillforts.html | Bryngaerau Cymru",
         "-> story-wilson-blackett.html | Alan Wilson a Baram Blackett, ac eglwys Sant Pedr ar Fynydd y Gaer",
+        "-> place-llanbedr-mynydd.html | Eglwys Sant Pedr, Llanbedr-ar-fynydd: y dystiolaeth dros un o eglwysi cyntaf Prydain",
     ],
 )

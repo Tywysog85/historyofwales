@@ -110,6 +110,14 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ### A new event long read on its own file (30 Nov 2026)
 For a new event (e.g. Edward II's capture, 1326): add its tuple to `EVENTS_MORE` in `src/more.py` (title = page key, slug `event-<title>.html`, "MM-DD" puts it on On This Day), write `src/event_long_<name>.py` (LONG + CITES, `fig()` pictures, `-> page | label` links) and add it to `FILES` in `src/event_long.py`. Old chronicles with full notes are on archive.org as `_djvu.txt` (Baker ed. Thompson 1889, `chronicongalfrid00bakeuoft`; Murimuth, `admurimuthconti00robegoog`); Thompson's notes quote the Annales Paulini, Knighton and the Brut. Read a plaque's words from its Commons photo (Special:FilePath download works from the cloud).
 
+### A group of saint pages that share sources (30 Nov 2026)
+- Put the shared `CITES`, `_c()`/`_p()` helpers and the reading list `REFS` in the first file (`src/saintpages_04la.py`); the others `from saintpages_04la import _p, REFS`. Each file still needs `PEOPLE`, `PICS`, `REGION`, `LL`, `LONG`.
+- Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.
+- A Welsh translation by a helper is checked item by item: same count, same `##`/`||`/`>`/`!!`/`->` prefixes, same `[[cite:]]` markers.
+- Cloud can't reach Coflein or the Commons API; read them in the PC's built-in browser (`get_page_text`, or `fetch()` to the Commons API in `javascript_tool`).
+### Reading old Archaeologia Cambrensis digs from the cloud (30 Nov 2026)
+Welsh Journals (journals.library.wales) blocks the cloud and its page text will not load by script, but its **search results** show the OCR text of each matching page. In the built-in browser on Ifan's PC, search the report's title plus a few words you need (e.g. `"Dinas Emrys" Chi-Rho amphora`, year range set), and read the snippets with `get_page_text`. Cite the report (author, volume, year) with the search link. Used for Savory's Dinas Emrys (1960) and the Tre'r Ceiri digs of 1903 and 1906.
+
 ### Site search: misspellings and famous names (30 Nov 2026)
 - `src/static/search.js`: `ALIAS` puts old or wrong spellings right ("cultch" → Culhwch, "eisteddford"); a word with no hits takes the nearest site word (2 letters off from 6 letters up).
 - `PIN` sends a well-known name that isn't in a page's title to that page first ("Llewelyn the Last", "ein Llyw Olaf" → Llywelyn ap Gruffudd); keys are the plain words after `ALIAS`, without "the"/"of".
