@@ -285,6 +285,7 @@ PAGE = {
     "whatsnew.html": "g:place-senedd",
     "about.html": "g:place-library",
     "accessibility.html": "g:place-library",
+    "shop.html": "g:place-harlech",
     "teachers.html": "g:buil-old-college",
     "reference.html": "g:place-library",
     "a-z.html": "g:trea-black-book",

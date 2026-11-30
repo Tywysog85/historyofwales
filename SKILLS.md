@@ -112,6 +112,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Turbulence is `wob()` (three sines at unrelated speeds); keep every puff inside ±31 units or it is cut off at the canvas edge. The firelight on the dragon flickers via `fireGlow()` passed as `fire` to `HCD3.frame`.
 - Try changes fast without the 3D: draw `flames()` on a plain page with Playwright (no WebGL), then check the real page with `?sky=night&fire=1` under swiftshader. Cost ~0.25 ms a frame, only while it breathes.
 
+### Ko-fi, Patreon and the Shop page (30 Nov 2026)
+- Links and wording live in `src/support.py` (KOFI, PATREON): end card on every long read, line under the long-read byline, footer box, Shop page `shop.html` (/en/shop, /cy/siop, items "coming soon").
+- A top-level page can have its own Welsh address via `CY_TOP` in `src/routes.py`.
+- `short_reads.py` stops counting words at the support card, so it never props up a short page.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
