@@ -276,7 +276,7 @@ add("Q18019468", "crown", "Henry III", "Harri III", "1241",
 add("Q14906524", "crown", "Henry I and the English kings", "Harri I a brenhinoedd Lloegr", "c. 1106",
     "Llywelyn ab Iorwerth took Carmarthen in 1215, and Owain Glyndŵr in 1403.",
     "Cipiodd Llywelyn ab Iorwerth Gaerfyrddin yn 1215, ac Owain Glyndŵr yn 1403.",
-    ["person-llywelyn-fawr.html", "person-owain-glyndwr.html"])
+    ["place-carmarthen-castle.html", "person-llywelyn-fawr.html", "person-owain-glyndwr.html"])
 add("Q1985853", "crown", "Rebuilt for the Lord Edward, later Edward I", "Fe’i hailgodwyd i’r Arglwydd Edward, Edward I yn ddiweddarach", "1260s",
     "One of the Three Castles of Gwent, strengthened in the 1260s against Llywelyn ap Gruffudd. Its moat is still full of water.",
     "Un o Dri Chastell Gwent, a gryfhawyd yn y 1260au yn erbyn Llywelyn ap Gruffudd. Mae ei ffos yn llawn dŵr o hyd.")
@@ -333,16 +333,18 @@ add("Q1936320", "norman", "Norman lords, inside an Iron Age fort", "Arglwyddi No
 add("Q1493071", "norman", "Richard fitz Pons", "Richard fitz Pons", "c. 1116",
     "Below the castle stands a statue of Llywelyn ap Gruffudd Fychan, put to death here in 1401 because he would not betray Owain Glyndŵr.",
     "O dan y castell saif cerflun o Llywelyn ap Gruffudd Fychan, a ddienyddiwyd yma yn 1401 am na fynnai fradychu Owain Glyndŵr.",
-    ["person-owain-glyndwr.html"])
+    ["place-llanymddyfri.html", "person-owain-glyndwr.html"])
 add("Q1107288", "norman", "Payn de Turberville", "Payn de Turberville", "early 12th century",
     "Owain Glyndŵr’s men laid siege to it in 1404 and 1405.",
-    "Bu gwŷr Owain Glyndŵr yn gwarchae arno yn 1404 a 1405.")
+    "Bu gwŷr Owain Glyndŵr yn gwarchae arno yn 1404 a 1405.",
+    ["place-coity-castle.html"])
 add("Q1789059", "norman", "William de Londres", "William de Londres", "c. 1106",
     "Reached by stepping stones over the Ewenni river.",
     "Cyrhaeddir ef ar gerrig sarn dros afon Ewenni.")
 add("Q2614463", "norman", "Robert, Earl of Gloucester", "Robert, Iarll Caerloyw", "c. 1140",
     "The castle and its town were slowly buried by the sand dunes.",
-    "Claddwyd y castell a’i dref yn araf gan y twyni tywod.")
+    "Claddwyd y castell a’i dref yn araf gan y twyni tywod.",
+    ["place-kenfig-castle.html"])
 add("Q7653666", "norman", "Henry de Beaumont; the new castle by Bishop Henry de Gower", "Henry de Beaumont; y castell newydd gan yr Esgob Henry de Gower", "1107; 14th century",
     "Its arcaded parapet is the mark of Bishop Gower, who built the same at St Davids.",
     "Mae ei barapet bwaog yn nod yr Esgob Gower, a gododd yr un peth yn Nhyddewi.",

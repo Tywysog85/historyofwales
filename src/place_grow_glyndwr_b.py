@@ -47,25 +47,6 @@ GROW["sycharth"] = dict(en=[
     "Bu’r bardd Huw Morys, a elwid yn Eos Ceiriog, yn byw ym Mhontymeibion yn y plwyf o tua 1647 hyd ei farw yn 1709. Bu’n warden yr eglwys, ac mae’n gorwedd ar ei hochr ddeheuol, dan ffenestr sy’n dwyn ei englynion cyffes.[[cite:g72-dwb-huwmorys]]",
 ])
 
-GROW["llanymddyfri"] = dict(en=[
-    "## Amid the waters",
-    "Llandovery is the English form of Llanymddyfri, the church among the waters, for the town stands where the Gwydderig and the Brân meet the Tywi. Above it, at Llanfair-ar-y-bryn, the Romans built the fort thought to be Alabum in the 70s AD, and the walls of St Mary’s church there still hold pieces of Roman tile.[[cite:g09-morgan-handbook,g03-coflein-llanfair-alabum]]",
-    "## The drovers’ town",
-    "Llanymddyfri was a town of the drovers. In 1799 David Jones founded the Bank of the Black Ox here to serve them, and its first office was the rear wing of the King’s Head inn on the Market Square, where it stayed until 1848.[[cite:g03-cadw-kingshead]]",
-    "## Churches of the town",
-    "The town’s parish is Llandingad, the church of St Dingat, and St Mary’s at Llanfair-ar-y-bryn stands within a Roman fort thought to be Alabum, with Roman tile in its walls. On the High Street stands the Memorial Chapel, built in 1886–88 in memory of the great hymn writer William Williams Pantycelyn, who lies in the churchyard at Llanfair.[[cite:g27-dwb-prichard,g03-coflein-llanfair-alabum,g03-cadw-pantycelyn-chapel]]",
-    "## The town today",
-    "The town is proud too of Rhys Prichard, the Old Vicar, born here in all likelihood and vicar of Llandovery from 1602. His verses, Canwyll y Cymry, the Welshmen’s Candle, became one of the best-loved books in Wales, and an edition of them was printed in Llandovery itself in 1770.[[cite:g27-dwb-prichard,g27-gtj-candle]]",
-], cy=[
-    "## Ymhlith y dyfroedd",
-    "Llandovery yw ffurf Saesneg Llanymddyfri, yr eglwys rhwng y dyfroedd, oherwydd saif y dref lle mae’r Gwydderig a’r Brân yn cwrdd â’r Tywi. Uwch ei phen, yn Llanfair-ar-y-bryn, cododd y Rhufeiniaid y gaer y credir mai Alabum oedd hi yn y 70au OC, ac mae muriau eglwys y Santes Fair yno’n dal i gadw darnau o deils Rhufeinig.[[cite:g09-morgan-handbook,g03-coflein-llanfair-alabum]]",
-    "## Tref y porthmyn",
-    "Tref y porthmyn oedd Llanymddyfri. Yn 1799 sefydlodd David Jones Fanc yr Ych Du yma i’w gwasanaethu, a’i swyddfa gyntaf oedd adain gefn tafarn y King’s Head ar Sgwâr y Farchnad, lle bu hyd 1848.[[cite:g03-cadw-kingshead]]",
-    "## Eglwysi’r dref",
-    "Llandingad, eglwys Dingad, yw plwyf y dref, ac mae’r Santes Fair yn Llanfair-ar-y-bryn yn sefyll o fewn caer Rufeinig y credir mai Alabum ydoedd, â theils Rhufeinig yn ei muriau. Ar y Stryd Fawr saif y Capel Coffa, a godwyd yn 1886–88 er cof am yr emynydd mawr William Williams Pantycelyn, sy’n gorwedd ym mynwent Llanfair.[[cite:g27-dwb-prichard,g03-coflein-llanfair-alabum,g03-cadw-pantycelyn-chapel]]",
-    "## Y dref heddiw",
-    "Mae’r dref yn falch hefyd o Rhys Prichard, yr Hen Ficer, a aned yma yn ôl pob tebyg ac a fu’n ficer Llanymddyfri o 1602. Daeth ei benillion, Canwyll y Cymry, yn un o lyfrau mwyaf annwyl Cymru, ac argraffwyd argraffiad ohonynt yn Llanymddyfri ei hun yn 1770.[[cite:g27-dwb-prichard,g27-gtj-candle]]",
-])
 
 GROW["pilleth"] = dict(en=[
     "## St Alban’s Day",
