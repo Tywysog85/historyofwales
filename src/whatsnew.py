@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Llanmelin, Stronghold of the Silures", "Llanmelin, Cadarnle’r Silwriaid",
+     "Llanmelin is now a ten-minute read: the plan of the camp and its Outpost, Nash-Williams’s digs of 1930 to 1932, the pottery and bronzes of the Silures, the annexe and its dead, and Llan y Gelli, the church of the grove that gave the hill its name.",
+     "Mae Llanmelin bellach yn ddarlleniad deg munud: cynllun y gaer a’i Gwylfa, cloddio Nash-Williams o 1930 hyd 1932, crochenwaith ac efydd y Silwriaid, yr atodiad a’i feirw, a Llan y Gelli, eglwys y gelli a roddodd ei henw i’r bryn.",
+     "place-llanmelin.html"),
     ("2026-11-30", "Zephaniah Williams and Dafydd Gam: two new lives", "Zephaniah Williams a Dafydd Gam: dau fywyd newydd",
      "Two new ten-minute pages in English and Cymraeg. Zephaniah Williams, the master collier of Blaina who led the men of the northern valleys to Newport in 1839 and, sent to Tasmania for life, found coal there and built homes for Welsh colliers. And Dafydd Gam of Brecon, the squire who served the house of Lancaster all his life, joked before Agincourt that there were enough French to be slain, taken and chased away, and fell there a knight, forefather of the Herberts.",
      "Dwy dudalen ddeg munud newydd yn Saesneg a Chymraeg. Zephaniah Williams, meistr glo Blaenau a arweiniodd wŷr y cymoedd gogleddol i Gasnewydd yn 1839 ac a gafodd, wedi’i alltudio am oes i Tasmania, lo yno a chodi cartrefi i lowyr o Gymru. A Dafydd Gam o Aberhonddu, yr yswain a wasanaethodd dŷ Lancaster ar hyd ei oes, a gellweiriodd cyn Agincourt fod yno ddigon o Ffrancod i’w lladd, eu dal a’u hela ymaith, ac a syrthiodd yno’n farchog, hynafiad yr Herbertiaid.",
