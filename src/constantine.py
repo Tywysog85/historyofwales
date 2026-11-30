@@ -250,11 +250,22 @@ SEE = {
     "henry-richard": ["lord-davies-llandinam", "gwilym-davies"],
     "david-davies-llandinam": ["lord-davies-llandinam"],
     "gwendoline-margaret-davies": ["lord-davies-llandinam", "gwilym-davies"],
-    "zephaniah-williams": ["john-frost", "henry-richard"],   # src/eightpeople.py (30 Nov 2026)
-    "john-frost": ["zephaniah-williams"],
+    "zephaniah-williams": ["john-frost", "william-jones-chartist"],   # src/eightpeople.py (30 Nov 2026)
+    "john-frost": ["zephaniah-williams", "william-jones-chartist"],
     "dafydd-gam": ["henry-v", "william-ap-thomas", "william-herbert", "owain-glyndwr", "lewys-glyn-cothi"],
     "william-ap-thomas": ["dafydd-gam", "william-herbert"],
     "henry-v": ["dafydd-gam"],
+    "william-jones-chartist": ["john-frost", "zephaniah-williams"],   # src/eight_a.py, _b, _c (30 Nov 2026)
+    "arthur-prince-of-wales": ["harri-tudur", "john-wynn-gwydir"],
+    "harri-tudur": ["arthur-prince-of-wales"],
+    "gwladus-ddu": ["llywelyn-fawr", "gruffudd-ap-llywelyn-fawr"],
+    "llywelyn-fawr": ["gwladus-ddu"],
+    "john-wynn-gwydir": ["william-morgan", "arthur-prince-of-wales"],
+    "gareth-jones": ["paul-robeson", "lloyd-george"],
+    "paul-robeson": ["gareth-jones", "aneurin-bevan"],
+    "thomas-picton": ["dafydd-gam"],
+    "custennin-fendigaid": ["arthur", "macsen-wledig"],
+    "arthur": ["custennin-fendigaid"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {

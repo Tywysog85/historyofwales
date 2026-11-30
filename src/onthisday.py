@@ -989,7 +989,7 @@ OTD += [
  ("04-02", 1502, "died", "Arthur, Prince of Wales", "Arthur, Tywysog Cymru",
   "Harri Tudur’s eldest son dies at Ludlow, aged 15. His father named him Arthur to show the Welsh roots of the Tudors.",
   "Bu farw mab hynaf Harri Tudur yn Llwydlo, yn 15 oed. Enwodd ei dad ef yn Arthur i ddangos gwreiddiau Cymreig y Tuduriaid.",
-  "event-a-prince-called-arthur.html", "g39-artnews-arthur,g26-worcester-arthur,g26-bacon-h7"),
+  "person-arthur-prince-of-wales.html", "g39-artnews-arthur,g26-worcester-arthur,g26-bacon-h7"),
  ("04-19", 1791, "died", "Richard Price", "Richard Price",
   "The philosopher from Llangeinor dies. He spoke up for American liberty, and he has been called Wales’s most original thinker.",
   "Bu farw’r athronydd o Langeinor. Siaradodd dros ryddid America, ac fe’i galwyd yn feddyliwr mwyaf gwreiddiol Cymru.",

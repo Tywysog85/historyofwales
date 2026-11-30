@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Eight more lives, from Custennin Fendigaid to Gareth Jones", "Wyth bywyd arall, o Gustennin Fendigaid i Gareth Jones",
+     "Eight new ten-minute pages in English and Cymraeg: Custennin Fendigaid, the king of the Britons after Rome and grandfather of Arthur; Gwladus Ddu, daughter of Llywelyn the Great; Arthur, Prince of Wales, the Tudor heir named for Arthur; Sir John Wynn of Gwydir; Sir Thomas Picton, who fell at Waterloo; William Jones, the Pontypool Chartist; Paul Robeson and the Welsh miners; and Gareth Jones of Barry, who told the world of the famine in Ukraine.",
+     "Wyth tudalen ddeg munud newydd yn Saesneg a Chymraeg: Custennin Fendigaid, brenin y Brythoniaid wedi Rhufain a thaid Arthur; Gwladus Ddu, merch Llywelyn Fawr; Arthur, Tywysog Cymru, etifedd y Tuduriaid a enwyd ar ôl Arthur; Syr John Wynn o Wydir; Syr Thomas Picton, a syrthiodd yn Waterloo; William Jones, Siartydd Pont-y-pŵl; Paul Robeson a glowyr Cymru; a Gareth Jones o’r Barri, a ddywedodd wrth y byd am y newyn yn Wcráin.",
+     "person-gareth-jones.html"),
     ("2026-11-30", "Glyndŵr and Llywelyn: the towns and places, to ten minutes", "Glyndŵr a Llywelyn: y trefi a’r lleoedd, i ddeng munud",
      "Ten-minute reads or more, in English and Cymraeg, on the towns and places of the wars of Owain Glyndŵr and Llywelyn ap Gruffudd: Corwen, Sycharth and Iolo Goch’s poem to it, Machynlleth and its Parliament House, Pennal, Pilleth, Dolforwyn, Ewloe, Garth Celyn, Tretower and Llandovery; Ruthin, Dolgellau, Brecon, Knighton, Builth Wells, Criccieth, Dyserth, Llanrwst, Montgomery, Deganwy, Haverfordwest and Llansteffan; the Annales of Owain Glyndŵr and the castles trail.",
      "Deng munud o ddarllen neu ragor, yn Saesneg a Chymraeg, ar drefi a lleoedd rhyfeloedd Owain Glyndŵr a Llywelyn ap Gruffudd: Corwen, Sycharth a cherdd Iolo Goch iddi, Machynlleth a’i Senedd-dy, Pennal, Pilleth, Dolforwyn, Ewlo, Garth Celyn, Tretŵr a Llanymddyfri; Rhuthun, Dolgellau, Aberhonddu, Trefyclo, Llanfair-ym-Muallt, Cricieth, Diserth, Llanrwst, Trefaldwyn, Degannwy, Hwlffordd a Llansteffan; Annales Owain Glyndŵr a llwybr y cestyll.",
@@ -1895,6 +1899,7 @@ GROUPS = {
     "town-llandovery.html": ['towns/llandovery', 'towns/caerphilly', 'towns/abermule', 'people/john-price'],
     "town-llangammarch-wells.html": ['towns/llangammarch-wells', 'people/john-penry'],
     "person-lord-davies-llandinam.html": ['people/lord-davies-llandinam', 'people/gwilym-davies', 'people/thomas-jones-khasi', 'people/geraint-h-jenkins', 'people/william-morgan'],
+    "person-gareth-jones.html": ['people/custennin-fendigaid', 'people/gwladus-ddu', 'people/arthur-prince-of-wales', 'people/john-wynn-gwydir', 'people/thomas-picton', 'people/william-jones-chartist', 'people/paul-robeson', 'people/gareth-jones'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
     "place-manorbier-castle.html": ['places/laugharne-castle', 'places/carew-castle', 'places/llansteffan-castle', 'places/manorbier-castle', 'places/aberlleiniog-castle', 'places/cilgerran-castle', 'places/deganwy', 'places/grosmont-castle', 'places/carmarthen-castle', 'places/coity-castle', 'places/kenfig-castle', 'places/llanymddyfri'],
