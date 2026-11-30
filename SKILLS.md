@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Short search words and slow-phone timing (30 Nov 2026)
+- `src/static/search.js` `wb()`: a 1–3 letter word matches a description only as a whole word (3) or a short word starting with it (0.5); mid-word hits are dropped. Welsh "glo": 168 results to 112, coal pages first.
+- Slow-phone check: Playwright + CDP `Network.emulateNetworkConditions` (1.6 Mbps, 150 ms) and `Emulation.setCPUThrottlingRate` 4, gzip served; read first-contentful-paint. Big directories (picture credits 950 KB, cy/pobl 900 KB) painted in 1.8–2.5 s, like an ordinary page, so left as they are.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
