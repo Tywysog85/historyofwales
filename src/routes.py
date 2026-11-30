@@ -52,6 +52,7 @@ CY_NAMES = {
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
     "story-llanwddyn": "boddi-llanwddyn",
+    "story-cad-goddeu": "cad-goddeu-brwydr-y-coed",
     "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
     "story-wales-at-war": "cymru-yn-y-rhyfel",
     "story-blitz-on-wales": "blits-cymru",
