@@ -163,7 +163,6 @@ texts/glasynys
 texts/gnawd-gwynt
 texts/gogoneddog-arglwydd
 texts/gorhoffedd-hywel
-texts/gorwyn-blaen-onn
 texts/gosymddaith-llefoed
 texts/graves
 texts/greal
