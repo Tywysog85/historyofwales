@@ -278,23 +278,25 @@
     root.parentNode.insertBefore(plive, root.nextSibling);
     /* keyboard (follow-up audit, 29 Nov 2026): after a turn, focus stays on the card just played (or the next card left after a match) and the result is read out */
     var refocus = function (i) { var n = S.cards.length, j = i; if (S.done[S.cards[i].p]) { for (var k = 1; k <= n; k++) { j = (i + k) % n; if (!S.done[S.cards[j].p]) break; } } var el = root.querySelector('.pair[data-i="' + j + '"]'); if (el && !S.done[S.cards[j].p]) el.focus({ preventScroll: true }); else { el = $("#p-again"); if (el) el.focus({ preventScroll: true }); } };
-    var deal = function () { var pick = shuffle(WORDS).slice(0, 8), cards = []; pick.forEach(function (w, i) { cards.push({ p: i, cy: 1, t: w[0] }); cards.push({ p: i, cy: 0, t: w[1] }); }); S = { cards: shuffle(cards), up: [], done: {}, moves: 0, lock: false }; };
+    var deal = function () { var pick = shuffle(WORDS).slice(0, 8), cards = []; pick.forEach(function (w, i) { cards.push({ p: i, cy: 1, t: w[0] }); cards.push({ p: i, cy: 0, t: w[1], w: w[2] }); }); S = { cards: shuffle(cards), up: [], done: {}, moves: 0, lock: false }; };
+    /* a card's spoken name once turned over: on Welsh pages a picture card is "llun brenin", never the English word (audit 30 Nov 2026); face-down cards stay "Cerdyn 3" */
+    var lab = function (c) { return c.cy ? c.t : (cy() ? "llun " + c.w : c.t); };
     deal();
     render = function () {
       var all = Object.keys(S.done).length === 8;
       root.innerHTML = '<div class="q-top"><span>' + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8</span><span>" + T("Turns", "Troeon") + " " + S.moves + '</span></div><div class="pairs">' + S.cards.map(function (c, i) {
         var up = S.up.indexOf(i) >= 0 || S.done[c.p];
-        return '<button type="button" class="pair' + (up ? " up" : "") + (S.done[c.p] ? " done" : "") + '" data-i="' + i + '" aria-label="' + (up ? esc(c.t) : T("Card", "Cerdyn") + " " + (i + 1)) + '"><span class="bk">C</span><span class="ft' + (c.cy ? " cy" : "") + '">' + (c.cy ? esc(c.t) : "<span style=\"position:static;display:block;font-size:1.6em\">" + (PIC[c.t] || "") + "</span>" + (cy() ? "" : esc(c.t))) + "</span></button>";
+        return '<button type="button" class="pair' + (up ? " up" : "") + (S.done[c.p] ? " done" : "") + '" data-i="' + i + '" aria-label="' + (up ? esc(lab(c)) : T("Card", "Cerdyn") + " " + (i + 1)) + '"><span class="bk">C</span><span class="ft' + (c.cy ? " cy" : "") + '">' + (c.cy ? esc(c.t) : "<span style=\"position:static;display:block;font-size:1.6em\">" + (PIC[c.t] || "") + "</span>" + (cy() ? "" : esc(c.t))) + "</span></button>";
       }).join("") + "</div>" + (all ? '<div class="g-result"><h2>' + T("Da iawn! All eight pairs in " + S.moves + " turns.", "Da iawn! Pob un o’r wyth pâr mewn " + S.moves + " tro.") + '</h2><div class="g-row"><button type="button" class="btn solid" id="p-again">' + T("Play again with new words", "Chwarae eto â geiriau newydd") + "</button></div></div>" : '<p class="g-note">' + T("Gold cards are Welsh words. Find the picture that matches each one.", "Geiriau Cymraeg yw’r cardiau aur. Dewch o hyd i’r llun sy’n cyfateb i bob un.") + "</p>");
       root.querySelectorAll(".pair").forEach(function (b) {
         b.onclick = function () {
           var i = +b.dataset.i, c = S.cards[i]; if (S.lock || S.done[c.p] || S.up.indexOf(i) >= 0) return;
-          S.up.push(i); b.classList.add("up"); b.setAttribute("aria-label", c.t);
+          S.up.push(i); b.classList.add("up"); b.setAttribute("aria-label", lab(c));
           if (S.up.length === 2) {
             S.moves++; var a = S.cards[S.up[0]], bb = S.cards[S.up[1]];
             var cyw = (a.cy ? a : bb).t, enw = (a.cy ? bb : a).t;
-            if (a.p === bb.p) { S.done[a.p] = 1; S.up = []; if (Object.keys(S.done).length === 8 && HC()) HC().flag("pairs"); plive.textContent = T("A match: " + cyw + " is " + enw + ". ", "Pâr: " + cyw + ". ") + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8."; setTimeout(function () { render(); refocus(i); }, 450); }
-            else { S.lock = true; plive.textContent = T("Not a match: ", "Dim pâr: ") + a.t + ", " + bb.t + "."; setTimeout(function () { S.up = []; S.lock = false; render(); refocus(i); }, 950); }
+            if (a.p === bb.p) { S.done[a.p] = 1; S.up = []; if (Object.keys(S.done).length === 8 && HC()) HC().flag("pairs"); plive.textContent = T("A match: " + cyw + " is " + enw + ". ", "Pâr: " + cyw + " a’r " + lab(a.cy ? bb : a) + ". ") + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8."; setTimeout(function () { render(); refocus(i); }, 450); }
+            else { S.lock = true; plive.textContent = T("Not a match: ", "Dim pâr: ") + lab(a) + ", " + lab(bb) + "."; setTimeout(function () { S.up = []; S.lock = false; render(); refocus(i); }, 950); }
           }
         };
       });

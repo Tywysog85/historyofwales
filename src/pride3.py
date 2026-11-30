@@ -74,8 +74,8 @@ PEOPLE_NEW = [
   "A farmer’s son from Anglesey who became a leading mathematician in London and gave the world the symbol π.",
   "Mab fferm o Fôn a ddaeth yn fathemategydd blaenllaw yn Llundain ac a roddodd y symbol π i’r byd.", "William_Jones_(mathematician)"),
  ("william-grove", "industrial", "1811–1896", "Sir William Grove", "Syr William Grove", "Father of the fuel cell", "Tad y gell danwydd",
-  "Swansea judge and scientist who built the first fuel cell in 1842, the technology behind today’s hydrogen power.",
-  "Barnwr a gwyddonydd o Abertawe a adeiladodd y gell danwydd gyntaf yn 1842, y dechnoleg y tu ôl i ynni hydrogen heddiw.", "William_Robert_Grove"),
+  "Swansea judge and scientist who made the first fuel cell in 1839 and his many-celled gas battery in 1842, the technology behind today’s hydrogen power.",
+  "Barnwr a gwyddonydd o Abertawe a wnaeth y gell danwydd gyntaf yn 1839 a’i fatri nwy aml-gell yn 1842, y dechnoleg y tu ôl i ynni hydrogen heddiw.", "William_Robert_Grove"),
  ("alfred-russel-wallace", "industrial", "1823–1913", "Alfred Russel Wallace", "Alfred Russel Wallace", "Discoverer of natural selection", "Darganfyddwr dethol naturiol",
   "Born near Usk, he discovered evolution by natural selection on his own and published it jointly with Darwin.",
   "Fe’i ganed ger Brynbuga; darganfu esblygiad drwy ddethol naturiol ar ei ben ei hun a’i gyhoeddi ar y cyd â Darwin.", "Alfred_Russel_Wallace"),
@@ -117,9 +117,9 @@ PEOPLE_LONG = {
   ["Ganed William Jones yn 1675 ar fferm fechan yn Llanfihangel Tre’r Beirdd ym Môn. Sylwyd ar ei ddawn â rhifau yn ysgol y pentref, ac aeth i’r môr yn athro mathemateg ar long ryfel cyn ymsefydlu yn Llundain.",
    "Yn 1706, yn ei lyfr Synopsis Palmariorum Matheseos, ef oedd y cyntaf i ddefnyddio’r llythyren Roeg π am gymhareb cylchedd cylch i’w ddiamedr. Roedd yn gyfaill i Isaac Newton ac Edmond Halley, yn Gymrawd ac yn Is-lywydd y Gymdeithas Frenhinol, ac yn olygydd rhai o bapurau Newton."]),
  "william-grove": (
-  ["William Robert Grove was born in Swansea in 1811 and trained as a barrister, but his heart was in the laboratory. In 1842 he built his ‘gas voltaic battery’, which combined hydrogen and oxygen to make electricity and water. It was the first fuel cell.",
+  ["William Robert Grove was born in Swansea in 1811 and trained as a barrister, but his heart was in the laboratory. In 1839 he published the first fuel cell experiment, and in 1842 he built his ‘gas voltaic battery’ of many such cells, which combined hydrogen and oxygen to make electricity and water.",
    "He also made one of the first electric lights and set out the principle of the conservation of energy a year before it was announced elsewhere. He helped to found the Royal Institution of South Wales in Swansea, became a judge of the High Court, and was knighted. A hundred and twenty years after his discovery, fuel cells powered the spacecraft that took people to the Moon."],
-  ["Ganed William Robert Grove yn Abertawe yn 1811 a’i hyfforddi’n fargyfreithiwr, ond yn y labordy yr oedd ei galon. Yn 1842 adeiladodd ei ‘fatri foltäig nwy’, a gyfunai hydrogen ac ocsigen i wneud trydan a dŵr. Dyna’r gell danwydd gyntaf.",
+  ["Ganed William Robert Grove yn Abertawe yn 1811 a’i hyfforddi’n fargyfreithiwr, ond yn y labordy yr oedd ei galon. Yn 1839 cyhoeddodd yr arbrawf cell danwydd cyntaf, ac yn 1842 adeiladodd ei ‘fatri foltäig nwy’ o lawer o gelloedd o’r fath, a gyfunai hydrogen ac ocsigen i wneud trydan a dŵr.",
    "Gwnaeth hefyd un o’r goleuadau trydan cyntaf a gosod allan egwyddor cadwraeth egni flwyddyn cyn ei chyhoeddi mewn man arall. Helpodd i sefydlu Sefydliad Brenhinol De Cymru yn Abertawe, daeth yn farnwr yn yr Uchel Lys, ac fe’i hurddwyd yn farchog. Gant ac ugain o flynyddoedd wedi ei ddarganfyddiad, celloedd tanwydd a yrrai’r llongau gofod a aeth â phobl i’r Lleuad."]),
  "alfred-russel-wallace": (
   ["Alfred Russel Wallace was born at Llanbadoc, near Usk, in 1823. As a young man he worked as a land surveyor in the hills around Neath, where he taught himself botany and learned to love wild places.",
