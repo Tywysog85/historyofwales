@@ -44,6 +44,8 @@ import fivepeople as _FIVEPE
 ALL = ALL + _FIVEPE.PEOPLE  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins (src/fivepeople.py)
 import eightpeople as _EIGHTPE
 ALL = ALL + _EIGHTPE.PEOPLE  # the eight new people of the week of 30 Nov 2026 (src/eightpeople.py)
+import eight_a as _E8A, eight_b as _E8B, eight_c as _E8C  # the other eight new people, 30 Nov 2026 (src/eight_a.py, _b, _c)
+ALL = ALL + _E8A.PEOPLE + _E8B.PEOPLE + _E8C.PEOPLE
 import civilwar as _CWPE
 ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE
@@ -58,6 +60,10 @@ import people2j as _J
 ALL = ALL + _J.PEOPLE  # rulers and statesmen from the Dictionary research of 23 November 2026 (src/people2j.py)
 import people2k as _K
 ALL = ALL + _K.PEOPLE  # poets from the Dictionary research of 23 November 2026 (src/people2k.py)
+import people2l as _L
+ALL = ALL + _L.PEOPLE  # Glyndwr and Wars of the Roses leaders, Dictionary research of 30 November 2026 (src/people2l.py)
+import people2m as _M
+ALL = ALL + _M.PEOPLE  # poets, Dictionary research of 30 November 2026 (src/people2m.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

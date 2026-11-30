@@ -22,7 +22,7 @@ CITES["g75-pcnp-henllys-home"] = dict(short=("Pembrokeshire Coast National Park"
 
 # ---------- Caer y Twr ----------
 CITES["g75-bbc-caerytwr"] = dict(short=("BBC North West Wales", "BBC Gogledd Orllewin Cymru"), t="Caer y Twr (last updated 27 November 2005)",
-    by=("BBC North West Wales, Celtic Heritage pages (archived copy)", "BBC Gogledd Orllewin Cymru (Gwynedd), tudalennau treftadaeth (copi wedi’i archifo)"),
+    by=("BBC North West Wales, Celtic Heritage pages (archived copy)", "BBC Gogledd Orllewin Cymru, tudalennau treftadaeth (copi wedi’i archifo)"),
     note=("An Iron Age hillfort on the summit of Holyhead Mountain, enclosing about 7 ha; its large stone rampart on the north and east survives to 3 m in places, and its entrance at the north-east corner is guarded by rocky ground; the Romans later used the site for a watchtower to give warning of Irish Sea raiders, and the base of the watchtower can still be seen; managed by Cadw.",
           "Bryngaer o Oes yr Haearn ar gopa Mynydd Twr, yn amgáu tua 7 ha; mae ei rhagfur mawr o gerrig i’r gogledd a’r dwyrain wedi goroesi hyd at 3 m mewn mannau, a gwarchodir ei mynedfa yn y gornel ogledd-ddwyreiniol gan dir creigiog; defnyddiodd y Rhufeiniaid y safle yn ddiweddarach i godi gwylfa i rybuddio am ysbeilwyr o Fôr Iwerddon, ac mae sylfaen y wylfa i’w gweld o hyd; yng ngofal Cadw."),
     url="https://web.archive.org/web/20090814213642/http://www.bbc.co.uk/wales/northwest/sites/celts/pages/caer_y_twr.shtml", lang="en")

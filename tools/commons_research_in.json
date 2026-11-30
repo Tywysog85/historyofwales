@@ -1,14 +1,15 @@
 {
- "branch": "claude/project-thread-2ef22y",
- "out": "_research/brianne",
+ "branch": "claude/project-thread-sdzics",
+ "out": "_research/catholic-cathedrals",
  "per_search": 12,
- "categories": [
-  "Category:Llyn Brianne"
- ],
+ "categories": [],
  "searches": [
-  "Llyn Brianne dam filetype:bitmap",
-  "Llyn Brianne reservoir filetype:bitmap",
-  "Soar-y-Mynydd chapel filetype:bitmap"
+  "Cardiff Metropolitan Cathedral filetype:bitmap",
+  "St David's Cathedral Charles Street Cardiff filetype:bitmap",
+  "Wrexham Cathedral Our Lady of Sorrows filetype:bitmap",
+  "St Mary's Cathedral Wrexham filetype:bitmap",
+  "St Joseph's Cathedral Swansea filetype:bitmap",
+  "St Joseph's church Greenhill Swansea filetype:bitmap"
  ],
  "max": 300
 }

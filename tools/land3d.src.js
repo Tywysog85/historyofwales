@@ -242,7 +242,7 @@ try {
     camL.position.set(EYE[0], heightAt(h, EYE[0], EYE[1]) + 40, EYE[1]); camL.lookAt(SUMMIT); camL.updateMatrixWorld(true);
     api.ready = true; window.dispatchEvent(new Event("hcl3"));
   }).catch(fail);
-  img.onerror = fail; img.src = "eryri-h.webp"; /* lossless WebP: heights in red and green, roughness in blue, all must come back exact */
+  img.onerror = fail; img.src = "eryri-h.webp"; /* lossless WebP: heights in red and green, heights in red and green (blue empty since 30 Nov 2026) */
   /* the castle's stone is fetched straight away, and nothing is shown until the castle stands, so the scene arrives whole */
   let noCastle = false; const stoneP = true ? Promise.all(["stone" + SM + ".webp", "stone-n" + SM + ".webp"].map(ld)) : null; if (stoneP) stoneP.catch(() => {});
   function loadCastle(flag) {

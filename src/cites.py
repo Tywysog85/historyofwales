@@ -484,6 +484,12 @@ S = {
         note=("T. W. Jones, member for Merioneth, moves that the House “declines to give a Second Reading to a Bill which proposes to uproot an entire community”, and says the people of Wales have never felt so intense on any subject this century.",
               "Mae T. W. Jones, aelod Meirionnydd, yn cynnig bod y Tŷ yn gwrthod rhoi Ail Ddarlleniad i fesur sy’n bwriadu diwreiddio cymuned gyfan, ac yn dweud na fu pobl Cymru erioed yn teimlo mor gryf am unrhyw bwnc yn y ganrif hon."),
         url="https://api.parliament.uk/historic-hansard/commons/1957/jul/03/liverpool-corporation-bill-lords-by-order", lang="en"),
+    "hansard-tryweryn-debate": dict(
+        short=("Hansard, 3 July 1957", "Hansard, 3 Gorffennaf 1957"),
+        t="Liverpool Corporation Bill [Lords]: the second reading debate, House of Commons, 3 July 1957", by=("Hansard, Parliamentary Debates, volume 572, columns 1174–1223", "Hansard, Dadleuon Seneddol, cyfrol 572, colofnau 1174–1223"),
+        note=("Goronwy Roberts (Caernarvon) seconds the amendment: sixteen farms would be drowned or made useless, more than 800 acres of farm land flooded, and some seventy people live in the valley; Cledwyn Hughes, Eirene White, Clement Davies, Raymond Gower, James Griffiths, S. O. Davies and Idwal Jones speak for Wales, and Tudor Watkins winds up; Henry Brooke, Minister of Housing and Minister for Welsh Affairs, speaks for the bill; Division No. 161: Ayes 166, Noes 117.",
+              "Mae Goronwy Roberts (Caernarfon) yn eilio’r gwelliant: byddai un fferm ar bymtheg yn cael eu boddi neu eu gwneud yn ddiwerth, mwy nag 800 erw o dir fferm dan ddŵr, a rhyw saith deg o bobl yn byw yn y cwm; mae Cledwyn Hughes, Eirene White, Clement Davies, Raymond Gower, James Griffiths, S. O. Davies ac Idwal Jones yn siarad dros Gymru, a Tudor Watkins yn cloi; mae Henry Brooke, y Gweinidog Tai a’r Gweinidog dros Faterion Cymreig, yn siarad o blaid y mesur; Rhaniad Rhif 161: O blaid 166, Yn erbyn 117."),
+        url="https://api.parliament.uk/historic-hansard/commons/1957/jul/03/mode-of-operation", lang="en"),
     "nlw-tryweryn": dict(
         short=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"),
         t="Tryweryn: learning resource", by=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"),

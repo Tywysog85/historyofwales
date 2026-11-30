@@ -1129,6 +1129,13 @@ for _pid, _file in _EPP.TOP.items():
 for _fig in _EPP.FIGS.values():
     if _fig[0] not in EXTRA:
         EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import eight_a as _E8PA, eight_b as _E8PB, eight_c as _E8PC  # the other eight new people (src/eight_a.py, _b, _c)
+for _m8 in (_E8PA, _E8PB, _E8PC):
+    for _pid, _file in _m8.TOP.items():
+        PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
+    for _fig in _m8.FIGS.values():
+        if _fig[0] not in EXTRA:
+            EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
 # R. W. Morgan (src/person_long_industrial_n.py, 20 November 2026); shown from Commons until fetch_photos keeps a copy
 PAGE["person-r-w-morgan.html"] = "c:Y Punch Cymraeg cartoon, April 1858.jpg"
@@ -1233,3 +1240,17 @@ PAGE["place-portskewett.html"] = "c:Sudbrook Camp - geograph.org.uk - 7316516.jp
 PAGE["place-caerwrgan.html"] = "c:Boverton manor house.jpg"
 PAGE["place-pengwern.html"] = "c:Shrewsbury, English Bridge and the River Severn - geograph.org.uk - 6342649.jpg"
 PAGE["place-caerseion.html"] = "c:Castell Caer Seion hillfort, Conwy Mountain - geograph.org.uk - 6596617.jpg"
+
+# The Catholic cathedrals (30 Nov 2026): photographs on Wikimedia Commons, found by the PC's research job
+EXTRA["Cardiff Metropolitan Cathedral.jpg"] = ("TuK Bassler", "CC BY-SA 4.0", _BYSA + "4.0",
+    "Inside St David’s Metropolitan Cathedral, Cardiff, rebuilt after the bombs of 1941",
+    "Y tu mewn i Eglwys Gadeiriol Fetropolitan Dewi Sant, Caerdydd, a ailgodwyd wedi bomiau 1941")
+PAGE["place-cardiff-rc-cathedral.html"] = "c:Cardiff Metropolitan Cathedral.jpg"
+EXTRA["Eglwys Babyddol Wrecsam The Cathedral Church of Our Lady of Sorrows Wrexham 09.JPG"] = ("Llywelyn2000", "CC BY-SA 3.0", _BYSA + "3.0",
+    "The Cathedral of Our Lady of Sorrows, Wrexham, E. W. Pugin’s church of 1857",
+    "Eglwys Gadeiriol Mair Ofidus, Wrecsam, eglwys E. W. Pugin o 1857")
+PAGE["place-wrexham-rc-cathedral.html"] = "c:Eglwys Babyddol Wrecsam The Cathedral Church of Our Lady of Sorrows Wrexham 09.JPG"
+EXTRA["Saint Josephs Cathedral swansea.JPG"] = ("Wiccasha", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "St Joseph’s Cathedral on Greenhill, Swansea, built by the Benedictines in 1886–88",
+    "Eglwys Gadeiriol Sant Joseff ar Greenhill, Abertawe, a godwyd gan y Benedictiaid yn 1886–88")
+PAGE["place-swansea-rc-cathedral.html"] = "c:Saint Josephs Cathedral swansea.JPG"

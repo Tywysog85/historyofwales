@@ -1156,3 +1156,18 @@ D14 = {
     "battle-maes-osfeilion.html": "How the sons of Rhodri drove Ingimund’s Norse fleet out of Anglesey, and why no Viking kingdom ever took root in Wales.",
 }
 T.update(T14); D.update(D14)
+
+# 30 Nov 2026: Tonypandy. The event page is the main page for "Tonypandy riots"; the battle page takes a different angle
+# so the two stop competing for the same search.
+T15 = {
+    "battle-tonypandy.html": "Tonypandy 1910: Churchill, the Troops and the Rhondda Valley",
+}
+D15 = {
+    "battle-tonypandy.html": "Why soldiers and Metropolitan police were sent into the Rhondda in November 1910, where they stood, and what Churchill decided.",
+}
+T.update(T15); D.update(D15)
+
+# Ifan, 30 Nov 2026: his own title and description for the Tryweryn long read.
+T.update({"story-tryweryn.html": "Capel Celyn and the Tryweryn Controversy (1955–1965)"})
+D.update({"story-tryweryn.html": "The flooding of Capel Celyn and the Tryweryn controversy (1955–1965): the 1957 Westminster vote, Cofiwch Dryweryn, primary sources and political legacy."})
+TC.update({"story-tryweryn.html": "Boddi Capel Celyn a Dadl Tryweryn (1955–1965)"})
