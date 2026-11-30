@@ -403,7 +403,7 @@ def stops():
     for p in D.PLACES:
         pid = p["id"]
         v = VS.VISIT.get(pid)
-        if not v or pid in NOT_A_STOP:
+        if not v or pid in NOT_A_STOP or pid in VS.STATUS:   # closed for now (src/visit.py STATUS): never in a day out
             continue
         who = v["who"]
         wn = who if isinstance(who, tuple) else VS.WHO[who]

@@ -89,8 +89,10 @@ STORY_CY = [
 def _card(href):
     bi, PX = g["bi"], g["PX"]
     p = g["PLACE"][href[6:-5]]
+    s = g["VS"].STATUS.get(href[6:-5])   # closed for now: the one stored line (src/visit.py STATUS)
+    st = f'<p class="visit-status"><b>{bi(*s["status"])}</b></p>' if s else ""
     return (f'<a class="s-card rv" href="{href}" data-era="{p["era"]}"><span class="art">{PX.card_img(href, p["era"]) or ""}</span>'
-            f'<div class="txt"><h3>{bi(p["en"], p["cy"])}</h3><p>{bi(p.get("dEn", ""), p.get("dCy", ""))}</p></div></a>')
+            f'<div class="txt"><h3>{bi(p["en"], p["cy"])}</h3>{st}<p>{bi(p.get("dEn", ""), p.get("dCy", ""))}</p></div></a>')
 
 
 def page():

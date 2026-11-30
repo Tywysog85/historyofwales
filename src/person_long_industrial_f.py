@@ -411,7 +411,7 @@ CITES["pi-step-www"] = src("World Wide Words", "World Wide Words", "Stepney", "M
 CITES["pi-step-grace"] = src("Grace’s Guide", "Grace’s Guide", "Davies Brothers (of Llanelly)", "Grace’s Guide to British Industrial History", "Grace’s Guide to British Industrial History",
                             "Davies Brothers, of Stepney Works, Llanelly; in 1900 they advertised Sunbeam cycles, Clipper tyres and their own Stepney cycles (South Wales Daily News, 10 April 1900); in 1906 the firm was acquired by Stepney Spare Motor Wheel Ltd.",
                             "Davies Brothers, Gwaith Stepney, Llanelli; yn 1900 hysbysebent feiciau Sunbeam, teiars Clipper a’u beiciau Stepney eu hunain (South Wales Daily News, 10 Ebrill 1900); yn 1906 prynwyd y cwmni gan Stepney Spare Motor Wheel Ltd.",
-                            url="https://gracesguide.co.uk/Davies_Brothers_(of_Llanelly)", lang="en")
+                            url="https://www.gracesguide.co.uk/Davies_Brothers_(of_Llanelly)", lang="en")
 
 LONG["stepney-davies"] = dict(
     en=[

@@ -51,6 +51,7 @@ PAGE = {
     "story-rhys.html": "g:person-yr-arglwydd-rhys@50% 22%",
     "story-nest.html": "g:cast-cilgerran",
     "place-llansteffan-castle.html": "g:cast-llansteffan",
+    "place-white-castle.html": "g:cast-white-castle",
     "books.html": "g:trea-st-chad@50% 30%",
     "firsts.html": "g:place-pontcysyllte",
     # The Druids long read (src/druids.py)

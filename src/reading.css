@@ -5,3 +5,15 @@
   :root .toc-list a { min-height: 48px; font-size: 1.02rem }
   :root :is(.tabbar a, .tabbar button) { min-height: 56px }
 }
+
+/* ---------- A gentler dark reading page (Ifan said yes, 30 Nov 2026, from before/after phone pictures) ----------
+   Softer warm-white words, more room between paragraphs, shorter lines on computers, a smaller first capital,
+   quotes and captions to match. The site stays dark. */
+:root .prose, :root .story { color: #d8d4c9; gap: 1.5rem; line-height: 1.8 }
+:root :is(.prose, .story) > :is(p, ul, ol, blockquote, figure, h2, h3) { max-width: 40rem }
+:root :is(.prose, .story) > p:first-child::first-letter { font-size: 3.2em; line-height: .85; padding: .05em .1em 0 0 }
+:root :is(.prose, .story) h2 { color: #f1ede3 }
+:root .prose .pq { margin: 1rem 0; padding: .2rem 0 .2rem 1.2rem; border-left: 2px solid color-mix(in srgb, var(--gold) 70%, transparent) }
+:root .prose .pq p { font-size: clamp(1.35rem, 2.6vw, 1.8rem); line-height: 1.3; color: #efe9dc }
+:root .prose .pq cite { color: #a7a196; font-size: .85rem }
+:root :is(.prose, .story) figcaption { color: #a7a196; font-size: .85rem; line-height: 1.5; padding-left: .7rem; border-left: 2px solid #3a4152; margin-top: .5rem }

@@ -93,12 +93,15 @@
     var r = WB[w] || (WB[w] = [new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)"), new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z]{0,5}([^a-z0-9]|$)")]);
     return r[0].test(t) ? 3 : r[1].test(t) ? 0.5 : -1;
   }
+  var WEAK = 0.25;
   function score(x, alts) {  // alts: the spellings one query word may take; best one counts
     var best = -1;
     alts.forEach(function (w) {
       /* a whole word counts most; a short word (3 letters or fewer) at the start of a longer one counts little, so "glo" finds
          coal before Cyngen Glodrydd (outside review, 28 Nov 2026, item 9) */
-      var s = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? (w.length > 3 ? 10 : 1.5) : x.n.indexOf(w) >= 0 ? (w.length > 3 ? 6 : -1) : x.m.indexOf(w) < 0 ? -1 : w.length > 3 ? 2 : wb(x.m, w);
+      var s = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? (w.length > 3 ? 10 : 1.5) : x.n.indexOf(w) >= 0 ? (w.length > 3 ? WEAK : -1) : x.m.indexOf(w) < 0 ? -1 : w.length > 3 ? [WEAK, 2, 3][wb(x.m, w) === 3 ? 2 : wb(x.m, w) > 0 ? 1 : 0] : wb(x.m, w);
+      /* only inside another word ("shop" in "bishops", "hop" in "Hopcyn") is WEAK: such pages are shown only when no page has
+         the word whole or at the start of a word (second 30 Nov 2026 review, item 5) */
       /* a short word in the description counts only as a whole word (3), or a short word starting with it (0.5, "glofa", "glowyr"): "glo" no longer
          brings in every page with "gloyw" or "glodforir" inside a word (outside review, 29 Nov 2026, item 3) */
       if (s > best) best = s;
@@ -115,6 +118,7 @@
   function titleBonus(x, phrases) {
     var got = x.tt.map(function (t) {
       var best = 0;
+      t = t.replace(/^ (the|y|yr) /, " ");   // "The Royal Palaces of Wales" starts with "royal palaces" (second 30 Nov 2026 review)
       phrases.forEach(function (p) {
         var b = t === " " + p + " " ? 60 : t.indexOf(" " + p + " ") === 0 ? 40 : t.indexOf(" " + p + " ") > 0 ? 25 : inOrder(t, p.split(" ")) ? 8 : 0;
         if (b > best) best = b;
@@ -128,10 +132,15 @@
   function run(groups, phrases) {
     var full = [], part = [];
     data.forEach(function (x) {
-      var s = 0, miss = 0;
-      for (var i = 0; i < groups.length; i++) { var g = score(x, groups[i]); if (g < 0) { miss++; if (miss > 1 || groups.length < 2) return; } else s += g; }
-      (miss ? part : full).push([s + titleBonus(x, phrases) - rank[x.k] * 0.1, x]);
+      var s = 0, miss = 0, weak = false;
+      for (var i = 0; i < groups.length; i++) { var g = score(x, groups[i]); if (g < 0) { miss++; if (miss > 1 || groups.length < 2) return; } else { s += g; if (g <= WEAK) weak = true; } }
+      x._tb = titleBonus(x, phrases);
+      (miss ? part : full).push([s + x._tb - rank[x.k] * 0.1, x, weak]);
     });
+    /* exact title first, then a whole word, then the start of a word; a page matched only inside other words comes in only
+       when no page matches better (Welsh mutations and spelling slips are tried before this, in search()) */
+    var strong = function (r) { return !r[2]; };
+    if (full.some(strong)) { full = full.filter(strong); part = part.filter(strong); }
     var by = function (a, b) { return b[0] - a[0]; };
     full.sort(by); if (full.length < 12) { part.sort(by); full = full.concat(part); }
     return full.map(function (r) { return r[1]; });
@@ -200,6 +209,7 @@
   function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && g[3].indexOf(x.k) >= 0; }
   /* "Start here" for a broad search (item 6): the topic guide and the best long read or age among the results, so "coal" leads with Industry and Work */
   function starters(all) {
+    if (all[0] && all[0]._tb >= 40) return [];   // the title itself was typed ("Royal Palaces", "Museums"): that page stays first
     if (all.length < 12 || ["person", "ruler", "place", "town", "battle", "site", "text", "book"].indexOf(all[0].k) >= 0) return [];   // a name was searched: it stays first
     var out = [], take = function (ks) { for (var i = 0; i < all.length && i < 150; i++) if (ks.indexOf(all[i].k) >= 0 && out.indexOf(all[i]) < 0) { out.push(all[i]); return; } };
     take(["story"]); take(["topic"]); take(["era"]);
