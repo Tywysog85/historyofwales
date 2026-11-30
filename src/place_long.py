@@ -33,7 +33,7 @@ for _c in CASTLES:
             raise
 
 # The cathedrals, abbeys and churches (Ifan, 27 November 2026), one file per place: place_long_cathedral_<place>.py
-CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church")
+CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd")
 for _c in CATHEDRALS:
     FILES.append(importlib.import_module("place_long_cathedral_" + _c))
 

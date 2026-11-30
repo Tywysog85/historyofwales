@@ -341,7 +341,6 @@ places/tretower
 places/vallecrucis
 places/wool-museum
 saints/gwent
-saints/morgannwg
 texts/achau-owain
 texts/ad-duw-meiddad
 texts/addaon
