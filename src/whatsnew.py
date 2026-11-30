@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Roman Wales: Caradog, the Silures and Four Centuries Beside Rome", "Cymru Rufeinig: Caradog, y Silwriaid a Phedair Canrif Ochr yn Ochr â Rhufain",
+     "The Roman Wales chapter is now a full sixteen-minute story in English and Cymraeg: Caradog’s stand and his words to Claudius, the Silures who beat a legion, Môn and the druids, Caerleon, Caerwent and Carmarthen, Sarn Helen, the gold of Dolaucothi, the Latin words Cymraeg kept, Julius and Aaron, Macsen Wledig, and a new map of the Roman forts, roads and towns.",
+     "Mae pennod Cymru Rufeinig bellach yn stori lawn un munud ar bymtheg yn Saesneg a Chymraeg: safiad Caradog a’i eiriau wrth Clawdiws, y Silwriaid a drechodd leng, Môn a’r derwyddon, Caerllion, Caer-went a Chaerfyrddin, Sarn Helen, aur Dolau Cothi, y geiriau Lladin a gadwodd y Gymraeg, Iŵl ac Aaron, Macsen Wledig, a map newydd o’r caerau, y ffyrdd a’r trefi Rhufeinig.",
+     "era-roman.html"),
     ("2026-11-30", "The Catholic Cathedrals of Wales: Cardiff, Wrexham and Swansea", "Eglwysi Cadeiriol Catholig Cymru: Caerdydd, Wrecsam ac Abertawe",
      "Three new ten-minute pages in English and Cymraeg: St David’s Metropolitan Cathedral in Cardiff, named for the patron saint of Wales and rebuilt after the bombs of 1941; Our Lady of Sorrows in Wrexham, with the shrine of St Richard Gwyn; and St Joseph’s on Greenhill in Swansea, built by the Benedictines.",
      "Tair tudalen ddeng munud newydd yn Saesneg a Chymraeg: Eglwys Gadeiriol Fetropolitan Dewi Sant yng Nghaerdydd, a enwyd ar ôl nawddsant Cymru ac a ailgodwyd wedi bomiau 1941; Mair Ofidus yn Wrecsam, gyda chysegrfa Sant Richard Gwyn; a Sant Joseff ar Greenhill yn Abertawe, a godwyd gan y Benedictiaid.",

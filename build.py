@@ -1257,6 +1257,37 @@ def full_lists_box(path, era):
     return section(lists_grid(AGE_LIST_FIRST.get(era or "", []), skip=path), "Full Lists", "Y Rhestrau Llawn", top=True)
 
 
+def roman_map():
+    """The map of Roman forts, roads and towns in Wales on the Roman Wales age page (src/roman_wales.py SITES, ROADS)."""
+    import roman_wales as RW
+    sc, k, minx, maxy = geo["sc"], geo["k"], geo["minx"], geo["maxy"]
+    xy = {s[0]: ((s[5] - minx) * k * sc, (maxy - s[4]) * sc) for s in RW.SITES}
+    roads = "".join('<polyline class="rw-road" points="' + " ".join(f"{xy[a][0]:.0f},{xy[a][1]:.0f}" for a in chain) + '"/>' for chain in RW.ROADS)
+    pins, items = "", ""
+    for i, (key, en, cy, kind, lat, lon) in enumerate(RW.SITES, 1):
+        x, y = xy[key]
+        pins += (f'<a href="#rw-{i}" class="ar-pin rw-{kind}"><circle cx="{x:.0f}" cy="{y:.0f}" r="{15 if kind == "legion" else 12}"/>'
+                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title>{e(en)}</title></a>')
+        items += f'<li id="rw-{i}" class="rw-{kind}"><b>{bi(en, cy)}</b></li>'
+    svg = (f'<svg class="ar-map" viewBox="-10 -10 630 691" role="img" aria-label="Map of Roman forts, roads and towns in Wales‖Map o gaerau, ffyrdd a threfi Rhufeinig yng Nghymru">'
+           f'<path class="land" d="{geo["outline"]}"/>{roads}{pins}</svg>')
+    key = bi("Red: the two legionary fortresses. Gold: the two towns of the Britons. Blue: the gold mines. Grey: forts. Lines: the main roads, simplified.",
+             "Coch: y ddwy gaer lleng. Aur: dwy dref y Brythoniaid. Glas: y mwyngloddiau aur. Llwyd: caerau. Llinellau: y prif ffyrdd, yn syml.")
+    return (f'<figure class="rw-mapfig"><div class="ar-grid"><div class="ar-mapbox">{svg}</div><ol class="ar-list rw-list">{items}</ol></div>'
+            f'<figcaption>{bi("Roman Wales: the fortresses, forts, towns and roads, with Sarn Helen running north from Carmarthen", "Cymru Rufeinig: y caerau, y trefi a’r ffyrdd, gyda Sarn Helen yn rhedeg tua’r gogledd o Gaerfyrddin")}. {key}</figcaption></figure>')
+
+
+def era_story(era):
+    """An age's write-up: plain paragraphs, or, when the age has its own pictures (era["figs"]), the long-read format with
+    pictures, link buttons, quotes and a table (prose())."""
+    if not era.get("figs"):
+        return paras(era["storyEn"], era["storyCy"])
+    figs = dict(era["figs"])
+    if era["id"] == "roman":
+        figs["map-forts"] = roman_map()
+    return prose_bi(era["storyEn"], era["storyCy"], cls="story prose", figs=figs)
+
+
 def era_page(i, era):
     eid = era["id"]
     prev_e = D.ERAS[i - 1] if i > 0 else None
@@ -1268,7 +1299,7 @@ def era_page(i, era):
             (f'<a class="btn solid" href="era-{next_e["id"]}.html">{bi(next_e["en"], next_e["cy"])} <span class="m-dates">{bi(next_e["spanEn"], next_e["spanCy"])}</span> →</a>' if next_e else f'<a class="btn solid" href="trails.html">{bi("Follow a trail", "Dilyn llwybr")} →</a>')
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / {bi("Chapter", "Pennod")} {i + 1}', era["ill"], era["spanEn"], era["spanCy"], era["en"], era["cy"], era["blurbEn"], era["blurbCy"], art=ERA_ART[eid])
             + section(age_lists(era, len(evs), len(ppl)), "Full Lists", "Y Rhestrau Llawn", top=True)
-            + section(paras(era["storyEn"], era["storyCy"]))
+            + section(era_story(era))
             + section(f'<ol class="era-events">{"".join(event_li(ev) for ev in evs)}</ol>', "Timeline", "Llinell amser")
             + section(f'<div class="people">{"".join(plaque(p) for p in ppl)}</div>', "People", "Pobl")
             + (section(f'<div class="era-places">{"".join(place_tile(p) for p in plc)}</div>', "Places to visit", "Lleoedd i ymweld â nhw") if plc else "")
@@ -1276,6 +1307,8 @@ def era_page(i, era):
             + (section(f'<div class="s-grid">{story_card(STORY["druids"], True)}</div>', "The Druids, teachers of the Britons", "Y Derwyddon, athrawon y Brythoniaid") if eid == "britons" else "")  # src/druids.py
             + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": era["en"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+    if era.get("about"):  # what the age page is about, for search engines (src/roman_wales.py)
+        ld["about"] = [{"@type": "Thing", "name": n} for n in era["about"]]
     return page(f"era-{eid}.html", f'{era["en"]} · History of Wales', era["blurbEn"], main, era=eid, ld=ld, track=f"era:{eid}")
 
 
