@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Footer order and previewing the live sign-up (30 Nov 2026)
+The page-bottom block (newsletter, Support the Site, Diolch) is one line in `footer()` in build.py. A cloud build has no `EMAIL_FORM`, so it shows "Keep up with the site" instead of the sign-up; for pictures, copy the live `.follow-foot` block from historyofwales.cymru into the built page with Playwright.
 ### Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc)
 Skene's Four Ancient Books of Wales, vol. 1 (1868) reads free as `archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt`: grep `Prydwen` for Preiddeu Annwn (pp. 264–6) or `Maelderw` for the Gwarchan (p. 414). The Annales Cambriae (Fordham) answers curl; grep the year. Commons answered 429 from the cloud, so the pictures were reused from FIGS already on the site (grep the file name in `src/` for its credit tuple). Text cites from other modules (`thomas-1894`) work on any page.
 ### Commons look-ups through the PC's built-in browser (30 Nov 2026)
