@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Castell Henllys, the Iron Age Village Rebuilt", "Castell Henllys, Pentref Oes yr Haearn a Ailgodwyd",
+     "Castell Henllys is now a ten-minute read: the first village behind its fence, the band of stones across the neck, the burning gate, the return in the last days of Rome, and how Hugh Foster and Harold Mytum rebuilt the roundhouses on their own foundations.",
+     "Mae Castell Henllys bellach yn ddarlleniad deg munud: y pentref cyntaf y tu ôl i’w ffens, y rhes o gerrig ar draws y gwddf, y porth a losgodd, dychwelyd yn nyddiau olaf Rhufain, a sut yr ailgododd Hugh Foster a Harold Mytum y tai crwn ar eu sylfeini eu hunain.",
+     "place-castellhenllys.html"),
     ("2026-11-30", "Edward II, Taken in the Hills of Glamorgan", "Edward II, a Ddaliwyd ym Mryniau Morgannwg",
      "A new ten-minute long read: how Edward of Caernarfon fled into south Wales in 1326, trusted the Cymry at Neath Abbey, and was taken at Pant-y-Brâd near Llantrisant on 16 November, and the Welsh who stood by him to the end.",
      "Darlleniad hir newydd deg munud: sut y ffodd Edward o Gaernarfon i dde Cymru yn 1326, ymddiried yn y Cymry yn Abaty Nedd, a’i ddal ym Mhant-y-Brâd ger Llantrisant ar 16 Tachwedd, a’r Cymry a safodd gydag ef hyd y diwedd.",

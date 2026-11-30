@@ -712,7 +712,6 @@ visit/mon
 visit/stdavids
 visit/teifi
 visit/tywi
-places/castellhenllys
 places/cerrigbach
 places/mold
 places/tinkinswood
