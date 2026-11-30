@@ -106,6 +106,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Daily Dictionary people and Coflein sites batch (30 Nov 2026)
+Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `/mnt/project-files/dwb-coflein/helper-brief.md`. Texts come from the PC by Remote Control into `_research/<day>/` (the Dictionary A–Z browse pages give article ids; Coflein gives scripts a 403, its built-in browser works; Commons wants ~8 s between requests). Skip anyone with no Dictionary article of their own (mark `- [~]`). Cadw sites keep the id `src/visitplan.py` already gives them; swap the `c-` stop for the new page. Launch worktree helpers from inside the repo folder (from `/home/user` they fail: "not in a git repository"). A running Remote Control session can't be sent new jobs from the thread: ask for pictures with `tools/pc_jobs.json` (`"do": ["photos"]`) and delete it before merging.
+
 
 ### Five-minute top-ups on every kind of page (30 Nov 2026)
 - `src/five_<batch>.py` now also takes `text:<id>` (old text pages; goes in before "The Whole Poem/Text/Manuscript"), `mabinogion:<tale id>`, `battle-new:<battle id>` (a first write-up for a battle with none), and `person:<id>` for people with only a short text (it starts from that text).

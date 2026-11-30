@@ -36,10 +36,10 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [x] Brecon Cathedral (Powys): cathedral → https://historyofwales.cymru/en/places/brecon-cathedral (23 Nov)
 - [x] Llangorse crannog (Powys): royal island of Brycheiniog → https://historyofwales.cymru/en/places/llangorse-crannog (23 Nov)
 - [ ] Dinas Powys hillfort (Vale of Glamorgan): early medieval court
-- [ ] Dyffryn Ardudwy burial chamber (Gwynedd): burial chamber [Cadw]
-- [ ] Capel Garmon burial chamber (Conwy): burial chamber [Cadw]
-- [ ] St Lythans burial chamber (Vale of Glamorgan): burial chamber [Cadw]
-- [ ] Carreg Coetan Arthur (Pembrokeshire): burial chamber [Cadw]
+- [x] Dyffryn Ardudwy burial chamber (Gwynedd): burial chamber [Cadw] (https://historyofwales.cymru/en/places/dyffryn-ardudwy-chambered-tomb, 30 Nov)
+- [x] Capel Garmon burial chamber (Conwy): burial chamber [Cadw] (https://historyofwales.cymru/en/places/capel-garmon-chambered-tomb, 30 Nov)
+- [x] St Lythans burial chamber (Vale of Glamorgan): burial chamber [Cadw] (https://historyofwales.cymru/en/places/st-lythans-chambered-tomb, 30 Nov)
+- [x] Carreg Coetan Arthur (Pembrokeshire): burial chamber [Cadw] (https://historyofwales.cymru/en/places/carreg-coetan-arthur-chambered-tomb, 30 Nov)
 - [ ] Trefignath burial chamber (Anglesey): burial chamber [Cadw]
 - [ ] Lligwy burial chamber (Anglesey): burial chamber [Cadw]
 - [ ] Gors Fawr stone circle (Pembrokeshire): stone circle
