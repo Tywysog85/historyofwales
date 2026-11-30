@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### One of Ifan's models taking an old court tour's own address (30 Nov 2026, Garth Celyn)
+- Give the model the old court's id (`aber`), so it takes `court-aber.html` (/en/3d/aber) and every old link still works; add the id to `RETIRED` in `src/courts.py`. No redirects needed.
+- No `<id>-preview.jpg`? Use a picture from his `outputs/improvement-gallery/` (copy it as `<id>-preview.jpg` in a scratch folder with a link to the html, then run `tools/add_recon.py` on that folder).
+- Welsh viewer words: list the stop names, labels, texts, aria-labels, `#hint` and `#notes` from `index.html`/`app.js`, write `tools/recon_cy/<id>.json`, then `python3 tools/add_recon.py --cy <id>`.
+- A quick read of any model without opening it: decode the gzip glTF in `<script id="model-data">` and list node names ("Building / material").
+
 ### A batch of new people pages, and old books that answer the cloud (30 Nov 2026, Zephaniah Williams, Dafydd Gam)
 New people copy `src/fivepeople.py`: entries, FIGS and TOP in `src/eightpeople.py` (added to `ALL` in `people2.py`, pictures in `pictures.py`), the ten-minute text in `src/person_long_eight.py` (listed in `person_long.py`), cross-links in `SEE` in `src/constantine.py`. Check an id is free first (`gwladys` is the saint). Reuse cite keys already in the site (`bt3-gam-dwb`, `mm-nicolas`, `g76-dwb-zephaniah`). archive.org `_djvu.txt` downloads work from the cloud for big books: Gurney's Newport trials `trialjohnfrostf00gurngoog`, Theophilus Jones's Brecknock (Glanusk, 1909) `historyofcountyo01jone`/`02jone`, Nicolas's Agincourt `historyofbattl00nico`. The ADB and the Companion to Tasmanian History block the cloud.
 
