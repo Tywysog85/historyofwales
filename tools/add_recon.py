@@ -173,6 +173,18 @@ def fix_stops(code):
     code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),(\1\.position\.copy\(\w+\),\w+\.target\.copy\()",
                       r"\1.updateProjectionMatrix(),__hwCam.on=!1,\2", code)
     n += k
+    # Viewers of 30 Nov 2026 (Harlech, Strata Florida, Conwy) change the camera's near plane with the distance to what it
+    # looks at, but only in the next frame, and the keep-above-the-ground check uses the near plane: so a stop reached
+    # from a far view (the opening view) landed metres higher than from a near one. Set the stop's own near plane first.
+    m = (re.search(r"([\w$]+)\.clamp\((\w+)\.position\.distanceTo\(\w+\.target\)\*([.\d]+),([.\d]+),([.\d]+)\);Math\.abs\(\2\.near-", code)
+         or re.search(r"([\w$]+)=[\w$]+\.position\.distanceTo\([\w$]+\.target\),[\w$]+=([\w$]+)\.clamp\(\1\*([.\d]+),([.\d]+),([.\d]+)\);"
+                      r"Math\.abs\(\w+\.near-", code))
+    if m:
+        lib, f, lo, hi = (m.group(1) if "clamp(" + m.group(2) + ".position" in m.group(0) else m.group(2)), m.group(3), m.group(4), m.group(5)
+        code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),__hwCam\.on=!1,\1\.position\.copy\((\w+)\),\w+\.target\.copy\((\w+)\)",
+                          lambda q: f"{q.group(1)}.near={lib}.clamp({q.group(2)}.distanceTo({q.group(3)})*{f},{lo},{hi}),{q.group(0)}",
+                          code, count=1)
+        print("near plane set before each stop" if k else "warning: near plane found but not the stop jump")
     return ("self.__hwCam={on:!1,free:!1};self.__hwFov=f=>{let a=innerWidth/innerHeight;if(a>=1.25)return f;"
             "return Math.min(100,Math.max(f,Math.atan(Math.tan(f*Math.PI/360)*1.25/a)*360/Math.PI))};"
             "self.__hwStop=(f,v,e,s)=>f===v&&Math.abs(e.x-s.p[0])+Math.abs(e.z-s.p[2])<.01?__hwFov(v):f;" + code, n)

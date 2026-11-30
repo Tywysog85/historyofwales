@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Swapping in all of Ifan's edited 3D at once (30 Nov 2026)
+Stage only `<id>.html` (and `<id>-preview.jpg` if there is one) from each outputs folder: other `.jpg`s there (Caerphilly's `bridge-road.jpg`, Strata's `burials.jpg`) are not previews, and `add_recon.py` would use them as the poster, so copy the old `poster.webp` back when no preview exists. Garth Celyn's file is `garth-celyn.html` but its id is `aber`. Compare `md5sum <file> | cut -c1-10` with `var V` in the site's `index.html` to see which changed. Then: update `mb=` in `src/recon3d.py`, rebuild (the miles rule catches "kilometres" in his notes), list new English strings against `git show HEAD:` and add their Welsh to `tools/recon_cy/<id>.json`, then `add_recon.py --cy <id>`. Stop tests: `recon_test_copy.py` for each, then ONE `recon_stops_test.js` at a time (`FROMS=1`, phone size only: two or three at once starve the CPU and time out). Newer viewers change the camera's near plane with distance a frame late, so a stop reached from the far opening view landed metres higher; `fix_stops` now sets the stop's near plane first.
 ### Footer order and previewing the live sign-up (30 Nov 2026)
 The page-bottom block (newsletter, Support the Site, Diolch) is one line in `footer()` in build.py. A cloud build has no `EMAIL_FORM`, so it shows "Keep up with the site" instead of the sign-up; for pictures, copy the live `.follow-foot` block from historyofwales.cymru into the built page with Playwright. The same three sit at the bottom of the Menu (`menu-foot` in `nav()`); change both together.
 ### Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc)
