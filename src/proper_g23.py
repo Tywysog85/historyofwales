@@ -199,7 +199,7 @@ CITES["g23-dp-llanrwst"] = dict(short=("North Wales Live, 2019", "North Wales Li
           "Ar gyfer Eisteddfod Genedlaethol 2019 yn Llanrwst, dathlodd prosiect celf y dref fel croesfan bwysig rhwng dwy ran Gwynedd; credir bod y dywediad ‘Cymru, Lloegr a Llanrwst’ yn deillio o Lywelyn ap Gruffudd yn cydnabod y dref yn fwrdeistref rydd yn 1276; yn 1989 y bu’r Eisteddfod yn Llanrwst cyn hynny."),
     url="https://www.dailypost.co.uk/news/north-wales-news/national-eisteddfod-visitors-offered-free-16696601", lang="en")
 CITES["g23-bbc-almshouses"] = dict(short=("BBC News, 2011", "BBC News, 2011"), t="Llanrwst Almshouse Museum rent rise blamed for closure",
-    by=("BBC News, North West Wales (Gwynedd)", "BBC News, Gogledd Orllewin Cymru (Gwynedd)"),
+    by=("BBC News, North West Wales", "BBC News, Gogledd Orllewin Cymru"),
     note=("The almshouses of Llanrwst were built in 1610 by Sir John Wynn of Gwydir to shelter twelve poor older men of the parish, and later women; they closed in 1976 and were restored by the Sir John Wynn of Gwydir Trust.",
           "Codwyd elusendai Llanrwst yn 1610 gan Syr John Wynn o Wydir i roi lloches i ddeuddeg o hen ddynion tlawd y plwyf, a merched yn ddiweddarach; caeodd yn 1976 a chawsant eu hadfer gan Ymddiriedolaeth Syr John Wynn o Wydir."),
     url="https://www.bbc.co.uk/news/uk-wales-north-west-wales-15477456", lang="en")

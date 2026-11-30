@@ -1630,3 +1630,4 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .foot-sup .btn span{display:inline;margin:0;color:inherit;font-size:inherit}
 .shop-note{color:var(--muted);max-width:46rem;line-height:1.6;margin:.2rem 0 1.2rem}
 .shop-soon{display:inline-block;margin-top:.6rem!important;padding:.25rem .7rem;border:1px dashed var(--e-kings);border-radius:999px;color:var(--e-kings)!important;font:600 .72rem var(--f-mono);letter-spacing:.06em}
+.people .pp-rest { grid-column: 1 / -1; line-height: 2; margin: .5rem 0 0 }
