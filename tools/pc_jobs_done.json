@@ -1,0 +1,9 @@
+{
+    "id":  "goat-fix-3011",
+    "branch":  "claude/project-thread-79oq5g",
+    "finished":  "2026-11-30T18:26:10",
+    "results":  {
+                    "stats":  "FAILED, nothing. GoatCounter could not be reached for /stats/hits: Remote end closed connection without response"
+                },
+    "log":  "_work\\jobs\\jobs.log on the PC"
+}
