@@ -106,6 +106,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Region beside a bare "in the south-east" too (30 Nov 2026, evening)
+- `src/region_rule.py` also names the region after a bare place-phrase: "in/of/across the north-east" (EN) or "yn/o y de-ddwyrain" (CY), only before a full stop, comma, "and", "a’r", "where" and similar; "the south-west of Wales" gets it after "of Wales".
+- Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.
+- Check: grep `_site` for `the south-west (Dyfed)` and read the sentences; 339 places in all after the change.
+
 ### English place names on English pages (30 Nov 2026)
 `src/placename_rule.py` (run in build.py after the region rule, before Title Case) swaps Welsh forms for English ones in the words people read on English pages: text, link text, `<title>` and descriptions, never addresses. It walks the text like `src/cymraeg_rule.py` (reuses its tag and quote walker), so quotes, `<i>`, `<blockquote>`, `lang="cy"`, source lists and the Library are skipped. Glosses ("Cardiff (Caerdydd)", "the Cymraeg name Abertawe") and bardic names stay. To add a place, add `("Welsh", "English")` to `NAMES` (longer names first); `class="keep-place"` opts a span out. The build log line "English place names rule" lists the counts.
 ### Checking a page's audio matches its text (30 Nov 2026)
