@@ -268,6 +268,9 @@ When the PC's picture job is slow, a web-fetch helper can read the Commons API f
 ### Sweeping What's New for a banned topic (30 Nov 2026)
 To take a topic out of every What's New line (Google, searches, visits), grep `src/whatsnew.py` for the English and Cymraeg words (`google|searched|most-visited|popular|poblogaidd|chwilio amdan|chwilir`), then swap each phrase in a short Python script that asserts each old phrase occurs exactly once, so nothing else changes.
 
+### Short old poems to ten minutes (30 Nov 2026)
+A poem page under 3 minutes can still reach ten when Ifan asks: give it a companion introduction (`src/textintro_*.py`, INTRO[id]) of about 2,000 words, on the poet, the patron, the form and the manuscripts, leaving the poem and translation untouched. Run at most two helper builds at once: three together ran out of memory.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
