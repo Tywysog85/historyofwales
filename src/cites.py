@@ -1147,6 +1147,8 @@ from firstbritons import CITES as _FBRC  # noqa: E402  (Where the first Britons 
 S.update(_FBRC)
 from pytheas import CITES as _PYTC  # noqa: E402  (Did Pytheas call the Britons Celts?, src/pytheas.py)
 S.update(_PYTC)
+from firsthome import CITES as _FHC  # noqa: E402  (The first home of the faith, src/firsthome.py)
+S.update(_FHC)
 from firstchurch import CITES as _FCHC  # noqa: E402  (Among the first churches in the world, src/firstchurch.py)
 S.update(_FCHC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)

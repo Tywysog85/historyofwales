@@ -694,6 +694,8 @@ STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STO
 STORIES = STORIES + [_LLW.STORY]  # The Drowning of Llanwddyn (Ifan, 28 Nov 2026)
 import cadgoddeu as _CGD  # Cad Goddeu, the Battle of the Trees (src/cadgoddeu.py, 30 Nov 2026)
 STORIES = STORIES + [_CGD.STORY]
+import firsthome as _FHM  # The first home of the faith: south-east Wales (src/firsthome.py, 30 Nov 2026)
+STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
     if _s["id"] == "madog":
         _s["links"] = _s.get("links", []) + [("story-pen-gwyn.html", "Pen Gwyn: how a Welsh word named the penguin", "Pen Gwyn: sut y rhoddodd gair Cymraeg ei enw i’r pengwin"),

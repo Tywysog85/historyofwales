@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The First Home of the Faith: South-East Wales and the Beginning of Christianity in Britain", "Cartref Cyntaf y Ffydd: De-ddwyrain Cymru a Dechrau Cristnogaeth ym Mhrydain",
+     "A new long read in English and Cymraeg making the case that Gwent and Morgannwg were the first home of the faith in Britain, with new ten-minute pages on the four first teachers, Saints Ffagan, Dyfan, Elfan and Medwy, and on St Peter’s, Llanbedr-ar-fynydd, the church on the mountain where a cell of the age of the saints was found.",
+     "Darlleniad hir newydd yn Saesneg a Chymraeg yn dadlau mai Gwent a Morgannwg oedd cartref cyntaf y ffydd ym Mhrydain, gyda thudalennau deg munud newydd am y pedwar athro cyntaf, Ffagan, Dyfan, Elfan a Medwy, ac am Eglwys Sant Pedr, Llanbedr-ar-fynydd, yr eglwys ar y mynydd lle cafwyd cell o oes y saint.",
+     "story-first-home.html"),
     ("2026-11-30", "Dinas Emrys and Tre’r Ceiri, the old digs told in full", "Dinas Emrys a Thre’r Ceiri, yr hen gloddio’n llawn",
      "Two hill forts are now ten-minute reads: Dinas Emrys, where Savory’s digs of 1954 to 1956 found walls of the time of Gwrtheyrn, a pool and a Christian Chi-Rho sherd unique in Britain; and Tre’r Ceiri, with the old woman’s dream of gold, the gold-plated brooch of 1903 and the Britons who kept their mountain town through all the Roman years.",
      "Mae dwy fryngaer bellach yn ddarlleniadau deg munud: Dinas Emrys, lle cafodd cloddio Savory yn 1954 i 1956 furiau o amser Gwrtheyrn, pwll a darn Chi-Rho Cristnogol unigryw ym Mhrydain; a Thre’r Ceiri, gyda breuddwyd yr hen wraig am aur, tlws euraid 1903 a’r Brythoniaid a gadwodd eu tref fynydd drwy holl flynyddoedd Rhufain.",
