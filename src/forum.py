@@ -1,0 +1,179 @@
+"""The forum page forum.html (/en/forum, /cy/forum) and the YesCymru News headlines.
+
+The forum runs on the free Cloudflare Worker that keeps the quiz leaderboard (worker/src/forum.js). Its address comes
+from FORUM_URL (or, failing that, the leaderboard's LEADERBOARD_URL); without one the page says the forum opens soon.
+Every message waits until Ifan has read it on the moderation page (SKILLS.md, "The forum").
+
+YesCymru News: headlines only, each linking to the story on yes.cymru, nothing of the stories copied. They come from
+YesCymru's public news feed (https://www.yes.cymru/latest.rss) when the site is built, and from the last saved copy
+(src/yescymru_news.json) when the feed cannot be reached. Headlines that call the Cymry "Celtic" are left out (EDITORIAL.md).
+"""
+import datetime
+import html
+import json
+import os
+import re
+import urllib.request
+
+g = {}
+HERE = os.path.dirname(os.path.abspath(__file__))
+FEED = "https://www.yes.cymru/latest.rss"
+SAVED = os.path.join(HERE, "yescymru_news.json")
+# Off until YesCymru agrees to the headlines (permission email, 30 Nov 2026); YESCYMRU_NEWS=1 shows it for a preview build
+NEWS_ON = os.environ.get("YESCYMRU_NEWS", "0") == "1"
+
+CATS = [("ask", "Ask a History Question", "Gofyn Cwestiwn Hanes", "Something you have always wondered about the past of Wales, from the Britons to the miners."),
+        ("family", "Family and Local History", "Hanes Teulu a Hanes Lleol", "Your Welsh family, your village, your chapel, the old names of your fields."),
+        ("places", "Places to Visit", "Lleoedd i Ymweld â Nhw", "Castles, courts, hillforts and churches: where to go, and what you found there."),
+        ("cymraeg", "Learning Cymraeg", "Dysgu Cymraeg", "Help and company for anyone learning the oldest living language of Britain."),
+        ("site", "Ideas for the Site", "Syniadau i’r Wefan", "What you would like to read here next, and anything I have got wrong.")]
+CATS_CY = ["Gofyn rhywbeth rydych wedi meddwl amdano erioed am orffennol Cymru, o’r Brythoniaid i’r glowyr.",
+           "Eich teulu Cymreig, eich pentref, eich capel, hen enwau eich caeau.",
+           "Cestyll, llysoedd, bryngaerau ac eglwysi: ble i fynd, a beth a welsoch yno.",
+           "Help a chwmni i unrhyw un sy’n dysgu iaith fyw hynaf Prydain.",
+           "Beth hoffech ei ddarllen yma nesaf, ac unrhyw beth sydd gennyf yn anghywir."]
+
+ABOUT_EN = [
+    "This is a place to talk about the history of Wales: to ask a question, to share what your grandmother told you about the chapel, the pit or the farm, to tell others about a castle or a standing stone you found on a walk, or to help someone with their first words of Cymraeg (Welsh).",
+    "You do not need an account or an email address. Choose a name to go by, write your message, and send it. I read every message before it goes on the forum, usually within a day, so it is a friendly place, kind to newcomers and to the figures of our history.",
+]
+ABOUT_CY = [
+    "Dyma le i sgwrsio am hanes Cymru: i ofyn cwestiwn, i rannu’r hyn a ddywedodd eich mam-gu am y capel, y pwll neu’r fferm, i sôn wrth eraill am gastell neu faen hir a welsoch ar daith gerdded, neu i helpu rhywun gyda’u geiriau Cymraeg cyntaf.",
+    "Nid oes angen cyfrif na chyfeiriad e-bost. Dewiswch enw, ysgrifennwch eich neges, a’i hanfon. Rwy’n darllen pob neges cyn iddi fynd ar y fforwm, fel arfer o fewn diwrnod, felly mae’n lle cyfeillgar, caredig i newydd-ddyfodiaid ac i ffigyrau ein hanes.",
+]
+RULES = [("Be kind. Disagree with an idea, never with a person.", "Byddwch yn garedig. Anghytunwch â syniad, byth â pherson."),
+         ("Write in English or Cymraeg, whichever you like. Learners are very welcome.", "Ysgrifennwch yn Saesneg neu’n Gymraeg, pa un bynnag a fynnwch. Mae croeso mawr i ddysgwyr."),
+         ("Say where you read something, if you can: a book, a record office, a gravestone.", "Dywedwch ble y darllenoch rywbeth, os gallwch: llyfr, archifdy, carreg fedd."),
+         ("No adverts, and no more than two links in a message.", "Dim hysbysebion, a dim mwy na dwy ddolen mewn neges."),
+         ("Keep your own email, address and phone number to yourself: the forum is open for anyone to read.", "Cadwch eich e-bost, eich cyfeiriad a’ch rhif ffôn i chi’ch hun: gall unrhyw un ddarllen y fforwm."),
+         ("I read every message before it goes up, and I may turn down or take off anything that breaks these rules.", "Rwy’n darllen pob neges cyn iddi fynd i fyny, a gallaf wrthod neu dynnu unrhyw beth sy’n torri’r rheolau hyn.")]
+
+CSS = """
+.fm-cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.6rem;margin:0 0 1rem}
+.fm-cat{font:inherit;text-align:left;color:var(--ink);background:var(--slate);border:1px solid var(--edge);border-left:5px solid var(--e-today,#c8102e);border-radius:14px;padding:.75rem .95rem;cursor:pointer;min-height:3rem}
+.fm-cat b{display:block;font-size:1rem}.fm-cat span.d{display:block;color:var(--muted);font-size:.86rem;line-height:1.35;margin-top:.15rem}
+.fm-cat[aria-pressed=true]{outline:2px solid var(--e-today,#c8102e);outline-offset:1px}
+.fm-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin:0 0 .8rem}
+.fm-bar h3{margin:0;font-size:1.25rem}
+.fm-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.fm-list a{display:block;color:inherit;text-decoration:none;background:var(--slate);border:1px solid var(--edge);border-left:5px solid var(--e-today,#c8102e);border-radius:14px;padding:.75rem 1rem}
+.fm-list a:hover,.fm-list a:focus-visible{border-color:var(--e-today,#c8102e)}
+.fm-list b{display:block;font-size:1.05rem;line-height:1.3}.fm-list .m{display:block;color:var(--muted);font-size:.85rem;margin-top:.2rem}
+.fm-post{background:var(--slate);border:1px solid var(--edge);border-radius:14px;padding:.9rem 1.05rem;margin:0 0 .7rem}
+.fm-post .m{color:var(--muted);font-size:.85rem;margin:0 0 .35rem}.fm-post p{margin:0 0 .6rem}.fm-post p:last-child{margin:0}
+.fm-post.first{border-left:5px solid var(--e-today,#c8102e)}
+.fm-form{background:var(--slate);border:1px solid var(--edge);border-radius:14px;padding:1rem 1.05rem;display:grid;gap:.7rem;margin:1rem 0}
+.fm-form label{font-weight:700;display:grid;gap:.3rem}
+.fm-form input,.fm-form select,.fm-form textarea{font:inherit;color:var(--ink);background:var(--night);border:1px solid var(--edge);border-radius:12px;padding:.6rem .8rem;min-height:48px;width:100%;box-sizing:border-box}
+.fm-form textarea{min-height:9rem;resize:vertical}.fm-form .hp{position:absolute;left:-9999px}
+.fm-form .note{color:var(--muted);font-size:.88rem;margin:0}.fm-msg{font-weight:700}
+.fm-empty{color:var(--muted)}
+#fm-view h3{margin:1.1rem 0 .7rem}
+.yn-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.6rem}
+.yn-list a{display:flex;gap:.8rem;align-items:flex-start;color:inherit;text-decoration:none;background:var(--slate);border:1px solid var(--edge);border-left:5px solid #f6d21f;border-radius:14px;padding:.75rem .95rem;height:100%;box-sizing:border-box}
+.yn-list a:hover,.yn-list a:focus-visible{border-color:#f6d21f}
+.yn-list time{flex:0 0 auto;font:500 .78rem var(--f-mono,monospace);color:var(--muted);padding-top:.2rem;min-width:3.6rem}
+.yn-list b{font-weight:600;line-height:1.35}
+.yn-note{color:var(--muted);font-size:.88rem;margin:.8rem 0 0}
+.fm-rules{padding-left:1.2rem}.fm-rules li{margin:0 0 .4rem}
+@media (max-width:600px){.fm-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.fm-cat span.d{display:none}.yn-list{grid-template-columns:1fr}}
+"""
+
+
+def setup(build_globals):
+    g.update(build_globals)
+
+
+def api():
+    return (os.environ.get("FORUM_URL") or os.environ.get("LEADERBOARD_URL") or "").strip().rstrip("/")
+
+
+def _fetch_feed():
+    req = urllib.request.Request(FEED, headers={"User-Agent": "historyofwales.cymru headlines"})
+    with urllib.request.urlopen(req, timeout=8) as r:
+        x = r.read().decode("utf-8", "replace")
+    import email.utils
+    out = []
+    for it in re.findall(r"(?s)<item>(.*?)</item>", x):
+        t, l, d = (re.search(p, it, re.S) for p in (r"<title>(.*?)</title>", r"<link>(.*?)</link>", r"<pubDate>(.*?)</pubDate>"))
+        if not (t and l):
+            continue
+        out.append(dict(t=html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1))).strip(),
+                        u=l.group(1).strip().replace("http://", "https://"),
+                        d=email.utils.parsedate_to_datetime(d.group(1)).date().isoformat() if d else ""))
+    return out
+
+
+def headlines(n=6):
+    """The newest YesCymru headlines: [{t, u, d}], from the feed or the saved copy. Only links on yes.cymru are kept."""
+    items = []
+    if os.environ.get("YESCYMRU_FETCH", "1") != "0":
+        try:
+            items = _fetch_feed()
+        except Exception as ex:   # no network, or the feed is down: use the saved copy
+            print(f"YesCymru News: feed not reached ({type(ex).__name__}); using src/yescymru_news.json")
+    if not items and os.path.exists(SAVED):
+        with open(SAVED, encoding="utf-8") as fh:
+            items = json.load(fh).get("items", [])
+    items = [i for i in items if re.match(r"^https://(www\.)?yes\.cymru/", i.get("u", "")) and "celt" not in i.get("t", "").lower()]
+    return items[:n]
+
+
+def _date(iso):
+    try:
+        d = datetime.date.fromisoformat(iso)
+    except ValueError:
+        return "", ""
+    cy = ["Ion", "Chwef", "Maw", "Ebr", "Mai", "Meh", "Gorff", "Awst", "Medi", "Hyd", "Tach", "Rhag"]
+    return d.strftime("%-d %b") if os.name != "nt" else f"{d.day} {d.strftime('%b')}", f"{d.day} {cy[d.month - 1]}"
+
+
+def news_block():
+    """The YesCymru News list: headline links out to yes.cymru, nothing copied."""
+    bi, e = g["bi"], g["e"]
+    items = headlines()
+    if not NEWS_ON or not items:
+        return ""
+    li = ""
+    for i in items:
+        de, dc = _date(i.get("d", ""))
+        li += (f'<li><a href="{e(i["u"])}" target="_blank" rel="noopener"><time datetime="{e(i.get("d", ""))}">{bi(de, dc)}</time>'
+               f'<b lang="en">{e(i["t"])}</b></a></li>')
+    note = bi("The latest headlines from YesCymru’s own news page. Each one opens the full story on yes.cymru.",
+              "Penawdau diweddaraf tudalen newyddion YesCymru ei hun. Mae pob un yn agor y stori lawn ar yes.cymru.")
+    more = f'<a class="btn" href="https://www.yes.cymru/latest" target="_blank" rel="noopener">{bi("All YesCymru news", "Holl newyddion YesCymru")} →</a>'
+    return f'<ul class="yn-list">{li}</ul><p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+
+
+def page():
+    bi, e, section = g["bi"], g["e"], g["section"]
+    a = api()
+    cats = (f'<button type="button" class="fm-cat" data-cat="" aria-pressed="true"><b>{bi("All Topics", "Pob Pwnc")}</b>'
+            f'<span class="d">{bi("Everything on the forum, the newest first.", "Popeth ar y fforwm, y newyddaf yn gyntaf.")}</span></button>'
+            + "".join(f'<button type="button" class="fm-cat" data-cat="{k}" aria-pressed="false"><b>{bi(en, cy)}</b><span class="d">{bi(d, dcy)}</span></button>'
+                      for (k, en, cy, d), dcy in zip(CATS, CATS_CY)))
+    data = json.dumps({k: [en, cy] for k, en, cy, _ in CATS}, ensure_ascii=False)
+    closed = (f'<p class="fm-empty">{bi("The forum opens soon. Until then, you can write to me from any page with “Report a mistake”.", "Bydd y fforwm yn agor cyn bo hir. Tan hynny, gallwch ysgrifennu ataf o unrhyw dudalen gyda “Rhoi gwybod am gamgymeriad”.")}</p>')
+    app = (f'<div id="fm-root" data-api="{e(a)}" data-cats="{e(data)}">'
+           f'<div class="fm-cats" role="group" aria-label="Topics‖Pynciau">{cats}</div>'
+           f'<div id="fm-view">{closed}</div></div>'
+           f'<noscript><p class="fm-empty">{bi("The forum needs JavaScript switched on.", "Mae angen JavaScript ar y fforwm.")}</p></noscript>')
+    about = g["paras"](ABOUT_EN, ABOUT_CY, "story prose")
+    rules = ('<ul class="fm-rules l-en" lang="en">' + "".join(f"<li>{e(x)}</li>" for x, _ in RULES) + "</ul>"
+             '<ul class="fm-rules l-cy" lang="cy">' + "".join(f"<li>{e(y)}</li>" for _, y in RULES) + "</ul>"
+             f'<p class="fm-empty">{bi("The forum keeps only the name you choose, your message and when you sent it. No email addresses, no accounts and no tracking.", "Dim ond yr enw a ddewiswch, eich neges a phryd y’i hanfonwyd a gedwir gan y fforwm. Dim cyfeiriadau e-bost, dim cyfrifon a dim tracio.")} '
+             f'<a href="about.html#privacy">{bi("Your privacy", "Eich preifatrwydd")}</a></p>')
+    news = news_block()
+    main = (g["hero"]("today", f'<a href="index.html">{g["SITE"]}</a> / <a href="about.html">{bi("About", "Amdanom")}</a>', "book",
+                      "Join In", "Ymunwch", "The History of Wales Forum", "Fforwm Hanes Cymru",
+                      "Ask a question, share your family’s story, and talk about the history of Wales with people who love it as much as you do.",
+                      "Gofynnwch gwestiwn, rhannwch hanes eich teulu, a sgwrsio am hanes Cymru gyda phobl sy’n ei garu gymaint â chi.")
+            + f"<style>{CSS}</style>"
+            + section(about + app, "Talk About Welsh History", "Sgwrsio am Hanes Cymru", top=True)
+            + (section(news, "YesCymru News", "Newyddion YesCymru") if news else "")
+            + section(rules, "Forum Rules", "Rheolau’r Fforwm"))
+    extra = f'<script src="forum.js?v={g["_static_fp"]("forum.js")}" defer></script>\n'
+    return g["page"]("forum.html", "The History of Wales Forum · History of Wales",
+                     "A free, friendly forum on Welsh history: ask a question, share your family and local history, places to visit and help with learning Welsh.",
+                     main, era="today", og_type="website", active="about.html", extra=extra,
+                     cy=("Fforwm Hanes Cymru · Hanes Cymru", "Fforwm cyfeillgar am ddim ar hanes Cymru: gofyn cwestiwn, rhannu hanes teulu a hanes lleol, lleoedd i ymweld â nhw a help i ddysgu Cymraeg."))
