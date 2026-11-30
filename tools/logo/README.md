@@ -7,3 +7,4 @@ The red dragon breathing fire against the moon, over the castle and mountains of
 - `favicon.svg` is the simple version for the tiny browser tab (flat dragon and moon), copied to `src/static/favicon.svg`.
 - The scripts and the big source pictures (3D dragon, castle and mountains taken from the live home page) are in the
   project's shared folder, `logo-options/work/` (NOTES.md says how to remake them). See SKILLS.md, "Logo from the 3D scene".
+- `src/static/mq/home.webp` (the Home picture card in the scrolling strip) is the same 3D scene, cropped from the Ko-fi cover render.
