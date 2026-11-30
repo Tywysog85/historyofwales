@@ -124,22 +124,6 @@ GROW["dinasemrys"] = dict(en=[
     "Daeth draig goch Dinas Emrys yn faner Cymru. Erbyn y seithfed ganrif fe’i gelwid yn ddraig goch Cadwaladr, ac yn 1400 cododd Owain Glyndŵr dan faner wen â draig aur arni. Yn 1485 gorymdeithiodd Harri Tudur drwy Gymru i Fosworth dan ddraig goch Cadwaladr, wedi’i gosod ar wyn a gwyrdd y Tuduriaid, enillodd y goron, a chyflwynodd faner y ddraig yn Eglwys Sant Paul. Yn 1959 gorchmynnodd y Frenhines mai dim ond y ddraig goch ar wyrdd a gwyn a gâi chwifio ar adeiladau’r llywodraeth yng Nghymru, a hi yw baner Cymru heddiw.[[cite:g15-bbc-flagwar,g15-visitwales-dragon,g15-hansard-flag1959]]",
 ])
 
-GROW["deganwy"] = dict(en=[
-    "## The name",
-    "The name is old. The fortress on the twin peaks was Arx Decantorum, the stronghold of the Decantae, and here, in the sixth century, was the seat of Maelgwn Gwynedd.[[cite:g05-coflein-deganwy,ps-maelgwn]]",
-    "## Maelgwn, high king",
-    "Maelgwn ruled Gwynedd in the second quarter of the sixth century. He was the son of Cadwallon Lawhir and the great-grandson of Cunedda, and his kingdom took in most of north-west Wales with Môn. Gildas called him the dragon of the island, superior to almost all the kings of Britain and more liberal in giving, and the traditions of the saints tell of the many privileges he gave to their churches, among them lands at Llangurig.[[cite:ps-maelgwn,sa-gildas-kings,g62-lbs-curig-grant]]",
-    "## The king’s rest",
-    "The Annals of Wales record a great death in 547, in which Maelgwn died. By an old Welsh saying he fell into his long sleep in the court of Rhos, just below Degannwy, though tradition also gives his resting place as Ynys Seiriol off Môn, and his son Rhun Hir ruled after him.[[cite:ac-wales,ps-maelgwn,g62-lbs-seiriol,ps-rhun]]",
-], cy=[
-    "## Yr enw",
-    "Mae’r enw’n hen. Arx Decantorum, cadarnle’r Decantae, oedd y gaer ar y ddau gopa, ac yma, yn y chweched ganrif, roedd llys Maelgwn Gwynedd.[[cite:g05-coflein-deganwy,ps-maelgwn]]",
-    "## Maelgwn, yr uchel-frenin",
-    "Bu Maelgwn yn rheoli Gwynedd yn ail chwarter y chweched ganrif. Roedd yn fab i Gadwallon Lawhir ac yn or-ŵyr i Gunedda, ac roedd ei deyrnas yn cynnwys y rhan fwyaf o ogledd-orllewin Cymru gyda Môn. Galwodd Gildas ef yn ddraig yr ynys, uwch na bron holl frenhinoedd Prydain ac yn haelach ei rodd, ac mae traddodiadau’r saint yn sôn am y breintiau lawer a roddodd i’w heglwysi, yn eu plith diroedd yn Llangurig.[[cite:ps-maelgwn,sa-gildas-kings,g62-lbs-curig-grant]]",
-    "## Gorffwysfa’r brenin",
-    "Mae Annales Cambriae yn cofnodi marwolaeth fawr yn 547, pan fu farw Maelgwn. Yn ôl hen ddywediad Cymraeg syrthiodd i’w hir hun yn llys Rhos, ychydig islaw Degannwy, er bod traddodiad hefyd yn rhoi ei fan gorffwys ar Ynys Seiriol oddi ar Fôn, a’i fab Rhun Hir a deyrnasodd ar ei ôl.[[cite:ac-wales,ps-maelgwn,g62-lbs-seiriol,ps-rhun]]",
-])
-
 GROW["penmon"] = dict(en=[
     "## Seiriol Wyn",
     "Seiriol was a son of Owain Danwyn and of the line of Cunedda, and his brother Einion Frenin is said to have founded a community at Penmon and set Seiriol over it. He and Cybi of Holyhead were bosom friends, and they used to meet at their wells at Clorach, midway between Penmon and Holyhead; in Môn they are remembered as Seiriol Wyn, the fair, and Cybi Felyn. Seiriol also had a hermitage high on Penmaenmawr, by the ledge called Clipyn Seiriol, and his feast is 1 February.[[cite:ps-seiriol,g62-lbs-seiriol]]",

@@ -95,7 +95,7 @@ add("Q1139896", "welsh", "Llywelyn ab Iorwerth, enlarged by Llywelyn ap Gruffudd
 add("Q2969121", "welsh", "The princes of Gwynedd; later rebuilt by Henry III", "Tywysogion Gwynedd; fe’i hailgodwyd wedyn gan Harri III", "6th–13th century",
     "Welsh tradition holds that Maelgwn Gwynedd kept his court on these twin hills by the Conwy in the 500s. Llywelyn ap Gruffudd destroyed Henry III’s castle here in 1263.",
     "Yn ôl traddodiad Cymru cadwai Maelgwn Gwynedd ei lys ar y ddau fryn hyn ger afon Conwy yn y 500au. Dinistriodd Llywelyn ap Gruffudd gastell Harri III yma yn 1263.",
-    ["person-maelgwn-gwynedd.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-deganwy.html", "person-maelgwn-gwynedd.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q354820", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th century (stone tower)",
     "The hill where Welsh tradition tells of the red and white dragons found beneath Gwrtheyrn’s tower, and of the boy Emrys who foretold that the red dragon would win.",
     "Y bryn lle mae traddodiad Cymru’n sôn am y ddraig goch a’r ddraig wen dan dŵr Gwrtheyrn, ac am y bachgen Emrys a ragfynegodd mai’r ddraig goch a fyddai’n ennill.",
@@ -317,7 +317,7 @@ add("Q752721", "norman", "Gerald of Windsor; rebuilt by the Carews", "Gerallt o 
 add("Q1774870", "norman", "Gerald of Windsor; rebuilt by William Marshal the younger", "Gerallt o Windsor; fe’i hailgodwyd gan William Marshal yr ieuengaf", "c. 1110; 1223",
     "High over the Teifi gorge. The Lord Rhys took it in 1164, and Turner painted its towers.",
     "Yn uchel uwchben ceunant afon Teifi. Cipiodd yr Arglwydd Rhys ef yn 1164, a pheintiodd Turner ei dyrau.",
-    ["person-yr-arglwydd-rhys.html"])
+    ["place-cilgerran-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog", "1106",
     "In 1136 the princess Gwenllian led a Welsh army against Kidwelly and fell in battle nearby, at Maes Gwenllian.",
     "Yn 1136 arweiniodd y dywysoges Gwenllian fyddin Gymreig yn erbyn Cydweli a syrthio mewn brwydr gerllaw, ym Maes Gwenllian.",
@@ -355,7 +355,7 @@ add("Q7116379", "norman", "The lords of Gower (de Londres, then de Braose)", "Ar
 add("Q2275648", "norman", "Hugh d’Avranches, Earl of Chester", "Hugh d’Avranches, Iarll Caer", "c. 1088",
     "Gruffudd ap Cynan’s men besieged it and took it in 1094, and Anglesey was Welsh again.",
     "Bu gwŷr Gruffudd ap Cynan yn gwarchae arno a’i gipio yn 1094, ac roedd Môn yn Gymreig eto.",
-    ["person-gruffudd-ap-cynan.html"])
+    ["place-aberlleiniog-castle.html", "person-gruffudd-ap-cynan.html"])
 add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     "Before the Normans came, Gruffudd ap Llywelyn, king of all Wales, had his court at Rhuddlan.",
     "Cyn i’r Normaniaid ddod, roedd gan Gruffudd ap Llywelyn, brenin Cymru gyfan, ei lys yn Rhuddlan.",
@@ -416,7 +416,8 @@ add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
     "", "")
 add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
-    "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.")
+    "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.",
+    ["place-grosmont-castle.html", "battle-grosmont.html"])
 add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.")
 add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "")
