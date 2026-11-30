@@ -106,6 +106,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Making a PDF ebook from the site (30 Nov 2026)
+`tools/make_ebook.py` (after `CARDS=0 python3 build.py`) reads the built age pages and long reads in `_site` with BeautifulSoup and prints a 6×9 inch book with Playwright's Chromium (`page.pdf`, `preferCSSPageSize`; `@page` margin boxes give page numbers). Chapters, long reads and the cover are set in `BOOK` / `COVER` at the top; `OUT=` sets the file.
+- Contents page numbers: a first pass prints hidden `@@CH1@@` markers, `pdftotext` per page finds them, the second pass prints the numbers and drops the markers.
+- Pictures: only licences that allow selling (public domain, CC0, CC BY, CC BY-SA, read from each caption's `rel="license"` link; never NC/ND), credited at the back; shrunk to 1100 px JPEG so the book is ~7 MB, not 49 MB.
+- Citations become numbered notes per chapter; fonts EB Garamond (Google Fonts) and the site's Gloock.
 ### Pictures, buttons and maps on an age page (30 Nov 2026)
 An age page (`era-<id>.html`) used plain paragraphs only. Give the age dict a `figs` dict (Commons tuples, as in `src/againstrome.py`) and `era_story()` in `build.py` renders its story with `prose()`: `!! key` pictures (or gallery ids), `-> page.html | words` buttons, `> quote | source`, `|| a | b` tables. `about=[...]` adds Article `about` to its JSON-LD. Roman Wales (`src/roman_wales.py`) rebuilds the story in order from the older top-up and draws its fort map in `roman_map()` from `SITES`/`ROADS` (lat/lon on the Arthur map outline).
 ### Hand-made search titles and pictures in the text for battle pages (30 Nov 2026)
