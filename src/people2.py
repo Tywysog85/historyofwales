@@ -42,6 +42,8 @@ import rowlandjones as _RJPE
 ALL = ALL + _RJPE.PEOPLE  # Rowland Jones of Llŷn, scholar of the first language (src/rowlandjones.py)
 import fivepeople as _FIVEPE
 ALL = ALL + _FIVEPE.PEOPLE  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins (src/fivepeople.py)
+import eightpeople as _EIGHTPE
+ALL = ALL + _EIGHTPE.PEOPLE  # the eight new people of the week of 30 Nov 2026 (src/eightpeople.py)
 import civilwar as _CWPE
 ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE

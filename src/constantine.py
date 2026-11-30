@@ -250,6 +250,11 @@ SEE = {
     "henry-richard": ["lord-davies-llandinam", "gwilym-davies"],
     "david-davies-llandinam": ["lord-davies-llandinam"],
     "gwendoline-margaret-davies": ["lord-davies-llandinam", "gwilym-davies"],
+    "zephaniah-williams": ["john-frost", "henry-richard"],   # src/eightpeople.py (30 Nov 2026)
+    "john-frost": ["zephaniah-williams"],
+    "dafydd-gam": ["henry-v", "william-ap-thomas", "william-herbert", "owain-glyndwr", "lewys-glyn-cothi"],
+    "william-ap-thomas": ["dafydd-gam", "william-herbert"],
+    "henry-v": ["dafydd-gam"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {
