@@ -1,9 +1,9 @@
 {
-    "id":  "research-brianne-28nov",
-    "branch":  "claude/project-thread-2ef22y",
-    "finished":  "2026-11-28T17:06:51",
+    "id":  "listen-coal-30nov-1130",
+    "branch":  "claude/project-thread-6sl6nq",
+    "finished":  "2026-11-30T12:15:40",
     "results":  {
-                    "research":  "ok, pushed. Category:Llyn Brianne subcats: [\u0027Category:Llyn Brianne Dam\u0027] | 112 files"
+                    "listen":  "FAILED, nothing. Not recording: ffmpeg is not installed"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
