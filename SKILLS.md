@@ -253,6 +253,9 @@ Before writing a new `src/place_long_<era>_<x>.py`, run `git ls-tree --name-only
 ### Commons and Hansard through a web-fetch helper (30 Nov 2026)
 When the PC's picture job is slow, a web-fetch helper can read the Commons API from the cloud (`generator=search&gsrnamespace=6&prop=imageinfo&iiprop=extmetadata|size`): file, author, licence and size in one go; `Special:FilePath/<file>?width=500` then gives a thumbnail to look at (space the requests ~8 s apart or it returns 429). Old Commons debates: `api.parliament.uk/historic-hansard/sittings/<yyyy>/<mon>/<dd>` lists the day; a long debate runs on under the next heading. Geoff Charles's NLW photographs (CC BY-SA 4.0) cover most of Wales 1940s–70s.
 
+### Sweeping What's New for a banned topic (30 Nov 2026)
+To take a topic out of every What's New line (Google, searches, visits), grep `src/whatsnew.py` for the English and Cymraeg words (`google|searched|most-visited|popular|poblogaidd|chwilio amdan|chwilir`), then swap each phrase in a short Python script that asserts each old phrase occurs exactly once, so nothing else changes.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
