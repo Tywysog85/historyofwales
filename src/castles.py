@@ -340,7 +340,7 @@ add("Q1107288", "norman", "Payn de Turberville", "Payn de Turberville", "early 1
     ["place-coity-castle.html"])
 add("Q1789059", "norman", "William de Londres", "William de Londres", "c. 1106",
     "Reached by stepping stones over the Ewenni river.",
-    "Cyrhaeddir ef ar gerrig sarn dros afon Ewenni.")
+    "Cyrhaeddir ef ar gerrig sarn dros afon Ewenni.", ["place-ogmore-castle.html"])
 add("Q2614463", "norman", "Robert, Earl of Gloucester", "Robert, Iarll Caerloyw", "c. 1140",
     "The castle and its town were slowly buried by the sand dunes.",
     "Claddwyd y castell a’i dref yn araf gan y twyni tywod.",
@@ -412,7 +412,7 @@ add("Q7699534", "norman", "Norman lords of Pembroke", "Arglwyddi Normanaidd Penf
 add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
     "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.")
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
-    "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-stdavids.html"])
+    "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-llawhaden-castle.html", "place-stdavids.html"])
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
     "A tower on a volcanic rock, seen for miles across St Brides Bay.", "Tŵr ar graig folcanig, i’w weld am filltiroedd ar draws Bae Sain Ffraid.")
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
@@ -461,7 +461,11 @@ add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
     "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
 add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Morgannwg", "12th century",
-    "Its carved Norman doorway is one of the finest in Wales.", "Mae ei ddrws Normanaidd cerfiedig ymhlith y gorau yng Nghymru.")
+    "Its carved Norman doorway is one of the finest in Wales.", "Mae ei ddrws Normanaidd cerfiedig ymhlith y gorau yng Nghymru.", ["place-newcastle-castle-bridgend.html"])
+add("Q4185855", "norman", "The lords of Gower", "Arglwyddi Gŵyr", "13th century",
+    "A small castle of one walled court on the cliff above Three Cliffs Bay, slowly buried by blown sand.",
+    "Castell bychan o un cwrt â mur ar y clogwyn uwchben Bae y Tri Chlogwyn, sy’n cael ei gladdu’n araf gan dywod.",
+    ["place-pennard-castle.html"])
 
 # ---- tower houses and later castles ----
 add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval ruins", "William Burges i Ardalydd Bute, ar adfeilion canoloesol", "1875–1891",
