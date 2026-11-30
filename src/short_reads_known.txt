@@ -435,7 +435,6 @@ places/caergybi
 places/carewcross
 places/cofiwch-dryweryn
 places/cwmystwyth
-places/dinasemrys
 places/dolaucothi
 places/dryslwyn
 places/enlli
@@ -836,7 +835,6 @@ visit/stdavids
 visit/teifi
 visit/tywi
 places/castellhenllys
-places/trerceiri
 places/cerrigbach
 places/mold
 places/tinkinswood
