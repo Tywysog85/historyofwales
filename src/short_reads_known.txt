@@ -1,8 +1,6 @@
 # Pages already under a five-minute read on 23 November 2026 (src/short_reads.py). Only a warning
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
-battles/monte-cassino
 books/myvyrian
-mabinogion/geraint
 texts/achau-owain
 texts/ad-duw-meiddad
 texts/addaon

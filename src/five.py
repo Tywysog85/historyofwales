@@ -17,7 +17,7 @@ import os
 _HERE = os.path.dirname(os.path.abspath(__file__))
 MODS = [importlib.import_module(os.path.basename(f)[:-3]) for f in sorted(glob.glob(os.path.join(_HERE, "five_*.py")))]
 
-KINDS = ("person", "event", "place", "town", "battle", "book", "legend", "realm", "saints", "trail", "text")
+KINDS = ("person", "event", "place", "town", "battle", "book", "legend", "realm", "saints", "trail", "text", "mabinogion", "battle-new")
 ADD, CITES = {}, {}
 for _m in MODS:
     for _k, _v in _m.ADD.items():
@@ -45,7 +45,13 @@ def adds(kind):
 
 
 def append(long, kind, where):
-    """Add each top-up of this kind to the end of long[key]; stop the build if the page is not there."""
+    """Add each top-up of this kind to the end of long[key]; stop the build if the page is not there.
+    Kind "battle-new" (30 Nov 2026) is a whole write-up for a battle that had none, with optional figs/refs."""
+    if kind == "battle":
+        for k, v in adds("battle-new").items():
+            if k in long:
+                raise SystemExit(f"src/five_*.py: battle-new '{k}' already has a write-up in {where}; use battle")
+            long[k] = dict(en=list(v["en"]), cy=list(v["cy"]), figs=v.get("figs") or {}, refs=v.get("refs") or [])
     for k, v in adds(kind).items():
         if k not in long:
             raise SystemExit(f"src/five_*.py: {kind} '{k}' has no write-up in {where} to add to")

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Welsh Guards at Monte Cassino, 1944", "Y Gwarchodlu Cymreig yn Monte Cassino, 1944",
+     "A full page in English and Cymraeg on the 3rd Battalion, Welsh Guards, at Monte Cassino in 1944: the Gustav Line, Monte Cerasola, the ruins of the town, Operation Diadem and Monte Piccolo, and the graves in the Commonwealth cemetery; and more on Geraint son of Erbin in the Mabinogion.",
+     "Tudalen lawn yn Saesneg a Chymraeg am 3ydd Bataliwn y Gwarchodlu Cymreig yn Monte Cassino yn 1944: Llinell Gustav, Monte Cerasola, adfeilion y dref, Ymgyrch Diadem a Monte Piccolo, a’r beddau ym mynwent y Gymanwlad; a rhagor am Geraint fab Erbin yn y Mabinogion.",
+     "battle-monte-cassino.html"),
     ("2026-11-30", "Twenty-eight more people made fuller", "Dau ddeg wyth yn rhagor o bobl yn llawnach",
      "Five-minute reads or more, in English and Cymraeg: William Williams Pantycelyn, Gruffudd ap Cynan, Owain Cyfeiliog, Dafydd ap Llywelyn, Maredudd ab Owain, Owain ap Hywel and Merfyn Frych; Asser, Rhygyfarch and Lifris; the saints Brychan, Eilian and Pedrog; the men of the Old North, Gwallog, Ceredig, Rhun ab Urien, Nudd Hael, Mordaf Hael, Elidir Mwynfawr, Dunod Fawr and Rhiainfellt; and Arthur’s people Amr, Llacheu, Gwrhyr, Menw, Madog ap Uthr, Caw of Prydyn and Onbrawst.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: William Williams Pantycelyn, Gruffudd ap Cynan, Owain Cyfeiliog, Dafydd ap Llywelyn, Maredudd ab Owain, Owain ap Hywel a Merfyn Frych; Asser, Rhygyfarch a Lifris; y seintiau Brychan, Eilian a Phedrog; gwŷr yr Hen Ogledd, Gwallog, Ceredig, Rhun ab Urien, Nudd Hael, Mordaf Hael, Elidir Mwynfawr, Dunod Fawr a Rhiainfellt; a phobl Arthur, Amr, Llacheu, Gwrhyr, Menw, Madog ap Uthr, Caw o Brydyn ac Onbrawst.",
