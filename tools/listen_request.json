@@ -601,5 +601,7 @@
  ],
  "just": [
   "coal"
- ]
+ ],
+ "paid": false,
+ "month_pounds": 20
 }
