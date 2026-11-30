@@ -10,7 +10,7 @@ LONG = {}
 
 LONG["constantine-the-great"] = dict(
     en=[
-        "Constantine the Great was raised to be emperor by the army of Britain, at York, in the summer of 306. From there he went on to win the whole Roman world, to give the Christians freedom to worship, and to build a new capital, Constantinople, that would stand for a thousand years. Wales never forgot that his rule began in this island. Welsh tradition made his mother Elen a daughter of Britain, and Caernarfon held on to the memory of his family for a thousand years.[[cite:cn-eutropius,cn-catholic-constantine,cn-geoffrey]]",
+        "Yes, Constantine the Great came to Britain: he crossed with his father in 305 to fight the Picts, and he was raised to be emperor by the army of Britain, at York, in the summer of 306. From there he went on to win the whole Roman world, to give the Christians freedom to worship, and to build a new capital, Constantinople, that would stand for a thousand years. Wales never forgot that his rule began in this island. Welsh tradition made his mother Elen a daughter of Britain, and Caernarfon held on to the memory of his family for a thousand years.[[cite:cn-eutropius,cn-catholic-constantine,cn-geoffrey]]",
         "|| Born | About 272, at Naissus, now Niš in Serbia",
         "|| Father | Constantius, emperor in the West",
         "|| Mother | Helena, Elen in Welsh tradition",
@@ -42,7 +42,7 @@ LONG["constantine-the-great"] = dict(
         "Constantine’s rule began in Britain, with the soldiers of Britain behind him. In his time the Church of Britain first sent its bishops to the councils of the West, and the faith that the saints of Wales would carry to Ireland and Brittany grew free and strong. And in the Welsh telling he is one of our own: the son of Elen, the grandson of Coel, remembered in the genealogies and at Caernarfon. His mother’s story, and the Cross she found, are told on her own page.",
     ],
     cy=[
-        "Codwyd Cystennin Fawr yn ymerawdwr gan fyddin Prydain, yn Efrog, yn haf 306. O’r fan honno aeth ymlaen i ennill yr holl fyd Rhufeinig, i roi rhyddid i’r Cristnogion addoli, ac i godi prifddinas newydd, Caergystennin, a fyddai’n sefyll am fil o flynyddoedd. Nid anghofiodd Cymru erioed i’w deyrnasiad ddechrau yn yr ynys hon. Gwnaeth traddodiad Cymru ei fam Elen yn ferch i Brydain, a daliodd Caernarfon ei gafael ar gof ei deulu am fil o flynyddoedd.[[cite:cn-eutropius,cn-catholic-constantine,cn-geoffrey]]",
+        "Do, fe ddaeth Cystennin Fawr i Brydain: croesodd gyda’i dad yn 305 i ymladd y Pictiaid, a chodwyd ef yn ymerawdwr gan fyddin Prydain, yn Efrog, yn haf 306. O’r fan honno aeth ymlaen i ennill yr holl fyd Rhufeinig, i roi rhyddid i’r Cristnogion addoli, ac i godi prifddinas newydd, Caergystennin, a fyddai’n sefyll am fil o flynyddoedd. Nid anghofiodd Cymru erioed i’w deyrnasiad ddechrau yn yr ynys hon. Gwnaeth traddodiad Cymru ei fam Elen yn ferch i Brydain, a daliodd Caernarfon ei gafael ar gof ei deulu am fil o flynyddoedd.[[cite:cn-eutropius,cn-catholic-constantine,cn-geoffrey]]",
         "|| Ganed | Tua 272, yn Naissus, Niš yn Serbia heddiw",
         "|| Tad | Constantius, ymerawdwr yn y Gorllewin",
         "|| Mam | Helena, Elen yn nhraddodiad Cymru",

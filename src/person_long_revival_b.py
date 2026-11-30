@@ -165,7 +165,7 @@ CITES["pv-twll-cy"] = src("Wicipedia", "Wicipedia", "Thomas Williams, Llanidan",
 
 LONG["thomas-williams-llanidan"] = dict(
     en=[
-        "Thomas Williams of Llanidan, the Copper King, was an Anglesey lawyer under whom the mines of Parys Mountain became the world’s most important producers of copper. By 1800 he could say that half the resources of the copper industry were in his hands, yet to the people of Anglesey he was always Twm Chwarae Teg, Tom Fairplay.[[cite:pv-twll-dwb,cx-parys-coflein,g12-bbc-parys-nw]]",
+        "Thomas Williams of Llanidan (1737–1802), the Copper King, was an Anglesey lawyer under whom the mines of Parys Mountain became the world’s most important producers of copper. By 1800 he could say that half the resources of the copper industry were in his hands, yet to the people of Anglesey he was always Twm Chwarae Teg, Tom Fairplay.[[cite:pv-twll-dwb,cx-parys-coflein,g12-bbc-parys-nw]]",
         "|| Born | 13 May 1737, Anglesey",
         "|| Family | Owen Williams of Cefn Coch, Llansadwrn",
         "|| Trade | Attorney, then master of the copper trade",
@@ -189,7 +189,7 @@ LONG["thomas-williams-llanidan"] = dict(
         "Thomas Williams died on 30 November 1802, still Member for Great Marlow. His descendants were remembered as owners of the Craig-y-don estate and founders of banks, and Mynydd Parys above Amlwch remains the monument of the copper age he led.[[cite:pv-twll-dwb]]",
     ],
     cy=[
-        "Cyfreithiwr o Fôn oedd Thomas Williams o Lanidan, y Brenin Copr, a than ei arweiniad ef daeth mwyngloddiau Mynydd Parys yn gynhyrchwyr copr pwysicaf y byd. Erbyn 1800 gallai ddweud bod hanner adnoddau’r diwydiant copr yn ei ddwylo, ac eto i bobl Môn Twm Chwarae Teg oedd ef o hyd.[[cite:pv-twll-dwb,cx-parys-coflein,g12-bbc-parys-nw]]",
+        "Cyfreithiwr o Fôn oedd Thomas Williams o Lanidan (1737–1802), y Brenin Copr, a than ei arweiniad ef daeth mwyngloddiau Mynydd Parys yn gynhyrchwyr copr pwysicaf y byd. Erbyn 1800 gallai ddweud bod hanner adnoddau’r diwydiant copr yn ei ddwylo, ac eto i bobl Môn Twm Chwarae Teg oedd ef o hyd.[[cite:pv-twll-dwb,cx-parys-coflein,g12-bbc-parys-nw]]",
         "|| Ganed | 13 Mai 1737, Môn",
         "|| Ei deulu | Owen Williams o Gefn Coch, Llansadwrn",
         "|| Ei grefft | Cyfreithiwr, yna meistr y fasnach gopr",

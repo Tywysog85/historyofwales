@@ -1175,3 +1175,22 @@ T.update(T15); D.update(D15)
 T.update({"story-tryweryn.html": "Capel Celyn and the Tryweryn Controversy (1955–1965)"})
 D.update({"story-tryweryn.html": "The flooding of Capel Celyn and the Tryweryn controversy (1955–1965): the 1957 Westminster vote, Cofiwch Dryweryn, primary sources and political legacy."})
 TC.update({"story-tryweryn.html": "Boddi Capel Celyn a Dadl Tryweryn (1955–1965)"})
+
+# 30 Nov 2026: titles and descriptions that answer the searches people made on Bing.
+T16 = {
+    "person-alfred-russel-wallace.html": "Alfred Russel Wallace: the Naturalist from Usk Who Found Evolution With Darwin",
+    "person-mark-williams-snooker.html": "Mark Williams (Snooker Player): Three-Time World Champion from Cwm",
+    "person-clough-williams-ellis.html": "Who Built Portmeirion? Sir Clough Williams-Ellis and His Village",
+    "person-william-jones-orientalist.html": "Sir William Jones: What He Did, From Sanskrit to One Family of Languages",
+    "person-thomas-williams-llanidan.html": "Thomas Williams (1737–1802): the Copper King of Parys Mountain",
+    "person-constantine-the-great.html": "Did Constantine the Great Come to Britain? Yes: Emperor at York, 306",
+}
+D16 = {
+    "person-alfred-russel-wallace.html": "Born near Usk in 1823, Wallace found evolution by natural selection on his own; his paper was read with Darwin’s in 1858. His life and work.",
+    "person-mark-williams-snooker.html": "Mark Williams of Cwm, Ebbw Vale: world snooker champion in 2000, 2003 and 2018, Triple Crown winner, and the oldest ranking-event winner.",
+    "person-clough-williams-ellis.html": "Portmeirion is the Italianate village on the Meirionnydd coast built by Sir Clough Williams-Ellis from 1925 to 1975. Who he was and why he built it.",
+    "person-william-jones-orientalist.html": "Sir William Jones (1746–1794) showed that Sanskrit, Greek, Latin and the languages of Europe share one source, and founded the Asiatic Society.",
+    "person-thomas-williams-llanidan.html": "Thomas Williams, born in Anglesey in 1737, made Parys Mountain the world’s greatest copper mine and was known as Twm Chwarae Teg. His life.",
+    "person-constantine-the-great.html": "Constantine came to Britain in 305 with his father, fought the Picts, and was proclaimed emperor at York in 306. His British story and Wales.",
+}
+T.update(T16); D.update(D16)
