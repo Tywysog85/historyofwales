@@ -106,6 +106,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### A pasted page brief for a page that already exists (30 Nov 2026)
+Before making a page from a pasted AI checklist, grep `src/` for the subject: the Laws in Wales Acts long read already had the map, links both ways and Article JSON-LD (`src/seo.py` adds it to every page). Measure it with `short_reads.words()` on the built page (2,836 words is 13 min, already 10+), then only reword and retitle. A long read's search title and description go in `T`/`D` (and Welsh `TC`/`DC`) in `src/seo_gsc.py`; give it a different angle from the event page on the same subject so the two don't compete.
+
 ### Staying under 20,000 files (30 Nov 2026)
 Cloudflare Pages (free) takes at most 20,000 files an upload; at 20,160 the 1 PM publish failed. The ~6,400 share pictures now build into `_cards/` and go to their own free project `historyofwales-cards` (https://historyofwales-cards.pages.dev, `CARDS_URL` in `build.py`); og:image, twitter:image and the structured data point there. `tools/pc_publish.ps1` uploads `_cards` first (makes the project if missing), then the site. The "On this day" squares stay in the site (`cards/today-*.jpg`). The build prints the file count, warns over 17,000 and stops over 19,500 (`count_files`). Next big folder to move if needed: `photos/` the same way.
 
