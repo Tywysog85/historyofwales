@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### A new event long read on its own file (30 Nov 2026)
+For a new event (e.g. Edward II's capture, 1326): add its tuple to `EVENTS_MORE` in `src/more.py` (title = page key, slug `event-<title>.html`, "MM-DD" puts it on On This Day), write `src/event_long_<name>.py` (LONG + CITES, `fig()` pictures, `-> page | label` links) and add it to `FILES` in `src/event_long.py`. Old chronicles with full notes are on archive.org as `_djvu.txt` (Baker ed. Thompson 1889, `chronicongalfrid00bakeuoft`; Murimuth, `admurimuthconti00robegoog`); Thompson's notes quote the Annales Paulini, Knighton and the Brut. Read a plaque's words from its Commons photo (Special:FilePath download works from the cloud).
+
 ### Old Welsh genealogies and Roman histories from the cloud (30 Nov 2026, Andragathius and the Two Arthurs)
 Phillimore's editions read free as archive.org `_djvu.txt`: Harleian 3859 genealogies `ycymmrodor09cymmuoft`, Jesus College 20 `ycymmrodor08cymmuoft` (OCR splits columns: grep a name, then read the lines around it). Bartrum's Welsh Classical Dictionary `_djvu.txt` gives each name's sources (HG, JC numbers). Rees's Cambro-British Saints `livesofthecambro00reesuoft`. Zosimus at tertullian.org, Socrates/Sozomen at newadvent.org, Orosius Latin at thelatinlibrary.com. Giles's Historia Brittonum numbers Arthur's battles §50 (fordham `nennius-full.asp`), not 56.
 ### A group of saint pages that share sources (30 Nov 2026)
