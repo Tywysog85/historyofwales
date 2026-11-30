@@ -2054,6 +2054,9 @@ QUIZ_TRAD = {
         "yn ôl traddodiad, a adroddir yn yr ychwanegiadau a wnaed yn Glastonbury at hanes William o Malmesbury yn y 1200au, a chan John o Glastonbury yn y 1300au"),
 }
 
+# A clearer clue on the quiz sheet than the event's own short title (audit, 30 Nov 2026: 1842 is the gas battery; the first cell was 1839)
+QUIZ_CLUE = {"The fuel cell": ("Grove’s multi-cell gas battery", "Batri nwy aml-gell Grove")}
+
 
 def quiz_sheet(era, n=10):
     evs = [ev for ev in D.EVENTS if ev[0] == era["id"]]
@@ -2065,7 +2068,7 @@ def quiz_sheet(era, n=10):
     pick = sorted(pick, key=lambda x: x[5])  # mixed order: alphabetical by title, not by date
     years = sorted(pick, key=lambda x: x[1])
     letters = "ABCDEFGHIJKL"
-    rows = "".join(f'<tr><td>{k + 1}</td><td>{bi(ev[5], ev[6])}{f' <small class="muted">({bi(*QUIZ_TRAD[ev[5]])})</small>' if ev[5] in QUIZ_TRAD else ""} {EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))}</td><td class="blank"></td></tr>' for k, ev in enumerate(pick))
+    rows = "".join(f'<tr><td>{k + 1}</td><td>{bi(*QUIZ_CLUE.get(ev[5], (ev[5], ev[6])))}{f' <small class="muted">({bi(*QUIZ_TRAD[ev[5]])})</small>' if ev[5] in QUIZ_TRAD else ""} {EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))}</td><td class="blank"></td></tr>' for k, ev in enumerate(pick))
     bank = " · ".join(f"<b>{letters[k]}</b> {bi(year_label(ev), year_label(ev, True))}" for k, ev in enumerate(years))
     key = ", ".join(f"{k + 1}{letters[years.index(ev)]}" for k, ev in enumerate(pick))
     return (f'<div class="sheet-print"><h3 class="sheet-h">{bi(era["en"], era["cy"])}: {bi("match the event to the date", "parwch y digwyddiad â’r dyddiad")}</h3>'

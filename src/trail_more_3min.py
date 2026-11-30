@@ -137,11 +137,11 @@ ADD["rebels"] = dict(en=[
 ])
 
 ADD["language"] = dict(en=[
-    "## The Urdd and the first Welsh school",
-    "In 1922 Ifan ab Owen Edwards asked the readers of Cymru’r Plant to join Urdd Gobaith Cymru; it had about 720 members by the end of that year and 5,000 by 1927, with its first camp at Llanuwchllyn in 1928 and its first eisteddfod at Corwen in 1929.[[cite:ma-urdd-history]] On 25 September 1939 he opened the first Welsh school in Aberystwyth, with seven pupils under Norah Isaac; by 1945 it had 81.[[cite:g16-bbccy-ysgolgymraeg2012,wr-ifan-dwb]] In 2001, for the first time in more than a century, the number of Welsh speakers rose, thanks to Welsh-medium schools and adult learners.[[cite:wr-census2001]]",
+    "## The Urdd and the First Designated Welsh-medium School",
+    "In 1922 Ifan ab Owen Edwards asked the readers of Cymru’r Plant to join Urdd Gobaith Cymru; it had about 720 members by the end of that year and 5,000 by 1927, with its first camp at Llanuwchllyn in 1928 and its first eisteddfod at Corwen in 1929.[[cite:ma-urdd-history]] On 25 September 1939 he opened Ysgol Gymraeg Aberystwyth, the first designated Welsh-medium school in Wales, with seven pupils under Norah Isaac; by 1945 it had 81.[[cite:g16-bbccy-ysgolgymraeg2012,wr-ifan-dwb]] Between 1991 and 2001 both the number and the share of Welsh speakers rose, the share for the first time in more than a century, thanks to Welsh-medium schools and adult learners.[[cite:wr-census2001]]",
 ], cy=[
-    "## Yr Urdd a’r ysgol Gymraeg gyntaf",
-    "Yn 1922 gofynnodd Ifan ab Owen Edwards i ddarllenwyr Cymru’r Plant ymuno ag Urdd Gobaith Cymru; roedd ganddi tua 720 o aelodau erbyn diwedd y flwyddyn honno a 5,000 erbyn 1927, gyda’i gwersyll cyntaf yn Llanuwchllyn yn 1928 a’i heisteddfod gyntaf yng Nghorwen yn 1929.[[cite:ma-urdd-history]] Ar 25 Medi 1939 agorodd yr ysgol Gymraeg gyntaf yn Aberystwyth, gyda saith disgybl dan Norah Isaac; erbyn 1945 roedd ganddi 81.[[cite:g16-bbccy-ysgolgymraeg2012,wr-ifan-dwb]] Yn 2001, am y tro cyntaf ers dros ganrif, cododd nifer y siaradwyr Cymraeg, diolch i ysgolion Cymraeg a dysgwyr sy’n oedolion.[[cite:wr-census2001]]",
+    "## Yr Urdd a’r ysgol Gymraeg ddynodedig gyntaf",
+    "Yn 1922 gofynnodd Ifan ab Owen Edwards i ddarllenwyr Cymru’r Plant ymuno ag Urdd Gobaith Cymru; roedd ganddi tua 720 o aelodau erbyn diwedd y flwyddyn honno a 5,000 erbyn 1927, gyda’i gwersyll cyntaf yn Llanuwchllyn yn 1928 a’i heisteddfod gyntaf yng Nghorwen yn 1929.[[cite:ma-urdd-history]] Ar 25 Medi 1939 agorodd Ysgol Gymraeg Aberystwyth, yr ysgol gyntaf yng Nghymru a ddynodwyd yn ysgol cyfrwng Cymraeg, gyda saith disgybl dan Norah Isaac; erbyn 1945 roedd ganddi 81.[[cite:g16-bbccy-ysgolgymraeg2012,wr-ifan-dwb]] Rhwng 1991 a 2001 cododd nifer y siaradwyr Cymraeg a’u canran hefyd, y ganran am y tro cyntaf ers dros ganrif, diolch i ysgolion Cymraeg a dysgwyr sy’n oedolion.[[cite:wr-census2001]]",
 ])
 
 ADD["kings"] = dict(en=[

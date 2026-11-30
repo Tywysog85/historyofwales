@@ -84,7 +84,7 @@
     // the whole card is one link to the history behind the word (see "Whole cards are links" in SKILLS.md); the buttons stay their own
     var more = w[8] ? '<a class="wl" href="' + esc(w[8]) + '">' + bi("The history behind the word " + esc(w[1]), "Yr hanes y tu ôl i’r gair " + esc(w[1])) + "</a>" : "";
     return '<div class="wotd-top"><p class="eyebrow"><b>' + bi("Word of the day", "Gair y dydd") + "</b> · " + dateLabel(x.d, back) + "</p>"
-      + '<div class="wotd-nav"><button type="button" data-wotd-go="1"' + (back >= 6 ? " disabled" : "") + ' aria-label="' + esc("Previous day / Diwrnod blaenorol") + '">‹</button>'
+      + '<div class="wotd-nav"><button type="button" data-wotd-go="1"' + (back >= 7 ? " disabled" : "") + ' aria-label="' + esc("Previous day / Diwrnod blaenorol") + '">‹</button>'
       + '<button type="button" data-wotd-go="-1"' + (back <= 0 ? " disabled" : "") + ' aria-label="' + esc("Next day / Diwrnod nesaf") + '">›</button></div></div>'
       + '<div class="wotd-main"><div class="wotd-word"><p class="wotd-w" lang="cy">' + esc(w[1]) + "</p>"
       + '<p class="wotd-say"><span>' + esc(w[2]) + "</span>" + hearBtn(w[1], w[2], true) + "</p>"
@@ -92,13 +92,25 @@
       + '<div class="wotd-body"><figure class="wotd-ex"><blockquote lang="cy">' + esc(w[4]) + '</blockquote><figcaption lang="en">' + esc(w[5]) + "</figcaption></figure>"
       + "<p>" + bi(esc(w[6]), esc(w[7])) + "</p>" + more + "</div></div>";
   }
+  /* the card steps back over today and the seven days in the list below it (back 0 to 7); after a step,
+     keyboard focus goes back to the same arrow (or the other one when that end is reached), never to the page body */
+  var cards = [];
   [].forEach.call(document.querySelectorAll("[data-wotd]"), function (el) {
     var back = 0;
-    function draw() { el.innerHTML = card(back); el.classList.toggle("wl-card", !!el.querySelector("a.wl")); el.classList.remove("in"); void el.offsetWidth; el.classList.add("in"); }
+    function draw(focusGo) {
+      el.innerHTML = card(back); el.classList.toggle("wl-card", !!el.querySelector("a.wl")); el.classList.remove("in"); void el.offsetWidth; el.classList.add("in");
+      if (focusGo) {
+        var f = el.querySelector('[data-wotd-go="' + focusGo + '"]');
+        if (!f || f.disabled) f = el.querySelector('[data-wotd-go="' + (focusGo === "1" ? "-1" : "1") + '"]');
+        if (f) f.focus();
+      }
+    }
     el.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-wotd-go]"); if (!b || b.disabled) return;
-      back = Math.max(0, Math.min(6, back + +b.getAttribute("data-wotd-go"))); draw();
+      var go = b.getAttribute("data-wotd-go");
+      back = Math.max(0, Math.min(7, back + +go)); draw(go);
     });
+    cards.push(function (k) { back = k; draw("1"); });
     draw();
   });
   /* the last seven days, as a list (welsh.html) */
@@ -106,8 +118,15 @@
     var h = "";
     for (var k = 1; k <= 7; k++) {
       var x = dayOf(k), w = W[x.i];
-      h += '<li><span class="eyebrow">' + dateLabel(x.d, k) + '</span><b lang="cy">' + esc(w[1]) + '</b><span class="say">' + esc(w[2]) + hearBtn(w[1], w[2], false) + "</span><span>" + bi(esc(w[3]), "Saesneg: " + esc(w[3])) + "</span></li>";
+      h += '<li><span class="eyebrow">' + dateLabel(x.d, k) + '</span><b lang="cy">' + (cards.length ? '<button type="button" class="wotd-pick" data-wotd-pick="' + k + '" aria-label="' + esc(w[1] + " · " + (document.documentElement.lang === "cy" ? "Dangos yn y cerdyn" : "Show in the card")) + '">' + esc(w[1]) + "</button>" : esc(w[1])) + '</b><span class="say">' + esc(w[2]) + hearBtn(w[1], w[2], false) + "</span><span>" + bi(esc(w[3]), "Saesneg: " + esc(w[3])) + "</span></li>";
     }
     el.innerHTML = h;
+    el.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-wotd-pick]"); if (!b) return;
+      var k = +b.getAttribute("data-wotd-pick");
+      cards.forEach(function (go) { go(k); });
+      var c = document.querySelector("[data-wotd]");
+      if (c && c.scrollIntoView) c.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
   });
 })();
