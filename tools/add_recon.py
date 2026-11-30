@@ -176,8 +176,8 @@ def fix_stops(code):
     # Viewers of 30 Nov 2026 (Harlech, Strata Florida, Conwy) change the camera's near plane with the distance to what it
     # looks at, but only in the next frame, and the keep-above-the-ground check uses the near plane: so a stop reached
     # from a far view (the opening view) landed metres higher than from a near one. Set the stop's own near plane first.
-    m = (re.search(r"(\w+)\.clamp\((\w+)\.position\.distanceTo\(\w+\.target\)\*([.\d]+),([.\d]+),([.\d]+)\);Math\.abs\(\2\.near-", code)
-         or re.search(r"(\w+)=\w+\.position\.distanceTo\(\w+\.target\),\w+=(\w+)\.clamp\(\1\*([.\d]+),([.\d]+),([.\d]+)\);"
+    m = (re.search(r"([\w$]+)\.clamp\((\w+)\.position\.distanceTo\(\w+\.target\)\*([.\d]+),([.\d]+),([.\d]+)\);Math\.abs\(\2\.near-", code)
+         or re.search(r"([\w$]+)=[\w$]+\.position\.distanceTo\([\w$]+\.target\),[\w$]+=([\w$]+)\.clamp\(\1\*([.\d]+),([.\d]+),([.\d]+)\);"
                       r"Math\.abs\(\w+\.near-", code))
     if m:
         lib, f, lo, hi = (m.group(1) if "clamp(" + m.group(2) + ".position" in m.group(0) else m.group(2)), m.group(3), m.group(4), m.group(5)
