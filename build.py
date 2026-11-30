@@ -356,7 +356,8 @@ EVENT_BY_TITLE = {ev[5]: ev for ev in D.EVENTS}
 
 # The logo. Gloock sets the f of "of" almost against the W of "Wales" and leaves a wide gap after "History", so each word is
 # nudged to make the two gaps look the same (measured on screen, ink to ink; Ifan, 13 Nov 2026). Hanes Cymru needs nothing.
-BRAND = ('<span class="l-en" lang="en">History <span class="b-of">of</span> <span class="b-wales">Wales</span></span>'
+BRAND = ('<img class="brand-logo" src="logo-64.png" width="32" height="32" alt="">'  # the logo (Ifan chose it, 30 Nov 2026; tools/logo/)
+         '<span class="l-en" lang="en">History <span class="b-of">of</span> <span class="b-wales">Wales</span></span>'
          '<span class="l-cy" lang="cy">Hanes Cymru</span>')
 
 
