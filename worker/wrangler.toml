@@ -10,9 +10,17 @@ preview_urls = false
 name = "BOARD"
 class_name = "Board"
 
+[[durable_objects.bindings]]
+name = "FORUM"
+class_name = "Forum"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Board"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Forum"]   # the forum (src/forum.js); its moderation key is the FORUM_KEY secret
 
 [observability]
 enabled = false
