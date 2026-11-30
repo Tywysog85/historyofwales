@@ -215,8 +215,8 @@ STORY = dict(id="laws-in-wales-acts", era="tudor", art="book", mins=11, figs=FIG
          ("person-john-price.html", "Sir John Price of Brecon", "Syr John Prys o Aberhonddu")],
   en="Law and union: from the Law of Hywel to the Laws in Wales Acts of 1536 and 1543",
   cy="Cyfraith ac uno: o Gyfraith Hywel i Ddeddfau Cyfreithiau yng Nghymru 1536 a 1543",
-  sumEn="Six hundred years of Cyfraith Hywel, the Statute of Rhuddlan, the Principality and the March, and the two Acts under Henry VIII that drew the thirteen shires, gave Wales its members of Parliament and its own Great Sessions, and made English the language of the courts, before Parliament itself ordered the Bible in Welsh.",
-  sumCy="Chwe chan mlynedd o Gyfraith Hywel, Statud Rhuddlan, y Dywysogaeth a’r Mers, a’r ddwy Ddeddf dan Harri VIII a luniodd y tair sir ar ddeg, a roddodd i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun, ac a wnaeth y Saesneg yn iaith y llysoedd, cyn i’r Senedd ei hun orchymyn y Beibl yn Gymraeg.",
+  sumEn="Six hundred years of Cyfraith Hywel, the law the Cymry made for themselves, and the two Acts under Henry VIII that swept it away and shut Cymraeg out of the courts, while drawing the thirteen shires and giving Wales its members of Parliament and its own Great Sessions. The Cymry kept their language, and Parliament itself ordered the Bible in Cymraeg.",
+  sumCy="Chwe chan mlynedd o Gyfraith Hywel, y gyfraith a wnaeth y Cymry iddynt eu hunain, a’r ddwy Ddeddf dan Harri VIII a’i hysgubodd ymaith ac a gaeodd y Gymraeg allan o’r llysoedd, gan lunio’r tair sir ar ddeg a rhoi i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun. Cadwodd y Cymry eu hiaith, a gorchmynnodd y Senedd ei hun y Beibl yn Gymraeg.",
   pEn=_EN, pCy=_CY)
 
 

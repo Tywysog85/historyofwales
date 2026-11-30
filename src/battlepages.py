@@ -494,6 +494,10 @@ def battle_page(b, have):
         descCy = next((a for a in long["cy"] if not a.startswith(("## ", "!! ", "> ", "|| "))), descCy)
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": name, "alternativeHeadline": b["cy"], "description": b["tEn"],
           "inLanguage": ["en", "cy"], "about": {"@type": "Thing", "name": b["en"]}}
+    if b["id"] in SEO:  # a hand-made search title and description (Ifan's checklists), and the subjects for Google
+        s = SEO[b["id"]]
+        title, desc = s["title"] + " · History of Wales", s["desc"]
+        ld["about"] = [{"@type": "Thing", "name": x} for x in s["about"]]
     if b["geo"]:
         ld["contentLocation"] = {"@type": "Place", "geo": {"@type": "GeoCoordinates", "latitude": b["geo"][0], "longitude": b["geo"][1]}}
     return page(h, title, desc, main, era=age, ld=ld, active="reference.html", track=f"battle:{b['id']}", cy=(f"{tCy} · Hanes Cymru", descCy))
@@ -523,6 +527,17 @@ def for_person(slug):
 # A battle linked from a place where it was not fought (audit, 29 Nov 2026): listed under "Events connected with this place"
 # with its own label, not under "Battles fought here". Newport Rising: the shooting was at the Westgate Hotel; ten of the
 # Chartists who died were buried in St Woolos churchyard.
+# Search titles and descriptions written by hand for a few pages (Ifan's checklist for the Newport Rising, 30 Nov 2026).
+# The title gets " · History of Wales"; the description stays under 155 characters; "about" goes into the page's JSON-LD.
+SEO = {
+    "newport": dict(title="The Newport Rising (1839): Chartism and the Westgate Hotel",
+                    desc="The Chartist Newport Rising of 1839: the People’s Charter, the night march to the Westgate Hotel, John Frost and the men who marched for the vote.",
+                    about=["Newport Rising", "Chartism", "John Frost", "People’s Charter", "Westgate Hotel"]),
+    "rebecca": dict(title="The Rebecca Riots (1839–1844): Merched Beca and the Welsh Tollgates",
+                    desc="Merched Beca, the Rebecca Riots of 1839 to 1844: Efail-wen, the Mermaid gate at St Clears, Mynydd Sylen, Pontarddulais and the law they won.",
+                    about=["Rebecca Riots", "Merched Beca", "Turnpike trusts", "Twm Carnabwth", "Hugh Williams"]),
+}
+
 CONNECTED = {("newport-cathedral", "newport"): ("Burial of ten Chartists after the Newport Rising", "Claddu deg o’r Siartwyr wedi Gwrthryfel Casnewydd")}
 
 

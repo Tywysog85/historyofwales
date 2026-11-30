@@ -18,6 +18,10 @@
 #  6. Every run writes status.json next to this script (what happened, last good upload), and each upload
 #     carries version.txt (the commit and time) to the live site, so the hourly check in the project thread
 #     (tools/publish_watch.py) can tell Ifan when merged work has not gone live (28 Nov 2026).
+#  7. The share pictures (about 6,400) are built into _cards and uploaded to their own free Pages project,
+#     historyofwales-cards, before the site (30 Nov 2026: with them inside, the site passed Cloudflare's
+#     20,000-files-per-upload limit and the 1 PM publish failed). The project is made on the first run if missing.
+#     A failed cards upload is logged but does not stop the site going up.
 # A lock older than 50 minutes is cleared (and its run stopped if it is still hanging), so a killed or
 # stuck run can never block later publishes (28 Nov 2026: a run killed at 19:13 blocked 20:00 and 22:00).
 # Log: publish.log next to this script (trimmed to stay under ~1 MB).
@@ -34,6 +38,7 @@ $LastFile = Join-Path $Here 'last-published.txt'
 $DayFile  = Join-Path $Here 'last-nightly.txt'
 $Status   = Join-Path $Here 'status.json'
 $Copy     = Join-Path $Here 'site'
+$CardCopy = Join-Path $Here 'cards'
 $Wrangler = 'wrangler@4.150.0'
 
 $env:WRANGLER_SEND_METRICS = 'false'
@@ -146,6 +151,28 @@ try {
     # version.txt tells the hourly check in the project which commit is live, and when it went up.
     Set-Content (Join-Path $Copy 'version.txt') "$head`n$(Get-Date -Format s)" -Encoding ascii
 
+    # The share pictures first, to their own project, so the pages that point at them find them (step 7).
+    $cardNote = ''
+    if (Test-Path "$Repo\_cards") {
+        robocopy "$Repo\_cards" $CardCopy /MIR /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
+        $cardsOk = $false
+        for ($try = 1; $try -le 3; $try++) {
+            $cout = npx --yes $Wrangler pages deploy $CardCopy --project-name historyofwales-cards --branch main --commit-dirty=true --commit-hash $head 2>&1 | Out-String
+            if ($LASTEXITCODE -eq 0 -and $cout -match 'Deployment complete') { $cardsOk = $true; break }
+            if ($cout -match 'not found|does not exist|8000007') {
+                Log 'Making the Cloudflare Pages project historyofwales-cards (first run).'
+                npx --yes $Wrangler pages project create historyofwales-cards --production-branch main 2>&1 | Out-Null
+                continue
+            }
+            Start-Sleep -Seconds (20 * $try)
+        }
+        $nCards = (Get-ChildItem $CardCopy -Recurse -File).Count
+        if ($cardsOk) { Log "Share pictures uploaded ($nCards files, historyofwales-cards)." }
+        else { $cardNote = ' Share pictures did not upload.'; Log "Share pictures upload FAILED:$((($cout -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')" }
+    }
+    $nSite = (Get-ChildItem $Copy -Recurse -File).Count
+    Log "Files in the site upload: $nSite (Cloudflare's limit is 20,000)."
+
     $ok = $false
     $waits = 0, 20, 40, 60
     for ($try = 1; $try -le 4; $try++) {
@@ -164,7 +191,7 @@ try {
         Log "Upload try $try failed:$((($out -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')"
     }
     if (-not $ok) { Log 'Upload FAILED after 4 tries.'; Status 'failed' 'The upload to Cloudflare failed 4 times.' $head; return }
-    Status 'ok' "Published $($head.Substring(0,8))." $head
+    Status 'ok' "Published $($head.Substring(0,8)).$cardNote" $head
 
     Set-Content $LastFile $head
     Set-Content $DayFile $today
