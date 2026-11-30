@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Five-minute top-ups on every kind of page (30 Nov 2026)
+- `src/five_<batch>.py` now also takes `text:<id>` (old text pages; goes in before "The Whole Poem/Text/Manuscript"), `mabinogion:<tale id>`, `battle-new:<battle id>` (a first write-up for a battle with none), and `person:<id>` for people with only a short text (it starts from that text).
+- Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
+- Every merge clashes in `src/whatsnew.py`: keep both NEWS lines, then merge main again just before the PR.
+
 ### One of Ifan's models taking an old court tour's own address (30 Nov 2026, Garth Celyn)
 - Give the model the old court's id (`aber`), so it takes `court-aber.html` (/en/3d/aber) and every old link still works; add the id to `RETIRED` in `src/courts.py`. No redirects needed.
 - No `<id>-preview.jpg`? Use a picture from his `outputs/improvement-gallery/` (copy it as `<id>-preview.jpg` in a scratch folder with a link to the html, then run `tools/add_recon.py` on that folder).
