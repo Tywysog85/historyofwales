@@ -79,11 +79,11 @@ LONG["cardiff-rc-cathedral"] = dict(
     en=[
         "In Charles Street, in the heart of Cardiff, stands a tall church of dark Pennant stone with a bell tower over its door. "
         "It is the Metropolitan Cathedral of St David, Eglwys Gadeiriol Dewi Sant, the mother church of the Catholics of Wales "
-        "and the seat of the Archbishop of Cardiff. It was built for a crowded town of dockers and miners, burnt out by bombs "
-        "in the war and raised again, and from the first day it was named for the patron saint of the Cymry (the Welsh).[[cite:crc-cadw,crc-ts]]",
+        "and the seat of the Archbishop of Cardiff-Menevia. It was built for a crowded town of dockers and miners, burnt out by bombs "
+        "in the war and raised again, and from the first day it was named for the patron saint of the Cymry (the Welsh).[[cite:crc-cadw,crc-ts,vat-cm]]",
         "|| Built | 1884–1887, by Pugin and Pugin[[cite:crc-cadw]]",
         "|| Opened | 24 May 1887, by Bishop Hedley[[cite:crc-ts]]",
-        "|| Cathedral | From 1920, for the Archdiocese of Cardiff[[cite:crc-cadw,crc-ts]]",
+        "|| Cathedral | From 1920, for the Archdiocese of Cardiff; of Cardiff-Menevia since 12 September 2024[[cite:crc-cadw,crc-ts,vat-cm]]",
         "|| Bombed | 3 March 1941; reopened 2 March 1959[[cite:crc-ts]]",
         "## The Martyrs of Cardiff",
         "The story of this church begins long before its first stone, in the years when to hold to the old faith in Wales could "
@@ -197,12 +197,12 @@ LONG["cardiff-rc-cathedral"] = dict(
     ],
     cy=[
         "Yn Stryd Charles, yng nghalon Caerdydd, saif eglwys uchel o garreg Pennant dywyll gyda thŵr clychau dros ei drws. Dyma "
-        "Eglwys Gadeiriol Fetropolitan Dewi Sant, mam eglwys Catholigion Cymru a sedd Archesgob Caerdydd. Fe’i codwyd i dref "
+        "Eglwys Gadeiriol Fetropolitan Dewi Sant, mam eglwys Catholigion Cymru a sedd Archesgob Caerdydd-Mynyw. Fe’i codwyd i dref "
         "orlawn o weithwyr dociau a glowyr, fe’i llosgwyd gan fomiau yn y rhyfel a’i chodi eto, ac o’r dydd cyntaf fe’i henwyd ar ôl "
-        "nawddsant y Cymry.[[cite:crc-cadw,crc-ts]]",
+        "nawddsant y Cymry.[[cite:crc-cadw,crc-ts,vat-cm]]",
         "|| Codwyd | 1884–1887, gan Pugin a Pugin[[cite:crc-cadw]]",
         "|| Agorwyd | 24 Mai 1887, gan yr Esgob Hedley[[cite:crc-ts]]",
-        "|| Eglwys gadeiriol | O 1920, i Archesgobaeth Caerdydd[[cite:crc-cadw,crc-ts]]",
+        "|| Eglwys gadeiriol | O 1920, i Archesgobaeth Caerdydd; i Gaerdydd-Mynyw ers 12 Medi 2024[[cite:crc-cadw,crc-ts,vat-cm]]",
         "|| Bomiwyd | 3 Mawrth 1941; ailagorwyd 2 Mawrth 1959[[cite:crc-ts]]",
         "## Merthyron Caerdydd",
         "Mae hanes yr eglwys hon yn dechrau ymhell cyn ei charreg gyntaf, yn y blynyddoedd pan allai dal at yr hen ffydd yng "

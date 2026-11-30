@@ -65,3 +65,6 @@
 .lang-wotd .more-row { margin: 0 }
 .cyw-credits summary { cursor: pointer; color: var(--ink); font-weight: 600 }
 .cyw-credits p { margin: .6rem 0 0; font-size: .88rem; line-height: 1.7 } .cyw-credits a { color: inherit }
+/* words in the last-seven-days list open in the card above (audit 30 Nov 2026) */
+.wotd-pick { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--gold) 60%, transparent); text-underline-offset: .2em }
+.wotd-pick:hover, .wotd-pick:focus-visible { color: var(--gold) }
