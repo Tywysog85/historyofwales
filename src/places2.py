@@ -157,6 +157,18 @@ MORE_PLACES = [
  _p("holt-castle", "Holt Castle", "Castell Holt", "medieval", 53.0786, -2.8806, "1282", "castle", "",
     "John de Warenne’s five-sided castle cut from the red rock beside the Dee, head of the lordship of Bromfield and Yale after 1282, strongroom of Richard II, home of Sir William Stanley, and held for Charles I until 1647.",
     "Castell pumochrog John de Warenne a naddwyd o’r graig goch wrth Ddyfrdwy, pen arglwyddiaeth Brwmffild ac Iâl wedi 1282, cell drysor Rhisiart II, cartref Syr William Stanley, ac a ddaliwyd dros Siarl I hyd 1647."),
+ _p("dyffryn-ardudwy-chambered-tomb", "Dyffryn Ardudwy Chambered Tomb", "Beddrod Siambr Dyffryn Ardudwy", "ancient", 52.785, -4.094, "New Stone Age", "dolmen", "",
+    "Two stone tombs of the first farmers on the coast of Ardudwy, built several generations apart: a small portal dolmen, and a larger tomb whose long cairn later took in its neighbour. Both still hold their capstones high above Cardigan Bay.",
+    "Dau feddrod carreg y ffermwyr cyntaf ar arfordir Ardudwy, a godwyd sawl cenhedlaeth ar wahân: cromlech borth fach, a beddrod mwy y cymerodd ei garnedd hir ei chymydog i mewn yn ddiweddarach. Mae’r ddau’n dal i godi eu meini capan yn uchel uwchben Bae Ceredigion."),
+ _p("capel-garmon-chambered-tomb", "Capel Garmon Chambered Tomb", "Beddrod Siambr Capel Garmon", "ancient", 53.073, -3.766, "New Stone Age", "dolmen", "",
+    "A tomb of the Cotswold-Severn family, far from its kin in the hills above the Conwy: a passage into a chamber of three parts under a great capstone, inside the ring of stones that marked its long mound, built more than 5,500 years ago.",
+    "Beddrod o deulu Cotswold-Hafren, ymhell o’i berthnasau yn y bryniau uwchben afon Conwy: cyntedd i siambr o dair rhan dan faen capan mawr, o fewn y cylch o gerrig a nodai ei dwmpath hir, a godwyd dros 5,500 o flynyddoedd yn ôl."),
+ _p("st-lythans-chambered-tomb", "St Lythans Chambered Tomb", "Beddrod Siambr Llwyneliddon", "ancient", 51.443, -3.295, "New Stone Age", "dolmen", "",
+    "Gwal y Filiast, the lonely tomb near Cardiff, whose great capstone rests on three tall stones: a neighbour of Tinkinswood, its chamber never dug, and its name perhaps drawn from Culhwch and Olwen and the court of King Arthur.",
+    "Gwâl y Filiast, y beddrod unig ger Caerdydd, a’i faen capan mawr yn gorffwys ar dri maen tal: cymydog i Tinkinswood, heb gloddio ei siambr erioed, a’i enw efallai’n dod o Culhwch ac Olwen a llys y Brenin Arthur."),
+ _p("carreg-coetan-arthur-chambered-tomb", "Carreg Coetan Arthur", "Carreg Coetan Arthur", "ancient", 52.019, -4.828, "3650–3020 BC", "dolmen", "",
+    "Arthur’s quoit by the estuary of the Nyfer at Newport, the most coastal of the Nevern valley tombs: a wedge-shaped capstone balanced on two stones, with an upturned bowl and cremated bone of the New Stone Age found beside it.",
+    "Coeten Arthur ger aber Nyfer yn Nhrefdraeth, yr agosaf at y môr o feddrodau dyffryn Nyfer: maen capan siâp lletem yn cydbwyso ar ddau faen, gyda bowlen wyneb i waered ac asgwrn wedi’i amlosgi o Oes Newydd y Cerrig wedi’u canfod wrth ei ymyl."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
