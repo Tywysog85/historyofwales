@@ -128,10 +128,9 @@ Cloudflare Pages (free) takes at most 20,000 files an upload; at 20,160 the 1 PM
 Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `/mnt/project-files/dwb-coflein/helper-brief.md`. Texts come from the PC by Remote Control into `_research/<day>/` (the Dictionary A–Z browse pages give article ids; Coflein gives scripts a 403, its built-in browser works; Commons wants ~8 s between requests). Skip anyone with no Dictionary article of their own (mark `- [~]`). Cadw sites keep the id `src/visitplan.py` already gives them; swap the `c-` stop for the new page. Launch worktree helpers from inside the repo folder (from `/home/user` they fail: "not in a git repository"). A running Remote Control session can't be sent new jobs from the thread: ask for pictures with `tools/pc_jobs.json` (`"do": ["photos"]`) and delete it before merging.
 
 
-### The ivory reading page and its dark switch (30 Nov 2026)
-- `src/reading.css` (loaded after a11y.css): `.prose` and `.story` get an ivory page with the site's colour variables set again inside it, so links, sources and tables follow; `.cite-pop` inside sets the dark ones back.
-- `html.read-dark` (head script reads localStorage "hc-read") brings back the dark page; the switch is made by site.js above the first `.prose`/`.story`.
-- Contents boxes now read "In this chapter" / "Yn y bennod hon" (`story_toc`, `src/contents.py`). Phone buttons 48 px with 1rem words.
+### Reading look: what Ifan liked (30 Nov 2026)
+- An ivory page for the words (with a dark/ivory switch) was tried and taken off the same day: Ifan wants the site's own dark page. Show any change to the look as before/after phone pictures first, and publish only on his yes.
+- Contents boxes read "In this chapter" / "Yn y bennod hon" (`story_toc`, `src/contents.py`). Phone buttons 48 px with 1rem words (`src/reading.css`).
 
 ### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
 - `src/region_rule.py` (run by build.py on every page): the first "north-east Wales" / "gogledd-ddwyrain Cymru" in a paragraph gets "(Clwyd)", and north-west (Gwynedd), south-west (Dyfed), south-east (Gwent and Morgannwg). Skips headings, links, quotes, source titles, a "(" already there, and paragraphs that already name the region or its counties. Never put the region inside a source's own title (BBC "South East Wales" is a name).
