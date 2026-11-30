@@ -857,22 +857,22 @@
   "cy": {
    "file": "coal-cy.m4a",
    "release": "listen",
-   "secs": 1035.5,
+   "secs": 954.0,
    "marks": [
-    66.44,
-    204.24,
-    281.35,
-    420.1,
-    674.33,
-    781.39,
-    966.85
+    61.04,
+    188.58,
+    260.1,
+    387.92,
+    621.95,
+    720.83,
+    890.71
    ],
    "hash": "a8f638944c3a",
-   "voice": "azure:cy-GB-NiaNeural",
+   "voice": "azure:cy-GB-AledNeural",
    "engine": "azure",
-   "voice_name": "Nia",
+   "voice_name": "Aled",
    "bitrate": "32k",
-   "bytes": 4192846
+   "bytes": 3939036
   },
   "en": {
    "file": "coal-en.m4a",
@@ -892,7 +892,7 @@
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3551054
+   "bytes": 3720080
   }
  },
  "coelbren": {

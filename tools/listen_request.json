@@ -598,5 +598,7 @@
   "place-stadiwm",
   "place-wmc",
   "place-botanic"
- ]
+ ],
+ "paid": false,
+ "month_pounds": 20
 }

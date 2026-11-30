@@ -15,6 +15,7 @@ Which voice reads each language, and what to make, is set in tools/listen_reques
     "pages":      which pages are read aloud, as patterns: ["event-*", "person-iolo-morganwg"]. Their words come from
                   _listen/pages.json, which the build writes (LISTEN_PAGES_ONLY=1 python3 build.py makes only that).
                   Each kind and language has its own release (listen-person-en ...), as a release holds 1000 files.
+    "just":       ids to make, and nothing else (overrides "pages"; with "only" set to the same ids they are remade)
     "redo":       true makes every file again (after changing the voice)
     "sample":     {"id": "glyndwr", "sections": 2, "voices": [...]} for listening tests, or null
 
@@ -122,7 +123,16 @@ PAUSE = {"title": (0.3, 0.9), "head": (1.1, 0.6), "para": (0, 0.55), "quote": (0
          "row": (0, 0.35), "end": (0.9, 0.6)}
 SPEED = {"kokoro": 0.95, "piper": 1.0, "azure": 0.97, "elevenlabs": 1.0}
 # Azure neural voices: about £12.50 a million characters, counting the SSML tags Azure also bills (Ifan's bill, 16 Nov 2026)
-POUNDS_PER_MILLION = 12.5
+POUNDS_PER_MILLION = 17  # paid Azure: ~£13 a million billed (Nov 2026) x ~1.3 for the SSML marking
+SPEND = os.path.join(ROOT, "tools", "listen_spend.json")  # pounds spent on the paid key, by month
+MONTH_CAP = 20  # Ifan, 30 Nov 2026: £15 to £20 a month on audio, never more
+
+
+def spent_this_month():
+    try:
+        return float(json.load(open(SPEND, encoding="utf-8")).get(time.strftime("%Y-%m"), 0))
+    except FileNotFoundError:
+        return 0.0
 BITRATE = "32k"  # was 40k until 14 Nov 2026; any file made at another rate is remade on the next run (see jobs())
 
 
@@ -233,7 +243,10 @@ class Azure(Engine):
         voice, _, mode = voice.partition("+")
         self.voice, self.lang, self.mode = voice, voice[:5], mode
         self.welsh = mode in ("cy", "cy2", "nia", "slow")
-        self.key, self.region = os.environ["AZURE_F0_KEY"], os.environ.get("AZURE_F0_REGION", "uksouth")  # free F0 only
+        if request().get("paid"):  # the paid key, only when Ifan has OK'd the run's cost (capped by "cap", below)
+            self.key, self.region = os.environ["AZURE_PAID_KEY"], os.environ.get("AZURE_SPEECH_REGION", "uksouth")
+        else:
+            self.key, self.region = os.environ["AZURE_F0_KEY"], os.environ.get("AZURE_F0_REGION", "uksouth")  # free F0
         self.last = 0.0
 
     def ssml(self, parts):
@@ -388,7 +401,10 @@ def ready(x, req):
 def jobs():
     """Every (id, lang) whose file is missing, out of date, read by another voice, or asked for again."""
     req, out, by_id = request(), [], everything()
-    for x in list(F.STORIES) + [by_id[k] for k in wanted_pages() if ready(by_id[k], req)]:
+    todo = list(F.STORIES) + [by_id[k] for k in wanted_pages() if ready(by_id[k], req)]
+    if req.get("just"):  # "just": these ids and nothing else (e.g. one long read re-recorded on its own)
+        todo = [by_id[k] for k in req["just"] if k in by_id]
+    for x in todo:
         for lang in ("en", "cy"):
             key = req.get(lang)
             if not key:
@@ -413,7 +429,11 @@ def main():
         # a week's reading stops at the cap ("max_pounds"): long reads first (Ifan, 27 Nov 2026), then pages with no
         # sound at all, then pages whose words changed; each page's English and Welsh go together. The rest waits.
         # free F0 (Ifan, 28 Nov 2026): "max_chars" a run keeps a month of weekly runs inside the 500,000 free characters
-        cap_chars = float(request().get("max_chars") or float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6)
+        if request().get("paid"):  # this run's cap and what is left of the month's £15-20, whichever is less
+            pounds = min(float(request().get("max_pounds", 15)), float(request().get("month_pounds", MONTH_CAP)) - spent_this_month())
+            cap_chars = max(pounds, 0) / POUNDS_PER_MILLION * 1e6
+        else:
+            cap_chars = float(request().get("max_chars") or float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6)
         if sum(L.chars(by_id[x], lang) for x, lang in js) > cap_chars:
             ids = sorted({x for x, _ in js}, key=lambda x: (x not in {s["id"] for s in F.STORIES}, bool(L.MANIFEST.get(x)), x))
             keep, used = set(), 0
@@ -435,6 +455,17 @@ def main():
         return
     if cmd == "cap":  # stop a run that would cost more than "max_pounds" in listen_request.json (default £15)
         p = json.load(open(sys.argv[2], encoding="utf-8"))
+        if request().get("paid"):  # the paid key: this run's cap, and never past the month's cap; the spend is logged
+            cap = min(float(request().get("max_pounds", 15)), float(request().get("month_pounds", MONTH_CAP)) - spent_this_month())
+            print(f"This run on the PAID key: {p['count']} files, {p['chars']:,} characters, about £{p['pounds']:.2f} "
+                  f"(£{spent_this_month():.2f} spent this month; this run may spend £{max(cap, 0):.2f}).")
+            if p["pounds"] > cap or p["pounds"] <= 0:
+                raise SystemExit("STOPPED: over the cap. Nothing was recorded.")
+            log = json.load(open(SPEND, encoding="utf-8")) if os.path.exists(SPEND) else {}
+            log[time.strftime("%Y-%m")] = round(spent_this_month() + p["pounds"], 2)
+            with open(SPEND, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(log, f, indent=1)
+            return
         if request().get("max_chars"):  # the free F0 key: nothing to pay, only the free characters to keep within
             mc = int(request()["max_chars"])
             print(f"This run: {p['count']} files, {p['chars']:,} characters on the FREE Azure key (cap {mc:,} a run, £0).")
