@@ -100,7 +100,7 @@ D = {   # English search descriptions
     "town-blaenau-ffestiniog.html": "The slate town that roofed the world in the 1800s, and still speaks Welsh. Blaenau Ffestiniog’s quarries, people and World Heritage story.",
     "town-rhayader.html": "The Lord Rhys built a castle at Rhayader in 1177 and Rebecca broke its toll gates in 1843. The history of Rhaeadr Gwy, the first town on the Wye.",
     "event-the-britannia-bridge.html": "Robert Stephenson’s tubular iron bridge of 1850 carried the railway over the Menai Strait to Môn. How it was built, the fire of 1970, and today.",
-    "town-pontypridd.html": "William Edwards’s bridge of 1756 was the longest single-arch bridge in the world, and Hen Wlad Fy Nhadau was written here in 1856. Pontypridd’s history.",
+    "town-pontypridd.html": "William Edwards’s bridge of 1756 was the longest single-arch stone bridge in Britain, and Hen Wlad Fy Nhadau was written here in 1856. Pontypridd’s history.",
     "town-barry.html": "Barry Docks, opened in 1889, were for a time the greatest coal-exporting port in the world. The history of Barry (Y Barri) in the Vale of Glamorgan.",
     "place-chirk.html": "Chirk Castle, Castell y Waun: a border castle of the 1290s above the Ceiriog valley, home of the Myddeltons since 1595. Its history and what to see.",
     "person-yr-arglwydd-rhys.html": "Rhys ap Gruffudd, the Lord Rhys, ruled Deheubarth for forty years, built castles and held the first eisteddfod at Cardigan in 1176. His life.",

@@ -88,12 +88,19 @@
     });
   }
   var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4, text: 2, book: 2 };
+  var WB = {};
+  function wb(t, w) {
+    var r = WB[w] || (WB[w] = [new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)"), new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z]{0,5}([^a-z0-9]|$)")]);
+    return r[0].test(t) ? 3 : r[1].test(t) ? 0.5 : -1;
+  }
   function score(x, alts) {  // alts: the spellings one query word may take; best one counts
     var best = -1;
     alts.forEach(function (w) {
       /* a whole word counts most; a short word (3 letters or fewer) at the start of a longer one counts little, so "glo" finds
          coal before Cyngen Glodrydd (outside review, 28 Nov 2026, item 9) */
-      var s = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? (w.length > 3 ? 10 : 1.5) : x.n.indexOf(w) >= 0 ? (w.length > 3 ? 6 : 1) : x.m.indexOf(w) >= 0 ? 2 : -1;
+      var s = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? (w.length > 3 ? 10 : 1.5) : x.n.indexOf(w) >= 0 ? (w.length > 3 ? 6 : -1) : x.m.indexOf(w) < 0 ? -1 : w.length > 3 ? 2 : wb(x.m, w);
+      /* a short word in the description counts only as a whole word (3), or a short word starting with it (0.5, "glofa", "glowyr"): "glo" no longer
+         brings in every page with "gloyw" or "glodforir" inside a word (outside review, 29 Nov 2026, item 3) */
       if (s > best) best = s;
     });
     return best;

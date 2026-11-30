@@ -37,6 +37,11 @@ CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church")
 for _c in CATHEDRALS:
     FILES.append(importlib.import_module("place_long_cathedral_" + _c))
 
+# The hillforts that can be ten-minute reads (Ifan, 29 November 2026), one file per fort: place_long_hillfort_<place>.py
+HILLFORTS = ("mynydd_y_gaer",)
+for _c in HILLFORTS:
+    FILES.append(importlib.import_module("place_long_hillfort_" + _c))
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in _m.LONG.items():
