@@ -7,16 +7,16 @@ How: one file per place, `src/place_long_cathedral_<placeid>.py`, listed in `CAT
 (St Davids is the model). An existing place page is rebuilt there and its old LONG/GROW entry deleted; a new place needs
 a place line first (src/data.py or places2/3, with picture). Words in brackets = English words on the page on 28 Nov.
 
-## Cathedrals (9): 2 done, 4 on the site but short, 3 to add
+## Cathedrals (9): all done 30 Nov 2026
 - [x] St Davids (places/stdavids) DONE 28 Nov, 10 min
 - [x] Llandaf (places/llandaf) DONE 28 Nov, 10 min
 - [x] St Asaph, Llanelwy (places/llanelwy) DONE 30 Nov, 10 min
 - [x] Bangor (places/bangor) DONE 30 Nov, 10 min
 - [x] Brecon (places/brecon-cathedral) DONE 30 Nov, 10 min
 - [x] Newport, St Woolos / Gwynllyw (places/newport-cathedral) DONE 28 Nov, 10 min
-- [ ] Cardiff, Metropolitan Cathedral of St David, Catholic (new)
-- [ ] Wrexham, Our Lady of Sorrows, Catholic (new)
-- [ ] Swansea, St Joseph's, Catholic (new)
+- [x] Cardiff, Metropolitan Cathedral of St David, Catholic (places/cardiff-rc-cathedral) DONE 30 Nov, 10 min
+- [x] Wrexham, Our Lady of Sorrows, Catholic (places/wrexham-rc-cathedral) DONE 30 Nov, 10 min
+- [x] Swansea, St Joseph's, Catholic (places/swansea-rc-cathedral) DONE 30 Nov, 10 min
 
 ## Abbeys (Cistercian and others): 11 on the site, 9 to add
 - [ ] Tintern (places/tintern, 801)

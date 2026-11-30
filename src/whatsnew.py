@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Catholic Cathedrals of Wales: Cardiff, Wrexham and Swansea", "Eglwysi Cadeiriol Catholig Cymru: Caerdydd, Wrecsam ac Abertawe",
+     "Three new ten-minute pages in English and Cymraeg: St David’s Metropolitan Cathedral in Cardiff, named for the patron saint of Wales and rebuilt after the bombs of 1941; Our Lady of Sorrows in Wrexham, with the shrine of St Richard Gwyn; and St Joseph’s on Greenhill in Swansea, built by the Benedictines.",
+     "Tair tudalen ddeng munud newydd yn Saesneg a Chymraeg: Eglwys Gadeiriol Fetropolitan Dewi Sant yng Nghaerdydd, a enwyd ar ôl nawddsant Cymru ac a ailgodwyd wedi bomiau 1941; Mair Ofidus yn Wrecsam, gyda chysegrfa Sant Richard Gwyn; a Sant Joseff ar Greenhill yn Abertawe, a godwyd gan y Benedictiaid.",
+     "place-cardiff-rc-cathedral.html"),
     ("2026-11-30", "Five Lives from the 1400s and Four Stone Tombs", "Pum Bywyd o'r 1400au a Phedwar Beddrod Carreg",
      "New pages in English and Cymraeg: John Trefor, Owain Glyndŵr's bishop of St Asaph; Gruffudd ap Nicolas of Dinefwr; Dafydd ab Ifan ab Einion, who held Harlech to the last; the poets Dafydd Nanmor and Dafydd Llwyd of Mathafarn; and the stone tombs of the first farmers at Dyffryn Ardudwy, Capel Garmon, St Lythans and Carreg Coetan Arthur.",
      "Tudalennau newydd yn Saesneg a Chymraeg: John Trefor, esgob Llanelwy dan Owain Glyndŵr; Gruffudd ap Nicolas o Ddinefwr; Dafydd ab Ifan ab Einion, a ddaliodd Harlech hyd y diwedd; y beirdd Dafydd Nanmor a Dafydd Llwyd o Fathafarn; a beddrodau carreg y ffermwyr cyntaf yn Nyffryn Ardudwy, Capel Garmon, Llwyneliddon a Charreg Coetan Arthur.",
