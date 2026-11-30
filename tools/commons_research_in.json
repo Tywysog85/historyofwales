@@ -1,14 +1,18 @@
 {
  "branch": "claude/project-thread-2ef22y",
- "out": "_research/brianne",
- "per_search": 12,
+ "out": "_research/dams1",
+ "per_search": 10,
  "categories": [
-  "Category:Llyn Brianne"
+  "Category:Claerwen Dam",
+  "Category:Llyn Clywedog",
+  "Category:Llyn Brenig"
  ],
  "searches": [
-  "Llyn Brianne dam filetype:bitmap",
-  "Llyn Brianne reservoir filetype:bitmap",
-  "Soar-y-Mynydd chapel filetype:bitmap"
+  "Claerwen dam filetype:bitmap",
+  "Clywedog dam filetype:bitmap",
+  "Llyn Brenig filetype:bitmap",
+  "Dolgarrog dam disaster filetype:bitmap",
+  "Llyn Eigiau dam filetype:bitmap"
  ],
  "max": 300
 }
