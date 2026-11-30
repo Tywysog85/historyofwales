@@ -51,17 +51,14 @@ Pages:
 - Museums (all in Wales).
 - Musicians and choirs: Katherine Jenkins, Bronwen Lewis, Tom Jones, Shirley Bassey, Bonnie Tyler, Charlotte Church, Bryn Terfel, Shakin' Stevens, Stereophonics, Manic Street Preachers, Duffy, Dafydd Iwan, Max Boyce.
 - Sport bodies and sports people.
-- People still missing: Arthur, Prince of Wales (son of Henry VII); Zephaniah Williams and William Jones (Chartists); Gareth Jones of Barry; Custennin Fendigaid; Paul Robeson and the Welsh miners; Dafydd Gam; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir.
+- People still missing: Arthur, Prince of Wales (son of Henry VII); William Jones (Chartist); Gareth Jones of Barry; Custennin Fendigaid; Paul Robeson and the Welsh miners; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir.
 - Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
 - Old texts (393), the ~20 permitted poems (editions credited), a check of every poem, the archive.org book hunt, the 3D render.
 - Civil War trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech), with the next set of six trails.
 
 Finding things and look of the site:
-- Twelve ages above the timeline, tap to jump (check if fully done).
 - Long pages: "In this chapter" contents and a short summary at the top.
 - Calmer reading surface (dark header, warm ivory page), dark mode optional.
-- Cadw's YouTube videos on the Videos page (English and Welsh).
-- Move the home page daily block (On this day, Did you know?, New on the site, Daily challenge) down to just above Play.
 - Bigger phone buttons, and a font preview (pictures only, for Ifan to choose).
 - Llys Rhosyr 3D fixes; bug fixes left from the third review.
 - Fix the broken outside links (124 at the 21 Nov count; the weekly PC check fixes them in batches).

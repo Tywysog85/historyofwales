@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### The Twelve Ages before Timeline everywhere (30 Nov 2026)
+- Ifan's order now: The Twelve Ages, then Timeline, everywhere. Four places hold it in `build.py`: `NAV_TOP`, `NAV_BIG` (Menu big list and the home words band), the phone `tabbar` in `nav()`, and the Wales in 10 end box (`w10-more`).
+- Before changing an order, grep both hrefs together (`index.html#chapters` and `timeline.html`) so no row is missed.
+
 ### Logo from the 3D scene (30 Nov 2026)
 Pieces of the home-page 3D are captured on their own with Playwright (swiftshader WebGL): wrap `HCL3.frame`/`HCD3.frame` to set summit, castle (`ground`) and dragon place/size/time, hide every other element, screenshot each canvas with `omitBackground`. The castle alone = difference of shots with `castle` true and false. `?sky=day&fire=1` gives the blue sky and steady fire.
 Flat shapes: trace a mask with `potracer` (pip; pass the inverted bitmap). Icons and `og.png`: `tools/logo/README.md`; scripts in project files `logo-options/work/`. `tools/make_images.js` is old: don't run it.
