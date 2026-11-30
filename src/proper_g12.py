@@ -116,7 +116,7 @@ CITES["g12-bbc-parys-hh"] = dict(short=("BBC Wales", "BBC Cymru"), t="History Hu
     url="https://web.archive.org/web/20050410190306/http://www.bbc.co.uk/wales/historyhunters/locations/pages/1_3_parys_mountain.shtml", lang="en")
 
 CITES["g12-bbc-parys-nw"] = dict(short=("BBC Wales", "BBC Cymru"), t="North West Wales History: Amlwch Port and Parys Mountain",
-    by=("BBC North West Wales (Gwynedd) history pages (archived)", "Tudalennau hanes BBC Gogledd Orllewin Cymru (archif)"),
+    by=("BBC North West Wales history pages (archived)", "Tudalennau hanes BBC Gogledd Orllewin Cymru (archif)"),
     note=("Parys Mountain lies south of Amlwch; under Thomas Williams, ‘Twm Chwarae Teg’, the Amlwch mines became the world’s most important producers of copper, sheathing Nelson’s men-of-war and minting their own coinage; an Act of Parliament of 1793 allowed the port to be deepened, widened and regulated; Parys is one of only three sites in Wales with evidence of copper mining in the Bronze Age and Roman times; a guide leaflet leads visitors on a marked trail around the mountain, and the site has been used as a set for science-fiction films, among them Doctor Who.",
           "Saif Mynydd Parys i’r de o Amlwch; dan Thomas Williams, ‘Twm Chwarae Teg’, daeth mwynfeydd Amlwch yn gynhyrchwyr copr pwysicaf y byd, gan orchuddio llongau rhyfel Nelson a bathu eu harian eu hunain; caniataodd Deddf Seneddol yn 1793 ddyfnhau, lledu a rheoleiddio’r porthladd; mae Parys yn un o dri safle yn unig yng Nghymru lle ceir tystiolaeth o gloddio copr yn Oes yr Efydd a chyfnod y Rhufeiniaid; mae taflen yn tywys ymwelwyr ar lwybr o gwmpas y mynydd, a defnyddiwyd y safle ar gyfer ffilmiau ffuglen wyddonol, yn eu plith Doctor Who."),
     url="https://web.archive.org/web/20060525183420/http://www.bbc.co.uk/wales/northwest/sites/history/pages/parysmountain.shtml", lang="en")
@@ -302,7 +302,7 @@ CITES["g12-cu-bala"] = dict(short=("Cardiff University", "Prifysgol Caerdydd"), 
           "Gellir ystyried Mary Jones, y mae hanes ei thaith i’r Bala yn 1800 i gael Beibl gan Thomas Charles wedi’i adrodd mewn tua deugain iaith, yn Gymraes enwocaf y byd o hyd yn y diwylliant Cristnogol poblogaidd; edrychir ar Ann Griffiths a Mary Jones yn eu perthynas â’u mentor mawr, Thomas Charles o’r Bala."),
     url="https://www.anngriffiths.cardiff.ac.uk/bible.html", url_cy="https://www.anngriffiths.cardiff.ac.uk/beibl.html")
 
-CITES["g12-newales-statue"] = dict(short=("North East Wales (Clwyd)", "Gogledd Ddwyrain Cymru (Clwyd)"), t="Owain Glyndwr Statue, Corwen",
+CITES["g12-newales-statue"] = dict(short=("North East Wales", "Gogledd Ddwyrain Cymru"), t="Owain Glyndwr Statue, Corwen",
     by=("North East Wales tourism (northeastwales.wales)", "Twristiaeth Gogledd Ddwyrain Cymru (northeastwales.wales)"),
     note=("On the town square at Corwen stands a statue of Owain Glyndŵr galloping on his armoured horse, a work by the Chester sculptor Colin Spofforth, unveiled in 2007; Owain, who came from a village near Corwen, is celebrated every year on 16 September and is counted one of Wales’s greatest heroes.",
           "Ar sgwâr tref Corwen saif cerflun o Owain Glyndŵr yn carlamu ar ei farch arfog, gwaith y cerflunydd Colin Spofforth o Gaer, a ddadorchuddiwyd yn 2007; dethlir Owain, a hanai o bentref ger Corwen, bob blwyddyn ar 16 Medi, ac fe’i cyfrifir yn un o arwyr mwyaf Cymru."),
@@ -345,13 +345,13 @@ CITES["g12-huk-invasion"] = dict(short=("Historic UK", "Historic UK"), t="The La
     url="https://www.historic-uk.com/HistoryUK/HistoryofWales/The-Last-Invasion-of-Britain/", lang="en")
 
 CITES["g12-bbc-jemima2013"] = dict(short=("BBC News, 2013", "BBC News, 2013"), t="Jemima Nicholas: Jacqui Scarr plays Fishguard heroine",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), 2013", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg), 2013"),
+    by=("BBC News, South West Wales, 2013", "BBC News, De-orllewin Cymru, 2013"),
     note=("Jemima Nicholas is said to have tricked the French into surrender by telling local women to dress in traditional Welsh costume; their red shawls and black hats were said to look like the red coats of the British Army; she is also said to have rounded up a dozen French soldiers with only a pitchfork; the surrender is said to have been negotiated at the Royal Oak in Fishguard.",
           "Dywedir i Jemima Nicholas dwyllo’r Ffrancwyr i ildio drwy ddweud wrth wragedd lleol am wisgo’r wisg Gymreig draddodiadol; dywedid bod eu siolau coch a’u hetiau du yn edrych fel cotiau coch Byddin Prydain; dywedir hefyd iddi ddal dwsin o filwyr Ffrengig heb ddim ond picfforch; dywedir i’r ildio gael ei drafod yn y Royal Oak yn Abergwaun."),
     url="https://www.bbc.co.uk/news/uk-wales-south-west-wales-22651112", lang="en")
 
 CITES["g12-bbc-jemima2006"] = dict(short=("BBC News, 2006", "BBC News, 2006"), t="Invasion heroine’s records find",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), 4 April 2006", "BBC News, De-orllewin Cymru, 4 Ebrill 2006"),
+    by=("BBC News, South West Wales, 4 April 2006", "BBC News, De-orllewin Cymru, 4 Ebrill 2006"),
     note=("Andrew Thomas found in the county record office at Haverfordwest a record of a Jemima Nicholas baptised in the parish of Mathry on 2 March 1755, daughter of William and Elinor Nicholas of Llanrhian; the Pembrokeshire archivist Nikki Bosworth said ‘I’m pretty sure it’s her’; Jemima, a Fishguard shoemaker, died in 1832 and is buried at St Mary’s Church in the town; in 1997 the Last Invasion Tapestry, 100 feet long and sewn by 78 volunteers, was made for the 200th anniversary.",
           "Cafodd Andrew Thomas yn yr archifdy sirol yn Hwlffordd gofnod o fedyddio Jemima Nicholas ym mhlwyf Mathri ar 2 Mawrth 1755, merch William ac Elinor Nicholas o Lanrhian; dywedodd archifydd Sir Benfro, Nikki Bosworth, ei bod ‘pretty sure it’s her’; bu farw Jemima, cryddes o Abergwaun, yn 1832, ac fe’i claddwyd yn Eglwys y Santes Fair yn y dref; yn 1997 gwnaed Tapestri’r Glaniad Olaf, 100 troedfedd o hyd ac wedi’i wnïo gan 78 o wirfoddolwyr, ar gyfer y daucanmlwyddiant."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_west/4874226.stm", lang="en")

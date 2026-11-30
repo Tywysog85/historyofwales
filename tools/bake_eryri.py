@@ -112,8 +112,8 @@ Image.fromarray((np.clip(col, 0, 1) ** (1 / 2.2) * 255).astype(np.uint8)).save(o
 
 rough = np.where(water, 0.12, 0.96 - 0.3 * sn)
 hm = resize(blur(det, 2.0), M, Image.BILINEAR)
-v = np.clip(hm * 56, 0, 65535).astype(np.uint16); rgb = np.zeros((M, M, 3), np.uint8); rgb[:, :, 0] = v >> 8; rgb[:, :, 1] = v & 255
-rgb[:, :, 2] = np.asarray(Image.fromarray((rough * 255).astype(np.uint8)).resize((M, M), Image.BILINEAR))
+v = (np.round(np.clip(hm * 56, 0, 65535) / 8) * 8).clip(0, 65535).astype(np.uint16); rgb = np.zeros((M, M, 3), np.uint8); rgb[:, :, 0] = v >> 8; rgb[:, :, 1] = v & 255
+# heights to the nearest 8/56 m (about 15 cm) and the blue channel left empty (nothing reads it): 342 KB down to 209 KB, no visible change (30 Nov 2026)
 Image.fromarray(rgb).save(out + '/eryri-h.webp', lossless=True, quality=100, method=6)  # lossless, so the heights come back exact
 print('max', det.max(), 'water px', water.sum(), 'lit', lit.mean(), 'snow', sn.mean())
 # phone copies at 1024 px (land3d.src.js loads them when the screen's short side is 600 px or less; outside review, 19 Nov 2026)

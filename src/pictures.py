@@ -1129,6 +1129,13 @@ for _pid, _file in _EPP.TOP.items():
 for _fig in _EPP.FIGS.values():
     if _fig[0] not in EXTRA:
         EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import eight_a as _E8PA, eight_b as _E8PB, eight_c as _E8PC  # the other eight new people (src/eight_a.py, _b, _c)
+for _m8 in (_E8PA, _E8PB, _E8PC):
+    for _pid, _file in _m8.TOP.items():
+        PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
+    for _fig in _m8.FIGS.values():
+        if _fig[0] not in EXTRA:
+            EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
 # R. W. Morgan (src/person_long_industrial_n.py, 20 November 2026); shown from Commons until fetch_photos keeps a copy
 PAGE["person-r-w-morgan.html"] = "c:Y Punch Cymraeg cartoon, April 1858.jpg"

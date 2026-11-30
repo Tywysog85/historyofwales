@@ -22,15 +22,15 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Gruffudd Llwyd (Sir) (d. 1335): soldier and leader in Gwynedd → https://historyofwales.cymru/en/people/gruffudd-llwyd (23 Nov)
 - [x] Siôn Cent (c. 1400–1430): poet → https://historyofwales.cymru/en/people/sion-cent (23 Nov)
 - [x] Gruffudd Young (c. 1370–1435): Owain Glyndŵr's chancellor → https://historyofwales.cymru/en/people/gruffudd-young (23 Nov)
-- [ ] John Trefor (d. 1410): bishop of St Asaph, Glyndŵr's ally
-- [ ] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth)
-- [ ] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr
-- [ ] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr
+- [x] John Trefor (d. 1410): bishop of St Asaph, Glyndŵr's ally (https://historyofwales.cymru/en/people/john-trefor, 30 Nov)
+- [~] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth) (skipped 30 Nov: no Dictionary article of their own)
+- [~] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
+- [~] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
 - [ ] Dafydd Gam (d. 1415): soldier, fell at Agincourt
-- [ ] Dafydd Nanmor (fl. 1450–1490): poet
-- [ ] Dafydd Llwyd of Mathafarn (c. 1395–1486): poet and prophet of Harri Tudur
-- [ ] Gruffudd ap Nicolas (fl. 1425–1456): leader in Deheubarth
-- [ ] Dafydd ab Ieuan ab Einion (fl. 1440–1468): held Harlech Castle
+- [x] Dafydd Nanmor (fl. 1450–1490): poet (https://historyofwales.cymru/en/people/dafydd-nanmor, 30 Nov)
+- [x] Dafydd Llwyd of Mathafarn (c. 1395–1486): poet and prophet of Harri Tudur (https://historyofwales.cymru/en/people/dafydd-llwyd-mathafarn, 30 Nov)
+- [x] Gruffudd ap Nicolas (fl. 1425–1456): leader in Deheubarth (https://historyofwales.cymru/en/people/gruffudd-ap-nicolas, 30 Nov)
+- [x] Dafydd ab Ieuan ab Einion (fl. 1440–1468): held Harlech Castle (https://historyofwales.cymru/en/people/dafydd-ab-ifan-ab-einion, 30 Nov)
 - [ ] Sir John Wynn of Gwydir (1553–1627): historian of the Gwydir family
 - [ ] Sir Richard Clough (c. 1530–1570): merchant, Royal Exchange
 - [ ] William Herbert, first Earl of Pembroke (of the second creation) (c. 1501–1570): statesman

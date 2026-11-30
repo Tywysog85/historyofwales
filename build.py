@@ -468,7 +468,7 @@ TAIL_JS = (f'<script src="site.js?v={_static_fp("site.js")}" defer></script>\n<s
            '<script>if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>\n'
            + (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' if GOATCOUNTER else ""))
 
-LANG_BOOT = '<script>(function(){var h=document.documentElement;h.classList.add("js");setTimeout(function(){if(!window.__site)h.classList.add("rv-all")},2500);try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}})()</script>'
+LANG_BOOT = '<script>(function(){var h=document.documentElement;h.classList.add("js");setTimeout(function(){if(!window.__site)h.classList.add("rv-all")},2500);try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}try{if(localStorage.getItem("hc-read")==="dark")h.classList.add("read-dark")}catch(e){}})()</script>'
 # LANG_TOGGLE swaps the words in place. Only pages without a Welsh twin keep it (the 404 page); welshpages.split() swaps it
 # for links to the other language's address. The choice is saved only when a reader presses a button, never just by visiting.
 LANG_TOGGLE = '''<script>(function(){var d=document.documentElement;function s(l,k){d.classList.toggle("cy",l==="cy");d.lang=l;document.getElementById("lang-en").setAttribute("aria-pressed",l==="en");document.getElementById("lang-cy").setAttribute("aria-pressed",l==="cy");if(k)try{localStorage.setItem("hc-lang",l)}catch(e){}}
@@ -1773,7 +1773,7 @@ def person_page(p):
         x = dict(id=f"person-{slug}", pEn=full["en"], pCy=full["cy"], figs=full.get("figs") or {}, mins=PRL.minutes(full))
         ids = head_ids(x)
         body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
-                + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
+                + story_toc(x, ids) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + PP.box(slug, bi, e) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
@@ -2645,7 +2645,7 @@ def head_ids(x):
     return out
 
 
-def story_toc(x, ids, label=("In this long read", "Yn yr erthygl hon")):
+def story_toc(x, ids, label=("In this chapter", "Yn y bennod hon")):   # "In this chapter": the site reads like a book (master list, 30 Nov 2026)
     """The compact contents list near the top of a long read: one link per section. Phones show it closed when it is
     long (site.js); a small bar at the foot of the screen then names the section being read and leads back here."""
     if len(ids) < TOC_MIN:
@@ -5607,6 +5607,15 @@ def ssr_people(slugs=None):
     return "".join(ssr_person(ppl[s]) for s in slugs if s in ppl) if slugs else "".join(ssr_person(p) for p in D.PEOPLE)
 
 
+def ssr_people_all(first=60):
+    """The People page: the first 60 cards (what app.js shows before "Show more"), then every other person as a plain link,
+    so the page is about 600 KB lighter on phones but readers without scripts, and search engines, still reach everyone
+    (speed check, 26 Nov 2026; done 30 Nov). app.js redraws the grid from data-people.js as soon as it runs."""
+    rest = D.PEOPLE[first:]
+    links = " · ".join(f'<a href="person-{p[0]}.html">{bi(p[3], p[4])}</a>' for p in rest)
+    return "".join(ssr_person(p) for p in D.PEOPLE[:first]) + (f'<p class="pp-rest">{links}</p>' if rest else "")
+
+
 def ssr_fact():
     f = F.FACTS[HOME_DAY % len(F.FACTS)]  # the same fact app.js picks for today
     return (f'<span class="l-en" lang="en">{CITE.linked(f[0], f[2])}</span><span class="l-cy" lang="cy">{CITE.linked(f[1], f[2], cy=True)}</span>')
@@ -6095,7 +6104,7 @@ def fill(fragment, active="", skip="#main", home=False):
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))
             .replace("__TODAY__", ssr_today()).replace("__FACT__", ssr_fact()).replace("__FACTHREF__", ssr_fact_href()).replace("__TLTEASER__", ssr_tl_teaser()).replace("__CHART__", ssr_chart()).replace("__CENSUSTABLE__", census_table())
             .replace("__BOOKS__", ssr_books()).replace("__ONLINE__", ssr_online()).replace("__WORDS__", ssr_words())
-            .replace("__PEOPLEHOME__", ssr_people(home_people())).replace("__PEOPLEALL__", ssr_people()).replace("__MAPTEASER__", ssr_map_teaser()).replace("__MAPCARDS__", map_link_cards()).replace("__STORIESMORE__", stories_more())
+            .replace("__PEOPLEHOME__", ssr_people(home_people())).replace("__PEOPLEALL__", ssr_people_all()).replace("__MAPTEASER__", ssr_map_teaser()).replace("__MAPCARDS__", map_link_cards()).replace("__STORIESMORE__", stories_more())
             .replace("__WALES__", geo["outline"]).replace("__GRAT__", ssr_grat()).replace("__PINS__", ssr_pins()).replace("__PLACECARD__", ssr_place_card())
             .replace("__EVIKEY__", EVID.key(bi)).replace("__NEWS__", news_strip()).replace("__LEGENDS__", "".join(legend_card(x) for x in home_legends())).replace("__PLAY__", play_cards(home=True)))
 
@@ -6719,6 +6728,23 @@ def home_data(data, towns):
         p["dEn"] = p["dCy"] = ""
         p.pop("vis", None)
     d["PPH"] = {k: v for k, v in d.get("PPH", {}).items() if k in feat}
+    for e in d.get("ERAS", []):  # the age pop-up shows the first two paragraphs, then "Open the full chapter page" (30 Nov 2026)
+        e["storyEn"], e["storyCy"] = e.get("storyEn", [])[:2], e.get("storyCy", [])[:2]
+    return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
+
+
+def people_data(data, towns):
+    """The People page's copy of data.js: every person in full, without the long words of events, places and ages it never shows
+    (about 300 KB lighter; speed check, 26 Nov 2026, done 30 Nov). Lists keep their places, emptied, so no index moves."""
+    d = json.loads(data)
+    for e in d.get("EVENTS", []):
+        if len(e) > 8:
+            e[7] = e[8] = ""
+    for p in d.get("PLACES", []):
+        p["dEn"] = p["dCy"] = ""
+        p.pop("vis", None)
+    for e in d.get("ERAS", []):
+        e["storyEn"] = e["storyCy"] = []
     return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
 
 
@@ -6758,6 +6784,9 @@ def shared_assets(pages):
                 if name == "index.html":  # the home page gets a lighter copy (home_data below); its Welsh twin is made from it
                     files["data-home.js"] = home_data(m.group(1), m.group(2))
                     src = "data-home.js"
+                elif name == "people.html":  # the People page too (people_data below; speed check, 26 Nov 2026)
+                    files["data-people.js"] = people_data(m.group(1), m.group(2))
+                    src = "data-people.js"
                 text = text[:m.start()] + f'<script src="{src}?v={_fp(files.get(src) or data_js)}" defer></script>\n<script src="app.js?v={_fp(app_js)}" defer></script>' + text[m.end():]
         pages[name] = text
     if data_js is not None:
@@ -6929,6 +6958,7 @@ style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
+import region_rule as REGION  # noqa: E402  (north-east Wales (Clwyd) and the rest)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
 import timetag as TIMETAG  # noqa: E402  (<time> only for real dates: src/timetag.py)
@@ -6944,6 +6974,7 @@ style += CITE.CSS
 style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
+style += read("reading.css")  # the calmer reading look: ivory page, dark page on a switch; bigger phone buttons (src/reading.css, 30 Nov 2026)
 
 
 def no_new_wikipedia():
@@ -7093,6 +7124,8 @@ def main():
     print(f"Pages on the site: {n_pages:,}")
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
+    pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
+    print(REGION.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
