@@ -1123,6 +1123,8 @@ from andragathius import CITES as _ANDR  # noqa: E402  (Andragathius, Arthur I, 
 from two_arthurs import CITES as _TWOA  # noqa: E402  (The Two King Arthurs, src/two_arthurs.py)
 S.update(_ANDR)
 S.update(_TWOA)
+from arthur_ii import CITES as _ART2  # noqa: E402  (Arthur II, src/arthur_ii.py)
+S.update(_ART2)
 S.update(_COPPEROPOLIS)
 from rebecca import CITES as _REBECCA  # noqa: E402  (Rebecca’s Roads, src/rebecca.py)
 S.update(_REBECCA)
