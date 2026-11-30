@@ -470,3 +470,11 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Print one plan, keyboard games (29 Nov 2026): lines 2513–2517
 - Site-search words in GoatCounter (29 Nov 2026): lines 2519–2521
 - Audit fixes of 29 Nov 2026: four small tools: lines 2523–2527
+- Adding a YouTube channel when watch pages are blocked (29 Nov 2026): lines 2529–2530
+- Bookshop.org buy links (29 Nov 2026): lines 2532–2535
+- Ten-minute top-ups: check which person an id means (29 Nov 2026): lines 2537–2540
+- Checking every Google page's title against its searches (29 Nov 2026): lines 2542–2544
+- Reordering the Menu and phone bottom bar (29 Nov 2026): lines 2546–2548
+- Short search words and slow-phone timing (30 Nov 2026): lines 2550–2552
+- A long read on a searched old poem, from sources the cloud can reach (30 Nov 2026, Cad Goddeu): lines 2554–2555
+- Lifelike dragon fire (30 Nov 2026): lines 2557–2560

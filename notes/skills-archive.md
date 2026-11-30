@@ -2525,3 +2525,36 @@ For a place the site already covers (e.g. Llanwddyn), grep `src/` for its cite k
 - A battle linked from a place where it wasn't fought: add it to `CONNECTED` in `src/battlepages.py` (own label, "Events connected with this place").
 - A second special-dates plan on a day out: `DECEMBER` in `src/visitplan.py` (same shape as `WINTER`).
 - Source chips work without scripts: `cites.chip()` adds a `<noscript>` link per source; quiz-sheet tradition notes are `QUIZ_TRAD` in `build.py`.
+
+### Adding a YouTube channel when watch pages are blocked (29 Nov 2026)
+`yt-dlp --flat-playlist -J <channel>/videos` still lists ids, titles and lengths, but watch pages now answer the cloud with Google's "sorry" page, so dates come only from the RSS feed (`feeds/videos.xml?channel_id=`, newest 15); older videos go in with no `date` (the page then shows only the length). Leave out non-history videos, add the blurb to `VIDEO_BLURBS`, and change "five/six channels" wording in `videos_page()`.
+
+### Bookshop.org buy links (29 Nov 2026)
+- In-print books get a "Buy the books behind this page" card above the reference list: add a line (author part, exact refs title, ISBN-13) to `BOOKS` in `src/bookshop.py`.
+- Links are `https://uk.bookshop.org/a/18907/<ISBN>` (18907 = Ifan's affiliate ID); `rel="sponsored"`; the card says the site earns a small amount.
+- Bookshop.org blocks the cloud (403), so check new ISBNs some other way (ISBN-13 check digit at least).
+
+### Ten-minute top-ups: check which person an id means (29 Nov 2026)
+- Some ids are not who the name suggests: `person:gwalchmai` is Arthur's nephew Gwalchmai ap Gwyar; the poet is `gwalchmai-ap-meilyr` (see `src/people2k.py`). Read the built page (`page.py people/<id>`) before briefing helpers.
+- Event keys are the exact title in `src/events2.py`/`data.py` (`event:Urien besieges Lindisfarne`, lower-case b), not the Title-Cased h1.
+- Battle titles in `src/seo_gsc.py` use the page's slug (`battle-korea.html`), not the battle id (`korea1951`).
+
+### Checking every Google page's title against its searches (29 Nov 2026)
+- Union of all Search Console pages: `notes/searchconsole-latest.json` plus the weekly copies in the project folder `search-reports/data/` (the site began showing ~16 Nov). Build once, read each page's `<title>` and description from `_site`, flag: no sentence end (Google cuts "…"), under 80 characters, bare "Name · History of Wales", and searches whose words are not in any title.
+- Searches in Cymraeg for English pages (Cas-gwent, Aberdaugleddau): put the Welsh name in brackets in the English title. Leave good titles alone (core update: no churn). New batch at the end of `src/seo_gsc.py` (T12/D12/TC12/DC12).
+
+### Reordering the Menu and phone bottom bar (29 Nov 2026)
+- Phone bottom bar: `tabbar` in `nav()` in `build.py` (the `tab(...)` calls, left to right). Menu big list and the home words band: `NAV_BIG` order; old top-bar order: `NAV_TOP`.
+- Swap all three together so phone and PC agree (Timeline now before The Twelve Ages). Home cards (`index` cards) are Ifan's own order: leave them unless he asks.
+
+### Short search words and slow-phone timing (30 Nov 2026)
+- `src/static/search.js` `wb()`: a 1–3 letter word matches a description only as a whole word (3) or a short word starting with it (0.5); mid-word hits are dropped. Welsh "glo": 168 results to 112, coal pages first.
+- Slow-phone check: Playwright + CDP `Network.emulateNetworkConditions` (1.6 Mbps, 150 ms) and `Emulation.setCPUThrottlingRate` 4, gzip served; read first-contentful-paint. Big directories (picture credits 950 KB, cy/pobl 900 KB) painted in 1.8–2.5 s, like an ordinary page, so left as they are.
+
+### A long read on a searched old poem, from sources the cloud can reach (30 Nov 2026, Cad Goddeu)
+When a site search has no page of its own, give it a long read titled with the searched words first (`src/cadgoddeu.py`: CITES, FIGS, P_EN/P_CY paired line by line, STORY, REFS) and link it from the poem's Library page and its book. archive.org `_djvu.txt` works for Skene (`fourancientbooks01skenuoft`, `02`), Edward Davies 1809 (`mythologyritesof00davirich`), Nash 1858; university repositories (e.g. repository.uwtsd.ac.uk) give whole theses as PDF (`pdftotext -layout`). Commons is 429 from the cloud, so take pictures already in `src/photo_files.json` (local copies) as FIGS tuples.
+
+### Lifelike dragon fire (30 Nov 2026)
+- `flames()` in `src/app.js` paints the home dragon's fire on its small canvas (320x128, handed to `hero3d.js` as a glowing sheet; no bundle rebuild needed). It is ~64 soft "puffs" that fly out, grow and cool white→yellow→orange→red (pre-drawn gradient pictures, stamped with `drawImage` and `lighter` blending), a ragged two-pass core tongue (wide soft + narrow bright, so the edge looks soft without a blur filter) and ~22 sparks that drift up.
+- Turbulence is `wob()` (three sines at unrelated speeds); keep every puff inside ±31 units or it is cut off at the canvas edge. The firelight on the dragon flickers via `fireGlow()` passed as `fire` to `HCD3.frame`.
+- Try changes fast without the 3D: draw `flames()` on a plain page with Playwright (no WebGL), then check the real page with `?sky=night&fire=1` under swiftshader. Cost ~0.25 ms a frame, only while it breathes.
