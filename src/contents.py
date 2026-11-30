@@ -67,7 +67,7 @@ def add(name, doc):
         items.append((hid, t))
     out.append(body[last:])
     body = "".join(out)
-    lab = "Ar y dudalen hon" if cy else "On this page"
+    lab = "Yn y bennod hon" if cy else "In this chapter"   # the site reads like a book (master list, 30 Nov 2026)
     n = len(items)
     lis = "".join(f'<li><a href="#{i}">{html.escape(t, quote=False)}</a></li>' for i, t in items)
     toc = (f'<nav class="toc page-toc" id="contents" aria-label="{lab}"><details open><summary><b>{lab}</b> '
