@@ -44,6 +44,8 @@ import fivepeople as _FIVEPE
 ALL = ALL + _FIVEPE.PEOPLE  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins (src/fivepeople.py)
 import eightpeople as _EIGHTPE
 ALL = ALL + _EIGHTPE.PEOPLE  # the eight new people of the week of 30 Nov 2026 (src/eightpeople.py)
+import eight_a as _E8A, eight_b as _E8B, eight_c as _E8C  # the other eight new people, 30 Nov 2026 (src/eight_a.py, _b, _c)
+ALL = ALL + _E8A.PEOPLE + _E8B.PEOPLE + _E8C.PEOPLE
 import civilwar as _CWPE
 ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE

@@ -110,6 +110,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `/mnt/project-files/dwb-coflein/helper-brief.md`. Texts come from the PC by Remote Control into `_research/<day>/` (the Dictionary A–Z browse pages give article ids; Coflein gives scripts a 403, its built-in browser works; Commons wants ~8 s between requests). Skip anyone with no Dictionary article of their own (mark `- [~]`). Cadw sites keep the id `src/visitplan.py` already gives them; swap the `c-` stop for the new page. Launch worktree helpers from inside the repo folder (from `/home/user` they fail: "not in a git repository"). A running Remote Control session can't be sent new jobs from the thread: ask for pictures with `tools/pc_jobs.json` (`"do": ["photos"]`) and delete it before merging.
 
 
+### The ivory reading page and its dark switch (30 Nov 2026)
+- `src/reading.css` (loaded after a11y.css): `.prose` and `.story` get an ivory page with the site's colour variables set again inside it, so links, sources and tables follow; `.cite-pop` inside sets the dark ones back.
+- `html.read-dark` (head script reads localStorage "hc-read") brings back the dark page; the switch is made by site.js above the first `.prose`/`.story`.
+- Contents boxes now read "In this chapter" / "Yn y bennod hon" (`story_toc`, `src/contents.py`). Phone buttons 48 px with 1rem words.
+
 ### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
 - `src/region_rule.py` (run by build.py on every page): the first "north-east Wales" / "gogledd-ddwyrain Cymru" in a paragraph gets "(Clwyd)", and north-west (Gwynedd), south-west (Dyfed), south-east (Gwent and Morgannwg). Skips headings, links, quotes, source titles, a "(" already there, and paragraphs that already name the region or its counties. Never put the region inside a source's own title (BBC "South East Wales" is a name).
 - People page: `ssr_people_all()` writes 60 cards and the rest as plain links; `people_data()` gives it `data-people.js` (events, places and age stories emptied). 2.8 MB to 1.7 MB on a phone.
@@ -155,6 +160,11 @@ Setting a Worker secret from PowerShell: piping (`echo $k | wrangler secret put`
 - Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
 - Every merge clashes in `src/whatsnew.py`: keep both NEWS lines, then merge main again just before the PR.
 
+### Ten-minute top-ups (30 Nov 2026, Glyndŵr and Llywelyn pages)
+- Same `src/five_<batch>.py` format; name the file `five_ten<batch>.py` so it may add to a page an earlier five file already topped up.
+- Target 2,250 built English words (`short_reads.words`); helpers validate with a script that reports words added against that need (+30 spare).
+- 3 helpers × 9 pages a round took about 25 minutes. Check each round's list against other threads first (hillforts, castles, saints own their pages); drop a clash with `ADD.pop("<kind:key>", None)`.
+
 ### One of Ifan's models taking an old court tour's own address (30 Nov 2026, Garth Celyn)
 - Give the model the old court's id (`aber`), so it takes `court-aber.html` (/en/3d/aber) and every old link still works; add the id to `RETIRED` in `src/courts.py`. No redirects needed.
 - No `<id>-preview.jpg`? Use a picture from his `outputs/improvement-gallery/` (copy it as `<id>-preview.jpg` in a scratch folder with a link to the html, then run `tools/add_recon.py` on that folder).
@@ -163,6 +173,7 @@ Setting a Worker secret from PowerShell: piping (`echo $k | wrangler secret put`
 
 ### A batch of new people pages, and old books that answer the cloud (30 Nov 2026, Zephaniah Williams, Dafydd Gam)
 New people copy `src/fivepeople.py`: entries, FIGS and TOP in `src/eightpeople.py` (added to `ALL` in `people2.py`, pictures in `pictures.py`), the ten-minute text in `src/person_long_eight.py` (listed in `person_long.py`), cross-links in `SEE` in `src/constantine.py`. Check an id is free first (`gwladys` is the saint). Reuse cite keys already in the site (`bt3-gam-dwb`, `mm-nicolas`, `g76-dwb-zephaniah`). archive.org `_djvu.txt` downloads work from the cloud for big books: Gurney's Newport trials `trialjohnfrostf00gurngoog`, Theophilus Jones's Brecknock (Glanusk, 1909) `historyofcountyo01jone`/`02jone`, Nicolas's Agincourt `historyofbattl00nico`. The ADB and the Companion to Tasmanian History block the cloud.
+For many people at once: give each helper one self-contained module (`src/eight_a.py`: PEOPLE, FIGS, TOP, CITES, LONG) with picture names found first in the PC's browser; every TOP picture must also be in FIGS (or the build stops with a KeyError), and a new person's page must replace any On This Day link to an older page (the build stops otherwise).
 
 ### A new museum page and the Museums hub (30 Nov 2026)
 Museum place pages go in `src/museums.py` (map entry, links, people, gallery picture in `PAGE_PICS`; places3.py and pictures.py read it), the text in a `src/place_long_<era>_*.py` file. The hub `src/museumshub.py` (museums.html) lists them in `GROUPS`; museums already on the site under other ids (stfagans, bigpit, margam, waterfront-museum, wool-museum) are only linked. Pictures: use a `g:<gallery id>` from `src/gallery_photos.py` when one fits, so no Commons fetch is needed. Find reusable source chips with `cites.S` (all chips, by key): grep their titles and urls before researching afresh.

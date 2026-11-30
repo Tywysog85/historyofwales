@@ -468,7 +468,7 @@ TAIL_JS = (f'<script src="site.js?v={_static_fp("site.js")}" defer></script>\n<s
            '<script>if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>\n'
            + (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' if GOATCOUNTER else ""))
 
-LANG_BOOT = '<script>(function(){var h=document.documentElement;h.classList.add("js");setTimeout(function(){if(!window.__site)h.classList.add("rv-all")},2500);try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}})()</script>'
+LANG_BOOT = '<script>(function(){var h=document.documentElement;h.classList.add("js");setTimeout(function(){if(!window.__site)h.classList.add("rv-all")},2500);try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}try{if(localStorage.getItem("hc-read")==="dark")h.classList.add("read-dark")}catch(e){}})()</script>'
 # LANG_TOGGLE swaps the words in place. Only pages without a Welsh twin keep it (the 404 page); welshpages.split() swaps it
 # for links to the other language's address. The choice is saved only when a reader presses a button, never just by visiting.
 LANG_TOGGLE = '''<script>(function(){var d=document.documentElement;function s(l,k){d.classList.toggle("cy",l==="cy");d.lang=l;document.getElementById("lang-en").setAttribute("aria-pressed",l==="en");document.getElementById("lang-cy").setAttribute("aria-pressed",l==="cy");if(k)try{localStorage.setItem("hc-lang",l)}catch(e){}}
@@ -1773,7 +1773,7 @@ def person_page(p):
         x = dict(id=f"person-{slug}", pEn=full["en"], pCy=full["cy"], figs=full.get("figs") or {}, mins=PRL.minutes(full))
         ids = head_ids(x)
         body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
-                + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
+                + story_toc(x, ids) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + PP.box(slug, bi, e) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
@@ -2645,7 +2645,7 @@ def head_ids(x):
     return out
 
 
-def story_toc(x, ids, label=("In this long read", "Yn yr erthygl hon")):
+def story_toc(x, ids, label=("In this chapter", "Yn y bennod hon")):   # "In this chapter": the site reads like a book (master list, 30 Nov 2026)
     """The compact contents list near the top of a long read: one link per section. Phones show it closed when it is
     long (site.js); a small bar at the foot of the screen then names the section being read and leads back here."""
     if len(ids) < TOC_MIN:
@@ -6974,6 +6974,7 @@ style += CITE.CSS
 style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
+style += read("reading.css")  # the calmer reading look: ivory page, dark page on a switch; bigger phone buttons (src/reading.css, 30 Nov 2026)
 
 
 def no_new_wikipedia():
