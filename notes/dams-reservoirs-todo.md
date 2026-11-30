@@ -14,10 +14,10 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 
 ### Tier 1: the big and the historic (first)
 - [x] Llyn Brianne, live 28 Nov: /en/places/brianne (1972; the tallest dam in Britain, about 90 m; feeds the Tywi for Swansea and Llanelli)
-- [ ] Claerwen (1952; opened by Queen Elizabeth II, one of her first duties as Queen)
-- [ ] Llyn Clywedog (1967; tall concrete buttress dam; the 1966 bomb on the works)
-- [ ] Llyn Brenig (1976; the Bronze Age cairns dug before the flooding)
-- [ ] Llyn Eigiau and the Dolgarrog dam disaster (2 Nov 1925; 16 dead)
+- [x] Claerwen (1952; opened by Queen Elizabeth II, one of her first duties as Queen), live 30 Nov: /en/places/claerwen
+- [x] Llyn Clywedog (1967; tall concrete buttress dam; the 1966 bomb on the works), live 30 Nov: /en/places/clywedog
+- [x] Llyn Brenig (1976; the Bronze Age cairns dug before the flooding), live 30 Nov: /en/places/brenig
+- [x] Llyn Eigiau and the Dolgarrog dam disaster (2 Nov 1925; 16 dead), live 30 Nov: /en/places/eigiau
 - [ ] Llyn Trawsfynydd (1928 hydro lake; later the nuclear power station)
 - [ ] Ffestiniog pumped storage: Llyn Stwlan and Tanygrisiau (1963, the first big pumped storage in Britain)
 - [ ] Dinorwig power station, Marchlyn Mawr and Llyn Peris (1984, "Electric Mountain")
