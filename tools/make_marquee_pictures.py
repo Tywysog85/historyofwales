@@ -71,7 +71,7 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k, (src, box) in STRIPS.items():
         strip(src, box).save(os.path.join(OUT, k + ".webp"), quality=60, method=6)
-    flag().save(os.path.join(OUT, "dragons.webp"), quality=74, method=6)
+    flag().save(os.path.join(OUT, "dragons.webp"), quality=74, method=6)  # the Home card uses mq/home.webp, the logo scene (tools/logo/README.md)
     small_dragon()
     for f in sorted(os.listdir(OUT)):
         print(f, os.path.getsize(os.path.join(OUT, f)) // 1024, "KB")
