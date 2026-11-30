@@ -9,10 +9,14 @@
    visitor's browser made (pid), and deletes itself twelve weeks after the week ends. No IP addresses, names or
    emails are stored. Nicknames on the list in src/quiz_hidden.json are never shown.
 
-   GET  /listen/<release>/<file>.m4a   the spoken long reads and pages (src/listen.js) */
+   GET  /listen/<release>/<file>.m4a   the spoken long reads and pages (src/listen.js)
+   /forum/…                            the forum, every message checked by Ifan before it shows (src/forum.js) */
 import { DurableObject } from "cloudflare:workers";
 import GEN from "./gen.json";
 import { listen } from "./listen.js";
+import { forum, Forum } from "./forum.js";
+
+export { Forum };
 
 const ORIGINS = ["https://historyofwales.cymru", "https://www.historyofwales.cymru", "https://tywysog85.github.io", "http://localhost:8000", "http://127.0.0.1:8000"];
 const HIDDEN = new Set((GEN.hidden || []).map((s) => s.toLowerCase()));
@@ -120,6 +124,7 @@ export default {
     const url = new URL(req.url);
     if (url.pathname.startsWith("/listen/")) return listen(req, url);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
+    if (url.pathname.startsWith("/forum/")) return forum(req, env, url, { json, nickOk, rude, hashed });   // the forum (src/forum.js)
     const stub = (wk) => env.BOARD.get(env.BOARD.idFromName(wk));
 
     if (url.pathname === "/board" && req.method === "GET") {
