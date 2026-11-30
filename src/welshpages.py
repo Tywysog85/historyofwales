@@ -287,6 +287,19 @@ def _ld_lang(doc, lang, url, title=None, desc=None):
     return _LD.sub(fix, doc)
 
 
+SAME_WORDS_KINDS = ("library-", "text-")   # pages that print an old text in full, the same on both pages
+
+
+def _same_words(en, cy, share=0.6):
+    """True when most of the Welsh page's words (in runs of five) are on the English page too."""
+    def runs(doc):
+        m = re.search(r"<main\b.*?</main>", doc, re.S)
+        w = _html.unescape(re.sub(r"<[^>]+>", " ", _RAW.sub(" ", m.group(0) if m else doc))).lower().split()
+        return {" ".join(w[i:i + 5]) for i in range(len(w) - 4)}
+    c = runs(cy)
+    return bool(c) and len(c & runs(en)) >= share * len(c)
+
+
 def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
     """Return the pages with Welsh twins added under cy/. `pages` maps file name to finished HTML."""
     out = {}
@@ -316,7 +329,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         en = en.replace('<meta property="og:locale:alternate" content="cy_GB">\n', "", 1)
         # Bing reads the page language from this tag more than from hreflang (Ifan, 25 Nov 2026: English searchers to English pages)
         en = en.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta http-equiv="content-language" content="en">\n', 1)
-        out[name] = _ld_lang(en, "en", en_url)
+        out[name] = en = _ld_lang(en, "en", en_url)
 
         # Cymraeg
         cy = attr_lang(_strip_lang(doc, "l-en"), "cy")
@@ -371,6 +384,12 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                         '<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new (in English)" href="' + base_url + 'feed.xml">', 1)
         cy = cy.replace('<a class="btn" href="feed.xml">', '<a class="btn" href="feed-cy.xml" hreflang="cy" type="application/atom+xml">')
         cy = _cite_cy(cy, name, base_url, h1)
+        if name.startswith(SAME_WORDS_KINDS) and _same_words(en, cy):
+            # An old book or poem printed in full holds the same words on both pages (the old text and its English),
+            # so Google saw two copies and indexed neither well (Search Console, 30 Nov 2026: "Crawled - currently not
+            # indexed"). The Cymraeg copy now points Google to the English one; readers still have both.
+            out[name] = en.replace(alt, "", 1)
+            cy = cy.replace(f'<link rel="canonical" href="{cy_url}">\n' + alt, f'<link rel="canonical" href="{en_url}">\n', 1)
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out
