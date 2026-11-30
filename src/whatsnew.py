@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Edward II, Taken in the Hills of Glamorgan", "Edward II, a Ddaliwyd ym Mryniau Morgannwg",
+     "A new ten-minute long read: how Edward of Caernarfon fled into south Wales in 1326, trusted the Cymry at Neath Abbey, and was taken at Pant-y-Brâd near Llantrisant on 16 November, and the Welsh who stood by him to the end.",
+     "Darlleniad hir newydd deg munud: sut y ffodd Edward o Gaernarfon i dde Cymru yn 1326, ymddiried yn y Cymry yn Abaty Nedd, a’i ddal ym Mhant-y-Brâd ger Llantrisant ar 16 Tachwedd, a’r Cymry a safodd gydag ef hyd y diwedd.",
+     "event-the-capture-of-edward-ii-in-wales.html"),
     ("2026-11-30", "Fifty-nine more pages made fuller this morning", "Pum deg naw yn rhagor o dudalennau yn llawnach y bore yma",
      "Five-minute reads or more, in English and Cymraeg: Alun Lewis, Gillian Clarke, Tegid, Sir John Rhŷs, Griffith Jones, Martyn Lloyd-Jones, Elgar and Caradog of Llancarfan; the saints Dyfrig, Peulin, Edern, Eugrad, Elined, Deifer and Tegla; Gwydion and Matholwch; the kingdom of Gwent; Tŷ Mawr Wybrnant, Tintern, Dryslwyn, Bangor, Moridunum and Maen Achwyfan; y Beibl Bach, the first Welsh book, Madog’s voyage west, the Red Lady of Paviland, the Welsh Office and the Government of Wales Act; and battles from Arfderydd and Meigen to Moydog, Bosworth and Waterloo.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Alun Lewis, Gillian Clarke, Tegid, Syr John Rhŷs, Griffith Jones, Martyn Lloyd-Jones, Elgar a Charadog o Lancarfan; y seintiau Dyfrig, Peulin, Edern, Eugrad, Elined, Deifer a Thegla; Gwydion a Matholwch; teyrnas Gwent; Tŷ Mawr Wybrnant, Tyndyrn, Dryslwyn, Bangor, Moridunum a Maen Achwyfan; y Beibl Bach, y llyfr Cymraeg cyntaf, mordaith Madog i’r gorllewin, Dynes Goch Pafiland, y Swyddfa Gymreig a Deddf Llywodraeth Cymru; a brwydrau o Arfderydd a Meigen i Foydog, Bosworth a Waterloo.",
