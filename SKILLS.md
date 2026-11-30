@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
+- `src/region_rule.py` (run by build.py on every page): the first "north-east Wales" / "gogledd-ddwyrain Cymru" in a paragraph gets "(Clwyd)", and north-west (Gwynedd), south-west (Dyfed), south-east (Gwent and Morgannwg). Skips headings, links, quotes, source titles, a "(" already there, and paragraphs that already name the region or its counties. Never put the region inside a source's own title (BBC "South East Wales" is a name).
+- People page: `ssr_people_all()` writes 60 cards and the rest as plain links; `people_data()` gives it `data-people.js` (events, places and age stories emptied). 2.8 MB to 1.7 MB on a phone.
+- Home: `home_data()` keeps two paragraphs of each age story; `eryri-h.webp` heights rounded to 8/56 m, blue channel empty (342 to 204 KB; `tools/bake_eryri.py`).
+- Measure a page's weight: Playwright at iPhone 13, sum `response.body()` lengths, list the biggest files.
+
 ### Group B castles: map entries and photos in the castle's own file (30 Nov 2026)
 - Each `src/place_long_castle_bNN.py` can hold `PLACES = [(id, en, cy, era, lat, lon, year, "castle", "", dEn, dCy)]` and `PHOTOS = {id: (file, cap en, cap cy, credit)}`; `places2.py` and `photos.py` read b01–b30, so three helpers never edit the same shared file. Brief: `/mnt/project-files/castles-plan/group-b-brief.md`; 4 castles per helper, worktrees `/home/user/wt-bNN`.
 

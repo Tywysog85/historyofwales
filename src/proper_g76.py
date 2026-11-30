@@ -46,12 +46,12 @@ CITES["g76-guardian-gulbenkian"] = dict(short=("The Guardian, 2019", "The Guardi
           "St Fagans oedd yr enillydd Cymreig cyntaf ar wobr Amgueddfa’r Flwyddyn yn ei ffurf bresennol; “enillodd Amgueddfa Lofaol Cymru, y Pwll Mawr, ym Mlaenafon wobr Gulbenkian yn 2005”."),
     url="https://www.theguardian.com/culture/2019/jul/03/st-fagans-history-museum-wales-wins-art-fund-museum-of-the-year-2019", lang="en")
 CITES["g76-bbc-hafod-grant"] = dict(short=("BBC News", "BBC News"), t="Swansea’s Hafod Copperworks wins £540,000 grant",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg)", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg)"),
+    by=("BBC News, South West Wales", "BBC News, De-orllewin Cymru"),
     note=("The copperworks opened in 1810 and was the largest copper works in the world in the 19th century; it lies over 12 acres by the River Tawe and its remains are Grade II listed; it was owned by the Vivian family, and by 1886 Vivian and Sons employed 3,000 people, 1,000 of them at the site; it closed in 1980.",
           "Agorodd y gwaith copr yn 1810 a hwn oedd gwaith copr mwyaf y byd yn y 19eg ganrif; mae dros 12 erw ger afon Tawe ac mae ei olion yn rhestredig Gradd II; teulu Vivian oedd biau, ac erbyn 1886 roedd Vivian a’i Feibion yn cyflogi 3,000 o bobl, 1,000 ohonynt ar y safle; caeodd yn 1980."),
     url="https://www.bbc.co.uk/news/uk-wales-south-west-wales-15972879", lang="en")
 CITES["g76-bbc-hafod-preserve"] = dict(short=("BBC News", "BBC News"), t="Swansea Hafod copperworks preservation begins",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg)", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg)"),
+    by=("BBC News, South West Wales", "BBC News, De-orllewin Cymru"),
     note=("Preservation work began on the former laboratory and power house at the Hafod copperworks, two of the 12 Grade II listed buildings and structures on its 12-acre site by the Tawe; the works opened in 1810 and was the largest copper works in the world in the 19th century.",
           "Dechreuodd gwaith diogelu ar hen labordy a thŷ pŵer gwaith copr yr Hafod, dau o’r 12 adeilad a strwythur rhestredig Gradd II ar ei safle 12 erw ger afon Tawe; agorodd y gwaith yn 1810 a hwn oedd gwaith copr mwyaf y byd yn y 19eg ganrif."),
     url="https://www.bbc.co.uk/news/uk-wales-south-west-wales-24487743", lang="en")
@@ -71,7 +71,7 @@ CITES["g76-bbc-westgate-bullets"] = dict(short=("BBC News", "BBC News"), t="Newp
           "Archwiliodd arbenigwr drylliau ac Amgueddfa Casnewydd dyllau ym mhileri carreg Gwesty’r Westgate, a dywedodd rheolwr casgliadau’r amgueddfa “gallwn ddweud yn hyderus mai tyllau bwledi yw’r tyllau ym mhileri’r Westgate” o Wrthryfel y Siartwyr 1839; dymchwelwyd y gwesty yn 1884 a’i ailgodi ddwy flynedd yn ddiweddarach, ac mae hen bileri’r fynedfa yn awr y tu mewn i’r adeilad; mae’r elusen Our Chartist Heritage yn cynnal gŵyl Gwrthryfel Casnewydd, gyda gorymdaith ffaglau i Sgwâr y Westgate; cafodd y murlun Siartaidd a ddymchwelwyd yn 2013 ei ddisodli mewn man arall yn y ddinas chwe blynedd yn ddiweddarach."),
     url="https://www.bbc.co.uk/news/uk-wales-67397809", lang="en")
 CITES["g76-bbc-mural-flynn"] = dict(short=("BBC News", "BBC News"), t="Newport Chartist mural: Protest as demolition takes place",
-    by=("BBC News, South East Wales (Gwent and Morgannwg)", "BBC News, De-ddwyrain Cymru (Gwent a Morgannwg)"),
+    by=("BBC News, South East Wales", "BBC News, De-ddwyrain Cymru"),
     note=("On the loss of the Chartist mosaic off John Frost Square, Newport West MP Paul Flynn said there were Chartist statues in the middle of the city and another mural, and that Chartism was “a whole series of ideas and aspirations, principles that will continue to be commemorated in Newport”; the council said it was working towards a new commemoration in a more accessible place.",
           "Am golli’r mosaig Siartaidd oddi ar Sgwâr John Frost, dywedodd Paul Flynn, AS Gorllewin Casnewydd, fod cerfluniau Siartaidd yng nghanol y ddinas a murlun arall, ac mai “cyfres gyfan o syniadau a dyheadau, egwyddorion a gaiff eu coffáu o hyd yng Nghasnewydd” oedd Siartiaeth; dywedodd y cyngor ei fod yn gweithio tuag at goffâd newydd mewn man haws ei gyrraedd."),
     url="https://www.bbc.co.uk/news/uk-wales-south-east-wales-24386566", lang="en")
