@@ -777,7 +777,7 @@ CITES["g08-bbc-eist2024"] = dict(short=("BBC News", "BBC News"), t="National Eis
     url="https://www.bbc.co.uk/news/articles/ce98z0g9470o", lang="en")
 
 CITES["g08-bbc-tomjones"] = dict(short=("BBC News", "BBC News"), t="Home town welcomes back Tom Jones",
-    by=("BBC News, South East Wales (Gwent and Morgannwg), 28 May 2005", "BBC News, De Ddwyrain Cymru (Gwent a Morgannwg), 28 Mai 2005"),
+    by=("BBC News, South East Wales, 28 May 2005", "BBC News, De Ddwyrain Cymru, 28 Mai 2005"),
     note=("Pontypridd prepared to welcome back its most famous son, Tom Jones, for an outdoor concert in Ynysangharad Park to celebrate his 65th birthday, his first concert in his home town since 1964.",
           "Paratôdd Pontypridd i groesawu’n ôl ei mab enwocaf, Tom Jones, ar gyfer cyngerdd awyr agored ym Mharc Ynysangharad i ddathlu ei ben-blwydd yn 65, ei gyngerdd cyntaf yn ei dref enedigol er 1964."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/4588611.stm", lang="en")
@@ -788,7 +788,7 @@ CITES["g08-hansard-hardie"] = dict(short=("Hansard", "Hansard"), t="Mr Keir Hard
           "Bu Keir Hardie (1856 – 26 Medi 1915) yn aelod dros West Ham South o 4 Gorffennaf 1892 hyd 13 Gorffennaf 1895, a thros Ferthyr Tudful o 1 Hydref 1900 hyd ei farw ar 26 Medi 1915."),
     url="https://api.parliament.uk/historic-hansard/people/mr-keir-hardie", lang="en")
 CITES["g08-bbc-plaques"] = dict(short=("BBC News", "BBC News"), t="Blue plaques mark proud heritage",
-    by=("BBC News, South East Wales (Gwent and Morgannwg)", "BBC News, De Ddwyrain Cymru (Gwent a Morgannwg)"),
+    by=("BBC News, South East Wales", "BBC News, De Ddwyrain Cymru"),
     note=("Thirty sites were chosen for the Rhondda Cynon Taf heritage trail of blue plaques; those in the Cynon Valley include Hirwaun Ironworks, Hen Dŷ Cwrdd chapel in Trecynon, Gadlys Ironworks, the Market Hall in Aberdare and the rugby player Dr Teddy Morgan; in the Rhondda the Powerhouse, the engine house of the Llwynypia pit, is marked as the starting point of the Tonypandy riots of 1910, which followed lock-out notices to miners who refused pay cuts; Treorchy Male Choir, the Pontypridd boxer Freddie Welsh and Dr William Price are also remembered.",
           "Dewiswyd deg ar hugain o safleoedd ar gyfer llwybr treftadaeth placiau glas Rhondda Cynon Taf; ymhlith y rhai yng Nghwm Cynon mae Gwaith Haearn Hirwaun, capel yr Hen Dŷ Cwrdd yn Nhrecynon, Gwaith Haearn y Gadlys, Neuadd y Farchnad yn Aberdâr a’r chwaraewr rygbi Dr Teddy Morgan; yn y Rhondda nodir y Pwerdy, tŷ injan pwll Llwynypia, fel man cychwyn terfysgoedd Tonypandy yn 1910, a ddilynodd rybuddion cloi allan i lowyr a wrthododd doriadau cyflog; cofir hefyd am Gôr Meibion Treorci, y paffiwr Freddie Welsh o Bontypridd a Dr William Price."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/7633599.stm", lang="en")
@@ -829,7 +829,7 @@ CITES["g08-guardian-treorchy"] = dict(short=("The Guardian", "The Guardian"), t=
 
 # ---------- Llantrisant ----------
 CITES["g08-bbc-bounds"] = dict(short=("BBC News", "BBC News"), t="Boys ‘bounced’ in bizarre tradition",
-    by=("BBC News, South East Wales (Gwent and Morgannwg)", "BBC News, De Ddwyrain Cymru (Gwent a Morgannwg)"),
+    by=("BBC News, South East Wales", "BBC News, De Ddwyrain Cymru"),
     note=("Hundreds took part in Llantrisant’s Beating the Bounds, a seven-mile walk round the town’s boundary held every seven years, in which young boys are bounced on the boundary stones; it began after the townsfolk were given their first charter in 1346, as a celebration of the freemen’s rights; the first freemen were probably veterans of the battle of Crécy in 1346, for Llantrisant was known for its longbowmen and its excellence in archery; more than 2,000 descendants have enrolled as freemen, and since 1901, apart from the war years, the custom has been kept every seven years.",
           "Cymerodd cannoedd ran yn Curo’r Ffiniau Llantrisant, taith saith milltir o amgylch ffin y dref a gynhelir bob saith mlynedd, pan fownsir bechgyn ifanc ar y meini terfyn; dechreuodd wedi i drigolion y dref gael eu siarter gyntaf yn 1346, i ddathlu hawliau’r rhyddfreinwyr; mae’n debyg mai cyn-filwyr brwydr Crécy yn 1346 oedd y rhyddfreinwyr cyntaf, oherwydd roedd Llantrisant yn enwog am ei saethwyr bwa hir a’i rhagoriaeth mewn saethyddiaeth; mae dros 2,000 o ddisgynyddion wedi ymrestru’n rhyddfreinwyr, ac er 1901, ac eithrio blynyddoedd y rhyfel, cadwyd yr arfer bob saith mlynedd."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/2969750.stm", lang="en")
@@ -845,7 +845,7 @@ CITES["g08-cadw-llguildhall"] = dict(short=("Cadw", "Cadw"), t="The Guildhall, L
           "Ailgodwyd neuadd y dref yn 1773, gyda marchnad ŷd oddi tani, ar draul arglwydd y faenor a’r fwrdeistref; hi oedd pedwaredd ochr sgwâr y farchnad; yn 1896 trowyd y farchnad ŷd ar y llawr isaf yn llyfrgell ac ystafell ddarllen; mae llechen ar y porth yn darllen ‘Guildhall / Rebuilt 1773’, ac un arall yn cofio Syr David Evans (1847–1907), Arglwydd Faer Llundain 1891–2, a aned yn fferm Glanmychydd, Llantrisant."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=23943", lang="en")
 CITES["g08-bbc-bounds2010"] = dict(short=("BBC", "BBC"), t="Beating the Bounds in Llantrisant to celebrate charter",
-    by=("BBC South East Wales (Gwent and Morgannwg), 8 June 2010", "BBC De Ddwyrain Cymru (Gwent a Morgannwg), 8 Mehefin 2010"),
+    by=("BBC South East Wales, 8 June 2010", "BBC De Ddwyrain Cymru, 8 Mehefin 2010"),
     note=("Beating the Bounds began in 1346 with the presentation of a royal charter creating the freemen of Llantrisant; every seven years thousands walk the seven-mile boundary of the borough; the walk is led by the bearer of the Llantrisant mace, which dates back to 1633 and is older than the mace of the Houses of Parliament; sons or grandsons of freemen are bounced on the boundary stone, the Maen Llwyd.",
           "Dechreuodd Curo’r Ffiniau yn 1346 pan gyflwynwyd siarter frenhinol a greodd ryddfreinwyr Llantrisant; bob saith mlynedd mae miloedd yn cerdded saith milltir ffin y fwrdeistref; arweinir y daith gan gludydd byrllysg Llantrisant, sy’n dyddio o 1633 ac sy’n hŷn na byrllysg Tŷ’r Cyffredin; bownsir meibion neu wyrion rhyddfreinwyr ar y garreg ffin, y Maen Llwyd."),
     url="https://news.bbc.co.uk/local/southeastwales/hi/people_and_places/history/newsid_8708000/8708333.stm", lang="en")

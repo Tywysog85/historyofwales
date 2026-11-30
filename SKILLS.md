@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
+- `src/region_rule.py` (run by build.py on every page): the first "north-east Wales" / "gogledd-ddwyrain Cymru" in a paragraph gets "(Clwyd)", and north-west (Gwynedd), south-west (Dyfed), south-east (Gwent and Morgannwg). Skips headings, links, quotes, source titles, a "(" already there, and paragraphs that already name the region or its counties. Never put the region inside a source's own title (BBC "South East Wales" is a name).
+- People page: `ssr_people_all()` writes 60 cards and the rest as plain links; `people_data()` gives it `data-people.js` (events, places and age stories emptied). 2.8 MB to 1.7 MB on a phone.
+- Home: `home_data()` keeps two paragraphs of each age story; `eryri-h.webp` heights rounded to 8/56 m, blue channel empty (342 to 204 KB; `tools/bake_eryri.py`).
+- Measure a page's weight: Playwright at iPhone 13, sum `response.body()` lengths, list the biggest files.
+
 ### Group B castles: map entries and photos in the castle's own file (30 Nov 2026)
 - Each `src/place_long_castle_bNN.py` can hold `PLACES = [(id, en, cy, era, lat, lon, year, "castle", "", dEn, dCy)]` and `PHOTOS = {id: (file, cap en, cap cy, credit)}`; `places2.py` and `photos.py` read b01–b30, so three helpers never edit the same shared file. Brief: `/mnt/project-files/castles-plan/group-b-brief.md`; 4 castles per helper, worktrees `/home/user/wt-bNN`.
 
@@ -201,6 +207,12 @@ A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `
 
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
+
+### One main page per search (30 Nov 2026)
+When several pages compete for one search (four Tonypandy pages for "Tonypandy riots"), keep the event page's title for that search and give the others a different angle in a new `T<n>/D<n>` batch at the end of `src/seo_gsc.py` (the battle page became "Churchill, the Troops and the Rhondda Valley"). Then ask Ifan to Request indexing on the main page only.
+
+### Check a new src file name is free in main first (30 Nov 2026)
+Before writing a new `src/place_long_<era>_<x>.py`, run `git ls-tree --name-only origin/main src/ | grep place_long_<era>` after a fetch: another thread may have taken the suffix since your branch began (I nearly overwrote the museums' `place_long_modern_d.py`). Dams now use `_g` and `_h`; `place_long.py` only loads `""`, `_b` … `_h`, so add a suffix there when those run out.
 
 ## Older entries
 
