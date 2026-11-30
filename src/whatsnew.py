@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Three old poems, each with a full introduction", "Tair hen gerdd, pob un â chyflwyniad llawn",
+     "Ten-minute reads in English and Cymraeg: Cynddelw Brydydd Mawr’s great elegy for Owain Gwynedd in 1170; Tudur Aled asking the abbot of Aberconwy for a stallion; and Gorwyn blaen onn, the old wisdom verses of the ash tree, each now opening with its story, its poet and its manuscripts.",
+     "Darlleniadau deg munud yn Saesneg a Chymraeg: marwnad fawr Cynddelw Brydydd Mawr i Owain Gwynedd yn 1170; Tudur Aled yn gofyn march gan abad Aberconwy; a Gorwyn blaen onn, hen englynion doethineb yr onnen, pob un bellach yn agor gyda’i stori, ei fardd a’i lawysgrifau.",
+     "text-cynddelw-marwnad-owain.html"),
     ("2026-11-30", "Caer y Tŵr and Caer Drewyn, Two Great Stone Forts", "Caer y Tŵr a Chaer Drewyn, Dwy Gaer Gerrig Fawr",
      "Two great stone-walled hillforts are now ten-minute reads: Caer y Tŵr on Holyhead Mountain, with Gardner’s survey of its wall, its water, its name and the villages below, and Caer Drewyn above Corwen, with the Roman camp in the valley and Prince Henry’s letter of 1403.",
      "Mae dwy fryngaer fawr â muriau cerrig bellach yn ddarlleniadau deg munud: Caer y Tŵr ar Fynydd Twr, gydag arolwg Gardner o’i mur, ei dŵr, ei henw a’r pentrefi islaw, a Chaer Drewyn uwchben Corwen, gyda’r gwersyll Rhufeinig yn y dyffryn a llythyr y Tywysog Harri yn 1403.",
