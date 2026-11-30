@@ -27,7 +27,7 @@ KNOWN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "short_reads_kn
 SHORT_OK = set()
 
 _START = re.compile(r'class="[^"]*\b(story|prose|lib-cols|vp-day)\b')
-_STOPS = ("<!--read-next-->", 'class="same-time"', "page-refs", 'class="pager"', 'class="pinfo"', "<footer", "</main>")
+_STOPS = ("<!--read-next-->", 'class="sup-card"', 'class="same-time"', "page-refs", 'class="pager"', 'class="pinfo"', "<footer", "</main>")
 _DROP = re.compile(r"(?s)<(script|style|nav|button|template|dialog|figcaption|figure)\b.*?</\1>")
 _CITE = re.compile(r'(?s)<span[^>]*class="[^"]*cite[^"]*"[^>]*>.*?</span>')
 _TEXT = re.compile(r"(?s)<(p|li|blockquote|h2|h3|td|th|dd|dt)\b[^>]*>(.*?)</\1>")

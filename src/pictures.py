@@ -286,6 +286,7 @@ PAGE = {
     "whatsnew.html": "g:place-senedd",
     "about.html": "g:place-library",
     "accessibility.html": "g:place-library",
+    "shop.html": "g:place-harlech",
     "teachers.html": "g:buil-old-college",
     "reference.html": "g:place-library",
     "a-z.html": "g:trea-black-book",
@@ -907,6 +908,7 @@ PAGE["story-coins.html"] = "c:" + _CNSP.TOP + "@50% 50%"
 import drowned as _DRVP
 EXTRA[_DRVP.TOP] = _DRVP.TOP_CREDIT
 PAGE["story-drowned-valleys.html"] = "c:" + _DRVP.TOP + "@50% 55%"
+PAGE["story-cad-goddeu.html"] = "g:trea-book-taliesin"   # Cad Goddeu: the page of the Book of Taliesin with the end of the poem (src/cadgoddeu.py)
 PAGE["story-llanwddyn.html"] = "c:" + _DRVP.FIGS["llanwddyn"][0] + "@50% 50%"   # The Drowning of Llanwddyn (src/llanwddyn.py)
 for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),
                      ("place-cofiwch-dryweryn.html", "wall-2008", "50% 55%"), ("person-james-mansergh.html", "mansergh", "50% 25%"),
