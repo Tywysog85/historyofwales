@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Thirteen pages Google showed this week, ten minutes each", "Tair tudalen ar ddeg a ddangosodd Google yr wythnos hon, deg munud yr un",
+     "Ten-minute reads, in English and Cymraeg: the Merthyr Rising and the iron of Merthyr; Howell Harris’s Family at Trefeca; the cathedral city of St Asaph; Saint Richard Gwyn; the British bishops at Arles in AD 314; Maes Osfeilion, Glywysing and Penweddig; and Tom Parry Jones, Sir Thomas Button, Evan Roberts and Sir Robert Jones.",
+     "Darlleniadau deg munud, yn Saesneg a Chymraeg: Gwrthryfel Merthyr a haearn Merthyr; Teulu Howell Harris yn Nhrefeca; dinas gadeiriol Llanelwy; Sant Richard Gwyn; esgobion y Brythoniaid yn Arles yn 314 OC; Maes Osfeilion, Glywysing a Phenweddig; a Tom Parry Jones, Syr Thomas Button, Evan Roberts a Syr Robert Jones.",
+     "event-the-merthyr-rising.html"),
     ("2026-11-30", "Four more dams of Wales, and the Dolgarrog disaster", "Pedwar argae arall yng Nghymru, a thrychineb Dolgarrog",
      "Four new ten-minute pages in English and Cymraeg: Llyn Eigiau and the Dolgarrog dam disaster of 1925, which gave Britain its first dam-safety law; Claerwen, the last of the Elan dams, faced by Italian masons; Llyn Clywedog, the tallest concrete dam in Britain; and Llyn Brenig, with its Bronze Age cairns dug before the flood.",
      "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn Eigiau a thrychineb argae Dolgarrog yn 1925, a roddodd i Brydain ei chyfraith gyntaf ar ddiogelwch argaeau; Claerwen, yr olaf o argaeau Elan, a wynebwyd gan seiri maen o’r Eidal; Llyn Clywedog, yr argae concrit talaf ym Mhrydain; a Llyn Brenig, gyda’i garneddau o Oes yr Efydd a gloddiwyd cyn y llif.",
