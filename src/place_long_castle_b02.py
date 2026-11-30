@@ -334,13 +334,13 @@ PLACES = [
 ]
 
 PHOTOS = {
-    "laugharne-castle": ("Laugharne Castle.jpg", "Laugharne Castle above the Taf estuary", "Castell Talacharn uwchben aber Taf",
+    "laugharne-castle": ("Laugharne_Castle.jpg", "Laugharne Castle above the Taf estuary", "Castell Talacharn uwchben aber Taf",
                          "Garth Newton, CC BY-SA 2.0"),
     "carew-castle": ("Carew Castle Summer 2018.jpg", "Carew Castle above its tidal pool", "Castell Caeriw uwchben ei lyn llanw",
                      "Karen Sawyer, CC BY-SA 4.0"),
     "llansteffan-castle": ("Llansteffan Castle Llansteffan.jpg", "The gatehouse and towers of Llansteffan Castle above the Tywi estuary",
                            "Porthdy a thyrau Castell Llansteffan uwchben aber Tywi", "Emperorzurg123, CC BY-SA 4.0"),
-    "manorbier-castle": ("Manorbier Castle2.jpg", "Manorbier Castle, the birthplace of Gerallt Gymro", "Castell Maenorbŷr, man geni Gerallt Gymro",
+    "manorbier-castle": ("Manorbier_Castle2.jpg", "Manorbier Castle, the birthplace of Gerallt Gymro", "Castell Maenorbŷr, man geni Gerallt Gymro",
                          "Tony Grant, CC BY-SA 2.0"),
 }
 

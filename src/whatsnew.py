@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Twelve more castles, each a ten-minute read", "Deuddeg castell arall, pob un yn ddeng munud o ddarllen",
+     "Full pages in English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Laugharne, Carew, Llansteffan, Manorbier, Castell Aberlleiniog, Cilgerran, Deganwy, Grosmont, Carmarthen, Coity, Kenfig and Llandovery.",
+     "Tudalennau llawn yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Talacharn, Caeriw, Llansteffan, Maenorbŷr, Castell Aberlleiniog, Cilgerran, Degannwy, y Grysmwnt, Caerfyrddin, Coety, Cynffig a Llanymddyfri.",
+     "place-manorbier-castle.html"),
     ("2026-11-30", "The Welsh Guards at Monte Cassino, 1944", "Y Gwarchodlu Cymreig yn Monte Cassino, 1944",
      "A full page in English and Cymraeg on the 3rd Battalion, Welsh Guards, at Monte Cassino in 1944: the Gustav Line, Monte Cerasola, the ruins of the town, Operation Diadem and Monte Piccolo, and the graves in the Commonwealth cemetery; and more on Geraint son of Erbin in the Mabinogion.",
      "Tudalen lawn yn Saesneg a Chymraeg am 3ydd Bataliwn y Gwarchodlu Cymreig yn Monte Cassino yn 1944: Llinell Gustav, Monte Cerasola, adfeilion y dref, Ymgyrch Diadem a Monte Piccolo, a’r beddau ym mynwent y Gymanwlad; a rhagor am Geraint fab Erbin yn y Mabinogion.",
@@ -1860,6 +1864,7 @@ GROUPS = {
     "person-lord-davies-llandinam.html": ['people/lord-davies-llandinam', 'people/gwilym-davies', 'people/thomas-jones-khasi', 'people/geraint-h-jenkins', 'people/william-morgan'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "place-manorbier-castle.html": ['places/laugharne-castle', 'places/carew-castle', 'places/llansteffan-castle', 'places/manorbier-castle', 'places/aberlleiniog-castle', 'places/cilgerran-castle', 'places/deganwy', 'places/grosmont-castle', 'places/carmarthen-castle', 'places/coity-castle', 'places/kenfig-castle', 'places/llanymddyfri'],
     "place-castell-coch.html": ['places/chirk', 'places/powis', 'places/castell-coch', 'places/holt-castle'],
     "place-monmouth-castle.html": ['places/dinasbran', 'places/monmouth-castle'],
     "place-cardigan.html": ['places/cardigan', 'places/montgomery-castle'],
