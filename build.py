@@ -266,6 +266,14 @@ try:
 except ImportError:
     CARDS_ON = False
 CARD_JOBS = {}
+# The share pictures live in their own free Cloudflare Pages project, historyofwales-cards, not in the site itself: with
+# about 6,400 of them the site passed Cloudflare's 20,000-files-per-upload limit and the 1 PM publish of 30 Nov 2026 failed.
+# The build writes them to _cards/ (next to _site/), the PC uploads that folder too (tools/pc_publish.ps1), and every page's
+# og:image / twitter:image points here. The two "On this day" squares stay in the site (cards/today-*.jpg), since the
+# page offers them as a download, which only works from the site's own address.
+CARDS_URL = (os.environ.get("CARDS_URL", "").strip() or "https://historyofwales-cards.pages.dev").rstrip("/") + "/"
+CARDS_OUT = os.path.join(ROOT, "_cards")
+FILE_WARN, FILE_STOP = 17_000, 19_500   # Cloudflare Pages takes at most 20,000 files in one upload (free plan)
 
 
 def card_for(path, title, desc, era=None):
@@ -6633,13 +6641,28 @@ def share_cards(pages):
         url = ("cards/cy/" if cy else "cards/") + base[:-5] + ".jpg"
         ver = hashlib.sha1(json.dumps([CARD_DESIGN, {k: v for k, v in spec.items() if k not in ("photo", "dragon")}, photo and _file_fp(photo)],
                                       ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:8]
-        full = f"{BASE_URL}{url}?v={ver}"
+        full = f"{CARDS_URL}{url}?v={ver}"
         doc = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*(")', lambda m: m.group(1) + full + m.group(2), doc)
         if cy:   # the structured data names the English card; the Welsh page's should be the Welsh one
-            doc = doc.replace(f'"{BASE_URL}cards/{base[:-5]}.jpg"', f'"{BASE_URL}{url}"')
+            doc = doc.replace(f'"{BASE_URL}cards/{base[:-5]}.jpg"', f'"{CARDS_URL}{url}"')
+        doc = doc.replace(f'"{BASE_URL}cards/', f'"{CARDS_URL}cards/')   # the structured data's picture, in the cards project too
         pages[name] = doc
         jobs[url] = (key, spec)
     return jobs
+
+
+def count_files(out):
+    """Cloudflare Pages takes at most 20,000 files in one upload (free plan). On 30 Nov 2026 the site reached 20,160 and the
+    publish failed, so the share pictures moved to their own project (CARDS_OUT). Warn at FILE_WARN, stop at FILE_STOP, so a
+    thread sees it before merging rather than the hourly publish failing (SKILLS.md, "Staying under 20,000 files")."""
+    n = sum(len(fs) for _r, _d, fs in os.walk(out))
+    print(f"Files in the site: {n:,} (Cloudflare's limit is 20,000 an upload; share pictures are uploaded separately)")
+    if n > FILE_STOP and os.environ.get("ALLOW_MANY_FILES") != "1":
+        raise SystemExit(f"STOP: {n:,} files in _site, too close to Cloudflare's 20,000 limit (stop at {FILE_STOP:,}). Move a big "
+                         "folder to its own Cloudflare Pages project, the way the share pictures went (SKILLS.md, \"Staying under 20,000 files\").")
+    if n > FILE_WARN:
+        print(f"WARNING: {n:,} files in _site, nearing Cloudflare's 20,000 limit. Plan to move a big folder out (SKILLS.md, \"Staying under 20,000 files\").")
+    return n
 
 
 def make_cards(out, jobs):
@@ -6667,6 +6690,19 @@ def make_cards(out, jobs):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         shutil.copyfile(os.path.join(CARD_CACHE, key + ".jpg"), dest)
     keep = {key + ".jpg" for key, _ in jobs.values()}
+    if out == CARDS_OUT:   # the cards project's folder: drop pictures of pages that are gone, and give it its own two small files
+        want = {os.path.normpath(os.path.join(out, u)) for u in jobs}
+        for root_, _d, fs in os.walk(out):
+            for f in fs:
+                fp = os.path.normpath(os.path.join(root_, f))
+                if f.endswith(".jpg") and fp not in want:
+                    os.remove(fp)
+        with open(os.path.join(out, "_headers"), "w", encoding="utf-8") as fh:
+            fh.write("# The share pictures of historyofwales.cymru (build.py, CARDS_OUT). A changed picture gets a new ?v=.\n"
+                     "/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=2592000\n  X-Content-Type-Options: nosniff\n")
+        with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as fh:
+            fh.write('<!doctype html><meta charset=utf-8><title>History of Wales share pictures</title>'
+                     '<p>The share pictures of <a href="https://historyofwales.cymru/">historyofwales.cymru</a>.</p>\n')
     for f in os.listdir(CARD_CACHE):   # drop pictures no page uses any more, so the cache does not grow for ever
         if f not in keep:
             os.remove(os.path.join(CARD_CACHE, f))
@@ -7182,7 +7218,7 @@ def main():
     for name, text in shared_files.items():
         write(os.path.join(out, name), text)
     if CARDS_ON:
-        n, drawn = make_cards(out, card_jobs)
+        n, drawn = make_cards(CARDS_OUT, card_jobs)
         print(f"Share pictures: {n} ({drawn} drawn, {n - drawn} from the cache)")
         make_today(out)
     for f in os.listdir(os.path.join(SRC, "static")):
@@ -7260,6 +7296,7 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
+    count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
     print(f"Built {len(pages)} pages -> {out}")
     _court_stills_check()  # after the build, so _site is there to retake the pictures from
 

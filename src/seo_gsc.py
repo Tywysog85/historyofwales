@@ -7,6 +7,7 @@ Batch 1: every page seen 5+ times in the week to 22 Nov 2026 (notes/searchconsol
 """
 
 T = {   # English search titles
+    "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1536 and 1543: How Wales Lost Its Law",
     "event-tonypandy-riots.html": "Tonypandy Riots 1910: the Rhondda Miners Who Stood Firm",
     "event-wales-beat-the-all-blacks-1953.html": "Wales 13–8 All Blacks, 1953: the Last Win at Cardiff Arms Park",
     "town-milford-haven.html": "Milford Haven History: Harri Tudur, Whalers and the Haven",
@@ -89,6 +90,7 @@ T = {   # English search titles
 }
 
 D = {   # English search descriptions
+    "story-laws-in-wales-acts.html": "How the Laws in Wales Acts of 1536 and 1543 swept away the Law of Hywel and barred Welsh speakers from office, and how the Cymry kept their language.",
     "event-tonypandy-riots.html": "November 1910: Rhondda miners on strike for a fair wage faced police and troops at Tonypandy. What happened, why, and how the valleys remember it.",
     "event-wales-beat-the-all-blacks-1953.html": "Wales beat New Zealand 13–8 at Cardiff Arms Park in December 1953, their third win in four games against the All Blacks. The match and the men.",
     "town-milford-haven.html": "Harri Tudur landed near Milford Haven in 1485 on his way to Bosworth; Quaker whalers from Nantucket built the town in the 1790s. Its full history.",
@@ -124,6 +126,7 @@ D = {   # English search descriptions
 }
 
 TC = {   # Welsh search titles (the name people type first)
+    "story-laws-in-wales-acts.html": "Y Deddfau Uno 1536 a 1543: sut collodd Cymru ei chyfraith",
     "town-port-eynon.html": "Port Eynon (Porth Einon), Gŵyr: hanes y pentref",
     "town-aberdare.html": "Hanes Aberdâr (Aberdare): Athen Cymru",
     "event-owain-gwynedd-dies.html": "Owain Gwynedd (1170): Tywysog cyntaf y Cymry",
@@ -152,6 +155,7 @@ TC = {   # Welsh search titles (the name people type first)
 }
 
 DC = {   # Welsh search descriptions
+    "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1536 a 1543 Gyfraith Hywel ymaith a chau siaradwyr Cymraeg allan o swyddi, a sut y cadwodd y Cymry eu hiaith.",
     "town-port-eynon.html": "Port Eynon ar arfordir Gŵyr: pentref y pysgotwyr wystrys, ger Ogof Paviland a ‘Arglwyddes Goch’ Paviland. Hanes y pentref a’r enw.",
     "person-waldo-williams.html": "Bardd heddwch o Sir Benfro. Mae ei unig gyfrol, Dail Pren (1956), ymhlith y mwyaf yn y Gymraeg. Ei fywyd, ei gerddi a’r Preselau.",
     "event-cardiff-named-capital.html": "Ar 20 Rhagfyr 1955 cyhoeddwyd Caerdydd yn brifddinas Cymru. Sut cafodd Cymru ei phrifddinas, a beth oedd ei ystyr.",
@@ -1166,3 +1170,8 @@ D15 = {
     "battle-tonypandy.html": "Why soldiers and Metropolitan police were sent into the Rhondda in November 1910, where they stood, and what Churchill decided.",
 }
 T.update(T15); D.update(D15)
+
+# Ifan, 30 Nov 2026: his own title and description for the Tryweryn long read.
+T.update({"story-tryweryn.html": "Capel Celyn and the Tryweryn Controversy (1955–1965)"})
+D.update({"story-tryweryn.html": "The flooding of Capel Celyn and the Tryweryn controversy (1955–1965): the 1957 Westminster vote, Cofiwch Dryweryn, primary sources and political legacy."})
+TC.update({"story-tryweryn.html": "Boddi Capel Celyn a Dadl Tryweryn (1955–1965)"})
