@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Caer y Tŵr and Caer Drewyn, Two Great Stone Forts", "Caer y Tŵr a Chaer Drewyn, Dwy Gaer Gerrig Fawr",
+     "Two great stone-walled hillforts are now ten-minute reads: Caer y Tŵr on Holyhead Mountain, with Gardner’s survey of its wall, its water, its name and the villages below, and Caer Drewyn above Corwen, with the Roman camp in the valley and Prince Henry’s letter of 1403.",
+     "Mae dwy fryngaer fawr â muriau cerrig bellach yn ddarlleniadau deg munud: Caer y Tŵr ar Fynydd Twr, gydag arolwg Gardner o’i mur, ei dŵr, ei henw a’r pentrefi islaw, a Chaer Drewyn uwchben Corwen, gyda’r gwersyll Rhufeinig yn y dyffryn a llythyr y Tywysog Harri yn 1403.",
+     "place-caerytwr.html"),
     ("2026-11-30", "Arthur II: Athrwys Son of Meurig, King of Gwent and Glamorgan", "Arthur II: Athrwys Fab Meurig, Brenin Gwent a Morgannwg",
      "A new long read in English and Cymraeg on the second King Arthur: grandson of Tewdrig the martyr of Tintern, son of Meurig and Onbrawst, the king who carried the Gospel on his back round the bounds of his gift by Chepstow in the charters of the Book of Llandaf, sixth in descent from Arthur I.",
      "Erthygl newydd yn Saesneg a Chymraeg ar yr ail Frenin Arthur: ŵyr Tewdrig ferthyr Tyndyrn, mab Meurig ac Onbrawst, y brenin a gariodd yr Efengyl ar ei gefn o amgylch terfynau ei rodd ger Cas-gwent yn siarteri Llyfr Llandaf, y chweched yn nisgynyddiaeth Arthur I.",
