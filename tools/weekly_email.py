@@ -118,8 +118,11 @@ def page_of(link):
     return p
 
 
+CARDS = (os.environ.get("CARDS_URL", "").strip() or "https://historyofwales-cards.pages.dev").rstrip("/") + "/"   # build.py, CARDS_URL
+
+
 def card(p):
-    return f"{SITE}cards/{p[:-5]}.jpg"
+    return f"{CARDS}cards/{p[:-5]}.jpg"
 
 
 def button(href, text, colour=RED, fg="#ffffff"):   # Welsh red, not gold (Ifan, 20 November 2026)

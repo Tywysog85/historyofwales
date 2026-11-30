@@ -23,3 +23,4 @@ release-shots/
 node_modules/
 package-lock.json
 worker/.dev.vars
+_cards/
