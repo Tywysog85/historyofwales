@@ -653,3 +653,6 @@ _P("event:The Red Lady is found", [
     ("Two hundred years after Buckland’s dig, Lord Davies of Gower was still campaigning for the bones to return to Swansea, and Professor George Nash called the burial one of the earliest examples of spiritual thinking in western Europe.[[cite:g46-bbc-paviland-2023]] The oldest known ceremonial burial in western Europe was made in Wales, and the young man of Goat’s Hole is one of the great treasures of the nation’s past.[[cite:paviland-museum]]",
      "Ddau gan mlynedd wedi cloddio Buckland, roedd yr Arglwydd Davies o Gŵyr yn dal i ymgyrchu i’r esgyrn ddychwelyd i Abertawe, a galwodd yr Athro George Nash y claddu yn un o’r enghreifftiau cynharaf o feddwl ysbrydol yng ngorllewin Ewrop.[[cite:g46-bbc-paviland-2023]] Yng Nghymru y gwnaed y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop, ac mae gŵr ifanc Ogof yr Afr yn un o drysorau mawr gorffennol y genedl.[[cite:paviland-museum]]"),
 ])
+
+# Dinas Emrys is going straight to ten minutes in the hillforts work (30 Nov 2026), so it is left out here.
+ADD.pop("place:dinasemrys", None)
