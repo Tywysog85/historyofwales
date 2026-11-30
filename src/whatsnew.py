@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Arthur II: Athrwys Son of Meurig, King of Gwent and Glamorgan", "Arthur II: Athrwys Fab Meurig, Brenin Gwent a Morgannwg",
+     "A new long read in English and Cymraeg on the second King Arthur: grandson of Tewdrig the martyr of Tintern, son of Meurig and Onbrawst, the king who carried the Gospel on his back round the bounds of his gift by Chepstow in the charters of the Book of Llandaf, sixth in descent from Arthur I.",
+     "Erthygl newydd yn Saesneg a Chymraeg ar yr ail Frenin Arthur: ŵyr Tewdrig ferthyr Tyndyrn, mab Meurig ac Onbrawst, y brenin a gariodd yr Efengyl ar ei gefn o amgylch terfynau ei rodd ger Cas-gwent yn siarteri Llyfr Llandaf, y chweched yn nisgynyddiaeth Arthur I.",
+     "story-arthur-ii.html"),
     ("2026-11-30", "Roman Wales: Caradog, the Silures and Four Centuries Beside Rome", "Cymru Rufeinig: Caradog, y Silwriaid a Phedair Canrif Ochr yn Ochr â Rhufain",
      "The Roman Wales chapter is now a full sixteen-minute story in English and Cymraeg: Caradog’s stand and his words to Claudius, the Silures who beat a legion, Môn and the druids, Caerleon, Caerwent and Carmarthen, Sarn Helen, the gold of Dolaucothi, the Latin words Cymraeg kept, Julius and Aaron, Macsen Wledig, and a new map of the Roman forts, roads and towns.",
      "Mae pennod Cymru Rufeinig bellach yn stori lawn un munud ar bymtheg yn Saesneg a Chymraeg: safiad Caradog a’i eiriau wrth Clawdiws, y Silwriaid a drechodd leng, Môn a’r derwyddon, Caerllion, Caer-went a Chaerfyrddin, Sarn Helen, aur Dolau Cothi, y geiriau Lladin a gadwodd y Gymraeg, Iŵl ac Aaron, Macsen Wledig, a map newydd o’r caerau, y ffyrdd a’r trefi Rhufeinig.",
@@ -1922,6 +1926,7 @@ GROUPS = {
     "place-slate-museum.html": ['places/slate-museum', 'places/national-museum-cardiff'],
     "place-dinasemrys.html": ['places/dinasemrys', 'places/trerceiri'],
     "story-andragathius.html": ['long-reads/andragathius', 'long-reads/two-king-arthurs'],
+    "story-arthur-ii.html": ['long-reads/arthur-ii', 'long-reads/two-king-arthurs', 'long-reads/andragathius'],
     "library-giles-documents-nennius-1.html": ['library/giles-documents-gildas-1', 'library/giles-documents-gildas-2', 'library/giles-documents-gildas-3', 'library/giles-documents-nennius-1', 'library/giles-documents-nennius-2'],
     "town-llandovery.html": ['towns/llandovery', 'towns/caerphilly', 'towns/abermule', 'people/john-price'],
     "town-llangammarch-wells.html": ['towns/llangammarch-wells', 'people/john-penry'],

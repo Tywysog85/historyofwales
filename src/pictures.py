@@ -916,6 +916,8 @@ for _fx in (_ANDRP.FIGS["solidus"], _TWOAP.FIGS["llandaf"]):
     EXTRA.setdefault(_fx[0], (_fx[1], _fx[2], _fx[3], _fx[4], _fx[5]))
 PAGE["story-andragathius.html"] = "c:" + _ANDRP.TOP + "@50% 50%"   # Andragathius, Arthur I (src/andragathius.py)
 PAGE["story-two-king-arthurs.html"] = "c:" + _TWOAP.TOP + "@50% 30%"   # The Two King Arthurs (src/two_arthurs.py)
+import arthur_ii as _ART2P
+PAGE["story-arthur-ii.html"] = "c:" + _ART2P.TOP + "@50% 70%"   # Arthur II: Athrwys son of Meurig (src/arthur_ii.py)
 PAGE["story-cad-goddeu.html"] = "g:trea-book-taliesin"   # Cad Goddeu: the page of the Book of Taliesin with the end of the poem (src/cadgoddeu.py)
 PAGE["story-llanwddyn.html"] = "c:" + _DRVP.FIGS["llanwddyn"][0] + "@50% 50%"   # The Drowning of Llanwddyn (src/llanwddyn.py)
 for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),

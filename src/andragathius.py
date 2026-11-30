@@ -157,6 +157,7 @@ P_EN = [
     "## Andragathius Today",
     "Andragathius has no grave that anyone knows, and no stone that bears his name. But he is remembered all the same: in four Roman histories written in Greek and Latin within a lifetime of his deeds, in the genealogies of the kings of Gwynedd and Rhodri Mawr, in the documents of Brycheiniog, and in the songs of a nation that still sings of Macsen. When Dafydd Iwan sings of the year 383 in Yma o Hyd, he sings of the army that Andragathius led.",
     "To read his story further, I would begin with Macsen himself, whose long read on this site tells the whole of his reign and his Welsh family, and then turn to The Two King Arthurs, which sets Arthur I beside Arthur II and shows how the two lives became one. For the Welsh genealogies, the Library of this site and Phillimore’s editions, free to read online, keep the very words the scribes wrote. Other historians may see it differently.",
+    "-> story-arthur-ii.html | Arthur II: Athrwys Son of Meurig, King of Gwent and Glamorgan",
 ]
 
 P_CY = [
@@ -214,6 +215,7 @@ P_CY = [
     "## Andragathius Heddiw",
     "Nid oes gan Andragathius fedd y gŵyr neb amdano, na maen yn dwyn ei enw. Ond fe’i cofir yr un fath: mewn pedwar hanes Rhufeinig a ysgrifennwyd mewn Groeg a Lladin o fewn oes i’w gampau, yn achau brenhinoedd Gwynedd a Rhodri Mawr, yn nogfennau Brycheiniog, ac yng nghaneuon cenedl sy’n dal i ganu am Facsen. Pan gân Dafydd Iwan am y flwyddyn 383 yn Yma o Hyd, mae’n canu am y fyddin a arweiniodd Andragathius.",
     "I ddarllen ei hanes ymhellach, byddwn yn dechrau gyda Macsen ei hun, y mae ei erthygl ar y wefan hon yn adrodd ei deyrnasiad cyfan a’i deulu Cymreig, ac yna’n troi at Y Ddau Frenin Arthur, sy’n gosod Arthur I wrth ymyl Arthur II ac yn dangos sut y daeth y ddau fywyd yn un. Ar gyfer yr achau Cymreig, mae Llyfrgell y wefan hon ac argraffiadau Phillimore, i’w darllen am ddim ar-lein, yn cadw’r union eiriau a ysgrifennodd y copïwyr. Gall haneswyr eraill weld pethau’n wahanol.",
+    "-> story-arthur-ii.html | Arthur II: Athrwys Fab Meurig, Brenin Gwent a Morgannwg",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

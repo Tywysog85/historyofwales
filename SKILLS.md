@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### The Book of Llandaf charters from the cloud (30 Nov 2026, Arthur II)
+Rees's Liber Landavensis (1840) reads free as `archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt`: Latin first, English from about line 19,000. Grep the English spelling (`Athrwys`, `Meurig`, `Tewdrig`) and read the lines round it; the page number is the lone number line just above. Wilson and Blackett's own words: `black-shuck.co.uk/arthur/index.html` and `history.html`. A new long read in a pair (Arthur I / Arthur II) gets the partner's `links` in `features.py`, a `-> page.html | words` button in the partner's text, and both ids in `related.py`.
 ### Exact map pins from Cadw's own grid reference (30 Nov 2026)
 Coflein blocks the cloud, but Cadw's full listed-building report (`cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`) gives Easting and Northing. Convert with `pip install pyproj`, then `Transformer.from_crs(27700, 4326, always_xy=True).transform(e, n)`; put the result in the place's lat/lon (`src/places2.py`), which moves both the OpenStreetMap link and the interactive map pin.
 Quiz sheets: `QUIZ_CLUE` in `build.py` gives a clearer clue than an event's short title without renaming the event. What's New grouped lines list their pages from `GROUPS` in `src/whatsnew.py` (key = the line's link).
