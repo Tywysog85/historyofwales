@@ -503,7 +503,7 @@ PRINT_CSS = """
 # The top bar (Ifan, 23 Nov 2026): Ages, Timeline, Library, Literature, Long reads, People, Places and Kingdoms, Scheduled
 # Monuments Map (renamed from Map and Places, Ifan 23 Nov 2026), Legends, left to right,
 # the same order in both languages. Play and Learn Welsh stay in the Menu.
-NAV_TOP = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes"), ("library.html", "Library", "Llyfrgell"),
+NAV_TOP = [("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
            ("literature.html", "Literature", "Llenyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("people.html", "People", "Pobl"),
            ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"), ("legends.html", "Legends", "Chwedlau")]
 # The Menu's big list, simpler for newcomers (outside navigation review, Ifan 28 Nov 2026, items 3 and 4): Start Here and
@@ -511,8 +511,8 @@ NAV_TOP = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapters
 # what is there. Literature and the two maps stay one tap away under their headings below.
 NAV_BIG = [("wales-in-10.html", "Start Here", "Dechrau Yma", "Wales in 10 minutes, then where to go next", "Cymru mewn 10 munud, yna ble i fynd nesaf"),
            ("topics.html", "Browse by Topic", "Pori fesul Pwnc", "Mining, sport, women, faith, castles and more", "Mwyngloddio, chwaraeon, menywod, ffydd, cestyll a mwy"),
-           ("timeline.html", "Timeline", "Llinell amser", "Every event, year by year", "Pob digwyddiad, fesul blwyddyn"),
            ("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", "The whole story, age by age", "Yr hanes cyfan, fesul oes"),
+           ("timeline.html", "Timeline", "Llinell amser", "Every event, year by year", "Pob digwyddiad, fesul blwyddyn"),
            ("people.html", "People", "Pobl", "Kings, saints, poets and heroes", "Brenhinoedd, seintiau, beirdd ac arwyr"),
            ("explore-places.html", "Places", "Lleoedd", "Your town, castles, maps and days out", "Eich tref, cestyll, mapiau a diwrnodau allan"),
            ("stories.html", "Long Reads", "Erthyglau", "The big stories, told in full", "Y straeon mawr, yn llawn"),
@@ -755,12 +755,12 @@ def nav(active="", skip="#main", home=False):
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
-    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Ages and Menu (Ifan, 23 Nov 2026; Timeline before Ages, 29 Nov 2026).
+    # Phones get a bar along the bottom with the four things people reach for most: Search, The Twelve Ages, Timeline and Menu (Ifan, 23 Nov 2026; The Twelve Ages before Timeline everywhere, Ifan 30 Nov 2026).
     def tab(h, a, b, icon):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
-              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) +
+              + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
               f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
@@ -4449,7 +4449,7 @@ def wales_in_10_page():
            f'<g class="w10-compass" transform="translate({x1 - 42:.0f} {y0 + 48:.0f})"><path d="M0 -26 L7 0 L0 26 L-7 0Z"/><path class="n" d="M0 -26 L7 0 L-7 0Z"/><text y="-32">N</text></g></svg>')
     end = (f'<article class="w10-step w10-end" data-i="{n - 1}" data-stage="{S10.STEPS[-1][0]}"><div class="w10-card"><p class="eyebrow">{bi("You made it", "Da iawn")}</p>'
            f'<h2>{bi("Now go deeper", "Nawr ewch yn ddyfnach")}</h2><p>{bi("Every age has its own page, with the people, the places and the stories in full.", "Mae gan bob oes ei thudalen ei hun, gyda’r bobl, y lleoedd a’r straeon yn llawn.")}</p>'
-           f'<p class="w10-more"><a href="timeline.html">{bi("The timeline", "Y llinell amser")} →</a><a href="index.html#chapters">{bi("The twelve ages", "Y deuddeg oes")} →</a>'
+           f'<p class="w10-more"><a href="index.html#chapters">{bi("The Twelve Ages", "Y Deuddeg Oes")} →</a><a href="timeline.html">{bi("The Timeline", "Y Llinell Amser")} →</a>'
            f'<a href="quiz.html">{bi("Test yourself", "Profwch eich hun")} →</a></p>{SHARE_BTN}</div></article>')
     main = (f'<div class="w10"><p class="crumbs wrap"><a href="index.html">{SITE}</a> / {bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</p>'
             f'<div class="w10-grid"><div class="w10-map" aria-hidden="false"><div class="w10-bar"><i id="w10-bar"></i></div>{svg}'

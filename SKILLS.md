@@ -107,6 +107,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### The Twelve Ages before Timeline everywhere (30 Nov 2026)
+- Ifan's order now: The Twelve Ages, then Timeline, everywhere. Four places hold it in `build.py`: `NAV_TOP`, `NAV_BIG` (Menu big list and the home words band), the phone `tabbar` in `nav()`, and the Wales in 10 end box (`w10-more`).
+- Before changing an order, grep both hrefs together (`index.html#chapters` and `timeline.html`) so no row is missed.
+
 ### Reading a Search Console "Crawled - currently not indexed" export (30 Nov 2026)
 - Unzip the export into its own folder; `Table.csv` is URL + last crawled (capped at 1,000 rows), `Chart.csv` the count by day. Count rows by `/en|cy/<section>` to see which kinds Google skips.
 - Compare each Cymraeg page with its English twin in `_site` (share of 5-word runs on both): over 60% means Google sees two copies. Old books and poems (`library-`, `text-`) now give their Cymraeg copy a canonical to the English page, no hreflang, and leave it out of the sitemap (`src/welshpages.py` `SAME_WORDS_KINDS`, `src/seo.py`).
