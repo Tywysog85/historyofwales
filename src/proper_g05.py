@@ -164,7 +164,7 @@ CITES["g05-coflein-penymwd"] = dict(short=("Coflein", "Coflein"), t="Aber Castle
     url="https://web.archive.org/web/20120401083044/http://www.coflein.gov.uk/en/site/95692/details/ABER+CASTLE+OR+PEN-Y-MWD+MOUND/", lang="en")
 
 CITES["g05-bbc-aber2010"] = dict(short=("BBC News", "BBC News"), t="Final viewing for Abergwyngregyn’s Welsh princes site",
-    by=("BBC News, North West Wales (Gwynedd), 29 October 2010", "BBC News, Gogledd Orllewin Cymru (Gwynedd), 29 Hydref 2010"),
+    by=("BBC News, North West Wales, 29 October 2010", "BBC News, Gogledd Orllewin Cymru, 29 Hydref 2010"),
     note=("Digs near the motte at Abergwyngregyn uncovered substantial walls and the floor plan of a high-status medieval hall with large wings on either side; a test dig on the same site in 1993 found medieval pottery, a bronze brooch and a coin; a range of evidence links the princes of Gwynedd with places in and around Abergwyngregyn; the work was a partnership of the Aber Heritage Valley Partnership, the Snowdonia National Park Authority and the Gwynedd Archaeological Trust, with support from Cadw.",
           "Datgelodd cloddio ger y domen yn Abergwyngregyn furiau sylweddol a chynllun llawr neuadd ganoloesol o statws uchel gydag adenydd mawr bob ochr; cafwyd crochenwaith canoloesol, tlws pres a cheiniog mewn cloddiad prawf ar yr un safle yn 1993; mae amryw dystiolaeth yn cysylltu tywysogion Gwynedd â mannau yn Abergwyngregyn a’r cyffiniau; partneriaeth oedd y gwaith rhwng Partneriaeth Dyffryn Treftadaeth Aber, Awdurdod Parc Cenedlaethol Eryri ac Ymddiriedolaeth Archaeolegol Gwynedd, gyda chymorth Cadw."),
     url="http://news.bbc.co.uk/local/northwestwales/hi/people_and_places/history/newsid_9140000/9140324.stm", lang="en")
