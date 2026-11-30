@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Reordering the Menu (30 Nov 2026)
+The Menu's side panel (phone and computer, English and Cymraeg) is `NAV_GROUPS` in `build.py`: one list of (address, English, Cymraeg) per heading, shown in list order. Move the tuples to reorder; a link may sit under two headings. The Twelve Ages link is `index.html#chapters` and always comes before Timeline. Check the order in a built page by listing the link texts after `Dechrau Yma` in any `_site/cy/` page.
 
 ### Staying under 20,000 files (30 Nov 2026)
 Cloudflare Pages (free) takes at most 20,000 files an upload; at 20,160 the 1 PM publish failed. The ~6,400 share pictures now build into `_cards/` and go to their own free project `historyofwales-cards` (https://historyofwales-cards.pages.dev, `CARDS_URL` in `build.py`); og:image, twitter:image and the structured data point there. `tools/pc_publish.ps1` uploads `_cards` first (makes the project if missing), then the site. The "On this day" squares stay in the site (`cards/today-*.jpg`). The build prints the file count, warns over 17,000 and stops over 19,500 (`count_files`). Next big folder to move if needed: `photos/` the same way.
