@@ -697,10 +697,16 @@ STORIES = STORIES + [_CGD.STORY]
 import andragathius as _ANDR  # Andragathius, Arthur I (src/andragathius.py, 30 Nov 2026)
 import two_arthurs as _TWOA  # The Two King Arthurs (src/two_arthurs.py, 30 Nov 2026)
 STORIES = STORIES + [_ANDR.STORY, _TWOA.STORY]
+import arthur_ii as _ART2  # Arthur II: Athrwys son of Meurig (src/arthur_ii.py, 30 Nov 2026)
+STORIES = STORIES + [_ART2.STORY]
 for _s in STORIES:  # the two Arthurs from Macsen, Arthur, and Wilson and Blackett
     if _s["id"] in ("macsen", "arthur", "wilson-blackett", "brittany"):
         _s["links"] = [("story-two-king-arthurs.html", "The Two King Arthurs: Arthur I and Arthur II", "Y Ddau Frenin Arthur: Arthur I ac Arthur II"),
-                       ("story-andragathius.html", "Andragathius: Arthur I, the general of Macsen Wledig", "Andragathius: Arthur I, cadfridog Macsen Wledig")] + _s.get("links", [])
+                       ("story-andragathius.html", "Andragathius: Arthur I, the general of Macsen Wledig", "Andragathius: Arthur I, cadfridog Macsen Wledig"),
+                       ("story-arthur-ii.html", "Arthur II: Athrwys son of Meurig, king of Gwent and Glamorgan", "Arthur II: Athrwys fab Meurig, brenin Gwent a Morgannwg")] + _s.get("links", [])
+for _s in STORIES:  # Arthur I and the Two Arthurs point on to Arthur II (src/arthur_ii.py)
+    if _s["id"] in ("andragathius", "two-king-arthurs"):
+        _s["links"] = [("story-arthur-ii.html", "Arthur II: Athrwys son of Meurig, king of Gwent and Glamorgan", "Arthur II: Athrwys fab Meurig, brenin Gwent a Morgannwg")] + _s.get("links", [])
 import firsthome as _FHM  # The first home of the faith: south-east Wales (src/firsthome.py, 30 Nov 2026)
 STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)

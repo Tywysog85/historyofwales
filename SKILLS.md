@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### The Book of Llandaf charters from the cloud (30 Nov 2026, Arthur II)
+Rees's Liber Landavensis (1840) reads free as `archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt`: Latin first, English from about line 19,000. Grep the English spelling (`Athrwys`, `Meurig`, `Tewdrig`) and read the lines round it; the page number is the lone number line just above. Wilson and Blackett's own words: `black-shuck.co.uk/arthur/index.html` and `history.html`. A new long read in a pair (Arthur I / Arthur II) gets the partner's `links` in `features.py`, a `-> page.html | words` button in the partner's text, and both ids in `related.py`.
 ### Closed places, script versions and search ranking (second 30 Nov 2026 review)
 - A place closed to visitors: one line in `STATUS` in `src/visit.py` (status EN/CY, official link, date checked). The Visiting box, the museum cards and Plan a Day Out all read it; the planner leaves it out. Take it off when it reopens.
 - Scripts: every `?v=` should be a fingerprint (`_fp`/`_static_fp`); a hand-set number is recorded in `src/script_versions.json` and the build stops if the file changes without a new number (`SCHK.cache_urls`). Raise it, then `RECORD_SCRIPT_VERSIONS=1`.
