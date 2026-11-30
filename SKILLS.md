@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Changing the author name everywhere (30 Nov 2026)
+The byline on every page, the About page and the search-engine author details all come from `AUTHOR_EN`/`AUTHOR_CY` in `src/about.py` (now "Ifan Davies"), so one edit plus a build changes all 6,000+ pages. The ebook names him in `tools/make_ebook.py` (cover, title page, © line); `set_info()` writes Author/Title into the PDF's own details with pypdf after printing. Remake the cover preview with `pdftoppm -png -f 1 -l 1 -scale-to-x 660 -scale-to-y 990`.
 ### The Book of Llandaf charters from the cloud (30 Nov 2026, Arthur II)
 Rees's Liber Landavensis (1840) reads free as `archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt`: Latin first, English from about line 19,000. Grep the English spelling (`Athrwys`, `Meurig`, `Tewdrig`) and read the lines round it; the page number is the lone number line just above. Wilson and Blackett's own words: `black-shuck.co.uk/arthur/index.html` and `history.html`. A new long read in a pair (Arthur I / Arthur II) gets the partner's `links` in `features.py`, a `-> page.html | words` button in the partner's text, and both ids in `related.py`.
 ### Closed places, script versions and search ranking (second 30 Nov 2026 review)
