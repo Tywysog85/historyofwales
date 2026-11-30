@@ -231,7 +231,7 @@ _s("rh-pen-town", "Pennant, Tours, ii. 121–127", "Pennant, Tours, ii. 121–12
    "under Thomas Bek, bishop of St Davids, had been set up the year before to report on oath on the laws of both "
    "countries, and from its findings came the Statute of Rhuddlan, which brought in sheriffs and coroners and defined "
    "their powers; an old building called the Parliament House still stood in the town. From here the king promised a "
-   "prince born in Wales who spoke no English, meaning his infant son born at Caernarfon. The bridge of two arches was "
+   "prince born in Wales who spoke no English, meaning his son born at Caernarfon in 1284, who was made Prince of Wales in February 1301, aged sixteen. The bridge of two arches was "
    "rebuilt or repaired in 1595, with the arms of St Asaph and the initials of Bishop William Hughes on the "
    "battlements; the tides brought vessels of about seventy tons up to it, and the port was at the Foryd, the sea-ford, "
    "three miles on. Edward and Bishop Anian petitioned the pope to move the see of St Asaph to Rhuddlan, without "
@@ -242,7 +242,7 @@ _s("rh-pen-town", "Pennant, Tours, ii. 121–127", "Pennant, Tours, ii. 121–12
    "roedd comisiwn dan Thomas Bek, esgob Tyddewi, wedi’i sefydlu’r flwyddyn cynt i adrodd ar lw am gyfreithiau’r ddwy "
    "wlad, ac o’i gasgliadau y daeth Statud Rhuddlan, a gyflwynodd siryfion a chrwneriaid a diffinio’u grym; safai hen "
    "adeilad o’r enw Tŷ’r Senedd yn y dref o hyd. Oddi yma yr addawodd y brenin dywysog a aned yng Nghymru heb air o "
-   "Saesneg, gan olygu ei fab bach a aned yng Nghaernarfon. Ailgodwyd neu atgyweiriwyd y bont ddau fwa yn 1595, ag "
+   "Saesneg, gan olygu ei fab a aned yng Nghaernarfon yn 1284, a wnaed yn Dywysog Cymru ym mis Chwefror 1301, yn un ar bymtheg oed. Ailgodwyd neu atgyweiriwyd y bont ddau fwa yn 1595, ag "
    "arfau Llanelwy a llythrennau’r Esgob William Hughes ar y canllawiau; dôi’r llanw â llongau tua saith deg tunnell "
    "ati, a’r porthladd oedd y Foryd, rhyd y môr, dair milltir ymlaen. Deisebodd Edward a’r Esgob Anian y pab i symud "
    "esgobaeth Llanelwy i Ruddlan, yn ofer.", _PEN_URL)
