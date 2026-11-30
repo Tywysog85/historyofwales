@@ -171,6 +171,18 @@ MORE_PLACES = [
     "Coeten Arthur ger aber Nyfer yn Nhrefdraeth, yr agosaf at y môr o feddrodau dyffryn Nyfer: maen capan siâp lletem yn cydbwyso ar ddau faen, gyda bowlen wyneb i waered ac asgwrn wedi’i amlosgi o Oes Newydd y Cerrig wedi’u canfod wrth ei ymyl."),
 ]
 
+# Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
+# PLACES = [(id, en, cy, era, lat, lon, year, icon, wiki title, dEn, dCy), ...], so helpers never edit this file at once.
+import importlib as _il
+for _i in range(1, 31):
+    try:
+        _m = _il.import_module("place_long_castle_b%02d" % _i)
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_castle_b%02d" % _i:
+            raise
+        continue
+    MORE_PLACES.extend(_p(*_t) for _t in getattr(_m, "PLACES", []))
+
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
 import iolo as _IO
 MORE_PLACES.append(_p(*_IO.FLEMINGSTON))

@@ -50,15 +50,15 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 /* every topic stays in the bar on every page and at every desktop width, beside the site name: the words and gaps are kept small enough to fit the 1185 px row in both languages */
 @media (min-width: 1120px) { .nav .nav-inline { gap: 0 .95rem; margin-right: .3rem } .nav .nav-inline a { font-size: .9rem } .nav a.brand { font-size: 1.15rem } .nav .wrap { gap: .5rem } }
 @media (min-width: 1120px) and (max-width: 1179px) { html.cy .nav .nav-inline { gap: 0 .7rem } }  /* "Dysgu Cymraeg" is longer than "Cymraeg" was (19 Nov 2026) */
-@media (max-width: 560px) { .menu-btn .l-en, .menu-btn .l-cy { display: none !important } .menu-btn { padding: .7rem .75rem } .brand { font-size: 1.15rem } .brand svg { width: 1.3rem; height: 1.3rem } .lang button, .lang a { padding: .2rem .5rem } .nav .wrap { gap: .4rem } }
+@media (max-width: 560px) { .menu-btn .l-en, .menu-btn .l-cy { display: none !important } .menu-btn { padding: .7rem .75rem } .brand { font-size: 1.15rem } .brand svg, .brand img { width: 1.3rem; height: 1.3rem } .lang button, .lang a { padding: .2rem .5rem } .nav .wrap { gap: .4rem } }
 /* the narrowest phones (320 px): a smaller name and tighter spacing so the Menu button is never cut off (outside review, 19 Nov 2026) */
-@media (max-width: 360px) { .nav .wrap { gap: .3rem; padding-inline: 10px } .brand { font-size: 1rem } .brand svg { width: 1.1rem; height: 1.1rem } .lang button, .lang a { padding: .2rem .4rem } .menu-btn { padding: .65rem .65rem } }
+@media (max-width: 360px) { .nav .wrap { gap: .3rem; padding-inline: 10px } .brand { font-size: 1rem } .brand svg, .brand img { width: 1.1rem; height: 1.1rem } .lang button, .lang a { padding: .2rem .4rem } .menu-btn { padding: .65rem .65rem } }
 @media (max-width: 400px) { .journey-chip { display: none } }
 /* the narrowest phones, and bigger text on a phone (em, so a larger text setting counts): only the other language's
    button shows, so Menu always fits (outside review, 28 Nov 2026, item 4: Menu was cut off at 320 px) */
 @media (max-width: 24em) { .nav .lang a[aria-current="true"] { display: none !important } .nav .wrap { gap: .3rem } }
 @media (max-width: 21em) { .nav .wrap { padding-inline: 8px } .brand { font-size: .95rem } .menu-btn { padding: .6rem .6rem } }
-@media (max-width: 17.5em) { .nav .brand { font-size: .8rem } .nav .brand svg { width: 1rem; height: 1rem } }
+@media (max-width: 17.5em) { .nav .brand { font-size: .8rem } .nav .brand svg, .nav .brand img { width: 1rem; height: 1rem } }
 
 .menu { position: fixed; inset: 0; z-index: 29; background: rgba(9,12,19,.97); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); overflow-y: auto; padding: calc(env(safe-area-inset-top, 0px) + 5.5rem) 0 3rem; animation: fade .25s ease both }
 .menu .wrap { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: start }
@@ -204,7 +204,7 @@ html.menu-open { overflow: hidden }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 /* the Menu headings (Ifan, 21 Nov 2026; ten since 24 Nov 2026), each painted with one of the band pictures */
 .mq-people { --mq: url(mq/princes.webp) } .mq-places { --mq: url(mq/towns.webp) } .mq-books { --mq: url(mq/poets.webp) }
-.mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/song.webp) } .mq-home { --mq: url(mq/dragons.webp?v=2) } .mq-media { --mq: url(mq/song.webp) }
+.mq-family { --mq: url(mq/language.webp) } .mq-play { --mq: url(mq/song.webp) } .mq-home { --mq: url(mq/home.webp) } .mq-media { --mq: url(mq/song.webp) }
 .mq-ages { --mq: url(mq/kings.webp) } .mq-start { --mq: url(mq/rebels.webp) } .mq-topics { --mq: url(mq/castles.webp) }
 .mq-stories { --mq: url(mq/saints.webp) } .mq-in3d { --mq: url(mq/saints.webp) } .mq-battles { --mq: url(mq/battles.webp) } .mq-towns { --mq: url(mq/towns.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
@@ -1630,3 +1630,4 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .foot-sup .btn span{display:inline;margin:0;color:inherit;font-size:inherit}
 .shop-note{color:var(--muted);max-width:46rem;line-height:1.6;margin:.2rem 0 1.2rem}
 .shop-soon{display:inline-block;margin-top:.6rem!important;padding:.25rem .7rem;border:1px dashed var(--e-kings);border-radius:999px;color:var(--e-kings)!important;font:600 .72rem var(--f-mono);letter-spacing:.06em}
+.people .pp-rest { grid-column: 1 / -1; line-height: 2; margin: .5rem 0 0 }

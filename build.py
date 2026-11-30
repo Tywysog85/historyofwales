@@ -356,7 +356,8 @@ EVENT_BY_TITLE = {ev[5]: ev for ev in D.EVENTS}
 
 # The logo. Gloock sets the f of "of" almost against the W of "Wales" and leaves a wide gap after "History", so each word is
 # nudged to make the two gaps look the same (measured on screen, ink to ink; Ifan, 13 Nov 2026). Hanes Cymru needs nothing.
-BRAND = ('<span class="l-en" lang="en">History <span class="b-of">of</span> <span class="b-wales">Wales</span></span>'
+BRAND = ('<img class="brand-logo" src="logo-64.png" width="32" height="32" alt="">'  # the logo (Ifan chose it, 30 Nov 2026; tools/logo/)
+         '<span class="l-en" lang="en">History <span class="b-of">of</span> <span class="b-wales">Wales</span></span>'
          '<span class="l-cy" lang="cy">Hanes Cymru</span>')
 
 
@@ -502,7 +503,7 @@ PRINT_CSS = """
 # The top bar (Ifan, 23 Nov 2026): Ages, Timeline, Library, Literature, Long reads, People, Places and Kingdoms, Scheduled
 # Monuments Map (renamed from Map and Places, Ifan 23 Nov 2026), Legends, left to right,
 # the same order in both languages. Play and Learn Welsh stay in the Menu.
-NAV_TOP = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes"), ("library.html", "Library", "Llyfrgell"),
+NAV_TOP = [("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
            ("literature.html", "Literature", "Llenyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("people.html", "People", "Pobl"),
            ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"), ("legends.html", "Legends", "Chwedlau")]
 # The Menu's big list, simpler for newcomers (outside navigation review, Ifan 28 Nov 2026, items 3 and 4): Start Here and
@@ -510,8 +511,8 @@ NAV_TOP = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapters
 # what is there. Literature and the two maps stay one tap away under their headings below.
 NAV_BIG = [("wales-in-10.html", "Start Here", "Dechrau Yma", "Wales in 10 minutes, then where to go next", "Cymru mewn 10 munud, yna ble i fynd nesaf"),
            ("topics.html", "Browse by Topic", "Pori fesul Pwnc", "Mining, sport, women, faith, castles and more", "Mwyngloddio, chwaraeon, menywod, ffydd, cestyll a mwy"),
-           ("timeline.html", "Timeline", "Llinell amser", "Every event, year by year", "Pob digwyddiad, fesul blwyddyn"),
            ("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", "The whole story, age by age", "Yr hanes cyfan, fesul oes"),
+           ("timeline.html", "Timeline", "Llinell amser", "Every event, year by year", "Pob digwyddiad, fesul blwyddyn"),
            ("people.html", "People", "Pobl", "Kings, saints, poets and heroes", "Brenhinoedd, seintiau, beirdd ac arwyr"),
            ("explore-places.html", "Places", "Lleoedd", "Your town, castles, maps and days out", "Eich tref, cestyll, mapiau a diwrnodau allan"),
            ("stories.html", "Long Reads", "Erthyglau", "The big stories, told in full", "Y straeon mawr, yn llawn"),
@@ -754,12 +755,12 @@ def nav(active="", skip="#main", home=False):
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
-    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Ages and Menu (Ifan, 23 Nov 2026; Timeline before Ages, 29 Nov 2026).
+    # Phones get a bar along the bottom with the four things people reach for most: Search, The Twelve Ages, Timeline and Menu (Ifan, 23 Nov 2026; The Twelve Ages before Timeline everywhere, Ifan 30 Nov 2026).
     def tab(h, a, b, icon):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
-              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) +
+              + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
               f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
@@ -796,7 +797,7 @@ def footer():
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
-            ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau"), ("accessibility.html", "Accessibility", "Hygyrchedd")]
+            ("about.html", "About this site", "Am y wefan hon"), ("forum.html", "The forum", "Y fforwm"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau"), ("accessibility.html", "Accessibility", "Hygyrchedd")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
     yr = datetime.date.today().year
@@ -4448,7 +4449,7 @@ def wales_in_10_page():
            f'<g class="w10-compass" transform="translate({x1 - 42:.0f} {y0 + 48:.0f})"><path d="M0 -26 L7 0 L0 26 L-7 0Z"/><path class="n" d="M0 -26 L7 0 L-7 0Z"/><text y="-32">N</text></g></svg>')
     end = (f'<article class="w10-step w10-end" data-i="{n - 1}" data-stage="{S10.STEPS[-1][0]}"><div class="w10-card"><p class="eyebrow">{bi("You made it", "Da iawn")}</p>'
            f'<h2>{bi("Now go deeper", "Nawr ewch yn ddyfnach")}</h2><p>{bi("Every age has its own page, with the people, the places and the stories in full.", "Mae gan bob oes ei thudalen ei hun, gyda’r bobl, y lleoedd a’r straeon yn llawn.")}</p>'
-           f'<p class="w10-more"><a href="timeline.html">{bi("The timeline", "Y llinell amser")} →</a><a href="index.html#chapters">{bi("The twelve ages", "Y deuddeg oes")} →</a>'
+           f'<p class="w10-more"><a href="index.html#chapters">{bi("The Twelve Ages", "Y Deuddeg Oes")} →</a><a href="timeline.html">{bi("The Timeline", "Y Llinell Amser")} →</a>'
            f'<a href="quiz.html">{bi("Test yourself", "Profwch eich hun")} →</a></p>{SHARE_BTN}</div></article>')
     main = (f'<div class="w10"><p class="crumbs wrap"><a href="index.html">{SITE}</a> / {bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</p>'
             f'<div class="w10-grid"><div class="w10-map" aria-hidden="false"><div class="w10-bar"><i id="w10-bar"></i></div>{svg}'
@@ -5606,6 +5607,15 @@ def ssr_people(slugs=None):
     return "".join(ssr_person(ppl[s]) for s in slugs if s in ppl) if slugs else "".join(ssr_person(p) for p in D.PEOPLE)
 
 
+def ssr_people_all(first=60):
+    """The People page: the first 60 cards (what app.js shows before "Show more"), then every other person as a plain link,
+    so the page is about 600 KB lighter on phones but readers without scripts, and search engines, still reach everyone
+    (speed check, 26 Nov 2026; done 30 Nov). app.js redraws the grid from data-people.js as soon as it runs."""
+    rest = D.PEOPLE[first:]
+    links = " · ".join(f'<a href="person-{p[0]}.html">{bi(p[3], p[4])}</a>' for p in rest)
+    return "".join(ssr_person(p) for p in D.PEOPLE[:first]) + (f'<p class="pp-rest">{links}</p>' if rest else "")
+
+
 def ssr_fact():
     f = F.FACTS[HOME_DAY % len(F.FACTS)]  # the same fact app.js picks for today
     return (f'<span class="l-en" lang="en">{CITE.linked(f[0], f[2])}</span><span class="l-cy" lang="cy">{CITE.linked(f[1], f[2], cy=True)}</span>')
@@ -6094,7 +6104,7 @@ def fill(fragment, active="", skip="#main", home=False):
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))
             .replace("__TODAY__", ssr_today()).replace("__FACT__", ssr_fact()).replace("__FACTHREF__", ssr_fact_href()).replace("__TLTEASER__", ssr_tl_teaser()).replace("__CHART__", ssr_chart()).replace("__CENSUSTABLE__", census_table())
             .replace("__BOOKS__", ssr_books()).replace("__ONLINE__", ssr_online()).replace("__WORDS__", ssr_words())
-            .replace("__PEOPLEHOME__", ssr_people(home_people())).replace("__PEOPLEALL__", ssr_people()).replace("__MAPTEASER__", ssr_map_teaser()).replace("__MAPCARDS__", map_link_cards()).replace("__STORIESMORE__", stories_more())
+            .replace("__PEOPLEHOME__", ssr_people(home_people())).replace("__PEOPLEALL__", ssr_people_all()).replace("__MAPTEASER__", ssr_map_teaser()).replace("__MAPCARDS__", map_link_cards()).replace("__STORIESMORE__", stories_more())
             .replace("__WALES__", geo["outline"]).replace("__GRAT__", ssr_grat()).replace("__PINS__", ssr_pins()).replace("__PLACECARD__", ssr_place_card())
             .replace("__EVIKEY__", EVID.key(bi)).replace("__NEWS__", news_strip()).replace("__LEGENDS__", "".join(legend_card(x) for x in home_legends())).replace("__PLAY__", play_cards(home=True)))
 
@@ -6718,6 +6728,23 @@ def home_data(data, towns):
         p["dEn"] = p["dCy"] = ""
         p.pop("vis", None)
     d["PPH"] = {k: v for k, v in d.get("PPH", {}).items() if k in feat}
+    for e in d.get("ERAS", []):  # the age pop-up shows the first two paragraphs, then "Open the full chapter page" (30 Nov 2026)
+        e["storyEn"], e["storyCy"] = e.get("storyEn", [])[:2], e.get("storyCy", [])[:2]
+    return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
+
+
+def people_data(data, towns):
+    """The People page's copy of data.js: every person in full, without the long words of events, places and ages it never shows
+    (about 300 KB lighter; speed check, 26 Nov 2026, done 30 Nov). Lists keep their places, emptied, so no index moves."""
+    d = json.loads(data)
+    for e in d.get("EVENTS", []):
+        if len(e) > 8:
+            e[7] = e[8] = ""
+    for p in d.get("PLACES", []):
+        p["dEn"] = p["dCy"] = ""
+        p.pop("vis", None)
+    for e in d.get("ERAS", []):
+        e["storyEn"] = e["storyCy"] = []
     return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
 
 
@@ -6757,6 +6784,9 @@ def shared_assets(pages):
                 if name == "index.html":  # the home page gets a lighter copy (home_data below); its Welsh twin is made from it
                     files["data-home.js"] = home_data(m.group(1), m.group(2))
                     src = "data-home.js"
+                elif name == "people.html":  # the People page too (people_data below; speed check, 26 Nov 2026)
+                    files["data-people.js"] = people_data(m.group(1), m.group(2))
+                    src = "data-people.js"
                 text = text[:m.start()] + f'<script src="{src}?v={_fp(files.get(src) or data_js)}" defer></script>\n<script src="app.js?v={_fp(app_js)}" defer></script>' + text[m.end():]
         pages[name] = text
     if data_js is not None:
@@ -6877,6 +6907,8 @@ import damshub as DAMH  # noqa: E402  (Dams and Reservoirs hub, src/damshub.py)
 import museumshub as MUSH  # noqa: E402  (The Museums of Wales hub, src/museumshub.py)
 MUSH.setup(globals())
 DAMH.setup(globals())
+import forum as FORUM  # noqa: E402  (the forum and the YesCymru News headlines, src/forum.py)
+FORUM.setup(globals())
 import churches as CHU  # noqa: E402  (Cathedrals Abbeys and Churches, the section page: src/churches.py)
 CHU.setup(globals())
 import palaces as PAL  # noqa: E402  (The Royal Palaces of Wales, the section page: src/palaces.py)
@@ -6926,6 +6958,7 @@ style += TPK.CSS
 import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
+import region_rule as REGION  # noqa: E402  (north-east Wales (Clwyd) and the rest)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
 import timetag as TIMETAG  # noqa: E402  (<time> only for real dates: src/timetag.py)
@@ -7042,6 +7075,7 @@ def main():
     pages["weekly-quiz.html"] = weekly_quiz_page()
     pages["404.html"] = not_found_page()
     pages["whatsnew.html"] = whatsnew_page()
+    pages["forum.html"] = FORUM.page()  # the forum (src/forum.py, worker/src/forum.js), in the footer beside About
     pages["about.html"] = AB.about_page()
     pages["accessibility.html"] = AB.accessibility_page()
     pages["shop.html"] = page("shop.html", "Shop · History of Wales", "Prints of the 3D castles and old maps of Wales, and the long reads as ebooks, coming soon; and how to support the site on Ko-fi and Patreon.",
@@ -7089,6 +7123,8 @@ def main():
     print(f"Pages on the site: {n_pages:,}")
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
+    pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
+    print(REGION.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day

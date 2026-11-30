@@ -116,8 +116,8 @@ CITES["g36-cymm-history"] = dict(short=("The Cymmrodorion", "Y Cymmrodorion"), t
     url="https://www.cymmrodorion.org/the-society/our-history/", lang="en")
 
 # ---------------------------------------------------------------- The great copper lode at Parys
-CITES["g36-bbc-amlwch"] = dict(short=("BBC North West Wales (Gwynedd)", "BBC Gogledd Orllewin Cymru (Gwynedd)"), t="Amlwch Port and Parys Mountain",
-    by=("BBC North West Wales (Gwynedd) History (archived page)", "BBC Hanes Gogledd Orllewin Cymru (tudalen wedi’i harchifo)"),
+CITES["g36-bbc-amlwch"] = dict(short=("BBC North West Wales", "BBC Gogledd Orllewin Cymru"), t="Amlwch Port and Parys Mountain",
+    by=("BBC North West Wales History (archived page)", "BBC Hanes Gogledd Orllewin Cymru (tudalen wedi’i harchifo)"),
     note=("The copper of Parys Mountain was found by the local miner Rowland Puw, who was given a bottle of whisky and a lifetime’s free rent on a local cottage; under the Anglesey lawyer Thomas Williams, ‘Twm Chwarae Teg’, the Amlwch mines became the world’s most important producers of copper, sheathing Nelson’s men-of-war and minting their own coins; an Act of Parliament of 1793 let Amlwch port be deepened, widened and regulated.",
           "Cafwyd copr Mynydd Parys gan y mwynwr lleol Rowland Puw, a gafodd botel o wisgi a byw’n ddi-rent am oes mewn bwthyn lleol; dan y cyfreithiwr o Fôn Thomas Williams, ‘Twm Chwarae Teg’, daeth mwyngloddiau Amlwch yn gynhyrchwyr copr pwysicaf y byd, yn gorchuddio llongau rhyfel Nelson ac yn bathu eu harian eu hunain; caniataodd Deddf Seneddol 1793 ddyfnhau, lledu a rheoleiddio porthladd Amlwch."),
     url="https://web.archive.org/web/20060525183420/http://www.bbc.co.uk/wales/northwest/sites/history/pages/parysmountain.shtml", lang="en")

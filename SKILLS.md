@@ -110,6 +110,46 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `/mnt/project-files/dwb-coflein/helper-brief.md`. Texts come from the PC by Remote Control into `_research/<day>/` (the Dictionary A–Z browse pages give article ids; Coflein gives scripts a 403, its built-in browser works; Commons wants ~8 s between requests). Skip anyone with no Dictionary article of their own (mark `- [~]`). Cadw sites keep the id `src/visitplan.py` already gives them; swap the `c-` stop for the new page. Launch worktree helpers from inside the repo folder (from `/home/user` they fail: "not in a git repository"). A running Remote Control session can't be sent new jobs from the thread: ask for pictures with `tools/pc_jobs.json` (`"do": ["photos"]`) and delete it before merging.
 
 
+### Region beside a bare area, and lighter People and home pages (30 Nov 2026)
+- `src/region_rule.py` (run by build.py on every page): the first "north-east Wales" / "gogledd-ddwyrain Cymru" in a paragraph gets "(Clwyd)", and north-west (Gwynedd), south-west (Dyfed), south-east (Gwent and Morgannwg). Skips headings, links, quotes, source titles, a "(" already there, and paragraphs that already name the region or its counties. Never put the region inside a source's own title (BBC "South East Wales" is a name).
+- People page: `ssr_people_all()` writes 60 cards and the rest as plain links; `people_data()` gives it `data-people.js` (events, places and age stories emptied). 2.8 MB to 1.7 MB on a phone.
+- Home: `home_data()` keeps two paragraphs of each age story; `eryri-h.webp` heights rounded to 8/56 m, blue channel empty (342 to 204 KB; `tools/bake_eryri.py`).
+- Measure a page's weight: Playwright at iPhone 13, sum `response.body()` lengths, list the biggest files.
+
+### Group B castles: map entries and photos in the castle's own file (30 Nov 2026)
+- Each `src/place_long_castle_bNN.py` can hold `PLACES = [(id, en, cy, era, lat, lon, year, "castle", "", dEn, dCy)]` and `PHOTOS = {id: (file, cap en, cap cy, credit)}`; `places2.py` and `photos.py` read b01–b30, so three helpers never edit the same shared file. Brief: `/mnt/project-files/castles-plan/group-b-brief.md`; 4 castles per helper, worktrees `/home/user/wt-bNN`.
+
+### The Twelve Ages before Timeline everywhere (30 Nov 2026)
+- Ifan's order now: The Twelve Ages, then Timeline, everywhere. Four places hold it in `build.py`: `NAV_TOP`, `NAV_BIG` (Menu big list and the home words band), the phone `tabbar` in `nav()`, and the Wales in 10 end box (`w10-more`).
+- Before changing an order, grep both hrefs together (`index.html#chapters` and `timeline.html`) so no row is missed.
+
+### Reading a Search Console "Crawled - currently not indexed" export (30 Nov 2026)
+- Unzip the export into its own folder; `Table.csv` is URL + last crawled (capped at 1,000 rows), `Chart.csv` the count by day. Count rows by `/en|cy/<section>` to see which kinds Google skips.
+- Compare each Cymraeg page with its English twin in `_site` (share of 5-word runs on both): over 60% means Google sees two copies. Old books and poems (`library-`, `text-`) now give their Cymraeg copy a canonical to the English page, no hreflang, and leave it out of the sitemap (`src/welshpages.py` `SAME_WORDS_KINDS`, `src/seo.py`).
+- Sitemap dates use `_fingerprint3` (`src/seo.py`): the page's own words only, not the Read Next / Nearby rows, byline box or book card, so a new page elsewhere no longer re-dates every page.
+- "Crawled - currently not indexed" on a young site is mostly Google waiting: say so; Validate Fix only after a change has gone live.
+
+### Logo from the 3D scene (30 Nov 2026)
+Pieces of the home-page 3D are captured on their own with Playwright (swiftshader WebGL): wrap `HCL3.frame`/`HCD3.frame` to set summit, castle (`ground`) and dragon place/size/time, hide every other element, screenshot each canvas with `omitBackground`. The castle alone = difference of shots with `castle` true and false. `?sky=day&fire=1` gives the blue sky and steady fire.
+Flat shapes: trace a mask with `potracer` (pip; pass the inverted bitmap). Icons and `og.png`: `tools/logo/README.md`; scripts in project files `logo-options/work/`. `tools/make_images.js` is old: don't run it.
+
+
+### A new English beside a Welsh-only Library book (30 Nov 2026)
+- Fill each part's `english` list in `src/library_texts/<book>.json`, one English paragraph per Welsh paragraph, `## ` headings and verse line breaks matching (check counts with python); helpers write `@@`-separated text files that a script merges.
+- On the book in `src/library.py`: drop `welshOnly`, add `newEn=True` and `labEn=("A new English translation", "Cyfieithiad Saesneg newydd")`, an `("English", ...)` row in `ed`, and say so in `sumEn/Cy` and the last intro paragraph. `newEn` gives the right copyright line under the text.
+- Gaps in the Welsh (`[…]`) stay as the same gaps in the English; classical names in English form, Welsh names in Welsh form.
+
+### Cathedral pages from Cadw's full report (30 Nov 2026)
+- One file per place, `src/place_long_cathedral_<name>.py`, named in `CATHEDRALS` in `src/place_long.py`; cut the old LONG/GROW/ADD for that id (keep their CITES) and add the card to `GROUPS` in `src/churches.py`.
+- Best free source: Cadw's full listed-building report, `cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N` (N from the old Cadw cite's url), plus Lewis's Topographical Dictionary on British History Online. Both download from the cloud; Coflein gives 403.
+- Moving a long block that sits at the end of a file: slice from its comment header to the end, insert new sections before a known heading line, then write the slice into the new file.
+
+### The forum and YesCymru News (30 Nov 2026)
+Ifan's GitHub account is flagged, so his repo (and any GitHub Discussions/giscus forum) is hidden from the public: logged-out `raw.githubusercontent.com` gives 404. So the forum runs on the quiz Worker instead (`worker/src/forum.js`, Durable Object `Forum`, secret `FORUM_KEY`); every message waits for Ifan at `<worker>/forum/admin?key=…`. Page: `src/forum.py` + `src/static/forum.js`, address from `FORUM_URL` or `LEADERBOARD_URL`.
+Test it for real: `npx wrangler dev --local` in `worker/` (needs `python3 src/weeklyquiz.py worker` and `worker/.dev.vars` with `FORUM_KEY=…`), build with `FORUM_URL=http://127.0.0.1:8787`, serve `_site` on 127.0.0.1:8000 (an allowed CORS origin).
+YesCymru headlines come from their public feed `https://www.yes.cymru/latest.rss` (their pages block robots; the feed and sitemap don't) at build time, saved copy `src/yescymru_news.json`; headlines only, linking out, "Celt" ones dropped. Hidden until `YESCYMRU_NEWS=1`.
+Setting a Worker secret from PowerShell: piping (`echo $k | wrangler secret put`) adds an invisible line ending to the key; use `[Console]::Out.Write($k)` piped in, or type it at the prompt. Live since 30 Nov (worker version 182e9f1e); Ifan's link is in "Forum checking link.txt" on his Desktop.
+
 ### Five-minute top-ups on every kind of page (30 Nov 2026)
 - `src/five_<batch>.py` now also takes `text:<id>` (old text pages; goes in before "The Whole Poem/Text/Manuscript"), `mabinogion:<tale id>`, `battle-new:<battle id>` (a first write-up for a battle with none), and `person:<id>` for people with only a short text (it starts from that text).
 - Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
@@ -169,6 +209,12 @@ A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `
 
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
+
+### One main page per search (30 Nov 2026)
+When several pages compete for one search (four Tonypandy pages for "Tonypandy riots"), keep the event page's title for that search and give the others a different angle in a new `T<n>/D<n>` batch at the end of `src/seo_gsc.py` (the battle page became "Churchill, the Troops and the Rhondda Valley"). Then ask Ifan to Request indexing on the main page only.
+
+### Check a new src file name is free in main first (30 Nov 2026)
+Before writing a new `src/place_long_<era>_<x>.py`, run `git ls-tree --name-only origin/main src/ | grep place_long_<era>` after a fetch: another thread may have taken the suffix since your branch began (I nearly overwrote the museums' `place_long_modern_d.py`). Dams now use `_g` and `_h`; `place_long.py` only loads `""`, `_b` … `_h`, so add a suffix there when those run out.
 
 ## Older entries
 

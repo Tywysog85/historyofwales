@@ -5,7 +5,6 @@ Ifan's one list of everything still to do or add to the site (made 23 November 2
 ## 1. Still open from Monday 23 November
 
 - Weekly search report from Search Console, every Monday at 10 AM from 30 November.
-- "South-east" check: every "south-east" (and other bare areas) names its Welsh region (for example north-east = Clwyd).
 
 ## 1b. Writers who defended the old records (22 pages done 28 Nov 2026)
 
@@ -39,8 +38,8 @@ Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose)
 - **Tue 15 Dec (and the 15th of each month)**: check whether the old-address forwarding can be taken out (under 10 a day).
 
 ## 4. Later, in batches
-- Tenth site check (27 Nov), still to do: home page lighter on phones (the 3D land's height map eryri-h.webp, 342 KB, is lossless and needs a re-bake at a smaller size for phones); the timeline's ~1 s of start-up script at phone speed; about 1,100 garbled scan words in old Library texts that need a proofreader (28 Nov: 262 mended in Cyfraith Hywel, Meddygon Myddfai, Seren Foreu, Campeu Charlymaen, Purdan Padric; the rest are words too garbled to read with certainty without a clean copy of the book: Campeu and Purdan: 233 more mended 28 Nov by reading the pages again with Tesseract (tools/library/reocr_garbles.py), about 150 left in each, mostly words the second reading could not place, Seren Foreu ~80, Meddygon ~60, Myvyrian ~140, Iolo Poems 1794 ~100, Cyfraith Hywel "P[...]" editor marks), the pages carry the "uncorrected scan" note.
-- Eighth site check (26 Nov), still to do: People page (~900 KB) and its data file (~980 KB), picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
+- Tenth site check (27 Nov), still to do: the timeline's ~1 s of start-up script at phone speed; about 1,100 garbled scan words in old Library texts that need a proofreader (28 Nov: 262 mended in Cyfraith Hywel, Meddygon Myddfai, Seren Foreu, Campeu Charlymaen, Purdan Padric; the rest are words too garbled to read with certainty without a clean copy of the book: Campeu and Purdan: 233 more mended 28 Nov by reading the pages again with Tesseract (tools/library/reocr_garbles.py), about 150 left in each, mostly words the second reading could not place, Seren Foreu ~80, Meddygon ~60, Myvyrian ~140, Iolo Poems 1794 ~100, Cyfraith Hywel "P[...]" editor marks), the pages carry the "uncorrected scan" note.
+- Eighth site check (26 Nov), still to do: picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
 
 Pages:
 - Every page to 8 minutes, then 10 minutes or more.
@@ -51,17 +50,14 @@ Pages:
 - Museums (all in Wales).
 - Musicians and choirs: Katherine Jenkins, Bronwen Lewis, Tom Jones, Shirley Bassey, Bonnie Tyler, Charlotte Church, Bryn Terfel, Shakin' Stevens, Stereophonics, Manic Street Preachers, Duffy, Dafydd Iwan, Max Boyce.
 - Sport bodies and sports people.
-- People still missing: Arthur, Prince of Wales (son of Henry VII); Zephaniah Williams and William Jones (Chartists); Gareth Jones of Barry; Custennin Fendigaid; Paul Robeson and the Welsh miners; Dafydd Gam; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir.
+- People still missing: Arthur, Prince of Wales (son of Henry VII); William Jones (Chartist); Gareth Jones of Barry; Custennin Fendigaid; Paul Robeson and the Welsh miners; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir.
 - Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
 - Old texts (393), the ~20 permitted poems (editions credited), a check of every poem, the archive.org book hunt, the 3D render.
 - Civil War trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech), with the next set of six trails.
 
 Finding things and look of the site:
-- Twelve ages above the timeline, tap to jump (check if fully done).
 - Long pages: "In this chapter" contents and a short summary at the top.
 - Calmer reading surface (dark header, warm ivory page), dark mode optional.
-- Cadw's YouTube videos on the Videos page (English and Welsh).
-- Move the home page daily block (On this day, Did you know?, New on the site, Daily challenge) down to just above Play.
 - Bigger phone buttons, and a font preview (pictures only, for Ifan to choose).
 - Llys Rhosyr 3D fixes; bug fixes left from the third review.
 - Fix the broken outside links (124 at the 21 Nov count; the weekly PC check fixes them in batches).

@@ -20,17 +20,17 @@ CITES["g03-wo-tate"] = dict(short=("WalesOnline, 2017", "WalesOnline, 2017"), t=
           "Glaniodd y llu Ffrengig o 1,400 o ddynion dan William Tate liw nos yng Ngharregwastad, dair milltir i’r gorllewin o Abergwaun, ar 22 Chwefror 1797; rhuthrodd pobl leol i Abergwaun ag arfau byrfyfyr; cymerodd yr Arglwydd Cawdor arweiniad y fyddin gynorthwyol a chyrraedd Abergwaun gyda 600 o ddynion, gan wneud ei bencadlys yn y Royal Oak; ar 24 Chwefror ymffurfiodd y Prydeinwyr ar Draeth Wdig, a phobl y dref yn gwylio, ac ildiodd Tate yn ddiamod; daliodd Jemima Nicholas, gwraig crydd 47 oed, 12 o filwyr Ffrengig â phicfforch."),
     url="https://www.walesonline.co.uk/news/wales-news/how-cobblers-wife-armed-pitchfork-13825077", lang="en")
 CITES["g03-bbc-wreck"] = dict(short=("BBC News, 2004", "BBC News, 2004"), t="Divers find French invasion wreck",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), 10 November 2004", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg), 10 Tachwedd 2004"),
+    by=("BBC News, South West Wales, 10 November 2004", "BBC News, De-orllewin Cymru, 10 Tachwedd 2004"),
     note=("The French invasion of Fishguard in 1797 was ‘the last foreign invasion of mainland Britain’; divers have found the wreck of a ship thought to belong to it.",
           "Goresgyniad Ffrengig Abergwaun yn 1797 oedd ‘y goresgyniad tramor olaf ar dir mawr Prydain’; mae deifwyr wedi dod o hyd i longddrylliad y credir ei fod yn perthyn iddo."),
     url="https://news.bbc.co.uk/1/hi/wales/south_west/3999895.stm", lang="en")
 CITES["g03-bbc-jemima-2006"] = dict(short=("BBC News, 2006", "BBC News, 2006"), t="Invasion heroine’s records find",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), 4 April 2006", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg), 4 Ebrill 2006"),
+    by=("BBC News, South West Wales, 4 April 2006", "BBC News, De-orllewin Cymru, 4 Ebrill 2006"),
     note=("Jemima Nicholas is said to have rounded up a dozen French soldiers armed only with a pitchfork; the French surrender is said to have been negotiated in the Royal Oak in Fishguard; in 1997 the Last Invasion Tapestry, 100 feet long and sewn by 78 volunteers, was made for the 200th anniversary.",
           "Dywedir i Jemima Nicholas ddal dwsin o filwyr Ffrengig heb ddim ond picfforch; dywedir i ildio’r Ffrancod gael ei drafod yn y Royal Oak yn Abergwaun; yn 1997 gwnaed Tapestri’r Goresgyniad Olaf, 100 troedfedd o hyd ac wedi’i wnïo gan 78 o wirfoddolwyr, ar gyfer y daucanmlwyddiant."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_west/4874226.stm", lang="en")
 CITES["g03-bbc-jemima-2013"] = dict(short=("BBC News, 2013", "BBC News, 2013"), t="Jemima Nicholas: Jacqui Scarr plays Fishguard heroine",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), 2013", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg), 2013"),
+    by=("BBC News, South West Wales, 2013", "BBC News, De-orllewin Cymru, 2013"),
     note=("Jemima Nicholas is said to have told the local women to dress in traditional Welsh costume, their red shawls and black hats said to look like the red coats of the British Army, and to have held a dozen French soldiers with a pitchfork; the surrender is said to have been negotiated at the Royal Oak.",
           "Dywedir i Jemima Nicholas ddweud wrth wragedd yr ardal am wisgo’r wisg Gymreig, a’u siolau coch a’u hetiau duon i fod yn debyg i gotiau cochion y fyddin, ac iddi ddal dwsin o filwyr Ffrengig â phicfforch; dywedir i’r ildio gael ei drafod yn y Royal Oak."),
     url="https://www.bbc.co.uk/news/uk-wales-south-west-wales-22651112", lang="en")
@@ -161,7 +161,7 @@ CITES["g03-coflein-foeldrygarn"] = dict(short=("Coflein: Foel Drygarn", "Coflein
 
 # ---- Saundersfoot
 CITES["g03-bbc-swim-2016"] = dict(short=("BBC News, 2016", "BBC News, 2016"), t="1,500 take part in New Year’s Day Saundersfoot swim",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), 1 January 2016", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg), 1 Ionawr 2016"),
+    by=("BBC News, South West Wales, 1 January 2016", "BBC News, De-orllewin Cymru, 1 Ionawr 2016"),
     note=("More than 1,500 swimmers in fancy dress welcomed in the New Year at the annual swim at Saundersfoot, cheered on by thousands; the event, then in its 32nd year, had raised more than £500,000 for charity.",
           "Croesawodd mwy na 1,500 o nofwyr mewn gwisg ffansi y Flwyddyn Newydd yn y nofio blynyddol yn Saundersfoot, a miloedd yn eu cymeradwyo; roedd y digwyddiad, yn ei 32ain blwyddyn, wedi codi mwy na £500,000 at elusen."),
     url="https://www.bbc.co.uk/news/uk-wales-south-west-wales-35209752", lang="en")
@@ -257,8 +257,8 @@ CITES["g03-tel-caeo"] = dict(short=("The Telegraph, 2001", "The Telegraph, 2001"
     note=("A statue of Llywelyn ap Gruffydd Fychan by the brothers Toby and Gideon Petersen, a helmeted figure in stainless steel on a 17-ton boulder, was unveiled on the castle mound at Llandovery in October 2001; Llywelyn, a Glyndŵr supporter whom Adam of Usk called ‘a man of gentle birth and bountiful’, was put to death at Llandovery on 9 October 1401 with Henry IV watching.",
           "Dadorchuddiwyd cerflun o Lywelyn ap Gruffydd Fychan gan y brodyr Toby a Gideon Petersen, ffigur mewn helm o ddur gwrthstaen ar faen 17 tunnell, ar domen y castell yn Llanymddyfri ym mis Hydref 2001; rhoddwyd Llywelyn, un o gefnogwyr Glyndŵr a alwyd gan Adda o Frynbuga yn ‘ŵr bonheddig a hael’, i farwolaeth yn Llanymddyfri ar 9 Hydref 1401 a Harri IV yn gwylio."),
     url="https://www.telegraph.co.uk/travel/destinations/europe/uk/wales/720132/Wales-Welsh-Braveheart-walks-tall-again.html", lang="en")
-CITES["g03-bbc-caeo-memorial"] = dict(short=("BBC South West Wales (Dyfed and Morgannwg)", "BBC De-orllewin Cymru (Dyfed a Morgannwg)"), t="Llywelyn’s Memorial",
-    by=("Rhobert Gruffydd, BBC South West Wales (Dyfed and Morgannwg), Llandovery pages (archived copy, June 2005)", "Rhobert Gruffydd, BBC De-orllewin Cymru (Dyfed a Morgannwg), tudalennau Llanymddyfri (copi wedi’i archifo, Mehefin 2005)"),
+CITES["g03-bbc-caeo-memorial"] = dict(short=("BBC South West Wales", "BBC De-orllewin Cymru"), t="Llywelyn’s Memorial",
+    by=("Rhobert Gruffydd, BBC South West Wales, Llandovery pages (archived copy, June 2005)", "Rhobert Gruffydd, BBC De-orllewin Cymru, tudalennau Llanymddyfri (copi wedi’i archifo, Mehefin 2005)"),
     note=("The project to give Llywelyn ap Gruffydd Fychan, ‘one of Llandovery’s greatest heroes’, a fitting monument began in 1998, 600 years after he died for his cause; the Arts Council of Wales funded the statue, and over two thousand people came to the unveiling on 6 October 2001.",
           "Dechreuodd y prosiect i roi cofeb deilwng i Lywelyn ap Gruffydd Fychan, ‘un o arwyr mwyaf Llanymddyfri’, yn 1998, 600 mlynedd wedi iddo farw dros ei achos; Cyngor Celfyddydau Cymru a ariannodd y cerflun, a daeth dros ddwy fil o bobl i’r dadorchuddio ar 6 Hydref 2001."),
     url="https://web.archive.org/web/20050626233202/http://www.bbc.co.uk/wales/southwest/sites/llandovery/pages/memorial.shtml", lang="en")
@@ -275,7 +275,7 @@ CITES["g03-bbc-gravell"] = dict(short=("BBC Sport, 2007", "BBC Sport, 2007"), t=
           "Gwnaeth Ray Gravell, a aned yng Nghydweli ar 12 Medi 1951, ei enw gyda’i annwyl Lanelli, lle daeth yn llywydd yn ddiweddarach, ac roedd yn nhîm Llanelli a gurodd Seland Newydd mor enwog ar 31 Hydref 1972 yn ystod taith y Crysau Duon; enillodd 23 o gapiau dros Gymru o 1975, gan gynnwys dwy Gamp Lawn, a chwaraeodd ym mhob un o bedair gêm brawf taith y Llewod yn 1980."),
     url="https://news.bbc.co.uk/sport2/hi/rugby_union/welsh/7072320.stm", lang="en")
 CITES["g03-bbc-gravell-funeral"] = dict(short=("BBC News, 2007", "BBC News, 2007"), t="Thousands bid farewell to ‘Grav’",
-    by=("BBC News, South West Wales (Dyfed and Morgannwg), November 2007", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg), Tachwedd 2007"),
+    by=("BBC News, South West Wales, November 2007", "BBC News, De-orllewin Cymru, Tachwedd 2007"),
     note=("Thousands of mourners paid their final tributes to Ray Gravell at his funeral at Stradey Park, Llanelli; the scoreboard at the town end showed, in Welsh, ‘Llanelli 9 – New Zealand 3’, recalling the great victory of 31 October 1972 in which he played, and players of that 1972 team formed a guard of honour.",
           "Talodd miloedd o alarwyr eu teyrnged olaf i Ray Gravell yn ei angladd ar Barc y Strade, Llanelli; dangosodd y sgorfwrdd ym mhen y dref, yn Gymraeg, ‘Llanelli 9 – Seland Newydd 3’, i gofio’r fuddugoliaeth fawr ar 31 Hydref 1972 y chwaraeodd ef ynddi, a ffurfiodd chwaraewyr tîm 1972 osgordd anrhydedd."),
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/south_west/7094983.stm", lang="en")
