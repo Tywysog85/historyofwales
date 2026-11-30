@@ -207,43 +207,5 @@ GROW["llanbadarn"] = dict(en=[
     "Ei blwyf, o 240 milltir sgwâr, oedd y mwyaf yng Nghymru, ac roedd yn cynnwys Aberystwyth hyd y bedwaredd ganrif ar bymtheg. O ganol y drydedd ganrif ar ddeg roedd yr eglwys dan reolaeth y brenin, ac yn ddiweddarach perthynai i abaty Vale Royal, a’i abad William Stafford a ailgododd y gangell dan do o goed a gwympwyd yn 1491. Ysgrifennodd Dafydd ap Gwilym ei gerdd i ferched Llanbadarn yma, a bu William Morgan, a gyfieithodd y Beibl i’r Gymraeg, yn ficer yma.[[cite:g11-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ])
 
-GROW["bangor"] = dict(en=[
-    "## Deiniol’s family",
-    "Deiniol’s Latin Life, copied in 1602 by Sir Thomas Williams of Trefriw, makes him a son of Abbot Dunawd, son of Pabo Post Prydyn, a family given land in Wales by Cyngen, king of Powys. He is said to have studied under Cadog, and Sir David Trevor counted him one of the seven blessed cousins. By the Book of Llandaf Dyfrig consecrated him, and his feast is on 11 September.[[cite:g63-lbs-deiniol,ps-deiniol]]",
-    "## Deiniol’s churches",
-    "Churches bear his name at Worthenbury, Hawarden, Llangarron, Llanfor, Llanuwchllyn, Marchwiel and Itton, and at Llanddeiniol by Cardigan Bay. In Brittany he is honoured as Saint Denoual. At Hawarden, William Gladstone set up St Deiniol’s Library in 1889, today the only residential library in the United Kingdom.[[cite:g63-lbs-deiniol,g28-bg-deiniol,g24-gl-history]]",
-    "## Hidden in the hollow",
-    "The cathedral is the oldest cathedral foundation in Britain, founded about 525 on the site of a clas and dedicated to Deiniol about 546. The building itself goes back to the early twelfth century, when the Norman church ended in an apse at its east end.[[cite:lp-bangor-coflein,g23-cadw-bangorcath]]",
-    "## The tower finished at last",
-    "Bishop Skevington, who built the nave and the western tower in 1532, asked for his heart to be buried near the image of Deiniol. George Gilbert Scott restored the eastern part between 1868 and 1880, and the present central tower was finished by A. D. R. Caroe in 1966 and 1967.[[cite:lp-bangor-coflein,g23-cadw-bangorcath]]",
-], cy=[
-    "## Teulu Deiniol",
-    "Mae Buchedd Ladin Deiniol, a gopïwyd yn 1602 gan Syr Thomas Williams o Drefriw, yn ei wneud yn fab i’r Abad Dunawd, fab Pabo Post Prydyn, teulu a gafodd dir yng Nghymru gan Gyngen, brenin Powys. Dywedir iddo astudio dan Gadog, ac fe’i cyfrifwyd gan Syr David Trevor yn un o’r saith cefnder gwynfydedig. Yn ôl Llyfr Llandaf Dyfrig a’i cysegrodd, ac mae ei ŵyl ar 11 Medi.[[cite:g63-lbs-deiniol,ps-deiniol]]",
-    "## Eglwysi Deiniol",
-    "Mae eglwysi’n dwyn ei enw yn Llannerch Banna, Penarlâg, Llangarron, Llanfor, Llanuwchllyn, Marchwiail ac Itton, ac yn Llanddeiniol ger Bae Ceredigion. Yn Llydaw fe’i anrhydeddir fel Sant Denoual. Ym Mhenarlâg, sefydlodd William Gladstone Lyfrgell Sant Deiniol yn 1889, yr unig lyfrgell breswyl yn y Deyrnas Unedig heddiw.[[cite:g63-lbs-deiniol,g28-bg-deiniol,g24-gl-history]]",
-    "## Yn cuddio yn y pant",
-    "Yr eglwys gadeiriol yw’r sefydliad eglwys gadeiriol hynaf ym Mhrydain, a sefydlwyd tua 525 ar safle clas ac a gysegrwyd i Ddeiniol tua 546. Mae’r adeilad ei hun yn mynd yn ôl i ddechrau’r ddeuddegfed ganrif, pan oedd yr eglwys Normanaidd yn gorffen mewn apse yn ei phen dwyreiniol.[[cite:lp-bangor-coflein,g23-cadw-bangorcath]]",
-    "## Y tŵr wedi’i orffen o’r diwedd",
-    "Gofynnodd yr Esgob Skevington, a gododd gorff yr eglwys a’r tŵr gorllewinol yn 1532, am gladdu ei galon ger delw Deiniol. Adferodd George Gilbert Scott y rhan ddwyreiniol rhwng 1868 a 1880, a gorffennwyd y tŵr canolog presennol gan A. D. R. Caroe yn 1966 a 1967.[[cite:lp-bangor-coflein,g23-cadw-bangorcath]]",
-])
 
 
-GROW["llanelwy"] = dict(en=[
-    "## Cyndeyrn of Glasgow",
-    "Cyndeyrn, Kentigern, is the founder of Glasgow, where he lived in a cell where the Molendinar Burn meets the Clyde. Driven from the north, he came south by Carlisle, stayed with Dewi and founded Llanelwy. When Rhydderch Hael called him home to the north, he left Asaph in his place. Glasgow Cathedral stands over his grave, the story of the queen’s ring found in a salmon is on the city’s arms, and his feast is on 13 January.[[cite:ps-cyndeyrn,g29-lbs-cyndeyrn,g63-ce-kentigern,g64-lbs-kentigern-ring]]",
-    "## Asaph and the coals",
-    "Asaph was a son of Sawyl Penuchel. As a boy, it is told, he carried burning coals in his apron without harm. He was made bishop in 573, after the battle of Arfderydd, Llanasa keeps his name, and he died in 596, by tradition on 1 May.[[cite:g63-lbs-asaph,g63-ce-asaph,g24-stasaph-history]]",
-    "## Bishop William Morgan",
-    "After his Bible, William Morgan gave the Welsh their Book of Common Prayer of 1599, with the help of John Davies.[[cite:g27-gtj-rudimenta]] He became bishop here in 1601 and died on 10 September 1604, and in 2019 the UK Government’s new building in Cardiff was named Tŷ William Morgan in his honour.[[cite:g74-dwb-wmorgan,g27-govuk-tywm2019]]",
-    "## The building through time",
-    "The choir was probably built about 1239, the central tower was added in 1391 and 1392, and the restoration was completed under Bishop Redman in 1482. The fine canopied stalls, the only ones of their kind left in Wales, may be the work of William Frankelin, and George Gilbert Scott restored the cathedral between 1867 and 1875.[[cite:lp-llanelwy-coflein,g24-cadw-stasaph-cathedral]]",
-], cy=[
-    "## Cyndeyrn o Glasgow",
-    "Cyndeyrn yw sylfaenydd Glasgow, lle bu’n byw mewn cell lle mae nant Molendinar yn cyfarfod â’r Clud. Wedi’i yrru o’r gogledd, daeth i’r de heibio Caerliwelydd, arhosodd gyda Dewi a sefydlodd Lanelwy. Pan alwodd Rhydderch Hael ef adref i’r gogledd, gadawodd Asaff yn ei le. Saif Eglwys Gadeiriol Glasgow dros ei fedd, mae hanes modrwy’r frenhines a gafwyd mewn eog ar arfbais y ddinas, ac mae ei ŵyl ar 13 Ionawr.[[cite:ps-cyndeyrn,g29-lbs-cyndeyrn,g63-ce-kentigern,g64-lbs-kentigern-ring]]",
-    "## Asaff a’r marwor",
-    "Roedd Asaff yn fab i Sawyl Penuchel. Yn fachgen, meddir, cariodd farwor llosg yn ei ffedog heb niwed. Fe’i gwnaed yn esgob yn 573, wedi brwydr Arfderydd, mae Llanasa’n cadw ei enw, a bu farw yn 596, yn ôl traddodiad ar 1 Mai.[[cite:g63-lbs-asaph,g63-ce-asaph,g24-stasaph-history]]",
-    "## Yr Esgob William Morgan",
-    "Wedi ei Feibl, rhoddodd William Morgan Lyfr Gweddi Gyffredin 1599 i’r Cymry, gyda help John Davies.[[cite:g27-gtj-rudimenta]] Daeth yn esgob yma yn 1601 a bu farw ar 10 Medi 1604, ac yn 2019 enwyd adeilad newydd Llywodraeth y DU yng Nghaerdydd yn Dŷ William Morgan er anrhydedd iddo.[[cite:g74-dwb-wmorgan,g27-govuk-tywm2019]]",
-    "## Yr adeilad dros y canrifoedd",
-    "Codwyd y gangell tua 1239 mae’n debyg, ychwanegwyd y tŵr canolog yn 1391 a 1392, a chwblhawyd yr adfer dan yr Esgob Redman yn 1482. Efallai mai gwaith William Frankelin yw’r seddau cysgodlenni gwych, yr unig rai o’u bath sydd ar ôl yng Nghymru, ac adferodd George Gilbert Scott yr eglwys gadeiriol rhwng 1867 a 1875.[[cite:lp-llanelwy-coflein,g24-cadw-stasaph-cathedral]]",
-])
