@@ -201,6 +201,9 @@ A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
+### One main page per search (30 Nov 2026)
+When several pages compete for one search (four Tonypandy pages for "Tonypandy riots"), keep the event page's title for that search and give the others a different angle in a new `T<n>/D<n>` batch at the end of `src/seo_gsc.py` (the battle page became "Churchill, the Troops and the Rhondda Valley"). Then ask Ifan to Request indexing on the main page only.
+
 ### Check a new src file name is free in main first (30 Nov 2026)
 Before writing a new `src/place_long_<era>_<x>.py`, run `git ls-tree --name-only origin/main src/ | grep place_long_<era>` after a fetch: another thread may have taken the suffix since your branch began (I nearly overwrote the museums' `place_long_modern_d.py`). Dams now use `_g` and `_h`; `place_long.py` only loads `""`, `_b` … `_h`, so add a suffix there when those run out.
 

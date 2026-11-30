@@ -1156,3 +1156,13 @@ D14 = {
     "battle-maes-osfeilion.html": "How the sons of Rhodri drove Ingimund’s Norse fleet out of Anglesey, and why no Viking kingdom ever took root in Wales.",
 }
 T.update(T14); D.update(D14)
+
+# 30 Nov 2026: Tonypandy. The event page is the main page for "Tonypandy riots"; the battle page takes a different angle
+# so the two stop competing for the same search.
+T15 = {
+    "battle-tonypandy.html": "Tonypandy 1910: Churchill, the Troops and the Rhondda Valley",
+}
+D15 = {
+    "battle-tonypandy.html": "Why soldiers and Metropolitan police were sent into the Rhondda in November 1910, where they stood, and what Churchill decided.",
+}
+T.update(T15); D.update(D15)
