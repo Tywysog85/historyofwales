@@ -35,6 +35,7 @@ FILES.append(importlib.import_module("person_long_boxers_c"))  # Colin Jones, St
 FILES.append(importlib.import_module("person_long_boxers_d"))  # Enzo Maccarinelli, Nathan Cleverly
 FILES.append(importlib.import_module("person_long_boxers_e"))  # Gavin Rees, Lee Selby, Joe Cordina, Jay Harris, Liam Williams
 FILES.append(importlib.import_module("person_long_five"))  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins
+FILES.append(importlib.import_module("person_long_eight"))  # the eight new people of the week of 30 Nov 2026 (src/eightpeople.py)
 for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones, Rachel Jenkins, Edwyn Cynrig Roberts, Love Jones-Parry
     try:
         FILES.append(importlib.import_module(f"person_long_overseas_{_s}"))
@@ -131,8 +132,11 @@ def grow(short):
             LONG[k] = dict(en=list(base[0]) + list(v["en"]), cy=list(base[1]) + list(v["cy"]), figs=v.get("figs") or {})
     for k, v in _five.adds("person").items():  # five-minute top-ups for the people written up just above
         if k not in _FIVE_DONE:
-            if k not in LONG:
-                raise SystemExit(f"src/five_*.py: person '{k}' has no write-up to add to")
+            if k not in LONG:  # a person with only a short text in src/long.py or data.py (30 Nov 2026): that text, then the top-up
+                base = short(k)
+                if not base:
+                    raise SystemExit(f"src/five_*.py: person '{k}' has no write-up to add to")
+                LONG[k] = dict(en=list(base[0]), cy=list(base[1]), figs={})
             LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
             _FIVE_DONE.add(k)
 

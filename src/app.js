@@ -334,7 +334,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (window.HCD3 && HCD3.ready) {
       /* the fire is painted on a small canvas of its own and handed over, so that it shows in front of the mountain */
       if (pow) { if (!FIRE) { FIRE = document.createElement("canvas"); FIRE.width = 320; FIRE.height = 128; } var keep = cx; cx = FIRE.getContext("2d"); cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, 320, 128); cx.setTransform(2, 0, 0, 2, 10, 64); flames(t, pow); cx = keep; }
-      HCD3.frame({ W: W, H: H, x: DPOS.x, y: DPOS.y, size: size * (narrow ? 0.85 : 1.05), alpha: alpha, t: t, fire: pow, day: SKY.sun, flame: pow ? FIRE : null, fs: sc * 1.7 });
+      HCD3.frame({ W: W, H: H, x: DPOS.x, y: DPOS.y, size: size * (narrow ? 0.85 : 1.05), alpha: alpha, t: t, fire: fireGlow(t, pow), day: SKY.sun, flame: pow ? FIRE : null, fs: sc * 1.7 });
       return;
     }
     if (window.HCD3_WANT) return; /* still loading: no stand-in, so the dragon never changes shape in front of the visitor */
@@ -345,17 +345,66 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     else if (SKYD) { cx.translate(222, 0); cx.scale(-1, 1); cx.drawImage(SKYD, 0, 0, 222, 143.4); }
     cx.restore();
   }
-  /* fire: three flickering tongues from the mouth, brightest at the root */
-  var FIRE = null;
-  function flames(t, pow) {
-    var L = 135 * pow; cx.save(); cx.globalCompositeOperation = "lighter";
-    [[1, 22, "rgba(226,69,61,.8)"], [0.78, 14, "rgba(255,150,60,.9)"], [0.5, 7.5, "rgba(255,236,170,.95)"]].forEach(function (f, n) {
-      var l = L * f[0] * (0.9 + 0.1 * Math.sin(t / 45 + n * 2)), w = f[1] * pow * (0.85 + 0.15 * Math.sin(t / 60 + n)), wob = 4 * Math.sin(t / 70 + n * 1.7);
-      var g = cx.createLinearGradient(0, 0, l, 0); g.addColorStop(0, f[2]); g.addColorStop(1, f[2].replace(/[\d.]+\)$/, "0)"));
-      cx.fillStyle = g; cx.beginPath(); cx.moveTo(0, 0); cx.bezierCurveTo(l * 0.3, -w + wob * 0.3, l * 0.7, -w * 0.9 + wob, l, wob); cx.bezierCurveTo(l * 0.7, w * 0.9 + wob, l * 0.3, w + wob * 0.3, 0, 0); cx.fill();
+  /* fire: a roaring jet from the mouth, built from many glowing puffs that billow and swirl as they fly out.
+     Each puff is born white-hot at the mouth and cools through yellow and orange to deep red and dark smoke at the far end;
+     sparks and embers fly ahead and drift up. The puff and spark pictures are drawn once, so each frame is only
+     a few dozen small pictures stamped on the fire canvas (cheap on phones, and only while the dragon breathes). */
+  var FIRE = null, PUFF = null, NP = 64, NE = 22;
+  var FCOL = [[255, 250, 225], [255, 226, 130], [255, 170, 60], [245, 105, 35], [205, 50, 28], [120, 30, 22]];
+  function puffs() {
+    PUFF = FCOL.map(function (c) {
+      var s = document.createElement("canvas"); s.width = s.height = 64; var g = s.getContext("2d"), r = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      r.addColorStop(0, "rgba(" + c + ",1)"); r.addColorStop(0.35, "rgba(" + c + ",.55)"); r.addColorStop(0.7, "rgba(" + c + ",.14)"); r.addColorStop(1, "rgba(" + c + ",0)");
+      g.fillStyle = r; g.fillRect(0, 0, 64, 64); return s;
     });
+  }
+  /* smooth wobble: a few sines at unrelated speeds, so the flame never repeats the same shape */
+  function wob(a, b) { return Math.sin(a * 1.7 + b) * 0.5 + Math.sin(a * 2.9 + b * 1.3) * 0.3 + Math.sin(a * 5.3 + b * 0.7) * 0.2; }
+  function flames(t, pow) {
+    if (!PUFF) puffs();
+    var L = 140 * (0.35 + 0.65 * pow), s = t / 1000, i, k, a, x, y, r, w, c, col, f;
+    cx.save(); cx.globalCompositeOperation = "lighter";
+    /* the puffs: oldest (farthest, coolest) first, so the hot young flame lies on top */
+    for (i = 0; i < NP; i++) {
+      k = (s * 2.1 + i * 0.6180339) % 1; a = 1 - Math.pow(1 - k, 1.25); /* how far out it has flown, quick at first then slowing */
+      x = a * L;
+      w = 3 + a * 22; /* the jet spreads as it goes */
+      y = wob(s * 3 - a * 4, i) * w * 0.55 - a * a * 7; /* curls about, and the hot gas lifts a little at the end */
+      r = (6.5 + a * 16) * (0.8 + 0.25 * wob(s * 6, i * 3)) * (0.6 + 0.4 * pow);
+      if (Math.abs(y) + r > 31) y = (y < 0 ? -1 : 1) * Math.max(0, 31 - r); /* stay on the fire canvas */
+      c = Math.min(FCOL.length - 1.001, a * (FCOL.length - 0.4)); col = Math.floor(c);
+      f = (k < 0.08 ? k / 0.08 : 1) * (1 - Math.pow(k, 3)) * pow; /* fades in at the mouth, out at the end */
+      cx.globalAlpha = f * (col > 3 ? 0.55 : col ? 0.7 : 0.45);
+      cx.drawImage(PUFF[col], x - r, y - r, r * 2, r * 2);
+    }
+    /* the hot heart of the jet: one tongue with a ragged, flickering edge, white at the mouth and orange where it frays */
+    var n = 14, lc = L * (0.48 + 0.06 * wob(s * 9, 2)), q, e, m, g;
+    for (q = 0; q < 2; q++) { /* a wide soft orange pass, then a narrow bright one: the edge looks soft without a blur */
+      e = q ? 0.45 : 1; g = cx.createLinearGradient(0, 0, lc, 0);
+      g.addColorStop(0, q ? "rgba(255,250,225,.9)" : "rgba(255,180,70,.35)"); g.addColorStop(0.4, q ? "rgba(255,215,110,.6)" : "rgba(255,140,45,.3)"); g.addColorStop(1, "rgba(240,90,30,0)");
+      cx.globalAlpha = pow; cx.fillStyle = g; cx.beginPath(); cx.moveTo(0, 0);
+      for (i = 1; i <= n; i++) { a = i / n; m = wob(s * 5 - a * 3, 9) * 3 * a; cx.lineTo(a * lc, m - e * (2 + 7 * Math.sin(Math.PI * Math.pow(a, 0.6))) * (1 + 0.35 * wob(s * 14 - a * 6, i))); }
+      for (i = n; i >= 1; i--) { a = i / n; m = wob(s * 5 - a * 3, 9) * 3 * a; cx.lineTo(a * lc, m + e * (2 + 7 * Math.sin(Math.PI * Math.pow(a, 0.6))) * (1 + 0.35 * wob(s * 13 - a * 6, i + 20))); }
+      cx.closePath(); cx.fill();
+    }
+    /* the white-hot core at the mouth, flickering */
+    for (i = 0; i < 3; i++) {
+      x = (i * 9 + 4) * (0.8 + 0.2 * pow); r = (9 - i * 2) * (0.85 + 0.3 * wob(s * 11, i)) * pow; y = wob(s * 7, i * 5) * 1.5;
+      cx.globalAlpha = 0.6 * pow; cx.drawImage(PUFF[i ? 2 : 1], x - r, y - r, r * 2, r * 2);
+    }
+    /* sparks and embers: tiny bright points flung out ahead that drift upward and wink out */
+    for (i = 0; i < NE; i++) {
+      k = (s * 0.9 + i * 0.381966) % 1; x = (0.15 + k * 1.0) * L * (0.8 + 0.3 * ((i * 7) % 5) / 5);
+      y = wob(s * 2 + i, i * 2.3) * 12 - k * k * 24 * (0.5 + (i % 3) * 0.3);
+      if (y < -30 || x > 152) continue;
+      r = (i % 4 ? 1.5 : 2.4) * (1 - k * 0.5);
+      cx.globalAlpha = pow * (1 - k) * (0.55 + 0.45 * Math.sin(t / 37 + i * 2.1));
+      cx.drawImage(PUFF[k < 0.4 ? 0 : 1], x - r * 2, y - r * 2, r * 4, r * 4); cx.drawImage(PUFF[0], x - r * 0.7, y - r * 0.7, r * 1.4, r * 1.4);
+    }
     cx.restore();
   }
+  /* the firelight on the dragon flickers with the flame */
+  function fireGlow(t, pow) { return pow ? pow * (0.8 + 0.35 * wob(t / 90, 1)) : 0; }
   function loop(t) { t0 = t; if (window.scrollY < H) draw(t); requestAnimationFrame(loop); }
   window.addEventListener("resize", size);
   if (HERO && !reduce) {

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Explore an interactive reconstruction of the court of Llywelyn ap Gruffudd at Abergwyngregyn on 11 November 1282.">
+<meta name="robots" content="noindex">
+<title>Llys Garth Celyn, 11 November 1282</title>
+<style>
+:root{color-scheme:dark;--paper:#f1eadb;--muted:#cdc4b5;--bronze:#e5ba79;--panel:#1a211c;--edge:#d9ccb44b;--sans:system-ui,sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#27342f;color:var(--paper);font-family:var(--sans)}button,a{font:inherit}button{cursor:pointer;color:inherit;background:none;border:1px solid transparent}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}button:hover{background:#e7d5b322}button[aria-pressed=true]{background:#e4c18a;color:#221e17;border-color:#e4c18a}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#scene:focus-visible{outline-offset:-4px}
+header{pointer-events:none;position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:29px clamp(18px,3.1vw,48px) 65px;background:linear-gradient(180deg,#101b1be8,#111d1b59 67%,transparent)}
+.identity{margin:0;text-shadow:0 2px 14px #091210c0}
+.identity p{margin:0 0 5px;color:#f0cf98;font-size:.875rem;letter-spacing:.09em}
+h1{font:normal clamp(2rem,4.3vw,4.35rem)/.98 var(--serif);margin:0;letter-spacing:-.038em}
+.header-actions{pointer-events:auto;display:flex;gap:8px;align-items:center}
+.chip,.tool,.tour button,.close{border:1px solid var(--edge);background:#18211de8;border-radius:5px;min-height:42px;padding:.5rem .75rem}
+.chip{font-size:.875rem;white-space:nowrap}
+#map-toggle{min-width:55px}
+#map-panel{position:absolute;top:88px;right:clamp(18px,3.1vw,48px);background:#17211eee;border:1px solid var(--edge);border-radius:6px;width:min(282px,calc(100vw - 36px));padding:8px;box-shadow:0 12px 32px #1018136e}
+#plan{width:100%;height:auto;display:block;border-radius:3px}
+.footer-actions{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:flex-end}.controls{pointer-events:auto;display:flex;gap:6px;flex:none;margin-left:auto}
+.tool{width:43px;padding:0;font-size:1.2rem;line-height:1}
+#spin{font-size:.875rem;width:auto;padding:0 .85rem}.tour button[aria-pressed=true],.tool[aria-pressed=true]{background:#e4c18a;color:#221e17;border-color:#e4c18a}
+footer{position:absolute;inset:auto 0 0;pointer-events:none;padding:53px clamp(18px,3.1vw,48px) calc(21px + env(safe-area-inset-bottom));background:linear-gradient(0deg,#101918fa,#101918b9 68%,transparent)}
+.caption{display:grid;grid-template-columns:max-content minmax(0,66ch);align-items:center;gap:6px 17px;margin-bottom:11px;text-shadow:0 2px 10px #081310}
+.caption h2{font:normal clamp(1.25rem,2.3vw,1.85rem)/1.05 var(--serif);margin:0}
+.caption p{margin:0;color:#f3e8d5;font-size:.91rem;max-width:66ch}
+.tour{display:flex;flex-wrap:wrap;gap:6px;width:fit-content;pointer-events:auto}
+.tour button{white-space:nowrap;font-size:.875rem}
+.hint{margin:9px 0 0;color:#f4eddf;font-size:.875rem}.touch-hint{display:none}@media(pointer:coarse){.mouse-hint{display:none}.touch-hint{display:inline}}
+#loading {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, calc(-.65em - 19px));
+  box-sizing: border-box;
+  width: min(360px, 90%);
+  margin: 0;
+  padding: 18px 12px 16px;
+  text-align: center;
+  line-height: 1.3;
+  color: #f2ecde;
+  background: #18251f;
+  border: 1px solid #667067;
+  border-radius: 7px;
+}
+#loading progress {
+  display: block;
+  appearance: none;
+  width: 70%;
+  height: 4px;
+  margin: 11px auto 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 8px;
+  background: #38453f;
+  color: #e5c18a;
+}
+#loading progress::-webkit-progress-bar { background: #38453f; }
+#loading progress::-webkit-progress-value { background: #e5c18a; border-radius: 8px; }
+#loading progress::-moz-progress-bar { background: #e5c18a; border-radius: 8px; }
+
+dialog{border:1px solid var(--edge);border-radius:9px;background:#19241e;color:var(--paper);width:min(600px,calc(100% - 28px));max-height:calc(100dvh - 48px);padding:25px 28px;box-shadow:0 16px 70px #0b120c99}
+dialog::backdrop{background:#09120eb3}
+dialog h2{font:normal 2rem/1 var(--serif);margin:0 0 .9rem}
+dialog p,dialog ul{color:#e5dccd;line-height:1.55}
+dialog a{color:#edca90}dialog li{margin:.28rem 0}.close{float:right}
+[hidden]{display:none!important}
+@media(max-width:810px){.caption{grid-template-columns:minmax(0,1fr);justify-items:start;gap:4px;text-align:left}header{padding-top:20px;padding-bottom:37px}.caption p{font-size:.84rem;max-width:60ch}footer{padding-top:43px}}
+@media(max-width:560px){header{display:block}.identity p{font-size:.78rem}.header-actions{margin-top:10px;gap:5px}.chip{min-height:35px;padding:.33rem .54rem;font-size:.83rem}#map-panel{top:112px;right:18px;width:216px}.tool{width:39px;min-height:37px}.tour{gap:4px}.tour button{font-size:.78rem;min-height:35px;padding:.31rem .51rem}.caption{gap:3px;margin-bottom:9px}.caption p{display:block;max-width:100%;line-height:1.28}.hint{margin-top:6px}footer{padding:45px 14px calc(14px + env(safe-area-inset-bottom))}}
+@media(max-height:560px) and (orientation:landscape){header{padding:12px 16px 25px}h1{font-size:1.9rem}.identity p{font-size:.75rem}.caption p{font-size:.78rem;line-height:1.2}.hint{font-size:.77rem;margin-top:4px}footer{padding:24px 15px 10px}#map-panel{right:15px;top:61px;width:203px}}
+</style>
+<!-- Three.js license
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+</head>
+<body>
+<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
+<div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Aber</p>
+<button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
+<p style="margin:10px 0 14px;font-size:.85rem">About 79 MB to load: best on Wi-Fi.</p>
+<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/aber" style="color:#edca90">← Aber in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+</div></div>
+<canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Llys Garth Celyn. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
+<header>
+  <div class="identity"><p>Abergwyngregyn · 11 November 1282</p><h1>Llys Garth Celyn</h1></div>
+  <div class="header-actions">
+    <button class="chip" type="button" id="map-toggle" aria-expanded="false" aria-controls="map-panel">Map</button>
+    <button class="chip" type="button" id="notes-open">Reconstruction notes</button>
+    <button class="chip" type="button" id="fullscreen" aria-label="Enter fullscreen">Fullscreen</button>
+  </div>
+</header>
+<div id="map-panel" hidden>
+  <canvas id="plan" width="540" height="386" role="img" aria-label="Schematic map of Pen y Bryn and Pen y Mwd with the selected viewpoint marked in gold"></canvas>
+</div>
+<footer>
+  <div class="caption" aria-live="polite"><h2 id="view-title">The prince’s court above Aber</h2><p id="view-description">At Aber the household gathered around Llywelyn ap Gruffudd. From the Pen y Bryn terrace, the court looks across the river towards the hall beside Pen y Mwd.</p></div>
+  <div class="footer-actions">
+    <nav class="tour" id="tour" aria-label="Landmark views"></nav>
+    <div class="controls" role="group" aria-label="Camera controls">
+      <button class="tool" type="button" id="spin" aria-pressed="false" aria-label="Automatic orbit">Orbit</button>
+      <button class="tool" type="button" id="minus" aria-label="Zoom out">−</button>
+      <button class="tool" type="button" id="plus" aria-label="Zoom in">+</button>
+    </div>
+  </div>
+  <p class="hint" id="hint"><span class="mouse-hint">Hold the left mouse button and drag to rotate around the court. Hold the right mouse button and drag to move the view sideways or up and down. Scroll up to zoom in or down to zoom out.</span><span class="touch-hint">Drag with one finger to rotate around the court. Drag with two fingers to move the view. Pinch to zoom.</span></p>
+</footer>
+<div id="loading" role="status">Loading the 3D reconstruction…<progress aria-label="Loading the 3D reconstruction" max="100" value="0"></progress></div>
+<dialog id="notes" aria-labelledby="notes-title">
+  <form method="dialog"><button class="close" aria-label="Close reconstruction notes">Close</button></form>
+  <h2 id="notes-title">Reconstruction notes</h2>
+  <h3>Where was the llys?</h3>
+  <p>The Pen y Bryn drone film shows the terrace and later house. Across the Afon Aber, the Pen y Mwd film circles the grassy mound. Both belong to the landscape of the princes. On the terrace, aerial photography records enclosure earthworks roughly 90–100 metres across. Their date is unknown. The surviving mansion belongs to a much later household.</p>
+  <p>Excavations beside Pen y Mwd found a high-status hall with thirteenth- and fourteenth-century finds. The Royal Commission records this as the llys at Aber. Limited investigations at Pen y Bryn have yet to establish a princely residence there. The opening view explores the hilltop interpretation. The Pen y Mwd stop shows the stronger excavated alternative.</p>
+  <h3>What happened on 11 November?</h3>
+  <p>On the feast of St Martin, Llywelyn replied to Archbishop John Peckham. He invoked his council’s judgement and the danger the proposed settlement posed to his people. In English translation the letter closes, “Dated at Garth Celyn, on the Feast of Saint Martin.” The parchment shows the closing passage of the Latin reply preserved in the register. The handwriting is reconstructed. The record gives us the occasion, while the clerk at work, the meeting in the hall and the people’s appearances are imagined.</p>
+  <h3>Building the household</h3>
+  <p>The Welsh court reconstructed at St Fagans from Llys Rhosyr helped inform the open hall, roof structure and furnishings. Aber’s customary food and horse dues explain the provision store, kitchen and groom. The whitewashed masonry hall and chamber, slate roofs, gatehouse, enclosing wall, bodyguard lodgings, barn, chapel glass and carved dais are a proposed high-status arrangement at Pen y Bryn. Welsh law texts describe barns and kilns at princely courts. The known local drying kiln is inland at Cae’r Mynydd. The courtyard kiln shows a stone-lined firing passage and a straw drying floor on timber supports. Its placement and details are illustrative. At Tŷ’n y Mwd the central hall and earlier southern range follow the excavators’ sequence. Their elevations and their joint appearance in 1282 are interpretive. The northern addition belongs to a later phase. The falls valley and coast are compressed for the tour.</p>
+  <ul>
+  <li><a href="https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_1562_compressed.pdf#page=40">Gwynedd Archaeological Trust · hall building sequence</a></li>
+  <li><a href="https://cadw.gov.wales/visit/best-history/castles-princes-wales">Cadw · Llys Rhosyr and its enclosure</a></li>
+  <li><a href="https://www.visitsnowdonia.info/rhaeadr-aber-falls-circular-walk">Gwynedd Council · the falls valley and coast</a></li>
+  <li><a href="https://coflein.gov.uk/en/sites/93697">Royal Commission · Pen y Bryn enclosure survey</a></li>
+  <li><a href="https://coflein.gov.uk/media/239/439/654727.pdf">Clwyd-Powys Archaeological Trust · Pen y Bryn watching brief</a></li>
+  <li><a href="https://coflein.gov.uk/en/sites/309171">Royal Commission · the excavated hall at Aber</a></li>
+  <li><a href="https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_086_compressed.pdf">Gwynedd Archaeological Trust · Ty’n y Mwd excavation and plans</a></li>
+  <li><a href="https://books.google.com/books?id=hSYBAAAAQAAJ">Peckham’s register · correspondence edited by C. T. Martin</a></li>
+  <li><a href="https://welshicons.org/wici/html/garth_celyn.php">English translation · Llywelyn’s reply, letter CCCLVII</a></li>
+  <li><a href="https://cadw.gov.wales/sites/default/files/2019-05/North%20Wales%20Snowdonia%20National%20Park_EN.pdf#page=5">Cadw · Aber’s bond households, seasonal food dues and coastal strips</a></li>
+  <li><a href="https://museum.wales/collections/historic-buildings/19/Llys-Llywelyn--Medieval-Court/">Amgueddfa Cymru · reconstruction of Llys Rhosyr</a></li>
+  </ul>
+  <p>The four-lion hanging follows the supplied quartered Gwynedd design. Its placement above this dais is interpretive.</p>
+  <p>The hands use the MakeHuman HM08 mesh and Mindfront’s Aksel skin (CC0), posed for the work at the desk and the conversation in the hall. Faces derive from <i>Infinite, 3D Head Scan</i> by Lee Perry-Smith, cropped and fitted to the figures, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+</dialog>
+<script type="application/octet-stream" id="model-data" data-parts="4"></script>
+<script type="application/octet-stream" id="sky-data" data-parts="1"></script>
+<script>
+/* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
+   the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
+   tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
+(function () {
+  var V = "6b265e95c9", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  async function go() {
+    if (gate) gate.remove();
+    try {
+      await Promise.all([].map.call(el, async function (s) {
+        var n = +s.dataset.parts, bits = [];
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
+        s.textContent = (await Promise.all(bits)).join("");
+      }));
+    } catch (err) {
+      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;
+    }
+    var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
+  }
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!gate || framed || location.hash === "#go") go();
+  else document.getElementById("hw-go").addEventListener("click", go);
+})();
+</script>
+<script id="hw-cy">(function () {
+  var cy = /[?#&]cy\b/.test(location.search + location.hash); try { cy = cy || /\/cy\//.test(document.referrer); } catch (e) {}
+  if (!cy) return;
+  var T = {"Explore in 3D": "Crwydro mewn 3D", "Orbit": "Troi", "Map": "Map", "Fullscreen": "Sgrin gyfan", "Close": "Cau",
+    "Reconstruction notes": "Nodiadau’r ailgread", "Terrain credits": "Cydnabod y tir", "History of Wales": "Hanes Cymru",
+    "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", "Garth Celyn in 1282": "Garth Celyn yn 1282", "Garth Celyn": "Garth Celyn",
+    "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
+  var X = {"text": {"Abergwyngregyn · 11 November 1282": "Abergwyngregyn · 11 Tachwedd 1282", "Llys Garth Celyn": "Llys Garth Celyn", "Llys Garth Celyn, 11 November 1282": "Llys Garth Celyn, 11 Tachwedd 1282", "Exit fullscreen": "Gadael y sgrin gyfan", "Pen y Bryn": "Pen y Bryn", "Ty’n y Mwd hall": "Neuadd Tŷ’n y Mwd", "West gate": "Y porth gorllewinol", "Hall yard": "Buarth y neuadd", "Great hall": "Y neuadd fawr", "Martinmas reply": "Ateb Gŵyl Martin", "Chamber": "Yr ystafell", "Kitchen": "Y gegin", "Horse yard": "Buarth y ceffylau", "Winter dues": "Dyledion y gaeaf", "Chapel": "Y capel", "Barn and kiln": "Ysgubor ac odyn", "Falls valley": "Dyffryn y rhaeadr", "Pen y Mwd": "Pen y Mwd", "Coastal outlook": "Golwg ar yr arfordir", "The prince’s court above Aber": "Llys y tywysog uwchben Aber", "At Aber the household gathered around Llywelyn ap Gruffudd. From the Pen y Bryn terrace, the court looks across the river towards the hall beside Pen y Mwd.": "Yn Aber ymgasglai’r llys o amgylch Llywelyn ap Gruffudd. O deras Pen y Bryn, mae’r llys yn edrych dros yr afon at y neuadd ger Pen y Mwd.", "The hall beside the mound": "Y neuadd ger y domen", "The stone footings define a hall 11.2 metres long and 8 metres wide inside. The smaller southern range stands across its end.": "Mae’r sylfeini cerrig yn nodi neuadd 11.2 metr o hyd ac 8 metr o led y tu mewn. Mae’r rhes ddeheuol lai yn sefyll ar draws ei phen.", "Up from the ford": "I fyny o’r rhyd", "Follow the track up from the ford. The stone enclosure turns into the gatehouse, where oak doors open onto the hall yard.": "Dilynwch y llwybr i fyny o’r rhyd. Mae’r mur cerrig yn troi at y porthdy, lle mae drysau derw yn agor i fuarth y neuadd.", "At the door of the hall": "Wrth ddrws y neuadd", "White limewash catches the light beneath the slate roofs. The porch opens towards the gate, with the smoke louvre high above the hall.": "Mae’r gwyngalch yn dal y golau o dan y toeau llechi. Mae’r porth yn agor tua’r porthdy, a’r twll mwg yn uchel uwchben y neuadd.", "At Llywelyn’s high table": "Wrth fwrdd uchel Llywelyn", "The carved oak frieze runs above the dais. Four lions in red and gold hang behind the high table, facing the benches and the open hearth.": "Mae’r ffris derw cerfiedig yn rhedeg uwchben y llwyfan. Mae pedwar llew coch ac aur yn hongian y tu ôl i’r bwrdd uchel, yn wynebu’r meinciau a’r aelwyd agored.", "The answer to Peckham": "Yr ateb i Peckham", "Llywelyn answered that the terms offered him endangered his people and his lands. Archbishop Peckham’s register preserves the reply.": "Atebodd Llywelyn fod y telerau a gynigiwyd iddo yn peryglu ei bobl a’i diroedd. Mae cofrestr yr Archesgob Peckham yn cadw’r ateb.", "Beyond the public hall": "Y tu hwnt i’r neuadd", "Beyond the public hall, a red wool coverlet lies over a linen bed. A chest stands within reach of the household’s private sleeping place.": "Y tu hwnt i’r neuadd, mae cwrlid gwlân coch dros wely lliain. Mae cist o fewn cyrraedd i fan cysgu preifat y teulu.", "At the kitchen hearth": "Wrth aelwyd y gegin", "A pot hangs from a tripod above embers. Jars, bread and casks furnish the service household. Customary dues at Aber supplied food when the travelling court stayed.": "Mae crochan yn hongian o drybedd uwchben y marwor. Mae jariau, bara a casgenni yn llenwi’r gegin. Dyledion arferol Aber oedd yn rhoi bwyd pan arhosai’r llys teithiol.", "Horses of the household": "Ceffylau’r llys", "At the hitching rail a groom stands beside two cobs. Households at Aber owed fodder for the prince’s horses.": "Wrth y rheilen mae gwastrawd yn sefyll gyda dau gob. Roedd aelwydydd Aber yn talu porthiant i geffylau’r tywysog.", "Feeding the travelling court": "Bwydo’r llys teithiol", "Aber’s bond households owed the prince labour and food. A loaded cart stands on the grass beside the store door. Beyond the wall, cattle graze the enclosed field.": "Roedd taeogion Aber yn rhoi gwaith a bwyd i’r tywysog. Mae trol lawn yn sefyll ar y glaswellt wrth ddrws y storfa. Y tu hwnt i’r mur, mae gwartheg yn pori’r cae caeedig.", "The household at prayer": "Y llys yn gweddïo", "Daylight filters through small leaded panes onto the benches. A wooden cross stands between two beeswax candles on the linen-covered altar.": "Daw golau dydd drwy gwareli bach plwm ar y meinciau. Mae croes bren yn sefyll rhwng dwy gannwyll cŵyr gwenyn ar yr allor dan liain.", "Drying the harvest": "Sychu’r cynhaeaf", "Air from the kiln flue rises through the drying floor. The barn beside it keeps the harvest under cover.": "Mae aer o ffliw’r odyn yn codi drwy’r llawr sychu. Mae’r ysgubor wrth ei hymyl yn cadw’r cynhaeaf dan do.", "Towards Rhaeadr Fawr": "Tua Rhaeadr Fawr", "Follow the river inland. The valley narrows between the slopes of the Carneddau and water spills over a sill of rock.": "Dilynwch yr afon tua’r tir. Mae’r dyffryn yn culhau rhwng llethrau’r Carneddau ac mae’r dŵr yn tywallt dros silff o graig.", "The other side of the river": "Ochr arall yr afon", "Pen y Mwd rises above the river. The village church and the stone hall lie close by at the foot of the mound.": "Mae Pen y Mwd yn codi uwchben yr afon. Mae eglwys y pentref a’r neuadd gerrig gerllaw wrth droed y domen.", "Aber and the Lafan Sands": "Aber a Thraeth Lafan", "The Afon Aber winds out onto the Lafan Sands. Across the shallow water, the low shore of Anglesey closes the northern horizon.": "Mae Afon Aber yn ymdroelli allan i Draeth Lafan. Ar draws y dŵr bas, mae glan isel Ynys Môn yn cau’r gorwel i’r gogledd.", "The reconstruction could not load. Open this file in a current browser with WebGL 2 enabled.": "Methodd yr ailgread lwytho. Agorwch ef mewn porwr newydd gyda WebGL 2 ymlaen."}, "attr": {"Interactive 3D reconstruction of Llys Garth Celyn. Use the pointer to orbit, or arrow keys to pan.": "Ailgread 3D rhyngweithiol o Lys Garth Celyn. Defnyddiwch y pwyntydd i droi, neu’r bysellau saeth i symud.", "Enter fullscreen": "Sgrin gyfan", "Exit fullscreen": "Gadael y sgrin gyfan", "Schematic map of Pen y Bryn and Pen y Mwd with the selected viewpoint marked in gold": "Map o Ben y Bryn a Phen y Mwd, gyda’r olygfa a ddewiswyd mewn aur", "Landmark views": "Golygfeydd", "Camera controls": "Rheolyddion y camera", "Automatic orbit": "Troi’n awtomatig", "Zoom out": "Chwyddo allan", "Zoom in": "Chwyddo i mewn", "Loading the 3D reconstruction": "Yn llwytho’r ailgread 3D", "Close reconstruction notes": "Cau nodiadau’r ailgread"}, "html": {"hint": "<span class=\"mouse-hint\">Daliwch fotwm chwith y llygoden a llusgo i droi o amgylch y llys. Daliwch y botwm de a llusgo i symud yr olygfa i’r ochr neu i fyny ac i lawr. Sgroliwch i fyny i chwyddo i mewn, neu i lawr i chwyddo allan.</span><span class=\"touch-hint\">Llusgwch ag un bys i droi o amgylch y llys. Llusgwch â dau fys i symud yr olygfa. Pinsiwch i chwyddo.</span>", "notes": "  <form method=\"dialog\"><button class=\"close\" aria-label=\"Cau nodiadau’r ailgread\">Cau</button></form>\n  <h2 id=\"notes-title\">Nodiadau’r ailgread</h2>\n  <h3>Ble roedd y llys?</h3>\n  <p>Mae ffilm drôn Pen y Bryn yn dangos y teras a’r tŷ diweddarach. Ar draws Afon Aber, mae ffilm Pen y Mwd yn cylchu’r domen laswelltog. Mae’r ddau yn rhan o dirwedd y tywysogion. Ar y teras, mae lluniau o’r awyr yn cofnodi gwrthgloddiau lloc tua 90–100 metr ar draws. Nid yw eu dyddiad yn hysbys. Perthyn y plasty sy’n sefyll heddiw i aelwyd lawer diweddarach.</p>\n  <p>Cafodd cloddio ger Pen y Mwd hyd i neuadd o statws uchel gyda darganfyddiadau o’r drydedd ganrif ar ddeg a’r bedwaredd ganrif ar ddeg. Mae’r Comisiwn Brenhinol yn cofnodi hon fel y llys yn Aber. Nid yw ymchwiliadau cyfyngedig ym Mhen y Bryn wedi profi eto fod preswylfa dywysogaidd yno. Mae’r olygfa gyntaf yn dilyn y darlleniad ar ben y bryn. Mae arhosfan Pen y Mwd yn dangos y safle arall, a gloddiwyd.</p>\n  <h3>Beth ddigwyddodd ar 11 Tachwedd?</h3>\n  <p>Ar ŵyl Sant Martin, atebodd Llywelyn yr Archesgob John Peckham. Galwodd ar farn ei gyngor ac ar y perygl a ddôi i’w bobl o’r cytundeb a gynigiwyd. Yn y cyfieithiad Saesneg mae’r llythyr yn cloi, “Dyddiedig yng Ngarth Celyn, ar Ŵyl Sant Martin.” Mae’r memrwn yn dangos diwedd yr ateb Lladin a gadwyd yn y gofrestr. Ailgread yw’r llawysgrifen. Mae’r cofnod yn rhoi’r achlysur i ni; dychmygwyd y clerc wrth ei waith, y cyfarfod yn y neuadd a golwg y bobl.</p>\n  <h3>Codi’r llys</h3>\n  <p>Bu’r llys Cymreig a ailgodwyd yn Sain Ffagan o Lys Rhosyr yn help gyda’r neuadd agored, gwaith y to a’r dodrefn. Mae dyletswyddau bwyd a cheffylau Aber yn esbonio’r storfa, y gegin a’r gwastrawd. Mae’r neuadd a’r ystafell o gerrig gwyngalchog, y toeau llechi, y porthdy, y mur o amgylch, llety’r teulu (y gosgordd), yr ysgubor, gwydr y capel a’r llwyfan cerfiedig yn drefn uchel ei statws a gynigir ym Mhen y Bryn. Mae testunau Cyfraith Hywel yn sôn am ysguboriau ac odynau yn llysoedd y tywysogion. Mae’r odyn sychu leol sy’n hysbys ymhellach i mewn i’r tir yng Nghae’r Mynydd. Mae odyn y cwrt yn dangos ffliw wedi’i leinio â cherrig a llawr sychu o wellt ar goed. Darlun yw ei lle a’i manylion. Yn Nhŷ’n y Mwd mae’r neuadd ganol a’r rhes ddeheuol gynharach yn dilyn trefn y cloddwyr. Darlleniad yw eu huchder a’u bod yn sefyll gyda’i gilydd yn 1282. Perthyn yr ychwanegiad gogleddol i gyfnod diweddarach. Mae dyffryn y rhaeadr a’r arfordir wedi’u tynnu’n nes ar gyfer y daith.</p>\n  <ul>\n  <li><a href=\"https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_1562_compressed.pdf#page=40\">Ymddiriedolaeth Archaeolegol Gwynedd · trefn codi’r neuadd</a></li>\n  <li><a href=\"https://cadw.gov.wales/visit/best-history/castles-princes-wales\">Cadw · Llys Rhosyr a’i loc</a></li>\n  <li><a href=\"https://www.visitsnowdonia.info/rhaeadr-aber-falls-circular-walk\">Cyngor Gwynedd · dyffryn y rhaeadr a’r arfordir</a></li>\n  <li><a href=\"https://coflein.gov.uk/en/sites/93697\">Comisiwn Brenhinol · arolwg lloc Pen y Bryn</a></li>\n  <li><a href=\"https://coflein.gov.uk/media/239/439/654727.pdf\">Ymddiriedolaeth Archaeolegol Clwyd-Powys · briff gwylio Pen y Bryn</a></li>\n  <li><a href=\"https://coflein.gov.uk/en/sites/309171\">Comisiwn Brenhinol · y neuadd a gloddiwyd yn Aber</a></li>\n  <li><a href=\"https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_086_compressed.pdf\">Ymddiriedolaeth Archaeolegol Gwynedd · cloddio a chynlluniau Tŷ’n y Mwd</a></li>\n  <li><a href=\"https://books.google.com/books?id=hSYBAAAAQAAJ\">Cofrestr Peckham · y llythyrau, golygwyd gan C. T. Martin</a></li>\n  <li><a href=\"https://welshicons.org/wici/html/garth_celyn.php\">Cyfieithiad Saesneg · ateb Llywelyn, llythyr CCCLVII</a></li>\n  <li><a href=\"https://cadw.gov.wales/sites/default/files/2019-05/North%20Wales%20Snowdonia%20National%20Park_EN.pdf#page=5\">Cadw · taeogion Aber, eu dyledion bwyd a’r llain ar yr arfordir</a></li>\n  <li><a href=\"https://museum.wales/collections/historic-buildings/19/Llys-Llywelyn--Medieval-Court/\">Amgueddfa Cymru · ailgread Llys Rhosyr</a></li>\n  </ul>\n  <p>Mae’r llen pedwar llew yn dilyn cynllun chwarterog Gwynedd. Darlleniad yw ei lle uwchben y llwyfan hwn.</p>\n  <p>Mae’r dwylo’n defnyddio rhwyll MakeHuman HM08 a chroen Aksel gan Mindfront (CC0), wedi’u gosod ar gyfer y gwaith wrth y ddesg a’r sgwrs yn y neuadd. Daw’r wynebau o <i>Infinite, 3D Head Scan</i> gan Lee Perry-Smith, wedi’u torri a’u ffitio i’r ffigurau, <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>.</p>\n"}};   // the model's own Welsh words (tools/recon_cy/<id>.json): stop words, notes, help, labels
+  for (var k0 in (X.text || {})) T[k0] = X.text[k0];
+  function one(n) {
+    var t = n.nodeValue, k = t.trim(), m;
+    if (T[k]) { if (T[k] !== k) n.nodeValue = t.replace(k, T[k]); }
+    else if ((m = k.match(/^About (\d+) MB to load: best on Wi-Fi\.$/))) n.nodeValue = "Tua " + m[1] + " MB i’w lwytho: gorau ar Wi-Fi.";
+    else if (/ in 3D: about this model$/.test(k)) n.nodeValue = t.replace(k, "← Garth Celyn mewn 3D: am y model hwn");
+  }
+  function all(root) { var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) one(n); }
+  function go() {
+    document.documentElement.lang = "cy";
+    [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
+    for (var id in (X.html || {})) { var e = document.getElementById(id); if (e) e.innerHTML = X.html[id]; }
+    function attrs() { [].forEach.call(document.querySelectorAll("[aria-label]"), function (e) { var a = (X.attr || {})[e.getAttribute("aria-label")]; if (a) e.setAttribute("aria-label", a); }); }
+    attrs();
+    new MutationObserver(attrs).observe(document.body, {attributes: true, attributeFilter: ["aria-label"], subtree: true});
+    all(document.body);
+    new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { n.nodeType === 3 ? one(n) : n.nodeType === 1 && all(n); }); }); })
+      .observe(document.body, {childList: true, subtree: true});
+  }
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", go) : go();
+})();</script>
+</body>
+</html>

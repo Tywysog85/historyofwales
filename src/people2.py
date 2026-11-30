@@ -42,6 +42,8 @@ import rowlandjones as _RJPE
 ALL = ALL + _RJPE.PEOPLE  # Rowland Jones of Llŷn, scholar of the first language (src/rowlandjones.py)
 import fivepeople as _FIVEPE
 ALL = ALL + _FIVEPE.PEOPLE  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins (src/fivepeople.py)
+import eightpeople as _EIGHTPE
+ALL = ALL + _EIGHTPE.PEOPLE  # the eight new people of the week of 30 Nov 2026 (src/eightpeople.py)
 import civilwar as _CWPE
 ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE
@@ -104,7 +106,7 @@ FIRSTS.update({
  "robert-recorde": ("world", "Invented the equals sign, 1557", "Dyfeisiodd yr hafalnod, 1557", 1557),
  "william-jones": ("world", "First to use π for the ratio of a circle’s circumference to its diameter, 1706", "Y cyntaf i ddefnyddio π am gymhareb cylchedd cylch i’w ddiamedr, 1706", 1706),
  "edward-lhuyd": ("world", "First to show that Welsh, Cornish, Breton, Irish and Gaelic are one family of languages, 1707", "Y cyntaf i ddangos fod y Gymraeg, y Gernyweg, y Llydaweg, y Wyddeleg a’r Aeleg yn un teulu o ieithoedd, 1707", 1707),
- "william-grove": ("world", "Built the first fuel cell, 1842", "Adeiladodd y gell danwydd gyntaf, 1842", 1842),
+ "william-grove": ("world", "The first fuel cell, 1839, and the gas battery, 1842", "Y gell danwydd gyntaf, 1839, a’r batri nwy, 1842", 1839),
  "alfred-russel-wallace": ("world", "Discovered evolution by natural selection, alongside Darwin, 1858", "Darganfu esblygiad drwy ddethol naturiol, ochr yn ochr â Darwin, 1858", 1858),
  "aneirin": ("world", "Y Gododdin: the oldest poetry of Britain in a language still spoken, c. 600", "Y Gododdin: barddoniaeth hynaf Prydain mewn iaith a siaredir o hyd, tua 600", 600),
  "lloyd-george": ("wales", "Brought in Britain’s first state old-age pensions, 1908", "Cyflwynodd bensiynau henoed cyntaf y wladwriaeth ym Mhrydain, 1908", 1908),

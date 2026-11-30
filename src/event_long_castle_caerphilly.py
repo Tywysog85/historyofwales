@@ -357,6 +357,7 @@ LONG["The siege of Caerphilly"] = dict(
         "-> person-llywelyn-bren.html | Llywelyn Bren, lord in Senghennydd",
         "-> event-llywelyn-bren-rises.html | Llywelyn Bren rises, 1316",
         "-> event-llywelyn-ap-gruffudd-at-caerphilly.html | Llywelyn ap Gruffudd at Caerphilly, 1268–1271",
+        "-> event-the-capture-of-edward-ii-in-wales.html | The capture of Edward II in Wales, 1326",
     ],
     cy=[
         "Yn hydref 1326 daeth brenin Lloegr i Gaerffili yn ffoadur. Ffodd Edward II, gyda’i ffefryn Hugh le Despenser, arglwydd Morgannwg, tua’r gorllewin o flaen byddin ei frenhines ei hun. Am chwe diwrnod y castell mawr oedd ei lys. Yna gadawodd ef i’w warchodlu a marchogaeth ymlaen i fryniau Morgannwg, lle cafodd ei ddal. Ni ildiodd y castell. Daliodd ei wŷr allan dros y brenin syrthiedig hyd y flwyddyn newydd. Dyma stori’r gwarchae hwnnw, o roliau’r brenin ei hun.[[cite:cp-cpr-1326,cp-cpr-1327,cp-cadw-lb]]",
@@ -420,5 +421,6 @@ LONG["The siege of Caerphilly"] = dict(
         "-> person-llywelyn-bren.html | Llywelyn Bren, arglwydd yn Senghennydd",
         "-> event-llywelyn-bren-rises.html | Gwrthryfel Llywelyn Bren, 1316",
         "-> event-llywelyn-ap-gruffudd-at-caerphilly.html | Llywelyn ap Gruffudd yng Nghaerffili, 1268–1271",
+        "-> event-the-capture-of-edward-ii-in-wales.html | Dal Edward II yng Nghymru, 1326",
     ],
 )

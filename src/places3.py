@@ -1853,6 +1853,17 @@ for _k, _v in _DAMS.PEOPLE.items():
 for _k in ("vyrnwy", "elan", "celyn"):
     LINKS[_k] = LINKS[_k] + [_DAMS.LINKS["brianne"][0]]
 LINKS["elan"] = LINKS["elan"] + [("place-brianne.html", "Llyn Brianne, the tallest dam in Britain", "Llyn Brianne, yr argae talaf ym Mhrydain")]
+# The museums of Wales (src/museums.py, Ifan 29 Nov 2026): new museum pages; the hub is src/museumshub.py
+import museums as _MUS
+NEW += [P(*_p) for _p in _MUS.PLACES]
+for _k, _v in _MUS.LINKS.items():
+    LINKS[_k] = _v
+for _k, _v in _MUS.PEOPLE.items():
+    PEOPLE[_k] = _v
+for _k in ("stfagans", "bigpit", "margam", "waterfront-museum", "newtown-textile-museum", "dinorwig"):
+    LINKS[_k] = LINKS.get(_k, []) + [_MUS.HUB]
+LINKS["dinorwig"] = LINKS["dinorwig"] + [("place-slate-museum.html", "The National Slate Museum at Gilfach Ddu", "Amgueddfa Lechi Cymru yng Ngilfach Ddu")]
+LINKS["stfagans"] = LINKS["stfagans"] + [("place-national-museum-cardiff.html", "National Museum Cardiff", "Amgueddfa Genedlaethol Caerdydd")]
 # Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
 import wool as _WOOLPL
 NEW += [P(*_p) for _p in _WOOLPL.PLACES]
@@ -1863,6 +1874,7 @@ LINKS["wool-museum"] = [_WOOL_LINK, ("event-the-mills-of-the-west.html", "The mi
 LINKS["newtown-textile-museum"] = [_WOOL_LINK, ("town-newtown.html", "Newtown", "Y Drenewydd"),
                                    ("event-mail-order-is-born.html", "Mail order is born", "Geni archebu drwy’r post"),
                                    ("event-the-llanidloes-rising.html", "The Llanidloes rising, 1839", "Gwrthryfel Llanidloes, 1839")]
+LINKS["wool-museum"] = LINKS["wool-museum"] + [_MUS.HUB]
 PEOPLE["wool-museum"] = ["j-geraint-jenkins"]
 PEOPLE["newtown-textile-museum"] = ["pryce-pryce-jones", "robert-owen"]
 # Iron and tinplate (src/iron.py): Cyfarthfa Castle, the Dowlais ironworks, the Kidwelly tinplate works
