@@ -641,3 +641,23 @@
     wait = setTimeout(function () { if (best) finish(); else wait = setTimeout(function () { failed({ code: 3 }); }, 17000); }, 8000);
   };
 })();
+
+/* The calmer reading look (30 Nov 2026): the words sit on an ivory page (src/reading.css). A small switch above the
+   words gives the dark page back, and the choice is kept (localStorage "hc-read"; the head script sets it before drawing). */
+(function () {
+  var first = document.querySelector("main .prose, main .story"); if (!first) return;
+  var h = document.documentElement, row = document.createElement("p"), b = document.createElement("button");
+  row.className = "read-look-row no-print"; b.type = "button"; b.className = "read-look";
+  function draw() {
+    var dark = h.classList.contains("read-dark");
+    b.setAttribute("aria-pressed", dark ? "true" : "false");
+    b.innerHTML = dark ? '<span class="l-en" lang="en">☀ Ivory page</span><span class="l-cy" lang="cy">☀ Tudalen olau</span>'
+                       : '<span class="l-en" lang="en">☾ Dark page</span><span class="l-cy" lang="cy">☾ Tudalen dywyll</span>';
+  }
+  b.addEventListener("click", function () {
+    var dark = h.classList.toggle("read-dark");
+    try { if (dark) localStorage.setItem("hc-read", "dark"); else localStorage.removeItem("hc-read"); } catch (e) {}
+    draw();
+  });
+  draw(); row.appendChild(b); first.parentNode.insertBefore(row, first);
+})();

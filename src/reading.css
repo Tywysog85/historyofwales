@@ -1,0 +1,39 @@
+/* ---------- The calmer reading look (master list, outside review; Ifan said yes 30 Nov 2026) ----------
+   The words of every reading page (long reads, people, places, towns, battles, old texts) sit on a warm ivory page,
+   with dark ink, like a book open on a dark desk; the header, pictures, cards and the rest of the site stay dark.
+   "Dark page" in the reading bar (html.read-dark, kept in localStorage "hc-read") brings back the dark page.
+   Colours inside the page are the site's own variables, set again here for the ivory, so links, sources and quotes follow. */
+html:not(.read-dark) :is(.prose, .story) {
+  --ink: #1f1b16; --muted: #5b5347; --line: #d8cdb6; --card: #efe7d4; --slate: #efe7d4; --gold: #8a6510; --dragon: #b3261e;
+  background: #f7f1e3; color: #2b261f; border-radius: 18px; padding: clamp(1.1rem, 4vw, 2.6rem) clamp(1rem, 4.5vw, 3rem);
+  box-shadow: 0 1px 0 rgba(255,255,255,.04), 0 18px 40px -24px rgba(0,0,0,.7); color-scheme: light;
+}
+html:not(.read-dark) :is(.prose, .story) :is(h2, h3, h4) { color: var(--ink) }
+html:not(.read-dark) :is(.prose, .story) > p:first-child::first-letter { color: #b3261e }
+html:not(.read-dark) :is(.prose, .story) h2::before { background: #b3261e }
+html:not(.read-dark) :is(.prose, .story) a:not(.btn):not(.h-link) { color: #7a1f17; text-decoration-color: rgba(122,31,23,.45) }
+html:not(.read-dark) :is(.prose, .story) a:not(.btn):not(.h-link):hover { color: #b3261e }
+html:not(.read-dark) :is(.prose, .story) .pq cite, html:not(.read-dark) .prose table.kv th { color: #6b6253 }
+html:not(.read-dark) :is(.prose, .story) table.kv, html:not(.read-dark) :is(.prose, .story) table.kv :is(th, td) { border-color: #d8cdb6 }
+html:not(.read-dark) :is(.prose, .story) :is(figcaption, small, .muted) { color: #5b5347 }
+html:not(.read-dark) :is(.prose, .story) :is(blockquote, .pq) { color: #2b261f }
+html:not(.read-dark) :is(.prose, .story) :is(code, kbd) { background: #ece3cf; color: #2b261f }
+html:not(.read-dark) :is(.prose, .story) ::selection { background: #b3261e; color: #fff }
+/* the sources pop-up and other dark boxes inside the page keep the site's dark colours */
+html:not(.read-dark) :is(.prose, .story) :is(.cite-pop, .tw-words-out) {
+  --ink: #ece9e1; --muted: #9ba2b0; --line: #2e3647; --card: #151a25; --slate: #171c27; --gold: #e8c65a; --dragon: #e2453d; color: #dcdee4; color-scheme: dark;
+}
+html:not(.read-dark) :is(.prose, .story) .cite-pop a:not(.btn) { color: var(--gold); text-decoration-color: currentColor }
+/* the dark page, for readers who want it: a small switch in the reading bar */
+.read-look { display: inline-flex; align-items: center; gap: .4rem; background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: .35rem .8rem; font: 600 .82rem var(--f-mono, monospace); letter-spacing: .03em; cursor: pointer }
+.read-look:hover { border-color: var(--gold) }
+@media print { html :is(.prose, .story) { background: none !important; box-shadow: none !important; padding: 0 !important } }
+
+/* ---------- Bigger buttons on phones (master list, 30 Nov 2026) ----------
+   Already at least 44 px to tap (a11y.css); now they look it too: bigger words and more room inside. */
+@media (max-width: 700px) {
+  :root :is(.btn, .chip, .further a, .pager a, .share-btn, .ls-row button, .read-look) { font-size: 1rem; padding-block: .7rem; padding-inline: 1.1rem; min-height: 48px }
+  :root .toc-list a { min-height: 48px; font-size: 1.02rem }
+  :root :is(.tabbar a, .tabbar button) { min-height: 56px }
+}
+.read-look-row { display: flex; justify-content: flex-start; margin: 0 0 .6rem }
