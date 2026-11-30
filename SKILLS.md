@@ -152,6 +152,11 @@ Setting a Worker secret from PowerShell: piping (`echo $k | wrangler secret put`
 - Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
 - Every merge clashes in `src/whatsnew.py`: keep both NEWS lines, then merge main again just before the PR.
 
+### Ten-minute top-ups (30 Nov 2026, Glyndŵr and Llywelyn pages)
+- Same `src/five_<batch>.py` format; name the file `five_ten<batch>.py` so it may add to a page an earlier five file already topped up.
+- Target 2,250 built English words (`short_reads.words`); helpers validate with a script that reports words added against that need (+30 spare).
+- 3 helpers × 9 pages a round took about 25 minutes. Check each round's list against other threads first (hillforts, castles, saints own their pages); drop a clash with `ADD.pop("<kind:key>", None)`.
+
 ### One of Ifan's models taking an old court tour's own address (30 Nov 2026, Garth Celyn)
 - Give the model the old court's id (`aber`), so it takes `court-aber.html` (/en/3d/aber) and every old link still works; add the id to `RETIRED` in `src/courts.py`. No redirects needed.
 - No `<id>-preview.jpg`? Use a picture from his `outputs/improvement-gallery/` (copy it as `<id>-preview.jpg` in a scratch folder with a link to the html, then run `tools/add_recon.py` on that folder).
