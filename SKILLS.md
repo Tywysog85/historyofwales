@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### A new museum page and the Museums hub (30 Nov 2026)
+Museum place pages go in `src/museums.py` (map entry, links, people, gallery picture in `PAGE_PICS`; places3.py and pictures.py read it), the text in a `src/place_long_<era>_*.py` file. The hub `src/museumshub.py` (museums.html) lists them in `GROUPS`; museums already on the site under other ids (stfagans, bigpit, margam, waterfront-museum, wool-museum) are only linked. Pictures: use a `g:<gallery id>` from `src/gallery_photos.py` when one fits, so no Commons fetch is needed. Find reusable source chips with `cites.S` (all chips, by key): grep their titles and urls before researching afresh.
+
 ### Bookshop.org buy links (29 Nov 2026)
 - In-print books get a "Buy the books behind this page" card above the reference list: add a line (author part, exact refs title, ISBN-13) to `BOOKS` in `src/bookshop.py`.
 - Links are `https://uk.bookshop.org/a/18907/<ISBN>` (18907 = Ifan's affiliate ID); `rel="sponsored"`; the card says the site earns a small amount.

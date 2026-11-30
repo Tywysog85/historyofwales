@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Museums of Wales: the National Slate Museum and National Museum Cardiff", "Amgueddfeydd Cymru: Amgueddfa Lechi Cymru ac Amgueddfa Genedlaethol Caerdydd",
+     "A new Museums section, with full pages on the workshops at Gilfach Ddu saved by the Dinorwig quarry’s own engineer in 1969, and on the great museum in Cathays Park, its roof of sculptures, the Davies sisters’ Impressionists and the giant leatherback turtle of Harlech.",
+     "Adran Amgueddfeydd newydd, gyda thudalennau llawn ar y gweithdai yng Ngilfach Ddu a achubwyd gan beiriannydd chwarel Dinorwig ei hun yn 1969, ac ar yr amgueddfa fawr ym Mharc Cathays, ei tho o gerfluniau, Argraffiadwyr y chwiorydd Davies a chrwban lledraidd anferth Harlech.",
+     "place-slate-museum.html"),
     ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
      "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
      "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",
