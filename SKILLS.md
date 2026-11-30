@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Coflein and Commons from the cloud, through the PC's built-in browser (30 Nov 2026)
+Coflein and Wikimedia Commons answer the cloud with 403/429, but the Claude desktop app's built-in browser on Ifan's PC reads them (no approval prompt needed). Coflein: navigate to `https://coflein.gov.uk/en/site/<NPRN>/` and read the page text. Commons: on any commons.wikimedia.org page, run a JS `fetch` of the API (`generator=search&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=Artist|LicenseShortName&origin=*`) to list file, author, licence and size in one go; use them as `"c:<file>"` with an `EXTRA` line in `src/pictures.py` (the PC fetcher keeps a copy later). New hub pages copy `src/palaces.py` (cards on top, story below; own `rp-` cites gathered by `src/place_long.py`).
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 

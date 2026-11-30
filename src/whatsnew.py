@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru",
+     "A new section and ten-minute read in English and Cymraeg on the courts of the kings and princes of Wales: the stone forts and houses built before the Romans, the Roman villas of the south, and new pages on Dinas Powys, Dindryfan, Mathern, Portskewett, Caer Wrgan, Pengwern and Caer Seion.",
+     "Adran newydd a darlleniad deg munud yn Saesneg a Chymraeg am lysoedd brenhinoedd a thywysogion Cymru: y caerau a’r tai carreg a godwyd cyn y Rhufeiniaid, filâu Rhufeinig y de, a thudalennau newydd am Ddinas Powys, Dindryfan, Mathern, Porthsgiwed, Caer Wrgan, Pengwern a Chaer Seion.",
+     "royal-palaces.html"),
     ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
      "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
      "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",
