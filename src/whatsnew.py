@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Garth Celyn in 3D: Llywelyn the Last’s court at Aber, 11 November 1282", "Garth Celyn mewn 3D: llys Llywelyn ein Llyw Olaf yn Aber, 11 Tachwedd 1282",
+     "I have built Llywelyn ap Gruffudd’s court at Abergwyngregyn in 3D on the day he wrote his answer to Archbishop Peckham, dated at Garth Celyn: up from the ford through the gatehouse, into the limewashed hall with the four lions of Gwynedd above the high table, the clerk at his letter, the chamber, kitchen, stable, chapel, barn and kiln, the falls of Rhaeadr Fawr, the Lafan Sands, and across the river the stone hall found beside Pen y Mwd.",
+     "Rwyf wedi adeiladu llys Llywelyn ap Gruffudd yn Abergwyngregyn mewn 3D ar y diwrnod yr ysgrifennodd ei ateb i’r Archesgob Peckham, wedi’i ddyddio yng Ngarth Celyn: i fyny o’r rhyd drwy’r porthdy, i mewn i’r neuadd wyngalchog a phedwar llew Gwynedd uwchben y bwrdd uchel, y clerc wrth ei lythyr, yr ystafell, y gegin, y stabl, y capel, yr ysgubor a’r odyn, Rhaeadr Fawr, Traeth Lafan, ac ar draws yr afon y neuadd gerrig a gafwyd ger Pen y Mwd.",
+     "court-aber.html"),
     ("2026-11-30", "Andragathius: Arthur I, and The Two King Arthurs", "Andragathius: Arthur I, a’r Ddau Frenin Arthur",
      "Two new long reads in English and Cymraeg. Andragathius, the master of the horse who won the West for Macsen Wledig at Lyon in AD 383 and led his war in Italy, remembered in the Welsh genealogies as Anthun and Dunod son of Maxen: Arthur I. And The Two King Arthurs, which sets Arthur I beside Athrwys son of Meurig, Arthur II, and shows why Arthur seems to live for two centuries in the Lives of the saints.",
      "Dwy erthygl newydd yn Saesneg a Chymraeg. Andragathius, pennaeth y marchoglu a enillodd y Gorllewin i Facsen Wledig yn Lyon yn 383 OC ac a arweiniodd ei ryfel yn yr Eidal, a gofir yn yr achau Cymreig fel Anthun a Dunod fab Maxen: Arthur I. A’r Ddau Frenin Arthur, sy’n gosod Arthur I wrth ymyl Athrwys fab Meurig, Arthur II, ac yn dangos pam y mae Arthur fel petai’n byw am ddwy ganrif ym mucheddau’r saint.",
