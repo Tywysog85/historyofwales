@@ -89,6 +89,11 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 .menu-more .m-sub a { font-size: .86rem !important; padding: .22rem 0 .22rem .9rem !important; color: #aab0bb; border-bottom: 0 }
 .menu-more a { display: block; text-decoration: none; padding: .5rem 0; font-size: 1.1rem; color: #cfd2d8; border-bottom: 1px solid rgba(46,54,71,.5) }
 .menu-more a:hover { color: var(--dragon) }
+.menu-foot { grid-column: 1 / -1; display: grid; gap: .8rem; margin-top: 1rem; padding-top: 2rem; border-top: 1px solid var(--line); color: var(--muted) }
+.menu-foot .follow { max-width: 34rem }
+.menu-foot .follow .f-h { font-size: 1.3rem }
+.menu-foot .big { font-family: var(--f-display); font-weight: 400; color: var(--ink); font-size: clamp(3rem, 10vw, 5rem); line-height: .9; letter-spacing: -.02em; margin: 1rem 0 0 }
+.menu-foot .big span { color: var(--red) }
 .menu-note { color: var(--muted); font-size: .9rem; margin-top: 1rem; max-width: 22rem }
 @media (max-width: 760px) { .menu .wrap { grid-template-columns: 1fr } }
 html.menu-open { overflow: hidden }
