@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Six more lives grown into ten-minute reads", "Chwe bywyd arall wedi tyfu’n ddarlleniadau deg munud",
+     "Full lives in English and Cymraeg: Alfred Russel Wallace of Usk and his years in the Vale of Neath; Mark Williams of Cwm, three times champion of the world; Sir Clough Williams-Ellis and how he built Portmeirion; Sir William Jones and the one family of languages; Thomas Williams, the Copper King of Parys Mountain; and Constantine the Great, made emperor in Britain in 306.",
+     "Bywydau llawn yn Saesneg a Chymraeg: Alfred Russel Wallace o Frynbuga a’i flynyddoedd yng Nghwm Nedd; Mark Williams o’r Cwm, pencampwr y byd deirgwaith; Syr Clough Williams-Ellis a sut y cododd Bortmeirion; Syr William Jones ac un teulu’r ieithoedd; Thomas Williams, Brenin Copr Mynydd Parys; a Chystennin Fawr, a wnaed yn ymerawdwr ym Mhrydain yn 306.",
+     "person-clough-williams-ellis.html"),
     ("2026-11-30", "Three old poems, each with a full introduction", "Tair hen gerdd, pob un â chyflwyniad llawn",
      "Ten-minute reads in English and Cymraeg: Cynddelw Brydydd Mawr’s great elegy for Owain Gwynedd in 1170; Tudur Aled asking the abbot of Aberconwy for a stallion; and Gorwyn blaen onn, the old wisdom verses of the ash tree, each now opening with its story, its poet and its manuscripts.",
      "Darlleniadau deg munud yn Saesneg a Chymraeg: marwnad fawr Cynddelw Brydydd Mawr i Owain Gwynedd yn 1170; Tudur Aled yn gofyn march gan abad Aberconwy; a Gorwyn blaen onn, hen englynion doethineb yr onnen, pob un bellach yn agor gyda’i stori, ei fardd a’i lawysgrifau.",

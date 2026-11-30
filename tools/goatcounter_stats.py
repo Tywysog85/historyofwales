@@ -16,6 +16,10 @@ import argparse, datetime as dt, http.client, json, os, sys, time, urllib.error,
 BASE = "https://historyofwales.goatcounter.com/api/v0"
 
 
+class GoatError(Exception):
+    pass
+
+
 def get(path, token, **params):
     url = BASE + path + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + token,
@@ -30,18 +34,18 @@ def get(path, token, **params):
                 time.sleep(2 + attempt * 2)
                 continue
             body = e.read().decode("utf-8", "replace")[:300]
-            sys.exit(f"GoatCounter said {e.code} for {path}: {body}")
+            raise GoatError(f"GoatCounter said {e.code} for {path}: {body}")
         except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError) as e:
             # GoatCounter sometimes drops the connection (27 Nov 2026: RemoteDisconnected): wait and try again
             if attempt < 4:
                 time.sleep(5 + attempt * 5)
                 continue
-            sys.exit(f"GoatCounter could not be reached for {path}: {e}")
+            raise GoatError(f"GoatCounter could not be reached for {path}: {e}")
         finally:
             time.sleep(0.3)
 
 
-def paged(path, token, key, limit=100, **params):
+def paged(path, token, key, limit=200, **params):
     """Follow GoatCounter's 'more' flag until every row is in."""
     rows, offset = [], 0
     while True:
@@ -54,7 +58,10 @@ def paged(path, token, key, limit=100, **params):
         got = d.get(key) or []
         rows += got
         offset += len(got)
-        if not d.get("more") or not got or len(rows) >= 5000:
+        # /stats/hits pages by listing every path already seen in the address, which grew so long (30 Nov 2026)
+        # that GoatCounter closed the connection: stop at 400 pages with visitors, plenty for the daily check
+        cap = 400 if path == "/stats/hits" else 5000
+        if not d.get("more") or not got or len(rows) >= cap:
             return rows
 
 
@@ -68,16 +75,35 @@ def main():
     if not token:
         sys.exit("No GOATCOUNTER_TOKEN environment variable (it lives on the Mini-PC; see notes/goatcounter.md).")
 
-    end = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    # GoatCounter wants start and end rounded to the hour (30 Nov 2026: /stats/total began answering 404)
+    end = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1)
     start = (end - dt.timedelta(days=a.days)).replace(hour=0, minute=0, second=0)
     rng = {"start": start.strftime("%Y-%m-%dT%H:%M:%SZ"), "end": end.strftime("%Y-%m-%dT%H:%M:%SZ")}
 
-    total = get("/stats/total", token, **rng)
-    pages = paged("/stats/hits", token, "hits", **rng)
+    try:
+        pages = paged("/stats/hits", token, "hits", **rng)
+    except GoatError as e:
+        sys.exit(str(e))
+    try:
+        total = get("/stats/total", token, **rng)
+    except GoatError as e:
+        # 30 Nov 2026: /stats/total said 404 "not found" while the key still worked; add up the pages instead
+        print(f"(No total from GoatCounter: {e}. Adding up the pages instead.)")
+        days = {}
+        for p in pages:
+            if p.get("event"):
+                continue
+            for d in p.get("stats") or []:
+                days[d["day"]] = days.get(d["day"], 0) + (d.get("daily") or 0)
+        total = {"total": sum(days.values()), "stats": [{"day": k, "daily": v} for k, v in sorted(days.items())]}
     views = [p for p in pages if not p.get("event")]
     events = [p for p in pages if p.get("event")]
-    refs = paged("/stats/toprefs", token, "stats", **rng)
-    countries = paged("/stats/locations", token, "stats", **rng)
+    refs, countries = [], []
+    try:
+        refs = paged("/stats/toprefs", token, "stats", **rng)
+        countries = paged("/stats/locations", token, "stats", **rng)
+    except GoatError as e:
+        print(f"(No referrers or countries: {e})")
     out = {"from": rng["start"], "to": rng["end"], "total_visitors": total.get("total"),
            "days": [{"day": d.get("day"), "visitors": d.get("daily")} for d in total.get("stats", [])],
            "pages": [{"path": p["path"], "title": p.get("title", ""), "visitors": p["count"],

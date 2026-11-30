@@ -118,6 +118,12 @@ To take a topic out of every What's New line (Google, searches, visits), grep `s
 ### Short old poems to ten minutes (30 Nov 2026)
 A poem page under 3 minutes can still reach ten when Ifan asks: give it a companion introduction (`src/textintro_*.py`, INTRO[id]) of about 2,000 words, on the poet, the patron, the form and the manuscripts, leaving the poem and translation untouched. Run at most two helper builds at once: three together ran out of memory.
 
+### Answer the search in the title (30 Nov 2026)
+For question searches (Bing: "what is portmeirion who built it", "did constantine the great go to britain"), put the answer in the page's search title and description (a `T<n>/D<n>` batch in `src/seo_gsc.py`, titles under about 60 characters or the build cuts them with "…") and a one-sentence direct answer at the start of the page's first paragraph, EN and CY.
+
+### GoatCounter "not found" (30 Nov 2026)
+`/api/v0/stats/total` began answering 404 while the key still worked; `tools/goatcounter_stats.py` now rounds times to the hour and adds up the pages when the total fails, so the PC still sends numbers.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
