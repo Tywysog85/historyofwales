@@ -95,7 +95,7 @@ add("Q1139896", "welsh", "Llywelyn ab Iorwerth, enlarged by Llywelyn ap Gruffudd
 add("Q2969121", "welsh", "The princes of Gwynedd; later rebuilt by Henry III", "Tywysogion Gwynedd; fe’i hailgodwyd wedyn gan Harri III", "6th–13th century",
     "Welsh tradition holds that Maelgwn Gwynedd kept his court on these twin hills by the Conwy in the 500s. Llywelyn ap Gruffudd destroyed Henry III’s castle here in 1263.",
     "Yn ôl traddodiad Cymru cadwai Maelgwn Gwynedd ei lys ar y ddau fryn hyn ger afon Conwy yn y 500au. Dinistriodd Llywelyn ap Gruffudd gastell Harri III yma yn 1263.",
-    ["person-maelgwn-gwynedd.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-deganwy.html", "person-maelgwn-gwynedd.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q354820", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th century (stone tower)",
     "The hill where Welsh tradition tells of the red and white dragons found beneath Gwrtheyrn’s tower, and of the boy Emrys who foretold that the red dragon would win.",
     "Y bryn lle mae traddodiad Cymru’n sôn am y ddraig goch a’r ddraig wen dan dŵr Gwrtheyrn, ac am y bachgen Emrys a ragfynegodd mai’r ddraig goch a fyddai’n ennill.",
@@ -276,7 +276,7 @@ add("Q18019468", "crown", "Henry III", "Harri III", "1241",
 add("Q14906524", "crown", "Henry I and the English kings", "Harri I a brenhinoedd Lloegr", "c. 1106",
     "Llywelyn ab Iorwerth took Carmarthen in 1215, and Owain Glyndŵr in 1403.",
     "Cipiodd Llywelyn ab Iorwerth Gaerfyrddin yn 1215, ac Owain Glyndŵr yn 1403.",
-    ["person-llywelyn-fawr.html", "person-owain-glyndwr.html"])
+    ["place-carmarthen-castle.html", "person-llywelyn-fawr.html", "person-owain-glyndwr.html"])
 add("Q1985853", "crown", "Rebuilt for the Lord Edward, later Edward I", "Fe’i hailgodwyd i’r Arglwydd Edward, Edward I yn ddiweddarach", "1260s",
     "One of the Three Castles of Gwent, strengthened in the 1260s against Llywelyn ap Gruffudd. Its moat is still full of water.",
     "Un o Dri Chastell Gwent, a gryfhawyd yn y 1260au yn erbyn Llywelyn ap Gruffudd. Mae ei ffos yn llawn dŵr o hyd.")
@@ -309,15 +309,15 @@ add("Q1422235", "norman", "Arnulf de Montgomery; the great keep by William Marsh
 add("Q1508342", "norman", "The de Barri family", "Teulu de Barri", "12th century",
     "Birthplace of Gerallt Gymro, Gerald of Wales, about 1146. He called Manorbier the pleasantest spot in Wales.",
     "Man geni Gerallt Gymro tua 1146. Galwodd Faenorbŷr y llecyn hyfrytaf yng Nghymru.",
-    ["person-gerallt-gymro.html"])
+    ["place-manorbier-castle.html", "person-gerallt-gymro.html"])
 add("Q752721", "norman", "Gerald of Windsor; rebuilt by the Carews", "Gerallt o Windsor; fe’i hailgodwyd gan deulu Carew", "c. 1100; 1280s",
     "Home of the princess Nest, daughter of Rhys ap Tewdwr. In 1507 Sir Rhys ap Thomas, who helped Harri Tudur to the throne, held a great tournament here.",
     "Cartref y dywysoges Nest, merch Rhys ap Tewdwr. Yn 1507 cynhaliodd Syr Rhys ap Thomas, a helpodd Harri Tudur i’r orsedd, dwrnamaint mawr yma.",
-    ["person-nest.html", "person-harri-tudur.html"])
+    ["place-carew-castle.html", "person-nest.html", "person-harri-tudur.html"])
 add("Q1774870", "norman", "Gerald of Windsor; rebuilt by William Marshal the younger", "Gerallt o Windsor; fe’i hailgodwyd gan William Marshal yr ieuengaf", "c. 1110; 1223",
     "High over the Teifi gorge. The Lord Rhys took it in 1164, and Turner painted its towers.",
     "Yn uchel uwchben ceunant afon Teifi. Cipiodd yr Arglwydd Rhys ef yn 1164, a pheintiodd Turner ei dyrau.",
-    ["person-yr-arglwydd-rhys.html"])
+    ["place-cilgerran-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog", "1106",
     "In 1136 the princess Gwenllian led a Welsh army against Kidwelly and fell in battle nearby, at Maes Gwenllian.",
     "Yn 1136 arweiniodd y dywysoges Gwenllian fyddin Gymreig yn erbyn Cydweli a syrthio mewn brwydr gerllaw, ym Maes Gwenllian.",
@@ -325,24 +325,26 @@ add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog
 add("Q911714", "norman", "Norman lords; made a Tudor mansion by Sir John Perrot", "Arglwyddi Normanaidd; fe’i gwnaed yn blasty Tuduraidd gan Syr John Perrot", "12th century; 1580s",
     "The Lord Rhys met Henry II here in 1172 and was made justice of all south Wales.",
     "Cyfarfu’r Arglwydd Rhys â Harri II yma yn 1172 a’i wneud yn ustus ar holl dde Cymru.",
-    ["place-talacharn.html", "person-yr-arglwydd-rhys.html"])
+    ["place-laugharne-castle.html", "place-talacharn.html", "person-yr-arglwydd-rhys.html"])
 add("Q1936320", "norman", "Norman lords, inside an Iron Age fort", "Arglwyddi Normanaidd, o fewn caer o’r Oes Haearn", "early 12th century",
     "On a headland at the mouth of the Tywi. The Welsh princes Maredudd and Rhys ap Gruffudd took it in 1146.",
     "Ar bentir wrth aber afon Tywi. Cipiodd y tywysogion Maredudd a Rhys ap Gruffudd ef yn 1146.",
-    ["person-yr-arglwydd-rhys.html"])
+    ["place-llansteffan-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q1493071", "norman", "Richard fitz Pons", "Richard fitz Pons", "c. 1116",
     "Below the castle stands a statue of Llywelyn ap Gruffudd Fychan, put to death here in 1401 because he would not betray Owain Glyndŵr.",
     "O dan y castell saif cerflun o Llywelyn ap Gruffudd Fychan, a ddienyddiwyd yma yn 1401 am na fynnai fradychu Owain Glyndŵr.",
-    ["person-owain-glyndwr.html"])
+    ["place-llanymddyfri.html", "person-owain-glyndwr.html"])
 add("Q1107288", "norman", "Payn de Turberville", "Payn de Turberville", "early 12th century",
     "Owain Glyndŵr’s men laid siege to it in 1404 and 1405.",
-    "Bu gwŷr Owain Glyndŵr yn gwarchae arno yn 1404 a 1405.")
+    "Bu gwŷr Owain Glyndŵr yn gwarchae arno yn 1404 a 1405.",
+    ["place-coity-castle.html"])
 add("Q1789059", "norman", "William de Londres", "William de Londres", "c. 1106",
     "Reached by stepping stones over the Ewenni river.",
     "Cyrhaeddir ef ar gerrig sarn dros afon Ewenni.")
 add("Q2614463", "norman", "Robert, Earl of Gloucester", "Robert, Iarll Caerloyw", "c. 1140",
     "The castle and its town were slowly buried by the sand dunes.",
-    "Claddwyd y castell a’i dref yn araf gan y twyni tywod.")
+    "Claddwyd y castell a’i dref yn araf gan y twyni tywod.",
+    ["place-kenfig-castle.html"])
 add("Q7653666", "norman", "Henry de Beaumont; the new castle by Bishop Henry de Gower", "Henry de Beaumont; y castell newydd gan yr Esgob Henry de Gower", "1107; 14th century",
     "Its arcaded parapet is the mark of Bishop Gower, who built the same at St Davids.",
     "Mae ei barapet bwaog yn nod yr Esgob Gower, a gododd yr un peth yn Nhyddewi.",
@@ -355,7 +357,7 @@ add("Q7116379", "norman", "The lords of Gower (de Londres, then de Braose)", "Ar
 add("Q2275648", "norman", "Hugh d’Avranches, Earl of Chester", "Hugh d’Avranches, Iarll Caer", "c. 1088",
     "Gruffudd ap Cynan’s men besieged it and took it in 1094, and Anglesey was Welsh again.",
     "Bu gwŷr Gruffudd ap Cynan yn gwarchae arno a’i gipio yn 1094, ac roedd Môn yn Gymreig eto.",
-    ["person-gruffudd-ap-cynan.html"])
+    ["place-aberlleiniog-castle.html", "person-gruffudd-ap-cynan.html"])
 add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     "Before the Normans came, Gruffudd ap Llywelyn, king of all Wales, had his court at Rhuddlan.",
     "Cyn i’r Normaniaid ddod, roedd gan Gruffudd ap Llywelyn, brenin Cymru gyfan, ei lys yn Rhuddlan.",
@@ -416,7 +418,8 @@ add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
     "", "")
 add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
-    "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.")
+    "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.",
+    ["place-grosmont-castle.html", "battle-grosmont.html"])
 add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.")
 add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "")
