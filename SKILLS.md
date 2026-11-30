@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Pictures, buttons and maps on an age page (30 Nov 2026)
+An age page (`era-<id>.html`) used plain paragraphs only. Give the age dict a `figs` dict (Commons tuples, as in `src/againstrome.py`) and `era_story()` in `build.py` renders its story with `prose()`: `!! key` pictures (or gallery ids), `-> page.html | words` buttons, `> quote | source`, `|| a | b` tables. `about=[...]` adds Article `about` to its JSON-LD. Roman Wales (`src/roman_wales.py`) rebuilds the story in order from the older top-up and draws its fort map in `roman_map()` from `SITES`/`ROADS` (lat/lon on the Arthur map outline).
 ### Hand-made search titles and pictures in the text for battle pages (30 Nov 2026)
 - `SEO` in `src/battlepages.py`: `{"<battle id>": dict(title=, desc=, about=[...])}` replaces the made-up title (" · History of Wales" is added), the description (keep under 155 characters) and the JSON-LD `about` list.
 - A battle write-up (`LONG[...]` in `src/battle_long*.py`) can carry `figs` and put `"!! key"` in its text; set `top="g:place-<id>"` to keep the old picture behind the title, or the first fig takes its place.

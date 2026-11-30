@@ -1631,3 +1631,13 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .shop-note{color:var(--muted);max-width:46rem;line-height:1.6;margin:.2rem 0 1.2rem}
 .shop-soon{display:inline-block;margin-top:.6rem!important;padding:.25rem .7rem;border:1px dashed var(--e-kings);border-radius:999px;color:var(--e-kings)!important;font:600 .72rem var(--f-mono);letter-spacing:.06em}
 .people .pp-rest { grid-column: 1 / -1; line-height: 2; margin: .5rem 0 0 }
+/* Roman Wales map (build.py roman_map, src/roman_wales.py) */
+.rw-mapfig { margin: 1rem 0 }
+.rw-mapfig figcaption { font-size: .92rem; color: var(--muted, #aab); margin-top: .8rem }
+.ar-map .rw-road { fill: none; stroke: #c9a227; stroke-width: 2.2; stroke-dasharray: 6 4; opacity: .75 }
+.ar-pin.rw-fort circle, .rw-list li.rw-fort::before { fill: #6b7385; background: #6b7385 }
+.ar-pin.rw-town circle, .rw-list li.rw-town::before { fill: #c9a227; background: #c9a227; color: #1a1a1a }
+.ar-pin.rw-mine circle, .rw-list li.rw-mine::before { fill: #2f7fc1; background: #2f7fc1 }
+.ar-pin.rw-town text { fill: #1a1a1a }
+.rw-list { font-size: .95rem; gap: .2rem }
+.rw-list li { padding: .35rem .5rem }

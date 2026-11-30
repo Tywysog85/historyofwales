@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Roman Wales: Caradog, the Silures and Four Centuries Beside Rome", "Cymru Rufeinig: Caradog, y Silwriaid a Phedair Canrif Ochr yn Ochr â Rhufain",
+     "The Roman Wales chapter is now a full sixteen-minute story in English and Cymraeg: Caradog’s stand and his words to Claudius, the Silures who beat a legion, Môn and the druids, Caerleon, Caerwent and Carmarthen, Sarn Helen, the gold of Dolaucothi, the Latin words Cymraeg kept, Julius and Aaron, Macsen Wledig, and a new map of the Roman forts, roads and towns.",
+     "Mae pennod Cymru Rufeinig bellach yn stori lawn un munud ar bymtheg yn Saesneg a Chymraeg: safiad Caradog a’i eiriau wrth Clawdiws, y Silwriaid a drechodd leng, Môn a’r derwyddon, Caerllion, Caer-went a Chaerfyrddin, Sarn Helen, aur Dolau Cothi, y geiriau Lladin a gadwodd y Gymraeg, Iŵl ac Aaron, Macsen Wledig, a map newydd o’r caerau, y ffyrdd a’r trefi Rhufeinig.",
+     "era-roman.html"),
     ("2026-11-30", "Rebecca’s Daughters and the Newport Chartists: More of the Story", "Merched Beca a Siartwyr Casnewydd: Rhagor o’r Hanes",
      "The Rebecca Riots grow in English and Cymraeg: the Mermaid gate at St Clears, the great meeting of three thousand on Mynydd Sylen, the night fight at the Pontarddulais gate, Hugh Williams the farmers’ lawyer, and the commission that led to the law of 1844. The Newport Rising adds the print of the Westgate and its mayor, who later answered the Blue Books.",
      "Mae Helyntion Beca’n tyfu yn Saesneg a Chymraeg: clwyd y Mermaid yn Sanclêr, y cyfarfod mawr o dair mil ar Fynydd Sylen, yr ymladd nos wrth glwyd Pontarddulais, Hugh Williams cyfreithiwr y ffermwyr, a’r comisiwn a arweiniodd at gyfraith 1844. Mae Gwrthryfel Casnewydd yn ychwanegu print y Westgate a’i faer, a atebodd y Llyfrau Gleision yn ddiweddarach.",
