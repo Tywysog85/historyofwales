@@ -81,7 +81,7 @@ def report(sc, prev, goat):
     out.append("## What people searched for")
     for s in sc["searches"][:10]:
         c = f", {s['clicks']} clicked" if s["clicks"] else ""
-        out.append(f"- \"{s['search']}\": seen {s['impressions']} times, place {s['position']}{c}")
+        out.append(f"- \"{s['search']}\": seen {n(s['impressions'], 'time')}, place {s['position']}{c}")
     out.append("")
 
     out.append("## Pages Google showed most")
@@ -132,7 +132,7 @@ def report(sc, prev, goat):
         out.append("- Devices: " + ", ".join(f"{k.title()} {v['impressions']} seen, {v['clicks']} clicks" for k, v in dv.items()) + ".")
     cy = [p for p in sc["pages"] if p["page"].startswith("/cy/")]
     if cy:
-        out.append(f"- Welsh pages: {sum(p['impressions'] for p in cy):,} of the {tw['impressions']:,} times seen, {sum(p['clicks'] for p in cy)} clicks.")
+        out.append(f"- Welsh pages: {len(cy)} of the {len(sc['pages'])} pages Google showed, {n(sum(p['clicks'] for p in cy), 'click')}.")
     out.append("")
 
     out.append("## Suggestions")
