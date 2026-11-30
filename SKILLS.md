@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Lifelike dragon fire (30 Nov 2026)
+- `flames()` in `src/app.js` paints the home dragon's fire on its small canvas (320x128, handed to `hero3d.js` as a glowing sheet; no bundle rebuild needed). It is ~64 soft "puffs" that fly out, grow and cool white→yellow→orange→red (pre-drawn gradient pictures, stamped with `drawImage` and `lighter` blending), a ragged two-pass core tongue (wide soft + narrow bright, so the edge looks soft without a blur filter) and ~22 sparks that drift up.
+- Turbulence is `wob()` (three sines at unrelated speeds); keep every puff inside ±31 units or it is cut off at the canvas edge. The firelight on the dragon flickers via `fireGlow()` passed as `fire` to `HCD3.frame`.
+- Try changes fast without the 3D: draw `flames()` on a plain page with Playwright (no WebGL), then check the real page with `?sky=night&fire=1` under swiftshader. Cost ~0.25 ms a frame, only while it breathes.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
