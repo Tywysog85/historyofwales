@@ -97,7 +97,6 @@ events/llanwddyn-drowned-for-liverpool
 events/lloyd-george-elected
 events/llywelyn-wins-at-aberconwy
 events/mac-strikes-at-tryweryn
-events/macsen-wledig
 events/madogs-voyage-in-print
 events/melangell-at-pennant
 events/mon-is-saved-by-boudica
@@ -321,7 +320,6 @@ people/llwchaiarn
 people/llwyd-fab-cil-coed
 people/llywarch-hen
 people/mabon
-people/macsen-wledig
 people/madog-ap-maredudd
 people/madog-ap-uthr
 people/malo
