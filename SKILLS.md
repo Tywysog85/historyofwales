@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Checking a historical fact across the whole site (30 Nov 2026)
+For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
+
 ### Adding a YouTube channel when watch pages are blocked (29 Nov 2026)
 `yt-dlp --flat-playlist -J <channel>/videos` still lists ids, titles and lengths, but watch pages now answer the cloud with Google's "sorry" page, so dates come only from the RSS feed (`feeds/videos.xml?channel_id=`, newest 15); older videos go in with no `date` (the page then shows only the length). Leave out non-history videos, add the blurb to `VIDEO_BLURBS`, and change "five/six channels" wording in `videos_page()`.
 
