@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Site search: misspellings and famous names (30 Nov 2026)
+- `src/static/search.js`: `ALIAS` puts old or wrong spellings right ("cultch" → Culhwch, "eisteddford"); a word with no hits takes the nearest site word (2 letters off from 6 letters up).
+- `PIN` sends a well-known name that isn't in a page's title to that page first ("Llewelyn the Last", "ein Llyw Olaf" → Llywelyn ap Gruffudd); keys are the plain words after `ALIAS`, without "the"/"of".
+- Test against a built site: serve `_site`, open the search box with Playwright, type, read `.sx-list a` (copy `src/static/search.js` over `_site/search.js` to try a change without a rebuild).
+
 ### Tidying the notes so threads read less (30 Nov 2026)
 Every thread reads `CLAUDE.md` and often `SKILLS.md`, `TODO.md`, `notes/master-list.md`: keep them short. Move old "New skills" entries word for word to the end of `notes/skills-archive.md` with a Python script that also appends `- <heading>: lines A–B` to `notes/skills-index.md` (check with `sed -n A,Bp`). One open-jobs list (`notes/master-list.md`); `TODO.md` holds only detail the list points to. Never drop a rule: shorten wording or point to `EDITORIAL.md`.
 
@@ -116,6 +121,7 @@ Every thread reads `CLAUDE.md` and often `SKILLS.md`, `TODO.md`, `notes/master-l
 
 ### Coflein and Commons from the cloud, through the PC's built-in browser (30 Nov 2026)
 Coflein and Wikimedia Commons answer the cloud with 403/429, but the Claude desktop app's built-in browser on Ifan's PC reads them (no approval prompt needed). Coflein: navigate to `https://coflein.gov.uk/en/site/<NPRN>/` and read the page text. Commons: on any commons.wikimedia.org page, run a JS `fetch` of the API (`generator=search&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=Artist|LicenseShortName&origin=*`) to list file, author, licence and size in one go; use them as `"c:<file>"` with an `EXTRA` line in `src/pictures.py` (the PC fetcher keeps a copy later). New hub pages copy `src/palaces.py` (cards on top, story below; own `rp-` cites gathered by `src/place_long.py`).
+
 ### Hillfort pages, and reading Coflein and Commons when the cloud is blocked (30 Nov 2026)
 A ten-minute hillfort page is a place page: `_p(...)` in `src/places2.py` plus `src/place_long_hillfort_<id>.py`, listed in `HILLFORTS` in `src/place_long.py` (Mynydd y Gaer first). Coflein and the Commons API refuse the cloud; with Ifan's PC linked, open them in the built-in browser (`Claude_Browser__navigate` then `get_page_text`). Coflein search: `coflein.gov.uk/en/search?term=<name>`. Commons pictures near a fort: run `fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=geosearch&ggscoord=<lat>|<lon>&ggsradius=2500&ggsnamespace=6&prop=imageinfo|coordinates&iiprop=extmetadata|size')` with `javascript_tool` and check each file's coordinates (several hills share a name). A "c:<file>" picture needs its credit in `EXTRA` in `src/pictures.py`.
 
