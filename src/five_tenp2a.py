@@ -477,3 +477,6 @@ ADD["place:caerdrewyn"] = dict(
         "Yn y Rhug, lle daliwyd Gruffudd ap Cynan, cododd y Cyrnol William Salesbury, a gofir fel yr Hen Hosanau Gleision, a ddaliodd Gastell Dinbych am chwe mis dros y brenin yn y Rhyfel Cartref, gapel preifat yn 1637. Mae ei du mewn cyntaf wedi goroesi bron yn gyfan, gyda tho cerfiedig a phaentiedig, angylion pren wedi eu torri allan, a meinciau wedi eu cerfio â bwystfilod ac adar.[[cite:oc-rug-cadw,oc-rug-visit]] Uwchlaw’r cyfan, mae Caer Drewyn yn gwylio cyfarfod y dyffrynnoedd o hyd, lle daeth hanesion brenin caeth, dau dywysog o’r enw Owain a dyffryn ar dân i gyd ynghyd.",
     ],
 )
+
+# Caer Drewyn is being written up by the hillforts work: leave it to that
+ADD.pop("place:caerdrewyn", None)
