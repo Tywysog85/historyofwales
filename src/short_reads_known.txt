@@ -72,7 +72,6 @@ events/a-society-for-welsh-in-the-schools
 events/a-university-for-wales
 events/a-welsh-grammar-in-milan
 events/a-welsh-king
-events/aberfan
 events/aberfans-money-returned
 events/an-act-for-the-bible-in-welsh
 events/an-english-prince-of-wales
