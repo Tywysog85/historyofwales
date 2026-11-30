@@ -1,9 +1,11 @@
 {
  "branch": "weekly-only",
- "wait_for_5min": true,
+ "wait_for_5min": false,
  "en": "azure:en-GB-AdaMultilingualNeural+cy2",
  "cy": "azure:cy-GB-AledNeural",
- "only": [],
+ "only": [
+  "coal"
+ ],
  "redo": false,
  "max_pounds": 0,
  "max_chars": 85000,
@@ -598,5 +600,8 @@
   "place-stadiwm",
   "place-wmc",
   "place-botanic"
+ ],
+ "just": [
+  "coal"
  ]
 }

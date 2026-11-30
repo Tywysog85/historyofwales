@@ -15,6 +15,7 @@ Which voice reads each language, and what to make, is set in tools/listen_reques
     "pages":      which pages are read aloud, as patterns: ["event-*", "person-iolo-morganwg"]. Their words come from
                   _listen/pages.json, which the build writes (LISTEN_PAGES_ONLY=1 python3 build.py makes only that).
                   Each kind and language has its own release (listen-person-en ...), as a release holds 1000 files.
+    "just":       ids to make, and nothing else (overrides "pages"; with "only" set to the same ids they are remade)
     "redo":       true makes every file again (after changing the voice)
     "sample":     {"id": "glyndwr", "sections": 2, "voices": [...]} for listening tests, or null
 
@@ -388,7 +389,10 @@ def ready(x, req):
 def jobs():
     """Every (id, lang) whose file is missing, out of date, read by another voice, or asked for again."""
     req, out, by_id = request(), [], everything()
-    for x in list(F.STORIES) + [by_id[k] for k in wanted_pages() if ready(by_id[k], req)]:
+    todo = list(F.STORIES) + [by_id[k] for k in wanted_pages() if ready(by_id[k], req)]
+    if req.get("just"):  # "just": these ids and nothing else (e.g. one long read re-recorded on its own)
+        todo = [by_id[k] for k in req["just"] if k in by_id]
+    for x in todo:
         for lang in ("en", "cy"):
             key = req.get(lang)
             if not key:
