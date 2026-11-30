@@ -354,3 +354,11 @@ import mabinogi_tales2 as _T2, mabinogi_tales3 as _T3  # the native tales; the r
 TALES = TALES + _T2.TALES + _T3.TALES
 
 BY_ID = {t["id"]: t for t in TALES}
+
+# Five-minute top-ups (src/five_*.py, kind "mabinogion", key = the tale id; 30 Nov 2026): added to the end of the guide
+import five as _five  # noqa: E402
+for _k, _v in _five.adds("mabinogion").items():
+    if _k not in BY_ID:
+        raise SystemExit(f"src/five_*.py: mabinogion '{_k}' has no tale in src/mabinogi_tales*.py")
+    BY_ID[_k]["pEn"] = list(BY_ID[_k]["pEn"]) + list(_v["en"])
+    BY_ID[_k]["pCy"] = list(BY_ID[_k]["pCy"]) + list(_v["cy"])
