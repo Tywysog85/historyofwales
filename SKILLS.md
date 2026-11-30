@@ -106,6 +106,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Hand-made search titles and pictures in the text for battle pages (30 Nov 2026)
+- `SEO` in `src/battlepages.py`: `{"<battle id>": dict(title=, desc=, about=[...])}` replaces the made-up title (" · History of Wales" is added), the description (keep under 155 characters) and the JSON-LD `about` list.
+- A battle write-up (`LONG[...]` in `src/battle_long*.py`) can carry `figs` and put `"!! key"` in its text; set `top="g:place-<id>"` to keep the old picture behind the title, or the first fig takes its place.
+- Facts from pasted research: check each against a proper source first (DWB, inquest papers on People's Collection, town council local histories all fetch from the cloud with curl). The Rebecca material had Shoni and Dai caught at Pontarddulais: wrong (John Hughes, David Jones, John Hugh were).
+
 ### Daily Dictionary people and Coflein sites batch (30 Nov 2026)
 Lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md`; helper brief `/mnt/project-files/dwb-coflein/helper-brief.md`. Texts come from the PC by Remote Control into `_research/<day>/` (the Dictionary A–Z browse pages give article ids; Coflein gives scripts a 403, its built-in browser works; Commons wants ~8 s between requests). Skip anyone with no Dictionary article of their own (mark `- [~]`). Cadw sites keep the id `src/visitplan.py` already gives them; swap the `c-` stop for the new page. Launch worktree helpers from inside the repo folder (from `/home/user` they fail: "not in a git repository"). A running Remote Control session can't be sent new jobs from the thread: ask for pictures with `tools/pc_jobs.json` (`"do": ["photos"]`) and delete it before merging.
 

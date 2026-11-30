@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Rebecca’s Daughters and the Newport Chartists: More of the Story", "Merched Beca a Siartwyr Casnewydd: Rhagor o’r Hanes",
+     "The Rebecca Riots grow in English and Cymraeg: the Mermaid gate at St Clears, the great meeting of three thousand on Mynydd Sylen, the night fight at the Pontarddulais gate, Hugh Williams the farmers’ lawyer, and the commission that led to the law of 1844. The Newport Rising adds the print of the Westgate and its mayor, who later answered the Blue Books.",
+     "Mae Helyntion Beca’n tyfu yn Saesneg a Chymraeg: clwyd y Mermaid yn Sanclêr, y cyfarfod mawr o dair mil ar Fynydd Sylen, yr ymladd nos wrth glwyd Pontarddulais, Hugh Williams cyfreithiwr y ffermwyr, a’r comisiwn a arweiniodd at gyfraith 1844. Mae Gwrthryfel Casnewydd yn ychwanegu print y Westgate a’i faer, a atebodd y Llyfrau Gleision yn ddiweddarach.",
+     "story-rebecca-riots.html"),
     ("2026-11-30", "The Catholic Cathedrals of Wales: Cardiff, Wrexham and Swansea", "Eglwysi Cadeiriol Catholig Cymru: Caerdydd, Wrecsam ac Abertawe",
      "Three new ten-minute pages in English and Cymraeg: St David’s Metropolitan Cathedral in Cardiff, named for the patron saint of Wales and rebuilt after the bombs of 1941; Our Lady of Sorrows in Wrexham, with the shrine of St Richard Gwyn; and St Joseph’s on Greenhill in Swansea, built by the Benedictines.",
      "Tair tudalen ddeng munud newydd yn Saesneg a Chymraeg: Eglwys Gadeiriol Fetropolitan Dewi Sant yng Nghaerdydd, a enwyd ar ôl nawddsant Cymru ac a ailgodwyd wedi bomiau 1941; Mair Ofidus yn Wrecsam, gyda chysegrfa Sant Richard Gwyn; a Sant Joseff ar Greenhill yn Abertawe, a godwyd gan y Benedictiaid.",
