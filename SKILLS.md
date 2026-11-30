@@ -107,6 +107,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Reading a Search Console "Crawled - currently not indexed" export (30 Nov 2026)
+- Unzip the export into its own folder; `Table.csv` is URL + last crawled (capped at 1,000 rows), `Chart.csv` the count by day. Count rows by `/en|cy/<section>` to see which kinds Google skips.
+- Compare each Cymraeg page with its English twin in `_site` (share of 5-word runs on both): over 60% means Google sees two copies. Old books and poems (`library-`, `text-`) now give their Cymraeg copy a canonical to the English page, no hreflang, and leave it out of the sitemap (`src/welshpages.py` `SAME_WORDS_KINDS`, `src/seo.py`).
+- Sitemap dates use `_fingerprint3` (`src/seo.py`): the page's own words only, not the Read Next / Nearby rows, byline box or book card, so a new page elsewhere no longer re-dates every page.
+- "Crawled - currently not indexed" on a young site is mostly Google waiting: say so; Validate Fix only after a change has gone live.
+
 ### The forum and YesCymru News (30 Nov 2026)
 Ifan's GitHub account is flagged, so his repo (and any GitHub Discussions/giscus forum) is hidden from the public: logged-out `raw.githubusercontent.com` gives 404. So the forum runs on the quiz Worker instead (`worker/src/forum.js`, Durable Object `Forum`, secret `FORUM_KEY`); every message waits for Ifan at `<worker>/forum/admin?key=…`. Page: `src/forum.py` + `src/static/forum.js`, address from `FORUM_URL` or `LEADERBOARD_URL`.
 Test it for real: `npx wrangler dev --local` in `worker/` (needs `python3 src/weeklyquiz.py worker` and `worker/.dev.vars` with `FORUM_KEY=…`), build with `FORUM_URL=http://127.0.0.1:8787`, serve `_site` on 127.0.0.1:8000 (an allowed CORS origin).
