@@ -7134,6 +7134,7 @@ import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
 import region_rule as REGION  # noqa: E402  (north-east Wales (Clwyd) and the rest)
+import placename_rule as PLN  # noqa: E402  (English place names on English pages, Ifan 30 Nov 2026)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
 import timetag as TIMETAG  # noqa: E402  (<time> only for real dates: src/timetag.py)
@@ -7301,6 +7302,9 @@ def main():
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
     print(REGION.report())
+    pages = {name: PLN.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # English place names on English pages (src/placename_rule.py, Ifan 30 Nov 2026)
+    if PLN.report():
+        print(PLN.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
