@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "English beside the Red Book’s histories and Dagrau yr Awen", "Saesneg wrth ochr hanesion y Llyfr Coch a Dagrau yr Awen",
+     "The Library’s Red Book histories, the fall of Troy in Ystorya Dared, the Chronicle of the Saxons, the count of years from Gwrtheyrn and Arthur’s victory at Badon to King John, and the Prophecy of the Eagle, now have a new English translation beside the medieval Welsh; so does Iolo Morganwg’s elegy for Lewis Hopcyn, Dagrau yr Awen.",
+     "Mae gan hanesion y Llyfr Coch yn y Llyfrgell, cwymp Troea yn Ystorya Dared, Brut y Saesson, cyfrif y blynyddoedd o oes Gwrtheyrn a buddugoliaeth Arthur ym Maddon hyd y Brenin Ieuan, a Phroffwydoliaeth yr Eryr, gyfieithiad Saesneg newydd wrth ochr y Gymraeg ganoloesol bellach; felly hefyd farwnad Iolo Morganwg i Lewis Hopcyn, Dagrau yr Awen.",
+     "library-red-book-histories.html"),
     ("2026-11-30", "The Welsh Guards at Monte Cassino, 1944", "Y Gwarchodlu Cymreig yn Monte Cassino, 1944",
      "A full page in English and Cymraeg on the 3rd Battalion, Welsh Guards, at Monte Cassino in 1944: the Gustav Line, Monte Cerasola, the ruins of the town, Operation Diadem and Monte Piccolo, and the graves in the Commonwealth cemetery; and more on Geraint son of Erbin in the Mabinogion.",
      "Tudalen lawn yn Saesneg a Chymraeg am 3ydd Bataliwn y Gwarchodlu Cymreig yn Monte Cassino yn 1944: Llinell Gustav, Monte Cerasola, adfeilion y dref, Ymgyrch Diadem a Monte Piccolo, a’r beddau ym mynwent y Gymanwlad; a rhagor am Geraint fab Erbin yn y Mabinogion.",

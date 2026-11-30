@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### A new English beside a Welsh-only Library book (30 Nov 2026)
+- Fill each part's `english` list in `src/library_texts/<book>.json`, one English paragraph per Welsh paragraph, `## ` headings and verse line breaks matching (check counts with python); helpers write `@@`-separated text files that a script merges.
+- On the book in `src/library.py`: drop `welshOnly`, add `newEn=True` and `labEn=("A new English translation", "Cyfieithiad Saesneg newydd")`, an `("English", ...)` row in `ed`, and say so in `sumEn/Cy` and the last intro paragraph. `newEn` gives the right copyright line under the text.
+- Gaps in the Welsh (`[…]`) stay as the same gaps in the English; classical names in English form, Welsh names in Welsh form.
+
 ### Five-minute top-ups on every kind of page (30 Nov 2026)
 - `src/five_<batch>.py` now also takes `text:<id>` (old text pages; goes in before "The Whole Poem/Text/Manuscript"), `mabinogion:<tale id>`, `battle-new:<battle id>` (a first write-up for a battle with none), and `person:<id>` for people with only a short text (it starts from that text).
 - Run batches of 60–75 as 3 helpers × 20–25 pages. Copy `_site/en` and `_site/cy` to a scratch folder for the helpers' page reader, because each build wipes `_site`.
