@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Castell Henllys, the Iron Age Village Rebuilt", "Castell Henllys, Pentref Oes yr Haearn a Ailgodwyd",
+     "Castell Henllys is now a ten-minute read: the first village behind its fence, the band of stones across the neck, the burning gate, the return in the last days of Rome, and how Hugh Foster and Harold Mytum rebuilt the roundhouses on their own foundations.",
+     "Mae Castell Henllys bellach yn ddarlleniad deg munud: y pentref cyntaf y tu ôl i’w ffens, y rhes o gerrig ar draws y gwddf, y porth a losgodd, dychwelyd yn nyddiau olaf Rhufain, a sut yr ailgododd Hugh Foster a Harold Mytum y tai crwn ar eu sylfeini eu hunain.",
+     "place-castellhenllys.html"),
     ("2026-11-30", "The Museums of Wales: the National Slate Museum and National Museum Cardiff", "Amgueddfeydd Cymru: Amgueddfa Lechi Cymru ac Amgueddfa Genedlaethol Caerdydd",
      "A new Museums section, with full pages on the workshops at Gilfach Ddu saved by the Dinorwig quarry’s own engineer in 1969, and on the great museum in Cathays Park, its roof of sculptures, the Davies sisters’ Impressionists and the giant leatherback turtle of Harlech.",
      "Adran Amgueddfeydd newydd, gyda thudalennau llawn ar y gweithdai yng Ngilfach Ddu a achubwyd gan beiriannydd chwarel Dinorwig ei hun yn 1969, ac ar yr amgueddfa fawr ym Mharc Cathays, ei tho o gerfluniau, Argraffiadwyr y chwiorydd Davies a chrwban lledraidd anferth Harlech.",
