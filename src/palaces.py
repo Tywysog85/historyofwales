@@ -68,7 +68,7 @@ GROUPS = [
       "place-pentreifan.html", "place-tinkinswood.html", "place-brynceliddu.html"]),
     ("Gwent and Morgannwg", "Gwent a Morgannwg",
      ["place-caerleon.html", "place-caerwent.html", "place-portskewett.html", "place-mathern.html", "place-caerwrgan.html",
-      "place-dindryfan.html", "place-dinaspowys-fort.html", "place-cardiff-castle.html"]),
+      "place-dindryfan.html", "place-mynydd-y-gaer.html", "place-dinaspowys-fort.html", "place-cardiff-castle.html"]),
     ("Gwynedd", "Gwynedd",
      ["place-aberffraw.html", "place-llysrhosyr.html", "place-garthcelyn.html", "place-deganwy.html", "place-dinasemrys.html",
       "place-dolwyddelan.html"]),
