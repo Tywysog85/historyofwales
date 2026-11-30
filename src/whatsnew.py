@@ -8,6 +8,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Twenty-four more saints of Wales", "Pedwar ar hugain yn rhagor o saint Cymru",
+     "Twenty-four more saints now have pages of their own, each a five-minute read in English and Welsh, with their family, churches, wells and feast days: among them Sadwrn Farchog of Llansadwrn, Peblig of Llanbeblig, Madrun of Trawsfynydd, Sawyl, Saint David’s father Sant, Llywelyn of Y Trallwng, Edwen of Llanedwen and Tegiwg of Clynnog.",
+     "Mae gan bedwar ar hugain yn rhagor o saint eu tudalen eu hunain bellach, pob un yn ddarlleniad pum munud yn Saesneg a Chymraeg, gyda’u teulu, eu heglwysi, eu ffynhonnau a’u gwyliau: yn eu plith Sadwrn Farchog o Lansadwrn, Peblig o Lanbeblig, Madrun o Drawsfynydd, Sawyl, Sant tad Dewi Sant, Llywelyn o’r Trallwng, Edwen o Lanedwen a Thegiwg o Glynnog.",
+     "person-peblig.html"),
+    ("2026-11-30", "English beside the Red Book’s histories and Dagrau yr Awen", "Saesneg wrth ochr hanesion y Llyfr Coch a Dagrau yr Awen",
+     "The Library’s Red Book histories, the fall of Troy in Ystorya Dared, the Chronicle of the Saxons, the count of years from Gwrtheyrn and Arthur’s victory at Badon to King John, and the Prophecy of the Eagle, now have a new English translation beside the medieval Welsh; so does Iolo Morganwg’s elegy for Lewis Hopcyn, Dagrau yr Awen.",
+     "Mae gan hanesion y Llyfr Coch yn y Llyfrgell, cwymp Troea yn Ystorya Dared, Brut y Saesson, cyfrif y blynyddoedd o oes Gwrtheyrn a buddugoliaeth Arthur ym Maddon hyd y Brenin Ieuan, a Phroffwydoliaeth yr Eryr, gyfieithiad Saesneg newydd wrth ochr y Gymraeg ganoloesol bellach; felly hefyd farwnad Iolo Morganwg i Lewis Hopcyn, Dagrau yr Awen.",
+     "library-red-book-histories.html"),
+    ("2026-11-30", "Three Cathedrals: St Asaph, Bangor and Brecon", "Tair Eglwys Gadeiriol: Llanelwy, Bangor ac Aberhonddu",
+     "Full ten-minute pages in English and Cymraeg on three more cathedrals: St Asaph, where Geoffrey of Monmouth and William Morgan were bishops; Bangor, Deiniol’s church and the resting place of Gruffudd ap Cynan and Owain Gwynedd; and Brecon, the old priory of St John with its Golden Rood and Norman font.",
+     "Tudalennau deng munud llawn yn Saesneg a Chymraeg ar dair eglwys gadeiriol arall: Llanelwy, lle bu Sieffre o Fynwy a William Morgan yn esgobion; Bangor, eglwys Deiniol a gorweddfan Gruffudd ap Cynan ac Owain Gwynedd; ac Aberhonddu, hen briordy Sant Ioan gyda’i Grog Aur a’i bedyddfaen Normanaidd.",
+     "place-llanelwy.html"),
     ("2026-11-30", "The Welsh Guards at Monte Cassino, 1944", "Y Gwarchodlu Cymreig yn Monte Cassino, 1944",
      "A full page in English and Cymraeg on the 3rd Battalion, Welsh Guards, at Monte Cassino in 1944: the Gustav Line, Monte Cerasola, the ruins of the town, Operation Diadem and Monte Piccolo, and the graves in the Commonwealth cemetery; and more on Geraint son of Erbin in the Mabinogion.",
      "Tudalen lawn yn Saesneg a Chymraeg am 3ydd Bataliwn y Gwarchodlu Cymreig yn Monte Cassino yn 1944: Llinell Gustav, Monte Cerasola, adfeilion y dref, Ymgyrch Diadem a Monte Piccolo, a’r beddau ym mynwent y Gymanwlad; a rhagor am Geraint fab Erbin yn y Mabinogion.",
@@ -1844,6 +1856,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-peblig.html": ['people/sadwrn-farchog', 'people/noethon', 'people/llonio', 'people/cyfelach', 'people/madrun', 'people/afan-buellt', 'people/ceidio', 'people/peblig', 'people/ismael', 'people/sawyl', 'people/sant-ab-ceredig', 'people/caffo', 'people/tegiwg', 'people/cymorth', 'people/nefydd', 'people/aelrhiw', 'people/saeran', 'people/llywelyn-sant', 'people/merin', 'people/elaeth', 'people/edwen', 'people/cado', 'people/lleuci', 'people/caemen'],
     "text-canu-heledd.html": ['texts/canu-heledd', 'texts/pen-urien', 'texts/llywarch-a-maen', 'texts/lluest-cadwallon', 'texts/anrheg-urien'],
     "text-preiddeu-annwfn.html": ['texts/preiddeu-annwfn', 'texts/cad-goddau', 'texts/armes-prydein-fawr', 'texts/armes-prydein-fechan', 'texts/prif-gyfarch-taliesin', 'texts/cadair-teyrnon', 'texts/cadair-ceridwen', 'texts/edmyg-dinbych', 'texts/trawsganu-cynan-garwyn', 'texts/marwnad-cunedda', 'texts/marwnad-uthr-pendragon', 'texts/marwnad-dylan', 'texts/mabgyfreu-taliesin', 'texts/gwawd-lludd-y-mawr', 'texts/ymarwar-lludd-bychan', 'texts/cerdd-am-feib-llyr'],
     "text-y-gododdin.html": ['texts/y-gododdin', 'texts/pais-dinogad', 'texts/gwarchan-adebon', 'texts/gwarchan-cynfelyn', 'texts/gwarchan-maelderw', 'texts/gwarchan-tudfwlch', 'texts/gwaith-argoed-llwyfain', 'texts/gwaith-gwenystrad', 'texts/urien-yrechwydd', 'texts/canu-i-urien', 'texts/dadolwch-urien', 'texts/yspeil-taliesin', 'texts/eg-gorffowys', 'texts/marwnad-owain'],
