@@ -124,6 +124,9 @@ Phillimore's editions read free as archive.org `_djvu.txt`: Harleian 3859 geneal
 - Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.
 - A Welsh translation by a helper is checked item by item: same count, same `##`/`||`/`>`/`!!`/`->` prefixes, same `[[cite:]]` markers.
 - Cloud can't reach Coflein or the Commons API; read them in the PC's built-in browser (`get_page_text`, or `fetch()` to the Commons API in `javascript_tool`).
+### Excavation detail from Springer chapter abstracts (30 Nov 2026)
+For a site with a published dig monograph, `api.crossref.org/works?query=<site>` lists every chapter DOI. Each `link.springer.com/chapter/<DOI>` page opens from the cloud and its Abstract section gives the dig's findings chapter by chapter; cite each chapter as its own source. Open-access articles (`link.springer.com/article/...`) give full text. Used for Castell Henllys (Mytum 2013; Mytum and Meek 2020).
+
 ### Reading old Archaeologia Cambrensis digs from the cloud (30 Nov 2026)
 Welsh Journals (journals.library.wales) blocks the cloud and its page text will not load by script, but its **search results** show the OCR text of each matching page. In the built-in browser on Ifan's PC, search the report's title plus a few words you need (e.g. `"Dinas Emrys" Chi-Rho amphora`, year range set), and read the snippets with `get_page_text`. Cite the report (author, volume, year) with the search link. Used for Savory's Dinas Emrys (1960) and the Tre'r Ceiri digs of 1903 and 1906.
 
