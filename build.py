@@ -476,7 +476,7 @@ TAIL_JS = (f'<script src="site.js?v={_static_fp("site.js")}" defer></script>\n<s
            '<script>if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>\n'
            + (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n' if GOATCOUNTER else ""))
 
-LANG_BOOT = '<script>(function(){var h=document.documentElement;h.classList.add("js");setTimeout(function(){if(!window.__site)h.classList.add("rv-all")},2500);try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}try{if(localStorage.getItem("hc-read")==="dark")h.classList.add("read-dark")}catch(e){}})()</script>'
+LANG_BOOT = '<script>(function(){var h=document.documentElement;h.classList.add("js");setTimeout(function(){if(!window.__site)h.classList.add("rv-all")},2500);try{if(localStorage.getItem("hc-lang")==="cy"){h.classList.add("cy");h.lang="cy"}}catch(e){}})()</script>'
 # LANG_TOGGLE swaps the words in place. Only pages without a Welsh twin keep it (the 404 page); welshpages.split() swaps it
 # for links to the other language's address. The choice is saved only when a reader presses a button, never just by visiting.
 LANG_TOGGLE = '''<script>(function(){var d=document.documentElement;function s(l,k){d.classList.toggle("cy",l==="cy");d.lang=l;document.getElementById("lang-en").setAttribute("aria-pressed",l==="en");document.getElementById("lang-cy").setAttribute("aria-pressed",l==="cy");if(k)try{localStorage.setItem("hc-lang",l)}catch(e){}}
@@ -7046,7 +7046,7 @@ style += CITE.CSS
 style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
-style += read("reading.css")  # the calmer reading look: ivory page, dark page on a switch; bigger phone buttons (src/reading.css, 30 Nov 2026)
+style += read("reading.css")  # bigger phone buttons (src/reading.css, 30 Nov 2026; the ivory page was tried and taken off the same day, Ifan)
 
 
 def no_new_wikipedia():
