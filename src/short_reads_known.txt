@@ -90,7 +90,6 @@ events/a-society-for-welsh-in-the-schools
 events/a-university-for-wales
 events/a-welsh-grammar-in-milan
 events/a-welsh-king
-events/aberfan
 events/aberfans-money-returned
 events/an-act-for-the-bible-in-welsh
 events/an-english-prince-of-wales
@@ -116,7 +115,6 @@ events/caradog-fights-the-invasion
 events/caratacuss-last-stand
 events/cardiffs-first-dock
 events/cofiwch-dryweryn-across-wales
-events/colleges-at-cardiff-and-bangor
 events/copper-at-parys-mountain
 events/copper-at-parys-mountain-1768
 events/copper-bolts-for-the-navy

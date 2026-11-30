@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Bryn Celli Ddu, the Lord Rhys and 21 more pages grown to ten minutes", "Bryn Celli Ddu, yr Arglwydd Rhys a 21 tudalen arall wedi tyfu i ddeg munud",
+     "Twenty-three pages that readers and Google find most, now full ten-minute reads in English and Cymraeg: Bryn Celli Ddu, the Lord Rhys, Strata Florida, Tomen y Mur, Saint Pol, Branwen, Rheged, Maes Osfeilion, Mold Castle, Llywelyn’s rising of 1212, Glyndŵr’s rising, the Tripartite Indenture, the Silures, the Abergele Martyrs, Hen Wlad Fy Nhadau, Frances Hoggan, Barry Docks, Aberfan, the colleges at Cardiff and Bangor, Welsh industry, and the Seven Sages, the Third Triads and Cynddelw’s song for Efa.",
+     "Tair tudalen ar hugain y mae darllenwyr a Google yn eu cael fwyaf, bellach yn ddarlleniadau deg munud llawn yn Saesneg a Chymraeg: Bryn Celli Ddu, yr Arglwydd Rhys, Ystrad Fflur, Tomen y Mur, Sant Pol, Branwen, Rheged, Maes Osfeilion, Castell yr Wyddgrug, gwrthryfel Llywelyn yn 1212, gwrthryfel Glyndŵr, y Cytundeb Tridarn, y Silwriaid, Merthyron Abergele, Hen Wlad Fy Nhadau, Frances Hoggan, Dociau’r Barri, Aberfan, colegau Caerdydd a Bangor, diwydiant Cymru, a’r Saith Doethon, y Trioedd Trydydd a Rhieingerdd Efa Cynddelw.",
+     "event-bryn-celli-ddu.html"),
     ("2026-11-29", "St Illtud’s Church, where the saints went to school", "Eglwys Sant Illtud, lle’r aeth y saint i’r ysgol",
      "A new ten-minute read in English and Cymraeg on St Illtud’s Church at Llantwit Major: Illtud the Knight and the university of Britain, the saints who learnt there, the crosses of King Hywel and Abbot Samson, how Iolo Morganwg found the buried pillar of Samson in 1789, the two churches in one and the Galilee Chapel.",
      "Darlleniad deg munud newydd yn Saesneg a Chymraeg am Eglwys Sant Illtud yn Llanilltud Fawr: Illtud Farchog a phrifysgol Prydain, y saint a ddysgodd yno, croesau’r Brenin Hywel a’r Abad Samson, sut y cafodd Iolo Morganwg biler Samson wedi’i gladdu yn 1789, y ddwy eglwys yn un a Chapel Galilea.",

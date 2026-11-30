@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### Site search: misspellings and famous names (30 Nov 2026)
+- `src/static/search.js`: `ALIAS` puts old or wrong spellings right ("cultch" → Culhwch, "eisteddford"); a word with no hits takes the nearest site word (2 letters off from 6 letters up).
+- `PIN` sends a well-known name that isn't in a page's title to that page first ("Llewelyn the Last", "ein Llyw Olaf" → Llywelyn ap Gruffudd); keys are the plain words after `ALIAS`, without "the"/"of".
+- Test against a built site: serve `_site`, open the search box with Playwright, type, read `.sx-list a` (copy `src/static/search.js` over `_site/search.js` to try a change without a rebuild).
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 

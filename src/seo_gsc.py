@@ -1101,3 +1101,58 @@ D13 = {
     "person-john-jones-seryddwr.html": "A farm boy from Dwyran who loaded slate at Port Penrhyn, read Greek and Hebrew, and had his own hand-ground mirror silvered by George Calver.",
 }
 T.update(T13); D.update(D13)
+
+
+# Batch 14 (30 Nov 2026, thread "Make AI-feature Google pages 10-minute reads"): pages Google's AI answers and readers
+# found, brought to ten minutes, each with a title people want to click.
+T14 = {
+    "event-aberfan.html": "Aberfan Disaster 1966: The Village and Its Children",
+    "event-colleges-at-cardiff-and-bangor.html": "Cardiff and Bangor University Colleges, 1883–1884",
+    "topic-industry.html": "Welsh Industry: Coal, Iron, Slate, Copper and Wool",
+    "text-sages.html": "The Seven Sages of Rome in Welsh: Chwedleu Seith Doethon",
+    "text-third-triads.html": "Iolo Morganwg’s Third Series of Welsh Triads (1801)",
+    "text-rhieingerdd-efa.html": "Cynddelw’s Song for Efa: A 12th-Century Welsh Love Poem",
+    "event-the-tripartite-indenture.html": "Tripartite Indenture 1405: Glyndŵr’s Greater Wales",
+    "event-the-silures-defeat-a-legion.html": "The Silures Defeat a Roman Legion, AD 52",
+    "event-the-abergele-martyrs.html": "The Abergele Martyrs 1969: Alwyn Jones and George Taylor",
+    "event-hen-wlad-fy-nhadau.html": "Hen Wlad Fy Nhadau: Story of the Welsh National Anthem",
+    "event-glyndwrs-rising.html": "Owain Glyndŵr’s Rising 1400: The Great Welsh Revolt",
+    "event-frances-hoggan-doctor.html": "Frances Hoggan: First Welsh Woman Doctor (Zurich 1870)",
+    "event-bryn-celli-ddu.html": "Bryn Celli Ddu: Anglesey’s Midsummer Sunrise Tomb",
+    "event-barry-docks-open.html": "Barry Docks 1889: World’s Busiest Coal Port",
+    "person-yr-arglwydd-rhys.html": "The Lord Rhys: Prince of Deheubarth, Welsh Hero",
+    "person-pol.html": "Saint Pol Aurelian: Welsh Saint and Bishop of Léon",
+    "place-strataflorida.html": "Strata Florida Abbey: Burial Place of Welsh Princes",
+    "place-tomenymur.html": "Tomen y Mur: Roman Fort and Welsh Court in Ardudwy",
+    "legend-branwen.html": "Branwen: The Second Branch of the Welsh Mabinogi",
+    "kings-rheged.html": "Rheged: Urien and the Welsh Kingdom of the Old North",
+    "battle-mold-castle-taken.html": "Mold Castle Taken, 1146: Owain Gwynedd Wins the Alun",
+    "battle-llywelyns-rising-of-1212.html": "Llywelyn’s Rising of 1212: Gwynedd Wins Back the North",
+    "battle-maes-osfeilion.html": "Maes Osfeilion: The Welsh Drive the Vikings from Môn",
+}
+D14 = {
+    "event-aberfan.html": "On 21 October 1966 a coal tip buried Pantglas school: 144 died, 116 of them children. The rescue, the Tribunal, the tips and the 2025 law.",
+    "event-colleges-at-cardiff-and-bangor.html": "How Welsh quarrymen’s weekly pennies and a race between six towns founded the colleges at Cardiff and Bangor, and the University of Wales.",
+    "topic-industry.html": "Wales, the first industrial nation: Trevithick’s 1804 locomotive, Lucy Thomas’s steam coal, Tower Colliery and three World Heritage Sites.",
+    "text-sages.html": "A story told in 30 languages, made Welsh by Llewelyn the Priest: fourteen stories, the wolf and the shepherd’s dogs, and the Red Book copy.",
+    "text-third-triads.html": "The 126 triads printed in the Myvyrian Archaiology in 1801: Iolo’s papers, the Gorsedd’s ’Truth against the World’ and the men who printed them.",
+    "text-rhieingerdd-efa.html": "Cynddelw Brydydd Mawr’s maiden song for Efa, daughter of Madog ap Maredudd of Powys, kept in the Hendregadredd Manuscript found in a wardrobe.",
+    "event-the-tripartite-indenture.html": "How Owain Glyndŵr, Mortimer and Percy agreed in 1405 to share Britain, with Wales reaching the Severn and the Mersey, and what became of it.",
+    "event-the-silures-defeat-a-legion.html": "How the Silures of south-east Wales beat a Roman legion under Manlius Valens, wore out Ostorius, and gave their name to the Silurian rocks.",
+    "event-the-abergele-martyrs.html": "Two men of Abergele who died on the eve of the 1969 investiture, and the summer of protest, song and resistance across Wales.",
+    "event-hen-wlad-fy-nhadau.html": "Written in Pontypridd in January 1856 by Evan and James James: how Glan Rhondda became the Welsh anthem, from Llangollen 1858 to today.",
+    "event-glyndwrs-rising.html": "Proclaimed Prince of Wales at Glyndyfrdwy on 16 September 1400: Conwy, Hyddgen, Bryn Glas, Harlech and the parliaments of Owain’s Wales.",
+    "event-frances-hoggan-doctor.html": "Born in Brecon in 1843, Frances Hoggan gained her MD at Zurich in 1870, the first British woman with a European medical degree.",
+    "event-bryn-celli-ddu.html": "A 5,000-year-old passage tomb on Ynys Môn whose passage catches the midsummer sunrise, with new finds of rock art and a great cairn.",
+    "event-barry-docks-open.html": "Opened by David Davies in July 1889, Barry Docks shipped 11 million tons of coal in 1913 and turned a hamlet into a town of thousands.",
+    "person-yr-arglwydd-rhys.html": "How the Lord Rhys became justice of South Wales, won castles across Dyfed in 1189 and left sons who ruled the south.",
+    "person-pol.html": "The boy from Penychen who studied under Illtud, sailed to Brittany, rang the bell Hirglas and became the first bishop of Léon.",
+    "place-strataflorida.html": "The abbey of the Lord Rhys in the hills of Pumlumon: mother of abbeys, home of the chronicle and the princes’ chapter house.",
+    "place-tomenymur.html": "A Roman fort on Sarn Helen near Trawsfynydd that became Mur y Castell, where William Rufus and Henry I marched on Gwynedd.",
+    "legend-branwen.html": "Branwen daughter of Llŷr, the war in Ireland, the cauldron of rebirth and the head of Brân, told from the White Book of Rhydderch.",
+    "kings-rheged.html": "Urien of Rheged, Owain’s ravens, Rhydderch Hael at the Rock of Clyde and Kentigern, who carried the North’s faith to St Asaph.",
+    "battle-mold-castle-taken.html": "How Owain Gwynedd took Mold in 1146, and how the Welsh princes held the vale of the Alun until 1277.",
+    "battle-llywelyns-rising-of-1212.html": "How Llywelyn the Great joined the Welsh princes, allied with France and the pope, and won back the Perfeddwlad in 1212.",
+    "battle-maes-osfeilion.html": "How the sons of Rhodri drove Ingimund’s Norse fleet out of Anglesey, and why no Viking kingdom ever took root in Wales.",
+}
+T.update(T14); D.update(D14)

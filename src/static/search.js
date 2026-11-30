@@ -12,6 +12,7 @@
     howel: "hywel", howell: "hywel", hoel: "hywel", griffith: "gruffudd", griffiths: "gruffudd", gruffydd: "gruffudd", gruffyd: "gruffudd", griffin: "gruffudd", rees: "rhys", rice: "rhys", reese: "rhys",
     cadwallader: "cadwaladr", caradoc: "caradog", caractacus: "caradog caratacus", caratacus: "caradog", maximus: "macsen", merlin: "myrddin", gerald: "gerallt", giraldus: "gerallt", david: "dewi", davids: "dewi tyddewi",
     henry: "harri", tudor: "tudur", great: "fawr mawr", good: "dda", taffy: "dewi", boudicca: "buddug", boadicea: "buddug", vortigern: "gwrtheyrn", cunedda: "cunedda",
+    cultch: "culhwch", culch: "culhwch", kulhwch: "culhwch", kilhwch: "culhwch", culhwych: "culhwch", eisteddford: "eisteddfod", eistedfod: "eisteddfod", eisteddfodd: "eisteddfod",
     caernarvon: "caernarfon", carnarvon: "caernarfon", conway: "conwy", dolgelley: "dolgellau", llanelly: "llanelli", portmadoc: "porthmadog", aberdovey: "aberdyfi", dovey: "dyfi", towy: "tywi",
     snowdon: "wyddfa eryri", snowdonia: "eryri", anglesey: "mon", cardiff: "caerdydd", swansea: "abertawe", newport: "casnewydd", carmarthen: "caerfyrddin", brecon: "aberhonddu brycheiniog",
     brecknock: "brycheiniog", glamorgan: "morgannwg", powis: "powys", cardigan: "aberteifi ceredigion", pembroke: "penfro", monmouth: "mynwy", denbigh: "dinbych", wrexham: "wrecsam",
@@ -21,6 +22,12 @@
     mining: "mine mines miners colliery collieries coal glo", miners: "miner mining colliery coal glowyr", colliery: "collieries pit coal glofa", coalfield: "coal glo maes",
     glo: "glofa glofeydd glowyr glowr", glowyr: "glowr glo", mwyngloddio: "mwynglawdd mwyngloddiau", castles: "castle castell cestyll", cestyll: "castell", women: "woman menywod merched", menywod: "menyw merched",
     law: "cyfraith", laws: "cyfraith cyfreithiau", king: "brenin", prince: "tywysog", castle: "castell", battle: "brwydr", chapel: "capel", welsh: "cymraeg cymru wales", wales: "cymru welsh" };
+  /* Names people search by that are not in the page's title: that page goes first ("Llewelyn the Last", site searches 29 Nov 2026).
+     Keys are the plain words after the old spellings above are put right, with "the" and "of" taken out. */
+  var PIN = { "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
+    "last prince wales": "person-llywelyn-ap-gruffudd.html", "llywelyn ein llyw olaf": "person-llywelyn-ap-gruffudd.html", "ein llyw olaf": "person-llywelyn-ap-gruffudd.html",
+    "llyw olaf": "person-llywelyn-ap-gruffudd.html", "tywysog olaf": "person-llywelyn-ap-gruffudd.html", "llywelyn olaf": "person-llywelyn-ap-gruffudd.html",
+    "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html" };
   /* Soft, nasal and aspirate mutations undone, so "Gaerdydd", "Nghymru" or "Fangor" find Caerdydd, Cymru and Bangor. */
   var MUT = [["ngh", "c"], ["mh", "p"], ["nh", "t"], ["ng", "g"], ["ch", "c"], ["ph", "p"], ["th", "t"], ["dd", "d"], ["f", "b m"], ["g", "c"], ["b", "p"], ["d", "t"], ["l", "ll"], ["r", "rh"], ["m", "b"], ["n", "d"], ["", "g"]];
   var unmutate = function (w) {
@@ -134,7 +141,7 @@
       var w = alts[0], um = unmutate(w).filter(function (u) { return hits([u]); });
       if (um.length) { swapped.push(um[0]); return um; }
       if (w.length < 4) return alts;
-      var max = w.length >= 7 ? 2 : 1, near = null, nd = max + 1;
+      var max = w.length >= 6 ? 2 : 1, near = null, nd = max + 1;
       vocab.forEach(function (v) { var d = edits(w, v, max); if (d < nd) { nd = d; near = v; } });
       if (near) { swapped.push(near); return [near]; }
       return alts;
@@ -144,7 +151,11 @@
     meant = meant.replace(/ (the|of) /g, " ");  // "Llewellyn the Great" means Llywelyn Fawr
     var phrases = [typed, meant], w0 = typed.split(" ")[0];
     unmutate(w0).forEach(function (u) { phrases.push(u + typed.slice(w0.length)); });  // "Lywelyn ap Gruffudd" means Llywelyn
-    return run(groups, phrases);
+    var pin = PIN[meant] || PIN[typed] || PIN[meant.replace(/^(the|yr|y) /, "")];
+    var out = run(groups, phrases);
+    if (pin) { var at = -1; for (var i = 0; i < data.length; i++) if (data[i].u === pin) { at = i; break; }
+      if (at >= 0) out = [data[at]].concat(out.filter(function (x) { return x !== data[at]; })); }
+    return out;
   }
   /* ---------- before anything is typed: recent pages, things to try, and ways to browse (Ifan, 17 Nov 2026) ---------- */
   var RECENT = "hc-recent";
