@@ -111,6 +111,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.
 - Check: grep `_site` for `the south-west (Dyfed)` and read the sentences; 339 places in all after the change.
 
+### English place names on English pages (30 Nov 2026)
+`src/placename_rule.py` (run in build.py after the region rule, before Title Case) swaps Welsh forms for English ones in the words people read on English pages: text, link text, `<title>` and descriptions, never addresses. It walks the text like `src/cymraeg_rule.py` (reuses its tag and quote walker), so quotes, `<i>`, `<blockquote>`, `lang="cy"`, source lists and the Library are skipped. Glosses ("Cardiff (Caerdydd)", "the Cymraeg name Abertawe") and bardic names stay. To add a place, add `("Welsh", "English")` to `NAMES` (longer names first); `class="keep-place"` opts a span out. The build log line "English place names rule" lists the counts.
+### Checking a page's audio matches its text (30 Nov 2026)
+Run `python3 -c "import sys;sys.path[:0]=['tools','src','.'];import make_listen as M;x=M.everything()['coal'];print([(l,M.L.words_hash(x,l),M.L.MANIFEST['coal'][l]['hash']) for l in ('en','cy')])"` (swap `coal` for the page id; long reads are in `M.F.STORIES`). Matching hashes mean the recording reads today's words; a mismatch means it gets re-recorded at the next run. Then `curl -sI https://audio.historyofwales.cymru/listen/<id>-en.m4a` should answer 200 with the manifest's `bytes`.
+
 ### Reordering the Menu (30 Nov 2026)
 The Menu's side panel (phone and computer, English and Cymraeg) is `NAV_GROUPS` in `build.py`: one list of (address, English, Cymraeg) per heading, shown in list order. Move the tuples to reorder; a link may sit under two headings. The Twelve Ages link is `index.html#chapters` and always comes before Timeline. Check the order in a built page by listing the link texts after `Dechrau Yma` in any `_site/cy/` page.
 
