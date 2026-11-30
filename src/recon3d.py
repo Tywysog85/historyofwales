@@ -296,6 +296,45 @@ RECONS = [
                ("The Landmark Trust, the history of Llwyn Celyn", "https://www.landmarktrust.org.uk/search-and-book/historic-llwyn-celyn/history-of-llwyn-celyn/"),
                ("Heneb, Glyndyfrdwy Park, historic environment record", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT130095"),
                ("The Glyndyfrdwy site plaque, transcribed (page 4)", "https://castlewales.com/Wales%202006.pdf#page=4")]),
+    dict(id="aber", place="garthcelyn", era="medieval", mb=79, group="court",
+         title=("Garth Celyn in 1282", "Garth Celyn yn 1282"),
+         card=("Walk into Llywelyn the Last’s court at Aber on 11 November 1282, the day he wrote his answer to Archbishop Peckham.",
+               "Cerddwch i mewn i lys Llywelyn ein Llyw Olaf yn Aber ar 11 Tachwedd 1282, y diwrnod yr ysgrifennodd ei ateb i’r Archesgob Peckham."),
+         about=[
+             ("I made this 3D reconstruction of Garth Celyn myself. It shows the court of Llywelyn ap Gruffudd at Abergwyngregyn on "
+              "11 November 1282, the feast of St Martin, when he sent his answer to Archbishop John Peckham, dated “at Garth Celyn”: the "
+              "terms offered him, he wrote, endangered his people and his lands. You can walk up from the ford through the gatehouse, into "
+              "the limewashed hall with its four lions above the high table, and on to the chamber, the kitchen, the stable, the chapel, "
+              "the barn and the kiln, then follow the river up to Rhaeadr Fawr and out to the Lafan Sands. Across the river stands Pen y "
+              "Mwd, the old mound, with the stone hall found beside it.",
+              "Gwnes i’r ailgread 3D hwn o Garth Celyn fy hun. Mae’n dangos llys Llywelyn ap Gruffudd yn Abergwyngregyn ar 11 Tachwedd "
+              "1282, gŵyl Sant Martin, pan anfonodd ei ateb at yr Archesgob John Peckham, wedi’i ddyddio “yng Ngarth Celyn”: roedd y "
+              "telerau a gynigiwyd iddo, meddai, yn peryglu ei bobl a’i diroedd. Gallwch gerdded i fyny o’r rhyd drwy’r porthdy, i mewn "
+              "i’r neuadd wyngalchog a’i phedwar llew uwchben y bwrdd uchel, ac ymlaen i’r ystafell, y gegin, y stabl, y capel, yr "
+              "ysgubor a’r odyn, yna dilyn yr afon i fyny at Raeadr Fawr ac allan i Draeth Lafan. Ar draws yr afon saif Pen y Mwd, yr "
+              "hen domen, gyda’r neuadd gerrig a gafwyd wrth ei hymyl."),
+             ("The court stands on the Pen y Bryn terrace, where earthworks about 90 to 100 metres across are recorded, and the tour "
+              "also takes you to Tŷ’n y Mwd beside Pen y Mwd, where Gwynedd Archaeological Trust dug in 1993 and found a hall on stone "
+              "footings 11.2 by 8 metres inside, with finds of the 1200s and 1300s; the Royal Commission records that hall as the llys. "
+              "The hall, chamber, kitchen, stable, kennel, barn, kiln and privy are the buildings the Laws of Hywel Dda name at a "
+              "prince’s court, and Aber’s own dues of food and fodder explain the stores and the horses. Llys Rhosyr, rebuilt at St "
+              "Fagans, guided the open hall and its roof. The heights, the roofs, the gatehouse, the wall and the furnishings are my "
+              "reconstruction.",
+              "Mae’r llys yn sefyll ar deras Pen y Bryn, lle cofnodir gwrthgloddiau tua 90 i 100 metr ar draws, ac mae’r daith hefyd "
+              "yn mynd â chi i Dŷ’n y Mwd ger Pen y Mwd, lle bu Ymddiriedolaeth Archaeolegol Gwynedd yn cloddio yn 1993 a chael neuadd "
+              "ar sylfeini cerrig 11.2 wrth 8 metr y tu mewn, gyda darganfyddiadau o’r 1200au a’r 1300au; mae’r Comisiwn Brenhinol yn "
+              "cofnodi’r neuadd honno fel y llys. Y neuadd, yr ystafell, y gegin, y stabl, y cwndy, yr ysgubor, yr odyn a’r geudy yw’r "
+              "adeiladau y mae Cyfraith Hywel Dda yn eu henwi mewn llys tywysog, ac mae dyledion bwyd a phorthiant Aber ei hun yn "
+              "esbonio’r storfeydd a’r ceffylau. Bu Llys Rhosyr, a ailgodwyd yn Sain Ffagan, yn arweiniad i’r neuadd agored a’i tho. Fy "
+              "ailgread i yw’r uchderau, y toeau, y porthdy, y mur a’r dodrefn."),
+         ],
+         srcs=[("Royal Commission (Coflein), the llys at Aber, the house excavated at Pen y Mwd", "https://coflein.gov.uk/en/site/309171"),
+               ("Royal Commission (Coflein), the Pen y Bryn enclosure", "https://coflein.gov.uk/en/site/93697"),
+               ("Gwynedd Archaeological Trust, report 86: Tŷ’n y Mwd excavation and plans", "https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_086_compressed.pdf"),
+               ("Gwynedd Archaeological Trust, report 1562: the hall building sequence", "https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_1562_compressed.pdf#page=40"),
+               ("Cadw, North Wales and Snowdonia trail: Aber’s llys and maerdref", "https://cadw.gov.wales/sites/default/files/2019-05/North%20Wales%20Snowdonia%20National%20Park_EN.pdf#page=4"),
+               ("C. T. Martin (ed.), Registrum Epistolarum Fratris Johannis Peckham, vol. II, letter CCCLVII", "https://books.google.com/books?id=hSYBAAAAQAAJ"),
+               ("Amgueddfa Cymru, Llys Llywelyn, the medieval court at St Fagans", "https://museum.wales/collections/historic-buildings/19/Llys-Llywelyn--Medieval-Court/")]),
 ]
 BY_PLACE = {r["place"]: r for r in RECONS}
 BY_ID = {r["id"]: r for r in RECONS}

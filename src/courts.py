@@ -963,7 +963,7 @@ PAGE_OF = {"dinefwr": "court-dinefwr-tour.html", "sycharth": "court-sycharth-tou
            "glyndyfrdwy": "court-glyndyfrdwy-tour.html"}  # and his Glyndyfrdwy model /en/3d/glyndyfrdwy (27 Nov 2026)
 # When one of Ifan's own models replaces a tour, the old tour comes off the site (Ifan, 27 Nov 2026); its data stays here,
 # and its old addresses forward to his model (src/static/_redirects).
-RETIRED = ("dinefwr", "sycharth", "glyndyfrdwy")
+RETIRED = ("dinefwr", "sycharth", "glyndyfrdwy", "aber")  # aber: Ifan’s own Garth Celyn model took court-aber.html (30 Nov 2026)
 LIVE = [c for c in COURTS if c["id"] not in RETIRED]
 
 
