@@ -112,3 +112,14 @@ PLACE_PHOTOS.update({
  "brecon-cathedral": ("Brecon Cathedral - geograph.org.uk - 4251337.jpg", "Brecon Cathedral, once the priory church of St John the Evangelist", "Eglwys Gadeiriol Aberhonddu, eglwys priordy Sant Ioan yr Efengylydd gynt", "Philip Pankhurst, CC BY-SA 2.0"),
  "llangorse-crannog": ("Crannog at Llangorse Lake.jpg", "The crannog, Ynys Bwlc, on Llyn Syfaddan, the royal island of the kings of Brycheiniog", "Y crannog, Ynys Bwlc, ar Lyn Syfaddan, ynys frenhinol brenhinoedd Brycheiniog", "Qcne, CC0"),
 })
+
+# Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
+import importlib as _il
+for _i in range(1, 31):
+    try:
+        _m = _il.import_module("place_long_castle_b%02d" % _i)
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_castle_b%02d" % _i:
+            raise
+        continue
+    PLACE_PHOTOS.update(getattr(_m, "PHOTOS", {}))
