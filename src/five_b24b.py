@@ -631,35 +631,3 @@ ADD["person:john-henry-vivian"] = dict(
 )
 
 # ---------------------------------------------------------------- Llanelwy
-ADD["place:llanelwy"] = dict(
-    en=[
-        "## Bryn Paulin",
-        "The building has changed through the centuries, but the story of the place begins even before the saints. The hill on which the upper city stands, and the township of the cathedral, were called Bryn Paulin, and Samuel Lewis recorded that, from that name, from Roman coins found here and from a lookout on the hill called Bron y Wylfa, ‘the watch hill’, some writers thought that Suetonius Paulinus had camped here on his march to Môn.[[cite:f24b-lewis-asaph]]",
-        "## Cyndeyrn’s Monastery",
-        "Lewis tells how Cyndeyrn, driven from the north, was welcomed by Caswallon, uncle of Maelgwn Gwynedd, and given the land between the Elwy and the Clwyd. There he built a church of wood and a monastery said to have held 965 brethren, some given to teaching and the services of the church and the rest to labour.[[cite:t3a-lewis-stasaph]]",
-        "Maelgwn, whose court was at Deganwy, came to favour the house and endowed the see.[[cite:t3a-lewis-stasaph]] Asaph, a native of north Wales known for his piety, was buried in the cathedral, and his resting place there added greatly to its fame for holiness.[[cite:f24b-lewis-asaph]]",
-        "## Bishops of Llanelwy in War and Peace",
-        "Lewis gathered what the old writers said of the bishops after Asaph. A bishop of Llanelwy, he says, was among those who met Augustine in AD 601, and Chebur is said to have gone with the learned men who took the laws of Hywel Dda to Rome in AD 940.[[cite:f24b-lewis-asaph]]",
-        "When Henry II invaded in 1157, Owain Gwynedd camped for a time at a hamlet in the parish, afterwards called Cil Owain, ‘Owain’s retreat’, before he drew back to Bryn y Pin and came down from there to skirmish with the English.[[cite:f24b-lewis-asaph]]",
-        "In 1241 a peace between Henry III and Dafydd ap Llywelyn was signed for Dafydd by the bishops of Bangor and Llanelwy at Alnet, on the Elwy near the city. When war came again in 1247 both bishops stood with their own people; their churches were destroyed and their lands laid waste, so that they had to leave their sees and live on alms.[[cite:f24b-lewis-asaph]]",
-        "Lewis adds that a later bishop, Dafydd ab Owain, rebuilt the bishop’s palace and built a wooden bridge over the Clwyd, later rebuilt in stone and still called Pont Dafydd Esgob.[[cite:t3a-lewis-stasaph]]",
-        "## Music in the Cathedral",
-        "In modern times the cathedral has become a home of music too. In 1972 the composer William Mathias, one of the foremost Welsh composers of the twentieth century, founded the North Wales Music Festival at St Asaph, and he was its musical director until his death.[[cite:pm-wmat-dwb]]",
-        "From Cyndeyrn’s church of wood to William Morgan’s Bible and Mathias’s festival, the little cathedral on the Elwy has served the Cymry since the age of the saints.",
-    ],
-    cy=[
-        "## Bryn Paulin",
-        "Newidiodd yr adeilad dros y canrifoedd, ond mae hanes y lle’n dechrau hyd yn oed cyn y saint. Gelwid y bryn y saif y ddinas uchaf arno, a threfgordd yr eglwys gadeiriol, yn Bryn Paulin, a chofnododd Samuel Lewis fod rhai awduron, o’r enw hwnnw, o ddarnau arian Rhufeinig a gafwyd yma ac o wylfa ar y bryn a elwir Bron y Wylfa, yn tybio i Suetonius Paulinus wersylla yma ar ei daith i Fôn.[[cite:f24b-lewis-asaph]]",
-        "## Mynachlog Cyndeyrn",
-        "Mae Lewis yn adrodd sut y croesawyd Cyndeyrn, wedi’i yrru o’r gogledd, gan Gaswallon, ewythr Maelgwn Gwynedd, a chael y tir rhwng Elwy a Chlwyd. Yno cododd eglwys o bren a mynachlog y dywedir iddi ddal 965 o frodyr, rhai’n ymroi i ddysgu ac i wasanaethau’r eglwys a’r gweddill i lafur.[[cite:t3a-lewis-stasaph]]",
-        "Daeth Maelgwn, yr oedd ei lys yn Neganwy, i ffafrio’r tŷ a gwaddoli’r esgobaeth.[[cite:t3a-lewis-stasaph]] Claddwyd Asaff, brodor o ogledd Cymru a oedd yn enwog am ei dduwioldeb, yn yr eglwys gadeiriol, ac ychwanegodd ei orweddfan yno’n fawr at ei henw am sancteiddrwydd.[[cite:f24b-lewis-asaph]]",
-        "## Esgobion Llanelwy mewn rhyfel a heddwch",
-        "Casglodd Lewis yr hyn a ddywedodd yr hen awduron am yr esgobion wedi Asaff. Roedd esgob Llanelwy, medd ef, ymhlith y rhai a gyfarfu ag Awstin yn 601 OC, a dywedir i Chebur fynd gyda’r gwŷr dysgedig a aeth â chyfreithiau Hywel Dda i Rufain yn 940 OC.[[cite:f24b-lewis-asaph]]",
-        "Pan ymosododd Harri II yn 1157, gwersyllodd Owain Gwynedd am gyfnod mewn pentrefan yn y plwyf a elwid wedyn yn Gil Owain, cyn cilio i Fryn y Pin a disgyn oddi yno i ymladd â’r Saeson.[[cite:f24b-lewis-asaph]]",
-        "Yn 1241 llofnodwyd heddwch rhwng Harri III a Dafydd ap Llywelyn ar ran Dafydd gan esgobion Bangor a Llanelwy yn Alnet, ar lan Elwy ger y ddinas. Pan ddaeth rhyfel eto yn 1247 safodd y ddau esgob gyda’u pobl eu hunain; dinistriwyd eu heglwysi ac anrheithiwyd eu tiroedd, fel y bu raid iddynt adael eu hesgobaethau a byw ar elusen.[[cite:f24b-lewis-asaph]]",
-        "Ychwanega Lewis i esgob diweddarach, Dafydd ab Owain, ailgodi plas yr esgob ac adeiladu pont bren dros afon Clwyd, a ailgodwyd wedyn mewn carreg ac a elwir o hyd yn Bont Dafydd Esgob.[[cite:t3a-lewis-stasaph]]",
-        "## Cerddoriaeth yn yr eglwys gadeiriol",
-        "Yn yr oes fodern daeth yr eglwys gadeiriol yn gartref i gerddoriaeth hefyd. Yn 1972 sefydlodd y cyfansoddwr William Mathias, un o brif gyfansoddwyr Cymru yn yr ugeinfed ganrif, Ŵyl Gerdd Gogledd Cymru yn Llanelwy, a bu’n gyfarwyddwr cerdd arni hyd ei farw.[[cite:pm-wmat-dwb]]",
-        "O eglwys bren Cyndeyrn i Feibl William Morgan a gŵyl Mathias, mae’r eglwys gadeiriol fach ar lan Elwy wedi gwasanaethu’r Cymry ers oes y saint.",
-    ],
-)
