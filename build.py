@@ -81,6 +81,7 @@ import sets as SETS  # noqa: E402
 import seo as SEO  # noqa: E402  (search engine extras for every page)
 import added as AD  # noqa: E402  (when each item was added: newest first, "Just added" strips, "New" badges)
 import refs as REF  # noqa: E402  (further reading and references for every long read)
+import support as SUP  # noqa: E402  (Ko-fi and Patreon buttons, the Shop page: src/support.py)
 import bookshop as BKS  # noqa: E402  (Bookshop.org buy links for in-print books, src/bookshop.py)
 import refs2 as REF2  # noqa: E402  (the same for every other content page)
 import christianity as _CHR  # noqa: E402
@@ -536,7 +537,7 @@ NAV_GROUPS = [
     # Start Here first, ahead of the ages, so a newcomer meets it first on a phone (outside navigation review, Ifan 28 Nov 2026)
     ("Start Here", "Dechrau Yma", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Browse by topic", "Pori fesul pwnc"), ("explore-places.html", "Explore a place", "Archwilio lle"), ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"),
                          ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("browse.html", "Browse everything", "Pori popeth"),
-                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
+                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon"), ("shop.html", "Shop and support the site", "Siop a chefnogi’r wefan")]),
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
     # Nine headings after the ages (Ifan, 24 Nov 2026: "organise the menu better"), about 5 to 8 links each. Nothing was taken out:
@@ -799,7 +800,7 @@ def footer():
                f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. "
                "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
     return ('<footer class="site-foot"><div class="wrap"><div class="foot-top"><p class="big">Diolch<span>.</span></p>'
-            f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{follow_box("foot")}</div>'
+            f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{SUP.foot_box()}{follow_box("foot")}</div>'
             f'<div class="foot-cols">{eras_col}{col("Explore", "Archwilio", explore)}{col("Read", "Darllen", read)}{col("Play", "Chwarae", play)}</div>'
             f'<div class="foot-base"><span>{bi("History of Wales · Hanes Cymru", "Hanes Cymru · History of Wales")}</span>'
             f'<span>{bi("Sources are shown beside the claims they back and listed at the foot of each page. Dates marked c. are approximate. Original illustrations; photographs from Wikimedia Commons, credited on each page.", "Dangosir y ffynonellau wrth ymyl yr honiadau a gefnogant a’u rhestru ar waelod pob tudalen. Dyddiadau bras yw’r rhai a nodir c. Darluniau gwreiddiol; ffotograffau o Wikimedia Commons, gyda chydnabyddiaeth ar bob tudalen.")}</span></div><p class="foot-copy"><span class="l-en" lang="en">{copy_en}</span><span class="l-cy" lang="cy">{copy_cy}</span></p></div></footer>'
@@ -2803,11 +2804,11 @@ def story_page(x, i):
     others = related_ids(x)
     ids = head_ids(x)
     era = ERA[x["era"]]
-    meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p>'
+    meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p><p class="sup-by-p">{SUP.byline_link()}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="stories.html">{bi("Long reads", "Erthyglau")}</a>', "book", "Long read", "Erthygl", x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"])
             + f'<section class="article"><div class="wrap narrow">{meta}{LSN.player(x, e)}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
               + story_more_links(x)
-              + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
+              + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + SUP.end_card() + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
             + section(f'<div class="s-grid four">{story_next_row(x, others)}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
@@ -7027,6 +7028,11 @@ def main():
     pages["whatsnew.html"] = whatsnew_page()
     pages["about.html"] = AB.about_page()
     pages["accessibility.html"] = AB.accessibility_page()
+    pages["shop.html"] = page("shop.html", "Shop · History of Wales", "Prints of the 3D castles and old maps of Wales, and the long reads as ebooks, coming soon; and how to support the site on Ko-fi and Patreon.",
+                              hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Shop", "Siop", "The History of Wales Shop", "Siop Hanes Cymru",
+                                   "Prints of the 3D castles and the old maps of Wales, and the long reads as ebooks to keep, coming soon. Every sale will help keep the rest of the site free.",
+                                   "Printiau o’r cestyll 3D a hen fapiau Cymru, a’r erthyglau hir fel e-lyfrau i’w cadw, yn dod yn fuan. Bydd pob gwerthiant yn helpu i gadw gweddill y wefan am ddim.")
+                              + SUP.shop_main(PX.card_img), era="medieval", og_type="website")
     PCR.setup()   # picture credits: every picture's maker and licence (src/piccredits.py)
     pages["picture-credits.html"] = page("picture-credits.html", "Picture credits", "Every picture on History of Wales, with the person who made it and the licence it is shared under.", PCR.page_main(globals()), era="modern")
     pages["llys-rhosyr.html"] = LLYS.page()  # Llys Rhosyr in 3D (src/llys.py)
