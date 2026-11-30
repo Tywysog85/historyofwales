@@ -161,7 +161,6 @@ texts/geni-crist
 texts/glaswawd-taliesin
 texts/glasynys
 texts/gnawd-gwynt
-texts/gofyn-march
 texts/gogoneddog-arglwydd
 texts/gorhoffedd-hywel
 texts/gorwyn-blaen-onn
