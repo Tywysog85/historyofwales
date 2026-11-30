@@ -851,3 +851,73 @@ ADD["town:town-dyserth"] = dict(
         "Y golygfa o’r graig yw’r un a welai gwŷr Llywelyn yn haf 1263: Dyffryn Clwyd, yr arfordir a’r môr, a’r wlad yr oeddynt wedi’i hennill yn ôl i Wynedd. Islaw mae’r eglwys, y ffynnon a’r tŷ injan yn cario’r stori ymlaen, ond ar y graig hon y daeth y plwyf gyntaf i mewn i hanes Cymru.",
     ],
 )
+
+_c("t3pa-wynn-1468", _WY_S, _WY_T + ", pp. 54–55", _WY_BY,
+   ("In the sixth year of Edward IV Ieuan ap Robert ap Maredudd, with Dafydd ap Jenkin and other Lancastrian "
+    "captains, carried the war to the suburbs of Denbigh; Edward IV sent a great army to the mountain country and to "
+    "take Harlech, held by Dafydd ap Ieuan ab Einion; a Welsh rhyme dates the burning to 1468; the borough of "
+    "Llanrwst and the Vale of Conwy were burned ‘to cold coals’, the stones still showing the colour of the fire; "
+    "the story of the harp wrest at Henblas, and Henblas and Brynsyllty spared.",
+    "Yn chweched flwyddyn Edward IV aeth Ieuan ap Robert ap Maredudd, gyda Dafydd ap Siencyn a chapteiniaid "
+    "Lancastraidd eraill, â’r rhyfel at faestrefi Dinbych; anfonodd Edward IV fyddin fawr i’r wlad fynyddig ac i "
+    "gipio Harlech, a ddelid gan Ddafydd ap Ieuan ab Einion; dyddia rhigwm Cymraeg y llosgi i 1468; llosgwyd "
+    "bwrdeistref Llanrwst a Dyffryn Conwy yn farwor, a’r cerrig yn dal i ddangos lliw’r tân; hanes allwedd y "
+    "delyn yn Henblas, a Henblas a Brynsyllty’n cael eu harbed."),
+   _WY)
+_c("t3pa-wynn-gardd", _WY_S, _WY_T + ", pp. 56–57", _WY_BY,
+   ("Most freeholders of Llanrwst parish were said to descend from Ednyfed Fychan, in the townships of Tybrith and "
+    "Garthgarmon; Robin Iachwr, ‘the greatest antiquarie of our countrey’, carried a nosegay from Gwydir to the "
+    "chwarefa gampau (country games) at Gardd y Felin and gave it to Llyn ap Dafydd as the best gentleman there.",
+    "Dywedid bod y rhan fwyaf o rydd-ddeiliaid plwyf Llanrwst yn disgyn o Ednyfed Fychan, yn nhrefgorddau Tybrith "
+    "a Garthgarmon; aeth Robin Iachwr, yr hynafiaethydd mwyaf yn ei wlad, â phosi o Wydir i’r chwaraefa "
+    "gampau yng Ngardd y Felin a’i roi i Lyn ap Dafydd fel y bonheddwr gorau yno."),
+   _WY)
+
+ADD["town:town-llanrwst"] = dict(
+    en=[
+        "## Grass on Bryn y Boten",
+        "The valley that gave Wales its Bible had known hard years before it. Sir John Wynn of Gwydir, writing the history of his family, looked back to the war of Owain Glyndŵr, which began in 1400 and lasted fifteen years. It brought, he wrote, ‘such a desolation that greene grasse grew on the market place in Llanrwst, called Bryn y botten, and the deere fled into the church-yard, as it is reported’.[[cite:t3pa-wynn-grass]]",
+        "Wynn saw a purpose behind it. The waste, he wrote, came from Owain’s policy of bringing all things to waste, ‘that the English should find no strength, nor resting place’. A country laid so low could not be replanted in haste. In those days, he explained, Nant Conwy was not only wooded: all of Caernarfonshire, Merioneth and Denbighshire seemed to be but one forest with few people in it, and Nant Conwy, the seat of the wars, had the fewest of all.[[cite:t3pa-wynn-grass]]",
+        "## The Captain on the Rock",
+        "Some fifteen years after Owain’s war came the wars of York and Lancaster, and the valley was drawn in again. This country, Wynn wrote, being ‘the chiefest fastness of North Wales’, was kept by Dafydd ap Siencyn, a captain of the Lancastrian side, for fifteen years in the time of Edward IV. The king sent one captain after another against him, while he kept ‘his rocke of Carreg y Walch’.[[cite:t3pa-wynn-grass]]",
+        "The rock still stands across the river from the town. Samuel Lewis, in 1849, described the old mansion of Gwydir among its oak woods near the foot of a lofty precipice called Carreg y Gwalch, the rock of the falcon.[[cite:t3pa-lewis-llanrwst]] Among the captains who stood with Dafydd ap Siencyn was Ieuan ap Robert ap Maredudd, of Wynn’s own line, and in the sixth year of Edward IV they carried the war with fire and sword to the suburbs of Denbigh.[[cite:t3pa-wynn-1468]]",
+        "## The Year of the Fire",
+        "In return, Wynn wrote, Edward IV sent a great army to waste the mountain country of Caernarfon and Merioneth and to take the castle of Harlech, which Dafydd ap Ieuan ab Einion held for Henry, Earl of Richmond, and Jasper, Earl of Pembroke. The order was carried out to the full, and Wynn called on a Welsh rhyme as his witness.[[cite:t3pa-wynn-1468]]",
+        "‘Hardlech a Dinbech pob dor / Yn cunnev, Nanconway yn farwor, / Mil a phedwarcant mae Jor / A thrugain ag wyth rhagor.’ His editor gave its sense in English: at Harlech and Denbigh every house was in flames and Nant Conwy was in cinders, in the year fourteen hundred and sixty-eight after the birth of Christ.[[cite:t3pa-wynn-1468]]",
+        "The fire, Wynn wrote, consumed the whole borough of Llanrwst and all the Vale of Conwy besides ‘to cold coals’. In his own day the mark of it could still be seen, for the very stones of the ruins of many houses along his lands carried yet the colour of the fire.[[cite:t3pa-wynn-1468]]",
+        "## The Wrest of a Harp",
+        "Among the ashes Wynn kept a gentler memory. In the time of that expedition Ieuan ap Robert lay one night at Henblas, the house of Rhys ab Einion, whose wife Catherine, daughter of Robin Fychan, was his cousin. He had played on her harp the night before, ‘as the manner was in those days, to bring himselfe asleepe’, and setting out early before day he carried away on his finger the wrest, the iron key with which the strings were tuned.[[cite:t3pa-wynn-1468]]",
+        "He sent it back by a messenger, with word that he had not come into Denbigh land to take from his cousin so much as the wrest of her harp. By his means, Wynn wrote, neither her house nor any of her goods were harmed, and both her houses, Henblas and Brynsyllty, were spared when the vale around them burned.[[cite:t3pa-wynn-1468]]",
+        "Wynn also remembered the parish gathered in happier times. Robin Iachwr, ‘the greatest antiquarie of our countrey’, was once at Gwydir with Wynn’s grandfather when he set out for a chwarefa gampau, a day of country games, at Gardd y Felin in the parish of Llanrwst, where the whole country was assembled. The grandfather, holding a nosegay by chance, told him to give it to the best gentleman he saw there, on the credit of his skill, and Robin gave it before them all to Llyn ap Dafydd.[[cite:t3pa-wynn-gardd]]",
+        "## Hywel Coetmor’s Spearheads",
+        "The church that keeps Llywelyn’s coffin holds another warrior of the valley. Hywel Coetmor, Wynn’s editors noted, was captain of a hundred men of Denbighshire with the Black Prince at Poitiers in 1356, where John, King of France, was taken. For his heroic service in the French wars he was given new arms, a chevron between three silver spearheads stained red on a blue field, and he ‘lieth buried under a fair monument in Llanrwst church’.[[cite:t3pa-wynn-coetmor]]",
+        "His line went on to serve in the law as well as in arms, for his grandson Jeffrey Coetmor became a judge of the Common Pleas.[[cite:t3pa-wynn-coetmor]]",
+        "## Maenan and Llanrhychwyn",
+        "Llywelyn’s coffin came to Llanrwst by way of Maenan, down the vale. Lewis records that the first sure notice of the abbey there is from 1282, when Edward I, by the authority of Pope Nicholas, moved the Cistercian monks of Conwy to Maenan, confirmed their privileges and added to their lands, because he had chosen their old home for his castle at Conwy. At the Dissolution the abbey was worth £179 10s. 10d.; in 1563 it was granted to Elizeus Wynne, and by Lewis’s day only a small arch was left standing.[[cite:t3pa-lewis-maenan]]",
+        "Up in the hills above the vale, St Rhychwyn’s church at Llanrhychwyn, in a mountain parish a mile and a half from Llanrwst, stood among bare mountains and was said in Lewis’s day to be older than the saw and the plane. It kept old glass with a date that seemed to read MCCCCXXII, and it was said that Taliesin had lived near Llyn Geirionydd.[[cite:t3pa-lewis-llanrhychwyn]]",
+        "Grass on the market place, a captain on the falcon’s rock, a borough burned to cold coals and a harp key sent home: these are the years Sir John Wynn remembered between Llywelyn’s coffin and Salesbury’s books. Each time the town rose again at its crossing of the Conwy, proud enough to set itself beside Wales and England in its own old saying.",
+    ],
+    cy=[
+        "## Gwair ar Fryn y Boten",
+        "Roedd y dyffryn a roddodd ei Beibl i Gymru wedi gweld blynyddoedd caled cyn hynny. Wrth ysgrifennu hanes ei deulu, edrychodd Syr John Wynn o Wydir yn ôl ar ryfel Owain Glyndŵr, a ddechreuodd yn 1400 ac a barhaodd bymtheng mlynedd. Daeth â’r fath anrhaith, meddai, nes i wair glas dyfu ar farchnadfa Llanrwst, a elwid Bryn y Boten, ac i’r ceirw ffoi i’r fynwent, fel yr adroddir.[[cite:t3pa-wynn-grass]]",
+        "Gwelai Wynn fwriad y tu ôl i hyn. Deilliai’r anrhaith, meddai, o bolisi Owain o ddwyn popeth yn ddiffaith, fel na châi’r Saeson ‘no strength, nor resting place’. Ni ellid ailblannu gwlad a ddygwyd mor isel ar frys. Yn y dyddiau hynny, eglurodd, nid coediog yn unig oedd Nant Conwy: ymddangosai holl siroedd Caernarfon, Meirionnydd a Dinbych fel un fforest ag ychydig o bobl ynddi, ac yn Nant Conwy, maes y rhyfeloedd, yr oedd y lleiaf oll.[[cite:t3pa-wynn-grass]]",
+        "## Y capten ar y graig",
+        "Rhyw bymtheng mlynedd wedi rhyfel Owain daeth rhyfeloedd Iorc a Lancaster, a thynnwyd y dyffryn i mewn eto. Cadwyd y wlad hon, meddai Wynn, a hithau’n ‘the chiefest fastness of North Wales’, gan Ddafydd ap Siencyn, capten o blaid Lancaster, am bymtheng mlynedd yn amser Edward IV. Anfonodd y brenin un capten ar ôl y llall yn ei erbyn, tra cadwai ef ‘his rocke of Carreg y Walch’.[[cite:t3pa-wynn-grass]]",
+        "Saif y graig o hyd dros yr afon o’r dref. Disgrifiodd Samuel Lewis, yn 1849, hen blasty Gwydir ymhlith ei goed derw wrth droed clogwyn uchel a elwir Carreg y Gwalch.[[cite:t3pa-lewis-llanrwst]] Ymhlith y capteiniaid a safai gyda Dafydd ap Siencyn roedd Ieuan ap Robert ap Maredudd, o linach Wynn ei hun, ac yn chweched flwyddyn Edward IV aethant â’r rhyfel â thân a chleddyf at faestrefi Dinbych.[[cite:t3pa-wynn-1468]]",
+        "## Blwyddyn y tân",
+        "Yn dâl am hynny, meddai Wynn, anfonodd Edward IV fyddin fawr i anrheithio gwlad fynyddig Caernarfon a Meirionnydd ac i gipio castell Harlech, a ddaliai Dafydd ap Ieuan ab Einion dros Harri, iarll Richmond, a Siasbar, iarll Penfro. Cyflawnwyd y gorchymyn i’r eithaf, a galwodd Wynn ar rigwm Cymraeg yn dyst.[[cite:t3pa-wynn-1468]]",
+        "‘Hardlech a Dinbech pob dor / Yn cunnev, Nanconway yn farwor, / Mil a phedwarcant mae Jor / A thrugain ag wyth rhagor.’ Rhoddodd ei olygydd ei ystyr yn Saesneg: yn Harlech a Dinbych roedd pob tŷ ar dân a Nant Conwy’n farwor, yn y flwyddyn pedwar cant ar ddeg a thrigain ac wyth wedi geni Crist.[[cite:t3pa-wynn-1468]]",
+        "Llosgodd y tân, meddai Wynn, holl fwrdeistref Llanrwst a holl Ddyffryn Conwy hefyd yn farwor oer. Yn ei ddydd ei hun gellid gweld ei ôl o hyd, oherwydd roedd union gerrig adfeilion llawer o dai ar hyd ei diroedd yn dal i gario lliw’r tân.[[cite:t3pa-wynn-1468]]",
+        "## Allwedd y delyn",
+        "Ymhlith y lludw cadwodd Wynn atgof tynerach. Yn ystod y cyrch hwnnw lletyodd Ieuan ap Robert un noson yn Henblas, tŷ Rhys ab Einion, yr oedd ei wraig Catherine, merch Robin Fychan, yn gyfnither iddo. Roedd wedi canu ei thelyn y noson cynt, ‘as the manner was in those days, to bring himselfe asleepe’, ac wrth gychwyn yn fore cyn dydd aeth â’r allwedd ar ei fys, yr haearn y tiwnid y tannau ag ef.[[cite:t3pa-wynn-1468]]",
+        "Anfonodd hi’n ôl gyda negesydd, gan ddweud na ddaeth i dir Dinbych i gymryd oddi ar ei gyfnither gymaint ag allwedd ei thelyn. Drwy ei waith ef, meddai Wynn, ni niweidiwyd na’i thŷ na dim o’i heiddo, ac arbedwyd ei dau dŷ, Henblas a Brynsyllty, pan losgodd y dyffryn o’u cwmpas.[[cite:t3pa-wynn-1468]]",
+        "Cofiai Wynn hefyd y plwyf ynghyd mewn amserau hapusach. Roedd Robin Iachwr, ‘the greatest antiquarie of our countrey’, unwaith yng Ngwydir gyda thaid Wynn pan gychwynnodd am chwaraefa gampau, diwrnod o chwaraeon gwlad, yng Ngardd y Felin ym mhlwyf Llanrwst, lle’r oedd yr holl wlad wedi ymgynnull. Dywedodd y taid, a thusw o flodau yn ei law ar hap, wrtho am ei roi i’r bonheddwr gorau a welai yno, ar sail ei wybodaeth, a rhoddodd Robin ef o flaen pawb i Lyn ap Dafydd.[[cite:t3pa-wynn-gardd]]",
+        "## Pennau gwaywffyn Hywel Coetmor",
+        "Mae’r eglwys sy’n cadw arch Llywelyn yn dal rhyfelwr arall o’r dyffryn. Roedd Hywel Coetmor, nododd golygyddion Wynn, yn gapten ar gant o wŷr Sir Ddinbych gyda’r Tywysog Du yn Poitiers yn 1356, lle daliwyd John, brenin Ffrainc. Am ei wrhydri yn rhyfeloedd Ffrainc cafodd arfau newydd, ceibren rhwng tri phen gwaywffon arian wedi’u lliwio’n goch ar faes glas, ac mae’n gorwedd dan gofadail deg yn eglwys Llanrwst.[[cite:t3pa-wynn-coetmor]]",
+        "Aeth ei linach ymlaen i wasanaethu yn y gyfraith yn ogystal ag mewn arfau, oherwydd daeth ei ŵyr Jeffrey Coetmor yn farnwr y Plediau Cyffredin.[[cite:t3pa-wynn-coetmor]]",
+        "## Maenan a Llanrhychwyn",
+        "Daeth arch Llywelyn i Lanrwst drwy Faenan, i lawr y dyffryn. Cofnoda Lewis fod y sôn sicr cyntaf am yr abaty yno yn dod o 1282, pan symudodd Edward I, drwy awdurdod y Pab Nicolas, fynaich Sistersaidd Conwy i Faenan, cadarnhau eu breintiau ac ychwanegu at eu tiroedd, am iddo ddewis eu hen gartref i’w gastell yng Nghonwy. Adeg y Diddymu roedd yr abaty’n werth £179 10s. 10c.; yn 1563 fe’i rhoddwyd i Elizeus Wynne, ac erbyn dyddiau Lewis dim ond bwa bach a safai.[[cite:t3pa-lewis-maenan]]",
+        "I fyny yn y bryniau uwchben y dyffryn, safai eglwys Sant Rhychwyn yn Llanrhychwyn, mewn plwyf mynyddig filltir a hanner o Lanrwst, ymhlith mynyddoedd moel, a dywedid yn nyddiau Lewis ei bod yn hŷn na’r llif a’r plaen. Cadwai hen wydr â dyddiad a ymddangosai’n MCCCCXXII, a dywedid i Daliesin fyw ger Llyn Geirionydd.[[cite:t3pa-lewis-llanrhychwyn]]",
+        "Gwair ar y farchnadfa, capten ar graig y gwalch, bwrdeistref wedi’i llosgi’n farwor oer ac allwedd telyn wedi’i hanfon adref: dyma’r blynyddoedd a gofiai Syr John Wynn rhwng arch Llywelyn a llyfrau Salesbury. Bob tro cododd y dref eto wrth ei chroesfan dros afon Conwy, yn ddigon balch i osod ei hun ochr yn ochr â Chymru a Lloegr yn ei hen ddywediad ei hun.",
+    ],
+)
