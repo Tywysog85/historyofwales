@@ -1183,7 +1183,7 @@ T16 = {
     "person-clough-williams-ellis.html": "Who Built Portmeirion? Sir Clough Williams-Ellis and His Village",
     "person-william-jones-orientalist.html": "Sir William Jones: What He Did, From Sanskrit to One Family of Languages",
     "person-thomas-williams-llanidan.html": "Thomas Williams (1737–1802): the Copper King of Parys Mountain",
-    "person-constantine-the-great.html": "Did Constantine the Great Come to Britain? Yes: Emperor at York, 306",
+    "person-constantine-the-great.html": "Did Constantine the Great Come to Britain? Yes, in 305–306",
 }
 D16 = {
     "person-alfred-russel-wallace.html": "Born near Usk in 1823, Wallace found evolution by natural selection on his own; his paper was read with Darwin’s in 1858. His life and work.",
