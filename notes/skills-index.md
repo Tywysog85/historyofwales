@@ -478,3 +478,46 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Short search words and slow-phone timing (30 Nov 2026): lines 2550–2552
 - A long read on a searched old poem, from sources the cloud can reach (30 Nov 2026, Cad Goddeu): lines 2554–2555
 - Lifelike dragon fire (30 Nov 2026): lines 2557–2560
+
+**Moved from New skills (30 November 2026, evening tidy)**
+
+- Hub cards only for what the hub is about (30 Nov 2026): lines 2562–2563
+- Changing the author name everywhere (30 Nov 2026): lines 2565–2566
+- The Book of Llandaf charters from the cloud (30 Nov 2026, Arthur II): lines 2568–2569
+- Closed places, script versions and search ranking (second 30 Nov 2026 review): lines 2571–2575
+- Exact map pins from Cadw's own grid reference (30 Nov 2026): lines 2577–2579
+- Making a PDF ebook from the site (30 Nov 2026): lines 2581–2585
+- Pictures, buttons and maps on an age page (30 Nov 2026): lines 2587–2588
+- Hand-made search titles and pictures in the text for battle pages (30 Nov 2026): lines 2590–2593
+- A pasted page brief for a page that already exists (30 Nov 2026): lines 2595–2596
+- Daily Dictionary people and Coflein sites batch (30 Nov 2026): lines 2598–2599
+- Reading look: what Ifan liked (30 Nov 2026): lines 2601–2604
+- Region beside a bare area, and lighter People and home pages (30 Nov 2026): lines 2606–2610
+- Re-recording one page's audio (30 Nov 2026): lines 2612–2614
+- Group B castles: map entries and photos in the castle's own file (30 Nov 2026): lines 2616–2617
+- The Twelve Ages before Timeline everywhere (30 Nov 2026): lines 2619–2621
+- Reading a Search Console "Crawled - currently not indexed" export (30 Nov 2026): lines 2623–2627
+- Logo from the 3D scene (30 Nov 2026): lines 2629–2631
+- A new English beside a Welsh-only Library book (30 Nov 2026): lines 2633–2636
+- Cathedral pages from Cadw's full report (30 Nov 2026): lines 2638–2642
+- The forum and YesCymru News (30 Nov 2026): lines 2644–2648
+- Five-minute top-ups on every kind of page (30 Nov 2026): lines 2650–2653
+- Ten-minute top-ups (30 Nov 2026, Glyndŵr and Llywelyn pages): lines 2655–2658
+- One of Ifan's models taking an old court tour's own address (30 Nov 2026, Garth Celyn): lines 2660–2664
+- A batch of new people pages, and old books that answer the cloud (30 Nov 2026, Zephaniah Williams, Dafydd Gam): lines 2666–2668
+- A new museum page and the Museums hub (30 Nov 2026): lines 2670–2671
+- A new event long read on its own file (30 Nov 2026): lines 2673–2674
+- Old Welsh genealogies and Roman histories from the cloud (30 Nov 2026, Andragathius and the Two Arthurs): lines 2676–2677
+- A group of saint pages that share sources (30 Nov 2026): lines 2679–2683
+- Excavation detail from Springer chapter abstracts (30 Nov 2026): lines 2685–2686
+- Reading old Archaeologia Cambrensis digs from the cloud (30 Nov 2026): lines 2688–2689
+- Site search: misspellings and famous names (30 Nov 2026): lines 2691–2694
+- Tidying the notes so threads read less (30 Nov 2026): lines 2696–2697
+- Small checks from the 29 Nov outside review (30 Nov 2026): lines 2699–2701
+- Coflein and Commons from the cloud, through the PC's built-in browser (30 Nov 2026): lines 2703–2704
+- Hillfort pages, and reading Coflein and Commons when the cloud is blocked (30 Nov 2026): lines 2706–2707
+- Ko-fi, Patreon and the Shop page (30 Nov 2026): lines 2709–2712
+- Checking a historical fact across the whole site (30 Nov 2026): lines 2714–2715
+- One main page per search (30 Nov 2026): lines 2717–2718
+- Check a new src file name is free in main first (30 Nov 2026): lines 2720–2721
+- Commons and Hansard through a web-fetch helper (30 Nov 2026): lines 2723–2724
