@@ -113,13 +113,26 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Welsh viewer words: list the stop names, labels, texts, aria-labels, `#hint` and `#notes` from `index.html`/`app.js`, write `tools/recon_cy/<id>.json`, then `python3 tools/add_recon.py --cy <id>`.
 - A quick read of any model without opening it: decode the gzip glTF in `<script id="model-data">` and list node names ("Building / material").
 
+### A batch of new people pages, and old books that answer the cloud (30 Nov 2026, Zephaniah Williams, Dafydd Gam)
+New people copy `src/fivepeople.py`: entries, FIGS and TOP in `src/eightpeople.py` (added to `ALL` in `people2.py`, pictures in `pictures.py`), the ten-minute text in `src/person_long_eight.py` (listed in `person_long.py`), cross-links in `SEE` in `src/constantine.py`. Check an id is free first (`gwladys` is the saint). Reuse cite keys already in the site (`bt3-gam-dwb`, `mm-nicolas`, `g76-dwb-zephaniah`). archive.org `_djvu.txt` downloads work from the cloud for big books: Gurney's Newport trials `trialjohnfrostf00gurngoog`, Theophilus Jones's Brecknock (Glanusk, 1909) `historyofcountyo01jone`/`02jone`, Nicolas's Agincourt `historyofbattl00nico`. The ADB and the Companion to Tasmanian History block the cloud.
+
+### A new museum page and the Museums hub (30 Nov 2026)
+Museum place pages go in `src/museums.py` (map entry, links, people, gallery picture in `PAGE_PICS`; places3.py and pictures.py read it), the text in a `src/place_long_<era>_*.py` file. The hub `src/museumshub.py` (museums.html) lists them in `GROUPS`; museums already on the site under other ids (stfagans, bigpit, margam, waterfront-museum, wool-museum) are only linked. Pictures: use a `g:<gallery id>` from `src/gallery_photos.py` when one fits, so no Commons fetch is needed. Find reusable source chips with `cites.S` (all chips, by key): grep their titles and urls before researching afresh.
+
+### A new event long read on its own file (30 Nov 2026)
+For a new event (e.g. Edward II's capture, 1326): add its tuple to `EVENTS_MORE` in `src/more.py` (title = page key, slug `event-<title>.html`, "MM-DD" puts it on On This Day), write `src/event_long_<name>.py` (LONG + CITES, `fig()` pictures, `-> page | label` links) and add it to `FILES` in `src/event_long.py`. Old chronicles with full notes are on archive.org as `_djvu.txt` (Baker ed. Thompson 1889, `chronicongalfrid00bakeuoft`; Murimuth, `admurimuthconti00robegoog`); Thompson's notes quote the Annales Paulini, Knighton and the Brut. Read a plaque's words from its Commons photo (Special:FilePath download works from the cloud).
+
 ### Old Welsh genealogies and Roman histories from the cloud (30 Nov 2026, Andragathius and the Two Arthurs)
 Phillimore's editions read free as archive.org `_djvu.txt`: Harleian 3859 genealogies `ycymmrodor09cymmuoft`, Jesus College 20 `ycymmrodor08cymmuoft` (OCR splits columns: grep a name, then read the lines around it). Bartrum's Welsh Classical Dictionary `_djvu.txt` gives each name's sources (HG, JC numbers). Rees's Cambro-British Saints `livesofthecambro00reesuoft`. Zosimus at tertullian.org, Socrates/Sozomen at newadvent.org, Orosius Latin at thelatinlibrary.com. Giles's Historia Brittonum numbers Arthur's battles §50 (fordham `nennius-full.asp`), not 56.
+
 ### A group of saint pages that share sources (30 Nov 2026)
 - Put the shared `CITES`, `_c()`/`_p()` helpers and the reading list `REFS` in the first file (`src/saintpages_04la.py`); the others `from saintpages_04la import _p, REFS`. Each file still needs `PEOPLE`, `PICS`, `REGION`, `LL`, `LONG`.
 - Every name in `REGION[...]["places"]` must be a key of `saints.LL`: add new ones in the file's own `LL` (lat, lon, English name, False). Delete any old joint `S(...)` entry in `src/saints.py` the new pages replace.
 - A Welsh translation by a helper is checked item by item: same count, same `##`/`||`/`>`/`!!`/`->` prefixes, same `[[cite:]]` markers.
 - Cloud can't reach Coflein or the Commons API; read them in the PC's built-in browser (`get_page_text`, or `fetch()` to the Commons API in `javascript_tool`).
+### Excavation detail from Springer chapter abstracts (30 Nov 2026)
+For a site with a published dig monograph, `api.crossref.org/works?query=<site>` lists every chapter DOI. Each `link.springer.com/chapter/<DOI>` page opens from the cloud and its Abstract section gives the dig's findings chapter by chapter; cite each chapter as its own source. Open-access articles (`link.springer.com/article/...`) give full text. Used for Castell Henllys (Mytum 2013; Mytum and Meek 2020).
+
 ### Reading old Archaeologia Cambrensis digs from the cloud (30 Nov 2026)
 Welsh Journals (journals.library.wales) blocks the cloud and its page text will not load by script, but its **search results** show the OCR text of each matching page. In the built-in browser on Ifan's PC, search the report's title plus a few words you need (e.g. `"Dinas Emrys" Chi-Rho amphora`, year range set), and read the snippets with `get_page_text`. Cite the report (author, volume, year) with the search link. Used for Savory's Dinas Emrys (1960) and the Tre'r Ceiri digs of 1903 and 1906.
 

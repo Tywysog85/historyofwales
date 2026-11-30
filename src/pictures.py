@@ -925,6 +925,9 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
 
+import museums as _MUSP  # the museums of Wales (src/museums.py): pictures from the gallery
+PAGE.update(_MUSP.PAGE_PICS)
+
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
@@ -1115,6 +1118,13 @@ import fivepeople as _FVP  # four new people, 23 November 2026 (src/fivepeople.p
 for _pid, _file in _FVP.TOP.items():
     PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 45%"
 for _fig in _FVP.FIGS.values():
+    if _fig[0] not in EXTRA:
+        EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
+import eightpeople as _EPP  # eight new people, week of 30 November 2026 (src/eightpeople.py)
+for _pid, _file in _EPP.TOP.items():
+    PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 30%"
+for _fig in _EPP.FIGS.values():
     if _fig[0] not in EXTRA:
         EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 

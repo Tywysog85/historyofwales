@@ -228,6 +228,8 @@ VISIT = {
     "hafod": V("town", "", "", "open", note=("Paths run among the ruins of the copperworks by the river Tawe.", "Mae llwybrau’n rhedeg ymysg adfeilion y gwaith copr ger afon Tawe.")),
     "amlwch-port": V("town", "", "LL68 9DB", "open", note=("The harbour, its quays and the old copper bins are open to walk round; the Copper Kingdom museum here closed in 2022, and a new centre is planned on Mynydd Parys.", "Mae’r harbwr, ei geiau a’r hen finiau copr yn agored i gerdded o’u cwmpas; caeodd amgueddfa Teyrnas y Copr yma yn 2022, ac mae canolfan newydd yn cael ei chynllunio ar Fynydd Parys.")),
     "waterfront-museum": V("amg", "https://museum.wales/swansea/", "SA1 3RD", "free"),
+    "national-museum-cardiff": V("amg", "https://museum.wales/cardiff/", "CF10 3NP", "free"),
+    "slate-museum": V("amg", "https://museum.wales/slate/", "LL55 4TY", "free", note=("Closed for its great renewal since autumn 2024 and planned to open again in 2026, so check before you go; Padarn Country Park round it is open all year.", "Ar gau i’w hadnewyddu ers hydref 2024 a’r bwriad yw agor eto yn 2026, felly gwiriwch cyn mynd; mae Parc Gwledig Padarn o’i hamgylch ar agor drwy’r flwyddyn.")),
     "greenfield": V(("Greenfield Valley Heritage Park, a charity", "Parc Treftadaeth Dyffryn Maes-glas, elusen"), "https://www.greenfieldvalley.com/", "CH8 7GR", "ticket",
                     note=("The ruins of the Battery Works and the Meadow Mill are on the woodland walks, between Basingwerk Abbey and Holywell.", "Mae adfeilion y Battery Works a’r Meadow Mill ar y llwybrau drwy’r coed, rhwng Abaty Dinas Basing a Threffynnon.")),
     "westgate": V("town", "", "", "open"),
