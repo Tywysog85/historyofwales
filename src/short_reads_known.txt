@@ -883,7 +883,6 @@ towns/aberystwyth
 towns/caernarfon
 towns/conwy
 towns/llandudno
-towns/swansea
 visit/brecon
 visit/cardiff
 visit/ceredigion
