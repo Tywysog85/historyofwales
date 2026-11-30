@@ -45,12 +45,16 @@ SECTIONS = {
 # A Welsh page can have a Welsh name of its own (Ifan, 17 November 2026: the silver and lead long read is
 # /cy/erthyglau/arian-a-phlwm). Old name without "cy/" and ".html" -> the Welsh ending. Every other page keeps its
 # English ending in Welsh too. The SHIM below carries the same table, so links made by scripts agree.
+CY_TOP = {"shop": "siop"}   # top-level pages with a Welsh address of their own: /cy/siop
 CY_NAMES = {
     "story-silver-and-lead": "arian-a-phlwm",
     "story-copper-kingdom": "teyrnas-y-copr",
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
     "story-llanwddyn": "boddi-llanwddyn",
+    "story-cad-goddeu": "cad-goddeu-brwydr-y-coed",
+    "story-andragathius": "andragathius-arthur-cyntaf",
+    "story-two-king-arthurs": "y-ddau-frenin-arthur",
     "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
     "story-wales-at-war": "cymru-yn-y-rhyfel",
     "story-blitz-on-wales": "blits-cymru",
@@ -89,6 +93,7 @@ CY_NAMES = {
     "story-first-britons": "y-brythoniaid-cyntaf",
     "story-pytheas": "pytheas-a-r-brythoniaid",
     "story-first-church": "yr-eglwys-gyntaf",
+    "story-first-home": "cartref-cyntaf-y-ffydd",
     "story-wallace": "william-wallace-a-r-brythoniaid",
     "town-place-name-map": "map-enwau-lleoedd",
     "story-lost-tribes": "y-cymry-a-llwythau-coll-israel",
@@ -141,6 +146,8 @@ def file_for(name):
         if lang == "cy" and base in CY_NAMES:
             rest = CY_NAMES[base]
         return f"{lang}/{sec[0 if lang == 'en' else 1]}/{rest}.html"
+    if lang == "cy" and base in CY_TOP:
+        base = CY_TOP[base]
     return f"{lang}/{base}.html"
 
 

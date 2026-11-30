@@ -128,8 +128,10 @@ PAGE = {
     "story-protest.html": "g:place-westgate",
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
     "churches.html": "g:place-stdavids",
+    "place-mynydd-y-gaer.html": "c:Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg",  # the mountain from the north (Alan Hughes, geograph)
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
+    "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
     "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
     "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
@@ -285,6 +287,7 @@ PAGE = {
     "whatsnew.html": "g:place-senedd",
     "about.html": "g:place-library",
     "accessibility.html": "g:place-library",
+    "shop.html": "g:place-harlech",
     "teachers.html": "g:buil-old-college",
     "reference.html": "g:place-library",
     "a-z.html": "g:trea-black-book",
@@ -449,6 +452,9 @@ PAGE.update({
 # The Bruts (src/bruts.py) and the old books of Wales, one page each (src/oldbooks.py): the picture at the top of each page.
 _CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 EXTRA.update({
+    "Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg": ("Alan Hughes", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Mynydd y Gaer, the mountain of the fort, in the hills of Morgannwg between Bridgend and Llantrisant",
+        "Mynydd y Gaer ym mryniau Morgannwg rhwng Pen-y-bont ar Ogwr a Llantrisant"),
     "Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg": ("Hywel Fychan ap Hywel Goch and others; Jesus College, Oxford", "CC BY 4.0", _BY + "4.0/",
         "The chronicle of the princes in the Red Book of Hergest, written about 1400", "Cronicl y tywysogion yn Llyfr Coch Hergest, a ysgrifennwyd tua 1400"),
     "Chronical of the Princes (f.260).jpg": ("Medieval scribe; National Library of Wales, Peniarth MS 20", "CC0", _CC0,
@@ -903,6 +909,12 @@ PAGE["story-coins.html"] = "c:" + _CNSP.TOP + "@50% 50%"
 import drowned as _DRVP
 EXTRA[_DRVP.TOP] = _DRVP.TOP_CREDIT
 PAGE["story-drowned-valleys.html"] = "c:" + _DRVP.TOP + "@50% 55%"
+import andragathius as _ANDRP, two_arthurs as _TWOAP
+for _fx in (_ANDRP.FIGS["solidus"], _TWOAP.FIGS["llandaf"]):
+    EXTRA.setdefault(_fx[0], (_fx[1], _fx[2], _fx[3], _fx[4], _fx[5]))
+PAGE["story-andragathius.html"] = "c:" + _ANDRP.TOP + "@50% 50%"   # Andragathius, Arthur I (src/andragathius.py)
+PAGE["story-two-king-arthurs.html"] = "c:" + _TWOAP.TOP + "@50% 30%"   # The Two King Arthurs (src/two_arthurs.py)
+PAGE["story-cad-goddeu.html"] = "g:trea-book-taliesin"   # Cad Goddeu: the page of the Book of Taliesin with the end of the poem (src/cadgoddeu.py)
 PAGE["story-llanwddyn.html"] = "c:" + _DRVP.FIGS["llanwddyn"][0] + "@50% 50%"   # The Drowning of Llanwddyn (src/llanwddyn.py)
 for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),
                      ("place-cofiwch-dryweryn.html", "wall-2008", "50% 55%"), ("person-james-mansergh.html", "mansergh", "50% 25%"),
@@ -966,6 +978,15 @@ EXTRA[_FCHP.TOP] = _FCHP.TOP_CREDIT
 PAGE["story-first-church.html"] = "c:" + _FCHP.TOP + "@50% 50%"
 for _fig in _FCHP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import firsthome as _FHP  # The first home of the faith (src/firsthome.py, 30 Nov 2026)
+EXTRA[_FHP.TOP] = _FHP.TOP_CREDIT
+PAGE["story-first-home.html"] = "c:" + _FHP.TOP + "@50% 50%"
+for _fig in _FHP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+EXTRA["St Peters Church - geograph.org.uk - 3140531.jpg"] = ("John Finch", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The ruin of St Peter’s, Llanbedr-ar-fynydd, the church of St Peter on the mountain above Llanharan",
+    "Adfail Eglwys Sant Pedr, Llanbedr-ar-fynydd, eglwys Sant Pedr ar y mynydd uwchben Llanharan")
+PAGE["place-llanbedr-mynydd.html"] = "c:St Peters Church - geograph.org.uk - 3140531.jpg"
 import pytheas as _PYTP
 EXTRA[_PYTP.TOP] = _PYTP.TOP_CREDIT
 PAGE["story-pytheas.html"] = "c:" + _PYTP.TOP + "@50% 50%"
@@ -1173,3 +1194,33 @@ EXTRA["St Woolos Cathedral, Newport.jpg"] = ("TuK Bassler", "CC BY-SA 4.0", _BYS
     "Newport Cathedral, the church of St Woolos, on Stow Hill",
     "Eglwys Gadeiriol Casnewydd, eglwys Gwynllyw, ar Allt Stow")
 PAGE["place-newport-cathedral.html"] = "c:St Woolos Cathedral, Newport.jpg@50% 45%"
+
+# The Royal Palaces of Wales (30 Nov 2026, src/palaces.py): the new palace and court pages, photographs on Wikimedia Commons
+EXTRA["Old Castle Dynas Powis (4641427).jpg"] = ("Unknown artist; National Library of Wales", "Public domain", _PD,
+    "The old castle of Dinas Powys, in an old print: the stronghold of the lords of Dinas Powys, in the woods below the hill of the early court",
+    "Hen gastell Dinas Powys, mewn hen brint: cadarnle arglwyddi Dinas Powys, yn y coed islaw bryn y llys cynnar")
+EXTRA["Trwyn Y Witch (19098563456).jpg"] = ("Reading Tom", "CC BY 2.0", _BY + "2.0",
+    "Trwyn y Witch above Dunraven Bay, the headland of Dindryfan",
+    "Trwyn y Witch uwchben Bae Dunraven, pentir Dindryfan")
+EXTRA["Mathern Palace.jpg"] = ("Martinevans123", "CC BY-SA 4.0", _BYSA + "4.0",
+    "Mathern Palace, the house of the bishops of Llandaf at Merthyr Tewdrig, where King Tewdrig died",
+    "Plas Mathern, tŷ esgobion Llandaf ym Merthyr Tewdrig, lle bu farw’r Brenin Tewdrig")
+EXTRA["Sudbrook Camp - geograph.org.uk - 7316516.jpg"] = ("M J Roscoe", "CC BY-SA 2.0", _BYSA + "2.0",
+    "Sudbrook Camp, the great fort of the Silures on the shore of the Severn by Portskewett",
+    "Gwersyll Sudbrook, caer fawr y Silwriaid ar lan Hafren ger Porthsgiwed")
+EXTRA["Boverton manor house.jpg"] = ("Mick Lobb", "CC BY-SA 2.0", _BYSA + "2.0",
+    "The old manor house at Boverton, Trebeferad, beside Llanilltud Fawr",
+    "Yr hen faenordy yn Nhrebeferad, ger Llanilltud Fawr")
+EXTRA["Shrewsbury, English Bridge and the River Severn - geograph.org.uk - 6342649.jpg"] = ("Michael Garlick", "CC BY-SA 2.0", _BYSA + "2.0",
+    "The Severn at Shrewsbury, Amwythig, which tradition holds was Pengwern, the court of Cynddylan",
+    "Hafren yn Amwythig, y mae traddodiad yn dweud mai Pengwern ydoedd, llys Cynddylan")
+EXTRA["Castell Caer Seion hillfort, Conwy Mountain - geograph.org.uk - 6596617.jpg"] = ("Kevin Williams", "CC BY-SA 2.0", _BYSA + "2.0",
+    "The stone walls of Caer Seion on Conwy Mountain, Mynydd y Dref",
+    "Muriau carreg Caer Seion ar Fynydd y Dref, Conwy")
+PAGE["place-dinaspowys-fort.html"] = "c:Old Castle Dynas Powis (4641427).jpg"
+PAGE["place-dindryfan.html"] = "c:Trwyn Y Witch (19098563456).jpg"
+PAGE["place-mathern.html"] = "c:Mathern Palace.jpg"
+PAGE["place-portskewett.html"] = "c:Sudbrook Camp - geograph.org.uk - 7316516.jpg"
+PAGE["place-caerwrgan.html"] = "c:Boverton manor house.jpg"
+PAGE["place-pengwern.html"] = "c:Shrewsbury, English Bridge and the River Severn - geograph.org.uk - 6342649.jpg"
+PAGE["place-caerseion.html"] = "c:Castell Caer Seion hillfort, Conwy Mountain - geograph.org.uk - 6596617.jpg"

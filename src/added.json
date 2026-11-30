@@ -1587,7 +1587,11 @@
   "ynyr-gwent": "2026-11-23T10:46:05Z",
   "yr-arglwydd-rhys": "2026-11-11T19:49:30Z",
   "ysbaddaden": "2026-11-12T23:21:30Z",
-  "ystyffan": "2026-11-18T18:24:37Z"
+  "ystyffan": "2026-11-18T18:24:37Z",
+  "ffagan": "2026-11-30T09:00:00Z",
+  "dyfan": "2026-11-30T09:00:00Z",
+  "elfan": "2026-11-30T09:00:00Z",
+  "medwy": "2026-11-30T09:00:00Z"
  },
  "place": {
   "aberfan": "2026-11-11T19:49:30Z",
@@ -1735,7 +1739,15 @@
   "stadiwm": "2026-11-11T19:49:30Z",
   "stdavids": "2026-11-11T19:49:30Z",
   "stfagans": "2026-11-11T19:49:30Z",
+  "portskewett": "2026-11-30T05:30:00Z",
+  "pengwern": "2026-11-30T05:30:00Z",
+  "mathern": "2026-11-30T05:30:00Z",
+  "dindryfan": "2026-11-30T05:30:00Z",
+  "dinaspowys-fort": "2026-11-30T05:30:00Z",
+  "caerwrgan": "2026-11-30T05:30:00Z",
+  "caerseion": "2026-11-30T05:30:00Z",
   "stilltud-church": "2026-11-29T10:30:22Z",
+  "mynydd-y-gaer": "2026-11-30T02:30:00Z",
   "stnons": "2026-11-12T22:55:59Z",
   "strataflorida": "2026-11-11T19:49:30Z",
   "sycharth": "2026-11-11T19:49:30Z",
@@ -1761,7 +1773,8 @@
   "ybala": "2026-11-11T19:49:30Z",
   "ybere": "2026-11-11T19:49:30Z",
   "ygaer": "2026-11-12T23:08:43Z",
-  "yrysgwrn": "2026-11-11T19:49:30Z"
+  "yrysgwrn": "2026-11-11T19:49:30Z",
+  "llanbedr-mynydd": "2026-11-30T09:00:00Z"
  },
  "set": {
   "arthur-court": "2026-11-12T22:03:50Z",
@@ -1831,6 +1844,9 @@
   "cromwell-welsh-roots": "2026-11-26T17:48:06Z",
   "crymych-fort": "2026-11-19T23:30:00Z",
   "david-powel-historie-of-cambria": "2026-11-28T14:00:00Z",
+  "cad-goddeu": "2026-11-30T03:00:00Z",
+  "andragathius": "2026-11-30T05:00:00Z",
+  "two-king-arthurs": "2026-11-30T05:00:00Z",
   "david-samwell": "2026-11-28T18:00:36Z",
   "drovers-roads": "2026-11-19T17:20:05Z",
   "drowned-valleys": "2026-11-18T17:50:34Z",
@@ -1924,7 +1940,8 @@
   "wilson-blackett": "2026-11-12T12:51:57Z",
   "wool-and-the-looms": "2026-11-19T15:19:37Z",
   "world": "2026-11-11T19:49:30Z",
-  "writers": "2026-11-12T23:20:19Z"
+  "writers": "2026-11-12T23:20:19Z",
+  "first-home": "2026-11-30T09:00:00Z"
  },
  "topic": {
   "abroad": "2026-11-12T00:41:01Z",

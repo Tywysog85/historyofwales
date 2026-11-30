@@ -692,6 +692,17 @@ import defenders as _DEF  # Peter Roberts, Acton Griscom, John Morris, Bill Coop
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
 STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _WAL.STORY, _LT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY, _PGUIDE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY] + _GWAR.STORIES + [_USP.STORY] + [_OCW.STORY] + [_TOLK.STORY, _PETR.STORY] + _DEF.STORIES + [_PNG.STORY, _SAMW.STORY]
 STORIES = STORIES + [_LLW.STORY]  # The Drowning of Llanwddyn (Ifan, 28 Nov 2026)
+import cadgoddeu as _CGD  # Cad Goddeu, the Battle of the Trees (src/cadgoddeu.py, 30 Nov 2026)
+STORIES = STORIES + [_CGD.STORY]
+import andragathius as _ANDR  # Andragathius, Arthur I (src/andragathius.py, 30 Nov 2026)
+import two_arthurs as _TWOA  # The Two King Arthurs (src/two_arthurs.py, 30 Nov 2026)
+STORIES = STORIES + [_ANDR.STORY, _TWOA.STORY]
+for _s in STORIES:  # the two Arthurs from Macsen, Arthur, and Wilson and Blackett
+    if _s["id"] in ("macsen", "arthur", "wilson-blackett", "brittany"):
+        _s["links"] = [("story-two-king-arthurs.html", "The Two King Arthurs: Arthur I and Arthur II", "Y Ddau Frenin Arthur: Arthur I ac Arthur II"),
+                       ("story-andragathius.html", "Andragathius: Arthur I, the general of Macsen Wledig", "Andragathius: Arthur I, cadfridog Macsen Wledig")] + _s.get("links", [])
+import firsthome as _FHM  # The first home of the faith: south-east Wales (src/firsthome.py, 30 Nov 2026)
+STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
     if _s["id"] == "madog":
         _s["links"] = _s.get("links", []) + [("story-pen-gwyn.html", "Pen Gwyn: how a Welsh word named the penguin", "Pen Gwyn: sut y rhoddodd gair Cymraeg ei enw i’r pengwin"),

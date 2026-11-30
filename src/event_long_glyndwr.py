@@ -166,8 +166,8 @@ CITES.update({
         "Llywelyn_Bren"),
     "gl-edward2-wiki": _wiki(
         "Edward II of England",
-        "Born in Caernarfon Castle on 25 April 1284, less than a year after his father’s conquest, and so called Edward of Caernarfon; in 1301 Edward I made him Prince of Wales, with the earldom of Chester and lands across north Wales, and he took the homage of his Welsh subjects; David Powel in the sixteenth century wrote that the baby was offered to the Welsh as a prince “that was borne in Wales and could speake never a word of English”, a story for which there is no evidence.",
-        "Ganed yng nghastell Caernarfon ar 25 Ebrill 1284, lai na blwyddyn wedi concwest ei dad, ac felly fe’i gelwid yn Edward o Gaernarfon; yn 1301 gwnaeth Edward I ef yn Dywysog Cymru, gydag iarllaeth Caer a thiroedd ar draws gogledd Cymru, a chymerodd wrogaeth ei ddeiliaid Cymreig; ysgrifennodd David Powel yn yr unfed ganrif ar bymtheg i’r baban gael ei gynnig i’r Cymry fel tywysog a anwyd yng Nghymru heb air o Saesneg, stori nad oes tystiolaeth iddi.",
+        "Born in Caernarfon Castle on 25 April 1284, less than a year after his father’s conquest, and so called Edward of Caernarfon; in 1301 Edward I made him Prince of Wales, with the earldom of Chester and lands across north Wales, and he took the homage of his Welsh subjects; David Powel in the sixteenth century wrote that the young Edward was offered to the Welsh as a prince “that was borne in Wales and could speake never a word of English”, a story for which there is no evidence.",
+        "Ganed yng nghastell Caernarfon ar 25 Ebrill 1284, lai na blwyddyn wedi concwest ei dad, ac felly fe’i gelwid yn Edward o Gaernarfon; yn 1301 gwnaeth Edward I ef yn Dywysog Cymru, gydag iarllaeth Caer a thiroedd ar draws gogledd Cymru, a chymerodd wrogaeth ei ddeiliaid Cymreig; ysgrifennodd David Powel yn yr unfed ganrif ar bymtheg i’r Edward ifanc gael ei gynnig i’r Cymry fel tywysog a anwyd yng Nghymru heb air o Saesneg, stori nad oes tystiolaeth iddi.",
         "Edward_II_of_England"),
     "gl-taliesin-wiki": _wiki(
         "Book of Taliesin",

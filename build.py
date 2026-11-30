@@ -81,6 +81,7 @@ import sets as SETS  # noqa: E402
 import seo as SEO  # noqa: E402  (search engine extras for every page)
 import added as AD  # noqa: E402  (when each item was added: newest first, "Just added" strips, "New" badges)
 import refs as REF  # noqa: E402  (further reading and references for every long read)
+import support as SUP  # noqa: E402  (Ko-fi and Patreon buttons, the Shop page: src/support.py)
 import bookshop as BKS  # noqa: E402  (Bookshop.org buy links for in-print books, src/bookshop.py)
 import refs2 as REF2  # noqa: E402  (the same for every other content page)
 import christianity as _CHR  # noqa: E402
@@ -130,6 +131,12 @@ import drowned as DRV  # noqa: E402  (Water and the drowned valleys: its reading
 REF.REFS.update(DRV.REFS)
 import llanwddyn as LLW  # noqa: E402  (The Drowning of Llanwddyn: its reading list)
 REF.REFS.update(LLW.REFS)
+import cadgoddeu as CGD  # noqa: E402  (Cad Goddeu, the Battle of the Trees: its reading list)
+import andragathius as ANDR  # noqa: E402  (Andragathius, Arthur I: its reading list)
+REF.REFS.update(ANDR.REFS)
+import two_arthurs as TWOA  # noqa: E402  (The Two King Arthurs: its reading list)
+REF.REFS.update(TWOA.REFS)
+REF.REFS.update(CGD.REFS)
 import wool as WOOL  # noqa: E402  (Wool, flannel and the looms of Wales: its reading list)
 REF.REFS.update(WOOL.REFS)
 import ww2 as WW2  # noqa: E402  (Wales at War and The Blitz on Wales: their reading lists)
@@ -156,6 +163,8 @@ import pytheas as PYT  # noqa: E402  (Did Pytheas call the Britons Celts?: its r
 REF.REFS.update(PYT.REFS)
 import firstchurch as FCH  # noqa: E402  (Among the first churches in the world: its reading list)
 REF.REFS.update(FCH.REFS)
+import firsthome as FHM  # noqa: E402  (The first home of the faith: its reading list)
+REF.REFS.update(FHM.REFS)
 import worldchangers as WCH  # noqa: E402  (Welsh people who changed the world: its reading list)
 REF.REFS.update(WCH.REFS)
 import letters as LTRS  # noqa: E402  (The lost letters of Welsh: its reading list)
@@ -536,7 +545,7 @@ NAV_GROUPS = [
     # Start Here first, ahead of the ages, so a newcomer meets it first on a phone (outside navigation review, Ifan 28 Nov 2026)
     ("Start Here", "Dechrau Yma", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Browse by topic", "Pori fesul pwnc"), ("explore-places.html", "Explore a place", "Archwilio lle"), ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"),
                          ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("browse.html", "Browse everything", "Pori popeth"),
-                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
+                         ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon"), ("shop.html", "Shop and support the site", "Siop a chefnogi’r wefan")]),
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
     # Nine headings after the ages (Ifan, 24 Nov 2026: "organise the menu better"), about 5 to 8 links each. Nothing was taken out:
@@ -550,6 +559,7 @@ NAV_GROUPS = [
                          ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
     ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"), ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("town-place-name-map.html", "Place-Name Map", "Map Enwau Lleoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
+                         ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"),
                          ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
                          ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
                          ("museums.html", "Museums", "Amgueddfeydd"),
@@ -781,7 +791,7 @@ def footer():
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
-    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
+    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
@@ -800,7 +810,7 @@ def footer():
                f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. "
                "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
     return ('<footer class="site-foot"><div class="wrap"><div class="foot-top"><p class="big">Diolch<span>.</span></p>'
-            f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{follow_box("foot")}</div>'
+            f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{SUP.foot_box()}{follow_box("foot")}</div>'
             f'<div class="foot-cols">{eras_col}{col("Explore", "Archwilio", explore)}{col("Read", "Darllen", read)}{col("Play", "Chwarae", play)}</div>'
             f'<div class="foot-base"><span>{bi("History of Wales · Hanes Cymru", "Hanes Cymru · History of Wales")}</span>'
             f'<span>{bi("Sources are shown beside the claims they back and listed at the foot of each page. Dates marked c. are approximate. Original illustrations; photographs from Wikimedia Commons, credited on each page.", "Dangosir y ffynonellau wrth ymyl yr honiadau a gefnogant a’u rhestru ar waelod pob tudalen. Dyddiadau bras yw’r rhai a nodir c. Darluniau gwreiddiol; ffotograffau o Wikimedia Commons, gyda chydnabyddiaeth ar bob tudalen.")}</span></div><p class="foot-copy"><span class="l-en" lang="en">{copy_en}</span><span class="l-cy" lang="cy">{copy_cy}</span></p></div></footer>'
@@ -2325,12 +2335,12 @@ def page_refs(path):
 # ---------- the Bookshelf (bookshelf.html): every work from every reading list, gathered and grouped ----------
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
-    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
+    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
-    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
+    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
-    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
+    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
@@ -2804,11 +2814,11 @@ def story_page(x, i):
     others = related_ids(x)
     ids = head_ids(x)
     era = ERA[x["era"]]
-    meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p>'
+    meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p><p class="sup-by-p">{SUP.byline_link()}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="stories.html">{bi("Long reads", "Erthyglau")}</a>', "book", "Long read", "Erthygl", x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"])
             + f'<section class="article"><div class="wrap narrow">{meta}{LSN.player(x, e)}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
               + story_more_links(x)
-              + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
+              + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + SUP.end_card() + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
             + section(f'<div class="s-grid four">{story_next_row(x, others)}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
@@ -5822,11 +5832,13 @@ VIDEO_BLURBS = {
                                  "Sianel hanes a wnaed ym Mhowys: teyrnasoedd canoloesol Cymru, brenhinoedd coll, tiroedd a foddwyd a chorneli anghofiedig o hanes Cymru."),
     "UChaSOVV7bgdKCalTUCBOtKg": ("Cadw is the Welsh Government’s historic environment service, which cares for the castles, abbeys, courts and ancient monuments of Wales. Its videos fly over the great castles, rebuild lost buildings and tell of the princes, saints and women of Welsh history. Cadw makes almost every video in English and in Welsh, and the Welsh pages of this site show the Welsh one.",
                                  "Cadw yw gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru, sy’n gofalu am gestyll, abatai, llysoedd a henebion hynafol Cymru. Mae ei fideos yn hedfan dros y cestyll mawr, yn ailgodi adeiladau coll ac yn adrodd hanes tywysogion, seintiau a merched hanes Cymru. Mae Cadw yn gwneud bron pob fideo yn Gymraeg ac yn Saesneg, ac ar dudalennau Cymraeg y wefan hon fe welwch y fersiwn Gymraeg."),
+    "UCHrn5lixSN1Ru6yZK6Y7XMg": ("Graham Loveluck-Edwards, author of Historic Pubs of Wales and a broadcaster on Bro Radio, tells the history on the doorstep of Glamorgan: the saints Cadog and Dwynwen, Owain Glyndŵr at Coity, the lost towns of Kenfig and Candleston, King Arthur’s Stone on Gower, the Mari Lwyd and the old Welsh Christmas, and the folklore, pubs and churches of the Vale.",
+                                 "Mae Graham Loveluck-Edwards, awdur Historic Pubs of Wales a darlledwr ar Radio Bro, yn adrodd yr hanes ar garreg drws Morgannwg: y seintiau Cadog a Dwynwen, Owain Glyndŵr yng Nghoety, trefi coll Cynffig a Candleston, Maen Ceti ar Benrhyn Gŵyr, y Fari Lwyd a’r hen Nadolig Cymreig, a llên gwerin, tafarnau ac eglwysi’r Fro."),
 }
 
 
 def videos_page():
-    """videos.html: videos on the history of Wales from five YouTube channels Ifan chose (Cadw added 23 Nov 2026). Each video is a link to YouTube
+    """videos.html: videos on the history of Wales from six YouTube channels Ifan chose (Cadw added 23 Nov 2026, Graham Loveluck-Edwards 29 Nov 2026). Each video is a link to YouTube
     (nothing is embedded, so no YouTube cookies); the pictures are YouTube's own small stills, loaded only when seen."""
     chans = json.loads(read("videos.json"))
     first = 12   # newest videos shown as pictures; the rest in a plain list under them
@@ -5869,7 +5881,7 @@ def videos_page():
                     f'<ul class="vid-list">{"".join(item(v, False) for v in rest)}</ul></details>' if rest else "")
                  + "</section>")
     jump = "".join(f'<a href="#{e(c["id"])}">{e(c["name"])}</a>' for c in chans)
-    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from five channels on YouTube that I enjoy, among them Cadw’s own videos of the castles, abbeys and ancient sites of Wales. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o bum sianel ar YouTube rwy’n eu mwynhau, yn eu plith fideos Cadw ei hun am gestyll, abatai a safleoedd hynafol Cymru. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
+    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from six channels on YouTube that I enjoy, among them Cadw’s own videos of the castles, abbeys and ancient sites of Wales. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o chwe sianel ar YouTube rwy’n eu mwynhau, yn eu plith fideos Cadw ei hun am gestyll, abatai a safleoedd hynafol Cymru. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
              f'<p>{bi("The videos are the work of their makers, and the views in them are theirs. For the story told on this site, start with", "Gwaith eu gwneuthurwyr yw’r fideos, a’u barn hwy sydd ynddynt. Am yr hanes a adroddir ar y wefan hon, dechreuwch gyda")} '
              f'<a href="wales-in-10.html">{bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</a>{bi(", the", ", y")} <a href="timeline.html">{bi("Timeline", "Llinell amser")}</a> '
              f'{bi("or", "neu")} <a href="person-arthur.html">{bi("King Arthur", "y Brenin Arthur")}</a>.</p>'
@@ -5880,11 +5892,11 @@ def videos_page():
           'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li.getAttribute("data-t").indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
           'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});document.querySelector(".vid-none").hidden=n>0})})()</script>')
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Watch", "Gwylio", "Videos on the history of Wales", "Fideos am hanes Cymru",
-                 f"{total} videos from five YouTube channels: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
-                 f"{total} o fideos o bum sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid, cestyll Cymru a’i lleoedd cudd.", art="book")
+                 f"{total} videos from six YouTube channels: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
+                 f"{total} o fideos o chwe sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid, cestyll Cymru a’i lleoedd cudd.", art="book")
             + section(f'<div class="narrow vid-intro">{intro}</div>{body}{js}', top=True))
     return page("videos.html", "Videos on the history of Wales · History of Wales",
-                f"{total} videos on the history of Wales from five YouTube channels, Cadw among them: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
+                f"{total} videos on the history of Wales from six YouTube channels, Cadw among them: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
                 main, era="today", track="videos")
 
 
@@ -6867,6 +6879,8 @@ MUSH.setup(globals())
 DAMH.setup(globals())
 import churches as CHU  # noqa: E402  (Cathedrals Abbeys and Churches, the section page: src/churches.py)
 CHU.setup(globals())
+import palaces as PAL  # noqa: E402  (The Royal Palaces of Wales, the section page: src/palaces.py)
+PAL.setup(globals())
 style += OV.CSS
 import battlepages as BP  # noqa: E402  (a page for every battle: battle-<slug>.html, src/battlepages.py, src/battle_long_*.py)
 BP.setup(globals())
@@ -7010,6 +7024,7 @@ def main():
     pages["courts.html"] = courts_page()  # every court in 3D on one page
     for _r in R3D.ready():
         pages[f"court-{_r['id']}.html"] = recon_page(_r)  # Ifan's own 3D reconstructions, each with a Welsh twin
+    pages["royal-palaces.html"] = PAL.page()  # The Royal Palaces of Wales (src/palaces.py), under Places and Maps
     pages["churches.html"] = CHU.page()  # Cathedrals Abbeys and Churches (src/churches.py), under Places and Maps
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
@@ -7029,6 +7044,11 @@ def main():
     pages["whatsnew.html"] = whatsnew_page()
     pages["about.html"] = AB.about_page()
     pages["accessibility.html"] = AB.accessibility_page()
+    pages["shop.html"] = page("shop.html", "Shop · History of Wales", "Prints of the 3D castles and old maps of Wales, and the long reads as ebooks, coming soon; and how to support the site on Ko-fi and Patreon.",
+                              hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Shop", "Siop", "The History of Wales Shop", "Siop Hanes Cymru",
+                                   "Prints of the 3D castles and the old maps of Wales, and the long reads as ebooks to keep, coming soon. Every sale will help keep the rest of the site free.",
+                                   "Printiau o’r cestyll 3D a hen fapiau Cymru, a’r erthyglau hir fel e-lyfrau i’w cadw, yn dod yn fuan. Bydd pob gwerthiant yn helpu i gadw gweddill y wefan am ddim.")
+                              + SUP.shop_main(PX.card_img), era="medieval", og_type="website")
     PCR.setup()   # picture credits: every picture's maker and licence (src/piccredits.py)
     pages["picture-credits.html"] = page("picture-credits.html", "Picture credits", "Every picture on History of Wales, with the person who made it and the licence it is shared under.", PCR.page_main(globals()), era="modern")
     pages["llys-rhosyr.html"] = LLYS.page()  # Llys Rhosyr in 3D (src/llys.py)

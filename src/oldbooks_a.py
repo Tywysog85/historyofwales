@@ -246,7 +246,7 @@ PAGES["aneirin"] = dict(people=["aneirin", "carnhuanawc", "ifor-williams"],
  ])
 
 PAGES["taliesin"] = dict(people=["taliesin", "urien-rheged", "owain-ab-urien", "arthur", "john-davies-mallwyd"],
- links=[("person-taliesin.html", "Taliesin", "Taliesin"), ("legend-taliesin.html", "The tale of Taliesin", "Chwedl Taliesin"), ("book-peniarth.html", "The Peniarth manuscripts", "Llawysgrifau Peniarth")],
+ links=[("story-cad-goddeu.html", "Cad Goddeu: The Battle of the Trees", "Cad Goddeu: Brwydr y Coed"), ("person-taliesin.html", "Taliesin", "Taliesin"), ("legend-taliesin.html", "The tale of Taliesin", "Chwedl Taliesin"), ("book-peniarth.html", "The Peniarth manuscripts", "Llawysgrifau Peniarth")],
  pEn=[
   "|| Written | first half of the 14th century, by one scribe, probably in Glamorgan",
   "|| Kept at | National Library of Wales (Peniarth MS 2)",
