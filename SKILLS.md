@@ -107,6 +107,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### A new museum page and the Museums hub (30 Nov 2026)
+Museum place pages go in `src/museums.py` (map entry, links, people, gallery picture in `PAGE_PICS`; places3.py and pictures.py read it), the text in a `src/place_long_<era>_*.py` file. The hub `src/museumshub.py` (museums.html) lists them in `GROUPS`; museums already on the site under other ids (stfagans, bigpit, margam, waterfront-museum, wool-museum) are only linked. Pictures: use a `g:<gallery id>` from `src/gallery_photos.py` when one fits, so no Commons fetch is needed. Find reusable source chips with `cites.S` (all chips, by key): grep their titles and urls before researching afresh.
+
 ### A new event long read on its own file (30 Nov 2026)
 For a new event (e.g. Edward II's capture, 1326): add its tuple to `EVENTS_MORE` in `src/more.py` (title = page key, slug `event-<title>.html`, "MM-DD" puts it on On This Day), write `src/event_long_<name>.py` (LONG + CITES, `fig()` pictures, `-> page | label` links) and add it to `FILES` in `src/event_long.py`. Old chronicles with full notes are on archive.org as `_djvu.txt` (Baker ed. Thompson 1889, `chronicongalfrid00bakeuoft`; Murimuth, `admurimuthconti00robegoog`); Thompson's notes quote the Annales Paulini, Knighton and the Brut. Read a plaque's words from its Commons photo (Special:FilePath download works from the cloud).
 
