@@ -107,6 +107,11 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 
+### The forum and YesCymru News (30 Nov 2026)
+Ifan's GitHub account is flagged, so his repo (and any GitHub Discussions/giscus forum) is hidden from the public: logged-out `raw.githubusercontent.com` gives 404. So the forum runs on the quiz Worker instead (`worker/src/forum.js`, Durable Object `Forum`, secret `FORUM_KEY`); every message waits for Ifan at `<worker>/forum/admin?key=…`. Page: `src/forum.py` + `src/static/forum.js`, address from `FORUM_URL` or `LEADERBOARD_URL`.
+Test it for real: `npx wrangler dev --local` in `worker/` (needs `python3 src/weeklyquiz.py worker` and `worker/.dev.vars` with `FORUM_KEY=…`), build with `FORUM_URL=http://127.0.0.1:8787`, serve `_site` on 127.0.0.1:8000 (an allowed CORS origin).
+YesCymru headlines come from their public feed `https://www.yes.cymru/latest.rss` (their pages block robots; the feed and sitemap don't) at build time, saved copy `src/yescymru_news.json`; headlines only, linking out, "Celt" ones dropped. Hidden until `YESCYMRU_NEWS=1`.
+
 ### Checking a historical fact across the whole site (30 Nov 2026)
 For one fact (e.g. Edward II made Prince of Wales in Feb 1301, aged 16, not as a baby), grep `src/` in English and Cymraeg for the subject plus the wrong idea (`infant|baby|baban|fab bach`, the quote ‘never a word of English’), read each hit, and fix only the wording that is wrong; Welsh text is often split across string lines, so grep half-phrases too.
 
