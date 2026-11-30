@@ -30,6 +30,18 @@ CITES["bn-lynch"] = src("Lynch, Brenig (1993)", "Lynch, Brenig (1993)",
     "Adroddiad llawn y cloddio yng nghwm Brenig cyn y boddi, gan yr archaeolegydd a’i harweiniodd.")
 
 # ---------------------------------------------------------------- sources: Llyn Eigiau and Dolgarrog
+CITES["dg-ea"] = src("Environment Agency (2021)", "Asiantaeth yr Amgylchedd (2021)",
+    "Lessons from Historical Dam Incidents, technical report", "Environment Agency", "Asiantaeth yr Amgylchedd",
+    "In 1925 two dam failures took lives in Britain: at Skelmorlie in Scotland in August and at Dolgarrog in Wales in "
+    "November; together they led to a campaign for a law, and to the Reservoirs (Safety Provisions) Act 1930, which required "
+    "large reservoirs to be designed, built and inspected by qualified civil engineers; it covered Great Britain, and the Act "
+    "itself states that it does not extend to Northern Ireland.",
+    "Yn 1925 lladdodd dau argae a fethodd bobl ym Mhrydain: yn Skelmorlie yn yr Alban ym mis Awst ac yn Nolgarrog yng Nghymru ym "
+    "mis Tachwedd; gyda’i gilydd arweiniasant at ymgyrch am gyfraith, ac at Ddeddf Cronfeydd Dŵr (Darpariaethau Diogelwch) 1930, a "
+    "fynnai fod cronfeydd mawr yn cael eu cynllunio, eu codi a’u harchwilio gan beirianwyr sifil cymwys; roedd yn cwmpasu Prydain "
+    "Fawr, ac mae’r Ddeddf ei hun yn dweud nad yw’n ymestyn i Ogledd Iwerddon.",
+    url="https://assets.publishing.service.gov.uk/media/603369e7e90e07660cc43890/_Lessons_from_Historical_Dam_Incidents_Technical_Report.pdf")
+
 CITES["dg-conv"] = src("The Conversation (2025)", "The Conversation (2025)",
     "When the dam broke: the 1925 disaster that reshaped a Welsh community and a country’s safety laws",
     "Lynda Yorke (Bangor University) and Giuseppe Forino, The Conversation, 30 October 2025",
@@ -163,7 +175,7 @@ LONG["eigiau"] = dict(
         "|| Built | Eigiau dam finished 1911; Coedty dam 1924; both by the Aluminium Corporation[[cite:dg-cc]]",
         "|| The disaster | 2 November 1925: both dams failed, and sixteen people died in Dolgarrog[[cite:dg-conv,dg-pcw]]",
         "|| Saved | many villagers were at a film show on higher ground; all 200 men in the works escaped[[cite:dg-cc,dg-pcw]]",
-        "|| The law | the Reservoirs (Safety Provisions) Act 1930, the first dam-safety law in Britain[[cite:dg-conv]]",
+        "|| The law | the Reservoirs (Safety Provisions) Act 1930, the first dam-safety law for Great Britain[[cite:dg-conv,dg-ea]]",
         "|| To see | the broken Eigiau dam, the boulders of 1925, and the memorial trail of 2004[[cite:dg-conv,dg-cc]]",
         "## Dolgarrog and the Aluminium Works",
         "Dolgarrog lies on the western side of the Conwy valley, between Llanrwst and Conwy, where the steep wooded slopes of the Carneddau come down to the river. Above it, the little Afon Porth Llwyd falls through a deep gorge from the high lakes of the mountains.[[cite:dg-conv]] That fall of water was what brought industry to the village.",
@@ -185,7 +197,7 @@ LONG["eigiau"] = dict(
         "The people of Dolgarrog did not give up their village or their works. The Coedty dam and its pipeline were rebuilt by March 1927.[[cite:dg-pcw]] The Eigiau dam was never repaired. Instead a tunnel was cut to join Llyn Eigiau to Llyn Cowlyd, the great lake in the next valley, and the tunnel was finished in 1928.[[cite:dg-pcw]]",
         "The broken wall of the Eigiau dam still stands across the valley today, with the great gap where the water broke through under it.[[cite:dg-conv]] The works made metal again, and smelting went on at Dolgarrog until 1 March 1944; in the Second World War the works came under the Ministry of Aircraft Production. Rolling went on for many years more, until the works closed in 2007.[[cite:dg-pcw,dg-cc]]",
         "## The First Law to Keep Dams Safe",
-        "The deaths at Dolgarrog shocked the whole of Britain. Until then there was no law to say that a dam must be checked to see that it was safe. Public anger over the loss of sixteen lives led straight to the Reservoirs (Safety Provisions) Act 1930, the first law in the United Kingdom to govern the safety of dams.[[cite:dg-conv]]",
+        "The deaths at Dolgarrog shocked the whole of Britain. Until then there was no law to say that a dam must be checked to see that it was safe. Earlier that year, in August 1925, a dam had failed at Skelmorlie in Scotland, and five people had died there too. The two disasters of 1925, at Skelmorlie and above all at Dolgarrog, where sixteen lives were lost, led to a campaign for a law, and so to the Reservoirs (Safety Provisions) Act 1930, the first law to govern the safety of dams across Great Britain.[[cite:dg-conv,dg-ea]]",
         "The new law said that large reservoirs must be designed and inspected by qualified, independent engineers. It was updated in 1975 by the Reservoirs Act, which still guards the dams of Wales and Britain today.[[cite:dg-conv,dg-cc]] Every great dam in this land, from Brianne to Vyrnwy, is checked by law because of what happened at Dolgarrog. The sixteen who died did not die for nothing.",
         "## The Boulders and the Memorial",
         "The flood left its mark on the land. At the mouth of the gorge, the boulders that the water brought down from the hills formed a great fan of rock, and it can still be seen by the roadside today. The walls of the gorge, too, still show where the flood tore at them.[[cite:dg-conv]]",
@@ -213,7 +225,7 @@ LONG["eigiau"] = dict(
         "|| Codwyd | argae Eigiau wedi’i orffen 1911; argae Coedty 1924; y ddau gan y Gorfforaeth Alwminiwm[[cite:dg-cc]]",
         "|| Y drychineb | 2 Tachwedd 1925: methodd y ddau argae, a bu farw un ar bymtheg o bobl yn Nolgarrog[[cite:dg-conv,dg-pcw]]",
         "|| Achubwyd | roedd llawer o’r pentrefwyr mewn sioe ffilm ar dir uwch; dihangodd pob un o’r 200 o ddynion yn y gwaith[[cite:dg-cc,dg-pcw]]",
-        "|| Y gyfraith | Deddf Cronfeydd Dŵr (Darpariaethau Diogelwch) 1930, y gyfraith gyntaf ar ddiogelwch argaeau ym Mhrydain[[cite:dg-conv]]",
+        "|| Y gyfraith | Deddf Cronfeydd Dŵr (Darpariaethau Diogelwch) 1930, y gyfraith gyntaf ar ddiogelwch argaeau i Brydain Fawr[[cite:dg-conv,dg-ea]]",
         "|| I’w weld | argae toredig Eigiau, clogfeini 1925, a llwybr coffa 2004[[cite:dg-conv,dg-cc]]",
         "## Dolgarrog a’r Gwaith Alwminiwm",
         "Mae Dolgarrog ar ochr orllewinol dyffryn Conwy, rhwng Llanrwst a Chonwy, lle daw llethrau coediog serth y Carneddau i lawr at yr afon. Uwch ei ben, mae afon fach y Porth Llwyd yn disgyn drwy geunant dwfn o lynnoedd uchel y mynyddoedd.[[cite:dg-conv]] Y cwymp dŵr hwnnw a ddaeth â diwydiant i’r pentref.",
@@ -235,7 +247,7 @@ LONG["eigiau"] = dict(
         "Ni roddodd pobl Dolgarrog eu pentref na’u gwaith i fyny. Ailgodwyd argae Coedty a’i bibell erbyn Mawrth 1927.[[cite:dg-pcw]] Ni thrwsiwyd argae Eigiau erioed. Yn hytrach torrwyd twnnel i gysylltu Llyn Eigiau â Llyn Cowlyd, y llyn mawr yn y cwm nesaf, a gorffennwyd y twnnel yn 1928.[[cite:dg-pcw]]",
         "Mae mur toredig argae Eigiau yn sefyll ar draws y cwm o hyd heddiw, gyda’r bwlch mawr lle torrodd y dŵr drwodd oddi tano.[[cite:dg-conv]] Gwnaeth y gwaith fetel eto, a pharhaodd y toddi yn Nolgarrog hyd 1 Mawrth 1944; yn yr Ail Ryfel Byd daeth y gwaith dan y Weinyddiaeth Cynhyrchu Awyrennau. Parhaodd y rholio am flynyddoedd lawer eto, nes i’r gwaith gau yn 2007.[[cite:dg-pcw,dg-cc]]",
         "## Y Gyfraith Gyntaf i Gadw Argaeau’n Ddiogel",
-        "Syfrdanodd y marwolaethau yn Nolgarrog Brydain gyfan. Hyd hynny nid oedd cyfraith i ddweud bod rhaid archwilio argae i weld a oedd yn ddiogel. Arweiniodd dicter y cyhoedd at golli un bywyd ar bymtheg yn syth at Ddeddf Cronfeydd Dŵr (Darpariaethau Diogelwch) 1930, y gyfraith gyntaf yn y Deyrnas Unedig i reoli diogelwch argaeau.[[cite:dg-conv]]",
+        "Syfrdanodd y marwolaethau yn Nolgarrog Brydain gyfan. Hyd hynny nid oedd cyfraith i ddweud bod rhaid archwilio argae i weld a oedd yn ddiogel. Yn gynharach y flwyddyn honno, ym mis Awst 1925, roedd argae wedi methu yn Skelmorlie yn yr Alban, a bu farw pump o bobl yno hefyd. Arweiniodd dau drychineb 1925, yn Skelmorlie ac yn anad dim yn Nolgarrog, lle collwyd un bywyd ar bymtheg, at ymgyrch am gyfraith, ac felly at Ddeddf Cronfeydd Dŵr (Darpariaethau Diogelwch) 1930, y gyfraith gyntaf i reoli diogelwch argaeau ar draws Prydain Fawr.[[cite:dg-conv,dg-ea]]",
         "Dywedai’r gyfraith newydd fod rhaid i gronfeydd mawr gael eu cynllunio a’u harchwilio gan beirianwyr cymwys, annibynnol. Fe’i diweddarwyd yn 1975 gan Ddeddf Cronfeydd Dŵr, sy’n gwarchod argaeau Cymru a Phrydain o hyd heddiw.[[cite:dg-conv,dg-cc]] Mae pob argae mawr yn y wlad hon, o Brianne i Efyrnwy, yn cael ei archwilio dan gyfraith oherwydd yr hyn a ddigwyddodd yn Nolgarrog. Ni fu farw’r un ar bymtheg yn ofer.",
         "## Y Clogfeini a’r Gofeb",
         "Gadawodd y llif ei ôl ar y tir. Wrth geg y ceunant, ffurfiodd y clogfeini a ddaeth y dŵr i lawr o’r bryniau ffan fawr o graig, a gellir ei gweld wrth ochr y ffordd o hyd heddiw. Mae muriau’r ceunant, hefyd, yn dangos o hyd lle rhwygodd y llif arnynt.[[cite:dg-conv]]",

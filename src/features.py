@@ -705,7 +705,7 @@ import firsthome as _FHM  # The first home of the faith: south-east Wales (src/f
 STORIES = STORIES + [_FHM.STORY]
 for _s in STORIES:  # Madog points on to the penguin and to David Samwell (src/penguin.py, src/samwell.py)
     if _s["id"] == "madog":
-        _s["links"] = _s.get("links", []) + [("story-pen-gwyn.html", "Pen Gwyn: how a Welsh word named the penguin", "Pen Gwyn: sut y rhoddodd gair Cymraeg ei enw i’r pengwin"),
+        _s["links"] = _s.get("links", []) + [("story-pen-gwyn.html", "Pen Gwyn: the Welsh name behind the penguin", "Pen Gwyn: yr enw Cymraeg y tu ôl i’r pengwin"),
                                              ("story-david-samwell.html", "David Samwell, the Welsh surgeon who saw Captain Cook fall", "David Samwell, y llawfeddyg o Gymro a welodd y Capten Cook yn syrthio")]
 for _s in STORIES:  # the long reads on the language and its revival point on to Tolkien and Cymraeg (src/tolkien.py)
     if _s["id"] in ("language", "welsh-revival", "writers"):

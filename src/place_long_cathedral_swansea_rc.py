@@ -42,8 +42,8 @@ CITES["sjc-ts"] = src(
     "the Cross were made in Antwerp; consecrated on 7 December 1919, when a memorial cross to the parishioners who died in "
     "the First World War was unveiled, the gift of the Sisters of St Mary’s Convent; the Benedictines served until 1932; "
     "when the dioceses were redrawn and the diocese of Wrexham created, St Joseph’s became the cathedral of the diocese of "
-    "Menevia, and the sanctuary was reordered in the 1980s; in April 2022 Pope Francis announced the union of the "
-    "Archdiocese of Cardiff and the Diocese of Menevia, with St Joseph’s as co-cathedral; inside are a six-bay arcade on "
+    "Menevia, and the sanctuary was reordered in the 1980s; in April 2022 Cardiff and Menevia came under one "
+    "bishop, and on 12 September 2024 they were united as the Archdiocese of Cardiff-Menevia, with St Joseph’s as co-cathedral; inside are a six-bay arcade on "
     "piers of red Dumfries sandstone, a scissor-braced timber roof resting on carved corbels of music-playing angels, "
     "mosaic dados in the aisles, a sanctuary arch with figures of the Virgin and St Joseph, a sanctuary ceiling painted in "
     "1907 by Hardman & Pippet, a reredos with St Michael and St Gabriel, alabaster altars in the side chapels, a stone and "
@@ -58,7 +58,7 @@ CITES["sjc-ts"] = src(
     "fe’i cysegrwyd ar 7 Rhagfyr 1919, pan ddadorchuddiwyd croes goffa i’r plwyfolion a fu farw yn y Rhyfel Byd Cyntaf, rhodd "
     "Chwiorydd Cwfaint y Santes Fair; bu’r Benedictiaid yn gwasanaethu hyd 1932; pan dynnwyd ffiniau’r esgobaethau eto a chreu "
     "esgobaeth Wrecsam, daeth Sant Joseff yn eglwys gadeiriol esgobaeth Mynyw, ac ad-drefnwyd y cysegr yn y 1980au; ym mis "
-    "Ebrill 2022 cyhoeddodd y Pab Ffransis uno Archesgobaeth Caerdydd ac Esgobaeth Mynyw, gyda Sant Joseff yn gyd-eglwys "
+    "Ebrill 2022 daeth Caerdydd a Mynyw dan un esgob, ac ar 12 Medi 2024 fe’u hunwyd yn Archesgobaeth Caerdydd-Mynyw, gyda Sant Joseff yn gyd-eglwys "
     "gadeiriol; y tu mewn mae arcêd o chwe chilfach ar bileri o dywodfaen coch Dumfries, to pren siswrn-brês yn gorffwys ar "
     "gorbelau cerfiedig o angylion yn canu offerynnau, dados mosaig yn yr eiliau, bwa cysegr gyda ffigurau o’r Forwyn a Sant "
     "Joseff, nenfwd cysegr a baentiwyd yn 1907 gan Hardman & Pippet, reredos gyda Sant Mihangel a Sant Gabriel, allorau alabastr "
@@ -88,6 +88,19 @@ CITES["sjc-ts-stdavid"] = src(
     "daeth y Benedictiaid a daeth Dewi Sant yn briordy cenhadol.",
     url="https://taking-stock.org.uk/building/swansea-st-david/")
 
+CITES["vat-cm"] = src(
+    "Holy See Press Office", "Swyddfa’r Wasg y Sanctaidd", "Bulletins of 27 April 2022 and 12 September 2024 on Cardiff and Menevia",
+    "Holy See Press Office, Vatican", "Swyddfa’r Wasg y Sanctaidd, y Fatican",
+    "On 27 April 2022 Pope Francis appointed Mark O’Toole, Bishop of Plymouth, as Archbishop of Cardiff and at the same time "
+    "Bishop of Menevia, so that the two sees came under one bishop; on 12 September 2024 the Archdiocese of Cardiff and the "
+    "Diocese of Menevia were formally united as the Archdiocese of Cardiff-Menevia, with Mark O’Toole as its first archbishop, "
+    "St David’s in Cardiff as its metropolitan cathedral and St Joseph’s in Swansea as its co-cathedral.",
+    "Ar 27 Ebrill 2022 penododd y Pab Ffransis Mark O’Toole, Esgob Plymouth, yn Archesgob Caerdydd ac ar yr un pryd yn Esgob "
+    "Mynyw, fel y daeth y ddwy esgobaeth dan un esgob; ar 12 Medi 2024 unwyd Archesgobaeth Caerdydd ac Esgobaeth Mynyw yn "
+    "ffurfiol yn Archesgobaeth Caerdydd-Mynyw, gyda Mark O’Toole yn archesgob cyntaf iddi, Dewi Sant yng Nghaerdydd yn eglwys "
+    "gadeiriol fetropolitan a Sant Joseff yn Abertawe yn gyd-eglwys gadeiriol.",
+    url="https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/09/12/240912d.html")
+
 LONG["swansea-rc-cathedral"] = dict(
     en=[
         "High on the hillside of Greenhill in Swansea, its long side to the street and its spire looking across the valley "
@@ -97,7 +110,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "|| Built | 1886–1888, by Pugin and Pugin[[cite:sjc-cadw,sjc-ts]]",
         "|| Opened | 25 November 1888, by Bishop Hedley[[cite:sjc-ts]]",
         "|| Consecrated | 7 December 1919[[cite:sjc-ts]]",
-        "|| Cathedral | Of the diocese of Menevia; co-cathedral since 2022[[cite:sjc-ts]]",
+        "|| Cathedral | Of the diocese of Menevia; co-cathedral of Cardiff-Menevia since 12 September 2024[[cite:vat-cm]]",
         "## Swansea and St David’s",
         "The first Catholic church of modern Swansea was named for the patron saint of Wales. Lady Catherine Eyre of Bath gave "
         "£3,000 towards churches in Swansea and Cardiff, on one condition, that both should be dedicated to St David.[[cite:crc-ts]] "
@@ -151,7 +164,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "colours.[[cite:sjc-ts]]",
         "## One Bishop, Two Churches",
         "St Joseph’s has a twin in Cardiff. The same architects, Pugin and Pugin, designed the new church of St David in Charles Street, and the same bishop, John Cuthbert Hedley, opened it on 24 May 1887, eighteen months before he came to Greenhill.[[cite:crc-ts,sjc-ts]] Cardiff’s church cost a little over £11,000, and St Joseph’s about £10,000.[[cite:crc-ts,sjc-cadw]] Peter Paul Pugin was working at the same time for the Benedictines at Belmont, near Hereford, so the monks of Swansea already knew his work.[[cite:sjc-ts]]",
-        "Today the two churches are partners once more. Since 2022 St David’s in Cardiff and St Joseph’s in Swansea have been the two cathedrals of one united diocese, built by the same hands within a year and a half of each other.[[cite:sjc-ts]] I find that a happy ending to the story that Lady Eyre began with her gift to both towns.",
+        "Today the two churches are partners once more. They have shared one bishop since April 2022, and since 12 September 2024 St David’s in Cardiff and St Joseph’s in Swansea have been the two cathedrals of one united archdiocese, Cardiff-Menevia, built by the same hands within a year and a half of each other.[[cite:vat-cm,sjc-ts]] I find that a happy ending to the story that Lady Eyre began with her gift to both towns.",
         "## Consecrated in 1919",
         "On 7 December 1919 the church was consecrated. On the same day a memorial cross was unveiled to the men of the parish "
         "who had died in the First World War, the gift of the sisters of St Mary’s Convent in Greenhill.[[cite:sjc-ts]] It "
@@ -165,9 +178,10 @@ LONG["swansea-rc-cathedral"] = dict(
         "So the church on Greenhill became the mother church of the Catholics of west Wales.[[cite:sjc-ts]]",
         "In the 1980s the sanctuary was reordered. The high altar was taken away from its reredos and brought forward, the "
         "tabernacle was moved to a new chapel of the Blessed Sacrament in the old Lady Chapel, and the bishop’s chair was set in "
-        "the centre where the high altar had stood.[[cite:sjc-ts]] In April 2022 Pope Francis announced that the Archdiocese "
-        "of Cardiff and the Diocese of Menevia were to be joined, and St Joseph’s became their co-cathedral, alongside St "
-        "David’s in Cardiff.[[cite:sjc-ts]] The two churches that Lady Eyre’s gift helped to begin, in Swansea and in Cardiff, "
+        "the centre where the high altar had stood.[[cite:sjc-ts]] On 27 April 2022 Pope Francis named Mark O’Toole "
+        "Archbishop of Cardiff and Bishop of Menevia together, so that the two came under one bishop. On 12 September 2024 they "
+        "were formally united as the Archdiocese of Cardiff-Menevia, and St Joseph’s became its co-cathedral, alongside St "
+        "David’s in Cardiff.[[cite:vat-cm,sjc-ts]] The two churches that Lady Eyre’s gift helped to begin, in Swansea and in Cardiff, "
         "are now joined in one archdiocese.",
         "## The Outside",
         "The church is not turned to the east. Its altar end lies to the south, and its west front faces up the street.[[cite:sjc-ts]] "
@@ -213,7 +227,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "|| Codwyd | 1886–1888, gan Pugin a Pugin[[cite:sjc-cadw,sjc-ts]]",
         "|| Agorwyd | 25 Tachwedd 1888, gan yr Esgob Hedley[[cite:sjc-ts]]",
         "|| Cysegrwyd | 7 Rhagfyr 1919[[cite:sjc-ts]]",
-        "|| Eglwys gadeiriol | Esgobaeth Mynyw; cyd-eglwys gadeiriol ers 2022[[cite:sjc-ts]]",
+        "|| Eglwys gadeiriol | Esgobaeth Mynyw; cyd-eglwys gadeiriol Caerdydd-Mynyw ers 12 Medi 2024[[cite:vat-cm]]",
         "## Abertawe a Dewi Sant",
         "Enwyd eglwys Gatholig gyntaf Abertawe fodern ar ôl nawddsant Cymru. Rhoddodd y Fonesig Catherine Eyre o Gaerfaddon £3,000 "
         "at eglwysi yn Abertawe a Chaerdydd, ar un amod, bod y ddwy’n cael eu cysegru i Ddewi Sant.[[cite:crc-ts]] Codwyd Dewi Sant "
@@ -260,7 +274,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "Mae’r rhan fwyaf o’r paentio wedi mynd erbyn hyn, ond mae nenfwd y cysegr yn dal i gadw’i liwiau cyfoethog.[[cite:sjc-ts]]",
         "## Un Esgob, Dwy Eglwys",
         "Mae gan Sant Joseff efaill yng Nghaerdydd. Yr un penseiri, Pugin a Pugin, a gynlluniodd eglwys newydd Dewi Sant yn Stryd Charles, a’r un esgob, John Cuthbert Hedley, a’i hagorodd ar 24 Mai 1887, ddeunaw mis cyn iddo ddod i Greenhill.[[cite:crc-ts,sjc-ts]] Costiodd eglwys Caerdydd ychydig dros £11,000, a Sant Joseff tua £10,000.[[cite:crc-ts,sjc-cadw]] Roedd Peter Paul Pugin yn gweithio ar yr un pryd i’r Benedictiaid ym Melmont, ger Henffordd, felly roedd mynaich Abertawe eisoes yn adnabod ei waith.[[cite:sjc-ts]]",
-        "Heddiw mae’r ddwy eglwys yn bartneriaid unwaith eto. Ers 2022 Dewi Sant yng Nghaerdydd a Sant Joseff yn Abertawe yw dwy eglwys gadeiriol un esgobaeth unedig, wedi’u codi gan yr un dwylo o fewn blwyddyn a hanner i’w gilydd.[[cite:sjc-ts]] Rwy’n gweld hynny’n ddiweddglo hapus i’r stori a ddechreuodd y Fonesig Eyre gyda’i rhodd i’r ddwy dref.",
+        "Heddiw mae’r ddwy eglwys yn bartneriaid unwaith eto. Maen nhw wedi rhannu un esgob ers Ebrill 2022, ac ers 12 Medi 2024 Dewi Sant yng Nghaerdydd a Sant Joseff yn Abertawe yw dwy eglwys gadeiriol un archesgobaeth unedig, Caerdydd-Mynyw, wedi’u codi gan yr un dwylo o fewn blwyddyn a hanner i’w gilydd.[[cite:vat-cm,sjc-ts]] Rwy’n gweld hynny’n ddiweddglo hapus i’r stori a ddechreuodd y Fonesig Eyre gyda’i rhodd i’r ddwy dref.",
         "## Ei Chysegru yn 1919",
         "Ar 7 Rhagfyr 1919 cysegrwyd yr eglwys. Ar yr un dydd dadorchuddiwyd croes goffa i ddynion y plwyf a fu farw yn y Rhyfel Byd "
         "Cyntaf, rhodd chwiorydd Cwfaint y Santes Fair yn Greenhill.[[cite:sjc-ts]] Mae’n dal i sefyll, yn uchel a llwyd, ym mhen "
@@ -273,8 +287,9 @@ LONG["swansea-rc-cathedral"] = dict(
         "Greenhill yn fam eglwys Catholigion gorllewin Cymru.[[cite:sjc-ts]]",
         "Yn y 1980au ad-drefnwyd y cysegr. Tynnwyd yr allor fawr oddi wrth ei reredos a’i dwyn ymlaen, symudwyd y tabernacl i gapel "
         "newydd y Sacrament Bendigaid yn yr hen Gapel Mair, a gosodwyd cadair yr esgob yn y canol lle safai’r allor fawr.[[cite:sjc-ts]] "
-        "Ym mis Ebrill 2022 cyhoeddodd y Pab Ffransis fod Archesgobaeth Caerdydd ac Esgobaeth Mynyw i’w huno, a daeth Sant Joseff yn "
-        "gyd-eglwys gadeiriol iddynt, ochr yn ochr â Dewi Sant yng Nghaerdydd.[[cite:sjc-ts]] Mae’r ddwy eglwys y bu rhodd y Fonesig "
+        "Ar 27 Ebrill 2022 enwodd y Pab Ffransis Mark O’Toole yn Archesgob Caerdydd ac yn Esgob Mynyw ar yr un pryd, fel y daeth y ddwy "
+        "dan un esgob. Ar 12 Medi 2024 fe’u hunwyd yn ffurfiol yn Archesgobaeth Caerdydd-Mynyw, a daeth Sant Joseff yn "
+        "gyd-eglwys gadeiriol iddi, ochr yn ochr â Dewi Sant yng Nghaerdydd.[[cite:vat-cm,sjc-ts]] Mae’r ddwy eglwys y bu rhodd y Fonesig "
         "Eyre yn help i’w dechrau, yn Abertawe ac yng Nghaerdydd, yn awr ynghyd mewn un archesgobaeth.",
         "## Y Tu Allan",
         "Nid yw’r eglwys wedi’i throi tua’r dwyrain. Mae pen yr allor tua’r de, a’i ffrynt gorllewinol yn wynebu i fyny’r stryd.[[cite:sjc-ts]] "

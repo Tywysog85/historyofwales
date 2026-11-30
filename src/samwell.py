@@ -11,7 +11,7 @@ from person_long_common import src as _src
 
 STORY = dict(id="david-samwell", era="revival", art="ship", mins=11,
   people=["twm-or-nant", "owain-myfyr", "william-owen-pughe", "john-evans-waunfawr", "madog"],
-  links=[("story-pen-gwyn.html", "Pen Gwyn: how a Welsh word named the penguin", "Pen Gwyn: sut y rhoddodd gair Cymraeg ei enw i’r pengwin"),
+  links=[("story-pen-gwyn.html", "Pen Gwyn: the Welsh name behind the penguin", "Pen Gwyn: yr enw Cymraeg y tu ôl i’r pengwin"),
          ("person-twm-or-nant.html", "Twm o’r Nant, his hero", "Twm o’r Nant, ei arwr"),
          ("story-madog.html", "Prince Madog’s voyage to America, and the Welsh Indians", "Mordaith y Tywysog Madog i America, a’r Indiaid Cymreig"),
          ("story-eisteddfod.html", "The eisteddfod", "Yr eisteddfod"),
