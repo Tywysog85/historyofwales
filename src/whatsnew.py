@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-30", "Brychan Brycheiniog, and the two Brychans", "Brychan Brycheiniog, a’r ddau Frychan",
+     "Brychan’s life is now a ten-minute read: the old account kept at Brecon, and the two kings of one name, the earlier Brychan of Garthmadrun and the later Brychan of the north, whose daughters were the mothers of Urien Rheged and Llywarch Hen.",
+     "Mae bywyd Brychan bellach yn ddarlleniad deg munud: yr hen hanes a gadwyd yn Aberhonddu, a’r ddau frenin o’r un enw, Brychan cynharaf Garthmadrun a Brychan diweddarach y gogledd, yr oedd ei ferched yn famau i Urien Rheged a Llywarch Hen.",
+     "person-brychan.html"),
     ("2026-11-30", "Six more lives grown into ten-minute reads", "Chwe bywyd arall wedi tyfu’n ddarlleniadau deg munud",
      "Full lives in English and Cymraeg: Alfred Russel Wallace of Usk and his years in the Vale of Neath; Mark Williams of Cwm, three times champion of the world; Sir Clough Williams-Ellis and how he built Portmeirion; Sir William Jones and the one family of languages; Thomas Williams, the Copper King of Parys Mountain; and Constantine the Great, made emperor in Britain in 306.",
      "Bywydau llawn yn Saesneg a Chymraeg: Alfred Russel Wallace o Frynbuga a’i flynyddoedd yng Nghwm Nedd; Mark Williams o’r Cwm, pencampwr y byd deirgwaith; Syr Clough Williams-Ellis a sut y cododd Bortmeirion; Syr William Jones ac un teulu’r ieithoedd; Thomas Williams, Brenin Copr Mynydd Parys; a Chystennin Fawr, a wnaed yn ymerawdwr ym Mhrydain yn 306.",

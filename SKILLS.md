@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026)
+The cloud can fetch the whole dictionary: `curl -sL -o wcd.txt "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt"` (scratch folder), then `grep -n "^NAME"` for the entry (headwords are in capitals) and read only those lines. Good for dating people by their pedigrees (it is where the two Brychans, I c. 400 and II c. 470, are set out). earlybritishkingdoms.com refuses curl unless a browser User-Agent is sent.
 ### Region beside a bare "in the south-east" too (30 Nov 2026, evening)
 - `src/region_rule.py` also names the region after a bare place-phrase: "in/of/across the north-east" (EN) or "yn/o y de-ddwyrain" (CY), only before a full stop, comma, "and", "a’r", "where" and similar; "the south-west of Wales" gets it after "of Wales".
 - Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.
