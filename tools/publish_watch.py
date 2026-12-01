@@ -22,6 +22,7 @@ def git(*a):
 
 
 def done(code, line, problem_key=""):
+    # problem_key names the stuck live commit, so one outage is told once however many merges pile up behind it
     old = ""
     if state:
         try: old = open(state).read().strip()
@@ -59,5 +60,5 @@ if expected and live != expected and subprocess.run(["git", "merge-base", "--is-
                                                     capture_output=True).returncode != 0:
     subj = git("show", "-s", "--format=%s", expected)[:90]
     done(1, f"work merged at {when(expected)} ({expected[:8]}, \"{subj}\") is not live after the "
-            f"{hour.strftime('%-I %p')} publish; the live site is still {live[:8]} from {up}", expected)
+            f"{hour.strftime('%-I %p')} publish; the live site is still {live[:8]} from {up}", "stuck-" + live[:12])
 done(0, f"live site is {live[:8]}, published {up}; everything merged before {hour.strftime('%-I %p')} is live")
