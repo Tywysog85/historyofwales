@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Check the whole list before growing (1 Dec 2026)
+When Ifan sends a list of pages to grow, measure each live page first (`short_reads.words` on the fetched HTML, EN and CY) and grow only those under the target; say which were already long enough, and keep saints at five minutes. One helper per short page, one build at the end.
 ### Selling the ebook and prints: Ko-fi Shop and Redbubble (1 Dec 2026)
 Ko-fi Shop (ebooks): Shop, Enable Shop, then Add Product, Digital Download; upload the PDF and the EPUB together so buyers get both, the cover JPEG as the product image, £4.99, a description ending "Every copy helps keep the website free". Redbubble (prints; Etsy's payment step kept hanging, so dropped): sign up as an artist (shop `historyofwales`), add payment details and a bio, then Add New Work per picture with title, up to 15 tags, description, Wall art ticked. Redbubble wants 5 public designs before the shop shows, files of 5,000 px or more on the long side (make them with `tools/print_render.js`, entry below) and a 2,400 × 600 shop cover. Only Ifan's own 3D models, and only once he says they are finished. When he sends the shop links, swap "Coming soon" for Buy buttons in `src/support.py`.
 ### Making one of Ifan's 3D models smaller for the web (1 Dec 2026)

@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Penmynydd, the cradle of the Tudors", "Penmynydd, crud y Tuduriaid",
+     "A ten-minute read in English and Cymraeg: the grandsons of Ednyfed Fychan, the Tudor brothers who took Conwy Castle for Owain Glyndŵr in 1401, the road to Bosworth, the house of 1576, St Gredifael’s church and its tomb, and the almshouses of 1620.",
+     "Darlleniad deg munud yn Saesneg a Chymraeg: wyrion Ednyfed Fychan, y brodyr Tuduraidd a gipiodd Gastell Conwy dros Owain Glyndŵr yn 1401, y ffordd i Bosworth, tŷ 1576, eglwys Gredifael a’i beddrod, ac elusendai 1620.",
+     "place-penmynydd.html"),
     ("2026-12-01", "Catrin o Ferain, the Mother of Wales, told in full", "Catrin o Ferain, Mam Cymru, yn llawn",
      "Catrin of Berain now a ten-minute read in English and Cymraeg: her line from Marchweithian, Lord of Is-aled, Clough’s brick house of Bach-y-graig with its six storeys, ‘Efe a aeth yn Clough’, her portrait at Lleweni with a lock of Clough’s hair, and Sir John Salusbury the Strong.",
      "Catrin o Ferain yn ddarlleniad deg munud yn Saesneg a Chymraeg: ei llinach o Farchweithian, Arglwydd Is-aled, tŷ brics Clough ym Machegraig a’i chwe llawr, ‘Efe a aeth yn Clough’, ei phortread yn Lleweni â chudyn o wallt Clough, a Syr John Salusbury y Cryf.",
