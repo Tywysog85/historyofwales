@@ -178,6 +178,18 @@ MORE_PLACES = [
  _p("carreg-coetan-arthur-chambered-tomb", "Carreg Coetan Arthur", "Carreg Coetan Arthur", "ancient", 52.019, -4.828, "3650–3020 BC", "dolmen", "",
     "Arthur’s quoit by the estuary of the Nyfer at Newport, the most coastal of the Nevern valley tombs: a wedge-shaped capstone balanced on two stones, with an upturned bowl and cremated bone of the New Stone Age found beside it.",
     "Coeten Arthur ger aber Nyfer yn Nhrefdraeth, yr agosaf at y môr o feddrodau dyffryn Nyfer: maen capan siâp lletem yn cydbwyso ar ddau faen, gyda bowlen wyneb i waered ac asgwrn wedi’i amlosgi o Oes Newydd y Cerrig wedi’u canfod wrth ei ymyl."),
+ _p("trefignath-chambered-tomb", "Trefignath Chambered Tomb", "Beddrod Siambr Trefignath", "ancient", 53.293, -4.614, "3750–2250 BC", "dolmen", "",
+    "Three stone tombs of the first farmers of Holy Island, built one after another on a rocky ridge outside Holyhead from about 3750 BC and used for some 1,500 years; the last still keeps its capstones and two tall portal stones.",
+    "Tri beddrod carreg ffermwyr cyntaf Ynys Gybi, a godwyd y naill ar ôl y llall ar gefnen greigiog y tu allan i Gaergybi o tua 3750 CC ac a ddefnyddiwyd am tua 1,500 o flynyddoedd; mae’r olaf yn dal i gadw ei feini capan a dau faen porth tal."),
+ _p("lligwy-burial-chamber", "Lligwy Burial Chamber", "Siambr Gladdu Llugwy", "ancient", 53.350, -4.253, "New Stone Age", "dolmen", "",
+    "A tomb near Moelfre roofed by a capstone of some 25 tons, one of the biggest in Britain, set low over a crack in the rock; men, women and children were laid in it, and the country people called it Arthur’s Quoit.",
+    "Beddrod ger Moelfre dan faen capan o tua 25 tunnell, un o’r mwyaf ym Mhrydain, wedi’i osod yn isel dros hollt yn y graig; rhoddwyd dynion, menywod a phlant i orffwys ynddo, a galwai pobl y wlad ef yn Goeten Arthur."),
+ _p("gors-fawr-stone-circle", "Gors Fawr Stone Circle", "Cylch Cerrig Gors Fawr", "ancient", 51.931, -4.715, "Bronze Age", "stone", "",
+    "The only stone circle in Wales that survives whole: sixteen stones on the common at Mynachlog-ddu, eight of them Preseli bluestone, with a pair of tall stones near by that seem to frame Carn Menyn on the skyline.",
+    "Yr unig gylch cerrig yng Nghymru sydd wedi goroesi’n gyfan: un ar bymtheg o feini ar y comin ym Mynachlog-ddu, wyth ohonynt o garreg las y Preseli, gyda phâr o feini tal gerllaw sydd fel petaent yn fframio Carn Menyn ar y gorwel."),
+ _p("carn-menyn-bluestones", "Carn Menyn and the Preseli Bluestones", "Carn Menyn a Cherrig Gleision y Preseli", "ancient", 51.960, -4.703, "c. 3000 BC", "mtn", "",
+    "The rocks of spotted dolerite on the Preseli Hills that gave Stonehenge its bluestones, some 175 miles to the east, with quarry hollows, pillars left on the slope and the cairn called Coetan Arthur.",
+    "Creigiau dolerit smotiog Mynyddoedd y Preseli a roddodd ei cherrig gleision i Gôr y Cewri, tua 175 milltir i’r dwyrain, gyda phantiau chwarel, pileri a adawyd ar y llethr a’r garnedd a elwir Coetan Arthur."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
