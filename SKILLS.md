@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Correcting a fact from a family member (1 Dec 2026)
+When someone close to the story (here Ydwena Jones, on Atgofion Epynt) says a sourced line is wrong, take their facts from Ifan, remove the source chip from that sentence (the source was wrong) and drop any detail no source backs. `grep -rn` the name across `src/` to catch the long read, place page top-ups (`five_ten_*.py`) and both languages; the cite notes too.
 ### Commons pictures when the cloud gets 429, and rewriting a pieced-together page (1 Dec 2026)
 Commons `Special:FilePath` and the API answer 429 from the cloud, but `upload.wikimedia.org/wikipedia/commons/thumb/<h0>/<h0h1>/<File_name>/1280px-<File_name>` (h = md5 of the name with underscores) often works; retry later if one 429s. For a `!! id` picture in the text, save `src/static/gallery/<id>.webp` (fits 1280×1000) and `<id>-s.webp` (fits 600×800) and add a `GALLERY` line in `src/gallery_photos.py` (`src/photo_files.json` is only for Commons links on person/place photos). A page built from a base text plus GROW and five_* top-ups that reads in the wrong order (Asser) is best rewritten as one file (`src/asser_life.py`) and the old top-ups removed, keeping their cite keys.
 ### Guarding a look Ifan chose with a build check (1 Dec 2026)
