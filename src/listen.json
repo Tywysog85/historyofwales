@@ -1209,22 +1209,22 @@
   "cy": {
    "file": "coal-cy.m4a",
    "release": "listen",
-   "secs": 954.0,
+   "secs": 1035.5,
    "marks": [
-    61.04,
-    188.58,
-    260.1,
-    387.92,
-    621.95,
-    720.83,
-    890.71
+    66.44,
+    204.24,
+    281.35,
+    420.1,
+    674.33,
+    781.39,
+    966.85
    ],
    "hash": "a8f638944c3a",
-   "voice": "azure:cy-GB-AledNeural",
+   "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
-   "voice_name": "Aled",
+   "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3939036
+   "bytes": 4242953
   },
   "en": {
    "file": "coal-en.m4a",
@@ -17603,48 +17603,48 @@
   "cy": {
    "file": "hillforts-cy.m4a",
    "release": "listen",
-   "secs": 1273.6,
+   "secs": 1288.4,
    "marks": [
     99.6,
     202.22,
     336.15,
     421.29,
     588.41,
-    654.17,
-    732.23,
-    828.87,
-    1104.22,
-    1217.82
+    668.99,
+    747.05,
+    843.69,
+    1119.04,
+    1232.64
    ],
-   "hash": "be4a0d9e704c",
+   "hash": "8abaca65306a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 5141299
+   "bytes": 5291577
   },
   "en": {
    "file": "hillforts-en.m4a",
    "release": "listen",
-   "secs": 1056.8,
+   "secs": 1070.2,
    "marks": [
     88.44,
     175.34,
     285.34,
     357.11,
     492.95,
-    551.16,
-    616.3,
-    693.66,
-    918.85,
-    1008.7
+    564.48,
+    629.61,
+    706.98,
+    932.16,
+    1022.01
    ],
-   "hash": "e3c286a928ad",
+   "hash": "09f2baca486b",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 4411020
+   "bytes": 4672126
   }
  },
  "home-front-wales": {
@@ -18242,50 +18242,50 @@
   "cy": {
    "file": "laws-in-wales-acts-cy.m4a",
    "release": "listen",
-   "secs": 1004.5,
+   "secs": 1058.3,
    "marks": [
-    121.24,
-    242.25,
-    314.39,
-    356.07,
-    412.06,
-    458.17,
-    592.01,
-    672.83,
-    769.54,
-    871.77,
-    911.2
+    144.09,
+    265.09,
+    337.24,
+    378.92,
+    440.04,
+    486.14,
+    628.82,
+    722.37,
+    819.03,
+    921.26,
+    960.69
    ],
-   "hash": "962e3f25271d",
+   "hash": "0a8c746a2b3a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4066458
+   "bytes": 4403489
   },
   "en": {
    "file": "laws-in-wales-acts-en.m4a",
    "release": "listen",
-   "secs": 844.7,
+   "secs": 887.7,
    "marks": [
-    107.56,
-    208.51,
-    269.04,
-    304.19,
-    354.31,
-    394.81,
-    507.68,
-    571.69,
-    650.7,
-    735.77,
-    769.99
+    125.21,
+    226.16,
+    286.69,
+    321.84,
+    375.81,
+    416.31,
+    537.11,
+    611.0,
+    690.3,
+    775.38,
+    809.59
    ],
-   "hash": "f54757ce676c",
+   "hash": "19c9f26ebe20",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3517222
+   "bytes": 3879126
   }
  },
  "learning": {
@@ -19826,46 +19826,46 @@
   "cy": {
    "file": "neglected-british-history-cy.m4a",
    "release": "listen",
-   "secs": 1207.9,
+   "secs": 1373.4,
    "marks": [
     157.9,
     260.0,
     361.35,
-    525.58,
-    689.63,
-    791.49,
-    957.19,
-    1060.11,
-    1148.09
+    691.16,
+    855.21,
+    957.08,
+    1122.78,
+    1225.7,
+    1313.68
    ],
-   "hash": "9de41fa718d1",
+   "hash": "37405a03e8da",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4910448
+   "bytes": 5751048
   },
   "en": {
    "file": "neglected-british-history-en.m4a",
    "release": "listen",
-   "secs": 854.8,
+   "secs": 940.4,
    "marks": [
-    121.88,
-    186.29,
-    259.73,
-    368.57,
-    484.18,
-    554.71,
-    678.24,
-    748.42,
-    806.36
+    121.99,
+    186.4,
+    259.84,
+    454.16,
+    569.76,
+    640.3,
+    763.83,
+    834.01,
+    891.95
    ],
-   "hash": "feff4fd02925",
+   "hash": "1dd0fea2df5e",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3553744
+   "bytes": 4104452
   }
  },
  "nest": {
@@ -46604,46 +46604,50 @@
   "cy": {
    "file": "rebecca-riots-cy.m4a",
    "release": "listen",
-   "secs": 862.9,
+   "secs": 1162.7,
    "marks": [
-    106.77,
-    215.41,
-    302.5,
-    374.45,
-    432.46,
-    541.49,
-    666.12,
-    775.46,
-    800.85
+    110.96,
+    219.6,
+    306.69,
+    378.64,
+    436.65,
+    597.05,
+    701.9,
+    782.86,
+    926.93,
+    1036.28,
+    1061.67
    ],
-   "hash": "5f601e49b2a6",
+   "hash": "6166013a4c17",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3477358
+   "bytes": 4802244
   },
   "en": {
    "file": "rebecca-riots-en.m4a",
    "release": "listen",
-   "secs": 714.4,
+   "secs": 965.2,
    "marks": [
-    92.72,
-    180.64,
-    248.39,
-    307.48,
-    354.56,
-    443.75,
-    546.06,
-    635.27,
-    656.79
+    96.4,
+    184.31,
+    252.06,
+    311.15,
+    358.24,
+    487.99,
+    571.95,
+    641.24,
+    759.55,
+    848.76,
+    870.27
    ],
-   "hash": "1198f3640de3",
+   "hash": "14d08504601d",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2972778
+   "bytes": 4197250
   }
  },
  "researching-the-war": {
@@ -56118,54 +56122,56 @@
   "cy": {
    "file": "tryweryn-cy.m4a",
    "release": "listen",
-   "secs": 1314.9,
+   "secs": 1392.6,
    "marks": [
     130.85,
     235.13,
     304.9,
     380.58,
     445.28,
-    569.99,
-    616.81,
-    770.96,
-    816.15,
-    860.55,
-    942.01,
-    1062.41,
-    1176.46
+    548.82,
+    647.72,
+    694.53,
+    848.68,
+    893.87,
+    938.27,
+    1019.73,
+    1140.13,
+    1254.18
    ],
-   "hash": "9990b43f3d3e",
+   "hash": "79b405c52926",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 5318526
+   "bytes": 5724903
   },
   "en": {
    "file": "tryweryn-en.m4a",
    "release": "listen",
-   "secs": 1078.2,
+   "secs": 1142.3,
    "marks": [
     118.55,
     206.07,
     261.75,
     324.8,
     377.9,
-    475.95,
-    514.81,
-    645.05,
-    684.33,
-    723.58,
-    791.14,
-    886.91,
-    962.1
+    458.62,
+    540.12,
+    578.99,
+    709.23,
+    748.5,
+    787.75,
+    855.31,
+    951.09,
+    1026.28
    ],
-   "hash": "8458883b7cea",
+   "hash": "551281133a7d",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 4498091
+   "bytes": 4968280
   }
  },
  "two-king-arthurs": {
