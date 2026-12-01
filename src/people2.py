@@ -64,6 +64,8 @@ import people2l as _L
 ALL = ALL + _L.PEOPLE  # Glyndwr and Wars of the Roses leaders, Dictionary research of 30 November 2026 (src/people2l.py)
 import people2m as _M
 ALL = ALL + _M.PEOPLE  # poets, Dictionary research of 30 November 2026 (src/people2m.py)
+import people2n as _N
+ALL = ALL + _N.PEOPLE  # Tudor and Stuart lives, Dictionary research of 1 December 2026 (src/people2n.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]
