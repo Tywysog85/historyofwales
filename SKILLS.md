@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Saint pages at five minutes, and saints known only by a name (1 Dec 2026)
+Saint pages must pass the five-minute build check (1,100 English words), so the helper brief (`/mnt/project-files/work/saints-research/BRIEF.md`, lessons 30 Nov and 1 Dec) asks for 1,150 with sourced context: the church, parish and place-name, family from Bonedd y Saint and the kin's churches, the well, feast customs, the kingdom of the time, and neighbouring saints. A saint known only by a name (Ifan, 30 Nov) gets a section on a family or area page instead (e.g. `tyfodwg` with Tudwg), marked `shared <page id>` in `notes/saints-master.md`. Welsh quotation marks go only round real Welsh source words. Word counter: `cd src && PYTHONPATH=. python3 .../wc_saint.py saintpages_06a`.
 ### New museum and person pages wired from ROWS (1 Dec 2026)
 Writers put each page's short data (`ROWS`: name, map point, one-liner, picture, links, people) at the end of their own text file; `src/museums.py` reads `ROWS` from `place_long_industrial_g.py` / `place_long_modern_e.py` and `src/pictures.py` takes its `FIGS`. A place that already exists (the National Library is `library`, in `src/more.py`) gets the new text under its old id, and the old shorter `LONG` is removed (the build stops on "written up twice"). New Commons pictures need local copies before the build will use them: call `tools/fetch_photos.py`'s `main()` with `wanted` set to just the new file names (Commons `Special:FilePath` works from the cloud), and keep `src/photo_files.json`'s Windows line endings. `person_long.py` now also reads `_p` files.
 ### Swapping in all of Ifan's edited 3D at once (30 Nov 2026)

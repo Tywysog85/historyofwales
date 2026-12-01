@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Twenty more saints of Wales", "Ugain yn rhagor o saint Cymru",
+     "Twenty more saints have five-minute pages in English and Welsh, with their family, churches, wells and feast days: among them Cwyfen of the church in the sea at Llangwyfan, Gwenfaen of Rhoscolyn, Cynllo of Maelienydd, Tegwyn of Llandecwyn, Rhychwyn of Llanrhychwyn, Gwyndaf Hen, and Tyfodwg with his son Tudwg.",
+     "Mae gan ugain yn rhagor o saint dudalennau pum munud yn Saesneg a Chymraeg, gyda’u teulu, eu heglwysi, eu ffynhonnau a’u gwyliau: yn eu plith Cwyfen o’r eglwys yn y môr yn Llangwyfan, Gwenfaen o Rosgolyn, Cynllo o Faelienydd, Tegwyn o Landecwyn, Rhychwyn o Lanrhychwyn, Gwyndaf Hen, a Thyfodwg gyda’i fab Tudwg.",
+     "person-cwyfen.html"),
     ("2026-12-01", "Four Welsh Musicians: the Manics, Stereophonics, Shakin’ Stevens and Bronwen Lewis", "Pedwar Cerddor o Gymru: y Manics, Stereophonics, Shakin’ Stevens a Bronwen Lewis",
      "Four new ten-minute lives in English and Cymraeg: the Manic Street Preachers of Blackwood, who sang of Tryweryn and Paul Robeson and filled the Millennium Stadium on the last night of 1999; Stereophonics of Cwmaman and their nine number one albums; Shakin’ Stevens, the Ely boy who sold more singles than anyone in the 1980s; and Bronwen Lewis of the Dulais valley, the voice of Bread and Roses in Pride.",
      "Pedwar bywyd deg munud newydd yn Saesneg a Chymraeg: y Manic Street Preachers o’r Coed-duon, a ganodd am Dryweryn a Paul Robeson ac a lanwodd Stadiwm y Mileniwm ar noson olaf 1999; Stereophonics o Gwmaman a’u naw albwm rhif un; Shakin’ Stevens, y bachgen o Drelái a werthodd fwy o senglau na neb yn yr 1980au; a Bronwen Lewis o Gwm Dulais, llais Bread and Roses yn Pride.",
@@ -1945,6 +1949,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-cwyfen.html": ['people/cwyfen', 'people/cynfor', 'people/bach-sant', 'people/gwyndaf-hen', 'people/efrddyl', 'people/serigi', 'people/rhychwyn', 'people/cynllo', 'people/tegwyn', 'people/erbin', 'people/cynfran', 'people/peirio', 'people/madog-ab-gildas', 'people/gwynin', 'people/bleiddian', 'people/alleccus', 'people/glywys-cernyw', 'people/gwenfaen', 'people/tyfodwg'],
     "person-peblig.html": ['people/sadwrn-farchog', 'people/noethon', 'people/llonio', 'people/cyfelach', 'people/madrun', 'people/afan-buellt', 'people/ceidio', 'people/peblig', 'people/ismael', 'people/sawyl', 'people/sant-ab-ceredig', 'people/caffo', 'people/tegiwg', 'people/cymorth', 'people/nefydd', 'people/aelrhiw', 'people/saeran', 'people/llywelyn-sant', 'people/merin', 'people/elaeth', 'people/edwen', 'people/cado', 'people/lleuci', 'people/caemen'],
     "text-canu-heledd.html": ['texts/canu-heledd', 'texts/pen-urien', 'texts/llywarch-a-maen', 'texts/lluest-cadwallon', 'texts/anrheg-urien'],
     "text-preiddeu-annwfn.html": ['texts/preiddeu-annwfn', 'texts/cad-goddau', 'texts/armes-prydein-fawr', 'texts/armes-prydein-fechan', 'texts/prif-gyfarch-taliesin', 'texts/cadair-teyrnon', 'texts/cadair-ceridwen', 'texts/edmyg-dinbych', 'texts/trawsganu-cynan-garwyn', 'texts/marwnad-cunedda', 'texts/marwnad-uthr-pendragon', 'texts/marwnad-dylan', 'texts/mabgyfreu-taliesin', 'texts/gwawd-lludd-y-mawr', 'texts/ymarwar-lludd-bychan', 'texts/cerdd-am-feib-llyr'],
