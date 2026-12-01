@@ -732,7 +732,8 @@ def news_strip():
 def whatsnew_page():
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "What’s new", "Beth sy’n newydd", "New on History of Wales", "Newydd ar Hanes Cymru",
                  "Every page, long read, legend and game added to the site, newest first.", "Pob tudalen, erthygl, chwedl a gêm a ychwanegwyd at y wefan, y mwyaf newydd yn gyntaf.", art="senedd")
-            + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True))
+            + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True)
+            + (lambda yn: section(yn, "From YesCymru", "Gan YesCymru") if yn else "")(FORUM.news_block(6)))  # YesCymru's headlines under the site's own news (Ifan, 1 Dec 2026)
     return page("whatsnew.html", "What’s new · History of Wales", "Everything new on History of Wales: new pages, long reads, legends, people and games, newest first.", main,
                 era="today", og_type="website", active="whatsnew.html")
 
@@ -7297,6 +7298,7 @@ def main():
     import mentions as MEN   # people and places named in a long read link to their pages (outside navigation review, Ifan 28 Nov 2026)
     MEN.setup(search_index(), pages)
     pages = {name: MEN.add(name, text, bi) for name, text in pages.items()}
+    pages = {name: FORUM.news_box(name, text) for name, text in pages.items()}  # the latest YesCymru headlines on the Senedd and devolution pages (src/forum.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
     # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)
