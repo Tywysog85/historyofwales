@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "English beside Cymru Fu’s old tales and Dafydd ap Gwilym", "Saesneg wrth ochr hen chwedlau Cymru Fu a Dafydd ap Gwilym",
+     "In the Library, the four Mabinogion tales in Cymru Fu, Culhwch and Olwen, Math, Branwen and the Lady of the Fountain, now have Lady Charlotte Guest’s English beside the Welsh, with new English for the proverbs, old customs and stories of Huw Llwyd and Tudur Aled printed after them; and the first forty-six poems of Dafydd ap Gwilym in the book of 1789 have a new English translation, line by line.",
+     "Yn y Llyfrgell, mae gan bedair chwedl y Mabinogion yn Cymru Fu, Culhwch ac Olwen, Math, Branwen ac Iarlles y Ffynnon, Saesneg yr Arglwyddes Charlotte Guest wrth ochr y Gymraeg bellach, gyda Saesneg newydd i’r diarhebion, yr hen arferion a straeon Huw Llwyd a Thudur Aled a argraffwyd ar eu hôl; ac mae gan chwe cherdd a deugain cyntaf Dafydd ap Gwilym yn llyfr 1789 gyfieithiad Saesneg newydd, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-12-01", "Eight Tudor and Stuart Lives and Four Places of the First Farmers", "Wyth Bywyd o Oes y Tuduriaid a'r Stiwartiaid a Phedwar Lle'r Ffermwyr Cyntaf",
      "New pages in English and Cymraeg: Sir Richard Clough of Denbigh, William Herbert, Earl of Pembroke, the soldier Sir Roger Williams, the preacher Vavasor Powell, George Owen of Henllys, David Powel of the Historie of Cambria, Robert Vaughan of Hengwrt and Charles Edwards of Y Ffydd Ddi-ffuant; and the tombs of Trefignath and Lligwy on Anglesey, Gors Fawr stone circle and Carn Menyn, whose bluestones went to Stonehenge.",
      "Tudalennau newydd yn Saesneg a Chymraeg: Syr Rhisiart Clwch o Ddinbych, William Herbert, Iarll Penfro, y milwr Syr Roger Williams, y pregethwr Vavasor Powell, George Owen o Henllys, David Powel a'r Historie of Cambria, Robert Vaughan o Hengwrt a Charles Edwards, awdur Y Ffydd Ddi-ffuant; a beddrodau Trefignath a Llugwy ym Môn, cylch cerrig Gors Fawr a Charn Menyn, a roddodd ei cherrig gleision i Gôr y Cewri.",
