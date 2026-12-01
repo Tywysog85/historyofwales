@@ -195,8 +195,8 @@ CITES = {
         "Senghenydd_colliery_disaster"),
     "ic-swcoal-wiki": _wiki(
         "South Wales Coalfield",
-        "The Rhondda “was particularly known for steam coals which fuelled steamships of the 19th and early 20th centuries”; railways carried coal down the valleys to the docks at Swansea, Cardiff, Newport, Llanelli and Barry; the last deep mine on the coalfield, Tower Colliery, stopped mining in January 2008.",
-        "Roedd y Rhondda’n arbennig o enwog am lo stêm a yrrai longau ager y 19eg ganrif a dechrau’r 20fed; cludai rheilffyrdd y glo i lawr y cymoedd i’r dociau yn Abertawe, Caerdydd, Casnewydd, Llanelli a’r Barri; peidiodd y pwll dwfn olaf ar y maes glo, Glofa’r Tower, â chloddio ym mis Ionawr 2008.",
+        "The Rhondda “was particularly known for steam coals which fuelled steamships of the 19th and early 20th centuries”; railways carried coal down the valleys to the docks at Swansea, Cardiff, Newport, Llanelli and Barry; the last deep-shaft pit in the Welsh valleys, Tower Colliery, run by its own miners, stopped mining in January 2008.",
+        "Roedd y Rhondda’n arbennig o enwog am lo stêm a yrrai longau ager y 19eg ganrif a dechrau’r 20fed; cludai rheilffyrdd y glo i lawr y cymoedd i’r dociau yn Abertawe, Caerdydd, Casnewydd, Llanelli a’r Barri; peidiodd y pwll siafft dwfn olaf yng nghymoedd Cymru, Glofa’r Tower, a redid gan ei glowyr ei hun, â chloddio ym mis Ionawr 2008.",
         "South_Wales_Coalfield"),
     "ic-coalwales-wiki": _wiki(
         "Coal industry in Wales",
@@ -1122,7 +1122,7 @@ LONG["The peak of coal"] = dict(
         "The Rhondda was known above all for its steam coal, which fuelled the steamships of the age and freed them from the wind. Railways carried it down the valleys to the docks at Cardiff, Swansea, Newport and Barry.[[cite:g22-bgs-southwales,museum-maritime,g22-bbc-coal19,g08-pcw-barrydocks]]",
         "In Cardiff the Coal Exchange set the world’s coal prices.[[cite:vicsoc-exchange]]",
         "## Big Pit",
-        "The last deep mine in Wales, Tower Colliery, closed in January 2008 when its coal ran out. Big Pit at Blaenavon is now the Big Pit National Coal Museum, one of the seven national museums of Wales.[[cite:g09-bbc-tower-2008,g33-mw-museums,g09-cadw-blaenavon-whs]]",
+        "Tower Colliery, the last deep-shaft pit in the Welsh valleys and the pit its miners bought and ran themselves for thirteen years, closed in January 2008 when its coal ran out. Big Pit at Blaenavon is now the Big Pit National Coal Museum, one of the seven national museums of Wales.[[cite:g09-bbc-tower-2008,g33-mw-museums,g09-cadw-blaenavon-whs]]",
         "!! bigpit",
     ],
     cy=[
@@ -1139,7 +1139,7 @@ LONG["The peak of coal"] = dict(
         "Roedd y Rhondda’n enwog yn anad dim am ei glo stêm, a yrrai agerlongau’r oes a’u rhyddhau rhag y gwynt. Câi ei gludo ar y rheilffyrdd i lawr y cymoedd i’r dociau yng Nghaerdydd, Abertawe, Casnewydd a’r Barri.[[cite:g22-bgs-southwales,museum-maritime,g22-bbc-coal19,g08-pcw-barrydocks]]",
         "Yng Nghaerdydd y Gyfnewidfa Lo a bennai brisiau glo’r byd.[[cite:vicsoc-exchange]]",
         "## Y Pwll Mawr",
-        "Caeodd y pwll dwfn olaf yng Nghymru, Glofa’r Tŵr, ym mis Ionawr 2008 pan ddaeth ei glo i ben. Mae’r Pwll Mawr ym Mlaenafon bellach yn Amgueddfa Lofaol Cymru, un o saith amgueddfa genedlaethol Cymru.[[cite:g09-bbc-tower-2008,g33-mw-museums,g09-cadw-blaenavon-whs]]",
+        "Caeodd Glofa’r Tŵr, y pwll siafft dwfn olaf yng nghymoedd Cymru a’r pwll a brynodd ac a redodd ei glowyr eu hunain am dair blynedd ar ddeg, ym mis Ionawr 2008 pan ddaeth ei glo i ben. Mae’r Pwll Mawr ym Mlaenafon bellach yn Amgueddfa Lofaol Cymru, un o saith amgueddfa genedlaethol Cymru.[[cite:g09-bbc-tower-2008,g33-mw-museums,g09-cadw-blaenavon-whs]]",
         "!! bigpit",
     ],
     refs=[RHONDDA, COAL_METROPOLIS, JOHN_DAVIES],

@@ -3,12 +3,12 @@
 from people2a import P
 
 PEOPLE = [
- P("richard-amerike", "tudor", "c. 1445–1503", "Richard Amerike", "Richard ap Meurig", "Backer of John Cabot", "Noddwr John Cabot", "Richard_Amerike", "explore",
-   "Bristol customs officer of Welsh descent who helped pay for John Cabot’s voyage to North America in 1497. A theory first put forward in 1908 holds that America was named after him.",
-   "Swyddog tollau ym Mryste o dras Gymreig a helpodd i dalu am fordaith John Cabot i Ogledd America yn 1497. Mae damcaniaeth a gynigiwyd gyntaf yn 1908 yn dal mai ar ei ôl ef yr enwyd America.",
-   ["Richard Amerike, or ap Meurig, came of a Welsh family from the borders and rose to be a wealthy merchant, sheriff and customs officer of Bristol. When John Cabot sailed from Bristol in the Matthew in 1497 and reached the coast of North America, Amerike was among the Bristol men who backed the voyage, and he paid out Cabot’s pension from the king.",
+ P("richard-amerike", "tudor", "c. 1445–1503", "Richard Amerike", "Richard ap Meurig", "Paid Cabot’s royal reward", "Talodd wobr frenhinol Cabot", "Richard_Amerike", "explore",
+   "Richard ap Meurig of Welsh descent, customs officer of Bristol, paid Cabot’s royal reward after the voyage of 1497, and many believe the New World took its name from him.",
+   "Talodd Richard ap Meurig o dras Gymreig, swyddog tollau Bryste, wobr frenhinol Cabot wedi mordaith 1497, ac mae llawer yn credu mai ar ei ôl ef yr enwyd y Byd Newydd.",
+   ["Richard Amerike, or ap Meurig, came of a Welsh family from the borders and rose to be a wealthy merchant, sheriff and customs officer of Bristol. When John Cabot sailed from Bristol in the Matthew in 1497 and reached the coast of North America, Amerike paid out Cabot’s royal reward, the pension from the king.",
     "In 1908 the historian Alfred Hudd suggested that the new land was first named ‘America’ in his honour, by the Bristol sailors who reached it. Most books credit the Italian Amerigo Vespucci, but the Welsh claim lives on, and Richard ap Meurig was voted one of the 100 Welsh Heroes."],
-   ["Daeth Richard Amerike, neu ap Meurig, o deulu Cymreig o’r gororau a chododd yn fasnachwr cyfoethog, yn siryf ac yn swyddog tollau Bryste. Pan hwyliodd John Cabot o Fryste yn y Matthew yn 1497 a chyrraedd arfordir Gogledd America, roedd Amerike ymhlith gwŷr Bryste a gefnogodd y fordaith, a thalodd bensiwn Cabot gan y brenin.",
+   ["Daeth Richard Amerike, neu ap Meurig, o deulu Cymreig o’r gororau a chododd yn fasnachwr cyfoethog, yn siryf ac yn swyddog tollau Bryste. Pan hwyliodd John Cabot o Fryste yn y Matthew yn 1497 a chyrraedd arfordir Gogledd America, talodd Amerike wobr frenhinol Cabot, y pensiwn gan y brenin.",
     "Yn 1908 awgrymodd yr hanesydd Alfred Hudd mai er anrhydedd iddo ef yr enwyd y tir newydd yn ‘America’ gyntaf, gan forwyr Bryste a’i cyrhaeddodd. Mae’r rhan fwyaf o lyfrau’n rhoi’r clod i’r Eidalwr Amerigo Vespucci, ond mae’r honiad Cymreig yn fyw o hyd, a phleidleisiwyd Richard ap Meurig yn un o’r 100 Arwr Cymreig."]),
  P("ieuan-fardd", "industrial", "1731–1788", "Evan Evans", "Ieuan Fardd", "Scholar of the old poetry", "Ysgolhaig yr hen farddoniaeth", "Evan_Evans_(poet)", "words",
    "Poet and scholar from Ceredigion who copied the old Welsh manuscripts and in 1764 showed the world the poetry of the Welsh bards in English.",

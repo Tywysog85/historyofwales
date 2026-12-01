@@ -20,7 +20,7 @@ CITES["pt-amerike-wiki"] = wp("Richard Amerike", "Richard_Amerike",
 
 LONG["richard-amerike"] = dict(
     en=[
-        "Richard ap Meurig, written in English as Richard Amerike, was a Welsh merchant of Bristol, the king’s customs officer there and its sheriff. He was the chief backer of John Cabot’s voyage of 1497 to the new land across the Atlantic, and Bristol historians from Alfred Hudd to Rodney Broome have held that America was named after him.[[cite:g68-beacon-amerike,g39-bbc-namingamerica,g26-bbc-amerike]]",
+        "Richard ap Meurig, written in English as Richard Amerike, was a Welsh merchant of Bristol, the king’s customs officer there and its sheriff. He paid John Cabot’s royal reward after the voyage of 1497 to the new land across the Atlantic, and many, Bristol historians from Alfred Hudd to Rodney Broome among them, believe the New World took its name from him.[[cite:g68-beacon-amerike,g39-bbc-namingamerica,g26-bbc-amerike]]",
         "|| Born | About 1440 to 1445",
         "|| Name | Richard ap Meurig, son of Meurig",
         "|| From | Chepstow, by the one record of his day",
