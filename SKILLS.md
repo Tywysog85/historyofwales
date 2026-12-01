@@ -133,6 +133,9 @@ For a list of site or Bing searches, `ls _site/en/people | grep -i -E "name1|nam
 ### Missing pictures stop the build; Commons pictures from the cloud (1 Dec 2026)
 `build.py` (`missing_pictures`) stops when any page's `<img src/srcset>` points at a file not in `_site` (the Tryweryn gallery ids had a credit row but no files). A gallery id needs `src/static/gallery/<id>.webp` (fits 1280x1000) and `<id>-s.webp` (600x800). Commons `Special:FilePath/<name>?width=1280` works from the cloud with the site's User-Agent, but rate-limits (429) after a few: wait a minute between tries, a few at a time (`tools/fetch_photos.py` after a build, or the same steps for gallery ids). Library OCR: rewrite only the worst paragraphs from context (a reading of the scan's own words, no new wording); in the Hengwrt Charlemagne English "Marsh" is a scan error for "Marsli".
 
+### GoatCounter "not found" comes and goes (1 Dec 2026)
+GoatCounter sometimes answers 404 "not found" for a good stats path (total on 30 Nov, hits on 1 Dec) and works minutes later; `tools/goatcounter_stats.py` now waits and tries a 404 again up to four times.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

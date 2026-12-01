@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Dinas Newydd, 921, told in full", "Gwaith Dinas Newydd, 921, yn llawn",
+     "A ten-minute read in English and Cymraeg on the battle of Dinas Newydd in 921: the house of Rhodri, Bishop Cyfeiliog ransomed, the English fort at the mouth of the Clwyd, and the kingdom of Hywel Dda that followed.",
+     "Darlleniad deg munud yn Saesneg a Chymraeg am Waith Dinas Newydd yn 921: tŷ Rhodri, pridwerth yr Esgob Cyfeiliog, caer y Saeson yn aber Clwyd, a theyrnas Hywel Dda a ddilynodd.",
+     "battle-dinas-newydd.html"),
     ("2026-12-01", "Asser of St Davids: the Scholar Who Taught Alfred the Great", "Asser o Dyddewi: yr Ysgolhaig a Ddysgodd Alffred Fawr",
      "Asser’s whole life in a new ten-minute read in English and Cymraeg: a son of Mynyw and kinsman of Bishop Nobis, called to Wessex when its king could not find a scholar south of the Thames, twelve months of fever at Caerwent, the king’s handbook begun on St Martin’s day 887, ‘Asser my bishop’ in Alfred’s own book, the kings of Wales at Alfred’s court, the Life of King Alfred of 893, and the bishop of Sherborne whom the Brut called archbishop of the isle of Britain.",
      "Holl fywyd Asser mewn darlleniad deg munud newydd yn Saesneg a Chymraeg: mab Mynyw a châr yr Esgob Nobis, a alwyd i Wessex pan na allai ei brenin gael ysgolhaig i’r de o afon Tafwys, deuddeng mis o dwymyn yng Nghaer-went, llawlyfr y brenin a ddechreuwyd ar ŵyl Martin 887, ‘Asser fy esgob’ yn llyfr Alffred ei hun, brenhinoedd Cymru yn llys Alffred, Buchedd y Brenin Alffred yn 893, ac esgob Sherborne a alwyd gan y Brut yn archesgob ynys Prydain.",
