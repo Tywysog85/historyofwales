@@ -353,8 +353,10 @@ add("Q7653666", "norman", "Henry de Beaumont; the new castle by Bishop Henry de 
 add("Q6686227", "norman", "Henry de Beaumont, inside a Roman fort", "Henry de Beaumont, o fewn caer Rufeinig", "c. 1106",
     "Welsh forces took it in 1151, and again in 1215.",
     "Cipiwyd ef gan luoedd Cymru yn 1151, ac eto yn 1215.")
+add("Q2614456", "norman", "The de Cantelupe family", "Teulu de Cantelupe", "14th century",
+    "A fortified manor house at the edge of the Merthyr Mawr dunes.", "Maenordy caerog ar ymyl twyni Merthyr Mawr.", ["place-candleston-castle.html", "place-ogmore-castle.html"])
 add("Q7116379", "norman", "The lords of Gower (de Londres, then de Braose)", "Arglwyddi Gŵyr (de Londres, yna de Braose)", "12th–14th century",
-    "Above Swansea Bay at Mumbles.", "Uwchben Bae Abertawe yn y Mwmbwls.")
+    "Above Swansea Bay at Mumbles.", "Uwchben Bae Abertawe yn y Mwmbwls.", ["place-oystermouth-castle.html"])
 add("Q2275648", "norman", "Hugh d’Avranches, Earl of Chester", "Hugh d’Avranches, Iarll Caer", "c. 1088",
     "Gruffudd ap Cynan’s men besieged it and took it in 1094, and Anglesey was Welsh again.",
     "Bu gwŷr Gruffudd ap Cynan yn gwarchae arno a’i gipio yn 1094, ac roedd Môn yn Gymreig eto.",
@@ -417,7 +419,7 @@ add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th�
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
     "A tower on a volcanic rock, seen for miles across St Brides Bay.", "Tŵr ar graig folcanig, i’w weld am filltiroedd ar draws Bae Sain Ffraid.")
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
-    "", "")
+    "", "", ["place-caldicot-castle.html"])
 add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.",
     ["place-grosmont-castle.html", "battle-grosmont.html", "place-skenfrith-castle.html", "place-white-castle.html"])
@@ -492,7 +494,7 @@ add("Q9706060", "later", "An Elizabethan manor on the site of a castle", "Maenor
     "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-stfagans.html"])
 add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, uchelwyr Cymreig", "c. 1540", "", "")
 add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
-    "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.")
+    "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.", ["place-oxwich-castle.html"])
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
     "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.")
 add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
