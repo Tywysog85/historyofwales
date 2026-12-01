@@ -1,6 +1,6 @@
 # Master list: everything still to do
 
-Ifan's one list of everything still to do or add to the site (remade 1 December 2026, afternoon, joining the old plan, the master list and today's plan). Take a line off when it goes live; add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday (44% at 2:25 PM Tue 1 Dec).
+Ifan's one list of everything still to do or add to the site (remade 1 December 2026, afternoon, joining the old plan, the master list and today's plan). Take a line off when it goes live; add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday (48% at 10:17 PM Tue 1 Dec).
 
 ## The big plan (Ifan, 29 Nov to 1 Dec)
 
@@ -8,13 +8,6 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - New pages that can reach 10 minutes (about 400): 100 to 130 a week, done about Christmas.
 - Every card on the site links to a 10+ minute page (Ifan, 1 Dec; not this week, but must be done; list `notes/cards-to-ten.md`): 13 new pages for cards with none (8 Symbols: leek, daffodil, harp, lovespoons, Mari Lwyd, Welsh costume, male voice choirs, Calennig; 3 lawbooks; Caergwrle and Raglan castles, in the castles stream), and 1,559 card-linked pages under 10 minutes, done first inside the 350-a-week stream. Link each card when its page goes live.
 - New pages that can't reach 10 minutes (about 600): only after every page is 10+ (hillforts rule), from about February. Saints (5 minutes) and the shorter castles are the exceptions and go ahead now.
-
-## Today, Tue 1 Dec
-
-- Castles b07 to b09 (12 castles): live at 2 PM.
-- Saints, Dictionary of Welsh Biography people and Coflein sites daily batches (10:07 AM; the PC needs Allow).
-- Searched and visited pages to 10 minutes with good titles (daily, 5:41 PM).
-- 6 PM tidy of the notes.
 
 ## This week, Wed 2 to Sat 5 Dec
 
@@ -24,7 +17,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Abbeys and priories (Tintern first), then the most historic churches; list `notes/cathedrals-abbeys-todo.md`, hub /en/churches.
 - Dams and reservoirs: 29 left, about 4 a day (Trawsfynydd, Ffestiniog, Dinorwig, Nant-y-moch next); list `notes/dams-reservoirs-todo.md`.
 - Audio: 23 long reads on the free Azure voices (Ada English, Nia Cymraeg) from 1 Dec, at most once a week.
-- Daily: saints, Welsh Biography, Coflein, searched pages (as today).
+- Daily: saints, Dictionary of Welsh Biography people and Coflein sites (10:07 AM, the PC needs Allow); searched and visited pages to 10 minutes (5:41 PM); 6 PM notes tidy.
 
 ## Next week, Mon 7 to Sat 12 Dec
 
@@ -38,10 +31,10 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 
 ## Library English, in detail (Ifan 26 Nov)
 
-Done 26 Nov: Giles's 1848 English beside the Latin of Gildas (whole, Ifan chose) and Nennius (PR 993). Done 28 Nov: Bede (Giles 1847), Richard of Cirencester (Giles 1848; its "Celt" lines are only about Gaul and the Belgae) and the two Lives of Gildas (Hugh Williams 1901). The Greek and Latin writers have no single old translation, so ask Ifan first. Then the six Cymraeg-only books (Ifan said yes): Dagrau yr Awen (1 part), the Red Book histories of Troy and the Saxons (5), Dafydd ap Gwilym 1789 (7), Seren Foreu (16), Cymru Fu (20), the Myvyrian Archaiology (39). Use an old published English where one exists, word for word (to check first: Skene 1868 for some Myvyrian poems, Arthur Johnes 1834 for Dafydd ap Gwilym, any old English of Rhys Prichard); otherwise a new, faithful English, labelled "A new English translation" on the column, the Cymraeg untouched. Chunks: about 3,000 to 5,000 words a sitting, one part per commit, smallest books first.
+Done: Gildas and Nennius (Giles 1848), Bede (Giles 1847), Richard of Cirencester (Giles 1848), the two Lives of Gildas (Hugh Williams 1901). The Greek and Latin writers have no single old translation, so ask Ifan first. Then the six Cymraeg-only books (Ifan said yes): Dagrau yr Awen (1 part), the Red Book histories of Troy and the Saxons (5), Dafydd ap Gwilym 1789 (7), Seren Foreu (16), Cymru Fu (20), the Myvyrian Archaiology (39). Use an old published English where one exists, word for word (to check first: Skene 1868 for some Myvyrian poems, Arthur Johnes 1834 for Dafydd ap Gwilym, any old English of Rhys Prichard); otherwise a new, faithful English, labelled "A new English translation" on the column, the Cymraeg untouched. Chunks: about 3,000 to 5,000 words a sitting, one part per commit, smallest books first.
 
 ## Later (in batches, paced to usage)
-- Tenth site check (27 Nov), still to do: the timeline's ~1 s of start-up script at phone speed; about 1,100 garbled scan words in old Library texts that need a proofreader (28 Nov: 262 mended in Cyfraith Hywel, Meddygon Myddfai, Seren Foreu, Campeu Charlymaen, Purdan Padric; the rest are words too garbled to read with certainty without a clean copy of the book: Campeu and Purdan: 233 more mended 28 Nov by reading the pages again with Tesseract (tools/library/reocr_garbles.py), about 150 left in each, mostly words the second reading could not place, Seren Foreu ~80, Meddygon ~60, Myvyrian ~140, Iolo Poems 1794 ~100, Cyfraith Hywel "P[...]" editor marks), the pages carry the "uncorrected scan" note.
+- Tenth site check (27 Nov), still to do: the timeline's ~1 s of start-up script at phone speed; garbled scan words left in old Library texts that need a clean copy of the book (about 150 each in Campeu Charlymaen and Purdan Padric, Seren Foreu ~80, Meddygon ~60, Myvyrian ~140, Iolo Poems 1794 ~100, Cyfraith Hywel "P[...]" marks; 495 mended 28 Nov, worst pages proofread 1 Dec, re-read tool `tools/library/reocr_garbles.py`); those pages carry the "uncorrected scan" note.
 - Eighth site check (26 Nov), still to do: picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
 
 Pages:
@@ -85,11 +78,11 @@ Checks and tidying:
 
 ## Waiting on Ifan
 
-- The Twelve Ages ebook: review the PDF (thread "Ebooks").
-- Shop: choose the seller for prints and ebooks ("Coming soon" until then); the donation button mockups.
+- The Twelve Ages ebook: final (1 Dec); Ifan checks outside proofs, then uploads it to the Ko-fi Shop (£4.99).
+- Shop: sellers chosen 1 Dec (Ko-fi Shop for ebooks, Redbubble for prints); Ifan uploads the 11 prints in `D:\Website\Redbubble prints` (Conwy when he finishes it) and sends both shop links for the Buy buttons; the donation button mockups.
 - Audio (optional): Nia for the 105 Cymraeg long reads (~£23).
 - Azure refund (£138.62, filed 28 Nov): follow up.
-- GitHub Support ticket 5022655 (Actions): send a nudge (due 1 Dec).
+- GitHub Support ticket 5022655 (Actions): send a nudge (was due 1 Dec).
 - Testing the site with people new to it (navigation review item 18).
 - Library full texts of the pre-1900 defenders' books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd), if wanted.
 - The Myvyrian Archaiology: fetch it via the PC?

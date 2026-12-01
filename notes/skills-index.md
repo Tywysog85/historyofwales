@@ -549,3 +549,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - YesCymru News switched on (1 Dec 2026): lines 2788–2789
 - School trails and quizzes (1 Dec 2026): lines 2791–2792
 - New museum and person pages wired from ROWS (1 Dec 2026): lines 2794–2795
+- Old books for Tudor gentry pages (1 Dec 2026): lines 2797–2798
+- Measure from the live site, build once (1 Dec 2026): lines 2800–2801
+- Does a searched topic have a page? (1 Dec 2026): lines 2803–2804
+- Missing pictures stop the build; Commons pictures from the cloud (1 Dec 2026): lines 2806–2807
+- GoatCounter "not found" comes and goes (1 Dec 2026): lines 2809–2810
