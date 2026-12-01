@@ -170,7 +170,7 @@ EVENTS_MORE = [
   "Newly enfranchised working men elect Liberals across Wales, including Henry Richard at Merthyr. Some tenants are evicted for voting against their landlords.",
   "Mae dynion sydd newydd gael y bleidlais yn ethol Rhyddfrydwyr ledled Cymru, gan gynnwys Henry Richard ym Merthyr. Troir rhai tenantiaid allan am bleidleisio yn erbyn eu meistri tir.",0,"","1868_United_Kingdom_general_election"),
  ("industrial",1876,0,0,"","Football Association of Wales","Cymdeithas Bêl-droed Cymru",
-  "The FAW is founded in Wrexham and Wales plays Scotland in its first international, the third-oldest national team in the world.",
+  "The FAW is founded in Wrexham, and Wales plays its first international against Scotland. The Welsh national team is the third oldest in the world.",
   "Sefydlir Cymdeithas Bêl-droed Cymru yn Wrecsam ac mae Cymru’n chwarae’r Alban yn ei gêm ryngwladol gyntaf, y trydydd tîm cenedlaethol hynaf yn y byd.",0,"","Football_Association_of_Wales"),
  ("industrial",1881,0,0,"","The Welsh Rugby Union","Undeb Rygbi Cymru",
   "Clubs meet in Neath to form the WRU. Rugby becomes the game of the valleys and the nation.",
