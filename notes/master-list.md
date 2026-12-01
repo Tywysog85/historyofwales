@@ -32,6 +32,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Book pages batch 2, Mon 7 to Tue 8 Dec: Breconshire and Independent Nation (items 21 to 35, with the independence questions page) and 15 to grow.
 - Book pages batch 3, Wed 9 to Thu 10 Dec: items 36 to 46 and 13 to grow.
 - The daily and weekly streams carry on.
+- From Fri 11 Dec, after the book pages: the 36 new hillforts at 10 minutes (Ifan approved 1 Dec; list `/mnt/project-files/hillforts/list.md`, hillfort thread).
 - Tue 15 Dec (and the 15th of each month): check whether the old-address forwarding can be taken out.
 
 ## Library English, in detail (Ifan 26 Nov)
@@ -73,7 +74,7 @@ Checks and tidying:
 
 - The Listen audio for every page, once every page is at least 10 minutes, only when Ifan says go (paid Azure budget £15 to £20 a month at most, cost shown first).
 - Then visit audio guides, days out, Ask a historian, and zoomable maps.
-- The ~600 new pages that can't reach 10 minutes, including the 36 new hillforts (`/mnt/project-files/hillforts/list.md`).
+- The ~600 new pages that can't reach 10 minutes.
 
 ## Done (recent)
 
@@ -85,7 +86,6 @@ Checks and tidying:
 
 - The Twelve Ages ebook: review the PDF (thread "Ebooks").
 - Shop: choose the seller for prints and ebooks ("Coming soon" until then); the donation button mockups.
-- Hillforts: the go for the 36 new forts (after every page is 10+).
 - Audio (optional): Nia for the 105 Cymraeg long reads (~£23).
 - Azure refund (£138.62, filed 28 Nov): follow up.
 - GitHub Support ticket 5022655 (Actions): send a nudge (due 1 Dec).
