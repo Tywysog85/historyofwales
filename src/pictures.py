@@ -938,6 +938,9 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
 
 import museums as _MUSP  # the museums of Wales (src/museums.py): pictures from the gallery
 PAGE.update(_MUSP.PAGE_PICS)
+for _k, _fig in _MUSP.FIGS.items():  # the museums added 1 December 2026, one Commons picture each
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():

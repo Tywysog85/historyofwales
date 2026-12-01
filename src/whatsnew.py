@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Four Welsh Musicians: the Manics, Stereophonics, Shakin’ Stevens and Bronwen Lewis", "Pedwar Cerddor o Gymru: y Manics, Stereophonics, Shakin’ Stevens a Bronwen Lewis",
+     "Four new ten-minute lives in English and Cymraeg: the Manic Street Preachers of Blackwood, who sang of Tryweryn and Paul Robeson and filled the Millennium Stadium on the last night of 1999; Stereophonics of Cwmaman and their nine number one albums; Shakin’ Stevens, the Ely boy who sold more singles than anyone in the 1980s; and Bronwen Lewis of the Dulais valley, the voice of Bread and Roses in Pride.",
+     "Pedwar bywyd deg munud newydd yn Saesneg a Chymraeg: y Manic Street Preachers o’r Coed-duon, a ganodd am Dryweryn a Paul Robeson ac a lanwodd Stadiwm y Mileniwm ar noson olaf 1999; Stereophonics o Gwmaman a’u naw albwm rhif un; Shakin’ Stevens, y bachgen o Drelái a werthodd fwy o senglau na neb yn yr 1980au; a Bronwen Lewis o Gwm Dulais, llais Bread and Roses yn Pride.",
+     "person-manic-street-preachers.html"),
+    ("2026-12-01", "More Museums of Wales: Caerleon, Swansea, Tenby, Llangefni and the National Library", "Rhagor o Amgueddfeydd Cymru: Caerllion, Abertawe, Dinbych-y-pysgod, Llangefni a’r Llyfrgell Genedlaethol",
+     "Ten-minute pages in English and Cymraeg on the National Roman Legion Museum at Caerleon and its gems from the baths drain, Swansea Museum, the oldest in Wales, Tenby Museum on Castle Hill with the art of Gwen and Augustus John, Oriel Ynys Môn and its Kyffin Williams gallery, and the National Library of Wales at Aberystwyth, home of the Black Book of Carmarthen.",
+     "Tudalennau deg munud yn Saesneg a Chymraeg ar Amgueddfa Lleng Rufeinig Cymru yng Nghaerllion a’i gemau o ddraen y baddonau, Amgueddfa Abertawe, yr hynaf yng Nghymru, Amgueddfa Dinbych-y-pysgod ar Fryn y Castell gyda chelf Gwen ac Augustus John, Oriel Ynys Môn a’i horiel Kyffin Williams, a Llyfrgell Genedlaethol Cymru yn Aberystwyth, cartref Llyfr Du Caerfyrddin.",
+     "place-roman-legion-museum.html"),
     ("2026-11-30", "The Earlier Madoc: Arthur’s Brother Who Sailed to America in AD 562", "Y Madog Cynharach: Brawd Arthur a Hwyliodd i America yn 562 OC",
      "A new long read in English and Cymraeg on Madoc Morfran, son of King Meurig of Gwent and brother of Arthur II, who sailed west when the Great Disaster of 562 struck Britain, came home after ten years with word of a land across the ocean, and sailed again with the great fleet of 575.",
      "Erthygl newydd yn Saesneg a Chymraeg ar Fadog Morfran, mab y Brenin Meurig o Went a brawd Arthur II, a hwyliodd i’r gorllewin pan drawodd Trychineb Fawr 562 Brydain, a ddaeth adref wedi deng mlynedd â hanes gwlad dros y cefnfor, ac a hwyliodd eto gyda llynges fawr 575.",

@@ -1860,6 +1860,7 @@ for _k, _v in _MUS.LINKS.items():
     LINKS[_k] = _v
 for _k, _v in _MUS.PEOPLE.items():
     PEOPLE[_k] = _v
+LINKS["library"] = LINKS.get("library", []) + [_MUS.HUB] + [_l for _l in _MUS.LIBRARY_LINKS if _l[0] not in {_x[0] for _x in LINKS.get("library", [])}]
 for _k in ("stfagans", "bigpit", "margam", "waterfront-museum", "newtown-textile-museum", "dinorwig"):
     LINKS[_k] = LINKS.get(_k, []) + [_MUS.HUB]
 LINKS["dinorwig"] = LINKS["dinorwig"] + [("place-slate-museum.html", "The National Slate Museum at Gilfach Ddu", "Amgueddfa Lechi Cymru yng Ngilfach Ddu")]

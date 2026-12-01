@@ -29,3 +29,29 @@ PEOPLE = {"slate-museum": ["arafon"], "national-museum-cardiff": ["gwendoline-ma
 # page -> picture from the site's gallery (src/gallery_photos.py)
 PAGE_PICS = {"place-slate-museum.html": "g:indu-gilfach-ddu", "place-national-museum-cardiff.html": "g:buil-national-museum",
              "museums.html": "g:buil-national-museum"}
+
+# More museums (1 December 2026, Ifan: "Do these now to get them done"): the Roman Legion Museum, Swansea Museum and Tenby
+# Museum (text in src/place_long_industrial_g.py), the National Library and Oriel Ynys Môn (src/place_long_modern_e.py).
+# Each text file ends with ROWS, the short data for the map, the links, the people and the picture; it is wired in here.
+import place_long_industrial_g as _MI
+import place_long_modern_e as _MM
+
+_ILL = {"roman-legion-museum": "stone", "swansea-museum": "arches", "tenby-museum": "castle",
+        "national-library-of-wales": "book", "oriel-ynys-mon": "harp"}
+FIGS = {}  # place id -> (file, author, licence, licence url, caption en, caption cy); src/pictures.py adds them
+_LIC = {"CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+        "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/",
+        "CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "Public domain": "https://creativecommons.org/publicdomain/mark/1.0/"}
+for _mod, _era in ((_MI, "industrial"), (_MM, "modern")):
+    for _id, _r in _mod.ROWS.items():
+        if _id == "national-library-of-wales":  # the Library already has its place, "library" (src/more.py); its new text is LONG["library"]
+            LIBRARY_LINKS = [_l for _l in _r.get("links", []) if _l[0] != HUB[0]]
+            continue
+        PLACES.append((_id, _r["en"], _r["cy"], _era, _r["lat"], _r["lon"], _r["year"], _ILL.get(_id, "book"), "", _r["dEn"], _r["dCy"]))
+        LINKS[_id] = [HUB] + [_l for _l in _r.get("links", []) if _l[0] != HUB[0]]
+        if _r.get("people"):
+            PEOPLE[_id] = list(_r["people"])
+        _f, _ce, _cc, _cr = _r["photo"]
+        _who, _lic = _cr.rsplit(", ", 1)
+        FIGS[_id] = (_f, _who, _lic, _LIC[_lic], _ce, _cc)
