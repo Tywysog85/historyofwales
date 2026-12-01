@@ -259,7 +259,7 @@ EVENTS = [
   "Richard Rogers’s slate-and-timber debating chamber opens on St David’s Day in Cardiff Bay.",
   "Mae siambr drafod Richard Rogers, o lechi a phren, yn agor ar Ddydd Gŵyl Dewi ym Mae Caerdydd.",0,"senedd","Senedd_building"),
  ("modern",2011,0,0,"03-03","Law-making powers","Pwerau deddfu",
-  "A referendum gives the Assembly full law-making powers: it can now pass its own Acts in all twenty devolved subject areas without asking Westminster each time. It comes weeks after the Welsh Language Measure gave Welsh official status in Wales.",
+  "In a referendum, Wales votes to give the Assembly the power to pass Acts on all subjects within its twenty devolved areas without first seeking the UK Parliament’s agreement. It comes weeks after the Welsh Language Measure gave Welsh official status in Wales.",
   "Mae refferendwm yn rhoi pwerau deddfu llawn i’r Cynulliad: gall nawr basio ei Ddeddfau ei hun ym mhob un o’r ugain maes datganoledig heb ofyn i San Steffan bob tro. Daw wythnosau ar ôl i Fesur y Gymraeg roi statws swyddogol i’r Gymraeg yng Nghymru.",0,"","2011_Welsh_devolution_referendum"),
  ("modern",2020,0,0,"05-06","Senedd Cymru","Senedd Cymru",
   "The Assembly becomes the Welsh Parliament, Senedd Cymru.",
