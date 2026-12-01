@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
+     "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Caldicot, Candleston, Oxwich, Oystermouth, St Donat’s, St Fagans, Abergavenny, Dryslwyn, Gwydir, Hawarden Old Castle, Loughor and Neath.",
+     "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Cil-y-coed, Candleston, Oxwich, Ystumllwynarth, Sain Dunwyd, Sain Ffagan, y Fenni, Dryslwyn, Gwydir, Hen Gastell Penarlâg, Casllwchwr a Chastell-nedd.",
+     "place-dryslwyn.html"),
     ("2026-12-01", "Four Welsh Musicians: the Manics, Stereophonics, Shakin’ Stevens and Bronwen Lewis", "Pedwar Cerddor o Gymru: y Manics, Stereophonics, Shakin’ Stevens a Bronwen Lewis",
      "Four new ten-minute lives in English and Cymraeg: the Manic Street Preachers of Blackwood, who sang of Tryweryn and Paul Robeson and filled the Millennium Stadium on the last night of 1999; Stereophonics of Cwmaman and their nine number one albums; Shakin’ Stevens, the Ely boy who sold more singles than anyone in the 1980s; and Bronwen Lewis of the Dulais valley, the voice of Bread and Roses in Pride.",
      "Pedwar bywyd deg munud newydd yn Saesneg a Chymraeg: y Manic Street Preachers o’r Coed-duon, a ganodd am Dryweryn a Paul Robeson ac a lanwodd Stadiwm y Mileniwm ar noson olaf 1999; Stereophonics o Gwmaman a’u naw albwm rhif un; Shakin’ Stevens, y bachgen o Drelái a werthodd fwy o senglau na neb yn yr 1980au; a Bronwen Lewis o Gwm Dulais, llais Bread and Roses yn Pride.",
@@ -1975,6 +1979,7 @@ GROUPS = {
     "person-gareth-jones.html": ['people/custennin-fendigaid', 'people/gwladus-ddu', 'people/arthur-prince-of-wales', 'people/john-wynn-gwydir', 'people/thomas-picton', 'people/william-jones-chartist', 'people/paul-robeson', 'people/gareth-jones'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "place-dryslwyn.html": ['places/caldicot-castle', 'places/candleston-castle', 'places/oxwich-castle', 'places/oystermouth-castle', 'places/st-donats-castle', 'places/st-fagans-castle', 'places/abergavenny-castle', 'places/dryslwyn', 'places/gwydir-castle', 'places/hawarden-old-castle', 'places/loughor-castle', 'places/neath-castle'],
     "place-skenfrith-castle.html": ['places/llawhaden-castle', 'places/newcastle-castle-bridgend', 'places/ogmore-castle', 'places/pennard-castle', 'places/skenfrith-castle', 'places/swansea-castle', 'places/white-castle', 'places/bodelwyddan-castle'],
     "place-manorbier-castle.html": ['places/laugharne-castle', 'places/carew-castle', 'places/llansteffan-castle', 'places/manorbier-castle', 'places/aberlleiniog-castle', 'places/cilgerran-castle', 'places/deganwy', 'places/grosmont-castle', 'places/carmarthen-castle', 'places/coity-castle', 'places/kenfig-castle', 'places/llanymddyfri'],
     "place-castell-coch.html": ['places/chirk', 'places/powis', 'places/castell-coch', 'places/holt-castle'],
