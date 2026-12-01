@@ -1,0 +1,76 @@
+https://coflein.gov.uk/en/site/401672/
+
+Title: Carn Menyn 'Bluestone' Outcrops of Spotted Dolerite; Carn Meini
+NPRN: 401672
+Map Reference: SN13SW
+Grid Reference: SN1441432482
+Unitary (Local) Authority: Pembrokeshire
+Old County: Pembrokeshire
+Type Of Site: NATURAL FEATURE
+Period: General
+
+Description
+1. Carn Menyn (singular, for the central, main outcrop) or Carn Meini (plural, describing all the outcrops). A series of natural outcrops of spotted dolerite ('bluestone') which naturally fragments into pillars, blocks and screes. Noted as a geological source of the stonehenge 'bluestones' but debate is still active as to whether the stones reached Salisbury Plain in Wiltshire through glacial or human agency. There is however evidence for quarrying on this outcrop (NPRN: 401098).
+
+Louise Barker, RCAHMW, 15th May 2006
+
+2. The Carn Meini outcrops on Mynydd Preseli have become famous in archaeological literature as the geological source for the 'bluestones' used at Stonehenge in Wiltshire. The 1.5- to 1.8-metre (5- to 6-feet) tall, narrow pillars formed a circle between the more massive Sarsen 'trilithons', or arches, which made up the main outer circle and the innermost stone settings. In 1923 petrological examination confirmed the scattered outcrops of Carn Meini on the south-west of Mynydd Preseli as being the source of the distinctive blue-grey spotted dolerite with large white spots used in some of the earliest phases of the Stonehenge circles on Salisbury Plain. Indeed, a number of prehistoric monuments, including a ruinous cairn at Carn Menyn and Gors Fawr stone circle to the south, are also composed of this unusual rock. Early investigators concluded that the known superiority of this same spotted dolerite as a raw material for Neolithic stone axes could have sparked off the massive human effort necessary to move the stones. The suggested route would have seen the blocks sledged overland to the upper reaches of the Eastern Cleddau, thence by sea along the Bristol Channel to the River Avon, and finally upstream to Stonehenge itself.
+
+Some geologists and archaeologists have challenged this traditional view, proposing instead that glaciation, not human effort, carried the bluestones to Salisbury Plain. They cite finds of spotted dolerite in glacial erractics on Flat Holm and Steep Holm in the Bristol Channel as evidence for this geological movement. In 2002 an ambitious new programme of survey was commenced for the prehistoric landscapes of Strumble and Preseli by Geoffrey Wainwright and Timothy Darvill. The Strumble-Preseli Ancient Communities and Environment Study (SPACES) increased the known number of prehistoric monuments on the ridge between Carn Sian and Foel Trigarn by 300 percent, and its new surveys of famous individual sites, like Gors Fawr, have helped to forge new understandings about prehistoric life in these hills and valleys. The SPACES project found an intense concentration of activity at Carn Menyn, including prehistoric burial monuments and axe-flaking sites. Worked bluestone pillars have been found broken and abandoned in transit down from the outcrops. Although these are of Stonehenge dimensions, they remain difficult to date, especially as the outcrops provided durable, conveniently-sized blocks in modern times for lintels and hearthstones and were quarried for building stone for at least two nearby chapels.
+
+T. Driver, RCAHMW, 7th Dec 2010.
+
+Possibly associated with excavations of Neolithic rhyolite outcrops at Craig Rhosyfelin to the north (NPRN 416247).
+
+T. Driver, RCAHMW
+
+
+----------------------------------------------------------------
+https://coflein.gov.uk/en/site/401098/
+
+Title: Carn Meini; Carn Menyn
+NPRN: 401098
+Map Reference: SN13SW
+Grid Reference: SN1441432482
+Unitary (Local) Authority: Pembrokeshire
+Old County: Pembrokeshire
+Type Of Site: QUARRY
+Period: Prehistoric, Unknown
+
+Description
+There are a series of natural outcrops of spotted dolerite ('bluestone') which naturally fragments into pillars, blocks and screes. Noted as the geological source of the Stonehenge 'bluestones' but debate is still active as to whether the stones reached Salisbury Plain in Wiltshire through glacial or human agency.
+
+Survey work by Wainwright and Darvill in 2003 and 2004 for the Strumble-Preseli Ancient Communities and Environments project (SPACES) has identified possible sites of quarrying, or hollows from which loose blocks have been extracted, undated evidence for mining in the form of deep cuttings resembling adits (in the eastern part of the Carn) and a possible axe flaking floor at the south-east foot of the Carn where there are intrusive outcrops of a rhyolite beneath the dolerite outcrops. Most interesting has been the identification of three or four large orthostats which appear to have been abandoned on the southern slopes below the Carns during transportation. All show signs of quarrying along one side, with the other sides retaining the natural, weathered stone surface. Some are propped up on other stones; one is split in two. It would appear from this evidence that blocks of spotted dolerite were being worked free from the outcrops at some point in the past, and dragged south from the outcrops towards the lowlands. Initial field visit by members of RCAHMW Survey Branch on 21st April 2004.
+
+Main reference: Darvill, T and Wainwright, G, 2002, SPACES - exploring Neolithic landscapes in the Strumble-Preseli area of southwest Wales, Antiquity 76, 623-4.
+
+T Driver, RCAHMW, 24 August 2004.
+
+
+----------------------------------------------------------------
+https://coflein.gov.uk/en/site/96008/
+
+Title: Carn Menyn Cairn
+NPRN: 96008
+Map Reference: SN13SW
+Grid Reference: SN1403332619
+Unitary (Local) Authority: Pembrokeshire
+Old County: Pembrokeshire
+Type Of Site: CHAMBERED TOMB
+Period: Prehistoric, Neolithic
+
+Description
+A much ruined cairn set blow the westerly crags of Carn Menyn. The cairn is a roughly circular heap of stones, about 15m in diameter and 1.5m high. It is much ruined and a 3.0m by 2.5m capstone is exposed at the centre along with the stones of a collapsed chamber.This appears to be a Neolithic or Bronze Age funerary monument, although a later date cannot be ruled out. It was re-planned by T. Driver in 1993 for an undergraduate dissertation with Southampton University and the plan is in NMRW archive. An extract from C. T. Barker from 1992 states 'Also known as Coetan Arthur... this disturbed cairn is c.15m in diameter and c.1.5m high... its centre dominated by a large ?capstone 2.8m long, 2.5m maximum width, and 0.6m thick. Beneath the ?capstone are three fallen slabs of a size suitable for chamber orthostats.'
+
+Source: Barker, C.T. 1992, The Chambered Tombs of South-west Wales, Oxbow Monograph 14, site No. 46.
+
+T. Driver, RCAHMW, 29 Feb 2008.
+
+
+----------------------------------------------------------------
+Carn Goedog
+
+Coflein has no record for the Carn Goedog bluestone quarry itself (searched "goedog" and "carn goedog", 1 Dec 2026). The only Carn Goedog record is:
+https://coflein.gov.uk/en/site/402816/
+Title: Carn Goedog Settlement, Cleared Areas & Walling, SW of Penygroes
+NPRN: 402816; Grid Reference SN1280033200; Type: DESERTED RURAL SETTLEMENT; Period: Unknown. No description on the record.
