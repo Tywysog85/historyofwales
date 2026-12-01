@@ -1027,7 +1027,7 @@ LONG["The bluestones of Preseli"] = dict(
                      "Côr y Cewri ar Wastadedd Caersallog. Y cerrig gleision o’r Preseli yw’r meini llai o fewn y cylch mawr.", 1200, 900),
     },
     en=[
-        "The smaller stones of Stonehenge, the bluestones, came from Mynydd Preseli in Pembrokeshire. Some five thousand years ago the people of Wales quarried them, and they were carried some 150 miles to Salisbury Plain. The first circle at Stonehenge was raised with stones from Wales.[[cite:bluestones-antiquity]]",
+        "The smaller stones of Stonehenge, the bluestones, came from Mynydd Preseli in Pembrokeshire, with a few from elsewhere in the county. Some five thousand years ago the people of Wales quarried them, and they were carried some 150 miles to Salisbury Plain. The first circle at Stonehenge was raised with stones from Wales.[[cite:bluestones-antiquity]]",
         "|| When | Quarried in the fourth millennium BC; at Stonehenge from about 3000 BC",
         "|| Where | Carn Goedog and Craig Rhos-y-felin, Mynydd Preseli, Pembrokeshire",
         "|| The stone | Mostly spotted dolerite, with rhyolite and volcanic tuff",
@@ -1044,7 +1044,7 @@ LONG["The bluestones of Preseli"] = dict(
         "!! henge",
     ],
     cy=[
-        "Daeth cerrig lleiaf Côr y Cewri, y cerrig gleision, o Fynydd Preseli yn Sir Benfro. Tua phum mil o flynyddoedd yn ôl fe’u chwarelwyd gan bobl Cymru, a’u cario tua 150 milltir i Wastadedd Caersallog. Codwyd y cylch cyntaf yng Nghôr y Cewri â cherrig o Gymru.[[cite:bluestones-antiquity]]",
+        "Daeth cerrig lleiaf Côr y Cewri, y cerrig gleision, o Fynydd Preseli yn Sir Benfro, ac ychydig o fannau eraill yn y sir. Tua phum mil o flynyddoedd yn ôl fe’u chwarelwyd gan bobl Cymru, a’u cario tua 150 milltir i Wastadedd Caersallog. Codwyd y cylch cyntaf yng Nghôr y Cewri â cherrig o Gymru.[[cite:bluestones-antiquity]]",
         "|| Pryd | Chwarelwyd yn y pedwerydd mileniwm CC; yng Nghôr y Cewri o tua 3000 CC",
         "|| Ble | Carn Goedog a Chraig Rhos-y-felin, Mynydd Preseli, Sir Benfro",
         "|| Y garreg | Dolerit brith yn bennaf, gyda rhyolit a thwff folcanig",

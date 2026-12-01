@@ -121,6 +121,8 @@ KD_BOOK = {"A Cabinet That Meets in Cymraeg": ("A Cabinet Meeting in Cymraeg",
            "See also Welcoming the first Welsh-language Cabinet meeting. Cymdeithas yr Iaith, 19 May 2026. "
            "https://cymdeithas.cymru/en/news/welcoming-the-first-welsh-language-cabinet-meeting-2026-05-19", ""),
            "Rhodri Mawr Defeats the Vikings": ("Rhodri Mawr and the Vikings", None, "")}
+PP_NOTES = {"Sir Robert Jones": ("Royal Australasian College of Surgeons. A ‘Humerus’ History: 1860–1970, p. 4",
+            "https://www.surgeons.org/-/media/Project/RACS/surgeons-org/files/our-heritage-archives/Orthopaedic-surgery-history.pdf#page=4")}
 
 
 def linkify(s):
@@ -254,7 +256,7 @@ def age_chapter(i, aid, reads):
     for slug in reads:
         out.append(long_read(slug, notes, title))
     out.append(key_dates(m, notes))
-    out.append(people(m))
+    out.append(people(m, notes))
     out.append(notes.html())
     out.append("</section>")
     return title, span, "".join(out)
@@ -295,7 +297,7 @@ def key_dates(m, notes):
     return f'<h2 class="sec">Key Dates</h2><div class="kds">{"".join(rows)}</div>'
 
 
-def people(m):
+def people(m, notes):
     box = m.find("div", class_="people")
     if not box:
         return ""
@@ -308,7 +310,7 @@ def people(m):
         rows.append(f'<div class="pp"><p><b>{H.escape(plain(h3))}</b>'
                     f'{" (" + H.escape(plain(dt)) + ")" if dt else ""}'
                     f'{". <i>" + H.escape(plain(epi)) + "</i>" if epi else ""}. '
-                    f'{H.escape(plain(p))}</p></div>')
+                    f'{H.escape(plain(p))}{"<sup>" + str(notes.add_text(*PP_NOTES[plain(h3)])) + "</sup>" if plain(h3) in PP_NOTES else ""}</p></div>')
     return f'<h2 class="sec">People of the Age</h2><div class="pps">{"".join(rows)}</div>'
 
 
@@ -377,7 +379,7 @@ h2.sec { margin-top: 2.2em; text-align: center; font-size: 16pt; }
 .pps { columns: 2; column-gap: 0.22in; font-size: 9pt; line-height: 1.3; }
 .pp { break-inside: avoid; margin-bottom: 5pt; }
 .pp p { text-align: left; }
-.notes { margin-top: 1.6em; font-size: 8.4pt; line-height: 1.3; color: #333; }
+.notes { margin-top: 1.6em; font-size: 8.4pt; line-height: 1.25; color: #333; }
 .notes h3 { text-align: center; font-size: 13pt; }
 .notes ol { margin-left: 1.6em; }
 .notes li { margin-bottom: 2.5pt; break-inside: avoid; }
