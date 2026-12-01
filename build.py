@@ -21,6 +21,8 @@ import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page,
 PROWS.check(ROOT)  # stops at once, before the long build
 import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
 MILES.check(ROOT)  # stops at once if a distance in km has crept back in
+import wide_text_rule as WIDE  # noqa: E402  (PC reading text widens with the browser, Ifan 1 Dec 2026: src/wide_text_rule.py)
+WIDE.check(ROOT)
 import card_borders as CBORD  # noqa: E402
 CBORD.check(ROOT)  # every card has the same thin border all round, no thick left edge (src/card_borders.py)
 import long as L  # noqa: E402
@@ -7167,6 +7169,7 @@ style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
 style += read("reading.css")  # bigger phone buttons (src/reading.css, 30 Nov 2026; the ivory page was tried and taken off the same day, Ifan)
+style += read("wide_text.css")  # PC text and fact tables widen with the browser; must stay LAST (Ifan, 1 Dec 2026: src/wide_text_rule.py)
 
 
 def no_new_wikipedia():

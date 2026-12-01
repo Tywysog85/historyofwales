@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Guarding a look Ifan chose with a build check (1 Dec 2026)
+Put the rules in their own stylesheet loaded LAST (`style += read("wide_text.css")` at the end in build.py), use `!important` so later rules cannot undo them, and add a tiny check in `src/` (like `src/wide_text_rule.py`) called near the top of build.py that stops the build if the lines are missing or the file is no longer last. Preview first by injecting the CSS with Playwright `page.addStyleTag` on the built pages and screenshotting before/after.
 ### Counting pages under a reading time (1 Dec 2026)
 After `CARDS=0 python3 build.py`, run `T=2200 python3 /mnt/project-files/five-minute-tools/measure.py out.json` (T = English words: 2,200 = 10 min, 1,100 = 5 min, 660 = 3 min). It prints, per section, how many English pages fall under T and writes every page's word count to out.json. Use it to answer "how many pages are left" questions instead of reading pages.
 ### Publish alert: one message per outage (1 Dec 2026)
