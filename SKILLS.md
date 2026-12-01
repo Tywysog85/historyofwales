@@ -153,6 +153,9 @@ For question searches (Bing: "what is portmeirion who built it", "did constantin
 ### Measure from the live site, build once (1 Dec 2026)
 To sort a list of pages before topping up, fetch each live page (`urllib` with a browser User-Agent) and run `short_reads.words` on it: no build needed. Helpers then count only their own added words and skip building; the thread builds once after merging, so no two builds run together (three ran out of memory).
 
+### Does a searched topic have a page? (1 Dec 2026)
+For a list of site or Bing searches, `ls _site/en/people | grep -i -E "name1|name2"` (and other sections) finds existing pages fast; measure each with `short_reads.words`, then grow only the ones under 2,200 words that are 3+ minutes. Search titles over about 65 characters get cut with "…" or fall back to the plain name, so count them first.
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
