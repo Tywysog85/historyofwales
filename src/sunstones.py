@@ -72,7 +72,7 @@ FIGS = {
 }
 TOP = "BrynCelliDdu3.jpg"
 TOP_CREDIT = ("Rhion Pritchard", "Public domain", _PD[1],
-              "Bryn Celli Ddu on Ynys Môn, the tomb built about 3000 BC to face the midsummer sunrise",
+              "Bryn Celli Ddu on Ynys Môn: a henge of about 3000 BC, then a passage tomb facing the midsummer sunrise",
               "Bryn Celli Ddu ar Ynys Môn, y beddrod a godwyd tua 3000 CC i wynebu codiad haul canol haf")
 
 STORY = dict(id="sun-stones", era="ancient", art="dolmen", mins=13, figs=FIGS,

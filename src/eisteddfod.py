@@ -246,7 +246,7 @@ YEARS = [  # (year, as the Eisteddfod lists it in English, in Welsh, place key o
     (2017, 'Anglesey (Bodedern)', 'Ynys Môn (Bodedern)', 'bodedern'),
     (2018, 'Cardiff (Cardiff Bay)', 'Caerdydd (Bae Caerdydd)', 'cardiff'),
     (2019, 'Conwy County (Llanrwst)', 'Sir Conwy (Llanrwst)', 'llanrwst'),
-    (2020, 'No Eisteddfod (COVID-19)', 'Dim Eisteddfod (COVID-19)', None),
+    (2020, 'Tregaron postponed (COVID-19): Eisteddfod AmGen held online, 1 to 8 August', 'Tregaron wedi’i gohirio (COVID-19): Eisteddfod AmGen ar-lein, 1 i 8 Awst', None),
     (2021, 'No Eisteddfod (COVID-19): a Television Eisteddfod held in Cardiff', 'Dim Eisteddfod (COVID-19): Eisteddfod deledu yng Nghaerdydd', None),
     (2022, 'Ceredigion (Tregaron)', 'Ceredigion (Tregaron)', 'tregaron'),
     (2023, 'Llŷn ac Eifionydd (Boduan)', 'Llŷn ac Eifionydd (Boduan)', 'boduan'),

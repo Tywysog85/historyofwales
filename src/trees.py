@@ -204,7 +204,7 @@ GWENT = T("Tewdrig ap Llywarch", "fl. c. 600", ("King of Gwent and Glywysing, an
    "Rhoddodd y goron heibio am fywyd meudwy yn Nhyndyrn, yna cododd ei gleddyf eto a gyrru’r Saeson yn ôl wrth y rhyd ar afon Gwy."), crown=True, kids=[
  T("Meurig ap Tewdrig", "fl. c. 625", ("King of Gwent and Glywysing", "Brenin Gwent a Glywysing"),
    ("Married Onbrawst, daughter of Gwrgan Fawr of Ergyng.", "Priododd Onbrawst, merch Gwrgan Fawr o Ergyng."), crown=True, kids=[
-  T(("Athrwys ap Meurig (Arthur)", "Athrwys ap Meurig (Arthur)"), "c. 605–655", ("King of Gwent and Glywysing", "Brenin Gwent a Glywysing"),
+  T(("Athrwys ap Meurig (Arthur)", "Athrwys ap Meurig (Arthur)"), "c. 503–579", ("King of Gwent and Glywysing", "Brenin Gwent a Glywysing"),
     ("Welsh tradition holds that this king was Arthur, whose court was at Caerleon. Other historians may see it differently.",
      "Yn ôl traddodiad Cymru, y brenin hwn oedd Arthur, a’i lys yng Nghaerllion. Gall haneswyr eraill weld pethau’n wahanol."),
     P("arthur"), crown=True, id="athrwys", kids=[

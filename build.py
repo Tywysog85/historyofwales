@@ -1354,7 +1354,8 @@ def era_page(i, era):
     eid = era["id"]
     prev_e = D.ERAS[i - 1] if i > 0 else None
     next_e = D.ERAS[i + 1] if i + 1 < len(D.ERAS) else None
-    evs = [ev for ev in D.EVENTS if ev[0] == eid]
+    # within a year, events with a day and month go in date order (Hawarden, Moel-y-don, then Cilmeri in 1282); undated ones after
+    evs = sorted((ev for ev in D.EVENTS if ev[0] == eid), key=lambda ev: (ev[1], ev[4] if isinstance(ev[4], str) and ev[4] else "13"))
     ppl = [p for p in D.PEOPLE if p[1] == eid]
     plc = [p for p in D.PLACES if p["era"] == eid]
     pager = (f'<a class="btn" href="era-{prev_e["id"]}.html">← {bi(prev_e["en"], prev_e["cy"])} <span class="m-dates">{bi(prev_e["spanEn"], prev_e["spanCy"])}</span></a>' if prev_e else f'<a class="btn" href="index.html">← {bi("History of Wales", "Hanes Cymru")}</a>') + \
