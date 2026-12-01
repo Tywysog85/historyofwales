@@ -33,6 +33,7 @@ SECTIONS = {
     "trail": ("trails", "llwybrau", "trails"),
     "kings": ("kings", "brenhinoedd", "kings"),
     "pack": ("teachers", "athrawon", "teachers"),
+    "school": ("school-trails", "llwybrau-ysgol", "school-trails"),   # school trails and quizzes (src/schooltrails.py)
     "mabinogi": ("mabinogion", "mabinogion", "mabinogion"),
     "era": ("ages", "oesoedd", None),
     "topic": ("topics", "pynciau", "topics"),

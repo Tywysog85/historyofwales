@@ -20,7 +20,7 @@ import re
 WORDS = 1100         # five minutes at 220 words a minute
 FLOOR = 551          # three minutes: the least for a page in SHORT_OK
 SECTIONS = ["people", "places", "events", "battles", "towns", "texts", "books", "kings", "saints", "legends",
-            "trails", "long-reads", "mabinogion", "ages", "courts", "topics", "visit", "teachers"]
+            "trails", "long-reads", "mabinogion", "ages", "courts", "topics", "visit", "teachers", "school-trails"]
 SKIP = {"index.html"}  # a section's own list page is not a read
 KNOWN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "short_reads_known.txt")
 # "section/page" names allowed to be 3 to 5 minutes (Ifan: the ~100 shorter castle pages). Add them here.
