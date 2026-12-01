@@ -243,29 +243,6 @@ _c("f34b-lloyd2-cyfeiliog", ("Lloyd, History of Wales II", "Lloyd, History of Wa
    _LL2)
 
 # ---------- pages ----------
-ADD["person:asser"] = dict(
-    en=[
-        "## A Cymro’s Map of Wessex",
-        "Stevenson’s edition lets us hear Asser’s own voice, and again and again it is the voice of a man of Dyfed. When he names a place in the lands of Alfred, he often gives its name in the British tongue as well, the Cymraeg of his day.[[cite:f34b-asser-names]]",
-        "The island of Thanet, he writes, is called Ruim in Welsh. The country round Wareham, which the Saxons called Thornsæta, is Durngueir. Exeter, Exanceastre to the Saxons, is Cairwisc, and Cirencester is Cairceri. The great forest of Selwood, where Alfred gathered the men of Somerset, Wiltshire and Hampshire before the battle of Edington, is Coit Maur, the great wood.[[cite:f34b-asser-names]]",
-        "He even tells his readers what the Welsh called Alfred’s own people. In the line of the king’s forefathers he names Gewis, ‘from whom the Welsh name all that people Gegwis’.[[cite:f34b-asser-names]] To Asser the old British names still lay under the English ones, and through his book they were kept for every reader of Alfred’s story.",
-        "## Strangers at a King’s Court",
-        "Asser was not the only man from beyond Wessex at Alfred’s side. He writes that Franks, Frisians, Gauls, Welsh, Irish and Bretons, noble and simple, came of their own will under the king’s lordship, and that Alfred ruled, loved and honoured them all, and gave them wealth and power, as if they had been his own people.[[cite:f34b-asser-76]]",
-        "Among them the scholar of St Davids stood high. Sir John Edward Lloyd saw Asser as in every way a child of the Welsh monasteries: brought up in the famous house of Dewi, he rose there from scholar to priest and to the highest rank the place could give. It is to the credit of St Davids, Lloyd wrote, that when Alfred set out to bring learning back to Wessex, a man like Asser was there to be found.[[cite:f16c-lloyd1-asser]]",
-        "So the first life of an English king was the work of a Cymro, trained in the oldest school of learning in Wales, who never forgot the names his own people gave to the land.",
-    ],
-    cy=[
-        "## Map Cymro o Wessex",
-        "Mae argraffiad Stevenson yn gadael i ni glywed llais Asser ei hun, a dro ar ôl tro llais gŵr o Ddyfed ydyw. Pan enwa le yn nhiroedd Alfred, mae’n aml yn rhoi ei enw yn yr iaith Frythoneg hefyd, Cymraeg ei oes.[[cite:f34b-asser-names]]",
-        "Ruim, meddai, yw enw ynys Thanet yn Gymraeg. Durngueir yw’r wlad o gwmpas Wareham, a alwai’r Sacsoniaid yn Thornsæta. Cairwisc yw Caerwysg, Exanceastre i’r Sacsoniaid, a Cairceri yw Cirencester. Coit Maur, y coed mawr, yw fforest fawr Selwood, lle y casglodd Alfred wŷr Gwlad yr Haf, Wiltshire a Hampshire cyn brwydr Edington.[[cite:f34b-asser-names]]",
-        "Mae hyd yn oed yn dweud wrth ei ddarllenwyr beth a alwai’r Cymry bobl Alfred ei hun. Yn llinach hynafiaid y brenin enwa Gewis, ‘yr enwa’r Cymry’r holl bobl honno Gegwis ar ei ôl’.[[cite:f34b-asser-names]] I Asser roedd yr hen enwau Brythoneg yn dal i orwedd dan y rhai Saesneg, a thrwy ei lyfr fe’u cadwyd i bob un a ddarllenai hanes Alfred.",
-        "## Dieithriaid yn llys brenin",
-        "Nid Asser oedd yr unig ŵr o’r tu hwnt i Wessex wrth ochr Alfred. Ysgrifenna fod Ffranciaid, Ffrisiaid, Galiaid, Cymry, Gwyddyl a Llydawyr, bonedd a gwreng, wedi dod o’u gwirfodd dan arglwyddiaeth y brenin, a bod Alfred wedi eu rheoli, eu caru a’u hanrhydeddu oll, a rhoi iddynt gyfoeth a grym, fel pe baent ei bobl ei hun.[[cite:f34b-asser-76]]",
-        "Yn eu plith safai ysgolhaig Tyddewi yn uchel. Gwelai Syr John Edward Lloyd Asser ym mhob ffordd yn blentyn i fynachlogydd Cymru: fe’i magwyd yn nhŷ enwog Dewi, a chododd yno o ysgolhaig i offeiriad ac i’r safle uchaf y gallai’r lle ei roi. Mae’n glod i Dyddewi, meddai Lloyd, pan aeth Alfred ati i adfer dysg yn Wessex, fod gŵr fel Asser i’w gael yno.[[cite:f16c-lloyd1-asser]]",
-        "Felly gwaith Cymro oedd buchedd gyntaf brenin o Sais, gŵr a hyfforddwyd yn ysgol ddysg hynaf Cymru, na anghofiodd erioed yr enwau a roddodd ei bobl ei hun i’r tir.",
-    ],
-)
-
 ADD["person:ceredig-ap-gwallog"] = dict(
     en=[
         "## A Shelter for an Exile",

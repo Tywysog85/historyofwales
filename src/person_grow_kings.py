@@ -20,18 +20,6 @@ GROW["merfyn-frych"] = dict(en=[
     "Yna trodd y llanw yn erbyn y Saeson. Lladdwyd dau o frenhinoedd Mersia o fewn ychydig flynyddoedd, Beornwulf gan wŷr Dwyrain Anglia ac yna Ludeca, a gorchfygodd Ecgberht o Wessex Fersia ei hun. Enillodd Wiglaf deyrnas Mersia yn ôl, ond roedd goruchafiaeth Prydain wedi symud o Fersia i Wessex, roedd dyddiau mawredd Mersia ar ben, a gallai’r Cymry anadlu’n rhwyddach.[[cite:g10-asc-avalon9,g45-lloyd1-mercia]]",
 ])
 
-GROW["asser"] = dict(en=[
-    "## Caerwent and the king’s gifts",
-    "Before he could keep his promise, Asser fell ill with a fever in the city of Caerwent, in Gwent, and lay there for twelve months and a week. When at last he came to Alfred’s court, he found himself among the best scholars the king could gather: Grimbald, who had come from Gaul, probably from the monastery of Saint-Bertin, and John the Old Saxon. One Christmas Eve Alfred gave him the two monasteries of Congresbury and Banwell, a silk cloak of great value and, Asser says, a load of incense fit for a strong man.[[cite:g10-asser-cook,g10-dwb-asser]]",
-    "## The book that survived the fire",
-    "Only one old manuscript of Asser’s Life came down to modern times, and it was burned in 1731. Scholars rebuilt the text, and W. H. Stevenson established it in his edition of 1904, and so the words of the scholar of St Davids still reach us.[[cite:g10-dwb-asser,g10-asser-cook]]",
-], cy=[
-    "## Caer-went a rhoddion y brenin",
-    "Cyn iddo allu cadw’i addewid, aeth Asser yn sâl gan dwymyn yn ninas Caer-went, yng Ngwent, a gorweddodd yno am ddeuddeng mis ac wythnos. Pan gyrhaeddodd lys Alffred o’r diwedd, cafodd ei hun ymhlith yr ysgolheigion gorau y gallai’r brenin eu casglu: Grimbald, a ddaethai o Gâl, o fynachlog Saint-Bertin yn ôl pob tebyg, ac Ioan yr Hen Sacson. Un Noswyl Nadolig rhoddodd Alffred iddo ddwy fynachlog Congresbury a Banwell, mantell sidan o werth mawr a, medd Asser, llwyth o thus digon i ddyn cryf.[[cite:g10-asser-cook,g10-dwb-asser]]",
-    "## Y llyfr a oroesodd y tân",
-    "Dim ond un hen lawysgrif o Fuchedd Asser a ddaeth i lawr hyd y cyfnod modern, a llosgwyd hi yn 1731. Ailadeiladodd ysgolheigion y testun, a sefydlodd W. H. Stevenson ef yn ei argraffiad yn 1904, ac felly mae geiriau ysgolhaig Tyddewi yn dal i’n cyrraedd.[[cite:g10-dwb-asser,g10-asser-cook]]",
-])
-
 GROW["anarawd"] = dict(en=[
     "## Cymryd and the court of Alfred",
     "The battle of 881 was fought at Cymryd, at the mouth of the Conwy. Æthelred, the lord of the Mercians, had led a raid into Eryri, and there Anarawd stopped him and won the day with great slaughter of the foe; the Welsh called it the day of God’s vengeance for Rhodri. Later Anarawd paid Alfred of Wessex a ceremonious visit at his court, the first of its kind on record by a Welsh king to an English one, and Gwynedd under Anarawd came to stand to Alfred as Mercia under Æthelred did.[[cite:g45-lloyd1-anarawd,pk-anarawd-dwb,asser-giles]]",
