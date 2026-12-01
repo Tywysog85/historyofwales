@@ -40,10 +40,10 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [x] Capel Garmon burial chamber (Conwy): burial chamber [Cadw] (https://historyofwales.cymru/en/places/capel-garmon-chambered-tomb, 30 Nov)
 - [x] St Lythans burial chamber (Vale of Glamorgan): burial chamber [Cadw] (https://historyofwales.cymru/en/places/st-lythans-chambered-tomb, 30 Nov)
 - [x] Carreg Coetan Arthur (Pembrokeshire): burial chamber [Cadw] (https://historyofwales.cymru/en/places/carreg-coetan-arthur-chambered-tomb, 30 Nov)
-- [ ] Trefignath burial chamber (Anglesey): burial chamber [Cadw]
-- [ ] Lligwy burial chamber (Anglesey): burial chamber [Cadw]
-- [ ] Gors Fawr stone circle (Pembrokeshire): stone circle
-- [ ] Carn Menyn and the Preseli bluestones (Carn Goedog) (Pembrokeshire): bluestone quarries
+- [x] Trefignath burial chamber (Anglesey): burial chamber [Cadw] (https://historyofwales.cymru/en/places/trefignath-chambered-tomb, 1 Dec)
+- [x] Lligwy burial chamber (Anglesey): burial chamber [Cadw] (https://historyofwales.cymru/en/places/lligwy-burial-chamber, 1 Dec)
+- [x] Gors Fawr stone circle (Pembrokeshire): stone circle (https://historyofwales.cymru/en/places/gors-fawr-stone-circle, 1 Dec)
+- [x] Carn Menyn and the Preseli bluestones (Carn Goedog) (Pembrokeshire): bluestone quarries (https://historyofwales.cymru/en/places/carn-menyn-bluestones, 1 Dec)
 - [ ] Druids' Circle, Penmaenmawr (Conwy): stone circle
 - [ ] Harold's Stones, Trellech (Monmouthshire): standing stones
 - [ ] Penrhos Feilw standing stones (Anglesey): standing stones [Cadw]

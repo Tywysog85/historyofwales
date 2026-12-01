@@ -106,6 +106,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Daily Dictionary and Coflein batch: two checks (1 Dec 2026)
+Give a running Remote Control session a new job as `instructions` on another `start_remote_control` call (it can't be messaged). Reused cite keys can point at Wikipedia (`lp-llangollen-town`, `pg-edmwnd-cy`): helpers check with `cites.is_wikipedia`, and grep the built pages for "wikipedia" before merging. Earlier steps: `notes/skills-index.md`, "Daily Dictionary people and Coflein sites batch".
+
 ### Saint pages at five minutes, and saints known only by a name (1 Dec 2026)
 Saint pages must pass the five-minute build check (1,100 English words), so the helper brief (`/mnt/project-files/work/saints-research/BRIEF.md`, lessons 30 Nov and 1 Dec) asks for 1,150 with sourced context: the church, parish and place-name, family from Bonedd y Saint and the kin's churches, the well, feast customs, the kingdom of the time, and neighbouring saints. A saint known only by a name (Ifan, 30 Nov) gets a section on a family or area page instead (e.g. `tyfodwg` with Tudwg), marked `shared <page id>` in `notes/saints-master.md`. Welsh quotation marks go only round real Welsh source words. Word counter: `cd src && PYTHONPATH=. python3 .../wc_saint.py saintpages_06a`.
 ### YesCymru News switched on (1 Dec 2026)

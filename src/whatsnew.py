@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Eight Tudor and Stuart Lives and Four Places of the First Farmers", "Wyth Bywyd o Oes y Tuduriaid a'r Stiwartiaid a Phedwar Lle'r Ffermwyr Cyntaf",
+     "New pages in English and Cymraeg: Sir Richard Clough of Denbigh, William Herbert, Earl of Pembroke, the soldier Sir Roger Williams, the preacher Vavasor Powell, George Owen of Henllys, David Powel of the Historie of Cambria, Robert Vaughan of Hengwrt and Charles Edwards of Y Ffydd Ddi-ffuant; and the tombs of Trefignath and Lligwy on Anglesey, Gors Fawr stone circle and Carn Menyn, whose bluestones went to Stonehenge.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: Syr Rhisiart Clwch o Ddinbych, William Herbert, Iarll Penfro, y milwr Syr Roger Williams, y pregethwr Vavasor Powell, George Owen o Henllys, David Powel a'r Historie of Cambria, Robert Vaughan o Hengwrt a Charles Edwards, awdur Y Ffydd Ddi-ffuant; a beddrodau Trefignath a Llugwy ym Môn, cylch cerrig Gors Fawr a Charn Menyn, a roddodd ei cherrig gleision i Gôr y Cewri.",
+     "place-carn-menyn-bluestones.html"),
     ("2026-12-01", "Famous People Who Helped Shape Wales: a Page for Primary Pupils", "Pobl Enwog a Luniodd Gymru: Tudalen i Ddisgyblion Cynradd",
      "A new ten-minute page for ages 7 to 11: twelve people who shaped Wales, from Saint David and Hywel Dda to Owain Glyndŵr, Mary Jones, Cranogwen, Aneurin Bevan, Roald Dahl and Tanni Grey-Thompson, with a task at each stop and a quiz at the end.",
      "Tudalen deg munud newydd i oed 7 i 11: deuddeg o bobl a luniodd Gymru, o Dewi Sant a Hywel Dda i Owain Glyndŵr, Mary Jones, Cranogwen, Aneurin Bevan, Roald Dahl a Tanni Grey-Thompson, gyda thasg ym mhob arhosfan a chwis ar y diwedd.",

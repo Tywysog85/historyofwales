@@ -26,20 +26,20 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [~] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth) (skipped 30 Nov: no Dictionary article of their own)
 - [~] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
 - [~] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
-- [ ] Dafydd Gam (d. 1415): soldier, fell at Agincourt
+- [x] Dafydd Gam (d. 1415): soldier, fell at Agincourt (already a page: https://historyofwales.cymru/en/people/dafydd-gam)
 - [x] Dafydd Nanmor (fl. 1450–1490): poet (https://historyofwales.cymru/en/people/dafydd-nanmor, 30 Nov)
 - [x] Dafydd Llwyd of Mathafarn (c. 1395–1486): poet and prophet of Harri Tudur (https://historyofwales.cymru/en/people/dafydd-llwyd-mathafarn, 30 Nov)
 - [x] Gruffudd ap Nicolas (fl. 1425–1456): leader in Deheubarth (https://historyofwales.cymru/en/people/gruffudd-ap-nicolas, 30 Nov)
 - [x] Dafydd ab Ieuan ab Einion (fl. 1440–1468): held Harlech Castle (https://historyofwales.cymru/en/people/dafydd-ab-ifan-ab-einion, 30 Nov)
-- [ ] Sir John Wynn of Gwydir (1553–1627): historian of the Gwydir family
-- [ ] Sir Richard Clough (c. 1530–1570): merchant, Royal Exchange
-- [ ] William Herbert, first Earl of Pembroke (of the second creation) (c. 1501–1570): statesman
-- [ ] George Owen of Henllys (1552–1613): historian of Pembrokeshire
-- [ ] David Powel (c. 1540–1598): historian, Historie of Cambria 1584
-- [ ] Sir Roger Williams (c. 1539–1595): soldier and writer
-- [ ] Robert Vaughan of Hengwrt (c. 1592–1667): antiquary, Hengwrt manuscripts
-- [ ] Charles Edwards (1628–c. 1691): writer, Y Ffydd Ddi-ffuant
-- [ ] Vavasor Powell (1617–1670): preacher
+- [x] Sir John Wynn of Gwydir (1553–1627): historian of the Gwydir family (already a page: https://historyofwales.cymru/en/people/john-wynn-gwydir)
+- [x] Sir Richard Clough (c. 1530–1570): merchant, Royal Exchange (https://historyofwales.cymru/en/people/richard-clough, 1 Dec)
+- [x] William Herbert, first Earl of Pembroke (of the second creation) (c. 1501–1570): statesman (https://historyofwales.cymru/en/people/william-herbert-earl-of-pembroke, 1 Dec)
+- [x] George Owen of Henllys (1552–1613): historian of Pembrokeshire (https://historyofwales.cymru/en/people/george-owen-henllys, 1 Dec)
+- [x] David Powel (c. 1540–1598): historian, Historie of Cambria 1584 (https://historyofwales.cymru/en/people/david-powel, 1 Dec)
+- [x] Sir Roger Williams (c. 1539–1595): soldier and writer (https://historyofwales.cymru/en/people/roger-williams, 1 Dec)
+- [x] Robert Vaughan of Hengwrt (c. 1592–1667): antiquary, Hengwrt manuscripts (https://historyofwales.cymru/en/people/robert-vaughan-hengwrt, 1 Dec)
+- [x] Charles Edwards (1628–c. 1691): writer, Y Ffydd Ddi-ffuant (https://historyofwales.cymru/en/people/charles-edwards, 1 Dec)
+- [x] Vavasor Powell (1617–1670): preacher (https://historyofwales.cymru/en/people/vavasor-powell, 1 Dec)
 - [ ] Walter Cradock (c. 1606–1659): preacher
 - [ ] Huw Morys (1622–1709): poet
 - [ ] Henry Rowlands (1655–1723): antiquary, Mona Antiqua Restaurata
