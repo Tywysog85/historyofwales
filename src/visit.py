@@ -278,6 +278,15 @@ VISIT = {
                                    note=("Off the A48, 1½ miles south of St Nicholas; no car park of its own, and livestock in the fields, so dogs on leads.", "Oddi ar yr A48, 1½ milltir i’r de o Sain Nicolas; dim maes parcio penodol, ac anifeiliaid yn y caeau, felly cŵn ar dennyn.")),
     "carreg-coetan-arthur-chambered-tomb": V("cadw", CADW + "carreg-coetan-arthur-chambered-tomb", "SA42 0LT", "free",
                                              note=("On private land among houses in Newport, on foot only; park about 0.2 miles away.", "Ar dir preifat ymhlith tai yn Nhrefdraeth, ar droed yn unig; parciwch tua 0.2 milltir i ffwrdd.")),
+    "trefignath-chambered-tomb": V("cadw", CADW + "trefignath-chambered-tomb", "", "free",
+                                   note=("On the Parc Cybi road off the A5153, 1.5 miles south-south-east of Holyhead; no car park of its own; dogs on short leads.", "Ar ffordd Parc Cybi oddi ar yr A5153, 1.5 milltir i’r de-dde-ddwyrain o Gaergybi; dim maes parcio penodol; cŵn ar dennyn byr.")),
+    "lligwy-burial-chamber": V("cadw", CADW + "llugwy-chambered-tomb", "LL72 8NH", "free",
+                               note=("Three quarters of a mile north of Llanallgo, off the A5025, a short walk from Din Lligwy and Capel Lligwy; no car park of its own.", "Tri chwarter milltir i’r gogledd o Lanallgo, oddi ar yr A5025, taith fer o Din Llugwy a Chapel Llugwy; dim maes parcio penodol.")),
+    "gors-fawr-stone-circle": V("land", "https://www.pembrokeshirecoast.wales/about-the-national-park/archaeology/gors-fawr/", "", "open",
+                                note=("On open common land near Mynachlog-ddu; a scheduled monument, so please leave the stones as you find them.", "Ar dir comin agored ger Mynachlog-ddu; heneb gofrestredig, felly gadewch y meini fel y cawsoch hwy.")),
+    "carn-menyn-bluestones": V(("open moorland in the Pembrokeshire Coast National Park", "rhostir agored ym Mharc Cenedlaethol Arfordir Penfro"),
+                               "https://www.pembrokeshirecoast.wales/things-to-do/walking-in-the-park/web-walks/foel-drygarn-carn-menyn/", "", "open",
+                               note=("The National Park’s 2.5-mile walk from near Foel Drygarn (grid reference SN165331); no public transport and no signposts on the moor, so take a map.", "Taith 2.5 milltir y Parc Cenedlaethol o ymyl Foel Drigarn (cyfeirnod grid SN165331); dim trafnidiaeth gyhoeddus na dim arwyddion ar y rhostir, felly ewch â map.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

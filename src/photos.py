@@ -121,6 +121,14 @@ PLACE_PHOTOS.update({
  "carreg-coetan-arthur-chambered-tomb": ("Carreg Coetan Arthur H2a.jpg", "Carreg Coetan Arthur at Newport, Pembrokeshire, its capstone balanced on two stones", "Carreg Coetan Arthur yn Nhrefdraeth, Sir Benfro, a’i maen capan yn cydbwyso ar ddau faen", "Helge Klaus Rieder, CC0"),
 })
 
+# Two Anglesey tombs, Gors Fawr and Carn Menyn from the Coflein records (day 3, 1 December 2026), pictures from _research/day3/pictures.json
+PLACE_PHOTOS.update({
+ "trefignath-chambered-tomb": ("Trefignath burial chamber.jpg", "Trefignath chambered tomb on Holy Island, with the tall portal stones of its last chamber", "Beddrod siambr Trefignath ar Ynys Gybi, gyda meini porth tal ei siambr olaf", "Beep boop beep, CC BY-SA 4.0"),
+ "lligwy-burial-chamber": ("Lligwy Burial Chamber in Anglesey.jpg", "Lligwy burial chamber near Moelfre, under its huge capstone", "Siambr gladdu Llugwy ger Moelfre, dan ei maen capan anferth", "Kate Heath, CC BY 2.0"),
+ "gors-fawr-stone-circle": ("Gors Fawr Stone Circle H5b.jpg", "Gors Fawr stone circle near Mynachlog-ddu, with the Preseli Hills behind", "Cylch cerrig Gors Fawr ger Mynachlog-ddu, a Mynyddoedd y Preseli y tu ôl iddo", "Helge Klaus Rieder, CC0"),
+ "carn-menyn-bluestones": ("Carn Menyn - geograph.org.uk - 1917437.jpg", "Carn Menyn, the outcrop of spotted dolerite bluestone on the Preseli Hills", "Carn Menyn, brigiad carreg las dolerit smotiog ar Fynyddoedd y Preseli", "Rudi Winter, CC BY-SA 2.0"),
+})
+
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
 for _i in range(1, 31):
