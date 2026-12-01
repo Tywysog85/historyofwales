@@ -723,10 +723,10 @@ S = {
         url="https://www.legislation.gov.uk/ukpga/Geo6/5-6/40/section/1/enacted", lang="en"),
     "wn-symons": dict(
         short=("Blue Books, 1847", "Y Llyfrau Gleision, 1847"),
-        t="Reports of the Commissioners of Inquiry into the State of Education in Wales (1847): J. C. Symons on the Welsh language", by=("Transcribed by GENUKI", "Trawsgrifiad gan GENUKI"),
+        t="Reports of the Commissioners of Inquiry into the State of Education in Wales (1847)", by=("The Blue Books Reports, National Library of Wales", "Adroddiadau’r Llyfrau Gleision, Llyfrgell Genedlaethol Cymru"),
         note=("Symons’s own words: “The Welsh language is a vast drawback to Wales, and a manifold barrier to the moral progress and commercial prosperity of the people. It is not easy to over-estimate its evil effects.”",
               "Geiriau Symons ei hun: “The Welsh language is a vast drawback to Wales…” (yr anfantais enfawr), a “Nid hawdd gorbwysleisio ei heffeithiau drwg.”"),
-        url="https://www.genuki.org.uk/big/wal/CGN/CommsEnq", lang="en"),
+        url="https://www.library.wales/discover-learn/digital-exhibitions/books/the-blue-books-reports", lang="en"),
     "wn-nlw-bluebooks": dict(
         short=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"),
         t="The Blue Books of 1847", by=("National Library of Wales, digital gallery", "Llyfrgell Genedlaethol Cymru, oriel ddigidol"),
