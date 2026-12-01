@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "School Trails and Quizzes: Twelve Walks Through Welsh History for Pupils", "Llwybrau a Chwisiau Ysgol: Deuddeg Taith Drwy Hanes Cymru i Ddisgyblion",
+     "Twelve ready-made trails for pupils, six for ages 7 to 11 and six for ages 11 to 14: the first people of Wales, the Britons against Rome, saints and holy wells, the castles of the Welsh princes, the Red Dragon, coal, iron and slate, Hywel Dda, Arthur, the two Llywelyns, Owain Glyndŵr, the language that lived and the Cymry who rose for their rights. Each walks through six pages and ends in a quiz that marks itself.",
+     "Deuddeg llwybr parod i ddisgyblion, chwech i oed 7 i 11 a chwech i oed 11 i 14: pobl gyntaf Cymru, y Brythoniaid yn erbyn Rhufain, seintiau a ffynhonnau sanctaidd, cestyll tywysogion Cymru, y Ddraig Goch, glo, haearn a llechi, Hywel Dda, Arthur, y ddau Lywelyn, Owain Glyndŵr, yr iaith a fu fyw a’r Cymry a gododd dros eu hawliau. Mae pob un yn daith drwy chwe thudalen ac yn gorffen gyda chwis sy’n marcio’i hun.",
+     "school-trails.html"),
     ("2026-12-01", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
      "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Caldicot, Candleston, Oxwich, Oystermouth, St Donat’s, St Fagans, Abergavenny, Dryslwyn, Gwydir, Hawarden Old Castle, Loughor and Neath.",
      "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Cil-y-coed, Candleston, Oxwich, Ystumllwynarth, Sain Dunwyd, Sain Ffagan, y Fenni, Dryslwyn, Gwydir, Hen Gastell Penarlâg, Casllwchwr a Chastell-nedd.",
