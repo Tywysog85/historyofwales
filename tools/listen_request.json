@@ -1,11 +1,11 @@
 {
  "branch": "weekly-only",
- "wait_for_5min": true,
+ "wait_for_5min": false,
  "en": "azure:en-GB-AdaMultilingualNeural+cy2",
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 0,
+ "max_pounds": 3,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -598,7 +598,14 @@
   "place-wmc",
   "place-botanic"
  ],
- "paid": false,
+ "paid": true,
  "month_pounds": 20,
- "max_chars": 85000
+ "just": [
+  "coal",
+  "hillforts",
+  "laws-in-wales-acts",
+  "neglected-british-history",
+  "rebecca-riots",
+  "tryweryn"
+ ]
 }
