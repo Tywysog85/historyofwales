@@ -5,8 +5,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 0,
- "max_chars": 380000,
+ "max_pounds": 6,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -599,7 +598,7 @@
   "place-wmc",
   "place-botanic"
  ],
- "paid": false,
+ "paid": true,
  "month_pounds": 20,
  "just": [
   "coal",
