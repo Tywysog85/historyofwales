@@ -104,7 +104,8 @@ for _m in GROWN:
 import five as _five  # noqa: E402
 for _k, _v in _five.adds("place").items():
     if _k in LONG:
-        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+        LONG[_k] = dict(LONG[_k], en=_five._before_more(LONG[_k]["en"], _v["en"], "## More to Read"),
+                        cy=_five._before_more(LONG[_k]["cy"], _v["cy"], "## Rhagor i’w Ddarllen"))
     elif _k in GROW_REST:
         GROW_REST[_k] = dict(GROW_REST[_k], en=list(GROW_REST[_k]["en"]) + list(_v["en"]), cy=list(GROW_REST[_k]["cy"]) + list(_v["cy"]))
     else:
