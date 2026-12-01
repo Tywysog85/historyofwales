@@ -100,6 +100,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Updating one of Ifan's 3D models (1 Dec 2026)
+Stage only `<id>.html` and `<id>-preview.jpg` from his outputs folder (it also holds many review `.jpg`s), run `tools/add_recon.py`, set `mb=` in `src/recon3d.py`, then test stops alone with `recon_stops_test.js` (big models take ~50 min, so give it a long timeout). Glyndyfrdwy now carries its own Cymraeg words; `tools/recon_cy/glyndyfrdwy.json` still applies on top. Full steps: archive, "Swapping in all of Ifan's edited 3D at once".
+
 ### Commons pictures when the cloud gets 429, and rewriting a pieced-together page (1 Dec 2026)
 Commons `Special:FilePath` and the API answer 429 from the cloud, but `upload.wikimedia.org/wikipedia/commons/thumb/<h0>/<h0h1>/<File_name>/1280px-<File_name>` (h = md5 of the name with underscores) often works; retry later if one 429s. For a `!! id` picture in the text, save `src/static/gallery/<id>.webp` (fits 1280×1000) and `<id>-s.webp` (fits 600×800) and add a `GALLERY` line in `src/gallery_photos.py` (`src/photo_files.json` is only for Commons links on person/place photos). A page built from a base text plus GROW and five_* top-ups that reads in the wrong order (Asser) is best rewritten as one file (`src/asser_life.py`) and the old top-ups removed, keeping their cite keys.
 ### Guarding a look Ifan chose with a build check (1 Dec 2026)

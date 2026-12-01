@@ -107,7 +107,7 @@ THE SOFTWARE.
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
 <p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Glyndyfrdwy in about 1400</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
-<p style="margin:10px 0 14px;font-size:.85rem">About 151 MB to load: best on Wi-Fi.</p>
+<p style="margin:10px 0 14px;font-size:.85rem">About 160 MB to load: best on Wi-Fi.</p>
 <p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/glyndyfrdwy" style="color:#edca90">← Glyndyfrdwy in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
 </div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Glyndyfrdwy. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
@@ -142,7 +142,7 @@ THE SOFTWARE.
 <p>Owain Glyndŵr was proclaimed Prince of Wales at Glyndyfrdwy on 16 September 1400. The precise assembly spot is unknown.</p>
 <p><strong>The earthworks.</strong> The older mound rises about 6.5 metres above its field. A wet ditch surrounds a platform about 180 metres east. Cadw records a feeder leat or stream to the northeast. Its length, bends, upstream end and water level in this view are reconstructed. The tour follows Cadw’s interpretation that the timber mansion occupied this platform. <a href="https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3665">Cadw monument record</a>.</p>
 <p><strong>The manor gate.</strong> Local site interpretation proposes a palisade and gate around the moated house. The oak wall follows the dry island edge in this model. The southern bridge approach and wall height are inferred. The slate-roofed gate passage follows the Sycharth reconstruction. <a href="https://castlewales.com/Wales%202006.pdf#page=4">Glyndyfrdwy site plaque, transcribed on p. 4</a>.</p>
-<p><strong>Inside the house.</strong> Llwyn Celyn, dated to 1420, supplies the comparison for the open hearth, screens passage and private crosswing. The dark oak framing, thatched hall and chamber wing, smoke louvre and separate kitchen are reconstructed. The mounting block, dress, turnout and second cloth banner imagine the gathering. The embroidered lions draw on Owain’s later seal. Their display here in 1400 is illustrative. <a href="https://www.landmarktrust.org.uk/search-and-book/historic-llwyn-celyn/history-of-llwyn-celyn/">Llwyn Celyn building history</a>.</p>
+<p><strong>Inside the house.</strong> Llwyn Celyn, dated to 1420, supplies the comparison for the open hearth, screens passage and private crosswing. The dark oak framing, thatched hall and chamber wing, smoke louvre and separate kitchen are reconstructed. The mounting block, dress, turnout and second cloth banner imagine the gathering. Owain's gold circlet, its four leaf-shaped fleurons and its red and green stones are an artistic interpretation. The embroidered lions draw on Owain’s later seal. Their display here in 1400 is illustrative. <a href="https://www.landmarktrust.org.uk/search-and-book/historic-llwyn-celyn/history-of-llwyn-celyn/">Llwyn Celyn building history</a>.</p>
 <p><strong>Working the land.</strong> In 1403 Prince Henry wrote that his men had burned “a fine lodge in his park” at Glyndyfrdwy. In the tour, a stag and hinds graze among the coppiced trees. The coppice, sheep, plough team, garden, orchard and tenancies illustrate household work. Their positions, the river’s medieval course and the estate boundaries are unknown. Four modern site films guided the valley landscape. <a href="https://llangollenmuseum.org.uk/glyndwrs-mound-and-lodge/">Llangollen Museum</a> · <a href="https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT130095">Heneb park record</a>.</p>
 <p>The ploughman’s face adapts Lee Perry-Smith’s Infinite 3D Head Scan (Triplegangers) under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The pose, eyes and coif were adapted.</p>
 </dialog>
@@ -153,7 +153,7 @@ THE SOFTWARE.
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
    tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
 (function () {
-  var V = "a71a79d0e2", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  var V = "b36df3da8f", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
   async function go() {
     if (gate) gate.remove();
     try {
