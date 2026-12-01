@@ -487,7 +487,7 @@ EVENTS2 = [
   "Wales win the Grand Slam, the first of three in the 1970s, with Gareth Edwards, Barry John and JPR Williams.",
   "Mae Cymru’n ennill y Gamp Lawn, y gyntaf o dair yn y 1970au, gyda Gareth Edwards, Barry John a JPR Williams.", 0, "stadiwm", "1971_Five_Nations_Championship"),
  ("modern", 1973, 0, 0, "01-27", "That try", "Y cais yna",
-  "Gareth Edwards finishes a length-of-the-field move for the Barbarians against the All Blacks, often called the greatest try ever scored.",
+  "Playing for the Barbarians against the All Blacks, Gareth Edwards finishes a length-of-the-field move. His try is often called the greatest ever scored.",
   "Mae Gareth Edwards yn gorffen symudiad hyd y cae i’r Barbariaid yn erbyn y Crysau Duon, a elwir yn aml y cais gorau erioed.", 0, "", "Gareth_Edwards"),
  ("modern", 1980, 0, 0, "", "Gwynfor and S4C", "Gwynfor ac S4C",
   "Gwynfor Evans vows to fast unless the promised Welsh television channel is set up. The government gives way, and S4C is born.",
