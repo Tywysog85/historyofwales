@@ -144,6 +144,9 @@ For question searches (Bing: "what is portmeirion who built it", "did constantin
 ### GoatCounter "not found" (30 Nov 2026)
 `/api/v0/stats/total` began answering 404 while the key still worked; `tools/goatcounter_stats.py` now rounds times to the hour and adds up the pages when the total fails, so the PC still sends numbers.
 
+### Measure from the live site, build once (1 Dec 2026)
+To sort a list of pages before topping up, fetch each live page (`urllib` with a browser User-Agent) and run `short_reads.words` on it: no build needed. Helpers then count only their own added words and skip building; the thread builds once after merging, so no two builds run together (three ran out of memory).
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
