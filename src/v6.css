@@ -460,7 +460,9 @@ html.menu-open { overflow: hidden }
 .sym-n { font: 400 3.2rem/1 var(--f-display); color: color-mix(in srgb, var(--c) 85%, transparent) }
 .sym h2 { font-size: 1.8rem }
 .sym-alt { font-family: var(--f-display); font-style: italic; color: var(--c) }
-.sym p:last-child { color: #c9ccd4 }
+.sym p:last-of-type { color: #c9ccd4 }
+a.sym { color: inherit; text-decoration: none; transition: border-color .2s } a.sym:hover, a.sym:focus-visible { border-color: var(--c) }   /* every card clickable (Ifan, 1 Dec 2026) */
+.sym .go { font-weight: 700; font-size: .95rem; color: var(--c); margin-top: .3rem } a.sym:hover .go { text-decoration: underline }
 
 /* ---------- gallery ---------- */
 .g-bar { position: sticky; top: var(--nav-h, 3.6rem); z-index: 20; background: color-mix(in srgb, var(--night) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line) }

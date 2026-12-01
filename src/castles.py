@@ -565,3 +565,12 @@ PHOTOS = {
 # The castles shown as large cards in "Castles of the Welsh princes", in this order.
 FEATURED = ["Q1048693", "Q2369922", "Q2078555", "Q1139896", "Q1226281", "Q1235495", "Q2713117", "Q3401324", "Q3395294",
             "Q5419069", "Q3398523", "Q1377263", "Q7659623", "Q354820", "Q2630723", "Q3403691"]
+
+# Each featured castle's 10+ minute page, so the whole card is a link (Ifan, 1 Dec 2026: every card clickable).
+# Caergwrle (Q3398523) and Raglan (Q2630723) wait for their castle pages (castles stream, group B; notes/cards-to-ten.md).
+FEATURED_PAGES = {"Q1048693": "place-ybere.html", "Q2369922": "place-dolwyddelan.html", "Q2078555": "place-dolbadarn.html",
+                  "Q1139896": "town-criccieth.html", "Q1226281": "place-dinasbran.html", "Q1235495": "place-dolforwyn.html",
+                  "Q2713117": "place-dinefwr.html", "Q3401324": "place-dryslwyn.html", "Q3395294": "place-cardigan.html",
+                  "Q5419069": "place-ewloe.html", "Q1377263": "place-powis.html", "Q7659623": "place-sycharth.html",
+                  "Q354820": "place-dinasemrys.html", "Q3403691": "place-carregcennen.html"}
+

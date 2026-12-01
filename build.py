@@ -3119,9 +3119,13 @@ def laws_page():
         return prose_bi(a1, b1) + extra + (prose_bi(a2, b2) if a2 or b2 else "")
 
     def books():
-        return '<div class="lw-books">' + "".join(
-            f'<article class="lw-book rv"><p class="eyebrow">{bi(b["whereEn"], b["whereCy"])}</p><h3 lang="cy">{e(b["cy"])}</h3><p class="lw-sub l-en" lang="en">{e(b["en"])}</p><p>{bi(b["tEn"], b["tCy"])}</p></article>'
-            for b in LW.BOOKS) + "</div>"
+        def card(b):   # a book with a 10+ minute page is a whole-card link (Ifan, 1 Dec 2026: every card clickable)
+            pg = LAW_BOOK_PAGES.get(b["cy"])
+            tag, attr = ("a", f' href="{pg}"') if pg else ("article", "")
+            go = f'<span class="go">{bi("Read the full story", "Darllen yr hanes llawn")} →</span>' if pg else ""
+            return (f'<{tag} class="lw-book rv"{attr}><p class="eyebrow">{bi(b["whereEn"], b["whereCy"])}</p><h3 lang="cy">{e(b["cy"])}</h3>'
+                    f'<p class="lw-sub l-en" lang="en">{e(b["en"])}</p><p>{bi(b["tEn"], b["tCy"])}</p>{go}</{tag}>')
+        return '<div class="lw-books">' + "".join(card(b) for b in LW.BOOKS) + "</div>"
 
     def officers():
         return ('<div class="lw-officers">' + "".join(f'<div class="lw-off rv"><b lang="cy">{e(n)}</b><span>{bi(en, cy)}</span></div>' for n, en, cy in LW.OFFICERS)
@@ -3783,13 +3787,27 @@ def triads_page():
                 main, era="saints", ld=ld, og_type="website", active="literature.html", track="page:triads", extra=js)
 
 
+# The four lawbooks on the Laws page -> their 10+ minute page; the others wait for theirs (notes/cards-to-ten.md).
+LAW_BOOK_PAGES = {"Llyfr Iorwerth": "text-llyfr-iorwerth.html"}
+# Symbols cards -> their 10+ minute page (Ifan, 1 Dec 2026: every card clickable, to a 10-minute page).
+SYMBOL_PAGES = {"dragon": "legend-dragons.html", "anthem": "event-hen-wlad-fy-nhadau.html", "eisteddfod": "story-eisteddfod.html",
+                "dwynwen": "legend-dwynwen.html"}
+
+
 def symbols_page():
     sym_pic = {"dragon": "g:land-dinas-emrys", "harp": "g:trea-welsh-harp", "lovespoon": "g:trea-lovespoon", "dwynwen": "g:land-llanddwyn",
                "choir": "g:holy-tabernacl", "eisteddfod": "g:place-cardigan"}
     if card_pic("person-lady-llanover.html"):
         sym_pic["costume"] = card_pic("person-lady-llanover.html")[0]  # Lady Llanover, who championed the Welsh costume
-    cards = "".join(f'<article class="sym rv pbg" id="{s[0]}" data-era="{D.ERAS[i % len(D.ERAS)]["id"]}"{PN.bg_style(sym_pic.get(s[0], PN.LAND[i % len(PN.LAND)]))}><span class="sym-n">{i + 1:02d}</span><h2>{bi(s[3], s[1])}</h2>'
-                    + (f'<p class="sym-alt">{bi(s[1], s[3])}</p>' if s[1] != s[3] else "") + f'<p>{bi(s[4], s[5])}</p></article>' for i, s in enumerate(F.SYMBOLS))
+    def sym_card(i, s):
+        # Every card links to a 10+ minute page (Ifan, 1 Dec 2026). Cards with no such page yet stay plain
+        # until theirs is written (notes/cards-to-ten.md); add the page to SYMBOL_PAGES when it goes live.
+        href = SYMBOL_PAGES.get(s[0])
+        tag, attr = ("a", f' href="{href}"') if href else ("article", "")
+        go = f'<span class="go">{bi("Read the full story", "Darllen yr hanes llawn")} →</span>' if href else ""
+        return (f'<{tag} class="sym rv pbg" id="{s[0]}"{attr} data-era="{D.ERAS[i % len(D.ERAS)]["id"]}"{PN.bg_style(sym_pic.get(s[0], PN.LAND[i % len(PN.LAND)]))}><span class="sym-n">{i + 1:02d}</span><h2>{bi(s[3], s[1])}</h2>'
+                + (f'<p class="sym-alt">{bi(s[1], s[3])}</p>' if s[1] != s[3] else "") + f'<p>{bi(s[4], s[5])}</p>{go}</{tag}>')
+    cards = "".join(sym_card(i, s) for i, s in enumerate(F.SYMBOLS))
     main = (hero("modern", f'<a href="index.html">{SITE}</a>', "harp", "Symbols and traditions", "Symbolau a thraddodiadau", "The dragon, the leek and the grey mare", "Y ddraig, y genhinen a’r Fari Lwyd",
                  "Where the emblems and customs of Wales come from. Some are a thousand years old; some are younger than they look.", "O ble daw arwyddluniau ac arferion Cymru. Mae rhai’n fil o flynyddoedd oed; mae rhai’n iau nag y maent yn edrych.", art="dragons")
             + section(f'<div class="sym-grid">{cards}</div>', top=True)
@@ -6622,9 +6640,12 @@ def castles_page():
         if r["ph"]:
             u, fu, ce, cc = castle_photo(r["ph"], 800)
             img = (f'<img src="{u}" alt="{e(r["en"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">')
-        return (f'<article class="cm-feat rv">{img}<div class="cm-feat-t"><p class="eyebrow">{bi(cur[3], castle_date_cy(cur[3]))}</p><h3>{bi(r["en"], r["cy"])}</h3>'
+        pg = CS.FEATURED_PAGES.get(q)   # the castle's 10+ minute page (Ifan, 1 Dec 2026: every card clickable)
+        name = f'<a class="cm-feat-a" href="{pg}">{bi(r["en"], r["cy"])}</a>' if pg else bi(r["en"], r["cy"])
+        more = f'<a class="go" href="{pg}">{bi("Read the full story", "Darllen yr hanes llawn")} →</a> ' if pg else ""
+        return (f'<article class="cm-feat rv{" has-pg" if pg else ""}">{img}<div class="cm-feat-t"><p class="eyebrow">{bi(cur[3], castle_date_cy(cur[3]))}</p><h3>{name}</h3>'
                 f'<p class="cm-by">{bi(cur[1], cur[2])}</p><p>{bi(cur[4], cur[5])}</p>'
-                f'<button type="button" class="go cm-show" data-q="{q}">{bi("Show on the map", "Dangos ar y map")} →</button></div></article>')
+                f'<p class="cm-feat-go">{more}<button type="button" class="go cm-show" data-q="{q}">{bi("Show on the map", "Dangos ar y map")} →</button></p></div></article>')
     feat = "".join(fcard(q) for q in CS.FEATURED)
 
     lists = ""
