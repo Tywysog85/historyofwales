@@ -4,7 +4,8 @@ The forum runs on the free Cloudflare Worker that keeps the quiz leaderboard (wo
 from FORUM_URL (or, failing that, the leaderboard's LEADERBOARD_URL); without one the page says the forum cannot be reached.
 Every message waits until Ifan has read it on the moderation page (SKILLS.md, "The forum").
 
-YesCymru News: headlines only, each linking to the story on yes.cymru, nothing of the stories copied. They come from
+YesCymru News (moved off the forum, Ifan 1 Dec 2026): the six newest on the What's New page, the three newest at the
+foot of the Senedd and devolution pages (NEWS_PAGES). Headlines only, each linking to the story on yes.cymru, nothing of the stories copied. They come from
 YesCymru's public news feed (https://www.yes.cymru/latest.rss) when the site is built, and from the last saved copy
 (src/yescymru_news.json) when the feed cannot be reached. Headlines that call the Cymry "Celtic" are left out (EDITORIAL.md).
 """
@@ -70,15 +71,18 @@ CSS = """
 .fm-form .note{color:var(--muted);font-size:.88rem;margin:0}.fm-msg{font-weight:700}
 .fm-empty{color:var(--muted)}
 #fm-view h3{margin:1.1rem 0 .7rem}
-.yn-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.6rem}
-.yn-list a{display:flex;gap:.8rem;align-items:flex-start;color:inherit;text-decoration:none;background:var(--slate);border:1px solid var(--edge);border-left:5px solid #f6d21f;border-radius:14px;padding:.75rem .95rem;height:100%;box-sizing:border-box}
-.yn-list a:hover,.yn-list a:focus-visible{border-color:#f6d21f}
-.yn-list time{flex:0 0 auto;font:500 .78rem var(--f-mono,monospace);color:var(--muted);padding-top:.2rem;min-width:3.6rem}
-.yn-list b{font-weight:600;line-height:1.35}
-.yn-note{color:var(--muted);font-size:.88rem;margin:.8rem 0 0}
 .fm-rules{padding-left:1.2rem}.fm-rules li{margin:0 0 .4rem}
-@media (max-width:600px){.fm-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.fm-cat span.d{display:none}.yn-list{grid-template-columns:1fr}}
+@media (max-width:600px){.fm-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.fm-cat span.d{display:none}}
 """
+
+
+YN_CSS = """.yn-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.6rem}.yn-list a{display:flex;gap:.8rem;align-items:flex-start;color:inherit;text-decoration:none;background:var(--slate);border:1px solid var(--edge);border-left:5px solid #f6d21f;border-radius:14px;padding:.75rem .95rem;height:100%;box-sizing:border-box}.yn-list a:hover,.yn-list a:focus-visible{border-color:#f6d21f}.yn-list time{flex:0 0 auto;font:500 .78rem var(--f-mono,monospace);color:var(--muted);padding-top:.2rem;min-width:3.6rem}.yn-list b{font-weight:600;line-height:1.35}.yn-note{color:var(--muted);font-size:.88rem;margin:.8rem 0 0}@media (max-width:600px){.yn-list{grid-template-columns:1fr}}.yn-box{margin:2rem 0 0}"""
+
+# pages on the Senedd, devolution and the road to self-government: a box of the latest three YesCymru headlines at the foot
+NEWS_PAGES = {"event-cymru-fydd.html", "event-the-welsh-office.html", "event-devolution-rejected.html", "event-yes-to-devolution.html",
+              "event-the-first-assembly-election.html", "event-a-bigger-senedd.html", "event-senedd-cymru.html", "event-the-senedd-building-opens.html",
+              "event-plaid-cymru-founded.html", "event-plaid-cymru-leads-wales.html", "place-senedd.html", "era-today.html",
+              "person-gwynfor-evans.html", "person-ron-davies.html"}
 
 
 def setup(build_globals):
@@ -131,14 +135,14 @@ def _date(iso):
     return d.strftime("%-d %b") if os.name != "nt" else f"{d.day} {d.strftime('%b')}", f"{d.day} {cy[d.month - 1]}"
 
 
-def news_block():
+def news_block(n=6):
     """The YesCymru News list: headline links out to yes.cymru, nothing copied."""
     bi, e = g["bi"], g["e"]
     if not NEWS_ON:
         return ""
     lists = ""
     for lang in ("en", "cy"):
-        items = headlines(lang) or (headlines("en") if lang == "cy" else [])   # Welsh feed down and no copy: the English headlines
+        items = headlines(lang, n) or (headlines("en", n) if lang == "cy" else [])   # Welsh feed down and no copy: the English headlines
         if not items:
             return ""
         li = ""
@@ -152,7 +156,23 @@ def news_block():
               "Penawdau diweddaraf tudalen newyddion YesCymru ei hun. Mae pob un yn agor y stori lawn ar yes.cymru.")
     more = (f'<a class="btn l-en" lang="en" href="https://www.yes.cymru/latest" target="_blank" rel="noopener">All YesCymru news →</a>'
             f'<a class="btn l-cy" lang="cy" href="https://cy.yes.cymru/latest" target="_blank" rel="noopener">Holl newyddion YesCymru →</a>')
-    return f'{lists}<p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+    return f'<style>{YN_CSS}</style>{lists}<p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+
+
+def news_box(name, doc):
+    """The latest three YesCymru headlines at the foot of the Senedd and devolution pages (NEWS_PAGES), just before
+    "Read next"; the What's New page has the six newest (build.py whatsnew_page)."""
+    base = name[3:] if name.startswith("cy/") else name
+    if base not in NEWS_PAGES or not isinstance(doc, str) or "<!--read-next-->" not in doc:
+        return doc
+    if "_box" not in _CACHE:
+        nb = news_block(3)
+        bi = g["bi"]
+        _CACHE["_box"] = (f'<section class="tight yn-box"><div class="wrap"><h2 class="sub-h">{bi("From YesCymru", "Gan YesCymru")}</h2>{nb}</div></section>' if nb else "")
+    return doc.replace("<!--read-next-->", _CACHE["_box"] + "<!--read-next-->", 1) if _CACHE["_box"] else doc
+
+
+_CACHE = {}
 
 
 def page():
@@ -175,14 +195,12 @@ def page():
              '<ul class="fm-rules l-cy" lang="cy">' + "".join(f"<li>{e(y)}</li>" for _, y in RULES) + "</ul>"
              f'<p class="fm-empty">{bi("The forum keeps only the name you choose, your message and when you sent it. No email addresses, no accounts and no tracking.", "Dim ond yr enw a ddewiswch, eich neges a phryd y’i hanfonwyd a gedwir gan y fforwm. Dim cyfeiriadau e-bost, dim cyfrifon a dim tracio.")} '
              f'<a href="about.html#privacy">{bi("Your privacy", "Eich preifatrwydd")}</a></p>')
-    news = news_block()
     main = (g["hero"]("today", f'<a href="index.html">{g["SITE"]}</a> / <a href="about.html">{bi("About", "Amdanom")}</a>', "book",
                       "Join In", "Ymunwch", "The History of Wales Forum", "Fforwm Hanes Cymru",
                       "Ask a question, share your family’s story, and talk about the history of Wales with people who love it as much as you do.",
                       "Gofynnwch gwestiwn, rhannwch hanes eich teulu, a sgwrsio am hanes Cymru gyda phobl sy’n ei garu gymaint â chi.")
             + f"<style>{CSS}</style>"
             + section(about + app, "Talk About Welsh History", "Sgwrsio am Hanes Cymru", top=True)
-            + (section(news, "YesCymru News", "Newyddion YesCymru") if news else "")
             + section(rules, "Forum Rules", "Rheolau’r Fforwm"))
     extra = f'<script src="forum.js?v={g["_static_fp"]("forum.js")}" defer></script>\n'
     return g["page"]("forum.html", "The History of Wales Forum · History of Wales",
