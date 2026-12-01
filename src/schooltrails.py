@@ -12,12 +12,14 @@ and keep the number of trails in each age group a multiple of 3 so the card grid
 import school_trails_a as _A
 import school_trails_b as _B
 import school_trails_c as _C
+import school_trails_d as _D   # the featured KS2 page: Famous People Who Helped Shape Wales (1 Dec 2026)
 
-TRAILS = _A.TRAILS + _B.TRAILS + _C.TRAILS
+TRAILS = _A.TRAILS + _B.TRAILS + _C.TRAILS + _D.TRAILS
+FEATURED = [t for t in TRAILS if t.get("featured")]   # shown above the age groups on the hub, not counted in their grids
 AGES = [("7-11", "Ages 7 to 11", "Oed 7 i 11", "Primary school, progression steps 2 and 3", "Ysgol gynradd, camau cynnydd 2 a 3"),
         ("11-14", "Ages 11 to 14", "Oed 11 i 14", "Secondary school, progression step 4", "Ysgol uwchradd, cam cynnydd 4")]
 AGE = {a[0]: a for a in AGES}
-ORDER = [t for a in AGES for t in TRAILS if t["age"] == a[0]]   # hub order, and the order of the "next trail" button
+ORDER = FEATURED + [t for a in AGES for t in TRAILS if t["age"] == a[0] and not t.get("featured")]   # hub order, and the order of the "next trail" button
 ART = {"7-11": "castle", "11-14": "book"}
 g = {}
 
@@ -50,11 +52,11 @@ def _mins(t):
     return max(5, round(words_en(t) / 220))
 
 
-def stop_html(k, s):
+def stop_html(k, s, n=6):
     bi, e, card_pic, pic_img = g["bi"], g["e"], g["card_pic"], g["pic_img"]
     pic = card_pic(s["href"])
     img = f'<a class="st-pic" href="{e(s["href"])}" tabindex="-1" aria-hidden="true">{pic_img(pic, small=False, w=480, h=300, sizes="(max-width: 700px) 92vw, 280px")}</a>' if pic else ""
-    return (f'<li class="st-stop" id="stop-{k + 1}">{img}<div class="st-body"><p class="eyebrow">{bi(f"Stop {k + 1} of 6", f"Arhosfan {k + 1} o 6")}</p>'
+    return (f'<li class="st-stop" id="stop-{k + 1}">{img}<div class="st-body"><p class="eyebrow">{bi(f"Stop {k + 1} of {n}", f"Arhosfan {k + 1} o {n}")}</p>'
             f'<h3>{bi(s["en"], s["cy"])}</h3>{g["paras"](s["textEn"], s["textCy"], "st-text")}'
             f'<p class="st-look"><b>{bi("Look for", "Chwiliwch am")}:</b> {bi(s["lookEn"], s["lookCy"])}</p>'
             f'<p class="no-print"><a class="btn" href="{e(s["href"])}">{bi("Open the full page", "Agor y dudalen lawn")} →</a></p></div></li>')
@@ -86,12 +88,12 @@ def trail_page(i, t):
     talk = '<ul class="st-talk">' + "".join(f"<li>{bi(x, y)}</li>" for x, y in zip(t["talkEn"], t["talkCy"])) + "</ul>"
     main = (hero("saints" if t["age"] == "7-11" else "kings",
                  f'<a href="index.html">{SITE}</a> / <a href="school-trails.html">{bi("School Trails", "Llwybrau Ysgol")}</a>', "book",
-                 f'School trail · {a[1]} · 6 stops and a quiz', f'Llwybr ysgol · {a[2]} · 6 arhosfan a chwis', t["en"], t["cy"], t["sumEn"], t["sumCy"], art=ART[t["age"]])
+                 f'School trail · {a[1]} · {len(t["stops"])} stops and a quiz', f'Llwybr ysgol · {a[2]} · {len(t["stops"])} arhosfan a chwis', t["en"], t["cy"], t["sumEn"], t["sumCy"], art=ART[t["age"]])
             + section(g["paras"](t["introEn"], t["introCy"], "story prose") + f'<div class="st-box"><h2>{bi("How to Follow the Trail", "Sut i Ddilyn y Llwybr")}</h2>{how}</div>', top=True)
-            + section('<ol class="st-stops">' + "".join(stop_html(k, s) for k, s in enumerate(t["stops"])) + "</ol>", "The Six Stops", "Y Chwe Arhosfan")
+            + section('<ol class="st-stops">' + "".join(stop_html(k, s, len(t["stops"])) for k, s in enumerate(t["stops"])) + "</ol>", *(("The Six Stops", "Y Chwe Arhosfan") if len(t["stops"]) == 6 else (f"The {len(t['stops'])} Stops", f"Y {len(t['stops'])} Arhosfan")))
             + section(talk, "Talk About It", "Trafodwch")
             + f'<section class="tight lw-quiz-sec" id="quiz"><div class="wrap narrow"><h2 class="sub-h">{bi("The Trail Quiz", "Cwis y Llwybr")}</h2>'
-              f'<p class="lw-lede">{bi(f"Eight questions on what you read on this trail. Tap an answer to see if you are right.", "Wyth cwestiwn ar yr hyn a ddarllenoch ar y llwybr hwn. Tapiwch ateb i weld a ydych chi’n iawn.")}</p>{quiz_html(t)}</div></section>'
+              f'<p class="lw-lede">{bi(f"{len(t['quiz'])} questions on what you read on this trail. Tap an answer to see if you are right.", f"{len(t['quiz'])} cwestiwn ar yr hyn a ddarllenoch ar y llwybr hwn. Tapiwch ateb i weld a ydych chi’n iawn.")}</p>{quiz_html(t)}</div></section>'
             + section(f'<div class="pager"><a class="btn" href="school-trails.html">← {bi("All school trails", "Pob llwybr ysgol")}</a>'
                       f'<a class="btn solid" href="school-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": f'{t["en"]}: a school trail', "learningResourceType": ["Trail", "Quiz"],
@@ -106,16 +108,16 @@ def card(t):
     pic = g["ban_pic"](g["card_pic"](f"school-{t['id']}.html") or g["card_pic"](t["stops"][0]["href"]))
     a = AGE[t["age"]]
     return (f'<a class="chap" href="school-{t["id"]}.html" data-era="{"saints" if t["age"] == "7-11" else "kings"}">{pic}'
-            f'<span class="span">{bi(a[1], a[2])} · {bi("6 stops and a quiz", "6 arhosfan a chwis")} · {_mins(t)} {bi("min", "mun")}</span>'
+            f'<span class="span">{bi(a[1], a[2])} · {bi(f"{len(t['stops'])} stops and a quiz", f"{len(t['stops'])} arhosfan a chwis")} · {_mins(t)} {bi("min", "mun")}</span>'
             f'<h3>{bi(t["en"], t["cy"])}</h3><p>{bi(t["sumEn"], t["sumCy"])}</p></a>')
 
 
 def hub_page():
     bi, section, hero, page, SITE = g["bi"], g["section"], g["hero"], g["page"], g["SITE"]
-    groups = "".join(section(f'<p class="muted">{bi(a[3], a[4])}</p><div class="chapters">{"".join(card(t) for t in ORDER if t["age"] == a[0])}</div>', a[1], a[2])
+    groups = "".join(section(f'<p class="muted">{bi(a[3], a[4])}</p><div class="chapters">{"".join(card(t) for t in ORDER if t["age"] == a[0] and not t.get("featured"))}</div>', a[1], a[2])
                      for a in AGES)
     how = (f'<div class="st-box"><h2>{bi("How the Trails Work", "Sut Mae’r Llwybrau’n Gweithio")}</h2>'
-           f'<p>{bi("Each trail is a walk through six pages of this site, in order of time. Pupils read a short piece at each stop, open the full page to do a small task, talk about what they found, and finish with an eight-question quiz that marks itself. Every trail is in English and Cymraeg, works on a phone, a tablet or a computer, and prints as a worksheet.", "Mae pob llwybr yn daith drwy chwe thudalen o’r wefan hon, yn nhrefn amser. Mae disgyblion yn darllen darn byr ym mhob arhosfan, yn agor y dudalen lawn i wneud tasg fach, yn trafod yr hyn a gawsant, ac yn gorffen gyda chwis wyth cwestiwn sy’n marcio’i hun. Mae pob llwybr yn Gymraeg ac yn Saesneg, yn gweithio ar ffôn, llechen neu gyfrifiadur, ac yn argraffu fel taflen waith.")}</p>'
+           f'<p>{bi("Each trail is a walk through pages of this site, in order of time. Pupils read a short piece at each stop, open the full page to do a small task, talk about what they found, and finish with an eight-question quiz that marks itself. Every trail is in English and Cymraeg, works on a phone, a tablet or a computer, and prints as a worksheet.", "Mae pob llwybr yn daith drwy dudalennau’r wefan hon, yn nhrefn amser. Mae disgyblion yn darllen darn byr ym mhob arhosfan, yn agor y dudalen lawn i wneud tasg fach, yn trafod yr hyn a gawsant, ac yn gorffen gyda chwis wyth cwestiwn sy’n marcio’i hun. Mae pob llwybr yn Gymraeg ac yn Saesneg, yn gweithio ar ffôn, llechen neu gyfrifiadur, ac yn argraffu fel taflen waith.")}</p>'
            f'<p><a class="btn" href="teachers.html">{bi("Teacher packs for each age", "Pecynnau athrawon ar gyfer pob oes")} →</a> '
            f'<a class="btn" href="trails.html">{bi("Themed trails for everyone", "Llwybrau thema i bawb")} →</a> '
            f'<a class="btn" href="weekly-quiz.html">{bi("The weekly quiz", "Cwis yr wythnos")} →</a></p></div>')
@@ -123,12 +125,13 @@ def hub_page():
                  f"{len(TRAILS)} trails · free for every school", f"{len(TRAILS)} llwybr · am ddim i bob ysgol", "School Trails and Quizzes", "Llwybrau a Chwisiau Ysgol",
                  "Ready-made walks through the history of Wales for pupils, by age and by topic, each ending in a short quiz.",
                  "Teithiau parod drwy hanes Cymru i ddisgyblion, fesul oed a phwnc, a phob un yn gorffen gyda chwis byr.", art="castle")
+            + (section(f'<div class="chapters st-feat">{"".join(card(t) for t in FEATURED)}</div>', "Start Here", "Dechrau Yma") if FEATURED else "")
             + groups + section(how))
     return page("school-trails.html", "School Trails and Quizzes: Welsh History for Pupils · History of Wales",
-                f"{len(TRAILS)} free Welsh history trails for pupils aged 7 to 14, in English and Welsh, each a walk through six pages ending in a quiz that marks itself.",
+                f"{len(TRAILS)} free Welsh history trails for pupils aged 7 to 14, in English and Welsh, each a walk through pages of the site ending in a quiz that marks itself.",
                 main, era="saints", og_type="website", active="school-trails.html",
                 cy=("Llwybrau a Chwisiau Ysgol: hanes Cymru i ddisgyblion · Hanes Cymru",
-                    f"{len(TRAILS)} llwybr hanes Cymru am ddim i ddisgyblion 7 i 14 oed, yn Gymraeg ac yn Saesneg, pob un yn daith drwy chwe thudalen yn gorffen gyda chwis."))
+                    f"{len(TRAILS)} llwybr hanes Cymru am ddim i ddisgyblion 7 i 14 oed, yn Gymraeg ac yn Saesneg, pob un yn daith drwy dudalennau’r wefan yn gorffen gyda chwis."))
 
 
 def teachers_box():
@@ -171,6 +174,7 @@ CSS = """
 .st-text p { margin: 0 0 .8rem }
 .st-look { background: rgba(212, 175, 55, .12); border-radius: 10px; padding: .6rem .8rem; margin: .4rem 0 .9rem }
 .st-talk li { margin: .4rem 0 }
+.chapters.st-feat { grid-template-columns: 1fr !important; max-width: 420px; background: transparent !important }
 @media (max-width: 760px) { .st-stop { grid-template-columns: 1fr; padding: .9rem } }
 @media print { .st-quiz .lw-q[hidden] { display: block !important } .st-quiz .lw-why, .st-quiz .lw-end, .st-quiz .lw-next { display: none !important }
   .st-stop { break-inside: avoid; grid-template-columns: 1fr } .st-pic { display: none } }
