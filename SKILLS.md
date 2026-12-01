@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Old books for Tudor gentry pages (1 Dec 2026)
+Pennant's *Tours in Wales* (ed. 1883, archive.org `toursinwales02penn`/`03penn`) and Grosart's *Love's Martyr* (1878) are full text on archive.org (`<id>_djvu.txt`) and reachable from the cloud; good for the Vale of Clwyd gentry (Catrin o Ferain, Lleweni, Bachegraig). A second top-up for a page goes in its own `src/five_ten_<name>.py`; give its headings names the page doesn't already use.
 ### Updating one of Ifan's 3D models (1 Dec 2026)
 Stage only `<id>.html` and `<id>-preview.jpg` from his outputs folder (it also holds many review `.jpg`s), run `tools/add_recon.py`, set `mb=` in `src/recon3d.py`, then test stops alone with `recon_stops_test.js` (big models take ~50 min, so give it a long timeout). Glyndyfrdwy now carries its own Cymraeg words; `tools/recon_cy/glyndyfrdwy.json` still applies on top. Full steps: archive, "Swapping in all of Ifan's edited 3D at once".
 
