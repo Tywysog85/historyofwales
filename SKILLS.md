@@ -106,6 +106,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### YesCymru News switched on (1 Dec 2026)
+YesCymru agreed to their headlines (1 Dec); moved off the forum the same day to the What's New page ("From YesCymru", six) and a three-headline box before "Read next" on the Senedd and devolution pages (`NEWS_PAGES`, `news_box` in `src/forum.py`). `src/forum.py` reads both feeds at build time, `https://www.yes.cymru/latest.rss` for English pages and `https://cy.yes.cymru/latest.rss` for Welsh ones (saved copy `src/yescymru_news.json`, keys `items` and `items_cy`); headlines whose title or address says Celt/Geltaidd are dropped. `YESCYMRU_NEWS=0` hides the block.
+### School trails and quizzes (1 Dec 2026)
+The 12 school trails live in `src/school_trails_a.py`, `_b.py`, `_c.py` (one dict each: intro, six stops linking to real pages with a "Look for" task, talk questions, an 8-question quiz, a `refs` key from `src/refs2.py`); `src/schooltrails.py` builds the hub `school-trails.html` (/en/school-trails/, /cy/llwybrau-ysgol/) and `school-<id>.html`, takes each page picture from its first stop, and reuses the Laws quiz look (`lw-*` classes) with its own small script. A new prefix needs a line in `SECTIONS` in `src/routes.py` and, for the five-minute check, in `src/short_reads.py`. To check a stop's link before a 9-minute build, list the built pages back to their old names (`routes.SECTIONS` reversed over `_site/en`).
 ### New museum and person pages wired from ROWS (1 Dec 2026)
 Writers put each page's short data (`ROWS`: name, map point, one-liner, picture, links, people) at the end of their own text file; `src/museums.py` reads `ROWS` from `place_long_industrial_g.py` / `place_long_modern_e.py` and `src/pictures.py` takes its `FIGS`. A place that already exists (the National Library is `library`, in `src/more.py`) gets the new text under its old id, and the old shorter `LONG` is removed (the build stops on "written up twice"). New Commons pictures need local copies before the build will use them: call `tools/fetch_photos.py`'s `main()` with `wanted` set to just the new file names (Commons `Special:FilePath` works from the cloud), and keep `src/photo_files.json`'s Windows line endings. `person_long.py` now also reads `_p` files.
 ### Swapping in all of Ifan's edited 3D at once (30 Nov 2026)
@@ -148,6 +152,9 @@ For question searches (Bing: "what is portmeirion who built it", "did constantin
 
 ### Measure from the live site, build once (1 Dec 2026)
 To sort a list of pages before topping up, fetch each live page (`urllib` with a browser User-Agent) and run `short_reads.words` on it: no build needed. Helpers then count only their own added words and skip building; the thread builds once after merging, so no two builds run together (three ran out of memory).
+
+### Does a searched topic have a page? (1 Dec 2026)
+For a list of site or Bing searches, `ls _site/en/people | grep -i -E "name1|name2"` (and other sections) finds existing pages fast; measure each with `short_reads.words`, then grow only the ones under 2,200 words that are 3+ minutes. Search titles over about 65 characters get cut with "…" or fall back to the plain name, so count them first.
 
 ## Older entries
 
