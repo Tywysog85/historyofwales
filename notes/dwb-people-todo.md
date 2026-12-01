@@ -26,12 +26,12 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [~] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth) (skipped 30 Nov: no Dictionary article of their own)
 - [~] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
 - [~] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
-- [ ] Dafydd Gam (d. 1415): soldier, fell at Agincourt
+- [x] Dafydd Gam (d. 1415): soldier, fell at Agincourt (already a page: https://historyofwales.cymru/en/people/dafydd-gam)
 - [x] Dafydd Nanmor (fl. 1450–1490): poet (https://historyofwales.cymru/en/people/dafydd-nanmor, 30 Nov)
 - [x] Dafydd Llwyd of Mathafarn (c. 1395–1486): poet and prophet of Harri Tudur (https://historyofwales.cymru/en/people/dafydd-llwyd-mathafarn, 30 Nov)
 - [x] Gruffudd ap Nicolas (fl. 1425–1456): leader in Deheubarth (https://historyofwales.cymru/en/people/gruffudd-ap-nicolas, 30 Nov)
 - [x] Dafydd ab Ieuan ab Einion (fl. 1440–1468): held Harlech Castle (https://historyofwales.cymru/en/people/dafydd-ab-ifan-ab-einion, 30 Nov)
-- [ ] Sir John Wynn of Gwydir (1553–1627): historian of the Gwydir family
+- [x] Sir John Wynn of Gwydir (1553–1627): historian of the Gwydir family (already a page: https://historyofwales.cymru/en/people/john-wynn-gwydir)
 - [ ] Sir Richard Clough (c. 1530–1570): merchant, Royal Exchange
 - [ ] William Herbert, first Earl of Pembroke (of the second creation) (c. 1501–1570): statesman
 - [ ] George Owen of Henllys (1552–1613): historian of Pembrokeshire
