@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Eight Tudor and Stuart Lives and Four Places of the First Farmers", "Wyth Bywyd o Oes y Tuduriaid a'r Stiwartiaid a Phedwar Lle'r Ffermwyr Cyntaf",
+     "New pages in English and Cymraeg: Sir Richard Clough of Denbigh, William Herbert, Earl of Pembroke, the soldier Sir Roger Williams, the preacher Vavasor Powell, George Owen of Henllys, David Powel of the Historie of Cambria, Robert Vaughan of Hengwrt and Charles Edwards of Y Ffydd Ddi-ffuant; and the tombs of Trefignath and Lligwy on Anglesey, Gors Fawr stone circle and Carn Menyn, whose bluestones went to Stonehenge.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: Syr Rhisiart Clwch o Ddinbych, William Herbert, Iarll Penfro, y milwr Syr Roger Williams, y pregethwr Vavasor Powell, George Owen o Henllys, David Powel a'r Historie of Cambria, Robert Vaughan o Hengwrt a Charles Edwards, awdur Y Ffydd Ddi-ffuant; a beddrodau Trefignath a Llugwy ym Môn, cylch cerrig Gors Fawr a Charn Menyn, a roddodd ei cherrig gleision i Gôr y Cewri.",
+     "place-carn-menyn-bluestones.html"),
     ("2026-12-01", "Four Welsh Musicians: the Manics, Stereophonics, Shakin’ Stevens and Bronwen Lewis", "Pedwar Cerddor o Gymru: y Manics, Stereophonics, Shakin’ Stevens a Bronwen Lewis",
      "Four new ten-minute lives in English and Cymraeg: the Manic Street Preachers of Blackwood, who sang of Tryweryn and Paul Robeson and filled the Millennium Stadium on the last night of 1999; Stereophonics of Cwmaman and their nine number one albums; Shakin’ Stevens, the Ely boy who sold more singles than anyone in the 1980s; and Bronwen Lewis of the Dulais valley, the voice of Bread and Roses in Pride.",
      "Pedwar bywyd deg munud newydd yn Saesneg a Chymraeg: y Manic Street Preachers o’r Coed-duon, a ganodd am Dryweryn a Paul Robeson ac a lanwodd Stadiwm y Mileniwm ar noson olaf 1999; Stereophonics o Gwmaman a’u naw albwm rhif un; Shakin’ Stevens, y bachgen o Drelái a werthodd fwy o senglau na neb yn yr 1980au; a Bronwen Lewis o Gwm Dulais, llais Bread and Roses yn Pride.",
