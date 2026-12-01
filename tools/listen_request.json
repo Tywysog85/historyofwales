@@ -6,7 +6,6 @@
  "only": [],
  "redo": false,
  "max_pounds": 0,
- "max_chars": 85000,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -600,5 +599,6 @@
   "place-botanic"
  ],
  "paid": false,
- "month_pounds": 20
+ "month_pounds": 20,
+ "max_chars": 85000
 }
