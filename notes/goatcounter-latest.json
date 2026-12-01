@@ -1,12 +1,8 @@
 {
- "from": "2026-10-31T00:00:00Z",
- "to": "2026-11-30T19:00:00Z",
- "total_visitors": 358,
+ "from": "2026-11-01T00:00:00Z",
+ "to": "2026-12-01T19:00:00Z",
+ "total_visitors": 417,
  "days": [
-  {
-   "day": "2026-10-31",
-   "visitors": 0
-  },
   {
    "day": "2026-11-01",
    "visitors": 0
@@ -125,14 +121,18 @@
   },
   {
    "day": "2026-11-30",
-   "visitors": 15
+   "visitors": 24
+  },
+  {
+   "day": "2026-12-01",
+   "visitors": 50
   }
  ],
  "pages": [
   {
    "path": "/",
    "title": "History of Wales",
-   "visitors": 105,
+   "visitors": 116,
    "by_day": {
     "2026-11-10": 13,
     "2026-11-11": 6,
@@ -152,7 +152,16 @@
     "2026-11-27": 3,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-11-30": 10
+    "2026-11-30": 16,
+    "2026-12-01": 5
+   }
+  },
+  {
+   "path": "/en/long-reads/epynt",
+   "title": "Cofiwch Epynt: How 219 People Lost Their Mountain in 1940",
+   "visitors": 31,
+   "by_day": {
+    "2026-12-01": 31
    }
   },
   {
@@ -171,6 +180,16 @@
    }
   },
   {
+   "path": "/en/timeline",
+   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
+   "visitors": 6,
+   "by_day": {
+    "2026-11-19": 3,
+    "2026-11-20": 1,
+    "2026-11-30": 2
+   }
+  },
+  {
    "path": "/en/battles/woodbury-hill",
    "title": "Woodbury Hill (August 1405): battle · History of Wales",
    "visitors": 4,
@@ -182,15 +201,6 @@
   {
    "path": "/en/map",
    "title": "Map of Welsh history: historic places and kingdoms",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-19": 3,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/timeline",
-   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
    "visitors": 4,
    "by_day": {
     "2026-11-19": 3,
@@ -216,6 +226,16 @@
    }
   },
   {
+   "path": "/en/play",
+   "title": "Welsh history games and quizzes · History of Wales",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-30": 1,
+    "2026-12-01": 1
+   }
+  },
+  {
    "path": "/en/courts/dinefwr",
    "title": "Dinefwr Castle in 3D: the seat of the kings of Deheubarth",
    "visitors": 3,
@@ -230,6 +250,23 @@
    "by_day": {
     "2026-11-17": 2,
     "2026-11-19": 1
+   }
+  },
+  {
+   "path": "/en/places/epynt",
+   "title": "Mynydd Epynt: The Welsh Community Cleared in 1940",
+   "visitors": 2,
+   "by_day": {
+    "2026-12-01": 2
+   }
+  },
+  {
+   "path": "/en/places",
+   "title": "Map of Welsh History: Historic Places and Kingdoms",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-29": 1,
+    "2026-12-01": 1
    }
   },
   {
@@ -400,15 +437,6 @@
    }
   },
   {
-   "path": "/en/play",
-   "title": "Welsh history games and quizzes · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-30": 1
-   }
-  },
-  {
    "path": "/en/quiz",
    "title": "Welsh history quiz · History of Wales",
    "visitors": 2,
@@ -457,6 +485,86 @@
    "visitors": 2,
    "by_day": {
     "2026-11-14": 2
+   }
+  },
+  {
+   "path": "/en/journey",
+   "title": "Your Journey · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/ages/kings",
+   "title": "The Age of Kings in Wales, 800–1100: Rhodri, Hywel, Gruffudd",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/kings/chart",
+   "title": "Who Ruled Wales When? The Kingdoms Side by Side",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/catrin-o-ferain",
+   "title": "Catrin o Ferain: mam Cymru · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/battles/bryn-onnen",
+   "title": "Bryn Onnen (869): Battle · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/people/siwan",
+   "title": "Joan, Lady of Wales: Princess and Peacemaker",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/tysul",
+   "title": "Sant Tysul: Sant Llandysul · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/jonathan-roose",
+   "title": "Jonathan Roose: capten mwynfeydd Mynydd Parys · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/lleoedd/pennard-castle",
+   "title": "Castell Pennard · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/welsh-revival",
+   "title": "Yma o Hyd: How the Welsh Language Came Back",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-30": 1
    }
   },
   {
@@ -532,8 +640,779 @@
    }
   },
   {
+   "path": "/en/places/stilltud-church",
+   "title": "St Illtud’s Church, Llantwit Major · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/battles/maes-osfeilion",
+   "title": "Maes Osfeilion (c. 903): Battle · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/cy/oesoedd/saints",
+   "title": "Oes y Seintiau · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/gwalchmai",
+   "title": "Gwalchmai fab Gwyar: nai Arthur, hebog Mai · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/people/gwalchmai",
+   "title": "Gwalchmai fab Gwyar: Arthur’s Nephew, the Hawk of May",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/events/the-laws-in-wales-acts",
+   "title": "The Laws in Wales Acts 1536–1543 (Acts of Union) Explained",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/battles/mynydd-hyddgen",
+   "title": "Mynydd Hyddgen (1401): Battle · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/llanfair-caereinion",
+   "title": "Llanfair Caereinion History: The Welshpool Light Railway",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/cy/erthyglau/ab-ithel-a-r-hen-gofnodion",
+   "title": "John Williams ab Ithel a’r Hen Gofnodion · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/people/tommy-farr",
+   "title": "Tommy Farr: The Tonypandy Terror Who Fought Joe Louis",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/newport-pembrokeshire",
+   "title": "Newport (Trefdraeth): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/hirwaun",
+   "title": "Hirwaun: History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/places/aberfan",
+   "title": "Aberfan Disaster, 21 October 1966: The Village Remembers",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/rhymney",
+   "title": "Rhymney (Rhymni): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/people/idris-davies",
+   "title": "Idris Davies: Poet of the Valleys and the Bells of Rhymney",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/treorchy",
+   "title": "Treorchy (Treorci): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/porthcawl",
+   "title": "Porthcawl: History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/places/stfagans",
+   "title": "St Fagans National Museum of History: Its Story",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/llanelli",
+   "title": "Llanelli: History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/ammanford",
+   "title": "Ammanford (Rhydaman): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/ebbw-vale",
+   "title": "Ebbw Vale (Glynebwy): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/people/aneurin-bevan",
+   "title": "Aneurin Bevan: The Tredegar Miner Who Founded the NHS",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/tredegar",
+   "title": "Tredegar: History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/wrexham",
+   "title": "Wrexham (Wrecsam): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/gresford",
+   "title": "Gresford (Gresffordd): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/places/senghennydd",
+   "title": "Senghenydd · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/six-bells",
+   "title": "Six Bells: History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/ferndale",
+   "title": "Ferndale (Glynrhedynog): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/swansea",
+   "title": "Swansea (Abertawe): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/newport",
+   "title": "Newport (Casnewydd): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/people/david-davies-llandinam",
+   "title": "David Davies: Top Sawyer · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/towns/cardiff",
+   "title": "Cardiff (Caerdydd): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/places/blaenavon",
+   "title": "Blaenavon · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/events/the-coal-exchange-opens",
+   "title": "The Coal Exchange Opens (1886) · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/wales-in-10",
+   "title": "Wales in 10 Minutes · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/topics/science",
+   "title": "Welsh Inventors and Scientists: Pi, Radar and the Internet",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/topics/abroad",
+   "title": "The Welsh Abroad: A Guide · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/epynt",
+   "title": "Cofiwch Epynt: How 219 People Lost Their Mountain in 1940",
+   "visitors": 31,
+   "by_day": {
+    "2026-12-01": 31
+   }
+  },
+  {
+   "path": "/cy",
+   "title": "Hanes Cymru: hanes Cymru o’r dechrau hyd heddiw",
+   "visitors": 15,
+   "by_day": {
+    "2026-11-14": 2,
+    "2026-11-19": 1,
+    "2026-11-20": 5,
+    "2026-11-21": 1,
+    "2026-11-27": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 3,
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/en/timeline",
+   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
+   "visitors": 6,
+   "by_day": {
+    "2026-11-19": 3,
+    "2026-11-20": 1,
+    "2026-11-30": 2
+   }
+  },
+  {
+   "path": "/en/battles/woodbury-hill",
+   "title": "Woodbury Hill (August 1405): battle · History of Wales",
+   "visitors": 4,
+   "by_day": {
+    "2026-11-21": 3,
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/map",
+   "title": "Map of Welsh history: historic places and kingdoms",
+   "visitors": 4,
+   "by_day": {
+    "2026-11-19": 3,
+    "2026-11-20": 1
+   }
+  },
+  {
+   "path": "/en/people/iolo-morganwg",
+   "title": "Iolo Morganwg · History of Wales",
+   "visitors": 4,
+   "by_day": {
+    "2026-11-16": 4
+   }
+  },
+  {
+   "path": "/en/browse",
+   "title": "Browse everything, A to Z · History of Wales",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/play",
+   "title": "Welsh history games and quizzes · History of Wales",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-30": 1,
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/courts/dinefwr",
+   "title": "Dinefwr Castle in 3D: the seat of the kings of Deheubarth",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-18": 3
+   }
+  },
+  {
+   "path": "/en/events/wales-beat-the-all-blacks-again",
+   "title": "Wales beat the All Blacks again (1953) · History of Wales",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-17": 2,
+    "2026-11-19": 1
+   }
+  },
+  {
+   "path": "/en/places/epynt",
+   "title": "Mynydd Epynt: The Welsh Community Cleared in 1940",
+   "visitors": 2,
+   "by_day": {
+    "2026-12-01": 2
+   }
+  },
+  {
    "path": "/en/places",
    "title": "Map of Welsh History: Historic Places and Kingdoms",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-29": 1,
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/explore-places",
+   "title": "Places and Maps · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/en/topics/sport",
+   "title": "Welsh Sport History: 1905, Grand Slams and World Champions",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/whatsnew",
+   "title": "What’s New · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/library/meddygon-myddfai-lady-of-llyn-y-fan",
+   "title": "The Lady of Llyn y Fan · The Physicians of Myddfai",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/events/aberfan",
+   "title": "Aberfan (1966) · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/library",
+   "title": "The Library: The Old Welsh Books in Full · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/topics/industry",
+   "title": "Industry and Work: A Guide · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/topics",
+   "title": "Topic Guides to Welsh History · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/texts/gwalchmai-tal-moelfre",
+   "title": "Owain and the Battle of Tal Moelfre · The Old Welsh Texts",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 2
+   }
+  },
+  {
+   "path": "/en/battles/gaza-and-jerusalem",
+   "title": "Gaza and Jerusalem (1917): Battle · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-28": 2
+   }
+  },
+  {
+   "path": "/en/topics/war",
+   "title": "War and Defence: A Guide · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-27": 1,
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/welsh-longhouse",
+   "title": "The Welsh longhouse: people and cattle under one roof",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-21": 2
+   }
+  },
+  {
+   "path": "/en/library/meddygon-myddfai",
+   "title": "The Physicians of Myddfai in full, Welsh and English",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-20": 1,
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/coal",
+   "title": "Coal: the fuel of an empire, and its price · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/people",
+   "title": "Famous Welsh people from every age · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-20": 1
+   }
+  },
+  {
+   "path": "/en/visit",
+   "title": "Plan a day out: castles and historic places of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/teachers",
+   "title": "Welsh history for teachers and schools · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-20": 1
+   }
+  },
+  {
+   "path": "/en/onthisday",
+   "title": "On this day in Welsh history · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-26": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/coins",
+   "title": "Coins found in Wales: the gold of the Britons, Hywel’s penny",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 2
+   }
+  },
+  {
+   "path": "/en/quiz",
+   "title": "Welsh history quiz · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-20": 1
+   }
+  },
+  {
+   "path": "/en/places/tonypandy",
+   "title": "Tonypandy · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-18": 1,
+    "2026-11-28": 1
+   }
+  },
+  {
+   "path": "/en/events/joseph-of-arimathea-comes-to-ynys-wydrin",
+   "title": "Joseph of Arimathea comes to Ynys Wydrin (c. 63 AD)",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-17": 1,
+    "2026-11-23": 1
+   }
+  },
+  {
+   "path": "/cy/story-druids.html",
+   "title": "Y Derwyddon: pan ddaeth Ewrop i Brydain i ddysgu · Hanes Cymru",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-15": 2
+   }
+  },
+  {
+   "path": "/event-neanderthals-at-pontnewydd.html",
+   "title": "Neanderthals at Pontnewydd (c. 230,000 BC) · History of Wales",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-14": 2
+   }
+  },
+  {
+   "path": "/cy/event-neanderthals-at-pontnewydd.html",
+   "title": "Neanderthaliaid Pontnewydd · Hanes Cymru",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-14": 2
+   }
+  },
+  {
+   "path": "/en/journey",
+   "title": "Your Journey · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/ages/kings",
+   "title": "The Age of Kings in Wales, 800–1100: Rhodri, Hywel, Gruffudd",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/kings/chart",
+   "title": "Who Ruled Wales When? The Kingdoms Side by Side",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/catrin-o-ferain",
+   "title": "Catrin o Ferain: mam Cymru · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/battles/bryn-onnen",
+   "title": "Bryn Onnen (869): Battle · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/people/siwan",
+   "title": "Joan, Lady of Wales: Princess and Peacemaker",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/tysul",
+   "title": "Sant Tysul: Sant Llandysul · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/jonathan-roose",
+   "title": "Jonathan Roose: capten mwynfeydd Mynydd Parys · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/lleoedd/pennard-castle",
+   "title": "Castell Pennard · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/welsh-revival",
+   "title": "Yma o Hyd: How the Welsh Language Came Back",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/en/ages/modern",
+   "title": "Twentieth-century Wales (1914–1997) · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/en/people/waldo-williams",
+   "title": "Waldo Williams: The Poet of Peace, Dail Pren and Preseli",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-30": 1
+   }
+  },
+  {
+   "path": "/cy/digwyddiadau/barclodiad-y-gawres",
+   "title": "Barclodiad y Gawres, Môn: siambr gladdu tua 3,000 CC",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/towns/caldicot",
+   "title": "Caldicot (Cil-y-coed): History and Name · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/cy/llyfrgell/myvyrian-archaiology-cyfraith-1",
+   "title": "Cyfreithiau Hywel Dda, rhan 1 · Myvyrian Archaiology",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/cy/digwyddiadau/welsh-slate-at-its-peak",
+   "title": "Llechi Cymru ar eu hanterth · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/texts/cynddelw-marwnad-owain",
+   "title": "Cynddelw’s Elegy for Owain Gwynedd · The Old Welsh Texts",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/cy/lleoedd",
+   "title": "Map hanes Cymru: safleoedd hanesyddol a theyrnasoedd",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-29": 1
+   }
+  },
+  {
+   "path": "/en/events/colleges-at-cardiff-and-bangor",
+   "title": "Colleges at Cardiff and Bangor (1884) · History of Wales",
    "visitors": 1,
    "by_day": {
     "2026-11-29": 1
@@ -844,99 +1723,11 @@
    }
   },
   {
-   "path": "/en/topics/women",
-   "title": "Famous Welsh Women in History: Princesses to Pioneers",
-   "visitors": 1,
+   "path": "/en/long-reads/epynt",
+   "title": "Cofiwch Epynt: How 219 People Lost Their Mountain in 1940",
+   "visitors": 31,
    "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/countryside",
-   "title": "Welsh Farming and Countryside History: A Guide",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/law",
-   "title": "Law and Government: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/faith",
-   "title": "Faith in Wales: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/language",
-   "title": "The Welsh Language: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/buildings",
-   "title": "Houses and Buildings: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/giles-documents-lives-of-gildas",
-   "title": "The two Lives of Gildas, by Caradog of Llancarfan",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/cy/pynciau",
-   "title": "Pori fesul Pwnc · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/brut-tywysogion-681-899",
-   "title": "681–899: from Cadwaladr to Rhodri Mawr · Brut y Tywysogion",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/hanes-gruffudd-ap-cynan-1-4",
-   "title": "Sections 1–4: his royal descent, his first wars, and Bron yr Erw",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/mabinogion-pwyll",
-   "title": "Pwyll, Prince of Dyfed · The Mabinogion · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/clydach",
-   "title": "Clydach: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
+    "2026-12-01": 31
    }
   },
   {
@@ -955,6 +1746,16 @@
    }
   },
   {
+   "path": "/en/timeline",
+   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
+   "visitors": 6,
+   "by_day": {
+    "2026-11-19": 3,
+    "2026-11-20": 1,
+    "2026-11-30": 2
+   }
+  },
+  {
    "path": "/en/battles/woodbury-hill",
    "title": "Woodbury Hill (August 1405): battle · History of Wales",
    "visitors": 4,
@@ -966,15 +1767,6 @@
   {
    "path": "/en/map",
    "title": "Map of Welsh history: historic places and kingdoms",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-19": 3,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/timeline",
-   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
    "visitors": 4,
    "by_day": {
     "2026-11-19": 3,
@@ -1000,6 +1792,16 @@
    }
   },
   {
+   "path": "/en/play",
+   "title": "Welsh history games and quizzes · History of Wales",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-30": 1,
+    "2026-12-01": 1
+   }
+  },
+  {
    "path": "/en/courts/dinefwr",
    "title": "Dinefwr Castle in 3D: the seat of the kings of Deheubarth",
    "visitors": 3,
@@ -1014,6 +1816,23 @@
    "by_day": {
     "2026-11-17": 2,
     "2026-11-19": 1
+   }
+  },
+  {
+   "path": "/en/places/epynt",
+   "title": "Mynydd Epynt: The Welsh Community Cleared in 1940",
+   "visitors": 2,
+   "by_day": {
+    "2026-12-01": 2
+   }
+  },
+  {
+   "path": "/en/places",
+   "title": "Map of Welsh History: Historic Places and Kingdoms",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-29": 1,
+    "2026-12-01": 1
    }
   },
   {
@@ -1184,15 +2003,6 @@
    }
   },
   {
-   "path": "/en/play",
-   "title": "Welsh history games and quizzes · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-30": 1
-   }
-  },
-  {
    "path": "/en/quiz",
    "title": "Welsh history quiz · History of Wales",
    "visitors": 2,
@@ -1241,6 +2051,86 @@
    "visitors": 2,
    "by_day": {
     "2026-11-14": 2
+   }
+  },
+  {
+   "path": "/en/journey",
+   "title": "Your Journey · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/ages/kings",
+   "title": "The Age of Kings in Wales, 800–1100: Rhodri, Hywel, Gruffudd",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/kings/chart",
+   "title": "Who Ruled Wales When? The Kingdoms Side by Side",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/catrin-o-ferain",
+   "title": "Catrin o Ferain: mam Cymru · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/battles/bryn-onnen",
+   "title": "Bryn Onnen (869): Battle · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/people/siwan",
+   "title": "Joan, Lady of Wales: Princess and Peacemaker",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/tysul",
+   "title": "Sant Tysul: Sant Llandysul · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/jonathan-roose",
+   "title": "Jonathan Roose: capten mwynfeydd Mynydd Parys · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/lleoedd/pennard-castle",
+   "title": "Castell Pennard · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/welsh-revival",
+   "title": "Yma o Hyd: How the Welsh Language Came Back",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-30": 1
    }
   },
   {
@@ -1310,14 +2200,6 @@
   {
    "path": "/en/events/colleges-at-cardiff-and-bangor",
    "title": "Colleges at Cardiff and Bangor (1884) · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/places",
-   "title": "Map of Welsh History: Historic Places and Kingdoms",
    "visitors": 1,
    "by_day": {
     "2026-11-29": 1
@@ -1628,107 +2510,11 @@
    }
   },
   {
-   "path": "/en/topics/women",
-   "title": "Famous Welsh Women in History: Princesses to Pioneers",
-   "visitors": 1,
+   "path": "/en/long-reads/epynt",
+   "title": "Cofiwch Epynt: How 219 People Lost Their Mountain in 1940",
+   "visitors": 31,
    "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/countryside",
-   "title": "Welsh Farming and Countryside History: A Guide",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/law",
-   "title": "Law and Government: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/faith",
-   "title": "Faith in Wales: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/language",
-   "title": "The Welsh Language: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/buildings",
-   "title": "Houses and Buildings: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/giles-documents-lives-of-gildas",
-   "title": "The two Lives of Gildas, by Caradog of Llancarfan",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/cy/pynciau",
-   "title": "Pori fesul Pwnc · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/brut-tywysogion-681-899",
-   "title": "681–899: from Cadwaladr to Rhodri Mawr · Brut y Tywysogion",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/hanes-gruffudd-ap-cynan-1-4",
-   "title": "Sections 1–4: his royal descent, his first wars, and Bron yr Erw",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/mabinogion-pwyll",
-   "title": "Pwyll, Prince of Dyfed · The Mabinogion · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/clydach",
-   "title": "Clydach: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/explore-topics",
-   "title": "Topics · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
+    "2026-12-01": 31
    }
   },
   {
@@ -1747,6 +2533,16 @@
    }
   },
   {
+   "path": "/en/timeline",
+   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
+   "visitors": 6,
+   "by_day": {
+    "2026-11-19": 3,
+    "2026-11-20": 1,
+    "2026-11-30": 2
+   }
+  },
+  {
    "path": "/en/battles/woodbury-hill",
    "title": "Woodbury Hill (August 1405): battle · History of Wales",
    "visitors": 4,
@@ -1758,15 +2554,6 @@
   {
    "path": "/en/map",
    "title": "Map of Welsh history: historic places and kingdoms",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-19": 3,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/timeline",
-   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
    "visitors": 4,
    "by_day": {
     "2026-11-19": 3,
@@ -1792,6 +2579,16 @@
    }
   },
   {
+   "path": "/en/play",
+   "title": "Welsh history games and quizzes · History of Wales",
+   "visitors": 3,
+   "by_day": {
+    "2026-11-19": 1,
+    "2026-11-30": 1,
+    "2026-12-01": 1
+   }
+  },
+  {
    "path": "/en/courts/dinefwr",
    "title": "Dinefwr Castle in 3D: the seat of the kings of Deheubarth",
    "visitors": 3,
@@ -1806,6 +2603,23 @@
    "by_day": {
     "2026-11-17": 2,
     "2026-11-19": 1
+   }
+  },
+  {
+   "path": "/en/places/epynt",
+   "title": "Mynydd Epynt: The Welsh Community Cleared in 1940",
+   "visitors": 2,
+   "by_day": {
+    "2026-12-01": 2
+   }
+  },
+  {
+   "path": "/en/places",
+   "title": "Map of Welsh History: Historic Places and Kingdoms",
+   "visitors": 2,
+   "by_day": {
+    "2026-11-29": 1,
+    "2026-12-01": 1
    }
   },
   {
@@ -1976,15 +2790,6 @@
    }
   },
   {
-   "path": "/en/play",
-   "title": "Welsh history games and quizzes · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-30": 1
-   }
-  },
-  {
    "path": "/en/quiz",
    "title": "Welsh history quiz · History of Wales",
    "visitors": 2,
@@ -2033,6 +2838,86 @@
    "visitors": 2,
    "by_day": {
     "2026-11-14": 2
+   }
+  },
+  {
+   "path": "/en/journey",
+   "title": "Your Journey · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/ages/kings",
+   "title": "The Age of Kings in Wales, 800–1100: Rhodri, Hywel, Gruffudd",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/kings/chart",
+   "title": "Who Ruled Wales When? The Kingdoms Side by Side",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/catrin-o-ferain",
+   "title": "Catrin o Ferain: mam Cymru · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/battles/bryn-onnen",
+   "title": "Bryn Onnen (869): Battle · History of Wales",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/people/siwan",
+   "title": "Joan, Lady of Wales: Princess and Peacemaker",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/tysul",
+   "title": "Sant Tysul: Sant Llandysul · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/pobl/jonathan-roose",
+   "title": "Jonathan Roose: capten mwynfeydd Mynydd Parys · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/cy/lleoedd/pennard-castle",
+   "title": "Castell Pennard · Hanes Cymru",
+   "visitors": 1,
+   "by_day": {
+    "2026-12-01": 1
+   }
+  },
+  {
+   "path": "/en/long-reads/welsh-revival",
+   "title": "Yma o Hyd: How the Welsh Language Came Back",
+   "visitors": 1,
+   "by_day": {
+    "2026-11-30": 1
    }
   },
   {
@@ -2102,14 +2987,6 @@
   {
    "path": "/en/events/colleges-at-cardiff-and-bangor",
    "title": "Colleges at Cardiff and Bangor (1884) · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/places",
-   "title": "Map of Welsh History: Historic Places and Kingdoms",
    "visitors": 1,
    "by_day": {
     "2026-11-29": 1
@@ -2414,902 +3291,6 @@
   {
    "path": "/en/topics/music",
    "title": "Music and Poetry: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/women",
-   "title": "Famous Welsh Women in History: Princesses to Pioneers",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/countryside",
-   "title": "Welsh Farming and Countryside History: A Guide",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/law",
-   "title": "Law and Government: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/faith",
-   "title": "Faith in Wales: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/language",
-   "title": "The Welsh Language: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/buildings",
-   "title": "Houses and Buildings: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/giles-documents-lives-of-gildas",
-   "title": "The two Lives of Gildas, by Caradog of Llancarfan",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/cy/pynciau",
-   "title": "Pori fesul Pwnc · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/brut-tywysogion-681-899",
-   "title": "681–899: from Cadwaladr to Rhodri Mawr · Brut y Tywysogion",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/hanes-gruffudd-ap-cynan-1-4",
-   "title": "Sections 1–4: his royal descent, his first wars, and Bron yr Erw",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/mabinogion-pwyll",
-   "title": "Pwyll, Prince of Dyfed · The Mabinogion · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/clydach",
-   "title": "Clydach: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/explore-topics",
-   "title": "Topics · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/cy",
-   "title": "Hanes Cymru: hanes Cymru o’r dechrau hyd heddiw",
-   "visitors": 15,
-   "by_day": {
-    "2026-11-14": 2,
-    "2026-11-19": 1,
-    "2026-11-20": 5,
-    "2026-11-21": 1,
-    "2026-11-27": 1,
-    "2026-11-28": 1,
-    "2026-11-29": 3,
-    "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/en/battles/woodbury-hill",
-   "title": "Woodbury Hill (August 1405): battle · History of Wales",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-21": 3,
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/map",
-   "title": "Map of Welsh history: historic places and kingdoms",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-19": 3,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/timeline",
-   "title": "Welsh history timeline: 230,000 BC to today · History of Wales",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-19": 3,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/people/iolo-morganwg",
-   "title": "Iolo Morganwg · History of Wales",
-   "visitors": 4,
-   "by_day": {
-    "2026-11-16": 4
-   }
-  },
-  {
-   "path": "/en/browse",
-   "title": "Browse everything, A to Z · History of Wales",
-   "visitors": 3,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/courts/dinefwr",
-   "title": "Dinefwr Castle in 3D: the seat of the kings of Deheubarth",
-   "visitors": 3,
-   "by_day": {
-    "2026-11-18": 3
-   }
-  },
-  {
-   "path": "/en/events/wales-beat-the-all-blacks-again",
-   "title": "Wales beat the All Blacks again (1953) · History of Wales",
-   "visitors": 3,
-   "by_day": {
-    "2026-11-17": 2,
-    "2026-11-19": 1
-   }
-  },
-  {
-   "path": "/en/explore-places",
-   "title": "Places and Maps · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/en/topics/sport",
-   "title": "Welsh Sport History: 1905, Grand Slams and World Champions",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/whatsnew",
-   "title": "What’s New · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/library/meddygon-myddfai-lady-of-llyn-y-fan",
-   "title": "The Lady of Llyn y Fan · The Physicians of Myddfai",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/events/aberfan",
-   "title": "Aberfan (1966) · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/library",
-   "title": "The Library: The Old Welsh Books in Full · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/topics/industry",
-   "title": "Industry and Work: A Guide · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/topics",
-   "title": "Topic Guides to Welsh History · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/texts/gwalchmai-tal-moelfre",
-   "title": "Owain and the Battle of Tal Moelfre · The Old Welsh Texts",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 2
-   }
-  },
-  {
-   "path": "/en/battles/gaza-and-jerusalem",
-   "title": "Gaza and Jerusalem (1917): Battle · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-28": 2
-   }
-  },
-  {
-   "path": "/en/topics/war",
-   "title": "War and Defence: A Guide · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-27": 1,
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/long-reads/welsh-longhouse",
-   "title": "The Welsh longhouse: people and cattle under one roof",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-21": 2
-   }
-  },
-  {
-   "path": "/en/library/meddygon-myddfai",
-   "title": "The Physicians of Myddfai in full, Welsh and English",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-20": 1,
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/long-reads/coal",
-   "title": "Coal: the fuel of an empire, and its price · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/people",
-   "title": "Famous Welsh people from every age · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/visit",
-   "title": "Plan a day out: castles and historic places of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/teachers",
-   "title": "Welsh history for teachers and schools · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/onthisday",
-   "title": "On this day in Welsh history · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-26": 1
-   }
-  },
-  {
-   "path": "/en/long-reads/coins",
-   "title": "Coins found in Wales: the gold of the Britons, Hywel’s penny",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 2
-   }
-  },
-  {
-   "path": "/en/play",
-   "title": "Welsh history games and quizzes · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/en/quiz",
-   "title": "Welsh history quiz · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-19": 1,
-    "2026-11-20": 1
-   }
-  },
-  {
-   "path": "/en/places/tonypandy",
-   "title": "Tonypandy · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-18": 1,
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/events/joseph-of-arimathea-comes-to-ynys-wydrin",
-   "title": "Joseph of Arimathea comes to Ynys Wydrin (c. 63 AD)",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-17": 1,
-    "2026-11-23": 1
-   }
-  },
-  {
-   "path": "/cy/story-druids.html",
-   "title": "Y Derwyddon: pan ddaeth Ewrop i Brydain i ddysgu · Hanes Cymru",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-15": 2
-   }
-  },
-  {
-   "path": "/event-neanderthals-at-pontnewydd.html",
-   "title": "Neanderthals at Pontnewydd (c. 230,000 BC) · History of Wales",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-14": 2
-   }
-  },
-  {
-   "path": "/cy/event-neanderthals-at-pontnewydd.html",
-   "title": "Neanderthaliaid Pontnewydd · Hanes Cymru",
-   "visitors": 2,
-   "by_day": {
-    "2026-11-14": 2
-   }
-  },
-  {
-   "path": "/en/ages/modern",
-   "title": "Twentieth-century Wales (1914–1997) · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/en/people/waldo-williams",
-   "title": "Waldo Williams: The Poet of Peace, Dail Pren and Preseli",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-30": 1
-   }
-  },
-  {
-   "path": "/cy/digwyddiadau/barclodiad-y-gawres",
-   "title": "Barclodiad y Gawres, Môn: siambr gladdu tua 3,000 CC",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/towns/caldicot",
-   "title": "Caldicot (Cil-y-coed): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/cy/llyfrgell/myvyrian-archaiology-cyfraith-1",
-   "title": "Cyfreithiau Hywel Dda, rhan 1 · Myvyrian Archaiology",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/cy/digwyddiadau/welsh-slate-at-its-peak",
-   "title": "Llechi Cymru ar eu hanterth · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/texts/cynddelw-marwnad-owain",
-   "title": "Cynddelw’s Elegy for Owain Gwynedd · The Old Welsh Texts",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/cy/lleoedd",
-   "title": "Map hanes Cymru: safleoedd hanesyddol a theyrnasoedd",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/events/colleges-at-cardiff-and-bangor",
-   "title": "Colleges at Cardiff and Bangor (1884) · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/places",
-   "title": "Map of Welsh History: Historic Places and Kingdoms",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/places/stilltud-church",
-   "title": "St Illtud’s Church, Llantwit Major · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/battles/maes-osfeilion",
-   "title": "Maes Osfeilion (c. 903): Battle · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/cy/oesoedd/saints",
-   "title": "Oes y Seintiau · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/cy/pobl/gwalchmai",
-   "title": "Gwalchmai fab Gwyar: nai Arthur, hebog Mai · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/people/gwalchmai",
-   "title": "Gwalchmai fab Gwyar: Arthur’s Nephew, the Hawk of May",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/events/the-laws-in-wales-acts",
-   "title": "The Laws in Wales Acts 1536–1543 (Acts of Union) Explained",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-29": 1
-   }
-  },
-  {
-   "path": "/en/battles/mynydd-hyddgen",
-   "title": "Mynydd Hyddgen (1401): Battle · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/llanfair-caereinion",
-   "title": "Llanfair Caereinion History: The Welshpool Light Railway",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/cy/erthyglau/ab-ithel-a-r-hen-gofnodion",
-   "title": "John Williams ab Ithel a’r Hen Gofnodion · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/people/tommy-farr",
-   "title": "Tommy Farr: The Tonypandy Terror Who Fought Joe Louis",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/newport-pembrokeshire",
-   "title": "Newport (Trefdraeth): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/hirwaun",
-   "title": "Hirwaun: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/places/aberfan",
-   "title": "Aberfan Disaster, 21 October 1966: The Village Remembers",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/rhymney",
-   "title": "Rhymney (Rhymni): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/people/idris-davies",
-   "title": "Idris Davies: Poet of the Valleys and the Bells of Rhymney",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/treorchy",
-   "title": "Treorchy (Treorci): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/porthcawl",
-   "title": "Porthcawl: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/places/stfagans",
-   "title": "St Fagans National Museum of History: Its Story",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/llanelli",
-   "title": "Llanelli: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/ammanford",
-   "title": "Ammanford (Rhydaman): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/ebbw-vale",
-   "title": "Ebbw Vale (Glynebwy): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/people/aneurin-bevan",
-   "title": "Aneurin Bevan: The Tredegar Miner Who Founded the NHS",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/tredegar",
-   "title": "Tredegar: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/wrexham",
-   "title": "Wrexham (Wrecsam): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/gresford",
-   "title": "Gresford (Gresffordd): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/places/senghennydd",
-   "title": "Senghenydd · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/six-bells",
-   "title": "Six Bells: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/ferndale",
-   "title": "Ferndale (Glynrhedynog): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/swansea",
-   "title": "Swansea (Abertawe): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/newport",
-   "title": "Newport (Casnewydd): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/people/david-davies-llandinam",
-   "title": "David Davies: Top Sawyer · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/cardiff",
-   "title": "Cardiff (Caerdydd): History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/places/blaenavon",
-   "title": "Blaenavon · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/events/the-coal-exchange-opens",
-   "title": "The Coal Exchange Opens (1886) · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/wales-in-10",
-   "title": "Wales in 10 Minutes · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/science",
-   "title": "Welsh Inventors and Scientists: Pi, Radar and the Internet",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/abroad",
-   "title": "The Welsh Abroad: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/music",
-   "title": "Music and Poetry: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/women",
-   "title": "Famous Welsh Women in History: Princesses to Pioneers",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/countryside",
-   "title": "Welsh Farming and Countryside History: A Guide",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/law",
-   "title": "Law and Government: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/faith",
-   "title": "Faith in Wales: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/language",
-   "title": "The Welsh Language: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/topics/buildings",
-   "title": "Houses and Buildings: A Guide · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/giles-documents-lives-of-gildas",
-   "title": "The two Lives of Gildas, by Caradog of Llancarfan",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/cy/pynciau",
-   "title": "Pori fesul Pwnc · Hanes Cymru",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/brut-tywysogion-681-899",
-   "title": "681–899: from Cadwaladr to Rhodri Mawr · Brut y Tywysogion",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/hanes-gruffudd-ap-cynan-1-4",
-   "title": "Sections 1–4: his royal descent, his first wars, and Bron yr Erw",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/library/mabinogion-pwyll",
-   "title": "Pwyll, Prince of Dyfed · The Mabinogion · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/towns/clydach",
-   "title": "Clydach: History and Name · History of Wales",
-   "visitors": 1,
-   "by_day": {
-    "2026-11-28": 1
-   }
-  },
-  {
-   "path": "/en/explore-topics",
-   "title": "Topics · History of Wales",
    "visitors": 1,
    "by_day": {
     "2026-11-28": 1
@@ -3322,6 +3303,10 @@
    "count": 2
   },
   {
+   "event": "listen-epynt-en",
+   "count": 1
+  },
+  {
    "event": "search: zzqxvnotaword",
    "count": 1
   },
@@ -3342,6 +3327,10 @@
    "count": 2
   },
   {
+   "event": "listen-epynt-en",
+   "count": 1
+  },
+  {
    "event": "search: zzqxvnotaword",
    "count": 1
   },
@@ -3362,6 +3351,10 @@
    "count": 2
   },
   {
+   "event": "listen-epynt-en",
+   "count": 1
+  },
+  {
    "event": "search: zzqxvnotaword",
    "count": 1
   },
@@ -3380,6 +3373,10 @@
   {
    "event": "visit-plan",
    "count": 2
+  },
+  {
+   "event": "listen-epynt-en",
+   "count": 1
   },
   {
    "event": "search: zzqxvnotaword",
@@ -3401,15 +3398,27 @@
  "referrers": [
   {
    "from": "(direct or unknown)",
-   "visitors": 229
+   "visitors": 238
   },
   {
    "from": "Google",
-   "visitors": 59
+   "visitors": 63
   },
   {
    "from": "historyofwales.cymru",
-   "visitors": 22
+   "visitors": 27
+  },
+  {
+   "from": "facebook.com",
+   "visitors": 19
+  },
+  {
+   "from": "www.facebook.com",
+   "visitors": 17
+  },
+  {
+   "from": "www.facebook.com",
+   "visitors": 7
   },
   {
    "from": "historyofwales.cymru/cy",
@@ -3420,11 +3429,7 @@
    "visitors": 4
   },
   {
-   "from": "www.facebook.com",
-   "visitors": 4
-  },
-  {
-   "from": "facebook.com",
+   "from": "www.bing.com",
    "visitors": 2
   },
   {
@@ -3444,11 +3449,11 @@
    "visitors": 2
   },
   {
-   "from": "www.bing.com",
-   "visitors": 1
+   "from": "historyofwales.cymru/en/long-reads/epynt",
+   "visitors": 2
   },
   {
-   "from": "www.facebook.com",
+   "from": "duckduckgo.com",
    "visitors": 1
   },
   {
@@ -3534,16 +3539,24 @@
   {
    "from": "historyofwales.cymru/en/places/stilltud-church",
    "visitors": 1
+  },
+  {
+   "from": "historyofwales.cymru/en/places",
+   "visitors": 1
   }
  ],
  "countries": [
   {
    "country": "United Kingdom",
-   "visitors": 216
+   "visitors": 264
   },
   {
    "country": "United States",
-   "visitors": 116
+   "visitors": 125
+  },
+  {
+   "country": "Germany",
+   "visitors": 5
   },
   {
    "country": "Poland",
@@ -3551,10 +3564,6 @@
   },
   {
    "country": "Canada",
-   "visitors": 4
-  },
-  {
-   "country": "Germany",
    "visitors": 4
   },
   {
@@ -3567,6 +3576,10 @@
   },
   {
    "country": "Russia",
+   "visitors": 2
+  },
+  {
+   "country": "Sweden",
    "visitors": 2
   },
   {
@@ -3583,10 +3596,6 @@
   },
   {
    "country": "Romania",
-   "visitors": 1
-  },
-  {
-   "country": "Sweden",
    "visitors": 1
   },
   {
