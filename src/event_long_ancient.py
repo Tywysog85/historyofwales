@@ -22,11 +22,11 @@ CITES = {
     # ---------- Pontnewydd ----------
     "pont-museum": dict(
         short=("Amgueddfa Cymru", "Amgueddfa Cymru"),
-        t="The oldest people in Wales: Neanderthal teeth from Pontnewydd Cave",
+        t="The oldest people in Wales – Neanderthal teeth from Pontnewydd Cave",
         by=("Amgueddfa Cymru – Museum Wales, 9 July 2013", "Amgueddfa Cymru, 9 Gorffennaf 2013"),
         note=("The museum dug the cave from 1978 to 1995 and found 19 teeth, “the oldest human remains known from Wales”, about 230,000 years old, from at least five people, young children to adults. The fullest find is part of the upper jaw of a child of about nine. The teeth are taurodont: big pulp cavities and short roots.",
               "Bu’r amgueddfa’n cloddio’r ogof o 1978 i 1995 a chafwyd 19 o ddannedd, yr olion dynol hynaf y gwyddys amdanynt yng Nghymru, tua 230,000 oed, o leiaf bump o bobl, o blant ifanc i oedolion. Y darn llawnaf yw rhan o ên uchaf plentyn tua naw oed. Mae’r dannedd yn rhai ‘tarw’: ceudod mwydion mawr a gwreiddiau byr."),
-        url="https://museum.wales/articles/1014/Dannedd-Neanderthalaidd-o-Ogof-Pontnewydd/", lang="en"),
+        url="https://museum.wales/blog/1014/The-oldest-people-in-Wales---Neanderthal-teeth-from-Pontnewydd-Cave/", lang="en"),
     "pont-walker": dict(
         short=("Elizabeth Walker, 2013", "Elizabeth Walker, 2013"),
         t="The Caves at Cefn: tales of strange creatures and evidence of Wales’s earliest humans",
