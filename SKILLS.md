@@ -106,6 +106,9 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Daily Dictionary and Coflein batch: two checks (1 Dec 2026)
+Give a running Remote Control session a new job as `instructions` on another `start_remote_control` call (it can't be messaged). Reused cite keys can point at Wikipedia (`lp-llangollen-town`, `pg-edmwnd-cy`): helpers check with `cites.is_wikipedia`, and grep the built pages for "wikipedia" before merging. Earlier steps: `notes/skills-index.md`, "Daily Dictionary people and Coflein sites batch".
+
 ### YesCymru News switched on (1 Dec 2026)
 YesCymru agreed to their headlines (1 Dec); moved off the forum the same day to the What's New page ("From YesCymru", six) and a three-headline box before "Read next" on the Senedd and devolution pages (`NEWS_PAGES`, `news_box` in `src/forum.py`). `src/forum.py` reads both feeds at build time, `https://www.yes.cymru/latest.rss` for English pages and `https://cy.yes.cymru/latest.rss` for Welsh ones (saved copy `src/yescymru_news.json`, keys `items` and `items_cy`); headlines whose title or address says Celt/Geltaidd are dropped. `YESCYMRU_NEWS=0` hides the block.
 ### School trails and quizzes (1 Dec 2026)
