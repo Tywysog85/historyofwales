@@ -224,7 +224,8 @@ add("Q9704504", "welsh", "Builder debated: perhaps the Welsh lords of Senghenydd
     "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.")
 add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Robert", "c. 1500",
     "The home of the Wynns of Gwydir, Welsh gentry and patrons of the poets. Sir John Wynn wrote the History of the Gwydir Family here.",
-    "Cartref Wyniaid Gwydir, uchelwyr Cymreig a noddwyr y beirdd. Ysgrifennodd Syr John Wynn Hanes Teulu Gwydir yma.")
+    "Cartref Wyniaid Gwydir, uchelwyr Cymreig a noddwyr y beirdd. Ysgrifennodd Syr John Wynn Hanes Teulu Gwydir yma.",
+    ["place-gwydir-castle.html", "town-llanrwst.html"])
 add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Earl of Pembroke", "Syr William ap Thomas a’i fab William Herbert, Iarll Penfro", "from 1435",
     "A palace-castle raised by Welsh lords. William ap Thomas was the Blue Knight of Gwent; his son was the first Welshman made an earl, and young Harri Tudur grew up here.",
     "Castell-palas a godwyd gan arglwyddi o Gymry. William ap Thomas oedd y Marchog Glas o Went; ei fab oedd y Cymro cyntaf i’w wneud yn iarll, a magwyd Harri Tudur ifanc yma.",
@@ -353,7 +354,8 @@ add("Q7653666", "norman", "Henry de Beaumont; the new castle by Bishop Henry de 
     ["place-swansea-castle.html", "place-stdavids.html"])
 add("Q6686227", "norman", "Henry de Beaumont, inside a Roman fort", "Henry de Beaumont, o fewn caer Rufeinig", "c. 1106",
     "Welsh forces took it in 1151, and again in 1215.",
-    "Cipiwyd ef gan luoedd Cymru yn 1151, ac eto yn 1215.")
+    "Cipiwyd ef gan luoedd Cymru yn 1151, ac eto yn 1215.",
+    ["place-loughor-castle.html", "battle-loughor-castle-burned.html"])
 add("Q2614456", "norman", "The de Cantelupe family", "Teulu de Cantelupe", "14th century",
     "A fortified manor house at the edge of the Merthyr Mawr dunes.", "Maenordy caerog ar ymyl twyni Merthyr Mawr.", ["place-candleston-castle.html", "place-ogmore-castle.html"])
 add("Q7116379", "norman", "The lords of Gower (de Londres, then de Braose)", "Arglwyddi Gŵyr (de Londres, yna de Braose)", "12th–14th century",
@@ -387,7 +389,7 @@ add("Q3306356", "norman", "Roger Mortimer of Chirk", "Roger Mortimer o’r Waun"
 add("Q3404121", "norman", "The Normans; rebuilt by Roger de Clifford", "Y Normaniaid; fe’i hailgodwyd gan Roger de Clifford", "after 1282",
     "Dafydd ap Gruffudd’s attack here on Palm Sunday 1282 opened the last war for Welsh independence under the princes.",
     "Ymosodiad Dafydd ap Gruffudd yma ar Sul y Blodau 1282 a agorodd y rhyfel olaf dros annibyniaeth Cymru dan y tywysogion.",
-    ["battle-hawarden.html"])
+    ["place-hawarden-old-castle.html", "battle-hawarden.html"])
 
 add("Q6895734", "norman", "Robert de Montalt", "Robert de Montalt", "c. 1140",
     "Owain Gwynedd took it in 1146, and Llywelyn ab Iorwerth in 1199.",
@@ -459,7 +461,7 @@ add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "",
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.")
 add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
-add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "")
+add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
     "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.")
 add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
