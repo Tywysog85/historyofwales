@@ -2,6 +2,7 @@
 
 Each line: (part of the author/translator line, exact title in refs.py/refs2.py, ISBN-13 of the edition in print).
 Only books still in print go here. Links carry Ifan's affiliate ID, so the site earns a small share of each sale.
+Gwyn A. Williams, When Was Wales? left out: out of print, no Bookshop.org page (Ifan checked, 1 Dec 2026).
 Add a book: one line below; the card shows on every page whose reference list holds it.
 """
 AFFILIATE = "18907"
@@ -11,7 +12,6 @@ BOOKS = [
     ("Gerald of Wales", "The Journey through Wales and The Description of Wales", "9780140443394"),
     ("Sioned Davies", "The Mabinogion", "9780199218783"),
     ("John Davies", "A History of Wales", "9780140284751"),
-    ("Gwyn A. Williams", "When Was Wales? A History of the Welsh", "9780140225891"),
 ]
 
 
