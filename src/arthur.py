@@ -20,7 +20,7 @@ PERSON_LONG = (
   "|| His court | Caerleon on Usk, in Welsh tradition",
   "|| His queen, in the Welsh tales | Gwenhwyfar",
   "|| His sword, in Culhwch ac Olwen | Caledfwlch",
-  "|| Dates usually given | about 605 to 655",
+  "|| Dates in Welsh tradition | about AD 503 to 579 (some reckonings put him a century later)",
 
   "## A royal house of saints and warriors",
   "Athrwys was born into the royal house of Gwent and Glywysing, a family that the Welsh genealogies trace back through the kings of the south-east to the days when the Romans left Britain. Glywysing took its name, tradition says, from King Glywys, father of Gwynllyw and grandfather of Saint Cadog. Gwent took its name from Venta Silurum, Caerwent, the old capital of the Silures, the people who held out against Rome for a generation under Caradog.",
@@ -105,7 +105,7 @@ PERSON_LONG = (
   "|| Ei lys | Caerllion ar Wysg, yn ôl traddodiad Cymru",
   "|| Ei frenhines, yn y straeon Cymraeg | Gwenhwyfar",
   "|| Ei gleddyf, yn Culhwch ac Olwen | Caledfwlch",
-  "|| Dyddiadau a roddir fel arfer | tua 605 hyd 655",
+  "|| Dyddiadau yn nhraddodiad Cymru | tua 503 hyd 579 OC (mae rhai cyfrifon yn ei roi ganrif yn ddiweddarach)",
 
   "## Tŷ brenhinol o saint a rhyfelwyr",
   "Ganed Athrwys i dŷ brenhinol Gwent a Glywysing, teulu y mae’r achau Cymreig yn ei olrhain yn ôl drwy frenhinoedd y de-ddwyrain i’r dyddiau pan adawodd y Rhufeiniaid Brydain. Yn ôl y traddodiad, cafodd Glywysing ei henw oddi wrth y Brenin Glywys, tad Gwynllyw a thaid Sant Cadog. Cafodd Gwent ei henw oddi wrth Venta Silurum, Caer-went, hen brifddinas y Silwriaid, y bobl a ddaliodd eu tir yn erbyn Rhufain am genhedlaeth dan Garadog.",
