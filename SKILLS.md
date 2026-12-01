@@ -111,6 +111,9 @@ Making a card clickable: swap `<article>` for `<a href>` (Symbols, Laws). If the
 - Proofreading lists from Ifan quote the PDF: pdftotext the book, grep each phrase in `src/` (a small script printing 250 characters around each match), and apply all fixes in one assert-once script. A sentence can also sit in other pages (hub reads, photo captions), so fix those too.
 ### Old books for Tudor gentry pages (1 Dec 2026)
 Pennant's *Tours in Wales* (ed. 1883, archive.org `toursinwales02penn`/`03penn`) and Grosart's *Love's Martyr* (1878) are full text on archive.org (`<id>_djvu.txt`) and reachable from the cloud; good for the Vale of Clwyd gentry (Catrin o Ferain, Lleweni, Bachegraig). A second top-up for a page goes in its own `src/five_ten_<name>.py`; give its headings names the page doesn't already use.
+### Retaking the front pictures of Ifan's 3D (1 Dec 2026)
+His outputs folders often have no `-preview.jpg`, so `add_recon.py` keeps the old poster, which then shows the old model. After an update, make test copies, serve them on localhost:8765 and run `node tools/recon_poster.js <ids>` (opens each at 1200x800, clicks the first stop, hides the buttons, screenshots); save as `src/static/recon/<id>/poster.webp` (WEBP q82). `src/recon3d.py` adds `?v=` from the picture's hash so browsers fetch the new one. Run one at a time; Glyndyfrdwy takes ~9 min.
+
 ### Updating one of Ifan's 3D models (1 Dec 2026)
 Stage only `<id>.html` and `<id>-preview.jpg` from his outputs folder (it also holds many review `.jpg`s), run `tools/add_recon.py`, set `mb=` in `src/recon3d.py`, then test stops alone with `recon_stops_test.js` (big models take ~50 min, so give it a long timeout). Glyndyfrdwy now carries its own Cymraeg words; `tools/recon_cy/glyndyfrdwy.json` still applies on top. Full steps: archive, "Swapping in all of Ifan's edited 3D at once".
 

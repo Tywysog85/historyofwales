@@ -351,6 +351,16 @@ def _v(rid):
         return hashlib.md5(fh.read()).hexdigest()[:10]
 
 
+def _pv(rid):
+    """A number that changes when the front picture does, so browsers fetch the new one."""
+    p = os.path.join(_STATIC, rid, "poster.webp")
+    if not os.path.exists(p):
+        return "0"
+    import hashlib
+    with open(p, "rb") as fh:
+        return hashlib.md5(fh.read()).hexdigest()[:8]
+
+
 def ready(grp=None):
     """The reconstructions whose files are in place. grp "castle", "court", "abbey" or "ancient" gives one group."""
     return [r for r in RECONS if os.path.exists(os.path.join(_STATIC, r["id"], "index.html"))
@@ -366,7 +376,7 @@ def place_block(pid, bi, e):
     about = "".join(f"<p>{bi(a, b)}</p>" for a, b in r["about"])
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a></li>' for t, u in r["srcs"])
     return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D")}</h2>'
-            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp" alt="{e(r["title"][0])}, in 3D" width="1200" height="800" loading="lazy" decoding="async">'
+            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e(r["title"][0])}, in 3D" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
@@ -395,7 +405,7 @@ def near_cards(lat, lon, places, bi, e, within=10):
 
 def cards_one(r, bi, e):
     return (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
-            f'<img src="{TH.thumb(f"recon/{r["id"]}/poster.webp", 400)}" alt="" loading="lazy" decoding="async"></span>'
+            f'<img src="{TH.thumb(f"recon/{r["id"]}/poster.webp", 400)}?v={_pv(r["id"])}" alt="" loading="lazy" decoding="async"></span>'
             f'<span class="p-ico" aria-hidden="true">3D</span>'
             f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
 
