@@ -37,6 +37,8 @@ English headings are in Title Case ("Where These Words Come From"), done by the 
 
 ## Spacing
 
+- **Reading pages on a computer (Ifan, 1 Dec 2026, standing rule):** everything on the page (text, headings, tables, pictures, captions, boxes) widens with the browser, filling the page column up to the menu-bar width. Never put a narrower cap on them (no 40rem / 64ch line limits) in any audit or tidy. Kept in `src/wide_text.css`, guarded by `src/wide_text_rule.py`.
+
 The gap between home page sections is one setting, `--home-gap` near the end of `src/v6.css` (about 56 px on a phone, 112 px on a wide screen). Ifan wants the gaps tight and even: change that value, not single sections.
 
 ## Pictures
