@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Counting pages under a reading time (1 Dec 2026)
+After `CARDS=0 python3 build.py`, run `T=2200 python3 /mnt/project-files/five-minute-tools/measure.py out.json` (T = English words: 2,200 = 10 min, 1,100 = 5 min, 660 = 3 min). It prints, per section, how many English pages fall under T and writes every page's word count to out.json. Use it to answer "how many pages are left" questions instead of reading pages.
 ### Publish alert: one message per outage (1 Dec 2026)
 `tools/publish_watch.py` keys a missed publish by the stuck live commit (`"stuck-" + live[:12]`), not by the newest merge, so one outage is told once in the alert thread however many merges pile up behind it; a new message comes only when the live site moves or a different commit sticks.
 ### Turning Ifan's books into new pages (1 Dec 2026)
