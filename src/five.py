@@ -55,7 +55,17 @@ def append(long, kind, where):
     for k, v in adds(kind).items():
         if k not in long:
             raise SystemExit(f"src/five_*.py: {kind} '{k}' has no write-up in {where} to add to")
-        long[k] = dict(long[k], en=list(long[k]["en"]) + list(v["en"]), cy=list(long[k]["cy"]) + list(v["cy"]))
+        long[k] = dict(long[k], en=_before_more(long[k]["en"], v["en"], "## More to Read"),
+                       cy=_before_more(long[k]["cy"], v["cy"], "## Rhagor i’w Ddarllen"))
+
+
+def _before_more(old, new, head):
+    """Put a top-up before the page's closing "More to Read" links (some castle pages end with them), else at the end."""
+    old = list(old)
+    if head in old:
+        i = old.index(head)
+        return old[:i] + list(new) + old[i:]
+    return old + list(new)
 
 
 def merge(add, kind, en="en", cy="cy"):
