@@ -917,9 +917,9 @@ PLACES = [
 
 PHOTOS = {
     # Caldicot and Candleston: files not yet in photo_files.json; the lead fetches them.
-    "caldicot-castle": ("Caldicot_Castle,_Wales.jpg", "Caldicot Castle, its towers and curtain wall", "Castell Cil-y-coed, ei dyrau a’i lenfur",
+    "caldicot-castle": ("Caldicot Castle, Wales.jpg", "Caldicot Castle, its towers and curtain wall", "Castell Cil-y-coed, ei dyrau a’i lenfur",
                         "Nick (Flickr), CC BY 2.0"),
-    "candleston-castle": ("Candelston_Castle_2009.JPG", "The ruined tower and hall of Candleston Castle", "Tŵr a neuadd adfeiliedig Castell Candleston",
+    "candleston-castle": ("Candelston Castle 2009.JPG", "The ruined tower and hall of Candleston Castle", "Tŵr a neuadd adfeiliedig Castell Candleston",
                           "Thruxton, CC BY 3.0"),
     "oxwich-castle": ("Oxwich_castle_entrance_(1294837).jpg", "The gateway of Oxwich Castle, with the arms of Sir Rice Mansel",
                       "Porth Castell Oxwich, ag arfau Syr Rice Mansel", "Percy Benzie Abery, CC0"),
