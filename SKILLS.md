@@ -109,6 +109,7 @@ Making a card clickable: swap `<article>` for `<a href>` (Symbols, Laws). If the
 - Site-only sentences ("this page", "tap a pin") go in `BOOK_WORDS` in the tool with the book's wording; key dates and people lose the site's evidence labels, `#` heading links and source pop-ups (`plain()`).
 - Age timelines now sort by day and month within a year (`era_page` in `build.py`), so 1282 reads Hawarden, Moel-y-don, Cilmeri.
 - Proofreading lists from Ifan quote the PDF: pdftotext the book, grep each phrase in `src/` (a small script printing 250 characters around each match), and apply all fixes in one assert-once script. A sentence can also sit in other pages (hub reads, photo captions), so fix those too.
+- Recent facts Ifan sends for the book (after the model's knowledge) are checked by web search before they go in; keep only what a source confirms and tell him what was left out. The book drops a ", <year>" ending from a key-date title beside the same year (`key_dates`).
 ### Old books for Tudor gentry pages (1 Dec 2026)
 Pennant's *Tours in Wales* (ed. 1883, archive.org `toursinwales02penn`/`03penn`) and Grosart's *Love's Martyr* (1878) are full text on archive.org (`<id>_djvu.txt`) and reachable from the cloud; good for the Vale of Clwyd gentry (Catrin o Ferain, Lleweni, Bachegraig). A second top-up for a page goes in its own `src/five_ten_<name>.py`; give its headings names the page doesn't already use.
 ### Updating one of Ifan's 3D models (1 Dec 2026)

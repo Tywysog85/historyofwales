@@ -263,7 +263,9 @@ def key_dates(m):
         tm, h3, p = li.find("time") or li.find(class_="tm"), li.find("h3"), li.find("p")   # BC dates use <span class="tm">
         if not (tm and h3):
             continue
-        rows.append(f'<div class="kd"><b>{H.escape(tm.get_text(" ", strip=True))}</b><span><i>{H.escape(plain(h3))}.</i> '
+        yr, ti = tm.get_text(" ", strip=True), plain(h3)
+        ti = re.sub(rf",\s*{re.escape(yr)}$", "", ti)   # "Wales Beat the All Blacks, 2026" beside the year 2026
+        rows.append(f'<div class="kd"><b>{H.escape(yr)}</b><span><i>{H.escape(ti)}.</i> '
                     f'{H.escape(plain(p))}</span></div>')
     return f'<h2 class="sec">Key Dates</h2><div class="kds">{"".join(rows)}</div>'
 
@@ -365,7 +367,7 @@ h2.sec { break-before: page; text-align: center; font-size: 16pt; }
 
 INTRO = """
 <p>The Cymry are one of the oldest peoples of Europe, and Wales is one of its oldest nations. People have lived in this land for more than two hundred thousand years, and the language spoken here today, Cymraeg (Welsh), grew from Brittonic, the speech of the Britons who held the whole Island of Britain before Rome came. This book tells that story from the beginning, in twelve ages.</p>
-<p>It starts in the caves of the Stone Age, where the oldest human remains in Wales were found, and among the builders of the great stone tombs. It goes on through the Britons of the hillforts, the long war against Rome, the saints who carried the faith along the western seas, and the kings who made laws that were fair to women and merciful to the hungry. It follows the princes who held out against the Normans and the English crown for two hundred years, Owain Glyndŵr, who was proclaimed Prince of Wales in 1400 and was never taken, and the Welshman who won the crown of England at Bosworth. Then come the Welsh Bible that taught a nation to read, the revival of the bards and the eisteddfod, the coal and iron that moved the world, and the long fight, still being won, to keep Cymraeg alive.</p>
+<p>It starts in the caves of the Stone Age, where the oldest human remains in Wales were found, and among the builders of the great stone tombs. It goes on through the Britons of the hillforts, the long war against Rome, the saints who carried the faith along the western seas, and the kings whose laws set out the rights of women and offered mercy to the hungry. It follows the princes who held out against the Normans and the English crown for two hundred years, Owain Glyndŵr, who was proclaimed Prince of Wales in 1400 and was never taken, and the Welshman who won the crown of England at Bosworth. Then come the Welsh Bible that taught a nation to read, the revival of the bards and the eisteddfod, the coal and iron that moved the world, and the long fight, still being won, to keep Cymraeg alive.</p>
 <p>Each age has its own chapter. The chapter opens with the story of the age, then gives one or two longer stories that show it at its best. At the end of each chapter are the key dates and the people of the age, so that you can see the whole of it at a glance, and the sources I have used, so that you can follow them for yourself.</p>
 <p>I have written this book from the side of Wales and the Cymry. It is a proud story, and a true one. I hope you enjoy reading it as much as I have enjoyed writing it.</p>
 <p class="sig" style="text-align:right;margin-top:12pt;font-style:italic">Ifan</p>
@@ -395,7 +397,7 @@ def assemble(chapters, pages):
         if chap != last:
             cred.append(f"<h4>{H.escape(chap)}</h4>")
             last = chap
-        cred.append(f"<p>{H.escape(alt)}. {H.escape(who)}. {H.escape(lic)}.</p>")
+        cred.append("<p>" + " ".join(H.escape(s) + ("" if s.endswith(".") else ".") for s in (alt, who, lic)) + "</p>")
     logo = (ROOT / "src/static/icon-512.png").as_uri()
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Twelve Ages of Wales</title><meta name="author" content="Ifan Davies">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
