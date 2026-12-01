@@ -1194,3 +1194,20 @@ D16 = {
     "person-constantine-the-great.html": "Constantine came to Britain in 305 with his father, fought the Picts, and was proclaimed emperor at York in 306. His British story and Wales.",
 }
 T.update(T16); D.update(D16)
+
+# 1 Dec 2026: titles and descriptions for more of the searches people made on Bing.
+T17 = {
+    "person-gwendoline-margaret-davies.html": "Gwendoline and Margaret Davies: the Sisters Who Gave Wales Its Impressionists",
+    "person-richard-vaughan-carbery.html": "Richard Vaughan, Earl of Carbery: Lord of Golden Grove",
+    "person-isaac-roberts.html": "Isaac Roberts: the Welsh Astronomer Who Photographed Andromeda",
+    "person-henry-vaughan.html": "Henry Vaughan, the Silurist: Poet of the Usk",
+    "person-gruffudd-ap-llywelyn.html": "Gruffudd ap Llywelyn (c. 1010–1063): King of All Wales",
+}
+D17 = {
+    "person-gwendoline-margaret-davies.html": "The Davies sisters of Llandinam and Gregynog collected Monet, Renoir and Cézanne and gave them to Wales. Their lives, their art and their gift.",
+    "person-richard-vaughan-carbery.html": "Richard Vaughan, Earl of Carbery, of Golden Grove in the Tywi valley: soldier, Lord President of Wales and patron. His life and his house.",
+    "person-isaac-roberts.html": "Isaac Roberts, born near Denbigh, took the 1888 photograph that showed Andromeda is a spiral. His life, his telescopes and his star pictures.",
+    "person-henry-vaughan.html": "Who was the Silurist? Henry Vaughan of Llansantffraed by the Usk, poet of Silex Scintillans, who named himself after the Silures of his land.",
+    "person-gruffudd-ap-llywelyn.html": "Gruffudd ap Llywelyn, the only king to rule all of Wales: Rhyd-y-groes 1039, Hereford 1055, his wars with the English and his death in 1063.",
+}
+T.update(T17); D.update(D17)
