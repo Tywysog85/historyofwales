@@ -183,6 +183,11 @@ S = {
         note=("The new dating of the Red Lady, “the oldest known ceremonial burial in western Europe”, a young man covered in red ochre.",
               "Dyddio newydd ar Ddynes Goch Paviland, y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop, sef gŵr ifanc wedi’i orchuddio ag ocr coch."),
         url="https://museum.wales/news/404/Origins-in-search-of-Early-Wales/", lang="en"),
+    "cardiff-coal-exchange-2014": dict(
+        short=("Cardiff Council", "Cyngor Caerdydd"), t="Saving the Coal Exchange",
+        by=("Cardiff Council, Cabinet papers, 29 January 2014, p. 17", "Cyngor Caerdydd, papurau’r Cabinet, 29 Ionawr 2014, t. 17"),
+        note=("The council’s report on the Coal Exchange and its story of the first million-pound cheque.", "Adroddiad y cyngor ar y Gyfnewidfa Lo a’i stori am y siec filiwn punt gyntaf."),
+        url="https://cardiff.moderngov.co.uk/Data/Cabinet/20140129/Agenda/Saving%20the%20Coal%20Exchange%20%288.48M%29.pdf#page=17", lang="en"),
     "cadw-caerleon-amph": dict(
         short=("Cadw", "Cadw"), t="Caerleon Roman Amphitheatre",
         by=("Cadw, the Welsh Government’s historic environment service", "Cadw, gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru"),
