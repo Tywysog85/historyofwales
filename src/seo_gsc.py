@@ -1197,7 +1197,7 @@ T.update(T16); D.update(D16)
 
 # 1 Dec 2026: titles and descriptions for more of the searches people made on Bing.
 T17 = {
-    "person-gwendoline-margaret-davies.html": "Gwendoline and Margaret Davies: the Sisters Who Gave Wales Its Impressionists",
+    "person-gwendoline-margaret-davies.html": "Gwendoline and Margaret Davies: the Sisters of Gregynog",
     "person-richard-vaughan-carbery.html": "Richard Vaughan, Earl of Carbery: Lord of Golden Grove",
     "person-isaac-roberts.html": "Isaac Roberts: the Welsh Astronomer Who Photographed Andromeda",
     "person-henry-vaughan.html": "Henry Vaughan, the Silurist: Poet of the Usk",
