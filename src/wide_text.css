@@ -10,3 +10,5 @@
 /* Everything else on every page too (Ifan, 1 Dec 2026: "everything on the page to be able to expand"). Computers only;
    the home page's hero words beside the castle keep their own layout. */
 @media (min-width: 761px) { main :is(h1, h2, h3, h4, p, ul, ol, dl, blockquote, figure, figcaption, table, .lede, .txt, .head, .tn-name, .tl-find, .cset-lead, .hero-credit):not(.hero *) { max-width: none !important } }
+/* The bottom of every page and the Menu too: "Keep up with the site", "Support the Site" and "Diolch" widen with the page (Ifan, 1 Dec 2026). */
+@media (min-width: 761px) { :is(.site-foot, .menu-foot) :is(.follow, .follow-foot, .foot-sup, .foot-tag, p) { max-width: none !important } }

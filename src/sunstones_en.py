@@ -3,7 +3,7 @@
 # paragraph for paragraph: the "## " headings and "!! " pictures must match.
 P = [
     "Five thousand years ago, on Ynys Môn, people built a tomb so that on the longest day of the year the first light of the rising sun would run down its passage and into the dark chamber at its heart. It still happens every June. It is one of the oldest sights in Wales, and it tells us something wonderful about the first farmers of this land: they watched the sky with care, knew the turning points of the year, and built them into stone.[[cite:bcd-cadw,g30-coflein-bcd]]",
-    "|| The proven one | Bryn Celli Ddu on Ynys Môn, built about 3000 BC to face the midsummer sunrise[[cite:sn-burrow-pps]]",
+    "|| The proven one | Bryn Celli Ddu on Ynys Môn: a henge of about 3000 BC, then a passage tomb facing the midsummer sunrise[[cite:sn-burrow-pps]]",
     "|| The Welsh stones of Stonehenge | Bluestones from Mynydd Preseli stand in the great circle that faces the midsummer sunrise and the midwinter sunset[[cite:sn-eh-celestial,st-bluestones]]",
     "|| Still argued over | Waun Mawn, Bedd Arthur and Gors Fawr in the Preseli hills",
     "|| The Welsh words | Heuldro, the turning of the sun; hirddydd haf, the long day of summer; byrddydd gaeaf, the short day of winter",

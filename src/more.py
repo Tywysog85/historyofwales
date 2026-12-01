@@ -241,7 +241,7 @@ EVENTS_MORE = [
   "The Welsh Government sets a goal of a million Welsh speakers by 2050, in a strategy called Cymraeg 2050.",
   "Mae Llywodraeth Cymru yn gosod nod o filiwn o siaradwyr Cymraeg erbyn 2050, mewn strategaeth o’r enw Cymraeg 2050.",0,"","Welsh_language"),
  ("modern",2021,0,0,"05-06","Votes at sixteen","Pleidlais yn un ar bymtheg",
-  "Sixteen and seventeen-year-olds vote in a Senedd election for the first time.",
+  "Sixteen- and seventeen-year-olds vote in a Senedd election for the first time.",
   "Mae pobl ifanc un ar bymtheg ac ail ar bymtheg oed yn pleidleisio mewn etholiad i’r Senedd am y tro cyntaf.",0,"senedd","2021_Senedd_election"),
  ("modern",2022,0,0,"","Back at the World Cup","Yn ôl yng Nghwpan y Byd",
   "Wales plays at the men’s World Cup in Qatar, its first for 64 years, as fans sing ‘Yma o Hyd’.",

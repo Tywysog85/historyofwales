@@ -104,6 +104,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 After a build, measure every English page with `short_reads.words` into a JSON, then walk `_site/en` with BeautifulSoup: inside `<main>`, any `article` or element whose class has `card`, `tile`, `sym`, `tale` or `feat`, with no `<a href>` inside or around it, is a dead card; for linked cards, map `/en/x/y` to `x/y.html` and look up its words (2,200 = 10 min). Result and list: `notes/cards-to-ten.md`.
 Making a card clickable: swap `<article>` for `<a href>` (Symbols, Laws). If the card holds its own button (Castles' "Show on the map"), link the title with a stretched link (`::after { position: absolute; inset: 0 }` on the title link, the card `position: relative`) and lift the button with `position: relative; z-index: 1`. Only link a 10+ minute page; add the rest to the pages dicts (`SYMBOL_PAGES`, `LAW_BOOK_PAGES`, `CS.FEATURED_PAGES`) when they go live.
 
+### Ebook fixes and the EPUB (1 Dec 2026)
+- Fix facts in `src/` (the site and the book share the words), rebuild, then `python3 tools/make_ebook.py`: it now makes the PDF, the EPUB (pandoc, one file per age) and the cover JPEG together.
+- Site-only sentences ("this page", "tap a pin") go in `BOOK_WORDS` in the tool with the book's wording; key dates and people lose the site's evidence labels, `#` heading links and source pop-ups (`plain()`).
+- Age timelines now sort by day and month within a year (`era_page` in `build.py`), so 1282 reads Hawarden, Moel-y-don, Cilmeri.
+### Old books for Tudor gentry pages (1 Dec 2026)
+Pennant's *Tours in Wales* (ed. 1883, archive.org `toursinwales02penn`/`03penn`) and Grosart's *Love's Martyr* (1878) are full text on archive.org (`<id>_djvu.txt`) and reachable from the cloud; good for the Vale of Clwyd gentry (Catrin o Ferain, Lleweni, Bachegraig). A second top-up for a page goes in its own `src/five_ten_<name>.py`; give its headings names the page doesn't already use.
 ### Updating one of Ifan's 3D models (1 Dec 2026)
 Stage only `<id>.html` and `<id>-preview.jpg` from his outputs folder (it also holds many review `.jpg`s), run `tools/add_recon.py`, set `mb=` in `src/recon3d.py`, then test stops alone with `recon_stops_test.js` (big models take ~50 min, so give it a long timeout). Glyndyfrdwy now carries its own Cymraeg words; `tools/recon_cy/glyndyfrdwy.json` still applies on top. Full steps: archive, "Swapping in all of Ifan's edited 3D at once".
 

@@ -70,7 +70,7 @@ P = [
  "Ei harwyddair, gan y bardd T. Gwynn Jones, yw “Byd gwyn fydd byd a gano, gwaraidd fydd ei gerddi fo”.[[cite:g15-llangollen-trophies]] Yn 1955 canodd Luciano Pavarotti ifanc yno yn y côr o Modena a enillodd gystadleuaeth y corau meibion, ac mae mwy na 400,000 o gystadleuwyr o dros 140 o wledydd wedi sefyll ar lwyfan Llangollen.[[cite:g15-bbc-pavarotti,g35-llangollen-history]]",
  "## Yr Eisteddfod heddiw",
  "!! aerial",
- "Heddiw mae’r Eisteddfod Genedlaethol yn denu hyd at 170,000 o ymwelwyr, yr ŵyl deithiol fwyaf o’i bath yn Ewrop yn ôl pob tebyg. Ar y Maes saif y Pafiliwn, cartref y cystadlaethau, ymhlith mwy na mil o ddigwyddiadau, a chynhelir seremonïau’r Orsedd yn yr awyr agored o fewn ei chylch cerrig.[[cite:g41-nation-eisteddfod]] Yn 2024 daeth mwy na 186,000 o bobl i Bontypridd, bron i 40,000 ohonynt ar y diwrnod prysuraf.[[cite:g41-caerphilly-2024]]",
+ "Heddiw mae’r Eisteddfod Genedlaethol yn denu torfeydd mawr, mwy na 186,000 ym Mhontypridd yn 2024, yr ŵyl deithiol fwyaf o’i bath yn Ewrop yn ôl pob tebyg. Ar y Maes saif y Pafiliwn, cartref y cystadlaethau, ymhlith mwy na mil o ddigwyddiadau, a chynhelir seremonïau’r Orsedd yn yr awyr agored o fewn ei chylch cerrig.[[cite:g41-nation-eisteddfod]] Yn 2024 daeth mwy na 186,000 o bobl i Bontypridd, bron i 40,000 ohonynt ar y diwrnod prysuraf.[[cite:g41-caerphilly-2024]]",
  "Ym mis Awst 2026 daeth yr Eisteddfod adref. Cynhaliwyd Eisteddfod y Garreg Las yn Llantwd yn Sir Benfro, lai na phedair milltir o Gastell Aberteifi, 850 mlynedd wedi gŵyl yr Arglwydd Rhys, a cherddodd pyped pum metr o’r Arglwydd Rhys o’i fedd yn Nhyddewi i’w gastell ac ar draws Maes yr Eisteddfod.[[cite:g07-gov-850,g07-lottery-puppet]]",
  "!! puppet",
  "## Ble bu’r Eisteddfod, flwyddyn wrth flwyddyn",

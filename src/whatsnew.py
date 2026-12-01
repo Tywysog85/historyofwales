@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Catrin o Ferain, the Mother of Wales, told in full", "Catrin o Ferain, Mam Cymru, yn llawn",
+     "Catrin of Berain now a ten-minute read in English and Cymraeg: her line from Marchweithian, Lord of Is-aled, Clough’s brick house of Bach-y-graig with its six storeys, ‘Efe a aeth yn Clough’, her portrait at Lleweni with a lock of Clough’s hair, and Sir John Salusbury the Strong.",
+     "Catrin o Ferain yn ddarlleniad deg munud yn Saesneg a Chymraeg: ei llinach o Farchweithian, Arglwydd Is-aled, tŷ brics Clough ym Machegraig a’i chwe llawr, ‘Efe a aeth yn Clough’, ei phortread yn Lleweni â chudyn o wallt Clough, a Syr John Salusbury y Cryf.",
+     "person-catrin-o-ferain.html"),
     ("2026-12-01", "Dinas Newydd, 921, told in full", "Gwaith Dinas Newydd, 921, yn llawn",
      "A ten-minute read in English and Cymraeg on the battle of Dinas Newydd in 921: the house of Rhodri, Bishop Cyfeiliog ransomed, the English fort at the mouth of the Clwyd, and the kingdom of Hywel Dda that followed.",
      "Darlleniad deg munud yn Saesneg a Chymraeg am Waith Dinas Newydd yn 921: tŷ Rhodri, pridwerth yr Esgob Cyfeiliog, caer y Saeson yn aber Clwyd, a theyrnas Hywel Dda a ddilynodd.",

@@ -203,7 +203,7 @@ PEOPLE = [
     "Welsh tradition holds that it was one of Rhys’s men who struck down Richard III. Henry knighted him on the field. He served the Tudors for forty years, ruled south Wales for the crown, and in 1507 held a great tournament at Carew Castle, the last of its kind in Britain."],
    ["Rhys ap Thomas o Ddinefwr a Chaeriw oedd y gŵr grymusaf yn ne-orllewin Cymru (Dyfed). Pan laniodd Harri Tudur ym Mae’r Felin yn Awst 1485, cododd Rhys ei wŷr a gorymdeithio i fyny drwy Gymru i ymuno ag ef yn y Trallwng, a’i fyddin ef oedd rhan gryfaf llu Harri.",
     "Yn ôl traddodiad Cymru, un o wŷr Rhys a drawodd Richard III i lawr. Urddodd Harri ef yn farchog ar y maes. Gwasanaethodd y Tuduriaid am ddeugain mlynedd, rheoli de Cymru dros y goron, ac yn 1507 cynnal twrnamaint mawr yng Nghastell Caeriw, yr olaf o’i fath ym Mhrydain."]),
- P("john-price", "tudor", "1502–1555", "Sir John Price", "Syr John Prys", "Printer of the first Welsh book", "Argraffydd y llyfr Cymraeg cyntaf", "John_Prise", "learning",
+ P("john-price", "tudor", "1502–1555", "Sir John Price", "Syr John Prys", "Author of the first Welsh book", "Awdur y llyfr Cymraeg cyntaf", "John_Prise", "learning",
    "Scholar from Brecon who published the first book ever printed in Welsh, Yny lhyvyr hwnn, in 1546, and defended the history of the Britons.",
    "Ysgolhaig o Aberhonddu a gyhoeddodd y llyfr cyntaf erioed a argraffwyd yn Gymraeg, Yny lhyvyr hwnn, yn 1546, ac a amddiffynnodd hanes y Brythoniaid.",
    ["John Prys, of Brecon, was a lawyer and royal official who collected old Welsh manuscripts as the monasteries were closed and so saved many of them.",

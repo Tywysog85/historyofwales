@@ -10,7 +10,7 @@ Only pictures whose licence allows selling are used: public domain, CC0, CC BY a
 Anything NC, ND or unknown is left out. Ifan's own scene is the cover.
 Chromium (Playwright) prints the HTML to PDF; a first pass finds each chapter's page for the contents.
 """
-import json, os, re, subprocess, sys, html as H
+import json, os, re, shutil, subprocess, sys, html as H
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
 
@@ -140,11 +140,38 @@ class Notes:
         return f'<section class="notes"><h3>Sources</h3><ol>{li}</ol></section>'
 
 
+# Sentences that only make sense on the website, and what the book says instead ("" drops them)
+BOOK_WORDS = {
+    "This page is the way in. It tells the whole story in brief, with the people and the places, and points on to my three longer reads and to the eight battle pages, each of which tells one fight in full.":
+        "The war divided Wales unevenly. Much of the country stood for the king, while Pembroke and Tenby held out for Parliament.",
+    "The story of Iolo is told in full in his own long read.": "The story of Iolo is told in full earlier in this chapter.",
+    " Each place with a page of its own on this site is a link.": "",
+    " On the map each town has one pin, with the years it has welcomed the festival; tap a pin to see them.": "",
+    " A town with a page on this site is a link.": "",
+    ". Outside Wales, so not on the map.": ". Outside Wales.",
+}
+
+
+def book_words(html):
+    for a, b in BOOK_WORDS.items():
+        html = html.replace(a, b)
+    return html
+
+
+def plain(el):
+    """Text of a card line without the site's evidence labels, hidden helper text and source pop-ups."""
+    if el is None:
+        return ""
+    for x in el.select(".evi, .vh, .cite-w, .cite-pop, button, .h-link"):
+        x.decompose()
+    return re.sub(r"\s+([.,;:)])", r"\1", el.get_text(" ", strip=True))
+
+
 def clean(node, notes, d, chap, demote=0):
     """The readable part of a site section as book HTML."""
     for sel in ["button", "noscript", "nav", "aside", "svg", "script", "style", ".listen", ".no-print", ".share-row",
                 ".l-links", ".vh", ".evi", ".byline", ".sup-by-p", ".crumbs", ".rw-mapfig", ".s-grid", ".pager", "details",
-                ".mentions-box", "p.span"]:
+                ".mentions-box", "p.span", ".h-link", "a.wl"]:
         for x in node.select(sel):
             x.decompose()
     for w in node.select(".cite-w"):
@@ -176,7 +203,7 @@ def clean(node, notes, d, chap, demote=0):
     for p in node.find_all("p"):
         if not p.get_text(strip=True) and not p.find("img"):
             p.decompose()
-    return node.decode_contents()
+    return book_words(node.decode_contents())
 
 
 def age_chapter(i, aid, reads):
@@ -233,11 +260,11 @@ def key_dates(m):
         return ""
     rows = []
     for li in ol.find_all("li", recursive=False):
-        tm, h3, p = li.find("time"), li.find("h3"), li.find("p")
+        tm, h3, p = li.find("time") or li.find(class_="tm"), li.find("h3"), li.find("p")   # BC dates use <span class="tm">
         if not (tm and h3):
             continue
-        rows.append(f'<div class="kd"><b>{H.escape(tm.get_text(" ", strip=True))}</b><span><i>{H.escape(h3.get_text(" ", strip=True))}.</i> '
-                    f'{H.escape(p.get_text(" ", strip=True)) if p else ""}</span></div>')
+        rows.append(f'<div class="kd"><b>{H.escape(tm.get_text(" ", strip=True))}</b><span><i>{H.escape(plain(h3))}.</i> '
+                    f'{H.escape(plain(p))}</span></div>')
     return f'<h2 class="sec">Key Dates</h2><div class="kds">{"".join(rows)}</div>'
 
 
@@ -251,10 +278,10 @@ def people(m):
         if not h3:
             continue
         dt, epi, p = a.find(class_="dates"), a.find(class_="epi"), a.find("p")
-        rows.append(f'<div class="pp"><p><b>{H.escape(h3.get_text(" ", strip=True))}</b>'
-                    f'{" (" + H.escape(dt.get_text(" ", strip=True)) + ")" if dt else ""}'
-                    f'{". <i>" + H.escape(epi.get_text(" ", strip=True)) + "</i>" if epi else ""}. '
-                    f'{H.escape(p.get_text(" ", strip=True)) if p else ""}</p></div>')
+        rows.append(f'<div class="pp"><p><b>{H.escape(plain(h3))}</b>'
+                    f'{" (" + H.escape(plain(dt)) + ")" if dt else ""}'
+                    f'{". <i>" + H.escape(plain(epi)) + "</i>" if epi else ""}. '
+                    f'{H.escape(plain(p))}</p></div>')
     return f'<h2 class="sec">People of the Age</h2><div class="pps">{"".join(rows)}</div>'
 
 
@@ -407,6 +434,32 @@ def set_info(pdf_path):
         w.write(f)
 
 
+def make_epub(book_html, epub_path, cover_jpg):
+    """The same book as an EPUB (Kindle, Apple Books, Kobo) with pandoc: one file per age, the cover as the cover."""
+    s = BeautifulSoup(book_html, "html.parser")
+    for sel in [".cover", ".toc", ".mark", ".title-page img", "style", "link"]:
+        for x in s.select(sel):
+            x.decompose()
+    for img in s.find_all("img"):
+        img["src"] = img["src"].replace("file://", "")
+    for h in s.select(".lr-t, h2.sec"):
+        h.name = "h2"
+    for kd in s.select("div.kd"):
+        kd.name = "p"
+    for box in s.find_all(["section", "div"]):   # pandoc only splits on headings that are not inside a box
+        box.unwrap()
+    src = WORK / "epub.html"
+    src.write_text(str(s), encoding="utf-8")
+    css = WORK / "epub.css"
+    css.write_text("body{font-family:serif;line-height:1.45} h1,h2,h3{font-family:serif;color:#1d2b44} "
+                   "p{margin:0 0 .5em} figure{margin:1em 0;text-align:center} img{max-width:100%} "
+                   "figcaption{font-size:.85em;font-style:italic;color:#555} .ageno{text-transform:uppercase;letter-spacing:.2em;color:#8a1c1c;text-align:center} "
+                   ".opener h1,.dates,.lede{text-align:center} .kd b{color:#8a1c1c;margin-right:.4em} .notes{font-size:.85em}", encoding="utf-8")
+    subprocess.run(["pandoc", str(src), "-f", "html", "-t", "epub3", "-o", str(epub_path), "--split-level=1", "--toc", "--toc-depth=1",
+                    f"--epub-cover-image={cover_jpg}", f"--css={css}", "--metadata", "title=The Twelve Ages of Wales",
+                    "--metadata", "author=Ifan Davies", "--metadata", "lang=en-GB"], check=True)
+
+
 def main():
     WORK.mkdir(parents=True, exist_ok=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -420,6 +473,10 @@ def main():
     h.write_text(final, encoding="utf-8")
     render(h, OUT)
     set_info(OUT)
+    cover = WORK / "cover.jpg"
+    subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-r", "200", "-jpeg", "-singlefile", str(OUT), str(cover)[:-4]], check=True)
+    make_epub(final, OUT.with_suffix(".epub"), cover)
+    shutil.copy(cover, OUT.with_name(OUT.stem + "-cover.jpg"))
     print("pictures used:", len(credits_all), "->", OUT)
 
 

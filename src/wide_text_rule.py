@@ -13,6 +13,7 @@ MUST = [
     ":root :is(.prose, .story) > :is(p, ul, ol, blockquote, figure, h2, h3) { max-width: none !important }",
     ":root .prose table.kv { width: 100% !important; max-width: none !important }",
     "main :is(h1, h2, h3, h4, p, ul, ol, dl, blockquote, figure, figcaption, table, .lede, .txt, .head, .tn-name, .tl-find, .cset-lead, .hero-credit):not(.hero *) { max-width: none !important }",
+    "@media (min-width: 761px) { :is(.site-foot, .menu-foot) :is(.follow, .follow-foot, .foot-sup, .foot-tag, p) { max-width: none !important } }",
 ]
 
 

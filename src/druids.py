@@ -69,7 +69,7 @@ STORY = dict(id="druids", era="ancient", art="dolmen", mins=17,
          ("laws.html", "The Laws of Hywel Dda", "Cyfraith Hywel Dda")],
   en="The Druids: when Europe came to Britain to learn",
   cy="Y Derwyddon: pan ddaeth Ewrop i Brydain i ddysgu",
-  sumEn="Julius Caesar wrote that the learning of the Druids was believed to have begun in Britain, and that those who wished to master it crossed the sea to study it here. They were the teachers, judges, philosophers and keepers of memory of the Britons; they trained for up to twenty years and kept their learning by memory.",
+  sumEn="Julius Caesar wrote that the learning of the Druids was believed to have begun in Britain, and that those who wished to master it crossed the sea to study it here. They were the teachers, judges, philosophers and keepers of memory of the Britons; they trained for up to twenty years and learnt their verses by heart, passing them on by word of mouth.",
   sumCy="Ysgrifennodd Iŵl Cesar y credid mai ym Mhrydain y dechreuodd dysg y Derwyddon, a bod y rhai a fynnai ei meistroli yn croesi’r môr i’w hastudio yma. Hwy oedd athrawon, barnwyr, athronwyr a cheidwaid cof y Brythoniaid; buont yn hyfforddi am hyd at ugain mlynedd a chadw eu dysg ar gof.",
   pEn=[
    "Two thousand years ago, long before Oxford or Paris, there was a place in Europe where the young went to finish their learning. It was this island. The man who tells us so was no friend of the Britons: he was Julius Caesar, who came here with his legions in 55 and 54 BC. In his book on the war in Gaul he wrote that the teaching of the Druids was believed to have begun in Britain, and that those who wished to know it more thoroughly generally crossed the sea to learn it here.[[cite:dr-caesar]]",
