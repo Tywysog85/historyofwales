@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Saint pages at five minutes, and saints known only by a name (1 Dec 2026)
+Saint pages must pass the five-minute build check (1,100 English words), so the helper brief (`/mnt/project-files/work/saints-research/BRIEF.md`, lessons 30 Nov and 1 Dec) asks for 1,150 with sourced context: the church, parish and place-name, family from Bonedd y Saint and the kin's churches, the well, feast customs, the kingdom of the time, and neighbouring saints. A saint known only by a name (Ifan, 30 Nov) gets a section on a family or area page instead (e.g. `tyfodwg` with Tudwg), marked `shared <page id>` in `notes/saints-master.md`. Welsh quotation marks go only round real Welsh source words. Word counter: `cd src && PYTHONPATH=. python3 .../wc_saint.py saintpages_06a`.
 ### YesCymru News switched on (1 Dec 2026)
 YesCymru agreed to their headlines (1 Dec); moved off the forum the same day to the What's New page ("From YesCymru", six) and a three-headline box before "Read next" on the Senedd and devolution pages (`NEWS_PAGES`, `news_box` in `src/forum.py`). `src/forum.py` reads both feeds at build time, `https://www.yes.cymru/latest.rss` for English pages and `https://cy.yes.cymru/latest.rss` for Welsh ones (saved copy `src/yescymru_news.json`, keys `items` and `items_cy`); headlines whose title or address says Celt/Geltaidd are dropped. `YESCYMRU_NEWS=0` hides the block.
 ### School trails and quizzes (1 Dec 2026)

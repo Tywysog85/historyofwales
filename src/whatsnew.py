@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Twenty more saints of Wales", "Ugain yn rhagor o saint Cymru",
+     "Twenty more saints have five-minute pages in English and Welsh, with their family, churches, wells and feast days: among them Cwyfen of the church in the sea at Llangwyfan, Gwenfaen of Rhoscolyn, Cynllo of Maelienydd, Tegwyn of Llandecwyn, Rhychwyn of Llanrhychwyn, Gwyndaf Hen, and Tyfodwg with his son Tudwg.",
+     "Mae gan ugain yn rhagor o saint dudalennau pum munud yn Saesneg a Chymraeg, gyda’u teulu, eu heglwysi, eu ffynhonnau a’u gwyliau: yn eu plith Cwyfen o’r eglwys yn y môr yn Llangwyfan, Gwenfaen o Rosgolyn, Cynllo o Faelienydd, Tegwyn o Landecwyn, Rhychwyn o Lanrhychwyn, Gwyndaf Hen, a Thyfodwg gyda’i fab Tudwg.",
+     "person-cwyfen.html"),
     ("2026-12-01", "Gruffudd ap Llywelyn, the Silurist and four more lives", "Gruffudd ap Llywelyn, y Silurist a phedwar bywyd arall",
      "Ten-minute reads in English and Cymraeg: Gruffudd ap Llywelyn, the only king of all Wales; Henry Vaughan, the Silurist poet of the Usk; Isaac Roberts of Denbigh, who photographed Andromeda in 1888; Gwendoline and Margaret Davies of Gregynog and their gift of art to Wales; and Richard Vaughan, Earl of Carbery, lord of Golden Grove.",
      "Darlleniadau deg munud yn Saesneg a Chymraeg: Gruffudd ap Llywelyn, unig frenin Cymru gyfan; Henry Vaughan, bardd Silurist glannau Wysg; Isaac Roberts o Ddinbych, a dynnodd lun Andromeda yn 1888; Gwendoline a Margaret Davies o Gregynog a’u rhodd o gelf i Gymru; a Richard Vaughan, Iarll Carbery, arglwydd y Gelli Aur.",
@@ -1957,6 +1961,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-cwyfen.html": ['people/cwyfen', 'people/cynfor', 'people/bach-sant', 'people/gwyndaf-hen', 'people/efrddyl', 'people/serigi', 'people/rhychwyn', 'people/cynllo', 'people/tegwyn', 'people/erbin', 'people/cynfran', 'people/peirio', 'people/madog-ab-gildas', 'people/gwynin', 'people/bleiddian', 'people/alleccus', 'people/glywys-cernyw', 'people/gwenfaen', 'people/tyfodwg'],
     "person-peblig.html": ['people/sadwrn-farchog', 'people/noethon', 'people/llonio', 'people/cyfelach', 'people/madrun', 'people/afan-buellt', 'people/ceidio', 'people/peblig', 'people/ismael', 'people/sawyl', 'people/sant-ab-ceredig', 'people/caffo', 'people/tegiwg', 'people/cymorth', 'people/nefydd', 'people/aelrhiw', 'people/saeran', 'people/llywelyn-sant', 'people/merin', 'people/elaeth', 'people/edwen', 'people/cado', 'people/lleuci', 'people/caemen'],
     "text-canu-heledd.html": ['texts/canu-heledd', 'texts/pen-urien', 'texts/llywarch-a-maen', 'texts/lluest-cadwallon', 'texts/anrheg-urien'],
     "text-preiddeu-annwfn.html": ['texts/preiddeu-annwfn', 'texts/cad-goddau', 'texts/armes-prydein-fawr', 'texts/armes-prydein-fechan', 'texts/prif-gyfarch-taliesin', 'texts/cadair-teyrnon', 'texts/cadair-ceridwen', 'texts/edmyg-dinbych', 'texts/trawsganu-cynan-garwyn', 'texts/marwnad-cunedda', 'texts/marwnad-uthr-pendragon', 'texts/marwnad-dylan', 'texts/mabgyfreu-taliesin', 'texts/gwawd-lludd-y-mawr', 'texts/ymarwar-lludd-bychan', 'texts/cerdd-am-feib-llyr'],
