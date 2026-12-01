@@ -17,10 +17,11 @@ import urllib.request
 
 g = {}
 HERE = os.path.dirname(os.path.abspath(__file__))
-FEED = "https://www.yes.cymru/latest.rss"
+FEEDS = {"en": "https://www.yes.cymru/latest.rss", "cy": "https://cy.yes.cymru/latest.rss"}   # YesCymru's own feeds, English and Cymraeg
 SAVED = os.path.join(HERE, "yescymru_news.json")
-# Off until YesCymru agrees to the headlines (permission email, 30 Nov 2026); YESCYMRU_NEWS=1 shows it for a preview build
-NEWS_ON = os.environ.get("YESCYMRU_NEWS", "0") == "1"
+# YesCymru agreed to their headlines on the site (Bronwen, YesCymru, 1 Dec 2026); YESCYMRU_NEWS=0 hides the block
+NEWS_ON = os.environ.get("YESCYMRU_NEWS", "1") != "0"
+_CELT = re.compile(r"celt|gelt|ngelt|chelt", re.I)   # headlines calling the Cymry Celtic are left out (EDITORIAL.md)
 
 CATS = [("ask", "Ask a History Question", "Gofyn Cwestiwn Hanes", "Something you have always wondered about the past of Wales, from the Britons to the miners."),
         ("family", "Family and Local History", "Hanes Teulu a Hanes Lleol", "Your Welsh family, your village, your chapel, the old names of your fields."),
@@ -88,8 +89,8 @@ def api():
     return (os.environ.get("FORUM_URL") or os.environ.get("LEADERBOARD_URL") or "").strip().rstrip("/")
 
 
-def _fetch_feed():
-    req = urllib.request.Request(FEED, headers={"User-Agent": "historyofwales.cymru headlines"})
+def _fetch_feed(lang):
+    req = urllib.request.Request(FEEDS[lang], headers={"User-Agent": "historyofwales.cymru headlines"})
     with urllib.request.urlopen(req, timeout=8) as r:
         x = r.read().decode("utf-8", "replace")
     import email.utils
@@ -104,18 +105,20 @@ def _fetch_feed():
     return out
 
 
-def headlines(n=6):
-    """The newest YesCymru headlines: [{t, u, d}], from the feed or the saved copy. Only links on yes.cymru are kept."""
+def headlines(lang="en", n=6):
+    """The newest YesCymru headlines in one language: [{t, u, d}], from the feed or the saved copy. Only links on
+    yes.cymru (or cy.yes.cymru) are kept."""
     items = []
     if os.environ.get("YESCYMRU_FETCH", "1") != "0":
         try:
-            items = _fetch_feed()
+            items = _fetch_feed(lang)
         except Exception as ex:   # no network, or the feed is down: use the saved copy
-            print(f"YesCymru News: feed not reached ({type(ex).__name__}); using src/yescymru_news.json")
+            print(f"YesCymru News ({lang}): feed not reached ({type(ex).__name__}); using src/yescymru_news.json")
     if not items and os.path.exists(SAVED):
         with open(SAVED, encoding="utf-8") as fh:
-            items = json.load(fh).get("items", [])
-    items = [i for i in items if re.match(r"^https://(www\.)?yes\.cymru/", i.get("u", "")) and "celt" not in i.get("t", "").lower()]
+            items = json.load(fh).get("items" if lang == "en" else "items_cy", [])
+    items = [i for i in items if re.match(r"^https://(www\.|cy\.)?yes\.cymru/", i.get("u", ""))
+             and not _CELT.search(i.get("t", "") + " " + i.get("u", ""))]
     return items[:n]
 
 
@@ -131,18 +134,25 @@ def _date(iso):
 def news_block():
     """The YesCymru News list: headline links out to yes.cymru, nothing copied."""
     bi, e = g["bi"], g["e"]
-    items = headlines()
-    if not NEWS_ON or not items:
+    if not NEWS_ON:
         return ""
-    li = ""
-    for i in items:
-        de, dc = _date(i.get("d", ""))
-        li += (f'<li><a href="{e(i["u"])}" target="_blank" rel="noopener"><time datetime="{e(i.get("d", ""))}">{bi(de, dc)}</time>'
-               f'<b lang="en">{e(i["t"])}</b></a></li>')
+    lists = ""
+    for lang in ("en", "cy"):
+        items = headlines(lang) or (headlines("en") if lang == "cy" else [])   # Welsh feed down and no copy: the English headlines
+        if not items:
+            return ""
+        li = ""
+        for i in items:
+            de, dc = _date(i.get("d", ""))
+            tl = "cy" if "//cy." in i["u"] else "en"
+            li += (f'<li><a href="{e(i["u"])}" target="_blank" rel="noopener"><time datetime="{e(i.get("d", ""))}">{de if lang == "en" else dc}</time>'
+                   f'<b lang="{tl}">{e(i["t"])}</b></a></li>')
+        lists += f'<ul class="yn-list l-{lang}" lang="{lang}">{li}</ul>'
     note = bi("The latest headlines from YesCymru’s own news page. Each one opens the full story on yes.cymru.",
               "Penawdau diweddaraf tudalen newyddion YesCymru ei hun. Mae pob un yn agor y stori lawn ar yes.cymru.")
-    more = f'<a class="btn" href="https://www.yes.cymru/latest" target="_blank" rel="noopener">{bi("All YesCymru news", "Holl newyddion YesCymru")} →</a>'
-    return f'<ul class="yn-list">{li}</ul><p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+    more = (f'<a class="btn l-en" lang="en" href="https://www.yes.cymru/latest" target="_blank" rel="noopener">All YesCymru news →</a>'
+            f'<a class="btn l-cy" lang="cy" href="https://cy.yes.cymru/latest" target="_blank" rel="noopener">Holl newyddion YesCymru →</a>')
+    return f'{lists}<p class="yn-note">{note}</p><p class="more-row">{more}</p>'
 
 
 def page():

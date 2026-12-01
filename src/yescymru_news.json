@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "items": [
   {
    "t": "Urgent demo against Burnham blocking powers for Wales",
@@ -59,6 +59,68 @@
   {
    "t": "A Majority for Independence Is Within Reach - New Survation Poll",
    "u": "https://www.yes.cymru/arolwg_barn_awst_2026",
+   "d": "2026-09-11"
+  }
+ ],
+ "items_cy": [
+  {
+   "t": "Demo brys yn erbyn Burnham yn rhwystro pwerau i Gymru",
+   "u": "https://cy.yes.cymru/urgent_demo_against_burnham",
+   "d": "2026-11-24"
+  },
+  {
+   "t": "YesCymru yn condemnio Burnham wrth iddo wrthod grymoedd pellach i Gymru",
+   "u": "https://cy.yes.cymru/yescymru_condemns_burnham",
+   "d": "2026-11-20"
+  },
+  {
+   "t": "YesCymru yn ymuno ag ymgyrchwyr o Iwerddon a’r Alban mewn uwchgynhadledd Partneriaeth Geltaidd yn Nulyn",
+   "u": "https://cy.yes.cymru/celtic_partnership_summit_in_dublin",
+   "d": "2026-11-17"
+  },
+  {
+   "t": "YesCymru yn croesawu Comisiwn Cenedlaethol Cymru ond yn galw am lwybr clir tuag at refferendwm annibyniaeth",
+   "u": "https://cy.yes.cymru/clear_path_towards_independence_referendum",
+   "d": "2026-11-10"
+  },
+  {
+   "t": "A Fydd Addewid £14 Biliwn San Steffan ar gyfer Rheilffyrdd Cymru yn Cymryd 467 Mlynedd i'w Gyflawni?",
+   "u": "https://cy.yes.cymru/14_biliwn_rheilffyrdd_467_mlynedd",
+   "d": "2026-10-29"
+  },
+  {
+   "t": "YesCymru a YesBreizh yn Cyhoeddi Partneriaeth",
+   "u": "https://cy.yes.cymru/yescymru_and_yesbreizh_strengthen_ties",
+   "d": "2026-10-27"
+  },
+  {
+   "t": "Fideos a Lluniau: Gorymdaith Annibyniaeth Aberystwyth",
+   "u": "https://cy.yes.cymru/lluniau_fideos_aber2026",
+   "d": "2026-10-01"
+  },
+  {
+   "t": "8,000 yn Gorymdeithio dros Annibyniaeth yn Aberystwyth",
+   "u": "https://cy.yes.cymru/8000_march_for_welsh_independence",
+   "d": "2026-09-26"
+  },
+  {
+   "t": "Uwchgynhadledd y Cenhedloedd Celtaidd ar Hunanbenderfyniad",
+   "u": "https://cy.yes.cymru/celtic_nations_summit_on_self_determination",
+   "d": "2026-09-25"
+  },
+  {
+   "t": "Rhun ap Iorwerth i Siarad yng Ngorymdaith Annibyniaeth Aberystwyth",
+   "u": "https://cy.yes.cymru/datganiad_rhun_gorymdaith_aber",
+   "d": "2026-09-16"
+  },
+  {
+   "t": "YesCymru yn Croesawu Memorandwm Caerdydd ar Hawl Cymru i Hunan-benderfyniad",
+   "u": "https://cy.yes.cymru/datganiad_memorandwm",
+   "d": "2026-09-14"
+  },
+  {
+   "t": "Mwyafrif dros Annibyniaeth o Fewn Cyrraedd - Arolwg Barn Newydd",
+   "u": "https://cy.yes.cymru/arolwg_barn_awst_2026",
    "d": "2026-09-11"
   }
  ]
