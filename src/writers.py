@@ -152,41 +152,9 @@ LONG["nennius"] = (
 
 # ---------------------------------------------------------------- Asser
 
-LONG["asser"] = (
- ["Asser was a monk and scholar of St Davids who became the friend and teacher of Alfred the Great, King of Wessex, and wrote the first life ever written of an English king. A Welshman wrote the story of England’s most famous king, and the learning of St Davids helped to revive learning in England.",
-  "|| Home | The monastery of St Davids, Mynyw, in Dyfed",
-  "|| Kinsman | Nobis, Bishop of St Davids",
-  "|| Called to Wessex | About 885, by King Alfred",
-  "|| Book | The Life of King Alfred, written in 893",
-  "|| Later | Bishop of Sherborne",
-  "|| Died | 908 or 909",
-  "## The call from Alfred",
-  "Asser grew up and was trained at St Davids, where his kinsman Nobis was bishop. His learning was known far beyond Wales, and around 885 King Alfred sent for him. Alfred wanted to bring back the learning that the long wars with the Danes had destroyed in England, and he gathered round him the best scholars he could find.",
-  "Asser tells the story himself. They met at Dean in Sussex, and the king asked him to leave everything in Wales and join his household. Asser would not leave St Davids without the consent of his brothers there, and in the end he agreed to spend half of every year with the king and half at home. The monks of St Davids gave their blessing, Asser writes, because they hoped that the friendship of so great a king would protect their church.",
-  "## Teacher to a king",
-  "For years he read with Alfred, day and night, and helped him with his own great work of turning the best books of the age into English. Asser tells how one day the king, listening to a passage he liked, asked Asser to write it into the little book he carried everywhere, and how from that day Alfred began to read and translate Latin for himself.",
-  "## The Life of King Alfred",
-  "In 893 Asser wrote the Life of King Alfred, the first biography of an English king. It tells of Alfred’s childhood, of his long struggle against the Danes, of his laws, his buildings and his love of books, and it is still the main source for his life.",
-  "Asser wrote as a Welshman. He gives the British names of English places: Nottingham, he says, is called in the British tongue Tig Guocobauc, the house of caves. And he tells how the kings of Wales came to Alfred: Hyfaidd of Dyfed, Elisedd of Brycheiniog, Hywel ap Rhys of Glywysing, Brochfael and Ffernfael of Gwent, and at last Anarawd, son of Rhodri Mawr, whom Alfred received with honour and great gifts.[[cite:asser-giles]]",
-  "## Bishop of Sherborne",
-  "Alfred rewarded him with the monasteries of Congresbury and Banwell, then Exeter, and in the end made him Bishop of Sherborne. He died in 908 or 909, a son of St Davids who had served one of the great kings of Europe and written his story. Every life of Alfred written since begins with Asser."],
- ["Mynach ac ysgolhaig o Dyddewi oedd Asser a ddaeth yn gyfaill ac yn athro i Alffred Fawr, Brenin Wessex, ac a ysgrifennodd y cofiant cyntaf erioed i frenin o Sais. Cymro a ysgrifennodd hanes brenin enwocaf Lloegr, a helpodd dysg Tyddewi i adfywio dysg yn Lloegr.",
-  "|| Cartref | Mynachlog Tyddewi, Mynyw, yn Nyfed",
-  "|| Câr | Nobis, Esgob Tyddewi",
-  "|| Galwyd i Wessex | Tua 885, gan y Brenin Alffred",
-  "|| Llyfr | Buchedd y Brenin Alffred, a ysgrifennwyd yn 893",
-  "|| Wedyn | Esgob Sherborne",
-  "|| Bu farw | 908 neu 909",
-  "## Galwad Alffred",
-  "Magwyd a hyfforddwyd Asser yn Nhyddewi, lle’r oedd ei gâr Nobis yn esgob. Roedd ei ddysg yn hysbys ymhell y tu hwnt i Gymru, a thua 885 anfonodd y Brenin Alffred amdano. Roedd Alffred am adfer y ddysg a ddinistriwyd yn Lloegr gan y rhyfeloedd hir â’r Daniaid, a chasglodd o’i gwmpas yr ysgolheigion gorau y gallai eu cael.",
-  "Mae Asser yn adrodd yr hanes ei hun. Cyfarfuant yn Dean yn Sussex, a gofynnodd y brenin iddo adael popeth yng Nghymru ac ymuno â’i lys. Ni fynnai Asser adael Tyddewi heb ganiatâd ei frodyr yno, ac yn y diwedd cytunodd i dreulio hanner pob blwyddyn gyda’r brenin a hanner gartref. Rhoddodd mynachod Tyddewi eu bendith, medd Asser, am eu bod yn gobeithio y byddai cyfeillgarwch brenin mor fawr yn amddiffyn eu heglwys.",
-  "## Athro i frenin",
-  "Am flynyddoedd bu’n darllen gydag Alffred, ddydd a nos, a’i helpu gyda’i waith mawr ei hun o droi llyfrau gorau’r oes i’r Saesneg. Mae Asser yn adrodd sut, un diwrnod, y gofynnodd y brenin, wrth wrando ar ddarn a hoffai, i Asser ei ysgrifennu yn y llyfr bach a gariai i bobman, a sut o’r diwrnod hwnnw y dechreuodd Alffred ddarllen a chyfieithu Lladin ei hun.",
-  "## Buchedd y Brenin Alffred",
-  "Yn 893 ysgrifennodd Asser Fuchedd y Brenin Alffred, y cofiant cyntaf i frenin o Sais. Mae’n adrodd am blentyndod Alffred, am ei frwydr hir yn erbyn y Daniaid, am ei gyfreithiau, ei adeiladau a’i gariad at lyfrau, a dyma’r brif ffynhonnell am ei fywyd o hyd.",
-  "Ysgrifennai Asser fel Cymro. Mae’n rhoi enwau Brythoneg lleoedd yn Lloegr: gelwir Nottingham, meddai, yn yr iaith Frythoneg yn Tig Guocobauc, tŷ’r ogofâu. Ac mae’n adrodd sut y daeth brenhinoedd Cymru at Alffred: Hyfaidd o Ddyfed, Elisedd o Frycheiniog, Hywel ap Rhys o Glywysing, Brochfael a Ffernfael o Went, ac yn y diwedd Anarawd, mab Rhodri Mawr, a dderbyniodd Alffred ag anrhydedd a rhoddion mawr.[[cite:asser-giles]]",
-  "## Esgob Sherborne",
-  "Gwobrwyodd Alffred ef â mynachlogydd Congresbury a Banwell, yna Caerwysg, ac yn y diwedd fe’i gwnaeth yn Esgob Sherborne. Bu farw yn 908 neu 909, mab i Dyddewi a fu’n gwasanaethu un o frenhinoedd mawr Ewrop ac a ysgrifennodd ei hanes. Mae pob buchedd i Alffred a ysgrifennwyd ers hynny yn dechrau gydag Asser."])
+# Asser's whole life, rewritten as one story (Ifan, 1 December 2026): src/asser_life.py
+import asser_life as _asser_life  # noqa: E402
+LONG["asser"] = (_asser_life.EN, _asser_life.CY)
 
 # ---------------------------------------------------------------- Geoffrey of Monmouth
 
@@ -529,3 +497,4 @@ CITES = {
               "Yna yr ymladdodd Arthur fawrfrydig, gyda holl frenhinoedd a llu Prydain, yn erbyn y Saeson, hyd at fryn Baddon. Y beirdd cyntaf: Talhaearn Tad Awen, Aneirin, Taliesin, Blwchfardd a Chian. Mae’r cyfrif yn rhedeg hyd bedwaredd flwyddyn y Brenin Merfyn, a gelwir yr awdur yn ddisgybl i Sant Elfoddw."),
         url="https://www.gutenberg.org/ebooks/1972", lang="en"),
 }
+CITES.update(_asser_life.CITES)  # Asser's life story (src/asser_life.py)

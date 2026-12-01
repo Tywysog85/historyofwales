@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Asser of St Davids: the Scholar Who Taught Alfred the Great", "Asser o Dyddewi: yr Ysgolhaig a Ddysgodd Alffred Fawr",
+     "Asser’s whole life in a new ten-minute read in English and Cymraeg: a son of Mynyw and kinsman of Bishop Nobis, called to Wessex when its king could not find a scholar south of the Thames, twelve months of fever at Caerwent, the king’s handbook begun on St Martin’s day 887, ‘Asser my bishop’ in Alfred’s own book, the kings of Wales at Alfred’s court, the Life of King Alfred of 893, and the bishop of Sherborne whom the Brut called archbishop of the isle of Britain.",
+     "Holl fywyd Asser mewn darlleniad deg munud newydd yn Saesneg a Chymraeg: mab Mynyw a châr yr Esgob Nobis, a alwyd i Wessex pan na allai ei brenin gael ysgolhaig i’r de o afon Tafwys, deuddeng mis o dwymyn yng Nghaer-went, llawlyfr y brenin a ddechreuwyd ar ŵyl Martin 887, ‘Asser fy esgob’ yn llyfr Alffred ei hun, brenhinoedd Cymru yn llys Alffred, Buchedd y Brenin Alffred yn 893, ac esgob Sherborne a alwyd gan y Brut yn archesgob ynys Prydain.",
+     "person-asser.html"),
     ("2026-12-01", "English beside Cymru Fu’s old tales and Dafydd ap Gwilym", "Saesneg wrth ochr hen chwedlau Cymru Fu a Dafydd ap Gwilym",
      "In the Library, the four Mabinogion tales in Cymru Fu, Culhwch and Olwen, Math, Branwen and the Lady of the Fountain, now have Lady Charlotte Guest’s English beside the Welsh, with new English for the proverbs, old customs and stories of Huw Llwyd and Tudur Aled printed after them; and the first forty-six poems of Dafydd ap Gwilym in the book of 1789 have a new English translation, line by line.",
      "Yn y Llyfrgell, mae gan bedair chwedl y Mabinogion yn Cymru Fu, Culhwch ac Olwen, Math, Branwen ac Iarlles y Ffynnon, Saesneg yr Arglwyddes Charlotte Guest wrth ochr y Gymraeg bellach, gyda Saesneg newydd i’r diarhebion, yr hen arferion a straeon Huw Llwyd a Thudur Aled a argraffwyd ar eu hôl; ac mae gan chwe cherdd a deugain cyntaf Dafydd ap Gwilym yn llyfr 1789 gyfieithiad Saesneg newydd, linell wrth linell.",
