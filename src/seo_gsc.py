@@ -1211,3 +1211,8 @@ D17 = {
     "person-gruffudd-ap-llywelyn.html": "Gruffudd ap Llywelyn, the only king to rule all of Wales: Rhyd-y-groes 1039, Hereford 1055, his wars with the English and his death in 1063.",
 }
 T.update(T17); D.update(D17)
+
+# 1 Dec 2026 daily run: a title that says what happened at Dinas Newydd.
+T18 = {"battle-dinas-newydd.html": "Dinas Newydd, 921: Wales and the English Burhs on the Border"}
+D18 = {"battle-dinas-newydd.html": "The battle of Dinas Newydd in 921, recorded in the Welsh chronicles, in the years of Hywel Dda and the English burhs at Rhuddlan and Thelwall."}
+T.update(T18); D.update(D18)
