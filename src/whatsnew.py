@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-01", "Famous People Who Helped Shape Wales: a Page for Primary Pupils", "Pobl Enwog a Luniodd Gymru: Tudalen i Ddisgyblion Cynradd",
+     "A new ten-minute page for ages 7 to 11: twelve people who shaped Wales, from Saint David and Hywel Dda to Owain Glyndŵr, Mary Jones, Cranogwen, Aneurin Bevan, Roald Dahl and Tanni Grey-Thompson, with a task at each stop and a quiz at the end.",
+     "Tudalen deg munud newydd i oed 7 i 11: deuddeg o bobl a luniodd Gymru, o Dewi Sant a Hywel Dda i Owain Glyndŵr, Mary Jones, Cranogwen, Aneurin Bevan, Roald Dahl a Tanni Grey-Thompson, gyda thasg ym mhob arhosfan a chwis ar y diwedd.",
+     "school-famous-people.html"),
     ("2026-12-01", "Twenty more saints of Wales", "Ugain yn rhagor o saint Cymru",
      "Twenty more saints have five-minute pages in English and Welsh, with their family, churches, wells and feast days: among them Cwyfen of the church in the sea at Llangwyfan, Gwenfaen of Rhoscolyn, Cynllo of Maelienydd, Tegwyn of Llandecwyn, Rhychwyn of Llanrhychwyn, Gwyndaf Hen, and Tyfodwg with his son Tudwg.",
      "Mae gan ugain yn rhagor o saint dudalennau pum munud yn Saesneg a Chymraeg, gyda’u teulu, eu heglwysi, eu ffynhonnau a’u gwyliau: yn eu plith Cwyfen o’r eglwys yn y môr yn Llangwyfan, Gwenfaen o Rosgolyn, Cynllo o Faelienydd, Tegwyn o Landecwyn, Rhychwyn o Lanrhychwyn, Gwyndaf Hen, a Thyfodwg gyda’i fab Tudwg.",
