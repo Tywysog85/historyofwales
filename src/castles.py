@@ -197,7 +197,8 @@ add("Q2713117", "welsh", "Yr Arglwydd Rhys and the princes of Deheubarth", "Yr A
     ["place-dinefwr.html", "event-the-lord-rhys.html", "person-yr-arglwydd-rhys.html", "person-hywel-dda.html", "battle-coed-llathen-and-cymerau.html", "event-the-rising-of-rhys-ap-maredudd.html", "story-hywel.html"])
 add("Q3401324", "welsh", "The princes of Deheubarth, probably Rhys Gryg", "Tywysogion Deheubarth, Rhys Gryg yn ôl pob tebyg", "1220s",
     "On a lone hill above the Tywi, one of the great stone castles of the Welsh princes of the south.",
-    "Ar fryn unig uwchben afon Tywi, un o gestyll carreg mawr tywysogion Cymru yn y de.")
+    "Ar fryn unig uwchben afon Tywi, un o gestyll carreg mawr tywysogion Cymru yn y de.",
+    ["place-dryslwyn.html", "person-rhys-ap-maredudd.html", "event-the-rising-of-rhys-ap-maredudd.html"])
 add("Q4516540", "welsh", "Maredudd ap Rhys Gryg", "Maredudd ap Rhys Gryg", "c. 1240",
     "One of the few stone castles built by a Welsh lord in the south-west (Dyfed), in a loop of the Teifi. Owain Glyndŵr’s men held it in 1403.",
     "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.")
@@ -424,7 +425,7 @@ add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
 add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.",
     ["place-skenfrith-castle.html", "place-grosmont-castle.html", "place-white-castle.html"])
-add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "")
+add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "", ["place-abergavenny-castle.html", "battle-abergavenny.html"])
 add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "")
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
@@ -486,10 +487,11 @@ add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Ma
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.")
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
-    "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.")
+    "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.",
+    ["place-st-donats-castle.html"])
 add("Q5465047", "later", "The St John family", "Teulu St John", "13th century onwards", "Still lived in.", "Mae pobl yn byw ynddo o hyd.")
 add("Q9706060", "later", "An Elizabethan manor on the site of a castle", "Maenordy Elisabethaidd ar safle castell", "1580s",
-    "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-stfagans.html"])
+    "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-st-fagans-castle.html", "place-stfagans.html"])
 add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, uchelwyr Cymreig", "c. 1540", "", "")
 add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
     "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.")
