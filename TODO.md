@@ -2,10 +2,6 @@
 
 **The one list of everything still to do is `notes/master-list.md`** (Ifan, 23 November 2026). This file only holds detail that a line there points to. Delete a section when its job is done.
 
-## Coal long read audio
-
-Re-record the coal long read (EN and CY) when Listen recording starts again (off until Ifan says, 28 Nov 2026): on 20 Nov 2026 the Senghenydd line became "the manager was fined £24 and the owners £10"; the old audio says the owners were fined £24.
-
 ## Inscribed stones photos (`story-inscribed.html`)
 
 59 of 213 have one (two Commons sweeps, 19 Nov 2026). Unsure, left out: Penmachno PMCH2/1 (Iustinus stone, which photo?), Llanddew (photo does not read WALMIE), Llangaffo group, Margam and Carmarthenshire Museum group shots. New photos need Ifan or museum open-access images.
