@@ -50,7 +50,7 @@ def pic_credits(s):
             title = a[0].get_text(" ", strip=True).rstrip("…").strip()
             txt = li.get_text(" ", strip=True)
             who = txt.split("—", 1)[1].rsplit("·", 1)[0].strip() if "—" in txt else ""
-            d[title] = (who, a[-1].get_text(" ", strip=True), a[-1].get("href", ""))
+            d[title] = (who, a[-1].get_text(" ", strip=True), a[-1].get("href", ""), a[0].get("href", ""))
     return d
 
 
@@ -102,7 +102,8 @@ def cap_credit(cap):
     who = who.lstrip(" :").split(lic)[0]
     if "·" in who and cap.name == "p":
         who = who.split("·")[-1]
-    return (who.strip(" ,·"), lic, a.get("href", ""))
+    orig = next((x.get("href", "") for x in cap.find_all("a") if x is not a and x.get("href", "").startswith("http")), "")
+    return (who.strip(" ,·"), lic, a.get("href", ""), orig)
 
 
 def figure(src, alt, d, chap, cls="fig", cap=None):
@@ -111,13 +112,43 @@ def figure(src, alt, d, chap, cls="fig", cap=None):
     if not (p and allowed(v)) or p in seen_pics:
         return ""
     seen_pics.add(p)
-    credits_all.append((chap, alt, v[0], v[1]))
+    credits_all.append((chap, alt, v[0], v[1], v[2], v[3] if len(v) > 3 else ""))
     return f'<figure class="{cls}"><img src="{p}" alt=""><figcaption>{H.escape(alt)}</figcaption></figure>'
+
+
+# Key dates have no sources on the site; the book gives these their own note and title (Ifan, 1 Dec 2026).
+KD_BOOK = {"A Cabinet That Meets in Cymraeg": ("A Cabinet Meeting in Cymraeg",
+           "First Minister to chair first Cabinet meeting. Welsh Government, 18 May 2026. https://www.gov.wales/first-minister-chair-first-cabinet-meeting. "
+           "See also Welcoming the first Welsh-language Cabinet meeting. Cymdeithas yr Iaith, 19 May 2026. "
+           "https://cymdeithas.cymru/en/news/welcoming-the-first-welsh-language-cabinet-meeting-2026-05-19", ""),
+           "Rhodri Mawr Defeats the Vikings": ("Rhodri Mawr and the Vikings", None, ""),
+           "Offa’s Dyke": ("Offa’s Dyke", "Offa’s Dyke History, p. 7. Cadw",
+                           "https://cadw.gov.wales/sites/default/files/2025-06/Offa%27s%20Dyke%20Resource%20English%20%281%29.pdf#page=7"),
+           "The Education Act": ("The Education Act", "Schools and education: key dates. UK Parliament",
+                                 "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/keydates/"),
+           "Law-making Powers": ("Law-making Powers", "Referendum on law-making powers, 2011. National Assembly for Wales",
+                                 "https://senedd.wales/media/biydprdn/newreferendum_qa_welsh-english.pdf#page=2")}
+KD_YEAR = {"Offa’s Dyke": "Late 8th century"}
+# Rows the book adds after a key date (no page of their own on the site): (year, title, text)
+KD_AFTER = {"The Education Act": ("1880", "Schooling for All", "School attendance becomes compulsory for children aged five to ten.")}
+PP_NOTES = {"Sir Robert Jones": ("Royal Australasian College of Surgeons. A ‘Humerus’ History: 1860–1970, p. 4",
+            "https://www.surgeons.org/-/media/Project/RACS/surgeons-org/files/our-heritage-archives/Orthopaedic-surgery-history.pdf#page=4")}
+
+
+def linkify(s):
+    """Web addresses in already-escaped text as links you can click in the PDF."""
+    return re.sub(r"(https?://[^\s<]+?)(\.?)(?=\s|$)", r'<a class=url href="\1">\1</a>\2', s)
 
 
 class Notes:
     def __init__(self):
         self.items, self.keys = [], {}
+
+    def add_text(self, txt, url=""):
+        if txt not in self.keys:
+            self.items.append((txt, url))
+            self.keys[txt] = len(self.items)
+        return self.keys[txt]
 
     def add(self, pop):
         t = pop.find(class_="cite-t")
@@ -136,7 +167,8 @@ class Notes:
     def html(self):
         if not self.items:
             return ""
-        li = "".join(f'<li>{H.escape(t)}{(" <span class=url>" + H.escape(u) + "</span>") if u else ""}</li>' for t, u in self.items)
+        li = "".join(f'<li>{linkify(H.escape(t))}{(" <a class=url href=\"" + H.escape(u) + "\">" + H.escape(u) + "</a>") if u else ""}</li>'
+                     for t, u in self.items)
         return f'<section class="notes"><h3>Sources</h3><ol>{li}</ol></section>'
 
 
@@ -183,7 +215,8 @@ def clean(node, notes, d, chap, demote=0):
         new = figure(img.get("src"), img.get("alt"), d, chap, cap=f.find("figcaption")) if img else ""
         f.replace_with(BeautifulSoup(new, "html.parser"))
     for img in node.find_all("img"):
-        img.decompose()
+        if not img.find_parent("figure"):   # keep the book's own figures, made just above
+            img.decompose()
     for a in node.find_all("a"):
         a.unwrap()
     for sp in node.find_all("span"):
@@ -203,6 +236,12 @@ def clean(node, notes, d, chap, demote=0):
     for p in node.find_all("p"):
         if not p.get_text(strip=True) and not p.find("img"):
             p.decompose()
+    for f in node.find_all("figure"):   # two pictures in a row leave a near-empty page: put a paragraph between them
+        nxt = f.find_next_sibling()
+        if nxt is not None and nxt.name == "figure":
+            para = nxt.find_next_sibling("p")
+            if para is not None:
+                para.insert_after(nxt.extract())
     return book_words(node.decode_contents())
 
 
@@ -232,8 +271,8 @@ def age_chapter(i, aid, reads):
         out.append(clean(sec, notes, d, title))
     for slug in reads:
         out.append(long_read(slug, notes, title))
-    out.append(key_dates(m))
-    out.append(people(m))
+    out.append(key_dates(m, notes))
+    out.append(people(m, notes))
     out.append(notes.html())
     out.append("</section>")
     return title, span, "".join(out)
@@ -254,21 +293,39 @@ def long_read(slug, notes, chap):
             f'{figure(hero.get("src"), hero.get("alt"), d, chap, cap=hdr.find("p", class_="hero-credit")) if hero else ""}{body}</div>')
 
 
-def key_dates(m):
+def key_dates(m, notes):
     ol = m.find("ol", class_="era-events")
     if not ol:
         return ""
-    rows = []
+    rows, waiting = [], []
+
+    def num(y):
+        m = re.search(r"\d{3,4}", y)
+        return int(m.group()) if m and "BC" not in y else -1
     for li in ol.find_all("li", recursive=False):
         tm, h3, p = li.find("time") or li.find(class_="tm"), li.find("h3"), li.find("p")   # BC dates use <span class="tm">
         if not (tm and h3):
             continue
-        rows.append(f'<div class="kd"><b>{H.escape(tm.get_text(" ", strip=True))}</b><span><i>{H.escape(plain(h3))}.</i> '
-                    f'{H.escape(plain(p))}</span></div>')
+        yr, ti = tm.get_text(" ", strip=True), plain(h3)
+        ti = re.sub(rf",\s*{re.escape(yr)}$", "", ti)   # "Wales Beat the All Blacks, 2026" beside the year 2026
+        sup, key = "", ti
+        while waiting and num(yr) > int(waiting[0][0]):
+            ay, at, ax = waiting.pop(0)
+            rows.append(f'<div class="kd"><b>{ay}</b><span><i>{H.escape(at)}.</i> {H.escape(ax)}</span></div>')
+        yr = KD_YEAR.get(ti, yr)
+        if ti in KD_BOOK:
+            ti, ntxt, nurl = KD_BOOK[ti]
+            sup = f"<sup>{notes.add_text(ntxt, nurl)}</sup>" if ntxt else ""
+        rows.append(f'<div class="kd"><b>{H.escape(yr)}</b><span><i>{H.escape(ti)}.</i> '
+                    f'{H.escape(plain(p))}{sup}</span></div>')
+        if key in KD_AFTER:
+            waiting.append(KD_AFTER[key])
+    for ay, at, ax in waiting:
+        rows.append(f'<div class="kd"><b>{ay}</b><span><i>{H.escape(at)}.</i> {H.escape(ax)}</span></div>')
     return f'<h2 class="sec">Key Dates</h2><div class="kds">{"".join(rows)}</div>'
 
 
-def people(m):
+def people(m, notes):
     box = m.find("div", class_="people")
     if not box:
         return ""
@@ -281,7 +338,7 @@ def people(m):
         rows.append(f'<div class="pp"><p><b>{H.escape(plain(h3))}</b>'
                     f'{" (" + H.escape(plain(dt)) + ")" if dt else ""}'
                     f'{". <i>" + H.escape(plain(epi)) + "</i>" if epi else ""}. '
-                    f'{H.escape(plain(p))}</p></div>')
+                    f'{H.escape(plain(p))}{"<sup>" + str(notes.add_text(*PP_NOTES[plain(h3)])) + "</sup>" if plain(h3) in PP_NOTES else ""}</p></div>')
     return f'<h2 class="sec">People of the Age</h2><div class="pps">{"".join(rows)}</div>'
 
 
@@ -343,19 +400,23 @@ figcaption { font-size: 8.6pt; color: #555; font-style: italic; margin-top: 4pt;
 .lr-t { font-size: 17pt; text-align: center; margin: 1.6em 0 0.3em; break-before: page; }
 .lr-lede { text-align: center; font-style: italic; margin: 0 0.25in 1em; color: #444; }
 .lr-lede + p, h2 + p, h3 + p, h4 + p, h5 + p, figure + p, blockquote + p, table + p { text-indent: 0; }
-h2.sec { break-before: page; text-align: center; font-size: 16pt; }
+h2.sec { margin-top: 2.2em; text-align: center; font-size: 16pt; }
 .kds { font-size: 9.6pt; line-height: 1.33; }
 .kd { display: flex; gap: 8pt; margin-bottom: 4pt; break-inside: avoid; }
 .kd b { flex: 0 0 0.6in; text-align: right; color: #8a1c1c; font-weight: 600; }
 .pps { columns: 2; column-gap: 0.22in; font-size: 9pt; line-height: 1.3; }
 .pp { break-inside: avoid; margin-bottom: 5pt; }
 .pp p { text-align: left; }
-.notes { break-before: page; font-size: 8.4pt; line-height: 1.3; color: #333; }
+.notes.tight { font-size: 7.9pt; line-height: 1.12; }
+.notes { margin-top: 1.6em; font-size: 8.4pt; line-height: 1.2; color: #333; }
 .notes h3 { text-align: center; font-size: 13pt; }
 .notes ol { margin-left: 1.6em; }
 .notes li { margin-bottom: 2.5pt; break-inside: avoid; }
-.notes .url { color: #777; word-break: break-all; }
-.credits { break-before: page; font-size: 8.2pt; line-height: 1.3; }
+.notes .url { color: #777; word-break: break-all; text-decoration: none; }
+a { color: inherit; text-decoration: none; }
+table { break-inside: avoid; }
+.credits { break-before: page; font-size: 8.2pt; line-height: 1.25; }
+.credits .url { color: #777; word-break: break-all; }
 .credits h2 { font-size: 18pt; text-align: center; }
 .credits h4 { margin: 0.8em 0 0.2em; font-size: 10pt; }
 .credits p { text-align: left; text-indent: 0 !important; margin-bottom: 2pt; }
@@ -364,9 +425,9 @@ h2.sec { break-before: page; text-align: center; font-size: 16pt; }
 """
 
 INTRO = """
-<p>The Cymry are one of the oldest peoples of Europe, and Wales is one of its oldest nations. People have lived in this land for more than two hundred thousand years, and the language spoken here today, Cymraeg (Welsh), grew from Brittonic, the speech of the Britons who held the whole Island of Britain before Rome came. This book tells that story from the beginning, in twelve ages.</p>
-<p>It starts in the caves of the Stone Age, where the oldest human remains in Wales were found, and among the builders of the great stone tombs. It goes on through the Britons of the hillforts, the long war against Rome, the saints who carried the faith along the western seas, and the kings who made laws that were fair to women and merciful to the hungry. It follows the princes who held out against the Normans and the English crown for two hundred years, Owain Glyndŵr, who was proclaimed Prince of Wales in 1400 and was never taken, and the Welshman who won the crown of England at Bosworth. Then come the Welsh Bible that taught a nation to read, the revival of the bards and the eisteddfod, the coal and iron that moved the world, and the long fight, still being won, to keep Cymraeg alive.</p>
-<p>Each age has its own chapter. The chapter opens with the story of the age, then gives one or two longer stories that show it at its best. At the end of each chapter are the key dates and the people of the age, so that you can see the whole of it at a glance, and the sources I have used, so that you can follow them for yourself.</p>
+<p>The Cymry are one of the oldest peoples of Europe, and Wales is one of its oldest nations. People have lived in this land for more than two hundred thousand years, and the language spoken here today, Cymraeg (Welsh), grew from Brittonic, the language of the ancient Britons, spoken across much of Britain before the Roman conquest. This book tells that story from the beginning, in twelve ages.</p>
+<p>It starts in the caves of the Stone Age, where the oldest human remains in Wales were found, and among the builders of the great stone tombs. It goes on through the Britons of the hillforts, the long war against Rome, the saints who carried the faith along the western seas, and the kings whose laws set out the rights of women and offered mercy to the hungry. It follows the princes who held out against the Normans and the English crown for two hundred years, Owain Glyndŵr, who was proclaimed Prince of Wales in 1400 and was never taken, and the Welshman who won the crown of England at Bosworth. Then come the Welsh Bible that taught a nation to read, the revival of the bards and the eisteddfod, the coal and iron that moved the world, and the long fight, still being won, to keep Cymraeg alive.</p>
+<p>Each age has its own chapter. The chapters tell the story of their age, and longer features explore particular events, people and places. At the end of each chapter are the key dates and the people of the age, so that you can see the whole of it at a glance, and the sources I have used, so that you can follow them for yourself.</p>
 <p>I have written this book from the side of Wales and the Cymry. It is a proud story, and a true one. I hope you enjoy reading it as much as I have enjoyed writing it.</p>
 <p class="sig" style="text-align:right;margin-top:12pt;font-style:italic">Ifan</p>
 """
@@ -382,20 +443,37 @@ def page_of_marks(pdf):
     return marks, n
 
 
+def sparse_pages(pdf, n):
+    """Pages with a few lines of text and no picture (a spill of the sources), leaving out the last page."""
+    out = []
+    for p in range(1, n):
+        t = subprocess.run(["pdftotext", "-f", str(p), "-l", str(p), str(pdf), "-"], capture_output=True, text=True).stdout
+        if len([x for x in t.splitlines() if x.strip()]) > 6:
+            continue
+        im = subprocess.run(["pdfimages", "-list", "-f", str(p), "-l", str(p), str(pdf)], capture_output=True, text=True).stdout
+        if len(im.splitlines()) <= 2:
+            out.append(p)
+    return out
+
+
 def assemble(chapters, pages):
     def pg(k):
         return str(pages.get(k, "")) if pages else ""
-    toc = [f'<div class="row"><span class="n"></span><span class="ti">Introduction</span><span class="dots"></span><span>{pg("INTRO")}</span></div>']
+    toc = [f'<a class="row" href="#intro"><span class="n"></span><span class="ti">Introduction</span><span class="dots"></span><span>{pg("INTRO")}</span></a>']
     for i, (t, span, _) in enumerate(chapters, 1):
-        toc.append(f'<div class="row"><span class="n">AGE {i}</span><span class="ti">{H.escape(t)}<small>{H.escape(span)}</small></span>'
-                   f'<span class="dots"></span><span>{pg("CH" + str(i))}</span></div>')
-    toc.append(f'<div class="row"><span class="n"></span><span class="ti">Picture Credits</span><span class="dots"></span><span>{pg("CREDITS")}</span></div>')
+        toc.append(f'<a class="row" href="#ch{i}"><span class="n">AGE {i}</span><span class="ti">{H.escape(t)}<small>{H.escape(span)}</small></span>'
+                   f'<span class="dots"></span><span>{pg("CH" + str(i))}</span></a>')
+    toc.append(f'<a class="row" href="#credits"><span class="n"></span><span class="ti">Picture Credits</span><span class="dots"></span><span>{pg("CREDITS")}</span></a>')
     cred, last = [], None
-    for chap, alt, who, lic in credits_all:
+    def stop(s):   # one full stop, also after a closing quote that already ends with one
+        return H.escape(s) + ("" if re.search(r"[.!?][’'\u201d\"]?$", s) else ".")
+    for chap, alt, who, lic, lurl, orig in credits_all:
         if chap != last:
             cred.append(f"<h4>{H.escape(chap)}</h4>")
             last = chap
-        cred.append(f"<p>{H.escape(alt)}. {H.escape(who)}. {H.escape(lic)}.</p>")
+        licence = f'<a href="{H.escape(lurl)}">{stop(lic)}</a>' if lurl.startswith("http") else stop(lic)
+        src = f' Original: <a class="url" href="{H.escape(orig)}">{H.escape(orig)}</a>' if orig.startswith("http") else ""
+        cred.append(f"<p>{stop(alt)} {stop(who) + ' ' if who else ''}{licence}{src}</p>")
     logo = (ROOT / "src/static/icon-512.png").as_uri()
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Twelve Ages of Wales</title><meta name="author" content="Ifan Davies">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
@@ -405,16 +483,16 @@ def assemble(chapters, pages):
 <section class="cover"><img src="{small_jpeg(COVER, 1800)}" alt=""><div class="t"><div class="k">Hanes Cymru</div><h1>The Twelve Ages<br>of Wales</h1>
 <div class="s">The story of Wales and the Cymry, from the first people to today</div><div class="by">By Ifan Davies</div></div></section>
 <section class="front title-page"><h1>The Twelve Ages of Wales</h1><p class="s" style="text-align:center">The story of Wales and the Cymry, from the first people to today</p>
-<p class="by" style="text-align:center">Ifan Davies</p><img src="{logo}" alt=""><p style="text-align:center;margin-top:8pt;font-size:9.5pt">historyofwales.cymru</p></section>
+<p class="by" style="text-align:center">Ifan Davies</p><img src="{logo}" alt=""><p style="text-align:center;margin-top:8pt;font-size:9.5pt"><a href="https://historyofwales.cymru">historyofwales.cymru</a></p></section>
 <section class="front copy"><p><b>The Twelve Ages of Wales</b></p><p>Text © Ifan Davies, 2026. All rights reserved. This edition is for the buyer’s own reading; please do not share the file.</p>
 <p>The cover picture is the author’s own. Every other picture is in the public domain or under an open licence that allows this use (CC0, CC BY or CC BY-SA); each is credited at the back of the book, with its licence.</p>
-<p>The full story, with maps, timelines and the old texts of Wales, is free to read at historyofwales.cymru.</p><p>Distances are given in miles.</p></section>
+<p>The full story, with maps, timelines and the old texts of Wales, is free to read at <a href="https://historyofwales.cymru">historyofwales.cymru</a>.</p><p>Distances are given in miles.</p></section>
 <section class="front toc"><h2>Contents</h2>{"".join(toc)}</section>
-<section class="front intro" style="position:relative"><span class="mark">@@INTRO@@</span><h2>Introduction</h2>{INTRO}</section>
+<section class="front intro" id="intro" style="position:relative"><span class="mark">@@INTRO@@</span><h2>Introduction</h2>{INTRO}</section>
 {"".join(c[2] for c in chapters)}
-<section class="credits" style="position:relative"><span class="mark">@@CREDITS@@</span><h2>Picture Credits</h2>{"".join(cred)}</section>
+<section class="credits" id="credits" style="position:relative"><span class="mark">@@CREDITS@@</span><h2>Picture Credits</h2><p><i>Each picture is reduced in size for this book and otherwise unchanged; none is cropped. Tap a licence to read it, and an address to see the original.</i></p>{"".join(cred)}</section>
 <section class="front end"><p style="font-family:Gloock,serif;font-size:16pt;color:#1d2b44">Diolch am ddarllen</p><p><i>Thank you for reading</i></p>
-<p style="margin-top:30pt">Read more, free, at<br><b>historyofwales.cymru</b></p></section>
+<p style="margin-top:30pt">Read more, free, at<br><b><a href="https://historyofwales.cymru">historyofwales.cymru</a></b></p></section>
 </body></html>"""
 
 
@@ -468,6 +546,15 @@ def main():
     h.write_text(assemble(chapters, None), encoding="utf-8")
     render(h, WORK / "pass1.pdf")
     pages, n = page_of_marks(WORK / "pass1.pdf")
+    tight = {max((int(k[2:]) for k, v in pages.items() if k.startswith("CH") and v <= p), default=0) for p in sparse_pages(WORK / "pass1.pdf", n)}
+    tight.discard(0)
+    if tight:   # a chapter whose sources spill a line or two onto a page of their own: set its sources a little closer
+        print("tightening sources of chapters", sorted(tight))
+        chapters = [(c[0], c[1], c[2].replace('<section class="notes">', '<section class="notes tight">')) if i in tight else c
+                    for i, c in enumerate(chapters, 1)]
+        h.write_text(assemble(chapters, None), encoding="utf-8")
+        render(h, WORK / "pass1.pdf")
+        pages, n = page_of_marks(WORK / "pass1.pdf")
     print("pages:", n, pages)
     final = re.sub(r"@@(CH\d+|INTRO|CREDITS)@@", "", assemble(chapters, pages))   # markers only for finding pages
     h.write_text(final, encoding="utf-8")

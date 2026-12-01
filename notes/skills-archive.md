@@ -2793,3 +2793,18 @@ The 12 school trails live in `src/school_trails_a.py`, `_b.py`, `_c.py` (one dic
 
 ### New museum and person pages wired from ROWS (1 Dec 2026)
 Writers put each page's short data (`ROWS`: name, map point, one-liner, picture, links, people) at the end of their own text file; `src/museums.py` reads `ROWS` from `place_long_industrial_g.py` / `place_long_modern_e.py` and `src/pictures.py` takes its `FIGS`. A place that already exists (the National Library is `library`, in `src/more.py`) gets the new text under its old id, and the old shorter `LONG` is removed (the build stops on "written up twice"). New Commons pictures need local copies before the build will use them: call `tools/fetch_photos.py`'s `main()` with `wanted` set to just the new file names (Commons `Special:FilePath` works from the cloud), and keep `src/photo_files.json`'s Windows line endings. `person_long.py` now also reads `_p` files.
+
+### Old books for Tudor gentry pages (1 Dec 2026)
+Pennant's *Tours in Wales* (ed. 1883, archive.org `toursinwales02penn`/`03penn`) and Grosart's *Love's Martyr* (1878) are full text on archive.org (`<id>_djvu.txt`) and reachable from the cloud; good for the Vale of Clwyd gentry (Catrin o Ferain, Lleweni, Bachegraig). A second top-up for a page goes in its own `src/five_ten_<name>.py`; give its headings names the page doesn't already use.
+
+### Measure from the live site, build once (1 Dec 2026)
+To sort a list of pages before topping up, fetch each live page (`urllib` with a browser User-Agent) and run `short_reads.words` on it: no build needed. Helpers then count only their own added words and skip building; the thread builds once after merging, so no two builds run together (three ran out of memory).
+
+### Does a searched topic have a page? (1 Dec 2026)
+For a list of site or Bing searches, `ls _site/en/people | grep -i -E "name1|name2"` (and other sections) finds existing pages fast; measure each with `short_reads.words`, then grow only the ones under 2,200 words that are 3+ minutes. Search titles over about 65 characters get cut with "…" or fall back to the plain name, so count them first.
+
+### Missing pictures stop the build; Commons pictures from the cloud (1 Dec 2026)
+`build.py` (`missing_pictures`) stops when any page's `<img src/srcset>` points at a file not in `_site` (the Tryweryn gallery ids had a credit row but no files). A gallery id needs `src/static/gallery/<id>.webp` (fits 1280x1000) and `<id>-s.webp` (600x800). Commons `Special:FilePath/<name>?width=1280` works from the cloud with the site's User-Agent, but rate-limits (429) after a few: wait a minute between tries, a few at a time (`tools/fetch_photos.py` after a build, or the same steps for gallery ids). Library OCR: rewrite only the worst paragraphs from context (a reading of the scan's own words, no new wording); in the Hengwrt Charlemagne English "Marsh" is a scan error for "Marsli".
+
+### GoatCounter "not found" comes and goes (1 Dec 2026)
+GoatCounter sometimes answers 404 "not found" for a good stats path (total on 30 Nov, hits on 1 Dec) and works minutes later; `tools/goatcounter_stats.py` now waits and tries a 404 again up to four times.
