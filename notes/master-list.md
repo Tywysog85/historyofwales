@@ -10,7 +10,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 
 ## Today, Tue 1 Dec
 
-- Castles b07 to b09 (12 castles) merged; live once the PC publish runs again (stuck since 3 AM).
+- Castles b07 to b09 (12 castles): live at 2 PM.
 - Saints, Dictionary of Welsh Biography people and Coflein sites daily batches (10:07 AM; the PC needs Allow).
 - Searched and visited pages to 10 minutes with good titles (daily, 5:41 PM).
 - 6 PM tidy of the notes.
@@ -47,11 +47,9 @@ Pages:
 - Every page Google shows (about 314) to 10 minutes, biggest first; with better search titles and descriptions for the pages nearest the top 10 (Tonypandy riots, Welsh Tract, Welsh bow, Britannia Bridge, Owain Gwynedd, Chirk Castle).
 - Physicians of Myddfai companion, with remedies, herbs and pictures (old translation left untouched).
 - Hen Wlad Fy Nhadau (the anthem), Mark Williams, Iestyn ap Gwrgant: 10 minutes each. King Lucius and the Brut kings: 5 minutes.
-- Museums (all in Wales): the five national museums still without a page first, then the county and town museums.
 - More little-known stories (Ifan wants more).
 - The classical writers on Britain (Greek and Latin): English beside each, ask Ifan which translation first.
 - Famous old poems: the ~20 permitted poems (editions credited) and a check of every poem.
-- Musicians still without a page: Manic Street Preachers, Stereophonics, Shakin' Stevens, Bronwen Lewis (the other nine are done).
 - Sport bodies and sports people.
 - Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
 - Old texts (393), the archive.org book hunt, the 3D render.
@@ -81,17 +79,16 @@ Checks and tidying:
 
 - Old plan items: Cad Goddeu page; the forum (live, Ifan approves every post) and the YesCymru headlines (on What's New and the Senedd pages); Ko-fi card and footer; Grove, Pontypridd bridge and Stanley fixes; the AI-feature pages and the Cardiff and Bangor colleges page; Ffagan, Dyfan, Elfan, Medwy and the long read on south Wales as the first home of Christianity; Andragathius and The Two King Arthurs; Royal palaces of Wales; Tonypandy riots page; Garth Celyn 3D; every page to 5 minutes (except the old texts, over the week); the Glyndŵr and Llywelyn pages to 10 minutes.
 - The eight people: Arthur Prince of Wales, Zephaniah Williams, Gareth Jones, Paul Robeson, Dafydd Gam, Sir Thomas Picton, Gwladus Ddu, Sir John Wynn of Gwydir (all 10 minutes), with William Jones the Chartist and Custennin Fendigaid.
-- All 9 cathedrals; 9 hillfort pages at 10 minutes; Llyn Brianne, Claerwen, Clywedog, Brenig, Eigiau; the new logo; Ko-fi cover and the logo on Bookshop.org and Patreon (Ifan, 1 Dec); school trails and the KS2 famous people page (1 Dec).
+- All 9 cathedrals; 9 hillfort pages at 10 minutes; Llyn Brianne, Claerwen, Clywedog, Brenig, Eigiau; the new logo; Ko-fi cover and the logo on Bookshop.org and Patreon (Ifan, 1 Dec); school trails and the KS2 famous people page (1 Dec); the museums and the four musicians (Manics, Stereophonics, Shakin' Stevens, Bronwen Lewis); the last 11 audio files OK'd (up to £3); Wilson and Blackett PDFs received.
 
 ## Waiting on Ifan
 
 - The Twelve Ages ebook: review the PDF (thread "Ebooks").
 - Shop: choose the seller for prints and ebooks ("Coming soon" until then); the donation button mockups.
 - Hillforts: the go for the 36 new forts (after every page is 10+).
-- Audio: OK the ~£6 paid run for the rest of the long reads; optional Nia for the 105 Cymraeg long reads (~£23).
+- Audio (optional): Nia for the 105 Cymraeg long reads (~£23).
 - Azure refund (£138.62, filed 28 Nov): follow up.
 - GitHub Support ticket 5022655 (Actions): send a nudge (due 1 Dec).
-- Wilson and Blackett books: send the PDFs.
 - Testing the site with people new to it (navigation review item 18).
 - Library full texts of the pre-1900 defenders' books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd), if wanted.
 - The Myvyrian Archaiology: fetch it via the PC?
