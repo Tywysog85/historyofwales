@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Print-size pictures from Ifan's 3D models (1 Dec 2026)
+The site's `poster.webp` files are only 1200 px. `tools/print_render.js` loads a model page from `src/static/recon/<id>/` (or Ifan's own `outputs/<id>.html` from his PC folder, saved as `<id>/index.html`) in headless Chromium with SwiftShader, at 900×600 so loading stays quick (about 2 minutes), then holds `requestAnimationFrame`, resizes to 7680×5120 and saves one frame with `preserveDrawingBuffer` forced on. WebGL clamps it to about 7050×4700, still over Redbubble's 5000 px. Run 3 at once at most (4 CPUs). Never render at full size while loading: each frame then takes minutes. Only use a model once Ifan says it is finished.
 ### Finding cards that aren't links, and cards that link to short pages (1 Dec 2026)
 After a build, measure every English page with `short_reads.words` into a JSON, then walk `_site/en` with BeautifulSoup: inside `<main>`, any `article` or element whose class has `card`, `tile`, `sym`, `tale` or `feat`, with no `<a href>` inside or around it, is a dead card; for linked cards, map `/en/x/y` to `x/y.html` and look up its words (2,200 = 10 min). Result and list: `notes/cards-to-ten.md`.
 Making a card clickable: swap `<article>` for `<a href>` (Symbols, Laws). If the card holds its own button (Castles' "Show on the map"), link the title with a stretched link (`::after { position: absolute; inset: 0 }` on the title link, the card `position: relative`) and lift the button with `position: relative; z-index: 1`. Only link a 10+ minute page; add the rest to the pages dicts (`SYMBOL_PAGES`, `LAW_BOOK_PAGES`, `CS.FEATURED_PAGES`) when they go live.
