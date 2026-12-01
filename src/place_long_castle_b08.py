@@ -793,7 +793,7 @@ PLACES = [
 ]
 
 PHOTOS = {
-    "st-fagans-castle": ("Site of Battle of St.Fagans - geograph.org.uk - 4833514.jpg",
-                         "The fields near St Fagans where the battle of 1648 was fought",
-                         "Y caeau ger Sain Ffagan lle bu brwydr 1648", "Alan Hughes, CC BY-SA 2.0"),
+    "st-donats-castle": ("St Donat's Castle from St Donat's Church.jpg", "St Donat's Castle above the church in its wooded valley by the sea", "Castell Sain Dunwyd uwchben yr eglwys yn ei chwm coediog ger y môr", "Mick Lobb, CC BY-SA 2.0"),
+    "abergavenny-castle": ("Abergavenny Castle (20415594784).jpg", "The ruins of Abergavenny Castle above the Usk", "Adfeilion Castell y Fenni uwchben afon Wysg", "David Elliott, CC BY 2.0"),
+    "st-fagans-castle": ("Approach to St Fagans Castle.jpg", "St Fagans Castle, the Elizabethan house within the old castle walls", "Castell Sain Ffagan, y plasty Elisabethaidd o fewn hen furiau’r castell", "Alex Liivet, CC BY 2.0"),
 }
