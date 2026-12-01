@@ -521,3 +521,17 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - One main page per search (30 Nov 2026): lines 2717–2718
 - Check a new src file name is free in main first (30 Nov 2026): lines 2720–2721
 - Commons and Hansard through a web-fetch helper (30 Nov 2026): lines 2723–2724
+- Swapping in all of Ifan's edited 3D at once (30 Nov 2026): lines 2726–2727
+- Footer order and previewing the live sign-up (30 Nov 2026): lines 2728–2729
+- Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc): lines 2730–2731
+- Commons look-ups through the PC's built-in browser (30 Nov 2026): lines 2732–2733
+- Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026): lines 2734–2735
+- Region beside a bare "in the south-east" too (30 Nov 2026, evening): lines 2736–2739
+- English place names on English pages (30 Nov 2026): lines 2741–2742
+- Checking a page's audio matches its text (30 Nov 2026): lines 2743–2744
+- Reordering the Menu (30 Nov 2026): lines 2746–2747
+- Staying under 20,000 files (30 Nov 2026): lines 2749–2750
+- Sweeping What's New for a banned topic (30 Nov 2026): lines 2752–2753
+- Short old poems to ten minutes (30 Nov 2026): lines 2755–2756
+- Answer the search in the title (30 Nov 2026): lines 2758–2759
+- GoatCounter "not found" (30 Nov 2026): lines 2761–2762
