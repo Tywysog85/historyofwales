@@ -106,6 +106,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### School trails and quizzes (1 Dec 2026)
+The 12 school trails live in `src/school_trails_a.py`, `_b.py`, `_c.py` (one dict each: intro, six stops linking to real pages with a "Look for" task, talk questions, an 8-question quiz, a `refs` key from `src/refs2.py`); `src/schooltrails.py` builds the hub `school-trails.html` (/en/school-trails/, /cy/llwybrau-ysgol/) and `school-<id>.html`, takes each page picture from its first stop, and reuses the Laws quiz look (`lw-*` classes) with its own small script. A new prefix needs a line in `SECTIONS` in `src/routes.py` and, for the five-minute check, in `src/short_reads.py`. To check a stop's link before a 9-minute build, list the built pages back to their old names (`routes.SECTIONS` reversed over `_site/en`).
 ### New museum and person pages wired from ROWS (1 Dec 2026)
 Writers put each page's short data (`ROWS`: name, map point, one-liner, picture, links, people) at the end of their own text file; `src/museums.py` reads `ROWS` from `place_long_industrial_g.py` / `place_long_modern_e.py` and `src/pictures.py` takes its `FIGS`. A place that already exists (the National Library is `library`, in `src/more.py`) gets the new text under its old id, and the old shorter `LONG` is removed (the build stops on "written up twice"). New Commons pictures need local copies before the build will use them: call `tools/fetch_photos.py`'s `main()` with `wanted` set to just the new file names (Commons `Special:FilePath` works from the cloud), and keep `src/photo_files.json`'s Windows line endings. `person_long.py` now also reads `_p` files.
 ### Swapping in all of Ifan's edited 3D at once (30 Nov 2026)
