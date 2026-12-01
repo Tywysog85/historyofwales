@@ -6992,6 +6992,30 @@ _HREF = re.compile(r'<a\b[^>]*?\shref="([^"]*)"', re.I)
 _SCRIPTS = re.compile(r"<(script|style|template)\b.*?</\1\s*>", re.S | re.I)
 
 
+_IMG = re.compile(r"<img\b[^>]*>", re.I)
+_IMG_URL = re.compile(r'\s(?:src|srcset)="([^"]*)"', re.I)
+
+
+def missing_pictures(files, served):
+    """Pictures (<img src/srcset>) on the built pages whose file is not in the site. Pages carry <base href>, so a
+    relative address counts from the site's root. Share cards are only checked when they are drawn (CARDS=1)."""
+    lost = {}
+    for name, text in files.items():
+        if not name.endswith(".html") or not isinstance(text, str):
+            continue
+        for tag in _IMG.findall(text):
+            for m in _IMG_URL.finditer(tag):
+                for part in html.unescape(m.group(1)).split(","):
+                    u = part.strip().split(" ")[0].split("?")[0].split("#")[0]
+                    if not u or re.match(r"^[a-z][a-z0-9+.-]*:|^//", u, re.I):
+                        continue
+                    u = re.sub(r"^(\.\./)+", "", u.lstrip("/"))
+                    if u in served or (u.startswith("cards/") and not CARDS_ON):
+                        continue
+                    lost.setdefault(u, name)
+    return lost
+
+
 def check_links(pages):
     static = set()
     for root, _dirs, files in os.walk(os.path.join(SRC, "static")):
@@ -7430,6 +7454,15 @@ def main():
         print("\n".join("  " + b for b in bad_fwd[:100]))
         sys.exit(1)
     print(f"Old addresses forward to new ones: {len(fwd)} rules in _redirects")
+    # Every picture a page shows must be on the site (1 December 2026: three Tryweryn pictures were listed in
+    # src/gallery_photos.py but their files never reached src/static/gallery, so the live page showed broken pictures).
+    nopic = missing_pictures(files, set(served))
+    if nopic:
+        print(f"MISSING PICTURES: {len(nopic)} picture(s) used on pages are not on the site. Add the files (for a gallery id, "
+              "the <id>.webp and <id>-s.webp copies in src/static/gallery; see SKILLS.md) and build again:")
+        print("\n".join(f"  {u}  (used on {p})" for u, p in sorted(nopic.items())[:100]))
+        if os.environ.get("ALLOW_MISSING_PICTURES") != "1":
+            sys.exit(1)
     if "--artifact" in sys.argv:
         a = os.path.join(ROOT, "_artifact")
         shutil.rmtree(a, ignore_errors=True)
