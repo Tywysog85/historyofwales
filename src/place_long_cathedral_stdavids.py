@@ -307,7 +307,7 @@ LONG["stdavids"] = dict(
         "medd y Brut, difrodwyd Mynyw yn druenus gan y Paganiaid, a bu farw Abraham, esgob Mynyw, a deng mlynedd yn "
         "ddiweddarach dygwyd creirfa Dewi ei hun yn lladradaidd o’r eglwys a’i hysbeilio’n llwyr.[[cite:k3-brut-late11,g11-fasti-stdavids]]",
         "Bob tro, cododd Tyddewi eto. Daeth y bobl yn ôl, ailadeiladodd yr esgobion, a daliodd y pererinion i ddod. Dyna wers "
-        "fawr gyntaf y lle hwn: ni lwyddodd yr un herwr erioed i ddiffodd y goleuni a gynheuodd Dewi yma.",
+        "fawr gyntaf y lle hwn: ni lwyddodd yr un herwr erioed i ddiffodd y goleuni a gyneuodd Dewi yma.",
         "## Brenhinoedd wrth y Greirfa",
         "Daeth hyd yn oed y gorchfygwyr i weddïo. Yn 1081 gorymdeithiodd Gwilym Goncwerwr i Gymru gyda byddin, ond daeth i "
         "Dyddewi fel pererin, offrymodd ei ddefosiwn wrth greirfa Dewi, a chyfarfod yno â Rhys ap Tewdwr, a gydnabu’n frenin "

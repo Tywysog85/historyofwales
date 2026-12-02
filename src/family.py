@@ -426,7 +426,8 @@ def page():
             f'<a class="btn" href="family-trees.html">{bi("Royal family trees", "Coed teulu brenhinol")} →</a>'
             f'<a class="btn" href="place-library.html">{bi("The National Library of Wales", "Llyfrgell Genedlaethol Cymru")} →</a>'
             f'<a class="btn" href="topic-abroad.html">{bi("The Welsh abroad", "Y Cymry ar wasgar")} →</a>'
-            f'<a class="btn" href="towns.html">{bi("What your town’s name means", "Ystyr enw eich tref")} →</a></p>')
+            f'<a class="btn" href="towns.html">{bi("What your town’s name means", "Ystyr enw eich tref")} →</a>'
+            f'<a class="btn" href="story-welsh-surnames.html">{bi("The history of Welsh surnames", "Hanes cyfenwau Cymreig")} →</a></p>')
 
     main = (hero("revival", f'<a href="index.html">{SITE}</a>', "book", "Family history", "Hanes teulu",
                  "Finding your Welsh family", "Dod o hyd i’ch teulu Cymreig",
@@ -437,7 +438,8 @@ def page():
             + f'<section class="tight" id="fh-names"><div class="wrap narrow"><h2 class="sub-h">{bi("Ap and ferch: the Welsh way of naming", "Ap a ferch: ffordd y Cymry o enwi")}</h2>{prose_bi(NAMING_EN, NAMING_CY)}{names_btn}</div></section>'
             + f'<section class="tight" id="fh-surnames"><div class="wrap narrow"><h2 class="sub-h">{bi("From ap Hywel to Powell: how the surnames came", "O ap Hywel i Powell: sut y daeth y cyfenwau")}</h2>{prose_bi(SURNAMES_EN, SURNAMES_CY)}'
               f'<div class="fh-two"><div><h3>{bi("Where the ap stuck", "Lle glynodd yr ap")}</h3>{pairs(AP_NAMES, "ap")}</div>'
-              f'<div><h3>{bi("Names from a Welsh word", "Enwau o air Cymraeg")}</h3>{pairs(WORD_NAMES, "word")}</div></div></div></section>'
+              f'<div><h3>{bi("Names from a Welsh word", "Enwau o air Cymraeg")}</h3>{pairs(WORD_NAMES, "word")}</div></div>'
+              f'<p class="l-links"><a class="btn solid" href="story-welsh-surnames.html">{bi("Read the full history of Welsh surnames", "Darllen hanes llawn cyfenwau Cymreig")} →</a></p></div></section>'
             + f'<section class="tight" id="fh-top"><div class="wrap narrow"><h2 class="sub-h">{bi("The twenty commonest surnames in Wales", "Yr ugain cyfenw mwyaf cyffredin yng Nghymru")}</h2>{bars}</div></section>'
             + f'<section class="tight" id="fh-steps"><div class="wrap narrow"><h2 class="sub-h">{bi("Finding your Welsh ancestors, step by step", "Dod o hyd i’ch hynafiaid Cymreig, gam wrth gam")}</h2>{steps}</div></section>'
             + f'<section class="tight" id="fh-records"><div class="wrap narrow"><h2 class="sub-h">{bi("Which records cover your ancestor?", "Pa gofnodion sy’n cwmpasu eich hynafiad?")}</h2>{finder}</div></section>'

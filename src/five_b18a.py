@@ -995,7 +995,7 @@ ADD["person:owain-tudur"] = dict(
         "filltir i’r dwyrain o Langefni a chwech i’r gorllewin o Fiwmares, ar yr hen ffordd i Gaergybi rhwng afonydd Braint a "
         "Cheint.[[cite:f14b-lewis-penm]]",
         "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac ŵyr Goronwy, Owain, oedd y cyntaf o’r "
-        "gangen honno i gymryd y cyfenw Tudur. Arhosodd prif linach y teulu ymhlith sgweiriaid Môn tan ddechrau’r ddeunawfed "
+        "gangen honno i gymryd y cyfenw Tudur. Arhosodd prif linach y teulu ymhlith sgweieriaid Môn tan ddechrau’r ddeunawfed "
         "ganrif.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
         "Adwaenir Plas Penmynydd fel cartref y Tuduriaid. Codwyd y tŷ sy’n sefyll heddiw yn 1576 i Richard Owen Tudor, ac mae "

@@ -351,7 +351,7 @@ CITES = dict([
     _src("lr3-dwb-hughw", "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "WILLIAMS, HUGH (1796–1874), solicitor",
          "David Williams, Dictionary of Welsh Biography (National Library of Wales)", "David Williams, Y Bywgraffiadur Cymreig (Llyfrgell Genedlaethol Cymru)",
          "Born 18 February 1796 at Gelli-goch near Machynlleth; a solicitor at Carmarthen, where he organised the first radical meeting in south Wales in 1836; solicitor for the Talog rioters (July 1843) and the Pontarddulais rioters (September 1843); addressed mass meetings in autumn 1843 and drafted their petitions to the Queen.",
-         "Ganed 18 Chwefror 1796 yng Ngelli-goch ger Machynlleth; cyfreithiwr yng Nghaerfyrddin, lle trefnodd y cyfarfod radical cyntaf yn ne Cymru yn 1836; cyfreithiwr terfysgwyr Talog (Gorffennaf 1843) a Phontarddulais (Medi 1843); annerchodd gyfarfodydd mawr yn hydref 1843 a llunio’u deisebau i’r Frenhines.",
+         "Ganed 18 Chwefror 1796 yng Ngelli-goch ger Machynlleth; cyfreithiwr yng Nghaerfyrddin, lle trefnodd y cyfarfod radical cyntaf yn ne Cymru yn 1836; cyfreithiwr terfysgwyr Talog (Gorffennaf 1843) a Phontarddulais (Medi 1843); anerchodd gyfarfodydd mawr yn hydref 1843 a llunio’u deisebau i’r Frenhines.",
          url="https://biography.wales/article/s-WILL-HUG-1796"),
     _src("lr3-borrow", "Borrow, Wild Wales", "Borrow, Wild Wales", "Wild Wales (1862), chapter 92",
          "George Borrow, Wild Wales: its people, language and scenery", "George Borrow, Wild Wales: its people, language and scenery",
