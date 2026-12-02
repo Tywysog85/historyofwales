@@ -70,7 +70,7 @@ def add(name, doc):
     lab = "Yn y bennod hon" if cy else "In this chapter"   # the site reads like a book (master list, 30 Nov 2026)
     n = len(items)
     lis = "".join(f'<li><a href="#{i}">{html.escape(t, quote=False)}</a></li>' for i, t in items)
-    toc = (f'<nav class="toc page-toc" id="contents" aria-label="{lab}"><details open><summary><b>{lab}</b> '
+    toc = (f'<nav class="toc page-toc" id="contents" aria-label="{lab}"><details><summary><b>{lab}</b> '
            f'<small>{n} {"adran" if cy else "sections"}</small></summary><ol class="toc-list{" two" if n > 6 else ""}">{lis}</ol></details></nav>')
     # near the top: at the start of the first part of the page under its title
     s = re.search(r'<section\b[^>]*>\s*<div class="wrap[^"]*">', body)

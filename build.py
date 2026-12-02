@@ -2254,7 +2254,18 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
     # heading then gets id= and a small link to itself, so any section can be shared.
     out, rows = "", []
     hids = list(hids or [])
-    for a in pars + [""]:
+    # Reads like a book (Ifan, 2 Dec 2026): in a long text with chapters, the story is not broken up by boxes.
+    # A fact table at the top ("|| " rows before the first "## ") moves to the end, as "At a Glance", and the link
+    # buttons ("-> " lines) gather into one row after the last chapter.
+    tail, links = [], []
+    if any(a.startswith("## ") for a in pars):
+        first = next(i for i, a in enumerate(pars) if a.startswith("## "))
+        glance = [a for a in pars[:first] if a.startswith("|| ")]
+        links = [a for a in pars if a.startswith("-> ")]
+        if glance:
+            tail = ["### " + ("Yn Gryno" if cy else "At a Glance")] + glance
+        pars = [a for i, a in enumerate(pars) if not a.startswith("-> ") and not (i < first and a.startswith("|| "))]
+    for a in pars + tail + [""]:
         if a.startswith("|| "):
             rows.append(a[3:].split(" | ", 1))
             continue
@@ -2290,6 +2301,9 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
             out += f'<blockquote class="pq"><p>{e(q)}</p>' + (f"<cite>{e(c)}</cite>" if c else "") + "</blockquote>"
         else:
             out += f"<p>{e(a)}</p>"
+    if links:
+        out += '<p class="l-links book-links">' + " ".join(
+            f'<a class="btn" href="{e(h.strip())}">{e(t.strip())} →</a>' for h, _, t in (a[3:].partition(" | ") for a in links)) + "</p>"
     return out
 
 
@@ -2774,7 +2788,7 @@ def story_toc(x, ids, label=("In this chapter", "Yn y bennod hon")):   # "In thi
         cy = lang == "cy"
         lis = "".join(f'<li><a href="#{i}">{e(h)}</a></li>' for i, h in zip(ids, heads))
         n = len(ids)
-        return (f'<nav class="toc l-{lang}" lang="{lang}" id="contents" aria-label="{h_cy if cy else h_en}"><details open>'
+        return (f'<nav class="toc l-{lang}" lang="{lang}" id="contents" aria-label="{h_cy if cy else h_en}"><details>'
                 f'<summary><b>{h_cy if cy else h_en}</b><small>{n} {"adran" if cy else "sections"} · {x["mins"]} {"munud" if cy else "min"}</small></summary>'
                 f'<ol class="toc-list{" two" if n > 6 else ""}">{lis}</ol></details></nav>')
     return (one(_heads(x["pEn"]), "en", *label)
