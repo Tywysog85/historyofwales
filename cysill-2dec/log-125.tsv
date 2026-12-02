@@ -1,0 +1,24 @@
+file	line	flagged	explanation	suggestion1	suggestion2	suggestion3	context
+rhan-125.txt	1	Saesneg)Un		Sangwn			Cadw, Llywodraeth Cymru (Saesneg)Un o Dri Chastell Gwent, ar lan afon Mynwy uwchben un o’r prif ffyrdd rhwng Cymru a Lloegr; adfeilion y gaer ddiweddarach a gododd Hubert de Burgh yn y drydedd ganrif ar ddeg a welir heddiw, a’i muriau o amgylch tŵr crwn canolog fel gorthwr Bronllys a Thretŵr.
+rhan-125.txt	3	rendr		tendr	dendr	rendro	O 1254 yr Arglwydd Edward, Edward I wedyn, a ddaliai’r Tri Chastell, a’r Castell Gwyn, a gafodd ei enw efallai o’r rendr gwyn ar ei furiau, oedd ei gastell cyntaf yng Nghymru, ymhell cyn Conwy a Chaernarfon.
+rhan-125.txt	4	fitz		fit	fitw	fi	Daw’r diwrnod i ben lle dechreuodd, yn Nhrefynwy, lle nad oes ond darnau ar ôl o’r castell a sefydlodd William fitz Osbern yn yr unfed ganrif ar ddeg, a lle ganed Harri V yn y Tŵr Mawr ar 16 Medi 1386.
+rhan-125.txt	8	arhosfan		arhosfa’n	arhosfa	arhosan	5 arhosfan 1 awr 5 munud ar y ffordd, tua 18 milltirGadael am 10:00, yn ôl erbyn tua 17:35
+rhan-125.txt	8	milltirGadael		milltir gadael			5 arhosfan 1 awr 5 munud ar y ffordd, tua 18 milltirGadael am 10:00, yn ôl erbyn tua 17:35
+rhan-125.txt	14	o Piler	Mae 'o' yn achosi treiglad meddal | Awgrym : o Biler	o Biler			Taith y prynhawn, o Piler Eliseg
+rhan-125.txt	15	o Llanystumdwy	Mae 'o' yn achosi treiglad meddal | Awgrym : o Lanystumdwy	o Lanystumdwy			Taith y prynhawn, o Llanystumdwy
+rhan-125.txt	16	o Castell	Mae 'o' yn achosi treiglad meddal | Awgrym : o Gastell	o Gastell			Taith y prynhawn, o Castell Trefaldwyn
+rhan-125.txt	18	cromlech borth fach	Nid yw ansoddair fel 'bach' yn treiglo ar 61 enwau gwrywaidd nac enwau lluosog. | Ond os yw 'fach' yn disgrifio 'cromlech borth' ac nid 'borth' yn unig mae angen treiglad. | Awgrym : cromlech borth bach	cromlech borth bach			Dau feddrod carreg y ffermwyr cyntaf ar arfordir Ardudwy, a godwyd sawl cenhedlaeth ar wahân: cromlech borth fach, a beddrod mwy y cymerodd ei garnedd hir ei chymydog i mewn yn ddiweddarach.
+rhan-125.txt	26	ddimSiambr		ddim siambr			Mynediad am ddimSiambr Gladdu Llugwy
+rhan-125.txt	22	o Castell	Mae 'o' yn achosi treiglad meddal | Awgrym : o Gastell	o Gastell			Taith y prynhawn, o Castell y Bere
+rhan-125.txt	25	o Bryn	Mae 'o' yn achosi treiglad meddal | Neu mae•n bosib eich bod chi wedi camsillfau 'Bryn' | Awgrymiadau : Gweler isod	o Fryn	o Brŷn		Taith y prynhawn, o Bryn Celli Ddu
+rhan-125.txt	27	o Croes	Mae •o' yn achosi t reiglad meddal | Awgrym : o Groes	o Groes			Taith y prynhawn, o Croes Caeriw
+rhan-125.txt	35	mynediadAmgueddfa		mynediad amgueddfa			Tâl mynediadAmgueddfa ac Oriel Gelf Dinbych-y-pysgod
+rhan-125.txt	38	ddimCarreg		ddim carreg			Mynediad am ddimCarreg Coetan Arthur
+rhan-125.txt	40	ddimCarn		ddim carn			Tir agored, am ddimCarn Menyn a Cherrig Gleision y Preseli
+rhan-125.txt	41	ddimCylch		dadymchwelwch	dadymchwelech	ddiylch	Tir agored, am ddimCylch Cerrig Gors Fawr
+rhan-125.txt	36	o Capel	Mae 'o' yn achosi treiglad meddal | Awgrym : o Gapel	o Gapel			Taith y prynhawn, o Capel Non
+rhan-125.txt	37	o Castell	Mae 'o' yn achosi treiglad meddal | Awgrym : o Gastell	o Gastell			Taith y prynhawn, o Castell Cilgerran
+rhan-125.txt	41	Fawr / Taith	Mae enw fel 'Taith' yn treiglo'n feddal ar ôl ansoddair | Awgrym : Fawr Daith	Fawr Daith			Tir agored, am ddimCylch Cerrig Gors Fawr / Taith y prynhawn, o Castell Dryslwyn
+rhan-125.txt	42	o Castell	Mae 'o' yn achosi treiglad meddal | Awgrym : o Gastell	o Gastell			Taith y prynhawn, o Castell Dryslwyn
+rhan-125.txt	46	yn Merthyr	Mae 'Merthyr' yn treiglo'n feddal ar 61 yn/ 'n (traethiadol) neu yn drwynol ar ôl yr arddodiad •yn' | Awgrymiadau : Gweler isod	yn Ferthyr	ym Merthyr		17:25Gorffen yn Merthyr Tudful
+rhan-125.txt	47	o Pwll	Mae 'o' yn achosi treiglad meddal | Awgrym : o Bwll	o Bwll			Taith y prynhawn, o Pwll Mawr, Blaenafon
