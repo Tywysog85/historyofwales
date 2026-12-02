@@ -201,7 +201,8 @@ add("Q3401324", "welsh", "The princes of Deheubarth, probably Rhys Gryg", "Tywys
     ["place-dryslwyn.html", "person-rhys-ap-maredudd.html", "event-the-rising-of-rhys-ap-maredudd.html"])
 add("Q4516540", "welsh", "Maredudd ap Rhys Gryg", "Maredudd ap Rhys Gryg", "c. 1240",
     "One of the few stone castles built by a Welsh lord in the south-west (Dyfed), in a loop of the Teifi. Owain Glyndŵr’s men held it in 1403.",
-    "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.")
+    "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.",
+    ["place-newcastle-emlyn-castle.html", "person-rhys-ap-maredudd.html"])
 add("Q3403691", "welsh", "The princes of Deheubarth; rebuilt in stone after 1283", "Tywysogion Deheubarth; fe’i hailgodwyd mewn carreg wedi 1283", "13th century",
     "On a crag ninety metres above the Cennen, with a passage cut down into a cave. Local tradition holds that the first castle was built by Urien, a knight of Arthur’s court.",
     "Ar graig naw deg metr uwchben afon Cennen, gyda thramwyfa wedi’i thorri i lawr i ogof. Yn ôl traddodiad lleol codwyd y castell cyntaf gan Urien, un o farchogion llys Arthur.",
@@ -266,7 +267,7 @@ add("Q319745", "crown", "Edward I", "Edward I", "from 1277",
 add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar fwnt Normanaidd cynharach", "1277",
     "Only the great earthworks remain. Llywelyn ap Gruffudd fell at Cilmeri, three miles away, on 11 December 1282.",
     "Dim ond y gwrthgloddiau mawr sy’n aros. Syrthiodd Llywelyn ap Gruffudd yng Nghilmeri, dair milltir i ffwrdd, ar 11 Rhagfyr 1282.",
-    ["place-cilmeri.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-builth-castle.html", "place-cilmeri.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q3400816", "crown", "Henry III", "Harri III", "from 1223",
     "In the Treaty of Montgomery, 1267, Henry III recognised Llywelyn ap Gruffudd as Prince of Wales; Llywelyn did homage at the ford of Rhyd Chwima below.",
     "Yng Nghytundeb Trefaldwyn, 1267, cydnabu Harri III Lywelyn ap Gruffudd yn Dywysog Cymru; talodd Llywelyn wrogaeth wrth ryd Rhyd Chwima islaw.",
@@ -375,7 +376,7 @@ add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarl
 add("Q3403676", "norman", "Begun by Dafydd ap Gruffudd; finished by Reginald de Grey", "Dechreuwyd gan Ddafydd ap Gruffudd; fe’i gorffennwyd gan Reginald de Grey", "from 1277",
     "Owain Glyndŵr’s rising began with an attack on Ruthin in September 1400.",
     "Dechreuodd gwrthryfel Owain Glyndŵr gydag ymosodiad ar Ruthun ym Medi 1400.",
-    ["person-owain-glyndwr.html"])
+    ["place-ruthin-castle.html", "person-owain-glyndwr.html"])
 add("Q5884534", "norman", "John de Warenne, Earl of Surrey", "John de Warenne, Iarll Surrey", "after 1282",
     "A five-sided castle on a sandstone rock by the Dee; its stone was later carried off to build Eaton Hall.",
     "Castell pum ochr ar graig dywodfaen ger afon Dyfrdwy; cariwyd ei gerrig yn ddiweddarach i godi Eaton Hall.",
@@ -401,7 +402,8 @@ add("Q13126913", "norman", "Robert fitz Martin; strengthened by the Lord Rhys", 
     ["person-yr-arglwydd-rhys.html"])
 add("Q15262178", "norman", "William FitzMartin", "William FitzMartin", "c. 1191",
     "Built after the Lord Rhys took Nevern; the gatehouse is now part of a house.",
-    "Fe’i codwyd wedi i’r Arglwydd Rhys gipio Nanhyfer; mae’r porthdy bellach yn rhan o dŷ.")
+    "Fe’i codwyd wedi i’r Arglwydd Rhys gipio Nanhyfer; mae’r porthdy bellach yn rhan o dŷ.",
+    ["place-newport-castle-pembrokeshire.html", "town-newport-pembrokeshire.html"])
 add("Q8027762", "norman", "Wizo the Fleming", "Wizo’r Ffleming", "c. 1110",
     "Llywelyn ab Iorwerth took it in 1220.", "Cipiodd Llywelyn ab Iorwerth ef yn 1220.",
     ["person-llywelyn-fawr.html"])
@@ -416,7 +418,7 @@ add("Q7699534", "norman", "Norman lords of Pembroke", "Arglwyddi Normanaidd Penf
     "Yn 1471 dihangodd Siasbar Tudur a Harri Tudur ifanc o Ddinbych-y-pysgod ar y môr i Lydaw.",
     ["person-harri-tudur.html"])
 add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
-    "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.")
+    "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.", ["place-picton-castle.html"])
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
     "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-llawhaden-castle.html", "place-stdavids.html"])
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
@@ -440,7 +442,15 @@ add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "
     ["place-caerleon.html"])
 add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "")
 add("Q17743079", "norman", "Norman lords of Bronllys", "Arglwyddi Normanaidd Bronllys", "12th–13th century",
-    "A round tower on its motte.", "Tŵr crwn ar ei fwnt.")
+    "A round tower on its motte.", "Tŵr crwn ar ei fwnt.", ["place-bronllys-castle.html"])
+add("Q3402116", "norman", "The de Barri family", "Teulu de Barri", "1100s",
+    "The family of Gerallt Gymro took their name from Barry Island; a gateway of the 1200s remains.",
+    "Cymerodd teulu Gerallt Gymro eu henw o Ynys y Barri; mae porth o’r 1200au yn aros.",
+    ["place-barry-castle.html", "person-gerallt-gymro.html"])
+add("Q17741518", "norman", "The de la Roche family", "Teulu de la Roche", "late 1100s",
+    "A small round-towered castle on a cliff above the Daugleddau, upper Milford Haven.",
+    "Castell bach tŵr crwn ar glogwyn uwchben Daugleddau, rhan uchaf Aberdaugleddau.",
+    ["place-benton-castle.html"])
 add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th century",
     "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.")
 add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
@@ -482,14 +492,18 @@ add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval r
 add("Q3402621", "later", "Thomas Hopper for George Hay Dawkins-Pennant", "Thomas Hopper i George Hay Dawkins-Pennant", "1820–1837",
     "A neo-Norman castle built on the wealth of the Penrhyn slate quarry. Inside is a bed carved from slate.",
     "Castell neo-Normanaidd a godwyd ar gyfoeth chwarel lechi’r Penrhyn. Y tu mewn mae gwely wedi’i gerfio o lechen.",
-    ["place-dinorwig.html"])
+    ["place-penrhyn.html", "place-dinorwig.html"])
+add("Q7164590", "norman", "The Penrice family, lords under Gower", "Teulu Penrice, arglwyddi dan Ŵyr", "c. 1200; 13th century",
+    "A great walled court above Oxwich Bay with a rare early round tower, one of the ‘three keys of Gower’.",
+    "Llys caerog mawr uwchben bae Oxwich gyda thŵr crwn cynnar prin, un o ‘dair allwedd Gŵyr’.",
+    ["place-penrice-castle.html", "place-oxwich-castle.html"])
 add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "")
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
 add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
 add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "")
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
-    "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.")
+    "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
     "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.",
     ["place-st-donats-castle.html"])
