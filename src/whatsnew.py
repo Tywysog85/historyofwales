@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
+     "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Owain Glyndŵr’s court at Sycharth, Ruthin, Builth, Newcastle Emlyn, Newport in Pembrokeshire, Penrhyn, Penrice, Picton, Ruperra, Barry, Benton and Bronllys.",
+     "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: llys Owain Glyndŵr yn Sycharth, Rhuthun, Llanfair-ym-Muallt, Castellnewydd Emlyn, Trefdraeth, y Penrhyn, Penrhys, Castell Pictwn, Rhiwperra, y Barri, Benton a Brynllys.",
+     "place-ruthin-castle.html"),
     ("2026-12-02", "Twenty-one more saints of Wales", "Un ar hugain yn rhagor o saint Cymru",
      "Twenty-one new five-minute pages in English and Cymraeg: Tyfrydog of Anglesey, Tybie of Llandybie, Cywair of Llyn Tegid, Celynin, Cadfarch of Penegoes, Dogfan of Llanrhaeadr-ym-Mochnant, Cynwyd of Llangynwyd, Sadwrn of Henllan, Eigen of Côr Eurgain, the Seven Saints of Llanddowror and more, each with their churches, wells and feast days.",
      "Un ar hugain o dudalennau pum munud newydd yn Saesneg a Chymraeg: Tyfrydog o Fôn, Tybïe o Landybïe, Cywair o Lyn Tegid, Celynin, Cadfarch o Benegoes, Dogfan o Lanrhaeadr-ym-Mochnant, Cynwyd o Langynwyd, Sadwrn o Henllan, Eigen o Gôr Eurgain, Saith Sant Llanddowror a mwy, gyda’u heglwysi, eu ffynhonnau a’u gwyliau.",
@@ -2038,6 +2042,7 @@ GROUPS = {
     "person-gareth-jones.html": ['people/custennin-fendigaid', 'people/gwladus-ddu', 'people/arthur-prince-of-wales', 'people/john-wynn-gwydir', 'people/thomas-picton', 'people/william-jones-chartist', 'people/paul-robeson', 'people/gareth-jones'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "place-ruthin-castle.html": ['places/newcastle-emlyn-castle', 'places/newport-castle-pembrokeshire', 'places/penrhyn', 'places/penrice-castle', 'places/picton-castle', 'places/ruperra-castle', 'places/ruthin-castle', 'places/sycharth', 'places/barry-castle', 'places/benton-castle', 'places/bronllys-castle', 'places/builth-castle'],
     "place-dryslwyn.html": ['places/caldicot-castle', 'places/candleston-castle', 'places/oxwich-castle', 'places/oystermouth-castle', 'places/st-donats-castle', 'places/st-fagans-castle', 'places/abergavenny-castle', 'places/dryslwyn', 'places/gwydir-castle', 'places/hawarden-old-castle', 'places/loughor-castle', 'places/neath-castle'],
     "place-skenfrith-castle.html": ['places/llawhaden-castle', 'places/newcastle-castle-bridgend', 'places/ogmore-castle', 'places/pennard-castle', 'places/skenfrith-castle', 'places/swansea-castle', 'places/white-castle', 'places/bodelwyddan-castle'],
     "place-manorbier-castle.html": ['places/laugharne-castle', 'places/carew-castle', 'places/llansteffan-castle', 'places/manorbier-castle', 'places/aberlleiniog-castle', 'places/cilgerran-castle', 'places/deganwy', 'places/grosmont-castle', 'places/carmarthen-castle', 'places/coity-castle', 'places/kenfig-castle', 'places/llanymddyfri'],

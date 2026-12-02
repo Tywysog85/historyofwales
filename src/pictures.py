@@ -50,6 +50,7 @@ PAGE = {
     # pages that had no picture of their own, so their What's new lines had none (Ifan, 14 November 2026)
     "story-rhys.html": "g:person-yr-arglwydd-rhys@50% 22%",
     "story-nest.html": "g:cast-cilgerran",
+    "place-picton-castle.html": "g:cast-picton",
     "place-llansteffan-castle.html": "g:cast-llansteffan",
     "place-white-castle.html": "g:cast-white-castle",
     "books.html": "g:trea-st-chad@50% 30%",
