@@ -53,7 +53,7 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 ## Publishing
 
-Changes are made on a branch and published by merging a pull request into `main`. Ifan's Mini-PC builds `main` and publishes it to Cloudflare Pages every hour on the hour when `main` has changed, so merged work goes live within about an hour (see SKILLS.md, "Publishing"). GitHub Actions has been off since 18 November 2026; the PC runs the checks instead, and only real problems reach Ifan (SKILLS.md, "Emails from GitHub: only real problems").
+Merging a pull request into `main` publishes it: Ifan's Mini-PC builds `main` and uploads it to Cloudflare Pages every hour on the hour (details in `SKILLS.md`, "Publishing").
 
 ## Visitor statistics
 
@@ -63,7 +63,7 @@ Visitors are counted with [GoatCounter](https://www.goatcounter.com), which uses
 
 Photos are linked from Wikimedia Commons in `src/photos.py`. The gallery's pictures are stored on the site itself (`src/static/gallery/`), with the photographer and licence of each in `src/gallery_photos.py`; when a place or person has a gallery picture, their page uses it. Pages without a photo show a picture drawn in code by `src/art.py`. Use only photos you own or that carry a free licence, and credit the photographer and licence on the page.
 
-Wikimedia, Geograph and archive.org are blocked from Claude's cloud computer, so pictures are fetched by Ifan's PC: see "Jobs on the Mini-PC" and "More picture sources when Commons has nothing" in `SKILLS.md` (`tools/book_pictures.py` cuts engravings out of the library's old books).
+Pictures the cloud can't reach are fetched by Ifan's PC (`SKILLS.md`, "Jobs on the PC" and "Pictures when Commons has nothing").
 
 ## Credits for artwork
 
