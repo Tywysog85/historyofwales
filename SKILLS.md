@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### A two-sided debate page (2 Dec 2026)
+When Ifan asks for a page that argues both ways (`src/iolo_debate.py`), give each side its own run of headings in its strongest form, end with a `||` table of "what the critics say | what can be said for him" and a line leaving the reader to decide, and note the exception beside the house rule in `EDITORIAL.md` so no later audit "fixes" it. Quote scholars' own words only from a page read (the DWB articles), and say "the surviving manuscripts" rather than "no manuscript". The 1789 Dafydd ap Gwilym in the Library carries `@@modern N` links to dafyddapgwilym.net, so a poem number finds its Library part.
 ### Out-of-order replies and words the build rewrites (site review, 2 Dec 2026)
 - `forum.js`: each screen takes a number (`gen`); a reply whose number is no longer current is dropped (`fresh(g, fn)`), errors too. Use the same for any page script that fetches on clicks.
 - The Cymraeg rule turns "the Welsh" into "the Cymry", so write "beside the Cymraeg text" where the language is meant. The place-name rule now keeps "Oriel Môn" (`KEEP_BEFORE` in `src/placename_rule.py`).
