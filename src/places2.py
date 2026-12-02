@@ -190,6 +190,19 @@ MORE_PLACES = [
  _p("carn-menyn-bluestones", "Carn Menyn and the Preseli Bluestones", "Carn Menyn a Cherrig Gleision y Preseli", "ancient", 51.960, -4.703, "c. 3000 BC", "mtn", "",
     "The rocks of spotted dolerite on the Preseli Hills that gave Stonehenge its bluestones, some 175 miles to the east, with quarry hollows, pillars left on the slope and the cairn called Coetan Arthur.",
     "Creigiau dolerit smotiog Mynyddoedd y Preseli a roddodd ei cherrig gleision i Gôr y Cewri, tua 175 milltir i’r dwyrain, gyda phantiau chwarel, pileri a adawyd ar y llethr a’r garnedd a elwir Coetan Arthur."),
+ # Day 4 (2 December 2026): a stone circle, a stone row, a pair of standing stones and a Roman fort, from Coflein and Cadw (src/place_long_ancient_e.py)
+ _p("druids-circle-penmaenmawr", "The Druids’ Circle, Penmaenmawr", "Cylch y Derwyddon, Penmaenmawr", "ancient", 53.253, -3.916, "Bronze Age", "stone", "",
+    "Meini Hirion, a ring of tall stones in a low bank on the moor 1,300 feet above Penmaenmawr, with a burial at its heart, other circles and cairns around it, and an old track past it from the Graig Lwyd axe factory.",
+    "Meini Hirion, cylch o feini tal mewn clawdd isel ar y rhos 1,300 troedfedd uwchben Penmaenmawr, â chladdedigaeth yn ei galon, cylchoedd a charneddau eraill o’i gwmpas, a hen lwybr heibio iddo o ffatri fwyeill Graig Lwyd."),
+ _p("harolds-stones-trellech", "Harold’s Stones, Trellech", "Cerrig Harold, Tryleg", "ancient", 51.743, -2.727, "Bronze Age", "stone", "",
+    "Three leaning stones of puddingstone in a row at the edge of Trellech, the middle one carved with cup marks; they may have given the village its name, and Lady Probert’s Sundial of 1689 in the church shows them with their heights.",
+    "Tri maen gwyrog o garreg bwdin mewn rhes ar gyrion Tryleg, a nodau cwpan wedi’u cerfio ar yr un canol; efallai iddynt roi ei enw i’r pentref, ac mae Deial Haul yr Arglwyddes Probert o 1689 yn yr eglwys yn eu dangos gyda’u huchder."),
+ _p("penrhosfeilw-standing-stones", "Penrhos Feilw Standing Stones", "Meini Hirion Penrhosfeilw", "ancient", 53.296, -4.662, "Bronze Age", "stone", "",
+    "Two thin slabs three metres tall, side by side on a ridge of Holy Island near Holyhead, raised in the Bronze Age; tradition tells of a grave with weapons between them and a ring of stones around.",
+    "Dau slab tenau tri metr o daldra, ochr yn ochr ar grib ar Ynys Gybi ger Caergybi, a godwyd yn yr Oes Efydd; mae traddodiad yn sôn am fedd ag arfau rhyngddynt a chylch o feini o’u cwmpas."),
+ _p("castell-collen", "Castell Collen Roman Fort", "Caer Rufeinig Castell Collen", "roman", 52.256, -3.384, "AD 70s", "arches", "",
+    "A Roman fort above the River Ithon by Llandrindod Wells, built in the years of the conquest and later made smaller, with the open trenches of the 1911–13 digging, a bath-house, a civilian settlement and a road on the line of Sarn Helen.",
+    "Caer Rufeinig uwchben afon Ieithon ger Llandrindod, a godwyd ym mlynyddoedd y goresgyn ac a wnaed yn llai yn ddiweddarach, gyda ffosydd agored cloddio 1911–13, baddondy, anheddiad sifil a ffordd ar linell Sarn Helen."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
