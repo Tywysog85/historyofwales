@@ -40,15 +40,15 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Robert Vaughan of Hengwrt (c. 1592–1667): antiquary, Hengwrt manuscripts (https://historyofwales.cymru/en/people/robert-vaughan-hengwrt, 1 Dec)
 - [x] Charles Edwards (1628–c. 1691): writer, Y Ffydd Ddi-ffuant (https://historyofwales.cymru/en/people/charles-edwards, 1 Dec)
 - [x] Vavasor Powell (1617–1670): preacher (https://historyofwales.cymru/en/people/vavasor-powell, 1 Dec)
-- [ ] Walter Cradock (c. 1606–1659): preacher
-- [ ] Huw Morys (1622–1709): poet
-- [ ] Henry Rowlands (1655–1723): antiquary, Mona Antiqua Restaurata
-- [ ] Sir Leoline Jenkins (1625–1685): lawyer, statesman, benefactor of Jesus College
-- [ ] Lewis Evans (c. 1700–1756): mapmaker of America
-- [ ] Madam Bridget Bevan (1698–1779): patron of the circulating schools
-- [ ] Richard Morris (1703–1779): founder of the Cymmrodorion
-- [ ] William Morris (1705–1763): one of the Morris brothers
-- [ ] Peter Williams (1723–1796): Bible commentator
+- [x] Walter Cradock (c. 1606–1659): preacher (https://historyofwales.cymru/en/people/walter-cradock, 2 Dec)
+- [x] Huw Morys (1622–1709): poet (https://historyofwales.cymru/en/people/huw-morys, 2 Dec)
+- [x] Henry Rowlands (1655–1723): antiquary, Mona Antiqua Restaurata (already a long read: https://historyofwales.cymru/en/long-reads/henry-rowlands-mona-antiqua)
+- [x] Sir Leoline Jenkins (1625–1685): lawyer, statesman, benefactor of Jesus College (https://historyofwales.cymru/en/people/leoline-jenkins, 2 Dec)
+- [x] Lewis Evans (c. 1700–1756): mapmaker of America (https://historyofwales.cymru/en/people/lewis-evans-mapmaker, 2 Dec)
+- [x] Madam Bridget Bevan (1698–1779): patron of the circulating schools (https://historyofwales.cymru/en/people/bridget-bevan, 2 Dec)
+- [x] Richard Morris (1703–1779): founder of the Cymmrodorion (https://historyofwales.cymru/en/people/richard-morris, 2 Dec)
+- [x] William Morris (1705–1763): one of the Morris brothers (https://historyofwales.cymru/en/people/william-morris-anglesey, 2 Dec)
+- [x] Peter Williams (1723–1796): Bible commentator (https://historyofwales.cymru/en/people/peter-williams, 2 Dec)
 - [ ] Thomas Johnes of Hafod (1748–1816): landowner, printer, translator
 - [ ] Thomas Coke (1747–1814): father of Methodist missions
 - [ ] John Elias (1774–1841): preacher

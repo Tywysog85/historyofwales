@@ -45,7 +45,7 @@ class P(HTMLParser):
             s.buf.append(d)
 
 def sents(l):
-    for x in re.split('(?<=[.!?…])\s+|\s*[·•|]\s*|←|→|↗', l):
+    for x in re.split(r'(?<=[.!?…])\s+|\s*[·•|]\s*|←|→|↗', l):
         x = x.strip(' "“”')
         if x: yield x
 

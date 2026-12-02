@@ -129,6 +129,14 @@ PLACE_PHOTOS.update({
  "carn-menyn-bluestones": ("Carn Menyn - geograph.org.uk - 1917437.jpg", "Carn Menyn, the outcrop of spotted dolerite bluestone on the Preseli Hills", "Carn Menyn, brigiad carreg las dolerit smotiog ar Fynyddoedd y Preseli", "Rudi Winter, CC BY-SA 2.0"),
 })
 
+# The Druids' Circle, Harold's Stones, Penrhos Feilw and Castell Collen from Coflein and Cadw (day 4, 2 December 2026), pictures from _research/day4/pictures.json
+PLACE_PHOTOS.update({
+ "druids-circle-penmaenmawr": ("The Druid's Circle - geograph.org.uk - 5493800.jpg", "The Druids’ Circle, Meini Hirion, on the moor above Penmaenmawr", "Cylch y Derwyddon, Meini Hirion, ar y rhos uwchben Penmaenmawr", "Chris Andrews, CC BY-SA 2.0"),
+ "harolds-stones-trellech": ("Harold's Stones in Trellech.jpg", "The three leaning puddingstone stones of Harold’s Stones at Trellech", "Tri maen gwyrog carreg bwdin Cerrig Harold yn Nhryleg", "Nessy, CC BY-SA 4.0"),
+ "penrhosfeilw-standing-stones": ("Penrhos Feilw Standing Stones - geograph.org.uk - 3918941.jpg", "The two tall Bronze Age standing stones of Penrhos Feilw on Holy Island", "Dau faen hir tal Penrhosfeilw o’r Oes Efydd ar Ynys Gybi", "Chris Heaton, CC BY-SA 2.0"),
+ "castell-collen": ("Castell Collen Roman Fort - geograph.org.uk - 413626.jpg", "The grassy ramparts of Castell Collen Roman fort above the Ithon", "Cloddiau glaswelltog caer Rufeinig Castell Collen uwchben Ieithon", "David Medcalf, CC BY-SA 2.0"),
+})
+
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
 for _i in range(1, 31):
