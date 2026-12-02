@@ -422,12 +422,16 @@ def jobs():
     """Every (id, lang) whose file is missing, out of date, read by another voice, or asked for again."""
     req, out, by_id = request(), [], everything()
     todo = list(F.STORIES) + [by_id[k] for k in wanted_pages() if ready(by_id[k], req)]
+    pin = {}  # "just" entries may name one language: "arthur:cy"
     if req.get("just"):  # "just": these ids and nothing else (e.g. one long read re-recorded on its own)
-        todo = [by_id[k] for k in req["just"] if k in by_id]
+        pin = {k.split(":")[0]: k.split(":")[1] for k in req["just"] if ":" in k}
+        todo = [by_id[k.split(":")[0]] for k in req["just"] if k.split(":")[0] in by_id]
     for x in todo:
         for lang in ("en", "cy"):
             key = req.get(lang)
             if not key or (req.get("langs") and lang not in req["langs"]):  # "langs": ["en"] records English only
+                continue
+            if pin.get(x["id"], lang) != lang:
                 continue
             have = L.MANIFEST.get(x["id"], {}).get(lang)
             if (req.get("redo") or x["id"] in req.get("only", []) or not have or have.get("hash") != L.words_hash(x, lang)
