@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### A Welsh place name slips onto an English page (2 Dec 2026)
+The build only swaps names listed in `NAMES` in `src/placename_rule.py`. When Ifan spots one (Rhaeadr on Wallace's page), add the pair there, plus any similar towns, and rebuild: every English page follows. Check new pairs for waterfalls or names that share a word (bare "Rhaeadr" means "waterfall": `Pistyll Rhaeadr`, `Rhaeadr Rwst` keep theirs). Grep `_site/en` for "English [A-Z]" pairs to catch false swaps.
 ### Out-of-order replies and words the build rewrites (site review, 2 Dec 2026)
 - `forum.js`: each screen takes a number (`gen`); a reply whose number is no longer current is dropped (`fresh(g, fn)`), errors too. Use the same for any page script that fetches on clicks.
 - The Cymraeg rule turns "the Welsh" into "the Cymry", so write "beside the Cymraeg text" where the language is meant. The place-name rule now keeps "Oriel Môn" (`KEEP_BEFORE` in `src/placename_rule.py`).
