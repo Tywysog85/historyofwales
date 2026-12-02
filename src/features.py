@@ -845,3 +845,5 @@ for _s in STORIES:  # A nation of readers (src/readers.py), linked from the long
 for _s in STORIES:  # the great Welsh dictionaries (src/dictionaries.py), linked from the long reads on the language and the lost letters
     if _s["id"] in ("language", "lost-letters"):
         _s["links"] = _s.get("links", []) + [("story-welsh-dictionaries.html", "The great Welsh dictionaries, from Salesbury to Silvan Evans", "Y geiriaduron Cymraeg mawr, o Salesbury i Silvan Evans")]
+import welsh_surnames as _WSUR  # The History of Welsh Surnames (src/welsh_surnames.py, 2 Dec 2026)
+STORIES = STORIES + [_WSUR.STORY]

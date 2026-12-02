@@ -1254,6 +1254,8 @@ from petrie import CITES as _PETRC  # noqa: E402  (Petrie, Neglected British His
 S.update(_PETRC)
 from penguin import CITES as _PNGC  # noqa: E402  (Pen gwyn, src/penguin.py)
 S.update(_PNGC)
+from welsh_surnames import CITES as _WSURC  # noqa: E402  (The History of Welsh Surnames, src/welsh_surnames.py)
+S.update(_WSURC)
 from samwell import CITES as _SAMWC  # noqa: E402  (David Samwell, src/samwell.py)
 S.update(_SAMWC)
 from defenders import CITES as _DEFC  # noqa: E402  (defenders of the old records, src/defenders.py)

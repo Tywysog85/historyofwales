@@ -961,3 +961,20 @@ REFS["bill-cooper-after-the-flood"] = dict(dwb=["geoffrey-of-monmouth"], items=[
 import defenders as _DFF  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 for _k, _w in _DFF.WIRE.items():
     REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
+REFS["welsh-surnames"] = dict(dwb=["john-price", "ifan-ab-owen-edwards"], items=[  # The History of Welsh Surnames (src/welsh_surnames.py)
+    (B, "T. J. Morgan and Prys Morgan", "Welsh Surnames", "University of Wales Press, 1985; paperback 1994",
+     "The first full-scale study of Welsh surnames: a classification of every kind of name and a dictionary of the names and their variants.",
+     "Yr astudiaeth lawn gyntaf o gyfenwau Cymreig: dosbarthiad o bob math o enw a geiriadur o’r enwau a’u hamrywiadau.", "https://uwp.co.uk/book/welsh-surnames"),
+    (B, "John and Sheila Rowlands", "The Surnames of Wales", "Birmingham, 1996",
+     "Every surname in the marriages of Wales, 1813–37, mapped hundred by hundred, for family historians.",
+     "Pob cyfenw ym mhriodasau Cymru, 1813–37, wedi’u mapio fesul cantref, i haneswyr teulu."),
+    (W, "John and Sheila Rowlands", "The Distribution of Surnames in Wales", "Nomina 29 (2006)",
+     "A short, clear account of their survey, with the Registrar General’s words of 1856 and the maps of Jones, Wynne and the ap-names.",
+     "Hanes byr, clir o’u harolwg, gyda geiriau’r Cofrestrydd Cyffredinol yn 1856 a mapiau Jones, Wynne a’r enwau ap.", "https://www.snsbi.org.uk/Nomina_articles/Nomina_29_Rowlands.pdf"),
+    (W, "Prys Morgan", "Welsh Surnames: Why are there so many Joneses in Wales?", "Amgueddfa Cymru – Museum Wales, 2010",
+     "The co-author of Welsh Surnames explains the old way of naming and how so many families became Jones.",
+     "Cyd-awdur Welsh Surnames yn egluro’r hen ffordd o enwi a sut y daeth cymaint o deuluoedd yn Jones.", "https://museum.wales/articles/1220/Welsh-Surnames-Why-are-there-so-many-Joneses-in-Wales"),
+    (P, "Charles Wareing Bardsley", "A Dictionary of English and Welsh Surnames", "Henry Frowde, London, 1901",
+     "The old dictionary, with early examples of Vaughan, Wynne, Gough, Parry and Probert from the records; free to read in full.",
+     "Yr hen eiriadur, gydag enghreifftiau cynnar o Vaughan, Wynne, Gough, Parry a Probert o’r cofnodion; i’w ddarllen yn llawn am ddim.", "https://archive.org/details/adictionaryengl01bardgoog"),
+])
