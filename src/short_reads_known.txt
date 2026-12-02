@@ -185,7 +185,6 @@ texts/gwgon-brydydd-llywelyn
 texts/gwilym-ryfel-dadolwch
 texts/gwilym-ryfel-hanpych
 texts/gwledig-ar-bennic
-texts/gwyn
 texts/gwynfardd-rhys
 texts/gyc-moli-duw
 texts/gyc-yn-enw-domini
