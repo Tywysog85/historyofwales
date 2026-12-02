@@ -100,6 +100,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+
+### Left-over PC locks clear themselves (2 Dec 2026)
+- A job stopped mid-run (restart, killed ffmpeg) leaves `_work\jobs\jobs.lock` behind. `Take-Lock` in `_work\jobs\common.ps1` (shared by pc-fetch, pc-requests, link check, monthly, live check) now calls `Test-StaleLock`: stale when the lock's PowerShell process is gone, a `(recording)` lock isn't rewritten for 10 min, or it is over 3 hours old. Backups `*.bak-2dec`.
+- `weekly-email.ps1` ignores a `publish.lock` whose process is gone; `publish.ps1` already did. A hand-made hold (process 0) still lasts 3 hours.
+- The PC's safety check deletes locks or kills processes only on Ifan's own words in the thread (e.g. "yes, delete the jobs lock").
+
 ### Daily check when the PC is off (2 Dec 2026)
 If `tools/pc_jobs_done.json` hasn't come back after 40 minutes, ask Ifan for two screenshots (GoatCounter "last day" pages, Search Console "24 hours" pages), measure those pages from the morning's local build, and carry on. Remove `tools/pc_jobs.json` before merging either way.
 - **Pages read like a book (2 Dec 2026):** growth top-ups (`src/five_*.py` ADD) are added after a story's ending, so pages end and restart. When growing a page, weave the top-up into the story in date order (fewest chapters, linking sentences) and remove its ADD entry; Rhys ap Maredudd (`person_long_glyndwr_c.py`) is the model. `prose()` in build.py now moves an opening "||" facts table to the end ("At a Glance"/"Yn Gryno") and gathers "->" buttons into one row after the story; contents boxes start folded.
