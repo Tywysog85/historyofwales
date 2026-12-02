@@ -306,13 +306,13 @@ ADD["battle:dinasnewydd921"] = dict(
         "Llychlynnaidd y codwyd y gaer, a’i bod yn annhebyg iddi bara’n hir.[[cite:tl0112a-cpat-rhuddlan]]",
         "Mae eraill yn llai sicr. Noda llinell amser hanes Rhuddlan fod cloddiau a ffosydd ar gyrion de-ddwyreiniol y dref "
         "wedi’u cymryd yn wrthgloddiau’r gaer, ond tybia mai ger aber yr afon yr oedd hi yn hytrach, mewn man ar yr arfordir "
-        "sydd bellach ar goll ac a elwid yn ‘Bircloyt’ o hyd yn 1310. Geilw gasetiadur Gatehouse Rhuddlan yn ‘safle tebygol’, "
+        "sydd bellach ar goll ac a elwid yn ‘Bircloyt’ o hyd yn 1310. Geilw gasetïadur Gatehouse Rhuddlan yn ‘safle tebygol’, "
         "a gosododd golygydd y cronicl yn y bedwaredd ganrif ar bymtheg, Benjamin Thorpe, Cledemutha yn ne Cymru "
         "yn gyfan gwbl.[[cite:tl0112a-rhuddlan-hist,tl0112a-gatehouse,tl0112a-thorpe-cled]]",
         "Ddwy flynedd ynghynt, yn hwyr yng nghynhaeaf 919 OC, daethai Edward i Thelwall ar afon Merswy a gorchymyn codi "
         "bwrdeistref yno a gosod gwŷr ynddi, tra oedd llu arall o Fersia yn atgyweirio Manceinion. Felly roedd y caerau "
         "newydd yn ymlusgo’n gyson tua’r gorllewin ar hyd y ffordd ogleddol i Gymru. Beth bynnag y bwriadwyd i’r gaer yn "
-        "aber Clwyd ei gwarchod rhagddo, safai ar dir a adwaenai’r Cymry fel eu tir eu hunain, ac mae’r gasetiadur yn "
+        "aber Clwyd ei gwarchod rhagddo, safai ar dir a adwaenai’r Cymry fel eu tir eu hunain, ac mae’r gasetïadur yn "
         "cofnodi eu bod yn dal amddiffynfa yn Rhuddlan eto erbyn 1016, a ddaeth yn ganolfan frenhinol i frenhinoedd "
         "Gwynedd.[[cite:tl0112a-asc-thelwall,tl0112a-gatehouse]]",
         "Felly mewn un flwyddyn, 921 OC, mae Annales Cambriae yn cofnodi brwydr mewn ‘dinas newydd’, a’r cronicl Saesneg yn "

@@ -113,7 +113,7 @@ _c("f26a-lewis-carnarvon", _LS, "Carnarvon (Caer-yn-Arfon), in A Topographical D
     "Porthladd, bwrdeistref a thref farchnad o 8,001 o bobl yn 1849, tref y sir; mae siarter Llywelyn ab Iorwerth "
     "i briordy Penmon wedi’i dyddio o Gaernarfon yn 1221, ac mae Gerallt Gymro yn sôn am y lle yn 1188; i’r castell "
     "defnyddiwyd cerrig o furiau Segontium, calchfaen o Fôn a grutfaen o gyffiniau’r Faenol, a’r ddau’n cael eu "
-    "cario ar y Fenai; toewyd Tŵr yr Eryr ym mis Tachwedd 1316, rhoddwyd llawr iddo ym mis Chwefror 1317 a gosod "
+    "cario ar y Fenai; towyd Tŵr yr Eryr ym mis Tachwedd 1316, rhoddwyd llawr iddo ym mis Chwefror 1317 a gosod "
     "yr eryr ym mis Mawrth, a gosodwyd y ddelw frenhinol uwchben y porth ym mis Ebrill 1320, dyddiadau a ddangoswyd "
     "gan y Parch. C. H. Hartshorne yng nghyfarfod Cymdeithas Hynafiaethau Cymru yng Nghaernarfon yn 1848; roedd "
     "rhodfa ar hyd y muriau i gyd ac ar y dechrau ddau borth yn unig, un tua’r mynyddoedd ac un tua’r Fenai a "
