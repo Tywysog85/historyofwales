@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Cite keys take hyphens, not underscores (2 Dec 2026)
+`src/cites.py` only matches `[[cite:...]]` keys of a-z, 0-9, commas, hyphens and spaces, so a prefix like `n0212a_` shows as raw text on the page. Give helpers hyphen prefixes (`n0212a-`); fix a slip with one `sed 's/_/-/'` over the new file.
 ### A batch of new long reads from one wiring file (2 Dec 2026)
 For several new long reads at once, give each its own `src/<prefix>_<name>.py` (STORY, CITES, WIRE) and one gathering file (`src/kings_before_rome.py` globs `kbr_*.py`) that routes, pictures, refs, related, cites and features read, as `src/defenders.py` does. Helpers then write only their own files and never touch the shared ones; the lead builds once. Pictures: only gallery keys or EXTRA files with a local copy (`!! <gallery key>`), since the Commons API rate-limits this container.
 ### When a PC data refresh stops the publish (2 Dec 2026)

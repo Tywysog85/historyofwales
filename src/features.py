@@ -850,3 +850,5 @@ STORIES = STORIES + _KBR.STORIES
 for _s in STORIES:  # Brutus and the Bruts point on to the list of the kings of the Britons
     if _s["id"] in ("brutus", "bruts", "lucius", "caradog") and "kings-of-the-britons" in _KBR.IDS:
         _s["links"] = [("story-kings-of-the-britons.html", "The kings of the Britons from Brutus to Cadwaladr", "Brenhinoedd y Brythoniaid o Frutus i Gadwaladr")] + _s.get("links", [])
+import welsh_surnames as _WSUR  # The History of Welsh Surnames (src/welsh_surnames.py, 2 Dec 2026)
+STORIES = STORIES + [_WSUR.STORY]
