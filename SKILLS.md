@@ -100,6 +100,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+- **Pages read like a book (2 Dec 2026):** growth top-ups (`src/five_*.py` ADD) are added after a story's ending, so pages end and restart. When growing a page, weave the top-up into the story in date order (fewest chapters, linking sentences) and remove its ADD entry; Rhys ap Maredudd (`person_long_glyndwr_c.py`) is the model. `prose()` in build.py now moves an opening "||" facts table to the end ("At a Glance"/"Yn Gryno") and gathers "->" buttons into one row after the story; contents boxes start folded.
 
 ### Pictures sharp on the wide PC page (2 Dec 2026)
 - Since the wide-page rule, figures fill ~1,184 px on a computer: `FIG_SIZES` (build.py) and `WIDEST` (src/sharp.py) must match that, or the browser picks the 600 px copy and stretches it.
