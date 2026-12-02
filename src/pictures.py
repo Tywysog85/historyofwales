@@ -1145,7 +1145,8 @@ for _fig in _EPP.FIGS.values():
     if _fig[0] not in EXTRA:
         EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import eight_a as _E8PA, eight_b as _E8PB, eight_c as _E8PC  # the other eight new people (src/eight_a.py, _b, _c)
-for _m8 in (_E8PA, _E8PB, _E8PC):
+import maredudd_rg as _MRGP  # Maredudd ap Rhys Gryg, 2 Dec 2026
+for _m8 in (_E8PA, _E8PB, _E8PC, _MRGP):
     for _pid, _file in _m8.TOP.items():
         PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
     for _fig in _m8.FIGS.values():

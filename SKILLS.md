@@ -157,3 +157,6 @@ Stage only `<id>.html` and `<id>-preview.jpg` from his outputs folder (it also h
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### One new person page in one file (2 Dec 2026, Maredudd ap Rhys Gryg)
+A single new person can live in one module (`src/maredudd_rg.py`: PEOPLE, FIGS, TOP, CITES, LONG) added to the `eight_a/_b/_c` loops in `people2.py`, `pictures.py` and `person_long.py`; cross-links go in `SEE` in `src/constantine.py`, a ruler row in `src/royal.py`. Lloyd's *History of Wales* vol. II (`historyofwalesfr02lloyuoft`) and the Rolls *Brut* (`brutytywysogiono00cara`) download as `_djvu.txt` from the cloud; squeeze spaces (`tr -s ' '`) before grepping names. Commons is blocked from the cloud but its API works from the PC's built-in browser (`fetch('/w/api.php?...generator=categorymembers...')` on any Commons page) for files, sizes and licences in one call.

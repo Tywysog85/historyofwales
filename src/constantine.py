@@ -266,6 +266,10 @@ SEE = {
     "thomas-picton": ["dafydd-gam"],
     "custennin-fendigaid": ["arthur", "macsen-wledig"],
     "arthur": ["custennin-fendigaid"],
+    "maredudd-ap-rhys-gryg": ["rhys-gryg", "rhys-ap-maredudd", "yr-arglwydd-rhys", "llywelyn-ap-gruffudd", "maredudd-ab-owain"],   # src/maredudd_rg.py (2 Dec 2026)
+    "rhys-gryg": ["maredudd-ap-rhys-gryg", "yr-arglwydd-rhys"],
+    "rhys-ap-maredudd": ["maredudd-ap-rhys-gryg", "rhys-gryg"],
+    "yr-arglwydd-rhys": ["maredudd-ap-rhys-gryg"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {

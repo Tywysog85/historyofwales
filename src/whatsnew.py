@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Maredudd ap Rhys Gryg, Lord of Dryslwyn and Victor of Cymerau", "Maredudd ap Rhys Gryg, Arglwydd Dryslwyn a Buddugwr Cymerau",
+     "A new page in English and Cymraeg on the son of Rhys Gryg and grandson of the Lord Rhys, who ruled Ystrad Tywi from Dryslwyn for nearly forty years, built Newcastle Emlyn, rode with Llywelyn ap Gruffudd in 1256 and destroyed a royal army at Cymerau in 1257.",
+     "Tudalen newydd yn Saesneg a Chymraeg am fab Rhys Gryg ac ŵyr yr Arglwydd Rhys, a reolodd Ystrad Tywi o Ddryslwyn am bron i ddeugain mlynedd, a gododd Gastellnewydd Emlyn, a farchogodd gyda Llywelyn ap Gruffudd yn 1256 ac a ddinistriodd fyddin y brenin yng Nghymerau yn 1257.",
+     "person-maredudd-ap-rhys-gryg.html"),
     ("2026-12-02", "Was Iolo Morganwg Really a Forger? Both Sides of the Debate", "Ai Ffugiwr Oedd Iolo Morganwg? Dwy Ochr y Ddadl",
      "A new long read in English and Cymraeg that sets out both sides: exactly what Iolo is said to have written himself and the evidence for it, and the case for him, from the real manuscripts he saved to the Gorsedd he gave Wales, with the question of the Coelbren before Iolo.",
      "Erthygl newydd yn Saesneg a Chymraeg sy’n gosod y ddwy ochr: beth yn union y dywedir i Iolo ei lunio ei hun a’r dystiolaeth drosto, a’r achos drosto, o’r llawysgrifau go iawn a achubodd i’r Orsedd a roddodd i Gymru, gyda chwestiwn y Goelbren cyn Iolo.",
