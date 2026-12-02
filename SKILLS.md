@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### A batch of new long reads from one wiring file (2 Dec 2026)
+For several new long reads at once, give each its own `src/<prefix>_<name>.py` (STORY, CITES, WIRE) and one gathering file (`src/kings_before_rome.py` globs `kbr_*.py`) that routes, pictures, refs, related, cites and features read, as `src/defenders.py` does. Helpers then write only their own files and never touch the shared ones; the lead builds once. Pictures: only gallery keys or EXTRA files with a local copy (`!! <gallery key>`), since the Commons API rate-limits this container.
 ### When a PC data refresh stops the publish (2 Dec 2026)
 If `tools/publish_watch.py` says merged work isn't live, build `origin/main` here first: a failed build is the cause (the PC won't upload it). On 2 Dec the monthly `tools/fetch_sources.py` run dropped 8 people's links, and `person_long` stops without a DWB address. Fix by putting back what the last good `src/source_links.json` had (`git show <commit>~1:src/source_links.json`); the tool now keeps any link the last run had but this one didn't find.
 ### Check the whole list before growing (1 Dec 2026)

@@ -282,3 +282,7 @@ import defenders as _DFL  # noqa: E402  the more defenders of the old records (s
 for _k, _w in _DFL.WIRE.items():
     RELATED[_k] = _w["related"]
     STORY_SUBJECTS[_k] = _w["subjects"]
+import kings_before_rome as _KBRL  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
+for _k, _w in _KBRL.WIRE.items():
+    RELATED[_k] = _w["related"]
+    STORY_SUBJECTS[_k] = _w["subjects"]

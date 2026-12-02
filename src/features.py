@@ -845,3 +845,8 @@ for _s in STORIES:  # A nation of readers (src/readers.py), linked from the long
 for _s in STORIES:  # the great Welsh dictionaries (src/dictionaries.py), linked from the long reads on the language and the lost letters
     if _s["id"] in ("language", "lost-letters"):
         _s["links"] = _s.get("links", []) + [("story-welsh-dictionaries.html", "The great Welsh dictionaries, from Salesbury to Silvan Evans", "Y geiriaduron Cymraeg mawr, o Salesbury i Silvan Evans")]
+import kings_before_rome as _KBR  # the kings of the Britons before Rome (src/kings_before_rome.py, 2 Dec 2026)
+STORIES = STORIES + _KBR.STORIES
+for _s in STORIES:  # Brutus and the Bruts point on to the list of the kings of the Britons
+    if _s["id"] in ("brutus", "bruts", "lucius", "caradog") and "kings-of-the-britons" in _KBR.IDS:
+        _s["links"] = [("story-kings-of-the-britons.html", "The kings of the Britons from Brutus to Cadwaladr", "Brenhinoedd y Brythoniaid o Frutus i Gadwaladr")] + _s.get("links", [])
