@@ -126,7 +126,7 @@ _c("f11b-lewis-llandowror", ("Lewis 1849", "Lewis 1849"), "Llandowror, in A Topo
     "in the church, where Bridget Bevan put up a tablet to him, and at her own wish she was buried by his side in 1779; "
     "she left £10,000 for the schools, which after twenty years at law had grown to more than £30,000; in 1849 twenty-"
     "seven of the schools were circulating in south Wales and ten in north Wales.",
-    "392 o drigolion; tybiai Lewis fod yr enw’n dod o’i safle rhwng dwy ddŵr, nant Hirwaun ac afon Taf; afon Taf yma’n llawn eogiaid a brithyll ac yn fordwyol i gychod ar y penllanw; un o chwareli cerrig "
+    "392 o drigolion; tybiai Lewis fod yr enw’n dod o’i safle rhwng dau ddŵr, nant Hirwaun ac afon Taf; afon Taf yma’n llawn eogiaid a brithyll ac yn fordwyol i gychod ar y penllanw; un o chwareli cerrig "
     "adeiladu gorau’r sir; ffordd newydd yn 1830 yn osgoi Rhiw serth Llanddowror; gadawodd David Lloyd o Woodhouse £40 yn "
     "1711 i ddysgu pedwar neu bump o blant mewn ysgol ddyddiol; bu Griffith Jones yn rheithor am bum mlynedd a deugain ac "
     "fe’i claddwyd yn yr eglwys, lle gosododd Bridget Bevan lechen iddo, ac yn ôl ei dymuniad ei hun fe’i claddwyd hithau "
@@ -545,7 +545,7 @@ ADD["town:town-llanddowror"] = dict(
         "Dysgai’r ysgolion bobl o bob oed. Symudent o amgylch plwyfi’r wlad, yn y gaeaf gan mwyaf pan oedd gwaith fferm yn llac, gan aros tua thri mis ym mhob lle, a heidiai dynion, merched a phlant iddynt, gyda’r Beibl yn llyfr darllen. Cynhelid dosbarthiadau nos i’r rhai a weithiai yn ystod y dydd, a dywedwyd i Griffith Jones, yn fwy efallai na neb arall, helpu i wneud Cymru’n genedl lythrennog a llengar.[[cite:g12-bbc-circulating]]",
         "Hyfforddai ef bob athro yn Llanddowror, fel yr aeth ffrwd o athrawon o’r plwyf bach hwn ar lan Taf ar draws Cymru.[[cite:f11b-dwb-gjones]] Parhaodd Bridget Bevan, ei brif noddwr a’i chynghorydd, y gwaith ar ei ôl, a 1773, gyda 242 o ysgolion a 13,205 o ddisgyblion, oedd y flwyddyn fwyaf llewyrchus oll.[[cite:g12-dwb-bevan]]",
         "## Llanddowror yn 1849",
-        "Gwelodd Samuel Lewis y pentref ryw naw deg mlynedd wedi marw Griffith Jones. Roedd ynddo 392 o bobl. Rhedai afon Taf yn llawn eogiaid a brithyll braf, a gallai cychod ddod i fyny arni ar y penllanw. Tybiai Lewis fod yr enw’n dod o safle’r pentref rhwng dwy ddŵr, nant Hirwaun ac afon Taf.[[cite:f11b-lewis-llandowror]]",
+        "Gwelodd Samuel Lewis y pentref ryw naw deg mlynedd wedi marw Griffith Jones. Roedd ynddo 392 o bobl. Rhedai afon Taf yn llawn eogiaid a brithyll braf, a gallai cychod ddod i fyny arni ar y penllanw. Tybiai Lewis fod yr enw’n dod o safle’r pentref rhwng dau ddŵr, nant Hirwaun ac afon Taf.[[cite:f11b-lewis-llandowror]]",
         "Yn y plwyf roedd un o chwareli cerrig adeiladu gorau’r sir, a roddai waith i’r rhai nad oeddent yn brysur ar y tir, ac arbedodd ffordd newydd, a orffennwyd yn 1830, ddringfa serth Rhiw Llanddowror i deithwyr ar y ffordd i sir Benfro.[[cite:f11b-lewis-llandowror]]",
         "Roedd gwreiddiau dwfn i addysg yma hyd yn oed cyn yr ysgolion cylchynol. Yn 1711 gadawodd David Lloyd o Woodhouse, ym mhlwyf Talacharn, £40 i dalu am ddysgu pedwar neu bump o blant mewn ysgol ddyddiol yn y pentref.[[cite:f11b-lewis-llandowror]]",
         "## Eglwys Sant Teilo",

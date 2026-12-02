@@ -100,8 +100,14 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### A Welsh place name slips onto an English page (2 Dec 2026)
+The build only swaps names listed in `NAMES` in `src/placename_rule.py`. When Ifan spots one (Rhaeadr on Wallace's page), add the pair there, plus any similar towns, and rebuild: every English page follows. Check new pairs for waterfalls or names that share a word (bare "Rhaeadr" means "waterfall": `Pistyll Rhaeadr`, `Rhaeadr Rwst` keep theirs). Grep `_site/en` for "English [A-Z]" pairs to catch false swaps.
 ### A two-sided debate page (2 Dec 2026)
 When Ifan asks for a page that argues both ways (`src/iolo_debate.py`), give each side its own run of headings in its strongest form, end with a `||` table of "what the critics say | what can be said for him" and a line leaving the reader to decide, and note the exception beside the house rule in `EDITORIAL.md` so no later audit "fixes" it. Quote scholars' own words only from a page read (the DWB articles), and say "the surviving manuscripts" rather than "no manuscript". The 1789 Dafydd ap Gwilym in the Library carries `@@modern N` links to dafyddapgwilym.net, so a poem number finds its Library part.
+### Finding why a phone page runs off the side (2 Dec 2026)
+- Brave/Chrome zoom the whole page out when anything pokes past the right edge, so a small header overflow looks like the whole page is cut off.
+- Serve `_site` with `python3 -m http.server`, then in Playwright step the window from 300 to 1300 px in 5 px steps and compare `scrollWidth` with `clientWidth` and the Menu button's right edge. Fix by widening the header breakpoints in `src/v6.css`.
+- A box with a source chip beside it (World first, `src/people2.css` `.first-row`) stacks: box full width, chip under it.
 ### Out-of-order replies and words the build rewrites (site review, 2 Dec 2026)
 - `forum.js`: each screen takes a number (`gen`); a reply whose number is no longer current is dropped (`fresh(g, fn)`), errors too. Use the same for any page script that fetches on clicks.
 - The Cymraeg rule turns "the Welsh" into "the Cymry", so write "beside the Cymraeg text" where the language is meant. The place-name rule now keeps "Oriel Môn" (`KEEP_BEFORE` in `src/placename_rule.py`).

@@ -1260,7 +1260,7 @@ _c("f18b-lbs4-tysul", ("Lives of the British Saints", "Lives of the British Sain
     "yn y Progenies Keredic o ddechrau’r drydedd ganrif ar ddeg; gelwir arno gyda llawer o saint Cymru yn yr Awdl i’r "
     "Brenin Harri VII, ac enwir ef gan Lewis Glyn Cothi; rhennir Llandysul yng Ngheredigion yn saith treflan, ac ym mhob "
     "un, ac eithrio treflan eglwys y plwyf, roedd capel anwes yn yr ail ganrif ar bymtheg, yn adfeilion bryd hynny; "
-    "cynhelid y gwylmabsant yn Llandysul, Maldwyn, ar neu tua 11 Tachwedd, drwy ddryswch â Thysilio mae’n debyg, a "
+    "cynhelid y wylmabsant yn Llandysul, Maldwyn, ar neu tua 11 Tachwedd, drwy ddryswch â Thysilio mae’n debyg, a "
     "enwir gan Browne Willis yn nawddsant y plwyf hwnnw; mae Ffynnon Dysul yn Llandysul ac un arall yn Llanfynydd, Sir "
     "Gaerfyrddin; yn Brelidy yn Llydaw mae Lan-zul Vras a Vihan, enw’r sant heb ei ragddodiad anrhydeddus, a dangosir ef "
     "yn esgob yng nghapel Sant Iwan yn Tredarzec."),
@@ -1353,7 +1353,7 @@ ADD["person:tysul"] = dict(
         "Yn amser Lewis roedd capel anwes newydd, Capel Dewi, wedi’i godi ar draul John Lloyd o Allt-yr-odyn a’r Parch. "
         "Mr Bowen o Waun Ifor, ac roedd hen reithoriaeth y plwyf ynghlwm wrth bennaeth Coleg yr Iesu, "
         "Rhydychen.[[cite:f18b-lewis-llandysul]] Rhoddai Lewis yr eglwys i Dysilio; mae Lives of the British Saints yn "
-        "dangos i’r ddau enw gael eu cymysgu, oherwydd cynhelid y gwylmabsant yn Llandysul ger Trefaldwyn tua 11 "
+        "dangos i’r ddau enw gael eu cymysgu, oherwydd cynhelid y wylmabsant yn Llandysul ger Trefaldwyn tua 11 "
         "Tachwedd, drwy ddryswch â Thysilio mae’n debyg, medd y llyfr.[[cite:f18b-lbs4-tysul]]",
         "## Cestyll ar Dir Tysul",
         "Tywysogion a ddaliai fryniau’r plwyf. Tybid bod tomen ger Clettwr yn nodi castell o’r enw Humphrey, ar ôl rhyw "

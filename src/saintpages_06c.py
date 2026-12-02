@@ -236,7 +236,7 @@ LONG = {
         "|| Eglwys | Llandecwyn yn Ardudwy, capel dan Lanfihangel-y-traethau gynt[[cite:sp-tegwyn-lbs]]",
         "|| Ffynnon sanctaidd | Ffynnon Degwyn, Ffynnon y Foel yn awr[[cite:sp-tegwyn-lbs]]",
         "|| Carreg gerfiedig | ‘Croes Sant Tegwyn, offeiriad’, a wnaed gan Heli y diacon[[cite:sp-tegwyn-lbs]]",
-        "|| Dydd gŵyl | 14 Medi; y gwylmabsant ar y Sul wedi Gŵyl y Grog[[cite:sp-tegwyn-lbs]]",
+        "|| Dydd gŵyl | 14 Medi; y wylmabsant ar y Sul wedi Gŵyl y Grog[[cite:sp-tegwyn-lbs]]",
         "## Gyda Chadfan o Lydaw",
         "Mae achau hynaf y saint, yn Llawysgrifau Peniarth 16 a 182, Hafod 16 a llawysgrifau Caerdydd, yn cytuno i Degwyn ddod i Gymru yng nghwmni Cadfan, gyda Thanwg a llawer eraill. Mae Bonedd y Saint yn rhoi’r cwmni cyfan wrth eu henwau.[[cite:sp-tegwyn-lbs]]",
         "> Hennwyen, mab Gwyndaf hen, o Lydaw, periglawr o Gawan, ag yr saint a vuant ynghyt oes ac ef yn Hen lli Kynan, a Dochwy, a Mael, a Sirlyen, a Thanuc, ac Eithras, a Llewen, a Llenab, a Thegwyn, a doethant gyt a Chatvan y’r ynys hon. | Bonedd y Saint, rhif 24",

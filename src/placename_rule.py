@@ -37,6 +37,13 @@ NAMES = [
     ("Abertyleri", "Abertillery"), ("Y Barri", "Barry"), ("Bae Colwyn", "Colwyn Bay"), ("Y Rhyl", "Rhyl"), ("Y Bala", "Bala"),
     ("Castell y Waun", "Chirk Castle"), ("Y Waun", "Chirk"), ("Rhiwabon", "Ruabon"), ("Brynbuga", "Usk"), ("Cil-y-coed", "Caldicot"),
     ("Llandudoch", "St Dogmaels"), ("Porth Tywyn", "Burry Port"),
+    # added 2 Dec 2026 (Wallace's page said Rhaeadr): more towns with a common English name
+    ("Rhaeadr Ewynnol", "Swallow Falls"), ("Rhaeadr Gwy", "Rhayader"), ("Rhaeadr", "Rhayader"), ("Nanhyfer", "Nevern"), ("Crucywel", "Crickhowell"),
+    ("Castellnewydd Emlyn", "Newcastle Emlyn"), ("Castell Newydd Emlyn", "Newcastle Emlyn"), ("Sanclêr", "St Clears"),
+    ("Hendy-gwyn ar Daf", "Whitland"), ("Hendy-gwyn", "Whitland"), ("Treforys", "Morriston"), ("Porthaethwy", "Menai Bridge"),
+    ("Pontarfynach", "Devil's Bridge"), ("Bwcle", "Buckley"), ("Cei Connah", "Connah's Quay"), ("Ceinewydd", "New Quay"),
+    ("Cei Newydd", "New Quay"), ("Aberafan", "Aberavon"), ("Penmaen-mawr", "Penmaenmawr"), ("Ynys Gybi", "Holy Island"),
+    ("Bangor-is-y-coed", "Bangor-on-Dee"), ("Bangor Is-coed", "Bangor-on-Dee"), ("Y Mwmbwls", "Mumbles"),
     # abbeys and churches with a common English name
     ("Ystrad Fflur", "Strata Florida"), ("Glyn y Groes", "Valle Crucis"), ("Glyn-y-groes", "Valle Crucis"), ("Tyndyrn", "Tintern"),
     ("Dinas Basing", "Basingwerk"), ("Llanddewi Nant Hodni", "Llanthony"),
@@ -50,6 +57,8 @@ NAMES = [
     # over the border
     ("Amwythig", "Shrewsbury"), ("Llundain", "London"), ("Caerloyw", "Gloucester"), ("Henffordd", "Hereford"), ("Croesoswallt", "Oswestry"),
     ("Llwydlo", "Ludlow"), ("Caerwrangon", "Worcester"), ("Caerlŷr", "Leicester"),
+    ("Llanllieni", "Leominster"), ("Rhydychen", "Oxford"), ("Caergrawnt", "Cambridge"), ("Lerpwl", "Liverpool"), ("Bryste", "Bristol"),
+    ("Caerwysg", "Exeter"), ("Caerfaddon", "Bath"),
 ]
 NAMES = [(w, e) for w, e in NAMES if w != e]
 ENGLISH = {w: e for w, e in NAMES}
@@ -60,7 +69,7 @@ GLOSS_BEFORE = re.compile(r"(?:\(\s*|\b(?:Cymraeg|Welsh|Welsh name|name|named|na
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
 GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
 # bards' names made from places, and books named after them, keep the Welsh form
-KEEP_AFTER = re.compile(r"^ (?:Mam|Fam|Mountain Railway|Ranger|Lily)\b")
+KEEP_AFTER = re.compile(r"^ (?:Mam|Fam|Mountain Railway|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs
 NO_THE = {"Bannau Brycheiniog"}   # "the Brecon Beacons" reads "Bannau Brycheiniog", with no "the"
 
 
@@ -72,7 +81,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
+KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -88,6 +97,8 @@ def fix_text(s, page=""):
         eng = ENGLISH[welsh]
         if after.startswith(" (" + eng.replace("the ", "", 1) + ")") or after.startswith(" (" + eng + ")"):
             pass   # "Llandaf (Llandaff)" becomes "Llandaff (Llandaff)", then plain "Llandaff" below
+        elif welsh == "Rhaeadr" and re.match(r"^[ -](?!Castle\b|Bridge\b)[A-Z]", after):
+            return m.group(0)   # a waterfall (Rhaeadr Rwst, Rhaeadr Cynfal) keeps its name; only the town is Rhayader
         elif GLOSS_BEFORE.search(b) or _talks_of_both(before, after, eng) or GLOSS_AFTER.match(after) or KEEP_AFTER.match(after) or KEEP_BEFORE.search(b):
             return m.group(0)
         if eng.startswith("the "):   # "the Brecon Beacons": the sentence's own "the" or "The" is kept, not doubled
