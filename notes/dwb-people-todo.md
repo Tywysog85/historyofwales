@@ -42,7 +42,7 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Vavasor Powell (1617–1670): preacher (https://historyofwales.cymru/en/people/vavasor-powell, 1 Dec)
 - [ ] Walter Cradock (c. 1606–1659): preacher
 - [ ] Huw Morys (1622–1709): poet
-- [ ] Henry Rowlands (1655–1723): antiquary, Mona Antiqua Restaurata
+- [x] Henry Rowlands (1655–1723): antiquary, Mona Antiqua Restaurata (already a long read: https://historyofwales.cymru/en/long-reads/henry-rowlands-mona-antiqua)
 - [ ] Sir Leoline Jenkins (1625–1685): lawyer, statesman, benefactor of Jesus College
 - [ ] Lewis Evans (c. 1700–1756): mapmaker of America
 - [ ] Madam Bridget Bevan (1698–1779): patron of the circulating schools
