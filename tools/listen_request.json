@@ -5,7 +5,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 0.75,
+ "max_pounds": 2.6,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -601,9 +601,6 @@
  "paid": true,
  "month_pounds": 23.8,
  "just": [
-  "was-iolo-a-forger"
- ],
- "just_later": [
   "arthur:cy",
   "beli-and-bran:cy",
   "bladud:cy",
@@ -612,7 +609,6 @@
   "civil-war:cy",
   "coal:cy",
   "cromwell-welsh-roots:cy",
-  "druids:cy",
   "eisteddfod:cy",
   "end-of-the-drove:cy",
   "epynt:cy",
@@ -625,12 +621,12 @@
   "llyr-and-his-daughters:cy",
   "nation-of-readers:cy",
   "prydain-son-of-aedd:cy",
-  "queen-marsia:cy",
   "revival:cy",
   "sun-stones:cy",
   "unconquered:cy",
   "welsh-not:cy",
   "welsh-revival:cy",
-  "welsh-surnames:cy"
+  "welsh-surnames:cy",
+  "was-iolo-a-forger"
  ]
 }
