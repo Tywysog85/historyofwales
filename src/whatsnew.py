@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Eight Lives from the Puritans to the Morris Brothers, and Four Places from the Stones to the Romans", "Wyth Bywyd o'r Piwritaniaid i'r Brodyr Morris, a Phedwar Lle o'r Meini i'r Rhufeiniaid",
+     "New pages in English and Cymraeg: Walter Cradock of Llanfaches, Huw Morys (Eos Ceiriog), Sir Leoline Jenkins, Lewis Evans who mapped America, Madam Bridget Bevan, Richard and William Morris of Anglesey, and Peter Williams of the Welsh Bible; and the Druids' Circle above Penmaenmawr, Harold's Stones at Trellech, the Penrhos Feilw stones and Castell Collen Roman fort.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: Walter Cradoc o Lanfaches, Huw Morys (Eos Ceiriog), Syr Leoline Jenkins, Lewis Evans a fapiodd America, Madam Bridget Bevan, Richard a William Morris o Fôn, a Peter Williams a'r Beibl Cymraeg; a Chylch y Derwyddon uwchben Penmaenmawr, Cerrig Harold yn Nhryleg, meini Penrhosfeilw a chaer Rufeinig Castell Collen.",
+     "person-bridget-bevan.html"),
     ("2026-12-02", "The History of Welsh Surnames, and eleven pages grown to ten minutes", "Hanes Cyfenwau Cymreig, ac un ar ddeg o dudalennau wedi tyfu i ddeg munud",
      "A new long read on ap, ab and ferch, and how so many families became Jones, Davies and Williams; and longer pages on Rhodri Mawr and Angharad, Maredudd ab Owain’s ransom, Dewi Sant, the Book of Taliesin, Segontium, Beaumaris, Abergele, Emrys ap Iwan, Richard Roberts, Radio Cymru and Sir John Edward Lloyd.",
      "Erthygl newydd ar ap, ab a ferch, a sut y daeth cymaint o deuluoedd yn Jones, Davies a Williams; a thudalennau hwy ar Rodri Mawr ac Angharad, pridwerth Maredudd ab Owain, Dewi Sant, Llyfr Taliesin, Segontium, Biwmares, Abergele, Emrys ap Iwan, Richard Roberts, Radio Cymru a Syr John Edward Lloyd.",

@@ -44,16 +44,16 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [x] Lligwy burial chamber (Anglesey): burial chamber [Cadw] (https://historyofwales.cymru/en/places/lligwy-burial-chamber, 1 Dec)
 - [x] Gors Fawr stone circle (Pembrokeshire): stone circle (https://historyofwales.cymru/en/places/gors-fawr-stone-circle, 1 Dec)
 - [x] Carn Menyn and the Preseli bluestones (Carn Goedog) (Pembrokeshire): bluestone quarries (https://historyofwales.cymru/en/places/carn-menyn-bluestones, 1 Dec)
-- [ ] Druids' Circle, Penmaenmawr (Conwy): stone circle
-- [ ] Harold's Stones, Trellech (Monmouthshire): standing stones
-- [ ] Penrhos Feilw standing stones (Anglesey): standing stones [Cadw]
+- [x] Druids' Circle, Penmaenmawr (Conwy): stone circle (https://historyofwales.cymru/en/places/druids-circle-penmaenmawr, 2 Dec)
+- [x] Harold's Stones, Trellech (Monmouthshire): standing stones (https://historyofwales.cymru/en/places/harolds-stones-trellech, 2 Dec)
+- [x] Penrhos Feilw standing stones (Anglesey): standing stones [Cadw] (https://historyofwales.cymru/en/places/penrhosfeilw-standing-stones, 2 Dec)
 - [ ] Garn Boduan and Garn Fadryn (Gwynedd): hillforts of Llŷn
 - [ ] Pen Dinas, Aberystwyth (Ceredigion): hillfort
 - [ ] Moel Arthur and Penycloddiau (Denbighshire): hillforts of the Clwydian Range
 - [ ] Foel Drygarn (Pembrokeshire): hillfort
 - [ ] Garn Goch (Carmarthenshire): hillfort
 - [ ] Crug Hywel (Table Mountain) (Powys): hillfort
-- [ ] Castell Collen (Powys): Roman fort
+- [x] Castell Collen (Powys): Roman fort (https://historyofwales.cymru/en/places/castell-collen, 2 Dec)
 - [ ] Caer Gai (Gwynedd): Roman fort
 - [ ] Sarn Helen (Wales): Roman road
 - [ ] Bersham Ironworks (Wrexham): ironworks
