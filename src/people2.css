@@ -30,9 +30,11 @@
 .first-card .ava img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
 .first-card.place .ava { font-size: 1.1rem }
 @media print { .first-card { break-inside: avoid; border-color: #999 } .firsts-filter { display: none } }
-.first-row { display: flex; align-items: center; gap: .5rem; max-width: 46rem; margin: 0 0 1.4rem }
-.first-row .first-badge { margin: 0; flex: 1 }
-.first-src { flex: none }
+/* World first box + its source chip: the box takes the full width and the chip sits under it, so the box never gets squeezed on phones (Ifan, 2 Dec 2026) */
+.first-row { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; max-width: 46rem; margin: 0 0 1.4rem }
+.first-row .first-badge { margin: 0; align-self: stretch; min-width: 0; overflow-wrap: break-word }
+.first-src { flex: none; max-width: 100% }
+@media (min-width: 761px) { .first-row, .first-badge { max-width: none } }
 /* 517 cards on one page: the browser lays out and paints only the ones near the screen (content-visibility).
    "auto 340px" is the space a card keeps until it is first drawn; after that the browser remembers its real height. */
 @supports (content-visibility: auto) { #people-grid .plaque { content-visibility: auto; contain-intrinsic-size: auto 340px } }
