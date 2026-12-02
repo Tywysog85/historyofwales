@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Ceri Richards, painter of music and of Dylan’s poems, told in full", "Ceri Richards, arlunydd cerddoriaeth a cherddi Dylan, yn llawn",
+     "A ten-minute read in English and Cymraeg: the choirmaster’s son from Dunvant, his one meeting with Dylan Thomas at Laugharne, the Sunken Cathedral paintings, the sets for Noye’s Fludde, and his windows at Derby and Liverpool.",
+     "Darlleniad deg munud yn Saesneg a Chymraeg: mab yr arweinydd côr o Dre-gŵyr, ei unig gyfarfod â Dylan Thomas yn Nhalacharn, lluniau’r Eglwys Gadeiriol Danfor, y setiau i Noye’s Fludde, a’i ffenestri yn Derby a Lerpwl.",
+     "person-ceri-richards.html"),
     ("2026-12-02", "Maredudd ap Rhys Gryg, Lord of Dryslwyn and Victor of Cymerau", "Maredudd ap Rhys Gryg, Arglwydd Dryslwyn a Buddugwr Cymerau",
      "A new page in English and Cymraeg on the son of Rhys Gryg and grandson of the Lord Rhys, who ruled Ystrad Tywi from Dryslwyn for nearly forty years, built Newcastle Emlyn, rode with Llywelyn ap Gruffudd in 1256 and destroyed a royal army at Cymerau in 1257.",
      "Tudalen newydd yn Saesneg a Chymraeg am fab Rhys Gryg ac ŵyr yr Arglwydd Rhys, a reolodd Ystrad Tywi o Ddryslwyn am bron i ddeugain mlynedd, a gododd Gastellnewydd Emlyn, a farchogodd gyda Llywelyn ap Gruffudd yn 1256 ac a ddinistriodd fyddin y brenin yng Nghymerau yn 1257.",

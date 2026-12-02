@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Daily check when the PC is off (2 Dec 2026)
+If `tools/pc_jobs_done.json` hasn't come back after 40 minutes, ask Ifan for two screenshots (GoatCounter "last day" pages, Search Console "24 hours" pages), measure those pages from the morning's local build, and carry on. Remove `tools/pc_jobs.json` before merging either way.
 - **Pages read like a book (2 Dec 2026):** growth top-ups (`src/five_*.py` ADD) are added after a story's ending, so pages end and restart. When growing a page, weave the top-up into the story in date order (fewest chapters, linking sentences) and remove its ADD entry; Rhys ap Maredudd (`person_long_glyndwr_c.py`) is the model. `prose()` in build.py now moves an opening "||" facts table to the end ("At a Glance"/"Yn Gryno") and gathers "->" buttons into one row after the story; contents boxes start folded.
 
 ### When a PC data refresh stops the publish (2 Dec 2026)
