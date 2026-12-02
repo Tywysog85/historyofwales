@@ -236,7 +236,7 @@ PLACES = [
 ALBAN = (_B, "J. R. Alban", "The Three Nights’ Blitz: Select Contemporary Reports Relating to Swansea’s Air Raids of February 1941",
          "City of Swansea, 1994",
          "Swansea’s three nights in the words of those who lived through them.",
-         "Tair noson Abertawe yng ngeiriau’r rhai a fu byw drwyddynt.")
+         "Tair noson Abertawe yng ngeiriau’r rhai a fu fyw drwyddynt.")
 GARDINER = (_B, "Juliet Gardiner", "The Blitz: The British Under Attack", "HarperPress, London, 2010",
             "The bombing of Britain night by night, with the Welsh ports in their place.",
             "Bomio Prydain noson wrth noson, a phorthladdoedd Cymru yn eu lle.")

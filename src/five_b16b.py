@@ -317,7 +317,7 @@ _c("f16b-lewis-pennant", _SL, "Pennant, or Pennant-Melangell", _LEWIS,
     "boptu Moel Dimmor, gyda llifeiriant yn disgyn dros bob clogwyn; ffodd Iorwerth Drwyndwn, mab hynaf Owain Gwynedd, yma "
     "am loches, a bu farw heb fod ymhell, ym Mwlch Croes Iorwerth; muriau’r eglwys yn dair troedfedd o drwch, a chapanau "
     "Normanaidd wedi’u gosod â’u pen i lawr yn y mur deheuol; y gwaith pren cerfiedig o stori’r santes o flaen yr oriel "
-    "orllewinol; dau ddelw treuliedig yn y fynwent, yn ôl traddodiad lleol Iorwerth a Melangell, a’r ffigur gwrywaidd o’r "
+    "orllewinol; dwy ddelw treuliedig yn y fynwent, yn ôl traddodiad lleol Iorwerth a Melangell, a’r ffigur gwrywaidd o’r "
     "drydedd ganrif ar ddeg efallai."),
    _BHO + "pp308-318")
 
@@ -805,7 +805,7 @@ ADD["legend:melangell"] = dict(
         "Yn ei ddydd ef nid oedd y pentref ond yr eglwys a phedwar neu bump o dai, mewn cwm a gaeid gan fryniau ar bob tu ond ei fynedfa. Hanner milltir islaw’r eglwys rhennir y cwm yn ddau o amgylch trwyn mawr garw o’r enw Moel Dimmor, ac i lawr y clogwyn ym mhen pob cangen, ar adegau, tywallt llifeiriant yn rhaeadr hardd. Roedd gan y plwyf 795 o bobl, ac o’i 5,000 o erwau roedd dros eu hanner yn dir comin neu ddiffaith.[[cite:f16b-lewis-pennant]]",
         "## Tywysog yn y noddfa",
         "Cofiwyd y noddfa a roddodd Brochwel i Felangell ymhell wedi ei hamser hi. Dywed Lewis i Iorwerth Drwyndwn, mab hynaf Owain Gwynedd, ffoi i Bennant am loches, ac iddo farw yn fuan wedyn ym Mwlch Croes Iorwerth, heb fod ymhell o’r cwm.[[cite:f16b-lewis-pennant]]",
-        "Yn y fynwent gwelodd Lewis ddau ddelw carreg treuliedig yn gorwedd ochr yn ochr. Yn ôl traddodiad cyffredin y lle Iorwerth oedd un a Melangell y llall; gallai ffigur y gŵr fod o’r drydedd ganrif ar ddeg, ac ymddangosai ffigur y wraig yn ddiweddarach, ond roedd y ddau wedi treulio cymaint fel na allai fod yn sicr beth oeddent.[[cite:f16b-lewis-pennant]]",
+        "Yn y fynwent gwelodd Lewis ddwy ddelw carreg treuliedig yn gorwedd ochr yn ochr. Yn ôl traddodiad cyffredin y lle Iorwerth oedd un a Melangell y llall; gallai ffigur y gŵr fod o’r drydedd ganrif ar ddeg, ac ymddangosai ffigur y wraig yn ddiweddarach, ond roedd y ddau wedi treulio cymaint fel na allai fod yn sicr beth oeddent.[[cite:f16b-lewis-pennant]]",
         "Y tu mewn i’r eglwys cafodd Lewis gapanau Normanaidd wedi’u gosod â’u pen i lawr yn y mur deheuol o amgylch ffenestr, darnau o’r eglwys garreg gyntaf, fel y bedyddfaen. Roedd gwaith pren cerfiedig stori Melangell bryd hynny ar flaen oriel yn y pen gorllewinol, a thybiai Lewis iddo fod unwaith yn rhan o groglofft.[[cite:f16b-lewis-pennant]]",
         "## Yr eglwys ar hyd y canrifoedd",
         "Mae cofnod Cadw yn dilyn yr eglwys drwy ei newidiadau diweddarach. Ychwanegwyd tŵr a chlochdy yn yr ail ganrif ar bymtheg, mae’n debyg, mae carreg o tua 1635 yn nodi ailgodi’r mur gogleddol, ac mae dyddiad 1737 ar y porth. Gwasanaethodd cell-y-bedd 1751, a’i drws yn syth o’r fynwent, yn festri hyd y 1830au ac yna’n ystafell ysgol, nes i ysgol y pentref yn Llangynog gymryd ei lle yn fuan wedi 1870.[[cite:f16b-cadw-melangell]]",

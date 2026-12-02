@@ -377,7 +377,7 @@ CITES["g18-guardian-sco19"] = dict(short=("The Guardian, 2019", "The Guardian, 2
 CITES["g18-guardian-ire19"] = dict(short=("The Guardian, 2019", "The Guardian, 2019"), t="Wales crush Ireland to win third Six Nations grand slam in 11 years",
     by=("The Guardian, 16 March 2019", "The Guardian, 16 Mawrth 2019"),
     note=("Wales 25–7 Ireland gave Wales their third Grand Slam in eleven years and Warren Gatland a hat-trick of Grand Slams, something no coach in the championship’s history had done; Wales led 16–0 at half-time, and the comeback in Paris had been one of the greatest in the tournament’s history.",
-          "Rhoddodd Cymru 25–7 Iwerddon eu trydedd Gamp Lawn mewn un flynedd ar ddeg i Gymru, a thair Camp Lawn i Warren Gatland, rhywbeth na wnaeth unrhyw hyfforddwr yn hanes y bencampwriaeth; roedd Cymru 16–0 ar y blaen ar yr hanner, a bu’r adfywiad ym Mharis yn un o’r mwyaf yn hanes y twrnamaint."),
+          "Rhoddodd Cymru 25–7 Iwerddon eu trydedd Gamp Lawn mewn un mlynedd ar ddeg i Gymru, a thair Camp Lawn i Warren Gatland, rhywbeth na wnaeth unrhyw hyfforddwr yn hanes y bencampwriaeth; roedd Cymru 16–0 ar y blaen ar yr hanner, a bu’r adfywiad ym Mharis yn un o’r mwyaf yn hanes y twrnamaint."),
     url="https://www.theguardian.com/sport/2019/mar/16/wales-crush-ireland-win-grand-slam-six-nations-match-report", lang="en")
 CITES["g18-guardian-awj-capt"] = dict(short=("The Guardian, 2017", "The Guardian, 2017"), t="Alun Wyn Jones replaces Sam Warburton as Wales captain",
     by=("The Guardian, 17 January 2017", "The Guardian, 17 Ionawr 2017"),

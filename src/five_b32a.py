@@ -1221,7 +1221,7 @@ ADD["event:Copperopolis"] = dict(
         "Bywgraffiadur, daeth Abertawe’n ganolfan feteleg y byd, ac yn 1893 fe’i gwnaed yn Farwn Abertawe cyntaf.[[cite:op-hhv]] "
         "Roedd gwaith ei dad eisoes wedi denu Michael Faraday, a ysgrifennodd ei fod yn awyddus i weld ‘magnificent flue’ Vivian "
         "yn yr Hafod.[[cite:cu-faraday-letter]] Felly daeth y cwm a ddechreuodd gydag un gwaith yng Nglandŵr i arwain y byd yng "
-        "ngwyddor metelau yn ogystal ag mewn copr.",
+        "ngwyddor metelau yn ogystal â mewn copr.",
     ],
 )
 
