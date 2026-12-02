@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "The History of Welsh Surnames, and eleven pages grown to ten minutes", "Hanes Cyfenwau Cymreig, ac un ar ddeg o dudalennau wedi tyfu i ddeg munud",
+     "A new long read on ap, ab and ferch, and how so many families became Jones, Davies and Williams; and longer pages on Rhodri Mawr and Angharad, Maredudd ab Owain’s ransom, Dewi Sant, the Book of Taliesin, Segontium, Beaumaris, Abergele, Emrys ap Iwan, Richard Roberts, Radio Cymru and Sir John Edward Lloyd.",
+     "Erthygl newydd ar ap, ab a ferch, a sut y daeth cymaint o deuluoedd yn Jones, Davies a Williams; a thudalennau hwy ar Rodri Mawr ac Angharad, pridwerth Maredudd ab Owain, Dewi Sant, Llyfr Taliesin, Segontium, Biwmares, Abergele, Emrys ap Iwan, Richard Roberts, Radio Cymru a Syr John Edward Lloyd.",
+     "story-welsh-surnames.html"),
+    ("2026-12-02", "The Kings of the Britons Before Rome: Hu Gadarn, Prydain, Bladud, Llŷr, Beli and Brân, Marsia and Gweirydd", "Brenhinoedd y Brythoniaid Cyn Rhufain: Hu Gadarn, Prydain, Bleiddud, Llŷr, Beli a Brân, Marsia a Gweirydd",
+     "Seven new long reads in English and Cymraeg from the Welsh Brut, the Triads and the old histories: Hu the Mighty who led the Cymry to Britain, Prydain who gave the island its name, Bladud of Bath, Llŷr and Cordelia, the brothers who took Rome, Queen Marsia and her laws, and Gweirydd who stood against Claudius; with a new list of every king from Brutus to Cadwaladr, and longer pages on Dyfnwal Moelmud, Beli Mawr, Caswallon, Cynfelyn, Coel and Lludd.",
+     "Saith erthygl newydd yn Saesneg a Chymraeg o’r Brut, y Trioedd a’r hen hanesion: Hu Gadarn a arweiniodd y Cymry i Brydain, Prydain a roddodd ei henw i’r ynys, Bleiddud o Gaerfaddon, Llŷr a Chordelia, y brodyr a gipiodd Rufain, y Frenhines Marsia a’i chyfreithiau, a Gweirydd a safodd yn erbyn Clawdiws; gyda rhestr newydd o bob brenin o Frutus i Gadwaladr, a thudalennau hwy ar Ddyfnwal Moelmud, Beli Mawr, Caswallon, Cynfelyn, Coel a Lludd.",
+     "story-kings-of-the-britons.html"),
     ("2026-12-01", "Penmynydd, the cradle of the Tudors", "Penmynydd, crud y Tuduriaid",
      "A ten-minute read in English and Cymraeg: the grandsons of Ednyfed Fychan, the Tudor brothers who took Conwy Castle for Owain Glyndŵr in 1401, the road to Bosworth, the house of 1576, St Gredifael’s church and its tomb, and the almshouses of 1620.",
      "Darlleniad deg munud yn Saesneg a Chymraeg: wyrion Ednyfed Fychan, y brodyr Tuduraidd a gipiodd Gastell Conwy dros Owain Glyndŵr yn 1401, y ffordd i Bosworth, tŷ 1576, eglwys Gredifael a’i beddrod, ac elusendai 1620.",
@@ -1989,6 +1997,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-kings-of-the-britons.html": ['long-reads/kings-of-the-britons', 'long-reads/hu-gadarn', 'long-reads/prydain-son-of-aedd', 'long-reads/bladud', 'long-reads/llyr-and-his-daughters', 'long-reads/beli-and-bran', 'long-reads/queen-marsia', 'long-reads/gweirydd', 'people/dyfnwal-moelmud', 'people/beli-mawr', 'people/caswallon', 'people/cynfelyn', 'people/coel-hen', 'legends/lludd'],
     "person-cwyfen.html": ['people/cwyfen', 'people/cynfor', 'people/bach-sant', 'people/gwyndaf-hen', 'people/efrddyl', 'people/serigi', 'people/rhychwyn', 'people/cynllo', 'people/tegwyn', 'people/erbin', 'people/cynfran', 'people/peirio', 'people/madog-ab-gildas', 'people/gwynin', 'people/bleiddian', 'people/alleccus', 'people/glywys-cernyw', 'people/gwenfaen', 'people/tyfodwg'],
     "person-peblig.html": ['people/sadwrn-farchog', 'people/noethon', 'people/llonio', 'people/cyfelach', 'people/madrun', 'people/afan-buellt', 'people/ceidio', 'people/peblig', 'people/ismael', 'people/sawyl', 'people/sant-ab-ceredig', 'people/caffo', 'people/tegiwg', 'people/cymorth', 'people/nefydd', 'people/aelrhiw', 'people/saeran', 'people/llywelyn-sant', 'people/merin', 'people/elaeth', 'people/edwen', 'people/cado', 'people/lleuci', 'people/caemen'],
     "text-canu-heledd.html": ['texts/canu-heledd', 'texts/pen-urien', 'texts/llywarch-a-maen', 'texts/lluest-cadwallon', 'texts/anrheg-urien'],

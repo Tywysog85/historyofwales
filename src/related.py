@@ -121,6 +121,7 @@ RELATED = {
     "welsh-presidents": ["world", "madog", "changed-the-world"],
     "tolkien-and-cymraeg": ["language", "welsh-revival", "writers"],
     "pen-gwyn": ["madog", "world", "tolkien-and-cymraeg"],
+    "welsh-surnames": ["language", "welsh-not", "pen-gwyn"],
     "david-samwell": ["madog", "eisteddfod", "world"],
     "neglected-british-history": ["brutus", "bruts", "writers"],
     "peter-roberts-chronicle": ["neglected-british-history", "bruts", "brutus"],
@@ -264,6 +265,7 @@ STORY_SUBJECTS = {
     "welsh-presidents": ["overseas", "modern"],
     "tolkien-and-cymraeg": ["language", "books"],
     "pen-gwyn": ["overseas", "language"],
+    "welsh-surnames": ["language", "overseas"],
     "david-samwell": ["overseas", "books"],
     "neglected-british-history": ["britons", "books"],
     "peter-roberts-chronicle": ["britons", "books"],
@@ -280,5 +282,9 @@ STORY_SUBJECTS = {
 }
 import defenders as _DFL  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 for _k, _w in _DFL.WIRE.items():
+    RELATED[_k] = _w["related"]
+    STORY_SUBJECTS[_k] = _w["subjects"]
+import kings_before_rome as _KBRL  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
+for _k, _w in _KBRL.WIRE.items():
     RELATED[_k] = _w["related"]
     STORY_SUBJECTS[_k] = _w["subjects"]
