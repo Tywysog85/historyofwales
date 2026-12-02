@@ -246,7 +246,7 @@ LONG["wrexham-rc-cathedral"] = dict(
         "Dair blynedd cyn codi’r eglwys, bu farw Ellen, gwraig Richard Thompson, o’r colera, yn 1854.[[cite:wrc-ts]] Saif ei bedd yn "
         "yr eglwys a gododd ef. Cist fedd fwaog wedi’i cherfio â cherfwedd ydyw, ac arni gorwedd ei delw mewn gwisg ganoloesol.[[cite:wrc-cadw,wrc-ts]] "
         "Safai ar y dechrau ym mhen gorllewinol yr eil ogleddol, ac mae’n awr yn y clwystr gogleddol.[[cite:wrc-ts]] Credaf fod rhywbeth "
-        "tyner iawn ynddi: eglwys a godwyd mewn galar yn ogystal ag mewn ffydd.",
+        "tyner iawn ynddi: eglwys a godwyd mewn galar yn ogystal â mewn ffydd.",
         "Rhoddodd ei merch, y Fonesig Ffrench, y ffenestr ddwyreiniol fawr yn ddiweddarach er cof am ei gŵr ei hun, Syr Thomas Ffrench, "
         "a fu farw yn 1892. Yn ei chanol mae Pietà, Mair yn dal ei mab marw, ac o’i chwmpas mae saint Cymru, yr apostolion a’r "
         "archangylion.[[cite:wrc-ts]] Felly mae Mair Ofidus yn edrych i lawr dros allor yr eglwys sy’n dwyn ei henw.",

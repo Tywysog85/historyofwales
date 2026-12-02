@@ -470,7 +470,7 @@ ADD["person:owain-cyfeiliog"] = dict(
     ],
     cy=[
         "## Castell Tafolwern",
-        "Yr abaty oedd gwaith olaf oes hir o deyrnasu, ac mae History of Wales Lloyd yn gadael i ni ddilyn y deyrnasiad honno o’i blynyddoedd cyntaf. Yn 1162, cofnoda Lloyd, roedd Cyfeiliog a’i chastell, Tafolwern, gan Owain. Y flwyddyn honno cipiodd Hywel ab Ieuaf o gantref cyfagos Arwystli y castell yn ddirybudd, a daeth tywysog Gwynedd a’i yrru allan.[[cite:f34b-lloyd2-cyfeiliog]]",
+        "Yr abaty oedd gwaith olaf oes hir o deyrnasu, ac mae History of Wales Lloyd yn gadael i ni ddilyn y teyrnasiad hwnnw o’i blynyddoedd cyntaf. Yn 1162, cofnoda Lloyd, roedd Cyfeiliog a’i chastell, Tafolwern, gan Owain. Y flwyddyn honno cipiodd Hywel ab Ieuaf o gantref cyfagos Arwystli y castell yn ddirybudd, a daeth tywysog Gwynedd a’i yrru allan.[[cite:f34b-lloyd2-cyfeiliog]]",
         "Cadwodd Owain ei dir drwy holl gyfnewidiadau’r blynyddoedd hynny. Pan rannwyd Powys Madog, meddai Lloyd, torrwyd ei hundod am byth, ac erbyn 1177 Owain Cyfeiliog oedd yn rheoli yn ne Powys.[[cite:g83-lloyd-cyfeiliog]]",
         "## Tywysog a ganai",
         "Nid peth dieithr yn ei oes oedd dawn Owain fel bardd. Gwelai Lloyd farddoniaeth y ddeuddegfed ganrif fel mudiad mor gryf nes iddo gyffwrdd â gwŷr y cleddyf yn ogystal â’r beirdd. Roedd medr ar y delyn yn gyffredin yng Nghymru, roedd gan bob uchelwr delyn ymhlith ei bethau gwerthfawrocaf, ac ni roddid mwy o fri ar unrhyw ddawn na’r gallu i’w chanu.[[cite:f34b-lloyd2-cyfeiliog]]",

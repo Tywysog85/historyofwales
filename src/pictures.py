@@ -150,6 +150,7 @@ PAGE = {
     "story-revival.html": "g:person-gwynfor-evans",
     "story-iolo.html": "g:person-iolo-morganwg",
     "story-coelbren.html": "g:person-dafydd-ap-gwilym",
+    "story-was-iolo-a-forger.html": "g:person-iolo-morganwg",  # Iolo with a manuscript (src/iolo_debate.py)
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",

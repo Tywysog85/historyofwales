@@ -372,7 +372,7 @@ ADD["person:dafydd-benfras"] = dict(
         "## Sut yr achubwyd ei gerddi",
         "I un llyfr yn anad dim y mae’r diolch y gellir darllen ei gerddi o hyd. Llawysgrif Hendregadredd, sydd yn awr yn Llyfrgell Genedlaethol Cymru, yw’r tyst cynharaf i gerddi’r Gogynfeirdd, beirdd llys y 1100au hyd y 1300au. Fe’i copïwyd yn abaty Ystrad Fflur, mae’n debyg, wedi 1282, a thua 1330 ychwanegwyd cerdd ati, efallai yn llaw Dafydd ap Gwilym ei hun.[[cite:t3e-nlw-hendregadredd]]",
         "Am ganrifoedd bu ei hanes ynghudd. Daeth y llyfr i’r golwg mewn cwpwrdd dillad yn Hendregadredd, ger Cricieth, a newidiodd ei ddarganfod yn 1910 astudiaeth barddoniaeth Gymraeg yr Oesoedd Canol. Yn 1923 prynodd chwiorydd Davies Gregynog ef mewn arwerthiant i’r Llyfrgell Genedlaethol.[[cite:t3e-nlw-hendregadredd]]",
-        "Felly mae bardd Talybolion, a ganodd i dri thywysog ac a fu byw i foli pedwerydd, ac sy’n gorwedd ymhell o Fôn yn Llangadog, yn dal i lefaru o dudalennau a ysgrifennwyd yn y blynyddoedd wedi cwymp y tywysogion a wasanaethodd.",
+        "Felly mae bardd Talybolion, a ganodd i dri thywysog ac a fu fyw i foli pedwerydd, ac sy’n gorwedd ymhell o Fôn yn Llangadog, yn dal i lefaru o dudalennau a ysgrifennwyd yn y blynyddoedd wedi cwymp y tywysogion a wasanaethodd.",
     ],
 )
 
