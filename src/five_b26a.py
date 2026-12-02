@@ -752,7 +752,7 @@ ADD["person:peris"] = dict(
         "## Chwarelwyr Llanberis",
         "Erbyn dydd Lewis roedd dyffryn y sant wedi troi’n ddyffryn llechi. Rhoddai chwarel fawr Dinorwig, ar draws y ffin rhwng Llanberis a Llanddeiniolen, waith i tua dwy fil o ddynion ac anfonai allan bron gan mil o dunelli o lechi’r flwyddyn, mewn naw lliw gwahanol. Rhedai rheilffordd o tua wyth milltir, a godwyd yn 1843, ar hyd glan y llynnoedd i gario’r llechi i lawr at y Fenai.[[cite:f26a-lewis-llanberis]]",
         "Eto yn 1849 dim ond tri neu bedwar tŷ a gwesty oedd pentref Llanberis ei hun, mewn plwyf o 1,024 o bobl. Cadwai’r chwarelwyr ysgol Frutanaidd yn Ninorwig i blant y ddau blwyf, ac roedd dau gapel gan y Methodistiaid Calfinaidd ac un gan yr Annibynwyr, a’i ysgol Sul gan bob un.[[cite:f26a-lewis-llanberis]]",
-        "## Y gorffwysfa ar y bwlch",
+        "## Yr orffwysfa ar y bwlch",
         "Dilynodd Lewis y ffordd i fyny’r bwlch at y fan sy’n dal i ddwyn enw’r sant. Ychydig uwchlaw Bwlch-yr-Eisteddfa, lle daw’r Wyddfa’n sydyn i’r golwg, daeth at y Gorffwysfa ar ben y bwlch, man uchaf y ffordd newydd. Oddi yno edrychodd i lawr Bwlch Llanberis, gyda’r ddau lyn ymhell islaw a thŵr Dolbadarn rhyngddynt.[[cite:f26a-lewis-llanberis]]",
         "Felly safai teithiwr 1849 lle gwelsai Edward Lhuyd ŵr yn cerdded o amgylch y garnedd, a lle credai pobl y dyffryn y gorffwysai Peris wedi’r dringo serth. Ger yr eglwys islaw, nododd Lewis, roedd ffynnon Sant Peris yno o hyd, wedi’i chau bellach â mur, ac yn dal yn enwog am yr iachâd a roesai.[[cite:f26a-lewis-llanberis]]",
     ],

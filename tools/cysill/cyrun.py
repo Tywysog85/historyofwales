@@ -160,7 +160,7 @@ def cluster(runs, caret):
 
 def run_file(c, name, max_flags=100000):
     path = os.path.join(WORK, name)
-    out = os.path.join(WORK, "log-" + (name[5:7] if name.startswith("rhan-") else name.split(".")[0]) + ".tsv")
+    out = os.path.join(WORK, "log-" + (name[5:].split(".")[0] if name.startswith("rhan-") else name.split(".")[0]) + ".tsv")
     close_doc(c)
     clear_ignore(c)
     open_file(c, path)

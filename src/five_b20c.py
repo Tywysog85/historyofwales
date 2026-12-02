@@ -1030,7 +1030,7 @@ _c("f20c-cadw-cerrig", ("Cadw", "Cadw"),
     "circle; beside the door part of another of the 9th–11th century; a 12th-century round font of five panels, four "
     "carved with interlace; listed as particularly notable for keeping its early carved stonework.",
     "Eglwys o ganol y 19eg ganrif a godwyd ar safle un ganoloesol, mewn pant islaw’r ffordd, gan gadw peth o’r gwaith maen "
-    "canoloesol; uwchben y drws, yn gapan, carreg fedd daprog, o’r 12fed ganrif mae’n debyg, â chroes pedair petal mewn "
+    "canoloesol; uwchben y drws, yn gapan, carreg fedd daprog, o’r 12fed ganrif mae’n debyg, â chroes pedwar petal mewn "
     "cylch; wrth y drws rhan o un arall o’r 9fed–11eg ganrif; bedyddfaen crwn o’r 12fed ganrif o bum panel, pedwar wedi’u "
     "cerfio â gwaith plethog; rhestredig yn arbennig am gadw ei gwaith cerrig cerfiedig cynnar."),
    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21067")
@@ -1099,7 +1099,7 @@ ADD["person:ceinwen"] = dict(
         "Mae ei hail eglwys ym Môn, yng Ngherrig Ceinwen, mewn pant islaw lefel y ffordd. Codwyd yr eglwys sy’n sefyll yno heddiw "
         "yng nghanol y bedwaredd ganrif ar bymtheg ar safle un ganoloesol, ac adeiladwyd peth o’r hen waith maen i’w muriau.[[cite:f20c-cadw-cerrig]]",
         "Cadwyd yr hen gerrig yn ofalus. Uwchben y drws, yn gapan iddo, mae carreg fedd daprog, o’r ddeuddegfed ganrif mae’n "
-        "debyg, wedi’i thorri â chroes pedair petal mewn cylch, ac wrth y drws mae rhan o un arall, o’r nawfed i’r unfed ganrif "
+        "debyg, wedi’i thorri â chroes pedwar petal mewn cylch, ac wrth y drws mae rhan o un arall, o’r nawfed i’r unfed ganrif "
         "ar ddeg. Yn y pen gorllewinol saif bedyddfaen crwn o’r ddeuddegfed ganrif â phum panel, pedwar ohonynt wedi’u cerfio â "
         "gwaith plethog. Mae Cadw’n rhestru’r eglwys fel un arbennig am gadw ei gwaith cerrig cerfiedig cynnar.[[cite:f20c-cadw-cerrig]]",
         "## Llangeinor uwchben Ogwr",

@@ -635,7 +635,7 @@ ADD["person:twrog"] = dict(
     ],
     cy=[
         "## Maentwrog yn y dyffryn",
-        "Symudodd y gwylmabsant o’i ddydd ef i ddydd y Forwyn, ond ni ollyngodd y pentref erioed enw Twrog na’i faen. Dywedodd Samuel Lewis, yn ysgrifennu yn 1849, fod Maentwrog yn cael ei enw o’r garreg fawr unionsyth sy’n dal i sefyll ar un gongl i’r eglwys, a godwyd, meddai, er cof am Dwrog, ‘sant Brythonig nodedig’, a flodeuai ddiwedd y bumed ganrif a dechrau’r chweched, ac y cysegrwyd yr eglwys iddo.[[cite:f16b-lewis-maentwrog]]",
+        "Symudodd y wylmabsant o’i ddydd ef i ddydd y Forwyn, ond ni ollyngodd y pentref erioed enw Twrog na’i faen. Dywedodd Samuel Lewis, yn ysgrifennu yn 1849, fod Maentwrog yn cael ei enw o’r garreg fawr unionsyth sy’n dal i sefyll ar un gongl i’r eglwys, a godwyd, meddai, er cof am Dwrog, ‘sant Brythonig nodedig’, a flodeuai ddiwedd y bumed ganrif a dechrau’r chweched, ac y cysegrwyd yr eglwys iddo.[[cite:f16b-lewis-maentwrog]]",
         "Safai’r pentref yn yr hyn a dybiai Lewis oedd rhan fwyaf rhamantus Dyffryn Ffestiniog, ar lan ddeheuol y Ddwyryd, y gallai cychod ei hwylio hyd y pentref. Tua milltir i ffwrdd roedd dwy raeadr hardd ar afon fach Felenrhyd, Rhaeadr Du, a Llyn y Gwynryn, rhaeadr o chwe gris o ryw ddeg troedfedd ar hugain yr un.[[cite:f16b-lewis-maentwrog]]",
         "Gwnâi’r bobl wlanen a gwau hosanau, a chynhelid ffeiriau chwe gwaith y flwyddyn, un ohonynt ar 15 Awst, dydd gwylmabsant y plwyf. Ailgodwyd yr eglwys yn 1814, adeilad carreg twt gyda thŵr sgwâr bylchog, ac roedd Mrs Oakeley o Blas Tan-y-bwlch wedi codi ysgol lle dysgai hanner cant neu drigain o blant ar ei chost ei hun.[[cite:f16b-lewis-maentwrog]]",
         "## Edmwnd Prys, rheithor Maentwrog",

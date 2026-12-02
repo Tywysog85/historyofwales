@@ -661,6 +661,6 @@ TERMS = [
    ["symbols.html"]),
  A("welsh-costume", "Welsh costume", "Gwisg Gymreig",
    "The tall black hat, red flannel and shawl, drawn from the dress of country women and made into a national costume by Lady Llanover in the 1830s.",
-   "Yr het ddu dal, y gwlanen goch a’r siôl, a dynnwyd o wisg menywod cefn gwlad ac a wnaed yn wisg genedlaethol gan Arglwyddes Llanofer yn yr 1830au.",
+   "Yr het ddu dal, y wlanen goch a’r siôl, a dynnwyd o wisg menywod cefn gwlad ac a wnaed yn wisg genedlaethol gan Arglwyddes Llanofer yn yr 1830au.",
    ["person-lady-llanover.html", "symbols.html"]),
 ]
