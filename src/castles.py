@@ -266,7 +266,7 @@ add("Q319745", "crown", "Edward I", "Edward I", "from 1277",
 add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar fwnt Normanaidd cynharach", "1277",
     "Only the great earthworks remain. Llywelyn ap Gruffudd fell at Cilmeri, three miles away, on 11 December 1282.",
     "Dim ond y gwrthgloddiau mawr sy’n aros. Syrthiodd Llywelyn ap Gruffudd yng Nghilmeri, dair milltir i ffwrdd, ar 11 Rhagfyr 1282.",
-    ["place-cilmeri.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-builth-castle.html", "place-cilmeri.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q3400816", "crown", "Henry III", "Harri III", "from 1223",
     "In the Treaty of Montgomery, 1267, Henry III recognised Llywelyn ap Gruffudd as Prince of Wales; Llywelyn did homage at the ford of Rhyd Chwima below.",
     "Yng Nghytundeb Trefaldwyn, 1267, cydnabu Harri III Lywelyn ap Gruffudd yn Dywysog Cymru; talodd Llywelyn wrogaeth wrth ryd Rhyd Chwima islaw.",
@@ -440,7 +440,15 @@ add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "
     ["place-caerleon.html"])
 add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "")
 add("Q17743079", "norman", "Norman lords of Bronllys", "Arglwyddi Normanaidd Bronllys", "12th–13th century",
-    "A round tower on its motte.", "Tŵr crwn ar ei fwnt.")
+    "A round tower on its motte.", "Tŵr crwn ar ei fwnt.", ["place-bronllys-castle.html"])
+add("Q3402116", "norman", "The de Barri family", "Teulu de Barri", "1100s",
+    "The family of Gerallt Gymro took their name from Barry Island; a gateway of the 1200s remains.",
+    "Cymerodd teulu Gerallt Gymro eu henw o Ynys y Barri; mae porth o’r 1200au yn aros.",
+    ["place-barry-castle.html", "person-gerallt-gymro.html"])
+add("Q17741518", "norman", "The de la Roche family", "Teulu de la Roche", "late 1100s",
+    "A small round-towered castle on a cliff above the Daugleddau, upper Milford Haven.",
+    "Castell bach tŵr crwn ar glogwyn uwchben Daugleddau, rhan uchaf Aberdaugleddau.",
+    ["place-benton-castle.html"])
 add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th century",
     "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.")
 add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
