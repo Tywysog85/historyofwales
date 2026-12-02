@@ -260,7 +260,7 @@ RECONS = [
                ("Royal Commission, On the trail of Owain Glyndŵr: Sycharth and Machynlleth", "https://rcahmw.gov.uk/on-the-trail-of-owain-glyndwr-sycharth-and-machynlleth/"),
                ("Iolo Goch, his poem to Sycharth, in English", "https://www.owain-glyndwr.wales/pdf_files/IoloGochPoemSycharth.pdf"),
                ("Museum Wales, the Great Seal of Owain Glyndŵr", "https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/")]),
-    dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=151, group="court",
+    dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=160, group="court",
          story=("person-owain-glyndwr.html", "Owain Glyndŵr: the full story", "Owain Glyndŵr: yr hanes yn llawn"),
          title=("Glyndyfrdwy in about 1400", "Glyndyfrdwy tua 1400"),
          card=("Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales, with his moated manor beyond the lane.",
@@ -351,6 +351,16 @@ def _v(rid):
         return hashlib.md5(fh.read()).hexdigest()[:10]
 
 
+def _pv(rid):
+    """A number that changes when the front picture does, so browsers fetch the new one."""
+    p = os.path.join(_STATIC, rid, "poster.webp")
+    if not os.path.exists(p):
+        return "0"
+    import hashlib
+    with open(p, "rb") as fh:
+        return hashlib.md5(fh.read()).hexdigest()[:8]
+
+
 def ready(grp=None):
     """The reconstructions whose files are in place. grp "castle", "court", "abbey" or "ancient" gives one group."""
     return [r for r in RECONS if os.path.exists(os.path.join(_STATIC, r["id"], "index.html"))
@@ -366,7 +376,7 @@ def place_block(pid, bi, e):
     about = "".join(f"<p>{bi(a, b)}</p>" for a, b in r["about"])
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a></li>' for t, u in r["srcs"])
     return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D")}</h2>'
-            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp" alt="{e(r["title"][0])}, in 3D" width="1200" height="800" loading="lazy" decoding="async">'
+            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e(r["title"][0])}, in 3D" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
@@ -395,7 +405,7 @@ def near_cards(lat, lon, places, bi, e, within=10):
 
 def cards_one(r, bi, e):
     return (f'<a class="p-card rv p-llys" href="court-{r["id"]}.html" data-era="{r["era"]}"><span class="p-pic">'
-            f'<img src="{TH.thumb(f"recon/{r["id"]}/poster.webp", 400)}" alt="" loading="lazy" decoding="async"></span>'
+            f'<img src="{TH.thumb(f"recon/{r["id"]}/poster.webp", 400)}?v={_pv(r["id"])}" alt="" loading="lazy" decoding="async"></span>'
             f'<span class="p-ico" aria-hidden="true">3D</span>'
             f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
 

@@ -14,9 +14,11 @@ def setup(glob):
 GROUPS = [
     ("The National Museums", "Yr Amgueddfeydd Cenedlaethol",
      ["place-national-museum-cardiff.html", "place-stfagans.html", "place-bigpit.html", "place-slate-museum.html",
-      "place-waterfront-museum.html", "place-wool-museum.html", "place-caerleon.html"]),
+      "place-waterfront-museum.html", "place-wool-museum.html", "place-roman-legion-museum.html", "place-caerleon.html",
+      "place-library.html"]),
     ("More Museums of Wales", "Rhagor o Amgueddfeydd Cymru",
-     ["place-margam.html", "place-newtown-textile-museum.html", "place-llanystumdwy.html"]),
+     ["place-swansea-museum.html", "place-tenby-museum.html", "place-oriel-ynys-mon.html", "place-margam.html",
+      "place-newtown-textile-museum.html", "place-llanystumdwy.html"]),
 ]
 
 STORY_EN = [

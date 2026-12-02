@@ -209,6 +209,16 @@ def main():
                 print(f"    e.g. {res[u][1]} {u}")
     out = {key: {k: u for k, u in v.items() if k == "cy" or ok[u]} for key, v in out.items()}
     out = {key: v for key, v in out.items() if v}
+    # Keep every link the last run had that this run did not find at all (Wikidata edits, a slow site, a hand-added
+    # entry): the pages need them (person_long's dwb() stops the build without one), and a dead one is caught by the
+    # Monday link check. Ifan, 2 Dec 2026: the 7 AM publish stopped when r-w-morgan's DWB link vanished this way.
+    try:
+        prev = json.load(open(OUT, encoding="utf-8"))
+    except (OSError, ValueError):
+        prev = {}
+    for key, v in prev.items():
+        for k, u in v.items():
+            out.setdefault(key, {}).setdefault(k, u)
     out = dict(sorted(out.items()))
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

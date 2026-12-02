@@ -521,3 +521,36 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - One main page per search (30 Nov 2026): lines 2717–2718
 - Check a new src file name is free in main first (30 Nov 2026): lines 2720–2721
 - Commons and Hansard through a web-fetch helper (30 Nov 2026): lines 2723–2724
+- Swapping in all of Ifan's edited 3D at once (30 Nov 2026): lines 2726–2727
+- Footer order and previewing the live sign-up (30 Nov 2026): lines 2728–2729
+- Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc): lines 2730–2731
+- Commons look-ups through the PC's built-in browser (30 Nov 2026): lines 2732–2733
+- Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026): lines 2734–2735
+- Region beside a bare "in the south-east" too (30 Nov 2026, evening): lines 2736–2739
+- English place names on English pages (30 Nov 2026): lines 2741–2742
+- Checking a page's audio matches its text (30 Nov 2026): lines 2743–2744
+- Reordering the Menu (30 Nov 2026): lines 2746–2747
+- Staying under 20,000 files (30 Nov 2026): lines 2749–2750
+- Sweeping What's New for a banned topic (30 Nov 2026): lines 2752–2753
+- Short old poems to ten minutes (30 Nov 2026): lines 2755–2756
+- Answer the search in the title (30 Nov 2026): lines 2758–2759
+- GoatCounter "not found" (30 Nov 2026): lines 2761–2762
+
+**Moved from New skills (1 December 2026, evening tidy)**
+
+- Correcting a fact from a family member (1 Dec 2026): lines 2764–2765
+- Commons pictures when the cloud gets 429, and rewriting a pieced-together page (1 Dec 2026): lines 2767–2768
+- Guarding a look Ifan chose with a build check (1 Dec 2026): lines 2770–2771
+- Counting pages under a reading time (1 Dec 2026): lines 2773–2774
+- Publish alert: one message per outage (1 Dec 2026): lines 2776–2777
+- Turning Ifan's books into new pages (1 Dec 2026): lines 2779–2780
+- Daily Dictionary and Coflein batch: two checks (1 Dec 2026): lines 2782–2783
+- Saint pages at five minutes, and saints known only by a name (1 Dec 2026): lines 2785–2786
+- YesCymru News switched on (1 Dec 2026): lines 2788–2789
+- School trails and quizzes (1 Dec 2026): lines 2791–2792
+- New museum and person pages wired from ROWS (1 Dec 2026): lines 2794–2795
+- Old books for Tudor gentry pages (1 Dec 2026): lines 2797–2798
+- Measure from the live site, build once (1 Dec 2026): lines 2800–2801
+- Does a searched topic have a page? (1 Dec 2026): lines 2803–2804
+- Missing pictures stop the build; Commons pictures from the cloud (1 Dec 2026): lines 2806–2807
+- GoatCounter "not found" comes and goes (1 Dec 2026): lines 2809–2810

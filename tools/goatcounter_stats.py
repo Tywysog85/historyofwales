@@ -30,6 +30,9 @@ def get(path, token, **params):
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
+            if e.code == 404 and attempt < 4:  # 30 Nov and 1 Dec 2026: GoatCounter sometimes answers "not found" for a good path
+                time.sleep(10 + attempt * 10)
+                continue
             if e.code == 429 and attempt < 4:  # rate limit: 4 requests a second
                 time.sleep(2 + attempt * 2)
                 continue

@@ -884,7 +884,7 @@ ADD["person:isho"] = dict(
         "## Angau ar y mur gorllewinol",
         "Ar y muriau mae lluniau a thestunau o’r cyfnod cyn y Diwygiad ac ar ei ôl. Ar fur gorllewinol y corff mae llun o Angau, sgerbwd mewn ocr coch yn codi awrwydr, rhaw a chyllell, memento mori i atgoffa pawb sy’n ei weld mai byr yw bywyd.[[cite:f19a-cadw-patrishow,oc-part-coflein]]",
         "Ar y mur gogleddol mae arfbais frenhinol a’r Credo o’r ail ganrif ar bymtheg, ac ar y mur deheuol y Deg Gorchymyn. Gosodwyd canllawiau’r allor yn y 1630au, fel y mynnai’r Archesgob Laud, a gwaith teulu Brute yw llawer o dabledi coffa’r ddeunawfed ganrif.[[cite:f19a-cadw-patrishow]]",
-        "Y tu allan i’r porth mae mainc garreg yn wynebu croes bregethu. Adferodd W. D. Caröe yr eglwys gyfan yn ofalus iawn yn 1908–9, ac mae Cadw yn ei rhestru yn y radd gyntaf am ei nodweddion o bwys cenedlaethol.[[cite:f19a-cadw-patrishow]] Felly tyfodd gweddifa meudwy Nant Mair yn un o drysorau Cymru, ac mae’n dal i ddwyn ei enw.[[cite:sp-isho-lbs]]",
+        "Y tu allan i’r porth mae mainc garreg yn wynebu croes bregethu. Adferodd W. D. Caröe yr eglwys gyfan yn ofalus iawn yn 1908–9, ac mae Cadw yn ei rhestru yn y radd gyntaf am ei nodweddion o bwys cenedlaethol.[[cite:f19a-cadw-patrishow]] Felly tyfodd gweddïfa meudwy Nant Mair yn un o drysorau Cymru, ac mae’n dal i ddwyn ei enw.[[cite:sp-isho-lbs]]",
     ],
 )
 

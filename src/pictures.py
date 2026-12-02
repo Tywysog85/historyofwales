@@ -152,6 +152,7 @@ PAGE = {
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
+    "story-welsh-surnames.html": "g:place-ybala",  # Bala: in Penllyn nearly one person in three was a Jones (src/welsh_surnames.py)
     "story-pen-gwyn.html": "c:Robert Havell after John James Audubon, Great Auk, 1836, NGA 32482.jpg",  # the great auk, the first penguin (src/penguin.py)
     "story-david-samwell.html": "c:Captainjamescookportrait.jpg@50% 25%",  # Cook, whose death Samwell saw (src/samwell.py)
     "story-tolkien-and-cymraeg.html": "g:trea-red-book",  # Tolkien and Cymraeg: the old Welsh books he loved
@@ -938,6 +939,9 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
 
 import museums as _MUSP  # the museums of Wales (src/museums.py): pictures from the gallery
 PAGE.update(_MUSP.PAGE_PICS)
+for _k, _fig in _MUSP.FIGS.items():  # the museums added 1 December 2026, one Commons picture each
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():
@@ -1213,6 +1217,8 @@ PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
 import defenders as _DFP  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 PAGE.update({"story-%s.html" % _k: _w["picture"] for _k, _w in _DFP.WIRE.items()})
+import kings_before_rome as _KBRP  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
+PAGE.update({"story-%s.html" % _k: _w["picture"] for _k, _w in _KBRP.WIRE.items()})
 
 # Newport Cathedral, St Woolos (28 Nov 2026): TuK Bassler's photograph on Wikimedia Commons, August 2017
 EXTRA["St Woolos Cathedral, Newport.jpg"] = ("TuK Bassler", "CC BY-SA 4.0", _BYSA + "4.0",

@@ -33,6 +33,7 @@ SECTIONS = {
     "trail": ("trails", "llwybrau", "trails"),
     "kings": ("kings", "brenhinoedd", "kings"),
     "pack": ("teachers", "athrawon", "teachers"),
+    "school": ("school-trails", "llwybrau-ysgol", "school-trails"),   # school trails and quizzes (src/schooltrails.py)
     "mabinogi": ("mabinogion", "mabinogion", "mabinogion"),
     "era": ("ages", "oesoedd", None),
     "topic": ("topics", "pynciau", "topics"),
@@ -67,6 +68,7 @@ CY_NAMES = {
     "story-welsh-presidents": "arlywyddion-o-dras-gymreig",
     "story-tolkien-and-cymraeg": "tolkien-a-r-gymraeg",
     "story-pen-gwyn": "pen-gwyn-enw-cymraeg-y-pengwin",
+    "story-welsh-surnames": "hanes-cyfenwau-cymreig",
     "story-david-samwell": "david-samwell-llawfeddyg-cook",
     "story-neglected-british-history": "hanes-brythonig-a-esgeuluswyd",
     "story-peter-roberts-chronicle": "peter-roberts-a-chronicl-y-brenhinoedd",
@@ -121,6 +123,8 @@ CY_NAMES = {
 }
 import defenders as _DFR  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _DFR.WIRE.items()})
+import kings_before_rome as _KBRR  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
+CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _KBRR.WIRE.items()})
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
 

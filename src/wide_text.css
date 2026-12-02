@@ -1,0 +1,14 @@
+/* ---------- PC reading pages: text and fact tables widen with the browser (Ifan, 1 Dec 2026, STANDING RULE) ----------
+   On a computer EVERYTHING on a page (text, headings, intros, lists, quotes, tables, pictures, captions, boxes, card text)
+   fills the page column, growing as the browser widens, up to the width of the menu bar (--wrap). No audit, review or tidy may
+   narrow or cap them again. src/wide_text_rule.py stops the build if this block is changed, removed, or not loaded last.
+   Phones are unaffected (the column is already the full phone width). */
+:root :is(.prose, .story) { max-width: none !important }
+:root :is(.prose, .story) > :is(p, ul, ol, blockquote, figure, h2, h3) { max-width: none !important }
+:root .prose table.kv { width: 100% !important; max-width: none !important }
+:root .prose table.kv th { width: 24%; min-width: 9rem }
+/* Everything else on every page too (Ifan, 1 Dec 2026: "everything on the page to be able to expand"). Computers only;
+   the home page's hero words beside the castle keep their own layout. */
+@media (min-width: 761px) { main :is(h1, h2, h3, h4, p, ul, ol, dl, blockquote, figure, figcaption, table, .lede, .txt, .head, .tn-name, .tl-find, .cset-lead, .hero-credit):not(.hero *) { max-width: none !important } }
+/* The bottom of every page and the Menu too: "Keep up with the site", "Support the Site" and "Diolch" widen with the page (Ifan, 1 Dec 2026). */
+@media (min-width: 761px) { :is(.site-foot, .menu-foot) :is(.follow, .follow-foot, .foot-sup, .foot-tag, p) { max-width: none !important } }

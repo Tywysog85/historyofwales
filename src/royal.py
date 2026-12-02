@@ -68,8 +68,8 @@ REALMS = [
    H("The house of Merfyn Frych", "Tŷ Merfyn Frych"),
    R(825, "825–844", "Merfyn Frych", "Came, in Welsh tradition, from Manaw (the Isle of Man), and took the throne through his mother Esyllt, of the line of Cunedda. All the later kings and princes of Gwynedd descend from him.",
      "Daeth, yn ôl traddodiad Cymru, o Fanaw (Ynys Manaw), ac esgynnodd i’r orsedd drwy ei fam Esyllt, o linach Cunedda. Ohono ef y disgynnodd holl frenhinoedd a thywysogion diweddarach Gwynedd."),
-   R(844, "844–878", "Rhodri Mawr", "Rhodri the Great. He joined Powys and Seisyllwg to Gwynedd and beat the Vikings on Ynys Môn in 856: the first king to rule most of Wales.",
-     "Unodd Bowys a Seisyllwg â Gwynedd a threchodd y Llychlynwyr ar Ynys Môn yn 856: y brenin cyntaf i reoli’r rhan fwyaf o Gymru.", P("rhodri-mawr")),
+   R(844, "844–878", "Rhodri Mawr", "Rhodri the Great. He joined Powys and Seisyllwg to Gwynedd and killed the Viking leader Horm in 856: the first king to rule most of Wales.",
+     "Unodd Bowys a Seisyllwg â Gwynedd a lladdodd yr arweinydd Llychlynnaidd Horm yn 856: y brenin cyntaf i reoli’r rhan fwyaf o Gymru.", P("rhodri-mawr")),
    R(878, "878–916", "Anarawd ap Rhodri", "Avenged his father at the battle of Conwy in 881, which the chronicles call ‘Dial Rhodri’, Rhodri’s revenge.",
      "Dialodd am ei dad ym mrwydr Conwy yn 881, a elwir yn y croniclau yn ‘Dial Rhodri’."),
    R(916, "916–942", "Idwal Foel ab Anarawd", "Fell fighting the English in 942. From him came Gruffudd ap Cynan and the two Llywelyns.", "Syrthiodd yn ymladd y Saeson yn 942. Ohono ef y daeth Gruffudd ap Cynan a’r ddau Lywelyn.", P("idwal-foel")),
@@ -289,7 +289,7 @@ REALMS = [
    R(600, "fl. c. 600", "Tewdrig ap Llywarch", "Saint and king. He gave up the crown for a hermit’s life at Tintern, then took up his sword again and drove the Saxons back at the ford on the Wye. He died of his wounds at Mathern.",
      "Sant a brenin. Rhoddodd y goron heibio i fyw’n feudwy yn Nhyndyrn, yna cododd ei gleddyf eto a gyrru’r Saeson yn ôl wrth y rhyd ar afon Gwy. Bu farw o’i glwyfau ym Merthyr Tewdrig (Mathern).", key=True),
    R(625, "fl. c. 625", "Meurig ap Tewdrig", MEURIG_EN, MEURIG_CY),
-   R(630, "c. 605–655", "Athrwys ap Meurig (Arthur)", ATHRWYS_EN, ATHRWYS_CY, P("arthur")),
+   R(630, "c. 503–579", "Athrwys ap Meurig (Arthur)", ATHRWYS_EN, ATHRWYS_CY, P("arthur")),
    R(665, "fl. c. 665–710", "Morgan Mwynfawr ab Athrwys", MORGAN_EN, MORGAN_CY),
    R(715, "fl. c. 715–745", "Ithel ap Morgan"),
    R(745, "d. 775", "Ffernfael ab Ithel", "King of Gwent.", "Brenin Gwent."),
@@ -328,7 +328,7 @@ REALMS = [
    H("The line of Tewdrig", "Llinach Tewdrig"),
    R(600, "fl. c. 600", "Tewdrig ap Llywarch", "Saint and king, who died defending Gwent at the ford on the Wye.", "Sant a brenin, a fu farw’n amddiffyn Gwent wrth y rhyd ar afon Gwy."),
    R(625, "fl. c. 625", "Meurig ap Tewdrig", MEURIG_EN, MEURIG_CY),
-   R(630, "c. 605–655", "Athrwys ap Meurig (Arthur)", ATHRWYS_EN, ATHRWYS_CY, P("arthur")),
+   R(630, "c. 503–579", "Athrwys ap Meurig (Arthur)", ATHRWYS_EN, ATHRWYS_CY, P("arthur")),
    R(665, "fl. c. 665–710", "Morgan Mwynfawr ab Athrwys", MORGAN_EN, MORGAN_CY),
    R(715, "fl. c. 715–745", "Ithel ap Morgan"),
    R(750, "c. 750", "Rhys ab Ithel"),
@@ -582,7 +582,7 @@ GRUFFUDD = dict(
      "Gwthiodd y ffin tua’r dwyrain i Loegr ac enillodd dir yn ôl y tu hwnt i Glawdd Offa. Mae cronicl y tywysogion, Brut y Tywysogion, yn ei alw’n ‘ben a tharian ac amddiffynnwr y Brytaniaid’."])
 
 MOST = [
- R(844, "844–878", "Rhodri Mawr", "Gwynedd, Powys and Seisyllwg: the first king to rule most of Wales, and victor over the Vikings on Ynys Môn in 856.", "Gwynedd, Powys a Seisyllwg: y brenin cyntaf i reoli’r rhan fwyaf o Gymru, a choncwerwr y Llychlynwyr ar Ynys Môn yn 856.", P("rhodri-mawr")),
+ R(844, "844–878", "Rhodri Mawr", "Gwynedd, Powys and Seisyllwg: the first king to rule most of Wales, and victor over the Viking leader Horm in 856.", "Gwynedd, Powys a Seisyllwg: y brenin cyntaf i reoli’r rhan fwyaf o Gymru, a choncwerwr y Llychlynwyr yn 856.", P("rhodri-mawr")),
  R(942, "942–950", "Hywel Dda", "Deheubarth, Gwynedd and Powys: Hywel the Good, whose name is on the laws of Wales.", "Deheubarth, Gwynedd a Phowys: Hywel Dda, y mae ei enw ar gyfreithiau Cymru.", P("hywel-dda")),
  R(986, "986–999", "Maredudd ab Owain", "Deheubarth and Gwynedd, grandson of Hywel Dda.", "Deheubarth a Gwynedd, ŵyr Hywel Dda.", "kings-deheubarth.html"),
  R(1018, "1018–1023", "Llywelyn ap Seisyll", "Gwynedd and Deheubarth, father of Gruffudd ap Llywelyn.", "Gwynedd a Deheubarth, tad Gruffudd ap Llywelyn.", "kings-gwynedd.html"),

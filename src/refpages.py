@@ -1040,6 +1040,7 @@ SECTION_LINES = {
     "names.html": ("Where Welsh surnames come from and what they mean.", "O ble daw cyfenwau Cymreig a beth yw eu hystyr."),
     "questions.html": ("The questions people ask most about Welsh history, answered.", "Y cwestiynau a ofynnir amlaf am hanes Cymru, wedi’u hateb."),
     "reference.html": ("Every way to look something up on this site, in one place.", "Pob ffordd o chwilio rhywbeth ar y wefan hon, mewn un lle."),
+    "school-trails.html": ("Ready-made walks through the site for pupils aged 7 to 14, each ending in a short quiz.", "Teithiau parod drwy’r wefan i ddisgyblion 7 i 14 oed, a phob un yn gorffen gyda chwis byr."),
     "teachers.html": ("Free teacher packs, lesson ideas and quiz sheets for each age of Welsh history.", "Pecynnau athrawon am ddim, syniadau gwersi a thaflenni cwis ar gyfer pob oes yn hanes Cymru."),
     "courts.html": ("Walk the courts and castles of the princes, rebuilt in 3D.", "Cerdded llysoedd a chestyll y tywysogion, wedi’u hailgodi mewn 3D."),
     "ride-glyndwr.html": ("Ride across Wales with Owain Glyndŵr in the year of the rising.", "Marchogaeth ar draws Cymru gydag Owain Glyndŵr ym mlwyddyn y gwrthryfel."),

@@ -21,6 +21,8 @@ import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page,
 PROWS.check(ROOT)  # stops at once, before the long build
 import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
 MILES.check(ROOT)  # stops at once if a distance in km has crept back in
+import wide_text_rule as WIDE  # noqa: E402  (PC reading text widens with the browser, Ifan 1 Dec 2026: src/wide_text_rule.py)
+WIDE.check(ROOT)
 import card_borders as CBORD  # noqa: E402
 CBORD.check(ROOT)  # every card has the same thin border all round, no thick left edge (src/card_borders.py)
 import long as L  # noqa: E402
@@ -624,7 +626,8 @@ NAV_GROUPS = [
                          ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
                          ("reference.html", "Look it up", "Chwilio’r hanes"),
                          ("questions.html", "Quick answers", "Atebion cyflym"),
-                         ("teachers.html", "For teachers", "I athrawon")]),
+                         ("teachers.html", "For teachers", "I athrawon"),
+                         ("school-trails.html", "School Trails and Quizzes", "Llwybrau a Chwisiau Ysgol")]),
     ("In 3D and Pictures", "Mewn 3D a Lluniau", [("explore-3d.html", "3D and Pictures Overview", "Trosolwg 3D a Lluniau"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"),
                          ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
                          ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
@@ -731,7 +734,8 @@ def news_strip():
 def whatsnew_page():
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "What’s new", "Beth sy’n newydd", "New on History of Wales", "Newydd ar Hanes Cymru",
                  "Every page, long read, legend and game added to the site, newest first.", "Pob tudalen, erthygl, chwedl a gêm a ychwanegwyd at y wefan, y mwyaf newydd yn gyntaf.", art="senedd")
-            + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True))
+            + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True)
+            + (lambda yn: section(yn, "From YesCymru", "Gan YesCymru") if yn else "")(FORUM.news_block(6)))  # YesCymru's headlines under the site's own news (Ifan, 1 Dec 2026)
     return page("whatsnew.html", "What’s new · History of Wales", "Everything new on History of Wales: new pages, long reads, legends, people and games, newest first.", main,
                 era="today", og_type="website", active="whatsnew.html")
 
@@ -853,7 +857,7 @@ def footer():
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
-            ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
+            ("teachers.html", "For teachers", "I athrawon"), ("school-trails.html", "School trails and quizzes", "Llwybrau a chwisiau ysgol"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
             ("about.html", "About this site", "Am y wefan hon"), ("forum.html", "The forum", "Y fforwm"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau"), ("accessibility.html", "Accessibility", "Hygyrchedd")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
@@ -1350,7 +1354,8 @@ def era_page(i, era):
     eid = era["id"]
     prev_e = D.ERAS[i - 1] if i > 0 else None
     next_e = D.ERAS[i + 1] if i + 1 < len(D.ERAS) else None
-    evs = [ev for ev in D.EVENTS if ev[0] == eid]
+    # within a year, events with a day and month go in date order (Hawarden, Moel-y-don, then Cilmeri in 1282); undated ones after
+    evs = sorted((ev for ev in D.EVENTS if ev[0] == eid), key=lambda ev: (ev[1], ev[4] if isinstance(ev[4], str) and ev[4] else "13"))
     ppl = [p for p in D.PEOPLE if p[1] == eid]
     plc = [p for p in D.PLACES if p["era"] == eid]
     pager = (f'<a class="btn" href="era-{prev_e["id"]}.html">← {bi(prev_e["en"], prev_e["cy"])} <span class="m-dates">{bi(prev_e["spanEn"], prev_e["spanCy"])}</span></a>' if prev_e else f'<a class="btn" href="index.html">← {bi("History of Wales", "Hanes Cymru")}</a>') + \
@@ -2101,7 +2106,8 @@ def trails_index():
                     f'</a>' for i, t in enumerate(L.TRAILS))
     main = (hero("modern", f'<a href="index.html">{SITE}</a>', "mtn", "Themed trails", "Llwybrau thema", "Trails through Welsh history", "Llwybrau drwy hanes Cymru",
                  "Follow one thread through the centuries.", "Dilynwch un edefyn drwy’r canrifoedd.", art="arches")
-            + section(f'<h2 class="sr-only">{bi("All trails", "Pob llwybr")}</h2><div class="chapters">{cards}</div>', top=True))
+            + section(f'<h2 class="sr-only">{bi("All trails", "Pob llwybr")}</h2><div class="chapters">{cards}</div>', top=True)
+            + section(SCH.teachers_box(), "School Trails With a Quiz", "Llwybrau Ysgol Gyda Chwis"))
     return page("trails.html", "Trails · History of Wales", f"{len(L.TRAILS)} themed trails through Welsh history: kings and princes, Arthur, saints, the language, castles, rebels, poets, women, the sea, chapel and song, iron and coal, and more.", main, era="modern", og_type="website", active="trails.html")
 
 
@@ -2187,6 +2193,7 @@ def teachers_page():
                  "Twelve free teacher packs for the Curriculum for Wales, lesson ideas, enquiry questions and printable quiz sheets for each age.", "Deuddeg pecyn athrawon am ddim ar gyfer y Cwricwlwm i Gymru, syniadau gwersi, cwestiynau ymholi a thaflenni cwis i’w hargraffu ar gyfer pob oes.", art="book")
             + section(paras(intro_en, intro_cy), top=True)
             + section(TPK.packs_grid(), "Teacher packs, one for each age", "Pecynnau athrawon, un ar gyfer pob oes")
+            + section(SCH.teachers_box(), "School trails and quizzes for pupils", "Llwybrau a chwisiau ysgol i ddisgyblion")
             + section(f'<div class="lessons">{blocks}</div>', "Lesson ideas", "Syniadau gwersi")
             + section(f'<p>{bi("For pupils’ own research, these Welsh archives are free and written or checked by specialists. The pages on this site link to them where they have a record.", "Ar gyfer ymchwil y disgyblion eu hunain, mae’r archifau Cymreig hyn am ddim ac wedi’u hysgrifennu neu eu gwirio gan arbenigwyr. Mae tudalennau’r wefan hon yn cysylltu â nhw lle mae ganddyn nhw gofnod.")}</p>{archives_list()}',
                       "Welsh archives to research in", "Archifau Cymreig i ymchwilio ynddynt")
@@ -2443,7 +2450,7 @@ def page_refs(path):
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood"]),
-    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
+    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
@@ -2451,7 +2458,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
-    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
+    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-surnames", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
 import defenders as _DFS  # the more defenders of the old records (src/defenders.py WIRE) go on their shelf
@@ -3112,9 +3119,13 @@ def laws_page():
         return prose_bi(a1, b1) + extra + (prose_bi(a2, b2) if a2 or b2 else "")
 
     def books():
-        return '<div class="lw-books">' + "".join(
-            f'<article class="lw-book rv"><p class="eyebrow">{bi(b["whereEn"], b["whereCy"])}</p><h3 lang="cy">{e(b["cy"])}</h3><p class="lw-sub l-en" lang="en">{e(b["en"])}</p><p>{bi(b["tEn"], b["tCy"])}</p></article>'
-            for b in LW.BOOKS) + "</div>"
+        def card(b):   # a book with a 10+ minute page is a whole-card link (Ifan, 1 Dec 2026: every card clickable)
+            pg = LAW_BOOK_PAGES.get(b["cy"])
+            tag, attr = ("a", f' href="{pg}"') if pg else ("article", "")
+            go = f'<span class="go">{bi("Read the full story", "Darllen yr hanes llawn")} →</span>' if pg else ""
+            return (f'<{tag} class="lw-book rv"{attr}><p class="eyebrow">{bi(b["whereEn"], b["whereCy"])}</p><h3 lang="cy">{e(b["cy"])}</h3>'
+                    f'<p class="lw-sub l-en" lang="en">{e(b["en"])}</p><p>{bi(b["tEn"], b["tCy"])}</p>{go}</{tag}>')
+        return '<div class="lw-books">' + "".join(card(b) for b in LW.BOOKS) + "</div>"
 
     def officers():
         return ('<div class="lw-officers">' + "".join(f'<div class="lw-off rv"><b lang="cy">{e(n)}</b><span>{bi(en, cy)}</span></div>' for n, en, cy in LW.OFFICERS)
@@ -3776,13 +3787,27 @@ def triads_page():
                 main, era="saints", ld=ld, og_type="website", active="literature.html", track="page:triads", extra=js)
 
 
+# The four lawbooks on the Laws page -> their 10+ minute page; the others wait for theirs (notes/cards-to-ten.md).
+LAW_BOOK_PAGES = {"Llyfr Iorwerth": "text-llyfr-iorwerth.html"}
+# Symbols cards -> their 10+ minute page (Ifan, 1 Dec 2026: every card clickable, to a 10-minute page).
+SYMBOL_PAGES = {"dragon": "legend-dragons.html", "anthem": "event-hen-wlad-fy-nhadau.html", "eisteddfod": "story-eisteddfod.html",
+                "dwynwen": "legend-dwynwen.html"}
+
+
 def symbols_page():
     sym_pic = {"dragon": "g:land-dinas-emrys", "harp": "g:trea-welsh-harp", "lovespoon": "g:trea-lovespoon", "dwynwen": "g:land-llanddwyn",
                "choir": "g:holy-tabernacl", "eisteddfod": "g:place-cardigan"}
     if card_pic("person-lady-llanover.html"):
         sym_pic["costume"] = card_pic("person-lady-llanover.html")[0]  # Lady Llanover, who championed the Welsh costume
-    cards = "".join(f'<article class="sym rv pbg" id="{s[0]}" data-era="{D.ERAS[i % len(D.ERAS)]["id"]}"{PN.bg_style(sym_pic.get(s[0], PN.LAND[i % len(PN.LAND)]))}><span class="sym-n">{i + 1:02d}</span><h2>{bi(s[3], s[1])}</h2>'
-                    + (f'<p class="sym-alt">{bi(s[1], s[3])}</p>' if s[1] != s[3] else "") + f'<p>{bi(s[4], s[5])}</p></article>' for i, s in enumerate(F.SYMBOLS))
+    def sym_card(i, s):
+        # Every card links to a 10+ minute page (Ifan, 1 Dec 2026). Cards with no such page yet stay plain
+        # until theirs is written (notes/cards-to-ten.md); add the page to SYMBOL_PAGES when it goes live.
+        href = SYMBOL_PAGES.get(s[0])
+        tag, attr = ("a", f' href="{href}"') if href else ("article", "")
+        go = f'<span class="go">{bi("Read the full story", "Darllen yr hanes llawn")} →</span>' if href else ""
+        return (f'<{tag} class="sym rv pbg" id="{s[0]}"{attr} data-era="{D.ERAS[i % len(D.ERAS)]["id"]}"{PN.bg_style(sym_pic.get(s[0], PN.LAND[i % len(PN.LAND)]))}><span class="sym-n">{i + 1:02d}</span><h2>{bi(s[3], s[1])}</h2>'
+                + (f'<p class="sym-alt">{bi(s[1], s[3])}</p>' if s[1] != s[3] else "") + f'<p>{bi(s[4], s[5])}</p>{go}</{tag}>')
+    cards = "".join(sym_card(i, s) for i, s in enumerate(F.SYMBOLS))
     main = (hero("modern", f'<a href="index.html">{SITE}</a>', "harp", "Symbols and traditions", "Symbolau a thraddodiadau", "The dragon, the leek and the grey mare", "Y ddraig, y genhinen a’r Fari Lwyd",
                  "Where the emblems and customs of Wales come from. Some are a thousand years old; some are younger than they look.", "O ble daw arwyddluniau ac arferion Cymru. Mae rhai’n fil o flynyddoedd oed; mae rhai’n iau nag y maent yn edrych.", art="dragons")
             + section(f'<div class="sym-grid">{cards}</div>', top=True)
@@ -3871,6 +3896,7 @@ def then_and_now_page():
 GAMES = [
  ("ride-glyndwr.html", "ride", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400", "Answer Owain Glyndŵr’s call as a longbowman, a bard or a rider, and choose your way through the rising.", "Atebwch alwad Owain Glyndŵr fel saethwr bwa hir, bardd neu farchog, a dewiswch eich ffordd drwy’r gwrthryfel.", "A story you choose", "Stori rydych chi’n ei dewis", "medieval"),
  ("daily.html", "daily", "Daily challenge", "Her y dydd", "One event, six guesses to find the year. A new one every day, and a streak to keep.", "Un digwyddiad, chwe chynnig i ddyfalu’r flwyddyn. Un newydd bob dydd, a rhediad i’w gadw.", "Every day", "Bob dydd", "medieval"),
+ ("school-trails.html", "school", "School trails and quizzes", "Llwybrau a chwisiau ysgol", "Walk through six pages of Welsh history, then take a quiz that marks itself. For ages 7 to 14.", "Cerddwch drwy chwe thudalen o hanes Cymru, yna gwnewch gwis sy’n marcio’i hun. I oed 7 i 14.", "Ages 7 to 14", "Oed 7 i 14", "saints"),
  ("weekly-quiz.html", "weekly", "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday, three on the week’s anniversaries. One go each, and a leaderboard.", "Deg cwestiwn newydd bob dydd Llun, tri ar ben-blwyddi’r wythnos. Un cynnig yr un, a thabl y goreuon.", "New every Monday", "Newydd bob dydd Llun", "glyndwr"),
  ("quiz.html", "quiz", "The quiz", "Y cwis", "Ten questions drawn from the timeline and the people. Every round is different.", "Deg cwestiwn o’r llinell amser a’r bobl. Mae pob rownd yn wahanol.", "10 questions", "10 cwestiwn", "kings"),
  ("map-game.html", "map", "Where in Wales?", "Ble yng Nghymru?", "Put castles, towns and battlefields on a blank map. How close can you get?", "Rhowch gestyll, trefi a meysydd brwydr ar fap gwag. Pa mor agos allwch chi fynd?", "5 rounds", "5 rownd", "modern"),
@@ -6614,9 +6640,12 @@ def castles_page():
         if r["ph"]:
             u, fu, ce, cc = castle_photo(r["ph"], 800)
             img = (f'<img src="{u}" alt="{e(r["en"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">')
-        return (f'<article class="cm-feat rv">{img}<div class="cm-feat-t"><p class="eyebrow">{bi(cur[3], castle_date_cy(cur[3]))}</p><h3>{bi(r["en"], r["cy"])}</h3>'
+        pg = CS.FEATURED_PAGES.get(q)   # the castle's 10+ minute page (Ifan, 1 Dec 2026: every card clickable)
+        name = f'<a class="cm-feat-a" href="{pg}">{bi(r["en"], r["cy"])}</a>' if pg else bi(r["en"], r["cy"])
+        more = f'<a class="go" href="{pg}">{bi("Read the full story", "Darllen yr hanes llawn")} →</a> ' if pg else ""
+        return (f'<article class="cm-feat rv{" has-pg" if pg else ""}">{img}<div class="cm-feat-t"><p class="eyebrow">{bi(cur[3], castle_date_cy(cur[3]))}</p><h3>{name}</h3>'
                 f'<p class="cm-by">{bi(cur[1], cur[2])}</p><p>{bi(cur[4], cur[5])}</p>'
-                f'<button type="button" class="go cm-show" data-q="{q}">{bi("Show on the map", "Dangos ar y map")} →</button></div></article>')
+                f'<p class="cm-feat-go">{more}<button type="button" class="go cm-show" data-q="{q}">{bi("Show on the map", "Dangos ar y map")} →</button></p></div></article>')
     feat = "".join(fcard(q) for q in CS.FEATURED)
 
     lists = ""
@@ -6985,6 +7014,30 @@ _HREF = re.compile(r'<a\b[^>]*?\shref="([^"]*)"', re.I)
 _SCRIPTS = re.compile(r"<(script|style|template)\b.*?</\1\s*>", re.S | re.I)
 
 
+_IMG = re.compile(r"<img\b[^>]*>", re.I)
+_IMG_URL = re.compile(r'\s(?:src|srcset)="([^"]*)"', re.I)
+
+
+def missing_pictures(files, served):
+    """Pictures (<img src/srcset>) on the built pages whose file is not in the site. Pages carry <base href>, so a
+    relative address counts from the site's root. Share cards are only checked when they are drawn (CARDS=1)."""
+    lost = {}
+    for name, text in files.items():
+        if not name.endswith(".html") or not isinstance(text, str):
+            continue
+        for tag in _IMG.findall(text):
+            for m in _IMG_URL.finditer(tag):
+                for part in html.unescape(m.group(1)).split(","):
+                    u = part.strip().split(" ")[0].split("?")[0].split("#")[0]
+                    if not u or re.match(r"^[a-z][a-z0-9+.-]*:|^//", u, re.I):
+                        continue
+                    u = re.sub(r"^(\.\./)+", "", u.lstrip("/"))
+                    if u in served or (u.startswith("cards/") and not CARDS_ON):
+                        continue
+                    lost.setdefault(u, name)
+    return lost
+
+
 def check_links(pages):
     static = set()
     for root, _dirs, files in os.walk(os.path.join(SRC, "static")):
@@ -7110,6 +7163,9 @@ style += PB.CSS
 import ms_images as MSI  # noqa: E402  (manuscript pages on text pages: src/ms_images.py)
 style += MSI.CSS
 TPK.setup(globals())
+import schooltrails as SCH  # noqa: E402  (school trails and quizzes: school-trails.html, school-<id>.html, src/schooltrails.py)
+SCH.setup(globals())
+style += SCH.CSS
 import family as FAM  # noqa: E402  (family history: family-history.html, src/family.py)
 FAM.setup(globals())
 style += FAM.CSS
@@ -7159,6 +7215,7 @@ style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 style += read("a11y.css")  # 44 px tap targets on phones, the skip link (src/a11y.css); kept last so it wins
 style += read("reading.css")  # bigger phone buttons (src/reading.css, 30 Nov 2026; the ivory page was tried and taken off the same day, Ifan)
+style += read("wide_text.css")  # PC text and fact tables widen with the browser; must stay LAST (Ifan, 1 Dec 2026: src/wide_text_rule.py)
 
 
 def no_new_wikipedia():
@@ -7274,6 +7331,7 @@ def main():
     pages.update(COURTS.pages())  # more courts in 3D (src/courts.py)
     pages["ride-glyndwr.html"] = RIDE.page()  # Ride with Glyndŵr, 1400 (src/ride.py)
     pages.update(VP.pages())  # plan a day out, and the ready-made days out (src/visitplan.py)
+    pages.update(SCH.pages())  # school trails and quizzes (src/schooltrails.py)
     pages.update(TPK.pages())  # teacher packs, one for each age (src/teachpacks.py)
     pages.update(EP.pages())  # a page for every event on the timeline (src/eventpages.py)
     pages.update(TOWNP.pages(pages.keys()))  # a history page for every town and village (src/townpages.py)
@@ -7289,6 +7347,7 @@ def main():
     import mentions as MEN   # people and places named in a long read link to their pages (outside navigation review, Ifan 28 Nov 2026)
     MEN.setup(search_index(), pages)
     pages = {name: MEN.add(name, text, bi) for name, text in pages.items()}
+    pages = {name: FORUM.news_box(name, text) for name, text in pages.items()}  # the latest YesCymru headlines on the Senedd and devolution pages (src/forum.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
     # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)
@@ -7417,6 +7476,15 @@ def main():
         print("\n".join("  " + b for b in bad_fwd[:100]))
         sys.exit(1)
     print(f"Old addresses forward to new ones: {len(fwd)} rules in _redirects")
+    # Every picture a page shows must be on the site (1 December 2026: three Tryweryn pictures were listed in
+    # src/gallery_photos.py but their files never reached src/static/gallery, so the live page showed broken pictures).
+    nopic = missing_pictures(files, set(served))
+    if nopic:
+        print(f"MISSING PICTURES: {len(nopic)} picture(s) used on pages are not on the site. Add the files (for a gallery id, "
+              "the <id>.webp and <id>-s.webp copies in src/static/gallery; see SKILLS.md) and build again:")
+        print("\n".join(f"  {u}  (used on {p})" for u, p in sorted(nopic.items())[:100]))
+        if os.environ.get("ALLOW_MISSING_PICTURES") != "1":
+            sys.exit(1)
     if "--artifact" in sys.argv:
         a = os.path.join(ROOT, "_artifact")
         shutil.rmtree(a, ignore_errors=True)

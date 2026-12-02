@@ -122,6 +122,7 @@ LONG["stdavids"] = dict(
         "and St Davids was so famous for learning that in 885 King Alfred of Wessex invited Asser of St Davids to join his "
         "circle of scholars and help bring learning back to his kingdom. Asser went, and wrote the Life of Alfred, but he kept "
         "his ties with his own church in the west.[[cite:lp-stdavids-coflein,g10-dwb-asser]]",
+        "-> person-asser.html | Asser of St Davids, his whole life",
         "The learning went on long after Asser. Sulien, who had studied in Ireland and taught at Llanbadarn Fawr, became bishop "
         "here in 1073. He laid down the office in 1078, came back to it ‘against his will’ in 1080, and when he died on the "
         "last day of 1091, at the age of eighty, the chronicle called him ‘the most learned of the Britons’. It was his son "
@@ -292,6 +293,7 @@ LONG["stdavids"] = dict(
         "Tyddewi mor enwog am ddysg nes i’r Brenin Alfred o Wessex wahodd Asser o Dyddewi yn 885 i ymuno â’i gylch o "
         "ysgolheigion a helpu i ddod â dysg yn ôl i’w deyrnas. Aeth Asser, ac ysgrifennodd Fuchedd Alfred, ond cadwodd ei "
         "gysylltiad â’i eglwys ei hun yn y gorllewin.[[cite:lp-stdavids-coflein,g10-dwb-asser]]",
+        "-> person-asser.html | Asser o Dyddewi, ei holl hanes",
         "Parhaodd y dysg ymhell wedi Asser. Daeth Sulien, a fu’n astudio yn Iwerddon ac yn dysgu yn Llanbadarn Fawr, yn esgob "
         "yma yn 1073. Rhoes y swydd heibio yn 1078, daeth yn ôl iddi ‘yn erbyn ei ewyllys’ yn 1080, a phan fu farw ar ddiwrnod "
         "olaf 1091, yn bedwar ugain oed, galwodd y cronicl ef yn ‘ddysgedicaf y Brytaniaid’. Ei fab Rhygyfarch a ysgrifennodd "
@@ -305,7 +307,7 @@ LONG["stdavids"] = dict(
         "medd y Brut, difrodwyd Mynyw yn druenus gan y Paganiaid, a bu farw Abraham, esgob Mynyw, a deng mlynedd yn "
         "ddiweddarach dygwyd creirfa Dewi ei hun yn lladradaidd o’r eglwys a’i hysbeilio’n llwyr.[[cite:k3-brut-late11,g11-fasti-stdavids]]",
         "Bob tro, cododd Tyddewi eto. Daeth y bobl yn ôl, ailadeiladodd yr esgobion, a daliodd y pererinion i ddod. Dyna wers "
-        "fawr gyntaf y lle hwn: ni lwyddodd yr un herwr erioed i ddiffodd y goleuni a gynheuodd Dewi yma.",
+        "fawr gyntaf y lle hwn: ni lwyddodd yr un herwr erioed i ddiffodd y goleuni a gyneuodd Dewi yma.",
         "## Brenhinoedd wrth y Greirfa",
         "Daeth hyd yn oed y gorchfygwyr i weddïo. Yn 1081 gorymdeithiodd Gwilym Goncwerwr i Gymru gyda byddin, ond daeth i "
         "Dyddewi fel pererin, offrymodd ei ddefosiwn wrth greirfa Dewi, a chyfarfod yno â Rhys ap Tewdwr, a gydnabu’n frenin "

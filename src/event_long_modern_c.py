@@ -1137,7 +1137,7 @@ LONG["The miners buy Tower"] = dict(
         "!! common",
         "They marched back on 2 January 1995, with a balloon let up for each man, and the next day Tower reopened under their own company, Goitre Tower Anthracite.[[cite:g16-bbc-towerlast]]",
         "## Thirteen more years",
-        "For thirteen years the miners’ own pit produced coal of high quality. When its last workable deep coal ran out, the final shifts were worked on 25 January 2008, and Wales lost its last deep mine.[[cite:g16-aggnet-tower,g16-bbc-towerlast,g16-bbc-tower-opencast]]",
+        "For thirteen years the miners’ own pit produced coal of high quality. When its last workable deep coal ran out, the final shifts were worked on 25 January 2008, and the Welsh valleys lost their last deep-shaft pit, the pit its miners had bought and run themselves for thirteen years.[[cite:g16-aggnet-tower,g16-bbc-towerlast,g16-bbc-tower-opencast]]",
         "!! train",
     ],
     cy=[

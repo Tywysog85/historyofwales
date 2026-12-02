@@ -2722,3 +2722,89 @@ Before writing a new `src/place_long_<era>_<x>.py`, run `git ls-tree --name-only
 
 ### Commons and Hansard through a web-fetch helper (30 Nov 2026)
 When the PC's picture job is slow, a web-fetch helper can read the Commons API from the cloud (`generator=search&gsrnamespace=6&prop=imageinfo&iiprop=extmetadata|size`): file, author, licence and size in one go; `Special:FilePath/<file>?width=500` then gives a thumbnail to look at (space the requests ~8 s apart or it returns 429). Old Commons debates: `api.parliament.uk/historic-hansard/sittings/<yyyy>/<mon>/<dd>` lists the day; a long debate runs on under the next heading. Geoff Charles's NLW photographs (CC BY-SA 4.0) cover most of Wales 1940s–70s.
+
+### Swapping in all of Ifan's edited 3D at once (30 Nov 2026)
+Stage only `<id>.html` (and `<id>-preview.jpg` if there is one) from each outputs folder: other `.jpg`s there (Caerphilly's `bridge-road.jpg`, Strata's `burials.jpg`) are not previews, and `add_recon.py` would use them as the poster, so copy the old `poster.webp` back when no preview exists. Garth Celyn's file is `garth-celyn.html` but its id is `aber`. Compare `md5sum <file> | cut -c1-10` with `var V` in the site's `index.html` to see which changed. Then: update `mb=` in `src/recon3d.py`, rebuild (the miles rule catches "kilometres" in his notes), list new English strings against `git show HEAD:` and add their Welsh to `tools/recon_cy/<id>.json`, then `add_recon.py --cy <id>`. Stop tests: `recon_test_copy.py` for each, then ONE `recon_stops_test.js` at a time (`FROMS=1`, phone size only: two or three at once starve the CPU and time out). Newer viewers change the camera's near plane with distance a frame late, so a stop reached from the far opening view landed metres higher; `fix_stops` now sets the stop's near plane first.
+### Footer order and previewing the live sign-up (30 Nov 2026)
+The page-bottom block (newsletter, Support the Site, Diolch) is one line in `footer()` in build.py. A cloud build has no `EMAIL_FORM`, so it shows "Keep up with the site" instead of the sign-up; for pictures, copy the live `.follow-foot` block from historyofwales.cymru into the built page with Playwright. The same three sit at the bottom of the Menu (`menu-foot` in `nav()`); change both together.
+### Old Welsh texts free from the cloud for a long read (30 Nov 2026, the earlier Madoc)
+Skene's Four Ancient Books of Wales, vol. 1 (1868) reads free as `archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt`: grep `Prydwen` for Preiddeu Annwn (pp. 264–6) or `Maelderw` for the Gwarchan (p. 414). The Annales Cambriae (Fordham) answers curl; grep the year. Commons answered 429 from the cloud, so the pictures were reused from FIGS already on the site (grep the file name in `src/` for its credit tuple). Text cites from other modules (`thomas-1894`) work on any page.
+### Commons look-ups through the PC's built-in browser (30 Nov 2026)
+The cloud can't reach the Commons API, so for a long read's pictures open `https://commons.wikimedia.org` in the PC's built-in browser and run `fetch("/w/api.php?action=query&list=search&srnamespace=6&srsearch=...")` with the browser's JavaScript tool (several searches in one go), then `prop=imageinfo&iiprop=size|extmetadata` for author, licence and size. Geograph copies on Commons are CC BY-SA 2.0. A story whose top picture is a Commons file needs `EXTRA[TOP]` set in `src/pictures.py` (credit tuple from its FIGS), or the build stops with a KeyError. Used for `src/arthurs_battles.py`.
+### Bartrum's Welsh Classical Dictionary as a full text (30 Nov 2026)
+The cloud can fetch the whole dictionary: `curl -sL -o wcd.txt "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt"` (scratch folder), then `grep -n "^NAME"` for the entry (headwords are in capitals) and read only those lines. Good for dating people by their pedigrees (it is where the two Brychans, I c. 400 and II c. 470, are set out). earlybritishkingdoms.com refuses curl unless a browser User-Agent is sent.
+### Region beside a bare "in the south-east" too (30 Nov 2026, evening)
+- `src/region_rule.py` also names the region after a bare place-phrase: "in/of/across the north-east" (EN) or "yn/o y de-ddwyrain" (CY), only before a full stop, comma, "and", "a’r", "where" and similar; "the south-west of Wales" gets it after "of Wales".
+- Never after "to/from" (a direction), never in Library or old-text pages, never in a paragraph about a castle's towers, corners or slopes, a county's or parish's own parts, or a land outside Wales (England, Dumnonia, Dyrham, the West Saxons...). Add a word to `_BARE_SKIP` if a wrong one turns up.
+- Check: grep `_site` for `the south-west (Dyfed)` and read the sentences; 339 places in all after the change.
+
+### English place names on English pages (30 Nov 2026)
+`src/placename_rule.py` (run in build.py after the region rule, before Title Case) swaps Welsh forms for English ones in the words people read on English pages: text, link text, `<title>` and descriptions, never addresses. It walks the text like `src/cymraeg_rule.py` (reuses its tag and quote walker), so quotes, `<i>`, `<blockquote>`, `lang="cy"`, source lists and the Library are skipped. Glosses ("Cardiff (Caerdydd)", "the Cymraeg name Abertawe") and bardic names stay. The same list also turns Snowdon, Snowdonia and the Brecon Beacons into Yr Wyddfa, Eryri and Bannau Brycheiniog (their official names). To add a place, add `("Welsh", "English")` to `NAMES` (longer names first); `class="keep-place"` opts a span out. The build log line "English place names rule" lists the counts.
+### Checking a page's audio matches its text (30 Nov 2026)
+Run `python3 -c "import sys;sys.path[:0]=['tools','src','.'];import make_listen as M;x=M.everything()['coal'];print([(l,M.L.words_hash(x,l),M.L.MANIFEST['coal'][l]['hash']) for l in ('en','cy')])"` (swap `coal` for the page id; long reads are in `M.F.STORIES`). Matching hashes mean the recording reads today's words; a mismatch means it gets re-recorded at the next run. Then `curl -sI https://audio.historyofwales.cymru/listen/<id>-en.m4a` should answer 200 with the manifest's `bytes`.
+
+### Reordering the Menu (30 Nov 2026)
+The Menu's side panel (phone and computer, English and Cymraeg) is `NAV_GROUPS` in `build.py`: one list of (address, English, Cymraeg) per heading, shown in list order. Move the tuples to reorder; a link may sit under two headings. The Twelve Ages link is `index.html#chapters` and always comes before Timeline. Check the order in a built page by listing the link texts after `Dechrau Yma` in any `_site/cy/` page.
+
+### Staying under 20,000 files (30 Nov 2026)
+Cloudflare Pages (free) takes at most 20,000 files an upload; at 20,160 the 1 PM publish failed. The ~6,400 share pictures now build into `_cards/` and go to their own free project `historyofwales-cards` (https://historyofwales-cards.pages.dev, `CARDS_URL` in `build.py`); og:image, twitter:image and the structured data point there. `tools/pc_publish.ps1` uploads `_cards` first (makes the project if missing), then the site. The "On this day" squares stay in the site (`cards/today-*.jpg`). The build prints the file count, warns over 17,000 and stops over 19,500 (`count_files`). Next big folder to move if needed: `photos/` the same way.
+
+### Sweeping What's New for a banned topic (30 Nov 2026)
+To take a topic out of every What's New line (Google, searches, visits), grep `src/whatsnew.py` for the English and Cymraeg words (`google|searched|most-visited|popular|poblogaidd|chwilio amdan|chwilir`), then swap each phrase in a short Python script that asserts each old phrase occurs exactly once, so nothing else changes.
+
+### Short old poems to ten minutes (30 Nov 2026)
+A poem page under 3 minutes can still reach ten when Ifan asks: give it a companion introduction (`src/textintro_*.py`, INTRO[id]) of about 2,000 words, on the poet, the patron, the form and the manuscripts, leaving the poem and translation untouched. Run at most two helper builds at once: three together ran out of memory.
+
+### Answer the search in the title (30 Nov 2026)
+For question searches (Bing: "what is portmeirion who built it", "did constantine the great go to britain"), put the answer in the page's search title and description (a `T<n>/D<n>` batch in `src/seo_gsc.py`, titles under about 60 characters or the build cuts them with "…") and a one-sentence direct answer at the start of the page's first paragraph, EN and CY.
+
+### GoatCounter "not found" (30 Nov 2026)
+`/api/v0/stats/total` began answering 404 while the key still worked; `tools/goatcounter_stats.py` now rounds times to the hour and adds up the pages when the total fails, so the PC still sends numbers.
+
+### Correcting a fact from a family member (1 Dec 2026)
+When someone close to the story (here Ydwena Jones, on Atgofion Epynt) says a sourced line is wrong, take their facts from Ifan, remove the source chip from that sentence (the source was wrong) and drop any detail no source backs. `grep -rn` the name across `src/` to catch the long read, place page top-ups (`five_ten_*.py`) and both languages; the cite notes too.
+
+### Commons pictures when the cloud gets 429, and rewriting a pieced-together page (1 Dec 2026)
+Commons `Special:FilePath` and the API answer 429 from the cloud, but `upload.wikimedia.org/wikipedia/commons/thumb/<h0>/<h0h1>/<File_name>/1280px-<File_name>` (h = md5 of the name with underscores) often works; retry later if one 429s. For a `!! id` picture in the text, save `src/static/gallery/<id>.webp` (fits 1280×1000) and `<id>-s.webp` (fits 600×800) and add a `GALLERY` line in `src/gallery_photos.py` (`src/photo_files.json` is only for Commons links on person/place photos). A page built from a base text plus GROW and five_* top-ups that reads in the wrong order (Asser) is best rewritten as one file (`src/asser_life.py`) and the old top-ups removed, keeping their cite keys.
+
+### Guarding a look Ifan chose with a build check (1 Dec 2026)
+Put the rules in their own stylesheet loaded LAST (`style += read("wide_text.css")` at the end in build.py), use `!important` so later rules cannot undo them, and add a tiny check in `src/` (like `src/wide_text_rule.py`) called near the top of build.py that stops the build if the lines are missing or the file is no longer last. Preview first by injecting the CSS with Playwright `page.addStyleTag` on the built pages and screenshotting before/after.
+
+### Counting pages under a reading time (1 Dec 2026)
+After `CARDS=0 python3 build.py`, run `T=2200 python3 /mnt/project-files/five-minute-tools/measure.py out.json` (T = English words: 2,200 = 10 min, 1,100 = 5 min, 660 = 3 min). It prints, per section, how many English pages fall under T and writes every page's word count to out.json. Use it to answer "how many pages are left" questions instead of reading pages.
+
+### Publish alert: one message per outage (1 Dec 2026)
+`tools/publish_watch.py` keys a missed publish by the stuck live commit (`"stuck-" + live[:12]`), not by the newest merge, so one outage is told once in the alert thread however many merges pile up behind it; a new message comes only when the live site moves or a different commit sticks.
+
+### Turning Ifan's books into new pages (1 Dec 2026)
+For a pile of PDFs in the project folder: read each book's contents pages only (`pdftotext -f 1 -l 20`), grep `src/` and `_site/en` for each topic to see what the site already has, then send Ifan one short list (new pages, pages to grow, books that could not be read) with a usage guess, and wait for his numbers. Books already in the Library in full feed pages from there. Some PDFs are photos of pages with no text layer or hold only a Google cover page: say so, and OCR them (Tesseract) before writing from them. Modern books give facts only, in my own words. Plan and approvals: `/mnt/project-files/book-pages/proposal-1dec.md`.
+
+### Daily Dictionary and Coflein batch: two checks (1 Dec 2026)
+Give a running Remote Control session a new job as `instructions` on another `start_remote_control` call (it can't be messaged). Reused cite keys can point at Wikipedia (`lp-llangollen-town`, `pg-edmwnd-cy`): helpers check with `cites.is_wikipedia`, and grep the built pages for "wikipedia" before merging. Earlier steps: `notes/skills-index.md`, "Daily Dictionary people and Coflein sites batch".
+
+### Saint pages at five minutes, and saints known only by a name (1 Dec 2026)
+Saint pages must pass the five-minute build check (1,100 English words), so the helper brief (`/mnt/project-files/work/saints-research/BRIEF.md`, lessons 30 Nov and 1 Dec) asks for 1,150 with sourced context: the church, parish and place-name, family from Bonedd y Saint and the kin's churches, the well, feast customs, the kingdom of the time, and neighbouring saints. A saint known only by a name (Ifan, 30 Nov) gets a section on a family or area page instead (e.g. `tyfodwg` with Tudwg), marked `shared <page id>` in `notes/saints-master.md`. Welsh quotation marks go only round real Welsh source words. Word counter: `cd src && PYTHONPATH=. python3 .../wc_saint.py saintpages_06a`.
+
+### YesCymru News switched on (1 Dec 2026)
+YesCymru agreed to their headlines (1 Dec); moved off the forum the same day to the What's New page ("From YesCymru", six) and a three-headline box before "Read next" on the Senedd and devolution pages (`NEWS_PAGES`, `news_box` in `src/forum.py`). `src/forum.py` reads both feeds at build time, `https://www.yes.cymru/latest.rss` for English pages and `https://cy.yes.cymru/latest.rss` for Welsh ones (saved copy `src/yescymru_news.json`, keys `items` and `items_cy`); headlines whose title or address says Celt/Geltaidd are dropped. `YESCYMRU_NEWS=0` hides the block.
+
+### School trails and quizzes (1 Dec 2026)
+The 12 school trails live in `src/school_trails_a.py`, `_b.py`, `_c.py` (one dict each: intro, six stops linking to real pages with a "Look for" task, talk questions, an 8-question quiz, a `refs` key from `src/refs2.py`); `src/schooltrails.py` builds the hub `school-trails.html` (/en/school-trails/, /cy/llwybrau-ysgol/) and `school-<id>.html`, takes each page picture from its first stop, and reuses the Laws quiz look (`lw-*` classes) with its own small script. A new prefix needs a line in `SECTIONS` in `src/routes.py` and, for the five-minute check, in `src/short_reads.py`. A trail with `featured=True` (the KS2 Famous People page, `_d.py`) may have more stops and questions and shows under "Start Here" on the hub. To check a stop's link before a 9-minute build, list the built pages back to their old names (`routes.SECTIONS` reversed over `_site/en`).
+
+### New museum and person pages wired from ROWS (1 Dec 2026)
+Writers put each page's short data (`ROWS`: name, map point, one-liner, picture, links, people) at the end of their own text file; `src/museums.py` reads `ROWS` from `place_long_industrial_g.py` / `place_long_modern_e.py` and `src/pictures.py` takes its `FIGS`. A place that already exists (the National Library is `library`, in `src/more.py`) gets the new text under its old id, and the old shorter `LONG` is removed (the build stops on "written up twice"). New Commons pictures need local copies before the build will use them: call `tools/fetch_photos.py`'s `main()` with `wanted` set to just the new file names (Commons `Special:FilePath` works from the cloud), and keep `src/photo_files.json`'s Windows line endings. `person_long.py` now also reads `_p` files.
+
+### Old books for Tudor gentry pages (1 Dec 2026)
+Pennant's *Tours in Wales* (ed. 1883, archive.org `toursinwales02penn`/`03penn`) and Grosart's *Love's Martyr* (1878) are full text on archive.org (`<id>_djvu.txt`) and reachable from the cloud; good for the Vale of Clwyd gentry (Catrin o Ferain, Lleweni, Bachegraig). A second top-up for a page goes in its own `src/five_ten_<name>.py`; give its headings names the page doesn't already use.
+
+### Measure from the live site, build once (1 Dec 2026)
+To sort a list of pages before topping up, fetch each live page (`urllib` with a browser User-Agent) and run `short_reads.words` on it: no build needed. Helpers then count only their own added words and skip building; the thread builds once after merging, so no two builds run together (three ran out of memory).
+
+### Does a searched topic have a page? (1 Dec 2026)
+For a list of site or Bing searches, `ls _site/en/people | grep -i -E "name1|name2"` (and other sections) finds existing pages fast; measure each with `short_reads.words`, then grow only the ones under 2,200 words that are 3+ minutes. Search titles over about 65 characters get cut with "…" or fall back to the plain name, so count them first.
+
+### Missing pictures stop the build; Commons pictures from the cloud (1 Dec 2026)
+`build.py` (`missing_pictures`) stops when any page's `<img src/srcset>` points at a file not in `_site` (the Tryweryn gallery ids had a credit row but no files). A gallery id needs `src/static/gallery/<id>.webp` (fits 1280x1000) and `<id>-s.webp` (600x800). Commons `Special:FilePath/<name>?width=1280` works from the cloud with the site's User-Agent, but rate-limits (429) after a few: wait a minute between tries, a few at a time (`tools/fetch_photos.py` after a build, or the same steps for gallery ids). Library OCR: rewrite only the worst paragraphs from context (a reading of the scan's own words, no new wording); in the Hengwrt Charlemagne English "Marsh" is a scan error for "Marsli".
+
+### GoatCounter "not found" comes and goes (1 Dec 2026)
+GoatCounter sometimes answers 404 "not found" for a good stats path (total on 30 Nov, hits on 1 Dec) and works minutes later; `tools/goatcounter_stats.py` now waits and tries a 404 again up to four times.

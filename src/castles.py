@@ -197,7 +197,8 @@ add("Q2713117", "welsh", "Yr Arglwydd Rhys and the princes of Deheubarth", "Yr A
     ["place-dinefwr.html", "event-the-lord-rhys.html", "person-yr-arglwydd-rhys.html", "person-hywel-dda.html", "battle-coed-llathen-and-cymerau.html", "event-the-rising-of-rhys-ap-maredudd.html", "story-hywel.html"])
 add("Q3401324", "welsh", "The princes of Deheubarth, probably Rhys Gryg", "Tywysogion Deheubarth, Rhys Gryg yn ôl pob tebyg", "1220s",
     "On a lone hill above the Tywi, one of the great stone castles of the Welsh princes of the south.",
-    "Ar fryn unig uwchben afon Tywi, un o gestyll carreg mawr tywysogion Cymru yn y de.")
+    "Ar fryn unig uwchben afon Tywi, un o gestyll carreg mawr tywysogion Cymru yn y de.",
+    ["place-dryslwyn.html", "person-rhys-ap-maredudd.html", "event-the-rising-of-rhys-ap-maredudd.html"])
 add("Q4516540", "welsh", "Maredudd ap Rhys Gryg", "Maredudd ap Rhys Gryg", "c. 1240",
     "One of the few stone castles built by a Welsh lord in the south-west (Dyfed), in a loop of the Teifi. Owain Glyndŵr’s men held it in 1403.",
     "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.")
@@ -223,7 +224,8 @@ add("Q9704504", "welsh", "Builder debated: perhaps the Welsh lords of Senghenydd
     "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.")
 add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Robert", "c. 1500",
     "The home of the Wynns of Gwydir, Welsh gentry and patrons of the poets. Sir John Wynn wrote the History of the Gwydir Family here.",
-    "Cartref Wyniaid Gwydir, uchelwyr Cymreig a noddwyr y beirdd. Ysgrifennodd Syr John Wynn Hanes Teulu Gwydir yma.")
+    "Cartref Wyniaid Gwydir, uchelwyr Cymreig a noddwyr y beirdd. Ysgrifennodd Syr John Wynn Hanes Teulu Gwydir yma.",
+    ["place-gwydir-castle.html", "town-llanrwst.html"])
 add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Earl of Pembroke", "Syr William ap Thomas a’i fab William Herbert, Iarll Penfro", "from 1435",
     "A palace-castle raised by Welsh lords. William ap Thomas was the Blue Knight of Gwent; his son was the first Welshman made an earl, and young Harri Tudur grew up here.",
     "Castell-palas a godwyd gan arglwyddi o Gymry. William ap Thomas oedd y Marchog Glas o Went; ei fab oedd y Cymro cyntaf i’w wneud yn iarll, a magwyd Harri Tudur ifanc yma.",
@@ -352,9 +354,12 @@ add("Q7653666", "norman", "Henry de Beaumont; the new castle by Bishop Henry de 
     ["place-swansea-castle.html", "place-stdavids.html"])
 add("Q6686227", "norman", "Henry de Beaumont, inside a Roman fort", "Henry de Beaumont, o fewn caer Rufeinig", "c. 1106",
     "Welsh forces took it in 1151, and again in 1215.",
-    "Cipiwyd ef gan luoedd Cymru yn 1151, ac eto yn 1215.")
+    "Cipiwyd ef gan luoedd Cymru yn 1151, ac eto yn 1215.",
+    ["place-loughor-castle.html", "battle-loughor-castle-burned.html"])
+add("Q2614456", "norman", "The de Cantelupe family", "Teulu de Cantelupe", "14th century",
+    "A fortified manor house at the edge of the Merthyr Mawr dunes.", "Maenordy caerog ar ymyl twyni Merthyr Mawr.", ["place-candleston-castle.html", "place-ogmore-castle.html"])
 add("Q7116379", "norman", "The lords of Gower (de Londres, then de Braose)", "Arglwyddi Gŵyr (de Londres, yna de Braose)", "12th–14th century",
-    "Above Swansea Bay at Mumbles.", "Uwchben Bae Abertawe yn y Mwmbwls.")
+    "Above Swansea Bay at Mumbles.", "Uwchben Bae Abertawe yn y Mwmbwls.", ["place-oystermouth-castle.html"])
 add("Q2275648", "norman", "Hugh d’Avranches, Earl of Chester", "Hugh d’Avranches, Iarll Caer", "c. 1088",
     "Gruffudd ap Cynan’s men besieged it and took it in 1094, and Anglesey was Welsh again.",
     "Bu gwŷr Gruffudd ap Cynan yn gwarchae arno a’i gipio yn 1094, ac roedd Môn yn Gymreig eto.",
@@ -384,7 +389,7 @@ add("Q3306356", "norman", "Roger Mortimer of Chirk", "Roger Mortimer o’r Waun"
 add("Q3404121", "norman", "The Normans; rebuilt by Roger de Clifford", "Y Normaniaid; fe’i hailgodwyd gan Roger de Clifford", "after 1282",
     "Dafydd ap Gruffudd’s attack here on Palm Sunday 1282 opened the last war for Welsh independence under the princes.",
     "Ymosodiad Dafydd ap Gruffudd yma ar Sul y Blodau 1282 a agorodd y rhyfel olaf dros annibyniaeth Cymru dan y tywysogion.",
-    ["battle-hawarden.html"])
+    ["place-hawarden-old-castle.html", "battle-hawarden.html"])
 
 add("Q6895734", "norman", "Robert de Montalt", "Robert de Montalt", "c. 1140",
     "Owain Gwynedd took it in 1146, and Llywelyn ab Iorwerth in 1199.",
@@ -417,14 +422,14 @@ add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th�
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
     "A tower on a volcanic rock, seen for miles across St Brides Bay.", "Tŵr ar graig folcanig, i’w weld am filltiroedd ar draws Bae Sain Ffraid.")
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
-    "", "")
+    "", "", ["place-caldicot-castle.html"])
 add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent.", "Un o Dri Chastell Gwent.",
     ["place-grosmont-castle.html", "battle-grosmont.html", "place-skenfrith-castle.html", "place-white-castle.html"])
 add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.",
     ["place-skenfrith-castle.html", "place-grosmont-castle.html", "place-white-castle.html"])
-add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "")
+add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "", ["place-abergavenny-castle.html", "battle-abergavenny.html"])
 add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "")
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
@@ -456,7 +461,7 @@ add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "",
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.")
 add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
-add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "")
+add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
     "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.")
 add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
@@ -486,13 +491,14 @@ add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Ma
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.")
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
-    "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.")
+    "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.",
+    ["place-st-donats-castle.html"])
 add("Q5465047", "later", "The St John family", "Teulu St John", "13th century onwards", "Still lived in.", "Mae pobl yn byw ynddo o hyd.")
 add("Q9706060", "later", "An Elizabethan manor on the site of a castle", "Maenordy Elisabethaidd ar safle castell", "1580s",
-    "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-stfagans.html"])
+    "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-st-fagans-castle.html", "place-stfagans.html"])
 add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, uchelwyr Cymreig", "c. 1540", "", "")
 add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
-    "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.")
+    "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.", ["place-oxwich-castle.html"])
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
     "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.")
 add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
@@ -559,3 +565,12 @@ PHOTOS = {
 # The castles shown as large cards in "Castles of the Welsh princes", in this order.
 FEATURED = ["Q1048693", "Q2369922", "Q2078555", "Q1139896", "Q1226281", "Q1235495", "Q2713117", "Q3401324", "Q3395294",
             "Q5419069", "Q3398523", "Q1377263", "Q7659623", "Q354820", "Q2630723", "Q3403691"]
+
+# Each featured castle's 10+ minute page, so the whole card is a link (Ifan, 1 Dec 2026: every card clickable).
+# Caergwrle (Q3398523) and Raglan (Q2630723) wait for their castle pages (castles stream, group B; notes/cards-to-ten.md).
+FEATURED_PAGES = {"Q1048693": "place-ybere.html", "Q2369922": "place-dolwyddelan.html", "Q2078555": "place-dolbadarn.html",
+                  "Q1139896": "town-criccieth.html", "Q1226281": "place-dinasbran.html", "Q1235495": "place-dolforwyn.html",
+                  "Q2713117": "place-dinefwr.html", "Q3401324": "place-dryslwyn.html", "Q3395294": "place-cardigan.html",
+                  "Q5419069": "place-ewloe.html", "Q1377263": "place-powis.html", "Q7659623": "place-sycharth.html",
+                  "Q354820": "place-dinasemrys.html", "Q3403691": "place-carregcennen.html"}
+

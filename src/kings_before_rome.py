@@ -1,0 +1,24 @@
+"""The kings of the Britons before Rome (2 December 2026): new long reads from the Welsh Brut (Brut Tysilio), Geoffrey of
+Monmouth, the Triads and R. W. Morgan, asked for by Ifan on 1 December 2026 from the books he sent ("Find new pages in
+uploaded history books"). Each long read lives in its own src/kbr_<name>.py with STORY, CITES and a WIRE entry
+(Welsh address, picture, related reads, subjects, reading list); routes, pictures, related, refs, cites, features and
+build.py's Menu group read them from here, the same way as src/defenders.py.
+"""
+import glob
+import importlib
+import os
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+MODS = [importlib.import_module(os.path.basename(f)[:-3]) for f in sorted(glob.glob(os.path.join(_HERE, "kbr_*.py")))]
+
+STORIES, CITES, WIRE = [], {}, {}
+for _m in MODS:
+    STORIES.append(_m.STORY)
+    for _k in _m.CITES:
+        if _k in CITES:
+            raise SystemExit(f"src/{_m.__name__}: cite '{_k}' is used twice")
+    CITES.update(_m.CITES)
+    WIRE.update(_m.WIRE)
+IDS = [s["id"] for s in STORIES]
+for _w in WIRE.values():  # a book with no address: leave the address off (the Bookshelf reads it as a 6-item entry)
+    _w["refs"] = [tuple(_x[:6]) if len(_x) > 6 and not _x[6] else tuple(_x) for _x in _w["refs"]]

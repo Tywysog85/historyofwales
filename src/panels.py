@@ -83,7 +83,8 @@ SINGLE = [
     (".about-facts", "g:buil-old-college"),                        # about the site
     (".fix-box", "g:trea-pennal-letter"),
     (".cyng", "g:trea-book-taliesin"),                             # cynghanedd (literature)
-    (".lw-quiz", "g:trea-laws-hywel"),                             # the Laws of Hywel Dda
+    (".lw-quiz:not(.st-quiz)", "g:trea-laws-hywel"),              # the Laws of Hywel Dda
+    (".st-quiz", "g:anci-llys-rhosyr"),                            # the school trail quizzes (src/schooltrails.py)
     (".lw-words", "g:trea-laws-hywel"),
     (".lw-worth", "g:place-hendygwyn"),
     (".lw-dates", "g:place-hendygwyn"),

@@ -22,11 +22,11 @@ CITES = {
     # ---------- Pontnewydd ----------
     "pont-museum": dict(
         short=("Amgueddfa Cymru", "Amgueddfa Cymru"),
-        t="The oldest people in Wales: Neanderthal teeth from Pontnewydd Cave",
+        t="The oldest people in Wales – Neanderthal teeth from Pontnewydd Cave",
         by=("Amgueddfa Cymru – Museum Wales, 9 July 2013", "Amgueddfa Cymru, 9 Gorffennaf 2013"),
         note=("The museum dug the cave from 1978 to 1995 and found 19 teeth, “the oldest human remains known from Wales”, about 230,000 years old, from at least five people, young children to adults. The fullest find is part of the upper jaw of a child of about nine. The teeth are taurodont: big pulp cavities and short roots.",
               "Bu’r amgueddfa’n cloddio’r ogof o 1978 i 1995 a chafwyd 19 o ddannedd, yr olion dynol hynaf y gwyddys amdanynt yng Nghymru, tua 230,000 oed, o leiaf bump o bobl, o blant ifanc i oedolion. Y darn llawnaf yw rhan o ên uchaf plentyn tua naw oed. Mae’r dannedd yn rhai ‘tarw’: ceudod mwydion mawr a gwreiddiau byr."),
-        url="https://museum.wales/articles/1014/Dannedd-Neanderthalaidd-o-Ogof-Pontnewydd/", lang="en"),
+        url="https://museum.wales/blog/1014/The-oldest-people-in-Wales---Neanderthal-teeth-from-Pontnewydd-Cave/", lang="en"),
     "pont-walker": dict(
         short=("Elizabeth Walker, 2013", "Elizabeth Walker, 2013"),
         t="The Caves at Cefn: tales of strange creatures and evidence of Wales’s earliest humans",
@@ -1027,7 +1027,7 @@ LONG["The bluestones of Preseli"] = dict(
                      "Côr y Cewri ar Wastadedd Caersallog. Y cerrig gleision o’r Preseli yw’r meini llai o fewn y cylch mawr.", 1200, 900),
     },
     en=[
-        "The smaller stones of Stonehenge, the bluestones, came from Mynydd Preseli in Pembrokeshire. Some five thousand years ago the people of Wales quarried them, and they were carried some 150 miles to Salisbury Plain. The first circle at Stonehenge was raised with stones from Wales.[[cite:bluestones-antiquity]]",
+        "The smaller stones of Stonehenge, the bluestones, came from Mynydd Preseli in Pembrokeshire, with a few from elsewhere in the county. Some five thousand years ago the people of Wales quarried them, and they were carried some 150 miles to Salisbury Plain. The first circle at Stonehenge was raised with stones from Wales.[[cite:bluestones-antiquity]]",
         "|| When | Quarried in the fourth millennium BC; at Stonehenge from about 3000 BC",
         "|| Where | Carn Goedog and Craig Rhos-y-felin, Mynydd Preseli, Pembrokeshire",
         "|| The stone | Mostly spotted dolerite, with rhyolite and volcanic tuff",
@@ -1044,7 +1044,7 @@ LONG["The bluestones of Preseli"] = dict(
         "!! henge",
     ],
     cy=[
-        "Daeth cerrig lleiaf Côr y Cewri, y cerrig gleision, o Fynydd Preseli yn Sir Benfro. Tua phum mil o flynyddoedd yn ôl fe’u chwarelwyd gan bobl Cymru, a’u cario tua 150 milltir i Wastadedd Caersallog. Codwyd y cylch cyntaf yng Nghôr y Cewri â cherrig o Gymru.[[cite:bluestones-antiquity]]",
+        "Daeth cerrig lleiaf Côr y Cewri, y cerrig gleision, o Fynydd Preseli yn Sir Benfro, ac ychydig o fannau eraill yn y sir. Tua phum mil o flynyddoedd yn ôl fe’u chwarelwyd gan bobl Cymru, a’u cario tua 150 milltir i Wastadedd Caersallog. Codwyd y cylch cyntaf yng Nghôr y Cewri â cherrig o Gymru.[[cite:bluestones-antiquity]]",
         "|| Pryd | Chwarelwyd yn y pedwerydd mileniwm CC; yng Nghôr y Cewri o tua 3000 CC",
         "|| Ble | Carn Goedog a Chraig Rhos-y-felin, Mynydd Preseli, Sir Benfro",
         "|| Y garreg | Dolerit brith yn bennaf, gyda rhyolit a thwff folcanig",

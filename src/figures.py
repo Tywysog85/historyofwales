@@ -6,8 +6,8 @@
 from people2a import P
 
 PEOPLE = [
- P("camber", "ancient", "c. 1100 BC", "Camber", "Camber", "Son of Brutus, who gave his name to Cambria", "Mab Brutus, a roddodd ei enw i Cambria", "", "rulers",
-   "The third son of Brutus. When the island was shared between the brothers, Camber took the land beyond the Severn, and Geoffrey of Monmouth tells that it was called Cambria after him.",
+ P("camber", "ancient", "c. 1100 BC", "Camber", "Camber", "Cambria takes its name from him", "O’i enw ef y daw Cambria", "", "rulers",
+   "Camber was the third son of Brutus. When the brothers shared the island between them, Camber took the land beyond the Severn, and it was called Cambria after him.",
    "Trydydd mab Brutus. Pan rannwyd yr ynys rhwng y brodyr, cymerodd Camber y wlad y tu hwnt i Hafren, ac adrodda Sieffre o Fynwy iddi gael ei galw’n Cambria ar ei ôl.",
    ["Camber was the third son of Brutus and Ignoge. When Brutus died, his sons shared the island: Locrinus took Lloegr, Albanactus took Alban, and Camber took the land beyond the river Severn, which Geoffrey of Monmouth says was called Cambria after him."],
    ["Camber oedd trydydd mab Brutus ac Ignoge. Pan fu farw Brutus, rhannodd ei feibion yr ynys: cymerodd Locrinus Loegr, Albanactus yr Alban, a Chamber y wlad y tu hwnt i afon Hafren, a elwid yn Cambria ar ei ôl, medd Sieffre o Fynwy."]),

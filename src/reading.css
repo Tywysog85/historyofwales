@@ -7,10 +7,10 @@
 }
 
 /* ---------- A gentler dark reading page (Ifan said yes, 30 Nov 2026, from before/after phone pictures) ----------
-   Softer warm-white words, more room between paragraphs, shorter lines on computers, a smaller first capital,
+   Softer warm-white words, more room between paragraphs, a smaller first capital,
    quotes and captions to match. The site stays dark. */
 :root .prose, :root .story { color: #d8d4c9; gap: 1.5rem; line-height: 1.8 }
-:root :is(.prose, .story) > :is(p, ul, ol, blockquote, figure, h2, h3) { max-width: 40rem }
+/* (the 40rem cap on computers was taken off 1 Dec 2026, Ifan: text widens with the browser, see src/wide_text.css) */
 :root :is(.prose, .story) > p:first-child::first-letter { font-size: 3.2em; line-height: .85; padding: .05em .1em 0 0 }
 :root :is(.prose, .story) h2 { color: #f1ede3 }
 :root .prose .pq { margin: 1rem 0; padding: .2rem 0 .2rem 1.2rem; border-left: 2px solid color-mix(in srgb, var(--gold) 70%, transparent) }

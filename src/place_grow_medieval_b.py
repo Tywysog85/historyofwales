@@ -89,27 +89,6 @@ GROW["dolforwyn"] = dict(en=[
     "Roedd Llywelyn wedi dechrau galw ei hun yn Dywysog Cymru yn 1258, pan roddodd mân dywysogion Cymru eu gwrogaeth iddo, y flwyddyn wedi i fyddin Seisnig gael ei chwalu yng Nghymerau yn Ystrad Tywi. Rhoddodd cytundeb Trefaldwyn y teitl iddo gyda chydnabyddiaeth y brenin ei hun.[[cite:g05-lloyd-1256,g05-dwb-llew2,g05-coflein-cymerau]]",
 ])
 
-GROW["dryslwyn"] = dict(en=[
-    "## Rhys ap Maredudd",
-    "Rhys ap Maredudd was a son of Maredudd ap Rhys and a great-grandson of the Lord Rhys. He had Dryslwyn in 1271, and in 1277 he gave up Dinefwr to Edward I but kept Dryslwyn, where he extended the castle again, with a block of apartments, a chapel, a rebuilt gatehouse and an outer ward, while a large settlement grew up beside it. After 1283 he was recognised as lord of Ystrad Tywi.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn]]",
-    "## The rising of 1287",
-    "On 8 June 1287 Rhys rose, overran Is Cennen, drove out the Giffards and ravaged west Wales as far as Llanbadarn. A great royal army closed in on Dryslwyn and took it about 5 September, but Rhys stayed free until his last stronghold, Castellnewydd Emlyn, was taken on 20 January 1288.[[cite:g19-dwb-rhysapm]]",
-    "## Grongar Hill",
-    "Close by, on the north side of the Tywi, rises Grongar Hill, crowned by a large hillfort of the Iron Age. At its foot stands Aberglasne, later the home of the Dyers, and in 1726 John Dyer made the hill the subject of his famous poem Grongar Hill, an early celebration of the Romantic.[[cite:g73-dat-llangathen]]",
-    "## Paxton’s Tower",
-    "On the hill above Llanarthne stands Paxton’s Tower, a folly built from 1805 to 1809 for Sir William Paxton of Middleton Hall by Samuel Pepys Cockerell and dedicated to Nelson and his victories. It is in the care of the National Trust and looks out over the Tywi valley, and Paxton’s old estate is now the National Botanic Garden of Wales.[[cite:g06-cadw-pg-paxton,g06-cadw-lb-paxton,g06-walesonline-paxton]]",
-], cy=[
-    "## Rhys ap Maredudd",
-    "Roedd Rhys ap Maredudd yn fab i Faredudd ap Rhys ac yn orwyr i’r Arglwydd Rhys. Cafodd Ddryslwyn yn 1271, ac yn 1277 ildiodd Ddinefwr i Edward I ond cadwodd Ddryslwyn, lle estynnodd y castell eto, â bloc o ystafelloedd, capel, porthdy newydd a ward allanol, tra tyfodd anheddiad mawr wrth ei ymyl. Wedi 1283 fe’i cydnabuwyd yn arglwydd Ystrad Tywi.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn]]",
-    "## Gwrthryfel 1287",
-    "Ar 8 Mehefin 1287 cododd Rhys, gan oresgyn Is Cennen, gyrru’r Giffardiaid allan ac anrheithio gorllewin Cymru hyd Lanbadarn. Caeodd byddin frenhinol fawr am Ddryslwyn a’i gipio tua 5 Medi, ond arhosodd Rhys yn rhydd nes cipio ei gadarnle olaf, Castellnewydd Emlyn, ar 20 Ionawr 1288.[[cite:g19-dwb-rhysapm]]",
-    "## Bryn Grongar",
-    "Gerllaw, ar ochr ogleddol y Tywi, mae Bryn Grongar, â bryngaer fawr o Oes yr Haearn ar ei ben. Wrth ei droed saif Aberglasne, cartref y Dyeriaid yn ddiweddarach, ac yn 1726 gwnaeth John Dyer y bryn yn destun ei gerdd enwog Grongar Hill, un o’r dathliadau cynnar o’r Rhamantaidd.[[cite:g73-dat-llangathen]]",
-    "## Tŵr Paxton",
-    "Ar y bryn uwchben Llanarthne saif Tŵr Paxton, ffoledd a godwyd o 1805 hyd 1809 i Syr William Paxton o Neuadd Middleton gan Samuel Pepys Cockerell a’i gyflwyno i Nelson a’i fuddugoliaethau. Mae yng ngofal yr Ymddiriedolaeth Genedlaethol ac yn edrych dros Ddyffryn Tywi, ac mae hen ystad Paxton bellach yn Ardd Fotaneg Genedlaethol Cymru.[[cite:g06-cadw-pg-paxton,g06-cadw-lb-paxton,g06-walesonline-paxton]]",
-])
-
-
 GROW["ewloe"] = dict(en=[
     "## The battle in the woods",
     "The battle of 1157 was fought in the wood of Cennadlog near Cwnsyllt, Coleshill. For this invasion Henry II called out three knights for every two once thought enough, and in the middle of July his forces gathered in the plains of Chester, while Owain and his sons dug themselves in at Basingwerk.[[cite:g73-barbier-1157,g07-coflein-coleshill,g07-brut-1157]]",

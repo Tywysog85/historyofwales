@@ -42,7 +42,7 @@ A Welsh person anywhere in the world, or anyone with a link to Wales, should fin
 
 ## Newest first
 
-Ifan asked on 12 November 2026 that new material goes at the top of a page, not the bottom, so visitors see it first. This happens by itself (see `SKILLS.md`, "Newest first on listing pages"): you only add the new item to its list as usual.
+New material goes at the top, not the bottom (Ifan, 12 November 2026). This happens by itself (`SKILLS.md`, "Newest first on listing pages"): just add the new item to its list.
 
 - **Lists that simply grow** show the newest first: long reads (and the long reads on the home page), topic guides, games, and new pictures within each gallery group.
 - **Lists whose order carries meaning keep it**: the timeline, battles and key documents by date, people and places by age, the A–Z, the questions by subject, the legends in their sections (the Four Branches stay in their order), family trees, and the chapters inside a long read. These get a **Just added** strip at the top with the newest few instead, linking down to each one.
@@ -51,7 +51,7 @@ Ifan asked on 12 November 2026 that new material goes at the top of a page, not 
 
 ## References
 
-Every long read ends with a short list of further reading and references (`src/refs.py`), and so does every other content page: subject pages, legends, ages, kingdoms, saints, topic guides, trails, and each person and place page (the list for their age) (`src/refs2.py`): the old texts it rests on and the historians' books that tell the story in full, plus the Dictionary of Welsh Biography. Wikipedia alone is not enough for a teaching resource.
+Every long read ends with a short list of further reading and references (`src/refs.py`), and so does every other content page: subject pages, legends, ages, kingdoms, saints, topic guides, trails, and each person and place page (the list for their age) (`src/refs2.py`): the old texts it rests on and the historians' books that tell the story in full, plus the Dictionary of Welsh Biography.
 
 - Cite only works that really exist, with the right author, title, publisher and year. Never invent one; if a detail can't be checked, leave it out.
 - Give the title as published, even when it uses a word the site avoids (for example "The Atlantic Celts"). The note in our own words follows the site's rules.

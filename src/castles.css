@@ -84,6 +84,12 @@
 .cm-by { color: var(--gold); font-size: .9rem; font-weight: 600 }
 .cm-feat .cm-show { margin-top: auto; align-self: flex-start; background: none; border: 0; padding: .6rem 0 0; color: var(--ink); font: 700 .9rem var(--f-body); cursor: pointer }
 .cm-feat .cm-show:hover { color: var(--gold) }
+/* a castle with its own page: the whole card links to it, the map button sits above the link (Ifan, 1 Dec 2026) */
+.cm-feat.has-pg { position: relative; transition: border-color .2s } .cm-feat.has-pg:hover, .cm-feat.has-pg:focus-within { border-color: var(--gold) }
+.cm-feat-a { color: inherit; text-decoration: none; position: static !important } .cm-feat-a::after { content: ""; position: absolute; inset: 0; z-index: 2 }
+.cm-feat-go { margin-top: auto !important; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.3rem; padding-top: .6rem }
+.cm-feat-go .go { position: relative; z-index: 3; color: var(--gold); font: 700 .9rem var(--f-body); text-decoration: none; display: inline-flex; align-items: center }
+.cm-feat-go .cm-show { position: relative; z-index: 3; margin-top: 0; padding-top: 0 }
 
 .cm-lists { columns: 3 17rem; column-gap: 1.5rem; margin-top: 1.2rem }
 .cm-la { break-inside: avoid; border-bottom: 1px solid var(--line); padding: .3rem 0 }
