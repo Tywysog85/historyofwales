@@ -1651,3 +1651,6 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .ar-pin.rw-town text { fill: #1a1a1a }
 .rw-list { font-size: .95rem; gap: .2rem }
 .rw-list li { padding: .35rem .5rem }
+.shop-buy{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:.7rem!important}
+.shop-buy b{font-family:var(--f-display);font-weight:400;font-size:1.3rem;color:var(--ink)}
+.shop-buy .btn{padding:.45rem 1rem;font-size:.85rem}
