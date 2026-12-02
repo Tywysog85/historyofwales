@@ -961,3 +961,6 @@ REFS["bill-cooper-after-the-flood"] = dict(dwb=["geoffrey-of-monmouth"], items=[
 import defenders as _DFF  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
 for _k, _w in _DFF.WIRE.items():
     REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
+import kings_before_rome as _KBRF  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
+for _k, _w in _KBRF.WIRE.items():
+    REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
