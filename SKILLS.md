@@ -84,3 +84,6 @@ If merged work isn't live, build `origin/main` first. Monthly `fetch_sources.py`
 
 ### Shrinking a big 3D model (2 Dec 2026)
 Meshopt QUANTIZE mode without `quantize()`/`reorder()`, `VertexLayout.SEPARATE`, gzip, raw `model-data.N.bin` parts (`data-bin="1"`); script `/mnt/project-files/glyndyfrdwy-smaller/squeeze7.mjs`. `add_recon.py` undoes it: redo after any update.
+
+### Listen runs that stop partway (2 Dec 2026)
+Files a stopped paid run already made: on the PC move the pairs (`.m4a` + `.json`) from the clone's `listen_out` to `listen_out_saved`; `make_listen.py` reuses any whose words and voice still match, free. `"just"` entries can name one language (`"arthur:cy"`). ffmpeg now runs with `-nostdin` and a 15-minute limit, falling back to a limiter (one file hung in loudnorm for over an hour).
