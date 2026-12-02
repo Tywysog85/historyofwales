@@ -89,7 +89,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Whole cards are links: class `wl-card` on the card, `wl` on its link, and no "Read more", "Read →" or "Source ↗". Archive: "Whole cards are links".
 - No repeated wording on cards: `python3 tools/check_repeats.py`.
 - The twelve ages: `src/ages12.py` is the last word.
-- Welsh text is checked with Cysill on Ifan's PC (archive: "Checking the Welsh with Cysill").
+- Welsh text is checked with Cysill on Ifan’s PC (archive: "Checking the Welsh with Cysill"), and every Monday at noon in the cloud with `tools/spellcheck/check_welsh.py` ("Weekly Welsh spell check").
 
 ## Ifan's PC copy
 
@@ -100,6 +100,10 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Weekly Welsh spell check (2 Dec 2026)
+Every Monday at noon (scheduled task): build, then `python3 tools/spellcheck/check_welsh.py --since $(cat tools/spellcheck/welsh_last.txt)`. It builds the site as it was at that commit, keeps only new Cymraeg sentences (not the Library's old texts, not quotes in ‘…’), and checks words with the hunspell Welsh dictionary (`dictionary-cy` + `spylls`). Words already on the old site, or on the English pages, count as checked; "LIKELY SLIPS" (rare words one letter from a common one, same first two letters) come first and hold most real errors. Fix in `src/` (exact match, counted), add checked-fine words to `welsh_ok.txt`, then put the new commit in `welsh_last.txt` in the same PR. It misses mutations and grammar (Cysill on the PC does those). First run: 127,467 new sentences since 22 Nov, 1,854 unknown words, 24 kinds of slip fixed (`anerchodd`, `anogodd`, `cododd`, `croniclwr`, `rhyddfreiniau`, `rheithoriaeth`, `twrnamaint`, `gyneuodd`, `gweddïfa`, `towyd`).
+### Cite keys take hyphens, not underscores (2 Dec 2026)
+`src/cites.py` only matches `[[cite:...]]` keys of a-z, 0-9, commas, hyphens and spaces, so a prefix like `n0212a_` shows as raw text on the page. Give helpers hyphen prefixes (`n0212a-`); fix a slip with one `sed 's/_/-/'` over the new file.
 ### A batch of new long reads from one wiring file (2 Dec 2026)
 For several new long reads at once, give each its own `src/<prefix>_<name>.py` (STORY, CITES, WIRE) and one gathering file (`src/kings_before_rome.py` globs `kbr_*.py`) that routes, pictures, refs, related, cites and features read, as `src/defenders.py` does. Helpers then write only their own files and never touch the shared ones; the lead builds once. Pictures: only gallery keys or EXTRA files with a local copy (`!! <gallery key>`), since the Commons API rate-limits this container.
 ### When a PC data refresh stops the publish (2 Dec 2026)
