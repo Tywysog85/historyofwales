@@ -5,7 +5,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 2.8,
+ "max_pounds": 0.5,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -601,6 +601,9 @@
  "paid": true,
  "month_pounds": 23.8,
  "just": [
+  "was-iolo-a-forger:en"
+ ],
+ "just_later": [
   "arthur:cy",
   "beli-and-bran:cy",
   "bladud:cy",
@@ -630,5 +633,8 @@
   "welsh-revival:cy",
   "welsh-surnames:cy",
   "was-iolo-a-forger:en"
+ ],
+ "langs": [
+  "en"
  ]
 }
