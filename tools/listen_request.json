@@ -5,7 +5,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 11.27,
+ "max_pounds": 11.05,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -629,5 +629,8 @@
   "welsh-not",
   "welsh-revival",
   "welsh-surnames"
+ ],
+ "langs": [
+  "en"
  ]
 }

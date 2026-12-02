@@ -129,6 +129,8 @@ MONTH_CAP = 20  # Ifan, 30 Nov 2026: £15 to £20 a month on audio, never more
 
 
 def spent_this_month():
+    if os.environ.get("LISTEN_NO_LEDGER"):  # "make" re-plans after "cap" has already logged this run's spend
+        return 0.0
     try:
         return float(json.load(open(SPEND, encoding="utf-8")).get(time.strftime("%Y-%m"), 0))
     except FileNotFoundError:
@@ -407,7 +409,7 @@ def jobs():
     for x in todo:
         for lang in ("en", "cy"):
             key = req.get(lang)
-            if not key:
+            if not key or (req.get("langs") and lang not in req["langs"]):  # "langs": ["en"] records English only
                 continue
             have = L.MANIFEST.get(x["id"], {}).get(lang)
             if (req.get("redo") or x["id"] in req.get("only", []) or not have or have.get("hash") != L.words_hash(x, lang)
@@ -484,7 +486,8 @@ def main():
         k, n, out = int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
         os.makedirs(out, exist_ok=True)
         req = request()
-        js = json.loads(subprocess.run([sys.executable, __file__, "plan", str(n)], capture_output=True, text=True, check=True).stdout)["jobs"][k]
+        js = json.loads(subprocess.run([sys.executable, __file__, "plan", str(n)], capture_output=True, text=True, check=True,
+                                       env={**os.environ, "LISTEN_NO_LEDGER": "1"}).stdout)["jobs"][k]
         failed = []
         for xid, lang in js:
             x, key = by_id[xid], req[lang]
