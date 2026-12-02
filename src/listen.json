@@ -56675,6 +56675,43 @@
    "bytes": 2849488
   }
  },
+ "was-iolo-a-forger": {
+  "en": {
+   "file": "was-iolo-a-forger-en.m4a",
+   "release": "listen",
+   "secs": 1328.5,
+   "marks": [
+    116.85,
+    150.82,
+    170.72,
+    202.21,
+    241.3,
+    273.46,
+    292.91,
+    314.36,
+    342.56,
+    530.35,
+    598.27,
+    606.1,
+    660.21,
+    712.04,
+    747.26,
+    793.24,
+    832.15,
+    902.29,
+    931.06,
+    1104.29,
+    1166.12,
+    1268.65
+   ],
+   "hash": "e71f366a0af8",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 5755809
+  }
+ },
  "welsh-at-cassino": {
   "cy": {
    "file": "welsh-at-cassino-cy.m4a",
