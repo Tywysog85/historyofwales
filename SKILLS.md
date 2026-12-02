@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### When a PC data refresh stops the publish (2 Dec 2026)
+If `tools/publish_watch.py` says merged work isn't live, build `origin/main` here first: a failed build is the cause (the PC won't upload it). On 2 Dec the monthly `tools/fetch_sources.py` run dropped 8 people's links, and `person_long` stops without a DWB address. Fix by putting back what the last good `src/source_links.json` had (`git show <commit>~1:src/source_links.json`); the tool now keeps any link the last run had but this one didn't find.
 ### Check the whole list before growing (1 Dec 2026)
 When Ifan sends a list of pages to grow, measure each live page first (`short_reads.words` on the fetched HTML, EN and CY) and grow only those under the target; say which were already long enough, and keep saints at five minutes. One helper per short page, one build at the end.
 ### Selling the ebook and prints: Ko-fi Shop and Redbubble (1 Dec 2026)
