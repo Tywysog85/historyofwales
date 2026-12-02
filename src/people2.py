@@ -68,6 +68,8 @@ import people2n as _N
 ALL = ALL + _N.PEOPLE  # Tudor and Stuart lives, Dictionary research of 1 December 2026 (src/people2n.py)
 import people2o as _O
 ALL = ALL + _O.PEOPLE  # Tudor and Stuart historians and writers, Dictionary research of 1 December 2026 (src/people2o.py)
+import people2p as _PP
+ALL = ALL + _PP.PEOPLE  # Stuart-age lives, Dictionary research of 2 December 2026 (src/people2p.py)
 import people2q as _Q
 ALL = ALL + _Q.PEOPLE  # eighteenth-century awakening, Dictionary research of 2 December 2026 (src/people2q.py)
 
