@@ -159,7 +159,7 @@ ADD["copperopolis"] = dict(
         "Roedd bywyd ar fwrdd yn galed. Roedd llety’r criw yn dywyll ac oer, a’r peryglon yn niferus: gallai llwyth glo fynd ar dân ymhell allan ar y môr, a gallai llwyth mwyn a stwiwyd yn wael symud mewn storm. "
         "Er hynny, roedd dynion Abertawe yn adnabyddus ac yn uchel eu parch ym myd y llongau hwylio. Roedd bod wedi hwylio fel un o Forwyr yr Horn o Abertawe ynddo’i hun yn eirda, a gwyddai capten a’i gwelai ar bapurau dyn fod ganddo forwr gwerth ei le.[[cite:stenc-copperopolis-b]]",
         "Cedwir pethau bach a gariwyd adref ganddynt yn Amgueddfa Abertawe o hyd. Dyna’r bib a chwaraeai Thomas Webborn (1850 i 1936) ar ei fordeithiau i Dde America, dannedd siarc o’r moroedd deheuol, "
-        "a pharot gwyrdd o’r enw Polly, a ddygwyd adref o Brasil gan y morwr o Abertawe Tom Eynon tua 1912 i’w chwaer Freda.[[cite:stenc-copperopolis-b]]",
+        "a pharot gwyrdd o’r enw Polly, a ddygwyd adref o Frasil gan y morwr o Abertawe Tom Eynon tua 1912 i’w chwaer Freda.[[cite:stenc-copperopolis-b]]",
         "Dechreuodd pob llen gopr a adawodd weithfeydd yr Hafod a Morfa, pob bollt i longau’r Llynges a phob crochan copr a werthwyd ar draws y byd, gyda dewrder y dynion hyn. "
         "Codwyd Copperopolis gan ffwrneiswyr y Tawe, a chan Forwyr yr Horn a ddaeth â’r mwyn o amgylch pen draw’r byd.",
     ],
@@ -385,7 +385,7 @@ ADD["patrick"] = dict(
         "Ysgrifennodd Padrig ei Gyffes yn Lladin yn y 400au, ond nid oes yr un dudalen yn ei law ei hun wedi goroesi. Daeth ei eiriau atom am i gopïwyr, genhedlaeth ar ôl cenhedlaeth, eu copïo. "
         "Mae’r copi hynaf a wyddys amdano mewn llyfr bach gwerthfawr a wnaed yn Iwerddon: Llyfr Armagh.[[cite:stenc-patrick-b]]",
         "Fe’i hysgrifennwyd tua’r flwyddyn 807 gan gopïwr o’r enw Ferdomnach yn Armagh, yr eglwys a gyfrifai ei hun yn eglwys Padrig ei hun, yn hen abaty Sant Pedr a Sant Paul ger pen uchaf Abbey Street yn y ddinas yn ôl pob tebyg.[[cite:stenc-patrick-a]] "
-        "Mae ei ran gyntaf i gyd am Badrig. Wrth ochr y Gyffes, ar ddail 22 i 24, mae’n rhoi’r ddau Fuchedd ohono a ysgrifennwyd yn Iwerddon yn y 600au gan Muirchú a chan Tírechán. "
+        "Mae ei ran gyntaf i gyd am Badrig. Wrth ochr y Gyffes, ar ddail 22 i 24, mae’n rhoi’r ddwy Fuchedd ohono a ysgrifennwyd yn Iwerddon yn y 600au gan Muirchú a chan Tírechán. "
         "Gadawodd copïwr Armagh rai darnau o’r Gyffes allan, ac nid yw’r Llythyr at Coroticus yn y llyfr o gwbl; daw’r rheini atom mewn hen gopïau eraill.[[cite:stenc-patrick-b]]",
         "Trysorid y llyfr fel crair y sant. Yn 1004 ysgrifennodd llaw ddiweddarach nodyn ynddo lle cadarnhaodd Brian Bóruma, uchel frenin mawr Iwerddon, hawliau eglwys Armagh.[[cite:stenc-patrick-b]] "
         "Am ganrifoedd teulu MacMoyer oedd ei geidwaid. Yn 1707 aeth i deulu Brownlow, a’i daliodd am chwe chenhedlaeth.[[cite:stenc-patrick-a]]",
