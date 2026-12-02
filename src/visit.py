@@ -287,6 +287,15 @@ VISIT = {
     "carn-menyn-bluestones": V(("open moorland in the Pembrokeshire Coast National Park", "rhostir agored ym Mharc Cenedlaethol Arfordir Penfro"),
                                "https://www.pembrokeshirecoast.wales/things-to-do/walking-in-the-park/web-walks/foel-drygarn-carn-menyn/", "", "open",
                                note=("The National Park’s 2.5-mile walk from near Foel Drygarn (grid reference SN165331); no public transport and no signposts on the moor, so take a map.", "Taith 2.5 milltir y Parc Cenedlaethol o ymyl Foel Drigarn (cyfeirnod grid SN165331); dim trafnidiaeth gyhoeddus na dim arwyddion ar y rhostir, felly ewch â map.")),
+    # day 4 (2 December 2026), from the Coflein and Cadw records in _research/day4/
+    "druids-circle-penmaenmawr": V("land", "", "", "open",
+                                   note=("On open moorland about 1,300 feet up, a walk up the hill from Penmaenmawr (grid reference SH 722 746); a scheduled monument with other circles and cairns around it, so please leave every stone as you find it.", "Ar rostir agored tua 1,300 troedfedd i fyny, taith gerdded i fyny’r bryn o Benmaenmawr (cyfeirnod grid SH 722 746); heneb gofrestredig gyda chylchoedd a charneddau eraill o’i chwmpas, felly gadewch bob maen fel y cawsoch ef.")),
+    "harolds-stones-trellech": V("private", "", "", "outside",
+                                 note=("In a field at the edge of Trellech, beside the road; Lady Probert’s Sundial in St Nicholas’s Church shows the stones too.", "Mewn cae ar gyrion Tryleg, wrth ymyl y ffordd; mae Deial Haul yr Arglwyddes Probert yn Eglwys Sant Nicolas yn dangos y meini hefyd.")),
+    "penrhosfeilw-standing-stones": V("cadw", CADW + "penrhos-feilw-standing-stones", "", "free",
+                                      note=("1¾ miles south-west of Holyhead (grid reference SH227809); no car park of its own; ground can be muddy; please don’t climb the stones.", "1¾ milltir i’r de-orllewin o Gaergybi (cyfeirnod grid SH227809); dim maes parcio penodol; gall y tir fod yn fwdlyd; peidiwch â dringo’r meini.")),
+    "castell-collen": V("private", "", "", "outside",
+                        note=("On a spur above the River Ithon just north of Llandrindod Wells; a scheduled monument, not in Cadw’s care.", "Ar ysgwydd uwchben afon Ieithon ychydig i’r gogledd o Landrindod; heneb gofrestredig, nid yng ngofal Cadw.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

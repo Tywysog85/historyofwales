@@ -190,33 +190,6 @@ ADD["town:town-cardigan"] = dict(
 )
 
 
-ADD["place:penrhyn"] = dict(
-    en=[
-        "## Gwilym ap Gruffudd’s inheritance",
-        "The estate the National Trust looks after today was gathered over many centuries, and its roots are far older than the castle. The Penrhyn estate goes back to the family of Ednyfed Fychan, steward of Gwynedd to Llywelyn the Great, who died in 1246. The Griffiths of Penrhyn came down from him through Tudur ab Ednyfed, and Gwilym ap Gruffudd, who lived from about 1370 to 1431 and was the true founder of their fortune, seems to have come into Penrhyn itself through his first wife, Morfydd, daughter of Goronwy ap Tudur of Penmynydd.[[cite:g76-dwb-ednyfed]]",
-        "Slate was worked on the estate long before the Pennants. The Penrhyn quarry is mentioned in the thirteenth century, and in 1413 and 1450 the tenants of Gwilym ap Gruffudd and of his son, Wiliam Fychan ap Gwilym of Penrhyn, were paid for quarrying there.[[cite:g81-guto-cilgwyn]]",
-        "## Port Penrhyn",
-        "To carry the slate away, Richard Pennant built a network of roads and, by 1790, a harbour at the mouth of the Cegin, Port Penrhyn, from which slate went to London, Bristol, Liverpool and Ireland.[[cite:g49-bbc-pennant]] A tramway opened in 1798 and became the Penrhyn Railway in 1801, carrying slate from Bethesda to the wharf; it ran until July 1962, and parts of its route are now the Lôn Las Ogwen cycle path.[[cite:g76-dp-pqr2017]]",
-        "The quay had its own scholar. John Jones, Ioan Bryngwyn Bach, a slate loader at Port Penrhyn from 1848, made two telescopes for himself and became an excellent astronomer; he owned twenty-six dictionaries and read the Scriptures in Welsh, English, Greek and Hebrew at his breakfast table.[[cite:pi-jjser-dwb]]",
-        "## Llandygai",
-        "Nearby stands the church of St Tegai at Llandygai, restored in 1853 at the cost of the first Baron Penrhyn. It holds the memorial of Archbishop John Williams, of the houses of Cochwillan and Penrhyn, who died in 1650, and Westmacott’s monument of 1821 to Richard Pennant.[[cite:g40-cadw-llandygai-church,cw-dwb-williams]]",
-        "The ground around is far older still. On the level land between the Cegin and the Ogwen, digging in 1966 and 1967 found two henges of the New Stone Age and a cursus that seems to line up on Llandygai church, and within the larger henge a later settlement centred on the largest roundhouse known in Wales.[[cite:g40-coflein-llandygai]]",
-    ],
-    cy=[
-        "## Etifeddiaeth Gwilym ap Gruffudd",
-        "Fe gasglwyd yr ystad y mae’r Ymddiriedolaeth Genedlaethol yn gofalu amdani heddiw dros ganrifoedd lawer, ac mae ei gwreiddiau’n llawer hŷn na’r castell. Mae stad y Penrhyn yn mynd yn ôl at deulu Ednyfed Fychan, distain Gwynedd i Lywelyn Fawr, a fu farw yn 1246. Disgynnai Gruffuddiaid y Penrhyn ohono drwy Dudur ab Ednyfed, ac mae’n debyg mai drwy ei wraig gyntaf, Morfydd ferch Goronwy ap Tudur o Benmynydd, y daeth y Penrhyn ei hun i Gwilym ap Gruffudd, a fu fyw o tua 1370 hyd 1431 ac a oedd yn wir sylfaenydd eu cyfoeth.[[cite:g76-dwb-ednyfed]]",
-        "Gweithid llechi ar y stad ymhell cyn dyddiau’r Pennantiaid. Sonnir am chwarel y Penrhyn yn y drydedd ganrif ar ddeg, ac yn 1413 a 1450 talwyd tenantiaid Gwilym ap Gruffudd a’i fab, Wiliam Fychan ap Gwilym o’r Penrhyn, am chwarela yno.[[cite:g81-guto-cilgwyn]]",
-        "## Porth Penrhyn",
-        "I gludo’r llechi ymaith, adeiladodd Richard Pennant rwydwaith o ffyrdd ac, erbyn 1790, harbwr wrth geg y Cegin, Porth Penrhyn, lle’r âi llechi i Lundain, Bryste, Lerpwl ac Iwerddon.[[cite:g49-bbc-pennant]] Agorodd tramffordd yn 1798 a daeth yn Rheilffordd y Penrhyn yn 1801, yn cario llechi o Fethesda i’r cei; bu’n rhedeg hyd fis Gorffennaf 1962, ac mae rhannau o’i llwybr bellach yn llwybr beicio Lôn Las Ogwen.[[cite:g76-dp-pqr2017]]",
-        "Roedd gan y cei ei ysgolhaig ei hun. Gwnaeth John Jones, Ioan Bryngwyn Bach, llwythwr llechi ym Mhorth Penrhyn o 1848, ddau delesgop iddo’i hun a daeth yn seryddwr rhagorol; roedd ganddo chwe geiriadur ar hugain a darllenai’r Ysgrythurau yn Gymraeg, Saesneg, Groeg a Hebraeg wrth y bwrdd brecwast.[[cite:pi-jjser-dwb]]",
-        "## Llandygái",
-        "Gerllaw saif eglwys Sant Tegai yn Llandygái, a adferwyd yn 1853 ar draul y Barwn Penrhyn cyntaf. Ynddi mae cofeb yr Archesgob John Williams, o dai Cochwillan a’r Penrhyn, a fu farw yn 1650, a chofeb Westmacott o 1821 i Richard Pennant.[[cite:g40-cadw-llandygai-church,cw-dwb-williams]]",
-        "Mae’r tir o gwmpas yn llawer hŷn eto. Ar y tir gwastad rhwng y Cegin a’r Ogwen, cafwyd hyd i ddau henge o Oes Newydd y Cerrig a chwrsws sydd fel petai’n anelu at eglwys Llandygái wrth gloddio yn 1966 a 1967, ac o fewn yr henge mwyaf anheddiad diweddarach o gwmpas y tŷ crwn mwyaf sy’n hysbys yng Nghymru.[[cite:g40-coflein-llandygai]]",
-    ],
-)
-
-
-
 ADD["town:town-llanrhaeadr-ym-mochnant"] = dict(
     en=[
         "## The tallest waterfall in Wales",

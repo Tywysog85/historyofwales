@@ -163,7 +163,7 @@ LONG["A fort at Cardiff"] = dict(
         "Y tu mewn i’r muriau Rhufeinig a ailgodwyd rhed twneli a wnaeth y pedwerydd Ardalydd, er mwyn iddo gael mynd am dro bob dydd beth bynnag fyddai’r tywydd Cymreig, mae’n debyg. Yn rhyfel 1939 i 1945 rhoddodd hwy’n gysgodfannau rhag cyrchoedd awyr i bron i 2,000 o bobl a oedd yn byw ac yn gweithio gerllaw, yn ddiogel dan y cloddiau pridd a’r cerrig uwchben.[[cite:cf-cc-hidden]]",
         "Dan y tŵr de-ddwyreiniol, gyferbyn ag un o’r darnau o’r gaer Rufeinig sydd wedi goroesi, mae Cornel y Cerbyd. Murlun o sment a phlastr ydyw, wedi’i orffen mewn paent aur metelaidd, a gomisiynodd Cyngor Dinas Caerdydd yn y 1980au, ac mae’n dangos y goresgyniad Rhufeinig a’r frwydr â’r Silwriaid.[[cite:cf-cc-hidden]]",
         "Heddiw mae’r castell dan ofal Cyngor Dinas Caerdydd, a’i olion Rhufeinig, canoloesol a diweddarach yn agored i ymwelwyr yng nghanol y brifddinas.[[cite:g43-ggat-cardiffcastle]] Mae tocyn yn cynnwys olion y gaer Rufeinig, ac mae Teithiau’r Bylchfuriau’n rhedeg ar hyd bron i dair ochr o’r muriau allanol, ar y llinell a osododd y Rhufeiniaid.[[cite:cf-cc-visit]]",
-        "Bob tro y dywedir enw’r ddinas yn Gymraeg, mae’n eu cofio. Mae Caerdydd yn dechrau â caer: y gaer ar afon Taf, y mae ei muriau’n dal i sefyll yng nghalon Cymru.[[cite:cf-lloyd-439,cf-cc-timeline]]",
+        "Bob tro y dywedir enw’r ddinas yn Gymraeg, mae’n eu cofio. Mae Caerdydd yn dechrau â chaer: y gaer ar afon Taf, y mae ei muriau’n dal i sefyll yng nghalon Cymru.[[cite:cf-lloyd-439,cf-cc-timeline]]",
         "## Rhagor am Gastell Caerdydd",
         "-> place-cardiff-castle.html | Castell Caerdydd: yr holl hanes",
         "-> person-ifor-bach.html | Ifor Bach, a ddringodd furiau’r castell",

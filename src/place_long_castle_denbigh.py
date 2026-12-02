@@ -261,7 +261,7 @@ _w("dy-will-green", "Ancient and Modern Denbigh, chapter XXVI, pp. 217–219",
     "place’, their valour and service meriting his compassion, and that Mytton’s foot were quartered in the town.",
     "Y mis wedyn gorymdeithiodd brigâd Syr William Vaughan, dwy neu dair mil o wŷr o Lwydlo a garsiynau eraill y Mers, "
     "drwy Ddinbych i geisio achub Caer unwaith eto, a lletya yn y maestrefi; daeth y Cyrnol Mytton i fyny a chyfarfu’r "
-    "byddinoedd rhwng y dref a’r Eglwys Wen; gyrrodd marchogion y brenin wŷr meirch Mytton ar ffo ar y dechrau; wedi tuag awr gyrrwyd gwŷr y brenin yn ôl i’r dref, cipiodd ‘reformadoes’ "
+    "byddinoedd rhwng y dref a’r Eglwys Wen; gyrrodd marchogion y brenin wŷr meirch Mytton ar ffo ar y dechrau; wedi tua awr gyrrwyd gwŷr y brenin yn ôl i’r dref, cipiodd ‘reformadoes’ "
     "Llundain y maestrefi, chwalodd y frwydr drwy’r strydoedd, y ffyrdd a’r caeau, ceisiodd Vaughan yn ofer gasglu ei wŷr "
     "ar y Lawnt, ffodd ei wŷr meirch a’u hymlid hyd Langernyw, ddeuddeng milltir i ffwrdd, a chiliodd ei wŷr traed yn ddiogel i’r castell; gwyliodd "
     "Salusbury o dŵr ac ysgrifennu at Vaughan o Gastell Dinbych am saith y nos ar 1 Tachwedd iddo dderbyn y gwŷr traed i "

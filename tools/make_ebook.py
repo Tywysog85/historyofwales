@@ -408,6 +408,8 @@ h2.sec { margin-top: 2.2em; text-align: center; font-size: 16pt; }
 .pp { break-inside: avoid; margin-bottom: 5pt; }
 .pp p { text-align: left; }
 .notes.tight { font-size: 7.9pt; line-height: 1.12; }
+.body.tight1 figure img { max-height: 2.9in; }
+.body.tight2 figure img { max-height: 2.5in; }
 .notes { margin-top: 1.6em; font-size: 8.4pt; line-height: 1.2; color: #333; }
 .notes h3 { text-align: center; font-size: 13pt; }
 .notes ol { margin-left: 1.6em; }
@@ -417,6 +419,7 @@ a { color: inherit; text-decoration: none; }
 table { break-inside: avoid; }
 .credits { break-before: page; font-size: 8.2pt; line-height: 1.25; }
 .credits .url { color: #777; word-break: break-all; }
+.credits p { break-inside: avoid; }
 .credits h2 { font-size: 18pt; text-align: center; }
 .credits h4 { margin: 0.8em 0 0.2em; font-size: 10pt; }
 .credits p { text-align: left; text-indent: 0 !important; margin-bottom: 2pt; }
@@ -448,7 +451,7 @@ def sparse_pages(pdf, n):
     out = []
     for p in range(1, n):
         t = subprocess.run(["pdftotext", "-f", str(p), "-l", str(p), str(pdf), "-"], capture_output=True, text=True).stdout
-        if len([x for x in t.splitlines() if x.strip()]) > 6:
+        if len([x for x in t.splitlines() if x.strip()]) > 8:
             continue
         im = subprocess.run(["pdfimages", "-list", "-f", str(p), "-l", str(p), str(pdf)], capture_output=True, text=True).stdout
         if len(im.splitlines()) <= 2:
@@ -546,12 +549,19 @@ def main():
     h.write_text(assemble(chapters, None), encoding="utf-8")
     render(h, WORK / "pass1.pdf")
     pages, n = page_of_marks(WORK / "pass1.pdf")
-    tight = {max((int(k[2:]) for k, v in pages.items() if k.startswith("CH") and v <= p), default=0) for p in sparse_pages(WORK / "pass1.pdf", n)}
-    tight.discard(0)
-    if tight:   # a chapter whose sources spill a line or two onto a page of their own: set its sources a little closer
-        print("tightening sources of chapters", sorted(tight))
-        chapters = [(c[0], c[1], c[2].replace('<section class="notes">', '<section class="notes tight">')) if i in tight else c
-                    for i, c in enumerate(chapters, 1)]
+    level, base = {}, chapters
+    for _ in range(4):   # a chapter that leaves a page nearly empty: set its sources closer and its pictures a little smaller
+        new = {max((int(k[2:]) for k, v in pages.items() if k.startswith("CH") and v <= p), default=0)
+               for p in sparse_pages(WORK / "pass1.pdf", n)} - {0}
+        new = {i for i in new if level.get(i, 0) < 2}
+        if not new:
+            break
+        for i in new:
+            level[i] = level.get(i, 0) + 1
+        print("tightening chapters", level)
+        chapters = [(c[0], c[1], c[2].replace('<section class="notes">', '<section class="notes tight">')
+                     .replace('<section class="body">', f'<section class="body tight{level[i]}">')) if i in level else c
+                    for i, c in enumerate(base, 1)]
         h.write_text(assemble(chapters, None), encoding="utf-8")
         render(h, WORK / "pass1.pdf")
         pages, n = page_of_marks(WORK / "pass1.pdf")
