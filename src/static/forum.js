@@ -28,11 +28,14 @@
   var jump = false;   // move the focus to the new heading (after a click, not on first load)
   var land = function () { if (!jump) return; jump = false; var h = view.querySelector("h3"); if (h) { h.setAttribute("tabindex", "-1"); h.focus(); } };
   var busy = function () { view.innerHTML = '<p class="fm-empty" role="status">' + T("Loading…", "Wrthi’n llwytho…") + "</p>"; };
+  var gen = 0;        // each new screen gets a number; answers for an older screen are ignored
+  var fresh = function (g, fn) { return function (x) { if (g === gen) fn(x); }; };
   var failed = function () { view.innerHTML = '<p class="fm-empty" role="alert">' + T("The forum could not be reached just now. Try again in a minute.", "Nid oedd modd cyrraedd y fforwm ar hyn o bryd. Rhowch gynnig arall mewn munud.") + "</p>"; };
 
   function list() {
+    var g = ++gen;
     busy();
-    get("/forum/list" + (cat ? "?cat=" + cat : "")).then(function (r) {
+    get("/forum/list" + (cat ? "?cat=" + cat : "")).then(fresh(g, function (r) {
       var t = r.topics || [];
       view.innerHTML = '<div class="fm-bar"><h3>' + esc(cat ? catName(cat) : T("All Topics", "Pob Pwnc")) + "</h3>" +
         '<a class="btn" href="#new">+ ' + T("Start a New Topic", "Dechrau Pwnc Newydd") + "</a></div>" +
@@ -43,7 +46,7 @@
         }).join("") + "</ul>"
         : '<p class="fm-empty">' + T("Nothing here yet. Be the first to start a topic.", "Dim byd yma eto. Byddwch y cyntaf i ddechrau pwnc.") + "</p>");
       land();
-    }, failed);
+    }), fresh(g, failed));
   }
 
   function form(topic) {
@@ -83,15 +86,16 @@
   }
 
   function topic(id) {
+    var g = ++gen;
     busy();
-    get("/forum/topic?id=" + id).then(function (t) {
+    get("/forum/topic?id=" + id).then(fresh(g, function (t) {
       var post = function (p, first) { return '<article class="fm-post' + (first ? " first" : "") + '"' + lg(p.lang) + '><p class="m"><b>' + esc(p.name) + "</b> · " + when(p.at) + "</p>" + body(p.body) + "</article>"; };
       view.innerHTML = '<p><a href="#">← ' + T("All topics", "Pob pwnc") + "</a> · " + esc(catName(t.cat)) + "</p><h3" + lg(t.lang) + ">" + esc(t.title) + "</h3>" +
         post(t, true) + (t.replies || []).map(function (r) { return post(r, false); }).join("") +
         "<h3>" + T("Reply", "Ateb") + "</h3>" + form(id);
       wire(view.querySelector("form"), id);
       land();
-    }, failed);
+    }), fresh(g, failed));
   }
 
   function route() {
@@ -99,6 +103,7 @@
     var m = /^#t-(\d+)$/.exec(h);
     if (m) return topic(+m[1]);
     if (h === "#new") {
+      gen++;
       view.innerHTML = '<p><a href="#">← ' + T("All topics", "Pob pwnc") + "</a></p><h3>" + T("Start a New Topic", "Dechrau Pwnc Newydd") + "</h3>" + form(0);
       wire(view.querySelector("form"), 0);
       return land();
