@@ -1,11 +1,11 @@
 {
  "branch": "weekly-only",
- "wait_for_5min": false,
+ "wait_for_5min": true,
  "en": "azure:en-GB-AdaMultilingualNeural+cy2",
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 11.05,
+ "max_pounds": 0,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -598,39 +598,7 @@
   "place-wmc",
   "place-botanic"
  ],
- "paid": true,
+ "paid": false,
  "month_pounds": 20,
- "just": [
-  "arthur",
-  "beli-and-bran",
-  "bladud",
-  "brutus",
-  "castles",
-  "civil-war",
-  "coal",
-  "cromwell-welsh-roots",
-  "druids",
-  "eisteddfod",
-  "end-of-the-drove",
-  "epynt",
-  "gweirydd",
-  "hu-gadarn",
-  "hywel",
-  "industry",
-  "iolo",
-  "kings-of-the-britons",
-  "llyr-and-his-daughters",
-  "nation-of-readers",
-  "prydain-son-of-aedd",
-  "queen-marsia",
-  "revival",
-  "sun-stones",
-  "unconquered",
-  "welsh-not",
-  "welsh-revival",
-  "welsh-surnames"
- ],
- "langs": [
-  "en"
- ]
+ "max_chars": 85000
 }
