@@ -22,10 +22,10 @@ TRAILS = [
    dict(href="event-the-red-lady-of-paviland.html", en="The Red Lady of Paviland", cy="Dynes Goch Pafiland",
         textEn=[
          "About 33,000 years ago, high in the cliffs of Gower near Swansea, people laid a young man to rest in a cave. They covered him in red ochre, a red powder made from the earth. Beside him they placed rods and rings carved from mammoth ivory, and shells with holes in them, to be worn like beads. Back then the cave did not look out over the sea. It looked out over wide, dry land, where mammoths, woolly rhinoceros and reindeer roamed.",
-         "His bones were found in 1823. Because they were stained red, people at first thought the skeleton was a woman, so it was called the Red Lady. Today we know it was a young man. He is the oldest known ceremonial burial in western Europe, and he was found in Wales. His people cared for him and gave him an honoured farewell, just as families do today."],
+         "His bones were found in 1823. The man who studied them, William Buckland, saw the beads and ornaments buried with the bones and wrongly thought they belonged to a woman. The red ochre that stained the bones gave the burial its famous name, the Red Lady. Today we know it was a young man. He is the oldest known ceremonial burial in western Europe, and he was found in Wales. His people cared for him and gave him an honoured farewell, just as families do today."],
         textCy=[
          "Tua 33,000 o flynyddoedd yn ôl, yn uchel yng nghlogwyni Gŵyr ger Abertawe, rhoddodd pobl ddyn ifanc i orffwys mewn ogof. Fe’i gorchuddiwyd ag ocr coch, sef powdr coch wedi’i wneud o’r ddaear. Wrth ei ochr gosodwyd rhodenni a modrwyau wedi’u cerfio o ifori mamoth, a chregyn â thyllau ynddyn nhw, i’w gwisgo fel gleiniau. Bryd hynny doedd yr ogof ddim yn edrych dros y môr. Roedd yn edrych dros dir sych, llydan, lle roedd mamothiaid, rhinoserosiaid gwlanog a cheirw Llychlyn yn crwydro.",
-         "Cafwyd hyd i’w esgyrn yn 1823. Gan eu bod wedi’u staenio’n goch, roedd pobl yn meddwl ar y dechrau mai menyw oedd y sgerbwd, felly cafodd yr enw y Ddynes Goch. Heddiw rydyn ni’n gwybod mai dyn ifanc oedd e. Dyma’r gladdedigaeth seremonïol hynaf y gwyddom amdani yng ngorllewin Ewrop, a chafodd ei darganfod yng Nghymru. Roedd ei bobl yn gofalu amdano a rhoesant ffarwél anrhydeddus iddo, yn union fel mae teuluoedd yn ei wneud heddiw."],
+         "Cafwyd hyd i’w esgyrn yn 1823. Gwelodd y dyn a’u hastudiodd, William Buckland, y gleiniau a’r addurniadau a gladdwyd gyda’r esgyrn, a meddyliodd ar gam mai menyw oedd biau nhw. Yr ocr coch a staeniodd yr esgyrn a roddodd ei henw enwog i’r gladdedigaeth, y Ddynes Goch. Heddiw rydyn ni’n gwybod mai dyn ifanc oedd e. Dyma’r gladdedigaeth seremonïol hynaf y gwyddom amdani yng ngorllewin Ewrop, a chafodd ei darganfod yng Nghymru. Roedd ei bobl yn gofalu amdano a rhoesant ffarwél anrhydeddus iddo, yn union fel mae teuluoedd yn ei wneud heddiw."],
         lookEn="Find the list of things buried with him. Write down three of them.",
         lookCy="Chwiliwch am y rhestr o bethau a gladdwyd gydag e. Ysgrifennwch dri ohonyn nhw."),
    dict(href="place-pentreifan.html", en="Pentre Ifan, the Floating Stone", cy="Pentre Ifan, y Maen sy’n Arnofio",
@@ -80,8 +80,8 @@ TRAILS = [
     "Mae dannedd Pontnewydd tua 230,000 o flynyddoedd oed, yr olion dynol hynaf a gafwyd erioed yng Nghymru."),
    ("Who was the Red Lady of Paviland really?", "Pwy oedd Dynes Goch Pafiland mewn gwirionedd?",
     [("A young man", "Dyn ifanc"), ("A queen", "Brenhines"), ("A giant", "Cawr")], 0,
-    "People first thought the skeleton was a woman because the bones were stained red, but it was a young man.",
-    "Roedd pobl yn meddwl ar y dechrau mai menyw oedd y sgerbwd am fod yr esgyrn wedi’u staenio’n goch, ond dyn ifanc oedd e."),
+    "Buckland mistook the beads and ornaments for signs of a woman, and the red ochre gave the burial its name, but it was a young man.",
+    "Camgymerodd Buckland y gleiniau a’r addurniadau am arwyddion o fenyw, a’r ocr coch a roddodd ei henw i’r gladdedigaeth, ond dyn ifanc oedd e."),
    ("What was the Red Lady covered in?", "Â beth y gorchuddiwyd y Ddynes Goch?",
     [("Gold dust", "Llwch aur"), ("Snow", "Eira"), ("Red ochre", "Ocr coch")], 2,
     "He was covered in red ochre, a red powder made from the earth, and that is how he got his name.",

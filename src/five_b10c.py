@@ -1119,7 +1119,7 @@ ADD["event:Gresford"] = dict(
     ],
     cy=[
         "## Shifft nos Wener",
-        "Aethai’r dynion a fu farw yn Gresffordd i lawr ar nos Wener gyffredin. Ar noson 21 Medi 1934 aeth y glowyr i lawr "
+        "Aethai’r dynion a fu farw yng Ngresffordd i lawr ar nos Wener gyffredin. Ar noson 21 Medi 1934 aeth y glowyr i lawr "
         "i ran y Dennis i ddechrau eu shifft, ac roedd hi’n un arbennig o brysur, am fod llawer ohonynt yn ‘dyblu’ er mwyn "
         "bod yn rhydd i wylio Wrecsam yn chwarae brynhawn Sadwrn.[[cite:f10c-wxm-gresford]]",
         "Am 2.08 fore Sadwrn rhwygodd y ffrwydrad drwy’r pwll. Cofiai Edward Williams, gofalwr yr injan yn y Dennis, sut y "

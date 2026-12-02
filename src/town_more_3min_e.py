@@ -27,7 +27,7 @@ _c("t3e-wo-oneill", ("WalesOnline", "WalesOnline"), "Dan O’Neill on the Senghe
 _c("t3e-bbc-aberfan", ("BBC News", "BBC News"), "Aberfan: the mistake that cost a village its children",
    ("Ceri Jackson, BBC News, 2016", "Ceri Jackson, BBC News, 2016"),
    "About 6,000 men had been killed in pit accidents in Wales since the late 1800s: explosions at Senghenydd in 1913 killed 439, at Gresford in 1934 266, and at Six Bells in 1960 45; yet such disasters made up only 17 per cent of all deaths in the mines.",
-   "Roedd tua 6,000 o ddynion wedi’u lladd mewn damweiniau pyllau yng Nghymru ers diwedd yr 1800au: lladdodd ffrwydradau 439 yn Senghennydd yn 1913, 266 yn Gresffordd yn 1934 a 45 yn Six Bells yn 1960; ac eto dim ond 17 y cant o’r holl farwolaethau yn y pyllau oedd trychinebau o’r fath.",
+   "Roedd tua 6,000 o ddynion wedi’u lladd mewn damweiniau pyllau yng Nghymru ers diwedd yr 1800au: lladdodd ffrwydradau 439 yn Senghennydd yn 1913, 266 yng Ngresffordd yn 1934 a 45 yn Six Bells yn 1960; ac eto dim ond 17 y cant o’r holl farwolaethau yn y pyllau oedd trychinebau o’r fath.",
    "https://www.bbc.co.uk/news/resources/idt-150d11df-c541-44a9-9332-560a19828c47")
 
 ADD["town-six-bells"] = dict(en=[

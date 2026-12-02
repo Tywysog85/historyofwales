@@ -316,7 +316,7 @@ _c("t3pa-bradley-storm", _BR_S, _BR_T + ", pp. 177–180", _BR_BY,
     "half starved, the royal tent was blown flat; Hardyng wrote of ‘tempest foule and raine’; Owain retired to "
     "the mountains and the host was back within a fortnight.",
     "Roedd tair byddin i gwrdd ar 27 Awst 1402 yng Nghaer, Amwythig a Henffordd dan y Tywysog, y brenin ac iarll "
-    "Warwick, a chroesasant y ffin yn wythnos gyntaf Medi gyda bwyd pythefnos; ni bu erioed y fath Fedi: roedd "
+    "Warwick, a chroesasant y ffin yn wythnos gyntaf Medi gyda bwyd pythefnos; ni fu erioed y fath Fedi: roedd "
     "yr afonydd dros eu glannau, gorweddai’r milwyr yn wlyb a hanner llwgu, chwythwyd pabell y brenin i’r llawr; "
     "ysgrifennodd Hardyng am ‘tempest foule and raine’; ciliodd Owain i’r mynyddoedd ac roedd y llu’n ôl o fewn "
     "pythefnos."),

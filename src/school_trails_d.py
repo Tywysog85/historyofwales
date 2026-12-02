@@ -2,14 +2,14 @@
 TRAILS = [
  dict(id="famous-people", age="7-11", en="Famous People Who Helped Shape Wales", cy="Pobl Enwog a Luniodd Gymru",
   featured=True,
-  sumEn="Meet twelve famous people, from a saint and a king to a storyteller and a champion, who helped make Wales what it is today.",
-  sumCy="Dewch i gwrdd â deuddeg o bobl enwog, o sant a brenin i storïwr a phencampwraig, a helpodd i wneud Cymru fel y mae heddiw.",
+  sumEn="Twelve stories of famous people, from a saint and a king to a storyteller and a champion, who helped make Wales what it is today.",
+  sumCy="Deuddeg stori am bobl enwog, o sant a brenin i storïwr a phencampwraig, a helpodd i wneud Cymru fel y mae heddiw.",
   introEn=[
    "What does it mean to shape Wales? Think of a potter shaping clay with her hands. Bit by bit, a lump of clay becomes a bowl or a jug. A country is shaped in the same way, by people. Some gave Wales its laws. Some fought to keep it free. Some wrote books, songs and poems that we still read and sing. Some made new discoveries, or made life fairer and kinder for everyone.",
-   "On this trail you will meet twelve famous people who helped shape Wales. They go in order of time, from a saint who lived about 1,500 years ago to a champion who is still alive today. At each stop, read the story, then click through to the full page and do the Look For task. At the end, try the quiz. Then ask yourself: how could I help shape Wales one day?"],
+   "On this trail you will meet famous people who helped shape Wales, at twelve stops. They go in order of time, from a saint who lived about 1,500 years ago to a champion who is still alive today. At each stop, read the story, then click through to the full page and do the Look For task. At the end, try the quiz. Then ask yourself: how could I help shape Wales one day?"],
   introCy=[
    "Beth mae’n ei olygu i lunio Cymru? Meddyliwch am grochenydd yn siapio clai â’i dwylo. Fesul tipyn, mae lwmp o glai yn troi’n bowlen neu’n jwg. Mae gwlad yn cael ei llunio yn yr un ffordd, gan bobl. Rhoddodd rhai ei chyfreithiau i Gymru. Ymladdodd rhai i’w chadw’n rhydd. Ysgrifennodd rhai lyfrau, caneuon a cherddi rydyn ni’n dal i’w darllen a’u canu. Gwnaeth rhai ddarganfyddiadau newydd, neu wneud bywyd yn decach ac yn garedicach i bawb.",
-   "Ar y daith hon byddwch chi’n cwrdd â deuddeg o bobl enwog a helpodd i lunio Cymru. Maen nhw mewn trefn amser, o sant a oedd yn byw tua 1,500 o flynyddoedd yn ôl i bencampwraig sy’n dal yn fyw heddiw. Ym mhob arhosfan, darllenwch y stori, yna cliciwch drwodd i’r dudalen lawn a gwneud y dasg Chwiliwch Am. Ar y diwedd, rhowch gynnig ar y cwis. Yna gofynnwch i chi’ch hun: sut gallwn i helpu i lunio Cymru ryw ddydd?"],
+   "Ar y daith hon byddwch chi’n cwrdd â phobl enwog a helpodd i lunio Cymru, mewn deuddeg arhosfan. Maen nhw mewn trefn amser, o sant a oedd yn byw tua 1,500 o flynyddoedd yn ôl i bencampwraig sy’n dal yn fyw heddiw. Ym mhob arhosfan, darllenwch y stori, yna cliciwch drwodd i’r dudalen lawn a gwneud y dasg Chwiliwch Am. Ar y diwedd, rhowch gynnig ar y cwis. Yna gofynnwch i chi’ch hun: sut gallwn i helpu i lunio Cymru ryw ddydd?"],
   stops=[
    dict(href="person-dewi-sant.html", en="Dewi Sant, the Patron Saint of Wales", cy="Dewi Sant, Nawddsant Cymru",
         textEn=[
@@ -121,11 +121,11 @@ TRAILS = [
         lookCy="Cyfrwch y medalau aur Paralympaidd ar y dudalen. Sawl Marathon Llundain enillodd Tanni?"),
   ],
   talkEn=[
-   "Which of the twelve people would you most like to meet, and what would you ask them?",
+   "Which of the people on this trail would you most like to meet, and what would you ask them?",
    "Dewi said ‘Do the little things’. What little things could your class do to help your school or town?",
    "If you could add one more person to this trail, who would it be, and how did they help shape Wales?"],
   talkCy=[
-   "Pa un o’r deuddeg person yr hoffech chi gwrdd ag ef neu â hi fwyaf, a beth fyddech chi’n ei ofyn?",
+   "Pa un o’r bobl ar y llwybr hwn yr hoffech chi gwrdd ag ef neu â hi fwyaf, a beth fyddech chi’n ei ofyn?",
    "Dywedodd Dewi ‘Gwnewch y pethau bychain’. Pa bethau bach y gallai eich dosbarth eu gwneud i helpu eich ysgol neu eich tref?",
    "Petaech chi’n gallu ychwanegu un person arall at y daith hon, pwy fyddai e neu hi, a sut helpodd i lunio Cymru?"],
   quiz=[

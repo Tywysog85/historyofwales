@@ -231,7 +231,7 @@ CITES = dict([
     _src("dr-thornbury", "Old and New London", "Old and New London", "The Metropolitan Meat-Market",
          "Walter Thornbury and Edward Walford, Old and New London vol. 2 (1878), British History Online", "Walter Thornbury ac Edward Walford, Old and New London cyf. 2 (1878), British History Online",
          "An Act of 1852 removed the live market from Smithfield; the new market at Copenhagen Fields opened by the Prince Consort in 1855; Smithfield then waste ground.",
-         "Symudodd Deddf 1852 y farchnad anifeiliaid byw o Smithfield; agorwyd y farchnad newydd ym meysydd Copenhagen gan y Tywysog Gydweddog yn 1855; Smithfield wedyn yn dir gwag.",
+         "Symudodd Deddf 1852 y farchnad anifeiliaid byw o Smithfield; agorwyd y farchnad newydd ym meysydd Copenhagen gan y Tywysog Cydweddog yn 1855; Smithfield wedyn yn dir gwag.",
          url="https://www.british-history.ac.uk/old-new-london/vol2/pp491-496"),
     _src("dr-he-clock", "Historic England: Clock Tower", "Historic England: y Tŵr Cloc", "The Clock Tower, Caledonian Park (list entry 1298021)",
          "Historic England, National Heritage List, Grade II*", "Historic England, y Rhestr Dreftadaeth Genedlaethol, Gradd II*",
