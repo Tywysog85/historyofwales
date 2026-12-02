@@ -1216,3 +1216,6 @@ T.update(T17); D.update(D17)
 T18 = {"battle-dinas-newydd.html": "Dinas Newydd, 921: Wales and the English Burhs on the Border"}
 D18 = {"battle-dinas-newydd.html": "The battle of Dinas Newydd in 921, recorded in the Welsh chronicles, in the years of Hywel Dda and the English burhs at Rhuddlan and Thelwall."}
 T.update(T18); D.update(D18)
+T19 = {"event-the-book-of-taliesin.html": "The Book of Taliesin: Wales’s Oldest Poems of Urien and Owain"}
+D19 = {"event-the-book-of-taliesin.html": "The Book of Taliesin, copied about 1325: the songs to Urien of Rheged and his son Owain, Argoed Llwyfain, and how Sir Ifor Williams found the oldest poems."}
+T.update(T19); D.update(D19)
