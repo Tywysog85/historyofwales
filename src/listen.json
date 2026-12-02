@@ -251,21 +251,21 @@
   "cy": {
    "file": "arthur-cy.m4a",
    "release": "listen",
-   "secs": 843.0,
+   "secs": 864.2,
    "marks": [
     58.41,
-    203.78,
-    347.22,
-    483.65,
-    658.2,
-    748.88
+    224.96,
+    368.4,
+    504.83,
+    679.38,
+    770.06
    ],
-   "hash": "886fbf35e2dd",
+   "hash": "512c2e208c6c",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3398169
+   "bytes": 3537298
   },
   "en": {
    "file": "arthur-en.m4a",
@@ -455,6 +455,30 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 5359979
+  },
+  "cy": {
+   "file": "beli-and-bran-cy.m4a",
+   "release": "listen",
+   "secs": 1479.7,
+   "marks": [
+    139.12,
+    243.15,
+    405.0,
+    560.02,
+    683.42,
+    807.57,
+    978.67,
+    1085.4,
+    1228.9,
+    1311.2,
+    1389.3
+   ],
+   "hash": "9fe9b8063f00",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 6168274
   }
  },
  "bill-cooper-after-the-flood": {
@@ -574,13 +598,34 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 3776093
+  },
+  "cy": {
+   "file": "bladud-cy.m4a",
+   "release": "listen",
+   "secs": 1038.1,
+   "marks": [
+    126.37,
+    299.25,
+    407.51,
+    554.35,
+    694.55,
+    793.67,
+    867.27,
+    957.0
+   ],
+   "hash": "f14be4f67862",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4306708
   }
  },
  "blitz-on-wales": {
   "cy": {
    "file": "blitz-on-wales-cy.m4a",
    "release": "listen",
-   "secs": 794.4,
+   "secs": 950.2,
    "marks": [
     92.27,
     162.54,
@@ -590,19 +635,20 @@
     529.62,
     611.34,
     684.64,
-    745.02
+    745.02,
+    789.93
    ],
-   "hash": "d4ff5f7bc911",
+   "hash": "8c93a1c12e50",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3216194
+   "bytes": 3884987
   },
   "en": {
    "file": "blitz-on-wales-en.m4a",
    "release": "listen",
-   "secs": 643.4,
+   "secs": 772.1,
    "marks": [
     78.05,
     134.41,
@@ -612,14 +658,15 @@
     432.86,
     497.18,
     552.02,
-    600.12
+    600.12,
+    639.17
    ],
-   "hash": "4ded704a75c3",
+   "hash": "fb9fe8d076d1",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2667000
+   "bytes": 3336568
   }
  },
  "blue-books": {
@@ -674,7 +721,7 @@
   "cy": {
    "file": "bran-cy.m4a",
    "release": "listen",
-   "secs": 697.9,
+   "secs": 856.8,
    "marks": [
     105.22,
     179.62,
@@ -683,35 +730,37 @@
     401.64,
     570.72,
     607.99,
-    651.92
+    651.92,
+    693.41
    ],
-   "hash": "7ffb243e4fa7",
+   "hash": "e2a6fa4e171a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 2847281
+   "bytes": 3521359
   },
   "en": {
    "file": "bran-en.m4a",
    "release": "listen",
-   "secs": 608.9,
+   "secs": 739.4,
    "marks": [
     100.88,
     164.59,
     227.61,
     321.91,
     352.71,
-    501.04,
-    531.0,
-    570.17
+    501.06,
+    531.02,
+    570.2,
+    604.65
    ],
-   "hash": "d12ca2a240b2",
+   "hash": "92e0ad02c300",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2532473
+   "bytes": 3211960
   }
  },
  "brittany": {
@@ -820,30 +869,31 @@
  "brutus": {
   "cy": {
    "file": "brutus-cy.m4a",
-   "secs": 1175.2,
+   "release": "listen",
+   "secs": 1175.1,
    "marks": [
     101.16,
     157.49,
     203.31,
     297.39,
-    381.18,
-    419.29,
-    524.09,
-    663.69,
-    757.47,
-    794.26,
-    833.44,
-    901.73,
-    975.29,
-    1059.44,
-    1108.24
+    381.22,
+    419.33,
+    524.13,
+    663.73,
+    757.5,
+    794.3,
+    833.48,
+    901.77,
+    975.33,
+    1059.34,
+    1108.14
    ],
-   "hash": "22a9378c256c",
+   "hash": "5b687f40b233",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4726636
+   "bytes": 4831297
   },
   "en": {
    "file": "brutus-en.m4a",
@@ -1032,7 +1082,7 @@
   "cy": {
    "file": "celts-cy.m4a",
    "release": "listen",
-   "secs": 796.3,
+   "secs": 962.2,
    "marks": [
     90.69,
     152.68,
@@ -1040,34 +1090,36 @@
     306.54,
     457.19,
     611.23,
-    723.82
+    723.82,
+    791.9
    ],
-   "hash": "a0fa573128f4",
+   "hash": "b38c3ceb2ee9",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3220321
+   "bytes": 3933255
   },
   "en": {
    "file": "celts-en.m4a",
    "release": "listen",
-   "secs": 660.9,
+   "secs": 801.8,
    "marks": [
     77.59,
     128.12,
     205.51,
     261.49,
     387.15,
-    513.64,
-    604.75
+    513.62,
+    604.74,
+    656.6
    ],
-   "hash": "3baecdd553f7",
+   "hash": "7365917915c7",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2751303
+   "bytes": 3485983
   }
  },
  "changed-the-world": {
@@ -1124,7 +1176,7 @@
   "cy": {
    "file": "chapels-cy.m4a",
    "release": "listen",
-   "secs": 857.2,
+   "secs": 1067.3,
    "marks": [
     116.41,
     169.63,
@@ -1132,19 +1184,21 @@
     442.7,
     553.41,
     671.91,
-    778.98
+    778.98,
+    861.11,
+    989.03
    ],
-   "hash": "90c06f2a47a7",
+   "hash": "6d993c14dab7",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3470843
+   "bytes": 4391606
   },
   "en": {
    "file": "chapels-en.m4a",
    "release": "listen",
-   "secs": 717.5,
+   "secs": 889.4,
    "marks": [
     106.36,
     149.24,
@@ -1152,14 +1206,16 @@
     372.09,
     460.65,
     560.74,
-    649.0
+    649.0,
+    717.41,
+    820.89
    ],
-   "hash": "b8c3b106c182",
+   "hash": "1d08b571b94d",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2973678
+   "bytes": 3870434
   }
  },
  "christianity": {
@@ -1214,23 +1270,23 @@
   "cy": {
    "file": "civil-war-cy.m4a",
    "release": "listen",
-   "secs": 782.1,
+   "secs": 782.2,
    "marks": [
     124.85,
     238.82,
     356.5,
     449.24,
-    485.02,
-    552.0,
-    599.43,
-    717.69
+    485.08,
+    552.05,
+    599.48,
+    717.74
    ],
-   "hash": "2a9d76a31b53",
+   "hash": "1decb881ddc9",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3167637
+   "bytes": 3217143
   },
   "en": {
    "file": "civil-war-en.m4a",
@@ -1258,22 +1314,22 @@
   "cy": {
    "file": "coal-cy.m4a",
    "release": "listen",
-   "secs": 1035.5,
+   "secs": 1042.1,
    "marks": [
-    66.44,
-    204.24,
-    281.35,
-    420.1,
-    674.33,
-    781.39,
-    966.85
+    67.48,
+    206.87,
+    283.98,
+    422.73,
+    676.96,
+    784.02,
+    973.5
    ],
-   "hash": "a8f638944c3a",
+   "hash": "584973e30059",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4242953
+   "bytes": 4305887
   },
   "en": {
    "file": "coal-en.m4a",
@@ -1410,7 +1466,7 @@
   "cy": {
    "file": "copper-kingdom-cy.m4a",
    "release": "listen",
-   "secs": 853.1,
+   "secs": 1008.8,
    "marks": [
     103.17,
     192.16,
@@ -1418,19 +1474,20 @@
     433.15,
     542.23,
     651.08,
-    785.63
+    785.63,
+    941.29
    ],
-   "hash": "55f189965b08",
+   "hash": "c0b124dc08f8",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3455368
+   "bytes": 4156886
   },
   "en": {
    "file": "copper-kingdom-en.m4a",
    "release": "listen",
-   "secs": 697.4,
+   "secs": 824.3,
    "marks": [
     88.81,
     164.7,
@@ -1438,21 +1495,22 @@
     363.04,
     449.57,
     538.1,
-    643.8
+    643.8,
+    770.71
    ],
-   "hash": "555fbf8686fd",
+   "hash": "51d3d162cbac",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2890566
+   "bytes": 3605470
   }
  },
  "copperopolis": {
   "cy": {
    "file": "copperopolis-cy.m4a",
    "release": "listen",
-   "secs": 964.7,
+   "secs": 1116.7,
    "marks": [
     118.79,
     185.38,
@@ -1462,19 +1520,20 @@
     604.19,
     689.96,
     815.2,
-    862.38
+    862.38,
+    960.22
    ],
-   "hash": "13d9bf6a5bca",
+   "hash": "f79f654ed687",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3862347
+   "bytes": 4503329
   },
   "en": {
    "file": "copperopolis-en.m4a",
    "release": "listen",
-   "secs": 809.1,
+   "secs": 930.5,
    "marks": [
     104.01,
     158.49,
@@ -1484,21 +1543,22 @@
     505.18,
     576.09,
     681.67,
-    719.85
+    719.85,
+    804.86
    ],
-   "hash": "573dd166d1f7",
+   "hash": "cb257be910ac",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3386427
+   "bytes": 4048759
   }
  },
  "cottages": {
   "cy": {
    "file": "cottages-cy.m4a",
    "release": "listen",
-   "secs": 811.9,
+   "secs": 1013.0,
    "marks": [
     118.68,
     167.08,
@@ -1507,19 +1567,21 @@
     478.21,
     553.85,
     631.65,
-    751.08
+    751.08,
+    856.82,
+    952.2
    ],
-   "hash": "6e46014a2388",
+   "hash": "7dae84fbb727",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3276061
+   "bytes": 4165197
   },
   "en": {
    "file": "cottages-en.m4a",
    "release": "listen",
-   "secs": 691.9,
+   "secs": 871.1,
    "marks": [
     105.66,
     146.88,
@@ -1528,14 +1590,16 @@
     406.9,
     470.62,
     537.15,
-    636.06
+    636.06,
+    738.15,
+    815.31
    ],
-   "hash": "a2aa86e881cc",
+   "hash": "ebd9a5b1d0be",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2864920
+   "bytes": 3745938
   }
  },
  "croes-naid": {
@@ -1590,26 +1654,26 @@
   "cy": {
    "file": "cromwell-welsh-roots-cy.m4a",
    "release": "listen",
-   "secs": 1376.3,
+   "secs": 1376.4,
    "marks": [
     148.89,
     286.29,
     402.91,
-    560.71,
-    692.17,
-    814.11,
-    915.21,
-    994.56,
-    1061.78,
-    1228.11,
-    1292.96
+    560.72,
+    692.19,
+    814.16,
+    915.26,
+    994.61,
+    1061.83,
+    1228.16,
+    1293.01
    ],
-   "hash": "9f03d828fe76",
+   "hash": "713675bd8824",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 5562265
+   "bytes": 5641175
   },
   "en": {
    "file": "cromwell-welsh-roots-en.m4a",
@@ -1782,7 +1846,7 @@
   "cy": {
    "file": "drovers-roads-cy.m4a",
    "release": "listen",
-   "secs": 784.6,
+   "secs": 939.8,
    "marks": [
     102.72,
     329.77,
@@ -1792,19 +1856,20 @@
     617.61,
     664.11,
     713.53,
-    745.02
+    745.02,
+    780.21
    ],
-   "hash": "590c69fde0d0",
+   "hash": "d4f23659d8ca",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3204909
+   "bytes": 3915071
   },
   "en": {
    "file": "drovers-roads-en.m4a",
    "release": "listen",
-   "secs": 653.0,
+   "secs": 780.4,
    "marks": [
     90.25,
     278.04,
@@ -1814,21 +1879,22 @@
     517.45,
     554.55,
     592.34,
-    618.77
+    618.77,
+    648.73
    ],
-   "hash": "2774bf019ba4",
+   "hash": "9541feb8857f",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2729127
+   "bytes": 3397634
   }
  },
  "drowned-valleys": {
   "cy": {
    "file": "drowned-valleys-cy.m4a",
    "release": "listen",
-   "secs": 752.2,
+   "secs": 946.4,
    "marks": [
     99.58,
     154.54,
@@ -1836,19 +1902,22 @@
     388.11,
     496.77,
     575.24,
-    669.9
+    669.9,
+    744.4,
+    801.18,
+    864.09
    ],
-   "hash": "fd11e9bafcb1",
+   "hash": "8a2504acd59b",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3057071
+   "bytes": 3875573
   },
   "en": {
    "file": "drowned-valleys-en.m4a",
    "release": "listen",
-   "secs": 633.4,
+   "secs": 793.4,
    "marks": [
     86.0,
     127.79,
@@ -1856,40 +1925,43 @@
     318.46,
     410.02,
     480.62,
-    560.64
+    560.64,
+    621.56,
+    669.29,
+    720.65
    ],
-   "hash": "30ad397d0c0f",
+   "hash": "c83337718db1",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2629583
+   "bytes": 3443621
   }
  },
  "druids": {
   "cy": {
    "file": "druids-cy.m4a",
    "release": "listen",
-   "secs": 1706.9,
+   "secs": 1707.4,
    "marks": [
-    120.84,
-    214.22,
-    294.68,
-    398.37,
-    526.5,
-    636.55,
-    745.62,
-    800.53,
-    908.2,
-    1055.8,
-    1588.15
+    120.62,
+    214.69,
+    295.14,
+    398.83,
+    526.96,
+    637.01,
+    746.09,
+    800.99,
+    908.66,
+    1056.27,
+    1588.62
    ],
-   "hash": "6b6969b2111c",
+   "hash": "43e61d8d96cc",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 6915268
+   "bytes": 7021392
   },
   "en": {
    "file": "druids-en.m4a",
@@ -2020,7 +2092,7 @@
   "cy": {
    "file": "eisteddfod-cy.m4a",
    "release": "listen",
-   "secs": 1230.1,
+   "secs": 1233.4,
    "marks": [
     110.84,
     211.66,
@@ -2036,14 +2108,14 @@
     1023.94,
     1068.61,
     1133.53,
-    1191.79
+    1195.12
    ],
-   "hash": "5c7e8eaef6fd",
+   "hash": "4e3e978a9823",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4972863
+   "bytes": 5078121
   },
   "en": {
    "file": "eisteddfod-en.m4a",
@@ -2078,21 +2150,21 @@
   "cy": {
    "file": "end-of-the-drove-cy.m4a",
    "release": "listen",
-   "secs": 839.0,
+   "secs": 838.9,
    "marks": [
     106.65,
-    234.79,
-    445.77,
-    534.78,
-    623.8,
-    771.57
+    234.73,
+    445.72,
+    534.72,
+    623.74,
+    771.5
    ],
-   "hash": "4b469597a43b",
+   "hash": "b761cc673c2a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3414611
+   "bytes": 3496551
   },
   "en": {
    "file": "end-of-the-drove-en.m4a",
@@ -2170,7 +2242,7 @@
   "cy": {
    "file": "epynt-cy.m4a",
    "release": "listen",
-   "secs": 1500.7,
+   "secs": 1507.5,
    "marks": [
     126.09,
     220.44,
@@ -2185,12 +2257,12 @@
     831.39,
     1325.11
    ],
-   "hash": "cd0a03da96f3",
+   "hash": "80ad33d3afe1",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 6160997
+   "bytes": 6292307
   },
   "en": {
    "file": "epynt-en.m4a",
@@ -17364,45 +17436,49 @@
   "cy": {
    "file": "gentry-houses-cy.m4a",
    "release": "listen",
-   "secs": 872.0,
+   "secs": 1071.4,
    "marks": [
     109.74,
     313.82,
     554.3,
     701.0,
-    816.89
+    816.89,
+    928.26,
+    1016.22
    ],
-   "hash": "b178e9389148",
+   "hash": "f8c87c70fd7a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3535139
+   "bytes": 4398609
   },
   "en": {
    "file": "gentry-houses-en.m4a",
    "release": "listen",
-   "secs": 721.2,
+   "secs": 883.7,
    "marks": [
     98.94,
     261.98,
     457.94,
     576.79,
-    670.67
+    670.67,
+    760.29,
+    833.19
    ],
-   "hash": "245a68baf43e",
+   "hash": "496f233951c0",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3004032
+   "bytes": 3849779
   }
  },
  "glyndwr": {
   "cy": {
    "file": "glyndwr-cy.m4a",
    "release": "listen",
-   "secs": 832.1,
+   "secs": 993.9,
    "marks": [
     55.95,
     125.93,
@@ -17411,19 +17487,20 @@
     384.45,
     534.47,
     596.57,
-    747.66
+    747.66,
+    827.62
    ],
-   "hash": "2167c064e584",
+   "hash": "74005d60c507",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3336472
+   "bytes": 4070179
   },
   "en": {
    "file": "glyndwr-en.m4a",
    "release": "listen",
-   "secs": 678.4,
+   "secs": 815.1,
    "marks": [
     44.38,
     101.88,
@@ -17432,14 +17509,15 @@
     308.18,
     432.25,
     483.12,
-    611.45
+    611.45,
+    674.19
    ],
-   "hash": "2f8a7f4ada30",
+   "hash": "7924e6f74012",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2806815
+   "bytes": 3537197
   }
  },
  "glyndwr-war": {
@@ -17524,6 +17602,30 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 4199545
+  },
+  "cy": {
+   "file": "gweirydd-cy.m4a",
+   "release": "listen",
+   "secs": 1125.9,
+   "marks": [
+    142.21,
+    211.72,
+    333.66,
+    392.74,
+    499.6,
+    562.58,
+    653.56,
+    755.36,
+    854.63,
+    949.05,
+    1049.83
+   ],
+   "hash": "cebc0673acb1",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4697889
   }
  },
  "hall-houses": {
@@ -17793,6 +17895,29 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 4191161
+  },
+  "cy": {
+   "file": "hu-gadarn-cy.m4a",
+   "release": "listen",
+   "secs": 1096.3,
+   "marks": [
+    120.84,
+    217.47,
+    340.48,
+    437.84,
+    570.57,
+    663.03,
+    730.31,
+    837.74,
+    928.26,
+    1018.88
+   ],
+   "hash": "9703bca3f7fe",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4572448
   }
  },
  "hywel": {
@@ -17851,29 +17976,29 @@
   "cy": {
    "file": "industry-cy.m4a",
    "release": "listen",
-   "secs": 1314.8,
+   "secs": 1299.0,
    "marks": [
-    127.63,
-    166.48,
-    274.38,
-    328.78,
-    522.43,
-    590.42,
-    685.83,
-    765.72,
-    837.83,
-    959.84,
-    1048.16,
-    1137.17,
-    1210.07,
-    1242.01
+    130.07,
+    168.92,
+    276.82,
+    331.21,
+    524.87,
+    592.85,
+    688.27,
+    746.9,
+    819.02,
+    941.02,
+    1029.34,
+    1118.36,
+    1191.26,
+    1223.19
    ],
-   "hash": "463069f51fa1",
+   "hash": "bfa06007f739",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 5308367
+   "bytes": 5362368
   },
   "en": {
    "file": "industry-en.m4a",
@@ -18008,40 +18133,42 @@
   "cy": {
    "file": "iron-and-tinplate-cy.m4a",
    "release": "listen",
-   "secs": 773.1,
+   "secs": 937.0,
    "marks": [
     97.95,
     184.41,
     338.4,
     510.05,
     579.2,
-    697.64
+    697.64,
+    861.58
    ],
-   "hash": "999e8ae66577",
+   "hash": "95da1ab986f3",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3145600
+   "bytes": 3845659
   },
   "en": {
    "file": "iron-and-tinplate-en.m4a",
    "release": "listen",
-   "secs": 644.4,
+   "secs": 783.4,
    "marks": [
     87.17,
     156.01,
     286.25,
     428.32,
     485.57,
-    581.61
+    581.61,
+    720.66
    ],
-   "hash": "9b9391b86f4c",
+   "hash": "bd64b7b51968",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2675319
+   "bytes": 3410313
   }
  },
  "john-lewis-history-of-great-britain": {
@@ -18206,7 +18333,7 @@
   "cy": {
    "file": "joseph-cy.m4a",
    "release": "listen",
-   "secs": 752.6,
+   "secs": 916.5,
    "marks": [
     106.7,
     150.09,
@@ -18217,19 +18344,20 @@
     453.41,
     522.16,
     587.64,
-    701.91
+    701.91,
+    748.14
    ],
-   "hash": "b2a4dee60417",
+   "hash": "875f79392a13",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3054347
+   "bytes": 3790605
   },
   "en": {
    "file": "joseph-en.m4a",
    "release": "listen",
-   "secs": 626.6,
+   "secs": 764.5,
    "marks": [
     92.51,
     127.71,
@@ -18240,21 +18368,22 @@
     379.25,
     434.98,
     490.55,
-    586.17
+    586.17,
+    622.33
    ],
-   "hash": "b0402eed156d",
+   "hash": "6c236eb1a81d",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2605295
+   "bytes": 3326520
   }
  },
  "kingdom-divided": {
   "cy": {
    "file": "kingdom-divided-cy.m4a",
    "release": "listen",
-   "secs": 785.6,
+   "secs": 947.7,
    "marks": [
     83.35,
     149.77,
@@ -18263,19 +18392,20 @@
     385.03,
     483.34,
     624.11,
-    709.74
+    709.74,
+    781.17
    ],
-   "hash": "f8b19e98981b",
+   "hash": "88703dcf7abd",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3170000
+   "bytes": 3902845
   },
   "en": {
    "file": "kingdom-divided-en.m4a",
    "release": "listen",
-   "secs": 643.2,
+   "secs": 783.8,
    "marks": [
     74.71,
     130.93,
@@ -18284,37 +18414,59 @@
     322.56,
     400.65,
     514.34,
-    581.95
+    581.95,
+    638.92
    ],
-   "hash": "0bb0f8e27b7c",
+   "hash": "6d956658511d",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2676590
+   "bytes": 3413954
   }
  },
  "kings-of-the-britons": {
   "en": {
    "file": "kings-of-the-britons-en.m4a",
    "release": "listen",
-   "secs": 627.8,
+   "secs": 828.4,
    "marks": [
     109.31,
     156.07,
-    249.03,
-    299.05,
-    384.68,
-    435.14,
-    502.36,
-    577.06
+    298.94,
+    411.98,
+    513.3,
+    582.94,
+    675.5,
+    777.65
    ],
-   "hash": "a86a55880c38",
+   "hash": "948be22d6bed",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2712797
+   "bytes": 3578399
+  },
+  "cy": {
+   "file": "kings-of-the-britons-cy.m4a",
+   "release": "listen",
+   "secs": 973.8,
+   "marks": [
+    128.83,
+    184.87,
+    350.57,
+    486.98,
+    602.83,
+    681.19,
+    789.22,
+    910.85
+   ],
+   "hash": "5f95936404d5",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4034752
   }
  },
  "language": {
@@ -19410,6 +19562,29 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 3979223
+  },
+  "cy": {
+   "file": "llyr-and-his-daughters-cy.m4a",
+   "release": "listen",
+   "secs": 1074.1,
+   "marks": [
+    132.0,
+    231.32,
+    342.48,
+    393.96,
+    493.76,
+    576.62,
+    679.46,
+    782.4,
+    934.12,
+    996.72
+   ],
+   "hash": "187eb5f52fd1",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4394728
   }
  },
  "long-drove": {
@@ -20062,47 +20237,51 @@
   "cy": {
    "file": "old-churches-cy.m4a",
    "release": "listen",
-   "secs": 882.5,
+   "secs": 1078.0,
    "marks": [
     98.87,
     283.57,
     424.96,
     535.2,
     663.52,
-    814.83
+    814.83,
+    914.18,
+    1010.28
    ],
-   "hash": "3830bfc8b2b8",
+   "hash": "f363f4bc1681",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3551494
+   "bytes": 4411273
   },
   "en": {
    "file": "old-churches-en.m4a",
    "release": "listen",
-   "secs": 738.7,
+   "secs": 899.3,
    "marks": [
     88.04,
     233.47,
     354.38,
     442.62,
     550.04,
-    675.33
+    675.33,
+    757.58,
+    835.92
    ],
-   "hash": "88977e61907a",
+   "hash": "226a6017ff8c",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3066961
+   "bytes": 3892171
   }
  },
  "patrick": {
   "cy": {
    "file": "patrick-cy.m4a",
    "release": "listen",
-   "secs": 792.0,
+   "secs": 953.7,
    "marks": [
     121.49,
     190.37,
@@ -20112,19 +20291,20 @@
     477.72,
     588.48,
     684.28,
-    755.47
+    755.47,
+    787.54
    ],
-   "hash": "11d2bff73bc1",
+   "hash": "07e8832e8d3e",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3197621
+   "bytes": 3891578
   },
   "en": {
    "file": "patrick-en.m4a",
    "release": "listen",
-   "secs": 673.6,
+   "secs": 805.3,
    "marks": [
     109.69,
     172.94,
@@ -20134,14 +20314,15 @@
     414.2,
     506.05,
     585.7,
-    643.26
+    643.26,
+    669.4
    ],
-   "hash": "76aae02c1da1",
+   "hash": "03470fdc8dca",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2805191
+   "bytes": 3491424
   }
  },
  "peace-petition-guide": {
@@ -44580,7 +44761,7 @@
   "cy": {
    "file": "place-names-2026-cy.m4a",
    "release": "listen",
-   "secs": 891.6,
+   "secs": 1065.0,
    "marks": [
     95.81,
     244.65,
@@ -44588,19 +44769,20 @@
     451.89,
     621.32,
     699.02,
-    829.93
+    829.93,
+    887.2
    ],
-   "hash": "16334cf9f55e",
+   "hash": "d7983fab77b1",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3604507
+   "bytes": 4390686
   },
   "en": {
    "file": "place-names-2026-en.m4a",
    "release": "listen",
-   "secs": 731.8,
+   "secs": 875.9,
    "marks": [
     82.39,
     198.31,
@@ -44608,14 +44790,15 @@
     378.07,
     513.73,
     576.76,
-    682.05
+    682.05,
+    727.51
    ],
-   "hash": "bea42f1bec2b",
+   "hash": "c25f53d44c73",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 3070706
+   "bytes": 3825407
   }
  },
  "place-nanhyfer": {
@@ -46723,6 +46906,29 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 3807659
+  },
+  "cy": {
+   "file": "prydain-son-of-aedd-cy.m4a",
+   "release": "listen",
+   "secs": 970.2,
+   "marks": [
+    122.77,
+    220.36,
+    301.18,
+    370.5,
+    449.88,
+    552.06,
+    646.16,
+    768.02,
+    828.96,
+    893.6
+   ],
+   "hash": "fc819b76207e",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4047667
   }
  },
  "pytheas": {
@@ -46795,6 +47001,28 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 3932729
+  },
+  "cy": {
+   "file": "queen-marsia-cy.m4a",
+   "release": "listen",
+   "secs": 1077.4,
+   "marks": [
+    127.7,
+    251.59,
+    312.86,
+    448.88,
+    561.01,
+    724.56,
+    785.8,
+    900.81,
+    997.96
+   ],
+   "hash": "d82004bbeab0",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4403851
   }
  },
  "rebecca-riots": {
@@ -46851,7 +47079,7 @@
   "cy": {
    "file": "researching-the-war-cy.m4a",
    "release": "listen",
-   "secs": 817.1,
+   "secs": 1043.7,
    "marks": [
     82.44,
     138.44,
@@ -46865,19 +47093,21 @@
     596.24,
     637.13,
     685.49,
-    721.52
+    721.52,
+    812.66,
+    955.7
    ],
-   "hash": "2c2c4d595959",
+   "hash": "2bc3c10dc35c",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3302278
+   "bytes": 4331605
   },
   "en": {
    "file": "researching-the-war-en.m4a",
    "release": "listen",
-   "secs": 670.0,
+   "secs": 852.8,
    "marks": [
     73.08,
     119.46,
@@ -46891,14 +47121,16 @@
     492.68,
     522.66,
     560.54,
-    591.73
+    591.73,
+    665.81,
+    782.29
    ],
-   "hash": "00e0033f05a8",
+   "hash": "3ab46eb476f4",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2783176
+   "bytes": 3719598
   }
  },
  "revival": {
@@ -47359,27 +47591,27 @@
   "cy": {
    "file": "sun-stones-cy.m4a",
    "release": "listen",
-   "secs": 1242.5,
+   "secs": 1245.3,
    "marks": [
     104.33,
     194.78,
     350.0,
     412.61,
-    494.21,
-    599.22,
-    655.37,
-    723.89,
-    775.6,
-    856.02,
-    1116.39,
-    1179.76
+    497.0,
+    602.0,
+    658.15,
+    726.68,
+    778.38,
+    858.8,
+    1119.17,
+    1182.54
    ],
-   "hash": "34ba4ebc5005",
+   "hash": "58db1545aec3",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 5060009
+   "bytes": 5101736
   },
   "en": {
    "file": "sun-stones-en.m4a",
@@ -47411,40 +47643,44 @@
   "cy": {
    "file": "terraces-cy.m4a",
    "release": "listen",
-   "secs": 825.2,
+   "secs": 1038.8,
    "marks": [
     112.11,
     229.15,
     395.21,
     592.97,
     692.33,
-    752.31
+    752.31,
+    854.54,
+    965.93
    ],
-   "hash": "5bf0ab9a799c",
+   "hash": "581fd073bd44",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3336440
+   "bytes": 4277792
   },
   "en": {
    "file": "terraces-en.m4a",
    "release": "listen",
-   "secs": 693.9,
+   "secs": 875.2,
    "marks": [
     97.46,
     197.9,
     332.44,
     496.2,
     578.23,
-    629.38
+    629.38,
+    715.16,
+    810.73
    ],
-   "hash": "2cc50baf7539",
+   "hash": "02b00feda0a4",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2881674
+   "bytes": 3801382
   }
  },
  "thirteen-treasures": {
@@ -56423,19 +56659,19 @@
    "marks": [
     39.44,
     149.64,
-    260.24,
-    307.49,
-    415.01,
-    563.09,
-    640.26,
-    763.26
+    260.22,
+    307.48,
+    415.0,
+    563.07,
+    640.25,
+    763.24
    ],
-   "hash": "85ecd100bd20",
+   "hash": "5673faf6314a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3360835
+   "bytes": 3393838
   },
   "en": {
    "file": "unconquered-en.m4a",
@@ -56463,7 +56699,7 @@
   "cy": {
    "file": "voice-for-peace-cy.m4a",
    "release": "listen",
-   "secs": 771.9,
+   "secs": 970.3,
    "marks": [
     103.71,
     247.85,
@@ -56471,19 +56707,21 @@
     368.29,
     469.78,
     524.87,
-    647.94
+    647.94,
+    767.48,
+    857.86
    ],
-   "hash": "bde8a310e303",
+   "hash": "c8fce1663ca4",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3106207
+   "bytes": 4009212
   },
   "en": {
    "file": "voice-for-peace-en.m4a",
    "release": "listen",
-   "secs": 648.2,
+   "secs": 813.4,
    "marks": [
     91.72,
     212.29,
@@ -56491,14 +56729,16 @@
     315.57,
     400.86,
     448.26,
-    547.01
+    547.01,
+    643.94,
+    717.39
    ],
-   "hash": "609362909059",
+   "hash": "a27bd6a8ead8",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2689410
+   "bytes": 3548704
   }
  },
  "wales-against-rome": {
@@ -56914,30 +57154,30 @@
   "cy": {
    "file": "welsh-not-cy.m4a",
    "release": "listen",
-   "secs": 1591.1,
+   "secs": 1599.3,
    "marks": [
-    151.78,
-    194.08,
-    339.62,
-    417.19,
-    591.96,
-    773.76,
-    938.74,
-    1016.23,
-    1104.96,
-    1176.03,
-    1258.21,
-    1333.23,
-    1379.32,
-    1430.11,
-    1512.15
+    158.34,
+    200.64,
+    346.17,
+    423.75,
+    598.52,
+    780.32,
+    945.3,
+    1024.44,
+    1113.17,
+    1184.24,
+    1266.41,
+    1341.43,
+    1387.52,
+    1438.32,
+    1520.36
    ],
-   "hash": "f58a3854330d",
+   "hash": "f9892edbd09a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 6462179
+   "bytes": 6589879
   },
   "en": {
    "file": "welsh-not-en.m4a",
@@ -57137,6 +57377,31 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 4297565
+  },
+  "cy": {
+   "file": "welsh-surnames-cy.m4a",
+   "release": "listen",
+   "secs": 1155.5,
+   "marks": [
+    132.88,
+    207.28,
+    267.86,
+    379.91,
+    468.79,
+    528.63,
+    652.2,
+    781.06,
+    844.44,
+    953.47,
+    1016.82,
+    1087.87
+   ],
+   "hash": "6157bab67c66",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 4832934
   }
  },
  "william-probert-ancient-laws": {
