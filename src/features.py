@@ -854,3 +854,5 @@ import welsh_surnames as _WSUR  # The History of Welsh Surnames (src/welsh_surna
 STORIES = STORIES + [_WSUR.STORY]
 import iolo_debate as _IOD  # Was Iolo Morganwg Really a Forger? both sides (src/iolo_debate.py, 2 Dec 2026)
 STORIES = STORIES + [_IOD.STORY]
+import story_ten as _STEN  # long reads grown to ten minutes (src/story_ten.py, Ifan 2 Dec 2026)
+_STEN.grow(STORIES)
