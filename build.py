@@ -1138,8 +1138,10 @@ def pic_img(pic, small=True, cls="", w=96, h=96, sizes=None):
 
 
 # How wide each kind of figure is drawn, for the browser's choice between the 600 px copy and the big one (src/sharp.py).
-FIG_SIZES = {"portrait": "(max-width: 440px) 92vw, 384px", "lr-fig": "(max-width: 780px) 92vw, 720px", "lit": "(max-width: 900px) 92vw, 420px",
-             "": "(max-width: 900px) 92vw, 832px"}
+# Computers draw figures across the wide column (src/wide_text.css, up to about 1,184 px), so the big copy is asked for there;
+# a portrait figure is shown whole up to 34rem tall (src/extra.css), about 720 px wide at most.
+FIG_SIZES = {"portrait": "(max-width: 760px) 92vw, 720px", "lr-fig": "(max-width: 760px) 92vw, min(92vw, 1184px)", "lit": "(max-width: 900px) 92vw, 420px",
+             "": "(max-width: 760px) 92vw, min(92vw, 1184px)"}
 
 
 def _fig_kind(cls):
@@ -1824,12 +1826,12 @@ def same_time_section(p):
 
 
 def top_dup(slug):
-    """" top-dup" when the person's own portrait is already shown whole at the top of their page (src/pictures.py framed()):
+    """" top-dup" when the person's own picture is already the picture at the top of their page (framed or full width):
     the copy in the text is then hidden on a computer, and kept on a phone, where the top shows it only as a backdrop."""
     path = f"person-{slug}.html"
     ref = PX.for_page(path)
     own = ref and ref.split("@")[0] in (f"g:person-{slug}", f"p:{slug}")
-    return " top-dup" if own and PX.framed(path, ref) else ""
+    return " top-dup" if own else ""
 
 
 _AB_READY = []
@@ -2254,7 +2256,18 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
     # heading then gets id= and a small link to itself, so any section can be shared.
     out, rows = "", []
     hids = list(hids or [])
-    for a in pars + [""]:
+    # Reads like a book (Ifan, 2 Dec 2026): in a long text with chapters, the story is not broken up by boxes.
+    # A fact table at the top ("|| " rows before the first "## ") moves to the end, as "At a Glance", and the link
+    # buttons ("-> " lines) gather into one row after the last chapter.
+    tail, links = [], []
+    if any(a.startswith("## ") for a in pars):
+        first = next(i for i, a in enumerate(pars) if a.startswith("## "))
+        glance = [a for a in pars[:first] if a.startswith("|| ")]
+        links = [a for a in pars if a.startswith("-> ")]
+        if glance:
+            tail = ["### " + ("Yn Gryno" if cy else "At a Glance")] + glance
+        pars = [a for i, a in enumerate(pars) if not a.startswith("-> ") and not (i < first and a.startswith("|| "))]
+    for a in pars + tail + [""]:
         if a.startswith("|| "):
             rows.append(a[3:].split(" | ", 1))
             continue
@@ -2290,6 +2303,9 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
             out += f'<blockquote class="pq"><p>{e(q)}</p>' + (f"<cite>{e(c)}</cite>" if c else "") + "</blockquote>"
         else:
             out += f"<p>{e(a)}</p>"
+    if links:
+        out += '<p class="l-links book-links">' + " ".join(
+            f'<a class="btn" href="{e(h.strip())}">{e(t.strip())} →</a>' for h, _, t in (a[3:].partition(" | ") for a in links)) + "</p>"
     return out
 
 
@@ -2302,7 +2318,7 @@ LAW_LINKED = {"people": {"hywel-dda", "llywelyn-ap-gruffudd"}, "places": {"hendy
 
 
 def laws_card():
-    return (f'<a class="s-card rv lead" href="laws.html" data-era="kings"><span class="art">{PX.card_img("laws.html") or A.scene("book", COL["kings"])}</span>'
+    return (f'<a class="s-card rv lead" href="laws.html" data-era="kings"><span class="art">{PX.card_img("laws.html", **LEAD_SIZES) or A.scene("book", COL["kings"])}</span>'
             f'<div class="txt"><span class="span">{bi("The big page", "Y dudalen fawr")} · {bi("15 chapters, pictures and a quiz", "15 pennod, lluniau a chwis")}</span><h3>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h3>'
             f'<p>{bi("Everything about Cyfraith Hywel: the gathering at Whitland, the three lawbooks, galanas and sarhaed, women and marriage, the worth of everything, and the manuscripts with their pictures.", "Popeth am Gyfraith Hywel: y cynulliad yn Hendy-gwyn, y tri llyfr cyfraith, galanas a sarhaed, menywod a phriodas, gwerth pob peth, a’r llawysgrifau a’u lluniau.")}</p>'
             f'</div></a>')
@@ -2324,10 +2340,15 @@ def hub_read(name):
     return section(f'<div class="hub-read" id="read">{prose_bi(r["en"], r["cy"], "story prose")}</div>') if r else ""
 
 
+# A "lead" story card is drawn about 55% of the page wide on a computer (782 px at 1,440), so it asks for the big copy
+# rather than the 600 px one (2 Dec 2026, pictures soft after the wide-page change).
+LEAD_SIZES = {"sizes": "(max-width: 700px) 100vw, 60vw"}
+
+
 def story_card(x, lead=False, attrs="", why=None):
     """why=(English, Welsh): why to read it next, in place of "Long read" (outside navigation review, Ifan 28 Nov 2026, item 13)."""
     kind = bi(*why) if why else bi("Long read", "Erthygl")
-    return (f'<a class="s-card rv{" lead" if lead else ""}" href="story-{x["id"]}.html" data-era="{x["era"]}"{attrs}><span class="art">{PX.card_img(f"story-{x['id']}.html", x["era"]) or A.scene(x["art"], COL[x["era"]])}</span>'
+    return (f'<a class="s-card rv{" lead" if lead else ""}" href="story-{x["id"]}.html" data-era="{x["era"]}"{attrs}><span class="art">{PX.card_img(f"story-{x['id']}.html", x["era"], **LEAD_SIZES if lead else {}) or A.scene(x["art"], COL[x["era"]])}</span>'
             f'<div class="txt"><span class="span">{kind} · {x["mins"]} {bi("min", "mun")}{new_tag("story", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p>'
             f'</div></a>')
 
@@ -2774,7 +2795,7 @@ def story_toc(x, ids, label=("In this chapter", "Yn y bennod hon")):   # "In thi
         cy = lang == "cy"
         lis = "".join(f'<li><a href="#{i}">{e(h)}</a></li>' for i, h in zip(ids, heads))
         n = len(ids)
-        return (f'<nav class="toc l-{lang}" lang="{lang}" id="contents" aria-label="{h_cy if cy else h_en}"><details open>'
+        return (f'<nav class="toc l-{lang}" lang="{lang}" id="contents" aria-label="{h_cy if cy else h_en}"><details>'
                 f'<summary><b>{h_cy if cy else h_en}</b><small>{n} {"adran" if cy else "sections"} · {x["mins"]} {"munud" if cy else "min"}</small></summary>'
                 f'<ol class="toc-list{" two" if n > 6 else ""}">{lis}</ol></details></nav>')
     return (one(_heads(x["pEn"]), "en", *label)

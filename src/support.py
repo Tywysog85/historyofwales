@@ -3,6 +3,7 @@ the line under the byline, Patreon beside Ko-fi, and a Shop page in the Menu wit
 Change the links here; build.py calls end_card(), byline_link(), foot_box() and shop_main()."""
 KOFI = "https://ko-fi.com/historyofwales"
 PATREON = "https://www.patreon.com/cw/historyofwales"
+TWELVE_AGES_EBOOK = "https://ko-fi.com/s/264a3537ae"   # Ifan's Ko-fi Shop product (2 Dec 2026)
 
 
 def _bi(en, cy):
@@ -41,14 +42,22 @@ def shop_main(card_img):
     """The Shop page's sections below its hero. card_img(path) gives a page's picture (src/pictures.py)."""
     soon = _bi("Coming soon", "Yn dod yn fuan")
 
-    def card(img, en, cy, pen, pcy, era):
+    def card(img, en, cy, pen, pcy, era, buy=None):
+        """buy=(url, price): a real Buy button; otherwise "Coming soon"."""
+        end = (f'<p class="shop-buy"><b>{buy[1]}</b> <a class="btn solid" href="{buy[0]}" target="_blank" rel="noopener">{_bi("Buy on Ko-fi", "Prynu ar Ko-fi")} →</a></p>'
+               if buy else f'<p class="shop-soon">{soon}</p>')
         return (f'<div class="p-card shop-card" data-era="{era}"><span class="p-pic">{img}</span><div class="p-txt">'
-                f'<h3>{_bi(en, cy)}</h3><p>{_bi(pen, pcy)}</p><p class="shop-soon">{soon}</p></div></div>')
+                f'<h3>{_bi(en, cy)}</h3><p>{_bi(pen, pcy)}</p>{end}</div></div>')
 
     def recon(cid):
         return f'<img class="scene photo" src="t/recon-{cid}-poster-400.webp" alt="" width="400" height="266" loading="lazy" decoding="async" style="object-fit:cover">'
 
+    cover = '<img class="scene photo" src="shop/twelve-ages-cover.webp" alt="" width="600" height="900" loading="lazy" decoding="async" style="object-fit:cover">'
     secs = [
+        (("The Twelve Ages of Wales: the Ebook", "Deuddeg oes Cymru: yr e-lyfr"),
+         ("My book of the whole history of Wales, age by age, 344 pages. You get a PDF to read or print and an EPUB for Kindle, Apple Books, Kobo or any e-reader.",
+          "Fy llyfr ar holl hanes Cymru, oes wrth oes, 344 tudalen, yn Saesneg. Cewch PDF i’w ddarllen neu ei argraffu ac EPUB i Kindle, Apple Books, Kobo neu unrhyw e-ddarllenydd."),
+         [(cover, "The Twelve Ages of Wales", "The Twelve Ages of Wales", "From the Neanderthals of Pontnewydd Cave to Wales today, by Ifan Davies.", "O Neanderthaliaid Ogof Bontnewydd i Gymru heddiw, gan Ifan Davies (yn Saesneg).", "medieval", (TWELVE_AGES_EBOOK, "£4.99"))]),
         (("Prints of the 3D Castles", "Printiau o’r cestyll 3D"),
          ("Big prints of my 3D castles, on heavy art paper, printed and posted from a print shop in Britain.", "Printiau mawr o’m cestyll 3D, ar bapur celf trwm, wedi’u hargraffu a’u postio o siop argraffu ym Mhrydain."),
          [(recon("harlech"), "Harlech Castle in About 1325", "Castell Harlech tua 1325", "Harlech high on its rock above the sea.", "Harlech yn uchel ar ei graig uwch y môr.", "medieval"),

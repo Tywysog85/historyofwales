@@ -30,7 +30,7 @@ STRIP = 3.2          # wider than 3.2 : 1 (or taller than 1 : 3.2) is a strip, s
 # Figures: the shape each kind of figure cuts its picture to (width / height), or None where the whole picture is shown
 # at its own shape. Used to work out how wide the picture can be drawn before it would be stretched.
 SHAPE = {"portrait": 4 / 5, "lr-fig": None, "pic2": None, "lit": None, "": 16 / 10}
-WIDEST = {"portrait": 384, "lr-fig": 720, "": 832}
+WIDEST = {"portrait": 384, "lr-fig": 1184, "": 1184}  # computers: figures fill the wide column (76rem less gutters, src/wide_text.css)
 
 
 def size(path):

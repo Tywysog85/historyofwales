@@ -554,3 +554,25 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Does a searched topic have a page? (1 Dec 2026): lines 2803–2804
 - Missing pictures stop the build; Commons pictures from the cloud (1 Dec 2026): lines 2806–2807
 - GoatCounter "not found" comes and goes (1 Dec 2026): lines 2809–2810
+
+**Moved from New skills (2 December 2026, evening tidy)**
+
+- One new person page in one file (2 Dec 2026, Maredudd ap Rhys Gryg): lines 2812–2813
+- Check the whole list before growing (1 Dec 2026): lines 2815–2816
+- Selling the ebook and prints: Ko-fi Shop and Redbubble (1 Dec 2026): lines 2818–2819
+- Making one of Ifan's 3D models smaller for the web (1 Dec 2026): lines 2821–2822
+- Print-size pictures from Ifan's 3D models (1 Dec 2026): lines 2824–2825
+- Finding cards that aren't links, and cards that link to short pages (1 Dec 2026): lines 2827–2829
+- Ebook fixes and the EPUB (1 Dec 2026): lines 2831–2840
+- Retaking the front pictures of Ifan's 3D (1 Dec 2026): lines 2842–2843
+- Updating one of Ifan's 3D models (1 Dec 2026): lines 2845–2846
+- Pictures sharp on the wide PC page (2 Dec 2026): lines 2848–2853
+- A Welsh place name slips onto an English page (2 Dec 2026): lines 2855–2856
+- A two-sided debate page (2 Dec 2026): lines 2858–2859
+- Finding why a phone page runs off the side (2 Dec 2026): lines 2861–2864
+- Out-of-order replies and words the build rewrites (site review, 2 Dec 2026): lines 2866–2869
+- Weekly Welsh spell check (2 Dec 2026): lines 2871–2872
+- Saint batches: check the old saint list and the PC picture files first (2 Dec 2026): lines 2874–2875
+- 18th-century people in the daily batch (2 Dec 2026): lines 2877–2878
+- Cite keys take hyphens, not underscores (2 Dec 2026): lines 2880–2881
+- A batch of new long reads from one wiring file (2 Dec 2026): lines 2883–2884
