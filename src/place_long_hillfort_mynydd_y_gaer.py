@@ -69,7 +69,7 @@ CITES["mg-rb-fort"] = src(
     "high, set out in straight sections, perhaps twelve, which could be evidence of gang working, the bank built by "
     "groups of workers; shown on the first edition Ordnance Survey map of 1877; minimal investigations, and the exact "
     "date remains uncertain.",
-    "Caer gyfuchlin rannol, bron yn grwn, ar ben sbardun o Fynydd y Gaer sy’n wynebu’r de-ddwyrain, ar y gwahanfa ddŵr "
+    "Caer gyfuchlin rannol, bron yn grwn, ar ben sbardun o Fynydd y Gaer sy’n wynebu’r de-ddwyrain, ar y wahanfa ddŵr "
     "rhwng yr Ewenni Fach ac Afon Clun; llethrau serth ar bob ochr ond y gogledd-orllewin, lle daw’r sbardun ati; "
     "cymoedd nentydd dwfn i’r gogledd-ddwyrain a’r de-orllewin; tua hectar y tu mewn; y clawdd tua 20 m o led a 3 m o "
     "uchder, wedi’i osod yn adrannau syth, deuddeg efallai, a all ddangos gwaith gangiau, grwpiau o weithwyr yn codi’r "

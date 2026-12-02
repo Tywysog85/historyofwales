@@ -154,7 +154,7 @@ TO_REVIVAL = {"ann-griffiths", "john-evans-waunfawr"}  # born after 1770, but th
 PLACE_TO = {"blaenavon": "industrial", "ybala": "revival"}
 # long reads, legends and tales that have no year of their own
 ITEM_TO = {("story", "glyndwr"): "glyndwr", ("story", "longbow"): "glyndwr", ("legend", "owain"): "glyndwr",
-           ("story", "iolo"): "revival"}
+           ("story", "iolo"): "revival", ("story", "was-iolo-a-forger"): "revival"}
 
 KEYS = {"The Red Lady of Paviland", "Builders of the dolmens", "Copper from the Great Orme", "The Mold gold cape", "The hillfort tribes",
         "The druids of Môn", "Caswallon against Caesar", "Statute of Rhuddlan", "Dafydd ap Gwilym", "Parliament at Machynlleth",

@@ -60,7 +60,7 @@ ADD["event:Richard Gwyn executed"] = dict(
         "In 1931 the poet and scholar T. H. Parry-Williams brought out Carolau Richard White, an edition of the poems, and with his other books on the early free-metre verse it added much to the understanding of Welsh poetry outside the strict metres.[[cite:pm-thpw-dwb]] So the schoolmaster of Wrexham is remembered twice over: as the Catholic Church’s first martyr in Wales, and as a poet whose carols, written in Cymraeg in defence of his faith, still speak for him in his own words.[[cite:pt-gwyn-dwb]]",
     ],
     cy=[
-        "## Dau fuchedd y merthyr",
+        "## Dwy fuchedd y merthyr",
         "Daw’r hyn a wyddys am flynyddoedd olaf Richard Gwyn o ddau hanes llawn a ysgrifennwyd yn agos i’w amser ei hun. Mae un yn Lladin, yn Concertatio John Bridgewater yn 1588. Mae’r llall yn Saesneg, a chedwid ei llawysgrif o’r oes honno yng Ngholeg Sant Beuno yng ngogledd Cymru; fe’i hargraffwyd yn The Rambler yn 1860.[[cite:f15c-pollen-carols]]",
         "Canmolodd y Fuchedd Saesneg ei ddysg yn ei iaith ei hun: ‘As for his knowledge of the Welsh tongue he was inferior to none in his country, wherein he hath left to posterity some precedent in writing, eternal monuments of his wit, zeal, virtue and learning.’ Dengys cofnodion ei fywyd ddyn a allai fod yn dawel ac amyneddgar, a hyd yn oed yn llawen dan ei helbulon; gŵr a thad ffyddlon; ac athro ieuenctid a enillodd ac a gadwodd serch cryf ei ddisgyblion.[[cite:f15c-pollen-carols]]",
         "## Gerbron Cyngor y Gororau",

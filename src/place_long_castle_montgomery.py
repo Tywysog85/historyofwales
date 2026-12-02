@@ -122,7 +122,7 @@ _ll("mg-lloyd-1267b", "pp. 738–739, with notes 108–114",
     "later spoke of the peace as made at ‘Rhydchwima’.",
     "Cyrhaeddodd y Cardinal Ottobon, llegad y Pab, Loegr ar 29 Hydref 1265 gan obeithio cymodi rhwng ‘y ddwy bobl’; ar 15 "
     "Mai 1266 trechwyd Roger Mortimer yn llwyr wrth geisio meddiannu Brycheiniog; roedd Llywelyn wedi codi iddo’i hun rym a "
-    "allai sefyll ar ei ben ei hun; yn hydref 1267 daeth rhyfel yr un flynedd ar ddeg i ben o’r diwedd: cytunodd Harri a’r "
+    "allai sefyll ar ei ben ei hun; yn hydref 1267 daeth rhyfel yr un mlynedd ar ddeg i ben o’r diwedd: cytunodd Harri a’r "
     "cardinal yn Amwythig, wedi mis o drafod, ar 25 Medi ar delerau a oedd wrth fodd Llywelyn; ar y 29ain gwnaeth tywysog "
     "Cymru wrogaeth a thyngu llw yn Rhyd Chwima, rhyd Trefaldwyn, a chyhoeddodd Ottobon, yn llawenhau’n fawr, ddogfen yn "
     "gosod y cytundeb allan; cafodd y cardinal awdurdod i drefnu heddwch ar 21 Medi; soniodd yr Archesgob Peckham yn "

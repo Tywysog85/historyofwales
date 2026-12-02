@@ -852,3 +852,5 @@ for _s in STORIES:  # Brutus and the Bruts point on to the list of the kings of 
         _s["links"] = [("story-kings-of-the-britons.html", "The kings of the Britons from Brutus to Cadwaladr", "Brenhinoedd y Brythoniaid o Frutus i Gadwaladr")] + _s.get("links", [])
 import welsh_surnames as _WSUR  # The History of Welsh Surnames (src/welsh_surnames.py, 2 Dec 2026)
 STORIES = STORIES + [_WSUR.STORY]
+import iolo_debate as _IOD  # Was Iolo Morganwg Really a Forger? both sides (src/iolo_debate.py, 2 Dec 2026)
+STORIES = STORIES + [_IOD.STORY]

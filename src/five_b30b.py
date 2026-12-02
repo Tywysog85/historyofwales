@@ -288,7 +288,7 @@ ADD["event:Rome attacks Ynys Môn"] = dict(
         "Dechreuodd y darganfyddiad gyda lori’n sownd yn y llaid. Tynnodd y prif dirmon, William Owen Roberts, hi’n rhydd â hen gadwyn, ac adnabu Cyril Fox o’r Amgueddfa Genedlaethol y gadwyn fel cadwyn gaethion ddwy fil o flynyddoedd oed.[[cite:fin2-dp-cerrigbach]]",
         "## Aur o bell",
         "Daeth aur i Fôn o bell ar draws Prydain. Rhwng 2021 a 2022 cafwyd pymtheg stater aur o Oes yr Haearn yn Llangoed, y celc cyntaf o ddarnau o’r fath a gafwyd yng Nghymru, a fathwyd tua 60 i 20 CC yn swydd Lincoln gan y Corieltavi.[[cite:cn-mw-llangoed]]",
-        "Nid oedd llwythau Cymru’n bathu arian ac anaml y defnyddient ef, felly gallent fod yn roddion neu’n offrymau, a chysylltodd yr Amgueddfa Genedlaethol hwy â’r Derwyddon, â Llyn Cerrig Bach ac â chopr Mynydd Parys a’r Gogarth.[[cite:cn-mw-llangoed]]",
+        "Nid oedd llwythau Cymru’n bathu arian ac anaml y defnyddient ef, felly gallent fod yn rhoddion neu’n offrymau, a chysylltodd yr Amgueddfa Genedlaethol hwy â’r Derwyddon, â Llyn Cerrig Bach ac â chopr Mynydd Parys a’r Gogarth.[[cite:cn-mw-llangoed]]",
         "## Agricola’n croesi’r culfor",
         "Achubwyd Môn am dro, ond daeth Rhufain yn ôl. Yn 78 OC cafodd Agricola yr Ordoficiaid ar lwybr rhyfel, newydd ddinistrio bron sgwadron gyfan o wŷr meirch y cynghreiriaid, ac er bod yr haf yn darfod arweiniodd ei wŷr i fyny i’r bryniau ei hun a’u trechu.[[cite:b3a-lloyd-frontinus,ro-agricola]]",
         "Nid oedd ganddo lynges, felly anfonodd filwyr cynorthwyol a adwaenai’r rhydau ac a allai nofio gyda’u ceffylau a’u harfau dros y culfor. Syfrdanwyd amddiffynwyr Môn, a oedd yn disgwyl llongau, a gofynasant am heddwch ac ildio’r ynys.[[cite:ro-agricola]]",

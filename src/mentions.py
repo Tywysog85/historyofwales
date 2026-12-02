@@ -66,7 +66,7 @@ def _sub(part, lang, own, seen, rx, names):
     def one(m):
         h = names[m.group(1)][0]
         # never link a name that is only the start of a longer one: "Clydach" in "Clydach Vale" is another place
-        if re.match(r"\s+[A-Z][a-zâêîôûŵŷ]", m.string[m.end():m.end() + 4]) or h == own or h in seen:
+        if re.match(r"\s+[A-Z][a-zâêîôûŵŷ]|\s+(ab|ap|fab|ferch|verch)\s", m.string[m.end():m.end() + 8]) or h == own or h in seen:   # "Taliesin ab Iolo" is not Taliesin
             return m.group(0)
         seen[h] = names[m.group(1)]
         return f'<a class="mention" href="{h}">{m.group(1)}</a>'

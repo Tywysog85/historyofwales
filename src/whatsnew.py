@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Was Iolo Morganwg Really a Forger? Both Sides of the Debate", "Ai Ffugiwr Oedd Iolo Morganwg? Dwy Ochr y Ddadl",
+     "A new long read in English and Cymraeg that sets out both sides: exactly what Iolo is said to have written himself and the evidence for it, and the case for him, from the real manuscripts he saved to the Gorsedd he gave Wales, with the question of the Coelbren before Iolo.",
+     "Erthygl newydd yn Saesneg a Chymraeg sy’n gosod y ddwy ochr: beth yn union y dywedir i Iolo ei lunio ei hun a’r dystiolaeth drosto, a’r achos drosto, o’r llawysgrifau go iawn a achubodd i’r Orsedd a roddodd i Gymru, gyda chwestiwn y Goelbren cyn Iolo.",
+     "story-was-iolo-a-forger.html"),
     ("2026-12-02", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
      "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Owain Glyndŵr’s court at Sycharth, Ruthin, Builth, Newcastle Emlyn, Newport in Pembrokeshire, Penrhyn, Penrice, Picton, Ruperra, Barry, Benton and Bronllys.",
      "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: llys Owain Glyndŵr yn Sycharth, Rhuthun, Llanfair-ym-Muallt, Castellnewydd Emlyn, Trefdraeth, y Penrhyn, Penrhys, Castell Pictwn, Rhiwperra, y Barri, Benton a Brynllys.",

@@ -212,7 +212,7 @@ _s("cb09-phil-hawarden", "Phillips, Civil War in Wales", "Phillips, y Rhyfel Car
    "Cyrnol Ravenscroft o Bretton, a osodwyd yn ben gan y brenin; gadawodd Brereton a Myddelton osgordd o tua 120 o wŷr dan y "
    "Capten Elliot a gweinidog o’r enw Ince; gwarchaeodd y milwyr newydd o Iwerddon ar Benarlâg y diwrnod wedi glanio, a "
    "‘dangosodd yr osgordd fechan, er mai dyrnaid oeddynt, ddewrder mawr, a sefyll yn ddewr iawn’; enciliodd Brereton a "
-   "Myddelton i Nantwich heb ei achub; gadawyd y gwarchae i’r Capten Sandford o’r Firelocks gyda tua 500 o Gymry dan y Capten "
+   "Myddelton i Nantwich heb ei achub; gadawyd y gwarchae i’r Capten Sandford o’r Firelocks gyda thua 500 o Gymry dan y Capten "
    "Mostyn a’r Capten Davies; daliodd Penarlâg allan yn ystyfnig am bythefnos, hyd yn oed pan ddaeth yr Arglwydd Capel o "
    "Amwythig gyda llu mawr i helpu’r ymosodwyr, ac ildiodd yr osgordd ar delerau anrhydeddus dim ond pan oeddynt yn sicr na "
    "ddeuai cymorth o Wrecsam; ddiwedd 1645, a Chaer yn newynu, syrthiodd Castell Penarlâg hefyd i ddwylo’r Senedd.",

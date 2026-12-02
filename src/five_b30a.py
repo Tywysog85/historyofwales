@@ -196,7 +196,7 @@ ADD["person:buddug"] = dict(
         "yn adrodd sut yr adeiladodd gychod gwaelod gwastad i’r llengfilwyr tra nofiai’r marchoglu eu meirch ar draws, ac ar yr "
         "union adeg honno y daeth y newydd am wrthryfel yr Iceni.[[cite:g43-lloyd-mona]]",
         "## Y wers a ddysgodd Rhufain",
-        "Newidiodd ei gwrthryfel y ffordd y llywodraethai Rhufain. Ymhlith y swyddogion ifainc a fu byw drwy’r flwyddyn honno "
+        "Newidiodd ei gwrthryfel y ffordd y llywodraethai Rhufain. Ymhlith y swyddogion ifainc a fu fyw drwy’r flwyddyn honno "
         "roedd Agricola, a wasanaethai fel tribiwn milwrol yn ymddiriedaeth arbennig Paulinus. Credai Lloyd y gallai cymedroldeb "
         "a chyfiawnder ei lywodraeth ddiweddarach fel llywodraethwr fod yn ddyledus i raddau helaeth i’r hyn a welodd bryd hynny "
         "o ‘effeithiau angheuol ysbeilio a gormes’.[[cite:f23c-lloyd1-agricola]] Roedd y creulondeb a wnaed i’r frenhines a’i "
