@@ -1807,11 +1807,18 @@ def time_chip(x, me=False):
             f'<span class="st-t"><b>{bi(x[3], x[4])}</b><small>{bi(x[2], date_cy(x[2]))}</small></span></a>')
 
 
+def _llaes(name):
+    """Aspirate mutation after gyda/a/â: Cadwgan -> Chadwgan, Padarn -> Phadarn, Teilo -> Theilo."""
+    if name[:1] in "CPT" and name[1:2] not in ("h", "H", "s", "") and name != "Cadw":
+        return name[0] + "h" + name[1:]
+    return name
+
+
 def same_time_section(p):
     row = same_time(p)
     if not row:
         return ""
-    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, gyda {p[4]} yn eu plith.")
+    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, gyda {_llaes(p[4])} yn eu plith.")
     return section(f'<div class="same-time"><p class="st-lead">{lead}</p><div class="st-row">{"".join(time_chip(x, x[0] == p[0]) for x in row)}</div></div>',
                    "Lived at the same time", "Yn fyw yr un pryd")
 
