@@ -214,7 +214,7 @@ LONG["bangor"] = dict(
         "Roedd Deiniol yn fab i Ddunawd, abad mynachlog fawr Bangor Is-coed ar lan Dyfrdwy. Tua 525 OC, medd Samuel Lewis, "
         "cododd goleg yma i ddysgu’r ifanc ac i gynnal clerigwyr y gogledd.[[cite:bgc-lewis]] Mae’r ddinas yn cael ei henw o’r "
         "bangor, y ffens o ganghennau plethedig a amgylchynai ei sefydliad, ac nid yw’r enw erioed wedi ei gadael.[[cite:g28-bg-deiniol,ps-deiniol,g04-coflein-bangor]]",
-        "Tua 550 OC rhoddodd Maelgwn Gwynedd, brenin Gwynedd, diroedd a rhyddfreintiau i’r coleg a’i wneud yn sedd esgob. "
+        "Tua 550 OC rhoddodd Maelgwn Gwynedd, brenin Gwynedd, diroedd a rhyddfreiniau i’r coleg a’i wneud yn sedd esgob. "
         "Cysegrwyd Deiniol yn esgob cyntaf, yn ôl Llyfr Llandaf gan Ddyfrig ei hun.[[cite:bgc-lewis,g63-lbs-deiniol]] Bu farw "
         "yn 584 a’i gladdu ar Ynys Enlli, ynys y saint, lle claddwyd cynifer o wŷr sanctaidd Cymru.[[cite:ps-deiniol,g28-gerald-bangor,bgc-lewis]]",
         "## Teulu Deiniol",

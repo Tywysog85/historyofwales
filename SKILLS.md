@@ -89,7 +89,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Whole cards are links: class `wl-card` on the card, `wl` on its link, and no "Read more", "Read →" or "Source ↗". Archive: "Whole cards are links".
 - No repeated wording on cards: `python3 tools/check_repeats.py`.
 - The twelve ages: `src/ages12.py` is the last word.
-- Welsh text is checked with Cysill on Ifan's PC (archive: "Checking the Welsh with Cysill").
+- Welsh text is checked with Cysill on Ifan’s PC (archive: "Checking the Welsh with Cysill"), and every Monday at noon in the cloud with `tools/spellcheck/check_welsh.py` ("Weekly Welsh spell check").
 
 ## Ifan's PC copy
 
@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Weekly Welsh spell check (2 Dec 2026)
+Every Monday at noon (scheduled task): build, then `python3 tools/spellcheck/check_welsh.py --since $(cat tools/spellcheck/welsh_last.txt)`. It builds the site as it was at that commit, keeps only new Cymraeg sentences (not the Library's old texts, not quotes in ‘…’), and checks words with the hunspell Welsh dictionary (`dictionary-cy` + `spylls`). Words already on the old site, or on the English pages, count as checked; "LIKELY SLIPS" (rare words one letter from a common one, same first two letters) come first and hold most real errors. Fix in `src/` (exact match, counted), add checked-fine words to `welsh_ok.txt`, then put the new commit in `welsh_last.txt` in the same PR. It misses mutations and grammar (Cysill on the PC does those). First run: 127,467 new sentences since 22 Nov, 1,854 unknown words, 24 kinds of slip fixed (`anerchodd`, `anogodd`, `cododd`, `croniclwr`, `rhyddfreiniau`, `rheithoriaeth`, `twrnamaint`, `gyneuodd`, `gweddïfa`, `towyd`).
 ### When a PC data refresh stops the publish (2 Dec 2026)
 If `tools/publish_watch.py` says merged work isn't live, build `origin/main` here first: a failed build is the cause (the PC won't upload it). On 2 Dec the monthly `tools/fetch_sources.py` run dropped 8 people's links, and `person_long` stops without a DWB address. Fix by putting back what the last good `src/source_links.json` had (`git show <commit>~1:src/source_links.json`); the tool now keeps any link the last run had but this one didn't find.
 ### Check the whole list before growing (1 Dec 2026)

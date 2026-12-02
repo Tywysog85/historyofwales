@@ -224,7 +224,7 @@ LONG["llanelwy"] = dict(
         "ewythr Maelgwn Gwynedd, a chael y tir hyfryd rhwng Elwy a Chlwyd. Yno cododd eglwys o bren a mynachlog y dywedir iddi "
         "ddal 965 o frodyr, rhai’n ymroi i ddysgu ac i wasanaethau’r eglwys a’r gweddill i lafur yn y caeau.[[cite:t3a-lewis-stasaph]]",
         "Daeth Maelgwn, yr oedd ei lys yn Neganwy ar lan Conwy, i ffafrio’r tŷ, gwaddolodd yr esgobaeth â thiroedd a rhoi iddi "
-        "lawer o ryddfreintiau.[[cite:t3a-lewis-stasaph]] Pan alwodd Rhydderch Hael, brenin Brythoniaid y gogledd, Gyndeyrn "
+        "lawer o ryddfreiniau.[[cite:t3a-lewis-stasaph]] Pan alwodd Rhydderch Hael, brenin Brythoniaid y gogledd, Gyndeyrn "
         "adref, gadawodd Asaff yn ei le. Saif Eglwys Gadeiriol Glasgow dros fedd Cyndeyrn, mae hanes modrwy’r frenhines a gafwyd "
         "mewn eog ar arfbais y ddinas honno, ac mae ei ŵyl ar 13 Ionawr.[[cite:ps-cyndeyrn,g29-lbs-cyndeyrn,g64-lbs-kentigern-ring]] "
         "Felly mae dwy eglwys fawr y Brythoniaid, ar lan Clud ac ar lan Elwy, yn rhannu un sylfaenydd.",

@@ -648,7 +648,7 @@ ADD["town:town-llanfyllin"] = dict(
         "Gorweddai’r dref a welodd mewn dyffryn ffrwythlon ar y ffordd o Amwythig i’r Bala, a’r afon fach Abel yn rhedeg "
         "drwyddi cyn ymuno â’r Cain ar ei ffordd i afon Efyrnwy. Pan ddisgrifiodd Samuel Lewis hi yn 1849 roedd ynddi 1,955 o "
         "bobl, pont daclus dros yr Abel yn y brif stryd, a masnach mewn brag yn bennaf, gyda sawl odyn a rhai tanerdai. Chwe gwaith y flwyddyn cynhelid ffeiriau am geffylau, gwartheg a nwyddau, a gwerthid defaid a moch y diwrnod cyn y rhan fwyaf ohonynt.[[cite:f14a-lewis-llanfyllin]]",
-        "## Siarteri a rhyddfreintiau",
+        "## Siarteri a rhyddfreiniau",
         "Cadwyd ac adnewyddwyd siarter Llywelyn ap Gruffudd ap Gwenwynwyn am ganrifoedd. Fe’i cadarnhawyd gan Edward de "
         "Charlton, arglwydd Powys, yn nheyrnasiad Harri V, gan Harri Grey yn nheyrnasiad Harri VI, a chan y Frenhines "
         "Elisabeth. Rhoddai hawl i’r bwrdeisiaid ddal, carcharu a barnu lladron, a’u hymlid hyd at gynghrair o’r dref, a "
