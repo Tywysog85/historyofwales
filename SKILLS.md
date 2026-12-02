@@ -89,7 +89,7 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 - Whole cards are links: class `wl-card` on the card, `wl` on its link, and no "Read more", "Read →" or "Source ↗". Archive: "Whole cards are links".
 - No repeated wording on cards: `python3 tools/check_repeats.py`.
 - The twelve ages: `src/ages12.py` is the last word.
-- Welsh text is checked with Cysill on Ifan's PC (archive: "Checking the Welsh with Cysill").
+- Welsh text is checked with Cysill on Ifan’s PC (archive: "Checking the Welsh with Cysill"), and every Monday at noon in the cloud with `tools/spellcheck/check_welsh.py` ("Weekly Welsh spell check").
 
 ## Ifan's PC copy
 
@@ -100,6 +100,13 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Weekly Welsh spell check (2 Dec 2026)
+Every Monday at noon (scheduled task): build, then `python3 tools/spellcheck/check_welsh.py --since $(cat tools/spellcheck/welsh_last.txt)`. It builds the site as it was at that commit, keeps only new Cymraeg sentences (not the Library's old texts, not quotes in ‘…’), and checks words with the hunspell Welsh dictionary (`dictionary-cy` + `spylls`). Words already on the old site, or on the English pages, count as checked; "LIKELY SLIPS" (rare words one letter from a common one, same first two letters) come first and hold most real errors. Fix in `src/` (exact match, counted), add checked-fine words to `welsh_ok.txt`, then put the new commit in `welsh_last.txt` in the same PR. Then `python3 tools/spellcheck/check_welsh_mutations.py` checks the same sentences for sure-fire mutation slips (soft after i/o/ar/am/gan…, aspirate after gyda/â/tri, nasal after fy, `ym`/`yng` + month, `tuag` not before `at`, `ac` before a consonant, names after `a`/`gyda` that the site mutates elsewhere, `tra’n`) into `_spellcheck/welsh-mutations.txt`; most flags are set phrases, numbers (`dau gan milltir`), old poems or titles, so fix only clear ones. Cysill on the PC still goes deeper. First run: 127,467 new sentences since 22 Nov, 1,854 unknown words, 24 kinds of slip fixed, then 26 mutation slips (`ym mis Chwefror`, `tua awr`, `gyda Phenda`, `o leiniau`, `ar ororau`; the People "same time" line now mutates names) (`anerchodd`, `anogodd`, `cododd`, `croniclwr`, `rhyddfreiniau`, `rheithoriaeth`, `twrnamaint`, `gyneuodd`, `gweddïfa`, `towyd`).
+### Saint batches: check the old saint list and the PC picture files first (2 Dec 2026)
+Before a saint gets a new id, grep `src/saints.py` for `S("` under any spelling: Doewan was already `dogfan` there, so the page took that id and links the old entry. Skip "saints" the LBS itself says have no authority (Gafran) and calendar names that are foreign saints (Lidnerth = St Leonard): mark them "not Welsh". On the PC, `_work\saints\picsN.py` numbers don't follow batch numbers (batch 7 used pics8): pick the next free one. Check Commons rows for other places of the same name (St Donat's in Croatia) and wedding or grave photos.
+### 18th-century people in the daily batch (2 Dec 2026)
+People of the 1600s and 1700s take era "tudor" in their `P(...)` entry (data.py has no "revival" era); `ages12` moves anyone born after 1660 to the Age of Revival by date. Cadw's scheduled-monument texts (Cof Cymru needs a terms tick a script can't give) can be read on AncientMonuments.uk, which republishes them under the Open Government Licence: cite them as Cadw's record with that address.
+
 ### Cite keys take hyphens, not underscores (2 Dec 2026)
 `src/cites.py` only matches `[[cite:...]]` keys of a-z, 0-9, commas, hyphens and spaces, so a prefix like `n0212a_` shows as raw text on the page. Give helpers hyphen prefixes (`n0212a-`); fix a slip with one `sed 's/_/-/'` over the new file.
 ### A batch of new long reads from one wiring file (2 Dec 2026)
@@ -125,10 +132,9 @@ Making a card clickable: swap `<article>` for `<a href>` (Symbols, Laws). If the
 - Recent facts Ifan sends for the book (after the model's knowledge) are checked by web search before they go in; keep only what a source confirms and tell him what was left out. The book drops a ", <year>" ending from a key-date title beside the same year (`key_dates`).
 - Book pictures: `clean()` must keep the `<img>` inside the book's own figures (it once deleted them all, leaving captions only). Source links, contents rows and the web address are `<a>` links, which Chromium keeps as clickable links in the PDF. Key Dates and People run on after the text (no forced page break), so no page is left nearly empty; small tables never split.
 - A source for a person card in the book (cards have no site sources) goes in `PP_NOTES` in `tools/make_ebook.py`, like `KD_BOOK` for key dates. If one source spills onto a nearly empty page, tighten `.notes` line-height a little.
-- The book maker tightens the sources of any chapter whose list spills a few lines onto a page of its own (`sparse_pages`, `.notes.tight`), then re-renders before the contents are numbered. Two pictures in a row get a paragraph between them. Picture credits link the licence and the original file. Book-only key-date rows, years and notes: `KD_AFTER`, `KD_YEAR`, `KD_BOOK`.
+- The book maker tightens any chapter that leaves a page nearly empty (`sparse_pages`: up to two steps, closer sources and smaller pictures, `.notes.tight`, `.body.tight1/2`), re-rendering before the contents are numbered. Two pictures in a row get a paragraph between them. Picture credits link the licence and the original file. Book-only key-date rows, years and notes: `KD_AFTER`, `KD_YEAR`, `KD_BOOK`.
 ### Shrinking a big 3D model without changing it (2 Dec 2026)
 Glyndyfrdwy went 160 to 87 MB: decode its GLB, run gltf-transform with `EXTMeshoptCompression` in QUANTIZE mode but NO `quantize()` or `reorder()` and `VertexLayout.SEPARATE` (script `/mnt/project-files/glyndyfrdwy-smaller/squeeze7.mjs`); any quantizing (FILTER mode too) changed his people. gzip it and ship raw `model-data.N.bin` parts (`data-bin="1"` in index.html) instead of base64 text. `app.js` gets the meshopt decoder prepended, `setMeshoptDecoder` and `l.__bin` patches. `add_recon.py` undoes all this, so redo it after any update.
-
 ### Retaking the front pictures of Ifan's 3D (1 Dec 2026)
 His outputs folders often have no `-preview.jpg`, so `add_recon.py` keeps the old poster, which then shows the old model. After an update, make test copies, serve them on localhost:8765 and run `node tools/recon_poster.js <ids>` (opens each at 1200x800, clicks the first stop, hides the buttons, screenshots); save as `src/static/recon/<id>/poster.webp` (WEBP q82). `src/recon3d.py` adds `?v=` from the picture's hash so browsers fetch the new one. Run one at a time; Glyndyfrdwy takes ~9 min.
 ### Updating one of Ifan's 3D models (1 Dec 2026)

@@ -239,7 +239,7 @@ LONG["archenfield914"] = dict(
         "Pan aeth yr ysbeilwyr i fyny eto i ysbeilio Ergyng, daeth gwŷr Henffordd a Chaerloyw a’r trefi agosaf allan yn eu herbyn. Ymladdasant a’u gyrru ar ffo, lladd yr Iarll Hroald a brawd Ohter, a gyrru’r gweddill i gorlan, lle’u daliwyd nes i’r Llychlynwyr roi gwystlon y byddent yn ymadael.[[cite:b3c-asc-914]]",
         "Gosododd y Brenin Edward wylwyr ar hyd ochr ddeheuol Môr Hafren, o Gymru i’r dwyrain hyd aber afon Avon. Ddwywaith ceisiodd yr ysbeilwyr ddod i’r lan liw nos, i’r dwyrain o Watchet ac yn Porlock, a bob tro ychydig a gyrhaeddodd y llongau ond y rhai a nofiodd. Buont ar Ynys Echni nes i lawer farw o newyn. Yna aethant heibio i Ddyfed a thros y môr i Iwerddon, adeg y cynhaeaf.[[cite:b3c-asc-914,b3c-lloyd-914]]",
         "## Wedi’r llynges",
-        "Gwelai Lloyd yn y pridwerth a dalodd Edward am yr esgob arwydd o gyfeillgarwch gwirioneddol tuag at y Cymry. Felly, meddai, nid oedd yn syndod i frenhinoedd Cymru, ‘Hywel a Chlydog ac Idwal’, gymryd Edward yn arglwydd wedi marw Æthelflæd yn 918. Roedd gwŷr Ergyng a’u cymdogion wedi sefyll gyda’i gilydd, ac aeth y llynges a ddaeth i’w hysbeilio ymaith wedi’i threchu.[[cite:b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
+        "Gwelai Lloyd yn y pridwerth a dalodd Edward am yr esgob arwydd o gyfeillgarwch gwirioneddol tuag at y Cymry. Felly, meddai, nid oedd yn syndod i frenhinoedd Cymru, ‘Hywel a Clydog ac Idwal’, gymryd Edward yn arglwydd wedi marw Æthelflæd yn 918. Roedd gwŷr Ergyng a’u cymdogion wedi sefyll gyda’i gilydd, ac aeth y llynges a ddaeth i’w hysbeilio ymaith wedi’i threchu.[[cite:b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
     ],
 )
 

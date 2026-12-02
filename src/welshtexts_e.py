@@ -328,7 +328,7 @@ PAGES["cadwallon"] = dict(pEn=[
     "|| Brenin | Cadwallon fab Cadfan, brenin Gwynedd o tua 625, a laddwyd yn 634",
     "|| Cerddi | y gerdd fawl Moliant Cadwallon, cyfres o englynion, a llinellau yn ei lais ei hun",
     "|| Golygwyd | gan R. Geraint Gruffydd, 1978, a G. C. G. Thomas, 1987",
-    "Cadwallon fab Cadfan yw brenin y Brythoniaid a ddaeth yn ôl o alltudiaeth, a orchfygodd Edwin o Northumbria gyda Penda o Fersia yn gynghreiriad iddo, ac a ddaliodd Northumbria dan ei draed hyd ei farw yn 634. Cofiai’r Cymry ef fel arwr cenedlaethol, y brenin yr ymddangosai fod rheolaeth y Brythoniaid dros yr ynys wedi’i hadfer ynddo, ac mae cerddi’n gysylltiedig ag ef a allai ddod o’i oes ei hun.[[cite:ps-cadwallon,g64-wcd-cadwallon]]",
+    "Cadwallon fab Cadfan yw brenin y Brythoniaid a ddaeth yn ôl o alltudiaeth, a orchfygodd Edwin o Northumbria gyda Phenda o Fersia yn gynghreiriad iddo, ac a ddaliodd Northumbria dan ei draed hyd ei farw yn 634. Cofiai’r Cymry ef fel arwr cenedlaethol, y brenin yr ymddangosai fod rheolaeth y Brythoniaid dros yr ynys wedi’i hadfer ynddo, ac mae cerddi’n gysylltiedig ag ef a allai ddod o’i oes ei hun.[[cite:ps-cadwallon,g64-wcd-cadwallon]]",
     "## Moliant Cadwallon",
     "Mae’r gerdd fawl Moliant Cadwallon, a argraffwyd yn y Myvyrian Archaiology, yn dathlu pedair prifgad ar ddeg y brenin am brydferth Brydain a’i lu ar Gefn Digoll uwchben Hafren, lle mae’r farddoniaeth Gymraeg a’r trioedd ill dau yn ei gofio’n sefyll yn erbyn Edwin.[[cite:bt3-marwnad-cadwallon,bt3-triad-digoll,g64-wcd-cadwallon]]",
     "## Alltud ger Dulyn",

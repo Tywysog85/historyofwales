@@ -657,7 +657,7 @@ ADD["battle:bunkerhill1775"] = dict(
         "enciliad meistrolgar dros filltir o ddŵr i Efrog Newydd, heb golli’r un dyn.[[cite:f23c-cary-1776]]",
         "## Fort Washington",
         "Yn yr hydref symudodd y Ffiwsilwyr tua’r gogledd gyda byddin Howe, ac ar 22 Hydref anfonwyd brigâd Agnew i ddal safle ym "
-        "Mamaroneck. Ar 16 Tachwedd cauodd pedair colofn am Fort Washington, ar afon Hudson. Gorymdeithiodd y 23ain yn y golofn ddeheuol "
+        "Mamaroneck. Ar 16 Tachwedd caeodd pedair colofn am Fort Washington, ar afon Hudson. Gorymdeithiodd y 23ain yn y golofn ddeheuol "
         "dan yr Arglwydd Percy, a orchfygodd anawsterau mawr a chipio’r gwaith allanol o’i blaen, ar gost un rhingyll wedi ei "
         "glwyfo.[[cite:f23c-cary-1776]]",
         "Ildiodd y gaer gyda 2,818 o ddynion. Wrth i’r gaeaf gau aeth y byddinoedd i’w llety gaeaf, y Prydeinwyr rhwng afonydd "

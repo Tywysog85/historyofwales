@@ -27,26 +27,6 @@ CITES["pg-tretowercourt-wiki"] = wp("Tretower Court", "Tretower_Court",
     "Tretower Court; the Picard family, who first held the castle, were given lands in Herefordshire and gave several sheriffs of Hereford; the original north range had a hall open to its roof, a solar and a private living room, and the hall probably served as a local court for fines and tithes; the west range also dates from the 14th century; in 1404 the castle was held against an attack by Sir James Berkeley, and the court probably escaped serious damage; at the battle of Mynydd Cwm-du the English nearly captured Owain and took his banner; less than a decade later, local Welsh longbowmen gathered at the court before serving under Henry V at Agincourt; Sir Roger Vaughan added an upper floor to the north range and built a new west range with a hall, solar and upper rooms, and fought for York at Mortimer’s Cross in 1461; Charles Vaughan was sheriff of Brecknock in 1622 and 1636; his son Edward died without children, and the estate passed to his sister Margaret of Maes-y-Gwartha, wife of Thomas Morgan; after 1783 tenants used rooms as stores and barns, and even as a piggery; by the early 20th century the roof was in danger of collapse; the court was filmed in 2007 for the Sarah Jane Adventures episode ‘Eye of the Gorgon’.",
     "Llys Tre-tŵr; cafodd teulu Picard, a ddaliodd y castell gyntaf, diroedd yn swydd Henffordd a rhoesant sawl siryf i Henffordd; roedd gan y rhes ogleddol wreiddiol neuadd agored i’w tho, solar ac ystafell fyw breifat, ac mae’n debyg y gwasanaethai’r neuadd fel llys lleol i ddirwyon a degymau; mae’r rhes orllewinol hefyd o’r 14eg ganrif; yn 1404 daliwyd y castell yn erbyn ymosodiad gan Syr James Berkeley, ac mae’n debyg i’r llys osgoi niwed difrifol; ym mrwydr Mynydd Cwm-du bu bron i’r Saeson ddal Owain a chymerasant ei faner; lai na degawd wedyn, ymgasglodd saethwyr bwa hir Cymreig lleol yn y llys cyn gwasanaethu dan Harri V yn Agincourt; ychwanegodd Syr Roger Vaughan lawr uchaf at y rhes ogleddol a chododd res orllewinol newydd â neuadd, solar ac ystafelloedd uchaf, a bu’n ymladd dros Iorc ym Mortimer’s Cross yn 1461; bu Charles Vaughan yn siryf Brycheiniog yn 1622 a 1636; bu farw ei fab Edward heb blant, ac aeth yr ystad i’w chwaer Margaret o Faes-y-gwartha, gwraig Thomas Morgan; wedi 1783 defnyddiai tenantiaid ystafelloedd yn stordai ac ysguboriau, a hyd yn oed yn gwt moch; erbyn dechrau’r 20fed ganrif roedd y to mewn perygl o gwympo; ffilmiwyd y llys yn 2007 ar gyfer pennod o’r Sarah Jane Adventures, ‘Eye of the Gorgon’.")
 
-GROW["sycharth"] = dict(en=[
-    "## In the valley of the Cynllaith",
-    "Sycharth lies in the parish of Llangedwyn, in the quiet south-eastern corner of north Wales, a bare half-mile from the border with England. Beyond the farm rise the earthworks of the motte and bailey where Owain kept his court.[[cite:g72-castlewales-sycharth,ct-coflein-sycharth]]",
-    "## The mound and the bailey",
-    "The flat top of the mound is about 26 metres across, and the crescent-shaped bailey below it measures about 64 metres by 32.[[cite:ct-coflein-sycharth]]",
-    "## The parish of Llansilin",
-    "Close to Sycharth stands the church of St Silin at Llansilin. It was a clas church in origin, the head of the deanery of Cynllaith, and parts of its thirteenth-century building survive. It is thought to have been laid waste in Owain’s war, at the same time as Sycharth, and it was rebuilt about 1500 with two naves side by side. Its wooden spire burned down in 1813, and the tower that stands today was built in 1832.[[cite:g72-cadw-llansilin,g72-cpat-llansilin]]",
-    "## The Nightingale of Ceiriog",
-    "The poet Huw Morys, called the Nightingale of Ceiriog, lived at Pontymeibion in the parish from about 1647 until his death in 1709. He was warden of the church, and he lies on its south side, beneath a window that bears his verses of confession.[[cite:g72-dwb-huwmorys]]",
-], cy=[
-    "## Yn nyffryn Cynllaith",
-    "Mae Sycharth ym mhlwyf Llangedwyn, yng nghornel dawel de-ddwyrain gogledd Cymru, prin gilomedr o’r ffin â Lloegr. Y tu hwnt i’r fferm cyfyd gwrthgloddiau’r mwnt a’r beili lle cadwai Owain ei lys.[[cite:g72-castlewales-sycharth,ct-coflein-sycharth]]",
-    "## Y mwnt a’r beili",
-    "Mae pen gwastad y mwnt tua 26 metr ar draws, ac mae’r beili siâp cilgant islaw iddo tua 64 metr wrth 32.[[cite:ct-coflein-sycharth]]",
-    "## Plwyf Llansilin",
-    "Yn agos at Sycharth saif eglwys Silin yn Llansilin. Eglwys clas ydoedd yn wreiddiol, pen deoniaeth Cynllaith, ac mae rhannau o’i hadeilad o’r drydedd ganrif ar ddeg wedi goroesi. Credir iddi gael ei difetha yn rhyfel Owain, yr un pryd â Sycharth, ac fe’i hailgodwyd tua 1500 â dau gorff ochr yn ochr. Llosgodd ei meindwr pren yn 1813, a chodwyd y tŵr sy’n sefyll heddiw yn 1832.[[cite:g72-cadw-llansilin,g72-cpat-llansilin]]",
-    "## Eos Ceiriog",
-    "Bu’r bardd Huw Morys, a elwid yn Eos Ceiriog, yn byw ym Mhontymeibion yn y plwyf o tua 1647 hyd ei farw yn 1709. Bu’n warden yr eglwys, ac mae’n gorwedd ar ei hochr ddeheuol, dan ffenestr sy’n dwyn ei englynion cyffes.[[cite:g72-dwb-huwmorys]]",
-])
-
 
 GROW["pilleth"] = dict(en=[
     "## St Alban’s Day",

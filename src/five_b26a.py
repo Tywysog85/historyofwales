@@ -82,7 +82,7 @@ _c("f26a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dict
     "Gorphwysfa, ‘resting-place’, at the head of the pass is the highest point of the new road, looking down the "
     "pass of Llanberis.",
     "Plwyf o 1,024 o bobl yn 1849, wedi’i enwi o’i eglwys i Sant Peris, y dywedir iddo fyw yn y fan neilltuedig "
-    "hon gyda Padarn, yr oedd ei gell mewn dôl rhwng Castell Dolbadarn a Gwesty Dolbadarn; mae hanner yr Wyddfa yn "
+    "hon gyda Phadarn, yr oedd ei gell mewn dôl rhwng Castell Dolbadarn a Gwesty Dolbadarn; mae hanner yr Wyddfa yn "
     "y plwyf; dim ond tri neu bedwar tŷ a gwesty sydd yn y pentref; mae’r dyffryn yn bum milltir o hyd, heb fwy "
     "nag wyth deg neu gant o erwau o dir âr, a cheirch yr unig ŷd; mae Llyn Peris yn filltir o hyd a chwarter "
     "milltir o led, Llyn Padarn tua dwy filltir o hyd a hanner milltir o led, a gwddf o dir 200 llath o led "
@@ -113,7 +113,7 @@ _c("f26a-lewis-carnarvon", _LS, "Carnarvon (Caer-yn-Arfon), in A Topographical D
     "Porthladd, bwrdeistref a thref farchnad o 8,001 o bobl yn 1849, tref y sir; mae siarter Llywelyn ab Iorwerth "
     "i briordy Penmon wedi’i dyddio o Gaernarfon yn 1221, ac mae Gerallt Gymro yn sôn am y lle yn 1188; i’r castell "
     "defnyddiwyd cerrig o furiau Segontium, calchfaen o Fôn a grutfaen o gyffiniau’r Faenol, a’r ddau’n cael eu "
-    "cario ar y Fenai; toewyd Tŵr yr Eryr ym mis Tachwedd 1316, rhoddwyd llawr iddo ym mis Chwefror 1317 a gosod "
+    "cario ar y Fenai; towyd Tŵr yr Eryr ym mis Tachwedd 1316, rhoddwyd llawr iddo ym mis Chwefror 1317 a gosod "
     "yr eryr ym mis Mawrth, a gosodwyd y ddelw frenhinol uwchben y porth ym mis Ebrill 1320, dyddiadau a ddangoswyd "
     "gan y Parch. C. H. Hartshorne yng nghyfarfod Cymdeithas Hynafiaethau Cymru yng Nghaernarfon yn 1848; roedd "
     "rhodfa ar hyd y muriau i gyd ac ar y dechrau ddau borth yn unig, un tua’r mynyddoedd ac un tua’r Fenai a "
@@ -747,7 +747,7 @@ ADD["person:peris"] = dict(
         "Cedwid gŵyl Peris yn ei eglwys ei hun ar ben y dyffryn, a disgrifiodd Samuel Lewis yr eglwys honno fel yr oedd yn 1849. Safai mewn glyn cysgodol iawn tua chwarter milltir uwchlaw Llyn Peris: eglwys fach, isel ar ffurf croes. Tybid bod y rhan fwyaf ohoni wedi’i chodi yn nheyrnasiad Harri VI, ond roedd rhai rhannau’n llawer hŷn, yn weddill o eglwys gynharach ar yr un fan. Agorai dau gapel bach i’r gangell, un bob ochr, a ffenestr ddwyreiniol i bob un, ac roedd peth o’r hen waith coed yn y to, yng ngair Lewis, yn hynod iawn.[[cite:f26a-lewis-llanberis]]",
         "Dechreuodd y gwaith o adfer yr eglwys yn 1848 dan y pensaer Henry Kennedy, gyda ffenestri mwy, atgyweirio’r hen do a meinciau newydd i’r bobl. Cynhelid dwy ffair yn y plwyf bob blwyddyn, ar 18 a 27 Medi.[[cite:f26a-lewis-llanberis]]",
         "## Dau lyn islaw’r sant",
-        "Islaw’r eglwys gorwedd y ddau lyn sy’n gwneud y dyffryn yn enwog. Mae Llyn Peris, y llyn uchaf, tua milltir o hyd a chwarter milltir o led; mae Llyn Padarn, yr isaf, tua dwy filltir o hyd a hanner milltir o led, a gwddf cul o dir dim ond dau gan llath o led sydd rhyngddynt. Ysgrifennodd Lewis y dywedid i Peris fyw yn y lle tawel hwn gyda Padarn, meudwy yr oedd ei gell mewn dôl rhwng Castell Dolbadarn a hen Westy Dolbadarn, fel bod y ddau lyn yn dwyn enwau’r ddau ŵr sanctaidd.[[cite:f26a-lewis-llanberis]]",
+        "Islaw’r eglwys gorwedd y ddau lyn sy’n gwneud y dyffryn yn enwog. Mae Llyn Peris, y llyn uchaf, tua milltir o hyd a chwarter milltir o led; mae Llyn Padarn, yr isaf, tua dwy filltir o hyd a hanner milltir o led, a gwddf cul o dir dim ond dau gan llath o led sydd rhyngddynt. Ysgrifennodd Lewis y dywedid i Peris fyw yn y lle tawel hwn gyda Phadarn, meudwy yr oedd ei gell mewn dôl rhwng Castell Dolbadarn a hen Westy Dolbadarn, fel bod y ddau lyn yn dwyn enwau’r ddau ŵr sanctaidd.[[cite:f26a-lewis-llanberis]]",
         "Roedd y plwyf yn eang a gwyllt. Roedd hanner yr Wyddfa ynddo, a rhedai’r dyffryn cul am bum milltir rhwng mynyddoedd yr oedd eu copaon yn aml yn y cymylau. Roedd dolydd breision ar lawr y dyffryn, ond dim mwy nag wyth deg neu gant o erwau o dir âr, a cheirch oedd yr unig ŷd a dyfai’r bobl.[[cite:f26a-lewis-llanberis]]",
         "## Chwarelwyr Llanberis",
         "Erbyn dydd Lewis roedd dyffryn y sant wedi troi’n ddyffryn llechi. Rhoddai chwarel fawr Dinorwig, ar draws y ffin rhwng Llanberis a Llanddeiniolen, waith i tua dwy fil o ddynion ac anfonai allan bron gan mil o dunelli o lechi’r flwyddyn, mewn naw lliw gwahanol. Rhedai rheilffordd o tua wyth milltir, a godwyd yn 1843, ar hyd glan y llynnoedd i gario’r llechi i lawr at y Fenai.[[cite:f26a-lewis-llanberis]]",
