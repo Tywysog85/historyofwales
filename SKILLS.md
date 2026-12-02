@@ -101,6 +101,12 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 
 ## New skills
 - **Pages read like a book (2 Dec 2026):** growth top-ups (`src/five_*.py` ADD) are added after a story's ending, so pages end and restart. When growing a page, weave the top-up into the story in date order (fewest chapters, linking sentences) and remove its ADD entry; Rhys ap Maredudd (`person_long_glyndwr_c.py`) is the model. `prose()` in build.py now moves an opening "||" facts table to the end ("At a Glance"/"Yn Gryno") and gathers "->" buttons into one row after the story; contents boxes start folded.
+
+### Pictures sharp on the wide PC page (2 Dec 2026)
+- Since the wide-page rule, figures fill ~1,184 px on a computer: `FIG_SIZES` (build.py) and `WIDEST` (src/sharp.py) must match that, or the browser picks the 600 px copy and stretches it.
+- Portrait figures on a computer show whole at their own shape, max 34rem tall, never above real size (`src/extra.css`); phones keep 4:5.
+- A person's in-text picture is hidden on computers whenever it is the same as the page-top picture (`top_dup`). Lead story cards ask for the big copy (`LEAD_SIZES`).
+- Check: Playwright, compare the file's real width with the drawn width (`getBoundingClientRect`); under ~0.8 looks soft.
 - **Growing long reads to ten minutes (2 Dec 2026):** `src/story_ten.py` loads every `src/story_ten_*.py` (`ADD["<story id>"]=dict(en,cy)`, `CITES`) and slots the lines in before the page's "Reading More" heading in both languages, then lifts `mins` to at least 10. Hooked at the end of `features.py`; cites in `cites.py`. Measure with `short_reads.words()` on `_site/en/long-reads/<id>.html` (2,200+ = ten minutes). Grown pages keep their old Listen audio until re-recorded.
 ### A Welsh place name slips onto an English page (2 Dec 2026)
 The build only swaps names listed in `NAMES` in `src/placename_rule.py`. When Ifan spots one (Rhaeadr on Wallace's page), add the pair there, plus any similar towns, and rebuild: every English page follows. Check new pairs for waterfalls or names that share a word (bare "Rhaeadr" means "waterfall": `Pistyll Rhaeadr`, `Rhaeadr Rwst` keep theirs). Grep `_site/en` for "English [A-Z]" pairs to catch false swaps.
