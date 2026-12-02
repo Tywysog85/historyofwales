@@ -624,7 +624,7 @@ INTRO["y-gofeisws-byd"] = dict(at=12, en=[
     "Mae enw Taliesin ar y llyfr am mai ef oedd y bardd enwocaf a fu gan y Cymry erioed. Gosododd Syr Ifor Williams, yn ysgrifennu yn y Bywgraffiadur, ef yn ail hanner y chweched ganrif, yn gyfoeswr ag Aneirin, bardd y Gododdin.[[cite:g2a-dwb-taliesin]]",
     "Barnodd Williams mai tua dwsin o gerddi hŷn y llyfr sydd agosaf at waith Taliesin ei hun: cerddi i Urien a’i fab Owain, a moliant i Wallawg ap Lleenawg ac i Gynan Garwyn ap Brochfael.[[cite:g2a-dwb-taliesin]] Daeth y gweddill, fel y gân hon i Alecsander, gan feirdd oesoedd diweddarach, a ganai yn ei enw am fod ei enw iddynt hwy yn golygu barddoniaeth ei hun.",
     "Nododd hefyd i Daliesin storïau diweddarach Cymru, y bachgen Gwion Bach a aileni o bair Ceridwen yn faban â thalcen disglair, ddod yn fwy adnabyddus fyth na bardd llys Urien.[[cite:g2a-dwb-taliesin]] Trodd yr Arglwyddes Charlotte Guest y stori honno i’r Saesneg yn ei Mabinogion.[[cite:g2a-dwb-taliesin]] Rhyngddynt, bardd yr Hen Ogledd a Thaliesin y storïau a gadwodd y llyfr bychan hwn yn fyw.",
-    "Bu enw Taliesin fyw mewn rhyddiaith yn ogystal ag mewn cerdd. Mae cronicl chwe oes Elis Gruffydd, a ysgrifennwyd yng Nghalais tua 1550 hyd 1552, yn tynnu ar gorff unigryw o draddodiad Cymraeg am Daliesin a Myrddin, a dyna un rheswm y’i gosodwyd ar Gofrestr Cof y Byd y DU yn 2018.[[cite:g2a-unesco-elis]]",
+    "Bu enw Taliesin fyw mewn rhyddiaith yn ogystal â mewn cerdd. Mae cronicl chwe oes Elis Gruffydd, a ysgrifennwyd yng Nghalais tua 1550 hyd 1552, yn tynnu ar gorff unigryw o draddodiad Cymraeg am Daliesin a Myrddin, a dyna un rheswm y’i gosodwyd ar Gofrestr Cof y Byd y DU yn 2018.[[cite:g2a-unesco-elis]]",
 ])
 
 

@@ -1003,7 +1003,7 @@ ADD["battle:crecy"] = dict(
     cy=[
         "## Syr Rhys ap Gruffudd",
         "Nid Hywel y Fwyall oedd yr unig gapten Cymreig ar y maes. Roedd y mwyaf o fonedd Cymru yn ei oes, Rhys ap Gruffudd, yno hefyd. Geilw’r Bywgraffiadur ef y cyfoethocaf a’r mwyaf dylanwadol o’r bonedd brodorol yn y bedwaredd ganrif ar ddeg, gyda’i diroedd yn Llansadwrn yn y Cantref Mawr. Yn rhyfeloedd yr Alban, ac wedyn yn ymgyrchoedd Ffrainc, ef a godai ac a arweiniai wŷr ymladd de-orllewin Cymru; roedd yn ymgyrchwr gweithgar ei hun, ac yn amlycaf o holl gapteiniaid Cymru.[[cite:f26a-dwb-rhys]]",
-        "Fe’i gwnaed yn farchog rhwng Mehefin a Thachwedd 1346, efallai ar ôl Crécy, lle bu’n bresennol. O hynny ymlaen ef oedd Syr Rhys. Ni fu fyw i weld ail fuddugoliaeth fawr y deyrnasiad: bu farw yng Nghaerfyrddin ar 10 Mai 1356, ychydig fisoedd cyn Poitiers, a’i gladdu yn y dref.[[cite:f26a-dwb-rhys]]",
+        "Fe’i gwnaed yn farchog rhwng Mehefin a Thachwedd 1346, efallai ar ôl Crécy, lle bu’n bresennol. O hynny ymlaen ef oedd Syr Rhys. Ni fu fyw i weld ail fuddugoliaeth fawr y teyrnasiad: bu farw yng Nghaerfyrddin ar 10 Mai 1356, ychydig fisoedd cyn Poitiers, a’i gladdu yn y dref.[[cite:f26a-dwb-rhys]]",
         "## Cofio gan y beirdd",
         "Roedd beirdd Cymru’n ei adnabod yn dda. Mae Dafydd ap Gwilym, mab cefnder i’w fam, yn cyfeirio at Syr Rhys mewn cerdd a wnaed tua 1346, union flwyddyn Crécy.[[cite:f26a-dwb-rhys]] Pan fu farw, canodd Iolo Goch ei farwnad, gan ddisgrifio’r angladd yng Nghaerfyrddin yn 1356; dyma unig gerdd Iolo i uchelwr o’r de sydd wedi goroesi. Ymhyfrydai Iolo, medd y Bywgraffiadur, yng nghampau milwrol ei noddwyr, a chanodd hyd yn oed i’r Brenin Edward III ei hun.[[cite:g46-dwb-iolo]]",
         "Drwy fab Syr Rhys, Syr Rhys yr ieuengaf, aeth stadau mawr y teulu i lawr y cenedlaethau, nes dod maes o law i Syr Rhys ap Thomas, a safai wrth ochr Harri Tudur yn Bosworth.[[cite:f26a-dwb-rhys]]",
@@ -1068,7 +1068,7 @@ ADD["person:cynfarch-oer"] = dict(
     ],
     cy=[
         "## Nyfain ferch Brychan",
-        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal ag mewn enwau, a chofiai traddodiad Cymru deulu Cynfarch hefyd. Ei wraig, medd yr achau, oedd Nyfain ferch Brychan, a hi oedd mam Urien a’i chwaer Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru deulu Cynfarch hefyd. Ei wraig, medd yr achau, oedd Nyfain ferch Brychan, a hi oedd mam Urien a’i chwaer Efrddyl.[[cite:f26a-wcd-cynfarch]]",
         "Mae triawd, un o’r hen grwpiau o dri y cedwid dysg Cymru ynddynt, yn ei henwi ymhlith ‘Tri Gwyndorllwyth’ Ynys Prydain, gan iddi esgor ar efeilliaid, Urien ac Efrddyl. Dyna’r fersiwn yn llawysgrif Peniarth 50. Gwna fersiwn Peniarth 47 hwy’n dripledi, Urien, Llew ac Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Pedwar mab yn Hanesyn Hen",
         "Rhydd hen dract arall, Hanesyn Hen, bedwar mab i Gynfarch: Llew, Arawn, Urien ac Anarawn, a elwir yn ‘archesgob Llydaw’. Roedd Cynfarch hefyd yn dad i ferch, Enynny.[[cite:f26a-wcd-cynfarch]]",

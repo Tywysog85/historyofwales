@@ -173,7 +173,7 @@ _c("f3c-lloyd-montgomery", ("Lloyd", "Lloyd"),
     "instalments; since the coming of the Normans no Welsh prince had attained such a height of authority and landed "
     "influence; Llywelyn the Great had held Cardigan and Montgomery but had no such position along the southern march from "
     "Kerry to Crickhowell.",
-    "Yn hydref 1267 daeth rhyfel yr un flynedd ar ddeg i ben: cytunodd Harri III a’r Cardinal Ottobon yn Amwythig, wedi mis "
+    "Yn hydref 1267 daeth rhyfel yr un mlynedd ar ddeg i ben: cytunodd Harri III a’r Cardinal Ottobon yn Amwythig, wedi mis "
     "o drafod, ar 25 Medi i delerau a fodlonai Lywelyn; ar y 29ain gwnaeth tywysog Cymru wrogaeth a thyngu llw yn Rhyd "
     "Chwima, rhyd Trefaldwyn, a chyhoeddodd Ottobon, yn llawenhau wrth gymodi â’r ‘aelod mawr a nerthol hwn o deyrnas "
     "Lloegr’, ddogfen o’r cytundeb; roedd y cytundeb yn ‘fuddugoliaeth hynod’, heb fod ymhell y tu ôl i Gytundeb Pipton; "

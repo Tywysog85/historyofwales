@@ -56,7 +56,7 @@ CITES["rp-her-penygaer"] = src(
     "masonry of large blocks; outside the outer rampart on the south and west two areas set with pointed stones to form a "
     "chevaux-de-frise; the foundations of twelve huts inside.",
     "Caer gref ei muriau 1,247 troedfedd uwchben y môr; y rhagfur mewnol tua 15 troedfedd o drwch, o rwbel wedi’i wynebu "
-    "â gwaith maen sych o flociau mawr; y tu allan i’r rhagfur allanol ar y de a’r gorllewin, dau lain wedi’u gosod â "
+    "â gwaith maen sych o flociau mawr; y tu allan i’r rhagfur allanol ar y de a’r gorllewin, dwy lain wedi’u gosod â "
     "cherrig pigfain yn chevaux-de-frise; sylfeini deuddeg cwt y tu mewn.",
     url="https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT663")
 

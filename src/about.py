@@ -200,7 +200,7 @@ def about_page():
     facts = [(f"{len(D.EVENTS):,}", "events on the timeline", "o ddigwyddiadau ar y llinell amser"),
              (f"{len(D.PEOPLE):,}", "people", "o bobl"), (f"{len(D.PLACES):,}", "historic places", "o leoedd hanesyddol"),
              (f"{len(F.STORIES):,}", "long reads", "o erthyglau"), (f"{len(F.LEGENDS):,}", "legends", "o chwedlau"),
-             ("2", "languages, every page", "iaith, ar bob tudalen")]
+             ("2", "languages: English and Cymraeg", "iaith: Cymraeg a Saesneg")]
     facts_html = '<ul class="about-facts">' + "".join(f'<li><b>{n}</b><span>{bi(a, b)}</span></li>' for n, a, b in facts) + "</ul>"
 
     what = g["paras"](

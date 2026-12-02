@@ -199,7 +199,7 @@ ADD["event:The New Testament in Welsh"] = dict(
         "gyfnod.[[cite:f23a-dwb-salesbury]]",
         "## Deddf 1563",
         "Dan Elisabeth daeth yr alltudion adref, ac yn 1563 cyfarfu ugain o esgobion Protestannaidd mewn Confocasiwn i "
-        "lunio eglwys y deyrnasiad newydd. Roedd Richard Davies, esgob Tyddewi, yn un ohonynt. Yr un flwyddyn gorchmynnodd "
+        "lunio eglwys y teyrnasiad newydd. Roedd Richard Davies, esgob Tyddewi, yn un ohonynt. Yr un flwyddyn gorchmynnodd "
         "Deddf i esgobion Cymru a Henffordd sicrhau bod y Beibl a’r Llyfr Gweddi Gyffredin yn cael eu troi i’r Gymraeg a’u "
         "rhoi ar gael yn eglwysi eu hesgobaethau.[[cite:f23a-nc-1567nt]]",
         "Nid caniatáu Beibl Cymraeg yn unig a wnâi’r Ddeddf; roedd yn ei orchymyn. Ac enwyd Henffordd ochr yn ochr â’r "
@@ -876,7 +876,7 @@ ADD["event:Victory at Rhyd-y-groes"] = dict(
         "Mae Breuddwyd Rhonabwy yn gosod y rhyd ger Gungrog a Chefn Digoll, a chan fod y frwydr ar Hafren, gwrthododd Lloyd "
         "le o’r un enw i’r dwyrain o Ffordun. Dangosodd hefyd pam na allai’r frwydr fod wedi’i hymladd yn Upton on Severn, "
         "ymhell yn Lloegr, fel yr awgrymwyd unwaith.[[cite:f23a-lloyd2-ford]]",
-        "Gosododd Lloyd y cofnod Cymraeg ochr yn ochr â’r rhai Saesneg: llawysgrif C Cronicl yr Eingl-Sacsoniaid dan 1039, cartwlari Heming o Gaerwrangon, a chronicl Florence o Gaerwrangon, a roes y frwydr dan 1052 ac y credai Lloyd fod ei eiriau ‘per insidias’, drwy ystryw, yn bwysig. I drefn y deyrnasiad dilynodd y blwyddnodion Cymreig, a rhybuddiodd ei ddarllenwyr fod y cronicl Brenhinedd y Saesson ddwy flynedd ar ei hôl hi.[[cite:f23a-lloyd2-ford]]",
+        "Gosododd Lloyd y cofnod Cymraeg ochr yn ochr â’r rhai Saesneg: llawysgrif C Cronicl yr Eingl-Sacsoniaid dan 1039, cartwlari Heming o Gaerwrangon, a chronicl Florence o Gaerwrangon, a roes y frwydr dan 1052 ac y credai Lloyd fod ei eiriau ‘per insidias’, drwy ystryw, yn bwysig. I drefn y teyrnasiad dilynodd y blwyddnodion Cymreig, a rhybuddiodd ei ddarllenwyr fod y cronicl Brenhinedd y Saesson ddwy flynedd ar ei hôl hi.[[cite:f23a-lloyd2-ford]]",
         "## Grym newydd yng Nghymru",
         "Beth bynnag am yr union fan, nid oedd gan Lloyd amheuaeth beth oedd ystyr y fuddugoliaeth. Ni chafodd byddin Mersia "
         "rybudd o ddyfodiad Gruffudd, a thrawyd yr ergyd gyda’r fath hyfdra ac egni nes iddi ‘draw attention at once to the "

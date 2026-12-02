@@ -31,7 +31,7 @@ PAGE_PICS = {"place-slate-museum.html": "g:indu-gilfach-ddu", "place-national-mu
              "museums.html": "g:buil-national-museum"}
 
 # More museums (1 December 2026, Ifan: "Do these now to get them done"): the Roman Legion Museum, Swansea Museum and Tenby
-# Museum (text in src/place_long_industrial_g.py), the National Library and Oriel Ynys Môn (src/place_long_modern_e.py).
+# Museum (text in src/place_long_industrial_g.py), the National Library and Oriel Môn (src/place_long_modern_e.py).
 # Each text file ends with ROWS, the short data for the map, the links, the people and the picture; it is wired in here.
 import place_long_industrial_g as _MI
 import place_long_modern_e as _MM

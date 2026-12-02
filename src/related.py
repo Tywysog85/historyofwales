@@ -61,6 +61,7 @@ RELATED = {
     "welsh-names-return": ["place-names-2026", "welsh-revival", "language"],
     "iolo": ["coelbren", "druids", "writers"],
     "coelbren": ["iolo", "wilson-blackett", "writers"],
+    "was-iolo-a-forger": ["iolo", "coelbren", "eisteddfod"],
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
@@ -255,6 +256,7 @@ STORY_SUBJECTS = {
     "welsh-names-return": ["language", "modern"],
     "iolo": ["books", "language"],
     "coelbren": ["books", "language"],
+    "was-iolo-a-forger": ["books", "language"],
     "industry": ["industry"],
     "coal": ["industry"],
     "merthyr-rising": ["industry", "modern"],

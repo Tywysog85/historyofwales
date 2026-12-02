@@ -9,7 +9,8 @@
 #   "|| Left | Right"       a row of a two-column table (rows next to each other make one table)
 
 STORY = dict(id="iolo", era="industrial", art="gorsedd", mins=12,
-  links=[("story-coelbren.html", "Coelbren y Beirdd: the letters cut on wood", "Coelbren y Beirdd: y llythrennau a dorrwyd ar bren"),
+  links=[("story-was-iolo-a-forger.html", "Was Iolo Morganwg really a forger? Both sides of the debate", "Ai ffugiwr oedd Iolo Morganwg? Dwy ochr y ddadl"),
+         ("story-coelbren.html", "Coelbren y Beirdd: the letters cut on wood", "Coelbren y Beirdd: y llythrennau a dorrwyd ar bren"),
          ("story-wilson-blackett.html", "Alan Wilson and Baram Blackett, champions of the Coelbren", "Alan Wilson a Baram Blackett, pleidwyr y Coelbren"),
          ("story-madog.html", "Prince Madog’s voyage to America, and the Welsh Indians", "Mordaith y Tywysog Madog i America, a’r Indiaid Cymreig"),
          ("story-bran.html", "Brân Fendigaid, who brought the faith from Rome", "Bendigeidfran, a ddaeth â’r ffydd o Rufain")],

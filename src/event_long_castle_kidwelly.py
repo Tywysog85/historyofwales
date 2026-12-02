@@ -156,7 +156,7 @@ LONG["Gwenllian and the Great Revolt"] = dict(
         "## Yr hyn a enillodd y gwrthryfel",
         "Mewn dwy flynedd roedd y Cymry wedi trechu llu Normanaidd yng Ngŵyr, lladd arglwydd Ceredigion, chwalu arglwyddi’r gorllewin yng Nghrug Mawr, llosgi castell ar ôl castell, gyrru dwy ymgyrch frenhinol yn ôl o’r ffin, cipio Caerfyrddin a rhannu Ceredigion rhyngddynt. Dywed Cadw am Wenllian, y dechreuodd ei hymdaith y cyfan, i’w mab yr Arglwydd Rhys barhau’r frwydr.[[cite:g04-cadw-gwenllian]]",
         "Parhaodd ef hi hyd y diwedd. Rheolodd Rhys ap Gruffudd, yn bedair blwydd oed pan fu farw ei dad, Ddeheubarth am ddwy flynedd a deugain, ac yn 1190 cipiodd Gydweli ei hun ac ailgodi’r gaer lle syrthiodd ei fam.[[cite:pm-rhys-dwb,kw-lloyd-1190]]",
-        "Daliodd llinach Gruffudd ap Cynan Wynedd, a daeth Owain, a alwodd y cronicl yn un o’r dau lew dewr, yn frenin arni y flwyddyn y bu farw ei dad.[[cite:kw-brut-1135,k3-gcynan-dwb]] Mae Cadw yn cofio Gwenllian fel symbol grymus o wrthsafiad, dycnwch ac arweiniad.[[cite:g04-cadw-gwenllian]]",
+        "Daliodd llinach Gruffudd ap Cynan Wynedd, a daeth Owain, a alwodd y cronicl yn un o’r ddau lew dewr, yn frenin arni y flwyddyn y bu farw ei dad.[[cite:kw-brut-1135,k3-gcynan-dwb]] Mae Cadw yn cofio Gwenllian fel symbol grymus o wrthsafiad, dycnwch ac arweiniad.[[cite:g04-cadw-gwenllian]]",
         "## Rhagor am y gwrthryfel",
         "-> person-gwenllian.html | Gwenllian ferch Gruffudd",
         "-> battle-maes-gwenllian.html | Brwydr Maes Gwenllian, 1136",

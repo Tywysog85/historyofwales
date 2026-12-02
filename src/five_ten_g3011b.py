@@ -1010,7 +1010,7 @@ ADD["person:robert-jones-surgeon"] = dict(
         "Roedd y cynllun a dyfodd ohono’n syml. Roedd Cymru a Lloegr i’w rhannu’n ddosbarthiadau can milltir neu lai ar eu "
         "traws, pob un ag ysbyty orthopedig awyr agored llawn offer yn y wlad yn ei ganol a chlinigau ar wasgar o’i amgylch. Nid "
         "oedd angen i’r adeiladau fod yn fwy na chytiau. Yr hyn oedd yn bwysig oedd bod yr ysbytai’n lleoedd hapus, yn "
-        "ganolfannau chwarae a chrefftau, lle gallai’r plant dyfu mewn hyder yn ogystal ag mewn nerth.[[cite:tg3011b-watson-wales]]",
+        "ganolfannau chwarae a chrefftau, lle gallai’r plant dyfu mewn hyder yn ogystal â mewn nerth.[[cite:tg3011b-watson-wales]]",
         "## Anrhydedd yn ei wlad ei hun",
         "Pan urddwyd ef yn farchog, anrhydeddodd ei wlad ei hun ef hefyd. Wrth ei gyflwyno am radd Doethur mewn Gwyddoniaeth "
         "yng Ngholeg Prifysgol Gogledd Cymru, cofiodd yr Athro Phillips fod marchogion gynt wedi tyngu na thynnent gleddyf ond "
