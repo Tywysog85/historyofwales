@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### The "minute read" label counts only the story (2 Dec 2026)
+On person, event and battle pages the label is `minutes()` in `src/person_long.py` / `event_long.py` / `battle_long.py`: English story words only (no cites, no `!!` lines) / 220. A page can be 2,500 words in `short_reads` and still say "8 minute read". For a 10+ label the story needs about 2,100+ words; check with `PRL.minutes()` after `PRL.grow(...)` as in build.py.
 
 ### A failed build stops the publish (2 Dec 2026)
 If merged work isn't live, build `origin/main` first. Monthly `fetch_sources.py` once dropped links and stopped `person_long`: restore from `git show <commit>~1:src/source_links.json` (the tool now keeps old links).

@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Iolo Morganwg, Rhodri Mawr, Dewi Sant and the Charm to Gwyn ap Nudd, told in full", "Iolo Morganwg, Rhodri Mawr, Dewi Sant a’r Swyn i Wyn ap Nudd, yn llawn",
+     "Longer reads in English and Cymraeg: Iolo the stonemason, bard and Unitarian, from Cowbridge to the Gorsedd; Rhodri Mawr and the court of Merfyn; the kings who came to Dewi’s shrine; and a full introduction to the old charm to Gwyn ap Nudd, from Culhwch and Olwen to Glastonbury Tor.",
+     "Darlleniadau hwy yn Saesneg a Chymraeg: Iolo y saer maen, y bardd a’r Undodwr, o’r Bont-faen i’r Orsedd; Rhodri Mawr a llys Merfyn; y brenhinoedd a ddaeth i greirfa Dewi; a chyflwyniad llawn i’r hen swyn i Wyn ap Nudd, o Gulhwch ac Olwen i Ynys Wydrin.",
+     "person-iolo-morganwg.html"),
     ("2026-12-02", "Ceri Richards, painter of music and of Dylan’s poems, told in full", "Ceri Richards, arlunydd cerddoriaeth a cherddi Dylan, yn llawn",
      "A ten-minute read in English and Cymraeg: the choirmaster’s son from Dunvant, his one meeting with Dylan Thomas at Laugharne, the Sunken Cathedral paintings, the sets for Noye’s Fludde, and his windows at Derby and Liverpool.",
      "Darlleniad deg munud yn Saesneg a Chymraeg: mab yr arweinydd côr o Dre-gŵyr, ei unig gyfarfod â Dylan Thomas yn Nhalacharn, lluniau’r Eglwys Gadeiriol Danfor, y setiau i Noye’s Fludde, a’i ffenestri yn Derby a Lerpwl.",
