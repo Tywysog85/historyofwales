@@ -56950,6 +56950,41 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 5755809
+  },
+  "cy": {
+   "file": "was-iolo-a-forger-cy.m4a",
+   "release": "listen",
+   "secs": 1554.9,
+   "marks": [
+    133.89,
+    175.02,
+    199.28,
+    236.75,
+    281.06,
+    316.83,
+    338.09,
+    361.67,
+    395.75,
+    609.13,
+    689.72,
+    699.12,
+    763.85,
+    825.92,
+    868.23,
+    924.65,
+    970.96,
+    1056.7,
+    1089.65,
+    1292.76,
+    1366.21,
+    1484.1
+   ],
+   "hash": "7f8a8cf0ae40",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 6369903
   }
  },
  "welsh-at-cassino": {
@@ -57112,7 +57147,7 @@
   "cy": {
    "file": "welsh-names-return-cy.m4a",
    "release": "listen",
-   "secs": 845.4,
+   "secs": 992.8,
    "marks": [
     113.38,
     190.84,
@@ -57120,19 +57155,21 @@
     421.49,
     497.84,
     640.47,
-    779.25
+    779.25,
+    840.99,
+    912.31
    ],
-   "hash": "59970190847d",
+   "hash": "4604851bc91b",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3424120
+   "bytes": 4073028
   },
   "en": {
    "file": "welsh-names-return-en.m4a",
    "release": "listen",
-   "secs": 711.7,
+   "secs": 838.8,
    "marks": [
     98.22,
     167.09,
@@ -57140,14 +57177,16 @@
     358.38,
     424.44,
     543.76,
-    654.36
+    654.36,
+    707.49,
+    768.15
    ],
-   "hash": "585fc5fd08ce",
+   "hash": "840088493ef7",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 2966913
+   "bytes": 3629596
   }
  },
  "welsh-not": {
