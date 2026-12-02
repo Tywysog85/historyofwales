@@ -36,7 +36,7 @@ FILES.append(importlib.import_module("person_long_boxers_d"))  # Enzo Maccarinel
 FILES.append(importlib.import_module("person_long_boxers_e"))  # Gavin Rees, Lee Selby, Joe Cordina, Jay Harris, Liam Williams
 FILES.append(importlib.import_module("person_long_five"))  # Lord Davies, Gwilym Davies, Thomas Jones (Khasi), Geraint H. Jenkins
 FILES.append(importlib.import_module("person_long_eight"))  # the eight new people of the week of 30 Nov 2026 (src/eightpeople.py)
-for _e8 in ("eight_a", "eight_b", "eight_c"):  # the other eight new people, 30 Nov 2026: text in the same file as the entries
+for _e8 in ("eight_a", "eight_b", "eight_c", "maredudd_rg"):  # the other eight new people, 30 Nov 2026: text in the same file as the entries
     FILES.append(importlib.import_module(_e8))
 for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones, Rachel Jenkins, Edwyn Cynrig Roberts, Love Jones-Parry
     try:

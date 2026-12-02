@@ -402,6 +402,7 @@ LONG["dinefwr"] = dict(
         "-> battle-coed-llathen-and-cymerau.html | Coed Llathen and Cymerau, 1257",
         "-> event-the-rising-of-rhys-ap-maredudd.html | The rising of Rhys ap Maredudd, 1287",
         "-> person-rhys-gryg.html | Rhys Gryg, builder of the round tower",
+        "-> person-maredudd-ap-rhys-gryg.html | Maredudd ap Rhys Gryg, victor of Cymerau",
     ],
     cy=[
         "Saif Castell Dinefwr ar graig uchel uwchben afon Tywi, filltir i’r gorllewin o Landeilo, yn edrych i lawr dyffryn a fu’n galon i’r de-orllewin ers dros fil o flynyddoedd. Mae traddodiad Cymru yn ei gyfrif yn un o dri phrif lys Cymru. Enwodd cyfraith Hywel Dda ei arglwydd, gwnaeth yr Arglwydd Rhys ef yn eiddo iddo’i hun, a daeth ei ddisgynyddion yn ôl i fyw wrth ei ymyl am dri chan mlynedd. Dyma stori llys y de, o feibion Rhodri Mawr hyd y parc y mae ymwelwyr yn cerdded ynddo heddiw.[[cite:lp-dinefwr-coflein,g45-lloyd1-owain,dn-nt-history]]",
@@ -474,5 +475,6 @@ LONG["dinefwr"] = dict(
         "-> battle-coed-llathen-and-cymerau.html | Coed Llathen a Chymerau, 1257",
         "-> event-the-rising-of-rhys-ap-maredudd.html | Gwrthryfel Rhys ap Maredudd, 1287",
         "-> person-rhys-gryg.html | Rhys Gryg, adeiladydd y tŵr crwn",
+        "-> person-maredudd-ap-rhys-gryg.html | Maredudd ap Rhys Gryg, buddugwr Cymerau",
     ],
 )
