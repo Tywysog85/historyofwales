@@ -377,7 +377,8 @@
  },
  "event:investiture-at-caernarfon": {
   "cy": "Castell Caernarfon",
-  "britannica": "https://www.britannica.com/place/Caernarfon-Castle"
+  "britannica": "https://www.britannica.com/place/Caernarfon-Castle",
+  "coflein": "https://coflein.gov.uk/en/site/95318"
  },
  "event:iron-at-merthyr": {
   "cy": "Gwaith Haearn Dowlais"
@@ -604,11 +605,13 @@
  },
  "event:pontcysyllte-opens": {
   "cy": "Dyfrbont Pontcysyllte",
-  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct"
+  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct",
+  "coflein": "https://coflein.gov.uk/en/site/34410"
  },
  "event:pontcysyllte-world-heritage": {
   "cy": "Dyfrbont Pontcysyllte",
-  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct"
+  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct",
+  "coflein": "https://coflein.gov.uk/en/site/34410"
  },
  "event:prince-of-wales": {
   "cy": "Tywysog Cymru",
@@ -803,14 +806,16 @@
   "britannica": "https://www.britannica.com/topic/The-Book-of-Taliesin"
  },
  "event:the-book-of-the-three-birds": {
-  "cy": "Morgan Llwyd"
+  "cy": "Morgan Llwyd",
+  "britannica": "https://www.britannica.com/biography/Morgan-Llwyd"
  },
  "event:the-bretons-at-the-gorsedd": {
   "cy": "Goursez Vreizh"
  },
  "event:the-britannia-bridge": {
   "cy": "Pont Britannia",
-  "britannica": "https://www.britannica.com/topic/Britannia-Bridge"
+  "britannica": "https://www.britannica.com/topic/Britannia-Bridge",
+  "coflein": "https://coflein.gov.uk/en/site/34614"
  },
  "event:the-caergwrle-bowl": {
   "cy": "Cawg Caergwrle"
@@ -885,7 +890,8 @@
   "britannica": "https://www.britannica.com/topic/South-Wales-Miners-Federation"
  },
  "event:the-ffestiniog-railway-carries-passengers": {
-  "cy": "Rheilffordd Ffestiniog"
+  "cy": "Rheilffordd Ffestiniog",
+  "coflein": "https://coflein.gov.uk/en/site/34660"
  },
  "event:the-ffestiniog-railway-opens": {
   "cy": "Rheilffordd Ffestiniog"
@@ -971,7 +977,8 @@
  },
  "event:the-glamorganshire-canal-opens": {
   "cy": "Camlas Morgannwg",
-  "britannica": "https://www.britannica.com/topic/Glamorganshire-Canal"
+  "britannica": "https://www.britannica.com/topic/Glamorganshire-Canal",
+  "coflein": "https://coflein.gov.uk/en/site/34425"
  },
  "event:the-golden-era-begins": {
   "cy": "Pencampwriaeth y Pum Gwlad 1971"
@@ -1452,9 +1459,15 @@
   "odnb": "https://www.oxforddnb.com/view/article/11614",
   "britannica": "https://www.britannica.com/biography/Ann-Griffiths"
  },
+ "person:annie-hughes-griffiths": {
+  "dwb": "https://biography.wales/article/s14-ELLI-JAN-1873"
+ },
  "person:anthony-hopkins": {
   "cy": "Anthony Hopkins",
   "britannica": "https://www.britannica.com/biography/Anthony-Hopkins"
+ },
+ "person:arafon": {
+  "dwb": "https://biography.wales/article/s-WILL-HUG-1848"
  },
  "person:arawn": {
   "cy": "Arawn"
@@ -1951,6 +1964,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/36471",
   "britannica": "https://www.britannica.com/biography/Dylan-Thomas"
  },
+ "person:edmund-tudor": {
+  "dwb": "https://biography.wales/article/s-TUDO-EDM-1430"
+ },
  "person:edmwnd-prys": {
   "cy": "Edmwnd Prys",
   "dwb": "https://biography.wales/article/s-PRYS-EDM-1544",
@@ -2052,6 +2068,9 @@
  },
  "person:enzo-maccarinelli": {
   "cy": "Enzo Maccarinelli"
+ },
+ "person:ernest-jones": {
+  "dwb": "https://biography.wales/article/s2-JONE-ERN-1879"
  },
  "person:euddogwy": {
   "cy": "Euddogwy",
@@ -2214,6 +2233,9 @@
  },
  "person:gwenddolau": {
   "cy": "Gwenddolau"
+ },
+ "person:gwendoline-margaret-davies": {
+  "dwb": "https://biography.wales/article/s2-DAVI-ELI-1882"
  },
  "person:gwenfrewi": {
   "cy": "Gwenffrewi",
@@ -2809,6 +2831,9 @@
  "person:mark-williams-snooker": {
   "cy": "Mark J. Williams"
  },
+ "person:martin-evans": {
+  "britannica": "https://www.britannica.com/biography/Martin-Evans"
+ },
  "person:martyn-lloyd-jones": {
   "cy": "Martyn Lloyd-Jones",
   "dwb": "https://biography.wales/article/s12-LLOY-MAR-1899",
@@ -2907,7 +2932,8 @@
  "person:morgan-llwyd": {
   "cy": "Morgan Llwyd",
   "dwb": "https://biography.wales/article/s-LLWY-MOR-1619",
-  "odnb": "https://www.oxforddnb.com/view/article/16869"
+  "odnb": "https://www.oxforddnb.com/view/article/16869",
+  "britannica": "https://www.britannica.com/biography/Morgan-Llwyd"
  },
  "person:morgan-mwynfawr": {
   "cy": "Morgan Mwynfawr",
@@ -2916,7 +2942,8 @@
  },
  "person:mynyddog-mwynfawr": {
   "cy": "Mynyddog Mwynfawr",
-  "odnb": "https://www.oxforddnb.com/view/article/51402"
+  "odnb": "https://www.oxforddnb.com/view/article/51402",
+  "britannica": "https://www.britannica.com/biography/Mynyddawg-Mwynfawr"
  },
  "person:nathan-cleverly": {
   "cy": "Nathan Cleverly"
@@ -3075,6 +3102,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/74584",
   "britannica": "https://www.britannica.com/biography/R-S-Thomas"
  },
+ "person:r-w-morgan": {
+  "dwb": "https://biography.wales/article/s-MORG-WIL-1815"
+ },
  "person:r-williams-parry": {
   "cy": "Robert Williams Parry",
   "dwb": "https://biography.wales/article/s2-PARR-WIL-1884",
@@ -3221,7 +3251,8 @@
  },
  "person:roald-dahl": {
   "cy": "Roald Dahl",
-  "odnb": "https://www.oxforddnb.com/view/article/39827"
+  "odnb": "https://www.oxforddnb.com/view/article/39827",
+  "britannica": "https://www.britannica.com/biography/Roald-Dahl"
  },
  "person:rob-brydon": {
   "cy": "Rob Brydon"
@@ -3249,6 +3280,10 @@
  "person:rowan-williams": {
   "cy": "Rowan Williams",
   "britannica": "https://www.britannica.com/biography/Rowan-Williams"
+ },
+ "person:rowland-jones": {
+  "cy": "Rowland Jones",
+  "dwb": "https://biography.wales/article/s-JONE-ROW-1722"
  },
  "person:roy-jenkins": {
   "cy": "Roy Jenkins",
@@ -3661,7 +3696,8 @@
   "cy": "Bryn Celli Ddu"
  },
  "place:caerdrewyn": {
-  "cy": "Caer Drewyn"
+  "cy": "Caer Drewyn",
+  "coflein": "https://coflein.gov.uk/en/site/95431"
  },
  "place:caerffili": {
   "cy": "Castell Caerffili",
@@ -3681,7 +3717,8 @@
  "place:caernarfon": {
   "cy": "Castell Caernarfon",
   "britannica": "https://www.britannica.com/place/Caernarfon-Castle",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3814"
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3814",
+  "coflein": "https://coflein.gov.uk/en/site/95318"
  },
  "place:caerwent": {
   "cy": "Venta Silurum"
@@ -3762,7 +3799,8 @@
  },
  "place:cymer": {
   "cy": "Abaty Cymer",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738"
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738",
+  "coflein": "https://coflein.gov.uk/en/site/95420"
  },
  "place:dale": {
   "cy": "Harri VII, brenin Lloegr",
@@ -4057,7 +4095,8 @@
  "place:pontcysyllte": {
   "cy": "Dyfrbont Pontcysyllte",
   "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1601"
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1601",
+  "coflein": "https://coflein.gov.uk/en/site/34410"
  },
  "place:pontnewydd": {
   "cy": "Ogof Bontnewydd"
@@ -4075,7 +4114,8 @@
  },
  "place:rhuddlan": {
   "cy": "Castell Rhuddlan",
-  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977"
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977",
+  "coflein": "https://coflein.gov.uk/en/site/92914"
  },
  "place:segontium": {
   "cy": "Segontium"
@@ -4126,7 +4166,8 @@
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24037"
  },
  "place:tomenymur": {
-  "cy": "Tomen y Mur"
+  "cy": "Tomen y Mur",
+  "coflein": "https://coflein.gov.uk/en/site/95476"
  },
  "place:tonypandy": {
   "cy": "Terfysg Tonypandy"
