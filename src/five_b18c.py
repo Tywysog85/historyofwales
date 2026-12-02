@@ -384,7 +384,7 @@ ADD["person:phil-campbell"] = dict(
         "He became lightweight champion of Wales in 1907 and champion of the world by the summer of 1914, and he held the title until 1917.[[cite:g14-pcw-fwelsh]] Like Freddie Welsh before him, Phil Campbell took the name of Pontypridd around the world, and he stayed proud of his Welsh roots all his life.[[cite:g60-clash-campbell]]",
     ],
     cy=[
-        "## Dau gitâr o 1984",
+        "## Dwy gitâr o 1984",
         "Dechreuodd y gerddoriaeth a wnaeth Phil gyda Motörhead mewn un flwyddyn, a’i dal ar dâp bron ar unwaith. Ar 7 Mai 2026, y diwrnod a fyddai wedi bod yn ben-blwydd iddo’n chwe deg pump, nododd y band y diwrnod a rhyddhau recordiad byw a wnaed yn 1984 yn y Winter Gardens ym Margate, gyda’r Phil Campbell newydd ei recriwtio.[[cite:g60-imh-campbell]]",
         "Pan adawodd Brian Robertson yn 1983, bwriad Lemmy oedd dod o hyd i un gitarydd newydd yn unig, ond fe gadwodd Phil a Würzel ill dau.[[cite:g60-bm-campbell]] Gan fethu dewis rhyngddynt, cyflogodd y ddau, ac ymhen ychydig ddyddiau roedd y criw newydd ar y BBC.[[cite:g60-clash-campbell]] Am ugain mlynedd olaf y band Phil oedd ei unig gitarydd.[[cite:g60-bm-campbell]]",
         "## Y dref a newidiodd ei henw",

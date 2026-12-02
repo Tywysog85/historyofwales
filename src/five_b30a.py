@@ -384,7 +384,7 @@ ADD["person:llwchaiarn"] = dict(
         "from Guilsfield to Eifionydd, and Llwchaiarn himself on the banks of the Severn and on the shore of Ceredigion alike.",
     ],
     cy=[
-        "## Plwyf y sant a thref y gwlanen",
+        "## Plwyf y sant a thref y wlanen",
         "Daeth y grib uwchben Hafren lle clywodd sant Siôn Ceri’r clychau, ymhen amser, yn blwyf o amgylch tref Gymreig brysur. "
         "Mae mapiau’r Arolwg Ordnans o 1898 i 1908 yn ei henwi’n ‘Newtown (Llanfair-yn-Nghedewain)’, ym mhlwyf "
         "Llanllwchaearn.[[cite:g02-hpn-newtown]] Cyfrifodd Samuel Lewis, yn ysgrifennu yn 1849, tua 7,000 o bobl yn y Drenewydd "
@@ -519,7 +519,7 @@ ADD["person:manawydan"] = dict(
     cy=[
         "## Manawydan a Chigfa",
         "Mae ei synnwyr yn dangos gliriaf yn nyddiau caletaf y Drydedd Gainc, pan oedd y wlad hudol wedi’i adael ar ei ben ei "
-        "hun gyda Chigfa, gwraig Pryderi. Galarodd Cigfa gymaint fel nad oedd ots ganddi a fyddai byw neu farw. Dywedodd "
+        "hun gyda Chigfa, gwraig Pryderi. Galarodd Cigfa gymaint fel nad oedd ots ganddi a fyddai fyw neu farw. Dywedodd "
         "Manawydan wrthi ei bod yn anghywir i’w ofni ef, ac atebodd hithau, yn Saesneg Lady Charlotte Guest, ‘Heaven reward "
         "thee, and that is what I deemed of thee’, a chymryd calon. Aeth gydag ef yn llawen i Loegr, ond dywedodd wrtho nad oedd "
         "gwneud esgidiau’n gweddu i ŵr mor fonheddig ei dras. Pan gynllwyniodd cryddion y dref yn ei erbyn ni fynnai ymladd â "

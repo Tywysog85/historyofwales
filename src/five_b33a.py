@@ -558,7 +558,7 @@ ADD["person:howell-harris"] = dict(
     cy=[
         "## Un tymor yn Rhydychen",
         "Trefeca, y cartref a aeth yn goleg, oedd man geni Harris ei hun, ac adroddodd Samuel Lewis ei hanes yn 1849. Aeth Harris i Neuadd y Santes Fair, Rhydychen, yn 1735, ond ni arhosodd ond un tymor cyn gadael y brifysgol a mynd ar unwaith yn bregethwr teithiol. Pan ymsefydlodd o’r diwedd eto yn ei fro enedigol, roedd parch mawr iddo yno.[[cite:f33a-lewis-talgarth]]",
-        "## Y gwlanen orau yng Nghymru",
+        "## Y wlanen orau yng Nghymru",
         "Yn Nhrefeca cododd dŷ a chau digon o dir i deulu mawr, a rhoddai ei aelodau eu heiddo mewn un gronfa gyffredin er lles cyfartal pawb. Cynhelid gwasanaeth yn y capel dair gwaith y dydd, a rhwng y gwasanaethau triniai’r aelodau’r tir, gan werthu yn y farchnad yr hyn nad oedd ei angen arnynt at y gronfa gyffredin. Anfonai eu gwaith gwlân beth o’r gwlanen orau a wnaed yng Nghymru i’r wlad o amgylch ac i leoedd pell. Ar un adeg roedd cant a hanner o aelodau, heblaw plant, a Harris ei hun oedd eu caplan a’u trysorydd.[[cite:f33a-lewis-talgarth]]",
         "## Brodyr Tregunter",
         "Daeth ei frawd Thomas, wedi gwneud ei ffortiwn yn Llundain, adref, prynu hen stad Tregunter ger Talgarth a chodi tŷ newydd hardd yno; yn 1782 gadawodd arian i ddilladu deg dyn o’r plwyf bob blwyddyn. Cofir y brawd hynaf, Joseph, gan dabled yn eglwys Talgarth am ei waith gwyddonol a’i swydd yn y Bathdy.[[cite:f33a-lewis-talgarth]] Teulu o ddoniau ydoedd, a rhoddodd Howell ei ddoniau ef i ddeffro cenedl.",

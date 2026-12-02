@@ -262,7 +262,7 @@ _c("f19a-cadw-llanwnog", _CADW, "Church of St Gwynog, Llanwnog (listed building 
     "exceptional quality.",
     "Merch eglwys o’r genhedlaeth gyntaf i genhadaeth Gristnogol gynnar Llandinam; yr adeilad presennol o’r bymthegfed "
     "ganrif, a adferwyd yn 1863 gan R. K. Penson; un gell hir o gorff a changell â thyred clychau pren dros y pen "
-    "gorllewinol; croglen a llofft ragorol o ddiwedd y bymthegfed ganrif, a gyrhaeddir gan bedair gris ar ddeg o bren trwm "
+    "gorllewinol; croglen a llofft ragorol o ddiwedd y bymthegfed ganrif, a gyrhaeddir gan bedwar gris ar ddeg o bren trwm "
     "yn y mur gogleddol, â cherfio dail troellog a chreaduriaid tebyg i ddreigiau, y gorau sydd wedi goroesi yn y sir, a "
     "gofnodwyd gan y Parch. J. Parker yn 1828–32; yn y ffenestr ogleddol mae gwydr o’r bedwaredd neu’r bymthegfed ganrif, "
     "wedi’i ail-osod wedi i fom ei chwalu, gan gynnwys esgob mewn staen melyn ac arno ‘Sce ?Gynog’; claddwyd John Ceiriog "
@@ -332,7 +332,7 @@ _c("f19a-cadw-patrishow", _CADW, "Church of St Issui, Partrishow (listed buildin
     "Cysegrwyd eglwys yma tua 1060, ac efallai fod y capel gorllewinol, Eglwys y Bedd, a ailgodwyd yn rhannol, yn rhan "
     "ohoni; gweddill yr adeilad o’r bedwaredd a’r bymthegfed ganrif, â chroglen o tua 1500; adferwyd yn ofalus gan W. D. "
     "Caröe yn 1908–9; mae’r capel yn is, wedi’i osod tua’r de, â’i ddrws ei hun o’r bedwaredd ganrif ar ddeg, allor garreg "
-    "o gyfnod cyn y Diwygiad a chilfach â phen pumdalen, a gyrhaeddir gan ddwy ris, ar gyfer delw; y tu allan i’r porth "
+    "o gyfnod cyn y Diwygiad a chilfach â phen pumdalen, a gyrhaeddir gan ddau ris, ar gyfer delw; y tu allan i’r porth "
     "mae mainc garreg yn wynebu croes bregethu; allorau carreg o gyfnod cyn y Diwygiad â chroesau cysegru o boptu bwa’r "
     "gangell, a chodwyd y groglen o arddull y Gororau drostynt, a’i hadfer yn rhannol yn 1908–9: mae tair rhes o ddail "
     "wedi’u cerfio ar ei thrawst, a’r uchaf yn winwydden â gwiber ar bob pen yn cnoi’r dail, ac mae canllaw’r llofft o "
@@ -662,7 +662,7 @@ ADD["person:gwynog"] = dict(
         "## Yr eglwys dan Allt Wnog",
         "Mae eglwys Gwynog yn Llanwnog yn hen. Fe’i henwir yn Nhrethiad Norwich 1254 fel ‘capella de Lanwennic’, ac mae ei mynwent a fu unwaith yn grwn yn awgrymu dechreuad yn yr Oesoedd Canol cynnar; dywedir iddi gael ei sefydlu yn y chweched ganrif yn ferch eglwys i Landinam.[[cite:f19a-cpat-llanwnog]]",
         "O’r bymthegfed ganrif yn bennaf y mae’r adeilad heddiw. Un gell hir ydyw, o gorff a changell, a adferwyd yn 1863 gan R. K. Penson, â thyred clychau pren dros ei phen gorllewinol, a dywedir i rai o’i cherrig tywodfaen coch ddod o’r safle Rhufeinig yng Nghaersŵs.[[cite:f19a-cadw-llanwnog,f19a-cpat-llanwnog]]",
-        "Ei thrysor mawr yw croglen a llofft o ddiwedd y bymthegfed ganrif, y gorau sydd wedi goroesi ym Maldwyn, wedi’u cerfio â dail troellog a chreaduriaid tebyg i ddreigiau, a gyrhaeddir gan bedair gris ar ddeg o bren trwm wedi’u gosod yn y mur gogleddol.[[cite:f19a-cadw-llanwnog]]",
+        "Ei thrysor mawr yw croglen a llofft o ddiwedd y bymthegfed ganrif, y gorau sydd wedi goroesi ym Maldwyn, wedi’u cerfio â dail troellog a chreaduriaid tebyg i ddreigiau, a gyrhaeddir gan bedwar gris ar ddeg o bren trwm wedi’u gosod yn y mur gogleddol.[[cite:f19a-cadw-llanwnog]]",
         "Yn ei ffenestr ogleddol, wedi’i hail-osod wedi i fom ei chwalu, mae hen wydr yr esgob ag enw Gwynog arno. Yn y fynwent gorwedd John Ceiriog Hughes, y bardd telynegol, a fu’n rheoli Rheilffordd y Fan yng Nghaersŵs.[[cite:f19a-cadw-llanwnog]]",
         "## Caersŵs a’r ffyrdd Rhufeinig",
         "Bu’r tir a ddewisodd Gwynog yn bwysig ymhell cyn ei amser. Mae Lloyd yn cyfrif Caersŵs ymhlith y caerau Rhufeinig a warchodai Ordoficiaid canolbarth Cymru, y wlad a ddaeth yn Bowys oes ddiweddarach.[[cite:g43-lloyd-ordovices]] Rhedai ffyrdd Rhufeinig o Gaersŵs tua’r dwyrain i’r Gaer ger Trefaldwyn a thua’r gogledd am Gaer.[[cite:f15c-lewis-newtown,f1b-lewis-llanfihangel]]",
@@ -873,7 +873,7 @@ ADD["person:isho"] = dict(
     cy=[
         "## Eglwys y Bedd",
         "Mae dwy ran i’r eglwys uwchben Nant Mair. Yn ei phen gorllewinol, yn is na’r corff ac ychydig tua’r de, mae capel â’i ddrws ei hun, a elwir yn Eglwys y Bedd.[[cite:f19a-cadw-patrishow]]",
-        "Mae Coflein yn cofnodi y gallai darnau o eglwys o’r unfed ganrif ar ddeg oroesi yn y capel hwn, sy’n dal creirfa Isho a chwe chroes gysegru.[[cite:oc-part-coflein]] Yn ei ben dwyreiniol mae hen allor garreg, a’r tu wrthi gilfach â phen pumdalen, a gyrhaeddir gan ddwy ris ac a wnaed i ddal delw.[[cite:f19a-cadw-patrishow]]",
+        "Mae Coflein yn cofnodi y gallai darnau o eglwys o’r unfed ganrif ar ddeg oroesi yn y capel hwn, sy’n dal creirfa Isho a chwe chroes gysegru.[[cite:oc-part-coflein]] Yn ei ben dwyreiniol mae hen allor garreg, a’r tu wrthi gilfach â phen pumdalen, a gyrhaeddir gan ddau ris ac a wnaed i ddal delw.[[cite:f19a-cadw-patrishow]]",
         "Cred Cadw y gallai’r eglwys a gysegrwyd yma tua 1060 fod yn rhan o’r capel hwn, a ailgodwyd yn rhannol ers hynny; o’r bedwaredd a’r bymthegfed ganrif y mae gweddill yr eglwys.[[cite:f19a-cadw-patrishow]]",
         "## Bedyddfaen Cynhyllin",
         "Efallai mai’r bedyddfaen yw’r peth hynaf yn yr eglwys. Mae gan ei gawg crwn, o tua 1055, ymyl gron yn gorffen mewn dail, ac o amgylch ei ben rhed yr arysgrif MENHIR ME FECIT I[N] TE[M]PORE GENILLIN: Menhir a’m gwnaeth yn amser Cynhyllin.[[cite:f19a-cadw-patrishow]]",
