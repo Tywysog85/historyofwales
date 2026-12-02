@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-02", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
+     "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Owain Glyndŵr’s court at Sycharth, Ruthin, Builth, Newcastle Emlyn, Newport in Pembrokeshire, Penrhyn, Penrice, Picton, Ruperra, Barry, Benton and Bronllys.",
+     "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: llys Owain Glyndŵr yn Sycharth, Rhuthun, Llanfair-ym-Muallt, Castellnewydd Emlyn, Trefdraeth, y Penrhyn, Penrhys, Castell Pictwn, Rhiwperra, y Barri, Benton a Brynllys.",
+     "place-ruthin-castle.html"),
     ("2026-12-02", "The Kings of the Britons Before Rome: Hu Gadarn, Prydain, Bladud, Llŷr, Beli and Brân, Marsia and Gweirydd", "Brenhinoedd y Brythoniaid Cyn Rhufain: Hu Gadarn, Prydain, Bleiddud, Llŷr, Beli a Brân, Marsia a Gweirydd",
      "Seven new long reads in English and Cymraeg from the Welsh Brut, the Triads and the old histories: Hu the Mighty who led the Cymry to Britain, Prydain who gave the island its name, Bladud of Bath, Llŷr and Cordelia, the brothers who took Rome, Queen Marsia and her laws, and Gweirydd who stood against Claudius; with a new list of every king from Brutus to Cadwaladr, and longer pages on Dyfnwal Moelmud, Beli Mawr, Caswallon, Cynfelyn, Coel and Lludd.",
      "Saith erthygl newydd yn Saesneg a Chymraeg o’r Brut, y Trioedd a’r hen hanesion: Hu Gadarn a arweiniodd y Cymry i Brydain, Prydain a roddodd ei henw i’r ynys, Bleiddud o Gaerfaddon, Llŷr a Chordelia, y brodyr a gipiodd Rufain, y Frenhines Marsia a’i chyfreithiau, a Gweirydd a safodd yn erbyn Clawdiws; gyda rhestr newydd o bob brenin o Frutus i Gadwaladr, a thudalennau hwy ar Ddyfnwal Moelmud, Beli Mawr, Caswallon, Cynfelyn, Coel a Lludd.",
@@ -2025,6 +2029,7 @@ GROUPS = {
     "person-gareth-jones.html": ['people/custennin-fendigaid', 'people/gwladus-ddu', 'people/arthur-prince-of-wales', 'people/john-wynn-gwydir', 'people/thomas-picton', 'people/william-jones-chartist', 'people/paul-robeson', 'people/gareth-jones'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "place-ruthin-castle.html": ['places/newcastle-emlyn-castle', 'places/newport-castle-pembrokeshire', 'places/penrhyn', 'places/penrice-castle', 'places/picton-castle', 'places/ruperra-castle', 'places/ruthin-castle', 'places/sycharth', 'places/barry-castle', 'places/benton-castle', 'places/bronllys-castle', 'places/builth-castle'],
     "place-dryslwyn.html": ['places/caldicot-castle', 'places/candleston-castle', 'places/oxwich-castle', 'places/oystermouth-castle', 'places/st-donats-castle', 'places/st-fagans-castle', 'places/abergavenny-castle', 'places/dryslwyn', 'places/gwydir-castle', 'places/hawarden-old-castle', 'places/loughor-castle', 'places/neath-castle'],
     "place-skenfrith-castle.html": ['places/llawhaden-castle', 'places/newcastle-castle-bridgend', 'places/ogmore-castle', 'places/pennard-castle', 'places/skenfrith-castle', 'places/swansea-castle', 'places/white-castle', 'places/bodelwyddan-castle'],
     "place-manorbier-castle.html": ['places/laugharne-castle', 'places/carew-castle', 'places/llansteffan-castle', 'places/manorbier-castle', 'places/aberlleiniog-castle', 'places/cilgerran-castle', 'places/deganwy', 'places/grosmont-castle', 'places/carmarthen-castle', 'places/coity-castle', 'places/kenfig-castle', 'places/llanymddyfri'],
