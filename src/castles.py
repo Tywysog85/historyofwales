@@ -201,7 +201,8 @@ add("Q3401324", "welsh", "The princes of Deheubarth, probably Rhys Gryg", "Tywys
     ["place-dryslwyn.html", "person-rhys-ap-maredudd.html", "event-the-rising-of-rhys-ap-maredudd.html"])
 add("Q4516540", "welsh", "Maredudd ap Rhys Gryg", "Maredudd ap Rhys Gryg", "c. 1240",
     "One of the few stone castles built by a Welsh lord in the south-west (Dyfed), in a loop of the Teifi. Owain Glyndŵr’s men held it in 1403.",
-    "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.")
+    "Un o’r ychydig gestyll carreg a godwyd gan arglwydd o Gymro yn y de-orllewin (Dyfed), mewn dolen o afon Teifi. Daliwyd ef gan wŷr Owain Glyndŵr yn 1403.",
+    ["place-newcastle-emlyn-castle.html", "person-rhys-ap-maredudd.html"])
 add("Q3403691", "welsh", "The princes of Deheubarth; rebuilt in stone after 1283", "Tywysogion Deheubarth; fe’i hailgodwyd mewn carreg wedi 1283", "13th century",
     "On a crag ninety metres above the Cennen, with a passage cut down into a cave. Local tradition holds that the first castle was built by Urien, a knight of Arthur’s court.",
     "Ar graig naw deg metr uwchben afon Cennen, gyda thramwyfa wedi’i thorri i lawr i ogof. Yn ôl traddodiad lleol codwyd y castell cyntaf gan Urien, un o farchogion llys Arthur.",
@@ -401,7 +402,8 @@ add("Q13126913", "norman", "Robert fitz Martin; strengthened by the Lord Rhys", 
     ["person-yr-arglwydd-rhys.html"])
 add("Q15262178", "norman", "William FitzMartin", "William FitzMartin", "c. 1191",
     "Built after the Lord Rhys took Nevern; the gatehouse is now part of a house.",
-    "Fe’i codwyd wedi i’r Arglwydd Rhys gipio Nanhyfer; mae’r porthdy bellach yn rhan o dŷ.")
+    "Fe’i codwyd wedi i’r Arglwydd Rhys gipio Nanhyfer; mae’r porthdy bellach yn rhan o dŷ.",
+    ["place-newport-castle-pembrokeshire.html", "town-newport-pembrokeshire.html"])
 add("Q8027762", "norman", "Wizo the Fleming", "Wizo’r Ffleming", "c. 1110",
     "Llywelyn ab Iorwerth took it in 1220.", "Cipiodd Llywelyn ab Iorwerth ef yn 1220.",
     ["person-llywelyn-fawr.html"])
@@ -490,7 +492,11 @@ add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval r
 add("Q3402621", "later", "Thomas Hopper for George Hay Dawkins-Pennant", "Thomas Hopper i George Hay Dawkins-Pennant", "1820–1837",
     "A neo-Norman castle built on the wealth of the Penrhyn slate quarry. Inside is a bed carved from slate.",
     "Castell neo-Normanaidd a godwyd ar gyfoeth chwarel lechi’r Penrhyn. Y tu mewn mae gwely wedi’i gerfio o lechen.",
-    ["place-dinorwig.html"])
+    ["place-penrhyn.html", "place-dinorwig.html"])
+add("Q7164590", "norman", "The Penrice family, lords under Gower", "Teulu Penrice, arglwyddi dan Ŵyr", "c. 1200; 13th century",
+    "A great walled court above Oxwich Bay with a rare early round tower, one of the ‘three keys of Gower’.",
+    "Llys caerog mawr uwchben bae Oxwich gyda thŵr crwn cynnar prin, un o ‘dair allwedd Gŵyr’.",
+    ["place-penrice-castle.html", "place-oxwich-castle.html"])
 add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "")
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
