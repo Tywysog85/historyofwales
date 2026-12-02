@@ -107,7 +107,7 @@ THE SOFTWARE.
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
 <p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Glyndyfrdwy in about 1400</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
-<p style="margin:10px 0 14px;font-size:.85rem">About 160 MB to load: best on Wi-Fi.</p>
+<p style="margin:10px 0 14px;font-size:.85rem">About 87 MB to load: best on Wi-Fi.</p>
 <p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/glyndyfrdwy" style="color:#edca90">← Glyndyfrdwy in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
 </div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Glyndyfrdwy. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
@@ -146,21 +146,26 @@ THE SOFTWARE.
 <p><strong>Working the land.</strong> In 1403 Prince Henry wrote that his men had burned “a fine lodge in his park” at Glyndyfrdwy. In the tour, a stag and hinds graze among the coppiced trees. The coppice, sheep, plough team, garden, orchard and tenancies illustrate household work. Their positions, the river’s medieval course and the estate boundaries are unknown. Four modern site films guided the valley landscape. <a href="https://llangollenmuseum.org.uk/glyndwrs-mound-and-lodge/">Llangollen Museum</a> · <a href="https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT130095">Heneb park record</a>.</p>
 <p>The ploughman’s face adapts Lee Perry-Smith’s Infinite 3D Head Scan (Triplegangers) under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The pose, eyes and coif were adapted.</p>
 </dialog>
-<script type="application/octet-stream" id="model-data" data-parts="8"></script>
+<script type="application/octet-stream" id="model-data" data-parts="5" data-bin="1"></script>
 <script type="application/octet-stream" id="sky-data" data-parts="1"></script>
 <script>
 /* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
    tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
 (function () {
-  var V = "b36df3da8f", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  var V = "b1", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
   async function go() {
     if (gate) gate.remove();
     try {
       await Promise.all([].map.call(el, async function (s) {
         var n = +s.dataset.parts, bits = [];
-        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
-        s.textContent = (await Promise.all(bits)).join("");
+        var bin = s.dataset.bin;   // the model comes as raw bytes (.bin), a quarter smaller than text
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + (bin ? ".bin" : ".txt") + "?v=" + V).then(function (r) { if (!r.ok) throw r.status; return bin ? r.arrayBuffer() : r.text(); }));
+        bits = await Promise.all(bits);
+        if (!bin) { s.textContent = bits.join(""); return; }
+        var all = new Uint8Array(bits.reduce(function (t, b) { return t + b.byteLength; }, 0)), at = 0;
+        bits.forEach(function (b) { all.set(new Uint8Array(b), at); at += b.byteLength; });
+        s.__bin = all;
       }));
     } catch (err) {
       var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
