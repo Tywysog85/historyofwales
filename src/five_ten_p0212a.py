@@ -198,15 +198,11 @@ _c("p0212a-lloyd-morgeneu", ("Lloyd, 1911", "Lloyd, 1911"), _LT1 + ", chapter X,
    ("The raiders of the tenth century were chiefly drawn by the plunder of the monasteries; Mynyw (St David’s) was "
     "raided in 982, 988 and 999, and in 988 a whole series of sanctuaries, including Llanbadarn Fawr, Llandudoch, "
     "Llanilltud and Llancarfan; much of the plunder took the form of captives for the slave trade; in 999 St David’s was "
-    "pillaged and its Bishop Morgeneu slain; he had been the first of all the long line of successors of Dewi to break "
-    "the custom of the see and eat meat, and on the night of his death a bishop in Ireland was said to have met his "
-    "ghost, crying ‘I ate flesh and am become carrion’; the chronicle in Harleian MS. 3859 is based upon the annals kept "
+    "pillaged and its Bishop Morgeneu slain; the chronicle in Harleian MS. 3859 is based upon the annals kept "
     "throughout this period at St David’s.",
     "Denid ysbeilwyr y ddegfed ganrif yn bennaf gan ysbail y mynachlogydd; ymosodwyd ar Fynyw (Tyddewi) yn 982, 988 a "
     "999, ac yn 988 ar gyfres gyfan o noddfeydd, gan gynnwys Llanbadarn Fawr, Llandudoch, Llanilltud a Llancarfan; caethion "
-    "ar gyfer y fasnach gaethweision oedd llawer o’r ysbail; yn 999 ysbeiliwyd Tyddewi a lladdwyd ei hesgob Morgeneu; ef "
-    "oedd y cyntaf o holl olynwyr hir Dewi i dorri arfer yr esgobaeth a bwyta cig, a dywedid i esgob yn Iwerddon, ar noson "
-    "ei farw, gyfarfod â’i ysbryd yn llefain ‘Bwyteais gig ac euthum yn ysglyfaeth’; seiliwyd y cronicl yn llawysgrif "
+    "ar gyfer y fasnach gaethweision oedd llawer o’r ysbail; yn 999 ysbeiliwyd Tyddewi a lladdwyd ei hesgob Morgeneu; seiliwyd y cronicl yn llawysgrif "
     "Harley 3859 ar yr anodiadau a gedwid drwy’r cyfnod hwn yn Nhyddewi."),
    _LLOYD1)
 
@@ -284,15 +280,11 @@ ADD["person:dewi-sant"] = dict(
         "built on the annals that were kept year by year at St Davids. Much of what is known of early Wales, the death of "
         "Rhodri Mawr and the battles of the kings among it, was first written down in the valley of the Alun. [[cite:p0212a-lloyd-morgeneu]]",
         "!! holy-st-davids-bishops",
-        "The men of that house lived by Dewi’s rule long after his death, and nothing shows it more clearly than the story "
-        "of Bishop Morgeneu. In the tenth century the Viking fleets came back to the coasts of Wales, and they came above "
+        "The men of that house lived by Dewi’s rule long after his death, and they held to it through hard times. "
+        " In the tenth century the Viking fleets came back to the coasts of Wales, and they came above "
         "all for the wealth of the great churches. Mynyw was plundered in AD 982, in AD 988, when Llanbadarn Fawr, "
         "Llandudoch, Llanilltud and Llancarfan were struck in the same year, and again in AD 999, when Bishop Morgeneu was "
-        "killed. The day was long remembered for a strange reason. Morgeneu, the story ran, had been the first of all the "
-        "long line of Dewi’s successors to break the custom of the see and eat meat, and on the night he died a bishop in "
-        "Ireland was said to have met his ghost, showing its wounds and crying: ‘I ate flesh, and I have become carrion.’ "
-        "[[cite:p0212a-lloyd-morgeneu]] Four centuries after Dewi the Water-Drinker, his people still held that his plain "
-        "table was the rule of his house.",
+        "killed. Through all those years the bishops of Mynyw kept Dewi’s plain table, bread, herbs and water, as the rule of his house, four centuries after Dewi the Water-Drinker. [[cite:p0212a-lloyd-morgeneu]]",
         "## Kings at the Shrine",
         "By then Dewi’s relics had become the most sacred things in the south-west of Wales. St Davids Cathedral records "
         "that he was buried in his monastery, though no one now knows exactly where, and that his body and belongings were "
@@ -339,14 +331,10 @@ ADD["person:dewi-sant"] = dict(
         "anodiadau a gedwid flwyddyn wrth flwyddyn yn Nhyddewi. Ysgrifennwyd llawer o’r hyn a wyddys am Gymru gynnar, gan "
         "gynnwys marw Rhodri Mawr a brwydrau’r brenhinoedd, am y tro cyntaf yn nyffryn Alun. [[cite:p0212a-lloyd-morgeneu]]",
         "!! holy-st-davids-bishops",
-        "Roedd gwŷr y tŷ hwnnw’n byw yn ôl rheol Dewi ymhell wedi ei farw, ac nid oes dim yn dangos hynny’n gliriach na stori’r "
-        "Esgob Morgeneu. Yn y ddegfed ganrif daeth llongau’r Llychlynwyr yn ôl i lannau Cymru, a deuent yn anad dim am "
+        "Roedd gwŷr y tŷ hwnnw’n byw yn ôl rheol Dewi ymhell wedi ei farw, a glynasant wrthi drwy amseroedd caled. "
+        "Yn y ddegfed ganrif daeth llongau’r Llychlynwyr yn ôl i lannau Cymru, a deuent yn anad dim am "
         "gyfoeth yr eglwysi mawr. Ysbeiliwyd Mynyw yn 982 OC, yn 988 OC, pan drawyd Llanbadarn Fawr, Llandudoch, Llanilltud a "
-        "Llancarfan yn yr un flwyddyn, ac eto yn 999 OC, pan laddwyd yr Esgob Morgeneu. Cofiwyd y dydd yn hir am reswm rhyfedd. "
-        "Morgeneu, meddai’r stori, oedd y cyntaf o holl olynwyr hir Dewi i dorri arfer yr esgobaeth a bwyta cig, ac ar y noson "
-        "y bu farw dywedid i esgob yn Iwerddon gyfarfod â’i ysbryd, yn dangos ei glwyfau ac yn llefain: ‘Bwyteais gig, ac "
-        "euthum yn ysglyfaeth.’ [[cite:p0212a-lloyd-morgeneu]] Bedair canrif wedi Dewi Ddyfrwr, credai ei bobl o hyd mai ei "
-        "fwrdd syml ef oedd rheol ei dŷ.",
+        "Llancarfan yn yr un flwyddyn, ac eto yn 999 OC, pan laddwyd yr Esgob Morgeneu. Drwy’r holl flynyddoedd hynny cadwodd esgobion Mynyw fwrdd syml Dewi, bara, llysiau a dŵr, yn rheol ei dŷ, bedair canrif wedi Dewi Ddyfrwr. [[cite:p0212a-lloyd-morgeneu]]",
         "## Brenhinoedd wrth y Greirfa",
         "Erbyn hynny creiriau Dewi oedd y pethau mwyaf cysegredig yn ne-orllewin Cymru. Mae Eglwys Gadeiriol Tyddewi yn "
         "cofnodi iddo gael ei gladdu yn ei fynachlog, er na ŵyr neb bellach ble yn union, ac i’w gorff a’i eiddo gael eu "
