@@ -100,6 +100,8 @@ Every workflow job has `continue-on-error: true`, except the three (`deploy.yml`
 ---
 
 ## New skills
+### Saint batches: check the old saint list and the PC picture files first (2 Dec 2026)
+Before a saint gets a new id, grep `src/saints.py` for `S("` under any spelling: Doewan was already `dogfan` there, so the page took that id and links the old entry. Skip "saints" the LBS itself says have no authority (Gafran) and calendar names that are foreign saints (Lidnerth = St Leonard): mark them "not Welsh". On the PC, `_work\saints\picsN.py` numbers don't follow batch numbers (batch 7 used pics8): pick the next free one. Check Commons rows for other places of the same name (St Donat's in Croatia) and wedding or grave photos.
 ### 18th-century people in the daily batch (2 Dec 2026)
 People of the 1600s and 1700s take era "tudor" in their `P(...)` entry (data.py has no "revival" era); `ages12` moves anyone born after 1660 to the Age of Revival by date. Cadw's scheduled-monument texts (Cof Cymru needs a terms tick a script can't give) can be read on AncientMonuments.uk, which republishes them under the Open Government Licence: cite them as Cadw's record with that address.
 
