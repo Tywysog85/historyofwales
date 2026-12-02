@@ -1009,7 +1009,7 @@ ADD["town:town-st-davids"] = dict(
         "## Esgobion Cymru",
         "Am ganrifoedd safai Tyddewi ar ben yr Eglwys yng Nghymru. Ysgrifennodd Gerallt Gymro mai esgob Tyddewi a gysegrai esgobion "
         "Cymru bob amser nes i Harri I ddarostwng Cymru.[[cite:g02-gerald-menevia]] Ychwanega Lewis i’w hesgobion gadw’r hawl i gysegru "
-        "esgobion Llandaf, Llanelwy a Bangor hyd y deyrnasiad honno.[[cite:f23c-lewis-stdavids]]",
+        "esgobion Llandaf, Llanelwy a Bangor hyd y teyrnasiad hwnnw.[[cite:f23c-lewis-stdavids]]",
         "Yn ddiweddarach dewiswyd Gerallt ei hun yn esgob gan y cabidwl, ac wedi marw Peter de Leia gosodasant ef ar ben rhestr o "
         "bedwar, ond ni chadarnhawyd y dewis erioed. Bu’r sedd yn wag am chwe blynedd tra ymdrechai Gerallt i ennill ei "
         "gysegru.[[cite:f23c-lewis-stdavids]]",

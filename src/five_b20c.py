@@ -1467,7 +1467,7 @@ ADD["battle:dumbarton870"] = dict(
         "priodi merch i Kenneth fab Alpin, ac mae Cronicl Brenhinoedd yr Alban yn cyfrif eu mab ymhlith ei brenhinoedd: ‘Ac "
         "Eochaid, fab Rhun, brenin y Brytaniaid, ŵyr Kenneth drwy ei ferch, a deyrnasodd am un mlynedd ar ddeg; er bod eraill yn "
         "dweud mai Giric, mab gŵr arall, a deyrnasodd yr adeg hon, am iddo ddod yn dad maeth a gwarcheidwad i Eochaid.’[[cite:f20c-essh]]",
-        "Gosododd Anderson y deyrnasiad hwn yn y blynyddoedd 878 hyd 889. Dywed yr un cronicl i Aed fab Niall farw yn ail flwyddyn Eochaid, ac i’r haul gael ei dywyllu yn "
+        "Gosododd Anderson y teyrnasiad hwn yn y blynyddoedd 878 hyd 889. Dywed yr un cronicl i Aed fab Niall farw yn ail flwyddyn Eochaid, ac i’r haul gael ei dywyllu yn "
         "nawfed flwyddyn Eochaid, ar union ddydd Sant Ciricus, ac i Eochaid a’i dad maeth gael eu gyrru o’r deyrnas wedi hynny. Tybiai Anderson y gallai enw Giric fod yr un ag enw Sant Ciricus ei hun.[[cite:f20c-essh]]",
         "## Brenin yn mynd i Rufain",
         "Ganrif wedi’r gwarchae, yr oedd croniclwyr Cymru’n dal i gofnodi hanes brenhinoedd Brytaniaid y Gogledd. Felly y buont ers tro: dan 760 mae’r Brut yn cofnodi marw Dyfnwal, fab Tewdwr, Dumnagual fab Teudubr ach y gogledd.[[cite:f20c-brut-760]] Dan 975 mae "

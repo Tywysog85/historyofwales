@@ -33,7 +33,7 @@ def _wiki(t, note_en, note_cy, slug):
 ALBAN_BLITZ = (B, "J. R. Alban", "The Three Nights’ Blitz: Select Contemporary Reports Relating to Swansea’s Air Raids of February 1941",
                "City of Swansea, 1994",
                "Swansea’s three nights in the words of those who lived through them.",
-               "Tair noson Abertawe yng ngeiriau’r rhai a fu byw drwyddynt.")
+               "Tair noson Abertawe yng ngeiriau’r rhai a fu fyw drwyddynt.")
 FOOT_BEVAN = (B, "Michael Foot", "Aneurin Bevan: A Biography", "two volumes, MacGibbon and Kee, 1962, and Davis-Poynter, 1973",
               "The life of the Tredegar miner who built the NHS.",
               "Bywyd y glöwr o Dredegar a adeiladodd y GIG.")

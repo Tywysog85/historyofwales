@@ -223,7 +223,7 @@ _c("f19b-cwgc-artillerywood", ("CWGC", "CWGC"), "Artillery Wood Cemetery (visito
    ("Commonwealth War Graves Commission with Westtoer", "Comisiwn Beddau Rhyfel y Gymanwlad gyda Westtoer"),
    ("The ground was captured by the Guards Division on 31 July 1917, the first day of the Third Ypres offensive; Hedd Wyn and Francis "
     "Ledwidge, killed by shellfire that day, were laid to rest there after the war, Evans in Plot II, Row F, Grave 11.",
-    "Cipiwyd y tir gan Adran y Gwarchodlu ar 31 Gorffennaf 1917, diwrnod cyntaf trydydd brwydr Ypres; claddwyd Hedd Wyn a Francis "
+    "Cipiwyd y tir gan Adran y Gwarchodlu ar 31 Gorffennaf 1917, diwrnod cyntaf trydedd frwydr Ypres; claddwyd Hedd Wyn a Francis "
     "Ledwidge, a laddwyd gan sieliau y diwrnod hwnnw, yno wedi’r rhyfel, Evans yn Llain II, Rhes F, Bedd 11."),
    "https://admin.cwgc.org/media/xovlbmjr/artillery-wood-cemetery-westtoer-en.pdf")
 

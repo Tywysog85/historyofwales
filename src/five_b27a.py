@@ -492,7 +492,7 @@ ADD["battle:meigen"] = dict(
         "## Cefn Digoll a Hafren",
         "Mae traddodiad Cymreig yn rhoi i Gadwallon lawer o frwydrau yn erbyn Edwin, a’r enwocaf ohonynt a ymladdwyd ar Gefn Digoll, y Mynydd Hir uwchlaw Hafren.[[cite:g64-wcd-cadwallon]] Mae triawd yn Llyfr Coch Hergest yn ei chyfrif ymhlith Tri Budr Hafren: ‘Katwallawn pan aeth y weith Digoll. a llu Kymru gantaw. ac Etwin o’r parth arall. a llu Lloegyr gantaw’.[[cite:bt3-triad-digoll]]",
         "## Cynghreiriaid a châr",
-        "Efallai i’r gynghrair â Phenda a wnaeth Meigen yn bosibl gael ei selio drwy briodas yn ogystal ag mewn rhyfel. Yn ôl rhai achau Cymreig, noda Lloyd, priododd Cadwallon chwaer Penda.[[cite:bt3-lloyd-digoll]] Ei fab oedd Cadwaladr, a gofid yn y traddodiad Cymreig fel Cadwaladr Fendigaid.[[cite:g64-wcd-cadwallon,g64-wcd-cadwaladr]]",
+        "Efallai i’r gynghrair â Phenda a wnaeth Meigen yn bosibl gael ei selio drwy briodas yn ogystal â mewn rhyfel. Yn ôl rhai achau Cymreig, noda Lloyd, priododd Cadwallon chwaer Penda.[[cite:bt3-lloyd-digoll]] Ei fab oedd Cadwaladr, a gofid yn y traddodiad Cymreig fel Cadwaladr Fendigaid.[[cite:g64-wcd-cadwallon,g64-wcd-cadwaladr]]",
         "## ‘Cadwallon newydd’",
         "Yn anad dim, rhoddodd Meigen enw i’r Cymry i fyw hyd ato. Ysgrifennodd Lloyd fod gornest fawr Cadwallon ag Edwin wedi creu’r fath argraff ar ei gydwladwyr nes y cyferchid ‘pob amddiffynnydd glew i ryddid Cymru yn Gadwallon newydd’, a phum canrif yn ddiweddarach roedd y bardd Gwalchmai, wrth ganmol ei gampau ei hun, yn dal i’w alw ei hun yn elyn i Edwin ac i bob Sais.[[cite:b3a-lloyd-edwin]] Daeth y brenin a gaewyd i mewn ar Ynys Lannog yn ôl i ddymchwel rheolwr grymusaf Prydain, ac yng nghanu Cymru ni phylodd buddugoliaeth Meigen erioed.",
     ],

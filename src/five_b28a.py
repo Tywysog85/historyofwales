@@ -73,7 +73,7 @@ _c("f28a-lloyd-offa", _LL1, "The Struggle with the English: Offa and his Dyke", 
     "hun oedd y ffin. Yn 796, blwyddyn marw Offa, ymladdwyd brwydr yn Rhuddlan, efallai wrth i’r Saeson amddiffyn eu ffin "
     "newydd yn Nhegeingl; dan Cenwulf anrheithiodd y Saeson Rufoniog ac Eryri yn 816 a Dyfed yn 818; bu farw Cenwulf yn "
     "821 yn Ninas Basing, efallai ar ymgyrch newydd; yn 822 dinistriwyd Degannwy, hen gadarnle Maelgwn Gwynedd, a goresgynnwyd "
-    "Powys; yn fuan wedyn aeth y goruchafiaeth ar Brydain o Fersia i Wessex a chafodd y Cymry anadlu’n rhwyddach."),
+    "Powys; yn fuan wedyn aeth yr oruchafiaeth ar Brydain o Fersia i Wessex a chafodd y Cymry anadlu’n rhwyddach."),
    _L1)
 _c("f28a-lloyd-eliseg", _LL1, "The Kingdom of Powys: Elise and Cyngen", _LLOYD,
    ("Elise, son of Gwylog and of Sanan, daughter of Noe ab Arthur of Dyfed, flourished in the middle of the eighth "

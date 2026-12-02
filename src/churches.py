@@ -95,7 +95,7 @@ STORY_CY = [
     "O’r saint hynny y tyfodd pedair hen eglwys gadeiriol Cymru: Tyddewi yn y gorllewin pell, Llandaf wrth y Taf, Bangor yng "
     "Ngwynedd a Llanelwy yn y gogledd-ddwyrain. Am ganrifoedd esgob Tyddewi oedd ar eu pen. Ysgrifennodd Gerallt Gymro mai "
     "esgob Tyddewi a gysegrai esgobion Cymru bob amser hyd nes i Harri I oresgyn Cymru, a Samuel Lewis i’w esgobion gadw’r "
-    "hawl i gysegru esgobion Llandaf, Llanelwy a Bangor hyd y deyrnasiad hwnnw.[[cite:g02-gerald-menevia,f23c-lewis-stdavids]]",
+    "hawl i gysegru esgobion Llandaf, Llanelwy a Bangor hyd y teyrnasiad hwnnw.[[cite:g02-gerald-menevia,f23c-lewis-stdavids]]",
     "Tai dysg oedd y rhain gymaint â thai gweddi. Galwyd Asser o Dyddewi i lys y Brenin Alfred i ddod â dysg yn ôl i "
     "Wessex.[[cite:g10-dwb-asser]] Yn Llandaf sefydlodd yr Esgob Bledri Ddoeth ysgolion ym mhob eglwys yn ei esgobaeth, a "
     "gorchmynnodd ei olynydd Joseff i’r clerigwyr ddysgu’r bobl i ddarllen yr ysgrythurau heb dâl.[[cite:f16b-lewis-llandaf]] "

@@ -430,7 +430,7 @@ ADD["event:Gildas writes"] = dict(
         "Ysgrifennodd hefyd am Facsen Wledig, a godwyd yn ymerawdwr ym Mhrydain. Mae Hugh Williams yn nodi o’r hen groniclwyr i Facsen gyrraedd Rhufain yn gynnar yn 388 a chael ei roi i farwolaeth ger Aquileia ar 28 Awst y flwyddyn honno.[[cite:fin4-gildas-maximus]] Mae Gildas yn sôn am y gwŷr a aeth gydag ef ac na ddychwelodd byth, ac am y Brythoniaid a hwyliodd dros y moroedd.[[cite:gildas-giles]]",
         "## Gildas ymhlith y saint",
         "Cofid Gildas dros Fôr Iwerddon fel athro. Mae Catalog Saint Iwerddon, o tua 730, yn dweud i saint Iwerddon dderbyn dull o ddathlu’r Offeren gan wŷr sanctaidd Prydain, sef gan Sant Dewi, Sant Gildas a Sant Docus.[[cite:te2711t-we-intro]] Yng Nghymru cofnodir ei fab Gwenog yn sylfaenydd eglwys Llanwenog.[[cite:b3c-morgan-llanwenog]] Yn Llancarfan gwnaeth Gildas gopi o’r Efengylau a gedwid yno o hyd tua 1150, wedi’i orchuddio drosto ag aur ac arian.[[cite:t3e-lbs-cadoc-llancarfan]]",
-        "Felly gadawodd y mynach a ysgrifennodd Ddinistr Prydain ar ei ôl nid dinistr ond dysg, yn eglwysi ac ysgolion Cymru, Iwerddon a Llydaw, a’r unig hanes o’i oes a ysgrifennwyd gan Frython a fu byw drwyddi.[[cite:te2711t-we-intro]]",
+        "Felly gadawodd y mynach a ysgrifennodd Ddinistr Prydain ar ei ôl nid dinistr ond dysg, yn eglwysi ac ysgolion Cymru, Iwerddon a Llydaw, a’r unig hanes o’i oes a ysgrifennwyd gan Frython a fu fyw drwyddi.[[cite:te2711t-we-intro]]",
     ],
 )
 

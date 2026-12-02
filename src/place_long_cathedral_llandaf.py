@@ -277,7 +277,7 @@ LONG["llandaf"] = dict(
         "## Crist mewn Mawrhydi",
         "Agorodd bom 1941 y ffordd i’r gwaith mwyaf beiddgar oll. Ar draws corff yr eglwys cododd Pace fwa mawr o goncrit, ar "
         "ffurf asgwrn dymuniad dwbl, yn cynnal drwm crwn sy’n dal rhan o’r organ. Ar wyneb gorllewinol y drwm gosododd ddelw o "
-        "Grist mewn Mawrhydi gan Syr Jacob Epstein.[[cite:g4c-ll-majestas]] Mae’r ddelw’n un troedfedd ar bymtheg o uchder ac yn "
+        "Grist mewn Mawrhydi gan Syr Jacob Epstein.[[cite:g4c-ll-majestas]] Mae’r ddelw’n un droedfedd ar bymtheg o uchder ac yn "
         "pwyso saith canpwys. Fe’i bwriwyd mewn alwminiwm gan waith Morris-Singer yn Lambeth, yn rhannol ag arian a roddwyd i "
         "adfer y gwydr lliw a gollwyd yn y rhyfel. Cysegrwyd corff yr eglwys eto ar 10 Ebrill 1957, ac wedi marw Epstein yn 1959 "
         "goreurwyd ei blastr gwreiddiol a’i gludo i Eglwys Riverside yn Efrog Newydd.[[cite:g4c-ll-majestas]]",
