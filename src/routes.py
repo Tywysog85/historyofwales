@@ -69,6 +69,7 @@ CY_NAMES = {
     "story-tolkien-and-cymraeg": "tolkien-a-r-gymraeg",
     "story-pen-gwyn": "pen-gwyn-enw-cymraeg-y-pengwin",
     "story-welsh-surnames": "hanes-cyfenwau-cymreig",
+    "story-was-iolo-a-forger": "ai-ffugiwr-oedd-iolo",
     "story-david-samwell": "david-samwell-llawfeddyg-cook",
     "story-neglected-british-history": "hanes-brythonig-a-esgeuluswyd",
     "story-peter-roberts-chronicle": "peter-roberts-a-chronicl-y-brenhinoedd",

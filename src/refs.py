@@ -964,6 +964,34 @@ for _k, _w in _DFF.WIRE.items():
 import kings_before_rome as _KBRF  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
 for _k, _w in _KBRF.WIRE.items():
     REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
+REFS["was-iolo-a-forger"] = dict(dwb=["iolo-morganwg", "llywelyn-sion", "dafydd-ap-gwilym"], items=[  # Was Iolo Morganwg Really a Forger? (src/iolo_debate.py)
+    (P, "Owen Jones and William Owen (eds)", "Barddoniaeth Dafydd ab Gwilym", "London, 1789",
+     "The first printed Dafydd ap Gwilym, with the Ychwanegiad of sixteen poems Iolo sent.",
+     "Y Dafydd ap Gwilym printiedig cyntaf, gyda’r Ychwanegiad o un ar bymtheg o gerddi a anfonodd Iolo."),
+    (P, "Owen Jones, Edward Williams and William Owen Pughe (eds)", "The Myvyrian Archaiology of Wales", "London, three volumes, 1801–07",
+     "The three series of Triads, Brut Aberpergwm and the great body of real early Welsh texts.",
+     "Tair cyfres y Trioedd, Brut Aberpergwm a chorff mawr o hen destunau Cymraeg dilys."),
+    (P, "John Williams ab Ithel (ed.)", "Barddas", "Welsh Manuscripts Society, 1862–74",
+     "Iolo’s papers on the bards, the Gorsedd and the Coelbren.",
+     "Papurau Iolo am y beirdd, yr Orsedd a’r Goelbren."),
+    (B, "G. J. Williams", "Iolo Morganwg a Chywyddau’r Ychwanegiad", "London, 1926",
+     "The prize essay of 1921 on the sixteen poems of 1789, with a preface by John Morris-Jones.",
+     "Traethawd buddugol 1921 ar un ar bymtheg cerdd 1789, gyda rhagair gan John Morris-Jones."),
+    (B, "G. J. Williams", "Traddodiad Llenyddol Morgannwg", "Gwasg Prifysgol Cymru, 1948",
+     "The literary tradition of Glamorgan that Iolo grew up in.",
+     "Traddodiad llenyddol Morgannwg y tyfodd Iolo ynddo."),
+    (B, "G. J. Williams", "Iolo Morganwg: y gyfrol gyntaf", "Gwasg Prifysgol Cymru, 1956",
+     "The classic Welsh life of Iolo, to 1788.",
+     "Y cofiant Cymraeg clasurol i Iolo, hyd 1788."),
+    (B, "Mary-Ann Constantine", "The Truth Against the World: Iolo Morganwg and Romantic Forgery", "University of Wales Press, 2007",
+     "Iolo among the Romantic writers of Britain, and his own ideas of the Truth.",
+     "Iolo ymhlith llenorion Rhamantaidd Prydain, a’i syniadau ei hun am y Gwir.", "https://www.uwp.co.uk/book/the-truth-against-the-world/"),
+    (B, "Cathryn A. Charnell-White", "Bardic Circles: National, Regional and Personal Identity in the Bardic Vision of Iolo Morganwg", "University of Wales Press, 2007",
+     "Iolo’s Gorsedd and the bardic tradition of Glamorgan.",
+     "Gorsedd Iolo a thraddodiad barddol Morgannwg."),
+    (B, "Rachel Bromwich (ed.)", "Trioedd Ynys Prydein: The Triads of the Island of Britain", "University of Wales Press, 1961; fourth edition 2014",
+     "The standard edition of the Triads from the old manuscripts.",
+     "Yr argraffiad safonol o’r Trioedd o’r hen lawysgrifau.")])
 REFS["welsh-surnames"] = dict(dwb=["john-price", "ifan-ab-owen-edwards"], items=[  # The History of Welsh Surnames (src/welsh_surnames.py)
     (B, "T. J. Morgan and Prys Morgan", "Welsh Surnames", "University of Wales Press, 1985; paperback 1994",
      "The first full-scale study of Welsh surnames: a classification of every kind of name and a dictionary of the names and their variants.",
