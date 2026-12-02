@@ -68,6 +68,8 @@ import people2n as _N
 ALL = ALL + _N.PEOPLE  # Tudor and Stuart lives, Dictionary research of 1 December 2026 (src/people2n.py)
 import people2o as _O
 ALL = ALL + _O.PEOPLE  # Tudor and Stuart historians and writers, Dictionary research of 1 December 2026 (src/people2o.py)
+import people2q as _Q
+ALL = ALL + _Q.PEOPLE  # eighteenth-century awakening, Dictionary research of 2 December 2026 (src/people2q.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]
