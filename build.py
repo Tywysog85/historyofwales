@@ -6467,6 +6467,9 @@ def search_index():
     items += LIB.search_items()  # every library book and part (twelfth site check, 27 Nov 2026: the new parts were missing)
     items.append(dict(k="page", t="Finding your Welsh family", c="Dod o hyd i’ch teulu Cymreig", u="family-history.html", y=["Family history", "Hanes teulu"],
                       b=["Welsh surnames, ap and ferch, and how to trace your Welsh ancestors: census, parish and chapel registers, wills, tithe maps, newspapers", "Cyfenwau Cymreig, ap a ferch, a sut i olrhain eich hynafiaid: cyfrifiad, cofrestri plwyf a chapel, ewyllysiau, mapiau’r degwm, papurau newydd"], e="revival"))
+    # every school trail on its own, so search and Browse Everything find it by name (site review, 2 Dec 2026, item 2)
+    items += [dict(k="trail", t=t["en"], c=t["cy"], u=f"school-{t['id']}.html", y=[f"School trail · {SCH.AGE[t['age']][1]}", f"Llwybr ysgol · {SCH.AGE[t['age']][2]}"],
+                   b=[t["sumEn"], t["sumCy"]], e="saints" if t["age"] == "7-11" else "kings") for t in SCH.ORDER]
     items.append(dict(k="page", t="For teachers", c="I athrawon", u="teachers.html", y=["", ""], b=["Lesson ideas and printable quizzes", "Syniadau gwersi a chwisiau i’w hargraffu"], e="industrial"))
     # the old Welsh texts and the old books each have a page of their own (Ifan, 17 Nov 2026: so search and Browse everything find them)
     items += [dict(k="text", t=t["en"], c=t["cy"], u=f'text-{t["id"]}.html', y=[t["date"], t["dateCy"]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in WT.TEXTS]

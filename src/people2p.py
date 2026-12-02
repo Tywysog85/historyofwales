@@ -27,7 +27,7 @@ PEOPLE = [
    ["Ganed Leoline Jenkins yn Llantrisant yn 1625 ac aeth o Ysgol y Bont-faen i Goleg Iesu, Rhydychen. Wedi ymladd dros y brenin bu’n athro alltud, ac wedi 1660 bu’n brifathro Coleg Iesu ac yn farnwr Uchel Lys y Morlys, un o adeiladwyr cyfraith ysglyfaeth.",
     "Ef oedd prif gyfryngwr Cyngres Nijmegen ac Ysgrifennydd Gwladol o 1680 hyd 1684. Bu farw yn 1685 a gadawodd ei ystad i Goleg Iesu, sy’n ei alw’n ail sylfaenydd iddo, ac i Ysgol y Bont-faen."]),
  P("lewis-evans-mapmaker", "tudor", "c. 1700–1756", "Lewis Evans", "Lewis Evans", "Mapmaker of America", "Gwneuthurwr mapiau America", "", "explore",
-   "Surveyor from Llangwnnadl in Llŷn who drew the 1755 General Map of the Middle British Colonies in America, the map that settled boundary quarrels and served the armies of the Seven Years War.",
+   "Surveyor from Llangwnnadl in Llŷn who drew the 1755 General Map of the Middle British Colonies in America, the map that settled boundary quarrels and served the armies of the Seven Years’ War.",
    "Mesurydd o Langwnnadl yn Llŷn a luniodd A General Map of the Middle British Colonies in America yn 1755, y map a setlai ymrafaelion ffiniau ac a wasanaethodd fyddinoedd y Rhyfel Saith Mlynedd.",
    ["Lewis Evans was born about 1700, it is believed in the parish of Llangwnnadl in Caernarfonshire, and became a land surveyor in Pennsylvania, the colony where the Welsh Tract lay. In 1749 he published a map of Pennsylvania, New Jersey, New York and the Delaware counties.",
     "His General Map of the Middle British Colonies (1755) became the authority for boundaries and was copied for sixty years. He died in New York in 1756, and in 1776 Thomas Pownall reissued the map to help his family."],
