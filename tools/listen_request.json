@@ -5,7 +5,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 8.0,
+ "max_pounds": 8.4,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
