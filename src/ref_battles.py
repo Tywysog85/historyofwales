@@ -1413,7 +1413,7 @@ R("trefdraeth1257", "Newport castle broken", "Torri castell Trefdraeth", 1257, "
 # Who each battle was against, for the filter on battles.html. A battle can be against more than one.
 AGAINST = {
     "rome": ("Rome", "Rhufain"), "saxons": ("Saxons and Angles", "Saeson ac Eingl"), "vikings": ("Vikings", "Llychlynwyr"),
-    "irish": ("The Irish", "Y Gwyddelod"), "welsh": ("Welsh against Welsh", "Cymry yn erbyn Cymry"),
+    "irish": ("The Irish", "Y Gwyddelod"), "welsh": ("Cymry against Cymry", "Cymry yn erbyn Cymry"),
     "normans": ("Normans and Marcher lords", "Normaniaid ac arglwyddi’r Mers"), "english": ("Kings of England", "Brenhinoedd Lloegr"),
     "roses": ("Wars of the Roses", "Rhyfeloedd y Rhos"), "civil": ("The Civil War", "Y Rhyfel Cartref"), "france": ("France", "Ffrainc"),
     "risings": ("Risings and protests", "Gwrthryfeloedd a phrotestiadau"), "germany": ("Germany", "Yr Almaen"), "picts": ("The Picts", "Y Pictiaid"),
