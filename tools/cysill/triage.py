@@ -34,6 +34,6 @@ for fn in sorted(sys.argv[1:]):
         ctx = r['context']; i = ctx.find(w)
         snip = ctx[max(0, i - 45): i + len(w) + 45] if i >= 0 else ctx[:140]
         exs = re.sub(r'\s*\|\s*', ' / ', ex)[:70]
-        out.append(f"{os.path.basename(fn)[4:6]}:{r['line']} | {w} | {sg} | {exs} | {snip}")
+        out.append(f"{os.path.basename(fn)[4:-4]}:{r['line']} | {w} | {sg} | {exs} | {snip}")
 print(len(out))
 print('\n'.join(out))
