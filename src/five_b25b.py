@@ -678,31 +678,6 @@ ADD["person:cynhafal"] = dict(
     ],
 )
 
-ADD["place:sycharth"] = dict(
-    en=[
-        "## Iolo Goch, Poet of the Court",
-        "The poem that keeps Sycharth alive, and that guided the reconstruction, was the work of one of the great poets of the age. Iolo Goch came from the Vale of Clwyd, where his family’s holding was at Lleweni near Denbigh, and he was later known as Iolo Goch of Llechryd; he was probably educated as a chorister at St Asaph.[[cite:f25b-dwb-iolo]] His patrons included two bishops of St Asaph, the Penmynydd family in Anglesey, Sir Hywel y Fwyall and Owain Glyndŵr.[[cite:f25b-dwb-iolo]]",
-        "He was one of the first poets to use the cywydd, and he made it the measure for praise poetry. A settled and well-ordered society was an ideal in his work, seen in his picture of Owain’s court at Sycharth and in Cywydd y Llafurwr, his poem to the ploughman.[[cite:f25b-dwb-iolo]] His career as a poet ran for fifty years and more, until 1397 at least, and the modern edition of his work holds thirty-nine poems.[[cite:f25b-dwb-iolo]]",
-        "## The Court in the Parlour",
-        "Long after Owain’s day, Sycharth kept a small part of its old dignity. Samuel Lewis wrote in the 1840s that the court of the manor of Cynllaith Owain had been held in the parlour of the mansion until towards the close of the eighteenth century, though by his own time hardly any remains of the building were left.[[cite:f25b-lewis-llansilin]] Above the house, he noted, were the ruins of a keep, or castellet, surrounded by a high mound and a deep ditch, and around the old residence had been a park with fishponds and deer, just as the poet described.[[cite:f25b-lewis-llansilin]]",
-        "Lewis also set right an old mistake. Sycharth had commonly been thought to stand at Glyndyfrdwy, in the valley of the Dee between Llangollen and Corwen, but it was here in the Cynllaith valley, and Owain lived here before he moved to Glyndyfrdwy.[[cite:f25b-lewis-llansilin]]",
-        "## A Valley of Flannel and Fairs",
-        "In Lewis’s day the parish of Llansilin was good farming country, its lands enclosed and well cultivated. A fulling mill on the Cynllaith prepared flannel for the Montgomeryshire markets, another small mill spun yarn for the makers at Oswestry, and fairs for livestock were held in the village in April, July and September.[[cite:f25b-lewis-llansilin]] Nearby stood Glasgoed, an old seat of the Kyffin family, which passed by marriage to Sir William Williams, Speaker of the House of Commons.[[cite:f25b-lewis-llansilin]]",
-        "Through all those changes the name of Owain clung to the valley. The manor was still Cynllaith Owain, its court had sat in his old home within living memory, and the mound above the farm still marked the court that Iolo Goch had praised, the place that Owain Glyndŵr called home before he raised the standard of Wales.",
-    ],
-    cy=[
-        "## Iolo Goch, bardd y llys",
-        "Gwaith un o feirdd mawr yr oes oedd y gerdd sy’n cadw Sycharth yn fyw, ac a dywysodd yr ail-greu. Hanai Iolo Goch o Ddyffryn Clwyd, lle’r oedd daliad ei deulu yn Lleweni ger Dinbych, a’i adnabod yn ddiweddarach fel Iolo Goch o Lechryd; cafodd ei addysg yn gorydd yn Llanelwy, mae’n debyg.[[cite:f25b-dwb-iolo]] Ymhlith ei noddwyr roedd dau o esgobion Llanelwy, teulu Penmynydd ym Môn, Syr Hywel y Fwyall ac Owain Glyndŵr.[[cite:f25b-dwb-iolo]]",
-        "Roedd yn un o’r beirdd cyntaf i ganu ar y cywydd, a gwnaeth ef yn fesur i ganu mawl. Roedd cymdeithas sefydlog a threfnus yn ddelfryd yn ei waith, i’w gweld yn ei ddarlun o lys Owain yn Sycharth ac yng Nghywydd y Llafurwr, ei gerdd i’r aradrwr.[[cite:f25b-dwb-iolo]] Parhaodd ei yrfa fel bardd am hanner can mlynedd a mwy, hyd 1397 o leiaf, ac mae’r golygiad modern o’i waith yn cynnwys tri deg naw o gerddi.[[cite:f25b-dwb-iolo]]",
-        "## Y llys yn y parlwr",
-        "Ymhell wedi dydd Owain, cadwodd Sycharth ran fach o’i hen urddas. Ysgrifennodd Samuel Lewis yn y 1840au fod llys maenor Cynllaith Owain wedi’i gynnal ym mharlwr y plas hyd tua diwedd y ddeunawfed ganrif, er mai prin oedd olion yr adeilad erbyn ei amser ef.[[cite:f25b-lewis-llansilin]] Uwchben y tŷ, nododd, roedd adfeilion gorthwr, neu gastell bach, gyda thomen uchel a ffos ddofn o’i amgylch, ac o gylch yr hen gartref bu parc â phyllau pysgod a cheirw, yn union fel y disgrifiodd y bardd.[[cite:f25b-lewis-llansilin]]",
-        "Cywirodd Lewis hen gamgymeriad hefyd. Credid yn gyffredin fod Sycharth yng Nglyndyfrdwy, yn nyffryn Dyfrdwy rhwng Llangollen a Chorwen, ond yma yr oedd, yn nyffryn Cynllaith, a bu Owain yn byw yma cyn symud i Lyndyfrdwy.[[cite:f25b-lewis-llansilin]]",
-        "## Dyffryn gwlanen a ffeiriau",
-        "Yn nydd Lewis roedd plwyf Llansilin yn dir ffermio da, ei diroedd wedi’u cau a’u trin yn dda. Paratoai pandy ar y Cynllaith wlanen i farchnadoedd Maldwyn, nyddai melin fach arall edafedd i’r gwneuthurwyr yng Nghroesoswallt, a chynhelid ffeiriau anifeiliaid yn y pentref ym mis Ebrill, mis Gorffennaf a mis Medi.[[cite:f25b-lewis-llansilin]] Gerllaw safai Glasgoed, hen gartref teulu’r Cyffiniaid, a aeth drwy briodas i Syr William Williams, Llefarydd Tŷ’r Cyffredin.[[cite:f25b-lewis-llansilin]]",
-        "Drwy’r holl newidiadau hynny glynodd enw Owain wrth y dyffryn. Cynllaith Owain oedd y faenor o hyd, bu ei llys yn eistedd yn ei hen gartref o fewn cof, ac roedd y domen uwchben y fferm yn dal i nodi’r llys a ganmolodd Iolo Goch, y lle a alwai Owain Glyndŵr yn gartref cyn iddo godi baner Cymru.",
-    ],
-)
-
 ADD["event:The peak of coal"] = dict(
     en=[
         "## The Ocean Pits",

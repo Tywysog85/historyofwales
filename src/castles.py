@@ -375,7 +375,7 @@ add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarl
 add("Q3403676", "norman", "Begun by Dafydd ap Gruffudd; finished by Reginald de Grey", "Dechreuwyd gan Ddafydd ap Gruffudd; fe’i gorffennwyd gan Reginald de Grey", "from 1277",
     "Owain Glyndŵr’s rising began with an attack on Ruthin in September 1400.",
     "Dechreuodd gwrthryfel Owain Glyndŵr gydag ymosodiad ar Ruthun ym Medi 1400.",
-    ["person-owain-glyndwr.html"])
+    ["place-ruthin-castle.html", "person-owain-glyndwr.html"])
 add("Q5884534", "norman", "John de Warenne, Earl of Surrey", "John de Warenne, Iarll Surrey", "after 1282",
     "A five-sided castle on a sandstone rock by the Dee; its stone was later carried off to build Eaton Hall.",
     "Castell pum ochr ar graig dywodfaen ger afon Dyfrdwy; cariwyd ei gerrig yn ddiweddarach i godi Eaton Hall.",
@@ -416,7 +416,7 @@ add("Q7699534", "norman", "Norman lords of Pembroke", "Arglwyddi Normanaidd Penf
     "Yn 1471 dihangodd Siasbar Tudur a Harri Tudur ifanc o Ddinbych-y-pysgod ar y môr i Lydaw.",
     ["person-harri-tudur.html"])
 add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
-    "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.")
+    "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.", ["place-picton-castle.html"])
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
     "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-llawhaden-castle.html", "place-stdavids.html"])
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
@@ -489,7 +489,7 @@ add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams
 add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
 add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "")
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
-    "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.")
+    "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
     "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.",
     ["place-st-donats-castle.html"])
