@@ -1306,7 +1306,7 @@ ADD["event:Cadwaladr"] = dict(
         "Lloyd yn egluro i Wynedd, wedi i’w dad Cadwallon syrthio, gael ei llywodraethu gan Gadafael fab Cynfedw, tra bu’n rhaid i "
         "Gadwaladr, yn ifanc o hyd yn ôl pob tebyg, aros. Yn y blynyddoedd hynny Penda o Fersia oedd y prif rym yn ne Prydain, ac, "
         "hyd y gellir barnu, roedd ganddo gefnogaeth y Cymry bob cam.[[cite:b3a-lloyd-winwaed]]",
-        "Yn 655 gorymdeithiodd arweinwyr Cymru gyda Penda ar Fryneich. Caewyd Oswy i mewn yng nghaer Iudeu, ger Moryd Forth, a’i "
+        "Yn 655 gorymdeithiodd arweinwyr Cymru gyda Phenda ar Fryneich. Caewyd Oswy i mewn yng nghaer Iudeu, ger Moryd Forth, a’i "
         "orfodi i ildio trysorau ei gelc brenhinol, ‘the rich spoils of many a victory over the Britons’, a rannodd Penda. ‘The "
         "delight of the Cymry at recovering their ancient possessions,’ ysgrifennodd Lloyd, ‘made memorable for years to come the "
         "Restoration of Iudeu’, Atbret Iudeu, a’r hen air atbret yw edfryd y Gymraeg ddiweddar.[[cite:b3a-lloyd-winwaed]] O’r oes "

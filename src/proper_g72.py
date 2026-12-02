@@ -328,7 +328,7 @@ CITES["g72-cadw-penrhyn"] = dict(short=('Cadw', 'Cadw'), t='Penrhyn Castle (list
 CITES["g72-mw-bigpittour"] = dict(short=('Amgueddfa Cymru', 'Amgueddfa Cymru'), t='Big Pit: Underground Tour',
     by=('Amgueddfa Cymru – Museum Wales', 'Amgueddfa Cymru'),
     note=('Visitors travel 90 metres (300 feet) underground on a tour of a section of the original workings, led by one of Big Pit’s miner guides; they walk about 700 metres, wearing a helmet and carrying a lamp of 5 kg on a belt; up to 17 people a tour, lasting about an hour.',
-          'Mae ymwelwyr yn mynd 90 metr (300 troedfedd) dan ddaear ar daith o amgylch rhan o’r hen weithfeydd, dan arweiniad un o dywyswyr glofaol y Pwll Mawr; maent yn cerdded tua 700 metr, yn gwisgo helmed ac yn cario lamp 5 kg ar wregys; hyd at 17 o bobl ar bob taith, sy’n para tuag awr.'),
+          'Mae ymwelwyr yn mynd 90 metr (300 troedfedd) dan ddaear ar daith o amgylch rhan o’r hen weithfeydd, dan arweiniad un o dywyswyr glofaol y Pwll Mawr; maent yn cerdded tua 700 metr, yn gwisgo helmed ac yn cario lamp 5 kg ar wregys; hyd at 17 o bobl ar bob taith, sy’n para tua awr.'),
     url='https://museum.wales/learn/activity/139/Big-Pit-Underground-Tour/', lang="en")
 CITES["g72-mw-bigpitabout"] = dict(short=('Amgueddfa Cymru', 'Amgueddfa Cymru'), t='What’s Here – Big Pit National Coal Museum',
     by=('Amgueddfa Cymru – Museum Wales', 'Amgueddfa Cymru'),

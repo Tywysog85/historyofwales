@@ -80,7 +80,7 @@ _c("f19b-lloyd1-cadwallon", ("Lloyd", "Lloyd"), "A History of Wales, vol. I, pp.
     "some pedigrees say he married Penda’s sister; Bede’s Haethfelth and the ‘bellum Meicen’ of the Historia Brittonum; every bold "
     "defender of Wales was hailed a new Cadwallon, and Gwalchmai called himself ‘a foe to Edwin’; Penda slew Oswald at Maserfeld in 642.",
     "Ymosodiad Edwin oedd goresgyniad Seisnig cyntaf Cymru; ymladdodd Belyn o Lŷn ag ef ym Mryn Edwin yn Rhos ac yn Erethlyn (y "
-    "Trioedd), a cheir ‘Belin moritur’ dan 627; cynghrair Cadwallon â Penda oedd y tro cyntaf i Frython a Sais wneud achos cyffredin; "
+    "Trioedd), a cheir ‘Belin moritur’ dan 627; cynghrair Cadwallon â Phenda oedd y tro cyntaf i Frython a Sais wneud achos cyffredin; "
     "dywed rhai achau iddo briodi chwaer Penda; Haethfelth Beda a ‘bellum Meicen’ yr Historia Brittonum; galwyd pob amddiffynnwr "
     "dewr ar Gymru yn Gadwallon newydd, a galwodd Gwalchmai ei hun yn ‘gâl Edwin’; lladdodd Penda Oswald ym Maserfeld yn 642."),
    _L1)
@@ -530,7 +530,7 @@ ADD["person:cadwallon"] = dict(
         "Fôn, a thybiai Lloyd mai Bryn Edwin efallai yw’r lle a elwir heddiw Bryn yr Odyn, ger Llanelian. Dengys Annales Cambriae fod Belyn "
         "yn ŵr o gig a gwaed, oherwydd cofnodant ei farw yn 627 OC.[[cite:f19b-lloyd1-cadwallon]]",
         "## Cynghrair na welwyd ei bath",
-        "Pan ddaeth Cadwallon yn ôl o Iwerddon, gwnaeth rywbeth newydd. Gwnaeth gynghrair â Penda, arweinydd y Mersiaid, Saeson blaenau "
+        "Pan ddaeth Cadwallon yn ôl o Iwerddon, gwnaeth rywbeth newydd. Gwnaeth gynghrair â Phenda, arweinydd y Mersiaid, Saeson blaenau "
         "Trent. Erioed o’r blaen, hyd y gallai Lloyd weld, nid oedd Brython a Sais wedi gwneud achos cyffredin mewn unrhyw ffrae yn yr "
         "ynys.[[cite:f19b-lloyd1-cadwallon]]",
         "Roedd gan Penda ei resymau ei hun, oherwydd fel Mersiad digiai at nerth Northumbria. Roedd Cadwallon wedi dysgu mewn blynyddoedd "

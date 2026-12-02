@@ -114,7 +114,7 @@ GROW["bigpit"] = dict(en=[
     "Its steel headgear, put up in 1921 in place of a wooden one, still stands over the shaft with its tram circuit, a rare survival that Cadw lists at Grade II*. Big Pit is the most complete of the old pits of south Wales, and it reopened as a museum in 1983.[[cite:g76-cadw-bigpit]]",
 ], cy=[
     "## Wedi’u gwisgo fel glowyr",
-    "Mae’r daith danddaearol yn para tuag awr ac yn mynd 90 metr, tua 300 troedfedd, dan ddaear. Mae pob ymwelydd yn gwisgo helmed a gwregys yn cario lamp 5 cilogram, ac yn cerdded tua 700 metr drwy’r hen weithfeydd.[[cite:g72-mw-bigpittour]]",
+    "Mae’r daith danddaearol yn para tua awr ac yn mynd 90 metr, tua 300 troedfedd, dan ddaear. Mae pob ymwelydd yn gwisgo helmed a gwregys yn cario lamp 5 cilogram, ac yn cerdded tua 700 metr drwy’r hen weithfeydd.[[cite:g72-mw-bigpittour]]",
     "Mae pob parti o hyd at ddau ar bymtheg yn mynd o amgylch rhan o’r hen weithfeydd gydag un o dywyswyr glofaol y Pwll Mawr, i weld sut fywyd oedd gan y miloedd o ddynion a weithiai ar y ffas lo.[[cite:g72-mw-bigpittour,g72-mw-bigpitabout]]",
     "## Pwll glo go iawn",
     "Mae’r Pwll Mawr yn bwll glo go iawn, yn uchel ar rostiroedd grugog Blaenafon, ac mae’n cadw llawer o nodweddion ei fywyd gwaith: baddonau’r pwll, adeiladau’r lofa a’r twneli a fu unwaith yn atseinio i sŵn y glowyr.[[cite:g72-mw-bigpitabout]]",

@@ -164,7 +164,7 @@ _c("f22a-wcd-cadwallon", _WCD_S, "A Welsh Classical Dictionary: Cadfan ap Iago a
     "a Môn); dihangodd Cadwallon i Iwerddon, a’i osgordd, na ofynnodd ddim ganddo, yw un o Dri Diwair Deulu; cerdd yn Llyfr "
     "Taliesin am Gadwallon yn dod dros Fôr Iwerddon ac yn sefydlu ei lys eto yn Ardd Nefon; ni allai ei alltudiaeth fod wedi para saith mlynedd fel y dywed y triawd, oherwydd roedd yn ôl yng Nghymru yn 633 "
     "neu cyn hynny; cerdd y Llyfr Coch am wersyll Cadwallon ar Hafren, a thu draw i afon Dygen, bron â llosgi Meigen; roedd "
-    "Meigen ger y Trallwng, ond Hatfield Chase yw Haethfelth yn ôl pob tebyg; yn 633 lladdodd Cadwallon, gyda Penda, Edwin "
+    "Meigen ger y Trallwng, ond Hatfield Chase yw Haethfelth yn ôl pob tebyg; yn 633 lladdodd Cadwallon, gyda Phenda, Edwin "
     "yn Haethfelth (Beda)."),
    _WCD)
 

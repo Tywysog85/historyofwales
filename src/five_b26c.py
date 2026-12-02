@@ -71,7 +71,7 @@ _c("f26c-lloyd1-918", _L1, _HW + "vol. I, chapter X, pp. 331–333", _LLOYD1,
     "Clydog died two years after 918, and Hywel’s Seisyllwg united to Dyfed formed Deheubarth, from the Dyfi to the Tawe; one "
     "prince only among the rulers of medieval Wales was honoured with the title ‘Good’.",
     "O feibion Rhodri, bu farw Merfyn yn 904, Cadell yn 909 (neu 910) ac Anarawd yn 916; wedi marw Æthelflæd cydnabu tywysogion "
-    "Cymru frenin Wessex: ‘Hywel a Chlydog ac Idwal’, medd y cronicl a gedwid yng Nghaerwynt, ‘gyda holl hil y Cymry, a’i "
+    "Cymru frenin Wessex: ‘Hywel a Clydog ac Idwal’, medd y cronicl a gedwid yng Nghaerwynt, ‘gyda holl hil y Cymry, a’i "
     "ceisiasant yn arglwydd iddynt’ (918); Idwal Foel, mab Anarawd, a lywodraethai Wynedd bellach, a Hywel a Chlydog, meibion "
     "Cadell, y de; Hywel a Chlydog oedd llywodraethwyr Seisyllwg, a rannwyd rhyngddynt yn ôl arfer Cymru; priododd Hywel ag Elen, "
     "merch Llywarch ap Hyfaidd, olaf hen linach Dyfed, a fu farw yn 904; bu farw Clydog ddwy flynedd wedi 918, a ffurfiodd "
@@ -658,7 +658,7 @@ ADD["battle:rhodri878"] = dict(
         "Felly cadwodd meibion Rhodri diroedd eu tad i ganrif newydd. Bu farw Merfyn yn 904, Cadell yn 909 ac Anarawd, yr hynaf, yn "
         "916.[[cite:f26c-lloyd1-918]]",
         "Erbyn hynny teyrnasai cenhedlaeth newydd. Daliai Idwal Foel, mab Anarawd, Wynedd, a daliai Hywel a Chlydog, meibion Cadell, "
-        "y de. Yn 918 enwodd y cronicl a gedwid yng Nghaerwynt y tri ynghyd, ‘Hywel a Chlydog ac Idwal’, pan aethant gyda’r holl "
+        "y de. Yn 918 enwodd y cronicl a gedwid yng Nghaerwynt y tri ynghyd, ‘Hywel a Clydog ac Idwal’, pan aethant gyda’r holl "
         "Gymry at Edward yr Hynaf a’i gymryd yn arglwydd iddynt.[[cite:f26c-lloyd1-918]]",
         "Aeth Hywel, ŵyr y brenin a syrthiodd yn 878, ymlaen i uno Seisyllwg a Dyfed yn un deyrnas Deheubarth, o’r Ddyfi i’r Tawe, "
         "ac ef yn unig o lywodraethwyr Cymru’r Oesoedd Canol a gofiwyd fel ‘y Da’. Torrwyd yr undeb a adeiladodd Rhodri pan fu farw, "
