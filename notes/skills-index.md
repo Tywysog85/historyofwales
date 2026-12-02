@@ -576,3 +576,22 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - 18th-century people in the daily batch (2 Dec 2026): lines 2877–2878
 - Cite keys take hyphens, not underscores (2 Dec 2026): lines 2880–2881
 - A batch of new long reads from one wiring file (2 Dec 2026): lines 2883–2884
+
+**Full SKILLS.md before the 2 December 2026 shortening** (whole copy: lines 2888–3006; the long versions of every entry now in SKILLS.md)
+
+- Every skill by topic (where to find it): lines 2896–2922
+- Publishing (as of 18 November 2026): lines 2924–2933
+- Jobs on the Mini-PC instead of Actions (20 November 2026): lines 2935–2940
+- More picture sources when Commons has nothing (20 November 2026, Ifan agreed): lines 2942–2946
+- Keep Actions runs low (18 November 2026): lines 2948–2950
+- Emails from GitHub: only real problems (17 November 2026): lines 2952–2954
+- Building: lines 2956–2961
+- Page addresses and finding pages: lines 2963–2967
+- Adding content: the checklist: lines 2969–2979
+- Ifan's PC copy: lines 2981–2987
+- New skills: lines 2989–2989
+- Left-over PC locks clear themselves (2 Dec 2026): lines 2991–2994
+- Daily check when the PC is off (2 Dec 2026): lines 2996–2998
+- When a PC data refresh stops the publish (2 Dec 2026): lines 3000–3001
+- Shrinking a big 3D model without changing it (2 Dec 2026): lines 3002–3003
+- Older entries: lines 3004–3006

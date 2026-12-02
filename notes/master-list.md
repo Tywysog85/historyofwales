@@ -1,6 +1,6 @@
 # Master list: everything still to do
 
-Ifan's one list of everything still to do or add to the site (remade 1 December 2026, afternoon, joining the old plan, the master list and today's plan). Take a line off when it goes live; add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday (48% at 10:17 PM Tue 1 Dec).
+Ifan's one list of everything still to do or add to the site (remade 1 December 2026, afternoon, joining the old plan, the master list and today's plan). Take a line off when it goes live (finished lines go word for word to `notes/archive/master-list-done.md`); add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday (48% at 10:17 PM Tue 1 Dec).
 
 ## The big plan (Ifan, 29 Nov to 1 Dec)
 
@@ -69,12 +69,6 @@ Checks and tidying:
 - The Listen audio for every page, once every page is at least 10 minutes, only when Ifan says go (paid Azure budget £15 to £20 a month at most, cost shown first).
 - Then visit audio guides, days out, Ask a historian, and zoomable maps.
 - The ~600 new pages that can't reach 10 minutes.
-
-## Done (recent)
-
-- Old plan items: Cad Goddeu page; the forum (live, Ifan approves every post) and the YesCymru headlines (on What's New and the Senedd pages); Ko-fi card and footer; Grove, Pontypridd bridge and Stanley fixes; the AI-feature pages and the Cardiff and Bangor colleges page; Ffagan, Dyfan, Elfan, Medwy and the long read on south Wales as the first home of Christianity; Andragathius and The Two King Arthurs; Royal palaces of Wales; Tonypandy riots page; Garth Celyn 3D; every page to 5 minutes (except the old texts, over the week); the Glyndŵr and Llywelyn pages to 10 minutes.
-- The eight people: Arthur Prince of Wales, Zephaniah Williams, Gareth Jones, Paul Robeson, Dafydd Gam, Sir Thomas Picton, Gwladus Ddu, Sir John Wynn of Gwydir (all 10 minutes), with William Jones the Chartist and Custennin Fendigaid.
-- All 9 cathedrals; 9 hillfort pages at 10 minutes; Llyn Brianne, Claerwen, Clywedog, Brenig, Eigiau; the new logo; Ko-fi cover and the logo on Bookshop.org and Patreon (Ifan, 1 Dec); school trails and the KS2 famous people page (1 Dec); the museums and the four musicians (Manics, Stereophonics, Shakin' Stevens, Bronwen Lewis); the last 11 audio files OK'd (up to £3); Wilson and Blackett PDFs received.
 
 ## Waiting on Ifan
 
