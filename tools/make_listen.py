@@ -383,8 +383,16 @@ def render(x, lang, key, out_path, sections=None):
     codec = ["-c:a", "libmp3lame", "-b:a", "64k"] if mp3 else ["-c:a", "aac", "-aac_coder", "twoloop", "-b:a", BITRATE, "-movflags", "+faststart"]
     meta = ["-metadata", f"title={x['cy'] if lang == 'cy' else x['en']}", "-metadata", "artist=Hanes Cymru" if lang == "cy" else "artist=History of Wales",
             "-metadata", "album=Hanes Cymru · History of Wales"]
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(eng.rate), "-ac", "1", "-i", raw,
-                    "-af", "loudnorm=I=-18:TP=-1.5:LRA=11,aresample=24000", "-ac", "1", "-ar", "24000", *codec, *meta, out_path], check=True)
+    # -nostdin and a time limit: on 2 Dec 2026 one file hung in loudnorm twice for over an hour and held up every PC job.
+    # If loudnorm takes too long, the file is made again with a plain level limiter instead (sounds almost the same).
+    def ff(af, limit):
+        subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(eng.rate), "-ac", "1", "-i", raw,
+                        "-af", af, "-ac", "1", "-ar", "24000", *codec, *meta, out_path], check=True, stdin=subprocess.DEVNULL, timeout=limit)
+    try:
+        ff("loudnorm=I=-18:TP=-1.5:LRA=11,aresample=24000", 900)
+    except subprocess.TimeoutExpired:
+        print(f"  {x['id']}-{lang}: loudnorm took over 15 minutes; making it with a limiter instead", flush=True)
+        ff("aresample=24000,alimiter=limit=0.84", 900)
     os.remove(raw)
     return len(pcm) / eng.rate, marks
 
