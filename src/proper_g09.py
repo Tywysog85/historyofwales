@@ -485,7 +485,7 @@ CITES["g09-rct-ferndale"] = dict(
           "the main township of the Rhondda Fach, with its shops around The Strand, the Workmen’s General Hospital and Eye "
           "Infirmary of 1891, Darran Park and lake, an outdoor swimming pool and the Workmen’s Institute and Library.",
           "Ffurf Seisnigedig ar yr enw Cymraeg Glyn Rhedynog yw Ferndale, a fabwysiadwyd gyntaf yn y 1860au naill ai gan "
-          "David Davies o Flaengwawr, a suddodd y pyllau, neu gan ei brif ariannydd Delta Davies. Trawyd wythïen y Pedair "
+          "David Davies o Flaengwawr, a suddodd y pyllau, neu gan ei brif ariannydd Delta Davies. Trawyd gwythïen y Pedair "
           "Troedfedd ar 278 llath yn 1862, a’r flwyddyn honno aeth y llwyth cyntaf o lo ager o Lynrhedynog i Gaerdydd. Mewn "
           "cytiau pren, ‘The barracks’, y bu’r glowyr cyntaf yn byw nes i gwmni’r lofa godi terasau hir o dai cerrig yn y "
           "1870au. Daeth Glynrhedynog yn brif dref y Rhondda Fach, gyda’i siopau o gwmpas The Strand, Ysbyty Cyffredinol y "

@@ -452,7 +452,7 @@ ADD["town:town-aberfan"] = dict(
     ],
     cy=[
         "## Pris y glo",
-        "Mae’r llethr yn las unwaith eto, ond mae’r hanes am sut y daeth y tomenni i sefyll uwchben y pentref yn dechrau gyda glo, a chyda’i gost hir yng Nghymru. Roedd tua 6,000 o ddynion wedi’u lladd mewn damweiniau pyllau glo yng Nghymru ers diwedd y 1800au. Lladdodd ffrwydradau 439 yn Senghennydd yn 1913, 266 yn Gresffordd yn 1934 a 45 yn Six Bells yn 1960, ac eto dim ond 17 y cant o’r holl farwolaethau yn y pyllau oedd trychinebau o’r fath.[[cite:t3e-bbc-aberfan]]",
+        "Mae’r llethr yn las unwaith eto, ond mae’r hanes am sut y daeth y tomenni i sefyll uwchben y pentref yn dechrau gyda glo, a chyda’i gost hir yng Nghymru. Roedd tua 6,000 o ddynion wedi’u lladd mewn damweiniau pyllau glo yng Nghymru ers diwedd y 1800au. Lladdodd ffrwydradau 439 yn Senghennydd yn 1913, 266 yng Ngresffordd yn 1934 a 45 yn Six Bells yn 1960, ac eto dim ond 17 y cant o’r holl farwolaethau yn y pyllau oedd trychinebau o’r fath.[[cite:t3e-bbc-aberfan]]",
         "## Y rhybuddion",
         "Nid oedd y domen a syrthiodd ar Bantglas wedi bod yno’n hir. Canfu’r adroddiad geodechnegol a wnaed i’r Tribiwnlys i Domen 7 gael ei dechrau tua Phasg 1958, ar linell y ffynhonnau lle codai dŵr o’r mynydd, a bod sorod ymhlith y deunydd a dipiwyd arni.[[cite:g30-aberfan-tech]]",
         "Roedd y perygl wedi’i weld. Ar 24 Gorffennaf 1963 ysgrifennodd peiriannydd bwrdeistref Merthyr Tudful fod y slyri a dipid y tu ôl i Ysgolion Pantglas mor llifeiriol, a’r llethr mor serth, fel na allai ‘aros yn ei le yn y gaeaf nac ar adegau o law trwm’.[[cite:g30-nuff-let1963]]",
