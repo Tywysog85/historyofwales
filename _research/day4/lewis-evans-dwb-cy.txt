@@ -1,0 +1,216 @@
+https://bywgraffiadur.cymru/article/c-EVAN-LEW-1700.html
+
+EVANS, LEWIS (c. 1700 - 1756), gwneuthurwr mapiau
+Enw: Lewis Evans
+Dyddiad geni: c. 1700
+Dyddiad marw: 1756
+Priod: Martha Evans (née Hoskins)
+Plentyn: Amelia Evans
+Rhyw: Gwryw
+Galwedigaeth: gwneuthurwr mapiau
+Maes gweithgaredd: Celf a Phensaernïaeth; Peirianneg, Adeiladu, Pensaerniaeth Forwrol ac Arolygu Tir; Teithio
+Awdur: Mary Gwyneth Lewis
+
+Ganwyd fel y tybir, ym mhlwyf Llangwnadl, Sir Gaernarfon. Daeth yn fesurydd ym Mhennsylvania. Yn 1749 cyhoeddodd A Map of Pensilvania, New Jersey, New York and the three Delaware Counties, yn cynnwys nodiadau ar fellt a thrydan. Ei fap mwyaf nodedig ydyw A General Map of the Middle British Colonies in America a gyhoeddwyd yn 1755; ystyrid hwn yr awdurdod pennaf ar benderfynnu ymrafael ynglŷn â ffiniau, a gwnaed defnydd helaeth ohono yn ystod y Rhyfel Saith Mlynedd. Yn yr Analysis a gyhoeddwyd gyda'r map mynegwyd syniadau gan Evans am hawliau tirol Ffrainc a arweiniodd i feirniadaeth lem arno mewn ysgrif ddi-enw yn y New York Mercury, 5 Ionawr 1756; ymhen pum niwrnod atebodd Evans trwy gyhoeddi ail draethawd. Yr oedd yn ei fryd gyhoeddi mapiau o'r holl daleithiau unigol, ond bu farw, 12 Mehefin 1756, cyn cwpláu'r gwaith; yr oedd ar y pryd yng ngharchar yn Efrog Newydd oherwydd cyhuddiad am enllib yn erbyn y llywodraethwr Robert Hunter Morris. Defnyddiwyd llawer o'i fap heb gydnabyddiaeth rhwng 1755 ac 1814 gan gyhoeddwyr mapiau yn Llundain; yn 1776 fe'i cyhoeddwyd gan Thomas Pownall gyda'i Topographical Description of North America a throsglwyddwyd yr elw i deulu Evans a oedd mewn amgylchiadau cyfyng.
+Priododd Martha Hoskins (bu farw c. 1746), yn Eglwys Crist, Philadelphia ym 1743, a ganwyd iddynt ferch, Amelia, (a phlant eraill o bosib).
+
+Awdur
+Mary Gwyneth Lewis, (1912 - 1999)
+
+Ffynonellau
+
+Henry N. Stevens, Lewis Evans, His Map of the Middle British Colonies in America; a comparitive account of eighteen different editions published betwwen 1755 and 1814 (ail arg.), 1920
+
+Dictionary of American Biography, 1931
+
+C. A. W. Pownall, Thomas Pownall, governor of Massachusetts Bay, author of The letters of Junius with a supplement comparing the colonies of Kings George III and Edward VII (1908)
+
+P. L. Phillips, A List of Geographical Atlases in the Library of Congress (Washington 1909-20)
+
+Cat. of the Printed Maps, Plans and Charts in the British Museum (1885)
+
+Lawrence Henry Gipson, Lewis Evans to which is added Evans' A brief account of Pennsylvania (Philadelphia 1939)
+
+Gwreiddiau Gwynedd Roots, Ebrill 1987
+
+Y Casglwr pob peth printiedig, rhif 34, Mawrth 1988
+
+Darllen Pellach
+
+BBC cymrufyw: Cymro wnaeth roi America ar y map (cyrchwyd Awst 2019)
+
+Erthygl Wicipedia: Lewis Evans (tirfesurydd)
+
+Dolenni Ychwanegol
+
+VIAF: 77095575
+
+Wikidata: Q6536537
+
+Dyddiad cyhoeddi: 1953
+Hawlfraint Erthygl: http://rightsstatements.org/page/InC/1.0/
+
+Dolen-->
+
+Argraffu
+Cyfeirnodi
+
+Mae'r Bywgraffiadur Cymreig yn cael ei ddarparu gan Lyfrgell Genedlaethol Cymru a Chanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru. Mae ar gael am ddim ac nid yw'n derbyn cymorth grant. Byddai cyfraniad ariannol yn ein helpu i gynnal a gwella'r wefan er mwyn i ni fedru parhau i gydnabod Cymry sydd wedi gwneud cyfraniad nodedig i fywyd yng Nghymru a thu hwnt.
+
+Ewch i'n tudalen codi arian am ragor o wybodaeth.
+
+Cyfrannu
+
+Arddull APA
+
+×
+
+Lewis, M. G., (1953). EVANS, LEWIS (c. 1700 - 1756), gwneuthurwr mapiau. Y Bywgraffiadur Cymreig. Adferwyd 2 Maw 2026, o https://bywgraffiadur.cymru/article/c-EVAN-LEW-1700
+
+Copïo i'r clipfwrdd
+
+var words = "";
+
+$(".bywg_article_page").mark(words, {
+
+"separateWordSearch": false,
+"element": "em",
+"className": "highlight",
+"wildcards": "enabled",
+});
+
+$(document).ready(function () {
+$('#bywg_archived').hide();
+$('#bywg_correction').hide();
+
+$('#bywg_archived_link').click(function() {
+$('#bywg_archived').show();
+});
+$('#bywg_archived_link_bottom').click(function() {
+$('#bywg_archived').show();
+});
+
+$('#bywg_correction_link').click(function() {
+$('#bywg_correction').show();
+});
+$('#bywg_correction_link_bottom').click(function() {
+$('#bywg_correction').show();
+});
+});
+
+// Change the url to the corresponding article
+var altArticle = "s3-EVAN-LEW-1700";
+var link = document.getElementById('langSwitch').href;
+var output = link.substring(0, link.lastIndexOf('/') + 1) + altArticle;
+document.getElementById('langSwitch').href = output;
+document.getElementById('langSwitchMobile').href = output;
+
+var article = document.getElementsByClassName('article');
+
+console.log(article);
+
+// https://stackoverflow.com/a/45616055
+function copyToClipboard() {
+var selection = window.getSelection(),
+selectData = document.createRange();
+
+selection.removeAllRanges();
+selectData.selectNodeContents(bywg_citation_quote);
+selection.addRange(selectData);
+var copyResult = document.execCommand("copy");
+
+if(copyResult)
+selection.removeAllRanges();
+else
+alert("Your browser does not support clipboard commands, press ctrl+c");
+}
+
+-->
+
+Preifatrwydd a Chwcis
+
+Hawlfraint
+
+Y Prosiect
+
+Cymorth
+
+Cysylltu
+
+Frig y dudalen
+-->
+
+-->
+
+function assignLiveFilter() {
+$('#filter-facets-author').fastLiveFilter('#filterlist-author');
+$('#filter-facets-category').fastLiveFilter('#filterlist-category');
+}
+$(function () {
+assignLiveFilter();
+});
+
+$('.popover-share-icon').popover({
+html: true,
+content: function () {
+return $('.popover-share-content').html();
+}
+});
+
+$('.popover-share-icon').click(function (e) {
+e.stopPropagation();
+});
+
+$(document).click(function (e) {
+if (($('.popover').has(e.target).length == 0) || $(e.target).is('.close')) {
+$('.popover-share-icon').popover('hide');
+}
+});
+
+// Avoid bug with having to click twice to open popover after close
+$('body').on('hidden.bs.popover', function (e) {
+$(e.target).data("bs.popover").inState.click = false;
+});
+
+$(document).ready(function() {
+$('[data-toggle="popover"]').popover({
+html: true,
+content: function() {
+return $('#popover-content').html();
+}
+});
+});
+
+$(function(){
+$(".dropdown-menu button").click(function(){
+$(".bywg_search_button_left:first-child").text($(this).text());
+$(".bywg_search_button_left:first-child").val($(this).text());
+});
+});
+
+var textScore = $("#textScore").detach();
+var textOrder = $("#textOrder").detach();
+var searchType = $("#searchType");
+
+$("#freeText").click(function(){
+searchType.detach();
+$("#freeText").append(textScore);
+$("#freeText").append(textOrder);
+});
+$("#nameSearch").click(function(){
+$("#nameSearch").append(searchType);
+$("#searchType").val("nameSearch");
+});
+
+function googleSearch(e) {
+e.preventDefault();
+
+const form = e.target; // the form that was submitted
+const q = form.querySelector("input[name='query']").value;
+
+const url =
+"https://www.google.com/search?q=site:bywgraffiadur.cymru/ " +
+encodeURIComponent(q);
+
+window.location.href = url;
+}
