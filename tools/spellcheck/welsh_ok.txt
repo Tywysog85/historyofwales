@@ -1,4 +1,4 @@
-# Words the weekly Welsh spell check flagged that are fine (one per line). See SKILLS.md, "Weekly Welsh spell check".
+# Words the weekly Welsh spell check flagged that are fine (one per line). See notes/skills-index.md, "Weekly Welsh spell check".
 
 achyddwyr
 adwaenais
