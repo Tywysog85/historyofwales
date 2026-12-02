@@ -419,6 +419,7 @@ a { color: inherit; text-decoration: none; }
 table { break-inside: avoid; }
 .credits { break-before: page; font-size: 8.2pt; line-height: 1.25; }
 .credits .url { color: #777; word-break: break-all; }
+.credits p { break-inside: avoid; }
 .credits h2 { font-size: 18pt; text-align: center; }
 .credits h4 { margin: 0.8em 0 0.2em; font-size: 10pt; }
 .credits p { text-align: left; text-indent: 0 !important; margin-bottom: 2pt; }
