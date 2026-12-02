@@ -28,6 +28,7 @@ Keys (never in the code): AZURE_F0_KEY (+ AZURE_F0_REGION) for Microsoft, the FR
 it cannot charge; 500,000 characters a month, 20 requests a minute, so one shard); the paid key is never read;
 ELEVENLABS_API_KEY for ElevenLabs. Kokoro and Piper are free and need none.
 """
+import shutil
 import array, glob, http.client, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, wave
 from xml.sax.saxutils import escape
 
@@ -400,6 +401,23 @@ def ready(x, req):
     return words(x) >= int(req.get("min_words") or 0)
 
 
+SAVED = os.path.join(ROOT, "listen_out_saved")
+
+
+def saved(xid, lang):
+    """A file already recorded (and paid for) by a run that was stopped partway, kept in listen_out_saved:
+    reused when its words and voice still match, so it is never paid for twice (2 Dec 2026)."""
+    j, m = os.path.join(SAVED, f"{xid}-{lang}.json"), os.path.join(SAVED, f"{xid}-{lang}.m4a")
+    if not (os.path.exists(j) and os.path.exists(m)):
+        return None
+    d = json.load(open(j, encoding="utf-8"))
+    return (j, m) if d.get("hash") == L.words_hash(everything()[xid], lang) and d.get("voice") == request().get(lang) else None
+
+
+def cost_chars(x, lang):
+    return 0 if saved(x["id"], lang) else L.chars(x, lang)
+
+
 def jobs():
     """Every (id, lang) whose file is missing, out of date, read by another voice, or asked for again."""
     req, out, by_id = request(), [], everything()
@@ -436,11 +454,11 @@ def main():
             cap_chars = max(pounds, 0) / POUNDS_PER_MILLION * 1e6
         else:
             cap_chars = float(request().get("max_chars") or float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6)
-        if sum(L.chars(by_id[x], lang) for x, lang in js) > cap_chars:
+        if sum(cost_chars(by_id[x], lang) for x, lang in js) > cap_chars:
             ids = sorted({x for x, _ in js}, key=lambda x: (x not in {s["id"] for s in F.STORIES}, bool(L.MANIFEST.get(x)), x))
             keep, used = set(), 0
             for x in ids:
-                c = sum(L.chars(by_id[x], lang) for y, lang in js if y == x)
+                c = sum(cost_chars(by_id[x], lang) for y, lang in js if y == x)
                 if used + c <= cap_chars:
                     keep.add(x)
                     used += c
@@ -451,7 +469,7 @@ def main():
         shards = [[] for _ in range(n)]
         for i, j in enumerate(js):
             shards[i % n if (i // n) % 2 == 0 else n - 1 - i % n].append(j)
-        chars = sum(L.chars(by_id[x], lang) for x, lang in js)
+        chars = sum(cost_chars(by_id[x], lang) for x, lang in js)  # only what is paid for: saved files cost nothing
         print(json.dumps({"count": len(js), "chars": chars, "pounds": round(chars / 1e6 * POUNDS_PER_MILLION, 2),
                           "left_for_next_week": len(left), "shards": [i for i in range(n) if shards[i]], "jobs": shards}))
         return
@@ -493,6 +511,14 @@ def main():
             x, key = by_id[xid], req[lang]
             name = f"{xid}-{lang}.m4a"
             t0 = time.time()
+            sv = saved(xid, lang)
+            if sv:  # recorded by a stopped run: reuse it, nothing to pay
+                shutil.copyfile(sv[1], os.path.join(out, name))
+                d = json.load(open(sv[0], encoding="utf-8"))
+                d["release"] = release_of(x, lang)
+                json.dump(d, open(os.path.join(out, f"{xid}-{lang}.json"), "w"), ensure_ascii=False)
+                print(f"{name}: reused from listen_out_saved (already paid for)", flush=True)
+                continue
             try:
                 secs, marks = render(x, lang, key, os.path.join(out, name))
             except (Exception, SystemExit) as ex:  # noqa: BLE001  one file failing should not stop the rest of the shard

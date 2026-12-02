@@ -24,3 +24,4 @@ node_modules/
 package-lock.json
 worker/.dev.vars
 _cards/
+listen_out_saved/

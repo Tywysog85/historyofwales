@@ -5,7 +5,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "max_pounds": 6.1,
+ "max_pounds": 2.5,
  "min_words": 2200,
  "need_pictures": true,
  "sample": null,
@@ -599,7 +599,7 @@
   "place-botanic"
  ],
  "paid": true,
- "month_pounds": 21.5,
+ "month_pounds": 23.5,
  "langs": [
   "cy"
  ],
