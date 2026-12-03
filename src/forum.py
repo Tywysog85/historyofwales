@@ -93,8 +93,8 @@ def api():
     return (os.environ.get("FORUM_URL") or os.environ.get("LEADERBOARD_URL") or "").strip().rstrip("/")
 
 
-def _fetch_feed(lang):
-    req = urllib.request.Request(FEEDS[lang], headers={"User-Agent": "historyofwales.cymru headlines"})
+def _fetch_feed(lang, url=None):
+    req = urllib.request.Request(url or FEEDS[lang], headers={"User-Agent": "historyofwales.cymru headlines"})
     with urllib.request.urlopen(req, timeout=8) as r:
         x = r.read().decode("utf-8", "replace")
     import email.utils
@@ -168,11 +168,65 @@ def news_box(name, doc):
     if "_box" not in _CACHE:
         nb = news_block(3)
         bi = g["bi"]
-        _CACHE["_box"] = (f'<section class="tight yn-box"><div class="wrap"><h2 class="sub-h">{bi("From YesCymru", "Gan YesCymru")}</h2>{nb}</div></section>' if nb else "")
+        _CACHE["_box"] = (f'<section class="tight yn-box"><div class="wrap"><h2 class="sub-h">{bi("From YesCymru", "Gan YesCymru")}</h2>{nb}<p class="more-row"><a class="btn" href="wales-today.html">{bi("More news and politics: Wales Today", "Rhagor o newyddion a gwleidyddiaeth: Cymru Heddiw")} →</a></p></div></section>' if nb else "")
     return doc.replace("<!--read-next-->", _CACHE["_box"] + "<!--read-next-->", 1) if _CACHE["_box"] else doc
 
 
 _CACHE = {}
+
+# Will Hayward's Substack (Ifan, 3 Dec 2026): Welsh journalist writing on Wales and Welsh politics. Headlines only, each
+# linking to his post; English only (his newsletter is in English). Saved copy src/hayward_news.json when the feed is down.
+HW_FEED = "https://willhaywardwales.substack.com/feed"
+HW_HOME = "https://substack.com/@willhayward"
+HW_SAVED = os.path.join(HERE, "hayward_news.json")
+# the What's New section holding both (name chosen by Ifan, 3 Dec 2026)
+NP_TITLE = ("Wales Today: News and Politics", "Cymru Heddiw: Newyddion a Gwleidyddiaeth")
+
+
+def hayward_headlines(n=6):
+    items = []
+    if os.environ.get("YESCYMRU_FETCH", "1") != "0":
+        try:
+            items = _fetch_feed("en", HW_FEED)
+        except Exception as ex:
+            print(f"Will Hayward ({type(ex).__name__}): feed not reached; using src/hayward_news.json")
+    if not items and os.path.exists(HW_SAVED):
+        with open(HW_SAVED, encoding="utf-8") as fh:
+            items = json.load(fh).get("items", [])
+    items = [i for i in items if re.match(r"^https://willhaywardwales\.substack\.com/p/", i.get("u", ""))
+             and not _CELT.search(i.get("t", "") + " " + i.get("u", ""))]
+    return items[:n]
+
+
+def hayward_block(n=6):
+    """Will Hayward's newest Substack posts: headline links out, nothing copied. Same cards as the YesCymru list."""
+    bi, e = g["bi"], g["e"]
+    items = hayward_headlines(n)
+    if not items:
+        return ""
+    lists = ""
+    for lang in ("en", "cy"):
+        li = ""
+        for i in items:
+            de, dc = _date(i.get("d", ""))
+            li += (f'<li><a href="{e(i["u"])}" target="_blank" rel="noopener"><time datetime="{e(i.get("d", ""))}">{de if lang == "en" else dc}</time>'
+                   f'<b lang="en">{e(i["t"])}</b></a></li>')
+        lists += f'<ul class="yn-list hw-list l-{lang}" lang="{lang}">{li}</ul>'
+    note = bi("The latest from Will Hayward, the award-winning journalist who writes on Wales and Welsh politics. Each one opens on his Substack (in English).",
+              "Y diweddaraf gan Will Hayward, y newyddiadurwr arobryn sy’n ysgrifennu am Gymru a gwleidyddiaeth Cymru. Mae pob un yn agor ar ei Substack (yn Saesneg).")
+    more = (f'<a class="btn l-en" lang="en" href="{HW_HOME}" target="_blank" rel="noopener">Will Hayward on Substack →</a>'
+            f'<a class="btn l-cy" lang="cy" href="{HW_HOME}" target="_blank" rel="noopener">Will Hayward ar Substack →</a>')
+    return f'<style>{YN_CSS}.hw-list a{{border-left-color:#ff6719}}.hw-list a:hover,.hw-list a:focus-visible{{border-color:#ff6719}}</style>{lists}<p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+
+
+def politics_section():
+    """The Wales Today page (wales-today.html): YesCymru's headlines, then Will Hayward's posts, each under its own heading."""
+    bi = g["bi"]
+    parts = ""
+    for blk, en, cy in ((news_block(6), "From YesCymru", "Gan YesCymru"), (hayward_block(6), "From Will Hayward", "Gan Will Hayward")):
+        if blk:
+            parts += f'<h3 class="np-h" style="margin:2rem 0 .8rem">{bi(en, cy)}</h3>{blk}'
+    return parts
 
 
 def page():
