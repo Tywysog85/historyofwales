@@ -137,6 +137,14 @@ PLACE_PHOTOS.update({
  "castell-collen": ("Castell Collen Roman Fort - geograph.org.uk - 413626.jpg", "The grassy ramparts of Castell Collen Roman fort above the Ithon", "Cloddiau glaswelltog caer Rufeinig Castell Collen uwchben Ieithon", "David Medcalf, CC BY-SA 2.0"),
 })
 
+# Caer Gai, Bersham Ironworks, the Rhondda Heritage Park and Pontypridd Old Bridge from Coflein and Cadw (day 5, 3 December 2026), pictures from _research/day5/pictures.json
+PLACE_PHOTOS.update({
+ "caer-gai": ("Caer Gai, Llanuwchllyn, Plasty o'r 17g y tu fewn i gaer Rhufeinig; a grade II* important mid C17 gentry house withing a Roman fort (Caer Gai); Eryri National Park 01.jpg", "Caer Gai at Llanuwchllyn: the 17th-century house standing inside the Roman fort", "Caer Gai, Llanuwchllyn: y plasty o’r 17eg ganrif sy’n sefyll y tu mewn i’r gaer Rufeinig", "Llywelyn2000, CC BY-SA 4.0"),
+ "bersham-ironworks": ("Bersham ironworks - octagonal building - geograph.org.uk - 5610978.jpg", "The octagonal cannon foundry of about 1775 at Bersham Ironworks", "Y ffowndri ganonau wythonglog o tua 1775 yng Ngwaith Haearn y Bers", "Stephen Craven, CC BY-SA 2.0"),
+ "rhondda-heritage-park": ("Lewis Merthyr Colliery.jpg", "The headframes and engine houses of the Lewis Merthyr Colliery, Rhondda Heritage Park, Trehafod", "Fframiau pen pwll a thai injan Glofa Lewis Merthyr, Parc Treftadaeth Cwm Rhondda, Trehafod", "FruitMonkey, CC BY-SA 3.0"),
+ "pontypridd-old-bridge": ("The Old Bridge, Pontypridd.jpg", "William Edwards’s Old Bridge of 1756 over the Taff at Pontypridd, with the Victoria Bridge behind", "Hen Bont William Edwards o 1756 dros afon Taf ym Mhontypridd, a Phont Victoria y tu ôl iddi", "Varitek, CC BY-SA 3.0"),
+})
+
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
 for _i in range(1, 31):

@@ -203,6 +203,19 @@ MORE_PLACES = [
  _p("castell-collen", "Castell Collen Roman Fort", "Caer Rufeinig Castell Collen", "roman", 52.256, -3.384, "AD 70s", "arches", "",
     "A Roman fort above the River Ithon by Llandrindod Wells, built in the years of the conquest and later made smaller, with the open trenches of the 1911–13 digging, a bath-house, a civilian settlement and a road on the line of Sarn Helen.",
     "Caer Rufeinig uwchben afon Ieithon ger Llandrindod, a godwyd ym mlynyddoedd y goresgyn ac a wnaed yn llai yn ddiweddarach, gyda ffosydd agored cloddio 1911–13, baddondy, anheddiad sifil a ffordd ar linell Sarn Helen."),
+ # day 5 (3 December 2026), from the Coflein and Cadw records in _research/day5/ (text in src/place_long_ancient_f.py)
+ _p("caer-gai", "Caer Gai Roman Fort, Llanuwchllyn", "Caer Rufeinig Caer Gai, Llanuwchllyn", "roman", 52.869, -3.669, "AD 70s", "arches", "",
+    "A Roman fort for 500 soldiers at the head of Bala Lake, on the road to Tomen y Mur, with a bath-house, an inn and a civilian settlement around it; Welsh tradition makes it the home of Cai Hir, and the poet Rowland Vaughan’s house stands inside its banks.",
+    "Caer Rufeinig i 500 o filwyr ym mhen Llyn Tegid, ar y ffordd i Domen y Mur, gyda baddondy, tafarn ac anheddiad sifil o’i chwmpas; mae traddodiad Cymru yn ei gwneud yn gartref i Gai Hir, a saif tŷ’r bardd Rowland Fychan o fewn ei chloddiau."),
+ _p("bersham-ironworks", "Bersham Ironworks", "Gwaith Haearn y Bers", "industrial", 53.036, -3.035, "1775", "wheel", "",
+    "The ironworks near Wrexham where the first coke furnace in Wales was lit in 1721, and where John Wilkinson bored cannon and the cylinders of James Watt’s steam engines; its octagonal cannon foundry of about 1775 still stands.",
+    "Y gwaith haearn ger Wrecsam lle cyneuwyd y ffwrnais olosg gyntaf yng Nghymru yn 1721, ac lle turiodd John Wilkinson ganonau a silindrau peiriannau ager James Watt; mae ei ffowndri ganonau wythonglog o tua 1775 yn sefyll o hyd."),
+ _p("rhondda-heritage-park", "Rhondda Heritage Park, Lewis Merthyr Colliery", "Parc Treftadaeth Cwm Rhondda, Glofa Lewis Merthyr", "industrial", 51.611, -3.388, "1870s", "wheel", "",
+    "The Lewis Merthyr Colliery at Trehafod, which raised a million tons of coal a year about 1900 and closed in 1983, with the two oldest headframes in Wales; now a museum where former miners lead the Black Gold tour.",
+    "Glofa Lewis Merthyr yn Nhrehafod, a gododd filiwn tunnell o lo y flwyddyn tua 1900 ac a gaeodd yn 1983, gyda’r ddwy ffrâm ben pwll hynaf yng Nghymru; bellach yn amgueddfa lle mae cyn-lowyr yn arwain taith y Glo Du."),
+ _p("pontypridd-old-bridge", "Pontypridd Old Bridge", "Yr Hen Bont, Pontypridd", "industrial", 51.605, -3.339, "1756", "arches", "",
+    "William Edwards’s single stone arch over the Taff, finished in 1756 at the fourth attempt, its weight lightened by three round holes on each side; for forty years the widest span in Britain, it gave Pontypridd its name.",
+    "Bwa carreg sengl William Edwards dros afon Taf, a orffennwyd yn 1756 ar y bedwaredd ymgais, a’i bwysau wedi’i ysgafnhau gan dri thwll crwn ar bob ochr; am ddeugain mlynedd y rhychwant lletaf ym Mhrydain, rhoddodd ei henw i Bontypridd."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
