@@ -103,8 +103,6 @@ texts/cynddelw-hywel-ab-owain
 texts/cynddelw-llansadwrn
 texts/cynddelw-llywelyn
 texts/cynddelw-marwnad-bleddyn
-texts/cynddelw-marwnad-cadwallon
-texts/cynddelw-marwnad-einion
 texts/cynddelw-marwnad-iorwerth-goch
 texts/cynddelw-marwnad-ithel
 texts/cynddelw-marwnad-owain-fychan
