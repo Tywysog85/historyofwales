@@ -54,7 +54,7 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [ ] John Elias (1774–1841): preacher
 - [ ] Jac Glan-y-gors (John Jones) (1766–1821): poet and radical
 - [ ] Walter Davies (Gwallter Mechain) (1761–1849): poet and scholar
-- [ ] David Samwell (1751–1798): surgeon with Captain Cook
+- [x] David Samwell (1751–1798): surgeon with Captain Cook (already a long read: https://historyofwales.cymru/en/long-reads/david-samwell)
 - [ ] Joseph Harris (Gomer) (1773–1825): founder of Seren Gomer
 - [ ] Dafydd Ddu Eryri (1759–1822): poet and teacher
 - [ ] Robert ap Gwilym Ddu (1766–1850): poet and hymn writer

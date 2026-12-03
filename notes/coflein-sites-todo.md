@@ -55,7 +55,7 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] Crug Hywel (Table Mountain) (Powys): hillfort
 - [x] Castell Collen (Powys): Roman fort (https://historyofwales.cymru/en/places/castell-collen, 2 Dec)
 - [ ] Caer Gai (Gwynedd): Roman fort
-- [ ] Sarn Helen (Wales): Roman road
+- [x] Sarn Helen (Wales): Roman road (already a page: https://historyofwales.cymru/en/events/sarn-helen)
 - [ ] Bersham Ironworks (Wrexham): ironworks
 - [ ] Aberdulais Tin Works and falls (Neath Port Talbot): tinworks
 - [ ] Rhondda Heritage Park (Lewis Merthyr Colliery) (Rhondda): colliery
