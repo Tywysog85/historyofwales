@@ -459,3 +459,22 @@ def page():
                      track="page:archives", extra=JS,
                      cy=("Archifau a Ffynonellau Hanes Cymru · Hanes Cymru",
                          "Ffynonellau hanes Cymru: llawysgrifau’r Llyfrgell Genedlaethol, archifdai, Deddfau a Hansard, amgueddfeydd, Cadw, Coflein ac archifau dramor."))
+
+
+SKIP_BACK = {"sites.html", "maps.html", "castles.html", "family-history.html", "museums.html"}   # tools and other hubs: their own layout
+
+
+def backlinks(pages):
+    """A small "Explore all the archives" box near the end of every page the cards link to (Ifan's checklist, 3 Dec 2026).
+    Runs before the English and Welsh pages are split, so bi() works."""
+    bi = g["bi"]
+    box = (f'<section class="tight ar-back"><div class="wrap"><p class="l-links"><a class="btn" href="archives.html">'
+           f'{bi("Explore all the archives and sources of Welsh history", "Archwiliwch holl archifau a ffynonellau hanes Cymru")} →</a></p></div></section>')
+    done = 0
+    for href in sorted({h for c in CARDS for h in c[10]} - SKIP_BACK):
+        t = pages.get(href)
+        if isinstance(t, str) and t.count("</main>") == 1 and "ar-back" not in t:
+            pages[href] = t.replace("</main>", box + "</main>")
+            done += 1
+    print(f"Archives hub: link back added to {done} pages")
+    return pages
