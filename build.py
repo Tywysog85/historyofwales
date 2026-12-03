@@ -618,6 +618,7 @@ NAV_GROUPS = [
                          ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"),
                          ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"),
                          ("documents.html", "Sources and key documents", "Ffynonellau a dogfennau allweddol"),
+                         ("archives.html", "Archives and sources", "Archifau a ffynonellau"),
                          ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"),
                          ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron"),
                          ("further-reading.html", "Further reading", "Darllen pellach"),
@@ -879,7 +880,7 @@ def footer():
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
-            ("teachers.html", "For teachers", "I athrawon"), ("school-trails.html", "School trails and quizzes", "Llwybrau a chwisiau ysgol"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
+            ("teachers.html", "For teachers", "I athrawon"), ("school-trails.html", "School trails and quizzes", "Llwybrau a chwisiau ysgol"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("archives.html", "Archives and sources", "Archifau a ffynonellau"), ("videos.html", "Videos", "Fideos"),
             ("about.html", "About this site", "Am y wefan hon"), ("forum.html", "The forum", "Y fforwm"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau"), ("accessibility.html", "Accessibility", "Hygyrchedd")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
@@ -6409,6 +6410,9 @@ def _role_bio(role, bio):
 # 30 Nov 2026, items 3 and 4: Museums, Royal Palaces, the Forum and the Shop were missing). A line here gives a page its
 # description; a Menu page with no line here gets its Menu name. Pages left out on purpose are in SEARCH_SKIP.
 HUB_LINES = {
+    "archives.html": ("Archives and Sources", "Archifau a Ffynonellau", "Archives", "Archifau",
+                      "Where the sources of Welsh history are kept: the National Library, the record offices, the museums, Cadw, Coflein and archives abroad.",
+                      "Ble cedwir ffynonellau hanes Cymru: y Llyfrgell Genedlaethol, yr archifdai, yr amgueddfeydd, Cadw, Coflein ac archifau dramor."),
     "museums.html": ("The Museums of Wales", "Amgueddfeydd Cymru", "Museums", "Amgueddfeydd",
                      "Every museum of Wales on the site, from National Museum Cardiff and St Fagans to Big Pit and the National Slate Museum.",
                      "Pob amgueddfa yng Nghymru ar y wefan, o Amgueddfa Genedlaethol Caerdydd a Sain Ffagan i’r Pwll Mawr ac Amgueddfa Lechi Cymru."),
@@ -7213,6 +7217,8 @@ OV.setup(globals())
 import damshub as DAMH  # noqa: E402  (Dams and Reservoirs hub, src/damshub.py)
 import museumshub as MUSH  # noqa: E402  (The Museums of Wales hub, src/museumshub.py)
 MUSH.setup(globals())
+import archives as ARCH  # noqa: E402  (Archives and Sources hub, src/archives.py; Ifan 3 Dec 2026)
+ARCH.setup(globals())
 DAMH.setup(globals())
 import forum as FORUM  # noqa: E402  (the forum and the YesCymru News headlines, src/forum.py)
 FORUM.setup(globals())
@@ -7375,6 +7381,7 @@ def main():
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
     pages["museums.html"] = MUSH.page()  # The Museums of Wales (src/museumshub.py), in the Menu under Places and Maps
+    pages["archives.html"] = ARCH.page()  # Archives and Sources (src/archives.py), in the Menu under Books and Sources
     pages["journey.html"] = journey_page()
     pages["onthisday.html"] = onthisday_page()
     pages["today.html"] = today_page()
@@ -7430,6 +7437,7 @@ def main():
     pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
+    pages = ARCH.backlinks(pages)  # "Explore all the archives" on the pages the Archives hub links to (src/archives.py)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     # the number of pages on the site, in the home page's row of figures (Ifan, 26 Nov 2026): every page a reader can open, English and Cymraeg
     n_pages = sum(1 for n, t in pages.items() if n.endswith(".html") and isinstance(t, str) and n not in ("404.html", "cy/404.html") and "<main" in t and 'name="robots" content="noindex' not in t)   # "<main": not the Google and Yandex check files

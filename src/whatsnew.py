@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Archives and Sources: where the history of Wales is kept", "Archifau a Ffynonellau: ble cedwir hanes Cymru",
+     "A new page gathers the places that keep the sources of Welsh history: the National Library and its Hengwrt and Peniarth books, the Red Book of Hergest in Oxford, Glyndŵr’s Pennal Letter in Paris, the record offices, Amgueddfa Cymru, Cadw and Coflein, and the archives of the Cymry in Pennsylvania and Patagonia, each linked to its story here.",
+     "Mae tudalen newydd yn casglu’r lleoedd sy’n cadw ffynonellau hanes Cymru: y Llyfrgell Genedlaethol a llyfrau Hengwrt a Pheniarth, Llyfr Coch Hergest yn Rhydychen, Llythyr Pennal Glyndŵr ym Mharis, yr archifdai, Amgueddfa Cymru, Cadw a Coflein, ac archifau’r Cymry ym Mhensylfania a Phatagonia, pob un â dolen i’w hanes yma.",
+     "archives.html"),
     ("2026-12-03", "The Bruts: the Welsh chronicles, told in full", "Y Brutiau: croniclau Cymru, yn llawn",
      "My long read on Brut y Brenhinedd and Brut y Tywysogion has grown: how the monks of St Davids, Llanbadarn Fawr and Strata Florida kept the history of Wales year by year from Cadwaladr to the last prince, the three Welsh versions of the chronicle and the books that keep them.",
      "Mae fy erthygl ar Frut y Brenhinedd a Brut y Tywysogion wedi tyfu: sut y cadwodd mynachod Tyddewi, Llanbadarn Fawr ac Ystrad Fflur hanes Cymru flwyddyn wrth flwyddyn o Gadwaladr hyd y tywysog olaf, tri fersiwn Cymraeg y cronicl a’r llyfrau sy’n eu cadw.",

@@ -1031,6 +1031,7 @@ SECTION_LINES = {
     "literature.html": ("The poets and writers of Wales, from Taliesin onwards.", "Beirdd ac awduron Cymru, o Daliesin ymlaen."),
     "books.html": ("The great old books of Wales, such as the Black Book of Carmarthen.", "Hen lyfrau mawr Cymru, fel Llyfr Du Caerfyrddin."),
     "manuscripts.html": ("The medieval manuscripts that kept Welsh history and poetry alive.", "Y llawysgrifau canoloesol a gadwodd hanes a barddoniaeth Cymru yn fyw."),
+    "archives.html": ("Where the manuscripts, records and treasures of Welsh history are kept.", "Ble cedwir llawysgrifau, cofnodion a thrysorau hanes Cymru."),
     "documents.html": ("The words of the treaties, letters and laws that shaped Wales.", "Geiriau’r cytundebau, y llythyrau a’r deddfau a luniodd Gymru."),
     "further-reading.html": ("The best books to read next on each part of Welsh history.", "Y llyfrau gorau i’w darllen nesaf ar bob rhan o hanes Cymru."),
     "online-sources.html": ("The most useful websites for Welsh history, in one list.", "Y gwefannau mwyaf defnyddiol ar hanes Cymru, mewn un rhestr."),
