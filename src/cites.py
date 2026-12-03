@@ -1270,6 +1270,9 @@ from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Ba
 S.update(_WILSONB)
 from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)
 S.update(_COELBREN)
+from archives import CITES as _ARCHIVES  # noqa: E402  (Archives and Sources hub, src/archives.py)
+assert not set(_ARCHIVES) & set(S), "archives.py reuses source keys"
+S.update(_ARCHIVES)
 
 
 def _proper():
