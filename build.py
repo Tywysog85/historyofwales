@@ -697,9 +697,14 @@ def _old_name(addr):
     return f"{pre}-{slug}.html"
 
 
-def news_group(link):
+def news_pages(d, link):
+    """The pages a line of What’s new names: its own dated list, else the list for its link (src/whatsnew.py GROUPS)."""
+    return WN.GROUPS.get(f"{d}|{link}", WN.GROUPS.get(link, []))
+
+
+def news_group(link, d=""):
     """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
-    names = [_old_name(a) for a in WN.GROUPS.get(link, [])]
+    names = [_old_name(a) for a in news_pages(d, link)]
     if not names:
         return ""
     if not _NEWS_TITLES:
@@ -720,11 +725,11 @@ def news_item(n, big=False):
     d, te, tc, se, sc, link = n
     pic = card_pic(link)
     pic = f'<span class="n-pic" aria-hidden="true">{pic_img(pic)}</span>' if pic else ""
-    k = len(WN.GROUPS.get(link, []))
+    k = len(news_pages(d, link))
     # on the home page a grouped line says how many pages it brings and opens the list of them (outside navigation review, Ifan 28 Nov 2026)
     more = "" if big or k < 2 else f'<a class="n-more" href="whatsnew.html#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
     return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
-            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link) if big else more) + "</li>")
+            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link, d) if big else more) + "</li>")
 
 
 def news_strip():

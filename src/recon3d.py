@@ -376,7 +376,7 @@ def place_block(pid, bi, e):
     about = "".join(f"<p>{bi(a, b)}</p>" for a, b in r["about"])
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a></li>' for t, u in r["srcs"])
     return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D")}</h2>'
-            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e(r["title"][0])}, in 3D" width="1200" height="800" loading="lazy" decoding="async">'
+            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e(r["title"][0] + ", in 3D‖" + r["title"][1] + ", mewn 3D")}" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'

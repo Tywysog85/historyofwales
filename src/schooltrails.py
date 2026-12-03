@@ -69,9 +69,9 @@ def quiz_html(t):
     for k, (qen, qcy, ans, ok, wen, wcy) in enumerate(t["quiz"]):
         btns = "".join(f'<button type="button" class="lw-a" data-ok="{1 if j == ok else 0}">{bi(a, b)}</button>' for j, (a, b) in enumerate(ans))
         qs += (f'<div class="lw-q st-q" data-q="{k}"{"" if k == 0 else " hidden"}><p class="eyebrow">{bi(f"Question {k + 1} of {n}", f"Cwestiwn {k + 1} o {n}")}</p>'
-               f'<h3>{bi(qen, qcy)}</h3><div class="lw-as">{btns}</div><p class="lw-why" hidden>{bi(wen, wcy)}</p>'
+               f'<h3>{bi(qen, qcy)}</h3><div class="lw-as">{btns}</div><p class="lw-fb" role="status" tabindex="-1"></p><p class="lw-why" hidden>{bi(wen, wcy)}</p>'
                f'<button type="button" class="btn solid lw-next" hidden>{bi("Next question", "Y cwestiwn nesaf")} →</button></div>')
-    end = (f'<div class="lw-end" hidden><p class="eyebrow">{bi("Your score", "Eich sgôr")}</p><p class="lw-score"><span class="lw-s">0</span> / {n}</p>'
+    end = (f'<div class="lw-end" hidden tabindex="-1" role="status"><p class="eyebrow">{bi("Your score", "Eich sgôr")}</p><p class="lw-score"><span class="lw-s">0</span> / {n}</p>'
            f'<p class="lw-rank"></p><p><button type="button" class="btn lw-again">{bi("Try again", "Rhowch gynnig arall")}</button></p></div>')
     return f'<div class="lw-quiz st-quiz" data-trail="{t["id"]}">{qs}{end}</div>'
 
@@ -93,7 +93,8 @@ def trail_page(i, t):
             + section('<ol class="st-stops">' + "".join(stop_html(k, s, len(t["stops"])) for k, s in enumerate(t["stops"])) + "</ol>", *(("The Six Stops", "Y Chwe Arhosfan") if len(t["stops"]) == 6 else (f"The {len(t['stops'])} Stops", f"Y {len(t['stops'])} Arhosfan")))
             + section(talk, "Talk About It", "Trafodwch")
             + f'<section class="tight lw-quiz-sec" id="quiz"><div class="wrap narrow"><h2 class="sub-h">{bi("The Trail Quiz", "Cwis y Llwybr")}</h2>'
-              f'<p class="lw-lede">{bi(f"{len(t['quiz'])} questions on what you read on this trail. Tap an answer to see if you are right.", f"{len(t['quiz'])} cwestiwn ar yr hyn a ddarllenoch ar y llwybr hwn. Tapiwch ateb i weld a ydych chi’n iawn.")}</p>{quiz_html(t)}</div></section>'
+              f'<p class="lw-lede">{bi(f"{len(t['quiz'])} questions on what you read on this trail. Tap an answer to see if you are right.", f"{len(t['quiz'])} cwestiwn ar yr hyn a ddarllenoch ar y llwybr hwn. Tapiwch ateb i weld a ydych chi’n iawn.")}</p>'
+              f'<p class="lw-lede-print">{bi("Circle one answer for each question.", "Rhowch gylch am un ateb i bob cwestiwn.")}</p>{quiz_html(t)}</div></section>'
             + section(f'<div class="pager"><a class="btn" href="school-trails.html">← {bi("All school trails", "Pob llwybr ysgol")}</a>'
                       f'<a class="btn solid" href="school-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": f'{t["en"]}: a school trail', "learningResourceType": ["Trail", "Quiz"],
@@ -151,15 +152,19 @@ def pages():
 JS = r"""<script>(function(){
 [].forEach.call(document.querySelectorAll(".st-quiz"),function(box){var qs=box.querySelectorAll(".lw-q"),end=box.querySelector(".lw-end"),score=0,n=qs.length;
 box.onclick=function(ev){var a=ev.target.closest(".lw-a"),q=ev.target.closest(".lw-q");
-if(a&&q&&!q.dataset.done){q.dataset.done=1;var ok=a.dataset.ok==="1";if(ok)score++;a.classList.add(ok?"right":"wrong");
-[].forEach.call(q.querySelectorAll(".lw-a"),function(x){x.disabled=true;if(x.dataset.ok==="1")x.classList.add("right")});
-q.querySelector(".lw-why").hidden=false;var nb=q.querySelector(".lw-next");nb.hidden=false;nb.focus();return}
+if(a&&q&&!q.dataset.done){q.dataset.done=1;var ok=a.dataset.ok==="1";if(ok)score++;a.classList.add(ok?"right":"wrong");var good=a;
+[].forEach.call(q.querySelectorAll(".lw-a"),function(x){x.disabled=true;if(x.dataset.ok==="1"){x.classList.add("right");good=x}});
+var cy=/^cy/.test(document.documentElement.lang),w=function(b){var s=b.querySelector(cy?".l-cy":".l-en");return(s||b).textContent.trim()};
+a.setAttribute("aria-label",(cy?"Eich dewis: ":"Your choice: ")+w(a));if(!ok)good.setAttribute("aria-label",(cy?"Yr ateb cywir: ":"The correct answer: ")+w(good));
+var fb=q.querySelector(".lw-fb");fb.className="lw-fb "+(ok?"ok":"no");fb.textContent=ok?(cy?"Cywir! Fe ddewisoch chi "+w(a)+".":"Correct! You chose "+w(a)+"."):(cy?"Anghywir. Fe ddewisoch chi "+w(a)+". Yr ateb cywir yw "+w(good)+".":"Incorrect. You chose "+w(a)+". The correct answer is "+w(good)+".");
+q.querySelector(".lw-why").hidden=false;q.querySelector(".lw-next").hidden=false;fb.focus();return}
 if(ev.target.closest(".lw-next")&&q){q.hidden=true;var nx=q.nextElementSibling;if(nx&&nx.classList.contains("lw-q")){nx.hidden=false;nx.querySelector(".lw-a").focus()}else{
 end.hidden=false;end.querySelector(".lw-s").textContent=score;var r=score===n?["Full marks! You are a true historian of Wales.","Marciau llawn! Rydych chi’n wir hanesydd Cymru."]:score>=n-2?["Excellent work. You followed the trail well.","Gwaith ardderchog. Fe wnaethoch ddilyn y llwybr yn dda."]:score>=n/2?["Good work. Look back at the stops and try again for full marks.","Gwaith da. Edrychwch eto ar yr arosfannau a rhowch gynnig arall am farciau llawn."]:["Walk the trail again, read each stop, and have another go.","Cerddwch y llwybr eto, darllenwch bob arhosfan, a rhowch gynnig arall."];
-end.querySelector(".lw-rank").innerHTML='<span class="l-en" lang="en">'+r[0]+'</span><span class="l-cy" lang="cy">'+r[1]+'</span>';end.querySelector(".lw-again").focus();
+end.querySelector(".lw-rank").innerHTML='<span class="l-en" lang="en">'+r[0]+'</span><span class="l-cy" lang="cy">'+r[1]+'</span>';end.focus();
 try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"quiz-school-"+box.dataset.trail+"-"+score,title:"School trail quiz score",event:true})}catch(e){}}return}
 if(ev.target.closest(".lw-again")){score=0;end.hidden=true;[].forEach.call(qs,function(x,k){x.hidden=k>0;delete x.dataset.done;x.querySelector(".lw-why").hidden=true;x.querySelector(".lw-next").hidden=true;
-[].forEach.call(x.querySelectorAll(".lw-a"),function(b){b.disabled=false;b.classList.remove("right","wrong")})});qs[0].querySelector(".lw-a").focus()}}})})()</script>
+var f=x.querySelector(".lw-fb");f.textContent="";f.className="lw-fb";
+[].forEach.call(x.querySelectorAll(".lw-a"),function(b){b.disabled=false;b.removeAttribute("aria-label");b.classList.remove("right","wrong")})});qs[0].querySelector(".lw-a").focus()}}})})()</script>
 """
 
 CSS = """
@@ -176,6 +181,13 @@ CSS = """
 .st-talk li { margin: .4rem 0 }
 .chapters.st-feat { grid-template-columns: 1fr !important; max-width: 420px; background: transparent !important }
 @media (max-width: 760px) { .st-stop { grid-template-columns: 1fr; padding: .9rem } }
-@media print { .st-quiz .lw-q[hidden] { display: block !important } .st-quiz .lw-why, .st-quiz .lw-end, .st-quiz .lw-next { display: none !important }
+.lw-fb { margin: .7rem 0 0; font-weight: 700 } .lw-fb:empty { display: none } .lw-fb.ok::before { content: "✓ " } .lw-fb.no::before { content: "✗ " }
+.lw-fb:focus, .lw-end:focus { outline: 2px solid var(--gold); outline-offset: 4px }
+.lw-lede-print { display: none }
+@media print { .st-quiz .lw-q[hidden] { display: block !important } .st-quiz .lw-why, .st-quiz .lw-end, .st-quiz .lw-next, .st-quiz .lw-fb { display: none !important }
+  .lw-quiz-sec .lw-lede { display: none } .lw-quiz-sec .lw-lede-print { display: block; font-weight: 700 }
+  .st-quiz .lw-q { break-inside: avoid; margin-bottom: 1rem } .st-quiz .lw-as { display: block }
+  .st-quiz .lw-a { display: block; width: 100%; text-align: left; background: none !important; color: #000 !important; border: 1px solid #999 !important; border-radius: 6px; padding: .45rem .7rem .45rem 2.2rem; margin: .45rem 0; min-height: 2.2rem; position: relative }
+  .st-quiz .lw-a::before { content: ""; position: absolute; left: .6rem; top: 50%; width: 1rem; height: 1rem; margin-top: -.5rem; border: 1.5px solid #000; border-radius: 50% }
   .st-stop { break-inside: avoid; grid-template-columns: 1fr } .st-pic { display: none } }
 """
