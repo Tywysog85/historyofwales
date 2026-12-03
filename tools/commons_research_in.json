@@ -1,15 +1,17 @@
 {
- "branch": "claude/project-thread-sdzics",
- "out": "_research/catholic-cathedrals",
+ "branch": "claude/project-thread-mlij4q",
+ "out": "_research/symbols2",
  "per_search": 12,
  "categories": [],
  "searches": [
-  "Cardiff Metropolitan Cathedral filetype:bitmap",
-  "St David's Cathedral Charles Street Cardiff filetype:bitmap",
-  "Wrexham Cathedral Our Lady of Sorrows filetype:bitmap",
-  "St Mary's Cathedral Wrexham filetype:bitmap",
-  "St Joseph's Cathedral Swansea filetype:bitmap",
-  "St Joseph's church Greenhill Swansea filetype:bitmap"
+  "Cwm Gwaun filetype:bitmap",
+  "Gwaun Valley Pontfaen filetype:bitmap",
+  "Calennig filetype:bitmap",
+  "New Year apple cloves calennig Wales filetype:bitmap",
+  "lovespoon St Fagans filetype:bitmap",
+  "Welsh love spoon carved wood filetype:bitmap",
+  "Welsh costume print 1830s women market filetype:bitmap",
+  "Pontypridd daffodils filetype:bitmap"
  ],
- "max": 300
+ "max": 120
 }

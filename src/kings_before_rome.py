@@ -9,8 +9,9 @@ import importlib
 import os
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-# kbr_*.py: the kings of the Britons (2 Dec 2026); bk_*.py: the other new long reads from the books Ifan sent (3 Dec 2026 on)
-MODS = [importlib.import_module(os.path.basename(f)[:-3]) for _p in ("kbr_*.py", "bk_*.py")
+# kbr_*.py: the kings of the Britons (2 Dec 2026); bk_*.py: the other new long reads from the books Ifan sent (3 Dec 2026 on);
+# lr_*.py: other new long reads, such as the symbols and lawbooks whose cards had no page (notes/cards-to-ten.md, 3 Dec 2026)
+MODS = [importlib.import_module(os.path.basename(f)[:-3]) for _p in ("kbr_*.py", "bk_*.py", "lr_*.py")
         for f in sorted(glob.glob(os.path.join(_HERE, _p)))]
 
 STORIES, CITES, WIRE = [], {}, {}

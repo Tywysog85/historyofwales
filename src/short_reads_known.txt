@@ -206,9 +206,7 @@ texts/leges-wallicae
 texts/llafurwr
 texts/llath-moesen
 texts/lleucu-llwyd
-texts/llyfr-blegywryd
 texts/llyfr-colan
-texts/llyfr-cyfnerth
 texts/llyfr-prawf
 texts/llygad-gwr-bymhawdl
 texts/llygad-gwr-deirawdl
