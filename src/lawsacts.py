@@ -204,7 +204,7 @@ STORY = dict(id="laws-in-wales-acts", era="tudor", art="book", mins=11, figs=FIG
   places=["hendygwyn", "rhuddlan", "penmynydd", "library", "beaumaris"],
   events=["Hywel rules most of Wales", "Statute of Rhuddlan", "Victory at Bosworth", "The Laws in Wales Acts", "The Court of Great Sessions",
           "The first Welsh book", "An Act for the Bible in Welsh", "The Welsh Bible", "Welsh Language Act", "Welsh Language Act 1993"],
-  links=[("laws.html", "The Laws of Hywel Dda: the big page", "Cyfreithiau Hywel Dda: y dudalen fawr"),
+  links=[("laws.html#after-1284", "The Laws of Hywel Dda: the big page", "Cyfreithiau Hywel Dda: y dudalen fawr"),
          ("story-hywel.html", "Hywel Dda and the laws of Wales", "Hywel Dda a chyfraith Cymru"),
          ("event-the-laws-in-wales-acts.html", "The Laws in Wales Acts, 1536 and 1543", "Y Deddfau Uno, 1536 a 1543"),
          ("event-the-court-of-great-sessions.html", "The Court of Great Sessions", "Llys y Sesiwn Fawr"),

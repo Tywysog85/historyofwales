@@ -1452,3 +1452,5 @@ html:not(.js) .cite.has-nj { display: none }
 }
 @media print { .cite-pop { display: none !important } .cite { border: 0; padding: 0 } }
 """
+from laws import CITES as _LAWS  # noqa: E402  (the Laws of Hywel Dda page, src/laws.py)
+S.update(_LAWS)
