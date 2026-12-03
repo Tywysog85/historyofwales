@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Eight Lives of the Age of Revival, and Four Places from Rome to the Rhondda", "Wyth Bywyd o Oes y Diwygiad, a Phedwar Lle o Rufain i'r Rhondda",
+     "New pages in English and Cymraeg: Thomas Johnes of Hafod, Thomas Coke of Brecon, John Elias, Jac Glan-y-gors, Gwallter Mechain, Joseph Harris (Gomer), Dafydd Ddu Eryri and Robert ap Gwilym Ddu; and Caer Gai Roman fort, Bersham Ironworks, the Lewis Merthyr Colliery at the Rhondda Heritage Park, and William Edwards's Old Bridge at Pontypridd.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: Thomas Johnes o'r Hafod, Thomas Coke o Aberhonddu, John Elias, Jac Glan-y-gors, Gwallter Mechain, Joseph Harris (Gomer), Dafydd Ddu Eryri a Robert ap Gwilym Ddu; a chaer Rufeinig Caer Gai, Gwaith Haearn y Bers, Glofa Lewis Merthyr ym Mharc Treftadaeth Cwm Rhondda, a Hen Bont William Edwards ym Mhontypridd.",
+     "person-thomas-johnes.html"),
     ("2026-12-03", "Twenty more saints of Wales", "Ugain yn rhagor o saint Cymru",
      "Twenty new five-minute pages in English and Cymraeg: Gredifael of Penmynydd, Tegai of Llandegai, Maethlu of Anglesey, Teulyddog of Carmarthen, Dingad son of Brychan at Llandovery, Iddon king of Gwent, Hywel of Côr Illtud, Cathan of Llangathen, Llywel, Clydwyn and more, and a page for the holy women of Eglwyswrw and St Edrins, each with their churches, wells and feast days.",
      "Ugain tudalen pum munud newydd yn Saesneg a Chymraeg: Gredifael o Benmynydd, Tegai o Landygái, Maethlu o Fôn, Teulyddog o Gaerfyrddin, Dingad fab Brychan yn Llanymddyfri, Iddon brenin Gwent, Hywel o Gôr Illtud, Cathan o Langathen, Llywel, Clydwyn a mwy, a thudalen i santesau Eglwyswrw a Llanedrin, gyda’u heglwysi, eu ffynhonnau a’u gwyliau.",
