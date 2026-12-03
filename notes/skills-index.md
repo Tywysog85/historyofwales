@@ -595,3 +595,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - When a PC data refresh stops the publish (2 Dec 2026): lines 3000–3001
 - Shrinking a big 3D model without changing it (2 Dec 2026): lines 3002–3003
 - Older entries: lines 3004–3006
+
+**Moved from New skills (3 December 2026, evening tidy; short form kept in SKILLS.md)**
+
+- Short old poems get an intro placed with `at=` (3 Dec 2026): lines 3008–3015
