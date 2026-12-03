@@ -223,7 +223,8 @@ add("Q13126908", "welsh", "The Welsh lords of Gwynllŵg", "Arglwyddi Cymreig Gwy
     "Castell Meredydd, castell carreg ar grib greigiog uwchben Machen, a ddaliwyd gan arglwyddi Cymreig Gwynllŵg.")
 add("Q9704504", "welsh", "Builder debated: perhaps the Welsh lords of Senghenydd, perhaps Gilbert de Clare", "Dadleuir pwy a’i cododd: arglwyddi Cymreig Senghenydd efallai, neu Gilbert de Clare", "1260s",
     "An unfinished stone castle on the ridge north of Cardiff, with D-shaped towers in the Welsh style.",
-    "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.")
+    "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.",
+    ["place-morgraig-castle.html"])
 add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Robert", "c. 1500",
     "The home of the Wynns of Gwydir, Welsh gentry and patrons of the poets. Sir John Wynn wrote the History of the Gwydir Family here.",
     "Cartref Wyniaid Gwydir, uchelwyr Cymreig a noddwyr y beirdd. Ysgrifennodd Syr John Wynn Hanes Teulu Gwydir yma.",
@@ -456,7 +457,8 @@ add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th cent
     "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.")
 add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
-    "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.")
+    "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
+    ["place-hay-castle.html"])
 add("Q24659303", "norman", "Payn fitz John", "Payn fitz John", "c. 1130", "", "")
 add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
     "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
@@ -471,7 +473,8 @@ add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
     ["person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
 add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "", "")
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
-    "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.")
+    "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
+    ["place-morlais-castle.html"])
 add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
 add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
@@ -504,7 +507,8 @@ add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
 add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
-add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "")
+add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "",
+    ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
