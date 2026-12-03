@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Caerphilly Castle in 3D, new and finished", "Castell Caerffili mewn 3D, newydd a gorffenedig",
+     "My 3D Caerphilly of about 1326 is new: the two rings of walls on the castle island, the great gatehouses, the Great Hall being made new, the western island and the dams and lakes that held every approach under water. This is the castle raised to hold back Llywelyn ap Gruffudd, who burned the first works here in 1270, and which Llywelyn Bren besieged in his rising of 1316.",
+     "Mae fy Nghaerffili 3D tua 1326 yn newydd: dau gylch y muriau ar ynys y castell, y pyrth mawr, y Neuadd Fawr yn cael ei gwneud o’r newydd, yr ynys orllewinol a’r argaeau a’r llynnoedd a gadwai bob ffordd i mewn dan ddŵr. Dyma’r castell a godwyd i ddal Llywelyn ap Gruffudd yn ôl, a losgodd y gwaith cyntaf yma yn 1270, ac y bu Llywelyn Bren yn gwarchae arno yn ei wrthryfel yn 1316.",
+     "place-caerffili.html"),
     ("2026-12-03", "Harlech Castle in 3D, now with its sea cliffs and the Way from the Sea", "Castell Harlech mewn 3D, gyda’i glogwyni môr a Ffordd o’r Môr",
      "My 3D Harlech of about 1325 is new: the castle now stands on its grey crag above the tide, with the walled Way from the Sea, the boat at the Water Gate, the 1323–24 bridge towers, and the timber hall brought from the court of the princes at Ystumgwern. The steps tell how the castle held out in 1294, when Madog ap Llywelyn’s rising cut it off by land.",
      "Mae fy Harlech 3D tua 1325 yn newydd: mae’r castell bellach yn sefyll ar ei graig lwyd uwchben y llanw, gyda Ffordd o’r Môr a’i muriau, y cwch wrth Borth y Dŵr, tyrau pont 1323–24, a’r neuadd bren a ddaeth o lys y tywysogion yn Ystumgwern. Mae’r grisiau’n adrodd sut y daliodd y castell ei dir yn 1294, pan dorrodd gwrthryfel Madog ap Llywelyn ef i ffwrdd ar y tir.",

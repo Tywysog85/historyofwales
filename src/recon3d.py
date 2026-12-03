@@ -39,7 +39,7 @@ RECONS = [
                ("Cadw, listed building record 25500", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500&lang=en"),
                ("Jeremy Ashbee, ‘The Great Gatehouse at Harlech Castle’, Archaeologia Cambrensis 170",
                 "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-3493-1%2Fdissemination%2F169-170%2F08-Arch_Camb_170_Ashbee_193-229.pdf")]),
-    dict(id="caerphilly", place="caerffili", era="medieval", mb=57,
+    dict(id="caerphilly", place="caerffili", era="medieval", mb=66,
          title=("Caerphilly Castle in about 1326", "Castell Caerffili tua 1326"),
          card=("Cross the lakes and the great dams to Caerphilly, the largest castle in Wales, as it stood in about 1326.",
                "Croeswch y llynnoedd a’r argaeau mawr i Gaerffili, castell mwyaf Cymru, fel yr oedd tua 1326."),
