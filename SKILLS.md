@@ -78,6 +78,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### Ebook proof edits: book-only date labels (3 Dec 2026)
+A key-date label that should read differently in the ebook (e.g. "Eighth century" for Offa’s Dyke) goes in `KD_YEAR` in `tools/make_ebook.py`; the site keeps its own year so the timeline still sorts. Text changes go in `src/data.py` (EN and CY), then build the site and run `python3 tools/make_ebook.py`. When the site has moved on since the proofed edition, build the book from the proofed commit plus only the approved edits (`git worktree add --detach <dir> <commit>`, `git apply` the edit, build there, `OUT=... python3 tools/make_ebook.py`), so no unproofed pages slip in. Check credit splits with `pdftotext -f N -l N -layout` on the pages named in the proof before changing CSS: `.credits p { break-inside: avoid; }` already keeps each credit whole.
+
 ### Daily check: reuse same-day numbers (3 Dec 2026)
 If the PC already sent stats earlier the same day (e.g. for a stats question), use those notes for the 5:41 PM run instead of asking it again; GoatCounter `pages` are 30-day totals, so take new pages from Search Console `pages_last_2_days`.
 - **add_recon.py circular import (3 Dec 2026):** `python3 tools/add_recon.py` now dies importing `routes` (kings_before_rome ↔ refs loop). Run it as `python3 -c "import sys,runpy;sys.path.insert(0,'src');import refs,routes;sys.argv=['tools/add_recon.py','<outputs>','<id>'];runpy.run_path('tools/add_recon.py',run_name='__main__')"`. With no preview jpg in his outputs, copy the old `poster.webp` back, then retake it with `tools/recon_poster.js`.
