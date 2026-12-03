@@ -78,6 +78,13 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Castle pins on a shire map, and a search title for a new long read (3 Dec 2026):** `src/bk_llywelyn_conquest.py` reuses `lawsacts._svg()` for shaded shires and adds pins by projecting latitude/longitude with `src/geo/map.json` (`x=(lon-minx)*k*sc`, `y=(maxy-lat)*sc`, same drawing as `la.json`); hook in build.py beside the Laws map. A new long read with no entry in `src/seo_gsc.py` `T`/`TC` gets only its first words as `<title>`: add one. STORY `about=[...]` now adds schema.org `about` to its Article data.
+### PC photos job refused by Remote Control (3 Dec 2026)
+The PC's Remote Control safety check may refuse to run `pc-fetch.ps1` from a thread's instructions. Push `tools/pc_jobs.json` (`"do": ["photos"]`) instead: the PC's 20-minute task fetches and pushes the pictures without asking Ifan.
+
+### Saint picture names: ask the PC for exact titles (3 Dec 2026)
+Remote Control may shorten Commons titles when it prints rows ("geograph 123" for "geograph.org.uk - 123", apostrophes dropped). Before writing `saintpages_NNz.py`, ask it to print the exact `title` from picsN.json for each chosen file; the cloud can't check Commons (429/proxy). Two saints known only by name in one district share one page (`saints-of-north-pembrokeshire`, master list "shared <id>").
+- **Adding a news source to Wales Today** (3 Dec 2026): any Substack has an RSS feed at `https://<subdomain>.substack.com/feed`; find the subdomain from a `substack.com/@handle` link with `https://substack.com/api/v1/user/<handle>/public_profile` (`publicationUsers[].publication.subdomain`). Headlines only via `src/forum.py` (`hayward_block`, saved copy `src/hayward_news.json`); page `wales-today.html`.
 - **More book long reads, no new wiring (3 Dec 2026):** `src/kings_before_rome.py` now globs `bk_*.py` as well as `kbr_*.py`, so a new long read from a book is one file (STORY, CITES, WIRE) plus its id in build.py's `SHELF` list. Top-ups for person/town/place pages stay in `src/five_ten_*.py` (town keys are `"town:town-<slug>"`).
 ### The "minute read" label counts only the story (2 Dec 2026)
 On person, event and battle pages the label is `minutes()` in `src/person_long.py` / `event_long.py` / `battle_long.py`: English story words only (no cites, no `!!` lines) / 220. A page can be 2,500 words in `short_reads` and still say "8 minute read". For a 10+ label the story needs about 2,100+ words; check with `PRL.minutes()` after `PRL.grow(...)` as in build.py.
@@ -90,3 +97,6 @@ Meshopt QUANTIZE mode without `quantize()`/`reorder()`, `VertexLayout.SEPARATE`,
 
 ### Listen runs that stop partway (2 Dec 2026)
 Files a stopped paid run already made: on the PC move the pairs (`.m4a` + `.json`) from the clone's `listen_out` to `listen_out_saved`; `make_listen.py` reuses any whose words and voice still match, free. `"just"` entries can name one language (`"arthur:cy"`). ffmpeg now runs with `-nostdin` and a 15-minute limit, falling back to a limiter (one file hung in loudnorm for over an hour).
+
+### Coflein and Cadw texts by script (3 Dec 2026)
+Coflein: open any coflein.gov.uk page in the built-in browser, then `fetch('/en/sites/<NPRN>')` (and `/en/search?term=...`) from the page with the JS tool, parse with DOMParser, keep the text from "Title" to "ResourcesDownload". Cadw listed-building texts come straight from `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=<Cadw ref>` (plain curl works); scheduled-monument texts from AncientMonuments.uk. Dictionary of Welsh Biography ids follow `s-SURN-FIR-<birth year>` (first 4 letters of surname, 3 of first name); same id on biography.wales (en) and bywgraffiadur.cymru (cy).

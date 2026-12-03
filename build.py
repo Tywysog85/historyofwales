@@ -153,6 +153,7 @@ import iron as IRON  # noqa: E402  (Iron and tinplate: its reading list)
 REF.REFS.update(IRON.REFS)
 import bluebooks as BB  # noqa: E402  (The Blue Books of 1847: its reading list)
 REF.REFS.update(BB.REFS)
+import bk_llywelyn_conquest as LLC  # noqa: E402  (Llywelyn ap Gruffudd and the Edwardian conquest: its two maps)
 import lawsacts as LWA  # noqa: E402  (Law and union: the Laws in Wales Acts, its reading list and its map)
 REF.REFS.update(LWA.REFS)
 import civilwar as CW  # noqa: E402  (The Civil War in Wales: its reading lists)
@@ -572,6 +573,7 @@ NAV_GROUPS = [
                          ("onthisday.html", "On this day", "Ar y dydd hwn"),
                          ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"),
                          ("whatsnew.html", "What’s new", "Beth sy’n newydd"),
+                         ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"),  # its own page (Ifan, 3 Dec 2026)
                          ("forum.html", "The forum: ask and share", "Y fforwm: gofyn a rhannu"),
                          ("shop.html", "Shop and support the site", "Siop a chefnogi’r wefan")]),
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
@@ -734,10 +736,25 @@ def news_strip():
 def whatsnew_page():
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "What’s new", "Beth sy’n newydd", "New on History of Wales", "Newydd ar Hanes Cymru",
                  "Every page, long read, legend and game added to the site, newest first.", "Pob tudalen, erthygl, chwedl a gêm a ychwanegwyd at y wefan, y mwyaf newydd yn gyntaf.", art="senedd")
-            + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True)
-            + (lambda yn: section(yn, "From YesCymru", "Gan YesCymru") if yn else "")(FORUM.news_block(6)))  # YesCymru's headlines under the site's own news (Ifan, 1 Dec 2026)
+            + section(f'<p class="more-row"><a class="btn" href="wales-today.html">{bi("Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth")} →</a></p>'
+                      f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True)
+)  # the YesCymru headlines moved to Wales Today (wales-today.html, Ifan, 3 Dec 2026)
     return page("whatsnew.html", "What’s new · History of Wales", "Everything new on History of Wales: new pages, long reads, legends, people and games, newest first.", main,
                 era="today", og_type="website", active="whatsnew.html")
+
+
+def wales_today_page():
+    """Wales Today / Cymru Heddiw (Ifan, 3 Dec 2026): news and politics of Wales now, YesCymru's headlines and Will Hayward's
+    Substack posts, headline links only (src/forum.py politics_section). Its own Menu line after What's New."""
+    main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Wales Today", "Cymru Heddiw", "News and Politics", "Newyddion a Gwleidyddiaeth",
+                 "The latest news and political writing on Wales today, from YesCymru and the journalist Will Hayward, refreshed every time the site is published.",
+                 "Y newyddion a’r ysgrifennu gwleidyddol diweddaraf am Gymru heddiw, gan YesCymru a’r newyddiadurwr Will Hayward, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
+            + section(f'<div id="wales-today">{FORUM.politics_section()}</div>'
+                      f'<p class="more-row"><a class="btn" href="whatsnew.html">{bi("What’s new on the site", "Beth sy’n newydd ar y wefan")} →</a>'
+                      f'<a class="btn" href="era-today.html">{bi("The story of Wales today", "Hanes Cymru heddiw")} →</a></p>', top=True))
+    return page("wales-today.html", "Wales Today: News and Politics · History of Wales",
+                "The latest news and politics of Wales: headlines from YesCymru and Will Hayward’s newsletter on Wales and Welsh politics.", main,
+                era="today", og_type="website", active="wales-today.html")
 
 
 def news_ids():
@@ -856,7 +873,7 @@ def footer():
     explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
-    read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
+    read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("school-trails.html", "School trails and quizzes", "Llwybrau a chwisiau ysgol"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
             ("about.html", "About this site", "Am y wefan hon"), ("forum.html", "The forum", "Y fforwm"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau"), ("accessibility.html", "Accessibility", "Hygyrchedd")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
@@ -2481,7 +2498,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no"]),
-    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
+    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "was-iolo-a-forger", "coelbren", "topic-music", "trail-song", "gerald-description-of-wales"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
@@ -2947,6 +2964,8 @@ def story_page(x, i):
         x["figs"]["map"] = MR.merthyr_map(pin_parts, e, bi)
     if x["id"] == "laws-in-wales-acts":  # the before-and-after map of the Principality, the March and the thirteen shires (src/lawsacts.py)
         x["figs"] = dict(x["figs"], maps=LWA.maps(bi, e))
+    if x["id"] == "llywelyn-and-the-conquest":  # the 1267 and 1284 maps with Edward I's castles (src/bk_llywelyn_conquest.py)
+        x["figs"] = dict(x["figs"], maps=LLC.maps(bi, e))
     if x["id"] == "eisteddfod":  # the map and the year-by-year table of the National's homes (src/eisteddfod.py)
         x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
@@ -2966,6 +2985,8 @@ def story_page(x, i):
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
             + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+    if x.get("about"):  # the subjects a long read is about, for search engines (STORY about=[...])
+        ld["about"] = [{"@type": "Thing", "name": n} for n in x["about"]]
     if refs_ld(x["id"]):
         ld["citation"] = refs_ld(x["id"])
     listen_js = f'<script src="listen.js?v={_static_fp("listen.js")}" defer></script>\n' if LSN.has_audio(x) else ""
@@ -4626,6 +4647,7 @@ def wales_in_10_page():
 style += read("wales10.css")
 style += read("thennow.css")  # then and now sliders (src/thennow.py)
 style += LWA.CSS  # the before-and-after map of the Laws in Wales Acts long read (src/lawsacts.py)
+style += LLC.CSS  # the castle pins on the Llywelyn and the conquest maps (src/bk_llywelyn_conquest.py)
 
 
 # ---------- kings and princes (src/royal.py) ----------
@@ -6378,6 +6400,9 @@ HUB_LINES = {
     "royal-palaces.html": ("The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru", "Palaces", "Llysoedd",
                            "The courts of the kings and princes of Wales, from Aberffraw and Dinefwr to Garth Celyn and Sycharth.",
                            "Llysoedd brenhinoedd a thywysogion Cymru, o Aberffraw a Dinefwr i Sycharth a Garth Celyn."),
+    "wales-today.html": ("Wales Today: News and Politics", "Cymru Heddiw: Newyddion a Gwleidyddiaeth", "Wales Today", "Cymru Heddiw",
+                         "The latest news and politics of Wales, from YesCymru and Will Hayward’s newsletter.",
+                         "Newyddion a gwleidyddiaeth ddiweddaraf Cymru, gan YesCymru a chylchlythyr Will Hayward."),
     "forum.html": ("The Forum", "Y Fforwm", "Forum", "Fforwm",
                    "Ask a question about the history of Wales, share what you know, and talk with other readers.",
                    "Gofynnwch gwestiwn am hanes Cymru, rhannwch yr hyn a wyddoch, a sgwrsiwch â darllenwyr eraill."),
@@ -7348,6 +7373,7 @@ def main():
     pages["weekly-quiz.html"] = weekly_quiz_page()
     pages["404.html"] = not_found_page()
     pages["whatsnew.html"] = whatsnew_page()
+    pages["wales-today.html"] = wales_today_page()  # news and politics (Ifan, 3 Dec 2026)
     pages["forum.html"] = FORUM.page()  # the forum (src/forum.py, worker/src/forum.js), in the footer beside About
     pages["about.html"] = AB.about_page()
     pages["accessibility.html"] = AB.accessibility_page()
