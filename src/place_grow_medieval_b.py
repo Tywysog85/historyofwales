@@ -73,27 +73,3 @@ GROW["llysrhosyr"] = dict(en=[
     "Mae Cwningar Niwbwrch yn un o’r ardaloedd twyni tywod mwyaf ym Mhrydain, a gwnâi ei moresg fatiau, rhwydi a rhaffau unwaith. Y tu hwnt i Goedwig Niwbwrch mae Ynys Llanddwyn, ag adfeilion eglwys o’r unfed ganrif ar bymtheg er anrhydedd i Ddwynwen, nawddsant cariadon Cymru.[[cite:g73-coflein-newborough,g25-lewis-newborough,g44-coflein-llanddwyn]]",
 ])
 
-GROW["ewloe"] = dict(en=[
-    "## The battle in the woods",
-    "The battle of 1157 was fought in the wood of Cennadlog near Cwnsyllt, Coleshill. For this invasion Henry II called out three knights for every two once thought enough, and in the middle of July his forces gathered in the plains of Chester, while Owain and his sons dug themselves in at Basingwerk.[[cite:g73-barbier-1157,g07-coflein-coleshill,g07-brut-1157]]",
-    "## The king’s standard falls",
-    "When Henry led a body of picked men on a secret march through the wood, Owain’s sons Dafydd and Cynan fell upon it. Henry of Essex threw down the royal standard and fled, telling all he met that the king was dead; the king rallied his men and escaped with difficulty, and Eustace Fitz John and Robert de Courci were among the many slain. Henry’s fleet fared no better: its knights ravaged Môn, and the men of the island, though fewer and badly armed, defeated them completely.[[cite:g73-barbier-1157,g07-brut-1157]]",
-    "## Owain’s own account",
-    "Owain later turned to King Louis VII of France, twice sending a Welsh monk with letters that told of his success in war and sought his alliance against Henry. Becket called him king of Wales, and Owain styled himself Walliarum rex. A plaque set in sandstone now marks the battle in Ewloe wood, near the ruins of the castle.[[cite:g07-barbier,g04-barbier-louis,g07-bbc-ewloe-plaque]]",
-    "## In the woods",
-    "Unlike most castles of the Welsh princes, Ewloe hides in a hollow amid deep woodland. It stands on a narrow ridge above the Wepre Brook, where two streams meet, and it was built of the local yellow sandstone.[[cite:g04-cadw-ewloe,g04-cadw-ewloe-lb,g04-coflein-ewloe]]",
-    "## Two Llywelyns",
-    "The D-shaped Welsh Tower was probably built by Llywelyn the Great some time after 1210, and the curtain walls and the round western tower were added by Llywelyn ap Gruffudd nearly sixty years later. After the war with Edward I it fell to the English and was never used as a stronghold again.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
-], cy=[
-    "## Y frwydr yn y coed",
-    "Ymladdwyd brwydr 1157 yng nghoed Cennadlog ger Cwnsyllt. Ar gyfer y goresgyniad hwn galwodd Harri II dri marchog allan am bob dau a ystyrid yn ddigon gynt, a chanol Gorffennaf ymgasglodd ei luoedd ar wastatir Caer, tra ymgloddiodd Owain a’i feibion yn Ninas Basing.[[cite:g73-barbier-1157,g07-coflein-coleshill,g07-brut-1157]]",
-    "## Baner y brenin yn syrthio",
-    "Pan arweiniodd Harri fintai o wŷr dethol ar ymdaith gudd drwy’r coed, ymosododd Dafydd a Chynan, meibion Owain, arni. Taflodd Henry o Essex y faner frenhinol i lawr a ffoi, gan ddweud wrth bawb a gyfarfu fod y brenin wedi marw; casglodd y brenin ei wŷr ynghyd a dihangodd o drwch blewyn, ac roedd Eustace Fitz John a Robert de Courci ymhlith y llu a laddwyd. Ni chafodd llynges Harri well hwyl: ysbeiliodd ei marchogion Fôn, a gorchfygodd gwŷr yr ynys hwy’n llwyr, er eu bod yn llai eu nifer ac yn arfog wael.[[cite:g73-barbier-1157,g07-brut-1157]]",
-    "## Hanes Owain ei hun",
-    "Yn ddiweddarach trodd Owain at y Brenin Louis VII o Ffrainc, gan anfon mynach o Gymro ddwywaith â llythyrau a soniai am ei lwyddiant mewn rhyfel ac a geisiai ei gynghrair yn erbyn Harri. Galwai Becket ef yn frenin Cymru, a galwai Owain ei hun yn Walliarum rex. Mae plac mewn tywodfaen bellach yn nodi’r frwydr yng nghoed Ewloe, ger adfeilion y castell.[[cite:g07-barbier,g04-barbier-louis,g07-bbc-ewloe-plaque]]",
-    "## Yn y coed",
-    "Yn wahanol i’r rhan fwyaf o gestyll tywysogion Cymru, mae Ewloe’n cuddio mewn pant ynghanol coedwig drwchus. Saif ar gefnen gul uwchben nant Gwepra, lle mae dwy nant yn cwrdd, ac fe’i codwyd o dywodfaen melyn lleol.[[cite:g04-cadw-ewloe,g04-cadw-ewloe-lb,g04-coflein-ewloe]]",
-    "## Dau Lywelyn",
-    "Codwyd y Tŵr Cymreig siâp D gan Lywelyn Fawr, mae’n debyg, rywbryd wedi 1210, ac ychwanegwyd y llenfuriau a’r tŵr crwn gorllewinol gan Lywelyn ap Gruffudd bron drigain mlynedd yn ddiweddarach. Wedi’r rhyfel ag Edward I syrthiodd i’r Saeson ac ni ddefnyddiwyd ef fel cadarnle byth wedyn.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
-])
-

@@ -140,10 +140,11 @@ add("Q24660280", "welsh", "Ednyfed Fychan, steward of Llywelyn ab Iorwerth (by t
 add("Q5419069", "welsh", "Llywelyn ap Gruffudd", "Llywelyn ap Gruffudd", "from 1257",
     "Hidden in a wooded dell, with a D-shaped Welsh Tower. In Coed Ewloe close by, Owain Gwynedd’s men ambushed the army of Henry II in 1157.",
     "Ynghudd mewn pant coediog, gyda Thŵr Cymreig siâp D. Yng Nghoed Ewloe gerllaw, ymosododd gwŷr Owain Gwynedd ar fyddin Harri II yn 1157.",
-    ["person-llywelyn-ap-gruffudd.html", "person-owain-gwynedd.html"])
+    ["place-ewloe.html", "person-llywelyn-ap-gruffudd.html", "person-owain-gwynedd.html"])
 add("Q3398523", "welsh", "Dafydd ap Gruffudd", "Dafydd ap Gruffudd", "1278–1282",
     "The last castle built by a native prince of Wales. Its round tower looks over the Alun valley towards England.",
-    "Y castell olaf a godwyd gan un o dywysogion brodorol Cymru. Mae ei dŵr crwn yn edrych dros ddyffryn Alun tua Lloegr.")
+    "Y castell olaf a godwyd gan un o dywysogion brodorol Cymru. Mae ei dŵr crwn yn edrych dros ddyffryn Alun tua Lloegr.",
+    ["place-caergwrle-castle.html", "person-dafydd-ap-gruffudd.html"])
 add("Q1226281", "welsh", "Gruffudd ap Madog, prince of Powys Fadog", "Gruffudd ap Madog, tywysog Powys Fadog", "c. 1260",
     "Crowning the hill above Llangollen. Its name, the fortress of Brân, is joined in Welsh tradition to Brân the Blessed.",
     "Ar gopa’r bryn uwchben Llangollen. Mae ei enw, caer Brân, ynghlwm yn nhraddodiad Cymru wrth Fendigeidfran.",
@@ -458,7 +459,8 @@ add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.")
 add("Q24659303", "norman", "Payn fitz John", "Payn fitz John", "c. 1130", "", "")
 add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
-    "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.", ["person-llywelyn-ap-gruffudd.html"])
+    "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
+    ["place-cefnllys-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q5712905", "norman", "Roger de Montgomery", "Roger de Montgomery", "c. 1070",
     "The timber castle that came before Montgomery, one of the most studied mottes in Britain.", "Y castell pren a ddaeth cyn Trefaldwyn, un o’r mwntiau a astudiwyd fwyaf ym Mhrydain.")
 add("Q24661848", "norman", "The de Braose lords", "Arglwyddi de Braose", "12th century",
@@ -497,7 +499,8 @@ add("Q7164590", "norman", "The Penrice family, lords under Gower", "Teulu Penric
     "A great walled court above Oxwich Bay with a rare early round tower, one of the ‘three keys of Gower’.",
     "Llys caerog mawr uwchben bae Oxwich gyda thŵr crwn cynnar prin, un o ‘dair allwedd Gŵyr’.",
     ["place-penrice-castle.html", "place-oxwich-castle.html"])
-add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "")
+add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "",
+    ["place-gwrych-castle.html"])
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
 add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
@@ -581,10 +584,10 @@ FEATURED = ["Q1048693", "Q2369922", "Q2078555", "Q1139896", "Q1226281", "Q123549
             "Q5419069", "Q3398523", "Q1377263", "Q7659623", "Q354820", "Q2630723", "Q3403691"]
 
 # Each featured castle's 10+ minute page, so the whole card is a link (Ifan, 1 Dec 2026: every card clickable).
-# Caergwrle (Q3398523) and Raglan (Q2630723) wait for their castle pages (castles stream, group B; notes/cards-to-ten.md).
+# Raglan (Q2630723) waits for its castle page (castles stream, group B; notes/cards-to-ten.md).
 FEATURED_PAGES = {"Q1048693": "place-ybere.html", "Q2369922": "place-dolwyddelan.html", "Q2078555": "place-dolbadarn.html",
                   "Q1139896": "town-criccieth.html", "Q1226281": "place-dinasbran.html", "Q1235495": "place-dolforwyn.html",
                   "Q2713117": "place-dinefwr.html", "Q3401324": "place-dryslwyn.html", "Q3395294": "place-cardigan.html",
-                  "Q5419069": "place-ewloe.html", "Q1377263": "place-powis.html", "Q7659623": "place-sycharth.html",
+                  "Q5419069": "place-ewloe.html", "Q3398523": "place-caergwrle-castle.html", "Q1377263": "place-powis.html", "Q7659623": "place-sycharth.html",
                   "Q354820": "place-dinasemrys.html", "Q3403691": "place-carregcennen.html"}
 

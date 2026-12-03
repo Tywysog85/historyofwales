@@ -341,35 +341,6 @@ ADD["town:town-trawsfynydd"] = dict(
 )
 
 
-# ---------------------------------------------------------------- Ewloe
-ADD["place:ewloe"] = dict(
-    en=[
-        "## Where was Coed Eulo?",
-        "The castle stands close to the wood of Owain’s victory, but where exactly was that battle fought? The victory of 1157 has more than one name. The historian J. E. Lloyd noted that one manuscript of Brut y Tywysogion calls the place Koet Kennadlaoc, probably for Pennardd Alaog, that is Hawarden, while Gerald of Wales, the Chester annals and Jocelyn of Brakelond place the fight near Coleshill. It was David Powel and the Gwentian Brut that gave it the name Coed Eulo.[[cite:f2a-lloyd2-1157]]",
-        "Lloyd also set out Owain’s plan. Owain held Basingwerk, the old stronghold at the northern end of Wat’s Dyke, which barred the road to Rhuddlan, while his sons Dafydd and Cynan held the great wood to the west, on the higher ground as far south as Hawarden. When Henry sent his main army along the coast and led his light troops into the forest himself, he walked straight into the trap.[[cite:f2a-lloyd2-1157]]",
-        "Gerald of Wales remembered one of the fallen. He wrote of a greyhound that guarded the body of its master, a young Welshman killed in the battle, for more than a week, keeping off the beasts and birds of the forest.[[cite:f2a-lloyd2-1157]]",
-        "## The Middle Country, 1256",
-        "Ewloe lay in Tegeingl, the fourth cantref of the Middle Country, the Perfeddwlad, which under the later princes of Gwynedd took in the whole of Flintshire as far south as Connah’s Quay and Cilcain.[[cite:t3a-lloyd-tegeingl]]",
-        "In the summer of 1256 the Lord Edward, heir to the English crown, came to see his castles of Diserth and Deganwy. Soon after he left, the Welsh of the four cantrefs rose against the harsh rule of his officer Geoffrey Langley and called the prince of Gwynedd to their aid. Llywelyn ap Gruffudd crossed the Conwy and within a single week had restored Gwynedd to its old bounds, carrying his arms almost to the gates of Chester.[[cite:f2a-lloyd2-1256]] Ewloe was the site of his family’s manor, and it was after this victory that he built his castle in the wood.[[cite:g04-coflein-ewloe]]",
-        "## Prince of Wales",
-        "Eleven years later Llywelyn’s work was crowned. On 29 September 1267, at Rhyd Chwima, the ford of Montgomery, he did homage to Henry III as prince of Wales. J. E. Lloyd called the Treaty of Montgomery ‘a remarkable triumph for Llywelyn, in the completeness with which it recognised his claims’.[[cite:g07-lloyd-montgomery]] For those years Ewloe was a castle of a Prince of Wales whose title the English crown itself had accepted.",
-        "Its days as a Welsh stronghold ended with the war of 1277. That year Edward I began Flint Castle, a short way along the estuary, the first castle he founded in his campaign against Llywelyn ap Gruffudd.[[cite:fl2-cadw-visit]] Ewloe fell to the English after the war, and it was never used as a stronghold again.[[cite:g04-coflein-ewloe]] Yet it still stands in the woods of Wepre, a cry of independence raised by two princes named Llywelyn.",
-    ],
-    cy=[
-        "## Ble roedd Coed Eulo?",
-        "Saif y castell yn agos at goedwig buddugoliaeth Owain, ond ble yn union yr ymladdwyd y frwydr honno? Mae gan fuddugoliaeth 1157 fwy nag un enw. Nododd yr hanesydd J. E. Lloyd fod un o lawysgrifau Brut y Tywysogion yn galw’r lle yn Koet Kennadlaoc, am Bennardd Alaog yn ôl pob tebyg, sef Penarlâg, tra bo Gerallt Gymro, annalau Caer a Jocelyn o Brakelond yn gosod y frwydr ger Cwnsyllt. David Powel a Brut Gwent a roddodd iddi’r enw Coed Eulo.[[cite:f2a-lloyd2-1157]]",
-        "Gosododd Lloyd gynllun Owain allan hefyd. Daliai Owain Ddinas Basing, yr hen gadarnle ym mhen gogleddol Clawdd Wat, a gaeai’r ffordd i Ruddlan, tra daliai ei feibion Dafydd a Chynan y goedwig fawr i’r gorllewin, ar y tir uchel cyn belled i’r de â Phenarlâg. Pan anfonodd Harri ei brif fyddin ar hyd yr arfordir ac arwain ei filwyr ysgafn i’r goedwig ei hun, cerddodd yn syth i’r fagl.[[cite:f2a-lloyd2-1157]]",
-        "Cofiodd Gerallt Gymro un o’r rhai a syrthiodd. Ysgrifennodd am filgi a warchododd gorff ei feistr, Cymro ifanc a laddwyd yn y frwydr, am fwy nag wythnos, gan gadw bwystfilod ac adar y goedwig draw.[[cite:f2a-lloyd2-1157]]",
-        "## Y Berfeddwlad, 1256",
-        "Roedd Ewlo yn Nhegeingl, pedwerydd cantref y Berfeddwlad, a oedd dan dywysogion diweddarach Gwynedd yn cynnwys Sir y Fflint gyfan cyn belled i’r de â Chei Connah a Chilcain.[[cite:t3a-lloyd-tegeingl]]",
-        "Yn haf 1256 daeth yr Arglwydd Edward, etifedd coron Lloegr, i weld ei gestyll yn Nyserth a Degannwy. Yn fuan wedi iddo adael, cododd Cymry’r pedwar cantref yn erbyn rheolaeth galed ei swyddog Geoffrey Langley a galw tywysog Gwynedd i’w cynorthwyo. Croesodd Llywelyn ap Gruffudd afon Conwy ac o fewn un wythnos roedd wedi adfer Gwynedd i’w hen ffiniau, gan ddwyn ei arfau bron hyd at byrth Caer.[[cite:f2a-lloyd2-1256]] Yn Ewlo roedd maenor ei deulu, ac wedi’r fuddugoliaeth hon y cododd ei gastell yn y coed.[[cite:g04-coflein-ewloe]]",
-        "## Tywysog Cymru",
-        "Un mlynedd ar ddeg yn ddiweddarach coronwyd gwaith Llywelyn. Ar 29 Medi 1267, yn Rhyd Chwima, rhyd Trefaldwyn, talodd wrogaeth i Harri III fel tywysog Cymru. Galwodd J. E. Lloyd Gytundeb Trefaldwyn yn ‘fuddugoliaeth ryfeddol i Lywelyn, yng nghyflawnder ei gydnabyddiaeth o’i hawliau’.[[cite:g07-lloyd-montgomery]] Am y blynyddoedd hynny roedd Ewlo yn gastell i Dywysog Cymru y derbyniodd coron Lloegr ei hun ei deitl.",
-        "Daeth ei dyddiau fel cadarnle Cymreig i ben gyda rhyfel 1277. Y flwyddyn honno dechreuodd Edward I Gastell y Fflint, ychydig ffordd ar hyd yr aber, y castell cyntaf a sefydlodd yn ei ymgyrch yn erbyn Llywelyn ap Gruffudd.[[cite:fl2-cadw-visit]] Syrthiodd Ewlo i’r Saeson wedi’r rhyfel, ac ni chafodd ei ddefnyddio fel cadarnle byth wedyn.[[cite:g04-coflein-ewloe]] Eto mae’n dal i sefyll yng nghoed Gwepra, yn gri o annibyniaeth a godwyd gan ddau dywysog o’r enw Llywelyn.",
-    ],
-)
-
-
 # ---------------------------------------------------------------- The Tywyn stone
 ADD["event:The Tywyn stone"] = dict(
     en=[
