@@ -78,6 +78,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### Ebook proof edits: book-only date labels (3 Dec 2026)
+A key-date label that should read differently in the ebook (e.g. "Eighth century" for Offa’s Dyke) goes in `KD_YEAR` in `tools/make_ebook.py`; the site keeps its own year so the timeline still sorts. Text changes go in `src/data.py` (EN and CY), then build the site and run `python3 tools/make_ebook.py`. When the site has moved on since the proofed edition, build the book from the proofed commit plus only the approved edits (`git worktree add --detach <dir> <commit>`, `git apply` the edit, build there, `OUT=... python3 tools/make_ebook.py`), so no unproofed pages slip in. Check credit splits with `pdftotext -f N -l N -layout` on the pages named in the proof before changing CSS: `.credits p { break-inside: avoid; }` already keeps each credit whole.
+
 ### 3 Dec site check fixes (3 Dec 2026)
 - 3D viewer Welsh: words in `tools/recon_cy/<id>.json` (`text`, `attr` incl. title attributes, `canvas` = words drawn on the map); `python3 tools/add_recon.py --cy <id>`. Ifan's app.js is never touched.
 - What's New: a GROUPS key `"YYYY-MM-DD|link"` gives one day's line its own page list when several lines share a link.

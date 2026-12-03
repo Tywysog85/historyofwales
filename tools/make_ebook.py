@@ -128,7 +128,7 @@ KD_BOOK = {"A Cabinet That Meets in Cymraeg": ("A Cabinet Meeting in Cymraeg",
                                  "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/keydates/"),
            "Law-making Powers": ("Law-making Powers", "Referendum on law-making powers, 2011. National Assembly for Wales",
                                  "https://senedd.wales/media/biydprdn/newreferendum_qa_welsh-english.pdf#page=2")}
-KD_YEAR = {"Offa’s Dyke": "Late 8th century"}
+KD_YEAR = {"Offa’s Dyke": "Eighth century"}
 # Rows the book adds after a key date (no page of their own on the site): (year, title, text)
 KD_AFTER = {"The Education Act": ("1880", "Schooling for All", "School attendance becomes compulsory for children aged five to ten.")}
 PP_NOTES = {"Sir Robert Jones": ("Royal Australasian College of Surgeons. A ‘Humerus’ History: 1860–1970, p. 4",
