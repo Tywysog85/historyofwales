@@ -140,10 +140,11 @@ add("Q24660280", "welsh", "Ednyfed Fychan, steward of Llywelyn ab Iorwerth (by t
 add("Q5419069", "welsh", "Llywelyn ap Gruffudd", "Llywelyn ap Gruffudd", "from 1257",
     "Hidden in a wooded dell, with a D-shaped Welsh Tower. In Coed Ewloe close by, Owain Gwynedd’s men ambushed the army of Henry II in 1157.",
     "Ynghudd mewn pant coediog, gyda Thŵr Cymreig siâp D. Yng Nghoed Ewloe gerllaw, ymosododd gwŷr Owain Gwynedd ar fyddin Harri II yn 1157.",
-    ["person-llywelyn-ap-gruffudd.html", "person-owain-gwynedd.html"])
+    ["place-ewloe.html", "person-llywelyn-ap-gruffudd.html", "person-owain-gwynedd.html"])
 add("Q3398523", "welsh", "Dafydd ap Gruffudd", "Dafydd ap Gruffudd", "1278–1282",
     "The last castle built by a native prince of Wales. Its round tower looks over the Alun valley towards England.",
-    "Y castell olaf a godwyd gan un o dywysogion brodorol Cymru. Mae ei dŵr crwn yn edrych dros ddyffryn Alun tua Lloegr.")
+    "Y castell olaf a godwyd gan un o dywysogion brodorol Cymru. Mae ei dŵr crwn yn edrych dros ddyffryn Alun tua Lloegr.",
+    ["place-caergwrle-castle.html", "person-dafydd-ap-gruffudd.html"])
 add("Q1226281", "welsh", "Gruffudd ap Madog, prince of Powys Fadog", "Gruffudd ap Madog, tywysog Powys Fadog", "c. 1260",
     "Crowning the hill above Llangollen. Its name, the fortress of Brân, is joined in Welsh tradition to Brân the Blessed.",
     "Ar gopa’r bryn uwchben Llangollen. Mae ei enw, caer Brân, ynghlwm yn nhraddodiad Cymru wrth Fendigeidfran.",
@@ -151,7 +152,7 @@ add("Q1226281", "welsh", "Gruffudd ap Madog, prince of Powys Fadog", "Gruffudd a
 add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap Gruffudd, Tywysog Cymru", "1273",
     "Built by the Prince of Wales on a ridge above the Severn, with a new Welsh town beside it, in sight of the king’s castle at Montgomery.",
     "Fe’i codwyd gan Dywysog Cymru ar grib uwchben afon Hafren, gyda thref Gymreig newydd wrth ei ymyl, yng ngolwg castell y brenin yn Nhrefaldwyn.",
-    ["person-llywelyn-ap-gruffudd.html"])
+    ["place-dolforwyn.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q1377263", "welsh", "Gruffudd ap Gwenwynwyn, prince of Powys Wenwynwyn", "Gruffudd ap Gwenwynwyn, tywysog Powys Wenwynwyn", "c. 1280s",
     "Y Castell Coch at Welshpool, the red castle (not Castell Coch near Cardiff), built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
     "Y Castell Coch yn y Trallwng (nid Castell Coch ger Caerdydd), a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.",
@@ -190,7 +191,7 @@ add("Q13126920", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys"
 add("Q4667053", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys", "1156",
     "Raised by the Lord Rhys in 1156 to hold the Dyfi against Owain Gwynedd. Llywelyn Fawr later held a council of the princes at Aberdyfi in 1216.",
     "Fe’i codwyd gan yr Arglwydd Rhys yn 1156 i ddal afon Dyfi yn erbyn Owain Gwynedd. Yn ddiweddarach cynhaliodd Llywelyn Fawr gyngor o’r tywysogion yn Aberdyfi yn 1216.",
-    ["person-yr-arglwydd-rhys.html", "person-llywelyn-fawr.html"])
+    ["place-aberdyfi-castle.html", "person-yr-arglwydd-rhys.html", "person-llywelyn-fawr.html", "event-the-council-at-aberdyfi.html"])
 add("Q2713117", "welsh", "Yr Arglwydd Rhys and the princes of Deheubarth", "Yr Arglwydd Rhys a thywysogion Deheubarth", "late 12th–13th century",
     "Welsh tradition holds that Dinefwr was the royal seat of Deheubarth, one of the three chief courts named in the Laws of Hywel Dda.",
     "Yn ôl traddodiad Cymru, Dinefwr oedd prif lys Deheubarth, un o’r tri phrif lys a enwir yng Nghyfraith Hywel Dda.",
@@ -222,7 +223,8 @@ add("Q13126908", "welsh", "The Welsh lords of Gwynllŵg", "Arglwyddi Cymreig Gwy
     "Castell Meredydd, castell carreg ar grib greigiog uwchben Machen, a ddaliwyd gan arglwyddi Cymreig Gwynllŵg.")
 add("Q9704504", "welsh", "Builder debated: perhaps the Welsh lords of Senghenydd, perhaps Gilbert de Clare", "Dadleuir pwy a’i cododd: arglwyddi Cymreig Senghenydd efallai, neu Gilbert de Clare", "1260s",
     "An unfinished stone castle on the ridge north of Cardiff, with D-shaped towers in the Welsh style.",
-    "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.")
+    "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.",
+    ["place-morgraig-castle.html"])
 add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Robert", "c. 1500",
     "The home of the Wynns of Gwydir, Welsh gentry and patrons of the poets. Sir John Wynn wrote the History of the Gwydir Family here.",
     "Cartref Wyniaid Gwydir, uchelwyr Cymreig a noddwyr y beirdd. Ysgrifennodd Syr John Wynn Hanes Teulu Gwydir yma.",
@@ -406,7 +408,7 @@ add("Q15262178", "norman", "William FitzMartin", "William FitzMartin", "c. 1191"
     ["place-newport-castle-pembrokeshire.html", "town-newport-pembrokeshire.html"])
 add("Q8027762", "norman", "Wizo the Fleming", "Wizo’r Ffleming", "c. 1110",
     "Llywelyn ab Iorwerth took it in 1220.", "Cipiodd Llywelyn ab Iorwerth ef yn 1220.",
-    ["person-llywelyn-fawr.html"])
+    ["place-wiston-castle.html", "person-llywelyn-fawr.html"])
 add("Q5683760", "norman", "Norman and Flemish lords", "Arglwyddi Normanaidd a Ffleminaidd", "c. 1120",
     "Llywelyn ab Iorwerth burned the town in 1220, but the castle on its rock held.",
     "Llosgodd Llywelyn ab Iorwerth y dref yn 1220, ond daliodd y castell ar ei graig.")
@@ -440,7 +442,7 @@ add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
     ["place-caerleon.html"])
-add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "")
+add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "", ["place-brecon-castle.html"])
 add("Q17743079", "norman", "Norman lords of Bronllys", "Arglwyddi Normanaidd Bronllys", "12th–13th century",
     "A round tower on its motte.", "Tŵr crwn ar ei fwnt.", ["place-bronllys-castle.html"])
 add("Q3402116", "norman", "The de Barri family", "Teulu de Barri", "1100s",
@@ -455,10 +457,12 @@ add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th cent
     "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.")
 add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
-    "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.")
+    "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
+    ["place-hay-castle.html"])
 add("Q24659303", "norman", "Payn fitz John", "Payn fitz John", "c. 1130", "", "")
 add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
-    "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.", ["person-llywelyn-ap-gruffudd.html"])
+    "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
+    ["place-cefnllys-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q5712905", "norman", "Roger de Montgomery", "Roger de Montgomery", "c. 1070",
     "The timber castle that came before Montgomery, one of the most studied mottes in Britain.", "Y castell pren a ddaeth cyn Trefaldwyn, un o’r mwntiau a astudiwyd fwyaf ym Mhrydain.")
 add("Q24661848", "norman", "The de Braose lords", "Arglwyddi de Braose", "12th century",
@@ -469,7 +473,8 @@ add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
     ["person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
 add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "", "")
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
-    "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.")
+    "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
+    ["place-morlais-castle.html"])
 add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
 add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
@@ -497,11 +502,13 @@ add("Q7164590", "norman", "The Penrice family, lords under Gower", "Teulu Penric
     "A great walled court above Oxwich Bay with a rare early round tower, one of the ‘three keys of Gower’.",
     "Llys caerog mawr uwchben bae Oxwich gyda thŵr crwn cynnar prin, un o ‘dair allwedd Gŵyr’.",
     ["place-penrice-castle.html", "place-oxwich-castle.html"])
-add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "")
+add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford-Hesketh", "1810s", "", "",
+    ["place-gwrych-castle.html"])
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
 add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
-add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "")
+add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "",
+    ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
@@ -581,10 +588,10 @@ FEATURED = ["Q1048693", "Q2369922", "Q2078555", "Q1139896", "Q1226281", "Q123549
             "Q5419069", "Q3398523", "Q1377263", "Q7659623", "Q354820", "Q2630723", "Q3403691"]
 
 # Each featured castle's 10+ minute page, so the whole card is a link (Ifan, 1 Dec 2026: every card clickable).
-# Caergwrle (Q3398523) and Raglan (Q2630723) wait for their castle pages (castles stream, group B; notes/cards-to-ten.md).
+# Raglan (Q2630723) waits for its castle page (castles stream, group B; notes/cards-to-ten.md).
 FEATURED_PAGES = {"Q1048693": "place-ybere.html", "Q2369922": "place-dolwyddelan.html", "Q2078555": "place-dolbadarn.html",
                   "Q1139896": "town-criccieth.html", "Q1226281": "place-dinasbran.html", "Q1235495": "place-dolforwyn.html",
                   "Q2713117": "place-dinefwr.html", "Q3401324": "place-dryslwyn.html", "Q3395294": "place-cardigan.html",
-                  "Q5419069": "place-ewloe.html", "Q1377263": "place-powis.html", "Q7659623": "place-sycharth.html",
+                  "Q5419069": "place-ewloe.html", "Q3398523": "place-caergwrle-castle.html", "Q1377263": "place-powis.html", "Q7659623": "place-sycharth.html",
                   "Q354820": "place-dinasemrys.html", "Q3403691": "place-carregcennen.html"}
 
