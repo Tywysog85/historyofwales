@@ -599,3 +599,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **Moved from New skills (3 December 2026, evening tidy; short form kept in SKILLS.md)**
 
 - Short old poems get an intro placed with `at=` (3 Dec 2026): lines 3008–3015
+
+**New skills as of 3 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- New skills as of 3 December 2026, evening (word for word): lines 3018–3055
