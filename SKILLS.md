@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Page title/description overrides win over page() (3 Dec 2026):** `src/seo_gsc.py` (`T12`/`D12` and friends) replaces the `<title>` and description you pass to `page()`; to change a title Ifan asks for, edit it there. Page-specific cite entries can live in the page's own module as `CITES` and be registered at the bottom of `src/cites.py` (`S.update`), as done for `src/laws.py`.
 - **Adding a news source to Wales Today** (3 Dec 2026): any Substack has an RSS feed at `https://<subdomain>.substack.com/feed`; find the subdomain from a `substack.com/@handle` link with `https://substack.com/api/v1/user/<handle>/public_profile` (`publicationUsers[].publication.subdomain`). Headlines only via `src/forum.py` (`hayward_block`, saved copy `src/hayward_news.json`); page `wales-today.html`.
 - **More book long reads, no new wiring (3 Dec 2026):** `src/kings_before_rome.py` now globs `bk_*.py` as well as `kbr_*.py`, so a new long read from a book is one file (STORY, CITES, WIRE) plus its id in build.py's `SHELF` list. Top-ups for person/town/place pages stay in `src/five_ten_*.py` (town keys are `"town:town-<slug>"`).
 ### The "minute read" label counts only the story (2 Dec 2026)

@@ -2335,7 +2335,7 @@ LAW_LINKED = {"people": {"hywel-dda", "llywelyn-ap-gruffudd"}, "places": {"hendy
 
 def laws_card():
     return (f'<a class="s-card rv lead" href="laws.html" data-era="kings"><span class="art">{PX.card_img("laws.html", **LEAD_SIZES) or A.scene("book", COL["kings"])}</span>'
-            f'<div class="txt"><span class="span">{bi("The big page", "Y dudalen fawr")} · {bi("15 chapters, pictures and a quiz", "15 pennod, lluniau a chwis")}</span><h3>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h3>'
+            f'<div class="txt"><span class="span">{bi("The big page", "Y dudalen fawr")} · {bi("17 chapters, pictures and a quiz", "17 pennod, lluniau a chwis")}</span><h3>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h3>'
             f'<p>{bi("Everything about Cyfraith Hywel: the gathering at Whitland, the three lawbooks, galanas and sarhaed, women and marriage, the worth of everything, and the manuscripts with their pictures.", "Popeth am Gyfraith Hywel: y cynulliad yn Hendy-gwyn, y tri llyfr cyfraith, galanas a sarhaed, menywod a phriodas, gwerth pob peth, a’r llawysgrifau a’u lluniau.")}</p>'
             f'</div></a>')
 
@@ -3250,10 +3250,16 @@ def laws_page():
               f'<p class="lw-lede">{bi("The Welsh words the lawyers used. Tap the speaker to hear each one.", "Y geiriau Cymraeg a ddefnyddiai’r cyfreithwyr. Tapiwch y seinydd i glywed pob un.")}</p>{words()}</div></section>'
             + section(f'<p class="note-box">{bi(LW.SOURCES_EN, LW.SOURCES_CY)}</p>' + set_block("page:laws")
                       + f'<div class="pager" style="margin-top:2rem"><a class="btn" href="story-hywel.html">← {bi("Hywel Dda and the laws of Wales", "Hywel Dda a chyfraith Cymru")}</a><a class="btn solid" href="kings.html">{bi("Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru")} →</a></div>'))
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The Laws of Hywel Dda", "alternativeHeadline": "Cyfraith Hywel", "inLanguage": ["en", "cy"],
+    # Title, description and the "about" list as Ifan set them (3 Dec 2026)
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": "Cyfraith Hywel: Medieval Welsh Law and Manuscripts (c. 940–1543)",
+          "alternativeHeadline": "The Laws of Hywel Dda", "inLanguage": ["en", "cy"], "author": {"@type": "Person", "name": "Ifan"},
+          "about": [{"@type": "Thing", "name": "Cyfraith Hywel", "alternateName": "The Law of Hywel"},
+                    {"@type": "Person", "name": "Hywel Dda", "alternateName": "Hywel ap Cadell", "deathDate": "0950"},
+                    {"@type": "CreativeWork", "name": "Peniarth MS 28", "holdingArchive": {"@type": "ArchiveOrganization", "name": "National Library of Wales"}},
+                    {"@type": "Legislation", "name": "Statute of Rhuddlan", "alternateName": "Statutum Walliae", "legislationDate": "1284-03-19"}],
           "image": BASE_URL + photo_url(LW.FIGS['kingc'][0]), "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
-    return page("laws.html", "The Laws of Hywel Dda · History of Wales",
-                "The Laws of Hywel Dda, Cyfraith Hywel: the gathering at Whitland, the three lawbooks, galanas and sarhaed, the king’s court, women and marriage, land, the worth of everything, the manuscripts and their pictures, and a quiz.",
+    return page("laws.html", "Cyfraith Hywel: Medieval Welsh Law & Manuscripts (c. 940–1543) · History of Wales",
+                "Explore Cyfraith Hywel (medieval Welsh law): Hywel Dda at Whitland, galanas and sarhaed, women's legal rights, Peniarth MS 28, and primary sources.",
                 main, era="kings", ld=ld, active="kings.html", track="page:laws", extra=LAWS_JS + WELSH_SCRIPT)
 
 

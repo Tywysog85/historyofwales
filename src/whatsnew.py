@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Cyfraith Hywel: the judges of Wales and the law after the conquest", "Cyfraith Hywel: ynadon Cymru a’r gyfraith wedi’r goncwest",
+     "The big page on the Laws of Hywel Dda grows by two chapters: the learned judges of the north and the landowner judges of the south, and how the law of Hywel outlived the princes, from the Statute of Rhuddlan in 1284 to the last case in 1540; with more on a wife’s right to leave, family land and the manuscripts.",
+     "Mae’r dudalen fawr ar Gyfreithiau Hywel Dda yn tyfu o ddwy bennod: ynadon dysgedig y gogledd a thirfeddianwyr-ynadon y de, a sut y goroesodd cyfraith Hywel y tywysogion, o Statud Rhuddlan yn 1284 hyd yr achos olaf yn 1540; gyda mwy am hawl gwraig i adael, tir y teulu a’r llawysgrifau.",
+     "laws.html#judges"),
     ("2026-12-03", "Empress Helen, the Star Map of West Wales, Linus, the Odyssey and Gerald’s Wales", "Yr Ymerodres Elen, Map Sêr Gorllewin Cymru, Linus, yr Odyseia a Chymru Gerallt",
      "Eight new long reads in English and Cymraeg: Empress Helen and the True Cross in Wales, the stones and cairns of West Wales that mirror the sky, Linus son of Caradog the first bishop of Rome, the British church that said no to Rome, the Glastonbury grave of 1191, the Odyssey in the Atlantic, the Trojan War of 650 BC and Gerald’s Description of Wales; with longer pages on Nevern, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig and Meurig.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg: yr Ymerodres Elen a’r Wir Groes yng Nghymru, meini a charneddau Gorllewin Cymru sy’n adlewyrchu’r awyr, Linus fab Caradog esgob cyntaf Rhufain, yr eglwys Frythonig a ddywedodd na wrth Rufain, bedd Glastonbury 1191, yr Odyseia yn yr Iwerydd, Rhyfel Caerdroea 650 CC a Disgrifiad Gerallt o Gymru; gyda thudalennau hwy ar Nanhyfer, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig a Meurig.",
