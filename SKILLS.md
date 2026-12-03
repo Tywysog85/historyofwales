@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **add_recon.py circular import (3 Dec 2026):** `python3 tools/add_recon.py` now dies importing `routes` (kings_before_rome ↔ refs loop). Run it as `python3 -c "import sys,runpy;sys.path.insert(0,'src');import refs,routes;sys.argv=['tools/add_recon.py','<outputs>','<id>'];runpy.run_path('tools/add_recon.py',run_name='__main__')"`. With no preview jpg in his outputs, copy the old `poster.webp` back, then retake it with `tools/recon_poster.js`.
 ### Short old poems get an intro placed with `at=` (3 Dec 2026)
 For a texts/ page under 660 words, Ifan said yes (3 Dec) to a full companion intro anyway: `INTRO[id]=dict(en,cy,at=N)` in `src/textintro_ten_*.py`, N = the line after the page's "The poet" note, so the intro sits before the poem and any later "The whole poem" add-on. Take the page out of `src/short_reads_known.txt`.
 - **New long reads with no book behind them (3 Dec 2026):** `src/kings_before_rome.py` also globs `lr_*.py` (the symbol and lawbook pages: leek, daffodil, harp, lovespoons, Mari Lwyd, costume, choirs, Calennig, Latin lawbooks). A symbol card links once its id is in `SYMBOL_PAGES`, a lawbook card once in `LAW_BOOK_PAGES` (build.py). Growing an old-text page to 10 minutes = a `src/textintro_<name>.py` INTRO (Cyfnerth, Blegywryd in `textintro_laws.py`). WIRE `related` takes long-read ids only (not legend ids such as `dragons`; that page is `legend-dragons.html`).

@@ -105,7 +105,7 @@ THE SOFTWARE.
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
 <p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Harlech Castle in about 1325</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
-<p style="margin:10px 0 14px;font-size:.85rem">About 25 MB to load: best on Wi-Fi.</p>
+<p style="margin:10px 0 14px;font-size:.85rem">About 28 MB to load: best on Wi-Fi.</p>
 <p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/harlech" style="color:#edca90">← Harlech Castle in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
 </div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Harlech Castle. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
@@ -139,11 +139,14 @@ THE SOFTWARE.
   <p>Harlech in about 1325 includes the main castle begun for Edward I in 1283, the later defences around Castle Rock and the eastern bridge works of 1323–24.</p>
   <p>Cadw’s phased ground plan sets the positions of the towers, domestic ranges, gateways and bridge piers. Its c. 1325 reconstruction guides the silhouette. Thirteen modern films supplied views of the surviving masonry, openings, wards and approach from below.</p>
   <p>At the outer east gate, the field photographs show two round turrets, a pronounced stone lip above each tapering base and a low rounded arch. The surviving masonry guides their profile. The lost parapets, bridge carpentry and exact corbel dimensions are reconstructed.</p>
-  <p>The upper rooms, roofs, wall heads and working timber bridge are reconstructed. The medieval shoreline is approximate. The landing stage, supply boat and borough houses illustrate possible uses of the site. Modern elevation data guide the wider landscape.</p>
+  <p>Madog ap Llywelyn's rising cut the English garrison off by land in 1294. Supplies reached Harlech by sea and were carried up the protected route from the Water Gate.</p>
+  <p>The 1323–24 crossing had a stone arch between two tower-like piers and timber lifting spans at the ends. The tower parapets and roofs are reconstructed.</p>
+  <p>Modern elevation data guide the broader landscape. The medieval shore and individual rock ledges are approximate. The landing, boat, thatched borough houses and timber openings and shingles on Ystumgwern Hall are interpretations.</p>
   <ul>
     <li><a href="https://cadw.gov.wales/visit/places-to-visit/castell-harlech" target="_blank" rel="noopener">Cadw · Castell Harlech</a></li>
     <li><a href="https://cadw.gov.wales/sites/default/files/2019-05/Castles%20and%20Town%20Walls%20of%20King%20Edward%20-%20MP%20-%20ENG.pdf" target="_blank" rel="noopener">Cadw · historical reconstruction (p. 67) and phased plan (p. 184)</a></li>
     <li><a href="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500&amp;lang=en" target="_blank" rel="noopener">Cadw · architectural description</a></li>
+    <li><a href="https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT2908" target="_blank" rel="noopener">Heneb · siege and seaborne supply in 1294</a></li>
   </ul>
   <p><small>Terrain Tiles by Mapzen. UK terrain © Environment Agency copyright and/or database right 2015. European relief uses EU-funded Copernicus EU-DEM data. Global elevation data courtesy of the U.S. Geological Survey. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Terrain credits</a></small></p>
 </dialog>
@@ -154,7 +157,7 @@ THE SOFTWARE.
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
    tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
 (function () {
-  var V = "4e6ffb2e60", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  var V = "4491793718", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
   async function go() {
     if (gate) gate.remove();
     try {

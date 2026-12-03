@@ -13,17 +13,17 @@ import os
 import thumbs as TH   # 600 x 400 copies of the posters for the cards (seventh site check, 25 Nov 2026)
 
 RECONS = [
-    dict(id="harlech", place="harlech", era="medieval", mb=24,
+    dict(id="harlech", place="harlech", era="medieval", mb=27,
          title=("Harlech Castle in about 1325", "Castell Harlech tua 1325"),
          card=("Walk round Harlech high on its rock, above the sea, as it stood in about 1325.",
                "Crwydrwch o amgylch Harlech yn uchel ar ei graig uwchben y môr, fel yr oedd tua 1325."),
          about=[
              ("I made this 3D reconstruction of Harlech myself. It shows the castle in about 1325, with the great gatehouse, "
               "the inner ward and its hall, the outer wall round Castle Rock, the steps down to the Water Gate on the shore, the small postern gate to Castle Rock, "
-              "and the eastern bridge works of 1323 and 1324.",
+              "the eastern bridge works of 1323 and 1324, and the timber hall brought in about 1307 from the court of the princes at Ystumgwern.",
               "Gwnes i’r ailgread 3D hwn o Harlech fy hun. Mae’n dangos y castell tua 1325, gyda’r porthdy mawr, "
               "y ward fewnol a’i neuadd, y mur allanol o amgylch Craig y Castell, y grisiau i lawr at Borth y Dŵr ar y lan, y porth bach cefn i Graig y Castell, "
-              "a gwaith y bont ddwyreiniol yn 1323 a 1324."),
+              "gwaith y bont ddwyreiniol yn 1323 a 1324, a’r neuadd bren a ddaeth tua 1307 o lys y tywysogion yn Ystumgwern."),
              ("The towers, ranges, gateways and bridge piers stand where Cadw’s phased ground plan puts them, and the shape "
               "follows Cadw’s picture of Harlech in about 1325. I checked the stonework against photographs and films of the "
               "castle today. The roofs, the upper rooms, the wall heads, the timber bridge and the shore of the time are my "

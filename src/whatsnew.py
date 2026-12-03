@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Harlech Castle in 3D, now with its sea cliffs and the Way from the Sea", "Castell Harlech mewn 3D, gyda’i glogwyni môr a Ffordd o’r Môr",
+     "My 3D Harlech of about 1325 is new: the castle now stands on its grey crag above the tide, with the walled Way from the Sea, the boat at the Water Gate, the 1323–24 bridge towers, and the timber hall brought from the court of the princes at Ystumgwern. The steps tell how the castle held out in 1294, when Madog ap Llywelyn’s rising cut it off by land.",
+     "Mae fy Harlech 3D tua 1325 yn newydd: mae’r castell bellach yn sefyll ar ei graig lwyd uwchben y llanw, gyda Ffordd o’r Môr a’i muriau, y cwch wrth Borth y Dŵr, tyrau pont 1323–24, a’r neuadd bren a ddaeth o lys y tywysogion yn Ystumgwern. Mae’r grisiau’n adrodd sut y daliodd y castell ei dir yn 1294, pan dorrodd gwrthryfel Madog ap Llywelyn ef i ffwrdd ar y tir.",
+     "place-harlech.html"),
     ("2026-12-03", "Pantycelyn, the Physicians of Myddfai, Pentre Ifan, Fishguard 1797 and more, told in full", "Pantycelyn, Meddygon Myddfai, Pentre Ifan, Abergwaun 1797 a mwy, yn llawn",
      "Ten-minute reads in English and Cymraeg: William Williams Pantycelyn and his wife Mary, the Physicians of Myddfai, Ivor Allchurch, Philip Jones Griffiths, George Herbert, Tom Ellis, Pentre Ifan, and Jemima Nicholas and the people of Pencaer in 1797; with full introductions to Cynddelw’s elegies for Cadwallon and Einion Clud, Angar Cyfyndawd from the Book of Taliesin, and Madog ap Gwallter’s poem on the birth of Christ.",
      "Darlleniadau deg munud yn Saesneg a Chymraeg: William Williams Pantycelyn a’i wraig Mary, Meddygon Myddfai, Ivor Allchurch, Philip Jones Griffiths, George Herbert, Tom Ellis, Pentre Ifan, a Jemima Nicholas a phobl Pencaer yn 1797; gyda chyflwyniadau llawn i farwnadau Cynddelw i Gadwallon ac Einion Clud, Angar Cyfyndawd o Lyfr Taliesin, a cherdd Madog ap Gwallter ar eni Crist.",
