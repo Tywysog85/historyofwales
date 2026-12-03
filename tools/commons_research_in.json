@@ -1,15 +1,23 @@
 {
- "branch": "claude/project-thread-sdzics",
- "out": "_research/catholic-cathedrals",
+ "branch": "claude/project-thread-mlij4q",
+ "out": "_research/symbols",
  "per_search": 12,
  "categories": [],
  "searches": [
-  "Cardiff Metropolitan Cathedral filetype:bitmap",
-  "St David's Cathedral Charles Street Cardiff filetype:bitmap",
-  "Wrexham Cathedral Our Lady of Sorrows filetype:bitmap",
-  "St Mary's Cathedral Wrexham filetype:bitmap",
-  "St Joseph's Cathedral Swansea filetype:bitmap",
-  "St Joseph's church Greenhill Swansea filetype:bitmap"
+  "Mari Lwyd filetype:bitmap",
+  "leek Welsh emblem St David's Day filetype:bitmap",
+  "leeks vegetable filetype:bitmap",
+  "daffodil Wales Tenby daffodil filetype:bitmap",
+  "Narcissus pseudonarcissus Wales filetype:bitmap",
+  "Welsh costume tall hat women filetype:bitmap",
+  "Salem Curnow Vosper filetype:bitmap",
+  "Welsh national costume Lady Llanover filetype:bitmap",
+  "Calennig New Year apple filetype:bitmap",
+  "male voice choir Wales filetype:bitmap",
+  "Treorchy Male Choir filetype:bitmap",
+  "Welsh triple harp filetype:bitmap",
+  "lovespoon carved Welsh filetype:bitmap",
+  "Peniarth 28 Latin law filetype:bitmap"
  ],
- "max": 300
+ "max": 200
 }
