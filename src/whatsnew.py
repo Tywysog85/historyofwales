@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Llywelyn ap Gruffudd and the Edwardian Conquest", "Llywelyn ap Gruffudd a’r Goncwest Edwardaidd",
+     "A new long read in English and Cymraeg: how Llywelyn ap Gruffudd won the title Prince of Wales, the Treaty of Montgomery of 1267, the war of 1282 for the freedom of Wales, the answer of the men of Eryri, Cilmeri, Dafydd the last prince, the Statute of Rhuddlan and Edward I’s castles, with maps of Wales in 1267 and 1284.",
+     "Erthygl newydd yn Saesneg a Chymraeg: sut yr enillodd Llywelyn ap Gruffudd deitl Tywysog Cymru, Cytundeb Trefaldwyn 1267, rhyfel 1282 dros ryddid Cymru, ateb gwŷr Eryri, Cilmeri, Dafydd y tywysog olaf, Statud Rhuddlan a chestyll Edward I, gyda mapiau o Gymru yn 1267 a 1284.",
+     "story-llywelyn-and-the-conquest.html"),
     ("2026-12-03", "Eight Lives of the Age of Revival, and Four Places from Rome to the Rhondda", "Wyth Bywyd o Oes y Diwygiad, a Phedwar Lle o Rufain i'r Rhondda",
      "New pages in English and Cymraeg: Thomas Johnes of Hafod, Thomas Coke of Brecon, John Elias, Jac Glan-y-gors, Gwallter Mechain, Joseph Harris (Gomer), Dafydd Ddu Eryri and Robert ap Gwilym Ddu; and Caer Gai Roman fort, Bersham Ironworks, the Lewis Merthyr Colliery at the Rhondda Heritage Park, and William Edwards's Old Bridge at Pontypridd.",
      "Tudalennau newydd yn Saesneg a Chymraeg: Thomas Johnes o'r Hafod, Thomas Coke o Aberhonddu, John Elias, Jac Glan-y-gors, Gwallter Mechain, Joseph Harris (Gomer), Dafydd Ddu Eryri a Robert ap Gwilym Ddu; a chaer Rufeinig Caer Gai, Gwaith Haearn y Bers, Glofa Lewis Merthyr ym Mharc Treftadaeth Cwm Rhondda, a Hen Bont William Edwards ym Mhontypridd.",
