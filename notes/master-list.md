@@ -7,7 +7,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Existing pages go straight to 10+ minutes: about 1,700 pages under 10 minutes (counted 1 Dec), about 350 a week, done about mid January.
 - New pages that can reach 10 minutes (about 400): 100 to 130 a week, done about Christmas.
 - Every card on the site links to a 10+ minute page (Ifan, 1 Dec; not this week, but must be done; list `notes/cards-to-ten.md`): 13 new pages for cards with none (8 Symbols: leek, daffodil, harp, lovespoons, Mari Lwyd, Welsh costume, male voice choirs, Calennig; 3 lawbooks; Caergwrle and Raglan castles, in the castles stream), and 1,559 card-linked pages under 10 minutes, done first inside the 350-a-week stream. Link each card when its page goes live.
-- New pages that can't reach 10 minutes (about 600): only after every page is 10+ (hillforts rule), from about February. Saints (5 minutes) and the shorter castles are the exceptions and go ahead now.
+- New pages that can't reach 10 minutes (about 600): only after every page is 10+ (hillforts rule), from about February. Saints (10 minutes where the sources carry it, Ifan 3 Dec; else 5 minutes) and the shorter castles are the exceptions and go ahead now.
 
 ## This week, Wed 2 to Sat 5 Dec
 
