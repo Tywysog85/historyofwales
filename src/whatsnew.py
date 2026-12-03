@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Twelve Princes and Kings, Each Now a Full Chapter", "Deuddeg Tywysog a Brenin, Pob Un Bellach yn Bennod Lawn",
+     "Twelve life stories retold as one flowing story and doubled in length, in English and Cymraeg: Gruffudd ap Cynan, Rhys ap Tewdwr, Gruffudd ap Rhys, Nest, Maredudd ab Owain, Hywel ab Owain the poet-prince, Idwal Foel, Owain ap Hywel, Harri Tudur, Lloyd George, Camber and Caratacus.",
+     "Deuddeg hanes bywyd wedi’u hailadrodd yn un stori lifeiriol a’u dyblu o ran hyd, yn Saesneg a Chymraeg: Gruffudd ap Cynan, Rhys ap Tewdwr, Gruffudd ap Rhys, Nest, Maredudd ab Owain, Hywel ab Owain y tywysog-fardd, Idwal Foel, Owain ap Hywel, Harri Tudur, Lloyd George, Camber a Charadog.",
+     "person-gruffudd-ap-cynan.html"),
     ("2026-12-03", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru",
      "A new long read: the lawbook with pictures of King Hywel’s court and the Black Book of Carmarthen, the Books of Aneirin and Taliesin and the Red Book of Hergest, who made them, what they keep and how Welsh hands brought them home.",
      "Erthygl newydd: y llyfr cyfraith â lluniau o lys y Brenin Hywel a Llyfr Du Caerfyrddin, Llyfrau Aneirin a Thaliesin a Llyfr Coch Hergest, pwy a’u gwnaeth, beth a gadwant a sut y daeth dwylo Cymreig â hwy adref.",

@@ -62,6 +62,7 @@ for _m in ("town_more_3min", "town_more_3min_b", "town_more_3min_c", "town_more_
 # five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added to the end of the town's story
 import five as _five  # noqa: E402
 _five.append(LONG, "town", "src/town_long.py")
+_five.weave(LONG, "town", "src/town_long.py")  # pages rewoven into one story (src/woven_*.py)
 
 # the photo at the top of each town page, picked from Wikimedia Commons (src/town_pics.py)
 import town_pics as _TP  # noqa: E402
