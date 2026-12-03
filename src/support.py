@@ -1,6 +1,6 @@
 """Ko-fi and Patreon support, and the Shop page (Ifan, 29 Nov 2026: yes to the end-of-read card, the footer line,
 the line under the byline, Patreon beside Ko-fi, and a Shop page in the Menu with items "coming soon").
-Change the links here; build.py calls end_card(), byline_link(), foot_box() and shop_main()."""
+Change the links here; build.py calls foot_card() (every page's footer), byline_link(), foot_box() (Menu) and shop_main()."""
 KOFI = "https://ko-fi.com/historyofwales"
 PATREON = "https://www.patreon.com/cw/historyofwales"
 TWELVE_AGES_EBOOK = "https://ko-fi.com/s/264a3537ae"   # Ifan's Ko-fi Shop product (2 Dec 2026)
@@ -10,18 +10,20 @@ def _bi(en, cy):
     return f'<span class="l-en" lang="en">{en}</span><span class="l-cy" lang="cy">{cy}</span>'
 
 
-def _btns():
+def _btns(shop=False):
     return (f'<div class="sup-row"><a class="btn solid" href="{KOFI}" target="_blank" rel="noopener">☕ {_bi("Buy Me a Cup of Tea (Ko-fi)", "Prynwch baned i mi (Ko-fi)")} →</a>'
-            f'<a class="btn" href="{PATREON}" target="_blank" rel="noopener"><span class="sup-heart">♥</span> {_bi("Support Monthly (Patreon)", "Cefnogi bob mis (Patreon)")} →</a></div>')
+            f'<a class="btn" href="{PATREON}" target="_blank" rel="noopener"><span class="sup-heart">♥</span> {_bi("Support Monthly (Patreon)", "Cefnogi bob mis (Patreon)")} →</a>'
+            + (f'<a class="btn" href="shop.html">{_bi("Shop", "Siop")} →</a>' if shop else '') + '</div>')
 
 
-def end_card():
-    """The card at the end of every long read."""
-    return ('<aside class="sup-card" aria-labelledby="sup-h">'
+def end_card(hid="sup-h", foot=False):
+    """The "Help Keep This History Free" card. Since 3 Dec 2026 (Ifan: "put Diolch below the Help Keep This History Free,
+    on every page") it sits in the footer of every page, straight above the big "Diolch.", with a Shop button added."""
+    return (f'<aside class="sup-card{" foot-card" if foot else ""}" aria-labelledby="{hid}">'
             f'<p class="eyebrow">{_bi("Keep It Free", "Am ddim i bawb")}</p>'
-            f'<h2 id="sup-h">{_bi("Help Keep This History Free", "Helpwch i gadw’r hanes hwn am ddim")}</h2>'
+            f'<h2 id="{hid}">{_bi("Help Keep This History Free", "Helpwch i gadw’r hanes hwn am ddim")}</h2>'
             f'<p>{_bi("I write every page of this site myself, from the old records, and it is free for everyone to read. If it has helped you, you can help keep it going for the price of a cup of tea. Monthly supporters on Patreon help me add new pages, 3D castles and recordings.", "Rwy’n ysgrifennu pob tudalen ar y wefan hon fy hun, o’r hen gofnodion, ac mae am ddim i bawb ei darllen. Os yw wedi bod o help i chi, gallwch helpu i’w chadw i fynd am bris paned o de. Mae cefnogwyr misol ar Patreon yn fy helpu i ychwanegu tudalennau newydd, cestyll 3D a recordiadau.")}</p>'
-            + _btns() +
+            + _btns(shop=foot) +
             f'<p class="sup-small">{_bi("The site stays free for everyone, whether you give or not. Diolch.", "Mae’r wefan yn aros am ddim i bawb, p’un a ydych yn rhoi neu beidio. Diolch.")}</p></aside>')
 
 
@@ -30,7 +32,13 @@ def byline_link():
             f'{_bi("Free to read, kept going by readers: support the site", "Am ddim i’w darllen, diolch i’r darllenwyr: cefnogi’r wefan")}</a>')
 
 
+def foot_card():
+    """The footer of every page: the full support card (Diolch follows it in build.py)."""
+    return end_card("sup-foot-h", foot=True)
+
+
 def foot_box():
+    """The small box, kept for the Menu only."""
     return (f'<div class="foot-sup"><b>{_bi("Support the Site", "Cefnogi’r wefan")}</b>'
             f'<span>{_bi("Every page is free. A cup of tea’s worth helps me add more.", "Mae pob tudalen am ddim. Mae pris paned yn fy helpu i ychwanegu mwy.")}</span>'
             f'<a class="btn solid" href="{KOFI}" target="_blank" rel="noopener">☕ Ko-fi</a> '
@@ -75,5 +83,4 @@ def shop_main(card_img):
     for (hen, hcy), (nen, ncy), items in secs:
         out += (f'<section class="tight"><div class="wrap"><h2 class="sub-h">{_bi(hen, hcy)}</h2><p class="shop-note">{_bi(nen, ncy)}</p>'
                 f'<div class="play-grid">{"".join(card(*it) for it in items)}</div></div></section>')
-    out += (f'<section class="tight"><div class="wrap narrow">' + end_card().replace('id="sup-h"', 'id="sup-h2"').replace('aria-labelledby="sup-h"', 'aria-labelledby="sup-h2"') + '</div></section>')
     return out
