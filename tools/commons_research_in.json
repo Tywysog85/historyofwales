@@ -1,23 +1,17 @@
 {
  "branch": "claude/project-thread-mlij4q",
- "out": "_research/symbols",
+ "out": "_research/symbols2",
  "per_search": 12,
  "categories": [],
  "searches": [
-  "Mari Lwyd filetype:bitmap",
-  "leek Welsh emblem St David's Day filetype:bitmap",
-  "leeks vegetable filetype:bitmap",
-  "daffodil Wales Tenby daffodil filetype:bitmap",
-  "Narcissus pseudonarcissus Wales filetype:bitmap",
-  "Welsh costume tall hat women filetype:bitmap",
-  "Salem Curnow Vosper filetype:bitmap",
-  "Welsh national costume Lady Llanover filetype:bitmap",
-  "Calennig New Year apple filetype:bitmap",
-  "male voice choir Wales filetype:bitmap",
-  "Treorchy Male Choir filetype:bitmap",
-  "Welsh triple harp filetype:bitmap",
-  "lovespoon carved Welsh filetype:bitmap",
-  "Peniarth 28 Latin law filetype:bitmap"
+  "Cwm Gwaun filetype:bitmap",
+  "Gwaun Valley Pontfaen filetype:bitmap",
+  "Calennig filetype:bitmap",
+  "New Year apple cloves calennig Wales filetype:bitmap",
+  "lovespoon St Fagans filetype:bitmap",
+  "Welsh love spoon carved wood filetype:bitmap",
+  "Welsh costume print 1830s women market filetype:bitmap",
+  "Pontypridd daffodils filetype:bitmap"
  ],
- "max": 200
+ "max": 120
 }
