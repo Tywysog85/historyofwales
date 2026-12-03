@@ -78,40 +78,33 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
-### Ebook proof edits: book-only date labels (3 Dec 2026)
-A key-date label that should read differently in the ebook (e.g. "Eighth century" for Offa’s Dyke) goes in `KD_YEAR` in `tools/make_ebook.py`; the site keeps its own year so the timeline still sorts. Text changes go in `src/data.py` (EN and CY), then build the site and run `python3 tools/make_ebook.py`. When the site has moved on since the proofed edition, build the book from the proofed commit plus only the approved edits (`git worktree add --detach <dir> <commit>`, `git apply` the edit, build there, `OUT=... python3 tools/make_ebook.py`), so no unproofed pages slip in. Check credit splits with `pdftotext -f N -l N -layout` on the pages named in the proof before changing CSS: `.credits p { break-inside: avoid; }` already keeps each credit whole.
 
-### 3 Dec site check fixes (3 Dec 2026)
-- 3D viewer Welsh: words in `tools/recon_cy/<id>.json` (`text`, `attr` incl. title attributes, `canvas` = words drawn on the map); `python3 tools/add_recon.py --cy <id>`. Ifan's app.js is never touched.
-- What's New: a GROUPS key `"YYYY-MM-DD|link"` gives one day's line its own page list when several lines share a link.
-- Library parts with 5+ numbered poems get their own contents (`poem_toc` in `src/library.py`), links `#poem-47` / `#poem-47-en`. Closed places: `STATUS` in `src/visit.py`. Quiz feedback line `.lw-fb` in `src/schooltrails.py`.
-### Daily check: reuse same-day numbers (3 Dec 2026)
-If the PC already sent stats earlier the same day (e.g. for a stats question), use those notes for the 5:41 PM run instead of asking it again; GoatCounter `pages` are 30-day totals, so take new pages from Search Console `pages_last_2_days`.
-- **add_recon.py circular import (3 Dec 2026):** `python3 tools/add_recon.py` now dies importing `routes` (kings_before_rome ↔ refs loop). Run it as `python3 -c "import sys,runpy;sys.path.insert(0,'src');import refs,routes;sys.argv=['tools/add_recon.py','<outputs>','<id>'];runpy.run_path('tools/add_recon.py',run_name='__main__')"`. With no preview jpg in his outputs, copy the old `poster.webp` back, then retake it with `tools/recon_poster.js`.
-### Short old poems, woven pages, old-book pages, footer card, titles, shire maps (3 Dec 2026)
-Full text: archive, "Short old poems get an intro placed with `at=`".
-- Short texts/ page: `INTRO[id]=dict(en,cy,at=N)` in `src/textintro_ten_*.py` (N = line after "The poet"), then take it out of `src/short_reads_known.txt`. Symbol/lawbook long reads: `lr_*.py`, linked via `SYMBOL_PAGES`/`LAW_BOOK_PAGES`.
-- Woven 10-minute pages: `src/woven_<batch>.py` `WOVEN["kind:key"]`, start from `python3 tools/page_lines.py <kind> <key>`; old-book pages: sections in `src/bk_*.py`, spliced in `src/oldbooks.py` by exact heading.
-- Titles: `src/seo_gsc.py` (`T`/`TC`/`T12`/`D12`) overrides `page()`; support card is `SUP.foot_card()` in `footer()`; shire maps with pins: `src/bk_llywelyn_conquest.py`.
+Full wording of the entries below: archive, "New skills as of 3 December 2026, evening (word for word)".
 
-### PC photos job refused by Remote Control (3 Dec 2026)
-The PC's Remote Control safety check may refuse to run `pc-fetch.ps1` from a thread's instructions. Push `tools/pc_jobs.json` (`"do": ["photos"]`) instead: the PC's 20-minute task fetches and pushes the pictures without asking Ifan.
+### Ifan's CGI: upload, replace, review (3 Dec 2026)
+- Upload/replace: fetch his newest copy from the PC, run `add_recon.py` (now via `python3 -c "import sys,runpy;sys.path.insert(0,'src');import refs,routes;sys.argv=['tools/add_recon.py','<outputs>','<id>'];runpy.run_path('tools/add_recon.py',run_name='__main__')"`, circular import), entry in `src/recon3d.py`, test every stop with `tools/recon_stops_test.js` on phone, poster via `tools/recon_poster.js` (or keep the old `poster.webp`), What's New line, old tour `RETIRED`; say "live" only once `version.txt` has the merge. Welsh viewer words: `tools/recon_cy/<id>.json`, `add_recon.py --cy <id>`; never touch his app.js.
+- Review: picture every stop, mark problems on the screenshots, save numbered JPGs plus `review.md` (right / fix / stories to add / sources: Cadw, Coflein) in `/mnt/project-files/<place>-review/` (re-checks in `second-check/` etc., real photos in `reference/`). Never change his files.
 
-### Saint picture names: ask the PC for exact titles (3 Dec 2026)
-Remote Control may shorten Commons titles when it prints rows ("geograph 123" for "geograph.org.uk - 123", apostrophes dropped). Before writing `saintpages_NNz.py`, ask it to print the exact `title` from picsN.json for each chosen file; the cloud can't check Commons (429/proxy). Two saints known only by name in one district share one page (`saints-of-north-pembrokeshire`, master list "shared <id>").
-- **Adding a news source to Wales Today** (3 Dec 2026): any Substack has an RSS feed at `https://<subdomain>.substack.com/feed`; find the subdomain from a `substack.com/@handle` link with `https://substack.com/api/v1/user/<handle>/public_profile` (`publicationUsers[].publication.subdomain`). Headlines only via `src/forum.py` (`hayward_block`, saved copy `src/hayward_news.json`); page `wales-today.html`.
-- **More book long reads, no new wiring (3 Dec 2026):** `src/kings_before_rome.py` now globs `bk_*.py` as well as `kbr_*.py`, so a new long read from a book is one file (STORY, CITES, WIRE) plus its id in build.py's `SHELF` list. Top-ups for person/town/place pages stay in `src/five_ten_*.py` (town keys are `"town:town-<slug>"`).
-### The "minute read" label counts only the story (2 Dec 2026)
-On person, event and battle pages the label is `minutes()` in `src/person_long.py` / `event_long.py` / `battle_long.py`: English story words only (no cites, no `!!` lines) / 220. A page can be 2,500 words in `short_reads` and still say "8 minute read". For a 10+ label the story needs about 2,100+ words; check with `PRL.minutes()` after `PRL.grow(...)` as in build.py.
+### Ebook rebuild after proof edits (3 Dec 2026)
+Book-only date labels in `KD_YEAR` (`tools/make_ebook.py`); text in `src/data.py`. If the site moved on, build from the proofed commit plus only the approved edits (`git worktree add --detach`, `git apply`, `OUT=... python3 tools/make_ebook.py`). Check credit splits with `pdftotext -layout` first.
 
-### A failed build stops the publish (2 Dec 2026)
-If merged work isn't live, build `origin/main` first. Monthly `fetch_sources.py` once dropped links and stopped `person_long`: restore from `git show <commit>~1:src/source_links.json` (the tool now keeps old links).
+### Site fixes of 3 Dec (3 Dec 2026)
+What's New key `"YYYY-MM-DD|link"` splits one day's line; poem contents for library parts with 5+ poems (`poem_toc`, `#poem-47`, `#poem-47-en`); closed places `STATUS` in `src/visit.py`; quiz feedback `.lw-fb` in `src/schooltrails.py`.
 
-### Shrinking a big 3D model (2 Dec 2026)
-Meshopt QUANTIZE mode without `quantize()`/`reorder()`, `VertexLayout.SEPARATE`, gzip, raw `model-data.N.bin` parts (`data-bin="1"`); script `/mnt/project-files/glyndyfrdwy-smaller/squeeze7.mjs`. `add_recon.py` undoes it: redo after any update.
+### Pages and long reads (3 Dec 2026)
+- Short texts/ page: `INTRO[id]=dict(en,cy,at=N)` in `src/textintro_ten_*.py`, then remove it from `src/short_reads_known.txt`. Symbol/lawbook reads `lr_*.py` (`SYMBOL_PAGES`/`LAW_BOOK_PAGES`); book reads `bk_*.py` plus id in `SHELF`; old-book sections spliced in `src/oldbooks.py` by exact heading.
+- Woven pages: `src/woven_<batch>.py` `WOVEN["kind:key"]`, start with `python3 tools/page_lines.py <kind> <key>`. Town top-up keys `"town:town-<slug>"`.
+- Titles: `src/seo_gsc.py` overrides `page()`. Footer support card `SUP.foot_card()`. Shire maps with pins: `src/bk_llywelyn_conquest.py`.
+- "Minute read" label counts story words only (`minutes()` in `person_long`/`event_long`/`battle_long`): 10+ needs ~2,100 story words.
 
-### Listen runs that stop partway (2 Dec 2026)
-Files a stopped paid run already made: on the PC move the pairs (`.m4a` + `.json`) from the clone's `listen_out` to `listen_out_saved`; `make_listen.py` reuses any whose words and voice still match, free. `"just"` entries can name one language (`"arthur:cy"`). ffmpeg now runs with `-nostdin` and a 15-minute limit, falling back to a limiter (one file hung in loudnorm for over an hour).
+### PC jobs and research (2–3 Dec 2026)
+- Remote Control may refuse `pc-fetch.ps1`: push `tools/pc_jobs.json` (`"do": ["photos"]`) instead. It may also shorten Commons titles: ask for exact `title`s from picsN.json.
+- Reuse same-day PC stats; GoatCounter `pages` are 30-day totals, new pages from Search Console `pages_last_2_days`.
+- Coflein: built-in browser, `fetch('/en/sites/<NPRN>')`, DOMParser. Cadw: `cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=<ref>` (curl). DWB ids `s-SURN-FIR-<year>`.
+- Substack feeds: `https://<sub>.substack.com/feed` (subdomain from `substack.com/api/v1/user/<handle>/public_profile`); Wales Today headlines in `src/forum.py` (`hayward_block`).
+- Shared saint page for two name-only saints of one district (master list "shared <id>").
 
-### Coflein and Cadw texts by script (3 Dec 2026)
-Coflein: open any coflein.gov.uk page in the built-in browser, then `fetch('/en/sites/<NPRN>')` (and `/en/search?term=...`) from the page with the JS tool, parse with DOMParser, keep the text from "Title" to "ResourcesDownload". Cadw listed-building texts come straight from `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=<Cadw ref>` (plain curl works); scheduled-monument texts from AncientMonuments.uk. Dictionary of Welsh Biography ids follow `s-SURN-FIR-<birth year>` (first 4 letters of surname, 3 of first name); same id on biography.wales (en) and bywgraffiadur.cymru (cy).
+### Publishing, 3D size and audio (2 Dec 2026)
+- Not live? Build `origin/main`: a failed build stops the upload (restore `src/source_links.json` from `git show <commit>~1:...`).
+- Shrink a big model: meshopt QUANTIZE without `quantize()`/`reorder()`, `.bin` parts (`data-bin="1"`), script `/mnt/project-files/glyndyfrdwy-smaller/squeeze7.mjs`; redo after `add_recon.py`.
+- Stopped Listen run: move `.m4a`+`.json` pairs to `listen_out_saved` (reused free); `"just": ["arthur:cy"]`; ffmpeg `-nostdin`, 15-minute limit.
