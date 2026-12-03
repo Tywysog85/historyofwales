@@ -190,6 +190,8 @@ THE SOFTWARE.
     "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
   var X = {};   // the model's own Welsh words (tools/recon_cy/<id>.json): stop words, notes, help, labels
   for (var k0 in (X.text || {})) T[k0] = X.text[k0];
+  if (X.canvas) { var ft = CanvasRenderingContext2D.prototype.fillText;   // words drawn on the viewer's map (3 Dec 2026 site check)
+    CanvasRenderingContext2D.prototype.fillText = function (t) { var a = [].slice.call(arguments); if (X.canvas[t]) a[0] = X.canvas[t]; return ft.apply(this, a); }; }
   function one(n) {
     var t = n.nodeValue, k = t.trim(), m;
     if (T[k]) { if (T[k] !== k) n.nodeValue = t.replace(k, T[k]); }
@@ -201,9 +203,10 @@ THE SOFTWARE.
     document.documentElement.lang = "cy";
     [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
     for (var id in (X.html || {})) { var e = document.getElementById(id); if (e) e.innerHTML = X.html[id]; }
-    function attrs() { [].forEach.call(document.querySelectorAll("[aria-label]"), function (e) { var a = (X.attr || {})[e.getAttribute("aria-label")]; if (a) e.setAttribute("aria-label", a); }); }
+    if (T[document.title]) document.title = T[document.title];
+    function attrs() { ["aria-label", "title"].forEach(function (an) { [].forEach.call(document.querySelectorAll("[" + an + "]"), function (e) { var a = (X.attr || {})[e.getAttribute(an)]; if (a) e.setAttribute(an, a); }); }); }
     attrs();
-    new MutationObserver(attrs).observe(document.body, {attributes: true, attributeFilter: ["aria-label"], subtree: true});
+    new MutationObserver(attrs).observe(document.body, {attributes: true, attributeFilter: ["aria-label", "title"], subtree: true});
     all(document.body);
     new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { n.nodeType === 3 ? one(n) : n.nodeType === 1 && all(n); }); }); })
       .observe(document.body, {childList: true, subtree: true});
