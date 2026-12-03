@@ -61,6 +61,7 @@ for _m in FILES:
 # Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added to the end of the battle's write-up
 import five as _five  # noqa: E402
 _five.append(LONG, "battle", "src/battle_long_*.py")
+_five.weave(LONG, "battle", "src/battle_long_*.py")  # pages rewoven into one story (src/woven_*.py)
 
 
 def check(by_id):

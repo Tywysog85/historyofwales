@@ -200,3 +200,17 @@ for _k, _a in _five.adds("book").items():
         _p = list(PAGES[_k][_key])
         _at = next((i for i, x in enumerate(_p) if x.startswith("## ") and i == max(j for j, y in enumerate(_p) if y.startswith("## ")) and x[3:] in ("Read more", "Darllen mwy", "Darllen rhagor")), len(_p))
         PAGES[_k][_key] = _p[:_at] + list(_a[_lang]) + _p[_at:]
+
+# The long read that tells the five great books together (src/bk_manuscripts.py, Ifan 3 Dec 2026): linked from each book
+for _k in ("peniarth-28", "black", "aneirin", "taliesin", "red"):
+    if _k in PAGES:
+        PAGES[_k]["links"] = list(PAGES[_k].get("links", [])) + [("story-peniarth-28-and-the-four-ancient-books.html", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru")]
+# The Red Book page grown to ten minutes (src/bk_manuscripts.py RED_MID / RED_END, Ifan 3 Dec 2026)
+import bk_manuscripts as _BKM  # noqa: E402
+if "red" in PAGES:
+    for _lang, _key in (("en", "pEn"), ("cy", "pCy")):
+        _p = list(PAGES["red"][_key])
+        _at = next((i for i, x in enumerate(_p) if x in ("## The House at Hergest", "## Y tŷ yn Hergest")), len(_p))
+        PAGES["red"][_key] = _p[:_at] + _BKM.RED_MID[_lang] + _p[_at:] + _BKM.RED_END[_lang]
+if "white" in PAGES:
+    PAGES["white"]["links"] = list(PAGES["white"].get("links", [])) + [("story-peniarth-28-and-the-four-ancient-books.html", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru")]

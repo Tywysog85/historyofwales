@@ -38,10 +38,43 @@ for _m in MODS:
         CITES[_k] = _v
 
 
+# Woven pages (Ifan, 2 and 3 December 2026: pages must flow like a book). A src/woven_*.py file holds
+# WOVEN["<kind>:<key>"] = dict(en=[...], cy=[...]): the page's WHOLE write-up, its old text and every top-up rewritten
+# as one story in chapters. Its top-ups above are then dropped, and weave() puts the woven text in place of the old.
+WOVEN = {}
+for _f in sorted(glob.glob(os.path.join(_HERE, "woven_*.py"))):
+    _m = importlib.import_module(os.path.basename(_f)[:-3])
+    for _k, _v in _m.WOVEN.items():
+        if _k in WOVEN:
+            raise SystemExit(f"src/{_m.__name__}: '{_k}' is woven twice")
+        if _k.split(":", 1)[0] not in ("person", "event", "town", "battle"):
+            raise SystemExit(f"src/{_m.__name__}: '{_k}': only person, event, town and battle pages can be woven")
+        if len(_v["en"]) != len(_v["cy"]):
+            raise SystemExit(f"src/{_m.__name__}: '{_k}' has {len(_v['en'])} English lines and {len(_v['cy'])} Welsh")
+        WOVEN[_k] = _v
+    for _k, _v in getattr(_m, "CITES", {}).items():
+        if _k in CITES:
+            raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
+        CITES[_k] = _v
+
+
 def adds(kind):
-    """{key: dict(en, cy)} for one kind of page."""
+    """{key: dict(en, cy)} for one kind of page (not the woven ones: their top-ups are in their woven text)."""
     p = kind + ":"
-    return {k[len(p):]: v for k, v in ADD.items() if k.startswith(p)}
+    return {k[len(p):]: v for k, v in ADD.items() if k.startswith(p) and k not in WOVEN}
+
+
+def weave(long, kind, where):
+    """Put each woven write-up of this kind in place of the page's old text (keeping its pictures and reading list)."""
+    p = kind + ":"
+    for k, v in WOVEN.items():
+        if k.startswith(p):
+            key = k[len(p):]
+            if key not in long and kind == "person":
+                long[key] = dict(figs={})
+            if key not in long:
+                raise SystemExit(f"src/woven_*.py: {kind} '{key}' has no write-up in {where}")
+            long[key] = dict(long[key], en=list(v["en"]), cy=list(v["cy"]), **({"refs": v["refs"]} if v.get("refs") else {}))
 
 
 def append(long, kind, where):

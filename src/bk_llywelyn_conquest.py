@@ -244,6 +244,7 @@ STORY = dict(id="llywelyn-and-the-conquest", era="medieval", art="book", mins=15
   people=["llywelyn-ap-gruffudd", "dafydd-ap-gruffudd", "eleanor-de-montfort", "gwenllian-ferch-llywelyn", "gruffudd-ab-yr-ynad-coch", "llywelyn-fawr"],
   places=["cilmeri", "caernarfon", "conwy", "harlech", "beaumaris", "rhuddlan"],
   links=[("person-llywelyn-ap-gruffudd.html", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap Gruffudd, Tywysog Cymru"),
+         ("story-peniarth-28-and-the-four-ancient-books.html", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru"),
          ("battle-irfon-bridge-cilmeri.html", "Irfon Bridge, 1282: how the prince fell", "Pont Irfon, 1282: sut y syrthiodd y tywysog"),
          ("event-statute-of-rhuddlan.html", "The Statute of Rhuddlan, 1284", "Statud Rhuddlan, 1284"),
          ("story-glyndwr-war.html", "Owain Glyndŵr’s War of Independence, 1400–1415", "Rhyfel Annibyniaeth Owain Glyndŵr, 1400–1415"),

@@ -103,6 +103,7 @@ for _k, _a in _five.adds("event").items():
         _hs = [i for i, x in enumerate(_p) if x.startswith("## ")]
         _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
         LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
+_five.weave(LONG, "event", "src/event_long*.py")  # pages rewoven into one story (src/woven_*.py)
 
 
 def check(events):
