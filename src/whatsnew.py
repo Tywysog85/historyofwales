@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru",
+     "A new long read: the lawbook with pictures of King Hywel’s court and the Black Book of Carmarthen, the Books of Aneirin and Taliesin and the Red Book of Hergest, who made them, what they keep and how Welsh hands brought them home.",
+     "Erthygl newydd: y llyfr cyfraith â lluniau o lys y Brenin Hywel a Llyfr Du Caerfyrddin, Llyfrau Aneirin a Thaliesin a Llyfr Coch Hergest, pwy a’u gwnaeth, beth a gadwant a sut y daeth dwylo Cymreig â hwy adref.",
+     "story-peniarth-28-and-the-four-ancient-books.html"),
     ("2026-12-03", "Cyfraith Hywel: the judges of Wales and the law after the conquest", "Cyfraith Hywel: ynadon Cymru a’r gyfraith wedi’r goncwest",
      "The big page on the Laws of Hywel Dda grows by two chapters: the learned judges of the north and the landowner judges of the south, and how the law of Hywel outlived the princes, from the Statute of Rhuddlan in 1284 to the last case in 1540; with more on a wife’s right to leave, family land and the manuscripts.",
      "Mae’r dudalen fawr ar Gyfreithiau Hywel Dda yn tyfu o ddwy bennod: ynadon dysgedig y gogledd a thirfeddianwyr-ynadon y de, a sut y goroesodd cyfraith Hywel y tywysogion, o Statud Rhuddlan yn 1284 hyd yr achos olaf yn 1540; gyda mwy am hawl gwraig i adael, tir y teulu a’r llawysgrifau.",
