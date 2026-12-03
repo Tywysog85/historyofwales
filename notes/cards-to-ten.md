@@ -4,22 +4,9 @@ Ifan: "they should be clickable with a 10 minute plus page, it doesnt have to be
 Counted 1 Dec 2026 from a full build (English words; 2,200 = 10 minutes). Thread: Make symbol cards clickable.
 Take a line off when its page goes live, and link the card in the same pull request.
 
-## A. Cards with no page yet: 13 new pages (10 minutes each, English and Cymraeg)
+## A. Cards with no page yet
 
-Symbols page (`/en/symbols`, `SYMBOL_PAGES` in `build.py`):
-- The leek
-- The daffodil
-- The harp
-- Lovespoons (love spoons)
-- The Mari Lwyd
-- Welsh costume (the Welsh hat and dress, Lady Llanover)
-- Male voice choirs
-- Calennig (New Year gifts and songs)
-
-Laws page (`/en/laws`, `LAW_BOOK_PAGES` in `build.py`):
-- Llyfr Cyfnerth (the text page `texts/llyfr-cyfnerth` is 282 words: grow it to 10 minutes)
-- Llyfr Blegywryd (the text page `texts/llyfr-blegywryd` is 324 words: grow it to 10 minutes)
-- The Latin lawbooks (no page)
+Done 3 Dec 2026 (PR 1266): the 8 Symbols pages (src/lr_*.py), the Latin lawbooks, and the Books of Cyfnerth and Blegywryd grown to 10 minutes (src/textintro_laws.py). Left:
 
 Castles page (`/en/castles`, `FEATURED_PAGES` in `src/castles.py`), already in the castles stream (group B):
 - Caergwrle Castle (town page is 1,247 words)
