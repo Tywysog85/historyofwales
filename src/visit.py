@@ -296,6 +296,15 @@ VISIT = {
                                       note=("1¾ miles south-west of Holyhead (grid reference SH227809); no car park of its own; ground can be muddy; please don’t climb the stones.", "1¾ milltir i’r de-orllewin o Gaergybi (cyfeirnod grid SH227809); dim maes parcio penodol; gall y tir fod yn fwdlyd; peidiwch â dringo’r meini.")),
     "castell-collen": V("private", "", "", "outside",
                         note=("On a spur above the River Ithon just north of Llandrindod Wells; a scheduled monument, not in Cadw’s care.", "Ar ysgwydd uwchben afon Ieithon ychydig i’r gogledd o Landrindod; heneb gofrestredig, nid yng ngofal Cadw.")),
+    # day 5 (3 December 2026), from the Coflein, Cadw and council records in _research/day5/
+    "caer-gai": V("private", "", "", "outside",
+                  note=("A farm and private house a little over a mile north of Llanuwchllyn, reached by a private track from the main road; the fort is a scheduled monument and the house listed Grade II*, so please look from the public way.", "Fferm a thŷ preifat ychydig dros filltir i’r gogledd o Lanuwchllyn, a gyrhaeddir ar hyd llwybr preifat o’r briffordd; mae’r gaer yn heneb gofrestredig a’r tŷ yn rhestredig Gradd II*, felly edrychwch o’r ffordd gyhoeddus.")),
+    "bersham-ironworks": V(("Wrexham County Borough Council, as part of the Bersham Heritage Centre", "Cyngor Bwrdeistref Sirol Wrecsam, yn rhan o Ganolfan Dreftadaeth y Bers"), "", "", "free",
+                           note=("In Bersham village, about 2 miles west of Wrexham; the octagonal cannon foundry and the excavated furnaces are a scheduled monument, and the restored mill holds the display.", "Ym mhentref y Bers, tua 2 filltir i’r gorllewin o Wrecsam; mae’r ffowndri ganonau wythonglog a’r ffwrneisi a gloddiwyd yn heneb gofrestredig, ac mae’r arddangosfa yn y felin a adferwyd.")),
+    "rhondda-heritage-park": V(("Rhondda Cynon Taf Council", "Cyngor Rhondda Cynon Taf"), "https://www.rctcbc.gov.uk/EN/Tourism/RhonddaHeritagePark/Aboutus/Aboutus.aspx", "", "partfree",
+                               note=("At Trehafod, between Pontypridd and Porth; the Black Gold underground tour, led by former miners, runs at set times and is booked online.", "Yn Nhrehafod, rhwng Pontypridd a’r Porth; mae taith danddaearol y Glo Du, dan arweiniad cyn-lowyr, yn rhedeg ar adegau penodol ac yn cael ei harchebu ar-lein.")),
+    "pontypridd-old-bridge": V("town", "", "", "open",
+                               note=("In the centre of Pontypridd, beside the Victoria Bridge; now a footbridge, open to all.", "Yng nghanol Pontypridd, wrth ymyl Pont Victoria; pont i gerddwyr bellach, yn agored i bawb.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)
