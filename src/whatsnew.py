@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Pantycelyn, the Physicians of Myddfai, Pentre Ifan, Fishguard 1797 and more, told in full", "Pantycelyn, Meddygon Myddfai, Pentre Ifan, Abergwaun 1797 a mwy, yn llawn",
+     "Ten-minute reads in English and Cymraeg: William Williams Pantycelyn and his wife Mary, the Physicians of Myddfai, Ivor Allchurch, Philip Jones Griffiths, George Herbert, Tom Ellis, Pentre Ifan, and Jemima Nicholas and the people of Pencaer in 1797; with full introductions to Cynddelw’s elegies for Cadwallon and Einion Clud, Angar Cyfyndawd from the Book of Taliesin, and Madog ap Gwallter’s poem on the birth of Christ.",
+     "Darlleniadau deg munud yn Saesneg a Chymraeg: William Williams Pantycelyn a’i wraig Mary, Meddygon Myddfai, Ivor Allchurch, Philip Jones Griffiths, George Herbert, Tom Ellis, Pentre Ifan, a Jemima Nicholas a phobl Pencaer yn 1797; gyda chyflwyniadau llawn i farwnadau Cynddelw i Gadwallon ac Einion Clud, Angar Cyfyndawd o Lyfr Taliesin, a cherdd Madog ap Gwallter ar eni Crist.",
+     "person-pantycelyn.html"),
     ("2026-12-03", "Dafydd ap Gwilym’s poems 47 to 86 in English", "Cerddi 47 i 86 Dafydd ap Gwilym yn Saesneg",
      "In the Library, poems XLVII to LXXXVI of Dafydd ap Gwilym in the book of 1789, the poems to Morfudd, the mist, the hare and the jealous husband among them, now have a new English translation beside the Welsh, line by line.",
      "Yn y Llyfrgell, mae gan gerddi XLVII hyd LXXXVI Dafydd ap Gwilym yn llyfr 1789, gan gynnwys y cerddi i Forfudd, y niwl, yr ysgyfarnog a’r gŵr eiddig, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
