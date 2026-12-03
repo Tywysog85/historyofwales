@@ -294,7 +294,7 @@ a.chip { text-decoration: none; color: inherit }
    computer; on a phone the top shows it only as a backdrop, so the full copy stays in the text. */
 @media (min-width: 701px) { figure.photo.portrait.top-dup { display: none } }
 /* the words at the top keep clear of a framed picture on the right (it is never wider than 30vw) */
-@media (min-width: 701px) { .era-hero:has(> .hero-art.framed) > .wrap > * { max-width: calc(100% - 30vw - 2.5rem) } }
+@media (min-width: 701px) { .era-hero:has(> .hero-art.framed) > .wrap > * { max-width: calc(100% - 30vw - 2.5rem) !important } }  /* beats wide_text.css so hero words never run under the framed picture (3 Dec 2026) */
 .shelf-chips .chip[aria-current] { background: var(--ink); color: var(--night); border-color: var(--ink); font-weight: 700 }
 /* the gallery of every early inscribed stone (src/inscribed.py, story-inscribed.html) */
 .ins-gallery { margin: 1.5rem 0 }

@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Growing an old-book page from a bk_*.py file (3 Dec 2026):** put the new sections as `RED_MID`/`RED_END`-style dicts (`en`, `cy`) in the long read's own `src/bk_*.py` and splice them into `PAGES[<id>]` at the end of `src/oldbooks.py` by heading text (English and Welsh headings differ in case, so match each exactly). Daniel Huws's *Five Ancient Books of Wales* (free PDF on asnc.cam.ac.uk) is the best checkable source on the five books; NLW's own pages refuse automated fetches (403).
 - **Adding a news source to Wales Today** (3 Dec 2026): any Substack has an RSS feed at `https://<subdomain>.substack.com/feed`; find the subdomain from a `substack.com/@handle` link with `https://substack.com/api/v1/user/<handle>/public_profile` (`publicationUsers[].publication.subdomain`). Headlines only via `src/forum.py` (`hayward_block`, saved copy `src/hayward_news.json`); page `wales-today.html`.
 - **More book long reads, no new wiring (3 Dec 2026):** `src/kings_before_rome.py` now globs `bk_*.py` as well as `kbr_*.py`, so a new long read from a book is one file (STORY, CITES, WIRE) plus its id in build.py's `SHELF` list. Top-ups for person/town/place pages stay in `src/five_ten_*.py` (town keys are `"town:town-<slug>"`).
 ### The "minute read" label counts only the story (2 Dec 2026)

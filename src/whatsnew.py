@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru",
+     "A new long read: the lawbook with pictures of King Hywel’s court and the Black Book of Carmarthen, the Books of Aneirin and Taliesin and the Red Book of Hergest, who made them, what they keep and how Welsh hands brought them home.",
+     "Erthygl newydd: y llyfr cyfraith â lluniau o lys y Brenin Hywel a Llyfr Du Caerfyrddin, Llyfrau Aneirin a Thaliesin a Llyfr Coch Hergest, pwy a’u gwnaeth, beth a gadwant a sut y daeth dwylo Cymreig â hwy adref.",
+     "story-peniarth-28-and-the-four-ancient-books.html"),
     ("2026-12-03", "Empress Helen, the Star Map of West Wales, Linus, the Odyssey and Gerald’s Wales", "Yr Ymerodres Elen, Map Sêr Gorllewin Cymru, Linus, yr Odyseia a Chymru Gerallt",
      "Eight new long reads in English and Cymraeg: Empress Helen and the True Cross in Wales, the stones and cairns of West Wales that mirror the sky, Linus son of Caradog the first bishop of Rome, the British church that said no to Rome, the Glastonbury grave of 1191, the Odyssey in the Atlantic, the Trojan War of 650 BC and Gerald’s Description of Wales; with longer pages on Nevern, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig and Meurig.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg: yr Ymerodres Elen a’r Wir Groes yng Nghymru, meini a charneddau Gorllewin Cymru sy’n adlewyrchu’r awyr, Linus fab Caradog esgob cyntaf Rhufain, yr eglwys Frythonig a ddywedodd na wrth Rufain, bedd Glastonbury 1191, yr Odyseia yn yr Iwerydd, Rhyfel Caerdroea 650 CC a Disgrifiad Gerallt o Gymru; gyda thudalennau hwy ar Nanhyfer, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig a Meurig.",
