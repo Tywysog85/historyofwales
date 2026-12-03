@@ -78,8 +78,8 @@ LONG["wrexham-rc-cathedral"] = dict(
         "On Regent Street in Wrexham, behind an old Gothic wall with iron lamps on its gate piers, a stone spire rises over the "
         "town. It belongs to the Cathedral of Our Lady of Sorrows, Eglwys Gadeiriol Mair Ofidus, the mother church of the "
         "Catholics of north Wales. It was built by an ironmaster for the working people of the coalfield, and it keeps the "
-        "shrine of Richard Gwyn, the schoolmaster of Llanidloes who is counted the first martyr of his church among the Cymry "
-        "(the Welsh).[[cite:wrc-cadw,wrc-cadw-wall,wrc-ts,pt-gwyn-dwb]]",
+        "shrine of Richard Gwyn, the Llanidloes schoolmaster executed at Wrexham in 1584 and later canonised among the Forty "
+        "Martyrs of England and Wales.[[cite:wrc-cadw,wrc-cadw-wall,wrc-ts,pt-gwyn-dwb]]",
         "|| Built | 1857, by E. W. Pugin[[cite:wrc-cadw,wrc-ts]]",
         "|| Paid for by | Richard Thompson, ironmaster[[cite:wrc-cadw]]",
         "|| Cathedral | Pro-cathedral of Menevia from 1898; cathedral of Wrexham from 1987[[cite:wrc-ts]]",
@@ -192,8 +192,8 @@ LONG["wrexham-rc-cathedral"] = dict(
     cy=[
         "Ar Regent Street yn Wrecsam, y tu ôl i hen fur Gothig gyda lampau haearn ar bileri ei giât, mae meindwr carreg yn codi "
         "dros y dref. Mae’n perthyn i Eglwys Gadeiriol Mair Ofidus, mam eglwys Catholigion gogledd Cymru. Fe’i codwyd gan feistr "
-        "haearn i bobl weithgar y maes glo, ac mae’n cadw cysegrfa Richard Gwyn, ysgolfeistr Llanidloes a gyfrifir yn ferthyr "
-        "cyntaf ei eglwys ymhlith y Cymry.[[cite:wrc-cadw,wrc-cadw-wall,wrc-ts,pt-gwyn-dwb]]",
+        "haearn i bobl weithgar y maes glo, ac mae’n cadw cysegrfa Richard Gwyn, yr ysgolfeistr o Lanidloes a ddienyddiwyd yn "
+        "Wrecsam yn 1584 ac a ganoneiddiwyd yn ddiweddarach yn un o Ddeugain Merthyr Cymru a Lloegr.[[cite:wrc-cadw,wrc-cadw-wall,wrc-ts,pt-gwyn-dwb]]",
         "|| Codwyd | 1857, gan E. W. Pugin[[cite:wrc-cadw,wrc-ts]]",
         "|| Talwyd gan | Richard Thompson, meistr haearn[[cite:wrc-cadw]]",
         "|| Eglwys gadeiriol | Eglwys gadeiriol dros dro Mynyw o 1898; eglwys gadeiriol Wrecsam o 1987[[cite:wrc-ts]]",
