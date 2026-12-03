@@ -141,6 +141,7 @@ def grow(short):
                 LONG[k] = dict(en=list(base[0]), cy=list(base[1]), figs={})
             LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
             _FIVE_DONE.add(k)
+    _five.weave(LONG, "person", "src/person_long_*.py")  # pages rewoven into one story (src/woven_*.py)
 
 
 def check(people):
