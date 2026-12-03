@@ -74,6 +74,8 @@ import people2p as _PP
 ALL = ALL + _PP.PEOPLE  # Stuart-age lives, Dictionary research of 2 December 2026 (src/people2p.py)
 import people2q as _Q
 ALL = ALL + _Q.PEOPLE  # eighteenth-century awakening, Dictionary research of 2 December 2026 (src/people2q.py)
+import people2r as _R
+ALL = ALL + _R.PEOPLE  # age of revival lives, Dictionary research of 3 December 2026 (src/people2r.py)
 import people2s as _S
 ALL = ALL + _S.PEOPLE  # poets of the Gwyneddigion age, Dictionary research of 3 December 2026 (src/people2s.py)
 

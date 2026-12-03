@@ -49,15 +49,15 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Richard Morris (1703–1779): founder of the Cymmrodorion (https://historyofwales.cymru/en/people/richard-morris, 2 Dec)
 - [x] William Morris (1705–1763): one of the Morris brothers (https://historyofwales.cymru/en/people/william-morris-anglesey, 2 Dec)
 - [x] Peter Williams (1723–1796): Bible commentator (https://historyofwales.cymru/en/people/peter-williams, 2 Dec)
-- [ ] Thomas Johnes of Hafod (1748–1816): landowner, printer, translator
-- [ ] Thomas Coke (1747–1814): father of Methodist missions
-- [ ] John Elias (1774–1841): preacher
-- [ ] Jac Glan-y-gors (John Jones) (1766–1821): poet and radical
-- [ ] Walter Davies (Gwallter Mechain) (1761–1849): poet and scholar
+- [x] Thomas Johnes of Hafod (1748–1816): landowner, printer, translator (https://historyofwales.cymru/en/people/thomas-johnes, 3 Dec)
+- [x] Thomas Coke (1747–1814): father of Methodist missions (https://historyofwales.cymru/en/people/thomas-coke, 3 Dec)
+- [x] John Elias (1774–1841): preacher (https://historyofwales.cymru/en/people/john-elias, 3 Dec)
+- [x] Jac Glan-y-gors (John Jones) (1766–1821): poet and radical (https://historyofwales.cymru/en/people/jac-glan-y-gors, 3 Dec)
+- [x] Walter Davies (Gwallter Mechain) (1761–1849): poet and scholar (https://historyofwales.cymru/en/people/gwallter-mechain, 3 Dec)
 - [x] David Samwell (1751–1798): surgeon with Captain Cook (already a long read: https://historyofwales.cymru/en/long-reads/david-samwell)
-- [ ] Joseph Harris (Gomer) (1773–1825): founder of Seren Gomer
-- [ ] Dafydd Ddu Eryri (1759–1822): poet and teacher
-- [ ] Robert ap Gwilym Ddu (1766–1850): poet and hymn writer
+- [x] Joseph Harris (Gomer) (1773–1825): founder of Seren Gomer (https://historyofwales.cymru/en/people/joseph-harris-gomer, 3 Dec)
+- [x] Dafydd Ddu Eryri (1759–1822): poet and teacher (https://historyofwales.cymru/en/people/dafydd-ddu-eryri, 3 Dec)
+- [x] Robert ap Gwilym Ddu (1766–1850): poet and hymn writer (https://historyofwales.cymru/en/people/robert-ap-gwilym-ddu, 3 Dec)
 - [ ] Dewi Wyn o Eifion (1784–1841): poet
 - [ ] Eben Fardd (1802–1863): poet
 - [ ] Ieuan Glan Geirionydd (1795–1855): poet and hymn writer

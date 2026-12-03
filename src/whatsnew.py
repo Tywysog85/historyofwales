@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Eight Lives of the Age of Revival, and Four Places from Rome to the Rhondda", "Wyth Bywyd o Oes y Diwygiad, a Phedwar Lle o Rufain i'r Rhondda",
+     "New pages in English and Cymraeg: Thomas Johnes of Hafod, Thomas Coke of Brecon, John Elias, Jac Glan-y-gors, Gwallter Mechain, Joseph Harris (Gomer), Dafydd Ddu Eryri and Robert ap Gwilym Ddu; and Caer Gai Roman fort, Bersham Ironworks, the Lewis Merthyr Colliery at the Rhondda Heritage Park, and William Edwards's Old Bridge at Pontypridd.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: Thomas Johnes o'r Hafod, Thomas Coke o Aberhonddu, John Elias, Jac Glan-y-gors, Gwallter Mechain, Joseph Harris (Gomer), Dafydd Ddu Eryri a Robert ap Gwilym Ddu; a chaer Rufeinig Caer Gai, Gwaith Haearn y Bers, Glofa Lewis Merthyr ym Mharc Treftadaeth Cwm Rhondda, a Hen Bont William Edwards ym Mhontypridd.",
+     "person-thomas-johnes.html"),
     ("2026-12-03", "Empress Helen, the Star Map of West Wales, Linus, the Odyssey and Gerald’s Wales", "Yr Ymerodres Elen, Map Sêr Gorllewin Cymru, Linus, yr Odyseia a Chymru Gerallt",
      "Eight new long reads in English and Cymraeg: Empress Helen and the True Cross in Wales, the stones and cairns of West Wales that mirror the sky, Linus son of Caradog the first bishop of Rome, the British church that said no to Rome, the Glastonbury grave of 1191, the Odyssey in the Atlantic, the Trojan War of 650 BC and Gerald’s Description of Wales; with longer pages on Nevern, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig and Meurig.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg: yr Ymerodres Elen a’r Wir Groes yng Nghymru, meini a charneddau Gorllewin Cymru sy’n adlewyrchu’r awyr, Linus fab Caradog esgob cyntaf Rhufain, yr eglwys Frythonig a ddywedodd na wrth Rufain, bedd Glastonbury 1191, yr Odyseia yn yr Iwerydd, Rhyfel Caerdroea 650 CC a Disgrifiad Gerallt o Gymru; gyda thudalennau hwy ar Nanhyfer, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig a Meurig.",
