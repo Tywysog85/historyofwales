@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **3D box line (Ifan, 3 Dec 2026, every model incl. future ones):** "Best Viewed on Full Screen" / "Gorau ar y Sgrin Gyfan" sits above "About NN MB to load" in `place_block` in `src/recon3d.py` (class `rc-full`); keep `mb` in RECONS up to date when a model grows.
 
 Full wording of the entries below: archive, "New skills as of 3 December 2026, evening (word for word)".
 
