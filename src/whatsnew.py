@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Llywelyn ap Gruffudd and the Edwardian Conquest", "Llywelyn ap Gruffudd a’r Goncwest Edwardaidd",
+     "A new long read in English and Cymraeg: how Llywelyn ap Gruffudd won the title Prince of Wales, the Treaty of Montgomery of 1267, the war of 1282 for the freedom of Wales, the answer of the men of Eryri, Cilmeri, Dafydd the last prince, the Statute of Rhuddlan and Edward I’s castles, with maps of Wales in 1267 and 1284.",
+     "Erthygl newydd yn Saesneg a Chymraeg: sut yr enillodd Llywelyn ap Gruffudd deitl Tywysog Cymru, Cytundeb Trefaldwyn 1267, rhyfel 1282 dros ryddid Cymru, ateb gwŷr Eryri, Cilmeri, Dafydd y tywysog olaf, Statud Rhuddlan a chestyll Edward I, gyda mapiau o Gymru yn 1267 a 1284.",
+     "story-llywelyn-and-the-conquest.html"),
     ("2026-12-03", "Empress Helen, the Star Map of West Wales, Linus, the Odyssey and Gerald’s Wales", "Yr Ymerodres Elen, Map Sêr Gorllewin Cymru, Linus, yr Odyseia a Chymru Gerallt",
      "Eight new long reads in English and Cymraeg: Empress Helen and the True Cross in Wales, the stones and cairns of West Wales that mirror the sky, Linus son of Caradog the first bishop of Rome, the British church that said no to Rome, the Glastonbury grave of 1191, the Odyssey in the Atlantic, the Trojan War of 650 BC and Gerald’s Description of Wales; with longer pages on Nevern, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig and Meurig.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg: yr Ymerodres Elen a’r Wir Groes yng Nghymru, meini a charneddau Gorllewin Cymru sy’n adlewyrchu’r awyr, Linus fab Caradog esgob cyntaf Rhufain, yr eglwys Frythonig a ddywedodd na wrth Rufain, bedd Glastonbury 1191, yr Odyseia yn yr Iwerydd, Rhyfel Caerdroea 650 CC a Disgrifiad Gerallt o Gymru; gyda thudalennau hwy ar Nanhyfer, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig a Meurig.",
