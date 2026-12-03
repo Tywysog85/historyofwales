@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Dafydd ap Gwilym’s poems 47 to 86 in English", "Cerddi 47 i 86 Dafydd ap Gwilym yn Saesneg",
+     "In the Library, poems XLVII to LXXXVI of Dafydd ap Gwilym in the book of 1789, the poems to Morfudd, the mist, the hare and the jealous husband among them, now have a new English translation beside the Welsh, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi XLVII hyd LXXXVI Dafydd ap Gwilym yn llyfr 1789, gan gynnwys y cerddi i Forfudd, y niwl, yr ysgyfarnog a’r gŵr eiddig, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-12-03", "The Symbols of Wales, each with its own story", "Symbolau Cymru, pob un â’i hanes ei hun",
      "Eight new long reads in English and Cymraeg: the leek and St David, the daffodil, the Welsh harp, lovespoons, the Mari Lwyd, the Welsh costume and Lady Llanover, the male voice choirs and Calennig; and the Latin lawbooks of Hywel Dda, with fuller pages for the Books of Cyfnerth and Blegywryd.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg: y genhinen a Dewi Sant, y genhinen Bedr, y delyn, llwyau caru, y Fari Lwyd, y wisg Gymreig ac Arglwyddes Llanofer, y corau meibion a’r Calennig; a llyfrau cyfraith Lladin Hywel Dda, gyda thudalennau llawnach i Lyfr Cyfnerth a Llyfr Blegywryd.",
