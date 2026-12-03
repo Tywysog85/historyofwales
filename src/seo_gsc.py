@@ -1239,7 +1239,7 @@ T.update(T18); D.update(D18)
 T19 = {"event-the-book-of-taliesin.html": "The Book of Taliesin: Wales’s Oldest Poems of Urien and Owain"}
 D19 = {"event-the-book-of-taliesin.html": "The Book of Taliesin, copied about 1325: the songs to Urien of Rheged and his son Owain, Argoed Llwyfain, and how Sir Ifor Williams found the oldest poems."}
 T.update(T19); D.update(D19)
-T20 = {"event-british-bishops-at-arles.html": "British Bishops at Arles, AD 314: The Church in Britain Before Rome Fell",
+T20 = {"event-british-bishops-at-arles.html": "British Bishops at Arles, AD 314: The Early Church in Britain",
        "event-the-merthyr-rising.html": "The Merthyr Rising, 1831: Dic Penderyn and the Red Flag",
        "battle-gaza-and-jerusalem.html": "Gaza and Jerusalem, 1917: The Welsh Division in Palestine"}
 D20 = {"event-british-bishops-at-arles.html": "Three bishops from Britain, from York, London and probably Caerleon, sat at the Council of Arles in AD 314: the British church, recorded.",
