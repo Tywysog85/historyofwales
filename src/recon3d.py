@@ -66,7 +66,7 @@ RECONS = [
                 "https://castlestudiestrust.org/docs/CST-Leybourne-building-survey-final.pdf#page=118"),
                ("Heneb, the Great Hall (remodelled in 1325 and 1326)", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGATE008294"),
                ("Archaeology Wales, Caerphilly Castle", "https://coflein.gov.uk/media/7/614/565/aent74.pdf")]),
-    dict(id="conwy", place="conwy", era="medieval", mb=50,
+    dict(id="conwy", place="conwy", era="medieval", mb=87,
          title=("Conwy Castle in about 1290", "Castell Conwy tua 1290"),
          card=("Walk round Conwy and its walled town above the estuary, new-built in about 1290.",
                "Crwydrwch o amgylch Conwy a’i thref gaerog uwchben yr aber, newydd ei chodi tua 1290."),
@@ -405,6 +405,7 @@ def place_block(pid, bi, e):
             f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e(r["title"][0] + ", in 3D‖" + r["title"][1] + ", mewn 3D")}" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
+            f'<small class="rc-full">{bi("Best Viewed on Full Screen", "Gorau ar y Sgrin Gyfan")}</small>'   # Ifan, 3 Dec 2026: on every 3D box
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
             f'<p class="muted rc-credit l-cy" lang="cy">Mae’r botymau yn y 3D yn Gymraeg; mae’r nodiadau ynddo yn Saesneg.</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
@@ -446,6 +447,7 @@ CSS = """
 .rc-stage img { width: 100%; height: 100%; object-fit: cover; display: block }
 .rc-go { position: absolute; inset: auto 0 0; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; padding: 1rem; background: linear-gradient(0deg, #101918e6, transparent) }
 .rc-go small { color: #f1eadb; width: 100% }
+.rc-go small.rc-full { font-weight: 700; margin-bottom: -.4rem }
 .rc-stage.on { aspect-ratio: auto; height: min(82vh, 760px) }
 .rc-stage iframe { width: 100%; height: 100%; border: 0; display: block }
 @media (max-width: 700px) { .rc-stage.on { height: 80vh } .rc-stage { aspect-ratio: 4 / 3 } }
