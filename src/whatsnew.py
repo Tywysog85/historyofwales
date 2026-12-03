@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
+     "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Dafydd ap Gruffudd’s Caergwrle, Ewloe, Dolforwyn, Aberdyfi and the council of 1216, Cefnllys, Gwrych, Hay, Margam Castle, Morgraig, Morlais, Wiston and Brecon.",
+     "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Caergwrle Dafydd ap Gruffudd, Ewlo, Dolforwyn, Aberdyfi a chyngor 1216, Cefnllys, Gwrych, y Gelli Gandryll, Castell Margam, Morgraig, Morlais, Cas-wis ac Aberhonddu.",
+     "place-caergwrle-castle.html"),
     ("2026-12-03", "Llywelyn ap Gruffudd and the Edwardian Conquest", "Llywelyn ap Gruffudd a’r Goncwest Edwardaidd",
      "A new long read in English and Cymraeg: how Llywelyn ap Gruffudd won the title Prince of Wales, the Treaty of Montgomery of 1267, the war of 1282 for the freedom of Wales, the answer of the men of Eryri, Cilmeri, Dafydd the last prince, the Statute of Rhuddlan and Edward I’s castles, with maps of Wales in 1267 and 1284.",
      "Erthygl newydd yn Saesneg a Chymraeg: sut yr enillodd Llywelyn ap Gruffudd deitl Tywysog Cymru, Cytundeb Trefaldwyn 1267, rhyfel 1282 dros ryddid Cymru, ateb gwŷr Eryri, Cilmeri, Dafydd y tywysog olaf, Statud Rhuddlan a chestyll Edward I, gyda mapiau o Gymru yn 1267 a 1284.",
@@ -2079,6 +2083,7 @@ GROUPS = {
     "person-gareth-jones.html": ['people/custennin-fendigaid', 'people/gwladus-ddu', 'people/arthur-prince-of-wales', 'people/john-wynn-gwydir', 'people/thomas-picton', 'people/william-jones-chartist', 'people/paul-robeson', 'people/gareth-jones'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "place-caergwrle-castle.html": ['places/caergwrle-castle', 'places/cefnllys-castle', 'places/ewloe', 'places/gwrych-castle', 'places/hay-castle', 'places/margam-castle', 'places/morgraig-castle', 'places/morlais-castle', 'places/wiston-castle', 'places/aberdyfi-castle', 'places/brecon-castle', 'places/dolforwyn'],
     "place-ruthin-castle.html": ['places/newcastle-emlyn-castle', 'places/newport-castle-pembrokeshire', 'places/penrhyn', 'places/penrice-castle', 'places/picton-castle', 'places/ruperra-castle', 'places/ruthin-castle', 'places/sycharth', 'places/barry-castle', 'places/benton-castle', 'places/bronllys-castle', 'places/builth-castle'],
     "place-dryslwyn.html": ['places/caldicot-castle', 'places/candleston-castle', 'places/oxwich-castle', 'places/oystermouth-castle', 'places/st-donats-castle', 'places/st-fagans-castle', 'places/abergavenny-castle', 'places/dryslwyn', 'places/gwydir-castle', 'places/hawarden-old-castle', 'places/loughor-castle', 'places/neath-castle'],
     "place-skenfrith-castle.html": ['places/llawhaden-castle', 'places/newcastle-castle-bridgend', 'places/ogmore-castle', 'places/pennard-castle', 'places/skenfrith-castle', 'places/swansea-castle', 'places/white-castle', 'places/bodelwyddan-castle'],
