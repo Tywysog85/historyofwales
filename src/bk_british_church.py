@@ -206,7 +206,7 @@ STORY = dict(id="british-church-said-no", era="saints", art="book", mins=13, fig
   places=["bangor", "caerleon", "llanbadarn", "margam"],
   links=[("story-first-church.html", "The first church of the Britons", "Eglwys gyntaf y Brythoniaid"),
          ("story-christianity.html", "How the faith came to Britain", "Sut y daeth y ffydd i Brydain"),
-         ("story-linus-son-of-caradog.html", "Linus, son of Caradog, first bishop of Rome", "Linus fab Caradog, esgob cyntaf Rhufain"),
+         ("story-linus-son-of-caradog.html", "Linus, son of Caradog: was he the first bishop of Rome?", "Linus fab Caradog: ai ef oedd esgob cyntaf Rhufain?"),
          ("story-wilson-blackett.html", "Alan Wilson and Baram Blackett", "Alan Wilson a Baram Blackett"),
          ("story-lucius.html", "Lucius, the first Christian king", "Lles, y brenin Cristnogol cyntaf"),
          ("person-elfoddw.html", "Elfoddw, archbishop in Gwynedd", "Elfoddw, archesgob yng Ngwynedd"),

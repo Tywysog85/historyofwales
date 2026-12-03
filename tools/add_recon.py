@@ -59,7 +59,7 @@ GATE = """<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:gri
 # Welsh buttons in the viewer for readers who come from a Welsh page (seventh site check, 25 Nov 2026): when the page
 # that opened it is under /cy/ (or the address has #cy / ?cy), the gate, the buttons and the back link switch to
 # Cymraeg. A model's own notes, stop words and help switch too when tools/recon_cy/<id>.json gives their Welsh (27 Nov
-# 2026 site check; Glyndyfrdwy first). __TCY__ / __TEN__: the model's Welsh and English titles.
+# 2026 site check; Glyndyfrdwy first). X.canvas: words drawn on the map; X.attr also covers title attributes (3 Dec 2026). __TCY__ / __TEN__: the model's Welsh and English titles.
 CY_JS = r"""<script id="hw-cy">(function () {
   var cy = /[?#&]cy\b/.test(location.search + location.hash); try { cy = cy || /\/cy\//.test(document.referrer); } catch (e) {}
   if (!cy) return;
@@ -69,6 +69,8 @@ CY_JS = r"""<script id="hw-cy">(function () {
     "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
   var X = __CYX__;   // the model's own Welsh words (tools/recon_cy/<id>.json): stop words, notes, help, labels
   for (var k0 in (X.text || {})) T[k0] = X.text[k0];
+  if (X.canvas) { var ft = CanvasRenderingContext2D.prototype.fillText;   // words drawn on the viewer's map (3 Dec 2026 site check)
+    CanvasRenderingContext2D.prototype.fillText = function (t) { var a = [].slice.call(arguments); if (X.canvas[t]) a[0] = X.canvas[t]; return ft.apply(this, a); }; }
   function one(n) {
     var t = n.nodeValue, k = t.trim(), m;
     if (T[k]) { if (T[k] !== k) n.nodeValue = t.replace(k, T[k]); }
@@ -80,9 +82,10 @@ CY_JS = r"""<script id="hw-cy">(function () {
     document.documentElement.lang = "cy";
     [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
     for (var id in (X.html || {})) { var e = document.getElementById(id); if (e) e.innerHTML = X.html[id]; }
-    function attrs() { [].forEach.call(document.querySelectorAll("[aria-label]"), function (e) { var a = (X.attr || {})[e.getAttribute("aria-label")]; if (a) e.setAttribute("aria-label", a); }); }
+    if (T[document.title]) document.title = T[document.title];
+    function attrs() { ["aria-label", "title"].forEach(function (an) { [].forEach.call(document.querySelectorAll("[" + an + "]"), function (e) { var a = (X.attr || {})[e.getAttribute(an)]; if (a) e.setAttribute(an, a); }); }); }
     attrs();
-    new MutationObserver(attrs).observe(document.body, {attributes: true, attributeFilter: ["aria-label"], subtree: true});
+    new MutationObserver(attrs).observe(document.body, {attributes: true, attributeFilter: ["aria-label", "title"], subtree: true});
     all(document.body);
     new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { n.nodeType === 3 ? one(n) : n.nodeType === 1 && all(n); }); }); })
       .observe(document.body, {childList: true, subtree: true});
@@ -94,6 +97,7 @@ CY_JS = r"""<script id="hw-cy">(function () {
 def gate(s, rid, mb):
     """The tap-to-start screen and the site's own head tags. Ifan's model and code are not touched."""
     sys.path.insert(0, os.path.join(ROOT, "src"))
+    import refs  # noqa: F401  first, or routes hits a circular import (3 Dec 2026)
     import recon3d
     import routes
     r = recon3d.BY_ID.get(rid, {})
@@ -241,7 +245,8 @@ def cy_only(rid):
     p = os.path.join(ROOT, "src", "static", "recon", rid, "index.html")
     s = open(p, encoding="utf-8").read()
     mb = int(re.search(r"About (\d+) MB", s).group(1)) if re.search(r"About (\d+) MB", s) else 0
-    open(p, "w", encoding="utf-8", newline=chr(10)).write(gate(s, rid, mb))
+    s = gate(s, rid, mb)   # made first: opening for "w" before gate() ran emptied the file when gate() failed (3 Dec 2026)
+    open(p, "w", encoding="utf-8", newline=chr(10)).write(s)
     print("Welsh words refreshed:", p)
 
 
