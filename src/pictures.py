@@ -1273,3 +1273,24 @@ EXTRA["Saint Josephs Cathedral swansea.JPG"] = ("Wiccasha", "Public domain", "ht
     "St Joseph’s Cathedral on Greenhill, Swansea, built by the Benedictines in 1886–88",
     "Eglwys Gadeiriol Sant Joseff ar Greenhill, Abertawe, a godwyd gan y Benedictiaid yn 1886–88")
 PAGE["place-swansea-rc-cathedral.html"] = "c:Saint Josephs Cathedral swansea.JPG"
+
+# The new symbol and lawbook long reads (src/lr_*.py, 3 December 2026): their top pictures from Commons.
+EXTRA.update({
+    "Leek (Allium ampeloprasum var. porrum) ready for harvesting - geograph.org.uk - 584750.jpg": ("Evelyn Simak", "CC BY-SA 2.0", _BYSA + "2.0/",
+        "Leeks ready for harvesting, the green emblem of Wales", "Cennin yn barod i’w codi, arwyddlun gwyrdd Cymru"),
+    "Narcissus pseudonarcissus Aberystwyth 26 Landscape.jpg": ("Kieran Roy Powell", "CC BY 4.0", _BY + "4.0/",
+        "Wild daffodils in flower at Aberystwyth", "Cennin Pedr gwyllt yn eu blodau yn Aberystwyth"),
+    "Welsh Triple Harp MET DT267636.jpg": ("John Richards of Llanrwst; Metropolitan Museum of Art, New York", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+        "A Welsh triple harp, the telyn deires, made by John Richards of Llanrwst", "Telyn deires Gymreig, gwaith John Richards o Lanrwst"),
+    "Mari Lwyd at Llangynwyd in the early 20th century.jpg": ("Frederic Evans, about 1904–10", "Public domain", _PD,
+        "The Mari Lwyd at Llangynwyd in Glamorgan, about 1904–10", "Y Fari Lwyd yn Llangynwyd, Morgannwg, tua 1904–10"),
+    "Salem (5141231).jpg": ("Sydney Curnow Vosper, 1908; National Library of Wales", "Public domain", _PD,
+        "Salem, Curnow Vosper’s painting of 1908: Siân Owen in her Welsh shawl and tall hat at Capel Salem, Cefncymerau",
+        "Salem, darlun Curnow Vosper o 1908: Siân Owen yn ei siôl a’i het Gymreig yng Nghapel Salem, Cefncymerau"),
+    "Old photographs of the Moelwyn Male Voice Party, 1907, and a Blaenau Ffestiniog choir (1472334).jpg": ("Geoff Charles; National Library of Wales", "CC BY-SA 4.0", _BYSA + "4.0/",
+        "The Moelwyn Male Voice Party of 1907, from Blaenau Ffestiniog", "Parti Meibion y Moelwyn yn 1907, o Flaenau Ffestiniog"),
+})
+EXTRA.setdefault("Distain, Peniarth MS 28 f. 3v.png", ("Medieval scribe; National Library of Wales, Peniarth MS 28", "Public domain", _PD,
+    "The steward of the court, from the Latin lawbook Peniarth MS 28", "Distain y llys, o’r llyfr cyfraith Lladin Peniarth MS 28"))
+EXTRA["Cwm Gwaun, from above Cwm Bach - geograph.org.uk - 2979964.jpg"] = ("Christopher Hilton", "CC BY-SA 2.0", _BYSA + "2.0/",
+    "Cwm Gwaun in Pembrokeshire, where the Hen Galan is still kept on 13 January", "Cwm Gwaun yn sir Benfro, lle cedwir yr Hen Galan o hyd ar 13 Ionawr")

@@ -2496,10 +2496,10 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood", "odyssey-in-the-atlantic", "trojan-war-650-bc", "star-map-of-west-wales"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191"]),
-    ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
+    ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law", "latin-lawbooks"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest"]),
-    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "was-iolo-a-forger", "coelbren", "peniarth-28-and-the-four-ancient-books", "topic-music", "trail-song", "gerald-description-of-wales"]),
+    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "the-leek", "the-daffodil", "the-welsh-harp", "lovespoons", "mari-lwyd", "welsh-costume", "male-voice-choirs", "calennig", "iolo", "was-iolo-a-forger", "coelbren", "peniarth-28-and-the-four-ancient-books", "topic-music", "trail-song", "gerald-description-of-wales"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
@@ -3844,10 +3844,13 @@ def triads_page():
 
 
 # The four lawbooks on the Laws page -> their 10+ minute page; the others wait for theirs (notes/cards-to-ten.md).
-LAW_BOOK_PAGES = {"Llyfr Iorwerth": "text-llyfr-iorwerth.html"}
+LAW_BOOK_PAGES = {"Llyfr Iorwerth": "text-llyfr-iorwerth.html", "Llyfr Cyfnerth": "text-llyfr-cyfnerth.html",
+                  "Llyfr Blegywryd": "text-llyfr-blegywryd.html", "Y llyfrau Lladin": "story-latin-lawbooks.html"}
 # Symbols cards -> their 10+ minute page (Ifan, 1 Dec 2026: every card clickable, to a 10-minute page).
 SYMBOL_PAGES = {"dragon": "legend-dragons.html", "anthem": "event-hen-wlad-fy-nhadau.html", "eisteddfod": "story-eisteddfod.html",
-                "dwynwen": "legend-dwynwen.html"}
+                "dwynwen": "legend-dwynwen.html", "leek": "story-the-leek.html", "daffodil": "story-the-daffodil.html",
+                "harp": "story-the-welsh-harp.html", "lovespoon": "story-lovespoons.html", "mari": "story-mari-lwyd.html",
+                "costume": "story-welsh-costume.html", "choir": "story-male-voice-choirs.html", "calennig": "story-calennig.html"}
 
 
 def symbols_page():

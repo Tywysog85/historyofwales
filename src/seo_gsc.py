@@ -7,6 +7,15 @@ Batch 1: every page seen 5+ times in the week to 22 Nov 2026 (notes/searchconsol
 """
 
 T = {   # English search titles
+    "story-the-leek.html": "The Leek, Emblem of Wales: St David, the Welsh Archers and St David's Day",
+    "story-the-daffodil.html": "The Daffodil, National Flower of Wales: Cenhinen Bedr and St David's Day",
+    "story-the-welsh-harp.html": "The Welsh Harp: History of the Triple Harp and the Harpers of Wales",
+    "story-lovespoons.html": "Welsh Lovespoons: History, Meaning and Symbols of the Llwy Garu",
+    "story-mari-lwyd.html": "The Mari Lwyd: the Welsh New Year Horse Skull Tradition and the Pwnco",
+    "story-welsh-costume.html": "Welsh National Costume: the Tall Hat, Shawl, Lady Llanover and Salem",
+    "story-male-voice-choirs.html": "Welsh Male Voice Choirs: History from Caradog's Côr Mawr to Treorchy",
+    "story-calennig.html": "Calennig: the Welsh New Year Tradition, Songs and Hen Galan in Cwm Gwaun",
+    "story-latin-lawbooks.html": "The Latin Lawbooks of Wales: the Laws of Hywel Dda in Latin, Peniarth 28",
     "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd and the Edwardian Conquest of Wales (1258–1284)",
     "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1536 and 1543: How Wales Lost Its Law",
     "event-tonypandy-riots.html": "Tonypandy Riots 1910: the Rhondda Miners Who Stood Firm",
@@ -127,6 +136,15 @@ D = {   # English search descriptions
 }
 
 TC = {   # Welsh search titles (the name people type first)
+    "story-the-leek.html": "Y Genhinen, Arwyddlun Cymru: Dewi Sant, y Saethwyr a Gŵyl Ddewi",
+    "story-the-daffodil.html": "Y Genhinen Bedr, Blodyn Cenedlaethol Cymru",
+    "story-the-welsh-harp.html": "Y Delyn Gymreig: Hanes y Delyn Deires a Thelynorion Cymru",
+    "story-lovespoons.html": "Llwyau Caru Cymru: Hanes ac Ystyr y Llwy Garu",
+    "story-mari-lwyd.html": "Y Fari Lwyd: Hen Draddodiad y Calan a’r Pwnco",
+    "story-welsh-costume.html": "Y Wisg Gymreig: yr Het Dal, y Siôl, Arglwyddes Llanofer a Salem",
+    "story-male-voice-choirs.html": "Corau Meibion Cymru: Hanes o Gôr Mawr Caradog i Dreorci",
+    "story-calennig.html": "Calennig: Traddodiad y Flwyddyn Newydd a’r Hen Galan yng Nghwm Gwaun",
+    "story-latin-lawbooks.html": "Llyfrau Cyfraith Lladin Cymru: Cyfraith Hywel Dda yn Lladin",
     "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd a Choncwest Edwardaidd Cymru (1258–1284)",
     "story-laws-in-wales-acts.html": "Y Deddfau Uno 1536 a 1543: sut collodd Cymru ei chyfraith",
     "town-port-eynon.html": "Port Eynon (Porth Einon), Gŵyr: hanes y pentref",
