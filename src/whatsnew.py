@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "The Symbols of Wales, each with its own story", "Symbolau Cymru, pob un â’i hanes ei hun",
+     "Eight new long reads in English and Cymraeg: the leek and St David, the daffodil, the Welsh harp, lovespoons, the Mari Lwyd, the Welsh costume and Lady Llanover, the male voice choirs and Calennig; and the Latin lawbooks of Hywel Dda, with fuller pages for the Books of Cyfnerth and Blegywryd.",
+     "Wyth erthygl newydd yn Saesneg a Chymraeg: y genhinen a Dewi Sant, y genhinen Bedr, y delyn, llwyau caru, y Fari Lwyd, y wisg Gymreig ac Arglwyddes Llanofer, y corau meibion a’r Calennig; a llyfrau cyfraith Lladin Hywel Dda, gyda thudalennau llawnach i Lyfr Cyfnerth a Llyfr Blegywryd.",
+     "story-mari-lwyd.html"),
     ("2026-12-03", "Cyfraith Hywel: the judges of Wales and the law after the conquest", "Cyfraith Hywel: ynadon Cymru a’r gyfraith wedi’r goncwest",
      "The big page on the Laws of Hywel Dda grows by two chapters: the learned judges of the north and the landowner judges of the south, and how the law of Hywel outlived the princes, from the Statute of Rhuddlan in 1284 to the last case in 1540; with more on a wife’s right to leave, family land and the manuscripts.",
      "Mae’r dudalen fawr ar Gyfreithiau Hywel Dda yn tyfu o ddwy bennod: ynadon dysgedig y gogledd a thirfeddianwyr-ynadon y de, a sut y goroesodd cyfraith Hywel y tywysogion, o Statud Rhuddlan yn 1284 hyd yr achos olaf yn 1540; gyda mwy am hawl gwraig i adael, tir y teulu a’r llawysgrifau.",
@@ -2049,6 +2053,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-mari-lwyd.html": ['long-reads/the-leek', 'long-reads/the-daffodil', 'long-reads/the-welsh-harp', 'long-reads/lovespoons', 'long-reads/mari-lwyd', 'long-reads/welsh-costume', 'long-reads/male-voice-choirs', 'long-reads/calennig', 'long-reads/latin-lawbooks', 'texts/llyfr-cyfnerth', 'texts/llyfr-blegywryd'],
     "story-empress-helen-true-cross.html": ['long-reads/empress-helen-true-cross', 'long-reads/star-map-of-west-wales', 'long-reads/linus-son-of-caradog', 'long-reads/british-church-said-no', 'long-reads/glastonbury-grave-1191', 'long-reads/odyssey-in-the-atlantic', 'long-reads/trojan-war-650-bc', 'long-reads/gerald-description-of-wales', 'towns/nevern', 'places/nanhyfer', 'people/helena', 'people/elen-luyddog', 'people/emrys-wledig', 'people/myrddin', 'people/uthr-bendragon', 'people/tewdrig', 'people/meurig-ap-tewdrig'],
     # every page an announcement names gets its own link (site review, 2 Dec 2026, item 17)
     "person-bridget-bevan.html": ['people/walter-cradock', 'people/huw-morys', 'people/leoline-jenkins', 'people/lewis-evans-mapmaker', 'people/bridget-bevan', 'people/richard-morris', 'people/william-morris-anglesey', 'people/peter-williams', 'places/druids-circle-penmaenmawr', 'places/harolds-stones-trellech', 'places/penrhosfeilw-standing-stones', 'places/castell-collen'],
