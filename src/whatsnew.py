@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "The Bruts: the Welsh chronicles, told in full", "Y Brutiau: croniclau Cymru, yn llawn",
+     "My long read on Brut y Brenhinedd and Brut y Tywysogion has grown: how the monks of St Davids, Llanbadarn Fawr and Strata Florida kept the history of Wales year by year from Cadwaladr to the last prince, the three Welsh versions of the chronicle and the books that keep them.",
+     "Mae fy erthygl ar Frut y Brenhinedd a Brut y Tywysogion wedi tyfu: sut y cadwodd mynachod Tyddewi, Llanbadarn Fawr ac Ystrad Fflur hanes Cymru flwyddyn wrth flwyddyn o Gadwaladr hyd y tywysog olaf, tri fersiwn Cymraeg y cronicl a’r llyfrau sy’n eu cadw.",
+     "story-bruts.html"),
     ("2026-12-03", "Dryslwyn Castle in 3D", "Castell Dryslwyn mewn 3D",
      "My 3D Dryslwyn of May 1287 is new: cross the Tywi ford, climb through the walled town on the ridge and go up through three wards to the round keep, the chapel and the great hall of the princes of Deheubarth. This is the castle Rhys ap Maredudd held a month before he rose for the freedom of Deheubarth.",
      "Mae fy Nryslwyn 3D ym mis Mai 1287 yn newydd: croeswch ryd Tywi, dringwch drwy’r dref gaerog ar y grib ac i fyny drwy dair ward i’r gorthwr crwn, y capel a neuadd fawr tywysogion Deheubarth. Dyma’r castell a gadwai Rhys ap Maredudd fis cyn iddo godi dros ryddid Deheubarth.",
