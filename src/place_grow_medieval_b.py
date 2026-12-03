@@ -73,22 +73,6 @@ GROW["llysrhosyr"] = dict(en=[
     "Mae Cwningar Niwbwrch yn un o’r ardaloedd twyni tywod mwyaf ym Mhrydain, a gwnâi ei moresg fatiau, rhwydi a rhaffau unwaith. Y tu hwnt i Goedwig Niwbwrch mae Ynys Llanddwyn, ag adfeilion eglwys o’r unfed ganrif ar bymtheg er anrhydedd i Ddwynwen, nawddsant cariadon Cymru.[[cite:g73-coflein-newborough,g25-lewis-newborough,g44-coflein-llanddwyn]]",
 ])
 
-GROW["dolforwyn"] = dict(en=[
-    "## Aber-miwl",
-    "Below the castle lies Aber-miwl, Abermule, on the Hafren, the borough that Llywelyn founded beside his new castle. Dolforwyn was still unfinished when the English besieged and took it in 1277.[[cite:g05-dwb-llew2,g06-coflein-dolforwyn]]",
-    "## Trefaldwyn",
-    "A few miles away lies Trefaldwyn, Montgomery, which takes its English name from Roger of Montgomery’s home in Normandy. His timber castle at Hen Domen watched over the Rhydwyman ford of the Hafren, and the stone castle above the town was begun about 1223 on the orders of Henry III. The treaty of 1267 by which Henry III acknowledged Llywelyn as Prince of Wales takes its name from the town. The poet George Herbert came of the Herberts of Montgomery and sat for its borough in parliament, and Owain Glyndŵr most likely attacked the town in August 1401.[[cite:g02-powys-hendomen,g02-cadw-montgomery,g05-dwb-llew2,pt-herbert-dwb,k5-ogs-1401]]",
-    "## Prince of Wales",
-    "Llywelyn had begun to style himself Prince of Wales in 1258, when the lesser princes of Wales gave him their homage, the year after an English army was routed at Cymerau in Ystrad Tywi. The treaty of Montgomery gave him the title with the king’s own recognition.[[cite:g05-lloyd-1256,g05-dwb-llew2,g05-coflein-cymerau]]",
-], cy=[
-    "## Aber-miwl",
-    "Islaw’r castell mae Aber-miwl, ar Hafren, y fwrdeistref a sefydlodd Llywelyn wrth ymyl ei gastell newydd. Roedd Dolforwyn heb ei orffen o hyd pan warchaeodd y Saeson arno a’i gipio yn 1277.[[cite:g05-dwb-llew2,g06-coflein-dolforwyn]]",
-    "## Trefaldwyn",
-    "Ychydig filltiroedd i ffwrdd mae Trefaldwyn, sy’n cael ei henw Saesneg, Montgomery, o gartref Roger de Montgomery yn Normandi. Gwyliai ei gastell pren yn Hen Domen ryd Rhydwyman ar Hafren, a dechreuwyd y castell carreg uwchben y dref tua 1223 ar orchymyn Harri III. Mae cytundeb 1267, pan gydnabu Harri III Lywelyn yn Dywysog Cymru, yn cymryd ei enw o’r dref. Roedd y bardd George Herbert o deulu Herbertiaid Trefaldwyn a bu’n aelod seneddol dros y fwrdeistref, ac ymosododd Owain Glyndŵr ar y dref, mae’n debyg, ym mis Awst 1401.[[cite:g02-powys-hendomen,g02-cadw-montgomery,g05-dwb-llew2,pt-herbert-dwb,k5-ogs-1401]]",
-    "## Tywysog Cymru",
-    "Roedd Llywelyn wedi dechrau galw ei hun yn Dywysog Cymru yn 1258, pan roddodd mân dywysogion Cymru eu gwrogaeth iddo, y flwyddyn wedi i fyddin Seisnig gael ei chwalu yng Nghymerau yn Ystrad Tywi. Rhoddodd cytundeb Trefaldwyn y teitl iddo gyda chydnabyddiaeth y brenin ei hun.[[cite:g05-lloyd-1256,g05-dwb-llew2,g05-coflein-cymerau]]",
-])
-
 GROW["ewloe"] = dict(en=[
     "## The battle in the woods",
     "The battle of 1157 was fought in the wood of Cennadlog near Cwnsyllt, Coleshill. For this invasion Henry II called out three knights for every two once thought enough, and in the middle of July his forces gathered in the plains of Chester, while Owain and his sons dug themselves in at Basingwerk.[[cite:g73-barbier-1157,g07-coflein-coleshill,g07-brut-1157]]",

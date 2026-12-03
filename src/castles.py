@@ -151,7 +151,7 @@ add("Q1226281", "welsh", "Gruffudd ap Madog, prince of Powys Fadog", "Gruffudd a
 add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap Gruffudd, Tywysog Cymru", "1273",
     "Built by the Prince of Wales on a ridge above the Severn, with a new Welsh town beside it, in sight of the king’s castle at Montgomery.",
     "Fe’i codwyd gan Dywysog Cymru ar grib uwchben afon Hafren, gyda thref Gymreig newydd wrth ei ymyl, yng ngolwg castell y brenin yn Nhrefaldwyn.",
-    ["person-llywelyn-ap-gruffudd.html"])
+    ["place-dolforwyn.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q1377263", "welsh", "Gruffudd ap Gwenwynwyn, prince of Powys Wenwynwyn", "Gruffudd ap Gwenwynwyn, tywysog Powys Wenwynwyn", "c. 1280s",
     "Y Castell Coch at Welshpool, the red castle (not Castell Coch near Cardiff), built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
     "Y Castell Coch yn y Trallwng (nid Castell Coch ger Caerdydd), a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.",
@@ -190,7 +190,7 @@ add("Q13126920", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys"
 add("Q4667053", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys", "1156",
     "Raised by the Lord Rhys in 1156 to hold the Dyfi against Owain Gwynedd. Llywelyn Fawr later held a council of the princes at Aberdyfi in 1216.",
     "Fe’i codwyd gan yr Arglwydd Rhys yn 1156 i ddal afon Dyfi yn erbyn Owain Gwynedd. Yn ddiweddarach cynhaliodd Llywelyn Fawr gyngor o’r tywysogion yn Aberdyfi yn 1216.",
-    ["person-yr-arglwydd-rhys.html", "person-llywelyn-fawr.html"])
+    ["place-aberdyfi-castle.html", "person-yr-arglwydd-rhys.html", "person-llywelyn-fawr.html", "event-the-council-at-aberdyfi.html"])
 add("Q2713117", "welsh", "Yr Arglwydd Rhys and the princes of Deheubarth", "Yr Arglwydd Rhys a thywysogion Deheubarth", "late 12th–13th century",
     "Welsh tradition holds that Dinefwr was the royal seat of Deheubarth, one of the three chief courts named in the Laws of Hywel Dda.",
     "Yn ôl traddodiad Cymru, Dinefwr oedd prif lys Deheubarth, un o’r tri phrif lys a enwir yng Nghyfraith Hywel Dda.",
@@ -406,7 +406,7 @@ add("Q15262178", "norman", "William FitzMartin", "William FitzMartin", "c. 1191"
     ["place-newport-castle-pembrokeshire.html", "town-newport-pembrokeshire.html"])
 add("Q8027762", "norman", "Wizo the Fleming", "Wizo’r Ffleming", "c. 1110",
     "Llywelyn ab Iorwerth took it in 1220.", "Cipiodd Llywelyn ab Iorwerth ef yn 1220.",
-    ["person-llywelyn-fawr.html"])
+    ["place-wiston-castle.html", "person-llywelyn-fawr.html"])
 add("Q5683760", "norman", "Norman and Flemish lords", "Arglwyddi Normanaidd a Ffleminaidd", "c. 1120",
     "Llywelyn ab Iorwerth burned the town in 1220, but the castle on its rock held.",
     "Llosgodd Llywelyn ab Iorwerth y dref yn 1220, ond daliodd y castell ar ei graig.")
@@ -440,7 +440,7 @@ add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
     ["place-caerleon.html"])
-add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "")
+add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "", ["place-brecon-castle.html"])
 add("Q17743079", "norman", "Norman lords of Bronllys", "Arglwyddi Normanaidd Bronllys", "12th–13th century",
     "A round tower on its motte.", "Tŵr crwn ar ei fwnt.", ["place-bronllys-castle.html"])
 add("Q3402116", "norman", "The de Barri family", "Teulu de Barri", "1100s",
