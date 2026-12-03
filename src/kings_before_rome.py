@@ -9,7 +9,9 @@ import importlib
 import os
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-MODS = [importlib.import_module(os.path.basename(f)[:-3]) for f in sorted(glob.glob(os.path.join(_HERE, "kbr_*.py")))]
+# kbr_*.py: the kings of the Britons (2 Dec 2026); bk_*.py: the other new long reads from the books Ifan sent (3 Dec 2026 on)
+MODS = [importlib.import_module(os.path.basename(f)[:-3]) for _p in ("kbr_*.py", "bk_*.py")
+        for f in sorted(glob.glob(os.path.join(_HERE, _p)))]
 
 STORIES, CITES, WIRE = [], {}, {}
 for _m in MODS:

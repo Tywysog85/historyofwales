@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Empress Helen, the Star Map of West Wales, Linus, the Odyssey and Gerald’s Wales", "Yr Ymerodres Elen, Map Sêr Gorllewin Cymru, Linus, yr Odyseia a Chymru Gerallt",
+     "Eight new long reads in English and Cymraeg: Empress Helen and the True Cross in Wales, the stones and cairns of West Wales that mirror the sky, Linus son of Caradog the first bishop of Rome, the British church that said no to Rome, the Glastonbury grave of 1191, the Odyssey in the Atlantic, the Trojan War of 650 BC and Gerald’s Description of Wales; with longer pages on Nevern, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig and Meurig.",
+     "Wyth erthygl newydd yn Saesneg a Chymraeg: yr Ymerodres Elen a’r Wir Groes yng Nghymru, meini a charneddau Gorllewin Cymru sy’n adlewyrchu’r awyr, Linus fab Caradog esgob cyntaf Rhufain, yr eglwys Frythonig a ddywedodd na wrth Rufain, bedd Glastonbury 1191, yr Odyseia yn yr Iwerydd, Rhyfel Caerdroea 650 CC a Disgrifiad Gerallt o Gymru; gyda thudalennau hwy ar Nanhyfer, Helena, Elen Luyddog, Emrys Wledig, Myrddin, Uthr Bendragon, Tewdrig a Meurig.",
+     "story-empress-helen-true-cross.html"),
     ("2026-12-02", "Iolo Morganwg, Rhodri Mawr, Dewi Sant and the Charm to Gwyn ap Nudd, told in full", "Iolo Morganwg, Rhodri Mawr, Dewi Sant a’r Swyn i Wyn ap Nudd, yn llawn",
      "Longer reads in English and Cymraeg: Iolo the stonemason, bard and Unitarian, from Cowbridge to the Gorsedd; Rhodri Mawr and the court of Merfyn; the kings who came to Dewi’s shrine; and a full introduction to the old charm to Gwyn ap Nudd, from Culhwch and Olwen to Glastonbury Tor.",
      "Darlleniadau hwy yn Saesneg a Chymraeg: Iolo y saer maen, y bardd a’r Undodwr, o’r Bont-faen i’r Orsedd; Rhodri Mawr a llys Merfyn; y brenhinoedd a ddaeth i greirfa Dewi; a chyflwyniad llawn i’r hen swyn i Wyn ap Nudd, o Gulhwch ac Olwen i Ynys Wydrin.",
@@ -2025,6 +2029,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-empress-helen-true-cross.html": ['long-reads/empress-helen-true-cross', 'long-reads/star-map-of-west-wales', 'long-reads/linus-son-of-caradog', 'long-reads/british-church-said-no', 'long-reads/glastonbury-grave-1191', 'long-reads/odyssey-in-the-atlantic', 'long-reads/trojan-war-650-bc', 'long-reads/gerald-description-of-wales', 'towns/nevern', 'places/nanhyfer', 'people/helena', 'people/elen-luyddog', 'people/emrys-wledig', 'people/myrddin', 'people/uthr-bendragon', 'people/tewdrig', 'people/meurig-ap-tewdrig'],
     # every page an announcement names gets its own link (site review, 2 Dec 2026, item 17)
     "person-bridget-bevan.html": ['people/walter-cradock', 'people/huw-morys', 'people/leoline-jenkins', 'people/lewis-evans-mapmaker', 'people/bridget-bevan', 'people/richard-morris', 'people/william-morris-anglesey', 'people/peter-williams', 'places/druids-circle-penmaenmawr', 'places/harolds-stones-trellech', 'places/penrhosfeilw-standing-stones', 'places/castell-collen'],
     "place-carn-menyn-bluestones.html": ['people/richard-clough', 'people/william-herbert-earl-of-pembroke', 'people/roger-williams', 'people/vavasor-powell', 'people/george-owen-henllys', 'people/david-powel', 'people/robert-vaughan-hengwrt', 'people/charles-edwards', 'places/trefignath-chambered-tomb', 'places/lligwy-burial-chamber', 'places/gors-fawr-stone-circle', 'places/carn-menyn-bluestones'],
