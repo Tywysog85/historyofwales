@@ -481,7 +481,7 @@ PHRASES = [
    ("Mae hi’n braf heddiw", "my heen BRAHV HETH-yoo", "It’s a fine day"),
    ("Mae hi’n bwrw glaw", "my heen BOO-roo GLOW", "It’s raining")]),
  ("signs", "Signs you will see", "Arwyddion y byddwch yn eu gweld",
-  "Every road sign in Wales is in both languages. These are the words to look for.", "Mae pob arwydd ffordd yng Nghymru yn y ddwy iaith. Dyma’r geiriau i chwilio amdanynt.",
+  "You’ll often see Cymraeg and English on road signs in Wales. Here are some Welsh words to recognise.", "Fe welwch Gymraeg a Saesneg ar arwyddion ffyrdd yng Nghymru yn aml. Dyma rai geiriau Cymraeg i’w hadnabod.",
   [("Araf", "AR-av", "Slow"),
    ("Ildiwch", "IL-dee-ookh", "Give way"),
    ("Ar agor", "ar AG-or", "Open"),

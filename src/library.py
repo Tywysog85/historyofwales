@@ -824,6 +824,10 @@ CSS = """
 .lib-col p{margin:0 0 1em;line-height:1.75;font-size:1.04rem}
 .lib-col.cym p{font-family:var(--f-body)}
 .lib-col h3{font-family:var(--f-display);font-size:1.2rem;margin:1.6rem 0 .6rem}
+.lib-toc{margin:1rem 0 1.4rem;padding:1rem 1.2rem;border:1px solid var(--edge);border-left:4px solid var(--gold);border-radius:var(--r,12px)}
+.lib-toc h2{font-size:1.2rem;margin:0 0 .4rem}.lib-toc ol{list-style:none;margin:.4rem 0 0;padding:0;columns:2 22rem;column-gap:2rem}
+.lib-toc li{break-inside:avoid;margin:0 0 .45rem}.lib-toc a{color:inherit}.lib-toc-en{display:block;font-size:.9rem;opacity:.85;padding-left:2.2rem}
+.lib-col h3[id]{scroll-margin-top:5rem}
 @media (max-width:900px){
  .js .lib-switch{display:flex}
  .lib-cols{grid-template-columns:minmax(0,1fr);gap:1.6rem}
@@ -1194,6 +1198,36 @@ PART_NOTES = {
 }
 
 
+_ROMAN = re.compile(r"<h3( lang=\"en\")?>([IVXLC]+)\. ([^<]+)</h3>")
+
+
+def _roman(r):
+    v = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+    return sum(-v[x] if i + 1 < len(r) and v[x] < v[r[i + 1]] else v[x] for i, x in enumerate(r))
+
+
+def poem_toc(cym_html, eng_html):
+    """A part holding numbered poems (Dafydd ap Gwilym 47-86 first) gets a contents list of its own, and every poem a
+    lasting link: #poem-47 for the Welsh, #poem-47-en for the English (site check, 3 Dec 2026, item 5).
+    Returns (contents html, Welsh column html, English column html); no contents under 5 numbered poems."""
+    found = _ROMAN.findall(cym_html)
+    if len(found) < 5:
+        return "", cym_html, eng_html
+    en_t = {r: t for _, r, t in _ROMAN.findall(eng_html)}
+    def tag(html, suf):
+        return _ROMAN.sub(lambda m: f'<h3{m.group(1) or ""} id="poem-{_roman(m.group(2))}{suf}">{m.group(2)}. {m.group(3)}</h3>', html)
+    rows = ""
+    for _, r, t in found:
+        n = _roman(r)
+        en = en_t.get(r)
+        rows += (f'<li><a href="#poem-{n}"><b>{n}</b> · {r}. <span lang="cy">{t}</span></a>'
+                 + (f' <a class="lib-toc-en" href="#poem-{n}-en" lang="en">{en}</a>' if en else "") + "</li>")
+    toc = (f'<nav class="lib-toc" id="poems" aria-label="Poems in this part‖Cerddi’r rhan hon"><h2>{bi("Poems in This Part", "Cerddi’r Rhan Hon")}</h2>'
+           f'<p class="muted">{bi("Each poem has its own link to share in class: open a poem from this list and copy the address.", "Mae gan bob cerdd ei dolen ei hun i’w rhannu yn y dosbarth: agorwch gerdd o’r rhestr hon a chopïwch y cyfeiriad.")}</p>'
+           f'<ol>{rows}</ol></nav>')
+    return toc, tag(cym_html, ""), tag(eng_html, "-en")
+
+
 def chapter_page(b, k):
     c = b["chapters"][k]
     hero, section = g["hero"], g["section"]
@@ -1201,10 +1235,11 @@ def chapter_page(b, k):
     lab_cy = c.get("labCy") or b.get("labCy") or ("Cymraeg", "Y Gymraeg")
     lab_en = c.get("labEn") or b.get("labEn") or ("The English of " + b.get("translator", "Lady Charlotte Guest"), "Saesneg " + b.get("translatorCy", "yr Arglwyddes Charlotte Guest"))
     cols = ""
+    toc, cym_h, eng_h = poem_toc(_paras(cym, c.get("lang", "cy")) if cym else "", _paras(eng) if eng else "")
     if cym:
-        cols += f'<div class="lib-col cym" lang="{c.get("lang", "cy")}"><h2>{bi(*lab_cy)}</h2>{_paras(cym, c.get("lang", "cy"))}</div>'
+        cols += f'<div class="lib-col cym" lang="{c.get("lang", "cy")}"><h2>{bi(*lab_cy)}</h2>{cym_h}</div>'
     if eng:
-        cols += f'<div class="lib-col eng" lang="en"><h2>{bi(*lab_en)}</h2>{_paras(eng)}</div>'
+        cols += f'<div class="lib-col eng" lang="en"><h2>{bi(*lab_en)}</h2>{eng_h}</div>'
     switch = ""
     if cym and eng:
         o_en, o_cy = ("Latin", "Lladin") if c.get("lang") == "la" else ("Welsh", "Cymraeg")
@@ -1216,7 +1251,9 @@ def chapter_page(b, k):
     note += scan_note(c)
     if (b["id"], c["id"]) in PART_NOTES:
         note += f'<p class="lib-cover">{bi(*PART_NOTES[(b["id"], c["id"])])}</p>'
-    body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'
+    contents = (f'<a class="btn" href="#poems">{bi("Poems in this part", "Cerddi’r rhan hon")} ↓</a> <a class="btn" href="library-{b["id"]}.html">{bi("All parts of the book", "Holl rannau’r llyfr")} →</a>' if toc
+                else f'<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a>')
+    body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}{contents}</p>{toc}'
             f'{switch}<div class="lib-cols{"" if cym and eng else " one"}">{cols}</div>{editions(b, c)}</div></section>')
     chs = b["chapters"]
     prev_c, next_c = (chs[k - 1] if k > 0 else None), (chs[k + 1] if k + 1 < len(chs) else None)

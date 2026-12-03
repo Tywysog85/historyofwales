@@ -30,9 +30,9 @@ NEWS = [
      "Darlleniadau deg munud yn Saesneg a Chymraeg: William Williams Pantycelyn a’i wraig Mary, Meddygon Myddfai, Ivor Allchurch, Philip Jones Griffiths, George Herbert, Tom Ellis, Pentre Ifan, a Jemima Nicholas a phobl Pencaer yn 1797; gyda chyflwyniadau llawn i farwnadau Cynddelw i Gadwallon ac Einion Clud, Angar Cyfyndawd o Lyfr Taliesin, a cherdd Madog ap Gwallter ar eni Crist.",
      "person-pantycelyn.html"),
     ("2026-12-03", "Dafydd ap Gwilym’s poems 47 to 86 in English", "Cerddi 47 i 86 Dafydd ap Gwilym yn Saesneg",
-     "In the Library, poems XLVII to LXXXVI of Dafydd ap Gwilym in the book of 1789, the poems to Morfudd, the mist, the hare and the jealous husband among them, now have a new English translation beside the Welsh, line by line.",
-     "Yn y Llyfrgell, mae gan gerddi XLVII hyd LXXXVI Dafydd ap Gwilym yn llyfr 1789, gan gynnwys y cerddi i Forfudd, y niwl, yr ysgyfarnog a’r gŵr eiddig, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
-     "library-barddoniaeth-dafydd-ab-gwilym.html"),
+     "In the Library, poems XLVII to LXXXVI of Dafydd ap Gwilym in the book of 1789, the poems to Morfudd, the mist, the hare and the jealous husband among them, now have a new English translation beside the Welsh text, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi XLVII hyd LXXXVI Dafydd ap Gwilym yn llyfr 1789, gan gynnwys y cerddi i Forfudd, y niwl, yr ysgyfarnog a’r gŵr eiddig, gyfieithiad Saesneg newydd wrth ochr y testun Cymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym-cerddi-47-86.html"),
     ("2026-12-03", "The Symbols of Wales, each with its own story", "Symbolau Cymru, pob un â’i hanes ei hun",
      "Eight new long reads in English and Cymraeg: the leek and St David, the daffodil, the Welsh harp, lovespoons, the Mari Lwyd, the Welsh costume and Lady Llanover, the male voice choirs and Calennig; and the Latin lawbooks of Hywel Dda, with fuller pages for the Books of Cyfnerth and Blegywryd.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg: y genhinen a Dewi Sant, y genhinen Bedr, y delyn, llwyau caru, y Fari Lwyd, y wisg Gymreig ac Arglwyddes Llanofer, y corau meibion a’r Calennig; a llyfrau cyfraith Lladin Hywel Dda, gyda thudalennau llawnach i Lyfr Cyfnerth a Llyfr Blegywryd.",
@@ -2085,6 +2085,12 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    # a key "YYYY-MM-DD|link" belongs to that day's line only; a plain link key serves every line with that link that has
+    # no dated key of its own (site check, 3 Dec 2026: two lines sharing a link showed the older line's list)
+    "2026-12-03|place-caerffili.html": ['3d/caerphilly', 'places/caerffili'],
+    "2026-12-03|place-harlech.html": ['3d/harlech', 'places/harlech'],
+    "2026-12-03|person-pantycelyn.html": ['people/pantycelyn', 'people/meddygon-myddfai', 'people/ivor-allchurch', 'people/philip-jones-griffiths', 'people/george-herbert', 'people/tom-ellis', 'places/pentreifan', 'people/jemima-nicholas', 'battles/fishguard-the-last-invasion', 'texts/cynddelw-marwnad-cadwallon', 'texts/cynddelw-marwnad-einion', 'texts/angar-cyfyndawd', 'texts/geni-crist'],
+    "2026-12-03|person-gruffudd-ap-cynan.html": ['people/gruffudd-ap-cynan', 'people/rhys-ap-tewdwr', 'people/gruffudd-ap-rhys', 'people/nest', 'people/maredudd-ab-owain', 'people/hywel-ab-owain', 'people/idwal-foel', 'people/owain-ap-hywel', 'people/harri-tudur', 'people/lloyd-george', 'people/camber', 'people/caratacus'],
     "story-mari-lwyd.html": ['long-reads/the-leek', 'long-reads/the-daffodil', 'long-reads/the-welsh-harp', 'long-reads/lovespoons', 'long-reads/mari-lwyd', 'long-reads/welsh-costume', 'long-reads/male-voice-choirs', 'long-reads/calennig', 'long-reads/latin-lawbooks', 'texts/llyfr-cyfnerth', 'texts/llyfr-blegywryd'],
     "story-empress-helen-true-cross.html": ['long-reads/empress-helen-true-cross', 'long-reads/star-map-of-west-wales', 'long-reads/linus-son-of-caradog', 'long-reads/british-church-said-no', 'long-reads/glastonbury-grave-1191', 'long-reads/odyssey-in-the-atlantic', 'long-reads/trojan-war-650-bc', 'long-reads/gerald-description-of-wales', 'towns/nevern', 'places/nanhyfer', 'people/helena', 'people/elen-luyddog', 'people/emrys-wledig', 'people/myrddin', 'people/uthr-bendragon', 'people/tewdrig', 'people/meurig-ap-tewdrig'],
     # every page an announcement names gets its own link (site review, 2 Dec 2026, item 17)

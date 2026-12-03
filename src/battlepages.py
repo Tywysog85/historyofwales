@@ -107,6 +107,10 @@ def age_of(b):
     return "today"
 
 
+# Battles known only from local tradition: their result badge (Ifan, 3 Dec 2026, site check item 14)
+LOCAL_TRADITION = {"stalling": ("Welsh victory in local tradition", "Buddugoliaeth Gymreig yn nhraddodiad yr ardal")}
+
+
 def evidence_kind(b):
     """How we know (EDITORIAL.md, Evidence labels): Rome's wars from Tacitus are recorded; the battles of the Welsh Annals
     and the early Brut are early chronicle; later ones are recorded."""
@@ -425,8 +429,11 @@ def battle_page(b, have):
     long = BL.LONG.get(b["id"])
     h = href(b["id"])
 
-    meta = [f'<span>{bi(b["dEn"], b["dCy"])}</span>', f'<a href="era-{age}.html">{bi(era["en"], era["cy"])}</a>',
-            f'<span class="bt-k bt-{b["win"]}">{bi(*WIN[b["win"]])}</span>', EVID.tag(evidence_kind(b), bi)]
+    meta = [f'<span>{bi(b["dEn"], b["dCy"])}</span>', f'<a href="era-{age}.html">{bi(era["en"], era["cy"])}</a>']
+    if b["id"] in LOCAL_TRADITION:   # Ifan, 3 Dec 2026: known from local tradition, so the badge says so in place of "recorded"
+        meta.append(f'<span class="bt-k bt-{b["win"]}">{bi(*LOCAL_TRADITION[b["id"]])}</span>')
+    else:
+        meta += [f'<span class="bt-k bt-{b["win"]}">{bi(*WIN[b["win"]])}</span>', EVID.tag(evidence_kind(b), bi)]
     if place:
         meta.append(f'<a href="place-{place["id"]}.html">{bi(place["en"], place["cy"])}</a>')
     if ev:

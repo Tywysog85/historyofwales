@@ -46,6 +46,10 @@ STATUS = {
     "slate-museum": dict(status=("Closed for redevelopment; check Museum Wales for reopening updates",
                                  "Ar gau i’w hailddatblygu; gwiriwch Amgueddfa Cymru am newyddion am ailagor"),
                          url="https://museum.wales/slate/", checked=("30 November 2026", "30 Tachwedd 2026")),
+    # site check, 3 Dec 2026: the castle is closed while its wooden access bridge is replaced
+    "caerffili": dict(status=("Closed for bridge replacement from 30 November 2026; reopening planned for Easter 2027. Check Cadw for the confirmed date",
+                              "Ar gau i newid y bont o 30 Tachwedd 2026; bwriedir ailagor erbyn y Pasg 2027. Gwiriwch Cadw am y dyddiad pendant"),
+                      url="https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle", checked=("3 December 2026", "3 Rhagfyr 2026")),
 }
 
 
