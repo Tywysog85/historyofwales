@@ -290,6 +290,7 @@ PAGE = {
     "daily.html": "g:land-llyn-ogwen",
     "today.html": "g:land-llyn-ogwen",
     "whatsnew.html": "g:place-senedd",
+    "wales-today.html": "g:place-senedd",
     "about.html": "g:place-library",
     "accessibility.html": "g:place-library",
     "forum.html": "g:place-senedd",   # the forum: the debating chamber of Wales (src/forum.py)
