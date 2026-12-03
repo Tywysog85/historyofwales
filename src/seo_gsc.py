@@ -1002,7 +1002,7 @@ T12 = {
     "person-catherine-zeta-jones.html": "Catherine Zeta-Jones: Her Swansea Family and Her Oscar",
     "person-ernest-jones.html": "Ernest Jones: The Gowerton Doctor Who Saved Freud in 1938",
     "era-industrial.html": "Industrial Wales, 1800–1914: Iron, Coal, Slate and Chapel",
-    "laws.html": "The Laws of Hywel Dda: Cyfraith Hywel, the Old Welsh Law",
+    "laws.html": "Cyfraith Hywel: Medieval Welsh Law & Manuscripts (c. 940–1543)",   # Ifan, 3 Dec 2026 (the site ending drops: over 65 characters)
     "wales-in-10.html": "The History of Wales in 10 Minutes: The Whole Story, Short",
     "battle-cuneddas-sons-drive-out-the-irish.html": "Cunedda’s Sons Drive the Irish Out of Gwynedd, c. AD 450",
     # the screenshot pages of 29 Nov that were already ten minutes long
@@ -1025,7 +1025,7 @@ D12 = {
     "town-llanover.html": "Augusta Hall, Lady Llanover, made her home here a centre of Welsh life in the 1800s: a Welsh-speaking household with its own harpist and the triple harp.",
     "place-penrhyn.html": "A vast neo-Norman castle near Bangor, built in 1820–37 on slate and sugar money. Its story is also the story of the quarrymen of Bethesda.",
     "town-holt.html": "The Roman legion at Chester made its tiles and pottery by the Dee at Holt. Its castle was built after 1282, and its medieval bridge still crosses the river.",
-    "laws.html": "Cyfraith Hywel, the Laws of Hywel Dda: the gathering at Whitland, the three lawbooks, galanas and sarhaed, the king’s court, women and marriage, and land.",
+    "laws.html": "Explore Cyfraith Hywel (medieval Welsh law): Hywel Dda at Whitland, galanas and sarhaed, women's legal rights, Peniarth MS 28, and primary sources.",   # Ifan, 3 Dec 2026
     "event-owain-writes-to-scotland-and-ireland.html": "In 1401 Owain Glyndŵr writes to Robert III of Scotland as a cousin, both of the line of Brutus, and to the lords of Ireland, asking them to stand with Wales.",
     "book-yny.html": "The first book printed in Welsh, 1546, by Sir John Price of Brecon: the alphabet, a calendar, the Creed, the Lord’s Prayer and the Ten Commandments.",
     "town-talley.html": "The Lord Rhys founded an abbey at Talley in the 1180s for the White Canons, the only house of their order in Wales, between the two lakes of the village.",

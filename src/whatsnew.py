@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Cyfraith Hywel: the judges of Wales and the law after the conquest", "Cyfraith Hywel: ynadon Cymru a’r gyfraith wedi’r goncwest",
+     "The big page on the Laws of Hywel Dda grows by two chapters: the learned judges of the north and the landowner judges of the south, and how the law of Hywel outlived the princes, from the Statute of Rhuddlan in 1284 to the last case in 1540; with more on a wife’s right to leave, family land and the manuscripts.",
+     "Mae’r dudalen fawr ar Gyfreithiau Hywel Dda yn tyfu o ddwy bennod: ynadon dysgedig y gogledd a thirfeddianwyr-ynadon y de, a sut y goroesodd cyfraith Hywel y tywysogion, o Statud Rhuddlan yn 1284 hyd yr achos olaf yn 1540; gyda mwy am hawl gwraig i adael, tir y teulu a’r llawysgrifau.",
+     "laws.html#judges"),
     ("2026-12-03", "Twelve more castles, each a full page", "Deuddeg castell arall, pob un yn dudalen lawn",
      "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Dafydd ap Gruffudd’s Caergwrle, Ewloe, Dolforwyn, Aberdyfi and the council of 1216, Cefnllys, Gwrych, Hay, Margam Castle, Morgraig, Morlais, Wiston and Brecon.",
      "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Caergwrle Dafydd ap Gruffudd, Ewlo, Dolforwyn, Aberdyfi a chyngor 1216, Cefnllys, Gwrych, y Gelli Gandryll, Castell Margam, Morgraig, Morlais, Cas-wis ac Aberhonddu.",
