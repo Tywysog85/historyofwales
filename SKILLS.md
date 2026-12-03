@@ -90,3 +90,6 @@ Meshopt QUANTIZE mode without `quantize()`/`reorder()`, `VertexLayout.SEPARATE`,
 
 ### Listen runs that stop partway (2 Dec 2026)
 Files a stopped paid run already made: on the PC move the pairs (`.m4a` + `.json`) from the clone's `listen_out` to `listen_out_saved`; `make_listen.py` reuses any whose words and voice still match, free. `"just"` entries can name one language (`"arthur:cy"`). ffmpeg now runs with `-nostdin` and a 15-minute limit, falling back to a limiter (one file hung in loudnorm for over an hour).
+
+### Coflein and Cadw texts by script (3 Dec 2026)
+Coflein: open any coflein.gov.uk page in the built-in browser, then `fetch('/en/sites/<NPRN>')` (and `/en/search?term=...`) from the page with the JS tool, parse with DOMParser, keep the text from "Title" to "ResourcesDownload". Cadw listed-building texts come straight from `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=<Cadw ref>` (plain curl works); scheduled-monument texts from AncientMonuments.uk. Dictionary of Welsh Biography ids follow `s-SURN-FIR-<birth year>` (first 4 letters of surname, 3 of first name); same id on biography.wales (en) and bywgraffiadur.cymru (cy).
