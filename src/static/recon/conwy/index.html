@@ -105,7 +105,7 @@ THE SOFTWARE.
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
 <p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Conwy Castle in about 1290</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
-<p style="margin:10px 0 14px;font-size:.85rem">About 50 MB to load: best on Wi-Fi.</p>
+<p style="margin:10px 0 14px;font-size:.85rem">About 87 MB to load: best on Wi-Fi.</p>
 <p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/conwy" style="color:#edca90">← Conwy Castle in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
 </div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Conwy Castle. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
@@ -138,21 +138,30 @@ THE SOFTWARE.
   <h2 id="notes-title">Reconstruction notes</h2>
   <p>The steep hall roof represents the early phase before the fourteenth-century works. The East Barbican’s lost gateway, stair and landing and the individual plots within the town are reconstructed.</p>
   <p>Conwy’s castle and walls were substantially complete by 1287. This model depicts the early castle around 1290, with roofed buildings and a working riverside approach.</p>
-  <p>The eight towers, wards, hall and apartment ranges and the town-wall circuit follow recorded plans. Roofs, glazing, surface finishes and the lost water gate are interpreted. The timber houses, fenced gardens, quay and boats suggest how the borough and waterfront could have looked.</p>
+  <p>The eight towers, wards, hall and apartment ranges and the town-wall circuit follow recorded plans. Roofs, glazing, surface finishes and the lost water gate are interpreted. The timber houses, plots, quay and boats illustrate the borough and waterfront. The west front at St Mary’s retains abbey fabric. The bellcote, short crossing arms and graves reconstruct an uncertain early parish phase. The present south transept belongs to the fourteenth century.</p>
+  <p>Before Edward’s castle and borough, the princes of Gwynedd held court at Aberconwy. Llywelyn Fawr gave the abbey its charter. The stone coffin traditionally identified as his is now in St Grwst’s Church, Llanrwst.</p>
+  <p>On Good Friday 1401, Rhys and Gwilym ap Tudur, cousins of Owain Glyndŵr, seized Conwy Castle while much of its garrison was at church. They held it until June, nearly three months.</p>
+  <p>Traces of the castle’s white lime render survive. The three single-light windows by Llywelyn’s Tower are recorded fabric. The garden’s outline, individual houses’ thatch and the figures are reconstructions.</p>
   <ul>
     <li><a href="https://cadw.gov.wales/sites/default/files/2019-05/Castles%20and%20Town%20Walls%20of%20King%20Edward%20-%20MP%20-%20ENG.pdf#page=182" target="_blank" rel="noopener">Cadw management plan and ground plans</a></li>
     <li><a href="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3250" target="_blank" rel="noopener">Cadw castle building record</a></li>
     <li><a href="https://coflein.gov.uk/en/sites/95280" target="_blank" rel="noopener">Royal Commission record of the town walls</a></li>
+    <li><a href="https://cadw.gov.wales/more-about-castell-conwy">Cadw on the white castle</a></li>
+    <li><a href="https://coflein.gov.uk/en/sites/303129">Coflein on the hall and its three windows</a></li>
+    <li><a href="https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-1656-1%2Fdissemination%2Fpdf%2Fkirkdale1-279145_1.pdf#page=62">The accounts for Eleanor’s turf garden</a></li>
+    <li><a href="https://coflein.gov.uk/en/sites/55093">The stone coffin at Llanrwst</a></li>
+    <li><a href="https://orca.cardiff.ac.uk/id/eprint/119115/1/08%20Dylan%20Foster%20Evans-DFE.pdf#page=32">Walter of Guisborough’s wine story</a></li>
+    <li><a href="https://owain-glyndwr.wales/uprising/sieges.html">The Tudur brothers at Conwy in 1401</a></li>
   </ul>
 </dialog>
-<script type="application/octet-stream" id="model-data" data-parts="3"></script>
+<script type="application/octet-stream" id="model-data" data-parts="5"></script>
 <script type="application/octet-stream" id="sky-data" data-parts="1"></script>
 <script>
 /* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
    tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
 (function () {
-  var V = "540ab5ac30", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  var V = "7f78e83583", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
   async function go() {
     if (gate) gate.remove();
     try {

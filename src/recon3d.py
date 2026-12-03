@@ -172,6 +172,32 @@ RECONS = [
                 "https://www.academia.edu/28394643/_Cistercian_Cloisters_in_England_and_Wales_Journal_of_the_British_Archaeological_Association_159_2006_131_207"),
                ("Strata Florida Archaeology Field School, 2025 excavation report",
                 "https://www.strataflorida.org.uk/uploads/1/4/1/7/141719033/sfafs_excavation_2025_-_interim_report_-_v2_-compressed.pdf")]),
+    dict(id="dryslwyn", place="dryslwyn", era="medieval", mb=67,
+         title=("Dryslwyn Castle in May 1287", "Castell Dryslwyn ym mis Mai 1287"),
+         card=("Cross the Tywi ford and climb through the ridge town into Dryslwyn, castle of the princes of Deheubarth, in May 1287.",
+               "Croeswch ryd Tywi a dringo drwy’r dref ar y grib i Ddryslwyn, castell tywysogion Deheubarth, ym mis Mai 1287."),
+         about=[
+             ("I made this 3D reconstruction of Dryslwyn myself. It shows the castle in May 1287, while Rhys ap Maredudd, of the line of "
+              "the Lord Rhys, still held it, a month before he rose for the freedom of Deheubarth. You can cross the ford over the Tywi, "
+              "walk up the street of the walled town on the ridge, and go through the outer and middle wards to the lord’s inner ward, "
+              "with its round keep, chapel and great hall.",
+              "Gwnes i’r ailgread 3D hwn o Ddryslwyn fy hun. Mae’n dangos y castell ym mis Mai 1287, tra oedd Rhys ap Maredudd, o linach "
+              "yr Arglwydd Rhys, yn dal i’w gadw, fis cyn iddo godi dros ryddid Deheubarth. Gallwch groesi’r rhyd dros Dywi, cerdded i "
+              "fyny stryd y dref gaerog ar y grib, a mynd drwy’r beili allanol a’r beili canol i ward fewnol yr arglwydd, gyda’i "
+              "gorthwr crwn, ei gapel a’i neuadd fawr."),
+             ("The round keep, the inner gate and the ranges round the three wards follow Chris Caple’s excavations of 1980 to 1995, and "
+              "the ridge and the floodplain follow modern surveys. The great hall is shown with the extra storey it gained in the 1280s. "
+              "The height of the town wall, its gates and the homes inside it, the colours, banners, stairs, roofs and furnishings, "
+              "and the course of the river are my reconstruction.",
+              "Mae’r gorthwr crwn, y porth mewnol a’r adeiladau o amgylch y tair ward yn dilyn cloddiadau Chris Caple rhwng 1980 a 1995, "
+              "ac mae’r grib a gorlifdir Tywi yn dilyn arolygon modern. Dangosir y neuadd fawr gyda’r llawr ychwanegol a gafodd yn y "
+              "1280au. Fy ailgread i yw uchder mur y dref, ei phyrth a’r cartrefi o’i mewn, y lliwiau, y baneri, y grisiau, y toeau a’r "
+              "dodrefn, a chwrs yr afon."),
+         ],
+         srcs=[("Cadw, Castell Dryslwyn", "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn"),
+               ("Cadw, listed building record 10934", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10934"),
+               ("Siân Rees and Chris Caple, the Cadw guide to Dinefwr and Dryslwyn, at Castles of Wales", "https://www.castlewales.com/dryslwyn.html"),
+               ("The figures adapt Lee Perry-Smith’s Infinite 3D Head Scan (CC BY 3.0)", "https://creativecommons.org/licenses/by/3.0/")]),
     dict(id="cwmhir", place="cwmhir", era="medieval", mb=80, group="abbey",
          title=("Abbey Cwmhir in 1282", "Abaty Cwm-hir yn 1282"),
          card=("Walk into the great nave of Abbey Cwmhir, fourteen bays long, in the summer of 1282, the year Llywelyn ap Gruffudd was killed.",
