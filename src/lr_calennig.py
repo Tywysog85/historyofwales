@@ -221,7 +221,7 @@ STORY = dict(id="calennig", era="revival", art="book", mins=10, figs={},
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {
-    "calennig": dict(cy_slug="calennig", picture="g:anci-carn-ingli",
+    "calennig": dict(cy_slug="calennig", picture="c:Cwm Gwaun, from above Cwm Bach - geograph.org.uk - 2979964.jpg",
         related=["cottages", "welsh-longhouse", "the-welsh-harp"],
         subjects=[], dwb=[],
         refs=[(_B, "Trefor M. Owen", "Welsh Folk Customs", "National Museum of Wales, Cardiff, 1959",
