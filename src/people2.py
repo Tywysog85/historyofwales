@@ -74,6 +74,8 @@ import people2p as _PP
 ALL = ALL + _PP.PEOPLE  # Stuart-age lives, Dictionary research of 2 December 2026 (src/people2p.py)
 import people2q as _Q
 ALL = ALL + _Q.PEOPLE  # eighteenth-century awakening, Dictionary research of 2 December 2026 (src/people2q.py)
+import people2s as _S
+ALL = ALL + _S.PEOPLE  # poets of the Gwyneddigion age, Dictionary research of 3 December 2026 (src/people2s.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]
