@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Dryslwyn Castle in 3D", "Castell Dryslwyn mewn 3D",
+     "My 3D Dryslwyn of May 1287 is new: cross the Tywi ford, climb through the walled town on the ridge and go up through three wards to the round keep, the chapel and the great hall of the princes of Deheubarth. This is the castle Rhys ap Maredudd held a month before he rose for the freedom of Deheubarth.",
+     "Mae fy Nryslwyn 3D ym mis Mai 1287 yn newydd: croeswch ryd Tywi, dringwch drwy’r dref gaerog ar y grib ac i fyny drwy dair ward i’r gorthwr crwn, y capel a neuadd fawr tywysogion Deheubarth. Dyma’r castell a gadwai Rhys ap Maredudd fis cyn iddo godi dros ryddid Deheubarth.",
+     "place-dryslwyn.html"),
+    ("2026-12-03", "Conwy Castle in 3D, finished", "Castell Conwy mewn 3D, wedi’i orffen",
+     "My 3D Conwy of about 1290 is finished: the castle white with lime render, Queen Eleanor’s garden by the Water Gate, the Great Hall bending with the rock, the walled town, and Llywelyn’s Hall, the hall of the princes of Gwynedd that stood against the town wall.",
+     "Mae fy Nghonwy 3D tua 1290 wedi’i orffen: y castell yn wyn dan wyngalch, gardd y Frenhines Eleanor wrth Borth y Dŵr, y Neuadd Fawr yn plygu gyda’r graig, y dref gaerog, a Neuadd Llywelyn, neuadd tywysogion Gwynedd a safai yn erbyn mur y dref.",
+     "place-conwy.html"),
     ("2026-12-03", "Caerphilly Castle in 3D, new and finished", "Castell Caerffili mewn 3D, newydd a gorffenedig",
      "My 3D Caerphilly of about 1326 is new: the two rings of walls on the castle island, the great gatehouses, the Great Hall being made new, the western island and the dams and lakes that held every approach under water. This is the castle raised to hold back Llywelyn ap Gruffudd, who burned the first works here in 1270, and which Llywelyn Bren besieged in his rising of 1316.",
      "Mae fy Nghaerffili 3D tua 1326 yn newydd: dau gylch y muriau ar ynys y castell, y pyrth mawr, y Neuadd Fawr yn cael ei gwneud o’r newydd, yr ynys orllewinol a’r argaeau a’r llynnoedd a gadwai bob ffordd i mewn dan ddŵr. Dyma’r castell a godwyd i ddal Llywelyn ap Gruffudd yn ôl, a losgodd y gwaith cyntaf yma yn 1270, ac y bu Llywelyn Bren yn gwarchae arno yn ei wrthryfel yn 1316.",
