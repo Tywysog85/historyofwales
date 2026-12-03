@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### Daily check: reuse same-day numbers (3 Dec 2026)
+If the PC already sent stats earlier the same day (e.g. for a stats question), use those notes for the 5:41 PM run instead of asking it again; GoatCounter `pages` are 30-day totals, so take new pages from Search Console `pages_last_2_days`.
 - **add_recon.py circular import (3 Dec 2026):** `python3 tools/add_recon.py` now dies importing `routes` (kings_before_rome ↔ refs loop). Run it as `python3 -c "import sys,runpy;sys.path.insert(0,'src');import refs,routes;sys.argv=['tools/add_recon.py','<outputs>','<id>'];runpy.run_path('tools/add_recon.py',run_name='__main__')"`. With no preview jpg in his outputs, copy the old `poster.webp` back, then retake it with `tools/recon_poster.js`.
 ### Short old poems get an intro placed with `at=` (3 Dec 2026)
 For a texts/ page under 660 words, Ifan said yes (3 Dec) to a full companion intro anyway: `INTRO[id]=dict(en,cy,at=N)` in `src/textintro_ten_*.py`, N = the line after the page's "The poet" note, so the intro sits before the poem and any later "The whole poem" add-on. Take the page out of `src/short_reads_known.txt`.
