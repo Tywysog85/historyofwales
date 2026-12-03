@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 - **Page title/description overrides win over page() (3 Dec 2026):** `src/seo_gsc.py` (`T12`/`D12` and friends) replaces the `<title>` and description you pass to `page()`; to change a title Ifan asks for, edit it there. Page-specific cite entries can live in the page's own module as `CITES` and be registered at the bottom of `src/cites.py` (`S.update`), as done for `src/laws.py`.
+- **Castle pins on a shire map, and a search title for a new long read (3 Dec 2026):** `src/bk_llywelyn_conquest.py` reuses `lawsacts._svg()` for shaded shires and adds pins by projecting latitude/longitude with `src/geo/map.json` (`x=(lon-minx)*k*sc`, `y=(maxy-lat)*sc`, same drawing as `la.json`); hook in build.py beside the Laws map. A new long read with no entry in `src/seo_gsc.py` `T`/`TC` gets only its first words as `<title>`: add one. STORY `about=[...]` now adds schema.org `about` to its Article data.
 ### PC photos job refused by Remote Control (3 Dec 2026)
 The PC's Remote Control safety check may refuse to run `pc-fetch.ps1` from a thread's instructions. Push `tools/pc_jobs.json` (`"do": ["photos"]`) instead: the PC's 20-minute task fetches and pushes the pictures without asking Ifan.
 

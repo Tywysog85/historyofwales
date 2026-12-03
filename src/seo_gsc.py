@@ -7,6 +7,7 @@ Batch 1: every page seen 5+ times in the week to 22 Nov 2026 (notes/searchconsol
 """
 
 T = {   # English search titles
+    "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd and the Edwardian Conquest of Wales (1258–1284)",
     "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1536 and 1543: How Wales Lost Its Law",
     "event-tonypandy-riots.html": "Tonypandy Riots 1910: the Rhondda Miners Who Stood Firm",
     "event-wales-beat-the-all-blacks-1953.html": "Wales 13–8 All Blacks, 1953: the Last Win at Cardiff Arms Park",
@@ -126,6 +127,7 @@ D = {   # English search descriptions
 }
 
 TC = {   # Welsh search titles (the name people type first)
+    "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd a Choncwest Edwardaidd Cymru (1258–1284)",
     "story-laws-in-wales-acts.html": "Y Deddfau Uno 1536 a 1543: sut collodd Cymru ei chyfraith",
     "town-port-eynon.html": "Port Eynon (Porth Einon), Gŵyr: hanes y pentref",
     "town-aberdare.html": "Hanes Aberdâr (Aberdare): Athen Cymru",
