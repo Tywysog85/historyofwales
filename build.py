@@ -153,6 +153,7 @@ import iron as IRON  # noqa: E402  (Iron and tinplate: its reading list)
 REF.REFS.update(IRON.REFS)
 import bluebooks as BB  # noqa: E402  (The Blue Books of 1847: its reading list)
 REF.REFS.update(BB.REFS)
+import bk_llywelyn_conquest as LLC  # noqa: E402  (Llywelyn ap Gruffudd and the Edwardian conquest: its two maps)
 import lawsacts as LWA  # noqa: E402  (Law and union: the Laws in Wales Acts, its reading list and its map)
 REF.REFS.update(LWA.REFS)
 import civilwar as CW  # noqa: E402  (The Civil War in Wales: its reading lists)
@@ -2497,7 +2498,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no"]),
-    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
+    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "was-iolo-a-forger", "coelbren", "peniarth-28-and-the-four-ancient-books", "topic-music", "trail-song", "gerald-description-of-wales"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
@@ -2963,6 +2964,8 @@ def story_page(x, i):
         x["figs"]["map"] = MR.merthyr_map(pin_parts, e, bi)
     if x["id"] == "laws-in-wales-acts":  # the before-and-after map of the Principality, the March and the thirteen shires (src/lawsacts.py)
         x["figs"] = dict(x["figs"], maps=LWA.maps(bi, e))
+    if x["id"] == "llywelyn-and-the-conquest":  # the 1267 and 1284 maps with Edward I's castles (src/bk_llywelyn_conquest.py)
+        x["figs"] = dict(x["figs"], maps=LLC.maps(bi, e))
     if x["id"] == "eisteddfod":  # the map and the year-by-year table of the National's homes (src/eisteddfod.py)
         x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
@@ -2982,6 +2985,8 @@ def story_page(x, i):
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
             + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+    if x.get("about"):  # the subjects a long read is about, for search engines (STORY about=[...])
+        ld["about"] = [{"@type": "Thing", "name": n} for n in x["about"]]
     if refs_ld(x["id"]):
         ld["citation"] = refs_ld(x["id"])
     listen_js = f'<script src="listen.js?v={_static_fp("listen.js")}" defer></script>\n' if LSN.has_audio(x) else ""
@@ -4643,6 +4648,7 @@ def wales_in_10_page():
 style += read("wales10.css")
 style += read("thennow.css")  # then and now sliders (src/thennow.py)
 style += LWA.CSS  # the before-and-after map of the Laws in Wales Acts long read (src/lawsacts.py)
+style += LLC.CSS  # the castle pins on the Llywelyn and the conquest maps (src/bk_llywelyn_conquest.py)
 
 
 # ---------- kings and princes (src/royal.py) ----------
