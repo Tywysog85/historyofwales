@@ -96,6 +96,7 @@ What's New key `"YYYY-MM-DD|link"` splits one day's line; poem contents for libr
 - Woven pages: `src/woven_<batch>.py` `WOVEN["kind:key"]`, start with `python3 tools/page_lines.py <kind> <key>`. Town top-up keys `"town:town-<slug>"`.
 - Titles: `src/seo_gsc.py` overrides `page()`. Footer support card `SUP.foot_card()`. Shire maps with pins: `src/bk_llywelyn_conquest.py`.
 - "Minute read" label counts story words only (`minutes()` in `person_long`/`event_long`/`battle_long`): 10+ needs ~2,100 story words.
+- Pasted draft on a page that exists (Bruts, 3 Dec): grow the old long read, don't duplicate. `src/seo_gsc.py` already holds keys for many pages: grep first and edit that key, as a new key higher in the same dict is silently overridden.
 
 ### PC jobs and research (2–3 Dec 2026)
 - Remote Control may refuse `pc-fetch.ps1`: push `tools/pc_jobs.json` (`"do": ["photos"]`) instead. It may also shorten Commons titles: ask for exact `title`s from picsN.json.
