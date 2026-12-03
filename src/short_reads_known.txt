@@ -7,7 +7,6 @@ texts/addaon
 texts/addfwynau-taliesin
 texts/amaethon
 texts/amlyn
-texts/angar-cyfyndawd
 texts/animals
 texts/ar-clawr-elfydd
 texts/ardwyreaf
@@ -157,7 +156,6 @@ texts/elidir-jerusalem
 texts/elidir-mawr-o-wr
 texts/elidir-rhodri-ab-owain
 texts/eneid-kid-im-guneit
-texts/geni-crist
 texts/glaswawd-taliesin
 texts/glasynys
 texts/gnawd-gwynt
