@@ -432,33 +432,6 @@ ADD["battle:flemings1108"] = dict(
     ],
 )
 
-ADD["place:dolforwyn"] = dict(
-    en=[
-        "## Kerry and Cedewain",
-        "Dolforwyn was built in the best years of Llywelyn’s rule. ‘The principality never wore so flourishing an aspect,’ Lloyd wrote, ‘as in the year or two which preceded its reduction by Edward I.’ Llywelyn commanded the southern border of Powys through his hold on Kerry and Cedewain, and he made that hold stronger in 1273 by building in Cedewain, on a rock above the Severn, the castle of Dolforwyn: ‘a challenge flung out to the royal walls of Montgomery’.[[cite:t3e-lloyd-dolforwyn]]",
-        "Lloyd placed Dolforwyn, ‘the Maiden’s Meadow’, as a township in the parish of Betws Cedewain. The castle is first named in the Brut under the year 1274, but Lloyd had no doubt that it was the castle at ‘Abrunol’, Aber-miwl, which Llywelyn was ordered on 23 June 1273 to stop building.[[cite:t3e-lloyd-dolforwyn,f23b-lloyd2-powys]]",
-        "Powys was then wholly in Llywelyn’s hand. North of the Tanat, when the four sons of Gruffudd ap Madog of Powys Fadog made provision for their mother in 1270, by a deed sealed at Castell Dinas Brân, they sent it to Llywelyn for his approval. South of the Tanat almost the whole of the later Montgomeryshire was ruled by Gruffudd ap Gwenwynwyn from his castle at Pool, and until 1274 he was Llywelyn’s firm ally, riding with him against Caerphilly in 1271.[[cite:f23b-lloyd2-powys]]",
-        "## Want of Water",
-        "When war came in 1277, Dolforwyn stood in the path of the king’s men on the middle border. The Brut tells that the Earl of Lincoln and Roger Mortimer took it after a fortnight, ‘through want of water’.[[cite:cw-brut-1277]]",
-        "The war was soon over. On the calends of winter Llywelyn came to the king at Rhuddlan and made his peace, and at Christmas he went to London and did homage. The next year, at the door of the great church at Worcester, the king and his brother Edmund gave Llywelyn his bride, their cousin Eleanor, and the next day, the Brut says, ‘Llywelyn and Eleanor joyfully returned to Wales’.[[cite:cw-brut-1277]]",
-        "## Mortimer’s Castle",
-        "Dolforwyn did not come back to Llywelyn. In the settlement after 1277 Roger Mortimer held four castles on the middle March, Radnor, Cefnllys, Dinbod and Dolforwyn, the last restored to him by the king. J. E. Morris thought it was given to him in return for Builth, which Mortimer had lost to Llywelyn long before and which the crown now kept for itself.[[cite:f21a-morris-dolforwyn]]",
-        "Inside, the long courtyard between the keep and the round tower was cut by a deep ditch in the rock, crossed by a bridge of stone, and round it stood ranges of rooms and an aisled hall; in a room at the south-west corner were two round ovens. Beyond the castle walls lie the earthworks of Llywelyn’s little town.[[cite:g05-cadw-dolforwyn]] Castle and borough together still show what the Prince of Wales set out to build on his own land above the Severn, in the years when his principality stood at its height.[[cite:t3e-lloyd-dolforwyn]]",
-    ],
-    cy=[
-        "## Ceri a Chedewain",
-        "Codwyd Dolforwyn ym mlynyddoedd gorau teyrnasiad Llywelyn. Ni fu’r dywysogaeth erioed mor llewyrchus ei gwedd, meddai Lloyd, ag yn y flwyddyn neu ddwy cyn i Edward I ei darostwng. Daliai Llywelyn ffin ddeheuol Powys drwy ei afael ar Geri a Chedewain, a chryfhaodd y gafael honno yn 1273 drwy godi yng Nghedewain, ar graig uwchben Hafren, gastell Dolforwyn: her a daflwyd at furiau brenhinol Trefaldwyn.[[cite:t3e-lloyd-dolforwyn]]",
-        "Gosododd Lloyd Ddolforwyn, ‘Dôl y Forwyn’, yn drefgordd ym mhlwyf Betws Cedewain. Enwir y castell gyntaf yn y Brut dan y flwyddyn 1274, ond nid oedd gan Lloyd amheuaeth mai hwn oedd y castell yn ‘Abrunol’, Aber-miwl, y gorchmynnwyd i Lywelyn ar 23 Mehefin 1273 roi’r gorau i’w godi.[[cite:t3e-lloyd-dolforwyn,f23b-lloyd2-powys]]",
-        "Roedd Powys bryd hynny’n gyfan gwbl yn llaw Llywelyn. I’r gogledd o Danad, pan wnaeth pedwar mab Gruffudd ap Madog o Bowys Fadog ddarpariaeth i’w mam yn 1270, mewn gweithred a seliwyd yng Nghastell Dinas Brân, anfonasant hi at Lywelyn i’w chymeradwyo. I’r de o Danad rheolid bron y cyfan o Sir Drefaldwyn ddiweddarach gan Ruffudd ap Gwenwynwyn o’i gastell yn y Trallwng, a hyd 1274 bu’n gynghreiriad cadarn i Lywelyn, gan farchogaeth gydag ef yn erbyn Caerffili yn 1271.[[cite:f23b-lloyd2-powys]]",
-        "## Prinder dŵr",
-        "Pan ddaeth rhyfel yn 1277, safai Dolforwyn yn llwybr gwŷr y brenin ar y gororau canol. Dywed y Brut i iarll Lincoln a Roger Mortimer ei gymryd wedi pythefnos, oherwydd prinder dŵr.[[cite:cw-brut-1277]]",
-        "Buan y daeth y rhyfel i ben. Ar galan gaeaf daeth Llywelyn at y brenin yn Rhuddlan a gwneud ei heddwch, ac adeg y Nadolig aeth i Lundain a gwneud gwrogaeth. Y flwyddyn wedyn, wrth ddrws yr eglwys fawr yng Nghaerwrangon, rhoddodd y brenin a’i frawd Edmwnd ei briodferch i Lywelyn, eu cyfnither Elinor, a thrannoeth, medd y Brut, dychwelodd Llywelyn ac Elinor yn llawen i Gymru.[[cite:cw-brut-1277]]",
-        "## Castell Mortimer",
-        "Ni ddaeth Dolforwyn yn ôl i Lywelyn. Yn y setliad wedi 1277 daliai Roger Mortimer bedwar castell ar y Mers canol, Maesyfed, Cefnllys, Dinbod a Dolforwyn, a’r olaf wedi’i adfer iddo gan y brenin. Credai J. E. Morris iddo’i gael yn iawndal am Lanfair-ym-Muallt, a gollasai Mortimer i Lywelyn ymhell cyn hynny ac a gadwai’r goron bellach iddi hi ei hun.[[cite:f21a-morris-dolforwyn]]",
-        "Y tu mewn, torrid y cwrt hir rhwng y gorthwr a’r tŵr crwn gan ffos ddofn yn y graig, a phont garreg drosti, ac o’i gwmpas safai rhesi o ystafelloedd a neuadd ag eiliau; mewn ystafell yn y gornel dde-orllewinol roedd dau bopty crwn. Y tu hwnt i furiau’r castell gorwedd gwrthgloddiau tref fechan Llywelyn.[[cite:g05-cadw-dolforwyn]] Gyda’i gilydd mae’r castell a’r fwrdeistref yn dal i ddangos yr hyn a fwriadodd Tywysog Cymru ei godi ar ei dir ei hun uwchben Hafren, yn y blynyddoedd pan oedd ei dywysogaeth ar ei hanterth.[[cite:t3e-lloyd-dolforwyn]]",
-    ],
-)
-
 ADD["battle:dyfed952"] = dict(
     en=[
         "## Nant Carno",
