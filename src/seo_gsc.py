@@ -1246,3 +1246,6 @@ D20 = {"event-british-bishops-at-arles.html": "Three bishops from Britain, from 
        "event-the-merthyr-rising.html": "June 1831: the ironworkers of Merthyr Tydfil rose, raised the red flag and held the town; the story of the rising and of Dic Penderyn.",
        "battle-gaza-and-jerusalem.html": "The 53rd (Welsh) Division at Gaza and the taking of Jerusalem in December 1917, and the Welsh soldiers who fought there."}
 T.update(T20); D.update(D20)
+T21 = {"story-coins.html": "Ancient Coins in Wales: British Gold, Roman Hoards, Hywel’s Penny"}
+D21 = {"story-coins.html": "Ancient coins found in Wales: the gold staters of the Britons, Roman hoards, Carausius and Allectus, and the one silver penny struck for Hywel Dda."}
+T.update(T21); D.update(D21)
