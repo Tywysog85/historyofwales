@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Cedifor’s Elegy and the Martianus, Told in Full", "Marwnad Cedifor a’r Martianus, yn Llawn",
+     "Llywelyn Fardd’s chain of englynion for Cedifor of Argoed, and the generous line of Bleddyn ap Cynfyn and the last king of all Powys; and the ninth-century book of the seven liberal arts glossed in Cymraeg, with Asser of St Davids, Sulien’s school at Llanbadarn and the oldest written Cymraeg.",
+     "Cadwyn englynion Llywelyn Fardd i Gedifor o Argoed, a haelion hil Bleddyn ap Cynfyn a brenin olaf Powys gyfan; a llyfr y saith celfyddyd rydd o’r nawfed ganrif a glosiwyd yn Gymraeg, gydag Asser o Dyddewi, ysgol Sulien yn Llanbadarn a’r Gymraeg ysgrifenedig hynaf.",
+     "text-llywelyn-fardd-cedifor.html"),
     ("2026-12-04", "Three Local Stories from Powys", "Tair Stori Leol o Bowys",
      "The Drovers’ Arms and the inns of old Epynt, kept until the mountain was emptied in 1940; how a vicar’s cure at a stinking sulphur well in 1732 grew into Llanwrtyd Wells, the spa of the Cymry and the smallest town in Britain; and the summers when the colliers and iron workers of the south came up the Central Wales line to drink the waters and sing at Llandrindod, Builth and Llangammarch.",
      "Y Drovers Arms a hen dafarnau Epynt, a gadwyd nes gwagio’r mynydd yn 1940; sut y tyfodd iachâd ficer mewn ffynnon swlffwr ddrewllyd yn 1732 yn Llanwrtyd, sba’r Cymry a thref leiaf Prydain; a’r hafau pan ddeuai glowyr a gweithwyr haearn y de i fyny lein Canolbarth Cymru i yfed y dyfroedd a chanu yn Llandrindod, Llanfair-ym-Muallt a Llangamarch.",
