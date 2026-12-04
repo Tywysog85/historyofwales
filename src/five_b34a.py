@@ -661,7 +661,9 @@ ADD["person:rhygyfarch"] = dict(
         "The book later belonged to James Ussher, whose library became one of the founding collections of Trinity "
         "College, Dublin. In November 2026 it came back on loan to the National Library of Wales in Aberystwyth, close to "
         "where it was made, for the exhibition ‘Normans: The Welsh Perspective’, open until 20 March 2027."
-        "[[cite:te2711t-tcd]]",
+        "[[cite:te2711t-tcd]] His Life of Saint David is there too, in the British Library’s Vitae Sanctorum Wallensium, so "
+        "that for a few months the psalter that closes with his verses and the Life that gave Wales its patron saint lie in "
+        "the same room, a short walk from Llanbadarn." + "[[cite:nlw-normans-2026]]",
         "His brother Ieuan’s own book survives as well: a copy of Augustine’s De Trinitate, written at Llanbadarn at "
         "their father’s request, in which Ieuan names himself John, son of Sulgen and brother of Ricemarch, and wrote "
         "out his Latin and Cymraeg (Welsh) verses in his own hand.[[cite:parker-199,k3-gameson]]",
@@ -689,8 +691,10 @@ ADD["person:rhygyfarch"] = dict(
         "calendr o wyliau’r saint.[[cite:k3-lawlor]]",
         "Yn ddiweddarach roedd y llyfr yn eiddo i James Ussher, y daeth ei lyfrgell yn un o gasgliadau sylfaenol Coleg y "
         "Drindod, Dulyn. Ym mis Tachwedd 2026 daeth yn ôl ar fenthyg i Lyfrgell Genedlaethol Cymru yn Aberystwyth, yn "
-        "agos at y man lle’i gwnaed, ar gyfer yr arddangosfa ‘Normaniaid: Safbwynt Cymreig’, sydd ar agor hyd 20 Mawrth "
-        "2027.[[cite:te2711t-tcd]]",
+        "agos at y man lle’i gwnaed, ar gyfer yr arddangosfa ‘Normaniaid: Safbwynt y Cymry’, sydd ar agor hyd 20 Mawrth "
+        "2027.[[cite:te2711t-tcd]] Mae ei Fuchedd Dewi yno hefyd, yn Vitae Sanctorum Wallensium o’r Llyfrgell Brydeinig, "
+        "fel bod y sallwyr sy’n cloi â’i benillion a’r Fuchedd a roddodd i Gymru ei nawddsant, am ychydig fisoedd, yn yr un "
+        "ystafell, dafliad carreg o Lanbadarn." + "[[cite:nlw-normans-2026]]",
         "Mae llyfr ei frawd Ieuan wedi goroesi hefyd: copi o De Trinitate Awstin, a ysgrifennwyd yn Llanbadarn ar gais eu "
         "tad, lle mae Ieuan yn ei alw ei hun yn John, mab Sulgen a brawd Ricemarch, ac yn ysgrifennu ei benillion Lladin a "
         "Chymraeg yn ei law ei hun.[[cite:parker-199,k3-gameson]]",
