@@ -61,7 +61,7 @@ NEW = [
  P("kidwelly", "Kidwelly Castle", "Castell Cydweli", "medieval", 51.740, -4.308, "1136", "castle", "Kidwelly_Castle",
    "Near this castle in 1136 Gwenllian, daughter of Gruffudd ap Cynan, led an army against its Norman lord and gave her life. The Lord Rhys took the castle in 1159.",
    "Ger y castell hwn yn 1136 arweiniodd Gwenllian, merch Gruffudd ap Cynan, fyddin yn erbyn ei arglwydd Normanaidd a rhoi ei bywyd. Cipiodd yr Arglwydd Rhys y castell yn 1159."),
- P("llanymddyfri", "Llandovery", "Llanymddyfri", "medieval", 51.995, -3.796, "1401", "castle", "Llywelyn_ap_Gruffydd_Fychan",
+ P("llanymddyfri", "Llandovery Castle", "Castell Llanymddyfri", "medieval", 51.995, -3.796, "1401", "castle", "Llywelyn_ap_Gruffydd_Fychan",
    "Before the castle gate here in 1401, Llywelyn ap Gruffudd Fychan of Caeo was put to death for leading the king’s army astray to save Owain Glyndŵr. His statue stands beside it.",
    "O flaen porth y castell yma yn 1401, rhoddwyd Llywelyn ap Gruffudd Fychan o Gaeo i farwolaeth am arwain byddin y brenin ar gyfeiliorn i achub Owain Glyndŵr. Mae ei gerflun yn sefyll gerllaw."),
 ]
