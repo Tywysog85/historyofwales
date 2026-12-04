@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Under One Roof: The Longhouses of the Builth Hills", "Dan yr Un To: Tai Hir Bryniau Buallt",
+     "A new Local Story from Powys: Llannerch-y-cawr, Berllan-bêr and Neuadd Fadog, where family and cattle shared one roof; the gentry longhouses of Cefn-brith and Parc-ar-Irfon; the Red Lion’s crucks of about 1500 at Llanafan Fawr; and Builth Wells rebuilt after the fire of 1691.",
+     "Stori Leol newydd o Bowys: Llannerch-y-cawr, Berllan-bêr a Neuadd Fadog, lle rhannai’r teulu a’r gwartheg un to; tai hir bonedd Cefn-brith a Pharc-ar-Irfon; cyplau tua 1500 y Llew Coch yn Llanafan Fawr; a Llanfair-ym-Muallt a ailgodwyd wedi tân 1691.",
+     "story-builth-longhouses.html"),
     ("2026-12-04", "Henry Vaughan, the Methodist Revival, Kenfig and More", "Henry Vaughan, y Diwygiad Methodistaidd, Cynffig a Mwy",
      "Henry Vaughan the Silurist and his flint, the Methodist Revival from Llanddowror to Llangeitho, the buried town of Kenfig, Trawsfynydd and the Porius stone, the Senedd’s opening day in 2006, and a spring day in Llareggub.",
      "Henry Vaughan y Silurydd a’i fflint, y Diwygiad Methodistaidd o Landdowror i Langeitho, tref gladdedig Cynffig, Trawsfynydd a charreg Porius, diwrnod agor y Senedd yn 2006, a diwrnod o wanwyn yn Llareggub.",
