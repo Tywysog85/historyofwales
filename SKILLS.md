@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Phone Filter button (4 Dec 2026):** long reads and Browse A to Z filters (`.sf`) fold behind one Filter button on phones: `sf_toggle()` + `SF_FOLD_JS` in `build.py` (browse uses `g[...]`), CSS in `src/browse.css`. The script sits straight after the filters so they never flash open; a coloured left strip needs `border: 1px solid var(--edge)` too (card_borders check).
 ### A person in a second People group (4 Dec 2026)
 `EXTRA` in `src/people2.py` (group key → slugs, key also in `FIELDS`) puts people in an extra filter chip and badge without moving their own field; app.js reads `D.PEXTRA`. First use: "Heroes of the Mabinogi" (`?field=mabinogi`).
 ### A news-led long read: Llandovery College (4 Dec 2026)
