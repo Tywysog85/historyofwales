@@ -102,6 +102,11 @@ LONG = {
     "Bu dynion Six Bells yn mynd i lawr pyllau Arael Griffin yng nghwm Ebwy Fach am fwy na saith deg mlynedd. Daeth y ffrwydrad o gwymp carreg a drawodd wreichion a thanio nwy a llwch glo; arhosodd y teuluoedd ar ben y pwll tra chwiliai’r achubwyr, a galarodd y cwm cyfan.",
     "Saif y Gwarcheidwad, a wnaed gan Sebastien Boyesen o filoedd o stribedi dur, ar safle’r hen lofa, ac mae enwau’r rhai a fu farw ar ei sylfaen. Mae’n un o’r cerfluniau talaf ym Mhrydain, ac mae’n edrych i lawr ar y cwm fel addewid na chaiff y glowyr eu hanghofio.",
  ]),
+ "town-abercarn": dict(era="industrial", en=[
+    "Abercarn grew from hill farms into a village of iron, canal and coal in the nineteenth century, and the Halls of Llanover, who owned it, kept it a place of Cymraeg worship.",
+ ], cy=[
+    "Tyfodd Abercarn o ffermydd mynydd yn bentref haearn, camlas a glo yn y bedwaredd ganrif ar bymtheg, a chadwodd teulu Hall Llanofer, a oedd yn berchen arno, ef yn lle i addoli yn Gymraeg.",
+ ]),
  # ---------- Monmouthshire ----------
  "town-llanover": dict(era="revival", en=[
     "Augusta won the prize at the Cardiff Eisteddfod of 1834 for an essay on the importance of keeping the Welsh language and dress, and she spent her long life working for both. She took the bardic name Gwenynen Gwent, the bee of Gwent, and gathered Welsh manuscripts, music and the tunes of the triple harp.",
@@ -130,6 +135,7 @@ PEOPLE = {
  "town-pontrhydyfen": ["person-richard-burton"],
  "town-llancarfan": ["person-iolo-morganwg", "person-cadog", "person-caradog-llancarfan"],
  "town-llanover": ["person-lady-llanover"],
+ "town-abercarn": ["person-lady-llanover", "person-john-frost"],
  "town-gelligaer": ["person-gwladys"],
  "town-port-eynon": ["person-red-lady-of-paviland"],
  "town-st-donats": ["person-sion-dafydd-rhys"],

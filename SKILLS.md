@@ -78,6 +78,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### Searched places with no page, straight to 10 min (4 Dec 2026)
+- Village: `T(...)` row in `src/villages.py`, one-line LONG in `village_long_*.py`, picture in `town_pics.py`, then `ADD["town:town-<slug>"]` in a `five_ten_*.py` (`src/five_ten_gsc0412.py`). A hill or site: a `dict(id=...)` in `src/more.py` PLACES plus `LONG[id]` in a new `place_long_<era>_<x>.py` (`place_long_ancient_g.py`), picture in `pictures.py` PAGE + EXTRA.
+- Commons API is 429 from the cloud: run the `api.php?action=query&list=search&srsearch=intitle:<place>&srnamespace=6&format=json` and `prop=imageinfo&iiprop=extmetadata` queries in the PC's built-in browser for filenames, authors and licences.
 ### Growing saint pages to ten minutes (4 Dec 2026)
 List: `/mnt/project-files/work/saints-research/grow-to-ten.md` (LBS 800+ words). One helper per batch file (two helpers in one file clash). Count running words from `person_long.LONG[id]["en"]` without `||` rows or cites: other files (`five_b*.py`) add paragraphs to the same page, so check them first to avoid repeats.
 

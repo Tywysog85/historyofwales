@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Abercarn, Pontyberem and Mynydd Drumau", "Abercarn, Pontyberem a Mynydd Drumau",
+     "Three new ten-minute pages: Abercarn of the Welsh Church of Lady Llanover and the Prince of Wales Colliery disaster of 1878; Pontyberem of the Gwendraeth anthracite pits and the first Menter Iaith; and Mynydd Drumau above Skewen, with its Bronze Age cairns and Carreg Bica, the stone that goes down to the river to drink on Easter morning.",
+     "Tair tudalen newydd deg munud: Abercarn, Eglwys Gymraeg Arglwyddes Llanofer a thrychineb Glofa Tywysog Cymru yn 1878; Pontyberem, pyllau glo carreg y Gwendraeth a’r Fenter Iaith gyntaf; a Mynydd Drumau uwchben Sgiwen, gyda’i garneddau o Oes yr Efydd a Charreg Bica, y maen sy’n mynd i lawr i’r afon i yfed fore’r Pasg.",
+     "town-abercarn.html"),
     ("2026-12-04", "Eighteen saints of Wales, ten told in full", "Deunaw o saint Cymru, deg wedi’u hadrodd yn llawn",
      "Ten saint pages grown to ten-minute reads in English and Cymraeg: Ffraid of the many Llansanffraids, Collen of Llangollen, Curig, Ursula and the virgins of Britain, Ffinan, Teyrnog, Ufelwy, Cyngar, Lleuddad of Enlli and Elined of Slwch; and eight new saints, among them Cainnech of Llangennech, Fflewyn, Cynfelyn of Llangynfelyn, Boda and Bodfan of Aber, and Emyr of Llydaw, father of a family of Welsh saints.",
      "Deg tudalen sant wedi tyfu’n ddarlleniadau deg munud yn Saesneg a Chymraeg: Ffraid y Llansanffraid lu, Collen Llangollen, Curig, Wrswla a gwyryfon Prydain, Ffinan, Teyrnog, Ufelwy, Cyngar, Lleuddad Enlli ac Elined Slwch; ac wyth sant newydd, yn eu plith Cennych Llangennech, Fflewyn, Cynfelyn Llangynfelyn, Boda a Bodfan Aber, ac Emyr Llydaw, tad teulu o saint Cymru.",
@@ -2117,6 +2121,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "town-abercarn.html": ['towns/abercarn', 'towns/pontyberem', 'places/drumau'],
     "story-vaulted-halls-pembrokeshire.html": ['long-reads/vaulted-halls-pembrokeshire', 'long-reads/timber-houses-powys', 'long-reads/snowdonia-house', 'long-reads/brut-chronicles-of-england', 'long-reads/enwogion-cymru-1852', 'people/cadwallon', 'people/cadwaladr', 'people/nennius', 'people/tysilio', 'people/iestyn-ap-gwrgant'],
     # a key "YYYY-MM-DD|link" belongs to that day's line only; a plain link key serves every line with that link that has
     # no dated key of its own (site check, 3 Dec 2026: two lines sharing a link showed the older line's list)
