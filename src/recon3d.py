@@ -394,7 +394,8 @@ def ready(grp=None):
 
 
 def place_block(pid, bi, e):
-    """The "In 3D" box for a place page ('' when the place has none)."""
+    """The "In 3D" box for a place page ('' when the place has none). On a Welsh page JS adds "cy" to the viewer's address,
+    so the viewer, in the page or full screen, shows its notes, stop words and help in Cymraeg (tools/recon_cy/, 4 Dec 2026)."""
     r = BY_PLACE.get(pid)
     if not r or r not in ready():
         return ""
@@ -407,7 +408,6 @@ def place_block(pid, bi, e):
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small class="rc-full">{bi("Best Viewed on Full Screen", "Gorau ar y Sgrin Gyfan")}</small>'   # Ifan, 3 Dec 2026: on every 3D box
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
-            f'<p class="muted rc-credit l-cy" lang="cy">Mae’r botymau yn y 3D yn Gymraeg; mae’r nodiadau ynddo yn Saesneg.</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
@@ -437,7 +437,10 @@ def cards_one(r, bi, e):
             f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
 
 
-JS = """<script>document.querySelectorAll('.rc-stage').forEach(function(s){var b=s.querySelector('button');b&&b.addEventListener('click',function(){
+JS = """<script>if(/^\\/cy\\//.test(location.pathname))document.querySelectorAll('.rc-stage,a[href*="/recon/"]').forEach(function(x){
+var k=x.dataset&&x.dataset.src?'src':'href',u=k=='src'?x.dataset.src:x.getAttribute('href');if(/[?#&]cy\\b/.test(u))return;var i=u.indexOf('#');
+u=i<0?u+(u.indexOf('?')<0?'?':'&')+'cy':u.slice(0,i)+(u.slice(0,i).indexOf('?')<0?'?':'&')+'cy'+u.slice(i);k=='src'?x.dataset.src=u:x.setAttribute('href',u);});
+document.querySelectorAll('.rc-stage').forEach(function(s){var b=s.querySelector('button');b&&b.addEventListener('click',function(){
 var f=document.createElement('iframe');f.src=s.dataset.src;f.title=s.querySelector('img').alt;f.allow='fullscreen';f.setAttribute('allowfullscreen','');
 s.innerHTML='';s.appendChild(f);s.classList.add('on');f.focus();});});</script>"""
 
