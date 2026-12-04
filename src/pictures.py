@@ -955,6 +955,7 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
 import museums as _MUSP  # the museums of Wales (src/museums.py): pictures from the gallery
 PAGE.update(_MUSP.PAGE_PICS)
 PAGE["archives.html"] = "g:place-library"  # Archives and Sources hub (src/archives.py)
+PAGE["local-stories.html"] = "g:place-epynt"  # Local Stories hub (src/localstories.py): Mynydd Epynt, where the stories begin
 for _k, _fig in _MUSP.FIGS.items():  # the museums added 1 December 2026, one Commons picture each
     EXTRA[_fig[0]] = _fig[1:]
     PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"

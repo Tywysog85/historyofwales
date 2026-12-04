@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Local Stories hub (4 Dec 2026):** `src/localstories.py`; a new local long read needs one line in `STORIES` (id, county key from `COUNTIES`, all 22 counties, Powys first); empty counties show "Coming soon". Welsh address via `CY_TOP` in `src/routes.py` (`/cy/straeon-lleol`). Gotcha: class `ls-back` is the Listen player's back button, so the hub's link-back box uses `locs-back`.
 ### Searched places with no page, straight to 10 min (4 Dec 2026)
 - Village: `T(...)` row in `src/villages.py`, one-line LONG in `village_long_*.py`, picture in `town_pics.py`, then `ADD["town:town-<slug>"]` in a `five_ten_*.py` (`src/five_ten_gsc0412.py`). A hill or site: a `dict(id=...)` in `src/more.py` PLACES plus `LONG[id]` in a new `place_long_<era>_<x>.py` (`place_long_ancient_g.py`), picture in `pictures.py` PAGE + EXTRA.
 - Commons API is 429 from the cloud: run the `api.php?action=query&list=search&srsearch=intitle:<place>&srnamespace=6&format=json` and `prop=imageinfo&iiprop=extmetadata` queries in the PC's built-in browser for filenames, authors and licences.
