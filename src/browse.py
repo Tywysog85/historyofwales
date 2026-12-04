@@ -166,8 +166,8 @@ def page(index, pages):
                    for x in D.ERAS if n_era[x["id"]])
     tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" id="bz-q" placeholder="Narrow the list: type a name…‖Culhau’r rhestr: teipiwch enw…" '
              f'aria-label="Narrow the list‖Culhau’r rhestr" autocomplete="off"></div>'
-             f'<div class="sf bz-f">' + group("kind", "Kind", "Math", kinds) + group("age", "Age", "Oes", ages)
-             + f'<div class="sf-foot"><p class="people-count" id="bz-count" role="status" aria-live="polite"></p></div></div>')
+             f'<div class="sf bz-f">' + g["sf_toggle"]("Kind, Age", "Math, Oes") + group("kind", "Kind", "Math", kinds) + group("age", "Age", "Oes", ages)
+             + f'<div class="sf-foot"><p class="people-count" id="bz-count" role="status" aria-live="polite"></p></div></div>' + g["SF_FOLD_JS"])
     none = f'<p class="ref-none" id="bz-none" hidden>{bi("Nothing matches. Try fewer words, or the search button at the top of the page.", "Does dim yn cyfateb. Rhowch gynnig ar lai o eiriau, neu’r botwm chwilio ar frig y dudalen.")}</p>'
     main = (g["hero"]("kings", f'<a href="index.html">{g["SITE"]}</a> / <a href="reference.html">{bi("Look it up", "Chwilio’r hanes")}</a>', "book",
                       "Every page, A to Z", "Pob tudalen, A i Y", "Browse everything", "Pori popeth",
