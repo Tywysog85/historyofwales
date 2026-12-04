@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "The Ricemarch Psalter Comes Home, and a Fish Trap at Llanddulas", "Sallwyr Rhygyfarch yn Dod Adref, a Chored Bysgod yn Llanddulas",
+     "New finds woven into pages in English and Cymraeg: the books of Sulien’s school at Llanbadarn Fawr together again in Aberystwyth for the first time in almost a thousand years, with new pictures of the psalter’s painted leaves; a great stone and timber fish trap of Tudor times found on the shore of Saint Cynbryd’s Llanddulas; and Thomas Jones’s View in Radnorshire, painted in the open air.",
+     "Darganfyddiadau newydd wedi’u gweu i dudalennau yn Saesneg a Chymraeg: llyfrau ysgol Sulien yn Llanbadarn Fawr ynghyd eto yn Aberystwyth am y tro cyntaf ers bron i fil o flynyddoedd, gyda lluniau newydd o ddalennau paentiedig y sallwyr; cored bysgod fawr o garreg a phren o oes y Tuduriaid ar draeth Llanddulas Sant Cynbryd; a View in Radnorshire Thomas Jones, a baentiwyd yn yr awyr agored.",
+     "event-the-ricemarch-psalter.html"),
     ("2026-12-04", "Halls, Tower-Houses and Timber Houses, the English Brut and Enwogion Cymru", "Neuaddau, Tai Tŵr a Thai Ffrâm Bren, y Brut Saesneg ac Enwogion Cymru",
      "Five new long reads in English and Cymraeg: the vaulted halls and tower-houses of Pembrokeshire, the black-and-white timber houses of Powys, the stone houses of Tudor Eryri, the Brut that made Brutus the beginning of England’s own history, and Robert Williams’s Enwogion Cymru of 1852; with longer pages on Cadwallon, Cadwaladr, Nennius, Tysilio and Iestyn ap Gwrgant.",
      "Pum erthygl newydd yn Saesneg a Chymraeg: neuaddau cromennog a thai tŵr Sir Benfro, tai ffrâm bren du-a-gwyn Powys, tai cerrig Eryri yn oes y Tuduriaid, y Brut a wnaeth Frutus yn ddechrau hanes Lloegr ei hun, ac Enwogion Cymru Robert Williams o 1852; gyda thudalennau hwy ar Gadwallon, Cadwaladr, Nennius, Tysilio ac Iestyn ap Gwrgant.",

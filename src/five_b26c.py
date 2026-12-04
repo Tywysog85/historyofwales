@@ -978,7 +978,8 @@ ADD["person:ieuan-ap-sulien"] = dict(
         "teacher of all the scholars.[[cite:f26c-brut-llanbadarn]]",
         "Lloyd counted Henry the third generation of the house that Sulien founded. For close on a hundred years that one family taught "
         "at Llanbadarn, wrote its books and made peace between the princes, and Ieuan, painter, poet and archpriest, stood at the heart "
-        "of it.[[cite:f26c-lloyd2-sulien]]"],
+        "of it.[[cite:f26c-lloyd2-sulien]]",
+        "Ieuan’s two books met again in 2026. That November the psalter he painted came from Dublin and his own De Trinitate from Cambridge to the National Library of Wales in Aberystwyth, within sight of the church where he made them, for the exhibition ‘Normans: The Welsh Perspective’, which runs until 20 March 2027.[[cite:te2711t-tcd]]"],
     cy=["## Y llyfr yng Nghaergrawnt",
         "Mae’r croesau carreg wedi sefyll yn Llanbadarn ers mil o flynyddoedd, a pharhaodd llyfr Ieuan ei hun bron cyhyd. Mae ei gopi o "
         "Ar y Drindod gan Sant Awstin, a’i gerdd Ladin ar ei ddail rhydd, bellach yn llawysgrif 199 yng Ngholeg Corpus Christi, "
@@ -1006,7 +1007,8 @@ ADD["person:ieuan-ap-sulien"] = dict(
         "ysgolheigion.[[cite:f26c-brut-llanbadarn]]",
         "Cyfrifai Lloyd Henri’n drydedd genhedlaeth y tŷ a sefydlodd Sulien. Am agos i ganrif bu’r un teulu hwnnw’n dysgu yn Llanbadarn, "
         "yn ysgrifennu ei llyfrau ac yn gwneud heddwch rhwng y tywysogion, a safai Ieuan, arlunydd, bardd ac archoffeiriad, yn ei "
-        "galon.[[cite:f26c-lloyd2-sulien]]"],
+        "galon.[[cite:f26c-lloyd2-sulien]]",
+        "Cyfarfu dau lyfr Ieuan eto yn 2026. Y Tachwedd hwnnw daeth y sallwyr a baentiodd o Ddulyn a’i De Trinitate ei hun o Gaergrawnt i Lyfrgell Genedlaethol Cymru yn Aberystwyth, o fewn golwg i’r eglwys lle y’u gwnaeth, ar gyfer yr arddangosfa ‘Normaniaid: Safbwynt y Cymry’, sydd ar agor hyd 20 Mawrth 2027.[[cite:te2711t-tcd]]"],
 )
 
 ADD["place:stnons"] = dict(

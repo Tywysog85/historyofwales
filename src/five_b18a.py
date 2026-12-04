@@ -11,6 +11,11 @@ _NMW = ("Amgueddfa Cymru – Museum Wales, Collections Online", "Amgueddfa Cymru
 _HANS = ("Hansard, House of Commons, UK Parliament", "Hansard, Tŷ’r Cyffredin, Senedd y Deyrnas Unedig")
 
 # ================================================================ thomas-jones-pencerrig
+_c("f18a-ads-radnor", ("Archaeology Data Service", "Archaeology Data Service"), "Conservation Data from ‘View in Radnorshire’ by Thomas Jones, 2002–2014 (archive released November 2026)",
+   ("Archaeology Data Service, Collections History 2026", "Archaeology Data Service, Hanes y Casgliadau 2026"),
+   ("High-resolution images and textual documentation of Thomas Jones’s ‘View in Radnorshire’, from a conservation and restoration project by Amgueddfa Cymru – National Museum Wales, 2002–2014; before its loan the painting also had a full condition assessment.",
+    "Lluniau manwl a dogfennau ar ‘View in Radnorshire’ gan Thomas Jones, o brosiect cadwraeth ac adfer gan Amgueddfa Cymru, 2002–2014; cyn ei fenthyg cafodd y llun hefyd asesiad llawn o’i gyflwr."),
+   "https://archaeologydataservice.ac.uk/archive/collectionsHistory.xhtml")
 _c("f18a-nmw-radnor", ("Museum Wales", "Amgueddfa Cymru"), "Thomas Jones, A view in Radnorshire (NMW A 86)", _NMW,
    ("As early as 1772 Jones was painting oil sketches outdoors around his home in Radnorshire, a revolutionary technique "
     "when almost all oil painting was done indoors from studies; this sketch of broken clouds dappling the fields with sun "
@@ -67,6 +72,11 @@ ADD["person:thomas-jones-pencerrig"] = dict(
         "In A View in Radnorshire, which probably dates from 1776, the year he left for Italy, he follows the lines of broken "
         "cloud as the sun flashes across the fields. These were private studies, not pictures made to please the public, and "
         "they let him answer nature directly and by instinct.[[cite:f18a-nmw-radnor]]",
+        "The little sketch has been cared for as the treasure it is. Between 2002 and 2014 the conservators of Amgueddfa Cymru "
+        "examined and restored it, and gave it a full check of its condition before it went out on loan. In November 2026 the "
+        "Archaeology Data Service published the records of that work, with high-resolution images, so that anyone can now "
+        "study how a Radnorshire squire’s son painted the clouds over his home in the open air, at a time when almost every "
+        "painter still worked indoors, and how his work has been kept safe since." "[[cite:f18a-ads-radnor]]",
         "## Down the River Wye",
         "The river below his home drew him too. In a small oil sketch, figures in boats sail down the Wye under a sky full of "
         "cloud. Jones may have painted it in 1772, while visiting Pencerrig before he went to Italy, which would make it one of "
@@ -111,6 +121,11 @@ ADD["person:thomas-jones-pencerrig"] = dict(
         "Yn A View in Radnorshire, sy’n dyddio o 1776 mae’n debyg, y flwyddyn yr aeth i’r Eidal, mae’n dilyn llinellau’r "
         "cymylau toredig wrth i’r haul fflachio dros y caeau. Astudiaethau preifat oedd y rhain, nid lluniau i blesio’r cyhoedd, "
         "ac roeddent yn gadael iddo ymateb i natur yn uniongyrchol ac o reddf.[[cite:f18a-nmw-radnor]]",
+        "Cafodd y braslun bach ofal fel y trysor ydyw. Rhwng 2002 a 2014 bu cadwraethwyr Amgueddfa Cymru yn ei archwilio a’i "
+        "adfer, a rhoi archwiliad llawn i’w gyflwr cyn iddo fynd allan ar fenthyg. Ym mis Tachwedd 2026 cyhoeddodd y "
+        "Archaeology Data Service gofnodion y gwaith hwnnw, gyda lluniau manwl, fel y gall unrhyw un bellach astudio sut y "
+        "peintiodd mab sgweier o Sir Faesyfed y cymylau dros ei gartref yn yr awyr agored, mewn oes pan weithiai bron pob "
+        "arlunydd dan do, a sut y cadwyd ei waith yn ddiogel ers hynny." "[[cite:f18a-ads-radnor]]",
         "## I lawr afon Gwy",
         "Denwyd ef hefyd gan yr afon islaw ei gartref. Mewn braslun olew bach, mae ffigurau mewn cychod yn hwylio i lawr afon "
         "Gwy dan awyr llawn cymylau. Efallai i Jones ei beintio yn 1772, ar ymweliad â Phencerrig cyn iddo fynd i’r Eidal, a "

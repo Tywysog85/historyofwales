@@ -1316,6 +1316,9 @@ LONG["The Ricemarch Psalter"] = dict(
         "psalter": fig("Ricemarch Psalter, Psalm 1.JPG", "Ieuan ap Sulien", PD,
                        "The opening of Psalm 1, ‘Beatus vir’, in the Ricemarch Psalter, made at Llanbadarn Fawr.",
                        "Dechrau Salm 1, ‘Beatus vir’, yn Sallwyr Rhygyfarch, a wnaed yn Llanbadarn Fawr.", 573, 941),
+        "leaf78": fig("IE TCD MS 50 f.78v.jpg", "Trinity College Dublin Library, Digital Collections Department (photographed 2025)", BY4,
+                      "Folio 78 verso of the psalter: Psalm 56, ‘Miserere mei Deus’, opening with Ieuan’s initial of knotted beasts.",
+                      "Ffolio 78 cefn y sallwyr: Salm 56, ‘Miserere mei Deus’, yn agor â llythyren Ieuan o fwystfilod clymog.", 8048, 12778),
     },
     en=[
         "At Llanbadarn Fawr, Sulien’s sons made a book of psalms: written by the scribe Ithael, painted by Ieuan, with verses by Rhygyfarch himself, who names all three in it.[[cite:k3-gameson,g11-lloyd-church,k3-lawlor]]",
