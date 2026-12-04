@@ -9,10 +9,10 @@ RICH = {}
 
 # ---------- the Four Branches of the Mabinogi ----------
 CITES["lg-white-wiki"] = wp("White Book of Rhydderch", "White_Book_of_Rhydderch",
-                          "Written mostly in south-west Wales (Dyfed) about 1350, ‘the earliest collection of Welsh prose texts’; five scribes, very likely working at Strata Florida Abbey; most probably made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, in the parish of Llangeitho, an authority on native Welsh law; Peniarth 4 holds the tales now known as the Mabinogion; kept in the National Library of Wales as Peniarth MSS 4 and 5, once in Robert Vaughan’s library at Hengwrt near Dolgellau.",
+                          "Written mostly in south-west Wales (Dyfed) about 1350, ‘the earliest collection of Welsh prose texts’; five scribes, very likely working at Strata Florida Abbey; most probably made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, in the parish of Llangeitho, an authority on native Welsh law; Peniarth 4 holds the stories now known as the Mabinogion; kept in the National Library of Wales as Peniarth MSS 4 and 5, once in Robert Vaughan’s library at Hengwrt near Dolgellau.",
                           "Ysgrifennwyd yn bennaf yn ne-orllewin Cymru (Dyfed) tua 1350, y casgliad cynharaf o destunau rhyddiaith Cymraeg; pum copïydd, a oedd yn gweithio yn Abaty Ystrad Fflur yn ôl pob tebyg; fe’i gwnaed mae’n debyg i Rydderch ab Ieuan Llwyd o Barcrhydderch, ym mhlwyf Llangeitho, awdurdod ar gyfraith frodorol Cymru; mae Peniarth 4 yn dal y storïau a elwir heddiw’n Fabinogion; yn Llyfrgell Genedlaethol Cymru fel Llawysgrifau Peniarth 4 a 5, a fu unwaith yn llyfrgell Robert Vaughan yn Hengwrt ger Dolgellau.")
 CITES["lg-red-wiki"] = wp("Red Book of Hergest", "Red_Book_of_Hergest",
-                          "Written shortly after 1382, by about 1410, by Hywel Fychan fab Hywel Goch of Buellt and two other scribes; Hywel Fychan worked for Hopcyn ap Tomas ab Einion of Ynysforgan near Swansea; it holds the Mabinogion and other tales, a Welsh Historia Regum Britanniae, Triads, the poetry of the princes, Canu Llywarch Hen, Canu Urien and Canu Heledd, and the remedies of Rhiwallon Feddyg; 362 leaves, 34 by 21 cm, ‘by far the heaviest of the medieval books in Welsh’; Jesus College, Oxford, MS 111, given to the college in 1701, on deposit at the Bodleian Library.",
+                          "Written shortly after 1382, by about 1410, by Hywel Fychan fab Hywel Goch of Buellt and two other scribes; Hywel Fychan worked for Hopcyn ap Tomas ab Einion of Ynysforgan near Swansea; it holds the Mabinogion and other stories, a Welsh Historia Regum Britanniae, Triads, the poetry of the princes, Canu Llywarch Hen, Canu Urien and Canu Heledd, and the remedies of Rhiwallon Feddyg; 362 leaves, 34 by 21 cm, ‘by far the heaviest of the medieval books in Welsh’; Jesus College, Oxford, MS 111, given to the college in 1701, on deposit at the Bodleian Library.",
                           "Ysgrifennwyd yn fuan wedi 1382, erbyn tua 1410, gan Hywel Fychan fab Hywel Goch o Fuellt a dau gopïydd arall; gweithiai Hywel Fychan i Hopcyn ap Tomas ab Einion o Ynysforgan ger Abertawe; mae’n dal y Mabinogion a storïau eraill, Historia Regum Britanniae Gymraeg, Trioedd, barddoniaeth y tywysogion, Canu Llywarch Hen, Canu Urien a Chanu Heledd, a meddyginiaethau Rhiwallon Feddyg; 362 o ddail, 34 wrth 21 cm, y trymaf o bell ffordd o lyfrau canoloesol Cymraeg; Coleg Iesu, Rhydychen, Llsgr. 111, a roddwyd i’r coleg yn 1701, ar adnau yn Llyfrgell Bodley.")
 CITES["lg-beddbranwen-coflein"] = src("Coflein: Bedd Branwen", "Coflein: Bedd Branwen", "Bedd Branwen round barrow, Tref Alaw (NPRN 302327)",
                           "Royal Commission on the Ancient and Historical Monuments of Wales", "Comisiwn Brenhinol Henebion Cymru",
@@ -24,7 +24,7 @@ CITES["lg-llechronw-wiki"] = wp("Llech Ronw", "Llech_Ronw",
                           "Llech Gronw, maen â thwll ynddo sy’n gysylltiedig â’r Bedwaredd Gainc, lle mae Gronw Pebyr yn gofyn am gael gosod carreg rhyngddo a gwaywffon Lleu a’r waywffon yn mynd drwyddi; yn 1934 cafodd Frank Ward garreg o’r fath ger Afon Cynfal; tua 2000 cafwyd carreg, efallai’r un, ger Afon Bryn Saeth, tua 40 wrth 30 modfedd gyda thwll tua modfedd ar ei draws; mae’n sefyll ar fferm Bryn Saeth; ar gyfer The Owl Service gan Granada (1969) cerfiodd y saer maen Edward Rowlands gopi.")
 
 RICH["pwyll"] = dict(hEn=[
-    "Pwyll and Rhiannon is the First Branch of the Mabinogi, a quartet of tales in Middle Welsh, and Pryderi, the lost son of this tale, appears in all four.[[cite:g34-mabinogi-net,g44-guest-pwyll,g44-guest-branwen,g11-guest-manawyddan,g11-guest-math]]",
+    "Pwyll and Rhiannon is the First Branch of the Mabinogi, a quartet of stories in Middle Welsh, and Pryderi, the lost son of this tale, appears in all four.[[cite:g34-mabinogi-net,g44-guest-pwyll,g44-guest-branwen,g11-guest-manawyddan,g11-guest-math]]",
     "|| Dated by Andrew Breeze | 1120s or early 1130s[[cite:g11-breeze-dates]]",
     "|| White Book of Rhydderch | mid-1300s[[cite:g19-dwb-rhydderch,nlw-white]]",
     "|| Red Book of Hergest | about 1400[[cite:g19-rhyddiaith-redbook-en,g31-mj-redbook-scribe]]",
@@ -345,7 +345,7 @@ RICH["twm"] = dict(hEn=[
     "## The keeper of pedigrees",
     "His manuscripts, kept at the National Library of Wales, begin about 1570, and he helped George Owen, Lewys Dwnn and the officers of the Heralds’ College with the family trees of Wales.[[cite:pt-twm-dwb,g44-iwa-twm]]",
     "## The widow of Ystrad-ffin",
-    "The tales say he hid in a cave on Dinas Hill while courting the widow of Ystrad-ffin. In 1607 he married Joan, widow of Thomas Williams of Ystrad-ffin and daughter of Sir John Price of Brecon.[[cite:lg-twmcave-coflein,pt-twm-dwb]]",
+    "The stories say he hid in a cave on Dinas Hill while courting the widow of Ystrad-ffin. In 1607 he married Joan, widow of Thomas Williams of Ystrad-ffin and daughter of Sir John Price of Brecon.[[cite:lg-twmcave-coflein,pt-twm-dwb]]",
     "## The cave today",
     "A steep path climbs to the cave in the RSPB Gwenffrwd-Dinas reserve near Rhandirmwyn, where the Tywi meets the Doethie among old oak woods with pied flycatchers and red kites. T. J. Llewelyn Prichard described the cave at length in his book of 1828.[[cite:lg-dinas-walk,lg-twmcave-coflein]]",
 ], hCy=[
@@ -539,7 +539,7 @@ RICH["dwynwen"] = dict(hEn=[
     "## Her church and her well",
     "Her church is cross-shaped, unusual in the area. Its nave was dug in 2011, and in 2021 archaeologists found the remains of older buildings beneath, perhaps a medieval priory. At her well, the movements of the fish were thought to foretell the fortunes of lovers.[[cite:g44-coflein-llanddwyn,g44-bbc-llanddwyn2021,g44-bbc-dwynwen2019,g44-visitwales-dwynwen]]",
     "## Poets and pilgrims",
-    "Llanddwyn became a place of pilgrimage for lovers seeking comfort at her well, and one of its most famous visitors was the fourteenth-century poet Dafydd ap Gwilym, who asked Dwynwen’s image to carry his love to Morfudd. Iolo Morganwg told her story in the nineteenth century, and his telling became the basis of most modern tales of her life.[[cite:g44-pcw-dwynwen,g44-cadw-dwynwen]]",
+    "Llanddwyn became a place of pilgrimage for lovers seeking comfort at her well, and one of its most famous visitors was the fourteenth-century poet Dafydd ap Gwilym, who asked Dwynwen’s image to carry his love to Morfudd. Iolo Morganwg told her story in the nineteenth century, and his telling became the basis of most modern stories of her life.[[cite:g44-pcw-dwynwen,g44-cadw-dwynwen]]",
     "## Her day",
     "Today St Dwynwen’s Day, 25 January, is kept across Wales with cards, gifts and love spoons, and in 2003 the Welsh Language Board had 50,000 bilingual Dwynwen cards made and given out in the shops.[[cite:g44-cadw-dwynwen,g25-bbc-dwynwen2003]]",
 ], hCy=[

@@ -2,10 +2,10 @@
 # Ifan asked (12 November 2026) for "a page on as many people as possible related to Arthur".
 # House rules (EDITORIAL.md): Arthur is a king, never "myth" or "legend". Welsh tradition holds that he was
 # Athrwys ap Meurig, king of Gwent and Glywysing; the people of his circle are told the same way, in the
-# words of the tales, poems, Triads and Lives ("the tale tells", "the Triads name"). Nothing negative about them.
+# words of the stories, poems, Triads and Lives ("the tale tells", "the Triads name"). Nothing negative about them.
 # Kings are kings. Same entry format as people2a.py; people2.py gathers this list with the others.
 # GROUPS sets out the "Arthur's circle" block shown on Arthur's page and on every page in the circle (build.py).
-# Dates: "Age of Arthur" is used for people known only from the tales; data.py sorts them just after Arthur.
+# Dates: "Age of Arthur" is used for people known only from the stories; data.py sorts them just after Arthur.
 from people2a import P
 
 PEOPLE = [
@@ -22,11 +22,11 @@ PEOPLE = [
     "Roedd gwaywffon wedi’i daro. Gofynnodd am gael ei gludo tua Hafren, a lle safodd y wagen wrth ffynnon o ddŵr gloyw, bu farw. Cododd ei fab eglwys ar y fan a rhoi’r tir o’i chwmpas i’r esgob. Y lle yw Merthyr Tewdrig, Mathern yn Saesneg. Yn nechrau’r 1600au agorodd yr Esgob Francis Godwin o Landaf, a oedd yn byw ym Merthyr Tewdrig, yr hen fedd a chael esgyrn gŵr â chlwyf yn ei benglog, ac mae llechen yn yr eglwys yn dal i adrodd ei hanes.",
     "Fe’i cofir yn frenin, yn sant ac yn ferthyr, a’i ddydd gŵyl yw 1 Ebrill. Drwy ei fab Meurig a’i ŵyr Athrwys, yn ôl traddodiad Cymru, ef oedd taid Arthur."]),
  P("meurig-ap-tewdrig", "saints", "fl. 6th century", "Meurig ap Tewdrig", "Meurig ap Tewdrig", "King of Gwent and Glywysing, Arthur’s father", "Brenin Gwent a Glywysing, tad Arthur", "Meurig_ap_Tewdrig", "rulers",
-   "King of Gwent and Glywysing, son of Tewdrig the martyr. Welsh tradition holds that his son Athrwys was Arthur, and some read Uthr Bendragon, the name of Arthur’s father in the tales, as Meurig’s title.",
+   "King of Gwent and Glywysing, son of Tewdrig the martyr. Welsh tradition holds that his son Athrwys was Arthur, and some read Uthr Bendragon, the name of Arthur’s father in the stories, as Meurig’s title.",
    "Brenin Gwent a Glywysing, mab Tewdrig y merthyr. Yn ôl traddodiad Cymru, ei fab Athrwys oedd Arthur, ac mae rhai’n darllen Uthr Bendragon, enw tad Arthur yn y chwedlau, fel teitl Meurig.",
    ["Meurig ap Tewdrig ruled the south-east of Wales after his father Tewdrig gave up the crown. It was his army that the old king led to victory over the Saxons at Tintern, and it was Meurig who raised the church at Mathern, Merthyr Tewdrig, where his father died, and gave its lands to the bishop.",
     "No king appears more often in the charters of the Book of Llandaff. Gift after gift of land to the church is made in Meurig’s name, and his son Athrwys stands beside him as a witness. Meurig married Onbrawst, daughter of Gwrgan Fawr, king of Ergyng, and through her the Welsh kingdom of Ergyng, between the Wye and the Monnow, came to his house.",
-    "Welsh tradition holds that Athrwys, Meurig’s son, was Arthur. In the tales and in the Welsh Brut, Arthur’s father is Uthr Bendragon. Alan Wilson and Baram Blackett, who made the case for Athrwys the work of their lives, read Uthr Bendragon not as a name but as a title: uthr, ‘terrible’ or ‘wonderful’, and pen dragon, ‘chief dragon’, the war leader of the Britons. In that reading, the father of Arthur and King Meurig ap Tewdrig are one man. Other historians may see it differently."],
+    "Welsh tradition holds that Athrwys, Meurig’s son, was Arthur. In the stories and in the Welsh Brut, Arthur’s father is Uthr Bendragon. Alan Wilson and Baram Blackett, who made the case for Athrwys the work of their lives, read Uthr Bendragon not as a name but as a title: uthr, ‘terrible’ or ‘wonderful’, and pen dragon, ‘chief dragon’, the war leader of the Britons. In that reading, the father of Arthur and King Meurig ap Tewdrig are one man. Other historians may see it differently."],
    ["Rheolai Meurig ap Tewdrig dde-ddwyrain Cymru (Gwent a Morgannwg) wedi i’w dad Tewdrig roi’r goron heibio. Ei fyddin ef a arweiniodd yr hen frenin i fuddugoliaeth dros y Saeson yn Nhyndyrn, a Meurig a gododd yr eglwys ym Merthyr Tewdrig, lle bu farw ei dad, a rhoi ei thiroedd i’r esgob.",
     "Nid oes brenin sy’n ymddangos yn amlach yn siarteri Llyfr Llandaf. Gwneir rhodd ar ôl rhodd o dir i’r eglwys yn enw Meurig, ac mae ei fab Athrwys yn sefyll wrth ei ochr yn dyst. Priododd Meurig ag Onbrawst, merch Gwrgan Fawr, brenin Ergyng, a thrwyddi hi daeth teyrnas Gymreig Ergyng, rhwng Gwy a Mynwy, i’w dŷ.",
     "Yn ôl traddodiad Cymru, Athrwys fab Meurig oedd Arthur. Yn y chwedlau ac ym Mrut Cymraeg, Uthr Bendragon yw tad Arthur. Mae Alan Wilson a Baram Blackett, a wnaeth yr achos dros Athrwys yn waith eu bywydau, yn darllen Uthr Bendragon nid fel enw ond fel teitl: uthr, ‘ofnadwy’ neu ‘rhyfeddol’, a phen dragon, ‘prif ddraig’, arweinydd rhyfel y Brythoniaid. Yn ôl y darlleniad hwnnw, yr un gŵr yw tad Arthur a’r Brenin Meurig ap Tewdrig. Gall haneswyr eraill weld pethau’n wahanol."]),
@@ -49,8 +49,8 @@ PEOPLE = [
     "Yn ôl traddodiad Cymru, ar ei ôl ef yr enwyd Morgannwg, gwlad Morgan, ac felly mae’r enw’n ei gadw’n fyw hyd heddiw. Mae hen restr Tri Thlws ar Ddeg Ynys Prydain yn cynnwys car Morgan Mwynfawr: pwy bynnag a eisteddai ynddo, medd y rhestr, byddai lle bynnag y mynnai ar unwaith.",
     "Teyrnasodd ei fab Ithel a meibion Ithel ar ei ôl, ac roedd brenhinoedd Glywysing a Gwent am dros dri chan mlynedd o’i linach ef. Os Athrwys oedd Arthur, fel y dywed traddodiad Cymru, yna Morgan Mwynfawr oedd mab ac etifedd Arthur, ac ar ôl mab Arthur yr enwyd Morgannwg."]),
 
- # ---------- Arthur's kin in the Welsh tales ----------
- P("uthr-bendragon", "saints", "Age of Arthur", "Uthr Bendragon", "Uthr Bendragon", "Arthur’s father in the Welsh tales", "Tad Arthur yn y chwedlau Cymraeg", "Uther_Pendragon", "rulers",
+ # ---------- Arthur's kin in the Welsh stories ----------
+ P("uthr-bendragon", "saints", "Age of Arthur", "Uthr Bendragon", "Uthr Bendragon", "Arthur’s father in the Welsh stories", "Tad Arthur yn y chwedlau Cymraeg", "Uther_Pendragon", "rulers",
    "Arthur’s father in the Welsh Brut and the old poems. Welsh tradition holds that Uthr Bendragon, ‘the wonderful chief dragon’, was a title, and some hold that it belonged to King Meurig ap Tewdrig.",
    "Tad Arthur ym Mrut Cymraeg a’r hen gerddi. Yn ôl traddodiad Cymru, teitl oedd Uthr Bendragon, ‘y brif ddraig ryfeddol’, ac mae rhai’n credu mai’r Brenin Meurig ap Tewdrig a’i daliai.",
    ["Uthr Bendragon is a name of the oldest Welsh poetry. In Pa Gŵr yw’r Porthor?, in the Black Book of Carmarthen, Arthur names among his men ‘Mabon son of Modron, servant of Uthr Bendragon’. The Book of Taliesin keeps a poem called Marwnad Uthr Pen, the Death-Song of Uthr, in which the speaker tells of his battles and says he gave a ninth share to the valour of Arthur.",
@@ -61,7 +61,7 @@ PEOPLE = [
     "Mae’r Trioedd yn ei gofio am ei ddysg. Maent yn enwi Tri Phrif Hud Ynys Prydain, ac un ohonynt yw hud Uthr Bendragon, a ddysgodd i Fenw fab Teirgwaedd, un o ryfelwyr Arthur.",
     "Yn Hanes Sieffre o Fynwy ac ym Mrut y Brenhinedd, Uthr yw brawd Emrys Wledig. Pan ymddangosodd seren fel draig yn yr awyr adeg marwolaeth Emrys, gwnaeth Uthr ddwy ddraig aur, ac o hynny ymlaen fe’i galwyd yn Bendragon, y Brif Ddraig. Priododd ag Eigr, a’u mab hwy oedd Arthur.",
     "Yn ôl traddodiad Cymru, Athrwys ap Meurig oedd Arthur, ac mae’r rhai a osododd yr achos hwnnw allan yn darllen Uthr Bendragon fel teitl, ‘y brif ddraig ryfeddol’, arweinydd rhyfel y Brythoniaid, a ddaliai tad Athrwys, y Brenin Meurig ap Tewdrig. Draig y Pendragon yw’r ddraig goch sy’n chwifio dros Gymru heddiw."]),
- P("eigr", "saints", "Age of Arthur", "Eigr", "Eigr", "Arthur’s mother in the Welsh tales", "Mam Arthur yn y chwedlau Cymraeg", "Igraine", "heroes",
+ P("eigr", "saints", "Age of Arthur", "Eigr", "Eigr", "Arthur’s mother in the Welsh stories", "Mam Arthur yn y chwedlau Cymraeg", "Igraine", "heroes",
    "Arthur’s mother in the Welsh Brut, daughter of Amlawdd Wledig in the Welsh pedigrees. Through her, Arthur was cousin to Culhwch and to Saint Illtud.",
    "Mam Arthur ym Mrut Cymraeg, merch Amlawdd Wledig yn yr achau Cymreig. Drwyddi hi roedd Arthur yn gefnder i Gulhwch ac i Illtud Sant.",
    ["In the Welsh Brut y Brenhinedd, Arthur’s mother is Eigr, the most beautiful woman in the Island of Britain. She married Uthr Bendragon, and bore him a son, Arthur, and a daughter, Anna.",
@@ -176,7 +176,7 @@ PEOPLE = [
 
  # ---------- Arthur's warband ----------
  P("cai", "saints", "Age of Arthur", "Cai fab Cynyr", "Cai fab Cynyr", "Arthur’s first warrior", "Prif ryfelwr Arthur", "Sir_Kay", "heroes",
-   "The first of Arthur’s warriors in the oldest Welsh poems and tales: a hero of wonders who could go nine nights without sleep, fought the Cath Palug on Ynys Môn, and rode with Arthur in the Life of Saint Cadog.",
+   "The first of Arthur’s warriors in the oldest Welsh poems and stories: a hero of wonders who could go nine nights without sleep, fought the Cath Palug on Ynys Môn, and rode with Arthur in the Life of Saint Cadog.",
    "Y cyntaf o ryfelwyr Arthur yn yr hen gerddi a’r chwedlau Cymraeg: arwr rhyfeddodau a allai fynd naw nos heb gwsg, a ymladdodd â’r Gath Balug ar Ynys Môn, ac a farchogodd gydag Arthur ym Muchedd Cadog Sant.",
    ["Cai son of Cynyr Ceinfarfog, Cai Wyn, Cai the Fair, is the first of Arthur’s men in the oldest Welsh poetry. In Pa Gŵr yw’r Porthor?, Arthur speaks of him again and again: Cai fought nine witches on the heights of Ystafngwn, went to Ynys Môn to destroy monsters, and raised his shield against the Cath Palug, the great cat of Môn that had killed nine score warriors. ‘Vain were they who tested Cai,’ Arthur says, and the poem calls him the fair one, ‘tall in the hall’.",
     "Culhwch ac Olwen gives him the gifts of a hero of wonders. He could hold his breath nine nights and nine days under water, and go nine nights and nine days without sleep. No doctor could heal a wound from his sword. When he wished, he could make himself as tall as the tallest tree in the forest, and when the rain fell hardest, whatever he carried would be dry a hand’s breadth above and below, so great was the heat in him. It is Cai who wins Wrnach the Giant’s sword, and Cai and Bedwyr who pluck the beard of Dillus the Bearded.",
@@ -345,7 +345,7 @@ PEOPLE = [
 GROUPS = [
  ("Arthur’s line: the house of Gwent and Glywysing", "Llinach Arthur: tŷ Gwent a Glywysing",
   ["tewdrig", "meurig-ap-tewdrig", "onbrawst", "arthur", "morgan-mwynfawr"]),
- ("Arthur’s family in the Welsh tales", "Teulu Arthur yn y chwedlau Cymraeg",
+ ("Arthur’s family in the Welsh stories", "Teulu Arthur yn y chwedlau Cymraeg",
   ["uthr-bendragon", "eigr", "emrys-wledig", "gwenhwyfar", "madog-ap-uthr", "eliwlod", "llacheu", "amr", "gwydre", "gwalchmai", "medrawd", "culhwch", "olwen"]),
  ("Arthur’s warriors and court", "Rhyfelwyr a llys Arthur",
   ["cai", "bedwyr", "glewlwyd", "caradog-freichfras", "tegau-eurfron", "mabon", "gwrhyr", "menw", "owain-ab-urien", "peredur", "geraint-fab-erbin", "enid", "gwyn-ap-nudd"]),

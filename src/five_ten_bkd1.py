@@ -132,7 +132,7 @@ ADD["person:elen-luyddog"] = dict(
         "## Her Sons, Her Cousin and Caernarfon",
         "R. W. Morgan gathered the Welsh memory of her family. Under Macsen and ‘Helen daughter of Eudav, Prince of Cambria, his wife’, the last of the Three Silver Hosts left Britain for the conquest of the Continent; their son Owain Finddu was made Caesar; and Cynan Meiriadog of Powys, ‘the cousin of Helen’, was made king of Armorica, the first of the line of Breton kings and dukes that ran on to Anne of Brittany, twice queen of France, in the fifteenth century. When Macsen fell near Aquileia in 388, the rest of his army settled under Cynan in Brittany.[[cite:tbkd1-morgan]]",
         "Morgan also kept a memory of Caernarfon itself. The emperor Constantius, he wrote, loved Caer Seiont above all his seats, and asked in his will to be buried there, and his tomb was moved inside the church in the time of Edward I.[[cite:tbkd1-morgan]] Caernarfon remembered its emperors and its empress for a thousand years, and when Edward built his great castle there, he built it in the town of Elen.",
-        "For me, Elen of the Hosts is the first great heroine of the Welsh tales: the princess of Arfon who would not be fetched like a prize, who chose her own gifts, who knew her brothers’ banners at the walls of Rome, and whose name is still on the roads that run the length of Wales.",
+        "For me, Elen of the Hosts is the first great heroine of the Welsh stories: the princess of Arfon who would not be fetched like a prize, who chose her own gifts, who knew her brothers’ banners at the walls of Rome, and whose name is still on the roads that run the length of Wales.",
     ],
     cy=[
         "## Y Freuddwyd yn Llawn",

@@ -289,7 +289,7 @@ PAGES["duran"] = dict(pEn=[
     "Welsh tradition names several sons of Arthur, and every one of them dies young. Llacheu, the son praised in the Black Book of Carmarthen, fell in battle; Amr was buried beside the spring of Gamber in Ergyng, by a grave that Nennius says could never be measured the same twice. Duran is one more of them, slain in battle, with the crows gathering.",
     "## Sanddef of the angel’s face",
     "The man Arthur calls on is Sanddef Bryd Angel. Culhwch and Olwen tells that he was one of the three men who came alive from the battle of Camlan, because he was so beautiful that every man who saw him thought he was an angel of heaven sent to help, and no one would raise a hand against him.[[cite:wt-mj-duran]] So the father asks the fairest of his warriors to keep the crows from his son’s face, and remembers, in the last line, the mother who loved and reared him.",
-    "## Englynion of the tales",
+    "## Englynion of the stories",
     "Jenny Rowland, who edited all the old saga englynion, printed this stanza in her Early Welsh Saga Poetry. Like the stanzas of Llywarch Hen and Heledd, it is the voice of a character in a tale, spoken at the moment of grief, the kind of verse that the storytellers kept while the prose around it was told from memory.[[cite:wt-rowland]]",
 ], pCy=[
     "|| Cedwir yn | Llawysgrif Mostyn 131, tudalen 770, y bymthegfed ganrif",
@@ -605,7 +605,7 @@ _MJ = (W, "Mary Jones", "Welsh Texts, in her library of old texts", "maryjones.u
 _JACKSON = (P, "Kenneth Jackson (ed.)", "Early Welsh Gnomic Poems", "University of Wales Press, 1935",
             "The wise-saying poems of early Wales, edited and explained.", "Cerddi doethineb Cymru gynnar, wedi’u golygu a’u hesbonio.")
 _ROWLAND = (P, "Jenny Rowland", "Early Welsh Saga Poetry: A Study and Edition of the Englynion", "D. S. Brewer, 1990",
-            "The englynion of the old tales, with translations.", "Englynion yr hen chwedlau, gyda chyfieithiadau.")
+            "The englynion of the old stories, with translations.", "Englynion yr hen chwedlau, gyda chyfieithiadau.")
 _JARMAN = (B, "A. O. H. Jarman", "The Legend of Merlin", "University of Wales Press, 1960",
            "Myrddin in the Welsh poems, by the scholar who edited them.", "Myrddin yn y cerddi Cymraeg, gan yr ysgolhaig a’u golygodd.")
 _BARTRUM = (P, "P. C. Bartrum (ed.)", "Early Welsh Genealogical Tracts", "University of Wales Press, 1966",
@@ -621,7 +621,7 @@ REFS = {
     "text-coronog": dict(dwb=["iolo-morganwg"], items=[_IOLO_MSS, (B, "Glanmor Williams", "Prophecy, Poetry and Politics in Medieval and Tudor Wales", "in British Government and Administration, ed. H. Hearder and H. R. Loyn, University of Wales Press, 1974",
                                                                    "The prophecies of the mab darogan and the coming of the Tudors.", "Daroganau’r mab darogan a dyfodiad y Tuduriaid."), _MJ]),
     "text-duran": dict(items=[_ROWLAND, (B, "Rachel Bromwich, A. O. H. Jarman and Brynley F. Roberts (eds)", "The Arthur of the Welsh", "University of Wales Press, 1991",
-                                         "Arthur and his family in the Welsh poems and tales.", "Arthur a’i deulu yng ngherddi a chwedlau Cymru."), _MJ]),
+                                         "Arthur and his family in the Welsh poems and stories.", "Arthur a’i deulu yng ngherddi a chwedlau Cymru."), _MJ]),
     "text-months": dict(items=[_JACKSON, _MJ]),
     "text-crane": dict(items=[_ROWLAND, _MJ]),
     "text-bidiau": dict(items=[_JACKSON, (P, "J. Gwenogvryn Evans (ed.)", "The Poetry in the Red Book of Hergest", "Llanbedrog, 1911",
@@ -633,7 +633,7 @@ REFS = {
     "text-branhorn": dict(items=[TRIADS, (P, "Ifor Williams and J. Llywelyn Williams (eds)", "Gwaith Guto’r Glyn", "University of Wales Press, 1939",
                                           "The poems of Guto’r Glyn, with his lines on Brân Galed.", "Cerddi Guto’r Glyn, gyda’i linellau am Frân Galed."), _MJ]),
     "text-gwyn": dict(items=[(B, "Rachel Bromwich and D. Simon Evans (eds)", "Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale", "University of Wales Press, 1992",
-                              "Gwyn ap Nudd in the oldest of the Arthurian tales.", "Gwyn ap Nudd yn yr hynaf o chwedlau Arthur."), _MJ]),
+                              "Gwyn ap Nudd in the oldest of the Arthurian stories.", "Gwyn ap Nudd yn yr hynaf o chwedlau Arthur."), _MJ]),
     "text-elaeth": dict(items=[(P, "A. O. H. Jarman (ed.)", "Llyfr Du Caerfyrddin", "Gwasg Prifysgol Cymru, 1982",
                                 "The Black Book of Carmarthen in print, with Elaeth’s two poems.", "Llyfr Du Caerfyrddin mewn print, gyda dwy gerdd Elaeth."),
                                (B, "S. Baring-Gould and John Fisher", "The Lives of the British Saints", "Honourable Society of Cymmrodorion, four volumes, 1907–13",

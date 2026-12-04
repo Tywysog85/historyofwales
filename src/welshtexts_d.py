@@ -1,4 +1,4 @@
-"""The old Welsh texts (src/welshtexts.py), part four: the tales that the site only named until now. Trystan and
+"""The old Welsh texts (src/welshtexts.py), part four: the stories that the site only named until now. Trystan and
 Esyllt, Urien and Modron, the Life of Collen, Myrddin Wyllt, Huail son of Caw, how Maelgwn became king, the
 privileges of Arfon, the answer of Dunod, the giants of Wales, the oldest animals, the grave of Arthur and Amaethon
 with the Battle of the Trees. Translations are the site's own, made from the medieval Welsh; quotations stay short.
@@ -284,7 +284,7 @@ PAGES["huail"] = dict(pEn=[
 ], people=["gildas", "arthur", "elis-gruffydd", "gerallt-gymro"], links=[("person-gildas.html", "Gildas", "Gildas"), ("story-arthur.html", "Arthur", "Arthur"), ("person-elis-gruffydd.html", "Elis Gruffydd", "Elis Gruffydd")])
 
 PAGES["maelgwn"] = dict(pEn=[
-    "|| Kept | among the old tales copied into the Welsh law books",
+    "|| Kept | among the old stories copied into the Welsh law books",
     "|| Place | Traeth Maelgwn, the sands at the mouth of the Dyfi below Aberdyfi",
     "|| People | Maelgwn Gwynedd and Maeldaf the Elder, lord of Penardd",
     "Maelgwn Gwynedd, who died about 547, was the mightiest king of his age in Britain. Gildas called him the island dragon, and he stood above the other kings in power as in stature.[[cite:ps-maelgwn,g83-lloyd-maelgwn,sa-ac]] The Welsh law books keep a short tale of how he came to be chief king over all the Cymry.[[cite:wt-mj-maelgwn]]",
@@ -439,9 +439,9 @@ _MJ = (W, "Mary Jones", "Welsh Texts, in her library of old texts", "maryjones.u
        "The Welsh of many old texts with English translations, gathered on one website.",
        "Cymraeg llawer o hen destunau gyda chyfieithiadau Saesneg, wedi’u casglu ar un wefan.", "https://www.maryjones.us/ctexts/index_welsh.html")
 _ARTHUR_W = (B, "Rachel Bromwich, A. O. H. Jarman and Brynley F. Roberts (eds)", "The Arthur of the Welsh", "University of Wales Press, 1991",
-             "Arthur in the Welsh poems, tales and chronicles, by the leading scholars.", "Arthur yng ngherddi, chwedlau a chroniclau Cymru, gan yr ysgolheigion blaenaf.")
+             "Arthur in the Welsh poems, stories and chronicles, by the leading scholars.", "Arthur yng ngherddi, chwedlau a chroniclau Cymru, gan yr ysgolheigion blaenaf.")
 _LAWS = (P, "Aneurin Owen (ed. and trans.)", "Ancient Laws and Institutes of Wales", "Record Commission, London, 1841",
-         "The Welsh law books in Welsh and English, with the tales of Maelgwn and of the men of Arfon.",
+         "The Welsh law books in Welsh and English, with the stories of Maelgwn and of the men of Arfon.",
          "Llyfrau cyfraith Cymru yn Gymraeg ac yn Saesneg, gyda chwedlau Maelgwn a gwŷr Arfon.")
 _BARING = (B, "S. Baring-Gould and John Fisher", "The Lives of the British Saints", "Honourable Society of Cymmrodorion, four volumes, 1907–1913",
            "Every saint of Wales and Cornwall, with the Welsh text of the Life of Collen.", "Pob sant yng Nghymru a Chernyw, gyda thestun Cymraeg Buchedd Collen.")
@@ -466,7 +466,7 @@ REFS = {
                                       "The councils of the British Church, with the answer of Dunod in Welsh.", "Cynghorau Eglwys Prydain, gydag ateb Dunod yn Gymraeg."), _MJ]),
     "text-giants": dict(dwb=["sion-dafydd-rhys"], items=[_MJ]),
     "text-animals": dict(items=[(P, "Isaac Foulkes (ed.)", "Cymru Fu", "Hughes and Son, Wrexham, 1862",
-                                 "Welsh tales and lore, with the oldest animals.", "Chwedlau a llên gwerin Cymru, gyda’r anifeiliaid hynaf."), TRIADS, _MJ]),
+                                 "Welsh stories and lore, with the oldest animals.", "Chwedlau a llên gwerin Cymru, gyda’r anifeiliaid hynaf."), TRIADS, _MJ]),
     "text-burial": dict(items=[_GERALD, _ARTHUR_W]),
     "text-amaethon": dict(items=[(P, "Owen Jones, Iolo Morganwg and William Owen Pughe (eds)", "The Myvyrian Archaiology of Wales", "volume I, London, 1801",
                                   "The great printing of the old Welsh poems, with the tale of Amaethon.", "Argraffiad mawr yr hen gerddi Cymraeg, gyda chwedl Amaethon."), TRIADS, _MJ]),

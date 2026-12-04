@@ -205,7 +205,7 @@ _c("t29c-dwb-tal", ("DWB", "Y Bywgraffiadur"), "Taliesin (fl. 6th century), poet
 
 _c("t29c-dwb-llyw", ("DWB", "Y Bywgraffiadur"), "Llywarch Hen (fl. 6th century)",
    ("David Myrddin Lloyd, Dictionary of Welsh Biography (1959)", "David Myrddin Lloyd, Y Bywgraffiadur Cymreig (1959)"),
-   ("Llywarch Hen, a sixth-century British prince and hero of a cycle of Welsh tales of the mid-ninth century, was on both "
+   ("Llywarch Hen, a sixth-century British prince and hero of a cycle of Welsh stories of the mid-ninth century, was on both "
     "sides a cousin of Urien of Rheged, who fought the sons of Ida; princes of Gwynedd and other provinces descended from "
     "him through Merfyn Frych and Rhodri Mawr; about the middle of the ninth century, in a time of adversity for Powys, a "
     "Powys story-teller composed the cycle about Llywarch and his sons; its englynion survive mainly in the Red Book of "

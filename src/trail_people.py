@@ -123,7 +123,7 @@ LONG = {
    "In the poems’ own refrain, the poet says that until he grows old and dies, he will never be glad unless he praises Urien.",
    "## The Book of Taliesin",
    "His poems were handed down by the bards for seven hundred years and copied into the Book of Taliesin around 1350, which is now in the National Library of Wales. The great scholar Sir Ifor Williams showed that a dozen of its poems are the work of the 6th-century poet himself, which makes them among the oldest poems in any living language of Europe.",
-   "## Taliesin of the tales",
+   "## Taliesin of the stories",
    "Later Wales made him a figure of wonder. The tale of Taliesin tells that he was first the boy Gwion Bach, who tasted three drops from the cauldron of Ceridwen beside Llyn Tegid and gained all knowledge, was swallowed by her and reborn, and was found as a baby in a fishing weir by Elffin. At the court of Maelgwn Gwynedd he outsang all the king’s bards. For the poets who came after, Taliesin was the model of the inspired bard, and a grave near Tal-y-bont in Ceredigion is still called Bedd Taliesin."],
   ["Taliesin yw’r bardd Cymraeg cynharaf y mae ei eiriau ei hun gennym o hyd. Canai yn ail hanner y chweched ganrif, yn yr Hen Ogledd, y teyrnasoedd Brythonig a ymestynnai bryd hynny o Gymru drwy’r hyn sydd heddiw’n ogledd Lloegr a de’r Alban, lle siaradai’r bobl y Frythoneg, iaith yr hen Frythoniaid, a ddaeth yn Gymraeg.",
    "## Bardd Urien",

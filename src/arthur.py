@@ -18,7 +18,7 @@ PERSON_LONG = (
   "|| Grandfather | Tewdrig, king, saint and martyr",
   "|| Son | Morgan Mwynfawr, ‘the Generous’",
   "|| His court | Caerleon on Usk, in Welsh tradition",
-  "|| His queen, in the Welsh tales | Gwenhwyfar",
+  "|| His queen, in the Welsh stories | Gwenhwyfar",
   "|| His sword, in Culhwch ac Olwen | Caledfwlch",
   "|| Dates in Welsh tradition | about AD 503 to 579 (some reckonings put him a century later)",
 

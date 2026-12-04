@@ -4,7 +4,7 @@ Each week is written once and then kept in src/quiz_weeks.json, so a week's ques
 is made (the leaderboard scores against them). The build adds any missing weeks up to a year ahead; a week that has
 gone out is never rewritten. To change a question, edit quiz_weeks.json by hand.
 
-Every question comes from what the site already says (On this day, the people, the places, Words to know, the tales),
+Every question comes from what the site already says (On this day, the people, the places, Words to know, the stories),
 in English and Welsh, so the facts and the wording follow the site's own rules. A week has:
   * three or four questions on the week's anniversaries (the same days the Monday email covers): in which year, what
     happened on a day, who was born or died, whose feast day it is
@@ -82,13 +82,13 @@ def _first_sentence(s):
 class Pool:
     """Everything a quiz can be made from, with what has already been used."""
 
-    def __init__(self, otd, people, places, place_pic, words, tales, events, page_pic):
+    def __init__(self, otd, people, places, place_pic, words, stories, events, page_pic):
         self.otd = [r for r in otd if r[2] in ("ev", "born", "died", "feast") and r[0] != "02-29"]
         self.people = [p for p in people if p[5] and p[3]]
         self.places = places
         self.place_pic = place_pic   # place id -> (picture, credit) for the photographs
         self.words = words
-        self.tales = tales
+        self.tales = stories
         self.events = [e for e in events if e[1] and e[1] > 0]
         self._pp = page_pic          # page -> small picture, or None
         self.used = {"otd": set(), "person": set(), "pic": set(), "clue": set(), "word": set(), "tale": set(), "first": set()}

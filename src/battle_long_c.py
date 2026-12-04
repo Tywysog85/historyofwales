@@ -84,7 +84,7 @@ LONG["painscastle"] = dict(
         "## 13 August",
         "Geoffrey fitz Peter, the new justiciar of England, saw that only a victory in the open field could save the castle. On 13 August he attacked the Welsh host, drawn up in three divisions, one of foot, one of horse and one mixed, and at the first onset it broke.[[cite:bt3-lloyd-pains]] Among the fallen the Brut names Anarawd ab Einion, Rhirid ab Iestyn and Rhodri ap Hywel, and Maredudd ap Cynan was taken prisoner.[[cite:bt3-brut-1198]]",
         "## Moll Walbee",
-        "The English annals called the place ‘Matilda’s castle’, after Maud de Braose. She lived on in the tales of the border as ‘Moll Walbee’, who was said to have built Hay Castle in a single night.[[cite:bt3-lloyd-pains]]",
+        "The English annals called the place ‘Matilda’s castle’, after Maud de Braose. She lived on in the stories of the border as ‘Moll Walbee’, who was said to have built Hay Castle in a single night.[[cite:bt3-lloyd-pains]]",
         "## What it meant",
         "Lloyd called the battle a decisive triumph for English power in mid Wales.[[cite:bt3-lloyd-pains]] The leadership of the Welsh passed to Llywelyn ap Iorwerth of Gwynedd, and in 1215 Gwenwynwyn himself swore homage to him.[[cite:bt3-gwen-dwb]] But the words of 1198 lived on. Llywelyn Fawr, and his grandson Llywelyn ap Gruffudd after him, fought for the same rights and bounds of the Welsh that Gwenwynwyn had sworn the princes to.",
     ],

@@ -20,7 +20,7 @@ KINDS = [
     ("places", "Historic places", "Lleoedd hanesyddol", lambda x: x["k"] == "place"),
     ("towns", "Towns and villages", "Trefi a phentrefi", lambda x: x["k"] == "town"),
     ("reads", "Long reads and guides", "Erthyglau a chanllawiau", lambda x: x["k"] in ("story", "topic", "era", "trail")),
-    ("tales", "Legends and tales", "Chwedlau", lambda x: x["k"] == "legend" or x["u"].startswith("mabinogi-")),
+    ("tales", "Legends and stories", "Chwedlau", lambda x: x["k"] == "legend" or x["u"].startswith("mabinogi-")),
     ("texts", "Old books and texts", "Hen lyfrau a thestunau", lambda x: x["k"] in ("text", "book")),
     ("more", "Kings, saints, visits and more", "Brenhinoedd, seintiau, ymweliadau a mwy", lambda x: True),
 ]
@@ -171,12 +171,12 @@ def page(index, pages):
     none = f'<p class="ref-none" id="bz-none" hidden>{bi("Nothing matches. Try fewer words, or the search button at the top of the page.", "Does dim yn cyfateb. Rhowch gynnig ar lai o eiriau, neu’r botwm chwilio ar frig y dudalen.")}</p>'
     main = (g["hero"]("kings", f'<a href="index.html">{g["SITE"]}</a> / <a href="reference.html">{bi("Look it up", "Chwilio’r hanes")}</a>', "book",
                       "Every page, A to Z", "Pob tudalen, A i Y", "Browse everything", "Pori popeth",
-                      f"All {n:,} people, events, places, towns, long reads, tales and old texts on the site in one list. Tap a letter, choose a kind or an age, or type to narrow it down.",
+                      f"All {n:,} people, events, places, towns, long reads, stories and old texts on the site in one list. Tap a letter, choose a kind or an age, or type to narrow it down.",
                       f"Pob un o’r {n:,} o bobl, digwyddiadau, lleoedd, trefi, erthyglau, chwedlau a hen destunau ar y wefan mewn un rhestr. Tapiwch lythyren, dewiswch fath neu oes, neu teipiwch i’w chulhau.",
                       art="book")
             + g["section"](begin(n) + tools + _list(entries, "en") + _list(entries, "cy") + none, top=True))
     return g["page"]("browse.html", "Browse everything, A to Z · History of Wales",
-                     f"Every page on History of Wales in one A to Z: {n_kind['people']} people, {n_kind['events']} events, {n_kind['places']} historic places, {n_kind['towns']} towns and villages, long reads, tales and old Welsh texts.",
+                     f"Every page on History of Wales in one A to Z: {n_kind['people']} people, {n_kind['events']} events, {n_kind['places']} historic places, {n_kind['towns']} towns and villages, long reads, stories and old Welsh texts.",
                      main, era="kings", active="reference.html", track="page:browse", extra=JS)
 
 
