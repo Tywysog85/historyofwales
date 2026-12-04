@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **OCR a scanned book PDF (4 Dec 2026):** when `pdftotext` gives almost nothing (NLW Welsh Journals scans), `apt-get install -y tesseract-ocr`, `pdftoppm -r 200 -gray -png`, then `OMP_THREAD_LIMIT=1 xargs -P4 tesseract` (without the limit, 4 jobs fight for threads and run ~20x slower). Keep the OCR text in the scratchpad, not the repo. Used for the Builth longhouses page (`src/lr_builth_longhouses.py`).
+- **Welsh Journals Online (4 Dec 2026):** journals.library.wales blocks curl (Cloudflare check); use the built-in browser on Ifan's PC. Search address: `https://journals.library.wales/search?query=<words>` (quotes for a phrase); results give journal, volume, year, page. Most post-1900 articles are in copyright: facts in own words, credit the author. Ideas list: shared folder `book-pages/welsh-journals-ideas-4dec.md`.
 - **Daily run when usage is high** (4 Dec): reuse that day’s Search Console export instead of a PC stats job, and send 2 helpers with 3 pages each (about 6 pages) instead of 3 helpers.
 - **Reading-time labels (4 Dec 2026):** `src/read_time.py` (`RT.fix(out)` near the end of `build.py`) counts each built page's article text at 230 wpm (poem in full counts; source-chip notes, captions, `<aside>`, buttons don't) and rewrites every "N min" label: byline, contents list, long-read cards and `data-time`, Browse, trail stops. Hand-typed `mins=` no longer matters. Gotcha: source chips hide long notes in the page, so a plain text count of a page is often 2–3× the real read.
 ### A new card on the Symbols hub (4 Dec 2026)
