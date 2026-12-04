@@ -289,7 +289,7 @@ add("Q1985853", "crown", "Rebuilt for the Lord Edward, later Edward I", "Fe’i 
 add("Q12071213", "crown", "Probably William Rufus, inside a Roman fort", "Gwilym Goch yn ôl pob tebyg, o fewn caer Rufeinig", "1095",
     "In the Fourth Branch of the Mabinogi, Mur Castell here is the court of Lleu Llaw Gyffes, where Blodeuwedd lived.",
     "Ym Mhedwaredd Gainc y Mabinogi, Mur Castell yma yw llys Lleu Llaw Gyffes, lle bu Blodeuwedd yn byw.",
-    ["legend-blodeuwedd.html"])
+    ["place-tomenymur.html", "legend-blodeuwedd.html"])
 
 # ---- built by Norman and Marcher lords ----
 add("Q682601", "norman", "Gilbert de Clare, lord of Glamorgan", "Gilbert de Clare, arglwydd Morgannwg", "1268–1271",
@@ -370,7 +370,7 @@ add("Q2275648", "norman", "Hugh d’Avranches, Earl of Chester", "Hugh d’Avran
 add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     "Before the Normans came, Gruffudd ap Llywelyn, king of all Wales, had his court at Rhuddlan.",
     "Cyn i’r Normaniaid ddod, roedd gan Gruffudd ap Llywelyn, brenin Cymru gyfan, ei lys yn Rhuddlan.",
-    ["person-gruffudd-ap-llywelyn.html"])
+    ["place-twthill-castle.html", "person-gruffudd-ap-llywelyn.html"])
 add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarll Lincoln", "from 1282",
     "Built over the court of Dafydd ap Gruffudd, with a triple-towered gatehouse.",
     "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.",
@@ -436,7 +436,7 @@ add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.",
     ["place-skenfrith-castle.html", "place-grosmont-castle.html", "place-white-castle.html"])
 add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "", ["place-abergavenny-castle.html", "battle-abergavenny.html"])
-add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "")
+add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "", ["place-usk-castle.html"])
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
     "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.")
@@ -456,7 +456,7 @@ add("Q17741518", "norman", "The de la Roche family", "Teulu de la Roche", "late 
     "Castell bach tŵr crwn ar glogwyn uwchben Daugleddau, rhan uchaf Aberdaugleddau.",
     ["place-benton-castle.html"])
 add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th century",
-    "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.")
+    "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.", ["place-tretower.html"])
 add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
