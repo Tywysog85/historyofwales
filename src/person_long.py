@@ -54,6 +54,7 @@ for _c in CASTLES:
     except ModuleNotFoundError as _err:
         if _err.name != "person_long_castle_" + _c:
             raise
+FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}

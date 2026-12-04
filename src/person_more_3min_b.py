@@ -73,17 +73,6 @@ ADD["samuel-griffith"] = dict(en=[
 ])
 
 # ---------------------------------------------------------------- Llywelyn ap Gruffudd Fychan
-ADD["llywelyn-ap-gruffudd-fychan"] = dict(en=[
-    "## Caeo and the gold of Dolaucothi",
-    "Llywelyn’s country of Caeo holds a treasure found nowhere else in Britain: Dolaucothi, near Pumsaint, the only known Roman gold mine in the island. The Romans set up a fort where Pumsaint now stands about AD 70, and between AD 70 and 80 they began the first great workings, open-cast pits and tunnels cut with picks and hammers, with water brought in by leats and tanks to scour away the soil and wash the crushed ore. Their pick-marks can still be seen.[[cite:g43-nt-dolaucothi,g03-imperial-dolau]]",
-    "A Roman road ran south from the settlement at Pumsaint towards Llandovery, the town where Llywelyn would give his life.[[cite:g43-coflein-pumsaint]]",
-    "Men came back to the gold of Caeo again and again. In 1797 a farmer ploughing near the mines turned up a hoard of gold ornaments, among them part of a Roman bracelet with serpent heads, now in the British Museum. The mines were worked again in 1905–12 and 1933–38, the last mining ended in October 1938, and in 1940 they were given to the National Trust, which shows visitors the old workings today.[[cite:g43-nt-dolaucothi,g03-imperial-dolau]]",
-], cy=[
-    "## Caeo ac aur Dolaucothi",
-    "Mae gwlad Llywelyn yng Nghaeo yn dal trysor na cheir mo’i debyg yn unman arall ym Mhrydain: Dolaucothi, ger Pumsaint, yr unig fwynglawdd aur Rhufeinig y gwyddys amdano yn yr ynys. Cododd y Rhufeiniaid gaer lle saif Pumsaint heddiw tua 70 OC, a rhwng 70 ac 80 OC dechreuasant y gweithfeydd mawr cyntaf, pyllau agored a thwneli a naddwyd â chaib a morthwyl, gyda dŵr yn dod drwy ffosydd a thanciau i sgwrio’r pridd ymaith a golchi’r mwyn mâl. Gellir gweld ôl eu ceibiau o hyd.[[cite:g43-nt-dolaucothi,g03-imperial-dolau]]",
-    "Rhedai ffordd Rufeinig tua’r de o’r anheddiad ym Mhumsaint i gyfeiriad Llanymddyfri, y dref lle byddai Llywelyn yn rhoi ei fywyd.[[cite:g43-coflein-pumsaint]]",
-    "Daeth pobl yn ôl at aur Caeo dro ar ôl tro. Yn 1797 trodd ffermwr a oedd yn aredig ger y mwynfeydd gelc o dlysau aur i’r golwg, yn eu plith ran o freichled Rufeinig â phennau seirff, sydd bellach yn yr Amgueddfa Brydeinig. Gweithiwyd y mwynfeydd eto yn 1905–12 ac 1933–38, daeth y cloddio olaf i ben ym mis Hydref 1938, ac yn 1940 fe’u rhoddwyd i’r Ymddiriedolaeth Genedlaethol, sy’n dangos yr hen weithfeydd i ymwelwyr heddiw.[[cite:g43-nt-dolaucothi,g03-imperial-dolau]]",
-])
 
 # ---------------------------------------------------------------- Richard Roberts
 ADD["richard-roberts-engineer"] = dict(en=[
