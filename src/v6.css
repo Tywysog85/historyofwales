@@ -1231,6 +1231,18 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .s-grid.four .s-card h3 { font-size: 1.3rem }
 @media (max-width: 1100px) { .s-grid.four { grid-template-columns: 1fr 1fr } }
 @media (max-width: 560px) { .s-grid.four { grid-template-columns: 1fr } }
+/* ---------- the box straight after a long read: share it, then read on (Ifan, 4 Dec 2026) ---------- */
+.end-box { margin: 2.5rem 0 1rem; background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--c, var(--gold)); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem 1.6rem }
+.end-box .sub-h { margin: .2rem 0 .5rem }
+.end-box .end-lede { margin: 0 0 1rem; color: var(--muted, inherit) }
+.end-box .end-rn { margin: 1.6rem 0 .8rem }
+.end-share { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 }
+.end-share .btn { display: inline-flex; align-items: center; gap: .55rem }
+.btn.fb-share { background: #1877f2; border-color: #1877f2; color: #fff; font-weight: 600 }
+.btn.fb-share:hover, .btn.fb-share:focus-visible { background: #0f5fd0; border-color: #fff; color: #fff }
+.fb-f { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: #fff; color: #1877f2; font: 700 1rem/1 Arial, sans-serif }
+@media (max-width: 560px) { .end-box { padding: 1.1rem 1rem 1.2rem } .end-share .btn { flex: 1 1 100%; justify-content: center } }
+@media print { .end-box { display: none } }
 @media print { .toc-pill, .h-link { display: none !important } .toc { break-inside: avoid } .toc details > * { display: block } }
 /* ---------- a shorter opening screen on computers, so "Twelve ages of Wales" shows when the page loads (Ifan, 14 Nov 2026) ---------- */
 @media (min-width: 1100px) {
