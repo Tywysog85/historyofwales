@@ -510,9 +510,21 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     nav.addEventListener("click", function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
     nav.addEventListener("dragstart", function (e) { e.preventDefault(); });
     if (reduce) return;
+    /* A pause button that stays paused until pressed again, remembered on this device (evening site check, 4 Dec 2026,
+       item 2; Ifan chose a small button on the band only). Hidden where the band stands still (phones). */
+    var paused = false;
+    try { paused = localStorage.getItem("hc-mq-paused") === "1"; } catch (e) {}
+    var pb = document.createElement("button");
+    pb.type = "button"; pb.className = "mq-pause";
+    function showPause() {
+      pb.innerHTML = '<span aria-hidden="true">' + (paused ? "▶" : "❚❚") + "</span> " + (paused ? T("Play words", "Chwarae’r geiriau") : T("Pause words", "Oedi’r geiriau"));
+      pb.title = paused ? T("Start the moving words again", "Ailddechrau’r geiriau sy’n symud") : T("Stop the moving words", "Atal y geiriau sy’n symud");
+    }
+    pb.addEventListener("click", function () { paused = !paused; try { localStorage.setItem("hc-mq-paused", paused ? "1" : "0"); } catch (e) {} showPause(); });
+    showPause(); nav.appendChild(pb);
     requestAnimationFrame(function step(t) {
       var dt = Math.min(50, t - (last || t)); last = t;
-      if (H && !hold && !down && t > idle) { off += dt * 0.04; put(); }
+      if (H && !hold && !down && !paused && t > idle) { off += dt * 0.04; put(); }
       requestAnimationFrame(step);
     });
   })();
@@ -521,6 +533,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   $$("[data-count]").forEach(function (el) {
     var target = +el.dataset.count, suf = el.dataset.suffix || "", st = null;
     if (reduce) return;
+    /* screen readers hear only the final figure, never the counting (evening site check, 4 Dec 2026, item 5) */
+    var sr = document.createElement("span");
+    sr.textContent = el.textContent;
+    sr.style.cssText = "position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0";
+    el.setAttribute("aria-hidden", "true"); el.parentNode.insertBefore(sr, el);
     function f(ts) { if (!st) st = ts; var p = Math.min(1, (ts - st) / 1600), k = 1 - Math.pow(1 - p, 3); el.textContent = Math.round(target * k).toLocaleString("en-GB") + suf; if (p < 1) requestAnimationFrame(f); }
     requestAnimationFrame(f);
   });

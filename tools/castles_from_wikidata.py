@@ -112,6 +112,7 @@ DROP = {"Q17662008", "Q17676913", "Q7259293", "Q5945293", "Q17664144", "Q2466164
 # castles inside hillforts, or just off the simplified coast, that the rules above would miss
 FORCE = {"Q6912480", "Q7808013", "Q1936320", "Q20589985", "Q1048693", "Q15097770", "Q39011935", "Q38621638"}
 FIX = {"Q1048693": ("Castell y Bere", "Castell y Bere"), "Q2704850": ("Castell Coch", "Castell Coch")}
+YEAR_FIX = {"Q2078555": "1230"}   # Dolbadarn: the same date as its place page, c. 1230 (evening site check, 4 Dec 2026)
 
 KIND = [("Welsh princes' castles", "stone"), ("motte-and-bailey castle", "mb"), ("motte", "motte"), ("ringwork castle", "ring"),
         ("siege castle", "siege"), ("tower house", "tower"), ("peel tower", "tower"), ("fortified manor house", "house"),
@@ -150,6 +151,9 @@ for line in open(os.path.join(cache, "castle.tsv"), encoding="utf-8"):
     kind = next((v for t, v in KIND if t in types), "")
     out.append(dict(q=q, en=en or cy, cy=cy or en, lat=round(lat, 5), lon=round(lon, 5), la=la, kind=kind,
                     y=(f[3][:4] if len(f) > 3 and f[3][:1] in "012" else ""), sl=sl, wp="Welsh princes' castles" in types))
+for r in out:
+    if r["q"] in YEAR_FIX:
+        r["y"] = YEAR_FIX[r["q"]]
 # Welsh names given by hand (25 Nov 2026: about 200 sites had only an English name) are kept when the list is made again
 try:
     _old = {r["q"]: r["cy"] for r in json.load(open(os.path.join(ROOT, "src", "castles_data.json"), encoding="utf-8")) if r["cy"] != r["en"]}

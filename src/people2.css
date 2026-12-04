@@ -38,3 +38,9 @@
 /* 517 cards on one page: the browser lays out and paints only the ones near the screen (content-visibility).
    "auto 340px" is the space a card keeps until it is first drawn; after that the browser remembers its real height. */
 @supports (content-visibility: auto) { #people-grid .plaque { content-visibility: auto; contain-intrinsic-size: auto 340px } }
+/* The same for the longest lists (evening site check, 4 Dec 2026, item 10): an age's people (285 on the Age of Saints) and
+   Browse's 3,400 links in 26 letter groups. Every link stays in the page for readers and search engines; only the drawing waits. */
+@supports (content-visibility: auto) {
+  .people > .plaque { content-visibility: auto; contain-intrinsic-size: auto 340px }
+  .bz-group { content-visibility: auto; contain-intrinsic-size: auto 1600px }
+}

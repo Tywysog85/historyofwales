@@ -963,3 +963,24 @@ SHELF_EXTRA["britons"] += [
      "London before Rome, the Troinovantum of the old British histories, traced in its fords, stones and river.",
      "Llundain cyn Rhufain, Troinofantwm yr hen hanesion Brythonig, wedi’i holrhain yn ei rhydau, ei cherrig a’i hafon."),
 ]
+
+# Pen-y-Gwryd: books on the hotel's own story, the 1953 Everest climb and Charles Evans, in place of the general
+# modern-age list (evening site check, 4 Dec 2026, item 13).
+PAGES["place-penygwryd"] = L(
+    (B, "John Hunt", "The Ascent of Everest", "Hodder and Stoughton, 1953",
+     "The leader’s own account of the 1953 climb, whose team trained in Eryri and made Pen-y-Gwryd their base.",
+     "Hanes arweinydd dringfa 1953 ei hun; ymarferodd y tîm yn Eryri a gwneud Pen-y-Gwryd yn gartref iddynt."),
+    (B, "Wilfrid Noyce", "South Col: One Man’s Adventure on the Ascent of Everest 1953", "Heinemann, 1954",
+     "The climb seen by one of the team, a poet as well as a mountaineer.",
+     "Y ddringfa drwy lygaid un o’r tîm, bardd yn ogystal â dringwr."),
+    (B, "Charles Evans", "Kangchenjunga: The Untrodden Peak", "Hodder and Stoughton, 1956",
+     "The Everest deputy leader’s own book on the 1955 first ascent of Kangchenjunga, another team that met at Pen-y-Gwryd.",
+     "Llyfr dirprwy arweinydd Everest ei hun am ddringo Kangchenjunga am y tro cyntaf yn 1955, tîm arall a gyfarfu ym Mhen-y-Gwryd."),
+    (B, "Jan Morris", "Coronation Everest", "Faber and Faber, 1958",
+     "How the news of the summit was carried down the mountain and reached London on the morning of the Coronation.",
+     "Sut y cariwyd y newyddion o’r copa i lawr y mynydd ac i Lundain ar fore’r Coroni."),
+    (W, "Ed Webster, American Alpine Club", "The Pen Y Gwryd Hotel: Tales From The Smoke Room (review)", "AAC Publications, 2017",
+     "The hotel known to climbers as the PyG, the Everest Room and the signatures on its ceiling.",
+     "Y gwesty a elwir y PyG gan ddringwyr, Ystafell Everest a’r llofnodion ar ei nenfwd.",
+     "https://publications.americanalpineclub.org/articles/13201214209/The-Pen-Y-Gwryd-Hotel-Tales-From-The-Smoke-Room"),
+)
