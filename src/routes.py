@@ -127,7 +127,7 @@ CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _DFR.WIRE.items()})
 import kings_before_rome as _KBRR  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
 CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _KBRR.WIRE.items()})
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
-STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
+STAY = {"404.html", "cy/404.html"}   # served by GitHub for any missing address, so it stays at the top
 
 
 def _parts(name):
@@ -309,7 +309,7 @@ def check(files, static):
 
 
 # ---------- every page easy to find (Ifan, 16 November 2026) ----------
-FIND_OK = {"404.html"}   # pages nobody should link to
+FIND_OK = {"404.html", "cy/404.html"}   # pages nobody should link to
 MAX_CLICKS = 4           # the most clicks from the home page (English or Welsh) to any page
 
 

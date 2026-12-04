@@ -46,7 +46,7 @@ CITES["g34-lloyd-carn"] = dict(short=("J. E. Lloyd, A History of Wales", "J. E. 
 CITES["g34-mabinogi-net"] = dict(short=("Will Parker, The Four Branches", "Will Parker, Y Pedair Cainc"),
     t="The Four Branches of the Mabinogi (home page and bibliographic essay)",
     by=("Will Parker, mabinogi.net", "Will Parker, mabinogi.net"),
-    note=("The Four Branches of the Mabinogi are a quartet of stories in Middle Welsh, the tales of Pwyll, Branwen, Manawydan and Math, ‘a masterpiece of medieval story-telling in its own right’; the earliest full texts are in the White Book of Rhydderch and the Red Book of Hergest; William Owen Pughe first put part of the First Branch into English at the end of the eighteenth century, and Lady Charlotte Guest made the first complete English translation.",
+    note=("The Four Branches of the Mabinogi are a quartet of stories in Middle Welsh, the stories of Pwyll, Branwen, Manawydan and Math, ‘a masterpiece of medieval story-telling in its own right’; the earliest full texts are in the White Book of Rhydderch and the Red Book of Hergest; William Owen Pughe first put part of the First Branch into English at the end of the eighteenth century, and Lady Charlotte Guest made the first complete English translation.",
           "Pedair stori mewn Cymraeg Canol yw Pedair Cainc y Mabinogi, chwedlau Pwyll, Branwen, Manawydan a Math, ac maent yn gampwaith adrodd straeon yr Oesoedd Canol yn eu hawl eu hunain; mae’r testunau llawn cynharaf yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest; William Owen Pughe a roddodd ran o’r Gainc Gyntaf yn Saesneg gyntaf ar ddiwedd y ddeunawfed ganrif, a’r Arglwyddes Charlotte Guest a wnaeth y cyfieithiad Saesneg cyflawn cyntaf."),
     url="https://www.mabinogi.net/bibliog_essay.htm", lang="en")
 

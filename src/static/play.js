@@ -21,6 +21,10 @@
     };
     try { navigator.clipboard.writeText(txt).then(done, failed); } catch (e) { failed(); }
   }
+  /* the date in Wales (UK time), whatever the visitor's own clock zone, so everyone gets the same challenge and it changes at UK
+     midnight, summer time included (site review, 4 Dec 2026); a browser without time zone data uses its own date */
+  function ukYMD() { var n = new Date(); try { var o = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(n).forEach(function (x) { o[x.type] = x.value; }); if (o.year) return [+o.year, +o.month, +o.day]; } catch (e) {} return [n.getFullYear(), n.getMonth() + 1, n.getDate()]; }
+  function ukKey(off) { var p = ukYMD(); return new Date(Date.UTC(p[0], p[1] - 1, p[2] + (off || 0))).toISOString().slice(0, 10); }
   var ERA_NAMES = P.ERAN || {};  /* the age names, from build.py (the twelve ages, src/ages12.py) */
   var render;
 
@@ -28,8 +32,8 @@
   if (kind === "daily") {
     var pool = P.EV.filter(function (e) { return e[0] >= 500 && !e[1]; });
     pool = shuffle(pool, seeded(20261110));
-    var now = new Date(), key = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
-    var dayN = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 10, 10)) / 864e5);
+    var now = new Date(), key = ukKey(0);
+    var dayN = Math.round((Date.parse(key) - Date.UTC(2026, 10, 10)) / 864e5);
     /* each date has a fixed puzzle, written once by the build (src/dailyfix.py); the old shuffle is only a spare */
     var fx = P.DAY && P.DAY[key], ev = fx ? [fx[0], 0, fx[1], fx[2], fx[3], fx[4], fx[5], fx[6]] : pool[((dayN % pool.length) + pool.length) % pool.length];
     var j = HC() ? HC().load() : { d: {} }, st = j.daily && j.daily.date === key ? j.daily : { date: key, g: [], done: false, win: false };
@@ -41,7 +45,7 @@
     function persist() {
       if (!HC()) return; var jj = HC().load(); jj.daily = st;
       if (st.done && jj.d.last !== key) {
-        var y = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1), yk = y.getFullYear() + "-" + ("0" + (y.getMonth() + 1)).slice(-2) + "-" + ("0" + y.getDate()).slice(-2);
+        var yk = new Date(Date.parse(key) - 864e5).toISOString().slice(0, 10);
         jj.d.streak = jj.d.last === yk ? (jj.d.streak || 0) + 1 : 1; jj.d.best = Math.max(jj.d.best || 0, jj.d.streak); jj.d.played = (jj.d.played || 0) + 1; if (st.win) jj.d.wins = (jj.d.wins || 0) + 1; jj.d.last = key;
       }
       HC().save(jj); HC().check();
@@ -96,7 +100,7 @@
        part-played keeps its own puzzle and guesses, and a note says a new one is out */
     var NEWDAY = false;
     var dayCheck = function () {
-      var n2 = new Date(), k2 = n2.getFullYear() + "-" + ("0" + (n2.getMonth() + 1)).slice(-2) + "-" + ("0" + n2.getDate()).slice(-2);
+      var k2 = ukKey(0);
       if (k2 === key || NEWDAY) return;
       if (st.done || !st.g.length) { location.reload(); return; }
       NEWDAY = true; render();

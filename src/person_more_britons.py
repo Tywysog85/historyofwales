@@ -214,7 +214,7 @@ ADD["gilfaethwy"] = dict(en=[
 
 # ---------------------------------------------------------------- Goewin
 CITES["pxb-goe-cy"] = cyw("Goewin",
-    "Her words in the Middle Welsh: ‘Arglwydd, cais forwyn a fo is dy draed weithion. Gwraig wyf fi.’; some, following W. J. Gruffydd in Math vab Mathonwy, think Goewin was originally Math’s wife; the poet Lewys Môn (fl. 1485–1527), learned in the old tales, makes Arianrhod, not Goewin, the maiden who held Math’s feet, which suggests he knew another version of the tale now lost.",
+    "Her words in the Middle Welsh: ‘Arglwydd, cais forwyn a fo is dy draed weithion. Gwraig wyf fi.’; some, following W. J. Gruffydd in Math vab Mathonwy, think Goewin was originally Math’s wife; the poet Lewys Môn (fl. 1485–1527), learned in the old stories, makes Arianrhod, not Goewin, the maiden who held Math’s feet, which suggests he knew another version of the tale now lost.",
     "Ei geiriau yn y Gymraeg Canol: ‘Arglwydd, cais forwyn a fo is dy draed weithion. Gwraig wyf fi.’; mae rhai, yn dilyn W. J. Gruffydd yn Math vab Mathonwy, yn credu mai gwraig Math oedd Goewin yn wreiddiol; mae’r bardd Lewys Môn (fl. 1485–1527), oedd yn hyddysg yn yr hen straeon, yn gwneud Arianrhod, nid Goewin, yn forwyn a ddaliai draed Math, sy’n awgrymu ei fod yn gwybod am fersiwn arall o’r stori sydd bellach ar goll.")
 ADD["goewin"] = dict(en=[
     "## First her, then himself",

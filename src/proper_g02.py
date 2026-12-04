@@ -476,7 +476,7 @@ CITES["g02-bbc-rhayadergold"] = dict(short=("BBC News", "BBC News"), t="Ancient 
           "Dangoswyd dau gasgliad o aur hynafol a gafwyd 55 mlynedd ar wahân mewn caeau yn Rhaeadr gyda’i gilydd yn Amgueddfa ac Oriel CARAD Rhaeadr: yn 1899 cafodd James Marston fodrwy, breichled a choler aur Rufeinig o’r ganrif gyntaf neu’r ail ar Fryn Gwastedyn, ac yn 1954 cafodd John Smith, 17 oed, wrth helpu i aredig cae, dorchau o’r Oes Efydd."),
     url="https://www.bbc.com/news/uk-wales-mid-wales-13641567", lang="en")
 CITES["g02-amgueddfa-ffairrhos"] = dict(short=("Museum Wales", "Amgueddfa Cymru"), t="Storïau Gwerin o Gymru: Hen Frwcsod Ffair-rhos (Mary Thomas, 1905–83)",
-    by=("Amgueddfa Cymru – Museum Wales, folk tales collection", "Amgueddfa Cymru, casgliad storïau gwerin"),
+    by=("Amgueddfa Cymru – Museum Wales, folk stories collection", "Amgueddfa Cymru, casgliad storïau gwerin"),
     note=("Mary Thomas of Ffair-rhos remembered that in the old days men came over the mountain from Rhayader and from England walking their animals, to sell them at the fair at Ffair-rhos.",
           "Cofiai Mary Thomas o Ffair-rhos fod dynion yn yr hen ddyddiau yn dod dros y mynydd o Raeadr ac o Loegr yn cerdded eu hanifeiliaid, i’w gwerthu yn y ffair yn Ffair-rhos."),
     url="https://amgueddfa.cymru/casgliadau/storigwerin/?story=16", lang="cy")

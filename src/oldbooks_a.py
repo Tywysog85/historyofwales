@@ -329,7 +329,7 @@ PAGES["taliesin"] = dict(people=["taliesin", "urien-rheged", "owain-ab-urien", "
  ])
 
 PAGES["red"] = dict(people=["hopcyn-ap-tomos", "hywel-fychan", "lewys-glyn-cothi", "john-price", "william-salesbury", "edward-lhuyd", "lady-charlotte-guest"],
- links=[("story-mabinogi.html", "The books that kept the tales of the Mabinogi", "Y llyfrau a gadwodd chwedlau’r Mabinogi"), ("legend-llynyfan.html", "The Lady of Llyn y Fan Fach", "Arglwyddes Llyn y Fan Fach"),
+ links=[("story-mabinogi.html", "The books that kept the stories of the Mabinogi", "Y llyfrau a gadwodd chwedlau’r Mabinogi"), ("legend-llynyfan.html", "The Lady of Llyn y Fan Fach", "Arglwyddes Llyn y Fan Fach"),
         ("story-bruts.html", "The Bruts: the chronicles of Wales", "Y Brutiau: croniclau Cymru")],
  pEn=[
   "|| Written | about 1382 to 1410",
@@ -340,7 +340,7 @@ PAGES["red"] = dict(people=["hopcyn-ap-tomos", "hywel-fychan", "lewys-glyn-cothi
   "## The greatest of the Welsh books",
   "The Red Book of Hergest is the largest of all the medieval vellum books in Welsh, a library in a single volume.[[cite:g19-evans-redbook,g19-rhyddiaith-redbook-en]] It was written in the years after 1382 by Hywel Fychan ap Hywel Goch of Buellt and two other scribes, for Hopcyn ap Tomos ab Einion of Ynysforgan, the great patron of Welsh learning, whose house near Swansea was a meeting place for poets and scholars.",
   "## What it holds",
-  "In its prose are the tales of the Mabinogion, Brut y Brenhinedd, the history of the kings of Britain, Brut y Tywysogion, the chronicle of the princes, and the Triads of the Island of Britain. In its poetry are the englynion of Llywarch Hen and of Heledd, the poems of Urien, the prophecies of Myrddin, and above all the great odes of the Poets of the Princes. And it keeps the remedies of Rhiwallon, the first of the Physicians of Myddfai, whose family were doctors for five hundred years.",
+  "In its prose are the stories of the Mabinogion, Brut y Brenhinedd, the history of the kings of Britain, Brut y Tywysogion, the chronicle of the princes, and the Triads of the Island of Britain. In its poetry are the englynion of Llywarch Hen and of Heledd, the poems of Urien, the prophecies of Myrddin, and above all the great odes of the Poets of the Princes. And it keeps the remedies of Rhiwallon, the first of the Physicians of Myddfai, whose family were doctors for five hundred years.",
   "!! redbook",
   "## A book that travelled",
   "Hopcyn’s family kept it until his grandson lost his lands for joining a rising against Edward IV. By about 1465 it had passed to the Vaughans of Tretower, and the poet Lewys Glyn Cothi wrote two of his odes to Sir Thomas Vaughan and his sons into it there. Then it went to the Vaughans of Hergest Court, near Kington, where Sir John Price saw it in 1550, and from whom it takes its name. William Salesbury found it at Ludlow in the 1560s. By 1634 it belonged to the Mansels of Margam.",

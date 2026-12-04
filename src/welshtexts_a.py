@@ -1,4 +1,4 @@
-"""The old Welsh texts (src/welshtexts.py), part one: the oldest written Welsh and the short tales of the old Welsh.
+"""The old Welsh texts (src/welshtexts.py), part one: the oldest written Welsh and the short stories of the old Welsh.
 Translations here are the site's own, made from the medieval Welsh (which is out of copyright); quotations stay short.
 """
 from person_long_common import wp, src
@@ -72,7 +72,7 @@ CITES = {
     "wt-hengwrt": src("Robert Williams, 1876–92", "Robert Williams, 1876–92", "Selections from the Hengwrt Mss. Preserved in the Peniarth Library",
                       "Robert Williams (ed. and trans.), two volumes, Thomas Richards, London, 1876–1892",
                       "Robert Williams (gol. a chyf.), dwy gyfrol, Thomas Richards, Llundain, 1876–1892",
-                      "Y Seint Greal and the other Welsh tales of the Grail, with the tale of the Blessed Oil, in Welsh and English.",
+                      "Y Seint Greal and the other Welsh stories of the Grail, with the tale of the Blessed Oil, in Welsh and English.",
                       "Y Seint Greal a chwedlau Cymraeg eraill y Greal, gyda chwedl yr Olew Bendigaid, yn Gymraeg ac yn Saesneg."),
     "wt-march-wiki": wp("March ap Meirchion", "March_ap_Meirchion", "King March in Welsh tradition: the triads, Trystan and Esyllt, and his horse’s ears.",
                         "Y Brenin March yn nhraddodiad Cymru: y trioedd, Trystan ac Esyllt, a chlustiau’i farch."),
@@ -261,7 +261,7 @@ PAGES["huan"] = dict(pEn=[
     "|| Language | Welsh",
     "|| People | Gwydion, king of Gwynedd, and his son Huan",
     "|| Explains | the Welsh name of the owl, tylluan, and of the Milky Way, Caer Gwydion",
-    "John Jones of Gellilyfdy in Flintshire, who lived from about 1585 to 1658, spent his life copying the old poems and tales of Wales. In one of his books, now Peniarth MS 112 at the National Library, he wrote down a tale only a few lines long.[[cite:wt-nlw-pen112,wt-mj-huan]]",
+    "John Jones of Gellilyfdy in Flintshire, who lived from about 1585 to 1658, spent his life copying the old poems and stories of Wales. In one of his books, now Peniarth MS 112 at the National Library, he wrote down a tale only a few lines long.[[cite:wt-nlw-pen112,wt-mj-huan]]",
     "## The tale",
     "The wife of Huan son of Gwydion plotted the death of her husband, and when he did not come home she said he had gone hunting far away. His father Gwydion, king of Gwynedd, went through every land looking for him, and at last he made Caer Gwydion, the road of stars in the sky, to search the heavens. There he found his son, for his soul was in heaven. Then Gwydion turned the young wife into a bird, and she flies from her father-in-law to this day, and is called Twyll Huan, ‘the deceiving of Huan’.[[cite:wt-mj-huan]]",
     "## Owl and sun",
@@ -318,7 +318,7 @@ PAGES["oil"] = dict(pEn=[
     "|| Language | Middle Welsh, turned ‘from Latin into Welsh’",
     "|| People | Arthur, Archbishop Dyfrig, Joseph of Arimathea, Thomas Becket",
     "|| Theme | the oil from heaven that makes a true king",
-    "The Welsh scholars who put the tales of the Holy Grail into Welsh also turned a shorter piece, which calls itself ‘the account of the Blessed Oil, turned out of Lucas’s book, from Latin into Welsh’. It was kept among the Hengwrt manuscripts, the great library of Robert Vaughan, and printed with an English translation by Robert Williams in his Selections from the Hengwrt Manuscripts.[[cite:wt-hengwrt,wt-mj-oil]]",
+    "The Welsh scholars who put the stories of the Holy Grail into Welsh also turned a shorter piece, which calls itself ‘the account of the Blessed Oil, turned out of Lucas’s book, from Latin into Welsh’. It was kept among the Hengwrt manuscripts, the great library of Robert Vaughan, and printed with an English translation by Robert Williams in his Selections from the Hengwrt Manuscripts.[[cite:wt-hengwrt,wt-mj-oil]]",
     "## Oil from heaven",
     "The tale begins in the time of Arthur, with Nasciens the hermit at the Chapel Perilous in Ynys Wydrin, Glastonbury, where an angel came to serve his mass. Nasciens wrote down the history of the Holy Grail, which tells that Josephus, son of Joseph of Arimathea, was made a bishop and anointed with an oil brought by seven angels of heaven. Joseph and his people were told to bring the oil to the island of Britain, in the days of King Coel.[[cite:wt-mj-oil]]",
     "## Arthur is anointed",
@@ -348,13 +348,13 @@ PAGES["march"] = dict(pEn=[
     "|| Language | Welsh",
     "|| People | March son of Meirchion, his barber, and the pipers of Maelgwn Gwynedd",
     "|| The joke | march is the Welsh word for a horse",
-    "March son of Meirchion is one of the great figures of the old Welsh triads: one of the three seafarers of the island of Britain, and the uncle of Trystan, whose love for March’s wife Esyllt is one of the classic tales of Western literature.[[cite:g82-wcd-march,g82-camelot-tristan]] In the sixteenth century a genealogist writing the family line of Iarddur, a lord in Gwynedd who traced his descent from March, added a short tale at the end of the line.[[cite:wt-mj-march]]",
+    "March son of Meirchion is one of the great figures of the old Welsh triads: one of the three seafarers of the island of Britain, and the uncle of Trystan, whose love for March’s wife Esyllt is one of the classic stories of Western literature.[[cite:g82-wcd-march,g82-camelot-tristan]] In the sixteenth century a genealogist writing the family line of Iarddur, a lord in Gwynedd who traced his descent from March, added a short tale at the end of the line.[[cite:wt-mj-march]]",
     "## The tale",
     "March had the ears of a horse, and no one knew it but his barber, who dared not tell for fear of losing his head. The secret ate at the barber until he fell ill, and the physician who came to him saw that something hidden was killing him, and told him to tell it to the earth. So the barber did, and he got well. Fine reeds grew up on that spot. At the time of a great feast the pipers of Maelgwn Gwynedd came by, saw the fine reeds, cut them and made pipes of them, and played before the king. But the pipes would play nothing except ‘March son of Meirchion has horse’s ears!’[[cite:wt-mj-march]]",
     "## A tale told the world over",
     "The same story is told of King Midas in Greece, and of kings in Ireland and Brittany. In Welsh the tale has a pun all its own, for the king’s very name means a horse, and his father’s name, Meirchion, is made from the same word. Rachel Bromwich printed it in her great edition of the triads, Trioedd Ynys Prydein.[[cite:wt-mj-march]]",
     "## March in Wales",
-    "Welsh tradition gives March lands in Gwynedd and in Cornwall, and the triads number him among the great men of Arthur’s day. The tale of Trystan and Esyllt, in which Arthur comes to settle the quarrel between March and Trystan, is told on our page of Edward Lhuyd’s tales.",
+    "Welsh tradition gives March lands in Gwynedd and in Cornwall, and the triads number him among the great men of Arthur’s day. The tale of Trystan and Esyllt, in which Arthur comes to settle the quarrel between March and Trystan, is told on our page of Edward Lhuyd’s stories.",
 ], pCy=[
     "|| Ysgrifennwyd | tua 1550–1562, yn Llawysgrif Peniarth 134",
     "|| Iaith | Cymraeg",
@@ -407,7 +407,7 @@ _BEGIN = (B, "Rachel Bromwich (ed.)", "The Beginnings of Welsh Poetry: Studies b
           "Ifor Williams’s studies of the oldest Welsh verse, the englyn on Padarn’s staff among them.",
           "Astudiaethau Ifor Williams o’r canu Cymraeg hynaf, englyn ffon Padarn yn eu plith.")
 _ARTHUR_W = (B, "Rachel Bromwich, A. O. H. Jarman and Brynley F. Roberts (eds)", "The Arthur of the Welsh", "University of Wales Press, 1991",
-             "Arthur in the Welsh poems, tales and chronicles, by the leading scholars.", "Arthur yng ngherddi, chwedlau a chroniclau Cymru, gan yr ysgolheigion blaenaf.")
+             "Arthur in the Welsh poems, stories and chronicles, by the leading scholars.", "Arthur yng ngherddi, chwedlau a chroniclau Cymru, gan yr ysgolheigion blaenaf.")
 
 REFS = {
     "text-padarn": dict(dwb=["ieuan-ap-sulien", "padarn"], items=[_BEGIN, (W, "Parker Library", "Cambridge, Corpus Christi College, MS 199", "Parker Library on the Web",

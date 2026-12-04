@@ -46,6 +46,7 @@ def e(s):
 # ---------- links between pages ----------
 _GENERAL = {
     "welsh-overseas.html": ("The Welsh overseas", "Y Cymry tramor"), "event-y-wladfa.html": ("Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia"),
+    "event-the-nhs.html#who-paid-for-care-before-the-nhs": ("How Medical Aid Worked in Tredegar", "Sut y Gweithiai’r Cymorth Meddygol yn Nhredegar"),
     "event-wales-beat-the-all-blacks.html": ("Wales beat the All Blacks, 1905", "Cymru’n curo’r Crysau Duon, 1905"), "event-the-first-grand-slam.html": ("The first Grand Slam, 1908", "Y Gamp Lawn gyntaf, 1908"),
     "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
     "castles.html": ("Castles map", "Map y cestyll"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "family-trees.html": ("Royal family trees", "Coed teulu brenhinol"),
@@ -888,7 +889,7 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("sites.html", "Historic sites map", "Map safleoedd hanesyddol", "Hillforts, burial chambers, standing stones, Roman forts, abbeys and holy wells.", "Bryngaerau, cromlechi, meini hirion, caerau Rhufeinig, abatai a ffynhonnau sanctaidd.", "ancient"),
     ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd", "Watch the map of Wales change from the four peoples to today.", "Gwyliwch fap Cymru’n newid o’r pedwar llwyth hyd heddiw.", "roman"),
     ("topics.html", "Browse by topic", "Pori fesul pwnc", "Topic guides and subject pages: industry, sport, women, music, faith, law, war, castles and more.", "Canllawiau a thudalennau pwnc: diwydiant, chwaraeon, menywod, cerddoriaeth, ffydd, cyfraith, rhyfel, cestyll a mwy.", "industrial"),
-    ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The old Welsh poems, tales, laws and chronicles, each with its own page.", "Yr hen gerddi, chwedlau, cyfreithiau a chroniclau Cymraeg, pob un â’i dudalen ei hun.", "medieval"),
+    ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The old Welsh poems, stories, laws and chronicles, each with its own page.", "Yr hen gerddi, chwedlau, cyfreithiau a chroniclau Cymraeg, pob un â’i dudalen ei hun.", "medieval"),
     ("courts.html", "Wales in 3D", "Cymru mewn 3D", "Castles, princes’ courts, abbeys and ancient monuments, rebuilt in 3D.", "Cestyll, llysoedd y tywysogion, abatai a henebion hynafol, wedi’u hailgodi mewn 3D.", "medieval"),
     ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion", "Every ruler of every Welsh kingdom, in order.", "Pob rheolwr ym mhob teyrnas Gymreig, yn eu trefn.", "kings"),
     ("family-trees.html", "Royal family trees", "Coed teulu brenhinol", "From Rhodri Mawr to Harri Tudur.", "O Rhodri Mawr i Harri Tudur.", "kings"),

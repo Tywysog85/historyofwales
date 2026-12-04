@@ -265,7 +265,7 @@ ADD["glyndwr"] = dict(
 
 # ---------------------------------------------------------------- bran
 _c("stenc-bran-a", ("Evans, White Book Mabinogion", "Evans, White Book Mabinogion"),
-   "The White Book Mabinogion: Welsh tales & romances reproduced from the Peniarth manuscripts (Pwllheli, 1907)",
+   "The White Book Mabinogion: Welsh stories & romances reproduced from the Peniarth manuscripts (Pwllheli, 1907)",
    ("J. Gwenogvryn Evans (ed.), on archive.org", "J. Gwenogvryn Evans (gol.), ar archive.org"),
    ("The text of Llyfr Gwyn Rhydderch, Peniarth MS 4, with notes: leaves now lost or misplaced, some holding the Historical Triads, now in Peniarth MS 12; "
     "Richard Langford copied lost leaves in February 1573 ‘in a good light where the sun shone’, straining his eyes ‘because the writing was both so dark and old’",
@@ -286,7 +286,7 @@ ADD["bran"] = dict(
         "The older is Llyfr Gwyn Rhydderch, the White Book of Rhydderch, now kept in the National Library of Wales at Aberystwyth as Peniarth Manuscript 4. "
         "It is a book that has suffered with the years. Many of its leaves are missing. Some of them were not lost at all but strayed into another volume, and they now form part of Peniarth Manuscript 12: they hold the Historical Triads, the old triads of the Island of Britain, along with poetry.[[cite:stenc-bran-a]]",
         "Other leaves of the White Book were still there in February 1573, when a Welsh copyist named Richard Langford sat down to save them. He wrote that he copied them “in a good light where the sun shone”, and that even so he had to strain his eyes, “because the writing was both so dark and old”. "
-        "His own copy was lost in its turn, but John Jones of Gellilyfdy copied Langford’s pages again, and that copy survives. It is a chain of Welsh scholars, each handing the old tales on to the next.[[cite:stenc-bran-a]]",
+        "His own copy was lost in its turn, but John Jones of Gellilyfdy copied Langford’s pages again, and that copy survives. It is a chain of Welsh scholars, each handing the old stories on to the next.[[cite:stenc-bran-a]]",
         "The second book is Llyfr Coch Hergest, the Red Book of Hergest, written around the year 1400, which holds the Four Branches too. It is bound up with the life of a great man of Glamorgan, Hopcyn ap Tomas of Ynysdawy near Swansea. "
         "Hopcyn was one of the chief patrons of the bards of the south and a collector of Welsh manuscripts, and the Red Book contains five awdlau that poets sang in his praise. "
         "He was so famous for his knowledge of the old history of the Britons that in 1403 Owain Glyndŵr himself sent for him.[[cite:stenc-bran-b]]",

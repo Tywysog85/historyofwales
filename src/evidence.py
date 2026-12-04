@@ -21,14 +21,19 @@ LABELS = {
     "a": ("archaeology", "archaeoleg"),
     "c": ("early chronicle", "cronicl cynnar"),
     "r": ("recorded", "wedi’i gofnodi"),
+    "m": ("Mabinogi", "Mabinogi"),   # Ifan, 4 Dec 2026: Teyrnon only (PERSON_MABINOGI); a label, never a doubt
 }
+# people who wear "Mabinogi" instead of "early chronicle" (Ifan chose it for Teyrnon after the site review of 4 Dec 2026)
+PERSON_MABINOGI = {"teyrnon"}
 
 KEY_EN = [("archaeology", "known from what has been found in the ground and the monuments that still stand"),
           ("early chronicle", "handed down in the early chronicles, poems, stories, genealogies and Lives of the saints (the source and when it was written are named beside the label)"),
-          ("recorded", "written down at the time or soon after")]
+          ("recorded", "written down at the time or soon after"),
+          ("Mabinogi", "told in the Four Branches of the Mabinogi, the great old prose of the Cymry, kept in the White Book of Rhydderch and the Red Book of Hergest")]
 KEY_CY = [("archaeoleg", "yr hyn a wyddom o’r hyn a gafwyd yn y ddaear a’r henebion sy’n dal i sefyll"),
           ("cronicl cynnar", "wedi’i drosglwyddo yn y croniclau cynnar, y cerddi, y storïau, yr achau a bucheddau’r seintiau (enwir y ffynhonnell a phryd y’i hysgrifennwyd wrth ymyl y label)"),
-          ("wedi’i gofnodi", "wedi’i ysgrifennu ar y pryd neu’n fuan wedyn")]
+          ("wedi’i gofnodi", "wedi’i ysgrifennu ar y pryd neu’n fuan wedyn"),
+          ("Mabinogi", "wedi’i adrodd ym Mhedair Cainc y Mabinogi, hen ryddiaith fawr y Cymry, a gedwir yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest")]
 
 # The ages where the timeline rows wear a label (before 1100).
 EARLY = ("ancient", "britons", "roman", "saints", "kings")
@@ -74,7 +79,7 @@ PERSON_ARCHAEOLOGY = {"red-lady-of-paviland"}
 
 
 # ---------- where an "early chronicle" item comes from, and when it was written (site audit, November 2026) ----------
-# "Early chronicle" covers chronicles, poems, tales, genealogies and Lives of the saints. Beside the label we name the
+# "Early chronicle" covers chronicles, poems, stories, genealogies and Lives of the saints. Beside the label we name the
 # source itself and when it was written (or the date of the oldest book that holds it), so pupils can see how far
 # after the events it was set down. The label words stay Ifan's three; the source line only adds a name and a date.
 # Each name below is a real, datable source. An item with no line here simply shows the label alone.
@@ -195,7 +200,7 @@ def event_src_key(ev):
 
 def person_src_key(p):
     k = PERSON_SRC.get(p[0])
-    return _keys(k) if k and person_kind(p) == "c" else None
+    return _keys(k) if k and person_kind(p) in "cm" else None
 
 
 def event_src(ev):
@@ -207,7 +212,7 @@ def event_src(ev):
 def person_src(p):
     """(English, Welsh) source line for an early-chronicle person, or None."""
     k = PERSON_SRC.get(p[0])
-    return _src_text(k) if k and person_kind(p) == "c" else None
+    return _src_text(k) if k and person_kind(p) in "cm" else None
 
 
 def event_kind(ev):
@@ -225,6 +230,8 @@ def event_kind(ev):
 def person_kind(p):
     """'a', 'c' or 'r' for a person tuple of data.py."""
     s = p[0]
+    if s in PERSON_MABINOGI:
+        return "m"
     if s in PERSON_CHRONICLE:
         return "c"
     if s in PERSON_RECORDED:
@@ -248,9 +255,22 @@ def tag(kind, bi, src=None):
 def key(bi):
     """One line that says what the three labels mean (for the worksheets, the People page and the timeline)."""
     def one(items):
-        return " · ".join(f'<span class="evi" data-k="{k}">{t}</span> {d}' for k, (t, d) in zip("acr", items))
+        return " · ".join(f'<span class="evi" data-k="{k}">{t}</span> {d}' for k, (t, d) in zip("acrm", items))
     return (f'<p class="evi-key"><span class="l-en" lang="en"><b>How we know:</b> {one(KEY_EN)}.</span>'
             f'<span class="l-cy" lang="cy"><b>Sut rydyn ni’n gwybod:</b> {one(KEY_CY)}.</span></p>')
+
+
+def what(bi, kind=None):
+    """"What the labels mean": a small note that opens under the label on a person page (Ifan, 4 Dec 2026, after the site
+    review). Each label explained plainly, side by side, with no ranking. The label on this page comes first."""
+    order = "acrm"
+    if kind in order:
+        order = kind + order.replace(kind, "")
+    def li(items):
+        m = dict(zip("acrm", items))
+        return "".join(f'<li><span class="evi" data-k="{k}">{m[k][0]}</span> {m[k][1]}</li>' for k in order)
+    return (f'<details class="evi-what"><summary>{bi("What the labels mean", "Beth mae’r labeli’n ei olygu")}</summary>'
+            f'<ul class="l-en" lang="en">{li(KEY_EN)}</ul><ul class="l-cy" lang="cy">{li(KEY_CY)}</ul></details>')
 
 
 def check(events, people):
@@ -270,10 +290,14 @@ CSS = """
 .evi { display: inline-block; vertical-align: .1em; font-family: var(--f-mono); font-size: .7rem; font-weight: 400; letter-spacing: .02em; line-height: 1.3;
   padding: .08rem .45rem; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; font-style: normal; text-transform: none }
 .evi[data-k="a"] { color: #8fc3a0 }
-.evi[data-k="c"] { color: #e8c65a }
+.evi[data-k="c"], .evi[data-k="m"] { color: #e8c65a }
 .evi[data-k="r"] { color: #9fb8d8 }
 .evi-key { font-size: .88rem; color: var(--muted); line-height: 1.8; margin: .4rem 0 1rem }
 .evi-key .evi { margin: 0 .15rem }
+.evi-what { font-size: .86rem; color: var(--muted); margin: .5rem 0 .2rem; line-height: 1.6 }
+.evi-what summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); width: max-content; max-width: 100% }
+.evi-what ul { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .3rem }
+.evi-what .evi { margin-right: .35rem }
 .evi-src::before { content: "· "; content: "· " / "" }
 .evi-src { font-size: .74rem; font-weight: 400; font-style: italic; color: var(--muted); margin-left: .35rem; letter-spacing: 0; text-transform: none; line-height: 1.35 }
 .pk-card .evi-src { display: block; text-align: center; margin: .25rem 0 0 }
@@ -284,7 +308,7 @@ h3 .evi, h4 .evi, b + .evi, a + .evi { margin-left: .45rem }
 .pk-card .evi { display: block; margin: .4rem auto 0; width: max-content }
 @media print {
   .evi { color: #000 !important; border-color: #000 !important }
-  .evi[data-k="c"] { border-style: dashed !important }
+  .evi[data-k="c"], .evi[data-k="m"] { border-style: dashed !important }
   .evi[data-k="a"] { border-style: dotted !important }
   .evi-key, .evi-src { color: #000 !important }
 }

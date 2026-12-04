@@ -482,7 +482,7 @@ ONLINE = [  # u: the English site, uCy: its Welsh address (each checked 2026-11-
  dict(t="Seintiau: the saints of Wales", tCy="Seintiau: seintiau Cymru", u="https://saints.wales/"),
  dict(t="Dafydd ap Gwilym: all his poems", tCy="Dafydd ap Gwilym: ei gerddi i gyd", u="https://dafyddapgwilym.net/index_eng.php", uCy="https://dafyddapgwilym.net/index_cym.php"),
  dict(t="Guto’r Glyn and his Wales", tCy="Guto’r Glyn a’i Gymru", u="https://gutorglyn.net/gutoswales/index.php", uCy="https://gutorglyn.net/gutoswales/cy/index.php"),
- dict(t="Welsh Prose 1300–1425: the old tales and laws in their manuscripts", tCy="Rhyddiaith 1300–1425: yr hen chwedlau a’r cyfreithiau yn eu llawysgrifau", u="https://rhyddiaithganoloesol.cardiff.ac.uk/en/", uCy="https://rhyddiaithganoloesol.cardiff.ac.uk/cy/"),
+ dict(t="Welsh Prose 1300–1425: the old stories and laws in their manuscripts", tCy="Rhyddiaith 1300–1425: yr hen chwedlau a’r cyfreithiau yn eu llawysgrifau", u="https://rhyddiaithganoloesol.cardiff.ac.uk/en/", uCy="https://rhyddiaithganoloesol.cardiff.ac.uk/cy/"),
  dict(t="The Honourable Society of Cymmrodorion, since 1751", tCy="Anrhydeddus Gymdeithas y Cymmrodorion, ers 1751", u="https://www.cymmrodorion.org/", uCy="https://www.cymmrodorion.org/cy/"),
  dict(t="Cymdeithas yr Iaith: its story since 1962", tCy="Cymdeithas yr Iaith: ei hanes ers 1962", u="https://archif.cymdeithas.cymru/what-is-cymdeithas-yr-iaith"),
  dict(t="Y Lolfa, the Talybont press", tCy="Y Lolfa, gwasg Tal-y-bont", u="https://www.ylolfa.com/"),
@@ -543,7 +543,7 @@ _ERA_ORDER = {e["id"]: i for i, e in enumerate(ERAS)}
 
 def _born(p):
     d = p[2]
-    if d == "Age of Arthur":  # people known from the tales of Arthur's court (src/arthur_circle.py): just after Arthur
+    if d == "Age of Arthur":  # people known from the stories of Arthur's court (src/arthur_circle.py): just after Arthur
         return 640
     if d == "The Four Branches":  # people of the Four Branches of the Mabinogi (src/mabinogi_people.py): the age of Brân, before Caradog
         return 1

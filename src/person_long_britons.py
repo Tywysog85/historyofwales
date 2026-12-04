@@ -1,6 +1,6 @@
 """The fuller person pages of the Age of the Britons (age "britons"): the kings before Rome and the people of the Four
 Branches of the Mabinogi. See src/person_long.py for the format.
-The people of the Four Branches carry the evidence label "early chronicle" (EDITORIAL.md). They are told as the tales tell
+The people of the Four Branches carry the evidence label "early chronicle" (EDITORIAL.md). They are told as the stories tell
 them, never called myths, legends or characters. Every source in CITES was read before it went in.
 """
 from refs import MABINOGION, TRIADS, CAESAR, GEOFFREY, NENNIUS, JOHN_DAVIES, GUEST_MABINOGION, PEDEIR_KEINC, DAVIES_FOUR_BRANCHES
@@ -12,7 +12,7 @@ FOUR = [DAVIES_FOUR_BRANCHES, PEDEIR_KEINC, GUEST_MABINOGION]
 CITES = {
     "pb-mab": src("The Four Branches", "Pedair Cainc", "Pedeir Keinc y Mabinogi", "Ifor Williams (ed.), Gwasg Prifysgol Cymru, 1930",
                   "Ifor Williams (gol.), Gwasg Prifysgol Cymru, 1930",
-                  "The Welsh text of the four tales from the White Book of Rhydderch, with the Red Book of Hergest beside it: the source of every scene told on these pages.",
+                  "The Welsh text of the four stories from the White Book of Rhydderch, with the Red Book of Hergest beside it: the source of every scene told on these pages.",
                   "Testun Cymraeg y pedair chwedl o Lyfr Gwyn Rhydderch, gyda Llyfr Coch Hergest wrth ei ochr: ffynhonnell pob golygfa a adroddir ar y tudalennau hyn.",
                   "https://en.wikipedia.org/wiki/Four_Branches_of_the_Mabinogi", lang=None),
     "pb-pwyll": wp("Pwyll", "Pwyll", "Prince of Dyfed in the First Branch; his year in Annwn in Arawn’s shape, his victory over Hafgan, his title Pen Annwn, his wooing of Rhiannon and the loss and return of their son.",
@@ -125,7 +125,7 @@ LONG["caswallon"] = dict(
 
 LONG["beli-mawr"] = dict(
     en=[
-        "Beli Mawr, Beli the Great, son of Manogan, stands at the head of the old Welsh tales of the Island of Britain: father of Lludd, Caswallon, Nynnio and Llefelys, and through his daughter Penarddun grandfather of Nisien and Efnysien of the Second Branch.[[cite:g01-guest-lludd,g01-parker-branwen]]",
+        "Beli Mawr, Beli the Great, son of Manogan, stands at the head of the old Welsh stories of the Island of Britain: father of Lludd, Caswallon, Nynnio and Llefelys, and through his daughter Penarddun grandfather of Nisien and Efnysien of the Second Branch.[[cite:g01-guest-lludd,g01-parker-branwen]]",
         "|| When | Before the Romans came, in Welsh tradition",
         "|| Children | Caswallon, Lludd, Llefelys and Arianrhod, among others",
         "|| Daughter | Penarddun, mother of Nisien and Efnysien",
@@ -209,7 +209,7 @@ LONG["llefelys"] = dict(
         "## Three answers",
         "Against the Coraniaid he gave Lludd insects to crush in water, which would kill the strangers and harm no Briton. Against the scream of May Eve he explained that it was the cry of the island’s own dragon fighting a dragon of a foreign race, and told Lludd how to find the centre of the island and catch them with a vat of mead. Against the giant who robbed the court he told him to keep watch with a vat of cold water beside him. Every word of his counsel came true.[[cite:g01-guest-lludd]]",
         "## In the old books",
-        "The tale of Lludd and Llefelys is kept in the White Book of Rhydderch, and an earlier telling is set inside Brut y Brenhinedd, the Welsh version of Geoffrey of Monmouth’s History of the Kings of Britain, first found in the Llanstephan MS 1 copy.[[cite:g01-guest-lludd]] Lady Charlotte Guest put it into English among the tales of her Mabinogion, collected in 1849.[[cite:pi-cguest-dwb]] Llefelys is the model of the wise counsellor: the brother who listens, thinks, and finds the answer.",
+        "The tale of Lludd and Llefelys is kept in the White Book of Rhydderch, and an earlier telling is set inside Brut y Brenhinedd, the Welsh version of Geoffrey of Monmouth’s History of the Kings of Britain, first found in the Llanstephan MS 1 copy.[[cite:g01-guest-lludd]] Lady Charlotte Guest put it into English among the stories of her Mabinogion, collected in 1849.[[cite:pi-cguest-dwb]] Llefelys is the model of the wise counsellor: the brother who listens, thinks, and finds the answer.",
     ],
     cy=[
         "Llefelys oedd pedwerydd mab Beli Mawr, a’r doethaf. Dywed y chwedl fod ei frawd Lludd yn ei garu’n fwy na’i holl frodyr eraill, am ei fod yn ŵr doeth a chall. Daeth yn frenin Ffrainc, a phan ddaeth gormesoedd ar Brydain, ei gyngor ef a achubodd yr ynys.[[cite:g01-guest-lludd]]",
@@ -232,7 +232,7 @@ LONG["llefelys"] = dict(
 LONG["pwyll"] = dict(
     en=[
         "Pwyll Pendefig Dyfed, Pwyll Prince of Dyfed, is the hero of the First Branch of the Mabinogi. He was lord of the seven cantrefs of Dyfed, with his chief court at Arberth, and his name means wisdom or good sense. The tale shows him winning it: by keeping faith, by learning courtesy, and by standing by his wife.[[cite:g01-parker-pwyll]]",
-        "|| In the tales | The First Branch of the Mabinogi",
+        "|| In the stories | The First Branch of the Mabinogi",
         "|| Court | Arberth in Dyfed",
         "|| Wife | Rhiannon daughter of Hefeydd Hen",
         "|| Son | Pryderi",
@@ -278,7 +278,7 @@ LONG["pwyll"] = dict(
 LONG["rhiannon"] = dict(
     en=[
         "Rhiannon daughter of Hefeydd Hen is the great lady of the Mabinogi. She rides into the First Branch on a tall white horse that no rider can catch, chooses her own husband, outwits her rival, bears false blame with patience, and comes through every wrong with her dignity whole.[[cite:g01-parker-pwyll,g01-parker-manawydan]]",
-        "|| In the tales | The First and Third Branches, and named in the Second",
+        "|| In the stories | The First and Third Branches, and named in the Second",
         "|| Father | Hefeydd Hen",
         "|| Husbands | Pwyll of Dyfed, then Manawydan son of Llŷr",
         "|| Son | Pryderi",
@@ -322,7 +322,7 @@ LONG["rhiannon"] = dict(
 LONG["pryderi"] = dict(
     en=[
         "Pryderi son of Pwyll is the thread that runs through the whole Mabinogi: he appears in all four Branches. Lost on the night he was born and found at a door in Gwent, he grew up to rule a great kingdom in the south, and died fighting for his people in the north.[[cite:g01-parker-pwyll,g01-parker-branwen,g01-parker-manawydan,g01-parker-math]]",
-        "|| In the tales | All four Branches of the Mabinogi",
+        "|| In the stories | All four Branches of the Mabinogi",
         "|| Parents | Pwyll, prince of Dyfed, and Rhiannon",
         "|| Foster father | Teyrnon Twrf Liant, then Pendaran Dyfed",
         "|| Wife | Cigfa daughter of Gwyn Gloyw",
@@ -364,7 +364,7 @@ LONG["pryderi"] = dict(
 LONG["arawn"] = dict(
     en=[
         "Arawn, king of Annwn, rides into the First Branch of the Mabinogi on a great dapple-grey horse, dressed in grey hunting clothes, behind a pack of shining white hounds with red ears. He is the king of the Otherworld, and the tale shows him as a just and courteous ruler who rewards faithfulness above all things.[[cite:g01-parker-pwyll]]",
-        "|| In the tales | The First Branch, and his gifts in the Fourth",
+        "|| In the stories | The First Branch, and his gifts in the Fourth",
         "|| Kingdom | Annwn, the Otherworld",
         "|| Enemy | Hafgan, a rival king in Annwn",
         "|| Friend | Pwyll, prince of Dyfed",
@@ -404,7 +404,7 @@ LONG["arawn"] = dict(
 LONG["teyrnon"] = dict(
     en=[
         "Teyrnon Twrf Liant was lord of Gwent Is Coed, Gwent below the wood, and the First Branch of the Mabinogi calls him ‘the best man in the world’. He found a lost child at his door, raised him with love, and gave him back the moment he knew whose he was.[[cite:g01-parker-pwyll]]",
-        "|| In the tales | The First Branch of the Mabinogi",
+        "|| In the stories | The First Branch of the Mabinogi",
         "|| Lands | Gwent Is Coed, Gwent below the wood",
         "|| Foster son | Gwri Wallt Euryn, who was Pryderi",
         "|| His name | From the old Tigernos, ‘great lord’",
@@ -440,7 +440,7 @@ LONG["teyrnon"] = dict(
 LONG["cigfa"] = dict(
     en=[
         "Cigfa daughter of Gwyn Gloyw was the wife of Pryderi and the lady of Dyfed. In the Third Branch of the Mabinogi, when enchantment empties the land and her husband vanishes, she is left alone with Manawydan, and he keeps faith with her and with his friend.[[cite:g01-parker-manawydan,g01-parker-pwyll]]",
-        "|| In the tales | The end of the First Branch, and the Third Branch",
+        "|| In the stories | The end of the First Branch, and the Third Branch",
         "|| Father | Gwyn Gloyw, son of Gloyw Wallt Lydan, son of Casnar Wledig",
         "|| Husband | Pryderi, lord of Dyfed",
         "|| Friend | Manawydan son of Llŷr",
@@ -480,7 +480,7 @@ LONG["cigfa"] = dict(
 LONG["branwen"] = dict(
     en=[
         "Branwen daughter of Llŷr is the heroine of the Second Branch of the Mabinogi. Sister of Bendigeidfran, crowned king of the Island of the Mighty, she was given in marriage to the king of Ireland to bind two islands in peace, and her suffering, her courage and her grief are the heart of the tale.[[cite:g01-parker-branwen]]",
-        "|| In the tales | The Second Branch of the Mabinogi",
+        "|| In the stories | The Second Branch of the Mabinogi",
         "|| Family | Daughter of Llŷr and Penarddun; sister of Bendigeidfran and Manawydan",
         "|| Husband | Matholwch, king of Ireland",
         "|| Son | Gwern",
@@ -526,7 +526,7 @@ LONG["branwen"] = dict(
 LONG["manawydan"] = dict(
     en=[
         "Manawydan son of Llŷr is the patient hero of the Mabinogi. Brother of Bendigeidfran and Branwen, he crossed to Ireland with the host of Britain and came home with the head of his brother; in the Third Branch, which bears his name, he wins back a whole kingdom without striking a single blow.[[cite:g01-parker-branwen,g01-parker-manawydan]]",
-        "|| In the tales | The Second and Third Branches of the Mabinogi",
+        "|| In the stories | The Second and Third Branches of the Mabinogi",
         "|| Family | Son of Llŷr and Penarddun; brother of Bendigeidfran and Branwen",
         "|| Wife | Rhiannon, widow of Pwyll",
         "|| Friend | Pryderi, lord of Dyfed",
@@ -568,7 +568,7 @@ LONG["manawydan"] = dict(
 LONG["matholwch"] = dict(
     en=[
         "Matholwch, king of Ireland, sailed to Harlech to ask for the hand of Branwen, so that the Island of the Mighty and Ireland would be joined in friendship. His marriage, the insult that spoiled it and the war that followed are the story of the Second Branch of the Mabinogi.[[cite:g01-parker-branwen]]",
-        "|| In the tales | The Second Branch of the Mabinogi",
+        "|| In the stories | The Second Branch of the Mabinogi",
         "|| Kingdom | Ireland",
         "|| Wife | Branwen daughter of Llŷr",
         "|| Son | Gwern",
@@ -608,7 +608,7 @@ LONG["matholwch"] = dict(
 LONG["efnysien"] = dict(
     en=[
         "Efnysien son of Euroswydd is the stormy spirit of the Second Branch of the Mabinogi. Half-brother of Branwen and Bendigeidfran, he could set two brothers fighting at their most loving; yet at the end it was his own sacrifice that won the host of Britain such victory as there was.[[cite:g01-parker-branwen]]",
-        "|| In the tales | The Second Branch of the Mabinogi",
+        "|| In the stories | The Second Branch of the Mabinogi",
         "|| Parents | Euroswydd and Penarddun",
         "|| Brother | Nisien, the peacemaker",
         "|| Half-siblings | Bendigeidfran, Branwen and Manawydan",
@@ -650,7 +650,7 @@ LONG["efnysien"] = dict(
 LONG["math"] = dict(
     en=[
         "Math son of Mathonwy was lord over Gwynedd, and the Fourth Branch of the Mabinogi is his tale. From his court at Caer Dathyl he ruled with a master’s magic and a judge’s fairness: stern when wrong was done, ready to forgive when it had been paid for.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Kingdom | Gwynedd, with Pryderi ruling the south",
         "|| Court | Caer Dathyl",
         "|| Family | Uncle of Gwydion, Gilfaethwy and Arianrhod, the children of his sister Dôn",
@@ -689,8 +689,8 @@ LONG["math"] = dict(
 
 LONG["gwydion"] = dict(
     en=[
-        "Gwydion son of Dôn is the great enchanter of the Fourth Branch of the Mabinogi, and the tale says he was the best teller of tales in the world. Clever, bold and full of tricks, he does wrong and pays for it, and then spends the rest of his story saving the nephew he loves.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "Gwydion son of Dôn is the great enchanter of the Fourth Branch of the Mabinogi, and the tale says he was the best teller of stories in the world. Clever, bold and full of tricks, he does wrong and pays for it, and then spends the rest of his story saving the nephew he loves.[[cite:g01-parker-math]]",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Family | Son of Dôn; nephew of Math; brother of Gilfaethwy and Arianrhod",
         "|| Foster son | Lleu Llaw Gyffes",
         "|| In the Triads | Taught the enchantment of Math, first of the Three Great Enchantments",
@@ -729,8 +729,8 @@ LONG["gwydion"] = dict(
 
 LONG["gilfaethwy"] = dict(
     en=[
-        "Gilfaethwy son of Dôn, brother of Gwydion and nephew of Math, sets the Fourth Branch of the Mabinogi in motion. His love for Math’s footholder Goewin led to a war between north and south, and to a punishment unlike any other in the old tales: three years living as the wild beasts of the forest.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "Gilfaethwy son of Dôn, brother of Gwydion and nephew of Math, sets the Fourth Branch of the Mabinogi in motion. His love for Math’s footholder Goewin led to a war between north and south, and to a punishment unlike any other in the old stories: three years living as the wild beasts of the forest.[[cite:g01-parker-math]]",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Family | Son of Dôn; brother of Gwydion and Arianrhod; nephew of Math",
         "|| Punished | Three years in the shapes of beasts",
         "## Sick with love",
@@ -742,7 +742,7 @@ LONG["gilfaethwy"] = dict(
         "## Forgiven",
         "After the third year Math gave the brothers back their own shapes, had them washed and dressed, and made peace with them: they had had enough punishment. Gilfaethwy is not named again in the tale. Math hailed the three boys in verse as ‘three warriors true’: Bleiddwn, Hyddwn and Hychdwn the Tall.[[cite:g01-parker-math]]",
         "## The children of Dôn",
-        "The children of Dôn, Gwydion, Gilfaethwy, Arianrhod and Gofannon among them, are a whole family of the old tales of Gwynedd. Gilfaethwy’s story is a hard one, of a wrong done and paid for in full, and of the justice of a king who forgives once the debt is paid.[[cite:g01-parker-math]]",
+        "The children of Dôn, Gwydion, Gilfaethwy, Arianrhod and Gofannon among them, are a whole family of the old stories of Gwynedd. Gilfaethwy’s story is a hard one, of a wrong done and paid for in full, and of the justice of a king who forgives once the debt is paid.[[cite:g01-parker-math]]",
     ],
     cy=[
         "Gilfaethwy fab Dôn, brawd Gwydion a nai Math, sy’n gosod Pedwaredd Gainc y Mabinogi ar waith. Arweiniodd ei gariad at forwyn draed Math, Goewin, at ryfel rhwng y gogledd a’r de, ac at gosb nad oes ei thebyg yn yr hen chwedlau: tair blynedd yn byw fel anifeiliaid gwyllt y goedwig.[[cite:g01-parker-math]]",
@@ -766,7 +766,7 @@ LONG["gilfaethwy"] = dict(
 LONG["goewin"] = dict(
     en=[
         "Goewin daughter of Pebin of Dôl Pebin in Arfon was the fairest maiden of her time, and the footholder of Math son of Mathonwy, lord of Gwynedd. She was wronged while the king was at war, and her courage in telling the truth won her justice and a crown.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Father | Pebin of Dôl Pebin in Arfon",
         "|| Husband | Math son of Mathonwy, lord of Gwynedd",
         "|| Court | Caer Dathyl",
@@ -804,7 +804,7 @@ LONG["goewin"] = dict(
 LONG["arianrhod"] = dict(
     en=[
         "Arianrhod daughter of Dôn is one of the great ladies of the Fourth Branch of the Mabinogi. Her name is often taken to mean ‘silver wheel’. She held her own court by the sea off Arfon, she bore two remarkable sons, and she would bend to no one’s will, not even that of the most powerful enchanter in Gwynedd.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Family | Daughter of Dôn; sister of Gwydion and Gilfaethwy; niece of Math",
         "|| Sons | Dylan Eil Ton and Lleu Llaw Gyffes",
         "|| Court | Caer Arianrhod, off the coast of Arfon",
@@ -844,7 +844,7 @@ LONG["arianrhod"] = dict(
 LONG["dylan-ail-don"] = dict(
     en=[
         "Dylan Eil Ton, Dylan Son of the Wave, was the first son born to Arianrhod in the Fourth Branch of the Mabinogi. The moment he was baptised he made for the sea and took on its nature, and he swam as well as the best fish in it. The waves, it was said, never broke beneath him.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Mother | Arianrhod daughter of Dôn",
         "|| Brother | Lleu Llaw Gyffes",
         "|| His death | One of the Three Ill-Fated Blows, in the tale",
@@ -882,7 +882,7 @@ LONG["dylan-ail-don"] = dict(
 LONG["lleu"] = dict(
     en=[
         "Lleu Llaw Gyffes, Lleu of the Skilful Hand, is the young hero of the Fourth Branch of the Mabinogi. His story is told from his strange birth to his marriage, his death and return, and his becoming lord of Gwynedd. Raised by his uncle Gwydion against his mother’s will, he won a name, arms and a kingdom, and the places of his story still carry his name.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Mother | Arianrhod daughter of Dôn",
         "|| Foster father | His uncle Gwydion",
         "|| Wife | Blodeuwedd",
@@ -926,7 +926,7 @@ LONG["lleu"] = dict(
 LONG["blodeuwedd"] = dict(
     en=[
         "Blodeuwedd, ‘Flower-face’, is the most famous figure of the Fourth Branch of the Mabinogi. Made from flowers by Math and Gwydion, married to a man she had not chosen, she followed her own heart and paid for it: and her story has moved writers in every generation since.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Made by | Math son of Mathonwy and Gwydion son of Dôn",
         "|| From | The flowers of the oak, the broom and the meadowsweet",
         "|| Husband | Lleu Llaw Gyffes",
@@ -968,7 +968,7 @@ LONG["blodeuwedd"] = dict(
 LONG["gronw-pebr"] = dict(
     en=[
         "Gronw Pebr, Gronw the Radiant, was lord of Penllyn, a cantref on the border of Gwynedd and Powys. In the Fourth Branch of the Mabinogi he is the hunter who fell in love with Blodeuwedd, and whose spear struck down Lleu Llaw Gyffes; at the end he faced Lleu’s spear himself, and a stone on the river Cynfal still bears his name.[[cite:g01-parker-math]]",
-        "|| In the tales | The Fourth Branch of the Mabinogi",
+        "|| In the stories | The Fourth Branch of the Mabinogi",
         "|| Lands | Penllyn, on the border of Gwynedd and Powys",
         "|| Beloved | Blodeuwedd",
         "|| His stone | Llech Ronw, on the bank of the Cynfal in Ardudwy",
@@ -1006,7 +1006,7 @@ LONG["gronw-pebr"] = dict(
 LONG["llwyd-fab-cil-coed"] = dict(
     en=[
         "Llwyd son of Cil Coed is the hidden hand behind the Third Branch of the Mabinogi. A friend of Gwawl son of Clud, he never forgot how Pwyll had shamed Gwawl in the bag at Rhiannon’s wedding, and years later he took his revenge on Pwyll’s son and widow by laying the whole of Dyfed under enchantment.[[cite:g01-parker-manawydan,g01-parker-pwyll]]",
-        "|| In the tales | The Third Branch of the Mabinogi",
+        "|| In the stories | The Third Branch of the Mabinogi",
         "|| Friend | Gwawl son of Clud, Rhiannon’s rejected suitor",
         "|| Wife | Who took the shape of a mouse",
         "|| Avenged | The game of badger in the bag",
@@ -1019,7 +1019,7 @@ LONG["llwyd-fab-cil-coed"] = dict(
         "## The bargain",
         "Manawydan’s terms were exact: Pryderi and Rhiannon set free, the enchantment lifted from the seven cantrefs of Dyfed, and no revenge ever to be taken for it on Pryderi, Rhiannon or Manawydan himself. Llwyd agreed to everything, told how Rhiannon and Pryderi had been made to carry the collars of asses and the hammers of the gate while they were held, and turned his wife back into the fairest young woman anyone had seen. The land came back to life around them.[[cite:g01-parker-manawydan]]",
         "## Remembered",
-        "Llwyd’s story shows the old law of the tales: a wrong done is never forgotten, and a wise man wins not by strength but by patience.[[cite:g01-parker-manawydan]]",
+        "Llwyd’s story shows the old law of the stories: a wrong done is never forgotten, and a wise man wins not by strength but by patience.[[cite:g01-parker-manawydan]]",
     ],
     cy=[
         "Llwyd fab Cil Coed yw’r llaw gudd y tu ôl i Drydedd Gainc y Mabinogi. Yn gyfaill i Wawl fab Clud, nid anghofiodd erioed sut y cywilyddiodd Pwyll Wawl yn y god ym mhriodas Rhiannon, a flynyddoedd yn ddiweddarach dialodd ar fab a gweddw Pwyll drwy osod Dyfed gyfan dan hud.[[cite:g01-parker-manawydan,g01-parker-pwyll]]",
@@ -1084,7 +1084,7 @@ LONG["cynfelyn"] = dict(
 LONG["bran-fendigaid"] = dict(
     en=[
         "Bendigeidfran son of Llŷr, Brân the Blessed, is the crowned king of the Island of the Mighty in the Second Branch of the Mabinogi: a king so great that he had never been contained within a house. He waded the sea to Ireland to save his sister Branwen, made himself a bridge for his army, and even after death, while his head lay buried, no affliction could come to the island from across the sea.[[cite:g01-parker-branwen]]",
-        "|| In the tales | The Second Branch of the Mabinogi, and the Triads",
+        "|| In the stories | The Second Branch of the Mabinogi, and the Triads",
         "|| Family | Son of Llŷr and Penarddun; brother of Branwen and Manawydan",
         "|| Court | Harlech, and London",
         "|| Son | Caradog, left to keep the island while he was in Ireland",

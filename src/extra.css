@@ -315,3 +315,7 @@ a.chip { text-decoration: none; color: inherit }
 h1, h2, h3, p, li, dd, figcaption, .lede { overflow-wrap: anywhere }
 .first-row > * { min-width: 0 }
 .cite { overflow-wrap: anywhere }
+
+/* Buttons that only work with JavaScript (search, share, copy link) are hidden when scripts are off, so nothing on the page
+   seems broken; the Menu and the Browse pages still reach everything (site review, 4 Dec 2026, item 16) */
+html:not(.js) [data-search], html:not(.js) [data-share], html:not(.js) [data-copy] { display: none !important }

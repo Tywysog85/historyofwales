@@ -34,7 +34,7 @@ CITES = {
         ("Rhyddiaith Gymraeg 1300–1425", "Rhyddiaith Gymraeg 1300–1425"),
         "Oxford, Jesus College 111 (The Red Book of Hergest): an electronic edition, TEI header",
         ("Peter Wynn Thomas, D. Mark Smith and Diana Luft, School of Welsh, Cardiff University, 2013", "Peter Wynn Thomas, D. Mark Smith a Diana Luft, Ysgol y Gymraeg, Prifysgol Caerdydd, 2013"),
-        ("The Red Book of Hergest is a compendium of Welsh prose and poetry from around 1400, the work of three scribes, among them Hywel Fychan; it holds all eleven tales of the Mabinogion, Brut y Brenhinoedd, Brut y Tywysogion and much more.",
+        ("The Red Book of Hergest is a compendium of Welsh prose and poetry from around 1400, the work of three scribes, among them Hywel Fychan; it holds all eleven stories of the Mabinogion, Brut y Brenhinoedd, Brut y Tywysogion and much more.",
          "Casgliad o ryddiaith a barddoniaeth Gymraeg o tua 1400 yw Llyfr Coch Hergest, gwaith tri chopïydd, Hywel Fychan yn eu plith; mae ynddo bob un o un chwedl ar ddeg y Mabinogion, Brut y Brenhinoedd, Brut y Tywysogion a llawer mwy."),
         "https://www.rhyddiaithganoloesol.caerdydd.ac.uk/cy/tei-header.php?ms=Jesus111"),
     "g2a-dwb-hopcyn": _c(

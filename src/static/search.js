@@ -57,7 +57,7 @@
     ".sx-top{display:flex;gap:.6rem;align-items:center;padding:.8rem 1rem;border-bottom:1px solid var(--line)}.sx-top svg{width:1.2rem;height:1.2rem;color:var(--muted);flex:none}" +
     ".sx-top input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:1.15rem;padding:.4rem 0;outline:none}" +
     ".sx-close{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:.25rem .55rem;font:500 .75rem var(--f-mono);cursor:pointer}" +
-    ".sx-list{list-style:none;margin:0;padding:.4rem;overflow:auto}.sx-list a{display:grid;gap:.15rem;padding:.7rem .8rem;border-radius:10px;text-decoration:none;color:var(--ink);border-left:3px solid var(--c)}" +
+    ".sx-list{list-style:none;margin:0;padding:.4rem;overflow:auto}.sx-list ul{list-style:none;margin:0;padding:0}.sx-list a{display:grid;gap:.15rem;padding:.7rem .8rem;border-radius:10px;text-decoration:none;color:var(--ink);border-left:3px solid var(--c)}" +
     ".sx-list a:hover,.sx-list a:focus,.sx-list a[aria-selected=true]{background:var(--slate-2);outline:none}.sx-list a:focus-visible,.sx-close:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}" +
     ".sx-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.sx-list b{font-weight:600}" +
     ".sx-meta{font:500 .72rem var(--f-mono);color:var(--muted);letter-spacing:.04em;text-transform:uppercase}.sx-b{font-size:.9rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}" +
@@ -74,18 +74,36 @@
     ".sx-start{margin:.2rem 0 .4rem;padding:.3rem 0 .4rem;border-bottom:1px solid var(--line)}.sx-start .sx-h{padding:.4rem .8rem 0;margin-bottom:.2rem}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
+  /* Two steps (site review, 4 Dec 2026, item 13): search-core.json (every title, address and kind, about a third of the
+     words) comes first and search works on titles at once; search-text.json (the descriptions) follows straight after, and
+     the results shown are worked out again when it arrives. search.json still holds everything in one file. */
+  var loading = null, full = null;
+  function prep(x) {
+    x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
+  }
+  function get(u) { return fetch(u).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }); }
   function load() {
     if (data) return Promise.resolve(data);
-    return fetch("search.json").then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }).then(function (d) {
+    if (loading) return loading;
+    loading = get("search-core.json").then(function (rows) {
       var v = {}; tv = {};
+      var d = rows.map(function (r) { var x = { k: r[0], t: r[1], c: r[2], u: r[3], y: r[4], e: r[5], b: ["", ""] }; if (r[6]) x.w = r[6]; if (r[7]) x.a = r[7]; return x; });
       d.forEach(function (x) {
-        x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
+        prep(x);
         x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
         x.tt = [" " + plain(x.t) + " ", " " + plain(x.c) + " "];
         (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv[w] = 1; });
       });
-      vocab = Object.keys(v); data = d; return d;
-    });
+      vocab = Object.keys(v); data = d;
+      full = get("search-text.json").then(function (bs) {
+        if (bs.length === d.length) d.forEach(function (x, i) { x.b = bs[i]; prep(x); });
+        /* the descriptions are in: show the results again, unless the reader has moved into them */
+        if (box && !box.hidden && box.querySelector("input").value.trim() && document.activeElement === box.querySelector("input")) render(true);
+        return d;
+      }, function () { return d; });
+      return d;
+    }, function (er) { loading = null; throw er; });
+    return loading;
   }
   var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4, text: 2, book: 2 };
   var WB = {};
@@ -149,7 +167,7 @@
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
   function search(q) {
     fixed = null;
-    var words = norm(q).split(/\s+/).filter(Boolean); if (!words.length) return [];
+    var words = plain(q).split(" ").filter(Boolean); if (!words.length) return [];  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
     var swapped = [];
     groups = groups.map(function (alts) {
@@ -190,14 +208,14 @@
   var BROWSE = [["browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"], ["topics.html", "Browse by topic", "Pori fesul pwnc"], ["wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"], ["timeline.html", "Timeline", "Llinell amser"], ["people.html", "People", "Pobl"], ["map.html", "Map", "Map"], ["stories.html", "Long reads", "Erthyglau"], ["a-z.html", "A–Z of words", "Geiriau A–Y"], ["towns.html", "Towns and villages", "Trefi a phentrefi"]];
   function start() {
     var here = location.pathname, out = "", r = recent().filter(function (x) { return x.p !== here; }).slice(0, 5);
-    if (r.length) out += '<li class="sx-sec"><p class="sx-h">' + T("Pages you looked at recently", "Tudalennau a welsoch yn ddiweddar") + '</p><div class="sx-recent">' +
-      r.map(function (x, i) { return '<a href="' + esc(x.p) + '" id="sx-o' + i + '" role="option" aria-selected="false">' + esc(x.t) + "</a>"; }).join("") + "</div></li>";
-    out += '<li class="sx-sec"><p class="sx-h">' + T("Try searching for", "Rhowch gynnig ar chwilio am") + '</p><div class="sx-chips">' +
-      TRY.map(function (w) { var q = T(w[0], w[1]); return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + "</button>"; }).join("") + "</div></li>";
-    out += '<li class="sx-sec"><p class="sx-h">' + T("Or browse", "Neu bori") + '</p><div class="sx-browse">' +
-      BROWSE.map(function (b) { return '<a href="' + esc(href(b[0])) + '">' + esc(T(b[1], b[2])) + "</a>"; }).join("") + "</div></li>";
-    out += '<li class="sx-empty sx-tip">' + T("Search covers every person, place, castle, town, battle, event, saint and word on the site. Spelling slips, old spellings like ‘Llewellyn’ or ‘Caernarvon’ and Welsh mutations like ‘Nghymru’ all work.",
-      "Mae’r chwilio’n cynnwys pob person, lle, castell, tref, brwydr, digwyddiad, sant a gair ar y wefan. Mae camsillafu, hen sillafiadau fel ‘Llewellyn’ neu ‘Caernarvon’ a threigladau fel ‘Nghymru’ i gyd yn gweithio.") + "</li>";
+    if (r.length) out += '<div class="sx-sec"><p class="sx-h" id="sx-rh">' + T("Pages you looked at recently", "Tudalennau a welsoch yn ddiweddar") + '</p><ul class="sx-recent" id="sx-res" role="listbox" aria-labelledby="sx-rh">' +
+      r.map(function (x, i) { return '<li role="none"><a href="' + esc(x.p) + '" id="sx-o' + i + '" role="option" aria-selected="false">' + esc(x.t) + "</a></li>"; }).join("") + "</ul></div>";
+    out += '<div class="sx-sec"><p class="sx-h">' + T("Try searching for", "Rhowch gynnig ar chwilio am") + '</p><div class="sx-chips">' +
+      TRY.map(function (w) { var q = T(w[0], w[1]); return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + "</button>"; }).join("") + "</div></div>";
+    out += '<div class="sx-sec"><p class="sx-h">' + T("Or browse", "Neu bori") + '</p><div class="sx-browse">' +
+      BROWSE.map(function (b) { return '<a href="' + esc(href(b[0])) + '">' + esc(T(b[1], b[2])) + "</a>"; }).join("") + "</div></div>";
+    out += '<div class="sx-empty sx-tip">' + T("Search covers every person, place, castle, town, battle, event, saint and word on the site. Spelling slips, old spellings like ‘Llewellyn’ or ‘Caernarvon’ and Welsh mutations like ‘Nghymru’ all work.",
+      "Mae’r chwilio’n cynnwys pob person, lle, castell, tref, brwydr, digwyddiad, sant a gair ar y wefan. Mae camsillafu, hen sillafiadau fel ‘Llewellyn’ neu ‘Caernarvon’ a threigladau fel ‘Nghymru’ i gyd yn gweithio.") + "</div>";
     return out;
   }
   /* 40 results at a time, with a "Show more" button for the rest (site check 27 Nov 2026) */
@@ -217,7 +235,7 @@
   }
   function item(x, i) {
     var lab = x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1]);   // the kind once: never "Topic guide · Topic guide" (item 14)
-    return '<li><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + lab + (x.y[0] && norm(T(x.y[0], x.y[1])) !== norm(lab) ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
+    return '<li role="none"><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + lab + (x.y[0] && norm(T(x.y[0], x.y[1])) !== norm(lab) ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
   }
   function render(keep) {
     var q = box.querySelector("input").value, list = box.querySelector(".sx-list");
@@ -225,22 +243,22 @@
     lastQ = q;
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); return; }
-    if (!data) { list.innerHTML = '<li class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</li>"; return; }  // typed before the index arrived: load() renders again
+    if (!data) { list.innerHTML = '<div class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</div>"; return; }  // typed before the index arrived: load() renders again
     var found = search(q), counts = FILT.map(function (f) { return found.filter(function (x) { return inF(x, f[0]); }).length; });
     if (kf && !counts[FILT.map(function (f) { return f[0]; }).indexOf(kf)]) kf = "";   // nothing of that kind for these words: show all
     var all = found.filter(function (x) { return inF(x, kf); }), top = kf ? [] : starters(all);
     all = top.concat(all.filter(function (x) { return top.indexOf(x) < 0; }));
     var r = all.slice(0, SHOW), left = all.length - r.length;
-    var chips = found.length > 5 ? '<li class="sx-f" role="group" aria-label="' + T("Show only", "Dangos dim ond") + '">' + FILT.map(function (f, j) {
+    var chips = found.length > 5 ? '<div class="sx-f" role="group" aria-label="' + T("Show only", "Dangos dim ond") + '">' + FILT.map(function (f, j) {
       return counts[j] || !f[0] ? '<button type="button" data-kf="' + f[0] + '" aria-pressed="' + (kf === f[0]) + '">' + T(f[1], f[2]) + '<span class="n">' + counts[j] + "</span></button>" : "";
-    }).join("") + "</li>" : "";
-    list.innerHTML = chips + (fixed && r.length ? '<li class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></li>" : "") + (r.length ? r.map(function (x, i) {
+    }).join("") + "</div>" : "";
+    list.innerHTML = chips + (fixed && r.length ? '<div class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></div>" : "") + (r.length ? '<ul id="sx-res" role="listbox" aria-label="' + T("Results", "Canlyniadau") + '">' + r.map(function (x, i) {
       var h = "";
-      if (top.length && i === 0) h = '<li class="sx-start"><p class="sx-h">' + T("Start here", "Dechrau yma") + "</p></li>";
-      if (top.length && i === top.length) h = '<li class="sx-start"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
+      if (top.length && i === 0) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("Start here", "Dechrau yma") + "</p></li>";
+      if (top.length && i === top.length) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
       return h + item(x, i);
-    }).join("") : '<li class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</li>") +
-      (left > 0 ? '<li class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></li>" : "");
+    }).join("") + "</ul>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
+      (left > 0 ? '<div class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></div>" : "");
     var mb = list.querySelector(".sx-more");
     if (mb) mb.onclick = function () {
       var at = SHOW; SHOW += 40; render(true);
@@ -275,8 +293,8 @@
     if (!box) {
       box = document.createElement("div"); box.className = "sx"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
       box.innerHTML = '<div class="sx-panel"><div class="sx-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
-        '<input type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="sx-list"><button type="button" class="sx-close" aria-keyshortcuts="Escape"></button></div>' +
-        '<ul class="sx-list" id="sx-list" role="listbox"></ul><p class="sx-sr" role="status" aria-live="polite"></p></div>';
+        '<input type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="sx-res"><button type="button" class="sx-close" aria-keyshortcuts="Escape"></button></div>' +
+        '<div class="sx-list" id="sx-list"></div><p class="sx-sr" role="status" aria-live="polite"></p></div>';
       document.body.appendChild(box);
       var inp = box.querySelector("input");
       inp.addEventListener("input", function () { render(); clearTimeout(qT); qT = setTimeout(logQ, 1500); });
@@ -320,8 +338,8 @@
     (function tryLoad() {
       load().then(function () { render(); }, function () {
         var off = navigator.onLine === false, li = box.querySelector(".sx-list");
-        li.innerHTML = '<li class="sx-empty">' + (off ? T("You seem to be offline, so search can’t load.", "Mae’n ymddangos eich bod all-lein, felly nid yw’r chwilio’n gallu llwytho.")
-          : T("Search couldn’t load just now.", "Nid oedd y chwilio’n gallu llwytho ar hyn o bryd.")) + ' <button type="button" class="btn sx-retry">' + T("Try again", "Rhoi cynnig arall arni") + "</button></li>";
+        li.innerHTML = '<div class="sx-empty">' + (off ? T("You seem to be offline, so search can’t load.", "Mae’n ymddangos eich bod all-lein, felly nid yw’r chwilio’n gallu llwytho.")
+          : T("Search couldn’t load just now.", "Nid oedd y chwilio’n gallu llwytho ar hyn o bryd.")) + ' <button type="button" class="btn sx-retry">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>";
         var b = li.querySelector(".sx-retry"); if (b) b.addEventListener("click", function () { li.innerHTML = ""; tryLoad(); });
       });
     })();
@@ -329,12 +347,13 @@
   function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
   /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */
   window.HCsearch = {
-    find: function (q) { return load().then(function () { return search(q); }); },
+    find: function (q) { return load().then(function () { return full; }).then(function () { return search(q); }); },
     open: function (q) { open(); if (q) box.querySelector("input").value = q; },
     kind: function (k) { return KIND[k] ? T(KIND[k][0], KIND[k][1]) : ""; },
     href: href, esc: esc, T: T
   };
   document.addEventListener("click", function (ev) { if (ev.target.closest("[data-search]")) open(); });
+  document.addEventListener("pointerdown", function (ev) { if (ev.target.closest && ev.target.closest("[data-search]")) load().catch(function () {}); }, { passive: true });   // a head start before the click
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !ev.metaKey && !ev.ctrlKey) { ev.preventDefault(); open(); }
   });

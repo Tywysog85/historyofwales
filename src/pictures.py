@@ -132,7 +132,7 @@ PAGE = {
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
     "churches.html": "g:place-stdavids",
     "place-mynydd-y-gaer.html": "c:Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg",  # the mountain from the north (Alan Hughes, geograph)
-    "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals Abbeys and Churches (src/churches.py)
+    "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals, Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
     "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
@@ -887,6 +887,12 @@ PAGE.update({
     # Agricola took Môn in AD 77 and built the fort of Segontium across the Menai to hold it
     "battle-agricola-and-mon.html": "g:place-segontium",
 })
+# the pages split off the three longest lists (site review, 4 Dec 2026): each takes its list page's picture
+for _m in ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"):
+    PAGE.setdefault(f"onthisday-{_m}.html", PAGE["onthisday.html"])
+for _k in "abcdefghijklmnopqrstuvwxyz":
+    PAGE.setdefault(f"picture-credits-{_k}.html", PAGE["picture-credits.html"])
+PAGE.setdefault("picture-credits-other.html", PAGE["picture-credits.html"])
 EXTRA["Prosper Saint-Germain - Germanus of Auxerre against the army of Eocaric during the rebellion of Armorica, 440s.jpg"] = ("Prosper Saint-Germain", "Public domain", _PD,
     "Germanus of Auxerre, who led the Britons at the Alleluia victory, faces an army in Gaul in the 440s, in an old engraving",
     "Garmon o Auxerre, a arweiniodd y Brythoniaid ym muddugoliaeth Haleliwia, yn wynebu byddin yng Ngâl yn y 440au, mewn hen engrafiad")
