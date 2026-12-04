@@ -959,6 +959,12 @@ for _k, _fig in _MUSP.FIGS.items():  # the museums added 1 December 2026, one Co
     EXTRA[_fig[0]] = _fig[1:]
     PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
+import unis as _UNIP  # the universities and colleges of Wales (src/unis.py): one Commons picture per college
+PAGE["universities.html"] = "c:" + _UNIP.FIGS["aberystwyth-university"][0] + "@50% 50%" if "aberystwyth-university" in _UNIP.FIGS else "g:place-library"
+for _k, _fig in _UNIP.FIGS.items():
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
+
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])

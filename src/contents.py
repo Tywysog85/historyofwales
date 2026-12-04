@@ -10,7 +10,7 @@ import unicodedata
 
 MIN = 4   # sections needed before a page gets a contents list (the same as the long reads)
 SKIP = {"index.html", "404.html", "browse.html", "a-z.html", "gallery.html", "laws.html", "picture-credits.html", "journey.html",
-        "dams-and-reservoirs.html", "royal-palaces.html", "museums.html", "archives.html"}
+        "dams-and-reservoirs.html", "royal-palaces.html", "museums.html", "archives.html", "universities.html"}
 SKIP |= {f"picture-credits-{k}.html" for k in "abcdefghijklmnopqrstuvwxyz"} | {"picture-credits-other.html"}   # its letter pages (4 Dec 2026)   # a hub: its cards come first (Ifan, hub pages keep cards at the top)
 
 _H2 = re.compile(r'<h2(\s[^>]*)?>(.*?)</h2>', re.S)
