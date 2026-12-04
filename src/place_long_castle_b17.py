@@ -888,4 +888,6 @@ PLACES = [
 PHOTOS = {
     "twthill-castle": ("Rhuddlan Castle, May 2012.jpg", "Rhuddlan Castle, built beside the older castle mound of Twthill",
                        "Castell Rhuddlan, a godwyd wrth ymyl hen domen castell Twthill", "Julie Anne Workman, CC BY-SA 3.0"),
+    "usk-castle": ("Ruins of Usk Castle - geograph.org.uk - 1426120.jpg", "The ruined towers of Usk Castle above the town",
+                   "Tyrau adfeiliedig Castell Brynbuga uwchben y dref", "Pauline Eccles, CC BY-SA 2.0"),
 }

@@ -177,7 +177,7 @@ _s("cb18-lewis-talgarth", "Lewis, Topographical Dictionary", "Lewis, Topographic
    "a baron of parliament; most writers say a lord marcher built it, but Camden thought the Britons held it first and took it "
    "for Brecenanmere, attacked by Æthelflæd of Mercia; Leland says the people of the district destroyed it in the reign of "
    "Henry IV so that Owain Glyndŵr should not have it; near it is a sulphur spring called Dinas Well.",
-   "Saif Talgarth o flaen y Mynydd Du ac unwaith roedd ynddi dair arglwyddiaeth fach yn y Mers, Talgarth Saesneg, Talgarth "
+   "Saif Talgarth o flaen y Mynyddoedd Duon ac unwaith roedd ynddi dair arglwyddiaeth fach yn y Mers, Talgarth Saesneg, Talgarth "
    "Gymreig a Dinas; bu’r pentref gynt yn fwrdeistref a thref farchnad â llawer o ffeiriau breintiedig; gallai gwrthglawdd o’r enw Pendre, hanner milltir o’r pentref, fod yn allbost i Dinas, ddwy filltir y tu "
    "ôl iddo; mae Dinas, ‘a fu unwaith yn lle cryf iawn, ar gopa bryn conigol, yn rheoli’r bwlch mynydd i Grucywel a rhannau "
    "dwyreiniol Dyffryn Wysg’; roedd yn ben ar arglwyddiaeth yn y Mers a wnâi ei deiliad yn farwn yn y senedd; dywed y rhan "
@@ -256,7 +256,7 @@ _s("cb18-clark-dinas", "Clark, Mediaeval Military Architecture", "Clark, Mediaev
    "castles held by Edmund Mortimer at his death in 1425 was ‘Dinas by Talgarth’.",
    "Cyf. I: uwchben Tretŵr, ar afon Rhiangoll, ‘mae Dinas, castell bryn sydd bellach yn adfail, yn debyg iawn ei ffurf i Forlais "
    "ym Morgannwg, ac yn rheoli’r bwlch o’r Fenni i Dalgarth a Gwy’. Cyf. II, t. 500: mae Rhiangoll yn tarddu yng Nghwm Catwg yn "
-   "y Mynydd Du; ger ei blaen, lle mae’n agored i’r gogledd-orllewin, fe’i gwarchodid gan gastell bryn Dinas, ac yn is i lawr "
+   "y Mynyddoedd Duon; ger ei blaen, lle mae’n agored i’r gogledd-orllewin, fe’i gwarchodid gan gastell bryn Dinas, ac yn is i lawr "
    "gan Dretŵr; rhwng cestyll yr arglwyddi ym Mlaenllyfni, Dinas a’r Fenni a’r mannau llai yn Nhretŵr a Chrucywel, gellid atal "
    "cyrchoedd Cymry Brycheiniog a Maesyfed. Cyf. II, t. 530: ymhlith y cestyll a ddaliai Edmund Mortimer pan fu farw yn 1425 "
    "roedd ‘Dinas by Talgarth’.",
@@ -794,14 +794,14 @@ LONG["castell-dinas-talgarth"] = dict(
         "-> story-glyndwr-war.html | The war of Owain Glyndŵr",
     ],
     cy=[
-        "I’r de o Dalgarth, lle mae’r Mynydd Du yn agor ffordd rhwng Gwy ac Wysg, mae bryn serth yn codi ym mhen dyffryn Rhiangoll. Ar ei gopa mae muriau drylliedig Castell Dinas. Galwodd Samuel Lewis ef yn ‘lle cryf iawn unwaith’, ar ben bryn conigol ac ‘yn rheoli’r bwlch mynydd i Grucywel a rhannau dwyreiniol Dyffryn Wysg’.[[cite:cb18-lewis-talgarth]] Am ddau gan mlynedd roedd yn ben ar ei arglwyddiaeth ei hun, a âi o arglwydd i arglwydd yn y Mers. Bu tywysogion yn ymladd amdano, mae cronicl yn adrodd iddo gael ei fwrw i’r llawr yn 1233, ac yn rhyfel Owain Glyndŵr llosgodd pobl yr ardal ef.[[cite:cb18-brut-1233,cb18-jones-glyndwr]]",
+        "I’r de o Dalgarth, lle mae’r Mynyddoedd Duon yn agor ffordd rhwng Gwy ac Wysg, mae bryn serth yn codi ym mhen dyffryn Rhiangoll. Ar ei gopa mae muriau drylliedig Castell Dinas. Galwodd Samuel Lewis ef yn ‘lle cryf iawn unwaith’, ar ben bryn conigol ac ‘yn rheoli’r bwlch mynydd i Grucywel a rhannau dwyreiniol Dyffryn Wysg’.[[cite:cb18-lewis-talgarth]] Am ddau gan mlynedd roedd yn ben ar ei arglwyddiaeth ei hun, a âi o arglwydd i arglwydd yn y Mers. Bu tywysogion yn ymladd amdano, mae cronicl yn adrodd iddo gael ei fwrw i’r llawr yn 1233, ac yn rhyfel Owain Glyndŵr llosgodd pobl yr ardal ef.[[cite:cb18-brut-1233,cb18-jones-glyndwr]]",
         "|| Saif | Ar ben bryn ym mhen dyffryn Rhiangoll, i’r de o Dalgarth[[cite:cb18-lewis-talgarth,cb18-clark-dinas]]",
         "|| Gwarchodai | Y bwlch o’r Fenni a Chrucywel i Dalgarth a Gwy[[cite:cb18-clark-dinas,cb18-jones-name]]",
         "|| Arglwyddiaeth | Dinas, un o dair arglwyddiaeth fach Talgarth, a chyda Blaenllyfni yn draean o farwniaeth Brycheiniog[[cite:cb18-lewis-talgarth,cb18-lloyd-1262]]",
         "|| Yn y cronicl | Bwlch y Dinas, a fwriwyd i’r llawr yn 1233[[cite:cb18-brut-1233]]",
         "## Caer ar y Bwlch",
         "Mae’r enw’n adrodd yr hanes. Ystyr dinas yw caer, ac mae’r gair i’w weld sawl gwaith yn hen sir Frycheiniog. I’r de o Dalgarth roedd maenor Dinas, a gafodd ei henw, mae’n debyg, o’r castell ‘ar grib uchel, yn rheoli’r bwlch o Grucywel i’r gogledd’.[[cite:cb18-jones-name]] Geilw’r cronicl Cymraeg y lle yn Fwlch y Dinas.[[cite:cb18-brut-1233]]",
-        "Esboniodd G. T. Clark, myfyriwr mawr y cestyll yn oes Victoria, pam yr oedd y lle’n bwysig. Mae afon fechan Rhiangoll yn tarddu yng Nghwm Catwg yn y Mynydd Du ac yn rhedeg i’r de i ymuno ag Wysg tua thair milltir uwchben Crucywel. Ger ei blaen, lle mae’r dyffryn yn agored i’r gogledd-orllewin, fe’i gwarchodid gan gastell bryn Dinas, ac yn is i lawr gan Dretŵr.[[cite:cb18-clark-dinas]] Gyda Blaenllyfni, y Fenni, Tretŵr a Chrucywel, gwnâi Dinas gadwyn o gestyll ar draws y bylchau rhwng Wysg a Gwy.[[cite:cb18-clark-dinas]]",
+        "Esboniodd G. T. Clark, myfyriwr mawr y cestyll yn oes Victoria, pam yr oedd y lle’n bwysig. Mae afon fechan Rhiangoll yn tarddu yng Nghwm Catwg yn y Mynyddoedd Duon ac yn rhedeg i’r de i ymuno ag Wysg tua thair milltir uwchben Crucywel. Ger ei blaen, lle mae’r dyffryn yn agored i’r gogledd-orllewin, fe’i gwarchodid gan gastell bryn Dinas, ac yn is i lawr gan Dretŵr.[[cite:cb18-clark-dinas]] Gyda Blaenllyfni, y Fenni, Tretŵr a Chrucywel, gwnâi Dinas gadwyn o gestyll ar draws y bylchau rhwng Wysg a Gwy.[[cite:cb18-clark-dinas]]",
         "Sylwodd Clark hefyd ar ffurf y castell. Mae Dinas, ysgrifennodd, yn ‘gastell bryn sydd bellach yn adfail, yn debyg iawn ei ffurf i Forlais ym Morgannwg’.[[cite:cb18-clark-dinas]] Fel Morlais uwchben Merthyr, fe’i codwyd yn uchel ar ben bryn yn hytrach nag wrth afon neu dref.",
         "Bwriadai arglwyddi’r Mers i’r cestyll hyn ddal y bylchau. Rhwng cestyll yr arglwyddi ym Mlaenllyfni, Dinas a’r Fenni a’r mannau llai yn Nhretŵr a Chrucywel, ysgrifennodd Clark, gellid atal Cymry Brycheiniog a Maesyfed wrth iddynt ddod trwy’r bryniau, a’u torri i ffwrdd wrth iddynt fynd adref.[[cite:cb18-clark-dinas]] Mai dal i ddod a wnaethant, dro ar ôl tro, yw hanes Dinas.",
         "-> place-tretower.html | Tretŵr, yn is i lawr Rhiangoll",
@@ -824,7 +824,7 @@ LONG["castell-dinas-talgarth"] = dict(
         "Yn 1233 torrodd ffrae fawr allan rhwng Harri III a Rhisiart Marsial, Iarll Penfro. Gwnaeth yr iarll gytundeb â Llywelyn ab Iorwerth a thywysogion Cymru.[[cite:cb18-brut-1233]] Pan adfeddiannodd Rhisiart Frynbuga ac i’w gyfeillion ym Morgannwg ruthro ar Gastell Caerdydd, safodd Llywelyn o’u plaid, ac ysgubodd rhyfel ar hyd dyffrynnoedd Wysg a Gwy.[[cite:cb18-lloyd-1233]]",
         "Mae’r cronicl yn dweud beth a ddigwyddodd wedyn. Casglodd Rhisiart ac Owain ap Gruffudd, ŵyr yr Arglwydd Rhys, fyddin enfawr, a chyn hir cipiasant drefi a chestyll Caerdydd, y Fenni, Pencelli, Blaen Llyfni a Bwlch y Dinas, a’u bwrw i’r llawr.[[cite:cb18-brut-1233]] Yn y cyfamser gwarchaeodd Llywelyn ei hun ar Aberhonddu am fis, llosgi’r dref, ac yn Ionawr 1234 anrheithiodd ef a’r iarll y gororau ymhell ac agos.[[cite:cb18-lloyd-1233]]",
         "-> person-llywelyn-fawr.html | Llywelyn ap Iorwerth, Llywelyn Fawr",
-        "Roedd yn ymgyrch hy. Gyrrodd yr iarll y brenin ei hun i encilio o’r Grysmwnt, wedi ymosod ar wersyll y brenin ar doriad gwawr ar 11 Tachwedd, ac ar 26 Rhagfyr trechodd John o Fynwy mewn brwydr ger y dref honno.[[cite:cb18-lloyd-1233]] Rhan oedd cwymp y cestyll ar fylchau’r Mynydd Du, Dinas yn eu plith, o ryfel lle safodd tywysogion Cymru ac iarll mawr o’r Mers gyda’i gilydd yn erbyn y Goron.[[cite:cb18-brut-1233,cb18-lloyd-1233]]",
+        "Roedd yn ymgyrch hy. Gyrrodd yr iarll y brenin ei hun i encilio o’r Grysmwnt, wedi ymosod ar wersyll y brenin ar doriad gwawr ar 11 Tachwedd, ac ar 26 Rhagfyr trechodd John o Fynwy mewn brwydr ger y dref honno.[[cite:cb18-lloyd-1233]] Rhan oedd cwymp y cestyll ar fylchau’r Mynyddoedd Duon, Dinas yn eu plith, o ryfel lle safodd tywysogion Cymru ac iarll mawr o’r Mers gyda’i gilydd yn erbyn y Goron.[[cite:cb18-brut-1233,cb18-lloyd-1233]]",
         "-> person-yr-arglwydd-rhys.html | Yr Arglwydd Rhys, taid Owain ap Gruffudd",
         "## Llywelyn ap Gruffudd ym Mrycheiniog",
         "Genhedlaeth yn ddiweddarach daeth tywysog arall o Wynedd. Ar ddiwedd 1262 cipiodd Llywelyn ap Gruffudd gestyll Maelienydd, ac yna gwthio ymlaen i Frycheiniog. Cyn hir roedd yr holl arglwyddiaeth wrth ei draed, a’i faner yn chwifio hyd yn oed yn Ystrad Yw, y dyffryn islaw Dinas, nes bod ei ffin ond ychydig filltiroedd o’r Fenni.[[cite:cb18-lloyd-1262]]",
@@ -847,7 +847,7 @@ LONG["castell-dinas-talgarth"] = dict(
         "Ni chodwyd y castell eto, ond parhaodd yr arglwyddiaeth. Daliai Edmund, Iarll y Mers olaf o dylwyth Mortimer, a fu farw yn 1425, ‘gastell, arglwyddiaeth a fforest Dinas’ o hyd, a chafodd Clark ‘Dinas by Talgarth’ yn rhestr ei gestyll.[[cite:cb18-jones-glyndwr,cb18-clark-dinas]] Ychydig cyn ei farw rhoddodd yr iarll i’w was Syr John Talbot gan punt y flwyddyn, i’w talu o’i arglwyddiaethau Dinas, Talgarth a Blaenllyfni.[[cite:cb18-jones-glyndwr]]",
         "O deulu Mortimer aeth yr arglwyddiaeth trwy dŷ Iorc i’r Goron. Yn nheyrnasiad Iago I gwerthodd y Goron Dinas a Blaenllyfni.[[cite:cb18-jones-glyndwr]] Erbyn amser Leland roedd y castell eisoes yn adfail.[[cite:cb18-lewis-talgarth]]",
         "## Dinas Heddiw",
-        "Heddiw dim ond muriau drylliedig sydd ar ben y bryn, gwrthgloddiau caer a fu unwaith yn gwarchod y ffordd trwy’r Mynydd Du. Ger y castell mae ffynnon sylffwr o’r enw Ffynnon Dinas.[[cite:cb18-lewis-talgarth]] Mae’r olygfa o’r copa’n dangos o hyd pam yr oedd arglwyddi a thywysogion yn ei chwennych: i’r de i lawr Rhiangoll tua Thretŵr ac Wysg, ac i’r gogledd dros Dalgarth i ddyffryn Gwy.[[cite:cb18-clark-dinas,cb18-lewis-talgarth]]",
+        "Heddiw dim ond muriau drylliedig sydd ar ben y bryn, gwrthgloddiau caer a fu unwaith yn gwarchod y ffordd trwy’r Mynyddoedd Duon. Ger y castell mae ffynnon sylffwr o’r enw Ffynnon Dinas.[[cite:cb18-lewis-talgarth]] Mae’r olygfa o’r copa’n dangos o hyd pam yr oedd arglwyddi a thywysogion yn ei chwennych: i’r de i lawr Rhiangoll tua Thretŵr ac Wysg, ac i’r gogledd dros Dalgarth i ddyffryn Gwy.[[cite:cb18-clark-dinas,cb18-lewis-talgarth]]",
         "## Rhagor i’w Ddarllen",
         "-> place-bronllys-castle.html | Castell Bronllys, ger Talgarth",
         "-> place-hay-castle.html | Castell y Gelli",
@@ -1116,7 +1116,7 @@ PLACES = [
      "Castell carreg tywysogion Gwynedd ar graig uwchben Lliw ger Llanuwchllyn, â thyrau hir ar ffurf D fel rhai Castell y Bere, a godwyd i ddal Penllyn, gan Lywelyn Fawr yn ôl pob tebyg."),
     ("castell-dinas-talgarth", "Castell Dinas", "Castell Dinas", "medieval", 51.9636, -3.19653, "by 1233", "castle", "",
      "The hilltop castle south of Talgarth that guarded the Black Mountain pass to Crickhowell, razed in 1233, held for a time by Llywelyn ap Gruffudd’s Brecknock, and burned in the war of Owain Glyndŵr.",
-     "Y castell ar ben bryn i’r de o Dalgarth a warchodai fwlch y Mynydd Du i Grucywel, a fwriwyd i’r llawr yn 1233, a fu yn Mrycheiniog Llywelyn ap Gruffudd am gyfnod, ac a losgwyd yn rhyfel Owain Glyndŵr."),
+     "Y castell ar ben bryn i’r de o Dalgarth a warchodai fwlch y Mynyddoedd Duon i Grucywel, a fwriwyd i’r llawr yn 1233, a fu yn Mrycheiniog Llywelyn ap Gruffudd am gyfnod, ac a losgwyd yn rhyfel Owain Glyndŵr."),
     ("castell-machen", "Castell Machen", "Castell Machen", "medieval", 51.59215, -3.11954, "before 1236", "castle", "",
      "Castell Meredydd, the castle on twin rocks above the Rhymney below Mynydd Machen, last stronghold of the Welsh lords of Gwynllŵg, taken by trickery in 1236 and given back for fear of Llywelyn the Great.",
      "Castell Meredydd, y castell ar ddwy graig uwchben Rhymni dan Fynydd Machen, cadarnle olaf arglwyddi Cymreig Gwynllŵg, a gipiwyd trwy dwyll yn 1236 a’i roi’n ôl rhag ofn Llywelyn Fawr."),
@@ -1124,3 +1124,15 @@ PLACES = [
      "The chief castle of Upper Elfael beside the Colwyn brook, taken and burned by the Lord Rhys in 1196 and held by the Cymry under Gwallter ab Einion Clud from 1215.",
      "Prif gastell Elfael Uwch Mynydd wrth nant Colwyn, a gipiwyd ac a losgwyd gan yr Arglwydd Rhys yn 1196 ac a ddaliwyd gan y Cymry dan Wallter ab Einion Clud o 1215."),
 ]
+
+PHOTOS = {
+    "carndochan-castle": ("Approaching the ruins of Castell Carndochan - geograph.org.uk - 477853.jpg",
+                          "The ruins of Castell Carndochan on its ridge above Llanuwchllyn",
+                          "Adfeilion Castell Carndochan ar ei grib uwchben Llanuwchllyn", "Eric Jones, CC BY-SA 2.0"),
+    "castell-dinas-talgarth": ("Castell Dinas - geograph.org.uk - 962599.jpg", "The remains of Castell Dinas high in the Black Mountains",
+                               "Olion Castell Dinas yn uchel yn y Mynyddoedd Duon", "Alan Bowring, CC BY-SA 2.0"),
+    "castell-machen": ("20200512 Castell Meredydd 3.jpg", "The ruins of Castell Machen (Castell Meredydd) on its rock",
+                       "Adfeilion Castell Machen (Castell Meredydd) ar ei graig", "WFan, CC BY-SA 4.0"),
+    "colwyn-castle": ("Colwyn Castle, Powys, aerial view.jpg", "Colwyn Castle from the air, its earthworks above the river",
+                      "Castell Colwyn o'r awyr, a'i wrthgloddiau uwchben yr afon", "Jasperfforde, CC BY-SA 3.0"),
+}
