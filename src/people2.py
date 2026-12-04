@@ -93,6 +93,7 @@ FIELDS = [
  ("science", "Science, medicine and invention", "Gwyddoniaeth, meddygaeth a dyfeisio"),
  ("explore", "Explorers and adventurers", "Fforwyr ac anturiaethwyr"),
  ("heroes", "Folk heroes", "Arwyr gwerin"),
+ ("mabinogi", "Heroes of the Mabinogi", "Arwyr y Mabinogi"),
  ("politics", "Politics and campaigns", "Gwleidyddiaeth ac ymgyrchu"),
  ("enterprise", "Industry and enterprise", "Diwydiant a menter"),
  ("art", "Art and design", "Celf a chynllunio"),
@@ -100,6 +101,15 @@ FIELDS = [
  ("stage", "Stage and screen", "Llwyfan a sgrin"),
  ("sport", "Sport", "Chwaraeon"),
 ]
+
+# Extra groups a person belongs to as well as their own field (Ifan, 4 Dec 2026): nobody leaves their own field or age.
+# "Heroes of the Mabinogi": the people of the Four Branches (src/mabinogi_people.py GROUPS, first four).
+EXTRA = {"mabinogi": [s for _, _, ids in _MBP.GROUPS[:4] for s in ids if s not in ("caratacus", "caswallon")]}
+EXTRA["mabinogi"] = list(dict.fromkeys(EXTRA["mabinogi"]))
+EXTRA_OF = {}
+for _k, _ids in EXTRA.items():
+    for _s in _ids:
+        EXTRA_OF.setdefault(_s, []).append(_k)
 
 FIELD = {p["id"]: p["f"] for p in ALL}
 FIELD.update({
