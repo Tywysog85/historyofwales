@@ -2917,6 +2917,30 @@ def story_topic(x):
     return next((t for t in _RT.TOPICS if h in t["reads"]), None)
 
 
+SITE_HOST = "https://historyofwales.cymru"
+
+
+def share_row(name):
+    """Share buttons for the end of a page (Ifan, 4 Dec 2026): Facebook first, where most readers come from, then the site's own Share button (phone share sheet,
+    WhatsApp, email, copy). The href shares the English address; site.js swaps in the page's own address (Cymraeg pages share the Cymraeg one)."""
+    u = _q(SITE_HOST + ROUTES.url_for(name), safe="")
+    return (f'<p class="end-share no-print"><a class="btn fb-share" href="https://www.facebook.com/sharer/sharer.php?u={u}" target="_blank" rel="noopener">'
+            f'<span class="fb-f" aria-hidden="true">f</span>{bi("Share on Facebook", "Rhannu ar Facebook")}</a>'
+            f'<button type="button" class="btn" data-share>{bi("More ways to share", "Rhagor o ffyrdd i rannu")}</button></p>')
+
+
+def story_end_box(x, others):
+    """The box straight after a long read's last paragraph, before the sources (Ifan, 4 Dec 2026: keep readers from
+    Facebook on the site): share it, then four cards to read next. The marker keeps the cards out of the word count."""
+    return ('<!--read-next--><div class="end-box no-print">'
+            f'<p class="eyebrow">{bi("Enjoyed this story?", "Wedi mwynhau’r stori?")}</p>'
+            f'<h2 class="sub-h">{bi("Share It, Then Read On", "Rhannwch Hi, Yna Darllenwch Ymlaen")}</h2>'
+            f'<p class="end-lede">{bi("Pass it on to someone who would like it, and carry on with the stories closest to this one.", "Rhannwch hi â rhywun a fyddai’n ei mwynhau, ac ewch ymlaen at y straeon agosaf at hon.")}</p>'
+            + share_row(f'story-{x["id"]}.html')
+            + f'<p class="eyebrow end-rn">{bi("Read next on this subject", "Darllen nesaf ar y pwnc hwn")}</p>'
+            f'<div class="s-grid four">{story_next_row(x, others)}</div></div>')
+
+
 def story_next_row(x, others):
     """Four cards after a long read, each saying why: two more long reads on the subject, a person from the story,
     and the topic guide it belongs to, or the age (outside navigation review, Ifan 28 Nov 2026, item 13)."""
@@ -3007,10 +3031,9 @@ def story_page(x, i):
     meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p><p class="sup-by-p">{SUP.byline_link()}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="stories.html">{bi("Long reads", "Erthyglau")}</a>', "book", "Long read", "Erthygl", x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"])
             + f'<section class="article"><div class="wrap narrow">{meta}{LSN.player(x, e)}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
-              + story_more_links(x)
+              + story_more_links(x) + story_end_box(x, others)
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
-            + section(f'<div class="s-grid four">{story_next_row(x, others)}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
             + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
@@ -5713,7 +5736,7 @@ def firsts_page():
 
 
 # ---------- index ----------
-HOME_STORIES = 6  # long reads shown on the home page; the rest are on stories.html
+HOME_STORIES = 9  # long reads shown on the home page (6 until Ifan, 4 Dec 2026: Long Reads is the most visited section); the rest are on stories.html
 import daily as DY  # noqa: E402  (the home page changes every day: src/daily.py)
 HOME_DAY = DY.day_no()  # today in Wales, as a day number: what the daily picks below go by
 HOME_PEOPLE = 8  # people cards on the home page: two full rows of four on a wide screen

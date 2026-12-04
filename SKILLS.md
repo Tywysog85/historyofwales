@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Share and read-on box after long reads (4 Dec 2026):** `story_end_box()` in `build.py` goes straight after the last paragraph (before the sources) with `<!--read-next-->` in front so the cards never count as words; `share_row()` gives a Facebook sharer link (`.fb-share`, site.js swaps in the canonical address so Cymraeg pages share the Cymraeg one) beside the site's own `data-share` button. Don't reuse class `share-row`: the hero's Share button already has it.
 - **UK date in the browser (4 Dec 2026):** daily challenge, home card and weekly quiz use `ukYMD()`/`ukKey()` (`Intl.DateTimeFormat` with `timeZone: "Europe/London"`, `formatToParts`), never the visitor's own date; the home card reads the game's fixed puzzles from `DATA.DAY` (`home_data()` in `build.py`). Test with `node tools/review_checks_test.js` (other time zones, punctuation search, Welsh 404).
 - **Welsh 404 (4 Dec 2026):** Cloudflare Pages serves the nearest `404.html`, so `cy/404.html` (`not_found_cy()` in `build.py`) gives missing `/cy/` addresses a Welsh page with `lang="cy"` in the HTML itself.
 - **One publish date (4 Dec 2026):** `first_published()` uses the What's New date when What's New links the page within 3 days of its first build, and the UK calendar day otherwise, so page, structured data and What's New agree.
