@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Llandovery College, 1848 to 2026", "Coleg Llanymddyfri, 1848 hyd 2026",
+     "The school Thomas Phillips founded so that the children of Wales could have the best, with Cymraeg in the classroom: the first match under Rugby rules in Wales at Caio in 1866, a founder of the Welsh Rugby Union, the first Archbishop of Wales, Carwyn James’s Welsh department, Alun Wyn Jones, George North and fifty Wales caps, and its closing on 2 December 2026 after 178 years.",
+     "Yr ysgol a sefydlodd Thomas Phillips er mwyn i blant Cymru gael y gorau, gyda’r Gymraeg yn yr ystafell ddosbarth: y gêm gyntaf dan reolau Rugby yng Nghymru yng Nghaeo yn 1866, un o sylfaenwyr Undeb Rygbi Cymru, Archesgob cyntaf Cymru, adran Gymraeg Carwyn James, Alun Wyn Jones, George North a hanner cant o gapiau Cymru, a’i chau ar 2 Rhagfyr 2026 ar ôl 178 o flynyddoedd.",
+     "story-llandovery-college.html"),
     ("2026-12-04", "Abercarn, Pontyberem and Mynydd Drumau", "Abercarn, Pontyberem a Mynydd Drumau",
      "Three new ten-minute pages: Abercarn of the Welsh Church of Lady Llanover and the Prince of Wales Colliery disaster of 1878; Pontyberem of the Gwendraeth anthracite pits and the first Menter Iaith; and Mynydd Drumau above Skewen, with its Bronze Age cairns and Carreg Bica, the stone that goes down to the river to drink on Easter morning.",
      "Tair tudalen newydd deg munud: Abercarn, Eglwys Gymraeg Arglwyddes Llanofer a thrychineb Glofa Tywysog Cymru yn 1878; Pontyberem, pyllau glo carreg y Gwendraeth a’r Fenter Iaith gyntaf; a Mynydd Drumau uwchben Sgiwen, gyda’i garneddau o Oes yr Efydd a Charreg Bica, y maen sy’n mynd i lawr i’r afon i yfed fore’r Pasg.",

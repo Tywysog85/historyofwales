@@ -106,6 +106,7 @@ CY_NAMES = {
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
     "story-hillforts": "bryngaerau-cymru",
     "story-black-ox-bank": "banc-yr-eidion-du",
+    "story-llandovery-college": "coleg-llanymddyfri",
     "story-long-drove": "y-daith-hir",
     "story-end-of-the-drove": "diwedd-y-daith",
     "story-drovers-roads": "ffyrdd-y-porthmyn",

@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### A news-led long read: Llandovery College (4 Dec 2026)
+`src/llandovery_college.py` (STORY + CITES, wired in `features.py`, `cites.py`, `routes.py` CY_NAMES, `related.py`, `pictures.py` EXTRA/PAGE). For current news, confirm the date in two outlets that agree (Nation.Cymru, Herald.Wales) and note any that differ in the file's comments. Commons category listing from the cloud is rate-limited: run the `api.php?generator=categorymembers&prop=imageinfo` fetch in the built-in browser on commons.wikimedia.org instead; `Special:FilePath/<file>?width=600` still downloads from the cloud.
 - **Local Stories hub (4 Dec 2026):** `src/localstories.py`; a new local long read needs one line in `STORIES` (id, county key from `COUNTIES`, all 22 counties, Powys first); empty counties show "Coming soon". Welsh address via `CY_TOP` in `src/routes.py` (`/cy/straeon-lleol`). Gotcha: class `ls-back` is the Listen player's back button, so the hub's link-back box uses `locs-back`.
 ### Searched places with no page, straight to 10 min (4 Dec 2026)
 - Village: `T(...)` row in `src/villages.py`, one-line LONG in `village_long_*.py`, picture in `town_pics.py`, then `ADD["town:town-<slug>"]` in a `five_ten_*.py` (`src/five_ten_gsc0412.py`). A hill or site: a `dict(id=...)` in `src/more.py` PLACES plus `LONG[id]` in a new `place_long_<era>_<x>.py` (`place_long_ancient_g.py`), picture in `pictures.py` PAGE + EXTRA.
