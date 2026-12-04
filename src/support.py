@@ -71,13 +71,6 @@ def shop_main(card_img):
          [(recon("harlech"), "Harlech Castle in About 1325", "Castell Harlech tua 1325", "Harlech high on its rock above the sea.", "Harlech yn uchel ar ei graig uwch y môr.", "medieval"),
           (recon("conwy"), "Conwy Castle and Its Walls", "Castell Conwy a’i furiau", "The castle and the town walls, rebuilt in 3D.", "Y castell a muriau’r dref, wedi’u hailgodi mewn 3D.", "medieval"),
           (recon("dinefwr"), "Dinefwr, Seat of the Lord Rhys", "Dinefwr, llys yr Arglwydd Rhys", "The court of Deheubarth above the Tywi.", "Llys Deheubarth uwchben afon Tywi.", "kings")]),
-        (("Old Maps of Wales", "Hen fapiau Cymru"),
-         ("Fine copies of the old printed maps of Wales.", "Copïau cain o hen fapiau printiedig Cymru."),
-         [(card_img("event-the-first-map-of-wales.html") or "", "The First Printed Map of Wales", "Y map printiedig cyntaf o Gymru", "Humphrey Llwyd’s Cambriae Typus, 1573.", "Cambriae Typus Humphrey Llwyd, 1573.", "tudor")]),
-        (("Long Reads as Ebooks", "Erthyglau hir fel e-lyfrau"),
-         ("The long reads to keep, for a phone, a Kindle or any e-reader, with the pictures and the full reference list.", "Yr erthyglau hir i’w cadw, i ffôn, Kindle neu unrhyw e-ddarllenydd, gyda’r lluniau a’r rhestr gyfeiriadau lawn."),
-         [(card_img("story-bruts.html") or "", "The Bruts: the Chronicles of Wales", "Y Brutiau: cronicl Cymru", "The long read, with the passages from the Brut.", "Yr erthygl hir, gyda darnau o’r Brut.", "medieval"),
-          (card_img("story-hywel.html") or "", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda", "The laws of the old Cymry and the king who gathered them.", "Cyfreithiau’r hen Gymry a’r brenin a’u casglodd.", "kings")]),
     ]
     out = ""
     for (hen, hcy), (nen, ncy), items in secs:
