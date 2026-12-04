@@ -266,7 +266,7 @@ def head_text(t, limit):
     return t
 
 
-DATA_FILES = {"data.js", "data-home.js", "search.json", "whatsnew.json", "onthisday.json", "weekly.js", "play.js", "placenames.js", "welsh.js"}
+DATA_FILES = {"data.js", "data-home.js", "data-home-more.js", "search.json", "search-core.json", "search-text.json", "whatsnew.json", "onthisday.json", "weekly.js", "play.js", "placenames.js", "welsh.js"}
 JSTR = re.compile(r'"((?:[^"\\\n]|\\.)*)"')
 
 

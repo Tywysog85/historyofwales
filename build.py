@@ -728,7 +728,7 @@ def news_item(n, big=False):
     pic = f'<span class="n-pic" aria-hidden="true">{pic_img(pic)}</span>' if pic else ""
     k = len(news_pages(d, link))
     # on the home page a grouped line says how many pages it brings and opens the list of them (outside navigation review, Ifan 28 Nov 2026)
-    more = "" if big or k < 2 else f'<a class="n-more" href="whatsnew.html#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
+    more = "" if big or k < 2 else f'<a class="n-more" href="{"whatsnew.html" if n in WN.NEWS[:WN_LATEST] else _wn_part(d)}#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
     return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
             f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link, d) if big else more) + "</li>")
 
@@ -739,14 +739,55 @@ def news_strip():
             f'<a class="n-all" href="whatsnew.html">{bi("Everything that is new", "Popeth sy’n newydd")} →</a></div></div>')  # "Keep up with the site" is in the footer of every page, so not here as well
 
 
-def whatsnew_page():
-    main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "What’s new", "Beth sy’n newydd", "New on History of Wales", "Newydd ar Hanes Cymru",
-                 "Every page, long read, legend and game added to the site, newest first.", "Pob tudalen, erthygl, chwedl a gêm a ychwanegwyd at y wefan, y mwyaf newydd yn gyntaf.", art="senedd")
+WN_LATEST = 40   # lines of What's new on its own page; older ones are on a page for each week (site review, 4 Dec 2026)
+
+
+def _wn_part(d):
+    """The archive page a line dated "YYYY-MM-DD" is on: the page of its week, named by the Monday (whatsnew-2026-11-23.html)."""
+    day = datetime.date.fromisoformat(d[:10])
+    return f"whatsnew-{(day - datetime.timedelta(days=day.weekday())).isoformat()}.html"
+
+
+def _wn_part_name(part, cy=False):
+    day = datetime.date.fromisoformat(part[9:19])
+    mon = MONTHS[day.month - 1][1 if cy else 0]
+    return f"Wythnos {day.day} {mon} {day.year}" if cy else f"Week of {day.day} {mon} {day.year}"
+
+
+def whatsnew_pages():
+    """whatsnew.html (the newest WN_LATEST lines and a list of the older pages) and whatsnew-YYYY-MM-DD.html, every line of
+    one week, newest first. Before 4 December 2026 every line was on one page of almost 900 KB."""
+    parts = {}
+    for n in WN.NEWS:
+        parts.setdefault(_wn_part(n[0]), []).append(n)
+    order = sorted(parts, reverse=True)
+    for p in order:   # each takes What's new's own picture
+        PX.PAGE.setdefault(p, PX.PAGE["whatsnew.html"])
+    def archive(here=None):
+        return (f'<nav class="wn-arch" aria-label="Earlier updates‖Diweddariadau cynharach"><h2 class="sub-h">{bi("Every update, by date", "Pob diweddariad, fesul dyddiad")}</h2><ul>'
+                + "".join(f'<li><a href="{p}"{" aria-current=page" if p == here else ""}>{bi(_wn_part_name(p), _wn_part_name(p, True))}</a> <span>{bi(f"{len(parts[p])} updates", f"{len(parts[p])} diweddariad")}</span></li>' for p in order)
+                + "</ul></nav>")
+    out = {}
+    lede = ("Every page, long read, legend and game added to the site, newest first.", "Pob tudalen, erthygl, chwedl a gêm a ychwanegwyd at y wefan, y mwyaf newydd yn gyntaf.")
+    main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "What’s new", "Beth sy’n newydd", "New on History of Wales", "Newydd ar Hanes Cymru", *lede, art="senedd")
             + section(f'<p class="more-row"><a class="btn" href="wales-today.html">{bi("Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth")} →</a></p>'
-                      f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS)}</ul>{follow_box("page")}</div>', top=True)
-)  # the YesCymru headlines moved to Wales Today (wales-today.html, Ifan, 3 Dec 2026)
-    return page("whatsnew.html", "What’s new · History of Wales", "Everything new on History of Wales: new pages, long reads, legends, people and games, newest first.", main,
-                era="today", og_type="website", active="whatsnew.html")
+                      f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS[:WN_LATEST])}</ul>'
+                      f'{archive()}{follow_box("page")}</div>', top=True))  # the YesCymru headlines moved to Wales Today (wales-today.html, Ifan, 3 Dec 2026)
+    out["whatsnew.html"] = page("whatsnew.html", "What’s new · History of Wales", "Everything new on History of Wales: new pages, long reads, legends, people and games, newest first.", main,
+                                era="today", og_type="website", active="whatsnew.html")
+    for i, p in enumerate(order):
+        en, cy = _wn_part_name(p), _wn_part_name(p, True)
+        pager = ('<div class="pager">' + (f'<a class="btn" href="{order[i - 1]}">← {bi(_wn_part_name(order[i - 1]), _wn_part_name(order[i - 1], True))}</a>' if i else "")
+                 + f'<a class="btn" href="whatsnew.html">{bi("The newest updates", "Y diweddariadau diweddaraf")}</a>'
+                 + (f'<a class="btn" href="{order[i + 1]}">{bi(_wn_part_name(order[i + 1]), _wn_part_name(order[i + 1], True))} →</a>' if i + 1 < len(order) else "") + "</div>")
+        main = (hero("today", f'<a href="index.html">{SITE}</a> / <a href="whatsnew.html">{bi("What’s new", "Beth sy’n newydd")}</a>', "book", "What’s new", "Beth sy’n newydd",
+                     f"New on the Site, {en}", f"Newydd ar y wefan, {cy}",
+                     f"The {len(parts[p])} updates to the site in the {en.lower()}: new pages, long reads, legends and games, newest first.",
+                     f"Y {len(parts[p])} diweddariad i’r wefan yn {cy.lower()}: tudalennau, erthyglau, chwedlau a gemau newydd, y mwyaf newydd yn gyntaf.", art="senedd")
+                + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in parts[p])}</ul>{pager}{archive(p)}</div>', top=True))
+        out[p] = page(p, f"What’s new, {en} · History of Wales", f"Everything added to History of Wales in the {en.lower()}: new pages, long reads, legends, people and games.", main,
+                      era="today", og_type="website", active="whatsnew.html")
+    return out
 
 
 def wales_today_page():
@@ -790,7 +831,7 @@ def feed_xml(otd, cy=False):
         stamp = now.strftime("%Y-%m-%dT06:00:00Z")
         title = (f"Ar y dydd hwn yn hanes Cymru: {now.day} {MONTHS_CY[now.month - 1]}" if cy else f"On this day in Welsh history: {now.day} {now.strftime('%B')}")
         # the link opens the day itself in the year's calendar (site check, 24 Nov 2026); the id stays as it was
-        entries.append((title, f"{BASE_URL}{pre}onthisday.html#d-{md}", f"{BASE_URL}{pre}onthisday.html#{now.strftime('%Y-%m-%d')}", stamp, body))
+        entries.append((title, f"{BASE_URL}{pre}{otd_href(md)}", f"{BASE_URL}{pre}onthisday.html#{now.strftime('%Y-%m-%d')}", stamp, body))
     ids = news_ids()
     for k, (d, te, tc, se, sc, link) in enumerate(WN.NEWS):
         nid, when = ids[k]
@@ -2934,7 +2975,7 @@ def story_next_row(x, others):
     return "".join(cards)
 
 
-_RN_SKIP = {"404.html", "kings-chart.html", "a-z.html", "browse.html", "picture-credits.html", "journey.html"}  # lists and tools, not subjects
+_RN_SKIP = {"404.html", "kings-chart.html", "a-z.html", "browse.html", "picture-credits.html", "journey.html"} | {f"picture-credits-{k}.html" for k in "abcdefghijklmnopqrstuvwxyz"} | {"picture-credits-other.html"}  # lists and tools, not subjects
 _RN_WORD = re.compile(r"\b[A-ZÂÊÎÔÛŴŶ][a-zâêîôûŵŷáéíóúàèìòùäëïöüÿ’']{3,}\b")
 _RN = {}
 
@@ -4447,46 +4488,81 @@ def otd_item(r, h=4):  # h=3 on the Today page, which has no day heading above (
     return f'<li data-era="{era}" class="k-{k}{" has-pic" if pic else ""}"><p class="when">{when}</p><div><h{h}>{title}</h{h}><p>{bi(le, lc)}{cite}</p></div>{pic}</li>'
 
 
-def onthisday_page():
+def otd_href(md):
+    """The address of one day of On this day: its month's own page (site review, 4 Dec 2026, item 14: one 785 KB page became
+    a short year page and twelve month pages). md is "MM-DD"."""
+    return f"onthisday-{MONTHS[int(md[:2]) - 1][0].lower()}.html#d-{md}"
+
+
+_OTD_TODAY_JS = (  # the "Today" chip: today's month page and day, or the next day with an entry (by the visitor's date)
+    '<script>(function(){var b=document.getElementById("otd-today");if(!b)return;var n=new Date(),md=("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2),'
+    'D=JSON.parse(b.getAttribute("data-days")),M=["january","february","march","april","may","june","july","august","september","october","november","december"],'
+    'day=D.filter(function(x){return x>=md})[0]||D[0];b.href="onthisday-"+M[+day.slice(0,2)-1]+".html#d-"+day;'
+    'if(window.hcRoute)b.href=window.hcRoute(b.getAttribute("href"));'
+    'var el=document.getElementById("d-"+day);if(el)el.classList.add("is-today");'
+    'if(day!==md){var c=document.documentElement.classList.contains("cy"),k=day.split("-"),'
+    'N=c?["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"]:["January","February","March","April","May","June","July","August","September","October","November","December"];'
+    'b.textContent=(c?"Y diwrnod nesaf â chofnod: ":"Next recorded day: ")+(+k[1])+" "+N[+k[0]-1]}'
+    # an old link to the one long page (onthisday.html#d-11-13 or #m-11) goes on to that month's page
+    '{var h=location.hash.match(/^#(?:d-(\\d\\d)-\\d\\d|m-(\\d\\d))$/);if(h&&document.getElementById("otd-hub")){var u="onthisday-"+M[+(h[1]||h[2])-1]+".html"+(h[1]?location.hash:"");location.replace(window.hcRoute?window.hcRoute(u):u)}}'
+    '})()</script>\n')
+
+
+def _otd_chips(by_day, here=None):
+    days = json.dumps(sorted(by_day))
+    chips = "".join(f'<a class="chip{" solid" if m == here else ""}" href="onthisday-{en.lower()}.html"{" aria-current=page" if m == here else ""}>{bi(en[:3], cy)}</a>'
+                    for m, (en, cy) in enumerate(MONTHS))
+    return (f'<section class="tight otd-jump"><div class="wrap"><div class="otd-chips"><a class="chip solid" id="otd-today" href="onthisday.html" data-days="{e(days)}">{bi("Today", "Heddiw")}</a>{chips}</div>'
+            f'<p class="otd-share"><a href="today.html">{bi("Today’s picture to share on social media", "Llun heddiw i’w rannu ar y cyfryngau cymdeithasol")} →</a></p></div></section>')
+
+
+def onthisday_pages():
+    """onthisday.html (the year: every month with its count and a few of its dates) and onthisday-<month>.html (every
+    day of that month in full)."""
     rows = otd_rows()
     by_day = {}
     for r in rows:
         by_day.setdefault(r[0], []).append(r)
-    months = ""
+    out = {}
+    cards = ""
     for m, (en, cy) in enumerate(MONTHS):
-        days = ""
-        for d in range(1, _DAYS_IN[m] + 1):
-            md = f"{m + 1:02d}-{d:02d}"
-            if md in by_day:
-                days += (f'<article class="otd-day" id="d-{md}"><h3><span class="dn">{d}</span> {bi(en, cy)}</h3>'
-                         f'<ul class="otd-list">{"".join(otd_item(r) for r in by_day[md])}</ul></article>')
-        months += f'<section class="otd-month" id="m-{m + 1:02d}" aria-labelledby="mh-{m + 1:02d}"><div class="wrap"><h2 class="sub-h" id="mh-{m + 1:02d}">{bi(en, cy)}</h2><div class="otd-days">{days}</div></div></section>'
-    jump = "".join(f'<a class="chip" href="#m-{m + 1:02d}">{bi(en[:3], cy)}</a>' for m, (en, cy) in enumerate(MONTHS))
+        mm = f"{m + 1:02d}"
+        mdays = [k for k in sorted(by_day) if k[:2] == mm]
+        n_rows = sum(len(by_day[k]) for k in mdays)
+        days = "".join(f'<article class="otd-day" id="d-{md}"><h3><span class="dn">{int(md[3:])}</span> {bi(en, cy)}</h3>'
+                       f'<ul class="otd-list">{"".join(otd_item(r) for r in by_day[md])}</ul></article>' for md in mdays)
+        prev_m, next_m = MONTHS[m - 1], MONTHS[(m + 1) % 12]
+        pager = (f'<div class="pager"><a class="btn" href="onthisday-{prev_m[0].lower()}.html">← {bi(prev_m[0], prev_m[1])}</a>'
+                 f'<a class="btn" href="onthisday.html">{bi("The whole year", "Y flwyddyn gyfan")}</a>'
+                 f'<a class="btn" href="onthisday-{next_m[0].lower()}.html">{bi(next_m[0], next_m[1])} →</a></div>')
+        main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="onthisday.html">{bi("On this day", "Ar y dydd hwn")}</a>', "book",
+                     "On this day in Welsh history", "Ar y dydd hwn yn hanes Cymru", f"{en} in Welsh History", f"Mis {cy} yn hanes Cymru",
+                     f"{n_rows} dates from the history of Wales across {len(mdays)} days of {en}: battles and treaties, saints’ days and old customs, births and deaths.",
+                     f"{n_rows} o ddyddiadau o hanes Cymru ar draws {len(mdays)} o ddyddiau mis {cy}: brwydrau a chytundebau, gwyliau’r saint a hen arferion, genedigaethau a marwolaethau.", art="book")
+                + _otd_chips(by_day, m)
+                + f'<section class="otd-month" id="m-{mm}" aria-labelledby="mh-{mm}"><div class="wrap"><h2 class="sub-h" id="mh-{mm}">{bi(en, cy)}</h2><div class="otd-days">{days}</div></div></section>'
+                + section(pager))
+        name = f"onthisday-{en.lower()}.html"
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"On this day in Welsh history: {en}", "inLanguage": ["en", "cy"], "url": BASE_URL + name}
+        out[name] = page(name, f"{en}: On this day in Welsh history · History of Wales", f"What happened on each day of {en} in the history of Wales: events, saints’ days, traditions, births and deaths, in English and Cymraeg.",
+                         main, era="medieval", og_type="website", ld=ld, extra=_OTD_TODAY_JS, active="onthisday.html")
+        first = [r for k in mdays for r in by_day[k] if r[2] == "ev" and r[1] is not None][:3]
+        taste = "".join(f'<li><a href="{otd_href(r[0])}"><b>{int(r[0][3:])} {bi(en, cy)} {r[1]}</b> {bi(r[3], r[4])}</a></li>' for r in first)
+        cards += (f'<article class="otd-mcard" id="m-{mm}"><h2 class="sub-h"><a href="onthisday-{en.lower()}.html">{bi(en, cy)}</a></h2>'
+                  f'<p class="otd-mn">{bi(f"{n_rows} dates on {len(mdays)} days", f"{n_rows} o ddyddiadau ar {len(mdays)} o ddyddiau")}</p>'
+                  + (f'<ul class="otd-taste">{taste}</ul>' if taste else "")
+                  + f'<a class="btn" href="onthisday-{en.lower()}.html">{bi(f"Every day of {en}", f"Pob diwrnod ym mis {cy}")} →</a></article>')
     n_days = len(by_day)
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "A year of Welsh history", "Blwyddyn o hanes Cymru", "On this day in Welsh history", "Ar y dydd hwn yn hanes Cymru",
                  f"{len(rows)} dates from the history of Wales, across {n_days} days of the year: battles and treaties, saints’ days and old customs, and the births of the people who made Wales.",
                  f"{len(rows)} o ddyddiadau o hanes Cymru, ar draws {n_days} o ddyddiau’r flwyddyn: brwydrau a chytundebau, gwyliau’r saint a hen arferion, a geni’r bobl a wnaeth Gymru.", art="book")
-            + f'<section class="tight otd-jump"><div class="wrap"><div class="otd-chips"><a class="chip solid" id="otd-today" href="#">{bi("Today", "Heddiw")}</a>{jump}</div><p class="otd-share"><a href="today.html">{bi("Today’s picture to share on social media", "Llun heddiw i’w rannu ar y cyfryngau cymdeithasol")} →</a></p></div></section>'
-            + months + hub_read("onthisday.html"))
-    extra = ('<script>(function(){var n=new Date(),md=("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2),el=document.getElementById("d-"+md),b=document.getElementById("otd-today");'
-             'if(!el){var all=[].slice.call(document.querySelectorAll(".otd-day"));el=all.filter(function(a){return a.id.slice(2)>=md})[0]||all[0]}'
-             'if(el){el.classList.add("is-today");b.href="#"+el.id;'
-             # no entry today: the button says which day it opens, the same day as the home page link (site check, 27 Nov 2026)
-             'if(el.id!=="d-"+md){var w=document.documentElement,c=w.lang==="cy"||w.classList.contains("cy"),k=el.id.slice(2).split("-"),'
-             'M=c?["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"]:["January","February","March","April","May","June","July","August","September","October","November","December"];'
-             'b.textContent=(c?"Y diwrnod nesaf â chofnod: ":"Next recorded day: ")+(+k[1])+" "+M[+k[0]-1]}}else b.hidden=true;'
-             # a shorter page on phones and computers (fourth site check, 24 Nov 2026): only this month open, the others behind a button;
-             # a month chip, a #d-MM-DD or #m-MM link opens its month first
-             'var cy=document.documentElement.classList.contains("cy"),ms=[].slice.call(document.querySelectorAll(".otd-month"));'
-             'function open(m){if(m&&m._b){m._d.hidden=false;m._b.remove();m._b=null}}'
-             'function want(){var h=decodeURIComponent(location.hash.slice(1)),t=h&&document.getElementById(h);if(t){var m=t.closest(".otd-month");if(m&&m._b){open(m);t.scrollIntoView()}}}'
-             'ms.forEach(function(m){if(el&&m.contains(el))return;var d=m.querySelector(".otd-days"),n=d.children.length,h=m.querySelector("h2").textContent,k=document.createElement("button");'
-             'k.type="button";k.className="btn otd-open";k.textContent=cy?"Dangos y "+n+" diwrnod ym mis "+h:"Show the "+n+" days of "+h;'
-             'k.onclick=function(){open(m)};d.hidden=true;d.parentNode.insertBefore(k,d);m._d=d;m._b=k});'
-             'window.addEventListener("hashchange",want);document.addEventListener("click",function(v){if(v.target.closest(\'a[href*="#"]\'))setTimeout(want,0)});want()})()</script>\n')
+            + _otd_chips(by_day)
+            + f'<section class="otd-months" id="otd-hub"><div class="wrap"><div class="otd-mcards">{cards}</div></div></section>'
+            + hub_read("onthisday.html"))
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "On this day in Welsh history", "inLanguage": ["en", "cy"], "url": BASE_URL + "onthisday.html"}
-    return page("onthisday.html", "On this day in Welsh history · History of Wales", "What happened on each day of the year in the history of Wales: events, saints’ days, traditions, births and deaths, in English and Cymraeg.",
-                main, era="medieval", og_type="website", ld=ld, extra=extra)
+    out["onthisday.html"] = page("onthisday.html", "On this day in Welsh history · History of Wales", "What happened on each day of the year in the history of Wales: events, saints’ days, traditions, births and deaths, in English and Cymraeg.",
+                                 main, era="medieval", og_type="website", ld=ld, extra=_OTD_TODAY_JS)
+    return out
 
 # ---------- today's picture: the daily "On this day" post for social media (remade by the daily rebuild) ----------
 def _today():
@@ -5869,7 +5945,7 @@ def otd_home_row(r, show_date):
         bits.append(f'<span class="y">{y}</span>')
     if tag:
         bits.append(f'<span class="k">{bi(*tag)}</span>')
-    href = link or f"onthisday.html#d-{md}"
+    href = link or otd_href(md)
     style = f' style="--pbg:url(\'{e(bg)}\')"' if bg and not bg.startswith("i:") else ""
     return (f'<li class="otd-row wl-card pbg" data-era="{era}"{style}>{otd_pic_html(pic)}'
             f'<div class="otd-txt"><p class="otd-meta">{"".join(bits)}</p><h3>{bi(te, tc)}</h3><p>{bi(le, lc)}</p></div>'
@@ -5913,7 +5989,7 @@ def ssr_today():
             f'<span class="otd-nav"><button type="button" data-otd="-1" aria-label="Day before‖Y diwrnod cynt">‹</button><button type="button" data-otd="1" aria-label="Next day‖Y diwrnod nesaf">›</button></span></div>'
             f'<div class="otd-week" role="group" aria-label="Choose a day‖Dewiswch ddiwrnod">{week}</div>'
             f'<div class="otd-body" aria-live="polite">{note}<ul class="otd-rows">{"".join(otd_home_row(r, near) for r in shown)}</ul>{more}</div>'
-            f'<a class="otd-year" href="onthisday.html#d-{_next_day(by_day, md)}"><span class="ic" aria-hidden="true"><b>{len(rows)}</b></span>'
+            f'<a class="otd-year" href="{otd_href(_next_day(by_day, md))}"><span class="ic" aria-hidden="true"><b>{len(rows)}</b></span>'
             f'<span class="t"><b>{bi("The whole year", "Y flwyddyn gyfan")}</b><small>{bi(f"{len(rows)} dates across {len({r[0] for r in rows})} days", f"{len(rows)} o ddyddiadau ar draws {len({r[0] for r in rows})} o ddiwrnodau")}</small></span><span class="ar" aria-hidden="true">→</span></a>')
 
 
@@ -7038,11 +7114,28 @@ def home_data(data, towns):
         p["dEn"] = p["dCy"] = ""
         p.pop("vis", None)
     d["PPH"] = {k: v for k, v in d.get("PPH", {}).items() if k in feat}
+    # Lighter still (site review, 4 Dec 2026, item 12). "History near you" on the home page shows only a place's photo, so
+    # each place keeps the photo's address alone. The words of the age pop-ups and the Did you know? facts other than
+    # those of the next few days wait in data-home-more.js, which app.js fetches once the page has loaded (or at once,
+    # when a pop-up or "Another" is opened before it came: loadMore()).
+    for p in d.get("PLACES", []):
+        if p.get("ph"):
+            p["ph"] = [p["ph"][0]]
+        p.pop("src", None)
+    more = {"eras": [], "facts": d.get("FACTS", [])}
     for e in d.get("ERAS", []):  # the age pop-up shows the first two paragraphs, then "Open the full chapter page" (30 Nov 2026)
-        e["storyEn"], e["storyCy"] = e.get("storyEn", [])[:2], e.get("storyCy", [])[:2]
+        more["eras"].append([e.get("storyEn", [])[:2], e.get("storyCy", [])[:2]])
+        e["storyEn"], e["storyCy"] = [], []
     import dailyfix, daily as _daily   # the daily card shows the game's own fixed puzzle for the UK date (site review, 4 Dec 2026)
     d["DAY"] = dailyfix.window(PLAY_DATA["EV"], _daily.wales_today(), before=1, after=14)
-    return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
+    n = len(more["facts"])
+    if n:
+        today = _daily.day_no()
+        keep = {(today + k) % n for k in range(-1, 3)}   # yesterday to the day after tomorrow: any visitor's date, any rebuild delay
+        d["FACTS"] = [f if i in keep else 0 for i, f in enumerate(more["facts"])]
+    more_js = f"window.HC_MORE={json.dumps(more, ensure_ascii=False, separators=(',', ':'))};\n"
+    d["MORE"] = f"data-home-more.js?v={_fp(more_js)}"
+    return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n", more_js
 
 
 def people_data(data, towns):
@@ -7094,7 +7187,7 @@ def shared_assets(pages):
             if data_js == f"var DATA = {m.group(1)};\nvar TOWNS = {m.group(2)};\n" and app_js == m.group(3):
                 src = "data.js"
                 if name == "index.html":  # the home page gets a lighter copy (home_data below); its Welsh twin is made from it
-                    files["data-home.js"] = home_data(m.group(1), m.group(2))
+                    files["data-home.js"], files["data-home-more.js"] = home_data(m.group(1), m.group(2))
                     src = "data-home.js"
                 elif name == "people.html":  # the People page too (people_data below; speed check, 26 Nov 2026)
                     files["data-people.js"] = people_data(m.group(1), m.group(2))
@@ -7419,7 +7512,7 @@ def main():
     pages["museums.html"] = MUSH.page()  # The Museums of Wales (src/museumshub.py), in the Menu under Places and Maps
     pages["archives.html"] = ARCH.page()  # Archives and Sources (src/archives.py), in the Menu under Books and Sources
     pages["journey.html"] = journey_page()
-    pages["onthisday.html"] = onthisday_page()
+    pages.update(onthisday_pages())   # the year page and a page for each month (site review, 4 Dec 2026)
     pages["today.html"] = today_page()
     pages["wales-in-10.html"] = wales_in_10_page()
     pages["daily.html"] = game_page("daily.html", "daily", "medieval", "Daily challenge", "Her y dydd", "One event from Welsh history. Six guesses to find the year.", "Un digwyddiad o hanes Cymru. Chwe chynnig i ddyfalu’r flwyddyn.", "castle", "A daily history challenge: guess the year of an event from Welsh history in six tries.")
@@ -7431,7 +7524,7 @@ def main():
     pages["weekly-quiz.html"] = weekly_quiz_page()
     pages["404.html"] = not_found_page()
     pages["cy/404.html"] = not_found_cy(pages["404.html"])   # Cloudflare serves the nearest 404.html: /cy/ misses get Welsh (site review, 4 Dec 2026)
-    pages["whatsnew.html"] = whatsnew_page()
+    pages.update(whatsnew_pages())   # the newest updates and a page for each week (site review, 4 Dec 2026)
     pages["wales-today.html"] = wales_today_page()  # news and politics (Ifan, 3 Dec 2026)
     pages["forum.html"] = FORUM.page()  # the forum (src/forum.py, worker/src/forum.js), in the footer beside About
     pages["about.html"] = AB.about_page()
@@ -7442,7 +7535,7 @@ def main():
                                    "Fy e-lyfr, The Twelve Ages of Wales, ar werth nawr, a phrintiau o’r cestyll 3D yn dod yn fuan. Mae pob gwerthiant yn helpu i gadw gweddill y wefan am ddim.")
                               + SUP.shop_main(PX.card_img), era="medieval", og_type="website")
     PCR.setup()   # picture credits: every picture's maker and licence (src/piccredits.py)
-    pages["picture-credits.html"] = page("picture-credits.html", "Picture credits", "Every picture on History of Wales, with the person who made it and the licence it is shared under.", PCR.page_main(globals()), era="modern")
+    pages.update(PCR.pages(globals()))   # the picture credits page and one page per letter (site review, 4 Dec 2026)
     pages["llys-rhosyr.html"] = LLYS.page()  # Llys Rhosyr in 3D (src/llys.py)
     pages.update(COURTS.pages())  # more courts in 3D (src/courts.py)
     pages["ride-glyndwr.html"] = RIDE.page()  # Ride with Glyndŵr, 1400 (src/ride.py)
@@ -7579,7 +7672,11 @@ def main():
     write(os.path.join(out, "feed.xml"), ROUTES.rewrite_text(feed_xml(otd_rows()), pages, BASE_URL))
     write(os.path.join(out, "feed-cy.xml"), ROUTES.rewrite_text(feed_xml(otd_rows(), cy=True), pages, BASE_URL))
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
-    write(os.path.join(out, "search.json"), json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
+    sx = search_index()
+    write(os.path.join(out, "search.json"), json.dumps(sx, ensure_ascii=False, separators=(",", ":")))
+    # search in two steps (site review, 4 Dec 2026): titles first, descriptions straight after (src/static/search.js load())
+    write(os.path.join(out, "search-core.json"), json.dumps([[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx], ensure_ascii=False, separators=(",", ":")))
+    write(os.path.join(out, "search-text.json"), json.dumps([x["b"] for x in sx], ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
     for name, text in SEO.split_sitemap(sm, BASE_URL).items():   # sitemap.xml lists one sitemap per kind of page
         write(os.path.join(out, name), text)
