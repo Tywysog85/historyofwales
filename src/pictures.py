@@ -388,6 +388,18 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Llanwrtyd Wells (src/lr_llanwrtyd.py): Pont Rhyd-y-fferau over the Irfon
+    "Across Pont rhyd-y-fferau, Llanwrtyd Wells - geograph.org.uk - 3163966.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Pont Rhyd-y-fferau over the Irfon, the bridge where the spa visitors gathered",
+           "Pont Rhyd-y-fferau dros yr Irfon, y bont lle ymgasglai ymwelwyr y sba"),
+    # When the Valleys Went to the Wells (src/lr_valleys_wells.py): Rock Park, Llandrindod, 1920s
+    "A gathering of people at the Rock Park Pump House, Llandrindod (3467154343).jpg": ("P. B. Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Visitors gathered at the Pump House in Rock Park, Llandrindod Wells, in the 1920s",
+           "Ymwelwyr wedi ymgasglu wrth y Pump House yn Rock Park, Llandrindod, yn yr 1920au"),
+    # The inns of old Epynt (src/lr_epynt_inns.py): the Drovers Arms
+    "The Drovers Arms - geograph.org.uk - 837616.jpg": ("Graham Horn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The Drovers Arms, the old drovers’ inn at the top of the road over Mynydd Epynt, empty since 1940 and now inside the army range",
+           "Y Drovers Arms, hen dafarn y porthmyn ar ben y ffordd dros Fynydd Epynt, yn wag ers 1940 ac o fewn maes tanio’r fyddin heddiw"),
     # Llandovery College (src/llandovery_college.py): the tower and hall of 1849-51
     "Llandovery College (geograph 5927072).jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Llandovery College: the tower and great hall of 1849–51, by Fuller and Gingell of Bristol",
