@@ -17,7 +17,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var PLACE = {}; PLACES.forEach(function (p) { PLACE[p.id] = p; });
   function T(en, cy) { return lang === "cy" ? cy : en; }
   /* today as a day number, by the visitor's own date: the build picks the home page's daily things with the same number (src/daily.py) */
-  function dayNo() { var d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
+  /* the date in Wales (UK time), whatever the visitor's own clock zone, so everyone gets the same challenge and it changes at UK
+     midnight, summer time included (site review, 4 Dec 2026); a browser without time zone data uses its own date */
+  function ukYMD() { var n = new Date(); try { var o = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(n).forEach(function (x) { o[x.type] = x.value; }); if (o.year) return [+o.year, +o.month, +o.day]; } catch (e) {} return [n.getFullYear(), n.getMonth() + 1, n.getDate()]; }
+  function ukKey(off) { var p = ukYMD(); return new Date(Date.UTC(p[0], p[1] - 1, p[2] + (off || 0))).toISOString().slice(0, 10); }
+  function dayNo() { return Math.floor(Date.parse(ukKey(0)) / 864e5); }
   function fmt(n) { n = Math.abs(n); return n >= 10000 ? n.toLocaleString("en-GB") : String(n); }  /* 2026, not 2,026; 230,000 BC keeps its comma */
   /* event fields */
   var E_ERA = 0, E_Y = 1, E_C = 2, E_END = 3, E_DAY = 4, E_TEN = 5, E_TCY = 6, E_BEN = 7, E_BCY = 8, E_KEY = 9, E_PLACE = 10, E_SRC = 11;
@@ -558,7 +562,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   });
   function copyLink(btn) {
     var url = new URL(btn.dataset.copy, location.href).href, done = function () { var o = btn.textContent; btn.textContent = T("Copied", "Wedi copïo"); setTimeout(function () { btn.textContent = o; }, 1600); };
-    try { navigator.clipboard.writeText(url).then(done, function () { window.prompt && done(); }); } catch (e) {}
+    /* copying refused or not there (site review, 4 Dec 2026: the button seemed to do nothing): the link shows, selected, to copy by hand */
+    var failed = function () {
+      var box = btn.parentNode && btn.parentNode.querySelector(".copy-fallback");
+      if (!box) { box = document.createElement("span"); box.className = "copy-fallback"; box.style.cssText = "display:block;margin-top:.4rem;max-width:100%"; btn.parentNode.insertBefore(box, btn.nextSibling); }
+      box.innerHTML = '<span role="status">' + T("Copy this link:", "Copïwch y ddolen hon:") + '</span> <input type="text" readonly style="width:100%;max-width:36rem;font:inherit">';
+      var inp = box.querySelector("input"); inp.value = url; inp.setAttribute("aria-label", T("Link to this page", "Dolen i’r dudalen hon")); inp.focus(); inp.select();
+    };
+    try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, failed); else failed(); } catch (e) { failed(); }
   }
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "Escape") closeChapter();
@@ -1120,16 +1131,24 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function renderFact() { var f = D.FACTS[factI % D.FACTS.length]; $("#fact").innerHTML = T(f[0], f[1]); var m = $("#fact-more"); if (m) m.setAttribute("href", f[2]); }  /* our own text, escaped at build, with its source chip (src/cites.py) */
   $("#fact-next").onclick = function () { factI++; renderFact(); };
   // The Daily challenge card shows today's own puzzle and the visitor's guesses so far.
-  // It picks the event exactly as play.js does on daily.html (same pool, same seeded shuffle, same day number): change both together.
+  // It picks the event exactly as play.js does on daily.html: the fixed puzzle for the UK date (D.DAY, src/dailyfix.py), else the
+  // puzzle the visitor already started there, else the old seeded shuffle as a spare (site review, 4 Dec 2026: the card had
+  // only the shuffle, so it showed a different event from the game). Change both together; the build compares them.
   var DAILY = null;
   function dailyPick() {
     if (DAILY) return DAILY;
-    var pool = EVENTS.filter(function (e) { return e[E_Y] >= 500 && !e[E_C]; }), seed = 20261110;
-    var rnd = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
-    for (var i = pool.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)), t = pool[i]; pool[i] = pool[j]; pool[j] = t; }
-    var now = new Date(), key = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
-    var n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 10, 10)) / 864e5);
-    return (DAILY = { ev: pool[((n % pool.length) + pool.length) % pool.length], n: n + 1, key: key });
+    var key = ukKey(0), n = Math.round((Date.parse(key) - Date.UTC(2026, 10, 10)) / 864e5), ev = null, j = {};
+    try { j = JSON.parse(localStorage.getItem("hc-journey") || "{}"); } catch (e) {}
+    var fx = (j.daily && j.daily.date === key && j.daily.ev && j.daily.ev.length === 8) ? j.daily.ev : null;
+    if (!fx && D.DAY && D.DAY[key]) { var f = D.DAY[key]; fx = [f[0], 0, f[1], f[2], f[3], f[4], f[5], f[6]]; }
+    if (fx) { ev = []; ev[E_Y] = fx[0]; ev[E_TEN] = fx[2]; ev[E_TCY] = fx[3]; ev[E_BEN] = fx[5]; ev[E_BCY] = fx[6]; }
+    else {
+      var pool = EVENTS.filter(function (e) { return e[E_Y] >= 500 && !e[E_C]; }), seed = 20261110;
+      var rnd = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+      for (var i = pool.length - 1; i > 0; i--) { var jj = Math.floor(rnd() * (i + 1)), t = pool[i]; pool[i] = pool[jj]; pool[jj] = t; }
+      ev = pool[((n % pool.length) + pool.length) % pool.length];
+    }
+    return (DAILY = { ev: ev, n: n + 1, key: key });
   }
   function renderStreak() {
     var el = document.getElementById("daily-streak"); if (!el) return;
