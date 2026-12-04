@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Theophilus Jones, Historian of Brecknockshire", "Theophilus Jones, Hanesydd Brycheiniog",
+     "The grandson of Theophilus Evans who grew up at Llwyn Einion by the Camarch, walked every parish of Breconshire, wrote the first real county history in Wales, owned the Book of Aneirin, and asked to be buried in his grandfather’s grave at Llangammarch.",
+     "Ŵyr Theophilus Evans a fagwyd yn Llwyn Einion ar lan y Camarch, a gerddodd bob plwyf yn Sir Frycheiniog, a ysgrifennodd yr hanes sirol go iawn cyntaf yng Nghymru, a fu’n berchen ar Lyfr Aneirin, ac a ofynnodd am gael ei gladdu ym medd ei daid yn Llangamarch.",
+     "person-theophilus-jones.html"),
     ("2026-12-04", "The Last Week on Epynt, June 1940", "Wythnos Olaf Epynt, Mehefin 1940",
      "Iorwerth Peate’s own account of the last days of the old Epynt, from the Welsh journal Y Llenor: the old woman of Waunlwyd in tears in her yard, the woman of Cwm Cilieni who wanted to take her front door, and four hundred miles of Cymraeg.",
      "Hanes Iorwerth Peate ei hun am ddyddiau olaf yr hen Epynt, o’r Llenor: hen wraig y Waun Lwyd yn ei dagrau ar y buarth, gwraig Cwm Cilieni a fynnai fynd â’i drws ffrynt, a phedwar can milltir o Gymraeg.",

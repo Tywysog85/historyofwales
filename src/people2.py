@@ -78,6 +78,8 @@ import people2r as _R
 ALL = ALL + _R.PEOPLE  # age of revival lives, Dictionary research of 3 December 2026 (src/people2r.py)
 import people2s as _S
 ALL = ALL + _S.PEOPLE  # poets of the Gwyneddigion age, Dictionary research of 3 December 2026 (src/people2s.py)
+import people2t as _T
+ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 December 2026 (src/people2t.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]
