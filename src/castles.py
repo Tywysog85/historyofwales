@@ -102,7 +102,8 @@ add("Q354820", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th ce
     ["legend-dragons.html"])
 add("Q5043840", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth", "Tywysogion Gwynedd, Llywelyn ab Iorwerth yn ôl pob tebyg", "early 13th century",
     "A stone castle high on a ridge above Llanuwchllyn, watching the way into Penllyn and Meirionnydd.",
-    "Castell carreg yn uchel ar grib uwchben Llanuwchllyn, yn gwylio’r ffordd i mewn i Benllyn a Meirionnydd.")
+    "Castell carreg yn uchel ar grib uwchben Llanuwchllyn, yn gwylio’r ffordd i mewn i Benllyn a Meirionnydd.",
+    ["place-carndochan-castle.html"])
 add("Q20592688", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth", "Tywysogion Gwynedd, Llywelyn ab Iorwerth yn ôl pob tebyg", "13th century",
     "A Welsh stone tower on a rocky motte near Trawsfynydd, beside the Roman road through the mountains.",
     "Tŵr carreg Cymreig ar fwnt creigiog ger Trawsfynydd, wrth ymyl y ffordd Rufeinig drwy’r mynyddoedd.")
@@ -220,7 +221,8 @@ add("Q38601344", "welsh", "Edwin, lord of Tegeingl (by tradition)", "Edwin, argl
     "Llys Edwin ger Llaneurgain: mae traddodiad Cymru’n gosod neuadd Edwin, arglwydd Tegeingl, ar y safle hwn.")
 add("Q13126908", "welsh", "The Welsh lords of Gwynllŵg", "Arglwyddi Cymreig Gwynllŵg", "13th century",
     "Castell Meredydd, a stone castle on a rocky ridge above Machen, held by the Welsh lords of Gwynllŵg.",
-    "Castell Meredydd, castell carreg ar grib greigiog uwchben Machen, a ddaliwyd gan arglwyddi Cymreig Gwynllŵg.")
+    "Castell Meredydd, castell carreg ar grib greigiog uwchben Machen, a ddaliwyd gan arglwyddi Cymreig Gwynllŵg.",
+    ["place-castell-machen.html"])
 add("Q9704504", "welsh", "Builder debated: perhaps the Welsh lords of Senghenydd, perhaps Gilbert de Clare", "Dadleuir pwy a’i cododd: arglwyddi Cymreig Senghenydd efallai, neu Gilbert de Clare", "1260s",
     "An unfinished stone castle on the ridge north of Cardiff, with D-shaped towers in the Welsh style.",
     "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.",
@@ -480,7 +482,12 @@ add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
 add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
 add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
-    "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.")
+    "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.",
+    ["place-castell-dinas-talgarth.html"])
+add("Q5150338", "norman", "Norman lords of Elfael; repaired by 1144", "Arglwyddi Normanaidd Elfael; fe’i hatgyweiriwyd erbyn 1144", "by 1144",
+    "The chief castle of Upper Elfael, burned by the Lord Rhys in 1196 and held by the Cymry under Gwallter ab Einion Clud from 1215.",
+    "Prif gastell Elfael Uwch Mynydd, a losgwyd gan yr Arglwydd Rhys yn 1196 ac a ddaliwyd gan y Cymry dan Wallter ab Einion Clud o 1215.",
+    ["place-colwyn-castle.html", "battle-radnor.html", "person-yr-arglwydd-rhys.html"])
 add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
     "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
