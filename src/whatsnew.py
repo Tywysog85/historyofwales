@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Henry Vaughan, the Methodist Revival, Kenfig and More", "Henry Vaughan, y Diwygiad Methodistaidd, Cynffig a Mwy",
+     "Henry Vaughan the Silurist and his flint, the Methodist Revival from Llanddowror to Llangeitho, the buried town of Kenfig, Trawsfynydd and the Porius stone, the Senedd’s opening day in 2006, and a spring day in Llareggub.",
+     "Henry Vaughan y Silurydd a’i fflint, y Diwygiad Methodistaidd o Landdowror i Langeitho, tref gladdedig Cynffig, Trawsfynydd a charreg Porius, diwrnod agor y Senedd yn 2006, a diwrnod o wanwyn yn Llareggub.",
+     "event-silex-scintillans.html"),
     ("2026-12-04", "Cedifor’s Elegy and the Martianus, Told in Full", "Marwnad Cedifor a’r Martianus, yn Llawn",
      "Llywelyn Fardd’s chain of englynion for Cedifor of Argoed, and the generous line of Bleddyn ap Cynfyn and the last king of all Powys; and the ninth-century book of the seven liberal arts glossed in Cymraeg, with Asser of St Davids, Sulien’s school at Llanbadarn and the oldest written Cymraeg.",
      "Cadwyn englynion Llywelyn Fardd i Gedifor o Argoed, a haelion hil Bleddyn ap Cynfyn a brenin olaf Powys gyfan; a llyfr y saith celfyddyd rydd o’r nawfed ganrif a glosiwyd yn Gymraeg, gydag Asser o Dyddewi, ysgol Sulien yn Llanbadarn a’r Gymraeg ysgrifenedig hynaf.",
