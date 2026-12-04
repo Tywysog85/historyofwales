@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Dolbadarn Castle in 3D, finished", "Castell Dolbadarn mewn 3D, wedi’i orffen",
+     "My 3D Dolbadarn of about 1270 is finished: the round keep of rough local slate on its crag above the lakes, the timber stair to the raised door, the limewashed upper chamber with its hooded fireplace, and the keep where Owain Goch, brother of Llywelyn ap Gruffudd, was held from 1255 to 1277.",
+     "Mae fy Nolbadarn 3D tua 1270 wedi’i orffen: y gorthwr crwn o lechfaen lleol garw ar ei graig uwchben y llynnoedd, y grisiau pren at y drws uchel, yr ystafell uchaf wyngalchog a’i lle tân â chwfl, a’r gorthwr lle cadwyd Owain Goch, brawd Llywelyn ap Gruffudd, o 1255 hyd 1277.",
+     "place-dolbadarn.html"),
     ("2026-12-04", "Under One Roof: The Longhouses of the Builth Hills", "Dan yr Un To: Tai Hir Bryniau Buallt",
      "A new Local Story from Powys: Llannerch-y-cawr, Berllan-bêr and Neuadd Fadog, where family and cattle shared one roof; the gentry longhouses of Cefn-brith and Parc-ar-Irfon; the Red Lion’s crucks of about 1500 at Llanafan Fawr; and Builth Wells rebuilt after the fire of 1691.",
      "Stori Leol newydd o Bowys: Llannerch-y-cawr, Berllan-bêr a Neuadd Fadog, lle rhannai’r teulu a’r gwartheg un to; tai hir bonedd Cefn-brith a Pharc-ar-Irfon; cyplau tua 1500 y Llew Coch yn Llanafan Fawr; a Llanfair-ym-Muallt a ailgodwyd wedi tân 1691.",

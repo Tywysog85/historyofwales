@@ -105,7 +105,7 @@ THE SOFTWARE.
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
 <p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Dolbadarn Castle in about 1270</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
-<p style="margin:10px 0 14px;font-size:.85rem">About 33 MB to load: best on Wi-Fi.</p>
+<p style="margin:10px 0 14px;font-size:.85rem">About 44 MB to load: best on Wi-Fi.</p>
 <p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/dolbadarn" style="color:#edca90">← Dolbadarn Castle in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
 </div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Dolbadarn Castle. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
@@ -136,8 +136,8 @@ THE SOFTWARE.
 <dialog id="notes" aria-labelledby="notes-title">
   <form method="dialog"><button class="close" aria-label="Close reconstruction notes">Close</button></form>
   <h2 id="notes-title">Reconstruction notes</h2>
-  <p>In about 1270 Dolbadarn belonged to the princes of Gwynedd. The castle guarded the inland route through the Llanberis Pass. The round keep was probably built in the 1230s. In 1284 timber from the castle was taken to Caernarfon.</p>
-  <p>The surviving walls, Cadw’s plan and seven modern films guide the enclosure, hall, rectangular towers and the keep’s raised north entrance. The later eastern building is omitted. The timber stair is reconstructed from evidence for first-floor access.</p>
+  <p>Around 1270 Dolbadarn belonged to Llywelyn ap Gruffudd, Prince of Wales. His grandfather, Llywelyn ab Iorwerth, probably had the round keep built in the 1230s to guard the Llanberis Pass. Llywelyn held his brother Owain Goch prisoner from 1255 until his release in 1277. Dolbadarn is the probable place of his imprisonment. In 1284 timber from the castle was taken to Caernarfon.</p>
+  <p>The surviving walls, Cadw’s plan and seven modern films guide the enclosure, hall, rectangular towers and the keep’s raised north entrance. The later eastern building is omitted. The timber stair is reconstructed from evidence for first-floor access. In the keep wall, two spiral flights wind in opposite directions. The chamber doorway, fireplace hood and corbels, and limewashed plaster are reconstructed details.</p>
   <p>The surviving footings give the northern hall its footprint. Its roof pitch and smoke louvre are reconstructed, as are the curtain’s height, wall-walk and battlements, the gate and the furnishings. The valley suggests the landscape before modern quarrying and lake engineering. Its contours and medieval shorelines are approximate.</p>
   <ul>
     <li><a href="https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn" target="_blank" rel="noopener">Cadw · Castell Dolbadarn</a></li>
@@ -146,14 +146,14 @@ THE SOFTWARE.
   </ul>
   <p><small>Terrain Tiles by Mapzen. UK terrain © Environment Agency copyright and/or database right 2015. European relief uses EU-funded Copernicus EU-DEM data. Global elevation data courtesy of the U.S. Geological Survey. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Terrain credits</a></small></p>
 </dialog>
-<script type="application/octet-stream" id="model-data" data-parts="2"></script>
+<script type="application/octet-stream" id="model-data" data-parts="3"></script>
 <script type="application/octet-stream" id="sky-data" data-parts="1"></script>
 <script>
 /* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
    tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
 (function () {
-  var V = "1b9caac1b9", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  var V = "8d278a5134", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
   async function go() {
     if (gate) gate.remove();
     try {
