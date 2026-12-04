@@ -448,7 +448,7 @@ ADD["town:town-trawsfynydd"] = dict(
         "## The Stone of Porius",
         "Between the Romans who left Tomen y Mur and the castle builders of the Middle Ages, the parish keeps one "
         "witness of its own. In a field called Maes y Bedd, near Pen-y-stryd, there once lay a rough slab of stone, "
-        "about three and a half feet across and weighing about 240 kilograms, cut with a Latin epitaph. Amgueddfa "
+        "about three and a half feet across and weighing about 530 pounds, cut with a Latin epitaph. Amgueddfa "
         "Cymru, which has kept it since it was given to the museum in 1932, dates it between AD 425 and AD 500, and "
         "reads it as ‘Porius lies here in the tomb. He was a Christian man’.[[cite:r0412b-museum-porius]]",
         "!! anci-tomen-y-mur",
@@ -530,7 +530,7 @@ ADD["town:town-trawsfynydd"] = dict(
         "## Carreg Porius",
         "Rhwng y Rhufeiniaid a adawodd Domen y Mur ac adeiladwyr cestyll yr Oesoedd Canol, mae gan y plwyf un tyst o’i "
         "eiddo ei hun. Mewn cae o’r enw Maes y Bedd, ger Pen-y-stryd, gorweddai unwaith slab garw o garreg, tua thair "
-        "troedfedd a hanner o led ac yn pwyso tua 240 cilogram, ac arysgrif Ladin wedi’i thorri arni. Mae Amgueddfa "
+        "troedfedd a hanner o led ac yn pwyso tua 530 pwys, ac arysgrif Ladin wedi’i thorri arni. Mae Amgueddfa "
         "Cymru, a fu’n ei chadw ers ei rhoi i’r amgueddfa yn 1932, yn ei dyddio rhwng 425 OC a 500 OC, ac yn ei darllen "
         "fel ‘Yma yn y bedd y gorwedd Porius. Gŵr Cristnogol ydoedd’.[[cite:r0412b-museum-porius]]",
         "!! anci-tomen-y-mur",
