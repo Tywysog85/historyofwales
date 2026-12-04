@@ -193,6 +193,12 @@ def fill_dates(doc, iso):
 
 
 # ---------- the About page ----------
+def _raw_paras(en_list, cy_list, cls):
+    """Like build.py paras(), but the paragraphs may hold links (our own trusted HTML)."""
+    return (f'<div class="{cls} l-en" lang="en">' + "".join(f"<p>{a}</p>" for a in en_list) + "</div>"
+            f'<div class="{cls} l-cy" lang="cy">' + "".join(f"<p>{a}</p>" for a in cy_list) + "</div>")
+
+
 def about_page():
     D, F = g["D"], g["F"]
     en, cy = author()
@@ -237,6 +243,26 @@ def about_page():
            ("Every page shows the date it was last updated. That date moves on only when the words or pictures on the page change.",
             "Mae pob tudalen yn dangos y dyddiad y’i diweddarwyd ddiwethaf. Dim ond pan fydd y geiriau neu’r lluniau ar y dudalen yn newid y bydd y dyddiad hwnnw’n symud.")]
     how_html = '<ul class="about-how">' + "".join(f"<li>{rbi(a, b)}</li>" for a, b in how) + "</ul>"
+
+    # A tour of the site and how every page is checked (4 December 2026: the About page grown to a 10-minute read).
+    tour = _raw_paras(
+        ["The history of Wales is long, and the site is built so that you can come at it from any side. If you are new to it, <a href=\"wales-in-10.html\">Start Here</a> tells the whole story in ten minutes and then shows you where to go next. From there the story is told in twelve ages, from the hunters of the Ice Age and the builders of the great stone tombs, through the Britons, the Romans and the age of the saints, the kings and princes of Gwynedd, Powys and Deheubarth, the rising of Owain Glyndŵr, the Tudors, the age of coal, iron and slate, and on to the Senedd and Wales today.",
+         "The <a href=\"timeline.html\">Timeline</a> sets every event in its year, and each event has a page of its own. The <a href=\"people.html\">People</a> pages tell the lives of kings and queens, saints, poets, preachers, scholars, miners, singers and sporting heroes. The <a href=\"explore-places.html\">Places</a> pages cover towns and villages, castles and courts, hillforts, churches, chapels and abbeys, with maps and ideas for a day out, and a few of the old courts of the princes can be walked through in 3D.",
+         "The <a href=\"stories.html\">Long Reads</a> take the big questions one at a time and follow them all the way through. The <a href=\"library.html\">Library</a> holds the old books of Wales in full, from the chronicles and the laws to the poems of the princes’ bards, each with a guide to what it says and why it matters. The <a href=\"legends.html\">Legends</a> pages tell the stories of Arthur, the Mabinogi and the heroes the Cymry have told of for a thousand years and more.",
+         "There is more for those who want it: first words of Cymraeg for learners, trails and worksheets for schools, quizzes and games, a weekly email, and a forum where readers can share what they know. Every page can be read in English or in Cymraeg, and the button at the top of each page switches between them."],
+        ["Mae hanes Cymru yn hir, ac mae’r wefan wedi’i llunio fel y gallwch ddod ato o unrhyw ochr. Os ydych yn newydd iddo, mae <a href=\"wales-in-10.html\">Dechrau Yma</a> yn adrodd yr hanes cyfan mewn deng munud ac yna’n dangos i chi ble i fynd nesaf. Oddi yno adroddir yr hanes mewn deuddeg oes, o helwyr Oes yr Iâ ac adeiladwyr y beddrodau cerrig mawr, drwy’r Brythoniaid, y Rhufeiniaid ac oes y seintiau, brenhinoedd a thywysogion Gwynedd, Powys a Deheubarth, gwrthryfel Owain Glyndŵr, y Tuduriaid, oes y glo, yr haearn a’r llechi, ac ymlaen at y Senedd a Chymru heddiw.",
+         "Mae’r <a href=\"timeline.html\">Llinell amser</a> yn gosod pob digwyddiad yn ei flwyddyn, ac mae gan bob digwyddiad ei dudalen ei hun. Mae tudalennau <a href=\"people.html\">Pobl</a> yn adrodd bywydau brenhinoedd a breninesau, seintiau, beirdd, pregethwyr, ysgolheigion, glowyr, cantorion ac arwyr y byd chwaraeon. Mae tudalennau <a href=\"explore-places.html\">Lleoedd</a> yn sôn am drefi a phentrefi, cestyll a llysoedd, bryngaerau, eglwysi, capeli ac abatai, gyda mapiau a syniadau am ddiwrnod allan, a gellir cerdded drwy rai o hen lysoedd y tywysogion mewn 3D.",
+         "Mae’r <a href=\"stories.html\">Erthyglau</a> yn cymryd y cwestiynau mawr un ar y tro ac yn eu dilyn hyd y diwedd. Mae’r <a href=\"library.html\">Llyfrgell</a> yn cadw hen lyfrau Cymru yn llawn, o’r croniclau a’r cyfreithiau i gerddi beirdd y tywysogion, pob un â chanllaw i’r hyn a ddywed a pham y mae’n bwysig. Mae tudalennau <a href=\"legends.html\">Chwedlau</a> yn adrodd straeon Arthur, y Mabinogi a’r arwyr y bu’r Cymry yn sôn amdanynt ers mil o flynyddoedd a mwy.",
+         "Mae rhagor i’r rhai sydd am ei gael: geiriau cyntaf Cymraeg i ddysgwyr, llwybrau a thaflenni gwaith i ysgolion, cwisiau a gemau, e-bost wythnosol, a fforwm lle gall darllenwyr rannu’r hyn a wyddant. Gellir darllen pob tudalen yn Gymraeg neu yn Saesneg, ac mae’r botwm ar frig pob tudalen yn newid rhyngddynt."], "ab-text")
+    checks = _raw_paras(
+        ["A history is only as good as the care that goes into it, so every page passes a set of checks before it goes up. Every claim of weight has its source beside it, a small mark you can tap to see the book, chronicle or record it comes from, and every page that tells history ends with a list of those sources in full. I do not use Wikipedia as a source: I go to the chronicles, the laws, the poems, the Dictionary of Welsh Biography, the records of Cadw and Coflein, and the histories written by the scholars of Wales.",
+         "Every page has a real picture, of the place, the person, the manuscript or the object it tells of, credited to the person who made it. Every page must be easy to find: it is linked from its own section and from the pages that belong with it, and the site will not build if a page has been left on its own. Every link on the site is checked each time it is built, and the links to other websites are checked every week, so that a broken link is found and mended quickly.",
+         "Every page is meant to be worth your time. A page that tells history is at least a five-minute read, and the main pages are being grown, one by one, into full ten-minute reads, so that each one tells its story properly from beginning to end, the way a good book does. The reading time shown near the top of a page is worked out from the words of the page itself.",
+         "And every page is written from the side of Wales. The history of Wales has too often been told by others, as a footnote to the history of England. Here it is told as the story of a nation in its own right, with its own kings and laws, its own saints and poets, its own language and its own long memory, by someone who loves it."],
+        ["Nid yw hanes yn well na’r gofal a roddir iddo, felly mae pob tudalen yn mynd drwy gyfres o wiriadau cyn mynd i fyny. Mae ffynhonnell pob honiad o bwys wrth ei ochr, nod bach y gallwch ei dapio i weld y llyfr, y cronicl neu’r cofnod y daw ohono, ac mae pob tudalen sy’n adrodd hanes yn gorffen â rhestr o’r ffynonellau hynny’n llawn. Nid wyf yn defnyddio Wicipedia fel ffynhonnell: af at y croniclau, y cyfreithiau, y cerddi, y Bywgraffiadur Cymreig, cofnodion Cadw a Coflein, a’r hanesion a ysgrifennwyd gan ysgolheigion Cymru.",
+         "Mae llun go iawn ar bob tudalen, o’r lle, y person, y llawysgrif neu’r gwrthrych y mae’n sôn amdano, gyda chydnabyddiaeth i’r sawl a’i gwnaeth. Rhaid i bob tudalen fod yn hawdd i’w chanfod: mae dolen ati o’i hadran ei hun ac o’r tudalennau sy’n perthyn iddi, ac ni fydd y wefan yn cael ei hadeiladu os gadawyd tudalen ar ei phen ei hun. Caiff pob dolen ar y wefan ei gwirio bob tro y’i hadeiladir, a chaiff y dolenni i wefannau eraill eu gwirio bob wythnos, fel y canfyddir ac y trwsir dolen doredig yn gyflym.",
+         "Bwriad pob tudalen yw bod yn werth eich amser. Mae tudalen sy’n adrodd hanes yn bum munud o ddarllen o leiaf, ac mae’r prif dudalennau’n cael eu tyfu, fesul un, yn ddeg munud llawn o ddarllen, fel bod pob un yn adrodd ei stori’n iawn o’r dechrau i’r diwedd, fel y gwna llyfr da. Caiff yr amser darllen a ddangosir ger brig tudalen ei gyfrif o eiriau’r dudalen ei hun.",
+         "Ac mae pob tudalen wedi’i hysgrifennu o ochr Cymru. Yn rhy aml adroddwyd hanes Cymru gan eraill, fel troednodyn i hanes Lloegr. Yma fe’i hadroddir fel stori cenedl yn ei hawl ei hun, gyda’i brenhinoedd a’i chyfreithiau ei hun, ei seintiau a’i beirdd ei hun, ei hiaith ei hun a’i chof hir ei hun, gan rywun sy’n ei charu."], "ab-text")
 
     if CORRECTIONS_EMAIL:
         tell_en = f'Email <a href="{e(report_href())}">{e(CORRECTIONS_EMAIL)}</a>. Every page also has a <em>Spotted a mistake?</em> link at the bottom that starts the email for you, with the page already filled in.'
@@ -294,6 +320,8 @@ def about_page():
             + sec("what", "What this site is", "Beth yw’r wefan hon", what + facts_html, top=True)
             + sec("who", "Who writes it", "Pwy sy’n ei hysgrifennu", who)
             + sec("how", "How it is written", "Sut y caiff ei hysgrifennu", how_html)
+            + sec("tour", "What You Will Find Here", "Beth a gewch chi yma", tour)
+            + sec("checks", "How Every Page Is Checked", "Sut y caiff pob tudalen ei gwirio", checks)
             + sec("corrections", "Spotted a mistake?", "Wedi gweld camgymeriad?", fix)
             + sec("privacy", "Your privacy", "Eich preifatrwydd", privacy)
             + sec("access", "Accessibility", "Hygyrchedd",

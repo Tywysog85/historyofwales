@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Reading-time labels (4 Dec 2026):** `src/read_time.py` (`RT.fix(out)` near the end of `build.py`) counts each built page's article text at 230 wpm (poem in full counts; source-chip notes, captions, `<aside>`, buttons don't) and rewrites every "N min" label: byline, contents list, long-read cards and `data-time`, Browse, trail stops. Hand-typed `mins=` no longer matters. Gotcha: source chips hide long notes in the page, so a plain text count of a page is often 2–3× the real read.
 ### A new card on the Symbols hub (4 Dec 2026)
 New symbol = one tuple in `SYMBOLS` (`src/features.py`), its page in `SYMBOL_PAGES` and card picture in `sym_pic` (`build.py`, `symbols_page`), the slug in the "lit" Menu group list, and the page itself as `src/lr_<name>.py` (auto-loaded). `!! <key>` pictures must be keys in `src/gallery_photos.py` (the build stops otherwise); a literal `/|\` in a Python string needs `\\`.
 ### Afternoon site check fixes (4 Dec 2026)

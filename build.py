@@ -16,6 +16,7 @@ SRC = os.path.join(ROOT, "src")
 sys.path.insert(0, SRC)
 import data as D  # noqa: E402
 import short_reads as SHORT  # noqa: E402
+import read_time as RT  # noqa: E402  (reading-time labels from the page's own words, Ifan 4 Dec 2026)
 import titlecheck as TCHK  # noqa: E402
 import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page, never sideways: src/phone_rows.py)
 PROWS.check(ROOT)  # stops at once, before the long build
@@ -7799,6 +7800,7 @@ def main():
         print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
+    RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)

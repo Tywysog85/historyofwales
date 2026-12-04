@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Cedifor’s Elegy and the Martianus, Told in Full", "Marwnad Cedifor a’r Martianus, yn Llawn",
+     "Llywelyn Fardd’s chain of englynion for Cedifor of Argoed, and the generous line of Bleddyn ap Cynfyn and the last king of all Powys; and the ninth-century book of the seven liberal arts glossed in Cymraeg, with Asser of St Davids, Sulien’s school at Llanbadarn and the oldest written Cymraeg.",
+     "Cadwyn englynion Llywelyn Fardd i Gedifor o Argoed, a haelion hil Bleddyn ap Cynfyn a brenin olaf Powys gyfan; a llyfr y saith celfyddyd rydd o’r nawfed ganrif a glosiwyd yn Gymraeg, gydag Asser o Dyddewi, ysgol Sulien yn Llanbadarn a’r Gymraeg ysgrifenedig hynaf.",
+     "text-llywelyn-fardd-cedifor.html"),
     ("2026-12-04", "The Awen: the Three Rays of Light", "Yr Awen: y Tri Phelydryn o Oleuni",
      "The sign /|\\, the Nod Cyfrin of the Gorsedd, and the word behind it: Talhaearn Tad Awen, Taliesin and Ceridwen’s three drops, the inspired awenyddion Gerald of Wales met in the 1190s, Iolo Morganwg’s first Gorsedd on Primrose Hill in 1792, and the Crowning and Chairing at the Eisteddfod today.",
      "Yr arwydd /|\\, Nod Cyfrin yr Orsedd, a’r gair y tu ôl iddo: Talhaearn Tad Awen, Taliesin a thri diferyn Ceridwen, yr awenyddion y cyfarfu Gerallt Gymro â hwy yn y 1190au, Gorsedd gyntaf Iolo Morganwg ar Fryn y Briallu yn 1792, a’r Coroni a’r Cadeirio yn yr Eisteddfod heddiw.",
