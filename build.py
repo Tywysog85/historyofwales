@@ -7745,6 +7745,14 @@ def main():
         write(os.path.join(out, name), text)
     write(os.path.join(out, SEO.LASTMOD_FILE), json.dumps(marks, separators=(",", ":"), sort_keys=True))
     write(os.path.join(out, SEO.INDEXNOW_KEY + ".txt"), SEO.INDEXNOW_KEY)   # lets Bing know the site is ours (tools/indexnow.py)
+    # tools/indexnow.py loads seo and routes on their own, in that order; an import loop there broke every IndexNow send
+    # after the publish for a day while the build still worked (4 Dec 2026). Load them the same way in a fresh Python.
+    import subprocess
+    _ix = subprocess.run([sys.executable, "-c", "import seo, routes"], cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), "src"),
+                         capture_output=True, text=True)
+    if _ix.returncode:
+        raise SystemExit("tools/indexnow.py could not load src/seo.py and src/routes.py on their own (an import loop?):\n"
+                         + _ix.stderr[-1500:])
     # Cloudflare looks at _redirects before files, so no forwarding rule may catch a real file or page.
     served = [os.path.relpath(os.path.join(b, f), out).replace(os.sep, "/") for b, _d, fs in os.walk(out) for f in fs]
     bad_fwd = ROUTES.check_redirects(fwd, pages, served)

@@ -25,3 +25,10 @@ for _m in MODS:
 IDS = [s["id"] for s in STORIES]
 for _w in WIRE.values():  # a book with no address: leave the address off (the Bookshelf reads it as a 6-item entry)
     _w["refs"] = [tuple(_x[:6]) if len(_x) > 6 and not _x[6] else tuple(_x) for _x in _w["refs"]]
+# refs.py wires these reading lists in when it loads; if refs loaded first, while this file was still loading (a long read
+# here imports lawsacts, which imports refs), it found no WIRE yet, so add them now (4 Dec 2026, IndexNow import loop).
+import sys  # noqa: E402
+_refs = sys.modules.get("refs")
+if _refs is not None and hasattr(_refs, "REFS"):
+    for _k, _w in WIRE.items():
+        _refs.REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
