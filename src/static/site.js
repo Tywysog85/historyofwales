@@ -336,6 +336,12 @@
       var c = this; (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { c.textContent = T("Link copied", "Wedi copïo"); setTimeout(close, 900); }, function () { prompt(T("Copy this link", "Copïwch y ddolen hon"), url); close(); });
     });
   });
+  /* the big Facebook button after a long read shares this page's own address (Cymraeg pages the Cymraeg one) */
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest("a.fb-share"); if (!a) return;
+    var can = d.querySelector('link[rel="canonical"]');
+    a.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(can ? can.href : location.href.split("#")[0]);
+  });
   addEventListener("scroll", close, { passive: true });
   d.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
 })();

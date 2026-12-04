@@ -132,7 +132,7 @@ RELATED = {
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
     "tryweryn": ["drowned-valleys", "mac", "epynt", "revival"],
-    "epynt": ["tryweryn", "aberfan", "welsh-revival"],
+    "epynt": ["tryweryn", "drowned-valleys", "aberfan"],
     "revival": ["tryweryn", "welsh-revival", "mac"],
     "mac": ["fwa", "tryweryn", "drowned-valleys", "revival"],
     "fwa": ["mac", "tryweryn", "drowned-valleys", "revival"],
