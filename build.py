@@ -602,6 +602,7 @@ NAV_GROUPS = [
     ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"),
                          ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"),
                          ("towns.html", "Towns and villages", "Trefi a phentrefi"),
+                         ("local-stories.html", "Local Stories", "Straeon Lleol"),
                          ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"),
                          ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
                          ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
@@ -916,7 +917,7 @@ def footer():
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
-    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
+    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("local-stories.html", "Local stories", "Straeon lleol"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
@@ -6535,6 +6536,9 @@ HUB_LINES = {
     "archives.html": ("Archives and Sources", "Archifau a Ffynonellau", "Archives", "Archifau",
                       "Where the sources of Welsh history are kept: the National Library, the record offices, the museums, Cadw, Coflein and archives abroad.",
                       "Ble cedwir ffynonellau hanes Cymru: y Llyfrgell Genedlaethol, yr archifdai, yr amgueddfeydd, Cadw, Coflein ac archifau dramor."),
+    "local-stories.html": ("Local Stories", "Straeon Lleol", "Local Stories", "Straeon Lleol",
+                           "The stories of one place, county by county, starting in Powys: Epynt, Llanwddyn, the drovers, Aberfan, Tryweryn and more.",
+                           "Straeon un lle, sir wrth sir, gan ddechrau ym Mhowys: Epynt, Llanwddyn, y porthmyn, Aberfan, Tryweryn a mwy."),
     "museums.html": ("The Museums of Wales", "Amgueddfeydd Cymru", "Museums", "Amgueddfeydd",
                      "Every museum of Wales on the site, from National Museum Cardiff and St Fagans to Big Pit and the National Slate Museum.",
                      "Pob amgueddfa yng Nghymru ar y wefan, o Amgueddfa Genedlaethol Caerdydd a Sain Ffagan i’r Pwll Mawr ac Amgueddfa Lechi Cymru."),
@@ -7369,6 +7373,8 @@ OV.setup(globals())
 import damshub as DAMH  # noqa: E402  (Dams and Reservoirs hub, src/damshub.py)
 import museumshub as MUSH  # noqa: E402  (The Museums of Wales hub, src/museumshub.py)
 MUSH.setup(globals())
+import localstories as LOCS  # noqa: E402  (Local Stories hub, county by county, src/localstories.py; Ifan 4 Dec 2026)
+LOCS.setup(globals())
 import archives as ARCH  # noqa: E402  (Archives and Sources hub, src/archives.py; Ifan 3 Dec 2026)
 ARCH.setup(globals())
 DAMH.setup(globals())
@@ -7533,6 +7539,7 @@ def main():
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
     pages["museums.html"] = MUSH.page()  # The Museums of Wales (src/museumshub.py), in the Menu under Places and Maps
+    pages["local-stories.html"] = LOCS.page()  # Local Stories (src/localstories.py), in the Menu under Places and Maps
     pages["archives.html"] = ARCH.page()  # Archives and Sources (src/archives.py), in the Menu under Books and Sources
     pages["journey.html"] = journey_page()
     pages.update(onthisday_pages())   # the year page and a page for each month (site review, 4 Dec 2026)
@@ -7590,6 +7597,7 @@ def main():
     pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
+    pages = LOCS.backlinks(pages)  # "More local stories" at the end of each long read on the Local Stories hub
     pages = ARCH.backlinks(pages)  # "Explore all the archives" on the pages the Archives hub links to (src/archives.py)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     # the number of pages on the site, in the home page's row of figures (Ifan, 26 Nov 2026): every page a reader can open, English and Cymraeg
