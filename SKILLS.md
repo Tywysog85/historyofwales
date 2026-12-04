@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Reading old Latin books on archive.org for word pairs (4 Dec 2026):** `curl -sL https://archive.org/download/<id>/<id>_djvu.txt` gives the OCR text; grep `Hebr`/`Heb.` to find the comparisons, and for column tables (Rowlands’s Comparative Table) look for the row pattern *word | word | Br. | meaning*. Page: `src/lr_welsh_hebrew.py`; long reads add cross-links in `src/features.py` (loop on `_KBR.IDS`).
 - **Archives hub, filter chips on a static hub (3 Dec 2026):** `src/archives.py` (archives.html): cards with several links each are `<article class="s-card ar-card" data-k="mss abr">`, chips are buttons with `data-v`, a 6-line inline script hides cards; `.s-card .txt p` is line-clamped, so unclamp in the page's own CSS. Its own `CITES` load in `src/cites.py`; `backlinks()` adds an "Explore all the archives" button to every linked page before the language split. Draft fixes: the Book of Aneirin is owned by Cardiff but kept at the NLW since 2011; Great Sessions records are mostly at the NLW; Cadw cares for 132 places (cadw.gov.wales "Who we are"). glaniad.com is now a gambling site: never link it.
 - **3D box line (Ifan, 3 Dec 2026, every model incl. future ones):** "Best Viewed on Full Screen" / "Gorau ar y Sgrin Gyfan" sits above "About NN MB to load" in `place_block` in `src/recon3d.py` (class `rc-full`); keep `mb` in RECONS up to date when a model grows.
 
