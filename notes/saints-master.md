@@ -43,7 +43,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Beuno | 1:13703 | 6309 | page | beuno |
 | Bigail | 1:14491 | 245 | to write | bigail |
 | Bleiddian | 1:14521 | 477 | batch 6 | bleiddian |
-| Boda And Bodfan | 1:14591 | 353 | to write | boda-and-bodfan |
+| Boda And Bodfan | 1:14591 | 353 | batch 9 | boda-and-bodfan |
 | Bran Fendigaid | 1:14644 | 1161 | page | bran-fendigaid |
 | Brendan Of Clonfert | 1:15164 | 13810 | not Welsh | brendan-of-clonfert |
 | Brigid | 1:16954 | 9798 | batch 2 | ffraid |
@@ -135,7 +135,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cynfarch Ab Meirchion | 2:13270 | 441 | page | cynfarch-oer |
 | Cynfarch Of Chepstow | 2:13326 | 139 | to write | cynfarch-of-chepstow |
 | Cynfarwy | 2:13349 | 202 | to write | cynfarwy |
-| Cynfelyn Ab Bleiddud | 2:13374 | 349 | to write | cynfelyn-ab-bleiddud |
+| Cynfelyn Ab Bleiddud | 2:13374 | 349 | batch 9 | cynfelyn-ab-bleiddud |
 | Cynfor Or Cynfwr | 2:13439 | 550 | batch 6 | cynfor |
 | Cynfran | 2:13507 | 486 | batch 6 | cynfran |
 | Cynfyw | 2:13563 | 279 | to write | cynfyw |
@@ -213,7 +213,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Elli | 2:24528 | 1026 | page | elli |
 | Eloan Or Elwyn | 2:24643 | 424 | not Welsh | eloan |
 | Elphin | 2:24700 | 347 | page | elffin |
-| Emyr Llydaw | 2:24748 | 406 | to write | emyr-llydaw |
+| Emyr Llydaw | 2:24748 | 406 | batch 9 | emyr-llydaw |
 | Enddwyn | 2:24797 | 224 | to write | enddwyn |
 | Endelienta | 2:24821 | 1058 | not Welsh | endelienta |
 | Enghenedl | 2:24960 | 152 | to write | enghenedl |
@@ -228,7 +228,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Ffagan | 3:576 | 546 | page | ffagan |
 | Ffili | 3:646 | 954 | batch 3 | ffili |
 | Ffinan | 3:764 | 3070 | batch 2 | ffinan |
-| Fflewyn | 3:1104 | 344 | to write | fflewyn |
+| Fflewyn | 3:1104 | 344 | batch 9 | fflewyn |
 | Finbar | 3:1166 | 2024 | not Welsh | finbar |
 | Finnian | 3:1711 | 3204 | not Welsh | finnian |
 | Gafran | 3:2364 | 412 | not Welsh (not a saint) | gafran |
@@ -375,7 +375,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Mabon | 3:22397 | 633 | page | mabon |
 | Maches Or Machuta | 3:22480 | 409 | batch 7 | maches |
 | Machraith | 3:22529 | 131 | to write | machraith |
-| Macmoil | 3:22551 | 383 | to write | macmoil |
+| Macmoil | 3:22551 | 383 | batch 9 | macmoil |
 | Madog Ab Gildas | 3:22598 | 480 | batch 6 | madog-ab-gildas |
 | Madog Morfryn | 3:22661 | 187 | to write | madog-morfryn |
 | Madrun | 3:22802 | 646 | batch 5 | madrun |
@@ -386,7 +386,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Maethlu | 3:23265 | 383 | batch 8 | maethlu |
 | Maglorius | 3:23310 | 1349 | not Welsh | maglorius |
 | Malo | 3:23530 | 11543 | page | malo |
-| Marcan | 3:24900 | 356 | to write | marcan |
+| Marcan | 3:24900 | 356 | batch 9 | marcan |
 | Marchell | 3:24951 | 216 | to write | marchell |
 | Marchell | 3:24997 | 695 | batch 3 | marchell |
 | Marthaerun | 3:25083 | 163 | not Welsh | marthaerun |
@@ -416,7 +416,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Morhaiarn | 3:28729 | 117 | to write | morhaiarn |
 | Mwrog | 3:28772 | 803 | batch 3 | mwrog |
 | Myfor | 3:28884 | 223 | to write | myfor |
-| Mygnach | 3:28914 | 347 | to write | mygnach |
+| Mygnach | 3:28914 | 347 | batch 9 | mygnach |
 | Mynno | 3:28959 | 108 | to write | mynno |
 | Nefydd | 4:326 | 589 | batch 5 | nefydd |
 | Nidan | 4:950 | 680 | batch 3 | nidan |
@@ -490,7 +490,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Teilo | 4:12807 | 8142 | page | teilo |
 | Teloi | 4:13837 | 198 | to write | teloi |
 | Tenni | 4:14183 | 131 | to write | tenni |
-| Tenoi | 4:14203 | 356 | to write | tenoi |
+| Tenoi | 4:14203 | 356 | batch 9 | tenoi |
 | Teon | 4:14247 | 245 | to write | teon |
 | Teulyddog | 4:14278 | 381 | batch 8 | teulyddog |
 | Tewdrig | 4:14326 | 1160 | page | tewdrig |
