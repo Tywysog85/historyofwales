@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### Growing saint pages to ten minutes (4 Dec 2026)
+List: `/mnt/project-files/work/saints-research/grow-to-ten.md` (LBS 800+ words). One helper per batch file (two helpers in one file clash). Count running words from `person_long.LONG[id]["en"]` without `||` rows or cites: other files (`five_b*.py`) add paragraphs to the same page, so check them first to avoid repeats.
 - **Research-news finds into old pages (4 Dec 2026):** rcahmw.gov.uk, library.wales and Commons' API (rate-limited from the cloud) open in the PC's built-in browser (`Claude_Browser__navigate` + `get_page_text`/`javascript_tool`). Add a fig to the page's `LONG` `figs` (ADD entries carry no figs) and put `!! key` in the ADD text; `python3 tools/page_lines.py` shows which file holds a page's last paragraph.
 - **Text of old scanned books (4 Dec 2026):** before OCR, look for the book on archive.org (`advancedsearch.php?q=title:(...)&output=json`, then `/metadata/<id>/files` for a `_djvu.txt`). Cambria Triumphans (b30458213) and Jones's Relicks (musicalandpoeti00jonegoog, musicalpoeticalr00jone) came this way; copies in the project's `book-pages/ocr/`.
 - **Shop page items (4 Dec 2026):** cards live in `secs` in `shop_main()` in `src/support.py`; a card with `buy=(url, price)` gets a Ko-fi Buy button, without it "Coming soon". Only list things Ifan really sells or is making (castle prints for Redbubble); the hero line and description are in `build.py` (`pages["shop.html"]`). A build that runs past midnight fails the today.html check: just build again.
