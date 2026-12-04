@@ -420,10 +420,6 @@ def accessibility_page():
              "matter, they are written out beside the picture or in the Library, but not every old page has been written out yet.",
              "<b>Hen dudalennau a llawysgrifau.</b> Mae rhai lluniau’n dangos tudalennau hen lyfrau a llawysgrifau. Lle mae’r "
              "geiriau’n bwysig, maent wedi’u hysgrifennu wrth ymyl y llun neu yn y Llyfrgell, ond nid yw pob hen dudalen wedi’i hysgrifennu eto."),
-            ("<b>Welsh inside the Dolbadarn 3D.</b> On the Welsh Dolbadarn 3D page the buttons are in Welsh, but the notes "
-             "inside the 3D view are still in English (known 4 December 2026).",
-             "<b>Cymraeg yn 3D Dolbadarn.</b> Ar dudalen Gymraeg 3D Dolbadarn mae’r botymau yn Gymraeg, ond mae’r nodiadau "
-             "y tu mewn i’r olygfa 3D yn Saesneg o hyd (yn hysbys 4 Rhagfyr 2026)."),
             ("<b>Big pages.</b> A few long lists, such as all the people, are large pages that can be slow on an older phone.",
              "<b>Tudalennau mawr.</b> Mae ambell restr hir, fel yr holl bobl, yn dudalennau mawr a all fod yn araf ar ffôn hŷn."),
         ]),
