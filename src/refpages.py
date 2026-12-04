@@ -46,6 +46,7 @@ def e(s):
 # ---------- links between pages ----------
 _GENERAL = {
     "welsh-overseas.html": ("The Welsh overseas", "Y Cymry tramor"), "event-y-wladfa.html": ("Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia"),
+    "event-the-nhs.html#who-paid-for-care-before-the-nhs": ("How Medical Aid Worked in Tredegar", "Sut y Gweithiai’r Cymorth Meddygol yn Nhredegar"),
     "event-wales-beat-the-all-blacks.html": ("Wales beat the All Blacks, 1905", "Cymru’n curo’r Crysau Duon, 1905"), "event-the-first-grand-slam.html": ("The first Grand Slam, 1908", "Y Gamp Lawn gyntaf, 1908"),
     "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
     "castles.html": ("Castles map", "Map y cestyll"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "family-trees.html": ("Royal family trees", "Coed teulu brenhinol"),
