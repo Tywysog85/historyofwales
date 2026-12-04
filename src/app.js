@@ -1177,8 +1177,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function renderStreak() {
     var el = document.getElementById("daily-streak"); if (!el) return;
     var j = {}; try { j = JSON.parse(localStorage.getItem("hc-journey") || "{}"); } catch (e) {}
-    var n = j.d && j.d.streak || 0;
-    if (n > 0) { el.hidden = false; el.textContent = "🔥 " + T(n + " day streak", n + " diwrnod yn olynol"); }
+    var n = j.d && (j.d.last === ukKey(0) || j.d.last === ukKey(-1)) && j.d.streak || 0;  /* a streak missed for a whole UK day shows as broken */
+    el.hidden = !(n > 0); if (n > 0) el.textContent = "🔥 " + T(n + " day streak", n + " diwrnod yn olynol");
     var P = dailyPick(), ev = P.ev, ans = ev[E_Y], st = j.daily && j.daily.date === P.key ? j.daily : { g: [] }, g = st.g || [];
     $("#daily-n").textContent = "#" + P.n;
     var blank = function (x) { return esc(x).replace(/\b(1[0-9]{3}|20[0-9]{2}|[5-9][0-9]{2})\b/g, "<b>____</b>"); };
@@ -1192,6 +1192,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       : g.length ? T((6 - g.length) + " guesses left. Keep going!", (6 - g.length) + " cynnig ar ôl. Daliwch ati!") : T("A new event every midnight, UK time.", "Her newydd bob hanner nos, amser y DU.");
     $(".b-daily").classList.toggle("done", !!st.done);
   }
+
+  /* A tab left open past UK midnight, or opened again the next day, gets the new day's challenge and streak
+     (site check, 4 Dec 2026): recheck the UK date when the tab is shown again and once a minute while it is open. */
+  function dailyRecheck() { if (DAILY && DAILY.key !== ukKey(0) && document.getElementById("daily-ev")) { DAILY = null; renderStreak(); } }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) dailyRecheck(); });
+  window.addEventListener("pageshow", dailyRecheck);
+  setInterval(function () { if (!document.hidden) dailyRecheck(); }, 60000);
 
   /* ---------- Census chart ---------- */
   function renderChart() {

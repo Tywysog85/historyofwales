@@ -225,7 +225,7 @@ def politics_section():
     parts = ""
     for blk, en, cy in ((news_block(6), "From YesCymru", "Gan YesCymru"), (hayward_block(6), "From Will Hayward", "Gan Will Hayward")):
         if blk:
-            parts += f'<h3 class="np-h" style="margin:2rem 0 .8rem">{bi(en, cy)}</h3>{blk}'
+            parts += f'<h2 class="np-h" style="margin:2rem 0 .8rem">{bi(en, cy)}</h2>{blk}'  # h2 under the page h1 (site check 4 Dec 2026)
     return parts
 
 

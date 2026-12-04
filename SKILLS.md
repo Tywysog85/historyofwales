@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### Afternoon site check fixes (4 Dec 2026)
+`tools/fetch_photos.py` runs from the cloud now (Commons thumbnails), but Wikimedia answers 429 after ~8 pictures: re-run after a minute or two, it skips ones done. Phone overflow finder: Playwright at 375 px, scroll the page, list elements whose `getBoundingClientRect().right` passes `clientWidth` (fact tables: `overflow-wrap: anywhere` on `table.kv td`). Print: `@media print` block at the end of `src/v6.css` sets reading text dark on white. Home daily challenge rechecks the UK date on `visibilitychange` and once a minute (`dailyRecheck` in `src/app.js`).
 ### A person in a second People group (4 Dec 2026)
 `EXTRA` in `src/people2.py` (group key → slugs, key also in `FIELDS`) puts people in an extra filter chip and badge without moving their own field; app.js reads `D.PEXTRA`. First use: "Heroes of the Mabinogi" (`?field=mabinogi`).
 ### A news-led long read: Llandovery College (4 Dec 2026)
