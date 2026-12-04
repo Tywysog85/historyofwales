@@ -482,6 +482,16 @@ ADD["event:The Abbey Works"] = dict(
         "roddodd dir iddynt, a gweithwyr copr y llosgai eu ffwrneisi ger y môr lle saif Gwaith yr Abaty heddiw." + _MG],
 )
 
+_c("f3b-tcd-commons", ("Trinity College Dublin", "Coleg y Drindod Dulyn"), "IE TCD MS 50 f.78v and f.123r, the Ricemarch Psalter",
+   ("Trinity College Dublin Library, Digital Collections Department (Wikimedia Commons)", "Llyfrgell Coleg y Drindod Dulyn, Adran Casgliadau Digidol (Wikimedia Commons)"),
+   ("High-resolution photographs of leaves of the Ricemarch Psalter (MS 50, made about 1079), taken in 2025 and shared by Trinity College Dublin’s Digital Collections Department on 19–20 November 2026 under CC BY 4.0; doi 10.48495/2801pk516.",
+    "Lluniau manwl o ddalennau Sallwyr Rhygyfarch (MS 50, a wnaed tua 1079), a dynnwyd yn 2025 ac a rannwyd gan Adran Casgliadau Digidol Coleg y Drindod Dulyn ar 19–20 Tachwedd 2026 dan CC BY 4.0; doi 10.48495/2801pk516."),
+   "https://commons.wikimedia.org/wiki/File:IE_TCD_MS_50_f.78v.jpg")
+_c("nlw-normans-2026", ("National Library of Wales", "Llyfrgell Genedlaethol Cymru"), "Normans: The Welsh Perspective, exhibition, 21 November 2026 – 20 March 2027",
+   ("National Library of Wales, Aberystwyth", "Llyfrgell Genedlaethol Cymru, Aberystwyth"),
+   ("Three manuscripts made in the Llanbadarn Fawr scriptorium, reunited for the first time in almost a thousand years: the Ricemarch Psalter (Trinity College Dublin), Augustine’s De Trinitate (Corpus Christi College, Cambridge) and Macrobius’s Commentarii in Somnium Scipionis (British Library); shown with Vitae Sanctorum Wallensium, holding Rhygyfarch ap Sulien’s Life of St David (British Library), and the Book of Taliesin.",
+    "Tair llawysgrif a wnaed yn ysgriptoriwm Llanbadarn Fawr, ynghyd eto am y tro cyntaf ers bron i fil o flynyddoedd: Sallwyr Rhygyfarch (Coleg y Drindod Dulyn), De Trinitate Awstin (Coleg Corpus Christi, Caergrawnt) a Commentarii in Somnium Scipionis Macrobius (y Llyfrgell Brydeinig); gyda Vitae Sanctorum Wallensium, sy’n cynnwys Buchedd Dewi gan Rygyfarch ap Sulien (y Llyfrgell Brydeinig), a Llyfr Taliesin."),
+   "https://www.library.wales/visit/things-to-do/exhibitions/normans-the-welsh-perspective")
 _SU = "[[cite:f3b-lloyd2-sulien]]"
 ADD["event:The Ricemarch Psalter"] = dict(
     en=["## Sulien, the teacher",
@@ -509,7 +519,12 @@ ADD["event:The Ricemarch Psalter"] = dict(
         "Henry ab Arthen, ‘the foremost scholar in Wales in his time’, who died in 1163, was surely Arthen’s son, and in the same year "
         "Daniel’s son Cydifor died archdeacon of Cardigan, so that the family kept its tie with Ceredigion to the end." + _SU,
         "For nearly a century, then, one family carried the name of Llanbadarn through Wales, and the little book in Dublin is the "
-        "finest thing it left: a psalter made by a great teacher’s pupils, his own sons, in the church of Padarn." + _SU],
+        "finest thing it left: a psalter made by a great teacher’s pupils, his own sons, in the church of Padarn." + _SU,
+        "## Home to Wales Again",
+        "That little book has now come home. On 21 November 2026 the National Library of Wales in Aberystwyth, a short walk from Llanbadarn Fawr, opened the exhibition ‘Normans: The Welsh Perspective’, and Trinity College Dublin lent the psalter for it. For the first time in almost a thousand years, three books from the Llanbadarn school lie side by side: the psalter itself, Ieuan’s copy of Augustine’s De Trinitate, lent by Corpus Christi College, Cambridge, and a copy of Macrobius’s commentary on the Dream of Scipio, lent by the British Library.[[cite:te2711t-tcd]]",
+        "Together they show how wide the learning of Padarn’s church was in the years after 1066: the psalms that were sung there every day, the deep thought of Augustine on the Trinity, and the old learning of Rome, read and copied on the coast of Ceredigion while the Normans were pressing on the borders. Beside them lies the British Library’s book of the Lives of the Welsh saints, which holds Rhygyfarch’s own Life of Saint David, and the Book of Taliesin from the Library’s own treasures. The exhibition is open until 20 March 2027.[[cite:nlw-normans-2026]]",
+        "!! leaf78",
+        "In the same week Trinity’s Digital Collections team shared new photographs of the psalter, taken in 2025, under a free licence, so that anyone can now look closely at Ieuan’s painted beasts and the even hand of Ithael, leaf by leaf, wherever they are.[[cite:f3b-tcd-commons]]"],
     cy=["## Sulien, yr athro",
         "Daeth argraffiad Lawlor â’r llyfr gerbron ysgolheigion, ond ffrwyth dysgeidiaeth un gŵr oedd y llyfr ei hun: Sulien, tad "
         "ei wneuthurwyr. Gwelai J. E. Lloyd ynddo’r gŵr a gariodd ymlaen yn Nhyddewi y traddodiad dysg a gynrychiolwyd gan Asser "
@@ -535,7 +550,12 @@ ADD["event:The Ricemarch Psalter"] = dict(
         "Mab Arthen, yn sicr, oedd Henry ab Arthen, ‘ysgolhaig pennaf Cymru yn ei ddydd’, a fu farw yn 1163, ac yn yr un flwyddyn bu "
         "farw Cydifor ap Daniel yn archddiacon Ceredigion, fel y cadwodd y teulu ei gysylltiad â Cheredigion hyd y diwedd." + _SU,
         "Am bron ganrif, felly, cariodd un teulu enw Llanbadarn drwy Gymru, a’r llyfr bach yn Nulyn yw’r peth gorau a adawodd: "
-        "sallwyr a wnaed gan ddisgyblion athro mawr, ei feibion ei hun, yn eglwys Padarn." + _SU],
+        "sallwyr a wnaed gan ddisgyblion athro mawr, ei feibion ei hun, yn eglwys Padarn." + _SU,
+        "## Adref i Gymru Eto",
+        "Mae’r llyfr bach hwnnw bellach wedi dod adref. Ar 21 Tachwedd 2026 agorodd Llyfrgell Genedlaethol Cymru yn Aberystwyth, dafliad carreg o Lanbadarn Fawr, yr arddangosfa ‘Normaniaid: Safbwynt y Cymry’, a benthycodd Coleg y Drindod, Dulyn, y sallwyr iddi. Am y tro cyntaf ers bron i fil o flynyddoedd mae tri llyfr o ysgol Llanbadarn ochr yn ochr: y sallwyr ei hun, copi Ieuan o De Trinitate Awstin, a fenthycwyd gan Goleg Corpus Christi, Caergrawnt, a chopi o sylwebaeth Macrobius ar Freuddwyd Scipio, a fenthycwyd gan y Llyfrgell Brydeinig.[[cite:te2711t-tcd]]",
+        "Gyda’i gilydd maent yn dangos mor eang oedd dysg eglwys Padarn yn y blynyddoedd wedi 1066: y salmau a genid yno bob dydd, meddwl dwfn Awstin am y Drindod, a hen ddysg Rhufain, wedi’u darllen a’u copïo ar arfordir Ceredigion tra oedd y Normaniaid yn pwyso ar y gororau. Wrth eu hochr mae llyfr Bucheddau’r saint Cymreig o’r Llyfrgell Brydeinig, sy’n cynnwys Buchedd Dewi gan Rygyfarch ei hun, a Llyfr Taliesin o drysorau’r Llyfrgell ei hun. Mae’r arddangosfa ar agor hyd 20 Mawrth 2027.[[cite:nlw-normans-2026]]",
+        "!! leaf78",
+        "Yn yr un wythnos rhannodd tîm Casgliadau Digidol y Drindod luniau newydd o’r sallwyr, a dynnwyd yn 2025, dan drwydded rydd, fel y gall unrhyw un bellach edrych yn fanwl ar fwystfilod paentiedig Ieuan a llaw wastad Ithael, ddalen wrth ddalen, ble bynnag y bônt.[[cite:f3b-tcd-commons]]"],
 )
 
 _TN = "[[cite:f3b-lewis-tenby]]"
