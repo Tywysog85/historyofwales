@@ -855,7 +855,7 @@ for _s in STORIES:  # Brutus and the Bruts point on to the list of the kings of 
         _s["links"] = [("story-kings-of-the-britons.html", "The kings of the Britons from Brutus to Cadwaladr", "Brenhinoedd y Brythoniaid o Frutus i Gadwaladr")] + _s.get("links", [])
 for _s in STORIES:  # Owain's war and the Laws in Wales Acts point back to the conquest of 1282-84 (src/bk_llywelyn_conquest.py, 3 Dec 2026)
     if _s["id"] in ("glyndwr-war", "laws-in-wales-acts") and "llywelyn-and-the-conquest" in _KBR.IDS:
-        _s["links"] = [("story-llywelyn-and-the-conquest.html", "Llywelyn ap Gruffudd and the Edwardian Conquest of Wales, 1258–1284", "Llywelyn ap Gruffudd a Choncwest Edwardaidd Cymru, 1258–1284")] + _s.get("links", [])
+        _s["links"] = [("story-llywelyn-and-the-conquest.html", "Llywelyn ap Gruffudd and the Fight for Wales, 1258–1284", "Llywelyn ap Gruffudd a’r Frwydr dros Gymru, 1258–1284")] + _s.get("links", [])
 for _s in STORIES:  # Cymraeg and Hebrew (src/lr_welsh_hebrew.py, Ifan 3 Dec 2026), linked from the lost tribes, Henry Rowlands, the dictionaries and the language
     if _s["id"] in ("lost-tribes", "henry-rowlands-mona-antiqua", "welsh-dictionaries", "language") and "welsh-and-hebrew" in _KBR.IDS:
         _s["links"] = [("story-welsh-and-hebrew.html", "Cymraeg and Hebrew: the Welsh scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a osododd y ddwy iaith ochr yn ochr")] + _s.get("links", [])
