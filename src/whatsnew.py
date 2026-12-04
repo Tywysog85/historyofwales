@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "The Gates of Builth Shut Against Llywelyn", "Pyrth Buallt ar Gau yn Erbyn Llywelyn",
+     "December 1282: lured to Aberedw by false promises, Llywelyn ap Gruffudd rode for Builth, broke the Wye bridge behind him, and found the castle gates shut against him. The saying lives on: Bradwyr Aberedw, Bradwyr Buallt.",
+     "Rhagfyr 1282: wedi ei ddenu i Aberedw gan addewidion gau, marchogodd Llywelyn ap Gruffudd am Fuallt, torri pont Gwy ar ei ôl, a chael pyrth y castell ynghau yn ei erbyn. Mae’r dywediad yn fyw o hyd: Bradwyr Aberedw, Bradwyr Buallt.",
+     "story-llywelyn-and-the-conquest.html"),
     ("2026-12-04", "Dolbadarn Castle in 3D, finished", "Castell Dolbadarn mewn 3D, wedi’i orffen",
      "My 3D Dolbadarn of about 1270 is finished: the round keep of rough local slate on its crag above the lakes, the timber stair to the raised door, the limewashed upper chamber with its hooded fireplace, and the keep where Owain Goch, brother of Llywelyn ap Gruffudd, was held from 1255 to 1277.",
      "Mae fy Nolbadarn 3D tua 1270 wedi’i orffen: y gorthwr crwn o lechfaen lleol garw ar ei graig uwchben y llynnoedd, y grisiau pren at y drws uchel, yr ystafell uchaf wyngalchog a’i lle tân â chwfl, a’r gorthwr lle cadwyd Owain Goch, brawd Llywelyn ap Gruffudd, o 1255 hyd 1277.",
