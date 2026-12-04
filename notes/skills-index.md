@@ -603,3 +603,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 3 December 2026, evening (word for word; short forms in SKILLS.md)**
 
 - New skills as of 3 December 2026, evening (word for word): lines 3018–3055
+
+**New skills as of 4 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- New skills as of 4 December 2026, evening (word for word): lines 3057–3100
