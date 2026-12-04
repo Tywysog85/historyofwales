@@ -163,7 +163,9 @@ def town_page(r, i, rows):
               f'<a href="towns.html#tw-{g["RP"].slug(la)}">{bi(la, la_cy)}</a>')
     h_en = f"{en_name} · {r['cy']}" if two else en_name
     h_cy = f"{r['cy']} · {en_name}" if two else r["cy"]
-    top = hero(era, crumbs, "castle", la, la_cy, h_en, h_cy, r["hEn"], r["hCy"])
+    # the Welsh name keeps its Welsh form in the English heading (the place-name rule would swap "Cei Connah" back to English)
+    top = hero(era, crumbs, "castle", la, la_cy, f"{en_name} · @@CYNAME@@" if two else en_name, h_cy, r["hEn"], r["hCy"])
+    top = top.replace("@@CYNAME@@", f'<span class="keep-place" lang="cy">{e(r["cy"])}</span>', 1)
 
     osm = f'https://www.openstreetmap.org/?mlat={r["lat"]:.4f}&mlon={r["lon"]:.4f}#map=13/{r["lat"]:.4f}/{r["lon"]:.4f}'
     meta = (f'<div class="person-meta"><a href="towns.html#tw-{g["RP"].slug(la)}">{bi(la, la_cy)}</a>'

@@ -1,6 +1,7 @@
 <section id="map" class="page-top">
   <div class="wrap">
     <h2 class="sr-only" data-cy="Y map, a hanes yn eich ymyl">The map, and history near you</h2>
+    <noscript><p class="muted"><span data-cy="Mae angen JavaScript ar y map. Mae pob lle hefyd yn">The map needs JavaScript. Every place is also listed in</span> <a href="browse.html" data-cy="Pori popeth">Browse everything</a>.</p></noscript>
     <div class="seg" role="group" aria-label="Map mode‖Math o fap">
       <button type="button" id="mode-sites" aria-pressed="true" data-cy="Safleoedd hanesyddol">Historic sites</button>
       <button type="button" id="mode-kg" aria-pressed="false" data-cy="Teyrnasoedd">Kingdoms</button>
@@ -37,8 +38,8 @@
           <text class="sea-l" x="40" y="430" data-cy-svg="BAE ABERTEIFI">CARDIGAN BAY</text>
           <text class="sea-l" x="80" y="680" data-cy-svg="MÔR HAFREN">BRISTOL CHANNEL</text>
           <path class="land" id="land" d="__WALES__"/>
-          <g id="las" hidden></g>
-          <g id="kg-labels" hidden></g>
+          <g id="las" style="display:none"></g>
+          <g id="kg-labels" style="display:none"></g>
           <g id="pins">__PINS__</g>
         </svg>
       </div>
