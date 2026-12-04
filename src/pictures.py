@@ -396,6 +396,10 @@ EXTRA = {
     "A gathering of people at the Rock Park Pump House, Llandrindod (3467154343).jpg": ("P. B. Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "Visitors gathered at the Pump House in Rock Park, Llandrindod Wells, in the 1920s",
            "Ymwelwyr wedi ymgasglu wrth y Pump House yn Rock Park, Llandrindod, yn yr 1920au"),
+    # The Last Week on Epynt (src/lr_epynt_last_week.py): the open mountain
+    "Across Mynydd Epynt - geograph.org.uk - 1179778.jpg": ("Graham Horn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The open top of Mynydd Epynt, the mountain Iorwerth Peate crossed in the last week of June 1940",
+           "Pen agored Mynydd Epynt, y mynydd a groesodd Iorwerth Peate yn wythnos olaf Mehefin 1940"),
     # The inns of old Epynt (src/lr_epynt_inns.py): the Drovers Arms
     "The Drovers Arms - geograph.org.uk - 837616.jpg": ("Graham Horn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The Drovers Arms, the old drovers’ inn at the top of the road over Mynydd Epynt, empty since 1940 and now inside the army range",
