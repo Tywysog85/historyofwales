@@ -78,29 +78,6 @@ ADD["person:cadwaladr"] = dict(
 )
 
 # ---------------------------------------------------------------- Tretower
-ADD["place:tretower"] = dict(
-    en=[
-        "## The Line of Dafydd Gam",
-        "The court that was saved in 2010 was built by a family that carried the name of Agincourt with it. Sir Roger Vaughan’s father, Roger Vaughan of Bredwardine, was killed at Agincourt, and his mother was Gwladys, daughter of Dafydd Gam.[[cite:f12c-dwb-vaughan-hergest]] After her first husband fell, Gwladys married Sir William ap Thomas of Raglan, bringing three Vaughan sons with her, Watkin, Roger and Thomas. Sir William’s heir was William Herbert, and so the Vaughan boys and the Herberts were half-brothers. Sir William ap Thomas had first married Elizabeth Berkeley, daughter of Sir John Bluet, and Tretower was among the houses he held.[[cite:rg-gg-wat]] That is how the place passed from the Picards, the Bluets and the Berkeleys to the Herberts, and from them about 1450 to Sir Roger.[[cite:g75-cadw-tretower-lb]]",
-        "## The Painted Cloth and the Boy With the Snake",
-        "That family story is told inside the court today. A painted cloth behind the high table shows four scenes from the Vaughans’ lives, from Agincourt in 1415 to the siege of Harlech in 1468, and a cupboard is painted with the Vaughan device, a boy with a snake around his neck.[[cite:hh-tret-cadw]] Some of the house’s own past survives in its walls: beech leaves were pressed into the plaster between the roof trusses of the first-floor hall in the north range, and traces of red paint still show on the roof timbers.[[cite:hh-tret-gatehouse]]",
-        "## A Home for the Poets",
-        "The Vaughans of Tretower and the Herberts of Raglan were among the foremost of the uchelwyr who stood for the house of York in Wales, and they were patrons of Guto’r Glyn.[[cite:t3b-guto-tretower]] Their kinsman Thomas ap Roger Vaughan of Hergest, Sir Roger’s brother, was mourned by Lewys Glyn Cothi, and Hergest became a home of the greatest Welsh poets of the fifteenth century, where the Red Book of Hergest was kept.[[cite:f12c-dwb-vaughan-hergest]]",
-        "## The Fair and Bright Coomb",
-        "The parish around the court has its own proud name. Some read Cwm-du as the black or gloomy vale, but the old people of the parish would not have it, and answered with a couplet: ‘Cam enwir ef Cwmdu, / Cwm gwyn yw’n cwyn ni’, it is wrongly called the vale of gloom, ours is a fair and bright coomb. The ancient name of the parish was Llanfihangel Tref Cerriau or Caerau, from its many fortifications, and some derive Cwm-du from Cwm De, the south vale.[[cite:t3b-morgan-cwmdu]] It is a fitting name for the valley of the tower, where a castle and a court still stand side by side.",
-    ],
-    cy=[
-        "## Llinach Dafydd Gam",
-        "Codwyd y llys a achubwyd yn 2010 gan deulu a gariai enw Agincourt gydag ef. Lladdwyd tad Syr Roger Vaughan, Roger Vaughan o Fredwardine, yn Agincourt, a’i fam oedd Gwladys, merch Dafydd Gam.[[cite:f12c-dwb-vaughan-hergest]] Wedi i’w gŵr cyntaf gwympo, priododd Gwladys â Syr William ap Thomas o Raglan, gan ddod â thri mab Vaughan gyda hi, Watcyn, Roger a Thomas. Etifedd Syr William oedd William Herbert, ac felly roedd bechgyn y Vaughaniaid a’r Herbertiaid yn hanner brodyr. Roedd Syr William ap Thomas wedi priodi gyntaf ag Elizabeth Berkeley, merch Syr John Bluet, ac roedd Tre-tŵr ymhlith y tai a ddaliai.[[cite:rg-gg-wat]] Dyna sut yr aeth y lle o’r Picardiaid, y Bluetiaid a’r Berkeleys i’r Herbertiaid, ac oddi wrthynt tua 1450 i Syr Roger.[[cite:g75-cadw-tretower-lb]]",
-        "## Y brethyn paentiedig a’r bachgen â’r sarff",
-        "Adroddir hanes y teulu hwnnw y tu mewn i’r llys heddiw. Dengys brethyn paentiedig y tu ôl i’r bwrdd uchel bedair golygfa o fywydau’r Vaughaniaid, o Agincourt yn 1415 hyd at warchae Harlech yn 1468, ac mae cwpwrdd wedi ei baentio ag arwydd y Vaughaniaid, bachgen â sarff am ei wddf.[[cite:hh-tret-cadw]] Goroesa peth o orffennol y tŷ ei hun yn ei furiau: gwasgwyd dail ffawydd i’r plastr rhwng cyplau to’r neuadd ar y llawr cyntaf yn y rhes ogleddol, a dangosir olion paent coch o hyd ar goed y to.[[cite:hh-tret-gatehouse]]",
-        "## Cartref i’r beirdd",
-        "Roedd Vaughaniaid Tre-tŵr a Herbertiaid Rhaglan ymhlith blaenaf yr uchelwyr a gefnogai dŷ Iorc yng Nghymru, ac roeddent yn noddwyr i Guto’r Glyn.[[cite:t3b-guto-tretower]] Galarwyd eu perthynas Thomas ap Roger Vaughan o Hergest, brawd Syr Roger, gan Lewys Glyn Cothi, a daeth Hergest yn gartref i feirdd mwyaf Cymru’r bymthegfed ganrif, lle y cedwid Llyfr Coch Hergest.[[cite:f12c-dwb-vaughan-hergest]]",
-        "## Y cwm gwyn",
-        "Mae gan y plwyf o amgylch y llys ei enw balch ei hun. Darllena rhai Cwm-du fel y cwm du neu dywyll, ond ni fynnai hen bobl y plwyf hynny, ac atebent â chwpled: ‘Cam enwir ef Cwmdu, / Cwm gwyn yw’n cwyn ni’. Hen enw’r plwyf oedd Llanfihangel Tref Cerriau neu Gaerau, oherwydd ei amddiffynfeydd lawer, ac mae rhai’n tarddu Cwm-du o Gwm De, y cwm deheuol.[[cite:t3b-morgan-cwmdu]] Mae’n enw addas i gwm y tŵr, lle saif castell a llys ochr yn ochr o hyd.",
-    ],
-)
-
 # ---------------------------------------------------------------- Saint Dyfrig
 ADD["event:Saint Dyfrig"] = dict(
     en=[

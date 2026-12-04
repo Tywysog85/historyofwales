@@ -1251,3 +1251,13 @@ T.update(T20); D.update(D20)
 T21 = {"story-coins.html": "Ancient Coins in Wales: British Gold, Roman Hoards, Hywel’s Penny"}
 D21 = {"story-coins.html": "Ancient coins found in Wales: the gold staters of the Britons, Roman hoards, Carausius and Allectus, and the one silver penny struck for Hywel Dda."}
 T.update(T21); D.update(D21)
+# Port Eynon: shown at position 5 with no clicks (Search Console, 4 Dec 2026)
+T22 = {"town-port-eynon.html": "Port Eynon, Gower: Smugglers, Culver Hole and the Salt House"}
+D22 = {"town-port-eynon.html": "John Lucas’s Salt House and its smugglers’ tales, with eight excise men watching the bay; Culver Hole, a medieval dovecote in the cliff; the 1916 lifeboat storm."}
+TC22 = {"town-port-eynon.html": "Port Eynon, Gŵyr: Smyglwyr, Culver Hole a’r Tŷ Halen"}
+DC22 = {"town-port-eynon.html": "Tŷ Halen John Lucas a straeon y smyglwyr, gydag wyth swyddog tollau’n gwylio’r bae; Culver Hole, colomendy canoloesol yn y clogwyn; a storm bad achub 1916. Hanes Porth Einon."}
+T.update(T22); D.update(D22); TC.update(TC22); DC.update(DC22)
+# Wallace: Bing position 8 with many showings and no clicks (4 Dec 2026)
+T23 = {"person-alfred-russel-wallace.html": "Alfred Russel Wallace: The Welshman Who Found Evolution"}
+D23 = {"person-alfred-russel-wallace.html": "Born at Usk in 1823, Wallace learnt his science in the Welsh hills, found natural selection on his own in the Malay islands, and was read beside Darwin in 1858."}
+T.update(T23); D.update(D23)

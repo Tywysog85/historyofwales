@@ -102,7 +102,8 @@ add("Q354820", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th ce
     ["legend-dragons.html"])
 add("Q5043840", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth", "Tywysogion Gwynedd, Llywelyn ab Iorwerth yn ôl pob tebyg", "early 13th century",
     "A stone castle high on a ridge above Llanuwchllyn, watching the way into Penllyn and Meirionnydd.",
-    "Castell carreg yn uchel ar grib uwchben Llanuwchllyn, yn gwylio’r ffordd i mewn i Benllyn a Meirionnydd.")
+    "Castell carreg yn uchel ar grib uwchben Llanuwchllyn, yn gwylio’r ffordd i mewn i Benllyn a Meirionnydd.",
+    ["place-carndochan-castle.html"])
 add("Q20592688", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth", "Tywysogion Gwynedd, Llywelyn ab Iorwerth yn ôl pob tebyg", "13th century",
     "A Welsh stone tower on a rocky motte near Trawsfynydd, beside the Roman road through the mountains.",
     "Tŵr carreg Cymreig ar fwnt creigiog ger Trawsfynydd, wrth ymyl y ffordd Rufeinig drwy’r mynyddoedd.")
@@ -220,7 +221,8 @@ add("Q38601344", "welsh", "Edwin, lord of Tegeingl (by tradition)", "Edwin, argl
     "Llys Edwin ger Llaneurgain: mae traddodiad Cymru’n gosod neuadd Edwin, arglwydd Tegeingl, ar y safle hwn.")
 add("Q13126908", "welsh", "The Welsh lords of Gwynllŵg", "Arglwyddi Cymreig Gwynllŵg", "13th century",
     "Castell Meredydd, a stone castle on a rocky ridge above Machen, held by the Welsh lords of Gwynllŵg.",
-    "Castell Meredydd, castell carreg ar grib greigiog uwchben Machen, a ddaliwyd gan arglwyddi Cymreig Gwynllŵg.")
+    "Castell Meredydd, castell carreg ar grib greigiog uwchben Machen, a ddaliwyd gan arglwyddi Cymreig Gwynllŵg.",
+    ["place-castell-machen.html"])
 add("Q9704504", "welsh", "Builder debated: perhaps the Welsh lords of Senghenydd, perhaps Gilbert de Clare", "Dadleuir pwy a’i cododd: arglwyddi Cymreig Senghenydd efallai, neu Gilbert de Clare", "1260s",
     "An unfinished stone castle on the ridge north of Cardiff, with D-shaped towers in the Welsh style.",
     "Castell carreg anorffenedig ar y grib i’r gogledd o Gaerdydd, gyda thyrau siâp D yn null Cymru.",
@@ -289,7 +291,7 @@ add("Q1985853", "crown", "Rebuilt for the Lord Edward, later Edward I", "Fe’i 
 add("Q12071213", "crown", "Probably William Rufus, inside a Roman fort", "Gwilym Goch yn ôl pob tebyg, o fewn caer Rufeinig", "1095",
     "In the Fourth Branch of the Mabinogi, Mur Castell here is the court of Lleu Llaw Gyffes, where Blodeuwedd lived.",
     "Ym Mhedwaredd Gainc y Mabinogi, Mur Castell yma yw llys Lleu Llaw Gyffes, lle bu Blodeuwedd yn byw.",
-    ["legend-blodeuwedd.html"])
+    ["place-tomenymur.html", "legend-blodeuwedd.html"])
 
 # ---- built by Norman and Marcher lords ----
 add("Q682601", "norman", "Gilbert de Clare, lord of Glamorgan", "Gilbert de Clare, arglwydd Morgannwg", "1268–1271",
@@ -370,7 +372,7 @@ add("Q2275648", "norman", "Hugh d’Avranches, Earl of Chester", "Hugh d’Avran
 add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     "Before the Normans came, Gruffudd ap Llywelyn, king of all Wales, had his court at Rhuddlan.",
     "Cyn i’r Normaniaid ddod, roedd gan Gruffudd ap Llywelyn, brenin Cymru gyfan, ei lys yn Rhuddlan.",
-    ["person-gruffudd-ap-llywelyn.html"])
+    ["place-twthill-castle.html", "person-gruffudd-ap-llywelyn.html"])
 add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarll Lincoln", "from 1282",
     "Built over the court of Dafydd ap Gruffudd, with a triple-towered gatehouse.",
     "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.",
@@ -411,14 +413,16 @@ add("Q8027762", "norman", "Wizo the Fleming", "Wizo’r Ffleming", "c. 1110",
     ["place-wiston-castle.html", "person-llywelyn-fawr.html"])
 add("Q5683760", "norman", "Norman and Flemish lords", "Arglwyddi Normanaidd a Ffleminaidd", "c. 1120",
     "Llywelyn ab Iorwerth burned the town in 1220, but the castle on its rock held.",
-    "Llosgodd Llywelyn ab Iorwerth y dref yn 1220, ond daliodd y castell ar ei graig.")
+    "Llosgodd Llywelyn ab Iorwerth y dref yn 1220, ond daliodd y castell ar ei graig.",
+    ["place-haverfordwest-castle.html"])
 add("Q6965584", "norman", "Norman lords of Narberth", "Arglwyddi Normanaidd Arberth", "13th century",
     "Arberth was the chief court of Pwyll, Prince of Dyfed, in the First Branch of the Mabinogi.",
-    "Arberth oedd prif lys Pwyll, Pendefig Dyfed, ym Mhedair Cainc y Mabinogi, yn y Gainc Gyntaf.")
+    "Arberth oedd prif lys Pwyll, Pendefig Dyfed, ym Mhedair Cainc y Mabinogi, yn y Gainc Gyntaf.",
+    ["place-narberth-castle.html"])
 add("Q7699534", "norman", "Norman lords of Pembroke", "Arglwyddi Normanaidd Penfro", "13th century",
     "In 1471 Jasper Tudor and the young Harri Tudur escaped from Tenby by sea to Brittany.",
     "Yn 1471 dihangodd Siasbar Tudur a Harri Tudur ifanc o Ddinbych-y-pysgod ar y môr i Lydaw.",
-    ["person-harri-tudur.html"])
+    ["place-tenby-castle.html", "person-harri-tudur.html"])
 add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
     "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.", ["place-picton-castle.html"])
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
@@ -434,7 +438,7 @@ add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     "One of the Three Castles of Gwent, by the Monnow, with a round keep.", "Un o Dri Chastell Gwent, ger afon Mynwy, gyda gorthwr crwn.",
     ["place-skenfrith-castle.html", "place-grosmont-castle.html", "place-white-castle.html"])
 add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "", ["place-abergavenny-castle.html", "battle-abergavenny.html"])
-add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "")
+add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "", ["place-usk-castle.html"])
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
     "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.")
@@ -454,7 +458,7 @@ add("Q17741518", "norman", "The de la Roche family", "Teulu de la Roche", "late 
     "Castell bach tŵr crwn ar glogwyn uwchben Daugleddau, rhan uchaf Aberdaugleddau.",
     ["place-benton-castle.html"])
 add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th century",
-    "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.")
+    "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.", ["place-tretower.html"])
 add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
@@ -478,7 +482,12 @@ add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
 add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
 add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
-    "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.")
+    "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.",
+    ["place-castell-dinas-talgarth.html"])
+add("Q5150338", "norman", "Norman lords of Elfael; repaired by 1144", "Arglwyddi Normanaidd Elfael; fe’i hatgyweiriwyd erbyn 1144", "by 1144",
+    "The chief castle of Upper Elfael, burned by the Lord Rhys in 1196 and held by the Cymry under Gwallter ab Einion Clud from 1215.",
+    "Prif gastell Elfael Uwch Mynydd, a losgwyd gan yr Arglwydd Rhys yn 1196 ac a ddaliwyd gan y Cymry dan Wallter ab Einion Clud o 1215.",
+    ["place-colwyn-castle.html", "battle-radnor.html", "person-yr-arglwydd-rhys.html"])
 add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
     "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
@@ -493,6 +502,10 @@ add("Q4185855", "norman", "The lords of Gower", "Arglwyddi Gŵyr", "13th century
 add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval ruins", "William Burges i Ardalydd Bute, ar adfeilion canoloesol", "1875–1891",
     "A fairytale castle in the beech woods above Taff’s Well.", "Castell tylwyth teg yn y coed ffawydd uwchben Ffynnon Taf.",
     ["place-castell-coch.html"])
+add("Q7083449", "later", "The Bassett family", "Teulu Bassett", "c. 1300",
+    "A medieval manor house by the river Thaw, rebuilt by the Bassetts with a gatehouse of 1586 and a three-storey porch of 1600.",
+    "Maenordy canoloesol ger afon Ddawen, a ailgodwyd gan y Bassettiaid gyda phorthdy 1586 a phorth tri llawr 1600.",
+    ["place-old-beaupre-castle.html"])
 
 add("Q3402621", "later", "Thomas Hopper for George Hay Dawkins-Pennant", "Thomas Hopper i George Hay Dawkins-Pennant", "1820–1837",
     "A neo-Norman castle built on the wealth of the Penrhyn slate quarry. Inside is a bed carved from slate.",

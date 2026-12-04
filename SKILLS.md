@@ -79,6 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 - **Share and read-on box after long reads (4 Dec 2026):** `story_end_box()` in `build.py` goes straight after the last paragraph (before the sources) with `<!--read-next-->` in front so the cards never count as words; `share_row()` gives a Facebook sharer link (`.fb-share`, site.js swaps in the canonical address so Cymraeg pages share the Cymraeg one) beside the site's own `data-share` button. Don't reuse class `share-row`: the hero's Share button already has it.
+- **Commons picture names when the API says "too many requests" (4 Dec 2026):** retry `api.php?action=query&list=categorymembers&cmtitle=Category:<Castle>&cmtype=file` (or `list=search&srnamespace=6`) with a 30-second wait between tries; read author/licence from `File:<name>?action=raw`. geograph.org.uk shows a security check from the cloud. Files that still 429 on download go to the PC `photos` job.
+- **Welsh page showing to English searchers** (4 Dec): Google may rank the `/cy/` twin for an English query (Port Eynon, position 5, 0 clicks). hreflang was already right; fix is a `TC`/`DC` title in `src/seo_gsc.py` that leads with the name people type and a hook. Read Search Console Pages.csv for `/cy/` rows with many showings.
 ### PC alert to chat (4 Dec 2026)
 A PC job reaches Ifan in chat with no email: force-push a text file to its own branch (`pc-alerts`, never main); the hourly cloud check reads it with `git fetch origin pc-alerts` and `git show FETCH_HEAD:<file>`, with a state file so each alert is told once.
 ### Growing saint pages to ten minutes (4 Dec 2026)
