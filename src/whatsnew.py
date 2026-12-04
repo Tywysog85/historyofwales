@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-03", "Cymraeg and Hebrew: the scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a’u gosododd ochr yn ochr",
+     "A new long read in English and Cymraeg: Dr John Davies of Mallwyd, who called Cymraeg ‘almost Hebrew’ in 1621, Charles Edwards, who heard the prophets speaking Welsh in 1675, and Henry Rowlands’s Comparative Table of 1723, with their own word pairs, from bara and barah to drwg, drwg, and the great grammarian Sir John Morris-Jones, who took up the question again in 1900.",
+     "Erthygl newydd yn Saesneg a Chymraeg: Dr John Davies o Fallwyd, a alwodd y Gymraeg ‘bron yn Hebraeg’ yn 1621, Charles Edwards, a glywodd y proffwydi’n siarad Cymraeg yn 1675, a Thabl Cymharol Henry Rowlands yn 1723, gyda’u parau o eiriau eu hunain, o bara a barah i drwg, drwg, a’r gramadegydd mawr Syr John Morris-Jones, a gododd y cwestiwn eto yn 1900.",
+     "story-welsh-and-hebrew.html"),
     ("2026-12-03", "Archives and Sources: where the history of Wales is kept", "Archifau a Ffynonellau: ble cedwir hanes Cymru",
      "A new page gathers the places that keep the sources of Welsh history: the National Library and its Hengwrt and Peniarth books, the Red Book of Hergest in Oxford, Glyndŵr’s Pennal Letter in Paris, the record offices, Amgueddfa Cymru, Cadw and Coflein, and the archives of the Cymry in Pennsylvania and Patagonia, each linked to its story here.",
      "Mae tudalen newydd yn casglu’r lleoedd sy’n cadw ffynonellau hanes Cymru: y Llyfrgell Genedlaethol a llyfrau Hengwrt a Pheniarth, Llyfr Coch Hergest yn Rhydychen, Llythyr Pennal Glyndŵr ym Mharis, yr archifdai, Amgueddfa Cymru, Cadw a Coflein, ac archifau’r Cymry ym Mhensylfania a Phatagonia, pob un â dolen i’w hanes yma.",
