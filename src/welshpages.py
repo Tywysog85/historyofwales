@@ -366,6 +366,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         cy = cy.replace(lang_boot, boot_cy, 1).replace(lang_js, SWITCH_JS, 1)
         cy = re.sub(r'<link rel="canonical" href="[^"]*">\n', lambda m: f'<link rel="canonical" href="{cy_url}">\n' + alt, cy, count=1)
         cy = re.sub(r'<meta property="og:image:alt" content="[^"]*">', lambda m: f'<meta property="og:image:alt" content="{_html.escape(title)}">', cy, count=1)
+        cy = re.sub(r'<meta name="twitter:image:alt" content="[^"]*">', lambda m: f'<meta name="twitter:image:alt" content="{_html.escape(title)}">', cy, count=1)   # in Cymraeg too (site review, 4 Dec 2026)
         if name == "index.html":  # the home page's own entry in the structured data (the site-wide entries stay as they are)
             cy = cy.replace(f'"@id":"{base_url}#webpage","url":"{base_url}","name":"History of Wales · Hanes Cymru"',
                             f'"@id":"{cy_url}#webpage","url":"{cy_url}","name":"Hanes Cymru · History of Wales"', 1)
@@ -431,7 +432,8 @@ def _year_cy(en_title, desc_cy=""):
 def _set_title(doc, title):
     doc = re.sub(r"<title>.*?</title>", lambda m: f"<title>{_html.escape(title, quote=False)}</title>", doc, count=1, flags=re.S)
     doc = re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{_html.escape(title)}">', doc, count=1)
-    return re.sub(r'<meta property="og:image:alt" content="[^"]*">', lambda m: f'<meta property="og:image:alt" content="{_html.escape(title)}">', doc, count=1)
+    doc = re.sub(r'<meta property="og:image:alt" content="[^"]*">', lambda m: f'<meta property="og:image:alt" content="{_html.escape(title)}">', doc, count=1)
+    return re.sub(r'<meta name="twitter:image:alt" content="[^"]*">', lambda m: f'<meta name="twitter:image:alt" content="{_html.escape(title)}">', doc, count=1)
 
 
 def _unique_titles(out, tidy_title):

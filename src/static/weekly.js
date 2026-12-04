@@ -32,6 +32,11 @@
   function pad(n) { return ("0" + n).slice(-2); }
   function iso(dt) { return dt.getFullYear() + "-" + pad(dt.getMonth() + 1) + "-" + pad(dt.getDate()); }
   function mondayOf(dt) { var x = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate()); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; }
+  /* the date in Wales (UK time), whatever the visitor's own clock zone, so everyone gets the same quiz week and it changes at UK Monday
+     midnight, summer time included (site review, 4 Dec 2026); a browser without time zone data uses its own date */
+  function ukYMD() { var n = new Date(); try { var o = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(n).forEach(function (x) { o[x.type] = x.value; }); if (o.year) return [+o.year, +o.month, +o.day]; } catch (e) {} return [n.getFullYear(), n.getMonth() + 1, n.getDate()]; }
+  function ukKey(off) { var p = ukYMD(); return new Date(Date.UTC(p[0], p[1] - 1, p[2] + (off || 0))).toISOString().slice(0, 10); }
+  function ukToday() { var p = ukYMD(); return new Date(p[0], p[1] - 1, p[2]); }
   function parse(k) { var p = k.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
   function dayLabel(dt, year) { return dt.getDate() + " " + (cy() ? MON_CY : MON_EN)[dt.getMonth()] + (year ? " " + dt.getFullYear() : ""); }
   function weekLabel(k) {
@@ -55,7 +60,7 @@
   function get(url) { return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }
 
   function init() {
-  THIS = NOWWK = iso(mondayOf(new Date()));
+  THIS = NOWWK = iso(mondayOf(ukToday()));
   get("quiz/index.json").then(function (ix) {
     INDEX = ix.weeks || [];
     if (!LB && ix.lb) LB = ix.lb;
@@ -73,7 +78,7 @@
   init();
   /* a tab left open over Monday midnight: when it is looked at again (or the hour comes), the new week loads, unless a
      quiz is being played, which finishes and is kept under its own week (site check 27 Nov 2026) */
-  function rollover() { if (!PLAYING && NOWWK && iso(mondayOf(new Date())) !== NOWWK) init(); }
+  function rollover() { if (!PLAYING && NOWWK && iso(mondayOf(ukToday())) !== NOWWK) init(); }
   d.addEventListener("visibilitychange", function () { if (!d.hidden) rollover(); });
   setInterval(rollover, 60e3);
 

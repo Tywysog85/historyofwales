@@ -405,7 +405,9 @@
       window.print();
     } else if (b.id === "vp-copy") {
       var done = function () { b.textContent = T("Link copied", "Dolen wedi’i chopïo"); };
-      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, function () {}); else done();
+      /* copying refused (site review, 4 Dec 2026): the link shows, selected, to copy by hand */
+      var hand = function () { var i = document.createElement("input"); i.type = "text"; i.readOnly = true; i.value = location.href; i.style.cssText = "display:block;width:100%;margin-top:.4rem;font:inherit"; i.setAttribute("aria-label", T("Link to this plan", "Dolen i’r cynllun hwn")); b.parentNode.insertBefore(i, b.nextSibling); i.focus(); i.select(); b.textContent = T("Copy the link below", "Copïwch y ddolen isod"); };
+      try { if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, hand); else hand(); } catch (e) { hand(); }
     }
   });
   outEl.addEventListener("submit", function (ev) {
