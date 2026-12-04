@@ -74,18 +74,36 @@
     ".sx-start{margin:.2rem 0 .4rem;padding:.3rem 0 .4rem;border-bottom:1px solid var(--line)}.sx-start .sx-h{padding:.4rem .8rem 0;margin-bottom:.2rem}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
+  /* Two steps (site review, 4 Dec 2026, item 13): search-core.json (every title, address and kind, about a third of the
+     words) comes first and search works on titles at once; search-text.json (the descriptions) follows straight after, and
+     the results shown are worked out again when it arrives. search.json still holds everything in one file. */
+  var loading = null, full = null;
+  function prep(x) {
+    x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
+  }
+  function get(u) { return fetch(u).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }); }
   function load() {
     if (data) return Promise.resolve(data);
-    return fetch("search.json").then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }).then(function (d) {
+    if (loading) return loading;
+    loading = get("search-core.json").then(function (rows) {
       var v = {}; tv = {};
+      var d = rows.map(function (r) { var x = { k: r[0], t: r[1], c: r[2], u: r[3], y: r[4], e: r[5], b: ["", ""] }; if (r[6]) x.w = r[6]; if (r[7]) x.a = r[7]; return x; });
       d.forEach(function (x) {
-        x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
+        prep(x);
         x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
         x.tt = [" " + plain(x.t) + " ", " " + plain(x.c) + " "];
         (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv[w] = 1; });
       });
-      vocab = Object.keys(v); data = d; return d;
-    });
+      vocab = Object.keys(v); data = d;
+      full = get("search-text.json").then(function (bs) {
+        if (bs.length === d.length) d.forEach(function (x, i) { x.b = bs[i]; prep(x); });
+        /* the descriptions are in: show the results again, unless the reader has moved into them */
+        if (box && !box.hidden && box.querySelector("input").value.trim() && document.activeElement === box.querySelector("input")) render(true);
+        return d;
+      }, function () { return d; });
+      return d;
+    }, function (er) { loading = null; throw er; });
+    return loading;
   }
   var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4, text: 2, book: 2 };
   var WB = {};
@@ -329,12 +347,13 @@
   function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
   /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */
   window.HCsearch = {
-    find: function (q) { return load().then(function () { return search(q); }); },
+    find: function (q) { return load().then(function () { return full; }).then(function () { return search(q); }); },
     open: function (q) { open(); if (q) box.querySelector("input").value = q; },
     kind: function (k) { return KIND[k] ? T(KIND[k][0], KIND[k][1]) : ""; },
     href: href, esc: esc, T: T
   };
   document.addEventListener("click", function (ev) { if (ev.target.closest("[data-search]")) open(); });
+  document.addEventListener("pointerdown", function (ev) { if (ev.target.closest && ev.target.closest("[data-search]")) load().catch(function () {}); }, { passive: true });   // a head start before the click
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !ev.metaKey && !ev.ctrlKey) { ev.preventDefault(); open(); }
   });

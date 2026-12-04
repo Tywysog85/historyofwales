@@ -1655,3 +1655,10 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .shop-buy{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:.7rem!important}
 .shop-buy b{font-family:var(--f-display);font-weight:400;font-size:1.3rem;color:var(--ink)}
 .shop-buy .btn{padding:.45rem 1rem;font-size:.85rem}
+/* What's new: the list of older pages, one for each half month (site review, 4 Dec 2026) */
+.wn-arch { margin: 2rem 0 1rem }
+.wn-arch ul { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: .6rem }
+.wn-arch li { border: 1px solid var(--edge); border-left: 4px solid var(--dragon, #e2453d); border-radius: 10px; padding: .6rem .8rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem }
+.wn-arch a { color: var(--ink); font-weight: 600 }
+.wn-arch a[aria-current] { text-decoration: none }
+.wn-arch span { color: var(--muted); font-size: .9rem }

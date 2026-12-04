@@ -105,3 +105,14 @@ html.cy .otd-day.is-today h3::after { content: "Heddiw" }
 .otd-row.pbg .otd-ic { background: rgba(12,15,22,.42); box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px) }
 .otd-row.pbg .otd-txt p:last-child { color: rgba(255,255,255,.86) }
 .otd-year.pbg, html body .otd-year { border-color: rgba(232,198,90,.45) }
+/* ---------- On this day: the year page's month cards (onthisday.html; site review, 4 Dec 2026: one page per month) ---------- */
+.otd-mcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; align-items: stretch }
+.otd-mcard { display: flex; flex-direction: column; gap: .6rem; border: 1px solid var(--edge); border-left: 4px solid var(--dragon, #e2453d); border-radius: var(--r, 16px); background: var(--card); padding: 1.1rem 1.2rem 1.2rem; scroll-margin-top: 6rem }
+.otd-mcard h2 { margin: 0 }
+.otd-mcard h2 a { color: var(--ink); text-decoration: none }
+.otd-mn { margin: 0; font: 600 .78rem var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+.otd-taste { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; flex: 1 }
+.otd-taste a { color: var(--ink); text-decoration: none; font-size: .95rem; line-height: 1.45 }
+.otd-taste a:hover b, .otd-taste a:focus-visible b { text-decoration: underline }
+.otd-taste b { display: block; font: 600 .74rem var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.otd-mcard .btn { align-self: flex-start }

@@ -155,7 +155,7 @@ def event_page(i, ev):
     meta = [f'<span>{bi(date_label(ev), date_label(ev, True))}</span>', f'<a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>']
     if ev[4]:
         m, d = int(ev[4][:2]), int(ev[4][3:])
-        meta.append(f'<a href="onthisday.html#d-{ev[4]}">{bi(f"On this day: {d} {MONTHS[m - 1][0]}", f"Ar y dydd hwn: {d} {MONTHS[m - 1][1]}")}</a>')
+        meta.append(f'<a href="onthisday-{MONTHS[m - 1][0].lower()}.html#d-{ev[4]}">{bi(f"On this day: {d} {MONTHS[m - 1][0]}", f"Ar y dydd hwn: {d} {MONTHS[m - 1][1]}")}</a>')
     if place:
         meta.append(f'<a href="place-{place["id"]}.html">{bi(place["en"], place["cy"])}</a>')
     meta.append(f'<a href="timeline.html#ev-{i}">{bi("On the timeline", "Ar y llinell amser")}</a>')

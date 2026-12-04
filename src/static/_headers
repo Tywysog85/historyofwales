@@ -68,3 +68,9 @@
 # the site search list: kept an hour, then refreshed in the background (outside review, 25 Nov 2026)
 /search.json
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/search-core.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/search-text.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
