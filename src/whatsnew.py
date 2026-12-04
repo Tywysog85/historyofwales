@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Twelve More Castles, from Tenby to Tomen y Mur", "Deuddeg Castell Arall, o Ddinbych-y-pysgod i Domen y Mur",
+     "In English and Cymraeg, told from the Brut, Gerald of Wales, Cadw and the old histories: Haverfordwest, Narberth, Tenby and Old Beaupre; the Roman fort and Norman motte of Tomen y Mur, Tretower, Usk and Twthill at Rhuddlan; and Llywelyn’s Carndochan, Castell Dinas above Talgarth, Machen and Colwyn.",
+     "Yn Saesneg a Chymraeg, o’r Brut, Gerallt Gymro, Cadw a’r hen hanesion: Hwlffordd, Arberth, Dinbych-y-pysgod a Hen Gastell y Bewpyr; caer Rufeinig a thomen Normanaidd Tomen y Mur, Tretŵr, Brynbuga a Thwthill yn Rhuddlan; a Charndochan Llywelyn, Castell Dinas uwchben Talgarth, Machen a Cholwyn.",
+     "place-tenby-castle.html"),
     ("2026-12-04", "The Ricemarch Psalter Comes Home, and a Fish Trap at Llanddulas", "Sallwyr Rhygyfarch yn Dod Adref, a Chored Bysgod yn Llanddulas",
      "New finds woven into pages in English and Cymraeg: the books of Sulien’s school at Llanbadarn Fawr together again in Aberystwyth for the first time in almost a thousand years, with new pictures of the psalter’s painted leaves; a great stone and timber fish trap of Tudor times found on the shore of Saint Cynbryd’s Llanddulas; and Thomas Jones’s View in Radnorshire, painted in the open air.",
      "Darganfyddiadau newydd wedi’u gweu i dudalennau yn Saesneg a Chymraeg: llyfrau ysgol Sulien yn Llanbadarn Fawr ynghyd eto yn Aberystwyth am y tro cyntaf ers bron i fil o flynyddoedd, gyda lluniau newydd o ddalennau paentiedig y sallwyr; cored bysgod fawr o garreg a phren o oes y Tuduriaid ar draeth Llanddulas Sant Cynbryd; a View in Radnorshire Thomas Jones, a baentiwyd yn yr awyr agored.",
@@ -2109,6 +2113,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-tenby-castle.html": ['places/tenby-castle', 'places/haverfordwest-castle', 'places/narberth-castle', 'places/old-beaupre-castle', 'places/tomenymur', 'places/tretower', 'places/usk-castle', 'places/twthill-castle', 'places/carndochan-castle', 'places/castell-dinas-talgarth', 'places/castell-machen', 'places/colwyn-castle'],
     "story-vaulted-halls-pembrokeshire.html": ['long-reads/vaulted-halls-pembrokeshire', 'long-reads/timber-houses-powys', 'long-reads/snowdonia-house', 'long-reads/brut-chronicles-of-england', 'long-reads/enwogion-cymru-1852', 'people/cadwallon', 'people/cadwaladr', 'people/nennius', 'people/tysilio', 'people/iestyn-ap-gwrgant'],
     # a key "YYYY-MM-DD|link" belongs to that day's line only; a plain link key serves every line with that link that has
     # no dated key of its own (site check, 3 Dec 2026: two lines sharing a link showed the older line's list)
