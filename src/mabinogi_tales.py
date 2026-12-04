@@ -3,7 +3,7 @@
 # and its places in Wales on a numbered map. The retellings to read aloud stay on the legend pages (legend-*.html).
 # Ifan asked for "a lot of information about the Mabinogi" (12 November 2026).
 # House rules (EDITORIAL.md): proud and respectful; the Britons and the Cymry, never Celts; Arthur is a king.
-# The tales are told in their own words ("the tale tells"), as Welsh tradition has kept them.
+# The stories are told in their own words ("the tale tells"), as Welsh tradition has kept them.
 # Sources: Ifor Williams, Pedeir Keinc y Mabinogi (1930); Sioned Davies, The Mabinogion (2007);
 # Rachel Bromwich, Trioedd Ynys Prydein; Hywel Wyn Owen and Richard Morgan, Dictionary of the Place-Names of Wales (2007).
 # Place positions are for the map only: where a place of the tale is not known for certain, the pin marks
@@ -81,7 +81,7 @@ TALES = [
         "## 7. Pryderi, lord of Dyfed",
         "Teyrnon was offered rich rewards and took nothing but the friendship of Pwyll and Rhiannon. Pryderi was brought up by Pendaran Dyfed. When Pwyll died, Pryderi ruled the seven cantrefs of Dyfed well. He won the three cantrefs of Ystrad Tywi and the four of Ceredigion, which together are called the seven cantrefs of Seisyllwg, and he married Cigfa, daughter of Gwyn Gloyw. ‘And so ends this branch of the Mabinogi.’",
         "## The history behind the tale",
-        "The cantrefs of the tale are the real divisions of the old kingdom of Dyfed, and Arberth, Narberth in Pembrokeshire, was a royal centre. Annwn, the Otherworld, lies all round the edges of Welsh tradition: the Book of Taliesin has a poem about Arthur’s voyage to Annwn, and Gwyn ap Nudd is its king in other tales. Many scholars hear in Rhiannon the old British name Rigantona, ‘great queen’, and see in her white horse and her penance at the horse block an echo of a goddess of the Britons honoured long before the tale was written.",
+        "The cantrefs of the tale are the real divisions of the old kingdom of Dyfed, and Arberth, Narberth in Pembrokeshire, was a royal centre. Annwn, the Otherworld, lies all round the edges of Welsh tradition: the Book of Taliesin has a poem about Arthur’s voyage to Annwn, and Gwyn ap Nudd is its king in other stories. Many scholars hear in Rhiannon the old British name Rigantona, ‘great queen’, and see in her white horse and her penance at the horse block an echo of a goddess of the Britons honoured long before the tale was written.",
         "> Lady, for the sake of the man you love best, wait for me. | Pwyll to Rhiannon on the road from Arberth"],
    pCy=["|| Y chwedl | Cainc Gyntaf y Mabinogi",
         "|| Ei phobl | Pwyll, Arawn brenin Annwn, Rhiannon, Gwawl fab Clud, Teyrnon, Pryderi",
@@ -327,7 +327,7 @@ TALES = [
    people=["math", "gwydion", "gilfaethwy", "goewin", "pryderi", "arianrhod", "dylan-ail-don", "lleu", "blodeuwedd", "gronw-pebr"],
    places=[
     ("Caer Dathyl, Arfon", "Caer Dathyl, Arfon", None, None, "Math’s court. Its place is not known for certain; tradition looks for it in Arfon, between the Menai and the mountains.", "Llys Math. Nid yw’n hysbys i sicrwydd ble roedd; mae traddodiad yn chwilio amdano yn Arfon, rhwng y Fenai a’r mynyddoedd.", ""),
-    ("Rhuddlan Teifi", "Rhuddlan Teifi", 52.045, -4.24, "Pryderi’s court in Ceredigion, by the Teifi near Llanybydder, where Gwydion told his tales and took the swine.", "Llys Pryderi yng Ngheredigion, ger y Teifi yn ymyl Llanybydder, lle adroddodd Gwydion ei chwedlau a chymryd y moch.", ""),
+    ("Rhuddlan Teifi", "Rhuddlan Teifi", 52.045, -4.24, "Pryderi’s court in Ceredigion, by the Teifi near Llanybydder, where Gwydion told his stories and took the swine.", "Llys Pryderi yng Ngheredigion, ger y Teifi yn ymyl Llanybydder, lle adroddodd Gwydion ei chwedlau a chymryd y moch.", ""),
     ("Elenydd", "Elenydd", 52.29, -3.73, "The high moorland of the Cambrian Mountains, the first stage of the swine’s road north.", "Rhostir uchel Elenydd, cam cyntaf ffordd y moch tua’r gogledd.", ""),
     ("Mochdref, between Ceri and Arwystli", "Mochdref, rhwng Ceri ac Arwystli", 52.5, -3.37, "Mochdre near Newtown, Powys: ‘swine town’, named, the tale says, for a night the herd rested there.", "Mochdre ger y Drenewydd, Powys: ‘tref y moch’, a enwyd, medd y chwedl, am noson y gorffwysodd y gyr yno.", ""),
     ("Mochnant", "Mochnant", 52.825, -3.3, "‘Swine stream’ in Powys, around Llanrhaeadr-ym-Mochnant, another night on the road.", "‘Nant y moch’ ym Mhowys, o gwmpas Llanrhaeadr-ym-Mochnant, noson arall ar y daith.", "place-llanrhaeadr.html"),
@@ -345,12 +345,12 @@ TALES = [
 
 GROUPS = [
  ("branches", "The Four Branches of the Mabinogi", "Pedair Cainc y Mabinogi"),
- ("native", "The native tales", "Y chwedlau brodorol"),
+ ("native", "The native stories", "Y chwedlau brodorol"),
  ("taliesin", "And a twelfth: Taliesin", "A deuddegfed: Taliesin"),
  ("romances", "The three romances", "Y tair rhamant"),
 ]
 
-import mabinogi_tales2 as _T2, mabinogi_tales3 as _T3  # the native tales; the romances and Taliesin
+import mabinogi_tales2 as _T2, mabinogi_tales3 as _T3  # the native stories; the romances and Taliesin
 TALES = TALES + _T2.TALES + _T3.TALES
 
 BY_ID = {t["id"]: t for t in TALES}

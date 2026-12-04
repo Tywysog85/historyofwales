@@ -30,7 +30,7 @@ PLACES = {
  "aberfan": ("Aberfan", "the mouth of the Fan brook", "aber nant Fan"),
  "senedd": ("Y Senedd", "the parliament (senedd, from the Latin senatus)", "y senedd (o’r Lladin senatus)"),
  "brynceliddu": ("Bryn Celli Ddu", "the mound in the dark grove", "y bryn yn y gelli dywyll"),
- "mold": ("Bryn yr Ellyllon", "the hill of the goblins (ellyllon), for the old tales of a figure in gold seen there",
+ "mold": ("Bryn yr Ellyllon", "the hill of the goblins (ellyllon), for the old stories of a figure in gold seen there",
           "bryn yr ellyllon, am yr hen hanesion am ffigur mewn aur a welwyd yno"),
  "cerrigbach": ("Llyn Cerrig Bach", "the lake of the little stones", "llyn y cerrig bach"),
  "caerleon": ("Caerllion", "the fort of the legions", "caer y llengoedd"),

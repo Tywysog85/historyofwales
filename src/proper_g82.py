@@ -57,7 +57,7 @@ CITES["g82-wcd-march"] = dict(short=("A Welsh Classical Dictionary", "A Welsh Cl
     url="https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000", lang="en")
 CITES["g82-camelot-tristan"] = dict(short=("The Camelot Project", "The Camelot Project"), t="Tristan and Isolt",
     by=("N. M. Heckel, The Camelot Project, Robbins Library, University of Rochester", "N. M. Heckel, The Camelot Project, Llyfrgell Robbins, Prifysgol Rochester"),
-    note=("Tristan and Isolt’s conflict of love and loyalty is one of the classic tales of Western literature; Tristan is the heroic nephew of King Mark of Cornwall; the earliest direct mentions of the characters are found in Celtic material, among them the Welsh Triads.",
+    note=("Tristan and Isolt’s conflict of love and loyalty is one of the classic stories of Western literature; Tristan is the heroic nephew of King Mark of Cornwall; the earliest direct mentions of the characters are found in Celtic material, among them the Welsh Triads.",
           "Mae gwrthdaro cariad a theyrngarwch Tristan ac Isolt yn un o chwedlau clasurol llenyddiaeth y Gorllewin; Tristan yw nai arwrol y Brenin Mark o Gernyw; ceir y cyfeiriadau uniongyrchol cynharaf at y cymeriadau mewn deunydd Celtaidd, yn eu plith y Trioedd Cymraeg."),
     url="https://d.lib.rochester.edu/camelot/theme/tristanisolt.html", lang="en")
 CITES["g82-wcd-drudwas"] = dict(short=("A Welsh Classical Dictionary", "A Welsh Classical Dictionary"), t="Drudwas ap Tryffin",

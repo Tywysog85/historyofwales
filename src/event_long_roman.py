@@ -937,7 +937,7 @@ LONG["The fort of Segontium"] = dict(
         "Around the fort grew a settlement of traders and, in time, the families of soldiers, with a bathhouse, a guest house and a temple to the god Mithras.[[cite:g37-cadw-segontium-more]]",
         "!! walls",
         "## Elen of the hosts",
-        "When the Romans had gone, the Welsh remembered Segontium as Caer Seint, and they made it the setting of one of their finest tales. In Breuddwyd Macsen Wledig, the Dream of Macsen, the emperor of Rome dreams of a maiden in a far-off land, and his messengers find her in the fort at the mouth of the Seiont. She is Elen, and Macsen comes to Britain to marry her.[[cite:g44-guest-macsen,g23-lloyd-arfon]]",
+        "When the Romans had gone, the Welsh remembered Segontium as Caer Seint, and they made it the setting of one of their finest stories. In Breuddwyd Macsen Wledig, the Dream of Macsen, the emperor of Rome dreams of a maiden in a far-off land, and his messengers find her in the fort at the mouth of the Seiont. She is Elen, and Macsen comes to Britain to marry her.[[cite:g44-guest-macsen,g23-lloyd-arfon]]",
         "The Historia Brittonum tells of the tomb of Constantius, father of Constantine the Great, near Cair Segont. The old parish church of Caernarfon, Llanbeblig, is named after Peblig, who Welsh tradition holds was the son of Macsen and Elen, and who is esteemed its founder.[[cite:g37-hb,g44-bg-peblig]]",
         "## Segontium today",
         "The foundations of the fort’s buildings lie open on the hill above Caernarfon today, in the care of Cadw. Below them, at the mouth of the Seiont, Edward I built Caernarfon Castle long after the Romans had gone.[[cite:sl-cadw-segontium,g37-museum-segontium]]",

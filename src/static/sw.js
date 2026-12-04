@@ -10,13 +10,42 @@ const PAGES = "history-of-wales-v9";
 const FILES = "history-of-wales-files-1";
 const MAX_PAGES = 300; // pages kept for reading offline
 const MAX_FILES = 600; // oldest files are dropped past this, so the cache never grows without end
+// Big files (the 3D models: recon/<id>/model-data.N.txt, about 20 MB each; .glb, .gz, .bin) are counted by size, not by number
+// (site review, 4 Dec 2026, item 22): they go in a cache of their own that keeps at most BIG_BUDGET bytes, oldest dropped first,
+// never one file over BIG_ONE, and nothing new at all once the browser says the site's storage is over half full.
+const BIG = "history-of-wales-big-1";
+const BIG_BUDGET = 250e6; // about three of Ifan's 3D models
+const BIG_ONE = 60e6;
+const BIG_MIN = 2e6; // any file this size or larger counts as big, whatever its name
+const BIG_NAME = /(?:\/recon\/[^/]+\/[a-z-]+-data\.\d+\.txt|\.glb|\.gz|\.bin)$/i;
 const ASSET = /\.(?:webp|jpe?g|png|gif|svg|ico|glb|gz|woff2?|css|js|webmanifest)$/i;
 
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["./", "./cy/"]))); });
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== PAGES && k !== FILES).map((k) => caches.delete(k)))));
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== PAGES && k !== FILES && k !== BIG).map((k) => caches.delete(k))))
+    // big files kept under the older rule (counted by number) leave the ordinary cache; the next visit keeps them by size
+    .then(() => caches.open(FILES)).then((c) => c.keys().then((ks) => Promise.all(ks.filter((k) => BIG_NAME.test(new URL(k.url).pathname)).map((k) => c.delete(k))))));
   self.clients.claim();
 });
+
+// A big file: measured, stored with its size beside it (x-hw-size), then the oldest go until the total is under BIG_BUDGET.
+function keepBig(req, res) {
+  if (+res.headers.get("content-length") > BIG_ONE) return Promise.resolve();
+  const copy = res.clone();
+  const room = navigator.storage && navigator.storage.estimate ? navigator.storage.estimate().then((q) => !q.quota || q.usage < q.quota / 2) : Promise.resolve(true);
+  return room.then((ok) => ok && copy.blob().then((b) => {
+    if (b.size > BIG_ONE) return;
+    const h = new Headers(copy.headers); h.set("x-hw-size", String(b.size));
+    return caches.open(BIG).then((c) => c.put(req, new Response(b, { status: 200, headers: h })).then(() => c.keys()).then((ks) =>
+      Promise.all(ks.map((k) => c.match(k).then((r) => [k, r ? +r.headers.get("x-hw-size") || 0 : 0]))).then((rows) => {
+        let total = rows.reduce((t, r) => t + r[1], 0);
+        const drop = [];
+        for (const r of rows) { if (total <= BIG_BUDGET) break; total -= r[1]; drop.push(c.delete(r[0])); }
+        return Promise.all(drop);
+      })));
+  })).catch(() => {}); // storage full or refused: the file still shows, it just isn't kept
+}
+function isBig(url, res) { return BIG_NAME.test(url.pathname) || +((res && res.headers.get("content-length")) || 0) >= BIG_MIN; }
 
 let puts = 0;
 // keep() and keepPage() hand back their promise, and the fetch event waits on it (event.waitUntil), so the worker is not
@@ -39,10 +68,13 @@ self.addEventListener("fetch", (e) => {
   const versioned = url.searchParams.has("v");
   if (versioned || ASSET.test(url.pathname)) {
     // Look in the cache before touching the network: a versioned file found there is used as it is, with no request at all.
-    const get = () => fetch(req).then((res) => { e.waitUntil(keep(req, res)); return res; });
-    e.respondWith(caches.open(FILES).then((c) => c.match(req)).then((hit) => {
+    const store = (res) => res && res.ok && res.type === "basic" && res.status === 200 && isBig(url, res) ? keepBig(req, res) : keep(req, res); // only ever run inside e.waitUntil (below)
+    const get = () => fetch(req).then((res) => { e.waitUntil(store(res)); return res; });
+    const inBig = () => caches.open(BIG).then((c) => c.match(req));
+    const look = BIG_NAME.test(url.pathname) ? inBig() : caches.open(FILES).then((c) => c.match(req)).then((h) => h || inBig());
+    e.respondWith(look.then((hit) => {
       if (!hit) return get();
-      if (!versioned) e.waitUntil(fetch(req).then((res) => keep(req, res)).catch(() => {})); // refresh in the background
+      if (!versioned) e.waitUntil(fetch(req).then(store).catch(() => {})); // refresh in the background
       return hit;
     }));
     return;

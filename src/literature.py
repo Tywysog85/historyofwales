@@ -15,11 +15,11 @@ HUB_CY = [
 
 # Doors to the other pages: link, title EN, CY, line EN, CY, gallery picture id
 DOORS = [
- ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The early Welsh poems, tales, chronicles and laws, each with a page.", "Y cerddi, y chwedlau, y croniclau a’r cyfreithiau Cymraeg cynnar, pob un â thudalen.", "trea-book-aneirin"),
+ ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The early Welsh poems, stories, chronicles and laws, each with a page.", "Y cerddi, y chwedlau, y croniclau a’r cyfreithiau Cymraeg cynnar, pob un â thudalen.", "trea-book-aneirin"),
  ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain", "The memory of the Island of Britain, kept in threes.", "Cof Ynys Prydain, wedi’i gadw fesul tri.", "trea-red-book"),
  ("books.html", "The great books of Wales", "Llyfrau mawr Cymru", "The Black Book, the Red Book, the Books of Aneirin and Taliesin, and the Bible of 1588.", "Y Llyfr Du, y Llyfr Coch, Llyfrau Aneirin a Thaliesin, a Beibl 1588.", "trea-black-book"),
  ("story-brutus.html", "Brutus of Troy", "Brutus o Gaerdroea", "The first king of the Britons, and the Brut that told his story.", "Brenin cyntaf y Brythoniaid, a’r Brut a adroddodd ei hanes.", "person-maelgwn-gwynedd"),
- ("mabinogion.html", "The Mabinogion", "Y Mabinogion", "Eleven great tales of medieval Wales.", "Un chwedl fawr ar ddeg o Gymru’r Oesoedd Canol.", "trea-book-taliesin"),
+ ("mabinogion.html", "The Mabinogion", "Y Mabinogion", "Eleven great stories of medieval Wales.", "Un chwedl fawr ar ddeg o Gymru’r Oesoedd Canol.", "trea-book-taliesin"),
  ("laws.html", "The Laws of Hywel Dda", "Cyfraith Hywel Dda", "The law books of Wales, and the place of the poet in them.", "Llyfrau cyfraith Cymru, a lle’r bardd ynddynt.", "trea-laws-hywel"),
 ]
 
@@ -55,7 +55,7 @@ AGES = [
   people=["meilyr-brydydd", "cynddelw", "hywel-ab-owain", "gruffudd-ap-cynan", "owain-gwynedd", "yr-arglwydd-rhys", "llywelyn-fawr", "llywelyn-ap-gruffudd"],
   pEn=[
    "When Gruffudd ap Cynan won back Gwynedd, a new age of poetry began with him. His chief poet, Meilyr Brydydd, is the first of the Gogynfeirdd, better called Beirdd y Tywysogion, the Poets of the Princes. For almost two hundred years they served the courts of Gwynedd, Powys and Deheubarth, praising the courage and generosity of their lords in a language that was grand, old and deliberately difficult, like carved stone.",
-   "The pencerdd, the chief of song, had a place in the law of Hywel Dda and a seat of honour in the hall. The bardd teulu sang to the war band before battle. A poet trained for years, and knew by heart the history, the family trees and the old tales of the Island of Britain.",
+   "The pencerdd, the chief of song, had a place in the law of Hywel Dda and a seat of honour in the hall. The bardd teulu sang to the war band before battle. A poet trained for years, and knew by heart the history, the family trees and the old stories of the Island of Britain.",
    "Meilyr asked to be buried on Ynys Enlli, the island of the saints, to wait for the resurrection there. His son Gwalchmai sang of Owain Gwynedd’s victories. Cynddelw Brydydd Mawr, ‘the great poet’, served Madog ap Maredudd of Powys, Owain Gwynedd and the Lord Rhys. Two princes were fine poets themselves: Hywel ab Owain Gwynedd, who sang of the beauty of Meirionnydd, and Owain Cyfeiliog of Powys, whose Hirlas Owain names his warriors one by one as the drinking horn goes round.",
    "Prydydd y Moch sang for Llywelyn Fawr; Dafydd Benfras and Bleddyn Fardd for Llywelyn ap Gruffudd. When Llywelyn fell in December 1282, Gruffudd ab yr Ynad Coch made the greatest elegy in the Welsh language, in which the whole world seems to break apart in grief.",
    "> Oni welwch chwi hynt y gwynt a’r glaw? Oni welwch chwi’r deri’n ymdaraw? — Do you not see the path of the wind and the rain? Do you not see the oak trees beating together? | Gruffudd ab yr Ynad Coch, elegy for Llywelyn ap Gruffudd, 1282",
@@ -80,7 +80,7 @@ AGES = [
    "Their great measure was the cywydd: rhyming couplets of seven-syllable lines, every line bound by cynghanedd. It was brought to its height by the greatest of all Welsh poets, Dafydd ap Gwilym of Brogynin, near Aberystwyth, about 1340. He wrote of love and of the natural world, of the seagull, the wind, the mist, the girls of Llanbadarn and his loves Morfudd and Dyddgu, with a freshness that still delights readers nearly seven hundred years later. Welsh tradition holds that he lies under a yew tree at Strata Florida.",
    "A golden age followed. Iolo Goch sang of Owain Glyndŵr’s court at Sycharth, with its nine halls, its fishpond, its orchard and its doors always open to poets. Siôn Cent turned poetry towards the soul. Lewys Glyn Cothi and Guto’r Glyn sang through the Wars of the Roses, and Lewys wrote one of the most moving poems in any language, his lament for his little son Siôn y Glyn, who died at five years old. Dafydd Nanmor, Tudur Aled and Gutun Owain followed, and Gwerful Mechain of Powys answered the men in their own measures, with wit and daring.",
    "At the eisteddfod held at Carmarthen about 1451, Dafydd ab Edmwnd set down the rules of the twenty-four strict metres and won a silver chair. Those rules are still used: every year at the National Eisteddfod, the chair is given for an awdl in the strict metres.",
-   "The poets kept the old learning too: the family trees of the gentry, the Triads, the tales and the history of the Island of Britain. Many of the great manuscripts of the fifteenth and sixteenth centuries were written in poets’ own hands.",
+   "The poets kept the old learning too: the family trees of the gentry, the Triads, the stories and the history of the Island of Britain. Many of the great manuscripts of the fifteenth and sixteenth centuries were written in poets’ own hands.",
    "> Yr wylan deg ar lanw dioer, unlliw ag eiry neu wenlloer. — Fair seagull on the flowing tide, the colour of snow or the white moon. | Dafydd ap Gwilym, ‘Yr Wylan’ (The Seagull)",
   ],
   pCy=[
@@ -220,7 +220,7 @@ BOOK_GROUPS = [
  dict(id="great", en="The other great books", cy="Y llyfrau mawr eraill", books=[
   dict(id="white", en="The White Book of Rhydderch", cy="Llyfr Gwyn Rhydderch", date="c. 1350", dateCy="tua 1350", whereEn="National Library of Wales (Peniarth MSS 4 and 5)", whereCy="Llyfrgell Genedlaethol Cymru (Peniarth 4 a 5)",
    pic=("Llyfr Gwyn Rhydderch f. 45 r. Beginning of Macsen Wledig.png", "Unknown medieval scribe", *CC0, "The opening of the Dream of Macsen Wledig in the White Book of Rhydderch, with its red initial", "Dechrau Breuddwyd Macsen Wledig yn Llyfr Gwyn Rhydderch, gyda’i lythyren goch", 867, 762),
-   en_t="Made for Rhydderch ab Ieuan Llwyd of Parc Rhydderch, near Llangeitho, probably by scribes at the abbey of Strata Florida. It holds the oldest complete text of the Four Branches of the Mabinogi and of the other tales, with the lives of saints, the history of the kings of Britain, religious writing and poetry. It is now bound as two books.",
+   en_t="Made for Rhydderch ab Ieuan Llwyd of Parc Rhydderch, near Llangeitho, probably by scribes at the abbey of Strata Florida. It holds the oldest complete text of the Four Branches of the Mabinogi and of the other stories, with the lives of saints, the history of the kings of Britain, religious writing and poetry. It is now bound as two books.",
    cy_t="Fe’i gwnaed i Rydderch ab Ieuan Llwyd o Barc Rhydderch, ger Llangeitho, gan gopïwyr yn abaty Ystrad Fflur yn ôl pob tebyg. Ynddo mae’r testun cyflawn hynaf o Bedair Cainc y Mabinogi ac o’r chwedlau eraill, gyda bucheddau saint, hanes brenhinoedd Prydain, ysgrifeniadau crefyddol a barddoniaeth. Mae wedi’i rwymo’n ddau lyfr heddiw.",
    link=("mabinogion.html", "The Mabinogion", "Y Mabinogion")),
   dict(id="hendregadredd", en="The Hendregadredd Manuscript", cy="Llawysgrif Hendregadredd", date="c. 1300 onwards", dateCy="tua 1300 ymlaen", whereEn="National Library of Wales (NLW MS 6680B)", whereCy="Llyfrgell Genedlaethol Cymru (LlGC 6680B)",

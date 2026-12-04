@@ -1,4 +1,4 @@
-"""The old Welsh texts (src/welshtexts.py), part six: the histories, family lines, foreign tales and the work of Iolo
+"""The old Welsh texts (src/welshtexts.py), part six: the histories, family lines, foreign stories and the work of Iolo
 Morganwg that the site only named until now. The Seven Sages of Rome, the Holy Grail, the Land of Prester John, the
 descent of the men of the North, the Harleian genealogies, the descent of the saints, the history of Dares, the Brut of
 Tysilio, Elis Gruffydd's chronicle, the annals of Owain Glyndŵr, the privilege of Teilo, and Iolo's triads, Book of
@@ -147,7 +147,7 @@ PAGES["greal"] = dict(pEn=[
     "## A Welsh book of knighthood",
     "The Welsh is some of the finest prose of the Middle Ages, rich and stately, and the translator gave the knights their Welsh names: Gwalchmai for Gawain, Peredur for Perceval, Cai for Kay. The book was kept at Hengwrt among the treasures of Robert Vaughan, and the Welsh scholar Robert Williams printed it with an English translation in 1876.[[cite:wt-dwb-rwilliams]]",
     "## The Grail in Wales",
-    "The Welsh had their own tales of a wondrous vessel long before the French romances, in the cauldron of the chief of Annwfn in the Book of Taliesin, and the tale of Peredur son of Efrog shares many adventures with the French story of the Grail. Y Seint Greal brought the great European story of the Grail into Welsh, and its knights joined the old heroes of the Island of Britain in the triads and in the twenty-four knights of Arthur’s court.[[cite:g01-mj-preiddeu,g71-wcd-peredur,g83-wcd-galath,wt-mj-knights]]",
+    "The Welsh had their own stories of a wondrous vessel long before the French romances, in the cauldron of the chief of Annwfn in the Book of Taliesin, and the tale of Peredur son of Efrog shares many adventures with the French story of the Grail. Y Seint Greal brought the great European story of the Grail into Welsh, and its knights joined the old heroes of the Island of Britain in the triads and in the twenty-four knights of Arthur’s court.[[cite:g01-mj-preiddeu,g71-wcd-peredur,g83-wcd-galath,wt-mj-knights]]",
 ], pCy=[
     "|| Copïwyd | tua 1400, yn Llawysgrif Peniarth 11",
     "|| O | ddwy ramant Ffrangeg: y Queste del Saint Graal a Perlesvaus",
@@ -281,9 +281,9 @@ PAGES["six-ages"] = dict(pEn=[
     "|| Honoured | on the UK Memory of the World Register of UNESCO",
     "Elis Gruffydd was born about 1490 at Llanasa in Flintshire. He served the Wingfield family in London, saw the Field of the Cloth of Gold in 1520, and became a soldier in the English garrison of Calais. There, in the last years of his life, he wrote the greatest chronicle in the Welsh language: the history of the world in six ages, from the Creation to his own day.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
     "## The longest work of prose in Welsh",
-    "The chronicle fills four great volumes. The National Library of Wales has called it the most ambitious narrative chronicle ever made in Welsh and the longest single work of Welsh prose, and it has been placed on the UK Memory of the World Register.[[cite:g68-bbc-elis,g68-unesco-elis]] It mixes history with the tales of Wales, and with things Elis saw and heard himself in the courts and camps of Henry VIII.",
-    "## The tales it saved",
-    "Many old Welsh tales survive only, or first, in Elis Gruffydd’s chronicle. It has the oldest text of the Tale of Taliesin, and the stories of Myrddin the Wild, of Huail son of Caw and Arthur, and of Maelgwn’s wife and the ring.[[cite:g68-unesco-elis,g65-wcd-ceridwen,g29-jones-gwenddydd,g83-wcd-huail-elis,g83-wcd-maelgwn-ring]] His Welsh, the scholar J. Gwenogvryn Evans said, was the most readable prose in Welsh after the Mabinogion.",
+    "The chronicle fills four great volumes. The National Library of Wales has called it the most ambitious narrative chronicle ever made in Welsh and the longest single work of Welsh prose, and it has been placed on the UK Memory of the World Register.[[cite:g68-bbc-elis,g68-unesco-elis]] It mixes history with the stories of Wales, and with things Elis saw and heard himself in the courts and camps of Henry VIII.",
+    "## The stories it saved",
+    "Many old Welsh stories survive only, or first, in Elis Gruffydd’s chronicle. It has the oldest text of the Tale of Taliesin, and the stories of Myrddin the Wild, of Huail son of Caw and Arthur, and of Maelgwn’s wife and the ring.[[cite:g68-unesco-elis,g65-wcd-ceridwen,g29-jones-gwenddydd,g83-wcd-huail-elis,g83-wcd-maelgwn-ring]] His Welsh, the scholar J. Gwenogvryn Evans said, was the most readable prose in Welsh after the Mabinogion.",
 ], pCy=[
     "|| Ysgrifennwyd | 1548–1552, yng Nghalais, gan Elis Gruffydd, ‘y milwr o Galais’",
     "|| Cadwyd | yn Llyfrgell Genedlaethol Cymru, Llawysgrif LlGC 5276D a Llawysgrif Mostyn 158",

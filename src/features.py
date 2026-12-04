@@ -397,7 +397,7 @@ LEGENDS = [
   pCy=["Bendigeidfran oedd brenin Ynys y Cedyrn, ac yr oedd mor fawr fel na allai’r un tŷ ei gynnwys. O graig Harlech gwelodd longau Matholwch, brenin Iwerddon, a ddaethai i ofyn am law ei chwaer Branwen. Trefnwyd y briodas. Ond yn ei gynddaredd am na ofynnwyd ei ganiatâd, anffurfiodd Efnysien, hanner brawd Branwen, feirch brenin Iwerddon, ac er i Frân dalu iawn am y sarhad ag anrhegion, nid anghofiwyd mohono.",
    "Yn Iwerddon, ganed mab i Franwen. Yna codwyd yr hen gŵyn drachefn, ac fe’i gyrrwyd i weithio yn y gegin, lle trawai’r cigydd hi bob dydd. Dioddefodd hynny am dair blynedd. Magodd ddrudwen ar ymyl ei chafn tylino, dysgodd iddi siarad, clymodd lythyr dan ei hadain a’i hanfon dros y môr.",
    "Daeth Brân â’i holl fyddin, gan gerdded drwy’r dŵr wrth ochr ei longau. Lle’r oedd afon yn rhwystr, gorweddodd ar ei thraws a cherddodd ei wŷr dros ei gorff, gan ddweud, ‘A fo ben, bid bont’. Dinistriodd y rhyfel a ddilynodd Iwerddon. O wŷr Prydain, saith yn unig a ddaeth adref. Edrychodd Branwen yn ôl ar y ddwy ynys a ddifethwyd o’i hachos, a thorrodd ei chalon ar lan afon Alaw."],
-  hEn="This is the Second Branch of the Mabinogi, written down between about 1060 and 1200 from much older oral tales. ‘A fo ben, bid bont’ is still quoted as a Welsh proverb about leadership. On the bank of the Alaw on Ynys Môn is a Bronze Age burial mound called Bedd Branwen, Branwen’s Grave; when it was opened in 1813 it held an urn of cremated bones, some three thousand years old.",
+  hEn="This is the Second Branch of the Mabinogi, written down between about 1060 and 1200 from much older oral stories. ‘A fo ben, bid bont’ is still quoted as a Welsh proverb about leadership. On the bank of the Alaw on Ynys Môn is a Bronze Age burial mound called Bedd Branwen, Branwen’s Grave; when it was opened in 1813 it held an urn of cremated bones, some three thousand years old.",
   hCy="Dyma Ail Gainc y Mabinogi, a roddwyd ar femrwn rhwng tua 1060 a 1200 o chwedlau llafar llawer hŷn. Dyfynnir ‘A fo ben, bid bont’ o hyd fel dihareb am arweinyddiaeth. Ar lan afon Alaw ym Môn mae carnedd gladdu o Oes yr Efydd o’r enw Bedd Branwen; pan agorwyd hi yn 1813 roedd ynddi wrn o esgyrn amlosgedig, rhyw dair mil o flynyddoedd oed."),
 
  dict(id="blodeuwedd", era="modern", art="owl", place="Ardudwy, Gwynedd",
@@ -631,7 +631,7 @@ import industry as _IN  # How Wales moved the world: the industrial revolution (
 import writers as _WRT  # The writers who recorded early Wales (src/writers.py)
 import bruts as _BRT  # The Bruts, the chronicles of Wales (src/bruts.py)
 import welshnot as _WN  # The Welsh Not and how they tried to wipe out the language (src/welshnot.py)
-import mabinogi as _MBG  # The Mabinogi: the books that kept the tales (src/mabinogi.py)
+import mabinogi as _MBG  # The Mabinogi: the books that kept the stories (src/mabinogi.py)
 import hen_ogledd as _HO  # Yr Hen Ogledd, the Old North (src/hen_ogledd.py)
 import brittany as _BZH  # Llydaw: how the Britons made a second Britain (src/brittany.py)
 import druids as _DRU  # The Druids: when Gaul came to Britain to learn (src/druids.py)

@@ -233,7 +233,7 @@ _P = {
         "Marwnad i Corroi fab Dairy, arwr o Iwerddon, ‘arglwydd y môr deheuol’: arwydd o’r hen gysylltiadau rhwng Cymru ac Iwerddon.",
         "‘Thy large fountain fills the river,’ the poem begins, and each verse comes back to the death-song of Corroi, which stirs the poet. Corroi son of Dayry, lord of the southern sea, was killed, and his praise was great.[[cite:tl-skene1]]",
         "‘Dy ffynnon fawr a leinw’r afon,’ medd dechrau’r gerdd, ac mae pob pennill yn dod yn ôl at farwnad Corroi, sy’n cyffroi’r bardd. Lladdwyd Corroi fab Dairy, arglwydd y môr deheuol, a mawr oedd ei fawl.[[cite:tl-skene1]]",
-        "Corroi is Cú Roí mac Dáire of the Irish tales, and the ‘Cocholyn’ named in the poem is the Irish hero Cú Chulainn. A Welsh poem for an Irish hero shows how the stories of the two lands were shared.[[cite:tl-skene1,tl-skene2]]",
+        "Corroi is Cú Roí mac Dáire of the Irish stories, and the ‘Cocholyn’ named in the poem is the Irish hero Cú Chulainn. A Welsh poem for an Irish hero shows how the stories of the two lands were shared.[[cite:tl-skene1,tl-skene2]]",
         "Corroi yw Cú Roí mac Dáire y chwedlau Gwyddelig, a’r ‘Cocholyn’ a enwir yn y gerdd yw’r arwr Gwyddelig Cú Chulainn. Mae cerdd Gymraeg i arwr o Iwerddon yn dangos sut y rhannwyd storïau’r ddwy wlad.[[cite:tl-skene1,tl-skene2]]"),
     "marwnad-aeddon": (
         "The death-song of Aeddon of Môn", "Marwnad Aeddon o Fôn", "an elegy", "marwnad",

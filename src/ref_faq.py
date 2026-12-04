@@ -443,7 +443,7 @@ _MORE["faith"] += [
     "Edward Williams, saer maen, bardd ac ysgolhaig o Forgannwg (1747–1826). Sefydlodd Orsedd y Beirdd, casglodd ac achubodd stôr fawr o lawysgrifau a thraddodiad Cymraeg, ysgrifennodd emynau, a siaradodd yn erbyn caethwasiaeth.",
     ["person-iolo-morganwg.html", "story-iolo.html"]),
   Q("mabinogion", "What is the Mabinogion?", "Beth yw’r Mabinogion?",
-    "Eleven tales of medieval Wales, among them the Four Branches of the Mabinogi and the oldest Arthurian story, Culhwch and Olwen. They were kept in the White Book of Rhydderch and the Red Book of Hergest, and Lady Charlotte Guest put them into English in the 1840s.",
+    "Eleven stories of medieval Wales, among them the Four Branches of the Mabinogi and the oldest Arthurian story, Culhwch and Olwen. They were kept in the White Book of Rhydderch and the Red Book of Hergest, and Lady Charlotte Guest put them into English in the 1840s.",
     "Un chwedl ar ddeg o Gymru’r Oesoedd Canol, yn eu plith Pedair Cainc y Mabinogi a’r stori Arthuraidd hynaf, Culhwch ac Olwen. Fe’u cadwyd yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest, a throsodd yr Arglwyddes Charlotte Guest hwy i’r Saesneg yn yr 1840au.",
     ["mabinogion.html", "person-lady-charlotte-guest.html"]),
   Q("taliesin", "Who was Taliesin?", "Pwy oedd Taliesin?",

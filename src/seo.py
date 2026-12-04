@@ -48,7 +48,7 @@ TITLES = {
     "play.html": "Welsh history games and quizzes",
     "daily.html": "Daily Welsh history challenge",
     "stories.html": "Long reads on Welsh history",
-    "legends.html": "Welsh legends, myths and folk tales",
+    "legends.html": "Welsh legends, myths and folk stories",
     "trails.html": "Welsh history trails",
     "gallery.html": "Pictures of Welsh history: the gallery",
     "teachers.html": "Welsh history for teachers and schools",

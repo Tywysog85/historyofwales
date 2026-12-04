@@ -12,6 +12,27 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     function set() { root.style.setProperty("--nav-h", nav.offsetHeight + "px"); var d = document.getElementById("dial"); if (d) root.style.setProperty("--dial-h", d.offsetHeight + "px"); }
     set(); if (window.ResizeObserver) { var ro = new ResizeObserver(set); ro.observe(nav); var d = document.getElementById("dial"); if (d) ro.observe(d); } else window.addEventListener("resize", set);
   })();
+  /* The home page's data-home.js leaves out the words it does not show at first (the age pop-ups, most Did you know?
+     facts); they come in data-home-more.js once the page has loaded, or at once when wanted sooner (site review, 4 Dec 2026).
+     Other pages have every word in data.js, so this does nothing there. */
+  var moreDone = !D.MORE, moreWait = [];
+  function loadMore(cb) {
+    if (moreDone) { if (cb) cb(); return; }
+    if (cb) moreWait.push(cb);
+    if (moreWait.loading) return;
+    moreWait.loading = true;
+    var s = document.createElement("script"); s.src = D.MORE; s.async = true;
+    s.onload = function () {
+      var M = window.HC_MORE; if (!M) return;
+      M.eras.forEach(function (x, i) { if (ERAS[i]) { ERAS[i].storyEn = x[0]; ERAS[i].storyCy = x[1]; } });
+      M.facts.forEach(function (f, i) { D.FACTS[i] = f; });
+      moreDone = true; var w = moreWait; moreWait = []; w.forEach(function (f) { f(); });
+    };
+    s.onerror = function () { moreWait.loading = false; };
+    document.head.appendChild(s);
+  }
+  if (D.MORE) { var moreSoon = function () { setTimeout(function () { (window.requestIdleCallback || setTimeout)(function () { loadMore(); }); }, 1500); };
+    if (document.readyState === "complete") moreSoon(); else window.addEventListener("load", moreSoon); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   var ERA = {}; ERAS.forEach(function (e) { ERA[e.id] = e; });
   var PLACE = {}; PLACES.forEach(function (p) { PLACE[p.id] = p; });
@@ -43,6 +64,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var STILL_REF = { p: { w: 390, d: 1.5, h: 1191, b: 220 }, w: { w: 1440, d: 1.5, h: 650, b: 0 } };
   var MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var MONTHS_CY = ["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"];
+  /* one day of On this day lives on its month's page (site review, 4 Dec 2026): "11-13" -> onthisday-november.html#d-11-13 */
+  function otdHref(md) { return "onthisday-" + MONTHS_EN[+md.slice(0, 2) - 1].toLowerCase() + ".html#d-" + md; }
 
   /* ---------- Hero sky ---------- */
   var cv = $("#sky"), cx = HERO ? cv.getContext("2d") : null, W = 0, H = 0, dpr = 1, mouse = 0, ridges = [], stars = [], milky = [];
@@ -518,6 +541,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var i = ERAS.indexOf(e), prev = ERAS[i - 1], next = ERAS[i + 1];
     var keys = EVENTS.filter(function (x) { return x[E_ERA] === id && x[E_KEY]; });
     var story = T(e.storyEn, e.storyCy);
+    if (!story.length && D.MORE && !moreDone) loadMore(function () { if (!ov.hidden && location.hash === "#pennod-" + id) openChapter(id, false); });
     ov.innerHTML = '<div class="overlay" data-close="1"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" data-era="' + id + '">' +
       '<button type="button" class="icon-btn close" data-close="1" aria-label="' + T("Close", "Cau") + '"><svg><use href="#i-x"/></svg></button>' +
       '<div class="top"><svg class="ill" aria-hidden="true"><use href="#i-' + e.ill + '"/></svg><p class="eyebrow">' + T("Chapter", "Pennod") + " " + (i + 1) + " · " + T(e.spanEn, e.spanCy) + '</p><h2 id="sh-t">' + T(e.en, e.cy) + "</h2></div>" +
@@ -661,7 +685,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (showDate) bits.push('<span class="dt">' + dayLabel(r[0], true) + "</span>");
     if (r[1] != null) bits.push('<span class="y">' + r[1] + "</span>");
     if (tag) bits.push('<span class="k">' + T(tag[0], tag[1]) + "</span>");
-    var t = esc(T(r[3], r[4])), href = r[7] || "onthisday.html#d-" + r[0];
+    var t = esc(T(r[3], r[4])), href = r[7] || otdHref(r[0]);
     var pic = r[9] || "i:castle";  // "i:<icon>": no picture of its own, so a small drawing (build.py otd_pic)
     var bg = r[10] || (pic.slice(0, 2) === "i:" ? "" : pic);  // the darkened picture behind the row (build.py otd_bg)
     return '<li class="otd-row wl-card pbg" data-era="' + r[8] + '"' + (bg ? ' style="--pbg:url(\'' + esc(bg) + '\')"' : "") + '>' + (pic.slice(0, 2) === "i:" ? '<span class="otd-pic otd-ic" aria-hidden="true"><svg><use href="#i-' + pic.slice(2) + '"/></svg></span>' :
@@ -697,7 +721,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       '<div class="otd-body" aria-live="polite">' + (hit.length ? "" : '<p class="otd-near">' + T("Nothing we know of happened on exactly this day. Here are the nearest dates.", "Ni wyddom am ddim a ddigwyddodd ar union y diwrnod hwn. Dyma’r dyddiadau agosaf.") + "</p>") +
       '<ul class="otd-rows">' + shown.map(function (r) { return otdLi(r, !hit.length); }).join("") + "</ul>" +
       (shown.length < list.length ? '<button type="button" class="otd-more" data-otd="more">+' + (list.length - shown.length) + " " + T("more on this day", "arall ar y dydd hwn") + "</button>" : "") + "</div>" +
-      '<a class="otd-year" href="onthisday.html#d-' + (hit.length ? day : (OTD.map(function (r) { return r[0]; }).filter(function (x) { return x > day; }).sort()[0] || (OTD[0] || [day])[0])) + '"><span class="ic" aria-hidden="true"><b>' + OTD.length + "</b></span>" +
+      '<a class="otd-year" href="' + otdHref(hit.length ? day : (OTD.map(function (r) { return r[0]; }).filter(function (x) { return x > day; }).sort()[0] || (OTD[0] || [day])[0])) + '"><span class="ic" aria-hidden="true"><b>' + OTD.length + "</b></span>" +
       '<span class="t"><b>' + T("The whole year", "Y flwyddyn gyfan") + "</b><small>" + T(OTD.length + " dates across " + otdDays() + " days", OTD.length + " o ddyddiadau ar draws " + otdDays() + " o ddiwrnodau") + '</small></span><span class="ar" aria-hidden="true">→</span></a>';
   }
 
@@ -1128,7 +1152,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
 
   /* ---------- Did you know? + daily streak ---------- */
   var factI = dayNo() % D.FACTS.length;  /* a new fact each day; Another gives the next */
-  function renderFact() { var f = D.FACTS[factI % D.FACTS.length]; $("#fact").innerHTML = T(f[0], f[1]); var m = $("#fact-more"); if (m) m.setAttribute("href", f[2]); }  /* our own text, escaped at build, with its source chip (src/cites.py) */
+  function renderFact() { var f = D.FACTS[factI % D.FACTS.length]; if (!f) { loadMore(renderFact); return; } $("#fact").innerHTML = T(f[0], f[1]); var m = $("#fact-more"); if (m) m.setAttribute("href", f[2]); }  /* our own text, escaped at build, with its source chip (src/cites.py) */
   $("#fact-next").onclick = function () { factI++; renderFact(); };
   // The Daily challenge card shows today's own puzzle and the visitor's guesses so far.
   // It picks the event exactly as play.js does on daily.html: the fixed puzzle for the UK date (D.DAY, src/dailyfix.py), else the

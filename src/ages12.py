@@ -4,7 +4,7 @@
 #   * The Age of Princes (id "medieval") now ends in 1282, and Glyndŵr's Wales (new id "glyndwr") runs 1282 to 1485.
 #   * The Age of Revival (new id "revival") covers the 1700s, between Tudor and Stuart Wales and Industrial Wales.
 # data.py calls apply() at the very end, after every other file has added its events, people and places, so anything
-# added later in the old ids is moved into the right age by year. build.py calls remap() for long reads, legends and tales.
+# added later in the old ids is moved into the right age by year. build.py calls remap() for long reads, legends and stories.
 # build.py also needs a colour (COL), a drawing (ERA_ART), a question (ERA_Q) and src/head.html a colour for each id;
 # src/pictures.py needs a picture (ERA). Follow EDITORIAL.md: proud and true, Britons not Celts, kings are kings.
 import re
@@ -153,7 +153,7 @@ STAY_INDUSTRIAL = set()
 TO_REVIVAL = {"ann-griffiths", "john-evans-waunfawr"}  # born after 1770, but their work belongs to the revival
 # places: an ancient place stays in the Stone Age only if its date is 2500 BC or older
 PLACE_TO = {"blaenavon": "industrial", "ybala": "revival"}
-# long reads, legends and tales that have no year of their own
+# long reads, legends and stories that have no year of their own
 ITEM_TO = {("story", "glyndwr"): "glyndwr", ("story", "longbow"): "glyndwr", ("legend", "owain"): "glyndwr",
            ("story", "iolo"): "revival", ("story", "was-iolo-a-forger"): "revival"}
 

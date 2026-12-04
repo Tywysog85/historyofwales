@@ -239,7 +239,7 @@ CITES["pt-elis-cy"] = src("Wicipedia", "Wicipedia", "Elis Gruffydd", "Welsh Wiki
 
 LONG["elis-gruffydd"] = dict(
     en=[
-        "Elis Gruffydd of Gronant in Flintshire, the soldier of Calais, wrote one of the great books of the Welsh language: a chronicle of the whole history of the world from the Creation to his own day. In it he kept the tales of Taliesin and Myrddin and much other lore of Wales, and his chronicle is on the UK Memory of the World register of UNESCO.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
+        "Elis Gruffydd of Gronant in Flintshire, the soldier of Calais, wrote one of the great books of the Welsh language: a chronicle of the whole history of the world from the Creation to his own day. In it he kept the stories of Taliesin and Myrddin and much other lore of Wales, and his chronicle is on the UK Memory of the World register of UNESCO.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
         "|| Born | About 1490, Gronant Uchaf, Llanasa",
         "|| Known as | Y Milwr o Galais, the soldier of Calais",
         "|| Master | Sir Robert Wingfield",

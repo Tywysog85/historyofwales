@@ -80,9 +80,9 @@ GANTZ = (P, "Jeffrey Gantz (trans.)", "The Mabinogion", "Penguin Classics, 1976"
 FORD = (P, "Patrick K. Ford (trans.)", "The Mabinogi and Other Medieval Welsh Tales", "University of California Press, 1977",
         "The Four Branches with the Tale of Taliesin and other stories.", "Y Pedair Cainc gyda Hanes Taliesin a chwedlau eraill.")
 GUEST = (P, "Lady Charlotte Guest (trans.)", "The Mabinogion", "London and Llandovery, 1838–49",
-         "The first English translation, which gave the tales their name in English.", "Y cyfieithiad Saesneg cyntaf, a roddodd i’r chwedlau eu henw Saesneg.")
+         "The first English translation, which gave the stories their name in English.", "Y cyfieithiad Saesneg cyntaf, a roddodd i’r chwedlau eu henw Saesneg.")
 RHYS_FOLK = (P, "John Rhys", "Celtic Folklore: Welsh and Manx", "Clarendon Press, two volumes, 1901",
-             "Welsh folk tales gathered from the people who told them.", "Chwedlau gwerin Cymru wedi’u casglu gan y bobl a’u hadroddai.")
+             "Welsh folk stories gathered from the people who told them.", "Chwedlau gwerin Cymru wedi’u casglu gan y bobl a’u hadroddai.")
 SIKES = (P, "Wirt Sikes", "British Goblins: Welsh Folk-lore, Fairy Mythology, Legends and Traditions", "Sampson Low, 1880",
          "A Victorian collection of the fairy lore of Wales.", "Casgliad o oes Victoria o draddodiadau’r tylwyth teg yng Nghymru.")
 TREVELYAN = (P, "Marie Trevelyan", "Folk-Lore and Folk-Stories of Wales", "Elliot Stock, 1909",
@@ -94,7 +94,7 @@ TREFOR_OWEN = (B, "Trefor M. Owen", "Welsh Folk Customs", "National Museum of Wa
 LOFMARK = (B, "Carl Lofmark", "A History of the Red Dragon", "Gwasg Carreg Gwalch, 1995",
            "The red dragon from the Britons to the flag of Wales.", "Y ddraig goch o’r Brythoniaid i faner Cymru.")
 BROMWICH_ARTHUR = (B, "Rachel Bromwich, A. O. H. Jarman and Brynley F. Roberts (eds)", "The Arthur of the Welsh", "University of Wales Press, 1991",
-                   "Arthur in the early Welsh poems, tales, triads and Lives of the saints.", "Arthur yn yr hen gerddi, y chwedlau, y trioedd a bucheddau’r saint.")
+                   "Arthur in the early Welsh poems, stories, triads and Lives of the saints.", "Arthur yn yr hen gerddi, y chwedlau, y trioedd a bucheddau’r saint.")
 PARRY = (B, "Thomas Parry", "A History of Welsh Literature", "translated by H. Idris Bell, Clarendon Press, 1955",
          "The classic history of Welsh writing, from the first poets to the twentieth century.", "Hanes clasurol llên Cymru, o’r beirdd cyntaf i’r ugeinfed ganrif.")
 GUIDE = (B, "A. O. H. Jarman and Gwilym Rees Hughes (eds)", "A Guide to Welsh Literature", "Christopher Davies, volumes 1 and 2, 1976–79",
@@ -274,7 +274,7 @@ PAGES = {
                        "How Wales has remembered Owain, the prince who never died.", "Sut y cofiodd Cymru Owain, y tywysog na fu farw."),
                       dwb=["owain-glyndwr"]),
     "legend-gelert": L((P, "D. E. Jenkins", "Bedd Gelert: Its Facts, Fairies, and Folk-lore", "Porthmadog, 1899",
-                        "The village’s history and tales, told by a local minister.", "Hanes a chwedlau’r pentref, gan weinidog lleol."),
+                        "The village’s history and stories, told by a local minister.", "Hanes a chwedlau’r pentref, gan weinidog lleol."),
                        (P, "William Robert Spencer", "Beth Gêlert, or The Grave of the Greyhound", "1800",
                         "The ballad that carried the story across Britain.", "Y faled a gariodd y stori ar draws Prydain."),
                        TREVELYAN),
@@ -410,7 +410,7 @@ PAGES["arthur-circle"] = L(
     (B, "Rachel Bromwich and D. Simon Evans (eds)", "Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale", "University of Wales Press, 1992",
      "The tale with full notes on every one of Arthur’s warriors.", "Y chwedl gyda nodiadau llawn ar bob un o ryfelwyr Arthur."),
     (B, "P. C. Bartrum", "A Welsh Classical Dictionary: People in History and Legend up to about A.D. 1000", "National Library of Wales, 1993",
-     "Every person of early Welsh history and story, from the pedigrees, Lives, poems and tales.", "Pob person o hanes a chwedlau cynnar Cymru, o’r achau, y bucheddau, y cerddi a’r chwedlau."),
+     "Every person of early Welsh history and story, from the pedigrees, Lives, poems and stories.", "Pob person o hanes a chwedlau cynnar Cymru, o’r achau, y bucheddau, y cerddi a’r chwedlau."),
     BROMWICH_ARTHUR, GEOFFREY,
     (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
      "The case for Arthur as a king of Gwent and Glamorgan, set out at length.", "Yr achos dros Arthur fel brenin Gwent a Morgannwg, wedi’i osod allan yn llawn."))
@@ -577,11 +577,11 @@ SHELF_EXTRA = {
     ],
 }
 
-# The Mabinogi section (src/mabinogi_tales.py, src/mabinogi_people.py): the tale guides and the people of the tales.
+# The Mabinogi section (src/mabinogi_tales.py, src/mabinogi_people.py): the tale guides and the people of the stories.
 import refs as _R  # noqa: E402
 PAGES["mabinogi-tales"] = L(_R.MABINOGION, _R.PEDEIR_KEINC, _R.GUEST_MABINOGION, _R.IFANS_MABINOGION, _R.TRIADS, _R.DAVIES_FOUR_BRANCHES,
     (B, "Hywel Wyn Owen and Richard Morgan", "Dictionary of the Place-Names of Wales", "Gomer, 2007",
-     "The meaning of the place names the tales explain, from Nantlle to Mochdre.", "Ystyr yr enwau lleoedd a eglurir yn y chwedlau, o Nantlle i Fochdre."))
+     "The meaning of the place names the stories explain, from Nantlle to Mochdre.", "Ystyr yr enwau lleoedd a eglurir yn y chwedlau, o Nantlle i Fochdre."))
 PAGES["mabinogi-people"] = PAGES["mabinogi-tales"]
 _MBT = PAGES["mabinogi-tales"]["items"][:4]  # the editions and translations of the whole Mabinogion
 PAGES["mabinogi-culhwch"] = L(*_MBT,
@@ -788,7 +788,7 @@ SHELF_EXTRA["britons"] += [
 ]
 SHELF_EXTRA["kings"] += [
     (B, "Bedwyr Lewis Jones", "Arthur y Cymry / The Welsh Arthur", "Gwasg Prifysgol Cymru, Cardiff, 1975",
-     "Arthur in the oldest Welsh poems and tales, in Welsh and English.", "Arthur yn yr hen gerddi a chwedlau Cymraeg, yn Gymraeg ac yn Saesneg.",
+     "Arthur in the oldest Welsh poems and stories, in Welsh and English.", "Arthur yn yr hen gerddi a chwedlau Cymraeg, yn Gymraeg ac yn Saesneg.",
      "https://openlibrary.org/books/OL4929955M"),
     (B, "Adrian Gilbert", "The Blood of Avalon: The Secret History of the Grail Dynasty from King Arthur to Prince William", "Watkins, 2013",
      "Arthur’s line traced from the kings of the Britons down the centuries.", "Llinach Arthur wedi’i holrhain o frenhinoedd y Brythoniaid i lawr y canrifoedd.",

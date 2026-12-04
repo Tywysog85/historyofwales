@@ -29,7 +29,7 @@ CITES = {
         url="https://museum.wales/blog/1014/The-oldest-people-in-Wales---Neanderthal-teeth-from-Pontnewydd-Cave/", lang="en"),
     "pont-walker": dict(
         short=("Elizabeth Walker, 2013", "Elizabeth Walker, 2013"),
-        t="The Caves at Cefn: tales of strange creatures and evidence of Wales’s earliest humans",
+        t="The Caves at Cefn: stories of strange creatures and evidence of Wales’s earliest humans",
         by=("Dr Elizabeth Walker, Amgueddfa Cymru – Museum Wales, 7 March 2013", "Dr Elizabeth Walker, Amgueddfa Cymru, 7 Mawrth 2013"),
         note=("The story of the Cefn caves and Pontnewydd: John Leland in the 1530s, Darwin and Sedgwick in 1831, Edward Stanley’s dig of 1832 (elephant, rhinoceros, hippopotamus), Thomas McKenny Hughes’s large human tooth of 1874, the wartime store, and the museum’s work from 1978. It calls Pontnewydd “a site of international importance”.",
               "Hanes ogofâu Cefn a Phontnewydd: John Leland yn y 1530au, Darwin a Sedgwick yn 1831, cloddio Edward Stanley yn 1832 (eliffant, rhinoseros, hipopotamws), dant dynol mawr Thomas McKenny Hughes yn 1874, y storfa adeg y rhyfel, a gwaith yr amgueddfa o 1978. Mae’n galw Pontnewydd yn safle o bwys rhyngwladol."),

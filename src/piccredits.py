@@ -199,35 +199,27 @@ def all_files():
     return sorted(set(LOCAL.values()), key=lambda f: _title(f, False).lower())
 
 
-def page_main(g):
-    """The main part of picture-credits.html: every picture kept on the site, with its maker and licence."""
-    bi, hero, section = g["bi"], g["hero"], g["section"]
+def pages(g):
+    """picture-credits.html (who made the pictures, the licences, and a letter for each part of the list) and
+    picture-credits-<letter>.html, the pictures under that letter (site review, 4 Dec 2026, item 14: the one list was 1 MB)."""
+    bi, hero, section, page = g["bi"], g["hero"], g["section"], g["page"]
     files = all_files()
-    # In groups by first letter, each with its own address (#pc-a), a row of letters to jump to, and a box that filters by
-    # picture or maker as you type (site check, 24 Nov 2026: one list of 4,700 links was hard to find a way through).
     groups = {}
     for f in files:
         k = _title(f, False)[:1].upper()
         groups.setdefault(k if "A" <= k <= "Z" else "#", []).append(f)
     keys = sorted(groups, key=lambda k: (k == "#", k))
-    gid = lambda k: "pc-" + ("other" if k == "#" else k.lower())
-    jump = '<nav class="pc-jump" aria-label="Jump to a letter‖Neidio at lythyren">' + "".join(f'<a href="#{gid(k)}">{k}</a>' for k in keys) + "</nav>"
-    find = (f'<div class="pc-find" id="pc-find" hidden><label for="pc-q">{bi("Find a picture, page subject or maker", "Chwilio am lun, pwnc neu wneuthurwr")}</label>'
+    slug = lambda k: "other" if k == "#" else k.lower()
+    name = lambda k: f"picture-credits-{slug(k)}.html"
+    jump = lambda here=None: ('<nav class="pc-jump" aria-label="Jump to a letter‖Neidio at lythyren">'
+                              + "".join(f'<a href="{name(k)}"{" aria-current=page" if k == here else ""}>{k}</a>' for k in keys) + "</nav>")
+    find = (f'<div class="pc-find" id="pc-find" hidden><label for="pc-q">{bi("Find a picture, page subject or maker under this letter", "Chwilio am lun, pwnc neu wneuthurwr dan y llythyren hon")}</label>'
             f'<input type="search" id="pc-q" autocomplete="off" placeholder="e.g. Harlech, Geograph‖e.e. Harlech, Geograph">'
             '<p class="pc-n" id="pc-n" role="status" aria-live="polite"></p></div>')
-    rows = "".join(f'<section class="pc-g" id="{gid(k)}" aria-labelledby="{gid(k)}-h"><h2 id="{gid(k)}-h">{k}</h2><ul class="pc-list">'
-                   + "".join(f'<li><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
-                   + "</ul></section>" for k in keys)
     js = ('<script>(function(){var b=document.getElementById("pc-find"),q=document.getElementById("pc-q"),n=document.getElementById("pc-n");if(!b)return;b.hidden=false;'
-          'var li=[].slice.call(document.querySelectorAll(".pc-g li")),gs=[].slice.call(document.querySelectorAll(".pc-g")),t=0,cy=function(){return document.documentElement.classList.contains("cy")};'
+          'var li=[].slice.call(document.querySelectorAll(".pc-g li")),t=0,cy=function(){return document.documentElement.classList.contains("cy")};'
           'li.forEach(function(x){x._t=x.textContent.toLowerCase()});'
-          # a shorter page (fourth site check, 24 Nov 2026): the first 20 of each letter, then a "Show all" button; a search finds them all
-          'gs.forEach(function(g){var xs=g.querySelectorAll("li");if(xs.length<=24)return;[].forEach.call(xs,function(x,i){if(i>=20){x._m=g;x.hidden=true}});'
-          'var m=document.createElement("button");m.type="button";m.className="btn pc-more";m.textContent=cy()?"Dangos pob un o’r "+xs.length+" dan "+g.querySelector("h2").textContent:"Show all "+xs.length+" under "+g.querySelector("h2").textContent;'
-          'm.onclick=function(){g._o=true;m.remove();go()};g._b=m;g.appendChild(m)});'
-          'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=v?x._t.indexOf(v)>=0:!(x._m&&!x._m._o);x.hidden=!ok;if(ok)c++});'
-          'gs.forEach(function(g){if(g._b)g._b.hidden=!!v});'
-          'gs.forEach(function(g){g.hidden=!g.querySelector("li:not([hidden])")});'
+          'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=!v||x._t.indexOf(v)>=0;x.hidden=!ok;if(ok)c++});'
           'n.textContent=v?(cy()?c+" llun yn cyfateb":c+(c===1?" picture matches":" pictures match")):""}'
           'q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(go,150)})})()</script>')
     intro = bi(f"All {len(files):,} pictures kept on this site, with the person or collection that made each one and the licence it is shared under. "
@@ -254,8 +246,30 @@ def page_main(g):
            ".pc-find input{font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--night);color:var(--ink)}"
            ".pc-n{margin:0;color:var(--muted);font-size:.9rem}.pc-n:empty{display:none}"
            ".pc-jump{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0 1.2rem}.pc-jump a{display:inline-grid;place-items:center;min-width:2.2rem;height:2.2rem;"
-           "border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700}"
-           ".pc-g h2{font-size:1.3rem;margin:1.6rem 0 .6rem;scroll-margin-top:5rem}.pc-more{margin:.4rem 0 0}</style>")
-    return (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="about.html">{bi("About", "Amdani")}</a>', "", "About this site", "Am y wefan hon",
+           "border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700}.pc-jump a[aria-current]{background:var(--ink);color:var(--night);border-color:var(--ink)}"
+           ".pc-g h2{font-size:1.3rem;margin:1.6rem 0 .6rem;scroll-margin-top:5rem}"
+           ".pc-letters{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,12rem),1fr));gap:.6rem}"
+           ".pc-letters a{display:block;border:1px solid var(--edge);border-left:4px solid var(--dragon,#e2453d);border-radius:10px;padding:.6rem .8rem;text-decoration:none;color:var(--ink)}"
+           ".pc-letters b{font-size:1.2rem;margin-right:.5rem}.pc-letters span{color:var(--muted);font-size:.9rem}</style>")
+    out = {}
+    desc = "Every picture on History of Wales, with the person who made it and the licence it is shared under."
+    letters = "".join(f'<li><a href="{name(k)}"><b>{k}</b><span>{bi(f"{len(groups[k]):,} pictures", f"{len(groups[k]):,} llun")}</span></a></li>' for k in keys)
+    main = (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="about.html">{bi("About", "Amdani")}</a>', "", "About this site", "Am y wefan hon",
                  "Picture credits", "Cydnabod y lluniau")
-            + section(f'{css}<div class="ab-text">{intro}{other}</div>{find}{jump}{rows}{js}'))
+            + section(f'{css}<div class="ab-text">{intro}{other}</div><h2>{bi("The pictures, by first letter", "Y lluniau, fesul llythyren gyntaf")}</h2><ul class="pc-letters">{letters}</ul>'))
+    out["picture-credits.html"] = page("picture-credits.html", "Picture credits", desc, main, era="modern")
+    for i, k in enumerate(keys):
+        rows = (f'<section class="pc-g" id="pc-{slug(k)}" aria-labelledby="pc-{slug(k)}-h"><h2 id="pc-{slug(k)}-h">{k}</h2><ul class="pc-list">'
+                + "".join(f'<li><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
+                + "</ul></section>")
+        lab = "another character" if k == "#" else k
+        pager = ('<div class="pager">' + (f'<a class="btn" href="{name(keys[i - 1])}">← {keys[i - 1]}</a>' if i else "")
+                 + f'<a class="btn" href="picture-credits.html">{bi("All picture credits", "Pob cydnabyddiaeth llun")}</a>'
+                 + (f'<a class="btn" href="{name(keys[i + 1])}">{keys[i + 1]} →</a>' if i + 1 < len(keys) else "") + "</div>")
+        main = (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="picture-credits.html">{bi("Picture credits", "Cydnabod y lluniau")}</a>', "", "Picture credits", "Cydnabod y lluniau",
+                     f"Pictures Under {k}" if k != "#" else "Other Pictures", f"Lluniau dan {k}" if k != "#" else "Lluniau eraill")
+                + section(f'{css}<p>{bi(f"The {len(groups[k]):,} pictures on this site whose title starts with {lab}, each with its maker and licence.", f"Y {len(groups[k]):,} llun ar y wefan hon y mae eu teitl yn dechrau gyda {'nod arall' if k == '#' else k}, pob un gyda’i wneuthurwr a’i drwydded.")}</p>'
+                          f'{jump(k)}{find}{rows}{pager}{js}'))
+        out[name(k)] = page(name(k), f"Picture credits: {lab}", f"The pictures on History of Wales under {lab}, with the person who made each one and its licence.", main, era="modern")
+    return out
+
