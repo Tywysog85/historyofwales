@@ -295,11 +295,14 @@ def wt_block(src, n=6):
 
 
 def politics_section():
-    """The Wales Today page (wales-today.html): YesCymru, Will Hayward, Nation.Cymru, Golwg360 and the Senedd, each under its own heading."""
+    """The Wales Today page (wales-today.html): YesCymru, Nation.Cymru, the Senedd, Golwg360 and Will Hayward, each under its own heading."""
     bi = g["bi"]
     parts = ""
-    blocks = [(news_block(6), "From YesCymru", "Gan YesCymru"), (hayward_block(6), "From Will Hayward", "Gan Will Hayward")]
-    blocks += [(wt_block(src), src["en"], src["cy"]) for src in WT_SOURCES]
+    # order (Ifan, 4 Dec 2026): YesCymru, Nation.Cymru, the Senedd, Golwg360, then Will Hayward's politics below the news
+    src = {x["key"]: x for x in WT_SOURCES}
+    blocks = [(news_block(6), "From YesCymru", "Gan YesCymru")]
+    blocks += [(wt_block(src[k]), src[k]["en"], src[k]["cy"]) for k in ("nation", "senedd", "golwg")]
+    blocks += [(hayward_block(6), "From Will Hayward", "Gan Will Hayward")]
     for blk, en, cy in blocks:
         if blk:
             parts += f'<h2 class="sub-h np-h" style="margin:2.2rem 0 .8rem">{bi(en, cy)}</h2>{blk}'
