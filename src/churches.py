@@ -1,5 +1,5 @@
-"""Cathedrals Abbeys and Churches, Eglwysi Cadeiriol, Abatai ac Eglwysi: the section page (Ifan, 28 November 2026:
-"Yes Add - Cathedrals Abbeys and churches", title exactly "Cathedrals Abbeys and Churches"). Hub rule: the cards at the
+"""Cathedrals, Abbeys and Churches, Eglwysi Cadeiriol, Abatai ac Eglwysi: the section page (Ifan, 28 November 2026:
+"Yes Add - Cathedrals Abbeys and churches", title "Cathedrals Abbeys and Churches"; comma added after the site review, 4 Dec 2026). Hub rule: the cards at the
 top, a flowing story below. The page is churches.html (/en/churches, /cy/churches), in the Menu under Places and Maps.
 Add each new cathedral, abbey, priory or church page to GROUPS as it goes on (notes/cathedrals-abbeys-todo.md).
 Every claim in the story carries a [[cite:...]] key that already exists in src/cites.py (or the files it gathers)."""
@@ -150,7 +150,7 @@ def page():
     bi, section = g["bi"], g["section"]
     main = g["hero"]("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="explore-places.html">{bi("Places", "Lleoedd")}</a>', "book",
                      "Places and Maps", "Lleoedd a Mapiau",
-                     "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi",
+                     "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi",
                      "The holy places of the oldest Christian people in Britain: the cathedrals of the saints, the abbeys of the white monks, and the old churches of Wales.",
                      "Lleoedd sanctaidd y bobl Gristnogol hynaf ym Mhrydain: eglwysi cadeiriol y saint, abatai’r mynachod gwyn, a hen eglwysi Cymru.", art="cross")
     for i, (hen, hcy, hrefs) in enumerate(GROUPS):
@@ -159,5 +159,5 @@ def page():
     return g["page"]("churches.html", "Welsh Cathedrals, Abbeys and Churches · History of Wales",
                      "Every cathedral, abbey, priory and great church of Wales, from St Davids and Llandaf to Tintern and Strata Florida, each with its full story, pictures and sources.",
                      main, era="medieval", og_type="website",
-                     ld=g["RP"].ld_article("Cathedrals Abbeys and Churches", "The cathedrals, abbeys, priories and churches of Wales"),
+                     ld=g["RP"].ld_article("Cathedrals, Abbeys and Churches", "The cathedrals, abbeys, priories and churches of Wales"),
                      track="page:churches")

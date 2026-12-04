@@ -179,6 +179,14 @@ def tidy_title(title, limit=65):
         cuts = [m.start() for m in re.finditer(r"(?:, |: | and )(?=[a-zà-ÿŵŷ’])| \(| – ", title) if 20 <= m.start() <= limit and _closed(title[: m.start()])]  # not inside a list of names, brackets or quotes
         if cuts:
             title = title[: max(cuts)]
+    if limit + 1 < len(title) <= 80:   # a little long, but whole: better than cut mid-name (site review, 4 Dec 2026)
+        return title
+    if len(title) > limit + 1:   # a colon or dash before a capital is a whole phrase too ("Hywel Dda and the Laws of Wales: Welsh …")
+        cuts = [m.start() for m in re.finditer(r": | – | — ", title) if 20 <= m.start() <= limit and _closed(title[: m.start()])]
+        if cuts:
+            title = title[: max(cuts)]
+    if len(title) > limit + 1 and len(title) <= 100:   # still no break: a whole title, never one cut mid-name (site review, 4 Dec 2026)
+        return title
     if len(title) > limit + 1:   # no natural break: cut at a word (fourth audit, 19 Nov 2026: library titles ran to 201 characters)
         title = title[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:–—-·(")
         while not _closed(title) and " " in title:   # never end inside ‘…’ or (…): go back to before it opened (titles check, 24 Nov 2026)

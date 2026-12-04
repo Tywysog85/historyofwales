@@ -781,7 +781,7 @@ LONG["The Mabinogion in English"] = dict(
         'salmon': fig('The salmon of Llyn Llyw (Culhwch ac Olwen Guest).jpg', 'Unknown artist', PD, 'The Salmon of Llyn Llyw, from Culhwch and Olwen in her Mabinogion', 'Eog Llyn Llyw, o Culhwch ac Olwen yn ei Mabinogion', 1302, 977),
     },
     en=[
-        "From 1838 to 1846 Lady Charlotte Guest published the Mabinogion in seven parts, the old tales of Wales in their Welsh words and in her English.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
+        "From 1838 to 1846 Lady Charlotte Guest published the Mabinogion in seven parts, the old stories of Wales in their Welsh words and in her English.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
         "|| Published | 1838–1846, in seven parts",
         "|| Printed at | Llandovery and London",
         "|| Welsh text | From the Red Book of Hergest, prepared by Tegid",
