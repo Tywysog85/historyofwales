@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "The Last Week on Epynt, June 1940", "Wythnos Olaf Epynt, Mehefin 1940",
+     "Iorwerth Peate’s own account of the last days of the old Epynt, from the Welsh journal Y Llenor: the old woman of Waunlwyd in tears in her yard, the woman of Cwm Cilieni who wanted to take her front door, and four hundred miles of Cymraeg.",
+     "Hanes Iorwerth Peate ei hun am ddyddiau olaf yr hen Epynt, o’r Llenor: hen wraig y Waun Lwyd yn ei dagrau ar y buarth, gwraig Cwm Cilieni a fynnai fynd â’i drws ffrynt, a phedwar can milltir o Gymraeg.",
+     "story-epynt-last-week.html"),
     ("2026-12-04", "The Gates of Builth Shut Against Llywelyn", "Pyrth Buallt ar Gau yn Erbyn Llywelyn",
      "December 1282: lured to Aberedw by false promises, Llywelyn ap Gruffudd rode for Builth, broke the Wye bridge behind him, and found the castle gates shut against him. The saying lives on: Bradwyr Aberedw, Bradwyr Buallt.",
      "Rhagfyr 1282: wedi ei ddenu i Aberedw gan addewidion gau, marchogodd Llywelyn ap Gruffudd am Fuallt, torri pont Gwy ar ei ôl, a chael pyrth y castell ynghau yn ei erbyn. Mae’r dywediad yn fyw o hyd: Bradwyr Aberedw, Bradwyr Buallt.",
