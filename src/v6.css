@@ -1353,8 +1353,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   /* the Menu: smaller headline links, and each group is a heading to tap, Explore left open */
   .menu { padding-bottom: calc(var(--tb) + 2rem) }
   .menu-big a { font-size: clamp(1.5rem, 7vw, 2rem); padding: .32rem 0 }
-  .menu-big .m-desk { display: none }
-  /* numbers count again without the hidden rows, so there is no gap (hidden rows do not count) */
+  /* numbers count only the rows shown in this language (hidden rows do not count) */
   .menu-big { counter-reset: mb }
   .menu-big li { counter-increment: mb }
   .menu-big .n { font-size: 0 }
