@@ -446,7 +446,7 @@ html.menu-open { overflow: hidden }
 .prose table.kv { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; border-top: 1px solid rgba(255,255,255,.14) }
 .prose table.kv th, .prose table.kv td { text-align: left; vertical-align: top; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid rgba(255,255,255,.14) }
 .prose table.kv th { width: 24%; font-weight: 600; color: #9aa0ad }
-.prose table.kv td { color: var(--ink) }
+.prose table.kv td { color: var(--ink); overflow-wrap: anywhere }  /* long words and figures break inside the cell, never push a phone page sideways (site check 4 Dec 2026) */
 .prose table.kv .cite-w, .prose table.kv .cite { white-space: normal }  /* long source names wrap inside a table on phones, never push the page sideways */
 .behind { margin-top: 2.5rem; background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem; display: grid; gap: .7rem }
 .behind .eyebrow { color: var(--c) }
@@ -1238,9 +1238,9 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .end-box .end-rn { margin: 1.6rem 0 .8rem }
 .end-share { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 }
 .end-share .btn { display: inline-flex; align-items: center; gap: .55rem }
-.btn.fb-share { background: #1877f2; border-color: #1877f2; color: #fff; font-weight: 600 }
-.btn.fb-share:hover, .btn.fb-share:focus-visible { background: #0f5fd0; border-color: #fff; color: #fff }
-.fb-f { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: #fff; color: #1877f2; font: 700 1rem/1 Arial, sans-serif }
+.btn.fb-share { background: #1465d1; border-color: #1465d1; color: #fff; font-weight: 600 }
+.btn.fb-share:hover, .btn.fb-share:focus-visible { background: #0e52ad; border-color: #fff; color: #fff }
+.fb-f { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: #fff; color: #1465d1; font: 700 1rem/1 Arial, sans-serif }
 @media (max-width: 560px) { .end-box { padding: 1.1rem 1rem 1.2rem } .end-share .btn { flex: 1 1 100%; justify-content: center } }
 @media print { .end-box { display: none } }
 @media print { .toc-pill, .h-link { display: none !important } .toc { break-inside: avoid } .toc details > * { display: block } }
@@ -1674,3 +1674,13 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .wn-arch a { color: var(--ink); font-weight: 600 }
 .wn-arch a[aria-current] { text-decoration: none }
 .wn-arch span { color: var(--muted); font-size: .9rem }
+/* Printing or saving as PDF (site check, 4 Dec 2026): the page's light-on-dark text came out faint grey, so the reading text,
+   headings, quotes and captions print as dark ink on white paper */
+@media print {
+  html, body, main, .prose, article, section, .wrap { background: #fff !important; color: #111 !important }
+  .prose p, .prose li, .prose td, .prose th, .prose dd, .prose dt, .prose h1, .prose h2, .prose h3, .prose h4,
+  main h1, main h2, main h3, main h4, main p, main li, .lede, .eyebrow, blockquote, blockquote p, .pull, figcaption, .caption, .cap { color: #111 !important; text-shadow: none !important }
+  blockquote, .pull { border-color: #999 !important; background: none !important }
+  .prose a, main a { color: #111 !important; text-decoration: underline }
+  .prose table.kv, .prose table.kv th, .prose table.kv td { border-color: #bbb !important; color: #111 !important }
+}
