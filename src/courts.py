@@ -1095,7 +1095,7 @@ def page(c):
         mine = [(pname(o["id"]), o["card"][0], o["card"][1]) for o in LIVE if group(o["id"]) == "castle"] + mine
     if grp in ("castle", "tour"):
         R3D = g.get("R3D")
-        chain = ([(f"court-{r['id']}.html", r["title"][0].split(" in about")[0] + " in 3D", r["title"][1].split(" tua")[0] + " mewn 3D") for r in R3D.ready("castle")] if R3D else []) + mine
+        chain = ([(f"court-{r['id']}.html", r["title"][0].split(", c. ")[0].split(" in about")[0] + " in 3D", r["title"][1].split(" tua")[0] + " mewn 3D") for r in R3D.ready("castle")] if R3D else []) + mine
     elif grp == "court":
         chain = [("llys-rhosyr.html", "Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D")] + mine
     else:

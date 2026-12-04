@@ -509,7 +509,7 @@ LONG["The Urdd is founded"] = dict(
     top="fifty",
     figs={
         'fifty': fig('Celebrating the fiftieth anniversary of Urdd Gobaith Cymru (1568123).jpg', 'Geoff Charles', SA4, 'The Urdd celebrates its fiftieth anniversary, photographed by Geoff Charles', 'Yr Urdd yn dathlu ei hanner canmlwyddiant, wedi’i dynnu gan Geoff Charles', 1828, 1200),
-        'badge': fig('Bathodyn Yr Urdd (tua 1946).jpg', 'MairEdwards', SA4, 'An Urdd badge, about 1946', 'Bathodyn yr Urdd, tua 1946', 1023, 1017),
+        'badge': fig('Bathodyn Yr Urdd (tua 1946).jpg', 'Mair Edwards', SA4, 'An Urdd badge, about 1946', 'Bathodyn yr Urdd, tua 1946', 1023, 1017),
         'eisteddfod': fig('Urdd Eisteddfod, Merionethshire (1505582).jpg', 'Geoff Charles', SA4, 'An Urdd Eisteddfod in Meirionnydd, photographed by Geoff Charles', 'Eisteddfod yr Urdd ym Meirionnydd, wedi’i thynnu gan Geoff Charles', 1650, 1250),
         'mistar': fig('Mistar Urdd (cropped).jpg', 'Ben Salter', BY2, 'Mistar Urdd', 'Mistar Urdd', 1568, 1568),
     },

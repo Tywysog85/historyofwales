@@ -7183,7 +7183,13 @@ def home_data(data, towns):
         if p.get("ph"):
             p["ph"] = [p["ph"][0]]
         p.pop("src", None)
-    more = {"eras": [], "facts": d.get("FACTS", [])}
+    more = {"eras": [], "facts": d.get("FACTS", []), "evb": {}}
+    # The words of the timeline events wait in data-home-more.js too (review, 4 Dec 2026, item 14: data-home.js was 507 KB);
+    # the turning points keep theirs, for the age pop-ups. The daily card has its own words in DAY (below).
+    for i, e in enumerate(d.get("EVENTS", [])):
+        if len(e) > 9 and not e[9] and (e[7] or e[8]):
+            more["evb"][i] = [e[7], e[8]]
+            e[7] = e[8] = ""
     for e in d.get("ERAS", []):  # the age pop-up shows the first two paragraphs, then "Open the full chapter page" (30 Nov 2026)
         more["eras"].append([e.get("storyEn", [])[:2], e.get("storyCy", [])[:2]])
         e["storyEn"], e["storyCy"] = [], []
@@ -7474,6 +7480,7 @@ import piccredits as PCR  # noqa: E402  (picture credits on every page)
 import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you are in)
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
 import region_rule as REGION  # noqa: E402  (north-east Wales (Clwyd) and the rest)
+import alt_fill as ALTFILL  # noqa: E402
 import placename_rule as PLN  # noqa: E402  (English place names on English pages, Ifan 30 Nov 2026)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
@@ -7656,7 +7663,9 @@ def main():
     if PLN.report():
         print(PLN.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
+    pages = {name: re.sub(r'href="http://(creativecommons\.org|www\.nationalarchives\.gov\.uk|nationalarchives\.gov\.uk)', r'href="https://\1', text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # licence links straight to https (review, 4 Dec 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
+    pages = ALTFILL.fill(pages)   # real alt text on card pictures, curly apostrophes in captions (src/alt_fill.py, review 4 Dec 2026)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
