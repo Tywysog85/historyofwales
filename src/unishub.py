@@ -44,7 +44,10 @@ OTHER = {
     "event-the-university-of-wales.html": (
         "The University of Wales, 1893", "Prifysgol Cymru, 1893",
         "The national university that joined the colleges of Wales together and gave the nation its own degrees.",
-        "Y brifysgol genedlaethol a unodd golegau Cymru ac a roddodd ei graddau ei hun i’r genedl.", "industrial"),
+        "Y brifysgol genedlaethol a unodd golegau Cymru ac a roddodd ei graddau ei hun i’r genedl.", "industrial"),    "story-llandovery-college.html": (
+        "Llandovery College, 1848 to 2026", "Coleg Llanymddyfri, 1848 hyd 2026",
+        "Thomas Phillips’s school for the children of Wales, with Cymraeg in the classroom: the cradle of Welsh rugby, which closed on 2 December 2026.",
+        "Ysgol Thomas Phillips i blant Cymru, gyda’r Gymraeg yn yr ystafell ddosbarth: crud rygbi Cymru, a gaeodd ar 2 Rhagfyr 2026.", "industrial"),
 }
 
 # (heading EN, heading CY, [page, ...]); a "place-<id>" page takes its name, age and line from the place data
@@ -52,7 +55,7 @@ GROUPS = [
     ("The First Schools of Wales", "Ysgolion Cyntaf Cymru",
      ["event-the-school-of-illtud.html", "event-cadog-at-llancarfan.html", "event-padarn-at-llanbadarn-fawr.html"]),
     ("Colleges for the Cymry, 1571 to 1872", "Colegau i’r Cymry, 1571 hyd 1872",
-     ["event-jesus-college-oxford.html", "event-the-family-at-trefeca.html", "place-st-davids-college-lampeter.html"]),
+     ["event-jesus-college-oxford.html", "event-the-family-at-trefeca.html", "place-st-davids-college-lampeter.html", "story-llandovery-college.html"]),
     ("The Universities", "Y Prifysgolion",
      ["event-a-university-for-wales.html", "place-aberystwyth-university.html", "event-colleges-at-cardiff-and-bangor.html",
       "place-cardiff-university.html", "event-the-university-of-wales.html"]),
