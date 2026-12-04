@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Six Poets and Singers of the Age of Revival, and Three Places from Tinworks to the Ladies of Llangollen", "Chwe Bardd a Chantores o Oes y Deffro, a Thri Lle o'r Gwaith Tun i Foneddigesau Llangollen",
+     "New pages in English and Cymraeg: Dewi Wyn o Eifion, Eben Fardd, Ieuan Glan Geirionydd, Gwilym Hiraethog, Taliesin ab Iolo and Maria Jane Williams (Llinos); and the Aberdulais Tin Works and Falls, the quarry village of Nant Gwrtheyrn, and Plas Newydd, home of the Ladies of Llangollen.",
+     "Tudalennau newydd yn Saesneg a Chymraeg: Dewi Wyn o Eifion, Eben Fardd, Ieuan Glan Geirionydd, Gwilym Hiraethog, Taliesin ab Iolo a Maria Jane Williams (Llinos); a Gwaith Tun a Rhaeadr Aberdulais, pentref chwarel Nant Gwrtheyrn, a Phlas Newydd, cartref Boneddigesau Llangollen.",
+     "person-maria-jane-williams.html"),
     ("2026-12-04", "The Ricemarch Psalter Comes Home, and a Fish Trap at Llanddulas", "Sallwyr Rhygyfarch yn Dod Adref, a Chored Bysgod yn Llanddulas",
      "New finds woven into pages in English and Cymraeg: the books of Sulien’s school at Llanbadarn Fawr together again in Aberystwyth for the first time in almost a thousand years, with new pictures of the psalter’s painted leaves; a great stone and timber fish trap of Tudor times found on the shore of Saint Cynbryd’s Llanddulas; and Thomas Jones’s View in Radnorshire, painted in the open air.",
      "Darganfyddiadau newydd wedi’u gweu i dudalennau yn Saesneg a Chymraeg: llyfrau ysgol Sulien yn Llanbadarn Fawr ynghyd eto yn Aberystwyth am y tro cyntaf ers bron i fil o flynyddoedd, gyda lluniau newydd o ddalennau paentiedig y sallwyr; cored bysgod fawr o garreg a phren o oes y Tuduriaid ar draeth Llanddulas Sant Cynbryd; a View in Radnorshire Thomas Jones, a baentiwyd yn yr awyr agored.",
