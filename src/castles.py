@@ -411,14 +411,16 @@ add("Q8027762", "norman", "Wizo the Fleming", "Wizo’r Ffleming", "c. 1110",
     ["place-wiston-castle.html", "person-llywelyn-fawr.html"])
 add("Q5683760", "norman", "Norman and Flemish lords", "Arglwyddi Normanaidd a Ffleminaidd", "c. 1120",
     "Llywelyn ab Iorwerth burned the town in 1220, but the castle on its rock held.",
-    "Llosgodd Llywelyn ab Iorwerth y dref yn 1220, ond daliodd y castell ar ei graig.")
+    "Llosgodd Llywelyn ab Iorwerth y dref yn 1220, ond daliodd y castell ar ei graig.",
+    ["place-haverfordwest-castle.html"])
 add("Q6965584", "norman", "Norman lords of Narberth", "Arglwyddi Normanaidd Arberth", "13th century",
     "Arberth was the chief court of Pwyll, Prince of Dyfed, in the First Branch of the Mabinogi.",
-    "Arberth oedd prif lys Pwyll, Pendefig Dyfed, ym Mhedair Cainc y Mabinogi, yn y Gainc Gyntaf.")
+    "Arberth oedd prif lys Pwyll, Pendefig Dyfed, ym Mhedair Cainc y Mabinogi, yn y Gainc Gyntaf.",
+    ["place-narberth-castle.html"])
 add("Q7699534", "norman", "Norman lords of Pembroke", "Arglwyddi Normanaidd Penfro", "13th century",
     "In 1471 Jasper Tudor and the young Harri Tudur escaped from Tenby by sea to Brittany.",
     "Yn 1471 dihangodd Siasbar Tudur a Harri Tudur ifanc o Ddinbych-y-pysgod ar y môr i Lydaw.",
-    ["person-harri-tudur.html"])
+    ["place-tenby-castle.html", "person-harri-tudur.html"])
 add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
     "Still a family home, lived in by the same family for centuries.", "Mae’n gartref teuluol o hyd, gyda’r un teulu’n byw ynddo ers canrifoedd.", ["place-picton-castle.html"])
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
@@ -493,6 +495,10 @@ add("Q4185855", "norman", "The lords of Gower", "Arglwyddi Gŵyr", "13th century
 add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval ruins", "William Burges i Ardalydd Bute, ar adfeilion canoloesol", "1875–1891",
     "A fairytale castle in the beech woods above Taff’s Well.", "Castell tylwyth teg yn y coed ffawydd uwchben Ffynnon Taf.",
     ["place-castell-coch.html"])
+add("Q7083449", "later", "The Bassett family", "Teulu Bassett", "c. 1300",
+    "A medieval manor house by the river Thaw, rebuilt by the Bassetts with a gatehouse of 1586 and a three-storey porch of 1600.",
+    "Maenordy canoloesol ger afon Ddawen, a ailgodwyd gan y Bassettiaid gyda phorthdy 1586 a phorth tri llawr 1600.",
+    ["place-old-beaupre-castle.html"])
 
 add("Q3402621", "later", "Thomas Hopper for George Hay Dawkins-Pennant", "Thomas Hopper i George Hay Dawkins-Pennant", "1820–1837",
     "A neo-Norman castle built on the wealth of the Penrhyn slate quarry. Inside is a bed carved from slate.",
