@@ -216,16 +216,93 @@ def hayward_block(n=6):
               "Y diweddaraf gan Will Hayward, y newyddiadurwr arobryn sy’n ysgrifennu am Gymru a gwleidyddiaeth Cymru. Mae pob un yn agor ar ei Substack (yn Saesneg).")
     more = (f'<a class="btn l-en" lang="en" href="{HW_HOME}" target="_blank" rel="noopener">Will Hayward on Substack →</a>'
             f'<a class="btn l-cy" lang="cy" href="{HW_HOME}" target="_blank" rel="noopener">Will Hayward ar Substack →</a>')
-    return f'<style>{YN_CSS}.hw-list a{{border-left-color:#ff6719}}.hw-list a:hover,.hw-list a:focus-visible{{border-color:#ff6719}}</style>{lists}<p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+    return f'<style>{YN_CSS}.yn-list.hw-list a{{border-left-color:#ff6719}}.yn-list.hw-list a:hover,.yn-list.hw-list a:focus-visible{{border-color:#ff6719}}</style>{lists}<p class="yn-note">{note}</p><p class="more-row">{more}</p>'
+
+
+# More Wales Today sources (Ifan, 4 Dec 2026): Nation.Cymru (English), Golwg360 (Cymraeg) and the Senedd's own news
+# (English and Cymraeg lists; the Senedd has no feed, so its "Latest" list is read from its news page). Headlines only,
+# each linking to the story on their own site, nothing copied. Saved copies in src/wales_today_news.json.
+WT_SAVED = os.path.join(HERE, "wales_today_news.json")
+WT_SOURCES = [
+    dict(key="nation", en="From Nation.Cymru", cy="Gan Nation.Cymru", colour="#e4002b", lang="en",
+         feed="https://nation.cymru/feed/", ok=r"^https://nation\.cymru/",
+         home=("https://nation.cymru/news/", "https://nation.cymru/news/"), btn=("All Nation.Cymru news", "Holl newyddion Nation.Cymru"),
+         note=("The latest from Nation.Cymru, the national news service for Wales. Each one opens the full story on nation.cymru (in English).",
+               "Y diweddaraf gan Nation.Cymru, gwasanaeth newyddion cenedlaethol Cymru. Mae pob un yn agor y stori lawn ar nation.cymru (yn Saesneg).")),
+    dict(key="golwg", en="From Golwg360", cy="Gan Golwg360", colour="#00a3e0", lang="cy",
+         feed="https://golwg.360.cymru/ffrwd", ok=r"^https://golwg\.360\.cymru/",
+         home=("https://golwg.360.cymru/newyddion", "https://golwg.360.cymru/newyddion"), btn=("All Golwg360 news", "Holl newyddion Golwg360"),
+         note=("The latest from Golwg360, the daily news service in Cymraeg. Each one opens the full story on golwg.360.cymru (in Cymraeg).",
+               "Y diweddaraf gan Golwg360, y gwasanaeth newyddion dyddiol yn Gymraeg. Mae pob un yn agor y stori lawn ar golwg.360.cymru.")),
+    dict(key="senedd", en="From the Senedd", cy="Gan y Senedd", colour="#00843d", lang="both",
+         page=("https://senedd.wales/senedd-now/news/", "https://senedd.cymru/senedd-nawr/newyddion/"), ok=r"^https://senedd\.(wales|cymru)/senedd-n",
+         home=("https://senedd.wales/senedd-now/news/", "https://senedd.cymru/senedd-nawr/newyddion/"), btn=("All Senedd news", "Holl newyddion y Senedd"),
+         note=("The latest news and explainers from the Senedd, the Welsh Parliament, on its own website.",
+               "Y newyddion a’r esboniadau diweddaraf gan y Senedd, Senedd Cymru, ar ei gwefan ei hun.")),
+]
+
+
+def _clean_url(u):
+    return re.sub(r"[?#].*$", "", html.unescape(u))   # no tracking codes (Golwg360 adds ?mtm_...)
+
+
+def _fetch_senedd(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (historyofwales.cymru headlines)"})
+    with urllib.request.urlopen(req, timeout=8) as r:
+        x = r.read().decode("utf-8", "replace")
+    base = re.match(r"https://[^/]+", url).group(0)
+    return [dict(t=html.unescape(t).strip(), u=base + h, d="")
+            for h, t in re.findall(r'class="grid-item__title-link" href="(/[^"]+)"[^>]*aria-label="([^"]+)"', x)]
+
+
+def wt_headlines(src, lang="en", n=6):
+    """[{t, u, d}] for one Wales Today source, from its feed (or news page) or the saved copy."""
+    items = []
+    if os.environ.get("YESCYMRU_FETCH", "1") != "0":
+        try:
+            if "page" in src:
+                items = _fetch_senedd(src["page"][0 if lang == "en" else 1])
+            else:
+                items = [dict(i, u=_clean_url(i["u"])) for i in _fetch_feed("en", src["feed"])]
+        except Exception as ex:
+            print(f"Wales Today {src['key']} ({type(ex).__name__}): not reached; using src/wales_today_news.json")
+    if not items and os.path.exists(WT_SAVED):
+        with open(WT_SAVED, encoding="utf-8") as fh:
+            items = json.load(fh).get(src["key"] + ("_cy" if lang == "cy" and "page" in src else ""), [])
+    items = [i for i in items if re.match(src["ok"], i.get("u", "")) and not _CELT.search(i.get("t", "") + " " + i.get("u", ""))]
+    return items[:n]
+
+
+def wt_block(src, n=6):
+    bi, e = g["bi"], g["e"]
+    lists = ""
+    for lang in ("en", "cy"):
+        items = wt_headlines(src, lang if src["lang"] == "both" else "en", n)
+        if not items:
+            return ""
+        tl = lang if src["lang"] == "both" else src["lang"]
+        li = ""
+        for i in items:
+            de, dc = _date(i.get("d", ""))
+            t = f'<time datetime="{e(i["d"])}">{de if lang == "en" else dc}</time>' if i.get("d") else ""
+            li += f'<li><a href="{e(i["u"])}" target="_blank" rel="noopener">{t}<b lang="{tl}">{e(i["t"])}</b></a></li>'
+        lists += f'<ul class="yn-list wt-{src["key"]} l-{lang}" lang="{lang}">{li}</ul>'
+    c = src["colour"]
+    more = (f'<a class="btn l-en" lang="en" href="{src["home"][0]}" target="_blank" rel="noopener">{src["btn"][0]} →</a>'
+            f'<a class="btn l-cy" lang="cy" href="{src["home"][1]}" target="_blank" rel="noopener">{src["btn"][1]} →</a>')
+    return (f'<style>{YN_CSS}.yn-list.wt-{src["key"]} a{{border-left-color:{c}}}.yn-list.wt-{src["key"]} a:hover,.yn-list.wt-{src["key"]} a:focus-visible{{border-color:{c}}}</style>'
+            f'{lists}<p class="yn-note">{bi(*src["note"])}</p><p class="more-row">{more}</p>')
 
 
 def politics_section():
-    """The Wales Today page (wales-today.html): YesCymru's headlines, then Will Hayward's posts, each under its own heading."""
+    """The Wales Today page (wales-today.html): YesCymru, Will Hayward, Nation.Cymru, Golwg360 and the Senedd, each under its own heading."""
     bi = g["bi"]
     parts = ""
-    for blk, en, cy in ((news_block(6), "From YesCymru", "Gan YesCymru"), (hayward_block(6), "From Will Hayward", "Gan Will Hayward")):
+    blocks = [(news_block(6), "From YesCymru", "Gan YesCymru"), (hayward_block(6), "From Will Hayward", "Gan Will Hayward")]
+    blocks += [(wt_block(src), src["en"], src["cy"]) for src in WT_SOURCES]
+    for blk, en, cy in blocks:
         if blk:
-            parts += f'<h2 class="np-h" style="margin:2rem 0 .8rem">{bi(en, cy)}</h2>{blk}'  # h2 under the page h1 (site check 4 Dec 2026)
+            parts += f'<h2 class="sub-h np-h" style="margin:2.2rem 0 .8rem">{bi(en, cy)}</h2>{blk}'
     return parts
 
 

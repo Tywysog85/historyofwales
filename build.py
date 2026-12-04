@@ -798,8 +798,8 @@ def wales_today_page():
     """Wales Today / Cymru Heddiw (Ifan, 3 Dec 2026): news and politics of Wales now, YesCymru's headlines and Will Hayward's
     Substack posts, headline links only (src/forum.py politics_section). Its own Menu line after What's New."""
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Wales Today", "Cymru Heddiw", "News and Politics", "Newyddion a Gwleidyddiaeth",
-                 "A selection of news and views on Wales today, from YesCymru and the journalist Will Hayward, refreshed every time the site is published.",
-                 "Detholiad o newyddion a safbwyntiau am Gymru heddiw, gan YesCymru a’r newyddiadurwr Will Hayward, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
+                 "A selection of news and views on Wales today, from YesCymru, the journalist Will Hayward, Nation.Cymru, Golwg360 and the Senedd itself, refreshed every time the site is published.",
+                 "Detholiad o newyddion a safbwyntiau am Gymru heddiw, gan YesCymru, y newyddiadurwr Will Hayward, Nation.Cymru, Golwg360 a’r Senedd ei hun, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
             + section(f'<div id="wales-today">{FORUM.politics_section()}</div>'
                       f'<p class="more-row"><a class="btn" href="whatsnew.html">{bi("What’s new on the site", "Beth sy’n newydd ar y wefan")} →</a>'
                       f'<a class="btn" href="era-today.html">{bi("The story of Wales today", "Hanes Cymru heddiw")} →</a></p>', top=True))
@@ -3114,6 +3114,28 @@ def story_length(m):
     return next(k for k, _, _, t in STORY_LENGTHS if t(m))
 
 
+def sf_toggle(en, cy):
+    """Phones: one Filter button that opens and closes the filter rows (Ifan, 4 Dec 2026). Hidden on computers (src/browse.css)."""
+    return (f'<button type="button" class="sf-toggle" aria-expanded="true"><span class="sf-t">{bi("Filter", "Hidlo")}</span>'
+            f'<small class="sf-what">{bi(en, cy)}</small><b class="sf-on" hidden></b><i class="sf-chev" aria-hidden="true"></i></button>')
+
+
+# phones: the filter rows fold behind the Filter button so the list starts near the top (Ifan, 4 Dec 2026).
+# Runs straight after the filters, so they never flash open; on computers the button is hidden and the rows always show.
+SF_FOLD_JS = """<script>(function () {
+  var s = document.scripts, box = s[s.length - 1].previousElementSibling;
+  while (box && !box.classList.contains("sf")) box = box.previousElementSibling;
+  var b = box && box.querySelector(".sf-toggle"); if (!b) return;
+  var on = b.querySelector(".sf-on"), cy = document.documentElement.classList.contains("cy");
+  function set(open) { box.classList.toggle("folded", !open); b.setAttribute("aria-expanded", String(open)); }
+  function mark() { var n = box.querySelectorAll('.sf-row .chip[aria-pressed="true"]:not([data-v=""])').length; on.hidden = !n; on.textContent = n ? (cy ? n + " wedi’u dewis" : n + " chosen") : ""; }
+  set(false);
+  b.addEventListener("click", function () { set(box.classList.contains("folded")); });
+  box.addEventListener("click", function () { setTimeout(mark, 0); });
+  document.addEventListener("DOMContentLoaded", mark);
+})();</script>"""
+
+
 def story_filters():
     """Subject, age and reading-time filters above the long reads (src/static/stories.js does the filtering).
     Each group is a row of chips, one row to swipe on phones; the ages keep their dates (EDITORIAL.md)."""
@@ -3137,12 +3159,12 @@ def story_filters():
     ages = "".join(chip("age", x["id"], bi(x["en"], x["cy"]) + f' <span class="c-dates">{bi(x["spanEn"], x["spanCy"])}</span>', n_era[x["id"]], x["id"])
                    for x in D.ERAS if n_era.get(x["id"]))
     lengths = "".join(chip("time", k, bi(en, cy), n_len[k]) for k, en, cy, _ in STORY_LENGTHS if n_len[k])
-    return (f'<div class="sf" id="sf" hidden>'
+    return (f'<div class="sf" id="sf" hidden>' + sf_toggle("Subject, Age, Reading Time", "Pwnc, Oes, Amser Darllen")
             + group("subject", "Subject", "Pwnc", subjects)
             + group("age", "Age", "Oes", ages)
             + group("time", "Reading time", "Amser darllen", lengths)
             + f'<div class="sf-foot"><p class="people-count" id="sf-count" role="status"></p>'
-            f'<button type="button" class="btn ghost" id="sf-clear" hidden>{bi("Show all long reads", "Dangos pob erthygl")}</button></div></div>'
+            f'<button type="button" class="btn ghost" id="sf-clear" hidden>{bi("Show all long reads", "Dangos pob erthygl")}</button></div></div>' + SF_FOLD_JS +
             f'<p class="sf-none" id="sf-none" hidden>{bi("No long read matches all of these. Try fewer filters.", "Does dim erthygl yn cyfateb i bob un o’r rhain. Rhowch gynnig ar lai o hidlwyr.")}</p>'), subj
 
 
