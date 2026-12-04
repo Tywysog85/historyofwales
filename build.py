@@ -798,8 +798,8 @@ def wales_today_page():
     """Wales Today / Cymru Heddiw (Ifan, 3 Dec 2026): news and politics of Wales now, YesCymru's headlines and Will Hayward's
     Substack posts, headline links only (src/forum.py politics_section). Its own Menu line after What's New."""
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Wales Today", "Cymru Heddiw", "News and Politics", "Newyddion a Gwleidyddiaeth",
-                 "A selection of news and views on Wales today, from YesCymru and the journalist Will Hayward, refreshed every time the site is published.",
-                 "Detholiad o newyddion a safbwyntiau am Gymru heddiw, gan YesCymru a’r newyddiadurwr Will Hayward, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
+                 "A selection of news and views on Wales today, from YesCymru, the journalist Will Hayward, Nation.Cymru, Golwg360 and the Senedd itself, refreshed every time the site is published.",
+                 "Detholiad o newyddion a safbwyntiau am Gymru heddiw, gan YesCymru, y newyddiadurwr Will Hayward, Nation.Cymru, Golwg360 a’r Senedd ei hun, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
             + section(f'<div id="wales-today">{FORUM.politics_section()}</div>'
                       f'<p class="more-row"><a class="btn" href="whatsnew.html">{bi("What’s new on the site", "Beth sy’n newydd ar y wefan")} →</a>'
                       f'<a class="btn" href="era-today.html">{bi("The story of Wales today", "Hanes Cymru heddiw")} →</a></p>', top=True))
