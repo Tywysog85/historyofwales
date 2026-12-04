@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Halls, Tower-Houses and Timber Houses, the English Brut and Enwogion Cymru", "Neuaddau, Tai Tŵr a Thai Ffrâm Bren, y Brut Saesneg ac Enwogion Cymru",
+     "Five new long reads in English and Cymraeg: the vaulted halls and tower-houses of Pembrokeshire, the black-and-white timber houses of Powys, the stone houses of Tudor Eryri, the Brut that made Brutus the beginning of England’s own history, and Robert Williams’s Enwogion Cymru of 1852; with longer pages on Cadwallon, Cadwaladr, Nennius, Tysilio and Iestyn ap Gwrgant.",
+     "Pum erthygl newydd yn Saesneg a Chymraeg: neuaddau cromennog a thai tŵr Sir Benfro, tai ffrâm bren du-a-gwyn Powys, tai cerrig Eryri yn oes y Tuduriaid, y Brut a wnaeth Frutus yn ddechrau hanes Lloegr ei hun, ac Enwogion Cymru Robert Williams o 1852; gyda thudalennau hwy ar Gadwallon, Cadwaladr, Nennius, Tysilio ac Iestyn ap Gwrgant.",
+     "story-vaulted-halls-pembrokeshire.html"),
     ("2026-12-04", "Llandovery Castle, Builth Castle and Llywelyn of Caeo", "Castell Llanymddyfri, Castell Buallt a Llywelyn o Gaeo",
      "Fuller pages in English and Cymraeg: Llandovery Castle, held by the Lord Rhys and his sons, where Llywelyn ap Gruffudd Fychan gave his life for Owain Glyndŵr; Builth Castle and the betrayal of December 1282; and Llywelyn of Caeo’s own story, from his house in Caeo to his statue by the castle.",
      "Tudalennau llawnach yn Saesneg a Chymraeg: Castell Llanymddyfri, a ddaliwyd gan yr Arglwydd Rhys a’i feibion, lle rhoddodd Llywelyn ap Gruffudd Fychan ei fywyd dros Owain Glyndŵr; Castell Buallt a brad Rhagfyr 1282; a hanes Llywelyn o Gaeo ei hun, o’i lys yng Nghaeo hyd at ei gerflun ger y castell.",
@@ -2101,6 +2105,7 @@ NEWS = [
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-vaulted-halls-pembrokeshire.html": ['long-reads/vaulted-halls-pembrokeshire', 'long-reads/timber-houses-powys', 'long-reads/snowdonia-house', 'long-reads/brut-chronicles-of-england', 'long-reads/enwogion-cymru-1852', 'people/cadwallon', 'people/cadwaladr', 'people/nennius', 'people/tysilio', 'people/iestyn-ap-gwrgant'],
     # a key "YYYY-MM-DD|link" belongs to that day's line only; a plain link key serves every line with that link that has
     # no dated key of its own (site check, 3 Dec 2026: two lines sharing a link showed the older line's list)
     "2026-12-03|place-caerffili.html": ['3d/caerphilly', 'places/caerffili'],
