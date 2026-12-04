@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Phone Filter button (4 Dec 2026):** long reads and Browse A to Z filters (`.sf`) fold behind one Filter button on phones: `sf_toggle()` + `SF_FOLD_JS` in `build.py` (browse uses `g[...]`), CSS in `src/browse.css`. The script sits straight after the filters so they never flash open; a coloured left strip needs `border: 1px solid var(--edge)` too (card_borders check).
 ### A news-led long read: Llandovery College (4 Dec 2026)
 `src/llandovery_college.py` (STORY + CITES, wired in `features.py`, `cites.py`, `routes.py` CY_NAMES, `related.py`, `pictures.py` EXTRA/PAGE). For current news, confirm the date in two outlets that agree (Nation.Cymru, Herald.Wales) and note any that differ in the file's comments. Commons category listing from the cloud is rate-limited: run the `api.php?generator=categorymembers&prop=imageinfo` fetch in the built-in browser on commons.wikimedia.org instead; `Special:FilePath/<file>?width=600` still downloads from the cloud.
 - **Local Stories hub (4 Dec 2026):** `src/localstories.py`; a new local long read needs one line in `STORIES` (id, county key from `COUNTIES`, all 22 counties, Powys first); empty counties show "Coming soon". Welsh address via `CY_TOP` in `src/routes.py` (`/cy/straeon-lleol`). Gotcha: class `ls-back` is the Listen player's back button, so the hub's link-back box uses `locs-back`.
