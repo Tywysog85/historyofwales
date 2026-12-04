@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Who Paid for Care Before the NHS? Tredegar’s Own Health Service", "Pwy a Dalai am Ofal cyn y GIG? Gwasanaeth Iechyd Tredegar Ei Hun",
+     "The NHS page is now one full story, with a new chapter from the Tredegar Medical Aid Society’s own minute books: a woman’s new artificial limb in 1938, the limb-wearers who won free repairs, and Bevan’s road from the hospital committee to the Commons.",
+     "Mae tudalen y GIG bellach yn un stori lawn, gyda phennod newydd o lyfrau cofnodion Cymdeithas Cymorth Meddygol Tredegar ei hun: aelod artiffisial newydd i fenyw yn 1938, y gwisgwyr a enillodd atgyweirio am ddim, a ffordd Bevan o bwyllgor yr ysbyty i Dŷ’r Cyffredin.",
+     "event-the-nhs.html#who-paid-for-care-before-the-nhs"),
     ("2026-12-04", "The Ricemarch Psalter Comes Home, and a Fish Trap at Llanddulas", "Sallwyr Rhygyfarch yn Dod Adref, a Chored Bysgod yn Llanddulas",
      "New finds woven into pages in English and Cymraeg: the books of Sulien’s school at Llanbadarn Fawr together again in Aberystwyth for the first time in almost a thousand years, with new pictures of the psalter’s painted leaves; a great stone and timber fish trap of Tudor times found on the shore of Saint Cynbryd’s Llanddulas; and Thomas Jones’s View in Radnorshire, painted in the open air.",
      "Darganfyddiadau newydd wedi’u gweu i dudalennau yn Saesneg a Chymraeg: llyfrau ysgol Sulien yn Llanbadarn Fawr ynghyd eto yn Aberystwyth am y tro cyntaf ers bron i fil o flynyddoedd, gyda lluniau newydd o ddalennau paentiedig y sallwyr; cored bysgod fawr o garreg a phren o oes y Tuduriaid ar draeth Llanddulas Sant Cynbryd; a View in Radnorshire Thomas Jones, a baentiwyd yn yr awyr agored.",
