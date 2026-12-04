@@ -534,7 +534,7 @@ NAV_BIG = [("wales-in-10.html", "Start Here", "Dechrau Yma", "Wales in 10 minute
            ("explore-places.html", "Places", "Lleoedd", "Your town, castles, maps and days out", "Eich tref, cestyll, mapiau a diwrnodau allan"),
            ("stories.html", "Long Reads", "Erthyglau", "The big stories, told in full", "Y straeon mawr, yn llawn"),
            ("library.html", "Library", "Llyfrgell", "The old Welsh books in full", "Yr hen lyfrau Cymraeg yn llawn"),
-           ("legends.html", "Legends", "Chwedlau", "Arthur, the Mabinogi and the old tales", "Arthur, y Mabinogi a’r hen chwedlau"),
+           ("legends.html", "Legends", "Chwedlau", "Arthur, the Mabinogi and the old stories", "Arthur, y Mabinogi a’r hen straeon"),
            ("welsh.html", "Learn Welsh", "Dysgu Cymraeg", "First words of Cymraeg", "Geiriau cyntaf y Gymraeg"),
            ("play.html", "Play", "Chwarae", "Quizzes and games", "Cwisiau a gemau")]
 NAV_TOP_CY = [h for h, a, b in NAV_TOP]  # same order as English (Ifan, 23 Nov 2026)
@@ -825,10 +825,9 @@ def nav(active="", skip="#main", home=False):
     # The row of section links in the top bar is gone (Ifan, 23 Nov 2026): every one is in the Menu's big list
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
-    # Home, Ages and Timeline first (Ifan, 23 Nov 2026). On phones Play is left out of this list: CSS hides .m-desk up to 760 px.
+    # Home, Ages and Timeline first (Ifan, 23 Nov 2026). Phones show the same 12 as PC, Play included (Ifan, 4 Dec 2026).
     def big_one(h, t, why, lang, n):
-        desk = " m-desk" if h == "play.html" else ""   # on phones Play is left out of this list: CSS hides .m-desk up to 760 px
-        return (f'<li class="l-{lang}{desk}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>'
+        return (f'<li class="l-{lang}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>'
                 f'<span class="m-t">{e(t)}<small class="m-why">{e(why)}</small></span></a></li>')
     # Home first, then NAV_BIG in the same order in both languages (outside navigation review, Ifan 28 Nov 2026)
     big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, de, "en", i + 2) for i, (h, a, b, de, dc) in enumerate(NAV_BIG))
@@ -2509,7 +2508,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
-    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-surnames", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
+    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-surnames", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "welsh-and-hebrew", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
 import defenders as _DFS  # the more defenders of the old records (src/defenders.py WIRE) go on their shelf
