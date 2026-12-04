@@ -1866,6 +1866,13 @@ for _k in ("stfagans", "bigpit", "margam", "waterfront-museum", "newtown-textile
 LINKS["dinorwig"] = LINKS["dinorwig"] + [("place-slate-museum.html", "The National Slate Museum at Gilfach Ddu", "Amgueddfa Lechi Cymru yng Ngilfach Ddu")]
 LINKS["stfagans"] = LINKS["stfagans"] + [("place-national-museum-cardiff.html", "National Museum Cardiff", "Amgueddfa Genedlaethol Caerdydd")]
 LINKS["margam"] = LINKS["margam"] + [("place-margam-castle.html", "Margam Castle, the Talbots’ house in the park", "Castell Margam, tŷ’r Talbotiaid yn y parc")]
+# The universities and colleges of Wales (src/unis.py, Ifan 4 Dec 2026); the hub is src/unishub.py
+import unis as _UNIS
+NEW += [P(*_p) for _p in _UNIS.PLACES]
+for _k, _v in _UNIS.LINKS.items():
+    LINKS[_k] = _v
+for _k, _v in _UNIS.PEOPLE.items():
+    PEOPLE[_k] = _v
 # Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
 import wool as _WOOLPL
 NEW += [P(*_p) for _p in _WOOLPL.PLACES]

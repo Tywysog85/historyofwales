@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "The Universities and Colleges of Wales", "Prifysgolion a Cholegau Cymru",
+     "A new section for every university and college of Wales, from the schools of Illtud and Cadog to today, with the first three full pages: St David’s College, Lampeter, the oldest degree-giving college in Wales; Aberystwyth, the people’s college built with the pennies of the chapels; and Cardiff, from the old Infirmary on Newport Road to the white Main Building in Cathays Park.",
+     "Adran newydd i bob prifysgol a choleg yng Nghymru, o ysgolion Illtud a Chadog hyd heddiw, gyda’r tair tudalen lawn gyntaf: Coleg Dewi Sant, Llanbedr Pont Steffan, y coleg hynaf i roi graddau yng Nghymru; Aberystwyth, coleg y werin a godwyd â cheiniogau’r capeli; a Chaerdydd, o’r hen Glafdy ar Heol Casnewydd i’r Prif Adeilad gwyn ym Mharc Cathays.",
+     "universities.html"),
     ("2026-12-04", "Abercarn, Pontyberem and Mynydd Drumau", "Abercarn, Pontyberem a Mynydd Drumau",
      "Three new ten-minute pages: Abercarn of the Welsh Church of Lady Llanover and the Prince of Wales Colliery disaster of 1878; Pontyberem of the Gwendraeth anthracite pits and the first Menter Iaith; and Mynydd Drumau above Skewen, with its Bronze Age cairns and Carreg Bica, the stone that goes down to the river to drink on Easter morning.",
      "Tair tudalen newydd deg munud: Abercarn, Eglwys Gymraeg Arglwyddes Llanofer a thrychineb Glofa Tywysog Cymru yn 1878; Pontyberem, pyllau glo carreg y Gwendraeth a’r Fenter Iaith gyntaf; a Mynydd Drumau uwchben Sgiwen, gyda’i garneddau o Oes yr Efydd a Charreg Bica, y maen sy’n mynd i lawr i’r afon i yfed fore’r Pasg.",
