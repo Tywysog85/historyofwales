@@ -7398,10 +7398,10 @@ def main():
     pages["forum.html"] = FORUM.page()  # the forum (src/forum.py, worker/src/forum.js), in the footer beside About
     pages["about.html"] = AB.about_page()
     pages["accessibility.html"] = AB.accessibility_page()
-    pages["shop.html"] = page("shop.html", "Shop · History of Wales", "Prints of the 3D castles and old maps of Wales, and the long reads as ebooks, coming soon; and how to support the site on Ko-fi and Patreon.",
+    pages["shop.html"] = page("shop.html", "Shop · History of Wales", "The Twelve Ages of Wales ebook, prints of the 3D castles coming soon, and how to support the site on Ko-fi and Patreon.",
                               hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Shop", "Siop", "The History of Wales Shop", "Siop Hanes Cymru",
-                                   "Prints of the 3D castles and the old maps of Wales, and the long reads as ebooks to keep, coming soon. Every sale will help keep the rest of the site free.",
-                                   "Printiau o’r cestyll 3D a hen fapiau Cymru, a’r erthyglau hir fel e-lyfrau i’w cadw, yn dod yn fuan. Bydd pob gwerthiant yn helpu i gadw gweddill y wefan am ddim.")
+                                   "My ebook, The Twelve Ages of Wales, on sale now, and prints of the 3D castles coming soon. Every sale helps keep the rest of the site free.",
+                                   "Fy e-lyfr, The Twelve Ages of Wales, ar werth nawr, a phrintiau o’r cestyll 3D yn dod yn fuan. Mae pob gwerthiant yn helpu i gadw gweddill y wefan am ddim.")
                               + SUP.shop_main(PX.card_img), era="medieval", og_type="website")
     PCR.setup()   # picture credits: every picture's maker and licence (src/piccredits.py)
     pages["picture-credits.html"] = page("picture-credits.html", "Picture credits", "Every picture on History of Wales, with the person who made it and the licence it is shared under.", PCR.page_main(globals()), era="modern")
