@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Llandovery Castle, Builth Castle and Llywelyn of Caeo", "Castell Llanymddyfri, Castell Buallt a Llywelyn o Gaeo",
+     "Fuller pages in English and Cymraeg: Llandovery Castle, held by the Lord Rhys and his sons, where Llywelyn ap Gruffudd Fychan gave his life for Owain Glyndŵr; Builth Castle and the betrayal of December 1282; and Llywelyn of Caeo’s own story, from his house in Caeo to his statue by the castle.",
+     "Tudalennau llawnach yn Saesneg a Chymraeg: Castell Llanymddyfri, a ddaliwyd gan yr Arglwydd Rhys a’i feibion, lle rhoddodd Llywelyn ap Gruffudd Fychan ei fywyd dros Owain Glyndŵr; Castell Buallt a brad Rhagfyr 1282; a hanes Llywelyn o Gaeo ei hun, o’i lys yng Nghaeo hyd at ei gerflun ger y castell.",
+     "person-llywelyn-ap-gruffudd-fychan.html"),
     ("2026-12-03", "Cymraeg and Hebrew: the scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a’u gosododd ochr yn ochr",
      "A new long read in English and Cymraeg: Dr John Davies of Mallwyd, who called Cymraeg ‘almost Hebrew’ in 1621, Charles Edwards, who heard the prophets speaking Welsh in 1675, and Henry Rowlands’s Comparative Table of 1723, with their own word pairs, from bara and barah to drwg, drwg, and the great grammarian Sir John Morris-Jones, who took up the question again in 1900.",
      "Erthygl newydd yn Saesneg a Chymraeg: Dr John Davies o Fallwyd, a alwodd y Gymraeg ‘bron yn Hebraeg’ yn 1621, Charles Edwards, a glywodd y proffwydi’n siarad Cymraeg yn 1675, a Thabl Cymharol Henry Rowlands yn 1723, gyda’u parau o eiriau eu hunain, o bara a barah i drwg, drwg, a’r gramadegydd mawr Syr John Morris-Jones, a gododd y cwestiwn eto yn 1900.",
@@ -2142,6 +2146,7 @@ GROUPS = {
     "person-gareth-jones.html": ['people/custennin-fendigaid', 'people/gwladus-ddu', 'people/arthur-prince-of-wales', 'people/john-wynn-gwydir', 'people/thomas-picton', 'people/william-jones-chartist', 'people/paul-robeson', 'people/gareth-jones'],
     "person-zephaniah-williams.html": ['people/zephaniah-williams', 'people/dafydd-gam'],
     "person-johnny-owen.html": ['people/joe-calzaghe', 'people/johnny-owen'],
+    "person-llywelyn-ap-gruffudd-fychan.html": ['people/llywelyn-ap-gruffudd-fychan', 'places/llanymddyfri', 'places/builth-castle'],
     "place-caergwrle-castle.html": ['places/caergwrle-castle', 'places/cefnllys-castle', 'places/ewloe', 'places/gwrych-castle', 'places/hay-castle', 'places/margam-castle', 'places/morgraig-castle', 'places/morlais-castle', 'places/wiston-castle', 'places/aberdyfi-castle', 'places/brecon-castle', 'places/dolforwyn'],
     "place-ruthin-castle.html": ['places/newcastle-emlyn-castle', 'places/newport-castle-pembrokeshire', 'places/penrhyn', 'places/penrice-castle', 'places/picton-castle', 'places/ruperra-castle', 'places/ruthin-castle', 'places/sycharth', 'places/barry-castle', 'places/benton-castle', 'places/bronllys-castle', 'places/builth-castle'],
     "place-dryslwyn.html": ['places/caldicot-castle', 'places/candleston-castle', 'places/oxwich-castle', 'places/oystermouth-castle', 'places/st-donats-castle', 'places/st-fagans-castle', 'places/abergavenny-castle', 'places/dryslwyn', 'places/gwydir-castle', 'places/hawarden-old-castle', 'places/loughor-castle', 'places/neath-castle'],
