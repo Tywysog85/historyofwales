@@ -119,7 +119,7 @@ RECONS = [
                ("Siân Rees and Chris Caple, the Cadw guide to Dinefwr and Dryslwyn, at Castles of Wales", "https://www.castlewales.com/dinefwr.html"),
                ("Royal Commission (Coflein), Dinefwr Castle, 425", "https://coflein.gov.uk/en/sites/425"),
                ("Medieval Heritage, Dinefwr Castle (phased plan)", "https://medievalheritage.eu/en/main-page/heritage/wales/dinefwr-castle/")]),
-    dict(id="dolbadarn", place="dolbadarn", era="medieval", mb=44,
+    dict(id="dolbadarn", place="dolbadarn", era="medieval", mb=43,
          title=("Dolbadarn Castle, c. 1270", "Castell Dolbadarn tua 1270"),
          card=("Stand on the rock above the lakes at Dolbadarn, the castle of the princes of Gwynedd, in about 1270.",
                "Safwch ar y graig uwchben y llynnoedd yn Nolbadarn, castell tywysogion Gwynedd, tua 1270."),
