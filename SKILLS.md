@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Welsh page showing to English searchers** (4 Dec): Google may rank the `/cy/` twin for an English query (Port Eynon, position 5, 0 clicks). hreflang was already right; fix is a `TC`/`DC` title in `src/seo_gsc.py` that leads with the name people type and a hook. Read Search Console Pages.csv for `/cy/` rows with many showings.
 ### PC alert to chat (4 Dec 2026)
 A PC job reaches Ifan in chat with no email: force-push a text file to its own branch (`pc-alerts`, never main); the hourly cloud check reads it with `git fetch origin pc-alerts` and `git show FETCH_HEAD:<file>`, with a state file so each alert is told once.
 ### Growing saint pages to ten minutes (4 Dec 2026)
