@@ -1196,7 +1196,7 @@ OTD += [
   "Ganed y gantores ym Mhontardawe. Dechreuodd ganu yn Gymraeg, ac aeth ei ‘Those Were the Days’ i rif un yn 1968 ar label Apple y Beatles.",
   "person-mary-hopkin.html", "g59-bbc-mhopkin-bio,g08-bbc-mhopkin,g59-nation-mhopkin"),
  ("05-19", 1812, "born", "Lady Charlotte Guest", "Arglwyddes Charlotte Guest",
-  "Born in Lincolnshire. She made Wales her life’s work: her English Mabinogion, published from 1838, carried the old Welsh tales to the world.",
+  "Born in Lincolnshire. She made Wales her life’s work: her English Mabinogion, published from 1838, carried the old Welsh stories to the world.",
   "Ganed yn Swydd Lincoln. Gwnaeth Gymru’n waith ei hoes: aeth ei Mabinogion Saesneg, a gyhoeddwyd o 1838 ymlaen, â’r hen chwedlau Cymreig i’r byd.",
   "person-lady-charlotte-guest.html", "pi-cguest-dwb"),
 ]

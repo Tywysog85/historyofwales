@@ -196,7 +196,7 @@ CITES.update({
         "Black_Death_in_England"),
     "gl-white-wiki": _wiki(
         "White Book of Rhydderch",
-        "Mostly written in south-west Wales (Dyfed) about 1350, the earliest collection of Welsh prose; five scribes, probably working at Strata Florida; most probably made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, Llangeitho, a man learned in Welsh law; now Peniarth MSS 4 and 5, once one book: Peniarth 4 holds the tales now called the Mabinogion, and Peniarth 5 religious texts; its contents are very like those of the Red Book of Hergest.",
+        "Mostly written in south-west Wales (Dyfed) about 1350, the earliest collection of Welsh prose; five scribes, probably working at Strata Florida; most probably made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, Llangeitho, a man learned in Welsh law; now Peniarth MSS 4 and 5, once one book: Peniarth 4 holds the stories now called the Mabinogion, and Peniarth 5 religious texts; its contents are very like those of the Red Book of Hergest.",
         "Ysgrifennwyd yn bennaf yn ne-orllewin Cymru (Dyfed) tua 1350, y casgliad hynaf o ryddiaith Gymraeg; pum copïydd, yn gweithio yn Ystrad Fflur yn ôl pob tebyg; fe’i gwnaed, mae’n debyg, i Rydderch ab Ieuan Llwyd o Barcrhydderch, Llangeitho, gŵr hyddysg yng nghyfraith Hywel; Peniarth 4 a 5 heddiw, un llyfr gynt: yn Peniarth 4 mae’r chwedlau a elwir yn awr y Mabinogion, ac yn Peniarth 5 destunau crefyddol; mae ei gynnwys yn debyg iawn i Lyfr Coch Hergest.",
         "White_Book_of_Rhydderch"),
     "gl-owain-wiki": _wiki(
@@ -592,7 +592,7 @@ LONG["The White Book of Rhydderch"] = dict(
                       "Dechrau Breuddwyd Macsen Wledig yn Llyfr Gwyn Rhydderch", 867, 762),
     },
     en=[
-        "About the middle of the fourteenth century five scribes made a great book of Welsh tales. It keeps the earliest complete texts of the Four Branches of the Mabinogi and of Culhwch and Olwen, with all but one of the tales now called the Mabinogion.[[cite:nlw-white,g19-dwb-rhydderch]]",
+        "About the middle of the fourteenth century five scribes made a great book of Welsh stories. It keeps the earliest complete texts of the Four Branches of the Mabinogi and of Culhwch and Olwen, with all but one of the stories now called the Mabinogion.[[cite:nlw-white,g19-dwb-rhydderch]]",
         "|| Made | About 1350",
         "|| For | Rhydderch ab Ieuan Llwyd of Parcrhydderch",
         "|| Kept | National Library of Wales, Peniarth MSS 4 and 5",
@@ -600,9 +600,9 @@ LONG["The White Book of Rhydderch"] = dict(
         "It was made for Rhydderch ab Ieuan Llwyd of Parcrhydderch, near Llangeitho in Ceredigion, a man of the law and a patron of letters. The scribes most likely worked at Strata Florida, the abbey of the princes of Deheubarth, where generations of them were buried.[[cite:g19-dwb-rhydderch,nlw-white,g07-cadw-strata]]",
         "!! macsen",
         "## Pwyll, Branwen, Manawydan and Math",
-        "In its pages are the Four Branches, with Culhwch and Olwen and five other tales. Beside them are Welsh translations of religious texts, lives of the saints and tales of Charlemagne, with early poetry and triads. The book is now in two parts, Peniarth 4 and Peniarth 5.[[cite:g19-dwb-rhydderch,nlw-white]]",
+        "In its pages are the Four Branches, with Culhwch and Olwen and five other stories. Beside them are Welsh translations of religious texts, lives of the saints and stories of Charlemagne, with early poetry and triads. The book is now in two parts, Peniarth 4 and Peniarth 5.[[cite:g19-dwb-rhydderch,nlw-white]]",
         "## Two great books",
-        "The Red Book of Hergest, written around 1400, holds all eleven of the tales too, and between them these two books keep the tales of the Mabinogion.[[cite:g11-rhyddiaith-redbook,g19-dwb-rhydderch]]",
+        "The Red Book of Hergest, written around 1400, holds all eleven of the stories too, and between them these two books keep the stories of the Mabinogion.[[cite:g11-rhyddiaith-redbook,g19-dwb-rhydderch]]",
     ],
     cy=[
         "Tua chanol y bedwaredd ganrif ar ddeg gwnaeth pump o gopïwyr lyfr mawr o chwedlau Cymraeg. Mae’n cadw’r testunau cyflawn cynharaf o Bedair Cainc y Mabinogi ac o Gulhwch ac Olwen, gyda phob un ond un o’r chwedlau a elwir yn awr y Mabinogion.[[cite:nlw-white,g19-dwb-rhydderch]]",
@@ -677,7 +677,7 @@ LONG["The Red Book of Hergest"] = dict(
         "|| Scribe | Hywel Fychan ap Hywel Goch of Buellt",
         "|| Kept | Jesus College, Oxford (MS 111)",
         "## A library in one book",
-        "In it are all eleven tales of the Mabinogion, the Chronicle of the Princes, the elegy for Llywelyn ap Gruffudd, the poems of Heledd and the cures of the Physicians of Myddfai.[[cite:g11-rhyddiaith-redbook,nlw-chronicle,me-elegy-dwb,g10-nation-heledd,g06-nbgw-myddfai]]",
+        "In it are all eleven stories of the Mabinogion, the Chronicle of the Princes, the elegy for Llywelyn ap Gruffudd, the poems of Heledd and the cures of the Physicians of Myddfai.[[cite:g11-rhyddiaith-redbook,nlw-chronicle,me-elegy-dwb,g10-nation-heledd,g06-nbgw-myddfai]]",
         "!! cols",
         "## Hopcyn ap Tomas",
         "Hopcyn ap Tomas ab Einion lived at Ynysdawy in the parish of Llangyfelach. In July 1403, at Carmarthen, Owain Glyndŵr himself sought him out to learn what the old prophecies foretold, for Hopcyn was known as a “master of Brut”.[[cite:bk-hopcyn-dwb,gl-ogs-1403]]",

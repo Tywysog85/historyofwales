@@ -337,7 +337,7 @@ REFS = {
    "Every picture in the book, in colour, with notes in Welsh and English.", "Pob llun yn y llyfr, mewn lliw, gyda nodiadau yn Gymraeg a Saesneg."), _LAWS, HUWS]),
  "book-boston": dict(items=[_LAWS, HUWS, _NLWG]),
  "book-peniarth-6": dict(items=[(_Bk, "Sioned Davies (trans.)", "The Mabinogion", "Oxford World’s Classics, 2007",
-   "The tales in English.", "Y chwedlau yn Saesneg."), HUWS, _NLWG]),
+   "The stories in English.", "Y chwedlau yn Saesneg."), HUWS, _NLWG]),
  "book-peniarth-16": dict(items=[(_Bk, "Rachel Bromwich (ed. and trans.)", "Trioedd Ynys Prydein: The Triads of the Island of Britain", "University of Wales Press, 4th edition 2014",
    "The great edition of the triads, built on Peniarth 16.", "Argraffiad mawr y trioedd, wedi’i seilio ar Peniarth 16."), HUWS]),
  "book-peniarth-17": dict(dwb=["gruffudd-ap-cynan"], items=[(_P, "D. Simon Evans (ed.)", "Historia Gruffud vab Kenan", "University of Wales Press, 1977",
@@ -415,7 +415,7 @@ CENTURIES = [  # key, label EN, label CY, first year, last year
 ]
 
 HUB_INTRO_EN = [
-  "Most of what we know of early Wales, its poetry, its laws, its tales, its saints and its kings, has come down to us in books written by hand. About eight hundred years of them survive, from the Welsh notes in the margins of a gospel book of the eighth century to the poets’ own books of the fifteenth.",
+  "Most of what we know of early Wales, its poetry, its laws, its stories, its saints and its kings, has come down to us in books written by hand. About eight hundred years of them survive, from the Welsh notes in the margins of a gospel book of the eighth century to the poets’ own books of the fifteenth.",
   "Daniel Huws, who was keeper of manuscripts at the National Library of Wales, counted that over fifty Welsh books survive from the hundred years between the middle of the thirteenth century and the middle of the fourteenth alone.[[cite:huws-hmc]] Here are the greatest of all the medieval manuscripts of Wales: when each was written, where it is kept today, and where you can turn its pages yourself, free, online.",
 ]
 HUB_INTRO_CY = [

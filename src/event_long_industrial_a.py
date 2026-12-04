@@ -787,7 +787,7 @@ LONG["The Mabinogion in English"] = dict(
         "|| Welsh text | From the Red Book of Hergest, prepared by Tegid",
         "|| Translator | Lady Charlotte Guest",
         "## Lady Charlotte",
-        "Charlotte was born on 19 May 1812 at Uffington House in Lincolnshire.[[cite:pi-cguest-dwb]] Carnhuanawc was her chief helper in the work of putting the tales into English.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
+        "Charlotte was born on 19 May 1812 at Uffington House in Lincolnshire.[[cite:pi-cguest-dwb]] Carnhuanawc was her chief helper in the work of putting the stories into English.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
         "## The books",
         "Her Mabinogion was printed by W. Rees of Llandovery and published by Longman in London. The Welsh text came from the Red Book of Hergest, copied for her by Tegid.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
         "!! rhonabwy",

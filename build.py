@@ -250,7 +250,7 @@ import cymroglyphics as CGL  # noqa: E402  (Wilson and Blackett's shop: the "Cym
 F.STORIES = AD.newest("story", F.STORIES)  # long reads: the newest first everywhere (index, home page)
 L.TEACH.update(AG9.TEACH)
 L.TEACH.update(AG12.TEACH)
-for _x in F.STORIES:  # long reads, legends and tales carry an age but no year: move them into the twelve ages
+for _x in F.STORIES:  # long reads, legends and stories carry an age but no year: move them into the twelve ages
     _x["era"] = AG12.remap("story", _x)
 for _x in F.LEGENDS:
     _x["era"] = AG12.remap("legend", _x)
@@ -1158,7 +1158,7 @@ def see_pic(hrefs, ill=None):
 
 
 def ban_pic(pic):
-    """A picture across the top of a card (trails, Mabinogion tales, lesson ideas)."""
+    """A picture across the top of a card (trails, Mabinogion stories, lesson ideas)."""
     return f'<span class="card-ban" aria-hidden="true">{pic_img(pic, small=False, w=600, h=340, sizes="(max-width: 700px) 92vw, 400px")}</span>' if pic else ""
 
 
@@ -1507,7 +1507,7 @@ def arthur_circle(slug):
             chips += c.replace("<a ", '<a aria-current="page" ', 1) if s == slug else c
         out += f'<h3 class="sub-h">{bi(en, cy)}</h3><div class="ppl">{chips}</div>'
     more = " ".join(f'<a class="btn" href="{u}">{bi(a, b)} →</a>' for u, a, b in AC.LINKS if u != f"person-{slug}.html")
-    lead = bi(f"{len(AC.ALL_IDS)} people of Arthur’s story in Welsh tradition, each with a page of their own: his line in the charters of Llandaff, his family and warriors in the poems, the Triads and the tales, and the saints and bards who knew him.",
+    lead = bi(f"{len(AC.ALL_IDS)} people of Arthur’s story in Welsh tradition, each with a page of their own: his line in the charters of Llandaff, his family and warriors in the poems, the Triads and the stories, and the saints and bards who knew him.",
               f"{len(AC.ALL_IDS)} o bobl hanes Arthur yn nhraddodiad Cymru, pob un â’i dudalen ei hun: ei linach yn siarteri Llandaf, ei deulu a’i ryfelwyr yn y cerddi, y Trioedd a’r chwedlau, a’r saint a’r beirdd a’i hadwaenai.")
     return section(f'<div class="ar-circle"><p class="lede">{lead}</p>{out}<p class="ar-more">{more}</p></div>', "Arthur’s circle", "Cylch Arthur")
 
@@ -1543,11 +1543,11 @@ def mabinogi_circle(slug):
             c = lit_person_chip(s)
             chips += c.replace("<a ", '<a aria-current="page" ', 1) if s == slug else c
         out += f'<h3 class="sub-h">{bi(en, cy)}</h3><div class="ppl">{chips}</div>'
-    tales = [t for t in MT.TALES if slug in t["people"]]
-    more = " ".join(f'<a class="btn" href="mabinogi-{t["id"]}.html">{bi("The tale: " + t["en"], "Y chwedl: " + t["cy"])} →</a>' for t in tales)
-    more += f' <a class="btn" href="mabinogion.html">{bi("All the tales of the Mabinogion", "Holl chwedlau’r Mabinogion")} →</a> <a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the tales", "Erthygl: y llyfrau a gadwodd y chwedlau")} →</a>'
+    stories = [t for t in MT.TALES if slug in t["people"]]
+    more = " ".join(f'<a class="btn" href="mabinogi-{t["id"]}.html">{bi("The tale: " + t["en"], "Y chwedl: " + t["cy"])} →</a>' for t in stories)
+    more += f' <a class="btn" href="mabinogion.html">{bi("All the stories of the Mabinogion", "Holl chwedlau’r Mabinogion")} →</a> <a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the stories", "Erthygl: y llyfrau a gadwodd y chwedlau")} →</a>'
     n = sum(1 for s in MP.ALL_IDS if s in PERSON)
-    lead = bi(f"{n} people of the Mabinogi, each with a page of their own: the lords and ladies of Dyfed, the children of Llŷr and of Dôn, the heroes of the other tales, and the people who kept the tales alive.",
+    lead = bi(f"{n} people of the Mabinogi, each with a page of their own: the lords and ladies of Dyfed, the children of Llŷr and of Dôn, the heroes of the other stories, and the people who kept the stories alive.",
               f"{n} o bobl y Mabinogi, pob un â’i dudalen ei hun: arglwyddi ac arglwyddesau Dyfed, plant Llŷr a phlant Dôn, arwyr y chwedlau eraill, a’r bobl a gadwodd y chwedlau’n fyw.")
     return section(f'<div class="ar-circle"><p class="lede">{lead}</p>{out}<p class="ar-more">{more}</p></div>', "People of the Mabinogi", "Pobl y Mabinogi")
 
@@ -1750,8 +1750,8 @@ def tale_page(t, i):
     if full and full[1]:   # the whole tale, the Welsh beside Lady Charlotte Guest's English (src/library.py)
         links = f'<a class="btn solid" href="{LIB.ch_href(*full)}">{bi("Read the whole tale, the Welsh beside the English", "Darllen y chwedl gyfan, y Gymraeg wrth ochr y Saesneg")} →</a> ' + links.replace("btn solid", "btn")
     links += "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a> ' for h, en, cy in t.get("links", []))  # extra links on a tale (e.g. a long read)
-    links += (f'<a class="btn" href="story-mabinogi.html">{bi("The books that kept the tales", "Y llyfrau a gadwodd y chwedlau")} →</a> '
-              f'<a class="btn" href="mabinogion.html">{bi("All the tales", "Pob chwedl")} →</a>')
+    links += (f'<a class="btn" href="story-mabinogi.html">{bi("The books that kept the stories", "Y llyfrau a gadwodd y chwedlau")} →</a> '
+              f'<a class="btn" href="mabinogion.html">{bi("All the stories", "Pob chwedl")} →</a>')
     body = (f'<section class="article"><div class="wrap narrow"><p class="byline"><span>{bi(grp[1], grp[2])}</span></p>'
             f'{prose_bi(t["pEn"], t["pCy"], "story prose")}<p class="l-links">{links}</p></div></section>')
     who = section(f'<div class="ar-circle"><div class="ppl">{ppl}</div></div>', "People of the tale", "Pobl y chwedl") if ppl else ""
@@ -3119,23 +3119,23 @@ def legend_page(x, i):
 
 def legends_index():
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="legends.html" aria-current="page">{bi("Legends", "Chwedlau")}</a>', "book", "Legends of Wales", "Chwedlau Cymru", "Legends", "Chwedlau",
-                 f"{len(F.LEGENDS)} old tales, retold for reading aloud, each with the real history behind it.", f"{len(F.LEGENDS)} o hen chwedlau, wedi’u hadrodd o’r newydd i’w darllen ar goedd, pob un â’r hanes go iawn y tu ôl iddi.", art="dragons",
+                 f"{len(F.LEGENDS)} old stories, retold for reading aloud, each with the real history behind it.", f"{len(F.LEGENDS)} o hen chwedlau, wedi’u hadrodd o’r newydd i’w darllen ar goedd, pob un â’r hanes go iawn y tu ôl iddi.", art="dragons",
                  extra='<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["ids"][0]}-set">{bi(g["en"], g["cy"])}</a>' for g in F.LEGEND_GROUPS) + '</nav>')
             + (section(just_added("legend", F.LEGENDS, lambda x: f'legend-{x["id"]}.html', lambda x: (x["en"], x["cy"]), h_en="Newest legends", h_cy="Y chwedlau diweddaraf"), top=True) if AD.recent("legend", F.LEGENDS) else "")
             + "".join(f'<section{"" if k == 0 else " class=\"tight\""} id="{g["ids"][0]}-set"><div class="wrap"><h2 class="sub-h">{bi(g["en"], g["cy"])}</h2><p class="l-sum">{bi(g["sumEn"], g["sumCy"])}</p>'
                       f'<div class="l-grid">{"".join(legend_card(x) for x in g["items"])}</div>'
-                      + (f'<p class="l-links"><a class="btn" href="mabinogion.html">{bi("About the Mabinogion: the books, the translation and all eleven tales", "Am y Mabinogion: y llyfrau, y cyfieithiad a’r un chwedl ar ddeg")} →</a></p>' if g["ids"][0] == "pwyll" else "")
+                      + (f'<p class="l-links"><a class="btn" href="mabinogion.html">{bi("About the Mabinogion: the books, the translation and all eleven stories", "Am y Mabinogion: y llyfrau, y cyfieithiad a’r un chwedl ar ddeg")} →</a></p>' if g["ids"][0] == "pwyll" else "")
                       + (f'<p class="l-links"><a class="btn" href="story-brutus.html">{bi("Lludd, Macsen and the kings of the Brut: the story of Brutus of Troy, father of the Britons", "Lludd, Macsen a brenhinoedd y Brut: stori Brutus o Gaerdroea, tad y Brythoniaid")} →</a></p>' if g["ids"][0] == "dragons" else "")
                       + '</div></section>' for k, g in enumerate(F.LEGEND_GROUPS))
             + section(f'<div class="pager"><a class="btn" href="symbols.html">{bi("Symbols and traditions", "Symbolau a thraddodiadau")} →</a></div>'))
-    return page("legends.html", "Legends · History of Wales", "The legends of Wales retold: the tales of King Arthur, the red dragon, Gelert, the Four Branches of the Mabinogi, Macsen Wledig, Culhwch and Olwen, Dwynwen, Melangell, the Tylwyth Teg and more, with the history behind them.", main, era="medieval", og_type="website", active="legends.html")
+    return page("legends.html", "Legends · History of Wales", "The legends of Wales retold: the stories of King Arthur, the red dragon, Gelert, the Four Branches of the Mabinogi, Macsen Wledig, Culhwch and Olwen, Dwynwen, Melangell, the Tylwyth Teg and more, with the history behind them.", main, era="medieval", og_type="website", active="legends.html")
 
 
 MT_BY_CY = {t["cy"]: t for t in MT.TALES}
 
 
 def mabinogion_page():
-    # src/mabinogion.py: the eleven tales, the White Book and the Red Book, Lady Charlotte Guest
+    # src/mabinogion.py: the eleven stories, the White Book and the Red Book, Lady Charlotte Guest
     def tale(t, era):
         g = MT_BY_CY.get(t["cy"])
         main = f'mabinogi-{g["id"]}.html' if g else t["link"]
@@ -3146,12 +3146,12 @@ def mabinogion_page():
     groups = "".join(f'<section class="tight" id="mab-{k + 1}"><div class="wrap"><h2 class="sub-h">{bi(g["en"], g["cy"])}</h2><p class="l-sum">{bi(g["sumEn"], g["sumCy"])}</p>'
                      f'<div class="mab-grid">{"".join(tale(t, g["era"]) for t in g["tales"])}</div></div></section>' for k, g in enumerate(MB.GROUPS))
     jump = '<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#mab-{k + 1}">{bi(g["en"], g["cy"])}</a>' for k, g in enumerate(MB.GROUPS)) + '</nav>'
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="legends.html">{bi("Legends", "Chwedlau")}</a>', "book", "Eleven tales", "Un chwedl ar ddeg", "The Mabinogion", "Y Mabinogion",
-                 "The great tales of medieval Wales: the Four Branches of the Mabinogi, the native tales and the three romances, kept for six hundred years in the White Book and the Red Book.",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="legends.html">{bi("Legends", "Chwedlau")}</a>', "book", "Eleven stories", "Un chwedl ar ddeg", "The Mabinogion", "Y Mabinogion",
+                 "The great stories of medieval Wales: the Four Branches of the Mabinogi, the native stories and the three romances, kept for six hundred years in the White Book and the Red Book.",
                  "Chwedlau mawr Cymru’r Oesoedd Canol: Pedair Cainc y Mabinogi, y chwedlau brodorol a’r tair rhamant, a gadwyd am chwe chan mlynedd yn y Llyfr Gwyn a’r Llyfr Coch.", art="book", extra=jump)
             + f'<section class="article"><div class="wrap narrow">{prose_bi(MB.INTRO_EN, MB.INTRO_CY)}'
               f'<p class="l-links"><a class="btn solid" href="library-mabinogion.html">{bi("Read every tale in full, the Welsh beside the English", "Darllen pob chwedl yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> '
-              f'<a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the tales, and the woman who translated them", "Erthygl: y llyfrau a gadwodd y chwedlau, a’r wraig a’u cyfieithodd")} →</a> '
+              f'<a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the stories, and the woman who translated them", "Erthygl: y llyfrau a gadwodd y chwedlau, a’r wraig a’u cyfieithodd")} →</a> '
               f'<a class="btn" href="person-arthur.html">{bi("Arthur, King of the Britons", "Arthur, Brenin y Brythoniaid")} →</a> '
               f'<a class="btn" href="books.html#white">{bi("The White Book and the Red Book", "Y Llyfr Gwyn a’r Llyfr Coch")} →</a> '
               f'<a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a></p></div></section>'
@@ -3159,7 +3159,7 @@ def mabinogion_page():
             + section("".join(f'<h3 class="sub-h">{bi(en, cy)}</h3><div class="ppl">{"".join(lit_person_chip(s) for s in ids)}</div>' for en, cy, ids in MP.GROUPS).join(['<div class="ar-circle">', '</div>']), "People of the Mabinogi", "Pobl y Mabinogi")
             + section(f'<div class="pager"><a class="btn" href="legends.html">← {bi("All legends", "Pob chwedl")}</a><a class="btn solid" href="mabinogi-pwyll.html">{bi("Begin with the First Branch", "Dechrau â’r Gainc Gyntaf")} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The Mabinogion", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
-    return page("mabinogion.html", "The Mabinogion · History of Wales", "The Mabinogion: the eleven great tales of medieval Wales, the White Book of Rhydderch and the Red Book of Hergest, and Lady Charlotte Guest’s translation, in English and Cymraeg.",
+    return page("mabinogion.html", "The Mabinogion · History of Wales", "The Mabinogion: the eleven great stories of medieval Wales, the White Book of Rhydderch and the Red Book of Hergest, and Lady Charlotte Guest’s translation, in English and Cymraeg.",
                 main, era="medieval", ld=ld, active="legends.html", track="page:mabinogion")
 
 
@@ -3522,7 +3522,7 @@ LT.BOOK_GROUPS.insert(next(i for i, g in enumerate(LT.BOOK_GROUPS) if g["id"] ==
 for _after, _b in OB.MSS._EARLY:  # more of the oldest manuscripts, each after the book named (src/manuscripts.py)
     _g = next(g for g in LT.BOOK_GROUPS if g["id"] == "earliest")
     _g["books"].insert(next(i for i, x in enumerate(_g["books"]) if x["id"] == _after) + 1, _b)
-for _after, _grp in OB.MSS.GROUPS:  # the Latin books, lawbooks, tales and later books of medieval Wales
+for _after, _grp in OB.MSS.GROUPS:  # the Latin books, lawbooks, stories and later books of medieval Wales
     LT.BOOK_GROUPS.insert(next(i for i, g in enumerate(LT.BOOK_GROUPS) if g["id"] == _after) + 1, _grp)
 LT.DOORS.insert(next(i for i, d in enumerate(LT.DOORS) if d[0] == "books.html") + 1,
                 ("manuscripts.html", "The medieval manuscripts of Wales", "Llawysgrifau canoloesol Cymru",
@@ -3627,7 +3627,7 @@ def texts_page():
            else f'<div class="wt-grid">{"".join(wt_item(en, cy, p, g["era"]) for en, cy, p in g["items"])}</div>')
         + '</div></section>')
     main_groups = [g for g in WT.GROUPS if not g.get("subs")]
-    later_groups = [g for g in WT.GROUPS if g.get("subs")]  # the tales written down after 1600 come last, after the old books
+    later_groups = [g for g in WT.GROUPS if g.get("subs")]  # the stories written down after 1600 come last, after the old books
     groups_ = "".join(grp(g) for g in main_groups)
     later_ = "".join(grp(g) for g in later_groups)
 
@@ -3648,13 +3648,13 @@ def texts_page():
     jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in main_groups)
             + f'<a class="chip" href="#every-poem">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</a>'
             + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in later_groups) + '</nav>')
-    intro_en = ["Here are the early Welsh texts gathered on this site so far: the oldest words written in Welsh, the poems of the first poets, the great books that kept them, the tales, the triads, the histories, the laws and the letters of the princes. Each one opens its own page, or the page that tells its story. I began from Mary Jones’s index of 139 Welsh texts, and more are being added: the poets of the princes, the cywyddwyr, the lives of the saints and the law books.",
+    intro_en = ["Here are the early Welsh texts gathered on this site so far: the oldest words written in Welsh, the poems of the first poets, the great books that kept them, the stories, the triads, the histories, the laws and the letters of the princes. Each one opens its own page, or the page that tells its story. I began from Mary Jones’s index of 139 Welsh texts, and more are being added: the poets of the princes, the cywyddwyr, the lives of the saints and the law books.",
                 "Further down, every single poem in the Book of Aneirin, the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest is named one by one, in the order the modern editions print them, with every other text in the Red Book."]
     intro_cy = ["Dyma’r testunau Cymraeg cynnar a gasglwyd ar y wefan hon hyd yma: y geiriau hynaf a ysgrifennwyd yn Gymraeg, cerddi’r beirdd cyntaf, y llyfrau mawr a’u cadwodd, y chwedlau, y trioedd, yr hanesion, y cyfreithiau a llythyrau’r tywysogion. Mae pob un yn agor ei dudalen ei hun, neu’r dudalen sy’n adrodd ei hanes. Dechreuais o fynegai Mary Jones o 139 o destunau Cymraeg, ac mae rhagor yn cael eu hychwanegu: Beirdd y Tywysogion, y cywyddwyr, bucheddau’r saint a’r llyfrau cyfraith.",
                 "Yn is i lawr, enwir pob cerdd unigol yn Llyfr Aneirin, Llyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest fesul un, yn y drefn y mae’r golygiadau modern yn eu hargraffu, gyda phob testun arall yn y Llyfr Coch."]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 600–1600", "tua 600–1600",
                  "The old Welsh texts", "Yr hen destunau Cymraeg",
-                 "Early Welsh poems, tales, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the chronicles of the Tudor age, with the stories written down after 1600 in a section of their own.",
+                 "Early Welsh poems, stories, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the chronicles of the Tudor age, with the stories written down after 1600 in a section of their own.",
                  "Cerddi, chwedlau, croniclau, cyfreithiau a llythyrau Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i groniclau oes y Tuduriaid, gyda’r straeon a ysgrifennwyd ar ôl 1600 mewn adran eu hunain.", art="book", extra=jump)
             + section(paras(intro_en, intro_cy) + stats
                       + f'<p class="l-links"><a class="btn solid" href="library.html">{bi("The old books in full, the Welsh beside the English", "Yr hen lyfrau yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> '
@@ -3669,7 +3669,7 @@ def texts_page():
             + section(f'<div class="pager"><a class="btn" href="literature.html">← {bi("The literature of Wales", "Llenyddiaeth Cymru")}</a><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The old Welsh texts", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("texts.html", "The old Welsh texts · History of Wales",
-                "The early Welsh texts in one place: the oldest Welsh writing, the poems of Aneirin, Taliesin, Myrddin and Llywarch Hen named one by one, the Mabinogion and the other tales, the triads, the histories, the laws and the letters of the princes.",
+                "The early Welsh texts in one place: the oldest Welsh writing, the poems of Aneirin, Taliesin, Myrddin and Llywarch Hen named one by one, the Mabinogion and the other stories, the triads, the histories, the laws and the letters of the princes.",
                 main, era="medieval", ld=ld, og_type="website", active="literature.html", track="page:texts")
 
 
@@ -4132,8 +4132,8 @@ def quiz_weeks():
             g = GP.GALLERY.get("place-" + pl["id"])
             if g:
                 pics[pl["id"]] = (f'gallery/place-{pl["id"]}-s.webp', [g[1], g[2], g[3]])
-        tales = [dict(x, link=f'legend-{x["id"]}.html') for x in F.LEGENDS if x["id"] != "arthur"]  # Arthur is history here, not a tale
-        pool = WQ.Pool(otd_rows(), D.PEOPLE, D.PLACES, pics, CYM.WORDS, tales, D.EVENTS, _wq_small)
+        stories = [dict(x, link=f'legend-{x["id"]}.html') for x in F.LEGENDS if x["id"] != "arthur"]  # Arthur is history here, not a tale
+        pool = WQ.Pool(otd_rows(), D.PEOPLE, D.PLACES, pics, CYM.WORDS, stories, D.EVENTS, _wq_small)
         weeks, added = WQ.ensure(pool, _wales_today())
         if added:
             print(f"Weekly quiz: wrote {added} new week(s) to src/quiz_weeks.json (commit it)")
@@ -6489,8 +6489,8 @@ def search_index():
                       b=["How the site works with screen readers, keyboards and large text, and how to report a problem.", "Sut mae’r wefan yn gweithio gyda darllenwyr sgrin, bysellfyrddau a thestun mawr, a sut i roi gwybod am broblem."], e="today"))
     items.append(dict(k="page", t="About this site", c="Am y wefan hon", u="about.html", y=["About", "Amdanom"],
                       b=["Who writes History of Wales, how it is written, and how to report a mistake or a correction.", "Pwy sy’n ysgrifennu Hanes Cymru, sut y caiff ei hysgrifennu, a sut i roi gwybod am gamgymeriad neu gywiriad."], e="today"))
-    items.append(dict(k="page", t="The Mabinogion", c="Y Mabinogion", u="mabinogion.html", y=["Eleven tales", "Un chwedl ar ddeg"],
-                      b=["The eleven great tales of medieval Wales, the White Book and the Red Book, and Lady Charlotte Guest.", "Un chwedl fawr ar ddeg Cymru’r Oesoedd Canol, y Llyfr Gwyn a’r Llyfr Coch, a’r Arglwyddes Charlotte Guest."], e="medieval"))
+    items.append(dict(k="page", t="The Mabinogion", c="Y Mabinogion", u="mabinogion.html", y=["Eleven stories", "Un chwedl ar ddeg"],
+                      b=["The eleven great stories of medieval Wales, the White Book and the Red Book, and Lady Charlotte Guest.", "Un chwedl fawr ar ddeg Cymru’r Oesoedd Canol, y Llyfr Gwyn a’r Llyfr Coch, a’r Arglwyddes Charlotte Guest."], e="medieval"))
     items += [dict(k="page", t=t["cy"], c=t["cy"], u="mabinogion.html#mab-" + str(k + 1), y=[t["en"], g["cy"]], b=[t["sumEn"], t["sumCy"]], e=g["era"]) for k, g in enumerate(MB.GROUPS) for t in g["tales"] if not t["link"] and t["cy"] not in MT_BY_CY]
     items += [dict(k="page", t=t["cy"], c=t["cy"], u=f'mabinogi-{t["id"]}.html', y=[t["en"], t["n"][1]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in MT.TALES]
     items.append(dict(k="page", t="The Laws of Hywel Dda", c="Cyfreithiau Hywel Dda", u="laws.html", y=["Cyfraith Hywel", "Cyfraith Hywel"],

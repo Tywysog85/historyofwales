@@ -7,7 +7,7 @@ import arthur_circle as _AC, sixth_century as _SC
 import christianity as _CH  # Brân Fendigaid and King Lleurwg (src/christianity.py)
 import mac as _MAC  # John Jenkins and Dennis Coslett (src/mac.py)
 import princes as _PRN  # the kings and princes of Wales (src/princes.py)
-import mabinogi_people as _MBP  # the people of the Mabinogi and those who kept the tales (src/mabinogi_people.py)
+import mabinogi_people as _MBP  # the people of the Mabinogi and those who kept the stories (src/mabinogi_people.py)
 import writers as _WRT  # the writers who recorded early Wales (src/writers.py)
 import hen_ogledd as _HO  # the Men of the North (src/hen_ogledd.py)
 

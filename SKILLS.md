@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## New skills
 ### Growing saint pages to ten minutes (4 Dec 2026)
 List: `/mnt/project-files/work/saints-research/grow-to-ten.md` (LBS 800+ words). One helper per batch file (two helpers in one file clash). Count running words from `person_long.LONG[id]["en"]` without `||` rows or cites: other files (`five_b*.py`) add paragraphs to the same page, so check them first to avoid repeats.
+
+- **Word sweeps across the site (4 Dec 2026, "tales" to "stories"):** a script over `src/*.py`, `build.py`, `src/refs*.py` replacing the lowercase whole word, skipping hyphen/underscore neighbours (cite keys, slugs, module names), words inside ‘…’/“…” quotes, `"word"` code strings, `word=` keyword args and lines saying "never"; then `py_compile` every changed file and build.
 - **UK date in the browser (4 Dec 2026):** daily challenge, home card and weekly quiz use `ukYMD()`/`ukKey()` (`Intl.DateTimeFormat` with `timeZone: "Europe/London"`, `formatToParts`), never the visitor's own date; the home card reads the game's fixed puzzles from `DATA.DAY` (`home_data()` in `build.py`). Test with `node tools/review_checks_test.js` (other time zones, punctuation search, Welsh 404).
 - **Welsh 404 (4 Dec 2026):** Cloudflare Pages serves the nearest `404.html`, so `cy/404.html` (`not_found_cy()` in `build.py`) gives missing `/cy/` addresses a Welsh page with `lang="cy"` in the HTML itself.
 - **One publish date (4 Dec 2026):** `first_published()` uses the What's New date when What's New links the page within 3 days of its first build, and the UK calendar day otherwise, so page, structured data and What's New agree.

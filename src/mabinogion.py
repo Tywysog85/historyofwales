@@ -1,24 +1,24 @@
-# The Mabinogion page (mabinogion.html): what the tales are, the two great books, Lady Charlotte Guest,
-# and all eleven tales. Tales that have their own legend page link to it (link="legend-...html").
+# The Mabinogion page (mabinogion.html): what the stories are, the two great books, Lady Charlotte Guest,
+# and all eleven stories. Stories that have their own legend page link to it (link="legend-...html").
 # House rules (EDITORIAL.md): Arthur is a king, never "myth" or "legend".
 
 INTRO_EN = [
  "## What is the Mabinogion?",
- "The Mabinogion is the name given to eleven tales written down in Welsh in the Middle Ages. They are among the finest stories of medieval Europe and some of the earliest prose stories written anywhere in Britain: tales of kings and enchanters, giants and shape-shifters, journeys to the Otherworld and hunts across the land, set in the real country of Wales, at Arberth and Harlech, in Ardudwy and Arfon, on the Preseli hills and the banks of the Severn.",
+ "The Mabinogion is the name given to eleven stories written down in Welsh in the Middle Ages. They are among the finest stories of medieval Europe and some of the earliest prose stories written anywhere in Britain: stories of kings and enchanters, giants and shape-shifters, journeys to the Otherworld and hunts across the land, set in the real country of Wales, at Arberth and Harlech, in Ardudwy and Arfon, on the Preseli hills and the banks of the Severn.",
  "For centuries they were told aloud by the cyfarwyddiaid, the professional storytellers of the Welsh courts, who knew them by heart. They were written down between the eleventh and the thirteenth centuries, and the voice of the storyteller can still be heard in them: in the repeated phrases, the lists of names, and the endings that turn to the listener.",
  "Strictly, the Mabinogi is only the Four Branches, each of which ends with the words ‘and so ends this branch of the Mabinogi’. The form ‘Mabinogion’ appears just once in the manuscripts, but Lady Charlotte Guest chose it as the title of her translation, and it has been the name of the whole collection ever since. The word is probably built on mab, ‘boy’ or ‘son’, and may first have meant ‘tales of youth’, or simply ‘a tale’.",
  "## The White Book and the Red Book",
- "Almost everything we have of the tales comes from two great books, both more than six hundred years old.",
+ "Almost everything we have of the stories comes from two great books, both more than six hundred years old.",
  "|| The White Book of Rhydderch | About 1350. Written for Rhydderch ab Ieuan Llwyd of Parc Rhydderch, near Llangeitho in Ceredigion, a great patron of Welsh poets. Now in the National Library of Wales, Aberystwyth.",
  "|| The Red Book of Hergest | About 1382 to 1410. Written mainly by the scribe Hywel Fychan for Hopcyn ap Tomas of Ynysforgan, near Swansea. Named after Hergest Court, near Kington, where it was kept for a time. Now in Jesus College, Oxford.",
  "|| Older pieces | Parts of Branwen and Manawydan, and of the romances, survive in Welsh hands of the thirteenth century, a hundred years before the two great books.",
- "Between them the two books hold the whole collection, and much more besides: Welsh poetry from Taliesin to the poets of the princes, the histories of the kings of Britain, the Triads, and books of law and medicine. The Dream of Rhonabwy survives in the Red Book alone. Without the care of the families who paid for these books, and the scribes who wrote them, the tales would be lost.",
+ "Between them the two books hold the whole collection, and much more besides: Welsh poetry from Taliesin to the poets of the princes, the histories of the kings of Britain, the Triads, and books of law and medicine. The Dream of Rhonabwy survives in the Red Book alone. Without the care of the families who paid for these books, and the scribes who wrote them, the stories would be lost.",
  "## Lady Charlotte Guest",
- "The tales reached the wider world through a remarkable woman. Lady Charlotte Guest, 1812 to 1895, was the wife of John Josiah Guest, master of the great Dowlais ironworks at Merthyr Tudful. She came to Wales as a young bride, learned Welsh, and between 1838 and 1845 published the tales in Welsh and English, with long notes, in seven handsome parts.",
- "She worked with Welsh scholars: John Jones, Tegid, who had copied the Red Book by hand in Oxford, and Thomas Price, Carnhuanawc. She gave the collection its name, and to the eleven tales she added a twelfth, Hanes Taliesin, the tale of the poet’s birth, from a later manuscript. Her translation was read across Europe and America, and Tennyson took her Geraint for his Idylls of the King.",
- "The tales have been translated many times since, among them by Gwyn Jones and Thomas Jones in 1948 and by Sioned Davies in 2007, and they are read in the original Welsh in schools and universities across Wales.",
- "## Arthur in the tales",
- "Arthur holds court in five of the eleven tales. In Culhwch and Olwen, the oldest of them, his court is at Celli Wig in Cornwall and he is called ‘chief of the kings of this island’. In the Dream of Rhonabwy he is camped on the Severn on the eve of the battle of Badon. In the three romances his court is at Caerleon on Usk, in the heart of Gwent, the kingdom where Welsh tradition holds that Arthur ruled as Athrwys ap Meurig.",
+ "The stories reached the wider world through a remarkable woman. Lady Charlotte Guest, 1812 to 1895, was the wife of John Josiah Guest, master of the great Dowlais ironworks at Merthyr Tudful. She came to Wales as a young bride, learned Welsh, and between 1838 and 1845 published the stories in Welsh and English, with long notes, in seven handsome parts.",
+ "She worked with Welsh scholars: John Jones, Tegid, who had copied the Red Book by hand in Oxford, and Thomas Price, Carnhuanawc. She gave the collection its name, and to the eleven stories she added a twelfth, Hanes Taliesin, the tale of the poet’s birth, from a later manuscript. Her translation was read across Europe and America, and Tennyson took her Geraint for his Idylls of the King.",
+ "The stories have been translated many times since, among them by Gwyn Jones and Thomas Jones in 1948 and by Sioned Davies in 2007, and they are read in the original Welsh in schools and universities across Wales.",
+ "## Arthur in the stories",
+ "Arthur holds court in five of the eleven stories. In Culhwch and Olwen, the oldest of them, his court is at Celli Wig in Cornwall and he is called ‘chief of the kings of this island’. In the Dream of Rhonabwy he is camped on the Severn on the eve of the battle of Badon. In the three romances his court is at Caerleon on Usk, in the heart of Gwent, the kingdom where Welsh tradition holds that Arthur ruled as Athrwys ap Meurig.",
 ]
 
 INTRO_CY = [
@@ -43,7 +43,7 @@ INTRO_CY = [
 # Each tale: Welsh title (the real name, shown in both languages), English title, link (or ""), summary EN/CY
 GROUPS = [
  dict(en="The Four Branches of the Mabinogi", cy="Pedair Cainc y Mabinogi", era="ancient",
-  sumEn="Four linked tales of the royal houses of Dyfed and Gwynedd. Pryderi, son of Pwyll and Rhiannon, appears in all four.",
+  sumEn="Four linked stories of the royal houses of Dyfed and Gwynedd. Pryderi, son of Pwyll and Rhiannon, appears in all four.",
   sumCy="Pedair chwedl gysylltiedig am dai brenhinol Dyfed a Gwynedd. Mae Pryderi, mab Pwyll a Rhiannon, yn ymddangos yn y pedair.",
   tales=[
    dict(cy="Pwyll Pendefig Dyfed", en="Pwyll, Prince of Dyfed", link="legend-pwyll.html",
@@ -59,12 +59,12 @@ GROUPS = [
     sumEn="The magic of Gwydion in Gwynedd, the birth of Lleu Llaw Gyffes, and Blodeuwedd, the woman made of flowers.",
     sumCy="Hud Gwydion yng Ngwynedd, geni Lleu Llaw Gyffes, a Blodeuwedd, y ferch a wnaed o flodau."),
   ]),
- dict(en="The native tales", cy="Y chwedlau brodorol", era="saints",
-  sumEn="Four tales with no foreign model, rooted in the oldest history and lore of the Island of Britain.",
+ dict(en="The native stories", cy="Y chwedlau brodorol", era="saints",
+  sumEn="Four stories with no foreign model, rooted in the oldest history and lore of the Island of Britain.",
   sumCy="Pedair chwedl heb batrwm estron, wedi’u gwreiddio yn hanes a llên hynaf Ynys Prydain.",
   tales=[
    dict(cy="Culhwch ac Olwen", en="Culhwch and Olwen", link="legend-culhwch.html",
-    sumEn="The oldest of all the tales: forty impossible tasks set by a giant, and the hunt for the boar Twrch Trwyth across the whole of south Wales.",
+    sumEn="The oldest of all the stories: forty impossible tasks set by a giant, and the hunt for the boar Twrch Trwyth across the whole of south Wales.",
     sumCy="Yr hynaf o’r holl chwedlau: deugain tasg amhosibl gan gawr, a hela’r baedd Twrch Trwyth ar draws de Cymru gyfan."),
    dict(cy="Breuddwyd Macsen Wledig", en="The Dream of Macsen Wledig", link="legend-macsen.html",
     sumEn="An emperor of Rome dreams of a maiden in a fort at Aber Seint, finds Elen in Arfon, and the men of Britain win Rome and settle Brittany.",
@@ -77,7 +77,7 @@ GROUPS = [
     sumCy="Yn nyddiau Madog ap Maredudd, brenin Powys, mae milwr o’r enw Rhonabwy’n llochesu mewn tŷ myglyd, truenus ac yn gorwedd i gysgu ar groen llo melyn. Am dair nos a thri diwrnod mae’n breuddwydio. Gwêl Arthur yn gwersylla ar lan Hafren yn Rhyd-y-groes ar drothwy brwydr Baddon, a’i lu’n disgleirio ym mhob lliw. Mae Arthur yn eistedd yn chwarae gwyddbwyll gydag Owain ab Urien, ac wrth iddynt chwarae mae brain Owain a llanciau Arthur yn ymladd brwydr eu hunain. Mae’r chwedl yn gorffen drwy ddweud nad oes bardd na chyfarwydd a ŵyr y freuddwyd heb lyfr, oherwydd holl liwiau’r meirch, yr arfau a’r baneri."),
   ]),
  dict(en="The three romances", cy="Y tair rhamant", era="medieval",
-  sumEn="Tales of knights at Arthur’s court at Caerleon. Three French poems by Chrétien de Troyes tell the same stories; whether the Welsh came from the French, the French from the Welsh, or both from older British tales is still argued. Their names, places and telling are Welsh through and through.",
+  sumEn="Stories of knights at Arthur’s court at Caerleon. Three French poems by Chrétien de Troyes tell the same stories; whether the Welsh came from the French, the French from the Welsh, or both from older British stories is still argued. Their names, places and telling are Welsh through and through.",
   sumCy="Chwedlau am farchogion yn llys Arthur yng Nghaerllion. Mae tair cerdd Ffrangeg gan Chrétien de Troyes yn adrodd yr un straeon; dadleuir o hyd ai o’r Ffrangeg y daeth y Gymraeg, ai o’r Gymraeg y daeth y Ffrangeg, ynteu’r ddwy o chwedlau Brythonig hŷn. Mae eu henwau, eu lleoedd a’u dweud yn Gymreig drwyddynt draw.",
   tales=[
    dict(cy="Owain, neu Iarlles y Ffynnon", en="Owain, or the Lady of the Fountain", link="",

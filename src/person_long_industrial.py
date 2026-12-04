@@ -558,11 +558,11 @@ CITES["pi-tegid-cy"] = src("Wicipedia", "Wicipedia", "John Jones (Ioan Tegid)", 
 
 LONG["tegid"] = dict(
     en=[
-        "John Jones, Tegid, a milliner’s son from the shore of Llyn Tegid, became a scholar of Oxford, a poet and a champion of the Welsh language. It was he who copied out the tales of the Red Book of Hergest for Lady Charlotte Guest and helped her with her translation, so playing his part in giving the Mabinogion to the world; by every account he was an exceptionally kindly and likeable man.[[cite:pi-tegid-dwb,pi-cguest-dwb]]",
+        "John Jones, Tegid, a milliner’s son from the shore of Llyn Tegid, became a scholar of Oxford, a poet and a champion of the Welsh language. It was he who copied out the stories of the Red Book of Hergest for Lady Charlotte Guest and helped her with her translation, so playing his part in giving the Mabinogion to the world; by every account he was an exceptionally kindly and likeable man.[[cite:pi-tegid-dwb,pi-cguest-dwb]]",
         "|| Born | 10 February 1792, Bala",
         "|| Bardic name | Tegid, from Llyn Tegid",
         "|| Oxford | Jesus College; chaplain and precentor of Christ Church; curate of St Thomas’s",
-        "|| Great work | Copying the Red Book of Hergest tales for Lady Charlotte Guest; Gwaith Lewys Glyn Cothi (1837)",
+        "|| Great work | Copying the Red Book of Hergest stories for Lady Charlotte Guest; Gwaith Lewys Glyn Cothi (1837)",
         "|| Died | 2 May 1852, Nevern, Pembrokeshire",
         "## By Llyn Tegid",
         "John was born on 10 February 1792 at Bala, on the shore of Llyn Tegid, the first son of Henry and Catherine Jones; his mother kept a sizeable millinery business in the town. As a youth at Bala he took his place in the line of poets of the district, learning the craft of verse from Robert William, and in turn teaching it to Charles Saunderson.[[cite:pi-tegid-dwb]]",
@@ -573,7 +573,7 @@ LONG["tegid"] = dict(
         "## For the Welsh language",
         "But Welsh studies filled the greater place in his heart. In 1820 he published an essay on the preservation of the Welsh language, Traethawd ar Gadwedigaeth yr Iaith Gymraeg, and with Gwallter Mechain he edited the poems of the fifteenth-century poet Lewys Glyn Cothi for the Cymmrodorion (1837–39), writing the historical introduction himself.[[cite:pi-tegid-dwb]]",
         "## The Red Book and the Mabinogion",
-        "It was Tegid who copied out the tales of the Red Book of Hergest, one of the great treasures of medieval Welsh writing, for Lady Charlotte Guest. He helped her too with her translation, which brought the Mabinogion to readers all over the world. He was closely linked with both Lady Charlotte and Lady Llanover.[[cite:pi-tegid-dwb,pi-cguest-dwb]]",
+        "It was Tegid who copied out the stories of the Red Book of Hergest, one of the great treasures of medieval Welsh writing, for Lady Charlotte Guest. He helped her too with her translation, which brought the Mabinogion to readers all over the world. He was closely linked with both Lady Charlotte and Lady Llanover.[[cite:pi-tegid-dwb,pi-cguest-dwb]]",
         "## Eisteddfodau",
         "Tegid was prominent in the eisteddfod movement, above all at the great Abergavenny eisteddfodau, and won a cup at the Cardiff eisteddfod of 1834. He was one of the promoters of the Welsh Manuscripts Society.[[cite:pi-tegid-dwb,g47-mw-abergavenny]]",
         "## Home to Wales",
