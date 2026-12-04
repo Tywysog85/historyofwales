@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Welsh notes in Ifan's 3D viewers (4 Dec 2026):** all 12 have `tools/recon_cy/<id>.json` (text / attr / canvas, keys = exact English); refresh with `python3 tools/add_recon.py --cy <id>`. Welsh pages add `cy` to the viewer address (`R3D.JS`), so embedded and full-screen both switch. When Ifan sends a new model, re-check for changed English captions (find leftovers: open `/recon/<id>/index.html?cy`, abort `model-data*`, list text nodes with English words). Hint wording differs per model (castle/tomb/abbey/court).
 - **Daily run when usage is high** (4 Dec): reuse that day’s Search Console export instead of a PC stats job, and send 2 helpers with 3 pages each (about 6 pages) instead of 3 helpers.
 - **Reading-time labels (4 Dec 2026):** `src/read_time.py` (`RT.fix(out)` near the end of `build.py`) counts each built page's article text at 230 wpm (poem in full counts; source-chip notes, captions, `<aside>`, buttons don't) and rewrites every "N min" label: byline, contents list, long-read cards and `data-time`, Browse, trail stops. Hand-typed `mins=` no longer matters. Gotcha: source chips hide long notes in the page, so a plain text count of a page is often 2–3× the real read.
 ### A new card on the Symbols hub (4 Dec 2026)
