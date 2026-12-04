@@ -335,7 +335,7 @@ def about_page():
 
 # ---------- Accessibility statement (accessibility.html; outside review and Ifan, 24 November 2026) ----------
 # Keep it true: when something stops working for keyboard, screen reader or no-script readers, say so here.
-ACCESS_DATE = ("24 November 2026", "24 Tachwedd 2026")
+ACCESS_DATE = ("4 December 2026", "4 Rhagfyr 2026")
 
 
 def accessibility_page():
@@ -349,6 +349,29 @@ def accessibility_page():
              "Rwyf am i bawb allu darllen hanes Cymru yma, yn Saesneg ac yn Gymraeg, boed yn defnyddio darllenydd sgrin, "
              "bysellfwrdd yn unig, ffôn, testun mawr neu gysylltiad araf. Fy nod yw cyrraedd lefel AA Canllawiau "
              "Hygyrchedd Cynnwys y We (WCAG) 2.2."),
+        ]),
+        ("tested", "How it was tested", "Sut y cafodd ei phrofi", [
+            ("WCAG 2.2 AA is what I aim for; it is not a certificate. This is what has actually been checked, most recently "
+             "between 24 November and 4 December 2026, including an outside review of the live site on 4 December 2026:",
+             "Lefel AA WCAG 2.2 yw fy nod; nid tystysgrif mohoni. Dyma beth sydd wedi’i wirio mewn gwirionedd, yn fwyaf "
+             "diweddar rhwng 24 Tachwedd a 4 Rhagfyr 2026, gan gynnwys adolygiad allanol o’r wefan fyw ar 4 Rhagfyr 2026:"),
+            ("<b>Every build of the site</b> checks every page for working links between pages, that every page can be "
+             "reached from the Menu or its section, and for rows that would scroll sideways on a phone.",
+             "<b>Mae pob adeiladu o’r wefan</b> yn gwirio pob tudalen am ddolenni sy’n gweithio rhwng tudalennau, fod modd "
+             "cyrraedd pob tudalen o’r Ddewislen neu ei hadran, ac am resi a fyddai’n sgrolio i’r ochr ar ffôn."),
+            ("<b>In a browser</b> (Chromium, on a computer screen and at phone widths down to 320 pixels): the Menu and "
+             "Search with the keyboard alone, the audio player, and samples of each kind of page (articles, people, places, "
+             "hubs, maps, quizzes and the 3D tours), in English and Welsh. The outside review also checked 260 pages for "
+             "headings, language, picture descriptions and repeated IDs.",
+             "<b>Mewn porwr</b> (Chromium, ar sgrin cyfrifiadur ac ar led ffôn i lawr i 320 picsel): y Ddewislen a Chwilio "
+             "â’r bysellfwrdd yn unig, y chwaraewr sain, a samplau o bob math o dudalen (erthyglau, pobl, lleoedd, hybiau, "
+             "mapiau, cwisiau a’r teithiau 3D), yn Saesneg ac yn Gymraeg. Gwiriodd yr adolygiad allanol hefyd 260 o "
+             "dudalennau am benawdau, iaith, disgrifiadau lluniau ac IDs dyblyg."),
+            ("<b>Not yet tested:</b> the NVDA and VoiceOver screen readers, 200% and 400% zoom, high-contrast settings and "
+             "real phones and tablets. These checks are planned for 7 December 2026, and this page will be updated with what they find.",
+             "<b>Heb eu profi eto:</b> y darllenwyr sgrin NVDA a VoiceOver, chwyddo 200% a 400%, gosodiadau cyferbyniad uchel "
+             "a ffonau a thabledi go iawn. Mae’r gwiriadau hyn wedi’u cynllunio ar gyfer 7 Rhagfyr 2026, a chaiff y dudalen "
+             "hon ei diweddaru â’r hyn a welir."),
         ]),
         ("works", "What works", "Beth sy’n gweithio", [
             ("<b>Reading.</b> Every page is plain HTML, so the words, pictures and sources can be read without any scripts. "
@@ -374,10 +397,16 @@ def accessibility_page():
              "<b>Darllenwyr sgrin.</b> Mae gan dudalennau un prif bennawd a phenawdau mewn trefn, mae disgrifiad ysgrifenedig "
              "gan luniau sy’n cario ystyr, a chaiff geiriau Saesneg a Chymraeg eu marcio â’u hiaith fel eu bod yn cael eu "
              "darllen yn y llais cywir."),
-            ("<b>Colour and movement.</b> Text and background pass the AA contrast test, colour is never the only way "
-             "something is shown, and if your device asks for less motion, the moving parts keep still.",
-             "<b>Lliw a symud.</b> Mae’r testun a’r cefndir yn pasio prawf cyferbyniad AA, nid lliw yw’r unig ffordd y "
-             "dangosir dim, ac os yw eich dyfais yn gofyn am lai o symud, mae’r rhannau symudol yn aros yn llonydd."),
+            ("<b>Colour and movement.</b> The text colours were chosen to pass the AA contrast test, colour is never the only way "
+             "something is shown, and if your device asks for less motion, the moving parts keep still. The moving band of "
+             "words on the home page has its own pause button, which stays paused until you press it again.",
+             "<b>Lliw a symud.</b> Dewiswyd lliwiau’r testun i basio prawf cyferbyniad AA, nid lliw yw’r unig ffordd y "
+             "dangosir dim, ac os yw eich dyfais yn gofyn am lai o symud, mae’r rhannau symudol yn aros yn llonydd. Mae gan y "
+             "band o eiriau sy’n symud ar yr hafan ei fotwm oedi ei hun, sy’n aros wedi’i oedi nes i chi ei wasgu eto."),
+            ("<b>Audio.</b> The audio player’s buttons work with the keyboard, and its position slider tells a screen reader "
+             "the time in words, such as “7 seconds of 14 minutes 33 seconds” (since 4 December 2026).",
+             "<b>Sain.</b> Mae botymau’r chwaraewr sain yn gweithio â’r bysellfwrdd, ac mae llithrydd y safle yn dweud yr amser "
+             "mewn geiriau wrth ddarllenydd sgrin, fel “7 eiliad o 14 munud 33 eiliad” (ers 4 Rhagfyr 2026)."),
         ]),
         ("limits", "What does not work well yet", "Beth nad yw’n gweithio’n dda eto", [
             ("<b>Maps, 3D and games need JavaScript.</b> The maps, the 3D castles and courts, the games, the quiz and site "
@@ -391,6 +420,10 @@ def accessibility_page():
              "matter, they are written out beside the picture or in the Library, but not every old page has been written out yet.",
              "<b>Hen dudalennau a llawysgrifau.</b> Mae rhai lluniau’n dangos tudalennau hen lyfrau a llawysgrifau. Lle mae’r "
              "geiriau’n bwysig, maent wedi’u hysgrifennu wrth ymyl y llun neu yn y Llyfrgell, ond nid yw pob hen dudalen wedi’i hysgrifennu eto."),
+            ("<b>Welsh inside the Dolbadarn 3D.</b> On the Welsh Dolbadarn 3D page the buttons are in Welsh, but the notes "
+             "inside the 3D view are still in English (known 4 December 2026).",
+             "<b>Cymraeg yn 3D Dolbadarn.</b> Ar dudalen Gymraeg 3D Dolbadarn mae’r botymau yn Gymraeg, ond mae’r nodiadau "
+             "y tu mewn i’r olygfa 3D yn Saesneg o hyd (yn hysbys 4 Rhagfyr 2026)."),
             ("<b>Big pages.</b> A few long lists, such as all the people, are large pages that can be slow on an older phone.",
              "<b>Tudalennau mawr.</b> Mae ambell restr hir, fel yr holl bobl, yn dudalennau mawr a all fod yn araf ar ffôn hŷn."),
         ]),

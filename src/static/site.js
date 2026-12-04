@@ -97,8 +97,8 @@
     var chip = $("#journey-chip"); if (!chip) return;
     var n = count(j), tot = +chip.dataset.total || 118;
     $("#journey-n").textContent = n;
-    chip.setAttribute("aria-label", n + T(" pages read: your journey", " tudalen wedi’u darllen: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
-    chip.title = T("Pages you have read. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u darllen. Tapiwch i weld eich taith a’ch bathodynnau.");
+    chip.setAttribute("aria-label", n + T(" pages visited: your journey", " tudalen wedi’u hagor: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
+    chip.title = T("Pages you have visited. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u hagor. Tapiwch i weld eich taith a’ch bathodynnau.");
     $("#journey-ring").setAttribute("stroke-dasharray", (Math.min(1, n / tot) * 94.25).toFixed(1) + " 94.25");  // 94.25 = the ring's length (r 15); no pathLength (SVG 1.1)
   }
   var J = load();
@@ -216,13 +216,13 @@
     var r = rank(n), next = RANKS.filter(function (x) { return x[0] > n; })[0];
     var h = '<div class="j-top"><div class="rank"><span>' + T("Your rank", "Eich gradd") + "</span><b>" + T(r[1], r[2]) + "</b><small>" +
       (next ? T((next[0] - n) + " more pages to become ", (next[0] - n) + " tudalen arall i ddod yn ") + "<b style=\"font:inherit;color:var(--ink)\">" + T(next[1], next[2]) + "</b>" : T("The highest rank there is.", "Y radd uchaf sydd.")) + "</small></div>" +
-      "<div><span>" + T("Pages read", "Tudalennau a ddarllenwyd") + "</span><b>" + n + "<small> / " + tot + "</small></b></div>" +
+      "<div><span>" + T("Pages visited", "Tudalennau a agorwyd") + "</span><b>" + n + "<small> / " + tot + "</small></b></div>" +
       "<div><span>" + T("Badges", "Bathodynnau") + "</span><b>" + got + "<small> / " + BADGES.length + "</small></b></div>" +
       "<div><span>" + T("Daily streak", "Rhediad dyddiol") + "</span><b>" + (j.d.streak || 0) + "</b><small>" + T("Best: ", "Gorau: ") + (j.d.best || 0) + "</small></div></div>";
     h += '<h2 class="j-h">' + T("Badges", "Bathodynnau") + '</h2><div class="badges">' + BADGES.map(function (b) {
       return '<div class="badge' + (j.b[b[0]] ? " got" : "") + '"><i>' + b[1] + "</i><b>" + T(b[2], b[3]) + "</b><span>" + T(b[4], b[5]) + "</span></div>";
     }).join("") + "</div>";
-    h += '<h2 class="j-h">' + T("What you have read", "Yr hyn a ddarllenoch") + "</h2>" + window.JOURNEY.map(function (g, gi) {
+    h += '<h2 class="j-h">' + T("Pages you have visited", "Y tudalennau a agoroch") + "</h2>" + window.JOURNEY.map(function (g, gi) {
       var seen = g.items.filter(function (it) { return j.v[g.k + ":" + it[0]]; }).length;
       return '<details class="j-group"' + (gi < 3 ? " open" : "") + "><summary><b>" + T(g.en, g.cy) + "</b><span>" + seen + " / " + g.items.length + '</span><div class="j-bar"><i style="width:' + (seen / g.items.length * 100) + '%"></i></div></summary><ul class="j-list">' +
         g.items.map(function (it) { return '<li><a href="' + it[3] + '"' + (j.v[g.k + ":" + it[0]] ? ' class="seen"' : "") + ">" + T(it[1], it[2]) + "</a></li>"; }).join("") + "</ul></details>";
@@ -255,7 +255,7 @@
     setTimeout(function () {
       var r = chip.getBoundingClientRect(); if (!r.width) return;
       var h = d.createElement("div"); h.className = "chip-hint"; h.setAttribute("role", "status");
-      h.innerHTML = "<b>" + T("Your journey", "Eich taith") + "</b>" + T("Every page you read is counted here, and games earn badges. Tap the circle to see them.", "Mae pob tudalen a ddarllenwch yn cael ei chyfrif yma, ac mae gemau’n ennill bathodynnau. Tapiwch y cylch i’w gweld.");
+      h.innerHTML = "<b>" + T("Your journey", "Eich taith") + "</b>" + T("Every page you visit is counted here, and games earn badges. Tap the circle to see them.", "Mae pob tudalen a agorwch yn cael ei chyfrif yma, ac mae gemau’n ennill bathodynnau. Tapiwch y cylch i’w gweld.");
       d.body.appendChild(h);
       var w = h.offsetWidth, left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2));
       h.style.left = left + "px"; h.style.top = (r.bottom + 12) + "px"; h.style.setProperty("--ax", (r.left + r.width / 2 - left - 6) + "px");

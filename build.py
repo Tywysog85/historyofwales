@@ -8,7 +8,7 @@ Environment:
   SITE_URL     public address of the site, ending in /   (default: the GitHub Pages address)
   GOATCOUNTER  your GoatCounter code, e.g. "hanescymru", to switch on visitor statistics
 """
-import datetime, html, json, math, os, re, sys, shutil, zlib
+import datetime, hashlib, html, json, math, os, re, sys, shutil, zlib
 from xml.sax.saxutils import escape as xesc
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -891,7 +891,7 @@ def nav(active="", skip="#main", home=False):
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
-            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 pages read: your journey‖0 tudalen wedi’u darllen: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages read", "tudalen wedi’u darllen")}</span></a>'
+            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have visited‖Eich taith: y tudalennau a agoroch" aria-label="0 pages visited: your journey‖0 tudalen wedi’u hagor: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages visited", "tudalen wedi’u hagor")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
@@ -4298,10 +4298,10 @@ def journey_page():
         dict(k="place", en="Places", cy="Lleoedd", items=[[p["id"], p["en"], p["cy"], f'place-{p["id"]}.html'] for p in D.PLACES]),
     ]
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "Your journey", "Eich taith", "Your journey through Welsh history", "Eich taith drwy hanes Cymru",
-                 "Every page you read is ticked off here, selected people, places and legends are cards to collect in sets, and games earn badges. Nothing leaves your device.", "Mae pob tudalen a ddarllenwch yn cael ei thicio yma, mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Nid oes dim yn gadael eich dyfais.", art="sword")
+                 "Every page you visit is ticked off here, selected people, places and legends are cards to collect in sets, and games earn badges. Nothing leaves your device.", "Mae pob tudalen a agorwch yn cael ei thicio yma, mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Nid oes dim yn gadael eich dyfais.", art="sword")
             + f'<section><div class="wrap"><div id="journey-root"><noscript>Your journey needs JavaScript.</noscript></div></div></section>' + cards_section())
     extra = f'<script>var JOURNEY={json.dumps(groups, ensure_ascii=False, separators=(",", ":"))};</script>\n'
-    return page("journey.html", "Your journey · History of Wales", "Track what you have read and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
+    return page("journey.html", "Your journey · History of Wales", "Track the pages you have visited and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
 
 
 
@@ -6915,7 +6915,10 @@ def castles_page():
             + section(f'<p class="lede">{bi("Every castle site on the map, area by area.", "Pob safle castell ar y map, fesul ardal.")}</p><div class="cm-lists">{lists}</div><p class="note-box" style="margin-top:2rem">{note}</p>',
                       "Every castle, by county", "Pob castell, fesul sir")
             + section(f'<div class="pager"><a class="btn" href="kings.html">← {bi("Kings and princes", "Brenhinoedd a thywysogion")}</a><a class="btn solid" href="map-game.html">{bi("Play: Where in Wales?", "Chwarae: Ble yng Nghymru?")} →</a></div>'))
-    extra = (f'<script>var CASTLES={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};</script>\n<script src="castles.js?v={_static_fp("castles.js")}" defer></script>\n')
+    # the map's data in its own file, kept by the browser between visits (evening site check, 4 Dec 2026, item 10)
+    cjs = f'var CASTLES={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};\n'
+    EXTRA_ASSETS["castles-data.js"] = cjs
+    extra = (f'<script src="castles-data.js?v={_fp(cjs)}" defer></script>\n<script src="castles.js?v={_static_fp("castles.js")}" defer></script>\n')
     ld = {"@context": "https://schema.org", "@type": "Map", "name": "The castles of Wales", "inLanguage": ["en", "cy"], "description": f"An interactive map of {n_all} castle sites in Wales, with who built them.",
           "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("castles.html", "The castles of Wales: interactive map · History of Wales",
@@ -7211,8 +7214,13 @@ def people_data(data, towns):
     return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
 
 
+# Data files a page makes for itself (the two big maps' data), written beside the shared files (evening site check, 4 Dec 2026)
+EXTRA_ASSETS = {}
+
+
 def shared_assets(pages):
     files = {"sprite.svg": SPRITE}
+    files.update(EXTRA_ASSETS)
     # The line drawings (#i-castle and the rest) live in sprite.svg, not in every page. A page used to carry them inline and
     # point at "#i-castle", but the Welsh pages have <base href="../">, so "#i-castle" meant the English home page and the
     # drawings came out blank on /cy/ (audit, November 2026). "sprite.svg#i-castle" works the same in both languages.
@@ -7740,8 +7748,13 @@ def main():
     sx = search_index()
     write(os.path.join(out, "search.json"), json.dumps(sx, ensure_ascii=False, separators=(",", ":")))
     # search in two steps (site review, 4 Dec 2026): titles first, descriptions straight after (src/static/search.js load())
-    write(os.path.join(out, "search-core.json"), json.dumps([[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx], ensure_ascii=False, separators=(",", ":")))
-    write(os.path.join(out, "search-text.json"), json.dumps([x["b"] for x in sx], ensure_ascii=False, separators=(",", ":")))
+    # Both files carry the same release mark "v" (evening site check, 4 Dec 2026, item 1): search.js asks for the titles
+    # fresh, asks for the descriptions under that mark, and only joins the two when the marks match.
+    _core = [[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx]
+    _text = [x["b"] for x in sx]
+    _sv = hashlib.sha1(json.dumps([_core, _text], ensure_ascii=False).encode()).hexdigest()[:10]
+    write(os.path.join(out, "search-core.json"), json.dumps({"v": _sv, "r": _core}, ensure_ascii=False, separators=(",", ":")))
+    write(os.path.join(out, "search-text.json"), json.dumps({"v": _sv, "b": _text}, ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
     for name, text in SEO.split_sitemap(sm, BASE_URL).items():   # sitemap.xml lists one sitemap per kind of page
         write(os.path.join(out, name), text)

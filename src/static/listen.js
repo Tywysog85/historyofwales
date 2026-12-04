@@ -29,6 +29,21 @@
   if (RATES.indexOf(rate) < 0) rate = 1;
   rateB.textContent = String(rate).replace(".", cy ? "," : ".") + "×";
 
+  /* The slider says the time in words to screen readers (evening site check, 4 Dec 2026, item 3): "7 seconds of 14 minutes 33 seconds". */
+  function said(s) {
+    s = Math.max(0, Math.round(s || 0));
+    var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60, out = [];
+    if (h) out.push(h + (cy ? " awr" : h === 1 ? " hour" : " hours"));
+    if (m) out.push(m + (cy ? " munud" : m === 1 ? " minute" : " minutes"));
+    if (x || !out.length) out.push(x + (cy ? " eiliad" : x === 1 ? " second" : " seconds"));
+    return out.join(" ");
+  }
+  var lastSaid = "";
+  function sayPos(t, dur) {
+    var v = said(t) + T(" of ", " o ") + said(dur);
+    if (v !== lastSaid) { lastSaid = v; seek.setAttribute("aria-valuetext", v); }
+  }
+  sayPos(parseFloat(seek.value) || 0, total);
   function clock(s) {
     s = Math.max(0, Math.round(s || 0));
     var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
@@ -113,6 +128,7 @@
     if (!dragging) seek.value = t;
     seek.max = dur;
     time.textContent = clock(t) + " / " + clock(dur);
+    sayPos(dragging ? parseFloat(seek.value) : t, dur);
     var i = secAt(t), name = headName(i);
     if (sec.textContent !== name) sec.textContent = name;
     if (mini) { mini.querySelector("small").textContent = clock(t) + " / " + clock(dur) + " · " + name; mini.querySelector(".ls-mbar i").style.width = (t / dur * 100).toFixed(2) + "%"; }
@@ -147,7 +163,7 @@
     rateB.textContent = String(rate).replace(".", cy ? "," : ".") + "×";
     store("hc-listen-rate", String(rate));
   });
-  seek.addEventListener("input", function () { dragging = true; time.textContent = clock(seek.value) + " / " + clock(audio ? audio.duration || total : total); });
+  seek.addEventListener("input", function () { dragging = true; time.textContent = clock(seek.value) + " / " + clock(audio ? audio.duration || total : total); sayPos(parseFloat(seek.value), audio ? audio.duration || total : total); });
   seek.addEventListener("change", function () { dragging = false; jump(parseFloat(seek.value)); });
 
   // a small play button beside every heading
