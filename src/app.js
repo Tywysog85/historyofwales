@@ -1119,10 +1119,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       try { var u = new URL(location.href); if (pQ.trim()) u.searchParams.set("q", pQ.trim()); else u.searchParams.delete("q"); history.replaceState(history.state, "", u.pathname + u.search + u.hash); } catch (e) {}
     });
   })();
-  function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : (D.PFIELD || {})[p[0]] === pField); }
+  function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : ((D.PFIELD || {})[p[0]] === pField || ((D.PEXTRA || {})[p[0]] || []).indexOf(pField) >= 0)); }
   function fieldChips() {
     var el = $("#people-field"); if (!el || !D.PFIELDS) return;
-    var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if (pEra !== "all" && p[1] !== pEra) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; if (D.PFIRST[p[0]]) nf++; });
+    var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if (pEra !== "all" && p[1] !== pEra) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; ((D.PEXTRA || {})[p[0]] || []).forEach(function (x) { fc[x] = (fc[x] || 0) + 1; }); if (D.PFIRST[p[0]]) nf++; });
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (pField === "all") + '">' + T("Every field", "Pob maes") + "</button>" +
       '<button type="button" class="chip star" data-v="first" aria-pressed="' + (pField === "first") + '">★ ' + T("Firsts", "Y cyntaf") + ' <span style="opacity:.7">' + nf + "</span></button>" +
       D.PFIELDS.filter(function (f) { return fc[f[0]]; }).map(function (f) { return '<button type="button" class="chip" data-v="' + f[0] + '" aria-pressed="' + (pField === f[0]) + '">' + esc(T(f[1], f[2])) + ' <span style="opacity:.7">' + fc[f[0]] + "</span></button>"; }).join("");

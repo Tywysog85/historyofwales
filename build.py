@@ -1956,7 +1956,8 @@ def person_page(p):
             (f'<a class="btn solid" href="person-{next_p[0]}.html">{bi(next_p[3], next_p[4])} →</a>' if next_p else '<a class="btn solid" href="people.html">' + bi("All people", "Pawb") + " →</a>")
     fld = FIELD_LABEL.get(P2.FIELD.get(slug))
     meta = (f'<div class="person-meta"><span>{bi(p[2], date_cy(p[2]))}</span> {EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
-            + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "") + '</div>' + EVID.what(bi, EVID.person_kind(p)) + first_badge(slug))
+            + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "")
+            + "".join(f' <a href="people.html?field={k}">{bi(*FIELD_LABEL[k])}</a>' for k in P2.EXTRA_OF.get(slug, [])) + '</div>' + EVID.what(bi, EVID.person_kind(p)) + first_badge(slug))
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug) + see_links(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     lib_btn = LIB.read_btn(f"person-{slug}.html")   # a life of this person printed in full in the library (src/library.py)
@@ -5895,7 +5896,7 @@ DATA = dict(
             "Rhodri Mawr": "person-rhodri-mawr.html", "Hywel Dda": "person-hywel-dda.html", "Gruffudd ap Llywelyn": "kings.html", "Principality of Wales": "kings.html#princes",
             "Owain Glyndŵr, Prince of Wales": "person-owain-glyndwr.html"},
     FACTS=[[CITE.linked(en, h, js=True), CITE.linked(cy, h, cy=True, js=True), h] for en, cy, h in F.FACTS], FEATURED=FEATURED, PPH=dict({k: photo_url(v[0], 240) for k, v in PH.PERSON_PHOTOS.items()}, **{k[7:]: f'gallery/{k}-s.webp' for k in GP.GALLERY if k.startswith('person-')}),  # (made small, and filled in for everyone with a picture, just below)
-    PFIELDS=P2.FIELDS, PFIELD=P2.FIELD, PFIRST={k: [v[0], v[1], v[2]] for k, v in P2.FIRSTS.items()},
+    PFIELDS=P2.FIELDS, PFIELD=P2.FIELD, PEXTRA=P2.EXTRA_OF, PFIRST={k: [v[0], v[1], v[2]] for k, v in P2.FIRSTS.items()},
     # evidence labels (src/evidence.py): one letter per event (a, c, r; "-" after 1100, where the timeline shows none),
     # the people who are not "recorded", and the words of the labels
     EVK="".join(EVID.event_kind(ev) if ev[0] in EVID.EARLY else "-" for ev in D.EVENTS),

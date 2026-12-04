@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### A person in a second People group (4 Dec 2026)
+`EXTRA` in `src/people2.py` (group key → slugs, key also in `FIELDS`) puts people in an extra filter chip and badge without moving their own field; app.js reads `D.PEXTRA`. First use: "Heroes of the Mabinogi" (`?field=mabinogi`).
 ### A news-led long read: Llandovery College (4 Dec 2026)
 `src/llandovery_college.py` (STORY + CITES, wired in `features.py`, `cites.py`, `routes.py` CY_NAMES, `related.py`, `pictures.py` EXTRA/PAGE). For current news, confirm the date in two outlets that agree (Nation.Cymru, Herald.Wales) and note any that differ in the file's comments. Commons category listing from the cloud is rate-limited: run the `api.php?generator=categorymembers&prop=imageinfo` fetch in the built-in browser on commons.wikimedia.org instead; `Special:FilePath/<file>?width=600` still downloads from the cloud.
 - **Local Stories hub (4 Dec 2026):** `src/localstories.py`; a new local long read needs one line in `STORIES` (id, county key from `COUNTIES`, all 22 counties, Powys first); empty counties show "Coming soon". Welsh address via `CY_TOP` in `src/routes.py` (`/cy/straeon-lleol`). Gotcha: class `ls-back` is the Listen player's back button, so the hub's link-back box uses `locs-back`.
