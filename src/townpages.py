@@ -178,7 +178,10 @@ def town_page(r, i, rows):
     name_box = NM.box(r["cy"], r["mEn"], r["mCy"], bi, names)
 
     # a fuller story (rich=True) uses the long-read format: "## heading", "|| label | value", "> quote | who" and [[cite:key]]
-    body = g["prose_bi"](rec["en"], rec["cy"], cls="story") if rec.get("rich") else g["paras"](rec["en"], rec["cy"])
+    # ready-made picture boxes a town page may borrow with "!! key" (the Epynt pony photos, src/epynt.py)
+    import epynt as _EP
+    _figs = {k: v for k, v in _EP.FIGS.items() if isinstance(v, str)}
+    body = g["prose_bi"](rec["en"], rec["cy"], cls="story", figs=_figs) if rec.get("rich") or any(a.startswith("!! ") for a in rec["en"]) else g["paras"](rec["en"], rec["cy"])
     chips = g["RP"].link_chips(r["see"], g["HAVE"]) if r["see"] else ""
     # read aloud: the name and its meaning, then the page's words (nothing until it is recorded, src/listen.py)
     mean_en, mean_cy = f'{r["cy"]}: {r["mEn"]}', f'{r["cy"]}: {r["mCy"]}'
