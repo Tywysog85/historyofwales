@@ -65,13 +65,6 @@ CITES["pxw-rgt-ch"] = wp("St Gredifael’s Church, Penmynydd", "St_Gredifael%27s
 CITES["pxw-llf-ca"] = wp("Llandovery Castle", "Llandovery_Castle",
     "The castle sits on a knoll overlooking the River Towy in Llandovery; Richard Fitz Pons received the lordship of Cantref Bychan in 1116 and probably began a motte-and-bailey castle that year; it was repeatedly lost to the princes of Deheubarth; Welsh forces under Llywelyn ap Gruffudd recaptured it five years after the English took it in 1277; it was burnt in the early sixteenth century and never repaired; it is Grade II* listed, designated 3 August 1966.",
     "Saif y castell ar dwmpath uwchben afon Tywi yn Llanymddyfri; cafodd Richard Fitz Pons arglwyddiaeth y Cantref Bychan yn 1116 a dechrau castell mwnt a beili y flwyddyn honno mae’n debyg; collwyd ef dro ar ôl tro i dywysogion Deheubarth; adenillodd lluoedd Cymreig dan Lywelyn ap Gruffudd ef bum mlynedd wedi i’r Saeson ei gipio yn 1277; fe’i llosgwyd ddechrau’r unfed ganrif ar bymtheg ac ni chafodd ei drwsio; mae wedi’i restru’n Radd II*, er 3 Awst 1966.")
-ADD["llywelyn-ap-gruffudd-fychan"] = dict(en=[
-    "## Llandovery Castle",
-    "The castle where Llywelyn gave his life stands on a natural outcrop at Llandovery. The first castle there, an earth motte and bailey, was probably built for Richard fitz Pons, who was given the lordship of Cantref Bychan in 1116, but again and again it was lost to the lords of Deheubarth, despite heavy spending by Henry II, and in 1282 Llywelyn ap Gruffudd took it once more. Owain Glyndŵr besieged it in 1403. The remains of its stone castle of the late thirteenth century, a great D-shaped tower and part of a twin-towered gatehouse, are listed Grade II*.[[cite:lp-llanymddyfri-cadw,lp-llanymddyfri-coflein]]",
-], cy=[
-    "## Castell Llanymddyfri",
-    "Saif y castell lle rhoddodd Llywelyn ei fywyd ar graig naturiol yn Llanymddyfri. Codwyd y castell cyntaf yno, mwnt a beili o bridd, mae’n debyg i Richard fitz Pons, a gafodd arglwyddiaeth y Cantref Bychan yn 1116, ond dro ar ôl tro fe’i collwyd i arglwyddi Deheubarth, er gwaethaf gwariant mawr Harri II, ac yn 1282 cipiodd Llywelyn ap Gruffudd ef unwaith eto. Gwarchaeodd Owain Glyndŵr arno yn 1403. Mae olion ei gastell carreg o ddiwedd y drydedd ganrif ar ddeg, tŵr mawr siâp D a rhan o borthdy dau dŵr, wedi’u rhestru’n Radd II*.[[cite:lp-llanymddyfri-cadw,lp-llanymddyfri-coflein]]",
-])
 
 # ---------------------------------------------------------------- Catrin Glyndŵr
 CITES["pxw-cat-sw"] = wp("St Swithin, London Stone", "St_Swithin,_London_Stone",

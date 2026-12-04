@@ -18,41 +18,6 @@ CITES["pg-caeo-cy"] = src("Wicipedia", "Wicipedia", "Llywelyn ap Gruffudd Fychan
                          "Sgwïer o Gaeo, Sir Gaerfyrddin (1341? hyd 9 Hydref 1401), un o arweinwyr lleol Gwrthryfel Owain Glyn Dŵr yn y Deheubarth; cynlluniodd fagl i dwyllo lluoedd Seisnig a chwiliai am Owain Glyn Dŵr yn 1401, a chynorthwyodd y twyll Owain i ddianc; fel cosb gorchmynnodd Harri IV iddo gael ei ddienyddio yn Llanymddyfri ym mis Hydref yr un flwyddyn; codwyd cerflun i’w goffáu ger Castell Llanymddyfri.",
                          url="https://cy.wikipedia.org/wiki/Llywelyn_ap_Gruffudd_Fychan", lang="cy")
 
-LONG["llywelyn-ap-gruffudd-fychan"] = dict(
-    en=[
-        "Llywelyn ap Gruffudd Fychan of Caeo was a wealthy and open-handed gentleman of Carmarthenshire who gave his life for Owain Glyndŵr. In 1401, when the king’s army came looking for Owain, he led it the wrong way and bought time for Owain to escape, and he was put to death for it at Llandovery. Adam of Usk remembered him as ‘a man of gentle birth and bountiful’, who died because he was well disposed to Owain.[[cite:g46-usk-caeo,g31-natgeo-caeo,g03-tel-caeo]]",
-        "|| Died | 9 October 1401, Llandovery",
-        "|| Home | Caeo, Carmarthenshire",
-        "|| Remembered | A statue by Llandovery Castle",
-        "## A gentleman of Caeo",
-        "Llywelyn was a Welsh landowner of Caeo, in the hills of Carmarthenshire, a known supporter of Owain Glyndŵr, and a very wealthy man.[[cite:g03-tel-caeo,g46-usk-caeo]]",
-        "## Sixteen tuns of wine",
-        "Adam of Usk, who wrote down Llywelyn’s death in his chronicle, calls him ‘a man of gentle birth and bountiful, who yearly used sixteen tuns of wine in his household’. It was the mark of a great host, whose door was open to all, in the best tradition of the Welsh uchelwyr.[[cite:g46-usk-caeo,adam-usk]]",
-        "## The wrong road",
-        "In October 1401 Henry IV came into the Tywi valley with his army, looking for Owain Glyndŵr. When the king’s troops reached the district in search of Owain’s army, Llywelyn, the local lord, led them in the wrong direction, and so bought time for Owain to escape.[[cite:g31-natgeo-caeo,g03-tel-caeo]]",
-        "## Llandovery, 9 October 1401",
-        "For his loyalty to Owain, the king had him put to death at Llandovery on 9 October 1401, in the presence of the king himself and his eldest son. Llywelyn did not save himself by betraying his prince: as Adam of Usk wrote, he died because he was ‘well disposed to the said Owen’.[[cite:g46-usk-caeo,g03-tel-caeo]]",
-        "## The statue at Llandovery",
-        "For centuries Llywelyn was little known, but on the six hundredth anniversary of his death, in October 2001, a statue of him by the brothers Toby and Gideon Petersen was unveiled on the castle mound at Llandovery: a helmeted figure in stainless steel on a great boulder, looking over the place where he died for Owain.[[cite:g03-tel-caeo,g31-natgeo-caeo]]",
-    ],
-    cy=[
-        "Roedd Llywelyn ap Gruffudd Fychan o Gaeo yn uchelwr cyfoethog a hael o Sir Gaerfyrddin a roddodd ei fywyd dros Owain Glyndŵr. Yn 1401, pan ddaeth byddin y brenin i chwilio am Owain, fe’i harweiniodd ar gyfeiliorn a phrynu amser i Owain ddianc, a rhoddwyd ef i farwolaeth am hynny yn Llanymddyfri. Cofiodd Adda o Frynbuga amdano fel ‘gŵr bonheddig a hael’, a fu farw am ei fod yn bleidiol i Owain.[[cite:g46-usk-caeo,g31-natgeo-caeo,g03-tel-caeo]]",
-        "|| Bu farw | 9 Hydref 1401, Llanymddyfri",
-        "|| Cartref | Caeo, Sir Gaerfyrddin",
-        "|| Ei gofio | Cerflun ger Castell Llanymddyfri",
-        "## Uchelwr o Gaeo",
-        "Tirfeddiannwr o Gymro o Gaeo, ym mryniau Sir Gaerfyrddin, oedd Llywelyn, cefnogwr hysbys i Owain Glyndŵr, a gŵr cyfoethog iawn.[[cite:g03-tel-caeo,g46-usk-caeo]]",
-        "## Un dunnell ar bymtheg o win",
-        "Mae Adda o Frynbuga, a gofnododd farwolaeth Llywelyn yn ei gronicl, yn ei alw’n ŵr bonheddig a hael a ddefnyddiai un dunnell ar bymtheg o win bob blwyddyn ar ei aelwyd. Dyna nod croesawydd mawr, a’i ddrws yn agored i bawb, yn nhraddodiad gorau uchelwyr Cymru.[[cite:g46-usk-caeo,adam-usk]]",
-        "## Y ffordd anghywir",
-        "Ym mis Hydref 1401 daeth Harri IV i ddyffryn Tywi gyda’i fyddin, yn chwilio am Owain Glyndŵr. Pan gyrhaeddodd milwyr y brenin y fro yn chwilio am fyddin Owain, arweiniodd Llywelyn, arglwydd y lle, hwy i’r cyfeiriad anghywir, a thrwy hynny ennill amser i Owain ddianc.[[cite:g31-natgeo-caeo,g03-tel-caeo]]",
-        "## Llanymddyfri, 9 Hydref 1401",
-        "Am ei ffyddlondeb i Owain, rhoddodd y brenin ef i farwolaeth yn Llanymddyfri ar 9 Hydref 1401, ym mhresenoldeb y brenin ei hun a’i fab hynaf. Nid achubodd Llywelyn ei hun drwy fradychu ei dywysog: fel yr ysgrifennodd Adda o Frynbuga, bu farw am ei fod yn bleidiol i Owain.[[cite:g46-usk-caeo,g03-tel-caeo]]",
-        "## Y cerflun yn Llanymddyfri",
-        "Am ganrifoedd ychydig a wyddid am Lywelyn, ond ar chwe chanmlwyddiant ei farwolaeth, ym mis Hydref 2001, dadorchuddiwyd cerflun ohono gan y brodyr Toby a Gideon Petersen ar dwmpath y castell yn Llanymddyfri: ffigur dur gwrthstaen dan helm ar faen mawr, yn edrych dros y fan lle bu farw dros Owain.[[cite:g03-tel-caeo,g31-natgeo-caeo]]",
-    ],
-    refs=[ADAM_USK, REVOLT, JOHN_DAVIES],
-)
 CITES["pg-catrin-wiki"] = wp("Catrin ferch Owain Glyndŵr", "Catrin_ferch_Owain_Glynd%C5%B5r",
                            "Catrin ferch Owain Glyndŵr (died 1413), one of the daughters, probably the eldest, of Margaret Hanmer and Owain Glyndŵr, and one of his children about whom most is known; in November 1402 she married Edmund Mortimer, an unransomed captive who made an alliance with her father; Mortimer died during the siege of Harlech in 1409; Catrin was taken with her daughters, her mother and one of her sisters to the Tower of London; the deaths of Catrin and her daughters and their burial at St Swithin’s Church in London are recorded, but the cause is not known; a memorial to her stands in St Swithin’s Church Garden, designed by Nic Stradlyn-John and sculpted by Richard Renshaw, unveiled in 2001 by Siân Phillips; in 2003 the National Library of Wales held an exhibition on her legacy and Menna Elfyn wrote a short poem in her memory; the play Catrin Glyndwr by Heledd Bianchi was first staged in 2004.",
                            "Catrin ferch Owain Glyndŵr (bu farw 1413), un o ferched, yr hynaf yn ôl pob tebyg, Marged Hanmer ac Owain Glyndŵr, ac un o’i blant y gwyddys fwyaf amdani; ym mis Tachwedd 1402 priododd Edmund Mortimer, carcharor na thalwyd ei bridwerth a wnaeth gynghrair â’i thad; bu farw Mortimer yn ystod gwarchae Harlech yn 1409; aed â Chatrin gyda’i merched, ei mam ac un o’i chwiorydd i Dŵr Llundain; cofnodir marw Catrin a’i merched a’u claddu yn Eglwys San Swithin yn Llundain, ond nid yw’r achos yn hysbys; saif cofeb iddi yng Ngardd Eglwys San Swithin, a gynlluniwyd gan Nic Stradlyn-John ac a gerfluniwyd gan Richard Renshaw, a ddadorchuddiwyd yn 2001 gan Siân Phillips; yn 2003 cynhaliodd y Llyfrgell Genedlaethol arddangosfa ar ei hetifeddiaeth ac ysgrifennodd Menna Elfyn gerdd fer er cof amdani; llwyfannwyd y ddrama Catrin Glyndwr gan Heledd Bianchi gyntaf yn 2004.")
