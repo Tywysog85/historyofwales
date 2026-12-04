@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Three Local Stories from Powys", "Tair Stori Leol o Bowys",
+     "The Drovers’ Arms and the inns of old Epynt, kept until the mountain was emptied in 1940; how a vicar’s cure at a stinking sulphur well in 1732 grew into Llanwrtyd Wells, the spa of the Cymry and the smallest town in Britain; and the summers when the colliers and iron workers of the south came up the Central Wales line to drink the waters and sing at Llandrindod, Builth and Llangammarch.",
+     "Y Drovers Arms a hen dafarnau Epynt, a gadwyd nes gwagio’r mynydd yn 1940; sut y tyfodd iachâd ficer mewn ffynnon swlffwr ddrewllyd yn 1732 yn Llanwrtyd, sba’r Cymry a thref leiaf Prydain; a’r hafau pan ddeuai glowyr a gweithwyr haearn y de i fyny lein Canolbarth Cymru i yfed y dyfroedd a chanu yn Llandrindod, Llanfair-ym-Muallt a Llangamarch.",
+     "local-stories.html"),
     ("2026-12-04", "Llandovery College, 1848 to 2026", "Coleg Llanymddyfri, 1848 hyd 2026",
      "The school Thomas Phillips founded so that the children of Wales could have the best, with Cymraeg in the classroom: the first match under Rugby rules in Wales at Caio in 1866, a founder of the Welsh Rugby Union, the first Archbishop of Wales, Carwyn James’s Welsh department, Alun Wyn Jones, George North and fifty Wales caps, and its closing on 2 December 2026 after 178 years.",
      "Yr ysgol a sefydlodd Thomas Phillips er mwyn i blant Cymru gael y gorau, gyda’r Gymraeg yn yr ystafell ddosbarth: y gêm gyntaf dan reolau Rugby yng Nghymru yng Nghaeo yn 1866, un o sylfaenwyr Undeb Rygbi Cymru, Archesgob cyntaf Cymru, adran Gymraeg Carwyn James, Alun Wyn Jones, George North a hanner cant o gapiau Cymru, a’i chau ar 2 Rhagfyr 2026 ar ôl 178 o flynyddoedd.",
