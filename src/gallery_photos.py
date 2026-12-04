@@ -2,6 +2,8 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Llangammarch Wells town page, 4 December 2026
+ 'llg-cefn-brith': ('Cefn Brith (2).jpg', 'GeraintTudur2', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'Cefn Brith, the farmhouse on the north slope of Mynydd Epynt above Llangammarch, where John Penry was born in 1563', 'Cefn Brith, y ffermdy ar lethr gogleddol Mynydd Epynt uwchben Llangamarch, lle ganed John Penry yn 1563', 1280, 847),
  # Asser of St Davids, his whole life (src/asser_life.py), 1 December 2026
  'alfred-statue-winchester': ("King Alfred's Statue.jpg", 'AndyHolt', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'Hamo Thornycroft’s bronze statue of King Alfred in the Broadway, Winchester, the king whose life Asser of St Davids wrote', 'Cerflun efydd Hamo Thornycroft o’r Brenin Alffred yn y Broadway, Caerwynt, y brenin yr ysgrifennodd Asser o Dyddewi ei fuchedd', 2064, 3804),
  'sherborne-abbey': ('Sherborne abbey.jpg', 'Steinsky', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'Sherborne Abbey in Dorset, on the site of the cathedral of the West Saxons where Asser of St Davids was bishop', 'Abaty Sherborne yn Dorset, ar safle eglwys gadeiriol Wessex lle bu Asser o Dyddewi yn esgob', 3008, 2000),
