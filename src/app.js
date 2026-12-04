@@ -26,6 +26,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var M = window.HC_MORE; if (!M) return;
       M.eras.forEach(function (x, i) { if (ERAS[i]) { ERAS[i].storyEn = x[0]; ERAS[i].storyCy = x[1]; } });
       M.facts.forEach(function (f, i) { D.FACTS[i] = f; });
+      Object.keys(M.evb || {}).forEach(function (i) { var e = EVENTS[+i]; if (e) { e[E_BEN] = M.evb[i][0]; e[E_BCY] = M.evb[i][1]; } });
       moreDone = true; var w = moreWait; moreWait = []; w.forEach(function (f) { f(); });
     };
     s.onerror = function () { moreWait.loading = false; };
@@ -1111,7 +1112,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     mode = m;
     $("#mode-sites").setAttribute("aria-pressed", m === "sites"); $("#mode-kg").setAttribute("aria-pressed", m === "kg");
     /* SVG elements have no .hidden property in every browser, so set the attribute itself */
-    $("#las").toggleAttribute("hidden", m !== "kg"); $("#kg-labels").toggleAttribute("hidden", m !== "kg"); if (m !== "kg") kgStop(); $("#pins").style.display = m === "kg" ? "none" : ""; $("#map-filter").hidden = m === "kg"; if (document.getElementById("near")) $("#near").hidden = m === "kg";
+    $("#las").style.display = $("#kg-labels").style.display = m === "kg" ? "" : "none"; if (m !== "kg") kgStop(); $("#pins").style.display = m === "kg" ? "none" : ""; $("#map-filter").hidden = m === "kg"; if (document.getElementById("near")) $("#near").hidden = m === "kg";
     $("#place-card").hidden = m === "kg"; $("#kg-card").hidden = m !== "kg";
     if (m === "kg") renderKg();
   }

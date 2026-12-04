@@ -285,6 +285,9 @@ def author_ld(base):
     return {"@type": "Person", "@id": base + "#author", "name": AUTHOR, "url": base + "about.html"}
 
 
+QUIZ_PAGES = ("quiz.html", "weekly-quiz.html", "daily.html", "laws-quiz.html")
+
+
 def page_ld(base, path, title, desc, og_type, ld, main_html, card=None, published=None):
     """Structured data for one page: its own data, filled out, plus the site and the breadcrumb trail."""
     url = base + path
@@ -296,6 +299,10 @@ def page_ld(base, path, title, desc, og_type, ld, main_html, card=None, publishe
         if path in ("play.html", "gallery.html", "stories.html", "legends.html", "trails.html", "whatsnew.html"):
             kind = "CollectionPage" if kind == "WebPage" else kind
         main = {"@type": kind, ("headline" if kind == "Article" else "name"): title[: -len(SUFFIX)] if title.endswith(SUFFIX) else title}
+        if path in QUIZ_PAGES:   # the games are quizzes: schema.org Quiz (review, 4 Dec 2026)
+            main["@type"] = "Quiz"
+            main.update({"about": {"@type": "Thing", "name": "History of Wales"}, "educationalUse": "self-assessment",
+                         "learningResourceType": "Quiz", "isAccessibleForFree": True})
     main.setdefault("description", desc)
     main.setdefault("url", url)
     main.setdefault("inLanguage", ["en-GB", "cy"])
@@ -310,13 +317,13 @@ def page_ld(base, path, title, desc, og_type, ld, main_html, card=None, publishe
         main.setdefault("author", author_ld(base))
         main.setdefault("publisher", {"@id": base + "#org"})
         main["isPartOf"] = {"@id": base + "#website"}
-    elif main.get("@type") in ("WebPage", "CollectionPage", "ProfilePage", "Map", "AboutPage"):
+    elif main.get("@type") in ("WebPage", "CollectionPage", "ProfilePage", "Map", "AboutPage", "Quiz"):
         main["isPartOf"] = {"@id": base + "#website"}
         if AUTHOR:
             main.setdefault("author", author_ld(base))
     else:  # a Person, a Place...: say which page of ours is about them
         main.setdefault("mainEntityOfPage", url)
-    if main.get("@type") in ("Article", "WebPage", "CollectionPage", "ProfilePage", "Map"):
+    if main.get("@type") in ("Article", "WebPage", "CollectionPage", "ProfilePage", "Map", "Quiz"):
         main.setdefault("license", LICENSE)
     graph = [main, website_ld(base), org_ld(base)]
     bc = _crumbs(base, path, main_html, title)
@@ -487,7 +494,13 @@ def sitemap(base, pages, skip=("404.html",)):
         # searchers the English page and Welsh searchers the Cymraeg one (24 Nov 2026).
         alt_xml = "".join(f'<xhtml:link rel="alternate" hreflang="{lang}" href="{href}"/>' for lang, href in
                           re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', doc))
-        rows.append(f"  <url><loc>{_x(loc)}</loc><lastmod>{when}</lastmod>{alt_xml}{img_xml}</url>\n")
+        # On This Day: this month's page (and the hub) change every day, the other months yearly (review point 18, 4 Dec 2026)
+        freq = ""
+        otd = re.match(r"(?:cy/)?(?:en/)?(?:onthisday|arydyddhwn)(?:-([a-z]+))?\.html$", p)
+        if otd:
+            month = datetime.datetime.utcnow().strftime("%B").lower()
+            freq = "<changefreq>daily</changefreq>" if otd.group(1) in (None, month) else "<changefreq>monthly</changefreq>"
+        rows.append(f"  <url><loc>{_x(loc)}</loc><lastmod>{when}</lastmod>{freq}{alt_xml}{img_xml}</url>\n")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + "".join(rows) + "</urlset>\n")
