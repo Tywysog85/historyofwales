@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "The Awen: the Three Rays of Light", "Yr Awen: y Tri Phelydryn o Oleuni",
+     "The sign /|\\, the Nod Cyfrin of the Gorsedd, and the word behind it: Talhaearn Tad Awen, Taliesin and Ceridwen’s three drops, the inspired awenyddion Gerald of Wales met in the 1190s, Iolo Morganwg’s first Gorsedd on Primrose Hill in 1792, and the Crowning and Chairing at the Eisteddfod today.",
+     "Yr arwydd /|\\, Nod Cyfrin yr Orsedd, a’r gair y tu ôl iddo: Talhaearn Tad Awen, Taliesin a thri diferyn Ceridwen, yr awenyddion y cyfarfu Gerallt Gymro â hwy yn y 1190au, Gorsedd gyntaf Iolo Morganwg ar Fryn y Briallu yn 1792, a’r Coroni a’r Cadeirio yn yr Eisteddfod heddiw.",
+     "story-the-awen.html"),
     ("2026-12-04", "Three Local Stories from Powys", "Tair Stori Leol o Bowys",
      "The Drovers’ Arms and the inns of old Epynt, kept until the mountain was emptied in 1940; how a vicar’s cure at a stinking sulphur well in 1732 grew into Llanwrtyd Wells, the spa of the Cymry and the smallest town in Britain; and the summers when the colliers and iron workers of the south came up the Central Wales line to drink the waters and sing at Llandrindod, Builth and Llangammarch.",
      "Y Drovers Arms a hen dafarnau Epynt, a gadwyd nes gwagio’r mynydd yn 1940; sut y tyfodd iachâd ficer mewn ffynnon swlffwr ddrewllyd yn 1732 yn Llanwrtyd, sba’r Cymry a thref leiaf Prydain; a’r hafau pan ddeuai glowyr a gweithwyr haearn y de i fyny lein Canolbarth Cymru i yfed y dyfroedd a chanu yn Llandrindod, Llanfair-ym-Muallt a Llangamarch.",

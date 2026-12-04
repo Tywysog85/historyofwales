@@ -475,6 +475,9 @@ SYMBOLS = [
  ("calennig", "Calennig", "Calennig", "Calennig",
   "On New Year’s morning children went from house to house singing for calennig, a small gift of coins or food, sometimes carrying an apple stuck with cloves and sprigs of holly. In Cwm Gwaun, Pembrokeshire, the new year is still kept by the old calendar, on 13 January.",
   "Fore Calan âi plant o dŷ i dŷ i ganu am galennig, sef rhodd fach o arian neu fwyd, weithiau gan gario afal ac ynddo glofs a sbrigyn o gelyn. Yng Nghwm Gwaun, Sir Benfro, cedwir y flwyddyn newydd o hyd yn ôl yr hen galendr, ar 13 Ionawr."),
+ ("awen", "Yr Awen", "Yr Awen", "The Awen",
+  "Three rays of light, /|\\, the Nod Cyfrin of the Gorsedd of the Bards. Awen, the poet’s gift, is as old as Welsh poetry: Taliesin sang of it and Gerald of Wales met the inspired awenyddion in the 1190s. Iolo Morganwg made it the Gorsedd’s sign in 1792, and it hangs over every Chairing at the Eisteddfod.",
+  "Tri phelydryn o oleuni, /|\\, Nod Cyfrin Gorsedd y Beirdd. Mae’r awen, dawn y bardd, mor hen â barddoniaeth Gymraeg: canodd Taliesin amdani a chyfarfu Gerallt Gymro â’r awenyddion yn y 1190au. Gwnaeth Iolo Morganwg hi’n arwydd yr Orsedd yn 1792, ac mae’n crogi uwchben pob Cadeirio yn yr Eisteddfod."),
 ]
 
 # Quick facts: (English, Welsh, the page that tells the full story). Every fact must link to a full page (Ifan, 12 November 2026).

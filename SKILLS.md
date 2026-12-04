@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### A new card on the Symbols hub (4 Dec 2026)
+New symbol = one tuple in `SYMBOLS` (`src/features.py`), its page in `SYMBOL_PAGES` and card picture in `sym_pic` (`build.py`, `symbols_page`), the slug in the "lit" Menu group list, and the page itself as `src/lr_<name>.py` (auto-loaded). `!! <key>` pictures must be keys in `src/gallery_photos.py` (the build stops otherwise); a literal `/|\` in a Python string needs `\\`.
 ### Afternoon site check fixes (4 Dec 2026)
 `tools/fetch_photos.py` runs from the cloud now (Commons thumbnails), but Wikimedia answers 429 after ~8 pictures: re-run after a minute or two, it skips ones done. Phone overflow finder: Playwright at 375 px, scroll the page, list elements whose `getBoundingClientRect().right` passes `clientWidth` (fact tables: `overflow-wrap: anywhere` on `table.kv td`). Print: `@media print` block at the end of `src/v6.css` sets reading text dark on white. Home daily challenge rechecks the UK date on `visibilitychange` and once a minute (`dailyRecheck` in `src/app.js`).
 - **IndexNow import loop (4 Dec 2026):** `tools/indexnow.py` imports `seo` then `routes` (not `refs` first like `build.py`), so a `bk_*`/`lr_*` long read that loads a module importing `refs` (e.g. `lawsacts`) left `kings_before_rome` half-loaded: IndexNow failed after every publish while the build passed. `refs.py` now uses `getattr(_KBRF, "WIRE", {})` and `kings_before_rome.py` adds its lists to `refs.REFS` itself; `build.py` stops if `python -c "import seo, routes"` fails in `src/`. The next good send catches up every missed page (`--state indexnow-sent.json`).
