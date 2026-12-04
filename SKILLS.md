@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Wales Today sources without a feed** (4 Dec 2026): Golwg360’s RSS is `https://golwg.360.cymru/ffrwd` (strip its `?mtm_` codes); the Senedd has no RSS and blocks headless browsers, so `src/forum.py` reads the “Latest” cards (`grid-item__title-link` + `aria-label`) from senedd.wales / senedd.cymru news pages with urllib. Add a source to `WT_SOURCES`; saved copies `src/wales_today_news.json`. Per-source colour needs `.yn-list.wt-x a` (YN_CSS repeats per block).
 ### A person in a second People group (4 Dec 2026)
 `EXTRA` in `src/people2.py` (group key → slugs, key also in `FIELDS`) puts people in an extra filter chip and badge without moving their own field; app.js reads `D.PEXTRA`. First use: "Heroes of the Mabinogi" (`?field=mabinogi`).
 ### A news-led long read: Llandovery College (4 Dec 2026)
