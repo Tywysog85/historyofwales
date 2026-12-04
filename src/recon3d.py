@@ -124,12 +124,14 @@ RECONS = [
          card=("Stand on the rock above the lakes at Dolbadarn, the castle of the princes of Gwynedd, in about 1270.",
                "Safwch ar y graig uwchben y llynnoedd yn Nolbadarn, castell tywysogion Gwynedd, tua 1270."),
          about=[
-             ("I made this 3D reconstruction of Dolbadarn myself. It shows the castle in about 1270, when it belonged to the princes of "
-              "Gwynedd and guarded the road through the Llanberis Pass: the round keep, probably built in the 1230s, its timber stair "
-              "to the raised door, the upper chamber with its fireplace, the hall on the north side, and the lakes below.",
-              "Gwnes i’r ailgread 3D hwn o Ddolbadarn fy hun. Mae’n dangos y castell tua 1270, pan oedd yn eiddo i dywysogion Gwynedd "
-              "ac yn gwarchod y ffordd drwy Fwlch Llanberis: y gorthwr crwn, a godwyd yn y 1230au yn ôl pob tebyg, ei risiau pren at y "
-              "drws uchel, yr ystafell uchaf a’i lle tân, y neuadd ar yr ochr ogleddol, a’r llynnoedd islaw."),
+             ("I made this 3D reconstruction of Dolbadarn myself. It shows the castle in about 1270, when it belonged to Llywelyn ap "
+              "Gruffudd, Prince of Wales, and guarded the road through the Llanberis Pass: the round keep, probably built in the 1230s, its timber stair "
+              "to the raised door, the upper chamber with its fireplace, the hall on the north side, and the lakes below. From 1255 until 1277 "
+              "Llywelyn’s brother Owain Goch was held here.",
+              "Gwnes i’r ailgread 3D hwn o Ddolbadarn fy hun. Mae’n dangos y castell tua 1270, pan oedd yn eiddo i Lywelyn ap Gruffudd, "
+              "Tywysog Cymru, ac yn gwarchod y ffordd drwy Fwlch Llanberis: y gorthwr crwn, a godwyd yn y 1230au yn ôl pob tebyg, ei risiau pren at y "
+              "drws uchel, yr ystafell uchaf a’i lle tân, y neuadd ar yr ochr ogleddol, a’r llynnoedd islaw. O 1255 hyd 1277 "
+              "cadwyd Owain Goch, brawd Llywelyn, yma."),
              ("The walls follow Cadw’s plan of the castle, with the hall, two smaller square towers and the keep; the later building "
               "on the east is left out. The Royal Commission’s record gives the timber stair, the portcullis, the floors and the "
               "fireplaces. In 1284 timber from Dolbadarn was taken to Caernarfon. The roofs, the battlements, the height of the walls, "
