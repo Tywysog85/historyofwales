@@ -388,6 +388,10 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Llandovery College (src/llandovery_college.py): the tower and hall of 1849-51
+    "Llandovery College (geograph 5927072).jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Llandovery College: the tower and great hall of 1849–51, by Fuller and Gingell of Bristol",
+           "Coleg Llanymddyfri: tŵr a neuadd fawr 1849–51, gan Fuller a Gingell o Fryste"),
     # Mynydd Drumau (src/place_long_ancient_g.py): Carreg Bica on the hill above Skewen
     "Carreg Bica Standing Stone - geograph.org.uk - 3363270.jpg": ("Rude Health", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Carreg Bica, the Bronze Age standing stone on Mynydd Drumau",
@@ -1071,6 +1075,7 @@ PAGE["event-the-llanidloes-rising.html"] = "c:Llanidloes Great Oak Street.jpg"
 import blackox as _BOXP  # The Black Ox Bank (src/blackox.py): the long read and David Jones of Llandovery
 EXTRA[_BOXP.TOP] = _BOXP.TOP_CREDIT
 PAGE["story-black-ox-bank.html"] = "c:" + _BOXP.TOP + "@50% 50%"
+PAGE["story-llandovery-college.html"] = "c:Llandovery College (geograph 5927072).jpg@50% 40%"  # src/llandovery_college.py
 PAGE["person-david-jones-llandovery.html"] = "c:" + _BOXP.FIGS["plaque"][0] + "@50% 40%"
 for _fig in _BOXP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])

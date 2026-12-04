@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+### A news-led long read: Llandovery College (4 Dec 2026)
+`src/llandovery_college.py` (STORY + CITES, wired in `features.py`, `cites.py`, `routes.py` CY_NAMES, `related.py`, `pictures.py` EXTRA/PAGE). For current news, confirm the date in two outlets that agree (Nation.Cymru, Herald.Wales) and note any that differ in the file's comments. Commons category listing from the cloud is rate-limited: run the `api.php?generator=categorymembers&prop=imageinfo` fetch in the built-in browser on commons.wikimedia.org instead; `Special:FilePath/<file>?width=600` still downloads from the cloud.
 - **Local Stories hub (4 Dec 2026):** `src/localstories.py`; a new local long read needs one line in `STORIES` (id, county key from `COUNTIES`, all 22 counties, Powys first); empty counties show "Coming soon". Welsh address via `CY_TOP` in `src/routes.py` (`/cy/straeon-lleol`). Gotcha: class `ls-back` is the Listen player's back button, so the hub's link-back box uses `locs-back`.
 - **A hub of new place pages from per-page files (4 Dec 2026, universities):** `src/unis.py` imports `place_long_uni_<id>.py` files (each with `CITES`, `LONG`, `ROWS`) and turns ROWS into places3 entries, links, people and Commons pictures; `src/place_long.py` adds `unis.MODS` to its FILES. The hub `src/unishub.py` mixes place cards with existing event pages (`OTHER` dict of titles/lines/era). Helper brief: `/mnt/project-files/universities/helper-brief.md`. The full build takes over 10 minutes: run it with a 40-minute background timeout.
 ### Searched places with no page, straight to 10 min (4 Dec 2026)

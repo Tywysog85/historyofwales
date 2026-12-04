@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Llandovery College, 1848 to 2026", "Coleg Llanymddyfri, 1848 hyd 2026",
+     "The school Thomas Phillips founded so that the children of Wales could have the best, with Cymraeg in the classroom: the first match under Rugby rules in Wales at Caio in 1866, a founder of the Welsh Rugby Union, the first Archbishop of Wales, Carwyn James’s Welsh department, Alun Wyn Jones, George North and fifty Wales caps, and its closing on 2 December 2026 after 178 years.",
+     "Yr ysgol a sefydlodd Thomas Phillips er mwyn i blant Cymru gael y gorau, gyda’r Gymraeg yn yr ystafell ddosbarth: y gêm gyntaf dan reolau Rugby yng Nghymru yng Nghaeo yn 1866, un o sylfaenwyr Undeb Rygbi Cymru, Archesgob cyntaf Cymru, adran Gymraeg Carwyn James, Alun Wyn Jones, George North a hanner cant o gapiau Cymru, a’i chau ar 2 Rhagfyr 2026 ar ôl 178 o flynyddoedd.",
+     "story-llandovery-college.html"),
     ("2026-12-04", "The Universities and Colleges of Wales", "Prifysgolion a Cholegau Cymru",
      "A new section for every university and college of Wales, from the schools of Illtud and Cadog to today, with the first three full pages: St David’s College, Lampeter, the oldest degree-giving college in Wales; Aberystwyth, the people’s college built with the pennies of the chapels; and Cardiff, from the old Infirmary on Newport Road to the white Main Building in Cathays Park.",
      "Adran newydd i bob prifysgol a choleg yng Nghymru, o ysgolion Illtud a Chadog hyd heddiw, gyda’r tair tudalen lawn gyntaf: Coleg Dewi Sant, Llanbedr Pont Steffan, y coleg hynaf i roi graddau yng Nghymru; Aberystwyth, coleg y werin a godwyd â cheiniogau’r capeli; a Chaerdydd, o’r hen Glafdy ar Heol Casnewydd i’r Prif Adeilad gwyn ym Mharc Cathays.",

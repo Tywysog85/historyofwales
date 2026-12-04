@@ -62,6 +62,7 @@ RELATED = {
     "iolo": ["coelbren", "druids", "writers"],
     "coelbren": ["iolo", "wilson-blackett", "writers"],
     "was-iolo-a-forger": ["iolo", "coelbren", "eisteddfod"],
+    "llandovery-college": ["blue-books", "welsh-not", "black-ox-bank"],
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
@@ -257,6 +258,7 @@ STORY_SUBJECTS = {
     "iolo": ["books", "language"],
     "coelbren": ["books", "language"],
     "was-iolo-a-forger": ["books", "language"],
+    "llandovery-college": ["language", "modern", "buildings"],
     "industry": ["industry"],
     "coal": ["industry"],
     "merthyr-rising": ["industry", "modern"],
