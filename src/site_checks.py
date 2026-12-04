@@ -82,6 +82,9 @@ def stop(pages, today=None):
             bad.append(f"{f}: scrolls with behavior \"smooth\" without checking reduced motion")
         if re.search(r"navigator\.(?:share|clipboard\.writeText)\([^;]*\)\s*\.catch\(function \(\) \{\}\)", s):
             bad.append(f"{f}: a share or copy failure is swallowed with no message")
+        if re.search(r"writeText\([^)]*\)\.then\([^,()]+, function \(\) \{\}\)", s):
+            bad.append(f"{f}: a copy failure is swallowed with no message")
+    bad += review_dec4(pages)
     w = open(os.path.join(STATIC, "weekly.js"), encoding="utf-8").read()
     if "<li><b>3</b>" in w:
         bad.append("weekly.js: the number of anniversary questions is written in, not counted from the quiz")
@@ -89,6 +92,29 @@ def stop(pages, today=None):
     for line in sw.splitlines():
         if re.search(r"\bkeep(?:Page)?\(req, res\)", line) and "function keep" not in line and "waitUntil" not in line:
             bad.append("sw.js: a copy is stored without event.waitUntil: " + line.strip()[:80])
+    return bad
+
+
+def review_dec4(pages):
+    """Checks from the site review of 4 Dec 2026, so its problems cannot come back."""
+    bad = []
+    app = open(os.path.join(HERE, "app.js"), encoding="utf-8").read()
+    for f, txt in (("play.js", open(os.path.join(STATIC, "play.js"), encoding="utf-8").read()), ("app.js", app),
+                   ("weekly.js", open(os.path.join(STATIC, "weekly.js"), encoding="utf-8").read())):
+        if 'timeZone: "Europe/London"' not in txt:
+            bad.append(f"{f}: the daily challenge / weekly quiz no longer uses the UK date (ukYMD)")
+    if "D.DAY" not in app:
+        bad.append("app.js: the home page daily card no longer reads the game's fixed puzzles (DATA.DAY), so it can show a different event")
+    for name, html in pages.items():
+        if not (isinstance(html, str) and name.startswith("cy/") and name.endswith(".html")):
+            continue
+        og = re.search(r'<meta property="og:image:alt" content="([^"]*)">', html)
+        tw = re.search(r'<meta name="twitter:image:alt" content="([^"]*)">', html)
+        if og and tw and og.group(1) != tw.group(1):
+            bad.append(f"{name}: the Welsh page's twitter:image:alt is not its Welsh title")
+    nf = pages.get("cy/404.html")
+    if not (isinstance(nf, str) and '<html lang="cy"' in nf[:300]):
+        bad.append("cy/404.html: missing, or not lang=\"cy\" in the page itself")
     return bad
 
 

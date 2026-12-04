@@ -492,7 +492,7 @@ LANG_TOGGLE = '''<script>(function(){var d=document.documentElement;function s(l
 s(d.classList.contains("cy")?"cy":"en");document.getElementById("lang-en").onclick=function(){s("en",1)};document.getElementById("lang-cy").onclick=function(){s("cy",1)}})()</script>'''
 LANG_JS = LANG_TOGGLE + '''
 <script>(function(){var d=document.documentElement;
-document.addEventListener("click",function(ev){var p=ev.target.closest("[data-print]");if(p){var one=p.dataset.print==="day"&&p.closest("section");if(one){one.classList.add("print-me");document.body.classList.add("print-one");addEventListener("afterprint",function(){one.classList.remove("print-me");document.body.classList.remove("print-one")},{once:true})}window.print();return}var b=ev.target.closest("[data-copy]");if(!b)return;var u=new URL(b.dataset.copy,location.href).href,o=b.innerHTML;try{navigator.clipboard.writeText(u).then(function(){b.textContent=d.classList.contains("cy")?"Wedi copïo":"Copied";setTimeout(function(){b.innerHTML=o},1600)})}catch(e){}});})();</script>'''
+document.addEventListener("click",function(ev){var p=ev.target.closest("[data-print]");if(p){var one=p.dataset.print==="day"&&p.closest("section");if(one){one.classList.add("print-me");document.body.classList.add("print-one");addEventListener("afterprint",function(){one.classList.remove("print-me");document.body.classList.remove("print-one")},{once:true})}window.print();return}var b=ev.target.closest("[data-copy]");if(!b)return;var u=new URL(b.dataset.copy,location.href).href,o=b.innerHTML;var cy=d.classList.contains("cy"),no=function(){var x=b.parentNode.querySelector(".copy-fallback");if(!x){x=document.createElement("span");x.className="copy-fallback";x.style.cssText="display:block;margin-top:.4rem";b.parentNode.insertBefore(x,b.nextSibling)}x.innerHTML='<span role="status">'+(cy?"Copïwch y ddolen hon:":"Copy this link:")+'</span> <input type="text" readonly style="width:100%;max-width:36rem;font:inherit">';var i=x.querySelector("input");i.value=u;i.setAttribute("aria-label",cy?"Dolen i\u2019r dudalen hon":"Link to this page");i.focus();i.select()};try{if(!navigator.clipboard)return no();navigator.clipboard.writeText(u).then(function(){b.textContent=cy?"Wedi copïo":"Copied";setTimeout(function(){b.innerHTML=o},1600)},no)}catch(e){no()}});})();</script>'''
 
 PRINT_CSS = """
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
@@ -603,7 +603,7 @@ NAV_GROUPS = [
                          ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"),
                          ("towns.html", "Towns and villages", "Trefi a phentrefi"),
                          ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"),
-                         ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
+                         ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
                          ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
                          ("museums.html", "Museums", "Amgueddfeydd"),
                          ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"),
@@ -753,8 +753,8 @@ def wales_today_page():
     """Wales Today / Cymru Heddiw (Ifan, 3 Dec 2026): news and politics of Wales now, YesCymru's headlines and Will Hayward's
     Substack posts, headline links only (src/forum.py politics_section). Its own Menu line after What's New."""
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Wales Today", "Cymru Heddiw", "News and Politics", "Newyddion a Gwleidyddiaeth",
-                 "The latest news and political writing on Wales today, from YesCymru and the journalist Will Hayward, refreshed every time the site is published.",
-                 "Y newyddion a’r ysgrifennu gwleidyddol diweddaraf am Gymru heddiw, gan YesCymru a’r newyddiadurwr Will Hayward, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
+                 "A selection of news and views on Wales today, from YesCymru and the journalist Will Hayward, refreshed every time the site is published.",
+                 "Detholiad o newyddion a safbwyntiau am Gymru heddiw, gan YesCymru a’r newyddiadurwr Will Hayward, wedi’u diweddaru bob tro y cyhoeddir y wefan.", art="senedd")
             + section(f'<div id="wales-today">{FORUM.politics_section()}</div>'
                       f'<p class="more-row"><a class="btn" href="whatsnew.html">{bi("What’s new on the site", "Beth sy’n newydd ar y wefan")} →</a>'
                       f'<a class="btn" href="era-today.html">{bi("The story of Wales today", "Hanes Cymru heddiw")} →</a></p>', top=True))
@@ -875,7 +875,7 @@ def footer():
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
-    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
+    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
@@ -1037,8 +1037,32 @@ def first_published(path):
     for pre, kind in FIRST_KIND:
         if path.startswith(pre):
             when = AD.DATA.get(kind, {}).get(path[len(pre):-5])
-            return when[:10] if when and when != ADDED_BASELINE else None
+            if not when or when == ADDED_BASELINE:
+                return None
+            day = _uk_day(when)
+            # one record for the date (site review, 4 Dec 2026: What's New said 3 December, the page 4 December): when What's
+            # New announces the page within three days of its first build, the page, its structured data and What's New agree
+            news = _NEWS_DAY.get(path)
+            if news and abs((datetime.date.fromisoformat(news) - datetime.date.fromisoformat(day)).days) <= 3:
+                return news
+            return day
     return None
+
+
+def _uk_day(iso):
+    """The calendar date in Wales (summer time included) of a UTC time from src/added.json."""
+    try:
+        import daily as _dly
+        t = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+        return t.astimezone(_dly._WALES).date().isoformat()
+    except Exception:   # noqa: BLE001
+        return iso[:10]
+
+
+_NEWS_DAY = {}
+for _n in WN.NEWS:   # the first (newest-first list, so the last seen is the earliest) What's New date that links each page
+    if len(_n) > 5 and isinstance(_n[5], str) and _n[5].endswith(".html"):
+        _NEWS_DAY[_n[5]] = _n[0]
 
 
 def hero(era_id, crumbs, ill, eyebrow_en, eyebrow_cy, h_en, h_cy, sub_en="", sub_cy="", art=None, extra="", photo=False):
@@ -1887,7 +1911,7 @@ def person_page(p):
             (f'<a class="btn solid" href="person-{next_p[0]}.html">{bi(next_p[3], next_p[4])} →</a>' if next_p else '<a class="btn solid" href="people.html">' + bi("All people", "Pawb") + " →</a>")
     fld = FIELD_LABEL.get(P2.FIELD.get(slug))
     meta = (f'<div class="person-meta"><span>{bi(p[2], date_cy(p[2]))}</span> {EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
-            + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "") + '</div>' + first_badge(slug))
+            + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "") + '</div>' + EVID.what(bi, EVID.person_kind(p)) + first_badge(slug))
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug) + see_links(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     lib_btn = LIB.read_btn(f"person-{slug}.html")   # a life of this person printed in full in the library (src/library.py)
@@ -6427,7 +6451,7 @@ HUB_LINES = {
     "shop.html": ("Shop and Support the Site", "Siop a Chefnogi’r Wefan", "Shop", "Siop",
                   "Prints, ebooks and how to support History of Wales on Ko-fi and Patreon.",
                   "Printiau, e-lyfrau a sut i gefnogi Hanes Cymru ar Ko-fi a Patreon."),
-    "churches.html": ("Cathedrals Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi", "Churches", "Eglwysi",
+    "churches.html": ("Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi", "Churches", "Eglwysi",
                       "The cathedrals, abbeys and churches of Wales, with the story of each.",
                       "Eglwysi cadeiriol, abatai ac eglwysi Cymru, gyda hanes pob un."),
     "dams-and-reservoirs.html": ("Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr", "Reservoirs", "Cronfeydd dŵr",
@@ -7016,6 +7040,8 @@ def home_data(data, towns):
     d["PPH"] = {k: v for k, v in d.get("PPH", {}).items() if k in feat}
     for e in d.get("ERAS", []):  # the age pop-up shows the first two paragraphs, then "Open the full chapter page" (30 Nov 2026)
         e["storyEn"], e["storyCy"] = e.get("storyEn", [])[:2], e.get("storyCy", [])[:2]
+    import dailyfix, daily as _daily   # the daily card shows the game's own fixed puzzle for the UK date (site review, 4 Dec 2026)
+    d["DAY"] = dailyfix.window(PLAY_DATA["EV"], _daily.wales_today(), before=1, after=14)
     return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
 
 
@@ -7177,6 +7203,17 @@ NOT_FOUND_CSS = (".nf-jump{margin:1.4rem 0 .4rem}#nf-hits{scroll-margin-top:calc
                  ".nf-list a{display:flex;flex-direction:column;gap:.25rem;height:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:14px;background:rgba(21,26,37,.6);text-decoration:none;color:var(--ink);transition:border-color .2s}"
                  ".nf-list a:hover,.nf-list a:focus-visible{border-color:var(--gold)}.nf-k{font:500 .72rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}"
                  ".nf-list b{font-family:var(--f-display);font-size:1.15rem;line-height:1.25}.nf-b{font-size:.88rem;line-height:1.45;color:#c9ccd4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}")
+def not_found_cy(doc):
+    """The page-not-found page for a missing /cy/ address: Welsh in the page itself, not only after its script has run."""
+    doc = re.sub(r'<html lang="en"([^>]*)>', lambda m: '<html lang="cy"' + (m.group(1) if 'class="' in m.group(1) else m.group(1) + ' class="cy"') + ">", doc, count=1)
+    doc = re.sub(r"<title>.*?</title>", "<title>Heb ddod o hyd i’r dudalen · Hanes Cymru</title>", doc, count=1, flags=re.S)
+    doc = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Nid oes modd dod o hyd i’r dudalen hon. Chwiliwch hanes Cymru, neu dechreuwch o’r llinell amser, y bobl neu’r map.">', doc, count=1)
+    for k in ("og:title", "og:image:alt"):
+        doc = re.sub(rf'<meta property="{k}" content="[^"]*">', f'<meta property="{k}" content="Heb ddod o hyd i’r dudalen · Hanes Cymru">', doc, count=1)
+    doc = re.sub(r'<meta name="twitter:image:alt" content="[^"]*">', '<meta name="twitter:image:alt" content="Heb ddod o hyd i’r dudalen · Hanes Cymru">', doc, count=1)
+    return doc
+
+
 def not_found_page():
     base = re.sub(r"^https?://[^/]+", "", BASE_URL) or "/"
     links = [("timeline.html", "The timeline", "Y llinell amser"), ("people.html", "The people", "Y bobl"), ("map.html", "The map", "Y map"),
@@ -7221,7 +7258,7 @@ ARCH.setup(globals())
 DAMH.setup(globals())
 import forum as FORUM  # noqa: E402  (the forum and the YesCymru News headlines, src/forum.py)
 FORUM.setup(globals())
-import churches as CHU  # noqa: E402  (Cathedrals Abbeys and Churches, the section page: src/churches.py)
+import churches as CHU  # noqa: E402  (Cathedrals, Abbeys and Churches, the section page: src/churches.py)
 CHU.setup(globals())
 import palaces as PAL  # noqa: E402  (The Royal Palaces of Wales, the section page: src/palaces.py)
 PAL.setup(globals())
@@ -7376,7 +7413,7 @@ def main():
     for _r in R3D.ready():
         pages[f"court-{_r['id']}.html"] = recon_page(_r)  # Ifan's own 3D reconstructions, each with a Welsh twin
     pages["royal-palaces.html"] = PAL.page()  # The Royal Palaces of Wales (src/palaces.py), under Places and Maps
-    pages["churches.html"] = CHU.page()  # Cathedrals Abbeys and Churches (src/churches.py), under Places and Maps
+    pages["churches.html"] = CHU.page()  # Cathedrals, Abbeys and Churches (src/churches.py), under Places and Maps
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
     pages["museums.html"] = MUSH.page()  # The Museums of Wales (src/museumshub.py), in the Menu under Places and Maps
@@ -7393,6 +7430,7 @@ def main():
     pages["pairs.html"] = game_page("pairs.html", "pairs", "modern", "Word pairs", "Parau geiriau", "Turn over two cards at a time and match each Welsh word to its meaning.", "Trowch ddau gerdyn ar y tro a pharu pob gair Cymraeg â’i ystyr.", "owl", "A memory game: match Welsh words to their meanings.")
     pages["weekly-quiz.html"] = weekly_quiz_page()
     pages["404.html"] = not_found_page()
+    pages["cy/404.html"] = not_found_cy(pages["404.html"])   # Cloudflare serves the nearest 404.html: /cy/ misses get Welsh (site review, 4 Dec 2026)
     pages["whatsnew.html"] = whatsnew_page()
     pages["wales-today.html"] = wales_today_page()  # news and politics (Ifan, 3 Dec 2026)
     pages["forum.html"] = FORUM.page()  # the forum (src/forum.py, worker/src/forum.js), in the footer beside About
