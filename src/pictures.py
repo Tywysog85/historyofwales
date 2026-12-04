@@ -95,6 +95,7 @@ PAGE = {
     "place-basingwerk.html": "g:holy-basingwerk",
     "place-margam.html": "g:holy-margam",
     "place-neathabbey.html": "g:holy-neath-abbey",
+    "place-drumau.html": "c:Carreg Bica Standing Stone - geograph.org.uk - 3363270.jpg@50% 45%",
     "place-llanthony.html": "g:holy-llanthony",
     "place-pennantmelangell.html": "g:holy-pennant-melangell",
     "place-llanbadarn.html": "g:holy-llanbadarn",
@@ -387,6 +388,10 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Mynydd Drumau (src/place_long_ancient_g.py): Carreg Bica on the hill above Skewen
+    "Carreg Bica Standing Stone - geograph.org.uk - 3363270.jpg": ("Rude Health", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Carreg Bica, the Bronze Age standing stone on Mynydd Drumau",
+           "Carreg Bica, maen hir Oes yr Efydd ar Fynydd Drumau"),
     # Pen gwyn (src/penguin.py): the great auk, the first bird to be called the penguin
     "Robert Havell after John James Audubon, Great Auk, 1836, NGA 32482.jpg": ("Robert Havell after John James Audubon, National Gallery of Art, Washington", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "The great auk, the first bird to be called the penguin, with the white mark on its black head: Robert Havell’s engraving of 1836 after John James Audubon",

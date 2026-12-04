@@ -154,6 +154,11 @@ LONG = {
     "Saif y groes bron i 14 troedfedd o uchder, ac mae ei harysgrif Ladin yn darllen ‘Margiteut Rex Etg(uin) filius’, Maredudd y brenin, mab Edwin. Roedd Maredudd yn un o ddisgynyddion Hywel Dda a theyrnasai dros Ddeheubarth gyda’i frawd nes iddo gael ei ladd mewn brwydr yn 1035; mae’n un o groesau cynnar gorau Cymru.",
     "Tyfodd y castell o gaer Normanaidd yn blas Tuduraidd, a chynhaliodd Rhys ap Thomas, a helpodd Harri Tudur i ennill yn Bosworth, ei wledd fawr a’i dwrnamaint Gŵyl Sant Siôr yno yn 1507, gyda thwrneimant, cerddoriaeth a channoedd o westeion. Malai’r felin lanw wrth y castell, yr unig un a adferwyd yng Nghymru, ŷd gyda thrai’r llanw.",
  ]),
+ "town-pontyberem": dict(era="industrial", en=[
+    "Pontyberem grew around its bridge over the Gwendraeth Fawr into one of the anthracite villages of west Wales, and it has kept Cymraeg as its everyday tongue.",
+ ], cy=[
+    "Tyfodd Pontyberem o amgylch ei phont dros y Gwendraeth Fawr yn un o bentrefi glo carreg gorllewin Cymru, ac mae wedi cadw’r Gymraeg yn iaith bob dydd.",
+ ]),
 }
 
 PEOPLE = {
