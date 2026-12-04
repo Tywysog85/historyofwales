@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-04", "Under One Roof: The Longhouses of the Builth Hills", "Dan yr Un To: Tai Hir Bryniau Buallt",
+     "A new Local Story from Powys: Llannerch-y-cawr, Berllan-bêr and Neuadd Fadog, where family and cattle shared one roof; the gentry longhouses of Cefn-brith and Parc-ar-Irfon; the Red Lion’s crucks of about 1500 at Llanafan Fawr; and Builth Wells rebuilt after the fire of 1691.",
+     "Stori Leol newydd o Bowys: Llannerch-y-cawr, Berllan-bêr a Neuadd Fadog, lle rhannai’r teulu a’r gwartheg un to; tai hir bonedd Cefn-brith a Pharc-ar-Irfon; cyplau tua 1500 y Llew Coch yn Llanafan Fawr; a Llanfair-ym-Muallt a ailgodwyd wedi tân 1691.",
+     "story-builth-longhouses.html"),
     ("2026-12-04", "Cedifor’s Elegy and the Martianus, Told in Full", "Marwnad Cedifor a’r Martianus, yn Llawn",
      "Llywelyn Fardd’s chain of englynion for Cedifor of Argoed, and the generous line of Bleddyn ap Cynfyn and the last king of all Powys; and the ninth-century book of the seven liberal arts glossed in Cymraeg, with Asser of St Davids, Sulien’s school at Llanbadarn and the oldest written Cymraeg.",
      "Cadwyn englynion Llywelyn Fardd i Gedifor o Argoed, a haelion hil Bleddyn ap Cynfyn a brenin olaf Powys gyfan; a llyfr y saith celfyddyd rydd o’r nawfed ganrif a glosiwyd yn Gymraeg, gydag Asser o Dyddewi, ysgol Sulien yn Llanbadarn a’r Gymraeg ysgrifenedig hynaf.",

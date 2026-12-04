@@ -1331,3 +1331,5 @@ EXTRA.setdefault("Distain, Peniarth MS 28 f. 3v.png", ("Medieval scribe; Nationa
     "The steward of the court, from the Latin lawbook Peniarth MS 28", "Distain y llys, o’r llyfr cyfraith Lladin Peniarth MS 28"))
 EXTRA["Cwm Gwaun, from above Cwm Bach - geograph.org.uk - 2979964.jpg"] = ("Christopher Hilton", "CC BY-SA 2.0", _BYSA + "2.0/",
     "Cwm Gwaun in Pembrokeshire, where the Hen Galan is still kept on 13 January", "Cwm Gwaun yn sir Benfro, lle cedwir yr Hen Galan o hyd ar 13 Ionawr")
+EXTRA["Llanerch Y Cawr - geograph.org.uk - 562733.jpg"] = ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0/",
+    "Llannerch-y-cawr, the finest longhouse of the Builth hills", "Llannerch-y-cawr, tŷ hir gorau bryniau Buallt")
