@@ -145,22 +145,6 @@ GROW["ygaer"] = dict(en=[
     "Roedd anheddiad mawr y tu allan i’r gaer. Mae ei phyrth gorllewinol, deheuol a dwyreiniol wedi’u cyfnerthu a gellir eu gweld o hyd.[[cite:g02-coflein-ygaer]]",
 ])
 
-GROW["tomenymur"] = dict(en=[
-    "## The road through the mountains",
-    "Sarn Helen, a route of some 146 miles through west Wales, runs from the Roman fort at Caerhun by Dolwyddelan and past Ffestiniog to Trawsfynydd, then on by Dolgellau, Machynlleth and Lampeter to Carmarthen. In places the old road is clearly visible, and it is also listed as a cycle route. Both the northern and the southern approaches to Tomen y Mur bear the name, and the northern, from Conovium, is a well-marked track over the hills between Dolwyddelan and Ffestiniog. The road takes its name from Elen, the bride of Macsen Wledig, who in the Dream of Macsen had high roads made between her strongholds.[[cite:g43-ldwa-sarnhelen,g25-lloyd1-tomen,g62-wcd-elen]]",
-    "## In the land of the Ordovices",
-    "The fort was built in the land of the Ordovices, whose name comes from a root meaning ‘hammer’: they were the ‘hammer-men’. Caratacus spent some three years among the Silures and the Ordovices, leading the fight against Rome. When Agricola came as governor, the Ordovices had just destroyed nearly a whole squadron of Roman cavalry, and Tomen y Mur was probably built in AD 77 or 78 in the campaign that followed. In 1879 the geologist Charles Lapworth named the Ordovician period after them.[[cite:g31-lloyd-tribes,g43-lloyd-caratacus,ro-agricola,g01-heneb-tomen,g31-ucmp-ordovician]]",
-    "## Stones in a castle",
-    "When it was first raised, the earth banks of the fort enclosed about 1.7 hectares. Under Hadrian it was made smaller and rebuilt in stone, work recorded on a series of centurial stones, and six stones with Latin inscriptions built into Harlech Castle are said to have come from Tomen y Mur.[[cite:g01-heneb-tomen,g73-rb-tomenymur]]",
-], cy=[
-    "## Y ffordd drwy’r mynyddoedd",
-    "Llwybr o ryw 146 milltir drwy orllewin Cymru yw Sarn Helen, sy’n rhedeg o’r gaer Rufeinig yng Nghaerhun heibio Dolwyddelan a Ffestiniog i Drawsfynydd, ac ymlaen heibio Dolgellau, Machynlleth a Llanbedr Pont Steffan i Gaerfyrddin. Mewn mannau mae’r hen ffordd i’w gweld yn eglur, ac fe’i rhestrir hefyd yn llwybr beicio. Mae’r ffordd ogleddol a’r ffordd ddeheuol at Domen y Mur ill dwy’n dwyn yr enw, a’r ogleddol, o Conovium, yn llwybr amlwg dros y bryniau rhwng Dolwyddelan a Ffestiniog. Mae’r ffordd yn cymryd ei henw oddi wrth Elen, priodferch Macsen Wledig, a barodd yn Breuddwyd Macsen wneud priffyrdd rhwng ei chaerau.[[cite:g43-ldwa-sarnhelen,g25-lloyd1-tomen,g62-wcd-elen]]",
-    "## Yng ngwlad yr Ordoficiaid",
-    "Codwyd y gaer yng ngwlad yr Ordoficiaid, y daw eu henw o wreiddyn sy’n golygu ‘morthwyl’: hwy oedd ‘gwŷr y morthwyl’. Treuliodd Caradog ryw dair blynedd ymhlith y Silwriaid a’r Ordoficiaid, yn arwain yr ymladd yn erbyn Rhufain. Pan ddaeth Agricola yn llywodraethwr, roedd yr Ordoficiaid newydd ddinistrio bron sgwadron cyfan o wŷr meirch Rhufeinig, ac yn yr ymgyrch a ddilynodd y codwyd Tomen y Mur, yn 77 neu 78 OC yn ôl pob tebyg. Yn 1879 enwodd y daearegwr Charles Lapworth y cyfnod Ordofigaidd ar eu hôl.[[cite:g31-lloyd-tribes,g43-lloyd-caratacus,ro-agricola,g01-heneb-tomen,g31-ucmp-ordovician]]",
-    "## Cerrig mewn castell",
-    "Pan godwyd hi gyntaf, roedd cloddiau pridd y gaer yn amgáu tua 1.7 hectar. Dan Hadrian fe’i gwnaed yn llai a’i hailgodi mewn carreg, gwaith a gofnodwyd ar gyfres o gerrig canwriaeth, a dywedir i chwe charreg ag arysgrifau Lladin sydd wedi’u hadeiladu i mewn i Gastell Harlech ddod o Domen y Mur.[[cite:g01-heneb-tomen,g73-rb-tomenymur]]",
-])
-
 GROW["moridunum"] = dict(en=[
     "## The oldest town in Wales",
     "Carmarthen lays claim to being the oldest town in Wales. It has its roots in the Roman fort of Moridunum, built in AD 75, and digs have found its civic buildings and an amphitheatre; it was one of only two Roman towns in Wales. Ptolemy names two towns of the Demetae: Moridunum, probably the capital of the tribe, and Luentinum, at the gold mines of Dolaucothi.[[cite:g03-coflein-carmarthen,g05-dat-carmarthen,g72-rb-demetae]]",
