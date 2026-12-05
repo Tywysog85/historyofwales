@@ -17,7 +17,7 @@ NEWS = [
      "The cattle shod at the ciwing forges and the drovers’ cairns of Tri Chrugiau on Epynt; Owain Lawgoch asleep in his cave; the last drovers and the Drovers Arms; Dafydd Jones of Caeo and the Black Ox Bank; the Banc Tynddol sun-disc and Bushell’s silver badges; and the Welsh Guards speaking Cymraeg on the wireless at Cassino.",
      "Y gwartheg a bedolwyd yn yr efeiliau ciwio a charneddau’r porthmyn ar Dri Chrugiau ar Epynt; Owain Lawgoch yn cysgu yn ei ogof; y porthmyn olaf a’r Drovers Arms; Dafydd Jones o Gaeo a Banc yr Eidion Du; disg haul Banc Tynddol a bathodynnau arian Bushell; a’r Gwarchodlu Cymreig yn siarad Cymraeg ar y radio yn Cassino.",
      "story-long-drove.html"),
-    ("2026-12-05", "The Golden Age They Call The Dark Ages: the Age of the Saints, AD 400–1000", "Yr Oes Aur a Elwir yr Oesoedd Tywyll: Oes y Seintiau, 400–1000 OC",
+    ("2026-12-05", "Wales in the Dark Ages: The Golden Age of the Saints, AD 400–1000", "Cymru yn yr Oesoedd Tywyll: Oes Aur y Seintiau, 400–1000 OC",
      "A new long read in English and Cymraeg on the six centuries when Wales became Wales: the kingdoms after Rome, Arthur’s victory at Badon, Dewi, Teilo, Illtud and the school of Llanilltud Fawr, Taliesin and Aneirin, the bishops who would not bow at Augustine’s Oak, the stand against Offa and the Vikings, and Rhodri Mawr and the Laws of Hywel Dda.",
      "Erthygl newydd yn Saesneg a Chymraeg am y chwe chanrif pan ddaeth Cymru’n Gymru: y teyrnasoedd wedi Rhufain, buddugoliaeth Arthur ym Maddon, Dewi, Teilo, Illtud ac ysgol Llanilltud Fawr, Taliesin ac Aneirin, yr esgobion na phlygent wrth Dderwen Awstin, y safiad yn erbyn Offa a’r Llychlynwyr, a Rhodri Mawr a Chyfreithiau Hywel Dda.",
      "story-golden-age.html"),
