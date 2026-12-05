@@ -58,12 +58,12 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Joseph Harris (Gomer) (1773–1825): founder of Seren Gomer (https://historyofwales.cymru/en/people/joseph-harris-gomer, 3 Dec)
 - [x] Dafydd Ddu Eryri (1759–1822): poet and teacher (https://historyofwales.cymru/en/people/dafydd-ddu-eryri, 3 Dec)
 - [x] Robert ap Gwilym Ddu (1766–1850): poet and hymn writer (https://historyofwales.cymru/en/people/robert-ap-gwilym-ddu, 3 Dec)
-- [ ] Dewi Wyn o Eifion (1784–1841): poet
-- [ ] Eben Fardd (1802–1863): poet
-- [ ] Ieuan Glan Geirionydd (1795–1855): poet and hymn writer
-- [ ] Gwilym Hiraethog (William Rees) (1802–1883): writer and editor
-- [ ] Taliesin ab Iolo (1787–1847): poet, son of Iolo Morganwg
-- [ ] Maria Jane Williams (Llinos) (1795–1873): singer and folk-song collector
+- [x] Dewi Wyn o Eifion (1784–1841): poet (https://historyofwales.cymru/en/people/dewi-wyn-o-eifion, 4 Dec)
+- [x] Eben Fardd (1802–1863): poet (https://historyofwales.cymru/en/people/eben-fardd, 4 Dec)
+- [x] Ieuan Glan Geirionydd (1795–1855): poet and hymn writer (https://historyofwales.cymru/en/people/ieuan-glan-geirionydd, 4 Dec)
+- [x] Gwilym Hiraethog (William Rees) (1802–1883): writer and editor (https://historyofwales.cymru/en/people/gwilym-hiraethog, 4 Dec)
+- [x] Taliesin ab Iolo (1787–1847): poet, son of Iolo Morganwg (https://historyofwales.cymru/en/people/taliesin-ab-iolo, 4 Dec)
+- [x] Maria Jane Williams (Llinos) (1795–1873): singer and folk-song collector (https://historyofwales.cymru/en/people/maria-jane-williams, 4 Dec)
 - [ ] Angharad Llwyd (1780–1866): antiquary
 - [ ] Sir John Guest (1785–1852): ironmaster of Dowlais
 - [ ] Benjamin Hall, Lord Llanover (1802–1867): "Big Ben"

@@ -215,7 +215,16 @@ MORE_PLACES = [
     "Glofa Lewis Merthyr yn Nhrehafod, a gododd filiwn tunnell o lo y flwyddyn tua 1900 ac a gaeodd yn 1983, gyda’r ddwy ffrâm ben pwll hynaf yng Nghymru; bellach yn amgueddfa lle mae cyn-lowyr yn arwain taith y Glo Du."),
  _p("pontypridd-old-bridge", "Pontypridd Old Bridge", "Yr Hen Bont, Pontypridd", "industrial", 51.605, -3.339, "1756", "arches", "",
     "William Edwards’s single stone arch over the Taff, finished in 1756 at the fourth attempt, its weight lightened by three round holes on each side; for forty years the widest span in Britain, it gave Pontypridd its name.",
-    "Bwa carreg sengl William Edwards dros afon Taf, a orffennwyd yn 1756 ar y bedwaredd ymgais, a’i bwysau wedi’i ysgafnhau gan dri thwll crwn ar bob ochr; am ddeugain mlynedd y rhychwant lletaf ym Mhrydain, rhoddodd ei henw i Bontypridd."),
+    "Bwa carreg sengl William Edwards dros afon Taf, a orffennwyd yn 1756 ar y bedwaredd ymgais, a’i bwysau wedi’i ysgafnhau gan dri thwll crwn ar bob ochr; am ddeugain mlynedd y rhychwant lletaf ym Mhrydain, rhoddodd ei henw i Bontypridd."), # day 6 (4 December 2026), from the Coflein, National Trust, Nant Gwrtheyrn and Cadw records in _research/day6/ (text in src/place_long_ancient_h.py)
+ _p("aberdulais-tin-works", "Aberdulais Tin Works and Falls", "Gwaith Tun a Rhaeadr Aberdulais", "industrial", 51.681, -3.774, "1830", "wheel", "",
+    "The waterfall near Neath that drove Ulrich Frosse’s copper smelter of 1584, then iron, corn and cloth mills and, from 1830, a tinplate works that sold across the world until 1939; the National Trust has cared for it since 1980, and its great waterwheel turns again.",
+    "Y rhaeadr ger Castell-nedd a yrrodd waith toddi copr Ulrich Frosse yn 1584, yna melinau haearn, ŷd a brethyn ac, o 1830, waith tunplat a werthai dros y byd hyd 1939; mae’r Ymddiriedolaeth Genedlaethol wedi gofalu amdano er 1980, ac mae ei olwyn ddŵr fawr yn troi eto."),
+ _p("nant-gwrtheyrn", "Nant Gwrtheyrn", "Nant Gwrtheyrn", "industrial", 52.973, -4.459, "1851", "slate", "",
+    "A valley on Llŷn named, in Welsh tradition, after King Gwrtheyrn, where granite was quarried for city streets from 1851; its quarry village, empty from 1959, was bought in 1978 and became the National Language Centre for learning Cymraeg.",
+    "Cwm ar Lŷn a enwyd, yn ôl traddodiad Cymru, ar ôl y Brenin Gwrtheyrn, lle chwarelwyd ithfaen i strydoedd dinasoedd o 1851; prynwyd ei bentref chwarel, a fu’n wag o 1959, yn 1978 a daeth yn Ganolfan Iaith Genedlaethol i ddysgu Cymraeg."),
+ _p("plas-newydd-llangollen", "Plas Newydd, Llangollen", "Plas Newydd, Llangollen", "industrial", 52.966, -3.163, "1780", "crown", "",
+    "The cottage above Llangollen that Lady Eleanor Butler and Sarah Ponsonby, the Ladies of Llangollen, made their home from 1780 and covered in carved oak, visited by Wellington, Byron and Darwin; a museum, with the Gorsedd circle of the 1908 Eisteddfod in its garden.",
+    "Y bwthyn uwchben Llangollen a wnaeth y Fonesig Eleanor Butler a Sarah Ponsonby, Boneddigesau Llangollen, yn gartref o 1780 a’i orchuddio â derw cerfiedig, ac y daeth Wellington, Byron a Darwin iddo; amgueddfa, gyda chylch Gorsedd Eisteddfod 1908 yn ei ardd."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
