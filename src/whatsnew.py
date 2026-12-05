@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Five Long Reads Told in Full", "Pum Erthygl yn Llawn",
+     "The Welsh longbowmen at Agincourt by name, and the oak stakes that broke the French charge; Asser and the bard of the household in the oldest schools in Britain; Lady Charlotte Guest of Dowlais; the 30,000 fire bombs on Swansea; and the Gododdin’s ‘he was no Arthur’ in John Morris’s Age of Arthur.",
+     "Saethwyr bwa hir Cymru yn Agincourt wrth eu henwau, a’r polion derw a dorrodd ruthr Ffrainc; Asser a bardd teulu yn ysgolion hynaf Prydain; y Fonesig Charlotte Guest o Ddowlais; y 30,000 o fomiau tân ar Abertawe; a ‘cyn ni bai ef Arthur’ y Gododdin yn Oes Arthur John Morris.",
+     "story-longbow.html"),
     ("2026-12-04", "Theophilus Jones, Historian of Brecknockshire", "Theophilus Jones, Hanesydd Brycheiniog",
      "The grandson of Theophilus Evans who grew up at Llwyn Einion by the Camarch, walked every parish of Breconshire, wrote the first real county history in Wales, owned the Book of Aneirin, and asked to be buried in his grandfather’s grave at Llangammarch.",
      "Ŵyr Theophilus Evans a fagwyd yn Llwyn Einion ar lan y Camarch, a gerddodd bob plwyf yn Sir Frycheiniog, a ysgrifennodd yr hanes sirol go iawn cyntaf yng Nghymru, a fu’n berchen ar Lyfr Aneirin, ac a ofynnodd am gael ei gladdu ym medd ei daid yn Llangamarch.",
