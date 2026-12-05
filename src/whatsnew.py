@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Strata Florida Abbey in 3D: the Abbey of the Welsh Princes", "Abaty Ystrad Fflur mewn 3D: Abaty Tywysogion Cymru",
+     "My 3D Strata Florida has been brought up to date: walk to the graves of the princes of Deheubarth, from Cadell ap Gruffudd to Maelgwn ap Rhys, stand where the princes swore allegiance to Dafydd ap Llywelyn on 19 October 1238, and climb to the great bell the monks bought in 1255, in the abbey where Brut y Tywysogion was kept.",
+     "Mae fy Ystrad Fflur 3D wedi’i ddiweddaru: cerddwch at feddau tywysogion Deheubarth, o Gadell ap Gruffudd i Faelgwn ap Rhys, safwch lle tyngodd y tywysogion lw i Ddafydd ap Llywelyn ar 19 Hydref 1238, a dringwch at y gloch fawr a brynodd y mynaich yn 1255, yn yr abaty lle cadwyd Brut y Tywysogion.",
+     "place-strataflorida.html"),
     ("2026-12-05", "Two Defenders of Iolo: ab Ithel and W. Llewelyn Williams", "Dau o Amddiffynwyr Iolo: ab Ithel a W. Llewelyn Williams",
      "John Williams ab Ithel, rector of Llanymawddwy, who founded Archaeologia Cambrensis, called the great Llangollen Eisteddfod of 1858 and published Barddas; and W. Llewelyn Williams of Llansadwrn, historian of Tudor Wales and Member for Carmarthen, who answered for Iolo Morganwg in 1921.",
      "John Williams ab Ithel, rheithor Llanymawddwy, a sefydlodd Archaeologia Cambrensis, a alwodd Eisteddfod fawr Llangollen 1858 ac a gyhoeddodd Barddas; a W. Llewelyn Williams o Lansadwrn, hanesydd Cymru’r Tuduriaid ac Aelod dros Gaerfyrddin, a atebodd dros Iolo Morganwg yn 1921.",

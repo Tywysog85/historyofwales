@@ -173,6 +173,13 @@ def fix_stops(code):
                           r"(\w+)\.fov=\4,\6\.updateProjectionMatrix\(\),\6\.position\.copy\(\2\)",
                           r"\1\6.fov=__hwStop(\4,\5,\2,\3),\6.updateProjectionMatrix(),\6.position.copy(\2)", code, count=1, flags=re.S)
         n += 2 * k
+    # Viewers of 5 Dec 2026 (Strata Florida) set the stop's fov in a helper, i(w), then jump: same phone widening and
+    # land-check switch-off, so the near-plane step below finds the jump too.
+    if not k:
+        code, k = re.subn(r"let\{end:(\w+),target:(\w+)\}=(\w+)\((\w+)\);(\w+)\(\4\),(\w+)\.position\.copy\(\1\)",
+                          r"let{end:\1,target:\2}=\3(\4);\5(\4),\6.fov===(\4.fov??41)&&(\6.fov=__hwStop(\6.fov,\4.fov??41,\1,\4)),"
+                          r"\6.updateProjectionMatrix(),__hwCam.on=!1,\6.position.copy(\1)", code, count=1)
+        n += 2 * k
     # Any jump to a stop must never be pulled back by the land check (Caerphilly sets the view by its title, 25 Nov 2026).
     code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),(\1\.position\.copy\(\w+\),\w+\.target\.copy\()",
                       r"\1.updateProjectionMatrix(),__hwCam.on=!1,\2", code)
