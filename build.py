@@ -16,6 +16,7 @@ SRC = os.path.join(ROOT, "src")
 sys.path.insert(0, SRC)
 import data as D  # noqa: E402
 import short_reads as SHORT  # noqa: E402
+import audit_checks as AUDIT  # noqa: E402  (checks from the 5 Dec 2026 audit)
 import read_time as RT  # noqa: E402  (reading-time labels from the page's own words, Ifan 4 Dec 2026)
 import titlecheck as TCHK  # noqa: E402
 import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page, never sideways: src/phone_rows.py)
@@ -4272,9 +4273,9 @@ def quiz_week_files(pages):
 
 def weekly_quiz_page():
     lb = f' data-lb="{e(LEADERBOARD)}"' if LEADERBOARD else ""
-    how_en = ("Ten new questions every Monday morning, the same for everyone. The first three or four are on the anniversaries of the week, the same days as the Monday email. "
+    how_en = ("Ten new questions every Monday morning, the same for everyone. Up to four are on the anniversaries of the week, the same days as the Monday email, and the quiz opens with them. "
               "The rest take in a figure from history, a photograph of a place, a Welsh word, a story from Wales and which came first. You get one go a week; quizzes from past weeks can be played for practice.")
-    how_cy = ("Deg cwestiwn newydd bob bore Llun, yr un rhai i bawb. Mae’r tri neu bedwar cyntaf ar ben-blwyddi’r wythnos, yr un dyddiau â’r e-bost dydd Llun. "
+    how_cy = ("Deg cwestiwn newydd bob bore Llun, yr un rhai i bawb. Mae hyd at bedwar ar ben-blwyddi’r wythnos, yr un dyddiau â’r e-bost dydd Llun, ac mae’r cwis yn agor gyda nhw. "
               "Mae’r gweddill yn cynnwys ffigwr o hanes, llun o le, gair Cymraeg, chwedl o Gymru a pha un ddaeth gyntaf. Cewch un cynnig yr wythnos; gellir chwarae cwisiau’r wythnosau a fu i ymarfer.")
     main = (hero("glyndwr", f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae",
                  "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday. One go each, then see where you stand.",
@@ -7827,6 +7828,7 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
+    AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail

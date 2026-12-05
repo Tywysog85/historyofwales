@@ -1,0 +1,199 @@
+"""Checks from the outside audit of 5 December 2026 (Ifan approved them the same evening), run by build.py on the built
+site so that the same mistakes cannot come back. They cost nothing to run: they read files the build has just written.
+
+stop (the build stops):
+  1. English A–Z: every entry sits under the letter of the name it shows (Swansea under S, never under A for Abertawe).
+  2. What's New: dates newest first (src/whatsnew.py NEWS).
+  3. Gallery: the Previous and Next buttons are never hidden at phone width.
+  4. 3D viewers opened from Welsh pages: every paragraph of the notes has its Welsh (tools/recon_cy/<id>.json).
+  5. Weekly quiz: up to four anniversary questions each week and the quiz opens with one, as "How the weekly quiz works" says.
+  6. A person's death year: "Name, who died in 1233" or "Name (died 1233)" on any page or in search must match the
+     person's own dates in src/data.py PEOPLE.
+  7. Long reads: every long read is a 10-minute read or more (230 words a minute, src/read_time.py). The ones already
+     short when the check began are in src/long_reads_short_known.txt and only warn until they are grown.
+  8. Every English page has its Cymraeg pair (the page's hreflang="cy" link points to a page that was built).
+Internal links to missing pages were already checked by the build before this (the link check in build.py).
+"""
+import html, json, os, re, unicodedata
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+RATE, TEN = 230, 10
+
+
+def _read(p):
+    try:
+        return open(p, encoding="utf-8").read()
+    except OSError:
+        return ""
+
+
+def _first(t):
+    t = re.sub(r"^(The|A|An) ", "", t.strip())
+    c = unicodedata.normalize("NFD", t[:1])[:1].upper()
+    return "A" if t[:1] in "ÆæÂÁ" else c
+
+
+def az(site):
+    s = _read(os.path.join(site, "en", "browse.html"))
+    parts = re.split(r'id="bz-en-([^"]+)"', s)
+    bad = []
+    for i in range(1, len(parts), 2):
+        g = parts[i]
+        for t in re.findall(r'<a href="/en/[^"]+">([^<]+)</a>', parts[i + 1]):
+            c = _first(html.unescape(t))
+            if g != "0" and c.isalpha() and c != g:
+                bad.append(f"A–Z: '{html.unescape(t)}' is under {g}")
+    return bad
+
+
+def whatsnew():
+    import whatsnew as WN
+    d = [n[0] for n in WN.NEWS]
+    return [f"What's New: {d[i]} comes before {d[i + 1]}" for i in range(len(d) - 1) if d[i] < d[i + 1]][:3]
+
+
+def gallery(site):
+    css = _read(os.path.join(site, "site.css"))
+    if re.search(r"\.g-(?:prev|next)(?:\s*,\s*\.g-(?:prev|next))*\s*\{[^}]*display\s*:\s*none", css):
+        return ["gallery: the Previous/Next buttons are hidden somewhere in the CSS (they must show on phones too)"]
+    return []
+
+
+def viewers():
+    bad = []
+    d = os.path.join(ROOT, "tools", "recon_cy")
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if not f.endswith(".json"):
+            continue
+        rid = f[:-5]
+        keys = json.load(open(os.path.join(d, f), encoding="utf-8")).get("text", {})
+        page = _read(os.path.join(HERE, "static", "recon", rid, "index.html"))
+        page = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", page)
+        norm = {re.sub(r"\s+", " ", k).strip() for k in keys}
+        for p in re.findall(r"(?s)<p\b[^>]*>(.*?)</p>", page):
+            for t in re.split(r"<[^>]+>", p):   # the viewer swaps each piece of text on its own
+                t = re.sub(r"\s+", " ", html.unescape(t)).strip()
+                if len(t) < 40 or t in norm or "History of Wales" in t or t.startswith("←"):   # the back link has its own Welsh
+                    continue
+                bad.append(f"3D {rid}: no Welsh for '{t[:60]}…' (add it to tools/recon_cy/{f}, run tools/add_recon.py --cy {rid})")
+    return bad
+
+
+def quiz():
+    try:
+        weeks = json.load(open(os.path.join(HERE, "quiz_weeks.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    bad = []
+    for wk, w in weeks.items():
+        tw = [bool(q.get("tw")) for q in w.get("qs", [])]
+        n = sum(tw)
+        if not 1 <= n <= 4 or not tw[0]:
+            bad.append(f"weekly quiz {wk}: {n} anniversary questions (the instructions say up to four, and the quiz opens with one)")
+    return bad
+
+
+_DATE = re.compile(r"(\d{3,4})\D*$")
+
+
+def _deaths():
+    import data as D
+    names, out = {}, {}
+    for p in D.PEOPLE:
+        d = p[2]
+        if re.search(r"c\.|\?|\bor\b|fl\.|BC|living|born", d) or ("–" not in d and "died" not in d):
+            continue
+        m = _DATE.search(d)
+        if not m:
+            continue
+        for nm in {p[3], p[4]}:
+            if len(nm.split()) >= 2:
+                names.setdefault(nm, set()).add(m.group(1))
+    for nm, ys in names.items():
+        if len(ys) == 1:
+            out[nm] = ys.pop()
+    return out
+
+
+# a name is checked only when one person on the site has it: several men called John Jones or Maredudd ab Owain
+SAME_NAME = {"Maredudd ab Owain", "John Jones", "David Jones", "William Jones", "David Thomas"}
+_DIED = re.compile(r"(?:, (?:who|a) (?:died|fu farw) (?:in|yn|ym) | \((?:died|d\.|bu farw) )(\d{3,4})\b")
+_QUOTED = re.compile(r'(?s)<span class="cite-t">.*?</span>')   # a source's own title is quoted as it stands
+
+
+def deaths(site):
+    dd = {k: v for k, v in _deaths().items() if k not in SAME_NAME}
+    if not dd:
+        return []
+    bad = []
+    files = [os.path.join(dp, f) for lang in ("en", "cy") for dp, _, fs in os.walk(os.path.join(site, lang)) for f in fs if f.endswith(".html")]
+    files += [os.path.join(site, f) for f in ("search.json", os.path.join("cy", "search.json"))]
+    for path in files:
+        s = _read(path)
+        if "died" not in s and "farw" not in s and "d. " not in s:
+            continue
+        if path.endswith(".html"):
+            s = html.unescape(re.sub(r"<[^>]+>", "", _QUOTED.sub(" ", s)))
+        for m in _DIED.finditer(s):
+            before = s[max(0, m.start() - 60):m.start()]
+            for nm in (before[i:] for i in range(len(before)) if i == 0 or not before[i - 1].isalnum()):
+                if nm in dd:
+                    if m.group(1) != dd[nm] and not re.search(r"\b(?:ab|ap|ferch|verch|fab|son of)\s*$", before[:-len(nm)]):
+                        bad.append(f"{os.path.relpath(path, site)}: '{nm}{m.group(0)}' but {nm}'s dates say {dd[nm]}")
+                    break
+    return bad
+
+
+def _known():
+    t = _read(os.path.join(HERE, "long_reads_short_known.txt"))
+    return {ln.strip() for ln in t.splitlines() if ln.strip() and not ln.startswith("#")}
+
+
+def long_reads(site):
+    import read_time as RT
+    d = os.path.join(site, "en", "long-reads")
+    short = []
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if f.endswith(".html") and f != "index.html":
+            n = RT.words(_read(os.path.join(d, f)))
+            if n < RATE * TEN - RATE // 2:   # what the page's own label rounds to under 10 minutes
+                short.append((f[:-5], n))
+    known = _known()
+    bad = [f"long read {k}: {n} words, under a 10-minute read" for k, n in short if k not in known]
+    still = [k for k, _ in short if k in known]
+    return bad, still
+
+
+_HREFLANG = re.compile(r'<(?:link|a)\b[^>]*?hreflang="cy"[^>]*?href="(?:https?://[^"]*?)?(/cy/[^"#?]*)"|<(?:link|a)\b[^>]*?href="(?:https?://[^"]*?)?(/cy/[^"#?]*)"[^>]*?hreflang="cy"')
+
+
+def pairs(site):
+    bad = []
+    for dp, _, fs in os.walk(os.path.join(site, "en")):
+        for f in fs:
+            if not f.endswith(".html"):
+                continue
+            s = _read(os.path.join(dp, f))
+            if "<main" not in s or 'name="robots" content="noindex' in s:
+                continue
+            m = _HREFLANG.search(s)
+            rel = os.path.relpath(os.path.join(dp, f), site)
+            if not m:
+                bad.append(f"{rel}: no Cymraeg pair")
+                continue
+            u = (m.group(1) or m.group(2)).rstrip("/")
+            if not any(os.path.exists(os.path.join(site, u.lstrip("/") + x)) for x in (".html", "/index.html", "")):
+                bad.append(f"{rel}: its Cymraeg pair {u} was not built")
+    return bad
+
+
+def check(site):
+    bad = az(site) + whatsnew() + gallery(site) + viewers() + quiz() + deaths(site) + pairs(site)
+    lr, still = long_reads(site)
+    bad += lr
+    if still:
+        print(f"Long reads still under 10 minutes (src/long_reads_short_known.txt, grow them): {len(still)}: {', '.join(still[:8])}{' …' if len(still) > 8 else ''}")
+    if bad:
+        raise SystemExit(f"Audit checks failed on {len(bad)} point(s) (src/audit_checks.py): " + "; ".join(bad[:12]))
+    print("Audit checks (5 Dec 2026): A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs: all fine")
