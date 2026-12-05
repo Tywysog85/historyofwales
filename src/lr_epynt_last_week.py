@@ -24,6 +24,7 @@ STORY = dict(id="epynt-last-week", era="modern", art="book", mins=11, figs={},
   places=["epynt"],
   links=[("story-epynt.html", "Cofiwch Epynt: the day a Welsh mountain was emptied", "Cofiwch Epynt: y dydd y gwagiwyd mynydd Cymreig"),
          ("story-epynt-inns.html", "The Drovers’ Arms and the Inns of Old Epynt", "Y Drovers Arms a Hen Dafarnau Epynt"),
+         ("story-ynys-hir.html", "The Stone Circle and Cairn at Ynys-hir", "Cylch Cerrig a Charnedd Ynys-hir"),
          ("person-iorwerth-peate.html", "Iorwerth Peate", "Iorwerth Peate"),
          ("person-pantycelyn.html", "William Williams Pantycelyn", "William Williams Pantycelyn"),
          ("person-john-penry.html", "John Penry", "John Penry"),
@@ -171,7 +172,7 @@ CITES = {
 
 WIRE = {
  "epynt-last-week": dict(cy_slug="wythnos-olaf-epynt", picture="c:Across Mynydd Epynt - geograph.org.uk - 1179778.jpg",
-   related=["epynt", "epynt-inns", "llanwrtyd-wells"], subjects=["modern", "language", "buildings"], dwb=[],
+   related=["epynt", "epynt-inns", "ynys-hir"], subjects=["modern", "language", "buildings"], dwb=[],
    refs=[
    (_W, "Iorwerth C. Peate", "Mynydd Epynt", "Y Llenor, volume 20, 1941, pages 183–188 (Welsh Journals Online)",
     "Peate’s own eyewitness account of the last week of June 1940, in Cymraeg.",

@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "The Stone Circle and Cairn at Ynys-hir, Mynydd Epynt", "Cylch Cerrig a Charnedd Ynys-hir, Mynydd Epynt",
+     "The first people of Epynt: a ring of twenty-seven stones where two old tracks crossed, and a chief’s cairn beside it, with a young companion buried with a tiny cup, woollen cloth and beads of Welsh coal. Dug in June 1940, as the mountain was emptied.",
+     "Pobl gyntaf Epynt: cylch o saith maen ar hugain lle croesai dau hen lwybr, a charnedd pennaeth yn ei ymyl, gyda chydymaith ifanc wedi’i gladdu â chwpan bychan, brethyn gwlân a gleiniau o lo Cymreig. Cloddiwyd ym Mehefin 1940, wrth i’r mynydd gael ei wagio.",
+     "story-ynys-hir.html"),
     ("2026-12-04", "Theophilus Jones, Historian of Brecknockshire", "Theophilus Jones, Hanesydd Brycheiniog",
      "The grandson of Theophilus Evans who grew up at Llwyn Einion by the Camarch, walked every parish of Breconshire, wrote the first real county history in Wales, owned the Book of Aneirin, and asked to be buried in his grandfather’s grave at Llangammarch.",
      "Ŵyr Theophilus Evans a fagwyd yn Llwyn Einion ar lan y Camarch, a gerddodd bob plwyf yn Sir Frycheiniog, a ysgrifennodd yr hanes sirol go iawn cyntaf yng Nghymru, a fu’n berchen ar Lyfr Aneirin, ac a ofynnodd am gael ei gladdu ym medd ei daid yn Llangamarch.",
