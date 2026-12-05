@@ -859,6 +859,9 @@ for _s in STORIES:  # Owain's war and the Laws in Wales Acts point back to the c
 for _s in STORIES:  # Cymraeg and Hebrew (src/lr_welsh_hebrew.py, Ifan 3 Dec 2026), linked from the lost tribes, Henry Rowlands, the dictionaries and the language
     if _s["id"] in ("lost-tribes", "henry-rowlands-mona-antiqua", "welsh-dictionaries", "language") and "welsh-and-hebrew" in _KBR.IDS:
         _s["links"] = [("story-welsh-and-hebrew.html", "Cymraeg and Hebrew: the Welsh scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a osododd y ddwy iaith ochr yn ochr")] + _s.get("links", [])
+for _s in STORIES:  # The Golden Age They Call The Dark Ages (src/lr_golden_age.py, Ifan 5 Dec 2026), linked from the long reads it gathers
+    if _s["id"] in ("learning", "british-church-said-no", "arthur", "hywel", "hen-ogledd", "inscribed", "macsen") and "golden-age" in _KBR.IDS:
+        _s["links"] = [("story-golden-age.html", "The Golden Age They Call The Dark Ages", "Yr Oes Aur a Elwir yr Oesoedd Tywyll")] + _s.get("links", [])
 import welsh_surnames as _WSUR  # The History of Welsh Surnames (src/welsh_surnames.py, 2 Dec 2026)
 STORIES = STORIES + [_WSUR.STORY]
 import iolo_debate as _IOD  # Was Iolo Morganwg Really a Forger? both sides (src/iolo_debate.py, 2 Dec 2026)

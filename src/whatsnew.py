@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "The Golden Age They Call The Dark Ages: the Age of the Saints, AD 400–1000", "Yr Oes Aur a Elwir yr Oesoedd Tywyll: Oes y Seintiau, 400–1000 OC",
+     "A new long read in English and Cymraeg on the six centuries when Wales became Wales: the kingdoms after Rome, Arthur’s victory at Badon, Dewi, Teilo, Illtud and the school of Llanilltud Fawr, Taliesin and Aneirin, the bishops who would not bow at Augustine’s Oak, the stand against Offa and the Vikings, and Rhodri Mawr and the Laws of Hywel Dda.",
+     "Erthygl newydd yn Saesneg a Chymraeg am y chwe chanrif pan ddaeth Cymru’n Gymru: y teyrnasoedd wedi Rhufain, buddugoliaeth Arthur ym Maddon, Dewi, Teilo, Illtud ac ysgol Llanilltud Fawr, Taliesin ac Aneirin, yr esgobion na phlygent wrth Dderwen Awstin, y safiad yn erbyn Offa a’r Llychlynwyr, a Rhodri Mawr a Chyfreithiau Hywel Dda.",
+     "story-golden-age.html"),
     ("2026-12-05", "Seven saints of Wales told in full, and two more", "Saith o saint Cymru wedi’u hadrodd yn llawn, a dau arall",
      "Seven saint pages grown to ten-minute reads in English and Cymraeg: Derfel Gadarn who fought at Camlan, Tegla and her well at Llandegla, Twrog, Tydecho of Mawddwy, Gwynog, Maelog and Ystyffan the poet; and two new saints, Tanwg of the church in the dunes at Llandanwg and Peulan of Llanbeulan.",
      "Saith tudalen sant wedi tyfu’n ddarlleniadau deg munud yn Saesneg a Chymraeg: Derfel Gadarn a ymladdodd yng Nghamlan, Tegla a’i ffynnon yn Llandegla, Twrog, Tydecho Mawddwy, Gwynog, Maelog ac Ystyffan y bardd; a dau sant newydd, Tanwg o’r eglwys yn y twyni yn Llandanwg a Pheulan Llanbeulan.",
