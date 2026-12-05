@@ -2,7 +2,7 @@
 ages12 moves them): three poets of Eifionydd and the Conwy valley in the age of the provincial eisteddfodau, from the
 Dictionary of Welsh Biography research of day 6 (_research/day6/): David Owen (Dewi Wyn o Eifion), Ebenezer Thomas
 (Eben Fardd) and Evan Evans (Ieuan Glan Geirionydd). Same format as src/person_long.py; their P(...) entries are in
-src/people2t.py.
+src/people2v.py.
 
 Sources (prefix d6a-): the three Dictionary of Welsh Biography articles, read in English and Welsh. Chips from other
 files are shared, each checked for what it says and none of them Wikipedia: the Dictionary notes on Robert ap Gwilym

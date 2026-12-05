@@ -1,7 +1,7 @@
 # More famous Welsh people, part T (4 December 2026): three poets of Eifionydd and the Conwy valley in the age of the
 # provincial eisteddfodau, from the Dictionary of Welsh Biography research of _research/day6/ (a page for every
 # important Dictionary person the site lacks): Dewi Wyn o Eifion, Eben Fardd and Ieuan Glan Geirionydd. Their
-# five-minute pages are in src/person_long_tudor_m.py. Era "tudor": ages12 moves anyone born after 1660 to the Age of
+# five-minute pages are in src/person_long_tudor_o.py. Era "tudor": ages12 moves anyone born after 1660 to the Age of
 # Revival. Same format and house voice as people2a.py (EDITORIAL.md: proud, nothing negative about Welsh figures).
 from people2a import P
 
