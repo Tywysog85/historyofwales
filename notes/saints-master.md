@@ -379,7 +379,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Madog Ab Gildas | 3:22598 | 480 | batch 6 | madog-ab-gildas |
 | Madog Morfryn | 3:22661 | 187 | to write | madog-morfryn |
 | Madrun | 3:22802 | 646 | batch 5 | madrun |
-| Mael | 3:22886 | 334 | to write | mael |
+| Mael | 3:22886 | 334 | page | sulien-sant |
 | Maelgwn | 3:22929 | 293 | page | maelgwn-gwynedd |
 | Maelog Or Meilig | 3:22972 | 2306 | batch 1 | maelog |
 | Maelrys | 3:23243 | 189 | to write | maelrys |
@@ -444,7 +444,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Peithian | 4:5209 | 412 | batch 7 | peithian |
 | Peris | 4:5277 | 1415 | batch 3 | peris |
 | Petroc | 4:5434 | 4162 | page | pedrog |
-| Peulan | 4:5948 | 332 | to write | peulan |
+| Peulan | 4:5948 | 332 | batch 10 | peulan |
 | Rhain | 4:6188 | 761 | batch 3 | rhain |
 | Rheithian | 4:6293 | 265 | to write | rheithian |
 | Rhian | 4:6342 | 185 | to write | rhian |
@@ -475,7 +475,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Talhaiarn | 4:11751 | 652 | page | talhaearn |
 | Tangwn Ab Caradog Freichfras | 4:11856 | 239 | to write | tangwn-ab-caradog-freichfras |
 | Tangwn Ab Talhaiarn | 4:11889 | 677 | batch 3 | tangwn |
-| Tanwg | 4:11967 | 335 | to write | tanwg |
+| Tanwg | 4:11967 | 335 | batch 10 | tanwg |
 | Tathan | 4:12008 | 1573 | page | tathan |
 | Tavauc | 4:12189 | 134 | not Welsh | tavauc |
 | Tegai | 4:12215 | 356 | batch 8 | tegai |
