@@ -859,6 +859,9 @@ for _s in STORIES:  # Owain's war and the Laws in Wales Acts point back to the c
 for _s in STORIES:  # Cymraeg and Hebrew (src/lr_welsh_hebrew.py, Ifan 3 Dec 2026), linked from the lost tribes, Henry Rowlands, the dictionaries and the language
     if _s["id"] in ("lost-tribes", "henry-rowlands-mona-antiqua", "welsh-dictionaries", "language") and "welsh-and-hebrew" in _KBR.IDS:
         _s["links"] = [("story-welsh-and-hebrew.html", "Cymraeg and Hebrew: the Welsh scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a osododd y ddwy iaith ochr yn ochr")] + _s.get("links", [])
+for _s in STORIES:  # From Gomer to the Khumry (src/lr_gomer_khumry.py, Ifan 5 Dec 2026), linked from the long reads it gathers
+    if _s["id"] in ("brutus", "lost-tribes", "wilson-blackett", "welsh-and-hebrew", "first-britons", "celts") and "gomer-to-khumry" in _KBR.IDS:
+        _s["links"] = [("story-gomer-to-khumry.html", "From Gomer to the Khumry: where did the Cymry come from?", "O Gomer i’r Khumry: o ble daeth y Cymry?")] + _s.get("links", [])
 for _s in STORIES:  # Wales in the Dark Ages: The Golden Age of the Saints (src/lr_golden_age.py, Ifan 5 Dec 2026), linked from the long reads it gathers
     if _s["id"] in ("learning", "british-church-said-no", "arthur", "hywel", "hen-ogledd", "inscribed", "macsen") and "golden-age" in _KBR.IDS:
         _s["links"] = [("story-golden-age.html", "Wales in the Dark Ages: The Golden Age of the Saints", "Cymru yn yr Oesoedd Tywyll: Oes Aur y Seintiau")] + _s.get("links", [])
