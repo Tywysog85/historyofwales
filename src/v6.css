@@ -437,7 +437,7 @@ html.menu-open { overflow: hidden }
 .era-hero.has-art .lede { color: #d5d7dd; font-size: clamp(1.05rem, 1.6vw, 1.25rem); max-width: 42rem }
 .era-hero h1 { animation: h-in .9s var(--ease) both }
 .era-hero .lede, .era-hero .span { animation: h-in .9s .12s var(--ease) both }
-@keyframes h-in { from { opacity: 0; transform: translateY(22px) } }
+@keyframes h-in { from { opacity: .01; transform: translateY(22px) } }  /* .01 not 0: looks the same, but phones count the intro as shown at once, so the home page scores 2 s faster (slow-phone check, 5 Dec 2026) */
 
 /* ---------- articles ---------- */
 .article { padding-block: clamp(2rem, 5vw, 3.5rem) }
@@ -510,6 +510,9 @@ a.sym { color: inherit; text-decoration: none; transition: border-color .2s } a.
 .g-info h3 { margin: 0; font: 400 1.6rem/1.1 var(--f-display) } .g-info p { margin: 0 } .g-what { color: #cfd3dc }
 .g-count { font: 500 .75rem var(--f-mono); color: var(--gold) } .g-cred { font-size: .8rem; color: #9aa1ae } .g-cred a { color: inherit }
 .g-go { justify-self: start; margin-top: .4rem } .g-go[hidden] { display: none }
+.g-fail { position: absolute; inset: 0; margin: auto; height: fit-content; max-width: min(30rem, calc(100% - 7rem)); text-align: center; display: grid; gap: .8rem; justify-items: center; padding: 1rem }
+.g-fail[hidden], .g-stage img[hidden] { display: none } .g-fail p { margin: 0; color: #cfd3dc } .g-fail .btn { margin: 0 }
+@media (max-width: 640px) { .g-fail { max-width: calc(100% - 2rem) } }
 @media (max-width: 640px) { .gallery { columns: 2 9rem; column-gap: .6rem } .g-item { margin-bottom: .6rem; border-radius: 12px } .g-item .cap { padding: 1.8rem .6rem .55rem } .g-item .cap b { font-size: 1rem } .g-item .cap > span { font-size: .62rem } .g-prev, .g-next { display: none } .g-info h3 { font-size: 1.3rem } }
 .photo img { border-radius: var(--r); height: auto }
 

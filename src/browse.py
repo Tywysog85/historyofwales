@@ -167,8 +167,10 @@ def page(index, pages):
     tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" id="bz-q" placeholder="Narrow the list: type a name…‖Culhau’r rhestr: teipiwch enw…" '
              f'aria-label="Narrow the list‖Culhau’r rhestr" autocomplete="off"></div>'
              f'<div class="sf bz-f">' + g["sf_toggle"]("Kind, Age", "Math, Oes") + group("kind", "Kind", "Math", kinds) + group("age", "Age", "Oes", ages)
-             + f'<div class="sf-foot"><p class="people-count" id="bz-count" role="status" aria-live="polite"></p></div></div>' + g["SF_FOLD_JS"])
-    none = f'<p class="ref-none" id="bz-none" hidden>{bi("Nothing matches. Try fewer words, or the search button at the top of the page.", "Does dim yn cyfateb. Rhowch gynnig ar lai o eiriau, neu’r botwm chwilio ar frig y dudalen.")}</p>'
+             + f'<div class="sf-foot bz-foot"><p class="people-count" id="bz-count" role="status" aria-live="polite"></p>'
+             f'<button type="button" class="btn bz-clear" id="bz-clear" hidden>{bi("Clear all filters", "Clirio pob hidlydd")}</button></div></div>' + g["SF_FOLD_JS"])
+    none = (f'<div class="ref-none bz-none" id="bz-none" hidden><p>{bi("Nothing matches. The words you typed, or the Kind or Age you chose, may be hiding the page you want. Clear them and start again, or try the search button at the top of the page.", "Does dim yn cyfateb. Efallai fod y geiriau a deipiwyd, neu’r Math neu’r Oes a ddewiswyd, yn cuddio’r dudalen rydych chi ei heisiau. Cliriwch nhw a dechrau eto, neu rhowch gynnig ar y botwm chwilio ar frig y dudalen.")}</p>'
+            f'<button type="button" class="btn solid bz-clear">{bi("Clear all filters", "Clirio pob hidlydd")}</button></div>')
     main = (g["hero"]("kings", f'<a href="index.html">{g["SITE"]}</a> / <a href="reference.html">{bi("Look it up", "Chwilio’r hanes")}</a>', "book",
                       "Every page, A to Z", "Pob tudalen, A i Y", "Browse everything", "Pori popeth",
                       f"All {n:,} people, events, places, towns, long reads, stories and old texts on the site in one list. Tap a letter, choose a kind or an age, or type to narrow it down.",
@@ -207,6 +209,8 @@ CSS = """
 .bz-list small{font:500 .72rem var(--f-mono);color:var(--muted)}
 .bz-list li[hidden],.bz-group[hidden]{display:none}
 .bz-f{margin-top:.4rem}
+.bz-foot{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}.bz-foot .people-count{margin:0}
+.bz-clear[hidden]{display:none}.bz-none{margin:1rem 0}.bz-none p{margin:0 0 .7rem}
 @media (max-width:640px){.ref-letters.bz-letters{position:static;gap:.25rem}.bz-letters a{min-width:1.95rem;height:1.95rem}.bz-list{columns:1}}
 """
 
@@ -249,7 +253,15 @@ JS = """<script>
         b.classList.toggle("zero", n === 0);
       });
     }
-    count.textContent = cy() ? shown.toLocaleString("cy") + " o dudalennau" : shown.toLocaleString("en-GB") + (shown === 1 ? " page" : " pages");
+    /* the count says which filters are on, and one button clears them all (outside audit, 5 Dec 2026) */
+    var on = [];
+    [].forEach.call(d.querySelectorAll('.bz-f .chip[aria-pressed="true"]'), function (b) {
+      if (!b.dataset.v) return;
+      var l = b.querySelector(cy() ? ".l-cy" : ".l-en"); on.push((l || b).textContent.trim());
+    });
+    if (q.value.trim()) on.push("\u201c" + q.value.trim() + "\u201d");
+    count.textContent = (cy() ? shown.toLocaleString("cy") + " o dudalennau" : shown.toLocaleString("en-GB") + (shown === 1 ? " page" : " pages")) + (on.length ? (cy() ? " · Hidlo: " : " · Filtered by: ") + on.join(", ") : "");
+    clear.hidden = !on.length;
     none.hidden = shown > 0;
     var u = new URL(location.href);
     ["kind", "age"].forEach(function (k) { if (want[k]) u.searchParams.set(k, want[k]); else u.searchParams.delete(k); });
@@ -261,6 +273,11 @@ JS = """<script>
     want[b.dataset.f] = b.dataset.v; press(); run();
   });
   q.addEventListener("input", run);
+  var clear = d.getElementById("bz-clear");
+  d.addEventListener("click", function (ev) {
+    if (!ev.target.closest(".bz-clear")) return;
+    want.kind = ""; want.age = ""; q.value = ""; press(); run(); q.focus();
+  });
   /* a page brought back from the browser's memory, or a box the browser refilled: show what the box says */
   addEventListener("pageshow", function () { run(); });
   new MutationObserver(run).observe(d.documentElement, { attributes: true, attributeFilter: ["class"] });

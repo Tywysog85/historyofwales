@@ -35,14 +35,21 @@
     cur = (i + list.length) % list.length;
     var a = list[cur];
     var b = a.querySelector(".cap b");
+    var fail = box.querySelector(".g-fail");
+    fail.hidden = true; img.hidden = false;
     img.classList.add("ld");
     img.onload = function () { img.classList.remove("ld"); };
+    /* a picture that fails: say so, offer Try again and the Commons page; Prev, Next and Close still work (outside audit, 5 Dec 2026) */
+    img.onerror = function () { if (!img.getAttribute("src")) return; img.classList.remove("ld"); img.hidden = true; fail.querySelector(".g-src").href = a.dataset.file; fail.hidden = false; };
     img.src = a.dataset.full;
-    img.alt = a.dataset.wen;
+    img.alt = cy() ? a.dataset.wcy : a.dataset.wen;
     box.querySelector("h3").innerHTML = b ? b.innerHTML : "";
     box.querySelector(".g-what").innerHTML = '<span class="l-en" lang="en">' + esc(a.dataset.wen) + '</span><span class="l-cy" lang="cy">' + esc(a.dataset.wcy) + "</span>";
     box.querySelector(".g-cred").innerHTML = (cy() ? "Llun: " : "Picture: ") + esc(a.dataset.by) + ', <a href="' + esc(a.dataset.licu) + '" target="_blank" rel="noopener license">' + esc(a.dataset.lic) + '</a>, <a href="' + esc(a.dataset.file) + '" target="_blank" rel="noopener">Wikimedia Commons</a>';
     box.querySelector(".g-count").textContent = (cur + 1) + " / " + list.length;
+    /* one short line for screen readers: "Photo 2 of 269: Chepstow Castle", no credits */
+    var nm = b ? (b.querySelector(cy() ? ".l-cy" : ".l-en") || b).textContent.trim() : "";
+    box.querySelector(".g-live").textContent = (cy() ? "Llun " + (cur + 1) + " o " : "Photo " + (cur + 1) + " of ") + list.length + (nm ? ": " + nm : "");
     var go = box.querySelector(".g-go");
     go.hidden = !a.dataset.go;
     if (a.dataset.go) go.href = a.dataset.go;
@@ -60,13 +67,14 @@
   });
   box.querySelector(".g-prev").addEventListener("click", function () { open(cur - 1); });
   box.querySelector(".g-next").addEventListener("click", function () { open(cur + 1); });
+  box.querySelector(".g-retry").addEventListener("click", function () { var u = list[cur] && list[cur].dataset.full; if (!u) return; img.removeAttribute("src"); open(cur); img.src = u + (u.indexOf("?") < 0 ? "?" : "&") + "r=" + Date.now(); });
   box.querySelector("[data-x]").addEventListener("click", function () { box.close(); });
-  box.addEventListener("click", function (ev) { if (ev.target === box || ev.target.classList.contains("g-stage")) box.close(); });
+  box.addEventListener("click", function (ev) { if (ev.target === box || ev.target.classList.contains("g-stage") || ev.target.classList.contains("g-fail")) box.close(); });
   box.addEventListener("keydown", function (ev) {
     if (ev.key === "ArrowRight") { ev.preventDefault(); open(cur + 1); }
     else if (ev.key === "ArrowLeft") { ev.preventDefault(); open(cur - 1); }
   });
-  box.addEventListener("close", function () { img.removeAttribute("src"); var a = list[cur]; if (a) a.focus({ preventScroll: true }); });
+  box.addEventListener("close", function () { img.removeAttribute("src"); box.querySelector(".g-live").textContent = ""; var a = list[cur]; if (a) a.focus({ preventScroll: true }); });
   // swipe on phones
   var x0 = null, y0 = 0;
   var stage = box.querySelector(".g-stage");
