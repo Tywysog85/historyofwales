@@ -408,7 +408,7 @@ def place_block(pid, bi, e):
             f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e("In 3D: " + r["title"][0] + "‖" + r["title"][1] + ", mewn 3D")}" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
-            f'<small class="rc-full">{bi("Best Viewed on Full Screen", "Gorau ar y Sgrin Gyfan")}</small>'   # Ifan, 3 Dec 2026: on every 3D box
+            f'<small class="rc-full">{bi("Best Viewed on a PC in Full Screen", "Gorau ar Gyfrifiadur ar Sgrin Gyfan")}</small>'   # Ifan, 3 Dec 2026: on every 3D box ("on a PC in", 5 Dec)
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
