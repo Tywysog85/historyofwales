@@ -227,7 +227,8 @@ def website_ld(base):
 
 def org_ld(base):
     return {"@type": "Organization", "@id": base + "#org", "name": SITE_EN, "alternateName": SITE_CY, "url": base,
-            "logo": {"@type": "ImageObject", "url": base + "icon-512.png", "width": 512, "height": 512}}
+            "logo": {"@type": "ImageObject", "url": base + "icon-512.png", "width": 512, "height": 512},
+            "sameAs": ["https://www.patreon.com/cw/historyofwales", "https://ko-fi.com/historyofwales"]}
 
 
 def home_ld(base):
