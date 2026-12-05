@@ -242,7 +242,7 @@ HEAD_FIXED = {}
 
 # Descriptions Ifan approved word for word: left exactly as written
 HEAD_AS_WRITTEN = {
-    "The history of Wales from the first people to today: a timeline, princes, castles, battles and thousands of lives, told from the original records in English and Cymraeg.",   # home page (Ifan chose 5 Dec 2026)
+    "The history of Wales from the first people to today: a timeline, princes, castles, battles and lives, told from the original records in English and Cymraeg.",   # home page (Ifan chose 5 Dec 2026)
 }
 
 
