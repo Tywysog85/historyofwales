@@ -401,6 +401,7 @@ def redirects(names):
                 rules.append(f"{old} {new} 301")
     for pre, (en, cy, _) in SECTIONS.items():
         rules.append(f"/{pre}-:slug.html /en/{en}/:slug 301")
+        rules.append(f"/en/{pre}-:slug.html /en/{en}/:slug 301")   # the old name with /en/ in front (a 404 Ifan hit, 5 Dec 2026)
         rules.append(f"/cy/{pre}-:slug.html /cy/{cy}/:slug 301")
     # A folder with no page of its own (/en/places/, a shortened address someone types or a crawler tries) goes to the
     # page that lists what is in it; /en/ goes home (third audit, 17 November 2026). 302, so a real folder page can
