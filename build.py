@@ -6473,7 +6473,7 @@ index_head = re.sub(r"<title>.*?</title>\n", "", index_head, count=1)
 index_head = re.sub(r'<meta name="description"[^>]*>\n', "", index_head, count=1)
 _bare_head = index_head
 index_head = (head_tags("History of Wales: Welsh history from the first people to today",
-                        "The history of Wales told from the original records: the Bruts, Nennius, Gildas and more, with over 6,000 pages in English and Cymraeg.",
+                        "The history of Wales from the first people to today: a timeline, princes, castles, battles and thousands of lives, told from the original records in English and Cymraeg.",
                         "", "website", card_for("index.html", "Cymru", "")) + SEO.ld_script(SEO.home_ld(BASE_URL)) + "\n" + index_head)
 _body_filled = (body.replace("__WALES__", geo["outline"]).replace("__WELSHV__", str(WELSH_JS_VER)).replace("__PNV__", PN_VER)
                 .replace("__DATA__", json.dumps(DATA, ensure_ascii=False, separators=(",", ":")))
