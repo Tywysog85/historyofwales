@@ -1395,7 +1395,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var xy = proj(nearAt.lat, nearAt.lon);
     if (!you) { you = document.createElementNS("http://www.w3.org/2000/svg", "g"); you.id = "you-pin"; you.setAttribute("class", "you"); $("#wales").appendChild(you); }
     you.setAttribute("transform", "translate(" + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ")");
-    you.innerHTML = '<circle r="9"/><circle class="in" r="3.5"/><text x="0" y="-15" text-anchor="middle">' + esc(T("You", "Chi")) + "</text>";
+    you.innerHTML = '<circle r="9"/><circle class="in" r="3.5"/><text x="0" y="-15" text-anchor="middle">' + esc(nearAt.mine ? T("You", "Chi") : T("Selected location", "Lleoliad a ddewiswyd")) + "</text>";
   }
   /* the big "Plan a day out" button starts the planner from the town typed, or from the reader's location */
   function nearPlan(from, name) {
@@ -1424,7 +1424,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!window.hwFindMe) return;
       msg.textContent = T("Finding you…", "Yn chwilio amdanoch…");
       hwFindMe(TW, function (at) {
-        nearFound({ lat: at.lat, lon: at.lon, name: at.name });
+        nearFound({ lat: at.lat, lon: at.lon, name: at.name, mine: at.mine });   /* "You" on the map only for the device's own location (outside audit, 5 Dec 2026) */
         nearPlan(at.mine ? "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2) : at.name, at.mine ? T("where you are", "eich lleoliad chi") : at.name);
         if (at.note) msg.textContent = at.note;
       }, function (m) { msg.textContent = m; });
@@ -1461,7 +1461,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var xy = proj(mhAt.lat, mhAt.lon);
       you.style.display = "";  // SVG has no hidden attribute (fourth audit, 19 Nov 2026)
       you.setAttribute("transform", "translate(" + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ")");
-      you.innerHTML = '<circle class="ring" r="22"/><circle r="12"/><circle class="in" r="5"/><text x="0" y="-26" text-anchor="middle">' + esc(T("You", "Chi")) + "</text>";
+      you.innerHTML = '<circle class="ring" r="22"/><circle r="12"/><circle class="in" r="5"/><text x="0" y="-26" text-anchor="middle">' + esc(mhAt.mine ? T("You", "Chi") : T("Selected location", "Lleoliad a ddewiswyd")) + "</text>";
     }
   }
   if (MH) {
@@ -1476,7 +1476,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!window.hwFindMe) return;
       msg.textContent = T("Finding you…", "Yn chwilio amdanoch…"); $("#mh-res").innerHTML = "";
       hwFindMe(TW, function (at) {
-        mhAt = { lat: at.lat, lon: at.lon, name: at.name }; renderMh();
+        mhAt = { lat: at.lat, lon: at.lon, name: at.name, mine: at.mine }; renderMh();
         if (at.note) msg.textContent = at.note + " " + T("The nearest historic places:", "Y lleoedd hanesyddol agosaf:");
       }, function (m) { mhAt = null; renderMh(); msg.textContent = m; });
     };

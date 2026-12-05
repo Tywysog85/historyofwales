@@ -4000,17 +4000,17 @@ def gallery_items():
     """Every gallery picture as a dict, grouped by category, in page order."""
     items = {c: [] for c in G.CAT_IDS}
 
-    def add(gid, cat, en, cy, sub, link):
+    def add(gid, cat, en, cy, sub, link, lab=("Key date", "Dyddiad allweddol")):
         ph = GP.GALLERY.get(gid)
         if ph:
-            items[cat].append(dict(id=gid, en=en, cy=cy, sub=sub, link=link, ph=ph))
+            items[cat].append(dict(id=gid, en=en, cy=cy, sub=sub, link=link, ph=ph, lab=lab))
     order = {x["id"]: i for i, x in enumerate(D.ERAS)}
     for pl in sorted(D.PLACES, key=lambda x: order.get(x["era"], 0)):
         add("place-" + pl["id"], G.PLACE_CAT.get(pl["id"], "buildings"), pl["en"], pl["cy"], pl["year"], f'place-{pl["id"]}.html')
     for gid, (cat, en, cy, link) in G.EXTRA.items():
         add(gid, cat, en, cy, "", link)
     for p in D.PEOPLE:
-        add("person-" + p[0], "people", p[3], p[4], p[2], f"person-{p[0]}.html")
+        add("person-" + p[0], "people", p[3], p[4], p[2], f"person-{p[0]}.html", ("Lived", "Cyfnod"))
     return {c: AD.newest("gallery", v, ties="keep") for c, v in items.items()}  # newly added pictures first in each group
 
 
@@ -4026,8 +4026,8 @@ def gallery_page():
         return (f'<a class="g-item{" tall" if tall else ""}" href="{it["link"] or "gallery/" + it["id"] + ".webp"}" data-full="gallery/{it["id"]}.webp"'
                 f' data-go="{it["link"] or ""}" data-by="{e(by)}" data-lic="{e(lic)}" data-licu="{e(licu)}" data-file="{e(COMMONS + "File:" + _q(f, safe=""))}"'
                 f' data-wen="{e(wen)}" data-wcy="{e(wcy)}" style="--ar:{ratio:.3f}">'
-                f'<img src="gallery/{it["id"]}-s.webp" width="600" height="{th}" alt="{e(wen)}" loading="lazy" decoding="async">'
-                f'<span class="cap"><b>{bi(it["en"], it["cy"])}</b>' + (f'<span>{bi(it["sub"], date_cy(it["sub"]))}</span>' if it["sub"] else "") + '</span></a>')
+                f'<img src="gallery/{it["id"]}-s.webp" width="600" height="{th}" alt="{e(wen + "‖" + wcy)}" loading="lazy" decoding="async">'
+                f'<span class="cap"><b>{bi(it["en"], it["cy"])}</b>' + (f'<span>{bi(it["lab"][0] + ": " + it["sub"], it["lab"][1] + ": " + date_cy(it["sub"]))}</span>' if it["sub"] else "") + '</span></a>')
 
     chips = (f'<button type="button" class="g-chip on" data-cat="all" aria-pressed="true">{bi("All", "Y cyfan")} <i>{total}</i></button>'
              + "".join(f'<button type="button" class="g-chip" data-cat="{c[0]}" aria-pressed="false">{bi(c[1], c[2])} <i>{len(items[c[0]])}</i></button>' for c in G.CATS if items[c[0]]))
@@ -4037,7 +4037,10 @@ def gallery_page():
                       f'<a href="{COMMONS}File:{_q(it["ph"][0], safe="")}" target="_blank" rel="noopener">{bi("Wikimedia Commons", "Wikimedia Commons")}</a></li>'
                       for c in G.CAT_IDS for it in items[c])
     box = ('<dialog class="g-box" id="g-box" aria-label="Picture‖Llun"><div class="g-stage"><img alt=""><button type="button" class="g-x" data-x aria-label="Close‖Cau">×</button>'
-           '<button type="button" class="g-prev" aria-label="Previous‖Blaenorol">‹</button><button type="button" class="g-next" aria-label="Next‖Nesaf">›</button></div>'
+           '<button type="button" class="g-prev" aria-label="Previous‖Blaenorol">‹</button><button type="button" class="g-next" aria-label="Next‖Nesaf">›</button>'
+           '<div class="g-fail" hidden><p>' + bi("This photograph did not load. Check your connection and try again.", "Ni lwythodd y ffotograff hwn. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.") + '</p>'
+           '<button type="button" class="btn solid g-retry">' + bi("Try again", "Rhoi cynnig arall") + '</button> <a class="btn g-src" href="#" target="_blank" rel="noopener">' + bi("See it on Wikimedia Commons", "Ei weld ar Wikimedia Commons") + '</a></div></div>'
+           '<p class="vh g-live" aria-live="polite" aria-atomic="true"></p>'
            '<div class="g-info"><p class="g-count"></p><h3></h3><p class="g-what"></p><p class="g-cred"></p><a class="btn solid g-go" href="#">' + bi("Read the story", "Darllen y stori") + ' →</a></div></dialog>')
     main = (hero("industrial", f'<a href="index.html">{SITE}</a>', "castle", "Photo gallery", "Oriel luniau", "Wales in pictures", "Cymru mewn lluniau",
                  f"{total} photographs of the castles, churches, ancient stones, mountains, treasures and people of Wales. Choose a picture to see it large.",

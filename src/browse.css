@@ -56,8 +56,9 @@
 .sf-lbl { margin: .45rem 0 0; font: 500 .75rem var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold) }
 .sf-row { display: flex; flex-wrap: wrap; gap: .45rem }
 .sf .chip .n { opacity: .7; font-variant-numeric: tabular-nums }
-.sf .chip.zero { opacity: .45 }
+.sf .chip.zero:not([aria-pressed="true"]) { opacity: 1; color: var(--muted); border-style: dashed }  /* dimmed by colour, not opacity, so the words still pass contrast (outside audit, 5 Dec 2026) */
 .sf .chip.zero[aria-pressed="true"] { opacity: 1 }
+.sf .chip.zero .c-dates { opacity: 1 }
 .sf-foot { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; min-height: 2.6rem; margin-top: .2rem }
 .sf-foot .people-count { margin: 0 }
 .sf-foot .btn { padding: .45rem 1rem; font-size: .88rem }
