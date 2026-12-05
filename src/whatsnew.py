@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Roald Dahl’s Cardiff and Cayo Evans", "Caerdydd Roald Dahl a Cayo Evans",
+     "Roald Dahl’s boyhood in Llandaff, Saturdays at Ninian Park and the Cathedral School, with the 2016 centenary in Cardiff; and Cayo Evans of Silian, from Malaya to Easter in Dublin, 1966.",
+     "Plentyndod Roald Dahl yn Llandaf, dyddiau Sadwrn ym Mharc Ninian ac Ysgol y Gadeirlan, gyda dathlu’r canmlwyddiant yng Nghaerdydd yn 2016; a Cayo Evans o Silian, o Malaya i’r Pasg yn Nulyn, 1966.",
+     "person-roald-dahl.html"),
     ("2026-12-05", "Three More Local Stories from Powys", "Tair Stori Leol Arall o Bowys",
      "Abergwesyn, the emptied valley of the upper Irfon, its drovers, shepherds and chapel; Llanafan Fawr, the church of Saint Afan with the bishop’s tomb, its round churchyard, carved stones and ancient yew; and Erwood, where the drovers’ cattle came down from Epynt and crossed the Wye by ford, rope ferry and the toll bridge of 1859.",
      "Abergwesyn, cwm gwag yr Irfon uchaf, ei borthmyn, ei fugeiliaid a’i gapel; Llanafan Fawr, eglwys Afan Sant gyda beddrod yr esgob, ei mynwent gron, ei meini cerfiedig a’i hywen hynafol; ac Erwyd, lle deuai gwartheg y porthmyn i lawr o Epynt a chroesi afon Gwy drwy’r rhyd, y fferi raff a phont dollau 1859.",
