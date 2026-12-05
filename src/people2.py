@@ -78,6 +78,10 @@ import people2r as _R
 ALL = ALL + _R.PEOPLE  # age of revival lives, Dictionary research of 3 December 2026 (src/people2r.py)
 import people2s as _S
 ALL = ALL + _S.PEOPLE  # poets of the Gwyneddigion age, Dictionary research of 3 December 2026 (src/people2s.py)
+import people2v as _V
+ALL = ALL + _V.PEOPLE  # poets of the north, Dictionary research of 4 December 2026 (src/people2v.py)
+import people2u as _U
+ALL = ALL + _U.PEOPLE  # Gwilym Hiraethog, Taliesin ab Iolo, Maria Jane Williams, Dictionary research of 4 December 2026 (src/people2u.py)
 import people2t as _T
 ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 December 2026 (src/people2t.py)
 

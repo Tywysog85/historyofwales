@@ -145,6 +145,13 @@ PLACE_PHOTOS.update({
  "pontypridd-old-bridge": ("The Old Bridge, Pontypridd.jpg", "William Edwards’s Old Bridge of 1756 over the Taff at Pontypridd, with the Victoria Bridge behind", "Hen Bont William Edwards o 1756 dros afon Taf ym Mhontypridd, a Phont Victoria y tu ôl iddi", "Varitek, CC BY-SA 3.0"),
 })
 
+# Aberdulais Tin Works, Nant Gwrtheyrn and Plas Newydd, Llangollen from Coflein, the National Trust and Cadw (day 6, 4 December 2026), pictures from _research/day6/pictures.json
+PLACE_PHOTOS.update({
+ "aberdulais-tin-works": ("Aberdulais tin works from above.jpg", "Aberdulais Tin Works from above, with the falls beside the old works", "Gwaith Tun Aberdulais oddi uchod, a’r rhaeadr wrth ymyl yr hen waith", "WelshWookie, CC BY-SA 4.0"),
+ "nant-gwrtheyrn": ("Nant Gwrtheyrn (48445278846).jpg", "The old quarry village of Nant Gwrtheyrn above the sea on Llŷn, now the National Language Centre", "Hen bentref chwarel Nant Gwrtheyrn uwchben y môr ar Lŷn, y Ganolfan Iaith Genedlaethol heddiw", "Tom Parnell, CC BY-SA 2.0"),
+ "plas-newydd-llangollen": ("Plas Newydd, Llangollen - geograph.org.uk - 1877415.jpg", "The carved black-and-white front of Plas Newydd, Llangollen, home of the Ladies of Llangollen", "Ffrynt du a gwyn cerfiedig Plas Newydd, Llangollen, cartref Boneddigesau Llangollen", "Christine Johnstone, CC BY-SA 2.0"),
+})
+
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
 for _i in range(1, 31):

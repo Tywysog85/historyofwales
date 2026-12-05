@@ -309,6 +309,13 @@ VISIT = {
                                note=("At Trehafod, between Pontypridd and Porth; the Black Gold underground tour, led by former miners, runs at set times and is booked online.", "Yn Nhrehafod, rhwng Pontypridd a’r Porth; mae taith danddaearol y Glo Du, dan arweiniad cyn-lowyr, yn rhedeg ar adegau penodol ac yn cael ei harchebu ar-lein.")),
     "pontypridd-old-bridge": V("town", "", "", "open",
                                note=("In the centre of Pontypridd, beside the Victoria Bridge; now a footbridge, open to all.", "Yng nghanol Pontypridd, wrth ymyl Pont Victoria; pont i gerddwyr bellach, yn agored i bawb.")),
+    # day 6 (4 December 2026), from the National Trust, Nant Gwrtheyrn, Coflein and Cadw pages in _research/day6/
+    "aberdulais-tin-works": V("nt", NT + "aberdulais", "SA10 8EU", "ticket",
+                              note=("At Aberdulais on the edge of Neath; the falls are at their most dramatic after heavy rain or in winter.", "Yn Aberdulais ar gyrion Castell-nedd; mae’r rhaeadr ar ei mwyaf trawiadol wedi glaw trwm neu yn y gaeaf.")),
+    "nant-gwrtheyrn": V(("Ymddiriedolaeth Nant Gwrtheyrn, the trust that runs the National Language Centre", "Ymddiriedolaeth Nant Gwrtheyrn, sy’n rhedeg y Ganolfan Iaith Genedlaethol"), "https://nantgwrtheyrn.org/", "", "free",
+                        note=("At the foot of Yr Eifl, down a steep road from Llithfaen; the heritage centre in Capel Seilo and the café are in the village, and courses in Cymraeg are booked with the centre.", "Wrth droed yr Eifl, i lawr ffordd serth o Lithfaen; mae’r ganolfan dreftadaeth yng Nghapel Seilo a’r caffi yn y pentref, a threfnir cyrsiau Cymraeg gyda’r ganolfan.")),
+    "plas-newydd-llangollen": V(("Denbighshire County Council", "Cyngor Sir Ddinbych"), "", "", "partfree",
+                                note=("On the south-east edge of Llangollen; the house is a museum, and its gardens are a public park with the Gorsedd circle of 1908.", "Ar gyrion de-ddwyreiniol Llangollen; amgueddfa yw’r tŷ, ac mae ei erddi’n barc cyhoeddus gyda chylch yr Orsedd o 1908.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)
