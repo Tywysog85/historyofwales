@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Two Defenders of Iolo: ab Ithel and W. Llewelyn Williams", "Dau o Amddiffynwyr Iolo: ab Ithel a W. Llewelyn Williams",
+     "John Williams ab Ithel, rector of Llanymawddwy, who founded Archaeologia Cambrensis, called the great Llangollen Eisteddfod of 1858 and published Barddas; and W. Llewelyn Williams of Llansadwrn, historian of Tudor Wales and Member for Carmarthen, who answered for Iolo Morganwg in 1921.",
+     "John Williams ab Ithel, rheithor Llanymawddwy, a sefydlodd Archaeologia Cambrensis, a alwodd Eisteddfod fawr Llangollen 1858 ac a gyhoeddodd Barddas; a W. Llewelyn Williams o Lansadwrn, hanesydd Cymru’r Tuduriaid ac Aelod dros Gaerfyrddin, a atebodd dros Iolo Morganwg yn 1921.",
+     "person-john-williams-ab-ithel.html"),
     ("2026-12-05", "Three More Local Stories from Powys", "Tair Stori Leol Arall o Bowys",
      "Abergwesyn, the emptied valley of the upper Irfon, its drovers, shepherds and chapel; Llanafan Fawr, the church of Saint Afan with the bishop’s tomb, its round churchyard, carved stones and ancient yew; and Erwood, where the drovers’ cattle came down from Epynt and crossed the Wye by ford, rope ferry and the toll bridge of 1859.",
      "Abergwesyn, cwm gwag yr Irfon uchaf, ei borthmyn, ei fugeiliaid a’i gapel; Llanafan Fawr, eglwys Afan Sant gyda beddrod yr esgob, ei mynwent gron, ei meini cerfiedig a’i hywen hynafol; ac Erwyd, lle deuai gwartheg y porthmyn i lawr o Epynt a chroesi afon Gwy drwy’r rhyd, y fferi raff a phont dollau 1859.",

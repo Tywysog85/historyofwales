@@ -1355,3 +1355,9 @@ EXTRA["Llanerch Y Cawr - geograph.org.uk - 562733.jpg"] = ("Philip Halling", "CC
 EXTRA["Portrait of Theophilus Jones (4671549).jpg"] = ("Thomas Price (Carnhuanawc), National Library of Wales", "Public domain", _PD,
     "Theophilus Jones, drawn by his young friend Thomas Price a short time before his death", "Theophilus Jones, wedi’i dynnu gan ei gyfaill ifanc Thomas Price ychydig cyn ei farw")
 PAGE["person-theophilus-jones.html"] = "c:Portrait of Theophilus Jones (4671549).jpg@50% 25%"
+PAGE["person-john-williams-ab-ithel.html"] = "c:Llanymawddwy Church - 2007-08-27.jpg@50% 50%"
+PAGE["person-w-llewelyn-williams.html"] = "c:W. Llewelyn Williams (5254833).jpg@50% 25%"
+EXTRA["Llanymawddwy Church - 2007-08-27.jpg"] = ("Voice of Clam", "Public domain", _PD,
+    "The church of Saint Tydecho at Llanymawddwy, which ab Ithel rebuilt in 1855", "Eglwys Tydecho Sant yn Llanymawddwy, a ailgododd ab Ithel yn 1855")
+EXTRA["W. Llewelyn Williams (5254833).jpg"] = ("Henry Alfred Chapman, 1912; National Library of Wales", "Public domain", _PD,
+    "W. Llewelyn Williams, photographed in 1912", "W. Llewelyn Williams, tynnwyd yn 1912")
