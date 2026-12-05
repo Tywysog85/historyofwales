@@ -438,6 +438,7 @@ def stops():
             kind = CADW_KIND.get(cat, "culture")
             en, cy = CADW_NAME_FIX.get(n, (n, None))
             cy = cy or pp.get("name_cy") or en
+            cy = cy.replace("Casdell ", "Castell ")  # Cadw data misspells Castell Dinefwr
             free = "Free" in str(pp.get("paidstatus", ""))
             entry = "free" if free else "ticket"
             big = typ in ("Castle", "Abbey", "Priory", "Palace") or "Castle" in en

@@ -207,7 +207,7 @@ REALMS = [
      "Mab Gwenllian, rheolwr holl dde Cymru ac Ustus De Cymru. Cododd gastell Aberteifi mewn carreg a chynhaliodd yr eisteddfod gyntaf yno yn 1176.", P("yr-arglwydd-rhys")),
    R(1197, "1197–1201", "Gruffudd ap Rhys ap Gruffudd", "Eldest son of the Lord Rhys.", "Mab hynaf yr Arglwydd Rhys."),
    R(1199, "1199–1230", "Maelgwn ap Rhys", link=P("maelgwn-ap-rhys")),
-   R(1216, "1216–1233", "Rhys Gryg", "Held Dinefwr and Ystrad Tywi, and fought beside Llywelyn Fawr.", "Daliodd Ddinefwr ac Ystrad Tywi, ac ymladdodd ochr yn ochr â Llywelyn Fawr.", P("rhys-gryg")),
+   R(1216, "1216–1234", "Rhys Gryg", "Held Dinefwr and Ystrad Tywi, and fought beside Llywelyn Fawr.", "Daliodd Ddinefwr ac Ystrad Tywi, ac ymladdodd ochr yn ochr â Llywelyn Fawr.", P("rhys-gryg")),
    R(1234, "1234–1271", "Maredudd ap Rhys Gryg", "Lord of Dryslwyn, builder of Newcastle Emlyn, and with Maredudd ab Owain the victor of Cymerau in 1257.", "Arglwydd Dryslwyn, adeiladydd Castellnewydd Emlyn, a buddugwr Cymerau yn 1257 gyda Maredudd ab Owain.", P("maredudd-ap-rhys-gryg")),
    N("Their sons and grandsons held parts of Deheubarth until the conquest. Elen, the mother of Owain Glyndŵr, was of their line.",
      "Daliodd eu meibion a’u hwyrion rannau o Ddeheubarth hyd y goncwest. Roedd Elen, mam Owain Glyndŵr, o’u llinach."),

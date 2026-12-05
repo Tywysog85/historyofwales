@@ -782,6 +782,7 @@ def site_rows():
         gd = guard.get(num)
         en = (gd["p"].get("name") if gd else None) or x["n"].strip() or p.get("SiteType", "")
         cy = (gd["p"].get("name_cy") if gd else None) or p.get("Name_cy") or en
+        cy = cy.replace("Casdell ", "Castell ")  # Cadw data misspells Castell Dinefwr
         en, cy = str(en).strip(), str(cy).strip()
         # Britons, not Celts (EDITORIAL.md): Cadw's 'Llangan Celtic Cross' is shown as 'Llangan Cross'.
         en, cy = en.replace(" Celtic Cross", " Cross"), cy.replace(" Celtic Cross", " Cross")
