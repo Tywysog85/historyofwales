@@ -68,6 +68,9 @@ FIGS = {
     "furnace": _f("Dyfi furnace waterwheel - geograph.org.uk - 4106916.jpg", "Rob Farrow", _SA2,
                   "The waterwheel of Dyfi Furnace, beside the falls of the Einion at Furnace, near Machynlleth",
                   "Olwyn ddŵr Ffwrnais Dyfi, wrth raeadr afon Einion yn Ffwrnais, ger Machynlleth", 1000, 1238),
+    "clywedog": _f("Clywedog Dam - geograph.org.uk - 2040363.jpg", "Nigel Davies", _SA2,
+                   "The Clywedog dam near Llanidloes; the stone ruins of the Bryn-tail lead and barytes works stand in the valley beneath it",
+                   "Argae Clywedog ger Llanidloes; saif adfeilion carreg gwaith plwm a barytau Bryn-tail yn y cwm islaw", 2100, 1400),
 }
 
 STORY = dict(id="silver-and-lead", era="tudor", art="pit", mins=11, figs=FIGS,
