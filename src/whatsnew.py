@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Pentre Ifan in 3D, Rebuilt Stone by Stone", "Pentre Ifan mewn 3D, wedi’i Ailadeiladu Garreg wrth Garreg",
+     "My 3D Pentre Ifan has been rebuilt: tall pointed portal stones holding the great capstone high on their tips, a rough rubble long cairn, the woodland clearing above the Nevern valley as it was about 3600 BC, and the broken rock of Carn Ingli on the skyline.",
+     "Mae fy Mhentre Ifan 3D wedi’i ailadeiladu: meini porth tal, pigfain yn dal y maen capan mawr yn uchel ar eu blaenau, carnedd hir o rwbel garw, y llannerch yn y coed uwchben dyffryn Nyfer fel yr oedd tua 3600 CC, a chraig doredig Carn Ingli ar y gorwel.",
+     "place-pentreifan.html"),
     ("2026-12-05", "Strata Florida Abbey in 3D: the Abbey of the Welsh Princes", "Abaty Ystrad Fflur mewn 3D: Abaty Tywysogion Cymru",
      "My 3D Strata Florida has been brought up to date: walk to the graves of the princes of Deheubarth, from Cadell ap Gruffudd to Maelgwn ap Rhys, stand where the princes swore allegiance to Dafydd ap Llywelyn on 19 October 1238, and climb to the great bell the monks bought in 1255, in the abbey where Brut y Tywysogion was kept.",
      "Mae fy Ystrad Fflur 3D wedi’i ddiweddaru: cerddwch at feddau tywysogion Deheubarth, o Gadell ap Gruffudd i Faelgwn ap Rhys, safwch lle tyngodd y tywysogion lw i Ddafydd ap Llywelyn ar 19 Hydref 1238, a dringwch at y gloch fawr a brynodd y mynaich yn 1255, yn yr abaty lle cadwyd Brut y Tywysogion.",
