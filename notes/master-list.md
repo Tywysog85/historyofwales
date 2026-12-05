@@ -26,6 +26,8 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Book pages batch 2, Mon 7 to Tue 8 Dec: Breconshire and Independent Nation (items 21 to 35, with the independence questions page) and 15 to grow.
 - Book pages batch 3, Wed 9 to Thu 10 Dec: items 36 to 46 and 13 to grow.
 - The daily and weekly streams carry on.
+- Mon 7 Dec: universities, 6 a day at 9 AM (hub and 3 live 4 Dec; list `/mnt/project-files/universities/`); Welsh poets' poems, about 15 a week from 10:30 AM; Welsh spelling and grammar check (Cysill) and the weekly search (Google and Bing) improvements at 12 PM, every Monday; the 19 long reads still at 8 to 9 minutes grown to 10+ at 1 PM (`/mnt/project-files/long-reads-to-ten/list.md`).
+- Daily: lost-place long reads like Epynt, 3 a day at 2:13 PM, Powys first (`epynt-style-stories.md`).
 - From Fri 11 Dec, after the book pages: the 36 new hillforts at 10 minutes (Ifan approved 1 Dec; list `/mnt/project-files/hillforts/list.md`, hillfort thread).
 - Tue 15 Dec (and the 15th of each month): check whether the old-address forwarding can be taken out.
 

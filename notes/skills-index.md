@@ -611,3 +611,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills of 4 December 2026 (word for word; short forms in SKILLS.md)**
 
 - Welsh Journals Online, reading-time labels, Symbols card, afternoon site check, IndexNow import loop, Wales Today feeds, lr_ long reads, phone Filter button, second People group, Llandovery College, Local Stories hub, universities hub, searched places, share box, Commons 429, PC alert, saints to ten, word sweeps, UK date, Welsh 404, publish date, pasted draft, research news, splitting list pages, lighter home/search, offline cache, old scanned books, shop items, Latin word pairs, archives hub, 3D box line, Menu big list: lines 3088–3131
+
+**New skills as of 5 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- Home search summary, /en/ flat redirects, Welsh Journals (browser, IIIF), lr_golden_age, slow-phone check, gallery viewer extras, next free file letter, growing long reads from cites.S, one story on many pages, person_long suffix gotcha, Theophilus Jones person page, pictures in town pages, fact-checking, alt_fill, revised model swap (poster), Welsh notes in 3D viewers, OCR with tesseract, daily run at high usage, evening/afternoon site checks, Symbols card, IndexNow loop, viewer captions changed, Strata Florida i(w) stops: lines 3134–3183
