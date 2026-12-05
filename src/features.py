@@ -397,7 +397,7 @@ LEGENDS = [
   pCy=["Bendigeidfran oedd brenin Ynys y Cedyrn, ac yr oedd mor fawr fel na allai’r un tŷ ei gynnwys. O graig Harlech gwelodd longau Matholwch, brenin Iwerddon, a ddaethai i ofyn am law ei chwaer Branwen. Trefnwyd y briodas. Ond yn ei gynddaredd am na ofynnwyd ei ganiatâd, anffurfiodd Efnysien, hanner brawd Branwen, feirch brenin Iwerddon, ac er i Frân dalu iawn am y sarhad ag anrhegion, nid anghofiwyd mohono.",
    "Yn Iwerddon, ganed mab i Franwen. Yna codwyd yr hen gŵyn drachefn, ac fe’i gyrrwyd i weithio yn y gegin, lle trawai’r cigydd hi bob dydd. Dioddefodd hynny am dair blynedd. Magodd ddrudwen ar ymyl ei chafn tylino, dysgodd iddi siarad, clymodd lythyr dan ei hadain a’i hanfon dros y môr.",
    "Daeth Brân â’i holl fyddin, gan gerdded drwy’r dŵr wrth ochr ei longau. Lle’r oedd afon yn rhwystr, gorweddodd ar ei thraws a cherddodd ei wŷr dros ei gorff, gan ddweud, ‘A fo ben, bid bont’. Dinistriodd y rhyfel a ddilynodd Iwerddon. O wŷr Prydain, saith yn unig a ddaeth adref. Edrychodd Branwen yn ôl ar y ddwy ynys a ddifethwyd o’i hachos, a thorrodd ei chalon ar lan afon Alaw."],
-  hEn="This is the Second Branch of the Mabinogi, written down between about 1060 and 1200 from much older oral tales. ‘A fo ben, bid bont’ is still quoted as a Welsh proverb about leadership. On the bank of the Alaw on Ynys Môn is a Bronze Age burial mound called Bedd Branwen, Branwen’s Grave; when it was opened in 1813 it held an urn of cremated bones, some three thousand years old.",
+  hEn="This is the Second Branch of the Mabinogi, written down between about 1060 and 1200 from much older oral stories. ‘A fo ben, bid bont’ is still quoted as a Welsh proverb about leadership. On the bank of the Alaw on Ynys Môn is a Bronze Age burial mound called Bedd Branwen, Branwen’s Grave; when it was opened in 1813 it held an urn of cremated bones, some three thousand years old.",
   hCy="Dyma Ail Gainc y Mabinogi, a roddwyd ar femrwn rhwng tua 1060 a 1200 o chwedlau llafar llawer hŷn. Dyfynnir ‘A fo ben, bid bont’ o hyd fel dihareb am arweinyddiaeth. Ar lan afon Alaw ym Môn mae carnedd gladdu o Oes yr Efydd o’r enw Bedd Branwen; pan agorwyd hi yn 1813 roedd ynddi wrn o esgyrn amlosgedig, rhyw dair mil o flynyddoedd oed."),
 
  dict(id="blodeuwedd", era="modern", art="owl", place="Ardudwy, Gwynedd",
@@ -475,6 +475,9 @@ SYMBOLS = [
  ("calennig", "Calennig", "Calennig", "Calennig",
   "On New Year’s morning children went from house to house singing for calennig, a small gift of coins or food, sometimes carrying an apple stuck with cloves and sprigs of holly. In Cwm Gwaun, Pembrokeshire, the new year is still kept by the old calendar, on 13 January.",
   "Fore Calan âi plant o dŷ i dŷ i ganu am galennig, sef rhodd fach o arian neu fwyd, weithiau gan gario afal ac ynddo glofs a sbrigyn o gelyn. Yng Nghwm Gwaun, Sir Benfro, cedwir y flwyddyn newydd o hyd yn ôl yr hen galendr, ar 13 Ionawr."),
+ ("awen", "Yr Awen", "Yr Awen", "The Awen",
+  "Three rays of light, /|\\, the Nod Cyfrin of the Gorsedd of the Bards. Awen, the poet’s gift, is as old as Welsh poetry: Taliesin sang of it and Gerald of Wales met the inspired awenyddion in the 1190s. Iolo Morganwg made it the Gorsedd’s sign in 1792, and it hangs over every Chairing at the Eisteddfod.",
+  "Tri phelydryn o oleuni, /|\\, Nod Cyfrin Gorsedd y Beirdd. Mae’r awen, dawn y bardd, mor hen â barddoniaeth Gymraeg: canodd Taliesin amdani a chyfarfu Gerallt Gymro â’r awenyddion yn y 1190au. Gwnaeth Iolo Morganwg hi’n arwydd yr Orsedd yn 1792, ac mae’n crogi uwchben pob Cadeirio yn yr Eisteddfod."),
 ]
 
 # Quick facts: (English, Welsh, the page that tells the full story). Every fact must link to a full page (Ifan, 12 November 2026).
@@ -631,7 +634,7 @@ import industry as _IN  # How Wales moved the world: the industrial revolution (
 import writers as _WRT  # The writers who recorded early Wales (src/writers.py)
 import bruts as _BRT  # The Bruts, the chronicles of Wales (src/bruts.py)
 import welshnot as _WN  # The Welsh Not and how they tried to wipe out the language (src/welshnot.py)
-import mabinogi as _MBG  # The Mabinogi: the books that kept the tales (src/mabinogi.py)
+import mabinogi as _MBG  # The Mabinogi: the books that kept the stories (src/mabinogi.py)
 import hen_ogledd as _HO  # Yr Hen Ogledd, the Old North (src/hen_ogledd.py)
 import brittany as _BZH  # Llydaw: how the Britons made a second Britain (src/brittany.py)
 import druids as _DRU  # The Druids: when Gaul came to Britain to learn (src/druids.py)
@@ -852,7 +855,7 @@ for _s in STORIES:  # Brutus and the Bruts point on to the list of the kings of 
         _s["links"] = [("story-kings-of-the-britons.html", "The kings of the Britons from Brutus to Cadwaladr", "Brenhinoedd y Brythoniaid o Frutus i Gadwaladr")] + _s.get("links", [])
 for _s in STORIES:  # Owain's war and the Laws in Wales Acts point back to the conquest of 1282-84 (src/bk_llywelyn_conquest.py, 3 Dec 2026)
     if _s["id"] in ("glyndwr-war", "laws-in-wales-acts") and "llywelyn-and-the-conquest" in _KBR.IDS:
-        _s["links"] = [("story-llywelyn-and-the-conquest.html", "Llywelyn ap Gruffudd and the Edwardian Conquest of Wales, 1258–1284", "Llywelyn ap Gruffudd a Choncwest Edwardaidd Cymru, 1258–1284")] + _s.get("links", [])
+        _s["links"] = [("story-llywelyn-and-the-conquest.html", "Llywelyn ap Gruffudd and the Fight for Wales, 1258–1284", "Llywelyn ap Gruffudd a’r Frwydr dros Gymru, 1258–1284")] + _s.get("links", [])
 for _s in STORIES:  # Cymraeg and Hebrew (src/lr_welsh_hebrew.py, Ifan 3 Dec 2026), linked from the lost tribes, Henry Rowlands, the dictionaries and the language
     if _s["id"] in ("lost-tribes", "henry-rowlands-mona-antiqua", "welsh-dictionaries", "language") and "welsh-and-hebrew" in _KBR.IDS:
         _s["links"] = [("story-welsh-and-hebrew.html", "Cymraeg and Hebrew: the Welsh scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a osododd y ddwy iaith ochr yn ochr")] + _s.get("links", [])
@@ -860,5 +863,7 @@ import welsh_surnames as _WSUR  # The History of Welsh Surnames (src/welsh_surna
 STORIES = STORIES + [_WSUR.STORY]
 import iolo_debate as _IOD  # Was Iolo Morganwg Really a Forger? both sides (src/iolo_debate.py, 2 Dec 2026)
 STORIES = STORIES + [_IOD.STORY]
+import llandovery_college as _LLC  # Llandovery College, 1848-2026 (src/llandovery_college.py, 4 Dec 2026)
+STORIES = STORIES + [_LLC.STORY]
 import story_ten as _STEN  # long reads grown to ten minutes (src/story_ten.py, Ifan 2 Dec 2026)
 _STEN.grow(STORIES)

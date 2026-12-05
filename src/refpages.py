@@ -870,7 +870,11 @@ def sites_page(have):
             + f'<section class="tight sites-visit" style="padding-bottom:2rem"><div class="wrap"><h2 class="sub-h">{bi("Places you can visit", "Lleoedd y gallwch ymweld â nhw")}</h2><p class="lede">{bi(f"The {n_visit} sites in the care of Cadw, open to visit, area by area.", f"Y {n_visit} o safleoedd yng ngofal Cadw, ar agor i ymwelwyr, fesul ardal.")}</p><div class="cm-lists">{lists}</div>'
               f'<p style="margin-top:1.4rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="maps.html">{bi("Maps through time", "Mapiau drwy’r oesoedd")} →</a></p>'
               f'<p class="note-box" style="margin-top:2rem">{note}</p></div></section>')
-    extra = f'<script>var CMAP={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};</script>\n<script src="castles.js?v={_js_fp("castles.js")}" defer></script>\n'
+    # the map's 5,000 sites in their own file, kept by the browser between visits, so the page itself is a tenth of the size
+    # (evening site check, 4 Dec 2026, item 10)
+    sjs = f'var CMAP={json.dumps(payload, ensure_ascii=False, separators=(",", ":"))};\n'
+    g["EXTRA_ASSETS"]["sites-data.js"] = sjs
+    extra = f'<script src="sites-data.js?v={g["_fp"](sjs)}" defer></script>\n<script src="castles.js?v={_js_fp("castles.js")}" defer></script>\n'
     ld = {"@context": "https://schema.org", "@type": "Map", "name": "The historic sites of Wales", "inLanguage": ["en", "cy"],
           "description": f"An interactive map of {n_all} scheduled monuments in Wales.", "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": g["BASE_URL"]}}
     return g["page"]("sites.html", "Historic sites of Wales: interactive map · History of Wales",
@@ -889,7 +893,7 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("sites.html", "Historic sites map", "Map safleoedd hanesyddol", "Hillforts, burial chambers, standing stones, Roman forts, abbeys and holy wells.", "Bryngaerau, cromlechi, meini hirion, caerau Rhufeinig, abatai a ffynhonnau sanctaidd.", "ancient"),
     ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd", "Watch the map of Wales change from the four peoples to today.", "Gwyliwch fap Cymru’n newid o’r pedwar llwyth hyd heddiw.", "roman"),
     ("topics.html", "Browse by topic", "Pori fesul pwnc", "Topic guides and subject pages: industry, sport, women, music, faith, law, war, castles and more.", "Canllawiau a thudalennau pwnc: diwydiant, chwaraeon, menywod, cerddoriaeth, ffydd, cyfraith, rhyfel, cestyll a mwy.", "industrial"),
-    ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The old Welsh poems, tales, laws and chronicles, each with its own page.", "Yr hen gerddi, chwedlau, cyfreithiau a chroniclau Cymraeg, pob un â’i dudalen ei hun.", "medieval"),
+    ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The old Welsh poems, stories, laws and chronicles, each with its own page.", "Yr hen gerddi, chwedlau, cyfreithiau a chroniclau Cymraeg, pob un â’i dudalen ei hun.", "medieval"),
     ("courts.html", "Wales in 3D", "Cymru mewn 3D", "Castles, princes’ courts, abbeys and ancient monuments, rebuilt in 3D.", "Cestyll, llysoedd y tywysogion, abatai a henebion hynafol, wedi’u hailgodi mewn 3D.", "medieval"),
     ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion", "Every ruler of every Welsh kingdom, in order.", "Pob rheolwr ym mhob teyrnas Gymreig, yn eu trefn.", "kings"),
     ("family-trees.html", "Royal family trees", "Coed teulu brenhinol", "From Rhodri Mawr to Harri Tudur.", "O Rhodri Mawr i Harri Tudur.", "kings"),
@@ -1027,6 +1031,7 @@ SECTION_LINES = {
     "welsh-overseas.html": ("The Cymry who made their mark across the world.", "Y Cymry a wnaeth eu marc ar draws y byd."),
     "royal-palaces.html": ("The courts of the kings and princes of Wales, and the stone forts before them.", "Llysoedd brenhinoedd a thywysogion Cymru, a’r caerau carreg o’u blaen."),
     "dams-and-reservoirs.html": ("The dams and reservoirs of Wales and the valleys under the water.", "Argaeau a chronfeydd dŵr Cymru a’r cymoedd dan y dŵr."),
+    "local-stories.html": ("The stories of one place, county by county, starting in Powys.", "Straeon un lle, sir wrth sir, gan ddechrau ym Mhowys."),
     "museums.html": ("The national and local museums of Wales and their stories.", "Amgueddfeydd cenedlaethol a lleol Cymru a’u hanes."),
     "library.html": ("The old Welsh books printed in full, the Cymraeg beside the old translations.", "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, y Gymraeg wrth ochr yr hen gyfieithiadau."),
     "literature.html": ("The poets and writers of Wales, from Taliesin onwards.", "Beirdd ac awduron Cymru, o Daliesin ymlaen."),

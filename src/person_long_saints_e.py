@@ -1,6 +1,6 @@
 """The fuller person pages of Arthur's circle (people dated "Age of Arthur" and the kings and heroes of his story).
 See src/person_long.py for the format. House rules (EDITORIAL.md): Arthur is a king; Welsh tradition holds that he
-was Athrwys ap Meurig. His people are told in the words of the poems, tales, Triads and Lives; nothing negative.
+was Athrwys ap Meurig. His people are told in the words of the poems, stories, Triads and Lives; nothing negative.
 Every source in CITES was read before it went in.
 """
 from refs import P, B, NENNIUS, GEOFFREY, TRIADS, LLANDAFF, CHARLES_EDWARDS, MABINOGION, BRUT_Y_TYWYSOGYON, GUEST_MABINOGION
@@ -257,8 +257,8 @@ LONG["luned"] = dict(
         "## Loyal to the end",
         "Owain went back to Arthur’s court, and stayed away far longer than he should. When two pages of the Countess called him a deceiver, Luned spoke up for him, and she paid for her loyalty: she was shut in a stone vault and was to be put to death unless he came to deliver her. Owain came in time. With his lion beside him he fought the two youths who were leading her to the fire, overcame them, and so Luned was saved from being burned. Then Owain went back with Luned to the lands of the Countess of the Fountain, and the Countess was his wife as long as she lived.[[cite:g65-owain-luned]]",
         "## The true heroine",
-        "The tale of Owain is the Welsh telling of the story that Chrétien de Troyes told as Yvain, and in both it is Luned who moves the story along. The Welsh poets often recalled her finest hour: Owain caught between the outer gate and the portcullis of the Lady’s castle, his horse cut in two, and Luned rescuing him with her ring. Loyalty, courage and quick wits, the qualities the Welsh tales praise most, are all hers.[[cite:g65-wcd-owain,g65-wcd-luned]]",
-        "## Luned in later tales",
+        "The tale of Owain is the Welsh telling of the story that Chrétien de Troyes told as Yvain, and in both it is Luned who moves the story along. The Welsh poets often recalled her finest hour: Owain caught between the outer gate and the portcullis of the Lady’s castle, his horse cut in two, and Luned rescuing him with her ring. Loyalty, courage and quick wits, the qualities the Welsh stories praise most, are all hers.[[cite:g65-wcd-owain,g65-wcd-luned]]",
+        "## Luned in later stories",
         "Luned’s fame went on growing. Her stone and ring were counted in some lists among the Thirteen Treasures of the Island of Britain, Dafydd ap Gwilym named her Eluned, the love of Owain son of Urien, and her friendship with Gawain in Chrétien seems to be reflected in the Lynet of Malory’s Morte d’Arthur, who weds Gawain’s brother at the end of the tale of Sir Gareth.[[cite:g65-wcd-luned,g65-treasures]]",
     ],
     cy=[

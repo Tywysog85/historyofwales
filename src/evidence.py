@@ -79,7 +79,7 @@ PERSON_ARCHAEOLOGY = {"red-lady-of-paviland"}
 
 
 # ---------- where an "early chronicle" item comes from, and when it was written (site audit, November 2026) ----------
-# "Early chronicle" covers chronicles, poems, tales, genealogies and Lives of the saints. Beside the label we name the
+# "Early chronicle" covers chronicles, poems, stories, genealogies and Lives of the saints. Beside the label we name the
 # source itself and when it was written (or the date of the oldest book that holds it), so pupils can see how far
 # after the events it was set down. The label words stay Ifan's three; the source line only adds a name and a date.
 # Each name below is a real, datable source. An item with no line here simply shows the label alone.

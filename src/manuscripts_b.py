@@ -1,4 +1,4 @@
-"""The medieval Welsh manuscripts, one page each (book-<id>.html): the lawbooks, the books of tales, histories and lore, and the
+"""The medieval Welsh manuscripts, one page each (book-<id>.html): the lawbooks, the books of stories, histories and lore, and the
 books of the fifteenth century. See src/manuscripts_a.py and src/manuscripts.py.
 
 Sources checked (2026-11-13): National Library of Wales catalogue entries (archives.library.wales) for Peniarth MSS 6, 16, 17, 50
@@ -107,7 +107,7 @@ PAGES["boston"] = dict(people=["hywel-dda", "edward-lhuyd"],
  ])
 
 PAGES["peniarth-6"] = dict(people=["branwen", "manawydan", "lady-charlotte-guest"],
- links=[("story-mabinogi.html", "The books that kept the tales of the Mabinogi", "Y llyfrau a gadwodd chwedlau’r Mabinogi"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion")],
+ links=[("story-mabinogi.html", "The books that kept the stories of the Mabinogi", "Y llyfrau a gadwodd chwedlau’r Mabinogi"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion")],
  pEn=[
   "|| Written | 13th century, second half",
   "|| Size | 48 pages in four small parts",
@@ -117,9 +117,9 @@ PAGES["peniarth-6"] = dict(people=["branwen", "manawydan", "lady-charlotte-guest
   "The Four Branches of the Mabinogi are the crown of Welsh prose, and most of their text comes down to us in the White Book of Rhydderch and the Red Book of Hergest, of the fourteenth century. But older than both are a few small leaves in the National Library of Wales: Peniarth 6.[[cite:nlw-pen6]]",
   "They hold the earliest fragments of two of the Branches, Branwen daughter of Llŷr and Manawydan son of Llŷr, and two fragments of the tale of Geraint son of Erbin. They were written in the second half of the thirteenth century, perhaps a hundred years before the White Book, by scribes who were copying from books older still.",
   "## Four books in one",
-  "Peniarth 6 is really four small manuscripts, bound together. At Hengwrt they were three separate books, and the leaves are not all the same size: the largest is only about 20 cm tall. They are what remains of the little working copies of the tales that once went from hand to hand in Wales, before the great collections were made.",
+  "Peniarth 6 is really four small manuscripts, bound together. At Hengwrt they were three separate books, and the leaves are not all the same size: the largest is only about 20 cm tall. They are what remains of the little working copies of the stories that once went from hand to hand in Wales, before the great collections were made.",
   "## Why it matters",
-  "These leaves prove that the Mabinogi was already written down, as finished tales in the Welsh we know, in the age of the princes. The Library has photographed every page, and they can be seen online.",
+  "These leaves prove that the Mabinogi was already written down, as finished stories in the Welsh we know, in the age of the princes. The Library has photographed every page, and they can be seen online.",
  ],
  pCy=[
   "|| Ysgrifennwyd | y drydedd ganrif ar ddeg, yr ail hanner",
@@ -228,7 +228,7 @@ PAGES["talgarth"] = dict(people=["hywel-fychan", "dewi-sant", "dafydd-ap-gwilym"
   "|| Kept at | National Library of Wales (Llanstephan MS 27)",
   "|| Treasure | a library of the faith in Welsh, with poems of Dafydd ap Gwilym",
   "## The Red Book’s sister",
-  "The Red Book of Talgarth was written about 1400 by the same scribe who wrote large parts of the Red Book of Hergest, the greatest of all Welsh books: most likely Hywel Fychan, who worked for Hopcyn ap Tomas of Ynysforgan.[[cite:nlw-llst27]] Where the Red Book of Hergest gathers the tales, histories and poems of Wales, the Red Book of Talgarth gathers its faith.",
+  "The Red Book of Talgarth was written about 1400 by the same scribe who wrote large parts of the Red Book of Hergest, the greatest of all Welsh books: most likely Hywel Fychan, who worked for Hopcyn ap Tomas of Ynysforgan.[[cite:nlw-llst27]] Where the Red Book of Hergest gathers the stories, histories and poems of Wales, the Red Book of Talgarth gathers its faith.",
   "## What is in it",
   "It is a book of religious prose in Welsh: the Food of the Soul, Ymborth yr Enaid; the Life of Saint David; the story of Pilate; the story of Adam and Eve; apocryphal gospels; lives of saints; and teaching for Christian people, much of it shared with the White Book of Rhydderch and the Book of the Anchorite. On its first leaves, written in the fifteenth century, are family trees, triads, and poems by Dafydd ap Gwilym and Ieuan Dew Brydydd.",
   "## How it got its name",

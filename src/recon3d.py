@@ -14,7 +14,7 @@ import thumbs as TH   # 600 x 400 copies of the posters for the cards (seventh s
 
 RECONS = [
     dict(id="harlech", place="harlech", era="medieval", mb=27,
-         title=("Harlech Castle in about 1325", "Castell Harlech tua 1325"),
+         title=("Harlech Castle, c. 1325", "Castell Harlech tua 1325"),
          card=("Walk round Harlech high on its rock, above the sea, as it stood in about 1325.",
                "Crwydrwch o amgylch Harlech yn uchel ar ei graig uwchben y môr, fel yr oedd tua 1325."),
          about=[
@@ -40,7 +40,7 @@ RECONS = [
                ("Jeremy Ashbee, ‘The Great Gatehouse at Harlech Castle’, Archaeologia Cambrensis 170",
                 "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-3493-1%2Fdissemination%2F169-170%2F08-Arch_Camb_170_Ashbee_193-229.pdf")]),
     dict(id="caerphilly", place="caerffili", era="medieval", mb=66,
-         title=("Caerphilly Castle in about 1326", "Castell Caerffili tua 1326"),
+         title=("Caerphilly Castle, c. 1326", "Castell Caerffili tua 1326"),
          card=("Cross the lakes and the great dams to Caerphilly, the largest castle in Wales, as it stood in about 1326.",
                "Croeswch y llynnoedd a’r argaeau mawr i Gaerffili, castell mwyaf Cymru, fel yr oedd tua 1326."),
          about=[
@@ -67,7 +67,7 @@ RECONS = [
                ("Heneb, the Great Hall (remodelled in 1325 and 1326)", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGATE008294"),
                ("Archaeology Wales, Caerphilly Castle", "https://coflein.gov.uk/media/7/614/565/aent74.pdf")]),
     dict(id="conwy", place="conwy", era="medieval", mb=87,
-         title=("Conwy Castle in about 1290", "Castell Conwy tua 1290"),
+         title=("Conwy Castle, c. 1290", "Castell Conwy tua 1290"),
          card=("Walk round Conwy and its walled town above the estuary, new-built in about 1290.",
                "Crwydrwch o amgylch Conwy a’i thref gaerog uwchben yr aber, newydd ei chodi tua 1290."),
          about=[
@@ -95,7 +95,7 @@ RECONS = [
                ("Royal Commission (Coflein), Conwy town walls, 95280", "https://coflein.gov.uk/en/sites/95280"),
                ("Royal Commission (Coflein), St Mary and All Saints, Conwy, 43768", "https://coflein.gov.uk/en/sites/43768")]),
     dict(id="dinefwr", place="dinefwr", era="medieval", mb=24,
-         title=("Dinefwr Castle in about 1257", "Castell Dinefwr tua 1257"),
+         title=("Dinefwr Castle, c. 1257", "Castell Dinefwr tua 1257"),
          card=("Climb to Dinefwr, the royal seat of Deheubarth, high on its crag above the Tywi, as it stood in about 1257.",
                "Dringwch i Ddinefwr, llys brenhinol Deheubarth, yn uchel ar ei graig uwchben Tywi, fel yr oedd tua 1257."),
          about=[
@@ -119,17 +119,19 @@ RECONS = [
                ("Siân Rees and Chris Caple, the Cadw guide to Dinefwr and Dryslwyn, at Castles of Wales", "https://www.castlewales.com/dinefwr.html"),
                ("Royal Commission (Coflein), Dinefwr Castle, 425", "https://coflein.gov.uk/en/sites/425"),
                ("Medieval Heritage, Dinefwr Castle (phased plan)", "https://medievalheritage.eu/en/main-page/heritage/wales/dinefwr-castle/")]),
-    dict(id="dolbadarn", place="dolbadarn", era="medieval", mb=33,
-         title=("Dolbadarn Castle in about 1270", "Castell Dolbadarn tua 1270"),
+    dict(id="dolbadarn", place="dolbadarn", era="medieval", mb=43,
+         title=("Dolbadarn Castle, c. 1270", "Castell Dolbadarn tua 1270"),
          card=("Stand on the rock above the lakes at Dolbadarn, the castle of the princes of Gwynedd, in about 1270.",
                "Safwch ar y graig uwchben y llynnoedd yn Nolbadarn, castell tywysogion Gwynedd, tua 1270."),
          about=[
-             ("I made this 3D reconstruction of Dolbadarn myself. It shows the castle in about 1270, when it belonged to the princes of "
-              "Gwynedd and guarded the road through the Llanberis Pass: the round keep, probably built in the 1230s, its timber stair "
-              "to the raised door, the upper chamber with its fireplace, the hall on the north side, and the lakes below.",
-              "Gwnes i’r ailgread 3D hwn o Ddolbadarn fy hun. Mae’n dangos y castell tua 1270, pan oedd yn eiddo i dywysogion Gwynedd "
-              "ac yn gwarchod y ffordd drwy Fwlch Llanberis: y gorthwr crwn, a godwyd yn y 1230au yn ôl pob tebyg, ei risiau pren at y "
-              "drws uchel, yr ystafell uchaf a’i lle tân, y neuadd ar yr ochr ogleddol, a’r llynnoedd islaw."),
+             ("I made this 3D reconstruction of Dolbadarn myself. It shows the castle in about 1270, when it belonged to Llywelyn ap "
+              "Gruffudd, Prince of Wales, and guarded the road through the Llanberis Pass: the round keep, probably built in the 1230s, its timber stair "
+              "to the raised door, the upper chamber with its fireplace, the hall on the north side, and the lakes below. From 1255 until 1277 "
+              "Llywelyn’s brother Owain Goch was held here.",
+              "Gwnes i’r ailgread 3D hwn o Ddolbadarn fy hun. Mae’n dangos y castell tua 1270, pan oedd yn eiddo i Lywelyn ap Gruffudd, "
+              "Tywysog Cymru, ac yn gwarchod y ffordd drwy Fwlch Llanberis: y gorthwr crwn, a godwyd yn y 1230au yn ôl pob tebyg, ei risiau pren at y "
+              "drws uchel, yr ystafell uchaf a’i lle tân, y neuadd ar yr ochr ogleddol, a’r llynnoedd islaw. O 1255 hyd 1277 "
+              "cadwyd Owain Goch, brawd Llywelyn, yma."),
              ("The walls follow Cadw’s plan of the castle, with the hall, two smaller square towers and the keep; the later building "
               "on the east is left out. The Royal Commission’s record gives the timber stair, the portcullis, the floors and the "
               "fireplaces. In 1284 timber from Dolbadarn was taken to Caernarfon. The roofs, the battlements, the height of the walls, "
@@ -144,7 +146,7 @@ RECONS = [
                ("Heneb, Dolbadarn Castle", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT5550"),
                ("The Spiral Stair: Origins and Role (Cadw’s plan, figure 62)", "https://castellscatalans.cat/documents/The_spiral_stair_origins_and_role.pdf#page=185")]),
     dict(id="strata-florida", place="strataflorida", era="medieval", mb=37, group="abbey",
-         title=("Strata Florida Abbey in about 1270", "Abaty Ystrad Fflur tua 1270"),
+         title=("Strata Florida Abbey, c. 1270", "Abaty Ystrad Fflur tua 1270"),
          card=("Walk into Strata Florida beside the Teifi, the great abbey of the princes of Deheubarth, as it stood in about 1270.",
                "Cerddwch i mewn i Ystrad Fflur ger Teifi, abaty mawr tywysogion Deheubarth, fel yr oedd tua 1270."),
          about=[
@@ -229,7 +231,7 @@ RECONS = [
                ("Abbey Cwmhir Heritage Trust, the death of Llywelyn ap Gruffudd", "https://abbeycwmhir.org/discussion/the-death-of-llywelyn-ap-gruffudd/"),
                ("The monks’ faces adapt Lee Perry-Smith’s Infinite 3D Head Scan (CC BY 3.0)", "https://creativecommons.org/licenses/by/3.0/")]),
     dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=36, group="ancient",
-         title=("Pentre Ifan in about 3600 BC", "Pentre Ifan tua 3600 CC"),
+         title=("Pentre Ifan, c. 3600 BC", "Pentre Ifan tua 3600 CC"),
          card=("See Pentre Ifan whole, its great capstone crowning a long stone cairn on the slopes of Preseli, in about 3600 BC.",
                "Gwelwch Bentre Ifan yn gyfan, ei faen capan mawr ar ben carnedd hir o gerrig ar lethrau’r Preseli, tua 3600 CC."),
          about=[
@@ -256,7 +258,7 @@ RECONS = [
                 "https://eprints.bournemouth.ac.uk/26806/1/Darvill%20%26%20Wainwright%202016.pdf"),
                ("Royal Commission (Coflein), Pentre Ifan, 101450", "https://coflein.gov.uk/en/sites/101450")]),
     dict(id="sycharth", place="sycharth", era="glyndwr", mb=80, group="court",
-         title=("Sycharth in about 1400", "Sycharth tua 1400"),
+         title=("Sycharth, c. 1400", "Sycharth tua 1400"),
          card=("Cross the bridge into Owain Glyndŵr’s court on its green mound, with its hall, mill and fishpond, in the summer of 1400.",
                "Croeswch y bont i lys Owain Glyndŵr ar ei domen werdd, gyda’i neuadd, ei felin a’i bysgodlyn, yn haf 1400."),
          about=[
@@ -288,7 +290,7 @@ RECONS = [
                ("Museum Wales, the Great Seal of Owain Glyndŵr", "https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/")]),
     dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=87, group="court",
          story=("person-owain-glyndwr.html", "Owain Glyndŵr: the full story", "Owain Glyndŵr: yr hanes yn llawn"),
-         title=("Glyndyfrdwy in about 1400", "Glyndyfrdwy tua 1400"),
+         title=("Glyndyfrdwy, c. 1400", "Glyndyfrdwy tua 1400"),
          card=("Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales, with his moated manor beyond the lane.",
                "Safwch yn nyffryn Dyfrdwy ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru, gyda’i faenor yn ei ffos y tu hwnt i’r lôn."),
          about=[
@@ -394,20 +396,20 @@ def ready(grp=None):
 
 
 def place_block(pid, bi, e):
-    """The "In 3D" box for a place page ('' when the place has none)."""
+    """The "In 3D" box for a place page ('' when the place has none). On a Welsh page JS adds "cy" to the viewer's address,
+    so the viewer, in the page or full screen, shows its notes, stop words and help in Cymraeg (tools/recon_cy/, 4 Dec 2026)."""
     r = BY_PLACE.get(pid)
     if not r or r not in ready():
         return ""
     rid, url = r["id"], f'/recon/{r["id"]}/index.html?v={_v(r["id"])}'
     about = "".join(f"<p>{bi(a, b)}</p>" for a, b in r["about"])
     srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a></li>' for t, u in r["srcs"])
-    return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D")}</h2>'
-            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e(r["title"][0] + ", in 3D‖" + r["title"][1] + ", mewn 3D")}" width="1200" height="800" loading="lazy" decoding="async">'
+    return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi("In 3D: " + r["title"][0], r["title"][1] + ", mewn 3D")}</h2>'
+            f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp?v={_pv(rid)}" alt="{e("In 3D: " + r["title"][0] + "‖" + r["title"][1] + ", mewn 3D")}" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
             f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small class="rc-full">{bi("Best Viewed on Full Screen", "Gorau ar y Sgrin Gyfan")}</small>'   # Ifan, 3 Dec 2026: on every 3D box
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
-            f'<p class="muted rc-credit l-cy" lang="cy">Mae’r botymau yn y 3D yn Gymraeg; mae’r nodiadau ynddo yn Saesneg.</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')
 
 
@@ -437,7 +439,10 @@ def cards_one(r, bi, e):
             f'<div class="p-txt"><h3>{bi(*r["title"])}</h3><p>{bi(*r["card"])}</p></div></a>')
 
 
-JS = """<script>document.querySelectorAll('.rc-stage').forEach(function(s){var b=s.querySelector('button');b&&b.addEventListener('click',function(){
+JS = """<script>if(/^\\/cy\\//.test(location.pathname))document.querySelectorAll('.rc-stage,a[href*="/recon/"]').forEach(function(x){
+var k=x.dataset&&x.dataset.src?'src':'href',u=k=='src'?x.dataset.src:x.getAttribute('href');if(/[?#&]cy\\b/.test(u))return;var i=u.indexOf('#');
+u=i<0?u+(u.indexOf('?')<0?'?':'&')+'cy':u.slice(0,i)+(u.slice(0,i).indexOf('?')<0?'?':'&')+'cy'+u.slice(i);k=='src'?x.dataset.src=u:x.setAttribute('href',u);});
+document.querySelectorAll('.rc-stage').forEach(function(s){var b=s.querySelector('button');b&&b.addEventListener('click',function(){
 var f=document.createElement('iframe');f.src=s.dataset.src;f.title=s.querySelector('img').alt;f.allow='fullscreen';f.setAttribute('allowfullscreen','');
 s.innerHTML='';s.appendChild(f);s.classList.add('on');f.focus();});});</script>"""
 

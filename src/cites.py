@@ -1258,6 +1258,8 @@ from welsh_surnames import CITES as _WSURC  # noqa: E402  (The History of Welsh 
 S.update(_WSURC)
 from iolo_debate import CITES as _IODC  # noqa: E402  (Was Iolo Morganwg Really a Forger?, src/iolo_debate.py)
 S.update(_IODC)
+from llandovery_college import CITES as _LLCC  # noqa: E402  (Llandovery College, src/llandovery_college.py)
+S.update(_LLCC)
 from samwell import CITES as _SAMWC  # noqa: E402  (David Samwell, src/samwell.py)
 S.update(_SAMWC)
 from defenders import CITES as _DEFC  # noqa: E402  (defenders of the old records, src/defenders.py)

@@ -43,7 +43,7 @@ _BYSA2 = ("CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/")
 # Pictures from Wikimedia Commons (found with tools/commons_research.py): file, maker, licence, licence link,
 # caption EN, caption CY, width, height. "chart" is filled in by build.py (the census chart, revival_chart()).
 FIGS = {
-    "urdd": ("Bathodyn Yr Urdd (tua 1946).jpg", "MairEdwards", *_BYSA4,
+    "urdd": ("Bathodyn Yr Urdd (tua 1946).jpg", "Mair Edwards", *_BYSA4,
              "An Urdd badge, sewn on a member’s blazer about 1946: the red dragon and the Urdd’s promise, ‘Er mwyn Cymru’, for the sake of Wales.",
              "Bathodyn yr Urdd a wnïwyd ar flaser aelod tua 1946: y ddraig goch ac addewid yr Urdd, ‘Er mwyn Cymru’.", 1023, 1017),
     "plaque": ("Llechan Plac - Memorial Plaque- Cymdeithas yr Iaith Protest.jpg", "Rupertmaesglas", *_CC0,

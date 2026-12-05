@@ -58,6 +58,7 @@
     ".sx-top input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:1.15rem;padding:.4rem 0;outline:none}" +
     ".sx-close{background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:.25rem .55rem;font:500 .75rem var(--f-mono);cursor:pointer}" +
     ".sx-list{list-style:none;margin:0;padding:.4rem;overflow:auto}.sx-list ul{list-style:none;margin:0;padding:0}.sx-list a{display:grid;gap:.15rem;padding:.7rem .8rem;border-radius:10px;text-decoration:none;color:var(--ink);border-left:3px solid var(--c)}" +
+    ".sx-list .sx-empty a{display:inline;padding:0;border:0;border-radius:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px}.sx-list .sx-empty a:hover{background:none}" +
     ".sx-list a:hover,.sx-list a:focus,.sx-list a[aria-selected=true]{background:var(--slate-2);outline:none}.sx-list a:focus-visible,.sx-close:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}" +
     ".sx-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.sx-list b{font-weight:600}" +
     ".sx-meta{font:500 .72rem var(--f-mono);color:var(--muted);letter-spacing:.04em;text-transform:uppercase}.sx-b{font-size:.9rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}" +
@@ -74,18 +75,66 @@
     ".sx-start{margin:.2rem 0 .4rem;padding:.3rem 0 .4rem;border-bottom:1px solid var(--line)}.sx-start .sx-h{padding:.4rem .8rem 0;margin-bottom:.2rem}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
-  function load() {
-    if (data) return Promise.resolve(data);
-    return fetch("search.json").then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }).then(function (d) {
-      var v = {}; tv = {};
-      d.forEach(function (x) {
-        x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
-        x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
-        x.tt = [" " + plain(x.t) + " ", " " + plain(x.c) + " "];
-        (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv[w] = 1; });
-      });
-      vocab = Object.keys(v); data = d; return d;
+  /* Two steps (site review, 4 Dec 2026, item 13): search-core.json (every title, address and kind, about a third of the
+     words) comes first and search works on titles at once; search-text.json (the descriptions) follows straight after, and
+     the results shown are worked out again when it arrives. search.json still holds everything in one file. */
+  /* Fresh after every publish (evening site check, 4 Dec 2026, item 1): both files carry the same release mark "v". The titles
+     are always asked for fresh (the browser checks for a newer copy); the descriptions are asked for under that mark, so a
+     copy from another release is never joined to these titles. A tab left open over 20 minutes checks again when search opens,
+     and a failed description download tries twice more. */
+  var loading = null, full = null, ver = "", at = 0, textFailed = false;
+  function prep(x) {
+    x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
+  }
+  function get(u, how) { return fetch(u, how ? { cache: how } : undefined).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }); }
+  function rowsOf(j) { return Array.isArray(j) ? { v: "", r: j } : j; }
+  function texts(d, v, tries) {
+    return get("search-text.json?v=" + encodeURIComponent(v), tries >= 2 ? undefined : "reload").then(function (j) {
+      var bs = Array.isArray(j) ? j : j.b;
+      if ((Array.isArray(j) ? "" : j.v) !== v || bs.length !== d.length) throw new Error("release mismatch");
+      return bs;
+    }).then(function (bs) {
+      if (data !== d) return d;   // a newer release has arrived meanwhile
+      d.forEach(function (x, i) { x.b = bs[i]; prep(x); });
+      /* the descriptions are in: show the results again, unless the reader has moved into them */
+      if (box && !box.hidden && box.querySelector("input").value.trim() && document.activeElement === box.querySelector("input")) render(true);
+      return d;
+    }, function () {
+      if (tries > 0) return new Promise(function (ok) { setTimeout(ok, 2500); }).then(function () { return texts(d, v, tries - 1); });
+      /* titles still work without the descriptions; the results say so, with a button to try again */
+      if (data === d) { textFailed = true; if (box && !box.hidden && box.querySelector("input").value.trim()) render(true); }
+      return d;
     });
+  }
+  function take(j) {
+    j = rowsOf(j);
+    var v = {}, tv2 = {};
+    var d = j.r.map(function (r) { var x = { k: r[0], t: r[1], c: r[2], u: r[3], y: r[4], e: r[5], b: ["", ""] }; if (r[6]) x.w = r[6]; if (r[7]) x.a = r[7]; return x; });
+    d.forEach(function (x) {
+      prep(x);
+      x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
+      x.tt = [" " + plain(x.t) + " ", " " + plain(x.c) + " "];
+      (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv2[w] = 1; });
+    });
+    tv = tv2; vocab = Object.keys(v); data = d; ver = j.v; at = Date.now(); textFailed = false;
+    full = texts(d, j.v, 2);
+    return d;
+  }
+  function load() {
+    if (data) {
+      if (Date.now() - at > 12e5 && !loading) {   // an old tab: look for a newer release, keep the old one meanwhile
+        at = Date.now();
+        get("search-core.json", "no-cache").then(function (j) {
+          if (rowsOf(j).v === ver) return;
+          take(j);
+          if (box && !box.hidden && box.querySelector("input").value.trim()) render(true);
+        }, function () {});
+      }
+      return Promise.resolve(data);
+    }
+    if (loading) return loading;
+    loading = get("search-core.json", "no-cache").then(function (j) { loading = null; return take(j); }, function (er) { loading = null; throw er; });
+    return loading;
   }
   var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4, text: 2, book: 2 };
   var WB = {};
@@ -240,7 +289,10 @@
       if (top.length && i === top.length) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
       return h + item(x, i);
     }).join("") + "</ul>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
+      (textFailed ? '<div class="sx-empty">' + T("Titles only: the descriptions couldn’t load.", "Teitlau’n unig: nid oedd y disgrifiadau’n gallu llwytho.") + ' <button type="button" class="btn sx-text">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>" : "") +
       (left > 0 ? '<div class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></div>" : "");
+    var tb = list.querySelector(".sx-text");
+    if (tb) tb.onclick = function () { textFailed = false; tb.disabled = true; full = texts(data, ver, 1); };
     var mb = list.querySelector(".sx-more");
     if (mb) mb.onclick = function () {
       var at = SHOW; SHOW += 40; render(true);
@@ -329,12 +381,13 @@
   function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
   /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */
   window.HCsearch = {
-    find: function (q) { return load().then(function () { return search(q); }); },
+    find: function (q) { return load().then(function () { return full; }).then(function () { return search(q); }); },
     open: function (q) { open(); if (q) box.querySelector("input").value = q; },
     kind: function (k) { return KIND[k] ? T(KIND[k][0], KIND[k][1]) : ""; },
     href: href, esc: esc, T: T
   };
   document.addEventListener("click", function (ev) { if (ev.target.closest("[data-search]")) open(); });
+  document.addEventListener("pointerdown", function (ev) { if (ev.target.closest && ev.target.closest("[data-search]")) load().catch(function () {}); }, { passive: true });   // a head start before the click
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !ev.metaKey && !ev.ctrlKey) { ev.preventDefault(); open(); }
   });

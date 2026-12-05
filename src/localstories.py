@@ -1,0 +1,131 @@
+"""Local Stories, Straeon Lleol: the long reads of one place, county by county (Ifan, 4 December 2026, "Keep Facebook
+readers on the site": people come from local Facebook history groups, so everything near them is in one place).
+Hub rule: the cards at the top, with chips to narrow them ("All" first, then the counties, Powys first), and a short story
+below. The page is local-stories.html (/en/local-stories, /cy/straeon-lleol), in the Menu under Places and Maps.
+
+Every new Epynt-style long read (the list in /mnt/project-files/epynt-style/story-list.md, three a day) gets a line in
+STORIES with its county; a county not in COUNTIES stops the build. Each long read listed here gets a "More local stories"
+button at the end (backlinks()).
+"""
+
+g = {}
+
+
+def setup(glob):
+    g.update(glob)
+
+
+# (key, English, Cymraeg): the 22 counties of Wales, Powys first (where the Epynt stories begin), then A to Z.
+# A county with no story yet shows "Coming soon" (Ifan, 4 Dec 2026).
+COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), ("blaenau-gwent", "Blaenau Gwent", "Blaenau Gwent"),
+            ("bridgend", "Bridgend", "Pen-y-bont ar Ogwr"), ("caerphilly", "Caerphilly", "Caerffili"), ("cardiff", "Cardiff", "Caerdydd"),
+            ("carmarthenshire", "Carmarthenshire", "Sir Gaerfyrddin"), ("ceredigion", "Ceredigion", "Ceredigion"), ("conwy", "Conwy", "Conwy"),
+            ("denbighshire", "Denbighshire", "Sir Ddinbych"), ("flintshire", "Flintshire", "Sir y Fflint"), ("gwynedd", "Gwynedd", "Gwynedd"),
+            ("merthyr", "Merthyr Tydfil", "Merthyr Tudful"), ("monmouthshire", "Monmouthshire", "Sir Fynwy"),
+            ("neath-port-talbot", "Neath Port Talbot", "Castell-nedd Port Talbot"), ("newport", "Newport", "Casnewydd"),
+            ("pembrokeshire", "Pembrokeshire", "Sir Benfro"), ("rhondda", "Rhondda Cynon Taf", "Rhondda Cynon Taf"), ("swansea", "Swansea", "Abertawe"),
+            ("torfaen", "Torfaen", "Torfaen"), ("vale", "Vale of Glamorgan", "Bro Morgannwg"), ("wrexham", "Wrexham", "Wrecsam")]
+
+# (long read id, county key): the order within a county is the order of the cards
+STORIES = [
+    ("epynt", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
+    ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"),
+    ("silver-and-lead", "ceredigion"),
+    ("black-ox-bank", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
+    ("crymych-fort", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
+    ("copperopolis", "swansea"),
+    ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
+    ("tryweryn", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
+    ("copper-kingdom", "anglesey"),
+]
+
+STORY_EN = [
+    "## Why Local Stories",
+    "The history of Wales is not only kings and battles. It is the farm on the mountain that the army took, the chapel under the reservoir, the bank in the back of an inn at Llandovery, the quarry village that stood out for three years. These are the stories people tell in their own valley, and the ones I am asked about most.",
+    "So here they are together, county by county, starting in Powys, where Mynydd Epynt was emptied in 1940. Tap a county above to see only the stories near you. Each one is a full long read, with its sources beside the facts and a list of the books and records it comes from at the end.",
+    "## More on the Way",
+    "New local stories go up every day: the inns and drovers of old Epynt, Llanwrtyd and its wells, the emptied valley of Abergwesyn, the lost Mid-Wales Railway, the farmers who saved the red kite, and then further out, beyond Powys, county by county. Each new one appears here as soon as it is written.",
+    "If you know a story from your own parish that should be told, the forum is the place to say so. Many of the best stories of Wales were kept alive by one family, one chapel or one village, and I would like to tell them.",
+]
+STORY_CY = [
+    "## Pam Straeon Lleol",
+    "Nid brenhinoedd a brwydrau yn unig yw hanes Cymru. Y fferm ar y mynydd a gymerodd y fyddin yw hi, y capel dan y gronfa ddŵr, y banc yng nghefn tafarn yn Llanymddyfri, y pentref chwarel a safodd yn gadarn am dair blynedd. Dyma’r straeon y mae pobl yn eu hadrodd yn eu cwm eu hunain, a’r rhai y caf fy holi amdanynt fwyaf.",
+    "Felly dyma nhw gyda’i gilydd, sir wrth sir, gan ddechrau ym Mhowys, lle gwagiwyd Mynydd Epynt yn 1940. Dewiswch sir uchod i weld y straeon sy’n agos atoch chi yn unig. Erthygl lawn yw pob un, gyda’i ffynonellau wrth ochr y ffeithiau a rhestr o’r llyfrau a’r cofnodion y daw ohonynt ar y diwedd.",
+    "## Rhagor ar y Ffordd",
+    "Daw straeon lleol newydd bob dydd: tafarnau a phorthmyn yr hen Epynt, Llanwrtyd a’i ffynhonnau, cwm gwag Abergwesyn, Rheilffordd Canolbarth Cymru a gollwyd, y ffermwyr a achubodd y barcud coch, ac yna ymhellach, y tu hwnt i Bowys, sir wrth sir. Bydd pob un newydd yn ymddangos yma cyn gynted ag y caiff ei hysgrifennu.",
+    "Os gwyddoch am stori o’ch plwyf eich hun a ddylai gael ei hadrodd, y fforwm yw’r lle i ddweud. Cadwyd llawer o straeon gorau Cymru yn fyw gan un teulu, un capel neu un pentref, a hoffwn eu hadrodd.",
+]
+
+CSS = """<style>
+.ls-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem}
+.ls-block[hidden]{display:none}
+.ls-block{margin:0 0 2rem}
+.ls-h{margin:0 0 .8rem;font-size:1.5rem}
+.ls-soon{background:var(--card);border:1px solid var(--edge);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:1rem 1.2rem}
+.ls-soon p{margin:0}
+.ls-soon p:first-child{font-weight:600}
+.ls-county{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+</style>"""
+
+JS = """<script>(function(){var r=document.querySelector(".ls-chips");if(!r)return;var cs=document.querySelectorAll(".ls-block");
+r.addEventListener("click",function(ev){var b=ev.target.closest(".chip");if(!b)return;var v=b.getAttribute("data-v");
+r.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+cs.forEach(function(c){c.hidden=!(v==="all"||c.getAttribute("data-k")===v)})})})()</script>"""
+
+
+def _stories():
+    by = {x["id"]: x for x in g["F"].STORIES}
+    keys = {k for k, _, _ in COUNTIES}
+    out = []
+    for sid, k in STORIES:
+        if k not in keys:
+            raise SystemExit(f"src/localstories.py: county {k!r} for {sid} is not in COUNTIES")
+        if sid in by:  # a long read not built yet is left out, so the list can run ahead of the writing
+            out.append((by[sid], k))
+    return out
+
+
+def page():
+    bi, section = g["bi"], g["section"]
+    items = _stories()
+    names = {k: (en, cy) for k, en, cy in COUNTIES}
+    n = {k: sum(1 for _, c in items if c == k) for k, _, _ in COUNTIES}
+    main = g["hero"]("modern", f'<a href="index.html">{g["SITE"]}</a> / <a href="explore-places.html">{bi("Places and Maps", "Lleoedd a Mapiau")}</a>', "book",
+                     "Places and Maps", "Lleoedd a Mapiau", "Local Stories", "Straeon Lleol",
+                     "The stories of one place, county by county, starting in Powys: lost farms and drowned villages, drovers and banks, "
+                     "quarries and copper towns. Choose your county to see the stories near you.",
+                     "Straeon un lle, sir wrth sir, gan ddechrau ym Mhowys: ffermydd coll a phentrefi dan ddŵr, porthmyn a banciau, "
+                     "chwareli a threfi copr. Dewiswch eich sir i weld y straeon sy’n agos atoch.", art="book")
+    chips = (f'<div class="chips ls-chips" role="group" aria-label="Show‖Dangos"><button type="button" class="chip" data-v="all" aria-pressed="true">{bi("All", "Y Cyfan")}</button>'
+             + "".join(f'<button type="button" class="chip" data-v="{k}" aria-pressed="false">{bi(en, cy)}{f" <span class={chr(34)}n{chr(34)}>{n[k]}</span>" if n[k] else ""}</button>' for k, en, cy in COUNTIES) + "</div>")
+    soon = (f'<div class="ls-soon"><p>{bi("Coming soon", "Yn dod cyn bo hir")}</p>'
+            f'<p class="muted">{bi("Stories from here are being written now, county by county.", "Mae straeon o’r fan hon yn cael eu hysgrifennu nawr, sir wrth sir.")}</p></div>')
+    blocks = ""
+    for k, en, cy in COUNTIES:
+        cards = "".join(g["story_card"](x, why=names[k]) for x, c in items if c == k)
+        blocks += (f'<div class="ls-block" data-k="{k}" id="{k}"><h3 class="ls-h">{bi(en, cy)}</h3>'
+                   + (f'<div class="s-grid ls-grid">{cards}</div>' if cards else soon) + '</div>')
+    main += CSS + section(chips + blocks, "The Stories", "Y Straeon", top=True)
+    main += section(f'<div class="hub-read" id="read">{g["prose_bi"](STORY_EN, STORY_CY, "story prose")}</div>', "About These Stories", "Am y Straeon Hyn")
+    return g["page"]("local-stories.html", "Local Stories of Wales, County by County · History of Wales",
+                     "Local history stories of Wales by county, starting in Powys: Epynt, Llanwddyn, the drovers, Aberfan, Tryweryn, Merthyr, Bethesda and more.",
+                     main, era="modern", og_type="website", track="page:local-stories", extra=JS,
+                     cy=("Straeon Lleol Cymru, Sir wrth Sir · Hanes Cymru",
+                         "Straeon hanes lleol Cymru fesul sir, gan ddechrau ym Mhowys: Epynt, Llanwddyn, y porthmyn, Aberfan, Tryweryn, Merthyr, Bethesda a mwy."))
+
+
+def backlinks(pages):
+    """A "More local stories" button at the end of every long read on the hub. Runs before the English and Welsh pages are
+    split, so bi() works."""
+    bi = g["bi"]
+    box = (f'<section class="tight locs-back"><div class="wrap"><p class="l-links"><a class="btn" href="local-stories.html">'
+           f'{bi("More local stories, county by county", "Rhagor o straeon lleol, sir wrth sir")} →</a></p></div></section>')
+    done = 0
+    for x, _ in _stories():
+        href = f'story-{x["id"]}.html'
+        t = pages.get(href)
+        if isinstance(t, str) and t.count("</main>") == 1 and "locs-back" not in t:
+            pages[href] = t.replace("</main>", box + "</main>")
+            done += 1
+    print(f"Local Stories hub: link back added to {done} long reads")
+    return pages

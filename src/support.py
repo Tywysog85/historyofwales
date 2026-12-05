@@ -19,12 +19,12 @@ def _btns(shop=False):
 def end_card(hid="sup-h", foot=False):
     """The "Help Keep This History Free" card. Since 3 Dec 2026 (Ifan: "put Diolch below the Help Keep This History Free,
     on every page") it sits in the footer of every page, straight above the big "Diolch.", with a Shop button added."""
-    return (f'<aside class="sup-card{" foot-card" if foot else ""}" aria-labelledby="{hid}">'
+    return (f'<section class="sup-card{" foot-card" if foot else ""}" aria-labelledby="{hid}">'
             f'<p class="eyebrow">{_bi("Keep It Free", "Am ddim i bawb")}</p>'
             f'<h2 id="{hid}">{_bi("Help Keep This History Free", "Helpwch i gadw’r hanes hwn am ddim")}</h2>'
             f'<p>{_bi("I write every page of this site myself, from the old records, and it is free for everyone to read. If it has helped you, you can help keep it going for the price of a cup of tea. Monthly supporters on Patreon help me add new pages, 3D castles and recordings.", "Rwy’n ysgrifennu pob tudalen ar y wefan hon fy hun, o’r hen gofnodion, ac mae am ddim i bawb ei darllen. Os yw wedi bod o help i chi, gallwch helpu i’w chadw i fynd am bris paned o de. Mae cefnogwyr misol ar Patreon yn fy helpu i ychwanegu tudalennau newydd, cestyll 3D a recordiadau.")}</p>'
             + _btns(shop=foot) +
-            f'<p class="sup-small">{_bi("The site stays free for everyone, whether you give or not. Diolch.", "Mae’r wefan yn aros am ddim i bawb, p’un a ydych yn rhoi neu beidio. Diolch.")}</p></aside>')
+            f'<p class="sup-small">{_bi("The site stays free for everyone, whether you give or not. Diolch.", "Mae’r wefan yn aros am ddim i bawb, p’un a ydych yn rhoi neu beidio. Diolch.")}</p></section>')  # a section, not an aside: no landmark inside the footer landmark (site check 4 Dec 2026)
 
 
 def byline_link():

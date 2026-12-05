@@ -211,7 +211,6 @@ texts/llygad-gwr-hywel-ap-madog
 texts/llygad-gwr-llywelyn-maelor
 texts/llynges-fon
 texts/llywelyn-fardd-brawd
-texts/llywelyn-fardd-cedifor
 texts/llywelyn-fardd-llywelyn
 texts/llywelyn-fardd-owain-fychan
 texts/llywelyn-fardd-owain-gwenwynwyn

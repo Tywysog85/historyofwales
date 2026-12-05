@@ -1,4 +1,4 @@
-# The native tales of the Mabinogion: guide pages for Culhwch ac Olwen, Breuddwyd Macsen Wledig,
+# The native stories of the Mabinogion: guide pages for Culhwch ac Olwen, Breuddwyd Macsen Wledig,
 # Cyfranc Lludd a Llefelys and Breuddwyd Rhonabwy (November 2026). Same format as mabinogi_tales.py,
 # which adds TALES here to its own list.
 # House rules (EDITORIAL.md): proud and respectful; the Britons and the Cymry, never Celts; Arthur is a king.
@@ -33,7 +33,7 @@ TALES = [
         "|| Its people | Culhwch, Olwen, King Arthur, Ysbaddaden Bencawr, Cai, Bedwyr, Gwrhyr, Mabon son of Modron, Goreu son of Custennin",
         "|| Its country | Arthur’s court at Celli Wig in Cornwall, and the boar hunt from Porth Clais through Preseli, Ystrad Tywi and Gwent to the Severn",
         "|| Kept in | The Red Book of Hergest in full, and part of it in the White Book of Rhydderch",
-        "|| Written down | Probably around 1100, the oldest of all the tales",
+        "|| Written down | Probably around 1100, the oldest of all the stories",
         "|| Read it retold | Culhwch and Olwen, on our Legends page",
         "## 1. The boy born in the pig run",
         "Cilydd son of Celyddon Wledig married Goleuddydd, daughter of Anlawdd Wledig, and she was sister to the mother of Arthur. When her time came she ran wild into the hills, and her son was born in a pig run as the swineherd watched. So he was named Culhwch, from ‘hwch’, a pig. When his mother died, his father married again. His stepmother wanted him to marry her own daughter, and when Culhwch said he was too young, she swore a destiny on him: he would never have a wife until he won Olwen, daughter of Ysbaddaden Bencawr, chief of giants.",
@@ -248,7 +248,7 @@ TALES = [
         "## 6. A book that no storyteller can tell by heart",
         "The tale ends with a teasing note: ‘And this story is called the Dream of Rhonabwy. And this is why no one, neither bard nor storyteller, knows the Dream without a book: because of the number of colours that were on the horses, and the many unusual colours both on the armour and on their trappings, and on the precious mantles and the magic stones.’",
         "## The history behind the tale",
-        "Madog ap Maredudd was a real king of Powys, the last to rule all of it, and he died in 1160. His brother Iorwerth Goch was a real man, and the places of the tale, Argyngroeg, Didlystwn and Rhyd-y-groes on the Severn, lie round Welshpool and the Long Mountain. Arthur’s battle of Badon is named in Gildas and in the Historia Brittonum, and Camlan in the Annals of Wales. The Dream is the most knowing of all the tales: a writer of the thirteenth century looking back at the great age of Arthur and Owain, full of colour and wit, written to be read rather than told aloud. It is kept only in the Red Book of Hergest.",
+        "Madog ap Maredudd was a real king of Powys, the last to rule all of it, and he died in 1160. His brother Iorwerth Goch was a real man, and the places of the tale, Argyngroeg, Didlystwn and Rhyd-y-groes on the Severn, lie round Welshpool and the Long Mountain. Arthur’s battle of Badon is named in Gildas and in the Historia Brittonum, and Camlan in the Annals of Wales. The Dream is the most knowing of all the stories: a writer of the thirteenth century looking back at the great age of Arthur and Owain, full of colour and wit, written to be read rather than told aloud. It is kept only in the Red Book of Hergest.",
         "> How sad I am that such little men as these hold this Island after men as fine as those who held it before. | Arthur at Rhyd-y-groes"],
    pCy=["|| Y chwedl | Breuddwyd Rhonabwy",
         "|| Ei phobl | Rhonabwy; Madog fab Maredudd, brenin Powys; y Brenin Arthur; Owain fab Urien a’i frain; Iddog Cordd Prydain",

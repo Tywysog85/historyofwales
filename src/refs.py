@@ -62,7 +62,7 @@ SAMSON = (P, "Thomas Taylor (trans.)", "The Life of St. Samson of Dol", "SPCK, 1
           "The oldest Life of a Welsh saint, with its picture of Illtud and his school at Llanilltud Fawr.",
           "Y Fuchedd hynaf i un o seintiau Cymru, gyda’i darlun o Illtud a’i ysgol yn Llanilltud Fawr.")
 MABINOGION = (P, "Sioned Davies (trans.)", "The Mabinogion", "Oxford World’s Classics, 2007",
-              "The eleven tales, including The Dream of the Emperor Maxen, in a fine modern translation.",
+              "The eleven stories, including The Dream of the Emperor Maxen, in a fine modern translation.",
               "Yr un chwedl ar ddeg, gan gynnwys Breuddwyd Macsen Wledig, mewn cyfieithiad modern gwych.")
 TRIADS = (P, "Rachel Bromwich (ed. and trans.)", "Trioedd Ynys Prydein: The Triads of the Island of Britain", "University of Wales Press, fourth edition 2014; first edition 1961",
           "The Welsh Triads in Welsh and English, with notes on every name in them.",
@@ -225,7 +225,7 @@ REFS = {
          "Y gerdd â’r llinell ‘ceni bei ef Arthur’, yn Gymraeg ac yn Saesneg."),
         LLANDAFF_WD,
         (B, "Rachel Bromwich, A. O. H. Jarman and Brynley F. Roberts (eds)", "The Arthur of the Welsh", "University of Wales Press, 1991",
-         "Arthur in the early Welsh poems, tales, triads and Lives of the saints.",
+         "Arthur in the early Welsh poems, stories, triads and Lives of the saints.",
          "Arthur yn yr hen gerddi, y chwedlau, y trioedd a bucheddau’r saint."),
         (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
          "The case for Arthur as a king of Gwent and Glamorgan, set out at length.",
@@ -834,7 +834,7 @@ REFS = {
          "Popeth Cymreig o A i Y; hefyd yn Gymraeg fel Gwyddoniadur Cymru.")]),
 }
 
-# The Mabinogi long read (src/mabinogi.py). The tale guides and the people of the tales use MABINOGI_TALES / MABINOGI_PEOPLE in refs2.py.
+# The Mabinogi long read (src/mabinogi.py). The tale guides and the people of the stories use MABINOGI_TALES / MABINOGI_PEOPLE in refs2.py.
 GUEST_MABINOGION = (P, "Lady Charlotte Guest (trans.)", "The Mabinogion, from the Llyfr Coch o Hergest, and other ancient Welsh manuscripts", "Longman, London, and William Rees, Llandovery, in seven parts 1838–1845; three volumes 1849",
                     "The first translation into English, with the Welsh text and long notes on the places and the people.",
                     "Y cyfieithiad cyntaf i’r Saesneg, gyda’r testun Cymraeg a nodiadau hir ar y lleoedd a’r bobl.")
@@ -842,7 +842,7 @@ PEDEIR_KEINC = (P, "Ifor Williams (ed.)", "Pedeir Keinc y Mabinogi", "Gwasg Prif
                 "The Four Branches in the Welsh of the White Book, with the great study that dated them.",
                 "Y Pedair Cainc yng Nghymraeg y Llyfr Gwyn, gyda’r astudiaeth fawr a’u dyddiodd.")
 IFANS_MABINOGION = (P, "Dafydd Ifans and Rhiannon Ifans (eds)", "Y Mabinogion", "Gwasg Gomer, 1980",
-                    "All the tales retold in modern Welsh.", "Yr holl chwedlau wedi’u hadrodd mewn Cymraeg diweddar.")
+                    "All the stories retold in modern Welsh.", "Yr holl chwedlau wedi’u hadrodd mewn Cymraeg diweddar.")
 DAVIES_FOUR_BRANCHES = (B, "Sioned Davies", "The Four Branches of the Mabinogi", "Gomer, 1993",
                         "A short, clear guide to the Four Branches and the art of the storyteller.", "Arweiniad byr a chlir i’r Pedair Cainc a chelfyddyd y cyfarwydd.")
 REFS["mabinogi"] = dict(dwb=["lady-charlotte-guest", "rhydderch-ab-ieuan-llwyd", "hopcyn-ap-tomos", "tegid", "carnhuanawc"], items=[
@@ -852,10 +852,10 @@ REFS["mabinogi"] = dict(dwb=["lady-charlotte-guest", "rhydderch-ab-ieuan-llwyd",
     (P, "Gwyn Jones and Thomas Jones (trans.)", "The Mabinogion", "Golden Cockerel Press, 1948; Everyman’s Library, 1949",
      "The translation that replaced Lady Charlotte’s for most English readers in the twentieth century.", "Y cyfieithiad a ddisodlodd un yr Arglwyddes Charlotte i’r rhan fwyaf o ddarllenwyr Saesneg yn yr ugeinfed ganrif."),
     (P, "Patrick K. Ford (trans.)", "The Mabinogi and Other Medieval Welsh Tales", "University of California Press, 1977",
-     "The Four Branches with other tales, including the Tale of Taliesin.", "Y Pedair Cainc gyda chwedlau eraill, gan gynnwys Hanes Taliesin."),
+     "The Four Branches with other stories, including the Tale of Taliesin.", "Y Pedair Cainc gyda chwedlau eraill, gan gynnwys Hanes Taliesin."),
     IFANS_MABINOGION, TRIADS, DAVIES_FOUR_BRANCHES,
     (B, "Sioned Davies", "Crefft y Cyfarwydd", "Gwasg Prifysgol Cymru, 1995",
-     "The craft of the medieval Welsh storyteller, shown in the tales themselves.", "Crefft y storïwr Cymraeg yn yr Oesoedd Canol, fel y’i gwelir yn y chwedlau eu hunain."),
+     "The craft of the medieval Welsh storyteller, shown in the stories themselves.", "Crefft y storïwr Cymraeg yn yr Oesoedd Canol, fel y’i gwelir yn y chwedlau eu hunain."),
     (B, "Daniel Huws", "Medieval Welsh Manuscripts", "University of Wales Press and the National Library of Wales, 2000",
      "The White Book, the Red Book and the scribes who wrote them.", "Y Llyfr Gwyn, y Llyfr Coch a’r copïwyr a’u hysgrifennodd."),
     (B, "T. M. Charles-Edwards", "The Date of the Four Branches of the Mabinogi", "Transactions of the Honourable Society of Cymmrodorion, 1970",
@@ -962,7 +962,9 @@ import defenders as _DFF  # noqa: E402  the more defenders of the old records (s
 for _k, _w in _DFF.WIRE.items():
     REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
 import kings_before_rome as _KBRF  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
-for _k, _w in _KBRF.WIRE.items():
+# When kings_before_rome is still loading (it loaded a long read that loads refs, as tools/indexnow.py does by importing
+# routes first), WIRE is not there yet: kings_before_rome then adds its reading lists here itself when it finishes (4 Dec 2026).
+for _k, _w in getattr(_KBRF, "WIRE", {}).items():
     REFS[_k] = dict(dwb=_w.get("dwb", []), items=[tuple(_x) for _x in _w["refs"]])
 REFS["was-iolo-a-forger"] = dict(dwb=["iolo-morganwg", "llywelyn-sion", "dafydd-ap-gwilym"], items=[  # Was Iolo Morganwg Really a Forger? (src/iolo_debate.py)
     (P, "Owen Jones and William Owen (eds)", "Barddoniaeth Dafydd ab Gwilym", "London, 1789",

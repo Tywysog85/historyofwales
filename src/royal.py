@@ -482,7 +482,7 @@ NORTH = [
      "Brenin Rheged ac arglwydd Catraeth, a ganmolwyd gan Daliesin fel y mwyaf o Wŷr y Gogledd. Arweiniodd Frythoniaid y gogledd yn erbyn yr Eingl a’u gwarchae ar Ynys Fedcawd (Lindisfarne) am dri diwrnod a thair noson.", P("taliesin")),
    R(560, "fl. c. 560–600", "Llywarch Hen", "Cousin of Urien and a king of the north. Welsh tradition holds that he came to Powys, where the great englynion of Canu Llywarch Hen are set.",
      "Cefnder Urien a brenin yn y gogledd. Yn ôl traddodiad Cymru, daeth i Bowys, lle gosodir englynion mawr Canu Llywarch Hen.", key=True),
-   R(590, "fl. c. 590", "Owain ab Urien", "His father’s right hand, mourned in Taliesin’s elegy. Welsh tales remember him as the hero of Iarlles y Ffynnon, the Lady of the Fountain.",
+   R(590, "fl. c. 590", "Owain ab Urien", "His father’s right hand, mourned in Taliesin’s elegy. Welsh stories remember him as the hero of Iarlles y Ffynnon, the Lady of the Fountain.",
      "Llaw dde ei dad, a alarwyd yn marwnad Taliesin. Cofia chwedlau Cymru ef fel arwr Iarlles y Ffynnon.", key=True),
    R(600, "fl. c. 600", "Rhun ab Urien", "The Historia Brittonum names him as the man who baptised King Edwin of Northumbria.", "Mae’r Historia Brittonum yn ei enwi fel y gŵr a fedyddiodd y Brenin Edwin o Northumbria."),
    N("About 638 Rhiainfellt, great-granddaughter of Urien, married Oswiu of Northumbria, and Rheged passed by marriage to the Angles.",
@@ -546,7 +546,7 @@ NORTH = [
   ]),
 
  dict(id="efrog", en="Efrog (Ebrauc)", cy="Efrog", era="saints", art="fort", span="c. 550–580", group="north",
-  subEn="The British kingdom around York, remembered in the Welsh annals and tales.",
+  subEn="The British kingdom around York, remembered in the Welsh annals and stories.",
   subCy="Y deyrnas Frythonig o gwmpas Efrog, a gofir yn yr annalau a’r chwedlau Cymraeg.",
   introEn=["Efrog, Ebrauc, was the kingdom of the Britons around the old Roman city of York, Caer Efrog. Its kings were the sons of Eliffer of the Great Retinue, among the Men of the North in the Welsh genealogies.",
            "The Welsh annals record the fall of its two kings in 580, after which the land passed to the Angles."],

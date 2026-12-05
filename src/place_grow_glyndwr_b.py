@@ -73,22 +73,3 @@ GROW["pennal"] = dict(en=[
 ])
 
 
-GROW["tretower"] = dict(en=[
-    "## The first hall",
-    "The court took over from Tretower Castle, close by, as the home of its lords. Its north range goes back to about 1300, though it was much altered in the fifteenth century.[[cite:hh-tret-coflein,lp-tretower-coflein]]",
-    "## Longbowmen for Agincourt",
-    "In 1404, when everyone in Wales who was not Owain’s man had fled to the beleaguered castles, James Berkeley held Tretower for the king. The Vaughans’ own story, painted today on the cloth behind the high table in the hall, begins at Agincourt in 1415, where Dafydd Gam, the grandfather of Sir Roger Vaughan, fought for Henry V.[[cite:g72-bradley-1404,hh-tret-cadw,g27-dwb-vaughantretower,bt3-gam-dwb]]",
-    "## Sir Roger Vaughan",
-    "Sir Roger Vaughan was the first of the Vaughans to live here; the house is said to have been a gift from his half-brother William Herbert, and he built the west range with its great hall, whose roof timbers were felled in the winters of 1454 to 1456. He stood beside Edward of March at Mortimer’s Cross in 1461, is said to have led Owen Tudor to the block at Hereford, and was himself killed at Chepstow by Jasper Tudor in 1471.[[cite:g27-dwb-vaughantretower,hh-tret-gatehouse,hh-tret-coflein,g72-evans-vaughan]]",
-    "## Saved from ruin",
-    "The Vaughans left the court soon after 1700, it was sold in 1783 and farmed, and under tenant farmers its rooms became a home for pigs. It was bought for the nation in 1934, and after four decades of care it was restored in 2010, with the west range furnished as it might have been in the 1460s.[[cite:hh-tret-cadw,hh-tret-gatehouse]]",
-], cy=[
-    "## Y neuadd gyntaf",
-    "Cymerodd y llys le Castell Tretŵr, gerllaw, yn gartref i’w arglwyddi. Mae’r rhes ogleddol yn mynd yn ôl i tua 1300, er iddi gael ei newid yn fawr yn y bymthegfed ganrif.[[cite:hh-tret-coflein,lp-tretower-coflein]]",
-    "## Saethwyr bwa hir i Agincourt",
-    "Yn 1404, pan oedd pawb yng Nghymru nad oedd yn ŵr i Owain wedi ffoi i’r cestyll dan warchae, daliai James Berkeley Dretŵr dros y brenin. Mae stori’r Fychaniaid eu hunain, a beintiwyd heddiw ar y brethyn y tu ôl i’r bwrdd uchel yn y neuadd, yn dechrau yn Agincourt yn 1415, lle’r ymladdodd Dafydd Gam, taid Syr Roger Vaughan, dros Harri V.[[cite:g72-bradley-1404,hh-tret-cadw,g27-dwb-vaughantretower,bt3-gam-dwb]]",
-    "## Syr Roger Vaughan",
-    "Syr Roger Vaughan oedd y cyntaf o’r Fychaniaid i fyw yma; dywedir i’r tŷ fod yn rhodd gan ei hanner brawd William Herbert, a chododd ef y rhes orllewinol â’i neuadd fawr, y cwympwyd coed ei tho yng ngaeafau 1454 hyd 1456. Safodd wrth ochr Edward o’r Mers ym Mortimer’s Cross yn 1461, dywedir mai ef a arweiniodd Owain Tudur at y bloc yn Henffordd, a lladdwyd ef ei hun yng Nghas-gwent gan Siasbar Tudur yn 1471.[[cite:g27-dwb-vaughantretower,hh-tret-gatehouse,hh-tret-coflein,g72-evans-vaughan]]",
-    "## Achub rhag adfail",
-    "Gadawodd y Fychaniaid y llys yn fuan wedi 1700, fe’i gwerthwyd yn 1783 a’i ffermio, a than ffermwyr tenant aeth ei ystafelloedd yn gartref i foch. Fe’i prynwyd i’r genedl yn 1934, ac wedi pedwar degawd o ofal fe’i hadferwyd yn 2010, a’r rhes orllewinol wedi’i dodrefnu fel y gallai fod yn y 1460au.[[cite:hh-tret-cadw,hh-tret-gatehouse]]",
-])

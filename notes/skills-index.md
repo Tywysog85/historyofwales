@@ -603,3 +603,11 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 3 December 2026, evening (word for word; short forms in SKILLS.md)**
 
 - New skills as of 3 December 2026, evening (word for word): lines 3018–3055
+
+**Moved from SKILLS.md, 4 December 2026 evening tidy (word for word)**
+
+- Ifan's CGI upload/review; ebook rebuild; site fixes of 3 Dec; pages and long reads (3 Dec); PC jobs and research (2–3 Dec); publishing, 3D size and audio (2 Dec); pointer to "New skills as of 3 December 2026, evening": lines 3056–3086
+
+**New skills of 4 December 2026 (word for word; short forms in SKILLS.md)**
+
+- Welsh Journals Online, reading-time labels, Symbols card, afternoon site check, IndexNow import loop, Wales Today feeds, lr_ long reads, phone Filter button, second People group, Llandovery College, Local Stories hub, universities hub, searched places, share box, Commons 429, PC alert, saints to ten, word sweeps, UK date, Welsh 404, publish date, pasted draft, research news, splitting list pages, lighter home/search, offline cache, old scanned books, shop items, Latin word pairs, archives hub, 3D box line, Menu big list: lines 3088–3131

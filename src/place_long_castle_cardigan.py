@@ -10,7 +10,7 @@ Online); the castle's own pages (cardigancastle.com). The older keys (g02-, g04-
 lp-, pm-, bt-) stay where they were and are reused.
 House rules (EDITORIAL.md): the Lord Rhys and his sons told proudly; the quarrels of the sons told plainly, with no hard
 words (the Brut's own hard words about Maelgwn in 1199 are left out, and only its name for the castle, 'the key of all
-Wales', is kept). Left out: Lewis's tales of garrisons put to the sword in 1220 and 1223. No source could be found for a
+Wales', is kept). Left out: Lewis's stories of garrisons put to the sword in 1220 and 1223. No source could be found for a
 house called "Castell Gwalchmai", so the page names only Castle Green House, as the castle's own pages do."""
 from person_long_common import src
 

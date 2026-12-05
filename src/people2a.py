@@ -238,7 +238,7 @@ PEOPLE = [
    "Thomas Jones of Tregaron, poet and genealogist, remembered in Welsh tradition as the clever outlaw of the hills of Ceredigion.",
    "Thomas Jones o Dregaron, bardd ac achyddwr, a gofir yn nhraddodiad Cymru fel herwr cyfrwys bryniau Ceredigion.",
    ["Thomas Jones was born at Porth-y-ffynnon near Tregaron and became a respected herald and genealogist, drawing up the family trees of the gentry of Wales, and a poet.",
-    "Folk memory made him something more: Twm Siôn Cati, the trickster of Ystrad Ffin who outwitted the rich and the sheriff’s men and hid in a cave on the hill of Dinas above the Tywi, still called Ogof Twm Siôn Cati. The tales were gathered into a novel in 1828 and are told to Welsh children still."],
+    "Folk memory made him something more: Twm Siôn Cati, the trickster of Ystrad Ffin who outwitted the rich and the sheriff’s men and hid in a cave on the hill of Dinas above the Tywi, still called Ogof Twm Siôn Cati. The stories were gathered into a novel in 1828 and are told to Welsh children still."],
    ["Ganed Thomas Jones ym Mhorth-y-ffynnon ger Tregaron a daeth yn herodr ac achyddwr uchel ei barch, yn llunio achau boneddigion Cymru, ac yn fardd.",
     "Gwnaeth cof gwerin ef yn fwy: Twm Siôn Cati, cnaf Ystrad Ffin a dwyllai’r cyfoethog a gwŷr y siryf ac a ymguddiai mewn ogof ar fryn Dinas uwchben y Tywi, a elwir yn Ogof Twm Siôn Cati o hyd. Casglwyd y straeon yn nofel yn 1828 ac fe’u hadroddir i blant Cymru o hyd."]),
  P("catrin-o-ferain", "tudor", "1534–1591", "Catrin of Berain", "Catrin o Ferain", "Mother of Wales", "Mam Cymru", "Katheryn_of_Berain", "rulers",

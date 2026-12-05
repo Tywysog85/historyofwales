@@ -907,7 +907,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "## The drovers",
     "Drovers gathered livestock here to take them along ancient tracks over the Cambrian Mountains to the pastures of Herefordshire, to be fattened for the markets of the English Midlands, London and south-east England. The Talbot, which goes back to the 17th century, was a drovers’ inn.[[cite:g02-discover-tregaron]]",
     "## Twm Siôn Cati",
-    "Thomas Jones (1532–1609), known as Twm Siôn Cati, of Fountain Gate near Tregaron, was a landowner, antiquary, genealogist and bard, and his manuscripts show him a man of learning. Folk tales made him a Welsh hero like Robin Hood, who outwitted gentry and crooks alike and was kind to the poor.[[cite:pt-twm-dwb,g02-discover-tregaron]]",
+    "Thomas Jones (1532–1609), known as Twm Siôn Cati, of Fountain Gate near Tregaron, was a landowner, antiquary, genealogist and bard, and his manuscripts show him a man of learning. Folk stories made him a Welsh hero like Robin Hood, who outwitted gentry and crooks alike and was kind to the poor.[[cite:pt-twm-dwb,g02-discover-tregaron]]",
     "## The Apostle of Peace",
     "Henry Richard, born here on 3 April 1812, became secretary of the Peace Society in 1848 and was MP for Merthyr from 1868 until his death in 1888. A firm upholder of Welsh rights in Parliament, he was called ‘the Member for Wales’, and his statue stands on the square.[[cite:pi-hrich-dwb,g02-hansard-hrichard,g02-discover-tregaron]]",
     "## Strata Florida and Cors Caron",

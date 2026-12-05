@@ -184,7 +184,9 @@ html.menu-open { overflow: hidden }
    Two rows. The top row (.mq-top) scrolls: it drifts by itself and can be dragged, swiped or scrolled. The row under it
    (.mq-under, taken out 23 Nov 2026) was moved by app.js the opposite way. Each top word is painted with its own picture (src/static/mq/, made by
    tools/make_marquee_pictures.py); a pale wash over the picture keeps the letters light enough to read on the dark band. */
-.marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
+.marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none }
+/* the fade at each end is on the moving words only, so the pause button over the band stays sharp (4 Dec 2026) */
+.marquee .mq-top { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
 .mq-top { overflow: hidden; cursor: grab; touch-action: pan-y }
 .marquee .track { will-change: transform; backface-visibility: hidden }  /* moved by a GPU transform in app.js, so it glides without stutter */
 .mq-top::-webkit-scrollbar { display: none }
@@ -214,6 +216,12 @@ html.menu-open { overflow: hidden }
 .mq-ages { --mq: url(mq/kings.webp) } .mq-start { --mq: url(mq/rebels.webp) } .mq-topics { --mq: url(mq/castles.webp) }
 .mq-stories { --mq: url(mq/saints.webp) } .mq-in3d { --mq: url(mq/saints.webp) } .mq-battles { --mq: url(mq/battles.webp) } .mq-towns { --mq: url(mq/towns.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
+/* the band's own pause button (evening site check, 4 Dec 2026, item 2): small, sitting on the band's bottom line at the right, clear of the words */
+.marquee:has(.mq-pause) { margin-bottom: .9rem }
+.marquee .mq-pause { position: absolute; right: 1rem; bottom: 0; transform: translateY(50%); z-index: 2; font: inherit; font-size: .78rem; line-height: 1; color: var(--ink); background: var(--night); border: 1px solid var(--line); border-radius: 999px; padding: .35rem .7rem; cursor: pointer; opacity: .85 }
+.marquee .mq-pause:hover, .marquee .mq-pause:focus-visible { opacity: 1; border-color: var(--gold); outline: none }
+.marquee .mq-pause:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+.marquee .mq-pause span { font-size: .85em; letter-spacing: -.1em; margin-right: .15em }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
 /* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
 .marquee { padding-block: .65rem .6rem }
@@ -446,7 +454,7 @@ html.menu-open { overflow: hidden }
 .prose table.kv { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; border-top: 1px solid rgba(255,255,255,.14) }
 .prose table.kv th, .prose table.kv td { text-align: left; vertical-align: top; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid rgba(255,255,255,.14) }
 .prose table.kv th { width: 24%; font-weight: 600; color: #9aa0ad }
-.prose table.kv td { color: var(--ink) }
+.prose table.kv td { color: var(--ink); overflow-wrap: anywhere }  /* long words and figures break inside the cell, never push a phone page sideways (site check 4 Dec 2026) */
 .prose table.kv .cite-w, .prose table.kv .cite { white-space: normal }  /* long source names wrap inside a table on phones, never push the page sideways */
 .behind { margin-top: 2.5rem; background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem; display: grid; gap: .7rem }
 .behind .eyebrow { color: var(--c) }
@@ -975,8 +983,10 @@ a.wl-go:focus-visible { outline: none }
   #tl-teaser .chip > i { position: absolute; left: .6rem; top: 50% }
   #tl-teaser .chip { position: relative; flex-direction: column; justify-content: center; gap: .1rem; text-align: center; white-space: normal; min-height: 48px; border-radius: 14px; padding: .5rem .6rem; font-size: .92rem; line-height: 1.25 }
   /* the words band under the hero: the six Menu headings two a row, standing still, instead of a sideways strip (Ifan, 23 Nov 2026) */
-  .marquee { -webkit-mask-image: none; mask-image: none; padding-block: .9rem }
+  .marquee, .marquee .mq-top { -webkit-mask-image: none; mask-image: none }
+  .marquee { padding-block: .9rem }
   .mq-top { overflow: visible; cursor: auto }
+  .marquee .mq-pause { display: none }
   .marquee .track { transform: none !important; will-change: auto }
   .marquee .track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: auto; gap: .5rem 1rem; white-space: normal; font-size: clamp(1.45rem, 6.4vw, 1.9rem); line-height: 1.15; opacity: 1 }
   .marquee .track > i, .marquee .track a[aria-hidden] { display: none }
@@ -1231,6 +1241,18 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .s-grid.four .s-card h3 { font-size: 1.3rem }
 @media (max-width: 1100px) { .s-grid.four { grid-template-columns: 1fr 1fr } }
 @media (max-width: 560px) { .s-grid.four { grid-template-columns: 1fr } }
+/* ---------- the box straight after a long read: share it, then read on (Ifan, 4 Dec 2026) ---------- */
+.end-box { margin: 2.5rem 0 1rem; background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--c, var(--gold)); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem 1.6rem }
+.end-box .sub-h { margin: .2rem 0 .5rem }
+.end-box .end-lede { margin: 0 0 1rem; color: var(--muted, inherit) }
+.end-box .end-rn { margin: 1.6rem 0 .8rem }
+.end-share { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 }
+.end-share .btn { display: inline-flex; align-items: center; gap: .55rem }
+.btn.fb-share { background: #1465d1; border-color: #1465d1; color: #fff; font-weight: 600 }
+.btn.fb-share:hover, .btn.fb-share:focus-visible { background: #0e52ad; border-color: #fff; color: #fff }
+.fb-f { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: #fff; color: #1465d1; font: 700 1rem/1 Arial, sans-serif }
+@media (max-width: 560px) { .end-box { padding: 1.1rem 1rem 1.2rem } .end-share .btn { flex: 1 1 100%; justify-content: center } }
+@media print { .end-box { display: none } }
 @media print { .toc-pill, .h-link { display: none !important } .toc { break-inside: avoid } .toc details > * { display: block } }
 /* ---------- a shorter opening screen on computers, so "Twelve ages of Wales" shows when the page loads (Ifan, 14 Nov 2026) ---------- */
 @media (min-width: 1100px) {
@@ -1655,3 +1677,20 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .shop-buy{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:.7rem!important}
 .shop-buy b{font-family:var(--f-display);font-weight:400;font-size:1.3rem;color:var(--ink)}
 .shop-buy .btn{padding:.45rem 1rem;font-size:.85rem}
+/* What's new: the list of older pages, one for each half month (site review, 4 Dec 2026) */
+.wn-arch { margin: 2rem 0 1rem }
+.wn-arch ul { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: .6rem }
+.wn-arch li { border: 1px solid var(--edge); border-left: 4px solid var(--dragon, #e2453d); border-radius: 10px; padding: .6rem .8rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem }
+.wn-arch a { color: var(--ink); font-weight: 600 }
+.wn-arch a[aria-current] { text-decoration: none }
+.wn-arch span { color: var(--muted); font-size: .9rem }
+/* Printing or saving as PDF (site check, 4 Dec 2026): the page's light-on-dark text came out faint grey, so the reading text,
+   headings, quotes and captions print as dark ink on white paper */
+@media print {
+  html, body, main, .prose, article, section, .wrap { background: #fff !important; color: #111 !important }
+  .prose p, .prose li, .prose td, .prose th, .prose dd, .prose dt, .prose h1, .prose h2, .prose h3, .prose h4,
+  main h1, main h2, main h3, main h4, main p, main li, .lede, .eyebrow, blockquote, blockquote p, .pull, figcaption, .caption, .cap { color: #111 !important; text-shadow: none !important }
+  blockquote, .pull { border-color: #999 !important; background: none !important }
+  .prose a, main a { color: #111 !important; text-decoration: underline }
+  .prose table.kv, .prose table.kv th, .prose table.kv td { border-color: #bbb !important; color: #111 !important }
+}

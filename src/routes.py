@@ -46,7 +46,7 @@ SECTIONS = {
 # A Welsh page can have a Welsh name of its own (Ifan, 17 November 2026: the silver and lead long read is
 # /cy/erthyglau/arian-a-phlwm). Old name without "cy/" and ".html" -> the Welsh ending. Every other page keeps its
 # English ending in Welsh too. The SHIM below carries the same table, so links made by scripts agree.
-CY_TOP = {"shop": "siop", "forum": "fforwm"}   # top-level pages with a Welsh address of their own: /cy/siop
+CY_TOP = {"shop": "siop", "forum": "fforwm", "local-stories": "straeon-lleol"}   # top-level pages with a Welsh address of their own: /cy/siop
 CY_NAMES = {
     "story-silver-and-lead": "arian-a-phlwm",
     "story-copper-kingdom": "teyrnas-y-copr",
@@ -106,6 +106,7 @@ CY_NAMES = {
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
     "story-hillforts": "bryngaerau-cymru",
     "story-black-ox-bank": "banc-yr-eidion-du",
+    "story-llandovery-college": "coleg-llanymddyfri",
     "story-long-drove": "y-daith-hir",
     "story-end-of-the-drove": "diwedd-y-daith",
     "story-drovers-roads": "ffyrdd-y-porthmyn",

@@ -95,6 +95,7 @@ PAGE = {
     "place-basingwerk.html": "g:holy-basingwerk",
     "place-margam.html": "g:holy-margam",
     "place-neathabbey.html": "g:holy-neath-abbey",
+    "place-drumau.html": "c:Carreg Bica Standing Stone - geograph.org.uk - 3363270.jpg@50% 45%",
     "place-llanthony.html": "g:holy-llanthony",
     "place-pennantmelangell.html": "g:holy-pennant-melangell",
     "place-llanbadarn.html": "g:holy-llanbadarn",
@@ -387,6 +388,34 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Llanwrtyd Wells (src/lr_llanwrtyd.py): Pont Rhyd-y-fferau over the Irfon
+    "Across Pont rhyd-y-fferau, Llanwrtyd Wells - geograph.org.uk - 3163966.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Pont Rhyd-y-fferau over the Irfon, the bridge where the spa visitors gathered",
+           "Pont Rhyd-y-fferau dros yr Irfon, y bont lle ymgasglai ymwelwyr y sba"),
+    # When the Valleys Went to the Wells (src/lr_valleys_wells.py): Rock Park, Llandrindod, 1920s
+    "A gathering of people at the Rock Park Pump House, Llandrindod (3467154343).jpg": ("P. B. Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Visitors gathered at the Pump House in Rock Park, Llandrindod Wells, in the 1920s",
+           "Ymwelwyr wedi ymgasglu wrth y Pump House yn Rock Park, Llandrindod, yn yr 1920au"),
+    # Ynys-hir (src/lr_ynys_hir.py): the ridges of Epynt
+    "Mynydd Epynt - geograph.org.uk - 6335734.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The rolling ridges of Mynydd Epynt, where the first people of the mountain raised their stone circle",
+           "Cribau tonnog Mynydd Epynt, lle cododd pobl gyntaf y mynydd eu cylch cerrig"),
+    # The Last Week on Epynt (src/lr_epynt_last_week.py): the open mountain
+    "Across Mynydd Epynt - geograph.org.uk - 1179778.jpg": ("Graham Horn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The open top of Mynydd Epynt, the mountain Iorwerth Peate crossed in the last week of June 1940",
+           "Pen agored Mynydd Epynt, y mynydd a groesodd Iorwerth Peate yn wythnos olaf Mehefin 1940"),
+    # The inns of old Epynt (src/lr_epynt_inns.py): the Drovers Arms
+    "The Drovers Arms - geograph.org.uk - 837616.jpg": ("Graham Horn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The Drovers Arms, the old drovers’ inn at the top of the road over Mynydd Epynt, empty since 1940 and now inside the army range",
+           "Y Drovers Arms, hen dafarn y porthmyn ar ben y ffordd dros Fynydd Epynt, yn wag ers 1940 ac o fewn maes tanio’r fyddin heddiw"),
+    # Llandovery College (src/llandovery_college.py): the tower and hall of 1849-51
+    "Llandovery College (geograph 5927072).jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Llandovery College: the tower and great hall of 1849–51, by Fuller and Gingell of Bristol",
+           "Coleg Llanymddyfri: tŵr a neuadd fawr 1849–51, gan Fuller a Gingell o Fryste"),
+    # Mynydd Drumau (src/place_long_ancient_g.py): Carreg Bica on the hill above Skewen
+    "Carreg Bica Standing Stone - geograph.org.uk - 3363270.jpg": ("Rude Health", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Carreg Bica, the Bronze Age standing stone on Mynydd Drumau",
+           "Carreg Bica, maen hir Oes yr Efydd ar Fynydd Drumau"),
     # Pen gwyn (src/penguin.py): the great auk, the first bird to be called the penguin
     "Robert Havell after John James Audubon, Great Auk, 1836, NGA 32482.jpg": ("Robert Havell after John James Audubon, National Gallery of Art, Washington", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "The great auk, the first bird to be called the penguin, with the white mark on its black head: Robert Havell’s engraving of 1836 after John James Audubon",
@@ -887,6 +916,12 @@ PAGE.update({
     # Agricola took Môn in AD 77 and built the fort of Segontium across the Menai to hold it
     "battle-agricola-and-mon.html": "g:place-segontium",
 })
+# the pages split off the three longest lists (site review, 4 Dec 2026): each takes its list page's picture
+for _m in ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"):
+    PAGE.setdefault(f"onthisday-{_m}.html", PAGE["onthisday.html"])
+for _k in "abcdefghijklmnopqrstuvwxyz":
+    PAGE.setdefault(f"picture-credits-{_k}.html", PAGE["picture-credits.html"])
+PAGE.setdefault("picture-credits-other.html", PAGE["picture-credits.html"])
 EXTRA["Prosper Saint-Germain - Germanus of Auxerre against the army of Eocaric during the rebellion of Armorica, 440s.jpg"] = ("Prosper Saint-Germain", "Public domain", _PD,
     "Germanus of Auxerre, who led the Britons at the Alleluia victory, faces an army in Gaul in the 440s, in an old engraving",
     "Garmon o Auxerre, a arweiniodd y Brythoniaid ym muddugoliaeth Haleliwia, yn wynebu byddin yng Ngâl yn y 440au, mewn hen engrafiad")
@@ -944,7 +979,14 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
 import museums as _MUSP  # the museums of Wales (src/museums.py): pictures from the gallery
 PAGE.update(_MUSP.PAGE_PICS)
 PAGE["archives.html"] = "g:place-library"  # Archives and Sources hub (src/archives.py)
+PAGE["local-stories.html"] = "g:place-epynt"  # Local Stories hub (src/localstories.py): Mynydd Epynt, where the stories begin
 for _k, _fig in _MUSP.FIGS.items():  # the museums added 1 December 2026, one Commons picture each
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
+
+import unis as _UNIP  # the universities and colleges of Wales (src/unis.py): one Commons picture per college
+PAGE["universities.html"] = "c:" + _UNIP.FIGS["aberystwyth-university"][0] + "@50% 50%" if "aberystwyth-university" in _UNIP.FIGS else "g:place-library"
+for _k, _fig in _UNIP.FIGS.items():
     EXTRA[_fig[0]] = _fig[1:]
     PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
@@ -1053,6 +1095,7 @@ PAGE["event-the-llanidloes-rising.html"] = "c:Llanidloes Great Oak Street.jpg"
 import blackox as _BOXP  # The Black Ox Bank (src/blackox.py): the long read and David Jones of Llandovery
 EXTRA[_BOXP.TOP] = _BOXP.TOP_CREDIT
 PAGE["story-black-ox-bank.html"] = "c:" + _BOXP.TOP + "@50% 50%"
+PAGE["story-llandovery-college.html"] = "c:Llandovery College (geograph 5927072).jpg@50% 40%"  # src/llandovery_college.py
 PAGE["person-david-jones-llandovery.html"] = "c:" + _BOXP.FIGS["plaque"][0] + "@50% 40%"
 for _fig in _BOXP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
@@ -1296,3 +1339,8 @@ EXTRA.setdefault("Distain, Peniarth MS 28 f. 3v.png", ("Medieval scribe; Nationa
     "The steward of the court, from the Latin lawbook Peniarth MS 28", "Distain y llys, o’r llyfr cyfraith Lladin Peniarth MS 28"))
 EXTRA["Cwm Gwaun, from above Cwm Bach - geograph.org.uk - 2979964.jpg"] = ("Christopher Hilton", "CC BY-SA 2.0", _BYSA + "2.0/",
     "Cwm Gwaun in Pembrokeshire, where the Hen Galan is still kept on 13 January", "Cwm Gwaun yn sir Benfro, lle cedwir yr Hen Galan o hyd ar 13 Ionawr")
+EXTRA["Llanerch Y Cawr - geograph.org.uk - 562733.jpg"] = ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0/",
+    "Llannerch-y-cawr, the finest longhouse of the Builth hills", "Llannerch-y-cawr, tŷ hir gorau bryniau Buallt")
+EXTRA["Portrait of Theophilus Jones (4671549).jpg"] = ("Thomas Price (Carnhuanawc), National Library of Wales", "Public domain", _PD,
+    "Theophilus Jones, drawn by his young friend Thomas Price a short time before his death", "Theophilus Jones, wedi’i dynnu gan ei gyfaill ifanc Thomas Price ychydig cyn ei farw")
+PAGE["person-theophilus-jones.html"] = "c:Portrait of Theophilus Jones (4671549).jpg@50% 25%"

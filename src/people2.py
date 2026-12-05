@@ -7,7 +7,7 @@ import arthur_circle as _AC, sixth_century as _SC
 import christianity as _CH  # Brân Fendigaid and King Lleurwg (src/christianity.py)
 import mac as _MAC  # John Jenkins and Dennis Coslett (src/mac.py)
 import princes as _PRN  # the kings and princes of Wales (src/princes.py)
-import mabinogi_people as _MBP  # the people of the Mabinogi and those who kept the tales (src/mabinogi_people.py)
+import mabinogi_people as _MBP  # the people of the Mabinogi and those who kept the stories (src/mabinogi_people.py)
 import writers as _WRT  # the writers who recorded early Wales (src/writers.py)
 import hen_ogledd as _HO  # the Men of the North (src/hen_ogledd.py)
 
@@ -82,6 +82,8 @@ import people2v as _V
 ALL = ALL + _V.PEOPLE  # poets of the north, Dictionary research of 4 December 2026 (src/people2v.py)
 import people2u as _U
 ALL = ALL + _U.PEOPLE  # Gwilym Hiraethog, Taliesin ab Iolo, Maria Jane Williams, Dictionary research of 4 December 2026 (src/people2u.py)
+import people2t as _T
+ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 December 2026 (src/people2t.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]
@@ -97,6 +99,7 @@ FIELDS = [
  ("science", "Science, medicine and invention", "Gwyddoniaeth, meddygaeth a dyfeisio"),
  ("explore", "Explorers and adventurers", "Fforwyr ac anturiaethwyr"),
  ("heroes", "Folk heroes", "Arwyr gwerin"),
+ ("mabinogi", "Heroes of the Mabinogi", "Arwyr y Mabinogi"),
  ("politics", "Politics and campaigns", "Gwleidyddiaeth ac ymgyrchu"),
  ("enterprise", "Industry and enterprise", "Diwydiant a menter"),
  ("art", "Art and design", "Celf a chynllunio"),
@@ -104,6 +107,15 @@ FIELDS = [
  ("stage", "Stage and screen", "Llwyfan a sgrin"),
  ("sport", "Sport", "Chwaraeon"),
 ]
+
+# Extra groups a person belongs to as well as their own field (Ifan, 4 Dec 2026): nobody leaves their own field or age.
+# "Heroes of the Mabinogi": the people of the Four Branches (src/mabinogi_people.py GROUPS, first four).
+EXTRA = {"mabinogi": [s for _, _, ids in _MBP.GROUPS[:4] for s in ids if s not in ("caratacus", "caswallon")]}
+EXTRA["mabinogi"] = list(dict.fromkeys(EXTRA["mabinogi"]))
+EXTRA_OF = {}
+for _k, _ids in EXTRA.items():
+    for _s in _ids:
+        EXTRA_OF.setdefault(_s, []).append(_k)
 
 FIELD = {p["id"]: p["f"] for p in ALL}
 FIELD.update({

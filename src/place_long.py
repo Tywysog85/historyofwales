@@ -52,6 +52,10 @@ HILLFORTS = ("mynydd_y_gaer",)
 for _c in HILLFORTS:
     FILES.append(importlib.import_module("place_long_hillfort_" + _c))
 
+# The universities and colleges of Wales (Ifan, 4 December 2026), one file per college: place_long_uni_<id>.py (src/unis.py)
+import unis as _UNIS
+FILES += _UNIS.MODS
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in getattr(_m, "LONG", {}).items():

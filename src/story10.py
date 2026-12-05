@@ -75,7 +75,7 @@ STEPS = [
   [("person-llywelyn-ap-gruffudd.html", "Llywelyn ap Gruffudd", "Llywelyn ap Gruffudd")]),
  ("c1284", "1282 – 1400", "After Cilmeri", "Wedi Cilmeri",
   ["Llywelyn, the last prince, fell at Cilmeri in December 1282. His brother Dafydd fought on as Prince of Wales until he was captured in June 1283. Edward I built a ring of great castles to hold the north, and his son was made Prince of Wales.",
-   "But the Welsh lived on in their language and their poetry. Dafydd ap Gwilym wrote some of the finest poems in Europe, and the great books of Welsh tales were copied out."],
+   "But the Welsh lived on in their language and their poetry. Dafydd ap Gwilym wrote some of the finest poems in Europe, and the great books of Welsh stories were copied out."],
   ["Syrthiodd Llywelyn, y tywysog olaf, yng Nghilmeri ym mis Rhagfyr 1282. Brwydrodd ei frawd Dafydd ymlaen fel Tywysog Cymru nes ei ddal ym mis Mehefin 1283. Cododd Edward I gylch o gestyll mawr i ddal y gogledd, a gwnaed ei fab yn Dywysog Cymru.",
    "Ond parhaodd y Cymry yn eu hiaith a’u barddoniaeth. Canodd Dafydd ap Gwilym rai o gerddi gorau Ewrop, a chopïwyd llyfrau mawr y chwedlau Cymraeg."],
   [("place-cilmeri.html", "Cilmeri", "Cilmeri"), ("story-castles.html", "Why so many castles?", "Pam cymaint o gestyll?")]),

@@ -1,7 +1,7 @@
 """The fuller event pages of Tudor and Stuart Wales (age "tudor": from Harri Tudur's landing at Dale to the Welsh
 Tract in Pennsylvania, 1485–1682): see src/event_long.py for the format.
 Every source in CITES was opened and read before it went in (EDITORIAL.md, "Sources beside the claims").
-Kings are kings and princes are princes. Where only Welsh tradition tells a thing (Madog's voyage, the tales of Twm
+Kings are kings and princes are princes. Where only Welsh tradition tells a thing (Madog's voyage, the stories of Twm
 Siôn Cati), it is told as "Welsh tradition holds".
 """
 from refs import P, B, W, JOHN_DAVIES, LAND_OF_MY_FATHERS, CADW
@@ -180,7 +180,7 @@ CITES.update({
         "Robert_Recorde"),
     "tu-twm-wiki": _wiki(
         "Twm Siôn Cati",
-        "Thomas Jones was born at Porth y Ffynnon near Tregaron, in August 1532 by the record of John Dee; he fled to Geneva in 1557 and was “pardoned of his offences in 1559”; a bard whose manuscripts begin about 1570, he helped George Owen, Lewys Dwnn and “the officers of the Heralds College” with the pedigrees of Welsh families, and his manuscripts are at the National Library; in 1607 he married Joan, widow of Thomas Williams of Ystrad-ffin; he died in 1609; the tales make him a trickster who robbed the rich and helped the poor, “The Welsh Robin Hood”, with a cave at Ystrad-ffin near Rhandir-mwyn; T. J. Llewelyn Prichard’s novel of his adventures came out in 1828.",
+        "Thomas Jones was born at Porth y Ffynnon near Tregaron, in August 1532 by the record of John Dee; he fled to Geneva in 1557 and was “pardoned of his offences in 1559”; a bard whose manuscripts begin about 1570, he helped George Owen, Lewys Dwnn and “the officers of the Heralds College” with the pedigrees of Welsh families, and his manuscripts are at the National Library; in 1607 he married Joan, widow of Thomas Williams of Ystrad-ffin; he died in 1609; the stories make him a trickster who robbed the rich and helped the poor, “The Welsh Robin Hood”, with a cave at Ystrad-ffin near Rhandir-mwyn; T. J. Llewelyn Prichard’s novel of his adventures came out in 1828.",
         "Ganed Thomas Jones ym Mhorth y Ffynnon ger Tregaron, ym mis Awst 1532 yn ôl cofnod John Dee; ffodd i Genefa yn 1557 a chafodd bardwn am ei droseddau yn 1559; bardd y mae ei lawysgrifau’n dechrau tua 1570, helpodd George Owen, Lewys Dwnn a swyddogion Coleg yr Herodron gydag achau teuluoedd Cymru, ac mae ei lawysgrifau yn y Llyfrgell Genedlaethol; yn 1607 priododd Joan, gweddw Thomas Williams o Ystrad-ffin; bu farw yn 1609; yn y chwedlau mae’n gnaf a ddygai oddi ar y cyfoethog a helpu’r tlawd, “Robin Hood Cymru”, gydag ogof yn Ystrad-ffin ger Rhandir-mwyn; cyhoeddwyd nofel T. J. Llewelyn Prichard am ei anturiaethau yn 1828.",
         "Twm_Siôn_Cati"),
     "tu-bible-wiki": _wiki(

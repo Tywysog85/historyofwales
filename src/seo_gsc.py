@@ -16,7 +16,7 @@ T = {   # English search titles
     "story-male-voice-choirs.html": "Welsh Male Voice Choirs: History from Caradog's Côr Mawr to Treorchy",
     "story-calennig.html": "Calennig: the Welsh New Year Tradition, Songs and Hen Galan in Cwm Gwaun",
     "story-latin-lawbooks.html": "The Latin Lawbooks of Wales: the Laws of Hywel Dda in Latin, Peniarth 28",
-    "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd and the Edwardian Conquest of Wales (1258–1284)",
+    "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd and the Fight for Wales (1258–1284)",
     "story-welsh-and-hebrew.html": "Welsh and Hebrew Words: John Davies, Charles Edwards and Henry Rowlands",
     "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1536 and 1543: How Wales Lost Its Law",
     "event-tonypandy-riots.html": "Tonypandy Riots 1910: the Rhondda Miners Who Stood Firm",
@@ -146,7 +146,7 @@ TC = {   # Welsh search titles (the name people type first)
     "story-male-voice-choirs.html": "Corau Meibion Cymru: Hanes o Gôr Mawr Caradog i Dreorci",
     "story-calennig.html": "Calennig: Traddodiad y Flwyddyn Newydd a’r Hen Galan yng Nghwm Gwaun",
     "story-latin-lawbooks.html": "Llyfrau Cyfraith Lladin Cymru: Cyfraith Hywel Dda yn Lladin",
-    "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd a Choncwest Edwardaidd Cymru (1258–1284)",
+    "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd a’r Frwydr dros Gymru (1258–1284)",
     "story-welsh-and-hebrew.html": "Geiriau Cymraeg a Hebraeg: John Davies, Charles Edwards a Henry Rowlands",
     "story-laws-in-wales-acts.html": "Y Deddfau Uno 1536 a 1543: sut collodd Cymru ei chyfraith",
     "town-port-eynon.html": "Port Eynon (Porth Einon), Gŵyr: hanes y pentref",
@@ -1251,3 +1251,13 @@ T.update(T20); D.update(D20)
 T21 = {"story-coins.html": "Ancient Coins in Wales: British Gold, Roman Hoards, Hywel’s Penny"}
 D21 = {"story-coins.html": "Ancient coins found in Wales: the gold staters of the Britons, Roman hoards, Carausius and Allectus, and the one silver penny struck for Hywel Dda."}
 T.update(T21); D.update(D21)
+# Port Eynon: shown at position 5 with no clicks (Search Console, 4 Dec 2026)
+T22 = {"town-port-eynon.html": "Port Eynon, Gower: Smugglers, Culver Hole and the Salt House"}
+D22 = {"town-port-eynon.html": "John Lucas’s Salt House and its smugglers’ tales, with eight excise men watching the bay; Culver Hole, a medieval dovecote in the cliff; the 1916 lifeboat storm."}
+TC22 = {"town-port-eynon.html": "Port Eynon, Gŵyr: Smyglwyr, Culver Hole a’r Tŷ Halen"}
+DC22 = {"town-port-eynon.html": "Tŷ Halen John Lucas a straeon y smyglwyr, gydag wyth swyddog tollau’n gwylio’r bae; Culver Hole, colomendy canoloesol yn y clogwyn; a storm bad achub 1916. Hanes Porth Einon."}
+T.update(T22); D.update(D22); TC.update(TC22); DC.update(DC22)
+# Wallace: Bing position 8 with many showings and no clicks (4 Dec 2026)
+T23 = {"person-alfred-russel-wallace.html": "Alfred Russel Wallace: The Welshman Who Found Evolution"}
+D23 = {"person-alfred-russel-wallace.html": "Born at Usk in 1823, Wallace learnt his science in the Welsh hills, found natural selection on his own in the Malay islands, and was read beside Darwin in 1858."}
+T.update(T23); D.update(D23)
