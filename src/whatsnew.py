@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Dinefwr Castle in 3D, Rebuilt as It Stood in 1257", "Castell Dinefwr mewn 3D, wedi’i Ailadeiladu fel yr Oedd yn 1257",
+     "My 3D Dinefwr has been rebuilt in light grey stone, with a taller sloping base on the great round keep, stone steps up to the wall walk, the Tywi winding through its meadows, and a new stop looking west towards Coed Llathen and Cymerau, where the men of Deheubarth destroyed Stephen Bauzan’s army in June 1257.",
+     "Mae fy Ninefwr 3D wedi’i ailadeiladu mewn carreg lwyd olau, gyda sylfaen oleddf uwch i’r gorthwr crwn mawr, grisiau cerrig i rodfa’r mur, afon Tywi’n ymdroelli drwy ei dolydd, ac arhosfan newydd yn edrych i’r gorllewin tua Choed Llathen a Chymerau, lle dinistriodd gwŷr Deheubarth fyddin Stephen Bauzan ym Mehefin 1257.",
+     "place-dinefwr.html"),
     ("2026-12-05", "Five More Long Reads Told in Full: the Drovers, the Silver Mines and the Welsh Regiments", "Pum Erthygl Arall yn Llawn: y Porthmyn, y Mwynfeydd Arian a’r Catrodau Cymreig",
      "The cattle shod at the ciwing forges and the drovers’ cairns of Tri Chrugiau on Epynt; Owain Lawgoch asleep in his cave; the last drovers and the Drovers Arms; Dafydd Jones of Caeo and the Black Ox Bank; the Banc Tynddol sun-disc and Bushell’s silver badges; and the Welsh Guards speaking Cymraeg on the wireless at Cassino.",
      "Y gwartheg a bedolwyd yn yr efeiliau ciwio a charneddau’r porthmyn ar Dri Chrugiau ar Epynt; Owain Lawgoch yn cysgu yn ei ogof; y porthmyn olaf a’r Drovers Arms; Dafydd Jones o Gaeo a Banc yr Eidion Du; disg haul Banc Tynddol a bathodynnau arian Bushell; a’r Gwarchodlu Cymreig yn siarad Cymraeg ar y radio yn Cassino.",
