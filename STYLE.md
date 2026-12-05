@@ -55,6 +55,7 @@ The gap between home page sections is one setting, `--home-gap` near the end of 
 - The opening screen is a moving 3D scene: sky, mountains, castle and dragon (see "The opening screen" in `SKILLS.md`).
 - **No Pause button** (Ifan, 13 November 2026). Old phones and slow connections get a still picture instead, and visitors who ask their device for reduced motion get no animation.
 - Content must never depend on a script or an animation: anything that fades in is shown anyway if the script has not started.
+- **Every 3D box** says "Best Viewed on a PC in Full Screen" (Cymraeg: "Gorau ar Gyfrifiadur ar Sgrin Gyfan") above the size line (Ifan, 3 and 5 December 2026; `src/recon3d.py`).
 
 ## Both languages
 
