@@ -1,4 +1,4 @@
-"""The Golden Age They Call The Dark Ages: The Age of the Saints, AD 400–1000, a ten-minute long read
+"""Wales in the Dark Ages: The Golden Age of the Saints, AD 400–1000, a ten-minute long read
 (story-golden-age.html, /en/long-reads/golden-age, /cy/erthyglau/yr-oes-aur). Ifan's own title, 5 December 2026:
 Wales in the so-called Dark Ages was anything but dark. An overview that links to the site's own pages on each part
 (src/kings_before_rome.py reads lr_*.py).
@@ -17,8 +17,8 @@ def _c(*keys):
     return "[[cite:" + ",".join(keys) + "]]"
 
 
-TITLE = "The Golden Age They Call The Dark Ages: The Age of the Saints, AD 400–1000"
-TITLE_CY = "Yr Oes Aur a Elwir yr Oesoedd Tywyll: Oes y Seintiau, 400–1000 OC"
+TITLE = "Wales in the Dark Ages: The Golden Age of the Saints, AD 400–1000"
+TITLE_CY = "Cymru yn yr Oesoedd Tywyll: Oes Aur y Seintiau, 400–1000 OC"
 
 P_EN = [
     "Open almost any old history of Britain and you will find the six hundred years after the Romans left called the Dark Ages. The lamps of learning went out, we are told, and the island fell into a long night of war and silence. That may be how it looked from somewhere else. It is not how it looked from Wales.",
