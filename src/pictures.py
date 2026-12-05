@@ -1361,3 +1361,5 @@ EXTRA["Llanymawddwy Church - 2007-08-27.jpg"] = ("Voice of Clam", "Public domain
     "The church of Saint Tydecho at Llanymawddwy, which ab Ithel rebuilt in 1855", "Eglwys Tydecho Sant yn Llanymawddwy, a ailgododd ab Ithel yn 1855")
 EXTRA["W. Llewelyn Williams (5254833).jpg"] = ("Henry Alfred Chapman, 1912; National Library of Wales", "Public domain", _PD,
     "W. Llewelyn Williams, photographed in 1912", "W. Llewelyn Williams, tynnwyd yn 1912")
+EXTRA["Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg"] = ("Theophilus Evans; Internet Archive", "Public domain", _PD,
+    "Drych y Prif Oesoedd, in which Theophilus Evans traced the Cymry to Gomer son of Japheth", "Drych y Prif Oesoedd, lle olrheiniodd Theophilus Evans y Cymry i Gomer fab Jaffeth")

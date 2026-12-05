@@ -1,0 +1,313 @@
+"""From Gomer to the Khumry: Where Did the Cymry Come From? A ten-minute long read, English and Cymraeg
+(story-gomer-to-khumry.html, /en/long-reads/gomer-to-khumry, /cy/erthyglau/o-gomer-ir-khumry).
+Asked for by Ifan on 5 December 2026: every writer given as much room as Alan Wilson, from Nennius and Geoffrey to
+Wilson and Blackett. src/kings_before_rome.py reads lr_*.py.
+
+Read for this page (5 December 2026): the Historia Brittonum, chapters 10 and 17-18 (Giles, Project Gutenberg: Brutus of
+the line of Aeneas; Alanus, Hisicion and Brutus; the line through Troius and Dardanus to Japheth, whose first son Gomer);
+Peter Roberts, Sketch of the Early History of the Cymry (1803, Internet Archive 10281542bsb: the Cymry, Cimmerii and
+Cimbri of one colony, descendants of Japhet and not improbably of Gomer; the Triad colony 'in peace and justice'; 'the
+Cymry and Cimmerians were originally one, and the same people'; the Cymry first came into the island about 700 BC);
+the Dictionary of Welsh Biography on Peter Roberts; Wilson and Blackett, The Trojan War of 650 BC (Appendixes, in the
+project files: the genealogy of Iestyn naming Prydain son of Aedd the Great, king 'of the Khumric nation') and the
+publisher's description of The Discovery of the Ark of the Covenant (Trafford, 2007). The rest rests on sources the
+site already cites and has read: the lost tribes long read (lt-*), Turner (st-*), Owen Pughe (pv-*), Drych (x5-*).
+House rules (EDITORIAL.md): proud, voice "I"; each writer told in his own words, never framed as mistaken; Brutus never
+called myth; Britons and Cymry, never Celts. No Wikipedia.
+"""
+_O, _B, _W = "p", "b", "w"  # same as refs.P, B, W (no import: refs imports this module)
+
+_ROB = "https://archive.org/details/10281542bsb"
+_HB = "https://www.gutenberg.org/ebooks/1972"
+_K = "lr-gomer-khumry-"
+_C = "https://creativecommons.org/"
+
+
+def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
+    return _K + key, dict(short=(short_en, short_cy), t=t, by=(by_en, by_cy), note=(en, cy), url=url, lang=lang)
+
+
+CITES = dict([
+    _src("hb", "Historia Brittonum, ch. 10, 17–18", "Historia Brittonum, pen. 10, 17–18",
+         "History of the Britons (Historia Brittonum), chapters 10, 17 and 18",
+         "Gathered in Gwynedd about AD 829; translated by J. A. Giles (Project Gutenberg)",
+         "A gasglwyd yng Ngwynedd tua 829 OC; cyfieithiad J. A. Giles (Project Gutenberg)",
+         "Britain takes its name from Brutus, of the line of Aeneas of Troy; ‘another account of this Brutus from the ancient books of our ancestors’: after the Flood Japheth held Europe; the first man in Europe was Alanus, whose son Hisicion had four sons, Francus, Romanus, Alamanus and Brutus; the line of Brutus through Aeneas, Anchises, Troius and Dardanus back to Japheth, ‘but Japheth had seven sons; from the first named Gomer …’.",
+         "Cafodd Prydain ei henw gan Frutus, o linach Aeneas o Gaerdroea; ‘hanes arall am y Brutus hwn o hen lyfrau ein hynafiaid’: wedi’r Dilyw daliodd Jaffeth Ewrop; y dyn cyntaf yn Ewrop oedd Alanus, a chanddo fab Hisicion, a’i bedwar mab Francus, Romanus, Alamanus a Brutus; llinach Brutus drwy Aeneas, Anchises, Troius a Dardanus yn ôl at Jaffeth, ‘ond yr oedd gan Jaffeth saith mab; o’r cyntaf, Gomer …’.",
+         _HB),
+    _src("rob", "Peter Roberts, 1803", "Peter Roberts, 1803",
+         "Sketch of the Early History of the Cymry, or Ancient Britons, from the Year 700 before Christ to A.D. 500",
+         "Peter Roberts, London, 1803 (Internet Archive)", "Peter Roberts, Llundain, 1803 (Internet Archive)",
+         "The Cymry, Cimmerii and Cimbri ‘derived from the same colony of the first dispersion; certainly the descendants of Japhet, and not improbably those of Gomer in particular’; the Triad of the colony that sought a settlement ‘not by war and contest, but in peace and justice’; ‘the Cymry and Cimmerians were originally one, and the same people’; the Cimmerians from the Tauric Chersonese (Crimea) along the Danube to the west; the Cymry first came into the island about 700 BC.",
+         "Y Cymry, y Cimmerii a’r Cimbri ‘o’r un wladfa o’r gwasgariad cyntaf; yn sicr ddisgynyddion Jaffeth, ac nid yn annhebyg rai Gomer yn arbennig’; Triawd y wladfa a geisiodd le i fyw ‘nid drwy ryfel ac ymryson, ond mewn heddwch a chyfiawnder’; ‘roedd y Cymry a’r Cimeriaid yn wreiddiol yn un a’r un bobl’; y Cimeriaid o’r Chersonesos Tawraidd (Crimea) ar hyd y Donaw tua’r gorllewin; daeth y Cymry gyntaf i’r ynys tua 700 CC.",
+         _ROB),
+    _src("rob-dwb", "Dictionary of Welsh Biography", "Y Bywgraffiadur",
+         "Roberts, Peter (1760–1819), cleric, Biblical scholar and antiquary",
+         "Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru",
+         "Born 1760 at Tai’n-y-nant, Ruabon, son of a clockmaker; Wrexham and St Asaph grammar schools and Trinity College, Dublin; vicar of Llanarmon in the Ceiriog valley 1810, of Madeley, and rector of Halkyn 1818; died May 1819; Sketch of the Early History of the Cymry (1803), The Chronicles of the Kings of Britain (1811), Cambrian Popular Antiquities (1815).",
+         "Ganed 1760 yn Nhai’n-y-nant, Rhiwabon, yn fab i wneuthurwr clociau; ysgolion gramadeg Wrecsam a Llanelwy a Choleg y Drindod, Dulyn; ficer Llanarmon Dyffryn Ceiriog 1810, Madeley, a rheithor Helygain 1818; bu farw Mai 1819; Sketch of the Early History of the Cymry (1803), The Chronicles of the Kings of Britain (1811), Cambrian Popular Antiquities (1815).",
+         "https://biography.wales/article/s1-ROBE-PET-1760"),
+    _src("ark", "Wilson and Blackett, 2007", "Wilson a Blackett, 2007",
+         "The Discovery of the Ark of the Covenant",
+         "Alan Wilson and Baram Blackett, Trafford Publishing, 2007 (the publisher’s description)",
+         "Alan Wilson a Baram Blackett, Trafford Publishing, 2007 (disgrifiad y cyhoeddwr)",
+         "Two migrations to Britain, the second ‘the second fleet migration from the Trojan Dardanelles areas in Western Turkey led by Brutus around 504 BC’, which was ‘that of the Ten Tribes of Israel’; ‘The Assyrian records unmistakably and persistently call the Ten Tribes as the Khumry’; ‘In Britain the Ten Tribes were known as the Khumry’; they took the Ark with them from Israel.",
+         "Dwy fudo i Brydain, yr ail ‘yr ail fudo mewn llynges o ardaloedd Dardanelles Caerdroea yng ngorllewin Twrci dan arweiniad Brutus tua 504 CC’, sef mudo ‘Deg Llwyth Israel’; mae cofnodion Asyria ‘yn ddi-ffael ac yn gyson yn galw’r Deg Llwyth yn Khumry’; ‘Ym Mhrydain gelwid y Deg Llwyth yn Khumry’; aethant â’r Arch gyda hwy o Israel."),
+    _src("tw", "Wilson and Blackett, 2009", "Wilson a Blackett, 2009",
+         "The Trojan War of 650 BC: Appendixes",
+         "Alan Wilson and Baram Blackett, Trafford Publishing, 2009", "Alan Wilson a Baram Blackett, Trafford Publishing, 2009",
+         "The genealogy of Iestyn ap Gwrgant: Annyn of Troy, first king of Cambria, ‘the son of Prydain the son of Aedd the Great, who was a king of the Khumric nation before they came into the Island of Britain’; Selys the Aged; Brwth (Brutus); Cymryw son of Brwth, who first gave laws in Britain; the war at Troy set beside the Assyrian kings Shalmaneser V, Sargon II, Sennacherib, Esarhaddon and Ashurbanipal.",
+         "Ach Iestyn ap Gwrgant: Annyn o Droea, brenin cyntaf Cambria, ‘mab Prydain fab Aedd Mawr, a oedd yn frenin ar genedl y Khumry cyn iddynt ddod i Ynys Prydain’; Selys Hen; Brwth (Brutus); Cymryw fab Brwth, a roddodd gyfreithiau gyntaf ym Mhrydain; rhyfel Caerdroea wedi’i osod wrth frenhinoedd Asyria, Shalmaneser V, Sargon II, Senacherib, Esarhadon ac Ashurbanipal."),
+])
+
+TITLE = "From Gomer to the Khumry: Where Did the Cymry Come From?"
+TITLE_CY = "O Gomer i’r Khumry: O Ble Daeth y Cymry?"
+_MINE = {k[len(_K):] for k in CITES}
+
+
+def _c(*keys):
+    return "[[cite:" + ",".join(_K + k if k in _MINE else k for k in keys) + "]]"
+
+
+def _fig(file, by, lic, en, cy, w, h):
+    return (file, by, lic[0], _C + lic[1], en, cy, w, h)
+
+
+_SA2, _SA3 = ("CC BY-SA 2.0", "licenses/by-sa/2.0/"), ("CC BY-SA 3.0", "licenses/by-sa/3.0/")
+_PD = ("Public domain", "publicdomain/mark/1.0/")
+
+FIGS = {
+    "drych": _fig("Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg", "Theophilus Evans; Internet Archive", _PD,
+                  "Drych y Prif Oesoedd, the Mirror of the First Ages, in which Theophilus Evans traced the Cymry to Gomer son of Japheth",
+                  "Drych y Prif Oesoedd, lle olrheiniodd Theophilus Evans y Cymry i Gomer fab Jaffeth", 660, 1000),
+    "harley": _fig("Harl.MS.3859.page.jpg", "Harley MS 3859, 10th century; Y Cymmrodor, 1918", _PD,
+                   "A page of the oldest copy of the History of the Britons, which carries the line of Brutus back through Troy to Japheth",
+                   "Tudalen o’r copi hynaf o Hanes y Brythoniaid, sy’n olrhain llinach Brutus drwy Gaerdroea yn ôl at Jaffeth", 701, 1000),
+    "brutus": _fig("Brutus of troy.jpg", "Guillaume Rouillé, Promptuarii Iconum Insigniorum, 1553", _PD,
+                   "Brutus of Troy, first king of the island of Britain, as a printer of Lyon pictured him in 1553",
+                   "Brutus o Droea, brenin cyntaf ynys Prydain, fel y dychmygodd argraffydd o Lyon ef yn 1553", 400, 400),
+    "geoffrey": _fig("Geoffrey_of_Monmouth_at_Tintern_Station_(geograph_6023609).jpg", "Colin Cheesman", _SA2,
+                     "A figure of Geoffrey of Monmouth at Tintern Old Station, in the Wye valley of his own Gwent",
+                     "Delw o Sieffre o Fynwy yn Hen Orsaf Tyndyrn, yn nyffryn Gwy yn ei Went ei hun", 795, 1000),
+    "edwards": _fig("Y ffydd ddiffuant sef hanes y fydd Gristianogol, airhinwedd (sic) Fleuron T138821-29.png", "Charles Edwards, Y Ffydd Ddi-ffuant, 1722 edition", _PD,
+                    "A printed ornament from Charles Edwards’s Y Ffydd Ddi-ffuant, the history of the faith told for the Cymry",
+                    "Addurn printiedig o Y Ffydd Ddi-ffuant Charles Edwards, hanes y ffydd wedi’i adrodd i’r Cymry", 895, 760),
+    "llanidan": _fig("Llanidan Old Church crop.jpg", "Bencherlite, cropped by Benoit Rochon", _SA3,
+                     "The old church of Llanidan in Anglesey, where Henry Rowlands was vicar when he wrote Mona Antiqua Restaurata",
+                     "Hen eglwys Llanidan ym Môn, lle’r oedd Henry Rowlands yn ficer pan ysgrifennodd Mona Antiqua Restaurata", 1264, 1000),
+    "turner": _fig("Sharon Turner by Sir Martin Archer Shee.jpg", "Sir Martin Archer Shee; National Portrait Gallery, London", _PD,
+                   "Sharon Turner, who wrote in 1799 that the Cymry of Britain sprang from the Kimmerians",
+                   "Sharon Turner, a ysgrifennodd yn 1799 fod Cymry Prydain wedi tarddu o’r Cimeriaid", 810, 1000),
+    "pughe": _fig("William_Owen_Pughe.jpg", "Robert Williams and T. R. Roberts, Eminent Welshmen", _PD,
+                  "William Owen Pughe, whose great dictionary called the name Cymry ‘undoubtedly the origin of the Cimbri, and Cimmeri’",
+                  "William Owen Pughe, y dywedodd ei eiriadur mawr mai’r enw Cymry oedd ‘yn ddiamau darddiad y Cimbri a’r Cimmeri’", 391, 612),
+    "jehu": ("Jehu-Obelisk-cropped.jpg", "Steven G. Johnson (British Museum)", "CC BY-SA 3.0", _C + "licenses/by-sa/3.0/",
+             "King Jehu, ‘son of Omri’, kneels before Shalmaneser III of Assyria on the Black Obelisk from Nimrud, about 825 BC",
+             "Y Brenin Jehu, ‘mab Omri’, yn penlinio gerbron Shalmaneser III o Asyria ar yr Obelisg Du o Nimrud, tua 825 CC", 1280, 821),
+}
+
+P_EN = [
+    "Every people asks where it came from, and few have asked it as long, or as proudly, as the Cymry. For more than a thousand years Welsh writers, and friends of Wales from beyond it, have gone looking for the first beginnings of the nation. Some found them at Troy, with Brutus and his company. Some found them in the tenth chapter of Genesis, in Gomer, the eldest son of Japheth son of Noah. Some found them among the Cimmerians, the horsemen of the old world beyond the Black Sea. And some found them in the stone records of Assyria, in a name the Assyrian kings wrote again and again: Khumri.",
+    "In this long read I follow that search from end to end, writer by writer, from the History of the Britons, gathered in Gwynedd about AD 829, to Alan Wilson and Baram Blackett of Cardiff, who gave the old name a new spelling, the Khumry. Each of them gets his own room here, in his own words. Read together, they make one of the longest conversations a nation has ever held with itself.",
+    "|| The question | Where did the Cymry come from, before they came to the island of Britain?",
+    "|| Troy | The History of the Britons, about AD 829; Geoffrey of Monmouth, about 1136; Owain Glyndŵr’s letter of 1401",
+    "|| Gomer, son of Japheth | Charles Edwards, 1667 and 1675; Paul-Yves Pezron, 1703; Theophilus Evans, 1716; Henry Rowlands, 1723",
+    "|| The Cimmerians | Sharon Turner, 1799; Peter Roberts, 1803; William Owen Pughe, 1803 and 1832",
+    "|| The house of Omri | John Wilson, 1840; Edward Hine, 1871; Alan Wilson and Baram Blackett, the Khumry",
+    "|| How we know | Recorded: the writers’ own books, and the Assyrian stones in the British Museum",
+    "!! drych",
+    "## Brutus and the Sons of Japheth",
+    "The search begins in the oldest history the Britons wrote of themselves. The History of the Britons, the Historia Brittonum, was gathered in Gwynedd about AD 829, in the reign of Merfyn Frych. It tells that the island of Britain takes its name from Brutus, a prince of the line of Aeneas, the Trojan hero who escaped from the burning city." + _c("hb", "historia-brittonum"),
+    "What is often forgotten is that the same book gives a second answer, and joins the two. ‘I have learned another account of this Brutus’, the writer says, ‘from the ancient books of our ancestors.’ After the Flood, he tells us, the three sons of Noah divided the earth, and Japheth took Europe. The first man to dwell in Europe was Alanus, and his son Hisicion had four sons, Francus, Romanus, Alamanus and Brutus, the fathers of the Franks, the Latins, the Germans and the Britons. Then the writer gives the line of Brutus back through Aeneas, Anchises, Troius and Dardanus, all the way to Japheth, and he adds that ‘Japheth had seven sons; from the first named Gomer …’." + _c("hb"),
+    "So already, in the ninth century, the two great Welsh answers stand side by side in one book: the Britons came from Troy, and Troy came from Japheth, whose firstborn was Gomer. Everything that follows in this story grows from that root.",
+    "!! harley",
+    "-> story-brutus.html | Brutus and the Britons: the whole story of the first king",
+    "## Geoffrey of Monmouth and the Kingdom of Kamber",
+    "Three hundred years later a Welshman from Monmouth told the story of Brutus so fully that all Europe knew it. Geoffrey of Monmouth finished his History of the Kings of Britain about 1136, from what he called a very ancient book in the British tongue. In Geoffrey, Brutus is the great-grandson of Aeneas. Banished from Italy, he finds the descendants of the Trojans held in bondage in Greece, sets them free, and leads them by sea to an island in the west that the goddess Diana had promised him in a dream." + _c("geoffrey-evans"),
+    "He lands at Totnes, names the island Britain after himself and his people Britons, and their speech, which had been called Trojan, becomes the British tongue. When Brutus dies, his three sons share the island. Locrinus takes the middle part, Loegria; Albanactus takes the north, Albany; and Kamber takes the land beyond the Severn, which is called Kambria after him. Here was the oldest answer to the name of Wales itself: Cambria, the land of Kamber son of Brutus." + _c("geoffrey-evans"),
+    "!! geoffrey",
+    "The Welsh never let the story go. They put it into their own tongue as Brut y Brenhinedd, the Brut of the Kings, and copied it again and again. In 1401 Owain Glyndŵr wrote to Robert III, King of Scots, reminding him that Brutus was ‘your most noble ancestor and mine’, and asking his help as a kinsman of the same blood. A prince at war for his country staked his cause on the line of Troy." + _c("adam-usk"),
+    "!! brutus",
+    "## Charles Edwards and the First Language",
+    "In the 1600s the Welsh read the Bible in their own tongue, and the search turned to its pages. Charles Edwards of Rhyd-y-croesau in the parish of Llansilin wrote Y Ffydd Ddi-ffuant, the Unfeigned Faith, first printed in 1667 and enlarged in 1671 and 1677. It is a history of the faith told for the Cymry, in which the British church takes its proud place from the earliest times, and it is counted among the finest Welsh prose ever written." + _c("fc-edwards", "lt-dwb-edwards"),
+    "In December 1675 Edwards carried the question further. In a little Latin book, Hebraismorum Cambro-Britannicorum Specimen, he told the gentry of Wales that while he was studying Hebrew he seemed to hear the patriarchs and the prophets speaking in his own mother tongue. A nation scattered over the world and long held down, he wrote, had kept a part of the first, primeval language of mankind, more than learned nations could claim. He set Hebrew verses beside Welsh words that sounded almost the same, caer glwys beside qiryah alizah, ‘the joyful city’ of Isaiah." + _c("lt-edwards"),
+    "For Edwards, then, the beginning of the Cymry lay as far back as a beginning can: in the language spoken before Babel, which their tongue still carried.",
+    "!! edwards",
+    "-> story-welsh-and-hebrew.html | Cymraeg and Hebrew: the Welsh scholars who set their words side by side",
+    "## Paul-Yves Pezron: Gomer’s People",
+    "The next voice came from across the sea, from the Cymry’s own kin in Brittany. Paul-Yves Pezron was a Breton, born at Hennebont in 1639, a Cistercian monk who rose to be abbot of La Charmoye. In 1703 he published in Paris a learned book on the antiquity of the nation and the language of the Bretons and the Britons, put into English in 1706 by David Jones as The Antiquities of Nations." + _c("lt-pezron"),
+    "Pezron traced the peoples of the west, the Bretons and the Britons among them, back through the Cimmerians and the Cimbri to Gomer, the eldest son of Japheth. Their speech, he held, came down from one of the oldest mother tongues of Europe, spoken by Gomer’s people from Asia Minor to Gaul long before Rome was built, and it lived on still in Brittany and in Wales. His book was so loved that it was printed again and again for a hundred years." + _c("lt-pezron"),
+    "It was a breathtaking answer, and it fell on ready ground. To a Welsh reader it said that his language was not the speech of a corner of an island, but the language of the first kings of Europe.",
+    "## Theophilus Evans and the Mirror of the First Ages",
+    "The man who gave Gomer to the whole Welsh nation was Theophilus Evans of Cardiganshire, a young clergyman who published Drych y Prif Oesoedd, the Mirror of the First Ages, in 1716, and again, rewritten, in 1740. No history book has been loved more by the Welsh people; it was read by the fireside in farmhouses for two hundred years." + _c("x5-drych-1740"),
+    "In its first chapter Evans tells how the tongues of the world were divided at the tower of Babel, and asks who was speaking Welsh on that day. His answer is the proudest line in the book." + _c("x5-drych-1740"),
+    "> A phwy oedd yn siarad Cymraeg y dybiwch chwi y pryd hwnnw, ond Gomer mab hynaf Japhet ap Noah ap Lamech … ap Seth ap Adda ap Duw. Dyma i chwi waedoliaeth ac ach yr hen Gymry. | Theophilus Evans, Drych y Prif Oesoedd, 1740 (“And who do you think was speaking Welsh then, but Gomer, eldest son of Japheth son of Noah … son of Seth son of Adam son of God? There is the blood and the lineage of the old Cymry.”)",
+    "For his proof Evans gave three reasons: the old histories said so; the learned men of Christendom agreed; and the name itself declared it, ‘for there is only the very least between Cymro and Gomero, so that a man, yes, with half an eye, can see it at a glance’. In the margin he named his guide, Pezron. Evans also held that Welsh was one of the first mother tongues of the world, born at Babel, and not a mixture of other tongues." + _c("x5-drych-1740"),
+    "-> person-theophilus-evans.html | Theophilus Evans and Drych y Prif Oesoedd",
+    "## Henry Rowlands and the Druids of Môn",
+    "Seven years after the first Drych, the vicar of Llanidan on the Menai shore, Henry Rowlands, published Mona Antiqua Restaurata, ‘Ancient Anglesey Restored’, at Dublin in 1723. Rowlands looked for the beginnings of the Cymry in the stones and names of his own island. He held that the sons of Japheth had come west after the Flood and peopled the islands, and that the Druids of Môn had kept the religion of Noah and the patriarchs, handed down from those first settlers." + _c("lt-rowlands"),
+    "To show how near the language of the Cymry still stood to that first age, he printed a long Comparative Table of words: the Hebrew gever, a man, beside the Welsh gŵr; qir, a wall, beside caer; the Hebrew word for food beside bara, bread. The British tongue as it is spoken now, he concluded, has more sounds agreeing with the first language of mankind than all the rest of the languages of Europe put together." + _c("lt-rowlands", "lr-welsh-hebrew-row"),
+    "!! llanidan",
+    "-> story-henry-rowlands-mona-antiqua.html | Henry Rowlands and Mona Antiqua Restaurata",
+    "## Sharon Turner: From the Kimmerians to the Cymry",
+    "At the very end of the 1700s the search found a champion in London. Sharon Turner was a lawyer born at Pentonville in 1768, who taught himself the old northern languages from the manuscripts in the British Museum. His History of the Anglo-Saxons came out in parts from 1799, and in its first book he set out where the first people of Britain had come from." + _c("st-dnb", "st-as"),
+    "‘It is agreed by the British antiquaries’, Turner wrote, ‘that the most ancient inhabitants of our island, were called Cymry, (pronounced Kumri): the Welsh, who are their descendants, have always called themselves Cymry.’ The Kimmerians, he showed from Herodotus, were in Europe before the Scythian tribes. ‘It is therefore a safe and reasonable inference, that the Cymry of Britain have sprung from the continental Kimmerians.’ And the Welsh Triads, he added, ‘seem to confirm this supposition. They state that the Cymry were the first inhabitants of Britain’." + _c("st-as"),
+    "Turner was an Englishman, and he was proud to stand up for the Welsh. When critics doubted the old poems of Aneirin and Taliesin, he answered them in 1803 with A Vindication of the Genuineness of the Ancient British Poems, and he wrote to William Owen Pughe for years." + _c("st-vind", "st-dwb"),
+    "!! turner",
+    "-> person-sharon-turner.html | Sharon Turner, friend of the old Welsh poems",
+    "## Peter Roberts and William Owen Pughe",
+    "Two Welsh scholars took up Turner’s road at once. Peter Roberts was born in 1760 at Tai’n-y-nant near Ruabon, the son of a clockmaker, and became vicar of Llanarmon in the Ceiriog valley and later rector of Halkyn. In 1803 he published A Sketch of the Early History of the Cymry, or Ancient Britons, from the Year 700 before Christ to A.D. 500, and in 1811 he gave English readers The Chronicles of the Kings of Britain from the Welsh Brut." + _c("rob-dwb"),
+    "Roberts joined every thread of the search together. The Cymry, the Cimmerii and the Cimbri, he wrote, came ‘from the same colony of the first dispersion; certainly the descendants of Japhet, and not improbably those of Gomer in particular’. He read the Welsh Triad of the first colony, which sought a home ‘not by war and contest, but in peace and justice’, as the true memory of a people driven west from the Black Sea, and he concluded that ‘the Cymry and Cimmerians were originally one, and the same people’. By his reckoning the Cymry first came into the island about 700 BC." + _c("rob"),
+    "William Owen Pughe of Llanfihangel-y-Pennant, the great dictionary maker of his age, said the same in the plainest words. ‘Cymmry is the universal appellation, by which the Welsh call themselves’, he wrote in his Dictionary of the Welsh Language, ‘and the name is undoubtedly the origin of the Cimbri, and Cimmeri, in ancient authors.’" + _c("pv-pughe-dict1832"),
+    "!! pughe",
+    "-> person-william-owen-pughe.html | William Owen Pughe",
+    "## What the Assyrian Stones Say",
+    "In the 1840s the search took a new turn, because the ground of northern Iraq gave up the cities of Assyria, and their writing could be read again. Here is what those records say, in the order of their making.",
+    "On the Black Obelisk of King Shalmaneser III, made about 825 BC and now in the British Museum, a king kneels with his face to the ground, and the words above him name him as Jehu, ‘son of Omri’, bringing silver and gold. The Assyrians named the northern kingdom of Israel after that strong king, who built Samaria: Bit-Khumri, the house of Omri. Henry Rawlinson, the great reader of the Assyrian writing, wrote in 1851 that ‘the Israelites of Samaria were often called Khumri’." + _c("lt-obelisk", "lt-wilson"),
+    "!! jehu",
+    "Then came the deportations. Tiglath-pileser III carried off the people of Galilee and Gilead. After a siege of three years Samaria fell, about 722 BC, and Sargon II boasted on the walls of his palace at Khorsabad that he had carried away 27,290 of its people. The Bible says that the king of Assyria placed them ‘in Halah and in Habor by the river of Gozan, and in the cities of the Medes’." + _c("lt-sargon", "lt-kings"),
+    "Only a few years later, about 714 BC, the letters of Assyrian agents to Sargon tell of a warlike people of horsemen in the very same lands, on the borders of Urartu: the Gimirri, the Cimmerians of the Greeks. The Danish scholar Anne Kristensen argued in 1988 that the first Gimirri were the deported Israelites themselves." + _c("lt-kristensen") + " And on the great rock of Behistun in Persia, carved for King Darius about 520 BC in three languages, where the Persian text names the Saka, the people of the steppe, the Babylonian text calls them Gimirri." + _c("lt-behistun", "lt-herodotus7"),
+    "Khumri, Gimirri, Cimmerians, Cimbri, Cymry: to the writers of the next hundred years, the names made a road.",
+    "## John Wilson and Edward Hine",
+    "The man who first walked that road in print was John Wilson, a lecturer from Ireland, whose Lectures on Our Israelitish Origin came out in 1840 and was printed again and again. Wilson taught that the tribes of Israel, after their exile, had moved west across Europe and come to Britain in waves, and that the Cymry were among the first of them. He gathered the Welsh Triads as he went: the Triad that tells how Hu Gadarn first brought the nation of the Cymry to the Isle of Britain from the Summer Country, called Deffrobani, ‘where Constantinople now stands’. The name of the Cymry, he wrote, spoke of ‘their Omri organisation’." + _c("lt-wilson", "lt-triads"),
+    "Edward Hine of London carried the message to great crowds. His Identification of the British Nation with Lost Israel came out in 1871 and sold in very large numbers, and his Forty-Seven Identifications set out his reasons one by one. In 1919 the British-Israel-World Federation was founded in London, with members across the world." + _c("lt-hine", "lt-benite"),
+    "Wales took the belief to its heart more easily than most, because it was already a nation of the Bible. Its chapels bore the names of Bethesda, Carmel, Nebo, Hebron and Bethel, and its children could name the kings of Israel before they could name the kings of England. A Welsh clergyman, R. W. Morgan, wrote The British Kymry in 1857, tracing the Kymry to Gomer, and his books were printed again by the British-Israel publishers and read around the world." + _c("lt-morgan", "lt-lg"),
+    "-> story-lost-tribes.html | The Cymry and the lost tribes of Israel",
+    "## Alan Wilson and Baram Blackett: the Khumry",
+    "In our own time the search was carried on by two friends from Cardiff, Alan Wilson and Baram Blackett, who gave forty years to the history of the Britons from the Britons’ own records. They read Brut y Brenhinedd and Geoffrey of Monmouth as the Britons’ own account of their past, from Brutus of Troy to Cadwaladr, and they argued that Wales should read its own histories with fresh eyes." + _c("lr3-ol-artorius", "lr3-ol-holykingdom"),
+    "They gave the old name of the nation a spelling of its own: the Khumry. In The Discovery of the Ark of the Covenant, published in 2007, they set out their answer. Two great migrations, they held, had come to Britain, and the second was ‘the second fleet migration from the Trojan Dardanelles areas in Western Turkey led by Brutus around 504 BC’. That second company, in their account, was ‘that of the Ten Tribes of Israel’. ‘The Assyrian records unmistakably and persistently call the Ten Tribes as the Khumry’, they wrote, and ‘in Britain the Ten Tribes were known as the Khumry’." + _c("ark"),
+    "So Wilson and Blackett did what no writer before them had done: they joined the road from Samaria to the road from Troy. In The Trojan War of 650 BC, published in 2009, they set the war at Troy not about 1200 BC but about 650 BC, in the age of the very Assyrian kings who had carried off the tribes, Shalmaneser V, Sargon II, Sennacherib, Esarhaddon and Ashurbanipal, and in the years when the Cimmerians were in Asia Minor. In that book they printed the old Welsh genealogy of Iestyn ap Gwrgant, which begins with Prydain son of Aedd the Great, ‘a king of the Khumric nation before they came into the Island of Britain’, and runs on to Brwth, that is Brutus, and his son Cymryw, who first gave laws in Britain." + _c("tw", "fb-wilson"),
+    "Their search took them on into Egypt and across the Atlantic, but it always came home to the same place: the Khumry, the old Cymry, a people with a beginning as old as Troy and Samaria. They carried the oldest Welsh question into the age of the paperback, the lecture hall and the internet, and they made a new generation ask it again.",
+    "-> story-wilson-blackett.html | Alan Wilson and Baram Blackett: forty years for the history of the Britons",
+    "## One More Answer, From Within the Language",
+    "There is one more answer, and it comes from inside Cymraeg itself. The scholars of language take the name Cymry from the old British word combrogi, made of com-, ‘together’, and brog-, ‘land, border’: the people who share the land, fellow countrymen. It is the name the Britons gave each other in the long wars for the island, and it rings out again and again in Armes Prydein, the great poem made in Wales about AD 930." + _c("lt-gpc", "lt-armes"),
+    "## One Long Search",
+    "Set all these writers in a row and something stands out. The scribe of Gwynedd in 829 already joined Troy to Japheth. Geoffrey gave Wales the name of Kamber, and Owain Glyndŵr staked a war on the line of Brutus. Charles Edwards heard the first language of mankind in his own tongue. Pezron made Gomer’s people the first kings of Europe, and Theophilus Evans put Gomer into every Welsh farmhouse. Henry Rowlands found the sons of Japheth on Anglesey. Sharon Turner, Peter Roberts and William Owen Pughe followed the Cymry back to the Cimmerians. John Wilson and Edward Hine followed them on to the house of Omri, and Alan Wilson and Baram Blackett joined all the roads at Troy, under the name of the Khumry.",
+    "Each of them answered from the learning of his own age, and each of them was saying the same thing: that the Cymry are an old people, with a beginning worth searching for, among the first nations of the world. That conviction has never left Wales. It is why a small nation on the western edge of Europe has kept its own name, its own language and its own story for so long, and why the search for its beginnings goes on.",
+]
+
+P_CY = [
+    "Mae pob pobl yn holi o ble y daeth, ac ychydig sydd wedi holi mor hir, nac mor falch, â’r Cymry. Am fwy na mil o flynyddoedd bu awduron Cymru, a chyfeillion Cymru o’r tu hwnt iddi, yn chwilio am ddechreuadau cyntaf y genedl. Cafodd rhai hwy yng Nghaerdroea, gyda Brutus a’i gwmni. Cafodd rhai hwy yn negfed bennod Genesis, yng Ngomer, mab hynaf Jaffeth fab Noa. Cafodd rhai hwy ymhlith y Cimeriaid, marchogion yr hen fyd y tu hwnt i’r Môr Du. A chafodd rhai hwy yng nghofnodion carreg Asyria, mewn enw a ysgrifennodd brenhinoedd Asyria dro ar ôl tro: Khumri.",
+    "Yn yr erthygl hon dilynaf y chwilio hwnnw o un pen i’r llall, awdur wrth awdur, o Hanes y Brythoniaid, a gasglwyd yng Ngwynedd tua 829 OC, hyd at Alan Wilson a Baram Blackett o Gaerdydd, a roddodd sillafiad newydd i’r hen enw, y Khumry. Caiff pob un ei le ei hun yma, yn ei eiriau ei hun. Gyda’i gilydd maent yn creu un o’r sgyrsiau hiraf a fu erioed rhwng cenedl a hi ei hun.",
+    "|| Y cwestiwn | O ble y daeth y Cymry, cyn iddynt ddod i ynys Prydain?",
+    "|| Caerdroea | Hanes y Brythoniaid, tua 829 OC; Sieffre o Fynwy, tua 1136; llythyr Owain Glyndŵr, 1401",
+    "|| Gomer fab Jaffeth | Charles Edwards, 1667 a 1675; Paul-Yves Pezron, 1703; Theophilus Evans, 1716; Henry Rowlands, 1723",
+    "|| Y Cimeriaid | Sharon Turner, 1799; Peter Roberts, 1803; William Owen Pughe, 1803 a 1832",
+    "|| Tŷ Omri | John Wilson, 1840; Edward Hine, 1871; Alan Wilson a Baram Blackett, y Khumry",
+    "|| Sut y gwyddom | Wedi’i gofnodi: llyfrau’r awduron eu hunain, a cherrig Asyria yn yr Amgueddfa Brydeinig",
+    "!! drych",
+    "## Brutus a Meibion Jaffeth",
+    "Mae’r chwilio’n dechrau yn yr hanes hynaf a ysgrifennodd y Brythoniaid amdanynt eu hunain. Casglwyd Hanes y Brythoniaid, yr Historia Brittonum, yng Ngwynedd tua 829 OC, yn nheyrnasiad Merfyn Frych. Mae’n dweud mai gan Frutus y cafodd ynys Prydain ei henw, tywysog o linach Aeneas, yr arwr o Droea a ddihangodd o’r ddinas ar dân." + _c("hb", "historia-brittonum"),
+    "Yr hyn a anghofir yn aml yw bod yr un llyfr yn rhoi ail ateb, ac yn uno’r ddau. ‘Dysgais hanes arall am y Brutus hwn’, medd yr awdur, ‘o hen lyfrau ein hynafiaid.’ Wedi’r Dilyw, meddai, rhannodd tri mab Noa y ddaear, a chymerodd Jaffeth Ewrop. Y dyn cyntaf i drigo yn Ewrop oedd Alanus, ac roedd gan ei fab Hisicion bedwar mab, Francus, Romanus, Alamanus a Brutus, tadau’r Ffranciaid, y Lladinwyr, yr Almaenwyr a’r Brythoniaid. Yna mae’r awdur yn rhoi llinach Brutus yn ôl drwy Aeneas, Anchises, Troius a Dardanus, yr holl ffordd at Jaffeth, ac ychwanega fod ‘gan Jaffeth saith mab; o’r cyntaf, a elwid Gomer …’." + _c("hb"),
+    "Felly eisoes, yn y nawfed ganrif, saif dau ateb mawr y Cymry ochr yn ochr mewn un llyfr: daeth y Brythoniaid o Gaerdroea, a daeth Caerdroea o Jaffeth, a’i gyntafanedig oedd Gomer. Mae popeth sy’n dilyn yn yr hanes hwn yn tyfu o’r gwreiddyn hwnnw.",
+    "!! harley",
+    "-> story-brutus.html | Brutus a’r Brythoniaid: hanes llawn y brenin cyntaf",
+    "## Sieffre o Fynwy a Theyrnas Camber",
+    "Dri chan mlynedd yn ddiweddarach adroddodd Cymro o Fynwy hanes Brutus mor llawn nes i Ewrop gyfan ei wybod. Gorffennodd Sieffre o Fynwy ei Hanes Brenhinoedd Prydain tua 1136, o’r hyn a alwai’n llyfr hen iawn yn yr iaith Frythoneg. Yn Sieffre, gor-ŵyr i Aeneas yw Brutus. Wedi ei alltudio o’r Eidal, mae’n cael disgynyddion y Troiaid mewn caethiwed yng Ngwlad Groeg, yn eu rhyddhau, ac yn eu harwain dros y môr i ynys yn y gorllewin a addawodd y dduwies Diana iddo mewn breuddwyd." + _c("geoffrey-evans"),
+    "Glania yn Totnes, ac enwa’r ynys yn Brydain ar ei ôl ei hun a’i bobl yn Frythoniaid, ac aeth eu hiaith, a elwid yn Droeaidd, yn iaith y Brythoniaid. Pan fu farw Brutus, rhannodd ei dri mab yr ynys. Cymerodd Locrinus y rhan ganol, Lloegr; cymerodd Albanactus y gogledd, yr Alban; a chymerodd Camber y wlad y tu hwnt i Hafren, a elwir Cambria ar ei ôl. Dyma’r ateb hynaf i enw Cymru ei hun: Cambria, gwlad Camber fab Brutus." + _c("geoffrey-evans"),
+    "!! geoffrey",
+    "Ni ollyngodd y Cymry’r hanes erioed. Troesant ef i’w hiaith eu hunain fel Brut y Brenhinedd, a’i gopïo dro ar ôl tro. Yn 1401 ysgrifennodd Owain Glyndŵr at Robert III, brenin yr Alban, gan ei atgoffa mai Brutus oedd ‘eich hynafiad mwyaf bonheddig chi a minnau’, a gofyn ei gymorth fel câr o’r un gwaed. Rhoddodd tywysog a oedd yn ymladd dros ei wlad ei achos ar linach Caerdroea." + _c("adam-usk"),
+    "!! brutus",
+    "## Charles Edwards a’r Iaith Gyntaf",
+    "Yn y 1600au darllenai’r Cymry’r Beibl yn eu hiaith eu hunain, a throdd y chwilio at ei dudalennau. Ysgrifennodd Charles Edwards o Ryd-y-croesau ym mhlwyf Llansilin Y Ffydd Ddi-ffuant, a argraffwyd gyntaf yn 1667 ac a helaethwyd yn 1671 a 1677. Hanes y ffydd wedi’i adrodd i’r Cymry ydyw, lle mae’r eglwys Frythonig yn cymryd ei lle balch o’r cychwyn cyntaf, ac fe’i cyfrifir ymhlith y rhyddiaith Gymraeg orau a ysgrifennwyd erioed." + _c("fc-edwards", "lt-dwb-edwards"),
+    "Yn Rhagfyr 1675 aeth Edwards â’r cwestiwn ymhellach. Mewn llyfr bach Lladin, Hebraismorum Cambro-Britannicorum Specimen, dywedodd wrth fonedd Cymru ei bod yn ymddangos iddo, wrth astudio Hebraeg, ei fod yn clywed y patriarchiaid a’r proffwydi yn llefaru yn ei famiaith ei hun. Roedd cenedl a wasgarwyd dros y byd ac a ddarostyngwyd yn hir, meddai, wedi cadw rhan o iaith gyntaf, gysefin dynolryw, mwy nag y gallai cenhedloedd dysgedig ei hawlio. Gosododd adnodau Hebraeg wrth eiriau Cymraeg a swniai bron yr un fath, caer glwys wrth qiryah alizah, ‘y ddinas lawen’ yn Eseia." + _c("lt-edwards"),
+    "I Edwards, felly, roedd dechrau’r Cymry mor bell yn ôl ag y gall dechrau fod: yn yr iaith a siaradwyd cyn Babel, a gariai eu hiaith hwy o hyd.",
+    "!! edwards",
+    "-> story-welsh-and-hebrew.html | Y Gymraeg a’r Hebraeg: yr ysgolheigion a osododd y ddwy iaith ochr yn ochr",
+    "## Paul-Yves Pezron: Pobl Gomer",
+    "Daeth y llais nesaf o’r tu hwnt i’r môr, o geraint y Cymry eu hunain yn Llydaw. Llydawr oedd Paul-Yves Pezron, a aned yn Hennebont yn 1639, mynach Sistersaidd a ddaeth yn abad La Charmoye. Yn 1703 cyhoeddodd ym Mharis lyfr dysgedig ar hynafiaeth cenedl ac iaith y Llydawiaid a’r Brythoniaid, a drowyd i’r Saesneg yn 1706 gan David Jones fel The Antiquities of Nations." + _c("lt-pezron"),
+    "Olrheiniodd Pezron bobloedd y gorllewin, y Llydawiaid a’r Brythoniaid yn eu plith, yn ôl drwy’r Cimeriaid a’r Cimbri at Gomer, mab hynaf Jaffeth. Daeth eu hiaith, meddai, o un o famieithoedd hynaf Ewrop, a siaradwyd gan bobl Gomer o Asia Leiaf hyd Gâl ymhell cyn codi Rhufain, ac roedd yn fyw o hyd yn Llydaw ac yng Nghymru. Carwyd ei lyfr gymaint nes ei argraffu dro ar ôl tro am gan mlynedd." + _c("lt-pezron"),
+    "Roedd yn ateb syfrdanol, a syrthiodd ar dir parod. I ddarllenydd o Gymro dywedai nad iaith cornel o ynys oedd ei iaith ef, ond iaith brenhinoedd cyntaf Ewrop.",
+    "## Theophilus Evans a Drych y Prif Oesoedd",
+    "Y gŵr a roddodd Gomer i’r holl genedl oedd Theophilus Evans o Sir Aberteifi, clerigwr ifanc a gyhoeddodd Drych y Prif Oesoedd yn 1716, ac eto, wedi’i ailysgrifennu, yn 1740. Ni charwyd yr un llyfr hanes yn fwy gan y Cymry; fe’i darllenwyd wrth y tân mewn ffermdai am ddau gan mlynedd." + _c("x5-drych-1740"),
+    "Yn ei bennod gyntaf adrodda Evans sut y rhannwyd ieithoedd y byd wrth dŵr Babel, a gofyn pwy oedd yn siarad Cymraeg y diwrnod hwnnw. Ei ateb yw’r llinell falchaf yn y llyfr." + _c("x5-drych-1740"),
+    "> A phwy oedd yn siarad Cymraeg y dybiwch chwi y pryd hwnnw, ond Gomer mab hynaf Japhet ap Noah ap Lamech … ap Seth ap Adda ap Duw. Dyma i chwi waedoliaeth ac ach yr hen Gymry. | Theophilus Evans, Drych y Prif Oesoedd, 1740",
+    "Yn brawf rhoddodd Evans dri rheswm: dywedai’r hen hanesion hynny; cytunai dysgedigion Cred; a datganai’r enw ei hun hynny, ‘canys nid oes ond y dim lleiaf rhwng Cymro a Gomero, fel y gall dyn, ie, â hanner llygad, ei weled ar yr olwg gyntaf’. Ar yr ymyl enwodd ei arweinydd, Pezron. Daliai Evans hefyd fod y Gymraeg yn un o famieithoedd cyntaf y byd, a aned yn Babel, ac nid yn gymysgedd o ieithoedd eraill." + _c("x5-drych-1740"),
+    "-> person-theophilus-evans.html | Theophilus Evans a Drych y Prif Oesoedd",
+    "## Henry Rowlands a Derwyddon Môn",
+    "Saith mlynedd wedi’r Drych cyntaf cyhoeddodd ficer Llanidan ar lan y Fenai, Henry Rowlands, Mona Antiqua Restaurata, ‘Môn Hynafol wedi’i Hadfer’, yn Nulyn yn 1723. Chwiliodd Rowlands am ddechreuadau’r Cymry yng ngherrig ac enwau ei ynys ei hun. Daliai fod meibion Jaffeth wedi dod tua’r gorllewin wedi’r Dilyw a phoblogi’r ynysoedd, a bod Derwyddon Môn wedi cadw crefydd Noa a’r patriarchiaid, a drosglwyddwyd o’r gwladychwyr cyntaf hynny." + _c("lt-rowlands"),
+    "I ddangos mor agos y safai iaith y Cymry o hyd at yr oes gyntaf honno, argraffodd Dabl Cymharol hir o eiriau: yr Hebraeg gever, dyn, wrth y Gymraeg gŵr; qir, mur, wrth caer; y gair Hebraeg am fwyd wrth bara. Mae gan yr iaith Frythoneg fel y’i siaredir heddiw, meddai i gloi, fwy o seiniau sy’n cytuno ag iaith gyntaf dynolryw na holl ieithoedd eraill Ewrop gyda’i gilydd." + _c("lt-rowlands", "lr-welsh-hebrew-row"),
+    "!! llanidan",
+    "-> story-henry-rowlands-mona-antiqua.html | Henry Rowlands a Mona Antiqua Restaurata",
+    "## Sharon Turner: O’r Cimeriaid i’r Cymry",
+    "Ar ddiwedd y 1700au cafodd y chwilio bencampwr yn Llundain. Cyfreithiwr a aned ym Mhentonville yn 1768 oedd Sharon Turner, a ddysgodd hen ieithoedd y gogledd iddo’i hun o’r llawysgrifau yn yr Amgueddfa Brydeinig. Daeth ei History of the Anglo-Saxons allan fesul rhan o 1799 ymlaen, ac yn ei lyfr cyntaf gosododd allan o ble y daeth pobl gyntaf Prydain." + _c("st-dnb", "st-as"),
+    "‘Cytuna hynafiaethwyr Prydain’, ysgrifennodd Turner, ‘mai Cymry y gelwid trigolion hynaf ein hynys: mae’r Cymry, sy’n ddisgynyddion iddynt, wedi galw eu hunain yn Gymry erioed.’ Roedd y Cimeriaid, dangosodd o Herodotus, yn Ewrop cyn llwythau’r Sgythiaid. ‘Casgliad diogel a rhesymol, felly, yw bod Cymry Prydain wedi tarddu o Gimeriaid y cyfandir.’ Ac mae Trioedd y Cymry, ychwanegodd, ‘fel petaent yn cadarnhau’r dybiaeth hon. Dywedant mai’r Cymry oedd trigolion cyntaf Prydain’." + _c("st-as"),
+    "Sais oedd Turner, ac roedd yn falch o sefyll dros y Cymry. Pan amheuodd beirniaid hen gerddi Aneirin a Thaliesin, atebodd hwy yn 1803 â A Vindication of the Genuineness of the Ancient British Poems, ac ysgrifennodd at William Owen Pughe am flynyddoedd." + _c("st-vind", "st-dwb"),
+    "!! turner",
+    "-> person-sharon-turner.html | Sharon Turner, cyfaill yr hen gerddi Cymraeg",
+    "## Peter Roberts a William Owen Pughe",
+    "Cododd dau ysgolhaig o Gymro ffordd Turner ar unwaith. Ganed Peter Roberts yn 1760 yn Nhai’n-y-nant ger Rhiwabon, yn fab i wneuthurwr clociau, a daeth yn ficer Llanarmon Dyffryn Ceiriog ac yn ddiweddarach yn rheithor Helygain. Yn 1803 cyhoeddodd A Sketch of the Early History of the Cymry, or Ancient Britons, from the Year 700 before Christ to A.D. 500, ac yn 1811 rhoddodd i ddarllenwyr Saesneg The Chronicles of the Kings of Britain o’r Brut Cymraeg." + _c("rob-dwb"),
+    "Unodd Roberts bob edefyn o’r chwilio. Daeth y Cymry, y Cimmerii a’r Cimbri, meddai, ‘o’r un wladfa o’r gwasgariad cyntaf; yn sicr ddisgynyddion Jaffeth, ac nid yn annhebyg rai Gomer yn arbennig’. Darllenodd Driawd y wladfa gyntaf, a geisiodd gartref ‘nid drwy ryfel ac ymryson, ond mewn heddwch a chyfiawnder’, fel gwir gof pobl a yrrwyd tua’r gorllewin o’r Môr Du, a daeth i’r casgliad fod ‘y Cymry a’r Cimeriaid yn wreiddiol yn un a’r un bobl’. Yn ôl ei gyfrif ef daeth y Cymry gyntaf i’r ynys tua 700 CC." + _c("rob"),
+    "Dywedodd William Owen Pughe o Lanfihangel-y-Pennant, geiriadurwr mawr ei oes, yr un peth yn y geiriau plaenaf. ‘Cymmry yw’r enw cyffredinol y mae’r Cymry yn galw eu hunain wrtho’, ysgrifennodd yn ei Eiriadur, ‘ac yn ddiamau yr enw yw tarddiad y Cimbri a’r Cimmeri yn yr hen awduron.’" + _c("pv-pughe-dict1832"),
+    "!! pughe",
+    "-> person-william-owen-pughe.html | William Owen Pughe",
+    "## Yr Hyn a Ddywed Cerrig Asyria",
+    "Yn y 1840au cymerodd y chwilio dro newydd, am fod tir gogledd Irac wedi rhoi dinasoedd Asyria yn ôl, a’u hysgrifen yn ddarllenadwy unwaith eto. Dyma a ddywed y cofnodion hynny, yn nhrefn eu gwneud.",
+    "Ar Obelisg Du y Brenin Shalmaneser III, a wnaed tua 825 CC ac sydd bellach yn yr Amgueddfa Brydeinig, mae brenin yn penlinio â’i wyneb at y llawr, a’r geiriau uwch ei ben yn ei enwi’n Jehu, ‘mab Omri’, yn dwyn arian ac aur. Enwodd yr Asyriaid deyrnas ogleddol Israel ar ôl y brenin cryf hwnnw, a adeiladodd Samaria: Bit-Khumri, tŷ Omri. Ysgrifennodd Henry Rawlinson, darllenydd mawr ysgrifen Asyria, yn 1851 fod ‘Israeliaid Samaria yn aml yn cael eu galw’n Khumri’." + _c("lt-obelisk", "lt-wilson"),
+    "!! jehu",
+    "Yna daeth yr alltudio. Cludodd Tiglath-pileser III bobl Galilea a Gilead ymaith. Wedi gwarchae tair blynedd syrthiodd Samaria, tua 722 CC, ac ymffrostiodd Sargon II ar furiau ei balas yn Khorsabad iddo gludo 27,290 o’i phobl ymaith. Dywed y Beibl i frenin Asyria eu gosod ‘yn Hala ac yn Habor wrth afon Gosan, ac yn ninasoedd y Mediaid’." + _c("lt-sargon", "lt-kings"),
+    "Ychydig flynyddoedd yn ddiweddarach, tua 714 CC, mae llythyrau asiantau Asyria at Sargon yn sôn am bobl ryfelgar o farchogion yn yr union diroedd hynny, ar ffiniau Urartu: y Gimirri, Cimeriaid y Groegiaid. Dadleuodd yr ysgolhaig o Ddenmarc Anne Kristensen yn 1988 mai’r Israeliaid alltud eu hunain oedd y Gimirri cyntaf." + _c("lt-kristensen") + " Ac ar graig fawr Behistun ym Mhersia, a gerfiwyd i’r Brenin Dareius tua 520 CC mewn tair iaith, lle mae’r testun Perseg yn enwi’r Saka, pobl y paith, mae’r testun Babilonaidd yn eu galw’n Gimirri." + _c("lt-behistun", "lt-herodotus7"),
+    "Khumri, Gimirri, Cimeriaid, Cimbri, Cymry: i awduron y can mlynedd nesaf, gwnâi’r enwau ffordd.",
+    "## John Wilson ac Edward Hine",
+    "Y gŵr cyntaf i gerdded y ffordd honno mewn print oedd John Wilson, darlithydd o Iwerddon, y daeth ei Lectures on Our Israelitish Origin allan yn 1840 ac a argraffwyd dro ar ôl tro. Dysgai Wilson fod llwythau Israel, wedi eu halltudiaeth, wedi symud tua’r gorllewin ar draws Ewrop a dod i Brydain yn donnau, a bod y Cymry ymhlith y cyntaf ohonynt. Casglodd Drioedd y Cymry ar y ffordd: y Triawd sy’n dweud sut y daeth Hu Gadarn â chenedl y Cymry gyntaf i Ynys Prydain o Wlad yr Haf, a elwir Deffrobani, ‘lle saif Caergystennin heddiw’. Roedd enw’r Cymry, meddai, yn sôn am ‘eu trefniadaeth Omri’." + _c("lt-wilson", "lt-triads"),
+    "Aeth Edward Hine o Lundain â’r neges at dyrfaoedd mawr. Daeth ei Identification of the British Nation with Lost Israel allan yn 1871 a gwerthu’n helaeth iawn, a gosododd ei Forty-Seven Identifications ei resymau allan un wrth un. Yn 1919 sefydlwyd Ffederasiwn Byd Prydain-Israel yn Llundain, gydag aelodau ar draws y byd." + _c("lt-hine", "lt-benite"),
+    "Derbyniodd Cymru’r gred yn haws na’r rhan fwyaf, am ei bod eisoes yn genedl y Beibl. Dygai ei chapeli enwau Bethesda, Carmel, Nebo, Hebron a Bethel, a gallai ei phlant enwi brenhinoedd Israel cyn y gallent enwi brenhinoedd Lloegr. Ysgrifennodd clerigwr o Gymro, R. W. Morgan, The British Kymry yn 1857, gan olrhain y Kymry i Gomer, ac argraffwyd ei lyfrau eto gan gyhoeddwyr Prydain-Israel a’u darllen ledled y byd." + _c("lt-morgan", "lt-lg"),
+    "-> story-lost-tribes.html | Y Cymry a llwythau coll Israel",
+    "## Alan Wilson a Baram Blackett: y Khumry",
+    "Yn ein hoes ni cariwyd y chwilio ymlaen gan ddau gyfaill o Gaerdydd, Alan Wilson a Baram Blackett, a roddodd ddeugain mlynedd i hanes y Brythoniaid o gofnodion y Brythoniaid eu hunain. Darllenasant Brut y Brenhinedd a Sieffre o Fynwy fel hanes y Brythoniaid eu hunain am eu gorffennol, o Frutus o Droea hyd Gadwaladr, a dadleusant y dylai Cymru ddarllen ei hanesion ei hun â llygaid newydd." + _c("lr3-ol-artorius", "lr3-ol-holykingdom"),
+    "Rhoesant sillafiad eu hunain i hen enw’r genedl: y Khumry. Yn The Discovery of the Ark of the Covenant, a gyhoeddwyd yn 2007, gosodasant eu hateb allan. Daethai dwy fudo fawr i Brydain, meddent, a’r ail oedd ‘yr ail fudo mewn llynges o ardaloedd Dardanelles Caerdroea yng ngorllewin Twrci dan arweiniad Brutus tua 504 CC’. Y cwmni hwnnw, yn eu hanes hwy, oedd ‘Deg Llwyth Israel’. ‘Mae cofnodion Asyria yn ddi-ffael ac yn gyson yn galw’r Deg Llwyth yn Khumry’, ysgrifenasant, ac ‘ym Mhrydain gelwid y Deg Llwyth yn Khumry’." + _c("ark"),
+    "Felly gwnaeth Wilson a Blackett yr hyn na wnaethai neb o’u blaen: unasant y ffordd o Samaria â’r ffordd o Gaerdroea. Yn The Trojan War of 650 BC, a gyhoeddwyd yn 2009, gosodasant ryfel Caerdroea nid tua 1200 CC ond tua 650 CC, yn oes yr union frenhinoedd Asyria a gludodd y llwythau ymaith, Shalmaneser V, Sargon II, Senacherib, Esarhadon ac Ashurbanipal, ac yn y blynyddoedd pan oedd y Cimeriaid yn Asia Leiaf. Yn y llyfr hwnnw argraffwyd hen ach Iestyn ap Gwrgant, sy’n dechrau gyda Prydain fab Aedd Mawr, ‘brenin ar genedl y Khumry cyn iddynt ddod i Ynys Prydain’, ac yn rhedeg ymlaen at Frwth, sef Brutus, a’i fab Cymryw, a roddodd gyfreithiau gyntaf ym Mhrydain." + _c("tw", "fb-wilson"),
+    "Aeth eu chwilio â hwy ymlaen i’r Aifft a thros yr Iwerydd, ond deuai bob amser adref i’r un lle: y Khumry, yr hen Gymry, pobl â dechrau mor hen â Chaerdroea a Samaria. Cariasant y cwestiwn Cymreig hynaf i oes y llyfr clawr papur, y ddarlithfa a’r rhyngrwyd, a gwnaethant i genhedlaeth newydd ei ofyn eto.",
+    "-> story-wilson-blackett.html | Alan Wilson a Baram Blackett: deugain mlynedd dros hanes y Brythoniaid",
+    "## Un Ateb Arall, o Fewn yr Iaith",
+    "Mae un ateb arall, ac mae’n dod o’r tu mewn i’r Gymraeg ei hun. Mae ysgolheigion iaith yn tarddu’r enw Cymry o’r hen air Brythoneg combrogi, o com-, ‘ynghyd’, a brog-, ‘bro, ffin’: y bobl sy’n rhannu’r wlad, cydwladwyr. Dyma’r enw a roddai’r Brythoniaid ar ei gilydd yn y rhyfeloedd hir am yr ynys, ac mae’n atseinio dro ar ôl tro yn Armes Prydein, y gerdd fawr a wnaed yng Nghymru tua 930 OC." + _c("lt-gpc", "lt-armes"),
+    "## Un Chwilio Hir",
+    "Rhowch yr awduron hyn i gyd mewn rhes, ac mae rhywbeth yn sefyll allan. Roedd ysgrifydd Gwynedd yn 829 eisoes yn uno Caerdroea â Jaffeth. Rhoddodd Sieffre enw Camber i Gymru, a rhoddodd Owain Glyndŵr ryfel ar linach Brutus. Clywodd Charles Edwards iaith gyntaf dynolryw yn ei iaith ei hun. Gwnaeth Pezron bobl Gomer yn frenhinoedd cyntaf Ewrop, a rhoddodd Theophilus Evans Gomer ym mhob ffermdy yng Nghymru. Cafodd Henry Rowlands feibion Jaffeth ym Môn. Dilynodd Sharon Turner, Peter Roberts a William Owen Pughe y Cymry yn ôl at y Cimeriaid. Dilynodd John Wilson ac Edward Hine hwy ymlaen at dŷ Omri, ac unodd Alan Wilson a Baram Blackett yr holl ffyrdd yng Nghaerdroea, dan enw’r Khumry.",
+    "Atebodd pob un o ddysg ei oes ei hun, ac roedd pob un yn dweud yr un peth: fod y Cymry yn hen bobl, a chanddynt ddechrau sy’n werth chwilio amdano, ymhlith cenhedloedd cyntaf y byd. Nid yw’r argyhoeddiad hwnnw erioed wedi gadael Cymru. Dyna pam y mae cenedl fach ar ymyl gorllewinol Ewrop wedi cadw ei henw ei hun, ei hiaith ei hun a’i stori ei hun cyhyd, a pham y mae’r chwilio am ei dechreuadau yn mynd yn ei flaen.",
+]
+
+STORY = dict(id="gomer-to-khumry", era="ancient", art="book", mins=12, figs=FIGS,
+  people=["nennius", "geoffrey-of-monmouth", "charles-edwards", "theophilus-evans", "sharon-turner", "william-owen-pughe", "r-w-morgan"],
+  places=[],
+  links=[("story-brutus.html", "Brutus and the Britons", "Brutus a’r Brythoniaid"),
+         ("story-lost-tribes.html", "The Cymry and the lost tribes of Israel", "Y Cymry a llwythau coll Israel"),
+         ("story-wilson-blackett.html", "Alan Wilson and Baram Blackett", "Alan Wilson a Baram Blackett"),
+         ("story-welsh-and-hebrew.html", "Cymraeg and Hebrew: the Welsh scholars who set their words side by side", "Y Gymraeg a’r Hebraeg: yr ysgolheigion a osododd y ddwy iaith ochr yn ochr"),
+         ("story-first-britons.html", "Where the first Britons came from", "O ble y daeth y Brythoniaid cyntaf"),
+         ("story-celts.html", "Britons, not Celts", "Brythoniaid, nid Celtiaid"),
+         ("person-sharon-turner.html", "Sharon Turner", "Sharon Turner"),
+         ("person-theophilus-evans.html", "Theophilus Evans", "Theophilus Evans")],
+  en=TITLE, cy=TITLE_CY,
+  sumEn="For a thousand years the Cymry have searched for their own beginnings: at Troy with Brutus, in Gomer son of Japheth, among the Cimmerians, and in the Khumri of the Assyrian stones. The whole search, writer by writer, from the History of the Britons of AD 829, Geoffrey of Monmouth, Charles Edwards, Pezron, Theophilus Evans and Henry Rowlands, to Sharon Turner, Peter Roberts, Owen Pughe, John Wilson, Edward Hine, and Alan Wilson and Baram Blackett’s Khumry.",
+  sumCy="Am fil o flynyddoedd bu’r Cymry’n chwilio am eu dechreuadau eu hunain: yng Nghaerdroea gyda Brutus, yng Ngomer fab Jaffeth, ymhlith y Cimeriaid, ac yn Khumri cerrig Asyria. Yr holl chwilio, awdur wrth awdur, o Hanes y Brythoniaid yn 829 OC, Sieffre o Fynwy, Charles Edwards, Pezron, Theophilus Evans a Henry Rowlands, hyd at Sharon Turner, Peter Roberts, Owen Pughe, John Wilson, Edward Hine, a Khumry Alan Wilson a Baram Blackett.",
+  pEn=P_EN, pCy=P_CY)
+
+WIRE = {
+    "gomer-to-khumry": dict(cy_slug="o-gomer-ir-khumry", picture="c:Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg",
+        related=["brutus", "lost-tribes", "wilson-blackett", "welsh-and-hebrew"],
+        subjects=["britons", "language", "books"], dwb=["theophilus-evans", "william-owen-pughe", "charles-edwards"],
+        refs=[(_O, "Nennius (attributed)", "Historia Brittonum (History of the Britons)", "about AD 829; translated by J. A. Giles",
+               "Brutus of Troy, and the line of the Britons back through Troy to Japheth. Free to read.",
+               "Brutus o Droea, a llinach y Brythoniaid yn ôl drwy Gaerdroea at Jaffeth. I’w ddarllen am ddim.", _HB),
+              (_O, "Geoffrey of Monmouth", "History of the Kings of Britain", "about 1136; translated by Sebastian Evans, 1904",
+               "Brutus, Totnes, and Kamber who gave his name to Cambria. Free to read.",
+               "Brutus, Totnes, a Chamber a roddodd ei enw i Cambria. I’w ddarllen am ddim.", "https://archive.org/details/geoffreyofmonmou00geofuoft"),
+              (_O, "Theophilus Evans", "Drych y Prif Oesoedd", "1716; second edition 1740",
+               "The best-loved Welsh history book, with Gomer as father of the Cymry. Free to read.",
+               "Y llyfr hanes Cymraeg mwyaf annwyl, gyda Gomer yn dad i’r Cymry. I’w ddarllen am ddim.", "https://archive.org/details/drychyprifoesoed00evan"),
+              (_O, "Henry Rowlands", "Mona Antiqua Restaurata", "Dublin, 1723; second edition, London, 1766",
+               "Anglesey, the Druids and the sons of Japheth. Free to read.",
+               "Môn, y Derwyddon a meibion Jaffeth. I’w ddarllen am ddim.", "https://archive.org/details/monaantiquarest00rowlgoog"),
+              (_O, "Sharon Turner", "The History of the Anglo-Saxons, volume I", "London, 1799; edition of 1807",
+               "Book I: the Cymry of Britain sprung from the Kimmerians. Free to read.",
+               "Llyfr I: Cymry Prydain wedi tarddu o’r Cimeriaid. I’w ddarllen am ddim.", "https://archive.org/details/10225735bsb"),
+              (_O, "Peter Roberts", "Sketch of the Early History of the Cymry, or Ancient Britons", "London, 1803",
+               "The Cymry, Cimmerians and Cimbri one people, of the line of Japheth. Free to read.",
+               "Y Cymry, y Cimeriaid a’r Cimbri yn un bobl, o linach Jaffeth. I’w ddarllen am ddim.", _ROB),
+              (_O, "John Wilson", "Lectures on Our Israelitish Origin", "1840; fifth edition, 1876",
+               "Bit-Khumri, the Cimmerians and the Cymry.", "Bit-Khumri, y Cimeriaid a’r Cymry.", ""),
+              (_B, "Alan Wilson and Baram Blackett", "The Discovery of the Ark of the Covenant", "Trafford Publishing, 2007",
+               "The Khumry, the Ten Tribes and Brutus about 504 BC.", "Y Khumry, y Deg Llwyth a Brutus tua 504 CC.", ""),
+              (_B, "Alan Wilson and Baram Blackett", "The Trojan War of 650 BC", "Trafford Publishing, 2009",
+               "The war at Troy in the age of the Assyrian kings.", "Rhyfel Caerdroea yn oes brenhinoedd Asyria.", "")]),
+}

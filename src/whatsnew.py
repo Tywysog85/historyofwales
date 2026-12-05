@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "From Gomer to the Khumry: Where Did the Cymry Come From?", "O Gomer i’r Khumry: O Ble Daeth y Cymry?",
+     "A new long read in English and Cymraeg: the thousand-year search of the Cymry for their own beginnings, writer by writer, from Brutus of Troy in the History of the Britons and Geoffrey of Monmouth, through Gomer son of Japheth in Charles Edwards, Pezron, Theophilus Evans and Henry Rowlands, and the Cimmerians of Sharon Turner, Peter Roberts and Owen Pughe, to the house of Omri on the Black Obelisk, John Wilson and Edward Hine, and Alan Wilson and Baram Blackett’s Khumry.",
+     "Erthygl newydd yn Saesneg a Chymraeg: chwilio mil o flynyddoedd y Cymry am eu dechreuadau eu hunain, awdur wrth awdur, o Frutus o Droea yn Hanes y Brythoniaid a Sieffre o Fynwy, drwy Gomer fab Jaffeth yn Charles Edwards, Pezron, Theophilus Evans a Henry Rowlands, a Chimeriaid Sharon Turner, Peter Roberts ac Owen Pughe, hyd at dŷ Omri ar yr Obelisg Du, John Wilson ac Edward Hine, a Khumry Alan Wilson a Baram Blackett.",
+     "story-gomer-to-khumry.html"),
     ("2026-12-05", "Pentre Ifan in 3D, Rebuilt Stone by Stone", "Pentre Ifan mewn 3D, wedi’i Ailadeiladu Garreg wrth Garreg",
      "My 3D Pentre Ifan has been rebuilt: tall pointed portal stones holding the great capstone high on their tips, a rough rubble long cairn, the woodland clearing above the Nevern valley as it was about 3600 BC, and the broken rock of Carn Ingli on the skyline.",
      "Mae fy Mhentre Ifan 3D wedi’i ailadeiladu: meini porth tal, pigfain yn dal y maen capan mawr yn uchel ar eu blaenau, carnedd hir o rwbel garw, y llannerch yn y coed uwchben dyffryn Nyfer fel yr oedd tua 3600 CC, a chraig doredig Carn Ingli ar y gorwel.",
