@@ -159,3 +159,4 @@ Full wording: archive, "New skills of 4 December 2026" (lines 3088–3131) and "
 - **3D box line:** "Best Viewed on Full Screen" above "About NN MB" in `place_block` (`src/recon3d.py`); keep `mb` current.
 - **Menu big list:** `NAV_BIG` in `build.py`, same 12 on PC and phone.
 - **Afternoon site check:** phone overflow finder (Playwright 375 px, `getBoundingClientRect().right > clientWidth`); `@media print` at the end of `src/v6.css`.
+- **Ifan's viewer captions changed in a new save (5 Dec 2026):** after `add_recon.py`, check each stop text is a key in `tools/recon_cy/<id>.json`; pull the full text from the HTML up to the closing `"` (an apostrophe like "Bauzan's" cuts a quote-based grab short), add the Welsh, rerun `--cy`. Stops test on Dinefwr needs ~20 min (run it in the background).

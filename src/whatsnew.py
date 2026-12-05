@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Dinefwr Castle in 3D, Rebuilt as It Stood in 1257", "Castell Dinefwr mewn 3D, wedi’i Ailadeiladu fel yr Oedd yn 1257",
+     "My 3D Dinefwr has been rebuilt in light grey stone, with a taller sloping base on the great round keep, stone steps up to the wall walk, the Tywi winding through its meadows, and a new stop looking west towards Coed Llathen and Cymerau, where the men of Deheubarth destroyed Stephen Bauzan’s army in June 1257.",
+     "Mae fy Ninefwr 3D wedi’i ailadeiladu mewn carreg lwyd olau, gyda sylfaen oleddf uwch i’r gorthwr crwn mawr, grisiau cerrig i rodfa’r mur, afon Tywi’n ymdroelli drwy ei dolydd, ac arhosfan newydd yn edrych i’r gorllewin tua Choed Llathen a Chymerau, lle dinistriodd gwŷr Deheubarth fyddin Stephen Bauzan ym Mehefin 1257.",
+     "place-dinefwr.html"),
     ("2026-12-05", "Roald Dahl’s Cardiff and Cayo Evans", "Caerdydd Roald Dahl a Cayo Evans",
      "Roald Dahl’s boyhood in Llandaff, Saturdays at Ninian Park and the Cathedral School, with the 2016 centenary in Cardiff; and Cayo Evans of Silian, from Malaya to Easter in Dublin, 1966.",
      "Plentyndod Roald Dahl yn Llandaf, dyddiau Sadwrn ym Mharc Ninian ac Ysgol y Gadeirlan, gyda dathlu’r canmlwyddiant yng Nghaerdydd yn 2016; a Cayo Evans o Silian, o Malaya i’r Pasg yn Nulyn, 1966.",
