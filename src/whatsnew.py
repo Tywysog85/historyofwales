@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Three More Local Stories from Powys", "Tair Stori Leol Arall o Bowys",
+     "Abergwesyn, the emptied valley of the upper Irfon, its drovers, shepherds and chapel; Llanafan Fawr, the church of Saint Afan with the bishop’s tomb, its round churchyard, carved stones and ancient yew; and Erwood, where the drovers’ cattle came down from Epynt and crossed the Wye by ford, rope ferry and the toll bridge of 1859.",
+     "Abergwesyn, cwm gwag yr Irfon uchaf, ei borthmyn, ei fugeiliaid a’i gapel; Llanafan Fawr, eglwys Afan Sant gyda beddrod yr esgob, ei mynwent gron, ei meini cerfiedig a’i hywen hynafol; ac Erwyd, lle deuai gwartheg y porthmyn i lawr o Epynt a chroesi afon Gwy drwy’r rhyd, y fferi raff a phont dollau 1859.",
+     "local-stories.html"),
     ("2026-12-05", "Five More Long Reads Told in Full: the Drovers, the Silver Mines and the Welsh Regiments", "Pum Erthygl Arall yn Llawn: y Porthmyn, y Mwynfeydd Arian a’r Catrodau Cymreig",
      "The cattle shod at the ciwing forges and the drovers’ cairns of Tri Chrugiau on Epynt; Owain Lawgoch asleep in his cave; the last drovers and the Drovers Arms; Dafydd Jones of Caeo and the Black Ox Bank; the Banc Tynddol sun-disc and Bushell’s silver badges; and the Welsh Guards speaking Cymraeg on the wireless at Cassino.",
      "Y gwartheg a bedolwyd yn yr efeiliau ciwio a charneddau’r porthmyn ar Dri Chrugiau ar Epynt; Owain Lawgoch yn cysgu yn ei ogof; y porthmyn olaf a’r Drovers Arms; Dafydd Jones o Gaeo a Banc yr Eidion Du; disg haul Banc Tynddol a bathodynnau arian Bushell; a’r Gwarchodlu Cymreig yn siarad Cymraeg ar y radio yn Cassino.",

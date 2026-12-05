@@ -388,6 +388,17 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Erwood (src/lr_erwood.py): the old bridge over the Wye, 1920s
+    "Old Erwood bridge (1293353).jpg": ("Percy Benzie Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "The old bridge over the Wye at Erwood, photographed by P. B. Abery of Builth Wells in the 1920s",
+           "Yr hen bont dros afon Gwy yn Erwyd, a dynnwyd gan P. B. Abery o Lanfair-ym-Muallt yn y 1920au"),
+    # Abergwesyn (src/lr_abergwesyn.py): the yews of St Michael's
+    "Ancient Yews at Abergwesyn. - geograph.org.uk - 569973.jpg": ("Simon Leatherdale", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The ancient yews in the churchyard of St Michael’s, Llanfihangel Abergwesyn, where the church was pulled down in 1964",
+           "Yr hen goed yw ym mynwent eglwys Mihangel, Llanfihangel Abergwesyn, lle tynnwyd yr eglwys i lawr yn 1964"),
+    # Llanafan Fawr (src/lr_llanafan.py): the ancient yew
+    "The Ancient Yew in Llanafan - Fawr Churchyard - geograph.org.uk - 4535871.jpg": ("Paul Wood", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The ancient yew in the churchyard of Saint Afan at Llanafan Fawr", "Yr ywen hynafol ym mynwent Afan Sant yn Llanafan Fawr"),
     # Llanwrtyd Wells (src/lr_llanwrtyd.py): Pont Rhyd-y-fferau over the Irfon
     "Across Pont rhyd-y-fferau, Llanwrtyd Wells - geograph.org.uk - 3163966.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Pont Rhyd-y-fferau over the Irfon, the bridge where the spa visitors gathered",
