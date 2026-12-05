@@ -84,6 +84,8 @@ import people2u as _U
 ALL = ALL + _U.PEOPLE  # Gwilym Hiraethog, Taliesin ab Iolo, Maria Jane Williams, Dictionary research of 4 December 2026 (src/people2u.py)
 import people2t as _T
 ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 December 2026 (src/people2t.py)
+import people2w as _W
+ALL = ALL + _W.PEOPLE  # ab Ithel and W. Llewelyn Williams, defenders of Iolo, 5 December 2026 (src/people2w.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

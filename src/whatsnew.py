@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-05", "Two Defenders of Iolo: ab Ithel and W. Llewelyn Williams", "Dau o Amddiffynwyr Iolo: ab Ithel a W. Llewelyn Williams",
+     "John Williams ab Ithel, rector of Llanymawddwy, who founded Archaeologia Cambrensis, called the great Llangollen Eisteddfod of 1858 and published Barddas; and W. Llewelyn Williams of Llansadwrn, historian of Tudor Wales and Member for Carmarthen, who answered for Iolo Morganwg in 1921.",
+     "John Williams ab Ithel, rheithor Llanymawddwy, a sefydlodd Archaeologia Cambrensis, a alwodd Eisteddfod fawr Llangollen 1858 ac a gyhoeddodd Barddas; a W. Llewelyn Williams o Lansadwrn, hanesydd Cymru’r Tuduriaid ac Aelod dros Gaerfyrddin, a atebodd dros Iolo Morganwg yn 1921.",
+     "person-john-williams-ab-ithel.html"),
     ("2026-12-05", "Dinefwr Castle in 3D, Rebuilt as It Stood in 1257", "Castell Dinefwr mewn 3D, wedi’i Ailadeiladu fel yr Oedd yn 1257",
      "My 3D Dinefwr has been rebuilt in light grey stone, with a taller sloping base on the great round keep, stone steps up to the wall walk, the Tywi winding through its meadows, and a new stop looking west towards Coed Llathen and Cymerau, where the men of Deheubarth destroyed Stephen Bauzan’s army in June 1257.",
      "Mae fy Ninefwr 3D wedi’i ailadeiladu mewn carreg lwyd olau, gyda sylfaen oleddf uwch i’r gorthwr crwn mawr, grisiau cerrig i rodfa’r mur, afon Tywi’n ymdroelli drwy ei dolydd, ac arhosfan newydd yn edrych i’r gorllewin tua Choed Llathen a Chymerau, lle dinistriodd gwŷr Deheubarth fyddin Stephen Bauzan ym Mehefin 1257.",
