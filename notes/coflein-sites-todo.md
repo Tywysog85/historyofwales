@@ -57,13 +57,13 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [x] Caer Gai (Gwynedd): Roman fort (https://historyofwales.cymru/en/places/caer-gai, 3 Dec)
 - [x] Sarn Helen (Wales): Roman road (already a page: https://historyofwales.cymru/en/events/sarn-helen)
 - [x] Bersham Ironworks (Wrexham): ironworks (https://historyofwales.cymru/en/places/bersham-ironworks, 3 Dec)
-- [ ] Aberdulais Tin Works and falls (Neath Port Talbot): tinworks
+- [x] Aberdulais Tin Works and falls (Neath Port Talbot): tinworks (https://historyofwales.cymru/en/places/aberdulais-tin-works, 4 Dec)
 - [x] Rhondda Heritage Park (Lewis Merthyr Colliery) (Rhondda): colliery (https://historyofwales.cymru/en/places/rhondda-heritage-park, 3 Dec)
 - [ ] National Slate Museum and Dinorwig Quarry (Gwynedd): slate quarry
 - [x] Pontypridd Old Bridge (Rhondda Cynon Taf): bridge by William Edwards (https://historyofwales.cymru/en/places/pontypridd-old-bridge, 3 Dec)
-- [ ] Nant Gwrtheyrn (Gwynedd): quarry village, Welsh language centre
+- [x] Nant Gwrtheyrn (Gwynedd): quarry village, Welsh language centre (https://historyofwales.cymru/en/places/nant-gwrtheyrn, 4 Dec)
 - [ ] Ffestiniog Railway and Porthmadog harbour (Gwynedd): railway and port
-- [ ] Plas Newydd, Llangollen (Denbighshire): house of the Ladies of Llangollen
+- [x] Plas Newydd, Llangollen (Denbighshire): house of the Ladies of Llangollen (https://historyofwales.cymru/en/places/plas-newydd-llangollen, 4 Dec)
 - [ ] Gwydir Castle and Gwydir Uchaf Chapel (Conwy): house and chapel [Cadw (chapel)]
 - [ ] Llancaiach Fawr (Caerphilly): Tudor manor, Civil War
 - [ ] Tredegar House (Newport): house
