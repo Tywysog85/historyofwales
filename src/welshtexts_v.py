@@ -119,10 +119,10 @@ _WHO = {
                   "gerdd yn enwi Gwilym Ryfel, un o Feirdd y Tywysogion ei hun, Griffri ac Einion, ac yn galaru eu bod wedi mynd: "
                   "cyfeillion a chyd-feirdd, wedi’u galaru ynghyd." + _C),
     "rhysgryg": _w("Rhys Gryg, Rhys the hoarse, was a son of the Lord Rhys. He held Ystrad Tywi and the castle of Dinefwr, fought "
-                   "beside Llywelyn the Great in the wars of the 1210s and 1220s, and died in 1233. He was buried at St Davids."
+                   "beside Llywelyn the Great in the wars of the 1210s and 1220s, and died in 1234. He was buried at St Davids."
                    + _L,
                    "Roedd Rhys Gryg yn fab i’r Arglwydd Rhys. Daliai Ystrad Tywi a chastell Dinefwr, ymladdodd ochr yn ochr â "
-                   "Llywelyn Fawr yn rhyfeloedd y 1210au a’r 1220au, a bu farw yn 1233. Fe’i claddwyd yn Nhyddewi." + _L),
+                   "Llywelyn Fawr yn rhyfeloedd y 1210au a’r 1220au, a bu farw yn 1234. Fe’i claddwyd yn Nhyddewi." + _L),
     "rhysieuanc": _w("Rhys Ieuanc, the young Rhys, was a son of Gruffudd ap Rhys and a grandson of the Lord Rhys. With his brother "
                      "Owain he won back much of Deheubarth, and from 1216 he held lands in Ceredigion and Ystrad Tywi, with his "
                      "court at Llanbadarn Fawr. He died in 1222 and was buried at Strata Florida." + _L,
@@ -170,7 +170,7 @@ _D = {"83": ("Made in 1283", "Fe’i lluniwyd yn 1283"), "82": ("Made about 1282
       "mid": ("Made about the middle of the 1200s", "Fe’i lluniwyd tua chanol y 1200au"),
       "1200s": ("Made in the 1200s", "Fe’i lluniwyd yn y 1200au"),
       "1200": ("Made in 1200", "Fe’i lluniwyd yn 1200"), "c1200": ("Made about 1200", "Fe’i lluniwyd tua 1200"),
-      "gryg": ("Made between 1216 and 1233", "Fe’i lluniwyd rhwng 1216 a 1233"),
+      "gryg": ("Made between 1216 and 1234", "Fe’i lluniwyd rhwng 1216 a 1234"),
       "ieu": ("Made between 1216 and 1222", "Fe’i lluniwyd rhwng 1216 a 1222"),
       "22": ("Made in 1222", "Fe’i lluniwyd yn 1222")}
 

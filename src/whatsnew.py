@@ -2212,6 +2212,8 @@ NEWS = [
      "Y brenin a roddodd ei enw i gyfraith Cymru, a pham yr oedd y gyfraith honno o flaen ei hamser.",
      "story-hywel.html"),
 ]
+# Newest first, always: sort by date (a stable sort keeps the hand order within one day).
+NEWS.sort(key=lambda n: n[0], reverse=True)
 
 
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened

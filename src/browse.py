@@ -9,6 +9,8 @@ Ifan, 17 November 2026 (thread "Make the site easier to navigate", idea 4). The 
 import re
 
 import battlepages as BP
+import placename_rule as PR
+import cymraeg_rule as CR
 
 g = {}
 
@@ -35,7 +37,7 @@ def setup(build_globals):
 
 def _fold(s):
     s = s.lower()
-    for a, b in (("â", "a"), ("ê", "e"), ("î", "i"), ("ô", "o"), ("û", "u"), ("ŵ", "w"), ("ŷ", "y"), ("á", "a"), ("é", "e"), ("ï", "i"), ("ë", "e"), ("ö", "o"), ("ü", "u"), ("’", ""), ("'", "")):
+    for a, b in (("â", "a"), ("ê", "e"), ("î", "i"), ("ô", "o"), ("û", "u"), ("ŵ", "w"), ("ŷ", "y"), ("á", "a"), ("é", "e"), ("ï", "i"), ("ë", "e"), ("ö", "o"), ("ü", "u"), ("’", ""), ("'", ""), ("æ", "ae")):
         s = s.replace(a, b)
     return re.sub(r"[^a-z0-9 ]", "", s).strip()
 
@@ -87,6 +89,8 @@ def items(index, pages):
         kind = next(k for k, _, _, test in KINDS if test(x))
         era = "" if kind == "towns" else (x.get("e") or "")  # a town has no single age (its search entry only borrows a colour)
         out.append(dict(u=u, kind=kind, k=x["k"], era=era, en=x["t"], cy=x["c"] or x["t"], yen=x["y"][0], ycy=x["y"][1]))
+    for x in out:   # sort and group English by the name shown: the build swaps Abertawe to Swansea on English pages (placename_rule)
+        x["en"] = CR.fix_text(PR.fix_text(x["en"]))   # and "Welsh language" to "Cymraeg" (cymraeg_rule)
     _tell_apart(out)
     return out
 

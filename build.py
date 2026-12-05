@@ -4081,7 +4081,7 @@ GAMES = [
  ("ride-glyndwr.html", "ride", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400", "Answer Owain Glyndŵr’s call as a longbowman, a bard or a rider, and choose your way through the rising.", "Atebwch alwad Owain Glyndŵr fel saethwr bwa hir, bardd neu farchog, a dewiswch eich ffordd drwy’r gwrthryfel.", "A story you choose", "Stori rydych chi’n ei dewis", "medieval"),
  ("daily.html", "daily", "Daily challenge", "Her y dydd", "One event, six guesses to find the year. A new one every day, and a streak to keep.", "Un digwyddiad, chwe chynnig i ddyfalu’r flwyddyn. Un newydd bob dydd, a rhediad i’w gadw.", "Every day", "Bob dydd", "medieval"),
  ("school-trails.html", "school", "School trails and quizzes", "Llwybrau a chwisiau ysgol", "Walk through six pages of Welsh history, then take a quiz that marks itself. For ages 7 to 14.", "Cerddwch drwy chwe thudalen o hanes Cymru, yna gwnewch gwis sy’n marcio’i hun. I oed 7 i 14.", "Ages 7 to 14", "Oed 7 i 14", "saints"),
- ("weekly-quiz.html", "weekly", "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday, three on the week’s anniversaries. One go each, and a leaderboard.", "Deg cwestiwn newydd bob dydd Llun, tri ar ben-blwyddi’r wythnos. Un cynnig yr un, a thabl y goreuon.", "New every Monday", "Newydd bob dydd Llun", "glyndwr"),
+ ("weekly-quiz.html", "weekly", "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday, starting with the week’s anniversaries. One go each, and a leaderboard.", "Deg cwestiwn newydd bob dydd Llun, yn dechrau gyda phen-blwyddi’r wythnos. Un cynnig yr un, a thabl y goreuon.", "New every Monday", "Newydd bob dydd Llun", "glyndwr"),
  ("quiz.html", "quiz", "The quiz", "Y cwis", "Ten questions drawn from the timeline and the people. Every round is different.", "Deg cwestiwn o’r llinell amser a’r bobl. Mae pob rownd yn wahanol.", "10 questions", "10 cwestiwn", "kings"),
  ("map-game.html", "map", "Where in Wales?", "Ble yng Nghymru?", "Put castles, towns and battlefields on a blank map. How close can you get?", "Rhowch gestyll, trefi a meysydd brwydr ar fap gwag. Pa mor agos allwch chi fynd?", "5 rounds", "5 rownd", "modern"),
  ("quiz.html#game", "order", "Timeline challenge", "Her y llinell amser", "Put five events in order, oldest first.", "Rhowch bum digwyddiad yn eu trefn, yr hynaf yn gyntaf.", "3 rounds", "3 rownd", "industrial"),
@@ -4272,9 +4272,9 @@ def quiz_week_files(pages):
 
 def weekly_quiz_page():
     lb = f' data-lb="{e(LEADERBOARD)}"' if LEADERBOARD else ""
-    how_en = ("Ten new questions every Monday morning, the same for everyone. The first three are on the anniversaries of the week, the same days as the Monday email. "
-              "The rest take in a figure from history, a photograph of a place, a Welsh word, a tale from Wales and which came first. You get one go a week; quizzes from past weeks can be played for practice.")
-    how_cy = ("Deg cwestiwn newydd bob bore Llun, yr un rhai i bawb. Mae’r tri cyntaf ar ben-blwyddi’r wythnos, yr un dyddiau â’r e-bost dydd Llun. "
+    how_en = ("Ten new questions every Monday morning, the same for everyone. The first three or four are on the anniversaries of the week, the same days as the Monday email. "
+              "The rest take in a figure from history, a photograph of a place, a Welsh word, a story from Wales and which came first. You get one go a week; quizzes from past weeks can be played for practice.")
+    how_cy = ("Deg cwestiwn newydd bob bore Llun, yr un rhai i bawb. Mae’r tri neu bedwar cyntaf ar ben-blwyddi’r wythnos, yr un dyddiau â’r e-bost dydd Llun. "
               "Mae’r gweddill yn cynnwys ffigwr o hanes, llun o le, gair Cymraeg, chwedl o Gymru a pha un ddaeth gyntaf. Cewch un cynnig yr wythnos; gellir chwarae cwisiau’r wythnosau a fu i ymarfer.")
     main = (hero("glyndwr", f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae",
                  "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday. One go each, then see where you stand.",
@@ -4288,7 +4288,7 @@ def weekly_quiz_page():
               + f'</details><p class="more-row"><a class="btn" href="play.html">← {bi("All games", "Pob gêm")}</a></p></div></section>')
     extra = f'<script src="weekly.js?v={_static_fp("weekly.js")}" defer></script>\n'
     return page("weekly-quiz.html", "The weekly quiz · History of Wales",
-                "A new quiz on the history of Wales every Monday: ten questions, three on the week’s anniversaries, and a leaderboard.",
+                "A new quiz on the history of Wales every Monday: ten questions, starting with the week’s anniversaries, and a leaderboard.",
                 main, era="glyndwr", og_type="website", active="play.html", extra=extra)
 
 
