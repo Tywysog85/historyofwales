@@ -22,7 +22,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 ## Next week, Mon 7 to Sat 12 Dec
 
 - Mon 7 Dec 10 AM: weekly search report; Monday link check.
-- Existing pages straight to 10+ minutes begins (about 350 a week).
+- Existing pages straight to 10+ minutes begins (about 350 a week). First: the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt (Ifan 5 Dec), then /mnt/project-files/stats/gsc-short-pages-4dec.md, highest showings first.
 - Book pages batch 2, Mon 7 to Tue 8 Dec: Breconshire and Independent Nation (items 21 to 35, with the independence questions page) and 15 to grow.
 - Book pages batch 3, Wed 9 to Thu 10 Dec: items 36 to 46 and 13 to grow.
 - The daily and weekly streams carry on.
