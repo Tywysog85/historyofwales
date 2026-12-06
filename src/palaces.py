@@ -72,7 +72,7 @@ GROUPS = [
     ("Gwynedd", "Gwynedd",
      ["place-aberffraw.html", "place-llysrhosyr.html", "place-garthcelyn.html", "place-deganwy.html", "place-dinasemrys.html",
       "place-dolwyddelan.html"]),
-    ("Powys", "Powys", ["place-pengwern.html", "place-mathrafal.html", "place-sycharth.html"]),
+    ("Powys", "Powys", ["place-pengwern.html", "place-mathrafal.html", "place-sycharth.html", "place-glyndyfrdwy.html"]),
     ("Deheubarth and Brycheiniog", "Deheubarth a Brycheiniog", ["place-dinefwr.html", "place-hendygwyn.html", "place-llangorse-crannog.html"]),
 ]
 
@@ -217,6 +217,7 @@ STORY_EN = [
     "and wrote to his father that Sycharth had been Owain’s ‘principal mansion’, well built.[[cite:g19-bradley-1403]]",
     "-> court-sycharth.html | Walk through Sycharth in 3D",
     "-> court-glyndyfrdwy.html | Walk through Glyndyfrdwy in 3D",
+    "-> place-glyndyfrdwy.html | Glyndyfrdwy: the full story",
     "## Seeing Them Today",
     "Most of the old courts are now green banks, a field name or a line in a poem, but they can still be found. The stone "
     "walls of Tre’r Ceiri and Caer y Twr stand on their summits, the walls of Caerwent rise up to five metres around the "
@@ -370,6 +371,7 @@ STORY_CY = [
     "adeiladu’n dda.[[cite:g19-bradley-1403]]",
     "-> court-sycharth.html | Cerddwch drwy Sycharth mewn 3D",
     "-> court-glyndyfrdwy.html | Cerddwch drwy Lyndyfrdwy mewn 3D",
+    "-> place-glyndyfrdwy.html | Glyndyfrdwy: yr hanes yn llawn",
     "## Eu Gweld Heddiw",
     "Cloddiau gwyrdd, enw cae neu linell mewn cerdd yw’r rhan fwyaf o’r hen lysoedd erbyn hyn, ond gellir eu cael o hyd. "
     "Mae muriau carreg Tre’r Ceiri a Chaer y Twr yn sefyll ar eu copaon, mae muriau Caer-went yn codi hyd at bum metr o "
