@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Cadw listing text from the cloud (6 Dec 2026):** `curl cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=<number>` works (the number is the one in a britishlistedbuildings.co.uk address, e.g. 300084378 → 84378). Check a new ask against existing long reads first: Parc Farm was already in `lr_builth_longhouses.py` as Jones and Smith's "Parc, Penbuallt", so the page was grown, not duplicated.
 - **Place page for one of Ifan's 3D models (Glyndyfrdwy, 6 Dec 2026):** add the place to `src/places2.py` with the same id as `place=` in `src/recon3d.py`, text in `src/place_long_palace_<id>.py` (listed in `PALACES`, `src/place_long.py`); the 3D box on the place page and the "full story" button on `/en/3d/<id>` then appear by themselves. A single Commons photo the cloud can't download (429): add an `EXTRA` line + `c:` PAGE line; the page hotlinks Commons until the PC picture job keeps a copy.
 - **Home search summary:** set in `build.py` (head_tags) and listed in `HEAD_AS_WRITTEN` (`src/cymraeg_rule.py`); under 160 characters or the build cuts it.
 - **`/en/` old flat names:** `routes.redirects()` adds `/en/<pre>-:slug.html` for every section (76 of Cloudflare's 100 placeholder rules used).
