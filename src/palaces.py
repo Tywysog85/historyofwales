@@ -71,9 +71,13 @@ GROUPS = [
       "place-dindryfan.html", "place-mynydd-y-gaer.html", "place-dinaspowys-fort.html", "place-cardiff-castle.html"]),
     ("Gwynedd", "Gwynedd",
      ["place-aberffraw.html", "place-llysrhosyr.html", "place-garthcelyn.html", "place-deganwy.html", "place-dinasemrys.html",
-      "place-dolwyddelan.html"]),
-    ("Powys", "Powys", ["place-pengwern.html", "place-mathrafal.html", "place-sycharth.html", "place-glyndyfrdwy.html"]),
-    ("Deheubarth and Brycheiniog", "Deheubarth a Brycheiniog", ["place-dinefwr.html", "place-hendygwyn.html", "place-llangorse-crannog.html"]),
+      "place-dolwyddelan.html",
+      "place-dolbadarn.html", "place-cricieth.html", "place-ybere.html", "place-caernarfon.html", "place-harlech.html", "place-rhuddlan.html",
+      "place-ruthin-castle.html", "place-ewloe.html", "place-carndochan-castle.html", "place-penmynydd.html", "place-pennal.html"]),
+    ("Powys", "Powys", ["place-pengwern.html", "place-mathrafal.html", "place-sycharth.html", "place-glyndyfrdwy.html",
+      "place-powis.html", "place-dolforwyn.html", "place-dinasbran.html", "place-machynlleth.html"]),
+    ("Deheubarth and Brycheiniog", "Deheubarth a Brycheiniog", ["place-dinefwr.html", "place-hendygwyn.html", "place-llangorse-crannog.html",
+      "place-dryslwyn.html", "place-carregcennen.html", "place-cardigan.html", "place-nanhyfer.html", "place-narberth-castle.html", "place-castell-dinas-talgarth.html"]),
 ]
 
 STORY_EN = [
