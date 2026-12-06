@@ -320,6 +320,7 @@ PAGE = {
     "court-dinefwr.html": "g:place-dinefwr",
     "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",  # Ifan's own Glyndyfrdwy model (27 Nov 2026)
+    "place-glyndyfrdwy.html": "c:Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg",  # Glyndyfrdwy place page (6 Dec 2026)
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
     "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
     "court-conwy.html": "g:place-conwy",
@@ -388,6 +389,10 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Glyndyfrdwy (src/place_long_palace_glyndyfrdwy.py): Owain Glyndŵr's Mount
+    "Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg": ("Jeremy Bolwell, Geograph", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Owain Glyndŵr’s Mount at Glyndyfrdwy, seen from the A5 road in the Dee valley",
+           "Mwnt Owain Glyndŵr yng Nglyndyfrdwy, o’r A5 yn nyffryn Dyfrdwy"),
     # Erwood (src/lr_erwood.py): the old bridge over the Wye, 1920s
     "Old Erwood bridge (1293353).jpg": ("Percy Benzie Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "The old bridge over the Wye at Erwood, photographed by P. B. Abery of Builth Wells in the 1920s",
