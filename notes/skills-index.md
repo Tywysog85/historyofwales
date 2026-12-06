@@ -615,3 +615,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 5 December 2026, evening (word for word; short forms in SKILLS.md)**
 
 - Home search summary, /en/ flat redirects, Welsh Journals (browser, IIIF), lr_golden_age, slow-phone check, gallery viewer extras, next free file letter, growing long reads from cites.S, one story on many pages, person_long suffix gotcha, Theophilus Jones person page, pictures in town pages, fact-checking, alt_fill, revised model swap (poster), Welsh notes in 3D viewers, OCR with tesseract, daily run at high usage, evening/afternoon site checks, Symbols card, IndexNow loop, viewer captions changed, Strata Florida i(w) stops: lines 3134–3183
+
+**New skills as of 6 December 2026, evening (whole "New skills" section, word for word; regrouped short forms in SKILLS.md)**
+
+- Glyndyfrdwy model swap after a shrink, Cadw listing API, royal palaces hub cards, 3D viewer wrapper fixes (NARROW, TEXT_FIXES), 6 Dec audit checks, place page for a 3D model, A–Z sort by shown name, audit build checks (src/audit_checks.py), Gomer to Khumry sources; plus the 4–5 Dec short forms as they stood: lines 3188–3248
