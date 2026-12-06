@@ -173,6 +173,8 @@ VISIT = {
     # ---------- Glyndŵr, the Tudors, industry and today ----------
     "sycharth": V("cadw", "", "", "open",
                   note=("A small car park with information boards on the lane near the B4580, south of Llansilin.", "Maes parcio bach gyda byrddau gwybodaeth ar y lôn ger y B4580, i’r de o Lansilin.")),
+    "glyndyfrdwy": V("private", "", "", "outside",
+                     note=("Owain Glyndŵr’s Mount stands beside the A5 between Corwen and Glyndyfrdwy, with a small lay-by and a Cadw board; the field is private, so look from the stile.", "Saif Mwnt Owain Glyndŵr wrth ymyl yr A5 rhwng Corwen a Glyndyfrdwy, â chilfan fach a bwrdd Cadw; mae’r cae yn breifat, felly edrychwch o’r sticil.")),
     "pilleth": V("church", "", "", "church",
                  note=("The Wellingtonia trees on the hillside mark where the dead of Bryn Glas are said to lie.", "Mae’r coed Wellingtonia ar y llethr yn nodi lle dywedir bod meirw Bryn Glas yn gorwedd.")),
     "pennal": V("church", "", "", "church"),

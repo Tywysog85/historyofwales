@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Place page for one of Ifan's 3D models (Glyndyfrdwy, 6 Dec 2026):** add the place to `src/places2.py` with the same id as `place=` in `src/recon3d.py`, text in `src/place_long_palace_<id>.py` (listed in `PALACES`, `src/place_long.py`); the 3D box on the place page and the "full story" button on `/en/3d/<id>` then appear by themselves. A single Commons photo the cloud can't download (429): add an `EXTRA` line + `c:` PAGE line; the page hotlinks Commons until the PC picture job keeps a copy.
 - **Home search summary:** set in `build.py` (head_tags) and listed in `HEAD_AS_WRITTEN` (`src/cymraeg_rule.py`); under 160 characters or the build cuts it.
 - **`/en/` old flat names:** `routes.redirects()` adds `/en/<pre>-:slug.html` for every section (76 of Cloudflare's 100 placeholder rules used).
 - **Welsh Journals (blocked from the cloud, 403):** built-in browser on the PC: `journals.library.wales/search?query=...` + `get_page_text` for snippets (title, volume, page), `find` for the `/view/...` link; full article via IIIF manifest `iiif.llyfrgell.cymru/manifests/2.0/<issue>/manifest.json`, then `/iiif/<image id>/pct:12,9,76,43/1400,/0/default.jpg` (and `pct:12,50,76,44`) screenshots. Plain Text tab often empty; quote only what you saw. DWB articles and archive.org `_djvu.txt` curl fine.
