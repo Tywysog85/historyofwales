@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "Lost Monuments of Wales: What the Old Maps Remember", "Henebion Coll Cymru: Yr Hyn y Mae’r Hen Fapiau’n ei Gofio",
+     "The 401 cromlechi, stone circles, crosses, holy wells, royal courts and battlefields that the Victorian six-inch maps mark as ‘Site of’: the court at Aberffraw, the hollow oak of Nannau, Ffynnon Elian, and the fields of Bryn Glas, Coed Llathen and Pencon.",
+     "Y 401 o gromlechi, cylchoedd cerrig, croesau, ffynhonnau sanctaidd, llysoedd brenhinol a meysydd brwydr y mae mapiau chwe modfedd Fictoraidd yn eu nodi fel ‘Site of’: y llys yn Aberffraw, ceubren Nannau, Ffynnon Elian, a meysydd Bryn Glas, Coed Llathen a Phencon.",
+     "story-lost-monuments.html"),
     ("2026-12-06", "Lines Across the Land: Two New Ley Lines From the Old Six-Inch Maps", "Llinellau ar Draws y Tir: Dwy Linell Ley Newydd o’r Hen Fapiau Chwe Modfedd",
      "I searched every word on the Victorian six-inch maps of Wales for the cairns, stones, holy wells and old churches that the modern list has lost. They give two new lines, from Trehale to the stone ring of Meini Gwyr through St Teilo’s Well, and from Myarth to the cairns above Rhigos, set to the midwinter sunset, and three more stones on the old lines.",
      "Chwiliais bob gair ar fapiau chwe modfedd Fictoraidd Cymru am y carneddau, y meini, y ffynhonnau sanctaidd a’r hen eglwysi y mae’r rhestr fodern wedi’u colli. Maen nhw’n rhoi dwy linell newydd, o Drehale at gylch cerrig Meini Gwyr drwy Ffynnon Deilo, ac o’r Myarth at y carneddau uwchlaw’r Rhigos, ar fachlud haul canol gaeaf, a thri maen arall ar yr hen linellau.",
