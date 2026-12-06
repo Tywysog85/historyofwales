@@ -124,7 +124,7 @@
     var eyebrow = L(KIND[q.k]) + (q.tw ? " · " + esc(L(q.tw)) : "");
     var pic = q.ph ? '<figure class="wq-ph"><img src="' + esc(q.ph) + '" alt="' + esc(q.alt ? L(q.alt) : T("A photograph of the place to name", "Llun o’r lle i’w enwi")) + '" loading="eager" decoding="async">' +
       (q.cr ? '<figcaption>' + T("Photo: ", "Llun: ") + esc(q.cr[0]) + (q.cr[1] ? ", " + (q.cr[2] ? '<a href="' + esc(q.cr[2]) + '" target="_blank" rel="noopener license">' + esc(q.cr[1]) + "</a>" : esc(q.cr[1])) : "") + "</figcaption>" : "") + "</figure>" : "";
-    root.innerHTML = '<div class="wq-card"><div class="q-top"><span>' + T("Question ", "Cwestiwn ") + (G.i + 1) + " / " + n + "</span><span>" + T("Score ", "Sgôr ") + score +
+    root.innerHTML = '<div class="wq-card"><div class="q-top"><span>' + T("Question ", "Cwestiwn ") + (G.i + 1) + " / " + n + "</span><span class=\"wq-sc\" aria-live=\"polite\" aria-atomic=\"true\">" + T("Score ", "Sgôr ") + '<b class="wq-sn">' + score + "</b>" +
       (PRACTICE ? " · " + T("practice", "ymarfer") : "") + '</span></div><div class="q-bar"><i style="width:' + (G.i / n * 100) + '%"></i></div>' +
       '<p class="eyebrow wq-kind">' + eyebrow + "</p>" + pic + '<h3 class="wq-h">' + esc(L(q.h)) + "</h3>" +
       (q.t ? '<p class="wq-t">' + esc(L(q.t)) + "</p>" : "") + (q.c ? '<p class="wq-c">' + esc(L(q.c)) + "</p>" : "") +
@@ -142,6 +142,8 @@
     G.ans.push(a);
     if (!PRACTICE) { S = load(); S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); }   /* a reload or a closed tab loses nothing */
     Array.prototype.forEach.call(root.querySelectorAll(".wq-ans button"), function (x, i) { x.disabled = true; if (i === q.a) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
+    /* the running score moves as soon as the answer is marked, not on "Next question" (outside audit, 6 Dec 2026) */
+    var sn = root.querySelector(".wq-sn"); if (sn) sn.textContent = scoreOf(G.w, G.ans);
     var last = G.i === G.w.qs.length - 1;
     var fb = root.querySelector(".wq-fb");
     fb.innerHTML = '<div class="wq-x' + (q.p ? " has-pic" : "") + '">' + (q.p ? '<img src="' + esc(q.p) + '" alt="" loading="lazy" decoding="async">' : "") +
