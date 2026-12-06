@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **3D viewer wrapper fixes (audit 6 Dec 2026):** never edit Ifan's model; `tools/add_recon.py` adds the site's `NARROW` style (buttons wrap, notes box fits 320 px) and `TEXT_FIXES` (word fixes in the notes, Welsh twin in `tools/recon_cy/<id>.json`) on every import; refresh all with `add_recon.py --cy <id>`. Same-size edit + restore in one second leaves a stale `.pyc`: delete `src/__pycache__/<mod>*.pyc`.
+- **Checks from the 6 Dec audit:** `src/audit_checks.py` 9 (death years in 3D notes) and 10 (Welsh text names buttons by their Welsh label); `tools/key_pages_test.js` now tests timeline `#ev-` links and every 3D viewer at 320/360/390 px, EN + `?cy`, alone and in the place-page box (model files blocked, so it stays quick).
 - **Home search summary:** set in `build.py` (head_tags) and listed in `HEAD_AS_WRITTEN` (`src/cymraeg_rule.py`); under 160 characters or the build cuts it.
 - **`/en/` old flat names:** `routes.redirects()` adds `/en/<pre>-:slug.html` for every section (76 of Cloudflare's 100 placeholder rules used).
 - **Welsh Journals (blocked from the cloud, 403):** built-in browser on the PC: `journals.library.wales/search?query=...` + `get_page_text` for snippets (title, volume, page), `find` for the `/view/...` link; full article via IIIF manifest `iiif.llyfrgell.cymru/manifests/2.0/<issue>/manifest.json`, then `/iiif/<image id>/pct:12,9,76,43/1400,/0/default.jpg` (and `pct:12,50,76,44`) screenshots. Plain Text tab often empty; quote only what you saw. DWB articles and archive.org `_djvu.txt` curl fine.

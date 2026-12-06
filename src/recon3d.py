@@ -241,8 +241,8 @@ RECONS = [
               "cutaway button lifts away half the mound so you can see the stones holding up the capstone.",
               "Gwnes i’r ailgread 3D hwn o Bentre Ifan fy hun. Mae’n dangos y siambr tua 3600 CC, pan oedd wedi’i gwneud yn garnedd "
               "hir: y maen capan pum metr ar ei dri maen unionsyth pigfain, y drws yn wynebu’r de gyda’i lech gau, y blaengwrt crwm "
-              "â wyneb o gerrig, y twmpath hir yn rhedeg yn ôl i fyny’r bryn, a’r llethrau coediog o amgylch. Mae’r botwm Chamber "
-              "cutaway yn codi hanner y twmpath i ffwrdd er mwyn i chi weld y cerrig sy’n dal y maen capan."),
+              "â wyneb o gerrig, y twmpath hir yn rhedeg yn ôl i fyny’r bryn, a’r llethrau coediog o amgylch. Mae’r botwm Torlun y "
+              "siambr yn codi hanner y twmpath i ffwrdd er mwyn i chi weld y cerrig sy’n dal y maen capan."),
              ("The stones that still stand anchor the model, as Cadw’s record describes them. Timothy Darvill and Geoffrey Wainwright "
               "date the long cairn to about 3600 BC and give it about 40 metres; the Royal Commission gives about 30, and I have made it "
               "about 34. Excavators found traces of the mound and its front. Its full height, its covering and the woods are my "

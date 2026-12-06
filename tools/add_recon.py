@@ -94,6 +94,23 @@ CY_JS = r"""<script id="hw-cy">(function () {
 })();</script>"""
 
 
+# Site corrections to the words of a viewer's notes (outside audit, 6 Dec 2026), made on every import so a fresh copy
+# from Ifan's folder keeps them; his model and code are not touched. {id: [(old, new), ...]}; the Welsh twin goes in
+# tools/recon_cy/<id>.json under the corrected English.
+TEXT_FIXES = {
+    "dinefwr": [("associated with Rhys Gryg, who died in 1233.", "associated with Rhys Gryg, who died in 1234.")],
+}
+
+
+# Narrow phones (outside audit, 6 Dec 2026): the top buttons wrap onto a second row and the notes box has less padding
+# and a heading that wraps, so nothing is cut off at 320 px. Site wrapper only; Ifan's own styles stay as he made them.
+NARROW = """<style id="hw-narrow">
+@media (max-width:430px){.header-actions{flex-wrap:wrap;max-width:100%}.header-actions .chip{white-space:normal}
+dialog{padding:16px 14px;width:calc(100% - 16px);max-height:calc(100dvh - 24px)}
+dialog h2{font-size:1.45rem;line-height:1.15;overflow-wrap:break-word;margin-right:0}}
+</style>"""
+
+
 def gate(s, rid, mb):
     """The tap-to-start screen and the site's own head tags. Ifan's model and code are not touched."""
     sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -105,6 +122,8 @@ def gate(s, rid, mb):
     back = "https://historyofwales.cymru" + routes.url_for(f"court-{rid}.html")   # its own site page, /en/3d/<id>
     back_txt = title.split(" in about")[0].split(" in ")[0] + " in 3D: about this model"
     html = (GATE.replace("__TITLE__", title).replace("__MB__", str(mb)).replace("__BACK__", back).replace("__BACKTXT__", back_txt))
+    for old, new in TEXT_FIXES.get(rid, []):
+        s = s.replace(old, new)
     s = s.replace('<head>\n<base target="_blank">', "<head>", 1)   # every outside link in the notes already opens a new tab
     # The bare viewer is noindex: search engines show its site page /en/3d/<id> (and the Welsh twin) instead (24 Nov 2026)
     s = re.sub(r'<link rel="canonical"[^>]*>\n?', "", s)
@@ -113,6 +132,8 @@ def gate(s, rid, mb):
     if 'id="hw-gate"' not in s:
         s = s.replace("<body>", "<body>\n" + html, 1)
     s = re.sub(r'<script id="hw-cy">.*?</script>\n?', "", s, flags=re.S)   # always the newest copy
+    s = re.sub(r'<style id="hw-narrow">.*?</style>\n?', "", s, flags=re.S)
+    s = s.replace("</head>", NARROW + "\n</head>", 1)
     t_en, t_cy = (r.get("title") or (title, title))[:2]
     cyx = os.path.join(ROOT, "tools", "recon_cy", rid + ".json")
     x = {}
