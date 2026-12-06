@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "The Lord Rhys, the Wool Trade and the Civil War Told in Full", "Yr Arglwydd Rhys, y Fasnach Wlân a’r Rhyfel Cartref yn Llawn",
+     "The princes of Wales burning Rhuddlan ‘to the glory of the Welsh’ and the Eisteddfod Chair at Cardigan today; the weaver poets, Robert Owen of Newtown and the woollen factory where Hen Wlad fy Nhadau was born; and Raglan marching out with colours flying.",
+     "Tywysogion Cymru’n llosgi Rhuddlan ‘er gogoniant i’r Cymry’ a Chadair yr Eisteddfod yn Aberteifi heddiw; y beirdd-wehyddion, Robert Owen o’r Drenewydd a’r ffatri wlân lle ganed Hen Wlad fy Nhadau; a gwarchodlu Rhaglan yn gorymdeithio allan â’u baneri’n chwifio.",
+     "story-rhys.html"),
     ("2026-12-05", "From Gomer to the Khumry: Where Did the Cymry Come From?", "O Gomer i’r Khumry: O Ble Daeth y Cymry?",
      "A new long read in English and Cymraeg: the thousand-year search of the Cymry for their own beginnings, writer by writer, from Brutus of Troy in the History of the Britons and Geoffrey of Monmouth, through Gomer son of Japheth in Charles Edwards, Pezron, Theophilus Evans and Henry Rowlands, and the Cimmerians of Sharon Turner, Peter Roberts and Owen Pughe, to the house of Omri on the Black Obelisk, John Wilson and Edward Hine, and Alan Wilson and Baram Blackett’s Khumry.",
      "Erthygl newydd yn Saesneg a Chymraeg: chwilio mil o flynyddoedd y Cymry am eu dechreuadau eu hunain, awdur wrth awdur, o Frutus o Droea yn Hanes y Brythoniaid a Sieffre o Fynwy, drwy Gomer fab Jaffeth yn Charles Edwards, Pezron, Theophilus Evans a Henry Rowlands, a Chimeriaid Sharon Turner, Peter Roberts ac Owen Pughe, hyd at dŷ Omri ar yr Obelisg Du, John Wilson ac Edward Hine, a Khumry Alan Wilson a Baram Blackett.",
