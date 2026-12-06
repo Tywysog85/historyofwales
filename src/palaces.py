@@ -70,7 +70,7 @@ GROUPS = [
      ["place-caerleon.html", "place-caerwent.html", "place-portskewett.html", "place-mathern.html", "place-caerwrgan.html",
       "place-dindryfan.html", "place-mynydd-y-gaer.html", "place-dinaspowys-fort.html", "place-cardiff-castle.html"]),
     ("Gwynedd", "Gwynedd",
-     ["place-aberffraw.html", "place-llysrhosyr.html", "place-garthcelyn.html", "place-deganwy.html", "place-dinasemrys.html",
+     ["place-aberffraw.html", "place-llysrhosyr.html", "place-garthcelyn.html", "place-deganwy.html", "place-dinasemrys.html", "place-llys-nefyn.html",
       "place-dolwyddelan.html",
       "place-dolbadarn.html", "place-cricieth.html", "place-ybere.html", "place-caernarfon.html", "place-harlech.html", "place-rhuddlan.html",
       "place-ruthin-castle.html", "place-ewloe.html", "place-carndochan-castle.html", "place-penmynydd.html", "place-pennal.html"]),

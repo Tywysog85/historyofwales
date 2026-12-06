@@ -39,7 +39,7 @@ for _c in CATHEDRALS:
 
 # The royal palaces and courts (Ifan, 29 November 2026), one file per place: place_long_palace_<place>.py, and the
 # hub page's own sources (src/palaces.py, keys rp-)
-PALACES = ("dinaspowys_fort", "dindryfan", "mathern", "portskewett", "caerwrgan", "pengwern", "caerseion", "glyndyfrdwy")
+PALACES = ("dinaspowys_fort", "dindryfan", "mathern", "portskewett", "caerwrgan", "pengwern", "caerseion", "glyndyfrdwy", "llys_nefyn")
 for _c in PALACES:
     try:
         FILES.append(importlib.import_module("place_long_palace_" + _c))
