@@ -257,7 +257,7 @@ RECONS = [
                ("Timothy Darvill and Geoffrey Wainwright, Neolithic and Bronze Age Pembrokeshire (2016), pp. 85–87",
                 "https://eprints.bournemouth.ac.uk/26806/1/Darvill%20%26%20Wainwright%202016.pdf"),
                ("Royal Commission (Coflein), Pentre Ifan, 101450", "https://coflein.gov.uk/en/sites/101450")]),
-    dict(id="sycharth", place="sycharth", era="glyndwr", mb=80, group="court",
+    dict(id="sycharth", place="sycharth", era="glyndwr", mb=78, group="court",
          title=("Sycharth, c. 1400", "Sycharth tua 1400"),
          card=("Cross the bridge into Owain Glyndŵr’s court on its green mound, with its hall, mill and fishpond, in the summer of 1400.",
                "Croeswch y bont i lys Owain Glyndŵr ar ei domen werdd, gyda’i neuadd, ei felin a’i bysgodlyn, yn haf 1400."),
