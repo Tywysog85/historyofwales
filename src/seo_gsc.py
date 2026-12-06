@@ -1265,5 +1265,5 @@ D23 = {"person-alfred-russel-wallace.html": "Born at Usk in 1823, Wallace learnt
 T.update(T23); D.update(D23)
 # Tinopolis and the National Eisteddfod: shown with no clicks (Ifan approved 6 Dec 2026)
 T24 = {"event-tinopolis.html": "Tinopolis: How Llanelli Became Tinplate Capital of the World",
-       "event-the-national-eisteddfod.html": "The National Eisteddfod: Wales's Great Festival Since 1861"}
+       "event-the-national-eisteddfod.html": "The National Eisteddfod: Wales’s Great Festival Since 1861"}
 T.update(T24)
