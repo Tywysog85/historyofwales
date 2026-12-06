@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "Sycharth in 3D, Made New", "Sycharth mewn 3D o’r Newydd",
+     "My 3D model of Owain Glyndŵr’s court at Sycharth, as Iolo Goch praised it about 1400, is renewed: curtained beds for the poets above the ground, nine halls facing three yards along a winding lane, wardrobes as full as the shops of Cheapside, and the deer behind an oak paling on its bank.",
+     "Mae fy model 3D o lys Owain Glyndŵr yn Sycharth, fel y canodd Iolo Goch iddo tua 1400, wedi’i adnewyddu: gwelyau â llenni i’r beirdd uwchben y llawr, naw neuadd yn wynebu tri buarth ar hyd lôn droellog, cypyrddau dillad mor llawn â siopau Cheapside, a’r ceirw y tu ôl i balis derw ar ei glawdd.",
+     "place-sycharth.html"),
     ("2026-12-06", "Tinopolis and the National Eisteddfod", "Tinopolis a’r Eisteddfod Genedlaethol",
      "How Llanelli became the tinplate capital of the world, from the hand mills to Trostre and the song of the Sosban; and the National Eisteddfod from Aberdare in 1861 to the Chair, the Crown and a week on the Maes.",
      "Sut y daeth Llanelli yn brifddinas tunplat y byd, o’r melinau llaw i Drostre a chân y Sosban; a’r Eisteddfod Genedlaethol o Aberdâr yn 1861 i’r Gadair, y Goron ac wythnos ar y Maes.",
