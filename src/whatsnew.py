@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "The Story of Cymraeg and the Welsh Presidents Told in Full", "Hanes y Gymraeg a’r Arlywyddion Cymreig yn Llawn",
+     "The Urdd, Ysgol Dewi Sant and the first Welsh-medium schools in the story of Cymraeg; and Rowland Ellis of Bryn Mawr and Lewis Evans’s map of the colonies among the Welsh of early America.",
+     "Yr Urdd, Ysgol Dewi Sant a’r ysgolion Cymraeg cyntaf yn hanes y Gymraeg; a Rowland Ellis o Fryn Mawr a map Lewis Evans o’r trefedigaethau ymysg Cymry America gynnar.",
+     "story-language.html"),
     ("2026-12-06", "Lost Monuments of Wales: What the Old Maps Remember", "Henebion Coll Cymru: Yr Hyn y Mae’r Hen Fapiau’n ei Gofio",
      "The 401 cromlechi, stone circles, crosses, holy wells, royal courts and battlefields that the Victorian six-inch maps mark as ‘Site of’: the court at Aberffraw, the hollow oak of Nannau, Ffynnon Elian, and the fields of Bryn Glas, Coed Llathen and Pencon.",
      "Y 401 o gromlechi, cylchoedd cerrig, croesau, ffynhonnau sanctaidd, llysoedd brenhinol a meysydd brwydr y mae mapiau chwe modfedd Fictoraidd yn eu nodi fel ‘Site of’: y llys yn Aberffraw, ceubren Nannau, Ffynnon Elian, a meysydd Bryn Glas, Coed Llathen a Phencon.",
