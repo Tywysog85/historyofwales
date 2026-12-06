@@ -12,6 +12,7 @@ BOOKS = [
     ("Gerald of Wales", "The Journey through Wales and The Description of Wales", "9780140443394"),
     ("Sioned Davies", "The Mabinogion", "9780199218783"),
     ("John Davies", "A History of Wales", "9780140284751"),
+    ("Adrian Gilbert", "The Holy Kingdom", "9781931229180"),  # Invisible Cities Press 2002 paperback (Ifan, 6 Dec 2026)
 ]
 
 

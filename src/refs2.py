@@ -413,7 +413,7 @@ PAGES["arthur-circle"] = L(
      "Every person of early Welsh history and story, from the pedigrees, Lives, poems and stories.", "Pob person o hanes a chwedlau cynnar Cymru, o’r achau, y bucheddau, y cerddi a’r chwedlau."),
     BROMWICH_ARTHUR, GEOFFREY,
     (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
-     "The case for Arthur as a king of Gwent and Glamorgan, set out at length.", "Yr achos dros Arthur fel brenin Gwent a Morgannwg, wedi’i osod allan yn llawn."))
+     "The case for Arthur as a king of Gwent and Glamorgan, set out at length.", "Yr achos dros Arthur fel brenin Gwent a Morgannwg, wedi’i osod allan yn llawn.", "https://archive.org/details/holykingdom0000gilb"))
 
 GENERAL = {"timeline", "a-z", "questions", "onthisday", "people", "reference", "topics", "trails", "teachers", "stories", "journey"}
 
