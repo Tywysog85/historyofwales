@@ -444,7 +444,12 @@ var k=x.dataset&&x.dataset.src?'src':'href',u=k=='src'?x.dataset.src:x.getAttrib
 u=i<0?u+(u.indexOf('?')<0?'?':'&')+'cy':u.slice(0,i)+(u.slice(0,i).indexOf('?')<0?'?':'&')+'cy'+u.slice(i);k=='src'?x.dataset.src=u:x.setAttribute('href',u);});
 document.querySelectorAll('.rc-stage').forEach(function(s){var b=s.querySelector('button');b&&b.addEventListener('click',function(){
 var f=document.createElement('iframe');f.src=s.dataset.src;f.title=s.querySelector('img').alt;f.allow='fullscreen';f.setAttribute('allowfullscreen','');
-s.innerHTML='';s.appendChild(f);s.classList.add('on');f.focus();});});</script>"""
+s.innerHTML='';s.appendChild(f);s.classList.add('on');f.focus();});});
+/* While a 3D viewer (or its notes, which sit inside it) is on screen, the page's floating chapter bar and back-to-top button
+   step aside so they never cover the model, its words or its buttons (outside audit, 6 Dec 2026). */
+(function(){var st=document.querySelectorAll('.rc-stage');if(!st.length||!('IntersectionObserver' in window))return;var on=new Set();
+var io=new IntersectionObserver(function(es){es.forEach(function(x){x.isIntersecting?on.add(x.target):on.delete(x.target);});
+document.documentElement.classList.toggle('r3d-in-view',on.size>0);},{threshold:0.05});st.forEach(function(s){io.observe(s);});})();</script>"""
 
 CSS = """
 .rc-box { margin: 2.2rem 0 }
@@ -456,6 +461,7 @@ CSS = """
 .rc-stage.on { aspect-ratio: auto; height: min(82vh, 760px) }
 .rc-stage iframe { width: 100%; height: 100%; border: 0; display: block }
 @media (max-width: 700px) { .rc-stage.on { height: 80vh } .rc-stage { aspect-ratio: 4 / 3 } }
+html.r3d-in-view .toc-pill, html.r3d-in-view .to-top { display: none !important }  /* never over a 3D viewer (audit 6 Dec 2026) */
 .rc-credit { margin: .6rem 0 1rem }
 .rc-srcs { display: grid; gap: .4rem; padding-left: 1.2rem; font-size: .95rem }
 """

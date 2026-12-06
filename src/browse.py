@@ -171,6 +171,7 @@ def page(index, pages):
     tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" id="bz-q" placeholder="Narrow the list: type a name…‖Culhau’r rhestr: teipiwch enw…" '
              f'aria-label="Narrow the list‖Culhau’r rhestr" autocomplete="off"></div>'
              f'<div class="sf bz-f">' + g["sf_toggle"]("Kind, Age", "Math, Oes") + group("kind", "Kind", "Math", kinds) + group("age", "Age", "Oes", ages)
+             + f'<p class="bz-agenote" id="bz-agenote" hidden>{bi("Towns and villages are not filed under a single age: each town page tells its story through every age. Choose another kind to filter by age.", "Nid yw trefi a phentrefi wedi’u rhoi dan un oes: mae tudalen pob tref yn adrodd ei hanes drwy bob oes. Dewiswch fath arall i hidlo fesul oes.")}</p>'
              + f'<div class="sf-foot bz-foot"><p class="people-count" id="bz-count" role="status" aria-live="polite"></p>'
              f'<button type="button" class="btn bz-clear" id="bz-clear" hidden>{bi("Clear all filters", "Clirio pob hidlydd")}</button></div></div>' + g["SF_FOLD_JS"])
     none = (f'<div class="ref-none bz-none" id="bz-none" hidden><p>{bi("Nothing matches. The words you typed, or the Kind or Age you chose, may be hiding the page you want. Clear them and start again, or try the search button at the top of the page.", "Does dim yn cyfateb. Efallai fod y geiriau a deipiwyd, neu’r Math neu’r Oes a ddewiswyd, yn cuddio’r dudalen rydych chi ei heisiau. Cliriwch nhw a dechrau eto, neu rhowch gynnig ar y botwm chwilio ar frig y dudalen.")}</p>'
@@ -214,7 +215,7 @@ CSS = """
 .bz-list li[hidden],.bz-group[hidden]{display:none}
 .bz-f{margin-top:.4rem}
 .bz-foot{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}.bz-foot .people-count{margin:0}
-.bz-clear[hidden]{display:none}.bz-none{margin:1rem 0}.bz-none p{margin:0 0 .7rem}
+.bz-clear[hidden]{display:none}.bz-f .chip:disabled{opacity:.45;cursor:not-allowed}.bz-agenote{margin:.3rem 0 .6rem;color:var(--muted);font-size:.92rem}.bz-agenote[hidden]{display:none}.bz-none{margin:1rem 0}.bz-none p{margin:0 0 .7rem}
 @media (max-width:640px){.ref-letters.bz-letters{position:static;gap:.25rem}.bz-letters a{min-width:1.95rem;height:1.95rem}.bz-list{columns:1}}
 """
 
@@ -223,7 +224,7 @@ JS = """<script>
   var d = document, q = d.getElementById("bz-q"), count = d.getElementById("bz-count"), none = d.getElementById("bz-none");
   if (!q) return;
   var cy = function () { return d.documentElement.classList.contains("cy"); };
-  var want = { kind: "", age: "" };
+  var want = { kind: "", age: "" }, agenote = d.getElementById("bz-agenote");
   var fold = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[’']/g, ""); };
   var params = new URLSearchParams(location.search);
   if (params.get("kind")) want.kind = params.get("kind");
@@ -255,7 +256,12 @@ JS = """<script>
         });
         var s = b.querySelector(".n"); if (s) s.textContent = n;
         b.classList.toggle("zero", n === 0);
+        /* a choice that would show nothing can't be picked (outside audit, 6 Dec 2026); one already chosen stays, so it can be undone */
+        b.disabled = n === 0 && !!v && want[f] !== v;
       });
+      /* towns and villages are not filed under one age (each town page runs through every age), so say so beside the Age chips */
+      var ages = [].slice.call(d.querySelectorAll('.bz-f .chip[data-f="age"]')).filter(function (b) { return b.dataset.v; });
+      if (agenote) agenote.hidden = !(want.kind === "towns" && !want.age && ages.length && ages.every(function (b) { return b.classList.contains("zero"); }));
     }
     /* the count says which filters are on, and one button clears them all (outside audit, 5 Dec 2026) */
     var on = [];
