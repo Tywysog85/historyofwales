@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "Under One Roof: The Longhouses of Epynt and the Builth Hills", "Dan yr Un To: Tai Hir Epynt a Bryniau Buallt",
+     "My longhouse story from Powys grows: Parc Farm at Llangammarch, at 144 feet nearly twice the length of Llannerch-y-cawr, with its bread oven, oak posts and lofted cow-house; and up on Mynydd Epynt, the farmhouses Iorwerth Peate measured in June 1940 before the families had to leave.",
+     "Mae fy stori am dai hir Powys yn tyfu: Fferm Parc yn Llangamarch, 144 troedfedd o hyd, bron ddwywaith hyd Llannerch-y-cawr, â’i phopty bara, ei physt derw a’i beudy â thaflod; ac i fyny ar Fynydd Epynt, y ffermdai a fesurodd Iorwerth Peate ym Mehefin 1940 cyn i’r teuluoedd orfod gadael.",
+     "story-builth-longhouses.html"),
     ("2026-12-06", "Glyndyfrdwy: Where Owain Glyndŵr Became Prince of Wales", "Glyndyfrdwy: Lle Daeth Owain Glyndŵr yn Dywysog Cymru",
      "A new page on Owain’s court in the Dee valley, the glen of the holy river that gave him his name: the lords of Glyndyfrdwy, the mount and the moat, the park, the quarrel over Croesau, the red dragon raised on 16 September 1400, the winters of feasting and the fire of 1403.",
      "Tudalen newydd am lys Owain yn nyffryn Dyfrdwy, glyn yr afon sanctaidd a roes iddo ei enw: arglwyddi Glyndyfrdwy, y mwnt a’r ffos, y parc, y cweryl am Groesau, y ddraig goch a godwyd ar 16 Medi 1400, y gaeafau o wledda a thân 1403.",
