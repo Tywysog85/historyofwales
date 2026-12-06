@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "Tinopolis and the National Eisteddfod", "Tinopolis a’r Eisteddfod Genedlaethol",
+     "How Llanelli became the tinplate capital of the world, from the hand mills to Trostre and the song of the Sosban; and the National Eisteddfod from Aberdare in 1861 to the Chair, the Crown and a week on the Maes.",
+     "Sut y daeth Llanelli yn brifddinas tunplat y byd, o’r melinau llaw i Drostre a chân y Sosban; a’r Eisteddfod Genedlaethol o Aberdâr yn 1861 i’r Gadair, y Goron ac wythnos ar y Maes.",
+     "event-tinopolis.html"),
     ("2026-12-06", "The Story of Cymraeg and the Welsh Presidents Told in Full", "Hanes y Gymraeg a’r Arlywyddion Cymreig yn Llawn",
      "The Urdd, Ysgol Dewi Sant and the first Welsh-medium schools in the story of Cymraeg; and Rowland Ellis of Bryn Mawr and Lewis Evans’s map of the colonies among the Welsh of early America.",
      "Yr Urdd, Ysgol Dewi Sant a’r ysgolion Cymraeg cyntaf yn hanes y Gymraeg; a Rowland Ellis o Fryn Mawr a map Lewis Evans o’r trefedigaethau ymysg Cymry America gynnar.",
