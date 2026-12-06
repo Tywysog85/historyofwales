@@ -320,7 +320,8 @@ PAGE = {
     "court-dinefwr.html": "g:place-dinefwr",
     "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",  # Ifan's own Glyndyfrdwy model (27 Nov 2026)
-    "place-glyndyfrdwy.html": "c:Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg",  # Glyndyfrdwy place page (6 Dec 2026)
+    "place-glyndyfrdwy.html": "c:Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg",
+    "place-llys-nefyn.html": "c:Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg",  # Llys Nefyn (6 Dec 2026)  # Glyndyfrdwy place page (6 Dec 2026)
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
     "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
     "court-conwy.html": "g:place-conwy",
@@ -389,6 +390,10 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Llys Nefyn (src/place_long_palace_llys_nefyn.py): the watch tower on the court mound
+    "Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg": ("Gordon Hatton, Geograph", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The old watch tower on the mound of Llys Nefyn, in the middle of Nefyn",
+           "Yr hen dŵr gwylio ar domen Llys Nefyn, yng nghanol Nefyn"),
     # Glyndyfrdwy (src/place_long_palace_glyndyfrdwy.py): Owain Glyndŵr's Mount
     "Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg": ("Jeremy Bolwell, Geograph", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Owain Glyndŵr’s Mount at Glyndyfrdwy, seen from the A5 road in the Dee valley",
