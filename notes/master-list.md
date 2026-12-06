@@ -25,6 +25,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Existing pages straight to 10+ minutes begins (about 350 a week). First: the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt (Ifan 5 Dec), then /mnt/project-files/stats/gsc-short-pages-4dec.md, highest showings first.
 - Book pages batch 2, Mon 7 to Tue 8 Dec: Breconshire and Independent Nation (items 21 to 35, with the independence questions page) and 15 to grow.
 - Book pages batch 3, Wed 9 to Thu 10 Dec: items 36 to 46 and 13 to grow.
+- Book pages batch 4, Mon 14 to Tue 15 Dec (Ifan approved 6 Dec): about 15 to 20 more new long reads from the uploaded books (items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`).
 - The daily and weekly streams carry on.
 - Mon 7 Dec: universities, 6 a day at 9 AM (hub and 3 live 4 Dec; list `/mnt/project-files/universities/`); Welsh poets' poems, about 15 a week from 10:30 AM; Welsh spelling and grammar check (Cysill) and the weekly search (Google and Bing) improvements at 12 PM, every Monday; the 19 long reads still at 8 to 9 minutes grown to 10+ at 1 PM (`/mnt/project-files/long-reads-to-ten/list.md`).
 - Mon 7 Dec 1:15 AM: royal homes, 7 new ten-minute court pages (EN + CY) and 2 or 3 shared pages for the 17 smaller courts (list: shared `royal-homes/missing-6dec.md`; royal homes thread). The 21 existing pages got cards on /en/royal-palaces on 6 Dec.
