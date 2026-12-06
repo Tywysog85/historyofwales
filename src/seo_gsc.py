@@ -1263,3 +1263,7 @@ T.update(T22); D.update(D22); TC.update(TC22); DC.update(DC22)
 T23 = {"person-alfred-russel-wallace.html": "Alfred Russel Wallace: The Welshman Who Found Evolution"}
 D23 = {"person-alfred-russel-wallace.html": "Born at Usk in 1823, Wallace learnt his science in the Welsh hills, found natural selection on his own in the Malay islands, and was read beside Darwin in 1858."}
 T.update(T23); D.update(D23)
+# Tinopolis and the National Eisteddfod: shown with no clicks (Ifan approved 6 Dec 2026)
+T24 = {"event-tinopolis.html": "Tinopolis: How Llanelli Became Tinplate Capital of the World",
+       "event-the-national-eisteddfod.html": "The National Eisteddfod: Wales’s Great Festival Since 1861"}
+T.update(T24)
