@@ -12,6 +12,10 @@ stop (the build stops):
   7. Long reads: every long read is a 10-minute read or more (230 words a minute, src/read_time.py). The ones already
      short when the check began are in src/long_reads_short_known.txt and only warn until they are grown.
   8. Every English page has its Cymraeg pair (the page's hreflang="cy" link points to a page that was built).
+Added after the audit of 6 December 2026:
+  9. Check 6 also reads the notes inside every 3D viewer (src/static/recon/<id>/index.html), English and Welsh.
+ 10. Welsh words about a 3D viewer (src/recon3d.py and tools/recon_cy/<id>.json) name its buttons by their Welsh
+     labels ("Torlun y siambr", never "Chamber cutaway").
 Internal links to missing pages were already checked by the build before this (the link check in build.py).
 """
 import html, json, os, re, unicodedata
@@ -129,6 +133,8 @@ def deaths(site):
     bad = []
     files = [os.path.join(dp, f) for lang in ("en", "cy") for dp, _, fs in os.walk(os.path.join(site, lang)) for f in fs if f.endswith(".html")]
     files += [os.path.join(site, f) for f in ("search.json", os.path.join("cy", "search.json"))]
+    rd = os.path.join(HERE, "static", "recon")   # the 3D viewers' own notes (audit, 6 Dec 2026)
+    files += [os.path.join(rd, r, "index.html") for r in (sorted(os.listdir(rd)) if os.path.isdir(rd) else [])]
     for path in files:
         s = _read(path)
         if "died" not in s and "farw" not in s and "d. " not in s:
@@ -188,12 +194,35 @@ def pairs(site):
     return bad
 
 
+def cy_buttons():
+    """10: a Welsh sentence about a 3D viewer names each button by the Welsh label the reader sees on it."""
+    import recon3d
+    bad = []
+    for r in recon3d.RECONS:
+        rid = r["id"]
+        cyx = os.path.join(ROOT, "tools", "recon_cy", rid + ".json")
+        if not os.path.exists(cyx):
+            continue
+        x = json.load(open(cyx, encoding="utf-8")).get("text", {})
+        d = os.path.join(HERE, "static", "recon", rid)
+        labels = set(re.findall(r"<button\b[^>]*>([^<]{4,40})</button>", _read(os.path.join(d, "index.html"))))
+        labels |= set(re.findall(r'\bname:"([^"]{4,40})"', _read(os.path.join(d, "app.js"))))
+        labels = {l.strip() for l in labels if x.get(l.strip()) and x[l.strip()] != l.strip()}
+        welsh = [a[1] for a in r.get("about", []) if isinstance(a, (list, tuple)) and len(a) > 1]
+        welsh += [v for k, v in x.items() if isinstance(v, str) and len(k) > 40]
+        for w in welsh:
+            for l in labels:
+                if re.search(r"(?<![\w’])" + re.escape(l) + r"(?![\w’])", w):
+                    bad.append(f"3D {rid}: Welsh text names the button '{l}'; the Welsh viewer calls it '{x[l]}'")
+    return bad
+
+
 def check(site):
-    bad = az(site) + whatsnew() + gallery(site) + viewers() + quiz() + deaths(site) + pairs(site)
+    bad = az(site) + whatsnew() + gallery(site) + viewers() + quiz() + deaths(site) + pairs(site) + cy_buttons()
     lr, still = long_reads(site)
     bad += lr
     if still:
         print(f"Long reads still under 10 minutes (src/long_reads_short_known.txt, grow them): {len(still)}: {', '.join(still[:8])}{' …' if len(still) > 8 else ''}")
     if bad:
         raise SystemExit(f"Audit checks failed on {len(bad)} point(s) (src/audit_checks.py): " + "; ".join(bad[:12]))
-    print("Audit checks (5 Dec 2026): A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs: all fine")
+    print("Audit checks (5 Dec 2026): A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years (pages, search, 3D notes), long reads, Cymraeg pairs, Welsh 3D button names: all fine")

@@ -273,7 +273,7 @@ PLACES = [
  dict(id="paviland", en="Paviland Cave", cy="Ogof Paviland", era="ancient", lat=51.549, lon=-4.255, year="c. 31,000 BC", ill="cave", src="Red_Lady_of_Paviland",
   dEn="Goat’s Hole, a sea cave on Gower, held the ‘Red Lady’, a young man buried with ivory and shells and stained with red ochre.",
   dCy="Yn Ogof yr Afr, ogof fôr ar Benrhyn Gŵyr, roedd ‘Dynes Goch’ Paviland, dyn ifanc a gladdwyd gydag ifori a chregyn ac wedi’i liwio ag ocr coch."),
- dict(id="pentreifan", en="Pentre Ifan", cy="Pentre Ifan", era="ancient", lat=51.999, lon=-4.770, year="c. 3500 BC", ill="dolmen", src="Pentre_Ifan",
+ dict(id="pentreifan", en="Pentre Ifan", cy="Pentre Ifan", era="ancient", lat=51.999, lon=-4.770, year="c. 3600–3500 BC", ill="dolmen", src="Pentre_Ifan",
   dEn="A burial chamber whose 16-tonne capstone still balances on three uprights, looking out over the Preseli Hills where Stonehenge’s bluestones were quarried.",
   dCy="Siambr gladdu y mae ei maen capan 16 tunnell yn dal i gydbwyso ar dair carreg, gan edrych dros y Preseli lle chwarelwyd cerrig gleision Côr y Cewri."),
  dict(id="orme", en="Great Orme Mines", cy="Mwyngloddiau’r Gogarth", era="ancient", lat=53.333, lon=-3.851, year="c. 2000 BC", ill="cave", src="Great_Orme_Mines",

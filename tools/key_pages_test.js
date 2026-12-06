@@ -3,6 +3,8 @@
 //  - People: typing "Glyndŵr" leaves only a few people; a nonsense word leaves none
 //  - Search button opens the search box; timeline search "1282" finds an event; the quiz has buttons; the map opens on Kingdoms
 //  - every page checked does not scroll sideways (no picture or row wider than the screen)
+//  - timeline deep links land on the event; every 3D viewer's buttons and notes heading fit at 320/360/390 px, English
+//    and Welsh, on their own and in the place page's box (audit, 6 Dec 2026)
 // Run: node tools/key_pages_test.js                 key pages + overflow on a sample of each kind of page
 //      node tools/key_pages_test.js --all           overflow on every page (about 25 min)
 //      node tools/key_pages_test.js en/people/x.html cy/...   overflow on the pages you changed as well
@@ -59,6 +61,48 @@ function sample(all) {   // a few of each kind: the first part of the address (e
     if ((await visible('main button')) < 3) bad.push(lang + '/quiz: the quiz has no buttons');
     await go((lang === 'en' ? 'en/places/' : 'cy/lleoedd/') + '#kingdoms');
     if (!(await p.evaluate(() => [...document.querySelectorAll('button[aria-pressed="true"]')].some(x => /Kingdoms|Teyrnasoedd/.test(x.textContent))))) bad.push(lang + ': the map does not open on Kingdoms');
+  }
+  // Deep links (audit, 6 Dec 2026): some targets are made by script, so open them in the running page
+  for (const lang of ['en', 'cy']) {
+    await go(lang + '/timeline');
+    const ev = await p.$eval('[id^="ev-"]', e => e.id).catch(() => null);
+    if (!ev) bad.push(lang + '/timeline: no events to link to'); else {
+      const last = await p.$$eval('[id^="ev-"]', l => l[Math.floor(l.length * 0.7)].id);
+      await go(lang + '/timeline#' + last); await p.waitForTimeout(800);
+      const r = await p.$eval('#' + last, e => { const b = e.getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight; }).catch(() => false);
+      if (!r) bad.push(`${lang}/timeline#${last}: the link does not land on the event`);
+    }
+  }
+  // 3D viewers at narrow phone widths (audit, 6 Dec 2026): every top button and the notes heading fully on screen,
+  // English and Welsh, on their own (recon/<id>/) and in the place page's box. Nothing big loads on their own (the tap screen is lifted by script).
+  const fits = async (fr) => fr.evaluate(() => {
+    const W = innerWidth, out = [];
+    document.querySelectorAll('.header-actions button').forEach(x => { const b = x.getBoundingClientRect();
+      if (x.offsetParent && (b.left < -1 || b.right > W + 1)) out.push(`'${x.textContent.trim()}' button runs off (${Math.round(b.right)} of ${W}px)`); });
+    const d = document.querySelector('dialog'); if (d) { if (!d.open) d.showModal();
+      const h = d.querySelector('h2'), db = d.getBoundingClientRect();
+      if (db.left < -1 || db.right > W + 1) out.push('notes box runs off');
+      if (h && (h.scrollWidth > h.clientWidth + 1 || h.getBoundingClientRect().right > db.right + 1)) out.push(`notes heading '${h.textContent.trim()}' cut off`);
+      d.close(); }
+    return out; });
+  const RD = path.join(SITE, 'recon'), ids = fs.existsSync(RD) ? fs.readdirSync(RD).filter(d => fs.existsSync(path.join(RD, d, 'index.html'))) : [];
+  for (const w of [320, 360, 390]) {
+    const c3 = await b.newContext({ viewport: { width: w, height: 700 } }), q3 = await c3.newPage();
+    await q3.route(/\.(txt|glb|bin)(\?|$)/, r => r.abort());   // never the model itself: only the page around it is checked
+    for (const id of ids) for (const cy of ['', '?cy']) {
+      await q3.goto(`${BASE}recon/${id}/index.html${cy}`, { waitUntil: 'load' }).catch(() => {});
+      await q3.evaluate(() => { const g = document.getElementById('hw-gate'); g && g.remove(); });
+      (await fits(q3)).forEach(x => bad.push(`3D ${id}${cy} at ${w}px: ${x}`));
+    }
+    for (const u of ['en/places/pentreifan.html', 'cy/lleoedd/pentreifan.html', 'en/places/strataflorida.html', 'cy/lleoedd/strataflorida.html']) {
+      if (!file('/' + u)) { bad.push(u + ': missing'); continue; }
+      await q3.goto(BASE + u, { waitUntil: 'load' }); const go3 = await q3.$('.rc-go button');
+      if (!go3) { bad.push(u + ': no 3D box'); continue; }
+      await go3.click(); await q3.waitForSelector('.rc-stage iframe'); const fr = await (await q3.$('.rc-stage iframe')).contentFrame();
+      await fr.waitForLoadState('load').catch(() => {}); await q3.waitForTimeout(300);
+      (await fits(fr)).forEach(x => bad.push(`3D box on ${u} at ${w}px: ${x}`));
+    }
+    await c3.close();
   }
   // pages that once ran off a phone: always checked (long source names, the longest place name, wide pictures)
   const ALWAYS = ['cy/pobl/hugh-owen-thomas.html', 'en/people/ernest-jones.html', 'cy/pobl/jimmy-wilde.html', 'en/people/mary-dillwyn.html',
