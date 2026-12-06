@@ -80,9 +80,9 @@ def main():
                 e, n = TO_GRID.transform(s["lon"], s["lat"])
                 pts.append(dict(sam=p, cadw=s["n"], type=s["p"].get("SiteType", ""), lat=s["lat"], lon=s["lon"], e=e, n=n))
             else:  # (key, easting, northing): a place not on Cadw's list, its position read from the OS map
-                key, e, n = p
+                key, e, n, *kind = p  # kind: e.g. "Old Map Stone", see KIND in src/leylines.py
                 lon, lat = TO_LL.transform(e, n)
-                pts.append(dict(sam=key, cadw="", type="", lat=lat, lon=lon, e=e, n=n))
+                pts.append(dict(sam=key, cadw="", type=kind[0] if kind else "", lat=lat, lon=lon, e=e, n=n))
         xy = np.array([[p["e"], p["n"]] for p in pts])
         c = xy.mean(0)
         u = np.linalg.svd(xy - c)[2][0]  # the direction of the straightest line through them
