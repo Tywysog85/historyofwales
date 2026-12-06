@@ -1,6 +1,7 @@
 # Lines across the land: the ley lines and cairns of Wales (story-leys.html). Alfred Watkins and his old straight
 # tracks, the cairns, standing stones, hillforts, mounds and churches that fall in line across Wales, the churches
-# built on the old holy places, and eight lines measured on the Ordnance Survey's National Grid.
+# built on the old holy places, and ten lines measured on the Ordnance Survey's National Grid
+# (the ninth and tenth, and three more points on the first eight, found on the six-inch maps of 1888 to 1913, December 2026).
 # Asked for by Ifan, 16 November 2026: "I want a page on the ley lines in Wales and Britain, and the cairns that run in
 # a perfectly straight line ... and churches being built on these ley lines as well", "make sure you talk about the
 # straight lines across the land, cairns, standing stones, hill forts, mounds, old churches and forts, all aligning
@@ -53,6 +54,14 @@ KIND = {
     "Stone Setting": ("four standing stones", "pedwar maen hir"),
     "Church": ("church", "eglwys"),
     "Enclosure - Defensive": ("defended enclosure", "clostir amddiffynedig"),
+    "Rath": ("camp", "gwersyll"),
+    "Enclosure": ("enclosure", "clostir"),
+    "Henge": ("henge", "henge"),
+    # found on the Ordnance Survey six-inch maps of 1888 to 1913, not on Cadw's list
+    "Old Map Stone": ("stone marked on the old six-inch map", "maen ar yr hen fap chwe modfedd"),
+    "Old Map Cairn": ("cairn marked on the old six-inch map", "carnedd ar yr hen fap chwe modfedd"),
+    "Holy Well": ("holy well, on the old six-inch map", "ffynnon sanctaidd, ar yr hen fap chwe modfedd"),
+    "Old Church": ("church, on the old six-inch map", "eglwys, ar yr hen fap chwe modfedd"),
 }
 
 # The lines: id, name, and each monument as (Cadw number, English name, Welsh name), in order along the line.
@@ -73,6 +82,7 @@ LINES = [
         ("PE300", "The cairns on Foel Cwmcerwyn", "Y carneddau ar Foel Cwmcerwyn"),
         ("PE498", "Carn Menyn", "Carn Menyn"),
         ("PE499", "Carn Ferched", "Carn Ferched"),
+        ("maendu", "Carreg Maen-du", "Carreg Maen-du", 216184, 233208, "Old Map Stone"),
         ("PE325", "Round barrow near Crymych", "Crug crwn ger Crymych")]),
     dict(id="coast", en="The Pencaer line", cy="Llinell Pencaer", sites=[
         ("PE471", "Garn Fechan", "Garn Fechan"),
@@ -81,6 +91,7 @@ LINES = [
         ("PE033", "Pen-rhiw burial chamber", "Siambr gladdu Pen-rhiw"),
         ("PE030", "Garn Wen burial chambers", "Siambrau claddu Garn Wen"),
         ("PE503", "Standing stone near Hendre", "Maen hir ger Hendre"),
+        ("keeping", "The Keeping Stone, Newport", "Y Keeping Stone, Trefdraeth", 204600, 239277, "Old Map Stone"),
         ("PE056", "Carreg Coetan Arthur", "Carreg Coetan Arthur")]),
     dict(id="elan", en="The Elan and Radnor line", cy="Llinell Elan a Maesyfed", sites=[
         ("RD195", "Rhos y Gelynnen stone row", "Rhes gerrig Rhos y Gelynnen"),
@@ -103,6 +114,7 @@ LINES = [
         ("CD056", "Hillfort above Goginan", "Bryngaer uwchlaw Goginan")]),
     dict(id="mon", en="The Menai line", cy="Llinell y Fenai", sites=[
         ("AN054", "The old church of St Nidan, Llanidan", "Hen eglwys Sant Nidan, Llanidan"),
+        ("pentir", "The stone near Pentir", "Y maen ger Pentir", 256917, 368968, "Old Map Stone"),
         ("CN344", "Cairn above Cras", "Carnedd uwchlaw Cras"),
         ("CN345", "Ring cairn above Cras", "Carnedd gylchog uwchlaw Cras"),
         ("CN342", "Cairn by Foel Dduarth", "Carnedd ger Foel Dduarth"),
@@ -122,11 +134,30 @@ LINES = [
         ("RD004", "The Four Stones, Walton", "Y Pedwar Maen, Walton"),
         ("RD069", "Bryn y Maen stone row", "Rhes gerrig Bryn y Maen"),
         ("RD109", "Bryn y Maen barrow", "Crug Bryn y Maen")]),
+    dict(id="glandy", en="The Meini Gwyr line", cy="Llinell Meini Gwyr", sites=[
+        ("PE509", "Standing stone by Trehale", "Maen hir ger Trehale"),
+        ("PE297", "Ty Newydd Grug standing stone", "Maen hir Tŷ Newydd Grug"),
+        ("PE025", "Colston burial chamber", "Siambr gladdu Colston"),
+        ("PE240", "Castell Hendre", "Castell Hendre"),
+        ("PE409", "Standing stone south of Prysg", "Maen hir i’r de o’r Prysg"),
+        ("teilo", "St Teilo’s Well, Maenclochog", "Ffynnon Deilo, Maenclochog", 210146, 226985, "Holy Well"),
+        ("colman", "St Colman’s church, Llangolman", "Eglwys Sant Colman, Llangolman", 211637, 226818, "Old Church"),
+        ("CM052", "Yr Allor", "Yr Allor"),
+        ("CM051", "Meini Gwyr", "Meini Gwyr")]),
+    dict(id="myarth", en="The Myarth line", cy="Llinell y Myarth", sites=[
+        ("BR116", "Myarth camp", "Gwersyll y Myarth"),
+        ("BR374", "Pant Serthfa stone row", "Rhes gerrig Pant Serthfa"),
+        ("BR286", "Buarth y Caerau cairn", "Carnedd Buarth y Caerau"),
+        ("GM569", "Garn Pontsticill", "Garn Pontsticill"),
+        ("GM600", "Cefn Cil-sanws enclosure", "Clostir Cefn Cil-sanws"),
+        ("rhigos", "The cairn above Rhigos", "Y garnedd uwchlaw’r Rhigos", 295003, 204119, "Old Map Cairn"),
+        ("GM564", "Craig y Bwlch cairn", "Carnedd Craig y Bwlch")]),
 ]
-LINES.sort(key=lambda x: ["ingli", "ridge", "coast", "elan", "four", "pumlumon", "mon", "hay"].index(x["id"]))  # the order of the text
+LINES.sort(key=lambda x: ["ingli", "ridge", "coast", "elan", "four", "pumlumon", "mon", "hay", "glandy", "myarth"].index(x["id"]))  # the order of the text
 for _l in LINES:
     _l["names"] = {s[0]: (s[1], s[2]) for s in _l["sites"]}
-    _l["sites"] = [s[0] for s in _l["sites"]]
+    # a place not on Cadw's list, found on the old six-inch map: (key, English, Welsh, easting, northing, kind)
+    _l["sites"] = [s[0] if len(s) == 3 else (s[0], s[3], s[4], s[5]) for s in _l["sites"]]
 
 # The Ordnance Survey maps: one for the whole of each line, and closer views (z = map zoom; around = the middle as an
 # OS grid easting and northing; km = width and height). "also" draws a second line on the same map.
@@ -240,7 +271,7 @@ def wales_map(geo):
             x, y = xy(p["lat"], p["lon"])
             svg += f'<circle class="ley-wd" cx="{x:.1f}" cy="{y:.1f}" r="2.6"/>'
         mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
-        off = {"ingli": (30, -24), "ridge": (8, 22), "coast": (-34, -16), "four": (16, -16), "elan": (0, 22), "hay": (22, 4), "mon": (0, -22), "pumlumon": (-4, 22)}.get(ln["id"], (0, -20))
+        off = {"ingli": (30, -24), "ridge": (8, 22), "coast": (-34, -16), "four": (16, -16), "elan": (0, 22), "hay": (22, 4), "mon": (0, -22), "pumlumon": (-4, 22), "glandy": (-30, 26), "myarth": (-34, -6)}.get(ln["id"], (0, -20))
         href = f"#map-{ln['id']}" if ln["id"] in DATA["maps"] else f"#sites-{ln['id']}"
         svg += (f'<a href="{href}" class="ar-pin"><circle cx="{mx + off[0]:.0f}" cy="{my + off[1]:.0f}" r="12"/>'
                 f'<text x="{mx + off[0]:.0f}" y="{my + off[1] + 5:.0f}">{i}</text><title>{_e(ln["en"])}</title></a>')
@@ -280,6 +311,10 @@ def figs(geo):
                      "Yn nes: y carneddau uwchlaw Cras a Foel Dduarth, a Chefn Maen Amor, lle saif carnedd, cylch cerrig a Maen Penddu gyda’i gilydd ar y llinell."),
         "hay": ("The Hay line: from the castle mound by St Mary’s church at Hay, south over the cairns of Mynydd Llangors and Cefn Moel to the cairns of Mynydd Llangynidr.",
                 "Llinell y Gelli: o domen y castell ger eglwys y Santes Fair yn y Gelli, tua’r de dros garneddau Mynydd Llan-gors a Chefn Moel i garneddau Mynydd Llangynidr."),
+        "glandy": ("The Meini Gwyr line: from the standing stone by Trehale, past Colston and Castell Hendre, St Teilo’s Well and St Colman’s church, to Yr Allor and the stone ring of Meini Gwyr at Glandy Cross.",
+                   "Llinell Meini Gwyr: o’r maen hir ger Trehale, heibio i Colston a Chastell Hendre, Ffynnon Deilo ac eglwys Sant Colman, at Yr Allor a chylch cerrig Meini Gwyr yng Nglandy Cross."),
+        "myarth": ("The Myarth line: from the camp on Myarth above the Usk, over the stone row of Pant Serthfa and the cairns above Pontsticill, to the cairns on the mountain above Rhigos.",
+                   "Llinell y Myarth: o’r gwersyll ar y Myarth uwchlaw Wysg, dros res gerrig Pant Serthfa a’r carneddau uwchlaw Pontsticill, at y carneddau ar y mynydd uwchlaw’r Rhigos."),
         "four": ("Watkins’s own ley of 1921 from the Four Stones near Walton, in red, and the Elan and Radnor line, in gold, crossing it at Bryn y Maen.",
                  "Ley Watkins ei hun o 1921 o’r Pedwar Maen ger Walton, mewn coch, a llinell Elan a Maesyfed, mewn aur, yn ei chroesi ym Mryn y Maen."),
     }
@@ -426,6 +461,12 @@ REFS = {
    (_W, "National Library of Scotland", "Ordnance Survey One-inch Popular Edition, England and Wales, 1919 to 1926", "online maps",
     "The maps Watkins worked from, scanned and joined into one seamless map.",
     "Y mapiau y gweithiodd Watkins arnynt, wedi’u sganio a’u huno’n un map di-dor.", "https://maps.nls.uk/os/"),
+   (_W, "GB1900 partners and volunteers, National Library of Scotland", "OS 1900 text search (GB1900 gazetteer)", "online gazetteer, CC BY-SA",
+    "Every word printed on the Ordnance Survey six-inch maps of 1888 to 1913, read off by volunteers: the list the extra points and the ninth and tenth lines were found in.",
+    "Pob gair a argraffwyd ar fapiau chwe modfedd yr Arolwg Ordnans 1888 i 1913, wedi’u darllen gan wirfoddolwyr: y rhestr y cafwyd y pwyntiau ychwanegol a’r nawfed a’r degfed llinell ynddi.", "https://maps.nls.uk/projects/os1900/"),
+   (_W, "National Library of Scotland", "Ordnance Survey six-inch maps, England and Wales, second edition, 1888 to 1913", "online maps",
+    "The six-inch maps on which every new point was checked by eye.",
+    "Y mapiau chwe modfedd y gwiriwyd pob pwynt newydd arnynt â’r llygad.", "https://maps.nls.uk/os/6inch-england-and-wales/index.html"),
  ]),
 }
 
@@ -457,6 +498,12 @@ CITES = dict([
         note=("The one-inch maps of England and Wales printed between 1919 and 1926, the edition Watkins used, scanned by the Library.",
               "Mapiau modfedd i’r filltir Cymru a Lloegr a argraffwyd rhwng 1919 a 1926, yr argraffiad a ddefnyddiodd Watkins, wedi’u sganio gan y Llyfrgell."),
         url="https://maps.nls.uk/os/", lang="en")),
+    ("ley-gb1900", dict(short=("GB1900: the words on the OS six-inch maps", "GB1900: y geiriau ar fapiau chwe modfedd yr OS"),
+        t="GB1900 gazetteer: every word on the Ordnance Survey six-inch maps of 1888 to 1913",
+        by=("GB1900 partners and volunteers; National Library of Scotland", "Partneriaid a gwirfoddolwyr GB1900; Llyfrgell Genedlaethol yr Alban"),
+        note=("About 2.55 million words read off the six-inch maps by volunteers, each with its place, begun in Wales as Cymru1900Wales; searched here for every cairn, tumulus, cromlech, standing stone, camp, cross, holy well and old church.",
+              "Tua 2.55 miliwn o eiriau a ddarllenwyd oddi ar y mapiau chwe modfedd gan wirfoddolwyr, pob un â’i leoliad, a ddechreuwyd yng Nghymru fel Cymru1900Wales; chwiliwyd yma am bob carnedd, tomen, cromlech, maen hir, gwersyll, croes, ffynnon sanctaidd a hen eglwys."),
+        url="https://maps.nls.uk/projects/os1900/", lang="en")),
     _wp("ley-preseli", "Preseli Mountains", "the Preseli hills", "Mynydd Preseli",
         "Foel Cwmcerwyn, 536 m, the highest point; the Golden Road, about 8 miles of old track along the top; Bedd Arthur and Carn Menyn.",
         "Foel Cwmcerwyn, 536 m, y man uchaf; y Ffordd Aur, tua 8 milltir o hen ffordd ar hyd y pen; Bedd Arthur a Charn Menyn."),

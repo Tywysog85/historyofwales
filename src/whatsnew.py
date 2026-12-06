@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-06", "Lines Across the Land: Two New Ley Lines From the Old Six-Inch Maps", "Llinellau ar Draws y Tir: Dwy Linell Ley Newydd o’r Hen Fapiau Chwe Modfedd",
+     "I searched every word on the Victorian six-inch maps of Wales for the cairns, stones, holy wells and old churches that the modern list has lost. They give two new lines, from Trehale to the stone ring of Meini Gwyr through St Teilo’s Well, and from Myarth to the cairns above Rhigos, set to the midwinter sunset, and three more stones on the old lines.",
+     "Chwiliais bob gair ar fapiau chwe modfedd Fictoraidd Cymru am y carneddau, y meini, y ffynhonnau sanctaidd a’r hen eglwysi y mae’r rhestr fodern wedi’u colli. Maen nhw’n rhoi dwy linell newydd, o Drehale at gylch cerrig Meini Gwyr drwy Ffynnon Deilo, ac o’r Myarth at y carneddau uwchlaw’r Rhigos, ar fachlud haul canol gaeaf, a thri maen arall ar yr hen linellau.",
+     "story-leys.html"),
     ("2026-12-06", "Glyndyfrdwy in 3D, Made New", "Glyndyfrdwy mewn 3D o’r Newydd",
      "My 3D model of Glyndyfrdwy on 16 September 1400 is renewed: Owain speaking from a mounting block beside his banner, with his son Gruffudd, his brother Tudur, the Dean of St Asaph and the seer Crach Ffinnant; riders ready for Ruthin under the lions of Powys and Deheubarth; and the Dee running over rock ledges below the Berwyn.",
      "Mae fy model 3D o Lyndyfrdwy ar 16 Medi 1400 wedi’i adnewyddu: Owain yn annerch o garreg farch wrth ymyl ei faner, gyda’i fab Gruffudd, ei frawd Tudur, Deon Llanelwy a’r brudiwr Crach Ffinnant; marchogion yn barod am Ruthun dan lewod Powys a Deheubarth; a’r Ddyfrdwy’n llifo dros silffoedd craig islaw’r Berwyn.",

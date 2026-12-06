@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Words on the old OS six-inch maps (6 Dec 2026):** the GB1900 list (every word on the 1888–1913 six-inch maps, with OS grid place) answers from the cloud as WFS: `https://geoserver.nls.uk/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typename=nls:gb1900_21_December&outputFormat=application/json&CQL_FILTER=nation='Wales' AND final_text_lower LIKE '%tumul%'` (maps.nls.uk itself is behind a captcha). Six-inch tiles: `mapseries-tilesets.s3.amazonaws.com/os/6inchsecond/{z}/{x}/{y}.png`. A GB1900 point is the start of the printed word, not the monument: open the tile and measure from the symbol (up to 150 m off). Ley lines now take old-map points as `(key, en, cy, easting, northing, kind)` in `LINES` (`src/leylines.py`, kinds "Old Map Stone" etc. in `KIND`).
 Short forms; full wording in the archive (see the pointer at the end).
 
 **Ifan's 3D models**
