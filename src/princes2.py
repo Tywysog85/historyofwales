@@ -191,8 +191,8 @@ CITES = {
               "Woodstock 1247; Bryn Derwin 1255; ymgyrch 1256 a threchu Stephen Bauzan yn 1257; y teitl Tywysog Cymru yng nghytundeb 1258 ag arglwyddi’r Alban; Cytundeb Trefaldwyn, 1267; y briodas yng Nghaerwrangon, 13 Hydref 1278; Cytundeb Aberconwy, 1277; Moel-y-don; yr ateb i Pecham, “dyddiau Camber fab Brutus”; Cilmeri, 11 Rhagfyr 1282; y traddodiad am ei gladdu yng Nghwm-hir."),
         url="https://en.wikipedia.org/wiki/Llywelyn_ap_Gruffudd", url_cy="https://cy.wikipedia.org/wiki/Llywelyn_ap_Gruffudd", lang="en"),
     "senedd-peckham-1282": dict(
-        short=("Replies to Pecham, 1282", "Atebion i Pecham, 1282"),
-        t="The Welsh replies to Archbishop Pecham, November 1282", by=("from the Registrum Epistolarum Johannis Peckham, quoted in correspondence to the Senedd Petitions Committee, 16 February 2015", "o’r Registrum Epistolarum Johannis Peckham, a ddyfynnir mewn gohebiaeth at Bwyllgor Deisebau’r Senedd, 16 Chwefror 2015"),
+        short=("Replies to Peckham, 1282", "Atebion i Peckham, 1282"),
+        t="The Welsh replies to Archbishop Peckham, November 1282", by=("from the Registrum Epistolarum Johannis Peckham, quoted in correspondence to the Senedd Petitions Committee, 16 February 2015", "o’r Registrum Epistolarum Johannis Peckham, a ddyfynnir mewn gohebiaeth at Bwyllgor Deisebau’r Senedd, 16 Chwefror 2015"),
         note=("The prince’s council: the cantrefs lay within his holdings “since the time of Camber, son of Brutus”. The people of Snowdonia: “even if the prince desired to give the king seisin of them, they themselves would not do homage to any stranger”, “of whose language, customs and laws they are utterly ignorant.”",
               "Cyngor y tywysog: roedd y cantrefi yn ei feddiant “er amser Camber fab Brutus”. Pobl Eryri: hyd yn oed pe mynnai’r tywysog roi eu meddiant i’r brenin, ni wnaent hwy wrogaeth i unrhyw ddieithryn nad oeddent yn gwybod dim am ei iaith, ei arferion na’i gyfreithiau."),
         url="https://business.senedd.wales/documents/s37411/16.02.2015%20Correspondence%20-%20Petitioner%20to%20the%20Committee.html?CT=2", lang="en"),
