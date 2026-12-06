@@ -754,7 +754,7 @@ LONG["Builders of the dolmens"] = dict(
     },
     en=[
         "Across Wales the first farmers raised great stone tombs, the cromlechi. One of the finest of them all is Pentre Ifan, on the slopes of Mynydd Preseli in Pembrokeshire, where a capstone of about sixteen tonnes has rested on three stones for more than five thousand years.[[cite:g03-coflein-pentreifan,pl-cadw-pentreifan]]",
-        "|| When | Built about 3500 BC",
+        "|| When | Built about 3600–3500 BC",
         "|| Where | Pentre Ifan, in the parish of Nevern, near Newport, Pembrokeshire",
         "|| The capstone | About 5 metres long, 2.4 wide and 16 tonnes, 2.5 metres off the ground",
         "|| Cared for by | Cadw (free to visit)",
@@ -771,7 +771,7 @@ LONG["Builders of the dolmens"] = dict(
     ],
     cy=[
         "Ar draws Cymru cododd y ffermwyr cyntaf feddrodau carreg mawr, y cromlechi. Un o’r goreuon ohonynt i gyd yw Pentre Ifan, ar lethrau Mynydd Preseli yn Sir Benfro, lle mae maen capan tua un dunnell ar bymtheg wedi gorffwys ar dri maen ers dros bum mil o flynyddoedd.[[cite:g03-coflein-pentreifan,pl-cadw-pentreifan]]",
-        "|| Pryd | Codwyd tua 3500 CC",
+        "|| Pryd | Codwyd tua 3600–3500 CC",
         "|| Ble | Pentre Ifan, ym mhlwyf Nanhyfer, ger Trefdraeth, Sir Benfro",
         "|| Y maen capan | Tua 5 metr o hyd, 2.4 o led ac 16 tunnell, 2.5 metr uwchben y ddaear",
         "|| Yng ngofal | Cadw (am ddim i ymweld)",
