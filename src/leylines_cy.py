@@ -122,6 +122,7 @@ P = [
  "!! os-myarth",
  "!! sites-myarth",
  "Allan ar y rhos uchel uwchlaw’r Rhigos mae’r map chwe modfedd yn nodi Cairn nad yw ar restr Cadw, 13 metr o’r llinell, a filltir ymlaen saif y garnedd ar Graig y Bwlch, yr olaf o’r saith. Mae’r saith o fewn 29 metr i’r llinell. Ei chyfeiriad yw 232 gradd, o fewn dwy radd i’r man lle mae’r haul yn machlud ar ddiwrnod byrraf y flwyddyn yn y rhan hon o Gymru. Byddai Watkins wedi edrych ar ei hyd o’r Myarth a gweld haul canol gaeaf yn machlud dros y carneddau.",
+ "-> story-lost-monuments.html | Henebion Coll Cymru: Yr Hyn y Mae’r Hen Fapiau’n ei Gofio",
  "## Eglwysi ar yr hen leoedd sanctaidd",
  "Roedd Watkins yn sicr fod yr hen eglwysi’n sefyll ar y leys. ‘Mae bron pob eglwys hynafol,’ ysgrifennodd, ‘ar safle’r nodau anelu hyn (tomenni neu feini), fel arfer ar groesffordd llwybrau, ac mae tystiolaeth mai’r groes yn y fynwent, mewn rhai achosion, sydd ar union fan y maen anelu neu nodi hynafol.’ Cafodd hyd i eglwysi a godwyd ar domenni, eglwysi’n cau ar draws hen ffyrdd, a’r ddau St Michael’s Mount ar bennau leys.[[cite:ley-ebt]]",
  "Mae rheswm da dros gredu bod yr eglwysi cyntaf yn aml wedi’u codi lle’r oedd pobl eisoes yn ymgasglu i weddïo. Yn y flwyddyn 601 anfonodd y Pab Grigor Fawr lythyr ar ôl yr Abad Mellitus, a oedd ar ei ffordd i ymuno â chenhadaeth Awstin ym Mhrydain. Copïodd Beda ef i’w hanes. Nid oedd yr hen leoedd sanctaidd i’w dinistrio, meddai Grigor, ond i’w gwneud yn sanctaidd o’r newydd.[[cite:ley-bede]]",

@@ -123,6 +123,7 @@ P = [
  "!! os-myarth",
  "!! sites-myarth",
  "Out on the high moor above Rhigos the six-inch map marks a Cairn that Cadw’s list does not hold, 13 metres from the line, and a mile on stands the cairn on Craig y Bwlch, the last of the seven. All seven lie within 29 metres of the line. Its bearing is 232 degrees, within two degrees of the point where the sun sets on the shortest day of the year in this part of Wales. Watkins would have looked along it from Myarth and seen the midwinter sun go down over the cairns.",
+ "-> story-lost-monuments.html | Lost Monuments of Wales: What the Old Maps Remember",
  "## Churches on the old holy places",
  "Watkins was sure that the old churches stood on the leys. ‘Practically all ancient churches,’ he wrote, ‘are on the site of these sighting points (tumps or stones), usually at a cross of tracks, and there is evidence that in some cases the churchyard cross is on the exact spot of the ancient sighting or marking stone.’ He found churches built on mounds, churches blocking old roads, and the two St Michael’s Mounts at the ends of leys.[[cite:ley-ebt]]",
  "There is good reason to think that the first churches were often built where people already gathered to pray. In the year 601 Pope Gregory the Great sent a letter after Abbot Mellitus, who was on his way to join Augustine’s mission in Britain. Bede copied it into his history. The old holy places, Gregory said, were not to be destroyed, but made holy anew.[[cite:ley-bede]]",
