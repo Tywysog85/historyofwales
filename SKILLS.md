@@ -115,6 +115,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 - **Floating buttons step aside for 3D (6 Dec 2026):** `src/recon3d.py` JS watches every `.rc-stage` with an IntersectionObserver and sets `html.r3d-in-view` while one is on screen; CSS there hides `.toc-pill` and `.to-top`. The 3D notes sit inside the iframe, so this covers them. Browse chips with 0 results are `disabled` (a chosen one stays clickable), with `#bz-agenote` for towns (`src/browse.py`). Weekly quiz score lives in `.wq-sn` (aria-live) and is set in `answer()`.
 Short forms; full wording in the archive (see the pointer at the end).
 
+- **New long read with In Brief + FAQ** (7 Dec): question `## ` headings in the story; box and FAQ in their own `src/inbrief_<name>.py` / `src/faq_<name>.py` keyed `story-<id>.html` (`lr_wealth_of_the_west.py`). Commons file data from the cloud: `html.unescape` the `File:` page first (`licensetpl&#95;short`).
 **Search on phones (7 Dec 2026)**
 - `search.js` `load()` uses the titles kept by `sw.js` (`caches.match("/search-core.json")`) at once and swaps in the fresh copy when its `v` differs; `get(u, how, ms)` aborts a hung download (25 s titles, 60 s descriptions) so "Loading…" turns into "Try again". Test a hang with a tiny node server that never answers `/search-core.json`; the sw only registers on https, so register `/sw.js` by hand on localhost.
 

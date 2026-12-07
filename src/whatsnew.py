@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "The Wealth of the West: Gold, Copper and Learning in Ancient Wales", "Cyfoeth y Gorllewin: Aur, Copr a Dysg yng Nghymru Gynnar",
+     "A new long read on how the West of Britain was the richer side: the Great Orme copper that supplied the whole island, the Mold gold cape, the stone towns of Llŷn, the druids of Anglesey, the gold of Dolaucothi that drew Rome west, and the schools, inscribed stones and Mediterranean wine that Wales kept after Rome.",
+     "Erthygl hir newydd am sut mai Gorllewin Prydain oedd yr ochr gyfoethocaf: copr y Gogarth a gyflenwai’r ynys gyfan, mantell aur yr Wyddgrug, trefi cerrig Llŷn, derwyddon Môn, aur Dolaucothi a dynnodd Rufain tua’r gorllewin, a’r ysgolion, y meini arysgrifedig a’r gwin o Fôr y Canoldir a gadwodd Cymru wedi Rhufain.",
+     "story-wealth-of-the-west.html"),
     ("2026-12-07", "Capel Celyn, Gwen John, Mary Jones and the Welsh at Crécy", "Capel Celyn, Gwen John, Mari Jones a’r Cymry yn Crécy",
      "Ten pages grow into full reads: the farms and families of Capel Celyn before the water came, Gwen John from Tenby to Meudon, Mary Jones’s later life at Bryn-crug, Sir John Williams and the National Library, Jimmy Wilde, the Urdd camp at Llangrannog, Ysbaddaden Bencawr, the men of Wales at Crécy, and two old poems from the Red Book, the Prophecy of the Sibyl and Crist Iesu Lleufer.",
      "Mae deg tudalen yn tyfu’n ddarlleniadau llawn: ffermydd a theuluoedd Capel Celyn cyn i’r dŵr ddod, Gwen John o Ddinbych-y-pysgod i Meudon, bywyd diweddarach Mari Jones ym Mryn-crug, Syr John Williams a’r Llyfrgell Genedlaethol, Jimmy Wilde, gwersyll yr Urdd yn Llangrannog, Ysbaddaden Bencawr, gwŷr Cymru yn Crécy, a dwy hen gerdd o’r Llyfr Coch, Proffwydoliaeth Sibli a Crist Iesu Lleufer.",
