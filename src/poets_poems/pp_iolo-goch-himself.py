@@ -293,7 +293,7 @@ P = dict(
             _A, lang="cy"),
         "pp-iolo-goch-himself-dwb-iolo": src("DWB: Iolo Goch", "Y Bywgraffiadur: Iolo Goch", "IOLO GOCH (c. 1320–c. 1398), poet",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His life, patrons and burial.", "Ei fywyd, ei noddwyr a’i gladdu.",
-            "https://biography.wales/article/s-IOLO-GOC-1320", lang="en"),
+            "https://biography.wales/article/s14-IOLO-GOC-1320", lang="en"),
         "pp-iolo-goch-himself-johnston": src("Johnston, Gwaith Iolo Goch", "Johnston, Gwaith Iolo Goch", "Gwaith Iolo Goch",
             "Dafydd Johnston (ed.), University of Wales Press, 1988", "Dafydd Johnston (gol.), Gwasg Prifysgol Cymru, 1988",
             "The modern edition of Iolo’s poems, with notes on their dates and craft.", "Golygiad modern cerddi Iolo, gyda nodiadau ar eu dyddiadau a’u crefft.",

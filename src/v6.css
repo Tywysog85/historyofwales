@@ -1697,3 +1697,7 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   .prose a, main a { color: #111 !important; text-decoration: underline }
   .prose table.kv, .prose table.kv th, .prose table.kv td { border-color: #bbb !important; color: #111 !important }
 }
+/* "Next on this subject" at the end of a long read: a dark card with a thin border and a gold left strip, like the site's other boxes, not a cream pill (Ifan, 7 Dec 2026) */
+.pager a.btn.pg-next { display: grid; gap: .25rem; justify-items: start; text-align: left; background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-left: 4px solid var(--gold); border-radius: 0 14px 14px 0; padding: .9rem 1.2rem; flex: 1 1 18rem; font-weight: 600; line-height: 1.35 }
+.pager a.btn.pg-next:hover { border-color: var(--gold) }
+.pager a.btn.pg-next .pg-why { color: var(--gold); opacity: 1; text-transform: uppercase; letter-spacing: .06em }
