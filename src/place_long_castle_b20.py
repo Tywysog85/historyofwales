@@ -730,7 +730,7 @@ LONG["mathrafal"] = dict(
         "-> person-bleddyn-ap-cynfyn.html | Bleddyn ap Cynfyn, King of Gwynedd and Powys",
         "-> place-sycharth.html | Sycharth, the court of Owain Glyndŵr",
         "-> town-welshpool.html | Welshpool",
-        "-> palaces.html | The royal courts of Wales",
+        "-> royal-palaces.html | The royal courts of Wales",
     ],
     cy=[
         "Mathrafal oedd llys brenhinol Powys. Ar lan uwchben afon Banwy, yn ymyl y man lle mae’n cwrdd ag Efyrnwy ychydig filltiroedd uwchlaw Meifod, y cadwai brenhinoedd a thywysogion Powys eu llys. Cyfrifai awduron Cymru’r Oesoedd Canol ef yn ‘brif eisteddfa’ Powys ac yn un o dri llys brenhinol Cymru, ochr yn ochr ag Aberffraw yng Ngwynedd a Dinefwr yn Neheubarth.[[cite:cb20-lloyd1-mathrafal,g06-castlewales-mathrafal]] Heddiw mae fferm yn cadw’r enw, ond mae ei sgwâr mawr o gloddiau a thwmpath ei gastell yn dal i nodi’r fan lle rheolid Powys, lle canai ei beirdd, ac y brwydrwyd drosto hyd y diwedd.[[cite:cb20-pennant-mathrafal,lp-mathrafal-coflein]]",
@@ -796,7 +796,7 @@ LONG["mathrafal"] = dict(
         "-> person-bleddyn-ap-cynfyn.html | Bleddyn ap Cynfyn, Brenin Gwynedd a Phowys",
         "-> place-sycharth.html | Sycharth, llys Owain Glyndŵr",
         "-> town-welshpool.html | Y Trallwng",
-        "-> palaces.html | Llysoedd brenhinol Cymru",
+        "-> royal-palaces.html | Llysoedd brenhinol Cymru",
     ],
 )
 
