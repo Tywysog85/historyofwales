@@ -372,7 +372,7 @@ def ensure(P, today=None):
             added += 1
         wk += datetime.timedelta(weeks=1)
     if added:
-        with open(WEEKS_FILE, "w", encoding="utf-8") as f:
+        with open(WEEKS_FILE, "w", encoding="utf-8", newline="\n") as f:
             f.write("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(weeks[k], ensure_ascii=False, separators=(',', ':'))}" for k in sorted(weeks)) + "\n}\n")
     return weeks, added
 
