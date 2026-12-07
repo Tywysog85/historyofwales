@@ -429,7 +429,7 @@ CITES["t3b-pc-llangiwg"]["note"] = (CITES["t3b-pc-llangiwg"]["note"][0] + " For 
 
 ADD["town-ammanford"] = dict(en=[
     "## From Cross Inn to Rhydaman",
-    "The inn that gave the village its first name stood where four roads met, and in 1822 it was the nearest tavern to Brynaman. The name Amman has been read as a river of many sources. In 1880 a public meeting chose the name Ammanford, and the Welsh name Rhydaman followed later. In 1903 a new parish of Ammanford was made out of Llandybie and Betws.[[cite:t3b-morgan-ammanford,t3b-pc-llangiwg]]",
+    "The inn that gave the village its first name stood where four roads met, and in 1822 it and the inn at Llangiwg were the nearest taverns to Brynaman. The name Amman has been read as a river of many sources. In 1880 a public meeting chose the name Ammanford, and the Welsh name Rhydaman followed later. In 1903 a new parish of Ammanford was made out of Llandybie and Betws.[[cite:t3b-morgan-ammanford,t3b-pc-llangiwg]]",
     "## Watcyn Wyn’s school",
     "Also in 1880 the poet Watcyn Wyn opened a school for young preachers at Gwynfryn in the town, which ran until 1914. The hymn-writer J. T. Job was one of those who studied there.[[cite:t3b-pc-llangiwg,g03-dwb-jtjob]]",
     "## The pits",
@@ -440,7 +440,7 @@ ADD["town-ammanford"] = dict(en=[
     "The Ammanford and District Choral Society won at the National Eisteddfod at Corwen in 1919 and again at Barry in 1920, and in 1922 the National Eisteddfod came to Ammanford itself. In 1913 Gwilym Vaughan began the weekly Amman Valley Chronicle, and the first rugby match in the Amman valley was played at Ammanford in 1887.[[cite:t3b-pc-llangiwg]]",
 ], cy=[
     "## O Cross Inn i Rydaman",
-    "Safai’r dafarn a roddodd ei henw cyntaf i’r pentref lle cyfarfyddai pedair ffordd, ac yn 1822 hi oedd y dafarn agosaf at Frynaman. Darllenwyd yr enw Aman fel afon â llawer tarddiad. Yn 1880 dewisodd cyfarfod cyhoeddus yr enw Ammanford, a daeth yr enw Cymraeg Rhydaman wedyn. Yn 1903 ffurfiwyd plwyf newydd Rhydaman o Landybïe a Betws.[[cite:t3b-morgan-ammanford,t3b-pc-llangiwg]]",
+    "Safai’r dafarn a roddodd ei henw cyntaf i’r pentref lle cyfarfyddai pedair ffordd, ac yn 1822 hi a’r dafarn yn Llangiwg oedd y tafarnau agosaf at Frynaman. Darllenwyd yr enw Aman fel afon â llawer tarddiad. Yn 1880 dewisodd cyfarfod cyhoeddus yr enw Ammanford, a daeth yr enw Cymraeg Rhydaman wedyn. Yn 1903 ffurfiwyd plwyf newydd Rhydaman o Landybïe a Betws.[[cite:t3b-morgan-ammanford,t3b-pc-llangiwg]]",
     "## Ysgol Watcyn Wyn",
     "Hefyd yn 1880 agorodd y bardd Watcyn Wyn ysgol i bregethwyr ifanc yn y Gwynfryn yn y dref, a fu ar agor hyd 1914. Roedd yr emynydd J. T. Job yn un o’r rhai a fu’n astudio yno.[[cite:t3b-pc-llangiwg,g03-dwb-jtjob]]",
     "## Y pyllau",

@@ -341,7 +341,7 @@ ADD["event:The Methodists break away"] = dict(
         "## The Chapels Belong to All",
         "The new church needed laws as well as ministers. John Elias, ordained at that first ordination of 1811, played a leading part in drawing up the Confession of Faith of 1823 and the constitutional deed of 1826, which made the chapels the property of the connexion as a whole.[[cite:g13-dwb-elias]]",
         "Chapels rose across the land: through most of the 1800s a new chapel opened in Wales every week.[[cite:ch-cadw-booklet]]",
-        "Some stood far from any town. At Soar-y-Mynydd, on the bank of the Camddwr some 8 miles from Tregaron, the Calvinistic Methodists built a chapel with a house in 1828, which is said to have served as the school too until 1947, and behind its pulpit are painted the words ‘Duw cariad yw’, God is love.[[cite:lr3-cadw-soar]]",
+        "Some stood far from any town. At Soar-y-Mynydd, on the bank of the Camddwr some 8 miles from Tregaron, the Calvinistic Methodists built a chapel with a house in 1822, which is said to have served as the school too until 1947, and behind its pulpit are painted the words ‘Duw cariad yw’, God is love.[[cite:lr3-cadw-soar,sym-nct]]",
         "From the ordinations at Bala to a lonely chapel in the hills, the church that stood on its own feet in 1811 had become a church of the whole people of Wales.[[cite:ch-cadw-booklet,lr3-cadw-soar]]",
     ],
     cy=[
@@ -355,7 +355,7 @@ ADD["event:The Methodists break away"] = dict(
         "## Y capeli’n eiddo i bawb",
         "Roedd ar yr eglwys newydd angen cyfreithiau yn ogystal â gweinidogion. Chwaraeodd John Elias, a ordeiniwyd yn yr ordeinio cyntaf hwnnw yn 1811, ran flaenllaw yn llunio Cyffes Ffydd 1823 a gweithred gyfansoddiadol 1826, a wnaeth y capeli’n eiddo i’r cyfundeb cyfan.[[cite:g13-dwb-elias]]",
         "Cododd capeli ar hyd a lled y wlad: drwy’r rhan fwyaf o’r 1800au agorai capel newydd yng Nghymru bob wythnos.[[cite:ch-cadw-booklet]]",
-        "Safai rhai ymhell o bob tref. Yn Soar-y-Mynydd, ar lan y Camddwr ryw 8 milltir o Dregaron, cododd y Methodistiaid Calfinaidd gapel a thŷ yn 1828, y dywedir iddo fod yn ysgol hefyd hyd 1947, a thu ôl i’w bulpud mae’r geiriau ‘Duw cariad yw’ wedi eu peintio.[[cite:lr3-cadw-soar]]",
+        "Safai rhai ymhell o bob tref. Yn Soar-y-Mynydd, ar lan y Camddwr ryw 8 milltir o Dregaron, cododd y Methodistiaid Calfinaidd gapel a thŷ yn 1822, y dywedir iddo fod yn ysgol hefyd hyd 1947, a thu ôl i’w bulpud mae’r geiriau ‘Duw cariad yw’ wedi eu peintio.[[cite:lr3-cadw-soar,sym-nct]]",
         "O’r ordeinio yn y Bala hyd gapel unig yn y bryniau, roedd yr eglwys a safodd ar ei thraed ei hun yn 1811 wedi dod yn eglwys holl bobl Cymru.[[cite:ch-cadw-booklet,lr3-cadw-soar]]",
     ],
 )

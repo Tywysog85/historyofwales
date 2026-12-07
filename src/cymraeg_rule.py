@@ -42,7 +42,7 @@ PEOPLE_NEXT = (r"(?=\s*[.,;:!?)’”]|\s*$|\s+[—–]| (?:were|had|have|would|
                r"continued|struck|broke|poured|crossed|charged|ever|are|feared|followed|looked|owed|paid|preferred|prized|raided|rallied|"
                r"remained|stood|thought|tried|turned|used|waited|wanted|were|won|later|back|out|off|away|home|down|up|forward|"
                r"often|usually|once|together|both|"
-               r"(?!learned\b|united\b|wooded\b|printed\b|translated\b|illustrated\b|unified\b|celebrated\b|wounded\b|armed\b|mounted\b|landed\b|crowned\b|revised\b)[a-z]+ed|of|in|at|under|against|as|from|to|for|with|on|by|into|across|"
+               r"(?!red\b|learned\b|united\b|wooded\b|printed\b|translated\b|illustrated\b|unified\b|celebrated\b|wounded\b|armed\b|mounted\b|landed\b|crowned\b|revised\b)[a-z]+ed|of|in|at|under|against|as|from|to|for|with|on|by|into|across|"
                r"after|before|around|over|behind|during|beyond|abroad|overseas|everywhere|across|and (?:the )?(?:English|Normans|Saxons|Scots|Irish|"
                r"Bretons|French|Flemings|Danes|Vikings|Cornish|Romans|Mercians|Picts)(?=\s*[.,;:!?)’”]|\s*$| (?:were|had|have|fought|met|made|both|"
                r"alike|together|who|on|in|at|of|for|to|against|from|starved|agreed|signed|held|joined|lived|stood|alike)\b))\b)")
