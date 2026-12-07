@@ -86,6 +86,10 @@ import people2x as _X
 ALL = ALL + _X.PEOPLE  # Angharad Llwyd, John Guest, Benjamin Hall, John Dillwyn Llewelyn, Dictionary research of 7 December 2026 (src/people2x.py)
 import people2y as _Y
 ALL = ALL + _Y.PEOPLE  # Lewis Edwards, S.R., Pencerdd Gwalia, Brinley Richards, Dictionary research of 7 December 2026 (src/people2y.py)
+import people2zb as _ZB
+ALL = ALL + _ZB.PEOPLE  # Griffith John, Timothy Richard, D. A. Thomas, Viriamu Jones, Henry Jones, Margaret Lloyd George, Dictionary research of 7 December 2026 (src/people2zb.py)
+import people2z as _Z
+ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T
 ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 December 2026 (src/people2t.py)
 import people2w as _W

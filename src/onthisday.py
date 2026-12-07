@@ -1396,7 +1396,7 @@ OTD += [
  ("12-14", 1831, "born", "Griffith John", "Griffith John",
   "The missionary is born in Swansea. In China he made Hankow his base and gave the Chinese a New Testament in their own tongue.",
   "Ganed y cenhadwr yn Abertawe. Yn Tsieina gwnaeth Hankow yn ganolfan iddo a rhoi Testament Newydd i’r Tsieineaid yn eu hiaith eu hunain.",
-  "", "otd-dwb-griffith-john"),
+  "person-griffith-john.html", "otd-dwb-griffith-john"),
 ]
 
 CITES.update({

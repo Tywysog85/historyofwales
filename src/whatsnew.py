@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Eight More Told in Full: Pwyll, Blodeuwedd, Peredur and the Brut y Tywysogion", "Wyth Arall yn Llawn: Pwyll, Blodeuwedd, Peredur a Brut y Tywysogion",
+     "Pwyll and the kings of Dyfed; Blodeuwedd and Tomen y Mur; Peredur son of Efrog; the old kingdom of Elfed; the Brut y Tywysogion and Peniarth MS 16; Tysilio’s Meifod, mother church of Powys; and the seaside town of Rhyl.",
+     "Pwyll a brenhinoedd Dyfed; Blodeuwedd a Thomen y Mur; Peredur fab Efrog; hen deyrnas Elfed; Brut y Tywysogion a Llawysgrif Peniarth 16; Meifod Tysilio, mam-eglwys Powys; a thref glan môr y Rhyl.",
+     "legend-pwyll.html"),
+    ("2026-12-07", "Twelve More Told in Full: Macsen Wledig, Taliesin, Penyberth and the Hendregadredd Manuscript", "Deuddeg Arall yn Llawn: Macsen Wledig, Taliesin, Penyberth a Llawysgrif Hendregadredd",
+     "Macsen Wledig, father of royal lines; Taliesin, poet of Urien; King Arthur; Cadwallon son of Cadfan in his own words; the kingdom of Ceredigion; the Hendregadredd Manuscript and the Llanbeblig Book of Hours; Dares the Phrygian in Cymraeg; the fire at Penyberth; Roman Caerwent; Griffith Jones’s Llanddowror; and the town of Nefyn.",
+     "Macsen Wledig, tad llinachau brenhinol; Taliesin, bardd Urien; y Brenin Arthur; Cadwallon fab Cadfan yn ei eiriau ei hun; teyrnas Ceredigion; Llawysgrif Hendregadredd a Llyfr Oriau Llanbeblig; Dares Phrygius yn Gymraeg; y tân ym Mhenyberth; Caer-went Rufeinig; Llanddowror Griffith Jones; a thref Nefyn.",
+     "legend-macsen.html"),
+    ("2026-12-07", "Twelve New Lives and Four Anglesey Tombs", "Deuddeg Bywyd Newydd a Phedwar Beddrod ym Môn",
+     "Thomas Stephens of Merthyr, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews of Welsh Patagonia, David Jones of Madagascar, Griffith John and Timothy Richard of China, D. A. Thomas, Viriamu Jones, Sir Henry Jones and Dame Margaret Lloyd George, with the tombs of Anglesey's first farmers at Bodowyr, Presaddfed, Din Dryfol and Ty Newydd.",
+     "Thomas Stephens o Ferthyr, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews y Wladfa, David Jones Madagascar, Griffith John a Timothy Richard o China, D. A. Thomas, Viriamu Jones, Syr Henry Jones a'r Fonesig Margaret Lloyd George, gyda beddrodau ffermwyr cyntaf Môn ym Modowyr, Presaddfed, Din Dryfol a Thŷ Newydd.",
+     "person-thomas-stephens.html"),
     ("2026-12-07", "Twelve More Told in Full: Cantre’r Gwaelod, the Afanc, Efrog and the Book of Chirk", "Deuddeg Arall yn Llawn: Cantre’r Gwaelod, yr Afanc, Efrog a Llyfr y Waun",
      "The drowned land of Cantre’r Gwaelod; the afanc of the Conwy; the old kingdoms of Efrog, Meirionnydd and Gwy a Hafren; the Book of Chirk and the laws of Hywel; the old texts of Huan and of Arthur’s son Duran; Saint Dogfan’s Llanrhaeadr-ym-Mochnant; the slate of Dinorwig; and the towns of Saundersfoot and Mountain Ash.",
      "Tir boddedig Cantre’r Gwaelod; afanc afon Conwy; hen deyrnasoedd Efrog, Meirionnydd a Gwy a Hafren; Llyfr y Waun a chyfraith Hywel; hen destunau Huan a Duran fab Arthur; Llanrhaeadr-ym-Mochnant Sant Dogfan; llechi Dinorwig; a threfi Saundersfoot ac Aberpennar.",
