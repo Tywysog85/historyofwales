@@ -43,8 +43,8 @@ SOURCES = [   # Ifan asked for a fuller list (17 November 2026). Only sources th
      "Julius Caesar, Strabo, Diodorus of Sicily, Pomponius Mela, Pliny the Elder, Lucan, Tacitus, Cassius Dio, Ammianus Marcellinus and the other classical writers on the Britons and the druids (seventeen of them in <a href=\"story-druids.html\">the druids long read</a>); Jordanes, Sidonius Apollinaris and Gregory of Tours on the Britons who went to Brittany; and Bede, Asser’s Life of King Alfred, the Anglo-Saxon Chronicle and Domesday Book.",
      "Iŵl Cesar, Strabon, Diodorus o Sisili, Pomponius Mela, Plinius yr Hynaf, Lucan, Tacitus, Cassius Dio, Ammianus Marcellinus a’r awduron clasurol eraill ar y Brythoniaid a’r derwyddon (dau ar bymtheg ohonynt yn <a href=\"story-druids.html\">yr erthygl ar y derwyddon</a>); Jordanes, Sidonius Apollinaris a Gregori o Tours ar y Brythoniaid a aeth i Lydaw; a Beda, Buchedd y Brenin Alffred gan Aser, Cronicl yr Eingl-Sacsoniaid a Llyfr Domesday."),
     ("Records of modern Wales", "Cofnodion y Gymru fodern",
-     "The Acts of Union of 1536 and 1543, the 1847 Reports on education in Wales, Hansard and the debates of Parliament and the Senedd, the census, the Report of the Aberfan Tribunal, the laws of the Senedd (from the Welsh Language Measure 2011 to the Well-being of Future Generations Act 2015), the Penrhyn quarry papers at Bangor University, and the old Welsh newspapers.",
-     "Deddfau Uno 1536 a 1543, Adroddiadau 1847 ar addysg yng Nghymru, Hansard a dadleuon y Senedd yn Llundain a Senedd Cymru, y cyfrifiad, Adroddiad Tribiwnlys Aberfan, deddfau Senedd Cymru (o Fesur y Gymraeg 2011 i Ddeddf Llesiant Cenedlaethau’r Dyfodol 2015), papurau chwarel y Penrhyn ym Mhrifysgol Bangor, a’r hen bapurau newydd Cymreig."),
+     "The Acts of Union of 1535 and 1542, the 1847 Reports on education in Wales, Hansard and the debates of Parliament and the Senedd, the census, the Report of the Aberfan Tribunal, the laws of the Senedd (from the Welsh Language Measure 2011 to the Well-being of Future Generations Act 2015), the Penrhyn quarry papers at Bangor University, and the old Welsh newspapers.",
+     "Deddfau Uno 1535 a 1542, Adroddiadau 1847 ar addysg yng Nghymru, Hansard a dadleuon y Senedd yn Llundain a Senedd Cymru, y cyfrifiad, Adroddiad Tribiwnlys Aberfan, deddfau Senedd Cymru (o Fesur y Gymraeg 2011 i Ddeddf Llesiant Cenedlaethau’r Dyfodol 2015), papurau chwarel y Penrhyn ym Mhrifysgol Bangor, a’r hen bapurau newydd Cymreig."),
     ("Archaeology", "Archaeoleg",
      "The excavation reports and papers behind the finds: Antiquity, Archaeologia Cambrensis, Nature, the Proceedings of the Prehistoric Society, Internet Archaeology and the Journal of Quaternary Science, with the Roman Inscriptions of Britain, the Atlas of Hillforts of Britain and Ireland, and the Gatehouse record of castles.",
      "Yr adroddiadau cloddio a’r papurau y tu ôl i’r darganfyddiadau: Antiquity, Archaeologia Cambrensis, Nature, Proceedings of the Prehistoric Society, Internet Archaeology a’r Journal of Quaternary Science, gydag arysgrifau Rhufeinig Prydain (Roman Inscriptions of Britain), Atlas Bryngaerau Prydain ac Iwerddon, a chofnod Gatehouse o’r cestyll."),
@@ -480,3 +480,24 @@ def fix_report_links(name, doc):
     href = e("mailto:" + CORRECTIONS_EMAIL + "?" + urllib.parse.urlencode({"subject": subj, "body": body}, quote_via=urllib.parse.quote))
     rx = re.compile(r'href="mailto:' + re.escape(CORRECTIONS_EMAIL) + r'\?subject=(?:Correction|Cywiriad)[^"]*"')
     return rx.sub(lambda m: 'href="' + href + '"', doc)
+
+
+_BYLINE = __import__("re").compile(r'<p class="byline[^"]*">')
+
+
+def top_byline(name, doc):
+    """"By Ifan Davies · Updated <date>" in the reading-time line at the top of a page (Ifan, 7 Dec 2026: AI tools favour
+    pages with a named author and a date). Runs after the English/Cymraeg split; the date markers are filled in later
+    with the rest. src/seo.py leaves this span out of the page fingerprint, so it never moves a page's date."""
+    m = _BYLINE.search(doc, max(doc.find("<main"), 0))
+    if not m or 'class="by-top"' in doc:
+        return doc
+    end = doc.find("</p>", m.end())
+    if end < 0:
+        return doc
+    en, cy = author()
+    if name.startswith("cy/"):
+        add = f'<span class="by-top">Gan {cy} · Diweddarwyd <time datetime="{LM_ISO}">{LM_CY}</time></span>'
+    else:
+        add = f'<span class="by-top">By {en} · Updated <time datetime="{LM_ISO}">{LM_EN}</time></span>'
+    return doc[:end] + add + doc[end:]

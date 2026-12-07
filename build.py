@@ -314,6 +314,8 @@ app = read("app.js")
 extra_css = read("extra.css") + read("browse.css") + read("v6.css") + read("onthisday.css") + read("people2.css") + read("weekly.css") + PN.css() + EVID.CSS
 import inbrief as IB   # "In Brief" boxes and hidden labels for AI tools (src/inbrief.py, Ifan 7 Dec 2026)
 extra_css += IB.CSS
+import faqs as FQ   # "Questions People Ask" + FAQPage labels (src/faqs.py, Ifan 7 Dec 2026)
+extra_css += FQ.CSS
 import piccredits as _PCR_CSS  # noqa: E402  the picture-credit strip's rules live in site.css, not in a <style> in the body (HTML checker)
 extra_css += _PCR_CSS.CSS
 EVID.check(D.EVENTS, D.PEOPLE)
@@ -3088,7 +3090,7 @@ def story_page(x, i):
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
-            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
+            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn pg-next" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     if x.get("about"):  # the subjects a long read is about, for search engines (STORY about=[...])
         ld["about"] = [{"@type": "Thing", "name": n} for n in x["about"]]
@@ -7653,6 +7655,7 @@ def main():
         print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
         return
     pages = {name: IB.add(name, text) for name, text in pages.items()}   # "In Brief" box (src/inbrief.py)
+    pages = {name: FQ.add(name, text) for name, text in pages.items()}   # questions and answers (src/faqs.py)
     pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
@@ -7666,6 +7669,8 @@ def main():
             pages[n] = pages[n].replace("__NPAGES_FMT__", f"{n_pages:,}").replace("__NPAGES__", str(n_pages))
     print(f"Pages on the site: {n_pages:,}")
     pages = {name: IB.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # hidden labels (src/inbrief.py)
+    pages = {name: FQ.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # FAQPage labels (src/faqs.py)
+    pages = {name: AB.top_byline(name, text) if name.endswith(".html") and isinstance(text, str) else text for name, text in pages.items()}   # By ... · Updated ... at the top (src/about.py)
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)

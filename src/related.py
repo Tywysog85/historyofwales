@@ -28,6 +28,7 @@ RELATED = {
     "brittany": ["macsen", "patrick", "celts"],
     "stones": ["druids", "learning", "christianity"],
     "inscribed": ["stones", "christianity", "learning"],
+    "wealth-of-the-west": ["druids", "inscribed", "copper-kingdom"],
     "leys": ["stones", "druids", "christianity"],
     "sun-stones": ["stones", "leys", "druids", "iolo"],
     "wales-against-rome": ["caradog", "druids", "macsen"],
@@ -161,6 +162,7 @@ SUBJECTS = [  # (key, English, Welsh), in the order the chips show
 
 STORY_SUBJECTS = {
     "druids": ["britons"],
+    "wealth-of-the-west": ["britons", "industry"],
     "celts": ["britons", "language"],
     "brutus": ["britons", "books"],
     "bran": ["britons", "faith"],

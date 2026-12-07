@@ -680,8 +680,8 @@ CITES["g07-iwa-constitution"] = dict(
         "John Osmond, Sefydliad Materion Cymreig, Agenda, Chwefror 2010"),
     note=("The Presiding Officer, Lord Dafydd Elis-Thomas, said the first Welsh constitution came into force on 3 March 1284: the "
           "Statutum Walliae, a charter proclaimed by Edward I after the death of Llywelyn ap Gruffydd at Cilmeri on 11 December 1282, "
-          "which “imposed a unified system of governance”; the Laws in Wales Act 1536 “abolished what remained of the distinctive "
-          "Welsh legal system”, and the Laws in Wales Act 1543 tidied up the system it set up.",
+          "which “imposed a unified system of governance”; the Laws in Wales Act 1535 “abolished what remained of the distinctive "
+          "Welsh legal system”, and the Laws in Wales Act 1542 tidied up the system it set up.",
           "Dywedodd y Llywydd, yr Arglwydd Dafydd Elis-Thomas, i gyfansoddiad cyntaf Cymru ddod i rym ar 3 Mawrth 1284: y Statutum "
           "Walliae, siarter a gyhoeddwyd gan Edward I wedi marw Llywelyn ap Gruffudd yng Nghilmeri ar 11 Rhagfyr 1282, a osododd "
           "drefn lywodraethu unedig; diddymodd Deddf Cyfreithiau yng Nghymru 1536 yr hyn a oedd yn weddill o gyfundrefn gyfreithiol "
