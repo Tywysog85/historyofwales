@@ -36,7 +36,7 @@ _NOTE = ("The Welsh of each poem is printed as it stands in the old edition name
          "felly fy nghyfieithiad i yw’r Saesneg wrth ochr y Gymraeg: plaen ac agos at y geiriau, ac yn y llinellau anoddaf y "
          "darlleniad gorau y gallaf ei roi.")
 
-FIGS, TEXTS, PAGES, REFS, CITES, POEMS, ITEMS = {}, [], {}, {}, {}, {}, []
+FIGS, TEXTS, PAGES, REFS, CITES, POEMS, ITEMS, LATER = {}, [], {}, {}, {}, {}, [], []
 _DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "poets_poems")
 for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
     _spec = importlib.util.spec_from_file_location(os.path.basename(_f)[:-3], _f)
@@ -71,4 +71,4 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
                       people=[p["poet"]] + p.get("people", []),
                       links=[(f"person-{p['poet']}.html", p["poetName"], p["poetName"])] + p.get("links", []))
     REFS[f"text-{_id}"] = dict(dwb=[p["poet"]] + p.get("dwb", []), items=p.get("refs", []))
-    ITEMS.append((p["en"], p["cy"], f"text-{_id}"))
+    (LATER if p.get("era") == "revival" else ITEMS).append((p["en"], p["cy"], f"text-{_id}"))

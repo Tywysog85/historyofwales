@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Goronwy Owen, Pantycelyn, Ann Griffiths and More Lewys Glyn Cothi", "Goronwy Owen, Pantycelyn, Ann Griffiths a Rhagor o Lewys Glyn Cothi",
+     "Thirteen new pages of whole poems and hymns: Goronwy Owen’s longing for Anglesey and his Judgement Day, Pantycelyn’s pilgrim hymns with “Guide me, O thou great Jehovah”, the hymns of Ann Griffiths of Dolwar Fach, and twenty more poems of Lewys Glyn Cothi.",
+     "Tair tudalen ar ddeg newydd o gerddi ac emynau cyfan: hiraeth Goronwy Owen am Fôn a’i Farn Fawr, emynau pererin Pantycelyn gydag “Arglwydd, arwain trwy’r anialwch”, emynau Ann Griffiths o Ddolwar Fach, ac ugain cerdd arall gan Lewys Glyn Cothi.",
+     "text-pantycelyn-pilgrim.html"),
     ("2026-12-07", "Trefeca, Ystrad Meurig and the Chapel Colleges", "Trefeca, Ystrad Meurig a Cholegau’r Capeli",
      "Six more ten-minute pages for the Universities and Colleges of Wales: the college at Trefeca, opened in 1768; Edward Richard’s school at Ystrad Meurig, which taught generations of scholars; the Baptist colleges of the south and the north; Bala-Bangor, the college of Michael D. Jones; and St Michael’s College at Llandaff.",
      "Chwe thudalen deg munud arall i Brifysgolion a Cholegau Cymru: y coleg yn Nhrefeca, a agorwyd yn 1768; ysgol Edward Richard yn Ystrad Meurig, a ddysgodd genedlaethau o ysgolheigion; colegau’r Bedyddwyr yn y de a’r gogledd; Bala-Bangor, coleg Michael D. Jones; a Choleg Sant Mihangel yn Llandaf.",
