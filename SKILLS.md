@@ -153,6 +153,7 @@ Short forms; full wording in the archive (see the pointer at the end).
 
 **Sources from the cloud**
 - **Blocked (403/429):** journals.library.wales, library.wales, rcahmw.gov.uk, Coflein, Commons `api.php`: use the PC's built-in browser (`journals.library.wales/search?query=...`; IIIF `iiif.llyfrgell.cymru/manifests/2.0/<issue>/manifest.json` then `/iiif/<image>/pct:12,9,76,43/1400,/0/default.jpg` screenshots). `Special:FilePath/<file>?width=600` curls fine; fetch_photos leftovers go to the PC `photos` job. Post-1900 articles: facts in own words, credit the author.
+- **IIIF crops that fit one screenshot (7 Dec 2026):** request `/iiif/<image>/pct:8,<top>,84,38/790,/0/default.jpg` (a 38% band at 790 px fits the 800x600 browser shot whole); view page N of a search hit = manifest canvas N.
 - **OCR:** `pdftoppm -r 200 -gray -png`, then `OMP_THREAD_LIMIT=1 xargs -P4 tesseract`; text stays in the scratchpad.
 - **Fact-check before Ifan shares:** `curl` the live page; people via biography.wales, sites via Coflein/CPAT; local-society "firsts" are the usual slips.
 - **Wales Today:** `WT_SOURCES` in `src/forum.py` (Nation.Cymru feed, Golwg360 `/ffrwd`, Senedd cards via urllib); copies `src/wales_today_news.json`.
