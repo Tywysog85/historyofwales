@@ -64,15 +64,15 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Gwilym Hiraethog (William Rees) (1802–1883): writer and editor (https://historyofwales.cymru/en/people/gwilym-hiraethog, 4 Dec)
 - [x] Taliesin ab Iolo (1787–1847): poet, son of Iolo Morganwg (https://historyofwales.cymru/en/people/taliesin-ab-iolo, 4 Dec)
 - [x] Maria Jane Williams (Llinos) (1795–1873): singer and folk-song collector (https://historyofwales.cymru/en/people/maria-jane-williams, 4 Dec)
-- [ ] Angharad Llwyd (1780–1866): antiquary
-- [ ] Sir John Guest (1785–1852): ironmaster of Dowlais
-- [ ] Benjamin Hall, Lord Llanover (1802–1867): "Big Ben"
-- [ ] John Dillwyn Llewelyn (1810–1882): pioneer of photography
-- [ ] Lewis Edwards (1809–1887): founder of Bala college
-- [ ] Samuel Roberts (S.R.) (1800–1885): writer and reformer
+- [x] Angharad Llwyd (1780–1866): antiquary (/en/people/angharad-llwyd, 7 Dec)
+- [x] Sir John Guest (1785–1852): ironmaster of Dowlais (/en/people/john-guest, 7 Dec)
+- [x] Benjamin Hall, Lord Llanover (1802–1867): "Big Ben" (/en/people/benjamin-hall, 7 Dec)
+- [x] John Dillwyn Llewelyn (1810–1882): pioneer of photography (/en/people/john-dillwyn-llewelyn, 7 Dec)
+- [x] Lewis Edwards (1809–1887): founder of Bala college (/en/people/lewis-edwards, 7 Dec)
+- [x] Samuel Roberts (S.R.) (1800–1885): writer and reformer (/en/people/samuel-roberts-sr, 7 Dec)
 - [~] Thomas Stephens (1821–1875): scholar, Literature of the Kymry (left for Ifan: best known for his Madog essay, which clashes with the site's Madog rule)
-- [ ] John Thomas (Pencerdd Gwalia) (1826–1913): harpist to Queen Victoria
-- [ ] Brinley Richards (1817–1885): composer, God Bless the Prince of Wales
+- [x] John Thomas (Pencerdd Gwalia) (1826–1913): harpist to Queen Victoria (/en/people/john-thomas-pencerdd-gwalia, 7 Dec)
+- [x] Brinley Richards (1817–1885): composer, God Bless the Prince of Wales (/en/people/brinley-richards, 7 Dec)
 - [ ] Ieuan Gwyllt (John Roberts) (1822–1877): hymn-tune editor
 - [ ] Talhaiarn (John Jones) (1810–1869): poet
 - [ ] Allen Raine (1836–1908): novelist
