@@ -673,7 +673,7 @@ LONG["The equals sign"] = dict(
     },
     en=[
         "In 1557 Robert Recorde of Tenby wrote two short parallel lines in his book The Whetstone of Witte. It was the first equals sign ever printed, and he chose it “bicause noe .2. thynges, can be moare equalle”.[[cite:dwb-recorde,g26-ars-recorde]]",
-        "|| Born | Tenby, about 1510",
+        "|| Born | Tenby, about 1512",
         "|| Book | The Whetstone of Witte, 1557",
         "|| Gave the world | The sign =",
         "!! equals",
@@ -686,7 +686,7 @@ LONG["The equals sign"] = dict(
     ],
     cy=[
         "Yn 1557 ysgrifennodd Robert Recorde o Ddinbych-y-pysgod ddwy linell fer gyfochrog yn ei lyfr The Whetstone of Witte. Dyma’r arwydd hafal cyntaf erioed mewn print, a’i ddewis “am na all dim dau beth fod yn fwy hafal”.[[cite:dwb-recorde,g26-ars-recorde]]",
-        "|| Ganed | Dinbych-y-pysgod, tua 1510",
+        "|| Ganed | Dinbych-y-pysgod, tua 1512",
         "|| Llyfr | The Whetstone of Witte, 1557",
         "|| Rhoddodd i’r byd | Yr arwydd =",
         "!! equals",

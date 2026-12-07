@@ -212,7 +212,7 @@ LONG["archenfield914"] = dict(
     people=[],
     refs=REFS,
     en=[
-        "In 914 or 915 a great Viking fleet came out of Brittany into the Severn Sea. The Anglo-Saxon Chronicle names its two earls, Ohter and Hroald. It plundered along the coast of Wales, took the bishop of Ergyng prisoner, and in the end was beaten by the men of the border, starved on an island in the Severn, and sent away to Ireland.[[cite:b3c-asc-914,b3c-lloyd-914]]",
+        "In AD 915, a year some English reckonings give as 914, a great Viking fleet came out of Brittany into the Severn Sea. The Anglo-Saxon Chronicle names its two earls, Ohter and Hroald. It plundered along the coast of Wales, took the bishop of Ergyng prisoner, and in the end was beaten by the men of the border, starved on an island in the Severn, and sent away to Ireland.[[cite:b3c-asc-914,b3c-lloyd-914]]",
         "## The fleet from Brittany",
         "The Chronicle says the fleet ‘went then west about, till they entered the mouth of the Severn; and plundered in North-Wales everywhere by the sea, where it then suited them’. ‘North-Wales’ in the English chronicle means the land of the Welsh, as Lloyd explains. He says the raiders landed on the southern coast and spread ruin over Gwent and Glywysing.[[cite:b3c-asc-914,b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
         "The Welsh chronicles remember the same man. Under 913 the Annales record that ‘Ohter comes to Britain’, and the Brut, under 911, that ‘Other came to the island of Britain’. It is the same earl, his name written down by Welsh clerks. Lloyd puts the true date of the raid in 915, the year three of the English manuscripts give.[[cite:b3c-ac-914,b3c-brut-914,b3c-lloyd-914]]",
@@ -227,7 +227,7 @@ LONG["archenfield914"] = dict(
         "Lloyd saw in Edward’s ransom of the bishop a sign of real friendship towards the Welsh. So, he wrote, it was only to be expected that after Æthelflæd’s death in 918 the Welsh kings, ‘Hywel and Clydog and Idwal’, would take Edward as their lord. The men of Ergyng and their neighbours had stood together, and the fleet that came to plunder them went away beaten.[[cite:b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
     ],
     cy=[
-        "Yn 914 neu 915 daeth llynges Lychlynnaidd fawr allan o Lydaw i Fôr Hafren. Mae Cronicl yr Eingl-Sacsoniaid yn enwi ei dau iarll, Ohter a Hroald. Ysbeiliodd ar hyd arfordir Cymru, cipio esgob Ergyng yn garcharor, ac yn y diwedd cafodd ei threchu gan wŷr y ffin, ei llwgu ar ynys yn Hafren, a’i hanfon ymaith i Iwerddon.[[cite:b3c-asc-914,b3c-lloyd-914]]",
+        "Yn 915 OC, blwyddyn a roddir yn 914 mewn rhai cyfrifon Seisnig, daeth llynges Lychlynnaidd fawr allan o Lydaw i Fôr Hafren. Mae Cronicl yr Eingl-Sacsoniaid yn enwi ei dau iarll, Ohter a Hroald. Ysbeiliodd ar hyd arfordir Cymru, cipio esgob Ergyng yn garcharor, ac yn y diwedd cafodd ei threchu gan wŷr y ffin, ei llwgu ar ynys yn Hafren, a’i hanfon ymaith i Iwerddon.[[cite:b3c-asc-914,b3c-lloyd-914]]",
         "## Y llynges o Lydaw",
         "Dywed y Cronicl i’r llynges ‘fynd tua’r gorllewin, nes dod i aber Hafren; ac ysbeilio yng Ngogledd Cymru ym mhobman ger y môr, lle bynnag y mynnent’. Ystyr ‘Gogledd Cymru’ yn y cronicl Seisnig yw gwlad y Cymry, fel yr esbonia Lloyd. Dywed i’r ysbeilwyr lanio ar yr arfordir deheuol a lledu distryw dros Went a Glywysing.[[cite:b3c-asc-914,b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
         "Mae croniclau Cymru’n cofio’r un gŵr. Dan 913 mae’r Annales yn cofnodi ‘Daw Ohter i Brydain’, a’r Brut, dan 911, ‘pan deuth wther y ynys Prydein’. Yr un iarll ydyw, a’i enw wedi’i gofnodi gan glerigwyr Cymreig. Mae Lloyd yn rhoi gwir ddyddiad y cyrch yn 915, y flwyddyn a rydd tair o’r llawysgrifau Seisnig.[[cite:b3c-ac-914,b3c-brut-914,b3c-lloyd-914]]",
@@ -714,7 +714,7 @@ LONG["gwrgystu"] = dict(
     refs=REFS,
     en=[
         "Three years after Carno the two royal houses met again, this time in the heart of Gwynedd. The Brut records that ‘a great slaughter took place between the sons of Idwal and the sons of Howel, in the action of Conwy at Llanrwst’, and that afterwards Ceredigion was laid waste by the sons of Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]",
-        "> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, the year 952, Red Book of Hergest",
+        "> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, Red Book of Hergest",
         "## The march into the Conwy valley",
         "This time the sons of Hywel were the ones who marched. After the sons of Idwal had twice laid Dyfed waste, Lloyd writes, the sons of Hywel struck back in 954 with a march into the Conwy valley. Their advance was stopped not far from Llanrwst, and a defeat was dealt them that made the men of Gwynedd bold enough to follow them south into Ceredigion.[[cite:b3c-lloyd-owain]]",
         "The Brut dates the battle to 952 in its own reckoning, which often runs a year or two behind the true years in this part of the chronicle. Lloyd placed the march in 954, the year in which Edwin ap Hywel died.[[cite:b3c-lloyd-owain,b3c-wcd-hywelsons]]",
@@ -730,7 +730,7 @@ LONG["gwrgystu"] = dict(
     ],
     cy=[
         "Dair blynedd wedi Carno cyfarfu’r ddau dŷ brenhinol eto, y tro hwn yng nghanol Gwynedd. Mae’r Brut yn cofnodi i ‘laddfa fawr ddigwydd rhwng meibion Idwal a meibion Hywel, yng ngwaith Conwy yn Llanrwst’, ac i Geredigion wedyn gael ei hanrheithio gan feibion Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]",
-        "> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, y flwyddyn 952, Llyfr Coch Hergest",
+        "> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, Llyfr Coch Hergest",
         "## Yr ymdaith i ddyffryn Conwy",
         "Y tro hwn meibion Hywel a ymdeithiodd. Wedi i feibion Idwal anrheithio Dyfed ddwywaith, medd Lloyd, trawodd meibion Hywel yn ôl yn 954 gydag ymdaith i ddyffryn Conwy. Ataliwyd eu cyrch heb fod ymhell o Lanrwst, a dioddefasant orchfygiad a roes hyder i wŷr Gwynedd eu dilyn tua’r de i Geredigion.[[cite:b3c-lloyd-owain]]",
         "Mae’r Brut yn dyddio’r frwydr i 952 yn ei gyfrif ei hun, sy’n aml flwyddyn neu ddwy ar ôl y gwir flynyddoedd yn y rhan hon o’r cronicl. Gosododd Lloyd yr ymdaith yn 954, y flwyddyn y bu farw Edwin ap Hywel.[[cite:b3c-lloyd-owain,b3c-wcd-hywelsons]]",
