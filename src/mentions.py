@@ -32,7 +32,7 @@ _ART = [""]
 # harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
 CALLINGS = [r"photograph", r"harp", r"paint|artist", r"mason|builder", r"farm", r"printer|publisher", r"poet|bard|prydydd",
             r"reverend|rev\.|minister|preacher|clergy|vicar|rector|curate|priest|bishop", r"doctor|surgeon|physician", r"engineer",
-            r"miner|collier", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker",
+            r"miner|collier", r"drover|drovers|porthmon|porthmyn", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker",
             r"edit|scholar|antiquar|translat|golyg|argraffiad", r"squire|constable|archer|yswain|cwnstabl|saethwr"]
 BLURB = {}  # href -> the person's own short description, lower case
 LIFE = {}   # href -> (first year, last year) of a person, from the search index "y"
@@ -86,7 +86,7 @@ def setup(index, pages):
                 b = x.get("b") or ""
                 BLURB[x["u"]] = (" ".join(b) if isinstance(b, list) else str(b)).lower()
         alts = sorted(names, key=len, reverse=True)
-        rx = re.compile(r"(?<![\w’'-])(" + "|".join(re.escape(a) for a in alts) + r")(?![\w-])") if alts else None
+        rx = re.compile(r"(?<![\w’'-])(" + "|".join(re.escape(a) for a in alts) + r")(?![\w-]|[’']r\b)") if alts else None
         _NAMES[lang] = (rx, names)
 
 
@@ -165,12 +165,19 @@ def _in_longer(m):
     return False
 
 
+# Words that begin the name of an inn, chapel, house or bridge: the place name after them belongs to that name
+# (Tafarn Talgarth at Cynghordy is not the town of Talgarth, outside review 7 December 2026, Epynt inns).
+_NAME_HEADS = {"Tafarn", "Capel", "Plas", "Llys", "Pont", "Castell", "Neuadd", "Ffynnon"}
+
+
 def _tail_of_name(before):
     """True when the place name follows another capitalised word of the same name, mid-sentence: "the Taff Bargoed valley"
     (outside review 7 December 2026 afternoon, item 1). A word that starts a sentence does not count."""
     m = re.search(r"(^|[\s(“‘\"])([A-ZÂÊÎÔÛŴŶ][\w’'-]*)\s+$", before[-40:])
     if not m or m.group(2) in _LEAD:
         return False
+    if m.group(2) in _NAME_HEADS:   # "Tafarn Talgarth" is an inn, not the town, even at the start of a sentence
+        return True
     head = before[:len(before) - len(before[-40:]) + m.start(2)].rstrip()
     return bool(head) and not re.search(r"[.!?:;—–]$|[.!?]\W$", head)
 

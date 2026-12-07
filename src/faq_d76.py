@@ -386,9 +386,9 @@ FAQ = {
     ],
     "text-six-ages.html": [
         ("Who was Elis Gruffydd?",
-         "Elis Gruffydd was born about 1490 at Gronant Uchaf in Gwespyr, in the parish of Llanasa, Flintshire. He made his living as a soldier, served Sir Robert Wingfield and kept his house in London from 1524 to 1529, and from 27 January 1529 he was in the Calais garrison, where he lived from then on.",
+         "Elis Gruffydd was born between 1490 and 1500 at Gronant Uchaf in Gwespyr, in the parish of Llanasa, Flintshire. He made his living as a soldier, served Sir Robert Wingfield and kept his house in London from 1524 to 1529, and from 27 January 1529 he was in the Calais garrison, where he lived from then on.",
          "Pwy oedd Elis Gruffydd?",
-         "Ganed Elis Gruffydd tua 1490 yng Ngronant Uchaf yng Ngwesbyr, ym mhlwyf Llanasa, Sir y Fflint. Enillai ei fywoliaeth yn filwr, gwasanaethodd Syr Robert Wingfield a chadw ei dŷ yn Llundain o 1524 hyd 1529, ac o 27 Ionawr 1529 roedd yng ngarsiwn Calais, lle bu’n byw o hynny ymlaen."),
+         "Ganed Elis Gruffydd rhwng 1490 a 1500 yng Ngronant Uchaf yng Ngwesbyr, ym mhlwyf Llanasa, Sir y Fflint. Enillai ei fywoliaeth yn filwr, gwasanaethodd Syr Robert Wingfield a chadw ei dŷ yn Llundain o 1524 hyd 1529, ac o 27 Ionawr 1529 roedd yng ngarsiwn Calais, lle bu’n byw o hynny ymlaen."),
         ("What is the Chronicle of the Six Ages of the World?",
          "It is a history of the world from the Creation to 1552, divided into the six ages of Saint Augustine. Elis wrote it at Calais between 1530 and 1552, in more than 2,400 large pages in his own hand. The National Library of Wales calls it the most ambitious narrative chronicle ever made in Welsh and the longest single work of Welsh prose.",
          "Beth yw Cronicl Chwe Oes y Byd?",
@@ -440,9 +440,9 @@ FAQ = {
     ],
     "place-stfagans.html": [
         ("What is St Fagans?",
-         "St Fagans, Sain Ffagan, on the edge of Cardiff, is the home of Amgueddfa Werin Cymru, the national museum of history, where more than forty buildings from every part of Wales have been taken down at their first sites and raised again. The village bears the name of Ffagan, who by tradition came to Britain about AD 180.",
+         "St Fagans, Sain Ffagan, on the edge of Cardiff, is the home of Amgueddfa Werin Cymru, the national museum of history, where more than forty buildings from every part of Wales have been taken down at their first sites and raised again, among them the Rhyd-y-car ironworkers’ cottages from Merthyr, opened in 1987. The village bears the name of Ffagan, who by tradition came to Britain about AD 180.",
          "Beth yw Sain Ffagan?",
-         "Sain Ffagan, ar gyrion Caerdydd, yw cartref Amgueddfa Werin Cymru, yr amgueddfa hanes genedlaethol, lle mae mwy na deugain o adeiladau o bob rhan o Gymru wedi’u tynnu i lawr ar eu safleoedd cyntaf a’u codi eto. Mae’r pentref yn dwyn enw Ffagan, a ddaeth i Brydain tua 180 OC yn ôl traddodiad."),
+         "Sain Ffagan, ar gyrion Caerdydd, yw cartref Amgueddfa Werin Cymru, yr amgueddfa hanes genedlaethol, lle mae mwy na deugain o adeiladau o bob rhan o Gymru wedi’u tynnu i lawr ar eu safleoedd cyntaf a’u codi eto, yn eu plith bythynnod gweithwyr haearn Rhyd-y-car o Ferthyr, a agorodd yn 1987. Mae’r pentref yn dwyn enw Ffagan, a ddaeth i Brydain tua 180 OC yn ôl traddodiad."),
         ("When did St Fagans museum open?",
          "In 1946 the Earl of Plymouth gave St Fagans Castle and eighteen acres to the National Museum of Wales. The gardens opened in 1947, and on 1 July 1948 the Welsh Folk Museum opened, the first open-air national museum in Britain. Its Cymraeg name, Amgueddfa Werin Cymru, has never changed.",
          "Pryd yr agorodd amgueddfa Sain Ffagan?",
