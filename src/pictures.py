@@ -398,6 +398,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "St Michael and All Angels, Cascob - geograph.org.uk - 3013906.jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "St Michael and All Angels, Cascob, on the eastern edge of Radnor Forest", "Eglwys Mihangel a’r Holl Angylion, Casgob, ar ymyl ddwyreiniol Fforest Clud"),
+    "Capel Soar-y-Mynydd, Ceredigion (geograph 2407910).jpg": ("Roger D Kidd", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Capel Soar-y-Mynydd, the chapel of 1822 on the bank of the Camddwr above Tregaron", "Capel Soar-y-Mynydd, capel 1822 ar lan y Camddwr uwchlaw Tregaron"),
+    "Maesyronnen Chapel above Glasbury - geograph.org.uk - 3124146.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Maesyronnen above Glasbury: the chapel made from a longhouse’s cow-house about 1696, with the caretaker’s cottage at its end", "Maesyronnen uwchben y Clas-ar-Wy: y capel a wnaed o feudy hen dŷ hir tua 1696, a bwthyn y gofalwr yn ei ben"),
     # The Ann Francis (src/lr_ann_francis.py): Margam Sands, where she was wrecked in 1583
     "Margam Sands at low tide - geograph.org.uk - 2313864.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Margam Sands at low tide, where the Ann Francis was wrecked on 28 December 1583", "Traeth Margam ar drai, lle drylliwyd yr Ann Francis ar 28 Rhagfyr 1583"),
