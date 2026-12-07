@@ -125,7 +125,7 @@ add("Q13126896", "welsh", "The sons of Cynan ab Owain Gwynedd", "Meibion Cynan a
 add("Q13130661", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th–13th century",
     "The motte at Abergwyngregyn, beside the royal court where Llywelyn ab Iorwerth and Siwan lived. Siwan died here in 1237.",
     "Y mwnt yn Abergwyngregyn, wrth ymyl y llys brenhinol lle bu Llywelyn ab Iorwerth a Siwan yn byw. Bu farw Siwan yma yn 1237.",
-    ["person-siwan.html", "person-llywelyn-fawr.html"])
+    ["place-aber-castle-mound.html", "person-siwan.html", "person-llywelyn-fawr.html"])
 add("Q7162120", "welsh", "The princes of Gwynedd (by tradition); the house c. 1600", "Tywysogion Gwynedd (yn ôl traddodiad); y tŷ tua 1600", "13th century",
     "Welsh tradition holds that this house at Abergwyngregyn stands on Garth Celyn, the court of Llywelyn ap Gruffudd.",
     "Yn ôl traddodiad Cymru saif y tŷ hwn yn Abergwyngregyn ar Garth Celyn, llys Llywelyn ap Gruffudd.",
@@ -215,7 +215,8 @@ add("Q3395294", "welsh", "Yr Arglwydd Rhys rebuilt it in stone", "Yr Arglwydd Rh
     ["place-cardigan.html", "event-the-first-eisteddfod.html", "battle-hywel-and-cynan-at-cardigan.html", "battle-cardigan-and-cilgerran-taken.html", "battle-william-marshal-retakes-cardigan-and-carmarthen.html", "person-yr-arglwydd-rhys.html"])
 add("Q5049668", "welsh", "Seisyll ap Dyfnwal, lord of Gwent Uwch Coed", "Seisyll ap Dyfnwal, arglwydd Gwent Uwch Coed", "12th century",
     "The moated court of Seisyll ap Dyfnwal near Llanofer. Seisyll and his followers were murdered by William de Braose at Abergavenny at Christmas 1175, and Gwent remembered them.",
-    "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.")
+    "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.",
+    ["place-castell-arnallt.html"])
 add("Q38601344", "welsh", "Edwin, lord of Tegeingl (by tradition)", "Edwin, arglwydd Tegeingl (yn ôl traddodiad)", "11th century",
     "Llys Edwin near Northop: Welsh tradition places the hall of Edwin, lord of Tegeingl, on this site.",
     "Llys Edwin ger Llaneurgain: mae traddodiad Cymru’n gosod neuadd Edwin, arglwydd Tegeingl, ar y safle hwn.")
@@ -452,7 +453,7 @@ add("Q7595410", "norman", "The St Quintin family; Gilbert de Clare", "Teulu St Q
 add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "Y Normaniaid; fe’i daliwyd gan arglwyddi Cymreig Caerllion", "1080s",
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
-    ["place-caerleon.html"])
+    ["place-caerleon-castle.html", "place-caerleon.html"])
 add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "", ["place-brecon-castle.html"])
 add("Q17743079", "norman", "Norman lords of Bronllys", "Arglwyddi Normanaidd Bronllys", "12th–13th century",
     "A round tower on its motte.", "Tŵr crwn ar ei fwnt.", ["place-bronllys-castle.html"])
@@ -481,7 +482,7 @@ add("Q24661848", "norman", "The de Braose lords", "Arglwyddi de Braose", "12th c
 add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
     "Welsh tradition holds that Llywelyn ap Gruffudd sheltered in a cave near Aberedw on the eve of his death in December 1282.",
     "Yn ôl traddodiad Cymru cysgododd Llywelyn ap Gruffudd mewn ogof ger Aberedw y noson cyn ei farw yn Rhagfyr 1282.",
-    ["person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
+    ["place-aberedw-castle.html", "person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
 add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "", "")
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
@@ -530,11 +531,32 @@ add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford
     ["place-gwrych-castle.html"])
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
-add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
+add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "",
+    ["place-bryn-bras-castle.html", "place-penrhyn.html"])
 add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "",
     ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
+add("Q13126473", "norman", "Builder unknown; in the cantref of Gwynllŵg", "Ni wyddys pwy a’i cododd; yng nghantref Gwynllŵg", "",
+    "A round castle mound above Rumney, looking over the Wentloog Levels.",
+    "Twmpath castell crwn uwchben Tredelerch, yn edrych dros Wastadeddau Gwynllŵg.",
+    ["place-caer-castell.html"])
+add("Q20592323", "norman", "Builder unknown; on the Wentwood ridge", "Ni wyddys pwy a’i cododd; ar grib Coed Gwent", "",
+    "A small castle mound with a wide round bailey, named by tradition after Licyn, a chieftain of the Britons.",
+    "Twmpath castell bychan â beili crwn llydan, a enwyd yn ôl traddodiad ar ôl Licyn, pennaeth o’r Brythoniaid.",
+    ["place-caer-licyn.html"])
+add("Q15097770", "norman", "Robert of Bellême; later held by Gwenwynwyn of Powys", "Robert de Bellême; fe’i daliwyd wedyn gan Wenwynwyn o Bowys", "1101",
+    "Taken and destroyed by Owain Cyfeiliog and Owain Fychan in 1163.",
+    "Fe’i cipiwyd a’i ddinistrio gan Owain Cyfeiliog ac Owain Fychan yn 1163.",
+    ["place-carreghofa-castle.html"])
+add("Q20586689", "norman", "Builder unknown; castle of the commote of Caerwedros", "Ni wyddys pwy a’i cododd; castell cwmwd Caerwedros", "",
+    "Burned by Owain Gwynedd and Cadwaladr in 1136.",
+    "Fe’i llosgwyd gan Owain Gwynedd a Chadwaladr yn 1136.",
+    ["place-castell-caer-wedros.html"])
+add("Q20589757", "norman", "Builder unknown; held by William de Braose in 1239", "Ni wyddys pwy a’i cododd; yn llaw William de Braose yn 1239", "",
+    "A stone castle on a bluff between the Llia and the Dringarth in the Great Forest of Brecknock.",
+    "Castell carreg ar glogwyn rhwng Llia a Dringarth yn Fforest Fawr Brycheiniog.",
+    ["place-castell-coch-ystradfellte.html"])
 add("Q26737146", "norman", "Builder unknown; inside an Iron Age hillfort", "Ni wyddys pwy a’i cododd; o fewn bryngaer o Oes yr Haearn", "",
     "A large castle mound on the summit of Craig Ruperra, later crowned with a summerhouse for Ruperra Castle.",
     "Twmpath castell mawr ar gopa Craig Rhiwperra, a goronwyd wedyn â thŷ haf i Gastell Rhiwperra.",
@@ -552,8 +574,34 @@ add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
     "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
     ["place-weobley-castle.html", "person-rhys-ap-thomas.html"])
-add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
+add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "",
+    ["place-llandaff-bishops-palace.html", "place-llandaf.html"])
+add("Q4923814", "norman", "The Marcher lords of Blaenllyfni", "Arglwyddi’r Mers ym Mlaenllyfni", "by 1208",
+    "A stone castle near Llangorse Lake, razed in 1233.", "Castell carreg ger Llyn Syfaddan, a chwalwyd yn 1233.",
+    ["place-blaenllyfni-castle.html", "place-llangorse-crannog.html"])
+add("Q4925839", "norman", "First named in 1195", "Enwir gyntaf yn 1195", "1195",
+    "Taken by Llywelyn ap Gruffudd in 1262.", "Cipiwyd gan Lywelyn ap Gruffudd yn 1262.",
+    ["place-bleddfa-castle.html", "place-pilleth.html"])
+add("Q20584311", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound above the Severn near Llandinam.", "Twmpath castell uwchben Hafren ger Llandinam.",
+    ["place-bron-felin-motte.html"])
+add("Q4980826", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "On the old boundary between Kerry and Clun.", "Ar yr hen ffin rhwng Ceri a Cholunwy.",
+    ["place-bryn-amlwg-castle.html", "battle-ceri.html"])
+add("Q20584874", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "Guards the Conwy crossing at Tal-y-cafn.", "Yn gwarchod croesfan afon Conwy yn Nhal-y-cafn.",
+    ["place-bryn-castell.html", "event-revenge-for-rhodri.html"])
 add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
+add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "",
+    ["place-amroth-castle.html", "battle-tenby-taken-by-night.html"])
+add("Q17743787", "later", "The Cardigan Poor Law Union", "Undeb Deddf y Tlodion Aberteifi", "1839–40",
+    "Not a medieval castle: the Cardigan Union workhouse above St Dogmaels, recorded as Albro Castle after 1904.",
+    "Nid castell canoloesol: wyrcws Undeb Aberteifi uwchben Llandudoch, a gofnodwyd fel Castell Albro wedi 1904.",
+    ["place-albro-castle.html", "story-rebecca-riots.html"])
+add("Q13126881", "norman", "The lords of the manor of Aberyscir", "Arglwyddi maenor Aberysgir", "12th–13th century",
+    "A motte by Aberyscir church, across the Yscir from the Roman fort of Y Gaer; Bernard of Neufmarché gave the manor to Sir Hugh Surdwal.",
+    "Mwnt wrth eglwys Aberysgir, dros afon Ysgir o gaer Rufeinig Y Gaer; rhoddodd Bernard de Neufmarché y faenor i Syr Hugh Surdwal.",
+    ["place-aberyscir-castle.html", "place-ygaer.html"])
 
 
 # Photos from Wikimedia Commons: Wikidata id -> (file name, photographer or source, licence)

@@ -50,7 +50,9 @@ def minutes(n):
 
 
 # the page's own labels
-_OWN = re.compile(r'(?<![\d,])\d+(?= (?:<span class="l-(?:en|cy)" lang="(?:en|cy)">)?(?:minute read|munud o ddarllen)\b)')
+_OWN = re.compile(r'(?<![\d,])\d+(?=[ -](?:<span class="l-(?:en|cy)" lang="(?:en|cy)">)?(?:minute read|munud o ddarllen)\b)')
+# "18-minute read", hyphenated (outside review, 7 December 2026)
+_HYPH = re.compile(r'(?<![\d,])(\d+) ((?:<span class="l-en" lang="en">)?)minute read\b')
 _TOC = re.compile(r'(\d+ (?:sections|adran) · )\d+( (?:min|munud)</small>)')
 # a link and what it holds; the label inside or just after it
 _A = re.compile(r'(?s)<a\b([^>]*?)\bhref="(/(?:en|cy)/[^"#?]*)"([^>]*)>(.*?)</a>(<small>\d+ (?:min|munud)</small>)?')
@@ -103,7 +105,7 @@ def fix(site):
         with open(p, encoding="utf-8") as fh:
             s = fh.read()
         n = str(mins[_key(site, p)])
-        t = _OWN.sub(n, s)
+        t = _HYPH.sub(r"\1-\2minute read", _OWN.sub(n, s))
         t = _TOC.sub(lambda m: m.group(1) + n + m.group(2), t)
         t = _LI.sub(stop, _A.sub(card, t))
         for pat, rep in hubs:

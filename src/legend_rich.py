@@ -796,3 +796,5 @@ except ModuleNotFoundError as _err:
 # Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added after the text above
 import five as _five  # noqa: E402
 _five.merge(RICH, "legend", en="hEn", cy="hCy")
+for _k, _v in _five.woven("legend").items():  # woven (7 Dec 2026): the sourced history part rewritten as one story
+    RICH[_k] = dict(RICH.get(_k, {}), hEn=list(_v["en"]), hCy=list(_v["cy"]))
