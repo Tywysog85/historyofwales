@@ -15,6 +15,8 @@
   /* the skip link, when a keyboard reaches it */
   .skip { min-height: 44px; display: flex; align-items: center }
 }
+/* Footer list links on computers: at least 24 px tall to click (WCAG 2.2 target size, checked 7 Dec 2026); the negative margin keeps the spacing as it was */
+@media (pointer: fine) and (min-width: 701px) { :root .site-foot .fcol li > a { display: inline-block; padding-block: 3px; margin-block: -3px } }
 /* "Skip to content" shows on top of everything the moment a keyboard reaches it */
 .skip:focus, .skip:focus-visible { left: 0; z-index: 1000; outline: 3px solid var(--gold, #e8c65a); outline-offset: -3px }
 
