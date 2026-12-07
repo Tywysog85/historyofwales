@@ -312,6 +312,10 @@ head = read("head.html")
 body = read("body.html")
 app = read("app.js")
 extra_css = read("extra.css") + read("browse.css") + read("v6.css") + read("onthisday.css") + read("people2.css") + read("weekly.css") + PN.css() + EVID.CSS
+import inbrief as IB   # "In Brief" boxes and hidden labels for AI tools (src/inbrief.py, Ifan 7 Dec 2026)
+extra_css += IB.CSS
+import faqs as FQ   # "Questions People Ask" + FAQPage labels (src/faqs.py, Ifan 7 Dec 2026)
+extra_css += FQ.CSS
 import piccredits as _PCR_CSS  # noqa: E402  the picture-credit strip's rules live in site.css, not in a <style> in the body (HTML checker)
 extra_css += _PCR_CSS.CSS
 EVID.check(D.EVENTS, D.PEOPLE)
@@ -706,7 +710,7 @@ def _old_name(addr):
 
 def news_pages(d, link):
     """The pages a line of What’s new names: its own dated list, else the list for its link (src/whatsnew.py GROUPS)."""
-    return WN.GROUPS.get(f"{d}|{link}", WN.GROUPS.get(link, []))
+    return WN.GROUPS.get(f"{d}|{link}") or WN.batch_pages(f"{d}|{link}") or WN.GROUPS.get(link, [])
 
 
 def news_group(link, d=""):
@@ -1525,6 +1529,9 @@ def date_cy(d):
     # "12th–13th century" -> "y 12fed–13eg ganrif"
     t = re.sub(r"\b(?:the )?(\d+)(?:st|nd|rd|th)–(\d+)(?:st|nd|rd|th) century\b",
                lambda m: f"y {CENTURY_CY.get(int(m.group(1)), m.group(1))}–{CENTURY_CY.get(int(m.group(2)), m.group(2))} ganrif", d)
+    # "late 5th to early 6th century" -> "diwedd y 5ed ganrif – dechrau’r 6ed ganrif" (outside review, 7 Dec 2026, item 6)
+    t = re.sub(r"\b(early |mid |late )?(\d+)(?:st|nd|rd|th) (?:to|–) (early |mid |late )?(\d+)(?:st|nd|rd|th) century\b",
+               lambda m: century(re.match(r"(.*?)(\d+)", (m.group(1) or "") + m.group(2))) + " – " + century(re.match(r"(.*?)(\d+)", (m.group(3) or "") + m.group(4))), t)
     t = re.sub(r"\b(?:the )?(early |mid |late )?(\d+)(?:st|nd|rd|th) century\b", century, t)  # "before the 11th century" -> "cyn yr 11eg ganrif"
     t = re.sub(r"\b(\d+0)s\b", r"\1au", t)  # 1580s -> 1580au
     for a, b in (("from ", "o "), ("rebuilt ", "ailgodwyd "), (" onwards", " ymlaen"), ("keep ", "gorthwr "), ("(stone tower)", "(tŵr carreg)"), ("by ", "erbyn ")):
@@ -2571,17 +2578,17 @@ def page_refs(path):
 # ---------- the Bookshelf (bookshelf.html): every work from every reading list, gathered and grouped ----------
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
-    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood", "odyssey-in-the-atlantic", "trojan-war-650-bc", "star-map-of-west-wales"]),
-    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191", "fferreg"]),
+    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood", "odyssey-in-the-atlantic", "trojan-war-650-bc", "star-map-of-west-wales", "pirate-kingdom-carausius", "stone-of-brutus"]),
+    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191", "fferreg", "daily-life-early-medieval-wales", "the-holy-kingdom", "llandaff-charters", "forgotten-stones-hero-kings", "king-of-africa-lost-city", "dynasty-of-the-holy-grail"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law", "latin-lawbooks"]),
-    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no"]),
-    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest", "brycheiniog-holds-on", "moated-manor-sites"]),
+    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no", "brecon-priory-monasteries", "royal-college-of-the-christians"]),
+    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest", "brycheiniog-holds-on", "moated-manor-sites", "teulu-and-llu", "fields-hafod-and-hendre", "welsh-in-flanders-1297"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "cad-goddeu", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "the-leek", "the-daffodil", "the-welsh-harp", "lovespoons", "mari-lwyd", "welsh-costume", "male-voice-choirs", "calennig", "the-awen", "iolo", "was-iolo-a-forger", "coelbren", "peniarth-28-and-the-four-ancient-books", "topic-music", "trail-song", "gerald-description-of-wales", "brut-chronicles-of-england", "enwogion-cymru-1852", "poets-of-brycheiniog", "crwth-and-pibgorn", "relicks-of-the-welsh-bards", "cambria-triumphans"]),
-    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "llandovery-college", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science", "brecknock-abergavenny-canal", "clydach-ironworks"]),
-    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport"]),
+    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war", "cromwell-welsh-roots", "revolution-1688-william-lloyd"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "llandovery-college", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science", "brecknock-abergavenny-canal", "clydach-ironworks", "workhouses-of-wales", "corris-railway", "merthyr-and-dowlais-1849", "truck-system", "b-l-coombes"]),
+    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "welsh-presidents", "madog", "pen-gwyn", "david-samwell", "tryweryn", "drowned-valleys", "llanwddyn", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "welsh-at-cassino", "researching-the-war", "topic-abroad", "topic-sport", "long-road-to-the-senedd", "wales-water-and-power", "independence-big-questions", "grand-slam-years-1970s"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-surnames", "tolkien-and-cymraeg", "lost-letters", "welsh-dictionaries", "welsh-and-hebrew", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "town-place-name-map", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites", "cymraeg-in-breconshire"]),
-    ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches", "vaulted-halls-pembrokeshire", "timber-houses-powys", "snowdonia-house", "great-forest-of-brecknock"]),
+    ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches", "vaulted-halls-pembrokeshire", "timber-houses-powys", "snowdonia-house", "great-forest-of-brecknock", "farmsteads-of-bannau-brycheiniog", "adelina-patti-craig-y-nos"]),
 ]
 import defenders as _DFS  # the more defenders of the old records (src/defenders.py WIRE) go on their shelf
 for _k, _w in _DFS.WIRE.items():
@@ -3083,7 +3090,7 @@ def story_page(x, i):
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
-            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
+            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn pg-next" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     if x.get("about"):  # the subjects a long read is about, for search engines (STORY about=[...])
         ld["about"] = [{"@type": "Thing", "name": n} for n in x["about"]]
@@ -7647,6 +7654,8 @@ def main():
     if os.environ.get("LISTEN_PAGES_ONLY") == "1":   # .github/workflows/listen.yml needs only that
         print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
         return
+    pages = {name: IB.add(name, text) for name, text in pages.items()}   # "In Brief" box (src/inbrief.py)
+    pages = {name: FQ.add(name, text) for name, text in pages.items()}   # questions and answers (src/faqs.py)
     pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
@@ -7659,6 +7668,9 @@ def main():
         if n in pages:
             pages[n] = pages[n].replace("__NPAGES_FMT__", f"{n_pages:,}").replace("__NPAGES__", str(n_pages))
     print(f"Pages on the site: {n_pages:,}")
+    pages = {name: IB.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # hidden labels (src/inbrief.py)
+    pages = {name: FQ.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # FAQPage labels (src/faqs.py)
+    pages = {name: AB.top_byline(name, text) if name.endswith(".html") and isinstance(text, str) else text for name, text in pages.items()}   # By ... · Updated ... at the top (src/about.py)
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
@@ -7769,6 +7781,9 @@ def main():
     write(os.path.join(out, "search-core.json"), json.dumps({"v": _sv, "r": _core}, ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "search-text.json"), json.dumps({"v": _sv, "b": _text}, ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
+    import llms as LLMS   # /llms.txt and /llms-full.txt for AI tools (src/llms.py, Ifan 7 Dec 2026)
+    for _n, _t in zip(("llms.txt", "llms-full.txt"), LLMS.make(pages, BASE_URL)):
+        write(os.path.join(out, _n), _t)
     for name, text in SEO.split_sitemap(sm, BASE_URL).items():   # sitemap.xml lists one sitemap per kind of page
         write(os.path.join(out, name), text)
     write(os.path.join(out, SEO.LASTMOD_FILE), json.dumps(marks, separators=(",", ":"), sort_keys=True))
@@ -7829,6 +7844,7 @@ def main():
     RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
+    import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail

@@ -460,7 +460,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
           var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=13"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
-        if (document.readyState === "complete") go3(); else window.addEventListener("load", go3, { once: true });
+        /* and it starts a few seconds after the page has loaded, or at once when the reader first moves, taps, scrolls or types,
+           so the page is ready to use first (Google speed score, Ifan 7 Dec 2026). The still picture of the same land shows until then. */
+        var go3d = 0, ev3 = ["pointermove", "pointerdown", "touchstart", "scroll", "wheel", "keydown"], kick3 = function () {
+          if (go3d) return; go3d = 1; ev3.forEach(function (n) { window.removeEventListener(n, kick3, { passive: true }); }); go3(); };
+        var wait3 = function () { ev3.forEach(function (n) { window.addEventListener(n, kick3, { passive: true }); }); setTimeout(kick3, 4000); };
+        if (document.readyState === "complete") wait3(); else window.addEventListener("load", wait3, { once: true });
       }
     } catch (e3) { window.HCD3_WANT = 0; }
     window.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") mouse = (e.clientX / window.innerWidth - 0.5) * 2; }, { passive: true });
@@ -1289,15 +1294,28 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* ---------- Quiz ---------- */
   var Q = null;
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* three wrong answers whose visible names differ from the right one and from each other, in English and in Cymraeg,
+     so two buttons never both say "William Jones" (outside review, 7 Dec 2026, item 3) */
+  function distinct(first, pool, names) {
+    var seen = {}, out = [];
+    function key(x) { return names(x).map(function (n) { return String(n || "").trim().toLowerCase(); }); }
+    function clash(x) { return key(x).some(function (k) { return k && seen[k]; }); }
+    first.forEach(function (x) { key(x).forEach(function (k) { seen[k] = 1; }); });
+    for (var j = 0; j < pool.length && out.length < 3; j++) {
+      if (clash(pool[j])) continue;
+      out.push(pool[j]); key(pool[j]).forEach(function (k) { seen[k] = 1; });
+    }
+    return out;
+  }
   function newQuiz() {
     var qs = [], evs = shuffle(EVENTS.map(function (e, i) { return i; }).filter(function (i) { return EVENTS[i][E_Y] > 0; })).slice(0, 7);
     evs.forEach(function (i) {
-      var e = EVENTS[i], wrong = shuffle(EVENTS.filter(function (x) { return x[E_Y] > 0 && Math.abs(x[E_Y] - e[E_Y]) > 15; })).slice(0, 3);
+      var e = EVENTS[i], wrong = distinct([e], shuffle(EVENTS.filter(function (x) { return x[E_Y] > 0 && Math.abs(x[E_Y] - e[E_Y]) > 15; })), function (x) { return [yearLabel(x)]; });
       var opts = shuffle([e].concat(wrong));
       qs.push({ k: "date", ev: i, opts: opts.map(function (x) { return EVENTS.indexOf(x); }), ans: opts.indexOf(e) });
     });
     shuffle(PEOPLE.map(function (p, i) { return i; })).slice(0, 3).forEach(function (pi) {
-      var wrong = shuffle(PEOPLE.map(function (p, i) { return i; }).filter(function (i) { return i !== pi; })).slice(0, 3), opts = shuffle([pi].concat(wrong));
+      var wrong = distinct([pi], shuffle(PEOPLE.map(function (p, i) { return i; }).filter(function (i) { return i !== pi; })), function (i) { return [PEOPLE[i][3], PEOPLE[i][4]]; }), opts = shuffle([pi].concat(wrong));
       qs.push({ k: "who", p: pi, opts: opts, ans: opts.indexOf(pi) });
     });
     Q = { qs: shuffle(qs), i: 0, score: 0, picked: -1 };

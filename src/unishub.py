@@ -55,13 +55,20 @@ GROUPS = [
     ("The First Schools of Wales", "Ysgolion Cyntaf Cymru",
      ["event-the-school-of-illtud.html", "event-cadog-at-llancarfan.html", "event-padarn-at-llanbadarn-fawr.html"]),
     ("Colleges for the Cymry, 1571 to 1872", "Colegau i’r Cymry, 1571 hyd 1872",
-     ["event-jesus-college-oxford.html", "place-carmarthen-academy.html", "event-the-family-at-trefeca.html", "place-st-davids-college-lampeter.html", "story-llandovery-college.html"]),
+     ["event-jesus-college-oxford.html", "place-carmarthen-academy.html", "place-ystrad-meurig.html",
+      "event-the-family-at-trefeca.html", "place-trefeca-college.html", "place-st-davids-college-lampeter.html", "story-llandovery-college.html"]),
     ("The Universities", "Y Prifysgolion",
      ["event-a-university-for-wales.html", "place-aberystwyth-university.html", "event-colleges-at-cardiff-and-bangor.html",
       "place-cardiff-university.html", "place-bangor-university.html", "event-the-university-of-wales.html",
       "place-welsh-national-school-of-medicine.html", "place-swansea-university.html"]),
     ("Colleges for Teachers", "Colegau i Athrawon",
-     ["place-trinity-college-carmarthen.html", "place-bangor-normal-college.html"]),
+     ["place-trinity-college-carmarthen.html", "place-bangor-normal-college.html", "place-swansea-training-college.html",
+      "place-caerleon-training-college.html", "place-barry-training-college.html"]),
+    ("Chapel Colleges", "Colegau’r Capeli",
+     ["place-bala-college.html", "place-brecon-memorial-college.html", "place-bala-bangor-college.html",
+      "place-south-wales-baptist-college.html", "place-north-wales-baptist-college.html", "place-st-michaels-college-llandaff.html"]),
+    ("A Second Chance", "Ail Gyfle",
+     ["place-coleg-harlech.html"]),
 ]
 
 STORY_EN = [

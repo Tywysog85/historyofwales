@@ -255,6 +255,20 @@ END_CY = [
     "|| 406–410 OC | Y Brythoniaid yn anfon swyddogion Rhufain ymaith ac yn eu llywodraethu eu hunain",
 ]
 
+# New finds of 2026 (the weekly discoveries check, 7 Dec 2026; sources dz-* in src/five_ten_disc1207.py)
+FINDS_EN = [
+    "## New Finds of 2026",
+    "The story of Roman Wales is still being written, and 2026 added new chapters. At Margam, scans beneath the country park found the largest Roman villa yet known in Wales, inside a defended enclosure that may be older still.[[cite:dz-margam]] At Rossett near Wrexham, the first Roman villa confirmed in north Wales was dug again, and beneath its stone floors lay a quern stone from the Briton farm that came before it.[[cite:dz-rossett]] At Mancot near Hawarden, Heneb found a settlement with a workshop where brooches were cast in lead moulds, some of them bright with enamel, perhaps for sale to the soldiers of Chester across the river.[[cite:dz-mancot]] And at Llangynfelyn near Borth two Roman pigs of lead, stamped with the name of the emperor Domitian in AD 87, were declared treasure: the first from west Wales.[[cite:dz-pigs]]",
+    "Together they show the Britons of Wales as they were: farmers who built fine houses, craftsmen who made beautiful things, and traders who sold to the Romans as well as fought them, on land their families had held since the Iron Age.",
+    "-> town-margam.html | Margam: the Roman villa in the park",
+]
+FINDS_CY = [
+    "## Darganfyddiadau Newydd 2026",
+    "Mae hanes Cymru Rufeinig yn dal i gael ei ysgrifennu, ac ychwanegodd 2026 benodau newydd. Ym Margam, cafodd sganiau dan y parc gwledig y fila Rufeinig fwyaf a wyddys yng Nghymru, y tu mewn i loc amddiffynnol a all fod yn hŷn eto.[[cite:dz-margam]] Yn Rossett ger Wrecsam, cloddiwyd eto’r fila Rufeinig gyntaf a gadarnhawyd yng ngogledd Cymru, a than ei lloriau carreg gorweddai breuan o’r fferm Frythonig a ddaeth o’i blaen.[[cite:dz-rossett]] Ym Mancot ger Penarlâg, cafodd Heneb anheddiad â gweithdy lle bwrid tlysau mewn mowldiau plwm, rhai ohonynt yn llachar ag enamel, i’w gwerthu efallai i filwyr Caer dros yr afon.[[cite:dz-mancot]] Ac yn Llangynfelyn ger y Borth cyhoeddwyd yn drysor ddau fochyn plwm Rhufeinig, wedi’u stampio ag enw’r ymerawdwr Domitian yn 87 OC: y cyntaf o orllewin Cymru.[[cite:dz-pigs]]",
+    "Gyda’i gilydd dangosant Frythoniaid Cymru fel yr oeddent: ffermwyr a gododd dai cain, crefftwyr a wnâi bethau hardd, a masnachwyr a werthai i’r Rhufeiniaid yn ogystal ag ymladd â hwy, ar dir a ddaliasai eu teuluoedd ers Oes yr Haearn.",
+    "-> town-margam.html | Margam: y fila Rufeinig yn y parc",
+]
+
 
 def _split(par, marker):
     i = par.find(marker)
@@ -270,12 +284,12 @@ def build():
     E = (INTRO_EN + PEOPLES_EN + CARADOG_EN
          + [en[0], sil_en, SILURES_MORE_EN] + MON_EN + [ORDOVICES_HEAD[0], ordo_en] + ORDOVICES_AFTER_EN
          + [en[2], en[3]] + CAERLEON_PICS + ROADS_EN
-         + [en[4], en[5]] + CAERWENT_PICS + MORIDUNUM_EN + GOLD_EN
+         + [en[4], en[5]] + CAERWENT_PICS + MORIDUNUM_EN + GOLD_EN + FINDS_EN
          + [en[6], en[7]] + SEA_EN + FAITH_EN + WORDS_EN + MACSEN_EN + END_EN)
     C = (INTRO_CY + PEOPLES_CY + CARADOG_CY
          + [cy[0], sil_cy, SILURES_MORE_CY] + MON_CY + [ORDOVICES_HEAD[1], ordo_cy] + ORDOVICES_AFTER_CY
          + [cy[2], cy[3]] + CAERLEON_PICS_CY + ROADS_CY
-         + [cy[4], cy[5]] + CAERWENT_PICS + MORIDUNUM_CY + GOLD_CY
+         + [cy[4], cy[5]] + CAERWENT_PICS + MORIDUNUM_CY + GOLD_CY + FINDS_CY
          + [cy[6], cy[7]] + SEA_CY + FAITH_CY + WORDS_CY + MACSEN_CY + END_CY)
     if len(E) != len(C):
         raise SystemExit(f"src/roman_wales.py: {len(E)} English lines and {len(C)} Welsh")

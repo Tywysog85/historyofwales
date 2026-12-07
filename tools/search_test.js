@@ -18,7 +18,8 @@ const CASES = [
   ['en/about', 'Royal Palaces', /royal-palaces/, null], ['en/about', 'museum', /museum/, null],
   ['cy/about', 'Amgueddfeydd', /amgueddfeydd|museums/, null], ['cy/about', 'Fforwm', /fforwm|forum/, null], ['cy/about', 'Siop', /siop|shop/, null],
   ['cy/about', 'Llysoedd Brenhinol', /llysoedd-brenhinol|royal-palaces/, null],
-  ['cy/about', 'Fangor', /bangor/i, null], ['en/about', 'Llewellyn the Great', /llywelyn-fawr|llywelyn-the-great/, null], ['en/about', 'Caernarvon', /caernarfon/, null],
+  ['cy/about', 'Fangor', /bangor/i, null],
+  ['en/about', 'Poems XC–CIV (Caniadau XC–CIV)', /seren-foreu-caniadau-90-104/, null], ['cy/about', 'Caniadau XC–CIV (Poems XC–CIV)', /seren-foreu-caniadau-90-104/, null], ['en/about', 'Llewellyn the Great', /llywelyn-fawr|llywelyn-the-great/, null], ['en/about', 'Caernarvon', /caernarfon/, null],
 ];
 (async () => {
   await new Promise(r => server.listen(PORT, r));

@@ -88,7 +88,7 @@ COUNT = {}
 EXAMPLES = []
 
 
-def fix_text(s, page=""):
+def fix_text(s, page="", keep=False):
     def one(m):
         before, after = s[:m.start()], s[m.end():]
         lead = m.group(1) or m.group(2) or ""
@@ -108,12 +108,34 @@ def fix_text(s, page=""):
         COUNT[welsh] = COUNT.get(welsh, 0) + 1
         if len(EXAMPLES) < 12 and page:
             EXAMPLES.append(f"{page}: {welsh} → {eng}")
-        return lead + eng
+        return lead + "\x02" + eng + "\x03"
     out = WORD.sub(one, s)
+    # "Llanilltud Fawr, Llantwit Major" or "Ynys Enlli, Bardsey Island" would read "Llantwit Major, Llantwit Major" and
+    # "Bardsey, Bardsey Island": the changed name goes (outside review, 7 Dec 2026 afternoon, item 5)
     # "Cardiff (Cardiff)" or "Llandaff, Llandaff" after a change: once is enough
-    out = re.sub(r"\b([A-Z][\w’' -]{2,30}?) \(\1\)", r"\1", out)
-    # "Ynys Enlli, Bardsey" became "Bardsey Island, Bardsey" (grammar review, 7 Dec 2026): once is enough
-    return re.sub(r"\b(Bardsey|Caldey|Ramsey|Holy) Island, \1\b(?! Island)", r"\1 Island", out)
+    out = re.sub(r"\x02?\b([A-Z][\w’' -]{2,30}?)\x03? \(\x02?\1\x03?\)", r"\1", out)
+    return out if keep else drop_twice(out)
+
+
+_C = r"((?:</(?:a|em|i|strong|b|span)>)*)"   # closing tags
+_O = r"((?:<(?:a|em|i|strong|b|span)\b[^>]*>)*)"   # opening tags
+
+
+def drop_twice(out):
+    """A changed name (marked \\x02...\\x03) right beside the same English name, tags allowed between: once is enough
+    ("Llanilltud Fawr, Llantwit Major" was reading "Llantwit Major, Llantwit Major", review of 7 Dec 2026 afternoon)."""
+    end = r"(?![\w’'-]| [A-Z])"
+    # "\x02X\x03, X" or "<a>\x02X\x03</a>, <a>X</a>" -> the first only
+    out = re.sub(r"\x02([^\x03]+)\x03" + _C + r", (?:<a\b[^>]*>\1</a>|\1)" + end, r"\1\2", out)
+    # "\x02X\x03, X Island" -> "X Island" (the first keeps its link)
+    out = re.sub(r"\x02([^\x03]+)\x03" + _C + r", \1( [A-Z])", r"\1\2\3", out)
+    # "X, \x02X\x03" or "X, <a>\x02X\x03</a>" -> "X"
+    out = re.sub(r"\b([A-Z][^\x02\x03,<>]{2,40}?)" + _C + r", (?:<a\b[^>]*>\x02\1\x03</a>|\x02\1\x03)" + end, r"\1\2", out)
+    # "\x02Bardsey Island\x03, Bardsey" -> "Bardsey Island"
+    out = re.sub(r"\x02(([A-Z][\w’'-]+) [^\x03]+)\x03" + _C + r", \2" + end, r"\1\3", out)
+    # "Bardsey, \x02Bardsey Island\x03" -> "Bardsey Island"
+    out = re.sub(r"\b([A-Z][^\x02\x03,<>]{2,40}?), \x02(\1 [^\x03]+)\x03", r"\2", out)
+    return out.replace("\x02", "").replace("\x03", "")
 
 
 def fix_html(html, page="", skip_ranges=()):
@@ -127,7 +149,7 @@ def fix_html(html, page="", skip_ranges=()):
             parts.append(s)
             return
         pieces, quote = CYR._split_quotes(s, quote)
-        parts.append("".join(fix_text(p, page) if ok and WORD.search(p) else p for p, ok in pieces))
+        parts.append("".join(fix_text(p, page, True) if ok and WORD.search(p) else p for p, ok in pieces))
 
     for m in CYR.TAG.finditer(html):
         if m.start() > pos:
@@ -148,7 +170,7 @@ def fix_html(html, page="", skip_ranges=()):
             stack.append((name, name in CYR.SKIP_TAGS or 'lang="cy"' in attrs or bool(SKIP_CLS.search(attrs))))
     if pos < len(html):
         text(pos, len(html))
-    return "".join(parts)
+    return drop_twice("".join(parts))
 
 
 # Pages that teach the Welsh names themselves keep them (place-name guides, the Cymraeg lessons)

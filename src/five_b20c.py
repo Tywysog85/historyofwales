@@ -362,7 +362,7 @@ _c("f20c-wcd-einion", ("Bartrum", "Bartrum"),
     "Gwenllian, wife of Elystan Glodrydd.",
     "Mae Bartrum yn enwi Einion yn dad Edwin, Tewdwr a Chadell, efallai hefyd Gronwy, tad Edwin o Degeingl, a Gwenllian, "
     "gwraig Elystan Glodrydd."),
-   "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.d.-1000")
+   "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000")
 
 ADD["battle:edwin992"] = dict(
     en=[

@@ -1329,7 +1329,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .same-time .ava { width: 2.4rem; height: 2.4rem; font-size: .85rem; flex: none }
 .same-time .st-t { display: grid; min-width: 0; line-height: 1.25 }
 .same-time .st-t b { font-weight: 600; font-size: .93rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
-.same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: nowrap }
+.same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: normal }   /* long Welsh date labels wrap on a phone (7 Dec 2026) */
 @media (max-width: 520px) { .same-time .st-row a { max-width: 100% } }
 
 /* ---------- the top of the home page on one straight edge (Ifan, 17 Nov 2026) ----------
@@ -1697,3 +1697,7 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   .prose a, main a { color: #111 !important; text-decoration: underline }
   .prose table.kv, .prose table.kv th, .prose table.kv td { border-color: #bbb !important; color: #111 !important }
 }
+/* "Next on this subject" at the end of a long read: a dark card with a thin border and a gold left strip, like the site's other boxes, not a cream pill (Ifan, 7 Dec 2026) */
+.pager a.btn.pg-next { display: grid; gap: .25rem; justify-items: start; text-align: left; background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-left: 4px solid var(--gold); border-radius: 0 14px 14px 0; padding: .9rem 1.2rem; flex: 1 1 18rem; font-weight: 600; line-height: 1.35 }
+.pager a.btn.pg-next:hover { border-color: var(--gold) }
+.pager a.btn.pg-next .pg-why { color: var(--gold); opacity: 1; text-transform: uppercase; letter-spacing: .06em }

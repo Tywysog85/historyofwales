@@ -88,7 +88,7 @@ _s("cb04-ludlow-govt", "Ludlow, Carmarthen Castle", "Ludlow, Castell Caerfyrddin
    "mansions of the Justiciar and Chamberlain, stables, kitchens, an armoury, a bakehouse, wine cellars and at least two chapels; "
    "the manor of Llanllwch west of the town fed the castle, the Welsh tenants of the lordship gave the lord’s larder seventeen "
    "cows a year, and huge quantities of French wine came by sea; a new bridge and barbican were added by 1317; garrisoned against "
-   "French invasion scares in 1338, 1359, 1367 and 1385; the Act of Union of 1536 ended its role as a centre of government, though "
+   "French invasion scares in 1338, 1359, 1367 and 1385; the Act of Union of 1535 ended its role as a centre of government, though "
    "courts were held there for a century more.",
    "Wedi 1283 Castell Caerfyrddin oedd canolfan llywodraeth de Cymru gyfan, fel Caernarfon i’r gogledd, gyda Phrifustus preswyl, "
    "Siambrlen a’i drysorlys yn y castell, Cwnstabl ac, o 1284, siryf i’r sir newydd; daeth rhai dirprwyon o deuluoedd Cymreig lleol "
@@ -98,7 +98,7 @@ _s("cb04-ludlow-govt", "Ludlow, Carmarthen Castle", "Ludlow, Castell Caerfyrddin
    "popty, selerau gwin ac o leiaf ddau gapel; bwydid y castell gan faenor Llanllwch i’r gorllewin o’r dref, rhoddai tenantiaid "
    "Cymreig yr arglwyddiaeth ddwy fuwch ar bymtheg y flwyddyn i bantri’r arglwydd, a deuai llawer iawn o win Ffrainc ar y môr; "
    "ychwanegwyd pont a rhagfur newydd erbyn 1317; gosodwyd garsiwn ynddo rhag ofn ymosodiad Ffrengig yn 1338, 1359, 1367 a 1385; "
-   "daeth Deddf Uno 1536 â’i waith yn ganolfan llywodraeth i ben, er i lysoedd gael eu cynnal yno am ganrif arall.", _LUDU)
+   "daeth Deddf Uno 1535 â’i waith yn ganolfan llywodraeth i ben, er i lysoedd gael eu cynnal yno am ganrif arall.", _LUDU)
 _s("cb04-ludlow-later", "Ludlow, Carmarthen Castle", "Ludlow, Castell Caerfyrddin",
    "Carmarthen Castle / Castell Caerfyrddin, pp. 13–15: The 14th–17th centuries: war and government", *_LUD,
    "Glyndŵr fell on south Wales in 1403 and Carmarthen Castle surrendered, but only after the town had been burnt; it was "
@@ -529,7 +529,7 @@ LONG["carmarthen-castle"] = dict(
         "-> event-the-carmarthen-eisteddfod.html | The Carmarthen Eisteddfod",
         "-> person-dafydd-ab-edmwnd.html | Dafydd ab Edmwnd",
         "## Tudors and the Civil War",
-        "In August 1485, after Henry Tudor landed at Milford Haven, a division of his army passed through Carmarthen under Rhys ap Thomas, who joined him at Shrewsbury with a great body of Welsh followers.[[cite:cb04-lewis-carm]] The Act of Union of 1536 ended the castle’s days as a seat of government, though courts were held there for about another century.[[cite:cb04-ludlow-govt]]",
+        "In August 1485, after Henry Tudor landed at Milford Haven, a division of his army passed through Carmarthen under Rhys ap Thomas, who joined him at Shrewsbury with a great body of Welsh followers.[[cite:cb04-lewis-carm]] The Act of Union of 1535 ended the castle’s days as a seat of government, though courts were held there for about another century.[[cite:cb04-ludlow-govt]]",
         "-> person-rhys-ap-thomas.html | Sir Rhys ap Thomas",
         "In the Civil War Carmarthen was the strongest Royalist hold in the south-west, though its garrison was small and the town had only a mud wall. In April 1644 Rowland Laugharne and the admiral Swanley took it, and an old roll of Carmarthen says ‘the towne of Carmarthen was gotten by the sword by Pembrokeshire men’.[[cite:cb04-phil-carm]] By June Sir Charles Gerard had taken it back for the king and was fortifying it.[[cite:cb04-phil-carm]] A great earthwork was thrown round the town, and part of it, the Bulwarks, still survives, the only defence of its kind left in Britain. After the king’s defeat the castle surrendered to Parliament and was slighted, and in 1660 it was said to be ‘quite demolished’.[[cite:cb04-ludlow-later]]",
         "-> person-rowland-laugharne.html | Rowland Laugharne",
@@ -605,7 +605,7 @@ LONG["carmarthen-castle"] = dict(
         "-> event-the-carmarthen-eisteddfod.html | Eisteddfod Caerfyrddin",
         "-> person-dafydd-ab-edmwnd.html | Dafydd ab Edmwnd",
         "## Y Tuduriaid a’r Rhyfel Cartref",
-        "Ym mis Awst 1485, wedi i Harri Tudur lanio yn Aberdaugleddau, aeth rhan o’i fyddin drwy Gaerfyrddin dan Rys ap Thomas, a ymunodd ag ef yn Amwythig gyda llu mawr o ddilynwyr Cymreig.[[cite:cb04-lewis-carm]] Daeth Deddf Uno 1536 â dyddiau’r castell yn sedd llywodraeth i ben, er i lysoedd gael eu cynnal yno am ryw ganrif arall.[[cite:cb04-ludlow-govt]]",
+        "Ym mis Awst 1485, wedi i Harri Tudur lanio yn Aberdaugleddau, aeth rhan o’i fyddin drwy Gaerfyrddin dan Rys ap Thomas, a ymunodd ag ef yn Amwythig gyda llu mawr o ddilynwyr Cymreig.[[cite:cb04-lewis-carm]] Daeth Deddf Uno 1535 â dyddiau’r castell yn sedd llywodraeth i ben, er i lysoedd gael eu cynnal yno am ryw ganrif arall.[[cite:cb04-ludlow-govt]]",
         "-> person-rhys-ap-thomas.html | Syr Rhys ap Thomas",
         "Yn y Rhyfel Cartref Caerfyrddin oedd cadarnle cryfaf y Brenhinwyr yn y de-orllewin, er mai bach oedd ei garsiwn ac nad oedd gan y dref ond mur o fwd. Ym mis Ebrill 1644 cipiodd Rowland Laugharne a’r llyngesydd Swanley hi, a dywed hen rôl o Gaerfyrddin ‘the towne of Carmarthen was gotten by the sword by Pembrokeshire men’.[[cite:cb04-phil-carm]] Erbyn Mehefin roedd Syr Charles Gerard wedi’i hennill yn ôl dros y brenin ac yn ei chryfhau.[[cite:cb04-phil-carm]] Codwyd gwrthglawdd mawr o gwmpas y dref, ac mae rhan ohono, y Bulwarks, wedi goroesi, yr unig amddiffynfa o’i bath sydd ar ôl ym Mhrydain. Wedi trechu’r brenin ildiodd y castell i’r Senedd a’i ddifetha, ac yn 1660 dywedwyd ei fod ‘wedi’i ddymchwel yn llwyr’.[[cite:cb04-ludlow-later]]",
         "-> person-rowland-laugharne.html | Rowland Laugharne",

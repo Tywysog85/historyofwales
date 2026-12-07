@@ -246,7 +246,7 @@ _c("f21c-wcd-myn", ("Bartrum, Welsh Classical Dictionary", "Bartrum, Welsh Class
     "copïwyd ei rannau hŷn, mae’n debyg, o lawysgrif goll mewn Hen Gymraeg o tua’r nawfed ganrif; o’r gerdd gwelir i "
     "Aneirin wylio’r frwydr, cael ei ddal, a’i ryddhau gan Ceneu ap Llywarch; geilw triawd ef yn ‘Aneirin Gwawdrydd "
     "mechdeyrn beirdd’."),
-   "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.")
+   "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000")
 
 ADD["person:mynyddog-mwynfawr"] = dict(
     en=[
@@ -1152,7 +1152,7 @@ _c("f21c-wcd-rhodri", ("Bartrum, Welsh Classical Dictionary", "Bartrum, Welsh Cl
     "ydoedd mae’n debyg; mae Brut y Tywysogion yn awgrymu iddo ddechrau teyrnasu yn 730; cofnodir ei farw yn Annales "
     "Cambriae yn 754, lle’i gelwir yn Rotri rex Brittonum; efallai mai teyrnas fach iawn oedd ganddo, nid y tu hwnt i "
     "Fôn mae’n debyg."),
-   "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.")
+   "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000")
 
 ADD["battle:y722"] = dict(
     en=[

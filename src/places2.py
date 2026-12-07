@@ -268,6 +268,19 @@ MORE_PLACES = [
  _p("penarth-fawr", "Penarth Fawr", "Penarth Fawr", "glyndwr", 52.913, -4.352, "1476", "house", "",
     "The stone hall house near Chwilog built in 1476 for Madog ap Howel ap Madog, with a carved oak spere truss and roof still in place; one of the most important medieval gentry houses left in Wales, cared for by Cadw.",
     "Y neuadd-dŷ carreg ger Chwilog a godwyd yn 1476 i Fadog ap Hywel ap Madog, a’i gwpl pared a’i do derw cerfiedig yn eu lle o hyd; un o’r tai uchelwyr canoloesol pwysicaf sydd ar ôl yng Nghymru, yng ngofal Cadw."),
+    # day 8 (7 December 2026): four Anglesey chambered tombs in Cadw's care (src/place_long_ancient_j.py)
+ _p("bodowyr-chambered-tomb", "Bodowyr Chambered Tomb", "Beddrod Siambr Bodowyr", "ancient", 53.189, -4.303, "New Stone Age", "dolmen", "",
+    "A tomb of the first farmers on a hillock near Llangaffo, its mushroom-shaped capstone on three tall stones, with wide views of Eryri; never dug, so it still keeps its secret.",
+    "Beddrod y ffermwyr cyntaf ar fryncyn ger Llangaffo, a’i faen capan ar ffurf madarchen ar dri maen tal, gyda golygfeydd eang o Eryri; ni chloddiwyd erioed, felly mae’n cadw ei gyfrinach o hyd."),
+ _p("presaddfed-chambered-tomb", "Presaddfed Chambered Tomb", "Beddrod Siambr Presaddfed", "ancient", 53.299, -4.477, "New Stone Age", "dolmen", "",
+    "Two tombs of the first farmers side by side at the southern end of Llyn Llywenan, near Bodedern, probably built in different ages; the southern one still holds up a capstone more than four metres long.",
+    "Dau feddrod y ffermwyr cyntaf ochr yn ochr ym mhen deheuol Llyn Llywenan, ger Bodedern, a godwyd mewn gwahanol oesoedd yn ôl pob tebyg; mae’r un deheuol yn dal i gynnal maen capan dros bedwar metr o hyd."),
+ _p("din-dryfol-chambered-tomb", "Din Dryfol Chambered Tomb", "Beddrod Siambr Din Dryfol", "ancient", 53.225, -4.405, "New Stone Age", "dolmen", "",
+    "A long tomb of the first farmers on a ledge of a lonely hill near Aberffraw, grown chamber by chamber to as many as four, with a tall portal stone at its eastern end; studied together with Trefignath.",
+    "Beddrod hir y ffermwyr cyntaf ar silff bryn unig ger Aberffraw, a dyfodd fesul siambr hyd at gymaint â phedair, gyda maen porth tal yn ei ben dwyreiniol; astudiwyd gyda Threfignath."),
+ _p("ty-newydd-chambered-tomb", "Tŷ Newydd Chambered Tomb", "Beddrod Siambr Tŷ Newydd", "ancient", 53.236, -4.482, "New Stone Age", "dolmen", "",
+    "A tomb of the first farmers near Llanfaelog under a great cracked capstone, used again by the Beaker people, who left pottery and an arrowhead, and marked with prehistoric cup marks.",
+    "Beddrod y ffermwyr cyntaf ger Llanfaelog dan faen capan mawr wedi hollti, a ddefnyddiwyd eto gan bobl y Biceri, a adawodd grochenwaith a phen saeth, ac a nodwyd â nodau cwpan cynhanesyddol."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as

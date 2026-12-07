@@ -19,7 +19,7 @@ T = {   # English search titles
     "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd and the Fight for Wales (1258–1284)",
     "story-golden-age.html": "Wales in the Dark Ages: the Golden Age of the Saints, AD 400–1000",
     "story-welsh-and-hebrew.html": "Welsh and Hebrew Words: John Davies, Charles Edwards and Henry Rowlands",
-    "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1536 and 1543: How Wales Lost Its Law",
+    "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1535 and 1542: How Wales Lost Its Law",
     "event-tonypandy-riots.html": "Tonypandy Riots 1910: the Rhondda Miners Who Stood Firm",
     "event-wales-beat-the-all-blacks-1953.html": "Wales 13–8 All Blacks, 1953: the Last Win at Cardiff Arms Park",
     "town-milford-haven.html": "Milford Haven History: Harri Tudur, Whalers and the Haven",
@@ -88,7 +88,7 @@ T = {   # English search titles
     "event-the-black-death.html": "The Black Death in Wales, 1349: a Third of the People Lost",
     "kings-gododdin.html": "Kings of Gododdin: Din Eidyn and the Men of the North",
     "battle-dyfed-raided.html": "Dyfed Raided by the Norse, c. 1001",
-    "event-the-laws-in-wales-acts.html": "The Laws in Wales Acts 1536–1543 (Acts of Union) Explained",
+    "event-the-laws-in-wales-acts.html": "The Laws in Wales Acts 1535–1542 (Acts of Union) Explained",
     "event-the-methodist-revival.html": "The Welsh Methodist Revival (1735): Howell Harris",
     "event-the-senedd-building-opens.html": "The Senedd Building Opens, 2006: Slate and Timber in Cardiff Bay",
     "kings-efrog.html": "Kings of Efrog (Ebrauc): the British Kingdom of York",
@@ -102,7 +102,7 @@ T = {   # English search titles
 }
 
 D = {   # English search descriptions
-    "story-laws-in-wales-acts.html": "How the Laws in Wales Acts of 1536 and 1543 swept away the Law of Hywel and barred Welsh speakers from office, and how the Cymry kept their language.",
+    "story-laws-in-wales-acts.html": "How the Laws in Wales Acts of 1535 and 1542 swept away the Law of Hywel and barred Welsh speakers from office, and how the Cymry kept their language.",
     "event-tonypandy-riots.html": "November 1910: Rhondda miners on strike for a fair wage faced police and troops at Tonypandy. What happened, why, and how the valleys remember it.",
     "event-wales-beat-the-all-blacks-1953.html": "Wales beat New Zealand 13–8 at Cardiff Arms Park in December 1953, their third win in four games against the All Blacks. The match and the men.",
     "town-milford-haven.html": "Harri Tudur landed near Milford Haven in 1485 on his way to Bosworth; Quaker whalers from Nantucket built the town in the 1790s. Its full history.",
@@ -133,7 +133,7 @@ D = {   # English search descriptions
     "town-merthyr-tydfil.html": "The iron capital of the world in the early 1800s, where the red flag was raised in the Merthyr Rising of 1831. The history of Merthyr Tudful.",
     "battle-irfon-bridge-cilmeri.html": "On 11 December 1282 Llywelyn ap Gruffudd, Prince of Wales, was killed near Cilmeri by the river Irfon. The battle, the day and the memorial stone.",
     "place-caernarfon.html": "Edward I’s great castle on the Menai, with banded walls like Constantinople, now a World Heritage Site. Caernarfon Castle’s history and what to see.",
-    "event-the-laws-in-wales-acts.html": "The Laws in Wales Acts of 1536 and 1543, often called the Acts of Union: what they said, what they did to the Welsh language, and how Wales endured.",
+    "event-the-laws-in-wales-acts.html": "The Laws in Wales Acts of 1535 and 1542, often called the Acts of Union: what they said, what they did to the Welsh language, and how Wales endured.",
     "place-ewloe.html": "A Welsh castle hidden in a wooded hollow in Flintshire, near where Owain Gwynedd ambushed Henry II’s army in 1157. Ewloe Castle’s history.",
 }
 
@@ -150,7 +150,7 @@ TC = {   # Welsh search titles (the name people type first)
     "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd a’r Frwydr dros Gymru (1258–1284)",
     "story-golden-age.html": "Cymru yn yr Oesoedd Tywyll: Oes Aur y Seintiau, 400–1000 OC",
     "story-welsh-and-hebrew.html": "Geiriau Cymraeg a Hebraeg: John Davies, Charles Edwards a Henry Rowlands",
-    "story-laws-in-wales-acts.html": "Y Deddfau Uno 1536 a 1543: sut collodd Cymru ei chyfraith",
+    "story-laws-in-wales-acts.html": "Y Deddfau Uno 1535 a 1542: sut collodd Cymru ei chyfraith",
     "town-port-eynon.html": "Port Eynon (Porth Einon), Gŵyr: hanes y pentref",
     "town-aberdare.html": "Hanes Aberdâr (Aberdare): Athen Cymru",
     "event-owain-gwynedd-dies.html": "Owain Gwynedd (1170): Tywysog cyntaf y Cymry",
@@ -1111,7 +1111,7 @@ T.update(T12b); TC.update(TC12b); DC.update(DC12b)
 T13 = {
     "person-gwalchmai.html": "Gwalchmai ap Gwyar: Arthur’s Nephew, the Welsh Gawain",
     "text-buarth-beirdd.html": "Buarth Beirdd: Taliesin’s Poem of the Bardic Chair",
-    "event-the-laws-in-wales-acts.html": "Laws in Wales Acts 1536 and 1543: How Wales Endured",
+    "event-the-laws-in-wales-acts.html": "Laws in Wales Acts 1535 and 1542: How Wales Endured",
     "place-parclebreos.html": "Parc le Breos Burial Chamber, Gower: 5,800-Year-Old Tomb",
     "battle-korea.html": "The Welch Regiment in Korea 1951–52: Welsh Soldiers",
     "battle-the-siege-of-ynys-metcaut-lindisfarne.html": "Siege of Lindisfarne c. 590: Urien Traps the Angles",
@@ -1283,3 +1283,35 @@ T25 = {"person-roald-dahl.html": "Roald Dahl in Llandaff: His Cardiff Childhood 
        "town-narberth.html": "Narberth (Arberth): Court of Pwyll in the Mabinogi"}
 D25 = {"person-alfred-russel-wallace.html": "What did Alfred Russel Wallace discover? Evolution by natural selection, found on his own and read beside Darwin in 1858, and the Wallace Line. Born at Usk."}
 T.update(T25); D.update(D25)
+# Weekly search run, 7 Dec 2026: plain or weak titles on pages Google and Bing showed (Ifan: "make sure all the pages have good titles")
+T26 = {"place-chepstow.html": "Chepstow Castle History: Britain’s Oldest Stone Castle",
+       "place-penmynydd.html": "Penmynydd, Anglesey: Where the Tudor Dynasty Began",
+       "place-sycharth.html": "Sycharth: Owain Glyndŵr’s Home and Court in Powys",
+       "place-llancarfan.html": "Llancarfan: Saint Cadog’s Monastery and Its Wall Paintings",
+       "place-enlli.html": "Bardsey Island (Ynys Enlli): The Island of 20,000 Saints",
+       "place-segontium.html": "Segontium Roman Fort, Caernarfon: Macsen Wledig’s Fortress",
+       "place-dolforwyn.html": "Dolforwyn Castle: Llywelyn ap Gruffudd’s Castle Above the Severn",
+       "place-neath-castle.html": "Neath Castle History: The Norman Castle Razed in 1231",
+       "battle-dolforwyn.html": "The Siege of Dolforwyn Castle, 1277",
+       "battle-bryn-onnen.html": "The Battle of Bryn Onnen, 869: A Line in the Welsh Annals",
+       "battle-glywysing-laid-waste.html": "Glywysing Laid Waste, 864: Duda’s Raid in the Welsh Annals",
+       "event-radio-cymru.html": "Radio Cymru Begins, 1977: National Radio in Cymraeg (Welsh)",
+       "event-iron-at-merthyr.html": "Dowlais Ironworks Founded, 1759: The Rise of Merthyr Tydfil",
+       "event-richard-gwyn-executed.html": "Saint Richard Gwyn (1584): Poet and Martyr of Wrexham",
+       "event-the-last-invasion-of-britain.html": "The Last Invasion of Britain, Fishguard 1797: Jemima Nicholas",
+       "event-copper-from-the-great-orme.html": "Great Orme Copper Mines: Bronze Age Mining, c. 2000 BC",
+       "event-maredudd-ransoms-his-people.html": "Maredudd ab Owain Ransoms Anglesey From the Vikings, AD 989",
+       "event-the-carmarthen-eisteddfod.html": "The Carmarthen Eisteddfod, c. 1451: The 24 Strict Metres",
+       "person-catrin-o-ferain.html": "Catrin o Ferain (Catrin of Berain): Mam Cymru, Mother of Wales",
+       "person-lewis-jones-patagonia.html": "Lewis Jones: Founder of Trelew and the Welsh in Patagonia"}
+T.update(T26)
+# 7 Dec 2026 afternoon: titles for pages in Ifan's Search Console and visitor screenshots
+T27 = {"person-ifor-williams.html": "Sir Ifor Williams: The Scholar Who Unlocked Aneirin and Taliesin",
+       "event-llangrannog.html": "Urdd Camp Llangrannog, 1932: Wales’s Favourite Youth Camp",
+       "battle-crecy.html": "The Welsh at Crécy, 1346: Archers and Spearmen of Wales",
+       "place-celyn.html": "Capel Celyn: The Village Drowned for Liverpool’s Water",
+       "person-gwen-john.html": "Gwen John: The Painter from Tenby, Rodin and Meudon",
+       "person-jimmy-wilde.html": "Jimmy Wilde, the Mighty Atom: Wales’s Great Flyweight Champion",
+       "text-sibyl.html": "The Prophecy of the Sibyl: A Medieval Welsh Prophecy",
+       "text-crist-iesu-lleufer.html": "Crist Iesu Lleufer: Christ Jesus, Lord of Light, a Red Book Poem"}
+T.update(T27)

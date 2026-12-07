@@ -14,7 +14,7 @@ seven days ahead:
 Every entry has a link to its English page and its Welsh twin, and a Welsh line under its title.
 The look (redesigned 16 November 2026 at Ifan's request, like a magazine): night blue panels, a gold issue band, the
 colour of each age, Gloock for headings. The masthead is src/static/email/head.jpg (drawn by tools/email_header.py).
-Pictures are JPEG copies the build makes (src/emailpics.py); dark mode is held with tiny panel pictures (see bg()).
+Pictures are JPEG copies the build makes (src/emailpics.py); dark mode is held with tiny panel pictures plus a one-colour gradient (see bg()).
 Email programs ignore most modern CSS, so the layout is tables with the styles written on each element.
 Preview it in a browser with the pictures from your own build:  PREVIEW_LOCAL=1 python3 tools/weekly_email.py 2026-11-23
 """
@@ -101,13 +101,15 @@ def row_pic(r):
 
 
 def bg(colour, tile):
-    """A panel colour that dark mode leaves alone. Outlook's dark mode repaints plain background colours (Ifan's night
-    blue showed as grey on his phone, 16 November 2026) but never pictures, so each panel also carries a tiny picture of
-    its own colour (src/static/email/*.png). The colour stays as the fallback when pictures are off."""
-    # 20 November 2026: the tile pictures turned the panels WHITE in the Gmail phone app (it drops the colour when it
-    # handles a background picture), so the colour is now held with a one-colour gradient instead: Gmail keeps it and
-    # dark modes leave gradients alone, like pictures. `tile` is kept for the callers; the PNGs are no longer used.
-    return f'bgcolor="{colour}"', f"background-color:{colour};background-image:linear-gradient({colour},{colour})"
+    """A panel colour that every dark mode leaves alone.
+    16 Nov 2026: Outlook's phone app (Ifan's) repaints plain background colours in dark mode (night blue showed grey) and
+    ignores CSS gradients, but never touches pictures, so panels got a tiny picture of their own colour.
+    20 Nov 2026: the picture in the CSS turned panels WHITE in the Gmail phone app, so it was swapped for a gradient,
+    which brought Outlook's grey back (7 Dec 2026, Ifan's phone). Both are kept now: the picture rides in the old HTML
+    `background` attribute, which Outlook paints and a CSS background beats; the CSS gradient is what Gmail and browsers
+    show. Never remove either."""
+    return (f'bgcolor="{colour}" background="{ASSET}email/{tile}.png"',
+            f"background-color:{colour};background-image:linear-gradient({colour},{colour})")
 
 
 def page_of(link):

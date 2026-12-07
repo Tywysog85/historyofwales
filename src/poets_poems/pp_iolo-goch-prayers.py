@@ -349,7 +349,7 @@ P = dict(
             _A, lang="cy"),
         "pp-iolo-goch-prayers-dwb-iolo": src("DWB: Iolo Goch", "Y Bywgraffiadur: Iolo Goch", "IOLO GOCH (c. 1320–c. 1398), poet",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His life, patrons and burial.", "Ei fywyd, ei noddwyr a’i gladdu.",
-            "https://biography.wales/article/s-IOLO-GOC-1320", lang="en"),
+            "https://biography.wales/article/s14-IOLO-GOC-1320", lang="en"),
         "pp-iolo-goch-prayers-dwb-dewi": src("DWB: Dewi Sant", "Y Bywgraffiadur: Dewi Sant", "DEWI SANT (St David), patron saint of Wales",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "Dewi’s life, his cult and the pilgrimage to St Davids.", "Bywyd Dewi, ei gwlt a’r bererindod i Dyddewi.",
             "https://biography.wales/article/s-DEWI-SAN-0600", lang="en"),

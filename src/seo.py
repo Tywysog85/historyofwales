@@ -322,11 +322,22 @@ def page_ld(base, path, title, desc, og_type, ld, main_html, card=None, publishe
         main["isPartOf"] = {"@id": base + "#website"}
         if AUTHOR:
             main.setdefault("author", author_ld(base))
-    else:  # a Person, a Place...: say which page of ours is about them
-        main.setdefault("mainEntityOfPage", url)
+    else:  # a Person, a Place...: say which page of ours is about them, and who wrote it and when (Ifan, 7 Dec 2026)
+        page = {"@type": "WebPage", "@id": url + "#page", "url": url, "name": main.get("name") or title,
+                "isPartOf": {"@id": base + "#website"}, "inLanguage": main.get("inLanguage", ["en-GB", "cy"]),
+                "dateModified": "@@LM@@", "license": LICENSE}
+        if published:
+            page["datePublished"] = published
+        if AUTHOR:
+            page["author"] = author_ld(base)
+        main.setdefault("mainEntityOfPage", {"@id": url + "#page"} if "mainEntityOfPage" not in main else main["mainEntityOfPage"])
     if main.get("@type") in ("Article", "WebPage", "CollectionPage", "ProfilePage", "Map", "Quiz"):
         main.setdefault("license", LICENSE)
     graph = [main, website_ld(base), org_ld(base)]
+    if main.get("mainEntityOfPage") == {"@id": url + "#page"}:
+        page["mainEntity"] = {"@id": url + "#main"}
+        main.setdefault("@id", url + "#main")
+        graph.insert(1, page)
     bc = _crumbs(base, path, main_html, title)
     if bc:
         graph.append(bc)
@@ -406,6 +417,7 @@ def _fingerprint3(doc):
     s = _drop_blocks(s, "section", "tight")
     s = _drop_blocks(s, "section", "pinfo")
     s = _drop_blocks(s, "div", "buy-books")
+    s = _drop_blocks(s, "span", "by-top")   # "By ... · Updated ..." at the top (src/about.py top_byline): not the page's words
     return _fingerprint2(s)
 
 
@@ -543,5 +555,12 @@ def split_sitemap(xml, base):
     return out
 
 
+# AI search and answer tools named one by one, so they can read and cite the site (Ifan, 7 Dec 2026). Never disallow them.
+AI_BOTS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
+           "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User")
+
+
 def robots(base):
-    return f"User-agent: *\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n"
+    ai = "".join(f"User-agent: {b}\n" for b in AI_BOTS)
+    return (f"User-agent: *\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\n# AI tools are welcome to read and cite this site.\n{ai}Allow: /\n"
+            f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt\n")

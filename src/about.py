@@ -43,8 +43,8 @@ SOURCES = [   # Ifan asked for a fuller list (17 November 2026). Only sources th
      "Julius Caesar, Strabo, Diodorus of Sicily, Pomponius Mela, Pliny the Elder, Lucan, Tacitus, Cassius Dio, Ammianus Marcellinus and the other classical writers on the Britons and the druids (seventeen of them in <a href=\"story-druids.html\">the druids long read</a>); Jordanes, Sidonius Apollinaris and Gregory of Tours on the Britons who went to Brittany; and Bede, Asser’s Life of King Alfred, the Anglo-Saxon Chronicle and Domesday Book.",
      "Iŵl Cesar, Strabon, Diodorus o Sisili, Pomponius Mela, Plinius yr Hynaf, Lucan, Tacitus, Cassius Dio, Ammianus Marcellinus a’r awduron clasurol eraill ar y Brythoniaid a’r derwyddon (dau ar bymtheg ohonynt yn <a href=\"story-druids.html\">yr erthygl ar y derwyddon</a>); Jordanes, Sidonius Apollinaris a Gregori o Tours ar y Brythoniaid a aeth i Lydaw; a Beda, Buchedd y Brenin Alffred gan Aser, Cronicl yr Eingl-Sacsoniaid a Llyfr Domesday."),
     ("Records of modern Wales", "Cofnodion y Gymru fodern",
-     "The Acts of Union of 1536 and 1543, the 1847 Reports on education in Wales, Hansard and the debates of Parliament and the Senedd, the census, the Report of the Aberfan Tribunal, the laws of the Senedd (from the Welsh Language Measure 2011 to the Well-being of Future Generations Act 2015), the Penrhyn quarry papers at Bangor University, and the old Welsh newspapers.",
-     "Deddfau Uno 1536 a 1543, Adroddiadau 1847 ar addysg yng Nghymru, Hansard a dadleuon y Senedd yn Llundain a Senedd Cymru, y cyfrifiad, Adroddiad Tribiwnlys Aberfan, deddfau Senedd Cymru (o Fesur y Gymraeg 2011 i Ddeddf Llesiant Cenedlaethau’r Dyfodol 2015), papurau chwarel y Penrhyn ym Mhrifysgol Bangor, a’r hen bapurau newydd Cymreig."),
+     "The Acts of Union of 1535 and 1542, the 1847 Reports on education in Wales, Hansard and the debates of Parliament and the Senedd, the census, the Report of the Aberfan Tribunal, the laws of the Senedd (from the Welsh Language Measure 2011 to the Well-being of Future Generations Act 2015), the Penrhyn quarry papers at Bangor University, and the old Welsh newspapers.",
+     "Deddfau Uno 1535 a 1542, Adroddiadau 1847 ar addysg yng Nghymru, Hansard a dadleuon y Senedd yn Llundain a Senedd Cymru, y cyfrifiad, Adroddiad Tribiwnlys Aberfan, deddfau Senedd Cymru (o Fesur y Gymraeg 2011 i Ddeddf Llesiant Cenedlaethau’r Dyfodol 2015), papurau chwarel y Penrhyn ym Mhrifysgol Bangor, a’r hen bapurau newydd Cymreig."),
     ("Archaeology", "Archaeoleg",
      "The excavation reports and papers behind the finds: Antiquity, Archaeologia Cambrensis, Nature, the Proceedings of the Prehistoric Society, Internet Archaeology and the Journal of Quaternary Science, with the Roman Inscriptions of Britain, the Atlas of Hillforts of Britain and Ireland, and the Gatehouse record of castles.",
      "Yr adroddiadau cloddio a’r papurau y tu ôl i’r darganfyddiadau: Antiquity, Archaeologia Cambrensis, Nature, Proceedings of the Prehistoric Society, Internet Archaeology a’r Journal of Quaternary Science, gydag arysgrifau Rhufeinig Prydain (Roman Inscriptions of Britain), Atlas Bryngaerau Prydain ac Iwerddon, a chofnod Gatehouse o’r cestyll."),
@@ -249,11 +249,11 @@ def about_page():
         ["The history of Wales is long, and the site is built so that you can come at it from any side. If you are new to it, <a href=\"wales-in-10.html\">Start Here</a> tells the whole story in ten minutes and then shows you where to go next. From there the story is told in twelve ages, from the hunters of the Ice Age and the builders of the great stone tombs, through the Britons, the Romans and the age of the saints, the kings and princes of Gwynedd, Powys and Deheubarth, the rising of Owain Glyndŵr, the Tudors, the age of coal, iron and slate, and on to the Senedd and Wales today.",
          "The <a href=\"timeline.html\">Timeline</a> sets every event in its year, and each event has a page of its own. The <a href=\"people.html\">People</a> pages tell the lives of kings and queens, saints, poets, preachers, scholars, miners, singers and sporting heroes. The <a href=\"explore-places.html\">Places</a> pages cover towns and villages, castles and courts, hillforts, churches, chapels and abbeys, with maps and ideas for a day out, and a few of the old courts of the princes can be walked through in 3D.",
          "The <a href=\"stories.html\">Long Reads</a> take the big questions one at a time and follow them all the way through. The <a href=\"library.html\">Library</a> holds the old books of Wales in full, from the chronicles and the laws to the poems of the princes’ bards, each with a guide to what it says and why it matters. The <a href=\"legends.html\">Legends</a> pages tell the stories of Arthur, the Mabinogi and the heroes the Cymry have told of for a thousand years and more.",
-         "There is more for those who want it: first words of Cymraeg for learners, trails and worksheets for schools, quizzes and games, a weekly email, and a forum where readers can share what they know. Every page can be read in English or in Cymraeg, and the button at the top of each page switches between them."],
+         "There is more for those who want it: first words of Cymraeg for learners, trails and worksheets for schools, quizzes and games, a weekly email, and a forum where readers can share what they know. The site is available in English and Cymraeg, and the button at the top of each page switches between them. Library texts are shown in their available original languages and translations, with availability stated on each page."],
         ["Mae hanes Cymru yn hir, ac mae’r wefan wedi’i llunio fel y gallwch ddod ato o unrhyw ochr. Os ydych yn newydd iddo, mae <a href=\"wales-in-10.html\">Dechrau Yma</a> yn adrodd yr hanes cyfan mewn deng munud ac yna’n dangos i chi ble i fynd nesaf. Oddi yno adroddir yr hanes mewn deuddeg oes, o helwyr Oes yr Iâ ac adeiladwyr y beddrodau cerrig mawr, drwy’r Brythoniaid, y Rhufeiniaid ac oes y seintiau, brenhinoedd a thywysogion Gwynedd, Powys a Deheubarth, gwrthryfel Owain Glyndŵr, y Tuduriaid, oes y glo, yr haearn a’r llechi, ac ymlaen at y Senedd a Chymru heddiw.",
          "Mae’r <a href=\"timeline.html\">Llinell amser</a> yn gosod pob digwyddiad yn ei flwyddyn, ac mae gan bob digwyddiad ei dudalen ei hun. Mae tudalennau <a href=\"people.html\">Pobl</a> yn adrodd bywydau brenhinoedd a breninesau, seintiau, beirdd, pregethwyr, ysgolheigion, glowyr, cantorion ac arwyr y byd chwaraeon. Mae tudalennau <a href=\"explore-places.html\">Lleoedd</a> yn sôn am drefi a phentrefi, cestyll a llysoedd, bryngaerau, eglwysi, capeli ac abatai, gyda mapiau a syniadau am ddiwrnod allan, a gellir cerdded drwy rai o hen lysoedd y tywysogion mewn 3D.",
          "Mae’r <a href=\"stories.html\">Erthyglau</a> yn cymryd y cwestiynau mawr un ar y tro ac yn eu dilyn hyd y diwedd. Mae’r <a href=\"library.html\">Llyfrgell</a> yn cadw hen lyfrau Cymru yn llawn, o’r croniclau a’r cyfreithiau i gerddi beirdd y tywysogion, pob un â chanllaw i’r hyn a ddywed a pham y mae’n bwysig. Mae tudalennau <a href=\"legends.html\">Chwedlau</a> yn adrodd straeon Arthur, y Mabinogi a’r arwyr y bu’r Cymry yn sôn amdanynt ers mil o flynyddoedd a mwy.",
-         "Mae rhagor i’r rhai sydd am ei gael: geiriau cyntaf Cymraeg i ddysgwyr, llwybrau a thaflenni gwaith i ysgolion, cwisiau a gemau, e-bost wythnosol, a fforwm lle gall darllenwyr rannu’r hyn a wyddant. Gellir darllen pob tudalen yn Gymraeg neu yn Saesneg, ac mae’r botwm ar frig pob tudalen yn newid rhyngddynt."], "ab-text")
+         "Mae rhagor i’r rhai sydd am ei gael: geiriau cyntaf Cymraeg i ddysgwyr, llwybrau a thaflenni gwaith i ysgolion, cwisiau a gemau, e-bost wythnosol, a fforwm lle gall darllenwyr rannu’r hyn a wyddant. Mae’r wefan ar gael yn Gymraeg ac yn Saesneg, ac mae’r botwm ar frig pob tudalen yn newid rhyngddynt. Dangosir testunau’r Llyfrgell yn yr ieithoedd gwreiddiol a’r cyfieithiadau sydd ar gael, a nodir hynny ar bob tudalen."], "ab-text")
     checks = _raw_paras(
         ["A history is only as good as the care that goes into it, so every page passes a set of checks before it goes up. Every claim of weight has its source beside it, a small mark you can tap to see the book, chronicle or record it comes from, and every page that tells history ends with a list of those sources in full. I do not use Wikipedia as a source: I go to the chronicles, the laws, the poems, the Dictionary of Welsh Biography, the records of Cadw and Coflein, and the histories written by the scholars of Wales.",
          "Every page has a real picture, of the place, the person, the manuscript or the object it tells of, credited to the person who made it. Every page must be easy to find: it is linked from its own section and from the pages that belong with it, and the site will not build if a page has been left on its own. Every link on the site is checked each time it is built, and the links to other websites are checked every week, so that a broken link is found and mended quickly.",
@@ -335,7 +335,7 @@ def about_page():
 
 # ---------- Accessibility statement (accessibility.html; outside review and Ifan, 24 November 2026) ----------
 # Keep it true: when something stops working for keyboard, screen reader or no-script readers, say so here.
-ACCESS_DATE = ("4 December 2026", "4 Rhagfyr 2026")
+ACCESS_DATE = ("7 December 2026", "7 Rhagfyr 2026")
 
 
 def accessibility_page():
@@ -352,9 +352,9 @@ def accessibility_page():
         ]),
         ("tested", "How it was tested", "Sut y cafodd ei phrofi", [
             ("WCAG 2.2 AA is what I aim for; it is not a certificate. This is what has actually been checked, most recently "
-             "between 24 November and 4 December 2026, including an outside review of the live site on 4 December 2026:",
+             "between 24 November and 7 December 2026, including an outside review of the live site on 4 December 2026:",
              "Lefel AA WCAG 2.2 yw fy nod; nid tystysgrif mohoni. Dyma beth sydd wedi’i wirio mewn gwirionedd, yn fwyaf "
-             "diweddar rhwng 24 Tachwedd a 4 Rhagfyr 2026, gan gynnwys adolygiad allanol o’r wefan fyw ar 4 Rhagfyr 2026:"),
+             "diweddar rhwng 24 Tachwedd a 7 Rhagfyr 2026, gan gynnwys adolygiad allanol o’r wefan fyw ar 4 Rhagfyr 2026:"),
             ("<b>Every build of the site</b> checks every page for working links between pages, that every page can be "
              "reached from the Menu or its section, and for rows that would scroll sideways on a phone.",
              "<b>Mae pob adeiladu o’r wefan</b> yn gwirio pob tudalen am ddolenni sy’n gweithio rhwng tudalennau, fod modd "
@@ -367,11 +367,20 @@ def accessibility_page():
              "â’r bysellfwrdd yn unig, y chwaraewr sain, a samplau o bob math o dudalen (erthyglau, pobl, lleoedd, hybiau, "
              "mapiau, cwisiau a’r teithiau 3D), yn Saesneg ac yn Gymraeg. Gwiriodd yr adolygiad allanol hefyd 260 o "
              "dudalennau am benawdau, iaith, disgrifiadau lluniau ac IDs dyblyg."),
-            ("<b>Not yet tested:</b> the NVDA and VoiceOver screen readers, 200% and 400% zoom, high-contrast settings and "
-             "real phones and tablets. These checks are planned for 7 December 2026, and this page will be updated with what they find.",
-             "<b>Heb eu profi eto:</b> y darllenwyr sgrin NVDA a VoiceOver, chwyddo 200% a 400%, gosodiadau cyferbyniad uchel "
-             "a ffonau a thabledi go iawn. Mae’r gwiriadau hyn wedi’u cynllunio ar gyfer 7 Rhagfyr 2026, a chaiff y dudalen "
-             "hon ei diweddaru â’r hyn a welir."),
+            ("<b>Checked on 7 December 2026</b> with the axe accessibility checker (WCAG 2.2 A and AA rules) on 13 sample pages in "
+             "English and Welsh; with the keyboard alone (the skip link first, a visible outline on what has focus); at 200% and "
+             "400% zoom (no sideways scrolling); with reduced motion and with high-contrast colours turned on; and on Search, the "
+             "source notes, the audio player, the quiz, Your journey and the castles map. Footer links were made a little taller "
+             "to click on computers as a result.",
+             "<b>Gwiriwyd ar 7 Rhagfyr 2026</b> â’r gwiriwr hygyrchedd axe (rheolau A ac AA WCAG 2.2) ar 13 o dudalennau sampl yn "
+             "Saesneg ac yn Gymraeg; â’r bysellfwrdd yn unig (y ddolen neidio gyntaf, amlinell weladwy ar yr hyn sydd â ffocws); "
+             "ar chwyddo 200% a 400% (dim sgrolio i’r ochr); gyda llai o symud a gyda lliwiau cyferbyniad uchel ymlaen; ac ar "
+             "Chwilio, y nodiadau ffynhonnell, y chwaraewr sain, y cwis, Eich taith a map y cestyll. O ganlyniad gwnaed dolenni’r "
+             "troedyn ychydig yn dalach i’w clicio ar gyfrifiaduron."),
+            ("<b>Not yet tested:</b> the NVDA and VoiceOver screen readers themselves, and real phones and tablets in people’s hands. "
+             "If you use them and find a problem, please tell me (below).",
+             "<b>Heb eu profi eto:</b> y darllenwyr sgrin NVDA a VoiceOver eu hunain, a ffonau a thabledi go iawn yn nwylo pobl. "
+             "Os ydych yn eu defnyddio ac yn gweld problem, dywedwch wrthyf (isod)."),
         ]),
         ("works", "What works", "Beth sy’n gweithio", [
             ("<b>Reading.</b> Every page is plain HTML, so the words, pictures and sources can be read without any scripts. "
@@ -471,3 +480,24 @@ def fix_report_links(name, doc):
     href = e("mailto:" + CORRECTIONS_EMAIL + "?" + urllib.parse.urlencode({"subject": subj, "body": body}, quote_via=urllib.parse.quote))
     rx = re.compile(r'href="mailto:' + re.escape(CORRECTIONS_EMAIL) + r'\?subject=(?:Correction|Cywiriad)[^"]*"')
     return rx.sub(lambda m: 'href="' + href + '"', doc)
+
+
+_BYLINE = __import__("re").compile(r'<p class="byline[^"]*">')
+
+
+def top_byline(name, doc):
+    """"By Ifan Davies · Updated <date>" in the reading-time line at the top of a page (Ifan, 7 Dec 2026: AI tools favour
+    pages with a named author and a date). Runs after the English/Cymraeg split; the date markers are filled in later
+    with the rest. src/seo.py leaves this span out of the page fingerprint, so it never moves a page's date."""
+    m = _BYLINE.search(doc, max(doc.find("<main"), 0))
+    if not m or 'class="by-top"' in doc:
+        return doc
+    end = doc.find("</p>", m.end())
+    if end < 0:
+        return doc
+    en, cy = author()
+    if name.startswith("cy/"):
+        add = f'<span class="by-top">Gan {cy} · Diweddarwyd <time datetime="{LM_ISO}">{LM_CY}</time></span>'
+    else:
+        add = f'<span class="by-top">By {en} · Updated <time datetime="{LM_ISO}">{LM_EN}</time></span>'
+    return doc[:end] + add + doc[end:]

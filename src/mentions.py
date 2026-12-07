@@ -16,6 +16,58 @@ SKIP_ONE_WORD = {"Britain", "Wales", "England", "Ireland", "Scotland", "London",
                  "Rome", "France", "America", "Albion", "Normandy", "Brittany", "Valley", "Nelson", "Camber", "Montgomery", "Holywell", "Knighton", "Llydaw", "Llundain", "Gwynedd", "Powys", "Morgannwg", "Gwent", "Dyfed"}
 
 
+# Many Cymry share a name ("Thomas Jones", "David Jones", "William Williams"): a farmer of 1813 is not the painter born in
+# 1895 (outside review, 7 December 2026, item 1). A person whose name ends in one of these surnames is linked only when
+# the same paragraph names a year inside that person's own life; otherwise the name stays plain text.
+COMMON = {"Jones", "Davies", "Davis", "Williams", "Thomas", "Evans", "Roberts", "Hughes", "Lewis", "Morgan", "Griffiths", "Griffith",
+          "Edwards", "Owen", "Owens", "Lloyd", "Price", "Rees", "Rhys", "Jenkins", "Powell", "Phillips", "James", "Richards", "Parry",
+          "Pugh", "Bowen", "Vaughan", "Howells", "Howell", "Watkins", "Harries", "Harris", "Morris", "Jenkin", "Prichard", "Pritchard",
+          "Humphreys", "Ellis", "Llewelyn", "Llewellyn", "Matthews", "Rowlands", "Hopkins", "Walters", "Gwyn", "Wynn", "Wynne"}
+# A "bridge end" or a "new town" is found all over Wales: link these towns only when the story is plainly about them
+# (Erwood's own bridge end is not the Glamorgan town, outside review 7 December 2026, item 2).
+GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|Porthcawl|Maesteg|Laleston|Merthyr Mawr|Tondu",
+           "town-newtown.html": r"Montgomery|Trefaldwyn|Robert Owen|Llanllwchaiarn|Severn valley|Dyffryn Hafren|Drenewydd|Pryce Jones"}
+_ART = [""]
+# A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
+# harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
+CALLINGS = [r"photograph", r"harp", r"paint|artist", r"mason|builder", r"farm", r"printer|publisher", r"poet|bard|prydydd",
+            r"reverend|rev\.|minister|preacher|clergy|vicar|rector|curate|priest|bishop", r"doctor|surgeon|physician", r"engineer",
+            r"miner|collier", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker",
+            r"edit|scholar|antiquar|translat|golyg|argraffiad", r"squire|constable|archer|yswain|cwnstabl|saethwr"]
+BLURB = {}  # href -> the person's own short description, lower case
+LIFE = {}   # href -> (first year, last year) of a person, from the search index "y"
+
+
+def _life(y):
+    y = (y or [""])[0] if isinstance(y, list) else (y or "")
+    if "BC" in y or "CC" in y:
+        return None
+    ns = [int(n) for n in re.findall(r"(?<!\d)(\d{3,4})(?!\d)", y)]
+    return (min(ns), max(ns)) if ns else None
+
+
+PATRONYMIC = {"ap", "ab", "fab", "ferch", "verch", "mab"}
+
+
+def ambiguous(n, kind):
+    """A name many people bore: a common surname, or a patronymic like "Llywelyn ap Gruffudd" (the 1297 squire is not the
+    prince who died in 1282, outside review 7 December 2026 afternoon, item 1)."""
+    w = n.split()
+    if kind != "person":
+        return False
+    return (2 <= len(w) <= 3 and w[-1] in COMMON) or (len(w) == 3 and w[1] in PATRONYMIC)
+
+
+def _fits(href, ctx):
+    life = LIFE.get(href)
+    if not life:
+        return False
+    a, b = life
+    if b - a < 15:   # only one year known ("fl. 1215"): allow a lifetime around it
+        a, b = a - 40, b + 40
+    return any(a <= int(y) <= b for y in re.findall(r"(?<![\d£,.])(\d{3,4})(?![\d,])", re.sub(r"\[\[[^\]]*\]\]", " ", ctx)))
+
+
 def setup(index, pages):
     """index: the search index; pages: the page names the site has."""
     for lang in ("en", "cy"):
@@ -29,6 +81,10 @@ def setup(index, pages):
                 if not n or n in SKIP_ONE_WORD or (" " not in n and len(n) < 6):
                     continue
                 names.setdefault(n, (x["u"], x.get("a") or x["t"], x["c"] or x["t"], x["k"]))
+            if x["k"] == "person":
+                LIFE[x["u"]] = _life(x.get("y"))
+                b = x.get("b") or ""
+                BLURB[x["u"]] = (" ".join(b) if isinstance(b, list) else str(b)).lower()
         alts = sorted(names, key=len, reverse=True)
         rx = re.compile(r"(?<![\w’'-])(" + "|".join(re.escape(a) for a in alts) + r")(?![\w-])") if alts else None
         _NAMES[lang] = (rx, names)
@@ -44,7 +100,12 @@ def _link_block(text, lang, own, seen):
     if not rx:
         return text
     out, stack_no, in_p = [], 0, 0
+    _ART[0] = _TAG.sub(" ", text)
+    paras = [(m.start(), m.end()) for m in re.finditer(r"(?s)<p\b[^>]*>.*?</p>", text)]
+    pos = 0
     for part in _TAG.split(text):
+        at, pos = pos, pos + len(part)
+        ctx = next((_TAG.sub(" ", text[a:b]) for a, b in paras if a <= at < b), part)
         if part.startswith("<"):
             m = re.match(r"<(/?)([a-zA-Z0-9]+)", part)
             if m:
@@ -56,27 +117,52 @@ def _link_block(text, lang, own, seen):
             out.append(part)
             continue
         if not part or stack_no > 0 or in_p <= 0 or "[[" in part:
-            out.append(part if "[[" not in part else _cites(part, lang, own, seen, rx, names))
+            out.append(part if "[[" not in part else _cites(part, lang, own, seen, rx, names, ctx))
             continue
-        out.append(_sub(part, lang, own, seen, rx, names))
+        out.append(_sub(part, lang, own, seen, rx, names, ctx))
     return "".join(out)
 
 
-def _sub(part, lang, own, seen, rx, names):
+def _sub(part, lang, own, seen, rx, names, ctx=""):
     def one(m):
         h = names[m.group(1)][0]
         # never link a name that is only the start of a longer one: "Clydach" in "Clydach Vale" is another place
         if re.match(r"\s+[A-Z][a-zâêîôûŵŷ]|\s+(ab|ap|fab|ferch|verch)\s", m.string[m.end():m.end() + 8]) or h == own or h in seen:   # "Taliesin ab Iolo" is not Taliesin
             return m.group(0)
+        if names[m.group(1)][3] in ("town", "place") and _tail_of_name(m.string[:m.start()]):
+            return m.group(0)
+        if h in GENERIC and not re.search(GENERIC[h], _ART[0]):
+            return m.group(0)
+        if ambiguous(m.group(1), names[m.group(1)][3]):   # a shared name: only with a year of that life, and no other calling
+            near = (m.string[max(0, m.start() - 60):m.start()] + " " + m.string[m.end():m.end() + 40]).lower()
+            if not _fits(h, ctx) or any(re.search(c, near) and not re.search(c, BLURB.get(h, "")) for c in CALLINGS):
+                return m.group(0)
         seen[h] = names[m.group(1)]
         return f'<a class="mention" href="{h}">{m.group(1)}</a>'
     return rx.sub(one, part)
 
 
-def _cites(part, lang, own, seen, rx, names):
+# Capitalised words that may stand just before a place's own name without being part of a longer name.
+_LEAD = {"In", "At", "From", "To", "Near", "By", "The", "And", "Of", "On", "Through", "Past", "Beyond", "Around", "Outside",
+         "Inside", "Above", "Below", "Between", "Into", "Towards", "Toward", "For", "With", "Like", "Both", "Then", "Old",
+         "Yn", "Yng", "Ym", "O", "I", "Ac", "A", "Ger", "Wrth", "Rhwng", "Heibio", "Tua", "Drwy", "Trwy", "Ar", "Hen",
+         "St", "Saint", "Sant", "Battle", "Brwydr"}
+
+
+def _tail_of_name(before):
+    """True when the place name follows another capitalised word of the same name, mid-sentence: "the Taff Bargoed valley"
+    (outside review 7 December 2026 afternoon, item 1). A word that starts a sentence does not count."""
+    m = re.search(r"(^|[\s(“‘\"])([A-ZÂÊÎÔÛŴŶ][\w’'-]*)\s+$", before[-40:])
+    if not m or m.group(2) in _LEAD:
+        return False
+    head = before[:len(before) - len(before[-40:]) + m.start(2)].rstrip()
+    return bool(head) and not re.search(r"[.!?:;—–]$|[.!?]\W$", head)
+
+
+def _cites(part, lang, own, seen, rx, names, ctx=""):
     """Text holding [[cite:...]] markers: link only outside the markers."""
     bits = re.split(r"(\[\[[^\]]*\]\])", part)
-    return "".join(b if b.startswith("[[") else _sub(b, lang, own, seen, rx, names) for b in bits)
+    return "".join(b if b.startswith("[[") else _sub(b, lang, own, seen, rx, names, ctx) for b in bits)
 
 
 def add(name, text, bi):

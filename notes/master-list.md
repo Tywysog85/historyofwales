@@ -1,6 +1,6 @@
 # Master list: everything still to do
 
-Ifan's one list of everything still to do or add to the site (remade 1 December 2026, afternoon, joining the old plan, the master list and today's plan). Take a line off when it goes live (finished lines go word for word to `notes/archive/master-list-done.md`); add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday (48% at 10:17 PM Tue 1 Dec).
+Ifan's one list of everything still to do or add to the site (remade 1 December 2026, afternoon, joining the old plan, the master list and today's plan). Take a line off when it goes live (finished lines go word for word to `notes/archive/master-list-done.md`); add new asks here. Detail for single jobs stays in `TODO.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday.
 
 ## The big plan (Ifan, 29 Nov to 1 Dec)
 
@@ -9,30 +9,18 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Every card on the site links to a 10+ minute page (Ifan, 1 Dec; not this week, but must be done; list `notes/cards-to-ten.md`): new pages for cards with none: Symbols and lawbooks DONE 3 Dec (PR 1266); Caergwrle and Raglan castles left, in the castles stream, and 1,559 card-linked pages under 10 minutes, done first inside the 350-a-week stream. Link each card when its page goes live.
 - New pages that can't reach 10 minutes (about 600): only after every page is 10+ (hillforts rule), from about February. Saints (10 minutes where the sources carry it, Ifan 3 Dec; else 5 minutes) and the shorter castles are the exceptions and go ahead now.
 
-## This week, Wed 2 to Sat 5 Dec
+## This week, Mon 7 to Sat 12 Dec
 
-- Book pages batch 1, Wed 2 to Sat 5 Dec, 9 AM: 20 new pages and 28 to grow (`/mnt/project-files/book-pages/proposal-1dec.md`).
-- Castles, 12 a day at 10 AM: Wed b10 Newcastle Emlyn, Newport, Penrhyn, Penrice; b11 Picton, Ruperra, Ruthin, Sycharth; b12 Barry, Benton, Bronllys, Builth; then the rest of the 48 left in group B, then the ~100 shorter castles.
-- Library English, batch 3: Thu 3 Dec 1:30 PM (half size).
-- Abbeys and priories (Tintern first), then the most historic churches; list `notes/cathedrals-abbeys-todo.md`, hub /en/churches.
-- Dams and reservoirs: 29 left, about 4 a day (Trawsfynydd, Ffestiniog, Dinorwig, Nant-y-moch next); list `notes/dams-reservoirs-todo.md`.
-- Audio: 23 long reads on the free Azure voices (Ada English, Nia Cymraeg) from 1 Dec, at most once a week.
-- Daily: saints, Dictionary of Welsh Biography people and Coflein sites (10:07 AM, the PC needs Allow); searched and visited pages to 10 minutes (5:41 PM); 6 PM notes tidy.
-
-## Next week, Mon 7 to Sat 12 Dec
-
-- Mon 7 Dec 10 AM: weekly search report; Monday link check.
 - Existing pages straight to 10+ minutes begins (about 350 a week). First: the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt (Ifan 5 Dec), then /mnt/project-files/stats/gsc-short-pages-4dec.md, highest showings first.
-- Book pages batch 2, Mon 7 to Tue 8 Dec: Breconshire and Independent Nation (items 21 to 35, with the independence questions page) and 15 to grow.
-- Book pages batch 3, Wed 9 to Thu 10 Dec: items 36 to 46 and 13 to grow.
 - Book pages batch 4, Mon 14 to Tue 15 Dec (Ifan approved 6 Dec): about 15 to 20 more new long reads from the uploaded books (items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`), plus 8 long reads from books in the site's own Library (items 71 to 78).
-- The Holy Kingdom (Gilbert, Wilson and Blackett), Thu 10 Dec 1:20 PM, before the hillforts (Ifan, 6 Dec): 8 new long reads and 6 grows (item 79b).
 - The daily and weekly streams carry on.
-- Mon 7 Dec: universities, 6 a day at 9 AM (hub and 3 live 4 Dec; list `/mnt/project-files/universities/`); Welsh poets' poems, about 15 a week from 10:30 AM; Welsh spelling and grammar check (Cysill) and the weekly search (Google and Bing) improvements at 12 PM, every Monday; the 19 long reads still at 8 to 9 minutes grown to 10+ at 1 PM (`/mnt/project-files/long-reads-to-ten/list.md`).
-- Mon 7 Dec 1:15 AM: royal homes, 7 new ten-minute court pages (EN + CY) and 2 or 3 shared pages for the 17 smaller courts (list: shared `royal-homes/missing-6dec.md`; royal homes thread). The 21 existing pages got cards on /en/royal-palaces on 6 Dec.
+- From Mon 7 Dec: universities, 6 a day at 9 AM (hub and 3 live 4 Dec; list `/mnt/project-files/universities/`); Welsh poets' poems, about 15 a week from 10:30 AM; Welsh spelling and grammar check (Cysill) and the weekly search (Google and Bing) improvements at 12 PM, every Monday; the 19 long reads still at 8 to 9 minutes grown to 10+ at 1 PM (`/mnt/project-files/long-reads-to-ten/list.md`).
 - Daily: lost-place long reads like Epynt, 3 a day at 2:13 PM, Powys first (`epynt-style-stories.md`).
 - From Fri 11 Dec, after the book pages: the 36 new hillforts at 10 minutes (Ifan approved 1 Dec; list `/mnt/project-files/hillforts/list.md`, hillfort thread).
 - Tue 15 Dec (and the 15th of each month): check whether the old-address forwarding can be taken out.
+- Abbeys and priories (Tintern first), then the most historic churches; list `notes/cathedrals-abbeys-todo.md`, hub /en/churches.
+- Dams and reservoirs: 29 left, about 4 a day (Trawsfynydd, Ffestiniog, Dinorwig, Nant-y-moch next); list `notes/dams-reservoirs-todo.md`.
+- Daily: saints, Dictionary of Welsh Biography people and Coflein sites (10:07 AM, the PC needs Allow); searched and visited pages to 10 minutes (now weekly, Mondays 11 AM, Ifan 6 Dec); 6 PM notes tidy.
 
 ## Library English, in detail (Ifan 26 Nov)
 
