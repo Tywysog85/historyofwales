@@ -2,7 +2,7 @@
 (story-wales-water-and-power.html, /en/long-reads/wales-water-and-power, /cy/erthyglau/dwr-a-phwer-cymru).
 Independent Nation batch, 7 December 2026.
 
-Read for this page: Will Hayward, Independent Nation (Parthian, 2024), chapter 2, 'The Energy to Be Independent'
+Read for this page: Will Hayward, Independent Nation (Biteback Publishing, 2022), chapter 2, 'The Energy to Be Independent'
 (water, tidal power, the grid, the Wales Governance Centre's figures, Calvin Jones, Roger Falconer, Guto Ifan) =
 COPYRIGHT: facts only, in my own words, credited.
 Figures checked against primary sources: Welsh Government, Energy Generation in Wales 2023 (published February 2025,
@@ -20,9 +20,9 @@ def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
 
 
 _K = "bk-wales-water-and-power-"
-_HAY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, Cardigan: Parthian, 2024",
-        "Will Hayward, Independent Nation: Should Wales Leave the UK?, Aberteifi: Parthian, 2024")
-_HAY_URL = "https://www.parthianbooks.com/products/independent-nation"
+_HAY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, London: Biteback Publishing, 2022",
+        "Will Hayward, Independent Nation: Should Wales Leave the UK?, Llundain: Biteback Publishing, 2022")
+_HAY_URL = "https://www.bitebackpublishing.com/books/independent-nation"
 _EGW_URL = "https://www.gov.wales/sites/default/files/publications/2025-02/energy-generation-in-wales-2023.pdf"
 
 CITES = dict([
@@ -126,7 +126,7 @@ P_EN = [
     "Hayward is honest about the limits of exporting power, and his reasons deserve a fair hearing. The grid in Wales, like its roads and railways, runs mostly east to west, with little link between north and south. The energy economist Professor Calvin Jones told him that a Welsh grid of its own would cost £30 to £40 billion. The Wales Governance Centre found that a charge on electricity sent to England would be hard to square with the single market for power across Great Britain, and would raise at most a couple of hundred million pounds. And if an independent Wales joined the European Union, a ruling of the European Court of Justice in 2018, which stopped Slovakia charging for its energy exports, suggests such a levy would not be allowed.[[cite:bk-wales-water-and-power-hay-power]]",
     "His answer is not that Wales is poor in power; it is that the real prize is skill. If Wales builds tidal lagoons and solves the engineering and the care of rivers and fish that they need, its engineers and companies could build them for the whole world, which will spend the coming decades looking for clean, reliable power. Just as Welsh coal once powered the world, he writes, Welsh expertise could power it again, and this time the fruits could stay with the people. Guto Ifan’s words close his chapter: the most valuable resource Wales has is its people.[[cite:bk-wales-water-and-power-hay-power]]",
     "## Reading More",
-    "For the building of the dams, read my long reads Water and the Drowned Valleys and Cofiwch Dryweryn. The Welsh Government publishes Energy Generation in Wales every year, free to read, with every power station and wind farm counted. Senedd Research’s short paper The Crown Estate: In Brief explains the seabed question clearly. Will Hayward’s Independent Nation (Parthian, 2024) gives the arguments about water and power in its second chapter, with the figures behind them.[[cite:bk-wales-water-and-power-egw,bk-wales-water-and-power-crown,bk-wales-water-and-power-hay-power]]",
+    "For the building of the dams, read my long reads Water and the Drowned Valleys and Cofiwch Dryweryn. The Welsh Government publishes Energy Generation in Wales every year, free to read, with every power station and wind farm counted. Senedd Research’s short paper The Crown Estate: In Brief explains the seabed question clearly. Will Hayward’s Independent Nation (Biteback Publishing, 2022) gives the arguments about water and power in its second chapter, with the figures behind them.[[cite:bk-wales-water-and-power-egw,bk-wales-water-and-power-crown,bk-wales-water-and-power-hay-power]]",
     "For me, the turn of this story lies in three small facts: a water company with no shareholders, a law of 2017 that made Welsh water a Welsh decision, and 89,500 roofs and fields where the people of Wales make their own power. The coal went, and the slate went, and the water of Tryweryn went. The wind, the rain and the tide are still here, and this time Wales has the means to keep their wealth at home.",
 ]
 
@@ -175,7 +175,7 @@ P_CY = [
     "Mae Hayward yn onest am derfynau allforio pŵer, ac mae ei resymau’n haeddu gwrandawiad teg. Mae’r grid yng Nghymru, fel ei ffyrdd a’i rheilffyrdd, yn rhedeg yn bennaf o’r dwyrain i’r gorllewin, heb fawr o gyswllt rhwng y gogledd a’r de. Dywedodd yr economegydd ynni yr Athro Calvin Jones wrtho y byddai grid Cymreig ei hun yn costio £30 i £40 biliwn. Canfu Canolfan Llywodraethiant Cymru y byddai tâl ar drydan a anfonid i Loegr yn anodd ei gysoni â’r farchnad sengl am bŵer ar draws Prydain Fawr, ac na fyddai’n codi mwy na chwpl o gannoedd o filiynau o bunnau. A phe ymunai Cymru annibynnol â’r Undeb Ewropeaidd, mae dyfarniad gan Lys Cyfiawnder Ewrop yn 2018, a rwystrodd Slofacia rhag codi tâl am allforio ei hynni, yn awgrymu na chaniateid treth o’r fath.[[cite:bk-wales-water-and-power-hay-power]]",
     "Nid ei ateb yw bod Cymru’n dlawd mewn pŵer; ond mai sgìl yw’r wobr go iawn. Os cyfyd Cymru forlynnoedd llanw a datrys y peirianneg a’r gofal am afonydd a physgod sydd eu hangen arnynt, gallai ei pheirianwyr a’i chwmnïau eu codi i’r byd i gyd, a fydd yn treulio’r degawdau nesaf yn chwilio am bŵer glân a dibynadwy. Fel y pwerodd glo Cymru’r byd unwaith, meddai, gallai arbenigedd Cymru ei bweru eto, a’r tro hwn gallai’r ffrwyth aros gyda’r bobl. Geiriau Guto Ifan sy’n cloi ei bennod: ei phobl yw adnodd mwyaf gwerthfawr Cymru.[[cite:bk-wales-water-and-power-hay-power]]",
     "## Darllen Pellach",
-    "Am godi’r argaeau, darllenwch fy erthyglau hir Dŵr a’r Cymoedd a Foddwyd a Cofiwch Dryweryn. Mae Llywodraeth Cymru’n cyhoeddi Cynhyrchu Ynni yng Nghymru bob blwyddyn, yn rhad ac am ddim, gyda phob gorsaf bŵer a fferm wynt wedi’u cyfrif. Mae papur byr Ymchwil y Senedd, The Crown Estate: In Brief, yn esbonio cwestiwn gwely’r môr yn glir. Mae Independent Nation Will Hayward (Parthian, 2024) yn rhoi’r dadleuon am ddŵr a phŵer yn ei ail bennod, gyda’r ffigurau y tu ôl iddynt.[[cite:bk-wales-water-and-power-egw,bk-wales-water-and-power-crown,bk-wales-water-and-power-hay-power]]",
+    "Am godi’r argaeau, darllenwch fy erthyglau hir Dŵr a’r Cymoedd a Foddwyd a Cofiwch Dryweryn. Mae Llywodraeth Cymru’n cyhoeddi Cynhyrchu Ynni yng Nghymru bob blwyddyn, yn rhad ac am ddim, gyda phob gorsaf bŵer a fferm wynt wedi’u cyfrif. Mae papur byr Ymchwil y Senedd, The Crown Estate: In Brief, yn esbonio cwestiwn gwely’r môr yn glir. Mae Independent Nation Will Hayward (Biteback Publishing, 2022) yn rhoi’r dadleuon am ddŵr a phŵer yn ei ail bennod, gyda’r ffigurau y tu ôl iddynt.[[cite:bk-wales-water-and-power-egw,bk-wales-water-and-power-crown,bk-wales-water-and-power-hay-power]]",
     "I mi, mae tro’r stori hon mewn tair ffaith fach: cwmni dŵr heb gyfranddalwyr, cyfraith 2017 a wnaeth ddŵr Cymru’n benderfyniad Cymreig, ac 89,500 o doeau a chaeau lle mae pobl Cymru’n gwneud eu pŵer eu hunain. Aeth y glo, ac aeth y llechi, ac aeth dŵr Tryweryn. Mae’r gwynt, y glaw a’r llanw yma o hyd, a’r tro hwn mae gan Gymru’r modd i gadw eu cyfoeth gartref.",
 ]
 
@@ -207,7 +207,7 @@ WIRE = {
                "What the Crown Estate owns in Wales, where its money goes, and the debate on devolving it.",
                "Yr hyn sydd gan Ystad y Goron yng Nghymru, i ble mae ei harian yn mynd, a’r ddadl am ei datganoli.",
                "https://research.senedd.wales/research-articles/the-crown-estate-in-brief/"),
-              (_B, "Will Hayward", "Independent Nation: Should Wales Leave the UK?", "Cardigan: Parthian, 2024",
+              (_B, "Will Hayward", "Independent Nation: Should Wales Leave the UK?", "London: Biteback Publishing, 2022",
                "Chapter 2 weighs water, tidal power and the grid with the Wales Governance Centre’s figures.",
                "Mae pennod 2 yn pwyso dŵr, pŵer y llanw a’r grid gyda ffigurau Canolfan Llywodraethiant Cymru.", _HAY_URL),
               (_O, "UK Parliament", "Wales Act 2017, Part 2: Water", "legislation.gov.uk",

@@ -2,7 +2,7 @@
 (/en/events/yes-to-devolution, 1,213 English words before this). Lines go after the page's own text and the top-up in
 src/five_b28a.py (five.py joins a five_ten file's lines onto an earlier file's lines for the same key).
 New here, not on the page: Ron Davies's White Paper statement of 22 July 1997 (Hansard), the ballot under the
-Referendums (Scotland and Wales) Act 1997, how 1979 was overcome (Will Hayward, Independent Nation, 2024: COPYRIGHT,
+Referendums (Scotland and Wales) Act 1997, how 1979 was overcome (Will Hayward, Independent Nation, 2022: COPYRIGHT,
 facts only, own words, credited), turnout at the first Assembly elections and the 2011 referendum by area (Senedd
 Research paper 11/017), and the Wales Act 2017's promise that the Senedd stands until the people of Wales say otherwise.
 """
@@ -14,9 +14,9 @@ def _c(key, short, t, by, note, url, lang="en"):
     CITES[key] = dict(short=short, t=t, by=by, note=note, url=url, lang=lang)
 
 
-_HAY_BY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, Cardigan: Parthian, 2024",
-           "Will Hayward, Independent Nation: Should Wales Leave the UK?, Aberteifi: Parthian, 2024")
-_HAY_URL = "https://www.parthianbooks.com/products/independent-nation"
+_HAY_BY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, London: Biteback Publishing, 2022",
+           "Will Hayward, Independent Nation: Should Wales Leave the UK?, Llundain: Biteback Publishing, 2022")
+_HAY_URL = "https://www.bitebackpublishing.com/books/independent-nation"
 
 _c("tbkg3-hansard-voice", ("Hansard, 22 July 1997", "Hansard, 22 Gorffennaf 1997"),
    "Welsh Assembly (statement on the White Paper ‘A Voice for Wales’)",

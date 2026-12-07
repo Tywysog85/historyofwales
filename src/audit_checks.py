@@ -16,6 +16,13 @@ Added after the audit of 6 December 2026:
   9. Check 6 also reads the notes inside every 3D viewer (src/static/recon/<id>/index.html), English and Welsh.
  10. Welsh words about a 3D viewer (src/recon3d.py and tools/recon_cy/<id>.json) name its buttons by their Welsh
      labels ("Torlun y siambr", never "Chamber cutaway").
+Added after the review of 7 December 2026 (afternoon):
+ 11. Name links that once went to the wrong person or place never come back (WRONG_LINKS): the 1297 squire Llywelyn ap
+     Gruffudd is not the prince, Robert Williams the editor of Y Seint Greal is not Robert ap Gwilym Ddu, the Taff Bargoed
+     valley is not the town of Bargoed. Add a line when a new wrong link turns up.
+ 12. What's New: every line from WN.CHECK_FROM whose title starts with a count ("Eight More ...") lists its pages.
+ 13. (warns) English pages: no place name twice in a row ("Llantwit Major, Llantwit Major", made when a Welsh name is turned
+     into its English form beside the English one).
 Internal links to missing pages were already checked by the build before this (the link check in build.py).
 """
 import html, json, os, re, unicodedata
@@ -217,8 +224,63 @@ def cy_buttons():
     return bad
 
 
+# (page, the link it must not have, words that must sit within 200 characters before that link; "" = anywhere)
+WRONG_LINKS = [
+    ("en/long-reads/welsh-in-flanders-1297.html", "/en/people/llywelyn-ap-gruffudd", ""),
+    ("cy/erthyglau/y-cymry-yn-fflandrys-1297.html", "/cy/pobl/llywelyn-ap-gruffudd", ""),
+    ("en/long-reads/dynasty-of-the-holy-grail.html", "/en/people/robert-ap-gwilym-ddu", ""),
+    ("cy/erthyglau/llinach-y-greal-sanctaidd.html", "/cy/pobl/robert-ap-gwilym-ddu", ""),
+    ("en/long-reads/b-l-coombes.html", "/en/towns/bargoed", ""),
+]
+
+
+def wrong_links(site):
+    bad = []
+    for page, href, near in WRONG_LINKS:
+        s = _read(os.path.join(site, page))
+        if not s:
+            bad.append(f"{page}: page not built (check 11 in src/audit_checks.py)")
+            continue
+        for m in re.finditer(r'<a class="mention" href="' + re.escape(href) + r'"', s):
+            if not near or re.search(near, s[max(0, m.start() - 200):m.start()]):
+                bad.append(f"{page}: wrong link to {href}")
+                break
+    return bad
+
+
+def news_lists():
+    import whatsnew as WN
+    bad = []
+    for d, te, _tc, _se, _sc, link in WN.NEWS:
+        if d >= WN.CHECK_FROM and re.match(WN.COUNT_TITLE, te):
+            k = f"{d}|{link}"
+            if len(WN.GROUPS.get(k) or WN.batch_pages(k) or WN.GROUPS.get(link, [])) < 2:
+                bad.append(f"What's New {d} '{te[:40]}': no list of its pages (GROUPS or WOVEN_BATCHES in src/whatsnew.py)")
+    return bad
+
+
+def twice(site):
+    """Check 13: an English place name the place-name rule gives, twice in a row in the text of a page."""
+    import placename_rule as PR
+    eng = sorted({e for _w, e in PR.NAMES}, key=len, reverse=True)
+    rx = re.compile(r"\b(" + "|".join(re.escape(e) for e in eng) + r"),? (?:\(?)\1\b")
+    bad = []
+    for dp, _, fs in os.walk(os.path.join(site, "en")):
+        for f in fs:
+            if f.endswith(".html"):
+                for p in re.findall(r"(?s)<p\b[^>]*>(.*?)</p>", _read(os.path.join(dp, f))):
+                    m = rx.search(re.sub(r"<[^>]+>", "", p))
+                    if m:
+                        bad.append(f"{os.path.relpath(os.path.join(dp, f), site)}: '{m.group(0)}'")
+                        break
+    return bad
+
+
 def check(site):
-    bad = az(site) + whatsnew() + gallery(site) + viewers() + quiz() + deaths(site) + pairs(site) + cy_buttons()
+    bad = az(site) + whatsnew() + wrong_links(site) + news_lists() + gallery(site) + viewers() + quiz() + deaths(site) + pairs(site) + cy_buttons()
+    tw = twice(site)
+    if tw:   # some are right ("Neath, Neath were not recorded"): a warning to read, not a stop
+        print(f"Place name twice in a row (check 13, read and reword if wrong): {len(tw)}: {'; '.join(tw[:8])}")
     lr, still = long_reads(site)
     bad += lr
     if still:

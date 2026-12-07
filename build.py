@@ -708,7 +708,7 @@ def _old_name(addr):
 
 def news_pages(d, link):
     """The pages a line of What’s new names: its own dated list, else the list for its link (src/whatsnew.py GROUPS)."""
-    return WN.GROUPS.get(f"{d}|{link}", WN.GROUPS.get(link, []))
+    return WN.GROUPS.get(f"{d}|{link}") or WN.batch_pages(f"{d}|{link}") or WN.GROUPS.get(link, [])
 
 
 def news_group(link, d=""):

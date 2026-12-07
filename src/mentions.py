@@ -32,7 +32,8 @@ _ART = [""]
 # harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
 CALLINGS = [r"photograph", r"harp", r"paint|artist", r"mason|builder", r"farm", r"printer|publisher", r"poet|bard|prydydd",
             r"reverend|rev\.|minister|preacher|clergy|vicar|rector|curate|priest|bishop", r"doctor|surgeon|physician", r"engineer",
-            r"miner|collier", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker"]
+            r"miner|collier", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker",
+            r"edit|scholar|antiquar|translat|golyg|argraffiad", r"squire|constable|archer|yswain|cwnstabl|saethwr"]
 BLURB = {}  # href -> the person's own short description, lower case
 LIFE = {}   # href -> (first year, last year) of a person, from the search index "y"
 
@@ -45,9 +46,16 @@ def _life(y):
     return (min(ns), max(ns)) if ns else None
 
 
+PATRONYMIC = {"ap", "ab", "fab", "ferch", "verch", "mab"}
+
+
 def ambiguous(n, kind):
+    """A name many people bore: a common surname, or a patronymic like "Llywelyn ap Gruffudd" (the 1297 squire is not the
+    prince who died in 1282, outside review 7 December 2026 afternoon, item 1)."""
     w = n.split()
-    return kind == "person" and 2 <= len(w) <= 3 and w[-1] in COMMON
+    if kind != "person":
+        return False
+    return (2 <= len(w) <= 3 and w[-1] in COMMON) or (len(w) == 3 and w[1] in PATRONYMIC)
 
 
 def _fits(href, ctx):
@@ -121,6 +129,8 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
         # never link a name that is only the start of a longer one: "Clydach" in "Clydach Vale" is another place
         if re.match(r"\s+[A-Z][a-zâêîôûŵŷ]|\s+(ab|ap|fab|ferch|verch)\s", m.string[m.end():m.end() + 8]) or h == own or h in seen:   # "Taliesin ab Iolo" is not Taliesin
             return m.group(0)
+        if names[m.group(1)][3] in ("town", "place") and _tail_of_name(m.string[:m.start()]):
+            return m.group(0)
         if h in GENERIC and not re.search(GENERIC[h], _ART[0]):
             return m.group(0)
         if ambiguous(m.group(1), names[m.group(1)][3]):   # a shared name: only with a year of that life, and no other calling
@@ -130,6 +140,23 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
         seen[h] = names[m.group(1)]
         return f'<a class="mention" href="{h}">{m.group(1)}</a>'
     return rx.sub(one, part)
+
+
+# Capitalised words that may stand just before a place's own name without being part of a longer name.
+_LEAD = {"In", "At", "From", "To", "Near", "By", "The", "And", "Of", "On", "Through", "Past", "Beyond", "Around", "Outside",
+         "Inside", "Above", "Below", "Between", "Into", "Towards", "Toward", "For", "With", "Like", "Both", "Then", "Old",
+         "Yn", "Yng", "Ym", "O", "I", "Ac", "A", "Ger", "Wrth", "Rhwng", "Heibio", "Tua", "Drwy", "Trwy", "Ar", "Hen",
+         "St", "Saint", "Sant", "Battle", "Brwydr"}
+
+
+def _tail_of_name(before):
+    """True when the place name follows another capitalised word of the same name, mid-sentence: "the Taff Bargoed valley"
+    (outside review 7 December 2026 afternoon, item 1). A word that starts a sentence does not count."""
+    m = re.search(r"(^|[\s(“‘\"])([A-ZÂÊÎÔÛŴŶ][\w’'-]*)\s+$", before[-40:])
+    if not m or m.group(2) in _LEAD:
+        return False
+    head = before[:len(before) - len(before[-40:]) + m.start(2)].rstrip()
+    return bool(head) and not re.search(r"[.!?:;—–]$|[.!?]\W$", head)
 
 
 def _cites(part, lang, own, seen, rx, names, ctx=""):
