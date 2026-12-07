@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve New Lives and Four Anglesey Tombs", "Deuddeg Bywyd Newydd a Phedwar Beddrod ym Môn",
+     "Thomas Stephens of Merthyr, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews of Welsh Patagonia, David Jones of Madagascar, Griffith John and Timothy Richard of China, D. A. Thomas, Viriamu Jones, Sir Henry Jones and Dame Margaret Lloyd George, with the tombs of Anglesey's first farmers at Bodowyr, Presaddfed, Din Dryfol and Ty Newydd.",
+     "Thomas Stephens o Ferthyr, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews y Wladfa, David Jones Madagascar, Griffith John a Timothy Richard o China, D. A. Thomas, Viriamu Jones, Syr Henry Jones a'r Fonesig Margaret Lloyd George, gyda beddrodau ffermwyr cyntaf Môn ym Modowyr, Presaddfed, Din Dryfol a Thŷ Newydd.",
+     "person-thomas-stephens.html"),
     ("2026-12-07", "Brecon Priory, Adelina Patti, the Farmsteads of Bannau Brycheiniog and the Long Road to the Senedd", "Priordy Aberhonddu, Adelina Patti, Ffermydd Bannau Brycheiniog a’r Ffordd Hir i’r Senedd",
      "Six new long reads in English and Cymraeg: Brecon Priory and the monasteries of Brycheiniog, Adelina Patti and Craig-y-Nos, the farmsteads of Bannau Brycheiniog, the long road to the Senedd, the water and power of Wales, and the big questions of independence; with longer pages on Frances Hoggan, Howell Harris, St Illtud, Dafydd Gam, the drowned valleys and the Yes vote of 1997.",
      "Chwe erthygl newydd yn Saesneg a Chymraeg: Priordy Aberhonddu a mynachlogydd Brycheiniog, Adelina Patti a Chraig-y-nos, ffermydd Bannau Brycheiniog, y ffordd hir i’r Senedd, dŵr a phŵer Cymru, a chwestiynau mawr annibyniaeth; gyda thudalennau hwy ar Frances Hoggan, Howel Harris, Sant Illtud, Dafydd Gam, y cymoedd a foddwyd a phleidlais Ie 1997.",

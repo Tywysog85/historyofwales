@@ -70,23 +70,23 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] John Dillwyn Llewelyn (1810–1882): pioneer of photography (/en/people/john-dillwyn-llewelyn, 7 Dec)
 - [x] Lewis Edwards (1809–1887): founder of Bala college (/en/people/lewis-edwards, 7 Dec)
 - [x] Samuel Roberts (S.R.) (1800–1885): writer and reformer (/en/people/samuel-roberts-sr, 7 Dec)
-- [ ] Thomas Stephens (1821–1875): scholar, Literature of the Kymry (Ifan 7 Dec: praise the Literature; Llangollen 1858 prize refused, no doubt cast on Madog)
+- [x] Thomas Stephens (1821–1875): scholar, Literature of the Kymry (Ifan 7 Dec: praise the Literature; Llangollen 1858 prize refused, no doubt cast on Madog) (/en/people/thomas-stephens, 7 Dec)
 - [x] John Thomas (Pencerdd Gwalia) (1826–1913): harpist to Queen Victoria (/en/people/john-thomas-pencerdd-gwalia, 7 Dec)
 - [x] Brinley Richards (1817–1885): composer, God Bless the Prince of Wales (/en/people/brinley-richards, 7 Dec)
-- [ ] Ieuan Gwyllt (John Roberts) (1822–1877): hymn-tune editor
-- [ ] Talhaiarn (John Jones) (1810–1869): poet
-- [ ] Allen Raine (1836–1908): novelist
-- [ ] Love Jones-Parry (1832–1891): founder of Welsh Patagonia
-- [ ] Abraham Matthews (1832–1899): minister in Patagonia
-- [ ] Eluned Morgan (Patagonia) (1870–1938): writer from Welsh Patagonia
-- [ ] David Jones (Madagascar) (1796–1841): missionary, Malagasy Bible
-- [ ] Griffith John (1831–1912): missionary in China
-- [ ] Timothy Richard (1845–1919): missionary in China
-- [ ] Mabon (William Abraham) (1842–1922): miners' leader
-- [ ] D. A. Thomas, Lord Rhondda (1856–1918): coal owner, statesman
-- [ ] John Viriamu Jones (1856–1901): university pioneer
-- [ ] Sir Henry Jones (1852–1922): philosopher
-- [ ] Dame Margaret Lloyd George (1864–1941): public servant
+- [x] Ieuan Gwyllt (John Roberts) (1822–1877): hymn-tune editor (/en/people/ieuan-gwyllt, 7 Dec)
+- [x] Talhaiarn (John Jones) (1810–1869): poet (/en/people/talhaiarn, 7 Dec)
+- [x] Allen Raine (1836–1908): novelist (/en/people/allen-raine, 7 Dec)
+- [x] Love Jones-Parry (1832–1891): founder of Welsh Patagonia (/en/people/love-jones-parry, 7 Dec)
+- [x] Abraham Matthews (1832–1899): minister in Patagonia (/en/people/abraham-matthews, 7 Dec)
+- [x] Eluned Morgan (Patagonia) (1870–1938): writer from Welsh Patagonia (/en/people/eluned-morgan, 7 Dec)
+- [x] David Jones (Madagascar) (1796–1841): missionary, Malagasy Bible (/en/people/david-jones-madagascar, 7 Dec)
+- [x] Griffith John (1831–1912): missionary in China (/en/people/griffith-john, 7 Dec)
+- [x] Timothy Richard (1845–1919): missionary in China (/en/people/timothy-richard, 7 Dec)
+- [x] Mabon (William Abraham) (1842–1922): miners' leader (/en/people/mabon, 7 Dec)
+- [x] D. A. Thomas, Lord Rhondda (1856–1918): coal owner, statesman (/en/people/d-a-thomas, 7 Dec)
+- [x] John Viriamu Jones (1856–1901): university pioneer (/en/people/john-viriamu-jones, 7 Dec)
+- [x] Sir Henry Jones (1852–1922): philosopher (/en/people/henry-jones, 7 Dec)
+- [x] Dame Margaret Lloyd George (1864–1941): public servant (/en/people/margaret-lloyd-george, 7 Dec)
 - [ ] A. G. Edwards (1848–1937): first Archbishop of Wales
 - [ ] Sir William Goscombe John (1860–1952): sculptor
 - [ ] Sir Walford Davies (1869–1941): composer and broadcaster
