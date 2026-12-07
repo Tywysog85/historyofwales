@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Fourteen Pages of Poems by Iolo Goch, Lewys Glyn Cothi, Tudur Aled and Dafydd Nanmor", "Pedair Tudalen ar Ddeg o Gerddi Iolo Goch, Lewys Glyn Cothi, Tudur Aled a Dafydd Nanmor",
+     "Fifty-five whole poems of the Poets of the Nobility, each in Cymraeg with my English beside it and a guide: Iolo Goch for Owain Glyndŵr and the Tudors of Penmynydd, Lewys Glyn Cothi for Jasper Tudor and King Henry, and Tudur Aled and Dafydd Nanmor for the great houses of the north and west.",
+     "Pum deg pump o gerddi cyfan Beirdd yr Uchelwyr, pob un yn Gymraeg gyda fy Saesneg wrth ei hochr ac arweiniad: Iolo Goch i Owain Glyndŵr a Thuduriaid Penmynydd, Lewys Glyn Cothi i Siasbar Tudur a’r Brenin Harri, a Thudur Aled a Dafydd Nanmor i dai mawr y gogledd a’r gorllewin.",
+     "text-iolo-goch-owain-tudur.html"),
     ("2026-12-07", "Brycheiniog: Fferreg, the Poets, the Great Forest, the Canal and Clydach Ironworks", "Brycheiniog: Fferreg, y Beirdd, y Fforest Fawr, y Gamlas a Gwaith Haearn Clydach",
      "Eight new long reads in English and Cymraeg on Breconshire: Fferreg the lost kingdom, the Cymry of the lordship of Brecon from 1093 to 1282, the poets of Brycheiniog, Cymraeg in Breconshire, the Great Forest of Brecknock, the Brecknock and Abergavenny Canal, Clydach Ironworks and the moated manor sites of Brecon, Radnor and Gwent; with longer pages on Hay, Brynmawr, Crickhowell, Talgarth, Ystradgynlais, Brychan’s kingdom, the kings of Brycheiniog and Llangorse crannog.",
      "Wyth erthygl newydd yn Saesneg a Chymraeg am Frycheiniog: Fferreg y deyrnas goll, Cymry arglwyddiaeth Aberhonddu o 1093 hyd 1282, beirdd Brycheiniog, y Gymraeg ym Mrycheiniog, Fforest Fawr Brycheiniog, Camlas Aberhonddu a’r Fenni, Gwaith Haearn Clydach a safleoedd ffosedig Brycheiniog, Maesyfed a Gwent; gyda thudalennau hwy ar y Gelli, Bryn-mawr, Crucywel, Talgarth, Ystradgynlais, teyrnas Brychan, brenhinoedd Brycheiniog a chrannog Llangors.",

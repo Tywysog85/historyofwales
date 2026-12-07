@@ -38,6 +38,7 @@ POETS = {
     "iolo-goch": dict(lists=[("groups", "cywyddwyr", "Iolo Goch", None)]),
     "lewys-glyn-cothi": dict(lists=[("groups", "cywyddwyr", "Lewys Glyn Cothi", None)]),
     "dafydd-ab-edmwnd": dict(lists=[("groups", "cywyddwyr", "Dafydd ab Edmwnd", None)]),
+    "dafydd-nanmor": dict(lists=[("groups", "cywyddwyr", "Dafydd Nanmor", None)]),
     "tudur-aled": dict(lists=[("groups", "cywyddwyr", "Tudur Aled", None)]),
     "iolo-morganwg": dict(lists=[("groups", "iolo", "Poems", None)], lib=[("iolo-poems-1794", None)]),
 }
