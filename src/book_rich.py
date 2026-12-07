@@ -208,12 +208,12 @@ CITES["bk-myvyrian-wiki"] = wp("Myvyrian Archaiology of Wales", "Myvyrian_Archai
 
 ADD["brut-tywysogion"] = dict(en=[
     "## What the chronicle notices",
-    "The chronicle begins in 681, the year of the great mortality, when Cadwaladr died at Rome, and one copy runs on to 1332. Its first entries are short, with deaths, plagues, an earthquake and a moon turned to blood; later they grow full and rich. Under 768 it records how the Easter of the Britons was changed at the command of Elfodd, a man of God.[[cite:g30-brut-ithel]]",
+    "The chronicle begins in AD 682, the year of the great mortality, when Cadwaladr died at Rome (Ab Ithel’s printed edition gives 681), and one copy runs on to 1332. Its first entries are short, with deaths, plagues, an earthquake and a moon turned to blood; later they grow full and rich. Under 768 it records how the Easter of the Britons was changed at the command of Elfodd, a man of God.[[cite:g30-brut-ithel]]",
     "## Strata Florida",
     "The chronicle follows above all the rulers of Gwynedd, Powys and Deheubarth, with news of the Saxons, Ireland, Brittany and France. It is the Welsh translation of a lost Latin chronicle of the princes, and its editor, John Williams ab Ithel, judged from the chronicle itself that it was kept at the abbey of Strata Florida.[[cite:nlw-chronicle,g30-brut-ithel]]",
 ], cy=[
     "## Beth mae’r cronicl yn ei nodi",
-    "Mae’r cronicl yn dechrau yn 681, blwyddyn y farwolaeth fawr, pan fu farw Cadwaladr yn Rhufain, ac mae un copi’n rhedeg hyd 1332. Mae ei gofnodion cyntaf yn fyr, gyda marwolaethau, pla, daeargryn a lleuad wedi troi’n waed; yn ddiweddarach maent yn llawn a chyfoethog. Dan 768 mae’n cofnodi sut y newidiwyd Pasg y Brytaniaid drwy orchymyn Elfodd, gŵr Duw.[[cite:g30-brut-ithel]]",
+    "Mae’r cronicl yn dechrau yn 682 OC, blwyddyn y farwolaeth fawr, pan fu farw Cadwaladr yn Rhufain (mae argraffiad ab Ithel yn rhoi 681), ac mae un copi’n rhedeg hyd 1332. Mae ei gofnodion cyntaf yn fyr, gyda marwolaethau, pla, daeargryn a lleuad wedi troi’n waed; yn ddiweddarach maent yn llawn a chyfoethog. Dan 768 mae’n cofnodi sut y newidiwyd Pasg y Brytaniaid drwy orchymyn Elfodd, gŵr Duw.[[cite:g30-brut-ithel]]",
     "## Ystrad Fflur",
     "Mae’r cronicl yn dilyn rheolwyr Gwynedd, Powys a Deheubarth yn anad dim, gyda newyddion am y Saeson, Iwerddon, Llydaw a Ffrainc. Cyfieithiad Cymraeg yw o gronicl Lladin coll am y tywysogion, a barnodd ei olygydd, John Williams ab Ithel, o’r cronicl ei hun mai yn abaty Ystrad Fflur y’i cadwyd.[[cite:nlw-chronicle,g30-brut-ithel]]",
 ])

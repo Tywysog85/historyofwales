@@ -91,7 +91,7 @@ TEXTS = [
          sumEn="A Welsh history of the kings of Britain named after Saint Tysilio of Meifod, printed in the Myvyrian Archaiology and put into English in 1811.",
          sumCy="Hanes Cymraeg brenhinoedd Prydain a enwyd ar ôl Sant Tysilio o Feifod, a argraffwyd yn y Myvyrian Archaiology ac a roddwyd yn Saesneg yn 1811.",
          kept=("Jesus College, Oxford, MS 28, and other copies", "Coleg Iesu, Rhydychen, Llawysgrif 28, a chopïau eraill"), pic="story-bruts.html"),
-    dict(id="six-ages", en="Elis Gruffydd’s chronicle of the six ages", cy="Cronicl Chwe Oes y Byd", date="Written 1548–1552", dateCy="Ysgrifennwyd 1548–1552", era="tudor",
+    dict(id="six-ages", en="Elis Gruffydd’s chronicle of the six ages", cy="Cronicl Chwe Oes y Byd", date="Written about 1530–1552", dateCy="Ysgrifennwyd tua 1530–1552", era="tudor",
          sumEn="The longest work of prose in Welsh: the history of the world from the Creation to the author’s own day, written by a Welsh soldier in the garrison of Calais.",
          sumCy="Y gwaith rhyddiaith hwyaf yn Gymraeg: hanes y byd o’r Creu hyd ddyddiau’r awdur, a ysgrifennwyd gan filwr o Gymro yng ngarsiwn Calais.",
          kept=("National Library of Wales, NLW MS 5276D and Mostyn MS 158", "Llyfrgell Genedlaethol Cymru, Llawysgrif LlGC 5276D a Llawysgrif Mostyn 158"), pic="p:elis-gruffydd"),
@@ -227,7 +227,7 @@ PAGES["saints-descent"] = dict(pEn=[
     "## Copied again and again",
     "It was copied again and again. There are copies of the thirteenth and fourteenth centuries, and the scribes of later ages were still copying it, because to know the kin of a saint was to know where Wales came from.[[cite:g83-lloyd-bonedd,nlw-pen16]]",
 ], pCy=[
-    "|| Copi hynaf | Llawysgrif Peniarth 16, dechrau’r drydedd ganrif ar ddeg",
+    "|| Copi hynaf | Llawysgrif Peniarth 16, ail hanner y drydedd ganrif ar ddeg",
     "|| Copïau eraill | Llawysgrif Peniarth 45, Peniarth 12, Hafod 2, a llawer mwy hyd at y 1500au",
     "|| Efallai iddo gael ei ysgrifennu gyntaf | yng Ngheredigion tua 1140",
     "Mae Bonedd y Saint yn gosod achau seintiau Cymru. Ceir ei ffurf hynaf mewn llawysgrifau o’r drydedd a’r bedwaredd ganrif ar ddeg, megis Peniarth 16 a 45, ac mae’n cadw’r hyn a gadwodd traddodiad am sefydlwyr eglwysi plwyf Cymru: eu hachau, eu heglwysi a’u dyddiau gŵyl.[[cite:g83-lloyd-bonedd,nlw-pen16]]",
@@ -276,19 +276,19 @@ PAGES["tysilio"] = dict(pEn=[
 ], people=["lewis-morris"], links=[("story-bruts.html", "The Bruts", "Y Brutiau"), ("book-brut-brenhinedd.html", "Brut y Brenhinedd", "Brut y Brenhinedd"), ("text-dares.html", "The history of Dares", "Ystorya Dared")])
 
 PAGES["six-ages"] = dict(pEn=[
-    "|| Written | 1548–1552, in Calais, by Elis Gruffydd, ‘the soldier of Calais’",
+    "|| Written | about 1530–1552, in Calais, by Elis Gruffydd, ‘the soldier of Calais’",
     "|| Kept | in the National Library of Wales, NLW MS 5276D and Mostyn MS 158",
     "|| Honoured | on the UK Memory of the World Register of UNESCO",
-    "Elis Gruffydd was born about 1490 at Llanasa in Flintshire. He served the Wingfield family in London, saw the Field of the Cloth of Gold in 1520, and became a soldier in the English garrison of Calais. There, in the last years of his life, he wrote the greatest chronicle in the Welsh language: the history of the world in six ages, from the Creation to his own day.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
+    "Elis Gruffydd was born between 1490 and 1500 at Llanasa in Flintshire. He served the Wingfield family in London, saw the Field of the Cloth of Gold in 1520, and became a soldier in the English garrison of Calais. There, in the last years of his life, he wrote the greatest chronicle in the Welsh language: the history of the world in six ages, from the Creation to his own day.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
     "## The longest work of prose in Welsh",
     "The chronicle fills four great volumes. The National Library of Wales has called it the most ambitious narrative chronicle ever made in Welsh and the longest single work of Welsh prose, and it has been placed on the UK Memory of the World Register.[[cite:g68-bbc-elis,g68-unesco-elis]] It mixes history with the stories of Wales, and with things Elis saw and heard himself in the courts and camps of Henry VIII.",
     "## The stories it saved",
     "Many old Welsh stories survive only, or first, in Elis Gruffydd’s chronicle. It has the oldest text of the Tale of Taliesin, and the stories of Myrddin the Wild, of Huail son of Caw and Arthur, and of Maelgwn’s wife and the ring.[[cite:g68-unesco-elis,g65-wcd-ceridwen,g29-jones-gwenddydd,g83-wcd-huail-elis,g83-wcd-maelgwn-ring]] His Welsh, the scholar J. Gwenogvryn Evans said, was the most readable prose in Welsh after the Mabinogion.",
 ], pCy=[
-    "|| Ysgrifennwyd | 1548–1552, yng Nghalais, gan Elis Gruffydd, ‘y milwr o Galais’",
+    "|| Ysgrifennwyd | tua 1530–1552, yng Nghalais, gan Elis Gruffydd, ‘y milwr o Galais’",
     "|| Cadwyd | yn Llyfrgell Genedlaethol Cymru, Llawysgrif LlGC 5276D a Llawysgrif Mostyn 158",
     "|| Anrhydeddwyd | ar Gofrestr Cof y Byd y Deyrnas Unedig gan UNESCO",
-    "Ganed Elis Gruffydd tua 1490 yn Llanasa yn Sir y Fflint. Bu yng ngwasanaeth teulu Wingfield yn Llundain, gwelodd Faes y Brethyn Euraid yn 1520, a daeth yn filwr yng ngarsiwn Seisnig Calais. Yno, ym mlynyddoedd olaf ei oes, ysgrifennodd y cronicl mwyaf yn yr iaith Gymraeg: hanes y byd mewn chwe oes, o’r Creu hyd ei ddydd ei hun.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
+    "Ganed Elis Gruffydd rhwng 1490 a 1500 yn Llanasa yn Sir y Fflint. Bu yng ngwasanaeth teulu Wingfield yn Llundain, gwelodd Faes y Brethyn Euraid yn 1520, a daeth yn filwr yng ngarsiwn Seisnig Calais. Yno, ym mlynyddoedd olaf ei oes, ysgrifennodd y cronicl mwyaf yn yr iaith Gymraeg: hanes y byd mewn chwe oes, o’r Creu hyd ei ddydd ei hun.[[cite:pt-elis-dwb,g68-bbc-elis,g68-unesco-elis]]",
     "## Y gwaith rhyddiaith hwyaf yn Gymraeg",
     "Mae’r cronicl yn llenwi pedair cyfrol fawr. Galwodd Llyfrgell Genedlaethol Cymru ef y cronicl naratif mwyaf uchelgeisiol a wnaed erioed yn Gymraeg a’r gwaith rhyddiaith unigol hwyaf yn yr iaith, ac fe’i gosodwyd ar Gofrestr Cof y Byd y Deyrnas Unedig.[[cite:g68-bbc-elis,g68-unesco-elis]] Mae’n cymysgu hanes â chwedlau Cymru, ac â phethau a welodd ac a glywodd Elis ei hun yn llysoedd a gwersylloedd Harri VIII.",
     "## Y chwedlau a achubodd",
