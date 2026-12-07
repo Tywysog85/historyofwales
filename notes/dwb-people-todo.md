@@ -70,7 +70,7 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] John Dillwyn Llewelyn (1810–1882): pioneer of photography (/en/people/john-dillwyn-llewelyn, 7 Dec)
 - [x] Lewis Edwards (1809–1887): founder of Bala college (/en/people/lewis-edwards, 7 Dec)
 - [x] Samuel Roberts (S.R.) (1800–1885): writer and reformer (/en/people/samuel-roberts-sr, 7 Dec)
-- [~] Thomas Stephens (1821–1875): scholar, Literature of the Kymry (left for Ifan: best known for his Madog essay, which clashes with the site's Madog rule)
+- [ ] Thomas Stephens (1821–1875): scholar, Literature of the Kymry (Ifan 7 Dec: praise the Literature; Llangollen 1858 prize refused, no doubt cast on Madog)
 - [x] John Thomas (Pencerdd Gwalia) (1826–1913): harpist to Queen Victoria (/en/people/john-thomas-pencerdd-gwalia, 7 Dec)
 - [x] Brinley Richards (1817–1885): composer, God Bless the Prince of Wales (/en/people/brinley-richards, 7 Dec)
 - [ ] Ieuan Gwyllt (John Roberts) (1822–1877): hymn-tune editor
