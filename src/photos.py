@@ -129,6 +129,14 @@ PLACE_PHOTOS.update({
  "carn-menyn-bluestones": ("Carn Menyn - geograph.org.uk - 1917437.jpg", "Carn Menyn, the outcrop of spotted dolerite bluestone on the Preseli Hills", "Carn Menyn, brigiad carreg las dolerit smotiog ar Fynyddoedd y Preseli", "Rudi Winter, CC BY-SA 2.0"),
 })
 
+# Four Anglesey chambered tombs from the Coflein and Cadw records (day 8, 7 December 2026), pictures from _research/day8/pictures.json
+PLACE_PHOTOS.update({
+ "bodowyr-chambered-tomb": ("Bodowyr Burial Chamber 20171019 from northwest.jpg", "Bodowyr chambered tomb near Llangaffo, its mushroom-shaped capstone on three upright stones", "Beddrod siambr Bodowyr ger Llangaffo, a’i faen capan ar ffurf madarchen ar dri maen unionsyth", "Otter, CC BY-SA 4.0"),
+ "presaddfed-chambered-tomb": ("Presaddfed Burial Chamber, Bodedern - geograph.org.uk - 83146.jpg", "Presaddfed chambered tomb near Bodedern, the great capstone of the southern chamber", "Beddrod siambr Presaddfed ger Bodedern, maen capan mawr y siambr ddeheuol", "Humphrey Bolton, CC BY-SA 2.0"),
+ "din-dryfol-chambered-tomb": ("Din Dryfol Burial Chambers. - geograph.org.uk - 1276873.jpg", "The stones of Din Dryfol chambered tomb on their ledge of the hill", "Meini beddrod siambr Din Dryfol ar eu silff ar y bryn", "Ray West, CC BY-SA 2.0"),
+ "ty-newydd-chambered-tomb": ("Tŷ-Newydd Burial Chamber - geograph.org.uk - 4393312.jpg", "Tŷ Newydd chambered tomb near Llanfaelog, its cracked capstone on stone and brick supports", "Beddrod siambr Tŷ Newydd ger Llanfaelog, a’i faen capan hollt ar gynhalwyr carreg a brics", "G Laird, CC BY-SA 2.0"),
+})
+
 # The Druids' Circle, Harold's Stones, Penrhos Feilw and Castell Collen from Coflein and Cadw (day 4, 2 December 2026), pictures from _research/day4/pictures.json
 PLACE_PHOTOS.update({
  "druids-circle-penmaenmawr": ("The Druid's Circle - geograph.org.uk - 5493800.jpg", "The Druids’ Circle, Meini Hirion, on the moor above Penmaenmawr", "Cylch y Derwyddon, Meini Hirion, ar y rhos uwchben Penmaenmawr", "Chris Andrews, CC BY-SA 2.0"),
