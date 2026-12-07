@@ -27,7 +27,8 @@
   var PIN = { "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
     "last prince wales": "person-llywelyn-ap-gruffudd.html", "llywelyn ein llyw olaf": "person-llywelyn-ap-gruffudd.html", "ein llyw olaf": "person-llywelyn-ap-gruffudd.html",
     "llyw olaf": "person-llywelyn-ap-gruffudd.html", "tywysog olaf": "person-llywelyn-ap-gruffudd.html", "llywelyn olaf": "person-llywelyn-ap-gruffudd.html",
-    "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html" };
+    "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html",
+    "llysoedd brenhinol": "royal-palaces.html", "royal palaces": "royal-palaces.html" };   /* the hub before the new "Royal Seats" pages (7 Dec 2026) */
   /* Soft, nasal and aspirate mutations undone, so "Gaerdydd", "Nghymru" or "Fangor" find Caerdydd, Cymru and Bangor. */
   var MUT = [["ngh", "c"], ["mh", "p"], ["nh", "t"], ["ng", "g"], ["ch", "c"], ["ph", "p"], ["th", "t"], ["dd", "d"], ["f", "b m"], ["g", "c"], ["b", "p"], ["d", "t"], ["l", "ll"], ["r", "rh"], ["m", "b"], ["n", "d"], ["", "g"]];
   var unmutate = function (w) {

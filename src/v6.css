@@ -1329,7 +1329,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .same-time .ava { width: 2.4rem; height: 2.4rem; font-size: .85rem; flex: none }
 .same-time .st-t { display: grid; min-width: 0; line-height: 1.25 }
 .same-time .st-t b { font-weight: 600; font-size: .93rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
-.same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: nowrap }
+.same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: normal }   /* long Welsh date labels wrap on a phone (7 Dec 2026) */
 @media (max-width: 520px) { .same-time .st-row a { max-width: 100% } }
 
 /* ---------- the top of the home page on one straight edge (Ifan, 17 Nov 2026) ----------
