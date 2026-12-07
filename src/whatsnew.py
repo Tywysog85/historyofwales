@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Goronwy Owen, Pantycelyn, Ann Griffiths and More Lewys Glyn Cothi", "Goronwy Owen, Pantycelyn, Ann Griffiths a Rhagor o Lewys Glyn Cothi",
+     "Thirteen new pages of whole poems and hymns: Goronwy Owen’s longing for Anglesey and his Judgement Day, Pantycelyn’s pilgrim hymns with “Guide me, O thou great Jehovah”, the hymns of Ann Griffiths of Dolwar Fach, and twenty more poems of Lewys Glyn Cothi.",
+     "Tair tudalen ar ddeg newydd o gerddi ac emynau cyfan: hiraeth Goronwy Owen am Fôn a’i Farn Fawr, emynau pererin Pantycelyn gydag “Arglwydd, arwain trwy’r anialwch”, emynau Ann Griffiths o Ddolwar Fach, ac ugain cerdd arall gan Lewys Glyn Cothi.",
+     "text-pantycelyn-pilgrim.html"),
     ("2026-12-07", "Twenty-One Smaller Castles, from Aber to Caerleon", "Un ar Hugain o Gestyll Llai, o Aber i Gaerllion",
      "Five-minute reads in English and Cymraeg: the mound at Aber below Llywelyn’s court, Aberedw where the last prince rode before Cilmeri, Bleddfa and Blaenllyfni, Bryn Amlwg, Caerleon’s castle by the Roman fortress, Castell Arnallt of Seisyll ap Dyfnwal, Carreghofa, Caer Wedros in Ceredigion, the bishops’ palace at Llandaff and more.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: y domen yn Aber islaw llys Llywelyn, Aberedw lle marchogodd y tywysog olaf cyn Cilmeri, Bleddfa a Blaenllyfni, Bryn Amlwg, castell Caerllion wrth y gaer Rufeinig, Castell Arnallt Seisyll ap Dyfnwal, Carreghwfa, Caer Wedros yng Ngheredigion, llys yr esgob yn Llandaf a mwy.",
