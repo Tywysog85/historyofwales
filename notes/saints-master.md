@@ -26,7 +26,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Anno | 1:11240 | 165 | not Welsh | anno |
 | Aranwen | 1:11310 | 120 | to write | aranwen |
 | Arddun Benasgell | 1:11324 | 282 | to write | arddun-benasgell |
-| Arianell | 1:11360 | 320 | to write | arianell |
+| Arianell | 1:11360 | 320 | batch 11 | arianell |
 | Arthmael | 1:11470 | 1562 | batch 3 | arthmael |
 | Arthneu | 1:11643 | 114 | to write | arthneu |
 | Aryan | 1:11664 | 251 | to write | aryan |
@@ -74,7 +74,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Callwen | 2:3823 | 144 | to write | callwen |
 | Cammarch | 2:3855 | 238 | to write | cammarch |
 | Canna | 2:3910 | 907 | batch 3 | canna |
-| Cannen | 2:4022 | 325 | to write | cannen |
+| Cannen | 2:4022 | 325 | shared gwynllyw | gwynllyw |
 | Caradog | 2:4239 | 1296 | page | caradog-llancarfan |
 | Carannog | 2:4389 | 5911 | page | carannog |
 | Cathan | 2:5130 | 355 | batch 8 | cathan |
@@ -84,7 +84,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cedwyn | 2:5484 | 314 | to write | cedwyn |
 | Ceidio | 2:5525 | 627 | batch 5 | ceidio |
 | Ceindrych | 2:5599 | 281 | to write | ceindrych |
-| Ceitho | 2:5660 | 330 | to write | ceitho |
+| Ceitho | 2:5660 | 330 | shared gwyn-sant | gwyn-sant |
 | Celer | 2:5704 | 803 | batch 3 | celer |
 | Celynin | 2:5808 | 447 | batch 7 | celynin |
 | Ceneu | 2:5869 | 317 | to write | ceneu |
@@ -223,7 +223,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Ernin | 2:25442 | 687 | not Welsh | ernin |
 | Euddog | 2:25637 | 128 | to write | euddog |
 | Eugrad | 2:25660 | 839 | batch 3 | eugrad |
-| Eurgain | 2:25990 | 326 | to write | eurgain |
+| Eurgain | 2:25990 | 326 | batch 11 | eurgain |
 | Febric | 3:266 | 74 | not Welsh | febric |
 | Ffagan | 3:576 | 546 | page | ffagan |
 | Ffili | 3:646 | 954 | batch 3 | ffili |
@@ -282,7 +282,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwestlan | 3:11438 | 285 | to write | gwestlan |
 | Gwladys | 3:11580 | 1007 | page | gwladys |
 | Gwrdaf | 3:11701 | 163 | to write | gwrdaf |
-| Gwrddelw | 3:11722 | 328 | to write | gwrddelw |
+| Gwrddelw | 3:11722 | 328 | batch 11 | gwrddelw |
 | Gwrfyw | 3:11776 | 148 | to write | gwrfyw |
 | Gwrgi | 3:11805 | 284 | to write | gwrgi |
 | Gwrhai Or Gwrai | 3:11838 | 262 | to write | gwrhai |
@@ -294,7 +294,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwrw | 3:12246 | 363 | shared saints-of-north-pembrokeshire | gwrw |
 | Gwryd | 3:12282 | 279 | to write | gwryd |
 | Gwyddalus | 3:12377 | 406 | batch 7 | gwyddalus |
-| Gwyddelan | 3:12425 | 323 | to write | gwyddelan |
+| Gwyddelan | 3:12425 | 323 | batch 11 | gwyddelan |
 | Gwyddfarch | 3:12464 | 888 | batch 3 | gwyddfarch |
 | Gwyddlew | 3:12568 | 185 | to write | gwyddlew |
 | Gwyddloyw | 3:12593 | 290 | to write | gwyddloyw |
@@ -306,9 +306,9 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwynell | 3:13040 | 228 | to write | gwynell |
 | Gwynen | 3:13074 | 380 | batch 8 | gwynen |
 | Gwyngeneu | 3:13130 | 101 | to write | gwyngeneu |
-| Gwynhoedl | 3:13144 | 325 | to write | gwynhoedl |
+| Gwynhoedl | 3:13144 | 325 | batch 11 | gwynhoedl |
 | Gwynin | 3:13187 | 479 | batch 6 | gwynin |
-| Gwynio | 3:13244 | 326 | to write | gwynio |
+| Gwynio | 3:13244 | 326 | batch 11 | gwynio |
 | Gwynlleu | 3:13285 | 75 | to write | gwynlleu |
 | Gwynllyw | 3:13297 | 3874 | page | gwynllyw |
 | Gwynog | 3:13750 | 2448 | batch 1 | gwynog |
@@ -394,7 +394,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Medwy | 3:26177 | 195 | page | medwy |
 | Meigan | 3:26202 | 115 | to write | meigan |
 | Meigir And Meilir | 3:26224 | 236 | to write | meigir-and-meilir |
-| Meirion | 3:26253 | 320 | to write | meirion |
+| Meirion | 3:26253 | 320 | batch 11 | meirion |
 | Melangell | 3:26405 | 1548 | page | melangell |
 | Mellonius | 3:26586 | 526 | not Welsh | mellonius |
 | Melor | 3:26649 | 2905 | not Welsh | melor |

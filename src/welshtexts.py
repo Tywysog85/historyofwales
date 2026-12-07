@@ -41,13 +41,14 @@ import welshtexts_v as _W
 import welshtexts_w as _X
 import welshtexts_x as _Y
 import welshtexts_fp as _FP
+import welshtexts_pp as _PP
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS + _K.TEXTS + _L.TEXTS + _M.TEXTS + _N.TEXTS + _O.TEXTS + _Q.TEXTS + _R.TEXTS + _S.TEXTS + _T.TEXTS + _U.TEXTS + _V.TEXTS + _W.TEXTS + _X.TEXTS + _Y.TEXTS + _FP.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES, **_K.PAGES, **_L.PAGES, **_M.PAGES, **_N.PAGES, **_O.PAGES, **_Q.PAGES, **_R.PAGES, **_S.PAGES, **_T.PAGES, **_U.PAGES, **_V.PAGES, **_W.PAGES, **_X.PAGES, **_Y.PAGES, **_FP.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS, **_O.FIGS, **_Q.FIGS, **_R.FIGS, **_S.FIGS, **_T.FIGS, **_U.FIGS, **_V.FIGS, **_W.FIGS, **_X.FIGS, **_Y.FIGS, **_FP.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES, **_O.CITES, **_Q.CITES, **_R.CITES, **_S.CITES, **_T.CITES, **_U.CITES, **_V.CITES, **_W.CITES, **_X.CITES, **_Y.CITES, **_FP.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS, **_O.REFS, **_Q.REFS, **_R.REFS, **_S.REFS, **_T.REFS, **_U.REFS, **_V.REFS, **_W.REFS, **_X.REFS, **_Y.REFS, **_FP.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS + _K.TEXTS + _L.TEXTS + _M.TEXTS + _N.TEXTS + _O.TEXTS + _Q.TEXTS + _R.TEXTS + _S.TEXTS + _T.TEXTS + _U.TEXTS + _V.TEXTS + _W.TEXTS + _X.TEXTS + _Y.TEXTS + _FP.TEXTS + _PP.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES, **_K.PAGES, **_L.PAGES, **_M.PAGES, **_N.PAGES, **_O.PAGES, **_Q.PAGES, **_R.PAGES, **_S.PAGES, **_T.PAGES, **_U.PAGES, **_V.PAGES, **_W.PAGES, **_X.PAGES, **_Y.PAGES, **_FP.PAGES, **_PP.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS, **_O.FIGS, **_Q.FIGS, **_R.FIGS, **_S.FIGS, **_T.FIGS, **_U.FIGS, **_V.FIGS, **_W.FIGS, **_X.FIGS, **_Y.FIGS, **_FP.FIGS, **_PP.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES, **_O.CITES, **_Q.CITES, **_R.CITES, **_S.CITES, **_T.CITES, **_U.CITES, **_V.CITES, **_W.CITES, **_X.CITES, **_Y.CITES, **_FP.CITES, **_PP.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS, **_O.REFS, **_Q.REFS, **_R.REFS, **_S.REFS, **_T.REFS, **_U.REFS, **_V.REFS, **_W.REFS, **_X.REFS, **_Y.REFS, **_FP.REFS, **_PP.REFS}
 POEMS = _P.POEMS
 for _k, (_en, _cy) in {**_N.EXTRA, **_O.EXTRA, **_Q.EXTRA, **_R.EXTRA, **_S.EXTRA, **_T.EXTRA, **_U.EXTRA, **_V.EXTRA, **_W.EXTRA, **_X.EXTRA, **_Y.EXTRA}.items():  # the whole Welsh text added to pages that were already on the site
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
@@ -357,6 +358,9 @@ GROUPS = [
                     introCy="Stori Llyn y Fan Fach a meddygon Myddfai, a adroddwyd yn y Mynydd Du ac a argraffwyd gyntaf yn 1861.",
                     items=[("The lady of Llyn y Fan Fach and the physicians of Myddfai", "Arglwyddes Llyn y Fan Fach a meddygon Myddfai", "legend-llynyfan")])]),
 ]
+for _g in GROUPS:  # the poets' poems pages (src/welshtexts_pp.py) join the cywyddwyr list
+    if _g["id"] == "cywyddwyr":
+        _g["items"] = _g["items"] + _PP.ITEMS
 
 for _g in GROUPS:  # a group with sub-sections lists all their items too, so every other use of GROUPS sees them
     if _g.get("subs"):
