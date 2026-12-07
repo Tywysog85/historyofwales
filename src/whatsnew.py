@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Dafydd ap Gwilym’s poems 87 to 125 in English", "Cerddi 87 i 125 Dafydd ap Gwilym yn Saesneg",
+     "In the Library, poems LXXXVII to CXXV of Dafydd ap Gwilym in the book of 1789, among them his praise of the crow and his poems to the Grey Friar and to the sun, now have a new English translation beside the Welsh, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi LXXXVII hyd CXXV Dafydd ap Gwilym yn llyfr 1789, yn eu plith ei fawl i’r frân a’i gerddi i’r Brawd Llwyd ac i’r haul, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-12-07", "Eight More Told in Full: Pwyll, Blodeuwedd, Peredur and the Brut y Tywysogion", "Wyth Arall yn Llawn: Pwyll, Blodeuwedd, Peredur a Brut y Tywysogion",
      "Pwyll and the kings of Dyfed; Blodeuwedd and Tomen y Mur; Peredur son of Efrog; the old kingdom of Elfed; the Brut y Tywysogion and Peniarth MS 16; Tysilio’s Meifod, mother church of Powys; and the seaside town of Rhyl.",
      "Pwyll a brenhinoedd Dyfed; Blodeuwedd a Thomen y Mur; Peredur fab Efrog; hen deyrnas Elfed; Brut y Tywysogion a Llawysgrif Peniarth 16; Meifod Tysilio, mam-eglwys Powys; a thref glan môr y Rhyl.",
