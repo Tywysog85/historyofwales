@@ -721,8 +721,8 @@ S = {
     "wn-hop": dict(
         short=("History of Parliament", "Hanes y Senedd"),
         t="St David’s Day: Parliament and the Welsh Language (Part One)", by=("The History of Parliament Trust, 1 March 2018", "Ymddiriedolaeth Hanes y Senedd, 1 Mawrth 2018"),
-        note=("The 1536 Act said the Welsh “daily use a speech nothing like nor consonant to the natural mother tongue used within this realm”, imposed English in the courts and barred those who spoke only Welsh from public office.",
-              "Dywedai Deddf 1536 fod y Cymry’n arfer “iaith nad yw’n debyg nac yn gydnaws â’r famiaith naturiol”, gosododd y Saesneg yn y llysoedd a gwahardd y rhai a siaradai Gymraeg yn unig rhag swyddi cyhoeddus."),
+        note=("The 1535 Act said the Welsh “daily use a speech nothing like nor consonant to the natural mother tongue used within this realm”, imposed English in the courts and barred those who spoke only Welsh from public office.",
+              "Dywedai Deddf 1535 fod y Cymry’n arfer “iaith nad yw’n debyg nac yn gydnaws â’r famiaith naturiol”, gosododd y Saesneg yn y llysoedd a gwahardd y rhai a siaradai Gymraeg yn unig rhag swyddi cyhoeddus."),
         url="https://historyofparliament.com/2018/03/01/st-davids-day-parliament-and-the-welsh-language-part-one/", lang="en"),
     "wn-act1536": dict(
         short=("legislation.gov.uk", "legislation.gov.uk"),

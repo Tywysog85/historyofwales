@@ -76,7 +76,7 @@ FACTS_EN = [
  "|| The books | Llyfr Cyfnerth, Llyfr Blegywryd, Llyfr Iorwerth, and Latin versions",
  "|| Copies that survive | about forty, the oldest from the thirteenth century",
  "|| Its great idea | put a wrong right with payment, instead of revenge",
- "|| In use until | 1536 to 1543; the last known case was heard in 1540",
+ "|| In use until | 1535 to 1542; the last known case was heard in 1540",
 ]
 FACTS_CY = [
  "|| Ei henw | Cyfraith Hywel",
@@ -86,7 +86,7 @@ FACTS_CY = [
  "|| Y llyfrau | Llyfr Cyfnerth, Llyfr Blegywryd, Llyfr Iorwerth, a fersiynau Lladin",
  "|| Copïau sydd wedi goroesi | tua deugain, y rhai hynaf o’r drydedd ganrif ar ddeg",
  "|| Ei syniad mawr | unioni cam drwy dalu, yn lle dial",
- "|| Mewn grym hyd | 1536 i 1543; clywyd yr achos olaf y gwyddys amdano yn 1540",
+ "|| Mewn grym hyd | 1535 i 1542; clywyd yr achos olaf y gwyddys amdano yn 1540",
 ]
 
 INTRO_EN = [
@@ -114,7 +114,7 @@ DATES = [
  ("1278 to 1282", "Llywelyn ap Gruffudd demands that Welsh land be judged by Welsh law.", "Llywelyn ap Gruffudd yn mynnu barnu tir Cymru dan gyfraith Cymru."),
  ("1284", "On Mid-Lent Sunday, 19 March, the Statute of Rhuddlan replaces Welsh criminal law. Welsh law of land, family and contracts lives on.", "Ar Sul Canol y Grawys, 19 Mawrth, Statud Rhuddlan yn disodli cyfraith droseddol Cymru. Mae cyfraith Cymru am dir, teulu a chytundebau’n parhau."),
  ("1300s and 1400s", "Lawyers keep copying the books. Many of the forty surviving manuscripts are from these years.", "Cyfreithwyr yn dal i gopïo’r llyfrau. Daw llawer o’r deugain llawysgrif o’r blynyddoedd hyn."),
- ("1536 and 1543", "The Acts of Union bring Wales under English law.", "Y Deddfau Uno yn dod â Chymru dan gyfraith Lloegr."),
+ ("1535 and 1542", "The Acts of Union bring Wales under English law.", "Y Deddfau Uno yn dod â Chymru dan gyfraith Lloegr."),
  ("1540", "The last known case under Welsh law is heard, over land in Carmarthenshire.", "Clywed yr achos olaf y gwyddys amdano dan gyfraith Cymru, am dir yn Sir Gaerfyrddin."),
  ("1841", "Aneurin Owen prints the lawbooks in full: Ancient Laws and Institutes of Wales.", "Aneurin Owen yn argraffu’r llyfrau cyfraith yn llawn: Ancient Laws and Institutes of Wales."),
  ("1986", "Dafydd Jenkins publishes The Law of Hywel Dda, a modern translation.", "Dafydd Jenkins yn cyhoeddi The Law of Hywel Dda, cyfieithiad modern."),
@@ -356,18 +356,18 @@ CHAPTERS = [
    "Then, at Rhuddlan, on Mid-Lent Sunday, 19 March 1284, he issued the Statute of Wales, the Statutum Walliae, which history calls the Statute of Rhuddlan. It was not an Act of Parliament but the king’s own charter to his people of Eryri. It made shires of Anglesey, Caernarfon and Merioneth under a justice at Caernarfon, with sheriffs and coroners on the English pattern.[[cite:g19-bowen-statute,g05-bowen-statutes]]",
    "For the gravest crimes, killing, theft and arson among them, the English law was now to be used. But for everything else the people had lived by, the Statute kept the law of Wales. Personal actions, debts, contracts and sureties were to be tried by Welsh law, as the people were accustomed. Land was still to be shared equally among the sons, as it had been from time out of mind. Edward made only two changes to that: sons born outside marriage were no longer to have a share, and where there were no sons, daughters could now inherit their father’s land.[[cite:g05-bowen-statutes]]",
    "That was the law of the Principality, the old lands of Gwynedd and the Crown’s shires of the west. In the March, the great border lordships from Denbigh to Gwent, each lord kept his own courts, and in many of them the Welsh went on settling their land, their debts and their quarrels by the law of Hywel for another two hundred and fifty years. The lawyers kept copying their books through all that time; many of the forty manuscripts we have were written after 1284.[[cite:g83-wade-intro]]",
-   "The end came under Henry VIII. The Laws in Wales Act of 1535 brought the whole of Wales under the law of England, and set land to pass to the eldest son by English inheritance, so that the old Welsh sharing of land, which even Edward had left standing at Rhuddlan, came to an end. The Act of 1543 completed the work. The last case known to have been heard under the law of Hywel was a quarrel over land in Carmarthenshire in 1540, some six hundred years after the gathering on the Taf.[[cite:g26-leg-1535,g26-leg-1542]]",
+   "The end came under Henry VIII. The Laws in Wales Act of 1535 brought the whole of Wales under the law of England, and set land to pass to the eldest son by English inheritance, so that the old Welsh sharing of land, which even Edward had left standing at Rhuddlan, came to an end. The Act of 1542 completed the work. The last case known to have been heard under the law of Hywel was a quarrel over land in Carmarthenshire in 1540, some six hundred years after the gathering on the Taf.[[cite:g26-leg-1535,g26-leg-1542]]",
    "-> story-llywelyn-and-the-conquest.html | Llywelyn and the Edwardian conquest, 1258–1284",
-   "-> story-laws-in-wales-acts.html | The Laws in Wales Acts, 1536 and 1543",
+   "-> story-laws-in-wales-acts.html | The Laws in Wales Acts, 1535 and 1542",
   ],
   pCy=[
    "Pan syrthiodd Llywelyn ym mis Rhagfyr 1282 ac y daliwyd ei frawd Dafydd yr haf canlynol, daliodd Edward I wlad y tywysogion yn ei ddwylo ei hun. Ni ysgubodd gyfraith Hywel ymaith. Cyn gwneud trefn newydd i Gymru anfonodd gomisiynwyr i holi sut y buasai’r Cymry’n byw, a chymerasant dystiolaeth cant saith deg a dau o dystion am gyfreithiau ac arferion y wlad.[[cite:g05-bowen-statutes]]",
    "Yna, yn Rhuddlan, ar Sul Canol y Grawys, 19 Mawrth 1284, cyhoeddodd Statud Cymru, y Statutum Walliae, a eilw hanes yn Statud Rhuddlan. Nid Deddf Seneddol mohoni ond siarter y brenin ei hun i’w bobl yn Eryri. Gwnaeth siroedd o Fôn, Caernarfon a Meirionnydd dan ustus yng Nghaernarfon, gyda siryfion a chrwneriaid ar batrwm Lloegr.[[cite:g19-bowen-statute,g05-bowen-statutes]]",
    "I’r troseddau trymaf, lladd, lladrad a llosgi yn eu plith, cyfraith Lloegr oedd i’w defnyddio bellach. Ond i bopeth arall y buasai’r bobl yn byw wrtho, cadwodd y Statud gyfraith Cymru. Roedd achosion personol, dyledion, cytundebau a meichiau i’w profi dan gyfraith Cymru, fel yr arferai’r bobl. Roedd tir i’w rannu’n gyfartal rhwng y meibion o hyd, fel er cyn cof. Dau newid yn unig a wnaeth Edward i hynny: nid oedd meibion a anwyd y tu allan i briodas i gael rhan mwyach, a lle nad oedd meibion, gallai merched etifeddu tir eu tad bellach.[[cite:g05-bowen-statutes]]",
    "Dyna gyfraith y Dywysogaeth, hen diroedd Gwynedd a siroedd y Goron yn y gorllewin. Yn y Mers, arglwyddiaethau mawr y ffin o Ddinbych i Went, cadwai pob arglwydd ei lysoedd ei hun, ac mewn llawer ohonynt daliai’r Cymry i setlo’u tir, eu dyledion a’u ffraeon dan gyfraith Hywel am ddau gant a hanner o flynyddoedd eto. Daliai’r cyfreithwyr i gopïo’u llyfrau drwy’r holl amser hwnnw; ysgrifennwyd llawer o’r deugain llawysgrif sydd gennym wedi 1284.[[cite:g83-wade-intro]]",
-   "Daeth y diwedd dan Harri VIII. Daeth Deddf Cyfreithiau yng Nghymru 1536 â Chymru gyfan dan gyfraith Lloegr, a gosod tir i fynd i’r mab hynaf yn ôl etifeddiaeth Lloegr, fel y daeth hen rannu tir Cymreig, a adawodd hyd yn oed Edward yn sefyll yn Rhuddlan, i ben. Cwblhaodd Deddf 1543 y gwaith. Yr achos olaf y gwyddys iddo gael ei glywed dan gyfraith Hywel oedd ffrae am dir yn Sir Gaerfyrddin yn 1540, tua chwe chan mlynedd wedi’r cynulliad ar y Taf.[[cite:g26-leg-1535,g26-leg-1542]]",
+   "Daeth y diwedd dan Harri VIII. Daeth Deddf Cyfreithiau yng Nghymru 1535 â Chymru gyfan dan gyfraith Lloegr, a gosod tir i fynd i’r mab hynaf yn ôl etifeddiaeth Lloegr, fel y daeth hen rannu tir Cymreig, a adawodd hyd yn oed Edward yn sefyll yn Rhuddlan, i ben. Cwblhaodd Deddf 1542 y gwaith. Yr achos olaf y gwyddys iddo gael ei glywed dan gyfraith Hywel oedd ffrae am dir yn Sir Gaerfyrddin yn 1540, tua chwe chan mlynedd wedi’r cynulliad ar y Taf.[[cite:g26-leg-1535,g26-leg-1542]]",
    "-> story-llywelyn-and-the-conquest.html | Llywelyn a’r goncwest Edwardaidd, 1258–1284",
-   "-> story-laws-in-wales-acts.html | Y Deddfau Uno, 1536 a 1543",
+   "-> story-laws-in-wales-acts.html | Y Deddfau Uno, 1535 a 1542",
   ]),
 
  dict(id="today", en="Hywel’s law today", cy="Cyfraith Hywel heddiw", figs=["plaque", "garden"],

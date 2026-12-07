@@ -34,7 +34,7 @@ FIGS = {
     "ww-orme2": _f("Mwyngloddiau Copr y Gogarth - Great Orme Copper Mines; Mehefin - June 2023 01.jpg", "Llywelyn2000", _SA4,
         "The opencast at the Great Orme copper mines above Llandudno, where the ore was followed down into the hill",
         "Y cloddfa agored ym Mwyngloddiau Copr y Gogarth uwchben Llandudno, lle dilynwyd y mwyn i lawr i’r bryn", 3840, 2160),
-    "ww-cape": _f("Mold cape British Museum img01.jpg", "Photo: Andreas Praefcke", _PD,
+    "ww-cape": _f("Mold cape British Museum img01.jpg", "Andreas Praefcke", _PD,
         "The Mold gold cape, about 1900–1600 BC, beaten from a single ingot of gold: one of the finest pieces of prehistoric goldwork in Europe",
         "Mantell aur yr Wyddgrug, tua 1900–1600 CC, wedi’i churo o un ingot o aur: un o’r gweithiau aur cynhanesyddol gorau yn Ewrop", 3235, 2249),
     "ww-lcb": _f("NMW - Bronzemond.jpg", "Wolfgang Sauber", _SA3,

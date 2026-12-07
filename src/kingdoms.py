@@ -67,7 +67,7 @@ KINGDOMS = [
   nCy="Wedi’i gyhoeddi’n Dywysog Cymru yn 1400, enillodd Owain Glyndŵr bron y wlad gyfan, cynhaliodd senedd ym Machynlleth, gwnaeth gytundeb â Ffrainc a chynlluniodd ddwy brifysgol. Daliodd Sir Benfro ac ambell gastell yn ei erbyn.",
   groups=[["Owain Glyndŵr, Prince of Wales", "Owain Glyndŵr, Tywysog Cymru", RED, NORTH + [FLI, WRE, MON, RAD, BRE, CER, CAR, SWA] + GLAM + GWENT, ["Owain Glyndŵr", "Owain Glyndŵr"]],
           ["Held by the English Crown", "Yn nwylo Coron Lloegr", GREY, [PEM], ["", ""]]]),
- dict(id="c1536", en="1536: the thirteen shires", cy="1536: y tair sir ar ddeg",
+ dict(id="c1536", en="1535: the thirteen shires", cy="1535: y tair sir ar ddeg",
   nEn="The Acts of Union swept away the Marcher lordships and divided Wales into thirteen shires. They lasted until 1974 and people still feel they belong to them.",
   nCy="Ysgubodd y Deddfau Uno arglwyddiaethau’r Mers ymaith a rhannu Cymru’n dair sir ar ddeg. Parhaodd y rhain tan 1974 ac mae pobl yn dal i deimlo eu bod yn perthyn iddynt.",
   groups=[["Anglesey", "Môn", RED, [AN], ["Môn", "Môn"]], ["Caernarfonshire", "Sir Gaernarfon", OCHRE, [CAE, CON], ["Caernarfon", "Caernarfon"]], ["Merioneth", "Meirionnydd", GREEN, [MEI], ["Meirionnydd", "Meirionnydd"]],

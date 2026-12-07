@@ -198,7 +198,7 @@ ROWS["south-wales-baptist-college"] = dict(en="The South Wales Baptist College",
     lat=51.4925, lon=-3.1705, era="industrial",
     dEn="The Baptist academy that Micah Thomas opened at Abergavenny in 1807, which moved to Pontypool under Thomas Thomas in 1836 and to Richmond Road in Cardiff in 1893 to work beside the university college, and which trains ministers today as Cardiff Baptist College.",
     dCy="Yr academi a agorodd Micah Thomas yn y Fenni yn 1807, a symudodd i Bont-y-pŵl dan Thomas Thomas yn 1836 ac i Richmond Road yng Nghaerdydd yn 1893 i weithio ochr yn ochr â choleg y brifysgol, ac sy’n hyfforddi gweinidogion heddiw fel Coleg y Bedyddwyr Caerdydd.",
-    photo=("Baptist College, Pontypool.jpeg", "The Baptist College at Pontypool, in a print of about 1860", "Coleg y Bedyddwyr ym Mhont-y-pŵl, mewn print tua 1860", "Newman and Co., Public domain"),
+    photo=("North View of Pontypool.jpeg", "Pontypool, the town where the college stood from 1836 to 1893, drawn by John Gardnor in 1793", "Pont-y-pŵl, y dref lle safai’r coleg o 1836 hyd 1893, wedi’i darlunio gan John Gardnor yn 1793", "John Gardnor, 1793, Public domain"),   # the 1860 print of the college ("Baptist College, Pontypool.jpeg") goes back once tools/fetch_photos.py can save it (Wikimedia answered 429, 7 Dec 2026)
     links=[("universities.html", "The Universities and Colleges of Wales", "Prifysgolion a Cholegau Cymru"),
            ("place-cardiff-university.html", "Cardiff University", "Prifysgol Caerdydd"),
            ("place-north-wales-baptist-college.html", "The North Wales Baptist College", "Coleg Bedyddwyr Gogledd Cymru"),

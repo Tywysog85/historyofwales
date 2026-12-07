@@ -368,12 +368,12 @@ def accessibility_page():
              "mapiau, cwisiau a’r teithiau 3D), yn Saesneg ac yn Gymraeg. Gwiriodd yr adolygiad allanol hefyd 260 o "
              "dudalennau am benawdau, iaith, disgrifiadau lluniau ac IDs dyblyg."),
             ("<b>Checked on 7 December 2026</b> with the axe accessibility checker (WCAG 2.2 A and AA rules) on 13 sample pages in "
-             "English and Welsh; with the keyboard alone (the skip link first, a visible outline on what has focus); at 200% and "
+             "English and Welsh, and that evening on the long reads’ “People and Places” box, which now has its own label; with the keyboard alone (the skip link first, a visible outline on what has focus); at 200% and "
              "400% zoom (no sideways scrolling); with reduced motion and with high-contrast colours turned on; and on Search, the "
              "source notes, the audio player, the quiz, Your journey and the castles map. Footer links were made a little taller "
              "to click on computers as a result.",
              "<b>Gwiriwyd ar 7 Rhagfyr 2026</b> â’r gwiriwr hygyrchedd axe (rheolau A ac AA WCAG 2.2) ar 13 o dudalennau sampl yn "
-             "Saesneg ac yn Gymraeg; â’r bysellfwrdd yn unig (y ddolen neidio gyntaf, amlinell weladwy ar yr hyn sydd â ffocws); "
+             "Saesneg ac yn Gymraeg, a’r noson honno ar flwch “Pobl a Lleoedd” yr erthyglau hir, sydd bellach â’i label ei hun; â’r bysellfwrdd yn unig (y ddolen neidio gyntaf, amlinell weladwy ar yr hyn sydd â ffocws); "
              "ar chwyddo 200% a 400% (dim sgrolio i’r ochr); gyda llai o symud a gyda lliwiau cyferbyniad uchel ymlaen; ac ar "
              "Chwilio, y nodiadau ffynhonnell, y chwaraewr sain, y cwis, Eich taith a map y cestyll. O ganlyniad gwnaed dolenni’r "
              "troedyn ychydig yn dalach i’w clicio ar gyfrifiaduron."),
@@ -429,6 +429,13 @@ def accessibility_page():
              "matter, they are written out beside the picture or in the Library, but not every old page has been written out yet.",
              "<b>Hen dudalennau a llawysgrifau.</b> Mae rhai lluniau’n dangos tudalennau hen lyfrau a llawysgrifau. Lle mae’r "
              "geiriau’n bwysig, maent wedi’u hysgrifennu wrth ymyl y llun neu yn y Llyfrgell, ond nid yw pob hen dudalen wedi’i hysgrifennu eto."),
+            ("<b>Scanned text in the Library.</b> The Library’s old books were read from scans of the printed pages by a "
+             "computer (OCR). I mend the slips as I find them, but some pages still have garbled words, and a screen reader "
+             "will read those out as they stand. The worst are parts of Seren Foreu, The Gael and Cymbri and Iolo’s Poems of 1794.",
+             "<b>Testun wedi’i sganio yn y Llyfrgell.</b> Darllenwyd hen lyfrau’r Llyfrgell o sganiau o’r tudalennau printiedig "
+             "gan gyfrifiadur (OCR). Rwy’n cywiro’r llithriadau wrth eu canfod, ond mae geiriau dryslyd ar rai tudalennau o hyd, "
+             "a bydd darllenydd sgrin yn eu darllen fel y maent. Y gwaethaf yw rhannau o Seren Foreu, The Gael and Cymbri a "
+             "cherddi Iolo 1794."),
             ("<b>Big pages.</b> A few long lists, such as all the people, are large pages that can be slow on an older phone.",
              "<b>Tudalennau mawr.</b> Mae ambell restr hir, fel yr holl bobl, yn dudalennau mawr a all fod yn araf ar ffôn hŷn."),
         ]),

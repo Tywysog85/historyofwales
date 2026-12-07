@@ -220,9 +220,9 @@ FAQ = {
     ],
     "event-the-court-of-great-sessions.html": [
         ("What was the Court of Great Sessions?",
-         "It was the main court of Wales for felonies and serious misdemeanours, set up by the Act of 1543, though it had begun to sit in 1541. In civil cases it had the same powers as the King’s Bench and Common Pleas in England, and it could hear cases in equity. It sat in Wales itself, in the county towns.",
+         "It was the main court of Wales for felonies and serious misdemeanours, set up by the Act of 1542, though it had begun to sit in 1541. In civil cases it had the same powers as the King’s Bench and Common Pleas in England, and it could hear cases in equity. It sat in Wales itself, in the county towns.",
          "Beth oedd Llys y Sesiwn Fawr?",
-         "Prif lys Cymru ar gyfer ffeloniaethau a chamymddygiad difrifol ydoedd, a sefydlwyd gan Ddeddf 1543, er iddo ddechrau eistedd yn 1541. Mewn achosion sifil roedd ganddo’r un grym â Mainc y Brenin a’r Plediau Cyffredin yn Lloegr, a gallai wrando ar achosion ecwiti. Eisteddai yng Nghymru ei hun, yn nhrefi’r siroedd."),
+         "Prif lys Cymru ar gyfer ffeloniaethau a chamymddygiad difrifol ydoedd, a sefydlwyd gan Ddeddf 1542, er iddo ddechrau eistedd yn 1541. Mewn achosion sifil roedd ganddo’r un grym â Mainc y Brenin a’r Plediau Cyffredin yn Lloegr, a gallai wrando ar achosion ecwiti. Eisteddai yng Nghymru ei hun, yn nhrefi’r siroedd."),
         ("How were the Great Sessions organised?",
          "The judges rode four circuits, three counties to each: Chester, North Wales, Brecon and Carmarthen. They sat twice a year in every county, in spring and late summer. From 1575 each circuit had two justices, so Wales had eight judges of its own. Between 1542 and 1830, 217 judges were appointed to the Welsh courts.",
          "Sut y trefnwyd y Sesiwn Fawr?",

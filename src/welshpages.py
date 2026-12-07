@@ -348,6 +348,10 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
             title = TITLES_CY[name] + _SUFFIX_CY
         title = tidy_title(title)
         desc = DESCS_CY.get(name) or mine[1] or lede
+        if desc and len(desc) < 50 and not (DESCS_CY.get(name) or mine[1]):   # a full sentence, never "Tref lo yng Nghwm Rhymni." alone (site check, 7 Dec 2026)
+            both = (f"{h1} {desc}" if h1.endswith(("?", "!", ".")) else f"{h1}: {desc}") if h1 and h1 not in desc else desc
+            longer = _lede_cy(cy) if len(both) < 50 else ""
+            desc = both if len(both) >= 50 or len(longer) < 50 else longer
         desc = tidy_desc(desc) if desc else None
         if name == "index.html":
             desc = ("Hanes Cymru o’r cofnodion gwreiddiol: y Brutiau, Nennius, Gildas a mwy, "

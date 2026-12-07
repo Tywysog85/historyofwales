@@ -458,7 +458,7 @@ LONG["cefnllys1262"] = dict(
         "Yna, ar gais gwŷr da Brycheiniog, aeth yno a derbyn gwrogaeth y wlad honno hefyd. Buan yr oedd holl arglwyddiaeth Brycheiniog wrth ei draed; hyd yn oed yn Ystrad Yw, ei chornel bellaf, chwifiai ei faner, nes bod ei ffin ychydig filltiroedd yn unig o’r Fenni.[[cite:b3g-brut-1262,b3g-lloyd-1262]]",
         "Galwodd y brenin, newydd ddod adref o Ffrainc ac mewn iechyd gwael, arglwyddi’r Mers i ymgynnull yn Llwydlo a Henffordd ym mis Chwefror 1263. Ddiwedd y mis hwnnw daeth byddin Gymreig dan arweiniad Gronw ab Ednyfed, distain Llywelyn, a thywysogion y de i lawr hyd y Fenni, lle safodd Peter de Montfort yn eu herbyn.[[cite:b3g-lloyd-1262]]",
         "## Cefnllys wedi hynny",
-        "Islaw bryn y castell tyfodd eglwys a thref fach. Roedd gan y fwrdeistref siarter marchnad erbyn 1297, ac yn 1304 roedd ganddi bump ar hugain o denantiaid a melin ar Ieithon. Dan Ddeddf Uno 1536 roedd yn un o bum bwrdeistref Sir Faesyfed a anfonai Aelod i’r Senedd gyda’i gilydd.[[cite:g70-heneb-cefnllys]] Heddiw dim ond gwrthgloddiau ei chastell sydd ar ben y bryn.[[cite:g70-heneb-cefnllys]]",
+        "Islaw bryn y castell tyfodd eglwys a thref fach. Roedd gan y fwrdeistref siarter marchnad erbyn 1297, ac yn 1304 roedd ganddi bump ar hugain o denantiaid a melin ar Ieithon. Dan Ddeddf Uno 1535 roedd yn un o bum bwrdeistref Sir Faesyfed a anfonai Aelod i’r Senedd gyda’i gilydd.[[cite:g70-heneb-cefnllys]] Heddiw dim ond gwrthgloddiau ei chastell sydd ar ben y bryn.[[cite:g70-heneb-cefnllys]]",
     ],
 )
 

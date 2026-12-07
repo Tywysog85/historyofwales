@@ -684,8 +684,8 @@ CITES["g07-iwa-constitution"] = dict(
           "Welsh legal system”, and the Laws in Wales Act 1542 tidied up the system it set up.",
           "Dywedodd y Llywydd, yr Arglwydd Dafydd Elis-Thomas, i gyfansoddiad cyntaf Cymru ddod i rym ar 3 Mawrth 1284: y Statutum "
           "Walliae, siarter a gyhoeddwyd gan Edward I wedi marw Llywelyn ap Gruffudd yng Nghilmeri ar 11 Rhagfyr 1282, a osododd "
-          "drefn lywodraethu unedig; diddymodd Deddf Cyfreithiau yng Nghymru 1536 yr hyn a oedd yn weddill o gyfundrefn gyfreithiol "
-          "arbennig Cymru, a thacluswyd y drefn honno gan Ddeddf 1543."),
+          "drefn lywodraethu unedig; diddymodd Deddf Cyfreithiau yng Nghymru 1535 yr hyn a oedd yn weddill o gyfundrefn gyfreithiol "
+          "arbennig Cymru, a thacluswyd y drefn honno gan Ddeddf 1542."),
     url="https://www.iwa.wales/agenda/2010/02/our-evolving-constitution/", lang="en")
 
 CITES["g07-dwb-gerald"] = _dwb(

@@ -188,8 +188,8 @@ def add(name, text, bi):
     order = {"person": 0, "town": 1, "place": 2}
     found.sort(key=lambda kv: order.get(kv[1][3], 3))
     chips = "".join(f'<a href="{h}">{bi(en, cy)}</a>' for h, (_, en, cy, _k) in found)
-    panel = (f'<aside class="mentions-box"><p class="eyebrow">{bi("People and Places in This Story", "Pobl a Lleoedd yn y Stori Hon")}</p>'
-             f'<p class="mentions-row">{chips}</p></aside>')
+    panel = (f'<div class="mentions-box" role="group" aria-label="People and places in this story"><p class="eyebrow">{bi("People and Places in This Story", "Pobl a Lleoedd yn y Stori Hon")}</p>'
+             f'<p class="mentions-row">{chips}</p></div>')
     i = _end_of_article(text, starts[-1].end())
     return text[:i] + panel + text[i:]
 

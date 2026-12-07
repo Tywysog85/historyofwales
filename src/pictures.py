@@ -399,7 +399,7 @@ _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
     # The Wealth of the West (src/lr_wealth_of_the_west.py): the Mold gold cape
-    "Mold cape British Museum img01.jpg": ("Photo: Andreas Praefcke", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Mold cape British Museum img01.jpg": ("Andreas Praefcke", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The Mold gold cape, about 1900–1600 BC, beaten from a single ingot of gold, in the British Museum", "Mantell aur yr Wyddgrug, tua 1900–1600 CC, wedi’i churo o un ingot o aur, yn yr Amgueddfa Brydeinig"),
     "St Michael and All Angels, Cascob - geograph.org.uk - 3013906.jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "St Michael and All Angels, Cascob, on the eastern edge of Radnor Forest", "Eglwys Mihangel a’r Holl Angylion, Casgob, ar ymyl ddwyreiniol Fforest Clud"),
     "Capel Soar-y-Mynydd, Ceredigion (geograph 2407910).jpg": ("Roger D Kidd", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Capel Soar-y-Mynydd, the chapel of 1822 on the bank of the Camddwr above Tregaron", "Capel Soar-y-Mynydd, capel 1822 ar lan y Camddwr uwchlaw Tregaron"),

@@ -2322,7 +2322,7 @@ LONG["town-monmouth"] = dict(rich=True, en=[
     "## Nelson and Charles Rolls",
     "Admiral Nelson is among the famous names linked with the town, and Charles Rolls, co-founder of the Rolls-Royce car firm, who grew up at the Hendre nearby, has his statue in Agincourt Square.[[cite:g09-ggat-wye011,g09-cadw-shirehall-mon]]",
 ], cy=[
-    "Credir mai Trefynwy, lle mae Gwy a Mynwy’n cwrdd, oedd y gaer Rufeinig Blestium. Sefydlodd William fitz Osbern ei chastell cyn 1071, a than Ddeddf Uno 1536 daeth Trefynwy’n dref sirol sir newydd Fynwy.[[cite:g09-ggat-wye011,g09-cadw-monmouthcastle]]",
+    "Credir mai Trefynwy, lle mae Gwy a Mynwy’n cwrdd, oedd y gaer Rufeinig Blestium. Sefydlodd William fitz Osbern ei chastell cyn 1071, a than Ddeddf Uno 1535 daeth Trefynwy’n dref sirol sir newydd Fynwy.[[cite:g09-ggat-wye011,g09-cadw-monmouthcastle]]",
     "|| Castell | cyn 1071[[cite:g09-ggat-wye011]]",
     "|| Porth Pont Mynwy | diwedd y 1200au[[cite:g09-cadw-monnow]]",
     "|| Neuadd y Sir | 1724[[cite:g09-bbc-shirehall]]",

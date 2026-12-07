@@ -119,9 +119,9 @@ PACKS = {
         words=["acts-of-union", "great-sessions", "welsh-bible", "circulating-schools", "shire"],
         acts=[[("Follow Harri Tudur’s march from Dale to Bosworth on a map, and draw the red dragon banner he carried.", "Dilynwch orymdaith Harri Tudur o Dale i Bosworth ar fap, a lluniwch faner y ddraig goch a gariodd."),
                ("Visit or look up Tŷ Mawr Wybrnant, where William Morgan was born. What would his home have been like?", "Ymwelwch â Thŷ Mawr Wybrnant, neu chwiliwch amdano, lle ganwyd William Morgan. Sut le fyddai ei gartref?")],
-              [("Make a timeline of the Welsh language from 1536 to 1588 to 1737. Mark the dangers and the rescues.", "Gwnewch linell amser o’r Gymraeg o 1536 i 1588 i 1737. Marciwch y peryglon a’r achubiaethau."),
+              [("Make a timeline of the Welsh language from 1535 to 1588 to 1737. Mark the dangers and the rescues.", "Gwnewch linell amser o’r Gymraeg o 1535 i 1588 i 1737. Marciwch y peryglon a’r achubiaethau."),
                ("Robert Recorde of Tenby invented the equals sign. Make a poster of Welsh inventors and firsts from this age.", "Dyfeisiodd Robert Recorde o Ddinbych-y-pysgod yr arwydd hafal. Gwnewch boster o ddyfeiswyr a phethau cyntaf Cymreig o’r oes hon.")],
-              [("Read the language clause of the 1536 Act. What did it say, what did it mean for ordinary people, and why did Welsh survive anyway?", "Darllenwch gymal iaith Deddf 1536. Beth oedd yn ei ddweud, beth oedd yn ei olygu i bobl gyffredin, a pham y goroesodd y Gymraeg er hynny?"),
+              [("Read the language clause of the 1535 Act. What did it say, what did it mean for ordinary people, and why did Welsh survive anyway?", "Darllenwch gymal iaith Deddf 1535. Beth oedd yn ei ddweud, beth oedd yn ei olygu i bobl gyffredin, a pham y goroesodd y Gymraeg er hynny?"),
                ("Was Harri Tudur’s victory good for Wales? Weigh up the evidence on both sides.", "A oedd buddugoliaeth Harri Tudur yn dda i Gymru? Pwyswch a mesurwch y dystiolaeth o’r ddwy ochr.")]],
         doc="union"),
     "industrial": dict(

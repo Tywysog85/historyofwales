@@ -287,8 +287,8 @@ CITES["g83-herald-dewi"] = dict(short=("Herald.Wales: St David’s Festival", "H
 
 CITES["g83-hop-1536"] = dict(short=("History of Parliament: St David’s Day", "History of Parliament: Gŵyl Dewi"), t="St. David’s Day: Parliament and the Welsh Language (Part One)",
     by=("Stephen Roberts, The History of Parliament blog, 1 March 2018", "Stephen Roberts, blog The History of Parliament, 1 Mawrth 2018"),
-    note=("The statute of 1536 set out to impose on Wales the knowledge of English laws and to ‘extirpe’ all Welsh usages and customs that differed from the English: the annexation of Wales to England, English law and English tenures of property, new counties, and English as the language of the law courts.",
-          "Amcan statud 1536 oedd gosod ar Gymru wybodaeth o gyfreithiau Lloegr a ‘diwreiddio’ pob arfer a defod Gymreig a oedd yn wahanol i rai Lloegr: uno Cymru â Lloegr, cyfraith Lloegr a deiliadaeth tir Lloegr, siroedd newydd, a’r Saesneg yn iaith y llysoedd."),
+    note=("The statute of 1535 set out to impose on Wales the knowledge of English laws and to ‘extirpe’ all Welsh usages and customs that differed from the English: the annexation of Wales to England, English law and English tenures of property, new counties, and English as the language of the law courts.",
+          "Amcan statud 1535 oedd gosod ar Gymru wybodaeth o gyfreithiau Lloegr a ‘diwreiddio’ pob arfer a defod Gymreig a oedd yn wahanol i rai Lloegr: uno Cymru â Lloegr, cyfraith Lloegr a deiliadaeth tir Lloegr, siroedd newydd, a’r Saesneg yn iaith y llysoedd."),
     url="https://historyofparliament.com/2018/03/01/st-davids-day-parliament-and-the-welsh-language-part-one/", lang="en")
 
 CITES["g83-dwb-madog"] = dict(short=("DWB: Madog ap Gwallter", "Y Bywgraffiadur: Madog ap Gwallter"), t="MADOG ap GWALLTER, friar, a religious poet",

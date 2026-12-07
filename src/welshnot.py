@@ -5,7 +5,7 @@
 # no Act of Parliament ever ordered the Welsh Not (teachers used it, under a system that treated Welsh as a barrier), and
 # the Blue Books quote is Symons's, not Johnson's. Nothing negative about Welsh figures (EDITORIAL.md).
 # Sources checked November 2026:
-# - 1536 Act: preamble words as quoted by the History of Parliament Trust ("St David's Day: Parliament and the Welsh
+# - 1535 Act: preamble words as quoted by the History of Parliament Trust ("St David's Day: Parliament and the Welsh
 #   Language", 2018) and Wikipedia ("utterly to extirp ..."); legislation.gov.uk shows 27 Hen. 8 c. 26 repealed
 #   21.12.1993 by the Welsh Language Act 1993 (c. 38). The Welsh Courts Act 1942 repealed its English-only courts clause.
 # - Blue Books: commissioners Lingen, Symons, Johnson (National Library of Wales); "vast drawback" is in J. C. Symons's
@@ -66,7 +66,7 @@ STORY = dict(id="welsh-not", era="industrial", art="book", mins=18, figs=FIGS,
   sumCy="Am bedwar can mlynedd trin y Gymraeg fel rhywbeth i gael gwared arno a wnaeth y rhai a lywodraethai Gymru o Lundain. Caeodd Deddf Seneddol hi allan o’r llysoedd, galwodd adroddiad gan y llywodraeth hi’n ‘anfantais enfawr’, a chrogodd ysgolion flocyn o bren am yddfau plant a’i siaradai. Gwrthododd Cymru ei gollwng.",
   pEn=[
    "For four hundred years the men who governed Wales from London treated the Welsh language as something to be got rid of. An Act of Parliament shut it out of the courts and out of public office. A government report called it a barrier to progress. Schools hung a block of wood round the necks of children who spoke it. And yet, today, Welsh is spoken in the homes, schools, courts and Senedd of Wales, and it is the official language of the land. This is the story of how they tried to wipe out our language, and how the people of Wales refused to let it go.",
-   "|| 1536 | Henry VIII’s Act of Union bars anyone who uses Welsh from public office unless they use English",
+   "|| 1535 | Henry VIII’s Act of Union bars anyone who uses Welsh from public office unless they use English",
    "|| 1847 | The Blue Books call Welsh ‘a vast drawback to Wales’",
    "|| About 1800 to 1900 | The Welsh Not is hung round children’s necks in schools",
    "|| 1870 | The Elementary Education Act establishes school boards to provide schools where there are too few places",
@@ -81,8 +81,8 @@ STORY = dict(id="welsh-not", era="industrial", art="book", mins=18, figs=FIGS,
    "|| 2011 | The Welsh Language Measure: ‘The Welsh language has official status in Wales’",
    "## The first language of Britain",
    "Welsh was here first. It grew out of Brittonic, the language of the ancient Britons, spoken across this island long before English came over the North Sea. Aneirin and Taliesin sang in it in the sixth century. When Hywel Dda gathered the lawmen of Wales at Whitland in the tenth century, as Welsh tradition tells, it was the law of Wales in Welsh that they set in order. The princes held their courts in it, the poets praised them in it, and the monks wrote the chronicles of the nation in it. For a thousand years it was the language of a whole people, from the prince’s hall to the shepherd’s hut.",
-   "## 1536: ‘utterly to extirp’",
-   "When Harri Tudur, a Welshman, took the crown at Bosworth in 1485, many in Wales hoped that their day had come. His son, Henry VIII, had other plans. In 1536 Parliament passed the Act that later generations called the Act of Union, which joined Wales to England in law. Its opening words did not hide what London thought of the Welsh tongue. The people of Wales, it said,",
+   "## 1535: ‘utterly to extirp’",
+   "When Harri Tudur, a Welshman, took the crown at Bosworth in 1485, many in Wales hoped that their day had come. His son, Henry VIII, had other plans. In 1535 Parliament passed the Act that later generations called the Act of Union, which joined Wales to England in law. Its opening words did not hide what London thought of the Welsh tongue. The people of Wales, it said,",
    "> have and do daily use a speech nothing like nor consonant to the natural mother tongue used within this realm. | Laws in Wales Act (27 Henry VIII, c. 26), the preamble, as quoted by the History of Parliament Trust",
    "The King meant, the Act went on, ‘utterly to extirp all and singular the sinister usages and customs’ that set Wales apart. To extirp is to pull up by the roots. Then came the language clause. Every court in Wales was to be held in English, and:",
    "> No person or persons that use the Welsh speech or language shall have or enjoy any manner office or fees within this realm of England, Wales, or other the King’s dominion, upon pain of forfeiting the same offices or fees, unless he or they use and exercise the English speech or language. | Laws in Wales Act (27 Henry VIII, c. 26), the language clause",
@@ -144,7 +144,7 @@ STORY = dict(id="welsh-not", era="industrial", art="book", mins=18, figs=FIGS,
   ],
   pCy=[
    "Am bedwar can mlynedd trin y Gymraeg fel rhywbeth i gael gwared arno a wnaeth y rhai a lywodraethai Gymru o Lundain. Caeodd Deddf Seneddol hi allan o’r llysoedd ac o swyddi cyhoeddus. Galwodd adroddiad gan y llywodraeth hi’n rhwystr i gynnydd. Crogodd ysgolion flocyn o bren am yddfau’r plant a’i siaradai. Ac eto, heddiw, siaredir Cymraeg yng nghartrefi, ysgolion, llysoedd a Senedd Cymru, ac mae’n iaith swyddogol y wlad. Dyma hanes sut y ceisiwyd difa ein hiaith, a sut y gwrthododd pobl Cymru ei gollwng.",
-   "|| 1536 | Deddf Uno Harri VIII yn gwahardd unrhyw un sy’n defnyddio’r Gymraeg rhag dal swydd gyhoeddus oni bai ei fod yn defnyddio’r Saesneg",
+   "|| 1535 | Deddf Uno Harri VIII yn gwahardd unrhyw un sy’n defnyddio’r Gymraeg rhag dal swydd gyhoeddus oni bai ei fod yn defnyddio’r Saesneg",
    "|| 1847 | Y Llyfrau Gleision yn galw’r Gymraeg yn ‘anfantais enfawr i Gymru’",
    "|| Tua 1800 hyd 1900 | Y Welsh Not yn cael ei grogi am yddfau plant yn yr ysgolion",
    "|| 1870 | Y Ddeddf Addysg Elfennol yn sefydlu byrddau ysgol i ddarparu ysgolion lle nad oes digon o leoedd",
@@ -159,8 +159,8 @@ STORY = dict(id="welsh-not", era="industrial", art="book", mins=18, figs=FIGS,
    "|| 2011 | Mesur y Gymraeg: ‘Mae statws swyddogol i’r Gymraeg yng Nghymru’",
    "## Iaith gyntaf Prydain",
    "Y Gymraeg oedd yma gyntaf. Tyfodd o’r Frythoneg, iaith yr hen Frythoniaid, a siaredid ar draws yr ynys hon ymhell cyn i’r Saesneg ddod dros Fôr y Gogledd. Canodd Aneirin a Thaliesin ynddi yn y chweched ganrif. Pan gasglodd Hywel Dda gyfreithiau Cymru yn Hendy-gwyn yn y ddegfed ganrif, yn Gymraeg y cofnodwyd cyfraith y wlad. Ynddi y cynhaliai’r tywysogion eu llysoedd, ynddi y canai’r beirdd eu clod, ac ynddi yr ysgrifennai’r mynaich gronicl y genedl. Am fil o flynyddoedd hi oedd iaith pobl gyfan, o neuadd y tywysog i fwthyn y bugail.",
-   "## 1536: ‘diwreiddio’n llwyr’",
-   "Pan gipiodd Harri Tudur, Cymro, y goron ar faes Bosworth yn 1485, credai llawer yng Nghymru fod eu dydd wedi dod. Roedd gan ei fab, Harri VIII, gynlluniau eraill. Yn 1536 pasiodd y Senedd y Ddeddf a alwyd yn ddiweddarach yn Ddeddf Uno, a unodd Gymru â Lloegr yn y gyfraith. Nid oedd ei geiriau agoriadol yn cuddio barn Llundain am y Gymraeg. Roedd pobl Cymru, meddai,",
+   "## 1535: ‘diwreiddio’n llwyr’",
+   "Pan gipiodd Harri Tudur, Cymro, y goron ar faes Bosworth yn 1485, credai llawer yng Nghymru fod eu dydd wedi dod. Roedd gan ei fab, Harri VIII, gynlluniau eraill. Yn 1535 pasiodd y Senedd y Ddeddf a alwyd yn ddiweddarach yn Ddeddf Uno, a unodd Gymru â Lloegr yn y gyfraith. Nid oedd ei geiriau agoriadol yn cuddio barn Llundain am y Gymraeg. Roedd pobl Cymru, meddai,",
    "> yn arfer, ac yn arfer beunydd, iaith nad yw’n debyg nac yn gydnaws â’r famiaith naturiol a ddefnyddir yn y deyrnas hon. | Deddf Cyfreithiau yng Nghymru (27 Harri VIII, p. 26), y rhaglith, fel y’i dyfynnir gan Ymddiriedolaeth Hanes y Senedd (cyfieithiad)",
    "Bwriad y Brenin, meddai’r Ddeddf wedyn, oedd ‘diwreiddio’n llwyr’ (utterly to extirp) bob un o’r ‘arferion a’r defodau sinistr’ a osodai Gymru ar wahân. Yna daeth y cymal iaith. Roedd pob llys yng Nghymru i’w gynnal yn Saesneg, ac:",
    "> ni chaiff unrhyw berson neu bersonau sy’n defnyddio’r iaith Gymraeg ddal na mwynhau unrhyw fath o swydd na thâl o fewn teyrnas Lloegr, Cymru, nac arglwyddiaethau eraill y Brenin, dan gosb o golli’r swyddi a’r taliadau hynny, oni bai ei fod ef neu hwy’n defnyddio ac yn arfer yr iaith Saesneg. | Deddf Cyfreithiau yng Nghymru (27 Harri VIII, p. 26), y cymal iaith (cyfieithiad)",

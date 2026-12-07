@@ -17,8 +17,8 @@ CITES["g19-slra-1887"] = dict(short=("Statute Law Revision Act 1887", "Deddf Diw
 
 CITES["g19-cadw-rhuddlan-2017"] = dict(short=("Cadw", "Cadw"), t="Rhuddlan Castle (Cadw visitor page, as archived in 2017)",
     by=("Cadw, Welsh Government, archived by the Internet Archive", "Cadw, Llywodraeth Cymru, wedi’i archifo gan yr Internet Archive"),
-    note=("Edward I needed access to the sea to keep the castle supplied, so he diverted the River Clwyd for over 2 miles to give a deep-water channel for ships; the Statute of Rhuddlan (1284) set up a new system of English government over much of Wales, a settlement that lasted until the Act of Union in 1536.",
-          "Roedd ar Edward I angen mynediad i’r môr i gyflenwi’r castell, felly dargyfeiriodd afon Clwyd am dros 2 filltir i roi sianel ddofn i longau; sefydlodd Statud Rhuddlan (1284) drefn newydd o lywodraeth Seisnig dros lawer o Gymru, trefn a barhaodd hyd y Ddeddf Uno yn 1536."),
+    note=("Edward I needed access to the sea to keep the castle supplied, so he diverted the River Clwyd for over 2 miles to give a deep-water channel for ships; the Statute of Rhuddlan (1284) set up a new system of English government over much of Wales, a settlement that lasted until the Act of Union in 1535.",
+          "Roedd ar Edward I angen mynediad i’r môr i gyflenwi’r castell, felly dargyfeiriodd afon Clwyd am dros 2 filltir i roi sianel ddofn i longau; sefydlodd Statud Rhuddlan (1284) drefn newydd o lywodraeth Seisnig dros lawer o Gymru, trefn a barhaodd hyd y Ddeddf Uno yn 1535."),
     url="https://web.archive.org/web/20170503052319/http://cadw.gov.wales/daysout/rhuddlancastle/?lang=en", lang="en")
 
 CITES["g19-coflein-dinasbran"] = dict(short=("Coflein", "Coflein"), t="Castell Dinas Bran (NPRN 307064)",

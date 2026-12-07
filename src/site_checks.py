@@ -8,10 +8,14 @@ stop():  problems that must never go live (build.py stops):
   - the offline helper (sw.js) storing copies without event.waitUntil;
   - a share or copy whose failure is swallowed with no message;
   - a library part that promises the English beside the Welsh but has no English column (twelfth check, 27 Nov 2026);
-  - a library book or part missing from search.json (search_missing(), twelfth check).
+  - a library book or part missing from search.json (search_missing(), twelfth check);
+  - a picture (<img>/<source>) that loads from Wikimedia instead of the site's own copy (site check, 7 Dec 2026);
+  - a new search title over 65 characters or description under 50 (seo_lengths(); older ones in src/seo_lengths_known.txt).
 warn():  worth a look, printed only: pages whose recording has a different number of sections from the page.
 """
-import datetime, json, os, re, subprocess
+import datetime, json, os, re, subprocess, urllib.parse
+
+WIKIMEDIA_IMG = re.compile(r'<(?:img|source)\b[^>]*?\b(?:src|srcset)="(?:https?:)?//(?:upload|commons)\.wikimedia\.org/(?:wiki/Special:FilePath/|wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/)([^"?/\s]+)')
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(HERE, "static")
@@ -36,6 +40,35 @@ def _daily_changed(today):
 SHARE_CY = re.compile(r"Darllenwch fwy[^<\"]{0,12}https://historyofwales\.cymru/(?!cy/)[^\s\"<]*")
 
 
+TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S)
+DESC_RE = re.compile(r'<meta name="description" content="([^"]*)"')
+
+
+def seo_lengths(pages, limit_title=65, min_desc=50):
+    import html as H
+    known_path = os.path.join(HERE, "seo_lengths_known.txt")
+    known = {l.split("\t")[0].strip() for l in open(known_path, encoding="utf-8") if l.strip() and not l.startswith("#")} if os.path.exists(known_path) else set()
+    bad, found = [], []
+    for name, page in pages.items():
+        if not (isinstance(page, str) and name.endswith(".html") and "<main" in page) or 'content="noindex' in page[:6000]:
+            continue
+        head = page[:page.find("</head>")] if "</head>" in page else page[:8000]
+        t, d = TITLE_RE.search(head), DESC_RE.search(head)
+        t = H.unescape(t.group(1)).strip() if t else ""
+        d = H.unescape(d.group(1)).strip() if d else None
+        if len(t) > limit_title:
+            found.append(f"{name}#title\t{len(t)}\t{t}")
+        if d is not None and len(d) < min_desc:
+            found.append(f"{name}#desc\t{len(d)}\t{d}")
+    open(os.path.join(os.path.dirname(HERE), "tools", "seo_lengths_found.txt"), "w", encoding="utf-8").write("\n".join(sorted(found)) + "\n")
+    for f in found:
+        key = f.split("\t")[0]
+        if key not in known:
+            n, what = f.split("\t")[1], ("title over 65 characters" if key.endswith("#title") else "description under 50 characters")
+            bad.append(f"{key.split('#')[0]}: search {what} ({n}): {f.split(chr(9))[2][:90]}")
+    return bad
+
+
 def stop(pages, today=None):
     bad = _daily_changed(today or datetime.date.today())
     for name, html in pages.items():
@@ -48,6 +81,21 @@ def stop(pages, today=None):
             head = html[:html.find("</h1>") + 600] if "</h1>" in html else html[:4000]
             if re.search(r"beside the English|wrth ochr y Saesneg", head):
                 bad.append(f"{name}: promises the English beside the Welsh, but no English is given")
+    # no picture loads from Wikimedia (site check, 7 Dec 2026: 12 pictures on 134 pages, the home page among them). Each one
+    # is kept on the site by tools/fetch_photos.py; the names still wanted are saved in tools/photos_wanted.txt for it.
+    wm, wm_pages = set(), {}
+    for name, html in pages.items():
+        if isinstance(html, str) and name.endswith(".html"):
+            for m in WIKIMEDIA_IMG.finditer(html):
+                f = urllib.parse.unquote(m.group(1)).replace("_", " ")
+                wm.add(f); wm_pages.setdefault(f, name)
+    if wm:
+        open(os.path.join(os.path.dirname(HERE), "tools", "photos_wanted.txt"), "w", encoding="utf-8").write("\n".join(sorted(wm)) + "\n")
+        for f in sorted(wm):
+            bad.append(f"{wm_pages[f]}: picture loads from Wikimedia ({f}); run python3 tools/fetch_photos.py to keep it on the site")
+    # search titles at most 65 characters and descriptions at least 50 (site check, 7 Dec 2026; Ifan: "so these can't creep
+    # back"). Pages already over are listed in src/seo_lengths_known.txt until they are mended; any new one stops the build.
+    bad += seo_lengths(pages)
     # every real page ships its footer and its scripts (27 Nov 2026: a comment in app_page swallowed them, and the
     # timeline, quiz, People list and map went live with dead search boxes and buttons)
     for name, html in pages.items():

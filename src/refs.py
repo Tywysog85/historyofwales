@@ -539,7 +539,7 @@ REFS = {
         YLF.MADOG_CHILDREN]),
 
     "welsh-not": dict(dwb=["om-edwards", "saunders-lewis", "henry-richard", "ifan-ab-owen-edwards", "gwynfor-evans", "lewis-valentine"], items=[
-        (P, "Parliament of England", "An Acte for Lawes & Justice to be ministred in Wales in like fourme as it is in this Realme (27 Henry VIII, c. 26)", "1536; repealed by the Welsh Language Act 1993",
+        (P, "Parliament of England", "An Acte for Lawes & Justice to be ministred in Wales in like fourme as it is in this Realme (27 Henry VIII, c. 26)", "1535; repealed by the Welsh Language Act 1993",
          "The ‘Act of Union’, with the language clause that shut Welsh out of the courts and public office.",
          "Y ‘Ddeddf Uno’, gyda’r cymal iaith a gaeodd y Gymraeg allan o’r llysoedd a swyddi cyhoeddus.", "https://www.legislation.gov.uk/aep/Hen8/27/26/contents"),
         (P, "R. R. W. Lingen, J. C. Symons and H. R. Vaughan Johnson", "Reports of the Commissioners of Inquiry into the State of Education in Wales", "London, 1847",
@@ -575,8 +575,8 @@ REFS = {
          "Hanes byr a chlir y Gymraeg o’r Frythoneg hyd heddiw."),
         LAND_OF_MY_FATHERS,
         (W, "History of Parliament Trust", "St David’s Day: Parliament and the Welsh Language", "2018",
-         "Parliament and Welsh from the 1536 Act onwards.",
-         "Y Senedd a’r Gymraeg o Ddeddf 1536 ymlaen.", "https://historyofparliament.com/2018/03/01/st-davids-day-parliament-and-the-welsh-language-part-one/"),
+         "Parliament and Welsh from the 1535 Act onwards.",
+         "Y Senedd a’r Gymraeg o Ddeddf 1535 ymlaen.", "https://historyofparliament.com/2018/03/01/st-davids-day-parliament-and-the-welsh-language-part-one/"),
         (W, "National Library of Wales", "The Blue Books reports", "online exhibition",
          "The library’s page on the 1847 reports and the anger they caused.",
          "Tudalen y Llyfrgell Genedlaethol ar adroddiadau 1847 a’r dicter a achoswyd.", "https://www.library.wales/discover-learn/digital-exhibitions/books/the-blue-books-reports")]),
