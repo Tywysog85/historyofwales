@@ -78,7 +78,7 @@ def is_new(kind, i, ids=None):
 def save():
     """Write added.json if this build met new items. Returns the new items, for the build to report."""
     if _changed:
-        with open(PATH, "w", encoding="utf-8") as f:
+        with open(PATH, "w", encoding="utf-8", newline="\n") as f:
             json.dump(DATA, f, ensure_ascii=False, indent=1, sort_keys=True)
             f.write("\n")
     return list(_changed)

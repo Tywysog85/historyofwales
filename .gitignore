@@ -25,3 +25,7 @@ package-lock.json
 worker/.dev.vars
 _cards/
 listen_out_saved/
+
+# made by the build (src/site_checks.py), never committed: a changed copy on the PC stops its git pull (7 Dec 2026)
+tools/photos_wanted.txt
+tools/seo_lengths_found.txt
