@@ -3088,7 +3088,7 @@ def story_page(x, i):
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
             # the next article carries on the same subject, not the next in the list (outside navigation review, Ifan 28 Nov 2026, item 14)
-            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn solid" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
+            + section(f'<div class="pager"><a class="btn" href="stories.html">← {bi("All long reads", "Pob erthygl")}</a><a class="btn pg-next" href="story-{nxt["id"]}.html"><small class="pg-why">{bi("Next on this subject", "Nesaf ar y pwnc hwn")}</small> {bi(nxt["en"], nxt["cy"])} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": x["en"], "description": x["sumEn"], "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     if x.get("about"):  # the subjects a long read is about, for search engines (STORY about=[...])
         ld["about"] = [{"@type": "Thing", "name": n} for n in x["about"]]
