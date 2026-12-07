@@ -80,10 +80,10 @@ LONG = {
     "Heddiw mae’r dref yn enwog am ei chystadlaethau rhyfedd ei hun, o’r ras Dyn yn erbyn Ceffyl, a redwyd gyntaf yn 1980, i Bencampwriaethau Snorclo Cors y Byd.",
  ]),
  "town-llangammarch-wells": dict(era="tudor", en=[
-    "Llangammarch Wells stands where the river Camarch runs into the Irfon, under the northern edge of Mynydd Epynt, and its old church of Saint Cadmarch gave the village its name.",
+    "Llangammarch Wells stands where the river Camarch runs into the Irfon, under the northern edge of Mynydd Epynt; its name means the church on the Camarch, and the parish church is dedicated to Saint Cadmarch.",
     "John Penry, the Welsh martyr of 1593, was born at the farm of Cefn Brith on the slope above, and the barium spring made the village a spa in the age of the railway.",
  ], cy=[
-    "Saif Llangamarch lle mae afon Camarch yn llifo i’r Irfon, dan ymyl ogleddol Mynydd Epynt, a’i hen eglwys i Sant Cadmarch a roddodd ei enw i’r pentref.",
+    "Saif Llangamarch lle mae afon Camarch yn llifo i’r Irfon, dan ymyl ogleddol Mynydd Epynt; ystyr yr enw yw’r llan ar y Camarch, ac mae eglwys y plwyf wedi’i chysegru i Sant Cadmarch.",
     "Ganwyd John Penry, merthyr Cymreig 1593, yn fferm Cefn Brith ar y llethr uwchlaw, a gwnaeth y ffynnon fariwm y pentref yn sba yn oes y rheilffordd.",
  ]),
  "town-llanrhaeadr-ym-mochnant": dict(era="tudor", en=[
