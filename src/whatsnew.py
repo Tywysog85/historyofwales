@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Fourteen More Told in Full: Mary Jones’s Walk, Tynged yr Iaith, Merfyn Frych and the Battle of Chester", "Pedwar ar Ddeg Arall yn Llawn: Taith Mary Jones, Tynged yr Iaith, Merfyn Frych a Brwydr Caer",
+     "Mary Jones’s walk to Bala for a Bible; Saunders Lewis’s Tynged yr Iaith; Gwynfor and the fight for S4C; Liverpool’s apology for Tryweryn; Keir Hardie at Merthyr; the Battle of Chester; Henry II turned back; Maelgwn and the yellow plague; Merfyn Frych; the peoples of Wales; Pontcysyllte opens; Saint Deiniol of Bangor; and Eliwlod and Luned from the old stories.",
+     "Taith Mary Jones i’r Bala am Feibl; Tynged yr Iaith Saunders Lewis; Gwynfor a’r frwydr dros S4C; ymddiheuriad Lerpwl am Dryweryn; Keir Hardie ym Merthyr; Brwydr Caer; troi Harri II yn ôl; Maelgwn a’r Fad Felen; Merfyn Frych; pobloedd Cymru; agor Pontcysyllte; Sant Deiniol o Fangor; ac Eliwlod a Luned o’r hen straeon.",
+     "event-mary-joness-walk.html"),
     ("2026-12-07", "The Grand Slam Years, the Welsh in Flanders, Bishop William Lloyd, the Truck System and B. L. Coombes", "Blynyddoedd y Gamp Lawn, y Cymry yn Fflandrys, yr Esgob William Lloyd, y System Dryc a B. L. Coombes",
      "Five new long reads in English and Cymraeg: Wales rugby in the 1970s, the Welsh archers and spearmen in Flanders in 1297, Bishop William Lloyd of St Asaph and the Revolution of 1688, the truck system at the ironworks, and B. L. Coombes, the miner who wrote These Poor Hands; with longer pages on Barry John, Gareth Edwards, JPR Williams, the Welsh Rugby Union, Dylan Thomas, Vernon Watkins and Gillian Clarke.",
      "Pum erthygl newydd yn Saesneg a Chymraeg: rygbi Cymru yn y 1970au, saethwyr a gwaywffonwyr Cymru yn Fflandrys ym 1297, yr Esgob William Lloyd o Lanelwy a Chwyldro 1688, y system dryc yn y gweithfeydd haearn, a B. L. Coombes, y glöwr a ysgrifennodd These Poor Hands; gyda thudalennau hwy ar Barry John, Gareth Edwards, JPR Williams, Undeb Rygbi Cymru, Dylan Thomas, Vernon Watkins a Gillian Clarke.",
