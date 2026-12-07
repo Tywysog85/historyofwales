@@ -1267,3 +1267,19 @@ T.update(T23); D.update(D23)
 T24 = {"event-tinopolis.html": "Tinopolis: How Llanelli Became Tinplate Capital of the World",
        "event-the-national-eisteddfod.html": "The National Eisteddfod: Wales’s Great Festival Since 1861"}
 T.update(T24)
+# Titles Ifan approved 6 Dec 2026 (Bing and Search Console searches)
+T25 = {"person-roald-dahl.html": "Roald Dahl in Llandaff: His Cardiff Childhood and Wales",
+       "person-arthur-prince-of-wales.html": "Arthur, Prince of Wales (1486–1502): The Tudor Heir at Ludlow",
+       "place-beaumaris.html": "Beaumaris Castle History: Edward I’s Last Castle in Wales",
+       "place-pentreifan.html": "Pentre Ifan: The Great Stone Tomb of the Preseli Hills",
+       "story-cromwell-welsh-roots.html": "Oliver Cromwell’s Welsh Roots: Morgan Williams of Glamorgan",
+       "symbols.html": "Welsh Symbols and Emblems",
+       "timeline.html": "History of Wales Timeline: 230,000 BC to Today",
+       "battle-grosmont-1405.html": "The Battle of Grosmont, 1405: Glyndŵr’s Rising in Gwent",
+       "battle-pencader.html": "The Battle of Pencader, 1041",
+       "town-pencader.html": "Pencader: The Old Man of Pencader and Its Village",
+       "event-owain-glyndwr-at-carreg-cennen.html": "Owain Glyndŵr at Carreg Cennen Castle, 1403",
+       "place-narberth-castle.html": "Narberth Castle: Arberth of the Mabinogi",
+       "town-narberth.html": "Narberth (Arberth): Court of Pwyll in the Mabinogi"}
+D25 = {"person-alfred-russel-wallace.html": "What did Alfred Russel Wallace discover? Evolution by natural selection, found on his own and read beside Darwin in 1858, and the Wallace Line. Born at Usk."}
+T.update(T25); D.update(D25)
