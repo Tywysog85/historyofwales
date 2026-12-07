@@ -2483,6 +2483,14 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-05|person-john-williams-ab-ithel.html': ['people/john-williams-ab-ithel', 'people/w-llewelyn-williams'],
+    '2026-12-05|local-stories.html': ['long-reads/abergwesyn', 'long-reads/llanafan-fawr', 'long-reads/erwood'],
+    '2026-12-04|local-stories.html': ['long-reads/epynt-inns', 'long-reads/llanwrtyd-wells', 'long-reads/valleys-to-the-wells'],
+    '2026-12-04|person-maria-jane-williams.html': ['people/dewi-wyn-o-eifion', 'people/eben-fardd', 'people/ieuan-glan-geirionydd', 'people/gwilym-hiraethog', 'people/taliesin-ab-iolo', 'people/maria-jane-williams', 'places/aberdulais-tin-works', 'places/nant-gwrtheyrn', 'places/plas-newydd-llangollen'],
+    '2026-12-03|person-thomas-johnes.html': ['people/thomas-johnes', 'people/thomas-coke', 'people/john-elias', 'people/jac-glan-y-gors', 'people/gwallter-mechain', 'people/joseph-harris-gomer', 'people/dafydd-ddu-eryri', 'people/robert-ap-gwilym-ddu', 'places/caer-gai', 'places/bersham-ironworks', 'places/rhondda-heritage-park', 'places/pontypridd-old-bridge'],
+    '2026-12-01|person-manic-street-preachers.html': ['people/manic-street-preachers', 'people/stereophonics', 'people/shakin-stevens', 'people/bronwen-lewis'],
+    "2026-12-07|story-hywel.html": ['long-reads/second-war', 'long-reads/war-in-the-valleys', 'long-reads/home-front-wales', 'long-reads/wales-at-war', 'long-reads/welsh-revival', 'long-reads/unconquered', 'long-reads/firsts', 'long-reads/lucius', 'long-reads/nest', 'long-reads/wilson-blackett', 'long-reads/writers', 'long-reads/coelbren', 'long-reads/hywel', 'long-reads/crymych-fort'],
+    "2026-12-07|person-thomas-stephens.html": ["people/thomas-stephens", "people/ieuan-gwyllt", "people/talhaiarn", "people/allen-raine", "people/abraham-matthews", "people/david-jones-madagascar", "people/griffith-john", "people/timothy-richard", "people/d-a-thomas", "people/john-viriamu-jones", "people/henry-jones", "people/margaret-lloyd-george", "places/bodowyr-chambered-tomb", "places/presaddfed-chambered-tomb", "places/din-dryfol-chambered-tomb", "places/ty-newydd-chambered-tomb"],
     "story-grand-slam-years-1970s.html": ['long-reads/grand-slam-years-1970s', 'long-reads/welsh-in-flanders-1297', 'long-reads/revolution-1688-william-lloyd', 'long-reads/truck-system', 'long-reads/b-l-coombes', 'people/barry-john', 'people/gareth-edwards', 'people/jpr-williams', 'people/dylan-thomas', 'people/vernon-watkins', 'people/gillian-clarke', 'events/the-welsh-rugby-union'],
     # every page a batch line names, so each can be reached (outside review, 7 Dec 2026, items 8 and 9)
     "2026-12-07|event-owain-gwynedd.html": ['events/owain-gwynedd', 'events/padarn-at-llanbadarn-fawr', 'events/patrick-goes-to-ireland', 'events/pelagius', 'events/rome-lets-go', 'events/tewdrig-at-tintern', 'events/the-axe-factory-at-graig-lwyd', 'events/the-bishops-palace-at-st-davids', 'events/revenge-for-rhodri', 'events/pembroke-dock', 'events/plaid-cymru-leads-wales', 'events/pontcysyllte-world-heritage'],
@@ -2617,3 +2625,41 @@ GROUPS = {
     "legend-blodeuwedd.html": ['battles/st-fagans', 'books/chirk', 'books/peniarth-16', 'events/dafydd-prince-of-wales', 'events/escape-from-tenby', 'events/free-prescriptions', 'events/geralds-journey', 'events/john-jenkins-sentenced', 'events/nests-sons-sail-for-ireland', 'events/newport-and-rebecca', 'events/pembroke-dock', 'events/prince-of-wales', 'events/the-abbey-works', 'events/the-fortress-at-caerleon', 'events/the-menai-bridge', 'events/the-ricemarch-psalter', 'events/the-songs-of-heledd', 'kings/gwy-a-hafren', 'legends/blodeuwedd', 'people/cynfelyn', 'people/tom-parry-jones', 'saints/ceredigion', 'towns/llanfihangel-crucorney', 'towns/mountain-ash', 'towns/rhyl', 'towns/st-asaph', 'towns/st-clears', 'towns/st-donats', 'trails/saints', 'trails/sport'],
     "legend-gelert.html": ['trails/castles', 'trails/kings', 'books/aneirin', 'books/brut-brenhinedd', 'legends/gelert', 'legends/afanc', 'kings/deheubarth', 'kings/meirionnydd', 'kings/efrog', 'events/tonypandy-riots', 'battles/dyfed-raided', 'battles/abergavenny', 'towns/holt', 'towns/trawsfynydd', 'towns/aberdaron', 'towns/kenfig', 'towns/saundersfoot', 'places/ewloe', 'people/gwyn-thomas', 'people/ray-milland', 'people/rob-brydon', 'people/terry-matthews', 'people/mark-williams-snooker', 'events/the-methodist-revival', 'events/silex-scintillans', 'events/the-swansea-blitz', 'events/the-tywyn-stone', 'events/the-laws-in-wales-acts', 'events/the-senedd-building-opens', 'events/wales-women-at-the-euros'],
 }
+
+# Grow batches ("Eight More Told in Full"): the list under the line is read from the batch's own src/woven_*.py files, so it
+# always holds every page the batch really grew (outside review, 7 Dec 2026 afternoon, item 6). Key: "date|link", as in
+# GROUPS; value: the batch's woven module names. A dated line whose title starts with a count ("Eight More ...") must have
+# a list here or in GROUPS, or the build stops (src/audit_checks.py).
+WOVEN_BATCHES = {
+    "2026-12-07|place-llancarfan.html": ("woven_n21", "woven_n22"),
+    "2026-12-07|place-margam.html": ("woven_n19", "woven_n20"),
+    "2026-12-07|place-ybala.html": ("woven_n17", "woven_n18"),
+    "2026-12-07|place-fishguard.html": ("woven_n15", "woven_n16"),
+    "2026-12-07|legend-pwyll.html": ("woven_n11", "woven_n13"),
+    "2026-12-07|legend-macsen.html": ("woven_n08", "woven_n12", "woven_n14"),
+    "2026-12-07|legend-cantre.html": ("woven_n07", "woven_n09", "woven_n10"),
+    "2026-12-07|event-mary-joness-walk.html": ("woven_n04", "woven_n05", "woven_n06"),
+    "2026-12-07|event-tryweryn.html": ("woven_n01", "woven_n02", "woven_n03"),
+    "2026-12-07|event-the-siege-of-harlech.html": ("woven_g8a", "woven_g8b", "woven_g8c"),
+    "2026-12-07|event-the-four-branches-are-written.html": ("woven_g7a", "woven_g7b", "woven_g7c"),
+}
+_WOVEN_SECTION = {"person": "people", "event": "events", "town": "towns", "battle": "battles", "place": "places", "legend": "legends",
+                  "realm": "kings", "book": "books", "mabinogion": "mabinogion", "text": "texts"}
+COUNT_TITLE = r"^(Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Eleven|Twelve|Thirteen|Fourteen|Fifteen|Sixteen|Seventeen|Eighteen|Nineteen|Twenty|Thirty|Forty|Fifty|\d+)\b"
+CHECK_FROM = "2026-12-07"   # lines from this date on must list their pages
+
+
+def batch_pages(key):
+    """The addresses ('places/fishguard') of the pages a grow batch wove, from its src/woven_*.py modules."""
+    import importlib
+    out = []
+    for mod in WOVEN_BATCHES.get(key, ()):
+        for k in importlib.import_module(mod).WOVEN:
+            kind, _, slug = k.partition(":")
+            if kind == "event":   # events are keyed by their title: find the page the build gives that title
+                import eventpages as EP
+                slug = next(EP.SLUG[i] for i, ev in enumerate(EP.D.EVENTS) if ev[5] == slug)
+            elif kind == "town" and slug.startswith("town-"):
+                slug = slug[5:]
+            out.append(f"{_WOVEN_SECTION[kind]}/{slug}")
+    return list(dict.fromkeys(out))

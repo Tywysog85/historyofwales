@@ -2,7 +2,7 @@
 (story-long-road-to-the-senedd.html, /en/long-reads/long-road-to-the-senedd, /cy/erthyglau/y-ffordd-hir-i-r-senedd).
 Independent Nation batch, 7 December 2026.
 
-Read for this page: Will Hayward, Independent Nation: Should Wales Leave the UK? (Cardigan: Parthian, 2024),
+Read for this page: Will Hayward, Independent Nation: Should Wales Leave the UK? (London: Biteback Publishing, 2022),
 chapter 1 ('How We Got Here', 'Where We Are Now', 'Devolution Is Under Attack') and chapter 4 (1979) = COPYRIGHT:
 facts only, in my own words, credited. Checked against the public record: Senedd Cymru, 'History of devolution';
 Hansard, 22 July 1997 (Ron Davies's statement on 'A Voice for Wales'); Wales Act 2017, section 1 (legislation.gov.uk);
@@ -20,9 +20,9 @@ def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
 
 
 _K = "bk-long-road-to-the-senedd-"
-_HAY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, Cardigan: Parthian, 2024",
-        "Will Hayward, Independent Nation: Should Wales Leave the UK?, Aberteifi: Parthian, 2024")
-_HAY_URL = "https://www.parthianbooks.com/products/independent-nation"
+_HAY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, London: Biteback Publishing, 2022",
+        "Will Hayward, Independent Nation: Should Wales Leave the UK?, Llundain: Biteback Publishing, 2022")
+_HAY_URL = "https://www.bitebackpublishing.com/books/independent-nation"
 _SEN_URL = "https://senedd.wales/how-we-work/history-of-devolution"
 
 CITES = dict([
@@ -68,7 +68,7 @@ TITLE = "The Long Road to the Senedd: Wales Governing Itself, 1886–2026"
 TITLE_CY = "Y Ffordd Hir i’r Senedd: Cymru’n Llywodraethu ei Hun, 1886–2026"
 
 P_EN = [
-    "On a spring morning in 2026 ninety-six Members took their seats in the Siambr in Cardiff Bay, the largest parliament Wales has ever elected. It is easy to forget how new that is. A little over a century and a half ago Wales did not even exist in law as a country of its own: by an Act of 1746 the word ‘England’ in any law was taken to include Wales. Between that silence and this chamber lies a long road, walked by scholars, ministers, campaigners, petitioners and, in the end, by the voters of Wales themselves. This is the story of that road, told from start to finish, with the great days on it linked to their own pages.[[cite:bk-long-road-to-the-senedd-senedd]] Much of what follows is drawn from the record kept by the Senedd itself, and from the journalist Will Hayward, whose book Independent Nation (2024) begins by asking how Wales got here.[[cite:bk-long-road-to-the-senedd-hay-before]]",
+    "On a spring morning in 2026 ninety-six Members took their seats in the Siambr in Cardiff Bay, the largest parliament Wales has ever elected. It is easy to forget how new that is. A little over a century and a half ago Wales did not even exist in law as a country of its own: by an Act of 1746 the word ‘England’ in any law was taken to include Wales. Between that silence and this chamber lies a long road, walked by scholars, ministers, campaigners, petitioners and, in the end, by the voters of Wales themselves. This is the story of that road, told from start to finish, with the great days on it linked to their own pages.[[cite:bk-long-road-to-the-senedd-senedd]] Much of what follows is drawn from the record kept by the Senedd itself, and from the journalist Will Hayward, whose book Independent Nation (2022) begins by asking how Wales got here.[[cite:bk-long-road-to-the-senedd-hay-before]]",
     "|| Began | 1881, the first law made for Wales alone; 1886, Cymru Fydd[[cite:bk-long-road-to-the-senedd-senedd]]",
     "|| Turning points | 1964–65 the Secretary of State and the Welsh Office; 1997 the Yes vote; 1999 the first Assembly; 2011 full law-making; 2020 the Senedd[[cite:bk-long-road-to-the-senedd-senedd]]",
     "|| Today | Senedd Cymru, the Welsh Parliament: 96 Members from 2026[[cite:bk-long-road-to-the-senedd-senedd]]",
@@ -111,12 +111,12 @@ P_EN = [
     "In January 2024 the Independent Commission on the Constitutional Future of Wales, led by Professor Laura McAllister and Dr Rowan Williams, reported after two years of listening to thousands of people across the country. It found three futures that could last: a stronger devolution, a federal United Kingdom, and independence. It did not choose between them, but it called for justice, policing and rail to be handed to Wales without delay, and for the relations between the governments to be protected in law.[[cite:bk-long-road-to-the-senedd-commission]] The questions an independent Wales would have to answer are set out on my page Independence: the Big Questions.",
     "-> story-independence-big-questions.html | Independence: the Big Questions",
     "## Reading More",
-    "The great days of the road each have their own page on this site: Cymru Fydd, the Welsh Office, Devolution Rejected in 1979, Yes to Devolution, The Senedd Building Opens, Senedd Cymru and A Bigger Senedd. The Senedd’s own History of Devolution sets out the dates in order and is free to read. For the present day, Will Hayward’s Independent Nation (Parthian, 2024) is a clear, readable account by a journalist who has spent years reporting from Cardiff Bay and Westminster, and the final report of the Independent Commission is on the Welsh Government’s website.[[cite:bk-long-road-to-the-senedd-senedd,bk-long-road-to-the-senedd-hay-before,bk-long-road-to-the-senedd-commission]]",
+    "The great days of the road each have their own page on this site: Cymru Fydd, the Welsh Office, Devolution Rejected in 1979, Yes to Devolution, The Senedd Building Opens, Senedd Cymru and A Bigger Senedd. The Senedd’s own History of Devolution sets out the dates in order and is free to read. For the present day, Will Hayward’s Independent Nation (Biteback Publishing, 2022) is a clear, readable account by a journalist who has spent years reporting from Cardiff Bay and Westminster, and the final report of the Independent Commission is on the Welsh Government’s website.[[cite:bk-long-road-to-the-senedd-senedd,bk-long-road-to-the-senedd-hay-before,bk-long-road-to-the-senedd-commission]]",
     "For me, the most moving thing about this road is how often Wales was told no, and how it kept walking. A people written out of the law in 1746 wrote itself back in; a country that said no in 1979 said yes in 1997, and yes again, louder, in 2011. When I stand under the great wooden funnel of the Senedd roof, I think of the 250,000 names on Megan Lloyd George’s petition and the voters who stayed up through the night of 18 September 1997. The building is theirs. So is whatever comes next.",
 ]
 
 P_CY = [
-    "Ar fore o wanwyn yn 2026 cymerodd naw deg chwech o Aelodau eu seddi yn y Siambr ym Mae Caerdydd, y senedd fwyaf a etholodd Cymru erioed. Mae’n hawdd anghofio mor newydd yw hynny. Ychydig dros ganrif a hanner yn ôl nid oedd Cymru hyd yn oed yn bod mewn cyfraith fel gwlad ar ei phen ei hun: drwy Ddeddf 1746 ystyrid bod y gair ‘Lloegr’ mewn unrhyw gyfraith yn cynnwys Cymru. Rhwng y distawrwydd hwnnw a’r siambr hon mae ffordd hir, a gerddwyd gan ysgolheigion, gweinidogion, ymgyrchwyr, deisebwyr ac, yn y diwedd, gan bleidleiswyr Cymru eu hunain. Dyma hanes y ffordd honno, o’i dechrau i’w diwedd, gyda’i dyddiau mawr wedi’u cysylltu â’u tudalennau eu hunain.[[cite:bk-long-road-to-the-senedd-senedd]] Daw llawer o’r hyn sy’n dilyn o’r cofnod a gedwir gan y Senedd ei hun, ac o waith y newyddiadurwr Will Hayward, y mae ei lyfr Independent Nation (2024) yn dechrau drwy ofyn sut y daeth Cymru i’r fan hon.[[cite:bk-long-road-to-the-senedd-hay-before]]",
+    "Ar fore o wanwyn yn 2026 cymerodd naw deg chwech o Aelodau eu seddi yn y Siambr ym Mae Caerdydd, y senedd fwyaf a etholodd Cymru erioed. Mae’n hawdd anghofio mor newydd yw hynny. Ychydig dros ganrif a hanner yn ôl nid oedd Cymru hyd yn oed yn bod mewn cyfraith fel gwlad ar ei phen ei hun: drwy Ddeddf 1746 ystyrid bod y gair ‘Lloegr’ mewn unrhyw gyfraith yn cynnwys Cymru. Rhwng y distawrwydd hwnnw a’r siambr hon mae ffordd hir, a gerddwyd gan ysgolheigion, gweinidogion, ymgyrchwyr, deisebwyr ac, yn y diwedd, gan bleidleiswyr Cymru eu hunain. Dyma hanes y ffordd honno, o’i dechrau i’w diwedd, gyda’i dyddiau mawr wedi’u cysylltu â’u tudalennau eu hunain.[[cite:bk-long-road-to-the-senedd-senedd]] Daw llawer o’r hyn sy’n dilyn o’r cofnod a gedwir gan y Senedd ei hun, ac o waith y newyddiadurwr Will Hayward, y mae ei lyfr Independent Nation (2022) yn dechrau drwy ofyn sut y daeth Cymru i’r fan hon.[[cite:bk-long-road-to-the-senedd-hay-before]]",
     "|| Dechrau | 1881, y gyfraith gyntaf i Gymru’n unig; 1886, Cymru Fydd[[cite:bk-long-road-to-the-senedd-senedd]]",
     "|| Trobwyntiau | 1964–65 yr Ysgrifennydd Gwladol a’r Swyddfa Gymreig; 1997 y bleidlais Ie; 1999 y Cynulliad cyntaf; 2011 deddfu llawn; 2020 y Senedd[[cite:bk-long-road-to-the-senedd-senedd]]",
     "|| Heddiw | Senedd Cymru: 96 o Aelodau o 2026 ymlaen[[cite:bk-long-road-to-the-senedd-senedd]]",
@@ -159,7 +159,7 @@ P_CY = [
     "Ym mis Ionawr 2024 adroddodd y Comisiwn Annibynnol ar Ddyfodol Cyfansoddiadol Cymru, dan arweiniad yr Athro Laura McAllister a Dr Rowan Williams, wedi dwy flynedd o wrando ar filoedd o bobl ledled y wlad. Cafodd dri dyfodol a allai bara: datganoli cryfach, Teyrnas Unedig ffederal, ac annibyniaeth. Ni ddewisodd rhyngddynt, ond galwodd am drosglwyddo cyfiawnder, plismona a’r rheilffyrdd i Gymru’n ddi-oed, ac am ddiogelu’r berthynas rhwng y llywodraethau mewn cyfraith.[[cite:bk-long-road-to-the-senedd-commission]] Mae’r cwestiynau y byddai’n rhaid i Gymru annibynnol eu hateb ar fy nhudalen Annibyniaeth: y Cwestiynau Mawr.",
     "-> story-independence-big-questions.html | Annibyniaeth: y Cwestiynau Mawr",
     "## Darllen Pellach",
-    "Mae gan bob un o ddyddiau mawr y ffordd ei dudalen ei hun ar y wefan hon: Cymru Fydd, y Swyddfa Gymreig, Gwrthod Datganoli yn 1979, Ie i Ddatganoli, Agor Adeilad y Senedd, Senedd Cymru a Senedd Fwy. Mae Hanes Datganoli’r Senedd ei hun yn gosod y dyddiadau mewn trefn ac mae’n rhad ac am ddim i’w ddarllen. Ar gyfer y presennol, mae Independent Nation Will Hayward (Parthian, 2024) yn hanes clir a darllenadwy gan newyddiadurwr a fu am flynyddoedd yn adrodd o Fae Caerdydd ac o San Steffan, ac mae adroddiad terfynol y Comisiwn Annibynnol ar wefan Llywodraeth Cymru.[[cite:bk-long-road-to-the-senedd-senedd,bk-long-road-to-the-senedd-hay-before,bk-long-road-to-the-senedd-commission]]",
+    "Mae gan bob un o ddyddiau mawr y ffordd ei dudalen ei hun ar y wefan hon: Cymru Fydd, y Swyddfa Gymreig, Gwrthod Datganoli yn 1979, Ie i Ddatganoli, Agor Adeilad y Senedd, Senedd Cymru a Senedd Fwy. Mae Hanes Datganoli’r Senedd ei hun yn gosod y dyddiadau mewn trefn ac mae’n rhad ac am ddim i’w ddarllen. Ar gyfer y presennol, mae Independent Nation Will Hayward (Biteback Publishing, 2022) yn hanes clir a darllenadwy gan newyddiadurwr a fu am flynyddoedd yn adrodd o Fae Caerdydd ac o San Steffan, ac mae adroddiad terfynol y Comisiwn Annibynnol ar wefan Llywodraeth Cymru.[[cite:bk-long-road-to-the-senedd-senedd,bk-long-road-to-the-senedd-hay-before,bk-long-road-to-the-senedd-commission]]",
     "I mi, y peth mwyaf teimladwy am y ffordd hon yw pa mor aml y dywedwyd na wrth Gymru, a sut y daliodd i gerdded. Ysgrifennodd pobl a ysgrifennwyd allan o’r gyfraith yn 1746 eu hunain yn ôl i mewn; dywedodd gwlad a ddywedodd na yn 1979 ie yn 1997, ac ie eto, yn uwch, yn 2011. Pan safaf dan dwndis pren mawr to’r Senedd, meddyliaf am y 250,000 o enwau ar ddeiseb Megan Lloyd George a’r pleidleiswyr a arhosodd ar eu traed drwy noson 18 Medi 1997. Eu hadeilad hwy yw hwn. Felly hefyd beth bynnag a ddaw nesaf.",
 ]
 
@@ -189,7 +189,7 @@ WIRE = {
         picture="g:place-senedd",
         related=["independence-big-questions", "wales-water-and-power", "tryweryn", "laws-in-wales-acts"],
         subjects=["modern"], dwb=[],
-        refs=[(_B, "Will Hayward", "Independent Nation: Should Wales Leave the UK?", "Cardigan: Parthian, 2024",
+        refs=[(_B, "Will Hayward", "Independent Nation: Should Wales Leave the UK?", "London: Biteback Publishing, 2022",
                "A journalist’s clear guide to how Wales got here and where it could go next; chapter 1 tells the road from 1881 to the Senedd.",
                "Canllaw clir newyddiadurwr i sut y daeth Cymru yma a ble y gallai fynd nesaf; mae pennod 1 yn adrodd y ffordd o 1881 i’r Senedd.", _HAY_URL),
               (_W, "Senedd Cymru", "History of devolution", "Welsh Parliament",

@@ -208,6 +208,8 @@ def place_era(p):
         return PLACE_TO[pid]
     if era == "ancient":
         y = _bc_year(p["year"])
+        if re.search(r"Stone Age|Neolithic|Mesolithic|Palaeolithic", p["year"] or ""):   # "New Stone Age" tombs (review 7 Dec 2026 pm)
+            return "ancient"
         return "ancient" if y is not None and y <= -2500 else "britons"
     if era == "medieval":
         y = _year(p["year"])

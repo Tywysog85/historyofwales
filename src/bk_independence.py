@@ -2,7 +2,7 @@
 (story-independence-big-questions.html, /en/long-reads/independence-big-questions,
 /cy/erthyglau/annibyniaeth-y-cwestiynau-mawr). Independent Nation batch, 7 December 2026.
 
-Read for this page: Will Hayward, Independent Nation: Should Wales Leave the UK? (Parthian, 2024), chapters 2
+Read for this page: Will Hayward, Independent Nation: Should Wales Leave the UK? (Biteback Publishing, 2022), chapters 2
 (the fiscal gap, Ireland, debt, currency, defence), 3 (the EU), 5 (constitution and monarchy), 6 (borders) and
 7 (referendums, YesCymru) = COPYRIGHT: facts only, in my own words, credited; his figures are given as his (most come
 from the Wales Governance Centre at Cardiff University).
@@ -19,9 +19,9 @@ def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
 
 
 _K = "bk-independence-big-questions-"
-_HAY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, Cardigan: Parthian, 2024",
-        "Will Hayward, Independent Nation: Should Wales Leave the UK?, Aberteifi: Parthian, 2024")
-_HAY_URL = "https://www.parthianbooks.com/products/independent-nation"
+_HAY = ("Will Hayward, Independent Nation: Should Wales Leave the UK?, London: Biteback Publishing, 2022",
+        "Will Hayward, Independent Nation: Should Wales Leave the UK?, Llundain: Biteback Publishing, 2022")
+_HAY_URL = "https://www.bitebackpublishing.com/books/independent-nation"
 
 
 def _h(key, ch_en, ch_cy, t, en, cy):
@@ -82,7 +82,7 @@ TITLE = "Independence: the Big Questions"
 TITLE_CY = "Annibyniaeth: y Cwestiynau Mawr"
 
 P_EN = [
-    "Not long ago the idea of an independent Wales was talked about in quiet corners. Today it is debated openly, in the Senedd, in the papers, in pubs and on doorsteps. In January 2024 an independent commission set up by the Welsh Government, after two years of listening to thousands of people, found that independence was one of three futures for Wales that could last, alongside a stronger devolution and a federal United Kingdom.[[cite:bk-independence-big-questions-commission]] This page does not tell anyone how to vote. It sets out the big questions any independent Wales would have to answer, and what the public record and the journalist Will Hayward’s book Independent Nation (2024) say about each. Hayward himself is careful to give both sides, and I have tried to do the same. Each section below ends where his chapters end: with the evidence laid out plainly, and the choice left where it belongs, with the people of Wales.",
+    "Not long ago the idea of an independent Wales was talked about in quiet corners. Today it is debated openly, in the Senedd, in the papers, in pubs and on doorsteps. In January 2024 an independent commission set up by the Welsh Government, after two years of listening to thousands of people, found that independence was one of three futures for Wales that could last, alongside a stronger devolution and a federal United Kingdom.[[cite:bk-independence-big-questions-commission]] This page does not tell anyone how to vote. It sets out the big questions any independent Wales would have to answer, and what the public record and the journalist Will Hayward’s book Independent Nation (2022) say about each. Hayward himself is careful to give both sides, and I have tried to do the same. Each section below ends where his chapters end: with the evidence laid out plainly, and the choice left where it belongs, with the people of Wales.",
     "|| The question | Should Wales be an independent country?[[cite:bk-independence-big-questions-referendum]]",
     "|| Who decides | The people of Wales in a referendum; the union of Wales and England is a matter reserved to Westminster[[cite:bk-independence-big-questions-referendum]]",
     "|| The Commission’s verdict, 2024 | Enhanced devolution, a federal UK and independence are all viable[[cite:bk-independence-big-questions-commission]]",
@@ -128,12 +128,12 @@ P_EN = [
     "Would an independent Wales keep the King? One draft constitution for Wales, by Drs Sandry and Evans, proposes an elected, politically neutral head of state with the Welsh title Arlywydd. Others would keep the monarch, as the SNP proposed for Scotland in 2014. Hayward’s answer is the fair one: it would be for the people of an independent Wales to decide.[[cite:bk-independence-big-questions-constitution]]",
     "!! trea-pennal-letter",
     "## Reading More",
-    "Will Hayward’s Independent Nation (Parthian, 2024) is the clearest single guide to these questions, written by a journalist who sets out the evidence on every side. The final report of the Independent Commission on the Constitutional Future of Wales and its plain-language summary are free on the Welsh Government’s website. Senedd Research publishes short, neutral papers on subjects such as the Crown Estate.[[cite:bk-independence-big-questions-gap,bk-independence-big-questions-commission,bk-independence-big-questions-crown]] On this site, read The Long Road to the Senedd and Wales’s Water and Power next.",
+    "Will Hayward’s Independent Nation (Biteback Publishing, 2022) is the clearest single guide to these questions, written by a journalist who sets out the evidence on every side. The final report of the Independent Commission on the Constitutional Future of Wales and its plain-language summary are free on the Welsh Government’s website. Senedd Research publishes short, neutral papers on subjects such as the Crown Estate.[[cite:bk-independence-big-questions-gap,bk-independence-big-questions-commission,bk-independence-big-questions-crown]] On this site, read The Long Road to the Senedd and Wales’s Water and Power next.",
     "Hayward quotes an old Welsh saying, ‘Haws dywedyd mynydd na myned drosto’: it is easier to say ‘mountain’ than to climb it.[[cite:bk-independence-big-questions-referendum]] For me, that is the right spirit for this debate. Wales has climbed mountains before. In 1406 Owain Glyndŵr wrote from Pennal to the King of France, planning a Welsh church and Welsh universities for a Wales that stood among the nations of Europe. Whatever the people of Wales decide, the question is theirs to answer, and it deserves to be answered with honest figures, open minds and pride in the nation that asks it.",
 ]
 
 P_CY = [
-    "Nid oes yn hir ers pan sonnid am Gymru annibynnol mewn corneli tawel. Heddiw fe’i trafodir yn agored, yn y Senedd, yn y papurau, yn y tafarnau ac ar garreg y drws. Ym mis Ionawr 2024 barnodd comisiwn annibynnol a sefydlwyd gan Lywodraeth Cymru, wedi dwy flynedd o wrando ar filoedd o bobl, fod annibyniaeth yn un o dri dyfodol i Gymru a allai bara, ochr yn ochr â datganoli cryfach a Theyrnas Unedig ffederal.[[cite:bk-independence-big-questions-commission]] Nid yw’r dudalen hon yn dweud wrth neb sut i bleidleisio. Mae’n gosod y cwestiynau mawr y byddai’n rhaid i unrhyw Gymru annibynnol eu hateb, a’r hyn a ddywed y cofnod cyhoeddus a llyfr y newyddiadurwr Will Hayward, Independent Nation (2024), am bob un. Mae Hayward ei hun yn ofalus i roi’r ddwy ochr, a cheisiais innau wneud yr un fath. Mae pob adran isod yn gorffen lle mae ei benodau ef yn gorffen: gyda’r dystiolaeth wedi’i gosod yn blaen, a’r dewis yn cael ei adael lle mae’n perthyn, gyda phobl Cymru.",
+    "Nid oes yn hir ers pan sonnid am Gymru annibynnol mewn corneli tawel. Heddiw fe’i trafodir yn agored, yn y Senedd, yn y papurau, yn y tafarnau ac ar garreg y drws. Ym mis Ionawr 2024 barnodd comisiwn annibynnol a sefydlwyd gan Lywodraeth Cymru, wedi dwy flynedd o wrando ar filoedd o bobl, fod annibyniaeth yn un o dri dyfodol i Gymru a allai bara, ochr yn ochr â datganoli cryfach a Theyrnas Unedig ffederal.[[cite:bk-independence-big-questions-commission]] Nid yw’r dudalen hon yn dweud wrth neb sut i bleidleisio. Mae’n gosod y cwestiynau mawr y byddai’n rhaid i unrhyw Gymru annibynnol eu hateb, a’r hyn a ddywed y cofnod cyhoeddus a llyfr y newyddiadurwr Will Hayward, Independent Nation (2022), am bob un. Mae Hayward ei hun yn ofalus i roi’r ddwy ochr, a cheisiais innau wneud yr un fath. Mae pob adran isod yn gorffen lle mae ei benodau ef yn gorffen: gyda’r dystiolaeth wedi’i gosod yn blaen, a’r dewis yn cael ei adael lle mae’n perthyn, gyda phobl Cymru.",
     "|| Y cwestiwn | A ddylai Cymru fod yn wlad annibynnol?[[cite:bk-independence-big-questions-referendum]]",
     "|| Pwy sy’n penderfynu | Pobl Cymru mewn refferendwm; mater a gadwyd i San Steffan yw’r undeb rhwng Cymru a Lloegr[[cite:bk-independence-big-questions-referendum]]",
     "|| Barn y Comisiwn, 2024 | Mae datganoli uwch, DU ffederal ac annibyniaeth i gyd yn hyfyw[[cite:bk-independence-big-questions-commission]]",
@@ -179,7 +179,7 @@ P_CY = [
     "A gadwai Cymru annibynnol y Brenin? Mae un drafft o gyfansoddiad i Gymru, gan Drs Sandry ac Evans, yn cynnig pennaeth gwladwriaeth etholedig a diduedd â’r teitl Cymraeg Arlywydd. Byddai eraill yn cadw’r frenhiniaeth, fel y cynigiodd yr SNP i’r Alban yn 2014. Ateb Hayward yw’r un teg: pobl Cymru annibynnol a fyddai’n penderfynu.[[cite:bk-independence-big-questions-constitution]]",
     "!! trea-pennal-letter",
     "## Darllen Pellach",
-    "Independent Nation Will Hayward (Parthian, 2024) yw’r canllaw unigol cliriaf i’r cwestiynau hyn, gan newyddiadurwr sy’n gosod y dystiolaeth ar bob ochr. Mae adroddiad terfynol y Comisiwn Annibynnol ar Ddyfodol Cyfansoddiadol Cymru a’i grynodeb mewn iaith glir am ddim ar wefan Llywodraeth Cymru. Mae Ymchwil y Senedd yn cyhoeddi papurau byr, diduedd ar bynciau fel Ystad y Goron.[[cite:bk-independence-big-questions-gap,bk-independence-big-questions-commission,bk-independence-big-questions-crown]] Ar y wefan hon, darllenwch Y Ffordd Hir i’r Senedd a Dŵr a Phŵer Cymru nesaf.",
+    "Independent Nation Will Hayward (Biteback Publishing, 2022) yw’r canllaw unigol cliriaf i’r cwestiynau hyn, gan newyddiadurwr sy’n gosod y dystiolaeth ar bob ochr. Mae adroddiad terfynol y Comisiwn Annibynnol ar Ddyfodol Cyfansoddiadol Cymru a’i grynodeb mewn iaith glir am ddim ar wefan Llywodraeth Cymru. Mae Ymchwil y Senedd yn cyhoeddi papurau byr, diduedd ar bynciau fel Ystad y Goron.[[cite:bk-independence-big-questions-gap,bk-independence-big-questions-commission,bk-independence-big-questions-crown]] Ar y wefan hon, darllenwch Y Ffordd Hir i’r Senedd a Dŵr a Phŵer Cymru nesaf.",
     "Dyfynna Hayward hen ddihareb Gymraeg, ‘Haws dywedyd mynydd na myned drosto’.[[cite:bk-independence-big-questions-referendum]] I mi, dyna’r ysbryd iawn i’r ddadl hon. Mae Cymru wedi dringo mynyddoedd o’r blaen. Yn 1406 ysgrifennodd Owain Glyndŵr o Bennal at Frenin Ffrainc, gan gynllunio eglwys Gymreig a phrifysgolion Cymreig i Gymru a safai ymhlith cenhedloedd Ewrop. Beth bynnag a benderfyna pobl Cymru, eu cwestiwn hwy yw ef i’w ateb, ac mae’n haeddu ei ateb gyda ffigurau gonest, meddwl agored a balchder yn y genedl sy’n ei ofyn.",
 ]
 
@@ -203,7 +203,7 @@ WIRE = {
         picture="c:Dafydd Iwan, Caerfyrddin, 2023, Cymdeithas yr Iaith.jpg",
         related=["long-road-to-the-senedd", "wales-water-and-power", "pennal-letter", "tryweryn"],
         subjects=["modern"], dwb=[],
-        refs=[(_B, "Will Hayward", "Independent Nation: Should Wales Leave the UK?", "Cardigan: Parthian, 2024",
+        refs=[(_B, "Will Hayward", "Independent Nation: Should Wales Leave the UK?", "London: Biteback Publishing, 2022",
                "Money, currency, the border, the EU, defence, the Crown and the referendum, each set out with the evidence on both sides.",
                "Arian, arian cyfred, y ffin, yr UE, amddiffyn, y Goron a’r refferendwm, pob un wedi’i osod gyda’r dystiolaeth ar y ddwy ochr.", _HAY_URL),
               (_W, "Independent Commission on the Constitutional Future of Wales", "Final report", "Welsh Government, January 2024",
