@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
+     "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
+     "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",
+     "town-brynamman.html"),
     ("2026-12-07", "Why Wales Has No Bank of Its Own Today", "Pam Nad Oes gan Gymru Fanc ei Hun Heddiw",
      "The Black Ox Bank gains a closing chapter: the 1844 law that ended Welsh banknotes, the great Wales Bank and the last Welsh notes of 1908, why Scotland kept its own, and whether Wales could have a bank of its own again, from Banc Cambria to the Development Bank of Wales.",
      "Mae gan Fanc yr Eidion Du bennod olaf newydd: deddf 1844 a roddodd ben ar bapurau arian Cymru, y Wales Bank mawr a phapurau Cymreig olaf 1908, pam y cadwodd yr Alban ei rhai hi, ac a allai Cymru gael banc ei hun eto, o Fanc Cambria i Fanc Datblygu Cymru.",

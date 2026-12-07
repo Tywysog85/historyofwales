@@ -301,7 +301,7 @@ TOWNS = {
     "O’r fan hon y rhedodd Griffith Jones ei ysgolion cylchynol, gan ddysgu cenedl i ddarllen Cymraeg.", ["person-griffith-jones.html"], (51.7720, -4.5170)),
   T("Ammanford", "Rhydaman", "the ford on the river Aman", "rhyd ar afon Aman",
     "A mining town of the anthracite coalfield, and a centre of Welsh chapel and political life.",
-    "Tref lofaol y maes glo carreg, a chanolfan bywyd capel a gwleidyddol Cymraeg.", ["topic-industry.html"]),
+    "Tref lofaol y maes glo carreg, a chanolfan bywyd capel a gwleidyddol Cymraeg.", ["topic-industry.html", "town-brynamman.html"]),
   T("Llandybie", "Llandybïe", "church of Saint Tybïe", "llan Tybïe",
     "A village of the Amman valley near the old lime quarries and the castle of Carreg Cennen.",
     "Pentref yn nyffryn Aman ger yr hen chwareli calch a chastell Carreg Cennen.", ["castles.html"]),
