@@ -117,10 +117,12 @@ class Pool:
 def _opts(rng, right, wrong, label):
     """Four options with the right one in a random place: (options, answer index). Wrong ones that read the same as
     another option are passed over."""
-    xs, seen = [right], {label(right)[0].lower()}
+    def keys(x):   # English and Cymraeg alike (outside review, 7 Dec 2026, item 3)
+        return {str(n).strip().lower() for n in label(x) if n}
+    xs, seen = [right], keys(right)
     for w in wrong:
-        if label(w)[0].lower() not in seen and len(xs) < 4:
-            xs.append(w); seen.add(label(w)[0].lower())
+        if not (keys(w) & seen) and len(xs) < 4:
+            xs.append(w); seen |= keys(w)
     if len(xs) < 4:
         raise ValueError("not enough different options")
     rng.shuffle(xs)
