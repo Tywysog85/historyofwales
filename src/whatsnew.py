@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Capel Celyn, Gwen John, Mary Jones and the Welsh at Crécy", "Capel Celyn, Gwen John, Mari Jones a’r Cymry yn Crécy",
+     "Ten pages grow into full reads: the farms and families of Capel Celyn before the water came, Gwen John from Tenby to Meudon, Mary Jones’s later life at Bryn-crug, Sir John Williams and the National Library, Jimmy Wilde, the Urdd camp at Llangrannog, Ysbaddaden Bencawr, the men of Wales at Crécy, and two old poems from the Red Book, the Prophecy of the Sibyl and Crist Iesu Lleufer.",
+     "Mae deg tudalen yn tyfu’n ddarlleniadau llawn: ffermydd a theuluoedd Capel Celyn cyn i’r dŵr ddod, Gwen John o Ddinbych-y-pysgod i Meudon, bywyd diweddarach Mari Jones ym Mryn-crug, Syr John Williams a’r Llyfrgell Genedlaethol, Jimmy Wilde, gwersyll yr Urdd yn Llangrannog, Ysbaddaden Bencawr, gwŷr Cymru yn Crécy, a dwy hen gerdd o’r Llyfr Coch, Proffwydoliaeth Sibli a Crist Iesu Lleufer.",
+     "place-celyn.html"),
     ("2026-12-07", "The Llywel Stone", "Carreg Llywel",
      "Saved from becoming a gatepost by the road from Trecastle: a stone of Brycheiniog that names Maccutrenus in Latin and in ogham, with three carved figures on its back and, some scholars thought, the bards’ sign of the three rays.",
      "Achubwyd rhag bod yn bostyn llidiart ar fin y ffordd o Drecastell: carreg o Frycheiniog sy’n enwi Maccutrenus yn Lladin ac mewn ogam, gyda thri ffigur wedi’u cerfio ar ei chefn ac, ym marn rhai ysgolheigion, arwydd y beirdd o’r tri phelydr.",
