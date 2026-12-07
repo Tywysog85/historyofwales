@@ -467,6 +467,16 @@ EXTRA = {
     "A gathering of people at the Rock Park Pump House, Llandrindod (3467154343).jpg": ("P. B. Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "Visitors gathered at the Pump House in Rock Park, Llandrindod Wells, in the 1920s",
            "Ymwelwyr wedi ymgasglu wrth y Pump House yn Rock Park, Llandrindod, yn yr 1920au"),
+    # Welsh Journals pages of 7 Dec 2026 (src/lr_radnorshire_cymraeg.py, lr_bleddyn_ap_maenarch.py, lr_llywel_stone.py)
+    "Elan Valley - Claerwen Reservoir (21488887423).jpg": ("Amanda Slater", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "A dam of the Elan Valley, in the old parish of Cwmdeuddwr, the last Cymraeg-speaking hill country of Radnorshire",
+           "Un o argaeau Cwm Elan, ym mhlwyf Cwmdeuddwr, bro Gymraeg olaf bryniau Maesyfed"),
+    "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
+           "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    "WelshCarvedStoneBritishMuseum.JPG": ("Simon Speed", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The Llywel Stone in the British Museum, with its three carved figures",
+           "Carreg Llywel yn yr Amgueddfa Brydeinig, gyda’i thri ffigur cerfiedig"),
     # Ynys-hir (src/lr_ynys_hir.py): the ridges of Epynt
     "Mynydd Epynt - geograph.org.uk - 6335734.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The rolling ridges of Mynydd Epynt, where the first people of the mountain raised their stone circle",

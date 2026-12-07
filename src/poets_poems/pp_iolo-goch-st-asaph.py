@@ -280,7 +280,7 @@ P = dict(
             _A, lang="cy"),
         "pp-iolo-goch-st-asaph-dwb-iolo": src("DWB: Iolo Goch", "Y Bywgraffiadur: Iolo Goch", "IOLO GOCH (c. 1320–c. 1398), poet",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His life, patrons and burial.", "Ei fywyd, ei noddwyr a’i gladdu.",
-            "https://biography.wales/article/s-IOLO-GOC-1320", lang="en"),
+            "https://biography.wales/article/s14-IOLO-GOC-1320", lang="en"),
         "pp-iolo-goch-st-asaph-dwb-trefor": src("DWB: John Trevor", "Y Bywgraffiadur: John Trefor", "TREVOR, JOHN (d. 1410), bishop of St Asaph",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His career, his part in Owain’s rising and his death in Rome.", "Ei yrfa, ei ran yng ngwrthryfel Owain a’i farw yn Rhufain.",
             "https://biography.wales/article/s-TREV-JOH-1410", lang="en"),
