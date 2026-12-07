@@ -22,6 +22,10 @@ def wanted():
     for f in glob.glob(os.path.join(ROOT, "_site", "**", "*.html"), recursive=True) + glob.glob(os.path.join(ROOT, "_site", "*.js")) + glob.glob(os.path.join(ROOT, "_site", "*.json")):
         for m in re.finditer(r"commons\.wikimedia\.org/wiki/Special:FilePath/([^\"'?\s<>]+)", open(f, encoding="utf-8").read()):
             names.add(urllib.parse.unquote(m.group(1)))
+    # the build's own list when it stopped on a picture still loading from Wikimedia (src/site_checks.py)
+    listed = os.path.join(ROOT, "tools", "photos_wanted.txt")
+    if os.path.exists(listed):
+        names.update(n.strip() for n in open(listed, encoding="utf-8") if n.strip())
     return sorted(names)
 
 
@@ -52,7 +56,7 @@ def main():
                 break
             except Exception as err:  # noqa: BLE001
                 last = err
-                time.sleep(2)
+                time.sleep(20 if "429" in str(err) else 2)
         if data is None:
             failed.append((name, str(last)))
             continue
@@ -68,7 +72,7 @@ def main():
         small = im.copy(); small.thumbnail((600, 800), Image.LANCZOS); small.save(os.path.join(OUT, i + "-s.webp"), "WEBP", quality=78, method=6)
         have[name] = [i, big.width, big.height]
         print(f"[{k + 1}/{len(todo)}] {name} -> {i} {big.width}x{big.height}")
-        time.sleep(0.5)
+        time.sleep(float(os.environ.get("PHOTO_PAUSE", "0.5")))   # PHOTO_PAUSE=10 when Wikimedia answers 429 (too many requests)
     json.dump(dict(sorted(have.items())), open(MAP, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"Done: {len(have)} on the site, {len(failed)} failed")
     for n, why in failed:

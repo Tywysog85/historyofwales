@@ -44,6 +44,12 @@ def add(name, text):
 _LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 
 
+def _cyr(t):
+    """The hidden labels use the same words the page shows ("Cymraeg", src/cymraeg_rule.py), as Google asks (site check 7 Dec)."""
+    import cymraeg_rule
+    return t if "<" in t else cymraeg_rule.fix_text(t)
+
+
 def ld(name, text):
     cy = name.startswith("cy/")
     qs = FAQ.get(name[3:] if cy else name)
@@ -57,6 +63,6 @@ def ld(name, text):
     if "@graph" not in data:
         return text
     data["@graph"].append({"@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q[2 if cy else 0], "acceptedAnswer": {"@type": "Answer", "text": q[3 if cy else 1]}} for q in qs]})
+        {"@type": "Question", "name": q[2] if cy else _cyr(q[0]), "acceptedAnswer": {"@type": "Answer", "text": q[3] if cy else _cyr(q[1])}} for q in qs]})
     new = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return text[:m.start(2)] + new + text[m.end(2):]

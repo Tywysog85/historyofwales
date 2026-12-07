@@ -47,8 +47,36 @@ def _info(text):
     return title, html.unescape(d.group(1)).strip() if d else ""
 
 
+_P = re.compile(r'<p\b([^>]*)>(.*?)</p>', re.S)
+
+
+def _whole(desc, text):
+    """A description cut off with "…" (search descriptions stop at 160 characters) is given whole for AI tools: the page's
+    opening paragraph in full sentences, up to about 320 characters (site check, 7 Dec 2026)."""
+    if not desc.endswith("…"):
+        return desc
+    main = text.split('<main id="main">', 1)[-1]
+    for m in _P.finditer(main):
+        if re.search(r'class="[^"]*(?:crumbs|byline|share|eyebrow|m-dates|pager|hero-credit|l-cy)', m.group(1)) or 'lang="cy"' in m.group(1):
+            continue
+        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", re.sub(r'<span class="l-cy".*?</span>', "", m.group(2), flags=re.S)))).strip()
+        t = re.sub(r"\[\[[^\]]*\]\]", "", t)
+        if len(t) < 60:
+            continue
+        if len(t) <= 320:
+            return t
+        ends = [e.end() for e in re.finditer(r"[.!?](?=\s)", t[:320]) if e.end() >= 80]
+        if ends:
+            return t[:ends[-1]]
+        break
+    head = desc[:-1]
+    ends = [e.end() for e in re.finditer(r"[.!?](?=\s)", head) if e.end() >= 40]
+    return head[:ends[-1]] if ends else desc
+
+
 def _line(base, name, text):
     title, desc = _info(text)
+    desc = _whole(desc, text)
     if not title:
         return None
     url = base.rstrip("/") + ROUTES.url_for(name)

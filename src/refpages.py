@@ -21,6 +21,12 @@ import os
 g = {}  # build.py's helpers (bi, e, page, hero, section ...), filled by setup()
 
 
+def _cyr(t):
+    """The hidden FAQ labels use the same words the page shows ("Cymraeg", src/cymraeg_rule.py), as Google asks."""
+    import cymraeg_rule
+    return t if "<" in t else cymraeg_rule.fix_text(t)
+
+
 def track_added():
     """Note every reference item in src/added.json (src/added.py), so new ones are known as new."""
     AD = g["AD"]
@@ -237,7 +243,7 @@ def questions_page(have):
                       f"{n} o gwestiynau y mae pobl yn eu gofyn am hanes Cymru, pob un wedi’i ateb mewn ychydig linellau. Tapiwch gwestiwn i’w agor.", art="book")
             + g["section"](tools + body + f'<p class="ref-none" data-ref-none hidden>{bi("No question matches that. Try the search button at the top of the page, or the A–Z.", "Does dim cwestiwn yn cyfateb. Rhowch gynnig ar y botwm chwilio ar frig y dudalen, neu’r A–Y.")}</p>', top=True))
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en",
-          "mainEntity": [{"@type": "Question", "name": q["qEn"], "acceptedAnswer": {"@type": "Answer", "text": q["aEn"]}} for gr in FAQ.GROUPS for q in gr["qs"]]}
+          "mainEntity": [{"@type": "Question", "name": _cyr(q["qEn"]), "acceptedAnswer": {"@type": "Answer", "text": _cyr(q["aEn"])}} for gr in FAQ.GROUPS for q in gr["qs"]]}   # same words as shown (site check 7 Dec)
     return g["page"]("questions.html", "Quick answers on Welsh history · History of Wales",
                      f"{n} questions about the history of Wales answered in plain words: who was the last Prince of Wales, why so many castles, how Welsh survived, and more.",
                      main, era="today", ld=ld, active="reference.html", track="page:questions", extra=FILTER_JS + OPEN_JS)
