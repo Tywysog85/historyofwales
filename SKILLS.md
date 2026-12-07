@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## New skills
 Short forms; full wording in the archive (see the pointer at the end).
 
+- **FAQ in a long read** (7 Dec): question `## ` headings, then `## Questions People Ask` / `## Cwestiynau Cyffredin` with `### Question?` + one-paragraph answers (h3s stay out of the contents); In Brief for a long read = `BRIEF["story-<id>.html"] = _p(en, cy)` in `src/inbrief.py` (`src/lr_wealth_of_the_west.py`). Commons file data from the cloud: `html.unescape` the `File:` page first (`licensetpl&#95;short`).
+
 **Ifan's 3D models**
 - **Swap a revised model:** `add_recon.py` deletes `poster.webp` (copy it aside, `cp` back as `poster.webp`); re-copy his HTML right before (he re-saves). After a shrink (Glyndyfrdwy) `git rm` the old hand-made `model-data.N.bin` parts and set `mb=` in `src/recon3d.py`. Strata Florida-style viewers set views in `i(w)`: `fix_stops` has that pattern. Dinefwr stops test ~20 min (background).
 - **Welsh notes:** `tools/recon_cy/<id>.json` (keys = exact English, per text piece); check every changed stop text/paragraph has a key (grab up to the closing `"`), then `add_recon.py --cy <id>`; Welsh pages add `cy` to the viewer address (`R3D.JS`); leftovers at `/recon/<id>/index.html?cy`.

@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "The Wealth of the West: Gold, Copper and Learning in Ancient Wales", "Cyfoeth y Gorllewin: Aur, Copr a Dysg yng Nghymru Gynnar",
+     "A new long read on how the West of Britain was the richer side: the Great Orme copper that supplied the whole island, the Mold gold cape, the stone towns of Llŷn, the druids of Anglesey, the gold of Dolaucothi that drew Rome west, and the schools, inscribed stones and Mediterranean wine that Wales kept after Rome.",
+     "Erthygl hir newydd am sut mai Gorllewin Prydain oedd yr ochr gyfoethocaf: copr y Gogarth a gyflenwai’r ynys gyfan, mantell aur yr Wyddgrug, trefi cerrig Llŷn, derwyddon Môn, aur Dolaucothi a dynnodd Rufain tua’r gorllewin, a’r ysgolion, y meini arysgrifedig a’r gwin o Fôr y Canoldir a gadwodd Cymru wedi Rhufain.",
+     "story-wealth-of-the-west.html"),
     ("2026-12-07", "Two Chapels and a Ring of Churches", "Dau Gapel a Chylch o Eglwysi",
      "Three new local stories: Maesyronnen above Glasbury, the cow-house the Dissenters of Hay made into a chapel in 1696; the ring of St Michael’s churches that, by old Radnorshire tradition, keeps the dragon of Radnor Forest asleep; and Soar-y-Mynydd, the little white chapel Ebenezer Richard of Tregaron raised for the shepherds of the upper Tywi, still holding its services in Cymraeg.",
      "Tair stori leol newydd: Maesyronnen uwchben y Clas-ar-Wy, y beudy a wnaeth Anghydffurfwyr y Gelli yn gapel yn 1696; y cylch o eglwysi Mihangel sydd, yn ôl hen draddodiad Sir Faesyfed, yn cadw draig Fforest Clud ynghwsg; a Soar-y-Mynydd, y capel bach gwyn a gododd Ebenezer Richard o Dregaron i fugeiliaid blaenau Tywi, sy’n dal i gynnal ei oedfaon yn Gymraeg.",
