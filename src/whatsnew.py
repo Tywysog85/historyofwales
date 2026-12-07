@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "The Last Twelve Castles, from Mathrafal to Newport", "Y Deuddeg Castell Olaf, o Fathrafal i Gasnewydd",
+     "In English and Cymraeg, told from the Brut, Cadw and the old histories: Mathrafal, seat of the princes of Powys; Dyserth, Mold’s Bailey Hill, Crickhowell, Llangynwyd and Llantrisant; Fonmon, St Quintin’s, Penhow, Weobley and Newport on the Usk; and the motte on Craig Ruperra.",
+     "Yn Saesneg a Chymraeg, o’r Brut, Cadw a’r hen hanesion: Mathrafal, llys tywysogion Powys; Diserth, Bryn y Beili yn yr Wyddgrug, Crucywel, Llangynwyd a Llantrisant; Ffwl-y-mwn, Llanfleiddan, Pen-hŵ, Weble a Chasnewydd ar Wysg; a’r mwnt ar Graig Rhiwperra.",
+     "place-mathrafal.html"),
     ("2026-12-06", "Sycharth in 3D, Made New", "Sycharth mewn 3D o’r Newydd",
      "My 3D model of Owain Glyndŵr’s court at Sycharth, as Iolo Goch praised it about 1400, is renewed: curtained beds for the poets above the ground, nine halls facing three yards along a winding lane, wardrobes as full as the shops of Cheapside, and the deer behind an oak paling on its bank.",
      "Mae fy model 3D o lys Owain Glyndŵr yn Sycharth, fel y canodd Iolo Goch iddo tua 1400, wedi’i adnewyddu: gwelyau â llenni i’r beirdd uwchben y llawr, naw neuadd yn wynebu tri buarth ar hyd lôn droellog, cypyrddau dillad mor llawn â siopau Cheapside, a’r ceirw y tu ôl i balis derw ar ei glawdd.",
@@ -2263,6 +2267,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-07|place-mathrafal.html": ['places/mathrafal', 'places/dyserth-castle', 'places/mold-castle', 'places/crickhowell-castle', 'places/llangynwyd-castle', 'places/llantrisant-castle', 'places/fonmon-castle', 'places/st-quintins-castle', 'places/penhow-castle', 'places/weobley-castle', 'places/newport-castle-gwent', 'places/craig-ruperra-motte'],
     "town-abercarn.html": ['towns/abercarn', 'towns/pontyberem', 'places/drumau'],
     "place-tenby-castle.html": ['places/tenby-castle', 'places/haverfordwest-castle', 'places/narberth-castle', 'places/old-beaupre-castle', 'places/tomenymur', 'places/tretower', 'places/usk-castle', 'places/twthill-castle', 'places/carndochan-castle', 'places/castell-dinas-talgarth', 'places/castell-machen', 'places/colwyn-castle'],
     "story-vaulted-halls-pembrokeshire.html": ['long-reads/vaulted-halls-pembrokeshire', 'long-reads/timber-houses-powys', 'long-reads/snowdonia-house', 'long-reads/brut-chronicles-of-england', 'long-reads/enwogion-cymru-1852', 'people/cadwallon', 'people/cadwaladr', 'people/nennius', 'people/tysilio', 'people/iestyn-ap-gwrgant'],
