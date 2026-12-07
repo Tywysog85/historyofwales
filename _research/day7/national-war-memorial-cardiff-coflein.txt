@@ -1,3 +1,0 @@
-https://coflein.gov.uk/en/site/32845/
-
-MISSING: Coflein refused this PC on 7 Dec 2026 (Cloudflare "security verification" page, HTTP 403, in curl and in the built-in browser), so the record text could not be saved. NPRN 32845: Cardiff Welsh National War Memorial (setting: Alexandra Gardens / Cathays Park 301652).
