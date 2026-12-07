@@ -481,7 +481,7 @@ CITES["pi-arw-cy"] = src("Wicipedia", "Wicipedia", "Alfred Russel Wallace", "Wel
 
 LONG["alfred-russel-wallace"] = dict(
     en=[
-        "Alfred Russel Wallace was born at Usk, and he became a naturalist in the hills and valleys of Wales. In the Malay Archipelago he found, on his own, the theory of evolution by natural selection, and his paper was read beside Charles Darwin’s in London in 1858. He was called the father of biogeography, and the line that divides the animals of Asia from those of Australia still bears his name.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
+        "Alfred Russel Wallace was born at Usk, and he became a naturalist in the hills and valleys of Wales. In the Malay Archipelago he found, on his own, the theory of evolution by natural selection, and his paper was read beside Charles Darwin’s in London in 1858. He was called the father of biogeography, and the line that marks the change from the animals of Asia towards those of Australia still bears his name.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
         "|| Born | 8 January 1823, Llanbadoc, near Usk",
         "|| Years in Wales | Surveyor in Radnorshire and at Neath, 1839–1848",
         "|| Travels | The Amazon, 1848–1852; the Malay Archipelago, 1854–1862",
@@ -497,7 +497,7 @@ LONG["alfred-russel-wallace"] = dict(
         "In 1848 he sailed for South America with his friend Henry Walter Bates, and spent four years on the Amazon and the Rio Negro. From 1854 to 1862 he travelled through the Malay Archipelago, collecting and studying the animals of island after island.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
         "There he worked out the theory of evolution by natural selection, independently of Charles Darwin. He sent his essay to Darwin, and on 1 July 1858 the two papers were read together at the Linnean Society in London.[[cite:pi-arw-dwb,g32-smith-ternate]]",
         "## The father of biogeography",
-        "Among the islands he saw that the animals of the west were of Asian kind and those of the east of Australian kind. The dividing line he drew between them is still called the Wallace Line. His books The Geographical Distribution of Animals (1876) and Island Life (1880) earned him the name ‘father of biogeography’.[[cite:pi-arw-dwb]]",
+        "Among the islands he saw a marked change in animal life across the line that is still called the Wallace Line. To its west the animals are mostly of Asian origin; on the islands just to its east, now called Wallacea, Asian and Australian kinds meet, with many found nowhere else. His books The Geographical Distribution of Animals (1876) and Island Life (1880) earned him the name ‘father of biogeography’.[[cite:pi-arw-dwb]]",
         "He was a tireless writer, with 22 books and over 700 other publications to his name. He was elected a Fellow of the Royal Society in 1893 and received the Order of Merit in 1908.[[cite:pi-arw-dwb]]",
         "## A friend of Wales to the end",
         "In his autobiography My Life (1905) he wrote of the virtues of the Welsh language and its culture, and quoted from memory long passages of the Welsh Bible. He supported Home Rule for Wales and wanted science taught through the medium of Welsh.[[cite:pi-arw-dwb]]",
@@ -505,7 +505,7 @@ LONG["alfred-russel-wallace"] = dict(
         "Wallace died on 7 November 1913 at Broadstone in Dorset. The journal Nature mourned one of the century’s most distinguished biologists.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
     ],
     cy=[
-        "Ganed Alfred Russel Wallace ym Mrynbuga, a daeth yn naturiaethwr ym mryniau a chymoedd Cymru. Yn Ynysfor Malay daeth o hyd, ar ei ben ei hun, i ddamcaniaeth esblygiad drwy ddethol naturiol, a darllenwyd ei bapur ochr yn ochr â phapur Charles Darwin yn Llundain yn 1858. Fe’i galwyd yn dad bioddaearyddiaeth, ac mae’r llinell sy’n rhannu anifeiliaid Asia oddi wrth rai Awstralia yn dal i ddwyn ei enw.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
+        "Ganed Alfred Russel Wallace ym Mrynbuga, a daeth yn naturiaethwr ym mryniau a chymoedd Cymru. Yn Ynysfor Malay daeth o hyd, ar ei ben ei hun, i ddamcaniaeth esblygiad drwy ddethol naturiol, a darllenwyd ei bapur ochr yn ochr â phapur Charles Darwin yn Llundain yn 1858. Fe’i galwyd yn dad bioddaearyddiaeth, ac mae’r llinell sy’n nodi’r newid o anifeiliaid Asia tuag at rai Awstralia yn dal i ddwyn ei enw.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
         "|| Ganed | 8 Ionawr 1823, Llanbadog, ger Brynbuga",
         "|| Blynyddoedd yng Nghymru | Tirfesurydd yn Sir Faesyfed ac yng Nghastell-nedd, 1839–1848",
         "|| Teithiau | Yr Amason, 1848–1852; Ynysfor Malay, 1854–1862",
@@ -521,7 +521,7 @@ LONG["alfred-russel-wallace"] = dict(
         "Yn 1848 hwyliodd i Dde America gyda’i gyfaill Henry Walter Bates, a threuliodd bedair blynedd ar yr Amason a’r Rio Negro. O 1854 hyd 1862 teithiodd drwy Ynysfor Malay, yn casglu ac yn astudio anifeiliaid ynys ar ôl ynys.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
         "Yno y gweithiodd allan ddamcaniaeth esblygiad drwy ddethol naturiol, yn annibynnol ar Charles Darwin. Anfonodd ei ysgrif at Darwin, ac ar 1 Gorffennaf 1858 darllenwyd y ddau bapur gyda’i gilydd yn y Gymdeithas Linneaidd yn Llundain.[[cite:pi-arw-dwb,g32-smith-ternate]]",
         "## Tad bioddaearyddiaeth",
-        "Ymhlith yr ynysoedd gwelodd mai anifeiliaid o fath Asia oedd yn y gorllewin, ac anifeiliaid o fath Awstralia yn y dwyrain. Gelwir y llinell a dynnodd rhyngddynt yn Llinell Wallace hyd heddiw. Enillodd ei lyfrau The Geographical Distribution of Animals (1876) ac Island Life (1880) yr enw ‘tad bioddaearyddiaeth’ iddo.[[cite:pi-arw-dwb]]",
+        "Ymhlith yr ynysoedd gwelodd newid amlwg ym mywyd yr anifeiliaid ar draws y llinell a elwir yn Llinell Wallace hyd heddiw. I’r gorllewin ohoni, anifeiliaid o darddiad Asiaidd sydd gan mwyaf; ar yr ynysoedd yn union i’r dwyrain, a elwir bellach yn Wallacea, mae mathau Asiaidd ac Awstralaidd yn cwrdd, a llawer na cheir mohonynt yn unman arall. Enillodd ei lyfrau The Geographical Distribution of Animals (1876) ac Island Life (1880) yr enw ‘tad bioddaearyddiaeth’ iddo.[[cite:pi-arw-dwb]]",
         "Roedd yn awdur diflino, gyda 22 o lyfrau a thros 700 o gyhoeddiadau eraill i’w enw. Fe’i hetholwyd yn Gymrawd y Gymdeithas Frenhinol yn 1893 a derbyniodd yr Urdd Teilyngdod yn 1908.[[cite:pi-arw-dwb]]",
         "## Cyfaill i Gymru hyd y diwedd",
         "Yn ei hunangofiant My Life (1905) ysgrifennodd am rinweddau’r iaith Gymraeg a’i diwylliant, a dyfynnodd o’i gof ddarnau hir o’r Beibl Cymraeg. Cefnogai Ymreolaeth i Gymru a mynnai y dylid dysgu gwyddoniaeth drwy gyfrwng y Gymraeg.[[cite:pi-arw-dwb]]",

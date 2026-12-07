@@ -979,7 +979,7 @@ LONG["brynonnen869"] = dict(
         "In 869 the greatest king in Wales was Rhodri, son of Merfyn Frych. He had ruled Gwynedd since 844 and Powys since 855, and in 856 he had killed Horm, the leader of the Danes.[[cite:pk-rhodri-dwb,b3b-wcd-rhodri]] His wife Angharad was the sister of Gwgon, the last king of Ceredigion of the old line, and after Gwgon’s death Rhodri’s rule spread over Ceredigion and Ystrad Tywi as well.[[cite:b3b-wcd-gwgon,pk-rhodri-dwb]]",
         "In the south-east, Meurig ab Arthfael was king of Gwent, and about 870 Hywel ap Rhys ruled Glywysing.[[cite:b3b-wcd-ithel,b3b-lloyd-south]] Any of these kingdoms might have fought at Bryn Onnen; the annal does not say which.[[cite:b3b-ac-brynonnen]]",
         "## What the line keeps",
-        "The Welsh chronicler thought the battle worth its own line, beside the deaths of kings and the fall of York and of Alt Clud. Eleven centuries later its name is still remembered in two languages: ‘Bryn Onnen’ in the Annals, ‘Cryn Onen’ in the Brut.[[cite:b3b-ac-brynonnen,b3b-brut-brynonnen]]",
+        "The Welsh chronicler thought the battle worth its own line, beside the deaths of kings and the fall of York and of Alt Clud. Eleven centuries later its Welsh name is still remembered in two forms: ‘Bryn Onnen’ in the Annals, ‘Cryn Onen’ in the Brut.[[cite:b3b-ac-brynonnen,b3b-brut-brynonnen]]",
     ],
     cy=[
         "Dan y flwyddyn 869 mae Annales Cambriae yn cofnodi un llinell: ‘Brwydr Bryn Onnen.’ Nid ydynt yn dweud pwy a ymladdodd yno, pwy a enillodd, na lle’r oedd y bryn, ac nid oes unrhyw gofnod cynnar arall yn dweud mwy.[[cite:b3b-ac-brynonnen]] Yr hyn y gellir ei ddweud yn onest yw’r hyn a ddywed y llinell yn y ddau gronicl, ystyr ei henw, a’r hyn a ddigwyddai yng Nghymru a Phrydain yn y blynyddoedd o’i chwmpas.[[cite:b3b-ac-brynonnen,b3b-brut-brynonnen]]",
@@ -994,7 +994,7 @@ LONG["brynonnen869"] = dict(
         "Yn 869 y brenin mwyaf yng Nghymru oedd Rhodri, mab Merfyn Frych. Bu’n rheoli Gwynedd er 844 a Phowys er 855, ac yn 856 roedd wedi lladd Horm, arweinydd y Daniaid.[[cite:pk-rhodri-dwb,b3b-wcd-rhodri]] Roedd ei wraig Angharad yn chwaer i Wgon, brenin olaf Ceredigion o’r hen linach, ac wedi marw Gwgon ymestynnodd rheolaeth Rhodri dros Geredigion ac Ystrad Tywi hefyd.[[cite:b3b-wcd-gwgon,pk-rhodri-dwb]]",
         "Yn y de-ddwyrain, Meurig ab Arthfael oedd brenin Gwent, a thua 870 Hywel ap Rhys a reolai Glywysing.[[cite:b3b-wcd-ithel,b3b-lloyd-south]] Gallai unrhyw un o’r teyrnasoedd hyn fod wedi ymladd ym Mryn Onnen; nid yw’r cofnod yn dweud pa un.[[cite:b3b-ac-brynonnen]]",
         "## Yr hyn a geidw’r llinell",
-        "Barnodd y croniclydd Cymreig fod y frwydr yn haeddu ei llinell ei hun, wrth ochr marw brenhinoedd a chwymp Efrog ac Alt Clud. Un ganrif ar ddeg yn ddiweddarach mae ei henw’n dal ar gof mewn dwy iaith: ‘Bryn Onnen’ yn yr Annales, ‘Cryn Onen’ yn y Brut.[[cite:b3b-ac-brynonnen,b3b-brut-brynonnen]]",
+        "Barnodd y croniclydd Cymreig fod y frwydr yn haeddu ei llinell ei hun, wrth ochr marw brenhinoedd a chwymp Efrog ac Alt Clud. Un ganrif ar ddeg yn ddiweddarach mae ei henw Cymraeg yn dal ar gof mewn dwy ffurf: ‘Bryn Onnen’ yn yr Annales, ‘Cryn Onen’ yn y Brut.[[cite:b3b-ac-brynonnen,b3b-brut-brynonnen]]",
     ],
 )
 

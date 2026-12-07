@@ -413,7 +413,7 @@ TEACH = {
  "tudor": dict(qEn="Did the Tudors help Wales or harm it?", qCy="Ai helpu Cymru neu ei niweidio wnaeth y Tuduriaid?",
   aEn=["Compare the Acts of Union with the Welsh Bible of 1588: one pushed Welsh out of the courts, the other put it in every church. Which mattered more?", "Find out about the first Welsh chapel at Llanfaches in 1639. Why did people want to worship in their own way?", "Write a letter home from a Welsh soldier after the battle of St Fagans in 1648."],
   aCy=["Cymharwch y Deddfau Uno â Beibl Cymraeg 1588: gwthiodd y naill y Gymraeg o’r llysoedd, a rhoddodd y llall hi ym mhob eglwys. Pa un oedd bwysicaf?", "Darganfyddwch am y capel Cymraeg cyntaf yn Llanfaches yn 1639. Pam roedd pobl eisiau addoli yn eu ffordd eu hunain?", "Ysgrifennwch lythyr adref gan filwr o Gymro ar ôl brwydr Sain Ffagan yn 1648."]),
- "revival": dict(qEn="How did Wales become a nation of readers, hymn singers and eisteddfodau?", qCy="Sut y daeth Cymru’n genedl o ddarllenwyr, cantorion emynau ac eisteddfodau?",
+ "revival": dict(qEn="How did reading, hymn singing and eisteddfodau become part of everyday life in Wales?", qCy="Sut y daeth darllen, canu emynau ac eisteddfodau yn rhan o fywyd bob dydd yng Nghymru?",
   aEn=["Find out how Griffith Jones’s circulating schools worked, and plan a three-month school of your own.", "Sing or read a hymn by Pantycelyn and talk about the pictures in its words.", "Find out what the Gwyneddigion Society did for the eisteddfod, and design a bardic chair for your class."],
   aCy=["Darganfyddwch sut roedd ysgolion cylchynol Griffith Jones yn gweithio, a chynlluniwch eich ysgol dri mis eich hun.", "Canwch neu darllenwch emyn gan Bantycelyn a thrafodwch y lluniau yn ei eiriau.", "Darganfyddwch beth wnaeth Cymdeithas y Gwyneddigion dros yr eisteddfod, a chynlluniwch gadair farddol i’ch dosbarth."]),
 }
@@ -423,7 +423,7 @@ ERA_Q = {
  "ancient": ("Who were the first people of Wales, and who raised its great stone tombs?", "Pwy oedd pobl gyntaf Cymru, a phwy a gododd ei beddrodau cerrig mawr?"),
  "britons": ("Who built the hillforts of Wales, and who were the druids of Môn?", "Pwy a gododd fryngaerau Cymru, a phwy oedd derwyddon Môn?"),
  "glyndwr": ("Why did Owain Glyndŵr rise, and what did he want for Wales?", "Pam y cododd Owain Glyndŵr, a beth oedd ei eisiau i Gymru?"),
- "revival": ("How did Wales become a nation of readers, hymns and eisteddfodau?", "Sut y daeth Cymru’n genedl o ddarllenwyr, emynau ac eisteddfodau?"),
+ "revival": ("How did reading, hymn singing and eisteddfodau become part of everyday life in Wales?", "Sut y daeth darllen, canu emynau ac eisteddfodau yn rhan o fywyd bob dydd yng Nghymru?"),
 }
 
 # the Visiting box on the new place pages (src/visit.py)

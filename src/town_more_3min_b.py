@@ -97,7 +97,7 @@ _brut("t3b-brut-caereinion",
 
 ADD["town-llanfair-caereinion"] = dict(en=[
     "## The name",
-    "Llanfair is the church of St Mary. Caer is a fortress and Einion the river beside the town, and the caer is an old British camp about three miles away, parts of which can still be seen.[[cite:t3b-morgan-llanfair]]",
+    "Llanfair is the church of St Mary. Thomas Morgan, in his Place-Names of Wales, read Caereinion as the fortress by the Einion, the river beside the town, which is also called the Banwy, and placed the caer at an old British camp about three miles away, parts of which can still be seen.[[cite:t3b-morgan-llanfair]]",
     "## The heart of Powys",
     "In the early church Meifod was the mother church of this part of Powys, and signs of its rule reach as far as Llanfair Caereinion. Just above Meifod stood Mathrafal, the chief seat of Powys and one of the three royal courts of Wales, and behind it rolled the hills of the great commote of Caereinion. J. E. Lloyd called it the heart of southern Powys, where its princes could find a refuge in their hour of greatest need.[[cite:t3b-lloyd-caereinion]]",
     "## Caereinion and the princes",
@@ -106,7 +106,7 @@ ADD["town-llanfair-caereinion"] = dict(en=[
     "On 18 July 1961 the railway’s first engine, The Earl, came back to the line, and spare carriages were found from an Admiralty line in Kent. When floods damaged the bridge over the Banwy in December 1964, gifts and the Royal Engineers put it right. Four balcony coaches came as a gift from the Zillertalbahn in the Austrian Tyrol in 1968, the line reopened to Sylfaen in 1972, a run of just over five miles from Llanfair, and in March 1974 the volunteers bought the railway outright from British Railways for £8,000.[[cite:g02-wllr-history]]",
 ], cy=[
     "## Yr enw",
-    "Llanfair yw eglwys y Santes Fair. Ystyr caer yw amddiffynfa ac Einion yw’r afon ger y dref, a hen wersyll y Brythoniaid tua thair milltir i ffwrdd yw’r gaer, a gellir gweld rhannau ohono o hyd.[[cite:t3b-morgan-llanfair]]",
+    "Llanfair yw eglwys y Santes Fair. Darllenodd Thomas Morgan, yn ei Place-Names of Wales, Gaereinion fel yr amddiffynfa ger afon Einion, yr afon ger y dref a elwir hefyd yn Banwy, a gosododd y gaer mewn hen wersyll Brythonig tua thair milltir i ffwrdd, a gellir gweld rhannau ohono o hyd.[[cite:t3b-morgan-llanfair]]",
     "## Calon Powys",
     "Yn yr hen eglwys Meifod oedd mam-eglwys y rhan hon o Bowys, ac mae olion ei hawdurdod i’w cael mor bell â Llanfair Caereinion. Ychydig uwchlaw Meifod safai Mathrafal, prif lys Powys ac un o dri llys brenhinol Cymru, a thu ôl iddo codai bryniau cwmwd mawr Caereinion. Galwodd J. E. Lloyd ef yn galon de Powys, lle gallai ei thywysogion gael lloches yn awr eu hangen mwyaf.[[cite:t3b-lloyd-caereinion]]",
     "## Caereinion a’r tywysogion",

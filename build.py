@@ -941,10 +941,10 @@ def footer():
     # The text is shared under Creative Commons BY-NC 4.0 so schools and teachers may reuse it; photos keep their own licences.
     cc = '<a rel="license noopener" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">'  # the copy lines below are HTML, not escaped
     copy_en = (f"© {yrs} {COPYRIGHT_OWNER}. The text of this site is shared under a {cc}Creative Commons Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0)</a>: "
-               f"you may share, print and adapt it for any non-commercial use, such as in schools, as long as you credit {COPYRIGHT_OWNER}, link to the page and say if you made changes. "
+               f"you may share, print and adapt it for any non-commercial use, such as in schools, as long as you credit {COPYRIGHT_OWNER}, link to the page and the licence, and say if you made changes. "
                "Photographs belong to their own creators and are used under their own licences, shown with each one.")
     copy_cy = (f"© {yrs} {COPYRIGHT_OWNER_CY}. Rhennir testun y wefan hon dan {cc}drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0)</a>: "
-               f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. "
+               f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac i’r drwydded, ac yn dweud os newidioch chi rywbeth. "
                "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
     return ('<footer class="site-foot"><div class="wrap"><div class="foot-top">'
             f'{follow_box("foot")}{SUP.foot_card()}<p class="big">Diolch<span>.</span></p>'
@@ -2294,11 +2294,11 @@ def teachers_page():
                    f'<ol class="l-en" lang="en">{acts_en}</ol><ol class="l-cy" lang="cy">{acts_cy}</ol></article>')
     sheets = "".join(quiz_sheet(era) for era in D.ERAS)
     intro_en = ["History of Wales is free to use in the classroom. Every page works in English and Welsh, and every event links to a source, so pupils can practise checking evidence.",
-                "The text is shared under a Creative Commons BY-NC 4.0 licence, so you may copy, print and adapt it for lessons and worksheets, as long as you credit History of Wales, link to the page and say if you made changes. Photographs keep their own licences, shown with each one.",
+                "The site’s text is available under a Creative Commons Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0). For non-commercial classroom use, you may copy, print and adapt it for lessons and worksheets if you credit History of Wales, link to the page and the licence, and say if you made changes. Photographs keep their own licences, shown with each one.",
                 "The ideas below fit the Humanities Area of Learning and Experience in the Curriculum for Wales, with its focus on cynefin, enquiry and the diverse stories of Wales. Adapt them freely.",
                 "On the worksheets and in the packs, every event and person carries a small label that says how we know about them: archaeology, early chronicle or recorded, and Mabinogi for a figure of the Four Branches. The labels appear on the printed worksheets too, so pupils can talk about the different kinds of evidence."]
     intro_cy = ["Mae Hanes Cymru am ddim i’w ddefnyddio yn y dosbarth. Mae pob tudalen yn gweithio yn Gymraeg ac yn Saesneg, ac mae pob digwyddiad yn cysylltu â ffynhonnell, fel y gall disgyblion ymarfer gwirio tystiolaeth.",
-                "Rhennir y testun dan drwydded Creative Commons BY-NC 4.0, felly gallwch ei gopïo, ei argraffu a’i addasu ar gyfer gwersi a thaflenni gwaith, cyn belled â’ch bod yn cydnabod Hanes Cymru, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. Mae gan y ffotograffau eu trwyddedau eu hunain, a ddangosir gyda phob un.",
+                "Mae testun y wefan ar gael dan drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0). Ar gyfer defnydd anfasnachol yn y dosbarth, gallwch ei gopïo, ei argraffu a’i addasu ar gyfer gwersi a thaflenni gwaith os ydych yn cydnabod Hanes Cymru, yn rhoi dolen i’r dudalen ac i’r drwydded, ac yn dweud os newidioch chi rywbeth. Mae gan y ffotograffau eu trwyddedau eu hunain, a ddangosir gyda phob un.",
                 "Mae’r syniadau isod yn addas ar gyfer Maes Dysgu a Phrofiad y Dyniaethau yng Nghwricwlwm i Gymru, gyda’i bwyslais ar gynefin, ymholi a straeon amrywiol Cymru. Addaswch nhw fel y mynnwch.",
                 "Ar y taflenni gwaith ac yn y pecynnau, mae label bach ar bob digwyddiad a pherson sy’n dweud sut rydyn ni’n gwybod amdanyn nhw: archaeoleg, cronicl cynnar neu wedi’i gofnodi, a Mabinogi ar gyfer un o gymeriadau’r Pedair Cainc. Mae’r labeli ar y taflenni gwaith printiedig hefyd, fel y gall disgyblion drafod y gwahanol fathau o dystiolaeth."]
     main = (hero("industrial", f'<a href="index.html">{SITE}</a>', "book", "For teachers", "I athrawon", "History of Wales in the classroom", "Hanes Cymru yn y dosbarth",

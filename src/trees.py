@@ -138,8 +138,8 @@ DEHEUBARTH = T("Cadell ap Rhodri", "d. 909", ("King of Seisyllwg", "Brenin Seisy
         T("Cadell ap Gruffudd", "d. 1175", ("Prince of Deheubarth", "Tywysog Deheubarth"), ("Won back Carmarthen and Llansteffan for the Welsh.", "Enillodd Gaerfyrddin a Llansteffan yn ôl i’r Cymry."), crown=True),
         T("Maredudd ap Gruffudd", "1130–1155", ("Prince of Deheubarth", "Tywysog Deheubarth"), crown=True),
         T(("Rhys ap Gruffudd, the Lord Rhys", "Rhys ap Gruffudd, yr Arglwydd Rhys"), "1132–1197", ("Prince of Deheubarth, ruler of all south Wales", "Tywysog Deheubarth, rheolwr holl dde Cymru"),
-          ("Son of Gwenllian. Married Gwenllian, daughter of Madog ap Maredudd of Powys. He held the first eisteddfod, at Cardigan, in 1176.",
-           "Mab Gwenllian. Priododd Gwenllian, merch Madog ap Maredudd o Bowys. Cynhaliodd yr eisteddfod gyntaf, yn Aberteifi, yn 1176."),
+          ("Son of Gwenllian. Married Gwenllian, daughter of Madog ap Maredudd of Powys. He held the first recorded eisteddfod, at Cardigan, in 1176.",
+           "Mab Gwenllian. Priododd Gwenllian, merch Madog ap Maredudd o Bowys. Cynhaliodd yr eisteddfod gyntaf a gofnodwyd, yn Aberteifi, yn 1176."),
           P("yr-arglwydd-rhys"), crown=True, id="lord-rhys", kids=[
          T("Gwenllian ferch Rhys", note=("The genealogies make her the wife of Ednyfed Fychan, the steward of Llywelyn Fawr, and so a foremother of the Tudors.",
                                           "Yn ôl yr achau, hi oedd gwraig Ednyfed Fychan, distain Llywelyn Fawr, ac felly un o hynafiaid y Tuduriaid."),

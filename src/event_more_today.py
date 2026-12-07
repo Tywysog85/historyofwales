@@ -918,7 +918,7 @@ ADD["A million Welsh speakers"] = dict(en=[
     "After school, Welsh-medium education for over-sixteens was to be reformed so that young people keep building their skills in both languages, and the economy was to be developed region by region so that every area shares in prosperity.[[cite:tx-c2050b-gov]]",
     "The first programme of work, for 2017 to 2021, was published on the same day as the plan.[[cite:tx-c2050b-gov]]",
     "## A law to match",
-    "The Welsh Language and Education Act was passed by the Senedd on 13 May 2025 and became law on 7 July 2025. It also set up a National Institute for Learning Welsh.[[cite:wr-act2025]]",
+    "The Welsh Language and Education Act was passed by the Senedd on 13 May 2025 and became law on 7 July 2025. It also provides for a ‘National Institute for Learning Welsh’, from 1 August 2027.[[cite:wr-act2025]]",
 ], cy=[
     "## Tair thema",
     "Mae’r cynllun wedi’i adeiladu ar dair thema sy’n pwyso ar ei gilydd: mwy o bobl sy’n siarad Cymraeg, mwy o ddefnydd o’r Gymraeg mewn bywyd bob dydd, a’r amodau iawn i’r iaith ffynnu.[[cite:tx-c2050b-gov]]",
@@ -934,7 +934,7 @@ ADD["A million Welsh speakers"] = dict(en=[
     "Ar ôl yr ysgol, roedd addysg cyfrwng Cymraeg i rai dros un ar bymtheg i’w diwygio fel bod pobl ifanc yn dal i adeiladu eu sgiliau yn y ddwy iaith, ac roedd yr economi i’w datblygu fesul rhanbarth fel bod pob ardal yn rhannu’r ffyniant.[[cite:tx-c2050b-gov]]",
     "Cyhoeddwyd y rhaglen waith gyntaf, ar gyfer 2017 i 2021, ar yr un diwrnod â’r cynllun.[[cite:tx-c2050b-gov]]",
     "## Cyfraith i gyfateb",
-    "Pasiwyd Deddf y Gymraeg ac Addysg gan y Senedd ar 13 Mai 2025 a daeth yn gyfraith ar 7 Gorffennaf 2025. Sefydlodd hefyd Athrofa Dysgu Cymraeg Genedlaethol.[[cite:wr-act2025]]",
+    "Pasiwyd Deddf y Gymraeg ac Addysg gan y Senedd ar 13 Mai 2025 a daeth yn gyfraith ar 7 Gorffennaf 2025. Mae hefyd yn darparu ar gyfer Athrofa Dysgu Cymraeg Genedlaethol, o 1 Awst 2027.[[cite:wr-act2025]]",
 ])
 
 # ---------------------------------------------------------------- Geraint Thomas wins the Tour

@@ -195,9 +195,9 @@ TRAILS = [
            "Ar y daith hon byddwch chi’n dilyn bywyd Hywel mewn chwe arhosfan ac yn edrych yn fanwl ar yr hyn a ddywedai ei gyfraith. Wrth fynd, gofynnwch i chi’ch hun y ddau gwestiwn y mae haneswyr yn eu gofyn bob amser: sut rydyn ni’n gwybod, a pham roedd yn bwysig? Daw’r atebion o’r hen groniclau, o geiniog ac o’r llyfrau cyfraith eu hunain. Yna profwch eich hun gyda’r cwis."],
   stops=[
    dict(href="person-hywel-dda.html", en="Hywel ap Cadell, Grandson of Rhodri", cy="Hywel ap Cadell, Ŵyr Rhodri",
-        textEn=["Hywel was the son of Cadell and a grandson of Rhodri Mawr, Rhodri the Great, the king who had beaten the Vikings on Anglesey in AD 856. After Rhodri, his family ruled in both the north and the south of Wales. Hywel inherited Seisyllwg, in the south-west, from his father. Through his marriage to Elen he gained Dyfed as well, and the two lands together became the kingdom of Deheubarth.",
+        textEn=["Hywel was the son of Cadell and a grandson of Rhodri Mawr, Rhodri the Great, the king who had defeated the Viking leader Horm in AD 856. After Rhodri, his family ruled in both the north and the south of Wales. Hywel inherited Seisyllwg, in the south-west, from his father. Through his marriage to Elen he gained Dyfed as well, and the two lands together became the kingdom of Deheubarth.",
                 "Hywel is the only ruler of medieval Wales whom later ages called ‘the Good’. Why? Partly because of his law, and partly because he kept his land at peace in a dangerous age. How do we know about him? Mostly from short entries in the Annals of Wales, from the preface written at the start of the lawbooks, and from a silver penny with his name on it. The house he founded later ruled from Dinefwr, and the princes of Deheubarth were proud to be his descendants."],
-        textCy=["Roedd Hywel yn fab i Gadell ac yn ŵyr i Rodri Mawr, y brenin a drechodd y Llychlynwyr yn 856 OC. Ar ôl Rhodri, roedd ei deulu’n teyrnasu yng ngogledd a de Cymru. Etifeddodd Hywel Seisyllwg, yn y de-orllewin, gan ei dad. Drwy ei briodas ag Elen enillodd Ddyfed hefyd, a daeth y ddwy wlad ynghyd yn deyrnas Deheubarth.",
+        textCy=["Roedd Hywel yn fab i Gadell ac yn ŵyr i Rodri Mawr, y brenin a drechodd yr arweinydd Llychlynnaidd Horm yn 856 OC. Ar ôl Rhodri, roedd ei deulu’n teyrnasu yng ngogledd a de Cymru. Etifeddodd Hywel Seisyllwg, yn y de-orllewin, gan ei dad. Drwy ei briodas ag Elen enillodd Ddyfed hefyd, a daeth y ddwy wlad ynghyd yn deyrnas Deheubarth.",
                 "Hywel yw’r unig reolwr yng Nghymru’r Oesoedd Canol a gafodd ei alw’n ‘Dda’ gan oesoedd diweddarach. Pam? Yn rhannol oherwydd ei gyfraith, ac yn rhannol am iddo gadw ei wlad mewn heddwch mewn oes beryglus. Sut rydyn ni’n gwybod amdano? Yn bennaf o gofnodion byr yn Annales Cambriae, o’r rhagymadrodd ar ddechrau’r llyfrau cyfraith, ac o geiniog arian sy’n dwyn ei enw. Yn ddiweddarach bu’r llinach a sefydlodd yn teyrnasu o Ddinefwr, ac roedd tywysogion Deheubarth yn falch o fod yn ddisgynyddion iddo."],
         lookEn="On the full page, find the box that explains the name Hywel Dda. Which everyday word does ‘Dda’ come from?",
         lookCy="Ar y dudalen lawn, dewch o hyd i’r blwch sy’n egluro’r enw Hywel Dda. O ba air bob dydd y daw ‘Dda’?"),
@@ -246,8 +246,8 @@ TRAILS = [
   quiz=[
    ("Whose grandson was Hywel Dda?", "Ŵyr i bwy oedd Hywel Dda?",
     [("Owain Gwynedd", "Owain Gwynedd"), ("Rhodri Mawr", "Rhodri Mawr"), ("Llywelyn the Great", "Llywelyn Fawr")], 1,
-    "Hywel was the son of Cadell and a grandson of Rhodri Mawr, the king who beat the Vikings on Anglesey in AD 856.",
-    "Roedd Hywel yn fab i Gadell ac yn ŵyr i Rodri Mawr, y brenin a drechodd y Llychlynwyr yn 856 OC."),
+    "Hywel was the son of Cadell and a grandson of Rhodri Mawr, the king who defeated the Viking leader Horm in AD 856.",
+    "Roedd Hywel yn fab i Gadell ac yn ŵyr i Rodri Mawr, y brenin a drechodd yr arweinydd Llychlynnaidd Horm yn 856 OC."),
    ("Why does Hywel’s journey to Rome tell us his kingdom was secure?", "Pam mae taith Hywel i Rufain yn dangos bod ei deyrnas yn ddiogel?",
     [("A king could only leave for so long if his land was settled", "Dim ond os oedd ei wlad yn sefydlog y gallai brenin adael am gyhyd"), ("Rome paid him to come", "Talodd Rhufain iddo ddod"), ("He took his whole army with him", "Aeth â’i fyddin gyfan gydag ef")], 0,
     "The journey took months. Only a king whose kingdom was settled and secure could leave it for so long.",

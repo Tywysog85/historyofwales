@@ -213,8 +213,8 @@ GROUPS = [
  ]),
  dict(id="modern", en="Industry and modern Wales", cy="Diwydiant a Chymru fodern", qs=[
   Q("coal", "How important was Welsh coal?", "Pa mor bwysig oedd glo Cymru?",
-    "In the years before 1914 south Wales steam coal fuelled the navies and liners of the world. Wales mined 57 million tons in 1913, Cardiff was the greatest coal port on earth, and the first million-pound cheque was signed in its Coal Exchange.",
-    "Yn y blynyddoedd cyn 1914 tanwyddai glo stêm de Cymru lynges a llongau mawr y byd. Cloddiodd Cymru 57 miliwn tunnell yn 1913, Caerdydd oedd porthladd glo mwyaf y byd, a llofnodwyd y siec miliwn punt gyntaf yn ei Chyfnewidfa Lo.",
+    "In the years before 1914 south Wales steam coal fuelled the navies and liners of the world. Wales mined 57 million tons in 1913, Cardiff was the greatest coal port on earth, and Cardiff tradition credits its Coal Exchange with the first million-pound cheque.",
+    "Yn y blynyddoedd cyn 1914 tanwyddai glo stêm de Cymru lynges a llongau mawr y byd. Cloddiodd Cymru 57 miliwn tunnell yn 1913, Caerdydd oedd porthladd glo mwyaf y byd, ac yn ôl traddodiad Caerdydd, yn ei Chyfnewidfa Lo y llofnodwyd y siec filiwn punt gyntaf.",
     ["story-coal.html", "a-z.html#az-coal"]),
   Q("first-industrial", "Was Wales the first industrial nation?", "Ai Cymru oedd y genedl ddiwydiannol gyntaf?",
     "By 1851 more people in Wales worked in industry than in farming, making it, with England, the first industrial nation in the world. Merthyr made more iron than anywhere on earth, Swansea smelted most of the world’s copper, and Gwynedd roofed the world with slate.",
