@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## New skills
 Short forms; full wording in the archive (see the pointer at the end).
 
+- **Release and accessibility checks (7 Dec 2026):** `src/release_checks.py` runs in the build (search marks match, newest 12 What's New links in search, ld+json parses, `#section` and scripted map/timeline targets exist, castle map years match place pages, print text dark); a castle's map year comes from Wikidata, fix it in `YEAR_FIX` in `tools/castles_from_wikidata.py`. Browser: `AXE=<axe.min.js> node tools/a11y_check.js` (axe WCAG 2.2 AA, keyboard, 200/400% zoom, reduced motion, forced colours, returning visitor, midnight with `page.clock.fastForward`; `runFor` hangs on the 3D home page).
+
 **Ifan's 3D models**
 - **Swap a revised model:** `add_recon.py` deletes `poster.webp` (copy it aside, `cp` back as `poster.webp`); re-copy his HTML right before (he re-saves). After a shrink (Glyndyfrdwy) `git rm` the old hand-made `model-data.N.bin` parts and set `mb=` in `src/recon3d.py`. Strata Florida-style viewers set views in `i(w)`: `fix_stops` has that pattern. Dinefwr stops test ~20 min (background).
 - **Welsh notes:** `tools/recon_cy/<id>.json` (keys = exact English, per text piece); check every changed stop text/paragraph has a key (grab up to the closing `"`), then `add_recon.py --cy <id>`; Welsh pages add `cy` to the viewer address (`R3D.JS`); leftovers at `/recon/<id>/index.html?cy`.
