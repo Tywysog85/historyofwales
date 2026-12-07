@@ -9,7 +9,8 @@ GROUPS in src/unishub.py. The full list of pages still to write: /mnt/project-fi
 import importlib
 
 FILES = ("lampeter", "aberystwyth", "cardiff", "bangor", "bangor_normal", "swansea", "medicine", "trinity_carmarthen",
-         "carmarthen_academy", "swansea_training", "caerleon", "barry", "coleg_harlech", "brecon_memorial", "bala")
+         "carmarthen_academy", "swansea_training", "caerleon", "barry", "coleg_harlech", "brecon_memorial", "bala",
+         "trefeca", "ystrad_meurig", "baptist_south", "baptist_north", "bala_bangor", "st_michaels")
 MODS = []
 for _f in FILES:
     try:
