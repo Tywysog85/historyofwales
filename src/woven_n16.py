@@ -225,7 +225,7 @@ WOVEN = {}
 
 # ---------------------------------------------------------------- Huail (Library page; companion story only)
 WOVEN["text:huail"] = dict(en=[
-    "|| Written | about 1530–1550, in the chronicle of Elis Gruffydd",
+    "|| Written | about 1530–1552, in the chronicle of Elis Gruffydd",
     "|| Places | Edeirnion, and Ruthin, where Maen Huail stands in the square",
     "|| People | Huail son of Caw, his brother Gildas, Arthur",
     "Huail son of Caw was one of the many sons of Caw of Prydyn, and the brother of Saint Gildas. Culhwch and Olwen names him among the men of Arthur’s court, one who ‘never yet made a request at the hand of any lord’, and the triads count him among the three battle-crowned men of the Island of Britain.[[cite:g83-lbs-gildas-huail,g45-lbs-caw,g83-culhwch-huail,wt-mj-pen54]] The Life of Gildas written by Caradog of Llancarfan writes that he was a bold warrior who raided Arthur’s lands from the North, and that Arthur pursued him and killed him.[[cite:g83-lbs-gildas-huail,pm-caradog-dwb]]",
@@ -265,7 +265,7 @@ WOVEN["text:huail"] = dict(en=[
     "The chronicle of Elis Gruffydd is now counted among the treasures of the nation. In 2018 it was inscribed on the United Kingdom’s Memory of the World register, nominated by the National Library of Wales. Its medieval part keeps a store of traditional Welsh material found nowhere else, among it the stories of Taliesin and of Myrddin.[[cite:g3a-unesco]] The account of Huail and the dancing at Ruthin is one of those treasures, written down by a man of Flintshire in a garrison town across the sea, with the hills of the Clwyd valley in his memory.",
     "Below is the manuscript itself, photographed page by page.",
 ], cy=[
-    "|| Ysgrifennwyd | tua 1530–1550, yng nghronicl Elis Gruffydd",
+    "|| Ysgrifennwyd | tua 1530–1552, yng nghronicl Elis Gruffydd",
     "|| Lleoedd | Edeirnion, a Rhuthun, lle mae Maen Huail yn y sgwâr",
     "|| Pobl | Huail fab Caw, ei frawd Gildas, Arthur",
     "Roedd Huail fab Caw yn un o feibion niferus Caw o Brydyn, ac yn frawd i Sant Gildas. Mae Culhwch ac Olwen yn ei enwi ymhlith gwŷr llys Arthur, un ‘na ofynnodd erioed ddim ar law arglwydd’, ac mae’r trioedd yn ei gyfrif ymhlith tri thaleithiog cad Ynys Prydain.[[cite:g83-lbs-gildas-huail,g45-lbs-caw,g83-culhwch-huail,wt-mj-pen54]] Dywed Buchedd Gildas, a ysgrifennwyd gan Garadog o Lancarfan, ei fod yn rhyfelwr eofn a anrheithiai diroedd Arthur o’r Gogledd, ac i Arthur ei ymlid a’i ladd.[[cite:g83-lbs-gildas-huail,pm-caradog-dwb]]",

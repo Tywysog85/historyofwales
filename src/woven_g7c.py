@@ -134,11 +134,11 @@ WOVEN['event:The first Welsh dictionary'] = dict(en=[
 
 WOVEN['event:The Four Branches are written'] = dict(en=[
     'A Welsh writer whose name is not recorded shaped the Four Branches of the Mabinogi, the stories of Pwyll, Branwen, Manawydan and Math: a masterpiece of medieval storytelling.[[cite:g34-mabinogi-net,g11-breeze-dates]]',
-    '|| When | The eleventh or twelfth century',
+    '|| When | About 1090, at the end of the eleventh century',
     '|| Kept in | The White Book of Rhydderch (about 1350) and the Red Book of Hergest (about 1382–1410)',
     '|| In English | Lady Charlotte Guest, 1838–1849',
     '## A Masterpiece Without a Name',
-    'No name is written in the books. In 2018 Andrew Breeze looked back over everything written on the question since 1897 and placed the stories in the 1120s or early 1130s; certainly they come from before the fall of Gwynedd in 1282.[[cite:g11-breeze-dates]]',
+    'No name is written in the books. I give them about 1090, at the end of the eleventh century; in 2018 Andrew Breeze looked back over everything written on the question since 1897 and placed them a little later, in the 1120s or early 1130s. Certainly they come from before the fall of Gwynedd in 1282.[[cite:g11-breeze-dates]]',
     'The oldest copy is a fragment in the manuscript Peniarth 6, older than the White Book of Rhydderch. Ifor Williams took its old spelling stryw as a sign that the stories were older than the coming of the Normans; careful copyists also kept old spellings like this for many reasons.[[cite:g11-parker-branwen,bk3-parker-stryw]]',
     'The name comes from the stories themselves: the second, third and fourth each end with the words: thus ends this portion of the Mabinogi.[[cite:g11-guest-branwen,g11-guest-manawyddan,g11-guest-math]] In the stories the word mab means both a son and a boy, and in the Fourth Branch the words of Gwydion and Arianrhod about the boy Lleu play on both meanings.[[cite:g11-parker-math]] In Lady Charlotte Guest’s text the first story alone ends with the form Mabinogion, and The Mabinogion was the name she gave to her translation of these and other stories.[[cite:g11-guest-pwyll,pi-cguest-dwb]]',
     'Each branch is its own story, but one hero, Pryderi, appears in all four.[[cite:g01-parker-pwyll,g01-parker-branwen,g01-parker-manawydan,g01-parker-math]]',
@@ -185,11 +185,11 @@ WOVEN['event:The Four Branches are written'] = dict(en=[
     'From a writer whose name is not recorded, through the scribes of the White Book and the Red Book, to Dowlais and a poet laureate, the Four Branches have travelled far, and the places they name, from Gorsedd Arberth to Harlech, Aberffraw, Bedd Branwen and Tomen y Mur, are still there to visit in Wales.',
 ], cy=[
     'Lluniodd awdur o Gymro nad yw ei enw ar gof Bedair Cainc y Mabinogi, straeon Pwyll, Branwen, Manawydan a Math: campwaith adrodd straeon yr Oesoedd Canol.[[cite:g34-mabinogi-net,g11-breeze-dates]]',
-    '|| Pryd | Yr unfed neu’r ddeuddegfed ganrif',
+    '|| Pryd | Tua 1090, ar ddiwedd yr unfed ganrif ar ddeg',
     '|| Yn | Llyfr Gwyn Rhydderch (tua 1350) a Llyfr Coch Hergest (tua 1382–1410)',
     '|| Yn Saesneg | Yr Arglwyddes Charlotte Guest, 1838–1849',
     '## Campwaith Heb Enw',
-    'Nid oes enw wedi’i ysgrifennu yn y llyfrau. Yn 2018 bwriodd Andrew Breeze olwg dros bopeth a ysgrifennwyd ar y pwnc er 1897, a gosod y straeon yn yr 1120au neu ddechrau’r 1130au; yn sicr maent yn hŷn na chwymp Gwynedd yn 1282.[[cite:g11-breeze-dates]]',
+    'Nid oes enw wedi’i ysgrifennu yn y llyfrau. Rwy’n eu gosod tua 1090, ar ddiwedd yr unfed ganrif ar ddeg; yn 2018 bwriodd Andrew Breeze olwg dros bopeth a ysgrifennwyd ar y pwnc er 1897, a’u gosod ychydig yn ddiweddarach, yn yr 1120au neu ddechrau’r 1130au. Yn sicr maent yn hŷn na chwymp Gwynedd yn 1282.[[cite:g11-breeze-dates]]',
     'Y copi hynaf yw dryll yn y llawysgrif Peniarth 6, sy’n hŷn na Llyfr Gwyn Rhydderch. Cymerodd Ifor Williams ei hen sillafiad stryw yn arwydd fod y straeon yn hŷn na dyfodiad y Normaniaid; cadwai copïwyr gofalus hen sillafiadau fel hyn hefyd am sawl rheswm.[[cite:g11-parker-branwen,bk3-parker-stryw]]',
     'Daw’r enw o’r straeon eu hunain: mae’r ail, y drydedd a’r bedwaredd yn gorffen â’r geiriau: ac fel hyn y terfyna’r gainc hon o’r Mabinogi.[[cite:g11-guest-branwen,g11-guest-manawyddan,g11-guest-math]] Yn y straeon gall y gair mab olygu mab i rywun a bachgen hefyd, ac yn y Bedwaredd Gainc mae geiriau Gwydion ac Arianrhod am y bachgen Lleu yn chwarae ar y ddau ystyr.[[cite:g11-parker-math]] Yn nhestun y Fonesig Charlotte Guest y stori gyntaf yn unig sy’n gorffen â’r ffurf Mabinogion, a The Mabinogion oedd yr enw a roddodd ar ei chyfieithiad o’r straeon hyn ac eraill.[[cite:g11-guest-pwyll,pi-cguest-dwb]]',
     'Mae pob cainc yn stori ei hun, ond mae un arwr, Pryderi, yn y pedair.[[cite:g01-parker-pwyll,g01-parker-branwen,g01-parker-manawydan,g01-parker-math]]',

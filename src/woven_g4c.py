@@ -186,7 +186,7 @@ WOVEN['battle:cunedda'] = dict(en=[
 ])
 WOVEN['battle:gwrgystu'] = dict(en=[
     'Three years after Carno the two royal houses met again, this time in the heart of Gwynedd. The Brut records that ‘a great slaughter took place between the sons of Idwal and the sons of Howel, in the action of Conwy at Llanrwst’, and that afterwards Ceredigion was laid waste by the sons of Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]',
-    '> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, the year 952, Red Book of Hergest',
+    '> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, Red Book of Hergest',
     '!! person-hywel-dda',
     '## Hywel the Good and the House of Idwal',
     'The quarrel that ended by the Conwy began in the days of Hywel Dda. For years Hywel in the south and Idwal Foel ab Anarawd in the north ruled side by side under the overlordship of the English king Athelstan. Idwal had ruled Gwynedd since the death of his father Anarawd in 916, and Hywel had built up his own realm piece by piece: Seisyllwg, which he shared with his brother Clydog until Clydog died in 920, and Dyfed, which came to him through his marriage to Elen, daughter and heiress of Llywarch, the last of its old royal line.[[cite:g4c7-wcd-hywel,g4c7-lloyd-hywel]]',
@@ -226,7 +226,7 @@ WOVEN['battle:gwrgystu'] = dict(en=[
     'So the fight by the Conwy settled the question for a generation. The house of Idwal kept Gwynedd, and when a king of the south ruled the north again, it was not Owain but his son Maredudd, thirty-two years after Llanrwst. The Bruts call Maredudd ‘clotuorussaf vrenhin y brytanyeit’, the most famous king of the Britons. The two houses that had met in the Conwy valley in 954 went on, between them, to give Wales its kings for the rest of the age.[[cite:f9a-lloyd-954]]',
 ], cy=[
     'Dair blynedd wedi Carno cyfarfu’r ddau dŷ brenhinol eto, y tro hwn yng nghanol Gwynedd. Mae’r Brut yn cofnodi i ‘laddfa fawr ddigwydd rhwng meibion Idwal a meibion Hywel, yng ngwaith Conwy yn Llanrwst’, ac i Geredigion wedyn gael ei hanrheithio gan feibion Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]',
-    '> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, y flwyddyn 952, Llyfr Coch Hergest',
+    '> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, Llyfr Coch Hergest',
     '!! person-hywel-dda',
     '## Hywel Dda a thŷ Idwal',
     'Yn nyddiau Hywel Dda y dechreuodd y gynnen a ddaeth i ben ger afon Conwy. Am flynyddoedd bu Hywel yn y de ac Idwal Foel ab Anarawd yn y gogledd yn teyrnasu ochr yn ochr dan oruchafiaeth y brenin Seisnig Athelstan. Bu Idwal yn rheoli Gwynedd ers marw ei dad Anarawd yn 916, ac roedd Hywel wedi adeiladu ei deyrnas ei hun fesul darn: Seisyllwg, a rannodd â’i frawd Clydog nes i Glydog farw yn 920, a Dyfed, a ddaeth iddo drwy ei briodas ag Elen, merch ac aeres Llywarch, yr olaf o’i hen linach frenhinol.[[cite:g4c7-wcd-hywel,g4c7-lloyd-hywel]]',
