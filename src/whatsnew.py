@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Dafydd ap Gwilym’s poems 87 to 125 in English", "Cerddi 87 i 125 Dafydd ap Gwilym yn Saesneg",
+     "In the Library, poems LXXXVII to CXXV of Dafydd ap Gwilym in the book of 1789, among them his praise of the crow and his poems to the Grey Friar and to the sun, now have a new English translation beside the Welsh, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi LXXXVII hyd CXXV Dafydd ap Gwilym yn llyfr 1789, yn eu plith ei fawl i’r frân a’i gerddi i’r Brawd Llwyd ac i’r haul, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-12-07", "Eight More Told in Full: the Book of St Teilo, Llancarfan, Pembroke Dock and the Book of Llandaff", "Wyth Arall yn Llawn: Llyfr Teilo, Llancarfan, Doc Penfro a Llyfr Llandaf",
      "The Gospels of St Teilo and the oldest written Cymraeg; Cadog’s Llancarfan, school of saints; the Book of Llandaff; St Dogmaels and its abbey; the dockyard town of Pembroke Dock; St Fagans; Connah’s Quay and the battle in the woods of 1157; and the National Botanic Garden at Middleton.",
      "Efengylau Teilo a’r Gymraeg ysgrifenedig hynaf; Llancarfan Cadog, ysgol y saint; Llyfr Llandaf; Llandudoch a’i habaty; tref y dociau, Doc Penfro; Sain Ffagan; Cei Connah a’r frwydr yn y coed yn 1157; a’r Ardd Fotaneg Genedlaethol yn Middleton.",
