@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Eight More Told in Full: the Book of St Teilo, Llancarfan, Pembroke Dock and the Book of Llandaff", "Wyth Arall yn Llawn: Llyfr Teilo, Llancarfan, Doc Penfro a Llyfr Llandaf",
+     "The Gospels of St Teilo and the oldest written Cymraeg; Cadog’s Llancarfan, school of saints; the Book of Llandaff; St Dogmaels and its abbey; the dockyard town of Pembroke Dock; St Fagans; Connah’s Quay and the battle in the woods of 1157; and the National Botanic Garden at Middleton.",
+     "Efengylau Teilo a’r Gymraeg ysgrifenedig hynaf; Llancarfan Cadog, ysgol y saint; Llyfr Llandaf; Llandudoch a’i habaty; tref y dociau, Doc Penfro; Sain Ffagan; Cei Connah a’r frwydr yn y coed yn 1157; a’r Ardd Fotaneg Genedlaethol yn Middleton.",
+     "place-llancarfan.html"),
     ("2026-12-07", "Eight More Told in Full: Twm Siôn Cati, Trefeca, Margam and the Dowlais Ironworks", "Wyth Arall yn Llawn: Twm Siôn Cati, Trefeca, Margam a Gwaith Haearn Dowlais",
      "Twm Siôn Cati of Tregaron; Howell Harris’s Trefeca; Margam, from hillfort and abbey to castle and park; the Dowlais Ironworks and Lady Charlotte Guest; the Book of the Anchorite of Llanddewi Brefi; Dafydd Benfras’s elegy for Dafydd ap Llywelyn; Elis Gruffydd’s Six Ages of the World; and the song for Aeddan in the Black Book of Carmarthen.",
      "Twm Siôn Cati o Dregaron; Trefeca Hywel Harris; Margam, o fryngaer ac abaty i gastell a pharc; Gwaith Haearn Dowlais a’r Arglwyddes Charlotte Guest; Llyfr Ancr Llanddewi Brefi; marwnad Dafydd Benfras i Ddafydd ap Llywelyn; Chwech Oes y Byd Elis Gruffydd; a’r gân i Aeddan yn Llyfr Du Caerfyrddin.",
