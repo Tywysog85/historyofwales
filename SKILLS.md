@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Book pages gotchas** (7 Dec): a `c:` main picture must be a key in `pictures.EXTRA` (else KeyError in the build): prefer `g:` keys. English text must not read "admired in the Cymry" (cymraeg_rule flags "in the Cymry"). Build in a separate worktree (`git worktree add`, symlink `_listen`) while helpers are still writing `bk_*.py`, since the glob picks up half-written files. Public-domain texts: `https://archive.org/download/<id>/<id>_djvu.txt`.
 
 - **Weaving more kinds of page** (7 Dec): `src/woven_*.py` WOVEN now takes place, legend, realm, book, mabinogion and text keys too (`five.woven(kind)`, replaced at the end of place_long, legend_rich (hEn only), realm_rich (ADD only), oldbooks, mabinogi_tales, welshtexts (companion part before the old text only)). `tools/page_lines.py <kind> <key>` prints each kind's weavable part; target words = part + (2,420 − built page words).
 - **archive.org full-text search (7 Dec 2026):** `https://archive.org/services/search/beta/page_production/?user_query="phrase"&hits_per_page=100&service_backend=fts` finds a poem inside old books (found Ann Griffiths in Pigion o Hymnau, Utica 1808).
