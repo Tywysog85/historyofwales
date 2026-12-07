@@ -112,6 +112,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 - **Floating buttons step aside for 3D (6 Dec 2026):** `src/recon3d.py` JS watches every `.rc-stage` with an IntersectionObserver and sets `html.r3d-in-view` while one is on screen; CSS there hides `.toc-pill` and `.to-top`. The 3D notes sit inside the iframe, so this covers them. Browse chips with 0 results are `disabled` (a chosen one stays clickable), with `#bz-agenote` for towns (`src/browse.py`). Weekly quiz score lives in `.wq-sn` (aria-live) and is set in `answer()`.
 Short forms; full wording in the archive (see the pointer at the end).
 
+**Search on phones (7 Dec 2026)**
+- `search.js` `load()` uses the titles kept by `sw.js` (`caches.match("/search-core.json")`) at once and swaps in the fresh copy when its `v` differs; `get(u, how, ms)` aborts a hung download (25 s titles, 60 s descriptions) so "Loading…" turns into "Try again". Test a hang with a tiny node server that never answers `/search-core.json`; the sw only registers on https, so register `/sw.js` by hand on localhost.
+
 - **Release and accessibility checks (7 Dec 2026):** `src/release_checks.py` runs in the build (search marks match, newest 12 What's New links in search, ld+json parses, `#section` and scripted map/timeline targets exist, castle map years match place pages, print text dark); a castle's map year comes from Wikidata, fix it in `YEAR_FIX` in `tools/castles_from_wikidata.py`. Browser: `AXE=<axe.min.js> node tools/a11y_check.js` (axe WCAG 2.2 AA, keyboard, 200/400% zoom, reduced motion, forced colours, returning visitor, midnight with `page.clock.fastForward`; `runFor` hangs on the 3D home page).
 
 **Ifan's 3D models**
