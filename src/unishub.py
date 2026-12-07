@@ -61,7 +61,12 @@ GROUPS = [
       "place-cardiff-university.html", "place-bangor-university.html", "event-the-university-of-wales.html",
       "place-welsh-national-school-of-medicine.html", "place-swansea-university.html"]),
     ("Colleges for Teachers", "Colegau i Athrawon",
-     ["place-trinity-college-carmarthen.html", "place-bangor-normal-college.html"]),
+     ["place-trinity-college-carmarthen.html", "place-bangor-normal-college.html", "place-swansea-training-college.html",
+      "place-caerleon-training-college.html", "place-barry-training-college.html"]),
+    ("Chapel Colleges", "Colegau’r Capeli",
+     ["place-bala-college.html", "place-brecon-memorial-college.html"]),
+    ("A Second Chance", "Ail Gyfle",
+     ["place-coleg-harlech.html"]),
 ]
 
 STORY_EN = [
