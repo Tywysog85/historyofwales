@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: the Siege of Harlech, Tryweryn’s March to Liverpool, the Henges of Llandygái and Tinkinswood", "Deuddeg Arall yn Llawn: Gwarchae Harlech, Gorymdaith Tryweryn i Lerpwl, Henebion Llandygái a Tinkinswood",
+     "Owain Glyndŵr’s Harlech under siege; the henges of Llandygái; Tinkinswood’s great capstone; the Ricemarch Psalter of Llanbadarn; the Tywyn stone; Ellis Wynne’s Visions of the Sleeping Bard; the march to Liverpool for Capel Celyn; the women’s peace petition; the Millennium Stadium; the Ryder Cup in Wales; the NATO summit at Newport; and the Wales Coast Path.",
+     "Harlech Owain Glyndŵr dan warchae; henebion Llandygái; maen capan mawr Tinkinswood; Sallwyr Rhygyfarch o Lanbadarn; carreg Tywyn; Gweledigaetheu y Bardd Cwsc Ellis Wynne; yr orymdaith i Lerpwl dros Gapel Celyn; deiseb heddwch y menywod; Stadiwm y Mileniwm; Cwpan Ryder yng Nghymru; uwchgynhadledd NATO yng Nghasnewydd; a Llwybr Arfordir Cymru.",
+     "event-the-siege-of-harlech.html"),
     ("2026-12-07", "Goronwy Owen, Pantycelyn, Ann Griffiths and More Lewys Glyn Cothi", "Goronwy Owen, Pantycelyn, Ann Griffiths a Rhagor o Lewys Glyn Cothi",
      "Thirteen new pages of whole poems and hymns: Goronwy Owen’s longing for Anglesey and his Judgement Day, Pantycelyn’s pilgrim hymns with “Guide me, O thou great Jehovah”, the hymns of Ann Griffiths of Dolwar Fach, and twenty more poems of Lewys Glyn Cothi.",
      "Tair tudalen ar ddeg newydd o gerddi ac emynau cyfan: hiraeth Goronwy Owen am Fôn a’i Farn Fawr, emynau pererin Pantycelyn gydag “Arglwydd, arwain trwy’r anialwch”, emynau Ann Griffiths o Ddolwar Fach, ac ugain cerdd arall gan Lewys Glyn Cothi.",

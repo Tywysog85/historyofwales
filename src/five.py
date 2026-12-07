@@ -47,8 +47,8 @@ for _f in sorted(glob.glob(os.path.join(_HERE, "woven_*.py"))):
     for _k, _v in _m.WOVEN.items():
         if _k in WOVEN:
             raise SystemExit(f"src/{_m.__name__}: '{_k}' is woven twice")
-        if _k.split(":", 1)[0] not in ("person", "event", "town", "battle"):
-            raise SystemExit(f"src/{_m.__name__}: '{_k}': only person, event, town and battle pages can be woven")
+        if _k.split(":", 1)[0] not in ("person", "event", "town", "battle", "place", "legend", "realm", "book", "mabinogion", "text"):
+            raise SystemExit(f"src/{_m.__name__}: '{_k}': only person, event, town, battle, place, legend, realm, book, mabinogion and text pages can be woven")
         if len(_v["en"]) != len(_v["cy"]):
             raise SystemExit(f"src/{_m.__name__}: '{_k}' has {len(_v['en'])} English lines and {len(_v['cy'])} Welsh")
         WOVEN[_k] = _v
@@ -62,6 +62,13 @@ def adds(kind):
     """{key: dict(en, cy)} for one kind of page (not the woven ones: their top-ups are in their woven text)."""
     p = kind + ":"
     return {k[len(p):]: v for k, v in ADD.items() if k.startswith(p) and k not in WOVEN}
+
+
+def woven(kind):
+    """{key: dict(en, cy)}: the woven write-ups of one kind (7 Dec 2026: place, legend, realm, book, mabinogion and text
+    pages too; each module puts them in place of its own text, see SKILLS.md "Weaving more kinds of page")."""
+    p = kind + ":"
+    return {k[len(p):]: v for k, v in WOVEN.items() if k.startswith(p)}
 
 
 def weave(long, kind, where):
