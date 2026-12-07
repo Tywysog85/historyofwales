@@ -38,6 +38,7 @@ Every thread costs Ifan usage, so work lean:
 - Every page must be easy to find: linked from its section page and related pages, and its section in the Menu and footer (the build checks).
 - New history content that goes live gets a line at the top of `NEWS` in `src/whatsnew.py` (history only, with a picture). **What's New never mentions Google, searches, visits or visitor numbers** (Ifan, 30 Nov 2026), in English or Cymraeg.
 - **Always add every new skill or technique learnt to `SKILLS.md`** (Ifan, 10 and 24 Nov 2026): in every thread, before it closes, a short entry under "New skills" (1–3 lines: what, where, the key command or gotcha), in the same pull request as the work.
+- **In Brief box + FAQ on every page grown to 10 minutes** (Ifan, 7 Dec 2026, EN and CY): `src/inbrief_<batch>.py` and `src/faq_<batch>.py` (SKILLS.md, New skills; writers' brief `/mnt/project-files/ai-citing/helper-brief.md`).
 - **Every page at least a 5-minute read** (Ifan, 23 Nov 2026): the build stops on any new or shrunk page under 1,100 English words; older short pages in `src/short_reads_known.txt` only warn (`SKILLS.md`, "Five-minute build check").
 - **Which pages get lengthened to 10 minutes** (Ifan, 29 Nov 2026): only pages that are already 3-minute reads or more (about 660 words). Hubs, lists and tools (the Library, Plan a Day Out, the A–Z, search pages) and the home page are never made 10-minute reads.
 - Never cite Wikipedia. Real picture on every page. Sources beside claims and a reference list on every content page.
