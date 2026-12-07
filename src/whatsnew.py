@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: Tryweryn, Twm Siôn Cati, Owain Cyfeiliog and Grace Williams", "Deuddeg Arall yn Llawn: Tryweryn, Twm Siôn Cati, Owain Cyfeiliog a Grace Williams",
+     "The drowning of Capel Celyn at Tryweryn; Twm Siôn Cati of Tregaron; Owain Cyfeiliog, the poet prince of Powys, and his son Gwenwynwyn; the bards Talhaearn and Tudur Aled; Dyfnwal Hen of the Old North and Owain ap Beli of Strathclyde; Saint Euddogwy of Llandaff; the composer Grace Williams; the physicist Evan James Williams; and Ernest Jones of Gower, Freud’s friend.",
+     "Boddi Capel Celyn yn Nhryweryn; Twm Siôn Cati o Dregaron; Owain Cyfeiliog, tywysog-fardd Powys, a’i fab Gwenwynwyn; y beirdd Talhaearn a Thudur Aled; Dyfnwal Hen o’r Hen Ogledd ac Owain ap Beli o Ystrad Clud; Sant Euddogwy o Landaf; y cyfansoddwr Grace Williams; y ffisegydd Evan James Williams; ac Ernest Jones o Benrhyn Gŵyr, cyfaill Freud.",
+     "event-tryweryn.html"),
     ("2026-12-07", "The Teulu and the Llu, Farming in Medieval Wales, the Workhouses of Wales and the Corris Railway", "Y Teulu a’r Llu, Ffermio yng Nghymru’r Oesoedd Canol, Tlotai Cymru a Rheilffordd Corris",
      "Six new long reads in English and Cymraeg: how the Welsh princes made war, farming in medieval Wales, daily life in early medieval Wales, the workhouses of Wales, the Corris Railway, and Merthyr and Dowlais in the Morning Chronicle letters of 1849–50; with longer pages on Dowlais, Dowlais Ironworks, Dowlais as the biggest ironworks in the world, Jan Morris and R. S. Thomas.",
      "Chwe erthygl newydd yn Saesneg a Chymraeg: sut yr ymladdai tywysogion Cymru, ffermio yng Nghymru’r Oesoedd Canol, bywyd bob dydd yng Nghymru’r Oesoedd Canol cynnar, tlotai Cymru, Rheilffordd Corris, a Merthyr a Dowlais yn llythyrau’r Morning Chronicle 1849–50; gyda thudalennau hwy ar Ddowlais, Gwaith Haearn Dowlais, Dowlais y gwaith haearn mwyaf yn y byd, Jan Morris ac R. S. Thomas.",
