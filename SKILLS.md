@@ -80,6 +80,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## New skills
 Short forms; full wording in the archive (see the pointer at the end).
 
+**Search on phones (7 Dec 2026)**
+- `search.js` `load()` uses the titles kept by `sw.js` (`caches.match("/search-core.json")`) at once and swaps in the fresh copy when its `v` differs; `get(u, how, ms)` aborts a hung download (25 s titles, 60 s descriptions) so "Loading…" turns into "Try again". Test a hang with a tiny node server that never answers `/search-core.json`; the sw only registers on https, so register `/sw.js` by hand on localhost.
+
 **Ifan's 3D models**
 - **Swap a revised model:** `add_recon.py` deletes `poster.webp` (copy it aside, `cp` back as `poster.webp`); re-copy his HTML right before (he re-saves). After a shrink (Glyndyfrdwy) `git rm` the old hand-made `model-data.N.bin` parts and set `mb=` in `src/recon3d.py`. Strata Florida-style viewers set views in `i(w)`: `fix_stops` has that pattern. Dinefwr stops test ~20 min (background).
 - **Welsh notes:** `tools/recon_cy/<id>.json` (keys = exact English, per text piece); check every changed stop text/paragraph has a key (grab up to the closing `"`), then `add_recon.py --cy <id>`; Welsh pages add `cy` to the viewer address (`R3D.JS`); leftovers at `/recon/<id>/index.html?cy`.
