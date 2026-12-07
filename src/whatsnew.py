@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: Macsen Wledig, Taliesin, Penyberth and the Hendregadredd Manuscript", "Deuddeg Arall yn Llawn: Macsen Wledig, Taliesin, Penyberth a Llawysgrif Hendregadredd",
+     "Macsen Wledig, father of royal lines; Taliesin, poet of Urien; King Arthur; Cadwallon son of Cadfan in his own words; the kingdom of Ceredigion; the Hendregadredd Manuscript and the Llanbeblig Book of Hours; Dares the Phrygian in Cymraeg; the fire at Penyberth; Roman Caerwent; Griffith Jones’s Llanddowror; and the town of Nefyn.",
+     "Macsen Wledig, tad llinachau brenhinol; Taliesin, bardd Urien; y Brenin Arthur; Cadwallon fab Cadfan yn ei eiriau ei hun; teyrnas Ceredigion; Llawysgrif Hendregadredd a Llyfr Oriau Llanbeblig; Dares Phrygius yn Gymraeg; y tân ym Mhenyberth; Caer-went Rufeinig; Llanddowror Griffith Jones; a thref Nefyn.",
+     "legend-macsen.html"),
     ("2026-12-07", "Twelve More Told in Full: Cantre’r Gwaelod, the Afanc, Efrog and the Book of Chirk", "Deuddeg Arall yn Llawn: Cantre’r Gwaelod, yr Afanc, Efrog a Llyfr y Waun",
      "The drowned land of Cantre’r Gwaelod; the afanc of the Conwy; the old kingdoms of Efrog, Meirionnydd and Gwy a Hafren; the Book of Chirk and the laws of Hywel; the old texts of Huan and of Arthur’s son Duran; Saint Dogfan’s Llanrhaeadr-ym-Mochnant; the slate of Dinorwig; and the towns of Saundersfoot and Mountain Ash.",
      "Tir boddedig Cantre’r Gwaelod; afanc afon Conwy; hen deyrnasoedd Efrog, Meirionnydd a Gwy a Hafren; Llyfr y Waun a chyfraith Hywel; hen destunau Huan a Duran fab Arthur; Llanrhaeadr-ym-Mochnant Sant Dogfan; llechi Dinorwig; a threfi Saundersfoot ac Aberpennar.",
