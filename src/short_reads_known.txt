@@ -348,7 +348,6 @@ texts/vita-tathyw
 texts/vortigern
 texts/walter-map
 texts/y-drindod-dragwyddol
-topics/buildings
 visit/brecon
 visit/cardiff
 visit/ceredigion
