@@ -321,25 +321,6 @@ ADD["person:cadfan"] = dict(
     ],
 )
 
-ADD["place:mathrafal"] = dict(
-    en=[
-        "## Madog’s Castle",
-        "Mathrafal’s greatest days came under Madog ap Maredudd. In 1156, Ann Parry Owen writes, Madog rebuilt the church at Meifod in the newest style, with a new dedication to the Virgin Mary, and built a castle at Mathrafal nearby, perhaps to make Meifod and Mathrafal a centre of power for his son Llywelyn. His chief poet Cynddelw made his Song to Tysilio in the last years of Madog’s reign, about 1156 to 1160, probably at his wish, and he called Meifod’s graveyard the burial place of kings.[[cite:g1a-saints-tysilio]] The earthworks were dug in 1989; the mound at their north-east corner is 35 metres by 24 and 4.7 metres high.[[cite:lp-mathrafal-coflein]]",
-        "## Kings Buried at Meifod",
-        "The Chronicle of the Princes remembered the kings of Mathrafal with honour. Madog, it says, was a man of extraordinary renown, endowed with beauty, confidence, bravery and fame, humble and kind and generous to the poor, and he was honourably buried at Meifod, where his burial place was.[[cite:t3e-brut-madog-meifod]] Under 1191 it records: ‘Gruffudd Maelor, king of Powys, died, the most generous of all the princes of Wales, and was honourably buried in Meivod.’ His son Madog founded the abbey of Llanegwestl, ‘near the old cross, in Yale’.[[cite:db2-brut-maelor]] It was Valle Crucis, in the valley named after the pillar of King Elisedd.[[cite:g78-lloyd2-cistercians]]",
-        "## Caereinion",
-        "Behind Mathrafal rose the hills of Caereinion, the great commote where the princes of Powys might find refuge in their direst need.[[cite:t3b-lloyd-caereinion]] Its name lives on in Llanfair Caereinion, the church of Mary by the fortress on the river Einion, and the old British camp that gave the caer its name, about three miles from the town, can still be seen in part.[[cite:t3b-morgan-llanfair]] In one version of the History of Taliesin, Gwion Bach, the boy who stirred Ceridwen’s cauldron, is the son of a yeoman of Llanfair Caereinion.[[cite:lg3-wcd-taliesin]] When Llywelyn ap Gruffudd won the land of Gruffudd ap Gwenwynwyn in 1256, only the castle of Trallwng, part of the Vale of Severn and a little of Caereinion escaped him.[[cite:t3b-brut-caereinion]] The country round Mathrafal stayed at the heart of Powys long after its princes had moved to Y Trallwng.",
-    ],
-    cy=[
-        "## Castell Madog",
-        "Dan Fadog ap Maredudd y daeth dyddiau mwyaf Mathrafal. Yn 1156, ysgrifenna Ann Parry Owen, ailgododd Madog eglwys Meifod yn y dull diweddaraf, gyda chysegriad newydd i’r Forwyn Fair, a chododd gastell ym Mathrafal gerllaw, efallai i wneud Meifod a Mathrafal yn ganolfan grym i’w fab Llywelyn. Lluniodd ei brif fardd Cynddelw ei Ganu i Dysilio ym mlynyddoedd olaf teyrnasiad Madog, tua 1156 i 1160, ar ei ddymuniad ef yn ôl pob tebyg, a galwodd fynwent Meifod yn gladdfa brenhinoedd.[[cite:g1a-saints-tysilio]] Cloddiwyd y gwrthgloddiau yn 1989; mae’r domen yn eu cornel ogledd-ddwyreiniol yn 35 metr wrth 24 ac yn 4.7 metr o uchder.[[cite:lp-mathrafal-coflein]]",
-        "## Brenhinoedd a gladdwyd ym Meifod",
-        "Cofiai Brut y Tywysogion frenhinoedd Mathrafal ag anrhydedd. Yr oedd Madog, medd, yn ŵr o fri anghyffredin, yn meddu ar harddwch, hyder, dewrder ac enwogrwydd, yn ostyngedig a charedig a hael wrth y tlodion, ac fe’i claddwyd yn anrhydeddus ym Meifod, lle’r oedd ei gladdfa.[[cite:t3e-brut-madog-meifod]] O dan 1191 mae’n cofnodi: ‘Gruffudd Maelor, king of Powys, died, the most generous of all the princes of Wales, and was honourably buried in Meivod.’ Sefydlodd ei fab Madog fynachlog Llanegwestl, ‘yn ol yr hen groes yn Ial’.[[cite:db2-brut-maelor]] Glyn y Groes oedd honno, yn y dyffryn a enwyd ar ôl colofn y Brenin Elisedd.[[cite:g78-lloyd2-cistercians]]",
-        "## Caereinion",
-        "Y tu ôl i Fathrafal codai bryniau Caereinion, y cwmwd mawr lle gallai tywysogion Powys gael noddfa yn eu cyfyngder mwyaf.[[cite:t3b-lloyd-caereinion]] Mae ei enw’n fyw yn Llanfair Caereinion, eglwys Fair wrth y gaer ar afon Einion, a gellir gweld rhan o’r hen wersyll Brythonig a roes ei henw i’r gaer, tua thair milltir o’r dref, o hyd.[[cite:t3b-morgan-llanfair]] Mewn un fersiwn o Hanes Taliesin mab i iwmon o Lanfair Caereinion yw Gwion Bach, y bachgen a droai grochan Ceridwen.[[cite:lg3-wcd-taliesin]] Pan enillodd Llywelyn ap Gruffudd dir Gruffudd ap Gwenwynwyn yn 1256, dim ond castell y Trallwng, rhan o Ddyffryn Hafren ac ychydig o Gaereinion a ddihangodd rhagddo.[[cite:t3b-brut-caereinion]] Arhosodd y wlad o gwmpas Mathrafal yng nghalon Powys ymhell wedi i’w thywysogion symud i’r Trallwng.",
-    ],
-)
-
 ADD["event:Lloyd George elected"] = dict(
     en=[
         "## A Member for Wales",

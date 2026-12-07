@@ -279,7 +279,7 @@ add("Q3400816", "crown", "Henry III", "Harri III", "from 1223",
 add("Q18019468", "crown", "Henry III", "Harri III", "1241",
     "Built on a limestone crag to hold Tegeingl. Llywelyn ap Gruffudd took it and pulled it down in 1263.",
     "Fe’i codwyd ar graig galchfaen i ddal Tegeingl. Cipiodd Llywelyn ap Gruffudd ef a’i dynnu i lawr yn 1263.",
-    ["person-llywelyn-ap-gruffudd.html"])
+    ["place-dyserth-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q14906524", "crown", "Henry I and the English kings", "Harri I a brenhinoedd Lloegr", "c. 1106",
     "Llywelyn ab Iorwerth took Carmarthen in 1215, and Owain Glyndŵr in 1403.",
     "Cipiodd Llywelyn ab Iorwerth Gaerfyrddin yn 1215, ac Owain Glyndŵr yn 1403.",
@@ -399,7 +399,7 @@ add("Q3404121", "norman", "The Normans; rebuilt by Roger de Clifford", "Y Norman
 add("Q6895734", "norman", "Robert de Montalt", "Robert de Montalt", "c. 1140",
     "Owain Gwynedd took it in 1146, and Llywelyn ab Iorwerth in 1199.",
     "Cipiodd Owain Gwynedd ef yn 1146, a Llywelyn ab Iorwerth yn 1199.",
-    ["person-owain-gwynedd.html", "person-llywelyn-fawr.html", "place-mold.html"])
+    ["place-mold-castle.html", "person-owain-gwynedd.html", "person-llywelyn-fawr.html", "place-mold.html"])
 add("Q13126913", "norman", "Robert fitz Martin; strengthened by the Lord Rhys", "Robert fitz Martin; fe’i cryfhawyd gan yr Arglwydd Rhys", "c. 1108; 1190s",
     "The Lord Rhys took it in 1191 and gave it towers of stone.",
     "Cipiodd yr Arglwydd Rhys ef yn 1191 a rhoi tyrau carreg iddo.",
@@ -441,7 +441,14 @@ add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "
 add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "", ["place-usk-castle.html"])
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
-    "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.")
+    "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.",
+    ["place-newport-castle-gwent.html", "town-newport.html"])
+add("Q17741280", "norman", "The St Maur (Seymour) family", "Teulu St Maur (Seymour)", "by 1129",
+    "The cradle of the Seymours, a small keep and hall that came through the Civil War.",
+    "Crud y Seymouriaid, gorthwr a neuadd fach a ddaeth trwy’r Rhyfel Cartref.", ["place-penhow-castle.html"])
+add("Q7595410", "norman", "The St Quintin family; Gilbert de Clare", "Teulu St Quintin; Gilbert de Clare", "12th century; c. 1312",
+    "Gilbert de Clare began its great gatehouse before he fell at Bannockburn in 1314.",
+    "Dechreuodd Gilbert de Clare ei borthdy mawr cyn iddo syrthio yn Bannockburn yn 1314.", ["place-st-quintins-castle.html", "town-cowbridge.html"])
 add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "Y Normaniaid; fe’i daliwyd gan arglwyddi Cymreig Caerllion", "1080s",
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
@@ -459,7 +466,7 @@ add("Q17741518", "norman", "The de la Roche family", "Teulu de la Roche", "late 
     ["place-benton-castle.html"])
 add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th century",
     "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.", ["place-tretower.html"])
-add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
+add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "", ["place-crickhowell-castle.html"])
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
     ["place-hay-castle.html"])
@@ -479,7 +486,11 @@ add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "",
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
     ["place-morlais-castle.html"])
-add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
+add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "", ["place-llantrisant-castle.html"])
+add("Q23726802", "norman", "The lords of Glamorgan", "Arglwyddi Morgannwg", "by 1246; gatehouse c. 1262",
+    "The castle of Tir Iarll, the Earl’s Land: destroyed by Llywelyn ap Gruffudd in July 1257 and rebuilt with a great twin-towered gatehouse.",
+    "Castell Tir Iarll: a ddinistriwyd gan Lywelyn ap Gruffudd yng Ngorffennaf 1257 ac a ailgodwyd â phorthdy mawr dau dŵr.",
+    ["place-llangynwyd-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
     "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.",
@@ -524,17 +535,23 @@ add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Ma
     ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
+add("Q26737146", "norman", "Builder unknown; inside an Iron Age hillfort", "Ni wyddys pwy a’i cododd; o fewn bryngaer o Oes yr Haearn", "",
+    "A large castle mound on the summit of Craig Ruperra, later crowned with a summerhouse for Ruperra Castle.",
+    "Twmpath castell mawr ar gopa Craig Rhiwperra, a goronwyd wedyn â thŷ haf i Gastell Rhiwperra.",
+    ["place-craig-ruperra-motte.html", "place-ruperra-castle.html"])
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
     "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.",
     ["place-st-donats-castle.html"])
-add("Q5465047", "later", "The St John family", "Teulu St John", "13th century onwards", "Still lived in.", "Mae pobl yn byw ynddo o hyd.")
+add("Q5465047", "later", "The St John family", "Teulu St John", "13th century onwards", "Still lived in.", "Mae pobl yn byw ynddo o hyd.",
+    ["place-fonmon-castle.html"])
 add("Q9706060", "later", "An Elizabethan manor on the site of a castle", "Maenordy Elisabethaidd ar safle castell", "1580s",
     "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-st-fagans-castle.html", "place-stfagans.html"])
 add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, uchelwyr Cymreig", "c. 1540", "", "")
 add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
     "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.", ["place-oxwich-castle.html"])
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
-    "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.")
+    "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
+    ["place-weobley-castle.html", "person-rhys-ap-thomas.html"])
 add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
 add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
 
