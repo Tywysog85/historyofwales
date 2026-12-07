@@ -243,7 +243,7 @@ ADD["town:town-flemingston"] = dict(
         "Michael is perhaps of the 1200s in origin, and much of the core of its walls is medieval. Early in the 1300s a "
         "south chapel was built onto it as a burial chapel for the Fleming family, and there, in a niche framed by slender "
         "columns, is the fine early fourteenth-century monument of Joan le Fleming.[[cite:fw0712b-cadw-church]]",
-        "Look up, and the roof is older than any other woodwork in the village. The timber roofs of the nave and chancel "
+        "Look up, and the roof is the oldest woodwork in the church, for all the furniture is Victorian. The timber roofs of the nave and chancel "
         "are of the 1400s, with arched braces, three tiers of curved windbraces and carved bosses, and the bay that once "
         "stood above the rood screen is still ceiled. The square font, on its round stem, is of the late 1200s. In 1858 "
         "the church was restored, most likely by John Prichard, the diocesan architect; its bells date from that year and "
@@ -254,7 +254,7 @@ ADD["town:town-flemingston"] = dict(
         "Outside, the Flemings’ world can still be traced. Samuel Lewis wrote of the remains of a castellated house by the "
         "churchyard, and today a castellated wall about 3.5 metres high still runs along the boundary between Flemingston "
         "Court and the churchyard, with an arched doorway and a stile into the churchyard. Built into it are the ruins of "
-        "the house of the early 1500s: on its upper floor a very large fireplace of dressed stone shows that the room was "
+        "a building of the early 1500s: on its upper floor a very large fireplace of dressed stone shows that the room was "
         "an upper hall, and the later part beside it, still roofed, has a stone stair in its corner and a bread "
         "oven.[[cite:f11c-lewis-flemingston,fw0712b-cadw-ruins]]",
         "## Euron and the Hard Years",
@@ -298,9 +298,9 @@ ADD["town:town-flemingston"] = dict(
         "museum.[[cite:fw0712b-iolo-who]] It is fitting that his own papers, bound into volumes by Taliesin, are kept "
         "today in the National Library.[[cite:fw0712b-dwb-iolo]]",
         "## Fields, Hymns and a Free Mind",
-        "When he came home from London in 1795, Iolo turned his mind to the land around him. In 1796 he offered his "
-        "knowledge to the Board of Agriculture, which wanted an account of the farming of south Wales, and he was well "
-        "fitted for it: he had read the Board’s first reports and knew the country from his long journeys after "
+        "When he came home from London in 1795, Iolo turned his mind to the land around him. In 1796 the Board of "
+        "Agriculture wanted an account of the farming of south Wales, and Iolo was well "
+        "fitted to help: he had read the Board’s first reports and knew the country from his long journeys after "
         "manuscripts. From 1801 he helped Walter Davies, Gwallter Mechain, who leaned so heavily on Iolo’s papers that Iolo "
         "was in large part the unseen co-author of A General View of the Agriculture and Domestic Economy of South Wales, "
         "published in 1815.[[cite:fw0712b-iolo-farmer,fw0712b-dwb-iolo]] In 1799 he set out once more through north "
@@ -338,7 +338,7 @@ ADD["town:town-flemingston"] = dict(
         "Sant Mihangel o’r 1200au yn wreiddiol, ac mae llawer o graidd ei muriau’n ganoloesol. Yn gynnar yn y 1300au "
         "codwyd capel deheuol wrthi yn gapel claddu i deulu Fleming, ac yno, mewn cilfach a fframiwyd gan golofnau main, "
         "mae cofeb gain Joan le Fleming o ddechrau’r bedwaredd ganrif ar ddeg.[[cite:fw0712b-cadw-church]]",
-        "Edrychwch i fyny, ac mae’r to’n hŷn nag unrhyw waith coed arall yn y pentref. Mae toeau pren corff yr eglwys a’r "
+        "Edrychwch i fyny, a’r to yw’r gwaith coed hynaf yn yr eglwys, gan mai Fictoraidd yw’r dodrefn i gyd. Mae toeau pren corff yr eglwys a’r "
         "gangell o’r 1400au, gyda bresys bwaog, tair rhes o wyntfresys crwm a bothau cerfiedig, ac mae’r bae a safai "
         "unwaith uwchben y groglen wedi’i nenfydu o hyd. Mae’r bedyddfaen sgwâr, ar ei goes gron, o ddiwedd y 1200au. Yn "
         "1858 adferwyd yr eglwys, gan John Prichard, pensaer yr esgobaeth, fwy na thebyg; o’r flwyddyn honno y daw’r "
@@ -348,7 +348,7 @@ ADD["town:town-flemingston"] = dict(
         "yn yr eglwys i Edward Williams, Iolo Morganwg, saer maen, bardd a hynafiaethydd.[[cite:fw0712b-cadw-church]]",
         "Y tu allan, gellir olrhain byd y Flemingiaid o hyd. Ysgrifennodd Samuel Lewis am olion tŷ castellog ger y "
         "fynwent, a heddiw mae mur castellog tua 3.5 metr o uchder yn rhedeg o hyd ar hyd y ffin rhwng Flemingston Court "
-        "a’r fynwent, gyda drws bwaog a chamfa i’r fynwent. Yn rhan ohono mae adfeilion y tŷ o ddechrau’r 1500au: ar ei "
+        "a’r fynwent, gyda drws bwaog a chamfa i’r fynwent. Yn rhan ohono mae adfeilion adeilad o ddechrau’r 1500au: ar ei "
         "lawr uchaf mae lle tân mawr iawn o gerrig nadd yn dangos mai neuadd uchaf oedd yr ystafell, ac mae gan y rhan "
         "ddiweddarach wrth ei ochr, sydd â tho o hyd, risiau cerrig yn ei chornel a ffwrn "
         "fara.[[cite:f11c-lewis-flemingston,fw0712b-cadw-ruins]]",
@@ -394,8 +394,8 @@ ADD["town:town-flemingston"] = dict(
         "werin.[[cite:fw0712b-iolo-who]] Mae’n addas mai yn y Llyfrgell Genedlaethol y cedwir ei bapurau ei hun heddiw, "
         "wedi’u rhwymo’n gyfrolau gan Taliesin.[[cite:fw0712b-dwb-iolo]]",
         "## Caeau, Emynau a Meddwl Rhydd",
-        "Pan ddaeth adref o Lundain yn 1795, trodd Iolo ei feddwl at y tir o’i gwmpas. Yn 1796 cynigiodd ei wybodaeth i’r "
-        "Bwrdd Amaeth, a oedd am gael disgrifiad o ffermio de Cymru, ac roedd yn gymwys iawn i’r gwaith: roedd wedi "
+        "Pan ddaeth adref o Lundain yn 1795, trodd Iolo ei feddwl at y tir o’i gwmpas. Yn 1796 roedd y "
+        "Bwrdd Amaeth am gael disgrifiad o ffermio de Cymru, ac roedd Iolo’n gymwys iawn i helpu: roedd wedi "
         "darllen adroddiadau cyntaf y Bwrdd ac yn adnabod y wlad o’i deithiau hir ar ôl llawysgrifau. O 1801 bu’n "
         "cynorthwyo Walter Davies, Gwallter Mechain, a ddibynnodd mor drwm ar bapurau Iolo nes mai Iolo i raddau helaeth "
         "oedd cyd-awdur cudd A General View of the Agriculture and Domestic Economy of South Wales, a gyhoeddwyd yn "
