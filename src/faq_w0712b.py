@@ -137,9 +137,9 @@ FAQ = {
     ],
     "battle-crecy.html": [
         ("How many men from Wales fought at Crécy?",
-         "Thousands. George Wrottesley, who printed the army rolls in 1898, reckoned 7,100 men from Wales in the army that sailed in 1346, well over half of its foot soldiers, and A. G. Bradley wrote that about a third of the victorious army were Cymry. Froissart counted 1,000 Welsh infantry in the Prince of Wales’s own division.",
+         "Thousands. George Wrottesley, who printed the army rolls in 1898, reckoned 7,100 men from Wales in the army that sailed in 1346, more than half of its foot soldiers, and A. G. Bradley wrote that about a third of the victorious army were Cymry. Froissart counted 1,000 Welsh infantry in the Prince of Wales’s own division.",
          "Faint o wŷr o Gymru a ymladdodd yn Crécy?",
-         "Miloedd. Cyfrifodd George Wrottesley, a argraffodd roliau’r fyddin yn 1898, 7,100 o wŷr o Gymru yn y fyddin a hwyliodd yn 1346, ymhell dros hanner ei milwyr traed, ac ysgrifennodd A. G. Bradley fod tua thraean o’r fyddin fuddugol yn Gymry. Cyfrifodd Froissart 1,000 o wŷr traed o Gymru yn adran Tywysog Cymru ei hun."),
+         "Miloedd. Cyfrifodd George Wrottesley, a argraffodd roliau’r fyddin yn 1898, 7,100 o wŷr o Gymru yn y fyddin a hwyliodd yn 1346, dros hanner ei milwyr traed, ac ysgrifennodd A. G. Bradley fod tua thraean o’r fyddin fuddugol yn Gymry. Cyfrifodd Froissart 1,000 o wŷr traed o Gymru yn adran Tywysog Cymru ei hun."),
         ("What did the Welsh soldiers wear at Crécy?",
          "Green and white. In 1346 cloth was bought ‘to make jackets and hoods for Welsh bowmen of Flint in the service of Edward, the Black Prince’, and the longbowmen and spearmen of Wales were among the first soldiers in Europe to wear a uniform. The red dragon standard went with the army too.",
          "Beth a wisgai milwyr Cymru yn Crécy?",

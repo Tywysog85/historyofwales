@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Second fact-check, in practice (7 Dec 2026):** give the checker its own worktree with the writers' branches merged; it fixes the new `five_ten_*`/`textintro_*` files, then grep `inbrief_*`/`faq_*` of the same batch for the facts it changed (In Brief/FAQ are written before the check). `inbrief.py` keeps the FIRST entry (setdefault): a page already in `inbrief_top1.py` ignores a later batch file.
 Short forms; full wording in the archive (see the pointer at the end).
 
 **Added 7 Dec, evening (short forms)**

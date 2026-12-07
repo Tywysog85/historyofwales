@@ -106,7 +106,7 @@ _c("fw0712a-udisc-johns", ("uDiscover Music", "uDiscover Music"), "Tom Jones and
 ADD["person:tom-jones"] = dict(
     en=[
         "## Linda, the Girl from Treforest",
-        "Long before the world knew his name, Tom had found the companion of his life. In his teens he began courting Melinda Trenchard, a local Catholic girl known to everyone as Linda. Then tuberculosis struck him down, and he was confined to his bed for almost a year, able to do little but listen to music and draw.[[cite:fw0712a-bbc-bio1]]",
+        "Long before the world knew his name, Tom had found the companion of his life. In his teens he began courting Melinda Trenchard, a local Catholic girl known to everyone as Linda. Earlier, as a boy, tuberculosis had struck him down, and he had been confined to his bed for almost a year, able to do little but listen to music and draw.[[cite:fw0712a-bbc-bio1]]",
         "He left school at sixteen, and the following year, 1957, he married Linda, a month before their son Mark was born.[[cite:fw0712a-bbc-bio1,fw0712a-rte-linda]] They were childhood sweethearts who had grown up together in south Wales, and their marriage lasted fifty-nine years.[[cite:fw0712a-rte-linda]] Family stayed at the heart of his working life too: Mark, with his wife Donna, has managed his father’s career since 1987.[[cite:fw0712a-bbc-bio7]]",
         "Linda died in Los Angeles in April 2016, after what the family called ‘a short but fierce battle with cancer’. ‘Surrounded by her husband and loved ones,’ the statement said, ‘she passed away peacefully.’[[cite:fw0712a-rte-linda]]",
         "## Tiger Tom of the Clubs",
@@ -133,7 +133,7 @@ ADD["person:tom-jones"] = dict(
     ],
     cy=[
         "## Linda, y Ferch o Drefforest",
-        "Ymhell cyn i’r byd glywed ei enw, roedd Tom wedi cael cymar ei fywyd. Yn ei arddegau dechreuodd ganlyn Melinda Trenchard, merch Gatholig leol a adwaenai pawb fel Linda. Yna trawyd ef gan y diciâu, a bu’n gaeth i’w wely am bron i flwyddyn, heb allu gwneud fawr ddim ond gwrando ar gerddoriaeth a darlunio.[[cite:fw0712a-bbc-bio1]]",
+        "Ymhell cyn i’r byd glywed ei enw, roedd Tom wedi cael cymar ei fywyd. Yn ei arddegau dechreuodd ganlyn Melinda Trenchard, merch Gatholig leol a adwaenai pawb fel Linda. Yn gynharach, yn fachgen, roedd y diciâu wedi ei daro, a bu’n gaeth i’w wely am bron i flwyddyn, heb allu gwneud fawr ddim ond gwrando ar gerddoriaeth a darlunio.[[cite:fw0712a-bbc-bio1]]",
         "Gadawodd yr ysgol yn un ar bymtheg oed, a’r flwyddyn ganlynol, 1957, priododd Linda, fis cyn geni eu mab Mark.[[cite:fw0712a-bbc-bio1,fw0712a-rte-linda]] Roeddent yn gariadon ers dyddiau plentyndod a fagwyd gyda’i gilydd yn ne Cymru, a pharhaodd eu priodas am hanner can mlynedd a naw.[[cite:fw0712a-rte-linda]] Arhosodd y teulu wrth galon ei waith hefyd: mae Mark, gyda’i wraig Donna, wedi rheoli gyrfa ei dad ers 1987.[[cite:fw0712a-bbc-bio7]]",
         "Bu farw Linda yn Los Angeles ym mis Ebrill 2016, wedi’r hyn a alwodd y teulu’n frwydr fer ond ffyrnig â chanser. Bu farw’n dawel, meddai’r datganiad, gyda’i gŵr a’i hanwyliaid o’i chwmpas.[[cite:fw0712a-rte-linda]]",
         "## Tiger Tom y Clybiau",
