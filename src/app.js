@@ -460,7 +460,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
           var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=13"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
-        if (document.readyState === "complete") go3(); else window.addEventListener("load", go3, { once: true });
+        /* and it starts a few seconds after the page has loaded, or at once when the reader first moves, taps, scrolls or types,
+           so the page is ready to use first (Google speed score, Ifan 7 Dec 2026). The still picture of the same land shows until then. */
+        var go3d = 0, ev3 = ["pointermove", "pointerdown", "touchstart", "scroll", "wheel", "keydown"], kick3 = function () {
+          if (go3d) return; go3d = 1; ev3.forEach(function (n) { window.removeEventListener(n, kick3, { passive: true }); }); go3(); };
+        var wait3 = function () { ev3.forEach(function (n) { window.addEventListener(n, kick3, { passive: true }); }); setTimeout(kick3, 4000); };
+        if (document.readyState === "complete") wait3(); else window.addEventListener("load", wait3, { once: true });
       }
     } catch (e3) { window.HCD3_WANT = 0; }
     window.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") mouse = (e.clientX / window.innerWidth - 0.5) * 2; }, { passive: true });
