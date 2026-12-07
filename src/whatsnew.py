@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Trefeca, Ystrad Meurig and the Chapel Colleges", "Trefeca, Ystrad Meurig a Cholegau’r Capeli",
+     "Six more ten-minute pages for the Universities and Colleges of Wales: the college at Trefeca, opened in 1768; Edward Richard’s school at Ystrad Meurig, which taught generations of scholars; the Baptist colleges of the south and the north; Bala-Bangor, the college of Michael D. Jones; and St Michael’s College at Llandaff.",
+     "Chwe thudalen deg munud arall i Brifysgolion a Cholegau Cymru: y coleg yn Nhrefeca, a agorwyd yn 1768; ysgol Edward Richard yn Ystrad Meurig, a ddysgodd genedlaethau o ysgolheigion; colegau’r Bedyddwyr yn y de a’r gogledd; Bala-Bangor, coleg Michael D. Jones; a Choleg Sant Mihangel yn Llandaf.",
+     "place-trefeca-college.html"),
     ("2026-12-07", "Twenty-One Smaller Castles, from Aber to Caerleon", "Un ar Hugain o Gestyll Llai, o Aber i Gaerllion",
      "Five-minute reads in English and Cymraeg: the mound at Aber below Llywelyn’s court, Aberedw where the last prince rode before Cilmeri, Bleddfa and Blaenllyfni, Bryn Amlwg, Caerleon’s castle by the Roman fortress, Castell Arnallt of Seisyll ap Dyfnwal, Carreghofa, Caer Wedros in Ceredigion, the bishops’ palace at Llandaff and more.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: y domen yn Aber islaw llys Llywelyn, Aberedw lle marchogodd y tywysog olaf cyn Cilmeri, Bleddfa a Blaenllyfni, Bryn Amlwg, castell Caerllion wrth y gaer Rufeinig, Castell Arnallt Seisyll ap Dyfnwal, Carreghwfa, Caer Wedros yng Ngheredigion, llys yr esgob yn Llandaf a mwy.",
