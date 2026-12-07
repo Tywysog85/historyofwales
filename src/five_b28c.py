@@ -263,7 +263,7 @@ _c("f28c-harris-fw", ("Gareth Harris", "Gareth Harris"), "Freddie Welsh: World C
     "Benny Leonard; hyfforddodd Dempsey, Carpentier a Jimmy Wilde ar ei fferm iechyd; gallai adrodd bron holl waith Ruskin; meddai "
     "Jim Corbett y gallai fod mewn dau le ar unwaith; 14,000 yn Olympia; curodd Leonard yn Brooklyn yn 1916; collodd y teitl ar 28 "
     "Mai 1917 yn y Manhattan Casino, Efrog Newydd."),
-   "https://www.peoplescollection.wales/sites/default/files/Freddie%20Welsh%20-%20World%20champion%20lightweight%20boxer%20-%20%20Pontypridd%20Legend%20-%20For%20People's%20Collection%20WAles.pdf")
+   "https://www.peoplescollection.wales/sites/default/files/Freddie%20Welsh%20-%20World%20champion%20lightweight%20boxer%20-%20%20Pontypridd%20Legend%20-%20For%20People%27s%20Collection%20WAles.pdf")
 
 _c("f28c-24th-rorke", ("Records of the 24th", "Cofnodion y 24ain"), "Historical Records of the 24th Regiment, from its formation, in 1689 (1892), pp. 246–256 and 270–272",
    ("G. Paton, F. Glennie and W. Penn Symons (eds), Historical Records of the 24th Regiment (London, 1892)",

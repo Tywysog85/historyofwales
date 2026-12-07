@@ -335,7 +335,7 @@ def about_page():
 
 # ---------- Accessibility statement (accessibility.html; outside review and Ifan, 24 November 2026) ----------
 # Keep it true: when something stops working for keyboard, screen reader or no-script readers, say so here.
-ACCESS_DATE = ("4 December 2026", "4 Rhagfyr 2026")
+ACCESS_DATE = ("7 December 2026", "7 Rhagfyr 2026")
 
 
 def accessibility_page():
@@ -352,9 +352,9 @@ def accessibility_page():
         ]),
         ("tested", "How it was tested", "Sut y cafodd ei phrofi", [
             ("WCAG 2.2 AA is what I aim for; it is not a certificate. This is what has actually been checked, most recently "
-             "between 24 November and 4 December 2026, including an outside review of the live site on 4 December 2026:",
+             "between 24 November and 7 December 2026, including an outside review of the live site on 4 December 2026:",
              "Lefel AA WCAG 2.2 yw fy nod; nid tystysgrif mohoni. Dyma beth sydd wedi’i wirio mewn gwirionedd, yn fwyaf "
-             "diweddar rhwng 24 Tachwedd a 4 Rhagfyr 2026, gan gynnwys adolygiad allanol o’r wefan fyw ar 4 Rhagfyr 2026:"),
+             "diweddar rhwng 24 Tachwedd a 7 Rhagfyr 2026, gan gynnwys adolygiad allanol o’r wefan fyw ar 4 Rhagfyr 2026:"),
             ("<b>Every build of the site</b> checks every page for working links between pages, that every page can be "
              "reached from the Menu or its section, and for rows that would scroll sideways on a phone.",
              "<b>Mae pob adeiladu o’r wefan</b> yn gwirio pob tudalen am ddolenni sy’n gweithio rhwng tudalennau, fod modd "
@@ -367,11 +367,20 @@ def accessibility_page():
              "â’r bysellfwrdd yn unig, y chwaraewr sain, a samplau o bob math o dudalen (erthyglau, pobl, lleoedd, hybiau, "
              "mapiau, cwisiau a’r teithiau 3D), yn Saesneg ac yn Gymraeg. Gwiriodd yr adolygiad allanol hefyd 260 o "
              "dudalennau am benawdau, iaith, disgrifiadau lluniau ac IDs dyblyg."),
-            ("<b>Not yet tested:</b> the NVDA and VoiceOver screen readers, 200% and 400% zoom, high-contrast settings and "
-             "real phones and tablets. These checks are planned for 7 December 2026, and this page will be updated with what they find.",
-             "<b>Heb eu profi eto:</b> y darllenwyr sgrin NVDA a VoiceOver, chwyddo 200% a 400%, gosodiadau cyferbyniad uchel "
-             "a ffonau a thabledi go iawn. Mae’r gwiriadau hyn wedi’u cynllunio ar gyfer 7 Rhagfyr 2026, a chaiff y dudalen "
-             "hon ei diweddaru â’r hyn a welir."),
+            ("<b>Checked on 7 December 2026</b> with the axe accessibility checker (WCAG 2.2 A and AA rules) on 13 sample pages in "
+             "English and Welsh; with the keyboard alone (the skip link first, a visible outline on what has focus); at 200% and "
+             "400% zoom (no sideways scrolling); with reduced motion and with high-contrast colours turned on; and on Search, the "
+             "source notes, the audio player, the quiz, Your journey and the castles map. Footer links were made a little taller "
+             "to click on computers as a result.",
+             "<b>Gwiriwyd ar 7 Rhagfyr 2026</b> â’r gwiriwr hygyrchedd axe (rheolau A ac AA WCAG 2.2) ar 13 o dudalennau sampl yn "
+             "Saesneg ac yn Gymraeg; â’r bysellfwrdd yn unig (y ddolen neidio gyntaf, amlinell weladwy ar yr hyn sydd â ffocws); "
+             "ar chwyddo 200% a 400% (dim sgrolio i’r ochr); gyda llai o symud a gyda lliwiau cyferbyniad uchel ymlaen; ac ar "
+             "Chwilio, y nodiadau ffynhonnell, y chwaraewr sain, y cwis, Eich taith a map y cestyll. O ganlyniad gwnaed dolenni’r "
+             "troedyn ychydig yn dalach i’w clicio ar gyfrifiaduron."),
+            ("<b>Not yet tested:</b> the NVDA and VoiceOver screen readers themselves, and real phones and tablets in people’s hands. "
+             "If you use them and find a problem, please tell me (below).",
+             "<b>Heb eu profi eto:</b> y darllenwyr sgrin NVDA a VoiceOver eu hunain, a ffonau a thabledi go iawn yn nwylo pobl. "
+             "Os ydych yn eu defnyddio ac yn gweld problem, dywedwch wrthyf (isod)."),
         ]),
         ("works", "What works", "Beth sy’n gweithio", [
             ("<b>Reading.</b> Every page is plain HTML, so the words, pictures and sources can be read without any scripts. "

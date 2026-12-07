@@ -16,7 +16,7 @@ from person_long_common import src
 LONG, CITES = {}, {}
 
 _WILL = "https://archive.org/details/ancientmodernde00willgoog"
-_LEWIS = "https://www.british-history.ac.uk/topographical-dict/wales/pp269-292"
+_LEWIS = "https://www.british-history.ac.uk/topographical-dict/wales/pp288-304"
 _LL2 = "https://archive.org/details/historyofwalesfr02lloyuoft"
 _PARRY = "https://archive.org/details/cambrianplutarc00parrgoog"
 _TWYNE = "https://archive.org/details/bim_early-english-books-1475-1640_the-breuiary-of-britayne_llwyd-humphrey_1573"
