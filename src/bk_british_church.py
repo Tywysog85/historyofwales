@@ -21,7 +21,7 @@ _BEDE3 = "https://sourcebooks.fordham.edu/basis/bede-book3.asp"
 _BEDE5 = "https://sourcebooks.fordham.edu/basis/bede-book5.asp"
 _AC = "https://sourcebooks.web.fordham.edu/source/annalescambriae.asp"
 _NEN = "https://sourcebooks.fordham.edu/basis/nennius-full.asp"
-_GER = "https://archive.org/details/itinerarythrough00gira"
+_GER = "https://archive.org/details/itinerarythrough00giraiala"
 _BEDE_BY = ("Bede, AD 731, trans. J. A. Giles (Everyman, 1910)", "Beda, 731 OC, cyf. J. A. Giles (Everyman, 1910)")
 
 _K = "bk-british-church-said-no-"

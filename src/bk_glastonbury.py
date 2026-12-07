@@ -16,7 +16,7 @@ tradition hold; proud; voice "I"; nothing unkind about Gerald, who was proud of 
 """
 _O, _B, _W = "p", "b", "w"  # same as refs.P, B, W (no import: refs imports this module)
 
-_GER = "https://archive.org/details/itinerarythrough00gira"
+_GER = "https://archive.org/details/itinerarythrough00giraiala"
 _SK = "https://archive.org/details/fourancientbooks01skenuoft"
 _WBH = "https://www.black-shuck.co.uk/arthur/history.html"
 _EBK = "https://earlybritishkingdoms.com/archaeology/mynydd.html"
