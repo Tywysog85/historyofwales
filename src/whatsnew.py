@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: Mynydd Carn, Caratacus in Rome, Cymru Fydd and the Vicar’s Candle", "Deuddeg Arall yn Llawn: Mynydd Carn, Caradog yn Rhufain, Cymru Fydd a Channwyll y Cymry",
+     "The battle of Mynydd Carn; Gruffudd ap Cynan rebuilding Gwynedd; Cadwallon’s victory over Northumbria; Caratacus before the emperor; the oldest written Cymraeg; Canwyll y Cymry; John Davies of Mallwyd’s dictionary; Jesus College, Oxford; Cymru Fydd; the Football Association of Wales; the National Library and Museum; and the bomb at the Temple of Peace.",
+     "Brwydr Mynydd Carn; Gruffudd ap Cynan yn ailadeiladu Gwynedd; buddugoliaeth Cadwallon dros Northumbria; Caradog gerbron yr ymerawdwr; y Gymraeg ysgrifenedig hynaf; Canwyll y Cymry; geiriadur John Davies o Fallwyd; Coleg Iesu, Rhydychen; Cymru Fydd; Cymdeithas Bêl-droed Cymru; y Llyfrgell a’r Amgueddfa Genedlaethol; a’r bom yn y Deml Heddwch.",
+     "event-battle-of-mynydd-carn.html"),
     ("2026-12-07", "Twelve More Told in Full: Cunedda’s Sons, T. H. Parry-Williams, William Jones and Colin Jackson’s World Record", "Deuddeg Arall yn Llawn: Meibion Cunedda, T. H. Parry-Williams, William Jones a Record Byd Colin Jackson",
      "Cunedda’s sons drive out the Irish; Gwrgystu and Llanrwst; Llywelyn the Great at Narberth and Wiston; Abergwili; Colin Jackson’s world record; the poet T. H. Parry-Williams; William Jones, who gave the world the sign π; Mark Drakeford; Mererid Hopwood; Patrick Jones; Stepney Davies of the spare wheel; and Sir Terry Matthews.",
      "Meibion Cunedda yn gyrru’r Gwyddyl allan; Gwrgystu a Llanrwst; Llywelyn Fawr yn Arberth a Chas-wis; Abergwili; record byd Colin Jackson; y bardd T. H. Parry-Williams; William Jones, a roddodd yr arwydd π i’r byd; Mark Drakeford; Mererid Hopwood; Patrick Jones; Stepney Davies a’r olwyn sbâr; a Syr Terry Matthews.",
