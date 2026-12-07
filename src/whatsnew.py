@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: the Siege of Harlech, Tryweryn’s March to Liverpool, the Henges of Llandygái and Tinkinswood", "Deuddeg Arall yn Llawn: Gwarchae Harlech, Gorymdaith Tryweryn i Lerpwl, Henebion Llandygái a Tinkinswood",
+     "Owain Glyndŵr’s Harlech under siege; the henges of Llandygái; Tinkinswood’s great capstone; the Ricemarch Psalter of Llanbadarn; the Tywyn stone; Ellis Wynne’s Visions of the Sleeping Bard; the march to Liverpool for Capel Celyn; the women’s peace petition; the Millennium Stadium; the Ryder Cup in Wales; the NATO summit at Newport; and the Wales Coast Path.",
+     "Harlech Owain Glyndŵr dan warchae; henebion Llandygái; maen capan mawr Tinkinswood; Sallwyr Rhygyfarch o Lanbadarn; carreg Tywyn; Gweledigaetheu y Bardd Cwsc Ellis Wynne; yr orymdaith i Lerpwl dros Gapel Celyn; deiseb heddwch y menywod; Stadiwm y Mileniwm; Cwpan Ryder yng Nghymru; uwchgynhadledd NATO yng Nghasnewydd; a Llwybr Arfordir Cymru.",
+     "event-the-siege-of-harlech.html"),
     ("2026-12-07", "Trefeca, Ystrad Meurig and the Chapel Colleges", "Trefeca, Ystrad Meurig a Cholegau’r Capeli",
      "Six more ten-minute pages for the Universities and Colleges of Wales: the college at Trefeca, opened in 1768; Edward Richard’s school at Ystrad Meurig, which taught generations of scholars; the Baptist colleges of the south and the north; Bala-Bangor, the college of Michael D. Jones; and St Michael’s College at Llandaff.",
      "Chwe thudalen deg munud arall i Brifysgolion a Cholegau Cymru: y coleg yn Nhrefeca, a agorwyd yn 1768; ysgol Edward Richard yn Ystrad Meurig, a ddysgodd genedlaethau o ysgolheigion; colegau’r Bedyddwyr yn y de a’r gogledd; Bala-Bangor, coleg Michael D. Jones; a Choleg Sant Mihangel yn Llandaf.",
