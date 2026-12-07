@@ -34,7 +34,7 @@ LL = {"Llan-faes": (51.414, -3.469, "Llanmaes", False), "Aberdâr": (51.713, -3.
 
 LONG = {
     "elfan": dict(en=[
-        "Elfan is the first of the two envoys of King Lleurwg. The Book of Llandaf, written at Llandaf in the 1120s, tells that in the year of our Lord 156 Lucius, king of the Britons, sent his ambassadors Elfan and Medwy to Pope Eleutherius in Rome, asking to be made a Christian. The Pope had them baptised, ordained Elfan a bishop and Medwy a teacher, and sent them home, and by their preaching, the book says, Lucius and the nobles of all Britain received baptism. Elfan was a Briton, one of the king’s own people, and in Welsh tradition he was the first bishop of the Britons to be made in Rome.[[cite:lr2-llandaf-lucius,lm-lbs-elfan]]",
+        "Elfan is the first of the two envoys of King Lleurwg. The Book of Llandaf, written at Llandaf in the 1120s, says that in the year of our Lord 156 Lucius, king of the Britons, sent his ambassadors Elfan and Medwy to Pope Eleutherius in Rome, asking to be made a Christian. The Pope had them baptised, ordained Elfan a bishop and Medwy a teacher, and sent them home, and by their preaching, the book says, Lucius and the nobles of all Britain received baptism. Elfan was a Briton, one of the king’s own people, and in Welsh tradition he was the first bishop of the Britons to be made in Rome.[[cite:lr2-llandaf-lucius,lm-lbs-elfan]]",
         "|| Name | Elfan; in Latin Elvanus[[cite:lm-lbs-elfan]]",
         "|| Sent by | King Lleurwg, Lucius, to Pope Eleutherius, in 156 by the Book of Llandaf’s reckoning[[cite:lr2-llandaf-lucius]]",
         "|| Companion | Medwy, Medwinus[[cite:lr2-llandaf-lucius]]",

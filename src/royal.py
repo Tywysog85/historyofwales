@@ -49,7 +49,7 @@ REALMS = [
    R(500, "c. 500–534", "Cadwallon Lawhir ab Einion", "‘Long Hand’. Remembered for winning Ynys Môn back from Irish settlers.", "‘Llawhir’. Cofir amdano am ennill Ynys Môn yn ôl oddi ar wladychwyr o Iwerddon."),
    R(534, "c. 534–547", "Maelgwn Gwynedd", "The greatest king of his age, called ‘the dragon of the island’, patron of churches and bards, with his court at Deganwy.",
      "Brenin mwyaf ei oes, a elwid yn ‘ddraig yr ynys’, noddwr eglwysi a beirdd, a’i lys yn Negannwy.", P("maelgwn-gwynedd")),
-   R(547, "c. 547–580", "Rhun Hir ap Maelgwn", "‘Rhun the Tall’. Welsh tradition tells that he led the army of Gwynedd far into the north of Britain.",
+   R(547, "c. 547–580", "Rhun Hir ap Maelgwn", "‘Rhun the Tall’. Welsh tradition says that he led the army of Gwynedd far into the north of Britain.",
      "Yn ôl traddodiad Cymru, arweiniodd fyddin Gwynedd ymhell i ogledd Prydain."),
    R(580, "c. 580–599", "Beli ap Rhun"),
    R(599, "c. 599–613", "Iago ap Beli"),

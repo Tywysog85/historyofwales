@@ -527,7 +527,7 @@ ADD["place:pennard-castle"] = dict(
         "present St Mary’s, so that something of the old parish still stands.[[cite:tj0112b-hp-village]]",
         "## The Night of the Tylwyth Teg",
         "!! land-three-cliffs",
-        "Gower has its own explanation for all this, and it is a fine one. The story tells that the castle rose on the "
+        "Gower has its own explanation for all this, and it is a fine one. The story says that the castle rose on the "
         "clifftop in a single night. Its lord was to be married, and on the night of his wedding feast the Tylwyth Teg, "
         "the fair folk, came dancing within the walls to share the joy. The lord, angry at the disturbance, attacked "
         "them.[[cite:tj0112b-gwr-myths,tj0112b-hp-myths]] So the queen of the Tylwyth Teg called up a great storm "

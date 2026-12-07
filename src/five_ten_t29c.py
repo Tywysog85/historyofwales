@@ -372,7 +372,7 @@ ADD["battle:metcaut"] = dict(
         "sea had fought on their side.",
         "## Aidan’s Island",
         "Within two generations of the siege, the island where the Angles had been penned became the cradle of their "
-        "Christian faith. Bede tells that when Aidan came from Iona, King Oswald gave him his see in the isle of "
+        "Christian faith. Bede writes that when Aidan came from Iona, King Oswald gave him his see in the isle of "
         "Lindisfarne, as he desired, and he places this in AD 635. Aidan was not skilled in English, so "
         "the king himself, who had learned the language of the Scots in his long exile, interpreted for him to his "
         "nobles.[[cite:t29c-bede3]] The Chronicle records that Aidan died on 31 August AD 651, within twelve nights of the "

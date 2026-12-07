@@ -314,7 +314,7 @@ _w("dy-will-end", "Ancient and Modern Denbigh, chapter XXVI, pp. 230–237",
     "your loyall constancie’, and on 14 September gave a warrant authorising him ‘upon honourable conditions, to quit and "
     "surrender the Castle of Denbigh’; disease had broken out in the garrison in a very hot summer; articles were agreed on "
     "14 October 1646 and the castle was given up on 26 October, the garrison marching out with colours flying, drums "
-    "beating, matches lit at both ends and bullet in mouth, every soldier with twelve charges of powder; no one was to be reproached or affronted on the march, and the corporation of Denbigh kept its charters and liberties; tradition tells that Salusbury climbed the Goblin Tower and threw "
+    "beating, matches lit at both ends and bullet in mouth, every soldier with twelve charges of powder; no one was to be reproached or affronted on the march, and the corporation of Denbigh kept its charters and liberties; tradition says that Salusbury climbed the Goblin Tower and threw "
     "down the key; he retired to a farm of his own in Llanfihangel Glyn Myfyr, having spent his fortune in the king’s cause; "
     "a little before his death the king sent him an embroidered crimson silk cap he had worn, kept by his descendant Lord Bagot; he founded and "
     "endowed Rug chapel near Corwen.",

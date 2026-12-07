@@ -833,7 +833,7 @@ LONG["Madog sails west"] = dict(
                      "Y lanfa yn Llandrillo-yn-Rhos heddiw.", 640, 457),
     },
     en=[
-        "Welsh tradition tells that Madog, a son of King Owain Gwynedd, sailed west across the ocean and found a new land. The Historie of Cambria of 1584 was the first to tell the story in print.[[cite:powel-1584]]",
+        "Welsh tradition says that Madog, a son of King Owain Gwynedd, sailed west across the ocean and found a new land. The Historie of Cambria of 1584 was the first to tell the story in print.[[cite:powel-1584]]",
         "|| Who | Madog ab Owain Gwynedd",
         "|| From | Llandrillo-yn-Rhos, Rhos-on-Sea",
         "|| Ships | Gorn Gwynant and Pedr Sant, by the plaque at Rhos-on-Sea",
@@ -1247,7 +1247,7 @@ LONG["The council at Aberdyfi"] = dict(
         'The third branch was the two young sons of Gruffudd ap Rhys, the Lord Rhys’s eldest son: Rhys Ieuanc and his brother Owain.[[cite:g04-bj-1216,ch3-brut-1216]] Each of these men had a claim, and each had fought hard. What was needed was someone above them all, whom all of them would trust to measure out the land fairly.',
         '## The council meets',
         'Early in 1216 Llywelyn summoned them to Aberdyfi. The chronicle says that the sharing was made ‘in the presence of Llywelyn, son of Iorwerth, when all the Welsh princes, for the most part, and all the wise men of Gwynedd were summoned thither’.[[cite:g07-brut-1216,ch3-brut-1216]] The wise men were the lawmen and counsellors of Gwynedd, who knew the old law of Wales and the boundaries of every cantref and commote.[[cite:g05-dwb-llew1]]',
-        'Among Llywelyn’s counsellors was Ednyfed Fychan, who had become his seneschal, the distain of Gwynedd, about 1215, and who served him in peace and war until his death in 1246.[[cite:pm-ednyfed-dwb,g05-lloyd-rule]] In 1223 he was one of Llywelyn’s six representatives on the commission of inquiry into lands in South Wales. A tradition first set down in the report of the commission on Henry VII’s ancestry tells that he won fame fighting Ranulf, earl of Chester, and cut off the heads of three Englishmen, which were afterwards borne on his arms.[[cite:g05-lloyd-rule]] From his line, in time, came the Tudors.[[cite:pm-ednyfed-dwb]]',
+        'Among Llywelyn’s counsellors was Ednyfed Fychan, who had become his seneschal, the distain of Gwynedd, about 1215, and who served him in peace and war until his death in 1246.[[cite:pm-ednyfed-dwb,g05-lloyd-rule]] In 1223 he was one of Llywelyn’s six representatives on the commission of inquiry into lands in South Wales. A tradition first set down in the report of the commission on Henry VII’s ancestry says that he won fame fighting Ranulf, earl of Chester, and cut off the heads of three Englishmen, which were afterwards borne on his arms.[[cite:g05-lloyd-rule]] From his line, in time, came the Tudors.[[cite:pm-ednyfed-dwb]]',
         '!! aberdyfi',
         '## Who had what',
         'The chronicle sets down the shares one by one. Maelgwn ap Rhys had three cantrefi of Dyfed, Cantref Gwarthaf, Cemais and Emlyn, with Peuliniog and the castle of Cilgerran. In Ystrad Tywi he had the castle of Llandovery with the commotes of Hirfryn and Mallaen and the manor of Myddfai, and in Ceredigion the two commotes of Gwynionydd and Mabwynion, south of the Aeron.[[cite:g04-bj-1216,ch3-brut-1216,pm-maelgwn-dwb]]',

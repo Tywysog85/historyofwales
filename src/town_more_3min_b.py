@@ -670,7 +670,7 @@ ADD["town-st-clears"] = dict(en=[
     "In the twelfth century St Clears was held by William fitz Hay, one of the sons of the famous Nest. In 1189, the year King Henry II died, the Lord Rhys took the castles of St Clears, Abercorran and Llansteffan, as Brut y Tywysogion tells.[[cite:t3b-lloyd-stclears,t3b-brut-stclears]]",
     "St Clears is named again in 1215, in the Brut’s list of the nine castles won on Llywelyn ab Iorwerth’s great winter march through the south. When it was over, the chronicler wrote, the princes went home ‘happy and joyful with victory’, in such fine winter weather as had never been seen or heard of before.[[cite:t3b-brut-stclears,g03-brut-1215]]",
     "## Teilo on the Cywyn",
-    "The Life of St Teilo in the Book of Llandaf tells that Teilo raised a dead man named Distynnig on the bank of the river Cywyn, and among the saint’s churches it names Lannteliau Apercouin, Llandeilo Abercywyn, the church of Teilo at the mouth of the Cywyn.[[cite:t3b-teilo-cywyn]]",
+    "The Life of St Teilo in the Book of Llandaf records that Teilo raised a dead man named Distynnig on the bank of the river Cywyn, and among the saint’s churches it names Lannteliau Apercouin, Llandeilo Abercywyn, the church of Teilo at the mouth of the Cywyn.[[cite:t3b-teilo-cywyn]]",
 ], cy=[
     "## Sain Cler",
     "O’i heglwys y caiff y dref ei henw. Cododd y Normaniaid, meddai T. Morgan yn 1912, gastell ac eglwys yma yn fuan wedi iddyn nhw gyrraedd, a rhoi’r eglwys i Sant Clar, sant o’u gwlad eu hunain, a fu farw’n ferthyr yn Normandi ar 4 Tachwedd 894. Yn y Myvyrian Archaiology gelwir y lle yn Sain Cler.[[cite:t3b-morgan-stclears]]",
@@ -974,7 +974,7 @@ ADD["town-builth-wells"] = dict(en=[
     "## Carn Cabal",
     "The Historia Brittonum counts a wonder of Buellt among the marvels of Britain. When Cabal, the hound of Arthur, was hunting the boar Troynt, he left the print of his paw in a stone, and Arthur heaped a cairn beneath it, called Carn Cabal. Men may carry the stone away for a day and a night, the Historia tells, but the next morning it is found back on top of its cairn.[[cite:g10-hb-fordham]]",
     "## The kingdom of Buellt",
-    "The same book tells that Pascent, son of Vortigern, reigned over the two lands of Buellt and Gwrtheyrnion after his father’s death, given to him by Ambrosius, ‘the great king among the kings of Britain’. His line still held them when the Historia was written, in the days of King Ffernfael, about 800.[[cite:t3b-hb-pascent]]",
+    "The same book says that Pascent, son of Vortigern, reigned over the two lands of Buellt and Gwrtheyrnion after his father’s death, given to him by Ambrosius, ‘the great king among the kings of Britain’. His line still held them when the Historia was written, in the days of King Ffernfael, about 800.[[cite:t3b-hb-pascent]]",
     "## St Afan and the bridge",
     "Five or six miles north-west of the town stands Llanafan, the church of St Afan, one of the grandsons of Cunedda. Gerald of Wales tells how the lord of Radnor castle, who spent a night there with his hounds, woke to find them mad and himself blind. In Gerald’s translator’s day Builth was a large market town with a long and handsome stone bridge over the Wye.[[cite:t3b-gerald-builth]]",
 ], cy=[
@@ -1394,7 +1394,7 @@ CITES["t3b-teilo-threebodies"] = dict(short=("Life of St Teilo (Book of Llandaf)
 
 ADD["town-llandeilo"] = dict(en=[
     "## Teilo’s three bodies",
-    "The Life of St Teilo in the Book of Llandaf tells that on the night of his burial three churches claimed his body: Penally, where his fathers lay; Llandeilo Fawr, where he had lived beside the Tywi and ended his days; and Llandaf. They fasted and prayed, and in the morning they found three bodies, alike in every limb and in the beauty of the face, so each church carried one home and buried it with the greatest reverence.[[cite:t3b-teilo-threebodies]]",
+    "The Life of St Teilo in the Book of Llandaf records that on the night of his burial three churches claimed his body: Penally, where his fathers lay; Llandeilo Fawr, where he had lived beside the Tywi and ended his days; and Llandaf. They fasted and prayed, and in the morning they found three bodies, alike in every limb and in the beauty of the face, so each church carried one home and buried it with the greatest reverence.[[cite:t3b-teilo-threebodies]]",
 ], cy=[
     "## Tri chorff Teilo",
     "Mae Buchedd Sant Teilo yn Llyfr Llandaf yn adrodd i dair eglwys hawlio ei gorff ar noson ei gladdu: Penalun, lle gorweddai ei dadau; Llandeilo Fawr, lle bu’n byw ar lan Tywi ac yn gorffen ei ddyddiau; a Llandaf. Buont yn ymprydio a gweddïo, a’r bore wedyn cawsant dri chorff, yn debyg ym mhob aelod ac ym mhrydferthwch yr wyneb, felly cariodd pob eglwys un adref a’i gladdu gyda’r parch mwyaf.[[cite:t3b-teilo-threebodies]]",

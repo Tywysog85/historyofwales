@@ -198,7 +198,7 @@ ADD["event:Neanderthals at Pontnewydd"] = dict(
         "## Gên plentyn yn y casgliad cenedlaethol",
         "O holl ddarganfyddiadau’r ogof, yr un sy’n dod â’r bobl hyn agosaf yw darn bach o ên plentyn, a gall unrhyw un chwilio amdano yng nghatalog yr amgueddfa genedlaethol. Mae Amgueddfa Cymru yn ei restru yn ei Chasgliadau Ar-lein fel gên uchaf Neanderthal o Hen Oes y Cerrig Isaf: rhan o ên uchaf dde plentyn, a’r dannedd yn eu lle o hyd, o Ogof Bontnewydd ger Llanelwy.[[cite:td2611c-maxilla]]",
         "Fe’i cloddiwyd o’r ogof yn 1982 a daeth i gasgliad y genedl ar 11 Hydref 1983. Mae tua 230,000 oed.[[cite:td2611c-maxilla]] Mae’n fychan iawn: 21.1 milimetr o hyd a 29.7 milimetr o led, ac yn pwyso dim ond 6.8 gram.[[cite:td2611c-maxilla]]",
-        "Mae’r catalog yn disgrifio’r dannedd fel rhai bachgen tua wyth oed, tra bo erthygl yr amgueddfa am y dannedd yn sôn am blentyn tua naw oed; y naill ffordd neu’r llall, o’r dannedd eu hunain y darllenir yr oed, gyda’r dant llaeth wedi treulio a’r cilddant oedolyn newydd newydd dorri drwodd.[[cite:td2611c-maxilla,pont-museum]]",
+        "Mae’r catalog yn disgrifio’r dannedd fel rhai bachgen tua wyth oed, tra bo erthygl yr amgueddfa am y dannedd yn sôn am blentyn tua naw oed; y naill ffordd neu’r llall, o’r dannedd eu hunain y darllenir yr oed, gyda’r dant llaeth wedi treulio a’r cilddant oedolyn newydd dorri drwodd.[[cite:td2611c-maxilla,pont-museum]]",
         "Felly mae plentyn a fu’n byw yn nyffryn Elwy cyn y ddwy oes iâ ddiwethaf bellach yng ngofal pobl Cymru, yn yr amgueddfa yng Nghaerdydd.",
         "!! place-paviland",
         "## O Bontnewydd i Paviland",

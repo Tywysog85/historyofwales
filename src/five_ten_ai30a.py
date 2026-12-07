@@ -628,7 +628,7 @@ _more("event:Hen Wlad Fy Nhadau", [
 
 _more("event:Glyndŵr’s rising", [
     "## The Grove on Bryn Glas",
-    "The battlefield kept its memory for centuries. Bradley tells that some thirty years before he wrote, farmers ploughing the old turf on the slope of Bryn Glas came upon great masses of human bones gathered in one spot, the burial place of those who fell in 1402.[[cite:aia-bradley-pilleth]] The ground was taken out of the plough and a grove of trees was planted on it, and by Bradley’s day the trees had grown large and stood out across the valley.[[cite:aia-bradley-pilleth]]",
+    "The battlefield kept its memory for centuries. Bradley writes that some thirty years before he wrote, farmers ploughing the old turf on the slope of Bryn Glas came upon great masses of human bones gathered in one spot, the burial place of those who fell in 1402.[[cite:aia-bradley-pilleth]] The ground was taken out of the plough and a grove of trees was planted on it, and by Bradley’s day the trees had grown large and stood out across the valley.[[cite:aia-bradley-pilleth]]",
     "The victory also opened a quarrel among Owain’s enemies. The king would not hear of a ransom for Mortimer, and Hotspur, Mortimer’s brother-in-law, wrote to Henry in anger that it was strange, after all the care he had shown for Grey of Ruthin, that he would do nothing for Mortimer.[[cite:aia-bradley-pilleth]] Within a year that anger had brought Hotspur into the field beside Owain, and so the stand at Bryn Glas reached all the way to Shrewsbury.",
 ], [
     "## Y Llwyn ar Fryn Glas",

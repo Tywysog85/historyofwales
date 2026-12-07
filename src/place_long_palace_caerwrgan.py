@@ -218,7 +218,7 @@ LONG["caerwrgan"] = dict(
         "smelting iron was built over it. Three or four skeletons lay in rough stone cists cut into the pavement or through "
         "the walls, buried after the house was no longer a home.[[cite:cwg-jrs-1938]] The villa did not simply vanish. "
         "People went on using its rooms, working iron in them and burying their dead within its walls.",
-        "Lewis tells that the whole neighbourhood was full of such remains. Silver coins of the emperors from Nero to "
+        "Lewis writes that the whole neighbourhood was full of such remains. Silver coins of the emperors from Nero to "
         "Antoninus Pius were turned up in November 1798 near Eglwys Brewis, close to Boverton, and Roman coins and human "
         "skeletons were found in many gardens at Boverton itself.[[cite:cwg-lewis-lantwit]] Writers of his day thought "
         "that Boverton was the Roman station of Bovium, on the road from Caerleon to Neath, and they pointed to a Roman road "
@@ -274,7 +274,7 @@ LONG["caerwrgan"] = dict(
         "‘and his son Rhydderch ruled in succession; his court being at Boverton’.[[cite:cwg-iolo-courts]] In the "
         "manuscript’s Cymraeg it is plainer still: ‘ai Lys oedd yn Nhref Beferad’, his llys was at Trebeferad.[[cite:cwg-iolo-courts]]",
         "## Iestyn ap Gwrgant, the Last King",
-        "Then came Iestyn. The Dictionary of Welsh Biography tells that he was the son of Gwrgant ab Ithel, that he became "
+        "Then came Iestyn. The Dictionary of Welsh Biography writes that he was the son of Gwrgant ab Ithel, that he became "
         "supreme in Glamorgan after Caradog ap Gruffudd was slain in 1081, and that he founded the fifth royal tribe of "
         "Wales, from whom most of the noble families of Glamorgan claimed descent.[[cite:g50-dwb-iestyn]] Lloyd called him "
         "the last Welsh ruler of the country. When Robert FitzHamon and his knights swept across Glamorgan, by about 1093, "

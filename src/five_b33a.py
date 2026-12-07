@@ -216,7 +216,7 @@ ADD["person:cynon-ap-clydno"] = dict(
         "## With the Green Dawn",
         "Aneirin praised Cynon more than once. In Kenneth Jackson’s translation one stanza declares that of all the wearers of gold torques who went to Catraeth on the expedition of Mynyddog, ‘no one came … better at all than Cynon’. Another remembers the day of wrath, when ‘his blades were destructive, when Cynon sped forth with the green dawn’. The scholar Rachel Bromwich counted him one of the most distinguished, if not the most distinguished, of all Mynyddog’s army.[[cite:f33a-wcd-cynon]]",
         "## Graves at Llanbadarn and Rheon Ford",
-        "The Stanzas of the Graves give Cynon more than one resting place. Four stanzas in a row speak of a Cynon: one tells that at Llanbadarn is the grave of Cynon, another that the grave of Cynon is at Rheon ford, and two name Cynon son of Clydno Eidyn, one of them ‘the grave of a man mighty in attack’.[[cite:f33a-wcd-cynon]] Wherever he lies, the poets of Wales kept his name from the Old North to the courts of Arthur in the Welsh romances, as this page has followed.",
+        "The Stanzas of the Graves give Cynon more than one resting place. Four stanzas in a row speak of a Cynon: one says that at Llanbadarn is the grave of Cynon, another that the grave of Cynon is at Rheon ford, and two name Cynon son of Clydno Eidyn, one of them ‘the grave of a man mighty in attack’.[[cite:f33a-wcd-cynon]] Wherever he lies, the poets of Wales kept his name from the Old North to the courts of Arthur in the Welsh romances, as this page has followed.",
     ],
     cy=[
         "## Cebystr Clydno",

@@ -201,7 +201,7 @@ LONG["pengwern"] = dict(
         "‘bright pillar of his country’, ‘the strangers’ refuge, their life’s anchor’, the chain-bearer who protected Tren, "
         "‘the town of his father’.[[cite:pgw-skene-heledd]] Owen explained the chain as the golden torque, ‘the badge of "
         "honour of an ancient British warrior’.[[cite:pgw-pughe-1792]]",
-        "Cynddylan did not fall alone. Heledd names Elfan of Powys beside him again and again, and tells that the hall "
+        "Cynddylan did not fall alone. Heledd names Elfan of Powys beside him again and again, and says that the hall "
         "lies dark ‘since the destruction by the Loegrians of Cyndylan and Elvan of Powys’, the Lloegrwys, the men of the "
         "English kingdoms to the east.[[cite:pgw-skene-heledd]] She mourns the children of Cyndrwyn, Cynon, Gwiawn and "
         "Gwyn, and remembers Cynddylan as one who ‘would never flinch a foot’, for ‘his mother nursed no weakling son’.[[cite:pgw-skene-heledd]] "
@@ -273,7 +273,7 @@ LONG["pengwern"] = dict(
         "Heledd looks out from one more height. ‘Have I not gazed from Dinlle Wrecon on the patrimony of Ffreuer?’ she "
         "asks, and then: ‘Slain were my brothers all at once, Cynan, Cyndylan, Cynwraith, in defending Tren, a town laid "
         "waste’.[[cite:pgw-skene-heledd]] Owen took Dinlle Vrecon, ‘the high-placed city of Wrecon’, to be the Uriconium of "
-        "the Romans, now Wroxeter.[[cite:pgw-pughe-1792]] Lloyd tells that Wroxeter, Viroconium, had been a settlement of "
+        "the Romans, now Wroxeter.[[cite:pgw-pughe-1792]] Lloyd writes that Wroxeter, Viroconium, had been a settlement of "
         "the Britons before Rome, by the ford of the Severn, the tribal centre of the Cornovii, and then a Roman town of "
         "170 acres, ‘once the most important centre of the district, though long superseded by Shrewsbury’.[[cite:pgw-lloyd-wroxeter]] "
         "For this reason some have looked for Cynddylan’s court near the Wrekin and Wroxeter as well.",

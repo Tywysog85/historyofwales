@@ -828,7 +828,7 @@ ADD["person:dona"] = dict(
         "care for.[[cite:sp-dona-lbs]]",
         "## Bangor Deiniol",
         "Before he came to Môn, Dona was, by the Iolo manuscripts, a saint of Bangor Deiniol.[[cite:sp-dona-lbs]] Lewis "
-        "tells that Deiniol built a college there about AD 525 to teach the young and keep the clergy of north Wales, "
+        "writes that Deiniol built a college there about AD 525 to teach the young and keep the clergy of north Wales, "
         "and that about AD 550 Maelgwn Gwynedd endowed it with lands and privileges and made it the seat of a bishop. "
         "By another account he gives, the few monks who escaped from Bangor Is-coed after the battle of Chester came to "
         "Bangor in Arfon and joined the brothers there, bringing with them the name of their old "

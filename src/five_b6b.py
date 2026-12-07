@@ -94,7 +94,7 @@ ADD["place:llanddowror"] = dict(
         "## The church of the water-men",
         "The village where Griffith Jones trained his teachers had been holy ground since the age of the saints, and "
         "its name still tells why.[[cite:t3b-lbs-dyfrwyr]]",
-        "The Life of Teilo, kept in the Book of Llandaf, tells that the saint found the seven sons of Cynwayw of "
+        "The Life of Teilo, kept in the Book of Llandaf, records that the saint found the seven sons of Cynwayw of "
         "Deugleddyf half alive in the river Taf. He baptised them, brought them up and set them on his estate of "
         "Llandeilo, which came to be called Llanddowror, the church of the water-men, because the brothers lived on "
         "fish.[[cite:t3b-teilo-dyfrwyr]]",
@@ -567,7 +567,7 @@ ADD["saints:llydaw"] = dict(
     en=[
         "## A family across the sea",
         "Many of the saints who crossed to Llydaw were kin to one another, and the old Breton Lives tell of whole "
-        "families making the voyage. The Life of Saint Winwaloe, kept at the abbey of Landévennec, tells that after "
+        "families making the voyage. The Life of Saint Winwaloe, kept at the abbey of Landévennec, writes that after "
         "the ravages of the Saxons and a great plague in Britain, Fracan, cousin of Cado, king of Dumnonia, crossed "
         "the sea with his wife Gwen and their twin sons and landed by the bay of Saint-Brieuc about "
         "460.[[cite:g28-bg-fracan]]",
@@ -774,7 +774,7 @@ ADD["place:hafod"] = dict(
 ADD["event:Owain Lawgoch sails"] = dict(
     en=[
         "## The battle on Guernsey",
-        "Guernsey remembered him because of one hard-fought day in 1372. Froissart tells that the French king gave "
+        "Guernsey remembered him because of one hard-fought day in 1372. Froissart writes that the French king gave "
         "Yvain of Wales four thousand fighting men, and that he took ship at Harfleur and came to the "
         "island.[[cite:b3h-owen-guernsey]]",
         "Its captain, Aymon Rose, a squire of the king of England, gathered his own men and the islanders, about "

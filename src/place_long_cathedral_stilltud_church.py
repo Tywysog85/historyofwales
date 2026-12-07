@@ -97,7 +97,7 @@ LONG["stilltud-church"] = dict(
         "Lewis adds Talhaearn and Taliesin, the bards.[[cite:sic-lewis-church]] From this one valley near the sea the faith and "
         "learning of the Britons went out to Wales, Cornwall and Brittany.[[cite:g38-bg-illtud,g30-dwb-samson]]",
         "## Samson, Lifted at the Font by Illtud",
-        "The bond between Illtud and his pupils began early. The Book of Llandaf tells that Amon, of a royal family, and his "
+        "The bond between Illtud and his pupils began early. The Book of Llandaf records that Amon, of a royal family, and his "
         "wife Anna asked Dyfrig and Illtud to pray for a child, and an angel told Anna she would bear a son worthy of the "
         "office of a bishop. When the boy was born, Illtud lifted him at the font, baptised him and gave him his name, "
         "Samson.[[cite:g28-llandaf-samson]] Taught by Illtud from 490, Samson became abbot, was made a bishop in 521, sailed to "

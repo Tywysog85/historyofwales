@@ -68,7 +68,7 @@ ADD["gwenffrewi"] = dict(en=[
     "## Beuno’s cloak",
     "The Latin Life names her father as Tyfid son of Eiludd, who held three townships in Tegeingl. When Beuno left her, he asked her to send him every year a cloak of her own making. Each year it reached him by a wonder at the harbour of Sachlen, and no rain could wet it nor wind stir it, so that Beuno was called Casulsych, ‘dry cloak’.[[cite:lg3-wcd-gwenfrewy]]",
     "## White Gwenffrewi",
-    "The same Life tells that she visited Rome, and that at a gathering of the saints of Wales she was chosen to lead eleven maidens. For the light of her wisdom she was called Candida Wenefreda, White Gwenffrewi, and she died at Gwytherin on 24 June.[[cite:lg3-wcd-gwenfrewy]]",
+    "The same Life records that she visited Rome, and that at a gathering of the saints of Wales she was chosen to lead eleven maidens. For the light of her wisdom she was called Candida Wenefreda, White Gwenffrewi, and she died at Gwytherin on 24 June.[[cite:lg3-wcd-gwenfrewy]]",
 ], cy=[
     "## Bucheddau Gwenffrewi",
     "Ysgrifennwyd ei hanes fwy nag unwaith. Mae Buchedd Ladin o ddiwedd y ddeuddegfed ganrif neu ddechrau’r drydedd ganrif ar ddeg yn ei adrodd, ac mae rhan ohono ym Muchedd Sant Beuno. Ysgrifennodd Robert, prior Amwythig, un arall rhwng 1140 a 1167, y mae ei chopi hynaf yn Llyfrgell Bodley, ac mae Buchedd Gymraeg, Buchedd Gwenfrewy, a gopïwyd ar ddiwedd yr unfed ganrif ar bymtheg, yn dilyn un Robert.[[cite:lg3-wcd-gwenfrewy]]",
@@ -271,7 +271,7 @@ CITES["lg3-wcd-lleu"] = dict(short=_WCD, t="A Welsh Classical Dictionary: Lleu L
     url=_WCD_URL, lang="en")
 ADD["blodeuwedd"] = dict(en=[
     "## Lleu of the skilful hand",
-    "Lleu’s name is the old Welsh word lleu, ‘light’, and Llaw Gyffes means ‘skilful hand’. The Fourth Branch tells that Gwydion reared him for a time at Dinas Dinlleu, and that Math gave him the cantref of Dunoding. After Gronw’s spear, Gwydion found him as an eagle at Nantlleu and brought him to Math’s court at Caer Dathyl, where he was made whole; then Lleu ruled the land again and was lord over Gwynedd. The Stanzas of the Graves in the Black Book of Carmarthen remember ‘the grave of Lleu Llawgyffes under cover of the sea’.[[cite:lg3-wcd-lleu]]",
+    "Lleu’s name is the old Welsh word lleu, ‘light’, and Llaw Gyffes means ‘skilful hand’. The Fourth Branch writes that Gwydion reared him for a time at Dinas Dinlleu, and that Math gave him the cantref of Dunoding. After Gronw’s spear, Gwydion found him as an eagle at Nantlleu and brought him to Math’s court at Caer Dathyl, where he was made whole; then Lleu ruled the land again and was lord over Gwynedd. The Stanzas of the Graves in the Black Book of Carmarthen remember ‘the grave of Lleu Llawgyffes under cover of the sea’.[[cite:lg3-wcd-lleu]]",
     "## Gronw of Penllyn",
     "Gronw Pebr was lord of Penllyn, the land around Llyn Tegid, and the antiquary Robert Vaughan of Hengwrt noted a hill on the east bank of the Dee, near the lake, that bears his name.[[cite:lg3-wcd-lleu]]",
 ], cy=[

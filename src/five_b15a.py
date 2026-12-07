@@ -172,7 +172,7 @@ ADD["person:keir-hardie"] = dict(
 # ---------- Llanddewi Brefi ----------
 _c("f15a-lewis-brefi", _SL, "Llandewy-Brevi (Llan-Ddewi-Brefi)", _LEWIS,
    ("The parish, crossed by the Teifi and the road from Lampeter to Tregaron, took in the townships of Dothie-Camddwr, Dothie-Pyscottwr, Godwidd and "
-    "Prisk with Carvan, the chapelries of Blaen-Penal and Gartheli and the townships of Cugian, Gwynfil and Llanio, with 2,591 people; Lewis tells "
+    "Prisk with Carvan, the chapelries of Blaen-Penal and Gartheli and the townships of Cugian, Gwynfil and Llanio, with 2,591 people; Lewis writes "
     "that in 1073 a battle was fought here between Gronw and Llewelyn, sons of Cadwgan, and Rhys ab Owain and Rhydderch ab Caradoc, princes of South "
     "Wales; the sons of Cadwgan crossed the river Camddwr by a ford still called Rhyd-y-Meirch, ‘the ford of the cavalry’, and on the western bank "
     "were the remains of a military work called Castell, made by Rhys and Rhydderch on that occasion; the village lay about a mile from the Teifi, "
@@ -199,7 +199,7 @@ ADD["town:town-llanddewi-brefi"] = dict(
     en=[
         "## A Battle by the Camddwr",
         "Long before the drovers came, these hills had seen armed men. Samuel Lewis, writing in 1849, placed in this parish the battle that the chronicle records at Camddwr, between Goronwy and Llywelyn, sons of Cadwgan, and the princes of the south, Rhys ab Owain and Rhydderch ap Caradog.[[cite:f15a-lewis-brefi]]",
-        "One of the townships of the parish was Doethïe-Camddwr, named after the Camddwr stream. Lewis tells that the sons of Cadwgan crossed the Camddwr by a ford still called Rhyd-y-Meirch, ‘the ford of the cavalry’, and that on the western bank of the stream were the remains of a military work called Castell, which Rhys and Rhydderch had made against them.[[cite:f15a-lewis-brefi]]",
+        "One of the townships of the parish was Doethïe-Camddwr, named after the Camddwr stream. Lewis writes that the sons of Cadwgan crossed the Camddwr by a ford still called Rhyd-y-Meirch, ‘the ford of the cavalry’, and that on the western bank of the stream were the remains of a military work called Castell, which Rhys and Rhydderch had made against them.[[cite:f15a-lewis-brefi]]",
         "The chronicle itself does not say which Camddwr saw the fight, for more than one stream bears the name, but in Llanddewi the old names of ford and fort kept the memory alive.[[cite:f15a-lewis-brefi]][[cite:b3e-morgan-camddwr]]",
         "## Dewi’s Horn and Dewi’s Staff",
         "Inside the church the parishioners kept a treasure of their own. It was a very large horn, which they called ‘Mat-Corn ych Dafydd’, the horn of Dewi’s ox, and they said it had been in the keeping of the parish ever since the days of the saint.[[cite:f15a-lewis-brefi]]",
@@ -826,7 +826,7 @@ _c("f15a-wcd-gwerth", _WCDS, "A Welsh Classical Dictionary, s.v. Gwerthefyr Fend
     "the Darent near Crayford the battle probably answers to that at Crecganford in the Anglo-Saxon Chronicle under 457; Rithergabail is an attempt "
     "to translate Aylesford, where the English chronicle under 455 says that Hengist and Horsa fought against Vortigern and Horsa was slain; in "
     "Geoffrey, while the Saxons asked leave to depart they slipped aboard their ships and went back to Germany, leaving their wives and children; "
-    "Geoffrey tells that Ronwen, the Saxon wife of Vortigern, contrived to have Vortimer poisoned.",
+    "Geoffrey writes that Ronwen, the Saxon wife of Vortigern, contrived to have Vortimer poisoned.",
     "Dim ond tair o’i bedair brwydr a enwir yn yr Historia Brittonum: ar y Derguentid, yn Episford, Rhyd yr Afael, lle syrthiodd Horsa a Chateyrn, ac ar y "
     "gwastad ger Lapis Tituli ar lan môr Gâl; y bedwaredd efallai yw’r gyrru i Ynys Thanet; y Darent yn ôl pob tebyg yw’r afon gyntaf, a chyfetyb y frwydr "
     "i Crecganford y Cronicl Eingl-Sacsonaidd dan 457; cais i gyfieithu Aylesford yw Rhyd yr Afael, lle lladdwyd Horsa yn ôl y cronicl Saesneg dan 455; "
@@ -861,11 +861,11 @@ ADD["person:gwerthefyr-fendigaid"] = dict(
         "His name was a proud one. It is found on old inscribed stones as Catotigirni, meaning ‘war-lord’ or ‘battle-king’, Cad-teyrn in modern Cymraeg. In the Welsh Brut y Brenhinedd, the Cymraeg version of Geoffrey’s history, it was later turned into Cyndeyrn.[[cite:f15a-wcd-cateyrn]]",
         "The Cymry kept the memory of his line. The pedigrees of Powys count Cateyrn among the forefathers of Cadell Ddyrnllug, and Bartrum thought it probable that Cateyrn was Cadell’s father.[[cite:f15a-wcd-cateyrn]]",
         "## Pasgen of Buellt",
-        "The third brother was Pasgen. The Historia Brittonum tells that after the death of his father he reigned in the two lands of Buellt and Gwrtheyrnion, which were given to him by Emrys, ‘the great king among the kings of Britain’.[[cite:f15a-wcd-pasgen]]",
+        "The third brother was Pasgen. The Historia Brittonum records that after the death of his father he reigned in the two lands of Buellt and Gwrtheyrnion, which were given to him by Emrys, ‘the great king among the kings of Britain’.[[cite:f15a-wcd-pasgen]]",
         "He was the father of Briacat, and his descendants seem to have ruled those two lands of the middle march until the time of Ffernfael ap Tewdwr, at the end of the eighth century. In later centuries the genealogists wove Pasgen into the pedigree of the kings of Powys in several different ways, so strongly did they wish to join the sons of Gwrtheyrn to the royal line.[[cite:f15a-wcd-pasgen]]",
         "## The Poisoned Cup",
         "Geoffrey of Monmouth tells how the Saxons, beaten on the coast and shut up in Thanet, asked leave to go home, and while the talks went on they slipped aboard their ships and sailed back to Germany, leaving their wives and children behind them.[[cite:f15a-wcd-gwerth]]",
-        "But Gwerthefyr did not live long to enjoy his peace. Geoffrey tells that Ronwen, the Saxon wife of Gwrtheyrn, contrived to have him poisoned.[[cite:f15a-wcd-gwerth]] So the champion whom the Saxon armies could not beat in open battle fell instead to treachery, in the very hour of his victory.",
+        "But Gwerthefyr did not live long to enjoy his peace. Geoffrey writes that Ronwen, the Saxon wife of Gwrtheyrn, contrived to have him poisoned.[[cite:f15a-wcd-gwerth]] So the champion whom the Saxon armies could not beat in open battle fell instead to treachery, in the very hour of his victory.",
         "Of the three brothers, one fell beside the river ford, one ruled in Buellt, and the eldest, Gwerthefyr the Blessed, was remembered by his people as a guardian of the whole island, whose bones would keep it safe while they lay hidden in its harbours.[[cite:mf-wcd-gwerthefyr]]",
     ],
     cy=[
@@ -894,7 +894,7 @@ _c("f15a-lloyd1-rhydderch", _LS, "The Struggle with the Angles, vol. I, pp. 165�
     "Glud of the Britons, now Dumbarton; he had many enemies and sent a private message to the prophet of Iona to ask whether he would fall by their "
     "hands, and Columba answered that he would escape all their wiles and die in his own house, on his couch of feathers, as Adamnan says came true; "
     "the old Welsh form Alt Glut, in which alt means height, is found in the Namur manuscript of Bede and in Harleian MS 3859; Dumbarton is "
-    "Dunbretan, the fort of the Britons; Jocelin of Furness tells that the hostility of Morken had driven Kentigern, Cyndeyrn, from the Clyde to "
+    "Dunbretan, the fort of the Britons; Jocelin of Furness writes that the hostility of Morken had driven Kentigern, Cyndeyrn, from the Clyde to "
     "North Wales, where he founded the monastery of Llanelwy or St Asaph, but when Rhydderch won supreme power he invited him back; there was a "
     "memorable meeting at Hoddam in Dumfriesshire, and in a few years the monastic centre of Glasgow was founded not far from Rhydderch’s stronghold; "
     "the battle of Arderydd, fought at Arthuret near Carlisle about 575, was a triumph won by Rhydderch over Gwenddoleu ap Ceidio; the family of "
@@ -926,7 +926,7 @@ ADD["battle:strathclyde946"] = dict(
         "When Rhydderch won the chief power in the north, he invited Cyndeyrn back. There was a memorable meeting at Hoddam in Dumfriesshire, and within a few years the monastic centre of Glasgow was founded, not far from Rhydderch’s stronghold at Dumbarton.[[cite:f15a-lloyd1-rhydderch]]",
         "About 575 Rhydderch won the battle of Arfderydd, at Arthuret near Carlisle, over Gwenddoleu ap Ceidio, and his power was firmly set. A branch of his family gave kings to Strathclyde for many generations.[[cite:f15a-lloyd1-rhydderch]]",
         "## The Siege of Dumbarton",
-        "The Rock of Clyde had already stood one terrible siege before the Saxons came. In 870 Olaf and Ivar, two kings of the Northmen, besieged Dumbarton, and at the end of four months they destroyed and plundered it; an Irish writer tells that the people inside were brought down by hunger and thirst after the well in the middle of the fortress dried up.[[cite:g50-essh-strathclyde]]",
+        "The Rock of Clyde had already stood one terrible siege before the Saxons came. In 870 Olaf and Ivar, two kings of the Northmen, besieged Dumbarton, and at the end of four months they destroyed and plundered it; an Irish writer says that the people inside were brought down by hunger and thirst after the well in the middle of the fortress dried up.[[cite:g50-essh-strathclyde]]",
         "The Welsh chroniclers recorded that loss too. The Welsh Annals say, ‘The citadel of Dumbarton was broken by the gentiles’, and the Chronicle of the Princes, ‘the castle of Dumbarton was destroyed by the pagans’.[[cite:g50-essh-strathclyde]]",
         "The next year Olaf and Ivar came back to Dublin with two hundred ships and a great spoil of English, Britons and Picts, and in 872 Artgal, king of the Britons of Strathclyde, was slain.[[cite:g50-essh-strathclyde]] Yet the kingdom of the Britons on the Clyde lived on.",
         "## The Year of Brunanburh",

@@ -600,8 +600,8 @@ ADD["town:town-porthcawl"] = dict(
         "Maglan ger Port Talbot, ymddiddori mewn actio yn Ysgol Gyfun Porthcawl, dan ei hathro drama Roger "
         "Burnel.[[cite:g66-bbc-brydon-hof]] Roedd Ruth Jones mewn sioeau cerdd ysgol yno gydag ef, cyn iddi fynd ymlaen i "
         "greu Gavin and Stacey a Stella.[[cite:g66-bbc-rjones-did]]",
-        "Yn 2025, ar gyfer dau ganmlwyddiant y dref, dangosodd Borthcawl i’w ffrind yr actor Steve Speirs i BBC Cymru Wales, "
-        "gan ailymweld â lleoedd a phobl ei phlentyndod a dymuno dangos ‘the history of this beautiful seaside "
+        "Yn 2025, i nodi deucanmlwyddiant y dref, aeth Ruth Jones â’i ffrind yr actor Steve Speirs o amgylch Porthcawl mewn rhaglen i BBC Cymru Wales. "
+        "Ailymwelodd â lleoedd ac â phobl yr oedd yn eu hadnabod yn ei phlentyndod, gan ddymuno dangos ‘the history of this beautiful seaside "
         "oasis’.[[cite:f11a-sbn-porthcawl]] Dau gan mlynedd ar ôl y Ddeddf a ddaeth â’r dramffordd i lawr i Bwll Cawl, roedd y "
         "porthladd bach haearn a glo wedi dod yn dref sy’n falch o’i stori ei hun.",
     ],
@@ -833,7 +833,7 @@ ADD["person:tysilio"] = dict(
         "northern end of the new suspension bridge, and as the little town of Menai Bridge grew a new church was being "
         "planned.[[cite:p5-lewis-llandysilio]]",
         "## Beuno at Meifod",
-        "Meifod under Tysilio was a place where other saints found shelter. The Life of Saint Beuno tells that when Beuno "
+        "Meifod under Tysilio was a place where other saints found shelter. The Life of Saint Beuno records that when Beuno "
         "heard an Englishman across the river urging his dogs after a hare, he left that place with his disciples, came to "
         "Meifod, and stayed there with Tysilio for forty days and forty nights.[[cite:sp-llorcan-wyddel-beuno]]",
         "Then Beuno went to King Cynan, son of Brochwel, Tysilio’s own brother, and asked for a place to pray for his soul "
@@ -901,7 +901,7 @@ ADD["person:mike-peters"] = dict(
         "The village where he lived has a history as proud as Prestatyn’s. In August 1241 Henry III invaded Tegeingl in a "
         "summer of great drought, when the marshes dried up and his army crossed the great marsh of Rhuddlan with ease. On 29 "
         "August Dafydd ap Llywelyn made terms with him at Gwern Eigron on the Elwy, and afterwards a new castle was built on "
-        "the rock above the church of Diserth.[[cite:rh-lloyd2-1241]] The Brut tells that the king fortified the castle of "
+        "the rock above the church of Diserth.[[cite:rh-lloyd2-1241]] The Brut records that the king fortified the castle of "
         "Diserth that year and took hostages from Dafydd.[[cite:cr-brut-1241]]",
         "It did not stand long. At the end of 1256 the men of the Four Cantrefs rose and called Llywelyn ap Gruffudd to their "
         "aid, and within one week he had extended Gwynedd to its old bounds, leaving the castles of Diserth and Degannwy "

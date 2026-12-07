@@ -420,7 +420,7 @@ ADD["event:Cadwallon defeats Northumbria"] = dict(
         "genealogies Cadwallon’s mother was Tandreg, daughter of Cynan Garwyn, so that the blood of the kings of Powys "
         "ran in him too, and Cadfan is remembered as a giver of land to Saint Beuno.[[cite:g64-wcd-cadfan]]",
         "## The last battle by the Wall",
-        "From that proud house Cadwallon went north, and in the north he fell. Bede tells that Oswald came against him "
+        "From that proud house Cadwallon went north, and in the north he fell. Bede writes that Oswald came against him "
         "with a small army. Before the battle Oswald set up a wooden cross, held it with his own hands while it was "
         "fixed in the ground, and had his men kneel; with the first light of day they advanced, and Cadwallon was slain "
         "at the place Bede calls Denises-burn.[[cite:bt5-bede-3]]",
