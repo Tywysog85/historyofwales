@@ -1283,3 +1283,25 @@ T25 = {"person-roald-dahl.html": "Roald Dahl in Llandaff: His Cardiff Childhood 
        "town-narberth.html": "Narberth (Arberth): Court of Pwyll in the Mabinogi"}
 D25 = {"person-alfred-russel-wallace.html": "What did Alfred Russel Wallace discover? Evolution by natural selection, found on his own and read beside Darwin in 1858, and the Wallace Line. Born at Usk."}
 T.update(T25); D.update(D25)
+# Weekly search run, 7 Dec 2026: plain or weak titles on pages Google and Bing showed (Ifan: "make sure all the pages have good titles")
+T26 = {"place-chepstow.html": "Chepstow Castle History: Britain’s Oldest Stone Castle",
+       "place-penmynydd.html": "Penmynydd, Anglesey: Where the Tudor Dynasty Began",
+       "place-sycharth.html": "Sycharth: Owain Glyndŵr’s Home and Court in Powys",
+       "place-llancarfan.html": "Llancarfan: Saint Cadog’s Monastery and Its Wall Paintings",
+       "place-enlli.html": "Bardsey Island (Ynys Enlli): The Island of 20,000 Saints",
+       "place-segontium.html": "Segontium Roman Fort, Caernarfon: Macsen Wledig’s Fortress",
+       "place-dolforwyn.html": "Dolforwyn Castle: Llywelyn ap Gruffudd’s Castle Above the Severn",
+       "place-neath-castle.html": "Neath Castle History: The Norman Castle Razed in 1231",
+       "battle-dolforwyn.html": "The Siege of Dolforwyn Castle, 1277",
+       "battle-bryn-onnen.html": "The Battle of Bryn Onnen, 869: A Line in the Welsh Annals",
+       "battle-glywysing-laid-waste.html": "Glywysing Laid Waste, 864: Duda’s Raid in the Welsh Annals",
+       "event-radio-cymru.html": "Radio Cymru Begins, 1977: National Radio in Cymraeg (Welsh)",
+       "event-iron-at-merthyr.html": "Dowlais Ironworks Founded, 1759: The Rise of Merthyr Tydfil",
+       "event-richard-gwyn-executed.html": "Saint Richard Gwyn (1584): Poet and Martyr of Wrexham",
+       "event-the-last-invasion-of-britain.html": "The Last Invasion of Britain, Fishguard 1797: Jemima Nicholas",
+       "event-copper-from-the-great-orme.html": "Great Orme Copper Mines: Bronze Age Mining, c. 2000 BC",
+       "event-maredudd-ransoms-his-people.html": "Maredudd ab Owain Ransoms Anglesey From the Vikings, AD 989",
+       "event-the-carmarthen-eisteddfod.html": "The Carmarthen Eisteddfod, c. 1451: The 24 Strict Metres",
+       "person-catrin-o-ferain.html": "Catrin o Ferain (Catrin of Berain): Mam Cymru, Mother of Wales",
+       "person-lewis-jones-patagonia.html": "Lewis Jones: Founder of Trelew and the Welsh in Patagonia"}
+T.update(T26)
