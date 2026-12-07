@@ -89,8 +89,20 @@ Ifan asked on 12 November 2026 that readers can see who writes the site and how 
 
 ## Before publishing
 
+- **Second fact-check (Ifan, 7 Dec 2026, after outside reviews found errors on the Epynt, Llangammarch, longhouse, Epynt inns and Long Drove pages):** see "Fact-checking" below.
+
 - New Welsh text is run through Cysill and read line by line before it goes live (see SKILLS.md, "Checking the Welsh with Cysill").
 - Big changes are shown to the owner as pictures first, and published when they say "go live".
+
+## Fact-checking
+
+Ifan's rule (7 December 2026), for every new page and every page that is grown:
+
+1. **A second, independent checker.** After the writer finishes, a second helper (never the writer) checks every date, figure, name, quote and person/place link against the actual source page, noting the page or section that backs it, and fixes errors in English and Cymraeg, in every copy of the fact (story text, place intro, In Brief, FAQ, cite notes), before the merge. Brief: `/mnt/project-files/fact-check/checker-brief.md`.
+2. **Shared names.** The build lists any new link whose person or place name is shared by more than one page or place (David Jones the drover and David Jones the painter; Talgarth and Tafarn Talgarth at Cynghordy; Llandeilo and Llandeilo'r Fan) and stops until the writer confirms the link in `src/shared_names_ok.txt` (`src/shared_names.py`).
+3. **Nightly recheck of live pages.** About 20 live pages a night from 1:15 AM UK, most-shared first (Epynt pages, drovers), then the most visited. Fixes merge the same day, and Ifan gets a short note of what was corrected. List and log: `/mnt/project-files/fact-check/nightly.md`.
+
+The checker fixes wrong facts. It never adds doubt: no "historians debate", "legend has it" or two-sided tables, and every rule above (Arthur and Brutus, Iolo, the Cymry, Llywelyn's death) still holds.
 
 ## Where this lives in the code
 

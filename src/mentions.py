@@ -129,7 +129,7 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
         # never link a name that is only the start of a longer one: "Clydach" in "Clydach Vale" is another place
         if re.match(r"\s+[A-Z][a-zâêîôûŵŷ]|\s+(ab|ap|fab|ferch|verch)\s", m.string[m.end():m.end() + 8]) or h == own or h in seen:   # "Taliesin ab Iolo" is not Taliesin
             return m.group(0)
-        if names[m.group(1)][3] in ("town", "place") and _tail_of_name(m.string[:m.start()]):
+        if names[m.group(1)][3] in ("town", "place") and (_tail_of_name(m.string[:m.start()]) or _in_longer(m)):
             return m.group(0)
         if h in GENERIC and not re.search(GENERIC[h], _ART[0]):
             return m.group(0)
@@ -147,6 +147,22 @@ _LEAD = {"In", "At", "From", "To", "Near", "By", "The", "And", "Of", "On", "Thro
          "Inside", "Above", "Below", "Between", "Into", "Towards", "Toward", "For", "With", "Like", "Both", "Then", "Old",
          "Yn", "Yng", "Ym", "O", "I", "Ac", "A", "Ger", "Wrth", "Rhwng", "Heibio", "Tua", "Drwy", "Trwy", "Ar", "Hen",
          "St", "Saint", "Sant", "Battle", "Brwydr"}
+
+
+def _in_longer(m):
+    """True when the name is part of a longer place name listed in src/shared_names.py LONGER ("Tafarn Talgarth",
+    "Llandeilo'r Fan"): that is somewhere else (Ifan's fact-check rule, 7 Dec 2026)."""
+    import shared_names as SHN
+    before = m.string[max(0, m.start() - 30):m.start()].replace("’", "'")
+    after = m.string[m.end():m.end() + 30].replace("’", "'")
+    n = m.group(1)
+    for x in SHN.LONGER:
+        x = x.replace("’", "'")
+        if x != n and n in x:
+            i = x.index(n)
+            if before.endswith(x[:i]) and after.startswith(x[i + len(n):]):
+                return True
+    return False
 
 
 def _tail_of_name(before):
