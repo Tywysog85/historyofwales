@@ -385,7 +385,7 @@ BATTLES += [
    ["place-caerleon.html", "era-roman.html"], "l"),
  B("cunedda", "Cunedda’s sons drive out the Irish", "Meibion Cunedda’n gyrru’r Gwyddelod allan", 450, "5th century", "y 5ed ganrif", None, "saints",
    "Cunedda and his sons against Irish settlers in Gwynedd", "Cunedda a’i feibion yn erbyn gwladychwyr Gwyddelig yng Ngwynedd",
-   "The Historia Brittonum tells that Cunedda came from Manaw Gododdin in the north with eight sons, and that they drove the Irish out of Gwynedd and the lands around it with great slaughter. Welsh tradition holds that Ceredigion, Meirionnydd and other lands are named after his sons.",
+   "The Historia Brittonum records that Cunedda came from Manaw Gododdin in the north with eight sons, and that they drove the Irish out of Gwynedd and the lands around it with great slaughter. Welsh tradition holds that Ceredigion, Meirionnydd and other lands are named after his sons.",
    "Mae’r Historia Brittonum yn adrodd i Gunedda ddod o Fanaw Gododdin yn y gogledd gydag wyth mab, ac iddynt yrru’r Gwyddelod allan o Wynedd a’r tiroedd o’i chwmpas â lladdfa fawr. Yn ôl traddodiad Cymru mae Ceredigion, Meirionnydd a thiroedd eraill wedi’u henwi ar ôl ei feibion.",
    ["person-cunedda.html", "kings-gwynedd.html"]),
  B("argoed", "Argoed Llwyfain", "Gwaith Argoed Llwyfain", 580, "late 6th century · in the Old North", "diwedd y 6ed ganrif · yn yr Hen Ogledd", None, "saints",

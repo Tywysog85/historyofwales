@@ -81,7 +81,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
+KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -111,7 +111,9 @@ def fix_text(s, page=""):
         return lead + eng
     out = WORD.sub(one, s)
     # "Cardiff (Cardiff)" or "Llandaff, Llandaff" after a change: once is enough
-    return re.sub(r"\b([A-Z][\w’' -]{2,30}?) \(\1\)", r"\1", out)
+    out = re.sub(r"\b([A-Z][\w’' -]{2,30}?) \(\1\)", r"\1", out)
+    # "Ynys Enlli, Bardsey" became "Bardsey Island, Bardsey" (grammar review, 7 Dec 2026): once is enough
+    return re.sub(r"\b(Bardsey|Caldey|Ramsey|Holy) Island, \1\b(?! Island)", r"\1 Island", out)
 
 
 def fix_html(html, page="", skip_ranges=()):

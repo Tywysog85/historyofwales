@@ -576,7 +576,7 @@ ADD["person:pedrog"] = dict(
         "Welsh, was king of Domnonia, which took in Devon and Cornwall, and the Welsh Annals give 589 for his conversion. "
         "In the Life of Petroc by John of Tynemouth, Constantine was angered that the saint had sheltered a stag, but was "
         "humbled, and with twenty of his soldiers received the faith of Christ.[[cite:sp-custennin-gorneu-lbs]]",
-        "After his conversion he is said to have gone to Mynyw, to Saint David. Rhygyfarch’s Life of David tells that "
+        "After his conversion he is said to have gone to Mynyw, to Saint David. Rhygyfarch’s Life of David records that "
         "‘Constantine king of the Cornishmen left his kingdom’ and served a long time in a cell of the father, ‘and at "
         "length he built a monastery in a distant country’.[[cite:sp-custennin-gorneu-david]] Irish tradition takes him "
         "to Rathin, the monastery of Mochuda, where, unknown to all, he ground corn at the quern and carried sacks of "
@@ -585,7 +585,7 @@ ADD["person:pedrog"] = dict(
         "## Samson on the Way to Brittany",
         "Pedrog was not the only saint of Wales to work in that corner of Cornwall. Samson, the pupil of Illtud whom "
         "Dyfrig made bishop, is remembered in Cornwall at Padstow, Southill and Fowey, and went on to Brittany.[[cite:ps-samson]] "
-        "His Life is the earliest saint’s life to survive for Cornwall, and it tells that on his way from Wales to "
+        "His Life is the earliest saint’s life to survive for Cornwall, and it says that on his way from Wales to "
         "Brittany he visited a monastery in the parish of St Kew dedicated to Saint Docco, whose cult reached from "
         "Llandough in Wales to St Doac in Brittany.[[cite:te2711b-chct-kew]]",
         "## By the Strength of His Spear",

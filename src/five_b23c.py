@@ -787,7 +787,7 @@ ADD["person:rhun-ap-maelgwn"] = dict(
         "and when Rhun later led a band of men out of Gwynedd on a raid into the south, his father strictly bade them do no harm to "
         "Cadog or his people. Rhun drove off rich plunder from Gwrinydd, but some of his men strayed into Penychen, which was Cadog’s "
         "land, and set fire to a barn.[[cite:f23c-wcd-rhun]]",
-        "The Life tells that the smoke drifted over Rhun’s camp and blinded him and his men. When he learned the cause, Rhun sent for "
+        "The Life records that the smoke drifted over Rhun’s camp and blinded him and his men. When he learned the cause, Rhun sent for "
         "Cadog and asked his pardon, and they received their sight again. Rhun confirmed the saint’s privileges and gave him gifts, "
         "among them a sword, and Cadog later gave that sword to Gwrgan Frych, a king in Glamorgan, in return for fishing rights in the "
         "river Neath. The king who led his men to the Forth was remembered in the south as a prince who kept his father’s word to a "
@@ -1072,7 +1072,7 @@ ADD["battle:hyddgen"] = dict(
         "and Gwilym ap Tudur took Conwy Castle. On 31 May Hotspur was at Dolgellau for the battle of Cadair Idris, and about then John "
         "Charleton, lord of Powys, attacked Owain’s men near Dinas Mawddwy.[[cite:b3h-ogs-1401]]",
         "## The Tudors at Conwy",
-        "Conwy had fallen by a bold stroke. Bradley tells that Gwilym and Rhys ap Tudur, of the house of Penmynydd in Anglesey, had been "
+        "Conwy had fallen by a bold stroke. Bradley writes that Gwilym and Rhys ap Tudur, of the house of Penmynydd in Anglesey, had been "
         "left out of the king’s pardon along with Owain himself. While the garrison was at church, a man of Owain’s side was brought "
         "into the castle disguised as a carpenter, and Gwilym ap Tudur and some forty men got in. Rhys kept the main body in the hills "
         "above the town.[[cite:f23c-brad-conwy]]",

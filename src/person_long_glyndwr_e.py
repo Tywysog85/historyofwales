@@ -355,7 +355,7 @@ LONG["dafydd-ab-ifan-ab-einion"] = dict(
         "Fifty prisoners were taken, Dafydd among them.[[cite:ha-tay-roses]]",
         "-> event-the-siege-of-harlech.html | The Siege of Harlech",
         "## Spared and Pardoned",
-        "Dafydd was spared. Tradition says the Herberts spoke for him, and Lewis’s Topographical Dictionary tells that Sir Richard Herbert offered his own life to win the king’s pardon for him.[[cite:ha-evans-1468,f33c-lewis-harlech]]",
+        "Dafydd was spared. Tradition says the Herberts spoke for him, and Lewis’s Topographical Dictionary writes that Sir Richard Herbert offered his own life to win the king’s pardon for him.[[cite:ha-evans-1468,f33c-lewis-harlech]]",
         "He was received into favour and later rewarded, and a general pardon was issued on 1 December 1468.[[cite:b3h-evans-harlech,d2r-dafydd-dwb]] Herbert was made Earl of Pembroke on 8 September.[[cite:b3h-evans-harlech]]",
         "After the fall Guto’r Glyn asked Herbert to be merciful to the men of Gwynedd, not to lay on Môn a tax it could not bear, and to make men of his own nation constables of the castles of Wales:[[cite:ha-evans-1468,pg-guto-herbert]]",
         "> Dwg Forgannwg a Gwynedd, / Gwna’n un o Gonwy i Nedd | Guto’r Glyn to William Herbert, 1468: bring Glamorgan and Gwynedd, make one land from Conwy to Neath",

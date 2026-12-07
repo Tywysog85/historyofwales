@@ -228,7 +228,7 @@ LONG["john-poyer"] = dict(
         "On 25 April 1649 John Poyer was shot in the Piazza at Covent Garden.[[cite:cw-dwb-poyer,pb-laws-lots]] His last words were printed in London as The Declaration and Speech of Colonell John Poyer Immediately Before his Execution in Covent-Garden.[[cite:cw-executed-today]]",
         "Laugharne and Powell lived. Powell was pardoned on 7 May 1649.[[cite:cw-dwb-powell]] Laugharne in time went home, and at the Restoration he was elected member of Parliament for Pembroke.[[cite:pb-laws-lots,cw-dwb-laugharne]]",
         "## His family",
-        "Poyer’s line lived on. Laws tells that David Poyer’s daughter married a Swansea glass-maker named Nash, and was the mother of Richard ‘Beau’ Nash, the ‘King’ of Bath. R. Lewis, bishop of Llandaff in Laws’s day, was descended from Poyer through the female line.[[cite:pb-laws-lots]]",
+        "Poyer’s line lived on. Laws writes that David Poyer’s daughter married a Swansea glass-maker named Nash, and was the mother of Richard ‘Beau’ Nash, the ‘King’ of Bath. R. Lewis, bishop of Llandaff in Laws’s day, was descended from Poyer through the female line.[[cite:pb-laws-lots]]",
         "## Pembroke after the war",
         "Pembroke paid a price too. After the surrender the roof of the Barbican tower was split with gunpowder, and a committee was named to pull down castles.[[cite:pb-laws-after]] The castle was never fortified again, and the county’s business moved to Haverfordwest.[[cite:t10t4-lewis-pembroke]]",
         "For many years after, iron cannon balls, and stone shot made when the ammunition ran short, were found around Pembroke, Tenby, Carew and Lamphey. Some are kept in the Tenby museum.[[cite:pb-laws-after]]",

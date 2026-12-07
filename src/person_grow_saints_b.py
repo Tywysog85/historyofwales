@@ -198,7 +198,7 @@ CITES["p3c-coflein-aliortus"] = dict(short=("Coflein: the Aliortus stone", "Cofl
 GROW["ceredig-ap-gwallog"] = dict(en=[
     "## The kingdom of Elfed",
     "Elfed, Elmet, was a kingdom of the Britons that lay around Leeds. Its last king was Ceredig, whom Edwin of Northumbria drove from his throne.[[cite:bt3-lloyd-digoll,ho-hb]]",
-    "Bede tells that later kings of Northumbria built themselves a house in the country called Loidis, and that the stone altar of Paulinus’s church there was kept in a monastery in the wood of Elmet. A man of Elfed lies buried in Gwynedd: in 1865, when the churchyard at Llanaelhaearn was enlarged, a stone was found that reads ALIORTVS ELMETIACO HIC IACET, ‘Aliortus of Elmet lies here’.[[cite:g45-bede2,st-aliortus]]",
+    "Bede writes that later kings of Northumbria built themselves a house in the country called Loidis, and that the stone altar of Paulinus’s church there was kept in a monastery in the wood of Elmet. A man of Elfed lies buried in Gwynedd: in 1865, when the churchyard at Llanaelhaearn was enlarged, a stone was found that reads ALIORTVS ELMETIACO HIC IACET, ‘Aliortus of Elmet lies here’.[[cite:g45-bede2,st-aliortus]]",
     "## King of the Britons",
     "The History of the Britons tells of his fall: Edwin ‘seized on Elmete, and expelled Cerdic, its king’. The Welsh Annals record the death of Ceredig in 616.[[cite:ho-hb,ho-ac]]",
     "His house was kin to a saint as well. The genealogies name Dwywai, daughter of Lleenog, or by the later ones of Gwallog son of Lleenog, as the mother of Deiniol, the first bishop of Bangor, whose monastery Maelgwn Gwynedd endowed with lands and privileges.[[cite:g45-lbs-dwywai,g28-bg-deiniol]]",

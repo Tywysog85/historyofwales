@@ -109,7 +109,7 @@ ADD["rheged"] = dict(en=[
 ADD["gwy-a-hafren"] = dict(en=[
     "## Elystan Glodrydd and the staff of Saint Curig",
     "Elystan Glodrydd, ‘the Renowned’, was born about 975, and many families of the land between Wye and Severn traced their line to him; his is counted one of the Five Royal Tribes of Wales. His name comes from the English Æthelstan. His family steps into the chronicle in 1075, when Brut y Tywysogion names Gronwy and Llywelyn, sons of his son Cadwgon.[[cite:r3b-wcd-elystan]]",
-    "Gerald of Wales tells that in Gwrtheyrnion, in the church of Saint Germanus, known today as St Harmon, near Rhaeadr, there was a staff of Saint Curig, covered all over with gold and silver and shaped at the top like a cross. The sick who came to it with the offering of a penny, he says, were made well. In 1177 the Lord Rhys built a castle at Rhaeadr Gwy, in the same country.[[cite:r3b-gerald-gwrtheyrnion,r3b-brut-1176]]",
+    "Gerald of Wales writes that in Gwrtheyrnion, in the church of Saint Germanus, known today as St Harmon, near Rhaeadr, there was a staff of Saint Curig, covered all over with gold and silver and shaped at the top like a cross. The sick who came to it with the offering of a penny, he says, were made well. In 1177 the Lord Rhys built a castle at Rhaeadr Gwy, in the same country.[[cite:r3b-gerald-gwrtheyrnion,r3b-brut-1176]]",
 ], cy=[
     "## Elystan Glodrydd a ffon Sant Curig",
     "Ganed Elystan Glodrydd tua 975, ac roedd llawer o deuluoedd y wlad rhwng Gwy a Hafren yn olrhain eu llinach iddo; cyfrifir ei lwyth yn un o Bum Brenhinllwyth Cymru. Daw ei enw o’r enw Saesneg Æthelstan. Mae ei deulu’n camu i’r cronicl yn 1075, pan enwir Gronwy a Llywelyn, meibion ei fab Cadwgon, ym Mrut y Tywysogion.[[cite:r3b-wcd-elystan]]",

@@ -122,7 +122,7 @@ ADD["town:town-nevern"] = dict(
         "Durham University’s work on the site shows that the castle, on a spur above the Nyfer, was the centre of the cantref and lordship of Cemais. Its first castle, built between 1109 and 1135, was of earth and timber, with a great motte, banks and ditches, and in the 1100s Robert FitzMartin and his son William ruled Cemais from it.[[cite:f17c-durham-nevern]]",
         "## The Lord Rhys Takes Nevern",
         "Between 1171 and 1191 William FitzMartin rebuilt Nevern in stone, with towers, curtain walls and buildings inside, their walls of slate bonded with clay. They are the largest group of buildings of the 1100s yet found in west Wales.[[cite:f17c-durham-nevern]]",
-        "William married a daughter of Rhys ap Gruffudd, the Lord Rhys of Deheubarth, and Lewis tells that he afterwards left his father’s seat, which he calls Llanhyvor Castle, for a grander castle that he built at Newport.[[cite:f17c-lewis-nevern]] In 1191 the Lord Rhys took Nevern from his son-in-law, and in 1195 the Cymry pulled the castle down, so that it would never fall into Norman hands.[[cite:f17c-durham-nevern]]",
+        "William married a daughter of Rhys ap Gruffudd, the Lord Rhys of Deheubarth, and Lewis writes that he afterwards left his father’s seat, which he calls Llanhyvor Castle, for a grander castle that he built at Newport.[[cite:f17c-lewis-nevern]] In 1191 the Lord Rhys took Nevern from his son-in-law, and in 1195 the Cymry pulled the castle down, so that it would never fall into Norman hands.[[cite:f17c-durham-nevern]]",
         "## What the Diggers Found",
         "For ten years, from 2008 until the summer of 2018, Dr Chris Caple of Durham University led surveys and digs each season on the castle hill. In 2011 his team found a gateway of the late 1100s in the southern corner of the site. Under its threshold lay slates cut with patterns and pictures, laid there, it is thought, to protect the castle and the people inside it. Two boards for the old game of Nine Men’s Morris, still with their counters, came out of layers of the 1100s, and so did a leather shoe of the Middle Ages.[[cite:f17c-durham-nevern]]",
         "## Pentre Ifan and the Parish",
@@ -250,7 +250,7 @@ ADD["battle:mon853"] = dict(
 ADD["person:thomas-lewis"] = dict(
     en=[
         "## Einthoven’s String Galvanometer",
-        "Behind all that work stood one remarkable machine. Arthur Hollman, writing in the Dictionary of Scientific Biography, tells that Lewis obtained one of Willem Einthoven’s string galvanometers and used it for his studies of the heart.[[cite:f17c-hollman-tlewis]]",
+        "Behind all that work stood one remarkable machine. Arthur Hollman, writing in the Dictionary of Scientific Biography, writes that Lewis obtained one of Willem Einthoven’s string galvanometers and used it for his studies of the heart.[[cite:f17c-hollman-tlewis]]",
         "With it he carried Mackenzie’s work further. Having shown in 1909 that the ‘irregular irregularity’ of the pulse came from fibrillation of the auricles, he went on to put forward a circus movement as the way it worked. His monograph The Mechanism of the Heart Beat came out in 1911, and in a second edition in 1920.[[cite:f17c-hollman-tlewis]]",
         "## The Young Doctors Who Came to Learn",
         "Lewis drew gifted young doctors to his side. Among his first collaborators were Paul D. White and Jonathan Meakins, and R. T. Grant worked with him for many years following up soldiers whose heart valves were diseased.[[cite:f17c-hollman-tlewis]]",
@@ -353,7 +353,7 @@ ADD["town:town-dolgellau"] = dict(
 ADD["person:helig"] = dict(
     en=[
         "## The Kingdom Between Ceredigion and Bardsey",
-        "Helig’s lost land was remembered in more than one place. Bartrum’s Welsh Classical Dictionary tells that the oldest mention of him is in a triad on ‘the kingdoms which the sea destroyed’, written into the Cronica de Wallia in a manuscript of about 1280, now kept in Exeter Cathedral Library.[[cite:f17c-wcd-helig]]",
+        "Helig’s lost land was remembered in more than one place. Bartrum’s Welsh Classical Dictionary writes that the oldest mention of him is in a triad on ‘the kingdoms which the sea destroyed’, written into the Cronica de Wallia in a manuscript of about 1280, now kept in Exeter Cathedral Library.[[cite:f17c-wcd-helig]]",
         "The second kingdom, the triad says, was that of Helic mab Glannauc, between Ceredigion and Bardsey and as far as Menevia. That land was very good, fertile and level, and it was called Mays Maichghen, and it reached as far as Aberdyfi. Bartrum notes that there is a Pwllheli, once Pwllhelig, in Llŷn, and a hamlet called Penhelyg in Tywyn.[[cite:f17c-wcd-helig]]",
         "So the old triad places Helig’s drowned land in Cardigan Bay, and the later writers on the north coast of Gwynedd. The Second Branch of the Mabinogi remembers a time when the sea was narrow: when Bendigeidfran set out for Ireland, ‘in those days the deep water was not wide’, and there were but two rivers, the Lli and the Archan, until ‘the deep overflowed the kingdoms’.[[cite:f17c-wcd-helig]]",
         "## More Saints of the House of Helig",
@@ -559,7 +559,7 @@ ADD["town:town-kidwelly"] = dict(
 ADD["town:town-hawarden"] = dict(
     en=[
         "## Henry II on Saltney Marsh",
-        "The ambush at Coed Eulo was one blow in a greater campaign. Samuel Lewis tells that Henry II gathered his army at Chester in 1157 and camped on Saltney marsh, in this parish, while Owain Gwynedd took up his stand at Basingwerk, near Holywell, a few miles away. After the rout in the pass, Henry marched along the coast into Wales, and Owain drew back to St Asaph.[[cite:f17c-lewis-hawarden]]",
+        "The ambush at Coed Eulo was one blow in a greater campaign. Samuel Lewis writes that Henry II gathered his army at Chester in 1157 and camped on Saltney marsh, in this parish, while Owain Gwynedd took up his stand at Basingwerk, near Holywell, a few miles away. After the rout in the pass, Henry marched along the coast into Wales, and Owain drew back to St Asaph.[[cite:f17c-lewis-hawarden]]",
         "Lewis gave the old name of the place as Pennard Halawg, or more properly Pen y Llwch, ‘the headland above the lake’, because Saltney and the other marshes between the town and Chester had once been covered by the sea.[[cite:f17c-lewis-hawarden]]",
         "## Palm Sunday Night",
         "When Edward I came, in the fifth year of his reign, he too camped on Saltney marsh, while his men cut roads through the deep forest between Cheshire and Snowdon and he built Flint castle and strengthened Rhuddlan. It was here, on a dark and stormy night, the evening of Palm Sunday 1282, that Dafydd ap Gruffudd took the castle by surprise and carried off Roger de Clifford, justiciar of Chester, a prisoner to Snowdon.[[cite:f17c-lewis-hawarden]]",

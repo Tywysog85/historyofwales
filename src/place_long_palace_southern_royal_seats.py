@@ -296,7 +296,7 @@ CITES["srs-historia"] = src(
     "Historia Brittonum", "Historia Brittonum", "History of the Britons (Historia Brittonum), §§ 47–48 and notes",
     "attributed to Nennius, translated by J. A. Giles; Project Gutenberg", "priodolir i Nennius, cyfieithiad J. A. Giles; Project Gutenberg",
     "Gwrtheyrn (Vortigern) reigned in Britain; the translator’s note says he is said to have been sovereign of the Dimetae, "
-    "‘entirely a Briton’ and naturally supported by the native Britons; the Historia tells that he built a stronghold in "
+    "‘entirely a Briton’ and naturally supported by the native Britons; the Historia records that he built a stronghold in "
     "the kingdom of the Dimetae which he named Cair Guorthigirn, and that his son Pascent reigned in Builth and "
     "Guorthegirnaim, granted him by Ambrosius; Guorthegirnaim is glossed as the district around Rhayader.",
     "Teyrnasai Gwrtheyrn ym Mhrydain; dywed nodyn y cyfieithydd y dywedir iddo fod yn frenin y Demetae, ‘yn Frython yn "
@@ -565,7 +565,7 @@ LONG["southern-royal-seats"] = dict(
         "Brittonum, in AD 425.[[cite:p3-wcd-gwrtheyrn]] He was, says the translator of the Historia, said to have been "
         "king of the Dimetae, the people of Dyfed, ‘entirely a Briton’, and the native Britons stood behind "
         "him.[[cite:srs-historia]]",
-        "The Historia, written about AD 830, tells that he built a stronghold of his own in the kingdom of the Dimetae and "
+        "The Historia, written about AD 830, records that he built a stronghold of his own in the kingdom of the Dimetae and "
         "named it Cair Guorthigirn, Gwrtheyrn’s fortress.[[cite:srs-historia]] An older book that the Historia draws on, "
         "the Book of Saint Garmon, puts his citadel on the river Teifi, and the scholar Peter Bartrum took that to be Craig "
         "Gwrtheyrn, in the parish of Llanfihangel-ar-Arth, with Ffynnon Armon, Garmon’s well, at its "

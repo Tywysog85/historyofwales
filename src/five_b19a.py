@@ -92,7 +92,7 @@ _c("f19a-lbs-non", _LBS, "The Lives of the British Saints, vol. IV, pp. 22–25:
    "https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt")
 
 _c("f19a-lbs-ufelwy", _LBS, "The Lives of the British Saints, vol. IV, pp. 306–311: S. Ufelwy, Bishop, Confessor", _LBS_BY,
-   ("The Life of Oudoceus tells that the Saxons broke into Ewyas and occupied it, and it is reasonable to suppose they tried "
+   ("The Life of Oudoceus records that the Saxons broke into Ewyas and occupied it, and it is reasonable to suppose they tried "
     "at the same time to gain Erging but failed for the moment, a little after 580; Bolgros is Belley-Moor in Madley; Lann "
     "Guorboe ‘in campo Malochu’ is Mawfield, the same as Inis Ebrdil, the tract between the Dore valley and the Wye from "
     "Moccas to about Hereford and the Worm; the parish church of S. Eval stands in what appears to have been a prehistoric "
@@ -406,7 +406,7 @@ ADD["battle:diwsul"] = dict(
 ADD["person:dyfnwal-moelmud"] = dict(
     en=[
         "## Before Dyfnwal Came",
-        "Geoffrey of Monmouth tells that before Dyfnwal rose, the line of Brutus had broken in strife between brothers, and the people ‘was sore afflicted by civil war for a long space’. The kingdom was governed by five kings, who harried one another with forays in which much blood was spilt.[[cite:f19a-geoffrey-dyfnwal]]",
+        "Geoffrey of Monmouth writes that before Dyfnwal rose, the line of Brutus had broken in strife between brothers, and the people ‘was sore afflicted by civil war for a long space’. The kingdom was governed by five kings, who harried one another with forays in which much blood was spilt.[[cite:f19a-geoffrey-dyfnwal]]",
         "Into that broken realm came the young son of the king of Cornwall. He first defeated and slew Ymner, king of Loegria, and then met the allied armies of Rudauc, king of Kambria, and Stater, king of Albany, with thirty thousand men. When the whole island was his, Geoffrey says, he ‘restored the realm unto the former estate thereof’.[[cite:f19a-geoffrey-dyfnwal]]",
         "## By the Distaff",
         "The Welsh lawbooks tell the same king’s story in their own way. The law of Gwynedd, in Aneurin Owen’s edition of the Ancient Laws and Institutes of Wales, says that Dyfnwal Moelmud, son of Clydno, was king over this island before the crown of London was seized by the Saxons, and that he was the son of the earl of Cernyw by a daughter of the king of Lloegr.[[cite:f19a-owen-dyfnwal]]",
@@ -561,7 +561,7 @@ ADD["battle:shrewsbury1069"] = dict(
     en=[
         "## The Siege in Orderic’s Words",
         "The fullest account of the attack comes from Orderic Vitalis, whose story of these years, Lloyd notes, follows the narrative of William of Poitiers, who wrote at the time.[[cite:f19a-lloyd2-1069]]",
-        "Orderic tells that the Welsh, with the men of Cheshire, laid siege to the king’s castle at Shrewsbury, aided by the townsmen under Edric, ‘a powerful and warlike man’, and other fierce English. His editor notes that the Normans called Eadric ‘le Sauvage’.[[cite:f19a-orderic-1069]]",
+        "Orderic writes that the Welsh, with the men of Cheshire, laid siege to the king’s castle at Shrewsbury, aided by the townsmen under Edric, ‘a powerful and warlike man’, and other fierce English. His editor notes that the Normans called Eadric ‘le Sauvage’.[[cite:f19a-orderic-1069]]",
         "At the same time the men of Devon and Cornwall rose against Exeter. The king sent two earls, William and Brian, to relieve both places. But ‘before they reached Shrewsbury’, Orderic says, ‘the enemy had burnt the town and retired’.[[cite:f19a-orderic-1069]]",
         "So the men of Bleddyn and their allies struck their blow and were gone before the relief arrived, though the reinforcements brought by Earl William saved the castle itself.[[cite:f19a-orderic-1069,f19a-lloyd2-1069]]",
         "## The Winter March to Chester",

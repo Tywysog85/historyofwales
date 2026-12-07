@@ -82,7 +82,7 @@ LONG["llanelwy"] = dict(
         "something of them survives. A bishop of Llanelwy, Lewis says, was among the British bishops who met Augustine in AD "
         "601, and Chebur is said to have gone with the learned men who took the laws of Hywel Dda to "
         "Rome in AD 940.[[cite:f24b-lewis-asaph]]",
-        "Lewis also tells that a church of stone was begun here in 1016 with English gifts, and finished under Cnut. The gifts "
+        "Lewis also says that a church of stone was begun here in 1016 with English gifts, and finished under Cnut. The gifts "
         "were meant to win the Cymry over, but they would not be won: they sent the Saxon clergy away and kept their church "
         "their own.[[cite:t3a-lewis-stasaph]] I find that one of the proudest moments in the long story of the place.",
         "## The Normans and Geoffrey of Monmouth",

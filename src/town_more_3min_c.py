@@ -493,7 +493,7 @@ ADD["town-raglan"] = dict(en=[
     "## A house of poets",
     "Raglan was a home of Welsh poetry. Guto’r Glyn sang to Sir William ap Thomas, to William Herbert, to his brother Sir Richard Herbert of Coldbrook and to his sons, and Lewis Glyn Cothi, who knew every Welshman of note in his day, was a friend of the Herberts of Raglan.[[cite:t3c-guto-wars,t3c-evans-raglan]]",
     "## Harri and Jasper",
-    "Harri Tudur spent his boyhood at Raglan, and the chronicler Stowe tells that it was at Raglan that his uncle Jasper Tudor found him when the wheel of war turned in 1470.[[cite:t3c-evans-raglan]]",
+    "Harri Tudur spent his boyhood at Raglan, and the chronicler Stowe writes that it was at Raglan that his uncle Jasper Tudor found him when the wheel of war turned in 1470.[[cite:t3c-evans-raglan]]",
     "## Church and crosses",
     "St Cadoc’s church stands by the main crossroads of the village, entered through a lychgate of the 1800s, and a medieval cross stands in its churchyard beneath a great yew. Castle Street runs north from Beaufort Square up towards the castle. Out on Broom Lane, in a cottage garden at Croes Lwyd, stands a stone cross carved from a single piece of stone, one of the few medieval crosses in south-east Wales (Gwent and Morgannwg) to have come through the Reformation.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
 ], cy=[
