@@ -114,3 +114,11 @@ for _k, _v in _five.adds("place").items():
         GROW_REST[_k] = dict(GROW_REST[_k], en=list(GROW_REST[_k]["en"]) + list(_v["en"]), cy=list(GROW_REST[_k]["cy"]) + list(_v["cy"]))
     else:
         GROW_REST[_k] = _v
+# Woven places (7 Dec 2026): the whole write-up rewritten as one story replaces the old text and its top-ups
+for _k, _v in _five.woven("place").items():
+    if _k in LONG:
+        LONG[_k] = dict(LONG[_k], en=list(_v["en"]), cy=list(_v["cy"]))
+    elif _k in GROW_REST:
+        GROW_REST[_k] = dict(GROW_REST[_k], en=list(_v["en"]), cy=list(_v["cy"]))
+    else:
+        raise SystemExit(f"src/woven_*.py: place '{_k}' has no write-up in src/place_long*.py")

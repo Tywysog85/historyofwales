@@ -361,6 +361,12 @@ GROUPS = [
 for _g in GROUPS:  # the poets' poems pages (src/welshtexts_pp.py) join the cywyddwyr list
     if _g["id"] == "cywyddwyr":
         _g["items"] = _g["items"] + _PP.ITEMS
+if _PP.LATER:  # poets and hymn-writers of the 1700s and after (Ifan's poems plan, 7 Dec 2026)
+    _i = next(i for i, g in enumerate(GROUPS) if g["id"] == "cywyddwyr")
+    GROUPS.insert(_i + 1, dict(id="later-poets", en="The later poets and hymn-writers", cy="Y beirdd a’r emynwyr diweddarach", era="revival",
+                               introEn="The poets and hymn-writers of the 1700s and after, from Goronwy Owen to Pantycelyn and Ann Griffiths, each poem whole.",
+                               introCy="Beirdd ac emynwyr y 1700au a wedyn, o Goronwy Owen i Bantycelyn ac Ann Griffiths, pob cerdd yn gyfan.",
+                               items=_PP.LATER))
 
 for _g in GROUPS:  # a group with sub-sections lists all their items too, so every other use of GROUPS sees them
     if _g.get("subs"):
@@ -380,3 +386,12 @@ for _k, _v in _five.adds("text").items():
     _en, _cy = PAGES[_k]["pEn"], PAGES[_k]["pCy"]
     _at = next((j for j, x in enumerate(_en) if x.startswith(("## The whole", "## The manuscript", "## The full", "## The text", "## The original"))), len(_en))
     PAGES[_k] = dict(PAGES[_k], pEn=_en[:_at] + list(_v["en"]) + _en[_at:], pCy=_cy[:_at] + list(_v["cy"]) + _cy[_at:])
+# Woven (7 Dec 2026): the companion story before the old text rewritten as one story; the old text itself is never touched
+for _k, _v in _five.woven("text").items():
+    if _k not in PAGES:
+        raise SystemExit(f"src/woven_*.py: text '{_k}' has no page in src/welshtexts_*.py")
+    _en, _cy = PAGES[_k]["pEn"], PAGES[_k]["pCy"]
+    _a = next((j for j, x in enumerate(_en) if x.startswith(("## The whole", "## The manuscript", "## The full", "## The text", "## The original"))), len(_en))
+    if len(_en) != len(_cy):
+        raise SystemExit(f"src/woven_*.py: text '{_k}': its English and Welsh pages differ in length, so the old text can't be kept safely")
+    PAGES[_k] = dict(PAGES[_k], pEn=list(_v["en"]) + _en[_a:], pCy=list(_v["cy"]) + _cy[_a:])

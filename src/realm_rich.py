@@ -336,3 +336,5 @@ for _s in ("", "_b", "_c", "_k3"):
 # Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added after the text above
 import five as _five  # noqa: E402
 _five.merge(ADD, "realm")
+for _k, _v in _five.woven("realm").items():  # woven (7 Dec 2026): everything after the opening rewritten as one story
+    ADD[_k] = dict(ADD.get(_k, {}), en=list(_v["en"]), cy=list(_v["cy"]))
