@@ -390,6 +390,14 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Rhayader station with local Mid-Wales line train geograph-2540449-by-Ben-Brooksbank.jpg": ("Ben Brooksbank", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "A local train for Moat Lane at Rhayader station on the Mid-Wales line, 29 August 1949", "Trên lleol i Moat Lane yng ngorsaf Rhaeadr Gwy ar lein Canolbarth Cymru, 29 Awst 1949"),
+    # The Kites That Never Left (src/lr_red_kites.py): feeding time at Gigrin Farm
+    "Red kite feeding time, Gigrin Farm, Rhayader - geograph.org.uk - 3014572.jpg": ("Jaggery (Geograph)", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Red kites gathering at feeding time, Gigrin Farm, Rhayader", "Barcutiaid yn heidio adeg bwydo, Fferm Gigrin, Rhaeadr Gwy"),
+    # The Brecon Forest Tramroad (src/lr_forest_tramroad.py): the Nant Cae bridge abutments
+    "Brecon Forest Tramroad - geograph.org.uk - 612899.jpg": ("Alan Bowring", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The stone abutments of an 1820s tramroad bridge over the Nant Cae, below Fan Gyhirych, on the Brecon Forest Tramroad",
+           "Ategweithiau carreg pont dramffordd o’r 1820au dros Nant Cae, o dan Fan Gyhirych, ar Dramffordd Fforest Brycheiniog"),
     # Llys Nefyn (src/place_long_palace_llys_nefyn.py): the watch tower on the court mound
     "Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg": ("Gordon Hatton, Geograph", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The old watch tower on the mound of Llys Nefyn, in the middle of Nefyn",

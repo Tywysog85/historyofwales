@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Three More Powys Stories", "Tair Stori Arall o Bowys",
+     "Three new local stories from Powys: the Brecon Forest Tramroad, which carried lime and coal over the open mountain to Sennybridge; the farmers of Mid Wales who kept the last red kites of Britain alive; and the lost Mid-Wales Railway, from the first sod of 1859 down the Wye through Rhayader, Builth Road and Three Cocks to the last trains of December 1962.",
+     "Tair stori leol newydd o Bowys: Tramffordd Fforest Fawr, a gludai galch a glo dros y mynydd agored i Bontsenni; ffermwyr Canolbarth Cymru a gadwodd farcutiaid coch olaf Prydain yn fyw; a Rheilffordd Canolbarth Cymru a gollwyd, o’r dywarchen gyntaf yn 1859 i lawr dyffryn Gwy drwy Raeadr Gwy, Builth Road ac Aberllynfi hyd at y trenau olaf ym mis Rhagfyr 1962.",
+     "local-stories.html"),
     ("2026-12-06", "Sycharth in 3D, Made New", "Sycharth mewn 3D o’r Newydd",
      "My 3D model of Owain Glyndŵr’s court at Sycharth, as Iolo Goch praised it about 1400, is renewed: curtained beds for the poets above the ground, nine halls facing three yards along a winding lane, wardrobes as full as the shops of Cheapside, and the deer behind an oak paling on its bank.",
      "Mae fy model 3D o lys Owain Glyndŵr yn Sycharth, fel y canodd Iolo Goch iddo tua 1400, wedi’i adnewyddu: gwelyau â llenni i’r beirdd uwchben y llawr, naw neuadd yn wynebu tri buarth ar hyd lôn droellog, cypyrddau dillad mor llawn â siopau Cheapside, a’r ceirw y tu ôl i balis derw ar ei glawdd.",
