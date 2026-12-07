@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Two Chapels and a Ring of Churches", "Dau Gapel a Chylch o Eglwysi",
+     "Three new local stories: Maesyronnen above Glasbury, the cow-house the Dissenters of Hay made into a chapel in 1696; the ring of St Michael’s churches that, by old Radnorshire tradition, keeps the dragon of Radnor Forest asleep; and Soar-y-Mynydd, the little white chapel Ebenezer Richard of Tregaron raised for the shepherds of the upper Tywi, still holding its services in Cymraeg.",
+     "Tair stori leol newydd: Maesyronnen uwchben y Clas-ar-Wy, y beudy a wnaeth Anghydffurfwyr y Gelli yn gapel yn 1696; y cylch o eglwysi Mihangel sydd, yn ôl hen draddodiad Sir Faesyfed, yn cadw draig Fforest Clud ynghwsg; a Soar-y-Mynydd, y capel bach gwyn a gododd Ebenezer Richard o Dregaron i fugeiliaid blaenau Tywi, sy’n dal i gynnal ei oedfaon yn Gymraeg.",
+     "local-stories.html"),
     ("2026-12-07", "Dafydd ap Gwilym’s poems 87 to 125 in English", "Cerddi 87 i 125 Dafydd ap Gwilym yn Saesneg",
      "In the Library, poems LXXXVII to CXXV of Dafydd ap Gwilym in the book of 1789, among them his praise of the crow and his poems to the Grey Friar and to the sun, now have a new English translation beside the Welsh, line by line.",
      "Yn y Llyfrgell, mae gan gerddi LXXXVII hyd CXXV Dafydd ap Gwilym yn llyfr 1789, yn eu plith ei fawl i’r frân a’i gerddi i’r Brawd Llwyd ac i’r haul, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
