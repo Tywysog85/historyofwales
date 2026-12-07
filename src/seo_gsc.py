@@ -515,7 +515,7 @@ TC2 = {
     "town-st-fagans.html": "Hanes Sain Ffagan (St Fagans): yr amgueddfa a’r frwydr",
     "battle-llechryd.html": "Brwydr Llechryd (1088): Rhys ap Tewdwr yn ennill yn ôl",
     "legend-manawydan.html": "Manawydan fab Llŷr: Trydedd Gainc y Mabinogi",
-    "place-chepstow.html": "Castell Cas-gwent: y castell carreg hynaf sydd wedi goroesi ym Mhrydain",
+    "place-chepstow.html": "Castell Cas-gwent: castell carreg hynaf Prydain sy’n sefyll",
     "place-llangollen.html": "Hanes Llangollen: y Ddyfrdwy a’r Eisteddfod",
     "trail-saints.html": "Seintiau a ffynhonnau sanctaidd Cymru: llwybr",
     "person-dewi-sant.html": "Dewi Sant: Nawddsant Cymru a’i fywyd",
@@ -1064,7 +1064,7 @@ T.update(T11b); D.update(D11b)
 # titles, and descriptions Google would have cut off mid-sentence.
 T12 = {
     "town-milford-haven.html": "Milford Haven (Aberdaugleddau): Harri Tudur and the Whalers",
-    "town-chepstow.html": "Chepstow (Cas-gwent) History: Britain’s Oldest Surviving Stone Castle",
+    "town-chepstow.html": "Chepstow History: Britain’s Oldest Surviving Stone Castle",
     "town-pontypool.html": "Pontypool (Pont-y-pŵl) History: Japanned Tin and the Front Row",
     "town-rhayader.html": "Rhayader (Rhaeadr Gwy): The Lord Rhys’s Castle and Rebecca",
     "town-cardigan.html": "Cardigan (Aberteifi): Home of the First Eisteddfod, 1176",
