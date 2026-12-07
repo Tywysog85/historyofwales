@@ -125,26 +125,6 @@ GROW["hendygwyn"] = dict(en=[
     "Daeth yr abaty yn ganolfan dysg: pregethodd John, ei abad, y groesgad yn Llanbedr ochr yn ochr â’r archesgob yn 1188, ac ymddengys i fersiwn o annalau Cymru, y Cronica de Wallia, gael ei hysgrifennu yma ddiwedd y drydedd ganrif ar ddeg. Gelwir yr adfeilion o hyd yn fam-dŷ Sistersiaid Cymru.[[cite:g02-gerald-pontstephen,g10-mw-whitland,g03-discover-whitland]]",
 ])
 
-GROW["mathrafal"] = dict(en=[
-    "## Madog ap Maredudd",
-    "Mathrafal was a royal seat of the kings of Powys, ranked with Aberffraw and Dinefwr, and the last king to rule the whole of Powys was Madog ap Maredudd, king from 1132 to 1160 and a grandson of Bleddyn ap Cynfyn. He married Susanna, a sister of Owain Gwynedd, and their daughter Marared was the mother of Llywelyn Fawr. Madog fought at the battle of Lincoln in 1141 with Cadwaladr ap Gruffudd and a great host of Welshmen, he seized Oswestry and repaired its castle in 1149, and the tale Breuddwyd Rhonabwy is set in his reign.[[cite:g06-castlewales-mathrafal,pm-madogm-dwb,g50-lloyd2-madogm,g50-lloyd2-gcynan-family,g04-dwb-iorwerth,g50-mj-rhonabwy]]",
-    "## The poet’s praise",
-    "When Madog died in February 1160, Cynddelw Brydydd Mawr mourned him, saying that while Madog lived no man dared ravage his borders. After him Powys was shared among his sons and kin, and it was never one kingdom again, becoming in time Powys Fadog and Powys Wenwynwyn.[[cite:g50-lloyd2-cynddelw,g50-lloyd2-madogm,pm-madogm-dwb]]",
-    "## Meifod, mother church of Powys",
-    "Close to Mathrafal lies Meifod, where Madog was buried at the church of Tysilio, the mother church of Powys. Gwyddfarch about 550 and later Tysilio, son of Brochwel Ysgithrog, are linked with it. Madog is said to have raised a church of St Mair there, consecrated in 1156, and the first churches may have stood in a line in the great churchyard. The royal tombs of Madog and of Gruffudd Maelor are said to lie there.[[cite:pm-madogm-dwb,g06-cadw-lb-meifod,g64-lbs-tysilio]]",
-    "## The slab and the pavilion",
-    "At the west end of the south aisle is an important tomb slab of about the ninth century, found in the foundations of the chancel arch, perhaps from a princely grave. In August 2015 the National Eisteddfod came to Meifod, the last to use the famous pink pavilion.[[cite:g06-cadw-lb-meifod,g06-dailypost-eist2015,g72-4br-pinkpavilion,g72-dp-pinkpavilion]]",
-], cy=[
-    "## Madog ap Maredudd",
-    "Roedd Mathrafal yn llys brenhinol i frenhinoedd Powys, yn yr un rheng ag Aberffraw a Dinefwr, a’r brenin olaf i reoli Powys gyfan oedd Madog ap Maredudd, brenin o 1132 hyd 1160 ac ŵyr i Fleddyn ap Cynfyn. Priododd â Susanna, chwaer Owain Gwynedd, a’u merch Marared oedd mam Llywelyn Fawr. Ymladdodd Madog ym mrwydr Lincoln yn 1141 gyda Chadwaladr ap Gruffudd a llu mawr o Gymry, cipiodd Groesoswallt ac atgyweirio ei chastell yn 1149, ac mae Breuddwyd Rhonabwy wedi’i gosod yn ei deyrnasiad.[[cite:g06-castlewales-mathrafal,pm-madogm-dwb,g50-lloyd2-madogm,g50-lloyd2-gcynan-family,g04-dwb-iorwerth,g50-mj-rhonabwy]]",
-    "## Moliant y bardd",
-    "Pan fu farw Madog ym mis Chwefror 1160, galarodd Cynddelw Brydydd Mawr amdano, gan ddweud na feiddiai neb anrheithio ei ffiniau tra bu Madog fyw. Ar ei ôl rhannwyd Powys rhwng ei feibion a’i dylwyth, ac ni fu’n un deyrnas byth wedyn, gan ddod ymhen amser yn Bowys Fadog a Phowys Wenwynwyn.[[cite:g50-lloyd2-cynddelw,g50-lloyd2-madogm,pm-madogm-dwb]]",
-    "## Meifod, mam eglwys Powys",
-    "Yn ymyl Mathrafal mae Meifod, lle claddwyd Madog yn eglwys Tysilio, mam eglwys Powys. Cysylltir Gwyddfarch tua 550 ac yn ddiweddarach Dysilio, mab Brochwel Ysgithrog, â hi. Dywedir i Fadog godi eglwys i’r Santes Fair yno, a gysegrwyd yn 1156, ac efallai y safai’r eglwysi cyntaf mewn rhes yn y fynwent fawr. Dywedir bod beddau brenhinol Madog a Gruffudd Maelor yno.[[cite:pm-madogm-dwb,g06-cadw-lb-meifod,g64-lbs-tysilio]]",
-    "## Y slab a’r pafiliwn",
-    "Ym mhen gorllewinol yr eil ddeheuol mae slab bedd pwysig o tua’r nawfed ganrif, a gafwyd yn sylfeini bwa’r gangell, o fedd tywysogaidd efallai. Ym mis Awst 2015 daeth yr Eisteddfod Genedlaethol i Feifod, yr olaf i ddefnyddio’r pafiliwn pinc enwog.[[cite:g06-cadw-lb-meifod,g06-dailypost-eist2015,g72-4br-pinkpavilion,g72-dp-pinkpavilion]]",
-])
-
 GROW["margam"] = dict(en=[
     "## Abbot Conan and Gerald",
     "Margam Abbey was founded in 1147 by Robert, Earl of Gloucester, for the Cistercians. Gerald of Wales, who passed this way in 1188 when he travelled with Archbishop Baldwin to preach the Crusade, praised Conan, its learned and prudent abbot, and said that no house of the order in Wales was more celebrated for its charity.[[cite:g72-gerald-margan,g08-margam-chron]]",

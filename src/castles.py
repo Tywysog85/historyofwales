@@ -399,7 +399,7 @@ add("Q3404121", "norman", "The Normans; rebuilt by Roger de Clifford", "Y Norman
 add("Q6895734", "norman", "Robert de Montalt", "Robert de Montalt", "c. 1140",
     "Owain Gwynedd took it in 1146, and Llywelyn ab Iorwerth in 1199.",
     "Cipiodd Owain Gwynedd ef yn 1146, a Llywelyn ab Iorwerth yn 1199.",
-    ["person-owain-gwynedd.html", "person-llywelyn-fawr.html", "place-mold.html"])
+    ["place-mold-castle.html", "person-owain-gwynedd.html", "person-llywelyn-fawr.html", "place-mold.html"])
 add("Q13126913", "norman", "Robert fitz Martin; strengthened by the Lord Rhys", "Robert fitz Martin; fe’i cryfhawyd gan yr Arglwydd Rhys", "c. 1108; 1190s",
     "The Lord Rhys took it in 1191 and gave it towers of stone.",
     "Cipiodd yr Arglwydd Rhys ef yn 1191 a rhoi tyrau carreg iddo.",
@@ -479,7 +479,11 @@ add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "",
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
     ["place-morlais-castle.html"])
-add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "")
+add("Q21037221", "norman", "The de Clare lords of Glamorgan", "Arglwyddi de Clare Morgannwg", "13th century", "", "", ["place-llantrisant-castle.html"])
+add("Q23726802", "norman", "The lords of Glamorgan", "Arglwyddi Morgannwg", "by 1246; gatehouse c. 1262",
+    "The castle of Tir Iarll, the Earl’s Land: destroyed by Llywelyn ap Gruffudd in July 1257 and rebuilt with a great twin-towered gatehouse.",
+    "Castell Tir Iarll: a ddinistriwyd gan Lywelyn ap Gruffudd yng Ngorffennaf 1257 ac a ailgodwyd â phorthdy mawr dau dŵr.",
+    ["place-llangynwyd-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q6984490", "norman", "Richard de Granville", "Richard de Granville", "12th century", "", "", ["place-neath-castle.html", "battle-llywelyns-campaign-of-1231.html"])
 add("Q5049671", "norman", "Norman lords, inside an Iron Age hillfort", "Arglwyddi Normanaidd, o fewn bryngaer o’r Oes Haearn", "12th century",
     "At about 450 metres, one of the highest castle sites in Wales.", "Ar tua 450 metr, un o’r safleoedd castell uchaf yng Nghymru.",
