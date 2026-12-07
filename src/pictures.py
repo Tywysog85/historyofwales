@@ -398,6 +398,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # The Ann Francis (src/lr_ann_francis.py): Margam Sands, where she was wrecked in 1583
+    "Margam Sands at low tide - geograph.org.uk - 2313864.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Margam Sands at low tide, where the Ann Francis was wrecked on 28 December 1583", "Traeth Margam ar drai, lle drylliwyd yr Ann Francis ar 28 Rhagfyr 1583"),
     "Rhayader station with local Mid-Wales line train geograph-2540449-by-Ben-Brooksbank.jpg": ("Ben Brooksbank", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "A local train for Moat Lane at Rhayader station on the Mid-Wales line, 29 August 1949", "Trên lleol i Moat Lane yng ngorsaf Rhaeadr Gwy ar lein Canolbarth Cymru, 29 Awst 1949"),
     # The Kites That Never Left (src/lr_red_kites.py): feeding time at Gigrin Farm
     "Red kite feeding time, Gigrin Farm, Rhayader - geograph.org.uk - 3014572.jpg": ("Jaggery (Geograph)", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",

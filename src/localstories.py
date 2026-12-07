@@ -33,6 +33,7 @@ STORIES = [
     ("silver-and-lead", "ceredigion"),
     ("black-ox-bank", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
     ("crymych-fort", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
+    ("ann-francis", "neath-port-talbot"),
     ("copperopolis", "swansea"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
     ("tryweryn", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
