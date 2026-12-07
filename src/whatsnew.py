@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve New Lives and Four Anglesey Tombs", "Deuddeg Bywyd Newydd a Phedwar Beddrod ym Môn",
+     "Thomas Stephens of Merthyr, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews of Welsh Patagonia, David Jones of Madagascar, Griffith John and Timothy Richard of China, D. A. Thomas, Viriamu Jones, Sir Henry Jones and Dame Margaret Lloyd George, with the tombs of Anglesey's first farmers at Bodowyr, Presaddfed, Din Dryfol and Ty Newydd.",
+     "Thomas Stephens o Ferthyr, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews y Wladfa, David Jones Madagascar, Griffith John a Timothy Richard o China, D. A. Thomas, Viriamu Jones, Syr Henry Jones a'r Fonesig Margaret Lloyd George, gyda beddrodau ffermwyr cyntaf Môn ym Modowyr, Presaddfed, Din Dryfol a Thŷ Newydd.",
+     "person-thomas-stephens.html"),
     ("2026-12-07", "Twelve More Told in Full: Cantre’r Gwaelod, the Afanc, Efrog and the Book of Chirk", "Deuddeg Arall yn Llawn: Cantre’r Gwaelod, yr Afanc, Efrog a Llyfr y Waun",
      "The drowned land of Cantre’r Gwaelod; the afanc of the Conwy; the old kingdoms of Efrog, Meirionnydd and Gwy a Hafren; the Book of Chirk and the laws of Hywel; the old texts of Huan and of Arthur’s son Duran; Saint Dogfan’s Llanrhaeadr-ym-Mochnant; the slate of Dinorwig; and the towns of Saundersfoot and Mountain Ash.",
      "Tir boddedig Cantre’r Gwaelod; afanc afon Conwy; hen deyrnasoedd Efrog, Meirionnydd a Gwy a Hafren; Llyfr y Waun a chyfraith Hywel; hen destunau Huan a Duran fab Arthur; Llanrhaeadr-ym-Mochnant Sant Dogfan; llechi Dinorwig; a threfi Saundersfoot ac Aberpennar.",

@@ -93,10 +93,10 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] Denbigh Friary and Leicester's Church (Denbighshire): friary and church [Cadw]
 - [x] Penarth Fawr medieval hall (Gwynedd): hall house [Cadw] (/en/places/penarth-fawr, 7 Dec)
 - [ ] Capel Lligwy (Anglesey): chapel [Cadw]
-- [ ] Bodowyr burial chamber (Anglesey): burial chamber [Cadw]
-- [ ] Presaddfed burial chamber (Anglesey): burial chamber [Cadw]
-- [ ] Din Dryfol burial chamber (Anglesey): burial chamber [Cadw]
-- [ ] Ty Newydd burial chamber (Anglesey): burial chamber [Cadw]
+- [x] Bodowyr burial chamber (Anglesey): burial chamber [Cadw] (/en/places/bodowyr-chambered-tomb, 7 Dec)
+- [x] Presaddfed burial chamber (Anglesey): burial chamber [Cadw] (/en/places/presaddfed-chambered-tomb, 7 Dec)
+- [x] Din Dryfol burial chamber (Anglesey): burial chamber [Cadw] (/en/places/din-dryfol-chambered-tomb, 7 Dec)
+- [x] Ty Newydd burial chamber (Anglesey): burial chamber [Cadw] (/en/places/ty-newydd-chambered-tomb, 7 Dec)
 - [ ] Caer Leb (Anglesey): enclosure [Cadw]
 - [ ] Castell Bryn Gwyn (Anglesey): henge [Cadw]
 - [ ] Ty Mawr and Tregwehelydd standing stones (Anglesey): standing stones [Cadw]
