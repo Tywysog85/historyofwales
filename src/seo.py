@@ -543,5 +543,12 @@ def split_sitemap(xml, base):
     return out
 
 
+# AI search and answer tools named one by one, so they can read and cite the site (Ifan, 7 Dec 2026). Never disallow them.
+AI_BOTS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
+           "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User")
+
+
 def robots(base):
-    return f"User-agent: *\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n"
+    ai = "".join(f"User-agent: {b}\n" for b in AI_BOTS)
+    return (f"User-agent: *\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\n# AI tools are welcome to read and cite this site.\n{ai}Allow: /\n"
+            f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt\n")
