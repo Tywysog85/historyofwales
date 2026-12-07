@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Brycheiniog: Fferreg, the Poets, the Great Forest, the Canal and Clydach Ironworks", "Brycheiniog: Fferreg, y Beirdd, y Fforest Fawr, y Gamlas a Gwaith Haearn Clydach",
+     "Eight new long reads in English and Cymraeg on Breconshire: Fferreg the lost kingdom, the Cymry of the lordship of Brecon from 1093 to 1282, the poets of Brycheiniog, Cymraeg in Breconshire, the Great Forest of Brecknock, the Brecknock and Abergavenny Canal, Clydach Ironworks and the moated manor sites of Brecon, Radnor and Gwent; with longer pages on Hay, Brynmawr, Crickhowell, Talgarth, Ystradgynlais, Brychan’s kingdom, the kings of Brycheiniog and Llangorse crannog.",
+     "Wyth erthygl newydd yn Saesneg a Chymraeg am Frycheiniog: Fferreg y deyrnas goll, Cymry arglwyddiaeth Aberhonddu o 1093 hyd 1282, beirdd Brycheiniog, y Gymraeg ym Mrycheiniog, Fforest Fawr Brycheiniog, Camlas Aberhonddu a’r Fenni, Gwaith Haearn Clydach a safleoedd ffosedig Brycheiniog, Maesyfed a Gwent; gyda thudalennau hwy ar y Gelli, Bryn-mawr, Crucywel, Talgarth, Ystradgynlais, teyrnas Brychan, brenhinoedd Brycheiniog a chrannog Llangors.",
+     "story-fferreg.html"),
     ("2026-12-07", "Twelve saints of Wales told in full, and seven more", "Deuddeg o saint Cymru wedi’u hadrodd yn llawn, a saith arall",
      "Twelve saint pages grown in English and Cymraeg: Heledd of the lament for Cynddylan, Deifer of Bodfari, Gwyddfarch of Meifod, Arthmael, Stinan of Ramsey Island, Arwystl, Aelhaearn, Amwn Ddu father of Samson, Ceinwen, Cynidr, Peulin the teacher of Dewi, and Cynin; and seven new saints, Gwrddelw, Gwynio of Llanwinio, Eurgain of Northop, Gwynhoedl of Llangwnnadl, Gwyddelan of Dolwyddelan, Meirion of Criccieth and Arianell.",
      "Deuddeg tudalen sant wedi tyfu yn Saesneg a Chymraeg: Heledd a’i marwnad i Gynddylan, Deifer Bodfari, Gwyddfarch Meifod, Arthmael, Stinan Ynys Dewi, Arwystl, Aelhaearn, Amwn Ddu tad Samson, Ceinwen, Cynidr, Peulin athro Dewi, a Chynin; a saith sant newydd, Gwrddelw, Gwynio Llanwynio, Eurgain Llaneurgain, Gwynhoedl Llangwnnadl, Gwyddelan Dolwyddelan, Meirion Cricieth ac Arianell.",
@@ -2315,6 +2319,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-fferreg.html": ['long-reads/fferreg', 'long-reads/brycheiniog-holds-on', 'long-reads/poets-of-brycheiniog', 'long-reads/cymraeg-in-breconshire', 'long-reads/great-forest-of-brecknock', 'long-reads/brecknock-abergavenny-canal', 'long-reads/clydach-ironworks', 'long-reads/moated-manor-sites', 'towns/hay-on-wye', 'towns/brynmawr', 'towns/crickhowell', 'towns/talgarth', 'towns/ystradgynlais', 'events/brychans-kingdom', 'kings/brycheiniog', 'places/llangorse-crannog'],
     "town-abercarn.html": ['towns/abercarn', 'towns/pontyberem', 'places/drumau'],
     "place-tenby-castle.html": ['places/tenby-castle', 'places/haverfordwest-castle', 'places/narberth-castle', 'places/old-beaupre-castle', 'places/tomenymur', 'places/tretower', 'places/usk-castle', 'places/twthill-castle', 'places/carndochan-castle', 'places/castell-dinas-talgarth', 'places/castell-machen', 'places/colwyn-castle'],
     "story-vaulted-halls-pembrokeshire.html": ['long-reads/vaulted-halls-pembrokeshire', 'long-reads/timber-houses-powys', 'long-reads/snowdonia-house', 'long-reads/brut-chronicles-of-england', 'long-reads/enwogion-cymru-1852', 'people/cadwallon', 'people/cadwaladr', 'people/nennius', 'people/tysilio', 'people/iestyn-ap-gwrgant'],
