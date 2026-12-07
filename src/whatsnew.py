@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve Pages Told in Full: Armes Prydein, the Vikings, a Prince Called Arthur and More", "Deuddeg Tudalen yn Llawn: Armes Prydein, y Llychlynwyr, Tywysog o’r Enw Arthur a Mwy",
+     "Armes Prydein and the call to win back Britain; Rhodri Mawr against the Vikings and the fleet in the Severn; Cetill, Maes Cogwy, Caereinion and Cefnllys; Prince Arthur Tudor; the Llanelli railway strike; Cardiff becoming a city; the old county names; and Wales back at the World Cup.",
+     "Armes Prydein a’r alwad i adennill Prydain; Rhodri Mawr yn erbyn y Llychlynwyr a’r llynges yn Hafren; Cetill, Maes Cogwy, Caereinion a Chefnllys; y Tywysog Arthur Tudur; streic y rheilffordd yn Llanelli; Caerdydd yn dod yn ddinas; hen enwau’r siroedd; a Chymru’n ôl yng Nghwpan y Byd.",
+     "event-armes-prydein.html"),
     ("2026-12-07", "Fourteen Pages of Poems by Iolo Goch, Lewys Glyn Cothi, Tudur Aled and Dafydd Nanmor", "Pedair Tudalen ar Ddeg o Gerddi Iolo Goch, Lewys Glyn Cothi, Tudur Aled a Dafydd Nanmor",
      "Fifty-five whole poems of the Poets of the Nobility, each in Cymraeg with my English beside it and a guide: Iolo Goch for Owain Glyndŵr and the Tudors of Penmynydd, Lewys Glyn Cothi for Jasper Tudor and King Henry, and Tudur Aled and Dafydd Nanmor for the great houses of the north and west.",
      "Pum deg pump o gerddi cyfan Beirdd yr Uchelwyr, pob un yn Gymraeg gyda fy Saesneg wrth ei hochr ac arweiniad: Iolo Goch i Owain Glyndŵr a Thuduriaid Penmynydd, Lewys Glyn Cothi i Siasbar Tudur a’r Brenin Harri, a Thudur Aled a Dafydd Nanmor i dai mawr y gogledd a’r gorllewin.",
