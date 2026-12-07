@@ -221,8 +221,8 @@ AREAS = [
      "The National Library, Llanbadarn Fawr, Strata Florida of the princes and poets, and Llangeitho of the Revival.",
      "Y Llyfrgell Genedlaethol, Llanbadarn Fawr, Ystrad Fflur y tywysogion a’r beirdd, a Llangeitho’r Diwygiad.", "strataflorida", "library llanbadarn strataflorida llangeitho"),
     ("teifi", "Cardigan and the Teifi", "Aberteifi a Dyffryn Teifi", ("Cardigan", "Aberteifi", 52.083, -4.660),
-     "Where the first eisteddfod was held in 1176, with Cilgerran, St Dogmaels, Nevern and the Iron Age village of Castell Henllys.",
-     "Lle cynhaliwyd yr eisteddfod gyntaf yn 1176, gyda Chilgerran, Llandudoch, Nanhyfer a phentref Oes yr Haearn Castell Henllys.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey castellhenllys pentreifan"),
+     "Where the earliest recorded eisteddfod was held in 1176, with Cilgerran, St Dogmaels, Nevern and the Iron Age village of Castell Henllys.",
+     "Lle cynhaliwyd yr eisteddfod gyntaf y mae cofnod ohoni, yn 1176, gyda Chilgerran, Llandudoch, Nanhyfer a phentref Oes yr Haearn Castell Henllys.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey castellhenllys pentreifan"),
     ("stdavids", "St Davids and north Pembrokeshire", "Tyddewi a gogledd Sir Benfro", ("St Davids", "Tyddewi", 51.882, -5.266),
      "The city of Dewi Sant, St Non’s chapel, Pentre Ifan and the coast where the last invasion of Britain landed.",
      "Dinas Dewi Sant, capel Non, Pentre Ifan a’r arfordir lle glaniodd y goresgyniad olaf ar Brydain.", "stdavids", "stdavids stnons carregsamson fishguard"),
@@ -733,8 +733,8 @@ def pages():
             f'<noscript><p class="muted">{bi("The planner needs JavaScript. The ready-made days below work without it.", "Mae angen JavaScript ar y cynlluniwr. Mae’r diwrnodau parod isod yn gweithio hebddo.")}</p></noscript>'
             f'<div id="vp-out" class="vp-out" aria-live="polite"></div>')
     n_all = len(S)
-    intro = bi(f"Choose where you start and how long you have, and I will plan a day among {n_all} castles, courts, abbeys, tombs, Roman forts and museums you can visit: the best order, the drive between each, how long to spend, how you get in, and the official page for opening times. Print it, or open the route in your maps app.",
-               f"Dewiswch o ble rydych chi’n cychwyn a faint o amser sydd gennych, ac fe gynllunia i ddiwrnod i chi ymhlith {n_all} o gestyll, llysoedd, abatai, beddrodau, caerau Rhufeinig ac amgueddfeydd y gallwch ymweld â nhw: y drefn orau, y daith rhwng pob un, faint o amser i’w dreulio, sut i fynd i mewn, a’r dudalen swyddogol am amseroedd agor. Argraffwch ef, neu agorwch y daith yn eich ap mapiau.")
+    intro = bi(f"Choose where you start and how long you have, and I will plan a day among {n_all} castles, courts, abbeys, tombs, Roman forts and museums you can visit: the best order, an estimated driving time between stops, how long to spend, how you get in, and the official page for opening times. Print it, or open the route in your maps app.",
+               f"Dewiswch o ble rydych chi’n cychwyn a faint o amser sydd gennych, ac fe gynllunia i ddiwrnod i chi ymhlith {n_all} o gestyll, llysoedd, abatai, beddrodau, caerau Rhufeinig ac amgueddfeydd y gallwch ymweld â nhw: y drefn orau, amcan o’r amser gyrru rhwng pob arhosfan, faint o amser i’w dreulio, sut i fynd i mewn, a’r dudalen swyddogol am amseroedd agor. Argraffwch ef, neu agorwch y daith yn eich ap mapiau.")
     main = (hero("medieval", crumbs, "castle", "Plan a visit", "Cynllunio ymweliad", "Plan a day out", "Cynlluniwch ddiwrnod allan",
                  "A day among the castles, courts and holy places of Wales, planned for you.", "Diwrnod ymhlith cestyll, llysoedd a mannau sanctaidd Cymru, wedi’i gynllunio i chi.", art="castle")
             + section(f'<h2 class="vh">{bi("Plan your day", "Cynlluniwch eich diwrnod")}</h2><p class="lede vp-intro">{intro}</p>{form}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)

@@ -49,8 +49,8 @@ GROUPS = [
     "Yn ôl traddodiad Cymru dywedodd Dewi wrth y Cymry am wisgo cennin yn eu capiau mewn brwydr yn erbyn y Saeson, er mwyn adnabod ffrind a gelyn. Gwisgai saethwyr bwa hir Cymru wyrdd a gwyn, lliwiau’r genhinen, yn y 1300au. Daeth y genhinen Bedr yn boblogaidd yn yr 1900au.",
     ["symbols.html"]),
   Q("anthem", "Who wrote the Welsh national anthem?", "Pwy ysgrifennodd yr anthem genedlaethol?",
-    "Hen Wlad fy Nhadau was written in Pontypridd in January 1856 by the weaver Evan James, with the tune by his son James James. In 1905 it became the first national anthem ever sung before a sporting match, when Wales played New Zealand.",
-    "Ysgrifennwyd Hen Wlad fy Nhadau ym Mhontypridd yn Ionawr 1856 gan y gwehydd Evan James, gyda’r alaw gan ei fab James James. Yn 1905 hi oedd yr anthem genedlaethol gyntaf erioed i’w chanu cyn gêm chwaraeon, pan chwaraeodd Cymru Seland Newydd.",
+    "Hen Wlad fy Nhadau was written in Pontypridd in January 1856 by the weaver Evan James, with the tune by his son James James. In 1905, when Wales played New Zealand, it became the first national anthem recorded as sung before an international sporting match.",
+    "Ysgrifennwyd Hen Wlad fy Nhadau ym Mhontypridd yn Ionawr 1856 gan y gwehydd Evan James, gyda’r alaw gan ei fab James James. Yn 1905, pan chwaraeodd Cymru Seland Newydd, hi oedd yr anthem genedlaethol gyntaf y cofnodwyd ei chanu cyn gêm ryngwladol.",
     ["person-evan-james.html", "symbols.html"]),
  ]),
  dict(id="rulers", en="Kings, princes and rulers", cy="Brenhinoedd, tywysogion a rheolwyr", qs=[

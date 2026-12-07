@@ -287,7 +287,7 @@ _D = [
      "Chwaraeodd Dafydd ran amlwg a dewr yn rhyfel olaf y tywysogion. Am chwe mis wedi marw ei frawd cadwodd deitl Tywysog Cymru’n fyw yn y mynyddoedd, a chymerodd 7,000 o wŷr traed a misoedd o chwilio i’w ddal. Dywed y Bywgraffiadur fod ei fywyd yn datgelu ‘gŵr o ddewrder eithriadol a swyn personol’.[[cite:g05-dwb-dafydd3,g07-dwb-dafyddg,dw-morris-dafydd]]"),
     ('## Not in vain',
      '## Nid yn ofer'),
-    ('Edward subdued all Snowdon, the Welsh annals say, and built the castle of Aberconwy. At Conwy he chose to raise a new castle rather than rebuild Deganwy, and around Gwynedd rose his ring of stone.[[cite:dw-ac-1283,g05-cadw-deganwy]]',
+    ('Edward subdued all Eryri, the Welsh annals say, and built the castle of Aberconwy. At Conwy he chose to raise a new castle rather than rebuild Deganwy, and around Gwynedd rose his ring of stone.[[cite:dw-ac-1283,g05-cadw-deganwy]]',
      'Darostyngodd Edward Eryri gyfan, medd annalau Cymru, ac adeiladu castell Aberconwy. Yng Nghonwy dewisodd godi castell newydd yn hytrach nag ailgodi Degannwy, ac o amgylch Gwynedd cododd ei gylch o gerrig.[[cite:dw-ac-1283,g05-cadw-deganwy]]'),
     ('-> event-edwards-ring-of-iron.html | Edward’s ring of iron: the castles after 1283',
      '-> event-edwards-ring-of-iron.html | Cylch haearn Edward: y cestyll wedi 1283'),

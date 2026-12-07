@@ -121,7 +121,7 @@ EXTRA = {
  "land-pen-y-fan": ("land", "Pen y Fan", "Pen y Fan", None),
  "land-llyn-tegid": ("land", "Llyn Tegid", "Llyn Tegid", "place-ybala.html"),
  "land-worms-head": ("land", "Worm’s Head, Rhossili", "Pen Pyrod, Rhosili", None),
- "land-three-cliffs": ("land", "Three Cliffs Bay", "Bae y Tri Chlogwyn", None),
+ "land-three-cliffs": ("land", "Three Cliffs Bay", "Bae’r Tri Chlogwyn", None),
  "land-barafundle": ("land", "Barafundle Bay", "Bae Barafundle", None),
  "land-llyn-idwal": ("land", "Llyn Idwal", "Llyn Idwal", None),
  "land-llanddwyn": ("land", "Ynys Llanddwyn", "Ynys Llanddwyn", None),

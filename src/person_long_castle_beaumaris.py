@@ -14,7 +14,7 @@ LONG["siwan"] = dict(
     dwb=["siwan", "llywelyn-fawr", "dafydd-ap-llywelyn"],
     en=[
         "Siwan, Joan to the English, was the daughter of King John of England and the wife of Llywelyn Fawr, prince of Gwynedd. For more than thirty years she was the voice of Gwynedd at the English court. Again and again, when war threatened between her father, then her brother, and her husband, it was Siwan who crossed the border and made the peace.[[cite:dwb-siwan,bm-lloyd-joan]]",
-        "She was styled Lady of Wales, and she was the mother of Dafydd ap Llywelyn, the heir for whom Llywelyn worked all his life. When she died, Llywelyn carried her across the water to Môn and built a friary over her grave at Llanfaes, and her stone coffin, carved with the head of a crowned lady, lies today in the porch of the church at Beaumaris.[[cite:g05-dwb-joan,bm-brut,g23-cadw-beaumaris-church]]",
+        "She was styled Lady of Wales, and she was the mother of Dafydd ap Llywelyn, the heir for whom Llywelyn worked all his life. When she died, Llywelyn carried her across the water to Môn to be buried at Llanfaes, and founded a Franciscan friary there in her memory, and her stone coffin, carved with the head of a crowned lady, lies today in the porch of the church at Beaumaris.[[cite:g05-dwb-joan,bm-brut,g23-cadw-beaumaris-church]]",
         "|| Born | About 1191",
         "|| Father | King John of England[[cite:g05-dwb-joan]]",
         "|| Married | Llywelyn ab Iorwerth, Llywelyn Fawr, about 1205[[cite:dwb-siwan,bm-lloyd-joan]]",
@@ -80,7 +80,7 @@ LONG["siwan"] = dict(
     ],
     cy=[
         "Siwan, Joan i’r Saeson, oedd merch y Brenin John o Loegr a gwraig Llywelyn Fawr, tywysog Gwynedd. Am fwy na deng mlynedd ar hugain hi oedd llais Gwynedd yn llys Lloegr. Dro ar ôl tro, pan fygythiai rhyfel rhwng ei thad, wedyn ei brawd, a’i gŵr, Siwan a groesai’r ffin i wneud heddwch.[[cite:dwb-siwan,bm-lloyd-joan]]",
-        "Fe’i gelwid yn Arglwyddes Cymru, a hi oedd mam Dafydd ap Llywelyn, yr etifedd y bu Llywelyn yn llafurio drosto ar hyd ei oes. Pan fu farw, cariodd Llywelyn hi dros y dŵr i Fôn a chodi brodordy dros ei bedd yn Llan-faes, ac mae ei harch garreg, â phen arglwyddes goronog wedi’i gerfio arni, yn gorwedd heddiw yng nghyntedd yr eglwys ym Miwmares.[[cite:g05-dwb-joan,bm-brut,g23-cadw-beaumaris-church]]",
+        "Fe’i gelwid yn Arglwyddes Cymru, a hi oedd mam Dafydd ap Llywelyn, yr etifedd y bu Llywelyn yn llafurio drosto ar hyd ei oes. Pan fu farw, cariodd Llywelyn hi dros y dŵr i Fôn i’w chladdu yn Llan-faes, a sefydlodd frodordy Ffransisgaidd yno er cof amdani, ac mae ei harch garreg, â phen arglwyddes goronog wedi’i gerfio arni, yn gorwedd heddiw yng nghyntedd yr eglwys ym Miwmares.[[cite:g05-dwb-joan,bm-brut,g23-cadw-beaumaris-church]]",
         "|| Ganed | Tua 1191",
         "|| Tad | Y Brenin John o Loegr[[cite:g05-dwb-joan]]",
         "|| Priododd | Llywelyn ab Iorwerth, Llywelyn Fawr, tua 1205[[cite:dwb-siwan,bm-lloyd-joan]]",

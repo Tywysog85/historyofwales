@@ -355,11 +355,11 @@ CITES["g09-ggat-wye003"] = dict(
     short=_GGAT, t="Lower Wye Valley historic landscape: Chepstow (HLCA 003)", by=_GGATBY,
     note=("Chepstow lies at a bend in the Wye near its meeting with the Severn, and the river flows in a half circle around "
           "the town and castle. Reused Roman tile is found in the castle’s Great Tower. In 1115 the Lordship of Striguil, "
-          "that is Chepstow, was granted to Gilbert de Clare; it passed to William Marshal in 1175, who added the "
+          "that is Chepstow, was granted to Gilbert de Clare; it passed to William Marshal, who added the "
           "twin-towered gatehouse, and under the Marshals the town grew wealthy as a busy port.",
           "Saif Cas-gwent ar dro yn afon Gwy ger ei chymer â Hafren, ac mae’r afon yn llifo mewn hanner cylch o gwmpas y dref "
           "a’r castell. Mae teils Rhufeinig wedi eu hailddefnyddio yn Nhŵr Mawr y castell. Yn 1115 rhoddwyd Arglwyddiaeth "
-          "Striguil, sef Cas-gwent, i Gilbert de Clare; aeth i William Marshal yn 1175, a ychwanegodd y porthdy dau dŵr, a "
+          "Striguil, sef Cas-gwent, i Gilbert de Clare; aeth i William Marshal, a ychwanegodd y porthdy dau dŵr, a "
           "than y Marshaliaid tyfodd y dref yn gyfoethog fel porthladd prysur."),
     url="https://www.ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_003.htm", lang="en")
 
@@ -1236,6 +1236,15 @@ CITES["g09-coflein-caldicotlake"] = dict(
           "ddyddodion cynhanesyddol dan ddŵr; y gwrthrych cynharaf oedd darn o gwch o estyll wedi’u gwnïo, a ddyddiwyd i "
           "tua 2,500 CC."),
     url="https://coflein.gov.uk/en/sites/402110", lang="en")
+
+CITES["i-intarch-plankboats"] = dict(
+    short=("Internet Archaeology", "Internet Archaeology"), t="Gary Robinson, ‘A Sea of Small Boats’: 3.2 Plank-built boats (Internet Archaeology 34)",
+    by=("Gary Robinson, Bangor University", "Gary Robinson, Prifysgol Bangor"),
+    note=("Table of dated sewn-plank boats from Britain: Caldicot 1, from the River Nedern, Gwent, 1870–1680 cal BC "
+          "(Nayling and Caseldine 1997); Caldicot 2, c. 1000 cal BC (McGrail 1997).",
+          "Tabl o gychod estyll wedi’u gwnïo o Brydain a ddyddiwyd: Caldicot 1, o afon Nedern, Gwent, 1870–1680 CC "
+          "(Nayling a Caseldine 1997); Caldicot 2, tua 1000 CC (McGrail 1997)."),
+    url="https://intarch.ac.uk/journal/issue34/2/3-2.html", lang="en")
 
 CITES["g09-cadw-caldicot"] = dict(
     short=_CADW, t="Caldicot Castle, listed building 2006", by=_CADWBY,

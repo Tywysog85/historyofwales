@@ -537,7 +537,7 @@ CITES["pxd-kjo-mo"] = wp("Morfa Stadium", "Morfa_Stadium",
 ADD["kelly-jones"] = dict(en=[
     "## Aberdare",
     "Cwmaman, just outside Aberdare, has given Wales a poet as well as a rock band. Alun Lewis was born there on 1 July 1915, went to Cowbridge Grammar School and to Aberystwyth, and with Brenda Chamberlain and John Petts planned the Caseg Broadsheets in 1941. The Aberdare valleys sent many of the first settlers to Patagonia in 1865, on board the Mimosa.[[cite:g55-chs-alew,pm-alew-dwb,ib-walescom]]",
-    "## The first National Eisteddfod",
+    "## The First Modern National Eisteddfod",
     "Aberdare is a town of song. In 1872 Caradog, born at Trecynon and the son of an engineer at the Llwydcoed ironworks, conducted a choir of 456 singers from all over South Wales at the Crystal Palace in London, and on 10 July Côr Caradog, the Côr Mawr, won the contest. When he died in 1897 he was buried at Aberdare, and Sir William Goscombe John’s statue of him was set up in the town square. The National Eisteddfod came to Aberdare in 1885, and a society founded there that year won Welsh its place in the schools.[[cite:pi-carad-dwb,wn-did]]",
     "## Castle and stadium",
     "Cardiff Castle stands where the Romans set up a fort about AD 55–60. William the Conqueror began the medieval castle within its walls in about 1081, and its great mound and shell keep followed. From 1868 into the 1920s William Burges transformed it to his Gothic plans, and the Roman walls were cleared and rebuilt.[[cite:g08-visitcardiff,g08-coflein-cdfcastle]]",
@@ -545,7 +545,7 @@ ADD["kelly-jones"] = dict(en=[
 ], cy=[
     "## Aberdâr",
     "Mae Cwmaman, ychydig y tu allan i Aberdâr, wedi rhoi bardd i Gymru yn ogystal â band roc. Ganed Alun Lewis yno ar 1 Gorffennaf 1915, aeth i Ysgol Ramadeg y Bont-faen ac i Aberystwyth, a chyda Brenda Chamberlain a John Petts cynlluniodd Daflenni’r Gaseg yn 1941. Anfonodd cymoedd Aberdâr lawer o ymsefydlwyr cyntaf Patagonia yn 1865, ar fwrdd y Mimosa.[[cite:g55-chs-alew,pm-alew-dwb,ib-walescom]]",
-    "## Yr Eisteddfod Genedlaethol gyntaf",
+    "## Yr Eisteddfod Genedlaethol fodern gyntaf",
     "Tref y gân yw Aberdâr. Yn 1872 arweiniodd Caradog, a aned yn Nhrecynon ac a oedd yn fab i beiriannydd yng ngwaith haearn Llwydcoed, gôr o 456 o gantorion o bob rhan o Dde Cymru yn y Palas Grisial yn Llundain, ac ar 10 Gorffennaf enillodd Côr Caradog, y Côr Mawr, y gystadleuaeth. Pan fu farw yn 1897 fe’i claddwyd yn Aberdâr, a chodwyd cerflun ohono gan Syr William Goscombe John yn sgwâr y dref. Daeth yr Eisteddfod Genedlaethol i Aberdâr yn 1885, ac enillodd cymdeithas a sefydlwyd yno’r flwyddyn honno le i’r Gymraeg yn yr ysgolion.[[cite:pi-carad-dwb,wn-did]]",
     "## Castell a stadiwm",
     "Saif Castell Caerdydd lle cododd y Rhufeiniaid gaer tua 55–60 OC. Dechreuodd Gwilym Goncwerwr y castell canoloesol o fewn ei muriau tua 1081, a dilynodd ei domen fawr a’i orthwr cragen. O 1868 i’r 1920au trawsnewidiodd William Burges ef yn ôl ei gynlluniau Gothig, a chliriwyd ac ailgodwyd y muriau Rhufeinig.[[cite:g08-visitcardiff,g08-coflein-cdfcastle]]",

@@ -24,7 +24,7 @@ def era_of_year(y):
 
 
 # ---------- the four new or reshaped ages ----------
-STONE = dict(en="The Stone Age", cy="Oes y Cerrig", spanEn="230,000 – 2500 BC", spanCy="230,000 – 2500 CC", ill="dolmen",
+STONE = dict(en="The Stone Age", cy="Oes y Cerrig", spanEn="c. 230,000 – 2500 BC", spanCy="tua 230,000 – 2500 CC", ill="dolmen",
   blurbEn="Neanderthals, ice-age hunters, the first farmers and the builders of the great stone tombs.",
   blurbCy="Neanderthaliaid, helwyr oes yr iâ, y ffermwyr cyntaf a chodwyr y beddrodau cerrig mawr.",
   storyEn=[

@@ -234,7 +234,7 @@ LONG["catrin-o-ferain"] = dict(
         "Catrin died on 27 August 1591 and was buried at Llannefydd, and the poet Robert Parry wrote her epitaph. Her six children founded several dynasties of the Welsh gentry, so that she has long been called Mam Cymru, the Mother of Wales; among her descendants were Hester Thrale and Sir Watkin Williams-Wynn of Wynnstay. Her son Sir John Salusbury was a poet and a contemporary of Shakespeare. Her portrait, attributed to the Dutch painter Adriaen van Cronenburgh, stayed in Denbighshire for almost four hundred years, and in 1957 the Friends of National Museum Wales presented it to the Museum.[[cite:g68-dwb-catrin,g68-ballinger-catrin,g68-bbc-legacies-catrin,fin1-mw-catrin]]",
     ],
     cy=[
-        "Galwyd Catrin o Ferain, aeres Berain a Phenmynydd, yn Fam Cymru. Yn ddeallus ac yn bwerus, priododd bedair gwaith i dai mwyaf y gogledd, canodd y beirdd ei chlod, a thrwy ei phlant a’i hwyrion daeth yn hynafiad i ran fawr o foneddigion gogledd Cymru.[[cite:pt-catrin-dwb,g68-dwb-catrin,g68-bbc-legacies-catrin]]",
+        "Galwyd Catrin o Ferain, aeres Berain a Phenmynydd, yn Fam Cymru. Yn ddeallus ac yn bwerus, priododd bedair gwaith, â gwŷr o deuluoedd blaenllaw’r gogledd, canodd y beirdd ei chlod, a thrwy ei phlant a’i hwyrion daeth yn hynafiad i ran fawr o foneddigion gogledd Cymru.[[cite:pt-catrin-dwb,g68-dwb-catrin,g68-bbc-legacies-catrin]]",
         "|| Ganed | 1534 neu 1535, Berain, ger Llannefydd",
         "|| Ei thad | Tudur ap Robert Fychan",
         "|| Ei hystadau | Berain a Phenmynydd",

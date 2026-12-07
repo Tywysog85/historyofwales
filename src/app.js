@@ -1308,7 +1308,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     return out;
   }
   function newQuiz() {
-    var qs = [], evs = shuffle(EVENTS.map(function (e, i) { return i; }).filter(function (i) { return EVENTS[i][E_Y] > 0; })).slice(0, 7);
+    /* no date question on an "early chronicle" event (Joseph at AD 63, Hywel's laws c. 945): their years are the tradition's,
+       not one sure answer (outside audit, 7 Dec 2026, item 44); they can still appear as wrong choices */
+    var qs = [], evs = shuffle(EVENTS.map(function (e, i) { return i; }).filter(function (i) { return EVENTS[i][E_Y] > 0 && !(D.EVK && D.EVK.charAt(i) === "c"); })).slice(0, 7);
     evs.forEach(function (i) {
       var e = EVENTS[i], wrong = distinct([e], shuffle(EVENTS.filter(function (x) { return x[E_Y] > 0 && Math.abs(x[E_Y] - e[E_Y]) > 15; })), function (x) { return [yearLabel(x)]; });
       var opts = shuffle([e].concat(wrong));
@@ -1335,7 +1337,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (q.k === "date") {
       var e = EVENTS[q.ev];
       head = T("When did this happen?", "Pryd ddigwyddodd hyn?") + " " + esc(T(e[E_TEN], e[E_TCY]));
-      ctx = esc(T(e[E_BEN], e[E_BCY])).replace(/\b(1[0-9]{3}|20[0-9]{2}|[1-9][0-9]{1,2})\b/g, "____");
+      /* blank the answer year and years near it only, so "144 people, 116 of them children" keeps its numbers
+         (outside audit, 7 Dec 2026, item 44); the wrong choices are all more than 15 years away */
+      ctx = esc(T(e[E_BEN], e[E_BCY])).replace(/\b(1[0-9]{3}|20[0-9]{2}|[1-9][0-9]{1,2})\b/g, function (m) { return Math.abs(+m - e[E_Y]) <= 15 || (e[E_END] && Math.abs(+m - e[E_END]) <= 15) ? "____" : m; });
       labels = q.opts.map(function (i) { return yearLabel(EVENTS[i]); });
     } else {
       var p = PEOPLE[q.p];

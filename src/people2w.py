@@ -10,8 +10,8 @@ import constantine as _CON
 
 PEOPLE = [
  P("john-williams-ab-ithel", "tudor", "1811–1862", "John Williams ab Ithel", "John Williams ab Ithel", "Priest, patriot and keeper of the old records", "Offeiriad, gwladgarwr a cheidwad yr hen gofnodion", "", "learning",
-   "Rector of Llanymawddwy under the Aran mountains, founder of Archaeologia Cambrensis and the Cambrian Journal, editor of the chronicles of the princes, maker of the great Llangollen Eisteddfod of 1858 and publisher of Barddas, the teaching of the bards from Iolo Morganwg’s papers.",
-   "Rheithor Llanymawddwy dan yr Aran, sefydlydd Archaeologia Cambrensis a’r Cambrian Journal, golygydd croniclau’r tywysogion, gwneuthurwr Eisteddfod fawr Llangollen 1858 a chyhoeddwr Barddas, dysgeidiaeth y beirdd o bapurau Iolo Morganwg.",
+   "Rector of Llanymawddwy under the Aran mountains, co-founder of Archaeologia Cambrensis and founder of the Cambrian Journal, editor of the chronicles of the princes, maker of the great Llangollen Eisteddfod of 1858 and publisher of Barddas, the teaching of the bards from Iolo Morganwg’s papers.",
+   "Rheithor Llanymawddwy dan yr Aran, un o sefydlwyr Archaeologia Cambrensis a sefydlydd y Cambrian Journal, golygydd croniclau’r tywysogion, gwneuthurwr Eisteddfod fawr Llangollen 1858 a chyhoeddwr Barddas, dysgeidiaeth y beirdd o bapurau Iolo Morganwg.",
    ["John Williams was born at Tynant, Llangynhafal, in the Vale of Clwyd in 1811, and took the old family name ab Ithel. He was schooled at Ruthin and Jesus College, Oxford, and served Llanfor, Nercwys and from 1849 Llanymawddwy, the parish of Saint Tydecho.",
     "He founded Archaeologia Cambrensis in 1846, edited Brut y Tywysogion and Annales Cambriae for the Master of the Rolls, called the Llangollen Eisteddfod of 1858 and published Barddas in 1862. He died rector of Llanenddwyn and Llanddwywe in August 1862."],
    ["Ganed John Williams yn Nhynant, Llangynhafal, yn Nyffryn Clwyd yn 1811, a chymerodd hen enw’r teulu, ab Ithel. Cafodd ei addysg yn Rhuthun ac yng Ngholeg Iesu, Rhydychen, a gwasanaethodd Llanfor, Nercwys ac o 1849 Lanymawddwy, plwyf Tydecho Sant.",

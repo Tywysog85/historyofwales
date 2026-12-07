@@ -177,7 +177,7 @@ def page(index, pages):
     none = (f'<div class="ref-none bz-none" id="bz-none" hidden><p>{bi("Nothing matches. The words you typed, or the Kind or Age you chose, may be hiding the page you want. Clear them and start again, or try the search button at the top of the page.", "Does dim yn cyfateb. Efallai fod y geiriau a deipiwyd, neu’r Math neu’r Oes a ddewiswyd, yn cuddio’r dudalen rydych chi ei heisiau. Cliriwch nhw a dechrau eto, neu rhowch gynnig ar y botwm chwilio ar frig y dudalen.")}</p>'
             f'<button type="button" class="btn solid bz-clear">{bi("Clear all filters", "Clirio pob hidlydd")}</button></div>')
     main = (g["hero"]("kings", f'<a href="index.html">{g["SITE"]}</a> / <a href="reference.html">{bi("Look it up", "Chwilio’r hanes")}</a>', "book",
-                      "Every page, A to Z", "Pob tudalen, A i Y", "Browse everything", "Pori popeth",
+                      "Every entry, A to Z", "Pob cofnod, A i Y", "Browse everything", "Pori popeth",
                       f"All {n:,} people, events, places, towns, long reads, stories and old texts on the site in one list. Tap a letter, choose a kind or an age, or type to narrow it down.",
                       f"Pob un o’r {n:,} o bobl, digwyddiadau, lleoedd, trefi, erthyglau, chwedlau a hen destunau ar y wefan mewn un rhestr. Tapiwch lythyren, dewiswch fath neu oes, neu teipiwch i’w chulhau.",
                       art="book")

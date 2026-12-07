@@ -137,8 +137,8 @@ LEGENDS = [
 
  dict(id="dwynwen", era="saints", art="island", place="Ynys Llanddwyn, Ynys Môn",
   en="Dwynwen, saint of lovers", cy="Santes Dwynwen",
-  sumEn="A princess who could not have the man she loved asks for three wishes, and gives all of them away.",
-  sumCy="Mae tywysoges na allai gael y gŵr a garai yn gofyn am dri dymuniad, ac yn rhoi’r tri i eraill.",
+  sumEn="A princess who could not have the man she loved is granted three wishes: Maelon’s freedom, the prayers of true lovers answered, and never to marry.",
+  sumCy="Mae tywysoges na allai gael y gŵr a garai yn cael tri dymuniad: rhyddid Maelon, ateb i weddïau gwir gariadon, a pheidio byth â phriodi.",
   pEn=["Dwynwen was one of the many daughters of Brychan, king of Brycheiniog, and the loveliest of them all. A young man named Maelon fell in love with her, and she with him. But it was not to be, and the parting left them both in such grief that Dwynwen went alone into the forest and prayed to be freed from her sorrow.",
    "As she slept, an angel came to her with a cup of sweet drink. When she drank it, she was healed of her grief. But in her dream she saw that Maelon had been given the same drink and had been turned to a block of ice.",
    "Then she was granted three wishes. With the first she asked that Maelon be thawed and made whole. With the second she asked that God would hear the prayers of all true lovers who called on her. With the third, that she herself would never wish to marry. All three were granted.",

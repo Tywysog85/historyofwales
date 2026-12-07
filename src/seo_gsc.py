@@ -22,7 +22,7 @@ T = {   # English search titles
     "event-the-welsh-tract.html": "The Welsh Tract, Pennsylvania: Welsh Quakers and Bryn Mawr",
     "story-longbow.html": "The Welsh Longbow: the Bow of Gwent That Won Agincourt",
     "town-bridgend.html": "Bridgend History: Pen-y-bont ar Ogwr and Its Castles",
-    "town-chepstow.html": "Chepstow History: Britain’s Oldest Stone Castle",
+    "town-chepstow.html": "Chepstow History: Britain’s Oldest Surviving Stone Castle",
     "town-aberdare.html": "Aberdare History: the Athens of Wales",
     "town-pontypool.html": "Pontypool History: Japanned Tinware and the Front Row",
     "town-blaenau-ffestiniog.html": "Blaenau Ffestiniog History: the Town That Roofed the World",
@@ -133,7 +133,7 @@ D = {   # English search descriptions
     "event-the-welsh-tract.html": "In 1682 Welsh Quakers bought 40,000 acres in Pennsylvania. Bryn Mawr, Merion and Radnor still carry their names. The story of the Welsh Tract.",
     "story-longbow.html": "The bow that won Crécy and Agincourt was first the bow of Gwent. How Welsh archers made the longbow famous, from Gerald of Wales to the Hundred Years War.",
     "town-bridgend.html": "Bridgend, Pen-y-bont ar Ogwr: the market town on the Ogmore between the castles of Newcastle and Coity. Its history and what its name means.",
-    "town-chepstow.html": "Chepstow castle, begun in 1067, is the oldest stone castle in Britain. The history of Chepstow (Cas-gwent) on the Wye, and what its name means.",
+    "town-chepstow.html": "Chepstow castle, begun in 1067, is the oldest surviving stone castle in Britain. The history of Chepstow (Cas-gwent) on the Wye, and what its name means.",
     "town-pontypool.html": "Pontypool was famous for japanned tinware in the 1700s and for its front-row forwards ever since. The history of Pont-y-pŵl, Torfaen.",
     "town-blaenau-ffestiniog.html": "The slate town that roofed the world in the 1800s, and still speaks Welsh. Blaenau Ffestiniog’s quarries, people and World Heritage story.",
     "town-rhayader.html": "The Lord Rhys built a castle at Rhayader in 1177 and Rebecca broke its toll gates in 1843. The history of Rhaeadr Gwy, the first town on the Wye.",
@@ -229,7 +229,7 @@ TC = {   # Welsh search titles (the name people type first)
 DC = {   # Welsh search descriptions
     "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1535 a 1542 Gyfraith Hywel ymaith a chau siaradwyr Cymraeg allan o swyddi, a sut y cadwodd y Cymry eu hiaith.",
     "town-port-eynon.html": "Port Eynon ar arfordir Gŵyr: pentref y pysgotwyr wystrys, ger Ogof Paviland a ‘Arglwyddes Goch’ Paviland. Hanes y pentref a’r enw.",
-    "person-waldo-williams.html": "Bardd heddwch o Sir Benfro. Mae ei unig gyfrol, Dail Pren (1956), ymhlith y mwyaf yn y Gymraeg. Ei fywyd, ei gerddi a’r Preselau.",
+    "person-waldo-williams.html": "Bardd heddwch o Sir Benfro. Mae ei unig gyfrol i oedolion, Dail Pren (1956), ymhlith y mwyaf yn y Gymraeg. Ei fywyd, ei gerddi a’r Preselau.",
     "event-cardiff-named-capital.html": "Ar 20 Rhagfyr 1955 cyhoeddwyd Caerdydd yn brifddinas Cymru. Sut cafodd Cymru ei phrifddinas, a beth oedd ei ystyr.",
     "place-aberfan.html": "Ar 21 Hydref 1966 llithrodd tomen lo ar Ysgol Pantglas yn Aberfan. Hanes y dydd, y plant a gollwyd, a’r ardd goffa lle bu’r ysgol.",
     "event-protest-at-trefechan-bridge.html": "Ym mis Chwefror 1963 eisteddodd aelodau Cymdeithas yr Iaith ar Bont Trefechan yn Aberystwyth: y brotest gyntaf dros y Gymraeg.",
@@ -238,7 +238,7 @@ DC = {   # Welsh search descriptions
 # Batch 2 (24 Nov 2026): the other pages Google showed 1–4 times in the week to 22 Nov. Titles only; their own
 # descriptions already read well.
 T2 = {
-    "text-bleddyn.html": "Bleddyn Fardd’s Elegies for Llywelyn, the Last Prince",
+    "text-bleddyn.html": "Bleddyn Fardd’s Elegies for Llywelyn and the Last Princes",
     "event-welsh-for-every-child.html": "Welsh for Every Child, 1988: Welsh in the National Curriculum",
     "place-tonypandy.html": "Tonypandy: the Rhondda Town of the 1910 Strike",
     "town-talley.html": "Talley History: the Lord Rhys’s Abbey of the White Canons",
@@ -515,7 +515,7 @@ TC2 = {
     "town-st-fagans.html": "Hanes Sain Ffagan (St Fagans): yr amgueddfa a’r frwydr",
     "battle-llechryd.html": "Brwydr Llechryd (1088): Rhys ap Tewdwr yn ennill yn ôl",
     "legend-manawydan.html": "Manawydan fab Llŷr: Trydedd Gainc y Mabinogi",
-    "place-chepstow.html": "Castell Cas-gwent: y castell carreg hynaf ym Mhrydain",
+    "place-chepstow.html": "Castell Cas-gwent: y castell carreg hynaf sydd wedi goroesi ym Mhrydain",
     "place-llangollen.html": "Hanes Llangollen: y Ddyfrdwy a’r Eisteddfod",
     "trail-saints.html": "Seintiau a ffynhonnau sanctaidd Cymru: llwybr",
     "person-dewi-sant.html": "Dewi Sant: Nawddsant Cymru a’i fywyd",
@@ -631,7 +631,7 @@ TC2 = {
     "text-gorhoffedd-gwalchmai.html": "Gorhoffedd Gwalchmai: cerdd falch bardd y tywysogion",
     "text-lhuyd.html": "Chwedlau Eryri a gasglodd Edward Lhuyd",
     "town-barry.html": "Hanes Y Barri (Barry): porthladd glo mwyaf y byd",
-    "town-chepstow.html": "Hanes Cas-gwent (Chepstow): y castell carreg hynaf",
+    "town-chepstow.html": "Hanes Cas-gwent (Chepstow): y castell carreg hynaf sydd wedi goroesi",
     "town-flint.html": "Hanes Y Fflint (Flint): castell a bwrdeistref",
     "town-mountain-ash.html": "Hanes Aberpennar (Mountain Ash): Guto Nyth Brân",
     "town-raglan.html": "Hanes Rhaglan (Raglan): y castell mawr",
@@ -1064,7 +1064,7 @@ T.update(T11b); D.update(D11b)
 # titles, and descriptions Google would have cut off mid-sentence.
 T12 = {
     "town-milford-haven.html": "Milford Haven (Aberdaugleddau): Harri Tudur and the Whalers",
-    "town-chepstow.html": "Chepstow (Cas-gwent) History: Britain’s Oldest Stone Castle",
+    "town-chepstow.html": "Chepstow (Cas-gwent) History: Britain’s Oldest Surviving Stone Castle",
     "town-pontypool.html": "Pontypool (Pont-y-pŵl) History: Japanned Tin and the Front Row",
     "town-rhayader.html": "Rhayader (Rhaeadr Gwy): The Lord Rhys’s Castle and Rebecca",
     "town-cardigan.html": "Cardigan (Aberteifi): Home of the First Eisteddfod, 1176",
@@ -1157,7 +1157,7 @@ DC12b = {
 T.update(T12b); TC.update(TC12b); DC.update(DC12b)
 # Batch 13 (29 Nov 2026, GoatCounter + Search Console list): pages raised to 10 minutes.
 T13 = {
-    "person-gwalchmai.html": "Gwalchmai ap Gwyar: Arthur’s Nephew, the Welsh Gawain",
+    "person-gwalchmai.html": "Gwalchmai fab Gwyar: Arthur’s Nephew, the Welsh Gawain",
     "text-buarth-beirdd.html": "Buarth Beirdd: Taliesin’s Poem of the Bardic Chair",
     "event-the-laws-in-wales-acts.html": "Laws in Wales Acts 1535 and 1542: How Wales Endured",
     "place-parclebreos.html": "Parc le Breos Burial Chamber, Gower: 5,800-Year-Old Tomb",
@@ -1250,7 +1250,7 @@ TC.update({"story-tryweryn.html": "Boddi Capel Celyn a Dadl Tryweryn (1955–196
 
 # 30 Nov 2026: titles and descriptions that answer the searches people made on Bing.
 T16 = {
-    "person-alfred-russel-wallace.html": "Alfred Russel Wallace: Usk-Born Discoverer of Evolution",
+    "person-alfred-russel-wallace.html": "Alfred Russel Wallace: Usk-Born Discoverer of Natural Selection",
     "person-mark-williams-snooker.html": "Mark Williams (Snooker): Three-Time World Champion from Cwm",
     "person-clough-williams-ellis.html": "Who Built Portmeirion? Sir Clough Williams-Ellis and His Village",
     "person-william-jones-orientalist.html": "Sir William Jones: What He Did and Why It Matters",
@@ -1308,7 +1308,7 @@ TC22 = {"town-port-eynon.html": "Port Eynon, Gŵyr: Smyglwyr, Culver Hole a’r 
 DC22 = {"town-port-eynon.html": "Tŷ Halen John Lucas a straeon y smyglwyr, gydag wyth swyddog tollau’n gwylio’r bae; Culver Hole, colomendy canoloesol yn y clogwyn; a storm bad achub 1916. Hanes Porth Einon."}
 T.update(T22); D.update(D22); TC.update(TC22); DC.update(DC22)
 # Wallace: Bing position 8 with many showings and no clicks (4 Dec 2026)
-T23 = {"person-alfred-russel-wallace.html": "Alfred Russel Wallace: The Welshman Who Found Evolution"}
+T23 = {"person-alfred-russel-wallace.html": "Alfred Russel Wallace: The Welshman Who Found Natural Selection"}
 D23 = {"person-alfred-russel-wallace.html": "Born at Usk in 1823, Wallace learnt his science in the Welsh hills, found natural selection on his own in the Malay islands, and was read beside Darwin in 1858."}
 T.update(T23); D.update(D23)
 # Tinopolis and the National Eisteddfod: shown with no clicks (Ifan approved 6 Dec 2026)
@@ -1332,7 +1332,7 @@ T25 = {"person-roald-dahl.html": "Roald Dahl in Llandaff: His Cardiff Childhood 
 D25 = {"person-alfred-russel-wallace.html": "What did Alfred Russel Wallace discover? Evolution by natural selection, found on his own and read beside Darwin in 1858, and the Wallace Line. Born at Usk."}
 T.update(T25); D.update(D25)
 # Weekly search run, 7 Dec 2026: plain or weak titles on pages Google and Bing showed (Ifan: "make sure all the pages have good titles")
-T26 = {"place-chepstow.html": "Chepstow Castle History: Britain’s Oldest Stone Castle",
+T26 = {"place-chepstow.html": "Chepstow Castle History: Britain’s Oldest Surviving Stone Castle",
        "place-penmynydd.html": "Penmynydd, Anglesey: Where the Tudor Dynasty Began",
        "place-sycharth.html": "Sycharth: Owain Glyndŵr’s Home and Court in Powys",
        "place-llancarfan.html": "Llancarfan: Saint Cadog’s Monastery and Its Wall Paintings",

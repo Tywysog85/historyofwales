@@ -10,8 +10,8 @@ The newest line must come first. The home page shows the first three.
 
 NEWS = [
     ("2026-12-07", "Why Wales Has No Bank of Its Own Today", "Pam Nad Oes gan Gymru Fanc ei Hun Heddiw",
-     "The Black Ox Bank gains a closing chapter: the 1844 law that ended Welsh banknotes, the great Wales Bank and the last Welsh notes of 1908, why Scotland kept its own, and whether Wales could have a bank of its own again, from Banc Cambria to the Development Bank of Wales.",
-     "Mae gan Fanc yr Eidion Du bennod olaf newydd: deddf 1844 a roddodd ben ar bapurau arian Cymru, y Wales Bank mawr a phapurau Cymreig olaf 1908, pam y cadwodd yr Alban ei rhai hi, ac a allai Cymru gael banc ei hun eto, o Fanc Cambria i Fanc Datblygu Cymru.",
+     "The Black Ox Bank gains a closing chapter: the 1844 law that began the end of Welsh banknotes, the great Wales Bank and the last Welsh notes of 1908, why Scotland kept its own, and whether Wales could have a bank of its own again, from Banc Cambria to the Development Bank of Wales.",
+     "Mae gan Fanc yr Eidion Du bennod olaf newydd: deddf 1844 a ddechreuodd y diwedd i bapurau arian Cymru, y Wales Bank mawr a phapurau Cymreig olaf 1908, pam y cadwodd yr Alban ei rhai hi, ac a allai Cymru gael banc ei hun eto, o Fanc Cambria i Fanc Datblygu Cymru.",
      "story-black-ox-bank.html"),
     ("2026-12-07", "The Wealth of the West: Gold, Copper and Learning in Ancient Wales", "Cyfoeth y Gorllewin: Aur, Copr a Dysg yng Nghymru Gynnar",
      "A new long read on how the West of Britain was the richer side: the Great Orme copper that supplied the whole island, the Mold gold cape, the stone towns of Llŷn, the druids of Anglesey, the gold of Dolaucothi that drew Rome west, and the schools, inscribed stones and Mediterranean wine that Wales kept after Rome.",

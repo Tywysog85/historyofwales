@@ -381,7 +381,7 @@ PAGES["drudwas"] = dict(pEn=[
     "The manuscript says that the lament of the birds over Drudwas was remembered, and that from it Llywarch Hen took the theme of an englyn. Two englynion follow in the manuscript.[[cite:wt-mj-drudwas]]",
     "!! drudwas-poem",
     "## An Old Story in a Young Book",
-    "The manuscript is of the early 1600s, and the antiquary Robert Vaughan knew the story in 1655, but the poets knew the birds before then: Lewys Glyn Cothi and Tudur Aled both name the Adar Llwch Gwin. The scholar Rachel Bromwich discussed the tale in her edition of the triads.[[cite:g82-wcd-drudwas]]",
+    "The manuscript is of the early 1600s, and the antiquary Robert Vaughan knew the story in 1655, but the poets knew the birds before then: Lewys Glyn Cothi and Tudur Aled both name the Adar Llwch Gwin. The scholar Rachel Bromwich discussed the story in her edition of the triads.[[cite:g82-wcd-drudwas]]",
 ], pCy=[
     "|| Ysgrifennwyd | ddechrau’r ail ganrif ar bymtheg, yn Llawysgrif Mostyn 146",
     "|| Iaith | Cymraeg, rhyddiaith gyda dau englyn",

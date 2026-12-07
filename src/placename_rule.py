@@ -69,7 +69,7 @@ GLOSS_BEFORE = re.compile(r"(?:\(\s*|\b(?:Cymraeg|Welsh|Welsh name|name|named|na
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
 GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
 # bards' names made from places, and books named after them, keep the Welsh form
-KEEP_AFTER = re.compile(r"^ (?:Mam|Fam|Mountain Railway|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs
+KEEP_AFTER = re.compile(r"^ (?:and the Tanat|Mam|Fam|Mountain Railway|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs; the river Rhaeadr, the bound of Powys Fadog with the Tanat (DWB, Madog ap Gruffydd), is not the town (7 Dec 2026)
 NO_THE = {"Bannau Brycheiniog"}   # "the Brecon Beacons" reads "Bannau Brycheiniog", with no "the"
 
 
@@ -99,6 +99,8 @@ def fix_text(s, page="", keep=False):
             pass   # "Llandaf (Llandaff)" becomes "Llandaff (Llandaff)", then plain "Llandaff" below
         elif welsh == "Rhaeadr" and re.match(r"^[ -](?!Castle\b|Bridge\b)[A-Z]", after):
             return m.group(0)   # a waterfall (Rhaeadr Rwst, Rhaeadr Cynfal) keeps its name; only the town is Rhayader
+        elif welsh == "Snowdon" and re.search(r"\bLords? of $", b):
+            return m.group(0)   # the princes' title "Lord of Snowdon" (dominus Snaudonie, all Eryri) stays as written; it was never the mountain (7 Dec 2026)
         elif GLOSS_BEFORE.search(b) or _talks_of_both(before, after, eng) or GLOSS_AFTER.match(after) or KEEP_AFTER.match(after) or KEEP_BEFORE.search(b):
             return m.group(0)
         if eng.startswith("the "):   # "the Brecon Beacons": the sentence's own "the" or "The" is kept, not doubled

@@ -65,7 +65,7 @@ LONG["stilltud-church"] = dict(
     en=[
         "St Illtud’s Church, Eglwys Sant Illtud, stands in a hollow below the old town of Llanilltud Fawr, Llantwit Major, "
         "in the Vale of Glamorgan. This is the home of Illtud’s community, where he founded his monastery and school about AD 500, "
-        "believed to be the earliest centre of learning in Britain, and in its Galilee Chapel it keeps the finest "
+        "the oldest centre of learning in Britain, and in its Galilee Chapel it keeps the finest "
         "collection of early Christian crosses and carved stones in Wales outside the National Museum.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Founded | By Illtud, about AD 500[[cite:g08-vale-stilltud,g08-dwb-illtud]]",
         "|| The church | Built from the 1200s, near where the college stood[[cite:g08-vale-stilltud]]",
@@ -196,7 +196,7 @@ LONG["stilltud-church"] = dict(
     ],
     cy=[
         "Saif Eglwys Sant Illtud mewn pant islaw hen dref Llanilltud Fawr, ym Mro Morgannwg. Dyma gartref cymuned Illtud, lle sefydlodd "
-        "ef ei fynachlog a’i ysgol tua 500 OC, y credir mai hi oedd canolfan ddysg gynharaf Prydain, ac yn ei Chapel "
+        "ef ei fynachlog a’i ysgol tua 500 OC, canolfan ddysg hynaf Prydain, ac yn ei Chapel "
         "Galilea mae’n cadw’r casgliad gorau o groesau a meini cerfiedig Cristnogol cynnar yng Nghymru y tu allan i’r "
         "Amgueddfa Genedlaethol.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Sefydlwyd | Gan Illtud, tua 500 OC[[cite:g08-vale-stilltud,g08-dwb-illtud]]",

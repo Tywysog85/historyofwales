@@ -646,8 +646,8 @@ def topics_page(have):
     jump = (f'<nav class="chips tp-jump" aria-label="On this page‖Ar y dudalen hon"><a class="chip" href="#guides">{bi("Topic guides", "Canllawiau pwnc")}</a>'
             f'<a class="chip" href="#subjects">{bi("Subject pages", "Tudalennau pwnc")}</a><a class="chip" href="browse.html">{bi("Every page, A to Z", "Pob tudalen, A i Y")}</a></nav>')
     main = (g["hero"]("industrial", crumbs(), "book", "Start here", "Dechrau yma", "Browse by Topic", "Pori fesul Pwnc",
-                      "Pick the subject that interests you and follow it through the whole of Welsh history: coal and industry, sport, women, music and poetry, faith, law, war, the language, the Welsh abroad, science, castles, battles and your own town.",
-                      "Dewiswch y pwnc sydd o ddiddordeb i chi a’i ddilyn drwy hanes Cymru i gyd: glo a diwydiant, chwaraeon, menywod, cerdd a barddoniaeth, ffydd, cyfraith, rhyfel, yr iaith, y Cymry ar wasgar, gwyddoniaeth, cestyll, brwydrau a’ch tref eich hun.", art="book")
+                      "Pick the subject that interests you and follow it through Welsh history: coal and industry, sport, women, music and poetry, faith, law, war, the language, the Welsh abroad, science, castles, battles and your own town.",
+                      "Dewiswch y pwnc sydd o ddiddordeb i chi a’i ddilyn drwy hanes Cymru: glo a diwydiant, chwaraeon, menywod, cerdd a barddoniaeth, ffydd, cyfraith, rhyfel, yr iaith, y Cymry ar wasgar, gwyddoniaeth, cestyll, brwydrau a’ch tref eich hun.", art="book")
             + g["section"](jump + f'<h2 id="guides">{bi("Topic Guides", "Canllawiau Pwnc")}</h2><p>{bi("Each guide follows one thread from the beginning to today, with the long reads to start with, the people, the key moments and the places to visit.", "Mae pob canllaw yn dilyn un edefyn o’r dechrau hyd heddiw, gyda’r erthyglau i ddechrau â nhw, y bobl, yr eiliadau allweddol a’r lleoedd i ymweld â nhw.")}</p>'
                            f'<div class="ref-desk">{cards}</div>'
                            f'<h2 id="subjects">{bi("Subject Pages", "Tudalennau Pwnc")}</h2><p>{bi("The big subjects that each have a page, a map or a list of their own.", "Y pynciau mawr sydd â thudalen, map neu restr eu hunain.")}</p>'
@@ -997,8 +997,8 @@ SECTION_INTRO = {
                "Pynciau mawr hanes Cymru, pob un â’i dudalen ei hun: y brwydrau a ymladdodd y Cymry, y cestyll a godwyd ac a enillwyd ganddynt, cyfreithiau Hywel Dda, a’r symbolau, y pethau cyntaf a’r adeiladau sy’n gwneud Cymru yr hyn ydyw."),
     "Stories and Legends": ("The story of Wales told at length: long reads on the big questions, guides to the great themes, the legends of the land, and the old texts the Cymry kept, the Mabinogion and the Triads.",
                             "Hanes Cymru wedi’i adrodd yn llawn: erthyglau ar y cwestiynau mawr, canllawiau i’r themâu mawr, chwedlau’r wlad, a’r hen destunau a gadwodd y Cymry, y Mabinogion a’r Trioedd."),
-    "Places and Maps": ("Wales on the map: the old kingdoms, how the borders changed, what place names mean, every scheduled monument, and the towns, trails and days out where the history still stands.",
-                        "Cymru ar y map: yr hen deyrnasoedd, sut y newidiodd y ffiniau, ystyr enwau lleoedd, pob heneb gofrestredig, a’r trefi, y llwybrau a’r diwrnodau allan lle mae’r hanes yn dal i sefyll."),
+    "Places and Maps": ("Wales on the map: the old kingdoms, how the borders changed, what place names mean, a map of every scheduled monument, and historic towns, walking trails and ideas for days out.",
+                        "Cymru ar y map: yr hen deyrnasoedd, sut y newidiodd y ffiniau, ystyr enwau lleoedd, map o bob heneb gofrestredig, a threfi hanesyddol, llwybrau cerdded a syniadau am ddiwrnodau allan."),
     "In 3D and Pictures": ("See the history as well as read it: walk the courts and castles of the princes in 3D, ride with Glyndŵr in 1400, and look through the photographs and videos.",
                            "Gweld yr hanes yn ogystal â’i ddarllen: cerdded llysoedd a chestyll y tywysogion mewn 3D, marchogaeth gyda Glyndŵr yn 1400, ac edrych drwy’r lluniau a’r fideos."),
     "Books and Sources": ("Where the history comes from: the old books and manuscripts themselves, the great works of Welsh literature, the key documents, and the best books and websites to read next.",
@@ -1017,7 +1017,7 @@ SECTION_DESC = {
 }
 SECTION_LINES = {
     "battles.html": ("Every recorded battle on a map, from the Roman wars to modern times.", "Pob brwydr a gofnodwyd ar fap, o ryfeloedd Rhufain hyd heddiw."),
-    "castles.html": ("Every castle site in Wales on one map, from great stone fortresses to earth mounds.", "Pob safle castell yng Nghymru ar un map, o gaerau mawr o gerrig i fwntiau pridd."),
+    "castles.html": ("The castle sites of Wales, gathered from the records, on one map, from great stone fortresses to earth mounds.", "Safleoedd cestyll Cymru, wedi’u casglu o’r cofnodion, ar un map, o gaerau mawr o gerrig i fwntiau pridd."),
     "laws.html": ("The laws Hywel Dda gathered for all Wales, and what they say about life in his time.", "Y cyfreithiau a gasglodd Hywel Dda i Gymru gyfan, a’r hyn a ddywedant am fywyd ei oes."),
     "symbols.html": ("The red dragon, the leek, the daffodil and the other signs and customs of Wales.", "Y ddraig goch, y genhinen, y genhinen Bedr a symbolau ac arferion eraill Cymru."),
     "firsts.html": ("Things Wales gave the world first, from ideas to inventions.", "Pethau a roddodd Cymru i’r byd yn gyntaf, o syniadau i ddyfeisiadau."),

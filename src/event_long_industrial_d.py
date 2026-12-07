@@ -188,7 +188,7 @@ LONG["Welsh slate at its peak"] = dict(
     top="braich",
     figs={"braich": _PDF["braich"], "splitting": _SF["splitting"], "llechwedd": _SF["llechwedd"]},
     en=[
-        "In 1898 the Welsh slate industry reached its peak. Some 17,000 men made about half a million tons of slate that year, and the slate of north-west Wales (Gwynedd) roofed about a third of the world.[[cite:pd-nt-strike,pd-unesco]]",
+        "In 1898 the Welsh slate industry reached its peak. Some 17,000 men made about half a million tons of slate that year, and north-west Wales (Gwynedd) made about a third of all the roofing slates in the world.[[cite:pd-nt-strike,pd-unesco]]",
         "|| Year | 1898",
         "|| Men at work | Some 17,000",
         "|| Slate made | About half a million tons",
@@ -206,7 +206,7 @@ LONG["Welsh slate at its peak"] = dict(
         "The peak came just before the Great Strike at Bethesda of 1900–1903, when for three years the greatest quarry of all sent out very few slates and many buyers turned to other suppliers and never came back.[[cite:g34-mw-guide425]] A depression in the building trade, fierce competition, duties on foreign slate in countries such as France and Switzerland, and the two world wars brought a long decline.[[cite:g34-mw-infoslate]]",
     ],
     cy=[
-        "Yn 1898 cyrhaeddodd diwydiant llechi Cymru ei anterth. Gwnaeth tua 17,000 o ddynion tua hanner miliwn tunnell o lechi’r flwyddyn honno, a thoeodd llechi gogledd-orllewin Cymru (Gwynedd) tua thraean o’r byd.[[cite:pd-nt-strike,pd-unesco]]",
+        "Yn 1898 cyrhaeddodd diwydiant llechi Cymru ei anterth. Gwnaeth tua 17,000 o ddynion tua hanner miliwn tunnell o lechi’r flwyddyn honno, a gwnaeth gogledd-orllewin Cymru (Gwynedd) tua thraean o holl lechi to’r byd.[[cite:pd-nt-strike,pd-unesco]]",
         "|| Blwyddyn | 1898",
         "|| Dynion wrth eu gwaith | Tua 17,000",
         "|| Llechi a wnaed | Tua hanner miliwn tunnell",

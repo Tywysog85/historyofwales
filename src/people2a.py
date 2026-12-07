@@ -241,7 +241,7 @@ PEOPLE = [
     "Folk memory made him something more: Twm Siôn Cati, the trickster of Ystrad Ffin who outwitted the rich and the sheriff’s men and hid in a cave on the hill of Dinas above the Tywi, still called Ogof Twm Siôn Cati. The stories were gathered into a novel in 1828 and are told to Welsh children still."],
    ["Ganed Thomas Jones ym Mhorth-y-ffynnon ger Tregaron a daeth yn herodr ac achyddwr uchel ei barch, yn llunio achau boneddigion Cymru, ac yn fardd.",
     "Gwnaeth cof gwerin ef yn fwy: Twm Siôn Cati, cnaf Ystrad Ffin a dwyllai’r cyfoethog a gwŷr y siryf ac a ymguddiai mewn ogof ar fryn Dinas uwchben y Tywi, a elwir yn Ogof Twm Siôn Cati o hyd. Casglwyd y straeon yn nofel yn 1828 ac fe’u hadroddir i blant Cymru o hyd."]),
- P("catrin-o-ferain", "tudor", "1534–1591", "Catrin of Berain", "Catrin o Ferain", "Mother of Wales", "Mam Cymru", "Katheryn_of_Berain", "rulers",
+ P("catrin-o-ferain", "tudor", "c. 1534–1591", "Catrin of Berain", "Catrin o Ferain", "Mother of Wales", "Mam Cymru", "Katheryn_of_Berain", "rulers",
    "Heiress of Berain in Denbighshire, married four times, whose children and grandchildren filled the great houses of north Wales. She was called Mam Cymru.",
    "Aeres Berain yn Sir Ddinbych, a briododd bedair gwaith, ac y llanwodd ei phlant a’i hwyrion blasau mawr y gogledd. Fe’i gelwid yn Fam Cymru.",
    ["Catrin was heiress of Berain near Llannefydd, and Welsh tradition held that she was a great-granddaughter of Henry VII. She married four times, into the Salusburys, the Clough family, the Wynns of Gwydir and the Thelwalls, and through her many children she became ancestor of half the gentry of north Wales.",

@@ -294,9 +294,19 @@ CITES["g08-coflein-newcastle"] = dict(short=("Coflein", "Coflein"), t="Newcastle
     url="https://coflein.gov.uk/en/site/93036/", lang="en")
 CITES["g08-visitbridgend"] = dict(short=("Visit Bridgend", "Croeso Pen-y-bont"), t="Bridgend",
     by=("Visit Bridgend, Bridgend County Borough Council", "Croeso Pen-y-bont, Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr"),
-    note=("Bridgend has been a market town since the sixteenth century; St John’s House is the oldest habitable building in the town, and Newcastle on its hill gives fine views over the town; the traditional Indoor Market keeps long-established family businesses.",
-          "Mae Pen-y-bont wedi bod yn dref farchnad ers yr unfed ganrif ar bymtheg; Tŷ Sant Ioan yw’r adeilad hynaf yn y dref y gellir byw ynddo, ac mae Newcastle ar ei fryn yn rhoi golygfeydd gwych dros y dref; mae busnesau teuluol hirsefydlog yn y Farchnad Dan Do draddodiadol."),
+    note=("Bridgend has been a market town since the sixteenth century; St John’s House is the oldest habitable building in the town, and Newcastle on its hill gives fine views over the town; the traditional Indoor Market was home to long-established family businesses.",
+          "Mae Pen-y-bont wedi bod yn dref farchnad ers yr unfed ganrif ar bymtheg; Tŷ Sant Ioan yw’r adeilad hynaf yn y dref y gellir byw ynddo, ac mae Newcastle ar ei fryn yn rhoi golygfeydd gwych dros y dref; bu busnesau teuluol hirsefydlog yn y Farchnad Dan Do draddodiadol."),
     url="https://www.visitbridgend.co.uk/market-town/bridgend/", lang="en")
+CITES["g08-bcbc-raac"] = dict(short=("Bridgend County Borough Council", "Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr"), t="RAAC issue forces immediate closure of Bridgend Indoor Market",
+    by=("Bridgend County Borough Council, news, 20 September 2023", "Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr, newyddion, 20 Medi 2023"),
+    note=("The Bridgend Indoor Market at the Rhiw Shopping Centre closed with immediate effect on 20 September 2023, after a specialist inspection found a possible problem with reinforced autoclaved aerated concrete (RAAC) in the roof.",
+          "Caeodd Marchnad Dan Do Pen-y-bont yng Nghanolfan Siopa’r Rhiw ar unwaith ar 20 Medi 2023, wedi i archwiliad arbenigol ganfod problem bosibl gyda choncrit RAAC yn y to."),
+    url="https://www.bridgend.gov.uk/news/raac-issue-forces-immediate-closure-of-bridgend-indoor-market/", lang="en")
+CITES["g08-bcbc-rhiw"] = dict(short=("Bridgend County Borough Council", "Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr"), t="Council purchases Rhiw Shopping Centre",
+    by=("Bridgend County Borough Council, news, 23 March 2026", "Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr, newyddion, 23 Mawrth 2026"),
+    note=("The council bought the Rhiw Shopping Centre for £5.37 million; RAAC had forced the closure of the indoor market hall in 2023, and the plans for the site include the potential for a new market.",
+          "Prynodd y cyngor Ganolfan Siopa’r Rhiw am £5.37 miliwn; roedd RAAC wedi gorfodi cau neuadd y farchnad dan do yn 2023, ac mae’r cynlluniau ar gyfer y safle’n cynnwys y posibilrwydd o farchnad newydd."),
+    url="https://www.bridgend.gov.uk/news/council-purchases-rhiw-shopping-centre-in-deal-that-promises-to-be-a-game-changer-for-the-future-of-bridgend-town-centre/", lang="en")
 CITES["g08-bcbc-walkway"] = dict(short=("Bridgend County Borough Council", "Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr"), t="River Ogmore Walkway & Bridge, Bridgend",
     by=("Bridgend County Borough Council (archived page, 2011)", "Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr (tudalen wedi’i harchifo, 2011)"),
     note=("The council won £2.5 million to build a new river walkway on the eastern bank of the Ogmore, running from the Old Stone Bridge to Water Street Bridge, as part of the regeneration of the town centre; completion was expected by December 2008.",
