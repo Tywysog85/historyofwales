@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Weaving more kinds of page** (7 Dec): `src/woven_*.py` WOVEN now takes place, legend, realm, book, mabinogion and text keys too (`five.woven(kind)`, replaced at the end of place_long, legend_rich (hEn only), realm_rich (ADD only), oldbooks, mabinogi_tales, welshtexts (companion part before the old text only)). `tools/page_lines.py <kind> <key>` prints each kind's weavable part; target words = part + (2,420 − built page words).
 - **Top-ups on woven or already-grown pages** (7 Dec): `five.adds()` drops ADD for keys in `five.WOVEN`: set new paragraphs into the woven list instead (Gerald's journey, woven_g2a.py). A long read already grown in a `story_ten_*.py` can't take a second ADD key: add lines to that entry's lists (story_ten_bkf.py). Several `five_*` files with the same plain key append, not overwrite.
 - **Weekly discoveries check** (7 Dec 2026, Mondays ~9 AM UK, scheduled task): museum.wales/news, cadw.gov.wales/about-us/news, nation.cymru, heritagedaily.com, Daily Post, university news; rcahmw.gov.uk, heneb.org.uk, library.wales and bbc.co.uk block fetches (use search snippets or the PC browser). Grep `src/` with Python `re` (ugrep chokes on `.{0,N}` with Cymraeg text). Log items in shared `discoveries/log.md`; Ifan approves before writing.
 - **Poet still in copyright (7 Dec 2026, Guto'r Glyn):** a `pp_` page with `poems=[]` plus factEn/factCy and noteEn/noteCy; quote ≤4 lines a poem with my own English and link the poem (`gutorglyn.net/gutorglyn/poem/?poem-selection=NNN`). Add whole poems only after the Centre's written yes.
