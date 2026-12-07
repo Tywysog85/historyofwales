@@ -1289,15 +1289,28 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* ---------- Quiz ---------- */
   var Q = null;
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* three wrong answers whose visible names differ from the right one and from each other, in English and in Cymraeg,
+     so two buttons never both say "William Jones" (outside review, 7 Dec 2026, item 3) */
+  function distinct(first, pool, names) {
+    var seen = {}, out = [];
+    function key(x) { return names(x).map(function (n) { return String(n || "").trim().toLowerCase(); }); }
+    function clash(x) { return key(x).some(function (k) { return k && seen[k]; }); }
+    first.forEach(function (x) { key(x).forEach(function (k) { seen[k] = 1; }); });
+    for (var j = 0; j < pool.length && out.length < 3; j++) {
+      if (clash(pool[j])) continue;
+      out.push(pool[j]); key(pool[j]).forEach(function (k) { seen[k] = 1; });
+    }
+    return out;
+  }
   function newQuiz() {
     var qs = [], evs = shuffle(EVENTS.map(function (e, i) { return i; }).filter(function (i) { return EVENTS[i][E_Y] > 0; })).slice(0, 7);
     evs.forEach(function (i) {
-      var e = EVENTS[i], wrong = shuffle(EVENTS.filter(function (x) { return x[E_Y] > 0 && Math.abs(x[E_Y] - e[E_Y]) > 15; })).slice(0, 3);
+      var e = EVENTS[i], wrong = distinct([e], shuffle(EVENTS.filter(function (x) { return x[E_Y] > 0 && Math.abs(x[E_Y] - e[E_Y]) > 15; })), function (x) { return [yearLabel(x)]; });
       var opts = shuffle([e].concat(wrong));
       qs.push({ k: "date", ev: i, opts: opts.map(function (x) { return EVENTS.indexOf(x); }), ans: opts.indexOf(e) });
     });
     shuffle(PEOPLE.map(function (p, i) { return i; })).slice(0, 3).forEach(function (pi) {
-      var wrong = shuffle(PEOPLE.map(function (p, i) { return i; }).filter(function (i) { return i !== pi; })).slice(0, 3), opts = shuffle([pi].concat(wrong));
+      var wrong = distinct([pi], shuffle(PEOPLE.map(function (p, i) { return i; }).filter(function (i) { return i !== pi; })), function (i) { return [PEOPLE[i][3], PEOPLE[i][4]]; }), opts = shuffle([pi].concat(wrong));
       qs.push({ k: "who", p: pi, opts: opts, ans: opts.indexOf(pi) });
     });
     Q = { qs: shuffle(qs), i: 0, score: 0, picked: -1 };

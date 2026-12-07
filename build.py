@@ -1525,6 +1525,9 @@ def date_cy(d):
     # "12th–13th century" -> "y 12fed–13eg ganrif"
     t = re.sub(r"\b(?:the )?(\d+)(?:st|nd|rd|th)–(\d+)(?:st|nd|rd|th) century\b",
                lambda m: f"y {CENTURY_CY.get(int(m.group(1)), m.group(1))}–{CENTURY_CY.get(int(m.group(2)), m.group(2))} ganrif", d)
+    # "late 5th to early 6th century" -> "diwedd y 5ed ganrif – dechrau’r 6ed ganrif" (outside review, 7 Dec 2026, item 6)
+    t = re.sub(r"\b(early |mid |late )?(\d+)(?:st|nd|rd|th) (?:to|–) (early |mid |late )?(\d+)(?:st|nd|rd|th) century\b",
+               lambda m: century(re.match(r"(.*?)(\d+)", (m.group(1) or "") + m.group(2))) + " – " + century(re.match(r"(.*?)(\d+)", (m.group(3) or "") + m.group(4))), t)
     t = re.sub(r"\b(?:the )?(early |mid |late )?(\d+)(?:st|nd|rd|th) century\b", century, t)  # "before the 11th century" -> "cyn yr 11eg ganrif"
     t = re.sub(r"\b(\d+0)s\b", r"\1au", t)  # 1580s -> 1580au
     for a, b in (("from ", "o "), ("rebuilt ", "ailgodwyd "), (" onwards", " ymlaen"), ("keep ", "gorthwr "), ("(stone tower)", "(tŵr carreg)"), ("by ", "erbyn ")):
