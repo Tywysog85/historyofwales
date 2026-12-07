@@ -1274,6 +1274,10 @@ PLACES = [
 ]
 
 PHOTOS = {
+    "caer-castell": ("Up Rumney Hill, Rumney, Cardiff - geograph.org.uk - 5462560.jpg", "Rumney Hill, where Caer Castell stands above the Rhymni",
+                     "Bryn Tredelerch, lle saif Caer Castell uwchben afon Rhymni", "Jaggery, CC BY-SA 2.0"),
+    "castell-caer-wedros": ("Lane down to Llwyndafydd - geograph.org.uk - 1809935.jpg", "The lane down to Llwyndafydd, near Castell Caer Wedros",
+                            "Y lôn i lawr i Lwyndafydd, ger Castell Caer Wedros", "Anthony Parkes, CC BY-SA 2.0"),
     "caerleon-castle": ("Hanbury Tower, Caerleon - geograph.org.uk - 6142859.jpg",
                         "The round tower of Caerleon Castle by the Hanbury Arms", "Tŵr crwn Castell Caerllion ger yr Hanbury Arms", "Chris Andrews, CC BY-SA 2.0"),
     "castell-arnallt": ("Site of Castle Arnold - geograph.org.uk - 1288672.jpg",
