@@ -262,7 +262,7 @@ PAGES["myrddin-wyllt"] = dict(pEn=[
 ], people=["myrddin", "elis-gruffydd", "gwenddolau", "rhydderch-hael"], links=[("person-myrddin.html", "Myrddin", "Myrddin"), ("texts.html#poems-myrddin", "Every poem of Myrddin", "Pob cerdd gan Fyrddin"), ("event-the-battle-of-arfderydd.html", "The battle of Arfderydd", "Brwydr Arfderydd")])
 
 PAGES["huail"] = dict(pEn=[
-    "|| Written | about 1530–1550, in the chronicle of Elis Gruffydd",
+    "|| Written | about 1530–1552, in the chronicle of Elis Gruffydd",
     "|| Places | Edeirnion, and Ruthin, where Maen Huail stands in the square",
     "|| People | Huail son of Caw, his brother Gildas, Arthur",
     "Huail son of Caw was one of the many sons of Caw of Prydyn, and the brother of Saint Gildas. Culhwch and Olwen names him among the men of Arthur’s court, one who ‘never yet made a request at the hand of any lord’, and the triads count him among the three battle-crowned men of the Island of Britain.[[cite:g83-lbs-gildas-huail,g45-lbs-caw,g83-culhwch-huail,wt-mj-pen54]] The Life of Gildas written by Caradog of Llancarfan writes that he was a bold warrior who raided Arthur’s lands from the North, and that Arthur pursued him and killed him.[[cite:g83-lbs-gildas-huail,pm-caradog-dwb]]",
@@ -272,7 +272,7 @@ PAGES["huail"] = dict(pEn=[
     "## Gildas and Arthur",
     "Gerald of Wales gives the tale its ending: when Gildas heard of his brother’s death, he threw into the sea the books he had written in praise of Arthur, and that, said Gerald, is why Gildas never names Arthur in his writing. Others tell it more kindly: churchmen made peace between them, Arthur gave lands to the family of Caw as a blood fine, and Gildas gave him the kiss of peace.[[cite:g83-lbs-gildas-huail]]",
 ], pCy=[
-    "|| Ysgrifennwyd | tua 1530–1550, yng nghronicl Elis Gruffydd",
+    "|| Ysgrifennwyd | tua 1530–1552, yng nghronicl Elis Gruffydd",
     "|| Lleoedd | Edeirnion, a Rhuthun, lle mae Maen Huail yn y sgwâr",
     "|| Pobl | Huail fab Caw, ei frawd Gildas, Arthur",
     "Roedd Huail fab Caw yn un o feibion niferus Caw o Brydyn, ac yn frawd i Sant Gildas. Mae Culhwch ac Olwen yn ei enwi ymhlith gwŷr llys Arthur, un ‘na ofynnodd erioed ddim ar law arglwydd’, ac mae’r trioedd yn ei gyfrif ymhlith tri thaleithiog cad Ynys Prydain.[[cite:g83-lbs-gildas-huail,g45-lbs-caw,g83-culhwch-huail,wt-mj-pen54]] Dywed Buchedd Gildas, a ysgrifennwyd gan Garadog o Lancarfan, ei fod yn rhyfelwr eofn a anrheithiai diroedd Arthur o’r Gogledd, ac i Arthur ei ymlid a’i ladd.[[cite:g83-lbs-gildas-huail,pm-caradog-dwb]]",

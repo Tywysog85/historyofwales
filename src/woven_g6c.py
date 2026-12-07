@@ -461,7 +461,7 @@ WOVEN["event:Rome lets go"] = dict(en=[
 ])
 
 WOVEN["event:Tewdrig at Tintern"] = dict(en=[
-    "Tewdrig, king of Morgannwg, had given up his crown to his son Meurig and gone to live as a hermit at Tintern. When the Saxons came, he left his prayers and led his people once more. They won the day, but Tewdrig was mortally wounded.[[cite:g38-bg-tewdrig,g29-liber-tewdrig]]",
+    "Tewdrig, king of Glywysing, the land later called Morgannwg, had given up his crown to his son Meurig and gone to live as a hermit at Tintern. When the Saxons came, he left his prayers and led his people once more. They won the day, but Tewdrig was mortally wounded.[[cite:g38-bg-tewdrig,g29-liber-tewdrig]]",
     "|| When | The late 500s or early 600s; the timeline puts it at 630",
     "|| Where | Rhyd Tyndyrn, the ford at Tintern; Mathern",
     "|| Feast day | 1 April",
@@ -508,7 +508,7 @@ WOVEN["event:Tewdrig at Tintern"] = dict(en=[
     "The vicar of those years, the Rev. Watkin Davies, who served the parish from 1879 to 1923, gave the church its carved reredos and east window in 1914. Next door, the palace was sold in 1889 and bought in 1894 by H. Avray Tipping, who restored it with the Chepstow architect Eric Francis and made it his home until 1912. In 1957 it passed to Richard Thomas and Baldwins, the steelmakers of Llanwern.[[cite:g6c7-cadw-mathernchurch,g6c7-cadw-matherpalace]]",
     "Tewdrig is honoured as a king, martyr and saint, and Mathern church is dedicated to him still. Cadw lists it at Grade I, both as a fine medieval church and for its bond with the bishops of Llandaff and their palace, the bond that began when a dying king came to rest by a clear spring near the Severn.[[cite:g38-bg-tewdrig,g4a-lbs-tewdrig,g6c7-cadw-mathernchurch]]",
 ], cy=[
-    "Roedd Tewdrig, brenin Morgannwg, wedi rhoi ei goron i’w fab Meurig a mynd i fyw’n feudwy yn Nhyndyrn. Pan ddaeth y Saeson, gadawodd ei weddïau ac arwain ei bobl unwaith eto. Enillasant y dydd, ond clwyfwyd Tewdrig i farwolaeth.[[cite:g38-bg-tewdrig,g29-liber-tewdrig]]",
+    "Roedd Tewdrig, brenin Glywysing, y wlad a elwid wedyn yn Forgannwg, wedi rhoi ei goron i’w fab Meurig a mynd i fyw’n feudwy yn Nhyndyrn. Pan ddaeth y Saeson, gadawodd ei weddïau ac arwain ei bobl unwaith eto. Enillasant y dydd, ond clwyfwyd Tewdrig i farwolaeth.[[cite:g38-bg-tewdrig,g29-liber-tewdrig]]",
     "|| Pryd | Diwedd y 500au neu ddechrau’r 600au; mae’r llinell amser yn ei rhoi yn 630",
     "|| Ble | Rhyd Tyndyrn; Mathern",
     "|| Dydd gŵyl | 1 Ebrill",

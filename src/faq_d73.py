@@ -346,9 +346,9 @@ FAQ = {
     ],
     "event-the-four-branches-are-written.html": [
         ("Who wrote the Four Branches of the Mabinogi?",
-         "No name is written in the books. A Welsh writer whose name is not recorded shaped the Four Branches, the stories of Pwyll, Branwen, Manawydan and Math. In 2018 Andrew Breeze placed them in the 1120s or early 1130s, and they certainly come from before the fall of Gwynedd in 1282.",
+         "No name is written in the books. A Welsh writer whose name is not recorded shaped the Four Branches, the stories of Pwyll, Branwen, Manawydan and Math, about 1090, at the end of the eleventh century. In 2018 Andrew Breeze placed them a little later, in the 1120s or early 1130s.",
          "Pwy a ysgrifennodd Bedair Cainc y Mabinogi?",
-         "Nid oes enw wedi’i ysgrifennu yn y llyfrau. Awdur o Gymro nad yw ei enw wedi’i gofnodi a luniodd y Pedair Cainc, straeon Pwyll, Branwen, Manawydan a Math. Yn 2018 gosododd Andrew Breeze hwy yn yr 1120au neu ddechrau’r 1130au, ac maent yn sicr yn hŷn na chwymp Gwynedd yn 1282."),
+         "Nid oes enw wedi’i ysgrifennu yn y llyfrau. Awdur o Gymro nad yw ei enw wedi’i gofnodi a luniodd y Pedair Cainc, straeon Pwyll, Branwen, Manawydan a Math, tua 1090, ar ddiwedd yr unfed ganrif ar ddeg. Yn 2018 gosododd Andrew Breeze hwy ychydig yn ddiweddarach, yn yr 1120au neu ddechrau’r 1130au."),
         ("Where does the name Mabinogi come from?",
          "The name comes from the stories themselves: the second, third and fourth branches each end with the words ‘thus ends this portion of the Mabinogi’. Each branch is its own story, but one hero, Pryderi, appears in all four. The Mabinogion was the name Lady Charlotte Guest gave to her translation of these and other stories.",
          "O ble y daw’r enw Mabinogi?",
@@ -526,9 +526,9 @@ FAQ = {
     ],
     "event-the-tywyn-stone.html": [
         ("What is the Tywyn stone?",
-         "It is a tall, slender pillar of stone in St Cadfan’s Church at Tywyn, in Meirionnydd, carved with words in Old Cymraeg. Its four inscriptions are the earliest known written Cymraeg. It is still called Carreg Cadfan, the Cadfan Stone, after the saint who founded the church, and though tall it is only 21 to 25 centimetres wide.",
+         "It is a tall, slender pillar of stone in St Cadfan’s Church at Tywyn, in Meirionnydd, carved with words in Old Cymraeg. Its four inscriptions are the earliest known written Cymraeg. It is still called Carreg Cadfan, the Cadfan Stone, after the saint who founded the church, and though it stands 172 centimetres high it is only 21 to 25 centimetres wide.",
          "Beth yw carreg Tywyn?",
-         "Piler carreg tal a main ydyw yn Eglwys Sant Cadfan yn Nhywyn, Meirionnydd, wedi’i gerfio â geiriau mewn Hen Gymraeg. Ei phedwar arysgrif yw’r Gymraeg ysgrifenedig gynharaf y gwyddys amdani. Fe’i gelwir o hyd yn Garreg Cadfan, ar ôl y sant a sefydlodd yr eglwys, ac er ei bod yn dal, nid yw ond 21 i 25 centimetr o led."),
+         "Piler carreg tal a main ydyw yn Eglwys Sant Cadfan yn Nhywyn, Meirionnydd, wedi’i gerfio â geiriau mewn Hen Gymraeg. Ei phedwar arysgrif yw’r Gymraeg ysgrifenedig gynharaf y gwyddys amdani. Fe’i gelwir o hyd yn Garreg Cadfan, ar ôl y sant a sefydlodd yr eglwys, ac er ei bod yn 172 centimetr o uchder, nid yw ond 21 i 25 centimetr o led."),
         ("What do the words on the Tywyn stone say?",
          "Its words name Tengrumui, wife of Adgan, and Cun, wife of Celen, and close with a line of Old Cymraeg poetry, ‘tricet nitanam’, ‘the grief-loss remains’. One account asks whether Cymraeg was chosen because those it remembers were women, at a time when stone memorials were cut almost always in Latin.",
          "Beth y mae’r geiriau ar garreg Tywyn yn ei ddweud?",
