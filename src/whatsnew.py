@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Princes of Powys, Pencader and Narberth", "Tywysogion Powys, Pencader ac Arberth",
+     "Owain Cyfeiliog and his son Gwenwynwyn, Gruffudd ap Llywelyn’s victory at Pencader and the Old Man of Pencader, Llywelyn the Great at Narberth, Arberth of the Mabinogi, the Earl of Pembroke and Llanelli’s Stepney spare wheel.",
+     "Owain Cyfeiliog a’i fab Gwenwynwyn, buddugoliaeth Gruffudd ap Llywelyn ym Mhencader a Hen Ŵr Pencader, Llywelyn Fawr yn Arberth, Arberth y Mabinogi, Iarll Penfro ac olwyn sbâr Stepney Llanelli.",
+     "person-owain-cyfeiliog.html"),
     ("2026-12-06", "Sycharth in 3D, Made New", "Sycharth mewn 3D o’r Newydd",
      "My 3D model of Owain Glyndŵr’s court at Sycharth, as Iolo Goch praised it about 1400, is renewed: curtained beds for the poets above the ground, nine halls facing three yards along a winding lane, wardrobes as full as the shops of Cheapside, and the deer behind an oak paling on its bank.",
      "Mae fy model 3D o lys Owain Glyndŵr yn Sycharth, fel y canodd Iolo Goch iddo tua 1400, wedi’i adnewyddu: gwelyau â llenni i’r beirdd uwchben y llawr, naw neuadd yn wynebu tri buarth ar hyd lôn droellog, cypyrddau dillad mor llawn â siopau Cheapside, a’r ceirw y tu ôl i balis derw ar ei glawdd.",
