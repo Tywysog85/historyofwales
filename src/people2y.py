@@ -1,0 +1,37 @@
+# More famous Welsh people, part Y (7 December 2026): four from the Dictionary of Welsh Biography, day 7 of the batch:
+# Lewis Edwards of Bala (1809–1887), Samuel Roberts, ‘S.R.’ of Llanbrynmair (1800–1885), the harpist John Thomas,
+# Pencerdd Gwalia (1826–1913), and the pianist Henry Brinley Richards (1819–1885). Their ten-minute pages are in
+# src/person_long_tudor_r.py. Same format and house voice as people2a.py (EDITORIAL.md: proud, nothing negative about
+# Welsh figures). Era "tudor" as the batch asks; ages12 moves each person to the age of their dates.
+from people2a import P
+
+PEOPLE = [
+ P("lewis-edwards", "tudor", "1809–1887", "Lewis Edwards", "Lewis Edwards", "Founder of Bala college and editor of Y Traethodydd", "Sefydlydd coleg y Bala a golygydd Y Traethodydd", "", "learning",
+   "The Cardiganshire farmer’s son who founded the college at Bala in 1837, led it for fifty years, began Y Traethodydd in 1845 and taught the Calvinistic Methodists, and all of Wales, the worth of a learned ministry and of education and culture.",
+   "Mab y fferm o Sir Aberteifi a sefydlodd y coleg yn y Bala yn 1837, a’i arwain am hanner can mlynedd, a gychwynnodd Y Traethodydd yn 1845, ac a ddysgodd i’r Methodistiaid Calfinaidd, ac i Gymru gyfan, werth gweinidogaeth ddysgedig a gwerth addysg a diwylliant.",
+   ["Lewis Edwards was born at Pwllcenawon, Pen-llwyn, in 1809, and studied at London and Edinburgh. In 1836 he married Jane Charles, granddaughter of Thomas Charles of Bala, and in 1837 he and David Charles III opened the school at Bala that became the college of the Calvinistic Methodists.",
+    "He edited Y Traethodydd from 1845, wrote Athrawiaeth yr Iawn and his literary and theological essays, and translated English hymns into Cymraeg. He died in 1887 and lies at Llanycil near Thomas Charles; his son Thomas Charles Edwards was the first principal at Aberystwyth."],
+   ["Ganed Lewis Edwards ym Mhwllcenawon, Pen-llwyn, yn 1809, ac astudiodd yn Llundain a Chaeredin. Yn 1836 priododd Jane Charles, wyres Thomas Charles o’r Bala, ac yn 1837 agorodd ef a David Charles III yr ysgol yn y Bala a ddaeth yn goleg y Methodistiaid Calfinaidd.",
+    "Golygodd Y Traethodydd o 1845, ysgrifennodd Athrawiaeth yr Iawn a’i draethodau llenyddol a diwinyddol, a chyfieithodd emynau Saesneg i’r Gymraeg. Bu farw yn 1887 ac mae’n gorwedd yn Llanycil ger Thomas Charles; ei fab Thomas Charles Edwards oedd prifathro cyntaf Aberystwyth."]),
+ P("samuel-roberts-sr", "tudor", "1800–1885", "Samuel Roberts (S.R.)", "Samuel Roberts (S.R.)", "Minister of Llanbrynmair, editor of Y Cronicl and reformer", "Gweinidog Llanbrynmair, golygydd Y Cronicl a diwygiwr", "", "politics",
+   "‘S.R.’, the minister of Hen Gapel, Llanbrynmair, whose monthly Y Cronicl made him the best-known champion of reform in Wales: peace, the freeing of the slaves, free trade, fair rents, votes for women and the penny post.",
+   "‘S.R.’, gweinidog yr Hen Gapel, Llanbrynmair, a’i gwnaed gan ei fisolyn Y Cronicl yn hyrwyddwr diwygio mwyaf adnabyddus Cymru: heddwch, rhyddhau’r caethion, masnach rydd, rhenti teg, pleidlais i ferched a’r llythyr ceiniog.",
+   ["Samuel Roberts was born at Llanbrynmair in 1800, the son of its Independent minister, and was ordained there beside his father in 1827. In 1843 he began Y Cronicl, which sold over a million copies in twelve years by his own count.",
+    "He worked for the Peace Society, wrote against slavery, argued for free trade, fair rents and votes for women, and was honoured by the government in 1883 as a pioneer of postal reform. After years in Tennessee he came home to Conwy, where he died in 1885."],
+   ["Ganed Samuel Roberts yn Llanbrynmair yn 1800, yn fab i’w gweinidog Annibynnol, ac fe’i hordeiniwyd yno wrth ochr ei dad yn 1827. Yn 1843 cychwynnodd Y Cronicl, a werthodd dros filiwn o gopïau mewn deuddeng mlynedd yn ôl ei gyfrif ei hun.",
+    "Gweithiodd dros y Gymdeithas Heddwch, ysgrifennodd yn erbyn caethwasiaeth, dadleuodd dros fasnach rydd, rhenti teg a phleidlais i ferched, ac fe’i hanrhydeddwyd gan y llywodraeth yn 1883 fel arloeswr diwygio’r post. Wedi blynyddoedd yn Tennessee daeth adref i Gonwy, lle bu farw yn 1885."]),
+ P("john-thomas-pencerdd-gwalia", "tudor", "1826–1913", "John Thomas (Pencerdd Gwalia)", "John Thomas (Pencerdd Gwalia)", "Harpist to Queen Victoria", "Telynor i’r Frenhines Victoria", "", "music",
+   "The harpist from Bridgend who won the triple harp at Abergavenny at twelve, played before the courts of Europe, was named Pencerdd Gwalia at Aberdare in 1861 and became harpist to Queen Victoria in 1871.",
+   "Y telynor o Ben-y-bont ar Ogwr a enillodd y delyn deires yn y Fenni yn ddeuddeg oed, a ganodd gerbron llysoedd Ewrop, a urddwyd yn Bencerdd Gwalia yn Aberdâr yn 1861 ac a ddaeth yn delynor i’r Frenhines Victoria yn 1871.",
+   ["John Thomas was born at Bridgend in 1826 and learned the harp from his father. He studied at the Royal Academy of Music from 1840, toured Europe from 1851, and was named Pencerdd Gwalia at the Aberdare eisteddfod of 1861.",
+    "In 1871 he became harpist to Queen Victoria and founded the London Welsh Choral Union. He published four volumes of Welsh airs and Songs of Wales (1874), and died in 1913; he lies in West Hampstead cemetery, London."],
+   ["Ganed John Thomas ym Mhen-y-bont ar Ogwr yn 1826 a dysgodd y delyn gan ei dad. Astudiodd yn y Royal Academy of Music o 1840, teithiodd Ewrop o 1851, ac urddwyd ef yn Bencerdd Gwalia yn eisteddfod Aberdâr 1861.",
+    "Yn 1871 daeth yn delynor i’r Frenhines Victoria a sefydlodd Undeb Corawl Cymry Llundain. Cyhoeddodd bedair cyfrol o alawon Cymreig a Songs of Wales (1874), a bu farw yn 1913; mae’n gorwedd ym mynwent West Hampstead, Llundain."]),
+ P("brinley-richards", "tudor", "1819–1885", "Brinley Richards", "Brinley Richards", "Pianist and composer of ‘God Bless the Prince of Wales’", "Pianydd a chyfansoddwr ‘Ar D’wysog Gwlad y Bryniau’", "", "music",
+   "The Carmarthen organist’s son who became the finest pianist in the land, came to know Chopin in Paris, rose to be a director of the Royal Academy of Music, and who gave Wales ‘God Bless the Prince of Wales’ and Songs of Wales.",
+   "Mab yr organydd o Gaerfyrddin a ddaeth yn bianydd gorau’r deyrnas, a ddaeth i adnabod Chopin ym Mharis, a gododd i fod yn gyfarwyddwr yr Academi Gerddorol Frenhinol, ac a roddodd i Gymru ‘Ar D’wysog Gwlad y Bryniau’ a Songs of Wales.",
+   ["Henry Brinley Richards was born at Carmarthen in 1819, the son of the organist of St Peter’s. A prize at the eisteddfod of 1834 for variations on ‘Llwyn Onn’ turned him from medicine to music, and he studied at the Royal Academy of Music and in Paris, where he came to know Chopin.",
+    "He wrote ‘God Bless the Prince of Wales’ in 1862, sung by thousands across Wales at the prince’s wedding in 1863, and published Songs of Wales in 1873. He died in 1885 and lies in Brompton cemetery, London."],
+   ["Ganed Henry Brinley Richards yng Nghaerfyrddin yn 1819, yn fab i organydd eglwys San Pedr. Trodd gwobr yn eisteddfod 1834 am amrywiadau ar ‘Llwyn Onn’ ef o feddygaeth at gerddoriaeth, ac astudiodd yn yr Academi Gerddorol Frenhinol ac ym Mharis, lle daeth i adnabod Chopin.",
+    "Ysgrifennodd ‘Ar D’wysog Gwlad y Bryniau’ yn 1862, a ganwyd gan filoedd drwy Gymru ar ddydd priodas y tywysog yn 1863, a chyhoeddodd Songs of Wales yn 1873. Bu farw yn 1885 ac mae’n gorwedd ym mynwent Brompton, Llundain."]),
+]

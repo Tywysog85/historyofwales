@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Eight New Lives and Four New Places", "Wyth Bywyd Newydd a Phedwar Lle Newydd",
+     "Angharad Llwyd, Sir John Guest, Benjamin Hall, John Dillwyn Llewelyn, Lewis Edwards, S.R. of Llanbrynmair, the harpist Pencerdd Gwalia and Brinley Richards, with Llancaiach Fawr, Tredegar House, the Welsh National War Memorial and the medieval hall of Penarth Fawr.",
+     "Angharad Llwyd, Syr John Guest, Benjamin Hall, John Dillwyn Llewelyn, Lewis Edwards, S.R. Llanbrynmair, y telynor Pencerdd Gwalia a Brinley Richards, gyda Llancaiach Fawr, Tŷ Tredegar, Cofeb Ryfel Genedlaethol Cymru a neuadd ganoloesol Penarth Fawr.",
+     "person-john-thomas-pencerdd-gwalia.html"),
     ("2026-12-07", "Twelve Pages Told in Full: Armes Prydein, the Vikings, a Prince Called Arthur and More", "Deuddeg Tudalen yn Llawn: Armes Prydein, y Llychlynwyr, Tywysog o’r Enw Arthur a Mwy",
      "Armes Prydein and the call to win back Britain; Rhodri Mawr against the Vikings and the fleet in the Severn; Cetill, Maes Cogwy, Caereinion and Cefnllys; Prince Arthur Tudor; the Llanelli railway strike; Cardiff becoming a city; the old county names; and Wales back at the World Cup.",
      "Armes Prydein a’r alwad i adennill Prydain; Rhodri Mawr yn erbyn y Llychlynwyr a’r llynges yn Hafren; Cetill, Maes Cogwy, Caereinion a Chefnllys; y Tywysog Arthur Tudur; streic y rheilffordd yn Llanelli; Caerdydd yn dod yn ddinas; hen enwau’r siroedd; a Chymru’n ôl yng Nghwpan y Byd.",
