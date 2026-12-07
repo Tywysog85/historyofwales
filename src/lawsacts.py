@@ -1,8 +1,8 @@
-# Law and union: from the Law of Hywel to the Laws in Wales Acts of 1536 and 1543: the long read
+# Law and union: from the Law of Hywel to the Laws in Wales Acts of 1535 and 1542: the long read
 # (story-laws-in-wales-acts.html, at /en/long-reads/laws-in-wales-acts and /cy/erthyglau/y-deddfau-uno: CY_NAMES in
 # src/routes.py), with its pictures, its before-and-after map (the Principality and the March about 1500, the thirteen
 # shires after 1543), its sources and its reading list. Ifan's two drafts (written with another AI tool) of 19 November
-# 2026, "The Tudor Settlement: the Laws in Wales Acts (1536 & 1543)" and "Law, Conquest and Union: from Cyfraith Hywel to
+# 2026, "The Tudor Settlement: the Laws in Wales Acts (1535 & 1542)" and "Law, Conquest and Union: from Cyfraith Hywel to
 # the Tudor Acts", made into one long read. The site already had the event pages "The Laws in Wales Acts", "The Court of
 # Great Sessions", "Statute of Rhuddlan", the big page on the Laws of Hywel Dda (laws.html) and the long read on Hywel
 # (story-hywel.html): they are linked, not repeated.
@@ -213,7 +213,7 @@ STORY = dict(id="laws-in-wales-acts", era="tudor", art="book", mins=11, figs=FIG
          ("event-the-welsh-bible.html", "William Morgan’s Welsh Bible, 1588", "Beibl Cymraeg William Morgan, 1588"),
          ("event-welsh-language-act-1993.html", "The Welsh Language Act 1993", "Deddf yr Iaith Gymraeg 1993"),
          ("person-john-price.html", "Sir John Price of Brecon", "Syr John Prys o Aberhonddu")],
-  en="Law and union: from the Law of Hywel to the Laws in Wales Acts of 1536 and 1543",
+  en="Law and union: from the Law of Hywel to the Laws in Wales Acts of 1535 and 1542",
   cy="Cyfraith ac uno: o Gyfraith Hywel i Ddeddfau Cyfreithiau yng Nghymru 1536 a 1543",
   sumEn="Six hundred years of Cyfraith Hywel, the law the Cymry made for themselves, and the two Acts under Henry VIII that swept it away and shut Cymraeg out of the courts, while drawing the thirteen shires and giving Wales its members of Parliament and its own Great Sessions. The Cymry kept their language, and Parliament itself ordered the Bible in Cymraeg.",
   sumCy="Chwe chan mlynedd o Gyfraith Hywel, y gyfraith a wnaeth y Cymry iddynt eu hunain, a’r ddwy Ddeddf dan Harri VIII a’i hysgubodd ymaith ac a gaeodd y Gymraeg allan o’r llysoedd, gan lunio’r tair sir ar ddeg a rhoi i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun. Cadwodd y Cymry eu hiaith, a gorchmynnodd y Senedd ei hun y Beibl yn Gymraeg.",
@@ -235,7 +235,7 @@ CITES = dict([
          "Two Acts of Parliament, of 1536 and 1542/3, by which Wales was declared ‘incorporated, united and annexed’ to the English realm; the second Act added further details.",
          "Dwy Ddeddf Seneddol, 1536 a 1542/3, y datganwyd drwyddynt fod Cymru wedi ei ‘hymgorffori, ei huno a’i chysylltu’ â theyrnas Lloegr; ychwanegodd yr ail Ddeddf ragor o fanylion.",
          url="https://www.oxfordreference.com/display/10.1093/oi/authority.20110803110707792"),
-    _src("lw-wjec-acts", "WJEC", "CBAC", "The Acts of Union 1536 and 1543 (teaching resource 1.3.5)", "WJEC / CBAC, Wales history resources", "CBAC, adnoddau hanes Cymru",
+    _src("lw-wjec-acts", "WJEC", "CBAC", "The Acts of Union 1535 and 1542 (teaching resource 1.3.5)", "WJEC / CBAC, Wales history resources", "CBAC, adnoddau hanes Cymru",
          "A resource for schools on the Acts: Wales given shires, justices of the peace and members of Parliament; in 1542, 27 people from Wales were elected to the House of Commons, most elections being uncontested.",
          "Adnodd i ysgolion am y Deddfau: rhoi siroedd, ynadon heddwch ac aelodau seneddol i Gymru; yn 1542 etholwyd 27 o bobl o Gymru i Dŷ’r Cyffredin, a’r rhan fwyaf o’r etholiadau heb gystadleuaeth.",
          url="https://resource.download.wjec.co.uk/vtc/2023-24/mfw/mfw23-24_8-28/pdf/en/1.3.5-the-acts-of-union-1536-and-1543.pdf"),

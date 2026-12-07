@@ -461,9 +461,9 @@ FAQ = {
     ],
     "story-laws-in-wales-acts.html": [
         ("What were the Laws in Wales Acts?",
-         "The Laws in Wales Acts of 1536 and 1543, under Henry VIII, made one law for the whole of Wales, drew the thirteen shires that lasted until 1974 and gave Wales members in Parliament for the first time. The price was high: the Law of Hywel was swept away.",
+         "The Laws in Wales Acts of 1535 and 1542, under Henry VIII, made one law for the whole of Wales, drew the thirteen shires that lasted until 1974 and gave Wales members in Parliament for the first time. The price was high: the Law of Hywel was swept away.",
          "Beth oedd y Deddfau Cyfreithiau yng Nghymru?",
-         "Gwnaeth y Deddfau Cyfreithiau yng Nghymru 1536 a 1543, dan Harri VIII, un gyfraith i Gymru gyfan, gan lunio’r tair sir ar ddeg a barhaodd hyd 1974 a rhoi aelodau seneddol i Gymru am y tro cyntaf. Roedd y pris yn uchel: ysgubwyd Cyfraith Hywel ymaith."),
+         "Gwnaeth y Deddfau Cyfreithiau yng Nghymru 1535 a 1542, dan Harri VIII, un gyfraith i Gymru gyfan, gan lunio’r tair sir ar ddeg a barhaodd hyd 1974 a rhoi aelodau seneddol i Gymru am y tro cyntaf. Roedd y pris yn uchel: ysgubwyd Cyfraith Hywel ymaith."),
         ("What did the 1536 Act mean for Cymraeg?",
          "The Act of 1536 shut every man who spoke only Cymraeg out of office in his own country, and the courts were held in English. Yet the people went on speaking Cymraeg, and when they came before the Great Sessions they spoke it there, with interpreters between them and the judge.",
          "Beth oedd ystyr Deddf 1536 i’r Gymraeg?",
