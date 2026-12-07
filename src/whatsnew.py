@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Eight More Told in Full: Fishguard 1797, the Dream of Rhonabwy, Neath Abbey and Huail", "Wyth Arall yn Llawn: Abergwaun 1797, Breuddwyd Rhonabwy, Abaty Nedd a Huail",
+     "Fishguard and the Black Legion of 1797; the Dream of Rhonabwy and Madog’s Powys; Neath Abbey, fairest abbey of Wales; Greenfield and the well of Gwenfrewi; Huail son of Caw; the poets’ book Peniarth 54; the old verses on the months of the year; and Llansanffraid Glan Conwy.",
+     "Abergwaun a’r Lleng Ddu yn 1797; Breuddwyd Rhonabwy a Phowys Madog; Abaty Nedd, tecaf abaty Cymru; Maes-glas a ffynnon Gwenfrewi; Huail fab Caw; llyfr y beirdd Peniarth 54; englynion y misoedd; a Llansanffraid Glan Conwy.",
+     "place-fishguard.html"),
     ("2026-12-07", "Eight More Told in Full: Pwyll, Blodeuwedd, Peredur and the Brut y Tywysogion", "Wyth Arall yn Llawn: Pwyll, Blodeuwedd, Peredur a Brut y Tywysogion",
      "Pwyll and the kings of Dyfed; Blodeuwedd and Tomen y Mur; Peredur son of Efrog; the old kingdom of Elfed; the Brut y Tywysogion and Peniarth MS 16; Tysilio’s Meifod, mother church of Powys; and the seaside town of Rhyl.",
      "Pwyll a brenhinoedd Dyfed; Blodeuwedd a Thomen y Mur; Peredur fab Efrog; hen deyrnas Elfed; Brut y Tywysogion a Llawysgrif Peniarth 16; Meifod Tysilio, mam-eglwys Powys; a thref glan môr y Rhyl.",
