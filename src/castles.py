@@ -441,7 +441,14 @@ add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "
 add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "", ["place-usk-castle.html"])
 add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
-    "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.")
+    "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.",
+    ["place-newport-castle-gwent.html", "town-newport.html"])
+add("Q17741280", "norman", "The St Maur (Seymour) family", "Teulu St Maur (Seymour)", "by 1129",
+    "The cradle of the Seymours, a small keep and hall that came through the Civil War.",
+    "Crud y Seymouriaid, gorthwr a neuadd fach a ddaeth trwy’r Rhyfel Cartref.", ["place-penhow-castle.html"])
+add("Q7595410", "norman", "The St Quintin family; Gilbert de Clare", "Teulu St Quintin; Gilbert de Clare", "12th century; c. 1312",
+    "Gilbert de Clare began its great gatehouse before he fell at Bannockburn in 1314.",
+    "Dechreuodd Gilbert de Clare ei borthdy mawr cyn iddo syrthio yn Bannockburn yn 1314.", ["place-st-quintins-castle.html", "town-cowbridge.html"])
 add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "Y Normaniaid; fe’i daliwyd gan arglwyddi Cymreig Caerllion", "1080s",
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
@@ -538,7 +545,8 @@ add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, 
 add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
     "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.", ["place-oxwich-castle.html"])
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
-    "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.")
+    "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
+    ["place-weobley-castle.html", "person-rhys-ap-thomas.html"])
 add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
 add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
 
