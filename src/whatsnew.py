@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: Tryweryn, Twm Siôn Cati, Owain Cyfeiliog and Grace Williams", "Deuddeg Arall yn Llawn: Tryweryn, Twm Siôn Cati, Owain Cyfeiliog a Grace Williams",
+     "The drowning of Capel Celyn at Tryweryn; Twm Siôn Cati of Tregaron; Owain Cyfeiliog, the poet prince of Powys, and his son Gwenwynwyn; the bards Talhaearn and Tudur Aled; Dyfnwal Hen of the Old North and Owain ap Beli of Strathclyde; Saint Euddogwy of Llandaff; the composer Grace Williams; the physicist Evan James Williams; and Ernest Jones of Gower, Freud’s friend.",
+     "Boddi Capel Celyn yn Nhryweryn; Twm Siôn Cati o Dregaron; Owain Cyfeiliog, tywysog-fardd Powys, a’i fab Gwenwynwyn; y beirdd Talhaearn a Thudur Aled; Dyfnwal Hen o’r Hen Ogledd ac Owain ap Beli o Ystrad Clud; Sant Euddogwy o Landaf; y cyfansoddwr Grace Williams; y ffisegydd Evan James Williams; ac Ernest Jones o Benrhyn Gŵyr, cyfaill Freud.",
+     "event-tryweryn.html"),
     ("2026-12-07", "Twelve more saints of Wales told in full, and seven new", "Deuddeg sant arall wedi’u hadrodd yn llawn, a saith newydd",
      "Twelve more saint pages grown in English and Cymraeg: Custennin of Cornwall, Tyrnog, Iestyn son of Geraint, Cynog son of Brychan, Peris of Llanberis and his well, Helig of the drowned land, the seven saints of Dyfrwyr, Gwytherin, Ieuan Gwas Padrig, Ilar, Isho of Patrishow and Canna; and seven new saints, Lluan, Ceneu of Llangenny, Cedwyn of Llangedwyn, Gwenasedd, Llwyddog, Llŷr Merini and Erfyl of Llanerfyl.",
      "Deuddeg tudalen sant arall wedi tyfu yn Saesneg a Chymraeg: Custennin Gorneu, Tyrnog, Iestyn fab Geraint, Cynog fab Brychan, Peris Llanberis a’i ffynnon, Helig y tir a foddwyd, saith sant Dyfrwyr, Gwytherin, Ieuan Gwas Padrig, Ilar, Isho Patrisio a Channa; a saith sant newydd, Lluan, Ceneu Llangenau, Cedwyn Llangedwyn, Gwenasedd, Llwyddog, Llŷr Merini ac Erfyl Llanerfyl.",
