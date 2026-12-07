@@ -1,0 +1,67 @@
+"""The poems of the Welsh poets after 1282, a page for each group of poems (Ifan, 2 December 2026: "All the poems written
+by Welsh poets" should be on the site; plan approved the same day, begun 7 December 2026 with the poets of 1350 to 1600).
+
+Each page is one file in src/poets_poems/ (pp_<id>.py) holding a dict P:
+  id            the page is text-<id>.html
+  poet          the poet's person slug (person-<poet>.html); people: more person slugs
+  poetName      e.g. "Iolo Goch"; poetEn, poetCy: the fact-box line, e.g. "Iolo Goch, of Lleweni in the Vale of Clwyd"
+  en, cy        page titles; they must hold the poet's name (src/poet_poems.py finds the poet's poems by it)
+  date, dateCy  e.g. "Made between 1380 and 1400"
+  era           an era id of the texts list ("glyndwr", "tudor" ...)
+  sumEn, sumCy  one-sentence summary for the lists
+  pic           a picture key ("p:<person>", "g:<gallery id>" ...), as on the other text pages
+  kept          (en, cy): where the poems are kept and printed
+  guideEn/Cy    the guide: "## heading" lines, paragraphs and "!!POEM1", "!!POEM2" ... where each whole poem goes.
+                English and Cymraeg must have the same number of entries. At least 2,200 English words (a 10-minute read).
+  poems         list of dict(en, cy titles, welsh=[lines, "" between verses], english=[lines], where=(en, cy) the edition,
+                number and pages, url=the scan). The English is my own unless "old": True (an English printed before 1925).
+  links         [(page, en, cy)]; refs: reading items like refs.P/refs.B tuples; cites: CITES entries for [[cite:key]]
+The Welsh is printed in the spelling of the old edition it comes from, mending only certain scan slips.
+"""
+import glob
+import importlib.util
+import os
+
+from poembox import full
+
+_MINE = ("The whole poem: the Welsh, then my English translation", "Y gerdd gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg")
+_NOTE = ("The Welsh of each poem is printed as it stands in the old edition named under it, in that book’s own spelling, "
+         "mending only plain slips of the scan. Unless the box says otherwise, no English translation of these poems was "
+         "printed before 1925, so the English beside the Welsh is my own: plain and close to the words, and in the hardest "
+         "lines a careful best reading.",
+         "Argreffir Cymraeg pob cerdd fel y mae yn yr hen argraffiad a enwir dani, yn orgraff y llyfr hwnnw, gan drwsio dim "
+         "ond gwallau amlwg y sgan. Oni ddywed y blwch yn wahanol, ni argraffwyd cyfieithiad Saesneg o’r cerddi hyn cyn 1925, "
+         "felly fy nghyfieithiad i yw’r Saesneg wrth ochr y Gymraeg: plaen ac agos at y geiriau, ac yn y llinellau anoddaf y "
+         "darlleniad gorau y gallaf ei roi.")
+
+FIGS, TEXTS, PAGES, REFS, CITES, POEMS, ITEMS = {}, [], {}, {}, {}, {}, []
+_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "poets_poems")
+for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
+    _spec = importlib.util.spec_from_file_location(os.path.basename(_f)[:-3], _f)
+    _mod = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    p = _mod.P
+    _id = p["id"]
+    POEMS[_id] = p
+    CITES.update(p.get("cites", {}))
+    figs = {}
+    for n, q in enumerate(p["poems"], 1):
+        fig = f"pp-{_id}-{n}"
+        kw = {} if q.get("old") else {"key": _MINE}
+        FIGS[fig] = full((q["en"], q["cy"]), q["welsh"], q["english"], q["where"], q.get("url", ""), **kw)
+        figs[f"!!POEM{n}"] = f"!! {fig}"
+    for g in ("guideEn", "guideCy"):
+        missing = [k for k in figs if k not in p[g]]
+        assert not missing, f"welshtexts_pp: {_id} {g} has no place for {missing}"
+    assert len(p["guideEn"]) == len(p["guideCy"]), f"welshtexts_pp: {_id} has different numbers of English and Welsh paragraphs"
+    TEXTS.append(dict(id=_id, en=p["en"], cy=p["cy"], date=p["date"], dateCy=p["dateCy"], era=p.get("era", "glyndwr"),
+                      sumEn=p["sumEn"], sumCy=p["sumCy"], kept=p["kept"], pic=p["pic"]))
+    nl = sum(1 for q in p["poems"] for x in q["welsh"] if x)
+    pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in Welsh"]
+    pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {len(p['poems'])} o gerddi, {nl} o linellau yn Gymraeg"]
+    PAGES[_id] = dict(pEn=pen + [figs.get(x, x) for x in p["guideEn"]] + ["## The text on this page", _NOTE[0]],
+                      pCy=pcy + [figs.get(x, x) for x in p["guideCy"]] + ["## Y testun ar y dudalen hon", _NOTE[1]],
+                      people=[p["poet"]] + p.get("people", []),
+                      links=[(f"person-{p['poet']}.html", p["poetName"], p["poetName"])] + p.get("links", []))
+    REFS[f"text-{_id}"] = dict(dwb=[p["poet"]] + p.get("dwb", []), items=p.get("refs", []))
+    ITEMS.append((p["en"], p["cy"], f"text-{_id}"))

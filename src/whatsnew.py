@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Fourteen Pages of Poems by Iolo Goch, Lewys Glyn Cothi, Tudur Aled and Dafydd Nanmor", "Pedair Tudalen ar Ddeg o Gerddi Iolo Goch, Lewys Glyn Cothi, Tudur Aled a Dafydd Nanmor",
+     "Fifty-five whole poems of the Poets of the Nobility, each in Cymraeg with my English beside it and a guide: Iolo Goch for Owain Glyndŵr and the Tudors of Penmynydd, Lewys Glyn Cothi for Jasper Tudor and King Henry, and Tudur Aled and Dafydd Nanmor for the great houses of the north and west.",
+     "Pum deg pump o gerddi cyfan Beirdd yr Uchelwyr, pob un yn Gymraeg gyda fy Saesneg wrth ei hochr ac arweiniad: Iolo Goch i Owain Glyndŵr a Thuduriaid Penmynydd, Lewys Glyn Cothi i Siasbar Tudur a’r Brenin Harri, a Thudur Aled a Dafydd Nanmor i dai mawr y gogledd a’r gorllewin.",
+     "text-iolo-goch-owain-tudur.html"),
     ("2026-12-06", "Sycharth in 3D, Made New", "Sycharth mewn 3D o’r Newydd",
      "My 3D model of Owain Glyndŵr’s court at Sycharth, as Iolo Goch praised it about 1400, is renewed: curtained beds for the poets above the ground, nine halls facing three yards along a winding lane, wardrobes as full as the shops of Cheapside, and the deer behind an oak paling on its bank.",
      "Mae fy model 3D o lys Owain Glyndŵr yn Sycharth, fel y canodd Iolo Goch iddo tua 1400, wedi’i adnewyddu: gwelyau â llenni i’r beirdd uwchben y llawr, naw neuadd yn wynebu tri buarth ar hyd lôn droellog, cypyrddau dillad mor llawn â siopau Cheapside, a’r ceirw y tu ôl i balis derw ar ei glawdd.",
