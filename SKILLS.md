@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Cadw reports when Cadw/Coflein are blocked** (7 Dec): full listed-building reports load from `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`. Note: `tools/page_lines.py` overwrites `/tmp/page_<kind>_*.json` with the woven text once a WOVEN entry exists, so keep the originals before weaving.
 - **Cadw report ids (7 Dec 2026):** the scheduled-monument report (`.../reports/sam/FullReport?lang=en&id=`) wants the numeric RecordNumber (from `tools/data/sites_cadw.json`), not the SAM code (500 error); listed-building ids are on Wikidata as P1459. **Small Commons originals:** fetch_photos asks width 1280/960, which 429s forever on files narrower than that; check `iiprop=size` and fetch with a smaller width (e.g. 500) by patching `F.get`.
 - **Long-page loaders stop at a fixed letter (7 Dec 2026, Dictionary day 7):** `src/person_long.py` and `src/place_long.py` only import suffixes in their tuple; both now run to `_z`. A new `person_long_<age>_<x>.py` past that list is silently ignored.
 - **Searched-page keys for woven pages (7 Dec 2026):** battle pages are keyed by id in `battle_long.LONG` (e.g. /en/battles/cetill = `cetill844`), events by exact English title (match the address slug after stripping accents with `unicodedata`). Old archive.org books come whole as `_djvu.txt` via curl: grep locally, cheaper than WebFetch.
