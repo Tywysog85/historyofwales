@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: Owain Gwynedd, Patrick and Pelagius, Tewdrig and Pontcysyllte", "Deuddeg Arall yn Llawn: Owain Gwynedd, Padrig a Morgan, Tewdrig a Phontcysyllte",
+     "Owain Gwynedd, king of Wales; Padarn at Llanbadarn Fawr; Patrick, a boy of the Britons, goes to Ireland; Pelagius the Briton in Rome; Rome lets go of Britain; Tewdrig at Tintern; the axe makers of Graig Lwyd; the Bishop’s Palace at St Davids; Revenge for Rhodri at Conwy; Pembroke Dock and HMS Erebus; Pontcysyllte and Telford; and Plaid Cymru leading Wales.",
+     "Owain Gwynedd, brenin Cymru; Padarn yn Llanbadarn Fawr; Padrig, bachgen o blith y Brythoniaid, yn mynd i Iwerddon; Morgan y Brython yn Rhufain; Rhufain yn gollwng gafael ar Brydain; Tewdrig yn Nhyndyrn; gwneuthurwyr bwyeill Graig Lwyd; Llys yr Esgob yn Nhyddewi; Dial am Rodri yng Nghonwy; Doc Penfro a HMS Erebus; Pontcysyllte a Telford; a Phlaid Cymru yn arwain Cymru.",
+     "event-owain-gwynedd.html"),
     ("2026-12-07", "Guto’r Glyn: Soldier, Poet and Old Man of Valle Crucis", "Guto’r Glyn: Milwr, Bardd a Hen Ŵr Glyn-y-groes",
      "Three pages on eighteen poems of Guto’r Glyn: his captains in France and the Herberts of Raglan, Oswestry and the gentry of Powys, and his last years at Valle Crucis Abbey.",
      "Tair tudalen ar ddeunaw o gerddi Guto’r Glyn: ei gapteiniaid yn Ffrainc a Herbertiaid Rhaglan, Croesoswallt a bonedd Powys, a’i flynyddoedd olaf yn Abaty Glyn-y-groes.",
