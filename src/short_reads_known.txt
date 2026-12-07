@@ -152,7 +152,6 @@ texts/elidir-hywel-ab-arthen
 texts/elidir-jerusalem
 texts/elidir-mawr-o-wr
 texts/elidir-rhodri-ab-owain
-texts/eneid-kid-im-guneit
 texts/glaswawd-taliesin
 texts/glasynys
 texts/gnawd-gwynt
