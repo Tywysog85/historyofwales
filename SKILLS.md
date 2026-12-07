@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Weekly discoveries check** (7 Dec 2026, Mondays ~9 AM UK, scheduled task): museum.wales/news, cadw.gov.wales/about-us/news, nation.cymru, heritagedaily.com, Daily Post, university news; rcahmw.gov.uk, heneb.org.uk, library.wales and bbc.co.uk block fetches (use search snippets or the PC browser). Grep `src/` with Python `re` (ugrep chokes on `.{0,N}` with Cymraeg text). Log items in shared `discoveries/log.md`; Ifan approves before writing.
 - **Poet still in copyright (7 Dec 2026, Guto'r Glyn):** a `pp_` page with `poems=[]` plus factEn/factCy and noteEn/noteCy; quote ≤4 lines a poem with my own English and link the poem (`gutorglyn.net/gutorglyn/poem/?poem-selection=NNN`). Add whole poems only after the Centre's written yes.
 - **Email colours in phone dark mode (7 Dec 2026):** Outlook's app repaints plain backgrounds grey and drops CSS gradients; Gmail's app goes white with a CSS `url()` background. `bg()` in `tools/weekly_email.py` needs BOTH: HTML `background="…/email/<tile>.png"` (Outlook) and CSS `linear-gradient` (Gmail). Never drop either. Check: strip gradients and repaint colours in the preview HTML; panels must stay night blue.
 
