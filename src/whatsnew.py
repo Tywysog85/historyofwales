@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: Cunedda’s Sons, T. H. Parry-Williams, William Jones and Colin Jackson’s World Record", "Deuddeg Arall yn Llawn: Meibion Cunedda, T. H. Parry-Williams, William Jones a Record Byd Colin Jackson",
+     "Cunedda’s sons drive out the Irish; Gwrgystu and Llanrwst; Llywelyn the Great at Narberth and Wiston; Abergwili; Colin Jackson’s world record; the poet T. H. Parry-Williams; William Jones, who gave the world the sign π; Mark Drakeford; Mererid Hopwood; Patrick Jones; Stepney Davies of the spare wheel; and Sir Terry Matthews.",
+     "Meibion Cunedda yn gyrru’r Gwyddyl allan; Gwrgystu a Llanrwst; Llywelyn Fawr yn Arberth a Chas-wis; Abergwili; record byd Colin Jackson; y bardd T. H. Parry-Williams; William Jones, a roddodd yr arwydd π i’r byd; Mark Drakeford; Mererid Hopwood; Patrick Jones; Stepney Davies a’r olwyn sbâr; a Syr Terry Matthews.",
+     "battle-cuneddas-sons-drive-out-the-irish.html"),
     ("2026-12-07", "Twelve More Stories Told in Full: the Swansea Blitz, Caerleon, Heledd and the First Grand Slam", "Deuddeg Stori Arall yn Llawn: Blitz Abertawe, Caerllion, Heledd a’r Gamp Lawn Gyntaf",
      "The three nights of the Swansea Blitz; the legion’s fortress at Caerleon; the songs of Heledd; the first Grand Slam of 1908; the Church in Wales; Griffith Jones’s circulating schools; the Depression in the valleys; the Llanelli riots of 1911; Ysgol Glan Clwyd; Wales at the World Cup; the painter Andrew Vicari; and Eluned Morgan.",
      "Tair noson Blitz Abertawe; caer y lleng yng Nghaerllion; canu Heledd; y Gamp Lawn gyntaf yn 1908; yr Eglwys yng Nghymru; ysgolion cylchynol Griffith Jones; y Dirwasgiad yn y cymoedd; terfysg Llanelli 1911; Ysgol Glan Clwyd; Cymru yng Nghwpan y Byd; yr arlunydd Andrew Vicari; ac Eluned Morgan.",
