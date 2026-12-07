@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Eight More Told in Full: Pwyll, Blodeuwedd, Peredur and the Brut y Tywysogion", "Wyth Arall yn Llawn: Pwyll, Blodeuwedd, Peredur a Brut y Tywysogion",
+     "Pwyll and the kings of Dyfed; Blodeuwedd and Tomen y Mur; Peredur son of Efrog; the old kingdom of Elfed; the Brut y Tywysogion and Peniarth MS 16; Tysilio’s Meifod, mother church of Powys; and the seaside town of Rhyl.",
+     "Pwyll a brenhinoedd Dyfed; Blodeuwedd a Thomen y Mur; Peredur fab Efrog; hen deyrnas Elfed; Brut y Tywysogion a Llawysgrif Peniarth 16; Meifod Tysilio, mam-eglwys Powys; a thref glan môr y Rhyl.",
+     "legend-pwyll.html"),
     ("2026-12-07", "Twelve More Told in Full: Macsen Wledig, Taliesin, Penyberth and the Hendregadredd Manuscript", "Deuddeg Arall yn Llawn: Macsen Wledig, Taliesin, Penyberth a Llawysgrif Hendregadredd",
      "Macsen Wledig, father of royal lines; Taliesin, poet of Urien; King Arthur; Cadwallon son of Cadfan in his own words; the kingdom of Ceredigion; the Hendregadredd Manuscript and the Llanbeblig Book of Hours; Dares the Phrygian in Cymraeg; the fire at Penyberth; Roman Caerwent; Griffith Jones’s Llanddowror; and the town of Nefyn.",
      "Macsen Wledig, tad llinachau brenhinol; Taliesin, bardd Urien; y Brenin Arthur; Cadwallon fab Cadfan yn ei eiriau ei hun; teyrnas Ceredigion; Llawysgrif Hendregadredd a Llyfr Oriau Llanbeblig; Dares Phrygius yn Gymraeg; y tân ym Mhenyberth; Caer-went Rufeinig; Llanddowror Griffith Jones; a thref Nefyn.",
