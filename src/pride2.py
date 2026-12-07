@@ -266,6 +266,13 @@ STORIES = [
 # ---------- sources beside the claims, new to these long reads (loaded by src/cites.py) ----------
 _DESC = "https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt"
 CITES = {
+    "lb-chapman-1415": dict(
+        short=("Chapman, Welsh soldiers", "Chapman, milwyr Cymreig"),
+        t="The Welsh Soldier: 1283–1422 (PhD thesis, University of Southampton, 2009), the 1415 campaign",
+        by=("Adam Chapman, University of Southampton (later Boydell Press, 2015)", "Adam Chapman, Prifysgol Southampton (Boydell Press yn ddiweddarach, 2015)"),
+        note=("About 500 archers were raised in South Wales for Henry V’s 1415 expedition; the records do not establish how many of them fought at Agincourt.",
+              "Codwyd tua 500 o saethwyr yn Ne Cymru ar gyfer ymgyrch Harri V yn 1415; nid yw’r cofnodion yn dangos faint ohonynt a ymladdodd yn Agincourt."),
+        url="https://eprints.soton.ac.uk/169897/1/AJChapman_ethesis.pdf"),
     "lr2-gerald-desc-war": dict(
         short=("Gerald, Description of Wales", "Gerallt, Disgrifiad o Gymru"),
         t="The Description of Wales, book I, chapters 6 and 8, and book II, chapters 3 and 8 (Everyman edition)",

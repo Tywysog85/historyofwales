@@ -2961,7 +2961,17 @@ def story_person(x):
         _RN_PEOPLE.extend(p for p in D.PEOPLE if len(p[3]) >= 8 and " " in p[3])
     text = " ".join(t for t in x.get("pEn", []) if isinstance(t, str))
     best = None
+    # The story's own people come first when a namesake matches the short form of their name: "David Jones" in the
+    # drovers' pages is David Jones of Llandovery, not the painter (outside review, 7 Dec 2026).
+    named = set(x.get("people") or [])
+    listed = [q for q in D.PEOPLE if q[0] in named]
+    for q in listed:
+        i = text.find(q[3].split(" of ")[0])
+        if i >= 0 and " " in q[3] and (best is None or i < best[0]):
+            best = (i, q)
     for p in _RN_PEOPLE:
+        if p[0] not in named and any(q[3].startswith(p[3] + " ") for q in listed):
+            continue
         i = text.find(p[3])
         if i >= 0 and (best is None or i < best[0]):
             best = (i, p)

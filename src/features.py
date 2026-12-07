@@ -793,9 +793,9 @@ for _s in STORIES:  # the drowned valleys long read (src/drowned.py), linked fro
         _s["links"] = [("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn", "Dŵr a’r cymoedd a foddwyd: o Efyrnwy a Chwm Elan i Gapel Celyn")] + _s.get("links", [])
 for _s in STORIES:  # the drovers' long reads (src/drovers.py), linked from the Black Ox, Rebecca, wool and the longhouse
     if _s["id"] in ("black-ox-bank", "rebecca-riots", "wool-and-the-looms", "welsh-longhouse"):
-        _s["links"] = _s.get("links", []) + [("story-long-drove.html", "The long drove: the drovers of Wales and the road to London", "Y daith hir: porthmyn Cymru a’r ffordd i Lundain")]
+        _s["links"] = _s.get("links", []) + [("story-long-drove.html", "The Long Drove: The Drovers of Wales and the Road to London", "Y daith hir: porthmyn Cymru a’r ffordd i Lundain")]
     if _s["id"] == "black-ox-bank":
-        _s["links"] += [("story-drovers-roads.html", "Walking the drovers’ roads", "Cerdded ffyrdd y porthmyn")]
+        _s["links"] += [("story-drovers-roads.html", "Walking the Drovers’ Roads", "Cerdded ffyrdd y porthmyn")]
 for _s in STORIES:  # the Black Ox Bank long read (src/blackox.py), linked from the long reads on wool and industry
     if _s["id"] in ("wool-and-the-looms", "industry"):
         _s["links"] = _s.get("links", []) + [("story-black-ox-bank.html", "The Black Ox Bank: the drovers’ bank of Llandovery, and the Black Sheep Bank", "Banc yr Eidion Du: banc y porthmyn yn Llanymddyfri, a Banc y Ddafad Ddu")]
