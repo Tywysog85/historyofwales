@@ -390,7 +390,7 @@ LONG["ty-newydd-chambered-tomb"] = _page([
     ("Like the other tombs of Anglesey, Tŷ Newydd was once buried in a mound. Here it was a round cairn, and today a ring of small bollards marks out where it lay.[[cite:d8s-cadw-tynewydd]]",
      "Fel beddrodau eraill Môn, roedd Tŷ Newydd wedi’i gladdu unwaith mewn twmpath. Carnedd gron oedd hi yma, a heddiw mae cylch o bolardiau bach yn nodi lle’r oedd hi.[[cite:d8s-cadw-tynewydd]]"),
     ("It is said that a circular wall about thirty-two metres across once ran round the tomb, and that wall may have followed the edge of the old cairn.[[cite:d8s-coflein-tynewydd]] Standing inside the ring of bollards, a visitor can picture how large the mound once was, and how small the chamber at its heart.",
-     "Dywedir bod mur crwn tua thri deg dau metr ar draws yn rhedeg o amgylch y beddrod unwaith, ac efallai i’r mur hwnnw ddilyn ymyl yr hen garnedd.[[cite:d8s-coflein-tynewydd]] O sefyll y tu mewn i gylch y polardiau, gall ymwelydd ddychmygu mor fawr oedd y twmpath unwaith, ac mor fach y siambr yn ei galon."),
+     "Dywedir bod mur crwn tua thri deg dau fetr ar draws yn rhedeg o amgylch y beddrod unwaith, ac efallai i’r mur hwnnw ddilyn ymyl yr hen garnedd.[[cite:d8s-coflein-tynewydd]] O sefyll y tu mewn i gylch y polardiau, gall ymwelydd ddychmygu mor fawr oedd y twmpath unwaith, ac mor fach y siambr yn ei galon."),
     ("## The Dig of 1936",
      "## Cloddio 1936"),
     ("The tomb was dug in 1936, and the report was published that year by Phillips in Archaeologia Cambrensis.[[cite:d8s-coflein-tynewydd]]",

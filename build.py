@@ -793,7 +793,7 @@ def whatsnew_pages():
         main = (hero("today", f'<a href="index.html">{SITE}</a> / <a href="whatsnew.html">{bi("What’s new", "Beth sy’n newydd")}</a>', "book", "What’s new", "Beth sy’n newydd",
                      f"New on the Site, {en}", f"Newydd ar y wefan, {cy}",
                      f"The {len(parts[p])} updates to the site in the {en.lower()}: new pages, long reads, legends and games, newest first.",
-                     f"Y {len(parts[p])} diweddariad i’r wefan yn {cy.lower()}: tudalennau, erthyglau, chwedlau a gemau newydd, y mwyaf newydd yn gyntaf.", art="senedd")
+                     f"Y {len(parts[p])} diweddariad i’r wefan yn {cy[:1].lower() + cy[1:]}: tudalennau, erthyglau, chwedlau a gemau newydd, y mwyaf newydd yn gyntaf.", art="senedd")
                 + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in parts[p])}</ul>{pager}{archive(p)}</div>', top=True))
         out[p] = page(p, f"What’s new, {en} · History of Wales", f"Everything added to History of Wales in the {en.lower()}: new pages, long reads, legends, people and games.", main,
                       era="today", og_type="website", active="whatsnew.html")
