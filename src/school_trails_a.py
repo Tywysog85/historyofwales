@@ -230,7 +230,7 @@ TRAILS = [
   stops=[
    dict(href="person-dwynwen.html", en="Saint Dwynwen, Saint of Lovers", cy="Santes Dwynwen, Nawddsant y Cariadon",
         textEn=[
-         "Dwynwen lived in the fifth century. She was a daughter of King Brychan of Brycheiniog. Welsh tradition tells that a young man called Maelon fell in love with her, but Dwynwen could not marry him. She was very sad, and she prayed for help. In her sleep she was given a sweet drink that cured her sorrow, and Maelon was turned to ice!",
+         "Dwynwen lived in the fifth century. She was a daughter of King Brychan of Brycheiniog. Welsh tradition says that a young man called Maelon fell in love with her, but Dwynwen could not marry him. She was very sad, and she prayed for help. In her sleep she was given a sweet drink that cured her sorrow, and Maelon was turned to ice!",
          "Then God gave Dwynwen three wishes. First she asked for Maelon to be thawed and set free. Second, she asked God to watch over all true lovers. Third, she asked never to marry. All three wishes came true. Dwynwen went to live on Llanddwyn, a little tidal island off Anglesey, and built a church beside a holy well. Every year on 25 January, Saint Dwynwen’s Day, people in Wales send cards and gifts to the ones they love."],
         textCy=[
          "Roedd Dwynwen yn byw yn y bumed ganrif. Roedd hi’n ferch i’r Brenin Brychan o Frycheiniog. Mae traddodiad Cymru’n dweud bod dyn ifanc o’r enw Maelon wedi syrthio mewn cariad â hi, ond na allai Dwynwen ei briodi. Roedd hi’n drist iawn, a gweddïodd am help. Yn ei chwsg cafodd ddiod felys a wellodd ei thristwch, a throdd Maelon yn iâ!",

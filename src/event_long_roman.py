@@ -73,7 +73,7 @@ CITES = {
         short=("Wikipedia", "Wikipedia"),
         t="Caratacus",
         by=("Wikipedia", "Wikipedia"),
-        note=("Son of Cunobelinus; fought the invasion of AD 43, when four legions landed under Aulus Plautius, and was beaten at the Medway and the Thames; carried on the war in the west with the Silures and Ordovices; his last battle in AD 50 or 51 in the land of the Ordovices, at a site still argued over (Caer Caradoc, British Camp, Brampton Bryan and Llanymynech are named); handed over by Cartimandua; his speech in Annals XII; Cassius Dio tells that, set free, he looked on the splendour of Rome and said: “And can you, then, who have got such possessions and so many of them, still covet our poor huts?”; his speech is a popular subject in art, and Edward Elgar’s Caractacus is among the works about him; in Welsh he is Caradog, “beloved”; a Harleian genealogy gives “Caratauc map Cinbelin map Teuhant”; Caradog son of Brân appears in Branwen and the Triads.",
+        note=("Son of Cunobelinus; fought the invasion of AD 43, when four legions landed under Aulus Plautius, and was beaten at the Medway and the Thames; carried on the war in the west with the Silures and Ordovices; his last battle in AD 50 or 51 in the land of the Ordovices, at a site still argued over (Caer Caradoc, British Camp, Brampton Bryan and Llanymynech are named); handed over by Cartimandua; his speech in Annals XII; Cassius Dio writes that, set free, he looked on the splendour of Rome and said: “And can you, then, who have got such possessions and so many of them, still covet our poor huts?”; his speech is a popular subject in art, and Edward Elgar’s Caractacus is among the works about him; in Welsh he is Caradog, “beloved”; a Harleian genealogy gives “Caratauc map Cinbelin map Teuhant”; Caradog son of Brân appears in Branwen and the Triads.",
               "Mab Cynfelyn; ymladdodd yr ymosodiad yn OC 43, pan laniodd pedair lleng dan Aulus Plautius, a’i drechu wrth y Medway a Thafwys; parhaodd y rhyfel yn y gorllewin gyda’r Silwriaid a’r Ordoficiaid; ei frwydr olaf yn OC 50 neu 51 yng ngwlad yr Ordoficiaid, mewn man y dadleuir yn ei gylch o hyd (enwir Caer Caradog, British Camp, Brampton Bryan a Llanymynech); fe’i trosglwyddwyd gan Cartimandua; ei araith yn Annales XII; dywed Cassius Dio iddo, wedi’i ryddhau, edrych ar ysblander Rhufain a gofyn pam y chwenychai gwŷr â’r fath gyfoeth “gytiau tlawd” y Brythoniaid; mae ei araith yn destun poblogaidd mewn celf, ac mae Caractacus Edward Elgar ymhlith y gweithiau amdano; yn Gymraeg Caradog yw ef, “annwyl”; mae ach Harley yn rhoi “Caratauc map Cinbelin map Teuhant”; mae Caradog fab Brân yn Branwen a’r Trioedd."),
         url="https://en.wikipedia.org/wiki/Caratacus", lang="en"),
     "ro-annals12": dict(
@@ -250,7 +250,7 @@ CITES = {
         short=("Wikipedia", "Wikipedia"),
         t="Lucius of Britain",
         by=("Wikipedia", "Wikipedia"),
-        note=("A king of the Britons of the second century; the Liber Pontificalis says of Pope Eleutherius: “Hic accepit epistolam a Lucio Brittaniorum rege ut Xrianus efficeretur per ejus mandatum”, he received a letter from Lucius, king of Britain, asking to be made a Christian; Bede tells that the Britons followed their king into the faith; the story is in the Historia Brittonum and the Book of Llandaf; in Welsh Lles map Coel, Lleufer or Lleufer Mawr; Adolf von Harnack argued that the letter came from King Abgar of Edessa.",
+        note=("A king of the Britons of the second century; the Liber Pontificalis says of Pope Eleutherius: “Hic accepit epistolam a Lucio Brittaniorum rege ut Xrianus efficeretur per ejus mandatum”, he received a letter from Lucius, king of Britain, asking to be made a Christian; Bede writes that the Britons followed their king into the faith; the story is in the Historia Brittonum and the Book of Llandaf; in Welsh Lles map Coel, Lleufer or Lleufer Mawr; Adolf von Harnack argued that the letter came from King Abgar of Edessa.",
               "Brenin y Brythoniaid yn yr ail ganrif; dywed y Liber Pontificalis am y Pab Eleutherius iddo dderbyn llythyr gan Lucius, brenin Prydain, yn gofyn am gael ei wneud yn Gristion; dywed Beda i’r Brythoniaid ddilyn eu brenin i’r ffydd; mae’r stori yn yr Historia Brittonum a Llyfr Llandaf; yn Gymraeg Lles map Coel, Lleufer neu Leufer Mawr; dadleuodd Adolf von Harnack mai o law’r Brenin Abgar o Edessa y daeth y llythyr."),
         url="https://en.wikipedia.org/wiki/Lucius_of_Britain", lang="en"),
     "ro-bede": dict(
@@ -754,7 +754,7 @@ LONG["Joseph of Arimathea comes to Ynys Wydrin"] = dict(
         "## William of Malmesbury",
         "The great historian William of Malmesbury wrote a book on the antiquity of the church of Glastonbury in about 1135, and he is the chief authority for its early history. The books of the abbey after him carried the story of Joseph.[[cite:ro-glast-ce]]",
         "## The Glastonbury Thorn",
-        "Another story grew around Joseph. It tells that when he came to Glastonbury he climbed Wearyall Hill, weary from his journey, thrust his staff into the ground and rested, and by morning the staff had taken root and grown into a thorn tree that blooms twice a year, at Christmas and in May. Descendants of the Glastonbury Thorn still grow there today, one of them at the abbey, and every year a budded branch from the thorn in St John’s churchyard is sent to the monarch at Christmas.[[cite:g37-reading-thorn,ro-glast-ce]]",
+        "Another story grew around Joseph. It says that when he came to Glastonbury he climbed Wearyall Hill, weary from his journey, thrust his staff into the ground and rested, and by morning the staff had taken root and grown into a thorn tree that blooms twice a year, at Christmas and in May. Descendants of the Glastonbury Thorn still grow there today, one of them at the abbey, and every year a budded branch from the thorn in St John’s churchyard is sent to the monarch at Christmas.[[cite:g37-reading-thorn,ro-glast-ce]]",
         "Glastonbury tradition held that here, on Ynys Wydrin, Joseph and his companions raised their church to the Virgin Mary, and for the Britons and the Welsh it was the place where the faith first put down roots in this island.[[cite:ro-glast-ce]]",
     ],
     cy=[
@@ -1066,7 +1066,7 @@ LONG["Sarn Helen"] = dict(
                     "Darn o Sarn Helen ger Betws-y-Coed, yn llwybr drwy’r coed o hyd.", 640, 480),
     },
     en=[
-        "Down the length of Wales, from the Conwy valley in the north to the Tywi in the south, run the lines of Roman roads, and long stretches of them the Welsh call Sarn Helen, the causeway of Elen. The Dream of Macsen tells that it was Elen, the wife of Macsen Wledig, who had high roads made from one castle to another across the Island of Britain.[[cite:g25-lloyd1-tomen,g37-lloyd-occupation,g37-macsen-guest]]",
+        "Down the length of Wales, from the Conwy valley in the north to the Tywi in the south, run the lines of Roman roads, and long stretches of them the Welsh call Sarn Helen, the causeway of Elen. The Dream of Macsen writes that it was Elen, the wife of Macsen Wledig, who had high roads made from one castle to another across the Island of Britain.[[cite:g25-lloyd1-tomen,g37-lloyd-occupation,g37-macsen-guest]]",
         "|| When | Built after the conquest, from the late first century AD",
         "|| Where | From Canovium, Caerhun, in the Conwy valley, south through Wales to the forts of the Tywi valley",
         "|| How long | About 160 miles",
@@ -1401,7 +1401,7 @@ LONG["The Déisi in Dyfed"] = dict(
                      "Y garreg ogam ym mynwent Llawddog Sant yng Nghilgerran, Sir Benfro, un o feini Dyfed a naddwyd yn llythrennau ogam Iwerddon.", 1536, 2048),
     },
     en=[
-        "As Roman rule drew to its end, people from Ireland crossed the sea and settled in the far south-west of Wales, in Dyfed. An Irish tale tells that they were the Déisi, led by Eochaid Allmuir, and that his descendants became the kings of Dyfed. Their story became part of the story of west Wales.[[cite:g37-lloyd-irish,g37-meyer-dessi]]",
+        "As Roman rule drew to its end, people from Ireland crossed the sea and settled in the far south-west of Wales, in Dyfed. An Irish tale says that they were the Déisi, led by Eochaid Allmuir, and that his descendants became the kings of Dyfed. Their story became part of the story of west Wales.[[cite:g37-lloyd-irish,g37-meyer-dessi]]",
         "|| When | As Roman rule drew to its end, and after",
         "|| Where | Dyfed, in the south-west of Wales",
         "|| Who | The Déisi under Eochaid Allmuir, son of Art Corb",

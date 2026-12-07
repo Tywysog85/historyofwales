@@ -34,7 +34,7 @@ LL = {"Llanfedw": (51.548, -3.098, "Llanvedw, Michaelston-y-Fedw", False)}
 
 LONG = {
     "medwy": dict(en=[
-        "Medwy is the second of the two envoys of King Lleurwg. The Book of Llandaf, written at Llandaf in the 1120s, tells that in the year of our Lord 156 Lucius, king of the Britons, sent his ambassadors Elfan and Medwy to Pope Eleutherius in Rome, asking to be made a Christian. The Pope had them baptised and ordained Elfan a bishop and Medwy a doctor, a teacher of the faith, and by their preaching, the book says, Lucius and the nobles of all Britain received baptism. In the Welsh lists Medwy has his own church in Morgannwg, Llanfedwy, on the river Rhymni.[[cite:lr2-llandaf-lucius,lm-lbs-medwy]]",
+        "Medwy is the second of the two envoys of King Lleurwg. The Book of Llandaf, written at Llandaf in the 1120s, says that in the year of our Lord 156 Lucius, king of the Britons, sent his ambassadors Elfan and Medwy to Pope Eleutherius in Rome, asking to be made a Christian. The Pope had them baptised and ordained Elfan a bishop and Medwy a doctor, a teacher of the faith, and by their preaching, the book says, Lucius and the nobles of all Britain received baptism. In the Welsh lists Medwy has his own church in Morgannwg, Llanfedwy, on the river Rhymni.[[cite:lr2-llandaf-lucius,lm-lbs-medwy]]",
         "|| Name | Medwy; in Latin Medwinus[[cite:lm-lbs-medwy]]",
         "|| Sent by | King Lleurwg, Lucius, to Pope Eleutherius, in 156 by the Book of Llandaf’s reckoning[[cite:lr2-llandaf-lucius]]",
         "|| Companion | Elfan, Elvanus[[cite:lr2-llandaf-lucius]]",

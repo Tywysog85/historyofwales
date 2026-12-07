@@ -286,7 +286,7 @@ LONG = {
         "|| Holy well | Ffynnon Fordeyrn",
         "## The cywydd to Mordeyrn",
         "Almost all that is known of Mordeyrn comes from the cywydd in his praise by the sixteenth-century poet Dafydd ab Llywelyn ab Madog, which is copied in at least four manuscripts of the seventeenth century. Lewis Morris made a summary of it, and Dafydd ap Gwilym speaks of Mordeyrn in two of his poems.[[cite:sp-mordeyrn-lbs]]",
-        "The poet tells that Mordeyrn was a king’s son, ‘the offspring of blessed Edeyrn’, a grandson of Cunedda Wledig and of the same blood as Saint David. His father was Edern ap Cunedda, who, when Cunedda and his sons came into Wales, received as his share the land of Edeyrnion in Meirionnydd.[[cite:sp-mordeyrn-lbs]]",
+        "The poet says that Mordeyrn was a king’s son, ‘the offspring of blessed Edeyrn’, a grandson of Cunedda Wledig and of the same blood as Saint David. His father was Edern ap Cunedda, who, when Cunedda and his sons came into Wales, received as his share the land of Edeyrnion in Meirionnydd.[[cite:sp-mordeyrn-lbs]]",
         "> the offspring of blessed Edeyrn | Dafydd ab Llywelyn ab Madog",
         "Mordeyrn served God from his youth. When many of his kin among the twenty thousand saints went to Bardsey, a causeway rose out of the sea for them to cross, but Mordeyrn rode over to them on his golden-maned horse without wetting so much as a hoof; and so, says the poet, he was named ‘the sovereign of the sea’.[[cite:sp-mordeyrn-lbs]]",
         "## His shrine at Nantglyn",

@@ -87,6 +87,9 @@ RULES = [   # (name, pattern, replacement); order matters
     ("Welsh for", re.compile(r"\b(is|was|are|were|the|The|in|means|meaning|’s|old|Old|modern|plain|simply|just|literally) Welsh for\b"), r"\1 Cymraeg for"),
     ("Welsh is / was", re.compile(SUBJ_PREV + r"Welsh" + SUBJ_NEXT), "Cymraeg"),
     ("in the Welsh of", re.compile(r"\b([Ii]n|[Ii]nto|from) the (printed |original |old |medieval |Middle |Old )?Welsh(?= of (?:the )?[A-Z])(?! of (?:the )?(?:North|South|West|East|Marches|March|Borders?|Valleys?|Hills?|Uplands?|Lowlands?|Gwent|Gwynedd|Powys|Dyfed|Deheubarth|Morgannwg|Glamorgan|Ceredigion|Brycheiniog|Wales|Patagonia|America|London|Liverpool|Pennsylvania)\b)"), lambda m: m.group(1) + " the " + (m.group(2) or "") + "Cymraeg"),
+    # the text, not the people (top-100 grammar review, 7 Dec 2026): "the Welsh of Peniarth MS 17", "English beside the Welsh"
+    ("the Welsh of a manuscript", re.compile(r"\b([Tt]he) Welsh(?= of (?:Peniarth|Llanstephan|Hendregadredd|Cardiff MS|Jesus College|the Myvyrian|the (?:Red|White|Black) Book|the Book of|many old)\b)"), r"\1 Cymraeg"),
+    ("beside the Welsh = the text", re.compile(r"\b((?:English|Hebrew|Latin|translations?|words|Library),? (?:set |printed )?beside) the Welsh\b(?! (?:on|in) \d| (?:army|forces|troops|princes?))"), r"\1 the Cymraeg"),
     # the people
     ("the Welsh (people)", re.compile(r"(?<!edited )(?<!translated )(?<!printed )(?<!read )(?<!copied )\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
     ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),
@@ -298,7 +301,7 @@ def report():
 # The build stops on these (site check, 26 Nov 2026): an explanation inside an explanation, or the people's name
 # where the language is meant ("in the Cymry of the Myvyrian ... and the English of Peter Roberts").
 NESTED = re.compile(r"\((?:the )?(?:Cymry|Cymraeg|Welsh) \((?:the )?(?:Welsh|Cymry|Cymraeg)\)|(?:Cymry|Cymraeg) \((?:the )?(?:Cymry|Cymraeg)\b|\((?:the )?Welsh\)\s*\((?:the )?Welsh\)")
-WRONG_LANG = re.compile(r"\b(?:in|into) the Cymry(?: \(the Welsh\))? of (?:the )?(?!Scandinavia|North|South|West|East|March|Valleys|Hills|Wales|Patagonia|America)[A-Z]|\b(?:in|into|from) the Cymry(?: \(the Welsh\))? (?:and|or) the (?:English|Latin)\b(?! (?:were|had|fought|met|made|lived|alike|both|together))|\bthe Cymry (?:text|original|translation|words?|version)\b")
+WRONG_LANG = re.compile(r"\b(?:in|into) the Cymry(?: \(the Welsh\))? of (?:the )?(?!Scandinavia|North|South|West|East|March|Valleys|Hills|Wales|Patagonia|America)[A-Z]|\b(?:in|into|from) the Cymry(?: \(the Welsh\))? (?:and|or) the (?:English|Latin)\b(?! (?:were|had|fought|met|made|lived|alike|both|together))|\bthe Cymry (?:text|original|translation|words?|version)\b|\bthe Cymry(?: \(the Welsh\))? of (?:Peniarth|the Myvyrian|the (?:Red|White|Black) Book|many old)\b|\b(?:English|Hebrew|translation) (?:set )?beside the Cymry\b|\b(?:from|in) the Cymry(?: \(the Welsh\))? (?:into English|as [A-Z])")
 
 
 def check(pages):

@@ -68,7 +68,7 @@ CITES = dict([
 ])
 
 P_EN = [
-    "In the long line of the kings of the Britons, one name is remembered not for war but for law. She was Marsia, the wife of King Cyhelyn, a queen ‘well informed in science’, who wrote down the laws that the Britons called the Marsian Laws. The Welsh Brut tells that when her husband died she ruled the island for their young son, and that centuries later King Alfred of Wessex had her laws put into English and called them the Merchenlage.",
+    "In the long line of the kings of the Britons, one name is remembered not for war but for law. She was Marsia, the wife of King Cyhelyn, a queen ‘well informed in science’, who wrote down the laws that the Britons called the Marsian Laws. The Welsh Brut records that when her husband died she ruled the island for their young son, and that centuries later King Alfred of Wessex had her laws put into English and called them the Merchenlage.",
     "This is her story as the old chronicle tells it: the Brut of Tysilio in Peter Roberts’s English of 1811, the Welsh text in the Myvyrian Archaiology, Geoffrey of Monmouth, the English Brut, and R. W. Morgan, who gathered the old laws of the Britons in his history. I tell it proudly, as the story of the first woman lawgiver of the Island of Britain.",
     "|| Who | Marsia, Marcia or Martia, queen of the Britons",
     "|| Husband | Cyhelyn (Kyhylyn, Guithelin) son of Gwrgant Farf Drwch",

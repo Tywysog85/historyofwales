@@ -329,7 +329,7 @@ LONG["town-beddgelert"] = dict(rich=True, en=[
     "## The priory",
     "Beddgelert Priory was founded about 1200 by, or with, the princes of Gwynedd on an early religious site, and it became a house of Augustinian canons before 1240, under the patronage of Llywelyn the Great. St Mary’s church keeps work of the mid 1200s from the priory.[[cite:g25-monasticwales-beddgelert]]",
     "## Gelert’s grave",
-    "Tradition tells that Llywelyn the Great came here to hunt, and that his faithful greyhound Gelert killed a wolf that had come for his infant son. Llywelyn, finding the cradle overturned and the dog’s mouth bloody, killed Gelert in his anger before he found the child alive and the wolf dead. He buried Gelert with honour, and two grey stones in a field beside the churchyard are pointed out as his grave.[[cite:g25-morgan-placenames]]",
+    "Tradition writes that Llywelyn the Great came here to hunt, and that his faithful greyhound Gelert killed a wolf that had come for his infant son. Llywelyn, finding the cradle overturned and the dog’s mouth bloody, killed Gelert in his anger before he found the child alive and the wolf dead. He buried Gelert with honour, and two grey stones in a field beside the churchyard are pointed out as his grave.[[cite:g25-morgan-placenames]]",
     "## The railway",
     "The rebuilt Welsh Highland Railway came back to Beddgelert in 2009, and since 2011 its trains have run through the village between Caernarfon and Porthmadog, on the longest heritage railway in the UK.[[cite:g25-festrail-whr]]",
 ], cy=[

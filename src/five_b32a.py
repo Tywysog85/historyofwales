@@ -1247,7 +1247,7 @@ ADD["person:gwyn-ap-nudd"] = dict(
         "As king of the Tylwyth Teg, Gwyn ruled a whole people of Welsh lore. Wirt Sikes, who "
         "gathered it in his book British Goblins, sorted the fairies of Wales into five kinds: the Ellyllon or elves, the "
         "Coblynau of the mines, the Bwbachod of the house, the Gwragedd Annwn of the lakes and streams, and the Gwyllion of the "
-        "mountains. He tells that they were also called Bendith y Mamau, and that Craig y Ddinas in the Vale of Neath was long "
+        "mountains. He writes that they were also called Bendith y Mamau, and that Craig y Ddinas in the Vale of Neath was long "
         "their stronghold, where the court of the last fairies seen in Wales was held.[[cite:g44-sikes-goblins]] The poet Elfed "
         "made Gwyn the subject of one of his best-loved nature lyrics,[[cite:g65-dwb-elfed]] and so the lord of Annwn rides on, "
         "from the Black Book of Carmarthen to the hymn-writer’s song.",

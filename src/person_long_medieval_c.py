@@ -240,7 +240,7 @@ LONG["dafydd-benfras"] = dict(
         "-> battle-bryn-derwin.html | The battle of Bryn Derwin, 1255",
         "-> text-benfras-cynnydd-llywelyn.html | The rise of Llywelyn ap Gruffudd: raid after raid",
         "## The man of Rhos",
-        "One poem of his is for Gruffudd ab Ednyfed, perhaps a son of Ednyfed Fychan of Rhos, who was the seneschal, or steward, of Gwynedd under Llywelyn the Great. ‘He kept me, and I am called his poet’, Dafydd says, and he tells that Gruffudd was laid to rest in the churchyard of Bangor.[[cite:d1p-benfras-dwb,pm-ednyfed-dwb,gg-myv]]",
+        "One poem of his is for Gruffudd ab Ednyfed, perhaps a son of Ednyfed Fychan of Rhos, who was the seneschal, or steward, of Gwynedd under Llywelyn the Great. ‘He kept me, and I am called his poet’, Dafydd says, and he writes that Gruffudd was laid to rest in the churchyard of Bangor.[[cite:d1p-benfras-dwb,pm-ednyfed-dwb,gg-myv]]",
         "He also made three englynion on death: everyone comes to the earth, the little and the poor, and whoever grows old comes in the end to the floor of the grave.[[cite:gg-myv,gg-anwyl]]",
         "-> text-benfras-marwnad-gruffudd-ab-ednyfed.html | Dafydd Benfras’s elegy for Gruffudd ab Ednyfed",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan",

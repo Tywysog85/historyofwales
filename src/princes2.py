@@ -20,7 +20,7 @@ LONG["gruffudd-ap-llywelyn"] = (
   "|| Court | Rhuddlan",
   "|| Died | 5 August 1063",
   "## The slow starter",
-  "Gruffudd was the son of Llywelyn ap Seisyll, who had ruled Gwynedd and Deheubarth in years the chronicle remembers for their plenty, and of Angharad, the daughter of the great king Maredudd ab Owain. Walter Map, a writer from the border in the next century, tells that as a young man Gruffudd sat idle by the fire, until one New Year’s Eve he heard a cook say that a piece of meat kept rising to the top of the pot however often it was pushed down. Gruffudd took it as a sign that he too would rise, and from that night he was never idle again.",
+  "Gruffudd was the son of Llywelyn ap Seisyll, who had ruled Gwynedd and Deheubarth in years the chronicle remembers for their plenty, and of Angharad, the daughter of the great king Maredudd ab Owain. Walter Map, a writer from the border in the next century, says that as a young man Gruffudd sat idle by the fire, until one New Year’s Eve he heard a cook say that a piece of meat kept rising to the top of the pot however often it was pushed down. Gruffudd took it as a sign that he too would rise, and from that night he was never idle again.",
   "## Rhyd-y-groes",
   "In 1039 Gruffudd became king of Gwynedd and Powys. In the same year he met the Mercians at Rhyd-y-groes, a ford on the Severn near Welshpool, and destroyed their army. Edwin, the brother of Earl Leofric of Mercia, fell in the battle. For the next quarter of a century no English army could stand against him.[[cite:dwb-gruffudd-ap-llywelyn,brut-jones]]",
   "## King of all Wales",

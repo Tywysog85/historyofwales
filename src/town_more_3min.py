@@ -74,7 +74,7 @@ CITES["t3a-hp-dolwyddelan-church"] = dict(short=("History Points", "History Poin
     url="https://historypoints.org/index.php?page=st-gwyddelan-s-church-dolwyddelan", lang="en")
 ADD["town-dolwyddelan"] = dict(
     en=["## Llywelyn’s first home",
-        "J. E. Lloyd tells that Llywelyn was the only son of Iorwerth Drwyndwn, lord of Nant Conwy, and was born early in 1173. His mother was Margaret, daughter of Madog ap Maredudd of Powys. His father seems to have died while the boy was still an infant, and Llywelyn was carried for safety from his first home at Dolwyddelan to his mother’s land of Powys. There, as he grew up, he learnt of the inheritance in Gwynedd that was his by right, and he went on to win it all.[[cite:t3a-lloyd-llywelyn-young]]",
+        "J. E. Lloyd writes that Llywelyn was the only son of Iorwerth Drwyndwn, lord of Nant Conwy, and was born early in 1173. His mother was Margaret, daughter of Madog ap Maredudd of Powys. His father seems to have died while the boy was still an infant, and Llywelyn was carried for safety from his first home at Dolwyddelan to his mother’s land of Powys. There, as he grew up, he learnt of the inheritance in Gwynedd that was his by right, and he went on to win it all.[[cite:t3a-lloyd-llywelyn-young]]",
         "## The winter of 1283",
         "In January 1283 Edward I’s army crossed from the Vale of Clwyd by Llangernyw to the upper Conwy, made its base at Betws-y-Coed and laid siege to Dolwyddelan. The castle seems to have fallen quickly, for on 24 January the queen, at Rhuddlan, paid two messengers who brought word of its fall. The historian J. E. Morris called Dolwyddelan ‘a sacred spot, the birthplace of Llewelyn the Great’.[[cite:t3a-morris-dolwyddelan]]",
         "Cadw tells how Edward set his own stamp on the castle from the day it fell. Its new garrison was hastily given white tunics, a camouflage for winter warfare in the mountains, and he raised the height of the keep, built a new tower and set up a siege engine with stone balls. By the early nineteenth century Dolwyddelan was a romantic ruin loved by landscape painters, and the join between the Victorian battlements and Llywelyn’s own masonry beneath can still be seen.[[cite:t3a-cadw-dolwyddelan-visit,t3a-morris-dolwyddelan]]",
@@ -123,7 +123,7 @@ ADD["town-betws-y-coed"] = dict(
     en=["## Howel’s bridge",
         "Pont-y-Pair, ‘the bridge of the cauldron’, crosses the Llugwy on four arches set on great rough rocks, and in flood the river pours below it in a run of waterfalls. Samuel Lewis tells how it was begun by Howel, a mason from Penllyn. About 1468, on his way to the assizes at Conwy, Howel was stopped by a flood on the Lledr, so he built a bridge there at his own cost, taking nothing but the gifts of travellers. He then came to Betws and began Pont-y-Pair, but he died before it was finished.[[cite:t3a-lewis-betws]]",
         "## Rose, thistle and shamrock",
-        "Telford’s Waterloo Bridge over the Conwy is of iron, one fine arch, decorated with the rose, the thistle and the shamrock. An inscription in Roman capitals tells that it was made in the year the battle of Waterloo was fought.[[cite:t3a-lewis-betws,g23-coflein-betws]]",
+        "Telford’s Waterloo Bridge over the Conwy is of iron, one fine arch, decorated with the rose, the thistle and the shamrock. An inscription in Roman capitals records that it was made in the year the battle of Waterloo was fought.[[cite:t3a-lewis-betws,g23-coflein-betws]]",
         "## Three rivers",
         "The Conwy, the Llugwy and the Lledr all meet in the parish, and on their way down from the mountains they make the waterfalls for which Betws is famous. Just below the meeting of the Conwy and the Lledr lies a deep, still pool, Llyn yr Afanc, ‘the beavers’ pool’, named after the beavers that once lived there, whose skins were prized even above ermine. Two miles from the village the Llugwy plunges into a deep, wooded hollow at Rhaeadr y Wennol, the Swallow Falls.[[cite:t3a-lewis-betws]]",
         "## The parish in the 1840s",
@@ -222,7 +222,7 @@ ADD["town-llanfairfechan"] = dict(
         "## Inside Braich y Dinas",
         "Lewis describes the fortress on the summit: three walls of loose stone, in places nine feet high and eight feet thick, with the round foundations of houses between them, seven to twenty feet across. In the centre stood a round tower, and near it a well cut in the solid rock that was always full. A walled road wound up to it, and it was said to have room for 20,000 men.[[cite:t3a-lewis-llanfairfechan]]",
         "## Seiriol’s highway",
-        "An account of about 1625, said to be by Sir John Wynn of Gwydir, tells that St Seiriol cut a way through the rock from Dwygyfylchi to Llanfairfechan, which ‘is the kinges highway’, and laid a pavement so that he could walk dry from his church at Priestholm to his chapel at Penmaenmawr.[[cite:t3a-wcd-seiriol]]"],
+        "An account of about 1625, said to be by Sir John Wynn of Gwydir, writes that St Seiriol cut a way through the rock from Dwygyfylchi to Llanfairfechan, which ‘is the kinges highway’, and laid a pavement so that he could walk dry from his church at Priestholm to his chapel at Penmaenmawr.[[cite:t3a-wcd-seiriol]]"],
     cy=["## Llanfair fach",
         "Mae Thomas Morgan yn esbonio mai eglwys y Santes Fair yw hi, ac mai i’w gwahaniaethu oddi wrth eglwysi mwy i’r un santes, mae’n debyg, yr ychwanegwyd ‘fechan’. Yn y 1840au roedd 747 o bobl yn y plwyf. Safai’r eglwys yn y pentref ger y ffordd i’r bwlch dros y mynydd, roedd capel gan y Methodistiaid Calfinaidd a’r Wesleaid, a mawn oedd y prif danwydd.[[cite:t3a-morgan-llanfairfechan,t3a-lewis-llanfairfechan]]",
         "## Traeth Lafan",
@@ -956,7 +956,7 @@ CITES["t3a-lewis-stasaph"] = dict(short=("Lewis, 1849", "Lewis, 1849"), t="Asaph
     url="https://www.british-history.ac.uk/topographical-dict/wales/pp25-52", lang="en")
 ADD["town-st-asaph"] = dict(
     en=["## Cyndeyrn’s great monastery",
-        "Lewis tells that Cyndeyrn was welcomed to the north by Caswallon, uncle of Maelgwn Gwynedd, who gave him the land between the Elwy and the Clwyd. There he built a church of wood and a monastery said to have held 965 brethren, some teaching and keeping the services of the church while the rest worked the land, and Maelgwn, whose seat was at Deganwy, endowed the new see.[[cite:t3a-lewis-stasaph]]",
+        "Lewis writes that Cyndeyrn was welcomed to the north by Caswallon, uncle of Maelgwn Gwynedd, who gave him the land between the Elwy and the Clwyd. There he built a church of wood and a monastery said to have held 965 brethren, some teaching and keeping the services of the church while the rest worked the land, and Maelgwn, whose seat was at Deganwy, endowed the new see.[[cite:t3a-lewis-stasaph]]",
         "## Bishop Dafydd’s bridge",
         "Bishop Dafydd ab Owain rebuilt the bishop’s palace and built a wooden bridge over the Clwyd, later rebuilt in stone and still called Pont Dafydd Esgob, and Bishop Isaac Barrow built and endowed almshouses for eight poor widows.[[cite:t3a-lewis-stasaph]]"],
     cy=["## Mynachlog fawr Cyndeyrn",

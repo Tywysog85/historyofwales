@@ -152,7 +152,7 @@ _BRADSHORT = ("A. G. Bradley, 1901", "A. G. Bradley, 1901")
 CITES = {
     "wi-brad-grey": dict(short=_BRADSHORT,
         t="Owen Glyndwr and the Last Struggle for Welsh Independence, chapter IV (pp. 114–115): Glyndwr and Lord Grey", by=_BRADBY,
-        note=("Bradley tells that when Henry IV prepared his expedition against the Scots in July 1400, the summons to Owain was sent through Lord Grey as chief Marcher in North Wales, and Grey kept him in ignorance of it until it was too late, so that Owain was credited at court with being a malcontent and a rebel; ‘There is no evidence that Owen had stirred.’",
+        note=("Bradley writes that when Henry IV prepared his expedition against the Scots in July 1400, the summons to Owain was sent through Lord Grey as chief Marcher in North Wales, and Grey kept him in ignorance of it until it was too late, so that Owain was credited at court with being a malcontent and a rebel; ‘There is no evidence that Owen had stirred.’",
               "Dywed Bradley, pan baratôdd Harri IV ei ymgyrch yn erbyn yr Albanwyr yng Ngorffennaf 1400, i’r wŷs at Owain gael ei hanfon drwy’r arglwydd Grey fel prif arglwydd y Mers yng Ngogledd Cymru, ac i Grey ei chadw oddi wrtho nes ei bod yn rhy hwyr, fel yr ystyrid Owain yn y llys yn anfodlon ac yn wrthryfelwr; ‘Nid oes tystiolaeth fod Owain wedi symud.’"),
         url=_BRAD, lang="en"),
     "wi-brad-oxford": dict(short=_BRADSHORT,

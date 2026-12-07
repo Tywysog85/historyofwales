@@ -68,7 +68,7 @@ CITES["g49-calonlan-centre"] = dict(short=("Calon Lân Centre", "Canolfan Calon 
     url="https://calonlancentre.info/about-the-calon-lan-project/", lang="en")
 CITES["g49-calonlan-soc"] = dict(short=("The Calon Lân Society", "Cymdeithas Calon Lân"), t="Calon Lân: The Calon Lân Society",
     by=("The Calon Lân Society", "Cymdeithas Calon Lân"),
-    note=("A society formed to keep and promote the history of the hymn Calon Lân, which is often regarded as the second national anthem of Wales, and the life and work of its writer, Daniel James, Gwyrosydd, and of John Hughes, the composer of its tune; its history page tells that a bronze plaque to him was unveiled at Treboeth Public Hall in 1936.",
+    note=("A society formed to keep and promote the history of the hymn Calon Lân, which is often regarded as the second national anthem of Wales, and the life and work of its writer, Daniel James, Gwyrosydd, and of John Hughes, the composer of its tune; its history page says that a bronze plaque to him was unveiled at Treboeth Public Hall in 1936.",
           "Cymdeithas a ffurfiwyd i gadw a hyrwyddo hanes yr emyn Calon Lân, a gyfrifir yn aml yn ail anthem genedlaethol y Cymry, a bywyd a gwaith ei hawdur, Daniel James, Gwyrosydd, a John Hughes, cyfansoddwr y dôn; dywed ei thudalen hanes i blac efydd iddo gael ei ddadorchuddio ar Neuadd Gyhoeddus Treboeth yn 1936."),
     url="https://www.calonlan.wales/", lang=None)
 CITES["g49-clarin-gaiman"] = dict(short=("Clarín", "Clarín"), t="La huella de los colonos galeses en la Patagonia",

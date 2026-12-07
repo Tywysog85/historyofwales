@@ -1535,7 +1535,7 @@ NEWS = [
      "Mae gan un ar bymtheg o gerddi Cynddelw Brydydd Mawr, bardd mwyaf y 1100au, eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon a’i farwnad i Owain Gwynedd, ei amryson â Seisyll Bryffwrch am gadair Powys, ei gerddi i Fadog ap Maredudd, ei deulu a’i feibion, a’r rieingerdd i Efa, merch Madog.",
      "text-rhieingerdd-efa.html"),
     ("2026-11-17", "The History of Gruffudd ap Cynan in full", "Hanes Gruffudd ap Cynan yn llawn",
-     "The fourth book in the library of the old books in full: the life of Gruffudd ap Cynan, King of Gwynedd, the only life of a Welsh king written in the Middle Ages, the Welsh of Peniarth MS 17 beside Arthur Jones’s English of 1910.",
+     "The fourth book in the library of the old books in full: the life of Gruffudd ap Cynan, King of Gwynedd, the only life of a Welsh king written in the Middle Ages, the Welsh text of Peniarth MS 17 beside Arthur Jones’s English of 1910.",
      "Y pedwerydd llyfr yn llyfrgell yr hen lyfrau yn llawn: buchedd Gruffudd ap Cynan, brenin Gwynedd, yr unig fuchedd brenin o Gymro a ysgrifennwyd yn yr Oesoedd Canol, Cymraeg Llawysgrif Peniarth 17 wrth ochr Saesneg Arthur Jones o 1910.",
      "library-hanes-gruffudd-ap-cynan.html"),
     ("2026-11-17", "The Welsh longhouse", "Y tŷ hir",

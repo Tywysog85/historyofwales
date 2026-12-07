@@ -205,7 +205,7 @@ ADD['person:dic-aberdaron'] = dict(
     en=[
         '## Friends Along the Road',
         'From that village of fishermen Dic went out into the world, and wherever he went men of learning took notice of him. The first full account of his life is a memoir printed in London in 1822, so that any profit from it could provide for him, with subscriptions taken by William Rathbone, William Stanley Roscoe and other men of Liverpool.[[cite:f16a-roscoe]]',
-        'It tells that he learned to read the Bible in Cymraeg at about nine years old, taught by his mother and his younger brother.[[cite:f16a-roscoe]]',
+        'It says that he learned to read the Bible in Cymraeg at about nine years old, taught by his mother and his younger brother.[[cite:f16a-roscoe]]',
         'About 1804 he sailed with his father in a small boat to Liverpool, and his first errand there was to find a bookseller’s shop. People who met him gave him money and books, among them Virgil and Blair’s poem The Grave.[[cite:f16a-roscoe]]',
         'At Bangor he came to the notice of Dr William Cleaver, the bishop, who saw how rare his learning was, clothed him and gave him valuable books, among them Robert Stephens’s Greek Testament and the Greek lexicon of Schrevelius. From Bangor he went to live with the Rev. John Williams at Treffos in Anglesey, where he spent about half a year, chiefly on Greek.[[cite:f16a-roscoe]]',
         'In Anglesey he met some French refugees, who gave him a grammar of their language, and with their help he learned not only to read French but to speak it with a good accent. In time he spoke Italian as well, and both with great ease.[[cite:f16a-roscoe]]',

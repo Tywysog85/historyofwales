@@ -228,7 +228,7 @@ FAQ = {
          "Pryd y dihangodd Harri Tudur o Ddinbych-y-pysgod?",
          "Yn 1471, wedi gorchfygiad Lancaster yn Tewkesbury, cuddiodd Siasbar Tudur a’i nai Harri, pedair ar ddeg oed bryd hynny, am rai dyddiau yn Ninbych-y-pysgod nes y gallai llong eu cludo ymaith. Hwyliasant am Lydaw, ac ni welodd Harri Gymru eto nes iddo lanio yn Aberdaugleddau bedair blynedd ar ddeg yn ddiweddarach."),
         ("Who helped Harri Tudur in Tenby?",
-         "Samuel Lewis tells that Harri and his uncle were brought from Pembroke by Dafydd ap Thomas, a brother of Sir Rhys ap Thomas, and ‘received due attention from the mayor of the town’. The mayor was Griffith White, of a family of Tenby merchants, and when Harri became king he granted White a lease of all the crown lands round the town.",
+         "Samuel Lewis writes that Harri and his uncle were brought from Pembroke by Dafydd ap Thomas, a brother of Sir Rhys ap Thomas, and ‘received due attention from the mayor of the town’. The mayor was Griffith White, of a family of Tenby merchants, and when Harri became king he granted White a lease of all the crown lands round the town.",
          "Pwy a helpodd Harri Tudur yn Ninbych-y-pysgod?",
          "Dywed Samuel Lewis i Harri a’i ewythr gael eu dwyn o Benfro gan Ddafydd ap Thomas, brawd Syr Rhys ap Thomas, a chael gofal priodol gan faer y dref. Griffith White, o deulu o fasnachwyr y dref, oedd y maer, a phan ddaeth Harri yn frenin rhoddodd iddo brydles ar holl diroedd y goron o amgylch y dref."),
         ("Why did Jasper Tudor make Tenby his base?",

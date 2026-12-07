@@ -459,7 +459,7 @@ LONG["camddwr"] = dict(
         "## The place",
         "The Red Book gives it as ‘vrwydyr yg Kamdwr’, the battle at Camddwr.[[cite:b3e-brut-1073]] Camddwr means ‘the crooked water’, a name given to rivers for their winding course; Thomas Morgan explains it so for the Camddwr of Cardiganshire. More than one stream bears the name, and the chronicle does not say which of them saw the battle.[[cite:b3e-morgan-camddwr,b3e-brut-1073]]",
         "## What followed",
-        "The Brut does not name the winner at Camddwr in so many words. Its next entry for the south tells that the two sides met again at Gweunytwl, where Rhys and Rhydderch ‘prevailed a second time’, a battle that has a page of its own here.[[cite:b3e-brut-1074]]",
+        "The Brut does not name the winner at Camddwr in so many words. Its next entry for the south says that the two sides met again at Gweunytwl, where Rhys and Rhydderch ‘prevailed a second time’, a battle that has a page of its own here.[[cite:b3e-brut-1074]]",
         "The years after were hard for both victors. Rhydderch ap Caradog was killed by his cousin Meirchion ap Rhys ap Rhydderch.[[cite:b3e-brut-1074]] In 1078 Trahaearn of Gwynedd beat Rhys at Pwllgwdig, near Fishguard, and at the end of that year Rhys and his brother Hywel were killed by Caradog ap Gruffudd. Then Rhys ap Tewdwr began to reign.[[cite:b3e-brut-1076,b3e-lloyd-392]]",
     ],
     cy=[

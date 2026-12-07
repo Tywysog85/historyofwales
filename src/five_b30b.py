@@ -437,7 +437,7 @@ ADD["event:Camlann"] = dict(
         "A late triad keeps that memory in naming him one of the Three Royal Knights of Arthur’s court, famed for their beauty and wisdom in peace, while in war no warrior could stand against them.[[cite:g65-wcd-medrod]] In Welsh tradition, as one modern study puts it, there is no hint that Medrawd was a dishonest traitor.[[cite:g28-camelot-mordred]]",
         "## The Saint Who Rode from Camlan",
         "Of the three men who came through the battle, one became a saint of the south. Culhwch and Olwen names Cynwyl Sant as the third man who escaped from Camlan, the last to part from Arthur, on his horse Hengroen.[[cite:sp-cynwyl-lbs]]",
-        "The Lives of the British Saints makes Cynwyl a son of Dunawd, one of the founders of the monastery of Bangor Is-coed on the Dee, and tells that he later settled in the mountain basin of Caio, on the Roman road of Sarn Helen, and built his church on the knoll where the Annell meets another stream.[[cite:sp-cynwyl-lbs]]",
+        "The Lives of the British Saints makes Cynwyl a son of Dunawd, one of the founders of the monastery of Bangor Is-coed on the Dee, and says that he later settled in the mountain basin of Caio, on the Roman road of Sarn Helen, and built his church on the knoll where the Annell meets another stream.[[cite:sp-cynwyl-lbs]]",
         "Cynwyl Gaio and Cynwyl Elfed still bear his name, and the same book says that Cad Gamlan is ‘so often alluded to in the mediaeval Welsh bards’.[[cite:sp-cynwyl-lbs,g38-bg-cynwyl]]",
         "## As When Camlan Took Place",
         "The poets never let the battle go. When Llywelyn ap Gruffudd was killed in 1282, Gruffudd ab yr Ynad Coch made a great elegy for him, which is kept in the Red Book of Hergest.[[cite:me-elegy-dwb]]",

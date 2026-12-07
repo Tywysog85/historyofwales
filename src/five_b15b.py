@@ -1621,7 +1621,7 @@ ADD["town:town-llanthony"] = dict(
         "riddle. He meant the cloister of mountains that rings the church on every side.[[cite:f15b-gerald-nanthodeni]]",
         "## The Founders’ Prayer",
         "The two founders, William the knight and Ervistus the priest, had wanted the place to stay poor. They had heard the saying "
-        "that the church of Christ grows less in virtue as it grows in riches, and Gerald tells that they often prayed that their "
+        "that the church of Christ grows less in virtue as it grows in riches, and Gerald writes that they often prayed that their "
         "house might never gain great possessions. They were deeply troubled when its first lord, Hugh de Lacy, and others began to "
         "enrich it, and for love of poverty they turned down many offers of manors and churches.[[cite:f15b-gerald-poverty]]",
         "Their translator adds the story of the building. In 1108 the hermits raised a church on the site of their cell, which was "

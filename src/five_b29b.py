@@ -406,7 +406,7 @@ AB, G2, LL = "[[cite:f29b-lloyd-aberconwy]]", "[[cite:f29b-lloyd-1200]]", "[[cit
 ADD["battle:aberconwy1194"] = dict(
     en=[
         "## The White Monks at the River Mouth",
-        "The river mouth where Llywelyn first fought was already home to a new abbey, and its story runs beside his. Lloyd tells that in July 1186 a company of Cistercian monks from Strata Florida settled at Rhedynog Felen, not far from Caernarfon, and before long moved to the site near the mouth of the Conwy that was the seat of the abbey of Aberconwy for a century." + AB,
+        "The river mouth where Llywelyn first fought was already home to a new abbey, and its story runs beside his. Lloyd writes that in July 1186 a company of Cistercian monks from Strata Florida settled at Rhedynog Felen, not far from Caernarfon, and before long moved to the site near the mouth of the Conwy that was the seat of the abbey of Aberconwy for a century." + AB,
         "Lloyd found it impossible to say who first brought the monks to Gwynedd or gave them their first lands. Only one early giver’s name has come down: Gruffudd ap Cynan ab Owain, Llywelyn’s ally of 1194, who gave them Gelliniog on the Menai." + AB,
         "Later, when Llywelyn held power over all Gwynedd, he gave the abbey his special favour and protection, and his charter confirmed its lands in Creuddyn, Arfon, Eifionydd, Arllechwedd, Môn and Rhufoniog. Its pastures on the southern slopes of Snowdon, Lloyd wrote, stretched to the topmost crag of that monarch of mountains." + AB,
         "## Gruffudd ap Cynan, Monk of Aberconwy",

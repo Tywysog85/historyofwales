@@ -185,7 +185,7 @@ ADD["town:town-machynlleth"] = dict(
         "Calvinistic and Wesleyan Methodists, the Independents and the Baptists all had their places of worship, and "
         "the dissenters kept ten Sunday schools.[[cite:f12a-lewis-machynlleth]]",
         "In 1829 John Jones, a son of the town living in London, gave £1,000 to found day and Sunday schools here, and "
-        "the people raised the money for buildings round three sides of a square. Lewis also tells that Charles I, on "
+        "the people raised the money for buildings round three sides of a square. Lewis also says that Charles I, on "
         "his way to Chester, had a bed made ready for him in a house in the town called ‘the Garrison’, and that the "
         "bed and its furniture were kept with care at Esgair Llyferin in Meirionnydd.[[cite:f12a-lewis-machynlleth]]",
         "So the ancient capital was never only a memory of 1404. It was a working Welsh town of weavers, boatmen, "

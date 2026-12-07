@@ -171,7 +171,7 @@ P_EN = [
     "!! penbryn",
     "One of the oldest poems in Cymraeg remembers that day. In the Black Book of Carmarthen is the elegy for Geraint son of Erbin, a prince of Dyfnaint who fought and fell at Llongborth, and in the middle of it Arthur himself appears.",
     "> In Llongborth I saw Arthur, and brave men who hewed down with steel, emperor, and conductor of the toil. In Llongborth Geraint was slain, a brave man from the region of Dyvnaint. | Geraint son of Erbin, Black Book of Carmarthen, in W. F. Skene’s English",
-    "Wilson and Blackett followed Geraint inland. A saint’s Life tells that he was mortally wounded in the battle and that a coffin was sent for him from Brittany as he lay dying. Three and a half miles from the beach is a farm called Bedd Geraint, the Grave of Geraint, with a great grave mound, and close by stands the stone of Bledri, another man of that day.[[cite:ab-wb-camlann]] The poem, the farm name and the beach name all point to the same stretch of coast.",
+    "Wilson and Blackett followed Geraint inland. A saint’s Life records that he was mortally wounded in the battle and that a coffin was sent for him from Brittany as he lay dying. Three and a half miles from the beach is a farm called Bedd Geraint, the Grave of Geraint, with a great grave mound, and close by stands the stone of Bledri, another man of that day.[[cite:ab-wb-camlann]] The poem, the farm name and the beach name all point to the same stretch of coast.",
     "!! llanborth",
     "!! blackbook",
     "-> person-geraint-fab-erbin.html | Geraint Fab Erbin",

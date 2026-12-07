@@ -17,7 +17,7 @@ PEOPLE = [
    "The poet of Môn who praised Llywelyn the Great, made the elegies of Llywelyn and his sons Gruffudd and Dafydd, and called himself pencerdd of Llywelyn ap Gruffudd.",
    "Bardd o Fôn a folodd Lywelyn Fawr, a luniodd farwnadau Llywelyn a’i feibion Gruffudd a Dafydd, ac a’i galwodd ei hun yn bencerdd Llywelyn ap Gruffudd.",
    ["Dafydd Benfras was the son of Llywarch, and his home was in Môn. He sang the praise of Llywelyn ab Iorwerth and his elegy in 1240, and elegies too for Gruffudd ap Llywelyn in 1244 and Dafydd ap Llywelyn in 1246.",
-    "He praised the young Llywelyn ap Gruffudd and his first victories, in Ceredigion in 1256 and in Dyfed and Glamorgan in 1257. Bleddyn Fardd’s elegy for him tells that he was killed in Deheubarth and buried at Llangadog."],
+    "He praised the young Llywelyn ap Gruffudd and his first victories, in Ceredigion in 1256 and in Dyfed and Glamorgan in 1257. Bleddyn Fardd’s elegy for him says that he was killed in Deheubarth and buried at Llangadog."],
    ["Roedd Dafydd Benfras yn fab i Lywarch, a Môn oedd ei gartref. Canodd fawl i Lywelyn ab Iorwerth a’i farwnad yn 1240, a marwnadau hefyd i Ruffudd ap Llywelyn yn 1244 ac i Ddafydd ap Llywelyn yn 1246.",
     "Canodd glod Llywelyn ap Gruffudd ifanc a’i fuddugoliaethau cyntaf, yng Ngheredigion yn 1256 ac yn Nyfed a Morgannwg yn 1257. Mae marwnad Bleddyn Fardd iddo yn dweud iddo gael ei ladd yn y Deheubarth a’i gladdu yn Llangadog."]),
  P("madog-benfras", "medieval", "fl. c. 1320–1360", "Madog Benfras", "Madog Benfras", "Poet of the cywydd", "Bardd y cywydd", "", "words",
