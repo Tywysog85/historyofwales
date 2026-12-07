@@ -16,7 +16,7 @@ import importlib
 GROUPS = ["ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival", "industrial", "modern", "today"]  # the eras in data.py
 FILES = []
 for _g in GROUPS:
-    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h"):
+    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h", "_i"):
         try:
             FILES.append(importlib.import_module(f"place_long_{_g}{_s}"))
         except ModuleNotFoundError as _err:
@@ -82,7 +82,7 @@ for _k in ("aberffraw", "llysrhosyr", "garthcelyn", "deganwy", "dinasemrys", "ma
 # comes from elsewhere (places3, slate, factplaces ...) is grown in src/long.py, from GROW_REST.
 GROWN = []
 for _g in GROUPS:
-    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h"):
+    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h", "_i"):
         try:
             GROWN.append(importlib.import_module(f"place_grow_{_g}{_s}"))
         except ModuleNotFoundError as _err:

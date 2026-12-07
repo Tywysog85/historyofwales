@@ -152,6 +152,14 @@ PLACE_PHOTOS.update({
  "plas-newydd-llangollen": ("Plas Newydd, Llangollen - geograph.org.uk - 1877415.jpg", "The carved black-and-white front of Plas Newydd, Llangollen, home of the Ladies of Llangollen", "Ffrynt du a gwyn cerfiedig Plas Newydd, Llangollen, cartref Boneddigesau Llangollen", "Christine Johnstone, CC BY-SA 2.0"),
 })
 
+# Llancaiach Fawr, Tredegar House, the Welsh National War Memorial and Penarth Fawr from Cadw and the National Trust (day 7, 7 December 2026), pictures from _research/day7/pictures.json
+PLACE_PHOTOS.update({
+ "llancaiach-fawr": ("Llancaiach Fawr - geograph.org.uk - 3169760.jpg", "Llancaiach Fawr, the Prichards’ semi-fortified manor house near Nelson", "Llancaiach Fawr, maenordy lled-amddiffynnol y Prichardiaid ger Nelson", "Jeremy Bolwell, CC BY-SA 2.0"),
+ "tredegar-house": ("Tredegar House 1 (16984431737).jpg", "The red-brick Restoration front of Tredegar House, Newport", "Ffrynt brics coch Tŷ Tredegar o gyfnod yr Adferiad, Casnewydd", "Tony Hisgett, CC BY 2.0"),
+ "national-war-memorial-cardiff": ("Welsh National War Memorial, May 2023.jpg", "The Welsh National War Memorial in Alexandra Gardens, Cardiff", "Cofeb Ryfel Genedlaethol Cymru yng Ngerddi Alexandra, Caerdydd", "Dominic Nelson, CC BY-SA 4.0"),
+ "penarth-fawr": ("Penarth Fawr, near Chwilog, Pwllheli - geograph.org.uk - 172951.jpg", "Penarth Fawr, the medieval hall house of 1476 near Chwilog", "Penarth Fawr, neuadd-dŷ ganoloesol 1476 ger Chwilog", "Stephen Elwyn Roddick, CC BY-SA 2.0"),
+})
+
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
 for _i in range(1, 31):
