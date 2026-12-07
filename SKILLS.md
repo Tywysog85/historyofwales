@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Bigger Dictionary batches (7 Dec 2026, day 8):** 3 helpers comfortably write 6 people each (or 4 sites) in ~25 min from PC texts; new `people2<x>.py` still needs a line in `people2.py` (letters past z: `people2zb`). The agent tool's worktree mode needs the shell cwd inside the repo (`cd` first) or it says "not in a git repository".
 - **Shared names and generic places in long-read links (7 Dec 2026, review item 1–2):** `src/mentions.py` links a person whose name ends in a common Welsh surname (`COMMON`) only when the same paragraph names a year inside their life (search index "y"); Bridgend/Newtown (`GENERIC`) link only when the story names their area. Add a surname or town there when a wrong link turns up.
 - **What's New batch lists (7 Dec 2026):** a batch line's page list is `GROUPS["YYYY-MM-DD|link"]` in `src/whatsnew.py` (addresses like `events/x`); a plain-link key serves every line with that link, which once gave Roald Dahl's line another day's 60 pages. To find a batch's pages: `git log -S"<title>" -- src/whatsnew.py`, then the `WOVEN[...]`/`ADD[...]` keys or `src/added.json` lines in that commit.
 - **Proofreading a Library scan (7 Dec 2026):** page pictures at `https://archive.org/download/<id>/page/n<leaf>_w900.jpg` (leaf = printed page + offset; Anwyl: p. 51 = n70); list odd words by checking the text's words against every word in `src/*.py`; mark the book in `library.PROOFREAD` for the reader note.
