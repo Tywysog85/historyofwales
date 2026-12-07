@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Poet still in copyright (7 Dec 2026, Guto'r Glyn):** a `pp_` page with `poems=[]` plus factEn/factCy and noteEn/noteCy; quote ≤4 lines a poem with my own English and link the poem (`gutorglyn.net/gutorglyn/poem/?poem-selection=NNN`). Add whole poems only after the Centre's written yes.
 
 - **Cadw reports when Cadw/Coflein are blocked** (7 Dec): full listed-building reports load from `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`. Note: `tools/page_lines.py` overwrites `/tmp/page_<kind>_*.json` with the woven text once a WOVEN entry exists, so keep the originals before weaving.
 - **Cadw report ids (7 Dec 2026):** the scheduled-monument report (`.../reports/sam/FullReport?lang=en&id=`) wants the numeric RecordNumber (from `tools/data/sites_cadw.json`), not the SAM code (500 error); listed-building ids are on Wikidata as P1459. **Small Commons originals:** fetch_photos asks width 1280/960, which 429s forever on files narrower than that; check `iiprop=size` and fetch with a smaller width (e.g. 500) by patching `F.get`.

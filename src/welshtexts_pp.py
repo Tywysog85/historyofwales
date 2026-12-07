@@ -15,6 +15,8 @@ Each page is one file in src/poets_poems/ (pp_<id>.py) holding a dict P:
                 English and Cymraeg must have the same number of entries. At least 2,200 English words (a 10-minute read).
   poems         list of dict(en, cy titles, welsh=[lines, "" between verses], english=[lines], where=(en, cy) the edition,
                 number and pages, url=the scan). The English is my own unless "old": True (an English printed before 1925).
+  poems may be [] for a poet whose poems are still in copyright: then give factEn/factCy (the fact-box line) and
+                noteEn/noteCy (where the whole poems are), and quote only a few lines of each poem in the guide.
   links         [(page, en, cy)]; refs: reading items like refs.P/refs.B tuples; cites: CITES entries for [[cite:key]]
 The Welsh is printed in the spelling of the old edition it comes from, mending only certain scan slips.
 """
@@ -57,10 +59,15 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
     TEXTS.append(dict(id=_id, en=p["en"], cy=p["cy"], date=p["date"], dateCy=p["dateCy"], era=p.get("era", "glyndwr"),
                       sumEn=p["sumEn"], sumCy=p["sumCy"], kept=p["kept"], pic=p["pic"]))
     nl = sum(1 for q in p["poems"] for x in q["welsh"] if x)
-    pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in Welsh"]
-    pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {len(p['poems'])} o gerddi, {nl} o linellau yn Gymraeg"]
-    PAGES[_id] = dict(pEn=pen + [figs.get(x, x) for x in p["guideEn"]] + ["## The text on this page", _NOTE[0]],
-                      pCy=pcy + [figs.get(x, x) for x in p["guideCy"]] + ["## Y testun ar y dudalen hon", _NOTE[1]],
+    if p["poems"]:
+        pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in Welsh"]
+        pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {len(p['poems'])} o gerddi, {nl} o linellau yn Gymraeg"]
+    else:  # poems still in copyright: guide and short quotes only, the whole poems linked (noteEn/noteCy say where)
+        pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {p['factEn']}"]
+        pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {p['factCy']}"]
+    note = (p.get("noteEn", _NOTE[0]), p.get("noteCy", _NOTE[1]))
+    PAGES[_id] = dict(pEn=pen + [figs.get(x, x) for x in p["guideEn"]] + ["## The text on this page", note[0]],
+                      pCy=pcy + [figs.get(x, x) for x in p["guideCy"]] + ["## Y testun ar y dudalen hon", note[1]],
                       people=[p["poet"]] + p.get("people", []),
                       links=[(f"person-{p['poet']}.html", p["poetName"], p["poetName"])] + p.get("links", []))
     REFS[f"text-{_id}"] = dict(dwb=[p["poet"]] + p.get("dwb", []), items=p.get("refs", []))
