@@ -125,7 +125,7 @@ add("Q13126896", "welsh", "The sons of Cynan ab Owain Gwynedd", "Meibion Cynan a
 add("Q13130661", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th–13th century",
     "The motte at Abergwyngregyn, beside the royal court where Llywelyn ab Iorwerth and Siwan lived. Siwan died here in 1237.",
     "Y mwnt yn Abergwyngregyn, wrth ymyl y llys brenhinol lle bu Llywelyn ab Iorwerth a Siwan yn byw. Bu farw Siwan yma yn 1237.",
-    ["person-siwan.html", "person-llywelyn-fawr.html"])
+    ["place-aber-castle-mound.html", "person-siwan.html", "person-llywelyn-fawr.html"])
 add("Q7162120", "welsh", "The princes of Gwynedd (by tradition); the house c. 1600", "Tywysogion Gwynedd (yn ôl traddodiad); y tŷ tua 1600", "13th century",
     "Welsh tradition holds that this house at Abergwyngregyn stands on Garth Celyn, the court of Llywelyn ap Gruffudd.",
     "Yn ôl traddodiad Cymru saif y tŷ hwn yn Abergwyngregyn ar Garth Celyn, llys Llywelyn ap Gruffudd.",
@@ -481,7 +481,7 @@ add("Q24661848", "norman", "The de Braose lords", "Arglwyddi de Braose", "12th c
 add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
     "Welsh tradition holds that Llywelyn ap Gruffudd sheltered in a cave near Aberedw on the eve of his death in December 1282.",
     "Yn ôl traddodiad Cymru cysgododd Llywelyn ap Gruffudd mewn ogof ger Aberedw y noson cyn ei farw yn Rhagfyr 1282.",
-    ["person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
+    ["place-aberedw-castle.html", "person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
 add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "", "")
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
@@ -553,7 +553,16 @@ add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14
     "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
     ["place-weobley-castle.html", "person-rhys-ap-thomas.html"])
 add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
-add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
+add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "",
+    ["place-amroth-castle.html", "battle-tenby-taken-by-night.html"])
+add("Q17743787", "later", "The Cardigan Poor Law Union", "Undeb Deddf y Tlodion Aberteifi", "1839–40",
+    "Not a medieval castle: the Cardigan Union workhouse above St Dogmaels, recorded as Albro Castle after 1904.",
+    "Nid castell canoloesol: wyrcws Undeb Aberteifi uwchben Llandudoch, a gofnodwyd fel Castell Albro wedi 1904.",
+    ["place-albro-castle.html", "story-rebecca-riots.html"])
+add("Q13126881", "norman", "The lords of the manor of Aberyscir", "Arglwyddi maenor Aberysgir", "12th–13th century",
+    "A motte by Aberyscir church, across the Yscir from the Roman fort of Y Gaer; Bernard of Neufmarché gave the manor to Sir Hugh Surdwal.",
+    "Mwnt wrth eglwys Aberysgir, dros afon Ysgir o gaer Rufeinig Y Gaer; rhoddodd Bernard de Neufmarché y faenor i Syr Hugh Surdwal.",
+    ["place-aberyscir-castle.html", "place-ygaer.html"])
 
 
 # Photos from Wikimedia Commons: Wikidata id -> (file name, photographer or source, licence)
