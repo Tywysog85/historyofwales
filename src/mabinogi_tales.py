@@ -362,3 +362,7 @@ for _k, _v in _five.adds("mabinogion").items():
         raise SystemExit(f"src/five_*.py: mabinogion '{_k}' has no tale in src/mabinogi_tales*.py")
     BY_ID[_k]["pEn"] = list(BY_ID[_k]["pEn"]) + list(_v["en"])
     BY_ID[_k]["pCy"] = list(BY_ID[_k]["pCy"]) + list(_v["cy"])
+for _k, _v in _five.woven("mabinogion").items():  # woven (7 Dec 2026): the whole page text rewritten as one story
+    if _k not in BY_ID:
+        raise SystemExit(f"src/woven_*.py: mabinogion '{_k}' has no page in src/mabinogi_tales*.py")
+    BY_ID[_k]["pEn"], BY_ID[_k]["pCy"] = list(_v["en"]), list(_v["cy"])

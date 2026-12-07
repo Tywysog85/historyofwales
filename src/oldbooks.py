@@ -214,3 +214,10 @@ if "red" in PAGES:
         PAGES["red"][_key] = _p[:_at] + _BKM.RED_MID[_lang] + _p[_at:] + _BKM.RED_END[_lang]
 if "white" in PAGES:
     PAGES["white"]["links"] = list(PAGES["white"].get("links", [])) + [("story-peniarth-28-and-the-four-ancient-books.html", "Peniarth 28 and the Four Ancient Books of Wales", "Peniarth 28 a Phedwar Llyfr Hynafol Cymru")]
+
+# Woven book pages (7 Dec 2026, src/woven_*.py kind "book"): the whole page text, every section above included,
+# rewritten as one story; it replaces them here at the very end
+for _k, _v in _five.woven("book").items():  # woven (7 Dec 2026): the whole page text rewritten as one story
+    if _k not in PAGES:
+        raise SystemExit(f"src/woven_*.py: book '{_k}' has no page in src/oldbooks.py")
+    PAGES[_k]["pEn"], PAGES[_k]["pCy"] = list(_v["en"]), list(_v["cy"])
