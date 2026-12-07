@@ -1305,3 +1305,13 @@ T26 = {"place-chepstow.html": "Chepstow Castle History: Britain’s Oldest Stone
        "person-catrin-o-ferain.html": "Catrin o Ferain (Catrin of Berain): Mam Cymru, Mother of Wales",
        "person-lewis-jones-patagonia.html": "Lewis Jones: Founder of Trelew and the Welsh in Patagonia"}
 T.update(T26)
+# 7 Dec 2026 afternoon: titles for pages in Ifan's Search Console and visitor screenshots
+T27 = {"person-ifor-williams.html": "Sir Ifor Williams: The Scholar Who Unlocked Aneirin and Taliesin",
+       "event-llangrannog.html": "Urdd Camp Llangrannog, 1932: Wales’s Favourite Youth Camp",
+       "battle-crecy.html": "The Welsh at Crécy, 1346: Archers and Spearmen of Wales",
+       "place-celyn.html": "Capel Celyn: The Village Drowned for Liverpool’s Water",
+       "person-gwen-john.html": "Gwen John: The Painter from Tenby, Rodin and Meudon",
+       "person-jimmy-wilde.html": "Jimmy Wilde, the Mighty Atom: Wales’s Great Flyweight Champion",
+       "text-sibyl.html": "The Prophecy of the Sibyl: A Medieval Welsh Prophecy",
+       "text-crist-iesu-lleufer.html": "Crist Iesu Lleufer: Christ Jesus, Lord of Light, a Red Book Poem"}
+T.update(T27)

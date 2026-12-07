@@ -88,10 +88,17 @@
     /* punctuation counts as a space, as in what is typed, so "XC–CIV" and "(Caniadau" hold whole words (outside review, 7 Dec 2026, item 4) */
     x.n = plain(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = plain(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
   }
-  function get(u, how) { return fetch(u, how ? { cache: how } : undefined).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }); }
+  /* A download that hangs on a weak phone signal is given up after `ms` (Ifan, 7 Dec 2026: search sat on "Loading…" on 4G),
+     so the reader gets "Try again" instead of waiting for ever. */
+  function get(u, how, ms) {
+    var o = how ? { cache: how } : {}, ac = ms && window.AbortController ? new AbortController() : null, t = 0;
+    if (ac) { o.signal = ac.signal; t = setTimeout(function () { ac.abort(); }, ms); }
+    return fetch(u, o).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); })
+      .then(function (j) { clearTimeout(t); return j; }, function (er) { clearTimeout(t); throw er; });
+  }
   function rowsOf(j) { return Array.isArray(j) ? { v: "", r: j } : j; }
   function texts(d, v, tries) {
-    return get("search-text.json?v=" + encodeURIComponent(v), tries >= 2 ? undefined : "reload").then(function (j) {
+    return get("search-text.json?v=" + encodeURIComponent(v), tries >= 2 ? undefined : "reload", 60000).then(function (j) {
       var bs = Array.isArray(j) ? j : j.b;
       if ((Array.isArray(j) ? "" : j.v) !== v || bs.length !== d.length) throw new Error("release mismatch");
       return bs;
@@ -102,13 +109,14 @@
       if (box && !box.hidden && box.querySelector("input").value.trim() && document.activeElement === box.querySelector("input")) render(true);
       return d;
     }, function () {
+      if (data !== d) return d;   // a newer release has arrived meanwhile: its own descriptions are on their way
       if (tries > 0) return new Promise(function (ok) { setTimeout(ok, 2500); }).then(function () { return texts(d, v, tries - 1); });
       /* titles still work without the descriptions; the results say so, with a button to try again */
       if (data === d) { textFailed = true; if (box && !box.hidden && box.querySelector("input").value.trim()) render(true); }
       return d;
     });
   }
-  function take(j) {
+  function take(j, later) {
     j = rowsOf(j);
     var v = {}, tv2 = {};
     var d = j.r.map(function (r) { var x = { k: r[0], t: r[1], c: r[2], u: r[3], y: r[4], e: r[5], b: ["", ""] }; if (r[6]) x.w = r[6]; if (r[7]) x.a = r[7]; return x; });
@@ -119,7 +127,7 @@
       (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv2[w] = 1; });
     });
     tv = tv2; vocab = Object.keys(v); data = d; ver = j.v; at = Date.now(); textFailed = false;
-    full = texts(d, j.v, 2);
+    full = later ? null : texts(d, j.v, 2);   // a kept copy waits for the fresh titles before asking for its descriptions
     return d;
   }
   function load() {
@@ -135,7 +143,21 @@
       return Promise.resolve(data);
     }
     if (loading) return loading;
-    loading = get("search-core.json", "no-cache").then(function (j) { loading = null; return take(j); }, function (er) { loading = null; throw er; });
+    /* Phones (Ifan, 7 Dec 2026): the copy of the titles kept from an earlier visit (sw.js keeps it) is used at once, so search
+       works straight away on a slow signal; the fresh copy is still asked for, and replaces it when it is from a newer release. */
+    var saved = window.caches && caches.match ? caches.match("/search-core.json").then(function (r) { return r ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null);
+    var fresh = get("search-core.json", "no-cache", 25000);
+    loading = new Promise(function (ok, no) {
+      var done = false;
+      saved.then(function (j) { if (j && !done && !data) { try { take(j, true); done = true; ok(data); } catch (e) {} } });
+      fresh.then(function (j) {
+        if (!data || rowsOf(j).v !== ver) {
+          var was = done; take(j);
+          if (was && box && !box.hidden && box.querySelector("input").value.trim()) render(true);
+        } else if (!full) full = texts(data, ver, 2);
+        if (!done) { done = true; ok(data); }
+      }, function (er) { if (!done) { done = true; no(er); } else if (!full) full = texts(data, ver, 2); });   // no signal: the kept copy's own descriptions
+    }).then(function (d) { loading = null; return d; }, function (er) { loading = null; throw er; });
     return loading;
   }
   var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4, text: 2, book: 2 };

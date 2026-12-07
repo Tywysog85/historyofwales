@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Capel Celyn, Gwen John, Mary Jones and the Welsh at Crécy", "Capel Celyn, Gwen John, Mari Jones a’r Cymry yn Crécy",
+     "Ten pages grow into full reads: the farms and families of Capel Celyn before the water came, Gwen John from Tenby to Meudon, Mary Jones’s later life at Bryn-crug, Sir John Williams and the National Library, Jimmy Wilde, the Urdd camp at Llangrannog, Ysbaddaden Bencawr, the men of Wales at Crécy, and two old poems from the Red Book, the Prophecy of the Sibyl and Crist Iesu Lleufer.",
+     "Mae deg tudalen yn tyfu’n ddarlleniadau llawn: ffermydd a theuluoedd Capel Celyn cyn i’r dŵr ddod, Gwen John o Ddinbych-y-pysgod i Meudon, bywyd diweddarach Mari Jones ym Mryn-crug, Syr John Williams a’r Llyfrgell Genedlaethol, Jimmy Wilde, gwersyll yr Urdd yn Llangrannog, Ysbaddaden Bencawr, gwŷr Cymru yn Crécy, a dwy hen gerdd o’r Llyfr Coch, Proffwydoliaeth Sibli a Crist Iesu Lleufer.",
+     "place-celyn.html"),
+    ("2026-12-07", "The Llywel Stone", "Carreg Llywel",
+     "Saved from becoming a gatepost by the road from Trecastle: a stone of Brycheiniog that names Maccutrenus in Latin and in ogham, with three carved figures on its back and, some scholars thought, the bards’ sign of the three rays.",
+     "Achubwyd rhag bod yn bostyn llidiart ar fin y ffordd o Drecastell: carreg o Frycheiniog sy’n enwi Maccutrenus yn Lladin ac mewn ogam, gyda thri ffigur wedi’u cerfio ar ei chefn ac, ym marn rhai ysgolheigion, arwydd y beirdd o’r tri phelydr.",
+     "story-llywel-stone.html"),
+    ("2026-12-07", "Bleddyn ap Maenarch, Last King of Brycheiniog", "Bleddyn ap Maenarch, Brenin Olaf Brycheiniog",
+     "The king who united Brychan’s land again and fell beside Rhys ap Tewdwr in 1093, defending his life, his liberty and his country against Bernard de Neufmarché; and the lane near Brecon still called Heol y Cymry.",
+     "Y brenin a unodd wlad Brychan eto ac a syrthiodd wrth ochr Rhys ap Tewdwr yn 1093, yn amddiffyn ei fywyd, ei ryddid a’i wlad rhag Bernard de Neufmarché; a’r lôn ger Aberhonddu a elwir o hyd yn Heol y Cymry.",
+     "story-bleddyn-ap-maenarch.html"),
+    ("2026-12-07", "When Radnorshire Spoke Cymraeg", "Pan Siaradai Maesyfed Gymraeg",
+     "Maesyfed was always Welsh: the chapels of the Cwmdeuddwr hills, the last stronghold of the language, the old woman of Glascwm and the harriers that only understood Cymraeg.",
+     "Bu Maesyfed yn Gymreig erioed: capeli bryniau Cwmdeuddwr, cadarnle olaf yr iaith, hen wraig Glasgwm a’r bytheiaid na ddeallent ond Cymraeg.",
+     "story-radnorshire-cymraeg.html"),
     ("2026-12-07", "Two Chapels and a Ring of Churches", "Dau Gapel a Chylch o Eglwysi",
      "Three new local stories: Maesyronnen above Glasbury, the cow-house the Dissenters of Hay made into a chapel in 1696; the ring of St Michael’s churches that, by old Radnorshire tradition, keeps the dragon of Radnor Forest asleep; and Soar-y-Mynydd, the little white chapel Ebenezer Richard of Tregaron raised for the shepherds of the upper Tywi, still holding its services in Cymraeg.",
      "Tair stori leol newydd: Maesyronnen uwchben y Clas-ar-Wy, y beudy a wnaeth Anghydffurfwyr y Gelli yn gapel yn 1696; y cylch o eglwysi Mihangel sydd, yn ôl hen draddodiad Sir Faesyfed, yn cadw draig Fforest Clud ynghwsg; a Soar-y-Mynydd, y capel bach gwyn a gododd Ebenezer Richard o Dregaron i fugeiliaid blaenau Tywi, sy’n dal i gynnal ei oedfaon yn Gymraeg.",
