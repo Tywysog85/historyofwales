@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Long-read "Next on this subject" card** (7 Dec 2026): the pager link in `story_page` (build.py) has class `pg-next`, styled in `src/v6.css` as a dark card with a gold left strip; don't give it `btn solid` again (that draws a cream pill that overflows on phones).
 Short forms; full wording in the archive (see the pointer at the end).
 
 - **Release and accessibility checks (7 Dec 2026):** `src/release_checks.py` runs in the build (search marks match, newest 12 What's New links in search, ld+json parses, `#section` and scripted map/timeline targets exist, castle map years match place pages, print text dark); a castle's map year comes from Wikidata, fix it in `YEAR_FIX` in `tools/castles_from_wikidata.py`. Browser: `AXE=<axe.min.js> node tools/a11y_check.js` (axe WCAG 2.2 AA, keyboard, 200/400% zoom, reduced motion, forced colours, returning visitor, midnight with `page.clock.fastForward`; `runFor` hangs on the 3D home page).
