@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Pages Told in Full: Henry Tudor’s Escape, Gerald’s Journey, Riothamus and the Carmarthen Eisteddfod", "Deuddeg Tudalen Arall yn Llawn: Dihangfa Harri Tudur, Taith Gerallt, Riothamus ac Eisteddfod Caerfyrddin",
+     "Henry Tudor’s escape from Tenby; Gerald’s journey round Wales; Riothamus, king of the Britons, in Gaul; Nest’s sons in Ireland; the Bible revised; Iolo’s Gorsedd at the Carmarthen eisteddfod of 1819; Newport and Rebecca; the Abbey Works; free prescriptions; John Jenkins; the 2008 Grand Slam; and Geraint Thomas’s Tour.",
+     "Dihangfa Harri Tudur o Ddinbych-y-pysgod; taith Gerallt o gwmpas Cymru; Riothamus, brenin y Brythoniaid, yng Ngâl; meibion Nest yn Iwerddon; diwygio’r Beibl; Gorsedd Iolo yn eisteddfod Caerfyrddin 1819; Casnewydd a Becca; Gwaith yr Abaty; presgripsiynau am ddim; John Jenkins; Camp Lawn 2008; a Thaith Geraint Thomas.",
+     "event-escape-from-tenby.html"),
     ("2026-12-07", "Twelve Pages Told in Full: Armes Prydein, the Vikings, a Prince Called Arthur and More", "Deuddeg Tudalen yn Llawn: Armes Prydein, y Llychlynwyr, Tywysog o’r Enw Arthur a Mwy",
      "Armes Prydein and the call to win back Britain; Rhodri Mawr against the Vikings and the fleet in the Severn; Cetill, Maes Cogwy, Caereinion and Cefnllys; Prince Arthur Tudor; the Llanelli railway strike; Cardiff becoming a city; the old county names; and Wales back at the World Cup.",
      "Armes Prydein a’r alwad i adennill Prydain; Rhodri Mawr yn erbyn y Llychlynwyr a’r llynges yn Hafren; Cetill, Maes Cogwy, Caereinion a Chefnllys; y Tywysog Arthur Tudur; streic y rheilffordd yn Llanelli; Caerdydd yn dod yn ddinas; hen enwau’r siroedd; a Chymru’n ôl yng Nghwpan y Byd.",
