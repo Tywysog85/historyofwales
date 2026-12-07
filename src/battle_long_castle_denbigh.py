@@ -18,7 +18,7 @@ WILLIAMS = (P, "John Williams", "Ancient and Modern Denbigh: a Descriptive Histo
 LEWIS = (P, "Samuel Lewis", "A Topographical Dictionary of Wales", "S. Lewis, London, 1833 and 1849",
          "The parish-by-parish gazetteer of Wales, with a long article on Denbigh and its castle.",
          "Geiriadur plwyf wrth blwyf o Gymru, gydag erthygl hir ar Ddinbych a’i chastell.",
-         "https://www.british-history.ac.uk/topographical-dict/wales/pp269-292")
+         "https://www.british-history.ac.uk/topographical-dict/wales/pp288-304")
 
 LONG["denbighgreen"] = dict(
     people=[],

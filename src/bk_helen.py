@@ -222,5 +222,5 @@ WIRE = {
                "Coel, Helen, Constantius and Constantine told by a Welsh historian.", "Coel, Elen, Constantius a Chystennin gan hanesydd Cymreig.", _MOR),
               (_O, "Lady Charlotte Guest (trans.)", "The Mabinogion", "London, 1849",
                "Peredur and the Empress of Cristinobyl; the Dream of Macsen and the roads of Helen.",
-               "Peredur ac Ymerodres Cristinobl; Breuddwyd Macsen a ffyrdd Elen.", "https://archive.org/details/mabinogion00gues")]),
+               "Peredur ac Ymerodres Cristinobl; Breuddwyd Macsen a ffyrdd Elen.", "https://archive.org/details/TheMabinogionGuest1877")]),
 }
