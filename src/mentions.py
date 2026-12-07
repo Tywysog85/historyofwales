@@ -86,7 +86,7 @@ def setup(index, pages):
                 b = x.get("b") or ""
                 BLURB[x["u"]] = (" ".join(b) if isinstance(b, list) else str(b)).lower()
         alts = sorted(names, key=len, reverse=True)
-        rx = re.compile(r"(?<![\w’'-])(" + "|".join(re.escape(a) for a in alts) + r")(?![\w-])") if alts else None
+        rx = re.compile(r"(?<![\w’'-])(" + "|".join(re.escape(a) for a in alts) + r")(?![\w-]|[’']r\b)") if alts else None
         _NAMES[lang] = (rx, names)
 
 
