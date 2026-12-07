@@ -530,7 +530,8 @@ add("Q3395336", "later", "Lloyd Hesketh Bamford-Hesketh", "Lloyd Hesketh Bamford
     ["place-gwrych-castle.html"])
 add("Q2968597", "later", "The Williams and Hughes families", "Teuluoedd Williams a Hughes", "rebuilt 1830s", "", "",
     ["place-bodelwyddan-castle.html"])
-add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "")
+add("Q4980841", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1830s", "", "",
+    ["place-bryn-bras-castle.html", "place-penrhyn.html"])
 add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Mansel Talbot", "1830s", "", "",
     ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
@@ -552,7 +553,23 @@ add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
     "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
     ["place-weobley-castle.html", "person-rhys-ap-thomas.html"])
-add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "")
+add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "",
+    ["place-llandaff-bishops-palace.html", "place-llandaf.html"])
+add("Q4923814", "norman", "The Marcher lords of Blaenllyfni", "Arglwyddi’r Mers ym Mlaenllyfni", "by 1208",
+    "A stone castle near Llangorse Lake, razed in 1233.", "Castell carreg ger Llyn Syfaddan, a chwalwyd yn 1233.",
+    ["place-blaenllyfni-castle.html", "place-llangorse-crannog.html"])
+add("Q4925839", "norman", "First named in 1195", "Enwir gyntaf yn 1195", "1195",
+    "Taken by Llywelyn ap Gruffudd in 1262.", "Cipiwyd gan Lywelyn ap Gruffudd yn 1262.",
+    ["place-bleddfa-castle.html", "place-pilleth.html"])
+add("Q20584311", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound above the Severn near Llandinam.", "Twmpath castell uwchben Hafren ger Llandinam.",
+    ["place-bron-felin-motte.html"])
+add("Q4980826", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "On the old boundary between Kerry and Clun.", "Ar yr hen ffin rhwng Ceri a Cholunwy.",
+    ["place-bryn-amlwg-castle.html", "battle-ceri.html"])
+add("Q20584874", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "Guards the Conwy crossing at Tal-y-cafn.", "Yn gwarchod croesfan afon Conwy yn Nhal-y-cafn.",
+    ["place-bryn-castell.html", "event-revenge-for-rhodri.html"])
 add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
 
 
