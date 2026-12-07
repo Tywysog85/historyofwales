@@ -321,7 +321,15 @@ PAGE = {
     "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",  # Ifan's own Glyndyfrdwy model (27 Nov 2026)
     "place-glyndyfrdwy.html": "c:Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg",
-    "place-llys-nefyn.html": "c:Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg",  # Llys Nefyn (6 Dec 2026)  # Glyndyfrdwy place page (6 Dec 2026)
+    "place-llys-nefyn.html": "c:Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg",  # Llys Nefyn (6 Dec 2026)
+    "place-llan-faes.html": 'c:Eleanor de Montfort effigy, St Mary & Nicholas Beaumaris, formerly thought to be of Joan.jpg',
+    "place-ystumgwern.html": 'c:25500 Harlech Castle, inner ward, granary Harlech 20240530 0046.jpg',
+    "place-bryn-euryn.html": 'c:Bryn Euryn, 1795.jpg',
+    "place-dinorben.html": 'c:Bryngaer Dinorben hill fort inner bank 1922 (Section 20) workman by spoil.png',
+    "place-llanbedrgoch.html": 'c:Llanbedrgoch Viking weights.jpg',
+    "place-talgarth.html": 'c:Tower of the Church of St Gwendoline, Talgarth - geograph.org.uk - 3294893.jpg',
+    "place-gwynedd-commote-courts.html": 'c:Castell Prysor (1130218).jpg',
+    "place-southern-royal-seats.html": 'c:Castell y Rhodwydd - geograph.org.uk - 127753.jpg',
     "court-harlech.html": "g:place-harlech",  # Ifan's own Harlech in 3D (build.py recon_page)
     "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
     "court-conwy.html": "g:place-conwy",
@@ -398,6 +406,31 @@ EXTRA = {
     "Brecon Forest Tramroad - geograph.org.uk - 612899.jpg": ("Alan Bowring", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The stone abutments of an 1820s tramroad bridge over the Nant Cae, below Fan Gyhirych, on the Brecon Forest Tramroad",
            "Ategweithiau carreg pont dramffordd o’r 1820au dros Nant Cae, o dan Fan Gyhirych, ar Dramffordd Fforest Brycheiniog"),
+    # Royal court pages (7 Dec 2026, src/place_long_palace_*.py)
+    'Castell Prysor (1130218).jpg': ('National Library of Wales', 'CC0', 'https://creativecommons.org/publicdomain/zero/1.0/',
+           "Castell Prysor, the princes' mountain court in Cwm Prysor, in an engraving of about 1784",
+           'Castell Prysor, llys mynydd y tywysogion yng Nghwm Prysor, mewn engrafiad o tua 1784'),
+    'Castell y Rhodwydd - geograph.org.uk - 127753.jpg': ('Eirian Evans, Geograph', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/',
+           'Tomen y Rhodwydd in Iâl, the great mound Owain Gwynedd raised in 1149 to hold the pass from the Vale of Clwyd.',
+           'Tomen y Rhodwydd yn Iâl, y domen fawr a gododd Owain Gwynedd yn 1149 i ddal y bwlch o Ddyffryn Clwyd.'),
+    'Eleanor de Montfort effigy, St Mary & Nicholas Beaumaris, formerly thought to be of Joan.jpg': ('Tipcake', 'CC0', 'https://creativecommons.org/publicdomain/zero/1.0/',
+           "The carved stone lid in Beaumaris church, long known as Siwan's and now thought to show Eleanor; both princesses were buried at Llan-faes.",
+           'Y caead carreg cerfiedig yn eglwys Biwmares, a elwid ers tro yn eiddo Siwan ac y credir bellach ei fod yn dangos Elinor; claddwyd y ddwy dywysoges yn Llan-faes.'),
+    '25500 Harlech Castle, inner ward, granary Harlech 20240530 0046.jpg': ('Tilman2007', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/',
+           "The south side of Harlech's inner ward: beside the granary stood the room that may be the hall brought from Ystumgwern.",
+           "Ochr ddeheuol ward fewnol Harlech: wrth ymyl yr ysgubor safai'r ystafell a all fod y neuadd a ddaeth o Ystumgwern."),
+    'Bryn Euryn, 1795.jpg': ('John Ingleby, National Library of Wales', 'Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/',
+           'Bryn Euryn above Rhos-on-Sea, painted by John Ingleby in 1795',
+           "Bryn Euryn uwchben Llandrillo-yn-Rhos, wedi'i baentio gan John Ingleby yn 1795"),
+    'Bryngaer Dinorben hill fort inner bank 1922 (Section 20) workman by spoil.png': ('Unknown, via Internet Archaeology', 'Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/',
+           'Digging through the great inner bank of Dinorben hill fort in 1922',
+           'Cloddio drwy glawdd mewnol mawr bryngaer Dinorben yn 1922'),
+    'Llanbedrgoch Viking weights.jpg': ('Portable Antiquities Scheme', 'CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/',
+           'Lead weights of the Viking age found at Llanbedrgoch, used to weigh silver in trade.',
+           'Pwysau plwm o oes y Llychlynwyr a gafwyd yn Llanbedr-goch, i bwyso arian wrth fasnachu.'),
+    'Tower of the Church of St Gwendoline, Talgarth - geograph.org.uk - 3294893.jpg': ('Jaggery, Geograph', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/',
+           "The tower of St Gwendoline's Church, Talgarth, the church of Gwen, daughter of Brychan.",
+           'Tŵr eglwys y Santes Gwen, Talgarth, eglwys Gwen ferch Brychan.'),
     # Llys Nefyn (src/place_long_palace_llys_nefyn.py): the watch tower on the court mound
     "Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg": ("Gordon Hatton, Geograph", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The old watch tower on the mound of Llys Nefyn, in the middle of Nefyn",
