@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Top-ups on woven or already-grown pages** (7 Dec): `five.adds()` drops ADD for keys in `five.WOVEN`: set new paragraphs into the woven list instead (Gerald's journey, woven_g2a.py). A long read already grown in a `story_ten_*.py` can't take a second ADD key: add lines to that entry's lists (story_ten_bkf.py). Several `five_*` files with the same plain key append, not overwrite.
 - **Email colours in phone dark mode (7 Dec 2026):** Outlook's app repaints plain backgrounds grey and drops CSS gradients; Gmail's app goes white with a CSS `url()` background. `bg()` in `tools/weekly_email.py` needs BOTH: HTML `background="…/email/<tile>.png"` (Outlook) and CSS `linear-gradient` (Gmail). Never drop either. Check: strip gradients and repaint colours in the preview HTML; panels must stay night blue.
 
 - **Cadw reports when Cadw/Coflein are blocked** (7 Dec): full listed-building reports load from `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=N`. Note: `tools/page_lines.py` overwrites `/tmp/page_<kind>_*.json` with the woven text once a WOVEN entry exists, so keep the originals before weaving.
