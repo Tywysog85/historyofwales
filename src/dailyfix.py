@@ -58,7 +58,7 @@ def schedule(ev_rows, today, ahead=400):
             while d <= end:
                 sch[d.isoformat()] = fresh[i % len(fresh)]
                 d += datetime.timedelta(days=1); i += 1
-    with open(PATH, "w", encoding="utf-8") as f:
+    with open(PATH, "w", encoding="utf-8", newline="\n") as f:   # "\n" on Windows too: CRLF there stopped the PC's git pull (7 Dec 2026)
         json.dump(sch, f, ensure_ascii=False, indent=0, sort_keys=True)
     return sch
 
