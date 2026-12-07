@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Two Chapels and a Ring of Churches", "Dau Gapel a Chylch o Eglwysi",
+     "Three new local stories: Maesyronnen above Glasbury, the cow-house the Dissenters of Hay made into a chapel in 1696; the ring of St Michael’s churches that, by old Radnorshire tradition, keeps the dragon of Radnor Forest asleep; and Soar-y-Mynydd, the little white chapel Ebenezer Richard of Tregaron raised for the shepherds of the upper Tywi, still holding its services in Cymraeg.",
+     "Tair stori leol newydd: Maesyronnen uwchben y Clas-ar-Wy, y beudy a wnaeth Anghydffurfwyr y Gelli yn gapel yn 1696; y cylch o eglwysi Mihangel sydd, yn ôl hen draddodiad Sir Faesyfed, yn cadw draig Fforest Clud ynghwsg; a Soar-y-Mynydd, y capel bach gwyn a gododd Ebenezer Richard o Dregaron i fugeiliaid blaenau Tywi, sy’n dal i gynnal ei oedfaon yn Gymraeg.",
+     "local-stories.html"),
     ("2026-12-07", "Eight More Told in Full: Bala, Hywel y Fwyall, Prydydd y Moch and the Classbook of St Dunstan", "Wyth Arall yn Llawn: y Bala, Hywel y Fwyall, Prydydd y Moch a Llyfr Dosbarth Sant Dunstan",
      "Bala by Llyn Tegid; Sir Hywel of the Axe at Cricieth; Prydydd y Moch’s praise of Llywelyn the Great; Cynddelw’s englynion to Owain Fychan; Llywelyn Fardd’s praise of Owain Gwynedd; the poem on the vanity of the world; Taliesin’s verses on the soul from the Black Book of Carmarthen; and the ninth-century Welsh Classbook.",
      "Y Bala ger Llyn Tegid; Syr Hywel y Fwyall yng Nghricieth; arwyrain Prydydd y Moch i Lywelyn Fawr; englynion Cynddelw i Owain Fychan; arwyrain Llywelyn Fardd i Owain Gwynedd; y gerdd ar wagedd y byd; penillion Taliesin ar yr enaid o Lyfr Du Caerfyrddin; a Llyfr Dosbarth Cymreig y nawfed ganrif.",
