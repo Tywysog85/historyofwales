@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve Pages Told in Full: Armes Prydein, the Vikings, a Prince Called Arthur and More", "Deuddeg Tudalen yn Llawn: Armes Prydein, y Llychlynwyr, Tywysog o’r Enw Arthur a Mwy",
+     "Armes Prydein and the call to win back Britain; Rhodri Mawr against the Vikings and the fleet in the Severn; Cetill, Maes Cogwy, Caereinion and Cefnllys; Prince Arthur Tudor; the Llanelli railway strike; Cardiff becoming a city; the old county names; and Wales back at the World Cup.",
+     "Armes Prydein a’r alwad i adennill Prydain; Rhodri Mawr yn erbyn y Llychlynwyr a’r llynges yn Hafren; Cetill, Maes Cogwy, Caereinion a Chefnllys; y Tywysog Arthur Tudur; streic y rheilffordd yn Llanelli; Caerdydd yn dod yn ddinas; hen enwau’r siroedd; a Chymru’n ôl yng Nghwpan y Byd.",
+     "event-armes-prydein.html"),
     ("2026-12-07", "Three More Powys Stories", "Tair Stori Arall o Bowys",
      "Three new local stories from Powys: the Brecon Forest Tramroad, which carried lime and coal over the open mountain to Sennybridge; the farmers of Mid Wales who kept the last red kites of Britain alive; and the lost Mid-Wales Railway, from the first sod of 1859 down the Wye through Rhayader, Builth Road and Three Cocks to the last trains of December 1962.",
      "Tair stori leol newydd o Bowys: Tramffordd Fforest Fawr, a gludai galch a glo dros y mynydd agored i Bontsenni; ffermwyr Canolbarth Cymru a gadwodd farcutiaid coch olaf Prydain yn fyw; a Rheilffordd Canolbarth Cymru a gollwyd, o’r dywarchen gyntaf yn 1859 i lawr dyffryn Gwy drwy Raeadr Gwy, Builth Road ac Aberllynfi hyd at y trenau olaf ym mis Rhagfyr 1962.",

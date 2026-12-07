@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Searched-page keys for woven pages (7 Dec 2026):** battle pages are keyed by id in `battle_long.LONG` (e.g. /en/battles/cetill = `cetill844`), events by exact English title (match the address slug after stripping accents with `unicodedata`). Old archive.org books come whole as `_djvu.txt` via curl: grep locally, cheaper than WebFetch.
 - **Court pages by helpers (7 Dec 2026):** brief `royal-homes/helper-brief.md` (shared folder); each helper writes only `src/place_long_palace_<id>.py` and replies with map line, picture, What's New text; the lead wires. Courts too thin for 10 min go on one shared page (`gwynedd-commote-courts`, `southern-royal-seats`). Commons API rate-limits: WebFetch `Special:MediaSearch` and the `File:` page instead. Scan helper text for "we" (site voice is "I").
 - **Monday early run** (7 Dec): approved titles go in one T dict in `src/seo_gsc.py` keyed by old page names (place-<slug>.html, battle-<slug>.html, town-<slug>.html, symbols.html, timeline.html); hub titles there win over `TITLES` in src/seo.py.
 - **Wikipedia hides behind cite keys (7 Dec 2026):** a cite key without `wiki` in its name can still point at Wikipedia (e.g. `pxn-swe-ll`, `wr-meithrin`); before citing one check `'wikipedia' in cites.S[key].get('url','')` and use a Cadw/Coflein/DWB key for the same fact instead.
