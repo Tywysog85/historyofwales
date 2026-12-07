@@ -361,6 +361,12 @@ GROUPS = [
 for _g in GROUPS:  # the poets' poems pages (src/welshtexts_pp.py) join the cywyddwyr list
     if _g["id"] == "cywyddwyr":
         _g["items"] = _g["items"] + _PP.ITEMS
+if _PP.LATER:  # poets and hymn-writers of the 1700s and after (Ifan's poems plan, 7 Dec 2026)
+    _i = next(i for i, g in enumerate(GROUPS) if g["id"] == "cywyddwyr")
+    GROUPS.insert(_i + 1, dict(id="later-poets", en="The later poets and hymn-writers", cy="Y beirdd a’r emynwyr diweddarach", era="revival",
+                               introEn="The poets and hymn-writers of the 1700s and after, from Goronwy Owen to Pantycelyn and Ann Griffiths, each poem whole.",
+                               introCy="Beirdd ac emynwyr y 1700au a wedyn, o Goronwy Owen i Bantycelyn ac Ann Griffiths, pob cerdd yn gyfan.",
+                               items=_PP.LATER))
 
 for _g in GROUPS:  # a group with sub-sections lists all their items too, so every other use of GROUPS sees them
     if _g.get("subs"):
