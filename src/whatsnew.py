@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Teachers’ Colleges, Chapel Colleges and Coleg Harlech", "Colegau Athrawon, Colegau’r Capeli a Choleg Harlech",
+     "Six more ten-minute pages for the Universities and Colleges of Wales: the teachers’ colleges of Swansea, Caerleon and Barry, where Ellen Evans made Cymraeg part of every student’s training; the chapel colleges of Bala and Brecon; and Coleg Harlech, the college of the second chance.",
+     "Chwe thudalen deg munud arall i Brifysgolion a Cholegau Cymru: colegau athrawon Abertawe, Caerllion a’r Barri, lle gwnaeth Ellen Evans y Gymraeg yn rhan o hyfforddiant pob myfyriwr; colegau’r capeli yn y Bala ac Aberhonddu; a Choleg Harlech, coleg yr ail gyfle.",
+     "place-coleg-harlech.html"),
     ("2026-12-07", "Guto’r Glyn: Soldier, Poet and Old Man of Valle Crucis", "Guto’r Glyn: Milwr, Bardd a Hen Ŵr Glyn-y-groes",
      "Three pages on eighteen poems of Guto’r Glyn: his captains in France and the Herberts of Raglan, Oswestry and the gentry of Powys, and his last years at Valle Crucis Abbey.",
      "Tair tudalen ar ddeunaw o gerddi Guto’r Glyn: ei gapteiniaid yn Ffrainc a Herbertiaid Rhaglan, Croesoswallt a bonedd Powys, a’i flynyddoedd olaf yn Abaty Glyn-y-groes.",
