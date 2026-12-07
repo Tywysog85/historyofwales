@@ -279,7 +279,7 @@ add("Q3400816", "crown", "Henry III", "Harri III", "from 1223",
 add("Q18019468", "crown", "Henry III", "Harri III", "1241",
     "Built on a limestone crag to hold Tegeingl. Llywelyn ap Gruffudd took it and pulled it down in 1263.",
     "Fe’i codwyd ar graig galchfaen i ddal Tegeingl. Cipiodd Llywelyn ap Gruffudd ef a’i dynnu i lawr yn 1263.",
-    ["person-llywelyn-ap-gruffudd.html"])
+    ["place-dyserth-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q14906524", "crown", "Henry I and the English kings", "Harri I a brenhinoedd Lloegr", "c. 1106",
     "Llywelyn ab Iorwerth took Carmarthen in 1215, and Owain Glyndŵr in 1403.",
     "Cipiodd Llywelyn ab Iorwerth Gaerfyrddin yn 1215, ac Owain Glyndŵr yn 1403.",
@@ -466,7 +466,7 @@ add("Q17741518", "norman", "The de la Roche family", "Teulu de la Roche", "late 
     ["place-benton-castle.html"])
 add("Q7838881", "norman", "The Picard family", "Teulu Picard", "12th–13th century",
     "A round tower inside an older shell keep.", "Tŵr crwn o fewn gorthwr cragen hŷn.", ["place-tretower.html"])
-add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "")
+add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th century", "", "", ["place-crickhowell-castle.html"])
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
     ["place-hay-castle.html"])
@@ -535,10 +535,15 @@ add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Ma
     ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
+add("Q26737146", "norman", "Builder unknown; inside an Iron Age hillfort", "Ni wyddys pwy a’i cododd; o fewn bryngaer o Oes yr Haearn", "",
+    "A large castle mound on the summit of Craig Ruperra, later crowned with a summerhouse for Ruperra Castle.",
+    "Twmpath castell mawr ar gopa Craig Rhiwperra, a goronwyd wedyn â thŷ haf i Gastell Rhiwperra.",
+    ["place-craig-ruperra-motte.html", "place-ruperra-castle.html"])
 add("Q1485119", "later", "The Stradling family", "Teulu Stradling", "13th–16th century",
     "Later owned by William Randolph Hearst; now Atlantic College.", "Yn eiddo i William Randolph Hearst yn ddiweddarach; Coleg yr Iwerydd bellach.",
     ["place-st-donats-castle.html"])
-add("Q5465047", "later", "The St John family", "Teulu St John", "13th century onwards", "Still lived in.", "Mae pobl yn byw ynddo o hyd.")
+add("Q5465047", "later", "The St John family", "Teulu St John", "13th century onwards", "Still lived in.", "Mae pobl yn byw ynddo o hyd.",
+    ["place-fonmon-castle.html"])
 add("Q9706060", "later", "An Elizabethan manor on the site of a castle", "Maenordy Elisabethaidd ar safle castell", "1580s",
     "Now at the heart of St Fagans National Museum of History.", "Yng nghanol Amgueddfa Werin Sain Ffagan bellach.", ["place-st-fagans-castle.html", "place-stfagans.html"])
 add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, uchelwyr Cymreig", "c. 1540", "", "")
