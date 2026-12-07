@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Pages Told in Full: Henry Tudor’s Escape, Gerald’s Journey, Riothamus and the Carmarthen Eisteddfod", "Deuddeg Tudalen Arall yn Llawn: Dihangfa Harri Tudur, Taith Gerallt, Riothamus ac Eisteddfod Caerfyrddin",
+     "Henry Tudor’s escape from Tenby; Gerald’s journey round Wales; Riothamus, king of the Britons, in Gaul; Nest’s sons in Ireland; the Bible revised; Iolo’s Gorsedd at the Carmarthen eisteddfod of 1819; Newport and Rebecca; the Abbey Works; free prescriptions; John Jenkins; the 2008 Grand Slam; and Geraint Thomas’s Tour.",
+     "Dihangfa Harri Tudur o Ddinbych-y-pysgod; taith Gerallt o gwmpas Cymru; Riothamus, brenin y Brythoniaid, yng Ngâl; meibion Nest yn Iwerddon; diwygio’r Beibl; Gorsedd Iolo yn eisteddfod Caerfyrddin 1819; Casnewydd a Becca; Gwaith yr Abaty; presgripsiynau am ddim; John Jenkins; Camp Lawn 2008; a Thaith Geraint Thomas.",
+     "event-escape-from-tenby.html"),
     ("2026-12-07", "Eight New Lives and Four New Places", "Wyth Bywyd Newydd a Phedwar Lle Newydd",
      "Angharad Llwyd, Sir John Guest, Benjamin Hall, John Dillwyn Llewelyn, Lewis Edwards, S.R. of Llanbrynmair, the harpist Pencerdd Gwalia and Brinley Richards, with Llancaiach Fawr, Tredegar House, the Welsh National War Memorial and the medieval hall of Penarth Fawr.",
      "Angharad Llwyd, Syr John Guest, Benjamin Hall, John Dillwyn Llewelyn, Lewis Edwards, S.R. Llanbrynmair, y telynor Pencerdd Gwalia a Brinley Richards, gyda Llancaiach Fawr, Tŷ Tredegar, Cofeb Ryfel Genedlaethol Cymru a neuadd ganoloesol Penarth Fawr.",
