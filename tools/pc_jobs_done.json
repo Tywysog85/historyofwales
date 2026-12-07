@@ -1,0 +1,10 @@
+{
+    "id":  "weekly-search-20261207",
+    "branch":  "claude/weekly-search-20261207",
+    "finished":  "2026-12-07T09:46:34",
+    "results":  {
+                    "stats":  "ok, pushed.        1  search: owain glyndwr |  | Saved notes/goatcounter-latest.json",
+                    "search":  "ok, pushed. Devices:    mobile 48, desktop 42, tablet 4 |  | Saved notes/searchconsole-latest.json"
+                },
+    "log":  "_work\\jobs\\jobs.log on the PC"
+}
