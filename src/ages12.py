@@ -423,7 +423,7 @@ ERA_Q = {
  "ancient": ("Who were the first people of Wales, and who raised its great stone tombs?", "Pwy oedd pobl gyntaf Cymru, a phwy a gododd ei beddrodau cerrig mawr?"),
  "britons": ("Who built the hillforts of Wales, and who were the druids of Môn?", "Pwy a gododd fryngaerau Cymru, a phwy oedd derwyddon Môn?"),
  "glyndwr": ("Why did Owain Glyndŵr rise, and what did he want for Wales?", "Pam y cododd Owain Glyndŵr, a beth oedd ei eisiau i Gymru?"),
- "revival": ("How did Wales become a nation of readers, hymns and eisteddfodau?", "Sut y daeth Cymru’n genedl o ddarllenwyr, emynau ac eisteddfodau?"),
+ "revival": ("How did reading, hymn singing and eisteddfodau become part of everyday life in Wales?", "Sut y daeth darllen, canu emynau ac eisteddfodau’n rhan o fywyd bob dydd yng Nghymru?"),
 }
 
 # the Visiting box on the new place pages (src/visit.py)
