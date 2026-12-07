@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Eight More Told in Full: Twm Siôn Cati, Trefeca, Margam and the Dowlais Ironworks", "Wyth Arall yn Llawn: Twm Siôn Cati, Trefeca, Margam a Gwaith Haearn Dowlais",
+     "Twm Siôn Cati of Tregaron; Howell Harris’s Trefeca; Margam, from hillfort and abbey to castle and park; the Dowlais Ironworks and Lady Charlotte Guest; the Book of the Anchorite of Llanddewi Brefi; Dafydd Benfras’s elegy for Dafydd ap Llywelyn; Elis Gruffydd’s Six Ages of the World; and the song for Aeddan in the Black Book of Carmarthen.",
+     "Twm Siôn Cati o Dregaron; Trefeca Hywel Harris; Margam, o fryngaer ac abaty i gastell a pharc; Gwaith Haearn Dowlais a’r Arglwyddes Charlotte Guest; Llyfr Ancr Llanddewi Brefi; marwnad Dafydd Benfras i Ddafydd ap Llywelyn; Chwech Oes y Byd Elis Gruffydd; a’r gân i Aeddan yn Llyfr Du Caerfyrddin.",
+     "place-margam.html"),
     ("2026-12-07", "Eight More Told in Full: Bala, Hywel y Fwyall, Prydydd y Moch and the Classbook of St Dunstan", "Wyth Arall yn Llawn: y Bala, Hywel y Fwyall, Prydydd y Moch a Llyfr Dosbarth Sant Dunstan",
      "Bala by Llyn Tegid; Sir Hywel of the Axe at Cricieth; Prydydd y Moch’s praise of Llywelyn the Great; Cynddelw’s englynion to Owain Fychan; Llywelyn Fardd’s praise of Owain Gwynedd; the poem on the vanity of the world; Taliesin’s verses on the soul from the Black Book of Carmarthen; and the ninth-century Welsh Classbook.",
      "Y Bala ger Llyn Tegid; Syr Hywel y Fwyall yng Nghricieth; arwyrain Prydydd y Moch i Lywelyn Fawr; englynion Cynddelw i Owain Fychan; arwyrain Llywelyn Fardd i Owain Gwynedd; y gerdd ar wagedd y byd; penillion Taliesin ar yr enaid o Lyfr Du Caerfyrddin; a Llyfr Dosbarth Cymreig y nawfed ganrif.",
