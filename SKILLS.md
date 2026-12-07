@@ -78,6 +78,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **In Brief + FAQ on every page grown to 10 minutes (Ifan, 7 Dec 2026, standing rule):** add a file `src/inbrief_<batch>.py` with `BRIEF = {"person-x.html": dict(en="2–3 sentences, 60–90 words, key dates/names/places", cy="…", about=dict(jobTitle=None, events=[("Name", "YYYY", "Place")], alternateName=None, homeLocation=None))}` and `src/faq_<batch>.py` with `FAQ = {"story-x.html": [(q_en, a_en, q_cy, a_cy), …]}` (4–5 questions, 30–70-word answers from the page's own text). Both load automatically (`src/inbrief.py`, `src/faqs.py`): box above "What the labels mean", "Questions People Ask" before Read Next, JSON-LD abstract/citation and FAQPage. Old page names as keys; one file per batch so threads never clash. Rules for writers: `/mnt/project-files/ai-citing/helper-brief.md`.
+- **AI citing (7 Dec 2026):** `/llms.txt` + `/llms-full.txt` from `src/llms.py`; AI crawlers named in `seo.AI_BOTS`; "By Ifan Davies · Updated" at the top of every page with a reading-time line (`about.top_byline`, left out of the fingerprint); Person/Place pages get a WebPage node with author + dateModified (`seo.page_ld`).
 Short forms; full wording in the archive (see the pointer at the end).
 
 **Ifan's 3D models**

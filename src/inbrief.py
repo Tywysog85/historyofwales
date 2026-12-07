@@ -137,6 +137,14 @@ BRIEF.update({
         "Bishop and translator of the Bible", [("The Welsh Bible printed", "1588", "London")], home=["Tŷ Mawr Wybrnant"]),
 })
 
+
+# More boxes live in src/inbrief_*.py files (each with its own BRIEF dict, same shape), one file per batch, so
+# threads that grow pages to 10 minutes can add a file without touching this one (Ifan, 7 Dec 2026).
+import glob as _glob, importlib as _il, os as _os
+for _f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "inbrief_*.py"))):
+    for _k, _v in _il.import_module(_os.path.basename(_f)[:-3]).BRIEF.items():
+        BRIEF.setdefault(_k, _v)
+
 CSS = """.in-brief{background:var(--slate);border:1px solid var(--edge);border-left:4px solid var(--red);border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.4rem}
 .in-brief .eyebrow{margin:0 0 .35rem}
 .in-brief p.ib-txt{margin:0;font-size:1.05rem;line-height:1.6}

@@ -471,3 +471,24 @@ def fix_report_links(name, doc):
     href = e("mailto:" + CORRECTIONS_EMAIL + "?" + urllib.parse.urlencode({"subject": subj, "body": body}, quote_via=urllib.parse.quote))
     rx = re.compile(r'href="mailto:' + re.escape(CORRECTIONS_EMAIL) + r'\?subject=(?:Correction|Cywiriad)[^"]*"')
     return rx.sub(lambda m: 'href="' + href + '"', doc)
+
+
+_BYLINE = __import__("re").compile(r'<p class="byline[^"]*">')
+
+
+def top_byline(name, doc):
+    """"By Ifan Davies · Updated <date>" in the reading-time line at the top of a page (Ifan, 7 Dec 2026: AI tools favour
+    pages with a named author and a date). Runs after the English/Cymraeg split; the date markers are filled in later
+    with the rest. src/seo.py leaves this span out of the page fingerprint, so it never moves a page's date."""
+    m = _BYLINE.search(doc, max(doc.find("<main"), 0))
+    if not m or 'class="by-top"' in doc:
+        return doc
+    end = doc.find("</p>", m.end())
+    if end < 0:
+        return doc
+    en, cy = author()
+    if name.startswith("cy/"):
+        add = f'<span class="by-top">Gan {cy} · Diweddarwyd <time datetime="{LM_ISO}">{LM_CY}</time></span>'
+    else:
+        add = f'<span class="by-top">By {en} · Updated <time datetime="{LM_ISO}">{LM_EN}</time></span>'
+    return doc[:end] + add + doc[end:]
