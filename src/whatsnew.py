@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Stories Told in Full: the Swansea Blitz, Caerleon, Heledd and the First Grand Slam", "Deuddeg Stori Arall yn Llawn: Blitz Abertawe, Caerllion, Heledd a’r Gamp Lawn Gyntaf",
+     "The three nights of the Swansea Blitz; the legion’s fortress at Caerleon; the songs of Heledd; the first Grand Slam of 1908; the Church in Wales; Griffith Jones’s circulating schools; the Depression in the valleys; the Llanelli riots of 1911; Ysgol Glan Clwyd; Wales at the World Cup; the painter Andrew Vicari; and Eluned Morgan.",
+     "Tair noson Blitz Abertawe; caer y lleng yng Nghaerllion; canu Heledd; y Gamp Lawn gyntaf yn 1908; yr Eglwys yng Nghymru; ysgolion cylchynol Griffith Jones; y Dirwasgiad yn y cymoedd; terfysg Llanelli 1911; Ysgol Glan Clwyd; Cymru yng Nghwpan y Byd; yr arlunydd Andrew Vicari; ac Eluned Morgan.",
+     "event-the-swansea-blitz.html"),
     ("2026-12-07", "Twelve More Pages Told in Full: Henry Tudor’s Escape, Gerald’s Journey, Riothamus and the Carmarthen Eisteddfod", "Deuddeg Tudalen Arall yn Llawn: Dihangfa Harri Tudur, Taith Gerallt, Riothamus ac Eisteddfod Caerfyrddin",
      "Henry Tudor’s escape from Tenby; Gerald’s journey round Wales; Riothamus, king of the Britons, in Gaul; Nest’s sons in Ireland; the Bible revised; Iolo’s Gorsedd at the Carmarthen eisteddfod of 1819; Newport and Rebecca; the Abbey Works; free prescriptions; John Jenkins; the 2008 Grand Slam; and Geraint Thomas’s Tour.",
      "Dihangfa Harri Tudur o Ddinbych-y-pysgod; taith Gerallt o gwmpas Cymru; Riothamus, brenin y Brythoniaid, yng Ngâl; meibion Nest yn Iwerddon; diwygio’r Beibl; Gorsedd Iolo yn eisteddfod Caerfyrddin 1819; Casnewydd a Becca; Gwaith yr Abaty; presgripsiynau am ddim; John Jenkins; Camp Lawn 2008; a Thaith Geraint Thomas.",
