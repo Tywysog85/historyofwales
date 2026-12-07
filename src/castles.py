@@ -215,7 +215,8 @@ add("Q3395294", "welsh", "Yr Arglwydd Rhys rebuilt it in stone", "Yr Arglwydd Rh
     ["place-cardigan.html", "event-the-first-eisteddfod.html", "battle-hywel-and-cynan-at-cardigan.html", "battle-cardigan-and-cilgerran-taken.html", "battle-william-marshal-retakes-cardigan-and-carmarthen.html", "person-yr-arglwydd-rhys.html"])
 add("Q5049668", "welsh", "Seisyll ap Dyfnwal, lord of Gwent Uwch Coed", "Seisyll ap Dyfnwal, arglwydd Gwent Uwch Coed", "12th century",
     "The moated court of Seisyll ap Dyfnwal near Llanofer. Seisyll and his followers were murdered by William de Braose at Abergavenny at Christmas 1175, and Gwent remembered them.",
-    "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.")
+    "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.",
+    ["place-castell-arnallt.html"])
 add("Q38601344", "welsh", "Edwin, lord of Tegeingl (by tradition)", "Edwin, arglwydd Tegeingl (yn ôl traddodiad)", "11th century",
     "Llys Edwin near Northop: Welsh tradition places the hall of Edwin, lord of Tegeingl, on this site.",
     "Llys Edwin ger Llaneurgain: mae traddodiad Cymru’n gosod neuadd Edwin, arglwydd Tegeingl, ar y safle hwn.")
@@ -452,7 +453,7 @@ add("Q7595410", "norman", "The St Quintin family; Gilbert de Clare", "Teulu St Q
 add("Q15790795", "norman", "The Normans; held by the Welsh lords of Caerleon", "Y Normaniaid; fe’i daliwyd gan arglwyddi Cymreig Caerllion", "1080s",
     "Morgan ab Owain and Hywel ab Iorwerth, Welsh lords of Caerleon, held it in the 1100s, in the town of the Roman legion.",
     "Daliodd Morgan ab Owain a Hywel ab Iorwerth, arglwyddi Cymreig Caerllion, ef yn yr 1100au, yn nhref y lleng Rufeinig.",
-    ["place-caerleon.html"])
+    ["place-caerleon-castle.html", "place-caerleon.html"])
 add("Q15107961", "norman", "Bernard de Neufmarché", "Bernard de Neufmarché", "1093", "", "", ["place-brecon-castle.html"])
 add("Q17743079", "norman", "Norman lords of Bronllys", "Arglwyddi Normanaidd Bronllys", "12th–13th century",
     "A round tower on its motte.", "Tŵr crwn ar ei fwnt.", ["place-bronllys-castle.html"])
@@ -535,6 +536,26 @@ add("Q12061481", "later", "Christopher Rice Mansel Talbot", "Christopher Rice Ma
     ["place-margam-castle.html"])
 add("Q2970467", "later", "Sir Thomas Morgan", "Syr Thomas Morgan", "1626",
     "One of the last houses in Wales built as a castle.", "Un o’r tai olaf yng Nghymru a godwyd fel castell.", ["place-ruperra-castle.html"])
+add("Q13126473", "norman", "Builder unknown; in the cantref of Gwynllŵg", "Ni wyddys pwy a’i cododd; yng nghantref Gwynllŵg", "",
+    "A round castle mound above Rumney, looking over the Wentloog Levels.",
+    "Twmpath castell crwn uwchben Tredelerch, yn edrych dros Wastadeddau Gwynllŵg.",
+    ["place-caer-castell.html"])
+add("Q20592323", "norman", "Builder unknown; on the Wentwood ridge", "Ni wyddys pwy a’i cododd; ar grib Coed Gwent", "",
+    "A small castle mound with a wide round bailey, named by tradition after Licyn, a chieftain of the Britons.",
+    "Twmpath castell bychan â beili crwn llydan, a enwyd yn ôl traddodiad ar ôl Licyn, pennaeth o’r Brythoniaid.",
+    ["place-caer-licyn.html"])
+add("Q15097770", "norman", "Robert of Bellême; later held by Gwenwynwyn of Powys", "Robert de Bellême; fe’i daliwyd wedyn gan Wenwynwyn o Bowys", "1101",
+    "Taken and destroyed by Owain Cyfeiliog and Owain Fychan in 1163.",
+    "Fe’i cipiwyd a’i ddinistrio gan Owain Cyfeiliog ac Owain Fychan yn 1163.",
+    ["place-carreghofa-castle.html"])
+add("Q20586689", "norman", "Builder unknown; castle of the commote of Caerwedros", "Ni wyddys pwy a’i cododd; castell cwmwd Caerwedros", "",
+    "Burned by Owain Gwynedd and Cadwaladr in 1136.",
+    "Fe’i llosgwyd gan Owain Gwynedd a Chadwaladr yn 1136.",
+    ["place-castell-caer-wedros.html"])
+add("Q20589757", "norman", "Builder unknown; held by William de Braose in 1239", "Ni wyddys pwy a’i cododd; yn llaw William de Braose yn 1239", "",
+    "A stone castle on a bluff between the Llia and the Dringarth in the Great Forest of Brecknock.",
+    "Castell carreg ar glogwyn rhwng Llia a Dringarth yn Fforest Fawr Brycheiniog.",
+    ["place-castell-coch-ystradfellte.html"])
 add("Q26737146", "norman", "Builder unknown; inside an Iron Age hillfort", "Ni wyddys pwy a’i cododd; o fewn bryngaer o Oes yr Haearn", "",
     "A large castle mound on the summit of Craig Ruperra, later crowned with a summerhouse for Ruperra Castle.",
     "Twmpath castell mawr ar gopa Craig Rhiwperra, a goronwyd wedyn â thŷ haf i Gastell Rhiwperra.",
