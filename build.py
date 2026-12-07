@@ -312,6 +312,8 @@ head = read("head.html")
 body = read("body.html")
 app = read("app.js")
 extra_css = read("extra.css") + read("browse.css") + read("v6.css") + read("onthisday.css") + read("people2.css") + read("weekly.css") + PN.css() + EVID.CSS
+import inbrief as IB   # "In Brief" boxes and hidden labels for AI tools (src/inbrief.py, Ifan 7 Dec 2026)
+extra_css += IB.CSS
 import piccredits as _PCR_CSS  # noqa: E402  the picture-credit strip's rules live in site.css, not in a <style> in the body (HTML checker)
 extra_css += _PCR_CSS.CSS
 EVID.check(D.EVENTS, D.PEOPLE)
@@ -7650,6 +7652,7 @@ def main():
     if os.environ.get("LISTEN_PAGES_ONLY") == "1":   # .github/workflows/listen.yml needs only that
         print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
         return
+    pages = {name: IB.add(name, text) for name, text in pages.items()}   # "In Brief" box (src/inbrief.py)
     pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)
     shared_files = shared_assets(pages)
     unique_titles_en(pages)
@@ -7662,6 +7665,7 @@ def main():
         if n in pages:
             pages[n] = pages[n].replace("__NPAGES_FMT__", f"{n_pages:,}").replace("__NPAGES__", str(n_pages))
     print(f"Pages on the site: {n_pages:,}")
+    pages = {name: IB.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # hidden labels (src/inbrief.py)
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
     pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
@@ -7772,6 +7776,9 @@ def main():
     write(os.path.join(out, "search-core.json"), json.dumps({"v": _sv, "r": _core}, ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "search-text.json"), json.dumps({"v": _sv, "b": _text}, ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
+    import llms as LLMS   # /llms.txt and /llms-full.txt for AI tools (src/llms.py, Ifan 7 Dec 2026)
+    for _n, _t in zip(("llms.txt", "llms-full.txt"), LLMS.make(pages, BASE_URL)):
+        write(os.path.join(out, _n), _t)
     for name, text in SEO.split_sitemap(sm, BASE_URL).items():   # sitemap.xml lists one sitemap per kind of page
         write(os.path.join(out, name), text)
     write(os.path.join(out, SEO.LASTMOD_FILE), json.dumps(marks, separators=(",", ":"), sort_keys=True))
