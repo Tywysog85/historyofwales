@@ -118,9 +118,8 @@ EXTRA = {
     "x-plasnewydd": ("Plas Newydd, Anglesey", "Plas Newydd, Ynys Môn", 53.2047, -4.2149, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
                      NT + "plas-newydd-house-and-garden", "LL61 6DQ", "ticket", "The home of the Marquesses of Anglesey on the Menai Strait, with Rex Whistler’s great painted room.",
                      "Cartref Ardalyddion Môn ar lan Afon Menai, gydag ystafell fawr Rex Whistler wedi’i pheintio.", None, 120, 3),
-    "x-tredegar": ("Tredegar House", "Tŷ Tredegar", 51.5627, -3.0310, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
-                   NT + "tredegar-house/index", "NP10 8YW", "ticket", "The red-brick mansion of the Morgans of Tredegar, one of the great families of Wales.",
-                   "Plasty brics coch Morganiaid Tredegar, un o deuluoedd mawr Cymru.", "buil-tredegar-house", 105, 3),
+    # "x-tredegar" stood here: since day 7 (7 Dec 2026) Tredegar House has its own place page (place-tredegar-house.html)
+    # and Visiting box (src/visit.py), so the planner takes it from there, linked to the page, instead of twice.
     "x-aberdulais": ("Aberdulais Tin Works and Waterfall", "Gwaith Tun a Rhaeadr Aberdulais", 51.6806, -3.7743, "work", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
                      NT + "aberdulais", "SA10 8EU", "ticket", "Works driven by the waterfall: copper was smelted here from 1584, and tinplate made later.",
                      "Gweithfeydd a yrrwyd gan y rhaeadr: toddwyd copr yma o 1584, a gwnaed tunplat yn ddiweddarach.", None, 75, 2.5),

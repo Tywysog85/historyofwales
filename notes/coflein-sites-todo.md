@@ -62,18 +62,18 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] National Slate Museum and Dinorwig Quarry (Gwynedd): slate quarry
 - [x] Pontypridd Old Bridge (Rhondda Cynon Taf): bridge by William Edwards (https://historyofwales.cymru/en/places/pontypridd-old-bridge, 3 Dec)
 - [x] Nant Gwrtheyrn (Gwynedd): quarry village, Welsh language centre (https://historyofwales.cymru/en/places/nant-gwrtheyrn, 4 Dec)
-- [ ] Ffestiniog Railway and Porthmadog harbour (Gwynedd): railway and port
+- [x] Ffestiniog Railway and Porthmadog harbour (Gwynedd): railway and port (already told on /en/events/the-ffestiniog-railway-opens, 7 Dec)
 - [x] Plas Newydd, Llangollen (Denbighshire): house of the Ladies of Llangollen (https://historyofwales.cymru/en/places/plas-newydd-llangollen, 4 Dec)
-- [ ] Gwydir Castle and Gwydir Uchaf Chapel (Conwy): house and chapel [Cadw (chapel)]
-- [ ] Llancaiach Fawr (Caerphilly): Tudor manor, Civil War
-- [ ] Tredegar House (Newport): house
+- [x] Gwydir Castle and Gwydir Uchaf Chapel (already /en/places/gwydir-castle, 7 Dec) (Conwy): house and chapel [Cadw (chapel)]
+- [x] Llancaiach Fawr (Caerphilly): Tudor manor, Civil War (/en/places/llancaiach-fawr, 7 Dec)
+- [x] Tredegar House (Newport): house (/en/places/tredegar-house, 7 Dec)
 - [ ] St Govan's Chapel (Pembrokeshire): chapel
 - [ ] Maesyronnen Chapel (Powys): oldest nonconformist chapel
 - [ ] Tabernacl, Morriston (Swansea): chapel
 - [ ] Soar-y-Mynydd (Ceredigion): chapel
 - [ ] Rug Chapel and Llangar Church (Denbighshire): chapel and church [Cadw]
 - [ ] Partrishow Church (Patricio) (Powys): church and screen
-- [ ] National War Memorial, Cardiff (Cardiff): memorial
+- [x] National War Memorial, Cardiff (Cardiff): memorial (/en/places/national-war-memorial-cardiff, 7 Dec)
 
 ## Tier 2: worth a page
 
@@ -91,7 +91,7 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] St Quintin's Castle, Llanblethian (Vale of Glamorgan): castle [Cadw]
 - [ ] Haverfordwest Priory and Castle (Pembrokeshire): priory and castle [Cadw]
 - [ ] Denbigh Friary and Leicester's Church (Denbighshire): friary and church [Cadw]
-- [ ] Penarth Fawr medieval hall (Gwynedd): hall house [Cadw]
+- [x] Penarth Fawr medieval hall (Gwynedd): hall house [Cadw] (/en/places/penarth-fawr, 7 Dec)
 - [ ] Capel Lligwy (Anglesey): chapel [Cadw]
 - [ ] Bodowyr burial chamber (Anglesey): burial chamber [Cadw]
 - [ ] Presaddfed burial chamber (Anglesey): burial chamber [Cadw]
