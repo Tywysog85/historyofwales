@@ -62,9 +62,9 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] National Slate Museum and Dinorwig Quarry (Gwynedd): slate quarry
 - [x] Pontypridd Old Bridge (Rhondda Cynon Taf): bridge by William Edwards (https://historyofwales.cymru/en/places/pontypridd-old-bridge, 3 Dec)
 - [x] Nant Gwrtheyrn (Gwynedd): quarry village, Welsh language centre (https://historyofwales.cymru/en/places/nant-gwrtheyrn, 4 Dec)
-- [ ] Ffestiniog Railway and Porthmadog harbour (Gwynedd): railway and port
+- [x] Ffestiniog Railway and Porthmadog harbour (Gwynedd): railway and port (already told on /en/events/the-ffestiniog-railway-opens, 7 Dec)
 - [x] Plas Newydd, Llangollen (Denbighshire): house of the Ladies of Llangollen (https://historyofwales.cymru/en/places/plas-newydd-llangollen, 4 Dec)
-- [ ] Gwydir Castle and Gwydir Uchaf Chapel (Conwy): house and chapel [Cadw (chapel)]
+- [x] Gwydir Castle and Gwydir Uchaf Chapel (already /en/places/gwydir-castle, 7 Dec) (Conwy): house and chapel [Cadw (chapel)]
 - [ ] Llancaiach Fawr (Caerphilly): Tudor manor, Civil War
 - [ ] Tredegar House (Newport): house
 - [ ] St Govan's Chapel (Pembrokeshire): chapel
