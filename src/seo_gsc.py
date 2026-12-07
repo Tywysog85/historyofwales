@@ -1251,7 +1251,7 @@ TC.update({"story-tryweryn.html": "Boddi Capel Celyn a Dadl Tryweryn (1955–196
 # 30 Nov 2026: titles and descriptions that answer the searches people made on Bing.
 T16 = {
     "person-alfred-russel-wallace.html": "Alfred Russel Wallace: Usk-Born Discoverer of Evolution",
-    "person-mark-williams-snooker.html": "Mark Williams (Snooker Player): Three-Time World Champion from Cwm",
+    "person-mark-williams-snooker.html": "Mark Williams (Snooker): Three-Time World Champion from Cwm",
     "person-clough-williams-ellis.html": "Who Built Portmeirion? Sir Clough Williams-Ellis and His Village",
     "person-william-jones-orientalist.html": "Sir William Jones: What He Did and Why It Matters",
     "person-thomas-williams-llanidan.html": "Thomas Williams (1737–1802): the Copper King of Parys Mountain",
