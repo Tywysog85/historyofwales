@@ -1,7 +1,7 @@
 """"In Brief" boxes: two or three plain sentences with the key dates and names near the top of a page, plus hidden
 schema.org labels (who, when, where, sources) that AI tools and search engines read (Ifan, 7 Dec 2026).
 
-PREVIEW on one page only (person-owain-glyndwr.html) until Ifan says yes to more. The story text and the hero and
+Ifan OKed the Owain Glyndŵr preview on 7 Dec 2026 and asked for more: add pages to BRIEF in batches. The story text and the hero and
 intro wording stay exactly as they are (they are Ifan's own); the box goes just above "What the labels mean".
 build.py calls add(name, text) on every page before the English/Cymraeg split, and ld(name, text) after it.
 """
@@ -26,13 +26,124 @@ BRIEF = {
                            ("The Pennal Letter", "1406-03-31", "Pennal")])),
 }
 
+def _p(en, cy, job=None, events=None, alt=None, home=None):
+    return dict(en=en, cy=cy, about=dict(jobTitle=job, events=events or [], alternateName=alt, homeLocation=home))
+
+
+BRIEF.update({
+    "person-rhodri-mawr.html": _p(
+        "Rhodri Mawr (died 878) became king of Gwynedd in 844 and, through inheritance and marriage, added Powys and Seisyllwg, "
+        "ruling most of Wales. In 856 he defeated the Viking army on Anglesey and killed its leader Horm, a victory praised as far "
+        "away as the court of Charles the Bald. He fell fighting the English in 878, and his descendants ruled Gwynedd, Powys and "
+        "Deheubarth for four hundred years.",
+        "Daeth Rhodri Mawr (bu farw 878) yn frenin Gwynedd yn 844, a thrwy etifeddiaeth a phriodas ychwanegodd Bowys a Seisyllwg, "
+        "gan reoli’r rhan fwyaf o Gymru. Yn 856 trechodd fyddin y Llychlynwyr ym Môn a lladd eu harweinydd Horm, buddugoliaeth a "
+        "ganmolwyd hyd yn oed yn llys Siarl Foel. Syrthiodd wrth ymladd yn erbyn y Saeson yn 878, a bu ei ddisgynyddion yn rheoli "
+        "Gwynedd, Powys a Deheubarth am bedwar can mlynedd.",
+        "King of Gwynedd, Powys and Seisyllwg", [("Victory over the Vikings and death of Horm", "0856", "Anglesey")]),
+    "person-hywel-dda.html": _p(
+        "Hywel Dda (died 950), grandson of Rhodri Mawr, joined Seisyllwg and Dyfed into the kingdom of Deheubarth and by 942 ruled "
+        "most of Wales. He made the pilgrimage to Rome in 928 and called the assembly at Whitland that set down the laws of Wales "
+        "in one code. Cyfraith Hywel, known for women’s property rights and compensation in place of vengeance, remained the law "
+        "of Wales for six hundred years.",
+        "Unodd Hywel Dda (bu farw 950), ŵyr Rhodri Mawr, Seisyllwg a Dyfed yn deyrnas Deheubarth, ac erbyn 942 roedd yn rheoli’r "
+        "rhan fwyaf o Gymru. Aeth ar bererindod i Rufain yn 928 a galwodd y cynulliad yn Hendy-gwyn a osododd gyfreithiau Cymru "
+        "mewn un llyfr. Bu Cyfraith Hywel, sy’n enwog am hawliau eiddo menywod ac am iawndal yn lle dial, yn gyfraith Cymru am "
+        "chwe chan mlynedd.",
+        "King of Deheubarth", [("Pilgrimage to Rome", "0928", "Rome"), ("The assembly that made the laws of Wales", "0940", "Whitland")]),
+    "person-gruffudd-ap-llywelyn.html": _p(
+        "Gruffudd ap Llywelyn (died 1063) became king of Gwynedd and Powys in 1039, the year he defeated the Mercians at "
+        "Rhyd-y-groes on the Severn. In 1055 he won Deheubarth and burned Hereford, and from then he ruled the whole of Wales, "
+        "the only king ever to do so. He was killed by his own men on 5 August 1063.",
+        "Daeth Gruffudd ap Llywelyn (bu farw 1063) yn frenin Gwynedd a Phowys yn 1039, y flwyddyn y trechodd y Mersiaid yn "
+        "Rhyd-y-groes ar Hafren. Yn 1055 enillodd Ddeheubarth a llosgi Henffordd, ac o hynny ymlaen bu’n rheoli Cymru gyfan, yr "
+        "unig frenin erioed i wneud hynny. Fe’i lladdwyd gan ei wŷr ei hun ar 5 Awst 1063.",
+        "King of all Wales", [("Battle of Rhyd-y-groes", "1039", "Rhyd-y-groes"), ("Burning of Hereford", "1055-10-24", "Hereford")]),
+    "person-owain-gwynedd.html": _p(
+        "Owain Gwynedd (c. 1100–1170), son of Gruffudd ap Cynan, ruled Gwynedd from 1137 and pushed its border east to the Dee. "
+        "In 1165 he led the princes of Wales against the great army of Henry II, which was driven back from the Berwyn mountains "
+        "by Welsh resistance and storms. He was the first ruler to call himself Prince of the Cymry, and he wrote to the King of "
+        "France as an equal.",
+        "Bu Owain Gwynedd (tua 1100–1170), mab Gruffudd ap Cynan, yn rheoli Gwynedd o 1137 a gwthiodd ei ffin i’r dwyrain hyd "
+        "afon Dyfrdwy. Yn 1165 arweiniodd dywysogion Cymru yn erbyn byddin fawr Harri II, a yrrwyd yn ôl o’r Berwyn gan wrthsafiad "
+        "y Cymry a’r stormydd. Ef oedd y rheolwr cyntaf i’w alw ei hun yn Dywysog y Cymry, ac ysgrifennodd at Frenin Ffrainc fel "
+        "un cydradd ag ef.",
+        "King of Gwynedd, Prince of the Cymry", [("Henry II turned back at the Berwyn", "1165", "Berwyn")]),
+    "person-gwenllian.html": _p(
+        "Gwenllian ferch Gruffydd (c. 1100–1136), daughter of Gruffudd ap Cynan of Gwynedd and wife of Gruffydd ap Rhys of "
+        "Deheubarth, led an army against the Norman castle of Kidwelly in 1136 while her husband sought help in Gwynedd. She died "
+        "fighting at the place still called Maes Gwenllian, and her son Morgan fell with her. Her death sparked the Great Revolt "
+        "across Wales; she was the mother of the Lord Rhys.",
+        "Arweiniodd Gwenllian ferch Gruffydd (tua 1100–1136), merch Gruffudd ap Cynan o Wynedd a gwraig Gruffydd ap Rhys o "
+        "Ddeheubarth, fyddin yn erbyn castell Normanaidd Cydweli yn 1136 tra oedd ei gŵr yn ceisio cymorth yng Ngwynedd. Bu farw "
+        "yn ymladd yn y lle a elwir hyd heddiw yn Faes Gwenllian, a syrthiodd ei mab Morgan gyda hi. Taniodd ei marwolaeth y "
+        "Gwrthryfel Mawr drwy Gymru; hi oedd mam yr Arglwydd Rhys.",
+        "Princess of Deheubarth", [("Battle at Kidwelly (Maes Gwenllian)", "1136", "Kidwelly")]),
+    "person-llywelyn-fawr.html": _p(
+        "Llywelyn ab Iorwerth, Llywelyn Fawr (c. 1173–1240), held all of Gwynedd by 1200 and ruled for forty years as the leader "
+        "of the princes of Wales. He married Joan, daughter of King John, won rights for Wales in Magna Carta in 1215, and at "
+        "Aberdyfi in 1216 shared out the lands of the south among the Welsh princes as their overlord. He died at the abbey of "
+        "Aberconwy in 1240.",
+        "Roedd Llywelyn ab Iorwerth, Llywelyn Fawr (tua 1173–1240), yn dal Gwynedd gyfan erbyn 1200 a bu’n rheoli am ddeugain "
+        "mlynedd fel arweinydd tywysogion Cymru. Priododd Siwan, merch y Brenin John, enillodd hawliau i Gymru yn y Magna Carta "
+        "yn 1215, ac yn Aberdyfi yn 1216 rhannodd diroedd y de rhwng tywysogion Cymru fel eu penarglwydd. Bu farw yn abaty "
+        "Aberconwy yn 1240.",
+        "Prince of Gwynedd", [("The council of Aberdyfi", "1216", "Aberdyfi")]),
+    "person-llywelyn-ap-gruffudd.html": _p(
+        "Llywelyn ap Gruffudd (c. 1223–1282), grandson of Llywelyn Fawr, won Gwynedd at the battle of Bryn Derwin in 1255 and "
+        "united the Welsh princes under him. In the Treaty of Montgomery of 1267 the English crown recognised him as Prince of "
+        "Wales. Betrayed near Builth, he was killed at Cilmeri on 11 December 1282, and he is remembered as Ein Llyw Olaf, Our "
+        "Last Leader.",
+        "Enillodd Llywelyn ap Gruffudd (tua 1223–1282), ŵyr Llywelyn Fawr, Wynedd ym mrwydr Bryn Derwin yn 1255 ac unodd "
+        "dywysogion Cymru dan ei arweiniad. Yng Nghytundeb Trefaldwyn yn 1267 cydnabu coron Lloegr ef yn Dywysog Cymru. Wedi ei "
+        "fradychu ger Llanfair-ym-Muallt, fe’i lladdwyd yng Nghilmeri ar 11 Rhagfyr 1282, a chofir amdano fel Ein Llyw Olaf.",
+        "Prince of Wales", [("Battle of Bryn Derwin", "1255", "Bryn Derwin"), ("Treaty of Montgomery", "1267-09-29", "Montgomery"),
+                            ("Death at Cilmeri", "1282-12-11", "Cilmeri")]),
+    "person-dewi-sant.html": _p(
+        "Dewi Sant, Saint David (died c. 589), the patron saint of Wales, was born to Saint Non near the place now called St "
+        "Davids and founded his monastery at Glyn Rhosyn. Rhygyfarch’s Life tells that at the synod of Brefi the ground rose "
+        "beneath him as he preached. He died on 1 March, now Saint David’s Day, and his last words are remembered as ‘Gwnewch y "
+        "pethau bychain’: do the little things.",
+        "Ganwyd Dewi Sant (bu farw tua 589), nawddsant Cymru, i Non ger y lle a elwir heddiw yn Dyddewi, a sefydlodd ei fynachlog "
+        "yng Nglyn Rhosyn. Yn ôl Buchedd Rhygyfarch, cododd y tir dano wrth iddo bregethu yn synod Brefi. Bu farw ar 1 Mawrth, "
+        "Dydd Gŵyl Dewi heddiw, a chofir ei eiriau olaf fel ‘Gwnewch y pethau bychain’.",
+        "Patron saint of Wales", [("The synod of Brefi", "0545", "Llanddewi Brefi")], alt=["Saint David", "Dewi"]),
+    "person-dafydd-ap-gwilym.html": _p(
+        "Dafydd ap Gwilym (fl. 1340–1370), from Brogynin near Aberystwyth, is the greatest poet in Cymraeg and one of the great "
+        "poets of medieval Europe. He made the cywydd, in strict cynghanedd, the leading form of Welsh poetry, and wrote of love "
+        "and nature with wit and daring. By long tradition he lies under a yew tree at Strata Florida.",
+        "Dafydd ap Gwilym (fl. 1340–1370), o Frogynin ger Aberystwyth, yw bardd mwyaf y Gymraeg ac un o feirdd mawr Ewrop yr "
+        "Oesoedd Canol. Gwnaeth y cywydd, mewn cynghanedd gaeth, yn brif fesur barddoniaeth Gymraeg, a chanodd am serch a natur "
+        "gyda ffraethineb a beiddgarwch. Yn ôl hen draddodiad, mae’n gorwedd dan ywen yn Ystrad Fflur.",
+        "Poet", home=["Brogynin"]),
+    "person-harri-tudur.html": _p(
+        "Harri Tudur (1457–1509), grandson of Owain Tudur of Anglesey, was born at Pembroke Castle and spent fourteen years in "
+        "exile in Brittany. He landed at Mill Bay in Pembrokeshire on 7 August 1485, marched through Wales gathering the Cymry to "
+        "him, and won the crown at Bosworth on 22 August under the banner of the red dragon. As King Henry VII he founded the "
+        "Tudor dynasty, and the poets hailed him as the Son of Prophecy.",
+        "Ganwyd Harri Tudur (1457–1509), ŵyr Owain Tudur o Fôn, yng nghastell Penfro, a bu’n alltud yn Llydaw am bedair blynedd "
+        "ar ddeg. Glaniodd ym Mae’r Felin yn Sir Benfro ar 7 Awst 1485, gorymdeithiodd drwy Gymru gan gasglu’r Cymry ato, ac "
+        "enillodd y goron ym Mosworth ar 22 Awst dan faner y ddraig goch. Fel y Brenin Harri VII sefydlodd linach y Tuduriaid, a "
+        "chanodd y beirdd iddo fel y Mab Darogan.",
+        "King of England", [("Landing at Mill Bay", "1485-08-07", "Mill Bay, Pembrokeshire"), ("Battle of Bosworth", "1485-08-22", "Bosworth")],
+        alt=["Henry VII", "Henry Tudor"]),
+    "person-william-morgan.html": _p(
+        "William Morgan (c. 1545–1604), born at Tŷ Mawr Wybrnant near Penmachno, translated the whole Bible into Cymraeg while "
+        "vicar of Llanrhaeadr-ym-Mochnant. It was printed in 1588, and its prose became the standard for written Cymraeg, keeping "
+        "the language strong through the centuries. He became Bishop of Llandaff in 1595 and of St Asaph in 1601.",
+        "Cyfieithodd William Morgan (tua 1545–1604), a aned yn Nhŷ Mawr Wybrnant ger Penmachno, y Beibl cyfan i’r Gymraeg tra "
+        "oedd yn ficer Llanrhaeadr-ym-Mochnant. Fe’i hargraffwyd yn 1588, a daeth ei ryddiaith yn safon y Gymraeg ysgrifenedig, "
+        "gan gadw’r iaith yn gryf drwy’r canrifoedd. Daeth yn Esgob Llandaf yn 1595 ac yn Esgob Llanelwy yn 1601.",
+        "Bishop and translator of the Bible", [("The Welsh Bible printed", "1588", "London")], home=["Tŷ Mawr Wybrnant"]),
+})
+
 CSS = """.in-brief{background:var(--slate);border:1px solid var(--edge);border-left:4px solid var(--red);border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.4rem}
 .in-brief .eyebrow{margin:0 0 .35rem}
 .in-brief p.ib-txt{margin:0;font-size:1.05rem;line-height:1.6}
 """
 
 _AT = '<details class="evi-what">'
-SHOW = False   # the visible box stays off the live site until Ifan OKs the preview (7 Dec 2026); the hidden labels go live now
+SHOW = True   # Ifan OKed the preview on 7 Dec 2026 and asked for more pages
 
 
 def add(name, text):
@@ -85,13 +196,16 @@ def ld(name, text):
     if not graph:
         return text
     main = graph[0]
-    a = b["about"]
+    a = b.get("about") or {}
     main["abstract"] = b["cy" if cy else "en"]
     if main.get("@type") == "Person":
-        main.setdefault("alternateName", a["alternateName"])
-        main.setdefault("jobTitle", a["jobTitle"])
-        main.setdefault("homeLocation", [{"@type": "Place", "name": p, "address": {"@type": "PostalAddress", "addressCountry": "GB-WLS"}} for p in a["homeLocation"]])
-        main["subjectOf"] = [{"@type": "Event", "name": e, "startDate": d, "location": {"@type": "Place", "name": p}} for e, d, p in a["events"]]
+        for k in ("alternateName", "jobTitle"):
+            if a.get(k):
+                main.setdefault(k, a[k])
+        if a.get("homeLocation"):
+            main.setdefault("homeLocation", [{"@type": "Place", "name": p, "address": {"@type": "PostalAddress", "addressCountry": "GB-WLS"}} for p in a["homeLocation"]])
+        if a.get("events"):
+            main["subjectOf"] = [{"@type": "Event", "name": e, "startDate": d, "location": {"@type": "Place", "name": p}} for e, d, p in a["events"]]
     src = _sources(text)
     if src:
         main["citation"] = src

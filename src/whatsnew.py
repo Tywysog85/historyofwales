@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Two Chapels and a Ring of Churches", "Dau Gapel a Chylch o Eglwysi",
+     "Three new local stories: Maesyronnen above Glasbury, the cow-house the Dissenters of Hay made into a chapel in 1696; the ring of St Michael’s churches that, by old Radnorshire tradition, keeps the dragon of Radnor Forest asleep; and Soar-y-Mynydd, the little white chapel Ebenezer Richard of Tregaron raised for the shepherds of the upper Tywi, still holding its services in Cymraeg.",
+     "Tair stori leol newydd: Maesyronnen uwchben y Clas-ar-Wy, y beudy a wnaeth Anghydffurfwyr y Gelli yn gapel yn 1696; y cylch o eglwysi Mihangel sydd, yn ôl hen draddodiad Sir Faesyfed, yn cadw draig Fforest Clud ynghwsg; a Soar-y-Mynydd, y capel bach gwyn a gododd Ebenezer Richard o Dregaron i fugeiliaid blaenau Tywi, sy’n dal i gynnal ei oedfaon yn Gymraeg.",
+     "local-stories.html"),
+    ("2026-12-07", "Dafydd ap Gwilym’s poems 87 to 125 in English", "Cerddi 87 i 125 Dafydd ap Gwilym yn Saesneg",
+     "In the Library, poems LXXXVII to CXXV of Dafydd ap Gwilym in the book of 1789, among them his praise of the crow and his poems to the Grey Friar and to the sun, now have a new English translation beside the Welsh, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi LXXXVII hyd CXXV Dafydd ap Gwilym yn llyfr 1789, yn eu plith ei fawl i’r frân a’i gerddi i’r Brawd Llwyd ac i’r haul, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
+    ("2026-12-07", "Eight More Told in Full: the Book of St Teilo, Llancarfan, Pembroke Dock and the Book of Llandaff", "Wyth Arall yn Llawn: Llyfr Teilo, Llancarfan, Doc Penfro a Llyfr Llandaf",
+     "The Gospels of St Teilo and the oldest written Cymraeg; Cadog’s Llancarfan, school of saints; the Book of Llandaff; St Dogmaels and its abbey; the dockyard town of Pembroke Dock; St Fagans; Connah’s Quay and the battle in the woods of 1157; and the National Botanic Garden at Middleton.",
+     "Efengylau Teilo a’r Gymraeg ysgrifenedig hynaf; Llancarfan Cadog, ysgol y saint; Llyfr Llandaf; Llandudoch a’i habaty; tref y dociau, Doc Penfro; Sain Ffagan; Cei Connah a’r frwydr yn y coed yn 1157; a’r Ardd Fotaneg Genedlaethol yn Middleton.",
+     "place-llancarfan.html"),
+    ("2026-12-07", "Eight More Told in Full: Twm Siôn Cati, Trefeca, Margam and the Dowlais Ironworks", "Wyth Arall yn Llawn: Twm Siôn Cati, Trefeca, Margam a Gwaith Haearn Dowlais",
+     "Twm Siôn Cati of Tregaron; Howell Harris’s Trefeca; Margam, from hillfort and abbey to castle and park; the Dowlais Ironworks and Lady Charlotte Guest; the Book of the Anchorite of Llanddewi Brefi; Dafydd Benfras’s elegy for Dafydd ap Llywelyn; Elis Gruffydd’s Six Ages of the World; and the song for Aeddan in the Black Book of Carmarthen.",
+     "Twm Siôn Cati o Dregaron; Trefeca Hywel Harris; Margam, o fryngaer ac abaty i gastell a pharc; Gwaith Haearn Dowlais a’r Arglwyddes Charlotte Guest; Llyfr Ancr Llanddewi Brefi; marwnad Dafydd Benfras i Ddafydd ap Llywelyn; Chwech Oes y Byd Elis Gruffydd; a’r gân i Aeddan yn Llyfr Du Caerfyrddin.",
+     "place-margam.html"),
     ("2026-12-07", "Eight More Told in Full: Bala, Hywel y Fwyall, Prydydd y Moch and the Classbook of St Dunstan", "Wyth Arall yn Llawn: y Bala, Hywel y Fwyall, Prydydd y Moch a Llyfr Dosbarth Sant Dunstan",
      "Bala by Llyn Tegid; Sir Hywel of the Axe at Cricieth; Prydydd y Moch’s praise of Llywelyn the Great; Cynddelw’s englynion to Owain Fychan; Llywelyn Fardd’s praise of Owain Gwynedd; the poem on the vanity of the world; Taliesin’s verses on the soul from the Black Book of Carmarthen; and the ninth-century Welsh Classbook.",
      "Y Bala ger Llyn Tegid; Syr Hywel y Fwyall yng Nghricieth; arwyrain Prydydd y Moch i Lywelyn Fawr; englynion Cynddelw i Owain Fychan; arwyrain Llywelyn Fardd i Owain Gwynedd; y gerdd ar wagedd y byd; penillion Taliesin ar yr enaid o Lyfr Du Caerfyrddin; a Llyfr Dosbarth Cymreig y nawfed ganrif.",
