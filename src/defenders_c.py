@@ -653,7 +653,7 @@ CITES = {
     "rr-cambro": _c("Rees, Lives of the Cambro British Saints, 1853", "Lives of the Cambro British Saints",
         "W. J. Rees, for the Welsh MSS. Society, Llandovery, 1853; in this site’s Library", "W. J. Rees, dros Gymdeithas Llawysgrifau Cymreig, Llanymddyfri, 1853; yn Llyfrgell y wefan hon",
         "The Latin and Welsh lives of the saints, with the genealogies of the saints, in English beside them; in this site’s Library as The Lives of the Welsh Saints.",
-        "Bucheddau Lladin a Chymraeg y saint, gydag achau’r saint, a Saesneg wrth eu hochr; yn Llyfrgell y wefan hon fel Bucheddau’r Saint.", "https://archive.org/details/livesofcambrobri00reesuoft"),
+        "Bucheddau Lladin a Chymraeg y saint, gydag achau’r saint, a Saesneg wrth eu hochr; yn Llyfrgell y wefan hon fel Bucheddau’r Saint.", "https://archive.org/details/livesofthecambro00reesuoft"),
     "rr-myddfai": _c("Kenward, Ab Ithel, 1871, pp. 175–6", _KWT + ", on Meddygon Myddfai", *_KWB,
         "Meddygon Myddfai (1861) from ‘ancient MSS. in the libraries of Jesus College, Oxford, Llanover, and Tonn’; the copy collated ‘with a transcript of another copy in the possession of Mr. Rees, of Tonn, near Llandovery’.",
         "Meddygon Myddfai (1861) o lawysgrifau Coleg Iesu, Llanofer a’r Ton; copi yn eiddo i Mr Rees o’r Ton ger Llanymddyfri.", _KW),

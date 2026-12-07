@@ -355,7 +355,7 @@ P = dict(
             _A, lang="cy"),
         "pp-iolo-goch-kings-captains-dwb-iolo": src("DWB: Iolo Goch", "Y Bywgraffiadur: Iolo Goch", "IOLO GOCH (c. 1320–c. 1398), poet",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His life, patrons and poems of war.", "Ei fywyd, ei noddwyr a’i gerddi rhyfel.",
-            "https://biography.wales/article/s-IOLO-GOC-1320", lang="en"),
+            "https://biography.wales/article/s14-IOLO-GOC-1320", lang="en"),
         "pp-iolo-goch-kings-captains-dwb-mortimer": src("DWB: Mortimer family", "Y Bywgraffiadur: Teulu Mortimer", "MORTIMER family, of Wigmore",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "The Mortimers, their Welsh lands and their descent from Llywelyn the Great.", "Y Mortimeriaid, eu tiroedd yng Nghymru a’u tras o Lywelyn Fawr.",
             "https://biography.wales/article/s-MORT-WIG-1075", lang="en"),
