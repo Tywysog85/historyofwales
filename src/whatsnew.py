@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Stories Told in Full: the Swansea Blitz, Caerleon, Heledd and the First Grand Slam", "Deuddeg Stori Arall yn Llawn: Blitz Abertawe, Caerllion, Heledd a’r Gamp Lawn Gyntaf",
+     "The three nights of the Swansea Blitz; the legion’s fortress at Caerleon; the songs of Heledd; the first Grand Slam of 1908; the Church in Wales; Griffith Jones’s circulating schools; the Depression in the valleys; the Llanelli riots of 1911; Ysgol Glan Clwyd; Wales at the World Cup; the painter Andrew Vicari; and Eluned Morgan.",
+     "Tair noson Blitz Abertawe; caer y lleng yng Nghaerllion; canu Heledd; y Gamp Lawn gyntaf yn 1908; yr Eglwys yng Nghymru; ysgolion cylchynol Griffith Jones; y Dirwasgiad yn y cymoedd; terfysg Llanelli 1911; Ysgol Glan Clwyd; Cymru yng Nghwpan y Byd; yr arlunydd Andrew Vicari; ac Eluned Morgan.",
+     "event-the-swansea-blitz.html"),
     ("2026-12-07", "The Last Twelve Castles, from Mathrafal to Newport", "Y Deuddeg Castell Olaf, o Fathrafal i Gasnewydd",
      "In English and Cymraeg, told from the Brut, Cadw and the old histories: Mathrafal, seat of the princes of Powys; Dyserth, Mold’s Bailey Hill, Crickhowell, Llangynwyd and Llantrisant; Fonmon, St Quintin’s, Penhow, Weobley and Newport on the Usk; and the motte on Craig Ruperra.",
      "Yn Saesneg a Chymraeg, o’r Brut, Cadw a’r hen hanesion: Mathrafal, llys tywysogion Powys; Diserth, Bryn y Beili yn yr Wyddgrug, Crucywel, Llangynwyd a Llantrisant; Ffwl-y-mwn, Llanfleiddan, Pen-hŵ, Weble a Chasnewydd ar Wysg; a’r mwnt ar Graig Rhiwperra.",
