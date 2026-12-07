@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Sir Tom Jones, Cardiff and Iolo’s Flemingston", "Syr Tom Jones, Caerdydd a Threfflemin Iolo",
+     "Three pages grow into full reads: Tom Jones from Laura Street, Treforest, to the stages of the world; Cardiff from Caer Dyf and Robert fitz Hamon’s mound to City Hall and the Senedd; and Flemingston, where Iolo Morganwg carved stone, wrote his letters and lies in the church of the Flemings.",
+     "Mae tair tudalen yn tyfu’n ddarlleniadau llawn: Tom Jones o Laura Street, Trefforest, i lwyfannau’r byd; Caerdydd o Gaer Dyf a thwmpath Robert fitz Hamon i Neuadd y Ddinas a’r Senedd; a Threfflemin, lle bu Iolo Morganwg yn naddu cerrig, yn ysgrifennu ei lythyrau, ac yn gorwedd yn eglwys y Fflemingiaid.",
+     "town-flemingston.html"),
     ("2026-12-07", "Why Wales Has No Bank of Its Own Today", "Pam Nad Oes gan Gymru Fanc ei Hun Heddiw",
      "The Black Ox Bank gains a closing chapter: the 1844 law that ended Welsh banknotes, the great Wales Bank and the last Welsh notes of 1908, why Scotland kept its own, and whether Wales could have a bank of its own again, from Banc Cambria to the Development Bank of Wales.",
      "Mae gan Fanc yr Eidion Du bennod olaf newydd: deddf 1844 a roddodd ben ar bapurau arian Cymru, y Wales Bank mawr a phapurau Cymreig olaf 1908, pam y cadwodd yr Alban ei rhai hi, ac a allai Cymru gael banc ei hun eto, o Fanc Cambria i Fanc Datblygu Cymru.",

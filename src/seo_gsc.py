@@ -1363,3 +1363,13 @@ T27 = {"person-ifor-williams.html": "Sir Ifor Williams: The Scholar Who Unlocked
        "text-sibyl.html": "The Prophecy of the Sibyl: A Medieval Welsh Prophecy",
        "text-crist-iesu-lleufer.html": "Crist Iesu Lleufer: Christ Jesus, Lord of Light, a Red Book Poem"}
 T.update(T27)
+# 7 Dec 2026 evening: plain titles on pages in Ifan's Search Console, Bing and visitor screenshots
+T28 = {"event-brychans-kingdom.html": "Brychan’s Kingdom, c. AD 450: Brycheiniog and Its Saintly Family",
+       "event-richard-ii-at-flint.html": "Richard II at Flint Castle, 1399: The King Who Gave Up in Wales",
+       "battle-coed-llathen-and-cymerau.html": "Battles of Coed Llathen and Cymerau, 1257: A Welsh Victory",
+       "person-tom-jones.html": "Sir Tom Jones: The Voice from Treforest, Pontypridd",
+       "person-tudful.html": "Saint Tudful: The Martyr Who Gave Merthyr Tydfil Its Name",
+       "town-cardiff.html": "Cardiff (Caerdydd) History: From Roman Fort to Capital City",
+       "story-radnor-forest-churches.html": "The Churches Round Radnor Forest: St Michael and the Dragon",
+       "story-lost-letters.html": "The Lost Letters of Welsh: How the Old Spelling Was Written"}
+T.update(T28)
