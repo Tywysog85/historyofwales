@@ -121,7 +121,7 @@ TERMS = [
    "Owain Glyndŵr’s letter to the King of France, written at Pennal. It set out his plan for Wales: its own church under St Davids, Welsh-speaking clergy, and two universities, one in the north and one in the south.",
    "Llythyr Owain Glyndŵr at Frenin Ffrainc, a ysgrifennwyd ym Mhennal. Gosododd ei gynllun ar gyfer Cymru: ei heglwys ei hun dan Dyddewi, clerigwyr Cymraeg, a dwy brifysgol, un yn y gogledd ac un yn y de.",
    ["documents.html", "person-owain-glyndwr.html", "place-machynlleth.html"]),
- A("acts-of-union", "Acts of Union (1536 and 1543)", "Y Deddfau Uno (1536 a 1543)",
+ A("acts-of-union", "Acts of Union (1535 and 1542)", "Y Deddfau Uno (1535 a 1542)",
    "The Laws in Wales Acts, which joined Wales to England in law, ended the March, made thirteen shires and gave Wales seats in Parliament. English became the language of the courts and of office.",
    "Y Deddfau Cyfreithiau yng Nghymru, a unodd Gymru â Lloegr yn y gyfraith, a ddaeth â’r Mers i ben, a greodd dair sir ar ddeg ac a roddodd seddi i Gymru yn y Senedd. Saesneg a ddaeth yn iaith y llysoedd a swyddi.",
    ["documents.html", "maps.html", "story-language.html"]),

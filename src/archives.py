@@ -87,7 +87,7 @@ CARDS = [
      ["family-history.html", "event-the-welsh-not.html", "story-welsh-not.html"]),
     ("acts", "rec", "event-the-laws-in-wales-acts.html", "Acts and Debates of Parliament", "Deddfau a Dadleuon y Senedd",
      "legislation.gov.uk and Historic Hansard", "legislation.gov.uk a Historic Hansard",
-     "The words of the Acts that shaped Wales, from the Laws in Wales Acts of 1536 and 1543 to the Liverpool Corporation Act of 1957 "
+     "The words of the Acts that shaped Wales, from the Laws in Wales Acts of 1535 and 1542 to the Liverpool Corporation Act of 1957 "
      "that drowned Capel Celyn and the Welsh Language Act of 1993, and every word spoken on them in Parliament from 1803 to 2005.",
      "Geiriau’r Deddfau a luniodd Gymru, o Ddeddfau Cyfreithiau yng Nghymru 1536 a 1543 i Ddeddf Corfforaeth Lerpwl 1957 a foddodd "
      "Gapel Celyn a Deddf yr Iaith Gymraeg 1993, a phob gair a lefarwyd amdanynt yn y Senedd o 1803 hyd 2005.",
