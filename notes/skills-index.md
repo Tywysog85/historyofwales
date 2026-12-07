@@ -619,3 +619,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 6 December 2026, evening (whole "New skills" section, word for word; regrouped short forms in SKILLS.md)**
 
 - Glyndyfrdwy model swap after a shrink, Cadw listing API, royal palaces hub cards, 3D viewer wrapper fixes (NARROW, TEXT_FIXES), 6 Dec audit checks, place page for a 3D model, A–Z sort by shown name, audit build checks (src/audit_checks.py), Gomer to Khumry sources; plus the 4–5 Dec short forms as they stood: lines 3188–3248
+
+**New skills as of 7 December 2026, afternoon (dated entries word for word; short forms in SKILLS.md)**
+
+- Quiz duplicates, Request indexing, Heritage Fund, community group, home 3D speed score, AI citing (llms.txt, In Brief, Cloudflare AI policy), Dictionary batches, mentions COMMON/GENERIC, What's New GROUPS, proofreading scans, book pages gotchas, weaving more kinds, archive.org full-text, research from the cloud, top-ups on woven pages, Commons from the cloud, discoveries check, Guto'r Glyn, email dark mode, crawled-not-indexed, Cadw reports and ids, loaders to _z, searched-page keys, poets' poems pages, court pages by helpers, Monday SEO titles, Wikipedia behind cite keys, Llys Nefyn court page, curly apostrophes, GB1900 old-map words, lost monuments maps, floating buttons and 3D: lines 3251–3286
