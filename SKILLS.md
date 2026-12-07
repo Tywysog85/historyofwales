@@ -78,6 +78,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Monday early run** (7 Dec): approved titles go in one T dict in `src/seo_gsc.py` keyed by old page names (place-<slug>.html, battle-<slug>.html, town-<slug>.html, symbols.html, timeline.html); hub titles there win over `TITLES` in src/seo.py.
 - **Wikipedia hides behind cite keys (7 Dec 2026):** a cite key without `wiki` in its name can still point at Wikipedia (e.g. `pxn-swe-ll`, `wr-meithrin`); before citing one check `'wikipedia' in cites.S[key].get('url','')` and use a Cadw/Coflein/DWB key for the same fact instead.
 - **A new royal court page (6 Dec 2026, Llys Nefyn):** `src/place_long_palace_<id>.py` (LONG + CITES), add the id to `PALACES` in `src/place_long.py`, a `_p(...)` line in `src/places2.py`, a card in `palaces.py` GROUPS, hero in `pictures.py` PAGE + EXTRA. Coflein and the GAT PDFs refuse cloud fetches (403); Lloyd's History of Wales `_djvu.txt` on archive.org greps well for commote courts. Never `git stash pop` before a build: a conflict breaks it 10 minutes in.
 - **Apostrophes in search titles** (6 Dec): use a curly ’ in `src/seo_gsc.py` titles; a straight ' gets title-cased to "Wales&#x27;S".
