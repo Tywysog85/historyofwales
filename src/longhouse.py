@@ -62,6 +62,7 @@ STORY = dict(id="welsh-longhouse", era="tudor", art="terrace", mins=11, figs=FIG
   links=[("place-stfagans.html", "St Fagans, where Cilewent and Hendre’r-ywydd Uchaf stand", "Sain Ffagan, lle saif Cilewent a Hendre’r-ywydd Uchaf"),
          ("person-iorwerth-peate.html", "Iorwerth Peate, founder of the Folk Museum", "Iorwerth Peate, sylfaenydd yr Amgueddfa Werin"),
          ("battle-bryn-glas-pilleth.html", "Bryn Glas, the summer of 1402", "Bryn Glas, haf 1402"),
+         ("story-builth-longhouses.html", "Under One Roof: the longhouses of the Builth hills", "Dan yr Un To: tai hir bryniau Buallt"),
          ("story-epynt.html", "Cofiwch Epynt: the farms cleared in 1940", "Cofiwch Epynt: y ffermydd a gliriwyd yn 1940"),
          ("topic-buildings.html", "Houses and buildings of Wales: all the pages", "Tai ac adeiladau Cymru: yr holl dudalennau")],
   en="The Welsh longhouse: people and cattle under one roof",

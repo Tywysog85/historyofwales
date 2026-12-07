@@ -128,7 +128,7 @@ TOPICS = [
     "Gallwch gerdded i mewn i lawer ohonynt heddiw. Mae Sain Ffagan wedi ailgodi ffermdai, bythynnod, capel a theras o bob rhan o Gymru, mae Cadw yn gofalu am Lys Tretŵr a’r cestyll mawr, ac mae Ymddiriedolaeth Landmark yn gadael i chi aros yn Llwyn Celyn. Mae’r canllaw hwn yn casglu pob tudalen ar y wefan am dai ac adeiladau Cymru."],
    people=["iorwerth-peate", "william-herbert", "lewys-glyn-cothi", "william-crawshay-ii", "william-wroth", "joseph-parry", "catrin-o-ferain", "melangell"],
    reads=["story-welsh-longhouse.html", "story-hall-houses.html", "story-cottages.html", "story-chapels.html", "story-terraces.html", "story-gentry-houses.html", "story-old-churches.html", "story-castles.html", "courts.html", "story-slate-roofing-the-world.html"],
-   az=["longhouse", "hall-house", "cruck", "croglofft", "ty-unnos", "set-fawr", "catslide", "crow-stepped-gable", "rood-screen", "nonconformity", "uchelwyr", "hafod"],
+   az=["longhouse", "hall-house", "cruck", "croglofft", "ty-unnos", "set-fawr", "catslide", "cross-passage", "beudy", "louvre", "crow-stepped-gable", "rood-screen", "nonconformity", "uchelwyr", "hafod"],
    places=["stfagans", "tretower", "llanthony", "plasmawr", "tymawr", "erddig", "penrhyn", "blaenavon", "sycharth", "llysrhosyr", "pennantmelangell"],
    ev=r"St Fagans|longhouse|hall-house|Tretower|Plas Mawr|cottage|chapel at Llanfaches|Cyfarthfa|Melangell at Pennant"),
 
