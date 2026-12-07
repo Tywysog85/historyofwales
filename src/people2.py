@@ -82,6 +82,8 @@ import people2v as _V
 ALL = ALL + _V.PEOPLE  # poets of the north, Dictionary research of 4 December 2026 (src/people2v.py)
 import people2u as _U
 ALL = ALL + _U.PEOPLE  # Gwilym Hiraethog, Taliesin ab Iolo, Maria Jane Williams, Dictionary research of 4 December 2026 (src/people2u.py)
+import people2x as _X
+ALL = ALL + _X.PEOPLE  # Angharad Llwyd, John Guest, Benjamin Hall, John Dillwyn Llewelyn, Dictionary research of 7 December 2026 (src/people2x.py)
 import people2t as _T
 ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 December 2026 (src/people2t.py)
 import people2w as _W
