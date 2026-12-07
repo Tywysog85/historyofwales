@@ -72,7 +72,7 @@ EVENTS = [
  ("medieval",600,1,0,"","Y Gododdin","Y Gododdin",
   "Aneirin’s elegy for warriors who fell at Catraeth, among the oldest poetry in any language of Britain.",
   "Marwnad Aneirin i’r rhyfelwyr a syrthiodd yng Nghatraeth, ymhlith y farddoniaeth hynaf mewn unrhyw iaith ym Mhrydain.",1,"","Y_Gododdin"),
- ("medieval",616,1,0,"","Battle of Chester","Brwydr Caer",
+ ("medieval",613,1,0,"","Battle of Chester","Brwydr Caer",
   "Northumbrian victory separates the Britons of Wales from their kin in the north. The Welsh begin calling themselves Cymry, ‘fellow countrymen’.",
   "Mae buddugoliaeth Northumbria yn gwahanu Brythoniaid Cymru oddi wrth eu perthnasau yn y gogledd. Daw’r bobl i alw eu hunain yn Gymry, sef ‘cyd-wladwyr’.",0,"","Battle_of_Chester"),
  ("medieval",784,1,0,"","Offa’s Dyke","Clawdd Offa",

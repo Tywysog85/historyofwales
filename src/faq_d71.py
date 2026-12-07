@@ -116,9 +116,9 @@ FAQ = {
     ],
     "battle-the-viking-fleet-in-the-severn.html": [
         ("When did the Viking fleet come into the Severn?",
-         "In AD 914 or 915 a great Viking fleet came out of Brittany into the Severn Sea, led by the earls Ohter and Hroald; Lloyd puts the true date in 915. It plundered along the coast of Wales, and Lloyd says the raiders landed on the southern coast and spread ruin over Gwent and Glywysing.",
+         "In AD 915, the date Lloyd gives, a great Viking fleet came out of Brittany into the Severn Sea, led by the earls Ohter and Hroald; some English reckonings give 914. It plundered along the coast of Wales, and Lloyd says the raiders landed on the southern coast and spread ruin over Gwent and Glywysing.",
          "Pryd y daeth y llynges Lychlynnaidd i Fôr Hafren?",
-         "Yn 914 neu 915 OC daeth llynges fawr o Lychlynwyr o Lydaw i Fôr Hafren, dan arweiniad yr ieirll Ohter a Hroald; mae Lloyd yn gosod y gwir ddyddiad yn 915. Ysbeiliodd ar hyd arfordir Cymru, a dywed Lloyd i’r ysbeilwyr lanio ar arfordir y de a difrodi Gwent a Glywysing."),
+         "Yn 915 OC, y dyddiad a rydd Lloyd, daeth llynges fawr o Lychlynwyr o Lydaw i Fôr Hafren, dan arweiniad yr ieirll Ohter a Hroald; mae rhai cyfrifon Seisnig yn rhoi 914. Ysbeiliodd ar hyd arfordir Cymru, a dywed Lloyd i’r ysbeilwyr lanio ar arfordir y de a difrodi Gwent a Glywysing."),
         ("Who was Bishop Cyfeiliog?",
          "Cyfeiliog, Cameleac in the English chronicle, was the bishop who worked in Ergyng, the Welsh land between the Wye, the Worm and the Monnow. The raiders captured him not many miles from Hereford and led him to their ships, and King Edward paid forty pounds to set him free. His death is put in 927.",
          "Pwy oedd yr Esgob Cyfeiliog?",
@@ -152,9 +152,9 @@ FAQ = {
     ],
     "event-armes-prydein.html": [
         ("What is Armes Prydein?",
-         "Armes Prydein, the Prophecy of Britain, is a Welsh poem of about AD 935 calling on the Cymry to stand with the men of Dublin, the Irish, and the men of Cornwall and Strathclyde, and drive the English out of Britain. It opens with the Awen speaking through the poet and ends promising that the Cymry ‘shall be supreme’.",
+         "Armes Prydein, the Prophecy of Britain, is a Welsh poem of about AD 930 calling on the Cymry to stand with the men of Dublin, the Irish, and the men of Cornwall and Strathclyde, and drive the English out of Britain. It opens with the Awen speaking through the poet and ends promising that the Cymry ‘shall be supreme’.",
          "Beth yw Armes Prydein?",
-         "Cerdd Gymraeg o tua 935 OC yw Armes Prydein, sy’n galw ar y Cymry i sefyll gyda gwŷr Dulyn, y Gwyddyl, a gwŷr Cernyw ac Ystrad Clud, a gyrru’r Saeson o Brydain. Mae’n agor â’r Awen yn llefaru drwy’r bardd ac yn cloi â’r addewid y bydd y Cymry yn oruchaf hyd Ddydd y Farn."),
+         "Cerdd Gymraeg o tua 930 OC yw Armes Prydein, sy’n galw ar y Cymry i sefyll gyda gwŷr Dulyn, y Gwyddyl, a gwŷr Cernyw ac Ystrad Clud, a gyrru’r Saeson o Brydain. Mae’n agor â’r Awen yn llefaru drwy’r bardd ac yn cloi â’r addewid y bydd y Cymry yn oruchaf hyd Ddydd y Farn."),
         ("When was Armes Prydein written?",
          "Sir Ifor Williams dated the poem to about AD 930, in the time of Æthelstan, when Hywel Dda kept the peace with the English. Æthelstan had laid a yearly tribute of gold, silver, cattle, hunting dogs and hawks on the Welsh princes at Hereford, and the poem speaks with the voice of those who paid.",
          "Pryd y canwyd Armes Prydein?",

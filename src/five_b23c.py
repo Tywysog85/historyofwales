@@ -28,7 +28,7 @@ LEWS = ("Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary")
 _c("f23c-lloyd1-meirion", LS, "A History of Wales, vol. I, chapter VII, pp. 250–252", LBY,
    ("The cantref of Meirionydd’s ancient name was Cantref Orddwy; it took its later name from Meirion, alleged grandson of "
     "Cunedda, and was ruled by its own dynasty, represented about 870 by Cynan ap Brochwel; Idris of that line, who fell in battle "
-    "on the banks of the Severn about 630, gave his name to Cader Idris; the realm ran from the Dovey estuary to the Mawddach and "
+    "on the banks of the Severn in 632, gave his name to Cader Idris; the realm ran from the Dovey estuary to the Mawddach and "
     "took in the Wnion valley; Giraldus called it ‘shaggy and fearsome’, where shepherds on two peaks might quarrel in the morning "
     "and not meet in the valley till late in the day; St Cadfan founded a notable church at Tywyn, mother church of Ystum Anner, "
     "with an abbot in the twelfth century; Llywelyn Fardd sang of the ‘Lofty fane of Cadfan by the margin of the blue sea’, prayed "
@@ -37,7 +37,7 @@ _c("f23c-lloyd1-meirion", LS, "A History of Wales, vol. I, chapter VII, pp. 250�
     "Cymer near Dolgelly.",
     "Hen enw cantref Meirionydd oedd Cantref Orddwy; cafodd ei enw diweddarach gan Meirion, ŵyr honedig i Gunedda, ac fe’i "
     "rheolwyd gan ei linach ei hun, a gynrychiolwyd tua 870 gan Gynan ap Brochwel; rhoes Idris o’r llinach honno, a gwympodd mewn "
-    "brwydr ar lan Hafren tua 630, ei enw i Gadair Idris; ymestynnai’r deyrnas o aber Dyfi i’r Fawddach gan gynnwys dyffryn "
+    "brwydr ar lan Hafren yn 632, ei enw i Gadair Idris; ymestynnai’r deyrnas o aber Dyfi i’r Fawddach gan gynnwys dyffryn "
     "Wnion; galwodd Gerallt hi’n wlad arw ac arswydus; sefydlodd Sant Cadfan eglwys nodedig yn Nhywyn, mam-eglwys Ystumanner, "
     "gydag abad yn y ddeuddegfed ganrif; canodd Llywelyn Fardd i eglwys Cadfan ar lan y môr glas, i’w thywarchen a’i hŷd, ac "
     "i’w hedd a’i medd a’i sgwrs rwydd â bardd; rhannai Dysynni gymydau Talybont ac Ystumanner; cestyll yng Nghynfael ger Tywyn "
@@ -83,7 +83,7 @@ ADD["battle:meirionnydd1121"] = dict(
         "The land that Hywel praised had a long story of its own. Lloyd writes that its old name was Cantref Orddwy, the cantref of "
         "the Ordovices, and that it took its later name from Meirion, said to be a grandson of Cunedda. For many generations it was "
         "ruled by its own line of kings, and about AD 870 a certain Cynan ap Brochwel stood for that line.[[cite:f23c-lloyd1-meirion]]",
-        "One of that line was Idris, a brave descendant of Meirion who fell in battle on the banks of the Severn about AD 630, and his "
+        "One of that line was Idris, a brave descendant of Meirion who fell in battle on the banks of the Severn in AD 632, and his "
         "name lives on in Cadair Idris, the highest of the heights of Meirionnydd. His kingdom reached from the estuary of the Dyfi to "
         "that of the Mawddach and took in the valley of the Wnion. Gerald of Wales thought it the roughest land in all Wales, so steep "
         "that two shepherds could quarrel from two peaks in the morning and not meet in the valley until the day was far gone.[[cite:f23c-lloyd1-meirion]]",
@@ -126,7 +126,7 @@ ADD["battle:meirionnydd1121"] = dict(
         "Roedd gan y wlad a ganmolodd Hywel hanes hir ei hun. Mae Lloyd yn ysgrifennu mai ei hen enw oedd Cantref Orddwy, cantref yr "
         "Ordovices, ac iddi gael ei henw diweddarach gan Meirion, ŵyr i Gunedda yn ôl y sôn. Am genedlaethau lawer fe’i rheolwyd gan ei "
         "llinach ei hun o frenhinoedd, a thua 870 OC roedd rhyw Gynan ap Brochwel yn cynrychioli’r llinach honno.[[cite:f23c-lloyd1-meirion]]",
-        "Un o’r llinach honno oedd Idris, disgynnydd dewr i Feirion a gwympodd mewn brwydr ar lannau Hafren tua 630 OC, ac mae ei enw’n "
+        "Un o’r llinach honno oedd Idris, disgynnydd dewr i Feirion a gwympodd mewn brwydr ar lannau Hafren yn 632 OC, ac mae ei enw’n "
         "fyw yng Nghadair Idris, yr uchaf o fynyddoedd Meirionnydd. Ymestynnai ei deyrnas o aber Dyfi i aber Mawddach, gan gynnwys "
         "dyffryn Wnion. Barnai Gerallt Gymro mai hi oedd y wlad arwaf yng Nghymru gyfan, mor serth fel y gallai dau fugail ffraeo o "
         "ddau gopa yn y bore a heb gyfarfod yn y dyffryn nes bod y dydd ymhell wedi mynd.[[cite:f23c-lloyd1-meirion]]",

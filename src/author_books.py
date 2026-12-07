@@ -37,7 +37,7 @@ W = {
                       ("1194", "Descriptio Cambriae", "The Description of Wales, his portrait of the Welsh", "Disgrifiad o Gymru, ei ddarlun o’r Cymry"),
                       ("c. 1208", "De Rebus a se Gestis", "The story of his own life", "Hanes ei fywyd ei hun")],
     "adam-of-usk": [("1377–1421", "Chronicon Adae de Usk", "His chronicle, with Owain Glyndŵr’s rising seen at first hand", "Ei gronicl, gyda gwrthryfel Owain Glyndŵr wedi’i weld â’i lygaid ei hun")],
-    "elis-gruffydd": [("c. 1548–1552", "Cronicl Elis Gruffydd", "His great chronicle of the world and of Wales, in Welsh, written in Calais", "Ei gronicl mawr o’r byd ac o Gymru, yn Gymraeg, a ysgrifennwyd yng Nghalais")],
+    "elis-gruffydd": [("c. 1530–1552", "Cronicl Elis Gruffydd", "His great chronicle of the world and of Wales, in Welsh, written in Calais", "Ei gronicl mawr o’r byd ac o Gymru, yn Gymraeg, a ysgrifennwyd yng Nghalais")],
     # ---- the oldest poets and the books that keep them ----
     "aneirin": [("c. 600", "Y Gododdin", "The great poem of the men of Gododdin at Catraeth, kept in the Book of Aneirin", "Cerdd fawr gwŷr y Gododdin yng Nghatraeth, yn Llyfr Aneirin", "book-aneirin.html")],
     "taliesin": [("late 6th century", "The poems of Taliesin", "His poems to Urien Rheged and Owain, kept in the Book of Taliesin", "Ei gerddi i Urien Rheged ac Owain, yn Llyfr Taliesin", "book-taliesin.html")],

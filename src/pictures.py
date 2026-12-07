@@ -487,8 +487,8 @@ EXTRA = {
            "Pen agored Mynydd Epynt, y mynydd a groesodd Iorwerth Peate yn wythnos olaf Mehefin 1940"),
     # The inns of old Epynt (src/lr_epynt_inns.py): the Drovers Arms
     "The Drovers Arms - geograph.org.uk - 837616.jpg": ("Graham Horn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
-           "The Drovers Arms, the old drovers’ inn at the top of the road over Mynydd Epynt, empty since 1940 and now inside the army range",
-           "Y Drovers Arms, hen dafarn y porthmyn ar ben y ffordd dros Fynydd Epynt, yn wag ers 1940 ac o fewn maes tanio’r fyddin heddiw"),
+           "The Drovers Arms, the old drovers’ inn at the top of the road over Mynydd Epynt, which closed as a pub in 1940 and was later used by the army; it stands inside the range",
+           "Y Drovers Arms, hen dafarn y porthmyn ar ben y ffordd dros Fynydd Epynt, a gaeodd yn dafarn yn 1940 ac a ddefnyddiwyd wedyn gan y fyddin; saif o fewn y maes tanio"),
     # Llandovery College (src/llandovery_college.py): the tower and hall of 1849-51
     "Llandovery College (geograph 5927072).jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Llandovery College: the tower and great hall of 1849–51, by Fuller and Gingell of Bristol",
