@@ -13,7 +13,7 @@ _LBS_S = ("Baring-Gould and Fisher", "Baring-Gould a Fisher")
 _WCD = ("Peter C. Bartrum, A Welsh Classical Dictionary (National Library of Wales, 1993), Internet Archive",
         "Peter C. Bartrum, A Welsh Classical Dictionary (Llyfrgell Genedlaethol Cymru, 1993), Internet Archive")
 _WCD_S = ("Bartrum, Welsh Classical Dictionary", "Bartrum, Welsh Classical Dictionary")
-_WCD_U = "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.d.-1000"
+_WCD_U = "https://archive.org/details/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000"
 _LLOYD = ("J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (London, 1911), Internet Archive",
           "J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (Llundain, 1911), Internet Archive")
 _LL1 = ("Lloyd, History of Wales I", "Lloyd, Hanes Cymru I")

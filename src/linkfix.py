@@ -10,6 +10,7 @@ First list made 23 Nov 2026 from the report of 20 Nov (124 broken). To mend more
 import re
 
 DWB_CY = {
+    "s2-PRYS-GOG-1500": "c-PRYS-GOG-1500",  # 7 Dec 2026 link check
     "c2-EDWA-OWE-1895": "c4-EDWA-OWE-1895",
     "c2-WILL-IFO-1881": "c4-WILL-IFO-1881",
     "c3-WILL-CLO-1833": "c5-WILL-CLO-1833",
@@ -63,6 +64,21 @@ DWB_CY = {
 }
 
 MOVED = {
+    # 7 Dec 2026 link check: the Perseids readers closed; the same Perseus texts are in the Scaife Viewer
+    "https://cts.perseids.org/read/latinLit/stoa0023/stoa001/perseus-eng2/15.9.3-15.9.6":
+        "https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0023.stoa001.perseus-eng2:15.9.3-15.9.6/",
+    "https://cts.perseids.org/read/latinLit/stoa0023/stoa001/perseus-eng2/15.9.7-15.9.8":
+        "https://scaife.perseus.org/reader/urn:cts:latinLit:stoa0023.stoa001.perseus-eng2:15.9.7-15.9.8/",
+    "https://fgh.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/1.prol.1-1.prol.20":
+        "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:1.prol.1-1.prol.20/",
+    "https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/1.29":
+        "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-eng2:1.29/",
+    "https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/5.9-5.24":
+        "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-eng2:5.9-5.24/",
+    "https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/6.13-6.16":
+        "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-eng2:6.13-6.16/",
+    "https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/6.13-6.21":
+        "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0448.phi001.perseus-eng2:6.13-6.21/",
     "https://archive.swansea.gov.uk/article/57405/The-Three-Nights-Blitz":
         "https://web.archive.org/web/20250425013408/https://www.swansea.gov.uk/threenightsblitz",
     "https://backtonormandy.org/divisions/746-53-welsh-infantry-division-uk.html":

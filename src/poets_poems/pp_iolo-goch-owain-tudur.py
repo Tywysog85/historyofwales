@@ -325,7 +325,7 @@ P = dict(
             _A, lang="cy"),
         "pp-iolo-goch-owain-tudur-dwb-iolo": src("DWB: Iolo Goch", "Y Bywgraffiadur: Iolo Goch", "IOLO GOCH (c. 1320–c. 1398), poet",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His life, patrons and burial.", "Ei fywyd, ei noddwyr a’i gladdu.",
-            "https://biography.wales/article/s-IOLO-GOC-1320", lang="en"),
+            "https://biography.wales/article/s14-IOLO-GOC-1320", lang="en"),
         "pp-iolo-goch-owain-tudur-dwb-owain": src("DWB: Owain Glyndŵr", "Y Bywgraffiadur: Owain Glyndŵr", "OWAIN GLYNDŴR (c. 1354–c. 1416)",
             "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "His service in the wars before 1400, and his rising.", "Ei wasanaeth yn y rhyfeloedd cyn 1400, a’i wrthryfel.",
             "https://biography.wales/article/s-OWAI-GLY-1354", lang="en"),
