@@ -334,8 +334,8 @@ CITES = {
     "ep-nfu": dict(
         short=("NFU Cymru, 2020", "NFU Cymru, 2020"),
         t="Epynt: A lost community", by=("Clare Williams, NFU Cymru, 29 June 2020", "Clare Williams, NFU Cymru, 29 Mehefin 2020"),
-        note=("219 people on 54 farms; the letters from 2 March 1940, the day after St David’s Day at Capel y Babell; a month’s extension; school and chapel closed in June; the last family left on Sunday 30 June and the guns began on Monday 1 July. Thomas Morgan of Glandŵr, Gwybedog, Neuadd Llwyd, Beryl Lake; the Welsh-speaking boundary moved west.",
-              "219 o bobl ar 54 o ffermydd; y llythyrau o 2 Mawrth 1940, y diwrnod ar ôl Gŵyl Dewi yng Nghapel y Babell; mis o estyniad; cau’r ysgol a’r capel ym Mehefin; gadawodd y teulu olaf ddydd Sul 30 Mehefin a dechreuodd y gynnau ddydd Llun 1 Gorffennaf. Thomas Morgan o Landŵr, Gwybedog, Neuadd Llwyd, Beryl Lake; symudodd ffin y Gymraeg tua’r gorllewin."),
+        note=("219 people on 54 farms; the letters from 2 March 1940, the day after St David’s Day at Capel y Babell; a month’s extension; school and chapel closed in June; the last family left on Sunday 30 June and the guns began on Monday 1 July. Thomas Morgan of Glandŵr, Gwybedog, Neuadd Llwyd, Beryl Lake; the Welsh-speaking boundary moved west. In 2002 Rachel Lewis-Davies, granddaughter of Evan Rees Lewis of Abercriban, came back with her family to farm Epynt at Spite Inn, Tirabad.",
+              "219 o bobl ar 54 o ffermydd; y llythyrau o 2 Mawrth 1940, y diwrnod ar ôl Gŵyl Dewi yng Nghapel y Babell; mis o estyniad; cau’r ysgol a’r capel ym Mehefin; gadawodd y teulu olaf ddydd Sul 30 Mehefin a dechreuodd y gynnau ddydd Llun 1 Gorffennaf. Thomas Morgan o Landŵr, Gwybedog, Neuadd Llwyd, Beryl Lake; symudodd ffin y Gymraeg tua’r gorllewin. Yn 2002 daeth Rachel Lewis-Davies, wyres Evan Rees Lewis o Abercriban, yn ôl gyda’i theulu i ffermio Epynt yn Spite Inn, Tirabad."),
         url="https://www.nfu-cymru.org.uk/news-and-information/epynt-a-lost-community/", lang="en"),
     "ep-tomos": dict(
         short=("Angharad Tomos, 2020", "Angharad Tomos, 2020"),
