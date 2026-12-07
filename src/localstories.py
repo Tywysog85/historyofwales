@@ -28,7 +28,7 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
-    ("epynt", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
+    ("epynt", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"),
     ("silver-and-lead", "ceredigion"),
     ("black-ox-bank", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
