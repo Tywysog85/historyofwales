@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Six More Colleges of Wales", "Chwe Choleg Arall yng Nghymru",
+     "Six new ten-minute pages for the Universities and Colleges of Wales: Bangor, built with the gifts of the quarrymen; Swansea at Singleton; the Welsh National School of Medicine; the Carmarthen Academy of the Dissenters; and the two great colleges that trained the teachers of Wales, Trinity at Carmarthen and the Normal at Bangor.",
+     "Chwe thudalen newydd deg munud i Brifysgolion a Cholegau Cymru: Bangor, a godwyd â rhoddion y chwarelwyr; Abertawe yn Singleton; Ysgol Feddygaeth Genedlaethol Cymru; Academi Caerfyrddin yr Anghydffurfwyr; a’r ddau goleg mawr a hyfforddodd athrawon Cymru, y Drindod yng Nghaerfyrddin a’r Normal ym Mangor.",
+     "place-bangor-university.html"),
     ("2026-12-06", "Sycharth in 3D, Made New", "Sycharth mewn 3D o’r Newydd",
      "My 3D model of Owain Glyndŵr’s court at Sycharth, as Iolo Goch praised it about 1400, is renewed: curtained beds for the poets above the ground, nine halls facing three yards along a winding lane, wardrobes as full as the shops of Cheapside, and the deer behind an oak paling on its bank.",
      "Mae fy model 3D o lys Owain Glyndŵr yn Sycharth, fel y canodd Iolo Goch iddo tua 1400, wedi’i adnewyddu: gwelyau â llenni i’r beirdd uwchben y llawr, naw neuadd yn wynebu tri buarth ar hyd lôn droellog, cypyrddau dillad mor llawn â siopau Cheapside, a’r ceirw y tu ôl i balis derw ar ei glawdd.",
