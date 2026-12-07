@@ -1336,15 +1336,22 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var q = Q.qs[Q.i], head, ctx = "", labels;
     if (q.k === "date") {
       var e = EVENTS[q.ev];
-      head = T("When did this happen?", "Pryd ddigwyddodd hyn?") + " " + esc(T(e[E_TEN], e[E_TCY]));
       /* blank the answer year and years near it only, so "144 people, 116 of them children" keeps its numbers
-         (outside audit, 7 Dec 2026, item 44); the wrong choices are all more than 15 years away */
-      ctx = esc(T(e[E_BEN], e[E_BCY])).replace(/\b(1[0-9]{3}|20[0-9]{2}|[1-9][0-9]{1,2})\b/g, function (m) { return Math.abs(+m - e[E_Y]) <= 15 || (e[E_END] && Math.abs(+m - e[E_END]) <= 15) ? "____" : m; });
+         (outside audit, 7 Dec 2026, item 44); the wrong choices are all more than 15 years away. The title is blanked the
+         same way, so "The war of 1282 begins" or "Grand Slam 2008" no longer gives the answer (second review, 7 Dec 2026, item 68) */
+      var blankYr = function (t) { return esc(t).replace(/\b(1[0-9]{3}|20[0-9]{2}|[1-9][0-9]{1,2})\b/g, function (m) { return Math.abs(+m - e[E_Y]) <= 15 || (e[E_END] && Math.abs(+m - e[E_END]) <= 15) ? "____" : m; }); };
+      head = T("When did this happen?", "Pryd ddigwyddodd hyn?") + " " + blankYr(T(e[E_TEN], e[E_TCY]));
+      ctx = blankYr(T(e[E_BEN], e[E_BCY]));
       labels = q.opts.map(function (i) { return yearLabel(EVENTS[i]); });
     } else {
       var p = PEOPLE[q.p];
       head = T("Who is this?", "Pwy yw hwn?");
-      ctx = esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + " · " + esc(T(p[7], p[8]));   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
+      /* blank the answer's own name in the clue, so "Camber was the third son of Brutus" or "Stereophonics began in 1992"
+         no longer gives it away (second review, 7 Dec 2026, item 68): the whole name, then each longer word of it */
+      var nm = [p[3], p[4]].filter(Boolean), stop = { saint: 1, sant: 1, king: 1, brenin: 1, prince: 1, tywysog: 1, lady: 1, lord: 1, the: 1, and: 1, ferch: 1, sir: 1, syr: 1, wales: 1, cymru: 1, great: 1, fawr: 1 };
+      nm.forEach(function (n) { String(n).split(/[\s,()]+/).forEach(function (w) { w = w.replace(/[’'.]+$/, ""); if (w.length >= 4 && !stop[w.toLowerCase()] && nm.indexOf(w) < 0) nm.push(w); }); });
+      var blankNm = function (t) { nm.sort(function (a, b) { return b.length - a.length; }).forEach(function (n) { t = t.replace(new RegExp("(^|[^\\p{L}])" + esc(n).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}])", "gu"), "$1____"); }); return t; };
+      ctx = blankNm(esc(T(p[2], (D.PDCY || {})[p[0]] || p[2]))) + " · " + esc(T(p[7], p[8]));   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
     box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +

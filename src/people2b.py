@@ -159,7 +159,7 @@ PEOPLE = [
    ["Ganed Isaac Roberts yn y Groes ger Dinbych a symudodd i Lerpwl, lle gwnaeth ei ffortiwn yn adeiladydd. Gwariodd hi ar seryddiaeth, yn adeiladu telesgopau ac yn arloesi â ffotograffiaeth amlygiad hir o awyr y nos.",
     "Ar 29 Rhagfyr 1888 amlygodd blât ar nifwl Andromeda am bedair awr a datgelu, am y tro cyntaf, ei breichiau troellog. Gwyddom heddiw mai galaeth gyfan yw hi, ddwy filiwn a hanner o flynyddoedd goleuni i ffwrdd. Enillodd ei Photographs of Stars, Star-clusters and Nebulae fedal aur y Gymdeithas Seryddol Frenhinol iddo."],
    first=("world", "The first photograph to show the spiral shape of the Andromeda Galaxy, 1888", "Y ffotograff cyntaf i ddangos siâp troellog galaeth Andromeda, 1888", 1888)),
- P("david-edward-hughes", "industrial", "1831–1900", "David Edward Hughes", "David Edward Hughes", "Inventor of the microphone", "Dyfeisiwr y meicroffon", "David_E._Hughes", "science",
+ P("david-edward-hughes", "industrial", "1831–1900", "David Edward Hughes", "David Edward Hughes", "Pioneer of the carbon microphone", "Arloeswr y meicroffon carbon", "David_E._Hughes", "science",
    "Inventor from a Corwen family who built the carbon microphone in 1878 and was the first to send and receive radio waves, in 1879.",
    "Dyfeisiwr o deulu o Gorwen a adeiladodd y meicroffon carbon yn 1878 ac a oedd y cyntaf i anfon a derbyn tonnau radio, yn 1879.",
    ["David Edward Hughes was born in 1831 to a Welsh-speaking family of musicians from the Corwen and Bala country; Corwen claims him as its own. The family emigrated to America, where he became a music teacher, and in 1855 he invented a printing telegraph that was used across Europe.",

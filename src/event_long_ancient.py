@@ -167,7 +167,7 @@ LONG["Neanderthals at Pontnewydd"] = dict(
         "!! child",
         "## How old are they?",
         "Nothing at Pontnewydd could be dated by radiocarbon, which only reaches back about 50,000 years. Instead the scientists used three other clocks. They dated flints that had been heated in a fire, by thermoluminescence; the stalagmite that grew over the layers, by uranium-series; and the enamel of the teeth themselves, by electron spin resonance.[[cite:pont-dating]]",
-        "The first results, in 1981, pointed to around 200,000 years.[[cite:pont-nature]] With all the dates gathered, the national museum puts the teeth at about 230,000 years old, and the scientists who studied them in 2015 at about 225,000.[[cite:pont-museum,pont-jqs]] They lived in the middle of a warm spell between two ice ages.[[cite:pont-heneb]]",
+        "The first results, in 1981, pointed to around 200,000 years.[[cite:pont-nature]] With all the dates gathered, the national museum puts the teeth at about 230,000 years old, and the scientists who studied them in 2015 at about 225,000.[[cite:pont-museum,pont-jqs]] The Neanderthals lived during a warm period between two ice ages.[[cite:pont-heneb]]",
         "## Their tools",
         "The people of Pontnewydd were skilled toolmakers. The cave has given over 1,200 stone artefacts.[[cite:pont-jackson]] Among them are some forty handaxes, the classic tear-shaped tool of the Acheulean toolmakers, and many tools made by the Levallois method: the maker shaped a block of stone first so that one blow would strike off a flake of exactly the form wanted. There are scrapers for working hides and wood, knives, and one fine pointed tool of the kind called Mousterian.[[cite:pont-green83]]",
         "!! axe",
