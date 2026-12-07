@@ -1,0 +1,58 @@
+cy/kings-gwy-a-hafren.html#title	67	Brenhinoedd a thywysogion Buellt, Gwrtheyrnion a Rhwng Gwy a Hafren
+cy/library-giles-documents-inscr.html#title	71	Arysgrifau ar ddarnau arian a meini; Nodiadau Giles ar Gildas a Nennius
+cy/library-historie-cambria-dafydd-ab-owain.html#title	66	Dafydd ab Owain a Llywelyn ab Iorwerth (Historie of Cambria, 1584)
+cy/library-iolo-poems-1794-part-2.html#title	67	Cerddi o ‘The Learned Ignorants, a Song’ hyd ‘The Songster, a Song’
+cy/library-iolo-poems-1794-part-3.html#title	70	Cerddi o ‘On the Approach of Winter’ hyd ‘Song, for Journeymen Masons’
+cy/story-arthurs-battles.html#title	73	Ble Bu Brwydrau’r Brenin Arthur? Baddon, Llongborth a Chamlan yng Nghymru
+cy/story-brut-chronicles-of-england.html#title	76	Y Brut, neu Gronicl Lloegr: Sut y Dechreuodd Hanes Lloegr Ei Hun Gyda Brutus
+cy/story-brycheiniog-holds-on.html#title	68	Brycheiniog yn Dal ei Dir, 1093–1282: Cymry Arglwyddiaeth Aberhonddu
+cy/story-calennig.html#title	68	Calennig: Traddodiad y Flwyddyn Newydd a’r Hen Galan yng Nghwm Gwaun
+cy/story-clydach-ironworks.html#title	71	Gwaith Haearn Clydach a Bryn Llanelli: Haearn mewn Plwyf ym Mrycheiniog
+cy/story-david-samwell.html#title	69	David Samwell: y Llawfeddyg o Gymro a Welodd y Capten Cook yn Syrthio
+cy/story-dynasty-of-the-holy-grail.html#title	67	Llinach y Greal Sanctaidd: Anna, Gweirydd a Gwaed Brenhinol Prydain
+cy/story-hillforts.html#title	71	Bryngaerau Cymru: o Dre’r Ceiri a Chaer Caradog i lysoedd y brenhinoedd
+cy/story-iron-and-tinplate.html#title	87	Haearn a thunplat: sut yr adeiladodd ffwrneisi a melinau rholio Cymru’r byd diwydiannol
+cy/story-lost-tribes.html#title	70	Y Cymry a Llwythau Coll Israel: Hen Gred Enwog am Ddechreuadau’r Cymry
+cy/story-poets-of-brycheiniog.html#title	69	Beirdd Brycheiniog: Hywel Dafi, Huw Cae Llwyd a Mawl Hywel ap Goronwy
+cy/story-pytheas.html#title	86	A alwodd Pytheas y Brythoniaid yn Geltiaid? Beth a ysgrifennodd Strabo mewn gwirionedd
+cy/story-rhys.html#title	66	Y Tywysog Rhys ap Gruffudd: yr Arglwydd Rhys a’r eisteddfod gyntaf
+cy/story-silver-and-lead.html#title	67	Arian yn y bryniau: ‘Potosí Cymru’ a Bathdy’r Brenin yn Aberystwyth
+cy/story-stones.html#title	66	Meini hirion Cymru: y meini hirion, y cerrig ogam a’r croesau mawr
+cy/story-terraces.html#title	66	Tai teras y gweithwyr haearn: cartrefi cyntaf y Gymru ddiwydiannol
+cy/story-welsh-and-hebrew.html#title	72	Geiriau Cymraeg a Hebraeg: John Davies, Charles Edwards a Henry Rowlands
+cy/text-ann-griffiths-myrtles.html#title	68	Emynau Rhyfeddod Ann Griffiths: ‘Wele’n Sefyll’ a ‘Rhyfedd, Rhyfedd’
+cy/text-iolo-goch-kings-captains.html#title	71	Cerddi Iolo Goch i’r Brenin Edward, Iarll y Mars a Chapteiniaid Gwynedd
+cy/text-pantycelyn-long-poems.html#title	76	Cerddi Hir William Williams Pantycelyn: Golwg ar Deyrnas Crist a Theomemphus
+cy/text-pantycelyn-saviour.html#title	67	Emynau Hiraeth ac Emynau’r Gwaredwr gan William Williams Pantycelyn
+library-dagrau-yr-awen.html#title	72	Dagrau yr Awen: Iolo’s elegy for Lewis Hopcyn in full, Welsh and English
+library-enwogion-cymru-part-1.html#desc	48	A: these lives, in English, from Enwogion Cymru.
+library-enwogion-cymru-part-15.html#desc	48	I: these lives, in English, from Enwogion Cymru.
+library-enwogion-cymru-part-2.html#desc	48	B: these lives, in English, from Enwogion Cymru.
+library-enwogion-cymru-part-29.html#desc	48	S: these lives, in English, from Enwogion Cymru.
+library-myvyrian-archaiology-poems-10.html#title	69	Cynddelw III, the Hirlas of Owain Cyfeiliog and Gwynfardd Brycheiniog
+library-myvyrian-archaiology-prose-03.html#title	66	Bonedd y Saint: the descent of the saints of the Island of Britain
+library-purdan-padric.html#title	69	Patrick’s Purgatory and other holy stories in full, Welsh and English
+person-mark-williams-snooker.html#title	66	Mark Williams (Snooker Player): Three-Time World Champion from Cwm
+person-mwrog.html#title	68	Saint Mwrog: Patron of the Two Llanfwrogs, by Ruthin and in Anglesey
+person-nidan.html#title	68	Saint Nidan: Confessor of Penmon and Founder of Llanidan in Anglesey
+person-serigi.html#title	68	Saint Serigi: The Gwyddel of Anglesey Whose Shrine Stood at Holyhead
+story-arthurs-battles.html#title	72	Where Were King Arthur’s Battles? Badon, Llongborth and Camlann in Wales
+story-brut-chronicles-of-england.html#title	79	The Brut, or Chronicles of England: How England’s Own History Began With Brutus
+story-calennig.html#title	72	Calennig: The Welsh New Year Tradition, Songs and Hen Galan in Cwm Gwaun
+story-daily-life-early-medieval-wales.html#title	72	Daily Life in Early Medieval Wales: Homes, Crafts and Trade, AD 400–1100
+story-earlier-madoc.html#title	67	The Earlier Madoc: Arthur’s Brother Who Sailed to America in AD 562
+story-gerald-description-of-wales.html#title	66	Gerald’s Description of Wales: The Cymry (the Welsh) at Their Best
+story-hu-gadarn.html#title	66	Hu Gadarn: Hu the Mighty, Who Led the Cymry (the Welsh) to Britain
+story-llyr-and-his-daughters.html#title	66	Llŷr and His Three Daughters: Cordelia, First Queen of the Britons
+story-male-voice-choirs.html#title	68	Welsh Male Voice Choirs: History from Caradog'S Côr Mawr to Treorchy
+story-neglected-british-history.html#title	66	Neglected British History: Flinders Petrie and the Brut of Tysilio
+story-revolution-1688-william-lloyd.html#title	66	Wales and the Revolution of 1688: Bishop William Lloyd of St Asaph
+story-star-map-of-west-wales.html#title	69	The Star Map of West Wales: The Stones and Cairns That Mirror the Sky
+story-the-daffodil.html#title	72	The Daffodil, National Flower of Wales: Cenhinen Bedr and St David'S Day
+story-wealth-of-the-west.html#title	66	The Wealth of the West: Gold, Copper and Learning in Ancient Wales
+story-welsh-and-hebrew.html#title	71	Welsh and Hebrew Words: John Davies, Charles Edwards and Henry Rowlands
+story-welsh-names-return.html#title	66	Yr Wyddfa, Eryri and Bannau Brycheiniog: The Welsh Names Come Home
+text-ann-griffiths-myrtles.html#title	71	Ann Griffiths’s Hymns of Wonder: ‘Wele’n Sefyll’ and ‘Rhyfedd, Rhyfedd’
+text-lewys-glyn-cothi-chester-outlaw.html#title	67	Lewys Glyn Cothi the Outlaw: Poems of Hard Times, Chester and Flint
+text-pantycelyn-long-poems.html#title	80	William Williams Pantycelyn’s Long Poems: Golwg ar Deyrnas Crist and Theomemphus
+text-prydydd-moch-englynion-llywelyn.html#title	66	Prydydd y Moch’s Englynion to Llywelyn: The Fair King of Aberffraw

@@ -1295,7 +1295,11 @@ def sub_lines(b, c):
                 f'{c["cy"]}: {part_cy}, y Lladin wrth ochr y Saesneg, o {b["cy"]}.')
     if b.get("englishOnly") or b.get("latinOnly"):
         lw_en, lw_cy = ("Latin", "Lladin") if b.get("latinOnly") else ("English", "Saesneg")
-        return f'{c["en"]}: {part_en}, in {lw_en}, from {b["en"]}.', f'{c["cy"]}: {part_cy}, yn {lw_cy}, o {b["cy"]}.'
+        en, cy = f'{c["en"]}: {part_en}, in {lw_en}, from {b["en"]}.', f'{c["cy"]}: {part_cy}, yn {lw_cy}, o {b["cy"]}.'
+        if len(en) < 50:   # "A: these lives, in English, from Enwogion Cymru." was too short for search (site check, 7 Dec 2026)
+            en = f'{b["en"]}, {c["en"]}: {part_en}, in {lw_en}, read in full on History of Wales.'
+            cy = f'{b["cy"]}, {c["cy"]}: {part_cy}, yn {lw_cy}, i’w darllen yn llawn ar Hanes Cymru.'
+        return en, cy
     if not c.get("english"):   # a part of a Welsh-only book that now has English says so (1 Dec 2026)
         en = f'{c["en"]}: {part_en}, the Welsh original as it was printed, from {b["en"]}.'
         cy = f'{c["cy"]}: {part_cy}, y Gymraeg wreiddiol fel yr argraffwyd hi, o {b["cy"]}.'

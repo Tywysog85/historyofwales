@@ -8,17 +8,13 @@ Batch 1: every page seen 5+ times in the week to 22 Nov 2026 (notes/searchconsol
 
 T = {   # English search titles
     "story-the-leek.html": "The Leek, Emblem of Wales: St David, the Welsh Archers and St David's Day",
-    "story-the-daffodil.html": "The Daffodil, National Flower of Wales: Cenhinen Bedr and St David's Day",
     "story-the-welsh-harp.html": "The Welsh Harp: History of the Triple Harp and the Harpers of Wales",
     "story-lovespoons.html": "Welsh Lovespoons: History, Meaning and Symbols of the Llwy Garu",
     "story-mari-lwyd.html": "The Mari Lwyd: the Welsh New Year Horse Skull Tradition and the Pwnco",
     "story-welsh-costume.html": "Welsh National Costume: the Tall Hat, Shawl, Lady Llanover and Salem",
-    "story-male-voice-choirs.html": "Welsh Male Voice Choirs: History from Caradog's Côr Mawr to Treorchy",
-    "story-calennig.html": "Calennig: the Welsh New Year Tradition, Songs and Hen Galan in Cwm Gwaun",
     "story-latin-lawbooks.html": "The Latin Lawbooks of Wales: the Laws of Hywel Dda in Latin, Peniarth 28",
     "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd and the Fight for Wales (1258–1284)",
     "story-golden-age.html": "Wales in the Dark Ages: the Golden Age of the Saints, AD 400–1000",
-    "story-welsh-and-hebrew.html": "Welsh and Hebrew Words: John Davies, Charles Edwards and Henry Rowlands",
     "story-laws-in-wales-acts.html": "The Laws in Wales Acts 1535 and 1542: How Wales Lost Its Law",
     "event-tonypandy-riots.html": "Tonypandy Riots 1910: the Rhondda Miners Who Stood Firm",
     "event-wales-beat-the-all-blacks-1953.html": "Wales 13–8 All Blacks, 1953: the Last Win at Cardiff Arms Park",
@@ -99,6 +95,34 @@ T = {   # English search titles
     "town-llanrhaeadr-ym-mochnant.html": "Llanrhaeadr-ym-Mochnant: Where the Welsh Bible Was Made",
     "town-trawsfynydd.html": "Trawsfynydd History: Hedd Wyn and the Black Chair",
     "book-aneirin.html": "The Book of Aneirin: the Manuscript of Y Gododdin",
+    "library-dagrau-yr-awen.html": "Dagrau yr Awen: Iolo’s Elegy for Lewis Hopcyn, Welsh and English",   # under 65 characters (site check, 7 Dec 2026)
+    "library-myvyrian-archaiology-poems-10.html": "Cynddelw, the Hirlas of Owain Cyfeiliog and Gwynfardd Brycheiniog",   # under 65 characters (site check, 7 Dec 2026)
+    "library-myvyrian-archaiology-prose-03.html": "Bonedd y Saint: The Descent of the Saints of Britain",   # under 65 characters (site check, 7 Dec 2026)
+    "library-purdan-padric.html": "Patrick’s Purgatory and Other Holy Stories, Welsh and English",   # under 65 characters (site check, 7 Dec 2026)
+    "person-mark-williams-snooker.html": "Mark Williams (Snooker): Three-Time World Champion from Cwm",   # under 65 characters (site check, 7 Dec 2026)
+    "person-mwrog.html": "Saint Mwrog: Patron of the Llanfwrogs by Ruthin and in Anglesey",   # under 65 characters (site check, 7 Dec 2026)
+    "person-nidan.html": "Saint Nidan: Confessor of Penmon, Founder of Llanidan",   # under 65 characters (site check, 7 Dec 2026)
+    "person-serigi.html": "Saint Serigi of Anglesey, Whose Shrine Stood at Holyhead",   # under 65 characters (site check, 7 Dec 2026)
+    "story-arthurs-battles.html": "King Arthur’s Battles: Badon, Llongborth and Camlann in Wales",   # under 65 characters (site check, 7 Dec 2026)
+    "story-brut-chronicles-of-england.html": "The Brut, or Chronicles of England: A History Begun With Brutus",   # under 65 characters (site check, 7 Dec 2026)
+    "story-calennig.html": "Calennig: The New Year Tradition and Hen Galan in Cwm Gwaun",   # under 65 characters (site check, 7 Dec 2026)
+    "story-daily-life-early-medieval-wales.html": "Daily Life in Early Medieval Wales: Homes, Crafts and Trade",   # under 65 characters (site check, 7 Dec 2026)
+    "story-earlier-madoc.html": "The Earlier Madoc: Arthur’s Brother Who Sailed to America",   # under 65 characters (site check, 7 Dec 2026)
+    "story-gerald-description-of-wales.html": "Gerald’s Description of Wales: The Welsh at Their Best",   # under 65 characters (site check, 7 Dec 2026)
+    "story-hu-gadarn.html": "Hu Gadarn: Hu the Mighty, Who Led the Welsh to Britain",   # under 65 characters (site check, 7 Dec 2026)
+    "story-llyr-and-his-daughters.html": "Llŷr and His Daughters: Cordelia, First Queen of the Britons",   # under 65 characters (site check, 7 Dec 2026)
+    "story-male-voice-choirs.html": "Welsh Male Voice Choirs: From Caradog’s Côr Mawr to Treorchy",   # under 65 characters (site check, 7 Dec 2026)
+    "story-neglected-british-history.html": "Neglected British History: Petrie and the Brut of Tysilio",   # under 65 characters (site check, 7 Dec 2026)
+    "story-revolution-1688-william-lloyd.html": "Wales and the Revolution of 1688: Bishop William Lloyd",   # under 65 characters (site check, 7 Dec 2026)
+    "story-star-map-of-west-wales.html": "The Star Map of West Wales: Stones and Cairns That Mirror the Sky",   # under 65 characters (site check, 7 Dec 2026)
+    "story-the-daffodil.html": "The Daffodil, National Flower of Wales, and St David’s Day",   # under 65 characters (site check, 7 Dec 2026)
+    "story-wealth-of-the-west.html": "Wealth of the West: Gold, Copper and Learning in Ancient Wales",   # under 65 characters (site check, 7 Dec 2026)
+    "story-welsh-and-hebrew.html": "Welsh and Hebrew: John Davies, Charles Edwards, Henry Rowlands",   # under 65 characters (site check, 7 Dec 2026)
+    "story-welsh-names-return.html": "Yr Wyddfa, Eryri and Bannau Brycheiniog: The Names Come Home",   # under 65 characters (site check, 7 Dec 2026)
+    "text-ann-griffiths-myrtles.html": "Ann Griffiths’s Hymns: ‘Wele’n Sefyll’ and ‘Rhyfedd, Rhyfedd’",   # under 65 characters (site check, 7 Dec 2026)
+    "text-lewys-glyn-cothi-chester-outlaw.html": "Lewys Glyn Cothi the Outlaw: Poems of Chester and Flint",   # under 65 characters (site check, 7 Dec 2026)
+    "text-pantycelyn-long-poems.html": "Pantycelyn’s Long Poems: Golwg ar Deyrnas Crist and Theomemphus",   # under 65 characters (site check, 7 Dec 2026)
+    "text-prydydd-moch-englynion-llywelyn.html": "Prydydd y Moch’s Englynion to Llywelyn, King of Aberffraw",   # under 65 characters (site check, 7 Dec 2026)
 }
 
 D = {   # English search descriptions
@@ -145,11 +169,9 @@ TC = {   # Welsh search titles (the name people type first)
     "story-mari-lwyd.html": "Y Fari Lwyd: Hen Draddodiad y Calan a’r Pwnco",
     "story-welsh-costume.html": "Y Wisg Gymreig: yr Het Dal, y Siôl, Arglwyddes Llanofer a Salem",
     "story-male-voice-choirs.html": "Corau Meibion Cymru: Hanes o Gôr Mawr Caradog i Dreorci",
-    "story-calennig.html": "Calennig: Traddodiad y Flwyddyn Newydd a’r Hen Galan yng Nghwm Gwaun",
     "story-latin-lawbooks.html": "Llyfrau Cyfraith Lladin Cymru: Cyfraith Hywel Dda yn Lladin",
     "story-llywelyn-and-the-conquest.html": "Llywelyn ap Gruffudd a’r Frwydr dros Gymru (1258–1284)",
     "story-golden-age.html": "Cymru yn yr Oesoedd Tywyll: Oes Aur y Seintiau, 400–1000 OC",
-    "story-welsh-and-hebrew.html": "Geiriau Cymraeg a Hebraeg: John Davies, Charles Edwards a Henry Rowlands",
     "story-laws-in-wales-acts.html": "Y Deddfau Uno 1535 a 1542: sut collodd Cymru ei chyfraith",
     "town-port-eynon.html": "Port Eynon (Porth Einon), Gŵyr: hanes y pentref",
     "town-aberdare.html": "Hanes Aberdâr (Aberdare): Athen Cymru",
@@ -176,6 +198,32 @@ TC = {   # Welsh search titles (the name people type first)
     "person-rob-brydon.html": "Rob Brydon: Wncwl Bryn, Gavin & Stacey a mwy",
     "town-brymbo.html": "Hanes Brymbo: John Wilkinson a’r gwaith haearn",
     "town-tonypandy.html": "Hanes Tonypandy: terfysgoedd 1910 a’r Rhondda",
+    "kings-gwy-a-hafren.html": "Brenhinoedd Buellt, Gwrtheyrnion a Rhwng Gwy a Hafren",   # under 65 characters (site check, 7 Dec 2026)
+    "library-giles-documents-inscr.html": "Arysgrifau ar ddarnau arian a meini: nodiadau Giles",   # under 65 characters (site check, 7 Dec 2026)
+    "library-historie-cambria-dafydd-ab-owain.html": "Dafydd ab Owain a Llywelyn ab Iorwerth (Historie of Cambria)",   # under 65 characters (site check, 7 Dec 2026)
+    "library-iolo-poems-1794-part-2.html": "Cerddi Iolo 1794, rhan 2: o ‘The Learned Ignorants’ ymlaen",   # under 65 characters (site check, 7 Dec 2026)
+    "library-iolo-poems-1794-part-3.html": "Cerddi Iolo 1794, rhan 3: o ‘On the Approach of Winter’ ymlaen",   # under 65 characters (site check, 7 Dec 2026)
+    "story-arthurs-battles.html": "Brwydrau Arthur: Baddon, Llongborth a Chamlan yng Nghymru",   # under 65 characters (site check, 7 Dec 2026)
+    "story-brut-chronicles-of-england.html": "Y Brut, neu Gronicl Lloegr: Hanes a Ddechreuodd Gyda Brutus",   # under 65 characters (site check, 7 Dec 2026)
+    "story-brycheiniog-holds-on.html": "Brycheiniog yn Dal ei Dir, 1093–1282",   # under 65 characters (site check, 7 Dec 2026)
+    "story-calennig.html": "Calennig: Traddodiad y Flwyddyn Newydd a’r Hen Galan",   # under 65 characters (site check, 7 Dec 2026)
+    "story-clydach-ironworks.html": "Gwaith Haearn Clydach a Bryn Llanelli ym Mrycheiniog",   # under 65 characters (site check, 7 Dec 2026)
+    "story-david-samwell.html": "David Samwell: y Llawfeddyg a Welodd y Capten Cook yn Syrthio",   # under 65 characters (site check, 7 Dec 2026)
+    "story-dynasty-of-the-holy-grail.html": "Llinach y Greal: Anna, Gweirydd a Gwaed Brenhinol Prydain",   # under 65 characters (site check, 7 Dec 2026)
+    "story-hillforts.html": "Bryngaerau Cymru: o Dre’r Ceiri a Chaer Caradog i’r llysoedd",   # under 65 characters (site check, 7 Dec 2026)
+    "story-iron-and-tinplate.html": "Haearn a thunplat: sut yr adeiladodd Cymru’r byd diwydiannol",   # under 65 characters (site check, 7 Dec 2026)
+    "story-lost-tribes.html": "Y Cymry a Llwythau Coll Israel: Hen Gred am Ddechreuadau’r Cymry",   # under 65 characters (site check, 7 Dec 2026)
+    "story-poets-of-brycheiniog.html": "Beirdd Brycheiniog: Hywel Dafi, Huw Cae Llwyd, Hywel ap Goronwy",   # under 65 characters (site check, 7 Dec 2026)
+    "story-pytheas.html": "Pytheas a’r Brythoniaid: beth a ysgrifennodd Strabo go iawn",   # under 65 characters (site check, 7 Dec 2026)
+    "story-rhys.html": "Yr Arglwydd Rhys ap Gruffudd a’r eisteddfod gyntaf",   # under 65 characters (site check, 7 Dec 2026)
+    "story-silver-and-lead.html": "Arian yn y bryniau: ‘Potosí Cymru’ a Bathdy Aberystwyth",   # under 65 characters (site check, 7 Dec 2026)
+    "story-stones.html": "Meini hirion Cymru: y cerrig ogam a’r croesau mawr",   # under 65 characters (site check, 7 Dec 2026)
+    "story-terraces.html": "Tai teras y gweithwyr haearn: cartrefi’r Gymru ddiwydiannol",   # under 65 characters (site check, 7 Dec 2026)
+    "story-welsh-and-hebrew.html": "Cymraeg a Hebraeg: John Davies, Charles Edwards a Henry Rowlands",   # under 65 characters (site check, 7 Dec 2026)
+    "text-ann-griffiths-myrtles.html": "Emynau Ann Griffiths: ‘Wele’n Sefyll’ a ‘Rhyfedd, Rhyfedd’",   # under 65 characters (site check, 7 Dec 2026)
+    "text-iolo-goch-kings-captains.html": "Cerddi Iolo Goch i’r Brenin Edward a Chapteiniaid Gwynedd",   # under 65 characters (site check, 7 Dec 2026)
+    "text-pantycelyn-long-poems.html": "Cerddi Hir Pantycelyn: Golwg ar Deyrnas Crist a Theomemphus",   # under 65 characters (site check, 7 Dec 2026)
+    "text-pantycelyn-saviour.html": "Emynau Hiraeth a’r Gwaredwr gan William Williams Pantycelyn",   # under 65 characters (site check, 7 Dec 2026)
 }
 
 DC = {   # Welsh search descriptions
