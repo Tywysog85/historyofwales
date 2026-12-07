@@ -255,6 +255,19 @@ MORE_PLACES = [
  _p("plas-newydd-llangollen", "Plas Newydd, Llangollen", "Plas Newydd, Llangollen", "industrial", 52.966, -3.163, "1780", "crown", "",
     "The cottage above Llangollen that Lady Eleanor Butler and Sarah Ponsonby, the Ladies of Llangollen, made their home from 1780 and covered in carved oak, visited by Wellington, Byron and Darwin; a museum, with the Gorsedd circle of the 1908 Eisteddfod in its garden.",
     "Y bwthyn uwchben Llangollen a wnaeth y Fonesig Eleanor Butler a Sarah Ponsonby, Boneddigesau Llangollen, yn gartref o 1780 a’i orchuddio â derw cerfiedig, ac y daeth Wellington, Byron a Darwin iddo; amgueddfa, gyda chylch Gorsedd Eisteddfod 1908 yn ei ardd."),
+ # day 7 (7 December 2026), from the Cadw records and the National Trust page in _research/day7/ (text in src/place_long_ancient_i.py)
+ _p("llancaiach-fawr", "Llancaiach Fawr", "Llancaiach Fawr", "tudor", 51.663, -3.276, "early 1500s", "house", "",
+    "The Prichards’ semi-fortified manor near Nelson, built in the early 1500s with staircases hidden in its walls; Colonel Edward Prichard held Cardiff Castle in the Civil War, and Charles I is said to have dined here in 1645.",
+    "Maenordy lled-amddiffynnol y Prichardiaid ger Nelson, a godwyd ar ddechrau’r 1500au â grisiau wedi’u cuddio yn ei furiau; daliodd y Cyrnol Edward Prichard Gastell Caerdydd yn y Rhyfel Cartref, a dywedir i Siarl I giniawa yma yn 1645."),
+ _p("tredegar-house", "Tredegar House", "Tŷ Tredegar", "tudor", 51.563, -3.031, "1664", "crown", "",
+    "The red-brick mansion of the Morgans of Tredegar on the edge of Newport, built from 1664 and one of the outstanding houses of the Restoration in Britain; the family’s home for five centuries, now cared for by the National Trust.",
+    "Plasty brics coch Morganiaid Tredegar ar gyrion Casnewydd, a godwyd o 1664 ac un o dai rhagorol yr Adferiad ym Mhrydain; cartref y teulu am bum canrif, yng ngofal yr Ymddiriedolaeth Genedlaethol heddiw."),
+ _p("national-war-memorial-cardiff", "Welsh National War Memorial", "Cofeb Ryfel Genedlaethol Cymru", "modern", 51.487, -3.180, "1928", "senedd", "",
+    "Sir Ninian Comper’s ring of Corinthian columns in Alexandra Gardens, Cardiff, with Bertram Pegram’s bronze soldier, sailor and airman beneath a winged Victory; unveiled by the Prince of Wales on 12 June 1928 before nearly 50,000 people.",
+    "Cylch colofnau Corinthaidd Syr Ninian Comper yng Ngerddi Alexandra, Caerdydd, a milwr, morwr ac awyrennwr efydd Bertram Pegram dan Fuddugoliaeth asgellog; dadorchuddiwyd gan Dywysog Cymru ar 12 Mehefin 1928 gerbron bron i 50,000 o bobl."),
+ _p("penarth-fawr", "Penarth Fawr", "Penarth Fawr", "glyndwr", 52.913, -4.352, "1476", "house", "",
+    "The stone hall house near Chwilog built in 1476 for Madog ap Howel ap Madog, with a carved oak spere truss and roof still in place; one of the most important medieval gentry houses left in Wales, cared for by Cadw.",
+    "Y neuadd-dŷ carreg ger Chwilog a godwyd yn 1476 i Fadog ap Hywel ap Madog, a’i gwpl pared a’i do derw cerfiedig yn eu lle o hyd; un o’r tai uchelwyr canoloesol pwysicaf sydd ar ôl yng Nghymru, yng ngofal Cadw."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
