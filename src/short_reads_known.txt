@@ -77,7 +77,6 @@ texts/clywaid
 texts/collen
 texts/coronog
 texts/crane
-texts/crist-iesu-lleufer
 texts/cyfraith-y-gwragedd
 texts/cynddelw-amryson
 texts/cynddelw-arwyrain-madog
@@ -325,7 +324,6 @@ texts/saints-descent
 texts/seisyll-arglwydd-rhys
 texts/seisyll-marwnad-iorwerth
 texts/seisyll-marwnad-owain
-texts/sibyl
 texts/sion-eos
 texts/sion-y-glyn
 texts/teilo
