@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Twelve More Told in Full: the Four Branches, the Book of Llandaff, the Gorsedd and the Equals Sign", "Deuddeg Arall yn Llawn: y Pedair Cainc, Llyfr Llandaf, yr Orsedd a’r Arwydd Hafal",
+     "The Four Branches of the Mabinogi written down; the Book of Llandaff; Morgan Llwyd’s Book of the Three Birds; the Court of Great Sessions; the Déisi in Dyfed; Robert Recorde’s equals sign; the Ffestiniog Railway; Trevithick’s first railway locomotive at Penydarren; the first Welsh dictionary; the first Assembly election; the Future Generations Act; and the Gorsedd joining the Eisteddfod.",
+     "Ysgrifennu Pedair Cainc y Mabinogi; Llyfr Llandaf; Llyfr y Tri Aderyn Morgan Llwyd; Llys y Sesiwn Fawr; y Déisi yn Nyfed; arwydd hafal Robert Recorde; Rheilffordd Ffestiniog; locomotif rheilffordd cyntaf Trevithick ym Mhen-y-darren; y geiriadur Cymraeg cyntaf; etholiad cyntaf y Cynulliad; Deddf Llesiant Cenedlaethau’r Dyfodol; a’r Orsedd yn ymuno â’r Eisteddfod.",
+     "event-the-four-branches-are-written.html"),
     ("2026-12-07", "Brecon Priory, Adelina Patti, the Farmsteads of Bannau Brycheiniog and the Long Road to the Senedd", "Priordy Aberhonddu, Adelina Patti, Ffermydd Bannau Brycheiniog a’r Ffordd Hir i’r Senedd",
      "Six new long reads in English and Cymraeg: Brecon Priory and the monasteries of Brycheiniog, Adelina Patti and Craig-y-Nos, the farmsteads of Bannau Brycheiniog, the long road to the Senedd, the water and power of Wales, and the big questions of independence; with longer pages on Frances Hoggan, Howell Harris, St Illtud, Dafydd Gam, the drowned valleys and the Yes vote of 1997.",
      "Chwe erthygl newydd yn Saesneg a Chymraeg: Priordy Aberhonddu a mynachlogydd Brycheiniog, Adelina Patti a Chraig-y-nos, ffermydd Bannau Brycheiniog, y ffordd hir i’r Senedd, dŵr a phŵer Cymru, a chwestiynau mawr annibyniaeth; gyda thudalennau hwy ar Frances Hoggan, Howel Harris, Sant Illtud, Dafydd Gam, y cymoedd a foddwyd a phleidlais Ie 1997.",
