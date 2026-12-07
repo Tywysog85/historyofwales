@@ -107,9 +107,9 @@ MORE = {
         ["Ar 22 Awst 1485 cyfarfu Harri Tudur â Rhisiart III ger Market Bosworth. Roedd Rhys ap Thomas o Ddinefwr wedi dod â gwŷr y de-orllewin, a chwifiai’r ddraig goch uwch rhengoedd y Cymry. Lladdwyd Rhisiart, a choronwyd Harri yn Harri VII.",
          "I feirdd Cymru roedd y broffwydoliaeth wedi’i chyflawni: roedd brenin o’r hen linach Frythonaidd ar orsedd Llundain. Enwodd Harri ei fab cyntaf yn Arthur, a theyrnasodd y llinach Duduraidd a sefydlodd, gyda’r ddraig goch yn arfau’r brenin, am dros ganrif."]),
     "The Laws in Wales Acts": (
-        ["The Acts of 1536 and 1543 joined Wales to England in law. The Marcher lordships were swept away, Wales was divided into thirteen shires, and Welsh members were sent to Parliament for the first time.",
+        ["The Acts of 1535 and 1542 joined Wales to England in law. The Marcher lordships were swept away, Wales was divided into thirteen shires, and Welsh members were sent to Parliament for the first time.",
          "The same Acts ruled that no one who used the Welsh language could hold public office, and English became the language of the courts. Yet Welsh lived on in the homes, the chapels and the poetry of Wales, and within fifty years it had its own Bible. The language clause was not repealed until 1993."],
-        ["Unodd Deddfau 1536 a 1543 Gymru â Lloegr yn y gyfraith. Diddymwyd arglwyddiaethau’r Mers, rhannwyd Cymru’n dair sir ar ddeg, ac anfonwyd aelodau o Gymru i’r Senedd am y tro cyntaf.",
+        ["Unodd Deddfau 1535 a 1542 Gymru â Lloegr yn y gyfraith. Diddymwyd arglwyddiaethau’r Mers, rhannwyd Cymru’n dair sir ar ddeg, ac anfonwyd aelodau o Gymru i’r Senedd am y tro cyntaf.",
          "Dyfarnodd yr un Deddfau na châi neb a ddefnyddiai’r Gymraeg ddal swydd gyhoeddus, a daeth Saesneg yn iaith y llysoedd. Eto i gyd parhaodd y Gymraeg yng nghartrefi, capeli a barddoniaeth Cymru, ac o fewn hanner can mlynedd roedd ganddi ei Beibl ei hun. Ni ddiddymwyd y cymal iaith tan 1993."]),
     "The equals sign": (
         ["Robert Recorde was born in Tenby in about 1512 and studied at Oxford and Cambridge. He wrote the first books of mathematics in English, so that ordinary people could learn arithmetic, geometry and astronomy without Latin.",

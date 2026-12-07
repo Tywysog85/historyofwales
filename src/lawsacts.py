@@ -1,20 +1,20 @@
 # Law and union: from the Law of Hywel to the Laws in Wales Acts of 1535 and 1542: the long read
 # (story-laws-in-wales-acts.html, at /en/long-reads/laws-in-wales-acts and /cy/erthyglau/y-deddfau-uno: CY_NAMES in
 # src/routes.py), with its pictures, its before-and-after map (the Principality and the March about 1500, the thirteen
-# shires after 1543), its sources and its reading list. Ifan's two drafts (written with another AI tool) of 19 November
+# shires after 1542), its sources and its reading list. Ifan's two drafts (written with another AI tool) of 19 November
 # 2026, "The Tudor Settlement: the Laws in Wales Acts (1535 & 1542)" and "Law, Conquest and Union: from Cyfraith Hywel to
 # the Tudor Acts", made into one long read. The site already had the event pages "The Laws in Wales Acts", "The Court of
 # Great Sessions", "Statute of Rhuddlan", the big page on the Laws of Hywel Dda (laws.html) and the long read on Hywel
 # (story-hywel.html): they are linked, not repeated.
 #
 # Checked against the sources, 19 November 2026, and corrected where the record differs (Ifan was told each one):
-#  - Dates: 27 Hen. VIII c. 26 had the royal assent on 14 April 1536 (its short title in law is the Laws in Wales Act
+#  - Dates: 27 Hen. VIII c. 26 had the royal assent on 14 April 1535 (its short title in law is the Laws in Wales Act
 #    1535, the law year beginning on 25 March); 34 & 35 Hen. VIII c. 26 was passed in the session that met in January
-#    1543 (short title: the Laws in Wales Act 1542). Both ways are given.
+#    1542 (short title: the Laws in Wales Act 1542). Both ways are given.
 #  - "Over 130 Marcher lordships": no source outside Wikipedia-type pages gives a count that could be checked, so the page
 #    says "dozens of lordships" and gives Bowen's figures for those added to the old shires (Glamorgan 9, Pembroke 12,
 #    Cardigan 3, Merioneth 1).
-#  - Members of Parliament: not "24 (later 27)". The 1536 Act gave one knight to each shire and one burgess to each shire
+#  - Members of Parliament: not "24 (later 27)". The 1535 Act gave one knight to each shire and one burgess to each shire
 #    town except Merioneth's, with two knights and one burgess for Monmouthshire (Bowen), 26 in all; with Haverfordwest
 #    (which gained its member soon after; the sources differ on 1543 or 1545, so no year is given) there were 27, the
 #    number in the Commons from 1542 (WJEC) until 1832 (Bowen).
@@ -24,11 +24,11 @@
 #    said; the page says the name came much later and that in law they are the Laws in Wales Acts (Oxford Reference).
 #  - Rowland Lee: appointed in 1534 (right). He was not a Welshman (DWB); the page says he protested against making all of
 #    Wales shire-ground with justices of the peace (DWB), and leaves out the "ruthless" framing.
-#  - Repeal: the rest of the 1536 Act was repealed on 21 December 1993 by the Welsh Language Act 1993 (legislation.gov.uk).
-#    The 1543 Act was repealed by the same Act except one section, which went in 1995 by the Sale of Goods (Amendment) Act
+#  - Repeal: the rest of the 1535 Act was repealed on 21 December 1993 by the Welsh Language Act 1993 (legislation.gov.uk).
+#    The 1542 Act was repealed by the same Act except one section, which went in 1995 by the Sale of Goods (Amendment) Act
 #    1994, not by the Statute Law (Repeals) Act 1995; the page gives only the 1993 date.
-#  - The 1543 Act did not make "twelve shires (treating Monmouthshire separately)" by itself: it confirmed twelve (eight
-#    old, four new under the 1536 Act) with Monmouthshire, made in 1536, as the thirteenth on the Oxford circuit.
+#  - The 1542 Act did not make "twelve shires (treating Monmouthshire separately)" by itself: it confirmed twelve (eight
+#    old, four new under the 1535 Act) with Monmouthshire, made in 1535, as the thirteenth on the Oxford circuit.
 #  - Statute of Rhuddlan: Bowen dates it the Sunday in Mid-Lent 1284; "3 March" is the day some give for its coming into
 #    force, so the table says March 1284. It was the
 #    king's ordinance, not an Act of Parliament. Welsh law of land and personal actions was kept (Bowen).
@@ -109,7 +109,7 @@ AFTER = [("Anglesey", "Môn", "#e2453d", [AN]), ("Caernarfon", "Caernarfon", "#d
          ("Radnor", "Maesyfed", "#62c6c4", [RAD]), ("Brecknock", "Brycheiniog", "#e58fb4", [BRE]), ("Cardigan", "Aberteifi", "#e2453d", [CER]),
          ("Pembroke", "Penfro", "#93a0e0", [PEM]), ("Carmarthen", "Caerfyrddin", "#d39a62", [CAR]), ("Glamorgan", "Morgannwg", "#7cc495", [SWA] + GLAM),
          ("Monmouth", "Mynwy", "#c38fd6", GWENT)]
-NEW5 = {"Monmouth", "Brecknock", "Radnor", "Montgomery", "Denbigh"}  # the five shires made from the March in 1536
+NEW5 = {"Monmouth", "Brecknock", "Radnor", "Montgomery", "Denbigh"}  # the five shires made from the March in 1535
 # label positions nudged by hand where the middle of a shire is crowded
 NUDGE = {"Flint": (14, -6), "Anglesey": (0, -4), "Caernarfon": (0, 4), "Denbigh": (4, 0), "Glamorgan": (-6, 6), "Monmouth": (2, 2)}
 
@@ -170,19 +170,19 @@ def _svg(groups, labels, aria, e):
 
 
 def maps(bi, e):
-    """'!! maps': Wales about 1500 (the Principality and the March) beside Wales after 1543 (the thirteen shires)."""
+    """'!! maps': Wales about 1500 (the Principality and the March) beside Wales after 1542 (the thirteen shires)."""
     before = _svg([(c, n) for c, _, _, n in BEFORE],
                   [("Principality", "Tywysogaeth", [AN, CAE, MEI], True), ("Principality", "Tywysogaeth", [CER, CAR], True),
                    ("March", "Mers", [RAD, BRE], True), ("March", "Mers", GLAM, True)],
                   "Wales about 1500: the Principality in the north and west, the lordships of the March along the border and in the south‖Cymru tua 1500: y Dywysogaeth yn y gogledd a’r gorllewin, arglwyddiaethau’r Mers ar hyd y ffin ac yn y de", e)
     after = _svg([(c, n) for _, _, c, n in AFTER],
                  [(en, cy, n[:1] if en == "Caernarfon" else n, en in NEW5) for en, cy, _, n in AFTER],
-                 "Wales after 1543: the thirteen shires, with the five new shires made from the March in 1536 in bold‖Cymru wedi 1543: y tair sir ar ddeg, a’r pum sir newydd a wnaed o’r Mers yn 1536 mewn print trwm", e)
+                 "Wales after 1542: the thirteen shires, with the five new shires made from the March in 1535 in bold‖Cymru wedi 1542: y tair sir ar ddeg, a’r pum sir newydd a wnaed o’r Mers yn 1535 mewn print trwm", e)
     key = "".join(f'<li><i style="background:{c}"></i>{bi(en, cy)}</li>' for c, en, cy, _ in BEFORE)
     return (f'<figure class="lr-fig lwm">'
             f'<div class="lwm-two"><div><p class="lwm-h">{bi("About 1500", "Tua 1500")}</p>{before}<ul class="lwm-key">{key}</ul></div>'
-            f'<div><p class="lwm-h">{bi("After 1543", "Wedi 1543")}</p>{after}<p class="lwm-k2">{bi("In bold: the five new shires of 1536", "Mewn print trwm: pum sir newydd 1536")}</p></div></div>'
-            f'<figcaption>{bi("Before and after the Acts. Left: the Principality, the Crown shires of 1284, and the March, the lordships along the border and across the south. Right: the thirteen shires of Wales after 1543, which lasted until 1974. Borders are drawn from today’s council areas and the old shire lines, so they are approximate.", "Cyn ac wedi’r Deddfau. Ar y chwith: y Dywysogaeth, siroedd y Goron 1284, a’r Mers, yr arglwyddiaethau ar hyd y ffin ac ar draws y de. Ar y dde: tair sir ar ddeg Cymru wedi 1543, a barhaodd hyd 1974. Tynnwyd y ffiniau o ardaloedd cynghorau heddiw a hen linellau’r siroedd, felly bras ydynt.")} · {bi("Map: History of Wales", "Map: Hanes Cymru")}</figcaption></figure>')
+            f'<div><p class="lwm-h">{bi("After 1542", "Wedi 1542")}</p>{after}<p class="lwm-k2">{bi("In bold: the five new shires of 1535", "Mewn print trwm: pum sir newydd 1535")}</p></div></div>'
+            f'<figcaption>{bi("Before and after the Acts. Left: the Principality, the Crown shires of 1284, and the March, the lordships along the border and across the south. Right: the thirteen shires of Wales after 1542, which lasted until 1974. Borders are drawn from today’s council areas and the old shire lines, so they are approximate.", "Cyn ac wedi’r Deddfau. Ar y chwith: y Dywysogaeth, siroedd y Goron 1284, a’r Mers, yr arglwyddiaethau ar hyd y ffin ac ar draws y de. Ar y dde: tair sir ar ddeg Cymru wedi 1542, a barhaodd hyd 1974. Tynnwyd y ffiniau o ardaloedd cynghorau heddiw a hen linellau’r siroedd, felly bras ydynt.")} · {bi("Map: History of Wales", "Map: Hanes Cymru")}</figcaption></figure>')
 
 
 CSS = (".lwm-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem }"
@@ -206,7 +206,7 @@ STORY = dict(id="laws-in-wales-acts", era="tudor", art="book", mins=11, figs=FIG
           "The first Welsh book", "An Act for the Bible in Welsh", "The Welsh Bible", "Welsh Language Act", "Welsh Language Act 1993"],
   links=[("laws.html#after-1284", "The Laws of Hywel Dda: the big page", "Cyfreithiau Hywel Dda: y dudalen fawr"),
          ("story-hywel.html", "Hywel Dda and the laws of Wales", "Hywel Dda a chyfraith Cymru"),
-         ("event-the-laws-in-wales-acts.html", "The Laws in Wales Acts, 1536 and 1543", "Y Deddfau Uno, 1536 a 1543"),
+         ("event-the-laws-in-wales-acts.html", "The Laws in Wales Acts, 1535 and 1542", "Y Deddfau Uno, 1535 a 1542"),
          ("event-the-court-of-great-sessions.html", "The Court of Great Sessions", "Llys y Sesiwn Fawr"),
          ("event-statute-of-rhuddlan.html", "The Statute of Rhuddlan, 1284", "Statud Rhuddlan, 1284"),
          ("event-victory-at-bosworth.html", "Victory at Bosworth, 1485", "Buddugoliaeth Bosworth, 1485"),
@@ -214,7 +214,7 @@ STORY = dict(id="laws-in-wales-acts", era="tudor", art="book", mins=11, figs=FIG
          ("event-welsh-language-act-1993.html", "The Welsh Language Act 1993", "Deddf yr Iaith Gymraeg 1993"),
          ("person-john-price.html", "Sir John Price of Brecon", "Syr John Prys o Aberhonddu")],
   en="Law and union: from the Law of Hywel to the Laws in Wales Acts of 1535 and 1542",
-  cy="Cyfraith ac uno: o Gyfraith Hywel i Ddeddfau Cyfreithiau yng Nghymru 1536 a 1543",
+  cy="Cyfraith ac uno: o Gyfraith Hywel i Ddeddfau Cyfreithiau yng Nghymru 1535 a 1542",
   sumEn="Six hundred years of Cyfraith Hywel, the law the Cymry made for themselves, and the two Acts under Henry VIII that swept it away and shut Cymraeg out of the courts, while drawing the thirteen shires and giving Wales its members of Parliament and its own Great Sessions. The Cymry kept their language, and Parliament itself ordered the Bible in Cymraeg.",
   sumCy="Chwe chan mlynedd o Gyfraith Hywel, y gyfraith a wnaeth y Cymry iddynt eu hunain, a’r ddwy Ddeddf dan Harri VIII a’i hysgubodd ymaith ac a gaeodd y Gymraeg allan o’r llysoedd, gan lunio’r tair sir ar ddeg a rhoi i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun. Cadwodd y Cymry eu hiaith, a gorchmynnodd y Senedd ei hun y Beibl yn Gymraeg.",
   pEn=_EN, pCy=_CY)
@@ -228,12 +228,12 @@ def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
 CITES = dict([
     _src("lw-dwb-lee", "Dictionary of Welsh Biography", "Y Bywgraffiadur", "LEE (LEGH), ROWLAND (died 1543), bishop of Coventry and Lichfield",
          "William Llewelyn Davies, Dictionary of Welsh Biography (National Library of Wales)", "William Llewelyn Davies, Y Bywgraffiadur Cymreig (Llyfrgell Genedlaethol Cymru)",
-         "Lee was not a Welshman, both his parents coming from the north of England, but he is included for his work as president of the Council at Ludlow; he was appointed bishop of Coventry and Lichfield and president of the Council in the Marches in 1534; he protested against the statute of 1536 which made the whole of Wales shire-ground and gave it justices of the peace and gaol delivery as in England; he died in 1543.",
-         "Nid Cymro oedd Lee, gan fod ei rieni ill dau o ogledd Lloegr, ond fe’i cynhwysir am ei waith yn llywydd y Cyngor yn Llwydlo; fe’i penodwyd yn esgob Coventry a Lichfield ac yn llywydd Cyngor y Gororau yn 1534; protestiodd yn erbyn statud 1536 a wnaeth Gymru gyfan yn dir siroedd ac a roddodd iddi ynadon heddwch a sesiynau carchar fel yn Lloegr; bu farw yn 1543.",
+         "Lee was not a Welshman, both his parents coming from the north of England, but he is included for his work as president of the Council at Ludlow; he was appointed bishop of Coventry and Lichfield and president of the Council in the Marches in 1534; he protested against the statute of 1535 which made the whole of Wales shire-ground and gave it justices of the peace and gaol delivery as in England; he died in 1543.",
+         "Nid Cymro oedd Lee, gan fod ei rieni ill dau o ogledd Lloegr, ond fe’i cynhwysir am ei waith yn llywydd y Cyngor yn Llwydlo; fe’i penodwyd yn esgob Coventry a Lichfield ac yn llywydd Cyngor y Gororau yn 1534; protestiodd yn erbyn statud 1535 a wnaeth Gymru gyfan yn dir siroedd ac a roddodd iddi ynadon heddwch a sesiynau carchar fel yn Lloegr; bu farw yn 1543.",
          url="https://biography.wales/article/s-LEE0-ROW-1543"),
     _src("lw-oxref-union", "Oxford Reference", "Oxford Reference", "Union, Act of (Wales)", "Oxford Reference (Oxford University Press)", "Oxford Reference (Gwasg Prifysgol Rhydychen)",
-         "Two Acts of Parliament, of 1536 and 1542/3, by which Wales was declared ‘incorporated, united and annexed’ to the English realm; the second Act added further details.",
-         "Dwy Ddeddf Seneddol, 1536 a 1542/3, y datganwyd drwyddynt fod Cymru wedi ei ‘hymgorffori, ei huno a’i chysylltu’ â theyrnas Lloegr; ychwanegodd yr ail Ddeddf ragor o fanylion.",
+         "Two Acts of Parliament, of 1535 and 1542/3, by which Wales was declared ‘incorporated, united and annexed’ to the English realm; the second Act added further details.",
+         "Dwy Ddeddf Seneddol, 1535 a 1542/3, y datganwyd drwyddynt fod Cymru wedi ei ‘hymgorffori, ei huno a’i chysylltu’ â theyrnas Lloegr; ychwanegodd yr ail Ddeddf ragor o fanylion.",
          url="https://www.oxfordreference.com/display/10.1093/oi/authority.20110803110707792"),
     _src("lw-wjec-acts", "WJEC", "CBAC", "The Acts of Union 1535 and 1542 (teaching resource 1.3.5)", "WJEC / CBAC, Wales history resources", "CBAC, adnoddau hanes Cymru",
          "A resource for schools on the Acts: Wales given shires, justices of the peace and members of Parliament; in 1542, 27 people from Wales were elected to the House of Commons, most elections being uncontested.",
@@ -254,8 +254,8 @@ REFS = {
    (_O, "Aneurin Owen (ed.)", "Ancient Laws and Institutes of Wales", "Record Commission, London, 1841",
     "The lawbooks of Hywel Dda in Welsh and English, with the Statute of Rhuddlan.", "Llyfrau cyfraith Hywel Dda yn Gymraeg ac yn Saesneg, gyda Statud Rhuddlan."),
    (_B, "Ivor Bowen (ed.)", "The Statutes of Wales", "T. Fisher Unwin, London, 1908",
-    "Every statute for Wales from Rhuddlan onwards, with a long introduction on the Acts of 1536 and 1543.",
-    "Pob statud dros Gymru o Ruddlan ymlaen, gyda rhagymadrodd hir ar Ddeddfau 1536 a 1543.",
+    "Every statute for Wales from Rhuddlan onwards, with a long introduction on the Acts of 1535 and 1542.",
+    "Pob statud dros Gymru o Ruddlan ymlaen, gyda rhagymadrodd hir ar Ddeddfau 1535 a 1542.",
     "https://archive.org/details/statuteswales01bowegoog"),
    (_B, "Glanmor Williams", "Recovery, Reorientation and Reformation: Wales c. 1415–1642", "Clarendon Press / University of Wales Press, 1987",
     "The great history of Tudor Wales, the Acts and the Welsh Bible.", "Hanes mawr Cymru’r Tuduriaid, y Deddfau a’r Beibl Cymraeg."),

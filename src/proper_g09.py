@@ -1017,12 +1017,12 @@ CITES["g09-ggat-wye011"] = dict(
     note=("Monmouth stands on a low hill where the Wye and the Monnow meet. It is largely accepted that the Roman fort of "
           "Blestium, in the Antonine Itinerary, was at Monmouth. William fitz Osbern founded the castle before 1071, and the "
           "burgesses fortified the river crossings, the Monnow Bridge among them, and built the town walls. Under the Act of "
-          "Union of 1536 Monmouth became the shire town of the new county of Monmouth. Among the famous names linked with the "
+          "Union of 1535 Monmouth became the shire town of the new county of Monmouth. Among the famous names linked with the "
           "town are Henry V, born at the castle in 1387, Admiral Horatio Nelson, and Charles Rolls, co-founder of Rolls-Royce, "
           "who grew up at the Hendre nearby.",
           "Saif Trefynwy ar fryn isel lle mae Gwy a Mynwy’n cwrdd. Derbynnir yn gyffredinol mai yn Nhrefynwy yr oedd y gaer "
           "Rufeinig Blestium, a enwir yn Itinerari Antoninus. Sefydlodd William fitz Osbern y castell cyn 1071, a chaerogodd y "
-          "bwrdeisiaid groesfannau’r afonydd, Pont Mynwy yn eu plith, a chodi muriau’r dref. Dan Ddeddf Uno 1536 daeth "
+          "bwrdeisiaid groesfannau’r afonydd, Pont Mynwy yn eu plith, a chodi muriau’r dref. Dan Ddeddf Uno 1535 daeth "
           "Trefynwy’n dref sirol sir newydd Fynwy. Ymhlith yr enwau enwog sy’n gysylltiedig â’r dref mae Harri V, a aned yn y "
           "castell yn 1387, y Llyngesydd Horatio Nelson, a Charles Rolls, cyd-sylfaenydd Rolls-Royce, a fagwyd yn yr Hendre "
           "gerllaw."),

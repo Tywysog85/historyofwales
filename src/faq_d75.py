@@ -212,9 +212,9 @@ FAQ = {
     ],
     "kings-gwy-a-hafren.html": [
         ("Where was Rhwng Gwy a Hafren?",
-         "Rhwng Gwy a Hafren, the land between the Wye and the Severn, was the southern part of old Powys, between Powys and Brycheiniog. It held the small commotes of Ceri and Cwmwd Deuddwr, the commote of Gwrtheyrnion and the cantrefi of Buellt, Elfael and Maelienydd. In 1536 most of it became Radnorshire.",
+         "Rhwng Gwy a Hafren, the land between the Wye and the Severn, was the southern part of old Powys, between Powys and Brycheiniog. It held the small commotes of Ceri and Cwmwd Deuddwr, the commote of Gwrtheyrnion and the cantrefi of Buellt, Elfael and Maelienydd. In 1535 most of it became Radnorshire.",
          "Ble roedd Rhwng Gwy a Hafren?",
-         "Rhan ddeheuol yr hen Bowys oedd Rhwng Gwy a Hafren, rhwng Powys a Brycheiniog. Ynddi roedd cymydau bach Ceri a Chwmwd Deuddwr, cwmwd Gwrtheyrnion a chantrefi Buellt, Elfael a Maelienydd. Yn 1536 daeth y rhan fwyaf ohoni yn sir Faesyfed."),
+         "Rhan ddeheuol yr hen Bowys oedd Rhwng Gwy a Hafren, rhwng Powys a Brycheiniog. Ynddi roedd cymydau bach Ceri a Chwmwd Deuddwr, cwmwd Gwrtheyrnion a chantrefi Buellt, Elfael a Maelienydd. Yn 1535 daeth y rhan fwyaf ohoni yn sir Faesyfed."),
         ("Who was the first king of Buellt and Gwrtheyrnion?",
          "The Historia Brittonum tells that after the death of Gwrtheyrn, his third son Pasgen reigned in the two lands of Buellt and Gwrtheyrnion, granted to him by Ambrosius. It then traces the line, father to son, from Ffernfael ap Tewdwr, ‘who now reigns’, back to Gwrtheyrn himself, which places Ffernfael about AD 800.",
          "Pwy oedd brenin cyntaf Buellt a Gwrtheyrnion?",

@@ -126,7 +126,7 @@ EVENTS = [
  ("industrial",1485,0,0,"08-07","A Welsh king","Brenin o Gymro",
   "Henry Tudor lands near Dale in Pembrokeshire and marches through Wales to win at Bosworth.",
   "Mae Harri Tudur yn glanio ger Dale yn Sir Benfro ac yn gorymdeithio drwy Gymru i ennill ym Mosworth.",1,"dale","Henry_VII_of_England"),
- ("industrial",1536,0,1543,"","The Laws in Wales Acts","Y Deddfau Uno",
+ ("industrial",1535,0,1542,"","The Laws in Wales Acts","Y Deddfau Uno",
   "Wales is annexed to England. English becomes the language of law and office.",
   "Mae Cymru’n cael ei chyfeddiannu i Loegr. Daw Saesneg yn iaith y gyfraith a swyddi cyhoeddus.",1,"","Laws_in_Wales_Acts_1535_and_1542"),
  ("industrial",1546,0,0,"","The first Welsh book","Y llyfr Cymraeg cyntaf",

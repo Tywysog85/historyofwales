@@ -23,6 +23,8 @@ import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page,
 PROWS.check(ROOT)  # stops at once, before the long build
 import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
 MILES.check(ROOT)  # stops at once if a distance in km has crept back in
+import acts_date_rule as ACTSD  # noqa: E402  (Laws in Wales Acts dated 1535 and 1542: src/acts_date_rule.py, Ifan 7 Dec 2026)
+ACTSD.check(ROOT)
 import wide_text_rule as WIDE  # noqa: E402  (PC reading text widens with the browser, Ifan 1 Dec 2026: src/wide_text_rule.py)
 WIDE.check(ROOT)
 import card_borders as CBORD  # noqa: E402
@@ -3385,14 +3387,14 @@ def laws_page():
             + section(f'<p class="note-box">{bi(LW.SOURCES_EN, LW.SOURCES_CY)}</p>' + set_block("page:laws")
                       + f'<div class="pager" style="margin-top:2rem"><a class="btn" href="story-hywel.html">← {bi("Hywel Dda and the laws of Wales", "Hywel Dda a chyfraith Cymru")}</a><a class="btn solid" href="kings.html">{bi("Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru")} →</a></div>'))
     # Title, description and the "about" list as Ifan set them (3 Dec 2026)
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": "Cyfraith Hywel: Medieval Welsh Law and Manuscripts (c. 940–1543)",
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": "Cyfraith Hywel: Medieval Welsh Law and Manuscripts (c. 940–1542)",
           "alternativeHeadline": "The Laws of Hywel Dda", "inLanguage": ["en", "cy"], "author": {"@type": "Person", "name": "Ifan"},
           "about": [{"@type": "Thing", "name": "Cyfraith Hywel", "alternateName": "The Law of Hywel"},
                     {"@type": "Person", "name": "Hywel Dda", "alternateName": "Hywel ap Cadell", "deathDate": "0950"},
                     {"@type": "CreativeWork", "name": "Peniarth MS 28", "holdingArchive": {"@type": "ArchiveOrganization", "name": "National Library of Wales"}},
                     {"@type": "Legislation", "name": "Statute of Rhuddlan", "alternateName": "Statutum Walliae", "legislationDate": "1284-03-19"}],
           "image": BASE_URL + photo_url(LW.FIGS['kingc'][0]), "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
-    return page("laws.html", "Cyfraith Hywel: Medieval Welsh Law & Manuscripts (c. 940–1543) · History of Wales",
+    return page("laws.html", "Cyfraith Hywel: Medieval Welsh Law & Manuscripts (c. 940–1542) · History of Wales",
                 "Explore Cyfraith Hywel (medieval Welsh law): Hywel Dda at Whitland, galanas and sarhaed, women's legal rights, Peniarth MS 28, and primary sources.",
                 main, era="kings", ld=ld, active="kings.html", track="page:laws", extra=LAWS_JS + WELSH_SCRIPT)
 
@@ -5004,7 +5006,7 @@ def kings_page():
             + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("Rhodri Mawr to Harri Tudur", "Rhodri Mawr i Harri Tudur")}</p><h2>{bi("Royal family trees", "Coed teulu brenhinol")}</h2>'
                       f'<p>{bi("The royal houses of Wales were one great family. See how Gwynedd, Deheubarth, Powys and Gwent married into one another, and how their blood came to the throne at Bosworth with Harri Tudur. Tap anyone to light up their line.", "Un teulu mawr oedd tai brenhinol Cymru. Gwelwch sut y priododd Gwynedd, Deheubarth, Powys a Gwent â’i gilydd, a sut y daeth eu gwaed i’r orsedd yn Bosworth gyda Harri Tudur. Tapiwch unrhyw un i oleuo’i linach.")}</p>'
                       f'<a class="wl" href="family-trees.html">{bi("Royal family trees", "Coed teulu brenhinol")}</a></div>')
-            + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("Cyfraith Hywel · about 945 to 1543", "Cyfraith Hywel · tua 945 i 1543")}</p><h2>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h2>'
+            + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("Cyfraith Hywel · about 945 to 1542", "Cyfraith Hywel · tua 945 i 1542")}</p><h2>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h2>'
                       f'<p>{bi("The kings of Wales ruled by a law of their own for six hundred years. Read how it was made at Whitland, what it said about crime, honour, marriage and land, and see the manuscripts that carried it.", "Rheolai brenhinoedd Cymru dan eu cyfraith eu hunain am chwe chan mlynedd. Darllenwch sut y’i lluniwyd yn Hendy-gwyn, beth a ddywedai am drosedd, anrhydedd, priodas a thir, a gwelwch y llawysgrifau a’i cariodd.")}</p>'
                       f'<a class="wl" href="laws.html">{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</a></div>')
             + section(f'<div class="era-places">{"".join(realm_tile(r) for r in RY.REALMS if r.get("group") != "north")}</div>', "The kingdoms, one by one", "Y teyrnasoedd, fesul un")

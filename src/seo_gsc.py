@@ -179,7 +179,7 @@ TC = {   # Welsh search titles (the name people type first)
 }
 
 DC = {   # Welsh search descriptions
-    "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1536 a 1543 Gyfraith Hywel ymaith a chau siaradwyr Cymraeg allan o swyddi, a sut y cadwodd y Cymry eu hiaith.",
+    "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1535 a 1542 Gyfraith Hywel ymaith a chau siaradwyr Cymraeg allan o swyddi, a sut y cadwodd y Cymry eu hiaith.",
     "town-port-eynon.html": "Port Eynon ar arfordir Gŵyr: pentref y pysgotwyr wystrys, ger Ogof Paviland a ‘Arglwyddes Goch’ Paviland. Hanes y pentref a’r enw.",
     "person-waldo-williams.html": "Bardd heddwch o Sir Benfro. Mae ei unig gyfrol, Dail Pren (1956), ymhlith y mwyaf yn y Gymraeg. Ei fywyd, ei gerddi a’r Preselau.",
     "event-cardiff-named-capital.html": "Ar 20 Rhagfyr 1955 cyhoeddwyd Caerdydd yn brifddinas Cymru. Sut cafodd Cymru ei phrifddinas, a beth oedd ei ystyr.",
@@ -1024,7 +1024,7 @@ T12 = {
     "person-catherine-zeta-jones.html": "Catherine Zeta-Jones: Her Swansea Family and Her Oscar",
     "person-ernest-jones.html": "Ernest Jones: The Gowerton Doctor Who Saved Freud in 1938",
     "era-industrial.html": "Industrial Wales, 1800–1914: Iron, Coal, Slate and Chapel",
-    "laws.html": "Cyfraith Hywel: Medieval Welsh Law & Manuscripts (c. 940–1543)",   # Ifan, 3 Dec 2026 (the site ending drops: over 65 characters)
+    "laws.html": "Cyfraith Hywel: Medieval Welsh Law & Manuscripts (c. 940–1542)",   # Ifan, 3 Dec 2026 (the site ending drops: over 65 characters)
     "wales-in-10.html": "The History of Wales in 10 Minutes: The Whole Story, Short",
     "battle-cuneddas-sons-drive-out-the-irish.html": "Cunedda’s Sons Drive the Irish Out of Gwynedd, c. AD 450",
     # the screenshot pages of 29 Nov that were already ten minutes long

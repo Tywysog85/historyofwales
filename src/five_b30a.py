@@ -551,8 +551,8 @@ ADD["person:manawydan"] = dict(
 ADD["event:Welsh in the courts"] = dict(
     en=[
         "## The Court of Great Sessions",
-        "The clause of 1536 was felt most sharply in the great courts that the Tudors gave to Wales. The Court of Great "
-        "Sessions began to sit in 1541 and was formally set up in 1543 by the Act later called the Second Act of Union, which "
+        "The clause of 1535 was felt most sharply in the great courts that the Tudors gave to Wales. The Court of Great "
+        "Sessions began to sit in 1541 and was formally set up in 1542 by the Act later called the Second Act of Union, which "
         "divided Wales into thirteen shires. It sat twice a year in each county and gave English law, officially in English, "
         "though with wide use of interpreters, for a people most of whom spoke Cymraeg (Welsh). For almost three centuries it "
         "was the main court for serious crimes in Wales, until it was abolished in 1830.[[cite:g26-emw-greatsessions,g16-bbc-act1967]] For all "
@@ -585,8 +585,8 @@ ADD["event:Welsh in the courts"] = dict(
     ],
     cy=[
         "## Llys y Sesiwn Fawr",
-        "Teimlwyd cymal 1536 yn fwyaf llym yn y llysoedd mawr a roddodd y Tuduriaid i Gymru. Dechreuodd Llys y Sesiwn Fawr eistedd "
-        "yn 1541 ac fe’i sefydlwyd yn ffurfiol yn 1543 gan y Ddeddf a elwid yn ddiweddarach yr Ail Ddeddf Uno, a rannodd Gymru’n "
+        "Teimlwyd cymal 1535 yn fwyaf llym yn y llysoedd mawr a roddodd y Tuduriaid i Gymru. Dechreuodd Llys y Sesiwn Fawr eistedd "
+        "yn 1541 ac fe’i sefydlwyd yn ffurfiol yn 1542 gan y Ddeddf a elwid yn ddiweddarach yr Ail Ddeddf Uno, a rannodd Gymru’n "
         "dair sir ar ddeg. Eisteddai ddwywaith y flwyddyn ym mhob sir a gweinyddu cyfraith Lloegr, yn swyddogol yn Saesneg, er "
         "gyda defnydd helaeth o gyfieithwyr, i bobl yr oedd y rhan fwyaf ohonynt yn siarad Cymraeg. Am bron i dair canrif hwn oedd "
         "prif lys troseddau difrifol Cymru, nes ei ddiddymu yn 1830.[[cite:g26-emw-greatsessions,g16-bbc-act1967]] Drwy’r holl amser hwnnw, gallai "

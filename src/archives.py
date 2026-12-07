@@ -89,7 +89,7 @@ CARDS = [
      "legislation.gov.uk and Historic Hansard", "legislation.gov.uk a Historic Hansard",
      "The words of the Acts that shaped Wales, from the Laws in Wales Acts of 1535 and 1542 to the Liverpool Corporation Act of 1957 "
      "that drowned Capel Celyn and the Welsh Language Act of 1993, and every word spoken on them in Parliament from 1803 to 2005.",
-     "Geiriau’r Deddfau a luniodd Gymru, o Ddeddfau Cyfreithiau yng Nghymru 1536 a 1543 i Ddeddf Corfforaeth Lerpwl 1957 a foddodd "
+     "Geiriau’r Deddfau a luniodd Gymru, o Ddeddfau Cyfreithiau yng Nghymru 1535 a 1542 i Ddeddf Corfforaeth Lerpwl 1957 a foddodd "
      "Gapel Celyn a Deddf yr Iaith Gymraeg 1993, a phob gair a lefarwyd amdanynt yn y Senedd o 1803 hyd 2005.",
      [("https://www.legislation.gov.uk/", "legislation.gov.uk", "legislation.gov.uk"),
       ("https://api.parliament.uk/historic-hansard/index.html", "Historic Hansard", "Historic Hansard")],
@@ -262,7 +262,7 @@ STORY_EN = [
     "the parish and chapel registers, the school logbooks and the papers of the estates and the works, are kept by the county and "
     "university record offices of Wales, and Archives Wales brings them together in one search.[[cite:rg-archives-wales]]",
     "The words of the Acts that shaped Wales can be read free on legislation.gov.uk, among them the Laws in Wales Act of "
-    "1536,[[cite:wn-act1536]] and the speeches made on them in Parliament are in Historic Hansard, from the South Wales Turnpike "
+    "1535,[[cite:wn-act1536]] and the speeches made on them in Parliament are in Historic Hansard, from the South Wales Turnpike "
     "Trusts Act of 1844 that followed the Rebecca Riots[[cite:dr-hansard-act]] to the debate of 1957 on the Liverpool Corporation "
     "Bill that drowned Capel Celyn.[[cite:hansard-tryweryn-debate]]",
     "## The Treasures of the Nation",
@@ -333,7 +333,7 @@ STORY_CY = [
     "plwyfi a’r capeli, llyfrau log yr ysgolion a phapurau’r stadau a’r gweithfeydd, gan archifdai sirol a phrifysgol Cymru, ac mae "
     "Archifau Cymru yn dod â nhw ynghyd mewn un chwiliad.[[cite:rg-archives-wales]]",
     "Gellir darllen geiriau’r Deddfau a luniodd Gymru am ddim ar legislation.gov.uk, yn eu plith Deddf Cyfreithiau yng Nghymru "
-    "1536,[[cite:wn-act1536]] ac mae’r areithiau a wnaed arnynt yn y Senedd yn Historic Hansard, o Ddeddf Ymddiriedolaethau "
+    "1535,[[cite:wn-act1536]] ac mae’r areithiau a wnaed arnynt yn y Senedd yn Historic Hansard, o Ddeddf Ymddiriedolaethau "
     "Tyrpeg De Cymru 1844 a ddilynodd Helyntion Beca[[cite:dr-hansard-act]] i ddadl 1957 ar Fesur Corfforaeth Lerpwl a foddodd "
     "Gapel Celyn.[[cite:hansard-tryweryn-debate]]",
     "## Trysorau’r Genedl",
