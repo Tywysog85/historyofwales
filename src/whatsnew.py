@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "The Ann Francis: Spanish Silver on Margam Sands, and the New Finds of 2026", "Yr Ann Francis: Arian Sbaen ar Draeth Margam, a Darganfyddiadau Newydd 2026",
+     "A new long read on the Tudor treasure ship wrecked on Margam Sands in 1583, whose brass lock gave up its secret word this year; with the new Roman villas at Margam and Rossett, the Roman brooch workshop at Mancot, the early stone graves at Gwalchmai, and forty years of the Gwynedd castles as a World Heritage Site.",
+     "Erthygl hir newydd am long drysor y Tuduriaid a ddrylliwyd ar Draeth Margam yn 1583, yr ildiodd ei chlo pres ei air cyfrinachol eleni; gyda’r filâu Rhufeinig newydd ym Margam a Rossett, y gweithdy tlysau Rhufeinig ym Mancot, yr hen feddau carreg yng Ngwalchmai, a deugain mlynedd o gestyll Gwynedd yn Safle Treftadaeth y Byd.",
+     "story-ann-francis.html"),
     ("2026-12-07", "Twelve More Told in Full: the Four Branches, the Book of Llandaff, the Gorsedd and the Equals Sign", "Deuddeg Arall yn Llawn: y Pedair Cainc, Llyfr Llandaf, yr Orsedd a’r Arwydd Hafal",
      "The Four Branches of the Mabinogi written down; the Book of Llandaff; Morgan Llwyd’s Book of the Three Birds; the Court of Great Sessions; the Déisi in Dyfed; Robert Recorde’s equals sign; the Ffestiniog Railway; Trevithick’s first railway locomotive at Penydarren; the first Welsh dictionary; the first Assembly election; the Future Generations Act; and the Gorsedd joining the Eisteddfod.",
      "Ysgrifennu Pedair Cainc y Mabinogi; Llyfr Llandaf; Llyfr y Tri Aderyn Morgan Llwyd; Llys y Sesiwn Fawr; y Déisi yn Nyfed; arwydd hafal Robert Recorde; Rheilffordd Ffestiniog; locomotif rheilffordd cyntaf Trevithick ym Mhen-y-darren; y geiriadur Cymraeg cyntaf; etholiad cyntaf y Cynulliad; Deddf Llesiant Cenedlaethau’r Dyfodol; a’r Orsedd yn ymuno â’r Eisteddfod.",
