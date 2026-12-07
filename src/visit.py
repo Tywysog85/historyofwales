@@ -318,6 +318,15 @@ VISIT = {
                         note=("At the foot of Yr Eifl, down a steep road from Llithfaen; the heritage centre in Capel Seilo and the café are in the village, and courses in Cymraeg are booked with the centre.", "Wrth droed yr Eifl, i lawr ffordd serth o Lithfaen; mae’r ganolfan dreftadaeth yng Nghapel Seilo a’r caffi yn y pentref, a threfnir cyrsiau Cymraeg gyda’r ganolfan.")),
     "plas-newydd-llangollen": V(("Denbighshire County Council", "Cyngor Sir Ddinbych"), "", "", "partfree",
                                 note=("On the south-east edge of Llangollen; the house is a museum, and its gardens are a public park with the Gorsedd circle of 1908.", "Ar gyrion de-ddwyreiniol Llangollen; amgueddfa yw’r tŷ, ac mae ei erddi’n barc cyhoeddus gyda chylch yr Orsedd o 1908.")),
+    # day 7 (7 December 2026), from the Cadw records and the National Trust page in _research/day7/
+    "llancaiach-fawr": V(("Caerphilly County Borough Council", "Cyngor Bwrdeistref Sirol Caerffili"), "https://www.llancaiachfawr.co.uk/", "", "ticket",
+                         note=("A short way north-east of Nelson, up a short track from the main road; check the official page before you go.", "Ychydig i’r gogledd-ddwyrain o Nelson, i fyny llwybr byr o’r briffordd; gwiriwch y dudalen swyddogol cyn mynd.")),
+    "tredegar-house": V("nt", NT + "tredegar-house", "NP10 8YW", "ticket",
+                        note=("On the edge of Newport; the National Trust cares for the house, its gardens and its parkland, with the Stables across the courtyard.", "Ar gyrion Casnewydd; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, ei erddi a’i barcdir, a’r Stablau ar draws y cwrt.")),
+    "national-war-memorial-cardiff": V(("Cardiff Council", "Cyngor Caerdydd"), "", "", "open",
+                                       note=("In the centre of Alexandra Gardens, Cathays Park, near City Hall and the National Museum; the Book of Remembrance is in the Temple of Peace in the same park.", "Yng nghanol Gerddi Alexandra, Parc Cathays, ger Neuadd y Ddinas a’r Amgueddfa Genedlaethol; mae’r Llyfr Cofio yn y Deml Heddwch yn yr un parc.")),
+    "penarth-fawr": V("cadw", CADW + "pennarth-fawr", "", "free",
+                      note=("1.9 miles south-west of Chwilog off the B4354 (grid reference SH419376); Cadw opens it in the summer months only, so check its page for the season.", "1.9 milltir i’r de-orllewin o Chwilog oddi ar y B4354 (cyfeirnod grid SH419376); dim ond yn ystod misoedd yr haf y mae Cadw yn ei agor, felly gwiriwch ei dudalen am y tymor.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)
