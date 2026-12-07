@@ -21,7 +21,7 @@ def _c(key, short, t, by, note, url, lang="en"):
 
 
 _TJ = "https://archive.org/details/historyofcountyo01jone"
-_HOARE = "https://archive.org/details/itinerarythrough00gira"
+_HOARE = "https://archive.org/details/itinerarythrough00giraiala"
 
 _c("tbkd2-parri", ("Parri, Brycheiniog 2018", "Parri, Brycheiniog 2018"), "Cydmeithion Anlach",
    ("Brynach Parri, ‘Cydmeithion Anlach’, Brycheiniog 49 (2018), pp. 133–141", "Brynach Parri, ‘Cydmeithion Anlach’, Brycheiniog 49 (2018), tt. 133–141"),
