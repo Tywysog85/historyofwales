@@ -368,7 +368,7 @@ _s("cb23-mc7-finds", "Montgomeryshire Collections VII", "Montgomeryshire Collect
    "at Castle Amlwg; and a brass ornament with pendants, part of a fifteenth-century horse trapping, found with other articles "
    "at Castle Bryn Amlwg, in Bettws parish.",
    "Ymhlith y rhoddion a restrir: bwyell efydd, 4½ modfedd o hyd, a gafwyd yng Nghastell Amlwg; blaen gwaywffon neu saeth, 3¼ "
-   "modfedd o hyd, a gafwyd yng Nghastell Amlwg; ac addurn pres â tlysau crog, rhan o harnais ceffyl o’r bymthegfed ganrif, a "
+   "modfedd o hyd, a gafwyd yng Nghastell Amlwg; ac addurn pres â thlysau crog, rhan o harnais ceffyl o’r bymthegfed ganrif, a "
    "gafwyd gyda phethau eraill yng Nghastell Bryn Amlwg, ym mhlwyf Betws.",
    _AO + "collectionshisto07powy")
 _s("cb23-lewis-kerry", "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary",

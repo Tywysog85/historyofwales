@@ -63,7 +63,7 @@ CITES["lbg-ca"] = src(
     "OC; popty wrth y ffynnon (656–775 OC, llenwad uchaf 772–901 OC); y safle mwy bum gwaith yn fwy na safleoedd tywysogaidd "
     "cynnar y gogledd-orllewin, canolfan ystad yn magu gwartheg; ceiniogau: ceiniog Cynethryth, celc bach o Gae Howel o wyth "
     "ceiniog Carolingaidd o Melle gyda cheiniog yr Archesgob Wulfred, a gollwyd tua 850 OC, dwy styca o Northumbria, tri "
-    "darn o dirhamau, dwy geiniog o ganol y ddegfed ganrif (un o eiddo Eadmund I); arian darn o 6.7 g i 0.3 g â rhiciau "
+    "darn o ddirhamau, dwy geiniog o ganol y ddegfed ganrif (un o eiddo Eadmund I); arian darn o 6.7 g i 0.3 g â rhiciau "
     "prawf; y casgliad mwyaf o bwysau plwm o unrhyw safle canoloesol cynnar yng Nghymru, un â chroes enamel, un â therfyn "
     "tlws goreurog; gweithid haearn, aur, arian, aloi copr, plwm a thun; pob cam o wneud tecstilau; corn carw a lledr; "
     "gwneid breuanau yno; nwyddau o Loegr, Cymru, yr Alban, Iwerddon a Sgandinafia; efallai mai ymateb i ymosodiad Edwin o "
@@ -492,7 +492,7 @@ LONG["llanbedrgoch"] = dict(
         "Mae’r darganfyddiadau o Lanbedr-goch yn sôn am farchnad brysur. Y geiniog hynaf yw un y Frenhines Cynethryth. Ychydig "
         "i’r gorllewin, mewn cae o’r enw Cae Howel, collwyd neu cuddiwyd pwrs bach o geiniogau tua 850 OC: wyth ceiniog arian "
         "y Ffranciaid, a fathwyd ym Melle yng ngorllewin Ffrainc, gyda cheiniog yr Archesgob Wulfred. O fewn y lloc roedd dwy "
-        "styca o Northumbria o’r nawfed ganrif, tri darn o dirhamau arian Islamaidd o’r ddegfed, a dwy geiniog arian o ganol "
+        "styca o Northumbria o’r nawfed ganrif, tri darn o ddirhamau arian Islamaidd o’r ddegfed, a dwy geiniog arian o ganol "
         "y ddegfed ganrif, un ohonynt o eiddo’r brenin Seisnig Eadmund.[[cite:lbg-ca]] Daeth darn o geiniog Islamaidd, a "
         "gariwyd ar hyd ffyrdd masnach o ganolbarth Asia i Sgandinafia ac ymlaen i’r gorllewin, i’r golwg eto yn nhymor olaf "
         "2012.[[cite:lbg-hd]]",

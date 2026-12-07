@@ -435,7 +435,7 @@ FAQ = {
         ("What is the Tenby daffodil?",
          "The Tenby daffodil, Narcissus obvallaris, is a small, upright wild daffodil up to about a foot tall, with a single bright flower on each stem. In the nineteenth century it grew so thickly in the fields around the walled town of Tenby in Pembrokeshire that it took the town’s name.",
          "Beth yw cenhinen Bedr Dinbych-y-pysgod?",
-         "Cenhinen Bedr wyllt fach, unionsyth, hyd at tua troedfedd o uchder yw cenhinen Bedr Dinbych-y-pysgod, Narcissus obvallaris, gydag un blodyn llachar ar bob coes. Yn y bedwaredd ganrif ar bymtheg tyfai mor drwchus ym meysydd yr hen dref gaerog yn sir Benfro nes iddi gymryd enw’r dref."),
+         "Cenhinen Bedr wyllt fach, unionsyth, hyd at tua throedfedd o uchder yw cenhinen Bedr Dinbych-y-pysgod, Narcissus obvallaris, gydag un blodyn llachar ar bob coes. Yn y bedwaredd ganrif ar bymtheg tyfai mor drwchus ym meysydd yr hen dref gaerog yn sir Benfro nes iddi gymryd enw’r dref."),
         ("Are Welsh daffodils grown for medicine?",
          "Yes. In the Black Mountains, about a thousand feet above the sea, Kevin Stephens founded a company in 2012 to grow daffodils for galantamine, a treatment for Alzheimer’s disease. Daffodils grown in the cold and wind of the Welsh uplands yield more of it than those grown elsewhere.",
          "Oes cennin Pedr Cymreig yn cael eu tyfu at feddyginiaeth?",

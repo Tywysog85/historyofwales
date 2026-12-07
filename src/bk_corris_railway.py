@@ -148,7 +148,7 @@ P_CY = [
 STORY = dict(id="corris-railway", era="industrial", art="book", mins=12, figs={},
   people=[],
   places=["machynlleth"],
-  links=[("story-slate-roofing-the-world.html", "Slate: how Wales roofed the world", "Llechi: sut y toodd Cymru’r byd"),
+  links=[("story-slate-roofing-the-world.html", "Slate: how Wales roofed the world", "Llechi: sut y toddodd Cymru’r byd"),
          ("story-mid-wales-railway.html", "The railways of mid Wales", "Rheilffyrdd canolbarth Cymru"),
          ("story-eisteddfod.html", "The eisteddfod", "Yr eisteddfod"),
          ("story-chapels.html", "The chapels of Wales", "Capeli Cymru"),

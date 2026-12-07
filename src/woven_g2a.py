@@ -23,7 +23,7 @@ CITES = dict([
     _c("g2a-evans-1457", ("Evans, 1915, pp. 95–96", "Evans, 1915, tt. 95–96"),
        "Wales and the Wars of the Roses, chapter V: Jasper at Pembroke and Tenby", _EV_BY,
        ("Jasper saw the importance of Pembroke and Tenby castles as a link between England and France, Ireland and Scotland, by which he could escape his pursuers and draw support from beyond the sea; leaving Pembroke to the countess of Richmond and her son, he made Tenby his own headquarters, his surviving letters are dated there, and he spent much on raising and strengthening its walls; in April 1457 he took the constableship of Carreg Cennen, Carmarthen and Aberystwyth.",
-        "Gwelodd Siasbar bwysigrwydd cestyll Penfro a Dinbych-y-pysgod fel cyswllt â Ffrainc, Iwerddon a’r Alban, i ddianc rhag ei elynion a chael cymorth dros y môr; gadawodd Benfro i’r iarlles a’i mab a gwneud Dinbych-y-pysgod yn bencadlys iddo’i hun, gan wario’n helaeth ar ei muriau; yn Ebrill 1457 cymerodd gwnstablaeth Carreg Cennen, Caerfyrddin ac Aberystwyth."),
+        "Gwelodd Siasbar bwysigrwydd cestyll Penfro a Dinbych-y-pysgod fel cyswllt â Ffrainc, Iwerddon a’r Alban, i ddianc rhag ei elynion a chael cymorth dros y môr; gadawodd Benfro i’r iarlles a’i mab a gwneud Dinbych-y-pysgod yn bencadlys iddo’i hun, gan wario’n helaeth ar ei muriau; yn Ebrill 1457 cymerodd gwnstabliaeth Carreg Cennen, Caerfyrddin ac Aberystwyth."),
        _EV),
     _c("g2a-evans-1461", ("Evans, 1915, pp. 139–141", "Evans, 1915, tt. 139–141"),
        "Wales and the Wars of the Roses, chapter VII: Jasper’s letter from Tenby and the fall of Pembroke, 1461", _EV_BY,
