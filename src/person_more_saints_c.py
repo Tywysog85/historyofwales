@@ -84,7 +84,7 @@ ADD["cynan-garwyn"] = dict(en=[
     "## The bridge on the Nedd",
     "The Life of Cadog shows the great warrior choosing peace. There Cynan Carguinn, king of Rhieinwg, ravaged Brycheiniog and encamped on the Nedd, and when the clergy of Cadog’s house came and begged him for the land, he left it in peace.[[cite:g64-wcd-cynangarwyn]]",
     "## A gift to Beuno",
-    "The Life of Beuno names the land Cynan gave to the saint, Gwyddelwern, and tells that on his deathbed he gave him a golden pin worth sixty cows. A triad counts his horse, Du Hir Tynnedig, among the Three Chief Steeds of the Island of Britain.[[cite:g64-wcd-cynangarwyn,ps-beuno]]",
+    "The Life of Beuno names the land Cynan gave to the saint, Gwyddelwern, and says that on his deathbed he gave him a golden pin worth sixty cows. A triad counts his horse, Du Hir Tynnedig, among the Three Chief Steeds of the Island of Britain.[[cite:g64-wcd-cynangarwyn,ps-beuno]]",
     "## The Book of Taliesin",
     "The poem for Cynan comes down to us in the Book of Taliesin, Peniarth Manuscript 2 in the National Library of Wales, copied by a single scribe, probably in Glamorgan, in the first half of the fourteenth century; its first leaf is lost. Robert Vaughan kept it in his great library at Hengwrt, and from Peniarth it came to the National Library. Ifor Williams held that twelve of its poems could be the work of Taliesin himself, and the song for Cynan Garwyn is one of them.[[cite:nlw-taliesin,g10-mj-taliesin,g64-wcd-taliesin,g10-dwb-taliesin]]",
 ], cy=[

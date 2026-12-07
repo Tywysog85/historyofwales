@@ -1435,7 +1435,7 @@ _c("f20a-wcd-cynan", ("Welsh Classical Dictionary", "Welsh Classical Dictionary"
     "Ifor Williams did not take this view; he pointed out that there is no mention of a battle against the Saxons, and that "
     "it was civil war which sowed hatred against Powys; the battle in Brycheiniog may have preceded the invasion of "
     "Morgannwg in the Life of St Cadog. Dinogad: a triad names him owner of Cethin Cyflym (‘Swift-Roan’), one of the Three "
-    "Coursing Horses of Ynys Prydain; another tells that mounted on it he alone overtook Cornan, the horse of the sons of "
+    "Coursing Horses of Ynys Prydain; another says that mounted on it he alone overtook Cornan, the horse of the sons of "
     "Eliffer, when they went to view the battle-fog of the host of Gwenddoleu at Arderydd. Tandreg Ddu: wife of Cadfan ap "
     "Iago and mother of Cadwallon.",
     "Cynan Garwyn: yn yr achau cynharaf ei feibion yw Selyf Sarffgadau ac Eiludd; yn Bonedd yr Arwyr dywedir bod ganddo "
@@ -1470,7 +1470,7 @@ ADD["person:cynan-garwyn"] = dict(
         "Cynan’s family reached far beyond Powys. The earliest pedigrees give his sons as Selyf Sarffgadau and Eiludd, and a "
         "triad names another son, Dinogad.[[cite:f20a-wcd-cynan]]",
         "Dinogad rode the horse Cethin Cyflym, Swift Roan, counted among the Three Coursing Horses of the Island of Britain, "
-        "and another triad tells that on it he alone overtook Cornan, the horse of the sons of Eliffer, when they rode to see "
+        "and another triad says that on it he alone overtook Cornan, the horse of the sons of Eliffer, when they rode to see "
         "the battle-fog over the host of Gwenddoleu at Arderydd.[[cite:f20a-wcd-cynan]]",
         "A later pedigree names a daughter, Tandreg Ddu, the wife of Cadfan ap Iago of Gwynedd and the mother of Cadwallon, "
         "so that, by that pedigree, the great king Cadwallon of Gwynedd was Cynan’s grandson.[[cite:f20a-wcd-cynan]]",

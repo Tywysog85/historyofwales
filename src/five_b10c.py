@@ -464,7 +464,7 @@ _c("f10c-gerald-neath", ("Gerald", "Gerallt"), "The Itinerary through Wales, boo
     "damage to the baggage and books; hurrying over the sands against the advice of their guide, they had severe falls; "
     "the fords change with every monthly tide, so they did not try the ford but crossed in a boat, leaving the "
     "monastery of Neath on their right; Hoare’s note: they were probably ferried over at the place now called Briton "
-    "Ferry, then crossed the Tawe and spent the night at Swansea castle; Gerald then tells that ‘a short time before "
+    "Ferry, then crossed the Tawe and spent the night at Swansea castle; Gerald then says that ‘a short time before "
     "our days’ a thing worthy of note had happened ‘in these parts’, which Elidorus, a priest, affirmed had befallen himself.",
     "Heb fod ymhell o Fargam rhydiasant Afan, a than arweiniad Morgan, mab hynaf Caradog, aethant ar hyd y traeth at "
     "afon Nedd, yr afon beryclaf yn ne Cymru oherwydd ei thywod sugn; suddodd ceffyl pwn Gerallt ei hun, a aeth ar hyd y "

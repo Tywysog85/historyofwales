@@ -90,7 +90,7 @@ LONG["llandaf"] = dict(
         "lead his people against the Saxons, won the victory at the ford of Tintern but was wounded there, and died at "
         "Mathern, Merthyr Tewdrig, which became one of the manors of the bishops of Llandaf.[[cite:g29-liber-tewdrig,g29-lloyd-tewdrig]]",
         "## Bishops of Learning",
-        "Through the age of the Welsh kings, the bishops of Llandaf were men of learning and law. Lewis tells that Bishop "
+        "Through the age of the Welsh kings, the bishops of Llandaf were men of learning and law. Lewis writes that Bishop "
         "Marchlwys was chosen by Hywel Dda among those who drew up his laws. The church was burned by the Danes in AD 987, but "
         "it rose again, and Bishop Bledri, who held the see from 993 to 1022, was called Bledri the Wise, the most eminent "
         "scholar of his time, who set up schools in every church of his diocese. His successor Joseph bade the clergy teach "

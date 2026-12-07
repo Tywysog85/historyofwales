@@ -262,7 +262,7 @@ LONG["carmarthen1233"] = dict(
         "Carmarthen was a port, and the river was its road to the sea.[[cite:g05-dat-carmarthen]] A bridge across the Tywi below the town would close that road. The sailors who came up on the tide to break it show how much the garrison depended on the river.",
         "## Rhys Gryg",
         "Rhys Gryg, ‘Rhys the Hoarse’, was the fourth son of the Lord Rhys, a man of great bravery. From 1215 he stood by Llywelyn ab Iorwerth, who at Aberdyfi in 1216 confirmed him in most of Cantref Mawr and Cantref Bychan and in Cydweli and Carnwyllion. Under Llywelyn’s banner he stormed the Norman castles of the south.[[cite:g05-dwb-rhysgryg]]",
-        "He was mortally wounded in the attack on Carmarthen castle, and died at Llandeilo Fawr.[[cite:g05-dwb-rhysgryg]] The Brut tells that he was buried at St Davids, ‘yn ymyl bed y dat’, beside his father’s grave.[[cite:ch3-brut-1233]] He gave his life at Carmarthen, fighting for the land his father had won.",
+        "He was mortally wounded in the attack on Carmarthen castle, and died at Llandeilo Fawr.[[cite:g05-dwb-rhysgryg]] The Brut records that he was buried at St Davids, ‘yn ymyl bed y dat’, beside his father’s grave.[[cite:ch3-brut-1233]] He gave his life at Carmarthen, fighting for the land his father had won.",
         "## Trefilan",
         "The same year Maelgwn Fychan finished building the castle of Trefilan in Ceredigion, which his father Maelgwn had begun.[[cite:ch3-brut-1233]] The house of Rhys still built as well as fought.",
         "## The end of the war",

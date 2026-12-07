@@ -101,7 +101,7 @@ BRIEF.update({
                             ("Death at Cilmeri", "1282-12-11", "Cilmeri")]),
     "person-dewi-sant.html": _p(
         "Dewi Sant, Saint David (died c. 589), the patron saint of Wales, was born to Saint Non near the place now called St "
-        "Davids and founded his monastery at Glyn Rhosyn. Rhygyfarch’s Life tells that at the synod of Brefi the ground rose "
+        "Davids and founded his monastery at Glyn Rhosyn. Rhygyfarch’s Life records that at the synod of Brefi the ground rose "
         "beneath him as he preached. He died on 1 March, now Saint David’s Day, and his last words are remembered as ‘Gwnewch y "
         "pethau bychain’: do the little things.",
         "Ganwyd Dewi Sant (bu farw tua 589), nawddsant Cymru, i Non ger y lle a elwir heddiw yn Dyddewi, a sefydlodd ei fynachlog "

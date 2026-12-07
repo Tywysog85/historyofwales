@@ -166,7 +166,7 @@ PAGES["padarn"] = dict(pEn=[
     "|| Language | Old Welsh, in the englyn metre",
     "|| Kept at | Corpus Christi College, Cambridge, MS 199, folio 11a",
     "|| Subject | Cyrwen, the staff of Saint Padarn",
-    "Saint Padarn founded his monastery at Llanbadarn Fawr, by the sea at Aberystwyth, in the sixth century. His Life tells that he went to Jerusalem with Dewi and Teilo, where he was consecrated and given two gifts: a staff and a choir cope of silk.[[cite:g63-lbs-padarn,ps-padarn]] Five hundred years later the staff was still at Llanbadarn, kept as the community’s greatest relic, and it had a name of its own: Cyrwen.",
+    "Saint Padarn founded his monastery at Llanbadarn Fawr, by the sea at Aberystwyth, in the sixth century. His Life records that he went to Jerusalem with Dewi and Teilo, where he was consecrated and given two gifts: a staff and a choir cope of silk.[[cite:g63-lbs-padarn,ps-padarn]] Five hundred years later the staff was still at Llanbadarn, kept as the community’s greatest relic, and it had a name of its own: Cyrwen.",
     "## Four lines in a margin",
     "In the 1080s Ieuan ap Sulien, son of the bishop and a scholar of the Llanbadarn school, copied Saint Augustine’s book On the Trinity. In the margin of one of its leaves someone of the house wrote an englyn of four lines in Old Welsh, in praise of the staff.[[cite:parker-199,wt-mj-padarn]] It is one of the very few Welsh poems written down before the Black Book of Carmarthen, and it was written by people who could see and touch the thing it praises.",
     "!! padarn-poem",
@@ -320,7 +320,7 @@ PAGES["oil"] = dict(pEn=[
     "|| Theme | the oil from heaven that makes a true king",
     "The Welsh scholars who put the stories of the Holy Grail into Welsh also turned a shorter piece, which calls itself ‘the account of the Blessed Oil, turned out of Lucas’s book, from Latin into Welsh’. It was kept among the Hengwrt manuscripts, the great library of Robert Vaughan, and printed with an English translation by Robert Williams in his Selections from the Hengwrt Manuscripts.[[cite:wt-hengwrt,wt-mj-oil]]",
     "## Oil from heaven",
-    "The tale begins in the time of Arthur, with Nasciens the hermit at the Chapel Perilous in Ynys Wydrin, Glastonbury, where an angel came to serve his mass. Nasciens wrote down the history of the Holy Grail, which tells that Josephus, son of Joseph of Arimathea, was made a bishop and anointed with an oil brought by seven angels of heaven. Joseph and his people were told to bring the oil to the island of Britain, in the days of King Coel.[[cite:wt-mj-oil]]",
+    "The tale begins in the time of Arthur, with Nasciens the hermit at the Chapel Perilous in Ynys Wydrin, Glastonbury, where an angel came to serve his mass. Nasciens wrote down the history of the Holy Grail, which says that Josephus, son of Joseph of Arimathea, was made a bishop and anointed with an oil brought by seven angels of heaven. Joseph and his people were told to bring the oil to the island of Britain, in the days of King Coel.[[cite:wt-mj-oil]]",
     "## Arthur is anointed",
     "Then comes the Welsh heart of the tale. Archbishop Dyfrig received the oil and anointed Arthur with it as king, when he drew the sword from the stone at Caer Fuddai. Because he was anointed with the oil from heaven Arthur overcame every invasion, his crown and arms became the high relics of the kingdom, and it was given to him to defend the saints and the Christians from all oppression. After Arthur the oil was lost, and no one knew where it went.[[cite:wt-mj-oil]]",
     "## Found again",
@@ -401,7 +401,7 @@ _NLW = (W, "National Library of Wales", "Digital Collections: manuscripts", "lib
         "Many of the manuscripts named here can be seen page by page online.", "Gellir gweld llawer o’r llawysgrifau a enwir yma dudalen wrth dudalen ar-lein.",
         "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts")
 _MJ = (W, "Mary Jones", "Welsh Texts, in her library of old texts", "maryjones.us",
-       "The Welsh of many old texts with English translations, gathered on one website.",
+       "Many old Welsh texts with English translations, gathered on one website.",
        "Cymraeg llawer o hen destunau gyda chyfieithiadau Saesneg, wedi’u casglu ar un wefan.", "https://www.maryjones.us/ctexts/index_welsh.html")
 _BEGIN = (B, "Rachel Bromwich (ed.)", "The Beginnings of Welsh Poetry: Studies by Sir Ifor Williams", "University of Wales Press, 1972",
           "Ifor Williams’s studies of the oldest Welsh verse, the englyn on Padarn’s staff among them.",

@@ -771,13 +771,13 @@ _lbs("t3e-lbs-carannog", "S. Carannog (vol. II, pp. 78–90)",
 
 ADD["town-llangrannog"] = dict(en=[
     "## The saint who would not be king",
-    "The village is named after Carannog, a grandson of Ceredig, king in Ceredigion, of the line of Cunedda. His Life tells that when raiders from Ireland came down on the coast and Ceredig was too old to fight, the people chose Carannog to be their king and lead them. He loved the kingdom of heaven more, so he changed clothes with a beggar, took the man’s staff and bag, and slipped away.[[cite:t3e-lbs-carannog,g83-dwb-carannog]]",
+    "The village is named after Carannog, a grandson of Ceredig, king in Ceredigion, of the line of Cunedda. His Life records that when raiders from Ireland came down on the coast and Ceredig was too old to fight, the people chose Carannog to be their king and lead them. He loved the kingdom of heaven more, so he changed clothes with a beggar, took the man’s staff and bag, and slipped away.[[cite:t3e-lbs-carannog,g83-dwb-carannog]]",
     "After years of work in Ireland he came home to his own land, went back to his cave in Ceredigion, and founded the church of Llangrannog.[[cite:t3e-lbs-carannog]]",
     "## The cave, the chair and the lodging",
     "His places are still shown here. Ogof Granog, his cave, is in the rock above the church, about two hundred yards from the village. Above the little harbour stands a rock shaped like a great chair, Eisteddfa Granog. The holy well, Ffynnon Fair, was almost certainly his first, for beside it stood Lletty Carannog, his lodging, an old cottage that was once the vicarage.[[cite:t3e-lbs-carannog,g83-dwb-carannog]]",
     "## A saint of many shores",
     "Carannog’s day is 16 May, and on that day Llangrannog held its fair, later moved to the 27th when the calendar changed. The same day is kept wherever he is remembered: at Carhampton in Somerset, Crantock in Cornwall, Dulane in Meath and Carantec in Brittany, which shows that one missionary from Ceredigion is honoured on all those shores.[[cite:t3e-lbs-carannog,g83-dwb-carannog]]",
-    "A stone found at Egremont in Pembrokeshire, now in the church wall, bears the name CARANTACUS and is of his time, though no one can say if it marks the saint himself. In pictures, Carannog should be shown with a wood pigeon carrying a wood shaving, for his Life tells that a pigeon showed him where to build a church.[[cite:g83-dwb-carannog,t3e-lbs-carannog]]",
+    "A stone found at Egremont in Pembrokeshire, now in the church wall, bears the name CARANTACUS and is of his time, though no one can say if it marks the saint himself. In pictures, Carannog should be shown with a wood pigeon carrying a wood shaving, for his Life records that a pigeon showed him where to build a church.[[cite:g83-dwb-carannog,t3e-lbs-carannog]]",
 ], cy=[
     "## Y sant na fynnai fod yn frenin",
     "Enwyd y pentref ar ôl Carannog, ŵyr i Geredig, brenin yng Ngheredigion, o linach Cunedda. Mae ei Fuchedd yn adrodd, pan ddaeth ysbeilwyr o Iwerddon ar yr arfordir a Cheredig yn rhy hen i ymladd, i’r bobl ddewis Carannog yn frenin i’w harwain. Carai deyrnas nefoedd yn fwy, felly newidiodd ddillad â chardotyn, cymryd ffon ac ysgrepan y dyn, a llithro ymaith.[[cite:t3e-lbs-carannog,g83-dwb-carannog]]",
@@ -805,7 +805,7 @@ _c("t3e-coflein-dryslwyn", ("Coflein", "Coflein"), "Dryslwyn Castle (NPRN 100682
 ADD["town-llanarthne"] = dict(en=[
     "## A church of St David",
     "Long before the garden, Llanarthne was a church of St David. The historian J. E. Lloyd counted it among the great churches of south Wales that held to David’s memory, with Llangyfelach, Glascwm and Dewchurch. It was a clas, a church served by a community of clergy, and the hamlet of Treclas, where the parish church stands, still keeps the word in its name.[[cite:t3e-lloyd-llanarthne-clas]]",
-    "David’s Life tells that this church kept the gifts given to his father before the saint was born. The poet Gwynfardd Brycheiniog, writing in the time of the Lord Rhys, called it llan adneu, the church of the deposit, though Lloyd thought Arthneu was more likely the name of a person.[[cite:t3e-lloyd-llanarthne-clas]]",
+    "David’s Life records that this church kept the gifts given to his father before the saint was born. The poet Gwynfardd Brycheiniog, writing in the time of the Lord Rhys, called it llan adneu, the church of the deposit, though Lloyd thought Arthneu was more likely the name of a person.[[cite:t3e-lloyd-llanarthne-clas]]",
     "## An old stone at Middleton",
     "In Lloyd’s day Middleton Hall, whose old estate is now the Botanic Garden, kept an inscribed stone of the early Christian centuries brought from Llanwinio. Its words use awi, an Irish form meaning descendant, one of the signs Lloyd read of Irish speech in west Wales in that age.[[cite:t3e-lloyd-llanarthne-clas]]",
     "## The princes’ castle at Dryslwyn",

@@ -76,7 +76,7 @@ TRAILS = [
         lookCy="Chwiliwch ble mae Beibl Mary ei hun yn cael ei gadw heddiw. Ym mha ddinas mae e?"),
    dict(href="person-evan-james.html", en="Evan James and James James, Makers of the Anthem", cy="Evan James a James James, Crewyr yr Anthem",
         textEn=[
-         "Evan James lived from 1809 to 1878. He was a weaver in Pontypridd, and a poet too. His son, James James, played the harp in the inns of the town. Their family tells that one day in January 1856, James made up a tune while he was walking beside the River Rhondda. He hurried home, and that same evening his father wrote words to go with it.",
+         "Evan James lived from 1809 to 1878. He was a weaver in Pontypridd, and a poet too. His son, James James, played the harp in the inns of the town. Their family says that one day in January 1856, James made up a tune while he was walking beside the River Rhondda. He hurried home, and that same evening his father wrote words to go with it.",
          "They called their song Glan Rhondda. It was first sung in a chapel vestry in Maesteg. Soon it spread through the eisteddfodau, and people everywhere were singing it. It became Hen Wlad Fy Nhadau, Land of My Fathers, the national anthem of Wales. In 1905 it became the first national anthem ever sung before a sporting match. Today a memorial to father and son stands in Ynysangharad Park in Pontypridd. Can you sing the first line?"],
         textCy=[
          "Roedd Evan James yn byw o 1809 hyd 1878. Gwehydd ym Mhontypridd oedd e, a bardd hefyd. Roedd ei fab, James James, yn canu’r delyn yn nhafarnau’r dref. Mae eu teulu’n adrodd i James, un diwrnod ym mis Ionawr 1856, greu alaw tra oedd yn cerdded ar lan Afon Rhondda. Brysiodd adref, a’r un noson ysgrifennodd ei dad eiriau i fynd gyda hi.",
@@ -159,7 +159,7 @@ TRAILS = [
     "Cynilodd Mary am chwe blynedd gyfan, yna cerddodd fwy nag ugain milltir i’r Bala i brynu ei Beibl gan Thomas Charles."),
    ("Where was James James walking when he made up the tune of the anthem?", "Ble roedd James James yn cerdded pan greodd alaw’r anthem?",
     [("On the beach at Llangrannog", "Ar y traeth yn Llangrannog"), ("Beside the River Rhondda", "Ar lan Afon Rhondda"), ("Up Cadair Idris", "I fyny Cadair Idris")], 1,
-    "Their family tells that James made up the tune beside the River Rhondda, so they first called the song Glan Rhondda.",
+    "Their family says that James made up the tune beside the River Rhondda, so they first called the song Glan Rhondda.",
     "Mae’r teulu’n adrodd i James greu’r alaw ar lan Afon Rhondda, felly galwon nhw’r gân yn Glan Rhondda i ddechrau."),
    ("What did Cranogwen teach young sailors?", "Beth ddysgodd Cranogwen i forwyr ifanc?",
     [("How to sing", "Sut i ganu"), ("How to catch fish", "Sut i ddal pysgod"), ("How to steer a ship across the sea", "Sut i lywio llong ar draws y môr")], 2,

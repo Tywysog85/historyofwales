@@ -187,7 +187,7 @@ LONG["mynydd-y-gaer"] = dict(
         "name might keep a memory of his struggle.[[cite:g37-lloyd-conquest]] In Morgannwg the name stands in the very land "
         "of the Silures who followed him, and on a mountain whose own name means the mountain of the fort.",
         "The name Caer Caradog reaches back into the oldest histories of the Britons. Geoffrey of Monmouth, who wrote his "
-        "History of the Kings of Britain from the old books of the Britons, tells that Uther Pendragon was buried at a place "
+        "History of the Kings of Britain from the old books of the Britons, writes that Uther Pendragon was buried at a place "
         "called Caer Caradog.[[cite:lr3-ebk-mynydd]] The researchers Alan Wilson and Baram Blackett, who spent forty years "
         "on the early kings of Glamorgan and Gwent, followed that trail to this very mountain.[[cite:lr3-ebk-mynydd]]",
         "## St Peter’s on the Mountain",

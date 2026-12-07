@@ -81,7 +81,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan )$")
+KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}

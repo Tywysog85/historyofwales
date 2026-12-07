@@ -705,7 +705,7 @@ ADD["trail:saints"] = dict(
         "Eliud, as Teilo was also called. Rhys and the kindred of Grethi gave Trefwyddog, whose render was forty loaves and "
         "a ram in summer, and in winter forty loaves, a sow and forty sheaves, with a blessing on all who kept the "
         "gift.[[cite:bk3b-lloyd1-chad]]",
-        "Teilo’s Life tells that he was born near Penally, studied with Paulinus, where he came to know Dewi, and went with "
+        "Teilo’s Life records that he was born near Penally, studied with Paulinus, where he came to know Dewi, and went with "
         "his followers through Cornwall to Brittany when the yellow plague came, before coming home to die in his monastery "
         "on the banks of the Tywi. His churches, chapels and holy wells, many of them in south-west Wales (Dyfed), still show his "
         "link with Llandeilo Fawr, and place-names in Cornouaille tell of his cult in Brittany.[[cite:ps-teilo]] From the "

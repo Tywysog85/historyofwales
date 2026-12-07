@@ -795,7 +795,7 @@ ADD["battle:pwlldyfach"] = dict(
         "## Raids on Mynyw",
         "The danger did not end with the century. In AD 999 St Davids was plundered again and its bishop, Morgeneu, was "
         "killed. In 1012 Eadric, the Mercian earl, led an English attack on Mynyw, perhaps by sea with Danish ships, and in "
-        "1022 Eilaf, a Dane in the service of King Cnut, raided the seat of St David once more. The life of St Cadog tells that "
+        "1022 Eilaf, a Dane in the service of King Cnut, raided the seat of St David once more. The life of St Cadog writes that "
         "Eilaf invaded Morgannwg with a force of English and Danes, and that the clergy of Llancarfan carried the shrine of "
         "their saint away to Mamheilad in the hills for safety.[[cite:f16c-lloyd1-searovers]]",
         "That was the world into which Hywel ab Edwin was born, and it shows what his victory meant. For three generations the "

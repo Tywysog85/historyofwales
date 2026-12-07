@@ -479,7 +479,7 @@ PAGES["benfras"] = dict(pEn=[
     "## A family of poets",
     "Dafydd may have been the son of Prydydd y Moch, for Bleddyn Fardd’s elegy calls him the son of a Llywarch, though the family lines tell another story, that he came of Dafydd ap Gwas Sanffraid, with family land in Talybolion in Môn. Like Meilyr Brydydd, he came of a family of poets, and his descendant Gruffudd ap Maredudd ap Dafydd was a poet too. Bleddyn Fardd made a fine elegy for him.[[cite:g83-ggam-benfras,pm-moch-dwb,g05-dwb-benfras]]",
     "## A poet who fought",
-    "Dafydd was a poet-warrior who rode with his princes, and Bleddyn Fardd tells that he was slain in Deheubarth and buried at Llangadog. He calls himself Llywelyn’s pencerdd, and his poems are a treasure for historians, because they speak of the raids and victories of his own day, into Ceredigion in 1256 and into Cemais and Glamorgan in 1257.[[cite:g05-dwb-benfras]]",
+    "Dafydd was a poet-warrior who rode with his princes, and Bleddyn Fardd writes that he was slain in Deheubarth and buried at Llangadog. He calls himself Llywelyn’s pencerdd, and his poems are a treasure for historians, because they speak of the raids and victories of his own day, into Ceredigion in 1256 and into Cemais and Glamorgan in 1257.[[cite:g05-dwb-benfras]]",
     "## King of Wales",
     "His poems burn with love of his country. In a poem of praise for Llywelyn the Great he calls the prince the chief lord of Wales, and urges him to take as much land as he will.[[cite:g05-dwb-benfras]]",
     "!! gp-benfras-take",

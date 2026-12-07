@@ -1098,7 +1098,7 @@ D12 = {
     "laws.html": "Explore Cyfraith Hywel (medieval Welsh law): Hywel Dda at Whitland, galanas and sarhaed, women's legal rights, Peniarth MS 28, and primary sources.",   # Ifan, 3 Dec 2026
     "event-owain-writes-to-scotland-and-ireland.html": "In 1401 Owain Glyndŵr writes to Robert III of Scotland as a cousin, both of the line of Brutus, and to the lords of Ireland, asking them to stand with Wales.",
     "book-yny.html": "The first book printed in Welsh, 1546, by Sir John Price of Brecon: the alphabet, a calendar, the Creed, the Lord’s Prayer and the Ten Commandments.",
-    "town-talley.html": "The Lord Rhys founded an abbey at Talley in the 1180s for the White Canons, the only house of their order in Wales, between the two lakes of the village.",
+    "town-talley.html": "In the 1180s the Lord Rhys founded an abbey at Talley for the White Canons, between the two lakes of the village; it was their order’s only house in Wales.",
     "book-brut-brenhinedd.html": "The Welsh History of the Kings of Britain, from Brutus to Cadwaladr: the Welsh versions, made from the 13th century on, of Geoffrey of Monmouth’s Latin.",
     "event-free-prescriptions.html": "On 1 April 2007 Wales abolished prescription charges, the first part of Britain to make every prescription free.",
     "event-the-abbey-works.html": "In 1951 the Abbey Works opened on the coast at Port Talbot: for a time the largest steelworks in Europe, and work for generations of the town.",

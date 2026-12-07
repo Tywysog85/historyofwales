@@ -35,7 +35,7 @@ PEOPLE = [
  P("cunedda", "saints", "fl. 5th century", "Cunedda Wledig", "Cunedda Wledig", "Founder of Gwynedd", "Sylfaenydd Gwynedd", "Cunedda", "rulers",
    "The king who came south from Manaw Gododdin with his sons and founded the royal house of Gwynedd.",
    "Y brenin a ddaeth i’r de o Fanaw Gododdin gyda’i feibion a sefydlu tŷ brenhinol Gwynedd.",
-   ["The Historia Brittonum tells that Cunedda came from Manaw Gododdin, the country around the head of the Firth of Forth, with eight of his sons, and drove the Irish out of north Wales.",
+   ["The Historia Brittonum records that Cunedda came from Manaw Gododdin, the country around the head of the Firth of Forth, with eight of his sons, and drove the Irish out of north Wales.",
     "His sons and grandsons gave their names to the lands they won: Ceredig to Ceredigion, Meirion to Meirionnydd, Edern to Edeirnion, Dunod to Dunoding. From him came Maelgwn Gwynedd, Rhodri Mawr, Llywelyn the Great and every prince of Gwynedd to the last."],
    ["Mae’r Historia Brittonum yn adrodd i Gunedda ddod o Fanaw Gododdin, y wlad o gwmpas pen Moryd Forth, gydag wyth o’i feibion, a gyrru’r Gwyddelod o ogledd Cymru.",
     "Rhoddodd ei feibion a’i wyrion eu henwau i’r tiroedd a enillwyd ganddynt: Ceredig i Geredigion, Meirion i Feirionnydd, Edern i Edeirnion, Dunod i Ddunoding. Ohono ef y daeth Maelgwn Gwynedd, Rhodri Mawr, Llywelyn Fawr a phob tywysog Gwynedd hyd yr olaf."]),

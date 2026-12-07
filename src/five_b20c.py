@@ -368,7 +368,7 @@ ADD["battle:edwin992"] = dict(
     en=[
         "## Menevia Three Times",
         "The chronicle says that Edwin and his ally laid waste Menevia ‘a third time’, and the Brut keeps a record of the raids "
-        "before. Menevia is St Davids, the church of Dewi Sant. Under the year 981 it tells that Godfrey, son of Harold, laid waste Dyfed and Menevia. Under 987 it says that "
+        "before. Menevia is St Davids, the church of Dewi Sant. Under the year 981 it says that Godfrey, son of Harold, laid waste Dyfed and Menevia. Under 987 it says that "
         "the Pagans laid waste Llanbadarn, Menevia, Llanilltud, Llancarfan and Llandudoch, the great churches of the south one "
         "after another.[[cite:f20c-brut-980s]]",
         "Nor was Edwin’s raid the last. Under the year 998 the Brut records that Menevia was laid waste by the Pagans and that "

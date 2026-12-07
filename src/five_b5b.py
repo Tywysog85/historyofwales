@@ -449,7 +449,7 @@ ADD["legend:macsen"] = dict(
         "Britons”.[[cite:g37-macsen-guest]]",
         "## Found at Caernarfon",
         "Nine hundred years after Macsen sailed, his name came back to the hill of Segontium. In 1283, as Edward I began "
-        "his castle at Caernarfon, the chronicle called Flores Historiarum tells that the body of “Maximus, prince, "
+        "his castle at Caernarfon, the chronicle called Flores Historiarum writes that the body of “Maximus, prince, "
         "father of the noble emperor Constantine” was found there, and that at the king’s command it was laid with "
         "honour in the church.[[cite:cn-flores-1283]] In later Welsh tradition Elen of the Hosts and Elen the mother of "
         "Constantine were often taken for one woman,[[cite:cn-wcd]] and the new castle was built with banded towers "

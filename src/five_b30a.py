@@ -420,7 +420,7 @@ ADD["town:town-conwy"] = dict(
         "Long before the walls, the life of the place was the life of its abbey, and the monks kept their own record of it. The "
         "Register and Chronicle of the Abbey of Aberconwy says that the monastery was founded on 24 July 1186, and that "
         "Llywelyn ab Iorwerth was buried there before the high altar, to which he had given wide liberties and ample "
-        "possessions.[[cite:cw-register]] Other princes chose it too. Brut y Tywysogion tells that in 1200 Gruffudd ap Cynan ab "
+        "possessions.[[cite:cw-register]] Other princes chose it too. Brut y Tywysogion records that in 1200 Gruffudd ap Cynan ab "
         "Owain died at Aberconwy after taking the religious habit, ‘the man who was known by all in the isle of Britain for the "
         "extent of his gifts, and his kindness and goodness’, and that in 1230 young Llywelyn ap Maelgwn was honourably buried "
         "there.[[cite:cw-brut-aberconwy]]",
@@ -901,7 +901,7 @@ ADD["event:The History of the Britons"] = dict(
         "Cadell ap Brochwel of Powys, and their son was Rhodri Mawr.[[cite:g3c-dwb-merfyn]] A king who joined old kingdoms "
         "together had good reason to value a book that told the whole story of the Britons.",
         "## Cunedda and the Kings of the North",
-        "That story reaches back to the founder of Gwynedd. The History tells that Maelgwn reigned among the Britons in "
+        "That story reaches back to the founder of Gwynedd. The History records that Maelgwn reigned among the Britons in "
         "Gwynedd because his great-great-grandfather Cunedda had come with his twelve sons from Manaw Gododdin, a hundred and "
         "forty-six years before, and driven out the Irish with great slaughter, so that they never came back. It adds that "
         "the sons of Liethali, who had held Dyfed, Gŵyr and Cydweli, were expelled by Cunedda and his sons.[[cite:b3a-hb-cunedda]]",

@@ -562,7 +562,7 @@ _TN = "[[cite:f3b-lewis-tenby]]"
 ADD["event:Escape from Tenby"] = dict(
     en=["## The mayor of 1471",
         "Of all the people of Tenby who made its name, few did the town a greater service than the mayor who sheltered the young "
-        "Harri. Samuel Lewis, writing in 1849, tells that Harri and his uncle, brought from Pembroke by Dafydd ap Thomas, a brother of "
+        "Harri. Samuel Lewis, writing in 1849, says that Harri and his uncle, brought from Pembroke by Dafydd ap Thomas, a brother of "
         "Sir Rhys ap Thomas, ‘received due attention from the mayor of the town’ before they took ship for Brittany." + _TN,
         "The mayor was Griffith White, of a family of Tenby merchants. When Harri had become king, Lewis wrote, he did not forget him: "
         "in reward for his service he granted White a lease of all the crown lands round the town." + _TN,

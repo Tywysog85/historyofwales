@@ -297,7 +297,7 @@ ADD["person:david-roberts-swimmer"] = dict(
 ADD["town:town-crickhowell"] = dict(
     en=[
         "## The Lords of the Manor",
-        "Long before Everest’s day, the town grew up under its castle. Samuel Lewis tells that when Bernard de Newmarch took Brycheiniog from Bleddyn ap Maenarch, its Welsh king, he shared the land among his knights, and Sir Humphrey de Bourghil received the manor of Crickhowell. It passed later to the Turbervilles, and in 1172 Crickhowell Castle was stormed and its garrison taken prisoner by Sitsyllt ab Ririd of Gwent.[[cite:f12b-lewis-crick]]",
+        "Long before Everest’s day, the town grew up under its castle. Samuel Lewis writes that when Bernard de Newmarch took Brycheiniog from Bleddyn ap Maenarch, its Welsh king, he shared the land among his knights, and Sir Humphrey de Bourghil received the manor of Crickhowell. It passed later to the Turbervilles, and in 1172 Crickhowell Castle was stormed and its garrison taken prisoner by Sitsyllt ab Ririd of Gwent.[[cite:f12b-lewis-crick]]",
         "Sir Grimbald de Pauncefote, who married Sybil de Turberville, won from Edward I a weekly market and a yearly fair on 12 May. In 1403 Henry IV ordered Sir John de Pauncefote to make the castle ready against Owain Glyndŵr, and Lewis wrote that Owain at last threw it down, with many others in that part of the country.[[cite:f12b-lewis-crick]]",
         "After the Wars of the Roses began, Edward IV gave the manors of Crickhowell and Tretower to Sir William Herbert of Raglan, and from the Herberts they passed by marriage to Sir Charles Somerset and so, in Lewis’s day, to the Duke of Beaufort.[[cite:f12b-lewis-crick]]",
         "## St Edmund’s Church",
@@ -331,7 +331,7 @@ ADD["town:town-crickhowell"] = dict(
 ADD["town:town-bala"] = dict(
     en=[
         "## Caer Gai and the Roman Road",
-        "Long before Thomas Charles, Bala stood on a road of the Romans. Samuel Lewis tells that a branch of the Roman road passed through or very near the town, and at the upper end of Llyn Tegid lie the remains of the Roman station of Caer Gai, with Roman bricks scattered all around it.[[cite:f12b-lewis-bala,f9a-lewis-bala]]",
+        "Long before Thomas Charles, Bala stood on a road of the Romans. Samuel Lewis writes that a branch of the Roman road passed through or very near the town, and at the upper end of Llyn Tegid lie the remains of the Roman station of Caer Gai, with Roman bricks scattered all around it.[[cite:f12b-lewis-bala,f9a-lewis-bala]]",
         "Tomen y Bala, the high mound at the south-eastern end of the town, was thought in Lewis’s day to have been raised by the Romans. In later centuries the Cymry used it as one of a chain of forts across this part of the country, to defend themselves against the lords marcher.[[cite:f12b-lewis-bala]]",
         "## Llywelyn’s Castle and the Free Borough",
         "In 1202 Llywelyn ab Iorwerth built a castle here, perhaps near an older one called Castell Gronw Befr o Benllyn, whose traces could still be seen on the east side of the Dee where it leaves the lake.[[cite:f9a-lewis-bala]]",

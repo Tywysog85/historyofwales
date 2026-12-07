@@ -673,7 +673,7 @@ def stop_li(s, n, ta, tl):
 
 
 # ---------- the pages ----------
-NOTE_EN = ("Drive times are our estimate from the distance, for an ordinary car on Welsh roads: allow more in summer and on mountain roads. "
+NOTE_EN = ("I estimate drive times from the distance, assuming travel in an ordinary car on Welsh roads. Allow more time in summer and on mountain roads. "
            "Check the official page of each place before you travel: times change, and some sites close in winter or on certain days.")
 NOTE_CY = ("Ein hamcangyfrif ni o’r pellter yw’r amseroedd gyrru, ar gyfer car cyffredin ar ffyrdd Cymru: caniatewch fwy yn yr haf ac ar ffyrdd mynydd. "
            "Edrychwch ar dudalen swyddogol pob lle cyn teithio: mae amseroedd yn newid, ac mae rhai safleoedd yn cau yn y gaeaf neu ar ddyddiau penodol.")

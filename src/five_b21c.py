@@ -279,7 +279,7 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "the year AD 638, and Bartrum judges that this was probably the height of the Bernician conquest of the British "
         "kingdom of Gododdin.[[cite:f21c-wcd-myn]]",
         "## Aneirin, Prince of Bards",
-        "That Mynyddog is remembered at all is thanks to Aneirin. The poem tells that Aneirin saw the battle, that he "
+        "That Mynyddog is remembered at all is thanks to Aneirin. The poem says that Aneirin saw the battle, that he "
         "was taken captive, and that he was freed by Ceneu ap Llywarch. In another of his poems, Gorchan Cynfelyn, he "
         "says that they ransomed him with pure gold and steel and silver.[[cite:f21c-wcd-myn]]",
         "The Book of Aneirin, now kept in Cardiff, was written about 1250, and its older parts were probably copied "

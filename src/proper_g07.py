@@ -73,7 +73,7 @@ CITES["g07-dwb-owain"] = _dwb(
 CITES["g07-coflein-gwenllian"] = _coflein(
     402324, "Maes Gwenllian, site of Battle, Mynyddygarreg",
     "The battle of 1136 near Kidwelly, the only major battle in medieval Wales in which a woman is documented as commanding "
-    "one of the armies. Gerald of Wales tells that while her husband Gruffydd ap Rhys “had gone to North Wales for "
+    "one of the armies. Gerald of Wales writes that while her husband Gruffydd ap Rhys “had gone to North Wales for "
     "reinforcements”, Gwenllian led an army; she was beaten by Maurice de Londres, her son Morgan was killed and Maelgwn "
     "captured, and she was beheaded. The name Maes Gwenllian is recorded in a deed of 1432, and a monument to the battle "
     "stands outside the entrance to Kidwelly Castle.",

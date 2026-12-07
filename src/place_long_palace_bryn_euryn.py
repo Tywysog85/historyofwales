@@ -405,7 +405,7 @@ LONG["bryn-euryn"] = dict(
         "-> person-owain-tudur.html | Owain Tudur, grandfather of a king",
         "-> person-harri-tudur.html | Harri Tudur, Henry VII",
         "## The House After the Princes",
-        "After the conquest of 1282, Ednyfed’s descendants kept their place in Rhos. Lewis tells that the house at Bryn Euryn "
+        "After the conquest of 1282, Ednyfed’s descendants kept their place in Rhos. Lewis writes that the house at Bryn Euryn "
         "was burned in 1409, in the years of the rising of Owain Glyndŵr, and then restored, and that it was lived in by the "
         "descendants of Sir Tudur ab Ednyfed until the reign of Charles II.[[cite:bre-lewis-llandrillo]] They gave money "
         "towards the tower and the south aisle of Llandrillo church, which still stand.[[cite:bre-lewis-llandrillo]] Cadw’s "
