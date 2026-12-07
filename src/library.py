@@ -1190,6 +1190,14 @@ def scan_note(c):
                                             "Copïais y testun hwn o sgan o’r hen lyfr printiedig, ac nid wyf wedi’i gywiro’n llawn eto, felly mae ambell air yn aneglur.") + "</p>")
 
 
+# Books whose whole text has been read against the page pictures of the printed scan (outside review, 7 Dec 2026, item 7):
+# the reader is told so, in place of the "garbled words" note. The writer's own spelling is kept.
+PROOFREAD = {
+    "anwyl-prolegomena": ("Proofreading: the scanning mistakes in this text were checked against the page pictures of the printed Transactions (archive.org) and put right on 7 December 2026. Anwyl’s own spelling is kept.",
+                          "Prawfddarllen: gwiriwyd camgymeriadau sganio’r testun hwn yn erbyn lluniau tudalennau’r Trafodion printiedig (archive.org) a’u cywiro ar 7 Rhagfyr 2026. Cadwyd sillafu Anwyl ei hun."),
+}
+
+
 # A short note above one part's text (book id, part id): (English, Cymraeg)
 PART_NOTES = {
     ("giles-documents", "richard"): (
@@ -1248,7 +1256,9 @@ def chapter_page(b, k):
     about = f'<a class="btn" href="{c["about"]}">{bi(*(c.get("aboutLab") or b.get("aboutLab", ("About this text", "Am y testun hwn"))))} →</a> ' if c.get("about") else ""
     note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
             f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
-    note += scan_note(c)
+    note += scan_note(c) if b["id"] not in PROOFREAD else ""
+    if b["id"] in PROOFREAD:
+        note += '<p class="muted lib-scan">' + bi(*PROOFREAD[b["id"]]) + "</p>"
     if (b["id"], c["id"]) in PART_NOTES:
         note += f'<p class="lib-cover">{bi(*PART_NOTES[(b["id"], c["id"])])}</p>'
     contents = (f'<a class="btn" href="#poems">{bi("Poems in this part", "Cerddi’r rhan hon")} ↓</a> <a class="btn" href="library-{b["id"]}.html">{bi("All parts of the book", "Holl rannau’r llyfr")} →</a>' if toc

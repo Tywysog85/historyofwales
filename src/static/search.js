@@ -27,7 +27,8 @@
   var PIN = { "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
     "last prince wales": "person-llywelyn-ap-gruffudd.html", "llywelyn ein llyw olaf": "person-llywelyn-ap-gruffudd.html", "ein llyw olaf": "person-llywelyn-ap-gruffudd.html",
     "llyw olaf": "person-llywelyn-ap-gruffudd.html", "tywysog olaf": "person-llywelyn-ap-gruffudd.html", "llywelyn olaf": "person-llywelyn-ap-gruffudd.html",
-    "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html" };
+    "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html",
+    "llysoedd brenhinol": "royal-palaces.html", "royal palaces": "royal-palaces.html" };   /* the hub before the new "Royal Seats" pages (7 Dec 2026) */
   /* Soft, nasal and aspirate mutations undone, so "Gaerdydd", "Nghymru" or "Fangor" find Caerdydd, Cymru and Bangor. */
   var MUT = [["ngh", "c"], ["mh", "p"], ["nh", "t"], ["ng", "g"], ["ch", "c"], ["ph", "p"], ["th", "t"], ["dd", "d"], ["f", "b m"], ["g", "c"], ["b", "p"], ["d", "t"], ["l", "ll"], ["r", "rh"], ["m", "b"], ["n", "d"], ["", "g"]];
   var unmutate = function (w) {
@@ -84,7 +85,8 @@
      and a failed description download tries twice more. */
   var loading = null, full = null, ver = "", at = 0, textFailed = false;
   function prep(x) {
-    x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
+    /* punctuation counts as a space, as in what is typed, so "XC–CIV" and "(Caniadau" hold whole words (outside review, 7 Dec 2026, item 4) */
+    x.n = plain(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = plain(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
   }
   function get(u, how) { return fetch(u, how ? { cache: how } : undefined).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); }); }
   function rowsOf(j) { return Array.isArray(j) ? { v: "", r: j } : j; }
@@ -198,7 +200,7 @@
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
   function search(q) {
     fixed = null;
-    var words = plain(q).split(" ").filter(Boolean); if (!words.length) return [];  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
+    var words = plain(q).split(" ").filter(function (w, i, a) { return w && a.indexOf(w) === i; }); if (!words.length) return [];   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
     var swapped = [];
     groups = groups.map(function (alts) {
