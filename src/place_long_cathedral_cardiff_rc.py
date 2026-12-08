@@ -104,8 +104,8 @@ LONG["cardiff-rc-cathedral"] = dict(
         "Their first resident priest, Father Patrick Mellua, came in 1839. He lived at 38 Bute Street and made a chapel of the "
         "ground floor of his cottage. In 1841 Bishop Brown, the Benedictine who had charge of all Wales, wrote of the ‘densely "
         "crowded ground floor of the cottage, from which the window frame must be removed on Sundays in order that hundreds "
-        "exposed to the weather in the roofless backyard, may discharge their religious duties’.[[cite:crc-ts]] I find that "
-        "picture very moving: hundreds of working people standing in the rain of a Cardiff yard to hear Mass through a window.",
+        "exposed to the weather in the roofless backyard, may discharge their religious duties’.[[cite:crc-ts]] It is a striking "
+        "picture: hundreds of working people standing in the rain of a Cardiff yard to hear Mass through a window.",
         "## The First St David’s",
         "A site was found on Bute Terrace, and there a church dedicated to St David was opened on 19 October 1842, with a priest’s "
         "house beside it a year later.[[cite:crc-ts]] Much of the money came from Lady Catherine Eyre of Bath, who gave £3,000 "
@@ -223,7 +223,7 @@ LONG["cardiff-rc-cathedral"] = dict(
         "Daeth eu hoffeiriad preswyl cyntaf, y Tad Patrick Mellua, yn 1839. Roedd yn byw yn 38 Stryd Bute a gwnaeth gapel o lawr "
         "isaf ei fwthyn. Yn 1841 ysgrifennodd yr Esgob Brown, y Benedictiad a oedd â gofal Cymru gyfan, am ‘lawr isaf gorlawn y "
         "bwthyn, y mae’n rhaid tynnu ffrâm ei ffenestr ar y Sul er mwyn i gannoedd, yn agored i’r tywydd yn yr iard gefn ddi-do, "
-        "gyflawni eu dyletswyddau crefyddol’.[[cite:crc-ts]] Mae’r darlun hwnnw’n fy nghyffwrdd yn fawr: cannoedd o bobl sy’n "
+        "gyflawni eu dyletswyddau crefyddol’.[[cite:crc-ts]] Mae’n ddarlun trawiadol: cannoedd o bobl sy’n "
         "gweithio yn sefyll yng nglaw iard yng Nghaerdydd i glywed yr Offeren drwy ffenestr.",
         "## Y Dewi Sant Cyntaf",
         "Cafwyd safle ar Deras Bute, ac yno agorwyd eglwys wedi’i chysegru i Ddewi Sant ar 19 Hydref 1842, gyda thŷ offeiriad "

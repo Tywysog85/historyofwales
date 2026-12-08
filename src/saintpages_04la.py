@@ -237,7 +237,7 @@ LONG = {
         "-> person-elfan.html | Saint Elfan, envoy of King Lleurwg",
         "## The Village of Sain Ffagan",
         "Sain Ffagan has seen much since its first teacher. On 8 May 1648 the great battle of the Second Civil War in Wales was fought in its fields, and Lewis records that sixty-five men of the parish fell, so many that at the next harvest the corn was cut and gathered by the women.[[cite:lm-lewis-stfagans]] In 1946 the Earl of Plymouth gave the castle and its grounds to the people of Wales, and the open-air museum of St Fagans was born, where the houses, chapels and workshops of every part of Wales stand together. Among them is the medieval church of Saint Teilo, brought stone by stone from Llandeilo Tal-y-bont.",
-        "So the village that Welsh tradition names after the first teacher of the faith among the Britons is the place where Wales keeps its whole history. I find that fitting.",
+        "So the village that Welsh tradition names after the first teacher of the faith among the Britons is the place where Wales keeps its whole history.",
         "-> place-stfagans.html | St Fagans, Sain Ffagan",
         "## Ffagan and the Saints of Morgannwg",
         "The writers of the Lives of the British Saints noticed something about the four teachers of the Lucius story. ‘There are churches dedicated to three out of the four saints of the Lucius legend in the neighbourhood of Llandaff,’ they wrote, ‘and there only’: Ffagan at St Fagans, Dyfan at Merthyr Dyfan and Medwy at Llanfedw. Baring-Gould and Fisher judged that ‘Ffagan and his companions were probably enough historical persons’.[[cite:lr2-lbs-dyfan,lm-lbs-ffagan]]",

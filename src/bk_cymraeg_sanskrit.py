@@ -181,7 +181,7 @@ P_EN = [
     "There is a quiet thread running through the story, too. Pictet learned his Welsh from William Owen Pughe’s dictionary and John Davies of Mallwyd’s. Prichard spelled his Welsh after Edward Lhuyd. Rhŷs was a boy from Ponterwyd who rose to the chair at Oxford. The great scholars of Europe could see so far because the scholars of Wales had kept, printed and explained their language first.[[cite:tbku8-pictet-sources,tbku8-prichard-iii,tbku8-rhys]]",
     "## Reading More",
     "Every one of these books was printed long ago and can be read free on the Internet Archive: Prichard’s Eastern Origin of 1831, Pictet’s prize essay of 1837 in French, Bopp’s Berlin paper of 1839 in German, Max Müller’s Lectures of 1861, Borrow’s Wild Wales, and Rhŷs’s Lectures on Welsh Philology of 1877. The references below link to each one. Read with them the pages on Welsh and Hebrew, on the long search from Gomer to the Khumry, and on Sir William Jones.",
-    "For me, there is something wonderful in hearing a child in Wales count dau, tri, and knowing that children by the rivers of India once counted dva, tri in the same breath. The old scholars proved what the people of Wales had always felt: Cymraeg is one of the great old languages of the world, and it is still alive.",
+    "There is something wonderful in hearing a child in Wales count dau, tri, and knowing that children by the rivers of India once counted dva, tri in the same breath. The old scholars proved what the people of Wales had always felt: Cymraeg is one of the great old languages of the world, and it is still alive.",
 ]
 
 P_CY = [
@@ -239,7 +239,7 @@ P_CY = [
     "Mae edau dawel yn rhedeg drwy’r stori hefyd. Dysgodd Pictet ei Gymraeg o eiriadur William Owen Pughe a geiriadur John Davies o Fallwyd. Sillafodd Prichard ei Gymraeg ar ôl Edward Lhuyd. Bachgen o Bonterwyd oedd Rhŷs a gododd i’r gadair yn Rhydychen. Gallai ysgolheigion mawr Ewrop weld mor bell am fod ysgolheigion Cymru wedi cadw, argraffu ac egluro eu hiaith yn gyntaf.[[cite:tbku8-pictet-sources,tbku8-prichard-iii,tbku8-rhys]]",
     "## Darllen Pellach",
     "Argraffwyd pob un o’r llyfrau hyn amser maith yn ôl, a gellir eu darllen am ddim ar yr Internet Archive: Eastern Origin Prichard o 1831, traethawd buddugol Pictet o 1837 yn Ffrangeg, papur Berlin Bopp o 1839 yn Almaeneg, Lectures Max Müller o 1861, Wild Wales Borrow, a Lectures on Welsh Philology Rhŷs o 1877. Mae’r cyfeiriadau isod yn cysylltu â phob un. Darllenwch gyda hwy y tudalennau ar y Gymraeg a’r Hebraeg, ar y chwilio hir o Gomer i’r Khumry, ac ar Syr William Jones.",
-    "I mi, mae rhywbeth rhyfeddol mewn clywed plentyn yng Nghymru’n cyfrif dau, tri, a gwybod bod plant ar lannau afonydd yr India unwaith yn cyfrif dva, tri ar yr un anadl. Profodd yr hen ysgolheigion yr hyn a deimlodd pobl Cymru erioed: mae’r Gymraeg yn un o hen ieithoedd mawr y byd, ac mae hi’n fyw o hyd.",
+    "Mae rhywbeth rhyfeddol mewn clywed plentyn yng Nghymru’n cyfrif dau, tri, a gwybod bod plant ar lannau afonydd yr India unwaith yn cyfrif dva, tri ar yr un anadl. Profodd yr hen ysgolheigion yr hyn a deimlodd pobl Cymru erioed: mae’r Gymraeg yn un o hen ieithoedd mawr y byd, ac mae hi’n fyw o hyd.",
 ]
 
 STORY = dict(id="cymraeg-and-sanskrit", era="revival", art="book", mins=12, figs={},

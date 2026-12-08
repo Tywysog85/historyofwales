@@ -118,7 +118,7 @@ P_EN = [
     "Bath itself still keeps his name. The city has a statue of him, and its people tell the story of the prince and his pigs to this day. But the oldest telling is the Welsh one, in the Brut of the Kings, where Bleiddud son of Rhun stands as the builder of Caer Baddon, the healer of the sick, the keeper of the undying fire and the first man of the island to fly.",
     "## Reading More",
     "The fullest telling in English is Peter Roberts’s Chronicle of the Kings of Britain of 1811, the Brut of Tysilio with his own notes on Bath, the fire and the coin; it is free to read online, and its chapters are in this site’s Library. Geoffrey of Monmouth’s History, in the Giles translation of 1842, gives the same story in Latin dress. The Welsh text itself, Brut G. ab Arthur, is printed in the Myvyrian Archaiology of Wales. The English Brut, edited by Brie in 1906, shows how the story was told in England in the later Middle Ages, and R. W. Morgan’s History of Britain gives the Welsh view of the whole line.",
-    "For me, Bleiddud is the king who shows that the Britons of the old chronicle were not only warriors. He built a city for the sick, he found the fire in the black stone, and he dared to fly. When I stand by the hot water rising at Bath, I think of the son of Rhun who first built over it, and of the wings over New Troy.",
+    "Bleiddud is the king who shows that the Britons of the old chronicle were not only warriors. He built a city for the sick, he found the fire in the black stone, and he dared to fly. When I stand by the hot water rising at Bath, I think of the son of Rhun who first built over it, and of the wings over New Troy.",
 ]
 
 P_CY = [
@@ -166,7 +166,7 @@ P_CY = [
     "Mae Caerfaddon ei hun yn cadw ei enw o hyd. Mae gan y ddinas gerflun ohono, ac mae ei phobl yn adrodd stori’r tywysog a’i foch hyd heddiw. Ond yr adroddiad hynaf yw’r un Cymraeg, ym Mrut y Brenhinedd, lle saif Bleiddud fab Rhun fel adeiladydd Caer Baddon, iachawr y cleifion, ceidwad y tân di-baid a’r gŵr cyntaf o’r ynys i hedfan.",
     "## Darllen Pellach",
     "Yr adroddiad llawnaf yn Saesneg yw The Chronicle of the Kings of Britain gan Peter Roberts, 1811, Brut Tysilio gyda’i nodiadau ei hun ar Gaerfaddon, y tân a’r darn arian; mae am ddim i’w ddarllen ar-lein, ac mae ei benodau yn Llyfrgell y wefan hon. Mae Hanes Sieffre o Fynwy, yng nghyfieithiad Giles yn 1842, yn rhoi’r un stori mewn gwisg Ladin. Argraffwyd y testun Cymraeg ei hun, Brut G. ab Arthur, yn y Myvyrian Archaiology of Wales. Mae’r Brut Saesneg, a olygwyd gan Brie yn 1906, yn dangos sut yr adroddid y stori yn Lloegr yn yr Oesoedd Canol diweddar, ac mae History of Britain R. W. Morgan yn rhoi golwg Gymreig ar y llinach gyfan.",
-    "I mi, Bleiddud yw’r brenin sy’n dangos nad rhyfelwyr yn unig oedd Brythoniaid yr hen gronicl. Adeiladodd ddinas i’r cleifion, canfu’r tân yn y garreg ddu, a mentrodd hedfan. Pan safaf wrth y dŵr poeth yn codi yng Nghaerfaddon, meddyliaf am fab Rhun a adeiladodd drosto gyntaf, ac am yr adenydd dros y Droea Newydd.",
+    "Bleiddud yw’r brenin sy’n dangos nad rhyfelwyr yn unig oedd Brythoniaid yr hen gronicl. Adeiladodd ddinas i’r cleifion, canfu’r tân yn y garreg ddu, a mentrodd hedfan. Pan safaf wrth y dŵr poeth yn codi yng Nghaerfaddon, meddyliaf am fab Rhun a adeiladodd drosto gyntaf, ac am yr adenydd dros y Droea Newydd.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

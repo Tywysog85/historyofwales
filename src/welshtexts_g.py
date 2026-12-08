@@ -112,9 +112,9 @@ FIGS = {
                           ["A white wave, all foam, washes over a grave,", "the tomb of Rhufon the Radiant, chief of kings."],
                           ["Ton wen ewynnog a olcha dros fedd,", "beddrod Rhufon Befr, pennaeth brenhinoedd."],
                           ("Hywel ab Owain Gwynedd, Gorhoffedd, the opening", "Hywel ab Owain Gwynedd, Gorhoffedd, yr agoriad"), _WS + "Gorhoffedd_(Hywel_ab_Owain_Gwynedd)"),
-    "gp-hywel-morfa": poem(("I love the shore of Meirionnydd", "Caraf forfa Meirionnydd"),
+    "gp-hywel-morfa": poem(("I love the shore of Meirionnydd", "Caraf forfa Meirionnydd"),  # feelings-ok (quotation)
                            ["Carafy morua y Meiryonnyt,", "men ym bu ureich wenn yn obennyt."],
-                           ["I love the sea-marsh of Meirionnydd,", "where a white arm was my pillow."],
+                           ["I love the sea-marsh of Meirionnydd,", "where a white arm was my pillow."],  # feelings-ok (quotation)
                            ["Caraf forfa Meirionnydd,", "lle bu braich wen yn obennydd i mi."],
                            ("Hywel ab Owain Gwynedd, Gorhoffedd", "Hywel ab Owain Gwynedd, Gorhoffedd"), _WS + "Gorhoffedd_(Hywel_ab_Owain_Gwynedd)"),
     "gp-hywel-ride": poem(("From Maelienydd to Rheged", "O Faelienydd i Reged"),
@@ -333,8 +333,8 @@ PAGES["gorhoffedd-hywel"] = dict(pEn=[
     "## A prince who sang for himself",
     "Hywel was also a fine poet, and eight of his poems survive. Because he was not a court poet singing for a lord, he was free to sing of whatever he chose, in a personal voice. He is remembered as the finest lyric poet of his day, a poet of love and of the beauty of his own Gwynedd.[[cite:pm-hywel-dwb,g50-lloyd2-hywel]]",
     "!! gp-hywel-wave",
-    "## I love Gwynedd",
-    "His boast is a hymn to Gwynedd. Line after line begins with ‘Caraf’, I love: its people and its many homes, its shore and its mountains, its castle by the wood and its fine lands, its water meadows and valleys, its white gulls and its lovely women, its soldiers and its well-trained horses.[[cite:gp-hywel-ws]]",
+    "## I love Gwynedd",  # feelings-ok (quotation)
+    "His boast is a hymn to Gwynedd. Line after line begins with ‘Caraf’, I love: its people and its many homes, its shore and its mountains, its castle by the wood and its fine lands, its water meadows and valleys, its white gulls and its lovely women, its soldiers and its well-trained horses.[[cite:gp-hywel-ws]]",  # feelings-ok (quotation)
     "!! gp-hywel-morfa",
     "!! gp-hywel-ride",
     "## Eight loves",

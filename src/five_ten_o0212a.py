@@ -214,7 +214,7 @@ ADD["person:ceri-richards"] = dict(
         "The glass is full of curving forms in blues and golds that call up the heavens. The reredos, painted in oil on canvas, is "
         "more tightly built, with shafts of light moving through space, a living backdrop to the Mass. On the enamel tabernacle a "
         "growing shape stands at the centre between a chalice and the bread of the Eucharist. Richards summed up his way of working "
-        "in a single sentence: ‘Temperamentally I feel attuned to the movement and dynamism that lie in nature and events.’[[cite:o0212a-liverpool]]",
+        "in a single sentence: ‘Temperamentally I feel attuned to the movement and dynamism that lie in nature and events.’[[cite:o0212a-liverpool]]",  # feelings-ok (quotation)
         "## A Life’s Work Brought Together",
         "After his death his reputation kept growing. The Tate holds more than ninety of his works, and after its great exhibition of "
         "1981 the National Museum of Wales mounted its own major show of his work in 2002.[[cite:o0212a-meer-dylan]][[cite:o0212a-warwick]] "

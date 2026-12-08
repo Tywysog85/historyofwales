@@ -220,7 +220,7 @@ P_EN = [
     "The sea did not divide the tomb builders. It joined them. Barry Cunliffe, in Facing the Ocean, shows the whole Atlantic edge of Europe, from Iberia to the north of Scotland, as one world bound together by the sea, and the National Museum has called the Irish Sea a thriving highway at the end of the Stone Age. That story, with the gold, copper and tin that followed the same roads, has its own long read, The Atlantic Sea Roads." + _c("cunliffe", "amw-tombs"),
     "## Reading More",
     "Frances Lynch’s Prehistoric Anglesey is the best guide to the tombs of the island, and Barry Cunliffe’s Facing the Ocean sets them in the world of the western seas. Cadw’s pages and guidebooks cover every tomb in its care, and the Royal Commission’s Coflein holds the record of each one. On this site, every tomb named here has its own page; the sun tombs are in Built to the Sun; the first farmers in The First Farmers; and the sea links in The Atlantic Sea Roads." + _c("lynch", "cunliffe"),
-    "For me, these are the proudest stones in Wales. They were raised by the first farmers of this land, by hand, with levers and rope and the strength of whole communities, and they have stood for five thousand years. Stand under the capstone of Pentre Ifan or in the passage of Bryn Celli Ddu on a summer morning, and you are standing where the forebears of the Britons stood.",
+    "These are the proudest stones in Wales. They were raised by the first farmers of this land, by hand, with levers and rope and the strength of whole communities, and they have stood for five thousand years. Stand under the capstone of Pentre Ifan or in the passage of Bryn Celli Ddu on a summer morning, and you are standing where the forebears of the Britons stood.",
 ]
 
 P_CY = [
@@ -277,7 +277,7 @@ P_CY = [
     "Nid rhannu adeiladwyr y beddrodau a wnaeth y môr. Eu huno a wnaeth. Mae Barry Cunliffe, yn Facing the Ocean, yn dangos holl ymyl Iwerydd Ewrop, o Iberia i ogledd yr Alban, fel un byd wedi’i rwymo ynghyd gan y môr, ac mae’r Amgueddfa Genedlaethol wedi galw Môr Iwerddon yn briffordd brysur ar ddiwedd Oes y Cerrig. Mae gan y stori honno, gyda’r aur, y copr a’r tun a ddilynodd yr un ffyrdd, ei herthygl hir ei hun, Ffyrdd Môr yr Iwerydd." + _c("cunliffe", "amw-tombs"),
     "## Darllen Pellach",
     "Prehistoric Anglesey Frances Lynch yw’r arweinlyfr gorau i feddrodau’r ynys, ac mae Facing the Ocean Barry Cunliffe yn eu gosod ym myd y moroedd gorllewinol. Mae tudalennau ac arweinlyfrau Cadw yn ymdrin â phob beddrod yn ei ofal, ac mae Coflein y Comisiwn Brenhinol yn cadw cofnod pob un. Ar y wefan hon, mae gan bob beddrod a enwir yma ei dudalen ei hun; mae beddrodau’r haul yn Wedi’u Codi i’r Haul; y ffermwyr cyntaf yn Y Ffermwyr Cyntaf; a’r cysylltiadau môr yn Ffyrdd Môr yr Iwerydd." + _c("lynch", "cunliffe"),
-    "I mi, dyma feini balchaf Cymru. Fe’u codwyd gan ffermwyr cyntaf y wlad hon, â llaw, â throsolion a rhaff a nerth cymunedau cyfan, ac maent wedi sefyll ers pum mil o flynyddoedd. Safwch dan faen capan Pentre Ifan neu yng nghyntedd Bryn Celli Ddu ar fore o haf, ac rydych yn sefyll lle safodd cyndeidiau’r Brythoniaid.",
+    "Dyma feini balchaf Cymru. Fe’u codwyd gan ffermwyr cyntaf y wlad hon, â llaw, â throsolion a rhaff a nerth cymunedau cyfan, ac maent wedi sefyll ers pum mil o flynyddoedd. Safwch dan faen capan Pentre Ifan neu yng nghyntedd Bryn Celli Ddu ar fore o haf, ac rydych yn sefyll lle safodd cyndeidiau’r Brythoniaid.",
 ]
 
 TITLE = "The Great Stone Tombs of Wales: Houses of the First Farmers"
