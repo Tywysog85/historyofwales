@@ -88,6 +88,8 @@ import people2y as _Y
 ALL = ALL + _Y.PEOPLE  # Lewis Edwards, S.R., Pencerdd Gwalia, Brinley Richards, Dictionary research of 7 December 2026 (src/people2y.py)
 import people2zb as _ZB
 ALL = ALL + _ZB.PEOPLE  # Griffith John, Timothy Richard, D. A. Thomas, Viriamu Jones, Henry Jones, Margaret Lloyd George, Dictionary research of 7 December 2026 (src/people2zb.py)
+import people2zc as _ZC
+ALL = ALL + _ZC.PEOPLE  # A. G. Edwards, Goscombe John, Walford Davies, Dictionary research of 8 December 2026 (src/people2zc.py)
 import people2zd as _ZD
 ALL = ALL + _ZD.PEOPLE  # Arthur Machen, Caradoc Evans, Edward Thomas, Dictionary research of 8 December 2026 (src/people2zd.py)
 import people2z as _Z
