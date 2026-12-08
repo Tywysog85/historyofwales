@@ -196,9 +196,9 @@ FAQ = {
          "Sut y cofir buddugoliaeth Owain yn Y Gododdin?",
          "Ychwanegwyd pennill at Y Gododdin sy’n sôn am y gwŷr a ddaeth o Gintyre, ac am ben Dyfnwal Frych, Domnall Brecc, yn cael ei gnoi gan y brain. Canodd y Brythoniaid am y fuddugoliaeth."),
         ("Who was Bridei son of Beli?",
-         "Bridei son of Beli, Owain’s brother’s son or by some accounts his brother, became king of the Picts. In 685 he beat the Northumbrians at Dun Nechtain, a battle that saved the north of Britain from the Angles.",
+         "Bridei son of Beli, Owain’s brother, became king of the Picts. In 685 he beat the Northumbrians at Dun Nechtain, a battle that saved the north of Britain from the Angles.",
          "Pwy oedd Bridei fab Beli?",
-         "Daeth Bridei fab Beli, mab i frawd Owain neu, yn ôl rhai, ei frawd, yn frenin y Pictiaid. Yn 685 trechodd y Northumbriaid yn Dun Nechtain, brwydr a achubodd ogledd Prydain rhag yr Eingl."),
+         "Daeth Bridei fab Beli, brawd Owain, yn frenin y Pictiaid. Yn 685 trechodd y Northumbriaid yn Dun Nechtain, brwydr a achubodd ogledd Prydain rhag yr Eingl."),
     ],
     "person-talhaearn.html": [
         ("Who was Talhaearn Tad Awen?",
