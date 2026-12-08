@@ -170,7 +170,7 @@ RECONS = [
          srcs=[("Royal Commission (Coflein), Dolforwyn Castle, 300392", "https://coflein.gov.uk/en/site/300392/"),
                ("Heneb, Dolforwyn Castle", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT50092"),
                ("L. Butler and C. J. Arnold, Dolforwyn Castle site guide", "https://walesher1974.org/herumd.php?docid=301449572&group=CPAT&level=3"),
-               ("Cadw, the Welsh keep and entrance (pp. 22–23)", "https://senedd.wales/media/fb3owhsv/bus-guide-n0000000000000000000000039591-english.pdf")]),
+               ("Cadw, Llywelyn’s keep and entrance at Dolforwyn (pp. 22–23)", "https://senedd.wales/media/fb3owhsv/bus-guide-n0000000000000000000000039591-english.pdf")]),
     dict(id="strata-florida", place="strataflorida", era="medieval", mb=38, group="abbey",
          title=("Strata Florida Abbey, c. 1270", "Abaty Ystrad Fflur tua 1270"),
          card=("Walk into Strata Florida beside the Teifi, the great abbey of the princes of Deheubarth, as it stood in about 1270.",
