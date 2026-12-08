@@ -21,7 +21,7 @@ ADD["event:The National Eisteddfod"] = dict(
         "## Iolo and the Ivy Bush",
         "The wars with Napoleon halted the Gwyneddigion’s eisteddfodau,[[cite:k8-pebbles-museum]] and the next step came from a "
         "circle of clergymen. At Kerry, near Newtown, in 1818, the Rev. John Jenkins, Ifor Ceri, and his friends began to plan "
-        "a revival, and the first provincial eisteddfod met at Carmarthen in 1819. Iolo Morganwg, then seventy, came from "
+        "a revival, and the first provincial eisteddfod met at Carmarthen in 1819. Iolo Morganwg, then seventy-two, came from "
         "Merthyr, and on the lawn of the Ivy Bush he traced the Gorsedd circle and invested bards and druids, among them Bishop "
         "Thomas Burgess of St Davids. St Fagans still holds the sword Iolo used that day. Denbigh, in 1828, was the first "
         "eisteddfod to be called a National Eisteddfod.[[cite:k8-provincial-museum]]",
@@ -55,7 +55,7 @@ ADD["event:The National Eisteddfod"] = dict(
         "Daeth rhyfeloedd Napoleon ag eisteddfodau’r Gwyneddigion i ben,[[cite:k8-pebbles-museum]] a daeth y cam nesaf gan "
         "gylch o glerigwyr. Yng Ngheri, ger y Drenewydd, yn 1818, dechreuodd y Parchedig John Jenkins, Ifor Ceri, a’i gyfeillion "
         "gynllunio adfywiad, a chyfarfu’r eisteddfod daleithiol gyntaf yng Nghaerfyrddin yn 1819. Daeth Iolo Morganwg, yn "
-        "ddeg a thrigain oed, o Ferthyr, ac ar lawnt y Llwyn Iorwg (yr Ivy Bush) olrheiniodd gylch yr Orsedd ac urddo beirdd a "
+        "ddeuddeg a thrigain oed, o Ferthyr, ac ar lawnt y Llwyn Iorwg (yr Ivy Bush) olrheiniodd gylch yr Orsedd ac urddo beirdd a "
         "derwyddon, yn eu plith yr Esgob Thomas Burgess o Dyddewi. Mae Sain Ffagan yn cadw o hyd y cleddyf a ddefnyddiodd Iolo y "
         "diwrnod hwnnw. Dinbych, yn 1828, oedd yr eisteddfod gyntaf i’w galw’n Eisteddfod Genedlaethol."
         "[[cite:k8-provincial-museum]]",
