@@ -780,8 +780,8 @@ ADD["town:town-holywell"] = dict(
         "Gerald of Wales lodged a night at Basingwerk in 1188 and called it ‘Cellula de Basingwerk’, the little cell. "
         "Under Edward I it became a mitred abbey, and its abbot was summoned to five parliaments. In the reign of Henry "
         "V, Pope Martin V gave the abbey pardons and indulgences for the pilgrims who came to the well, and the house "
-        "flourished until the Dissolution, when its yearly income was reckoned at £157 15s 2d. The last pilgrim of royal "
-        "blood to visit the shrine of the saint was King James II, who came on 29 August 1686.[[cite:f13a-lewis-holywell]]",
+        "flourished until the Dissolution, when its yearly income was reckoned at £157 15s 2d. King James II "
+        "visited St Winefride’s shrine on 29 August 1687.[[cite:f13a-lewis-holywell,f25a-ku-winefride]]",
         "## Cotton, Copper and the Navy",
         "The same strong stream that had turned the monks’ corn mill drove the town into the age of machines. In its "
         "short run to the Dee it once worked eleven mills. In 1777 Mr Smalley brought cotton spinning to Holywell, with "
@@ -818,8 +818,8 @@ ADD["town:town-holywell"] = dict(
         "Letyodd Gerallt Gymro noson yn Ninas Basing yn 1188 a’i alw’n ‘Cellula de Basingwerk’, y gell fechan. Dan Edward I "
         "daeth yn abaty meitrog, a gwysiwyd ei abad i bum senedd. Yn oes Harri V rhoddodd y Pab Martin V bardynau a "
         "maddeuebau i’r abaty ar gyfer y pererinion a ddeuai i’r ffynnon, a ffynnodd y tŷ hyd y Diddymu, pan gyfrifwyd ei "
-        "incwm blynyddol yn £157 15s 2c. Y pererin olaf o waed brenhinol oedd Iago II, a ddaeth ar 29 Awst 1686.[[cite:"
-        "f13a-lewis-holywell]]",
+        "incwm blynyddol yn £157 15s 2c. Ymwelodd y Brenin Iago II â chysegrfa Gwenfrewi ar 29 Awst 1687.[[cite:"
+        "f13a-lewis-holywell,f25a-ku-winefride]]",
         "## Cotwm, copr a’r llynges",
         "Gyrrodd yr un nant gref a droesai felin ŷd y mynaich y dref i oes y peiriannau. Yn ei thaith fer i’r Ddyfrdwy bu "
         "unwaith yn gweithio un ar ddeg o felinau. Yn 1777 dygodd Mr Smalley nyddu cotwm i Dreffynnon, gyda melin fel yr un "

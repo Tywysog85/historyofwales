@@ -110,10 +110,10 @@ LONG = {
  # ---------- Monmouthshire ----------
  "town-llanover": dict(era="revival", en=[
     "Augusta won the prize at the Cardiff Eisteddfod of 1834 for an essay on the importance of keeping the Welsh language and dress, and she spent her long life working for both. She took the bardic name Gwenynen Gwent, the bee of Gwent, and gathered Welsh manuscripts, music and the tunes of the triple harp.",
-    "Her husband, Benjamin Hall, Lord Llanover, was the minister in charge of the Palace of Westminster when its great bell was hung, and Big Ben is said to be named after him. At Llanover the household of servants, tenants and harpists all spoke Welsh, and the Llanovers built a church at Abercarn where the services were to be in Welsh.",
+    "Her husband, Benjamin Hall, Lord Llanover, was the minister in charge of the Palace of Westminster when its Great Bell, Big Ben, which bears his name, was hung. At Llanover the household of servants, tenants and harpists all spoke Welsh, and the Llanovers built a church at Abercarn where the services were to be in Welsh.",
  ], cy=[
     "Enillodd Augusta’r wobr yn Eisteddfod Caerdydd 1834 am draethawd ar bwysigrwydd cadw’r iaith a’r wisg Gymreig, a threuliodd ei hoes hir yn gweithio dros y ddwy. Cymerodd yr enw barddol Gwenynen Gwent, a chasglodd lawysgrifau, cerddoriaeth a thonau’r delyn deires.",
-    "Ei gŵr, Benjamin Hall, Arglwydd Llanofer, oedd y gweinidog a oedd yn gyfrifol am Balas San Steffan pan grogwyd ei gloch fawr, a dywedir mai ar ei ôl ef yr enwyd Big Ben. Yn Llanofer siaradai’r aelwyd o weision, tenantiaid a thelynorion i gyd Gymraeg, a chododd teulu Llanofer eglwys yn Abercarn lle’r oedd y gwasanaethau i fod yn Gymraeg.",
+    "Ei gŵr, Benjamin Hall, Arglwydd Llanofer, oedd y gweinidog a oedd yn gyfrifol am Balas San Steffan pan grogwyd ei Gloch Fawr, Big Ben, sy’n dwyn ei enw. Yn Llanofer siaradai’r aelwyd o weision, tenantiaid a thelynorion i gyd Gymraeg, a chododd teulu Llanofer eglwys yn Abercarn lle’r oedd y gwasanaethau i fod yn Gymraeg.",
  ]),
  "town-trellech": dict(era="medieval", en=[
     "The three great stones lean in a field at the edge of the village, the tallest about 15 feet high, and the old name of Tryleg comes from them. The Virtuous Well, a holy spring with healing waters, lies in a field nearby, and the church of St Nicholas keeps a sundial of 1689 carved with pictures of the stones, the well and the castle mound.",

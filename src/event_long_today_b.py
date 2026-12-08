@@ -168,6 +168,12 @@ CITES = {
         note=("On Monday 21 November 2022, at the Ahmad Bin Ali Stadium in Qatar, Wales played their first World Cup match since 1958, after 64 years; Timothy Weah scored for the United States, and Gareth Bale levelled from the penalty spot with eight minutes left; the Welsh fans gave a “spine-tingling rendition” of Hen Wlad Fy Nhadau.",
               "Ddydd Llun 21 Tachwedd 2022, yn Stadiwm Ahmad Bin Ali yn Qatar, chwaraeodd Cymru eu gêm gyntaf yng Nghwpan y Byd ers 1958, wedi 64 mlynedd; sgoriodd Timothy Weah i’r Unol Daleithiau, a daeth Gareth Bale â hi’n gyfartal o’r smotyn gydag wyth munud yn weddill; canodd cefnogwyr Cymru Hen Wlad Fy Nhadau mewn ffordd a yrrai ias i lawr y cefn."),
         url="https://theweek.com/news/sport/football/958585/usa-1-wales-1-reactions-fifa-world-cup-group-b", lang="en"),
+    "rv6-gov-cfw-secondary": dict(
+        short=("Welsh Government", "Llywodraeth Cymru"), t="Written Statement: Secondary school roll-out of the Curriculum for Wales in September 2022",
+        by=("Welsh Government, 2022", "Llywodraeth Cymru, 2022"),
+        note=("Nearly half of secondary schools chose to roll out the new curriculum for Year 7 in September 2022; schools that did not start then began with Years 7 and 8 in September 2023.",
+              "Dewisodd bron i hanner yr ysgolion uwchradd gyflwyno’r cwricwlwm newydd i Flwyddyn 7 ym mis Medi 2022; dechreuodd yr ysgolion eraill gyda Blynyddoedd 7 ac 8 ym mis Medi 2023."),
+        url="https://www.gov.wales/written-statement-secondary-school-roll-out-curriculum-wales-september-2022", lang="en"),
     "tb-cfw-gov": dict(
         short=("Welsh Government", "Llywodraeth Cymru"), t="Six things you may not know about the new Curriculum for Wales",
         by=("Welsh Government, 2022", "Llywodraeth Cymru, 2022"),
@@ -251,7 +257,7 @@ LONG["Swansea lift the League Cup"] = dict(
         'west': fig('West side of the Liberty Stadium, Swansea - geograph.org.uk - 6000416.jpg', 'Jaggery', SA2, 'The west side of the Liberty Stadium', 'Ochr orllewinol Stadiwm Liberty', 1024, 813),
     },
     en=[
-        "On 24 February 2013 Swansea City beat Bradford City 5–0 at Wembley to win the League Cup, the first major honour in the club’s hundred years.[[cite:tb-swansea-itv]] It crowned the club’s centenary season, it was the widest winning margin any League Cup final had ever seen, and it was the first time that cup had gone to a club from outside England.[[cite:g17-bbc-lc-final,g39-c4-swansea]] This is the story of that afternoon, and of the long road the Swans and their people had travelled to reach it.",
+        "On 24 February 2013 Swansea City beat Bradford City 5–0 at Wembley to win the League Cup, the first major honour in the club’s hundred years.[[cite:tb-swansea-itv]] The win crowned Swansea’s centenary season. The 5–0 score was a record winning margin in a League Cup final, and Swansea became the first club from outside England to lift the trophy.[[cite:g17-bbc-lc-final,g39-c4-swansea]] This is the story of that afternoon, and of the long road the Swans and their people had travelled to reach it.",
         "|| Final | 24 February 2013, Wembley",
         "|| Score | Swansea City 5, Bradford City 0",
         "|| Manager | Michael Laudrup",
@@ -307,7 +313,7 @@ LONG["Swansea lift the League Cup"] = dict(
         "So the League Cup of 2013 crowned a long story. It ran from the citizens who met in 1912, through Allchurch’s golden age and Toshack’s climb, through the last-day escape of 2003 and the rise from the bottom to the top, to an afternoon at Wembley when a Welsh club played the finest football in the land and won by a record score.[[cite:g17-swans100,g17-bbc-lc-final]] It was only fitting that it carried the Swans back into Europe once more, and that the Jacks were there in their thousands to welcome the cup home.[[cite:f1b-swanscity-parade]]",
     ],
     cy=[
-        "Ar 24 Chwefror 2013 curodd Dinas Abertawe Ddinas Bradford 5–0 yn Wembley i ennill Cwpan y Gynghrair, anrhydedd fawr gyntaf y clwb yn ei gan mlynedd.[[cite:tb-swansea-itv]] Coronodd dymor canmlwyddiant y clwb, dyma’r fuddugoliaeth fwyaf a welwyd erioed mewn rownd derfynol Cwpan y Gynghrair, a dyma’r tro cyntaf i’r cwpan hwnnw fynd i glwb o’r tu allan i Loegr.[[cite:g17-bbc-lc-final,g39-c4-swansea]] Dyma hanes y prynhawn hwnnw, a’r ffordd hir a deithiodd yr Elyrch a’u pobl i’w gyrraedd.",
+        "Ar 24 Chwefror 2013 curodd Dinas Abertawe Ddinas Bradford 5–0 yn Wembley i ennill Cwpan y Gynghrair, anrhydedd fawr gyntaf y clwb yn ei gan mlynedd.[[cite:tb-swansea-itv]] Coronodd y fuddugoliaeth dymor canmlwyddiant Abertawe. Roedd y sgôr o 5–0 yn record am fwlch buddugoliaeth mewn rownd derfynol Cwpan y Gynghrair, a daeth Abertawe yn glwb cyntaf o’r tu allan i Loegr i godi’r tlws.[[cite:g17-bbc-lc-final,g39-c4-swansea]] Dyma hanes y prynhawn hwnnw, a’r ffordd hir a deithiodd yr Elyrch a’u pobl i’w gyrraedd.",
         "|| Rownd derfynol | 24 Chwefror 2013, Wembley",
         "|| Sgôr | Dinas Abertawe 5, Dinas Bradford 0",
         "|| Rheolwr | Michael Laudrup",
@@ -410,7 +416,7 @@ LONG["The Future Generations Act"] = dict(
         'portrait': fig('Official portrait of Sophie Howe (cropped).jpg', 'UK Government', OGL1, 'Sophie Howe, Future Generations Commissioner for Wales', 'Sophie Howe, Comisiynydd Cenedlaethau’r Dyfodol Cymru', 490, 654),
     },
     en=[
-        "In 2015 Wales became the first country in the world to pass a law in the interests of future generations.[[cite:tb-fg-commissioner]]",
+        "In 2015 Wales passed a law in the interests of future generations, the first law of its kind in the world.[[cite:tb-fg-commissioner]]",
         "|| Royal Assent | 29 April 2015",
         "|| In force | April 2016",
         "|| Goals | Seven",
@@ -424,7 +430,7 @@ LONG["The Future Generations Act"] = dict(
         "Money that would have gone on a motorway through a nature reserve went to sustainable travel instead, and the Act lies at the core of the new curriculum for schools.[[cite:tb-fg-commissioner]]",
     ],
     cy=[
-        "Yn 2015 Cymru oedd y wlad gyntaf yn y byd i basio deddf er budd cenedlaethau’r dyfodol.[[cite:tb-fg-commissioner]]",
+        "Yn 2015 pasiodd Cymru ddeddf er budd cenedlaethau’r dyfodol, y ddeddf gyntaf o’i bath yn y byd.[[cite:tb-fg-commissioner]]",
         "|| Cydsyniad Brenhinol | 29 Ebrill 2015",
         "|| Mewn grym | Ebrill 2016",
         "|| Nodau | Saith",
@@ -489,7 +495,7 @@ LONG["A million Welsh speakers"] = dict(
         "|| Daily use | From 10 to 20 per cent",
         "|| Set in law | 2025",
         "## Nearly twice as many",
-        "The plan aims for a million Welsh speakers by 2050, and for the share who speak Welsh every day to rise from 10 to 20 per cent.[[cite:tb-c2050-gov]]",
+        "The plan aims to reach a million Welsh speakers by 2050. Its second aim is to raise from 10 to 20 per cent the share of the population who speak Cymraeg every day and can speak more than just a few words of it.[[cite:tb-c2050-gov]]",
         "!! map",
         "## Schools and nursery groups",
         "Welsh-medium education is to grow from 22 per cent of each year group to 30 per cent by 2031 and 40 per cent by 2050, with 150 more nursery groups over ten years and more teachers able to teach through Welsh.[[cite:tb-c2050-gov]]",
@@ -503,7 +509,7 @@ LONG["A million Welsh speakers"] = dict(
         "|| Defnydd bob dydd | O 10 i 20 y cant",
         "|| Mewn cyfraith | 2025",
         "## Bron ddwywaith cymaint",
-        "Nod y cynllun yw miliwn o siaradwyr Cymraeg erbyn 2050, a bod cyfran y rhai sy’n siarad Cymraeg bob dydd yn codi o 10 i 20 y cant.[[cite:tb-c2050-gov]]",
+        "Nod y cynllun yw cyrraedd miliwn o siaradwyr Cymraeg erbyn 2050. Ei ail nod yw codi o 10 i 20 y cant gyfran y boblogaeth sy’n siarad Cymraeg bob dydd ac sy’n gallu siarad mwy nag ychydig eiriau o Gymraeg.[[cite:tb-c2050-gov]]",
         "!! map",
         "## Ysgolion a chylchoedd meithrin",
         "Mae addysg cyfrwng Cymraeg i dyfu o 22 y cant o bob grŵp blwyddyn i 30 y cant erbyn 2031 a 40 y cant erbyn 2050, gyda 150 yn rhagor o gylchoedd meithrin dros ddeng mlynedd a rhagor o athrawon a all ddysgu drwy’r Gymraeg.[[cite:tb-c2050-gov]]",
@@ -668,7 +674,7 @@ LONG["Votes at sixteen"] = dict(
         'barry': fig('Polling station in Barry 2024-07-04.jpg', 'Suntooooth', SA4, 'A polling station in Barry', 'Gorsaf bleidleisio yn y Barri', 2572, 3434),
     },
     en=[
-        "On Thursday 6 May 2021 sixteen and seventeen-year-olds cast their votes in Wales for the first time, and so did foreign nationals living legally in Wales.[[cite:g18-senedd-names,tx-v16-senedd,g18-senres-turnout21]]",
+        "On 6 May 2021, eligible 16- and 17-year-olds voted in a Senedd election for the first time. The Senedd and Elections (Wales) Act 2020 also extended the Senedd vote to qualifying foreign citizens who had previously been ineligible.[[cite:g18-senedd-names,tx-v16-senedd,g18-senres-turnout21]]",
         "|| Polling day | 6 May 2021",
         "|| New young voters | About 70,000",
         "|| Turnout | 46.6 per cent",
@@ -680,7 +686,7 @@ LONG["Votes at sixteen"] = dict(
         "Labour won 30 of the 60 seats, one short of a majority, and Plaid Cymru 13, and Mark Drakeford stayed on as First Minister.[[cite:g18-guardian-coop21,g17-senedd-election-2026]]",
     ],
     cy=[
-        "Ddydd Iau 6 Mai 2021 bwriodd pobl ifanc un ar bymtheg ac ail ar bymtheg oed eu pleidlais yng Nghymru am y tro cyntaf, a dinasyddion tramor sy’n byw’n gyfreithlon yng Nghymru hefyd.[[cite:g18-senedd-names,tx-v16-senedd,g18-senres-turnout21]]",
+        "Ar 6 Mai 2021 pleidleisiodd pobl ifanc 16 a 17 oed cymwys mewn etholiad i’r Senedd am y tro cyntaf. Estynnodd Deddf Senedd ac Etholiadau (Cymru) 2020 bleidlais y Senedd hefyd i ddinasyddion tramor cymwys nad oedd ganddynt hawl i bleidleisio cyn hynny.[[cite:g18-senedd-names,tx-v16-senedd,g18-senres-turnout21]]",
         "|| Diwrnod pleidleisio | 6 Mai 2021",
         "|| Pleidleiswyr ifanc newydd | Tua 70,000",
         "|| Pleidleisiodd | 46.6 y cant",
@@ -776,7 +782,7 @@ LONG["The Curriculum for Wales"] = dict(
         'evanjames': fig('Northern side of Ysgol Gynradd Gymraeg Evan James, Pontypridd - geograph.org.uk - 3442888.jpg', 'Jaggery', SA2, 'Ysgol Gynradd Gymraeg Evan James, Pontypridd', 'Ysgol Gynradd Gymraeg Evan James, Pontypridd', 800, 583),
     },
     en=[
-        "From September 2022 every primary school in Wales, and secondary schools from Year 7, began to teach the new Curriculum for Wales.[[cite:tb-cfw-gov]]",
+        "The Curriculum for Wales began in maintained primary schools in September 2022. Nearly half of secondary schools also adopted it for Year 7 that September. In September 2023, it became compulsory for Years 7 and 8 in all maintained secondary schools.[[cite:tb-cfw-gov,rv6-gov-cfw-secondary]]",
         "|| Began | September 2022",
         "|| Areas of Learning | Six",
         "|| Purposes | Four",
@@ -789,7 +795,7 @@ LONG["The Curriculum for Wales"] = dict(
         "Learning the history of Wales is mandatory, as are the stories of Black, Asian and minority ethnic people, and the Well-being of Future Generations Act is at its heart.[[cite:tb-cfw-gov]][[cite:tb-fg-commissioner]]",
     ],
     cy=[
-        "O fis Medi 2022 dechreuodd pob ysgol gynradd yng Nghymru, ac ysgolion uwchradd o Flwyddyn 7, ddysgu’r Cwricwlwm i Gymru newydd.[[cite:tb-cfw-gov]]",
+        "Dechreuodd y Cwricwlwm i Gymru yn ysgolion cynradd a gynhelir ym mis Medi 2022. Fe’i mabwysiadwyd hefyd i Flwyddyn 7 gan bron i hanner yr ysgolion uwchradd y mis Medi hwnnw. Ym mis Medi 2023 daeth yn orfodol i Flynyddoedd 7 ac 8 ym mhob ysgol uwchradd a gynhelir.[[cite:tb-cfw-gov,rv6-gov-cfw-secondary]]",
         "|| Dechreuodd | Medi 2022",
         "|| Meysydd Dysgu | Chwech",
         "|| Dibenion | Pedwar",
@@ -893,7 +899,7 @@ LONG["A bigger Senedd"] = dict(
         "Members are now chosen by closed-list proportional representation, in sixteen constituencies that each elect six.[[cite:g18-senedd-blog-voting,g18-senedd-changes]]",
         "!! gallery",
         "## More voters",
-        "About 51.7 per cent of voters took part, against 46.6 per cent in 2021.[[cite:g18-senres-election2026,g18-senres-turnout21]]",
+        "Turnout was 51.7 per cent, against 46.6 per cent in 2021.[[cite:g18-senres-election2026,g18-senres-turnout21]]",
     ],
     cy=[
         "Ar 7 Mai 2026 etholodd Cymru 96 o aelodau i’r Senedd, lle bu 60 o’r blaen.[[cite:g18-senres-election2026,g18-senedd-changes]]",
@@ -905,7 +911,7 @@ LONG["A bigger Senedd"] = dict(
         "Bellach dewisir yr aelodau drwy gynrychiolaeth gyfrannol rhestr gaeedig, mewn un ar bymtheg o etholaethau sydd bob un yn ethol chwech.[[cite:g18-senedd-blog-voting,g18-senedd-changes]]",
         "!! gallery",
         "## Rhagor yn pleidleisio",
-        "Pleidleisiodd tua 51.7 y cant, o’i gymharu â 46.6 y cant yn 2021.[[cite:g18-senres-election2026,g18-senres-turnout21]]",
+        "Pleidleisiodd 51.7 y cant o’r etholwyr, o’i gymharu â 46.6 y cant yn 2021.[[cite:g18-senres-election2026,g18-senres-turnout21]]",
     ],
     refs=[SENEDD_SITE, WALES_SAYS_YES],
 )

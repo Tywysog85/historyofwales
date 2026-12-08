@@ -1112,8 +1112,8 @@ ADD["event:Gresford"] = dict(
         "whole and fine old stained glass in its windows.[[cite:f10c-lewis-gresford]]",
         'The name of the village is older than any of this. Gresford means the ‘grass ford’, probably a crossing of the Alyn just below the church; it was written Gretford in 1086 and Gresford in 1273. Domesday Book records the manor with a church and a priest, and the list of the rectors of Gresford goes back to 1284.[[cite:g24-cpat-gresford]]',
         'Round the church the village kept its old buildings. Strode House, north of the churchyard, was built in 1725 as a school with almshouses, below the churchyard was a holy well, All Saints Well, and the base of a medieval cross still stands where two roads meet. In the parish too stood great houses: Gresford Lodge, designed by Sir Jeffry Wyatville, Gwersyllt Park, and Trevalyn Hall, the old home of the Trevors.[[cite:g24-cpat-gresford,f10c-lewis-gresford]]',
-        "It is in that church, in the St Catherine’s or Trevor chapel, that the memorial book and fresco to the 266 "
-        "miners now rest, and its famous bells are counted among the Seven Wonders of Wales.[[cite:g24-nct-gresford]] "
+        "It is in that church, in the St Catherine’s or Trevor chapel, that the memorial book and fresco commemorating the 266 "
+        "people who died in the disaster now rest, and its famous bells are counted among the Seven Wonders of Wales.[[cite:g24-nct-gresford]] "
         "Every year on 22 September the people of Wrexham gather at the Miners’ Wheel memorial in Bluebell Lane, Pandy, "
         "to remember the men and boys who still lie beneath the ground.[[cite:f10c-wxm-gresford]]",
     ],
@@ -1149,7 +1149,7 @@ ADD["event:Gresford"] = dict(
         "lliw braf yn ei ffenestri.[[cite:f10c-lewis-gresford]]",
         'Mae enw’r pentref yn hŷn na dim o hyn. Ystyr Gresffordd yw’r ‘rhyd wair’, croesfan dros Alun ychydig islaw’r eglwys yn ôl pob tebyg; fe’i hysgrifennwyd yn Gretford yn 1086 ac yn Gresford yn 1273. Mae Llyfr Domesday yn cofnodi’r faenor gydag eglwys ac offeiriad, ac mae rhestr rheithorion Gresffordd yn mynd yn ôl i 1284.[[cite:g24-cpat-gresford]]',
         'O gwmpas yr eglwys cadwodd y pentref ei hen adeiladau. Codwyd Tŷ Strode, i’r gogledd o’r fynwent, yn 1725 yn ysgol ac elusendai, islaw’r fynwent roedd ffynnon sanctaidd, Ffynnon yr Holl Saint, ac mae bôn croes ganoloesol yn sefyll o hyd lle mae dwy ffordd yn cwrdd. Yn y plwyf hefyd safai tai mawr: Gresford Lodge, a gynlluniwyd gan Syr Jeffry Wyatville, Parc Gwersyllt, a Neuadd Trefalun, hen gartref y Treforiaid.[[cite:g24-cpat-gresford,f10c-lewis-gresford]]',
-        "Yn yr eglwys honno, yng nghapel Catrin neu gapel Trefor, y mae’r llyfr coffa a’r ffresgo i’r 266 o lowyr heddiw, "
+        "Yn yr eglwys honno, yng nghapel Catrin neu gapel Trefor, y mae’r llyfr coffa a’r ffresgo sy’n coffáu’r 266 o bobl a fu farw yn y trychineb heddiw, "
         "a chyfrifir ei chlychau enwog ymhlith Saith Rhyfeddod Cymru.[[cite:g24-nct-gresford]] Bob blwyddyn ar 22 Medi daw "
         "pobl Wrecsam ynghyd wrth gofeb Olwyn y Glowyr yn Bluebell Lane, Pandy, i gofio’r dynion a’r bechgyn sy’n gorwedd "
         "dan y ddaear o hyd.[[cite:f10c-wxm-gresford]]",

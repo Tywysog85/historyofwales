@@ -247,7 +247,7 @@ DOCS += [
    "Kept at the Smithsonian in Washington for most of a century, it came home to Wales in 2023", "Wedi’i chadw yn y Smithsonian yn Washington am y rhan fwyaf o ganrif, daeth adref i Gymru yn 2023",
    ["topic-women.html"], "modern"),
  D("courts-1942", 1942, "1942", "1942", "The Welsh Courts Act", "Deddf Llysoedd Cymru",
-   "Passed after a national petition for the Welsh language signed by about a quarter of a million people.", "Fe’i pasiwyd wedi deiseb genedlaethol dros y Gymraeg a lofnodwyd gan tua chwarter miliwn o bobl.",
+   "Passed after a national petition for the Welsh language signed by about 365,000 people.", "Fe’i pasiwyd wedi deiseb genedlaethol dros y Gymraeg a lofnodwyd gan tua 365,000 o bobl.",
    ("short", "It lets anyone in a court in Wales speak Welsh if they would otherwise be at a disadvantage, with interpreters paid for by the state, and sets aside the rule of 1536 that the courts must be held in English.",
     "Mae’n caniatáu i unrhyw un mewn llys yng Nghymru siarad Cymraeg os byddai fel arall dan anfantais, gyda chyfieithwyr wedi’u talu gan y wladwriaeth, ac yn rhoi o’r neilltu reol 1536 bod rhaid cynnal y llysoedd yn Saesneg."),
    "The first step back for Welsh in public life after four hundred years.", "Y cam cyntaf yn ôl i’r Gymraeg mewn bywyd cyhoeddus wedi pedwar can mlynedd.",

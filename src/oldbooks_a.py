@@ -199,7 +199,7 @@ PAGES["black"] = dict(people=["myrddin", "taliesin", "arthur", "cynddelw", "john
   "Here too are the dialogue of Gwyddno Garanhir and Gwyn ap Nudd, lord of the Otherworld, the verses of the drowning of Cantre’r Gwaelod, poems of praise to the princes, among them the elegy for Madog ap Maredudd of Powys, and a small group of triads on the horses of the heroes.",
   "!! dormarch",
   "## From Carmarthen to Aberystwyth",
-  "The book was found by Sir John Price of Brecon, the scholar who printed the first Welsh book, when he was searching the monasteries closed by Henry VIII. It was with the treasurer of St Davids, and it was said to have come from the priory at Carmarthen. William Salesbury, translator of the New Testament, wrote a note on one of its pages. In the seventeenth century it came to Robert Vaughan’s great library at Hengwrt, near Dolgellau, and from there it went to Peniarth, where it was numbered Peniarth 1, the first of all. Sir John Williams bought the collection in 1904 for the new National Library of Wales, where it is kept today.",
+  "The book was found by Sir John Price of Brecon, the scholar who published the first Welsh book, when he was searching the monasteries closed by Henry VIII. It was with the treasurer of St Davids, and it was said to have come from the priory at Carmarthen. William Salesbury, translator of the New Testament, wrote a note on one of its pages. In the seventeenth century it came to Robert Vaughan’s great library at Hengwrt, near Dolgellau, and from there it went to Peniarth, where it was numbered Peniarth 1, the first of all. Sir John Williams bought the collection in 1904 for the new National Library of Wales, where it is kept today.",
  ],
  pCy=[
   "|| Ysgrifennwyd | tua 1250, gan un copïydd dros flynyddoedd lawer",
@@ -213,7 +213,7 @@ PAGES["black"] = dict(people=["myrddin", "taliesin", "arthur", "cynddelw", "john
   "Yma hefyd mae ymddiddan Gwyddno Garanhir a Gwyn ap Nudd, arglwydd Annwn, penillion boddi Cantre’r Gwaelod, cerddi mawl i’r tywysogion, yn eu plith y farwnad i Fadog ap Maredudd o Bowys, a grŵp bach o drioedd am feirch yr arwyr.",
   "!! dormarch",
   "## O Gaerfyrddin i Aberystwyth",
-  "Cafwyd y llyfr gan Syr John Prys o Aberhonddu, yr ysgolhaig a argraffodd y llyfr Cymraeg cyntaf, pan oedd yn chwilio’r mynachlogydd a gaewyd gan Harri VIII. Roedd gyda thrysorydd Tyddewi, a dywedid iddo ddod o’r priordy yng Nghaerfyrddin. Ysgrifennodd William Salesbury, cyfieithydd y Testament Newydd, nodyn ar un o’i dudalennau. Yn yr ail ganrif ar bymtheg daeth i lyfrgell fawr Robert Vaughan yn yr Hengwrt, ger Dolgellau, ac oddi yno aeth i Beniarth, lle cafodd y rhif Peniarth 1, y cyntaf oll. Prynodd Syr John Williams y casgliad yn 1904 i’r Llyfrgell Genedlaethol newydd, lle’i cedwir heddiw.",
+  "Cafwyd y llyfr gan Syr John Prys o Aberhonddu, yr ysgolhaig a gyhoeddodd y llyfr Cymraeg cyntaf, pan oedd yn chwilio’r mynachlogydd a gaewyd gan Harri VIII. Roedd gyda thrysorydd Tyddewi, a dywedid iddo ddod o’r priordy yng Nghaerfyrddin. Ysgrifennodd William Salesbury, cyfieithydd y Testament Newydd, nodyn ar un o’i dudalennau. Yn yr ail ganrif ar bymtheg daeth i lyfrgell fawr Robert Vaughan yn yr Hengwrt, ger Dolgellau, ac oddi yno aeth i Beniarth, lle cafodd y rhif Peniarth 1, y cyntaf oll. Prynodd Syr John Williams y casgliad yn 1904 i’r Llyfrgell Genedlaethol newydd, lle’i cedwir heddiw.",
  ])
 
 PAGES["aneirin"] = dict(people=["aneirin", "carnhuanawc", "ifor-williams"],

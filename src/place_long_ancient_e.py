@@ -173,7 +173,7 @@ LONG["druids-circle-penmaenmawr"] = dict(
 # ======================================================================================================
 LONG["harolds-stones-trellech"] = dict(
     en=[
-        "At the edge of the village of Trellech, in the hills between the Wye and the Usk, three great stones stand in a row, each leaning its own way. They are Harold’s Stones, and the village may take its very name from them: Tryleg, the place of the three stones.[[cite:d4s-coflein-harold,d4s-cadw-harold,g82-bbc-trellech]]",
+        "At the edge of the village of Trellech, in the hills between the Wye and the Usk, three great stones stand in a row, each leaning its own way. They are Harold’s Stones, and the village takes its very name from them: Tryleg, the place of the three stones.[[cite:d4s-coflein-harold,d4s-cadw-harold,g82-bbc-trellech]]",
         "|| Kind | A row of three standing stones[[cite:d4s-cadw-harold]]",
         "|| Built | Later New Stone Age or early Bronze Age[[cite:d4s-coflein-harold,d4s-cadw-harold]]",
         "|| Stone | Local brown conglomerate, called puddingstone[[cite:d4s-coflein-harold,d4s-cadw-harold]]",
@@ -214,7 +214,7 @@ LONG["harolds-stones-trellech"] = dict(
         "## The Name of Harold",
         "The stones carry the name of Harold, and Gwent has good reason to remember a Harold. In 1065 Earl Harold led an army into Nether Gwent and ordered a hunting hall built at Portskewett, near the Severn, filled with food and drink for a summer visit by King Edward.[[cite:psk-asc-1065,psk-lloyd2-1065]]",
         "He did not enjoy it for long. On 24 August, while the builders were still at work, Caradog ap Gruffudd came down suddenly from the hills, fell on the workmen and their guards, and carried off everything that had been got ready for the royal household. No vengeance was ever taken.[[cite:psk-asc-1065,psk-lloyd2-1065]]",
-        "Whatever the reason the stones came to bear his name, they long outlasted Harold’s summer in Gwent, and they still stand where the people of the Bronze Age set them.[[cite:d4s-cadw-harold,psk-lloyd2-1065]]",
+        "Whatever the reason the stones came to bear his name, they long outlasted Harold’s summer in Gwent, and they still stand where they were set more than 4,000 years ago.[[cite:d4s-cadw-harold,psk-lloyd2-1065]]",
         "## Visiting Harold’s Stones",
         "The stones stand in a field at the edge of Trellech, close beside the road. They are a scheduled monument, protected by law.[[cite:d4s-coflein-harold,d4s-cadw-harold]]",
         "Please look at them from the road or the field edge, leave them as you find them, and then go into St Nicholas’s Church to see them again on Lady Probert’s Sundial.[[cite:d4s-coflein-harold]]",
@@ -227,7 +227,7 @@ LONG["harolds-stones-trellech"] = dict(
         "-> story-stones.html | The standing stones of Wales",
     ],
     cy=[
-        "Ar gyrion pentref Tryleg, yn y bryniau rhwng Gwy a Wysg, saif tri maen mawr mewn rhes, pob un yn gwyro ei ffordd ei hun. Cerrig Harold ydynt, ac efallai fod y pentref yn cael ei enw ei hun ohonynt: Tryleg, lle’r tair llech.[[cite:d4s-coflein-harold,d4s-cadw-harold,g82-bbc-trellech]]",
+        "Ar gyrion pentref Tryleg, yn y bryniau rhwng Gwy a Wysg, saif tri maen mawr mewn rhes, pob un yn gwyro ei ffordd ei hun. Cerrig Harold ydynt, ac mae’r pentref yn cael ei enw ei hun ohonynt: Tryleg, lle’r tair llech.[[cite:d4s-coflein-harold,d4s-cadw-harold,g82-bbc-trellech]]",
         "|| Math | Rhes o dri maen hir[[cite:d4s-cadw-harold]]",
         "|| Codwyd | Diwedd Oes Newydd y Cerrig neu ddechrau’r Oes Efydd[[cite:d4s-coflein-harold,d4s-cadw-harold]]",
         "|| Carreg | Clymfaen brown lleol, a elwir carreg bwdin[[cite:d4s-coflein-harold,d4s-cadw-harold]]",
@@ -268,7 +268,7 @@ LONG["harolds-stones-trellech"] = dict(
         "## Enw Harold",
         "Mae’r meini’n dwyn enw Harold, ac mae gan Went reswm da i gofio Harold. Yn 1065 arweiniodd yr Iarll Harold fyddin i Went Is Coed a gorchymyn codi neuadd hela ym Mhorthsgiwed, ger Hafren, yn llawn bwyd a diod ar gyfer ymweliad haf gan y Brenin Edward.[[cite:psk-asc-1065,psk-lloyd2-1065]]",
         "Ni chafodd ei mwynhau’n hir. Ar 24 Awst, tra oedd yr adeiladwyr wrth eu gwaith o hyd, daeth Caradog ap Gruffudd i lawr yn sydyn o’r bryniau, ymosod ar y gweithwyr a’u gwarchodwyr, a chario popeth a baratowyd ar gyfer y llys brenhinol. Ni chymerwyd dial byth.[[cite:psk-asc-1065,psk-lloyd2-1065]]",
-        "Beth bynnag y rheswm i’r meini ddwyn ei enw, maent wedi para ymhell wedi haf Harold yng Ngwent, ac maent yn dal i sefyll lle gosododd pobl yr Oes Efydd hwy.[[cite:d4s-cadw-harold,psk-lloyd2-1065]]",
+        "Beth bynnag y rheswm i’r meini ddwyn ei enw, maent wedi para ymhell wedi haf Harold yng Ngwent, ac maent yn dal i sefyll lle y’u gosodwyd dros 4,000 o flynyddoedd yn ôl.[[cite:d4s-cadw-harold,psk-lloyd2-1065]]",
         "## Ymweld â Cherrig Harold",
         "Saif y meini mewn cae ar gyrion Tryleg, yn agos at y ffordd. Maent yn heneb gofrestredig, wedi’i gwarchod gan y gyfraith.[[cite:d4s-coflein-harold,d4s-cadw-harold]]",
         "Edrychwch arnynt o’r ffordd neu ymyl y cae, gadewch hwy fel y cawsoch hwy, ac yna ewch i Eglwys Sant Nicolas i’w gweld eto ar Ddeial Haul yr Arglwyddes Probert.[[cite:d4s-coflein-harold]]",

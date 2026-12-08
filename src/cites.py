@@ -303,6 +303,12 @@ S = {
         note=("His Cronica Walliae, finished in 1559 with material of his own added, the basis of Powel’s Historie of Cambria of 1584.",
               "Ei Cronica Walliae, a orffennwyd yn 1559 gyda deunydd o’i waith ei hun wedi’i ychwanegu, sail Historie of Cambria Powel yn 1584."),
         url="https://biography.wales/article/s12-LLWY-HUM-1527", url_cy="https://bywgraffiadur.cymru/article/s12-LLWY-HUM-1527"),
+    "dwb-llwyd-empire": dict(
+        short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
+        t="Llwyd, Humphrey (c. 1527–1568), antiquary and map-maker", by=("Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+        note=("Llwyd’s Commentarioli Britannicae descriptionis fragmentum (Cologne, 1572) was published in English by Thomas Twyne as The breviary of Britayne (1573); Llwyd is now credited with inventing the term British Empire.",
+              "Cyhoeddwyd Commentarioli Britannicae descriptionis fragmentum Llwyd (Cwlen, 1572) yn Saesneg gan Thomas Twyne fel The breviary of Britayne (1573); mae Llwyd bellach yn cael y clod am ddyfeisio’r term British Empire."),
+        url="https://biography.wales/article/s12-LLWY-HUM-1527", url_cy="https://bywgraffiadur.cymru/article/s12-LLWY-HUM-1527"),
     "richmond-dee": dict(
         short=("Richmond upon Thames local history", "Hanes lleol Richmond upon Thames"),
         t="Elizabeth I and Dr John Dee", by=("London Borough of Richmond upon Thames, Local Studies", "Bwrdeistref Richmond upon Thames, Astudiaethau Lleol"),

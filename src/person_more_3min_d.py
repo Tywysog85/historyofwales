@@ -376,11 +376,11 @@ CITES["p3d-bbc-czj"] = dict(short=("BBC News, 2003", "BBC News, 2003"),
 ADD["charlotte-church"] = dict(en=[
     "## A voice for Wales",
     "Like Aled Jones, Bryn Terfel and Katherine Jenkins, she sang for the crowds at Wales rugby matches, and in 2005 she sang with Dame Shirley Bassey and Katherine Jenkins at the Royal Variety Performance, held that year in the Wales Millennium Centre in Cardiff.[[cite:p3d-bbc-kjnk]]",
-    "She gave her time to good causes too. With Catherine Zeta Jones and the cricketer Ian Botham she walked the final leg of a fundraising walk around Wales for a children’s hospital.[[cite:p3d-bbc-czj]]",
+    "She gave her time to good causes too. With Catherine Zeta-Jones and the cricketer Ian Botham she walked the final leg of a fundraising walk around Wales for a children’s hospital.[[cite:p3d-bbc-czj]]",
 ], cy=[
     "## Llais dros Gymru",
     "Fel Aled Jones, Bryn Terfel a Katherine Jenkins, canodd i’r torfeydd mewn gemau rygbi Cymru, ac yn 2005 canodd gyda’r Fonesig Shirley Bassey a Katherine Jenkins yn y Royal Variety Performance, a gynhaliwyd y flwyddyn honno yng Nghanolfan Mileniwm Cymru yng Nghaerdydd.[[cite:p3d-bbc-kjnk]]",
-    "Rhoddodd o’i hamser i achosion da hefyd. Gyda Catherine Zeta Jones a’r cricedwr Ian Botham cerddodd gymal olaf taith gerdded o amgylch Cymru i godi arian i ysbyty plant.[[cite:p3d-bbc-czj]]",
+    "Rhoddodd o’i hamser i achosion da hefyd. Gyda Catherine Zeta-Jones a’r cricedwr Ian Botham cerddodd gymal olaf taith gerdded o amgylch Cymru i godi arian i ysbyty plant.[[cite:p3d-bbc-czj]]",
 ])
 
 # ---------------------------------------------------------------- Clive Sullivan

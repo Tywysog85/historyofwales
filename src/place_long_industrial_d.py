@@ -39,7 +39,7 @@ CITES["dv-mywelshpool-graves"] = src("MyWelshpool", "MyWelshpool", "New memorial
 CITES["dv-evt-lost"] = src("Elan Valley Trust", "Ymddiriedolaeth Cwm Elan", "The Lost Valleys",
     "Elan Valley Trust", "Ymddiriedolaeth Cwm Elan",
     "Forty-four properties were lost to the dams, among them eighteen farms, a school and a church, which the Corporation replaced with Nantgwyllt Church; Cwm Elan house, bought by Thomas Grove in 1792, where his cousin the poet Shelley stayed in 1811, lies under the Garreg Ddu reservoir, and Nantgwyllt house, which Shelley tried to take as a home with his wife Harriet in 1812, under Caban Coch.",
-    "Collwyd pedwar ar ddeg a deugain o eiddo i’r argaeau, yn eu plith deunaw fferm, ysgol ac eglwys, a gododd y Gorfforaeth Eglwys Nantgwyllt yn ei lle; mae tŷ Cwm Elan, a brynwyd gan Thomas Grove yn 1792, lle bu ei gefnder y bardd Shelley yn aros yn 1811, dan gronfa Garreg Ddu, a thŷ Nantgwyllt, y ceisiodd Shelley ei gael yn gartref gyda’i wraig Harriet yn 1812, dan Gaban Coch.",
+    "Collwyd pedwar a deugain o eiddo i’r argaeau, yn eu plith deunaw fferm, ysgol ac eglwys, a gododd y Gorfforaeth Eglwys Nantgwyllt yn ei lle; mae tŷ Cwm Elan, a brynwyd gan Thomas Grove yn 1792, lle bu ei gefnder y bardd Shelley yn aros yn 1811, dan gronfa Garreg Ddu, a thŷ Nantgwyllt, y ceisiodd Shelley ei gael yn gartref gyda’i wraig Harriet yn 1812, dan Gaban Coch.",
     url="https://www.elanvalley.org.uk/discover/reservoirs-dams/lost-valleys")
 CITES["dv-evt-building"] = src("Elan Valley Trust", "Ymddiriedolaeth Cwm Elan", "Building of the Dams",
     "Elan Valley Trust", "Ymddiriedolaeth Cwm Elan",
@@ -192,7 +192,7 @@ LONG["elan"] = dict(
         "|| Traphont ddŵr | tua 73 milltir i Frankley, Birmingham[[cite:dv-pcw-elan]]",
         "|| Argae Claerwen | agorwyd 23 Hydref 1952 gan y Frenhines Elizabeth II[[cite:dv-evt-building]]",
         "## Y cymoedd coll",
-        "Cyn yr argaeau, roedd Elan a’i gymydog Claerwen yn gymoedd tawel o ffermydd defaid, lle’r oedd tua chant o bobl yn byw. Bu’n rhaid i bob un ohonynt fynd, a dim ond y rhai a oedd yn berchen ar dir a gafodd dâl amdano.[[cite:dv-pcw-elan]] Mae Ymddiriedolaeth Cwm Elan yn cyfrif pedwar ar ddeg a deugain o eiddo a gollwyd dan y dŵr, yn eu plith deunaw fferm, ysgol a’r eglwys fach a wasanaethai’r ddau gwm. Cododd Birmingham eglwys newydd, Eglwys Nantgwyllt, ar y llethr uwchben.[[cite:dv-evt-lost]]",
+        "Cyn yr argaeau, roedd Elan a’i gymydog Claerwen yn gymoedd tawel o ffermydd defaid, lle’r oedd tua chant o bobl yn byw. Bu’n rhaid i bob un ohonynt fynd, a dim ond y rhai a oedd yn berchen ar dir a gafodd dâl amdano.[[cite:dv-pcw-elan]] Mae Ymddiriedolaeth Cwm Elan yn cyfrif pedwar a deugain o eiddo a gollwyd dan y dŵr, yn eu plith deunaw fferm, ysgol a’r eglwys fach a wasanaethai’r ddau gwm. Cododd Birmingham eglwys newydd, Eglwys Nantgwyllt, ar y llethr uwchben.[[cite:dv-evt-lost]]",
         "## Shelley yng Nghwm Elan",
         "Aeth dau dŷ hardd dan y dŵr hefyd. Prynwyd tŷ Cwm Elan yn 1792 gan Thomas Grove, ac yn 1811 bu’r bardd ifanc Percy Bysshe Shelley, ei gefnder, yn aros yno. Yn 1812 ceisiodd Shelley gael tŷ Nantgwyllt yn gartref iddo ef a’i wraig Harriet. Mae Cwm Elan bellach dan gronfa Garreg Ddu, a Nantgwyllt dan Gaban Coch.[[cite:dv-evt-lost]]",
         "## Codi’r argaeau",

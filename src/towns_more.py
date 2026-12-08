@@ -42,8 +42,8 @@ ADD = {
     "A small borough chartered by Edward I in 1290. The great eisteddfodau of 1523 and 1568 met here to set the rules and grades of the bards.",
     "Bwrdeistref fach a gafodd siarter gan Edward I yn 1290. Cyfarfu eisteddfodau mawr 1523 a 1568 yma i osod rheolau a graddau’r beirdd.", [], (53.2500, -3.3080)),
   T("Caergwrle", "Caergwrle", "the fort of Gwrle, an old name not yet explained", "caer Gwrle, hen enw nas eglurwyd eto",
-    "Dafydd ap Gruffudd built the castle on the hill above the village after 1277. The Caergwrle bowl, a Bronze Age boat of shale, tin and gold, was found here in 1823.",
-    "Cododd Dafydd ap Gruffudd y castell ar y bryn uwchben y pentref wedi 1277. Darganfuwyd powlen Caergwrle, cwch o Oes yr Efydd o siâl, tun ac aur, yma yn 1823.", ["person-dafydd-ap-gruffudd.html"], (53.1100, -3.0380)),
+    "Dafydd ap Gruffudd built the castle on the hill above the village after 1277. The Caergwrle Bowl, a Bronze Age vessel of shale, tin and gold decorated to look like a boat, was found here in 1823.",
+    "Cododd Dafydd ap Gruffudd y castell ar y bryn uwchben y pentref wedi 1277. Darganfuwyd Powlen Caergwrle, llestr o Oes yr Efydd o siâl, tun ac aur wedi’i addurno i edrych fel cwch, yma yn 1823.", ["person-dafydd-ap-gruffudd.html"], (53.1100, -3.0380)),
  ],
  "Wrexham": [
   T("Ruabon", "Rhiwabon", "Mabon’s hill (rhiw + Mabon)", "rhiw Mabon",
@@ -81,8 +81,8 @@ ADD = {
  ],
  "Ceredigion": [
   T("Llandysul", "Llandysul", "church of Saint Tysul", "llan Tysul",
-    "A wool town on the Teifi, and since 1892 the home of Gwasg Gomer, one of the great publishers of Welsh books.",
-    "Tref wlân ar lan Teifi, ac ers 1892 cartref Gwasg Gomer, un o gyhoeddwyr mawr llyfrau Cymraeg.", [], (52.0410, -4.3090)),
+    "A wool town on the Teifi and the home of Gwasg Gomer since 1892. Once a major publisher of Welsh books, Gomer now specialises in printing and binding.",
+    "Tref wlân ar lan Teifi, a chartref Gwasg Gomer ers 1892. Bu Gomer yn un o gyhoeddwyr mawr llyfrau Cymraeg, ac erbyn hyn mae’n arbenigo mewn argraffu a rhwymo llyfrau.", [], (52.0410, -4.3090)),
  ],
  "Pembrokeshire": [
   T("Pembroke Dock", "Doc Penfro", "the dock by Pembroke", "y doc ger Penfro",
@@ -100,8 +100,8 @@ ADD = {
  ],
  "Carmarthenshire": [
   T("Newcastle Emlyn", "Castellnewydd Emlyn", "the new castle in Emlyn, an old cantref", "y castell newydd yn Emlyn, hen gantref",
-    "Maredudd ap Rhys built the castle about 1240. The first printing press in Wales was set up by Isaac Carter at Atpar, across the bridge, in 1718.",
-    "Cododd Maredudd ap Rhys y castell tua 1240. Sefydlwyd y wasg argraffu gyntaf yng Nghymru gan Isaac Carter yn Atpar, dros y bont, yn 1718.", ["person-isaac-carter.html"], (52.0390, -4.4650)),
+    "Maredudd ap Rhys built the castle about 1240. The first permanent printing press in Wales was set up by Isaac Carter at Atpar, across the bridge, in 1718.",
+    "Cododd Maredudd ap Rhys y castell tua 1240. Sefydlwyd y wasg argraffu barhaol gyntaf yng Nghymru gan Isaac Carter yn Atpar, dros y bont, yn 1718.", ["person-isaac-carter.html"], (52.0390, -4.4650)),
   T("St Clears", "Sanclêr", "named after Saint Clarus", "ar ôl Sant Clarus",
     "A Norman castle mound and priory stand by the river Taf. The Rebecca riots broke out again at the tollgates here in 1842.",
     "Saif twmpath castell a phriordy Normanaidd ger afon Taf. Torrodd helyntion Beca allan eto wrth y tollbyrth yma yn 1842.", ["a-z.html#az-rebecca-riots"], (51.8180, -4.4990)),

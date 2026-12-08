@@ -68,7 +68,7 @@ CITES["ps-patrick-cy"] = src("Wicipedia", "Wicipedia", "Sant Padrig", "Welsh Wik
 
 LONG["patrick"] = dict(
     en=[
-        'Patrick, Padrig in Welsh, the apostle of Ireland, was a Briton. He was born into a Christian family of the island, carried off to Ireland as a slave at sixteen, and went back of his own free will to bring the faith to the people who had enslaved him. Welsh tradition holds that he was born at Banwen, in Neath Port Talbot, and the Life of Saint David records that he walked in Ceredigion and Dyfed and sailed for Ireland from Porth Mawr below St Davids.[[cite:g38-confessio,g28-bg-patrick,g38-bbc-banwen,tp3-rhyg-patrick]]',
+        'Patrick, Padrig in Welsh, the apostle of Ireland, was a Briton. He was born into a Christian family of the island, carried off to Ireland as a slave at sixteen, and went back of his own free will to preach Christianity in the country where he had been enslaved. Welsh tradition holds that he was born at Banwen, in Neath Port Talbot, and the Life of Saint David records that he walked in Ceredigion and Dyfed and sailed for Ireland from Porth Mawr below St Davids.[[cite:g38-confessio,g28-bg-patrick,g38-bbc-banwen,tp3-rhyg-patrick]]',
         '|| When | The fifth century; died on 17 March, in 461 or 493',
         '|| Born | Bannavem Taburniae: by Welsh tradition, Banwen',
         '|| Father | Calpurnius, a town councillor and deacon',
@@ -112,7 +112,7 @@ LONG["patrick"] = dict(
         'Patrick died on 17 March, in 461 by the reckoning Wade-Evans followed, or 493 by another, and the day is kept in his honour all over the world. His Confessio ends: ‘This is my confession before I die.’ Ireland keeps his day on the seventeenth of March; Wales keeps Dewi’s on the first. In Rhygyfarch’s telling, the apostle of Ireland stood in Glyn Rhosyn and gave the valley up for the patron saint of Wales, then sailed west to the land that was waiting for him. Ireland’s saint was a son of Britain, and Wales has every reason to call him one of her own.[[cite:tp3-wade-patnote,g38-ce-patrick,tp3-confessio-more,tp3-rhyg-patrick]]',
     ],
     cy=[
-        'Brython oedd Padrig, apostol Iwerddon. Fe’i ganed i deulu Cristnogol o’r ynys, ei gipio i Iwerddon yn gaethwas yn un ar bymtheg oed, ac aeth yn ôl o’i wirfodd i ddwyn y ffydd i’r bobl a’i caethiwodd. Mae traddodiad Cymru’n dal iddo gael ei eni ym Manwen, yng Nghastell-nedd Port Talbot, ac mae Buchedd Dewi Sant yn adrodd iddo gerdded yng Ngheredigion a Dyfed a hwylio am Iwerddon o Borth Mawr islaw Tyddewi.[[cite:g38-confessio,g28-bg-patrick,g38-bbc-banwen,tp3-rhyg-patrick]]',
+        'Brython oedd Padrig, apostol Iwerddon. Fe’i ganed i deulu Cristnogol o’r ynys, ei gipio i Iwerddon yn gaethwas yn un ar bymtheg oed, ac aeth yn ôl o’i wirfodd i bregethu Cristnogaeth yn y wlad lle bu’n gaethwas. Mae traddodiad Cymru’n dal iddo gael ei eni ym Manwen, yng Nghastell-nedd Port Talbot, ac mae Buchedd Dewi Sant yn adrodd iddo gerdded yng Ngheredigion a Dyfed a hwylio am Iwerddon o Borth Mawr islaw Tyddewi.[[cite:g38-confessio,g28-bg-patrick,g38-bbc-banwen,tp3-rhyg-patrick]]',
         '|| Pryd | Y bumed ganrif; bu farw ar 17 Mawrth, yn 461 neu 493',
         '|| Ganed | Bannavem Taburniae: yn ôl traddodiad Cymru, Banwen',
         '|| Tad | Calpurnius, cynghorydd tref a diacon',

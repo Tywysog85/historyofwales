@@ -513,7 +513,7 @@ ADD["event:A Welsh prime minister"] = dict(
 ADD["event:A million Welsh speakers"] = dict(
     en=[
         "## Where the Count Began",
-        "The target of a million has a long story behind it, and the census tells it. The census of 1891 asked whether each person ‘speaks Welsh only, or both Welsh and English’.[[cite:k8-census1891-vob]] It showed that 54 per cent of the people of Wales could speak Cymraeg.[[cite:ic-agor-lang]] Of every thousand people counted, 304 spoke Cymraeg only and 241 spoke both languages.[[cite:k8-census1891-vob]]",
+        "The target of a million has a long story behind it, and the census tells it. The census of 1891 asked whether each person ‘speaks Welsh only, or both Welsh and English’.[[cite:k8-census1891-vob]] It showed that 54 per cent of the people of Wales aged two and over could speak Cymraeg.[[cite:ic-agor-lang]] Of every thousand people counted, 304 spoke Cymraeg only and 241 spoke both languages.[[cite:k8-census1891-vob]]",
         "Cymraeg was the main language in five counties, Merioneth, Caernarfon, Anglesey, Carmarthen and Cardigan, and in Merioneth 746 people in every thousand spoke Cymraeg alone.[[cite:k8-census1891-vob]] Many of those speakers left the countryside for work in the coalfield, and they carried the language with them into the valleys.[[cite:ic-agor-lang]]",
         "## Status in Law",
         "The language had a long way to go in the law of the land. The Act of 1535 had laid down that ‘no Person or Persons that use the Welsh Speech or Language shall have or enjoy any Manner Office or Fees’.[[cite:mx-wcourts-lj]] On 2 February 1963 Cymdeithas yr Iaith held its first protest, a sit-down on Trefechan Bridge in Aberystwyth, to press for official status for Cymraeg.[[cite:dv-trefechan]]",
@@ -527,7 +527,7 @@ ADD["event:A million Welsh speakers"] = dict(
     ],
     cy=[
         "## Lle dechreuodd y cyfrif",
-        "Mae stori hir y tu ôl i’r targed o filiwn, a’r cyfrifiad sy’n ei hadrodd. Gofynnodd cyfrifiad 1891 a oedd pob person yn ‘siarad Cymraeg yn unig, neu Gymraeg a Saesneg’.[[cite:k8-census1891-vob]] Dangosodd fod 54 y cant o bobl Cymru’n gallu siarad Cymraeg.[[cite:ic-agor-lang]] O bob mil o bobl a gyfrifwyd, siaradai 304 Gymraeg yn unig a 241 y ddwy iaith.[[cite:k8-census1891-vob]]",
+        "Mae stori hir y tu ôl i’r targed o filiwn, a’r cyfrifiad sy’n ei hadrodd. Gofynnodd cyfrifiad 1891 a oedd pob person yn ‘siarad Cymraeg yn unig, neu Gymraeg a Saesneg’.[[cite:k8-census1891-vob]] Dangosodd fod 54 y cant o bobl Cymru dwy oed a hŷn yn gallu siarad Cymraeg.[[cite:ic-agor-lang]] O bob mil o bobl a gyfrifwyd, siaradai 304 Gymraeg yn unig a 241 y ddwy iaith.[[cite:k8-census1891-vob]]",
         "Y Gymraeg oedd y brif iaith mewn pum sir, Meirionnydd, Caernarfon, Môn, Caerfyrddin ac Aberteifi, ac ym Meirionnydd siaradai 746 o bob mil Gymraeg yn unig.[[cite:k8-census1891-vob]] Gadawodd llawer o’r siaradwyr hynny gefn gwlad am waith yn y maes glo, a chludo’r iaith gyda hwy i’r cymoedd.[[cite:ic-agor-lang]]",
         "## Statws yn y gyfraith",
         "Roedd gan yr iaith ffordd bell i fynd yng nghyfraith y wlad. Roedd Deddf 1535 wedi gosod na châi ‘unrhyw berson neu bersonau sy’n arfer yr ymadrodd neu’r iaith Gymraeg’ ddal na mwynhau unrhyw fath o swydd na ffioedd.[[cite:mx-wcourts-lj]] Ar 2 Chwefror 1963 cynhaliodd Cymdeithas yr Iaith ei phrotest gyntaf, eistedd i lawr ar Bont Trefechan yn Aberystwyth, i bwyso am statws swyddogol i’r Gymraeg.[[cite:dv-trefechan]]",

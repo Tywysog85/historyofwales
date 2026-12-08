@@ -647,8 +647,8 @@ add("Q13126918", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "Tomen gastell dal yn ei ffos wrth hen eglwys Bangor Teifi yng Ngheredigion.",
     ["place-castell-pistog.html", "place-castell-nant-y-garan.html", "place-newcastle-emlyn-castle.html"])
 add("Q20589985", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
-    "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named for Blaidd, lord of the district.",
-    "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd ar ôl Blaidd, arglwydd yr ardal.",
+    "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named by local tradition for Blaidd, lord of the district.",
+    "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd, yn ôl traddodiad lleol, ar ôl Blaidd, arglwydd yr ardal.",
     ["place-castell-y-blaidd.html", "place-cwmhir.html", "place-cefnllys-castle.html"])
 add("Q5189920", "welsh", "Probably Cadwallon ap Madog, lord of Maelienydd", "Cadwallon ap Madog, arglwydd Maelienydd, yn ôl pob tebyg", "12th century",
     "A castle of the Welsh lords of Maelienydd on a high spur west of New Radnor, named by Gerald of Wales in 1188.",

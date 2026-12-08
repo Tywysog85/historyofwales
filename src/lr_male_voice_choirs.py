@@ -210,8 +210,8 @@ STORY = dict(id="male-voice-choirs", era="industrial", art="book", mins=10, figs
          ("story-coal.html", "Coal: the fuel of an empire", "Glo: tanwydd ymerodraeth"),
          ("person-joseph-parry.html", "Joseph Parry", "Joseph Parry")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="The Welsh male voice choirs, born in the chapels and taught by the tonic sol-fa, raised in the coal, iron and tinplate towns, from Caradog’s Côr Mawr at the Crystal Palace in 1872 and Treorchy before Queen Victoria in 1895 to the Morriston Orpheus, ‘Calon Lân’, ‘Cwm Rhondda’ and the choirs of today.",
-  sumCy="Corau meibion Cymru, a aned yn y capeli ac a ddysgwyd gan y tonic sol-ffa, a fagwyd yn nhrefi’r glo, yr haearn a’r tun, o Gôr Mawr Caradog yn y Palas Grisial yn 1872 a Threorci gerbron y Frenhines Victoria yn 1895 hyd at Gôr Orffews Treforys, ‘Calon Lân’, ‘Cwm Rhondda’ a chorau heddiw.",
+  sumEn="The Welsh male voice choirs grew from the chapels, where singers learned to read music by the tonic sol-fa, and from the coal, iron and tinplate towns: from Caradog’s Côr Mawr at the Crystal Palace in 1872 and Treorchy before Queen Victoria in 1895 to the Morriston Orpheus, ‘Calon Lân’, ‘Cwm Rhondda’ and the choirs of today.",
+  sumCy="Tyfodd corau meibion Cymru o’r capeli, lle dysgodd cantorion ddarllen cerddoriaeth drwy ddull y tonic sol-ffa. Mae’r erthygl yn dilyn y traddodiad o Gôr Mawr Caradog yn y Palas Grisial yn 1872 a chôr Treorci gerbron y Frenhines Victoria yn 1895 hyd at Gôr Orffews Treforys a chorau heddiw.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {

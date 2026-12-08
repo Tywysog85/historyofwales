@@ -180,7 +180,7 @@ ADD["event:The first Grand Slam"] = dict(
         "## Three in four seasons",
         "The Slam of 1908 was only the first of three in four seasons. In 1909, under Billy Trew, Wales beat England 8–0, Scotland 5–3 at Inverleith, France 47–5 in Paris, with hat-tricks for Trew and the wing Melville Baker, and Ireland 18–5 at St Helen’s.[[cite:f6c-wru-gs0911]] In 1911 Trew led them again, and the wing Johnnie Williams, who spoke fluent French, was captain against France. A late try by the Cardiff forward Joe Pugsley beat England 15–11 at St Helen’s, a hat-trick by Reggie Gibbs helped to beat Scotland 32–10 in Edinburgh, France were beaten 15–0 in the Paris rain, and Ireland 16–0 at the Arms Park.[[cite:f6c-wru-gs0911]]",
         "## Remembered",
-        "Some of those champions were soon to be tested in a harder field. Phil Waller and Dick Thomas, who both won the Grand Slam in 1909, fell in France in the First World War.[[cite:f6c-wru-gs0911]] They are remembered among the men of the first golden era of Welsh rugby, the era that won its first Grand Slam in the fog at Bristol in 1908, under four different captains.[[cite:g22-wru-gs]]",
+        "Some of those champions were soon to be tested in a harder field. Phil Waller and Dick Thomas, who both won the Grand Slam in 1909, fell in France in the First World War.[[cite:f6c-wru-gs0911]] They are remembered among the men of Wales’s first golden era of rugby. The 1908 campaign began with victory over England in the fog at Bristol and ended with a Grand Slam after Wales beat Ireland in Belfast.[[cite:g22-wru-gs]]",
     ],
     cy=[
         "## Lle dechreuodd y cyfan",
@@ -190,7 +190,7 @@ ADD["event:The first Grand Slam"] = dict(
         "## Tair mewn pedwar tymor",
         "Dim ond y gyntaf o dair mewn pedwar tymor oedd Camp Lawn 1908. Yn 1909, dan Billy Trew, curodd Cymru Loegr 8–0, yr Alban 5–3 yn Inverleith, Ffrainc 47–5 ym Mharis, gyda hatric yr un i Trew a’r asgellwr Melville Baker, ac Iwerddon 18–5 yn San Helen.[[cite:f6c-wru-gs0911]] Yn 1911 Trew a’u harweiniodd eto, ac roedd yr asgellwr Johnnie Williams, a siaradai Ffrangeg yn rhugl, yn gapten yn erbyn Ffrainc. Curodd cais hwyr gan flaenwr Caerdydd Joe Pugsley Loegr 15–11 yn San Helen, helpodd hatric gan Reggie Gibbs i guro’r Alban 32–10 yng Nghaeredin, curwyd Ffrainc 15–0 yng nglaw Paris, ac Iwerddon 16–0 ar Barc yr Arfau.[[cite:f6c-wru-gs0911]]",
         "## Eu cofio",
-        "Cyn hir byddai rhai o’r pencampwyr hynny’n cael eu profi ar faes caletach. Syrthiodd Phil Waller a Dick Thomas, a enillodd y Gamp Lawn yn 1909, yn Ffrainc yn y Rhyfel Byd Cyntaf.[[cite:f6c-wru-gs0911]] Cânt eu cofio ymhlith dynion oes aur gyntaf rygbi Cymru, yr oes a enillodd ei Champ Lawn gyntaf yn y niwl ym Mryste yn 1908, dan bedwar capten gwahanol.[[cite:g22-wru-gs]]",
+        "Cyn hir byddai rhai o’r pencampwyr hynny’n cael eu profi ar faes caletach. Syrthiodd Phil Waller a Dick Thomas, a enillodd y Gamp Lawn yn 1909, yn Ffrainc yn y Rhyfel Byd Cyntaf.[[cite:f6c-wru-gs0911]] Cânt eu cofio ymhlith dynion oes aur gyntaf rygbi Cymru. Dechreuodd ymgyrch 1908 â buddugoliaeth dros Loegr yn y niwl ym Mryste a gorffen â Champ Lawn wedi i Gymru guro Iwerddon ym Melffast.[[cite:g22-wru-gs]]",
     ],
 )
 

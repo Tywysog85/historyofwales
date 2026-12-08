@@ -144,7 +144,7 @@ CITES = dict([
 WOVEN = {}
 
 WOVEN["place:trefeca"] = dict(en=[
-    "Trefeca lies at the foot of the Black Mountains, near Talgarth. It was the birthplace and home of Howell Harris, the first itinerant preacher in Wales, and here in 1752 he gathered Teulu Trefeca, the Trefeca Family, a Christian community of farmers, craftsmen and printers.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
+    "Trefeca lies at the foot of the Black Mountains, near Talgarth. It was the birthplace and home of Howell Harris, a pioneering itinerant preacher of the Methodist revival in Wales, and here in 1752 he gathered Teulu Trefeca, the Trefeca Family, a Christian community of farmers, craftsmen and printers.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
     "|| Howell Harris | 1714–1773[[cite:pv-harris-dwb]]",
     "|| Teulu Trefeca | 1752[[cite:g12-cadw-trefeca,pv-harris-dwb]]",
     "|| Coleg Trefeca | Grade II*[[cite:ag-cadw-trefeca]]",
@@ -179,7 +179,7 @@ WOVEN["place:trefeca"] = dict(en=[
     "Coleg Trefeca is today the lay training centre of the Presbyterian Church of Wales, with a museum on the site. Inside, the little room called Lady Huntingdon’s Dining Room keeps its Gothick ceiling and panelling, and Cadw lists the house for its remarkable Gothick work and for its place in the early history of Nonconformity.[[cite:g12-cadw-trefeca,n207-cadw-trefeca]]",
     "So Trefeca carried his voice on long after the crowds at Talgarth had gone home. His preaching woke the common people of Wales and showed them their own spiritual gifts. The Dictionary of Welsh Biography counts him one of the makers of modern Wales and the greatest spiritual force of his generation, and many believe he was the greatest Welshman of his age.[[cite:pv-harris-dwb]] The house below the Black Mountains where he was born, and where he gathered his Family, is still a place of worship, learning and welcome.",
 ], cy=[
-    "Saif Trefeca wrth droed y Mynydd Du, ger Talgarth. Yma y ganed ac y bu byw Howel Harris, y pregethwr teithiol cyntaf yng Nghymru, ac yma yn 1752 y casglodd Deulu Trefeca, cymuned Gristnogol o ffermwyr, crefftwyr ac argraffwyr.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
+    "Saif Trefeca wrth droed y Mynydd Du, ger Talgarth. Yma y ganed ac y bu byw Howel Harris, un o bregethwyr teithiol arloesol y diwygiad Methodistaidd yng Nghymru, ac yma yn 1752 y casglodd Deulu Trefeca, cymuned Gristnogol o ffermwyr, crefftwyr ac argraffwyr.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
     "|| Howel Harris | 1714–1773[[cite:pv-harris-dwb]]",
     "|| Teulu Trefeca | 1752[[cite:g12-cadw-trefeca,pv-harris-dwb]]",
     "|| Coleg Trefeca | Gradd II*[[cite:ag-cadw-trefeca]]",

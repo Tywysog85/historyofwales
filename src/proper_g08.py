@@ -238,6 +238,11 @@ CITES["g08-bbc-mhopkin"] = dict(short=("BBC Wales Music", "BBC Wales Music"), t=
     note=("Mary Hopkin was born in Pontardawe in 1950, sang with a local folk band and released Welsh-language albums on the local label Cambrian Recordings; after winning Opportunity Knocks in 1968 she was signed by Apple, and her Those Were the Days topped the charts on both sides of the Atlantic.",
           "Ganed Mary Hopkin ym Mhontardawe yn 1950, canodd gyda grŵp gwerin lleol a chyhoeddi albymau Cymraeg ar y label lleol Recordiau Cambrian; wedi iddi ennill Opportunity Knocks yn 1968 cafodd gytundeb gan Apple, ac aeth ei Those Were the Days i frig y siartiau ar ddwy ochr yr Iwerydd."),
     url="https://www.bbc.co.uk/wales/music/sites/mary-hopkin/pages/biography.shtml", lang="en")
+CITES["rv8-oc-hopkin"] = dict(short=("Mary Hopkin", "Mary Hopkin"), t="Those Were the Days",
+    by=("Mary Hopkin, official site", "Mary Hopkin, gwefan swyddogol"),
+    note=("Those Were the Days, released on Apple in 1968, was number one in the UK and reached number two on the US Billboard Hot 100.",
+          "Cyrhaeddodd Those Were the Days, a ryddhawyd ar Apple yn 1968, rif un yn y DU a rhif dau ar y Billboard Hot 100 yn yr Unol Daleithiau."),
+    url="https://www.maryhopkin.com/albums/those-were-the-days.html", lang="en")
 CITES["g08-coflein-stpeterpd"] = dict(short=("Coflein", "Coflein"), t="St Peter’s Church, High Street, Pontardawe (NPRN 13411)",
     by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales", "Coflein, Comisiwn Brenhinol Henebion Cymru"),
     note=("St Peter’s church was built in 1858–60 in an unusually elaborate Decorated Gothic style to the designs of the Swansea architect J. H. Baylis, at the expense of the local ironmaster William Parsons; often called the cathedral of the Swansea valley, it dominates Pontardawe with its 60 m tower and spire.",
@@ -571,6 +576,11 @@ CITES["g08-coflein-mond"] = dict(short=("Coflein", "Coflein"), t="Mond Nickel Wo
     note=("Established in 1902 by the Mond Nickel Company to refine nickel matte from Canada by the nickel carbonyl process devised by Sir Ludwig Mond (1839–1909); owned by INCO from 1928, and its successor Vale still runs the plant; ‘the Mond’ is the last non-ferrous works in the Swansea valley, between the canal and the Tawe, and a statue of Sir Ludwig Mond stands opposite the main entrance.",
           "Fe’i sefydlwyd yn 1902 gan Gwmni Nicel Mond i buro mat nicel o Ganada drwy’r broses carbonyl nicel a ddyfeisiwyd gan Syr Ludwig Mond (1839–1909); yn eiddo i INCO o 1928, a’i olynydd Vale sy’n dal i redeg y gwaith; ‘y Mond’ yw’r gwaith anfferrus olaf yng nghwm Tawe, rhwng y gamlas a’r afon, ac mae cerflun o Syr Ludwig Mond gyferbyn â’r brif fynedfa."),
     url="https://coflein.gov.uk/en/site/301165", lang="en")
+CITES["rv8-crt-swcanal"] = dict(short=("Canal & River Trust", "Canal & River Trust"), t="History of the Swansea Canal",
+    by=("Canal & River Trust", "Canal & River Trust"),
+    note=("The last commercial traffic on the Swansea Canal ran in 1931; maintenance boats still used it afterwards, and horse-drawn boats were last recorded at Clydach in 1958.",
+          "Rhedodd y traffig masnachol olaf ar Gamlas Abertawe yn 1931; daliodd cychod cynnal a chadw i’w defnyddio wedyn, a chofnodwyd cychod a dynnid gan geffylau yng Nghlydach am y tro olaf yn 1958."),
+    url="https://canalrivertrust.org.uk/canals-and-rivers/swansea-canal/history-of-the-swansea-canal", lang="en")
 CITES["g08-coflein-swcanal"] = dict(short=("Coflein", "Coflein"), t="Swansea Canal (NPRN 34376)",
     by=("B. A. Malaws, RCAHMW, Coflein, 2003", "B. A. Malaws, CBHC, Coflein, 2003"),
     note=("The last of the major canals of south Wales, incorporated in 1794 and fully opened in 1798 to open up the coal trade at the head of the valley; bought by the GWR in 1873; unprofitable after 1902 and closed to all traffic in 1931; still in water where it passes through Clydach and Pontardawe.",
@@ -874,6 +884,11 @@ CITES["g08-royalmint-about"] = dict(short=("The Royal Mint", "Y Bathdy Brenhinol
     note=("Opened by the Queen in 1968 in readiness for decimal coinage, the Royal Mint’s headquarters in Llantrisant employs more than 900 people; it is the world’s leading export mint, making coins and medals for an average of 60 countries a year, besides United Kingdom coins.",
           "Agorwyd pencadlys y Bathdy Brenhinol yn Llantrisant gan y Frenhines yn 1968 yn barod ar gyfer arian degol, ac mae’n cyflogi mwy na 900 o bobl; dyma fathdy allforio blaenaf y byd, yn gwneud darnau arian a medalau i 60 o wledydd ar gyfartaledd bob blwyddyn, yn ogystal â darnau arian y Deyrnas Unedig."),
     url="https://web.archive.org/web/20190803110710/https://www.royalmint.com/aboutus/", lang="en")
+CITES["rv8-royalmint-ar2425"] = dict(short=("The Royal Mint", "Y Bathdy Brenhinol"), t="The Royal Mint Annual Report and Accounts 2024–25",
+    by=("The Royal Mint, 2025", "Y Bathdy Brenhinol, 2025"),
+    note=("The report records the Mint’s withdrawal from making overseas circulating coins during 2024–25, with the costs of ceasing that production, and says it remains the assurance of an adequate supply of United Kingdom circulating coinage.",
+          "Mae’r adroddiad yn cofnodi i’r Bathdy roi’r gorau i wneud darnau arian cylchrediad i wledydd tramor yn ystod 2024–25, gyda chostau dod â’r gwaith hwnnw i ben, ac yn dweud ei fod yn dal i sicrhau cyflenwad digonol o ddarnau arian cylchrediad y Deyrnas Unedig."),
+    url="https://www.royalmint.com/globalassets/__rebrand/_structure/about-us/annual-reports/reports/rm-annual-report-2024-25.pdf", lang="en")
 CITES["g08-cadw-caerphilly"] = dict(short=("Cadw", "Cadw"), t="Caerphilly Castle (listed building 13539)",
     by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
     note=("After the rising led by Roger Mortimer of Wigmore and the estranged Queen Isabella, Edward II and Hugh Despenser the Younger fled and took refuge in Caerphilly Castle; later they were captured in Llantrisant, and afterwards killed, while the castle was still under siege.",

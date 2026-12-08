@@ -640,7 +640,7 @@ _c("t3e-cadw-manorbier-church", ("Cadw listing", "Rhestru Cadw"), "Church of St 
 
 ADD["town-manorbier"] = dict(en=[
     "## The castle Gerald knew",
-    "Gerald did not only praise Manorbier, he described it. He placed the castle about three miles from Pembroke, well defended by turrets and bulwarks, on the top of a hill that runs west towards the sea. Under its walls lay a fine fish-pond, and beside it a beautiful orchard, closed in on one side by a vineyard and on the other by a wood of tall hazel trees.[[cite:t3e-gerald-manorbier]]",
+    "Gerald praised Manorbier and described its castle and surroundings in detail. He placed the castle about three miles from Pembroke, well defended by turrets and bulwarks, on the top of a hill that runs west towards the sea. Under its walls lay a fine fish-pond, and beside it a beautiful orchard, closed in on one side by a vineyard and on the other by a wood of tall hazel trees.[[cite:t3e-gerald-manorbier]]",
     "Below the castle he saw a large lake and a mill, and a stream that never ran dry winding through a valley made sandy by the sea winds. From the walls you could watch ships from Britain braving the waves on their way to Ireland. The land, he said, was well supplied with corn, sea-fish and imported wines.[[cite:t3e-gerald-manorbier]]",
     "## Pŷr and his island",
     "Gerald took the name to mean the mansion of Pŷr, and wrote that the same Pyrrus held the island of Caldey, which the Welsh call Ynys Bŷr, the island of Pŷr. So the village and the island across the bay share one name.[[cite:t3e-gerald-manorbier]]",

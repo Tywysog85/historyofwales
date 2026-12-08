@@ -295,11 +295,11 @@ WOVEN['event:Merfyn Frych'] = dict(
 
 WOVEN['event:Pontcysyllte opens'] = dict(
     en=[
-        'On 26 November 1805 the canal was opened across the Pontcysyllte Aqueduct, which carries it over the valley of the Dee 127 feet above the river. It is the longest navigable aqueduct in Great Britain and the tallest in the world.[[cite:lp-pontcysyllte-coflein,g17-icomos-pont]]',
+        'On 26 November 1805 the canal was opened across the Pontcysyllte Aqueduct, which carries it over the valley of the Dee about 38 metres (126 feet) above the river. It is the longest navigable aqueduct in Great Britain and the tallest in the world.[[cite:lp-pontcysyllte-coflein,g17-icomos-pont]]',
         '|| Opened | 26 November 1805',
         '|| Engineers | Thomas Telford and William Jessop',
         '|| Length | 336 yards (307 m)',
-        '|| Height | 127 feet (39 m) above the Dee',
+        '|| Height | About 38 metres (126 feet) above the Dee',
         '## A Canal Meant to Join Two Rivers',
         'The aqueduct was meant to be one link in a far longer waterway. The Ellesmere Canal was planned in the early 1790s to join the Severn at Shrewsbury to the Mersey at Liverpool, and it was built by a private company with the engineer William Jessop in charge of the work. Three branches were begun from Ellesmere, and the need for water, together with the rich coal and limestone of the valleys of the Dee and the Ceiriog, in the foothills of the Welsh mountains, led the company to add a fourth branch towards Wales. Work began in 1795.[[cite:g3c-lindahall,n057-icomos-hist]] It was to be a narrow canal, some 26 to 30 feet wide and about 5 feet deep, for boats about 7 feet across carrying around 30 tonnes, the usual craft of the day. To lay out such a canal through hill country with no locks at all was, in the words of ICOMOS, a deliberate and new choice, and it called for aqueducts, cuttings through rock, tunnels, embankments and retaining walls.[[cite:n057-icomos-hist]]',
         'The money ran out before the canal reached either the Severn or the Mersey. The middle stretch, where the Dee comes down out of Wales, was finished, and the aqueduct with it; today the canal is known as the Llangollen Canal.[[cite:g3c-lindahall]]',
@@ -340,11 +340,11 @@ WOVEN['event:Pontcysyllte opens'] = dict(
         'Today the Llangollen Canal is one of the busiest in the United Kingdom, with some 15,000 boat movements and about 330,000 visitors a year, and the Canal & River Trust looks after it.[[cite:g13-whs-plan]] Every boat that crosses still floats in Telford’s iron trough, high above the Dee, as the first boats did in 1805.[[cite:g3c-bangor-pont]]',
     ],
     cy=[
-        'Ar 26 Tachwedd 1805 agorwyd y gamlas dros Draphont Ddŵr Pontcysyllte, sy’n ei chario ar draws dyffryn Dyfrdwy 127 troedfedd uwchben yr afon. Hi yw’r draphont ddŵr fordwyol hiraf ym Mhrydain a’r uchaf yn y byd.[[cite:lp-pontcysyllte-coflein,g17-icomos-pont]]',
+        'Ar 26 Tachwedd 1805 agorwyd y gamlas dros Draphont Ddŵr Pontcysyllte, sy’n ei chario ar draws dyffryn Dyfrdwy tua 38 metr (126 troedfedd) uwchben yr afon. Hi yw’r draphont ddŵr fordwyol hiraf ym Mhrydain a’r uchaf yn y byd.[[cite:lp-pontcysyllte-coflein,g17-icomos-pont]]',
         '|| Agorwyd | 26 Tachwedd 1805',
         '|| Peirianwyr | Thomas Telford a William Jessop',
         '|| Hyd | 336 llath (307 m)',
-        '|| Uchder | 127 troedfedd (39 m) uwchben Dyfrdwy',
+        '|| Uchder | Tua 38 metr (126 troedfedd) uwchben Dyfrdwy',
         '## Camlas i Uno Dwy Afon',
         'Bwriadwyd i’r draphont fod yn un ddolen mewn dyfrffordd lawer hwy. Cynlluniwyd Camlas Ellesmere ar ddechrau’r 1790au i uno Hafren yn Amwythig â Merswy yn Lerpwl, a chwmni preifat a’i hadeiladodd, gyda’r peiriannydd William Jessop yn arolygu’r gwaith. Dechreuwyd tair cangen o Ellesmere, ac arweiniodd yr angen am ddŵr, ynghyd â glo a chalchfaen cyfoethog dyffrynnoedd Dyfrdwy a Cheiriog, wrth odre mynyddoedd Cymru, y cwmni i ychwanegu pedwaredd gangen tua Chymru. Dechreuodd y gwaith yn 1795.[[cite:g3c-lindahall,n057-icomos-hist]] Camlas gul fyddai hi, rhyw 26 i 30 troedfedd o led a thua 5 troedfedd o ddyfnder, i gychod tua 7 troedfedd o led yn cario tua 30 tunnell, cychod arferol y dydd. Roedd gosod camlas o’r fath drwy fryndir heb yr un loc yn ddewis bwriadol a newydd, yng ngeiriau ICOMOS, a galwai am draphontydd, toriadau drwy graig, twneli, argloddiau a waliau cynnal.[[cite:n057-icomos-hist]]',
         'Darfu’r arian cyn i’r gamlas gyrraedd na Hafren na Merswy. Gorffennwyd y darn canol, lle daw Dyfrdwy i lawr o Gymru, a’r draphont gydag ef; heddiw gelwir y gamlas yn Gamlas Llangollen.[[cite:g3c-lindahall]]',

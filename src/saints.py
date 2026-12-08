@@ -510,8 +510,8 @@ REGIONS = [
      "Brenin Gwent a Glywysing, a roddodd ei goron heibio i fyw’n feudwy yn Nhyndyrn. Pan ddaeth y Saeson cododd ei gleddyf eto, arweiniodd fyddin ei fab Meurig i fuddugoliaeth wrth y rhyd ar afon Gwy, a bu farw o’i glwyfau ym Merthyr Tewdrig. Yn ôl traddodiad Cymru, ei ŵyr Athrwys oedd Arthur.",
      ["Tyndyrn", "Merthyr Tewdrig"], link=P("tewdrig"), key=True, y=600),
    S("maches", "Saint Maches", "Santes Maches", "fl. c. 520", None,
-     "Remembered in Llanfaches, where, a thousand years after her, the first Nonconformist chapel in Wales was gathered in 1639.",
-     "Cofir amdani yn Llanfaches, lle, fil o flynyddoedd ar ei hôl, y casglwyd y capel Anghydffurfiol cyntaf yng Nghymru yn 1639.",
+     "Remembered in Llanfaches, where, a thousand years after her, the first Nonconformist church in Wales was gathered in 1639.",
+     "Cofir amdani yn Llanfaches, lle, fil o flynyddoedd ar ei hôl, y casglwyd yr eglwys Anghydffurfiol gyntaf yng Nghymru yn 1639.",
      ["Llanfaches"], y=520),
   ]),
 

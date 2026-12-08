@@ -69,8 +69,8 @@ STORY = dict(id="old-churches", era="medieval", art="cross", mins=11, figs=FIGS,
          ("topic-buildings.html", "Houses and buildings of Wales: all the pages", "Tai ac adeiladau Cymru: yr holl dudalennau")],
   en="Painted walls and carved screens: the old churches of Wales",
   cy="Muriau wedi’u peintio a chroglenni cerfiedig: hen eglwysi Cymru",
-  sumEn="Five old churches that kept their treasures: St Teilo’s, rebuilt at St Fagans with its wall paintings; Partrishow and its rood screen; Llangar by the Dee; the painted roof of Rug Chapel; and the shrine of Melangell, the oldest of its kind in northern Europe.",
-  sumCy="Pum hen eglwys a gadwodd eu trysorau: eglwys Sant Teilo, a ailgodwyd yn Sain Ffagan â’i murluniau; Partrisio a’i chroglen; Llangar ger Dyfrdwy; to wedi’i beintio Capel y Rug; a chreirfa Melangell, yr hynaf o’i bath yng ngogledd Ewrop.",
+  sumEn="Seven old churches that kept their treasures: St Teilo’s, rebuilt at St Fagans with its wall paintings; the rood screens of Partrishow and Llaneilian; Llangar by the Dee; the painted roof of Rug Chapel; Llanrhychwyn, Llywelyn’s church; and the shrine of Melangell, the oldest of its kind in northern Europe.",
+  sumCy="Saith hen eglwys a gadwodd eu trysorau: eglwys Sant Teilo, a ailgodwyd yn Sain Ffagan â’i murluniau; croglenni Partrisio a Llaneilian; Llangar ger Dyfrdwy; to wedi’i beintio Capel y Rug; Llanrhychwyn, eglwys Llywelyn; a chreirfa Melangell, yr hynaf o’i bath yng ngogledd Ewrop.",
   pEn=_EN, pCy=_CY)
 
 

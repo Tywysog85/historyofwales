@@ -21,6 +21,12 @@ CITES["g13-gomer-press"] = dict(short=("Gomer Press", "Gwasg Gomer"), t="History
           "Prynodd J. D. Lewis, sylfaenydd y wasg, ei wasg argraffu gyntaf yn 1892 a chyhoeddodd ei lyfr cyntaf, Hanes Plwyf Llandysul, yn 1894; mae bron yn sicr mai oherwydd ei feddwl uchel o’r Parchedig Joseph Harris (1773–1825), a’i ffugenw Gomer, y dewiswyd yr enw Gomerian Press."),
     url="https://gomerprinting.co.uk/history/", lang="en")
 
+CITES["g13-gomer-2019"] = dict(short=("Nation.Cymru", "Nation.Cymru"), t="One of Wales’ largest publishing and printing houses to stop publishing",
+    by=("Nation.Cymru, 10 September 2019", "Nation.Cymru, 10 Medi 2019"),
+    note=("Gomer, one of the largest publishing and printing houses in Wales, announced that it would gradually bring publishing to an end and concentrate on its printing department in Llandysul, protecting the future of 55 staff.",
+          "Cyhoeddodd Gomer, un o dai cyhoeddi ac argraffu mwyaf Cymru, y byddai’n dod â’r cyhoeddi i ben yn raddol ac yn canolbwyntio ar ei adran argraffu yn Llandysul, gan ddiogelu dyfodol 55 o staff."),
+    url="https://nation.cymru/news/one-of-wales-largest-publishing-and-printing-houses-stop-publishing/", lang="en")
+
 # ---------------------------------------------------------------- Pembroke Dock
 CITES["g13-bbc-starwars"] = dict(short=("BBC News, 2005", "BBC News, 2005"), t="Town’s secret Star Wars history",
     by=("Nick Parry, BBC Wales news website, 18 May 2005", "Nick Parry, gwefan newyddion BBC Cymru, 18 Mai 2005"),

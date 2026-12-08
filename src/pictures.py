@@ -940,8 +940,8 @@ EXTRA[_OCWP.TOP] = _OCWP.TOP_CREDIT
 PAGE["story-cromwell-welsh-roots.html"] = "c:" + _OCWP.TOP + "@50% 30%"
 PAGE["story-lost-tribes.html"] = "c:" + _LTP.TOP + "@50% 40%"
 EXTRA["Juvencus cryptogram.jpg"] = ("Cambridge University Library, MS Ff.4.42", "Public domain", _PD,
-    "A page of the Juvencus manuscript, with the cryptogram of Bishop Cyfeilliog, 9th century",
-    "Tudalen o lawysgrif Juvencus, gyda chryptogram yr Esgob Cyfeilliog, y nawfed ganrif")
+    "A page of the Juvencus manuscript, with a cryptogram naming Cymelliauc, thought to be Bishop Cyfeilliog, 9th century",
+    "Tudalen o lawysgrif Juvencus, gyda chryptogram yn enwi Cymelliauc, y credir mai’r Esgob Cyfeilliog ydoedd, y nawfed ganrif")
 
 # Martianus Capella's book in a medieval copy, for its book page and card (Ifan, 16 November 2026)
 EXTRA["Martianus Capella, Cosmography.jpg"] = ("Biblioteca Medicea Laurenziana, Florence, San Marco 190", "Public domain", _PD,
@@ -1433,7 +1433,7 @@ EXTRA.update({
         "Salem, Curnow Vosper’s painting of 1908: Siân Owen in her Welsh shawl and tall hat at Capel Salem, Cefncymerau",
         "Salem, darlun Curnow Vosper o 1908: Siân Owen yn ei siôl a’i het Gymreig yng Nghapel Salem, Cefncymerau"),
     "Old photographs of the Moelwyn Male Voice Party, 1907, and a Blaenau Ffestiniog choir (1472334).jpg": ("Geoff Charles; National Library of Wales", "CC BY-SA 4.0", _BYSA + "4.0/",
-        "The Moelwyn Male Voice Party of 1907, from Blaenau Ffestiniog", "Parti Meibion y Moelwyn yn 1907, o Flaenau Ffestiniog"),
+        "Old photographs of the Moelwyn Male Voice Party, 1907, and a Blaenau Ffestiniog choir, copied by Geoff Charles in 1959", "Hen ffotograffau o Barti Meibion y Moelwyn, 1907, a chôr o Flaenau Ffestiniog. Copi ffotograffig gan Geoff Charles, 1959"),
 })
 EXTRA.setdefault("Distain, Peniarth MS 28 f. 3v.png", ("Medieval scribe; National Library of Wales, Peniarth MS 28", "Public domain", _PD,
     "The steward of the court, from the Latin lawbook Peniarth MS 28", "Distain y llys, o’r llyfr cyfraith Lladin Peniarth MS 28"))

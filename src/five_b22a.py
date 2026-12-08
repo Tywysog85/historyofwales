@@ -1314,10 +1314,10 @@ ADD["event:Dr William Price and cremation"] = dict(
         "He was a leader in the Chartist rising of 1839, but he spoke out against the use of force, and afterwards he had to "
         "flee to France.[[cite:g47-rct-wprice]] France drew him back again and again: his last visit to Paris was in 1860, and in 1861 he visited Boulogne.[[cite:f22a-dwb-price]]",
         "## The Trial at Cardiff",
-        "When he burned the body of his son on East Caerlan, Price was brought before Mr Justice Stephen at the Glamorgan "
+        "When he tried to burn the body of his son on East Caerlan, Price was brought before Mr Justice Stephen at the Glamorgan "
         "assizes in 1884 on a double charge: of trying to cremate the body instead of burying it, and of trying to cremate it "
-        "so as to prevent an inquest.[[cite:f22a-dwb-price]] In March, at Cardiff, he conducted his own defence, and the "
-        "judge acquitted him.[[cite:g47-rct-wprice]]",
+        "so as to prevent an inquest.[[cite:f22a-dwb-price]] At his trial in Cardiff in February 1884, Price "
+        "conducted his own defence and was acquitted.[[cite:g47-rct-wprice]]",
         "In court, it is said, he would call his young daughter, whom he styled ‘Iarlles Morganwg’, the Countess of "
         "Glamorgan, ‘my learned counsel’. As a result of the trial, the legality of cremation was "
         "established.[[cite:f22a-dwb-price]]",
@@ -1345,10 +1345,10 @@ ADD["event:Dr William Price and cremation"] = dict(
         "Roedd yn un o arweinwyr gwrthryfel y Siartwyr yn 1839, ond condemniodd ddefnyddio grym, ac wedyn bu’n rhaid iddo ffoi i "
         "Ffrainc.[[cite:g47-rct-wprice]] Tynnai Ffrainc ef yn ôl dro ar ôl tro: ei ymweliad olaf â Pharis oedd yn 1860, ac yn 1861 ymwelodd â Boulogne.[[cite:f22a-dwb-price]]",
         "## Yr achos yng Nghaerdydd",
-        "Wedi iddo losgi corff ei fab ar Gaerlan Ddwyreiniol, dygwyd Price gerbron yr Ustus Stephen ym mrawdlys Morgannwg yn 1884 "
+        "Wedi iddo geisio llosgi corff ei fab ar Gaerlan Ddwyreiniol, dygwyd Price gerbron yr Ustus Stephen ym mrawdlys Morgannwg yn 1884 "
         "ar gyhuddiad deublyg: o geisio amlosgi’r corff yn lle ei gladdu, ac o geisio’i amlosgi er mwyn rhwystro "
-        "cwest.[[cite:f22a-dwb-price]] Ym mis Mawrth, yng Nghaerdydd, amddiffynnodd ei hun, a chafodd ei ryddhau gan y "
-        "barnwr.[[cite:g47-rct-wprice]]",
+        "cwest.[[cite:f22a-dwb-price]] Yn ei achos yng Nghaerdydd ym mis Chwefror 1884, "
+        "amddiffynnodd Price ei hun a’i gael yn ddieuog.[[cite:g47-rct-wprice]]",
         "Yn y llys, meddir, galwai ei ferch fach, a alwai’n ‘Iarlles Morganwg’, yn ‘my learned counsel’, ei gwnsler dysgedig. O "
         "ganlyniad i’r achos sefydlwyd fod amlosgi’n gyfreithlon.[[cite:f22a-dwb-price]]",
         "## Y tân olaf ar Gaerlan",
