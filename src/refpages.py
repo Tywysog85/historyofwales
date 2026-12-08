@@ -777,6 +777,19 @@ def _sites_raw():
     return rows, guard
 
 
+# Cadw sites closed to visitors for now (src/visit.py STATUS): name in Cadw's list -> the place id there (outside recheck,
+# 8 Dec 2026: search and this map still called Caerphilly Castle open). Take a site off when it reopens.
+CLOSED_SITES = {"Caerphilly Castle": "caerffili"}
+
+
+def closed_status(en):
+    """(English, Cymraeg) closure note for a Cadw site that is shut for now, or None."""
+    pid = CLOSED_SITES.get(en)
+    import visit as VS
+    st = VS.STATUS.get(pid) if pid else None
+    return st["status"] if st else None
+
+
 def site_rows():
     raw, guard = _sites_raw()
     geo = g["geo"]
@@ -817,6 +830,10 @@ def sites_page(have):
         pl = next((p["id"] for p in places if abs(p["lat"] - r["lat"]) < .005 and abs(p["lon"] - r["lon"]) < .008), None)
         if pl and exists(f"place-{pl}.html", have):
             det[r["q"]] = {"l": [[f"place-{pl}.html", *TITLES.get(f"place-{pl}.html", (pl, pl))]]}
+    for r in rows:   # a Cadw site closed for now says so on its card
+        cs = closed_status(r["en"]) if r["visit"] else None
+        if cs:
+            det.setdefault(r["q"], {}).update(n=cs[0] + ".", nc=cs[1] + ".")
     data_rows = [[r["q"], r["en"], r["cy"], r["x"], r["y"], ST.CAT_IX[r["cat"]], r["typ"], r["per"], lai[r["la"]], r["lat"], r["lon"], r["visit"]] for r in rows]
     payload = dict(c=data_rows, d=det, k=kinds, g=[[c[1], c[2], c[3]] for c in ST.CATS], la=[list(a) for a in las], counties=g["county_lines"](),
                    W=g["geo"]["W"], H=g["geo"]["H"], P=[g["geo"]["minx"], g["geo"]["maxy"], g["geo"]["k"], g["geo"]["sc"]],
@@ -971,7 +988,8 @@ def search_items():
     items += [dict(k="topic", t=t["en"], c=t["cy"], u=f"topic-{t['id']}.html", y=["Topic guide", "Canllaw pwnc"], b=[t["sEn"], t["sCy"]], e=t["era"]) for t in TP.TOPICS]
     items += [dict(k="map", t=k["en"], c=k["cy"], u=f"maps.html#map-{k['id']}", y=["Maps through time", "Mapiau drwy’r oesoedd"], b=[k["nEn"], k["nCy"]], e="roman") for k in _map_stages()]
     items.append(dict(k="page", t="Maps of Wales through time", c="Mapiau o Gymru drwy’r oesoedd", u="maps.html", y=["Reference", "Cyfeirlyfr"], b=["How the map of Wales changed, from the four peoples who faced Rome to the twenty-two councils and the Senedd.", "Sut y newidiodd map Cymru, o’r pedwar llwyth a wynebodd Rufain i’r dau gyngor ar hugain a’r Senedd."], e="roman"))
-    items += [dict(k="site", t=r["en"], c=r["cy"], u=f"sites.html#site-{r['q']}", y=[r["typ"], r["typ_cy"]], b=[f"{r['typ']}, {r['la']}. In the care of Cadw and open to visit.", f"{r['typ_cy']}, {r['la_cy']}. Yng ngofal Cadw ac ar agor i ymwelwyr."], e="ancient") for r in site_rows() if r["visit"]]
+    items += [dict(k="site", t=r["en"], c=r["cy"], u=f"sites.html#site-{r['q']}", y=[r["typ"], r["typ_cy"]], b=([f"{r['typ']}, {r['la']}. In the care of Cadw. {cs[0]}.", f"{r['typ_cy']}, {r['la_cy']}. Yng ngofal Cadw. {cs[1]}."] if (cs := closed_status(r["en"])) else
+                                                                                                         [f"{r['typ']}, {r['la']}. In the care of Cadw and open to visit.", f"{r['typ_cy']}, {r['la_cy']}. Yng ngofal Cadw ac ar agor i ymwelwyr."]), e="ancient") for r in site_rows() if r["visit"]]
     items.append(dict(k="page", t="Historic sites map", c="Map safleoedd hanesyddol", u="sites.html", y=["Map", "Map"], b=["Every scheduled monument in Wales on one map: burial chambers, standing stones, hillforts, Roman forts, carved stones, abbeys and industry.", "Pob heneb gofrestredig yng Nghymru ar un map: siambrau claddu, meini hirion, bryngaerau, caerau Rhufeinig, cerrig cerfiedig, abatai a diwydiant."], e="ancient"))
     items.append(dict(k="page", t="The A–Z of Welsh history", c="A–Y hanes Cymru", u="a-z.html", y=["Reference", "Cyfeirlyfr"],
                       b=["Words, laws, places and ideas from Welsh history, each explained in a few lines.", "Geiriau, cyfreithiau, lleoedd a syniadau o hanes Cymru, pob un wedi’i egluro mewn ychydig linellau."], e="kings"))
