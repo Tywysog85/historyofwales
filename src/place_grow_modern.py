@@ -138,7 +138,7 @@ GROW["penyberth"] = dict(en=[
 ], cy=[
     "## Pam Llŷn",
     "Roedd y gwrthwynebiad i’r ysgol fomio’n eang yng Nghymru, ar dir heddychiaeth a’r amgylchedd, ond gwrthododd y Prif Weinidog, Baldwin, dderbyn dirprwyaeth a siaradai dros hanner miliwn o bobl Cymru. Wedi’r achos yng Nghaernarfon symudwyd yr achos i’r Old Bailey yn Llundain yn Ionawr 1937, a dedfrydwyd y tri i naw mis yr un yn Wormwood Scrubs.[[cite:mx-penyb-pc,g35-pcw-penyberth,g14-dwb-slewis]]",
-    "Mae’r hanesydd Arwel Vittle yn galw Penyberth y brotest gyntaf gan Gymry yn enw Cymru yn erbyn penderfyniad yn Llundain ers dyddiau Owain Glyndŵr. Yn Gymraeg cofir y noson fel Tân yn Llŷn, neu losgi’r Ysgol Fomio.[[cite:g35-nation-penyberth,g14-bbc-penyberth]]",
+    "Mae’r hanesydd Arwel Vittle yn galw Penyberth yn brotest gyntaf gan Gymry yn enw Cymru yn erbyn penderfyniad yn Llundain ers dyddiau Owain Glyndŵr. Yn Gymraeg cofir y noson fel Tân yn Llŷn, neu losgi’r Ysgol Fomio.[[cite:g35-nation-penyberth,g14-bbc-penyberth]]",
     "## Saunders Lewis",
     "Roedd Saunders Lewis yn un o’r chwech yng nghyfarfod cyntaf Plaid Genedlaethol Cymru ym Mhwllheli ar 5 Awst 1925, a daeth yn llywydd arni yn 1926. Ysgrifennodd y dramâu Blodeuwedd a Siwan, arweiniodd ei ddarlith radio Tynged yr Iaith yn 1962 at sefydlu Cymdeithas yr Iaith Gymraeg, ac yn 1970 fe’i henwebwyd am Wobr Nobel am Lenyddiaeth.[[cite:g18-nlw-ymgyrchu,g14-dwb-slewis,pm-slew-dwb,g52-nobel-slewis]]",
     "## Lewis Valentine",
