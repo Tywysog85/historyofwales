@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "The Cantrefi of Wales", "Cantrefi Cymru",
+     "A new section on the cantrefi and commotes into which the kings of Wales shared their land, with a map of every cantref and the first three full pages: Arfon, the land over against Anglesey, with Segontium, Caer Dathyl and the fourteen privileges of its men; Cantref Mawr, the Great Cantref of Dinefwr, from whose woods the Lord Rhys won back Deheubarth; and Tegeingl, the cantref between the Clwyd and the Dee that Owain Gwynedd won back from Chester.",
+     "Adran newydd am y cantrefi a’r cymydau y rhannodd brenhinoedd Cymru eu tir yn eu plith, gyda map o bob cantref a’r tair tudalen lawn gyntaf: Arfon, y wlad gyferbyn â Môn, gyda Segontium, Caer Dathyl a phedair braint ar ddeg ei gwŷr; y Cantref Mawr, cantref Dinefwr, yr enillodd yr Arglwydd Rhys Ddeheubarth yn ôl o’i goedydd; a Thegeingl, y cantref rhwng Clwyd a Dyfrdwy a enillodd Owain Gwynedd yn ôl oddi ar Gaer.",
+     "cantrefi.html"),
     ("2026-12-08", "Dolforwyn Castle in 3D, and Cwmhir Finished", "Castell Dolforwyn mewn 3D, a Chwm Hir wedi’i Orffen",
      "My new 3D model of Dolforwyn in spring 1277, the castle Llywelyn ap Gruffudd built above the Severn in defiance of Edward I, with its market on the ridge, the oak bridge over the rock-cut ditch and the prince’s chamber in the keep. My finished Cwmhir Abbey now walks the longest nave in Wales to the place where the monks laid Llywelyn to rest.",
      "Fy model 3D newydd o Ddolforwyn yng ngwanwyn 1277, y castell a gododd Llywelyn ap Gruffudd uwchben Hafren er gwaethaf Edward I, gyda’i farchnad ar y grib, y bont dderw dros y ffos yn y graig ac ystafell y tywysog yn y gorthwr. Mae fy Abaty Cwm Hir gorffenedig bellach yn cerdded corff eglwys hiraf Cymru at y fan lle rhoddodd y mynachod Lywelyn i orffwys.",

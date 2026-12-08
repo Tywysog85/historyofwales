@@ -56,6 +56,12 @@ for _c in HILLFORTS:
 import unis as _UNIS
 FILES += _UNIS.MODS
 
+# The cantrefi of Wales (Ifan, 8 December 2026), one file per cantref: place_long_cantref_<file>.py (src/cantrefs.py),
+# and the hub page's own sources (src/cantrefhub.py, keys cf-hub-)
+import cantrefs as _CANTREFS
+FILES += _CANTREFS.MODS
+FILES.append(importlib.import_module("cantrefhub"))
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in getattr(_m, "LONG", {}).items():

@@ -1091,6 +1091,12 @@ for _k, _fig in _UNIP.FIGS.items():
     EXTRA[_fig[0]] = _fig[1:]
     PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
+import cantrefs as _CFP  # the cantrefi of Wales (src/cantrefs.py): one Commons picture per cantref page
+PAGE["cantrefi.html"] = "c:" + _CFP.FIGS["cantref-arfon"][0] + "@50% 50%" if "cantref-arfon" in _CFP.FIGS else "g:place-library"
+for _k, _fig in _CFP.FIGS.items():
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
+
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])

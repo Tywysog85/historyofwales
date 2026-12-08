@@ -614,6 +614,7 @@ NAV_GROUPS = [
                          ("towns.html", "Towns and villages", "Trefi a phentrefi"),
                          ("local-stories.html", "Local Stories", "Straeon Lleol"),
                          ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"),
+                         ("cantrefi.html", "The Cantrefi of Wales", "Cantrefi Cymru"),
                          ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
                          ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
                          ("museums.html", "Museums", "Amgueddfeydd"),
@@ -941,7 +942,7 @@ def footer():
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
-    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("universities.html", "Universities and Colleges", "Prifysgolion a Cholegau"), ("local-stories.html", "Local stories", "Straeon lleol"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
+    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"), ("cantrefi.html", "The Cantrefi of Wales", "Cantrefi Cymru"), ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"), ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"), ("museums.html", "Museums of Wales", "Amgueddfeydd Cymru"), ("universities.html", "Universities and Colleges", "Prifysgolion a Cholegau"), ("local-stories.html", "Local stories", "Straeon lleol"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("town-place-name-map.html", "The place-name map", "Map enwau lleoedd"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Browse by topic", "Pori fesul pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
@@ -6631,6 +6632,9 @@ HUB_LINES = {
     "local-stories.html": ("Local Stories", "Straeon Lleol", "Local Stories", "Straeon Lleol",
                            "The stories of one place, county by county, starting in Powys: Epynt, Llanwddyn, the drovers, Aberfan, Tryweryn and more.",
                            "Straeon un lle, sir wrth sir, gan ddechrau ym Mhowys: Epynt, Llanwddyn, y porthmyn, Aberfan, Tryweryn a mwy."),
+    "cantrefi.html": ("The Cantrefi of Wales", "Cantrefi Cymru", "Cantrefi", "Cantrefi",
+                      "The cantrefi and commotes of medieval Wales on one map, from Arfon and Tegeingl to Cantref Mawr, each with its own story.",
+                      "Cantrefi a chymydau Cymru’r Oesoedd Canol ar un map, o Arfon a Thegeingl i’r Cantref Mawr, pob un â’i stori ei hun."),
     "universities.html": ("The Universities and Colleges of Wales", "Prifysgolion a Cholegau Cymru", "Universities", "Prifysgolion",
                           "Every university and college of Wales, from the schools of Illtud and Cadog to Lampeter, Aberystwyth, Cardiff and the colleges of today.",
                           "Pob prifysgol a choleg yng Nghymru, o ysgolion Illtud a Chadog hyd Lanbedr Pont Steffan, Aberystwyth, Caerdydd a cholegau heddiw."),
@@ -7488,6 +7492,8 @@ import localstories as LOCS  # noqa: E402  (Local Stories hub, county by county,
 LOCS.setup(globals())
 import unishub as UNIH  # noqa: E402  (The Universities and Colleges of Wales hub, src/unishub.py; Ifan 4 Dec 2026)
 UNIH.setup(globals())
+import cantrefhub as CFH  # noqa: E402  (The Cantrefi of Wales hub, src/cantrefhub.py; Ifan 8 Dec 2026)
+CFH.setup(globals())
 import archives as ARCH  # noqa: E402  (Archives and Sources hub, src/archives.py; Ifan 3 Dec 2026)
 ARCH.setup(globals())
 DAMH.setup(globals())
@@ -7652,6 +7658,7 @@ def main():
     pages["churches.html"] = CHU.page()  # Cathedrals, Abbeys and Churches (src/churches.py), under Places and Maps
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
     pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
+    pages["cantrefi.html"] = CFH.page()  # The Cantrefi of Wales (src/cantrefhub.py), in the Menu under Places and Maps
     pages["universities.html"] = UNIH.page()  # The Universities and Colleges of Wales (src/unishub.py), under Places and Maps
     pages["museums.html"] = MUSH.page()  # The Museums of Wales (src/museumshub.py), in the Menu under Places and Maps
     pages["local-stories.html"] = LOCS.page()  # Local Stories (src/localstories.py), in the Menu under Places and Maps

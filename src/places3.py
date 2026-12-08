@@ -1874,6 +1874,13 @@ for _k, _v in _UNIS.LINKS.items():
     LINKS[_k] = _v
 for _k, _v in _UNIS.PEOPLE.items():
     PEOPLE[_k] = _v
+# The cantrefi of Wales (src/cantrefs.py, Ifan 8 Dec 2026); the hub is src/cantrefhub.py
+import cantrefs as _CANTREFS
+NEW += [P(*_p) for _p in _CANTREFS.PLACES]
+for _k, _v in _CANTREFS.LINKS.items():
+    LINKS[_k] = _v
+for _k, _v in _CANTREFS.PEOPLE.items():
+    PEOPLE[_k] = _v
 # Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
 import wool as _WOOLPL
 NEW += [P(*_p) for _p in _WOOLPL.PLACES]

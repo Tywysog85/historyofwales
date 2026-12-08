@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref page of Tegeingl (place-cantref-tegeingl.html), from the page's own text (8 Dec 2026)."""
+
+FAQ = {
+    "place-cantref-tegeingl.html": [
+        ("Where was the cantref of Tegeingl?",
+         "Between the River Clwyd and the estuary of the Dee in north-east Wales. It was the fourth cantref of the Perfeddwlad, the Middle Country between Gwynedd and Powys, and under the later princes of Gwynedd it took in the whole of what became Flintshire, as far south as Connah’s Quay and Cilcain.",
+         "Ble roedd cantref Tegeingl?",
+         "Rhwng afon Clwyd ac aber Dyfrdwy yng ngogledd-ddwyrain Cymru. Hwn oedd pedwerydd cantref y Berfeddwlad, y wlad ganol rhwng Gwynedd a Phowys, a than dywysogion diweddarach Gwynedd cymerai’r cyfan o’r hyn a ddaeth yn Sir y Fflint, hyd at Gei Connah a Chilcain yn y de."),
+        ("Where does the name Tegeingl come from?",
+         "From the Deceangli, a people of the Britons whom the Roman historian Tacitus named as the Decangi, living near the sea that looks towards Ireland. J. E. Lloyd placed them in Tegeingl, northern Flintshire. The stress falls on the first syllable, and the English called the cantref Englefield.",
+         "O ble daw’r enw Tegeingl?",
+         "O’r Deceangli, un o bobloedd y Brythoniaid a enwodd yr hanesydd Rhufeinig Tacitus yn Decangi, yn byw ger y môr sy’n wynebu Iwerddon. Gosododd J. E. Lloyd hwy yn Nhegeingl, gogledd Sir y Fflint. Ar y sillaf gyntaf y mae’r acen, ac Englefield oedd enw’r Saeson ar y cantref."),
+        ("What were the commotes of Tegeingl?",
+         "Three: Rhuddlan, Coleshill (Cwnsyllt) and Prestatyn. They carry the names of castles the Normans built to hold the land, which shows that the country was organised as a Welsh cantref after the princes of Gwynedd had won it back.",
+         "Beth oedd cymydau Tegeingl?",
+         "Tri: Rhuddlan, Cwnsyllt a Phrestatyn. Maent yn dwyn enwau cestyll a gododd y Normaniaid i ddal y tir, sy’n dangos i’r wlad gael ei threfnu’n gantref Cymreig wedi i dywysogion Gwynedd ei hennill yn ôl."),
+        ("How did Owain Gwynedd win Tegeingl?",
+         "He took Rhuddlan Castle and beat Madog ap Maredudd of Powys and the earl of Chester’s troops at Coleshill, and in 1149 Tegeingl was joined to Gwynedd. Henry II took it back in 1157, but Owain took Basingwerk in 1166, and in 1167, with the Lord Rhys and his brother Cadwaladr, he besieged Rhuddlan for three months, broke it and burned it with Prestatyn, ‘to the glory of the Welsh’, as Brut y Tywysogion says.",
+         "Sut yr enillodd Owain Gwynedd Degeingl?",
+         "Cipiodd gastell Rhuddlan a threchu Madog ap Maredudd o Bowys a milwyr iarll Caer yng Nghwnsyllt, ac yn 1149 unwyd Tegeingl â Gwynedd. Cipiodd Harri II hi’n ôl yn 1157, ond cymerodd Owain Basingwerk yn 1166, ac yn 1167, gyda’r Arglwydd Rhys a’i frawd Cadwaladr, gwarchaeodd ar Rhuddlan am dri mis, ei thorri a’i llosgi gyda Phrestatyn, er clod i’r Cymry, fel y dywed Brut y Tywysogion."),
+        ("Who was Gwenfrewi?",
+         "Gwenfrewi, or Winefride, was a saint of the early seventh century. Her father Tyfid is said to have been a man of Tegeingl and her mother Gwenlo a sister of St Beuno, who restored her to life at Holywell. Her remains were taken to Shrewsbury in 1138, and pilgrims have come to her well since at least 1115.",
+         "Pwy oedd Gwenfrewi?",
+         "Santes o ddechrau’r seithfed ganrif oedd Gwenfrewi. Dywedir bod ei thad, Tyfid, yn ŵr o Degeingl a’i mam, Gwenlo, yn chwaer i Feuno Sant, a’i hadferodd i fywyd yn Nhreffynnon. Aed â’i gweddillion i Amwythig yn 1138, ac mae pererinion wedi dod at ei ffynnon ers o leiaf 1115."),
+        ("What became of Tegeingl after 1282?",
+         "By the Statute of Rhuddlan, issued at Rhuddlan on the Sunday in Mid-Lent 1284, Edward I made it the heart of a new county: a Sheriff of Flint was set over ‘the Cantred of Englefeud’ with Maelor Saesneg and Hope, answering to the Justice of Chester. Flintshire kept its place through the Laws in Wales Acts of 1535 and 1542.",
+         "Beth a ddaeth o Degeingl wedi 1282?",
+         "Dan Statud Rhuddlan, a gyhoeddwyd yn Rhuddlan ar Sul Canol y Grawys 1284, gwnaeth Edward I hi’n galon sir newydd: gosodwyd Siryf y Fflint dros gantref Tegeingl gyda Maelor Saesneg a’r Hôb, i ateb i Ustus Caer. Cadwodd Sir y Fflint ei lle drwy Ddeddfau Cyfreithiau yng Nghymru 1535 a 1542."),
+    ],
+}
