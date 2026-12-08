@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Commons 429 on new pictures (8 Dec 2026):** when `tools/fetch_photos.py` gets "Too many requests", fetch the Geograph original (`curl geograph.org.uk/photo/<n>`, grep `s0.geograph.org.uk/photos/...jpg`) and save it under the same id with `fetch_photos.pid(name)`, writing both webp sizes and the `src/photo_files.json` line.
 - **Second fact-check, in practice (7 Dec 2026):** give the checker its own worktree with the writers' branches merged; it fixes the new `five_ten_*`/`textintro_*` files, then grep `inbrief_*`/`faq_*` of the same batch for the facts it changed (In Brief/FAQ are written before the check). `inbrief.py` keeps the FIRST entry (setdefault): a page already in `inbrief_top1.py` ignores a later batch file.
 Short forms; full wording in the archive (see the pointer at the end).
 
@@ -144,6 +145,7 @@ Short forms; full wording in the archive (see the pointer at the end).
 **Sources from the cloud**
 - **Blocked (403/429):** journals.library.wales, library.wales, rcahmw.gov.uk, Coflein, Commons `api.php`: use the PC's built-in browser (Welsh Journals: `/search?query=...`; IIIF manifest `iiif.llyfrgell.cymru/manifests/2.0/<issue>/manifest.json`, crops below). `Special:FilePath/<file>?width=600` curls fine; leftovers to the PC `photos` job. Post-1900 articles: facts in own words, credit the author.
 - **IIIF crops that fit one screenshot (7 Dec 2026):** request `/iiif/<image>/pct:8,<top>,84,38/790,/0/default.jpg` (a 38% band at 790 px fits the 800x600 browser shot whole); view page N of a search hit = manifest canvas N.
+- **When Welsh Journals and the PC browser are both out (8 Dec 2026):** most pre-1920 county journals and histories are on the Internet Archive: find the id with `archive.org/advancedsearch.php?q=title:(...)&fl[]=identifier&output=json`, then fetch `archive.org/download/<id>/<id>_djvu.txt` and grep it (Montgomeryshire Collections = `montycollections<NN>powyuoft`). NLW ballads are there too (`wg35-2-NNNN`). Pictures in an event top-up need a `figs` dict on the event's LONG entry (or a gallery key); `five_*.py` ADD cannot carry figs.
 - **OCR:** `pdftoppm -r 200 -gray -png`, then `OMP_THREAD_LIMIT=1 xargs -P4 tesseract`; text stays in the scratchpad.
 - **Fact-check before Ifan shares:** `curl` the live page; people via biography.wales, sites via Coflein/CPAT; local-society "firsts" are the usual slips.
 - **Wales Today:** `WT_SOURCES` in `src/forum.py` (Nation.Cymru feed, Golwg360 `/ffrwd`, Senedd cards via urllib); copies `src/wales_today_news.json`.
