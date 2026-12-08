@@ -178,7 +178,7 @@ CITES = dict([
 ])
 
 TITLE = "Caerau Hillfort: Six Thousand Years on a Hill in West Cardiff"
-TITLE_CY = "Bryngaer Caerau: Chwe Mil o Flynyddoedd ar Fryn yng Ngorllewin Caerdydd"
+TITLE_CY = "Bryngaer Caerau: Chwe Mil o Flynyddoedd ar Fryn yng Nghaerdydd"
 
 P_EN = [
     "On the western edge of Cardiff, above the houses of Caerau and Ely, a long green hill rises out of the city. Its slopes are wrapped in trees, and under the trees run three great banks of earth, one above the other. On the top, inside the banks, stand the broken walls and the grey tower of a little church. Buses pass below it and children play in its fields, and for years many people in the city hardly knew it was there.",

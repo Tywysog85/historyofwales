@@ -174,7 +174,7 @@ CITES = dict([
          _NPAST),
 ])
 
-TITLE = "The Newport Ship: a Great Ship of the Fifteenth Century in the Mud of the Usk"
+TITLE = "The Newport Ship: A Fifteenth-Century Ship in the Mud of the Usk"
 TITLE_CY = "Llong Casnewydd: Llong Fawr o’r Bymthegfed Ganrif yn Llaid Wysg"
 
 P_EN = [
