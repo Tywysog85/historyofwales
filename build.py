@@ -7839,6 +7839,8 @@ def main():
     import llms as LLMS   # /llms.txt and /llms-full.txt for AI tools (src/llms.py, Ifan 7 Dec 2026)
     for _n, _t in zip(("llms.txt", "llms-full.txt"), LLMS.make(pages, BASE_URL)):
         write(os.path.join(out, _n), _t)
+        if _n == "llms.txt":   # the home page in Markdown for AI agents that ask for it (SKILLS.md, "Markdown for agents")
+            write(os.path.join(out, "index.md"), _t)
     for name, text in SEO.split_sitemap(sm, BASE_URL).items():   # sitemap.xml lists one sitemap per kind of page
         write(os.path.join(out, name), text)
     write(os.path.join(out, SEO.LASTMOD_FILE), json.dumps(marks, separators=(",", ":"), sort_keys=True))

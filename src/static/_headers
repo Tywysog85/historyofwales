@@ -24,6 +24,11 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=()
 
+# The home page in Markdown for AI agents (Cloudflare URL Rewrite Rule sends Accept: text/markdown requests for / here; SKILLS.md).
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Vary: Accept
+
 /*.webp
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 /*.jpg
