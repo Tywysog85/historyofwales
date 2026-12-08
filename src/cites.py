@@ -1349,7 +1349,18 @@ def chip(ks, cy=False, prefix="cite", seen=None):
     which site.js moves beside the chip that opened it. Repeating the same card dozens of times made up to three
     quarters of a page's words repeats, which search engines read as padding (Google drop, 28 Nov 2026)."""
     e = lambda s: _html.escape(s, quote=True)
-    srcs = [S[k] for k in ks]
+    # two keys for the same document (two claim notes from one PDF) make one source in the chip and its card, with both
+    # notes under the one title (outside recheck, 8 Dec 2026: "WJEC +1" opened the same WJEC PDF twice)
+    groups, by_url = [], {}
+    for k in ks:
+        u = S[k].get("url")
+        if u and u in by_url:
+            groups[by_url[u]].append(k)
+        else:
+            if u:
+                by_url[u] = len(groups)
+            groups.append([k])
+    srcs = [S[gk[0]] for gk in groups]
     first = srcs[0]
     i = 0 if not cy else 1
     label = first["short"][i] + (f" +{len(srcs) - 1}" if len(srcs) > 1 else "")
@@ -1367,15 +1378,19 @@ def chip(ks, cy=False, prefix="cite", seen=None):
     if seen is not None:
         seen[key] = pid
     items = ""
-    for k, s in zip(ks, srcs):
+    for gk, s in zip(groups, srcs):
+        k = gk[0]
         url = (s.get("url_cy") or s["url"]) if cy else s["url"]
         title = f'<a href="{e(url)}" target="_blank" rel="noopener">{e(s["t"])} ↗</a>' if url else f'<i>{e(s["t"])}</i>'
         eng = " (Saesneg)" if cy and s.get("lang") == "en" else ""
         # a source's long note is written once per page too; site.js copies it into later cards when they open
-        note = "" if seen is not None and ("src", k) in seen else f'<span class="cite-n">{e(s["note"][i])}</span>'
-        if seen is not None:
-            seen[("src", k)] = 1
-        items += (f'<span class="cite-i" data-k="{e(k)}"><span class="cite-t">{title}</span><span class="cite-by">{e(s["by"][i] if isinstance(s["by"], tuple) else s["by"])}{eng}</span>'
+        note = ""
+        for kk in gk:
+            if not (seen is not None and ("src", kk) in seen):
+                note += f'<span class="cite-n" data-n="{e(kk)}">{e(S[kk]["note"][i])}</span>'
+            if seen is not None:
+                seen[("src", kk)] = 1
+        items += (f'<span class="cite-i" data-k="{e(k)}"{f' data-ks="{e(" ".join(gk))}"' if len(gk) > 1 else ""}><span class="cite-t">{title}</span><span class="cite-by">{e(s["by"][i] if isinstance(s["by"], tuple) else s["by"])}{eng}</span>'
                   f'{note}</span>')
     # a real button (it opens the card; the card holds the links), so Space and Enter both work and screen readers hear "button, collapsed"
     return (f'<span class="cite-w"><button type="button" class="cite{njc}" aria-expanded="false" aria-controls="{pid}" aria-label="{e(aria)}" data-cite>{e(label)}</button>{nj}'

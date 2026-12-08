@@ -160,9 +160,39 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # id, English, Welsh, start (English, Welsh, lat, lon), a line about the area (en, cy), its picture (a place id), its stops (stop ids;
 # the planner puts them in the best order and works out the times)
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
-CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 17 * 60, "orme": 16 * 60 + 45,
+CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 16 * 60, "orme": 16 * 60 + 45,
           "dinasbran": 16 * 60,   # a hilltop walk: down again before a winter dusk
           "chirk": 17 * 60}   # Chirk: last entry to the castle 4 PM, gardens shut at 4 in winter (National Trust; audit, 28 Nov 2026)
+
+# Opening hours for Plan a Day Out (outside recheck, 8 Dec 2026: a 1 PM start from Cardiff put Tinkinswood after it shut, and
+# from Blaenavon put Big Pit after its last entry). Each stop gets (opens, last entry, closes) in minutes after midnight, for
+# March to October and for November to February; visitplan.js picks by the month and never plans an arrival after last entry.
+# Cadw's unstaffed sites: 10 AM to 4 PM all year, last admission 30 minutes before closing (Cadw, Tinkinswood page, 8 Dec 2026).
+# Cadw's staffed sites: 9:30 AM to 5 PM in summer, 10 AM to 4 PM from November to February. Others: the safe common hours.
+# None = no set hours (a town, a church path, a site seen from the road).
+HOURS = {
+    "bigpit": ((570, 900, 960), (570, 900, 960)),     # open 9:30 AM to 4 PM, last entry 3 PM (museum.wales/bigpit, 8 Dec 2026)
+    "orme": ((570, 930, 1020), (570, 930, 1005)),     # last entry 3:30 PM (greatormemines.info)
+    "chirk": ((600, 960, 1020), (600, 960, 1020)),    # last entry to the castle 4 PM (National Trust)
+    "x-carew": ((600, 930, 1020), (660, 870, 900)),   # 11 AM to 3 PM in winter
+}
+_DAY = ((600, 930, 960), (600, 930, 960))
+
+
+def hours(pid, who, entry):
+    """(summer, winter) opening hours as (opens, last entry, closes), or None when the place has no set hours."""
+    if pid in HOURS:
+        return HOURS[pid]
+    if entry in ("outside",) or who in ("town",):
+        return None
+    if entry == "open" or who in ("land", "nrw"):
+        return ((0, 1170, 1230), (0, 930, 975))   # open land: in daylight (a winter dusk comes soon after 4 PM)
+    if who == "cadw" and entry in ("ticket", "partfree", "estate"):
+        return ((570, 990, 1020), (600, 930, 960))
+    if who == "amg":
+        return ((600, 960, 1020), (600, 960, 1020))   # Amgueddfa Cymru: 10 AM to 5 PM
+    return _DAY
+
 
 # A second day for a winter weekday (Monday to Thursday, November to March), where a ready-made day's sites close then
 # (27 Nov 2026 site check): every stop open on those days, each visited once, with its own times and map links.
@@ -412,7 +442,7 @@ def stops():
         la, lo = PARK_AT.get(pid, (p["lat"], p["lon"]))   # a hilltop you walk up to: drive to its car park
         out.append(dict(id=pid, en=p["en"], cy=p["cy"], lat=la, lon=lo, k=KIX[kind], m=m, w=w + .3, e=v["entry"],
                         who=list(wn), url=v["url"], pc=v["pc"], href=f"place-{pid}.html", dEn=p["dEn"], dCy=p["dCy"],
-                        pic=TH.thumb(pic[0]) if pic else "", ill=p["ill"], note=list(v["note"]) if v.get("note") else None))
+                        pic=TH.thumb(pic[0]) if pic else "", ill=p["ill"], note=list(v["note"]) if v.get("note") else None, h=hours(pid, who if isinstance(who, str) else "other", v["entry"])))
     # the Cadw sites with no place page yet
     root = os.path.dirname(g["SRC"])
     gp = os.path.join(root, "tools", "data", "sites_guardian.json")
@@ -451,12 +481,12 @@ def stops():
             slug = CADW_SLUG[n]
             out.append(dict(id="c-" + slug if slug else "c-" + str(pp.get("sm_number", "")).lower(), en=en, cy=cy, lat=x["lat"], lon=x["lon"], k=KIX[kind], m=m, w=w,
                             e=entry, who=["Cadw", "Cadw"], url=("https://cadw.gov.wales/visit/places-to-visit/" + slug) if slug else "", pc="",
-                            href="", dEn=line_en, dCy=line_cy, pic=pic, ill=KINDS[KIX[kind]][3], note=None))
+                            href="", dEn=line_en, dCy=line_cy, pic=pic, ill=KINDS[KIX[kind]][3], note=None, h=hours("c-" + slug, "cadw", entry)))
     for xid, x in EXTRA.items():
         en, cy, la, lo, kind, who, url, pc, entry, den, dcy, pk, m, w = x
         pic = TH.thumb(f"gallery/{pk}-s.webp") if pk and pk in g["GP"].GALLERY else ""
         out.append(dict(id=xid, en=en, cy=cy, lat=la, lon=lo, k=KIX[kind], m=m, w=w, e=entry, who=list(who), url=url, pc=pc, href="",
-                        dEn=den, dCy=dcy, pic=pic, ill=KINDS[KIX[kind]][3], note=None))
+                        dEn=den, dCy=dcy, pic=pic, ill=KINDS[KIX[kind]][3], note=None, h=hours(xid, "other", entry)))
     ids = [s["id"] for s in out]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup:
@@ -674,8 +704,10 @@ def stop_li(s, n, ta, tl):
 
 # ---------- the pages ----------
 NOTE_EN = ("I estimate drive times from the distance, assuming travel in an ordinary car on Welsh roads. Allow more time in summer and on mountain roads. "
+           "The planner keeps to each place’s usual opening hours and last entry (winter hours from November to February). "
            "Check the official page of each place before you travel: times change, and some sites close in winter or on certain days.")
 NOTE_CY = ("Ein hamcangyfrif ni o’r pellter yw’r amseroedd gyrru, ar gyfer car cyffredin ar ffyrdd Cymru: caniatewch fwy yn yr haf ac ar ffyrdd mynydd. "
+           "Mae’r cynllunydd yn cadw at oriau agor arferol pob lle a’r mynediad olaf (oriau’r gaeaf o fis Tachwedd hyd fis Chwefror). "
            "Edrychwch ar dudalen swyddogol pob lle cyn teithio: mae amseroedd yn newid, ac mae rhai safleoedd yn cau yn y gaeaf neu ar ddyddiau penodol.")
 
 
@@ -699,7 +731,7 @@ def area_cards(skip=None):
 def _payload(S, T):
     geo = g["geo"]
     return dict(s=[[s["id"], s["en"], s["cy"], s["lat"], s["lon"], s["k"], s["m"], s["w"], s["e"], s["who"][0], s["who"][1], s["url"], s["pc"], s["href"],
-                    s["dEn"], s["dCy"], s["pic"], s["ill"], *(s["note"] or ["", ""])] for s in S],
+                    s["dEn"], s["dCy"], s["pic"], s["ill"], *(s["note"] or ["", ""]), s["h"] and [list(x) for x in s["h"]]] for s in S],
                 t=T, K=[[k[1], k[2]] for k in KINDS], L={k: list(v) for k, v in LENGTHS.items()}, B=[[list(m), list(h), [list(x) for x in br]] for m, h, br in BARRIERS],
                 E={k: list(v) for k, v in ENTRY.items()}, G=[geo["minx"], geo["maxy"], geo["k"], geo["sc"], geo["W"], geo["H"]],
                 sp=g.get("SPRITE_URL", "sprite.svg"), C=[ROAD, KMH, PARK, LUNCH], A=[[a[0], a[1], a[2], a[3][0]] for a in AREAS])

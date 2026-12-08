@@ -715,11 +715,11 @@ def news_pages(d, link):
     return WN.GROUPS.get(f"{d}|{link}") or WN.batch_pages(f"{d}|{link}") or WN.GROUPS.get(link, [])
 
 
-def news_group(link, d=""):
-    """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
+def news_titles(link, d=""):
+    """[(page name, (English title, Welsh title))] for every page a grouped line of What’s new names."""
     names = [_old_name(a) for a in news_pages(d, link)]
     if not names:
-        return ""
+        return []
     if not _NEWS_TITLES:
         _NEWS_TITLES.update({x["u"]: (x["t"], x["c"]) for x in search_index()})
     def one(nm):
@@ -728,10 +728,18 @@ def news_group(link, d=""):
             raise SystemExit(f"src/whatsnew.py GROUPS: no page title found for {nm}")
         if nm.startswith("library-"):   # a Library part's search title carries its other-language name: "Bede on the Britons (Beda ...)"
             t = tuple(re.sub(r"\s*\([^()]*\)$", "", x) for x in t)
-        return f'<li><a href="{nm}">{bi(*t)}</a></li>'
-    k = len(names)
+        return nm, t
+    return [one(nm) for nm in names]
+
+
+def news_group(link, d=""):
+    """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
+    items = news_titles(link, d)
+    if not items:
+        return ""
+    k = len(items)
     return (f'<details class="n-group"><summary>{bi(f"The {k} pages in this update", f"Y {k} tudalen yn y diweddariad hwn")}</summary>'
-            f'<ul>{"".join(one(nm) for nm in names)}</ul></details>')
+            f'<ul>{"".join(f"<li><a href={chr(34)}{nm}{chr(34)}>{bi(*t)}</a></li>" for nm, t in items)}</ul></details>')
 
 
 def news_item(n, big=False):
@@ -794,10 +802,10 @@ def whatsnew_pages():
                  + (f'<a class="btn" href="{order[i + 1]}">{bi(_wn_part_name(order[i + 1]), _wn_part_name(order[i + 1], True))} →</a>' if i + 1 < len(order) else "") + "</div>")
         main = (hero("today", f'<a href="index.html">{SITE}</a> / <a href="whatsnew.html">{bi("What’s new", "Beth sy’n newydd")}</a>', "book", "What’s new", "Beth sy’n newydd",
                      f"New on the Site, {en}", f"Newydd ar y wefan, {cy}",
-                     f"The {len(parts[p])} updates to the site in the {en.lower()}: new pages, long reads, legends and games, newest first.",
+                     f"The {len(parts[p])} updates to the site in the {en[:1].lower() + en[1:]}: new pages, long reads, legends and games, newest first.",
                      f"Y {len(parts[p])} diweddariad i’r wefan yn {cy[:1].lower() + cy[1:]}: tudalennau, erthyglau, chwedlau a gemau newydd, y mwyaf newydd yn gyntaf.", art="senedd")
                 + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in parts[p])}</ul>{pager}{archive(p)}</div>', top=True))
-        out[p] = page(p, f"What’s new, {en} · History of Wales", f"Everything added to History of Wales in the {en.lower()}: new pages, long reads, legends, people and games.", main,
+        out[p] = page(p, f"What’s new, {en} · History of Wales", f"Everything added to History of Wales in the {en[:1].lower() + en[1:]}: new pages, long reads, legends, people and games.", main,
                       era="today", og_type="website", active="whatsnew.html")
     return out
 
@@ -824,7 +832,8 @@ def news_ids():
     for k in range(len(WN.NEWS) - 1, -1, -1):
         d, link = WN.NEWS[k][0], WN.NEWS[k][5]
         n = seen[(d, link)] = seen.get((d, link), 0) + 1
-        out[k] = (f"{d}-{link}" + ("" if n == 1 else f"-{n}"), f"{d}T12:{n - 1:02d}:00Z")
+        hm = WN.TIMES.get(f"{d}|{link}")   # when it went live, where known; else noon (outside recheck, 8 Dec 2026)
+        out[k] = (f"{d}-{link}" + ("" if n == 1 else f"-{n}"), f"{d}T{hm}:{n - 1:02d}Z" if hm else f"{d}T12:{n - 1:02d}:00Z")
     ids = [v[0] for v in out.values()]
     assert len(ids) == len(set(ids)), "two news lines would share a feed id"
     return out
@@ -847,7 +856,11 @@ def feed_xml(otd, cy=False):
     ids = news_ids()
     for k, (d, te, tc, se, sc, link) in enumerate(WN.NEWS):
         nid, when = ids[k]
-        entries.append((tc if cy else te, BASE_URL + pre + link, f"{BASE_URL}{pre}whatsnew.html#{nid}", when, f"<p>{xesc(sc if cy else se)}</p>"))
+        body = f"<p>{xesc(sc if cy else se)}</p>"
+        group = news_titles(link, d)   # a grouped line lists every page it brings, not just its main link (outside recheck, 8 Dec 2026)
+        if group:
+            body += "<ul>" + "".join(f'<li><a href="{xesc(BASE_URL + pre + nm)}">{xesc(t[1] if cy else t[0])}</a></li>' for nm, t in group) + "</ul>"
+        entries.append((tc if cy else te, BASE_URL + pre + link, f"{BASE_URL}{pre}whatsnew.html#{nid}", when, body))
     updated = max(x[3] for x in entries)
     name = "feed-cy.xml" if cy else "feed.xml"
     out = [f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{"cy" if cy else "en-GB"}">',
@@ -856,7 +869,7 @@ def feed_xml(otd, cy=False):
            f'<link href="{BASE_URL}{pre}"/>', f'<link rel="self" href="{BASE_URL}{name}"/>', f"<id>{BASE_URL}{pre}</id>", f"<updated>{updated}</updated>",
            f"<author><name>{'Hanes Cymru' if cy else 'History of Wales'}</name></author>", f"<icon>{BASE_URL}icon-192.png</icon>"]
     for t, link, i, when, body in entries:
-        out.append(f'<entry><title>{xesc(t)}</title><link href="{xesc(link)}"/><id>{xesc(i)}</id><updated>{when}</updated><content type="html">{xesc(body)}</content></entry>')
+        out.append(f'<entry><title>{xesc(t)}</title><link href="{xesc(link)}"/><id>{xesc(i)}</id><published>{when}</published><updated>{when}</updated><content type="html">{xesc(body)}</content></entry>')
     return "\n".join(out) + "\n</feed>\n"
 
 
@@ -898,7 +911,7 @@ def nav(active="", skip="#main", home=False):
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
-            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have visited‖Eich taith: y tudalennau a agoroch" aria-label="0 pages visited: your journey‖0 tudalen wedi’u hagor: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages visited", "tudalen wedi’u hagor")}</span></a>'
+            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: the ages, people, places, stories and legends you have read‖Eich taith: yr oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau a ddarllenoch" aria-label="0 pages visited: your journey‖0 tudalen wedi’u hagor: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages visited", "tudalen wedi’u hagor")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
@@ -1510,6 +1523,18 @@ PERSON_EXTRA = {"arthur": arthur_extra}
 
 CENTURY_CY = {1: "gyntaf", 2: "2il", 3: "3edd", 4: "4edd", 5: "5ed", 6: "6ed", 7: "7fed", 8: "8fed", 9: "9fed", 10: "10fed", 11: "11eg", 12: "12fed", 13: "13eg",
           14: "14eg", 15: "15fed", 16: "16eg", 17: "17eg", 18: "18fed", 19: "19eg", 20: "20fed", 21: "21ain"}
+
+
+def latlon(lat, lon, cy=False):
+    """'53.218° N, 3.436° W'; on Welsh pages the points of the compass in full, '53.218° Gogledd, 3.436° Gorllewin'
+    (outside recheck, 8 Dec 2026; the site already writes '65° Gogledd' in its Welsh text)."""
+    ns = ("Gogledd", "De") if cy else ("N", "S")
+    ew = ("Dwyrain", "Gorllewin") if cy else ("E", "W")
+    return f"{abs(lat):.3f}° {ns[0] if lat >= 0 else ns[1]}, {abs(lon):.3f}° {ew[0] if lon >= 0 else ew[1]}"
+
+
+def latlon_bi(lat, lon):
+    return bi(latlon(lat, lon), latlon(lat, lon, True))
 
 
 def date_cy(d):
@@ -2131,7 +2156,7 @@ def place_page(pl):
     related = sorted(related, key=lambda ev: D.EVENTS.index(ev))[:14]
     near = sorted([x for x in D.PLACES if x["id"] != pid], key=lambda x: (x["lat"] - pl["lat"]) ** 2 + ((x["lon"] - pl["lon"]) * 0.61) ** 2)[:3]
     osm = f'https://www.openstreetmap.org/?mlat={pl["lat"]}&mlon={pl["lon"]}#map=14/{pl["lat"]}/{pl["lon"]}'
-    meta = (f'<div class="person-meta"><span>{bi(pl["year"], date_cy(pl["year"]))}</span> <span>{pl["lat"]:.3f}° N, {abs(pl["lon"]):.3f}° W</span> '
+    meta = (f'<div class="person-meta"><span>{bi(pl["year"], date_cy(pl["year"]))}</span> <span>{latlon_bi(pl["lat"], pl["lon"])}</span> '
             f'<a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a> <a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a></div>')
     rl = realm_links(f"place-{pid}.html") + saints_links(f"place-{pid}.html")
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
@@ -4335,7 +4360,7 @@ def journey_page():
         dict(k="place", en="Places", cy="Lleoedd", items=[[p["id"], p["en"], p["cy"], f'place-{p["id"]}.html'] for p in D.PLACES]),
     ]
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "Your journey", "Eich taith", "Your journey through Welsh history", "Eich taith drwy hanes Cymru",
-                 "Every page you visit is ticked off here. Selected people, places and legends are cards to collect in sets, and games earn badges. This page keeps your reading progress and collected cards on this device.", "Mae pob tudalen a agorwch yn cael ei thicio yma. Mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Mae’r dudalen hon yn cadw eich cynnydd darllen a’ch cardiau ar y ddyfais hon.", art="sword")
+                 "Track your progress across the pages listed here: the ages, people, places, stories and legends. Each one you read is ticked off. Selected people, places and legends are cards to collect in sets, and games earn badges. This page keeps your reading progress and collected cards on this device.", "Dilynwch eich cynnydd ar draws y tudalennau a restrir yma: yr oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau. Caiff pob un a ddarllenwch ei thicio. Mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Mae’r dudalen hon yn cadw eich cynnydd darllen a’ch cardiau ar y ddyfais hon.", art="sword")
             + f'<section><div class="wrap"><div id="journey-root"><noscript>Your journey needs JavaScript.</noscript></div></div></section>' + cards_section())
     extra = f'<script>var JOURNEY={json.dumps(groups, ensure_ascii=False, separators=(",", ":"))};</script>\n'
     return page("journey.html", "Your journey · History of Wales", "Track the pages you have visited and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
@@ -5945,7 +5970,7 @@ EVT = [[n for n, t in enumerate(TLT) if _TLT_RX[t[0]][0].search(ev[5] + " " + ev
 DATA = dict(
     TLT=TLT, EVT=EVT,
     PDCY={p[0]: date_cy(p[2]) for p in D.PEOPLE if date_cy(p[2]) != p[2]},  # Welsh dates of people where they differ
-    ERAS=D.ERAS, EVENTS=D.EVENTS, PLACES=[dict(p, ph=place_ph(p['id']), vis=map_visit(p)) for p in D.PLACES], PEOPLE=D.PEOPLE, READING=D.READING, ONLINE=D.ONLINE,
+    ERAS=D.ERAS, EVENTS=D.EVENTS, PLACES=[dict(p, ph=place_ph(p['id']), vis=map_visit(p), yCy=date_cy(p['year'])) for p in D.PLACES], PEOPLE=D.PEOPLE, READING=D.READING, ONLINE=D.ONLINE,
     CENSUS=D.CENSUS, KINGDOMS=D.KINGDOMS, LA=la, WORDS=WORD_POOL, WORDS_N=HOME_WORDS,
     TRAILS=[dict(id=t["id"], en=t["en"], cy=t["cy"], ill=t["ill"], n=len(trail_stops(t)), introEn=t["introEn"][0], introCy=t["introCy"][0]) for t in L.TRAILS],
     AUDIO=sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'static', 'audio')) if f.endswith('.mp3')) if os.path.isdir(os.path.join(SRC, 'static', 'audio')) else [],
@@ -5962,6 +5987,8 @@ DATA = dict(
     # the people who are not "recorded", and the words of the labels
     EVK="".join(EVID.event_kind(ev) if ev[0] in EVID.EARLY else "-" for ev in D.EVENTS),
     PEVK={p[0]: EVID.person_kind(p) for p in D.PEOPLE if EVID.person_kind(p) != "r"}, EVL=EVID.LABELS,
+    # the Timeline challenge says where a date comes from tradition (src/evidence.py EVENT_TRADITION; outside recheck, 8 Dec 2026)
+    EVTR={str(i): EVID.EVENT_TRADITION[ev[5]] for i, ev in enumerate(D.EVENTS) if ev[5] in EVID.EVENT_TRADITION}, TRL=EVID.TRADITION_LABELS,
     # the source and date beside an "early chronicle" label (src/evidence.py SOURCES): by event number and by person slug
     EVSRC={str(i): EVID.event_src_key(ev) for i, ev in enumerate(D.EVENTS) if ev[0] in EVID.EARLY and EVID.event_src_key(ev)},
     PSRC={p[0]: EVID.person_src_key(p) for p in D.PEOPLE if EVID.person_src_key(p)}, SRCN=EVID.SOURCES,
@@ -6379,7 +6406,7 @@ def ssr_place_card(pid="caernarfon"):
     art = (f'<div class="art has-photo"><img src="{e(ph[0])}" alt="{e(ph[2])}" referrerpolicy="no-referrer"></div>' if ph
            else f'<div class="art"><svg aria-hidden="true"><use href="#i-{p["ill"]}"/></svg></div>')
     return (art + f'<div style="display:grid;gap:.3rem"><h3>{bi(p["en"], p["cy"])}</h3></div>'
-            f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{bi(p["year"], date_cy(p["year"]))}</span><span>{p["lat"]:.3f}° N, {abs(p["lon"]):.3f}° W</span></div>'
+            f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{bi(p["year"], date_cy(p["year"]))}</span><span>{latlon_bi(p["lat"], p["lon"])}</span></div>'
             f'<p class="desc">{bi(p["dEn"], p["dCy"])}</p>{ssr_visit_line(p)}<div style="display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center">'
             f'<a class="wl" href="place-{p["id"]}.html">{bi(p["en"], p["cy"])}</a></div>')
 

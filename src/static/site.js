@@ -255,7 +255,7 @@
     setTimeout(function () {
       var r = chip.getBoundingClientRect(); if (!r.width) return;
       var h = d.createElement("div"); h.className = "chip-hint"; h.setAttribute("role", "status");
-      h.innerHTML = "<b>" + T("Your journey", "Eich taith") + "</b>" + T("Every page you visit is counted here, and games earn badges. Tap the circle to see them.", "Mae pob tudalen a agorwch yn cael ei chyfrif yma, ac mae gemau’n ennill bathodynnau. Tapiwch y cylch i’w gweld.");
+      h.innerHTML = "<b>" + T("Your journey", "Eich taith") + "</b>" + T("The ages, people, places, stories and legends you read are counted here, and games earn badges. Tap the circle to see the list.", "Mae’r oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau a ddarllenwch yn cael eu cyfrif yma, ac mae gemau’n ennill bathodynnau. Tapiwch y cylch i weld y rhestr.");
       d.body.appendChild(h);
       var w = h.offsetWidth, left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2));
       h.style.left = left + "px"; h.style.top = (r.bottom + 12) + "px"; h.style.setProperty("--ax", (r.left + r.width / 2 - left - 6) + "px");
@@ -362,9 +362,12 @@
     var w = chip.closest(".cite-w");   /* one card per source on a page (src/cites.py): move it beside the chip that opened it */
     if (w && pop.parentNode !== w) w.appendChild(pop);
     Array.prototype.forEach.call(pop.querySelectorAll(".cite-i[data-k]"), function (it) {   /* fill in a note written earlier on the page */
-      if (it.querySelector(".cite-n")) return;
-      var src = d.querySelector('.cite-i[data-k="' + it.getAttribute("data-k").replace(/["\\]/g, "\\$&") + '"] .cite-n');
-      if (src) it.appendChild(src.cloneNode(true));
+      (it.getAttribute("data-ks") || it.getAttribute("data-k")).split(" ").forEach(function (k) {   /* one item can hold two notes from one document */
+        var q = '.cite-n[data-n="' + k.replace(/["\\]/g, "\\$&") + '"]';
+        if (it.querySelector(q)) return;
+        var src = d.querySelector(q);
+        if (src) it.appendChild(src.cloneNode(true));
+      });
     });
     pop.hidden = false; pop.style.left = ""; chip.setAttribute("aria-expanded", "true");
     open = { chip: chip, pop: pop };

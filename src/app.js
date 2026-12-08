@@ -48,7 +48,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* event fields */
   var E_ERA = 0, E_Y = 1, E_C = 2, E_END = 3, E_DAY = 4, E_TEN = 5, E_TCY = 6, E_BEN = 7, E_BCY = 8, E_KEY = 9, E_PLACE = 10, E_SRC = 11;
   function yearLabel(e) {
-    var y = e[E_Y], c = e[E_C] ? "c. " : "", end = e[E_END] ? "–" + e[E_END] : "";
+    var y = e[E_Y], c = e[E_C] ? T("c. ", "tua ") : "", end = e[E_END] ? "–" + e[E_END] : "";
     if (y < 0) return c + fmt(y) + " " + T("BC", "CC");
     if (y < 1000) return T(c + "AD " + y, c + y + " OC");  // "AD 560" (Ifan, 19 Nov 2026); Welsh keeps "560 OC"
     return c + y + end;
@@ -866,20 +866,28 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var tlQ = "", TL_HAY = null;
   function fold(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’'`]/g, ""); }
   function tlYear(q) {
-    var m = /^(?:c\.?\s*)?(\d{1,3}(?:,\d{3})+|\d+)\s*(bc|bce|cc|ad|ce|oc)?\.?$/i.exec(q.trim());
-    if (!m) return null;
-    var y = +m[1].replace(/,/g, ""), suf = (m[2] || "").toLowerCase();
-    return suf === "bc" || suf === "bce" || suf === "cc" || (!suf && y > new Date().getFullYear() + 1) ? -y : y;
+    /* the era before or after the year: "AD 48", "48 AD", "c. AD 48", "BC 560", "560 BC", "48 OC", "tua 560 CC" (outside recheck, 8 Dec 2026) */
+    var m = /^(?:(?:c|ca|circa)\.?\s*|tua\s+)?(?:(bc|bce|cc|ad|ce|oc)\.?\s*)?(\d{1,3}(?:,\d{3})+|\d+)\s*(bc|bce|cc|ad|ce|oc)?\.?$/i.exec(q.trim());
+    if (!m || (m[1] && m[3])) return null;
+    var y = +m[2].replace(/,/g, ""), suf = (m[1] || m[3] || "").toLowerCase();
+    return suf === "bc" || suf === "bce" || suf === "cc" || (!suf && y >= 3000) ? -y : y;  /* a bare "2090" is a year to come, "5000" is BC */
   }
   function tlFind(go) {
     var q = tlQ.trim(), msg = $("#tl-msg"), list = $("#tl-hits"), hits = [], y = tlYear(q), MAX = window.matchMedia && matchMedia("(max-width: 860px)").matches ? 5 : 8;  /* five rows on phones, like the map */
     if (!q) { msg.textContent = ""; list.innerHTML = ""; return; }
+    var y0 = EVENTS[0][E_Y], y1 = EVENTS[EVENTS.length - 1][E_Y], yl = function (v) { return v < 0 ? fmt(-v) + T(" BC", " CC") : v < 1000 ? T("AD " + v, v + " OC") : String(v); };
+    if (y !== null && (y < y0 || y > y1)) {
+      /* a year outside the timeline: say so, rather than jump to the nearest event (outside recheck, 8 Dec 2026) */
+      msg.textContent = T("The timeline runs from " + yl(y0) + " to " + yl(y1) + ", so " + yl(y) + " is outside it. Try a year in between.",
+        "Mae’r llinell amser yn rhedeg o " + yl(y0) + " hyd " + yl(y1) + ", felly mae " + yl(y) + " y tu allan iddi. Rhowch gynnig ar flwyddyn yn y canol.");
+      list.innerHTML = ""; return;
+    }
     if (y !== null) {
       hits = EVENTS.map(function (e, i) { return i; }).sort(function (a, b) { return Math.abs(EVENTS[a][E_Y] - y) - Math.abs(EVENTS[b][E_Y] - y) || a - b; }).slice(0, 5);
       var best = hits[0];
       hits.sort(function (a, b) { return a - b; });
       hits.splice(hits.indexOf(best), 1); hits.unshift(best);  /* the nearest first (Enter goes there), then the others in date order */
-      msg.textContent = T("Nearest to ", "Agosaf at ") + (y < 0 ? fmt(-y) + T(" BC", " CC") : y) + ":";
+      msg.textContent = T("Nearest to ", "Agosaf at ") + yl(y) + ":";
     } else {
       if (!TL_HAY) TL_HAY = EVENTS.map(function (e) { return [fold(e[E_TEN] + " " + e[E_TCY]), fold(e[E_TEN] + " " + e[E_TCY] + " " + e[E_BEN] + " " + e[E_BCY])]; });
       var words = fold(q).split(/\s+/).filter(Boolean), inT = [], inB = [];
@@ -900,6 +908,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function tlJump(i) {
     if (tlEra !== "all" && EVENTS[i][E_ERA] !== tlEra) setTlEra("all");
+    /* a result outside the chosen subject: show "All" first, so the event is there to go to (outside recheck, 8 Dec 2026) */
+    if (!tlKeep(EVENTS[i], i)) { tlTopic = ""; renderTimeline(); }
     var el = document.getElementById("ev-" + i); if (!el) return;
     $$("#tl-hits .near-go").forEach(function (b) { b.classList.toggle("on", +b.dataset.ev === i); });
     $$("#events .ev.hit").forEach(function (x) { x.classList.remove("hit"); });
@@ -973,10 +983,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     chipRowKeep(mf, sl);
     $("#pins").innerHTML = PLACES.map(function (p) {
       var xy = proj(p.lat, p.lon), right = xy[0] > 430;
-      return '<g class="pin' + (p.id === sel ? " sel" : "") + (mapEra !== "all" && p.era !== mapEra ? " dim" : "") + '" data-era="' + p.era + '" data-pid="' + p.id + '" tabindex="0" role="button" aria-label="' + esc(T(p.en, p.cy)) + '" transform="translate(' + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ')">' +
+      return '<g class="pin' + (p.id === sel ? " sel" : "") + (mapEra !== "all" && p.era !== mapEra ? ' dim" tabindex="-1" aria-hidden="true' : '" tabindex="0') + '" data-era="' + p.era + '" data-pid="' + p.id + '" role="button" aria-label="' + esc(T(p.en, p.cy)) + '" transform="translate(' + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ')">' +
         '<circle class="halo" r="20"/><circle class="dot" r="7"/><text class="lbl" x="' + (right ? -14 : 14) + '" y="4" text-anchor="' + (right ? "end" : "start") + '">' + esc(T(p.en, p.cy)) + "</text></g>";
     }).join("");
     var top = document.querySelector("#pins .pin.sel"); if (top) top.parentNode.appendChild(top);  /* the chosen pin and its name are drawn over its neighbours */
+  }
+  /* "53.218° N, 3.436° W"; Welsh in full, "53.218° Gogledd, 3.436° Gorllewin" (as build.py latlon) */
+  function latLon(p) {
+    return Math.abs(p.lat).toFixed(3) + "° " + (p.lat >= 0 ? T("N", "Gogledd") : T("S", "De")) + ", " + Math.abs(p.lon).toFixed(3) + "° " + (p.lon >= 0 ? T("E", "Dwyrain") : T("W", "Gorllewin"));
   }
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
   function selectPlace(id) {
@@ -992,12 +1006,18 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var art = p.ph ? '<div class="art has-photo"><img src="' + p.ph[0] + '" alt="' + esc(T(p.ph[2], p.ph[3])) + '" referrerpolicy="no-referrer" onerror="var a=this.parentNode;a.className=\'art\';a.innerHTML=\'<svg aria-hidden=&quot;true&quot;><use href=&quot;#i-' + p.ill + '&quot;/></svg>\'"></div>' : '<div class="art"><svg aria-hidden="true"><use href="#i-' + p.ill + '"/></svg></div>';
     card.innerHTML = art +
       '<div style="display:grid;gap:.3rem"><h3>' + esc(T(p.en, p.cy)) + "</h3>" + (other !== T(p.en, p.cy) ? '<span class="cy-name">' + esc(other) + "</span>" : "") + "</div>" +
-      '<div class="meta"><span><b>' + T(E.en, E.cy) + "</b></span><span>" + esc(p.year) + "</span><span>" + p.lat.toFixed(3) + "° N, " + Math.abs(p.lon).toFixed(3) + "° W</span></div>" +
+      '<div class="meta"><span><b>' + T(E.en, E.cy) + "</b></span><span>" + esc(T(p.year, p.yCy || p.year)) + "</span><span>" + latLon(p) + "</span></div>" +
       '<p class="desc">' + esc(T(p.dEn, p.dCy)) + "</p>" + (p.vis ? '<p class="pc-visit"><b>' + T("Visit", "Ymweld") + ':</b> ' + esc(cap(T(p.vis[0], p.vis[1]))) + " · " + esc(T(p.vis[3], p.vis[4])) + (p.vis[5] ? " · " + esc(p.vis[5]) : "") + (p.vis[2] ? ' · <a href="' + esc(p.vis[2]) + '" target="_blank" rel="noopener">' + T("Times and prices", "Amseroedd a phrisiau") + " ↗</a>" : "") + ' · <a href="' + esc(p.vis[6]) + '" target="_blank" rel="noopener">' + T("Directions", "Cyfarwyddiadau") + " ↗</a></p>" : "") + '<div style="display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center"><a class="wl" href="place-' + p.id + '.html">' + esc(T(p.en, p.cy)) + "</a>" + (p.ph ? '<a class="credit" href="' + p.ph[1] + '" target="_blank" rel="noopener">' + T("Photo: Wikimedia Commons", "Llun: Wikimedia Commons") + " ↗</a>" : "") + "</div>" +
       '<div class="row">' + (evIdx >= 0 ? '<button type="button" class="btn" data-tl="' + evIdx + '">' + T("See it on the timeline", "Gweld ar y llinell amser") + "</button>" : "<span></span>") +
       '<div class="nav-btns"><button type="button" class="icon-btn" id="pl-prev" aria-label="' + T("Previous place", "Lle blaenorol") + '"><svg><use href="#i-left"/></svg></button><span class="people-count" style="align-self:center;min-width:3.2rem;text-align:center">' + (i + 1) + " / " + visible.length + '</span><button type="button" class="icon-btn" id="pl-next" aria-label="' + T("Next place", "Lle nesaf") + '"><svg><use href="#i-right"/></svg></button></div></div>';
-    $("#pl-prev").onclick = function () { selectPlace(visible[(i - 1 + visible.length) % visible.length].id); };
-    $("#pl-next").onclick = function () { selectPlace(visible[(i + 1) % visible.length].id); };
+    /* Previous / Next keep the keyboard on the same button and the address on the new place (outside recheck, 8 Dec 2026) */
+    var step = function (d, bid) {
+      var to = visible[(i + d + visible.length) % visible.length].id; selectPlace(to);
+      var b = document.getElementById(bid); if (b) b.focus({ preventScroll: true });
+      if (history.replaceState && HAS_MAP) history.replaceState(null, "", "#lle-" + to);
+    };
+    $("#pl-prev").onclick = function () { step(-1, "pl-prev"); };
+    $("#pl-next").onclick = function () { step(1, "pl-next"); };
   }
   /* A tap picks the nearest pin within reach, not only the dot under the finger: about 48 px across on touch
      screens, 24 px with a mouse. Where pins crowd together the closest one wins, so small dots are easy to hit on phones. */
@@ -1016,7 +1036,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (!best && hit && !hit.classList.contains("dim")) best = hit.dataset.pid;
     if (best) selectPlace(best);
   });
-  $("#pins").addEventListener("keydown", function (ev) { var g = ev.target.closest(".pin"); if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); selectPlace(g.dataset.pid); var n = $('.pin[data-pid="' + g.dataset.pid + '"]'); if (n) n.focus(); } });
+  $("#pins").addEventListener("keydown", function (ev) { var g = ev.target.closest(".pin:not(.dim)"); if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); selectPlace(g.dataset.pid); var n = $('.pin[data-pid="' + g.dataset.pid + '"]'); if (n) n.focus(); } });
 
   /* ---------- Map: kingdoms ---------- */
   var kgStage = 5, kgTimer = 0, kgDrag = false;
@@ -1414,7 +1434,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
                              : (age ? age + ": " : "") + T(rows.length + " places, oldest first:", rows.length + " lle, yr hynaf yn gyntaf:");
     list.innerHTML = shown.map(function (x) {
       var p = x[1], E = ERA[p.era], d = nearAt ? hwMi(x[0]) + " · " : "";
-      return '<li data-era="' + p.era + '"><button type="button" class="near-go' + (p.id === sel ? " on" : "") + '" data-pid="' + p.id + '"><b>' + esc(T(p.en, p.cy)) + "</b><span>" + d + esc(p.year) + (age ? "" : " · " + esc(T(E.en, E.cy))) + "</span></button></li>";
+      return '<li data-era="' + p.era + '"><button type="button" class="near-go' + (p.id === sel ? " on" : "") + '" data-pid="' + p.id + '"><b>' + esc(T(p.en, p.cy)) + "</b><span>" + d + esc(T(p.year, p.yCy || p.year)) + (age ? "" : " · " + esc(T(E.en, E.cy))) + "</span></button></li>";
     }).join("");
     more.hidden = rows.length <= nearN;
     more.textContent = T("More places", "Rhagor o leoedd") + " (" + (rows.length - shown.length) + ")";
@@ -1484,7 +1504,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     res.innerHTML = near.map(function (x) {
       var p = x[1], d = hwMi(x[0]), name = esc(T(p.en, p.cy));
       var pin = document.querySelector('.map-teaser .pin[data-pid="' + p.id + '"]'); if (pin) pin.classList.add("hl");
-      return '<li class="mh-place wl-card" data-era="' + p.era + '"><span class="mh-ph">' + (p.ph ? '<img src="' + esc(p.ph[0]) + '" alt="" loading="lazy" decoding="async">' : "") + '</span><span class="mh-pt"><b>' + name + "</b><small>" + d + " · " + esc(p.year) + '</small></span><a class="wl" href="place-' + p.id + '.html">' + name + "</a></li>";
+      return '<li class="mh-place wl-card" data-era="' + p.era + '"><span class="mh-ph">' + (p.ph ? '<img src="' + esc(p.ph[0]) + '" alt="" loading="lazy" decoding="async">' : "") + '</span><span class="mh-pt"><b>' + name + "</b><small>" + d + " · " + esc(T(p.year, p.yCy || p.year)) + '</small></span><a class="wl" href="place-' + p.id + '.html">' + name + "</a></li>";
     }).join("");
     if (you) {
       var xy = proj(mhAt.lat, mhAt.lon);
@@ -1521,6 +1541,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     }
     return { cards: pick, order: [], done: false };
   }
+  /* a date that comes from tradition says so beside it: "c. AD 63 (Glastonbury tradition holds)" (outside recheck, 8 Dec 2026) */
+  function trLabel(i) { var k = D.EVTR && D.EVTR[i], l = k && D.TRL && D.TRL[k]; return l ? " (" + T(l[0], l[1]) + ")" : ""; }
   function newGame() { G = { round: 1, total: 0, r: gameRound() }; renderGame(); }
   function renderGame() {
     if (!G) return newGame();
@@ -1541,7 +1563,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       '<ol class="g-cards">' + r.cards.map(function (i) {
         var e = EVENTS[i], n = r.order.indexOf(i), cls = "g-card";
         if (r.done) cls += sorted.indexOf(i) === n ? " right" : " wrong";
-        return '<li><button type="button" class="' + cls + '" data-era="' + e[E_ERA] + '" data-i="' + i + '"' + (r.done ? " disabled" : "") + ' aria-pressed="' + (n >= 0) + '"><span class="g-n">' + (n >= 0 ? n + 1 : "") + "</span><span><b>" + esc(T(e[E_TEN], e[E_TCY])) + "</b>" + (r.done ? '<span class="g-y">' + yearLabel(e) + (sorted.indexOf(i) !== n ? " · " + T("should be ", "dylai fod yn ") + (sorted.indexOf(i) + 1) : "") + "</span>" : "") + "</span></button></li>";
+        return '<li><button type="button" class="' + cls + '" data-era="' + e[E_ERA] + '" data-i="' + i + '"' + (r.done ? " disabled" : "") + ' aria-pressed="' + (n >= 0) + '"><span class="g-n">' + (n >= 0 ? n + 1 : "") + "</span><span><b>" + esc(T(e[E_TEN], e[E_TCY])) + "</b>" + (r.done ? '<span class="g-y">' + yearLabel(e) + trLabel(i) + (sorted.indexOf(i) !== n ? " · " + T("should be ", "dylai fod yn ") + (sorted.indexOf(i) + 1) : "") + "</span>" : "") + "</span></button></li>";
       }).join("") + "</ol>" +
       '<div class="game-row"><p class="q-fb" aria-live="polite">' + (r.done ? T("You got ", "Cawsoch ") + r.pts + "/5." : T("Tap the oldest event first.", "Tapiwch y digwyddiad hynaf yn gyntaf.") + " " + r.order.length + "/5") + "</p>" +
       (r.done ? '<button type="button" class="btn solid" id="g-next">' + (G.round < 3 ? T("Next round", "Rownd nesaf") : T("See my score", "Gweld fy sgôr")) + "</button>" : '<button type="button" class="btn solid" id="g-check"' + (r.order.length < 5 ? " disabled" : "") + ">" + T("Check", "Gwirio") + "</button>") + "</div>";

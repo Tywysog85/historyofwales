@@ -27,7 +27,7 @@ NEWS = [
      "place-coleg-cymraeg-cenedlaethol.html"),
     ("2026-12-08", "The Great Stone Tombs of Wales and the Atlantic Sea Roads", "Beddrodau Mawr Carreg Cymru a Ffyrdd Môr yr Iwerydd",
      "Two new long reads in English and Cymraeg: the great stone tombs raised by the first farmers of Wales, from Pentre Ifan and Tinkinswood to Bryn Celli Ddu, whose passage catches the midsummer sunrise; and the sea roads that joined their builders with Ireland, Brittany and Iberia, from the Barclodiad y Gawres carvings that match the Boyne tombs to Bronze Age gold and the boats of the saints.",
-     "Dwy erthygl hir newydd yn Saesneg a Chymraeg: y beddrodau carreg mawr a gododd ffermwyr cyntaf Cymru, o Bentre Ifan a Thinkinswood i Fryn Celli Ddu, y mae ei dramwyfa’n dal codiad haul canol haf; a’r ffyrdd môr a gysylltai eu hadeiladwyr ag Iwerddon, Llydaw ac Iberia, o gerfiadau Barclodiad y Gawres sy’n debyg i feddrodau’r Boyne i aur Oes yr Efydd a chychod y saint.",
+     "Dwy erthygl hir newydd yn Saesneg a Chymraeg: y beddrodau carreg mawr a gododd ffermwyr cyntaf Cymru, o Bentre Ifan a Tinkinswood i Fryn Celli Ddu, y mae ei dramwyfa’n dal codiad haul canol haf; a’r ffyrdd môr a gysylltai eu hadeiladwyr ag Iwerddon, Llydaw ac Iberia, o gerfiadau Barclodiad y Gawres sy’n debyg i feddrodau’r Boyne i aur Oes yr Efydd a chychod y saint.",
      "story-atlantic-sea-roads.html"),
     ("2026-12-08", "Cymraeg and Sanskrit, Ynys Wen and the Druids’ Northern Island", "Cymraeg a Sansgrit, Ynys Wen ac Ynys Ogleddol y Derwyddon",
      "Two new long reads: what the old scholars from Sir William Jones to John Rhŷs said of Cymraeg beside Sanskrit, and Ynys Wen, the White Island, with the other old names of Britain from the Triads and the Bruts; and the Druids page grows with the great northern island and its round temple in Diodorus, and Abaris, who came to Pythagoras.",
@@ -2544,6 +2544,14 @@ NEWS = [
      "Y brenin a roddodd ei enw i gyfraith Cymru, a pham yr oedd y gyfraith honno o flaen ei hamser.",
      "story-hywel.html"),
 ]
+# When a line went live, as "HH:MM" UTC, for the feeds' <published> and <updated> (outside recheck, 8 Dec 2026). Key: "date|link".
+# Optional: a line not listed here gets noon of its date. Add the merge time when adding a line.
+TIMES = {
+    "2026-12-08|person-cynyr.html": "09:53", "2026-12-08|story-newport-ship.html": "04:08", "2026-12-08|place-coleg-cymraeg-cenedlaethol.html": "03:43",
+    "2026-12-08|story-atlantic-sea-roads.html": "03:21", "2026-12-08|story-cymraeg-and-sanskrit.html": "03:21",
+    "2026-12-08|story-artorius-rex-discovered.html": "02:48", "2026-12-08|story-discovery-of-the-ark-of-the-covenant.html": "02:48",
+    "2026-12-08|story-hiring-fairs.html": "02:28", "2026-12-08|story-brecknock-agricultural-society.html": "02:28", "2026-12-08|event-the-llanidloes-rising.html": "02:28",
+}
 # Newest first, always: sort by date (a stable sort keeps the hand order within one day).
 NEWS.sort(key=lambda n: n[0], reverse=True)
 
@@ -2551,6 +2559,9 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-newport-ship.html": ['long-reads/newport-ship', 'long-reads/langstone-hoard', 'long-reads/chariot-burial', 'long-reads/caerau-hillfort'],
+    "place-coleg-cymraeg-cenedlaethol.html": ['places/university-of-south-wales', 'places/cardiff-metropolitan-university', 'places/wrexham-university',
+                                              'places/university-of-wales-trinity-saint-david', 'places/royal-welsh-college-of-music-and-drama', 'places/coleg-cymraeg-cenedlaethol'],
     '2026-12-08|person-goscombe-john.html': ['people/a-g-edwards', 'people/goscombe-john', 'people/walford-davies', 'people/arthur-machen', 'people/caradoc-evans', 'people/edward-thomas', 'places/caer-leb-romano-british-farm', 'places/castell-bryngwyn-prehistoric-enclosure', 'places/ty-mawr-standing-stone'],
     "story-atlantic-sea-roads.html": ['long-reads/atlantic-sea-roads', 'long-reads/great-stone-tombs-of-wales'],
     "story-cymraeg-and-sanskrit.html": ['long-reads/cymraeg-and-sanskrit', 'long-reads/ynys-wen-white-island', 'long-reads/druids'],

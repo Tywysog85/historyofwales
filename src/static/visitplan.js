@@ -1,5 +1,5 @@
 /* Plan a day out (visit.html). The data comes from build.py as window.VPD (src/visitplan.py _payload):
-     s  stops [id, en, cy, lat, lon, kind, minutes, weight, entry, who en, who cy, official url, postcode, own page, line en, line cy, picture, drawing, note en, note cy]
+     s  stops [id, en, cy, lat, lon, kind, minutes, weight, entry, who en, who cy, official url, postcode, own page, line en, line cy, picture, drawing, note en, note cy, hours [[opens, last entry, closes] March–October, [same] November–February] or null]
      t  towns [en, cy, lat, lon]   K kinds [en, cy]   L lengths {key: [en, cy, minutes, most stops, km to look, lunch]}
      B  estuaries [[mouth], [head], [[bridge] ...]]   E entry {key: [en, cy]}   G map frame [minx, maxy, k, sc, W, H]   C [road, km/h, park, lunch]
    plan() is the same, step for step, as plan() in src/visitplan.py (tools/visit_check.js checks the two agree), so a
@@ -13,7 +13,7 @@
   var CY = document.documentElement.classList.contains("cy");
   var S = D.s.map(function (r) {
     return { id: r[0], en: r[1], cy: r[2], lat: r[3], lon: r[4], k: r[5], m: r[6], w: r[7], e: r[8], who: [r[9], r[10]], url: r[11], pc: r[12], href: r[13],
-             dEn: r[14], dCy: r[15], pic: r[16], ill: r[17], note: r[18] ? [r[18], r[19]] : null };
+             dEn: r[14], dCy: r[15], pic: r[16], ill: r[17], note: r[18] ? [r[18], r[19]] : null, h: r[20] || null };
   });
   var IX = {}; S.forEach(function (s, i) { IX[s.id] = i; });
   var ROAD = D.C[0], KMH = D.C[1], PARK = D.C[2], LUNCH = D.C[3];
@@ -107,6 +107,42 @@
     return plan(start, len, kinds, free, outside, exclude, first, pins, fill).map(function (j) { return S[j].id; });
   };
 
+  /* ---------- opening hours (src/visitplan.py HOURS; outside recheck, 8 Dec 2026) ----------
+     sim() walks the day as render() lays it out, waiting where a place has not opened yet; late() is how many minutes a
+     day arrives after last entry or stays past closing. fit() tries every order of the stops and keeps the one that is
+     least late, then shortest; go() drops a stop that still cannot be reached in time and fills the day again. */
+  var MON = new Date().getMonth() + 1, WIN = MON >= 11 || MON <= 2;
+  function hrs(s) { return s.h ? s.h[WIN ? 1 : 0] : null; }
+  function sim(route, start, t0, len) {
+    var t = t0, prev = start, lunch = D.L[len][5], rows = [];
+    route.forEach(function (j) {
+      var s = S[j], p = [s.lat, s.lon], d = drive(prev, p), r = { j: j, d: d, mi: miles(roadKm(prev, p)), pre: null, post: null, wait: 0 };
+      t += d;
+      if (lunch && t >= 690 && t + s.m > 810) { r.pre = t; t += LUNCH; lunch = false; }   /* a long visit across lunchtime: eat first */
+      var h = hrs(s);
+      if (h && t < h[0]) { r.wait = h[0] - t; t = h[0]; }
+      r.ta = t; t += s.m; r.tl = t;
+      r.late = h ? Math.max(0, r.ta - h[1]) + Math.max(0, r.tl - h[2]) : 0;
+      if (lunch && t >= 735) { r.post = t; t += LUNCH; lunch = false; }
+      prev = p; rows.push(r);
+    });
+    return { rows: rows, t: t, prev: prev };
+  }
+  function late(route, start, t0, len) { return sim(route, start, t0, len).rows.reduce(function (a, r) { return a + r.late; }, 0); }
+  function fit(route, start, t0, len, lo) {
+    if (!late(route, start, t0, len) || route.length > 7) return route;
+    var head = route.slice(0, lo), best = route, bl = Infinity, bt = Infinity;
+    (function perm(done, rest) {
+      if (!rest.length) {
+        var rt = head.concat(done), x = sim(rt, start, t0, len), l = x.rows.reduce(function (a, r) { return a + r.late; }, 0);
+        if (l < bl || (l === bl && x.t < bt)) { best = rt; bl = l; bt = x.t; }
+        return;
+      }
+      rest.forEach(function (j, i) { perm(done.concat([j]), rest.slice(0, i).concat(rest.slice(i + 1))); });
+    })([], route.slice(lo));
+    return best;
+  }
+
   if (!form || !outEl) return;
 
   /* ---------- the day, laid out (day_html() in src/visitplan.py) ---------- */
@@ -196,7 +232,7 @@
       sp.textContent = txt;
     });
   }
-  function stopLi(s, n, ta, tl) {
+  function stopLi(s, n, ta, tl, lateH) {
     var ent = D.E[s.e];
     var meta = esc(cap(T(s.who[0], s.who[1])) + " · " + T(ent[0], ent[1])) + (s.pc ? " · <b>" + esc(s.pc) + "</b>" : "") + fromStart(s);
     var links = (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + T("Opening times and prices", "Amseroedd agor a phrisiau") + " ↗</a>" : "") +
@@ -210,27 +246,24 @@
     return '<li class="vp-stop' + (wl ? " wl-card" : "") + '" data-k="' + s.k + '"><span class="vp-n">' + n + '</span><div class="vp-b">' +
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
-      (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") + '<p class="vp-links">' + links + "</p></div>" + pic + wl + "</li>";
+      (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
+      (lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
+        "Gorau yng ngolau dydd: mae’r diwrnod hwn yn ei gyrraedd ar ôl " + hm(lateH[1]) + ". Gadewch yn gynt, neu tynnwch ef.") + "</p>" :
+       lateH ? '<p class="vp-note vp-late">' + T("This place opens " + hm(lateH[0]) + " to " + hm(lateH[2]) + ", last entry " + hm(lateH[1]) + ": this day reaches it too late. Leave earlier, or remove it.",
+        "Mae’r lle hwn ar agor " + hm(lateH[0]) + " hyd " + hm(lateH[2]) + ", mynediad olaf " + hm(lateH[1]) + ": mae’r diwrnod hwn yn ei gyrraedd yn rhy hwyr. Gadewch yn gynt, neu tynnwch ef.") + "</p>" : "") + '<p class="vp-links">' + links + "</p></div>" + pic + wl + "</li>";
   }
 
   function render(route, start, startName, t0, len) {
-    var t = t0, prev = start, road = 0, mi = 0, lunch = D.L[len][5], lis = [];
+    var road = 0, mi = 0, lis = [], day = sim(route, start, t0, len), t = day.t, prev = day.prev;
     lis.push('<li class="vp-mark"><time>' + hm(t0) + "</time><span>" + esc(T("Leave " + startName[0], "Gadael " + startName[1])) + "</span></li>");
-    route.forEach(function (j, n) {
-      var s = S[j], p = [s.lat, s.lon], d = drive(prev, p), m = miles(roadKm(prev, p));
-      t += d; road += d; mi += m;
+    day.rows.forEach(function (r, n) {
+      var s = S[r.j], d = r.d, m = r.mi, h = hrs(s);
+      road += d; mi += m;
       lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
-      if (lunch && t >= 690 && t + s.m > 810) {   /* a long visit across lunchtime: eat first (keep in step with visitplan.py) */
-        lis.push('<li class="vp-mark vp-lunch"><time>' + hm(t) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
-        t += LUNCH; lunch = false;
-      }
-      lis.push(stopLi(s, n + 1, t, t + s.m));
-      t += s.m;
-      if (lunch && t >= 735) {
-        lis.push('<li class="vp-mark vp-lunch"><time>' + hm(t) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
-        t += LUNCH; lunch = false;
-      }
-      prev = p;
+      if (r.pre != null) lis.push('<li class="vp-mark vp-lunch"><time>' + hm(r.pre) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
+      if (r.wait) lis.push('<li class="vp-drive">' + T("Opens at " + hm(h[0]) + ": about " + dur(r.wait) + " to wait", "Yn agor am " + hm(h[0]) + ": tua " + dur(r.wait) + " i aros") + "</li>");
+      lis.push(stopLi(s, n + 1, r.ta, r.tl, r.late ? h : null));
+      if (r.post != null) lis.push('<li class="vp-mark vp-lunch"><time>' + hm(r.post) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
     });
     var d = drive(prev, start), m = miles(roadKm(prev, start));
     if (roadKm(prev, start) < 0.3) { d = 0; m = 0; }   /* the last stop is the start itself: no drive back (keep in step with visitplan.py) */
@@ -336,7 +369,23 @@
     here = { ll: s.ll, mine: /^@/.test(st.from) };
     areaMiles();
     var pins = st.p ? st.p.map(function (id) { return IX[id]; }) : [];
-    var route = plan(s.ll, st.len, st.k, st.f, st.o, st.x, s.first, pins, !st.nf);
+    /* plan, put the stops in the order that keeps to opening hours, and leave out a stop the day still reaches after its
+       last entry (never the start or a place the reader added), then fill the day again */
+    var ex = st.x.slice(), keep = {}, lo = s.first != null ? 1 : 0, route;
+    pins.forEach(function (j) { keep[j] = 1; });
+    if (s.first != null) keep[s.first] = 1;
+    S.forEach(function (x, j) {   /* closed before the day could even reach it */
+      var h = hrs(x);
+      if (h && !keep[j] && Math.max(st.t + drive(s.ll, [x.lat, x.lon]), h[0]) > h[1]) ex.push(x.id);
+    });
+    for (var tries = 0; tries < 40; tries++) {
+      route = fit(plan(s.ll, st.len, st.k, st.f, st.o, ex, s.first, pins, !st.nf), s.ll, st.t, st.len, lo);
+      var rows = sim(route, s.ll, st.t, st.len).rows, worst = null;
+      rows.forEach(function (r) { if (r.late && !keep[r.j] && (!worst || r.late > worst.late)) worst = r; });
+      if (!worst) break;
+      ex.push(S[worst.j].id);
+    }
+    if (worst) route = route.filter(function (j) { return keep[j] || !rows.some(function (r) { return r.j === j && r.late; }); });   /* never show a stop it cannot reach in time */
     current = { route: route, start: s };
     try { history.replaceState(null, "", location.pathname + "?" + toQuery()); } catch (e) {}
     if (!route.length) {
