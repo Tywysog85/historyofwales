@@ -398,6 +398,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Bedford Monument, Hafod Estate, near Cwmystwyth - geograph.org.uk - 8395162.jpg": ("Joseph French", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Bedford Monument at Hafod, the obelisk Thomas Johnes raised to his friend the Duke of Bedford above the Ystwyth valley", "Cofeb Bedford yn yr Hafod, yr obelisg a gododd Thomas Johnes i’w gyfaill Dug Bedford uwchben cwm Ystwyth"),
+    "Bird's eye view of Nant Gwrtheyrn - geograph.org.uk - 6891513.jpg": ("Oliver Dixon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "A bird's eye view of Nant Gwrtheyrn, the old quarry village of Porth y Nant above the sea under Yr Eifl", "Golwg o’r awyr ar Nant Gwrtheyrn, hen bentref chwarel Porth y Nant uwchben y môr dan yr Eifl"),
+    "Trellech - Tump Terret Castle Mound - geograph.org.uk - 473817.jpg": ("Roy Parkhouse", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Tump Terret, the castle mound of the lost town of Trellech", "Tump Terret, tomen castell tref goll Tryleg"),
     # The Wealth of the West (src/lr_wealth_of_the_west.py): the Mold gold cape
     "Mold cape British Museum img01.jpg": ("Andreas Praefcke", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The Mold gold cape, about 1900–1600 BC, beaten from a single ingot of gold, in the British Museum", "Mantell aur yr Wyddgrug, tua 1900–1600 CC, wedi’i churo o un ingot o aur, yn yr Amgueddfa Brydeinig"),
@@ -467,6 +470,13 @@ EXTRA = {
     "A gathering of people at the Rock Park Pump House, Llandrindod (3467154343).jpg": ("P. B. Abery, National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "Visitors gathered at the Pump House in Rock Park, Llandrindod Wells, in the 1920s",
            "Ymwelwyr wedi ymgasglu wrth y Pump House yn Rock Park, Llandrindod, yn yr 1920au"),
+    # Welsh Journals pages of 8 Dec 2026 (src/lr_hiring_fairs.py, lr_brecknock_agricultural_society.py)
+    "Old Market Hall, Llanidloes, Powys.jpg": ("Rosser1954", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The Old Market Hall in Llanidloes, the town where the ballad of the farm servants and their hiring fairs was printed",
+           "Yr Hen Neuadd Farchnad yn Llanidloes, y dref lle’r argraffwyd baled y gweision fferm a’u ffeiriau cyflogi"),
+    "Brecknockshire Shire Hall, Brecon.jpg": ("Peterjamesb", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The Shire Hall at Brecon, built in 1842, in the county town where the Brecknockshire Agricultural Society was founded in 1755",
+           "Neuadd y Sir yn Aberhonddu, a godwyd yn 1842, yn nhref y sir lle sefydlwyd Cymdeithas Amaethyddol Sir Frycheiniog yn 1755"),
     # Welsh Journals pages of 7 Dec 2026 (src/lr_radnorshire_cymraeg.py, lr_bleddyn_ap_maenarch.py, lr_llywel_stone.py)
     "Elan Valley - Claerwen Reservoir (21488887423).jpg": ("Amanda Slater", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "A dam of the Elan Valley, in the old parish of Cwmdeuddwr, the last Cymraeg-speaking hill country of Radnorshire",
