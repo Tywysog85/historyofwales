@@ -1401,3 +1401,9 @@ T30 = {"battle-maes-garmon.html": "Maes Garmon, AD 429: The Alleluia Victory nea
        "place-caer-leb-romano-british-farm.html": "Caer Lêb, Anglesey: A Romano-British Farm near Brynsiencyn",
        "place-castell-deudraeth.html": "Castell Deudraeth: The Castle of Cynan’s Sons, Seen in 1188"}
 T.update(T30)
+
+# 8 Dec late: three Taliesin pages shown for the same searches; each title now says what it is
+T31 = {"person-taliesin.html": "Taliesin, Chief of Bards: The Sixth-Century Poet of the Britons",
+       "mabinogi-taliesin.html": "Hanes Taliesin: Gwion Bach, Ceridwen and the Cauldron",
+       "library-mabinogion-taliesin.html": "Hanes Taliesin in Full: The Welsh Text Beside the English"}
+T.update(T31)
