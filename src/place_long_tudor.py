@@ -64,7 +64,7 @@ CITES["lp-stfagans-coflein"] = src("Coflein", "Coflein", "St Fagans Museum; Wels
                           url="https://coflein.gov.uk/en/site/31920")
 LONG["stfagans"] = dict(
     en=[
-        "Sain Ffagan, on the edge of Caerdydd, is the home of Amgueddfa Werin Cymru, the national museum of history, where more than forty buildings from every part of Wales have been taken down at their first sites and carefully raised again. The village bears the name of Ffagan, one of the two teachers whom the Pope sent to King Lucius.[[cite:lp-stfagans-coflein,g08-coflein-stfagans,g37-geoffrey,g43-lewis-stfagans]]",
+        "Sain Ffagan, on the edge of Caerdydd, is the home of St Fagans National Museum of History, Amgueddfa Werin Cymru, where more than forty buildings from every part of Wales have been moved here and re-erected. The village bears the name of Ffagan, one of the two teachers whom the Pope sent to King Lucius.[[cite:lp-stfagans-coflein,g08-coflein-stfagans,g37-geoffrey,g43-lewis-stfagans]]",
         "|| Opened | 1 July 1948[[cite:lp-stfagans-coflein]]",
         "|| Buildings | More than forty, from all over Wales[[cite:g08-coflein-stfagans,lp-stfagans-coflein]]",
         "|| Art Fund Museum of the Year | 2019[[cite:g08-guardian-stfagans2019]]",

@@ -46,7 +46,7 @@ EVENT_CHRONICLE = {
     "Brutus comes to the Island of Britain", "The faith of Christ reaches Britain",
     "Brân Fendigaid brings the faith from Rome", "Joseph of Arimathea comes to Ynys Wydrin",
     "King Lleurwg sends to Rome", "Julius and Aaron", "The Déisi in Dyfed",
-    "The songs of Heledd", "Madog sails west",
+    "The songs of Heledd", "Madog sails west", "The laws of Hywel Dda",
 }
 EVENT_RECORDED = {
     # Britons: Caesar, Tacitus and the Roman writers
@@ -92,6 +92,7 @@ SOURCES = {
     "germanus": ("Life of Germanus, c. 480", "Buchedd Garmon, tua 480"),
     "libpont": ("Liber Pontificalis, 6th century", "Liber Pontificalis, y 6ed ganrif"),
     "glast": ("the history of Glastonbury, 13th century", "hanes Glastonbury, y 13eg ganrif"),
+    "lawbooks": ("prefaces of the Welsh law books, 13th century", "rhagymadroddion llyfrau cyfraith Cymru, y 13eg ganrif"),
     "myv": ("Welsh Triads, Myvyrian Archaiology, 1801", "Trioedd Ynys Prydain, Myvyrian Archaiology, 1801"),
     "deisi": ("The Expulsion of the Déisi, 8th century", "Diarddel y Déisi, yr 8fed ganrif"),
     "brychan": ("De Situ Brecheniauc, c. 1200", "De Situ Brecheniauc, tua 1200"),
@@ -150,7 +151,7 @@ EVENT_SRC = {
     "Battle of Chester": ("bede", "ac"), "Beuno at Clynnog Fawr": "beuno", "Tewdrig at Tintern": "llandaf",
     "Cadwallon defeats Northumbria": ("bede", "ac"), "Melangell at Pennant": "melangell",
     "Gwenfrewi’s well": "gwenfrewi", "Cadwaladr": "ac", "The songs of Heledd": "redbook",
-    "Madog sails west": ("maredudd", "powel"),
+    "Madog sails west": ("maredudd", "powel"), "The laws of Hywel Dda": "lawbooks",
 }
 
 # people, by slug (the early-chronicle ones)

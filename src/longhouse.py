@@ -67,8 +67,8 @@ STORY = dict(id="welsh-longhouse", era="tudor", art="terrace", mins=11, figs=FIG
          ("topic-buildings.html", "Houses and buildings of Wales: all the pages", "Tai ac adeiladau Cymru: yr holl dudalennau")],
   en="The Welsh longhouse: people and cattle under one roof",
   cy="Y tŷ hir: pobl a gwartheg dan yr un to",
-  sumEn="The tŷ hir was the home of upland Wales: the family at the top end, the cattle at the bottom, one door for both. Walk through Cilewent and Hendre’r-ywydd Uchaf, find Hafodygarreg, the earliest dated house in Wales (1402), and stay in Llannerch-y-cawr in the Elan valley.",
-  sumCy="Y tŷ hir oedd cartref ucheldir Cymru: y teulu yn y pen uchaf, y gwartheg yn y pen isaf, un drws i’r ddau. Cerddwch drwy Gilewent a Hendre’r-ywydd Uchaf, dewch o hyd i Hafodygarreg, y tŷ cynharaf â dyddiad yng Nghymru (1402), ac arhoswch yn Llannerch-y-cawr yng Nghwm Elan.",
+  sumEn="The tŷ hir was the home of many farming families in upland Wales: the family at the top end, the cattle at the bottom, one door for both. Walk through Cilewent and Hendre’r-ywydd Uchaf, find Hafodygarreg, the earliest dated house in Wales (1402), and stay in Llannerch-y-cawr in the Elan valley.",
+  sumCy="Y tŷ hir oedd cartref llawer o deuluoedd ffermio ucheldir Cymru: y teulu yn y pen uchaf, y gwartheg yn y pen isaf, un drws i’r ddau. Cerddwch drwy Gilewent a Hendre’r-ywydd Uchaf, dewch o hyd i Hafodygarreg, y tŷ cynharaf â dyddiad yng Nghymru (1402), ac arhoswch yn Llannerch-y-cawr yng Nghwm Elan.",
   pEn=_EN, pCy=_CY)
 
 

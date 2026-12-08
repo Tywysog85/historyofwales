@@ -250,7 +250,7 @@ CITES["dw-ac-1283"] = _s(
      "sons, his wife and his daughters, was taken ‘fraude nepotum’, by the treachery of kinsmen, about the feast of the "
      "Nativity of St John the Baptist, and imprisoned; after Michaelmas he was put to death at Shrewsbury, and his head was "
      "taken to London and fixed on the high tower beside the head of Llywelyn his brother; his quarters were hung at "
-     "Shrewsbury, Lincoln, Bristol, where his two sons were held in prison, and Winchester; the annal for the year of Llywelyn’s death adds that King Edward subdued all Snowdon and that the castle of Aberconwy was built.",
+     "Shrewsbury, Lincoln, Bristol, where his two sons were held in prison, and Winchester; the annal for the year of Llywelyn’s death adds that King Edward subdued all Eryri and that the castle of Aberconwy was built.",
      "Lladdwyd Llywelyn, tywysog Gogledd Cymru, mewn brwydr ger Llanfair-ym-Muallt ar 11 Rhagfyr; buasai ei wraig, merch yr "
      "Iarll Simon, farw’r haf cynt wrth eni merch, a aed â hi i Loegr; yn 1283 daliwyd Dafydd, gyda’i ddau fab, ei wraig a’i "
      "ferched, ‘fraude nepotum’, drwy frad ei geraint, tua gŵyl Geni Ioan Fedyddiwr, a’i garcharu; wedi gŵyl Fihangel fe’i "

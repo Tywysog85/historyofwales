@@ -80,8 +80,8 @@ CITES = {
     "gl-jasper-dwb": _dwb(
         "Tudor, Jasper (c. 1431–1495), earl of Pembroke",
         "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig",
-        "Second son of Owain Tudur and Catherine de Valois; made earl of Pembroke about 1452–3; after his brother Edmund died in 1456 he lived at Pembroke and led the Lancastrian cause in south-west Wales; fought at Mortimer’s Cross in 1461; in 1471 he fled to Chepstow and then took his nephew Harri and Harri’s mother out of Wales to Brittany; he guided Harri through the years in Brittany, landed with him at Milford in 1485 and fought at Bosworth; made duke of Bedford.",
-        "Ail fab Owain Tudur a Chatrin o Valois; fe’i gwnaed yn iarll Penfro tua 1452–3; wedi marw ei frawd Edmwnd yn 1456 bu’n byw ym Mhenfro ac yn arwain achos Lancaster yn ne-orllewin Cymru; ymladdodd ym Mrwydr Mortimer’s Cross yn 1461; yn 1471 ffodd i Gas-gwent ac yna aeth â’i nai Harri a mam Harri allan o Gymru i Lydaw; tywysodd Harri drwy’r blynyddoedd yn Llydaw, glaniodd gydag ef ym Milffwrd yn 1485 ac ymladdodd ym Mosworth; fe’i gwnaed yn ddug Bedford.",
+        "Second son of Owain Tudur and Catherine de Valois; made earl of Pembroke about 1452–3; after his brother Edmund died in 1456 he lived at Pembroke and led the Lancastrian cause in south-west Wales; fought at Mortimer’s Cross in 1461; in 1471 he fled to Chepstow and then took his nephew Harri out of Wales to Brittany; he guided Harri through the years in Brittany, landed with him at Milford in 1485 and fought at Bosworth; made duke of Bedford.",
+        "Ail fab Owain Tudur a Chatrin o Valois; fe’i gwnaed yn iarll Penfro tua 1452–3; wedi marw ei frawd Edmwnd yn 1456 bu’n byw ym Mhenfro ac yn arwain achos Lancaster yn ne-orllewin Cymru; ymladdodd ym Mrwydr Mortimer’s Cross yn 1461; yn 1471 ffodd i Gas-gwent ac yna aeth â’i nai Harri allan o Gymru i Lydaw; tywysodd Harri drwy’r blynyddoedd yn Llydaw, glaniodd gydag ef ym Milffwrd yn 1485 ac ymladdodd ym Mosworth; fe’i gwnaed yn ddug Bedford.",
         "s-TUDO-SIA-1431"),
     "gl-herbert-dwb": _dwb(
         "Herbert, William (died 1469), earl of Pembroke, soldier and statesman",

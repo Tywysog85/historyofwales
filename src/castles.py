@@ -507,7 +507,7 @@ add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Mor
     "Its carved Norman doorway is one of the finest in Wales.", "Mae ei ddrws Normanaidd cerfiedig ymhlith y gorau yng Nghymru.", ["place-newcastle-castle-bridgend.html"])
 add("Q4185855", "norman", "The lords of Gower", "Arglwyddi Gŵyr", "13th century",
     "A small castle of one walled court on the cliff above Three Cliffs Bay, slowly buried by blown sand.",
-    "Castell bychan o un cwrt â mur ar y clogwyn uwchben Bae y Tri Chlogwyn, sy’n cael ei gladdu’n araf gan dywod.",
+    "Castell bychan o un cwrt â mur ar y clogwyn uwchben Bae’r Tri Chlogwyn, sy’n cael ei gladdu’n araf gan dywod.",
     ["place-pennard-castle.html"])
 
 # ---- tower houses and later castles ----

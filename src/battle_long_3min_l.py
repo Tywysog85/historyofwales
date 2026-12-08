@@ -536,7 +536,7 @@ LONG["gaza1917"] = dict(
     people=[],
     refs=REFS,
     en=[
-        "In 1917 the 53rd (Welsh) Division fought its way into Palestine. On 26 March, in the first battle of Gaza, its Welsh battalions stormed the ridge of Ali Muntar above the town; in December, through cold and pouring rain, it marched up the Hebron road on Bethlehem and Jerusalem.[[cite:b3l-53div-gaza,b3l-53div-jerusalem]]",
+        "In 1917 the 53rd (Welsh) Division fought its way into Palestine. On 26 March, in the first battle of Gaza, its Welsh battalions stormed the ridge of Ali Muntar above the town and held it, until the order came that evening to withdraw, and Gaza stayed in Ottoman hands until November; in December, through cold and pouring rain, it marched up the Hebron road on Bethlehem and Jerusalem.[[cite:b3l-53div-gaza,b3l-53div-jerusalem]]",
         "## Across the Wadi Ghuzze",
         "Gaza stood behind a ridge crowned by the mosque of Ali Muntar. Before dawn on 26 March the division crossed the Wadi Ghuzze in brigade columns, the 160th Brigade at half past three and the 158th, with the three battalions of the Royal Welch Fusiliers and the Herefords, a quarter of an hour later. ‘On we went, across the cultivation,’ one officer remembered, ‘the silence only broken by the rustle of barley, the creak of artillery limbers and the clink of equipment.’ Then a thick sea fog came down and held up the attack for hours.[[cite:b3l-53div-gaza]]",
         "## The storming of Ali Muntar",
@@ -552,7 +552,7 @@ LONG["gaza1917"] = dict(
         "On 8 December, under shellfire from the guns around Bethlehem, the division attacked the heights of Beit Jala. About four in the afternoon the Turks gave up the high ground, and late that day they were seen leaving Bethlehem. That evening the Royal Flying Corps reported the enemy retiring north and east from Jerusalem, and the Welsh were ordered on, one brigade to pass east of the city and one to the west.[[cite:b3l-53div-jerusalem]]",
     ],
     cy=[
-        "Yn 1917 ymladdodd yr 53ain Adran (Gymreig) ei ffordd i mewn i Balesteina. Ar 26 Mawrth, ym mrwydr gyntaf Gaza, ymosododd ei bataliynau Cymreig ar grib Ali Muntar uwchben y dref; ym mis Rhagfyr, drwy oerfel a glaw trwm, gorymdeithiodd i fyny ffordd Hebron am Fethlehem a Jerwsalem.[[cite:b3l-53div-gaza,b3l-53div-jerusalem]]",
+        "Yn 1917 ymladdodd yr 53ain Adran (Gymreig) ei ffordd i mewn i Balesteina. Ar 26 Mawrth, ym mrwydr gyntaf Gaza, cipiodd ei bataliynau Cymreig grib Ali Muntar uwchben y dref a’i dal, nes i’r gorchymyn ddod y noson honno i encilio, ac arhosodd Gaza yn nwylo’r Otomaniaid tan fis Tachwedd; ym mis Rhagfyr, drwy oerfel a glaw trwm, gorymdeithiodd i fyny ffordd Hebron am Fethlehem a Jerwsalem.[[cite:b3l-53div-gaza,b3l-53div-jerusalem]]",
         "## Ar draws Wadi Ghuzze",
         "Safai Gaza y tu ôl i grib a choron arni, sef mosg Ali Muntar. Cyn y wawr ar 26 Mawrth croesodd yr adran Wadi Ghuzze mewn colofnau brigâd, y 160fed Frigâd am hanner awr wedi tri a’r 158fed, gyda thri bataliwn y Ffiwsilwyr Brenhinol Cymreig a’r Herefords, chwarter awr yn ddiweddarach. ‘Ymlaen â ni, ar draws y tir âr,’ cofiai un swyddog, ‘a’r tawelwch heb ei dorri ond gan siffrwd yr haidd, gwichian cerbydau’r magnelau a thincial yr offer.’ Yna disgynnodd niwl môr trwchus ac oedi’r ymosodiad am oriau.[[cite:b3l-53div-gaza]]",
         "## Ymosod ar Ali Muntar",

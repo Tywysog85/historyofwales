@@ -151,8 +151,8 @@ CITES["pg5-pc-tonypandy"] = dict(short=("People’s Collection Wales", "Casgliad
 CITES["pg5-nation-tonypandy"] = dict(short=("Nation.Cymru", "Nation.Cymru"),
     t="Remembering the Tonypandy Riots (part two)",
     by=("Nation.Cymru", "Nation.Cymru"),
-    note=("The inquest jury found that Samuel Rays died of injuries received on 8 November from a blunt instrument; Keir Hardie told the Commons, on the word of the strike committee, that it had been a blow from a police truncheon; nearly 80 police and over 500 others were hurt.",
-          "Dyfarnodd rheithgor y cwest i Samuel Rays farw o anafiadau a gafodd ar 8 Tachwedd gan erfyn di-fin; dywedodd Keir Hardie yn Nhŷ’r Cyffredin, ar air pwyllgor y streic, mai ergyd o bastwn plismon a fu; anafwyd bron 80 o heddlu a thros 500 o bobl eraill."),
+    note=("The inquest jury found that Samuel Rays died of injuries received on 8 November from a blunt instrument; Keir Hardie told the Commons, on the word of the strike committee, that it had been a blow from a police truncheon; hundreds of men were hurt, many with head wounds.",
+          "Dyfarnodd rheithgor y cwest i Samuel Rays farw o anafiadau a gafodd ar 8 Tachwedd gan erfyn di-fin; dywedodd Keir Hardie yn Nhŷ’r Cyffredin, ar air pwyllgor y streic, mai ergyd o bastwn plismon a fu; anafwyd cannoedd o ddynion, llawer ag anafiadau i’r pen."),
     url="https://nation.cymru/culture/part-two-remembering-the-tonypandy-riots/", lang="en")
 CITES["pg5-rct-trail"] = dict(short=("Rhondda Cynon Taf heritage trail", "Llwybr treftadaeth Rhondda Cynon Taf"),
     t="Tonypandy (Rhondda heritage trail)",

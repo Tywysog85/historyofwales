@@ -70,8 +70,8 @@ ADD = {
     "A borough chartered in 1293 by Llywelyn ap Gruffudd ap Gwenwynwyn, lord of Powys. Ann Griffiths, the great hymn-writer, lived at Dolwar Fach in the hills nearby.",
     "Bwrdeistref a gafodd siarter yn 1293 gan Lywelyn ap Gruffudd ap Gwenwynwyn, arglwydd Powys. Roedd Ann Griffiths, yr emynyddes fawr, yn byw yn Nolwar Fach yn y bryniau gerllaw.", ["person-ann-griffiths.html"], (52.7650, -3.2730)),
   T("Llanfair Caereinion", "Llanfair Caereinion", "St Mary’s church in Caereinion, the land of Einion’s fort", "llan Fair yng Nghaereinion, gwlad caer Einion",
-    "A market town on the river Banwy, at the end of the Welshpool and Llanfair Light Railway, opened in 1903.",
-    "Tref farchnad ar afon Banwy, ar ben Rheilffordd Ysgafn y Trallwng a Llanfair, a agorodd yn 1903.", [], (52.6480, -3.3270)),
+    "A market town on the river Banwy, at the end of the Welshpool and Llanfair Light Railway (opened in 1903).",
+    "Tref farchnad ar afon Banwy, ar ben Rheilffordd Ysgafn y Trallwng a Llanfair (a agorwyd yn 1903).", [], (52.6480, -3.3270)),
   T("Talgarth", "Talgarth", "the end of the ridge (tâl + garth)", "tâl y garth",
     "Welsh tradition holds that Brychan, king of Brycheiniog, had his court here. Hywel Harris, a leader of the Methodist revival, was born at Trefeca nearby in 1714.",
     "Yn ôl traddodiad Cymru roedd llys Brychan, brenin Brycheiniog, yma. Ganwyd Hywel Harris, un o arweinwyr y diwygiad Methodistaidd, yn Nhrefeca gerllaw yn 1714.", ["person-brychan.html", "person-howell-harris.html"], (51.9950, -3.2330)),
@@ -182,7 +182,7 @@ ADD = {
  ],
  "Monmouthshire": [
   T("Caldicot", "Cil-y-coed", "Welsh: the corner of the wood; English: a cold cottage, from Old English", "cil y coed",
-    "Its castle grew from a Norman mound into a great stone fortress of the 1200s and 1300s. Parts of a Bronze Age boat were found on the levels nearby in 1990.",
-    "Tyfodd ei chastell o dwmpath Normanaidd yn gaer garreg fawr yn y 1200au a’r 1300au. Darganfuwyd rhannau o gwch o Oes yr Efydd ar y gwastadeddau gerllaw yn 1990.", [], (51.5910, -2.7510)),
+    "Its castle grew from a Norman mound into a great stone fortress of the 1200s and 1300s. A fragment of a Bronze Age sewn-plank boat was found nearby in 1990.",
+    "Tyfodd ei chastell o dwmpath Normanaidd yn gaer garreg fawr yn y 1200au a’r 1300au. Darganfuwyd darn o gwch o estyll wedi’u gwnïo o Oes yr Efydd gerllaw yn 1990.", [], (51.5910, -2.7510)),
  ],
 }

@@ -1339,7 +1339,7 @@ ADD["person:tysul"] = dict(
     ],
     cy=[
         "## Teulu o Saint",
-        "Nid Carannog a’i ogof yn Llangrannog oedd yr unig berthynas a oedd gan Dysul ymysg y saint. Mae Lives of the "
+        "Nid Carannog oedd yr unig sant yr oedd Tysul yn perthyn iddo. Mae Lives of the "
         "British Saints yn enwi Tyrnog a Thydiwg hefyd ymysg y brodyr, pob un yn fab i Gorun ap Ceredig ap Cunedda Wledig, "
         "er nad yw Tysul ei hun yn y Progenies Keredic, rhestr llinach Ceredig a ysgrifennwyd yn gynnar yn y drydedd ganrif "
         "ar ddeg.[[cite:f18b-lbs4-tysul]]",

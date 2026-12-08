@@ -24,7 +24,7 @@ def era_of_year(y):
 
 
 # ---------- the four new or reshaped ages ----------
-STONE = dict(en="The Stone Age", cy="Oes y Cerrig", spanEn="230,000 – 2500 BC", spanCy="230,000 – 2500 CC", ill="dolmen",
+STONE = dict(en="The Stone Age", cy="Oes y Cerrig", spanEn="c. 230,000 – 2500 BC", spanCy="tua 230,000 – 2500 CC", ill="dolmen",
   blurbEn="Neanderthals, ice-age hunters, the first farmers and the builders of the great stone tombs.",
   blurbCy="Neanderthaliaid, helwyr oes yr iâ, y ffermwyr cyntaf a chodwyr y beddrodau cerrig mawr.",
   storyEn=[
@@ -413,7 +413,7 @@ TEACH = {
  "tudor": dict(qEn="Did the Tudors help Wales or harm it?", qCy="Ai helpu Cymru neu ei niweidio wnaeth y Tuduriaid?",
   aEn=["Compare the Acts of Union with the Welsh Bible of 1588: one pushed Welsh out of the courts, the other put it in every church. Which mattered more?", "Find out about the first Welsh chapel at Llanfaches in 1639. Why did people want to worship in their own way?", "Write a letter home from a Welsh soldier after the battle of St Fagans in 1648."],
   aCy=["Cymharwch y Deddfau Uno â Beibl Cymraeg 1588: gwthiodd y naill y Gymraeg o’r llysoedd, a rhoddodd y llall hi ym mhob eglwys. Pa un oedd bwysicaf?", "Darganfyddwch am y capel Cymraeg cyntaf yn Llanfaches yn 1639. Pam roedd pobl eisiau addoli yn eu ffordd eu hunain?", "Ysgrifennwch lythyr adref gan filwr o Gymro ar ôl brwydr Sain Ffagan yn 1648."]),
- "revival": dict(qEn="How did Wales become a nation of readers, hymn singers and eisteddfodau?", qCy="Sut y daeth Cymru’n genedl o ddarllenwyr, cantorion emynau ac eisteddfodau?",
+ "revival": dict(qEn="How did reading, hymn singing and eisteddfodau become part of everyday life in Wales?", qCy="Sut y daeth darllen, canu emynau ac eisteddfodau yn rhan o fywyd bob dydd yng Nghymru?",
   aEn=["Find out how Griffith Jones’s circulating schools worked, and plan a three-month school of your own.", "Sing or read a hymn by Pantycelyn and talk about the pictures in its words.", "Find out what the Gwyneddigion Society did for the eisteddfod, and design a bardic chair for your class."],
   aCy=["Darganfyddwch sut roedd ysgolion cylchynol Griffith Jones yn gweithio, a chynlluniwch eich ysgol dri mis eich hun.", "Canwch neu darllenwch emyn gan Bantycelyn a thrafodwch y lluniau yn ei eiriau.", "Darganfyddwch beth wnaeth Cymdeithas y Gwyneddigion dros yr eisteddfod, a chynlluniwch gadair farddol i’ch dosbarth."]),
 }

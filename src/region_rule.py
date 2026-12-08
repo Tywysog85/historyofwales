@@ -31,7 +31,7 @@ CY_BARE = [(re.compile(_CY_BARE.format(d)), r, n) for d, (_, r, n) in zip(
     (r"gogledd-ddwyrain", r"gogledd-orllewin", r"de-orllewin", r"de-ddwyrain"), CY)]
 # a paragraph about a building's corners, a county's own parts, or a land outside Wales keeps a bare compass word
 _BARE_SKIP = re.compile(r"\b(?:tower|towers|ward|gatehouse|corner|bailey|slope|rampart|wall|nave|chancel|tŵr|thŵr|dŵr|ward|cornel|porthdy|beili|llethr|mur|"
-                        r"of the county|of the parish|of the island|of the town|of the forest|coalfield|y sir|y plwyf|yr ynys|maes glo|"
+                        r"of the county|of the parish|of the island|of the town|of the forest|views?|golygfeydd|Long Mynd|coalfield|y sir|y plwyf|yr ynys|maes glo|"
                         r"England|Lloegr|Dumnonia|Cornwall|Cernyw|Devon|Dyfnaint|Scotland|Alban|Ireland|Iwerddon|Europe|Ewrop|America|Brittany|Llydaw|Gaul|Dyrham|Deorham|West Saxons|Sacsoniaid y Gorllewin|their kin|eu tylwyth|Dumnonii)\b")
 _MAIN = re.compile(r"<main\b.*?</main>", re.S)
 _BLOCK = re.compile(r"<(p|li|td|dd|figcaption)(\s[^>]*)?>(.*?)</\1>", re.S)

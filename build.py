@@ -780,7 +780,7 @@ def whatsnew_pages():
                 + "".join(f'<li><a href="{p}"{" aria-current=page" if p == here else ""}>{bi(_wn_part_name(p), _wn_part_name(p, True))}</a> <span>{bi(f"{len(parts[p])} updates", f"{len(parts[p])} diweddariad")}</span></li>' for p in order)
                 + "</ul></nav>")
     out = {}
-    lede = ("Every page, long read, legend and game added to the site, newest first.", "Pob tudalen, erthygl, chwedl a gêm a ychwanegwyd at y wefan, y mwyaf newydd yn gyntaf.")
+    lede = ("New pages and major updates, long reads, legends and games, newest first.", "Tudalennau newydd a diweddariadau mawr, erthyglau, chwedlau a gemau, y mwyaf newydd yn gyntaf.")
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "What’s new", "Beth sy’n newydd", "New on History of Wales", "Newydd ar Hanes Cymru", *lede, art="senedd")
             + section(f'<p class="more-row"><a class="btn" href="wales-today.html">{bi("Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth")} →</a></p>'
                       f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in WN.NEWS[:WN_LATEST])}</ul>'
@@ -941,10 +941,10 @@ def footer():
     # The text is shared under Creative Commons BY-NC 4.0 so schools and teachers may reuse it; photos keep their own licences.
     cc = '<a rel="license noopener" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">'  # the copy lines below are HTML, not escaped
     copy_en = (f"© {yrs} {COPYRIGHT_OWNER}. The text of this site is shared under a {cc}Creative Commons Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0)</a>: "
-               f"you may share, print and adapt it for any non-commercial use, such as in schools, as long as you credit {COPYRIGHT_OWNER}, link to the page and say if you made changes. "
+               f"you may share, print and adapt it for any non-commercial use, such as in schools, as long as you credit {COPYRIGHT_OWNER}, link to the page and the licence, and say if you made changes. "
                "Photographs belong to their own creators and are used under their own licences, shown with each one.")
     copy_cy = (f"© {yrs} {COPYRIGHT_OWNER_CY}. Rhennir testun y wefan hon dan {cc}drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0)</a>: "
-               f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. "
+               f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac i’r drwydded, ac yn dweud os newidioch chi rywbeth. "
                "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
     return ('<footer class="site-foot"><div class="wrap"><div class="foot-top">'
             f'{follow_box("foot")}{SUP.foot_card()}<p class="big">Diolch<span>.</span></p>'
@@ -2294,13 +2294,13 @@ def teachers_page():
                    f'<ol class="l-en" lang="en">{acts_en}</ol><ol class="l-cy" lang="cy">{acts_cy}</ol></article>')
     sheets = "".join(quiz_sheet(era) for era in D.ERAS)
     intro_en = ["History of Wales is free to use in the classroom. Every page works in English and Welsh, and every event links to a source, so pupils can practise checking evidence.",
-                "The text is shared under a Creative Commons BY-NC 4.0 licence, so you may copy, print and adapt it for lessons and worksheets, as long as you credit History of Wales, link to the page and say if you made changes. Photographs keep their own licences, shown with each one.",
+                "The site’s text is available under a Creative Commons Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0). For non-commercial classroom use, you may copy, print and adapt it for lessons and worksheets if you credit History of Wales, link to the page and the licence, and say if you made changes. Photographs keep their own licences, shown with each one.",
                 "The ideas below fit the Humanities Area of Learning and Experience in the Curriculum for Wales, with its focus on cynefin, enquiry and the diverse stories of Wales. Adapt them freely.",
-                "On the worksheets and in the packs, every event and person carries a small label that says how we know about them: archaeology, early chronicle or recorded. They print too, so pupils can talk about the different kinds of evidence."]
+                "On the worksheets and in the packs, every event and person carries a small label that says how we know about them: archaeology, early chronicle or recorded, and Mabinogi for a figure of the Four Branches. The labels appear on the printed worksheets too, so pupils can talk about the different kinds of evidence."]
     intro_cy = ["Mae Hanes Cymru am ddim i’w ddefnyddio yn y dosbarth. Mae pob tudalen yn gweithio yn Gymraeg ac yn Saesneg, ac mae pob digwyddiad yn cysylltu â ffynhonnell, fel y gall disgyblion ymarfer gwirio tystiolaeth.",
-                "Rhennir y testun dan drwydded Creative Commons BY-NC 4.0, felly gallwch ei gopïo, ei argraffu a’i addasu ar gyfer gwersi a thaflenni gwaith, cyn belled â’ch bod yn cydnabod Hanes Cymru, yn rhoi dolen i’r dudalen ac yn dweud os newidioch chi rywbeth. Mae gan y ffotograffau eu trwyddedau eu hunain, a ddangosir gyda phob un.",
+                "Mae testun y wefan ar gael dan drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0). Ar gyfer defnydd anfasnachol yn y dosbarth, gallwch ei gopïo, ei argraffu a’i addasu ar gyfer gwersi a thaflenni gwaith os ydych yn cydnabod Hanes Cymru, yn rhoi dolen i’r dudalen ac i’r drwydded, ac yn dweud os newidioch chi rywbeth. Mae gan y ffotograffau eu trwyddedau eu hunain, a ddangosir gyda phob un.",
                 "Mae’r syniadau isod yn addas ar gyfer Maes Dysgu a Phrofiad y Dyniaethau yng Nghwricwlwm i Gymru, gyda’i bwyslais ar gynefin, ymholi a straeon amrywiol Cymru. Addaswch nhw fel y mynnwch.",
-                "Ar y taflenni gwaith ac yn y pecynnau, mae label bach ar bob digwyddiad a pherson sy’n dweud sut rydyn ni’n gwybod amdanyn nhw: archaeoleg, cronicl cynnar neu wedi’i gofnodi. Maen nhw’n argraffu hefyd, fel y gall disgyblion drafod y gwahanol fathau o dystiolaeth."]
+                "Ar y taflenni gwaith ac yn y pecynnau, mae label bach ar bob digwyddiad a pherson sy’n dweud sut rydyn ni’n gwybod amdanyn nhw: archaeoleg, cronicl cynnar neu wedi’i gofnodi, a Mabinogi ar gyfer un o gymeriadau’r Pedair Cainc. Mae’r labeli ar y taflenni gwaith printiedig hefyd, fel y gall disgyblion drafod y gwahanol fathau o dystiolaeth."]
     main = (hero("industrial", f'<a href="index.html">{SITE}</a>', "book", "For teachers", "I athrawon", "History of Wales in the classroom", "Hanes Cymru yn y dosbarth",
                  "Twelve free teacher packs for the Curriculum for Wales, lesson ideas, enquiry questions and printable quiz sheets for each age.", "Deuddeg pecyn athrawon am ddim ar gyfer y Cwricwlwm i Gymru, syniadau gwersi, cwestiynau ymholi a thaflenni cwis i’w hargraffu ar gyfer pob oes.", art="book")
             + section(paras(intro_en, intro_cy), top=True)
@@ -4102,7 +4102,7 @@ GAMES = [
  ("daily.html", "daily", "Daily challenge", "Her y dydd", "One event, six guesses to find the year. A new one every day, and a streak to keep.", "Un digwyddiad, chwe chynnig i ddyfalu’r flwyddyn. Un newydd bob dydd, a rhediad i’w gadw.", "Every day", "Bob dydd", "medieval"),
  ("school-trails.html", "school", "School trails and quizzes", "Llwybrau a chwisiau ysgol", "Walk through six pages of Welsh history, then take a quiz that marks itself. For ages 7 to 14.", "Cerddwch drwy chwe thudalen o hanes Cymru, yna gwnewch gwis sy’n marcio’i hun. I oed 7 i 14.", "Ages 7 to 14", "Oed 7 i 14", "saints"),
  ("weekly-quiz.html", "weekly", "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday, starting with the week’s anniversaries. One go each, and a leaderboard.", "Deg cwestiwn newydd bob dydd Llun, yn dechrau gyda phen-blwyddi’r wythnos. Un cynnig yr un, a thabl y goreuon.", "New every Monday", "Newydd bob dydd Llun", "glyndwr"),
- ("quiz.html", "quiz", "The quiz", "Y cwis", "Ten questions drawn from the timeline and the people. Every round is different.", "Deg cwestiwn o’r llinell amser a’r bobl. Mae pob rownd yn wahanol.", "10 questions", "10 cwestiwn", "kings"),
+ ("quiz.html", "quiz", "The quiz", "Y cwis", "Ten questions drawn from the timeline and the people, picked at random for each round.", "Deg cwestiwn o’r llinell amser a’r bobl, wedi’u dewis ar hap ar gyfer pob rownd.", "10 questions", "10 cwestiwn", "kings"),
  ("map-game.html", "map", "Where in Wales?", "Ble yng Nghymru?", "Put castles, towns and battlefields on a blank map. How close can you get?", "Rhowch gestyll, trefi a meysydd brwydr ar fap gwag. Pa mor agos allwch chi fynd?", "5 rounds", "5 rownd", "modern"),
  ("quiz.html#game", "order", "Timeline challenge", "Her y llinell amser", "Put five events in order, oldest first.", "Rhowch bum digwyddiad yn eu trefn, yr hynaf yn gyntaf.", "3 rounds", "3 rownd", "industrial"),
  ("names.html", "names", "Welsh names", "Enwau Cymraeg", "What does your surname mean? And what would you have been called in the age of the princes?", "Beth yw ystyr eich cyfenw? A beth fyddai eich enw yn oes y tywysogion?", "Try your name", "Rhowch gynnig ar eich enw", "saints"),
@@ -4173,7 +4173,7 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
 
 def play_index():
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Test yourself", "Profwch eich hun", "Play", "Chwarae",
-                 "Games and adventures drawn from the history on this site. Scores, streaks and badges are kept on your own device.", "Gemau ac anturiaethau wedi’u seilio ar yr hanes ar y wefan hon. Cedwir sgoriau, rhediadau a bathodynnau ar eich dyfais eich hun.", art="dragons")
+                 "Games and adventures drawn from the history on this site. Scores, streaks and badges are kept on your own device; scores you send to the weekly leaderboard appear there.", "Gemau ac anturiaethau wedi’u seilio ar yr hanes ar y wefan hon. Cedwir sgoriau, rhediadau a bathodynnau ar eich dyfais eich hun; mae’r sgoriau a anfonwch i dabl y goreuon wythnosol yn ymddangos yno.", art="dragons")
             + section(f'<h2 class="sr-only">{bi("All games", "Pob gêm")}</h2><div class="play-grid">{play_cards()}</div>', top=True)
             + section(f'<div class="pager"><a class="btn" href="journey.html">{bi("See your journey and badges", "Gweld eich taith a’ch bathodynnau")} →</a></div>'))
     return page("play.html", "Play · History of Wales", "Games on the history of Wales: a daily year challenge, quiz, map game, Welsh names and more.", main, era="medieval", og_type="website", active="play.html")
@@ -4321,7 +4321,7 @@ def journey_page():
         dict(k="place", en="Places", cy="Lleoedd", items=[[p["id"], p["en"], p["cy"], f'place-{p["id"]}.html'] for p in D.PLACES]),
     ]
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "Your journey", "Eich taith", "Your journey through Welsh history", "Eich taith drwy hanes Cymru",
-                 "Every page you visit is ticked off here. Selected people, places and legends are cards to collect in sets, and games earn badges. Nothing leaves your device.", "Mae pob tudalen a agorwch yn cael ei thicio yma. Mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Nid oes dim yn gadael eich dyfais.", art="sword")
+                 "Every page you visit is ticked off here. Selected people, places and legends are cards to collect in sets, and games earn badges. This page keeps your reading progress and collected cards on this device.", "Mae pob tudalen a agorwch yn cael ei thicio yma. Mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Mae’r dudalen hon yn cadw eich cynnydd darllen a’ch cardiau ar y ddyfais hon.", art="sword")
             + f'<section><div class="wrap"><div id="journey-root"><noscript>Your journey needs JavaScript.</noscript></div></div></section>' + cards_section())
     extra = f'<script>var JOURNEY={json.dumps(groups, ensure_ascii=False, separators=(",", ":"))};</script>\n'
     return page("journey.html", "Your journey · History of Wales", "Track the pages you have visited and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
@@ -6397,7 +6397,7 @@ def map_link_cards():
              ("map.html#kingdoms", "era-kings.html", f"{len(D.KINGDOMS)} moments in time", f"{len(D.KINGDOMS)} adeg mewn amser", "The kingdoms", "Y teyrnasoedd",
               "Gwynedd, Powys, Deheubarth and the rest, as the borders changed.", "Gwynedd, Powys, Deheubarth a’r lleill, wrth i’r ffiniau newid.", "kings"),
              ("castles.html", "castles.html", f"{N_CASTLES:,} castles", f"{N_CASTLES:,} o gestyll", "The castles", "Y cestyll",
-              "Every recorded castle site in Wales, Welsh-built and Norman, on one map.", "Pob safle castell a gofnodwyd yng Nghymru, rhai Cymreig a Normanaidd, ar un map.", "tudor")]
+              "The castle sites of Wales, Welsh-built and Norman, gathered from the records on one map.", "Safleoedd cestyll Cymru, rhai Cymreig a Normanaidd, wedi’u casglu o’r cofnodion ar un map.", "tudor")]
     out = ""
     for href, pic, n_en, n_cy, t_en, t_cy, d_en, d_cy, era in cards:
         out += (f'<a class="mh-card" href="{href}" data-era="{era}"><span class="mh-pic">{PX.card_img(pic, era) or ""}</span>'
@@ -6543,7 +6543,7 @@ tl_fragment = tl_fragment.replace('<ol class="events" id="events"></ol>', f'<ol 
 tl_fragment = tl_fragment.replace('<h3 id="tlm-h"></h3>', f'<h3 id="tlm-h">{bi("On the map", "Ar y map")}</h3>', 1)
 _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("book", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="play.html" data-cy="Chwarae">Play</a></p>'
             '<p class="span" data-cy="Cwis">Quiz</p>'
-            '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl. Mae pob cwis yn wahanol.">Ten questions drawn from the timeline and the people. Every round is different.</p><p class="lede"><a href="weekly-quiz.html" data-cy="Cwis yr wythnos: deg cwestiwn newydd bob dydd Llun →">The weekly quiz: ten new questions every Monday →</a></p></div></header>')
+            '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl, wedi’u dewis ar hap ar gyfer pob cwis.">Ten questions drawn from the timeline and the people, picked at random for each round.</p><p class="lede"><a href="weekly-quiz.html" data-cy="Cwis yr wythnos: deg cwestiwn newydd bob dydd Llun →">The weekly quiz: ten new questions every Monday →</a></p></div></header>')
 quiz_fragment = app_page("quiz.html", "Quiz · History of Wales", "A quiz on the history of Wales: ten questions, different every time, plus the timeline challenge.", _qz_hero, "quiz_section.html", "play.html", "#quiz")
 _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><div class="hero-art">{A.scene("terrace", COL["industrial"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="people.html" aria-current="page" data-cy="Pobl">People</a></p>'
             '<p class="span" data-cy="Y rhai a luniodd Gymru, o tua 31,000 CC hyd heddiw">The people who shaped Wales, from c. 31,000 BC to today</p>'
@@ -6930,8 +6930,8 @@ def castles_page():
     note = bi("Castle sites come from Wikidata, which draws on the Cadw and Coflein records of Wales (free CC0 data). Builders and stories are written for this site. Some early dates are approximate. Photographs are from Wikimedia Commons; each is credited beside it. Relief from open elevation data (Mapzen Terrarium).",
               "Daw’r safleoedd cestyll o Wikidata, sy’n tynnu ar gofnodion Cadw a Coflein (data rhydd CC0). Ysgrifennwyd yr adeiladwyr a’r straeon ar gyfer y wefan hon. Mae rhai dyddiadau cynnar yn fras. Daw’r ffotograffau o Wikimedia Commons; mae cydnabyddiaeth wrth bob un. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "castle", f"{n_all} castle sites", f"{n_all} o safleoedd cestyll", "The castles of Wales", "Cestyll Cymru",
-                 "Every recorded castle site in Wales on one map, from great stone castles to earth mottes, ringworks and tower houses: who built it, when, and the story it tells. The castles of the Welsh princes are in red.",
-                 "Pob safle castell a gofnodwyd yng Nghymru ar un map, o gestyll mawr o gerrig i fwntiau pridd, cylchfuriau a thai tŵr: pwy a’i cododd, pryd, a’r stori sydd ganddo. Mae cestyll tywysogion Cymru mewn coch.", art="castle")
+                 "The castle sites of Wales, gathered from the records on one map, from great stone castles to earth mottes, ringworks and tower houses: who built it, when, and the story it tells. The castles of the Welsh princes are in red.",
+                 "Safleoedd cestyll Cymru, wedi’u casglu o’r cofnodion ar un map, o gestyll mawr o gerrig i fwntiau pridd, cylchfuriau a thai tŵr: pwy a’i cododd, pryd, a’r stori sydd ganddo. Mae cestyll tywysogion Cymru mewn coch.", art="castle")
             + f'<style>{read("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox[:-len("</div>")]}<div class="cm-intro">{"".join(f"<p>{bi(a, b)}</p>" for a, b in zip(intro_en, intro_cy))}</div></div></div></section>'
             + section(f'<p class="lede">{bi("From Dolwyddelan to Dinas Brân, the princes of Wales built in stone to guard their lands. These are the castles they left.", "O Ddolwyddelan i Ddinas Brân, cododd tywysogion Cymru mewn carreg i warchod eu tiroedd. Dyma’r cestyll a adawsant.")}</p><div class="cm-feats">{feat}</div>',
                       "Castles of the Welsh princes", "Cestyll tywysogion Cymru")
@@ -7857,6 +7857,7 @@ def main():
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
+    import shared_names as SHN; SHN.check(out)  # new links to a person/place name shared by two pages or places stop until confirmed (src/shared_names.py, Ifan 7 Dec 2026)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail

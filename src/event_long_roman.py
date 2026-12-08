@@ -766,7 +766,7 @@ LONG["Joseph of Arimathea comes to Ynys Wydrin"] = dict(
         "## Y gŵr a gladdodd Grist",
         "Mae’r Efengylau’n sôn am Joseff: gŵr cyfoethog, ‘aelod parchus o’r cyngor’, a disgybl i Iesu. Wedi’r croeshoelio aeth at Peilat a gofyn am gorff Iesu, a rhoddodd Peilat ef iddo. Lapiodd ef mewn lliain a’i osod mewn bedd a oedd, medd Mathew, yn eiddo iddo ef ei hun.[[cite:g37-gospels]]",
         "## Ynys Wydrin",
-        "Mae stori Glastonbury yn cychwyn o’r fan honno. Wedi’u hanfon o Âl gan yr apostol Philip, medd y traddodiad, croesodd Joseff a’i gymdeithion i Brydain. Nid oedd brenin y wlad honno, a elwir yn Aviragus neu Arviragus yn y llyfrau diweddarach, yn Gristion eto, ond rhoddodd ynys Ynys Wydrin i’r deuddeg gŵr sanctaidd fyw arni. Yno codasant eu heglwys o wiail wedi’u plethu, er anrhydedd i’r Forwyn Fair.[[cite:ro-glast-ce]]",
+        "Mae stori Glastonbury yn cychwyn o’r fan honno. Wedi’u hanfon o Âl gan yr apostol Philip, medd y traddodiad, croesodd Joseff a’i gymdeithion i Brydain. Nid oedd brenin y wlad honno, a elwir yn Aviragus neu Arviragus yn y llyfrau diweddarach, yn Gristion eto, ond rhoddodd Ynys Wydrin i’r deuddeg gŵr sanctaidd fyw arni. Yno codasant eu heglwys o wiail wedi’u plethu, er anrhydedd i’r Forwyn Fair.[[cite:ro-glast-ce]]",
         "!! lady",
         "## William o Malmesbury",
         "Ysgrifennodd yr hanesydd mawr William o Malmesbury lyfr ar hynafiaeth eglwys Glastonbury tua 1135, ac ef yw prif awdurdod ei hanes cynnar. Llyfrau’r abaty ar ei ôl a gariodd stori Joseff.[[cite:ro-glast-ce]]",

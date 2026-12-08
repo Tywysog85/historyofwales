@@ -357,7 +357,7 @@ ADD["place:llanfairpwll"] = dict(
         "Four great lions of Penmon limestone, carved by John Thomas, guard the two ends of the bridge, each more than "
         "25 feet long.[[cite:g32-cadw-lion-n]] A rhyme by John Evans of Menai Bridge, Y Bardd Cocos, still makes "
         "children laugh: ‘Pedwar llew tew / Heb ddim blew / Dau ’ochr yma / A dau ’ochr drew’, four fat lions without "
-        "any hair, two on this side and two over there. Since the rebuilding they sit too low to be seen from the road, and only travellers on the trains see them, though the two on the Anglesey side can be reached by the coastal path.[[cite:tm5-dp-lions]]",
+        "any hair, two on this side and two over there. Since the rebuilding they sit too low to be seen by drivers crossing the bridge; travellers on the trains still pass them, and the two on the Anglesey side can be reached by the coastal path.[[cite:tm5-dp-lions]]",
         "## The bridge builders’ village",
         "The men who built the bridge lived close by, on both sides of the strait, in a community that took the bridge’s "
         "own name. Couples married there and children were born there, and in 1849 one worker had his baby daughter "
@@ -394,7 +394,7 @@ ADD["place:llanfairpwll"] = dict(
         "wyn hyd heddiw.[[cite:tm5-btphg-bridge,tm5-victorianweb]]",
         "Mae pedwar llew mawr o garreg galch Penmon, a gerfiwyd gan John Thomas, yn gwarchod dau ben y bont, pob un yn fwy "
         "na 25 troedfedd o hyd.[[cite:g32-cadw-lion-n]] Mae rhigwm gan John Evans o Borthaethwy, Y Bardd Cocos, yn dal i "
-        "wneud i blant chwerthin: ‘Pedwar llew tew / Heb ddim blew / Dau ’ochr yma / A dau ’ochr drew’. Ers yr ailadeiladu maent yn rhy isel i’w gweld o’r ffordd, a dim ond teithwyr ar y trenau sy’n eu gweld, er y gellir cyrraedd y ddau ar ochr Môn ar hyd llwybr yr arfordir.[[cite:tm5-dp-lions]]",
+        "wneud i blant chwerthin: ‘Pedwar llew tew / Heb ddim blew / Dau ’ochr yma / A dau ’ochr drew’. Ers yr ailadeiladu maent yn rhy isel i yrwyr sy’n croesi’r bont eu gweld; mae teithwyr ar y trenau yn dal i fynd heibio iddynt, a gellir cyrraedd y ddau ar ochr Môn ar hyd llwybr yr arfordir.[[cite:tm5-dp-lions]]",
         "## Pentref adeiladwyr y bont",
         "Roedd y dynion a adeiladodd y bont yn byw gerllaw, ar ddwy ochr y culfor, mewn cymuned a gymerodd enw’r bont ei "
         "hun. Priododd parau yno a ganwyd plant yno, ac yn 1849 cafodd un gweithiwr fedyddio’i ferch fach ar Graig "
