@@ -72,7 +72,7 @@ ADD["ivor-allchurch"] = dict(en=[
     "In 2015 he was named in the National Football Hall of Fame. More than 500 people came to his funeral, and the bronze statue outside the Liberty Stadium is the work of the sculptor Michael Field.[[cite:pm-iall-dwb]]",
 ], cy=[
     "## Y ffordd i Sweden",
-    "Cyrhaeddodd Cymru Gwpan y Byd 1958 drwy gêm ail gyfle yn erbyn Israel. Yn Tel Aviv enillodd 2–0, gyda goliau gan Len, brawd Ivor, a Dave Bowen. Yn yr ail gêm, mewn Parc Ninian llawn, arbedodd gôl-geidwad Israel bron popeth nes i Ivor dorri drwodd yn y 76ed munud, ac ychwanegodd Cliff Jones ail gôl i anfon Cymru i Sweden. Yno cafodd Cymru gêm gyfartal ym mhob un o’i thair gêm grŵp, curo Hwngari 2–1 mewn gêm ail gyfle, a cholli o 1–0 yn unig i Brasil, i gôl gyntaf Pelé yng Nghwpan y Byd.[[cite:p3c-tft-1958]]",
+    "Cyrhaeddodd Cymru Gwpan y Byd 1958 drwy gêm ail gyfle yn erbyn Israel. Yn Tel Aviv enillodd 2–0, gyda goliau gan Len, brawd Ivor, a Dave Bowen. Yn yr ail gêm, mewn Parc Ninian llawn, arbedodd gôl-geidwad Israel bron popeth nes i Ivor dorri drwodd yn y 76ed munud, ac ychwanegodd Cliff Jones ail gôl i anfon Cymru i Sweden. Yno cafodd Cymru gêm gyfartal ym mhob un o’i thair gêm grŵp, curo Hwngari 2–1 mewn gêm ail gyfle, a cholli o 1–0 yn unig i Frasil, i gôl gyntaf Pelé yng Nghwpan y Byd.[[cite:p3c-tft-1958]]",
     "Yn 2015 cafodd ei enwi yn Oriel Anfarwolion Genedlaethol y Bêl-droed. Daeth mwy na 500 o bobl i’w angladd, ac yn waith y cerflunydd Michael Field y mae’r cerflun efydd y tu allan i Stadiwm Liberty.[[cite:pm-iall-dwb]]",
 ])
 

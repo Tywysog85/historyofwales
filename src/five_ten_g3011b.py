@@ -192,8 +192,8 @@ ADD["person:tom-parry-jones"] = dict(
         "## The Temple of Peace",
         "!! buil-temple-peace",
         "Tom’s work for people far away had a home in Cardiff, in the white stone Temple of Peace in Cathays Park. He had come "
-        "to the city in 1964 to lecture in chemistry, and he soon joined the United Nations Association, serving on its Welsh "
-        "National Council and helping to found its branch in Rumney.[[cite:tg3011b-wcia]]",
+        "to the city in 1963 to lecture in chemistry, and he soon joined the United Nations Association, serving on its Welsh "
+        "National Council and helping to found its branch in Rumney.[[cite:dwb-parryjones,tg3011b-wcia]]",
         "When the Welsh Centre for International Affairs opened at the Temple of Peace in 1973, he became one of its pillars. "
         "He chaired its trust from 1975 to 1981, was its treasurer from 1989 to 1991, and its president from 1991 to 1995. He "
         "backed the International Youth Service from its early days; it had begun in a small way in 1964, and by 1994 it had "
@@ -271,8 +271,8 @@ ADD["person:tom-parry-jones"] = dict(
         "## Y Deml Heddwch",
         "!! buil-temple-peace",
         "Roedd cartref yng Nghaerdydd i waith Tom dros bobl ymhell i ffwrdd, yn y Deml Heddwch o garreg wen ym Mharc Cathays. "
-        "Daethai i’r ddinas yn 1964 i ddarlithio mewn cemeg, a chyn hir ymunodd â Chymdeithas y Cenhedloedd Unedig, gan "
-        "wasanaethu ar ei Chyngor Cenedlaethol Cymreig a helpu i sefydlu ei changen yn Nhredelerch.[[cite:tg3011b-wcia]]",
+        "Daethai i’r ddinas yn 1963 i ddarlithio mewn cemeg, a chyn hir ymunodd â Chymdeithas y Cenhedloedd Unedig, gan "
+        "wasanaethu ar ei Chyngor Cenedlaethol Cymreig a helpu i sefydlu ei changen yn Nhredelerch.[[cite:dwb-parryjones,tg3011b-wcia]]",
         "Pan agorodd Canolfan Materion Rhyngwladol Cymru yn y Deml Heddwch yn 1973, daeth yn un o’i phileri. Bu’n gadeirydd ei "
         "hymddiriedolaeth o 1975 hyd 1981, yn drysorydd o 1989 hyd 1991, ac yn llywydd o 1991 hyd 1995. Cefnogodd yr "
         "International Youth Service o’r dyddiau cynnar; roedd wedi dechrau’n fach yn 1964, ac erbyn 1994 roedd wedi anfon mwy "
@@ -298,14 +298,22 @@ ADD["person:tom-parry-jones"] = dict(
 )
 
 # ---------------------------------------------------------------- Sir Thomas Button
+_c("tg3011b-wabbey-henry", ("Westminster Abbey", "Abaty Westminster"), "Henry Frederick, Prince of Wales",
+   ("Westminster Abbey", "Abaty Westminster"),
+   ("Born 19 February 1594; died suddenly, probably of typhoid fever, on 6 November 1612; his body lay in state for a "
+    "month at St James’s Palace and he was buried in the Lady Chapel of the Abbey on 7 December 1612.",
+    "Ganed 19 Chwefror 1594; bu farw’n sydyn, o’r dwymyn deiffoid mae’n debyg, ar 6 Tachwedd 1612; gorweddodd ei gorff "
+    "am fis ym Mhalas St James a chladdwyd ef yng Nghapel y Forwyn yn yr Abaty ar 7 Rhagfyr 1612."),
+   "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-frederick-prince-of-wales")
+
 _CHR = "https://archive.org/download/voyagescaptainl01chrigoog/voyagescaptainl01chrigoog_djvu.txt"
 _CHRT = "The Voyages of Captain Luke Foxe of Hull, and Captain Thomas James of Bristol, vol. I"
 _CHRBY = ("Miller Christy (ed.), Hakluyt Society, London, 1894", "Miller Christy (gol.), Cymdeithas Hakluyt, Llundain, 1894")
 
 _c("tg3011b-christy-intro", ("Christy, 1894", "Christy, 1894"), _CHRT + ", Introduction, pp. xvii–xxxiv", _CHRBY,
    ("Purchas: the Adventurers pursued the action ‘in more royall fashion … under the command of a worthy sea-man, seruant "
-    "to Prince Henry, Captaine Thomas Button’; Henry Prince of Wales died on 12 November 1612, aged eighteen and a half, "
-    "before Button came home; Phineas Pett’s manuscript autobiography, January 1612: ‘I did accompany Capt. Thomas Button "
+    "to Prince Henry, Captaine Thomas Button’; Henry Prince of Wales died before Button came home; "
+    " Phineas Pett’s manuscript autobiography, January 1612: ‘I did accompany Capt. Thomas Button "
     "to make choice of a Shipp for ye nor west passage’; the Prince’s instructions: ‘We assure ourself by God’s Grace you "
     "will not returne, without either the good newes of a passage, or sufficient assurance of an impossibility’; Foxe: ‘in "
     "the Voyage of Sir Thomas Button were about 160 adventurers’; the charter of July 1612 incorporated 288 persons; Hessel "
@@ -327,7 +335,7 @@ _c("tg3011b-christy-intro", ("Christy, 1894", "Christy, 1894"), _CHRT + ", Intro
     "voyage practically completed the discovery of the coast of Hudson Bay; the journals were kept back, Purchas solicited "
     "his notes and received ‘gentle entertainment and kind promises’.",
     "Purchas: aeth yr Anturwyr ymlaen â’r gwaith mewn modd mwy brenhinol dan arweiniad morwr teilwng, gwas i’r Tywysog Harri, "
-    "y Capten Thomas Button; bu farw Harri Tywysog Cymru ar 12 Tachwedd 1612, yn ddeunaw oed a hanner, cyn i Button ddod "
+    "y Capten Thomas Button; bu farw Harri Tywysog Cymru cyn i Button ddod "
     "adref; hunangofiant Phineas Pett mewn llawysgrif, Ionawr 1612: aeth gyda’r Capten Thomas Button i ddewis llong i’r "
     "fordaith i’r gogledd-orllewin; cyfarwyddiadau’r Tywysog: hyderai na ddychwelai heb naill ai newyddion da am dramwyfa neu "
     "sicrwydd digonol nad oedd modd; Foxe: tua 160 o anturwyr ym mordaith Syr Thomas Button; corfforodd siarter Gorffennaf "
@@ -400,9 +408,9 @@ ADD["person:thomas-button"] = dict(
         "was to be employed by the appointment of the Prince. The letter of instructions that Henry signed for him in April "
         "showed how high the hopes were: ‘We assure ourself by God’s Grace you will not returne, without either the good "
         "newes of a passage, or sufficient assurance of an impossibility.’[[cite:tg3011b-christy-intro]]",
-        "The prince never heard the news. Henry died on 12 November 1612, at the age of eighteen and a half, while Button was "
+        "The prince never heard the news. Henry died on 6 November 1612, at the age of eighteen, while Button was "
         "wintering on the far side of Hudson Bay. Many in Britain grieved for him, and none had more reason than the captain "
-        "who had sailed in his name.[[cite:tg3011b-christy-intro]]",
+        "who had sailed in his name.[[cite:tg3011b-wabbey-henry]][[cite:tg3011b-christy-intro]]",
         "## The Hopes of the Adventurers",
         "Money as well as royal favour went with him. Luke Foxe, who wrote the history of these voyages, counted about a "
         "hundred and sixty adventurers who had put money into Button’s expedition, and when the company of the merchants "
@@ -478,9 +486,9 @@ ADD["person:thomas-button"] = dict(
         "ei gyflogi arni drwy benodiad y Tywysog. Dangosai’r llythyr cyfarwyddiadau a lofnododd Harri iddo ym mis Ebrill mor "
         "uchel oedd y gobeithion: hyderai, drwy ras Duw, na ddychwelai heb naill ai newyddion da am dramwyfa neu sicrwydd "
         "digonol nad oedd yn bosibl.[[cite:tg3011b-christy-intro]]",
-        "Ni chlywodd y tywysog y newyddion. Bu farw Harri ar 12 Tachwedd 1612, yn ddeunaw oed a hanner, tra oedd Button yn "
+        "Ni chlywodd y tywysog y newyddion. Bu farw Harri ar 6 Tachwedd 1612, yn ddeunaw oed, tra oedd Button yn "
         "gaeafu ar ochr bellaf Bae Hudson. Galarodd llawer ym Mhrydain amdano, ac nid oedd gan neb fwy o reswm na’r capten a "
-        "hwyliodd yn ei enw.[[cite:tg3011b-christy-intro]]",
+        "hwyliodd yn ei enw.[[cite:tg3011b-wabbey-henry]][[cite:tg3011b-christy-intro]]",
         "## Gobeithion yr anturwyr",
         "Aeth arian yn ogystal â ffafr frenhinol gydag ef. Cyfrifodd Luke Foxe, a ysgrifennodd hanes y mordeithiau hyn, tua "
         "chant a thrigain o anturwyr a roesai arian yn ymgyrch Button, a phan gafodd cwmni marsiandwyr darganfyddwyr y "

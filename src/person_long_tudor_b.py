@@ -348,7 +348,7 @@ LONG["richard-gwyn"] = dict(
         "On 9 October 1584 he was tried at Wrexham, and on 15 October he was put to death there, in the Beast Market; the Catholic Church holds him its first martyr in Wales. He met his death bravely, telling the crowd, “Weep not for me, I do but pay the rent before the rent-day”, and his last words were in Welsh: “Iesu, trugarha wrthyf!”, Jesus, have mercy on me.[[cite:pt-gwyn-dwb,g27-wrexhamhist-gwyn,g27-nce-gwyn]]",
         "> Iesu, trugarha wrthyf! | Richard Gwyn’s last words, Wrexham, 15 October 1584",
         "## Saint Richard Gwyn",
-        "He was declared Blessed on 13 December 1929, and on 25 October 1970 he was made a saint, one of the Forty Martyrs of England and Wales. Each year Catholics walk in procession to the Beast Market at Wrexham in his memory, and the Catholic church of his home town, Llanidloes, bears his name.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-llanidloes-church]]",
+        "He was declared Blessed on 15 December 1929, and on 25 October 1970 he was made a saint, one of the Forty Martyrs of England and Wales. Each year Catholics walk in procession to the Beast Market at Wrexham in his memory, and the Catholic church of his home town, Llanidloes, bears his name.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-llanidloes-church]]",
     ],
     cy=[
         "Ysgolfeistr a bardd oedd Sant Rhisiart Gwyn o Lanidloes na fynnai ildio ffydd ei dadau. Am bedair blynedd bu yn y carchar, yn aml mewn heyrn, ac ysgrifennodd gerddi Cymraeg a alwai’n garolau i amddiffyn ei ffydd. Bu farw dros ei ffydd yn Wrecsam yn 1584 gyda gweddi Gymraeg ar ei wefusau, ac yn 1970 fe’i gwnaed yn sant.[[cite:pt-gwyn-dwb,g24-rlhb-gwyn,g27-wrexhamhist-gwyn]]",
@@ -372,7 +372,7 @@ LONG["richard-gwyn"] = dict(
         "Ar 9 Hydref 1584 fe’i profwyd yn Wrecsam, ac ar 15 Hydref fe’i dienyddiwyd yno, yn y Farchnad Anifeiliaid; mae’r Eglwys Gatholig yn ei gyfrif yn ferthyr cyntaf iddi yng Nghymru. Wynebodd ei farw’n ddewr, gan ddweud wrth y dyrfa, “Peidiwch ag wylo drosof, nid wyf ond yn talu’r rhent cyn dydd y rhent”, ac yn Gymraeg y bu ei eiriau olaf: “Iesu, trugarha wrthyf!”[[cite:pt-gwyn-dwb,g27-wrexhamhist-gwyn,g27-nce-gwyn]]",
         "> Iesu, trugarha wrthyf! | Geiriau olaf Rhisiart Gwyn, Wrecsam, 15 Hydref 1584",
         "## Sant Rhisiart Gwyn",
-        "Fe’i cyhoeddwyd yn Wynfydedig ar 13 Rhagfyr 1929, ac ar 25 Hydref 1970 fe’i gwnaed yn sant, un o Ddeugain Merthyr Cymru a Lloegr. Bob blwyddyn mae Catholigion yn gorymdeithio i’r Farchnad Anifeiliaid yn Wrecsam er cof amdano, ac mae eglwys Gatholig ei dref enedigol, Llanidloes, yn dwyn ei enw.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-llanidloes-church]]",
+        "Fe’i cyhoeddwyd yn Wynfydedig ar 15 Rhagfyr 1929, ac ar 25 Hydref 1970 fe’i gwnaed yn sant, un o Ddeugain Merthyr Cymru a Lloegr. Bob blwyddyn mae Catholigion yn gorymdeithio i’r Farchnad Anifeiliaid yn Wrecsam er cof amdano, ac mae eglwys Gatholig ei dref enedigol, Llanidloes, yn dwyn ei enw.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-llanidloes-church]]",
     ],
     refs=[JOHN_DAVIES, ENCYC, GLANMOR],
 )

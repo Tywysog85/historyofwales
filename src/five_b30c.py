@@ -202,16 +202,16 @@ _c("f30c-wcd-tangwn", _WCD_S, "A Welsh Classical Dictionary: Tangwn ap Caradog F
 _c("f30c-ll2-1282", _LL2, "A History of Wales, vol. II, ch. XX, pp. 762–764: the death of Llywelyn", _LLOYD,
    ("In November 1282 Llywelyn appeared in the highlands of Builth to make a diversion in the south; the castle stood on the south side "
     "of the Irfon where it falls into the Wye, lately rebuilt at great cost and held by John Giffard; he died not at the head of his army "
-    "but almost alone, in an unregarded corner of the field, hastening to rejoin the troops holding the north bank of the Irfon; Stephen "
-    "Frankton, who struck him down, knew not what he had done; the true story of 11 December will probably never be known; his head was "
-    "sent to Edward and on to London; the body was buried in the abbey of Cwm Hir, where nothing marks the grave; Eleanor had died in "
+    "but almost alone, in an unregarded corner of the field, hastening to rejoin the troops holding the north bank of the Irfon, "
+    "betrayed near Builth on 11 December; his head was "
+    "sent to Edward and on to London; the body was buried in the abbey of Cwm Hir, where a memorial slab now marks the grave; Eleanor had died in "
     "childbirth in June and was buried at Llanfaes; little Gwenllian spent her days as a nun of Sempringham; Lloyd translates the poet: "
     "‘O God! that the sea might engulf the land! Why are we left to long-drawn weariness?’",
     "Yn Nhachwedd 1282 ymddangosodd Llywelyn ym mynydd-dir Buellt i dynnu sylw at y de; safai’r castell ar ochr ddeheuol Irfon lle mae’n "
     "llifo i Wy, newydd ei ailadeiladu ar gost fawr a’i ddal gan John Giffard; bu farw nid ar ben ei fyddin ond bron ar ei ben ei hun, "
-    "mewn cornel ddi-sylw o’r maes, ar frys i ail-ymuno â’r milwyr a ddaliai lan ogleddol Irfon; ni wyddai Stephen Frankton, a’i trawodd, "
-    "beth a wnaethai; mae’n debyg na wyddys byth wir hanes 11 Rhagfyr; anfonwyd ei ben at Edward ac ymlaen i Lundain; claddwyd y corff yn "
-    "abaty Cwm Hir, lle nad oes dim yn nodi’r bedd; buasai Eleanor farw wrth eni plentyn ym Mehefin a’i chladdu yn Llan-faes; treuliodd "
+    "mewn cornel ddi-sylw o’r maes, ar frys i ail-ymuno â’r milwyr a ddaliai lan ogleddol Irfon; wedi ei fradychu ger Buellt "
+    "ar 11 Rhagfyr; anfonwyd ei ben at Edward ac ymlaen i Lundain; claddwyd y corff yn "
+    "abaty Cwm Hir, lle mae llechen goffa’n nodi’r bedd heddiw; buasai Eleanor farw wrth eni plentyn ym Mehefin a’i chladdu yn Llan-faes; treuliodd "
     "Gwenllian fach ei hoes yn lleian yn Sempringham; cyfieithia Lloyd y bardd: ‘O God! that the sea might engulf the land! Why are we "
     "left to long-drawn weariness?’"),
    _L2)
@@ -296,8 +296,8 @@ _c("f30c-evans-gruffudd", _EV, "Wales and the Wars of the Roses, pp. 23 and 90�
     "he was at the zenith of his power when he presided over the famous eisteddfod of Carmarthen, which is said to have been held about "
     "1453, an important landmark in the history of Welsh literature; Edmund Tudor came to Pembroke early in 1456; after a quarrel that "
     "summer there were no dregs of bitterness, and in October Griffith and his sons Thomas and Owen received a full pardon; henceforth "
-    "the family was loyal to the Tudors, and the bards he patronised travelled the country preaching nationality; Edmund died at Pembroke "
-    "in November 1456, and there on 28 January 1457 Margaret Beaufort bore Henry Tudor.",
+    "the family was loyal to the Tudors, and the bards he patronised travelled the country preaching nationality; Edmund died in "
+    "November 1456, and on 28 January 1457 Margaret Beaufort bore Henry Tudor at Pembroke.",
     "Gruffudd ap Nicolas oedd meistr Gorllewin Cymru yng nghanol y bymthegfed ganrif; roedd yn genedlaetholgar iawn, ac yn ei nawdd hael "
     "i’r beirdd adlewyrchai uchelwyr Cymru ei ddydd; mae cerddi’r cyfnod yn ei ganmol fel rheolwr y gorllewin o Gaerfyrddin hyd Fôn (Lewys "
     "Glyn Cothi; Iorwerth Fynglwyd; Gwilym ab Ieuan Hen); ei gartref oedd y Drenewydd, Dinefwr heddiw, ger Llandeilo; cynhaliwyd eisteddfod "
@@ -306,7 +306,7 @@ _c("f30c-evans-gruffudd", _EV, "Wales and the Wars of the Roses, pp. 23 and 90�
     "lywyddodd eisteddfod enwog Caerfyrddin, y dywedir ei chynnal tua 1453, carreg filltir bwysig yn hanes llenyddiaeth Gymraeg; daeth "
     "Edmwnd Tudur i Benfro yn gynnar yn 1456; wedi ffrae yr haf hwnnw ni bu gwaddod o chwerwder, ac yn Hydref cafodd Gruffudd a’i feibion "
     "Thomas ac Owain bardwn llawn; o hynny ymlaen bu’r teulu’n deyrngar i’r Tuduriaid, ac aeth y beirdd a noddai ar hyd y wlad yn pregethu "
-    "cenedlgarwch; bu Edmwnd farw ym Mhenfro yn Nhachwedd 1456, ac yno ar 28 Ionawr 1457 ganed Harri Tudur i Margaret Beaufort."),
+    "cenedlgarwch; bu Edmwnd farw yn Nhachwedd 1456, ac ar 28 Ionawr 1457 ganed Harri Tudur i Margaret Beaufort ym Mhenfro."),
    _EV_U)
 
 # ---------------------------------------------------------------- pages
@@ -543,7 +543,7 @@ ADD["event:The Carmarthen eisteddfod"] = dict(
         "Evans also notes that the eisteddfod is said to have been held about 1453, and he calls its work an important landmark in the history of Welsh literature. Whatever the year, it came when Gruffudd stood at the summit of his power. In 1449 he was trusted with the castle of Narberth, and in October 1450 he sat on a royal commission to call out the fighting men of West Wales, alongside Sir James Audley, Sir Henry Wogan, Sir John Skydmore and his own son Thomas.[[cite:f30c-evans-gruffudd]]",
         "## The Bards and the Tudors",
         "The bards of Carmarthen soon had a new cause. Early in 1456 Edmund Tudor came to Pembroke, and that summer he and Gruffudd were at odds; but Evans finds that no bitterness was left, and in October Gruffudd and his sons Thomas and Owain were given a full pardon. From then on the family held loyally to the Tudors.[[cite:f30c-evans-gruffudd]]",
-        "The poets Gruffudd had fostered travelled the country and, Evans writes, preached the fiery doctrine of nationality, and in doing so they raised the cause of the Tudors. Edmund died at Pembroke in November 1456, and there, on 28 January 1457, his widow Margaret Beaufort gave birth to Harri Tudur.[[cite:f30c-evans-gruffudd]] Gruffudd’s grandson, Sir Rhys ap Thomas, would bring the men of the Tywi to Harri’s side on the road to Bosworth, so the patron of Carmarthen stands at the start of a story that ended with a Welsh king.",
+        "The poets Gruffudd had fostered travelled the country and, Evans writes, preached the fiery doctrine of nationality, and in doing so they raised the cause of the Tudors. Edmund died at Carmarthen on 3 November 1456, and at Pembroke, on 28 January 1457, his widow Margaret Beaufort gave birth to Harri Tudur.[[cite:g20-dwb-edmund,f30c-evans-gruffudd]] Gruffudd’s grandson, Sir Rhys ap Thomas, would bring the men of the Tywi to Harri’s side on the road to Bosworth, so the patron of Carmarthen stands at the start of a story that ended with a Welsh king.",
     ],
     cy=[
         "## Noddwr y Beirdd",
@@ -552,7 +552,7 @@ ADD["event:The Carmarthen eisteddfod"] = dict(
         "Noda Evans hefyd y dywedir i’r eisteddfod gael ei chynnal tua 1453, a geilw ei gwaith yn garreg filltir bwysig yn hanes llenyddiaeth Gymraeg. Beth bynnag y flwyddyn, daeth pan safai Gruffudd ar anterth ei rym. Yn 1449 ymddiriedwyd iddo gastell Arberth, ac yn Hydref 1450 eisteddai ar gomisiwn brenhinol i alw gwŷr ymladd Gorllewin Cymru allan, ochr yn ochr â Syr James Audley, Syr Henry Wogan, Syr John Skydmore a’i fab ei hun, Thomas.[[cite:f30c-evans-gruffudd]]",
         "## Y Beirdd a’r Tuduriaid",
         "Cafodd beirdd Caerfyrddin achos newydd yn fuan. Yn gynnar yn 1456 daeth Edmwnd Tudur i Benfro, a’r haf hwnnw bu ef a Gruffudd yn groes i’w gilydd; ond gwêl Evans na adawyd chwerwder, ac yn Hydref cafodd Gruffudd a’i feibion Thomas ac Owain bardwn llawn. O hynny ymlaen glynodd y teulu’n deyrngar wrth y Tuduriaid.[[cite:f30c-evans-gruffudd]]",
-        "Teithiodd y beirdd a feithrinodd Gruffudd ar hyd y wlad ac, ysgrifenna Evans, pregethu athrawiaeth danbaid cenedlgarwch, a thrwy hynny codi achos y Tuduriaid. Bu Edmwnd farw ym Mhenfro yn Nhachwedd 1456, ac yno, ar 28 Ionawr 1457, ganed Harri Tudur i’w weddw Margaret Beaufort.[[cite:f30c-evans-gruffudd]] Byddai ŵyr Gruffudd, Syr Rhys ap Thomas, yn dwyn gwŷr Tywi i ochr Harri ar y ffordd i Fosworth, felly saif noddwr Caerfyrddin ar ddechrau hanes a ddiweddodd â brenin o Gymro.",
+        "Teithiodd y beirdd a feithrinodd Gruffudd ar hyd y wlad ac, ysgrifenna Evans, pregethu athrawiaeth danbaid cenedlgarwch, a thrwy hynny codi achos y Tuduriaid. Bu Edmwnd farw yng Nghaerfyrddin ar 3 Tachwedd 1456, ac ym Mhenfro, ar 28 Ionawr 1457, ganed Harri Tudur i’w weddw Margaret Beaufort.[[cite:g20-dwb-edmund,f30c-evans-gruffudd]] Byddai ŵyr Gruffudd, Syr Rhys ap Thomas, yn dwyn gwŷr Tywi i ochr Harri ar y ffordd i Fosworth, felly saif noddwr Caerfyrddin ar ddechrau hanes a ddiweddodd â brenin o Gymro.",
     ],
 )
 
