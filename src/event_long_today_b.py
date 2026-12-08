@@ -416,7 +416,7 @@ LONG["The Future Generations Act"] = dict(
         'portrait': fig('Official portrait of Sophie Howe (cropped).jpg', 'UK Government', OGL1, 'Sophie Howe, Future Generations Commissioner for Wales', 'Sophie Howe, Comisiynydd Cenedlaethau’r Dyfodol Cymru', 490, 654),
     },
     en=[
-        "In 2015 Wales passed a law in the interests of future generations, the first law of its kind in the world.[[cite:tb-fg-commissioner]]",
+        "In 2015 Wales became the first country in the world to pass a law in the interests of future generations.[[cite:tb-fg-commissioner]]",
         "|| Royal Assent | 29 April 2015",
         "|| In force | April 2016",
         "|| Goals | Seven",
@@ -430,7 +430,7 @@ LONG["The Future Generations Act"] = dict(
         "Money that would have gone on a motorway through a nature reserve went to sustainable travel instead, and the Act lies at the core of the new curriculum for schools.[[cite:tb-fg-commissioner]]",
     ],
     cy=[
-        "Yn 2015 pasiodd Cymru ddeddf er budd cenedlaethau’r dyfodol, y ddeddf gyntaf o’i bath yn y byd.[[cite:tb-fg-commissioner]]",
+        "Yn 2015 Cymru oedd y wlad gyntaf yn y byd i basio deddf er budd cenedlaethau’r dyfodol.[[cite:tb-fg-commissioner]]",
         "|| Cydsyniad Brenhinol | 29 Ebrill 2015",
         "|| Mewn grym | Ebrill 2016",
         "|| Nodau | Saith",

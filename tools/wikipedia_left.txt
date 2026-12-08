@@ -1647,7 +1647,6 @@ pi-tell-wiki
 pi-twm-cy
 pi-twm-wiki
 pi-wcrawshay-wiki
-pi-wiki
 pi-wpr-cy
 pi-wpr-wiki
 pi-wprice-cy
@@ -2834,7 +2833,6 @@ tb-nato-wiki
 tb-senedd-wiki
 tb-slate-wiki
 tb-women-wiki
-tink-wiki
 tours-461
 tu-aberdulais-wiki
 tu-acts-wiki

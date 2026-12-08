@@ -179,8 +179,8 @@ FIRSTS.update({
 # Firsts that belong to a place or to the nation rather than to one person: (kind, year, titleEn, titleCy, textEn, textCy, link)
 OTHER_FIRSTS = [
  ("world", 1804, "The first steam railway journey", "Y daith reilffordd stêm gyntaf",
-  "At Penydarren in Merthyr Tydfil, Trevithick’s engine hauled ten tons of iron and seventy men to Abercynon: the world’s first recorded journey by a steam locomotive pulling a load on rails.",
-  "Ym Mhenydarren, Merthyr Tudful, tynnodd injan Trevithick ddeg tunnell o haearn a saith deg o ddynion i Abercynon: y daith gyntaf a gofnodwyd yn y byd i locomotif stêm dynnu llwyth ar gledrau.", "place-merthyr.html"),
+  "At Penydarren in Merthyr Tydfil, Trevithick’s engine hauled ten tons of iron and seventy men to Abercynon: the first time a steam locomotive pulled a load on rails anywhere in the world.[[cite:g09-mw-trevithick]]",
+  "Ym Mhenydarren, Merthyr Tudful, tynnodd injan Trevithick ddeg tunnell o haearn a saith deg o ddynion i Abercynon: y tro cyntaf yn y byd i locomotif stêm dynnu llwyth ar gledrau.[[cite:g09-mw-trevithick]]", "place-merthyr.html"),
  ("world", 1807, "The first passenger railway", "Y rheilffordd deithwyr gyntaf",
   "The Swansea and Mumbles Railway carried the first fare-paying railway passengers in the world, along the shore of Swansea Bay.",
   "Cludodd Rheilffordd Abertawe a’r Mwmbwls y teithwyr rheilffordd cyntaf yn y byd i dalu am eu taith, ar hyd glan Bae Abertawe.", "story-firsts.html"),
@@ -203,8 +203,8 @@ OTHER_FIRSTS = [
   "Wales was the first part of the United Kingdom to charge for carrier bags. Bag use fell by around three-quarters, and the rest of the UK followed.",
   "Cymru oedd y rhan gyntaf o’r Deyrnas Unedig i godi tâl am fagiau siopa. Syrthiodd y defnydd o fagiau tua thri chwarter, a dilynodd gweddill y DU.", "era-today.html"),
  ("world", 2015, "A law for future generations", "Deddf i genedlaethau’r dyfodol",
-  "The Well-being of Future Generations Act, the first law of its kind in the world, requires the public bodies of Wales to think of the people not yet born.",
-  "Mae Deddf Llesiant Cenedlaethau’r Dyfodol, y gyntaf o’i bath yn y byd, yn mynnu bod cyrff cyhoeddus Cymru yn meddwl am y bobl sydd heb eu geni eto.", "story-firsts.html"),
+  "The Well-being of Future Generations Act made Wales the first country in the world to require its public bodies, by law, to think of the people not yet born.[[cite:tb-fg-commissioner]]",
+  "Gwnaeth Deddf Llesiant Cenedlaethau’r Dyfodol Gymru’r wlad gyntaf yn y byd i fynnu, drwy gyfraith, fod ei chyrff cyhoeddus yn meddwl am y bobl sydd heb eu geni eto.[[cite:tb-fg-commissioner]]", "story-firsts.html"),
  ("wales", 2015, "Opt-out organ donation", "Rhoi organau drwy optio allan",
   "Wales became the first part of the United Kingdom where everyone is counted as an organ donor unless they say otherwise. England and Scotland followed.",
   "Cymru oedd y rhan gyntaf o’r Deyrnas Unedig lle cyfrifir pawb yn rhoddwr organau oni bai eu bod yn dweud yn wahanol. Dilynodd Lloegr a’r Alban.", "era-today.html"),

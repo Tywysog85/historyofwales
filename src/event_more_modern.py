@@ -979,7 +979,7 @@ ADD["Wales beat the All Blacks, 1953"] = dict(en=[
     "## Newport and the Lions",
     "He joined Newport in time for the 1946–47 season, and for them he scored 146 tries in 293 games, captaining the side in 1950–51 and 1953–54.[[cite:g09-bbc-kenjones]] For Wales he played 44 matches in a row on the wing between 1947 and 1957, a new cap record, and equalled the Welsh record of 17 tries, and in 1950 he toured New Zealand and Australia with the British Lions.[[cite:g15-whof-kenjones]]",
     "## Remembered",
-    "He was made an OBE in 1960 for his services to sport, and he held the Welsh record for caps until Gareth Edwards passed his total nearly twenty years later.[[cite:g09-bbc-kenjones]] In 1990 he was one of the first ten people inducted into the Welsh Sports Hall of Fame, and he died in Newport on 18 April 2006.[[cite:g15-whof-kenjones]]",
+    "He was made an OBE in 1960 for his services to sport, and he held the Welsh record for caps until Gareth Edwards passed his total nearly twenty years later.[[cite:g09-bbc-kenjones]] In 1990 he became the fifth person inducted into the Welsh Sports Hall of Fame, and he died in Newport on 18 April 2006.[[cite:g15-whof-kenjones]]",
 ], cy=[
     "## Eu curo ddwywaith yng Nghaerdydd",
     "Roedd Crysau Duon Bob Stuart eisoes wedi’u curo unwaith yng Nghaerdydd ar y daith honno, 8–3 gan glwb Caerdydd, ac roedd pump o olwyr Caerdydd yn nhîm Cymru.[[cite:mb-1953-wru]] Nid aeth pethau yn ôl y bwriad i ddechrau. Sgoriodd Sid Judd gais i Gymru, a throsodd Gwyn Rowlands, ond yna aeth Cymru ar ei hôl hi wedi cais gan flaenasgellwr Wellington, Bill Clark, a throsiad a chic gosb gan Ron Jarden.[[cite:mb-1953-wru]]",
@@ -992,7 +992,7 @@ ADD["Wales beat the All Blacks, 1953"] = dict(en=[
     "## Casnewydd a’r Llewod",
     "Ymunodd â Chasnewydd mewn pryd ar gyfer tymor 1946–47, a sgoriodd 146 o geisiau mewn 293 o gemau iddynt, gan fod yn gapten y tîm yn 1950–51 a 1953–54.[[cite:g09-bbc-kenjones]] Dros Gymru chwaraeodd 44 o gemau yn olynol ar yr asgell rhwng 1947 a 1957, record newydd am gapiau, a chyfartalodd record Cymru o 17 cais, ac yn 1950 teithiodd i Seland Newydd ac Awstralia gyda Llewod Prydain.[[cite:g15-whof-kenjones]]",
     "## Ei gofio",
-    "Fe’i gwnaed yn OBE yn 1960 am ei wasanaeth i chwaraeon, a daliodd record capiau Cymru nes i Gareth Edwards ragori ar ei gyfanswm bron i ugain mlynedd yn ddiweddarach.[[cite:g09-bbc-kenjones]] Yn 1990 roedd ymhlith y deg cyntaf i’w derbyn i Oriel Anfarwolion Chwaraeon Cymru, a bu farw yng Nghasnewydd ar 18 Ebrill 2006.[[cite:g15-whof-kenjones]]",
+    "Fe’i gwnaed yn OBE yn 1960 am ei wasanaeth i chwaraeon, a daliodd record capiau Cymru nes i Gareth Edwards ragori ar ei gyfanswm bron i ugain mlynedd yn ddiweddarach.[[cite:g09-bbc-kenjones]] Yn 1990 ef oedd y pumed i’w dderbyn i Oriel Anfarwolion Chwaraeon Cymru, a bu farw yng Nghasnewydd ar 18 Ebrill 2006.[[cite:g15-whof-kenjones]]",
 ])
 
 # ---------------------------------------------------------------- Under Milk Wood

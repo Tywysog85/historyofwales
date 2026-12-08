@@ -151,8 +151,8 @@ ADD = {
  ],
  "Carmarthenshire": [
   T("Brynamman", "Brynaman", "the hill on the Amman (bryn + Aman); the name the railway gave the Gwter Fawr in 1864", "y bryn ar yr Aman; yr enw a roddodd y rheilffordd i’r Gwter Fawr yn 1864",
-    "The iron and anthracite village at the head of the Amman valley, under the Black Mountain, split by the river between Carmarthenshire and Glamorgan. The miners built its Public Hall with their own wages in 1926, and more than half its people still speak Cymraeg.",
-    "Pentref haearn a glo carreg ym mhen dyffryn Aman, dan y Mynydd Du, a’r afon yn ei rannu rhwng Sir Gaerfyrddin a Morgannwg. Cododd y glowyr ei Neuadd Gyhoeddus â’u cyflogau eu hunain yn 1926, ac mae mwy na hanner ei bobl yn siarad Cymraeg o hyd.",
+    "The iron and anthracite village at the head of the Amman valley, under the Black Mountain, split by the river between Carmarthenshire and old Glamorgan. The miners built its Public Hall with their own wages in 1926, and more than half the people of its Carmarthenshire ward still speak Cymraeg.",
+    "Pentref haearn a glo carreg ym mhen dyffryn Aman, dan y Mynydd Du, a’r afon yn ei rannu rhwng Sir Gaerfyrddin a hen Forgannwg. Cododd y glowyr ei Neuadd Gyhoeddus â’u cyflogau eu hunain yn 1926, ac mae mwy na hanner pobl ei ward yn Sir Gaerfyrddin yn siarad Cymraeg o hyd.",
     ["town-ammanford.html", "person-dafydd-iwan.html"], (51.8120, -3.8680)),
   T("Pontyberem", "Pontyberem", "the bridge at the mouth of the Beran (pont + aber + Beran)", "y bont wrth aber y Beran (pont + aber + Beran)",
     "An anthracite village of Cwm Gwendraeth Fawr, whose pits worked from 1845 to 1989. The first Menter Iaith in Wales was founded here in 1991.",

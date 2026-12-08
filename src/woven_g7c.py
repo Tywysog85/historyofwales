@@ -237,7 +237,7 @@ WOVEN['event:The Four Branches are written'] = dict(en=[
 ])
 
 WOVEN['event:The Future Generations Act'] = dict(en=[
-    'In 2015 Wales passed a law in the interests of future generations, the first law of its kind in the world.[[cite:tb-fg-commissioner]]',
+    'In 2015 Wales became the first country in the world to pass a law in the interests of future generations.[[cite:tb-fg-commissioner]]',
     '|| Royal Assent | 29 April 2015',
     '|| In force | April 2016',
     '|| Goals | Seven',
@@ -272,6 +272,7 @@ WOVEN['event:The Future Generations Act'] = dict(en=[
     'The Commissioner may also carry out reviews of how public bodies are looking after the needs of future generations and make recommendations to them, with the help of an advisory panel.[[cite:g18-leg-fgact,g18-leg-fg-p3]]',
     '!! portrait',
     'The first Commissioner, Sophie Howe, took up the post in 2016. She had been elected a councillor at twenty-one and served for nine years, had advised two First Ministers of Wales, and had been the first Deputy Police and Crime Commissioner for South Wales.[[cite:g18-fgc-howe]]',
+    'She was the first to hold it: Wales was the first country in the world to create an independent office to act as a guardian of future generations.[[cite:g18-gov-walker,g18-fgc-howe]]',
     'A goal means little without a way to tell whether it is being reached, and the Act made sure there would be one. In March 2016 the Welsh Government laid before the Assembly forty-six national indicators to measure the progress of the nation. The draft had drawn 175 responses, and those responses changed it: some measures were broken down to show how different groups were faring, and a new indicator was added on the gap between men’s and women’s pay.[[cite:g4a-gov-ind16]]',
     '## The Road Not Built',
     'Her strongest test came over a road. She spoke out against a new M4 relief road through the Gwent Levels around Newport, wetlands with four sites of special scientific interest, publishing a report on other ways forward and warning against meeting “21st-century transport issues with 20th-century solutions”.[[cite:g18-guardian-gwentlevels,g18-bbc-howe-manifesto]] Her report, Transport Fit for Future Generations, came out in September 2018.[[cite:g7c7-senedd-m4]]',
@@ -294,11 +295,11 @@ WOVEN['event:The Future Generations Act'] = dict(en=[
     'The circle of the law kept widening. In 2024 eight more bodies were added to it, among them Transport for Wales, Qualifications Wales, Social Care Wales, the Welsh Revenue Authority and the Welsh Ambulance Services University NHS Trust, bringing the number of devolved public bodies under the Act to fifty-six; each was to publish its own well-being objectives by 31 March 2025.[[cite:g7c7-gov-bodies]]',
     '## An Example to the World',
     'Nikhil Seth, then an Assistant Secretary General of the United Nations, said: “What Wales is doing today, the world will do tomorrow.”[[cite:tb-fg-commissioner]]',
-    'Wales’s law for the well-being of future generations was the first of its kind in the world, and in September 2024 it inspired the Declaration on Future Generations, signed at the United Nations’ Summit of the Future, almost ten years after the UN had said: “what Wales is doing today, the world will do tomorrow”.[[cite:g18-fgc-un,g18-nation-un-fg]]',
+    'Wales was the first country in the world to put the well-being of future generations into law, and in September 2024 its Act inspired the Declaration on Future Generations, signed at the United Nations’ Summit of the Future, almost ten years after the UN had said: “what Wales is doing today, the world will do tomorrow”.[[cite:tb-fg-commissioner,g18-fgc-un,g18-nation-un-fg]]',
     'That week Walker hosted an event with UNESCO-Bridges and shared platforms with the Prime Minister of Jamaica and Guy Ryder, a United Nations Under-Secretary General. He called the Declaration “a testament to the power of collective action” and said: “this is a proud moment for Wales as it continues to inspire nations”.[[cite:g7c7-nation-un]]',
     'From a duty written into its first devolution Act, and a conversation carried into schools, youth clubs and women’s institutes, Wales gave the nations of the world a promise to those not yet born.',
 ], cy=[
-    'Yn 2015 pasiodd Cymru ddeddf er budd cenedlaethau’r dyfodol, y ddeddf gyntaf o’i bath yn y byd.[[cite:tb-fg-commissioner]]',
+    'Yn 2015 Cymru oedd y wlad gyntaf yn y byd i basio deddf er budd cenedlaethau’r dyfodol.[[cite:tb-fg-commissioner]]',
     '|| Cydsyniad Brenhinol | 29 Ebrill 2015',
     '|| Mewn grym | Ebrill 2016',
     '|| Nodau | Saith',
@@ -333,6 +334,7 @@ WOVEN['event:The Future Generations Act'] = dict(en=[
     'Gall y Comisiynydd hefyd gynnal adolygiadau o’r modd y mae cyrff cyhoeddus yn gofalu am anghenion cenedlaethau’r dyfodol a gwneud argymhellion iddynt, gyda chymorth panel cynghori.[[cite:g18-leg-fgact,g18-leg-fg-p3]]',
     '!! portrait',
     'Dechreuodd y Comisiynydd cyntaf, Sophie Howe, yn y swydd yn 2016. Fe’i hetholwyd yn gynghorydd yn un ar hugain oed a bu’n gwasanaethu am naw mlynedd, bu’n cynghori dau o Brif Weinidogion Cymru, a hi oedd Dirprwy Gomisiynydd Heddlu a Throseddu cyntaf De Cymru.[[cite:g18-fgc-howe]]',
+    'Hi oedd y gyntaf i’w dal: Cymru oedd y wlad gyntaf yn y byd i greu swydd annibynnol i warchod cenedlaethau’r dyfodol.[[cite:g18-gov-walker,g18-fgc-howe]]',
     'Ychydig a olyga nod heb ffordd o ddweud a yw’n cael ei gyrraedd, a gwnaeth y Ddeddf yn siŵr y byddai un. Ym mis Mawrth 2016 gosododd Llywodraeth Cymru gerbron y Cynulliad bedwar deg a chwech o ddangosyddion cenedlaethol i fesur cynnydd y genedl. Roedd y drafft wedi denu 175 o ymatebion, a newidiodd yr ymatebion hynny ef: rhannwyd rhai mesurau i ddangos sut yr oedd gwahanol grwpiau’n dod ymlaen, ac ychwanegwyd dangosydd newydd ar y bwlch rhwng cyflog dynion a menywod.[[cite:g4a-gov-ind16]]',
     '## Y Ffordd na Chodwyd',
     'Daeth ei phrawf mwyaf dros ffordd. Siaradodd yn erbyn ffordd liniaru newydd i’r M4 drwy Wastadeddau Gwent o gwmpas Casnewydd, gwlyptiroedd â phedwar safle o ddiddordeb gwyddonol arbennig, gan gyhoeddi adroddiad ar ffyrdd eraill ymlaen a rhybuddio rhag ateb problemau trafnidiaeth yr 21ain ganrif ag atebion yr 20fed ganrif.[[cite:g18-guardian-gwentlevels,g18-bbc-howe-manifesto]] Daeth ei hadroddiad, Transport Fit for Future Generations, allan ym mis Medi 2018.[[cite:g7c7-senedd-m4]]',
@@ -355,7 +357,7 @@ WOVEN['event:The Future Generations Act'] = dict(en=[
     'Daliodd cylch y gyfraith i ledu. Yn 2024 ychwanegwyd wyth corff arall ato, yn eu plith Trafnidiaeth Cymru, Cymwysterau Cymru, Gofal Cymdeithasol Cymru, Awdurdod Cyllid Cymru ac Ymddiriedolaeth GIG Prifysgol Gwasanaethau Ambiwlans Cymru, gan ddod â nifer y cyrff cyhoeddus datganoledig dan y Ddeddf i hanner cant a chwech; roedd pob un i gyhoeddi ei amcanion llesiant ei hun erbyn 31 Mawrth 2025.[[cite:g7c7-gov-bodies]]',
     '## Esiampl i’r Byd',
     'Meddai Nikhil Seth, Is-Ysgrifennydd Cyffredinol Cynorthwyol y Cenhedloedd Unedig ar y pryd: “Yr hyn y mae Cymru’n ei wneud heddiw, bydd y byd yn ei wneud yfory.”[[cite:tb-fg-commissioner]]',
-    'Deddf Cymru er llesiant cenedlaethau’r dyfodol oedd y gyntaf o’i bath yn y byd, ac ym mis Medi 2024 ysbrydolodd hi y Datganiad ar Genedlaethau’r Dyfodol, a lofnodwyd yn Uwchgynhadledd y Dyfodol y Cenhedloedd Unedig, bron i ddeng mlynedd wedi i’r Cenhedloedd Unedig ddweud: “yr hyn y mae Cymru yn ei wneud heddiw, bydd y byd yn ei wneud yfory”.[[cite:g18-fgc-un,g18-nation-un-fg]]',
+    'Cymru oedd y wlad gyntaf yn y byd i roi llesiant cenedlaethau’r dyfodol mewn cyfraith, ac ym mis Medi 2024 ysbrydolodd ei Deddf y Datganiad ar Genedlaethau’r Dyfodol, a lofnodwyd yn Uwchgynhadledd y Dyfodol y Cenhedloedd Unedig, bron i ddeng mlynedd wedi i’r Cenhedloedd Unedig ddweud: “yr hyn y mae Cymru yn ei wneud heddiw, bydd y byd yn ei wneud yfory”.[[cite:tb-fg-commissioner,g18-fgc-un,g18-nation-un-fg]]',
     'Yr wythnos honno cynhaliodd Walker ddigwyddiad gydag UNESCO-Bridges a rhannu llwyfannau â Phrif Weinidog Jamaica a Guy Ryder, un o Is-Ysgrifenyddion Cyffredinol y Cenhedloedd Unedig. Galwodd y Datganiad yn dyst i rym gweithredu ar y cyd, a dywedodd ei bod yn foment falch i Gymru wrth iddi barhau i ysbrydoli cenhedloedd.[[cite:g7c7-nation-un]]',
     'O ddyletswydd a ysgrifennwyd i’w Deddf ddatganoli gyntaf, a sgwrs a gariwyd i ysgolion, clybiau ieuenctid a sefydliadau’r merched, rhoddodd Cymru i genhedloedd y byd addewid i’r rhai sydd eto heb eu geni.',
 ])
