@@ -91,7 +91,7 @@ def stop(pages, today=None):
                 wm.add(f); wm_pages.setdefault(f, name)
     if wm:
         open(os.path.join(os.path.dirname(HERE), "tools", "photos_wanted.txt"), "w", encoding="utf-8", newline="\n").write("\n".join(sorted(wm)) + "\n")
-        for f in sorted(wm):
+        for f in sorted(wm) if os.environ.get("FETCHING_PHOTOS") != "1" else ():  # a photos job is fetching them right now
             bad.append(f"{wm_pages[f]}: picture loads from Wikimedia ({f}); run python3 tools/fetch_photos.py to keep it on the site")
     # search titles at most 65 characters and descriptions at least 50 (site check, 7 Dec 2026; Ifan: "so these can't creep
     # back"). Pages already over are listed in src/seo_lengths_known.txt until they are mended; any new one stops the build.

@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Six New Lives and Three Anglesey Monuments", "Chwe Bywyd Newydd a Thair Heneb ym Môn",
+     "A. G. Edwards, first Archbishop of Wales; the sculptor Sir William Goscombe John; Sir Walford Davies; Arthur Machen of Caerleon; Caradoc Evans of Rhydlewis; and the poet Edward Thomas, with Caer Lêb, Castell Bryn Gwyn and the Tŷ Mawr standing stone.",
+     "A. G. Edwards, Archesgob cyntaf Cymru; y cerflunydd Syr William Goscombe John; Syr Walford Davies; Arthur Machen o Gaerllion; Caradoc Evans o Rydlewis; a'r bardd Edward Thomas, gyda Chaer Lêb, Castell Bryn Gwyn a Maen Hir Tŷ Mawr.",
+     "person-goscombe-john.html"),
     ("2026-12-08", "Five more saints of Wales", "Pum sant arall o Gymru",
      "Five new saint pages in English and Cymraeg: Cynyr of Caer Gawch, grandfather of Dewi; Gnawan, abbot of Cadog's altar at Llancarfan; Tudclyd of Penmachno; Egwad of Llanegwad in the Tywi valley; and Bugi, father of Beuno.",
      "Pum tudalen sant newydd yn Saesneg a Chymraeg: Cynyr o Gaer Gawch, taid Dewi; Gnawan, abad allor Cadog yn Llancarfan; Tudclyd Penmachno; Egwad Llanegwad yn nyffryn Tywi; a Bugi, tad Beuno.",
@@ -2547,6 +2551,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-08|person-goscombe-john.html': ['people/a-g-edwards', 'people/goscombe-john', 'people/walford-davies', 'people/arthur-machen', 'people/caradoc-evans', 'people/edward-thomas', 'places/caer-leb-romano-british-farm', 'places/castell-bryngwyn-prehistoric-enclosure', 'places/ty-mawr-standing-stone'],
     "story-atlantic-sea-roads.html": ['long-reads/atlantic-sea-roads', 'long-reads/great-stone-tombs-of-wales'],
     "story-cymraeg-and-sanskrit.html": ['long-reads/cymraeg-and-sanskrit', 'long-reads/ynys-wen-white-island', 'long-reads/druids'],
     "place-castell-gwallter.html": ['places/castell-deudraeth', 'places/castell-du-sennybridge', 'places/castell-glas', 'places/castell-gronw', 'places/castell-gwallter', 'places/castell-llanddeiniolen', 'places/castell-llwyn-bedw', 'places/castell-meurig', 'places/castell-nant-y-garan', 'places/castell-nonni', 'places/castell-pencader', 'places/castell-pistog', 'places/castell-prysor', 'places/castell-y-blaidd', 'places/castle-nimble', 'places/cilwhybert-motte', 'places/cresswell-castle', 'places/crug-eryr-castle', 'places/cymer-castle', 'places/dale-castle', 'places/dinerth-castle'],

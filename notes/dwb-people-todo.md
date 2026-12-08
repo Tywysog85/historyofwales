@@ -87,12 +87,12 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] John Viriamu Jones (1856–1901): university pioneer (/en/people/john-viriamu-jones, 7 Dec)
 - [x] Sir Henry Jones (1852–1922): philosopher (/en/people/henry-jones, 7 Dec)
 - [x] Dame Margaret Lloyd George (1864–1941): public servant (/en/people/margaret-lloyd-george, 7 Dec)
-- [ ] A. G. Edwards (1848–1937): first Archbishop of Wales
-- [ ] Sir William Goscombe John (1860–1952): sculptor
-- [ ] Sir Walford Davies (1869–1941): composer and broadcaster
-- [ ] Arthur Machen (1863–1947): writer
-- [ ] Caradoc Evans (1878–1945): writer
-- [ ] Edward Thomas (1878–1917): poet
+- [x] A. G. Edwards (1848–1937): first Archbishop of Wales (/en/people/a-g-edwards, 8 Dec)
+- [x] Sir William Goscombe John (1860–1952): sculptor (/en/people/goscombe-john, 8 Dec)
+- [x] Sir Walford Davies (1869–1941): composer and broadcaster (/en/people/walford-davies, 8 Dec)
+- [x] Arthur Machen (1863–1947): writer (/en/people/arthur-machen, 8 Dec)
+- [x] Caradoc Evans (1878–1945): writer (/en/people/caradoc-evans, 8 Dec)
+- [x] Edward Thomas (1878–1917): poet (/en/people/edward-thomas, 8 Dec)
 - [ ] W. J. Gruffydd (1881–1954): poet, scholar, editor
 - [ ] Elfed (H. Elvet Lewis) (1860–1953): poet and hymn writer
 - [x] Jim Driscoll (1880–1925): boxer → https://historyofwales.cymru/en/people/jim-driscoll (another thread)
