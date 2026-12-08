@@ -181,6 +181,7 @@ def town_page(r, i, rows):
     # ready-made picture boxes a town page may borrow with "!! key" (the Epynt pony photos, src/epynt.py)
     import epynt as _EP
     _figs = {k: v for k, v in _EP.FIGS.items() if isinstance(v, str)}
+    _figs.update(TL.FIGS)   # a town's own picture boxes (src/town_brynamman.py)
     body = g["prose_bi"](rec["en"], rec["cy"], cls="story", figs=_figs) if rec.get("rich") or any(a.startswith("!! ") for a in rec["en"]) else g["paras"](rec["en"], rec["cy"])
     chips = g["RP"].link_chips(r["see"], g["HAVE"]) if r["see"] else ""
     # read aloud: the name and its meaning, then the page's words (nothing until it is recorded, src/listen.py)

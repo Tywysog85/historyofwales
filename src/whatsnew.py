@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
+     "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
+     "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",
+     "town-brynamman.html"),
     ("2026-12-07", "Sir Tom Jones, Cardiff and Iolo’s Flemingston", "Syr Tom Jones, Caerdydd a Threfflemin Iolo",
      "Three pages grow into full reads: Tom Jones from Laura Street, Treforest, to the stages of the world; Cardiff from Caer Dyf and Robert fitz Hamon’s mound to City Hall and the Senedd; and Flemingston, where Iolo Morganwg carved stone, wrote his letters and lies in the church of the Flemings.",
      "Mae tair tudalen yn tyfu’n ddarlleniadau llawn: Tom Jones o Laura Street, Trefforest, i lwyfannau’r byd; Caerdydd o Gaer Dyf a thwmpath Robert fitz Hamon i Neuadd y Ddinas a’r Senedd; a Threfflemin, lle bu Iolo Morganwg yn naddu cerrig, yn ysgrifennu ei lythyrau, ac yn gorwedd yn eglwys y Fflemingiaid.",
