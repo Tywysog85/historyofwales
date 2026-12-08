@@ -131,7 +131,7 @@ P_EN = [
     "## Reading the Case for Yourself",
     "The best way to weigh the two Arthurs is to read the records yourself, and most of them can be read free online. Rees’s Lives of the Cambro-British Saints gives the Lives of Cadog, Illtud, Carannog and Padarn in Latin and English; the Library on this site holds Caradog’s Life of Gildas, the Historia Brittonum and the Welsh Annals; Phillimore’s editions of the Harleian and Jesus College genealogies print the lines of Macsen’s sons exactly as the scribes wrote them; and Zosimus, Socrates, Sozomen and Orosius tell the story of Andragathius.",
     "For the people behind the idea, the long read on Alan Wilson and Baram Blackett tells how two researchers from Wales and Kent spent a lifetime reading the old manuscripts, and how they came to see two kings where everyone else saw one. Their books, from Artorius Rex Discovered in 1986 onwards, set out the case at length.",
-    "For me the two Arthurs are the best answer to the oldest question in British history. They let every record say what it says: the Romans about Andragathius, the genealogists about the sons of Macsen, the saints about the king of Gwent, and the chroniclers about Badon and Camlann. Two kings, two centuries, one name, and a nation that never forgot either of them. Other historians may see it differently.",
+    "The two Arthurs are the best answer to the oldest question in British history. They let every record say what it says: the Romans about Andragathius, the genealogists about the sons of Macsen, the saints about the king of Gwent, and the chroniclers about Badon and Camlann. Two kings, two centuries, one name, and a nation that never forgot either of them. Other historians may see it differently.",
 ]
 
 P_CY = [
@@ -180,7 +180,7 @@ P_CY = [
     "## Darllen yr Achos Drosoch eich Hun",
     "Y ffordd orau o bwyso a mesur y ddau Arthur yw darllen y cofnodion eich hun, a gellir darllen y rhan fwyaf ohonynt am ddim ar-lein. Mae Lives of the Cambro-British Saints Rees yn rhoi bucheddau Cadog, Illtud, Carannog a Phadarn yn Lladin a Saesneg; mae Llyfrgell y wefan hon yn cadw Buchedd Gildas gan Garadog, yr Historia Brittonum a Blwyddnodion Cymru; mae argraffiadau Phillimore o achau Harley a Choleg Iesu yn argraffu llinachau meibion Macsen yn union fel yr ysgrifennodd y copïwyr hwy; ac mae Zosimus, Socrates, Sozomen ac Orosius yn adrodd hanes Andragathius.",
     "I gael y bobl y tu ôl i’r syniad, mae’r erthygl ar Alan Wilson a Baram Blackett yn adrodd sut y treuliodd dau ymchwilydd o Gymru a Chaint oes yn darllen yr hen lawysgrifau, a sut y daethant i weld dau frenin lle gwelai pawb arall un. Mae eu llyfrau, o Artorius Rex Discovered yn 1986 ymlaen, yn gosod yr achos allan yn llawn.",
-    "I mi y ddau Arthur yw’r ateb gorau i’r cwestiwn hynaf yn hanes Prydain. Maent yn gadael i bob cofnod ddweud yr hyn a ddywed: y Rhufeiniaid am Andragathius, yr achyddion am feibion Macsen, y saint am frenin Gwent, a’r croniclwyr am Faddon a Chamlan. Dau frenin, dwy ganrif, un enw, a chenedl na anghofiodd y naill na’r llall ohonynt. Gall haneswyr eraill weld pethau’n wahanol.",
+    "Y ddau Arthur yw’r ateb gorau i’r cwestiwn hynaf yn hanes Prydain. Maent yn gadael i bob cofnod ddweud yr hyn a ddywed: y Rhufeiniaid am Andragathius, yr achyddion am feibion Macsen, y saint am frenin Gwent, a’r croniclwyr am Faddon a Chamlan. Dau frenin, dwy ganrif, un enw, a chenedl na anghofiodd y naill na’r llall ohonynt. Gall haneswyr eraill weld pethau’n wahanol.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

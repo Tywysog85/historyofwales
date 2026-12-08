@@ -119,7 +119,7 @@ P_EN = [
     "From 1969 to 1979 Wales played 53 full internationals and won 36 of them, with four drawn.[[cite:" + _K + "app]] But the numbers are not why the team is remembered. It is remembered for the way it played, running the ball from anywhere, and for what it meant to a small country. In the years when the pits and works were closing, the boys from Gwaun-Cae-Gurwen, Cefneithin, Felinfoel, Mynydd-y-Garreg, Trebanos and Pontypool showed the world what Wales could do. They also left a gift to the generations after them: every Welsh side since has been measured against the men of the 1970s, and every child who picks up a ball in a valley school yard still dreams of side-stepping like Bennett, scoring like Edwards or tackling like JPR.",
     "## Reading More",
     "David Tossell’s Nobody Beats Us (2011) tells the whole story from the players’ own memories, with every team and score in its appendix. On this site, read the lives of Barry John, Gareth Edwards, J. P. R. Williams, Phil Bennett, Ray Gravell and Max Boyce, and the story of the Welsh Rugby Union and of the first Grand Slam of 1908.",
-    "For me, the moment that holds the whole decade is that Sunday on the beach at Aberavon: the best players in Wales running in the wet sand, and a crowd of children from the valleys watching them, every one of them dreaming of the red shirt.",
+    "The moment that holds the whole decade is that Sunday on the beach at Aberavon: the best players in Wales running in the wet sand, and a crowd of children from the valleys watching them, every one of them dreaming of the red shirt.",
 ]
 
 P_CY = [
@@ -172,7 +172,7 @@ P_CY = [
     "O 1969 hyd 1979 chwaraeodd Cymru 53 o gemau rhyngwladol llawn ac ennill 36 ohonynt, gyda phedair yn gyfartal.[[cite:" + _K + "app]] Ond nid y niferoedd yw’r rheswm y cofir y tîm. Fe’i cofir am y ffordd y chwaraeai, yn rhedeg y bêl o bobman, ac am yr hyn a olygai i wlad fach. Yn y blynyddoedd pan oedd y pyllau a’r gweithfeydd yn cau, dangosodd bechgyn Gwaun-Cae-Gurwen, Cefneithin, Felin-foel, Mynydd-y-Garreg, Trebannws a Phont-y-pŵl i’r byd beth y gallai Cymru ei wneud. Gadawsant rodd hefyd i’r cenedlaethau ar eu hôl: mesurwyd pob tîm o Gymru byth oddi ar hynny yn erbyn dynion y saithdegau, ac mae pob plentyn sy’n codi pêl ar iard ysgol yn y cymoedd yn dal i freuddwydio am ochrgamu fel Bennett, sgorio fel Edwards neu daclo fel JPR.",
     "## Darllen Rhagor",
     "Mae Nobody Beats Us (2011) gan David Tossell yn adrodd y stori gyfan o atgofion y chwaraewyr eu hunain, gyda phob tîm a sgôr yn ei atodiad. Ar y wefan hon, darllenwch hanes Barry John, Gareth Edwards, J. P. R. Williams, Phil Bennett, Ray Gravell a Max Boyce, a stori Undeb Rygbi Cymru a’r Gamp Lawn gyntaf yn 1908.",
-    "I mi, yr eiliad sy’n dal y degawd cyfan yw’r Sul hwnnw ar draeth Aberafan: chwaraewyr gorau Cymru yn rhedeg yn y tywod gwlyb, a thorf o blant o’r cymoedd yn eu gwylio, pob un ohonynt yn breuddwydio am y crys coch.",
+    "Yr eiliad sy’n dal y degawd cyfan yw’r Sul hwnnw ar draeth Aberafan: chwaraewyr gorau Cymru yn rhedeg yn y tywod gwlyb, a thorf o blant o’r cymoedd yn eu gwylio, pob un ohonynt yn breuddwydio am y crys coch.",
 ]
 
 STORY = dict(id="grand-slam-years-1970s", era="modern", art="dragons", mins=11, figs={},

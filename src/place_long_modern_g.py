@@ -185,7 +185,7 @@ LONG["clywedog"] = dict(
         "It is a quieter kind of work than the great pipelines of Vyrnwy and Elan, but it reaches further. Every town along the whole length of Britain’s longest river, in Wales and in England, is helped by the water kept in this one Welsh valley.[[cite:cw-cpat]]",
         "## Visiting Llyn Clywedog",
         "The dam lies about three miles north-west of Llanidloes off the B4518, with car parks and viewpoints above the dam and a short walk down to the Bryntail mine below it.[[cite:cw-mach]] From the viewpoint you can look straight down the face of the great buttresses to the ruins of the lead mine, and up the lake into the hills, with the Severn running away below towards the towns it now keeps supplied.[[cite:cw-mach,cw-cpat]]",
-        "When you stand there, it is worth remembering the farms under the water, Aber-biga, Gronwen, Eldid and the rest, and the families who left them so that the Severn could run in summer. Their names are kept in the record of the valley, and I am glad to keep them here.[[cite:cw-cpat]]",
+        "When you stand there, it is worth remembering the farms under the water, Aber-biga, Gronwen, Eldid and the rest, and the families who left them so that the Severn could run in summer. Their names are kept in the record of the valley, and they are kept here too.[[cite:cw-cpat]]",
     ],
     cy=[
         "Yn y bryniau i’r gogledd-orllewin o Lanidloes, lle mae Hafren ifanc yn casglu ei dyfroedd, mae mur o ategion concrit yn sefyll ar draws cwm Clywedog. Hwn yw’r argae concrit talaf ym Mhrydain, 72 m o uchder, a’r tu ôl iddo mae Llyn Clywedog, llyn hir, troellog ymysg coedwigoedd a rhosydd defaid Arwystli. Fe’i codwyd rhwng 1963 a 1967, nid i anfon dŵr i lawr pibell i ddinas, ond i gadw afon Hafren gyfan i lifo yn yr haf sychaf.[[cite:cw-cpat,cw-bex]]",
@@ -230,7 +230,7 @@ LONG["clywedog"] = dict(
         "Mae’n fath tawelach o waith na phibellau mawr Efyrnwy ac Elan, ond mae’n cyrraedd ymhellach. Mae pob tref ar hyd holl afon hiraf Prydain, yng Nghymru ac yn Lloegr, yn cael ei helpu gan y dŵr a gedwir yn yr un cwm Cymreig hwn.[[cite:cw-cpat]]",
         "## Ymweld â Llyn Clywedog",
         "Mae’r argae tua thair milltir i’r gogledd-orllewin o Lanidloes oddi ar y B4518, gyda meysydd parcio a golygfannau uwchben yr argae a thaith fer i lawr at fwynglawdd Bryntail islaw iddo.[[cite:cw-mach]] O’r olygfan gallwch edrych yn syth i lawr wyneb yr ategion mawr at adfeilion y mwynglawdd plwm, ac i fyny’r llyn i’r bryniau, gyda Hafren yn rhedeg i ffwrdd islaw tua’r trefi y mae bellach yn eu cadw â dŵr.[[cite:cw-mach,cw-cpat]]",
-        "Pan safwch yno, mae’n werth cofio’r ffermydd dan y dŵr, Aber-biga, Gronwen, Eldid a’r gweddill, a’r teuluoedd a’u gadawodd fel y gallai Hafren redeg yn yr haf. Cedwir eu henwau yng nghofnod y cwm, ac rwy’n falch o’u cadw yma.[[cite:cw-cpat]]",
+        "Pan safwch yno, mae’n werth cofio’r ffermydd dan y dŵr, Aber-biga, Gronwen, Eldid a’r gweddill, a’r teuluoedd a’u gadawodd fel y gallai Hafren redeg yn yr haf. Cedwir eu henwau yng nghofnod y cwm, ac fe’u cedwir yma hefyd.[[cite:cw-cpat]]",
     ],
     refs=[
         ("w", "Clwyd-Powys Archaeological Trust", "Historic Landscapes: Clywedog Valley", "heneb.org.uk",

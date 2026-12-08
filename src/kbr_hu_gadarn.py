@@ -116,7 +116,7 @@ P_EN = [
     "After Hu came Prydain son of Aedd Mawr, the second pillar, who gave the island its government and its name, and after Prydain came Dyfnwal Moelmud, the third, who gave it its laws. Each has his own page on this site. But it is worth remembering that the Triads, which honour all three, never place anyone before Hu.",
     "## Reading More",
     "The Triads of the third series are printed in the Myvyrian Archaiology of Wales, in Cymraeg, free to read online: the three pillars, the three gentle tribes and the three names of the island are on pages 400 and 401 of the 1870 edition, the three benefactors on page 406, and the oxen of Hu on page 409.[[cite:kbr-hu-gadarn-pillars]] R. W. Morgan’s History of Britain from the Flood, the reprint of his British Kymry, tells the story in English in its first chapter, and it is in the Library of this site. Peter Roberts’s Chronicle of the Kings of Britain of 1811, also free online, traces the first colonies in its third appendix.",
-    "For me, Hu Gadarn is the best beginning a nation could ask for. He led his people a very long way, he gave them bread from the furrow, and he would not take a single field by the sword. Every Welsh family that has ever ploughed a hillside or held to its own language in its own land has been walking in his footsteps.",
+    "Hu Gadarn is the best beginning a nation could ask for. He led his people a very long way, he gave them bread from the furrow, and he would not take a single field by the sword. Every Welsh family that has ever ploughed a hillside or held to its own language in its own land has been walking in his footsteps.",
 ]
 
 P_CY = [
@@ -171,7 +171,7 @@ P_CY = [
     "Ar ôl Hu daeth Prydain fab Aedd Mawr, yr ail biler, a roddodd i’r ynys ei llywodraeth a’i henw, ac ar ôl Prydain daeth Dyfnwal Moelmud, y trydydd, a roddodd iddi ei chyfreithiau. Mae i bob un ei dudalen ei hun ar y wefan hon. Ond mae’n werth cofio nad yw’r Trioedd, sy’n anrhydeddu’r tri, byth yn gosod neb o flaen Hu.",
     "## Darllen Rhagor",
     "Mae Trioedd y drydedd gyfres wedi’u hargraffu yn y Myvyrian Archaiology of Wales, yn Gymraeg, i’w darllen am ddim ar-lein: mae’r tri philer, y tri llwyth addwyn a thri enw’r ynys ar dudalennau 400 a 401 argraffiad 1870, y tri chymwynaswr ar dudalen 406, ac ychen Hu ar dudalen 409.[[cite:kbr-hu-gadarn-pillars]] Mae History of Britain from the Flood R. W. Morgan, adargraffiad ei British Kymry, yn adrodd yr hanes yn Saesneg yn ei bennod gyntaf, ac mae yn Llyfrgell y wefan hon. Mae Chronicle of the Kings of Britain Peter Roberts o 1811, hefyd am ddim ar-lein, yn olrhain y gwladfeydd cyntaf yn ei drydydd atodiad.",
-    "I mi, Hu Gadarn yw’r dechrau gorau y gallai cenedl ei ddymuno. Arweiniodd ei bobl ffordd bell iawn, rhoddodd iddynt fara o’r gŵys, ac ni chymerai un cae â’r cleddyf. Mae pob teulu yng Nghymru a fu erioed yn aredig llethr neu’n dal at ei iaith ei hun yn ei dir ei hun wedi bod yn cerdded yn ôl ei draed.",
+    "Hu Gadarn yw’r dechrau gorau y gallai cenedl ei ddymuno. Arweiniodd ei bobl ffordd bell iawn, rhoddodd iddynt fara o’r gŵys, ac ni chymerai un cae â’r cleddyf. Mae pob teulu yng Nghymru a fu erioed yn aredig llethr neu’n dal at ei iaith ei hun yn ei dir ei hun wedi bod yn cerdded yn ôl ei draed.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))
