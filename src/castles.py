@@ -106,7 +106,8 @@ add("Q5043840", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth"
     ["place-carndochan-castle.html"])
 add("Q20592688", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth", "Tywysogion Gwynedd, Llywelyn ab Iorwerth yn ôl pob tebyg", "13th century",
     "A Welsh stone tower on a rocky motte near Trawsfynydd, beside the Roman road through the mountains.",
-    "Tŵr carreg Cymreig ar fwnt creigiog ger Trawsfynydd, wrth ymyl y ffordd Rufeinig drwy’r mynyddoedd.")
+    "Tŵr carreg Cymreig ar fwnt creigiog ger Trawsfynydd, wrth ymyl y ffordd Rufeinig drwy’r mynyddoedd.",
+    ["place-castell-prysor.html", "place-gwynedd-commote-courts.html", "place-tomenymur.html"])
 add("Q13126895", "welsh", "Uchdryd ab Edwin, lord of Meirionnydd", "Uchdryd ab Edwin, arglwydd Meirionnydd", "1116",
     "The Welsh chronicle, Brut y Tywysogion, records Uchdryd building this castle in Cymer above the Mawddach.",
     "Mae’r cronicl Cymraeg, Brut y Tywysogion, yn cofnodi Uchdryd yn codi’r castell hwn yng Nghymer uwchben afon Mawddach.")
@@ -602,6 +603,30 @@ add("Q13126881", "norman", "The lords of the manor of Aberyscir", "Arglwyddi mae
     "A motte by Aberyscir church, across the Yscir from the Roman fort of Y Gaer; Bernard of Neufmarché gave the manor to Sir Hugh Surdwal.",
     "Mwnt wrth eglwys Aberysgir, dros afon Ysgir o gaer Rufeinig Y Gaer; rhoddodd Bernard de Neufmarché y faenor i Syr Hugh Surdwal.",
     ["place-aberyscir-castle.html", "place-ygaer.html"])
+add("Q20599698", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "by 1203",
+    "The castle mound of Llangadog where the Sawdde meets the Tywi, fought over by the sons of the Lord Rhys in 1203–1208.",
+    "Tomen gastell Llangadog lle mae Sawdde’n cwrdd â Thywi, yr ymladdodd meibion yr Arglwydd Rhys drosti yn 1203–1208.",
+    ["place-castell-meurig.html", "place-dinefwr.html", "person-rhys-gryg.html"])
+add("Q20589812", "norman", "Probably Earl Gilbert", "Iarll Gilbert yn ôl pob tebyg", "1145",
+    "The castle mound in Pencader, taken by the young sons of Gruffudd ap Rhys in 1146; Henry II came here in 1163.",
+    "Y domen gastell ym Mhencader, a gipiwyd gan feibion ifanc Gruffudd ap Rhys yn 1146; daeth Harri II yma yn 1163.",
+    ["place-castell-pencader.html", "town-pencader.html", "battle-pencader.html"])
+add("Q13126916", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A small castle mound on the farm of Maes Nonni in Llanllwni, above the Teifi in Cantref Mawr.",
+    "Tomen gastell fach ar fferm Maes Nonni yn Llanllwni, uwchben Teifi yn y Cantref Mawr.",
+    ["place-castell-nonni.html", "place-castell-pencader.html"])
+add("Q13126914", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A round castle mound in a wet moat near Llanfair Orllwyn, in the Teifi valley of southern Ceredigion.",
+    "Tomen gastell gron mewn ffos wlyb ger Llanfair Orllwyn, yn nyffryn Teifi yn ne Ceredigion.",
+    ["place-castell-nant-y-garan.html", "place-castell-pistog.html", "place-newcastle-emlyn-castle.html"])
+add("Q13126918", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A tall castle mound in its ditch beside the old church of Bangor Teifi in Ceredigion.",
+    "Tomen gastell dal yn ei ffos wrth hen eglwys Bangor Teifi yng Ngheredigion.",
+    ["place-castell-pistog.html", "place-castell-nant-y-garan.html", "place-newcastle-emlyn-castle.html"])
+add("Q20589985", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named for Blaidd, lord of the district.",
+    "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd ar ôl Blaidd, arglwydd yr ardal.",
+    ["place-castell-y-blaidd.html", "place-cwmhir.html", "place-cefnllys-castle.html"])
 
 
 # Photos from Wikimedia Commons: Wikidata id -> (file name, photographer or source, licence)
