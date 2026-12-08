@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Cwmgwili, the Colliers’ Village Under the Great Mountain", "Cwmgwili, Pentref y Glowyr dan y Mynydd Mawr",
+     "A new ten-minute page on Cwmgwili near Cross Hands: the little Gwili stream that named it, the Carmarthenshire Railway of 1802, Cross Hands Colliery and the anthracite strike of 1925, Gibea chapel, and Cwmgwili Colliery, the drift that made the most profit per ton in Britain in 1966 and worked until 1996.",
+     "Tudalen deg munud newydd am Gwmgwili ger Cross Hands: nant fach y Gwili a roddodd ei enw iddo, Rheilffordd Sir Gaerfyrddin 1802, Glofa Cross Hands a streic y glo carreg yn 1925, capel Gibea, a Glofa Cwmgwili, y lefel a wnaeth yr elw mwyaf y dunnell ym Mhrydain yn 1966 ac a weithiodd hyd 1996.",
+     "town-cwmgwili.html"),
     ("2026-12-08", "Dolforwyn Castle in 3D, and Cwmhir Finished", "Castell Dolforwyn mewn 3D, a Chwm Hir wedi’i Orffen",
      "My new 3D model of Dolforwyn in spring 1277, the castle Llywelyn ap Gruffudd built above the Severn in defiance of Edward I, with its market on the ridge, the oak bridge over the rock-cut ditch and the prince’s chamber in the keep. My finished Cwmhir Abbey now walks the longest nave in Wales to the place where the monks laid Llywelyn to rest.",
      "Fy model 3D newydd o Ddolforwyn yng ngwanwyn 1277, y castell a gododd Llywelyn ap Gruffudd uwchben Hafren er gwaethaf Edward I, gyda’i farchnad ar y grib, y bont dderw dros y ffos yn y graig ac ystafell y tywysog yn y gorthwr. Mae fy Abaty Cwm Hir gorffenedig bellach yn cerdded corff eglwys hiraf Cymru at y fan lle rhoddodd y mynachod Lywelyn i orffwys.",
