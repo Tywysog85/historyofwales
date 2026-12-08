@@ -964,9 +964,9 @@ LONG["The language petition"] = dict(
         'undeb': fig('Undeb Cymru Fydd yn dathlu ei phenblwydd yn un ar hugain (1467503).jpg', 'Geoff Charles', SA4, 'Undeb Cymru Fydd celebrates its twenty-first birthday, photographed by Geoff Charles', 'Undeb Cymru Fydd yn dathlu ei phen-blwydd yn un ar hugain, wedi’i dynnu gan Geoff Charles', 1616, 1250),
     },
     en=[
-        "In the years before the war a national petition was gathered, asking for the Welsh language to be placed on an equal footing with English in the courts of Wales. Signed by about 365,000 people of Wales, it was presented to Parliament in October 1941.[[cite:mx-petition-nlw,mx-courts-hansard,g14-hansard-courts-commons]]",
+        "In the years before the war a national petition was gathered, asking for the Welsh language to be placed on an equal footing with English in the courts of Wales. Signed by nearly 400,000 people of Wales, as the Home Secretary later told Parliament, it was presented to Parliament in October 1941.[[cite:mx-petition-nlw,mx-courts-hansard,g14-hansard-courts-commons]]",
         "|| Gathered | From about 1937",
-        "|| Names | About 365,000",
+        "|| Names | Nearly 400,000",
         "|| Presented | To Parliament, 15 October 1941",
         "|| Led to | The Welsh Courts Act, 1942",
         "## The Welsh Courts Act",
@@ -974,9 +974,9 @@ LONG["The language petition"] = dict(
         "The Act also allowed oaths to be taken in Welsh.[[cite:g14-act-courts1942,mx-wcourts-hansard70]]",
     ],
     cy=[
-        "Yn y blynyddoedd cyn y rhyfel casglwyd deiseb genedlaethol yn gofyn am roi’r Gymraeg ar yr un tir â’r Saesneg yn llysoedd Cymru. Fe’i llofnodwyd gan tua 365,000 o bobl Cymru, a’i chyflwyno i Senedd San Steffan ym mis Hydref 1941.[[cite:mx-petition-nlw,mx-courts-hansard,g14-hansard-courts-commons]]",
+        "Yn y blynyddoedd cyn y rhyfel casglwyd deiseb genedlaethol yn gofyn am roi’r Gymraeg ar yr un tir â’r Saesneg yn llysoedd Cymru. Fe’i llofnodwyd gan bron i 400,000 o bobl Cymru, fel y dywedodd yr Ysgrifennydd Cartref wrth y Senedd yn ddiweddarach, a’i chyflwyno i Senedd San Steffan ym mis Hydref 1941.[[cite:mx-petition-nlw,mx-courts-hansard,g14-hansard-courts-commons]]",
         "|| Casglwyd | O tua 1937",
-        "|| Enwau | Tua 365,000",
+        "|| Enwau | Bron i 400,000",
         "|| Cyflwynwyd | I Senedd San Steffan, 15 Hydref 1941",
         "|| Arweiniodd at | Ddeddf Llysoedd Cymru, 1942",
         "## Deddf Llysoedd Cymru",

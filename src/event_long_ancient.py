@@ -335,16 +335,6 @@ CITES.update({
         note=("A big timber hall of the first farmers, about 12.5 by 8 metres, used around 3700 BC; another found under Henge B in the 1960s. Henge A, with one entrance, was built about 3200–3100 BC, with cremations at its entrance and a stone for polishing axes; Henge B, with two entrances, had a cremation in a wooden box and a broken Graig Lwyd axe; a long cursus ran beside them.",
               "Neuadd bren fawr y ffermwyr cyntaf, tua 12.5 wrth 8 metr, a ddefnyddiwyd tua 3700 CC; cafwyd un arall dan Heneb B yn y 1960au. Codwyd Heneb A, ag un fynedfa, tua 3200–3100 CC, gydag amlosgiadau wrth ei mynedfa a charreg i hogi bwyeill; roedd gan Heneb B, â dwy fynedfa, amlosgiad mewn bocs pren a bwyell Graig Lwyd wedi torri; rhedai cwrsws hir wrth eu hymyl."),
         url="https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3493-1/dissemination/157-2008/02-ArchCamb157_Kenney_9-142.pdf", lang="en"),
-    "tink-wiki": dict(
-        short=("Wikipedia", "Wikipedia"), t="Tinkinswood", by=("Wikipedia", "Wikipedia"),
-        note=("Built about 4000 BC; a limestone capstone of about 40 tons, 7.3 by 4.3 metres, thought the largest in Britain, which would have needed some 200 people to raise; 920 human bones of at least 40 people of all ages, men and women; dug in 1914 and again from 2011; the stories of the stones.",
-              "Codwyd tua 4000 CC; maen capan calchfaen tua 40 tunnell, 7.3 wrth 4.3 metr, y tybir mai’r mwyaf ym Mhrydain ydyw, a fyddai wedi galw am ryw 200 o bobl i’w godi; 920 o esgyrn dynol o leiaf 40 o bobl o bob oed, dynion a menywod; cloddiwyd yn 1914 ac eto o 2011; straeon y meini."),
-        url="https://en.wikipedia.org/wiki/Tinkinswood", lang="en"),
-    "pi-wiki": dict(
-        short=("Wikipedia", "Wikipedia"), t="Pentre Ifan", by=("Wikipedia", "Wikipedia"),
-        note=("Built about 3500 BC; a capstone about 5 metres long and 16 tonnes, resting on the points of three uprights 2.5 metres up; dug by W. F. Grimes in 1936–37 and 1958–59; one of three Welsh monuments protected under the Ancient Monuments Protection Act of 1882; praised by George Owen in 1603.",
-              "Codwyd tua 3500 CC; maen capan tua 5 metr o hyd ac 16 tunnell, yn gorffwys ar flaenau tri maen unionsyth 2.5 metr i fyny; cloddiwyd gan W. F. Grimes yn 1936–37 a 1958–59; un o dair heneb yng Nghymru a warchodwyd dan Ddeddf Diogelu Henebion 1882; canmolwyd gan George Owen yn 1603."),
-        url="https://en.wikipedia.org/wiki/Pentre_Ifan", lang="en"),
     "gl-museum": dict(
         short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="Neolithic stone axehead roughout, Graig Lwyd, Penmaenmawr",
         by=("Amgueddfa Cymru – Museum Wales, Collections Online", "Amgueddfa Cymru, Casgliadau Ar-lein"),

@@ -756,7 +756,7 @@ ADD["event:The language petition"] = dict(
         "## The Hughes Parry Report",
         "That clause carried out Recommendation No. 14 of the report on the Legal Status of the Welsh Language by Sir David Hughes Parry, Professor Glanmor Williams and Mr Jones Williams, to whom Cledwyn Hughes paid warm tribute in the House." + HS,
         "A second clause let ministers set out Cymraeg versions of official forms. The Hughes Parry Committee had written that a Welsh form would be right wherever the person receiving it would think it natural to be addressed in Welsh, or wished on principle to be so addressed." + HS,
-        "So the hope that William John had laid before the Commons in October 1941, Cymraeg on a footing of equality with English, came a long step nearer in 1967, a generation after the names of about 365,000 people of Wales were first gathered for it." + HS + "[[cite:mx-courts-hansard]]",
+        "So the hope that William John had laid before the Commons in October 1941, Cymraeg on a footing of equality with English, came a long step nearer in 1967, a generation after the names of nearly 400,000 people of Wales, as the Home Secretary told Parliament, were first gathered for it." + HS + "[[cite:mx-courts-hansard,g14-hansard-courts-commons]]",
     ],
     cy=[
         "## Addewid 1965",
@@ -768,6 +768,6 @@ ADD["event:The language petition"] = dict(
         "## Adroddiad Hughes Parry",
         "Gweithredai’r cymal hwnnw Argymhelliad Rhif 14 yr adroddiad ar Statws Cyfreithiol yr Iaith Gymraeg gan Syr David Hughes Parry, yr Athro Glanmor Williams a Mr Jones Williams, y talodd Cledwyn Hughes deyrnged gynnes iddynt yn y Tŷ." + HS,
         "Caniatâi ail gymal i weinidogion osod fersiynau Cymraeg o ffurflenni swyddogol. Roedd Pwyllgor Hughes Parry wedi ysgrifennu y byddai ffurflen Gymraeg yn briodol lle bynnag y byddai’r sawl a’i derbyniai yn ystyried yn naturiol ei gyfarch yn Gymraeg, neu’n dymuno ar egwyddor gael ei gyfarch felly." + HS,
-        "Felly daeth y gobaith a osododd William John gerbron Tŷ’r Cyffredin yn Hydref 1941, y Gymraeg yn gydradd â’r Saesneg, gam mawr yn nes yn 1967, genhedlaeth wedi casglu enwau tua 365,000 o bobl Cymru drosti gyntaf." + HS + "[[cite:mx-courts-hansard]]",
+        "Felly daeth y gobaith a osododd William John gerbron Tŷ’r Cyffredin yn Hydref 1941, y Gymraeg yn gydradd â’r Saesneg, gam mawr yn nes yn 1967, genhedlaeth wedi casglu enwau bron i 400,000 o bobl Cymru drosti gyntaf, fel y dywedodd yr Ysgrifennydd Cartref wrth y Senedd." + HS + "[[cite:mx-courts-hansard,g14-hansard-courts-commons]]",
     ],
 )

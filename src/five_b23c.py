@@ -1471,8 +1471,8 @@ ADD["event:The Curriculum for Wales"] = dict(
         "together with the stories of Black, Asian and minority ethnic people.[[cite:tb-cfw-gov]] One of its mandatory statements, "
         "‘Human societies are complex and diverse, and shaped by human actions and beliefs’, asks learners to understand the many "
         "sides of societies past and present.[[cite:tx-cfw-bame]]",
-        "And it looks forward as well as back. In 2015 Wales passed a law in the interests of future "
-        "generations, the first law of its kind in the world, and that Well-being of Future Generations Act lies at the core of the new curriculum. As one United "
+        "And it looks forward as well as back. Wales became the first country in the world to pass a law in the interests of future "
+        "generations, in 2015, and that Well-being of Future Generations Act lies at the core of the new curriculum. As one United "
         "Nations official said of it, ‘What Wales is doing today, the world will do tomorrow.’[[cite:tb-fg-commissioner]] From the age of three to sixteen, the children of Wales now learn their own country’s story as of right, in their own cynefin.",
     ],
     cy=[
@@ -1501,8 +1501,8 @@ ADD["event:The Curriculum for Wales"] = dict(
         "straeon pobl Ddu, Asiaidd ac ethnig leiafrifol.[[cite:tb-cfw-gov]] Mae un o’i ddatganiadau gorfodol, bod cymdeithasau dynol "
         "yn gymhleth ac amrywiol ac wedi eu llunio gan weithredoedd a chredoau pobl, yn gofyn i ddysgwyr ddeall sawl wyneb cymdeithasau’r "
         "gorffennol a’r presennol.[[cite:tx-cfw-bame]]",
-        "Ac mae’n edrych ymlaen yn ogystal ag yn ôl. Yn 2015 pasiodd Cymru ddeddf er lles cenedlaethau’r dyfodol, y ddeddf "
-        "gyntaf o’i bath yn y byd, ac mae Deddf Llesiant Cenedlaethau’r Dyfodol wrth graidd y cwricwlwm newydd. Fel y dywedodd un o swyddogion y "
+        "Ac mae’n edrych ymlaen yn ogystal ag yn ôl. Daeth Cymru’n wlad gyntaf y byd i basio deddf er lles cenedlaethau’r dyfodol, yn "
+        "2015, ac mae Deddf Llesiant Cenedlaethau’r Dyfodol wrth graidd y cwricwlwm newydd. Fel y dywedodd un o swyddogion y "
         "Cenhedloedd Unedig amdani, ‘What Wales is doing today, the world will do tomorrow.’[[cite:tb-fg-commissioner]] O dair oed hyd un ar bymtheg, "
         "mae plant Cymru bellach yn dysgu stori eu gwlad eu hunain fel hawl, yn eu cynefin eu hunain.",
     ],
