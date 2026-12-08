@@ -928,7 +928,7 @@ LONG["Richard Gwyn executed"] = dict(
         "He was taken at Wrexham in 1579 and escaped, but was arrested again in 1580. For four years he was held in prison at Ruthin and Wrexham and brought from assize to assize. In October 1584 he was tried at Wrexham and condemned.[[cite:pt-gwyn-dwb,g24-rlhb-gwyn,g27-cathenc-gwyn]]",
         "Five carols and a funeral ode that he wrote in Welsh survive, poems in defence of the Catholic faith.[[cite:g27-cathenc-gwyn,pt-gwyn-dwb]]",
         "## Saint Richard Gwyn",
-        "He was beatified on 13 December 1929, and on 25 October 1970 Pope Paul VI declared him a saint, one of the Forty Martyrs of England and Wales. Each year Catholics walk in procession to the Beast Market at Wrexham in his memory, and a pilgrimage Mass is said in Wrexham cathedral near his feast day.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-lms-wrexham]]",
+        "He was beatified on 15 December 1929, and on 25 October 1970 Pope Paul VI declared him a saint, one of the Forty Martyrs of England and Wales. Each year Catholics walk in procession to the Beast Market at Wrexham in his memory, and a pilgrimage Mass is said in Wrexham cathedral near his feast day.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-lms-wrexham]]",
     ],
     cy=[
         "Ar 15 Hydref 1584, yn Wrecsam, rhoddwyd yr athro ysgol a’r bardd Richard Gwyn i farwolaeth am lynu wrth y ffydd Gatholig. Yn Gymraeg yr oedd ei eiriau olaf: “Iesu, trugarha wrthyf!”[[cite:pt-gwyn-dwb,g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-nce-gwyn]]",
@@ -941,7 +941,7 @@ LONG["Richard Gwyn executed"] = dict(
         "Fe’i daliwyd yn Wrecsam yn 1579 a dihangodd, ond fe’i restiwyd eto yn 1580. Am bedair blynedd fe’i cadwyd yng ngharchar yn Rhuthun a Wrecsam a’i ddwyn o frawdlys i frawdlys. Ym mis Hydref 1584 fe’i profwyd yn Wrecsam a’i gondemnio.[[cite:pt-gwyn-dwb,g24-rlhb-gwyn,g27-cathenc-gwyn]]",
         "Mae pum carol a marwnad a ysgrifennodd yn Gymraeg wedi goroesi, cerddi yn amddiffyn y ffydd Gatholig.[[cite:g27-cathenc-gwyn,pt-gwyn-dwb]]",
         "## Sant Richard Gwyn",
-        "Fe’i gwynfydwyd ar 13 Rhagfyr 1929, ac ar 25 Hydref 1970 cyhoeddodd y Pab Pawl VI ef yn sant, un o Ddeugain Merthyr Cymru a Lloegr. Bob blwyddyn mae Catholigion yn gorymdeithio i’r Farchnad Anifeiliaid yn Wrecsam er cof amdano, a dywedir Offeren bererindod yn eglwys gadeiriol Wrecsam ger dydd ei ŵyl.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-lms-wrexham]]",
+        "Fe’i gwynfydwyd ar 15 Rhagfyr 1929, ac ar 25 Hydref 1970 cyhoeddodd y Pab Pawl VI ef yn sant, un o Ddeugain Merthyr Cymru a Lloegr. Bob blwyddyn mae Catholigion yn gorymdeithio i’r Farchnad Anifeiliaid yn Wrecsam er cof amdano, a dywedir Offeren bererindod yn eglwys gadeiriol Wrecsam ger dydd ei ŵyl.[[cite:g24-rlhb-gwyn,g27-wrexhamhist-gwyn,g27-lms-wrexham]]",
     ],
     refs=[GLANMOR, DWB],
 )

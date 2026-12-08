@@ -81,7 +81,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026)
+KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -99,7 +99,7 @@ def fix_text(s, page="", keep=False):
             pass   # "Llandaf (Llandaff)" becomes "Llandaff (Llandaff)", then plain "Llandaff" below
         elif welsh == "Rhaeadr" and re.match(r"^[ -](?!Castle\b|Bridge\b)[A-Z]", after):
             return m.group(0)   # a waterfall (Rhaeadr Rwst, Rhaeadr Cynfal) keeps its name; only the town is Rhayader
-        elif welsh == "Snowdon" and re.search(r"\bLords? of $", b):
+        elif welsh == "Snowdon" and re.search(r"\b[Ll]ords? of $", b):
             return m.group(0)   # the princes' title "Lord of Snowdon" (dominus Snaudonie, all Eryri) stays as written; it was never the mountain (7 Dec 2026)
         elif GLOSS_BEFORE.search(b) or _talks_of_both(before, after, eng) or GLOSS_AFTER.match(after) or KEEP_AFTER.match(after) or KEEP_BEFORE.search(b):
             return m.group(0)

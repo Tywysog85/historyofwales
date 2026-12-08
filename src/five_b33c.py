@@ -153,7 +153,7 @@ ADD["event:An Act for the Bible in Welsh"] = dict(
         "## The Old Testament Waits",
         "The Act had asked for the whole Bible, and Davies and Salesbury probably made a start on the Old Testament too. The work stopped. Sir John Wynn of Gwydir said it was because the two men could not agree over the meaning and origin of a single word, and Wales had to wait for William Morgan’s Bible of 1588. Morgan’s debt to Salesbury was great.[[cite:f33c-dwb-salesbury]]",
         "## The Most Learned Welshman",
-        "Salesbury was born at Llansannan and lived most of his life at Plas Isa, Llanrwst. In 1547 he had published a dictionary to help his people learn English, possibly the first book ever printed in Cymraeg, and about the same time Oll Synnwyr pen Kembero ygyd, a gathering of Welsh proverbs. The Dictionary of Welsh Biography calls him the most learned Welshman of his day, and says it would be hard to find anyone who served the nation better. The Act of 1563 gave him the chance to lay the foundations of modern Welsh prose.[[cite:f33c-dwb-salesbury]]",
+        "Salesbury was born at Llansannan and lived most of his life at Plas Isa, Llanrwst. In 1547 he had published a dictionary to help his people learn English, one of the very first books printed in Cymraeg, and about the same time Oll Synnwyr pen Kembero ygyd, a gathering of Welsh proverbs. The Dictionary of Welsh Biography calls him the most learned Welshman of his day, and says it would be hard to find anyone who served the nation better. The Act of 1563 gave him the chance to lay the foundations of modern Welsh prose.[[cite:f33c-dwb-salesbury]]",
     ],
     cy=[
         "## Rhannu’r gwaith",
@@ -163,7 +163,7 @@ ADD["event:An Act for the Bible in Welsh"] = dict(
         "## Yr Hen Destament yn aros",
         "Roedd y Ddeddf wedi gofyn am y Beibl cyfan, ac mae’n debyg i Davies a Salesbury ddechrau ar yr Hen Destament hefyd. Peidiodd y gwaith. Dywedodd Syr John Wynn o Wedir mai am na allai’r ddau gytuno ar ystyr a tharddiad un gair yr oedd hynny, a bu rhaid i Gymru aros am Feibl William Morgan yn 1588. Mawr oedd dyled Morgan i Salesbury.[[cite:f33c-dwb-salesbury]]",
         "## Y Cymro mwyaf dysgedig",
-        "Ganed Salesbury yn Llansannan a threuliodd y rhan fwyaf o’i oes ym Mhlas Isa, Llanrwst. Yn 1547 roedd wedi cyhoeddi geiriadur i helpu ei bobl i ddysgu Saesneg, efallai’r llyfr cyntaf erioed i’w argraffu yn Gymraeg, a thua’r un pryd Oll Synnwyr pen Kembero ygyd, casgliad o ddiarhebion Cymraeg. Geilw’r Bywgraffiadur ef y Cymro mwyaf dysgedig yn ei ddydd, gan ddweud mai anodd fyddai cael neb a wnaeth fwy o gymwynas â’r genedl. Rhoddodd Deddf 1563 gyfle iddo osod sylfeini rhyddiaith Gymraeg fodern.[[cite:f33c-dwb-salesbury]]",
+        "Ganed Salesbury yn Llansannan a threuliodd y rhan fwyaf o’i oes ym Mhlas Isa, Llanrwst. Yn 1547 roedd wedi cyhoeddi geiriadur i helpu ei bobl i ddysgu Saesneg, ymhlith y llyfrau cyntaf un i’w hargraffu yn Gymraeg, a thua’r un pryd Oll Synnwyr pen Kembero ygyd, casgliad o ddiarhebion Cymraeg. Geilw’r Bywgraffiadur ef y Cymro mwyaf dysgedig yn ei ddydd, gan ddweud mai anodd fyddai cael neb a wnaeth fwy o gymwynas â’r genedl. Rhoddodd Deddf 1563 gyfle iddo osod sylfeini rhyddiaith Gymraeg fodern.[[cite:f33c-dwb-salesbury]]",
     ],
 )
 

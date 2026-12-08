@@ -93,6 +93,10 @@ import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
+if "sycharth" in PAGES:  # George Borrow printed his English verse version whole in Wild Wales, 1862 (fact-check p2-04, 7 Dec 2026)
+    PAGES["sycharth"] = dict(PAGES["sycharth"],
+        pEn=[x.replace("No English translation of it was printed before 1925, so", "George Borrow printed a free English verse version of it in Wild Wales in 1862, but no close English translation was printed before 1925, so") for x in PAGES["sycharth"]["pEn"]],
+        pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg ohono cyn 1925, felly", "Argraffodd George Borrow fersiwn Saesneg rhydd ar fydr ohono yn Wild Wales yn 1862, ond ni argraffwyd cyfieithiad Saesneg agos cyn 1925, felly") for x in PAGES["sycharth"]["pCy"]])
 import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Treasures text (Ifan, 19 Nov 2026)
 FIGS = {**FIGS, **_TT.FIGS}
 CITES = {**CITES, **_TT.CITES}

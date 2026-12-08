@@ -1348,7 +1348,7 @@ LONG["Tewdrig at Tintern"] = dict(
         "Dying, he wished his body to rest on Ynys Echni, Flat Holm, but a wagon drawn by two stags carried him to the bank of the Severn, where a clear spring began to flow, and there he died. His son Meurig built an oratory on the spot and laid him there, and the place became Merthyr Tewdrig, now Mathern.[[cite:g38-bg-tewdrig,g29-liber-tewdrig,g29-lloyd-tewdrig]]",
         "!! mathern",
         "## The coffin at Mathern",
-        "Bishop Francis Godwin, who held the see from 1601 to 1618, found a stone coffin at Mathern holding the saint’s skeleton, almost whole, with a wound in the skull that showed how he died, and he set up a tablet to Tewdrig in the chancel. In 1881 the coffin and bones were found again beneath the tablet. Tewdrig is honoured as a king, martyr and saint, and Mathern church is dedicated to him still.[[cite:g38-bg-tewdrig]]",
+        "Bishop Francis Godwin, who held the see from 1601 to 1617, found a stone coffin at Mathern holding the saint’s skeleton, almost whole, with a wound in the skull that showed how he died, and he set up a tablet to Tewdrig in the chancel. In 1881 the coffin and bones were found again beneath the tablet. Tewdrig is honoured as a king, martyr and saint, and Mathern church is dedicated to him still.[[cite:g38-bg-tewdrig]]",
         "Through Meurig he was the forefather of the kings of Glywysing and Gwent, and Welsh tradition holds that Arthur, Athrwys ap Meurig, was his grandson.",
     ],
     cy=[
@@ -1361,7 +1361,7 @@ LONG["Tewdrig at Tintern"] = dict(
         "Wrth farw, dymunai i’w gorff orffwys ar Ynys Echni, ond cludodd gwagen a dynnid gan ddau garw ef i lan Hafren, lle dechreuodd ffynnon loyw darddu, ac yno bu farw. Cododd ei fab Meurig areithfa yn y fan a’i gladdu yno, a daeth y lle’n Ferthyr Tewdrig, Mathern heddiw.[[cite:g38-bg-tewdrig,g29-liber-tewdrig,g29-lloyd-tewdrig]]",
         "!! mathern",
         "## Yr arch ym Mathern",
-        "Cafodd yr Esgob Francis Godwin, a ddaliai’r esgobaeth o 1601 hyd 1618, arch garreg ym Mathern yn dal sgerbwd y sant, bron yn gyfan, gyda chlwyf yn y benglog a ddangosai sut y bu farw, a gosododd lechen er cof am Dewdrig yn y gangell. Yn 1881 cafwyd yr arch a’r esgyrn eto o dan y llechen. Anrhydeddir Tewdrig yn frenin, yn ferthyr ac yn sant, ac mae eglwys Mathern wedi’i chysegru iddo o hyd.[[cite:g38-bg-tewdrig]]",
+        "Cafodd yr Esgob Francis Godwin, a ddaliai’r esgobaeth o 1601 hyd 1617, arch garreg ym Mathern yn dal sgerbwd y sant, bron yn gyfan, gyda chlwyf yn y benglog a ddangosai sut y bu farw, a gosododd lechen er cof am Dewdrig yn y gangell. Yn 1881 cafwyd yr arch a’r esgyrn eto o dan y llechen. Anrhydeddir Tewdrig yn frenin, yn ferthyr ac yn sant, ac mae eglwys Mathern wedi’i chysegru iddo o hyd.[[cite:g38-bg-tewdrig]]",
         "Drwy Feurig ef oedd cyndad brenhinoedd Glywysing a Gwent, ac mae traddodiad Cymru yn dal mai Arthur, Athrwys ap Meurig, oedd ei ŵyr.",
     ],
     refs=[LLANDAFF, (B, "Alan Wilson and Baram Blackett", "Artorius Rex Discovered", "King Arthur Research, 1986",

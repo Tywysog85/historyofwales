@@ -70,9 +70,9 @@ FAQ = {
          "Pryd a ble y sefydlwyd Plaid Cymru?",
          "Sefydlwyd Plaid Genedlaethol Cymru ym Mhwllheli ar 5 Awst 1925, yn ystod yr Eisteddfod Genedlaethol, yng ngwesty’r Maesgwyn. Roedd chwech yn y cyfarfod cyntaf: Lewis Valentine, H. R. Jones, Moses Gruffydd, D. E. Williams, Saunders Lewis a Fred Jones. Valentine, gweinidog ifanc gyda’r Bedyddwyr yn Llandudno, oedd ei llywydd cyntaf, a dilynwyd ef gan Saunders Lewis yn 1926."),
         ("How was the 2026 Senedd election different?",
-         "It was the first under a closed list system of proportional representation, and the first to elect 96 members rather than 60. Wales was divided into 16 new constituencies, each electing six members. Young people of 16 and 17 could vote, and turnout reached 51.7 per cent, the highest ever for a Senedd election.",
+         "It was the first under a closed list system of proportional representation, and the first to elect 96 members rather than 60. Wales was divided into 16 new constituencies, each electing six members. Turnout reached 51.7 per cent, the highest ever for a Senedd election.",
          "Sut roedd etholiad y Senedd 2026 yn wahanol?",
-         "Hwn oedd y cyntaf dan system rhestr gaeedig o gynrychiolaeth gyfrannol, a’r cyntaf i ethol 96 aelod yn lle 60. Rhannwyd Cymru yn 16 etholaeth newydd, pob un yn ethol chwe aelod. Gallai pobl ifanc 16 ac 17 oed bleidleisio, a chododd y nifer a bleidleisiodd i 51.7 y cant, yr uchaf erioed mewn etholiad i’r Senedd."),
+         "Hwn oedd y cyntaf dan system rhestr gaeedig o gynrychiolaeth gyfrannol, a’r cyntaf i ethol 96 aelod yn lle 60. Rhannwyd Cymru yn 16 etholaeth newydd, pob un yn ethol chwe aelod. Cododd y nifer a bleidleisiodd i 51.7 y cant, yr uchaf erioed mewn etholiad i’r Senedd."),
     ],
     "event-pontcysyllte-world-heritage.html": [
         ("When did Pontcysyllte become a World Heritage Site?",
@@ -142,9 +142,9 @@ FAQ = {
          "Ble y bu farw Tewdrig?",
          "Dymunai gael ei gladdu ar Ynys Echni, ond cludodd cerbyd a dynnid gan ddau garw ef i ddôl ger afon Hafren, lle tarddodd ffynnon loyw iawn a lle bu farw. Matharn yw’r lle, ger y fan lle mae Gwy yn cwrdd â Hafren. Adeiladodd Meurig fan gweddi yno, a daeth y lle’n Ferthyr Tewdrig, eglwys y merthyr Tewdrig."),
         ("Was Tewdrig’s grave ever found?",
-         "Yes. Bishop Francis Godwin, who held Llandaff from 1601 to 1618, found a stone coffin at Mathern holding the saint’s skeleton, almost whole, with a wound in the skull, and set up a tablet to Tewdrig in the chancel. In 1881 the coffin and bones were found again beneath the tablet, when the chancel was being restored.",
+         "Yes. Bishop Francis Godwin, who held Llandaff from 1601 to 1617, found a stone coffin at Mathern holding the saint’s skeleton, almost whole, with a wound in the skull, and set up a tablet to Tewdrig in the chancel. In 1881 the coffin and bones were found again beneath the tablet, when the chancel was being restored.",
          "A gafwyd hyd i fedd Tewdrig erioed?",
-         "Do. Cafodd yr Esgob Francis Godwin, esgob Llandaf o 1601 hyd 1618, arch garreg ym Matharn yn dal sgerbwd y sant, bron yn gyfan, gydag archoll yn y benglog, a gosododd lechen i Tewdrig yn y gangell. Yn 1881 cafwyd hyd i’r arch a’r esgyrn eto dan y llechen, pan oedd y gangell yn cael ei hadfer."),
+         "Do. Cafodd yr Esgob Francis Godwin, esgob Llandaf o 1601 hyd 1617, arch garreg ym Matharn yn dal sgerbwd y sant, bron yn gyfan, gydag archoll yn y benglog, a gosododd lechen i Tewdrig yn y gangell. Yn 1881 cafwyd hyd i’r arch a’r esgyrn eto dan y llechen, pan oedd y gangell yn cael ei hadfer."),
     ],
     "event-the-axe-factory-at-graig-lwyd.html": [
         ("What was the axe factory at Graig Lwyd?",

@@ -713,7 +713,7 @@ LONG["gwrgystu"] = dict(
     people=["owain-ap-hywel", "idwal-foel"],
     refs=REFS,
     en=[
-        "Three years after Carno the two royal houses met again, this time in the heart of Gwynedd. The Brut records that ‘a great slaughter took place between the sons of Idwal and the sons of Howel, in the action of Conwy at Llanrwst’, and that afterwards Ceredigion was laid waste by the sons of Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]",
+        "Four years after Carno the two royal houses met again, this time in the heart of Gwynedd. The Brut records that ‘a great slaughter took place between the sons of Idwal and the sons of Howel, in the action of Conwy at Llanrwst’, and that afterwards Ceredigion was laid waste by the sons of Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]",
         "> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, Red Book of Hergest",
         "## The march into the Conwy valley",
         "This time the sons of Hywel were the ones who marched. After the sons of Idwal had twice laid Dyfed waste, Lloyd writes, the sons of Hywel struck back in 954 with a march into the Conwy valley. Their advance was stopped not far from Llanrwst, and a defeat was dealt them that made the men of Gwynedd bold enough to follow them south into Ceredigion.[[cite:b3c-lloyd-owain]]",
@@ -729,7 +729,7 @@ LONG["gwrgystu"] = dict(
         "A little later the Brut records simply that ‘the hot summer happened’. In 955 Owain ap Hywel and Iago ab Idwal sat together at the court of the English king Edred, with Morgan the Old of Morgannwg. The houses that had fought at Llanrwst could sit at one table. Owain ruled the south and Iago the north, each in his own land, and after Llanrwst, Lloyd writes, the south left the house of Idwal alone.[[cite:b3c-brut-carno,b3c-lloyd-edgar,b3c-lloyd-owain]]",
     ],
     cy=[
-        "Dair blynedd wedi Carno cyfarfu’r ddau dŷ brenhinol eto, y tro hwn yng nghanol Gwynedd. Mae’r Brut yn cofnodi i ‘laddfa fawr ddigwydd rhwng meibion Idwal a meibion Hywel, yng ngwaith Conwy yn Llanrwst’, ac i Geredigion wedyn gael ei hanrheithio gan feibion Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]",
+        "Bedair blynedd wedi Carno cyfarfu’r ddau dŷ brenhinol eto, y tro hwn yng nghanol Gwynedd. Mae’r Brut yn cofnodi i ‘laddfa fawr ddigwydd rhwng meibion Idwal a meibion Hywel, yng ngwaith Conwy yn Llanrwst’, ac i Geredigion wedyn gael ei hanrheithio gan feibion Idwal.[[cite:b3c-brut-carno,b3c-lloyd-owain]]",
         "> y bu ladua uawr rwg meibon Idwal a meibon Howel yg gweith Conwy yn Llanrwst. | Brut y Tywysogion, Llyfr Coch Hergest",
         "## Yr ymdaith i ddyffryn Conwy",
         "Y tro hwn meibion Hywel a ymdeithiodd. Wedi i feibion Idwal anrheithio Dyfed ddwywaith, medd Lloyd, trawodd meibion Hywel yn ôl yn 954 gydag ymdaith i ddyffryn Conwy. Ataliwyd eu cyrch heb fod ymhell o Lanrwst, a dioddefasant orchfygiad a roes hyder i wŷr Gwynedd eu dilyn tua’r de i Geredigion.[[cite:b3c-lloyd-owain]]",

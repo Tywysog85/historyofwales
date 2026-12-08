@@ -71,8 +71,8 @@ _c("f5a-hansard-1955", ("Hansard", "Hansard"),
 _c("f5a-gov-gthomas", ("Welsh Government", "Llywodraeth Cymru"),
    "Geraint Thomas MBE",
    ("Welsh Government, St David Awards", "Llywodraeth Cymru, Gwobrau Dewi Sant"),
-   ("A double Olympic gold medallist in the team pursuit at Beijing 2008 and London 2012, with a world record in London, and three times world team pursuit champion; awarded the MBE in 2009; bronze for Wales in the road race at the 2006 Commonwealth Games in Melbourne; the youngest rider in his first Tour de France in 2007; he finished the 2013 Tour de France after breaking his pelvis in a crash in its early stages.",
-    "Enillydd dwy fedal aur Olympaidd yn y ras ymlid tîm yn Beijing 2008 a Llundain 2012, gyda record byd yn Llundain, a phencampwr byd y ras ymlid tîm dair gwaith; derbyniodd yr MBE yn 2009; efydd i Gymru yn y ras ffordd yng Ngemau’r Gymanwlad 2006 ym Melbourne; y reidiwr ieuengaf yn ei Tour de France cyntaf yn 2007; gorffennodd Tour de France 2013 ar ôl torri ei belfis mewn damwain yn ei chamau cynnar."),
+   ("A double Olympic gold medallist in the team pursuit at Beijing 2008 and London 2012, with a world record in London, and three times world team pursuit champion; awarded the MBE in 2009; bronze for Wales at the 2006 Commonwealth Games in Melbourne; the youngest rider in his first Tour de France in 2007; he finished the 2013 Tour de France after breaking his pelvis in a crash in its early stages.",
+    "Enillydd dwy fedal aur Olympaidd yn y ras ymlid tîm yn Beijing 2008 a Llundain 2012, gyda record byd yn Llundain, a phencampwr byd y ras ymlid tîm dair gwaith; derbyniodd yr MBE yn 2009; efydd i Gymru yng Ngemau’r Gymanwlad 2006 ym Melbourne; y reidiwr ieuengaf yn ei Tour de France cyntaf yn 2007; gorffennodd Tour de France 2013 ar ôl torri ei belfis mewn damwain yn ei chamau cynnar."),
    "https://www.gov.wales/st-david-awards/geraint-thomas-14")
 _c("f5a-uci-giro2023", ("UCI", "UCI"),
    "Giro d’Italia: Roglič, a legend in rosa",
@@ -219,7 +219,7 @@ ADD["event:The Church in Wales"] = dict(
 ADD["person:geraint-thomas"] = dict(
     en=[
         "## In the red of Wales",
-        "Bancyfelin’s famous sons wore the red of Wales, and so did Geraint, years before the yellow jersey. He first rode the Tour of Britain in 2005, as a young trainee with Team Wiesenhof.[[cite:f5a-cn-gthomas-farewell]] A year later, at the Commonwealth Games in Melbourne in 2006, he won a bronze medal for Wales in the road race, eight years before his gold in Glasgow.[[cite:f5a-gov-gthomas]]",
+        "Bancyfelin’s famous sons wore the red of Wales, and so did Geraint, years before the yellow jersey. He first rode the Tour of Britain in 2005, as a young trainee with Team Wiesenhof.[[cite:f5a-cn-gthomas-farewell]] A year later, at the Commonwealth Games in Melbourne in 2006, he won a bronze medal for Wales in the points race on the track, eight years before his gold in Glasgow.[[cite:g18-oly-gthomas,f5a-gov-gthomas]]",
         "The track was still his first home. With the British team pursuit squad he won Olympic gold in Beijing and again in London, where they set a new world record, and he was three times world team pursuit champion. He was made an MBE in 2009.[[cite:f5a-gov-gthomas]]",
         "## Riding on",
         "The road asked for a different kind of strength, and Geraint showed it. When he rode his first Tour de France in 2007, he was the youngest rider in the race.[[cite:f5a-gov-gthomas]] In the early stages of the 2013 Tour he broke his pelvis in a crash, and still he rode on, day after day, all the way to Paris.[[cite:f5a-gov-gthomas]] A Grand Tour lasts three weeks, with mountain stages that can break riders who are fit and well, and long days in wind and rain, and he rode every one of those days with a broken pelvis, without complaint.",
@@ -233,7 +233,7 @@ ADD["person:geraint-thomas"] = dict(
     ],
     cy=[
         "## Yng nghoch Cymru",
-        "Gwisgodd meibion enwog Bancyfelin goch Cymru, a gwnaeth Geraint yr un modd, flynyddoedd cyn y crys melyn. Reidiodd y Tour of Britain gyntaf yn 2005, yn hyfforddai ifanc gyda Thîm Wiesenhof.[[cite:f5a-cn-gthomas-farewell]] Flwyddyn yn ddiweddarach, yng Ngemau’r Gymanwlad ym Melbourne yn 2006, enillodd fedal efydd i Gymru yn y ras ffordd, wyth mlynedd cyn ei aur yn Glasgow.[[cite:f5a-gov-gthomas]]",
+        "Gwisgodd meibion enwog Bancyfelin goch Cymru, a gwnaeth Geraint yr un modd, flynyddoedd cyn y crys melyn. Reidiodd y Tour of Britain gyntaf yn 2005, yn hyfforddai ifanc gyda Thîm Wiesenhof.[[cite:f5a-cn-gthomas-farewell]] Flwyddyn yn ddiweddarach, yng Ngemau’r Gymanwlad ym Melbourne yn 2006, enillodd fedal efydd i Gymru yn y ras bwyntiau ar y trac, wyth mlynedd cyn ei aur yn Glasgow.[[cite:g18-oly-gthomas,f5a-gov-gthomas]]",
         "Y trac oedd ei gartref cyntaf o hyd. Gyda sgwad ras ymlid tîm Prydain enillodd aur Olympaidd yn Beijing ac eto yn Llundain, lle y gosodasant record byd newydd, a bu’n bencampwr byd y ras ymlid tîm dair gwaith. Fe’i gwnaed yn MBE yn 2009.[[cite:f5a-gov-gthomas]]",
         "## Dal ati",
         "Roedd y ffordd yn gofyn am fath gwahanol o nerth, a dangosodd Geraint hynny. Pan reidiodd ei Tour de France cyntaf yn 2007, ef oedd y reidiwr ieuengaf yn y ras.[[cite:f5a-gov-gthomas]] Yng nghamau cynnar Tour 2013 torrodd ei belfis mewn damwain, ac eto aeth yn ei flaen, ddydd ar ôl dydd, yr holl ffordd i Baris.[[cite:f5a-gov-gthomas]] Mae Taith Fawr yn para tair wythnos, gyda chymalau mynydd a all dorri reidwyr iach a heini, a dyddiau hir mewn gwynt a glaw, a reidiodd bob un o’r dyddiau hynny â phelfis wedi torri, heb gwyno.",

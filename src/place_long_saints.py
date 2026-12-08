@@ -109,7 +109,7 @@ CITES["lp-enlli-cy"] = src("Wicipedia", "Wicipedia", "Ynys Enlli", "Welsh Wikipe
                           url="https://cy.wikipedia.org/wiki/Ynys_Enlli", lang="cy")
 LONG["enlli"] = dict(
     en=[
-        "Ynys Enlli, Bardsey, lies across the Swnt off the tip of Llŷn. It is the island of twenty thousand saints, where Cadfan founded his monastery and where, for centuries, the people of Wales came on pilgrimage.[[cite:g79-enlli-trust2008,g62-lbs-cadfan,g23-lewis-aberdaron]]",
+        "Ynys Enlli lies across the Swnt off the tip of Llŷn. It is the island of twenty thousand saints, where Cadfan founded his monastery and where, for centuries, the people of Wales came on pilgrimage.[[cite:g79-enlli-trust2008,g62-lbs-cadfan,g23-lewis-aberdaron]]",
         "|| Size | 190 hectares, 3.5 miles from Aberdaron[[cite:g79-heneb-bardsey]]",
         "|| Founded | By Cadfan, with Einion, king of Llŷn[[cite:g62-lbs-cadfan,ps-cadfan]]",
         "|| Saints buried | Twenty thousand, Welsh tradition holds[[cite:g62-lbs-cadfan,g79-heneb-bardsey]]",

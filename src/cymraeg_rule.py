@@ -54,14 +54,14 @@ RULES = [   # (name, pattern, replacement); order matters
     ("menu", re.compile(r"^(?:The )?Welsh language$"), "The Cymraeg Language"),
     ("label", re.compile(r"^Welsh$"), "Cymraeg"),
     ("(Welsh ‘", re.compile(r"(?<=\()((?:Old |Middle )?)Welsh(?=\s*$)"), r"\1Cymraeg"),
-    ("the Welsh language", re.compile(r"\b[Tt]he Welsh language\b(?!-)"), "Cymraeg"),
+    ("the Welsh language", re.compile(r"\b[Tt]he Welsh language\b(?!-)(?! (?:brief|movement|scheme|standards|commissioner|board|act|policy|portfolio|strategy|society|campaign|press)\b)"), "Cymraeg"),
     ("Welsh language", re.compile(r"\b(of|for|in|and|our|its|their|his|her|my|your|own|to|with|on|about|into|everyday|living|celebrate|strengthen|promote|promoting|protect|save|use|healthy|modern|spoken|written|literary|beautiful|ancient|old) Welsh language\b(?!-)(?! [a-z]+ing\b)"), r"\1 Cymraeg"),
     # "Cymraeg-language", "Cymraeg-medium" are not English (outside review, 25 Nov 2026): Cymraeg is a noun, so it stands
     # before the noun on its own ("a Cymraeg poet", "Cymraeg television") or the phrase says "in Cymraeg".
     ("Welsh-language", re.compile(r"\b[Ww]elsh[- ]language(?= [a-z])"), "Cymraeg"),
     ("Welsh-language (end)", re.compile(r"\b[Ww]elsh-language\b"), "in Cymraeg"),
     ("Welsh-speaking", re.compile(r"\b(non-)?Welsh([- ])(speaking|speakers?)\b"), lambda m: (m.group(1) or "") + "Cymraeg" + (m.group(2) if m.group(3) == "speaking" else " ") + m.group(3)),
-    ("Welsh-medium education", re.compile(r"\bWelsh-medium (education|teaching|learning|instruction)\b"), r"\1 in Cymraeg"),
+    ("Welsh-medium education", re.compile(r"\b(?:([Aa]) )?Welsh-medium (education|teaching|learning|instruction)\b"), lambda m: (m.group(1) + "n " if m.group(1) else "") + m.group(2) + " in Cymraeg"),
     ("Welsh-medium", re.compile(r"\b([Ww])elsh-medium\b"), "Cymraeg"),
     ("Learn Welsh", re.compile(r"\bLearn Welsh\b"), "Learn Cymraeg"),
     ("Welsh-English", re.compile(r"\bWelsh-English(?= (?:dictionary|dictionaries|glossary|word|words|vocabulary|translation))"), "Cymraeg-English"),

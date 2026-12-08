@@ -784,7 +784,7 @@ ADD["trail:sport"] = dict(
         "March 1913, one of eight children, and he left school young to work in the mines. He learned his trade in the "
         "boxing booths of south Wales, fighting four or five times a day against all comers. It was his friend Joby Churchill, a former miner, who first sent him to Joe Gess’s booth at Tylorstown. On 22 July 1933 he became Welsh "
         "light heavyweight champion at Tonypandy. He went on to win the Welsh heavyweight title in 1936 and the British title "
-        "against Ben Foord in May 1937, and then beat the former world champion Max Baer.[[cite:f3c-rct-farr]]",
+        "against Ben Foord in March 1937, and then beat the former world champion Max Baer.[[cite:f3c-rct-farr]]",
         "On 30 August 1937 he fought Joe Louis for the heavyweight championship of the world at Yankee Stadium, before "
         "36,000 people, and thousands in the Rhondda stayed up to hear it on the radio at three in the morning. Farr took "
         "the champion the full fifteen rounds and lost only on points, and Louis later called him the toughest fighter he "
@@ -818,7 +818,7 @@ ADD["trail:sport"] = dict(
         "12 Mawrth 1913, un o wyth o blant, a gadawodd yr ysgol yn ifanc i weithio yn y pyllau. Dysgodd ei grefft yn y bythod "
         "bocsio yn y de, yn ymladd bedair neu bum gwaith y dydd yn erbyn pawb a ddôi. Ei gyfaill Joby Churchill, cyn-löwr, a’i hanfonodd gyntaf i fwth Joe Gess yn Tylorstown. Ar 22 Gorffennaf 1933 daeth yn bencampwr "
         "pwysau godrwm ysgafn Cymru yn Nhonypandy. Aeth ymlaen i ennill teitl pwysau trwm Cymru yn 1936 a theitl Prydain yn "
-        "erbyn Ben Foord ym Mai 1937, ac yna curo cyn-bencampwr y byd, Max Baer.[[cite:f3c-rct-farr]]",
+        "erbyn Ben Foord ym mis Mawrth 1937, ac yna curo cyn-bencampwr y byd, Max Baer.[[cite:f3c-rct-farr]]",
         "Ar 30 Awst 1937 ymladdodd Joe Louis am bencampwriaeth pwysau trwm y byd yn Stadiwm Yankee, o flaen 36,000 o bobl, ac "
         "arhosodd miloedd yn y Rhondda ar eu traed i wrando arni ar y radio am dri o’r gloch y bore. Aeth Farr y pymtheg "
         "rownd lawn gyda’r pencampwr a cholli ar bwyntiau yn unig, a dywedodd Louis wedyn mai ef oedd yr ymladdwr caletaf a "

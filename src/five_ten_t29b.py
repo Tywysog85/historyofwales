@@ -246,7 +246,7 @@ ADD["battle:korea1951"] = dict(
         "## The Welch at Cardiff Castle",
         "The regiment itself lives on in the soldiers of Wales today and in the museum that keeps its story. Firing Line, at Cardiff Castle, is run jointly by 1st The Queen’s Dragoon Guards and The Royal Welsh, and it sets out to celebrate the Welsh soldier over three hundred years.[[cite:t29b-firingline]]",
         "The Korean War has its place there. In July 2021 the museum held a talk on ‘The Welch in Korea’, given by Brigadier Huw Lloyd-Jones, so that a new generation could hear how the battalion served in the hills of Korea seventy years before.[[cite:t29b-firingline]]",
-        "From the memorial at Maindy Barracks to the soldier in Carmarthen and the slate beneath the statue in London, Wales has kept faith with the young men who went so far from home. They went to a country few of them could have found on a map, they held the line through two hard winters, and they came home to a Wales that is still proud of them.",
+        "From the memorial at Maindy Barracks to the soldier in Carmarthen and the slate beneath the statue in London, Wales has kept faith with the young men who went so far from home. They went to a country few of them could have found on a map, they held the line through a hard winter and a long summer, and they came home to a Wales that is still proud of them.",
     ],
     cy=[
         "## Hen Gatrawd o Dde Cymru",
@@ -274,7 +274,7 @@ ADD["battle:korea1951"] = dict(
         "## Y Welch yng Nghastell Caerdydd",
         "Mae’r gatrawd ei hun yn byw ymlaen ym milwyr Cymru heddiw ac yn yr amgueddfa sy’n cadw’i stori. Cynhelir Firing Line, yng Nghastell Caerdydd, ar y cyd gan 1st The Queen’s Dragoon Guards a’r Cymry Brenhinol, a’i nod yw dathlu’r milwr Cymreig dros dri chan mlynedd.[[cite:t29b-firingline]]",
         "Mae lle i Ryfel Corea yno. Ym mis Gorffennaf 2021 cynhaliodd yr amgueddfa sgwrs ar ‘The Welch in Korea’, gan y Brigadydd Huw Lloyd-Jones, er mwyn i genhedlaeth newydd glywed sut y gwasanaethodd y bataliwn ym mryniau Corea saith deg mlynedd ynghynt.[[cite:t29b-firingline]]",
-        "O’r gofeb ym Marics Maindy i’r milwr yng Nghaerfyrddin a’r llechen dan y cerflun yn Llundain, mae Cymru wedi cadw’r ffydd gyda’r dynion ifanc a aeth mor bell o gartref. Aethant i wlad na allai llawer ohonynt fod wedi’i chanfod ar fap, daliasant y llinell drwy ddau aeaf caled, a daethant adref i Gymru sy’n dal yn falch ohonynt.",
+        "O’r gofeb ym Marics Maindy i’r milwr yng Nghaerfyrddin a’r llechen dan y cerflun yn Llundain, mae Cymru wedi cadw’r ffydd gyda’r dynion ifanc a aeth mor bell o gartref. Aethant i wlad na allai llawer ohonynt fod wedi’i chanfod ar fap, daliasant y llinell drwy aeaf caled a haf hir, a daethant adref i Gymru sy’n dal yn falch ohonynt.",
     ],
 )
 

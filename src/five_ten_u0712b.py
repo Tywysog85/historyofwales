@@ -245,7 +245,7 @@ _c("u0712b-gg-tyres", ("Grace’s Guide", "Grace’s Guide"), "Stepney Spare Mot
    ("The company was registered on 25 November 1906; adverts for the Stepney Spare Motor Wheel run from March 1907 to November 1922, among them one in French in December 1911 and "
     "a run through the war years 1915 and 1916; an advert for the flange wheel in April 1913; Stepney Tyres, ‘of Stepney Works, "
     "Llanelly and Walthamstow’, car tyres, previously Stepney Spare Motor Wheel Ltd, with adverts of 1923, 1926 and 1927.",
-    "Cofrestrwyd y cwmni ar 25 Tachwedd 1906; mae hysbysebion yr Stepney Spare Motor Wheel yn rhedeg o Fawrth 1907 hyd Dachwedd 1922, yn eu plith un yn Ffrangeg ym "
+    "Cofrestrwyd y cwmni ar 25 Tachwedd 1906; mae hysbysebion y Stepney Spare Motor Wheel yn rhedeg o Fawrth 1907 hyd Dachwedd 1922, yn eu plith un yn Ffrangeg ym "
     "Mhragfyr 1911 a chyfres trwy flynyddoedd rhyfel 1915 a 1916; hysbyseb i’r olwyn fflans yn Ebrill 1913; Stepney Tyres, ‘of "
     "Stepney Works, Llanelly and Walthamstow’, teiars ceir, Stepney Spare Motor Wheel Ltd gynt, â hysbysebion o 1923, 1926 a 1927."),
    "https://www.gracesguide.co.uk/Stepney_Tyres")
