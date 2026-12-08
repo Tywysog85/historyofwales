@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Six New Lives and Three Anglesey Monuments", "Chwe Bywyd Newydd a Thair Heneb ym Môn",
+     "A. G. Edwards, first Archbishop of Wales; the sculptor Sir William Goscombe John; Sir Walford Davies; Arthur Machen of Caerleon; Caradoc Evans of Rhydlewis; and the poet Edward Thomas, with Caer Lêb, Castell Bryn Gwyn and the Tŷ Mawr standing stone.",
+     "A. G. Edwards, Archesgob cyntaf Cymru; y cerflunydd Syr William Goscombe John; Syr Walford Davies; Arthur Machen o Gaerllion; Caradoc Evans o Rydlewis; a'r bardd Edward Thomas, gyda Chaer Lêb, Castell Bryn Gwyn a Maen Hir Tŷ Mawr.",
+     "person-goscombe-john.html"),
     ("2026-12-08", "The Newport Ship, the Langstone Treasure, the Chariot of the Demetae and Caerau Hillfort", "Llong Casnewydd, Trysor Langstone, Cerbyd y Demetae a Bryngaer Caerau",
      "Four new long reads in English and Cymraeg on great finds of the last twenty years: the fifteenth-century ship found in the mud of the Usk at Newport, the bowls, wine-strainer and tankard the Silures laid in the peat at Langstone, the first chariot burial found in Wales, in south Pembrokeshire, and the hillfort of Caerau above Ely in Cardiff, older than Stonehenge; with new sections on the Llangoed gold coins, the Cathole reindeer, the Trawsfynydd tankard, the Tal-y-llyn hoard, Roman Caerleon's river port, the Caldicot boat, Banc Du on Preseli and the Abermagwr villa.",
      "Pedair erthygl hir newydd yn Saesneg a Chymraeg am ddarganfyddiadau mawr yr ugain mlynedd diwethaf: y llong o’r bymthegfed ganrif a gafwyd yn llaid Wysg yng Nghasnewydd, y dysglau, yr hidlydd gwin a’r tancard a osododd y Silwriaid yn y mawn yn Langstone, y gladdedigaeth gerbyd gyntaf a gafwyd yng Nghymru, yn ne Sir Benfro, a bryngaer Caerau uwchben Trelái yng Nghaerdydd, sy’n hŷn na Chôr y Cewri; gydag adrannau newydd ar ddarnau aur Llangoed, carw Cathole, tancard Trawsfynydd, celc Tal-y-llyn, porthladd afon Caerllion Rufeinig, cwch Caldicot, Banc Du ar y Preselau a fila Abermagwr.",
