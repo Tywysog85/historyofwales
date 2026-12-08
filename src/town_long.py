@@ -11,8 +11,9 @@ takes the picture of a historic place in or beside the town. ALSO["town-<slug>"]
 The text of each region is in its own file: town_long_north.py, town_long_mid.py, town_long_south.py.
 """
 LONG, PEOPLE, PICS, ALSO = {}, {}, {}, {}
+FIGS = {}   # ready-made picture boxes a town page may place with "!! key" (src/town_brynamman.py)
 
-for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_north", "village_long_mid", "village_long_south"):
+for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_north", "village_long_mid", "village_long_south", "town_brynamman"):
     try:
         _mod = __import__(_m)
     except ModuleNotFoundError:
@@ -27,7 +28,7 @@ for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_
 # LONG entries with rich=True in the long-read format (## headings, || facts, [[cite:key]]) and their own CITES. They
 # replace the short story of the same town.
 CITES = {}
-for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_north", "village_rich_mid", "village_rich_south"):
+for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_north", "village_rich_mid", "village_rich_south", "town_brynamman"):
     try:
         _mod = __import__(_m)
     except ModuleNotFoundError as _err:
@@ -41,6 +42,7 @@ for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_
     for _k, _v in getattr(_mod, "CITES", {}).items():
         assert _k not in CITES, f"{_m}: source key {_k} used twice"
         CITES[_k] = _v
+    FIGS.update(getattr(_mod, "FIGS", {}))
 
 # three-minute top-ups (Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"): town_more_3min*.py
 # hold ADD["town-<slug>"] = dict(en=[...], cy=[...]) in the long-read format, added to the end of that town's story.

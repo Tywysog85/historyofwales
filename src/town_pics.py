@@ -743,4 +743,6 @@ EXTRA.update({
         'Trellech from the air', 'Tryleg o’r awyr'),
     'LLanthony Priory basking in the sun - geograph.org.uk - 33497.jpg': ('Neil Booth', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
         'Llanthony Priory', 'Priordy Llanddewi Nant Hodni'),
+    'Gibea Chapel, Brynamman - geograph.org.uk - 898277.jpg': ('Darren W Rees', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
+        'Gibea, the chapel of the Independents in Upper Brynamman', 'Gibea, capel yr Annibynwyr ym Mrynaman Uchaf'),
 })
