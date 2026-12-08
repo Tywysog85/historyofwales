@@ -135,10 +135,10 @@ LONG = {
 
  # ---------- Cardiff ----------
  "town-cardiff": dict(era="today", en=[
-    "Under the castle lie the walls of the Roman fort, and the Norman keep stands on its mound inside. Llywelyn Bren, who rose for the Welsh of Glamorgan in 1316, met his end here in 1318 and is remembered as a hero.",
+    "Under the castle lie the walls of the Roman fort, and the Norman keep stands on its mound inside. Llywelyn Bren, who rose for the Welsh of Glamorgan in 1316, met his end here in 1317 and is remembered as a hero.",
     "The Marquesses of Bute built the docks from 1839, and at the Coal Exchange the first business deal worth a million pounds was struck in the early 1900s. The city is now the home of the Senedd, the National Museum and the national stadium.",
  ], cy=[
-    "O dan y castell gorwedd muriau’r gaer Rufeinig, a saif y gorthwr Normanaidd ar ei domen y tu mewn. Daeth diwedd Llywelyn Bren, a gododd dros Gymry Morgannwg yn 1316, yma yn 1318, a chofir amdano fel arwr.",
+    "O dan y castell gorwedd muriau’r gaer Rufeinig, a saif y gorthwr Normanaidd ar ei domen y tu mewn. Daeth diwedd Llywelyn Bren, a gododd dros Gymry Morgannwg yn 1316, yma yn 1317, a chofir amdano fel arwr.",
     "Adeiladodd Ardalyddion Bute y dociau o 1839 ymlaen, ac yn y Gyfnewidfa Lo y tarwyd y fargen fusnes gyntaf gwerth miliwn o bunnoedd ar ddechrau’r 1900au. Mae’r ddinas bellach yn gartref i’r Senedd, yr Amgueddfa Genedlaethol a’r stadiwm cenedlaethol.",
  ]),
  "town-llandaff": dict(era="saints", en=[

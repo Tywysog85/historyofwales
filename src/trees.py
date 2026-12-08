@@ -74,7 +74,7 @@ GWYNEDD = T("Merfyn Frych", "d. 844", ("King of Gwynedd", "Brenin Gwynedd"),
             T("Gwladus Ddu", "d. 1251", note=("‘The Dark’. Married Ralph Mortimer, a lord of the March. Through her the blood of Llywelyn Fawr ran on to Edward IV and to Elizabeth of York, the queen of Harri Tudur.",
                                                "‘Y Ddu’. Priododd Ralph Mortimer, arglwydd yn y Mers. Drwyddi hi rhedodd gwaed Llywelyn Fawr ymlaen at Edward IV ac at Elisabeth o Efrog, brenhines Harri Tudur."),
               id="gwladus-ddu", goto=("bosworth", "The road to Bosworth", "Y ffordd i Bosworth")),
-            T("Dafydd ap Llywelyn", "c. 1212–1246", ("Prince of Wales", "Tywysog Cymru"),
+            T("Dafydd ap Llywelyn", "c. 1208–1246", ("Prince of Wales", "Tywysog Cymru"),
               ("Son of Siwan. In 1244 he made Prince of Wales his formal title.", "Mab Siwan. Yn 1244 gwnaeth Tywysog Cymru yn deitl ffurfiol iddo."), crown=True),
             T("Gruffudd ap Llywelyn Fawr", "c. 1198–1244", note=("Llywelyn’s elder son. He married Senana, and their sons carried the fight for Wales on.",
                                                                "Mab hynaf Llywelyn. Priododd Senana, a pharhaodd eu meibion y frwydr dros Gymru."), id="gruffudd-ap-llywelyn-fawr", kids=[
