@@ -1385,3 +1385,19 @@ T29 = {"event-the-mold-gold-cape.html": "The Mold Gold Cape: Bronze Age Treasure
        "person-ceiriog.html": "Ceiriog (John Ceiriog Hughes): The Poet of the Songs of Wales",
        "town-swansea.html": "Swansea (Abertawe) History: Copperopolis, Castle and Name"}
 T.update(T29)
+
+# 8 Dec evening: landing and AI-read pages with plain or "· History of Wales" titles
+T30 = {"battle-maes-garmon.html": "Maes Garmon, AD 429: The Alleluia Victory near Mold",
+       "event-the-treachery-of-the-blue-books.html": "The Treachery of the Blue Books, 1847: Wales on Trial",
+       "event-victory-at-bosworth.html": "Victory at Bosworth, 1485: Henry Tudor and the Welsh Who Won",
+       "person-julien-macdonald.html": "Julien Macdonald: Merthyr Fashion Designer Who Led Givenchy",
+       "person-walford-davies.html": "Sir Walford Davies: Music Director to the University of Wales",
+       "person-cynan-meiriadog.html": "Cynan Meiriadog: The Briton Who Founded Brittany",
+       "person-dafydd-ap-gwilym.html": "Dafydd ap Gwilym: Life of the Great Poet of Love and Nature",
+       "text-preiddeu-annwfn.html": "Preiddeu Annwfn: Arthur’s Voyage to the Otherworld",
+       "text-marwnad-uthr-pendragon.html": "Marwnad Uthr Pendragon: The Death-Song of Arthur’s Father",
+       "text-gofyn-march.html": "Tudur Aled’s Poem Asking for a Horse: A Welsh Gift Poem",
+       "place-bersham-ironworks.html": "Bersham Ironworks: John Wilkinson’s Cannon Works near Wrexham",
+       "place-caer-leb-romano-british-farm.html": "Caer Lêb, Anglesey: A Romano-British Farm near Brynsiencyn",
+       "place-castell-deudraeth.html": "Castell Deudraeth: The Castle of Cynan’s Sons, Seen in 1188"}
+T.update(T30)
