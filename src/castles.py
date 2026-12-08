@@ -110,7 +110,8 @@ add("Q20592688", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth
     ["place-castell-prysor.html", "place-gwynedd-commote-courts.html", "place-tomenymur.html"])
 add("Q13126895", "welsh", "Uchdryd ab Edwin, lord of Meirionnydd", "Uchdryd ab Edwin, arglwydd Meirionnydd", "1116",
     "The Welsh chronicle, Brut y Tywysogion, records Uchdryd building this castle in Cymer above the Mawddach.",
-    "Mae’r cronicl Cymraeg, Brut y Tywysogion, yn cofnodi Uchdryd yn codi’r castell hwn yng Nghymer uwchben afon Mawddach.")
+    "Mae’r cronicl Cymraeg, Brut y Tywysogion, yn cofnodi Uchdryd yn codi’r castell hwn yng Nghymer uwchben afon Mawddach.",
+    ["place-cymer-castle.html", "place-cymer.html"])
 add("Q13126897", "welsh", "Cadwaladr ap Gruffudd, son of Gruffudd ap Cynan", "Cadwaladr ap Gruffudd, mab Gruffudd ap Cynan", "1147",
     "Brut y Tywysogion records Cadwaladr building a castle at Cynfael in 1147, guarding the coast below Tywyn.",
     "Mae Brut y Tywysogion yn cofnodi Cadwaladr yn codi castell yng Nghynfael yn 1147, i warchod yr arfordir islaw Tywyn.",
@@ -615,7 +616,6 @@ add("Q4980826", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
 add("Q20584874", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "Guards the Conwy crossing at Tal-y-cafn.", "Yn gwarchod croesfan afon Conwy yn Nhal-y-cafn.",
     ["place-bryn-castell.html", "event-revenge-for-rhodri.html"])
-add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
 add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "",
     ["place-amroth-castle.html", "battle-tenby-taken-by-night.html"])
 add("Q17743787", "later", "The Cardigan Poor Law Union", "Undeb Deddf y Tlodion Aberteifi", "1839–40",
@@ -650,6 +650,30 @@ add("Q20589985", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named for Blaidd, lord of the district.",
     "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd ar ôl Blaidd, arglwydd yr ardal.",
     ["place-castell-y-blaidd.html", "place-cwmhir.html", "place-cefnllys-castle.html"])
+add("Q5189920", "welsh", "Probably Cadwallon ap Madog, lord of Maelienydd", "Cadwallon ap Madog, arglwydd Maelienydd, yn ôl pob tebyg", "12th century",
+    "A castle of the Welsh lords of Maelienydd on a high spur west of New Radnor, named by Gerald of Wales in 1188.",
+    "Castell arglwyddi Cymreig Maelienydd ar grib uchel i’r gorllewin o Faesyfed Newydd, a enwyd gan Gerallt Gymro yn 1188.",
+    ["place-crug-eryr-castle.html"])
+add("Q5050203", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A small mound-and-bailey castle beside a stream in the parish of Old Radnor, in the Walton basin east of New Radnor.",
+    "Castell mwnt a beili bach wrth nant ym mhlwyf Pencraig, ym masn Walton i’r dwyrain o Faesyfed Newydd.",
+    ["place-castle-nimble.html"])
+add("Q20592636", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A steep castle mound of river boulders in the Tarell valley just west of Brecon, its moat still holding water.",
+    "Twmpath castell serth o glogfeini afon yn nyffryn Tarell ychydig i’r gorllewin o Aberhonddu, a dŵr yn ei ffos o hyd.",
+    ["place-cilwhybert-motte.html"])
+add("Q5184517", "later", "The priory of Haverfordwest, then the Barlows", "Priordy Hwlffordd, yna’r Barlowiaid", "13th–16th century",
+    "A fortified manor with four round corner towers at the head of the tidal Cresswell river, later a Barlow mansion.",
+    "Maenor gaerog â phedwar tŵr crwn ar y corneli ym mhen llanw afon Cresswell, plasty’r Barlowiaid wedyn.",
+    ["place-cresswell-castle.html"])
+add("Q2969104", "later", "The de Vale family; later a mansion", "Teulu de Vale; plasty wedyn", "12th century and later",
+    "The de Vales’ castle by Milford Haven, now part of a later mansion; Henry Tudor landed at Dale in 1485.",
+    "Castell y de Valeiaid ger Aberdaugleddau, yn rhan o blasty diweddarach bellach; glaniodd Harri Tudur yn Dale yn 1485.",
+    ["place-dale-castle.html", "place-dale.html"])
+add("Q5278057", "welsh", "Burned in 1136; rebuilt by Gruffudd ap Rhys, completed by Maelgwn ap Rhys", "Llosgwyd yn 1136; ailgodwyd gan Ruffudd ap Rhys, a’i orffen gan Faelgwn ap Rhys", "before 1136; by 1199, completed 1203",
+    "A castle on a ridge above the Arth, burned by Owain and Cadwaladr in 1136 and held by the sons of the Lord Rhys.",
+    "Castell ar grib uwchben afon Arth, a losgwyd gan Owain a Chadwaladr yn 1136 ac a ddaliwyd gan feibion yr Arglwydd Rhys.",
+    ["place-dinerth-castle.html"])
 
 
 # Photos from Wikimedia Commons: Wikidata id -> (file name, photographer or source, licence)
