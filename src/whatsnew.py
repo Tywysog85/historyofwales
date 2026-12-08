@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Twenty-One More Castles, from Deudraeth to Dinerth", "Un ar Hugain o Gestyll Eraill, o Ddeudraeth i Ddinerth",
+     "Five-minute reads in English and Cymraeg: Castell Deudraeth that Gerald saw in 1188, Castell Gwallter burned by the sons of Gruffudd ap Cynan, Castell Gronw of Goronwy ab Ednyfed, Castell Prysor in Ardudwy, Llywelyn’s Castell Du on the Usk, Castell Meurig and Castell Pencader, Dinerth of the sons of the Lord Rhys, Dale and Cresswell in Pembrokeshire and more.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell Deudraeth a welodd Gerallt yn 1188, Castell Gwallter a losgwyd gan feibion Gruffudd ap Cynan, Castell Gronw Goronwy ab Ednyfed, Castell Prysor yn Ardudwy, Castell Du Llywelyn ar Wysg, Castell Meurig a Chastell Pencader, Dinerth meibion yr Arglwydd Rhys, Dale a Cresswell yn Sir Benfro a mwy.",
+     "place-castell-gwallter.html"),
     ("2026-12-08", "Artorius Rex Discovered: the Courts of Cerniw, the Throne after Arthur and the Royal Graves of Glamorgan", "Darganfod Artorius Rex: Llysoedd Cerniw, yr Orsedd wedi Arthur a Beddau Brenhinol Morgannwg",
      "Four new long reads in English and Cymraeg from Artorius Rex Discovered by Baram Blackett and Alan Wilson: the book itself, King Arthur’s courts in Glamorgan, the struggle for the throne after him, and where the other kings of Glamorgan lie; with Gildas, Aneirin, Medrawd, Morgan Mwynfawr, Mount Badon and Caerleon grown into full reads.",
      "Pedair erthygl hir newydd yn Saesneg a Chymraeg o Artorius Rex Discovered gan Baram Blackett ac Alan Wilson: y llyfr ei hun, llysoedd y Brenin Arthur ym Morgannwg, yr ymryson am yr orsedd ar ei ôl, a lle gorwedd brenhinoedd eraill Morgannwg; gyda Gildas, Aneirin, Medrawd, Morgan Mwynfawr, Mynydd Baddon a Chaerllion wedi tyfu’n ddarlleniadau llawn.",
@@ -2523,6 +2527,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-castell-gwallter.html": ['places/castell-deudraeth', 'places/castell-du-sennybridge', 'places/castell-glas', 'places/castell-gronw', 'places/castell-gwallter', 'places/castell-llanddeiniolen', 'places/castell-llwyn-bedw', 'places/castell-meurig', 'places/castell-nant-y-garan', 'places/castell-nonni', 'places/castell-pencader', 'places/castell-pistog', 'places/castell-prysor', 'places/castell-y-blaidd', 'places/castle-nimble', 'places/cilwhybert-motte', 'places/cresswell-castle', 'places/crug-eryr-castle', 'places/cymer-castle', 'places/dale-castle', 'places/dinerth-castle'],
     "story-discovery-of-the-ark-of-the-covenant.html": ['long-reads/discovery-of-the-ark-of-the-covenant', 'long-reads/ark-of-the-covenant-in-wales', 'long-reads/temples-laid-out-by-the-stars', 'long-reads/four-branches-read-anew', 'long-reads/arthur-and-the-gilgamesh-epic', 'mabinogion/pwyll', 'mabinogion/manawydan', 'mabinogion/culhwch', 'mabinogion/macsen', 'mabinogion/owain', 'mabinogion/geraint', 'mabinogion/peredur', 'mabinogion/rhonabwy'],
     "story-artorius-rex-discovered.html": ['long-reads/artorius-rex-discovered', 'long-reads/cerniw-courts-of-arthur', 'long-reads/struggle-for-the-throne-after-arthur', 'long-reads/royal-graves-of-glamorgan', 'people/gildas', 'people/aneirin', 'people/medrawd', 'people/morgan-mwynfawr', 'battles/mount-badon-mynydd-baddon', 'places/caerleon'],
     '2026-12-05|person-john-williams-ab-ithel.html': ['people/john-williams-ab-ithel', 'people/w-llewelyn-williams'],

@@ -106,10 +106,12 @@ add("Q5043840", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth"
     ["place-carndochan-castle.html"])
 add("Q20592688", "welsh", "The princes of Gwynedd, probably Llywelyn ab Iorwerth", "Tywysogion Gwynedd, Llywelyn ab Iorwerth yn ôl pob tebyg", "13th century",
     "A Welsh stone tower on a rocky motte near Trawsfynydd, beside the Roman road through the mountains.",
-    "Tŵr carreg Cymreig ar fwnt creigiog ger Trawsfynydd, wrth ymyl y ffordd Rufeinig drwy’r mynyddoedd.")
+    "Tŵr carreg Cymreig ar fwnt creigiog ger Trawsfynydd, wrth ymyl y ffordd Rufeinig drwy’r mynyddoedd.",
+    ["place-castell-prysor.html", "place-gwynedd-commote-courts.html", "place-tomenymur.html"])
 add("Q13126895", "welsh", "Uchdryd ab Edwin, lord of Meirionnydd", "Uchdryd ab Edwin, arglwydd Meirionnydd", "1116",
     "The Welsh chronicle, Brut y Tywysogion, records Uchdryd building this castle in Cymer above the Mawddach.",
-    "Mae’r cronicl Cymraeg, Brut y Tywysogion, yn cofnodi Uchdryd yn codi’r castell hwn yng Nghymer uwchben afon Mawddach.")
+    "Mae’r cronicl Cymraeg, Brut y Tywysogion, yn cofnodi Uchdryd yn codi’r castell hwn yng Nghymer uwchben afon Mawddach.",
+    ["place-cymer-castle.html", "place-cymer.html"])
 add("Q13126897", "welsh", "Cadwaladr ap Gruffudd, son of Gruffudd ap Cynan", "Cadwaladr ap Gruffudd, mab Gruffudd ap Cynan", "1147",
     "Brut y Tywysogion records Cadwaladr building a castle at Cynfael in 1147, guarding the coast below Tywyn.",
     "Mae Brut y Tywysogion yn cofnodi Cadwaladr yn codi castell yng Nghynfael yn 1147, i warchod yr arfordir islaw Tywyn.",
@@ -121,7 +123,7 @@ add("Q26722409", "welsh", "The sons of Owain Gwynedd", "Meibion Owain Gwynedd", 
 add("Q13126896", "welsh", "The sons of Cynan ab Owain Gwynedd", "Meibion Cynan ab Owain Gwynedd", "by 1188",
     "Gerallt Gymro named a castle of Deudraeth belonging to the sons of Cynan. Today’s Castell Deudraeth is a Victorian house, now part of Portmeirion.",
     "Enwodd Gerallt Gymro gastell yn Neudraeth a berthynai i feibion Cynan. Tŷ Fictoraidd yw Castell Deudraeth heddiw, yn rhan o Bortmeirion.",
-    ["person-gerallt-gymro.html"])
+    ["place-castell-deudraeth.html", "person-gerallt-gymro.html"])
 add("Q13130661", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th–13th century",
     "The motte at Abergwyngregyn, beside the royal court where Llywelyn ab Iorwerth and Siwan lived. Siwan died here in 1237.",
     "Y mwnt yn Abergwyngregyn, wrth ymyl y llys brenhinol lle bu Llywelyn ab Iorwerth a Siwan yn byw. Bu farw Siwan yma yn 1237.",
@@ -217,6 +219,10 @@ add("Q5049668", "welsh", "Seisyll ap Dyfnwal, lord of Gwent Uwch Coed", "Seisyll
     "The moated court of Seisyll ap Dyfnwal near Llanofer. Seisyll and his followers were murdered by William de Braose at Abergavenny at Christmas 1175, and Gwent remembered them.",
     "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.",
     ["place-castell-arnallt.html"])
+add("Q5049670", "welsh", "Llywelyn ap Gruffudd (thought)", "Llywelyn ap Gruffudd (yn ôl y farn)", "c. 1262",
+    "Castell Du or Rhyd y Briw, a stone castle where the Senni meets the Usk at Sennybridge.",
+    "Castell Du neu Ryd y Briw, castell carreg lle cyferfydd afon Senni â’r Wysg ym Mhontsenni.",
+    ["place-castell-du-sennybridge.html"])
 add("Q38601344", "welsh", "Edwin, lord of Tegeingl (by tradition)", "Edwin, arglwydd Tegeingl (yn ôl traddodiad)", "11th century",
     "Llys Edwin near Northop: Welsh tradition places the hall of Edwin, lord of Tegeingl, on this site.",
     "Llys Edwin ger Llaneurgain: mae traddodiad Cymru’n gosod neuadd Edwin, arglwydd Tegeingl, ar y safle hwn.")
@@ -500,7 +506,10 @@ add("Q5150338", "norman", "Norman lords of Elfael; repaired by 1144", "Arglwyddi
     "The chief castle of Upper Elfael, burned by the Lord Rhys in 1196 and held by the Cymry under Gwallter ab Einion Clud from 1215.",
     "Prif gastell Elfael Uwch Mynydd, a losgwyd gan yr Arglwydd Rhys yn 1196 ac a ddaliwyd gan y Cymry dan Wallter ab Einion Clud o 1215.",
     ["place-colwyn-castle.html", "battle-radnor.html", "person-yr-arglwydd-rhys.html"])
-add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
+add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110",
+    "The castle of Walter de Bec at Llanfihangel Genau’r Glyn, burned by the sons of Gruffudd ap Cynan in 1136.",
+    "Castell Walter de Bec yn Llanfihangel Genau’r Glyn, a losgwyd gan feibion Gruffudd ap Cynan yn 1136.",
+    ["place-castell-gwallter.html"])
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
     "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
 add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Morgannwg", "12th century",
@@ -585,13 +594,28 @@ add("Q4925839", "norman", "First named in 1195", "Enwir gyntaf yn 1195", "1195",
 add("Q20584311", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A castle mound above the Severn near Llandinam.", "Twmpath castell uwchben Hafren ger Llandinam.",
     ["place-bron-felin-motte.html"])
+add("Q20589828", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A low castle mound at Maesglas, Newport, by the lowest crossing of the Ebbw.",
+    "Twmpath castell isel ym Maesglas, Casnewydd, ger croesfan isaf afon Ebwy.",
+    ["place-castell-glas.html"])
+add("Q20598633", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound where the Dee leaves Llyn Tegid, across the river from Bala.",
+    "Twmpath castell lle mae’r Ddyfrdwy’n gadael Llyn Tegid, yr ochr draw i’r afon i’r Bala.",
+    ["place-castell-gronw.html"])
+add("Q20593656", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A scarped hill of glacial drift in Arfon, perhaps a ringwork, perhaps an older fort.",
+    "Bryn o ddrifft rhewlifol wedi’i naddu yn Arfon, cylchfur efallai, neu gaer hŷn.",
+    ["place-castell-llanddeiniolen.html"])
+add("Q13126906", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A small motte in the marsh at Llanfihangel-ar-Arth, near Pencader.",
+    "Mwnt bychan yn y gors yn Llanfihangel-ar-Arth, ger Pencader.",
+    ["place-castell-llwyn-bedw.html"])
 add("Q4980826", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "On the old boundary between Kerry and Clun.", "Ar yr hen ffin rhwng Ceri a Cholunwy.",
     ["place-bryn-amlwg-castle.html", "battle-ceri.html"])
 add("Q20584874", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "Guards the Conwy crossing at Tal-y-cafn.", "Yn gwarchod croesfan afon Conwy yn Nhal-y-cafn.",
     ["place-bryn-castell.html", "event-revenge-for-rhodri.html"])
-add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "")
 add("Q17742226", "later", "Built as a castle-style house", "Fe’i codwyd fel plasty ar ddull castell", "1790s", "", "",
     ["place-amroth-castle.html", "battle-tenby-taken-by-night.html"])
 add("Q17743787", "later", "The Cardigan Poor Law Union", "Undeb Deddf y Tlodion Aberteifi", "1839–40",
@@ -602,6 +626,54 @@ add("Q13126881", "norman", "The lords of the manor of Aberyscir", "Arglwyddi mae
     "A motte by Aberyscir church, across the Yscir from the Roman fort of Y Gaer; Bernard of Neufmarché gave the manor to Sir Hugh Surdwal.",
     "Mwnt wrth eglwys Aberysgir, dros afon Ysgir o gaer Rufeinig Y Gaer; rhoddodd Bernard de Neufmarché y faenor i Syr Hugh Surdwal.",
     ["place-aberyscir-castle.html", "place-ygaer.html"])
+add("Q20599698", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "by 1203",
+    "The castle mound of Llangadog where the Sawdde meets the Tywi, fought over by the sons of the Lord Rhys in 1203–1208.",
+    "Tomen gastell Llangadog lle mae Sawdde’n cwrdd â Thywi, yr ymladdodd meibion yr Arglwydd Rhys drosti yn 1203–1208.",
+    ["place-castell-meurig.html", "place-dinefwr.html", "person-rhys-gryg.html"])
+add("Q20589812", "norman", "Probably Earl Gilbert", "Iarll Gilbert yn ôl pob tebyg", "1145",
+    "The castle mound in Pencader, taken by the young sons of Gruffudd ap Rhys in 1146; Henry II came here in 1163.",
+    "Y domen gastell ym Mhencader, a gipiwyd gan feibion ifanc Gruffudd ap Rhys yn 1146; daeth Harri II yma yn 1163.",
+    ["place-castell-pencader.html", "town-pencader.html", "battle-pencader.html"])
+add("Q13126916", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A small castle mound on the farm of Maes Nonni in Llanllwni, above the Teifi in Cantref Mawr.",
+    "Tomen gastell fach ar fferm Maes Nonni yn Llanllwni, uwchben Teifi yn y Cantref Mawr.",
+    ["place-castell-nonni.html", "place-castell-pencader.html"])
+add("Q13126914", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A round castle mound in a wet moat near Llanfair Orllwyn, in the Teifi valley of southern Ceredigion.",
+    "Tomen gastell gron mewn ffos wlyb ger Llanfair Orllwyn, yn nyffryn Teifi yn ne Ceredigion.",
+    ["place-castell-nant-y-garan.html", "place-castell-pistog.html", "place-newcastle-emlyn-castle.html"])
+add("Q13126918", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A tall castle mound in its ditch beside the old church of Bangor Teifi in Ceredigion.",
+    "Tomen gastell dal yn ei ffos wrth hen eglwys Bangor Teifi yng Ngheredigion.",
+    ["place-castell-pistog.html", "place-castell-nant-y-garan.html", "place-newcastle-emlyn-castle.html"])
+add("Q20589985", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named for Blaidd, lord of the district.",
+    "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd ar ôl Blaidd, arglwydd yr ardal.",
+    ["place-castell-y-blaidd.html", "place-cwmhir.html", "place-cefnllys-castle.html"])
+add("Q5189920", "welsh", "Probably Cadwallon ap Madog, lord of Maelienydd", "Cadwallon ap Madog, arglwydd Maelienydd, yn ôl pob tebyg", "12th century",
+    "A castle of the Welsh lords of Maelienydd on a high spur west of New Radnor, named by Gerald of Wales in 1188.",
+    "Castell arglwyddi Cymreig Maelienydd ar grib uchel i’r gorllewin o Faesyfed Newydd, a enwyd gan Gerallt Gymro yn 1188.",
+    ["place-crug-eryr-castle.html"])
+add("Q5050203", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A small mound-and-bailey castle beside a stream in the parish of Old Radnor, in the Walton basin east of New Radnor.",
+    "Castell mwnt a beili bach wrth nant ym mhlwyf Pencraig, ym masn Walton i’r dwyrain o Faesyfed Newydd.",
+    ["place-castle-nimble.html"])
+add("Q20592636", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A steep castle mound of river boulders in the Tarell valley just west of Brecon, its moat still holding water.",
+    "Twmpath castell serth o glogfeini afon yn nyffryn Tarell ychydig i’r gorllewin o Aberhonddu, a dŵr yn ei ffos o hyd.",
+    ["place-cilwhybert-motte.html"])
+add("Q5184517", "later", "The priory of Haverfordwest, then the Barlows", "Priordy Hwlffordd, yna’r Barlowiaid", "13th–16th century",
+    "A fortified manor with four round corner towers at the head of the tidal Cresswell river, later a Barlow mansion.",
+    "Maenor gaerog â phedwar tŵr crwn ar y corneli ym mhen llanw afon Cresswell, plasty’r Barlowiaid wedyn.",
+    ["place-cresswell-castle.html"])
+add("Q2969104", "later", "The de Vale family; later a mansion", "Teulu de Vale; plasty wedyn", "12th century and later",
+    "The de Vales’ castle by Milford Haven, now part of a later mansion; Henry Tudor landed at Dale in 1485.",
+    "Castell y de Valeiaid ger Aberdaugleddau, yn rhan o blasty diweddarach bellach; glaniodd Harri Tudur yn Dale yn 1485.",
+    ["place-dale-castle.html", "place-dale.html"])
+add("Q5278057", "welsh", "Burned in 1136; rebuilt by Gruffudd ap Rhys, completed by Maelgwn ap Rhys", "Llosgwyd yn 1136; ailgodwyd gan Ruffudd ap Rhys, a’i orffen gan Faelgwn ap Rhys", "before 1136; by 1199, completed 1203",
+    "A castle on a ridge above the Arth, burned by Owain and Cadwaladr in 1136 and held by the sons of the Lord Rhys.",
+    "Castell ar grib uwchben afon Arth, a losgwyd gan Owain a Chadwaladr yn 1136 ac a ddaliwyd gan feibion yr Arglwydd Rhys.",
+    ["place-dinerth-castle.html"])
 
 
 # Photos from Wikimedia Commons: Wikidata id -> (file name, photographer or source, licence)
