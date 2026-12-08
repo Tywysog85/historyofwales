@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Artorius Rex Discovered: the Courts of Cerniw, the Throne after Arthur and the Royal Graves of Glamorgan", "Darganfod Artorius Rex: Llysoedd Cerniw, yr Orsedd wedi Arthur a Beddau Brenhinol Morgannwg",
+     "Four new long reads in English and Cymraeg from Artorius Rex Discovered by Baram Blackett and Alan Wilson: the book itself, King Arthur’s courts in Glamorgan, the struggle for the throne after him, and where the other kings of Glamorgan lie; with Gildas, Aneirin, Medrawd, Morgan Mwynfawr, Mount Badon and Caerleon grown into full reads.",
+     "Pedair erthygl hir newydd yn Saesneg a Chymraeg o Artorius Rex Discovered gan Baram Blackett ac Alan Wilson: y llyfr ei hun, llysoedd y Brenin Arthur ym Morgannwg, yr ymryson am yr orsedd ar ei ôl, a lle gorwedd brenhinoedd eraill Morgannwg; gyda Gildas, Aneirin, Medrawd, Morgan Mwynfawr, Mynydd Baddon a Chaerllion wedi tyfu’n ddarlleniadau llawn.",
+     "story-artorius-rex-discovered.html"),
+    ("2026-12-08", "The Discovery of the Ark of the Covenant: Wales, the Stars and the Four Branches", "Darganfod Arch y Cyfamod: Cymru, y Sêr a’r Pedair Cainc",
+     "Five new long reads in English and Cymraeg from The Discovery of the Ark of the Covenant by Alan Wilson and Baram Blackett: the book itself, the Ark in Wales, the temples of Glamorgan laid out by the stars, the Four Branches read anew, and Arthur beside the Gilgamesh epic; with Pwyll, Manawydan, Culhwch, Macsen, Owain, Geraint, Peredur and Rhonabwy grown.",
+     "Pum erthygl hir newydd yn Saesneg a Chymraeg o The Discovery of the Ark of the Covenant gan Alan Wilson a Baram Blackett: y llyfr ei hun, yr Arch yng Nghymru, temlau Morgannwg wedi’u gosod gan y sêr, y Pedair Cainc o’r newydd, ac Arthur wrth ochr epig Gilgamesh; gyda Pwyll, Manawydan, Culhwch, Macsen, Owain, Geraint, Peredur a Rhonabwy wedi tyfu.",
+     "story-discovery-of-the-ark-of-the-covenant.html"),
     ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
      "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
      "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",
@@ -2491,6 +2499,8 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-discovery-of-the-ark-of-the-covenant.html": ['long-reads/discovery-of-the-ark-of-the-covenant', 'long-reads/ark-of-the-covenant-in-wales', 'long-reads/temples-laid-out-by-the-stars', 'long-reads/four-branches-read-anew', 'long-reads/arthur-and-the-gilgamesh-epic', 'mabinogion/pwyll', 'mabinogion/manawydan', 'mabinogion/culhwch', 'mabinogion/macsen', 'mabinogion/owain', 'mabinogion/geraint', 'mabinogion/peredur', 'mabinogion/rhonabwy'],
+    "story-artorius-rex-discovered.html": ['long-reads/artorius-rex-discovered', 'long-reads/cerniw-courts-of-arthur', 'long-reads/struggle-for-the-throne-after-arthur', 'long-reads/royal-graves-of-glamorgan', 'people/gildas', 'people/aneirin', 'people/medrawd', 'people/morgan-mwynfawr', 'battles/mount-badon-mynydd-baddon', 'places/caerleon'],
     '2026-12-05|person-john-williams-ab-ithel.html': ['people/john-williams-ab-ithel', 'people/w-llewelyn-williams'],
     '2026-12-05|local-stories.html': ['long-reads/abergwesyn', 'long-reads/llanafan-fawr', 'long-reads/erwood'],
     '2026-12-04|local-stories.html': ['long-reads/epynt-inns', 'long-reads/llanwrtyd-wells', 'long-reads/valleys-to-the-wells'],
