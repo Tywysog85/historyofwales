@@ -33,7 +33,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Arwystl | 1:11689 | 1051 | batch 3 | arwystl |
 | Asaph | 1:11825 | 4222 | page | asa |
 | Bach | 1:12652 | 545 | batch 6 | bach-sant |
-| Baglan Ab Dingad | 1:12727 | 293 | to write | baglan-ab-dingad |
+| Baglan Ab Dingad | 1:12727 | 293 | shared baglan | baglan |
 | Baglan Ab Ithel Hael | 1:12760 | 666 | batch 3 | baglan |
 | Barruc | 1:12879 | 931 | batch 3 | baruc |
 | Bedwas | 1:13007 | 187 | to write | bedwas |
@@ -297,7 +297,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwyddelan | 3:12425 | 323 | batch 11 | gwyddelan |
 | Gwyddfarch | 3:12464 | 888 | batch 3 | gwyddfarch |
 | Gwyddlew | 3:12568 | 185 | to write | gwyddlew |
-| Gwyddloyw | 3:12593 | 290 | to write | gwyddloyw |
+| Gwyddloyw | 3:12593 | 290 | shared glywys-cernyw | glywys-cernyw |
 | Gwyddno | 3:12628 | 1080 | page | gwyddno-garanhir |
 | Gwyddyn | 3:12760 | 381 | batch 8 | gwyddyn |
 | Gwyn | 3:12810 | 1217 | batch 3 | gwyn-sant |
@@ -349,7 +349,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Lucius | 3:20032 | 4803 | page | lleurwg |
 | Ludgvan | 3:20678 | 665 | not Welsh | ludgvan |
 | Lupus | 3:20783 | 550 | not Welsh | lupus |
-| Lythan | 3:20856 | 292 | to write | lythan |
+| Lythan | 3:20856 | 292 | shared bleiddian | bleiddian |
 | Llecheu | 3:20914 | 177 | to write | llecheu |
 | Llechid | 3:20941 | 249 | to write | llechid |
 | Lleuci | 3:20979 | 564 | batch 5 | lleuci |
@@ -500,7 +500,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tridian | 4:14882 | 164 | to write | tridian |
 | Trillo | 4:14911 | 987 | batch 3 | trillo |
 | Trunio | 4:15031 | 251 | to write | trunio |
-| Tryddid | 4:15059 | 287 | to write | tryddid |
+| Tryddid | 4:15059 | 287 | shared illtud | illtud |
 | Tudclyd | 4:15103 | 293 | to write | tudclyd |
 | Tudglid | 4:15145 | 201 | to write | tudglid |
 | Tudhistil | 4:15168 | 265 | to write | tudhistil |
