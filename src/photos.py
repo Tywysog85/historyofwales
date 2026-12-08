@@ -137,6 +137,13 @@ PLACE_PHOTOS.update({
  "ty-newydd-chambered-tomb": ("Tŷ-Newydd Burial Chamber - geograph.org.uk - 4393312.jpg", "Tŷ Newydd chambered tomb near Llanfaelog, its cracked capstone on stone and brick supports", "Beddrod siambr Tŷ Newydd ger Llanfaelog, a’i faen capan hollt ar gynhalwyr carreg a brics", "G Laird, CC BY-SA 2.0"),
 })
 
+# Three Anglesey sites from the Coflein and Cadw records (day 9, 8 December 2026), pictures from _research/day9/pictures.json
+PLACE_PHOTOS.update({
+ "caer-leb-romano-british-farm": ("Caer Leb - geograph.org.uk - 1003789.jpg", "The grassy banks of Caer Lêb, a farm of the Britons near Brynsiencyn", "Cloddiau glaswelltog Caer Lêb, fferm y Brythoniaid ger Brynsiencyn", "Bill Nicholls, CC BY-SA 2.0"),
+ "castell-bryngwyn-prehistoric-enclosure": ("View across Castell Bryn Gwyn 11102009.JPG", "Looking across the great round bank of Castell Bryn Gwyn near Brynsiencyn", "Golwg ar draws clawdd crwn mawr Castell Bryn Gwyn ger Brynsiencyn", "Richard Keatinge, CC BY-SA 3.0"),
+ "ty-mawr-standing-stone": ("Ty Mawr Standing Stone - geograph.org.uk - 7046034.jpg", "The tall, twisting Tŷ Mawr standing stone in the fields on the edge of Holyhead", "Maen hir tal, troellog Tŷ Mawr yn y caeau ar gyrion Caergybi", "Sandy Gerrard, CC BY-SA 2.0"),
+})
+
 # The Druids' Circle, Harold's Stones, Penrhos Feilw and Castell Collen from Coflein and Cadw (day 4, 2 December 2026), pictures from _research/day4/pictures.json
 PLACE_PHOTOS.update({
  "druids-circle-penmaenmawr": ("The Druid's Circle - geograph.org.uk - 5493800.jpg", "The Druids’ Circle, Meini Hirion, on the moor above Penmaenmawr", "Cylch y Derwyddon, Meini Hirion, ar y rhos uwchben Penmaenmawr", "Chris Andrews, CC BY-SA 2.0"),

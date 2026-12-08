@@ -281,6 +281,16 @@ MORE_PLACES = [
  _p("ty-newydd-chambered-tomb", "Tŷ Newydd Chambered Tomb", "Beddrod Siambr Tŷ Newydd", "ancient", 53.236, -4.482, "New Stone Age", "dolmen", "",
     "A tomb of the first farmers near Llanfaelog under a great cracked capstone, used again by the Beaker people, who left pottery and an arrowhead, and marked with prehistoric cup marks.",
     "Beddrod y ffermwyr cyntaf ger Llanfaelog dan faen capan mawr wedi hollti, a ddefnyddiwyd eto gan bobl y Biceri, a adawodd grochenwaith a phen saeth, ac a nodwyd â nodau cwpan cynhanesyddol."),
+    # day 9 (8 December 2026): three Anglesey sites in Cadw's care (src/place_long_ancient_k.py)
+ _p("caer-leb-romano-british-farm", "Caer Lêb", "Caer Lêb", "britons", 53.182, -4.287, "Iron Age to Roman", "fort", "",
+    "A four-sided farm of the Britons near Brynsiencyn, inside two banks with a broad ditch between, on low marshy ground; dug in 1866, it gave up a round house with a paved floor, samian ware and a coin of the emperor Postumus.",
+    "Fferm bedair ochr y Brythoniaid ger Brynsiencyn, y tu mewn i ddau glawdd â ffos lydan rhyngddynt, ar dir isel corsiog; cloddiwyd yn 1866, a chafwyd tŷ crwn â llawr palmantog, llestri samian a darn arian yr ymerawdwr Postumus."),
+ _p("castell-bryngwyn-prehistoric-enclosure", "Castell Bryn Gwyn", "Castell Bryn Gwyn", "ancient", 53.178, -4.298, "New Stone Age to Roman", "fort", "",
+    "A great round bank near Brynsiencyn that began as a henge of the New Stone Age and was rebuilt twice as a defended home of the Britons, still in use when the Romans came in the first century AD.",
+    "Clawdd crwn mawr ger Brynsiencyn a ddechreuodd fel hengor o Oes Newydd y Cerrig ac a ailgodwyd ddwywaith yn gartref amddiffynedig i’r Brythoniaid, yn dal i gael ei ddefnyddio pan ddaeth y Rhufeiniaid yn y ganrif gyntaf OC."),
+ _p("ty-mawr-standing-stone", "Tŷ Mawr Standing Stone", "Maen Hir Tŷ Mawr", "ancient", 53.297, -4.621, "Bronze Age", "stone", "",
+    "A tall Bronze Age standing stone that seems to twist as it rises, alone in the fields on the edge of Holyhead, near the tomb of Trefignath; with the mended stone of Tregwehelydd near the river Alaw.",
+    "Maen hir tal o’r Oes Efydd sydd fel petai’n troi wrth godi, ar ei ben ei hun yn y caeau ar gyrion Caergybi, ger beddrod Trefignath; gyda maen trwsiedig Tregwehelydd ger afon Alaw."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
