@@ -81,7 +81,8 @@ if ((Test-Path $Log) -and (Get-Item $Log).Length -gt 1MB) {
 }
 
 # --- Lock: never two runs at once. A normal run takes 10 to 45 minutes. The lock is left over (stale) when the
-# run that made it is gone, or when it is older than 50 minutes (that run is stuck: stop it). ---
+# run that made it is gone, or when it is older than 45 minutes (that run is stuck: stop it). Ifan, 8 Dec 2026:
+# "make sure that the locks are cleared". ---
 if (Test-Path $Lock) {
     $age = (Get-Date) - (Get-Item $Lock).LastWriteTime
     $owner = $null
@@ -91,7 +92,7 @@ if (Test-Path $Lock) {
         $owner = Get-CimInstance Win32_Process -Filter "ProcessId=$lockPid" -ErrorAction SilentlyContinue |
             Where-Object { $_.Name -like 'powershell*' -or $_.Name -like 'pwsh*' }
     }
-    if ($owner -and $age.TotalMinutes -lt 50) {
+    if ($owner -and $age.TotalMinutes -lt 45) {
         Log "Another run holds the lock (started $([int]$age.TotalMinutes) min ago); exiting."
         Status 'skipped' "Another publish was still running (started $([int]$age.TotalMinutes) min ago)." ''
         exit 0
@@ -118,9 +119,26 @@ try {
         Start-Sleep -Seconds 60
     }
 
+    # A run that dies mid-pull leaves git's own lock and a half-updated copy (8 Dec 2026: the 15:00 run died, leaving
+    # .git\index.lock and 47 half-written files, so the next pull was refused). Clear the lock if no git is running.
+    $gitLock = Join-Path $Repo '.git\index.lock'
+    if ((Test-Path $gitLock) -and -not (Get-Process git -ErrorAction SilentlyContinue)) {
+        Remove-Item $gitLock -Force
+        Log 'Removed a stale git lock (.git\index.lock) left by a run that stopped.'
+    }
+
     $fetch = git fetch origin main 2>&1
     if ($LASTEXITCODE -ne 0) { Log "git fetch failed: $($fetch -join ' | ')"; Status 'failed' 'Could not reach GitHub to get the latest work.' ''; return }
     $remote = (git rev-parse origin/main).Trim()
+
+    # This copy only ever mirrors main (threads work in their own copies under _work). Any changed tracked file is
+    # left over from a stopped update: put the copy back to main and carry on.
+    git checkout -- src/quiz_weeks.json src/added.json src/short_reads_known.txt 2>&1 | Out-Null
+    $dirty = @(git status --porcelain --untracked-files=no 2>$null)
+    if ($dirty.Count -gt 0) {
+        Log "Repairing the PC copy: $($dirty.Count) changed file(s) left over ($((($dirty | Select-Object -First 5) -join '; ').Trim())); resetting to main."
+        git reset --hard origin/main 2>&1 | Out-Null
+    }
     $last   = if (Test-Path $LastFile) { (Get-Content $LastFile -Raw).Trim() } else { '' }
     $today  = Get-Date -Format 'yyyy-MM-dd'
     $doneToday = (Test-Path $DayFile) -and ((Get-Content $DayFile -Raw).Trim() -eq $today)
@@ -134,7 +152,12 @@ try {
     # src/short_reads_known.txt too: the build prunes it and rewrites it with CRLF (23 Nov 2026, 13:14 publish blocked).
     git checkout -- src/quiz_weeks.json src/added.json src/short_reads_known.txt 2>&1 | Out-Null
     $pull = git pull --ff-only origin main 2>&1
-    if ($LASTEXITCODE -ne 0) { Log "git pull refused/failed; not publishing: $($pull -join ' | ')"; Status 'failed' 'The PC copy would not update from GitHub (git pull refused).' $remote; return }
+    if ($LASTEXITCODE -ne 0) {
+        # e.g. new files from a stopped update stand in the way: put the copy straight onto main instead.
+        Log "git pull refused ($((($pull | Select-Object -First 3) -join ' | ').Trim())); repairing: resetting the PC copy to main."
+        git reset --hard origin/main 2>&1 | Out-Null
+        if ($LASTEXITCODE -ne 0 -or (git rev-parse HEAD).Trim() -ne $remote) { Log 'Repair failed; not publishing.'; Status 'failed' 'The PC copy would not update from GitHub, even after a repair.' $remote; return }
+    }
     $head = (git rev-parse HEAD).Trim()
 
     $build = & $Python build.py 2>&1
