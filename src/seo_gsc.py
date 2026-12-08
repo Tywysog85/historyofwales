@@ -1373,3 +1373,15 @@ T28 = {"event-brychans-kingdom.html": "Brychan’s Kingdom, c. AD 450: Brycheini
        "story-radnor-forest-churches.html": "The Churches Round Radnor Forest: St Michael and the Dragon",
        "story-lost-letters.html": "The Lost Letters of Welsh: How the Old Spelling Was Written"}
 T.update(T28)
+# 8 Dec 2026: plain titles on pages in Ifan's visitor and search screenshots
+T29 = {"event-the-mold-gold-cape.html": "The Mold Gold Cape: Bronze Age Treasure of Bryn yr Ellyllon",
+       "battle-mon-laid-waste.html": "Anglesey Laid Waste, 853: The Viking Raid on Môn",
+       "place-barry-training-college.html": "Barry Training College, 1914: Glamorgan’s College for Teachers",
+       "event-the-methodists-break-away.html": "The Methodists Break Away, 1811: Wales Becomes a Land of Chapels",
+       "event-the-great-revival.html": "The Welsh Revival of 1904–05: Evan Roberts and the Great Revival",
+       "event-the-pillar-of-eliseg.html": "The Pillar of Eliseg, c. AD 850: Powys’s Royal Stone, Llangollen",
+       "person-howell-harris.html": "Howell Harris of Trefeca: Leader of the Welsh Methodist Revival",
+       "person-john-evans-waunfawr.html": "John Evans of Waunfawr: Explorer of the Missouri, Seeking Madog",
+       "person-ceiriog.html": "Ceiriog (John Ceiriog Hughes): The Poet of the Songs of Wales",
+       "town-swansea.html": "Swansea (Abertawe) History: Copperopolis, Castle and Name"}
+T.update(T29)
