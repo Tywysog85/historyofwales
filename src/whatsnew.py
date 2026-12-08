@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "The Universities of Today", "Prifysgolion Heddiw",
+     "Six more ten-minute pages for the Universities and Colleges of Wales: the University of South Wales, born in the School of Mines at Treforest; Cardiff Met, from the art school of 1865; Wrexham University, once named for Owain Glyndŵr; Trinity Saint David, heir to Lampeter; the Royal Welsh College of Music and Drama, born in Cardiff Castle; and the Coleg Cymraeg Cenedlaethol, which brought university teaching in Cymraeg to every corner of Wales.",
+     "Chwe thudalen deg munud arall i Brifysgolion a Cholegau Cymru: Prifysgol De Cymru, a aned yn Ysgol y Mwynfeydd yn Nhrefforest; Met Caerdydd, o ysgol gelf 1865; Prifysgol Wrecsam, a enwyd unwaith ar ôl Owain Glyndŵr; y Drindod Dewi Sant, etifedd Llanbedr Pont Steffan; Coleg Brenhinol Cerdd a Drama Cymru, a aned yng Nghastell Caerdydd; a’r Coleg Cymraeg Cenedlaethol, a ddaeth â dysgu prifysgol yn Gymraeg i bob cwr o Gymru.",
+     "place-coleg-cymraeg-cenedlaethol.html"),
     ("2026-12-08", "The Great Stone Tombs of Wales and the Atlantic Sea Roads", "Beddrodau Mawr Carreg Cymru a Ffyrdd Môr yr Iwerydd",
      "Two new long reads in English and Cymraeg: the great stone tombs raised by the first farmers of Wales, from Pentre Ifan and Tinkinswood to Bryn Celli Ddu, whose passage catches the midsummer sunrise; and the sea roads that joined their builders with Ireland, Brittany and Iberia, from the Barclodiad y Gawres carvings that match the Boyne tombs to Bronze Age gold and the boats of the saints.",
      "Dwy erthygl hir newydd yn Saesneg a Chymraeg: y beddrodau carreg mawr a gododd ffermwyr cyntaf Cymru, o Bentre Ifan a Thinkinswood i Fryn Celli Ddu, y mae ei dramwyfa’n dal codiad haul canol haf; a’r ffyrdd môr a gysylltai eu hadeiladwyr ag Iwerddon, Llydaw ac Iberia, o gerfiadau Barclodiad y Gawres sy’n debyg i feddrodau’r Boyne i aur Oes yr Efydd a chychod y saint.",
