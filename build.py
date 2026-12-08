@@ -7395,6 +7395,8 @@ def check_links(pages):
 # are left out of the search. If every word together finds nothing, each word is searched on its own and the pages
 # that match the most words come first. Uses window.HCsearch from src/static/search.js.
 NOT_FOUND_JS = r"""(function () {
+  // Capital letters in a shared address (e.g. /en/long-reads/Epynt-last-week): every page address is lowercase, so go there (Ifan, 8 Dec 2026).
+  if (/[A-Z]/.test(location.pathname)) { location.replace(location.pathname.toLowerCase() + location.search + location.hash); return; }
   var SKIP = {en: 1, cy: 1, html: 1, htm: 1, php: 1, asp: 1, aspx: 1, index: 1, page: 1, pages: 1, www: 1, amp: 1, people: 1, pobl: 1, person: 1, places: 1, place: 1, lleoedd: 1, lle: 1,
     events: 1, event: 1, digwyddiadau: 1, digwyddiad: 1, "long": 1, reads: 1, read: 1, erthyglau: 1, erthygl: 1, story: 1, stories: 1, ages: 1, age: 1, oesoedd: 1, era: 1, battles: 1, brwydrau: 1,
     towns: 1, town: 1, trefi: 1, tref: 1, texts: 1, text: 1, testunau: 1, books: 1, book: 1, llyfrau: 1, legends: 1, legend: 1, chwedlau: 1, courts: 1, llysoedd: 1, kings: 1, the: 1, of: 1, and: 1, "in": 1, a: 1, y: 1, yr: 1, ar: 1, o: 1, i: 1};
