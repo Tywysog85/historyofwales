@@ -2,7 +2,7 @@
 # Text inside strings uses curly quotes ‘ ’ so it never clashes with code quotes.
 
 ERAS = [
-  dict(id="ancient", en="Ancient Wales", cy="Cymru Hynafol", spanEn="230,000 BC – AD 600", spanCy="230,000 CC – 600 OC", ill="dolmen",
+  dict(id="ancient", en="Ancient Wales", cy="Cymru Hynafol", spanEn="c. 230,000 BC – AD 600", spanCy="tua 230,000 CC – 600 OC", ill="dolmen",
     blurbEn="Ice-age hunters, tomb builders, hillfort tribes and the long shadow of Rome.",
     blurbCy="Helwyr oes yr iâ, codwyr beddrodau, llwythau’r bryngaerau a chysgod hir Rhufain.",
     storyEn=[
@@ -82,8 +82,8 @@ EVENTS = [
   "The Annals of Ulster records that Rhodri killed the Viking leader Horm. It gives no location for the encounter.",
   "Mae Blwyddnodion Ulster yn cofnodi i Rodri ladd yr arweinydd Llychlynnaidd Horm. Nid yw’n nodi ble y bu’r ymladd.",0,"","Rhodri_the_Great"),
  ("medieval",945,1,0,"","The laws of Hywel Dda","Cyfraith Hywel Dda",
-  "Welsh law is gathered under Hywel the Good and stays in use for some six hundred years.",
-  "Casglir cyfraith Cymru dan Hywel Dda, a bydd yn cael ei defnyddio am ryw chwe chan mlynedd.",1,"hendygwyn","Welsh_law"),
+  "Welsh tradition holds that Welsh law is gathered under Hywel the Good at Whitland. It stays in use for some six hundred years.",
+  "Yn ôl traddodiad Cymru, casglir cyfraith Cymru dan Hywel Dda yn Hendy-gwyn. Bydd yn cael ei defnyddio am ryw chwe chan mlynedd.",1,"hendygwyn","Welsh_law"),
  ("medieval",1055,0,0,"","One king for all Wales","Un brenin i Gymru gyfan",
   "Gruffudd ap Llywelyn becomes the only king ever to unite all of Wales, until his death in 1063.",
   "Mae Gruffudd ap Llywelyn yn uno Cymru gyfan dan ei goron, yr unig frenin erioed i wneud hynny, hyd ei farwolaeth yn 1063.",0,"","Gruffydd_ap_Llywelyn"),
@@ -205,8 +205,8 @@ EVENTS = [
   "A national party is formed at the eisteddfod in Pwllheli.",
   "Sefydlir plaid genedlaethol yn ystod yr eisteddfod ym Mhwllheli.",0,"","Plaid_Cymru"),
  ("modern",1934,0,0,"09-22","Gresford","Trychineb Gresffordd",
-  "An explosion near Wrexham kills 266 miners.",
-  "Mae ffrwydrad ger Wrecsam yn lladd 266 o lowyr.",0,"","Gresford_disaster"),
+  "An explosion at Gresford colliery near Wrexham claims 266 lives, among them three men of the first rescue team.",
+  "Mae ffrwydrad ym mhwll glo Gresffordd ger Wrecsam yn lladd 266, yn eu plith dri dyn o’r tîm achub cyntaf.",0,"","Gresford_disaster"),
  ("modern",1936,0,0,"09-08","Fire at Penyberth","Tân yn Llŷn",
   "Saunders Lewis, Lewis Valentine and D. J. Williams set fire to an RAF bombing school in Llŷn and are jailed.",
   "Mae Saunders Lewis, Lewis Valentine a D. J. Williams yn rhoi ysgol fomio’r Awyrlu yn Llŷn ar dân, ac yn cael eu carcharu.",0,"","Penyberth"),
@@ -289,8 +289,8 @@ PLACES = [
   dEn="A granite monolith marks where Llywelyn ap Gruffudd, the last native Prince of Wales, was killed on 11 December 1282.",
   dCy="Mae maen hir o wenithfaen yn nodi’r fan lle lladdwyd Llywelyn ap Gruffudd, tywysog brodorol olaf Cymru, ar 11 Rhagfyr 1282."),
  dict(id="caernarfon", en="Caernarfon Castle", cy="Castell Caernarfon", era="medieval", lat=53.139, lon=-4.277, year="1283", ill="castle", src="Caernarfon_Castle",
-  dEn="Edward I’s statement of conquest, with banded walls modelled on Constantinople. A UNESCO World Heritage Site with Conwy, Harlech and Beaumaris.",
-  dCy="Datganiad Edward I o’i oruchafiaeth, gyda muriau streipiog yn efelychu Caergystennin. Safle Treftadaeth y Byd UNESCO gyda Chonwy, Harlech a Biwmares."),
+  dEn="Edward I’s statement of conquest, with banded walls that echo the walls of Constantinople. A UNESCO World Heritage Site with Conwy, Harlech and Beaumaris.",
+  dCy="Datganiad Edward I o’i oruchafiaeth, gyda muriau streipiog sy’n adleisio muriau Caergystennin. Safle Treftadaeth y Byd UNESCO gyda Chonwy, Harlech a Biwmares."),
  dict(id="harlech", en="Harlech Castle", cy="Castell Harlech", era="medieval", lat=52.860, lon=-4.109, year="1404", ill="castle", src="Harlech_Castle",
   dEn="Captured by Owain Glyndŵr in 1404 and used as his court. During the Wars of the Roses its long siege inspired the song ‘Men of Harlech’.",
   dCy="Cipiwyd gan Owain Glyndŵr yn 1404 a’i ddefnyddio fel ei lys. Yn ystod Rhyfeloedd y Rhosynnau ysbrydolodd ei warchae hir y gân ‘Rhyfelgyrch Gwŷr Harlech’."),
@@ -572,7 +572,7 @@ PEOPLE = sorted(PEOPLE + [p[:10] for p in _PM], key=lambda p: (_ERA_ORDER[p[1]],
 import ages as _AG
 
 _anc, _med = ERAS[0], ERAS[1]
-_anc["spanEn"], _anc["spanCy"] = "230,000 BC – AD 410", "230,000 CC – 410 OC"
+_anc["spanEn"], _anc["spanCy"] = "c. 230,000 BC – AD 410", "tua 230,000 CC – 410 OC"
 _anc["storyEn"][1] = _anc["storyEn"][1].replace("When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh.",
                                                 "Rome held Wales for more than three centuries, leaving roads, forts, towns and gold mines behind.")
 _anc["storyCy"][1] = _anc["storyCy"][1].replace("Pan adawodd y llengoedd, sefydlodd seintiau fel Dewi eglwysi, a dechreuodd iaith Frythoneg y bobl hyn droi’n Gymraeg.",

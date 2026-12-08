@@ -59,8 +59,8 @@ TRAILS = [
   items=[("story", "castles", "800 castles", "800 o gestyll"), ("event", "Normans at Chepstow"), ("place", "dinefwr"), ("place", "dolbadarn"), ("place", "ybere"),
          ("place", "caerffili"), ("event", "Edward’s ring of iron"), ("event", "Conwy taken on Good Friday"), ("event", "The siege of Harlech"),
          ("page", "castles.html", "medieval", "Map", "Map", "Castles of Wales", "Cestyll Cymru",
-          "Every castle site in Wales on one map: the Welsh princes’ castles, the Norman ones and Edward’s.",
-          "Pob safle castell yng Nghymru ar un map: cestyll tywysogion Cymru, rhai’r Normaniaid a rhai Edward.")]),
+          "The castle sites of Wales, gathered from the records, on one map: the Welsh princes’ castles, the Norman ones and Edward’s.",
+          "Safleoedd cestyll Cymru, wedi’u casglu o’r cofnodion, ar un map: cestyll tywysogion Cymru, rhai’r Normaniaid a rhai Edward.")]),
 
  dict(id="roman", en="Roman Wales", cy="Cymru a Rhufain", ill="arches",
   introEn=["Rome needed more than thirty years to conquer the peoples of Wales. The Silures and the Ordovices fought on long after the south-east of Britain had fallen.",

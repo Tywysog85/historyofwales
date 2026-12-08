@@ -359,7 +359,7 @@ PERSON_PHOTOS_MORE = {
  'tegid': ("Tegid's_grave_at_Nevern_-_geograph.org.uk_-_632689.jpg", 'Tegid’s grave at Nevern', 'Bedd Tegid yn Nanhyfer', 'ceridwen, CC BY-SA 2.0'),
  'lewsyn-yr-heliwr': ('Merthyr_Rising.jpg', 'The Merthyr Rising of 1831, which he led, by Hablot K. Browne', 'Gwrthryfel Merthyr 1831, a arweiniodd ef, gan Hablot K. Browne', 'Hablot Knight Browne, Public domain'),
  'hugh-owen': ('Portrait_of_Sir_Hugh_Owen_(4671720).jpg', 'Sir Hugh Owen, photographed by John Mayall', 'Syr Hugh Owen, llun gan John Mayall', 'John Mayall, Public domain'),
- 'evan-james': ('JamesJamesEvanJamesMemorialPontypriddPark.jpg', 'The memorial to Evan and James James, who wrote Hen Wlad fy Nhadau, in Ynysangharad Park, Pontypridd', 'Cofeb Evan a James James, awduron Hen Wlad fy Nhadau, ym Mharc Ynysangharad, Pontypridd', 'Varitek, CC BY-SA 3.0'),
+ 'evan-james': ('JamesJamesEvanJamesMemorialPontypriddPark.jpg', 'The memorial to Evan and James James, who wrote Hen Wlad Fy Nhadau, in Ynysangharad Park, Pontypridd', 'Cofeb Evan a James James, awduron Hen Wlad fy Nhadau, ym Mharc Ynysangharad, Pontypridd', 'Varitek, CC BY-SA 3.0'),
  'ceiriog': ('Portrait_of_John_Ceiriog_Hughes_(4674472).jpg', 'John Ceiriog Hughes, Ceiriog', 'John Ceiriog Hughes, Ceiriog', 'Public domain'),
  'islwyn': ('Islwyn_01.JPG', 'William Thomas, Islwyn', 'William Thomas, Islwyn', 'Public domain'),
  'caradog-griffith-rhys-jones': ('Caradog_-_He_led_them_on_to_victory.jpg', 'Caradog, who led the South Wales Choral Union to victory at the Crystal Palace', 'Caradog, a arweiniodd Undeb Corawl De Cymru i fuddugoliaeth yn y Palas Grisial', 'Public domain'),

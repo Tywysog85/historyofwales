@@ -49,8 +49,8 @@ GROUPS = [
     "Yn ôl traddodiad Cymru dywedodd Dewi wrth y Cymry am wisgo cennin yn eu capiau mewn brwydr yn erbyn y Saeson, er mwyn adnabod ffrind a gelyn. Gwisgai saethwyr bwa hir Cymru wyrdd a gwyn, lliwiau’r genhinen, yn y 1300au. Daeth y genhinen Bedr yn boblogaidd yn yr 1900au.",
     ["symbols.html"]),
   Q("anthem", "Who wrote the Welsh national anthem?", "Pwy ysgrifennodd yr anthem genedlaethol?",
-    "Hen Wlad fy Nhadau was written in Pontypridd in January 1856 by the weaver Evan James, with the tune by his son James James. In 1905 it became the first national anthem ever sung before a sporting match, when Wales played New Zealand.",
-    "Ysgrifennwyd Hen Wlad fy Nhadau ym Mhontypridd yn Ionawr 1856 gan y gwehydd Evan James, gyda’r alaw gan ei fab James James. Yn 1905 hi oedd yr anthem genedlaethol gyntaf erioed i’w chanu cyn gêm chwaraeon, pan chwaraeodd Cymru Seland Newydd.",
+    "Hen Wlad fy Nhadau was written in Pontypridd in January 1856 by the weaver Evan James, with the tune by his son James James. In 1905, when Wales played New Zealand, it became the first national anthem recorded as sung before an international sporting match.",
+    "Ysgrifennwyd Hen Wlad fy Nhadau ym Mhontypridd yn Ionawr 1856 gan y gwehydd Evan James, gyda’r alaw gan ei fab James James. Yn 1905, pan chwaraeodd Cymru Seland Newydd, hi oedd yr anthem genedlaethol gyntaf y cofnodwyd ei chanu cyn gêm ryngwladol.",
     ["person-evan-james.html", "symbols.html"]),
  ]),
  dict(id="rulers", en="Kings, princes and rulers", cy="Brenhinoedd, tywysogion a rheolwyr", qs=[
@@ -213,8 +213,8 @@ GROUPS = [
  ]),
  dict(id="modern", en="Industry and modern Wales", cy="Diwydiant a Chymru fodern", qs=[
   Q("coal", "How important was Welsh coal?", "Pa mor bwysig oedd glo Cymru?",
-    "In the years before 1914 south Wales steam coal fuelled the navies and liners of the world. Wales mined 57 million tons in 1913, Cardiff was the greatest coal port on earth, and the first million-pound cheque was signed in its Coal Exchange.",
-    "Yn y blynyddoedd cyn 1914 tanwyddai glo stêm de Cymru lynges a llongau mawr y byd. Cloddiodd Cymru 57 miliwn tunnell yn 1913, Caerdydd oedd porthladd glo mwyaf y byd, a llofnodwyd y siec miliwn punt gyntaf yn ei Chyfnewidfa Lo.",
+    "In the years before 1914 south Wales steam coal fuelled the navies and liners of the world. Wales mined 57 million tons in 1913, Cardiff was the greatest coal port on earth, and Cardiff tradition credits its Coal Exchange with the first million-pound cheque.",
+    "Yn y blynyddoedd cyn 1914 tanwyddai glo stêm de Cymru lynges a llongau mawr y byd. Cloddiodd Cymru 57 miliwn tunnell yn 1913, Caerdydd oedd porthladd glo mwyaf y byd, ac yn ôl traddodiad Caerdydd, yn ei Chyfnewidfa Lo y llofnodwyd y siec filiwn punt gyntaf.",
     ["story-coal.html", "a-z.html#az-coal"]),
   Q("first-industrial", "Was Wales the first industrial nation?", "Ai Cymru oedd y genedl ddiwydiannol gyntaf?",
     "By 1851 more people in Wales worked in industry than in farming, making it, with England, the first industrial nation in the world. Merthyr made more iron than anywhere on earth, Swansea smelted most of the world’s copper, and Gwynedd roofed the world with slate.",

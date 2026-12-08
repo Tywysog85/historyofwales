@@ -5,7 +5,7 @@ from people2a import P
 
 PEOPLE = [
  # ---------- Ancient Wales ----------
- P("red-lady-of-paviland", "ancient", "c. 31,000 BC", "The Red Lady of Paviland", "Dynes Goch Paviland", "One of the oldest known ceremonial burials in western Europe", "Y gladdedigaeth seremonïol hynaf yng ngorllewin Ewrop", "Red_Lady_of_Paviland", "heroes",
+ P("red-lady-of-paviland", "ancient", "c. 31,000 BC", "The Red Lady of Paviland", "Dynes Goch Paviland", "The oldest known ceremonial burial in western Europe", "Y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop", "Red_Lady_of_Paviland", "heroes",
    "A young man laid to rest with red ochre, ivory and shells in a cave on Gower some 33,000 years ago (about 31,000 BC), coloured and honoured by his people.",
    "Gŵr ifanc a gladdwyd gydag ocr coch, ifori a chregyn mewn ogof ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl (tua 31,000 CC): y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop.",
    ["In 1823 the geologist William Buckland dug in Goat’s Hole at Paviland, high in the cliffs of Gower, and found a skeleton stained deep red. Beside it lay rods and rings of mammoth ivory and pierced shells. Buckland thought the bones were a woman’s, and the name the Red Lady stuck.",

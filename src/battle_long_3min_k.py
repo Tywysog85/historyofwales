@@ -367,7 +367,7 @@ LONG["dettingen1743"] = dict(
     people=[],
     refs=REFS,
     en=[
-        "At Dettingen on the river Main, on 27 June 1743, King George II led his army in battle himself, the last British sovereign ever to do so. The Royal Welch Fusiliers marched in his first line, and their colonel, Newsham Peers, fell at their head.[[cite:b3k-dett-cary,b3k-dett-museum]]",
+        "At Dettingen on the river Main, on 27 June 1743, King George II led his army in battle himself, the last British sovereign ever to do so. The Royal Welch Fusiliers marched in his first line, and their colonel, Newsham Peers, was mortally wounded at their head.[[cite:b3k-dett-cary,b3k-dett-museum]]",
         "## The mousetrap",
         "It was the War of the Austrian Succession. The allied army had come up the Main to Aschaffenburg, and there the French under Marshal Noailles, some 60,000 strong, hemmed it in. When the King took command on 8 June the soldiers had had little or no bread for days, and the French held both banks of the river, so no supplies could reach them.[[cite:b3k-dett-cary,b3k-dett-bm]]",
         "The King saw that the army must fall back down the Main to Hanau, where food and reinforcements were waiting. The retreat began on 26 June. Noailles at once sent 30,000 men under his nephew the Duc de Gramont across the river at Seligenstadt, ahead of the allies, to hold the narrow way at Dettingen. The allies’ road lay between the river and wooded hills, and Noailles boasted that he had them in a ‘mousetrap’.[[cite:b3k-dett-cary,b3k-dett-bm]]",
@@ -385,7 +385,7 @@ LONG["dettingen1743"] = dict(
         "The London Gazette wrote that all the troops engaged ‘behaved with the utmost resolution, bravery, and intrepidity’. On 11 September 1882 the regiment was allowed to carry DETTINGEN on its colour.[[cite:b3k-dett-cary]]",
     ],
     cy=[
-        "Yn Dettingen ar afon Main, ar 27 Mehefin 1743, arweiniodd y Brenin Siôr II ei fyddin i’r frwydr ei hun, y brenin Prydeinig olaf erioed i wneud hynny. Gorymdeithiai’r Ffiwsilwyr Brenhinol Cymreig yn ei linell gyntaf, a syrthiodd eu cyrnol, Newsham Peers, ar eu blaen.[[cite:b3k-dett-cary,b3k-dett-museum]]",
+        "Yn Dettingen ar afon Main, ar 27 Mehefin 1743, arweiniodd y Brenin Siôr II ei fyddin i’r frwydr ei hun, y brenin Prydeinig olaf erioed i wneud hynny. Gorymdeithiai’r Ffiwsilwyr Brenhinol Cymreig yn ei linell gyntaf, a chlwyfwyd eu cyrnol, Newsham Peers, yn angheuol wrth eu harwain.[[cite:b3k-dett-cary,b3k-dett-museum]]",
         "## Y trap llygod",
         "Rhyfel Olyniaeth Awstria oedd hi. Roedd byddin y cynghreiriaid wedi dod i fyny afon Main i Aschaffenburg, ac yno caeodd y Ffrancod dan y Marsial Noailles, tua 60,000 ohonynt, amdani. Pan gymerodd y Brenin yr awenau ar 8 Mehefin ychydig neu ddim bara a gawsai’r milwyr ers dyddiau, ac roedd y Ffrancod yn dal dwy lan yr afon, fel na allai dim cyflenwad eu cyrraedd.[[cite:b3k-dett-cary,b3k-dett-bm]]",
         "Gwelodd y Brenin fod rhaid i’r fyddin gilio i lawr afon Main i Hanau, lle roedd bwyd a milwyr newydd yn aros. Dechreuodd yr encil ar 26 Mehefin. Anfonodd Noailles ar unwaith 30,000 o wŷr dan ei nai, Dug Gramont, dros yr afon yn Seligenstadt, o flaen y cynghreiriaid, i ddal y ffordd gul yn Dettingen. Rhedai ffordd y cynghreiriaid rhwng yr afon a bryniau coediog, a brolio a wnâi Noailles fod ganddo hwy mewn ‘trap llygod’.[[cite:b3k-dett-cary,b3k-dett-bm]]",

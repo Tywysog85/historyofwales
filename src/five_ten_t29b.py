@@ -168,7 +168,7 @@ ADD["event:The Laws in Wales Acts"] = dict(
 ADD["place:parclebreos"] = dict(
     en=[
         "## Sir John Lubbock’s Dig",
-        "The roadmen who broke into the cairn in 1869 started more than a quarry. Their find led straight to the first excavation, by Sir John Lubbock, one of the leading students of prehistory in Victorian Britain, and his account of it was printed three times, in 1871 and again in 1887.[[cite:t29b-ww98]]",
+        "The roadmen who broke into the cairn in 1869 started more than a quarry. Their find led straight to the first excavation, by Sir John Lubbock, one of the leading students of prehistory in Victorian Britain, and his account of it was printed three times, twice in 1871 and again in 1887.[[cite:t29b-ww98]]",
         "What happened next to the bones is a story of its own. Most of the human remains from the four chambers and the passage were reburied by the landowner, of the Vivian family, in sealed fireclay retorts set into the ground beneath the very places they had come from. Some found their way to the University Museum in Oxford instead, where they were put in order again in the 1930s.[[cite:t29b-ww98]]",
         "Vivian himself thought hard about what the tomb meant. If such a way of burial had been the common custom of the people, he wrote, ‘we should have numerous cairns of the same nature, representing the interments of successive generations’.[[cite:t29b-ww98]] He had put his finger on a real puzzle: Gower has only a handful of these great tombs, and Parc le Breos was made for a chosen few, or for a long line of them, rather than for everyone.",
         "## One of the Cotswold-Severn Tombs",
@@ -192,7 +192,7 @@ ADD["place:parclebreos"] = dict(
     ],
     cy=[
         "## Cloddio Syr John Lubbock",
-        "Dechreuodd y gweithwyr ffordd a dorrodd i mewn i’r garnedd yn 1869 fwy na chwarel. Arweiniodd eu darganfyddiad yn syth at y cloddio cyntaf, gan Syr John Lubbock, un o brif fyfyrwyr cynhanes ym Mhrydain Oes Victoria, ac argraffwyd ei adroddiad deirgwaith, yn 1871 ac eto yn 1887.[[cite:t29b-ww98]]",
+        "Dechreuodd y gweithwyr ffordd a dorrodd i mewn i’r garnedd yn 1869 fwy na chwarel. Arweiniodd eu darganfyddiad yn syth at y cloddio cyntaf, gan Syr John Lubbock, un o brif fyfyrwyr cynhanes ym Mhrydain Oes Victoria, ac argraffwyd ei adroddiad deirgwaith, ddwywaith yn 1871 ac eto yn 1887.[[cite:t29b-ww98]]",
         "Mae’r hyn a ddigwyddodd i’r esgyrn wedyn yn stori ynddi’i hun. Ailgladdwyd y rhan fwyaf o’r gweddillion dynol o’r pedair siambr a’r cyntedd gan y tirfeddiannwr, o deulu Vivian, mewn retortau clai tân wedi’u selio a osodwyd yn y ddaear dan yr union fannau y daethant ohonynt. Aeth rhai i Amgueddfa’r Brifysgol yn Rhydychen yn hytrach, lle cawsant eu trefnu eto yn y 1930au.[[cite:t29b-ww98]]",
         "Meddyliodd Vivian ei hun yn ddwys am ystyr y beddrod. Pe bai claddu fel hyn wedi bod yn arfer cyffredin y bobl, ysgrifennodd, ‘we should have numerous cairns of the same nature, representing the interments of successive generations’ – dylai fod llawer o garneddau tebyg, yn cynrychioli claddedigaethau cenedlaethau olynol.[[cite:t29b-ww98]] Roedd wedi taro ar ddirgelwch gwirioneddol: dim ond llond llaw o’r beddrodau mawr hyn sydd yng Ngŵyr, a gwnaed Parc le Breos ar gyfer ychydig dethol, neu linach hir ohonynt, yn hytrach nag i bawb.",
         "## Un o Feddrodau Cotswold-Hafren",

@@ -172,7 +172,7 @@ CITES["pm-ebow-cy"] = src("Wicipedia", "Wicipedia", "Edward George Bowen", "Wels
                           url="https://cy.wikipedia.org/wiki/Edward_George_Bowen", lang="cy")
 LONG["edward-bowen"] = dict(
     en=[
-        "Edward George Bowen, ‘Taffy’ to his colleagues, was a steelworker’s son from Cockett in Swansea who put radar into aircraft. His airborne radar helped win the Battle of Britain and the Battle of the Atlantic, he carried the secret of the cavity magnetron to America in 1940, and in Australia he built the great radio telescope at Parkes that brought the first steps on the Moon to the world’s televisions.[[cite:pm-ebow-dwb,g55-aas-ebow,g55-bbc-ebow]]",
+        "Edward George Bowen, ‘Taffy’ to his colleagues, was a steelworker’s son from Cockett in Swansea who put radar into aircraft. His radar work helped win the Battle of Britain, his airborne radar helped win the Battle of the Atlantic, he carried the secret of the cavity magnetron to America in 1940, and in Australia he built the great radio telescope at Parkes that brought most of the Apollo 11 moonwalk to the world’s televisions.[[cite:pm-ebow-dwb,g55-aas-ebow,g55-bbc-ebow,r2-csiro-apollo]]",
         "|| Born | 14 January 1911, Cockett, Swansea",
         "|| Studied | University College of Swansea; King’s College London",
         "|| Radar | One of the first team of five, Orfordness, 1935",
@@ -193,7 +193,7 @@ LONG["edward-bowen"] = dict(
         "## A new life in Australia",
         "He arrived in Sydney on 1 January 1944 to join the Radiophysics Laboratory of the CSIRO, and in May 1946 became Chief of its Division of Radiophysics. He also led work on air navigation that gave the Distance Measuring Equipment used by civil aircraft, and in 1950 he won the Thurlow Award.[[cite:pm-ebow-dwb,g55-aas-ebow]]",
         "## The dish at Parkes",
-        "Bowen championed the new science of radio astronomy. He persuaded the Carnegie Corporation and the Rockefeller Foundation to help pay for a great radio telescope, and helped to design it. The 210-foot dish at Parkes in New South Wales was the most powerful radio telescope in the world, and it played a vital part in the Apollo Moon landings, bringing the first steps on the Moon to television audiences across the world.[[cite:pm-ebow-dwb,g55-aas-ebow]]",
+        "Bowen championed the new science of radio astronomy. He persuaded the Carnegie Corporation and the Rockefeller Foundation to help pay for a great radio telescope, and helped to design it. The 210-foot dish at Parkes in New South Wales was the most powerful radio telescope in the world, and it played a vital part in the Apollo Moon landings, bringing most of the Apollo 11 moonwalk to television audiences across the world, after NASA’s Honeysuckle Creek station had carried Neil Armstrong’s first steps.[[cite:pm-ebow-dwb,g55-aas-ebow,r2-csiro-apollo]]",
         "## A devoted Welshman",
         "Bowen remained a devoted Welshman, keeping in touch with Swansea and visiting it. When BBC engineers in London claimed that a radio service of its own for Wales was impossible, he provided the facts that proved them wrong, and Wales had its radio service.[[cite:pm-ebow-dwb]]",
         "## Honours",
@@ -202,7 +202,7 @@ LONG["edward-bowen"] = dict(
         "In 1938 he married Enid Vesta Williams of Neath, and they had three sons. Edward Bowen died in Sydney on 12 August 1991, aged eighty.[[cite:pm-ebow-dwb]]",
     ],
     cy=[
-        "Mab i weithiwr dur o’r Cocyd yn Abertawe oedd Edward George Bowen, ‘Taffy’ i’w gydweithwyr, a roddodd radar mewn awyrennau. Helpodd ei radar awyr i ennill Brwydr Prydain a Brwydr yr Iwerydd, cariodd gyfrinach y magnetron ceudod i America yn 1940, ac yn Awstralia cododd y telesgop radio mawr yn Parkes a ddaeth â chamau cyntaf dyn ar y Lleuad i setiau teledu’r byd.[[cite:pm-ebow-dwb,g55-aas-ebow,g55-bbc-ebow]]",
+        "Mab i weithiwr dur o’r Cocyd yn Abertawe oedd Edward George Bowen, ‘Taffy’ i’w gydweithwyr, a roddodd radar mewn awyrennau. Helpodd ei waith ar radar i ennill Brwydr Prydain, helpodd ei radar awyr i ennill Brwydr yr Iwerydd, cariodd gyfrinach y magnetron ceudod i America yn 1940, ac yn Awstralia cododd y telesgop radio mawr yn Parkes a ddaeth â’r rhan fwyaf o daith Apollo 11 ar y Lleuad i setiau teledu’r byd.[[cite:pm-ebow-dwb,g55-aas-ebow,g55-bbc-ebow,r2-csiro-apollo]]",
         "|| Ganed | 14 Ionawr 1911, y Cocyd, Abertawe",
         "|| Astudio | Coleg y Brifysgol, Abertawe; Coleg y Brenin, Llundain",
         "|| Radar | Un o’r tîm cyntaf o bump, Orfordness, 1935",
@@ -223,7 +223,7 @@ LONG["edward-bowen"] = dict(
         "## Bywyd newydd yn Awstralia",
         "Cyrhaeddodd Sydney ar 1 Ionawr 1944 i ymuno â Labordy Radioffiseg y CSIRO, ac ym mis Mai 1946 daeth yn Bennaeth ei Adran Radioffiseg. Arweiniodd hefyd waith ar fordwyo awyrennau a roddodd yr Offer Mesur Pellter a ddefnyddir gan awyrennau sifil, ac yn 1950 enillodd Wobr Thurlow.[[cite:pm-ebow-dwb,g55-aas-ebow]]",
         "## Y ddysgl yn Parkes",
-        "Bu Bowen yn hyrwyddo gwyddor newydd seryddiaeth radio. Perswadiodd Gorfforaeth Carnegie a Sefydliad Rockefeller i helpu i dalu am delesgop radio mawr, a helpodd i’w ddylunio. Y ddysgl 210 troedfedd yn Parkes, De Cymru Newydd, oedd telesgop radio mwyaf pwerus y byd, a chwaraeodd ran hanfodol yng nglaniadau Apollo ar y Lleuad, gan ddod â chamau cyntaf dyn ar y Lleuad i wylwyr teledu ar draws y byd.[[cite:pm-ebow-dwb,g55-aas-ebow]]",
+        "Bu Bowen yn hyrwyddo gwyddor newydd seryddiaeth radio. Perswadiodd Gorfforaeth Carnegie a Sefydliad Rockefeller i helpu i dalu am delesgop radio mawr, a helpodd i’w ddylunio. Y ddysgl 210 troedfedd yn Parkes, De Cymru Newydd, oedd telesgop radio mwyaf pwerus y byd, a chwaraeodd ran hanfodol yng nglaniadau Apollo ar y Lleuad, gan ddod â’r rhan fwyaf o daith Apollo 11 ar y Lleuad i wylwyr teledu ar draws y byd, wedi i orsaf NASA yn Honeysuckle Creek gario camau cyntaf Neil Armstrong.[[cite:pm-ebow-dwb,g55-aas-ebow,r2-csiro-apollo]]",
         "## Cymro ymroddedig",
         "Arhosodd Bowen yn Gymro ymroddedig, gan gadw cysylltiad ag Abertawe ac ymweld â hi. Pan honnodd peirianwyr y BBC yn Llundain fod gwasanaeth radio i Gymru ei hun yn amhosibl, rhoddodd ef y ffeithiau a brofodd eu bod yn anghywir, a chafodd Cymru ei gwasanaeth radio.[[cite:pm-ebow-dwb]]",
         "## Anrhydeddau",

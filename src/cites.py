@@ -859,8 +859,8 @@ S = {
     "wr-act2025": dict(
         short=("Welsh Language and Education Act 2025", "Deddf y Gymraeg ac Addysg 2025"),
         t="Welsh Language and Education (Wales) Act 2025", by=("Welsh Government", "Llywodraeth Cymru"),
-        note=("Passed by the Senedd on 13 May 2025, Royal Assent 7 July 2025; a target of at least a million Welsh speakers by 2050 in the strategy; aims for all pupils to leave school as independent Welsh users; a National Institute for Learning Welsh.",
-              "Pasiwyd gan y Senedd ar 13 Mai 2025, Cydsyniad Brenhinol 7 Gorffennaf 2025; targed o o leiaf filiwn o siaradwyr Cymraeg erbyn 2050 yn y strategaeth; nod i bob disgybl adael yr ysgol yn ddefnyddiwr Cymraeg annibynnol; Athrofa Dysgu Cymraeg Genedlaethol."),
+        note=("Passed by the Senedd on 13 May 2025, Royal Assent 7 July 2025; a target of at least a million Welsh speakers by 2050 in the strategy; aims for all pupils to leave school as independent Welsh users; a ‘National Institute for Learning Welsh’ (Part 5, in force 1 August 2027).",
+              "Pasiwyd gan y Senedd ar 13 Mai 2025, Cydsyniad Brenhinol 7 Gorffennaf 2025; targed o o leiaf filiwn o siaradwyr Cymraeg erbyn 2050 yn y strategaeth; nod i bob disgybl adael yr ysgol yn ddefnyddiwr Cymraeg annibynnol; Athrofa Dysgu Cymraeg Genedlaethol (Rhan 5, mewn grym o 1 Awst 2027)."),
         url="https://www.gov.wales/welsh-language-and-education-wales-act-2025", url_cy="https://www.legislation.gov.uk/asc/2025/2/contents/welsh"),
     "wr-2050": dict(
         short=("Cymraeg 2050", "Cymraeg 2050"),

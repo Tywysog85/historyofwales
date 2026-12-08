@@ -234,7 +234,7 @@ LONG["catrin-o-ferain"] = dict(
         "Catrin died on 27 August 1591 and was buried at Llannefydd, and the poet Robert Parry wrote her epitaph. Her six children founded several dynasties of the Welsh gentry, so that she has long been called Mam Cymru, the Mother of Wales; among her descendants were Hester Thrale and Sir Watkin Williams-Wynn of Wynnstay. Her son Sir John Salusbury was a poet and a contemporary of Shakespeare. Her portrait, attributed to the Dutch painter Adriaen van Cronenburgh, stayed in Denbighshire for almost four hundred years, and in 1957 the Friends of National Museum Wales presented it to the Museum.[[cite:g68-dwb-catrin,g68-ballinger-catrin,g68-bbc-legacies-catrin,fin1-mw-catrin]]",
     ],
     cy=[
-        "Galwyd Catrin o Ferain, aeres Berain a Phenmynydd, yn Fam Cymru. Yn ddeallus ac yn bwerus, priododd bedair gwaith i dai mwyaf y gogledd, canodd y beirdd ei chlod, a thrwy ei phlant a’i hwyrion daeth yn hynafiad i ran fawr o foneddigion gogledd Cymru.[[cite:pt-catrin-dwb,g68-dwb-catrin,g68-bbc-legacies-catrin]]",
+        "Galwyd Catrin o Ferain, aeres Berain a Phenmynydd, yn Fam Cymru. Yn ddeallus ac yn bwerus, priododd bedair gwaith, â gwŷr o deuluoedd blaenllaw’r gogledd, canodd y beirdd ei chlod, a thrwy ei phlant a’i hwyrion daeth yn hynafiad i ran fawr o foneddigion gogledd Cymru.[[cite:pt-catrin-dwb,g68-dwb-catrin,g68-bbc-legacies-catrin]]",
         "|| Ganed | 1534 neu 1535, Berain, ger Llannefydd",
         "|| Ei thad | Tudur ap Robert Fychan",
         "|| Ei hystadau | Berain a Phenmynydd",
@@ -242,7 +242,7 @@ LONG["catrin-o-ferain"] = dict(
         "|| Ei llysenw | Mam Cymru",
         "|| Bu farw | 27 Awst 1591",
         "## Aeres Berain",
-        "Ganed Catrin yn 1534 neu 1535, yn ferch i Tudur ap Robert Fychan o Ferain, yn sir Ddinbych, a’i wraig Jane. Roedd Jane yn ferch i Syr Roland Velville, cwnstabl Castell Biwmares, a gofnodir yn fab i’r Brenin Harri VII. Dywedir bod Catrin yn ward i’r Frenhines Elisabeth. Ymhen amser daeth yn berchen ar Blas Penmynydd ym Môn, a elwir yn gartref y Tuduriaid.[[cite:pt-catrin-dwb,g20-cadw-plaspenmynydd]]",
+        "Ganed Catrin yn 1534 neu 1535. Ei rhieni oedd Tudur ap Robert Fychan o Ferain, yn sir Ddinbych, a’i wraig Jane. Roedd Jane yn ferch i Syr Roland Velville, cwnstabl Castell Biwmares, a gofnodir yn fab i’r Brenin Harri VII. Dywedir bod Catrin yn ward i’r Frenhines Elisabeth. Ymhen amser daeth yn berchen ar Blas Penmynydd ym Môn, a elwir yn gartref y Tuduriaid.[[cite:pt-catrin-dwb,g20-cadw-plaspenmynydd]]",
         "## Lleweni ac Antwerp",
         "Ei gŵr cyntaf oedd Siôn Salsbri, etifedd tŷ mawr Lleweni, a bu iddynt ddau fab. Wedi ei farw yn 1566 priododd, yn 1567, Syr Rhisiart Clwch o Ddinbych, un o farsiandwyr cyfoethocaf yr oes, a gynigiodd y Gyfnewidfa Frenhinol yn Llundain gyntaf i Syr Thomas Gresham. Aeth Catrin gydag ef i Antwerp, lle paentiwyd ei phortread yn 1568, ac yna i Sbaen a Hamburg. Bu iddynt ddwy ferch, Anne a Mary. Gartref cododd Clwch Fachegraig a Phlas Clough, y tai cyntaf yng Nghymru o frics.[[cite:pt-catrin-dwb,g68-bbc-legacies-clough,g68-ballinger-catrin]]",
         "## “Câi ddibynnu ar fod y trydydd”",

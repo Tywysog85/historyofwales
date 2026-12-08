@@ -1,0 +1,1 @@
+# Shared-name links checked by hand and right (src/shared_names.py): "<built page> <link address>", one a line.

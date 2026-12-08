@@ -194,8 +194,8 @@ STORY = dict(id="gweirydd", era="britons", art="book", mins=12, figs={},
          ("library-brut-tysilio.html", "Brut Tysilio, in the Library", "Brut Tysilio, yn y Llyfrgell"),
          ("library-british-kymry.html", "R. W. Morgan, The British Kymry, in the Library", "R. W. Morgan, The British Kymry, yn y Llyfrgell")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="Gweirydd son of Cynfelyn, Arviragus to Geoffrey and to Juvenal: the king who put on his murdered brother’s armour to win the day against Claudius, made Rome sue for peace, married the emperor’s daughter, held back Vespasian, and lies at Gloucester, the city built for his wedding. From the Welsh Brut, Geoffrey, the Triads and R. W. Morgan.",
-  sumCy="Gweirydd fab Cynfelyn, Arviragus i Sieffre ac i Juvenal: y brenin a wisgodd arfwisg ei frawd llofruddiedig i ennill y dydd yn erbyn Claudius, a wnaeth i Rufain erfyn am heddwch, a briododd ferch yr ymerawdwr, a ddaliodd Vespasian yn ôl, ac sy’n gorwedd yng Nghaerloyw, y ddinas a godwyd ar gyfer ei briodas. O’r Brut Cymraeg, Sieffre, y Trioedd ac R. W. Morgan.",
+  sumEn="Gweirydd son of Cynfelyn, the Arviragus of Geoffrey and of Juvenal. Welsh tradition holds that he put on his murdered brother’s armour to win the day against Claudius, made Rome sue for peace, married the emperor’s daughter, held back Vespasian, and lies at Gloucester, the city built for his wedding; Juvenal names Arviragus in a satire set in Domitian’s reign. From the Welsh Brut, Geoffrey, the Triads and R. W. Morgan.",
+  sumCy="Gweirydd fab Cynfelyn, Arviragus Sieffre a Juvenal. Yn ôl traddodiad Cymru, gwisgodd arfwisg ei frawd llofruddiedig i ennill y dydd yn erbyn Claudius, gwnaeth i Rufain erfyn am heddwch, priododd ferch yr ymerawdwr, daliodd Vespasian yn ôl, ac mae’n gorwedd yng Nghaerloyw, y ddinas a godwyd ar gyfer ei briodas; mae Juvenal yn enwi Arviragus mewn dychangerdd a osodwyd yn nheyrnasiad Domitian. O’r Brut Cymraeg, Sieffre, y Trioedd ac R. W. Morgan.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {

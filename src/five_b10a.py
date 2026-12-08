@@ -264,7 +264,7 @@ _c("f10a-mw-whitland", ("Monastic Wales", "Monastic Wales"), "Whitland (Albaland
    ("Monastic Wales, a project of Bangor, Cardiff and Lampeter universities", "Monastic Wales, prosiect prifysgolion Bangor, Caerdydd a Llanbedr Pont Steffan"),
    ("Founded by Bernard, bishop of St Davids (1115–1148), and supported by the native Welsh; the first of two houses in "
     "Wales colonised direct from Clairvaux; moved to Whitland about 1151 after Bernard’s death; Rhys ap Gruffudd took on "
-    "its patronage in the late 1160s, and by 1166 had confirmed and extended its grant of Hendy-gwyn ar Daf; daughter "
+    "its patronage in the 1160s, and by 1166 had confirmed and extended its grant of Hendy-gwyn ar Daf; daughter "
     "houses at Strata Florida (1164), Strata Marcella (1170), Cwmhir (1176), Comber in County Down (25 January 1200) and "
     "Tracton in County Cork (1224); Irish abbots on the way to the General Chapter at Cîteaux broke their journey there; "
     "Rhys’s son Cadwaladr was buried there in 1186; Gerald of Wales and Archbishop Baldwin stayed there in 1188; Maredudd "
@@ -273,7 +273,7 @@ _c("f10a-mw-whitland", ("Monastic Wales", "Monastic Wales"), "Whitland (Albaland
     "excavations of 1926, and walls of the cloister stand in a 19th-century walled garden.",
     "Sefydlwyd gan Bernard, esgob Tyddewi (1115–1148), a’i gefnogi gan y Cymry brodorol; y cyntaf o ddau dŷ yng Nghymru a "
     "wladychwyd yn uniongyrchol o Clairvaux; symudodd i Hendy-gwyn tua 1151 wedi marw Bernard; cymerodd Rhys ap Gruffudd "
-    "ei nawdd ar ddiwedd y 1160au, ac erbyn 1166 roedd wedi cadarnhau ac ehangu ei rodd o Hendy-gwyn ar Daf; tai merch "
+    "ei nawdd yn y 1160au, ac erbyn 1166 roedd wedi cadarnhau ac ehangu ei rodd o Hendy-gwyn ar Daf; tai merch "
     "yn Ystrad Fflur (1164), Ystrad Marchell (1170), Cwm-hir (1176), Comber yn swydd Down (25 Ionawr 1200) a Tracton yn "
     "swydd Cork (1224); torrai abadau o Iwerddon eu taith yno ar y ffordd i’r Cabidwl Cyffredinol yn Cîteaux; claddwyd "
     "Cadwaladr fab Rhys yno yn 1186; arhosodd Gerallt Gymro a’r Archesgob Baldwin yno yn 1188; claddwyd Maredudd ap Rhys "
@@ -321,7 +321,7 @@ ADD["town:town-whitland"] = dict(
         "Two centuries after Hywel’s assembly, monks came to the banks of the Taf. Their abbey was founded by Bernard, bishop "
         "of St Davids, and it was the first of only two houses in Wales to be settled straight from Clairvaux. The monks "
         "moved to Whitland about 1151, and from the start the native Welsh gave them their support.[[cite:f10a-mw-whitland]]",
-        "In the late 1160s the Lord Rhys became their patron, and by 1166 he had confirmed and enlarged their land at "
+        "In the 1160s the Lord Rhys became their patron, and by 1166 he had confirmed and enlarged their land at "
         "Hendy-gwyn ar Daf. Whitland grew into the mother of a great family. Its monks went out to found Strata Florida in "
         "1164, Strata Marcella in 1170 and Cwmhir in 1176, and then crossed the sea to Comber in County Down in 1200 and to "
         "Tracton in County Cork in 1224. Abbots from Ireland on their way to the great chapter at Cîteaux broke their journey "
@@ -360,7 +360,7 @@ ADD["town:town-whitland"] = dict(
         "Ddwy ganrif wedi cynulliad Hywel, daeth mynaich i lannau Taf. Sefydlwyd eu habaty gan Bernard, esgob Tyddewi, a hwn "
         "oedd y cyntaf o ddau dŷ yn unig yng Nghymru i’w wladychu’n syth o Clairvaux. Symudodd y mynaich i Hendy-gwyn tua "
         "1151, ac o’r dechrau rhoddodd y Cymry brodorol eu cefnogaeth iddynt.[[cite:f10a-mw-whitland]]",
-        "Ar ddiwedd y 1160au daeth yr Arglwydd Rhys yn noddwr iddynt, ac erbyn 1166 roedd wedi cadarnhau ac ehangu eu tir yn "
+        "Yn y 1160au daeth yr Arglwydd Rhys yn noddwr iddynt, ac erbyn 1166 roedd wedi cadarnhau ac ehangu eu tir yn "
         "Hendy-gwyn ar Daf. Tyfodd Hendy-gwyn yn fam i deulu mawr. Aeth ei fynaich allan i sefydlu Ystrad Fflur yn 1164, "
         "Ystrad Marchell yn 1170 a Chwm-hir yn 1176, ac yna croesi’r môr i Comber yn swydd Down yn 1200 ac i Tracton yn "
         "swydd Cork yn 1224. Torrai abadau o Iwerddon eu taith yma ar eu ffordd i’r cabidwl mawr yn Cîteaux.[[cite:f10a-mw-whitland]]",

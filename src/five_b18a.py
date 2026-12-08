@@ -556,7 +556,7 @@ ADD["town:town-porthcawl"] = dict(
         "The seaside town has also given Wales some of its best-loved entertainers. Rob Brydon, raised in Baglan near Port "
         "Talbot, first took an interest in acting at Porthcawl Comprehensive, under its drama teacher Roger "
         "Burnel.[[cite:g66-bbc-brydon-hof]] Ruth Jones was in school musicals there with him, before she went on to "
-        "create Gavin and Stacey and Stella.[[cite:g66-bbc-rjones-did]]",
+        "co-create Gavin and Stacey and Stella.[[cite:g66-bbc-rjones-did]]",
         "In 2025, for the town’s two hundredth year, she showed her friend the actor Steve Speirs round Porthcawl for BBC "
         "Cymru Wales, revisiting the places and people of her childhood and wanting to show ‘the history of this beautiful "
         "seaside oasis’.[[cite:f11a-sbn-porthcawl]] Two hundred years after the Act that brought the tramroad down to Pwll "
@@ -599,7 +599,7 @@ ADD["town:town-porthcawl"] = dict(
         "Mae’r dref glan môr hefyd wedi rhoi rhai o’i diddanwyr mwyaf annwyl i Gymru. Dechreuodd Rob Brydon, a fagwyd ym "
         "Maglan ger Port Talbot, ymddiddori mewn actio yn Ysgol Gyfun Porthcawl, dan ei hathro drama Roger "
         "Burnel.[[cite:g66-bbc-brydon-hof]] Roedd Ruth Jones mewn sioeau cerdd ysgol yno gydag ef, cyn iddi fynd ymlaen i "
-        "greu Gavin and Stacey a Stella.[[cite:g66-bbc-rjones-did]]",
+        "gyd-greu Gavin and Stacey a Stella.[[cite:g66-bbc-rjones-did]]",
         "Yn 2025, i nodi deucanmlwyddiant y dref, aeth Ruth Jones â’i ffrind yr actor Steve Speirs o amgylch Porthcawl mewn rhaglen i BBC Cymru Wales. "
         "Ailymwelodd â lleoedd ac â phobl yr oedd yn eu hadnabod yn ei phlentyndod, gan ddymuno dangos ‘the history of this beautiful seaside "
         "oasis’.[[cite:f11a-sbn-porthcawl]] Dau gan mlynedd ar ôl y Ddeddf a ddaeth â’r dramffordd i lawr i Bwll Cawl, roedd y "

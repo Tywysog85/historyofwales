@@ -535,7 +535,7 @@ RICH["dwynwen"] = dict(hEn=[
     "|| Lighthouse | 1824[[cite:g44-bbc-llanddwyn2021]]",
     "|| Church dug | 2011 and 2021[[cite:g44-bbc-llanddwyn2021]]",
     "## Ynys Llanddwyn",
-    "Llanddwyn is a small craggy isle on the south-west corner of Ynys Môn beyond Niwbwrch, in truth a peninsula cut off only very rarely by the highest tides, beside the Newborough nature reserve.[[cite:g44-visitwales-dwynwen,g44-coflein-llanddwyn]]",
+    "Llanddwyn is a small craggy isle on the south-west corner of Ynys Môn beyond Newborough, in truth a peninsula cut off only very rarely by the highest tides, beside the Newborough nature reserve.[[cite:g44-visitwales-dwynwen,g44-coflein-llanddwyn]]",
     "## Her church and her well",
     "Her church is cross-shaped, unusual in the area. Its nave was dug in 2011, and in 2021 archaeologists found the remains of older buildings beneath, perhaps a medieval priory. At her well, the movements of the fish were thought to foretell the fortunes of lovers.[[cite:g44-coflein-llanddwyn,g44-bbc-llanddwyn2021,g44-bbc-dwynwen2019,g44-visitwales-dwynwen]]",
     "## Poets and pilgrims",

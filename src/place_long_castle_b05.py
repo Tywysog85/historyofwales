@@ -500,7 +500,7 @@ _s("cb05-guide-1920", "Swansea and Gower guide, 1920", "Arweinlyfr Abertawe a G�
    "of them in Swansea Museum; Pennard church held an old barrel organ.",
    "Saif Castell Pennard ar glogwyn uwchben braich fechan o’r môr; fe’i codwyd yn y drydedd ganrif ar ddeg, ac mae’n adfail "
    "‘wedi’i hanner guddio gan y tywod sydd wedi bod yn ei gladdu’n araf ers canrifoedd’; mae’n edrych dros gwrs golff "
-   "Pennard; mae gan Fae y Tri Chlogwyn, cilfach ym Mae Oxwich, Gastell Pennard ar ei ochr ddwyreiniol a chraig fawr y Great "
+   "Pennard; mae gan Fae’r Tri Chlogwyn, cilfach ym Mae Oxwich, Gastell Pennard ar ei ochr ddwyreiniol a chraig fawr y Great "
    "Tor uwchben y traeth; cafwyd esgyrn, ysgithrau a chyrn y mamoth ac anifeiliaid hynafol eraill yn Bacon Hole a Mitchin "
    "Hole ger Pwll-du, a’r rhan fwyaf yn Amgueddfa Abertawe; roedd hen organ faril yn eglwys Pennard.",
    _AO + "swanseamumblesgo00swan")
@@ -910,19 +910,19 @@ LONG["pennard-castle"] = dict(
         "-> event-gwenllian-and-the-great-revolt.html | Gwenllian and the great revolt of 1136",
     ],
     cy=[
-        "Saif Castell Pennard ar ymyl clogwyn yng Ngŵyr, uwchben cilfach lanwol fechan Pwll Pennard lle mae’n rhedeg allan i Fae y Tri Chlogwyn.[[cite:cb05-lewis-pennard,cb05-guide-1920]] Cyfyd ei borth a’i furiau drylliedig o dwyni uchel, oherwydd mae’r tywod wedi bod yn claddu’r castell yn araf ers cannoedd o flynyddoedd.[[cite:cb05-lewis-pennard,cb05-guide-1920]] Mae’n un o gestyll mwyaf unig a hardd Cymru. Tu ôl i’w adfeilion mae hanes Gŵyr: rhyfeloedd y tywysogion Cymreig, yr arglwyddi a ddaliai’r tir, a llys a chymuned gyfan a lyncodd y tywod.",
-        "|| Saif | Uwchben Pwll Pennard, ar ochr ddwyreiniol Bae y Tri Chlogwyn[[cite:cb05-lewis-pennard,cb05-guide-1920]]",
+        "Saif Castell Pennard ar ymyl clogwyn yng Ngŵyr, uwchben cilfach lanwol fechan Pwll Pennard lle mae’n rhedeg allan i Fae’r Tri Chlogwyn.[[cite:cb05-lewis-pennard,cb05-guide-1920]] Cyfyd ei borth a’i furiau drylliedig o dwyni uchel, oherwydd mae’r tywod wedi bod yn claddu’r castell yn araf ers cannoedd o flynyddoedd.[[cite:cb05-lewis-pennard,cb05-guide-1920]] Mae’n un o gestyll mwyaf unig a hardd Cymru. Tu ôl i’w adfeilion mae hanes Gŵyr: rhyfeloedd y tywysogion Cymreig, yr arglwyddi a ddaliai’r tir, a llys a chymuned gyfan a lyncodd y tywod.",
+        "|| Saif | Uwchben Pwll Pennard, ar ochr ddwyreiniol Bae’r Tri Chlogwyn[[cite:cb05-lewis-pennard,cb05-guide-1920]]",
         "|| Codwyd | Yn y drydedd ganrif ar ddeg[[cite:cb05-clark-mma-pennard,cb05-guide-1920]]",
         "|| Cynllun | Un cwrt â mur, heb orthwr[[cite:cb05-clark-mma-pennard]]",
         "|| Enwir yn | Nhrwydded y brenin, 10 Gorffennaf 1322[[cite:cb05-cartae-1322]]",
         "|| Enw Cymraeg | Castell Pennard",
         "## Pen yr Arth",
         "Saif Pennard tua saith milltir a hanner i’r gorllewin-de-orllewin o Abertawe. Ysgrifennodd Samuel Lewis mai ystyr ei enw oedd ‘pen yr arth’, a chredai ei fod yn dod o siâp y rhan hon o’r arfordir lle mae’n ymwthio allan i Fôr Hafren.[[cite:cb05-lewis-pennard]] Rhennir y plwyf oddi wrth Benmaen gan nant fechan Pwll Pennard, ac mae’r clogwyni’n rhedeg tua’r dwyrain oddi yma at Drwyn Pwll-du.[[cite:cb05-lewis-pennard]]",
-        "Saif y castell ychydig gannoedd o lathenni uwchben aber y Pwll.[[cite:cb05-lewis-pennard]] Disgrifiodd arweinlyfr i Ŵyr o tua 1920 ef yn sefyll ‘ar glogwyn yn edrych dros fraich fechan o’r môr’, gyda Bae y Tri Chlogwyn islaw a chraig fawr y Great Tor yn codi uwchben y traeth i’r gorllewin.[[cite:cb05-guide-1920]] Mae’n lle a godwyd i’w weld gymaint ag i weld.",
+        "Saif y castell ychydig gannoedd o lathenni uwchben aber y Pwll.[[cite:cb05-lewis-pennard]] Disgrifiodd arweinlyfr i Ŵyr o tua 1920 ef yn sefyll ‘ar glogwyn yn edrych dros fraich fechan o’r môr’, gyda Bae’r Tri Chlogwyn islaw a chraig fawr y Great Tor yn codi uwchben y traeth i’r gorllewin.[[cite:cb05-guide-1920]] Mae’n lle a godwyd i’w weld gymaint ag i weld.",
         "## Gŵyr Rhwng Dwy Bobl",
         "Cwmwd Cymreig oedd Gŵyr ar un adeg, ac am gyfnod fe’i daliwyd gan Hywel ap Goronwy. Pan fu ef farw, rhoddodd Harri I hi i’w gyfaill Iarll Henry o Warwick, a wnaeth aber Tawe yn ganol ei arglwyddiaeth, a sefydlu Abertawe felly.[[cite:cb05-lloyd-gower]] Ysgrifennodd Lewis fod rhai wedi priodoli Castell Pennard i’r iarll hwn, tra credai eraill ei fod yn hŷn eto.[[cite:cb05-lewis-pennard]]",
         "Ymhell cyn y Normaniaid, bu brenhinoedd Cymru’n ymladd dros Ŵyr. Cofnoda Brut y Tywysogion i Ŵyr gael ei hanrheithio yn 968 gan Einion ab Owain, ac iddo wneud hynny’r eilwaith yn 976.[[cite:t3e-brut-einion-gower]] Yna yn 1093 daeth y Normaniaid: ‘Anrheithiodd y Ffrancod Ŵyr, Cydweli ac Ystrad Tywi; ac arhosodd y gwledydd yn ddiffeithwch.’[[cite:kw-brut-1093]]",
-        "Disgrifiodd J. E. Lloyd yr hyn a ddilynodd. Daeth gwladfawyr o Saeson i mewn, a chollodd hanner deheuol, penrhyn Gŵyr ei naws Gymreig yn fuan, tra cadwodd y bryndir i’r gogledd hi. Felly tyfodd y llinell rhwng Gŵyr Gymreig a Gŵyr Seisnig a barhaodd hyd ddyddiau Lloyd ei hun.[[cite:cb05-lloyd-gower]] Yn y rhan Seisnig, yn agos at y môr, yr oedd Pennard.",
+        "Disgrifiodd J. E. Lloyd yr hyn a ddilynodd. Daeth gwladfawyr o Saeson i mewn, a chollodd hanner deheuol penrhyn Gŵyr ei naws Gymreig yn fuan, tra cadwodd y bryndir i’r gogledd y naws honno. Felly tyfodd y llinell rhwng Gŵyr Gymreig a Gŵyr Seisnig a barhaodd hyd ddyddiau Lloyd ei hun.[[cite:cb05-lloyd-gower]] Yn y rhan Seisnig, yn agos at y môr, yr oedd Pennard.",
         "-> town-swansea.html | Abertawe",
         "## Gŵyr yn Rhyfeloedd y Tywysogion",
         "Ni adawodd y Cymry i Ŵyr fod yn esmwyth erioed. Ar 1 Ionawr 1136, yn fuan wedi marw Harri I, daeth Hywel ap Maredudd i lawr ar wastadeddau Gŵyr ac ennill buddugoliaeth fawr rywle rhwng Casllwchwr ac Abertawe. Dyna’r arwydd i wrthryfel ar draws y de.[[cite:b3f-lloyd-1136]] Yn 1192 gosododd yr Arglwydd Rhys warchae hir ar Abertawe, a bu bron i’r castell syrthio drwy newyn.[[cite:cb05-lloyd-1192]]",
@@ -955,7 +955,7 @@ LONG["pennard-castle"] = dict(
         "## Ogofâu dan y Clogwyni",
         "Mae clogwyni Pennard yn dal hanesion llawer hŷn. Ysgrifennodd Lewis am ddwy ogof hynod yn y calchfaen ar hyd de’r plwyf, lle cafwyd esgyrn llawer math o anifeiliaid. Dim ond ar hyd llwybr serth i lawr o ben y clogwyn y gellid cyrraedd un ohonynt, Bacon’s Hole.[[cite:cb05-lewis-pennard]] Ychwanegodd arweinlyfr 1920 fod Bacon Hole a Mitchin Hole wedi rhoi nifer fawr o esgyrn, ysgithrau a chyrn y mamoth ac anifeiliaid hynafol eraill, gyda darnau o grochenwaith cynnar, a’r rhan fwyaf yn cael eu cadw yn Amgueddfa Abertawe.[[cite:cb05-guide-1920]]",
         "## Pennard Heddiw",
-        "Heddiw saif y castell wrth gwrs golff Pennard, uwchben traeth Bae y Tri Chlogwyn.[[cite:cb05-guide-1920]] Nododd Lewis y calchfaen da a gloddid yn y plwyf a’i gludo ar longau i Gernyw a Dyfnaint, a’r dafarn newydd a godwyd i’r teithwyr a ddeuai bellach i weld yr arfordir.[[cite:cb05-lewis-pennard]]",
+        "Heddiw saif y castell wrth gwrs golff Pennard, uwchben traeth Bae’r Tri Chlogwyn.[[cite:cb05-guide-1920]] Nododd Lewis y calchfaen da a gloddid yn y plwyf a’i gludo ar longau i Gernyw a Dyfnaint, a’r dafarn newydd a godwyd i’r teithwyr a ddeuai bellach i weld yr arfordir.[[cite:cb05-lewis-pennard]]",
         "Mae gan Bennard ei fardd hefyd. Ymsefydlodd Vernon Watkins, a alwodd Dylan Thomas yn ‘y Cymro mwyaf dwys a medrus sy’n ysgrifennu cerddi yn Saesneg’, ym Mhennard wedi priodi yn 1944, gan fyw ar Glogwyni Pennard.[[cite:g55-wo-vwat,pm-vwat-dwb]] O’i gartref edrychai allan dros yr un bae ag y mae’r castell yn ei wylio.",
         "-> person-vernon-watkins.html | Vernon Watkins, bardd Gŵyr",
         "Safwch yn y porth heddiw ac mae holl hanes Gŵyr fel petai’n gorwedd o’ch cwmpas. Islaw mae’r gilfach lle deuai cychod i mewn gynt. Tu hwnt i’r bae mae bryniau Gŵyr Gymreig, lle cadwodd y Cymry eu tir eu hunain. Rywle dan y twyni mae caeau ffi Pennard a’r hen eglwys. Ac o gwmpas, mae’r tywod yn dal ati gyda’i waith araf.[[cite:cb05-lewis-pennard,cb05-lloyd-gower,cb05-guide-1920]]",
@@ -977,7 +977,7 @@ PLACES = [
      "Castell teulu de Londres wrth y cerrig sarn dros Ewenni, gydag un o’r gorthwrau carreg cynharaf yng Nghymru a charreg Arthmael."),
     ("pennard-castle", "Pennard Castle", "Castell Pennard", "medieval", 51.57651, -4.10205, "13th century", "castle", "",
      "A small walled castle on the cliff above Three Cliffs Bay in Gower, where the county court of Gower once sat, slowly buried by blown sand.",
-     "Castell bychan â mur ar y clogwyn uwchben Bae y Tri Chlogwyn yng Ngŵyr, lle bu llys sir Gŵyr yn eistedd unwaith, ac sy’n cael ei gladdu’n araf gan dywod."),
+     "Castell bychan â mur ar y clogwyn uwchben Bae’r Tri Chlogwyn yng Ngŵyr, lle bu llys sir Gŵyr yn eistedd unwaith, ac sy’n cael ei gladdu’n araf gan dywod."),
 ]
 
 
@@ -985,6 +985,6 @@ PLACES = [
 PHOTOS = {
     "llawhaden-castle": ("Approaching Llawhaden Castle from the village - geograph.org.uk - 1019890.jpg", "Llawhaden Castle, the bishops' castle, seen from the village", "Castell Llanhuadain, castell yr esgobion, o'r pentref", "Andrew Hill, CC BY-SA 2.0"),
     "ogmore-castle": ("Ogmore Castle 5085.jpg", "Ogmore Castle beside the river, with its stepping stones", "Castell Ogwr wrth yr afon, gyda'i gerrig camu", "Ewan Topping, CC BY 2.0"),
-    "pennard-castle": ("Pennard Castle - geograph.org.uk - 870027.jpg", "The ruins of Pennard Castle above Three Cliffs Bay in Gower", "Adfeilion Castell Pennard uwchben Bae y Tri Chlogwyn yng Ngŵyr", "Graham Taylor, CC BY-SA 2.0"),
+    "pennard-castle": ("Pennard Castle - geograph.org.uk - 870027.jpg", "The ruins of Pennard Castle above Three Cliffs Bay in Gower", "Adfeilion Castell Pennard uwchben Bae’r Tri Chlogwyn yng Ngŵyr", "Graham Taylor, CC BY-SA 2.0"),
     "newcastle-castle-bridgend": ("Newcastle Castle Bridgend.jpg", "Newcastle Castle on its hill above Bridgend", "Castell y Castellnewydd ar ei fryn uwchben Pen-y-bont ar Ogwr", "MRNasher, public domain"),
 }

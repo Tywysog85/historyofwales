@@ -65,7 +65,7 @@ LONG["stilltud-church"] = dict(
     en=[
         "St Illtud’s Church, Eglwys Sant Illtud, stands in a hollow below the old town of Llanilltud Fawr, Llantwit Major, "
         "in the Vale of Glamorgan. This is the home of Illtud’s community, where he founded his monastery and school about AD 500, "
-        "believed to be the earliest centre of learning in Britain, and in its Galilee Chapel it keeps the finest "
+        "long held to be the first school of Britain and the oldest centre of learning in Britain, and in its Galilee Chapel it keeps the finest "
         "collection of early Christian crosses and carved stones in Wales outside the National Museum.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Founded | By Illtud, about AD 500[[cite:g08-vale-stilltud,g08-dwb-illtud]]",
         "|| The church | Built from the 1200s, near where the college stood[[cite:g08-vale-stilltud]]",
@@ -191,12 +191,12 @@ LONG["stilltud-church"] = dict(
         "Fifteen centuries after Illtud gathered his scholars here, his church still stands in their town. Kings and "
         "abbots raised their crosses in it, raiders burned it, the Normans gave its wealth away and Iolo dug its buried pillar "
         "out of the earth, and still it keeps the name of the knight who became the teacher of the saints. Llanilltud Fawr, "
-        "the great church of Illtud, is rightly called the first school of Britain.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
+        "the great church of Illtud, is long held to be the first school of Britain, the oldest centre of learning in Britain.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "-> place-llanilltud.html | Llantwit Major, Illtud’s monastery and town",
     ],
     cy=[
         "Saif Eglwys Sant Illtud mewn pant islaw hen dref Llanilltud Fawr, ym Mro Morgannwg. Dyma gartref cymuned Illtud, lle sefydlodd "
-        "ef ei fynachlog a’i ysgol tua 500 OC, y credir mai hi oedd canolfan ddysg gynharaf Prydain, ac yn ei Chapel "
+        "ef ei fynachlog a’i ysgol tua 500 OC, a ystyrir ers canrifoedd yn ysgol gyntaf Prydain a chanolfan ddysg hynaf Prydain, ac yn ei Chapel "
         "Galilea mae’n cadw’r casgliad gorau o groesau a meini cerfiedig Cristnogol cynnar yng Nghymru y tu allan i’r "
         "Amgueddfa Genedlaethol.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "|| Sefydlwyd | Gan Illtud, tua 500 OC[[cite:g08-vale-stilltud,g08-dwb-illtud]]",
@@ -318,7 +318,7 @@ LONG["stilltud-church"] = dict(
         "Bymtheg canrif wedi i Illtud gasglu ei ysgolheigion yma, mae ei eglwys yn dal i sefyll yn eu tref. Cododd brenhinoedd "
         "ac abadau eu croesau ynddi, llosgodd herwyr hi, rhoddodd y Normaniaid ei chyfoeth i ffwrdd a chloddiodd Iolo ei "
         "philer claddedig o’r ddaear, ac mae’n dal i gadw enw’r marchog a ddaeth yn athro’r saint. Gelwir Llanilltud Fawr, "
-        "llan fawr Illtud, yn gywir yn ysgol gyntaf Prydain.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
+        "llan fawr Illtud, ers canrifoedd yn ysgol gyntaf Prydain, canolfan ddysg hynaf Prydain.[[cite:g08-vale-stilltud,g83-nct-llanilltud]]",
         "-> place-llanilltud.html | Llanilltud Fawr, mynachlog a thref Illtud",
     ],
 )

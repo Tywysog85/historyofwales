@@ -101,10 +101,10 @@ RECONS = [
          about=[
              ("I made this 3D reconstruction of Dinefwr myself. It shows the castle in about 1257, when it was a stronghold of the princes "
               "of Deheubarth: the great round keep at one end of the five-sided inner ward, the Welsh gateway beside it, the outer ward "
-              "along the ridge, and the wide Tywi valley below. The keep and the gate are usually given to Rhys Gryg, who died in 1234.",
+              "along the ridge, and the wide Tywi valley below. The great round keep is usually given to Rhys Gryg, who died in 1234.",
               "Gwnes i’r ailgread 3D hwn o Ddinefwr fy hun. Mae’n dangos y castell tua 1257, pan oedd yn gadarnle i dywysogion "
               "Deheubarth: y gorthwr crwn mawr ar un pen i’r ward fewnol bum ochr, y porth Cymreig wrth ei ymyl, y beili allanol ar "
-              "hyd y grib, a dyffryn llydan Tywi islaw. Rhoddir y gorthwr a’r porth fel arfer i Rys Gryg, a fu farw yn 1234."),
+              "hyd y grib, a dyffryn llydan Tywi islaw. Rhoddir y gorthwr crwn mawr fel arfer i Rys Gryg, a fu farw yn 1234."),
              ("The ridge, the wards and the walls that still stand guide the plan: an inner ward of about 50 by 28 metres and a keep "
               "about 13.5 metres across, with its raised doorway and sloping base. The smaller north-west tower is shown in its early round "
               "form. The upper storeys, the roofs, the wall tops, the limewashed stone hall, the gates and the buildings of the outer ward are my "
