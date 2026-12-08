@@ -50,7 +50,7 @@ def main():
     for k, name in enumerate(todo):
         q = urllib.parse.quote(name, safe="")
         data = None
-        for w in ("1280", "960", ""):
+        for w in ("1280", "960", "500", "330", ""):
             try:
                 data = get(f"https://commons.wikimedia.org/wiki/Special:FilePath/{q}" + (f"?width={w}" if w else ""))
                 break

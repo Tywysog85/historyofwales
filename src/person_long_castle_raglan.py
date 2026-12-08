@@ -170,7 +170,7 @@ LONG["william-herbert"] = dict(
 LONG["henry-somerset-worcester"] = dict(
     refs=[COXE, PHILLIPS, DWB],
     en=[
-        "Henry Somerset, fifth Earl and first Marquess of Worcester, was lord of Raglan when the Civil War came, and he gave almost everything he had to the king. He raised an army at his own cost and lent the king great sums that he would not take back.[[cite:cw-dwb-somerset,rg-coxe-marquis]] In 1646, an old man of 84 by the count of the camp letters, he held Raglan through one of the longest sieges of the war, and it was almost the last fortress in the kingdom to fall.[[cite:rg-ph-letters,rg-coxe-marquis]]",
+        "Henry Somerset, fifth Earl and first Marquess of Worcester, was lord of Raglan when the Civil War came, and he gave almost everything he had to the king. He raised an army at his own cost and lent the king great sums that he would not take back.[[cite:cw-dwb-somerset,rg-coxe-marquis]] In 1646, at about sixty-nine, he held Raglan through one of the longest sieges of the war, and it was almost the last fortress in the kingdom to fall.[[cite:rg-ph-letters,rg-coxe-marquis]]",
         "|| Born | About 1577[[cite:cw-dwb-somerset]]",
         "|| Father | Edward Somerset, fourth Earl of Worcester[[cite:cw-dwb-somerset,rg-coxe-later]]",
         "|| Titles | Lord Herbert of Chepstow; fifth Earl of Worcester; Marquess of Worcester, November 1642[[cite:cw-dwb-somerset]]",
@@ -238,7 +238,7 @@ LONG["henry-somerset-worcester"] = dict(
         "-> town-raglan.html | Raglan village",
     ],
     cy=[
-        "Henry Somerset, pumed Iarll ac Ardalydd cyntaf Caerwrangon, oedd arglwydd Rhaglan pan ddaeth y Rhyfel Cartref, a rhoddodd bron y cyfan oedd ganddo i’r brenin. Cododd fyddin ar ei gost ei hun a rhoi benthyg symiau mawr i’r brenin na fynnai eu cael yn ôl.[[cite:cw-dwb-somerset,rg-coxe-marquis]] Yn 1646, yn hen ŵr 84 oed yn ôl llythyrau’r gwersyll, daliodd Raglan drwy un o warchaeau hwyaf y rhyfel, a hi oedd bron y gaer olaf yn y deyrnas i syrthio.[[cite:rg-ph-letters,rg-coxe-marquis]]",
+        "Henry Somerset, pumed Iarll ac Ardalydd cyntaf Caerwrangon, oedd arglwydd Rhaglan pan ddaeth y Rhyfel Cartref, a rhoddodd bron y cyfan oedd ganddo i’r brenin. Cododd fyddin ar ei gost ei hun a rhoi benthyg symiau mawr i’r brenin na fynnai eu cael yn ôl.[[cite:cw-dwb-somerset,rg-coxe-marquis]] Yn 1646, ac yntau tua thrigain a naw oed, daliodd Raglan drwy un o warchaeau hwyaf y rhyfel, a hi oedd bron y gaer olaf yn y deyrnas i syrthio.[[cite:rg-ph-letters,rg-coxe-marquis]]",
         "|| Ganed | Tua 1577[[cite:cw-dwb-somerset]]",
         "|| Ei dad | Edward Somerset, pedwerydd Iarll Caerwrangon[[cite:cw-dwb-somerset,rg-coxe-later]]",
         "|| Ei deitlau | Arglwydd Herbert o Gas-gwent; pumed Iarll Caerwrangon; Ardalydd Caerwrangon, Tachwedd 1642[[cite:cw-dwb-somerset]]",

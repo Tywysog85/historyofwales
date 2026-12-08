@@ -20,6 +20,12 @@ _DREF = ("w", "Amgueddfa Cymru – Museum Wales", "Dre-fach Felindre and the Woo
          "https://museum.wales/blog/2126/Dre-fach-Felindre-and-the-Woollen-Industry-/")
 
 LONG["The Llanidloes rising"] = dict(
+    top="great-oak",  # the page picture (Great Oak Street) is set in src/pictures.py PAGE; these two are in the text
+    figs={
+        "ll-hall": ("Old Market Hall, Llanidloes, Powys.jpg", "Rosser1954", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+                    "The Old Market Hall at the crossroads of Llanidloes, at the heart of the town the Chartists held in 1839",
+                    "Yr Hen Neuadd Farchnad ar groesffordd Llanidloes, yng nghanol y dref a ddaliodd y Siartwyr yn 1839", 1280, 719),
+    },
     en=[
         "In the spring of 1839 the flannel town of Llanidloes, on the upper Severn, rose for the People’s Charter. A crowd broke open the Trewythen Arms to free men held there by policemen sent from London, and for about a week the town was in the hands of the Chartists. It came months before the march on Newport.",
         "|| When | The last days of April 1839; Thomas Powell came to the town on 30 April[[cite:wl-spectator-1839,t3b-dwb-tpowell]]",

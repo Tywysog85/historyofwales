@@ -317,7 +317,7 @@ LONG["The Millennium Stadium"] = dict(
     en=[
         "On 26 June 1999 the Millennium Stadium opened in the heart of Cardiff, and Wales marked the day by beating South Africa, the world champions, for the first time ever.[[cite:g17-bbc-stadium-1999,g17-stadium-history]]",
         "|| Opened | 26 June 1999",
-        "|| Seats | 73,931",
+        "|| Seats | 74,500",
         "|| Roof | Closes over the pitch",
         "|| Cost | £121 million",
         "## On the old Arms Park",
@@ -331,7 +331,7 @@ LONG["The Millennium Stadium"] = dict(
     cy=[
         "Ar 26 Mehefin 1999 agorodd Stadiwm y Mileniwm yng nghanol Caerdydd, a nododd Cymru’r diwrnod drwy guro De Affrica, pencampwyr y byd, am y tro cyntaf erioed.[[cite:g17-bbc-stadium-1999,g17-stadium-history]]",
         "|| Agorwyd | 26 Mehefin 1999",
-        "|| Seddau | 73,931",
+        "|| Seddau | 74,500",
         "|| To | Yn cau dros y cae",
         "|| Cost | £121 miliwn",
         "## Ar yr hen Barc yr Arfau",
