@@ -157,12 +157,15 @@ SHOW = True   # Ifan OKed the preview on 7 Dec 2026 and asked for more pages
 def add(name, text):
     """Puts the In Brief box on the page, just above "What the labels mean" (or after the hero if that is missing)."""
     b = BRIEF.get(name) if SHOW else None
+    at = '<i class="ib-at"></i>'   # a page that says where its box goes (person pages, 7 Dec 2026)
     if not b or 'class="in-brief"' in text:
-        return text
+        return text.replace(at, "")
     box = ('<aside class="in-brief" aria-label="In brief"><p class="eyebrow"><span class="l-en" lang="en">In Brief</span>'
            '<span class="l-cy" lang="cy">Yn Gryno</span></p>'
            f'<p class="ib-txt"><span class="l-en" lang="en">{html.escape(b["en"], False)}</span>'
            f'<span class="l-cy" lang="cy">{html.escape(b["cy"], False)}</span></p></aside>')
+    if at in text:
+        return text.replace(at, box, 1)
     if _AT in text:
         return text.replace(_AT, box + _AT, 1)
     i = text.find("</header>")

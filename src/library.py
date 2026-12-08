@@ -778,17 +778,17 @@ def read_btn(page):
     b = dict(b, en=_the(b["en"]), cy=b["cy"][0].lower() + b["cy"][1:] if b["cy"].startswith("Y ") else b["cy"])
     if c:
         o_cy = "o’r " + b["cy"][2:] if b["cy"].startswith("y ") else "o " + b["cy"]
-        return (f'<a class="btn solid" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", " + o_cy)} →</a> ')
+        return (f'<a class="btn solid lib-go" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", " + o_cy)} →</a> ')
     href = f'library-{b["id"]}.html'
     o_en, o_cy = b.get("orig", ("Welsh", "Gymraeg"))
     if b.get("welshOnly"):
         w_en, w_cy = b.get("welshIn", ("the medieval Welsh", "y Gymraeg ganoloesol"))
-        return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, in " + w_en, "Darllen " + b["cy"] + " yn llawn, yn " + w_cy)} →</a> ')
+        return (f'<a class="btn solid lib-go" href="{href}">{bi("Read " + b["en"] + " in full, in " + w_en, "Darllen " + b["cy"] + " yn llawn, yn " + w_cy)} →</a> ')
     if b.get("latinOnly"):     # an old book of sources in Latin (latinOnly=True): one column, lang="la", no English
-        return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, in Latin", "Darllen " + b["cy"] + " yn llawn, yn Lladin")} →</a> ')
+        return (f'<a class="btn solid lib-go" href="{href}">{bi("Read " + b["en"] + " in full, in Latin", "Darllen " + b["cy"] + " yn llawn, yn Lladin")} →</a> ')
     if b.get("englishOnly"):   # an old book written in English (englishOnly=True): one column, no Welsh
-        return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, in English", "Darllen " + b["cy"] + " yn llawn, yn Saesneg")} →</a> ')
-    return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, the " + o_en + " beside the English", "Darllen " + b["cy"] + " yn llawn, y " + o_cy + " wrth ochr y Saesneg")} →</a> ')
+        return (f'<a class="btn solid lib-go" href="{href}">{bi("Read " + b["en"] + " in full, in English", "Darllen " + b["cy"] + " yn llawn, yn Saesneg")} →</a> ')
+    return (f'<a class="btn solid lib-go" href="{href}">{bi("Read " + b["en"] + " in full, the " + o_en + " beside the English", "Darllen " + b["cy"] + " yn llawn, y " + o_cy + " wrth ochr y Saesneg")} →</a> ')
 
 
 CSS = """

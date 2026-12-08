@@ -109,7 +109,9 @@ button { font: inherit; color: inherit }
 .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .7rem 1.25rem; border-radius: 999px; border: 1px solid var(--ink); text-decoration: none; font-weight: 700; font-size: .95rem; cursor: pointer; background: transparent; transition: background .2s, color .2s }
 .btn.solid { background: var(--ink); color: var(--night) }
 :where(p:has(> .btn ~ .btn)) { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem }
-.btn:hover { background: var(--dragon-deep); border-color: var(--dragon-deep); color: #fff }
+/* red only under a mouse: a phone keeps "hover" on whatever a finger last touched, so the button looked red one moment and cream the next (Ifan, 7 Dec 2026) */
+@media (hover: hover) { .btn:hover { background: var(--dragon-deep); border-color: var(--dragon-deep); color: #fff } }
+.btn:focus-visible { background: var(--dragon-deep); border-color: var(--dragon-deep); color: #fff }
 .ticker { position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid rgba(236,233,225,.12); background: rgba(14,17,24,.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px) }
 .ticker .wrap { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 1rem; padding-block: 1rem }
 .ticker b { display: block; font-family: var(--f-display); font-weight: 400; font-size: clamp(1.5rem, 3.6vw, 2.4rem); line-height: 1; font-variant-numeric: tabular-nums }
