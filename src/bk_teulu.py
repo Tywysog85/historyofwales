@@ -153,7 +153,7 @@ P_EN = [
     "!! place-cilmeri",
     "## Reading More",
     "Sean Davies’s War and Society in Medieval Wales 633–1283: Welsh Military Institutions (University of Wales Press, 2004) is the book behind this page, and the place to start. Gerald’s Description of Wales and his Itinerary, in Sir Richard Colt Hoare’s translation (Everyman, 1908), are free to read online. On this site, read on in the long reads on the Welsh longbow and on why Wales has so many castles, and in the pages on the battles of Meigen, Mynydd Carn, Crug Mawr and Crogen.",
-    "For me, the teulu is the heart of it. Fifty men on good horses, in the red cloaks their lord had given them, sworn to him and to each other, riding out of the hall at first light behind the penteulu: that small band, again and again, was what stood between Wales and the greatest powers of the age. They were as good as any soldiers in Europe, and they fought, as Gerald said, for liberty.",
+    "The teulu is the heart of it. Fifty men on good horses, in the red cloaks their lord had given them, sworn to him and to each other, riding out of the hall at first light behind the penteulu: that small band, again and again, was what stood between Wales and the greatest powers of the age. They were as good as any soldiers in Europe, and they fought, as Gerald said, for liberty.",
 ]
 
 P_CY = [
@@ -203,7 +203,7 @@ P_CY = [
     "!! place-cilmeri",
     "## Darllen Rhagor",
     "Llyfr Sean Davies, War and Society in Medieval Wales 633–1283: Welsh Military Institutions (Gwasg Prifysgol Cymru, 2004), yw’r llyfr y tu ôl i’r dudalen hon, a’r man i ddechrau. Mae Disgrifiad o Gymru a Hanes y Daith gan Gerallt, yng nghyfieithiad Saesneg Syr Richard Colt Hoare (Everyman, 1908), i’w darllen am ddim ar-lein. Ar y wefan hon, darllenwch ymlaen yn yr erthyglau ar y bwa hir Cymreig ac ar pam fod gan Gymru gynifer o gestyll, ac yn y tudalennau ar frwydrau Meigen, Mynydd Carn, Crug Mawr a Chrogen.",
-    "I mi, y teulu yw calon y cyfan. Hanner cant o wŷr ar feirch da, yn y clogynnau cochion a roddodd eu harglwydd iddynt, wedi tyngu iddo ac i’w gilydd, yn marchogaeth allan o’r neuadd ar doriad gwawr y tu ôl i’r penteulu: y fintai fach honno, dro ar ôl tro, a safai rhwng Cymru a grymoedd mwyaf yr oes. Roeddent cystal ag unrhyw filwyr yn Ewrop, ac ymladdent, fel y dywedodd Gerallt, dros ryddid.",
+    "Y teulu yw calon y cyfan. Hanner cant o wŷr ar feirch da, yn y clogynnau cochion a roddodd eu harglwydd iddynt, wedi tyngu iddo ac i’w gilydd, yn marchogaeth allan o’r neuadd ar doriad gwawr y tu ôl i’r penteulu: y fintai fach honno, dro ar ôl tro, a safai rhwng Cymru a grymoedd mwyaf yr oes. Roeddent cystal ag unrhyw filwyr yn Ewrop, ac ymladdent, fel y dywedodd Gerallt, dros ryddid.",
 ]
 
 STORY = dict(id="teulu-and-llu", era="medieval", art="castle", mins=13, figs={},
