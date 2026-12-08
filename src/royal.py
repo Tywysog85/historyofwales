@@ -557,7 +557,7 @@ NORTH = [
   places=[],
   rulers=[
    R(550, "fl. c. 550", "Eliffer Gosgorddfawr", "Eliffer of the Great Retinue, father of the kings of Efrog.", "Tad brenhinoedd Efrog."),
-   R(570, "d. 580", "Peredur ab Eliffer", "King of Efrog with his brother Gwrgi. Welsh tradition remembers the name Peredur as the hero of the tale Peredur fab Efrog.", "Brenin Efrog gyda’i frawd Gwrgi. Cofia traddodiad Cymru’r enw Peredur fel arwr y chwedl Peredur fab Efrog.", key=True),
+   R(570, "d. 580", "Peredur ab Eliffer", "King of Efrog with his brother Gwrgi. Welsh tradition remembers the name Peredur as the hero of the story Peredur fab Efrog.", "Brenin Efrog gyda’i frawd Gwrgi. Cofia traddodiad Cymru’r enw Peredur fel arwr y chwedl Peredur fab Efrog.", key=True),
    R(570.1, "d. 580", "Gwrgi ab Eliffer"),
   ]),
 ]

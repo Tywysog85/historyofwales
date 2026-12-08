@@ -131,7 +131,7 @@ GROUPS = [  # (the group it goes after on books.html, the new group)
    en_t="A Welsh lawyer’s pocket lawbook of the law of Dyfed, which spent some two hundred years in Boston, Massachusetts, before the National Library of Wales bought it home in 2012.",
    cy_t="Llyfr cyfraith poced cyfreithiwr o Gymro, â chyfraith Dyfed, a dreuliodd tua dau gan mlynedd yn Boston, Massachusetts, cyn i Lyfrgell Genedlaethol Cymru ei brynu adref yn 2012."),
  ])),
- ("lawbooks", dict(id="tales", en="Tales, histories and lore", cy="Chwedlau, hanesion a doethineb", books=[
+ ("lawbooks", dict(id="tales", en="Stories, histories and lore", cy="Chwedlau, hanesion a doethineb", books=[
   dict(id="peniarth-6", en="Peniarth 6: the oldest Mabinogi", cy="Peniarth 6: y Mabinogi hynaf", date="13th century", dateCy="y drydedd ganrif ar ddeg",
    whereEn="National Library of Wales (Peniarth MS 6)", whereCy="Llyfrgell Genedlaethol Cymru (Peniarth 6)", pic=FIGS["starling"],
    en_t="A few small leaves that hold the oldest written text of the Mabinogi: fragments of Branwen and Manawydan, and of Geraint son of Erbin, perhaps a century older than the White Book of Rhydderch.",

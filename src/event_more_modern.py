@@ -2034,7 +2034,7 @@ CITES["mx-s4ctl-wiki"] = wp("Timeline of S4C", "Timeline_of_S4C",
 ADD["Gwynfor and S4C"] = dict(en=[
     "## The man who made the stand",
     "Gwynfor Evans was President of Plaid Cymru for thirty-six years from 1945, and in 1966 he became the party’s first member of Parliament. He was a pacifist and a committed Christian.[[cite:g14-bbc-gwynfor2005,g14-dwb-gwynfor]]",
-    "Television in Welsh was an old cause for him. He served on the Welsh Broadcasting Council from 1957 to 1960, and in 1962 he was among the leading Welshmen who set up Teledu Cymru, the first television service to broadcast in Welsh.[[cite:g16-ind-gwynfor]]",
+    "Television in Welsh was an old cause for him. He served on the Welsh Broadcasting Council from 1957 to 1960, and in 1962 he was among the leading Welshmen who set up Teledu Cymru, the first television company for Wales alone, with programmes in Welsh.[[cite:g16-ind-gwynfor]]",
     "## Years of waiting",
     "Before S4C, BBC Wales and HTV between them made more than fifteen hours a week of programmes in Welsh, but it was hard to find good places for them in the schedules, and every Welsh programme pushed an English one off the network. A channel of its own was the answer most Welsh speakers wanted, and many who spoke no Welsh agreed.[[cite:g16-tbs-s4c,g16-guardian-gwynfor]]",
     "In 1977 the Annan Committee on broadcasting backed a television service for Wales that would “lead to social and cultural harmony in Wales”.[[cite:g16-tbs-s4c]] Through the 1970s Gwynfor campaigned for a Welsh-language fourth channel, and in the election of 1979 the Conservatives promised without reservation to create one.[[cite:g16-guardian-gwynfor,g16-bbc-gwynfordies]]",
@@ -2048,7 +2048,7 @@ ADD["Gwynfor and S4C"] = dict(en=[
 ], cy=[
     "## Y dyn a safodd",
     "Bu Gwynfor Evans yn Llywydd Plaid Cymru am dri deg chwech o flynyddoedd o 1945, ac yn 1966 daeth yn aelod seneddol cyntaf y blaid. Roedd yn heddychwr ac yn Gristion o argyhoeddiad.[[cite:g14-bbc-gwynfor2005,g14-dwb-gwynfor]]",
-    "Hen achos iddo oedd teledu Cymraeg. Bu’n aelod o Gyngor Darlledu Cymru o 1957 i 1960, ac yn 1962 roedd ymhlith y Cymry blaenllaw a sefydlodd Deledu Cymru, y gwasanaeth teledu cyntaf i ddarlledu yn Gymraeg.[[cite:g16-ind-gwynfor]]",
+    "Hen achos iddo oedd teledu Cymraeg. Bu’n aelod o Gyngor Darlledu Cymru o 1957 i 1960, ac yn 1962 roedd ymhlith y Cymry blaenllaw a sefydlodd Deledu Cymru, y cwmni teledu cyntaf i Gymru yn unig, gyda rhaglenni Cymraeg.[[cite:g16-ind-gwynfor]]",
     "## Blynyddoedd o aros",
     "Cyn S4C, roedd BBC Cymru a HTV rhyngddynt yn gwneud mwy na phymtheg awr yr wythnos o raglenni Cymraeg, ond roedd yn anodd cael lle da iddynt yn yr amserlenni, ac roedd pob rhaglen Gymraeg yn gwthio un Saesneg oddi ar y rhwydwaith. Sianel ei hun oedd yr ateb a fynnai’r rhan fwyaf o siaradwyr Cymraeg, ac roedd llawer na siaradai Gymraeg yn cytuno.[[cite:g16-tbs-s4c,g16-guardian-gwynfor]]",
     "Yn 1977 cefnogodd Pwyllgor Annan ar ddarlledu wasanaeth teledu i Gymru a fyddai’n arwain at gytgord cymdeithasol a diwylliannol yng Nghymru.[[cite:g16-tbs-s4c]] Drwy’r 1970au ymgyrchodd Gwynfor am bedwaredd sianel Gymraeg, ac yn etholiad 1979 addawodd y Ceidwadwyr yn ddiamod y byddent yn creu un.[[cite:g16-guardian-gwynfor,g16-bbc-gwynfordies]]",
