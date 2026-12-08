@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **In Brief `about` gotchas (8 Dec 2026):** `events` must be a list of 3-tuples `(name, "YYYY-MM-DD" or "YYYY", place)` and `homeLocation` a list, never a bare string; a bare event name stops the build in `inbrief.ld` ("too many values to unpack"). In cite marks, `"[[cite:" + K + "a,b]]"` prefixes only the first key: write each key in full.
 - **Commons 429 on new pictures (8 Dec 2026):** when `tools/fetch_photos.py` gets "Too many requests", fetch the Geograph original (`curl geograph.org.uk/photo/<n>`, grep `s0.geograph.org.uk/photos/...jpg`) and save it under the same id with `fetch_photos.pid(name)`, writing both webp sizes and the `src/photo_files.json` line.
 - **Second fact-check, in practice (7 Dec 2026):** give the checker its own worktree with the writers' branches merged; it fixes the new `five_ten_*`/`textintro_*` files, then grep `inbrief_*`/`faq_*` of the same batch for the facts it changed (In Brief/FAQ are written before the check). `inbrief.py` keeps the FIRST entry (setdefault): a page already in `inbrief_top1.py` ignores a later batch file.
 Short forms; full wording in the archive (see the pointer at the end).
