@@ -624,7 +624,7 @@ footer .big span { color: var(--red) }
 .era-places a:hover, .trail-card:hover { transform: translateY(-3px) }
 .chapters { border-radius: var(--r) }
 .btn { transition: background .2s, color .2s, transform .2s var(--ease), border-color .2s }
-.btn:hover { transform: translateY(-2px) }
+@media (hover: hover) { .btn:hover { transform: translateY(-2px) } }
 .quiz { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: clamp(1.2rem, 3.5vw, 2.2rem); max-width: none }
 #quiz { background: transparent }
 @media (prefers-reduced-motion: reduce) {
@@ -1701,3 +1701,12 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .pager a.btn.pg-next { display: grid; gap: .25rem; justify-items: start; text-align: left; background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-left: 4px solid var(--gold); border-radius: 0 14px 14px 0; padding: .9rem 1.2rem; flex: 1 1 18rem; font-weight: 600; line-height: 1.35 }
 .pager a.btn.pg-next:hover { border-color: var(--gold) }
 .pager a.btn.pg-next .pg-why { color: var(--gold); opacity: 1; text-transform: uppercase; letter-spacing: .06em }
+
+/* "Read it in full in the library" buttons: red all the time, on phones and computers alike (Ifan, 7 Dec 2026) */
+.btn.lib-go, .btn.lib-go:hover, .btn.lib-go:focus-visible { background: var(--dragon-deep); border-color: var(--dragon-deep); color: #fff }
+
+/* Smaller gaps between the boxes under a page head, on phones and computers alike (Ifan, 7 Dec 2026: "too many big gaps") */
+.era-hero ~ section { padding-bottom: clamp(1rem, 2.5vw, 2.2rem) }
+.era-hero ~ section .in-brief:last-child { margin-bottom: 0 }
+.era-hero ~ section:not(.tight) { padding-top: clamp(1rem, 2.5vw, 2.2rem) }
+.era-hero + section { padding-top: clamp(1.2rem, 2.5vw, 2rem) }

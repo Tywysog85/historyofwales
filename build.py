@@ -1966,15 +1966,17 @@ def person_page(p):
     pager = (f'<a class="btn" href="person-{prev_p[0]}.html">← {bi(prev_p[3], prev_p[4])}</a>' if prev_p else f'<a class="btn" href="era-{eid}.html">← {bi(era["en"], era["cy"])}</a>') + \
             (f'<a class="btn solid" href="person-{next_p[0]}.html">{bi(next_p[3], next_p[4])} →</a>' if next_p else '<a class="btn solid" href="people.html">' + bi("All people", "Pawb") + " →</a>")
     fld = FIELD_LABEL.get(P2.FIELD.get(slug))
-    meta = (f'<div class="person-meta"><span>{bi(p[2], date_cy(p[2]))}</span> {EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
+    # Top of a person page (Ifan, 7 Dec 2026, "can the page be laid out better?"): the In Brief first (src/inbrief.py puts it
+    # at the empty "ib-at" mark), then one row of labels, then one row of links and the library button, then the story; the dates are
+    # already in the hero, so they are not repeated here, and "What the name means" waits until after the story.
+    meta = (f'<i class="ib-at"></i><div class="person-meta">{EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
             + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "")
             + "".join(f' <a href="people.html?field={k}">{bi(*FIELD_LABEL[k])}</a>' for k in P2.EXTRA_OF.get(slug, [])) + '</div>' + EVID.what(bi, EVID.person_kind(p)) + first_badge(slug))
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug) + see_links(slug)
-    meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     lib_btn = LIB.read_btn(f"person-{slug}.html")   # a life of this person printed in full in the library (src/library.py)
     lib_btn = lib_btn or LIB.scan_btn(f"person-{slug}.html")   # or his own book kept as a scan (SCAN_TOP)
     lib_btn = PP.jump(slug, bi) + lib_btn   # a poet: straight down to his poems (src/poet_poems.py)
-    meta += f'<p class="l-links">{lib_btn}</p>' if lib_btn else ""
+    meta += f'<div class="p-go">{rl}{lib_btn}</div>' if rl or lib_btn else ""   # links and buttons in one row that wraps
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose", figs=(full or {}).get("figs")) if coded else paras(long_en, long_cy)  # a fuller page may have pictures ("!! key" in its figs)
     if full:  # laid out like a long read
@@ -1984,7 +1986,7 @@ def person_page(p):
                 + story_toc(x, ids) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + PP.box(slug, bi, e) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
+            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + PP.box(slug, bi, e) + body + NM.person_box(slug, bi) + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True).replace("<section>", '<section class="p-top">', 1)
             + author_books(slug)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
@@ -2320,6 +2322,18 @@ EXTRA_PAGE_CSS = """
 .lede { color: var(--muted); max-width: 40rem; font-size: 1.15rem }
 .person-meta { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-family: var(--f-mono); font-size: .8rem; color: var(--muted); margin-bottom: 1.5rem }
 .person-meta a { color: var(--ink) }
+.person-meta + .evi-what { margin: -1rem 0 1.1rem }
+.p-go { display: flex; flex-wrap: wrap; align-items: center }
+.p-go { gap: .5rem; margin: 0 0 1.6rem; font-size: .86rem }
+.p-go > a:not(.btn) { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; padding: .3rem .85rem; border: 1px solid var(--edge); border-left: 3px solid var(--gold); border-radius: 999px; color: var(--ink); text-decoration: none; line-height: 1.3 }
+.p-go > a:not(.btn):hover { border-color: var(--gold); border-left-color: var(--gold) }
+:root .p-go .btn { white-space: normal; text-align: left; font-size: .9rem; padding: .5rem 1rem; border-radius: 1rem; min-height: 44px; line-height: 1.35 }  /* still 44 px to tap, but not a huge pill on phones */
+.p-top { padding-top: clamp(1.2rem, 3vw, 2.4rem) }
+.p-top .in-brief { margin-bottom: 1rem }
+.p-top .person-meta { margin-bottom: .9rem }
+.p-top .person-meta + .evi-what { margin: -.5rem 0 .9rem }
+/* the person's own picture is already at the top, on phones too (Ifan, 7 Dec 2026: too much scrolling before the story) */
+.p-top figure.photo.portrait.top-dup { display: none }
 .share { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center }
 .era-events .links { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: .3rem }
 .era-events h3 a { text-decoration-color: var(--line); text-underline-offset: 4px }
