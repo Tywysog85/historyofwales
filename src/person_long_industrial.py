@@ -8,6 +8,11 @@ from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON,
 from person_long_common import wp, dwb, src
 
 CITES = {}
+CITES["rv6-newlanark-owen"] = dict(short=("New Lanark Trust", "Ymddiriedolaeth New Lanark"), t="Introducing Robert Owen",
+    by=("New Lanark Trust", "Ymddiriedolaeth New Lanark"),
+    note=("Under Owen’s management no child under 10 was allowed to work in the mills; from age 3 to 6 children attended the infant school.",
+          "Dan reolaeth Owen ni châi unrhyw blentyn dan 10 oed weithio yn y melinau; o 3 i 6 oed âi’r plant i’r ysgol fabanod."),
+    url="https://newlanark.org/introducing-robert-owen/", lang="en")
 
 LONG = {}
 CITES["pi-owen-dwb"] = dwb("robert-owen", "Owen, Robert (1771 – 1858), Utopian Socialist", "James Frederick Rees",
@@ -34,7 +39,7 @@ LONG["robert-owen"] = dict(
         "## Manchester and cotton",
         "Then he moved to Manchester, where he made rapid progress in the new cotton-spinning trade. Early in 1790, not yet twenty, he was taken on by Mr Drinkwater to manage his fine-spinning mill, and he joined the city’s Literary and Philosophical Society.[[cite:pi-owen-dwb,g13-owen-life]]",
         "## New Lanark",
-        "He married Caroline Dale, daughter of David Dale of Glasgow, owner of the New Lanark mills on the River Clyde, on 30 September 1799, and he and his partners bought New Lanark, where he took charge about the first day of 1800. He ran it on higher principles than profit alone: he arranged to supply all the people’s wants, buying in the best markets and selling to them at cost, where before they had bought poor goods at high prices on credit, and he pressed for the mills to work no more than ten hours a day and for no child to work before twelve, rules he kept in his own mills.[[cite:pi-owen-dwb,g13-owen-life,g47-owen-life-b]]",
+        "He married Caroline Dale, daughter of David Dale of Glasgow, owner of the New Lanark mills on the River Clyde, on 30 September 1799, and he and his partners bought New Lanark, where he took charge about the first day of 1800. He ran it on higher principles than profit alone: he arranged to supply all the people’s wants, buying in the best markets and selling to them at cost, where before they had bought poor goods at high prices on credit, and he campaigned for shorter working hours, no more than ten a day in the mills, and for restrictions on child labour. At New Lanark he barred children under ten from working in the mills.[[cite:pi-owen-dwb,g13-owen-life,g47-owen-life-b,rv6-newlanark-owen]]",
         "## Schools for little children",
         "Owen believed that character is formed by circumstances, so the surest way to a better world was to give children a good start. At New Lanark he began in 1809 to prepare the ground for an infant school and other schools, and from the first day of 1816 his plan was at work; the dignified institute and school still stand today. He set out his ideas in his essays A New View of Society (1813).[[cite:pi-owen-dwb,g47-owen-life-b,g13-unesco-newlanark]]",
         "## New Harmony",
@@ -56,7 +61,7 @@ LONG["robert-owen"] = dict(
         "## Manceinion a chotwm",
         "Yna symudodd i Fanceinion, lle gwnaeth gynnydd cyflym yn y grefft newydd o nyddu cotwm. Yn gynnar yn 1790, ac yntau heb gyrraedd ugain oed, fe’i cyflogwyd gan Mr Drinkwater i reoli ei felin nyddu edau fain, ac ymunodd â Chymdeithas Lenyddol ac Athronyddol y ddinas.[[cite:pi-owen-dwb,g13-owen-life]]",
         "## New Lanark",
-        "Priododd Caroline Dale, merch David Dale o Glasgow, perchennog melinau New Lanark ar afon Clud, ar 30 Medi 1799, a phrynodd ef a’i bartneriaid New Lanark, lle cymerodd ofal tua dydd cyntaf 1800. Rhedodd hi ar egwyddorion uwch nag elw yn unig: trefnodd i gyflenwi holl anghenion y bobl, gan brynu yn y marchnadoedd gorau a gwerthu iddynt am y gost, lle cynt y prynent nwyddau gwael am brisiau uchel ar gredyd, a phwysodd na weithiai’r melinau fwy na deg awr y dydd ac na weithiai unrhyw blentyn cyn deuddeg oed, rheolau a gadwai yn ei felinau ei hun.[[cite:pi-owen-dwb,g13-owen-life,g47-owen-life-b]]",
+        "Priododd Caroline Dale, merch David Dale o Glasgow, perchennog melinau New Lanark ar afon Clud, ar 30 Medi 1799, a phrynodd ef a’i bartneriaid New Lanark, lle cymerodd ofal tua dydd cyntaf 1800. Rhedodd hi ar egwyddorion uwch nag elw yn unig: trefnodd i gyflenwi holl anghenion y bobl, gan brynu yn y marchnadoedd gorau a gwerthu iddynt am y gost, lle cynt y prynent nwyddau gwael am brisiau uchel ar gredyd, ac ymgyrchodd dros oriau gwaith byrrach, dim mwy na deg awr y dydd yn y melinau, a thros gyfyngu ar lafur plant. Yn New Lanark gwaharddodd blant dan ddeg oed rhag gweithio yn y melinau.[[cite:pi-owen-dwb,g13-owen-life,g47-owen-life-b,rv6-newlanark-owen]]",
         "## Ysgolion i blant bach",
         "Credai Owen mai amgylchiadau sy’n ffurfio cymeriad, felly’r ffordd sicraf at fyd gwell oedd rhoi dechrau da i blant. Yn New Lanark dechreuodd yn 1809 baratoi’r tir ar gyfer ysgol fabanod ac ysgolion eraill, ac o ddydd cyntaf 1816 roedd ei gynllun ar waith; saif yr athrofa a’r ysgol urddasol hyd heddiw. Gosododd ei syniadau allan yn ei ysgrifau A New View of Society (1813).[[cite:pi-owen-dwb,g47-owen-life-b,g13-unesco-newlanark]]",
         "## New Harmony",
@@ -136,10 +141,10 @@ CITES["pi-mary-cy"] = src("Wicipedia", "Wicipedia", "Mari Jones", "Welsh Wikiped
 
 LONG["mary-jones"] = dict(
     en=[
-        "Mary Jones, Mari to her family, was a weaver’s daughter from the foot of Cader Idris who saved for years and then walked twenty-six miles, barefoot for most of the way, over the mountains to Bala to buy a Welsh Bible of her own. Her journey so moved Thomas Charles that it helped to bring about the founding of the British and Foreign Bible Society, and by the end of the nineteenth century she had become a national icon of Wales.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
+        "Mary Jones, Mari to her family, was a weaver’s daughter from the foot of Cader Idris who saved for years and then walked about 25 miles, barefoot for most of the way, over the mountains to Bala to buy a Welsh Bible of her own. Her journey so moved Thomas Charles that it helped to bring about the founding of the British and Foreign Bible Society, and by the end of the nineteenth century she had become a national icon of Wales.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
         "|| Born | 16 December 1784, Ty’n y Ddôl, Llanfihangel-y-Pennant, Meirionnydd",
         "|| Parents | Jacob Jones, weaver, and Mary Jones",
-        "|| Journey | Spring 1800, 26 miles to Bala",
+        "|| Journey | Spring 1800, about 25 miles to Bala",
         "|| Married | Thomas Jones, weaver, 1813",
         "|| Died | December 1864; buried at Bryn-crug",
         "## A weaver’s daughter",
@@ -159,10 +164,10 @@ LONG["mary-jones"] = dict(
         "A monument with an open Bible carved on it stands within the ruins of her cottage near Pont Ty’n-y-fach. Her story was told in Welsh by Robert Oliver Rees in 1879 and in English by Mary Emily Ropes in 1882, and it has since been retold in about forty languages. Her Bible came home to Bala from Cambridge for three days in March 2016, and the Mary Jones Pilgrim Centre at Llanycil, by Bala, opened in 2014, tells her story today.[[cite:g13-cadw-maryjones,g13-james-bala,g13-cam-maryjones,g47-cambrian-mjpc]]",
     ],
     cy=[
-        "Merch i wehydd o droed Cadair Idris oedd Mary Jones, Mari i’w theulu, a gynilodd am flynyddoedd ac yna cerdded chwe milltir ar hugain, yn droednoeth am y rhan fwyaf o’r ffordd, dros y mynyddoedd i’r Bala i brynu Beibl Cymraeg iddi hi ei hun. Cyffyrddodd ei thaith gymaint â Thomas Charles nes helpu i sefydlu’r Feibl Gymdeithas Frutanaidd a Thramor, ac erbyn diwedd y bedwaredd ganrif ar bymtheg roedd wedi dod yn eicon cenedlaethol yng Nghymru.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
+        "Merch i wehydd o droed Cadair Idris oedd Mary Jones, Mari i’w theulu, a gynilodd am flynyddoedd ac yna cerdded tua phum milltir ar hugain, yn droednoeth am y rhan fwyaf o’r ffordd, dros y mynyddoedd i’r Bala i brynu Beibl Cymraeg iddi hi ei hun. Cyffyrddodd ei thaith gymaint â Thomas Charles nes helpu i sefydlu’r Feibl Gymdeithas Frutanaidd a Thramor, ac erbyn diwedd y bedwaredd ganrif ar bymtheg roedd wedi dod yn eicon cenedlaethol yng Nghymru.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
         "|| Ganed | 16 Rhagfyr 1784, Ty’n y Ddôl, Llanfihangel-y-Pennant, Meirionnydd",
         "|| Rhieni | Jacob Jones, gwehydd, a Mary Jones",
-        "|| Ei thaith | Gwanwyn 1800, 26 milltir i’r Bala",
+        "|| Ei thaith | Gwanwyn 1800, tua 25 milltir i’r Bala",
         "|| Priododd | Thomas Jones, gwehydd, 1813",
         "|| Bu farw | Rhagfyr 1864; claddwyd ym Mryn-crug",
         "## Merch y gwehydd",

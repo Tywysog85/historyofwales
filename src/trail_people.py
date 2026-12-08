@@ -25,7 +25,7 @@ LONG = {
    "Prin oedd y menywod a arweiniodd fyddin i frwydr yn yr Oesoedd Canol, a gwnaeth Gwenllian hynny dros Gymru. Tyfodd ei mab Rhys i ennill Deheubarth gyfan yn ôl, ac mae Cymru’n ei chofio fel tywysoges a roddodd ei bywyd dros ei gwlad."]),
 
  "jemima-nicholas": (
-  ["Jemima Nicholas was a shoemaker in Fishguard, in Pembrokeshire, at the end of the 18th century. She was born around 1750, she was famous in the town for her height and her strength, and she is remembered as Jemeima Fawr, Jemima the Great.",
+  ["Jemima Nicholas was a shoemaker in Fishguard, in Pembrokeshire, at the end of the 18th century. She was born around 1750. Known in Fishguard for her height and strength, she is remembered as Jemeima Fawr, Jemima the Great.",
    "## The last invasion of Britain",
    "On the evening of 22 February 1797 four French warships anchored off Carregwastad Point, near Fishguard, and about 1,400 soldiers of the Légion Noire came ashore under an American officer, Colonel William Tate. They had been meant for Bristol. It was the last time an enemy army landed on the soil of Britain.",
    "The people of Pembrokeshire turned out to meet them. The local Fencibles and Yeomanry gathered under Lord Cawdor, and farmers, quarrymen and townsfolk came with whatever they could carry. Within two days it was over: on 24 February the whole French force laid down its arms on Goodwick Sands.",
@@ -186,7 +186,7 @@ LONG = {
    "## Y Pêr Ganiedydd",
    "Mae Cymru’n ei alw’n Bêr Ganiedydd. Ysgrifennodd tua 900 o emynau Cymraeg, gan ddechrau gyda’r casgliad Aleluia yn 1744, a rhagor yn Saesneg. Mae ei emynau’n llawn hiraeth, am daith yr enaid drwy’r anialwch i’r wlad addawedig, ac fe’u canwyd gan gynulleidfaoedd cyfan yn y diwygiadau mawr.",
    "> Arglwydd, arwain trwy’r anialwch / fi, bererin gwael ei wedd. | William Williams Pantycelyn, 1745",
-   "Yn Saesneg daeth yr emyn hwn yn ‘Guide me, O thou great Jehovah’. Wedi’i chanu ar y dôn Cwm Rhondda, a gyfansoddodd John Hughes yn 1907, fe’i clywir lle bynnag y daw’r Cymry ynghyd, o’r capeli i’r meysydd rygbi. Ysgrifennodd hefyd gerddi hir, yn eu plith Theomemphus, a llyfrau o gyfarwyddyd i’r seiadau. Bu farw yn 1791 ac fe’i claddwyd yn Llanfair-ar-y-bryn."]),
+   "Yn Saesneg daeth yr emyn hwn yn ‘Guide me, O thou great Jehovah’. Ar y dôn Cwm Rhondda, a gyfansoddodd John Hughes yn 1907, mae’r emyn i’w glywed lle bynnag y daw’r Cymry ynghyd, o’r capeli i’r meysydd rygbi. Ysgrifennodd hefyd gerddi hir, yn eu plith Theomemphus, a llyfrau o gyfarwyddyd i’r seiadau. Bu farw yn 1791 ac fe’i claddwyd yn Llanfair-ar-y-bryn."]),
 
  "dic-penderyn": (
   ["Dic Penderyn was the name by which Wales remembers Richard Lewis, a young miner hanged for the Merthyr Rising of 1831. He was born in 1808 at Aberafan, and as a young man he moved to Merthyr Tydfil, then the greatest iron town in the world, to work in the mines that fed the furnaces.",

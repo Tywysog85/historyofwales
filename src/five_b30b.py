@@ -555,7 +555,7 @@ ADD["person:collen"] = dict(
         "Erbyn y bedwaredd ganrif ar bymtheg roedd plwyf Collen yn brysur ac yn enwog. Rhoddodd Samuel Lewis, yn ysgrifennu yn 1849, 4,906 o bobl iddo, gyda thair ffatri wlanen, ac uwchben y dref greigiau Eglwyseg yn codi’n haenau i 1,500 troedfedd.[[cite:t3a-lewis-llangollen]]",
         "Cariai traphont ddŵr Telford ym Mhontcysyllte y gamlas ar draws y dyffryn ar bedwar bwa ar bymtheg uchel, a agorwyd yn 1805; gwnaeth y Fonesig Eleanor Butler a Miss Ponsonby eu cartref ym Mhlas Newydd o 1778 a’u claddu yn y fynwent; a mesurai eglwys Sant Collen 65 troedfedd wrth 40.[[cite:t3a-lewis-llangollen]]",
         "## Y dyffryn yn canu",
-        "Yn yr ugeinfed ganrif daeth dyffryn Collen yn fan cyfarfod i’r cenhedloedd. Yn Eisteddfod Gydwladol gyntaf Llangollen ym mis Mehefin 1947, daeth tri chôr ar ddeg ar hugain o un wlad ar ddeg, yn eu plith Denmarc, Hwngari, yr Eidal, yr Iseldiroedd, Portiwgal a Sweden, a llanwyd y maes gan gynulleidfaoedd o hyd at ddeng mil.[[cite:t3a-lime-1947]]",
+        "Yn yr ugeinfed ganrif daeth dyffryn Collen yn fan cyfarfod i’r cenhedloedd. Yn Eisteddfod Gydwladol gyntaf Llangollen ym mis Mehefin 1947, daeth 33 o gorau o 11 o wledydd, yn eu plith Denmarc, Hwngari, yr Eidal, yr Iseldiroedd, Portiwgal a Sweden, a llanwyd y maes gan gynulleidfaoedd o hyd at ddeng mil.[[cite:t3a-lime-1947]]",
         "Cymerodd cantorion lleol eu rhan, gyda chorau merched a chorau cymysg Coedpoeth yn canu Robin Ddiog.[[cite:t3a-lime-1947]] Yn eu plith roedd Côr Merched Collen, yn dwyn enw’r milwr sant a farchogodd gynt o gylch y tir yn y dyffryn a oedd i fod yn noddfa iddo hyd Ddydd y Farn.[[cite:t3a-lime-1947,sp-collen-lbs]]",
     ],
 )

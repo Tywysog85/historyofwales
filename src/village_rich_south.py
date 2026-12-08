@@ -229,7 +229,7 @@ LONG["town-kenfig"] = dict(rich=True, en=[
 ])
 
 LONG["town-dinas-powys"] = dict(rich=True, en=[
-    "Dinas Powys, in the Vale of Glamorgan, has above it a hillfort where people of high rank lived in the 400s to 600s.[[cite:g82-antiquity-dinaspowys]]",
+    "Dinas Powys, in the Vale of Glamorgan, has above it a hillfort that was the court of a ruler of the 400s to 600s, with pottery and glass brought from the Mediterranean.[[cite:g82-antiquity-dinaspowys]]",
     "|| Hillfort dug | 1953–1958[[cite:g82-antiquity-dinaspowys]]",
     "|| Post-Roman finds | 400s to 600s[[cite:g82-antiquity-dinaspowys]]",
     "## Alcock’s dig",
@@ -239,7 +239,7 @@ LONG["town-dinas-powys"] = dict(rich=True, en=[
     "## The castle",
     "In Norman times there was a castle at Dinas Powys, and an old account of the winning of Glamorgan counts it among the lands that Robert Fitzhamon kept in his own hands.[[cite:g50-cardiff-mansel]]",
 ], cy=[
-    "Uwchben Dinas Powys, ym Mro Morgannwg, mae bryngaer lle bu pobl o statws uchel yn byw yn y 400au i’r 600au.[[cite:g82-antiquity-dinaspowys]]",
+    "Uwchben Dinas Powys, ym Mro Morgannwg, mae bryngaer a fu’n llys rheolwr yn y 400au i’r 600au, gyda chrochenwaith a gwydr a ddaeth o Fôr y Canoldir.[[cite:g82-antiquity-dinaspowys]]",
     "|| Cloddio’r fryngaer | 1953–1958[[cite:g82-antiquity-dinaspowys]]",
     "|| Darganfyddiadau ôl-Rufeinig | 400au i 600au[[cite:g82-antiquity-dinaspowys]]",
     "## Cloddio Alcock",
@@ -416,7 +416,7 @@ LONG["town-crumlin"] = dict(rich=True, en=[
     "## The test",
     "Before it opened, in May 1857, six locomotives weighing 380 tons in all were run onto a single span before the Board of Trade inspector.[[cite:g82-chronicle-crumlin]] Lady Isabella Fitzmaurice opened it on Whit Monday, 1 June 1857, before more than 20,000 people, with cannon firing from the hillsides.[[cite:g82-bbc-crumlin,g82-chronicle-crumlin]]",
     "## Seven spans and three",
-    "Its ten iron spans crossed both the Ebbw and the smaller Kendon, and it was one of the most notable pieces of industrial architecture in Wales. The last train crossed in 1964, and it was pulled down from 1967.[[cite:g82-bbc-crumlin]]",
+    "Its ten iron spans crossed both the Ebbw and the smaller Kendon, and it was one of the most notable pieces of industrial architecture in Wales. The last scheduled passenger train crossed on 13 June 1964,[[cite:g82-chronicle-crumlin]] and the viaduct was dismantled in the years that followed, with demolition under way by 1967.[[cite:g82-bbc-crumlin]]",
 ], cy=[
     "Yng Nghrymlyn, yng nghwm Ebwy, roedd Traphont Crymlyn, y draphont reilffordd uchaf a godwyd erioed ym Mhrydain.[[cite:g82-bbc-crumlin]]",
     "|| Agor y draphont | 1 Mehefin 1857[[cite:g82-bbc-crumlin]]",
@@ -429,7 +429,7 @@ LONG["town-crumlin"] = dict(rich=True, en=[
     "## Y prawf",
     "Cyn ei hagor, ym Mai 1857, gyrrwyd chwe injan yn pwyso 380 tunnell i gyd ar un rhychwant gerbron arolygydd y Bwrdd Masnach.[[cite:g82-chronicle-crumlin]] Agorwyd hi gan y Fonesig Isabella Fitzmaurice ar Ddydd Llun y Sulgwyn, 1 Mehefin 1857, o flaen dros 20,000 o bobl, gyda magnelau’n tanio o’r llethrau.[[cite:g82-bbc-crumlin,g82-chronicle-crumlin]]",
     "## Saith rhychwant a thri",
-    "Croesai ei deg rhychwant haearn yr Ebwy a’r Kendon llai, ac roedd yn un o weithiau pensaernïaeth ddiwydiannol mwyaf nodedig Cymru. Croesodd y trên olaf yn 1964, a dechreuwyd ei thynnu i lawr yn 1967.[[cite:g82-bbc-crumlin]]",
+    "Croesai ei deg rhychwant haearn yr Ebwy a’r Kendon llai, ac roedd yn un o weithiau pensaernïaeth ddiwydiannol mwyaf nodedig Cymru. Croesodd y trên teithwyr rheolaidd olaf ar 13 Mehefin 1964,[[cite:g82-chronicle-crumlin]] a datgymalwyd y draphont yn y blynyddoedd wedyn, gyda’r dymchwel ar y gweill erbyn 1967.[[cite:g82-bbc-crumlin]]",
 ])
 
 # ---------- Blaenau Gwent and Monmouthshire ----------
@@ -448,13 +448,13 @@ LONG["town-six-bells"] = dict(rich=True, en=[
     "|| Colliery disaster | 28 June 1960[[cite:fin2-mw-guardian,g82-bg-guardian]]",
     "|| The Guardian | 20 metres high[[cite:g82-bg-guardian]]",
     "## The Guardian",
-    "On 28 June 1960 an explosion underground at the Arael Griffin colliery killed 45 miners, all local men. Fifty years later to the day the Guardian, a figure of a miner 20 metres high made by Sebastien Boyesen from more than 20,000 strips of steel, was dedicated at a service led by Rowan Williams, Archbishop of Canterbury, with the names of the men cut into panels around its plinth.[[cite:g82-bg-guardian,g82-mw-guardian,g82-coflein-guardian]]",
+    "On 28 June 1960 an explosion underground at the Arael Griffin colliery killed 45 miners, all local men. Fifty years later to the day the Guardian, a 20-metre memorial with a 12.6-metre figure made by Sebastien Boyesen from more than 20,000 strips of steel, was dedicated at a service led by Rowan Williams, Archbishop of Canterbury, with the names of the men cut into panels around its plinth.[[cite:g82-bg-guardian,g82-mw-guardian,g82-coflein-guardian,rv8-bg-guardian-assets]]",
 ], cy=[
     "Pentref glofaol ger Abertyleri yw Six Bells, a’i ddynion yn gweithio dan ddaear yng nglofa Arael Griffin.[[cite:fin2-mw-guardian]]",
     "|| Trychineb y lofa | 28 Mehefin 1960[[cite:fin2-mw-guardian,g82-bg-guardian]]",
     "|| Y Gwarcheidwad | 20 metr o uchder[[cite:g82-bg-guardian]]",
     "## Y Gwarcheidwad",
-    "Ar 28 Mehefin 1960 lladdodd ffrwydrad dan ddaear yng nglofa Arael Griffin 45 o lowyr, pob un yn ddyn lleol. Hanner can mlynedd yn union wedyn cysegrwyd y Gwarcheidwad, ffigur o löwr 20 metr o uchder a wnaed gan Sebastien Boyesen o dros 20,000 o stribedi dur, mewn gwasanaeth dan arweiniad Rowan Williams, Archesgob Caergaint, ac enwau’r dynion wedi’u torri mewn paneli o amgylch ei blinth.[[cite:g82-bg-guardian,g82-mw-guardian,g82-coflein-guardian]]",
+    "Ar 28 Mehefin 1960 lladdodd ffrwydrad dan ddaear yng nglofa Arael Griffin 45 o lowyr, pob un yn ddyn lleol. Hanner can mlynedd yn union wedyn cysegrwyd y Gwarcheidwad, cofeb 20 metr â ffigur 12.6 metr a wnaed gan Sebastien Boyesen o dros 20,000 o stribedi dur, mewn gwasanaeth dan arweiniad Rowan Williams, Archesgob Caergaint, ac enwau’r dynion wedi’u torri mewn paneli o amgylch ei blinth.[[cite:g82-bg-guardian,g82-mw-guardian,g82-coflein-guardian,rv8-bg-guardian-assets]]",
 ])
 
 LONG["town-llanover"] = dict(rich=True, en=[
@@ -473,7 +473,7 @@ LONG["town-llanover"] = dict(rich=True, en=[
     "Her love of Welsh was stirred early by her mother’s friend, Lady Elizabeth Coffin Greenly of Titley Court in Herefordshire, a fluent Welsh speaker, a patron of Iolo Morganwg and a founder member of the Abergavenny Cymreigyddion Society.[[cite:t10t4b-dwb-llanover]]",
     "## Augusta and Benjamin Hall",
     "In 1823 she married her neighbour, the politician and reformer Benjamin Hall of Aber-carn, and so the estates of Llanover and Aber-carn were joined.[[cite:pi-llan-dwb]] When her father died in 1828 the estate passed to Augusta, and Hall joined Tŷ Uchaf and Llanover into one park and planted it with more trees.[[cite:t10t4b-cadw-llanoverpark]]",
-    "Benjamin Hall sat in Parliament for twenty-two years before he was made Lord Llanover in 1859, and as Commissioner of Works he oversaw the great clock of Westminster, whose bell and tower were called Big Ben in recognition of his work. He stood by his wife in all her work for Wales.[[cite:g47-pcw-llanover]]",
+    "Benjamin Hall sat in Parliament for twenty-two years before he was made Lord Llanover in 1859, and as Commissioner of Works he oversaw the great clock of Westminster, whose Great Bell, Big Ben, bears his name in recognition of his work. He stood by his wife in all her work for Wales.[[cite:g47-pcw-llanover]]",
     "## Llys Llanover",
     "Thomas Hopper built Llanover House for the Halls in 1837, a new mansion in the Tudor style, set among old oaks close to the boundary of the two estates.[[cite:g82-cadw-llanoverpark,t10t4b-cadw-llanoverpark,t10t4b-dwb-llanover]] Around it Benjamin Hall laid out the gardens in the 1830s: wide gravel paths and flower beds, a round pool and fountain, a long walk through the woods to a lake with an island reached by a rustic bridge, a summer house and a boathouse. A stone wall was built round the park, with gates and lodges at Porth-mawr, Pen-y-parc and Rhyd-y-meirch, and another gate named Porth-y-gwenynen, the gate of the bee.[[cite:t10t4b-cadw-llanoverpark]]",
     "Llys Llanover, the court of Llanover, became a meeting place for Welsh poets, scholars and musicians. Thomas Price, Carnhuanawc, came, and Maria Jane Williams, Lady Charlotte Guest, John Jones, Tegid, and John Williams, ab Ithel, with visitors from Brittany and Germany who loved the old languages of these islands.[[cite:pi-llan-dwb,t10t4b-dwb-llanover]]",
@@ -521,7 +521,7 @@ LONG["town-llanover"] = dict(rich=True, en=[
     "Deffrowyd ei chariad at y Gymraeg yn gynnar gan gyfaill ei mam, y Fonesig Elizabeth Coffin Greenly o Titley Court yn swydd Henffordd, Cymraes rugl, noddwraig Iolo Morganwg ac un o sylfaenwyr Cymdeithas Cymreigyddion y Fenni.[[cite:t10t4b-dwb-llanover]]",
     "## Augusta a Benjamin Hall",
     "Yn 1823 priododd ei chymydog, y gwleidydd a’r diwygiwr Benjamin Hall o Aber-carn, ac felly unwyd ystadau Llanofer ac Aber-carn.[[cite:pi-llan-dwb]] Pan fu farw ei thad yn 1828 aeth yr ystad i Augusta, ac unodd Hall Dŷ Uchaf a Llanofer yn un parc a phlannu rhagor o goed ynddo.[[cite:t10t4b-cadw-llanoverpark]]",
-    "Bu Benjamin Hall yn aelod seneddol am ddwy flynedd ar hugain cyn ei wneud yn Arglwydd Llanofer yn 1859, ac fel Comisiynydd y Gweithfeydd goruchwyliodd gloc mawr San Steffan, y galwyd ei gloch a’i dŵr yn Big Ben i gydnabod ei waith. Safodd gyda’i wraig yn ei holl waith dros Gymru.[[cite:g47-pcw-llanover]]",
+    "Bu Benjamin Hall yn aelod seneddol am ddwy flynedd ar hugain cyn ei wneud yn Arglwydd Llanofer yn 1859, ac fel Comisiynydd y Gweithfeydd goruchwyliodd gloc mawr San Steffan, y mae ei Gloch Fawr, Big Ben, yn dwyn ei enw i gydnabod ei waith. Safodd gyda’i wraig yn ei holl waith dros Gymru.[[cite:g47-pcw-llanover]]",
     "## Llys Llanofer",
     "Cododd Thomas Hopper Dŷ Llanofer i’r teulu Hall yn 1837, plasty newydd yn null y Tuduriaid, ymhlith hen dderw yn agos at ffin y ddwy ystad.[[cite:g82-cadw-llanoverpark,t10t4b-cadw-llanoverpark,t10t4b-dwb-llanover]] O’i gwmpas gosododd Benjamin Hall y gerddi yn y 1830au: llwybrau graean llydan a gwelyau blodau, pwll crwn a ffynnon, rhodfa hir drwy’r coed at lyn ag ynys y cyrhaeddid hi dros bont wladaidd, tŷ haf a thŷ cychod. Codwyd mur cerrig o amgylch y parc, gyda phyrth a phorthdai ym Mhorth-mawr, Pen-y-parc a Rhyd-y-meirch, a phorth arall o’r enw Porth-y-gwenynen.[[cite:t10t4b-cadw-llanoverpark]]",
     "Daeth Llys Llanofer yn fan cyfarfod i feirdd, ysgolheigion a cherddorion Cymru. Daeth Thomas Price, Carnhuanawc, yno, a Maria Jane Williams, yr Arglwyddes Charlotte Guest, John Jones, Tegid, a John Williams, ab Ithel, gydag ymwelwyr o Lydaw a’r Almaen a garai hen ieithoedd yr ynysoedd hyn.[[cite:pi-llan-dwb,t10t4b-dwb-llanover]]",
@@ -556,7 +556,7 @@ LONG["town-llanover"] = dict(rich=True, en=[
 ])
 
 LONG["town-trellech"] = dict(rich=True, en=[
-    "Trellech, Tryleg, may take its name from Harold’s Stones, tri meaning three, or from a great stone that once stood north of the village.[[cite:g82-bbc-trellech]] By 1288 it was one of the major towns of medieval Wales.[[cite:g70-coflein-trellech]]",
+    "Trellech, Tryleg, takes its name from Harold’s Stones, tri meaning three.[[cite:g82-bbc-trellech]] By 1288 it was one of the major towns of medieval Wales.[[cite:g70-coflein-trellech]]",
     "|| Burgage plots | 378 in 1288[[cite:g70-coflein-trellech]]",
     "|| Tallest stone | 4.6 m[[cite:st-harold]]",
     "|| Church sundial | 1689[[cite:st-harold,g82-coflein-trellechchurch]]",
@@ -569,7 +569,7 @@ LONG["town-trellech"] = dict(rich=True, en=[
     "## St Nicholas’s church",
     "The church of St Nicholas is a building of the early 1300s.[[cite:g82-coflein-trellechchurch]] Its sundial of 1689, Lady Probert’s sundial, shows the antiquities of the village, with Harold’s Stones carved with their heights in feet.[[cite:g82-coflein-harold,st-harold]] Near by is Tump Terret, a ditched castle mound about 36 metres across and 5.5 metres high, whose castle is first mentioned in 1231.[[cite:g82-coflein-tumpterret]]",
 ], cy=[
-    "Efallai fod enw Tryleg yn dod o Gerrig Harold, ‘tri’, neu o garreg fawr a safai i’r gogledd o’r pentref.[[cite:g82-bbc-trellech]] Erbyn 1288 roedd yn un o brif drefi Cymru’r Oesoedd Canol.[[cite:g70-coflein-trellech]]",
+    "Mae enw Tryleg yn dod o Gerrig Harold, ‘tri’.[[cite:g82-bbc-trellech]] Erbyn 1288 roedd yn un o brif drefi Cymru’r Oesoedd Canol.[[cite:g70-coflein-trellech]]",
     "|| Lleiniau bwrdais | 378 yn 1288[[cite:g70-coflein-trellech]]",
     "|| Y garreg dalaf | 4.6 m[[cite:st-harold]]",
     "|| Deial haul yr eglwys | 1689[[cite:st-harold,g82-coflein-trellechchurch]]",

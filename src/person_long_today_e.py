@@ -54,6 +54,10 @@ CITES["pd-tjam-cy"] = src("Wicipedia", "Wicipedia", "Tori James", "Welsh Wikiped
                           "Welsh Wikipedia: Tori James (born 1981), the first woman from Wales to climb Mount Everest, at 25, and the youngest woman from Britain ever to complete the ascent; an author, guest speaker and consultant, living in Cardiff; in June 2014 part of the Beeline Britain team, the first to travel in a straight line from Land’s End to John O’Groats, for the charity BLESMA; an ambassador for the Duke of Edinburgh’s Award in Wales and Girl Guiding UK; Peak Performance (2013).",
                           "Wicipedia Cymraeg: Tori James (ganwyd 1981), y fenyw gyntaf o Gymru i ddringo Mynydd Everest, yn 25 oed, a’r fenyw ieuengaf o Brydain erioed i gwblhau’r esgyniad; awdur, siaradwr gwadd ac ymgynghorydd, yn byw yng Nghaerdydd; ym mis Mehefin 2014 yn rhan o dîm Beeline Britain, y cyntaf i deithio mewn llinell syth o Land’s End i John O’Groats, er budd yr elusen BLESMA; llysgennad ar gyfer Gwobr Dug Caeredin yng Nghymru a Girl Guiding UK; Peak Performance (2013).",
                           url="https://cy.wikipedia.org/wiki/Tori_James", lang="cy")
+CITES["rv5-torijames"] = src("Tori James", "Tori James", "Adventures", "Tori James, official website", "Tori James, gwefan swyddogol",
+                          "On 24 May 2007 Tori became the youngest British female (at that time), aged 25, and the first Welsh woman to reach the summit of Everest; in 2005 she and her fellow Pink Lady Polecats took on the Scott Dunn Polar Challenge, a 360-mile race to the Magnetic North Pole, aiming to be the first all-female team to complete it, and finished 6th of 16 teams.",
+                          "Ar 24 Mai 2007 Tori oedd y fenyw ieuengaf o Brydain (ar y pryd), yn 25 oed, a’r Gymraes gyntaf i gyrraedd copa Everest; yn 2005 cymerodd hi a’i chyd-aelodau yn y Pink Lady Polecats ran yn y Scott Dunn Polar Challenge, ras 360 milltir i Begwn Magnetig y Gogledd, gyda’r nod o fod y tîm cyntaf o fenywod i’w chwblhau, a gorffen yn 6ed o 16 tîm.",
+                          url="https://torijames.com/adventures", lang="en")
 CITES["pd-tjam-bmc"] = src("British Mountaineering Council", "Cyngor Mynydda Prydain", "First Welsh female Everest summiteer", "British Mountaineering Council", "Cyngor Mynydda Prydain",
                           "BMC: Tori James, originally from Pembrokeshire, aged 25, summitted Everest on 24 May 2007 from its south side, with the Everest 2007 Team from the London Business School Rock & Mountain Club, after a 57-day trek in Nepal; in 2005 the youngest ever female to complete the Scott Dunn Polar Challenge; her climbs include the Atlas Mountains in Morocco and Cho Oyu (8,201 m).",
                           "BMC: cyrhaeddodd Tori James, yn wreiddiol o Sir Benfro, yn 25 oed, gopa Everest ar 24 Mai 2007 o’r ochr ddeheuol, gyda Thîm Everest 2007 o Glwb Craig a Mynydd London Business School, wedi taith 57 diwrnod yn Nepal; yn 2005 y fenyw ieuengaf erioed i gwblhau’r Scott Dunn Polar Challenge; mae ei dringfeydd yn cynnwys Mynyddoedd yr Atlas ym Moroco a Cho Oyu (8,201 m).",
@@ -64,14 +68,14 @@ CITES["pd-tjam-hof"] = src("Welsh Sports Hall of Fame", "Oriel Anfarwolion Chwar
                           url="https://welsh-sports-hall-of-fame.wales/hall-of-fame/tori-james/")
 LONG["tori-james"] = dict(
     en=[
-        "Tori James, from Pembrokeshire, stood on the summit of Everest on 24 May 2007, aged 25: the first Welsh woman to climb the world’s highest mountain, and the youngest British woman to do it. In 2025 she joined the Welsh Sports Hall of Fame.[[cite:pd-tjam-bmc,pd-tjam-hof,g67-wo-tjam-book]]",
+        "On 24 May 2007, aged 25, Tori James became the first Welsh woman to reach the summit of Everest, and at the time the youngest British woman to do so. She comes from Pembrokeshire. In 2025 she joined the Welsh Sports Hall of Fame.[[cite:pd-tjam-bmc,pd-tjam-hof,g67-wo-tjam-book]]",
         "|| Born | 1981, Pembrokeshire[[cite:pd-tjam-hof,g67-tjam-book]]",
         "|| Everest | Summit 24 May 2007, from the south side[[cite:pd-tjam-bmc]]",
         "|| Honours | Welsh Sports Hall of Fame 2025[[cite:pd-tjam-hof]]",
         "## Out of the Welsh wilderness",
         "Tori grew up in Pembrokeshire and went to Ysgol Greenhill in Tenby and then Cardiff University. Her love of adventure, the Welsh Sports Hall of Fame says, grew out of the Welsh wilderness, and she went on British Exploring Society expeditions and cycled across New Zealand.[[cite:pd-tjam-hof]]",
-        "## To the North Pole",
-        "In 2005 she was the youngest woman ever to complete the Scott Dunn Polar Challenge, and she went to the North Pole with an all-woman team, the first from Britain to make that journey. She climbed in the Atlas Mountains of Morocco and on Cho Oyu, at 8,201 metres.[[cite:pd-tjam-bmc,pd-tjam-hof]]",
+        "## To the Magnetic North Pole",
+        "In 2005 James became the youngest woman at the time to finish the Scott Dunn Polar Challenge. Her team, the Pink Lady Polecats, was the first all-woman team to complete the race to the Magnetic North Pole. She climbed in the Atlas Mountains of Morocco and on Cho Oyu, at 8,201 metres.[[cite:pd-tjam-bmc,pd-tjam-hof,rv5-torijames]]",
         "## Everest",
         "In 2007 she climbed with the Everest 2007 Team from the London Business School Rock and Mountain Club. After a 57-day trek in Nepal she reached the summit from the south side on 24 May, the first woman from Wales to stand on top of the world.[[cite:pd-tjam-bmc,g67-wo-tjam-book]]",
         "## Peak Performance",
@@ -80,14 +84,14 @@ LONG["tori-james"] = dict(
         "She is President of Girlguiding Cymru and an ambassador for the Duke of Edinburgh’s Award in Wales, and she was one of the first four Learn Welsh ambassadors named by the National Centre for Learning Welsh, at the Urdd Eisteddfod on Anglesey.[[cite:g67-tjam-site,pd-tjam-hof,g67-herald-tjam]]",
     ],
     cy=[
-        "Safodd Tori James, o Sir Benfro, ar gopa Everest ar 24 Mai 2007, yn 25 oed: y Gymraes gyntaf i ddringo mynydd uchaf y byd, a’r fenyw ieuengaf o Brydain i wneud hynny. Yn 2025 ymunodd ag Oriel Anfarwolion Chwaraeon Cymru.[[cite:pd-tjam-bmc,pd-tjam-hof,g67-wo-tjam-book]]",
+        "Ar 24 Mai 2007, yn 25 oed, Tori James oedd y Gymraes gyntaf i gyrraedd copa Everest, a’r fenyw ieuengaf o Brydain i wneud hynny ar y pryd. Daw o Sir Benfro. Yn 2025 ymunodd ag Oriel Anfarwolion Chwaraeon Cymru.[[cite:pd-tjam-bmc,pd-tjam-hof,g67-wo-tjam-book]]",
         "|| Ganed | 1981, Sir Benfro[[cite:pd-tjam-hof,g67-tjam-book]]",
         "|| Everest | Copa 24 Mai 2007, o’r ochr ddeheuol[[cite:pd-tjam-bmc]]",
         "|| Anrhydeddau | Oriel Anfarwolion Chwaraeon Cymru 2025[[cite:pd-tjam-hof]]",
         "## O wylltir Cymru",
         "Cafodd Tori ei magu yn Sir Benfro ac aeth i Ysgol Greenhill yn Ninbych-y-pysgod ac yna i Brifysgol Caerdydd. Tyfodd ei chariad at antur, medd Oriel Anfarwolion Chwaraeon Cymru, o wylltir Cymru, ac aeth ar deithiau’r British Exploring Society a seiclo ar draws Seland Newydd.[[cite:pd-tjam-hof]]",
-        "## I Begwn y Gogledd",
-        "Yn 2005 hi oedd y fenyw ieuengaf erioed i gwblhau’r Scott Dunn Polar Challenge, ac aeth i Begwn y Gogledd gyda thîm o fenywod, y cyntaf o Brydain i wneud y daith honno. Dringodd ym Mynyddoedd yr Atlas ym Moroco ac ar Cho Oyu, 8,201 metr.[[cite:pd-tjam-bmc,pd-tjam-hof]]",
+        "## I Begwn Magnetig y Gogledd",
+        "Yn 2005 James oedd y fenyw ieuengaf ar y pryd i orffen y Scott Dunn Polar Challenge. Ei thîm, y Pink Lady Polecats, oedd y tîm cyntaf o fenywod i gwblhau’r ras i Begwn Magnetig y Gogledd. Dringodd ym Mynyddoedd yr Atlas ym Moroco ac ar Cho Oyu, 8,201 metr.[[cite:pd-tjam-bmc,pd-tjam-hof,rv5-torijames]]",
         "## Everest",
         "Yn 2007 dringodd gyda Thîm Everest 2007 o Glwb Craig a Mynydd London Business School. Wedi taith 57 diwrnod yn Nepal cyrhaeddodd y copa o’r ochr ddeheuol ar 24 Mai, y fenyw gyntaf o Gymru i sefyll ar ben y byd.[[cite:pd-tjam-bmc,g67-wo-tjam-book]]",
         "## Peak Performance",

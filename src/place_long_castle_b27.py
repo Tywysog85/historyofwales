@@ -936,7 +936,7 @@ LONG["cresswell-castle"] = dict(
 
 LONG["cymer-castle"] = dict(
     en=[
-        "Cymer Castle is a castle mound on a hilltop near Llanelltyd in Meirionnydd, looking down the valley that leads to the Mawddach estuary.[[cite:cb27-cadw-cymer]] Cadw calls it ‘of considerable importance as the earliest surviving example of a castle mound constructed by a Welsh Lord’, for Brut y Tywysogion records that Uchdryd ab Edwin built it in 1116.[[cite:cb27-cadw-cymer]]",
+        "Cymer Castle is a castle mound on a hilltop near Llanelltyd in Meirionnydd, looking down the valley that leads to the Mawddach estuary.[[cite:cb27-cadw-cymer]] Cadw calls it ‘of considerable importance as the earliest surviving example of a castle mound constructed by a Welsh Lord’, for Brut y Tywysogion records that Uchdryd ab Edwin built it, in the year historians date to 1116.[[cite:cb27-cadw-cymer]]",
         "|| Stands | On a hill north of Dolgellau, in the community of Llanelltyd, near Cymer Abbey[[cite:cb27-cadw-lb-cymer,cb27-cadw-cymer]]",
         "|| Kind | A castle mound, with a later stone tower on top[[cite:cb27-cadw-cymer]]",
         "|| Built | 1116, by Uchdryd ab Edwin, lord of Meirionnydd[[cite:cb27-cadw-cymer,cb27-lloyd-cymer]]",
@@ -986,7 +986,7 @@ LONG["cymer-castle"] = dict(
         "-> place-ybere.html | Castell y Bere",
     ],
     cy=[
-        "Twmpath castell ar ben bryn ger Llanelltyd ym Meirionnydd yw Castell Cymer, yn edrych i lawr y dyffryn sy’n arwain at aber y Fawddach.[[cite:cb27-cadw-cymer]] Dywed Cadw ei fod ‘o bwys mawr fel yr enghraifft gynharaf sydd wedi goroesi o fwnt castell a godwyd gan arglwydd Cymreig’, gan fod Brut y Tywysogion yn cofnodi mai Uchdryd ab Edwin a’i cododd yn 1116.[[cite:cb27-cadw-cymer]]",
+        "Twmpath castell ar ben bryn ger Llanelltyd ym Meirionnydd yw Castell Cymer, yn edrych i lawr y dyffryn sy’n arwain at aber y Fawddach.[[cite:cb27-cadw-cymer]] Dywed Cadw ei fod ‘o bwys mawr fel yr enghraifft gynharaf sydd wedi goroesi o fwnt castell a godwyd gan arglwydd Cymreig’, gan fod Brut y Tywysogion yn cofnodi mai Uchdryd ab Edwin a’i cododd, yn y flwyddyn y mae haneswyr yn ei dyddio i 1116.[[cite:cb27-cadw-cymer]]",
         "|| Lleoliad | Ar fryn i’r gogledd o Ddolgellau, yng nghymuned Llanelltyd, ger Abaty Cymer[[cite:cb27-cadw-lb-cymer,cb27-cadw-cymer]]",
         "|| Math | Twmpath castell, gyda thŵr carreg diweddarach ar ei ben[[cite:cb27-cadw-cymer]]",
         "|| Codwyd | 1116, gan Uchdryd ab Edwin, arglwydd Meirionnydd[[cite:cb27-cadw-cymer,cb27-lloyd-cymer]]",

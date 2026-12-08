@@ -539,7 +539,7 @@ PHRASES = [
   [("Un", "EEN", "One"), ("Dau", "DYE", "Two"), ("Tri", "TREE", "Three"), ("Pedwar", "PED-war", "Four"), ("Pump", "PIMP", "Five"),
    ("Chwech", "KHWEKH", "Six"), ("Saith", "SYTH", "Seven"), ("Wyth", "OO-ith", "Eight"), ("Naw", "NOW", "Nine"), ("Deg", "DAYG", "Ten")]),
  ("days", "Days of the week", "Dyddiau’r wythnos",
-  "Named after the moon, the sun and the planets, as in Latin: Llun is the moon (luna), Mawrth is Mars, Mercher is Mercury, Iau is Jupiter (Iovis), Gwener is Venus, Sadwrn is Saturn and Sul is the sun (sol).",
+  "Named, as in Latin, after the moon, the sun and the planets: dydd Llun, Monday, takes its name from the moon (luna), Mawrth is Mars, Mercher is Mercury, Iau is Jupiter (Iovis), Gwener is Venus, Sadwrn is Saturn and Sul is the sun (sol).",
   "Daw’r enwau o’r Lladin, fel enwau’r lleuad, yr haul a’r planedau: Llun o luna (y lleuad), Mawrth o Mars, Mercher o Mercurius, Iau o Iovis, Gwener o Venus, Sadwrn o Saturnus a Sul o sol (yr haul).",
   [("Dydd Llun", "deeth HLEEN", "Monday"), ("Dydd Mawrth", "deeth MOWRTH", "Tuesday"), ("Dydd Mercher", "deeth MER-kher", "Wednesday"),
    ("Dydd Iau", "deeth YAI", "Thursday"), ("Dydd Gwener", "deeth GWEN-er", "Friday"), ("Dydd Sadwrn", "deeth SAD-oorn", "Saturday"), ("Dydd Sul", "deeth SEEL", "Sunday")]),
@@ -559,7 +559,7 @@ LETTERS = [
  ("u", "Like ee in the south; further back in the throat in the north", "Fel ee yn y de; yn ôl yn y gwddf yn y gogledd", "Urdd"),
  ("w", "As a vowel, like oo in moon", "Fel llafariad, fel oo yn moon", "cwm"),
  ("y", "Like uh in most words, and like i or ee in the last syllable", "Fel uh yn y rhan fwyaf o eiriau, ac fel i neu ee yn y sillaf olaf", "mynydd"),
- ("si", "Like sh in shop", "Fel sh yn shop", "siarad"),
+ ("si", "Before a vowel, like sh in shop", "O flaen llafariad, fel sh yn shop", "siarad"),
 ]
 
 # Credits for freely licensed recordings in src/static/audio: file name -> (speaker, licence, source URL)

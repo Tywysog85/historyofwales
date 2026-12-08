@@ -71,9 +71,9 @@ FAQ = {
     ],
     "person-mary-jones.html": [
         ("How far did Mary Jones walk for her Bible?",
-         "She walked twenty-six miles over the mountains from Llanfihangel-y-Pennant to Bala, barefoot for most of the way and carrying her one pair of shoes, a round journey of about fifty miles. She set out one morning in the spring of 1800, when she was fifteen.",
+         "She walked about 25 miles over the mountains from Llanfihangel-y-Pennant to Bala, barefoot for most of the way and carrying her one pair of shoes, a round journey of about fifty miles. She set out one morning in the spring of 1800, when she was fifteen.",
          "Pa mor bell y cerddodd Mary Jones am ei Beibl?",
-         "Cerddodd chwe milltir ar hugain dros y mynyddoedd o Lanfihangel-y-Pennant i’r Bala, yn droednoeth am y rhan fwyaf o’r ffordd gan gario’i hunig bâr o esgidiau, taith yno ac yn ôl o tua hanner can milltir. Cychwynnodd un bore yng ngwanwyn 1800, pan oedd yn bymtheg oed."),
+         "Cerddodd tua phum milltir ar hugain dros y mynyddoedd o Lanfihangel-y-Pennant i’r Bala, yn droednoeth am y rhan fwyaf o’r ffordd gan gario’i hunig bâr o esgidiau, taith yno ac yn ôl o tua hanner can milltir. Cychwynnodd un bore yng ngwanwyn 1800, pan oedd yn bymtheg oed."),
         ("Why did Mary Jones want a Bible so much?",
          "She learned to read at the school at Abergynolwyn kept by John Ellis, one of Thomas Charles’s schoolmasters, and from then on longed for a Bible of her own. Welsh Bibles were scarce: the nearest was at the farm of Penybryniau Mawr, two miles away, where she went every week to read it. She saved for years for the little over seventeen shillings a Bible cost.",
          "Pam roedd Mary Jones mor awyddus i gael Beibl?",

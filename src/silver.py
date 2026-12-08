@@ -116,8 +116,8 @@ PEOPLE = [
 # (id, en, cy, era, lat, lon, year, ill, wiki, dEn, dCy)
 PLACES = [
  ("cwmystwyth", "Cwmystwyth and Copa Hill", "Cwmystwyth a Bryn Copa", "britons", 52.357, -3.768, "c. 2100 BC", "mtn", "Cwmystwyth_Mines",
-  "The lead mines of the upper Ystwyth valley, worked for four thousand years. On Copa Hill above them Bronze Age miners dug copper ore with fire and stone hammers, and the gold sun-disc of Banc Tynddol was buried close by.",
-  "Mwynfeydd plwm blaenau dyffryn Ystwyth, a weithiwyd am bedair mil o flynyddoedd. Ar Fryn Copa uwch eu pennau bu mwynwyr Oes yr Efydd yn cloddio mwyn copr â thân a morthwylion carreg, a chladdwyd disg haul aur Banc Tynddol gerllaw."),
+  "The lead mines of the upper Ystwyth valley, below Bronze Age copper workings. On Copa Hill above them Bronze Age miners dug copper ore with fire and stone hammers, and the gold sun-disc of Banc Tynddol was buried close by.",
+  "Mwynfeydd plwm blaenau dyffryn Ystwyth, islaw olion mwyngloddio copr o Oes yr Efydd. Ar Fryn Copa uwch eu pennau bu mwynwyr Oes yr Efydd yn cloddio mwyn copr â thân a morthwylion carreg, a chladdwyd disg haul aur Banc Tynddol gerllaw."),
  ("aberystwyth-castle", "Aberystwyth Castle and the King’s Mint", "Castell Aberystwyth a Bathdy’r Brenin", "tudor", 52.4133, -4.0895, "1637", "castle", "Aberystwyth_Castle",
   "The castle on the headland at Aberystwyth, where Thomas Bushell’s mint struck Welsh silver for Charles I from 1637 to 1642. It held out for the King until April 1646 and was blown up in 1649.",
   "Y castell ar y pentir yn Aberystwyth, lle bathodd bathdy Thomas Bushell arian Cymru i Siarl I o 1637 hyd 1642. Daliodd dros y Brenin hyd fis Ebrill 1646 a chwythwyd ef i fyny yn 1649."),
@@ -138,8 +138,8 @@ EVENTS = [
   "Mae Siarl I yn caniatáu i Thomas Bushell sefydlu bathdy yng Nghastell Aberystwyth, i fathu arian mwynfeydd Sir Aberteifi lle y’i cloddir.",
   0, "aberystwyth-castle", "Aberystwyth_Castle"),
  ("tudor", 1693, 0, 0, "", "The Mines Royal Act frees the mines of Wales", "Deddf y Mwynfeydd Brenhinol yn rhyddhau mwynfeydd Cymru",
-  "After Sir Carbery Pryse’s fight over Esgair Hir, an Act of Parliament ends the Crown’s hold on the lead and copper mines, and the landowners of Wales may work their own.",
-  "Wedi brwydr Syr Carbery Pryse dros Esgair Hir, mae Deddf Seneddol yn rhoi diwedd ar afael y Goron ar y mwynfeydd plwm a chopr, a chaiff tirfeddianwyr Cymru weithio eu rhai eu hunain.",
+  "After Sir Carbery Pryse’s fight over Esgair Hir, an Act of Parliament confirms that the landowners of Wales may work their own lead and copper mines, the Crown keeping only the right to buy the ore at set prices.",
+  "Wedi brwydr Syr Carbery Pryse dros Esgair Hir, mae Deddf Seneddol yn cadarnhau y caiff tirfeddianwyr Cymru weithio eu mwynfeydd plwm a chopr eu hunain, a’r Goron yn cadw dim ond yr hawl i brynu’r mwyn am brisiau penodol.",
   0, "", "Society_of_Mines_Royal"),
 ]
 

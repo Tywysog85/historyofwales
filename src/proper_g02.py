@@ -500,6 +500,11 @@ CITES["g02-coflein-llanfyllin"] = dict(short=("Coflein", "Coflein"), t="Llanfyll
     note=("Llanfyllin was named after the seventh-century St Myllin, the first baptist in Britain, to whom the church is dedicated; an Iron Age enclosure overlooks the Cain valley; the town was incorporated in 1293, when it received its charter granting a weekly market and an annual fair from Llywelyn ap Gruffudd ap Gwenwynwyn; with Welshpool it is one of only two Welsh towns to have received its charter from a native ruler; Charles II confirmed the foundation charter; malt was long its chief trade.",
           "Enwyd Llanfyllin ar ôl Sant Myllin o’r seithfed ganrif, y bedyddiwr cyntaf ym Mhrydain, y cysegrwyd yr eglwys iddo; mae lloc o Oes yr Haearn yn edrych dros ddyffryn Cain; corfforwyd y dref yn 1293, pan gafodd ei siarter yn rhoi marchnad wythnosol a ffair flynyddol gan Lywelyn ap Gruffudd ap Gwenwynwyn; gyda’r Trallwng mae’n un o ddim ond dwy dref yng Nghymru a gafodd ei siarter gan reolwr brodorol; cadarnhaodd Siarl II y siarter sefydlu; brag oedd ei phrif fasnach am ran helaeth o’i hanes."),
     url="https://coflein.gov.uk/en/site/400455", lang="en")
+CITES["g02-llanfyllin-myllin"] = dict(short=("Llanfyllin.org", "Llanfyllin.org"), t="Fourth annual St Myllin’s Days, Llanfyllin",
+    by=("Llanfyllin town website", "Gwefan tref Llanfyllin"),
+    note=("Tradition has it that Saint Myllin was the first in Wales to baptise by total immersion.",
+          "Yn ôl traddodiad Sant Myllin oedd y cyntaf yng Nghymru i fedyddio drwy drochiad llwyr."),
+    url="https://llanfyllin.org/general-news/fourth-annual-st-myllins-days-llanfyllin/", lang="en")
 CITES["g02-blb-llanfyllin"] = dict(short=("British Listed Buildings", "British Listed Buildings"), t="Listed Buildings in Llanfyllin, Powys",
     by=("British Listed Buildings, from Cadw listing data", "British Listed Buildings, o ddata rhestru Cadw"),
     note=("Among the listed buildings of Llanfyllin: St Myllin’s Church, set back from the High Street almost opposite the Council House, and St Myllin’s Well, above a lane about 200 m north-west of The Hall.",

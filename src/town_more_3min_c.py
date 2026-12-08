@@ -131,14 +131,14 @@ ADD["town-caldicot"] = dict(en=[
 # ---------------------------------------------------------------- Rhymney
 ADD["town-rhymney"] = dict(en=[
     "## St David’s church",
-    "St David’s is a listed building of the second grade with a star. It looks much like a chapel of its time, but for the bell-tower at its entrance, and its plan is turned round, with the tower at the east and the sanctuary at the west. Inside, painted iron Doric columns hold up the gallery, the organ was built by Joseph Walker of London in 1860, and the original pews with their doors are still in place. Andrew Buchan lies in the vaults beneath, and on the walls are monuments to his family and to Henry Valentine Trump of Rhymney House, manager of the Rhymney Ironworks.[[cite:g09-cadw-rhymneychurch]]",
+    "St David’s is a listed building of the second grade with a star. It looks much like a chapel of its time, but for the bell-tower at its entrance, and its plan is turned round, with the tower at the east and the sanctuary at the west. Inside, painted iron Doric columns support the gallery. The original pews and their doors survive, as does the organ built by Joseph Walker of London in 1860. Andrew Buchan lies in the vaults beneath, and on the walls are monuments to his family and to Henry Valentine Trump of Rhymney House, manager of the Rhymney Ironworks.[[cite:g09-cadw-rhymneychurch]]",
     "## The making of a poet",
     "Idris Davies worked in the Abertysswg and Rhymney Mardy pits until he lost a finger at the coalface, and he took an active part in the General Strike of 1926. Then came four years of what he called “the long and lonely self-tuition game”, followed by Loughborough Training College and Nottingham University. He taught in London from 1932 to 1947, and in 1947 he came home to teach at the junior school at Cwmsyfiog in his own valley.[[cite:pm-idav-dwb]]",
     "## Home to Rhymney",
     "He read, broadcast, lectured and wrote in the valley until he died at 7 Victoria Road, Rhymney, on Easter Monday, 6 April 1953, and he lies in the town’s public cemetery. His work, in English and in Welsh, carries the idealism and the protest of the people of the valleys in his time. His grave memorial has since been restored, and the choir of Rhymney Comprehensive School came to the rededication service held by Rhymney Community Council.[[cite:pm-idav-dwb,g54-walesonline-idav]]",
 ], cy=[
     "## Eglwys Dewi Sant",
-    "Mae Eglwys Dewi Sant yn adeilad rhestredig gradd II*. Mae’n debyg iawn i gapel o’i chyfnod, ond am y clochdy wrth y fynedfa, ac mae ei chynllun wedi’i droi o chwith, gyda’r tŵr yn y dwyrain a’r cysegr yn y gorllewin. Y tu mewn, colofnau Dorig haearn wedi’u peintio sy’n dal yr oriel, adeiladwyd yr organ gan Joseph Walker o Lundain yn 1860, ac mae’r seddau gwreiddiol a’u drysau yno o hyd. Gorwedd Andrew Buchan yn y claddgelloedd odani, ac ar y muriau mae cofebion i’w deulu ac i Henry Valentine Trump o Rhymney House, rheolwr Gwaith Haearn Rhymni.[[cite:g09-cadw-rhymneychurch]]",
+    "Mae Eglwys Dewi Sant yn adeilad rhestredig gradd II*. Mae’n debyg iawn i gapel o’i chyfnod, ond am y clochdy wrth y fynedfa, ac mae ei chynllun wedi’i droi o chwith, gyda’r tŵr yn y dwyrain a’r cysegr yn y gorllewin. Y tu mewn, colofnau Dorig haearn wedi’u peintio sy’n dal yr oriel. Mae’r seddau gwreiddiol a’u drysau wedi goroesi, a’r organ a adeiladwyd gan Joseph Walker o Lundain yn 1860 hefyd. Gorwedd Andrew Buchan yn y claddgelloedd odani, ac ar y muriau mae cofebion i’w deulu ac i Henry Valentine Trump o Rhymney House, rheolwr Gwaith Haearn Rhymni.[[cite:g09-cadw-rhymneychurch]]",
     "## Gwneud bardd",
     "Bu Idris Davies yn gweithio ym mhyllau Abertyswg a Mardy Rhymni nes iddo golli bys ar y talcen glo, a chymerodd ran weithgar yn Streic Gyffredinol 1926. Wedyn daeth pedair blynedd o’r hyn a alwai’n “gêm hir ac unig hunanaddysg”, ac ar eu hôl Goleg Hyfforddi Loughborough a Phrifysgol Nottingham. Bu’n dysgu yn Llundain o 1932 hyd 1947, ac yn 1947 daeth adref i ddysgu yn yr ysgol iau yng Nghwmsyfiog yn ei gwm ei hun.[[cite:pm-idav-dwb]]",
     "## Adref i Rymni",
@@ -464,7 +464,7 @@ ADD["town-clydach"] = dict(en=[
     "## A canal driven by water",
     "The canal that crosses the river at Clydach was a marvel of its time. Its 36 locks raised it 372 feet, and its locks and aqueducts were sealed with hydraulic mortar instead of tons of clay. Forty-two mills, forges, furnaces and works drew their power from its water, more for every mile than on any other canal in Britain. Today volunteers of the Swansea Canal Society meet for work parties at Clydach Lock.[[cite:t3c-scs-water]]",
     "## Inside the Mond",
-    "Mond’s process refined the nickel with the help of carbon monoxide, and the gases it needs are kept in tall dry gasholders, the first built in 1958 and the last in 1970. It is the last non-ferrous works left in the Swansea valley, and a statue of Sir Ludwig Mond stands opposite its main entrance.[[cite:g08-coflein-mond]]",
+    "Mond’s process refined the nickel with the help of carbon monoxide, and the gases it needs are kept in tall dry gasholders, the first built in 1958 and the last in 1970. It is the last non-ferrous works left in the Swansea valley, and a statue of Ludwig Mond stands opposite its main entrance.[[cite:g08-coflein-mond]]",
 ], cy=[
     "## Dŵr cysgodol",
     "O’i hafon y caiff Clydach ei henw. Darllenai Thomas Morgan ef fel clyd, cysgodol neu gynnes, gydag ach, hen air am ddŵr: y dŵr cysgodol. Mae llawer o nentydd ac afonydd o’r enw Clydach yng Nghymru, a chlywir yr un clyd mewn enwau megis Clydlyn a Clyde.[[cite:t3c-morgan-clydach]]",
@@ -473,7 +473,7 @@ ADD["town-clydach"] = dict(en=[
     "## Camlas a yrrwyd gan ddŵr",
     "Roedd y gamlas sy’n croesi’r afon yng Nghlydach yn rhyfeddod yn ei dydd. Codai ei 36 o lifddorau hi 372 troedfedd, a seliwyd ei llifddorau a’i thraphontydd dŵr â morter hydrolig yn lle tunelli o glai. Câi dau a deugain o felinau, gefeiliau, ffwrneisi a gweithfeydd eu pŵer o’i dŵr, mwy am bob milltir nag ar unrhyw gamlas arall ym Mhrydain. Heddiw mae gwirfoddolwyr Cymdeithas Camlas Abertawe yn cyfarfod i weithio wrth Loc Clydach.[[cite:t3c-scs-water]]",
     "## Y tu mewn i’r Mond",
-    "Roedd proses Mond yn puro’r nicel â chymorth carbon monocsid, a chedwir y nwyon sydd eu hangen mewn daliedyddion nwy sych tal, y cyntaf a godwyd yn 1958 a’r olaf yn 1970. Dyma’r gwaith metel anfferrus olaf yng nghwm Tawe, a saif cerflun o Syr Ludwig Mond gyferbyn â’i brif fynedfa.[[cite:g08-coflein-mond]]",
+    "Roedd proses Mond yn puro’r nicel â chymorth carbon monocsid, a chedwir y nwyon sydd eu hangen mewn daliedyddion nwy sych tal, y cyntaf a godwyd yn 1958 a’r olaf yn 1970. Dyma’r gwaith metel anfferrus olaf yng nghwm Tawe, a saif cerflun o Ludwig Mond gyferbyn â’i brif fynedfa.[[cite:g08-coflein-mond]]",
 ])
 
 # ---------------------------------------------------------------- Raglan
@@ -489,7 +489,7 @@ CITES["t3c-guto-wars"] = dict(short=("Guto’r Glyn’s Wales", "Cymru Guto’r 
     url="https://gutoswales.swansea.ac.uk/gutoswales/ygad-rhyfelrhos-cymru.php", lang="en")
 ADD["town-raglan"] = dict(en=[
     "## The family of Raglan",
-    "The Herberts of Raglan were Welsh to the bone. Their mother was Gwladys, daughter of Dafydd Gam, and their father, Sir William ap Thomas, already held land at Raglan in 1425 and sat on the Duke of York’s council of war in France. When Edward IV was crowned in 1461 their son William was made Lord Herbert of Raglan, Chepstow and Gower.[[cite:t3c-evans-raglan]]",
+    "The Herberts of Raglan were Welsh to the bone. Their mother was Gwladys, daughter of Dafydd Gam, and their father, Sir William ap Thomas, already held land at Raglan in 1425 and sat on the Duke of York’s council of war in France. In 1461, in the first year of Edward IV’s reign, their son William was made Lord Herbert of Raglan, Chepstow and Gower.[[cite:t3c-evans-raglan]]",
     "## A house of poets",
     "Raglan was a home of Welsh poetry. Guto’r Glyn sang to Sir William ap Thomas, to William Herbert, to his brother Sir Richard Herbert of Coldbrook and to his sons, and Lewis Glyn Cothi, who knew every Welshman of note in his day, was a friend of the Herberts of Raglan.[[cite:t3c-guto-wars,t3c-evans-raglan]]",
     "## Harri and Jasper",
@@ -498,7 +498,7 @@ ADD["town-raglan"] = dict(en=[
     "St Cadoc’s church stands by the main crossroads of the village, entered through a lychgate of the 1800s, and a medieval cross stands in its churchyard beneath a great yew. Castle Street runs north from Beaufort Square up towards the castle. Out on Broom Lane, in a cottage garden at Croes Lwyd, stands a stone cross carved from a single piece of stone, one of the few medieval crosses in south-east Wales (Gwent and Morgannwg) to have come through the Reformation.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
 ], cy=[
     "## Teulu Rhaglan",
-    "Roedd Herbertiaid Rhaglan yn Gymry i’r carn. Eu mam oedd Gwladys, merch Dafydd Gam, ac roedd eu tad, Syr William ap Thomas, eisoes yn dal tir yn Rhaglan yn 1425 ac yn eistedd ar gyngor rhyfel Dug Iorc yn Ffrainc. Pan goronwyd Edward IV yn 1461 gwnaed eu mab William yn Arglwydd Herbert o Raglan, Cas-gwent a Gŵyr.[[cite:t3c-evans-raglan]]",
+    "Roedd Herbertiaid Rhaglan yn Gymry i’r carn. Eu mam oedd Gwladys, merch Dafydd Gam, ac roedd eu tad, Syr William ap Thomas, eisoes yn dal tir yn Rhaglan yn 1425 ac yn eistedd ar gyngor rhyfel Dug Iorc yn Ffrainc. Yn 1461, ym mlwyddyn gyntaf teyrnasiad Edward IV, gwnaed eu mab William yn Arglwydd Herbert o Raglan, Cas-gwent a Gŵyr.[[cite:t3c-evans-raglan]]",
     "## Tŷ’r beirdd",
     "Roedd Rhaglan yn gartref i farddoniaeth Gymraeg. Canodd Guto’r Glyn i Syr William ap Thomas, i William Herbert, i’w frawd Syr Richard Herbert o Goldbrook ac i’w feibion, ac roedd Lewys Glyn Cothi, a adwaenai bob Cymro o bwys yn ei ddydd, yn gyfaill i Herbertiaid Rhaglan.[[cite:t3c-guto-wars,t3c-evans-raglan]]",
     "## Harri a Siasbar",
@@ -1011,22 +1011,22 @@ CITES["t3c-uwtsd-amazinggrace"] = dict(short=("University of Wales Trinity Saint
 
 ADD["town-loughor"] = dict(en=[
     "## The beavers’ water",
-    "Loughor is the English form of Llwchwr, from llwch, an inlet or lake, and dwr, water, and the full Welsh name, Castell Llwchwr, comes from the castle on its height above the estuary. Thomas Morgan gave an older name still, Treafanc, from the beavers, afancod in Welsh, that once abounded in the waters nearby.[[cite:t3c-morgan-loughor]]",
+    "Loughor is the English form of Llwchwr, from llwch, an inlet or lake, and dŵr, water, and the full Welsh name, Castell Llwchwr, comes from the castle on its height above the estuary. Thomas Morgan gave an older name still, Treafanc, from the beavers, afancod in Welsh, that once abounded in the waters nearby.[[cite:t3c-morgan-loughor]]",
     "## Brunel’s timber viaduct",
     "Brunel’s viaduct was built wholly of timber in 1852, with a swing span at its western end that opened to let ships through. The swing span was fixed in place during the 1800s, and the deck has since been renewed, first with wrought iron and then with steel, but parts of the timber below are still the originals.[[cite:t3c-coflein-loughorviaduct]]",
     "## The Yspytty works",
     "The Yspytty tinplate works, later called St David’s, was the first in the Llanelli district to work without its own forge and puddling furnace, and by 1880 it had its own gasworks to light it. When it was offered for sale in 1893 its manager’s house had twelve rooms and a walled garden, with a church of corrugated iron standing in it, and the works opened again in 1894.[[cite:t3c-coflein-yspytty]]",
     "## Amazing Grace",
-    "Evan Roberts’s story lives on the stage. Mal Pope’s musical Amazing Grace, set in Loughor, follows his call and his journey from rejection to glory, as his message reached over half a million people around the world, and students of the Welsh Academy of Voice and Dramatic Arts performed it at the Sherman Theatre in Cardiff in June 2025.[[cite:t3c-uwtsd-amazinggrace]]",
+    "Evan Roberts’s story lives on the stage. Mal Pope’s musical Amazing Grace, set in Loughor, follows Evan Roberts and his part in the 1904 Revival, whose message reached over half a million people around the world. Students from the Wales Academy of Voice and Dramatic Arts performed it at the Sherman Theatre in Cardiff on 27 and 28 June 2025.[[cite:t3c-uwtsd-amazinggrace]]",
 ], cy=[
     "## Dŵr yr afancod",
-    "Ffurf Saesneg ar Llwchwr yw Loughor, o llwch, cilfach neu lyn, a dwr, ac mae’r enw Cymraeg llawn, Castell Llwchwr, yn dod o’r castell ar ei fryncyn uwchben yr aber. Rhoddodd Thomas Morgan enw hŷn eto, Treafanc, o’r afancod a fu unwaith yn heidio yn y dyfroedd gerllaw.[[cite:t3c-morgan-loughor]]",
+    "Ffurf Saesneg ar Llwchwr yw Loughor, o llwch, cilfach neu lyn, a dŵr, ac mae’r enw Cymraeg llawn, Castell Llwchwr, yn dod o’r castell ar ei fryncyn uwchben yr aber. Rhoddodd Thomas Morgan enw hŷn eto, Treafanc, o’r afancod a fu unwaith yn heidio yn y dyfroedd gerllaw.[[cite:t3c-morgan-loughor]]",
     "## Traphont bren Brunel",
     "Codwyd traphont Brunel yn gyfan gwbl o bren yn 1852, gyda rhychwant troi yn ei phen gorllewinol a agorai i adael llongau drwodd. Gosodwyd y rhychwant troi yn ei le yn ystod y 1800au, ac adnewyddwyd y dec ers hynny, gyntaf â haearn gyr ac yna â dur, ond mae rhannau o’r pren oddi tano yn dal yn wreiddiol.[[cite:t3c-coflein-loughorviaduct]]",
     "## Gwaith Yspytty",
     "Gwaith tunplat Yspytty, a elwid yn ddiweddarach yn Dewi Sant, oedd y cyntaf yn ardal Llanelli i weithio heb ei efail a’i ffwrnais bwdlo ei hun, ac erbyn 1880 roedd ganddo ei waith nwy ei hun i’w oleuo. Pan gynigiwyd ef ar werth yn 1893 roedd gan dŷ’r rheolwr ddeuddeg ystafell a gardd furiog, gydag eglwys o haearn rhychiog yn sefyll ynddi, ac ailagorodd y gwaith yn 1894.[[cite:t3c-coflein-yspytty]]",
     "## Amazing Grace",
-    "Mae stori Evan Roberts yn fyw ar y llwyfan. Mae sioe gerdd Mal Pope, Amazing Grace, wedi’i lleoli yng Nghasllwchwr, yn dilyn ei alwad a’i daith o wrthodiad i ogoniant, wrth i’w neges gyrraedd dros hanner miliwn o bobl ledled y byd, a pherfformiodd myfyrwyr Academi Llais a Chelfyddydau Dramatig Cymru hi yn Theatr y Sherman yng Nghaerdydd ym mis Mehefin 2025.[[cite:t3c-uwtsd-amazinggrace]]",
+    "Mae stori Evan Roberts yn fyw ar y llwyfan. Mae sioe gerdd Mal Pope, Amazing Grace, wedi’i lleoli yng Nghasllwchwr, yn dilyn ei alwad a’i daith o wrthodiad i ogoniant, wrth i’w neges gyrraedd dros hanner miliwn o bobl ledled y byd. Perfformiodd myfyrwyr Academi Llais a Chelfyddydau Dramatig Cymru hi yn Theatr y Sherman yng Nghaerdydd ar 27 a 28 Mehefin 2025.[[cite:t3c-uwtsd-amazinggrace]]",
 ])
 
 # ---------------------------------------------------------------- Caerphilly
@@ -1517,17 +1517,29 @@ CITES["t3c-cadw-mechanics"] = dict(short=CADW_LB, t="Mechanics Institution, Chur
     note=("Built 1847 to the design of Alfred Russel Wallace, two storeys and cellar, the eaves band lettered ‘MECHANICS INSTITUTION. ERECTED AD 1847’; the plaque records that Wallace lived in Neath 1841–1848, working as a surveyor and studying natural history, and that he worked with Charles Darwin on the law of natural selection and with him presented the first paper on it in 1858.",
           "Codwyd 1847 i gynllun Alfred Russel Wallace, dau lawr a seler, a’r band bondo’n dwyn y geiriau ‘MECHANICS INSTITUTION. ERECTED AD 1847’; mae’r plac yn cofnodi i Wallace fyw yng Nghastell-nedd 1841–1848, yn gweithio fel tirfesurydd ac yn astudio byd natur, ac iddo gydweithio â Charles Darwin ar ddeddf detholiad naturiol a chyflwyno gydag ef y papur cyntaf arni yn 1858."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11779", lang="en")
+CITES["t3c-wallace-mylife"] = dict(short=("Wallace, My Life", "Wallace, My Life"), t="My Life: A Record of Events and Opinions, vol. 1, ch. 17, ‘Residence at Neath’", by=("Alfred Russel Wallace, 1905 (Wallace Online)", "Alfred Russel Wallace, 1905 (Wallace Online)"),
+    note=("Wallace writes that when a building was needed at Neath for a Mechanics’ Institute, with £600 available, he and his brother John were asked to draw the plans and supervise the execution, which they did; the whole was of local stone.",
+          "Mae Wallace yn ysgrifennu, pan oedd angen adeilad yng Nghastell-nedd i Sefydliad y Mecanyddion, gyda £600 ar gael, i ofyn iddo ef a’i frawd John dynnu’r cynlluniau ac arolygu’r gwaith, ac iddynt wneud hynny; roedd y cyfan o garreg leol."),
+    url="https://wallace-online.org/content/contentblock?basepage=1&hitpage=137&itemID=S729.1&viewtype=text", lang="en")
+CITES["t3c-vanwyhe-wallace"] = dict(short=("van Wyhe, Wallace", "van Wyhe, Wallace"), t="Alfred Russel Wallace: A Biographical Sketch", by=("John van Wyhe, Wallace Online", "John van Wyhe, Wallace Online"),
+    note=("Wallace worked as a surveyor in the west of England and Wales from 1840 to 1843, taught for over a year at the Collegiate School at Leicester, and returned to Neath after his eldest brother William died in March 1845 to attend to William’s surveying firm.",
+          "Gweithiodd Wallace yn dirfesurydd yng ngorllewin Lloegr a Chymru o 1840 hyd 1843, bu’n athro am dros flwyddyn yn yr Ysgol Golegol yng Nghaerlŷr, a dychwelodd i Gastell-nedd wedi i’w frawd hynaf William farw ym mis Mawrth 1845 i ofalu am fusnes tirfesur William."),
+    url="https://wallace-online.org/Wallace-Bio-Sketch_John_van_Wyhe.html", lang="en")
+CITES["t3c-linnean-1858"] = dict(short=("Linnean Society", "Cymdeithas Linnaeus"), t="160th anniversary of the presentation of ‘On the tendency of species to form varieties’", by=("The Linnean Society of London, 1 July 2018", "Cymdeithas Linnaeus Llundain, 1 Gorffennaf 2018"),
+    note=("On 1 July 1858 Lyell and Hooker presented the papers at an extra meeting of the Society: extracts from Darwin’s unpublished work, an abstract of his letter to Asa Gray, and Wallace’s essay; neither Darwin nor Wallace was present.",
+          "Ar 1 Gorffennaf 1858 cyflwynodd Lyell a Hooker y papurau mewn cyfarfod ychwanegol o’r Gymdeithas: detholion o waith anghyhoeddedig Darwin, crynodeb o’i lythyr at Asa Gray, a thraethawd Wallace; nid oedd Darwin na Wallace yn bresennol."),
+    url="https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties", lang="en")
 
 ADD["town-neath"] = dict(en=[
     "## Monks and lay brothers",
     "With Llanthony and Tintern, Neath Abbey is one of the three most important monastic ruins in south Wales. About fifty monks lived here, with an even larger number of lay brothers who worked the abbey’s estates, probably mining coal for the house among their tasks. Almost the whole plan of the abbey can still be traced today.[[cite:t3c-cadw-neathabbey]]",
     "## Wallace’s own building",
-    "Wallace did more than lecture at the Mechanics’ Institution: he designed its building himself, and it went up in Church Place in 1847, with its name carved along the eaves. He lived in Neath from 1841 to 1848, working as a surveyor and studying nature, and ten years later he and Charles Darwin presented the first paper on natural selection.[[cite:t3c-cadw-mechanics]]",
+    "Wallace did more than lecture at the Mechanics’ Institution. He and his brother John planned its building and supervised its construction, and it went up in Church Place in 1847, with the institution’s name carved along the eaves.[[cite:t3c-cadw-mechanics,t3c-wallace-mylife]] Wallace moved to the Neath area as a surveyor in 1841, and he returned in 1845 after a spell teaching in Leicester.[[cite:t3c-cadw-mechanics,t3c-vanwyhe-wallace]] On 1 July 1858 the Linnean Society heard Wallace’s essay on natural selection alongside extracts from Darwin’s work. Charles Lyell and Joseph Dalton Hooker arranged the presentation, and neither author attended.[[cite:t3c-linnean-1858]]",
 ], cy=[
     "## Mynachod a brodyr lleyg",
     "Gyda Llanddewi Nant Hodni a Thyndyrn, mae Abaty Nedd yn un o dri adfail mynachaidd pwysicaf y de. Roedd tua hanner cant o fynachod yn byw yma, gyda nifer fwy fyth o frodyr lleyg a weithiai ystadau’r abaty, gan gloddio glo i’r tŷ, mae’n debyg, ymhlith eu gorchwylion. Gellir olrhain bron holl gynllun yr abaty heddiw.[[cite:t3c-cadw-neathabbey]]",
     "## Adeilad Wallace ei hun",
-    "Gwnaeth Wallace fwy na darlithio yn Sefydliad y Mecanyddion: ef ei hun a gynlluniodd yr adeilad, a godwyd yn Church Place yn 1847, a’i enw wedi’i gerfio ar hyd y bondo. Bu’n byw yng Nghastell-nedd o 1841 hyd 1848, yn gweithio fel tirfesurydd ac yn astudio byd natur, a deng mlynedd yn ddiweddarach cyflwynodd ef a Charles Darwin y papur cyntaf ar ddetholiad naturiol.[[cite:t3c-cadw-mechanics]]",
+    "Gwnaeth Wallace fwy na darlithio yn Sefydliad y Mecanyddion. Ef a’i frawd John a luniodd gynlluniau’r adeilad ac a arolygodd y gwaith o’i godi, ac fe’i codwyd yn Church Place yn 1847, ag enw’r sefydliad wedi’i gerfio ar hyd y bondo.[[cite:t3c-cadw-mechanics,t3c-wallace-mylife]] Daeth Wallace i ardal Castell-nedd yn dirfesurydd yn 1841, a dychwelodd yno yn 1845 wedi cyfnod yn athro yng Nghaerlŷr.[[cite:t3c-cadw-mechanics,t3c-vanwyhe-wallace]] Ar 1 Gorffennaf 1858 clywodd Cymdeithas Linnaeus draethawd Wallace ar ddetholiad naturiol ochr yn ochr â detholion o waith Darwin. Charles Lyell a Joseph Dalton Hooker a drefnodd y cyflwyniad, ac nid oedd yr un o’r ddau awdur yn bresennol.[[cite:t3c-linnean-1858]]",
 ])
 
 # ---------------------------------------------------------------- Aberdare

@@ -888,7 +888,7 @@ ADD["event:The first Welsh-medium secondary school"] = dict(
         "Ceredigion.[[cite:f5b-gov-review]]",
         "In 1939 the Welsh school at Aberystwyth opened, through the efforts of Sir Ifan ab Owen Edwards, the founder of "
         "the Urdd, who counted it the most successful and valuable work he had ever been part of.[[cite:pm-iaoe-dwb]] On "
-        "St David’s Day 1947 Ysgol Gymraeg Dewi Sant opened in Llanelli with 34 pupils, the first Welsh-medium school "
+        "St David’s Day 1947 Ysgol Gymraeg Llanelli, later Ysgol Dewi Sant, opened with 34 pupils, the first Welsh-medium school "
         "supported wholly by a local education authority.[[cite:e5-carms-dewisant]] Children from schools like these "
         "would one day need a secondary school of their own, and in 1956 Glan Clwyd became the "
         "first.[[cite:e5-gov-review]]",
@@ -922,7 +922,7 @@ ADD["event:The first Welsh-medium secondary school"] = dict(
         "Cheredigion.[[cite:f5b-gov-review]]",
         "Yn 1939 agorodd yr ysgol Gymraeg yn Aberystwyth, drwy ymdrechion Syr Ifan ab Owen Edwards, sylfaenydd yr Urdd, "
         "a’i cyfrifai’r gwaith mwyaf llwyddiannus a gwerthfawr y bu’n rhan ohono erioed.[[cite:pm-iaoe-dwb]] Ar Ddydd "
-        "Gŵyl Dewi 1947 agorodd Ysgol Gymraeg Dewi Sant yn Llanelli gyda 34 o ddisgyblion, yr ysgol Gymraeg gyntaf a "
+        "Gŵyl Dewi 1947 agorodd Ysgol Gymraeg Llanelli, Ysgol Dewi Sant yn ddiweddarach, gyda 34 o ddisgyblion, yr ysgol Gymraeg gyntaf a "
         "gynhelid yn llwyr gan awdurdod addysg lleol.[[cite:e5-carms-dewisant]] Byddai angen ysgol uwchradd eu hunain "
         "ryw ddydd ar blant ysgolion fel y rhain, ac yn 1956 Glan Clwyd oedd y gyntaf.[[cite:e5-gov-review]]",
         "## Y rhieni’n arwain",

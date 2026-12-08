@@ -1582,7 +1582,7 @@ ADD["town:town-betws-y-coed"] = dict(
         "£10 a year towards it, and the master had a house and garden free of rent. There were also two Sunday schools, "
         "both kept by the chapels, and one of them taught as many as 280 grown people and children together.[[cite:f13b-lewis-betws2]]",
         "Each Christmas the interest of £10, left by Evan Evans in 1780, was shared among the poor. So the prayer-house of "
-        "the children of Iddon, which gave the village its name, still stood at the heart of the parish that the road "
+        "Iddon’s grandchildren, which gave the village its name, still stood at the heart of the parish that the road "
         "and the painters made famous.[[cite:f13b-lewis-betws2]]",
     ],
     cy=[
@@ -1615,7 +1615,7 @@ ADD["town:town-betws-y-coed"] = dict(
         "Yn 1821 sefydlodd yr Arglwydd Willoughby de Eresby ysgol Eglwys, yn agored i holl blant tlawd y plwyf, gan roi £10 y "
         "flwyddyn tuag ati, a châi’r athro dŷ a gardd yn ddi-rent. Roedd hefyd ddwy ysgol Sul, y ddwy gan y capeli, a dysgai "
         "un ohonynt gymaint â 280 o oedolion a phlant gyda’i gilydd.[[cite:f13b-lewis-betws2]]",
-        "Bob Nadolig rhennid llog £10, a adawyd gan Evan Evans yn 1780, ymhlith y tlodion. Felly safai bedws plant Iddon, a "
+        "Bob Nadolig rhennid llog £10, a adawyd gan Evan Evans yn 1780, ymhlith y tlodion. Felly safai betws wyrion Iddon, a "
         "roddodd ei enw i’r pentref, o hyd yng nghalon y plwyf a wnaed yn enwog gan y ffordd a’r arlunwyr.[[cite:f13b-lewis-betws2]]",
     ],
 )

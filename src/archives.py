@@ -55,9 +55,9 @@ CARDS = [
     ("bl", "mss abr", "person-john-dee.html", "The British Library", "Y Llyfrgell Brydeinig",
      "London", "Llundain",
      "Copies of the Welsh laws and chronicles among the great Cotton and Harley collections, and the Tudor writings of Dr John Dee, "
-     "the Welshman who first wrote of a “British Empire”.",
+     "the Welshman who was an early champion of a “British Empire”.",
      "Copïau o gyfreithiau a chroniclau Cymru yng nghasgliadau mawr Cotton a Harley, ac ysgrifau Tuduraidd Dr John Dee, y Cymro a "
-     "ysgrifennodd gyntaf am “Ymerodraeth Brydeinig”.",
+     "fu’n un o hyrwyddwyr cynnar “Ymerodraeth Brydeinig”.",
      [("https://www.bl.uk/", "The British Library", "Y Llyfrgell Brydeinig")],
      ["laws.html", "event-the-laws-of-hywel-dda.html", "person-john-dee.html", "manuscripts.html"]),
     ("paris", "mss abr", "event-the-pennal-letter.html", "The Archives nationales of France", "Archifau Cenedlaethol Ffrainc",

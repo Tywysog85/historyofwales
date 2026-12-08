@@ -1162,11 +1162,11 @@ PLACES = [
      "A tall castle mound in its ditch beside the old church of Bangor Teifi in Ceredigion.",
      "Tomen gastell dal yn ei ffos wrth hen eglwys Bangor Teifi yng Ngheredigion."),
     ("castell-prysor", "Castell Prysor", "Castell Prysor", "medieval", 52.91489, -3.84871, "13th century", "castle", "",
-     "A stone-built mound and court of the princes of Gwynedd in Cwm Prysor, where Edward I wrote a letter in 1284.",
-     "Tomen gerrig a llys tywysogion Gwynedd yng Nghwm Prysor, lle ysgrifennodd Edward I lythyr yn 1284."),
+     "A stone-built mound in Cwm Prysor, thought to have been a court of the princes of Gwynedd, where Edward I wrote a letter in 1284.",
+     "Tomen gerrig yng Nghwm Prysor, y credir iddi fod yn llys i dywysogion Gwynedd, lle ysgrifennodd Edward I lythyr yn 1284."),
     ("castell-y-blaidd", "Castell y Blaidd", "Castell y Blaidd", "medieval", 52.40918, -3.28819, "medieval", "castle", "",
-     "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named for Blaidd, lord of the district.",
-     "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd ar ôl Blaidd, arglwydd yr ardal."),
+     "A strong horseshoe earthwork high on the hills of Maelienydd near Llanbadarn Fynydd, named by local tradition for Blaidd, lord of the district.",
+     "Gwrthglawdd pedol cryf yn uchel ar fryniau Maelienydd ger Llanbadarn Fynydd, a enwyd, yn ôl traddodiad lleol, ar ôl Blaidd, arglwydd yr ardal."),
 ]
 
 PHOTOS = {

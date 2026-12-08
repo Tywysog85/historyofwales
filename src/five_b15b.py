@@ -1161,8 +1161,8 @@ ADD["person:richard-burton"] = dict(
         "them in his life of Burton, but a great deal he did not use. Together with other gifts, among them the papers of the "
         "Welsh writer Raymond Williams, the diaries are the foundation stones of a planned Richard Burton Research Centre at Swansea.[[cite:f15b-crew-burton]]",
         "## Becoming Richard Burton",
-        "In November 2020 the story of his life was told in full for the first time. Becoming Richard Burton, a free exhibition made "
-        "by Amgueddfa Cymru and Swansea University together, opened at National Museum Cardiff on 21 November. It followed how "
+        "Becoming Richard Burton, a free exhibition made "
+        "by Amgueddfa Cymru and Swansea University together, opened at National Museum Cardiff on 21 November 2020. It followed how "
         "Richard Jenkins, the boy from Pontrhydyfen and Taibach, became Richard Burton, the international star of stage and screen.[[cite:f15b-swansea-becoming]]",
         "For the first time his diaries, his papers and his own belongings were put on show to the public, lent by the Richard "
         "Burton Archives at Swansea, which Sally Burton had founded with her gift of 2005. Beside them stood costumes he had worn on "
@@ -1195,8 +1195,8 @@ ADD["person:richard-burton"] = dict(
         "gofiant i Burton, ond mae llawer na ddefnyddiodd. Ynghyd â rhoddion eraill, yn eu plith bapurau’r awdur o Gymro Raymond Williams, "
         "y dyddiaduron yw conglfeini Canolfan Ymchwil Richard Burton arfaethedig yn Abertawe.[[cite:f15b-crew-burton]]",
         "## Becoming Richard Burton",
-        "Ym mis Tachwedd 2020 adroddwyd hanes ei fywyd yn llawn am y tro cyntaf. Agorodd Becoming Richard Burton, arddangosfa am ddim a "
-        "wnaed gan Amgueddfa Cymru a Phrifysgol Abertawe ar y cyd, yn Amgueddfa Genedlaethol Caerdydd ar 21 Tachwedd. Dilynai sut y "
+        "Agorodd Becoming Richard Burton, arddangosfa am ddim a "
+        "wnaed gan Amgueddfa Cymru a Phrifysgol Abertawe ar y cyd, yn Amgueddfa Genedlaethol Caerdydd ar 21 Tachwedd 2020. Dilynai sut y "
         "daeth Richard Jenkins, y bachgen o Bontrhydyfen a Thai-bach, yn Richard Burton, seren ryngwladol y llwyfan a’r sgrin.[[cite:f15b-swansea-becoming]]",
         "Am y tro cyntaf rhoddwyd ei ddyddiaduron, ei bapurau a’i eiddo ei hun ar ddangos i’r cyhoedd, ar fenthyg gan Archifau Richard "
         "Burton yn Abertawe, a sefydlodd Sally Burton â’i rhodd yn 2005. Wrth eu hymyl safai gwisgoedd a wisgodd ar lwyfan yn y dramâu "

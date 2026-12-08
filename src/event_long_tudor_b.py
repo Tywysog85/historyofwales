@@ -69,7 +69,7 @@ LONG["The Mines Royal Act frees the mines of Wales"] = dict(
     top="furnace",
     figs={"furnace": _SF["furnace"], "llywernog": _SF["llywernog"]},
     en=[
-        "In 1693 Parliament passed an Act ‘to prevent disputes and controversies concerning royal mines’. It settled that the owners of the land could work their own mines of lead and copper, even where the ore held silver, and so ended the Crown’s long hold on the mines of Wales.[[cite:g39-bho-mines1693,g39-bbc-cermining]]",
+        "In 1693 Parliament passed an Act ‘to prevent disputes and controversies concerning royal mines’. It settled that the owners of the land could work their own mines of lead and copper, even where the ore held silver, and the Crown kept only the right to buy the ore at prices set by the Act.[[cite:g39-bho-mines1693,g39-bbc-cermining]]",
         "|| Year | 1693[[cite:g39-bho-mines1693]]",
         "|| What it did | Let owners work their own lead and copper mines[[cite:g39-bho-mines1693]]",
         "|| The quarrel behind it | Sir Carbery Pryse’s mine at Esgair Hir, 1690[[cite:sv-esgairhir]]",
@@ -93,7 +93,7 @@ LONG["The Mines Royal Act frees the mines of Wales"] = dict(
         "!! llywernog",
     ],
     cy=[
-        "Yn 1693 pasiodd y Senedd Ddeddf ‘i atal anghydfod a dadleuon ynghylch mwynfeydd brenhinol’. Setlodd y câi perchnogion y tir weithio eu mwynfeydd plwm a chopr eu hunain, hyd yn oed lle cynhwysai’r mwyn arian, a rhoddodd felly ddiwedd ar afael hir y Goron ar fwynfeydd Cymru.[[cite:g39-bho-mines1693,g39-bbc-cermining]]",
+        "Yn 1693 pasiodd y Senedd Ddeddf ‘i atal anghydfod a dadleuon ynghylch mwynfeydd brenhinol’. Setlodd y câi perchnogion y tir weithio eu mwynfeydd plwm a chopr eu hunain, hyd yn oed lle cynhwysai’r mwyn arian, a chadwai’r Goron dim ond yr hawl i brynu’r mwyn am brisiau a bennwyd gan y Ddeddf.[[cite:g39-bho-mines1693,g39-bbc-cermining]]",
         "|| Blwyddyn | 1693[[cite:g39-bho-mines1693]]",
         "|| Beth a wnaeth | Caniatáu i berchnogion weithio eu mwynfeydd plwm a chopr eu hunain[[cite:g39-bho-mines1693]]",
         "|| Y cweryl y tu ôl iddi | Mwynfa Syr Carbery Pryse yn Esgair Hir, 1690[[cite:sv-esgairhir]]",

@@ -146,6 +146,16 @@ CITES["g03-bbc-kiln-2018"] = dict(short=("BBC News, 2018", "BBC News, 2018"), t=
     note=("Volunteers washed and sorted the 10,000 pieces of pottery found at Newport’s medieval pottery kiln, which archaeologists say could have fired up to 1,200 pots, a ‘significant sized pottery industry’.",
           "Golchodd a didolodd gwirfoddolwyr y 10,000 o ddarnau o grochenwaith a gafwyd yn odyn grochenwaith ganoloesol Trefdraeth, a allai, yn ôl yr archaeolegwyr, fod wedi tanio hyd at 1,200 o botiau, ‘diwydiant crochenwaith o faint sylweddol’."),
     url="https://www.bbc.co.uk/news/uk-wales-south-east-wales-43076503", lang="en")
+CITES["g03-hlf-kiln-2017"] = dict(short=("Heritage Lottery Fund, 2017", "Cronfa Dreftadaeth y Loteri, 2017"), t="Committee for Wales: summary of decisions, September 2017",
+    by=("Heritage Lottery Fund, Committee for Wales", "Cronfa Dreftadaeth y Loteri, Pwyllgor Cymru"),
+    note=("The Committee for Wales awarded Newport Memorial Hall Committee £170,500 in September 2016 towards a two-year project to conserve and improve access to a late medieval pottery kiln; in 2017 it awarded a grant increase of £45,700, making a total grant of £216,200.",
+          "Dyfarnodd Pwyllgor Cymru £170,500 i Bwyllgor Neuadd Goffa Trefdraeth ym mis Medi 2016 tuag at brosiect dwy flynedd i warchod odyn grochenwaith o ddiwedd yr Oesoedd Canol a gwella mynediad iddi; yn 2017 dyfarnodd gynnydd o £45,700, gan wneud cyfanswm grant o £216,200."),
+    url="https://www.heritagefund.org.uk/sites/default/files/media/corporate/walsumreport201709.pdf#page=5", lang="en")
+CITES["g03-patent-frost"] = dict(short=("Patent GB189420431A", "Patent GB189420431A"), t="A Flying Machine, patent GB189420431A",
+    by=("Google Patents", "Google Patents"),
+    note=("Patent application for a flying machine filed on 25 October 1894; published, with the specification accepted, on 19 October 1895.",
+          "Cais am batent ar beiriant hedfan a gyflwynwyd ar 25 Hydref 1894; fe’i cyhoeddwyd, a derbyn y fanyleb, ar 19 Hydref 1895."),
+    url="https://patents.google.com/patent/GB189420431A/en", lang="en")
 CITES["g03-visitwales-newport"] = dict(short=("Visit Wales: Newport", "Croeso Cymru: Trefdraeth"), t="Discover Newport, Pembrokeshire",
     by=("Visit Wales, Welsh Government", "Croeso Cymru, Llywodraeth Cymru"),
     note=("Newport, Trefdraeth, was founded by the Normans in the 12th century and grew busy when its port at the Parrog became a focus of the wool trade; the Memorial Hall houses the medieval pottery kiln, believed the oldest intact in Britain.",
@@ -302,8 +312,8 @@ CITES["g03-cadw-stclears-church"] = dict(short=("Cadw: St Mary Magdalene, St Cle
 # ---- Llandovery (fetched)
 CITES["g03-adam-usk-1401"] = dict(short=("Adam of Usk, Chronicle", "Cronicl Adda o Frynbuga"), t="Chronicon Adae de Usk, A.D. 1377–1421",
     by=("Adam of Usk; Edward Maunde Thompson (ed.), 2nd edition, Royal Society of Literature, 1904; on archive.org", "Adda o Frynbuga; Edward Maunde Thompson (gol.), 2il argraffiad, Royal Society of Literature, 1904; ar archive.org"),
-    note=("Under 1401, in Latin: among those slain in the English inroad was Llywelyn ap Gruffudd Fychan of Caeo in Cardiganshire, ‘a man very noble and bountiful’, who spent sixteen tuns of wine in his household every year; because he favoured Owain, on the feast of St Denis (9 October) at Llandovery, in the king’s presence and by his order, he was drawn, hanged, beheaded and quartered, with his eldest son.",
-          "Dan 1401, yn Lladin: ymhlith y rhai a laddwyd yng nghyrch y Saeson roedd Llywelyn ap Gruffudd Fychan o Gaeo yn Sir Aberteifi, ‘gŵr bonheddig iawn a hael’, a wariai un dunnell ar bymtheg o win yn ei aelwyd bob blwyddyn; am iddo ochri ag Owain, ar ŵyl Sant Denis (9 Hydref) yn Llanymddyfri, ym mhresenoldeb y brenin ac ar ei orchymyn, fe’i llusgwyd, ei grogi, ei ddienyddio a’i chwarteru, gyda’i fab hynaf."),
+    note=("Under 1401, in Latin: among those slain in the English inroad was Llywelyn ap Gruffudd Fychan of Caeo in Cardiganshire, ‘a man very noble and bountiful’, who spent sixteen tuns of wine in his household every year; because he favoured Owain, on the feast of St Denis (9 October) at Llandovery, in the king’s presence and by his order, he was drawn, hanged, beheaded and quartered.",
+          "Dan 1401, yn Lladin: ymhlith y rhai a laddwyd yng nghyrch y Saeson roedd Llywelyn ap Gruffudd Fychan o Gaeo yn Sir Aberteifi, ‘gŵr bonheddig iawn a hael’, a wariai un dunnell ar bymtheg o win yn ei aelwyd bob blwyddyn; am iddo ochri ag Owain, ar ŵyl Sant Denis (9 Hydref) yn Llanymddyfri, ym mhresenoldeb y brenin ac ar ei orchymyn, fe’i llusgwyd, ei grogi, ei ddienyddio a’i chwarteru."),
     url="https://archive.org/stream/chroniconadaedeu00adamuoft/chroniconadaedeu00adamuoft_djvu.txt", lang="la")
 CITES["g03-ogs-1401"] = dict(short=("Owain Glyndŵr Society", "Cymdeithas Owain Glyndŵr"), t="Owain Glyndŵr timeline: 1401",
     by=("Owain Glyndŵr Society, owain-glyndwr.wales", "Cymdeithas Owain Glyndŵr, owain-glyndwr.wales"),

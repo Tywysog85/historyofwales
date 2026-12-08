@@ -31,8 +31,8 @@ FIGS = {
                 "Annie Hughes Griffiths of Llangeitho, one of the honorary treasurers of the petition, who led the deputation to America in 1924",
                 "Annie Hughes Griffiths o Langeitho, un o drysoryddion mygedol y ddeiseb, a arweiniodd y ddirprwyaeth i America yn 1924", 624, 1000),
     "nlw": _f("Aberystwyth, National Library of Wales - geograph.org.uk - 3332885.jpg", "Christopher Hilton", _SA2,
-              "The National Library of Wales at Aberystwyth, where the petition and its oak chest are kept today",
-              "Llyfrgell Genedlaethol Cymru yn Aberystwyth, lle cedwir y ddeiseb a’i chist dderw heddiw", 1600, 1200),
+              "The National Library of Wales at Aberystwyth, where the Women’s Peace Petition of 1923 and its oak chest are kept today",
+              "Llyfrgell Genedlaethol Cymru yn Aberystwyth, lle cedwir Deiseb Heddwch Menywod Cymru 1923 a’i chist dderw heddiw", 1600, 1200),
     "plaque": _f("Memorial plaque to Annie Hughes-Griffiths.jpg", "Rupertmaesglas", _SA4,
                  "The purple plaque to Annie Hughes Griffiths, one of the plaques that remember the women of Wales",
                  "Y plac porffor i Annie Hughes Griffiths, un o’r placiau sy’n cofio menywod Cymru", 4096, 3072),
@@ -52,8 +52,8 @@ STORY = dict(id="peace-petition-guide", era="modern", art="book", mins=12, figs=
          ("person-annie-hughes-griffiths.html", "Annie Hughes Griffiths", "Annie Hughes Griffiths")],
   en="Find the women behind the peace petition: a guide",
   cy="Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch: canllaw",
-  sumEn="390,296 women of Wales signed for peace in 1923, each in her own hand. Here is how to search their names, read the old handwriting, check a match against the census and the registers, and turn one name into the history of a street.",
-  sumCy="Llofnododd 390,296 o fenywod Cymru dros heddwch yn 1923, pob un yn ei llaw ei hun. Dyma sut i chwilio eu henwau, darllen yr hen lawysgrifen, gwirio cyfatebiaeth yn erbyn y cyfrifiad a’r cofrestri, a throi un enw yn hanes stryd.",
+  sumEn="The Welsh Women’s Peace Petition collected 390,296 names in 1923 and 1924. Here is how to search their names, read the old handwriting, check a match against the census and the registers, and turn one name into the history of a street.",
+  sumCy="Casglodd Deiseb Heddwch Menywod Cymru 390,296 o enwau yn 1923 ac 1924. Dyma sut i chwilio eu henwau, darllen yr hen lawysgrifen, gwirio cyfatebiaeth yn erbyn y cyfrifiad a’r cofrestri, a throi un enw yn hanes stryd.",
   pEn=_EN, pCy=_CY)
 
 REFS = {

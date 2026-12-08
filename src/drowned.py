@@ -140,8 +140,8 @@ PLACES = [
   "Liverpool’s reservoir in the hills of Maldwyn, behind the first large masonry dam in Britain, built 1881 to 1890; the old village of Llanwddyn lies under the water, and the new one stands below the dam.",
   "Cronfa ddŵr Lerpwl ym mryniau Maldwyn, y tu ôl i’r argae maen mawr cyntaf ym Mhrydain, a godwyd rhwng 1881 a 1890; mae hen bentref Llanwddyn dan y dŵr, a’r un newydd yn sefyll islaw’r argae."),
  ("elan", "The Elan Valley dams", "Argaeau Cwm Elan", "industrial", 52.2706, -3.5740, "1904", "arches", "",
-  "The chain of Victorian dams above Rhaeadr Gwy that has sent Welsh water to Birmingham by gravity since 1904; forty-four homes, a school and a church went under the lakes.",
-  "Y gadwyn o argaeau Fictoraidd uwchben Rhaeadr Gwy sydd wedi anfon dŵr Cymru i Birmingham drwy rym disgyrchiant er 1904; aeth pedwar deg pedwar o gartrefi, ysgol ac eglwys dan y llynnoedd."),
+  "The chain of Victorian dams above Rhaeadr Gwy that has sent Welsh water to Birmingham by gravity since 1904; forty-four properties, among them farms, a school and a church, went under the lakes.",
+  "Y gadwyn o argaeau Fictoraidd uwchben Rhaeadr Gwy sydd wedi anfon dŵr Cymru i Birmingham drwy rym disgyrchiant er 1904; aeth pedwar deg pedwar o eiddo, yn eu plith ffermydd, ysgol ac eglwys, dan y llynnoedd."),
  ("cofiwch-dryweryn", "The Cofiwch Dryweryn wall", "Mur Cofiwch Dryweryn", "modern", 52.3205, -4.1281, "1960s", "stone", "",
   "The ruined cottage wall beside the A487 north of Llanrhystud, on the road to Aberystwyth, where Meic Stephens painted Cofiwch Dryweryn in the 1960s: the best known memorial in Wales.",
   "Mur y bwthyn adfail ger yr A487 i’r gogledd o Lanrhystud, ar y ffordd i Aberystwyth, lle paentiodd Meic Stephens Cofiwch Dryweryn yn y 1960au: y gofeb fwyaf adnabyddus yng Nghymru."),
@@ -156,8 +156,8 @@ EVENTS = [
   "Caeir falfiau argae newydd Lerpwl ar afon Efyrnwy, a dechreua Llyn Efyrnwy godi dros bentref Llanwddyn, ei gartrefi, ei dafarnau a’i eglwys.",
   0, "vyrnwy", ""),
  ("industrial", 1904, 0, 0, "07-21", "The Elan Valley water opens", "Agor dŵr Cwm Elan",
-  "King Edward VII opens Birmingham’s dams in Cwm Elan, which send Welsh water 73 miles to the city by gravity alone, over forty-four drowned homes.",
-  "Mae’r Brenin Edward VII yn agor argaeau Birmingham yng Nghwm Elan, sy’n anfon dŵr Cymru 73 milltir i’r ddinas drwy rym disgyrchiant yn unig, dros bedwar deg pedwar o gartrefi a foddwyd.",
+  "King Edward VII opens Birmingham’s dams in Cwm Elan, which send Welsh water 73 miles to the city by gravity alone; forty-four properties, among them farms, a school and a church, were lost.",
+  "Mae’r Brenin Edward VII yn agor argaeau Birmingham yng Nghwm Elan, sy’n anfon dŵr Cymru 73 milltir i’r ddinas drwy rym disgyrchiant yn unig; collwyd pedwar deg pedwar o eiddo, yn eu plith ffermydd, ysgol ac eglwys.",
   0, "elan", ""),
 ]
 

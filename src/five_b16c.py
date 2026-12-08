@@ -1740,8 +1740,9 @@ ADD["person:william-price"] = dict(
         "land, pollution of the earth, water and air, and is a constant danger to all living creatures.’[[cite:f16c-rct-price]]",
         "His case, as Cadw puts it, was that although cremation was not legal, it was not illegal either, and he was "
         "acquitted. People had grown more aware of cremation since the Cremation Society was founded in 1874, and Price’s "
-        "stand helped to raise its profile further, until it was made lawful, first by the Cardiff Corporation Act of 1894 and "
-        "then by the Cremation Act of 1902.[[cite:f16c-cadw-pricestatue]]",
+        "stand helped to raise its profile further. The court ruled that cremating a body was lawful provided it did not "
+        "cause a public nuisance. An 1894 local Act authorised a crematorium in Cardiff, and the Cremation Act 1902 "
+        "established a wider framework for regulating crematoria.[[cite:f16c-cadw-pricestatue,g47-cremsoc-history]]",
         "## The Statue and Its Maker",
         "His statue in the Bull Ring at Llantrisant is the work of Peter Nicholas, who lived from 1934 to 2015. He studied at "
         "Cardiff Art School and the Royal College of Art, and he also made the statue of Ivor Novello in Cardiff. Cadw has "
@@ -1778,8 +1779,9 @@ ADD["person:william-price"] = dict(
         "and is a constant danger to all living creatures.’[[cite:f16c-rct-price]]",
         "Ei ddadl, fel y dywed Cadw, oedd nad oedd amlosgi, er nad oedd yn gyfreithlon, yn anghyfreithlon chwaith, a "
         "rhyddhawyd ef. Roedd pobl wedi dod yn fwy ymwybodol o amlosgi ers sefydlu’r Gymdeithas Amlosgi yn 1874, a helpodd "
-        "safiad Price i godi ei broffil ymhellach, nes iddo gael ei wneud yn gyfreithlon, yn gyntaf gan Ddeddf Corfforaeth "
-        "Caerdydd 1894 ac yna gan Ddeddf Amlosgi 1902.[[cite:f16c-cadw-pricestatue]]",
+        "safiad Price i godi ei broffil ymhellach. Dyfarnodd y llys fod amlosgi corff yn gyfreithlon cyn belled nad oedd yn "
+        "achosi niwsans cyhoeddus. Awdurdododd Deddf leol yn 1894 amlosgfa yng Nghaerdydd, a sefydlodd Deddf Amlosgi 1902 "
+        "fframwaith ehangach i reoleiddio amlosgfeydd.[[cite:f16c-cadw-pricestatue,g47-cremsoc-history]]",
         "## Y cerflun a’i wneuthurwr",
         "Gwaith Peter Nicholas, a fu fyw o 1934 hyd 2015, yw ei gerflun yn y Bull Ring yn Llantrisant. Astudiodd yn Ysgol Gelf "
         "Caerdydd a’r Coleg Celf Brenhinol, a gwnaeth gerflun Ivor Novello yng Nghaerdydd hefyd. Mae Cadw wedi rhestru cerflun "

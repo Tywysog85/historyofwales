@@ -156,7 +156,7 @@ W = {
     "robert-recorde": [("1543", "The Grounde of Artes", "", ""), ("1551", "The Pathway to Knowledg", "", ""), ("1556", "The Castle of Knowledge", "", ""),
                        ("1557", "The Whetstone of Witte", "The book that gave the world the equals sign", "Y llyfr a roddodd yr arwydd hafal i’r byd")],
     "john-dee": [("1564", "Monas Hieroglyphica", "", ""), ("1570", "The Mathematicall Praeface to Euclid", "", ""),
-                 ("1577", "General and Rare Memorials Pertayning to the Perfect Arte of Navigation", "The book that first spoke of a “British Empire”", "Y llyfr a soniodd gyntaf am “Ymerodraeth Brydeinig”")],
+                 ("1577", "General and Rare Memorials Pertayning to the Perfect Arte of Navigation", "The book in which Dee championed a “British Empire”", "Y llyfr lle hyrwyddodd Dee “Ymerodraeth Brydeinig”")],
     "keir-hardie": [("1907", "From Serfdom to Socialism", "", "")],
     # ---- the twentieth century and today ----
     "john-morris-jones": [("1907", "Caniadau", "", ""), ("1913", "A Welsh Grammar, Historical and Comparative", "", ""), ("1925", "Cerdd Dafod", "His great book on the art of Welsh poetry", "Ei lyfr mawr ar gelfyddyd barddoniaeth Gymraeg")],

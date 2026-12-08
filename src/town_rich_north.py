@@ -3,6 +3,16 @@ Each entry replaces the short story in town_long_north.py with the long-read for
 from person_long_common import wp, src  # noqa: F401
 
 CITES = {}
+CITES["rv7-tata-ops"] = src("Tata Steel UK", "Tata Steel UK", "Our operations",
+    "Tata Steel UK", "Tata Steel UK",
+    "Shotton Works on Deeside galvanises and paints steel coil, much of it for the construction industry.",
+    "Mae Gwaith Shotton ar Lannau Dyfrdwy yn galfaneiddio ac yn paentio coiliau dur, llawer ohono ar gyfer y diwydiant adeiladu.",
+    url="https://www.tatasteeluk.com/about-us/our-operations")
+CITES["rv7-visitwales-llandudno"] = src("Visit Wales", "Croeso Cymru", "Llandudno day trip ideas",
+    "Visit Wales", "Croeso Cymru",
+    "Llandudno Pier, at 2,295 feet, is the longest pier in Wales.",
+    "Pier Llandudno, 2,295 troedfedd o hyd, yw’r pier hiraf yng Nghymru.",
+    url="https://traveltrade.visitwales.com/itineraries/by-duration/llandudno-day-trip-ideas")
 LONG = {}
 
 CITES["tw-holyhead-wiki"] = wp("Holyhead", "Holyhead",
@@ -92,7 +102,7 @@ LONG["town-llangefni"] = dict(rich=True, en=[
     "## Kyffin",
     "Sir Kyffin Williams was born at Tanygraig, Llangefni, on 9 May 1918, and he was proud that his roots lay deep in Môn. He came to be counted the foremost painter of Wales, and he gave 400 of his paintings to Oriel Môn.[[cite:pm-kyff-dwb]]",
     "## Visiting",
-    "Oriel Môn, opened in 1991, collects and shows the art and artefacts of the island, among them the studio collection of the bird painter Charles Tunnicliffe and the work of Kyffin Williams, who has his own gallery there since 2008.[[cite:g23-orielmon]] The National Eisteddfod came to Llangefni in 1957 and to Ynys Môn again in 1983.[[cite:g23-canrif-1957,g23-canrif-1983]]",
+    "Oriel Môn, opened in 1991, collects and shows the art and artefacts of the island, among them the studio collection of the bird painter Charles Tunnicliffe and the work of Kyffin Williams, whose own gallery there opened in 2008.[[cite:g23-orielmon]] The National Eisteddfod came to Llangefni in 1957 and to Ynys Môn again in 1983.[[cite:g23-canrif-1957,g23-canrif-1983]]",
 ], cy=[
     "Saif Llangefni ar afon Cefni yng nghanol Môn. Daeth ei marchnad yn un o’r rhai prysuraf ar yr ynys, treuliodd pregethwr mawr ei flynyddoedd olaf yma, ac mae ei horiel yn cadw lluniau hoff arlunydd yr ynys, a aned yn y dref.[[cite:g23-lewis-llangefni,g23-dwb-elias,pm-kyff-dwb,g23-orielmon]]",
     "|| Enw | ‘Eglwys ar afon Cefni’[[cite:g23-lewis-llangefni]]",
@@ -308,7 +318,7 @@ LONG["town-bangor"] = dict(rich=True, en=[
     "## The kings’ cathedral",
     "Gruffudd ap Cynan, king of Gwynedd, died in 1137 and was buried at Bangor, whose present cathedral goes back to the early 12th century. His sons Owain Gwynedd and Cadwaladr were laid in a double vault before the high altar, and in 1188 Gerald of Wales saw the archbishop say Mass there.[[cite:k3-gcynan-dwb,g23-cadw-bangorcath,g23-gerald-gwynedd]]",
     "## A city of learning",
-    "The Normal College opened in Bangor in 1862 and the University College in 1884, and the city became the centre of higher learning for north Wales. In 1896 it reached out into the strait with its pier, 1,550 feet long, the longest surviving in Wales.[[cite:g23-coflein-bangor]]",
+    "The Normal College opened in Bangor in 1862 and the University College in 1884, and the city became the centre of higher learning for north Wales. Garth Pier opened in 1896.[[cite:g23-coflein-bangor]] At 1,550 feet, it is the second-longest pier in Wales after Llandudno Pier.[[cite:g23-coflein-bangor,rv7-visitwales-llandudno]]",
     "## Visiting",
     "The cathedral of St Deiniol, a Grade I building whose present church goes back to the 1100s, stands at the heart of the city, with Bishop Skevington’s west tower of 1532. The pier still runs out towards Môn.[[cite:g23-cadw-bangorcath,g23-coflein-bangor]]",
 ], cy=[
@@ -321,7 +331,7 @@ LONG["town-bangor"] = dict(rich=True, en=[
     "## Eglwys gadeiriol y brenhinoedd",
     "Bu farw Gruffudd ap Cynan, brenin Gwynedd, yn 1137 a’i gladdu ym Mangor, y mae ei heglwys gadeiriol bresennol yn mynd yn ôl i ddechrau’r 12fed ganrif. Rhoddwyd ei feibion Owain Gwynedd a Chadwaladr mewn cromgell ddwbl o flaen yr allor fawr, ac yn 1188 gwelodd Gerallt Gymro yr archesgob yn canu offeren yno.[[cite:k3-gcynan-dwb,g23-cadw-bangorcath,g23-gerald-gwynedd]]",
     "## Dinas dysg",
-    "Agorodd y Coleg Normal ym Mangor yn 1862 a Choleg y Brifysgol yn 1884, a daeth y ddinas yn ganolfan dysg uwch y gogledd. Yn 1896 estynnodd allan i’r afon â’i phier, 1,550 troedfedd o hyd, yr hiraf sydd wedi goroesi yng Nghymru.[[cite:g23-coflein-bangor]]",
+    "Agorodd y Coleg Normal ym Mangor yn 1862 a Choleg y Brifysgol yn 1884, a daeth y ddinas yn ganolfan dysg uwch y gogledd. Agorwyd Pier y Garth yn 1896.[[cite:g23-coflein-bangor]] Ar 1,550 troedfedd, dyma’r ail bier hiraf yng Nghymru ar ôl pier Llandudno.[[cite:g23-coflein-bangor,rv7-visitwales-llandudno]]",
     "## Ymweld",
     "Saif eglwys gadeiriol Sant Deiniol, adeilad Gradd I y mae’r eglwys bresennol yn mynd yn ôl i’r 1100au, yng nghanol y ddinas, gyda thŵr gorllewinol yr Esgob Skevington o 1532. Mae’r pier yn dal i ymestyn tua Môn.[[cite:g23-cadw-bangorcath,g23-coflein-bangor]]",
 ])
@@ -444,9 +454,9 @@ LONG["town-porthmadog"] = dict(rich=True, en=[
     "|| Slate shipped a year, 1840s | About 30,000 tons[[cite:g23-lewis-tremadog]]",
     "|| Harbour act | 1821[[cite:g23-lewis-tremadog]]",
     "## Madocks and the Cob",
-    "Madocks bought Tan-yr-Allt in 1798 and by 1800 had won nearly two thousand acres of Penmorfa marsh. Under an act of 1808 he built the Cob, almost a mile long and a hundred feet high, across the mouth of the Traeth Mawr; finished in 1811 at a cost of more than £100,000, it won over 2,700 acres from the sea. An act of 1821 let him make a harbour for ships of 300 tons, and Port Madoc grew up beside it. Tremadog takes its name from Ynys Madog, a rock by the town, though many link it with Madocks himself.[[cite:g23-lewis-tremadog]] Madocks, born in 1773, a Fellow of All Souls and a Radical member of Parliament, had read in Pennant’s Tours of the plans of Sir John Wynn of Gwydir to enclose Traeth Mawr; he planned a railway along the embankment to carry Ffestiniog slate to the port, a plan carried out by Samuel Holland, and he died in Paris in 1828.[[cite:g23-dwb-madocks]]",
+    "Madocks bought Tan-yr-Allt in 1798 and by 1800 had won nearly two thousand acres of Penmorfa marsh. Under an act of 1808 he built the Cob, almost a mile long and a hundred feet or more broad at its base, across the mouth of the Traeth Mawr; finished in 1811 at a cost of more than £100,000, it won over 2,700 acres from the sea. An act of 1821 let him make a harbour for ships of 300 tons, and Port Madoc grew up beside it. Tremadog takes its name from Ynys Madog, a rock by the town, though many link it with Madocks himself.[[cite:g23-lewis-tremadog]] Madocks, born in 1773, a Fellow of All Souls and a Radical member of Parliament, had read in Pennant’s Tours of the plans of Sir John Wynn of Gwydir to enclose Traeth Mawr; he planned a railway along the embankment to carry Ffestiniog slate to the port, a plan carried out by Samuel Holland, and he died in Paris in 1828.[[cite:g23-dwb-madocks]]",
     "## The Ffestiniog Railway",
-    "The Ffestiniog Railway, the oldest independent railway company in the world, was authorised by Act of Parliament in 1832, and its loaded slate wagons ran down by gravity from the quarries round Blaenau to the harbour, the empty ones hauled back up by horses. Its first steam engines, Princess and Mountaineer, came in 1863, and from 1864 it carried passengers, the first narrow-gauge railway in Britain to do so.[[cite:g23-coflein-ffrly,festrail-history]]",
+    "The Ffestiniog Railway, the oldest independent railway company in the world, was authorised by Act of Parliament in 1832, and its loaded slate wagons ran down by gravity from the quarries round Blaenau to the harbour, the empty ones hauled back up by horses. Its first steam engines, Princess and Mountaineer, arrived in 1863. In 1864 it became the first narrow-gauge railway in Britain to receive permission to carry passengers, and its passenger trains began running in January 1865.[[cite:g23-coflein-ffrly,festrail-history]]",
     "## The port",
     "The tramway from the Ffestiniog quarries ran along the top of the Cob to the quays, and ships carried away the slate and copper ore and brought back timber, coal and lime.[[cite:g23-lewis-tremadog]] The first public wharves were built in 1825, and the quarry companies’ wharves ran along the shore almost to Borth-y-Gest; the town’s shipbuilders were famed for the three-masted schooners called Western Ocean Yachts, the last of them built in 1913.[[cite:g23-coflein-porthmadog]] The Oakeley slate warehouse on the quay now houses the Porthmadog Maritime Museum.[[cite:g23-coflein-oakeley]]",
     "## Visiting",
@@ -457,9 +467,9 @@ LONG["town-porthmadog"] = dict(rich=True, en=[
     "|| Llechi a allforid bob blwyddyn, 1840au | Tua 30,000 tunnell[[cite:g23-lewis-tremadog]]",
     "|| Deddf yr harbwr | 1821[[cite:g23-lewis-tremadog]]",
     "## Madocks a’r Cob",
-    "Prynodd Madocks Dan-yr-Allt yn 1798 ac erbyn 1800 roedd wedi ennill bron i ddwy fil o erwau o forfa Penmorfa. Dan ddeddf 1808 cododd y Cob, bron i filltir o hyd a chan troedfedd o uchder, ar draws ceg y Traeth Mawr; fe’i gorffennwyd yn 1811 am fwy na £100,000, ac enillodd dros 2,700 o erwau o’r môr. Trwy ddeddf 1821 cafodd wneud harbwr i longau 300 tunnell, a thyfodd Port Madoc wrth ei ochr. Mae Tremadog yn cymryd ei henw o Ynys Madog, craig ger y dref, er bod llawer yn ei gysylltu â Madocks ei hun.[[cite:g23-lewis-tremadog]] Roedd Madocks, a aned yn 1773, yn Gymrawd All Souls ac yn Aelod Seneddol Radicalaidd, wedi darllen yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; cynlluniodd reilffordd ar hyd y morglawdd i gario llechi Ffestiniog i’r porthladd, cynllun a wireddwyd gan Samuel Holland, a bu farw ym Mharis yn 1828.[[cite:g23-dwb-madocks]]",
+    "Prynodd Madocks Dan-yr-Allt yn 1798 ac erbyn 1800 roedd wedi ennill bron i ddwy fil o erwau o forfa Penmorfa. Dan ddeddf 1808 cododd y Cob, bron i filltir o hyd a chan troedfedd neu fwy o led wrth ei waelod, ar draws ceg y Traeth Mawr; fe’i gorffennwyd yn 1811 am fwy na £100,000, ac enillodd dros 2,700 o erwau o’r môr. Trwy ddeddf 1821 cafodd wneud harbwr i longau 300 tunnell, a thyfodd Port Madoc wrth ei ochr. Mae Tremadog yn cymryd ei henw o Ynys Madog, craig ger y dref, er bod llawer yn ei gysylltu â Madocks ei hun.[[cite:g23-lewis-tremadog]] Roedd Madocks, a aned yn 1773, yn Gymrawd All Souls ac yn Aelod Seneddol Radicalaidd, wedi darllen yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; cynlluniodd reilffordd ar hyd y morglawdd i gario llechi Ffestiniog i’r porthladd, cynllun a wireddwyd gan Samuel Holland, a bu farw ym Mharis yn 1828.[[cite:g23-dwb-madocks]]",
     "## Rheilffordd Ffestiniog",
-    "Awdurdodwyd Rheilffordd Ffestiniog, y cwmni rheilffordd annibynnol hynaf yn y byd, gan Ddeddf Seneddol yn 1832, a rholiai ei wagenni llawn llechi i lawr drwy ddisgyrchiant o’r chwareli o amgylch Blaenau i’r harbwr, a cheffylau’n tynnu’r rhai gwag yn ôl i fyny. Daeth ei pheiriannau stêm cyntaf, Princess a Mountaineer, yn 1863, ac o 1864 cariai deithwyr, y rheilffordd gul gyntaf ym Mhrydain i wneud hynny.[[cite:g23-coflein-ffrly,festrail-history]]",
+    "Awdurdodwyd Rheilffordd Ffestiniog, y cwmni rheilffordd annibynnol hynaf yn y byd, gan Ddeddf Seneddol yn 1832, a rholiai ei wagenni llawn llechi i lawr drwy ddisgyrchiant o’r chwareli o amgylch Blaenau i’r harbwr, a cheffylau’n tynnu’r rhai gwag yn ôl i fyny. Cyrhaeddodd ei pheiriannau stêm cyntaf, Princess a Mountaineer, yn 1863. Yn 1864 hi oedd y rheilffordd gul gyntaf ym Mhrydain i gael caniatâd i gario teithwyr, a dechreuodd ei threnau teithwyr redeg ym mis Ionawr 1865.[[cite:g23-coflein-ffrly,festrail-history]]",
     "## Y porthladd",
     "Rhedai’r dramffordd o chwareli Ffestiniog ar hyd pen y Cob at y ceiau, a chariai llongau’r llechi a’r mwyn copr i ffwrdd a dod â choed, glo a chalch yn ôl.[[cite:g23-lewis-tremadog]] Codwyd y ceiau cyhoeddus cyntaf yn 1825, ac estynnai ceiau cwmnïau’r chwareli ar hyd y lan bron hyd at Forth-y-Gest; roedd adeiladwyr llongau’r dref yn enwog am y sgwneri tri mast a elwid Western Ocean Yachts, a’r olaf ohonynt wedi’i hadeiladu yn 1913.[[cite:g23-coflein-porthmadog]] Yn warws lechi Oakeley ar y cei mae Amgueddfa Forwrol Porthmadog heddiw.[[cite:g23-coflein-oakeley]]",
     "## Ymweld",
@@ -595,7 +605,7 @@ LONG["town-llanberis"] = dict(rich=True, en=[
     "## The railway to the summit",
     "The Snowdon Mountain Railway opened in 1896 and climbs five miles from Llanberis to the top of Yr Wyddfa. It is the only rack and pinion railway in Britain, and the summit building, Hafod Eryri, 3,560 feet above the sea, was opened by the First Minister, Rhodri Morgan, in June 2009.[[cite:g23-dp-smr,g23-bbc-hafod]]",
     "## Visiting",
-    "The Victorian workshops of the quarry at Gilfach Ddu have been the National Slate Museum since 1972.[[cite:g16-bbc-nsm2024,g16-mw-nsm2006]] Llyn Peris and Llyn Padarn, the upper and lower lakes, are parted by a neck of land only 200 yards wide.[[cite:g23-lewis-llanberis]] Dolbadarn, painted by Turner among many others, still stands above the lake.[[cite:g05-cadw-dolbadarn]]",
+    "The Victorian quarry workshops at Gilfach Ddu have housed the National Slate Museum since 1972. The workshops are temporarily closed for redevelopment. Museum Wales currently shares the collection at other venues, including the nearby Quarry Hospital.[[cite:g16-bbc-nsm2024,g16-mw-nsm2006,msl-close,msl-gov]] Llyn Peris and Llyn Padarn, the upper and lower lakes, are parted by a neck of land only 200 yards wide.[[cite:g23-lewis-llanberis]] Dolbadarn, painted by Turner among many others, still stands above the lake.[[cite:g05-cadw-dolbadarn]]",
 ], cy=[
     "Gorwedd Llanberis wrth droed yr Wyddfa, dan dŵr Dolbadarn a phonciau chwarel Dinorwig.[[cite:g05-coflein-dolbadarn,g16-mw-storyofslate,g23-dp-smr]] Daw ei henw o Sant Peris, ac mae tri o bob pedwar o bobl Bro Peris yn siarad Cymraeg.[[cite:g23-lewis-llanberis,g23-gwynedd-census2021]]",
     "|| Enw | Eglwys Sant Peris[[cite:g23-lewis-llanberis]]",
@@ -608,7 +618,7 @@ LONG["town-llanberis"] = dict(rich=True, en=[
     "## Y rheilffordd i’r copa",
     "Agorodd Rheilffordd yr Wyddfa yn 1896, ac mae’n dringo pum milltir o Lanberis i gopa’r Wyddfa. Hi yw’r unig reilffordd rac a phiniwn ym Mhrydain, ac agorwyd yr adeilad ar y copa, Hafod Eryri, 3,560 troedfedd uwchben y môr, gan y Prif Weinidog, Rhodri Morgan, ym Mehefin 2009.[[cite:g23-dp-smr,g23-bbc-hafod]]",
     "## Ymweld",
-    "Gweithdai Fictoraidd y chwarel yng Ngilfach Ddu yw Amgueddfa Lechi Cymru ers 1972.[[cite:g16-bbc-nsm2024,g16-mw-nsm2006]] Mae Llyn Peris a Llyn Padarn, y llyn uchaf a’r isaf, wedi’u gwahanu gan wddf o dir dim ond 200 llath o led.[[cite:g23-lewis-llanberis]] Mae Dolbadarn, a baentiwyd gan Turner a llawer arall, yn dal i sefyll uwchben y llyn.[[cite:g05-cadw-dolbadarn]]",
+    "Mae gweithdai Fictoraidd y chwarel yng Ngilfach Ddu wedi bod yn gartref i Amgueddfa Lechi Cymru ers 1972. Mae’r gweithdai ar gau dros dro i’w hailddatblygu. Mae Amgueddfa Cymru yn rhannu’r casgliad mewn mannau eraill yn y cyfamser, gan gynnwys Ysbyty’r Chwarel gerllaw.[[cite:g16-bbc-nsm2024,g16-mw-nsm2006,msl-close,msl-gov]] Mae Llyn Peris a Llyn Padarn, y llyn uchaf a’r isaf, wedi’u gwahanu gan wddf o dir dim ond 200 llath o led.[[cite:g23-lewis-llanberis]] Mae Dolbadarn, a baentiwyd gan Turner a llawer arall, yn dal i sefyll uwchben y llyn.[[cite:g05-cadw-dolbadarn]]",
 ])
 
 LONG["town-bethesda"] = dict(rich=True, en=[
@@ -675,11 +685,11 @@ LONG["town-tywyn"] = dict(rich=True, en=[
     "## Saint Cadfan",
     "Cadfan, by tradition the son of Eneas the Breton, crossed from Brittany to Wales with other monks, many of them his kin, to bring the faith. His main work was the clas of Tywyn, the mother church of all Meirionnydd south of the Dysynni, which still had an abbot in 1147, and he is honoured as the founder of the monastery on Ynys Enlli.[[cite:ps-cadfan]]",
     "## The Cadfan Stone",
-    "In St Cadfan’s Church stands the Cadfan Stone, seven and a half feet long and carved with several inscriptions in very ancient letters; it once stood upright against a tomb in the churchyard.[[cite:g23-lewis-towyn]] Its words are in Old Welsh, and they do not name the saint himself.[[cite:st-peoples,ps-cadfan]] The stone is thought to date from the ninth century, and its four inscriptions are the earliest known examples of written Welsh.[[cite:g23-coflein-cadfanstone]]",
+    "In St Cadfan’s Church, at the west end of the north aisle, stands the Cadfan Stone, now in two pieces, 172 centimetres tall and carved with several inscriptions in very ancient letters.[[cite:g23-coflein-cadfanstone]] It was first recorded in the churchyard in 1698, and it once stood upright against a tomb there.[[cite:g23-coflein-cadfanstone,g23-lewis-towyn]] Its words are in Old Welsh, and they do not name the saint himself.[[cite:st-peoples,ps-cadfan]] The stone is thought to date from the ninth century, and its four inscriptions are the earliest known examples of written Welsh.[[cite:g23-coflein-cadfanstone]]",
     "## The church",
     "The church is a spacious and ancient building in the shape of a cross. In the chancel, under arched canopies, lie two effigies: one, wrapped in a winding-sheet, is thought to be Cadfan, and the other, in armour, Gruffudd ab Adda of Dolgoch.[[cite:g23-lewis-towyn]] About 1240 the poet Llywelyn Fardd praised the wealth and privileges of Cadfan’s church in Canu i Gadfan.[[cite:ps-cadfan]] The nave, with its aisles, arcades and clerestory, is that of the first church of the twelfth century, and no other nave like it survives in Gwynedd; the church is listed Grade I.[[cite:g23-pcw-tywynchurch]]",
     "## The Talyllyn Railway",
-    "The Talyllyn Railway, opened in 1866, runs seven and a quarter miles from Tywyn up to Nant Gwernol near Abergynolwyn; it was built to carry slate from the Bryneglwys quarry, was steam-worked from the start, and was designed from the outset to carry passengers.[[cite:g23-coflein-talyllyn]] When Sir Haydn Jones died in 1950, enthusiasts led by Tom Rolt formed the Talyllyn Railway Preservation Society; it took over the line in February 1951 and ran its first public trains on 14 May that year, and so the Talyllyn became the world’s first preserved railway.[[cite:g23-talyllyn]] The Rev. Wilbert Awdry came as a volunteer guard in 1952, and in Four Little Engines he gave every engine of his Skarloey Railway a twin on the Talyllyn.[[cite:g23-talyllyn]] The line is part of the Slate Landscape of Northwest Wales World Heritage Site, inscribed in 2020, and the Narrow Gauge Railway Museum stands at Wharf station.[[cite:g23-coflein-talyllyn]]",
+    "The Talyllyn Railway was created by Act of Parliament in 1865 and opened to passengers in 1866.[[cite:g23-talyllyn-3]] Today it runs seven and a quarter miles from Tywyn up to Nant Gwernol near Abergynolwyn, where the extension opened in 1976.[[cite:g23-talyllyn-8]] It was built to carry slate from the Bryneglwys quarry, was steam-worked from the start, and was designed from the outset to carry passengers.[[cite:g23-coflein-talyllyn]] When Sir Haydn Jones died in 1950, enthusiasts led by Tom Rolt formed the Talyllyn Railway Preservation Society; it took over the line in February 1951 and ran its first public trains on 14 May that year, and so the Talyllyn became the world’s first preserved railway.[[cite:g23-talyllyn]] The Rev. Wilbert Awdry came as a volunteer guard in 1952, and in Four Little Engines he gave every engine of his Skarloey Railway a twin on the Talyllyn.[[cite:g23-talyllyn]] The line is part of the Slate Landscape of Northwest Wales World Heritage Site, inscribed in 2021, and the Narrow Gauge Railway Museum stands at Wharf station.[[cite:g23-coflein-talyllyn]]",
     "## Visiting",
     "By 1849 its fine, firm beach was drawing summer visitors from Llanidloes, Newtown and Montgomery, and St Cadfan’s Well, in a field below the church, had been made into two baths for those who came to take its waters.[[cite:g23-lewis-towyn]]",
 ], cy=[
@@ -690,11 +700,11 @@ LONG["town-tywyn"] = dict(rich=True, en=[
     "## Sant Cadfan",
     "Croesodd Cadfan, yn ôl traddodiad mab Eneas o Lydaw, o Lydaw i Gymru gyda mynaich eraill, llawer ohonynt yn perthyn iddo, i gyhoeddi’r ffydd. Ei brif waith oedd clas Tywyn, mam-eglwys holl Feirionnydd i’r de o’r Ddysynni, a oedd ag abad o hyd yn 1147, a chaiff ei anrhydeddu fel sylfaenydd y fynachlog ar Ynys Enlli.[[cite:ps-cadfan]]",
     "## Carreg Cadfan",
-    "Yn Eglwys Sant Cadfan saif Carreg Cadfan, saith troedfedd a hanner o hyd ac arni sawl arysgrif mewn llythrennau hynafol iawn; safai gynt ar ei thraed yn erbyn bedd yn y fynwent.[[cite:g23-lewis-towyn]] Hen Gymraeg yw ei geiriau, ac nid ydynt yn enwi’r sant ei hun.[[cite:st-peoples,ps-cadfan]] Credir bod y maen yn perthyn i’r nawfed ganrif, a’i bedwar arysgrif yw’r enghreifftiau cynharaf y gwyddys amdanynt o Gymraeg ysgrifenedig.[[cite:g23-coflein-cadfanstone]]",
+    "Yn Eglwys Sant Cadfan, ym mhen gorllewinol yr eil ogleddol, saif Carreg Cadfan, mewn dau ddarn bellach, 172 centimetr o uchder ac arni sawl arysgrif mewn llythrennau hynafol iawn.[[cite:g23-coflein-cadfanstone]] Fe’i cofnodwyd gyntaf yn y fynwent yn 1698, a safai gynt ar ei thraed yn erbyn bedd yno.[[cite:g23-coflein-cadfanstone,g23-lewis-towyn]] Hen Gymraeg yw ei geiriau, ac nid ydynt yn enwi’r sant ei hun.[[cite:st-peoples,ps-cadfan]] Credir bod y maen yn perthyn i’r nawfed ganrif, a’i bedwar arysgrif yw’r enghreifftiau cynharaf y gwyddys amdanynt o Gymraeg ysgrifenedig.[[cite:g23-coflein-cadfanstone]]",
     "## Yr eglwys",
     "Mae’r eglwys yn adeilad hynafol eang ar ffurf croes. Yn y gangell, dan fwâu, gorwedd dwy ddelw: tybir mai Cadfan yw un, wedi’i lapio mewn amdo, a’r llall, mewn arfwisg, yw Gruffudd ab Adda o Ddolgoch.[[cite:g23-lewis-towyn]] Tua 1240 canmolodd y bardd Llywelyn Fardd gyfoeth a breintiau eglwys Cadfan yng Nghanu i Gadfan.[[cite:ps-cadfan]] Corff yr eglwys gyntaf o’r ddeuddegfed ganrif yw’r corff, gyda’i eiliau, ei arcedau a’i gleristori, ac nid oes corff tebyg iddo yng Ngwynedd; mae’r eglwys wedi’i rhestru’n Radd I.[[cite:g23-pcw-tywynchurch]]",
     "## Rheilffordd Talyllyn",
-    "Agorwyd Rheilffordd Talyllyn yn 1866; mae’n rhedeg saith milltir a chwarter o Dywyn i fyny i Nant Gwernol ger Abergynolwyn, ac fe’i codwyd i gario llechi o chwarel Bryneglwys; gweithiwyd hi ag ager o’r dechrau, a’i chynllunio o’r cychwyn i gario teithwyr.[[cite:g23-coflein-talyllyn]] Pan fu farw Syr Haydn Jones yn 1950, ffurfiodd selogion dan arweiniad Tom Rolt Gymdeithas Cadw Rheilffordd Talyllyn; cymerodd y gymdeithas y lein drosodd ym mis Chwefror 1951 a rhedeg ei threnau cyhoeddus cyntaf ar 14 Mai y flwyddyn honno, ac felly Talyllyn oedd y rheilffordd gyntaf yn y byd i’w chadw gan wirfoddolwyr.[[cite:g23-talyllyn]] Daeth y Parch. Wilbert Awdry yma yn gard gwirfoddol yn 1952, ac yn Four Little Engines rhoddodd efaill ar Dalyllyn i bob injan ar ei Reilffordd Skarloey.[[cite:g23-talyllyn]] Mae’r lein yn rhan o Safle Treftadaeth y Byd Tirwedd Llechi Gogledd-orllewin Cymru, a arysgrifwyd yn 2020, ac mae’r Amgueddfa Rheilffyrdd Cul yng ngorsaf Wharf.[[cite:g23-coflein-talyllyn]]",
+    "Crëwyd Rheilffordd Talyllyn gan Ddeddf Seneddol yn 1865, a’i hagor i deithwyr yn 1866.[[cite:g23-talyllyn-3]] Heddiw mae’n rhedeg saith milltir a chwarter o Dywyn i fyny i Nant Gwernol ger Abergynolwyn, lle agorwyd yr estyniad yn 1976.[[cite:g23-talyllyn-8]] Fe’i codwyd i gario llechi o chwarel Bryneglwys; gweithiwyd hi ag ager o’r dechrau, a’i chynllunio o’r cychwyn i gario teithwyr.[[cite:g23-coflein-talyllyn]] Pan fu farw Syr Haydn Jones yn 1950, ffurfiodd selogion dan arweiniad Tom Rolt Gymdeithas Cadw Rheilffordd Talyllyn; cymerodd y gymdeithas y lein drosodd ym mis Chwefror 1951 a rhedeg ei threnau cyhoeddus cyntaf ar 14 Mai y flwyddyn honno, ac felly Talyllyn oedd y rheilffordd gyntaf yn y byd i’w chadw gan wirfoddolwyr.[[cite:g23-talyllyn]] Daeth y Parch. Wilbert Awdry yma yn gard gwirfoddol yn 1952, ac yn Four Little Engines rhoddodd efaill ar Dalyllyn i bob injan ar ei Reilffordd Skarloey.[[cite:g23-talyllyn]] Mae’r lein yn rhan o Safle Treftadaeth y Byd Tirwedd Llechi Gogledd-orllewin Cymru, a arysgrifwyd yn 2021, ac mae’r Amgueddfa Rheilffyrdd Cul yng ngorsaf Wharf.[[cite:g23-coflein-talyllyn]]",
     "## Ymweld",
     "Erbyn 1849 roedd ei thraeth braf, cadarn yn denu ymwelwyr yr haf o Lanidloes, y Drenewydd a Threfaldwyn, ac roedd Ffynnon Gadfan, mewn cae islaw’r eglwys, wedi’i gwneud yn ddau faddon i’r rhai a ddeuai i gymryd y dyfroedd.[[cite:g23-lewis-towyn]]",
 ])
@@ -795,7 +805,7 @@ LONG["town-barmouth"] = dict(rich=True, en=[
     "## The road to Dolgellau",
     "Samuel Lewis thought the ride up the Mawddach from Abermaw to Dolgellau, under the mountain with Cadair Idris rising beyond, held a finer range of scenery than could be found within the same distance in perhaps any other country.[[cite:g23-lewis-barmouth]]",
     "## Visiting",
-    "The harbour lies in the shelter of Ynys y Brawd, the Friar’s Island, and from the beach the mountains of Caernarfonshire can be seen across the bay, with Snowdon above them on a clear day.[[cite:g23-lewis-barmouth]] Across the Mawddach runs the railway bridge designed by Benjamin Piercy and opened in June 1867; it was the longest timber bridge over an estuary in Britain, and Cadw listed it as the only major timber viaduct still in use on the railway.[[cite:g23-cadw-barmouthbridge,g23-coflein-barmouthbridge]] In the town stands Tŷ Gwyn, built in the third quarter of the fifteenth century by Gruffudd Fychan of Corsygedol, a staunch Lancastrian and a chief supporter of Jasper Tudor, and praised by Tudur Penllyn in a cywydd; Tŷ Crwn, the round lock-up, was built in 1833 for drunks and petty offenders.[[cite:g23-cadw-tygwyn,g23-cadw-tycrwn]]",
+    "The harbour lies in the shelter of Ynys y Brawd, the Friar’s Island, and from the beach the mountains of Caernarfonshire can be seen across the bay, with Snowdon above them on a clear day.[[cite:g23-lewis-barmouth]] Across the Mawddach runs the railway bridge designed by Benjamin Piercy and opened to horse-drawn traffic in June 1867 and to steam locomotives that October; it was the longest timber bridge over an estuary in Britain, and Cadw listed it as the only major timber viaduct still in use on the railway.[[cite:g23-cadw-barmouthbridge,g23-coflein-barmouthbridge]] In the town stands Tŷ Gwyn, built in the third quarter of the fifteenth century by Gruffudd Fychan of Corsygedol, a staunch Lancastrian and a chief supporter of Jasper Tudor, and praised by Tudur Penllyn in a cywydd; Tŷ Crwn, the round lock-up, was built in 1833 for drunks and petty offenders.[[cite:g23-cadw-tygwyn,g23-cadw-tycrwn]]",
 ], cy=[
     "Saif Abermaw, y Bermo i’w phobl ei hun, lle mae’r Fawddach yn cwrdd â’r môr dan lethrau Dinas Oleu.[[cite:g23-bbc-enwau]] Mae ei thai yn dringo’n rhesi i fyny craig y llethr, ac erbyn 1849 roedd ymhlith prif leoedd ymdrochi arfordir Cymru.[[cite:g23-lewis-barmouth]]",
     "|| Enw | Abermawdd, o Mawdd, hen enw’r afon[[cite:g23-bbc-enwau]]",
@@ -808,7 +818,7 @@ LONG["town-barmouth"] = dict(rich=True, en=[
     "## Y ffordd i Ddolgellau",
     "Credai Samuel Lewis fod y daith i fyny’r Fawddach o Abermaw i Ddolgellau, dan y mynydd a Chadair Idris yn codi y tu hwnt, yn cynnig gwell amrywiaeth o olygfeydd nag a geid o fewn yr un pellter mewn unrhyw wlad arall, efallai.[[cite:g23-lewis-barmouth]]",
     "## Ymweld",
-    "Gorwedd yr harbwr yng nghysgod Ynys y Brawd, ac o’r traeth gellir gweld mynyddoedd Sir Gaernarfon dros y bae, a’r Wyddfa uwch eu pennau ar ddiwrnod clir.[[cite:g23-lewis-barmouth]] Dros y Fawddach rhed y bont reilffordd a gynlluniwyd gan Benjamin Piercy ac a agorwyd ym mis Mehefin 1867; hi oedd y bont bren hiraf dros aber ym Mhrydain, a rhestrodd Cadw hi fel yr unig draphont fawr o bren a oedd yn dal i gael ei defnyddio ar y rheilffordd.[[cite:g23-cadw-barmouthbridge,g23-coflein-barmouthbridge]] Yn y dref saif Tŷ Gwyn, a godwyd yn nhrydydd chwarter y bymthegfed ganrif gan Ruffudd Fychan o Gorsygedol, Lancastriad pybyr ac un o brif gefnogwyr Siasbar Tudur, ac a ganmolwyd gan Dudur Penllyn mewn cywydd; codwyd Tŷ Crwn, y gell gron, yn 1833 i feddwon a mân droseddwyr.[[cite:g23-cadw-tygwyn,g23-cadw-tycrwn]]",
+    "Gorwedd yr harbwr yng nghysgod Ynys y Brawd, ac o’r traeth gellir gweld mynyddoedd Sir Gaernarfon dros y bae, a’r Wyddfa uwch eu pennau ar ddiwrnod clir.[[cite:g23-lewis-barmouth]] Dros y Fawddach rhed y bont reilffordd a gynlluniwyd gan Benjamin Piercy ac a agorwyd i gerbydau a dynnid gan geffylau ym mis Mehefin 1867 ac i locomotifau stêm y mis Hydref canlynol; hi oedd y bont bren hiraf dros aber ym Mhrydain, a rhestrodd Cadw hi fel yr unig draphont fawr o bren a oedd yn dal i gael ei defnyddio ar y rheilffordd.[[cite:g23-cadw-barmouthbridge,g23-coflein-barmouthbridge]] Yn y dref saif Tŷ Gwyn, a godwyd yn nhrydydd chwarter y bymthegfed ganrif gan Ruffudd Fychan o Gorsygedol, Lancastriad pybyr ac un o brif gefnogwyr Siasbar Tudur, ac a ganmolwyd gan Dudur Penllyn mewn cywydd; codwyd Tŷ Crwn, y gell gron, yn 1833 i feddwon a mân droseddwyr.[[cite:g23-cadw-tygwyn,g23-cadw-tycrwn]]",
 ])
 
 LONG["town-trawsfynydd"] = dict(rich=True, en=[
@@ -1000,7 +1010,7 @@ LONG["town-llanrwst"] = dict(rich=True, en=[
 ])
 
 LONG["town-betws-y-coed"] = dict(rich=True, en=[
-    "Betws-y-Coed, ‘the prayer-house in the wood’, stands near the meeting of the Llugwy and the Conwy, in a vale ringed by mountains.[[cite:g23-lewis-betws,g23-morgan-placenames]] Its church was built on the site of an ancient house of prayer, Betws Wyrion Iddon, the prayer-house of the children of Iddon.[[cite:g23-lewis-betws]]",
+    "Betws-y-Coed, ‘the prayer-house in the wood’, stands near the meeting of the Llugwy and the Conwy, in a vale ringed by mountains.[[cite:g23-lewis-betws,g23-morgan-placenames]] Its church was built on the site of an ancient house of prayer, Betws Wyrion Iddon, ‘the prayer-house of Iddon’s grandchildren’, that is, of his descendants.[[cite:g23-lewis-betws]]",
     "|| Name | Betws, a house of prayer, in the wood[[cite:g23-morgan-placenames]]",
     "|| Waterloo Bridge | 1815[[cite:g23-coflein-betws]]",
     "|| Railway | 1868[[cite:g23-coflein-betws]]",
@@ -1104,12 +1114,12 @@ LONG["town-dolwyddelan"] = dict(rich=True, en=[
 ])
 
 LONG["town-penmaenmawr"] = dict(rich=True, en=[
-    "Penmaenmawr takes its name from the great headland mountain above it. Stone axes made on its slopes in prehistory were carried all over England and Wales, and since 1830 its granite has been quarried for setts, roadstone and railway ballast.[[cite:g24-lewis-llanfairfechan,gl-portal,g24-coflein-penquarry]]",
+    "Penmaenmawr takes its name from the great headland mountain above it. Stone axes made on its slopes in prehistory were carried all over England and Wales, and since 1830 its hard igneous rock, a microdiorite long sold as granite, has been quarried for setts, roadstone and railway ballast.[[cite:g24-lewis-llanfairfechan,gl-portal,g24-coflein-penquarry,g24-bgs-igneous]]",
     "|| Mountain | Penmaen Mawr, 1,549 feet[[cite:g24-lewis-llanfairfechan]]",
     "|| Quarrying begun | 1830[[cite:g24-coflein-penquarry]]",
     "|| Prehistoric axe factory | Graig Lwyd[[cite:gl-portal]]",
     "## The axe factory",
-    "Graig Lwyd, a volcanic plug above the town, was a great prehistoric axe factory. Blocks were broken from the crag, roughed out with a hammerstone and carried down to be ground and polished, the scree below is mostly waste flakes from the work, and Graig Lwyd axes have been found all over England and Wales.[[cite:gl-portal]]",
+    "Graig Lwyd, an outcrop of hard igneous rock above the town, was a great prehistoric axe factory. Workers broke blocks from the crag, roughed them out with hammerstones and carried them down to be ground and polished. The scree below is mostly waste flakes from the work, and Graig Lwyd axes have been found all over England and Wales.[[cite:gl-portal]]",
     "## Braich-y-Dinas",
     "On the summit stood Braich-y-Dinas, a great fortress with three strong walls of stone, many round houses and a well cut in the rock, which Samuel Lewis counted the strongest of the strongholds of Eryri; it has since been quarried away. On the hills to the east are old enclosures ringed with upright stones.[[cite:g24-lewis-llanfairfechan,g24-pcw-penypenmaen,g24-lewis-dwygyfylchi]]",
     "## The quarry town",
@@ -1117,12 +1127,12 @@ LONG["town-penmaenmawr"] = dict(rich=True, en=[
     "## Visiting",
     "In the summer of 1890 William Gladstone, then over eighty, met an old woman carrying her week’s provisions up the mountain from Llanfairfechan, and carried her heavy basket to her cottage near the summit. She did not know who he was, ‘but I do know that he is a kind gentleman, whoever he is’.[[cite:g24-pcw-penypenmaen]]",
 ], cy=[
-    "Mae Penmaenmawr yn cael ei enw o’r mynydd mawr uwch ei ben. Cariwyd bwyeill carreg a wnaed ar ei lethrau yn y cyfnod cynhanesyddol ledled Cymru a Lloegr, ac er 1830 chwarelwyd ei wenithfaen ar gyfer setiau, cerrig ffordd a balast rheilffordd.[[cite:g24-lewis-llanfairfechan,gl-portal,g24-coflein-penquarry]]",
+    "Mae Penmaenmawr yn cael ei enw o’r mynydd mawr uwch ei ben. Cariwyd bwyeill carreg a wnaed ar ei lethrau yn y cyfnod cynhanesyddol ledled Cymru a Lloegr, ac er 1830 chwarelwyd ei graig igneaidd galed, microdiorit a werthwyd ers tro fel gwenithfaen, ar gyfer setiau, cerrig ffordd a balast rheilffordd.[[cite:g24-lewis-llanfairfechan,gl-portal,g24-coflein-penquarry,g24-bgs-igneous]]",
     "|| Mynydd | Penmaen Mawr, 1,549 troedfedd[[cite:g24-lewis-llanfairfechan]]",
     "|| Dechrau chwarela | 1830[[cite:g24-coflein-penquarry]]",
     "|| Ffatri fwyeill gynhanesyddol | Graig Lwyd[[cite:gl-portal]]",
     "## Y ffatri fwyeill",
-    "Roedd Graig Lwyd, plwg folcanig uwchben y dref, yn ffatri fwyeill gynhanesyddol fawr. Torrwyd blociau o’r graig, eu naddu’n fras â charreg forthwyl a’u cario i lawr i’w llyfnu a’u caboli, naddion gwastraff o’r gwaith yw’r rhan fwyaf o’r sgri islaw, a chafwyd bwyeill Graig Lwyd ledled Cymru a Lloegr.[[cite:gl-portal]]",
+    "Roedd Graig Lwyd, brigiad o graig igneaidd galed uwchben y dref, yn ffatri fwyeill gynhanesyddol fawr. Torrai’r gweithwyr flociau o’r graig, eu naddu’n fras â cherrig morthwyl a’u cario i lawr i’w llyfnu a’u caboli. Naddion gwastraff o’r gwaith yw’r rhan fwyaf o’r sgri islaw, a chafwyd bwyeill Graig Lwyd ledled Cymru a Lloegr.[[cite:gl-portal]]",
     "## Braich-y-Dinas",
     "Ar y copa safai Braich-y-Dinas, caer fawr gyda thri mur cryf o gerrig, llawer o dai crwn a ffynnon wedi’i thorri yn y graig, a gyfrifai Samuel Lewis y gryfaf o gaerau Eryri; fe’i chwarelwyd ymaith ers hynny. Ar y bryniau i’r dwyrain mae hen gylchoedd o feini hirion.[[cite:g24-lewis-llanfairfechan,g24-pcw-penypenmaen,g24-lewis-dwygyfylchi]]",
     "## Tref y chwarel",
@@ -1313,7 +1323,7 @@ LONG["town-rhuddlan"] = dict(rich=True, en=[
 ])
 
 LONG["town-llangollen"] = dict(rich=True, en=[
-    "Llangollen lies in the deep valley of the Dee, below the crag of Dinas Brân. Around it stand the monuments of the kings and princes of Powys, and every summer since 1947 it has welcomed singers and dancers from around the world.[[cite:g24-lewis-llangollen,g10-cadw-eliseg,lp-vallecrucis-coflein,g15-lime-movietone]]",
+    "Llangollen lies in the deep valley of the Dee, below the crag of Dinas Brân. Around it stand the monuments of the kings and princes of Powys, and since 1947 it has been home to the International Eisteddfod, welcoming singers and dancers from around the world.[[cite:g24-lewis-llangollen,g10-cadw-eliseg,lp-vallecrucis-coflein,g15-lime-movietone]]",
     "|| Name | The llan of Saint Collen[[cite:g24-lewis-llangollen]]",
     "|| Valle Crucis founded | 1201[[cite:lp-vallecrucis-coflein]]",
     "|| International Eisteddfod | every summer since 1947[[cite:g15-lime-movietone,g03-lime-1944]]",
@@ -1326,9 +1336,9 @@ LONG["town-llangollen"] = dict(rich=True, en=[
     "## The International Eisteddfod",
     "The International Eisteddfod grew from a meeting of 1943, when men of the Allied governments in exile came to the National Eisteddfod at Bangor. Harold Tudor of the British Council brought the idea to Llangollen, in the faith that friendship between ordinary people would bring the nations closer, and in 1947 thirty-three choirs came, from seven countries overseas and from Wales, England and Scotland. More than 400,000 competitors from over 140 nations have since sung and danced on its stage, Placido Domingo had his first professional engagement in Britain here in 1968, and in 2004 the Eisteddfod was nominated for the Nobel Peace Prize.[[cite:g24-llie-history]]",
     "## Visiting",
-    "The town’s stone bridge over the Dee, built in 1345 by John Trevor, Bishop of St Asaph, was counted of old among the wonders of north Wales. The International Eisteddfod has been held every summer since 1947, and in 1955 the young Luciano Pavarotti sang here with his father in a choir from Modena that won the male choirs competition.[[cite:g24-lewis-llangollen,g15-bbc-pavarotti,g15-lime-movietone]]",
+    "The town’s stone bridge over the Dee, built in 1345 by John Trevor, Bishop of St Asaph, was counted of old among the wonders of north Wales. Llangollen has been home to the International Eisteddfod since 1947; during the pandemic the live festival could not be held in 2020, and in 2021 the organisers ran it online.[[cite:g35-llangollen-2021]] In 1955 the young Luciano Pavarotti sang here with his father in a choir from Modena that won the male choirs competition.[[cite:g24-lewis-llangollen,g15-bbc-pavarotti,g15-lime-movietone]]",
 ], cy=[
-    "Gorwedd Llangollen yn nyffryn dwfn y Ddyfrdwy, islaw craig Dinas Brân. O’i chwmpas saif cofadeiladau brenhinoedd a thywysogion Powys, a bob haf ers 1947 mae wedi croesawu cantorion a dawnswyr o bedwar ban byd.[[cite:g24-lewis-llangollen,g10-cadw-eliseg,lp-vallecrucis-coflein,g15-lime-movietone]]",
+    "Gorwedd Llangollen yn nyffryn dwfn y Ddyfrdwy, islaw craig Dinas Brân. O’i chwmpas saif cofadeiladau brenhinoedd a thywysogion Powys, ac ers 1947 bu’n gartref i’r Eisteddfod Ryngwladol, gan groesawu cantorion a dawnswyr o bedwar ban byd.[[cite:g24-lewis-llangollen,g10-cadw-eliseg,lp-vallecrucis-coflein,g15-lime-movietone]]",
     "|| Enw | Llan Sant Collen[[cite:g24-lewis-llangollen]]",
     "|| Sefydlu Glyn y Groes | 1201[[cite:lp-vallecrucis-coflein]]",
     "|| Eisteddfod Ryngwladol | bob haf ers 1947[[cite:g15-lime-movietone,g03-lime-1944]]",
@@ -1341,7 +1351,7 @@ LONG["town-llangollen"] = dict(rich=True, en=[
     "## Yr Eisteddfod Ryngwladol",
     "Tyfodd yr Eisteddfod Ryngwladol o gyfarfod yn 1943, pan ddaeth gwŷr llywodraethau alltud y Cynghreiriaid i’r Eisteddfod Genedlaethol ym Mangor. Daeth Harold Tudor o’r Cyngor Prydeinig â’r syniad i Langollen, gan gredu y byddai cyfeillgarwch rhwng pobl gyffredin yn dod â’r cenhedloedd yn nes, ac yn 1947 daeth tri chôr ar ddeg ar hugain, o saith gwlad dramor ac o Gymru, Lloegr a’r Alban. Mae dros 400,000 o gystadleuwyr o fwy na 140 o genhedloedd wedi canu a dawnsio ar ei llwyfan ers hynny, cafodd Placido Domingo ei waith proffesiynol cyntaf ym Mhrydain yma yn 1968, ac yn 2004 enwebwyd yr Eisteddfod ar gyfer Gwobr Heddwch Nobel.[[cite:g24-llie-history]]",
     "## Ymweld",
-    "Cyfrifid pont garreg y dref dros y Ddyfrdwy, a godwyd yn 1345 gan John Trefor, Esgob Llanelwy, gynt ymhlith rhyfeddodau gogledd Cymru. Cynhaliwyd yr Eisteddfod Ryngwladol bob haf ers 1947, ac yn 1955 canodd y Luciano Pavarotti ifanc yma gyda’i dad mewn côr o Modena a enillodd gystadleuaeth y corau meibion.[[cite:g24-lewis-llangollen,g15-bbc-pavarotti,g15-lime-movietone]]",
+    "Cyfrifid pont garreg y dref dros y Ddyfrdwy, a godwyd yn 1345 gan John Trefor, Esgob Llanelwy, gynt ymhlith rhyfeddodau gogledd Cymru. Llangollen fu cartref yr Eisteddfod Ryngwladol ers 1947; yn ystod y pandemig ni ellid cynnal yr ŵyl fyw yn 2020, ac yn 2021 fe’i cynhaliwyd ar-lein gan y trefnwyr.[[cite:g35-llangollen-2021]] Yn 1955 canodd y Luciano Pavarotti ifanc yma gyda’i dad mewn côr o Modena a enillodd gystadleuaeth y corau meibion.[[cite:g24-lewis-llangollen,g15-bbc-pavarotti,g15-lime-movietone]]",
 ])
 CITES["tw-flint-wiki"] = wp("Flint, Flintshire", "Flint,_Flintshire",
                           "Flint, Y Fflint, on the Dee estuary; in 1277 Edward I began Flint Castle in his campaign to conquer Wales, the first of his ring of royal castles in Wales; in 1399 Richard II was handed over to his cousin Henry Bolingbroke in the castle; population 13,732 in 2021.",
@@ -1654,24 +1664,24 @@ LONG["town-caerwys"] = dict(rich=True, en=[
     "Caerwys is a small town in Flintshire, named as Cairos in 1086 and made a borough by Edward I in 1290. In the Tudor age the poets and harpers of Wales came here to two great eisteddfodau.[[cite:g24-cpat-caerwys,tu-mostyn]]",
     "|| First eisteddfod | 1523, in the reign of Henry VIII[[cite:tu-mostyn,tu-harp-nlw]]",
     "|| Second eisteddfod | 1567–8, under Elizabeth I[[cite:tu-mostyn,tu-harp-nlw]]",
-    "|| Silver harp of 1568 | Sion ab William ab Sion[[cite:g24-lewis-caerwys]]",
+    "|| Silver harp of 1567–68 | Sion ab William ab Sion[[cite:g24-lewis-caerwys]]",
     "## Tudur Aled’s eisteddfod",
     "Tudur Aled, born in the parish of Llansannan and a pupil of Dafydd ab Edmwnd, was one of the two bards who held the first Caerwys eisteddfod, called ‘to bring into order’ the poets and their craft, and he was made a chaired teacher there.[[cite:tu-aled-dwb,tu-mostyn]]",
     "## The silver harp",
-    "Under the bardic rules called the Statute of Gruffudd ap Cynan the best harper won a silver harp. At Caerwys Rhisiart ap Hywel of Mostyn was to give it to the best harper of north Wales, and in 1567 his grandson William Mostyn gave it again. Kept at Mostyn Hall, it is the earliest surviving Welsh eisteddfod trophy.[[cite:tu-harp-nlw]]",
-    "## The eisteddfod of 1568",
-    "Elizabeth I’s commission for the second eisteddfod was dated at Chester on 23 October 1567, and William Mostyn prepared the gathering. It met on 26 May 1568, when fifty-five singers and harpers were admitted to their degrees and the silver harp went to Sion ab William ab Sion. Among the poets, Simwnt Fychan, pupil of Gruffudd Hiraethog, was made a pencerdd and showed his model awdl to Piers Mostyn; about 1570 he set down the bardic grammar in its definitive form.[[cite:g24-lewis-caerwys,tu-mostyn,g24-dwb-simwnt]]",
+    "Under the bardic rules called the Statute of Gruffudd ap Cynan the best harper won a silver harp. At Caerwys, Rhisiart ap Hywel of Mostyn was to give the harp to the best harpist in north Wales. His grandson William Mostyn supplied it for the second Caerwys Eisteddfod, which Elizabeth I commissioned in 1567. Kept at Mostyn Hall, it is the earliest surviving Welsh eisteddfod trophy.[[cite:tu-harp-nlw]]",
+    "## The Eisteddfod of 1567–68",
+    "Elizabeth I’s commission for the second eisteddfod was dated at Chester on 23 October 1567, and William Mostyn prepared the gathering. It met in 1567–68, when fifty-five singers and harpers were admitted to their degrees and the silver harp went to Sion ab William ab Sion. Among the poets, Simwnt Fychan, pupil of Gruffudd Hiraethog, was made a pencerdd and showed his model awdl to Piers Mostyn; about 1570 he set down the bardic grammar in its definitive form.[[cite:g24-lewis-caerwys,tu-mostyn,g24-dwb-simwnt]]",
 ], cy=[
     "Tref fach yn Sir y Fflint yw Caerwys, a enwir fel Cairos yn 1086 ac a wnaed yn fwrdeistref gan Edward I yn 1290. Yn oes y Tuduriaid daeth beirdd a thelynorion Cymru yma i ddwy eisteddfod fawr.[[cite:g24-cpat-caerwys,tu-mostyn]]",
     "|| Yr eisteddfod gyntaf | 1523, yn nheyrnasiad Harri VIII[[cite:tu-mostyn,tu-harp-nlw]]",
     "|| Yr ail eisteddfod | 1567–8, dan Elisabeth I[[cite:tu-mostyn,tu-harp-nlw]]",
-    "|| Telyn arian 1568 | Siôn ap Wiliam ap Siôn[[cite:g24-lewis-caerwys]]",
+    "|| Telyn arian 1567–68 | Siôn ap Wiliam ap Siôn[[cite:g24-lewis-caerwys]]",
     "## Eisteddfod Tudur Aled",
     "Roedd Tudur Aled, a aned ym mhlwyf Llansannan ac a fu’n ddisgybl i Ddafydd ab Edmwnd, yn un o’r ddau fardd a gynhaliodd eisteddfod gyntaf Caerwys, a alwyd i ddwyn trefn ar y beirdd a’u crefft, a gwnaed ef yn athro cadeiriog yno.[[cite:tu-aled-dwb,tu-mostyn]]",
     "## Y delyn arian",
-    "Dan y rheolau barddol a elwir Statud Gruffudd ap Cynan enillai’r telynor gorau delyn arian. Yng Nghaerwys roedd Rhisiart ap Hywel o Fostyn i’w rhoi i delynor gorau gogledd Cymru, ac yn 1567 rhoddodd ei ŵyr William Mostyn hi drachefn. Fe’i cedwir yn Neuadd Mostyn, a hi yw’r tlws eisteddfodol Cymreig hynaf sydd wedi goroesi.[[cite:tu-harp-nlw]]",
-    "## Eisteddfod 1568",
-    "Dyddiwyd comisiwn Elisabeth I ar gyfer yr ail eisteddfod yng Nghaer ar 23 Hydref 1567, a William Mostyn a baratôdd y cynulliad. Cyfarfu ar 26 Mai 1568, pan dderbyniwyd pymtheg a deugain o gantorion a thelynorion i’w graddau, ac aeth y delyn arian i Siôn ap Wiliam ap Siôn. Ymhlith y beirdd, cafodd Simwnt Fychan, disgybl Gruffudd Hiraethog, radd pencerdd, a dangosodd ei awdl batrwm i Bïrs Mostyn; tua 1570 cofnododd y gramadeg barddol yn ei ffurf derfynol.[[cite:g24-lewis-caerwys,tu-mostyn,g24-dwb-simwnt]]",
+    "Dan y rheolau barddol a elwir Statud Gruffudd ap Cynan enillai’r telynor gorau delyn arian. Yng Nghaerwys roedd Rhisiart ap Hywel o Fostyn i roi’r delyn i delynor gorau gogledd Cymru. Ei ŵyr William Mostyn a’i darparodd ar gyfer ail Eisteddfod Caerwys, a gomisiynwyd gan Elisabeth I yn 1567. Fe’i cedwir yn Neuadd Mostyn, a hi yw’r tlws eisteddfodol Cymreig hynaf sydd wedi goroesi.[[cite:tu-harp-nlw]]",
+    "## Eisteddfod 1567–68",
+    "Dyddiwyd comisiwn Elisabeth I ar gyfer yr ail eisteddfod yng Nghaer ar 23 Hydref 1567, a William Mostyn a baratôdd y cynulliad. Cyfarfu yn 1567–68, pan dderbyniwyd pymtheg a deugain o gantorion a thelynorion i’w graddau, ac aeth y delyn arian i Siôn ap Wiliam ap Siôn. Ymhlith y beirdd, cafodd Simwnt Fychan, disgybl Gruffudd Hiraethog, radd pencerdd, a dangosodd ei awdl batrwm i Bïrs Mostyn; tua 1570 cofnododd y gramadeg barddol yn ei ffurf derfynol.[[cite:g24-lewis-caerwys,tu-mostyn,g24-dwb-simwnt]]",
 ])
 LONG["town-caergwrle"] = dict(rich=True, en=[
     "Caergwrle lies below a hill near the border, crowned by the castle of Dafydd ap Gruffudd. In a field beneath it a workman found a rare treasure of the Bronze Age, a little boat-shaped bowl adorned with gold.[[cite:g24-cadw-caergwrle,g24-museum-caergwrle-bowl,g24-bbc-caergwrle]]",
@@ -1841,7 +1851,7 @@ LONG["town-buckley"] = dict(rich=True, en=[
     "Mae Bwcle yn dal i gadw’i stori’n agos. Mae Cymdeithas Bwcle yn cyhoeddi cylchgrawn bob blwyddyn ar hanes y dref, ac yn y Ganolfan Dreftadaeth uwchben y llyfrgell saif potiau Bwcle yn eu cesys, yn gofnod o chwe chanrif o grefft mewn clai.[[cite:t10t4b-bsoc-buckley,t10t4b-nwhf-buckley]]",
 ])
 LONG["town-connahs-quay"] = dict(rich=True, en=[
-    "Connah’s Quay, Cei Connah, grew where ships could lie on the Dee after the river was given a new channel to the sea in 1737. Before it was a quay it was Wepre and Golftyn, townships of mariners and fishermen in the parish of Northop.[[cite:g24-lewis-hawarden-works,g24-lewis-northop]]",
+    "Connah’s Quay, Cei Connah in Cymraeg, grew where ships could lie on the Dee after the river was given a new channel to the sea in 1737. Before it was a quay it was Wepre and Golftyn, townships of mariners and fishermen in the parish of Northop.[[cite:g24-lewis-hawarden-works,g24-lewis-northop]]",
     "|| Old townships | Wepre and Golftyn, in Northop parish[[cite:g24-lewis-northop]]",
     "|| New channel of the Dee | 1737[[cite:g24-lewis-hawarden-works]]",
     "|| Quay and pier | At Golftyn, built by the Irish Coal Company[[cite:g24-lewis-northop]]",
@@ -1880,7 +1890,7 @@ LONG["town-shotton"] = dict(rich=True, en=[
     "## The won land",
     "Between 1754 and 1790 the Dee company enclosed more than 3,000 acres of sands on the north side of the river, across from Shotton. The won land became the township of Sealand.[[cite:g24-lewis-hawarden-works]]",
     "## The steelworks",
-    "On the won land across the river, John Summers & Sons of Stalybridge opened the Hawarden Bridge works in 1896, and from 1902 it made its own steel. It grew into Shotton Steelworks, spreading over some 980 acres, and by 1908 it was the company’s headquarters. Here in the 1930s came the first Sendzimir mill in Britain and Britain’s first continuous hot-dip galvanising line, and in 1967 the works employed 13,000 people. Steelmaking ended in 1980, but the works carries on, rolling and coating steel from Llanwern and Port Talbot.[[cite:g24-coflein-shottonsteel,g24-graces-summers]]",
+    "On the won land across the river, John Summers & Sons of Stalybridge opened the Hawarden Bridge works in 1896, and from 1902 it made its own steel. It grew into Shotton Steelworks, spreading over some 980 acres, and by 1908 it was the company’s headquarters. Here in the 1930s came the first Sendzimir mill in Britain and Britain’s first continuous hot-dip galvanising line, and in 1967 the works employed 13,000 people. Steelmaking at Shotton ended in 1980.[[cite:g24-coflein-shottonsteel,g24-graces-summers]] The site continues to galvanise and coat steel for use in construction and other industries.[[cite:rv7-tata-ops]]",
 ], cy=[
     "Gorwedd Shotton ar y Ddyfrdwy wrth ymyl Cei Connah, lle mae’r afon yn llifo yn y sianel newydd a dorrwyd iddi o Gaer yn 1737. Yma, yn 1889, croesodd y rheilffordd yr afon ar Bont Penarlâg, y bont droi fwyaf yn y Deyrnas Unedig ar y pryd.[[cite:g24-lewis-hawarden-works,g24-railengineer-hawarden]]",
     "|| Sianel newydd y Ddyfrdwy | 1737[[cite:g24-lewis-hawarden-works]]",
@@ -1894,7 +1904,7 @@ LONG["town-shotton"] = dict(rich=True, en=[
     "## Y tir a enillwyd",
     "Rhwng 1754 ac 1790 caeodd cwmni’r Ddyfrdwy fwy na 3,000 erw o draethau ar ochr ogleddol yr afon, gyferbyn â Shotton. Daeth y tir a enillwyd yn drefgordd Sealand.[[cite:g24-lewis-hawarden-works]]",
     "## Y gwaith dur",
-    "Ar y tir a enillwyd dros yr afon, agorodd John Summers & Sons o Stalybridge waith Pont Penarlâg yn 1896, ac o 1902 gwnâi ei ddur ei hun. Tyfodd yn Waith Dur Shotton, dros ryw 980 erw, ac erbyn 1908 dyma bencadlys y cwmni. Yma yn y 1930au y daeth y felin Sendzimir gyntaf ym Mhrydain a llinell galfaneiddio dip-poeth ddi-dor gyntaf Prydain, ac yn 1967 roedd 13,000 o bobl yn gweithio yno. Daeth gwneud dur i ben yn 1980, ond mae’r gwaith yn dal ati, yn rholio a gorchuddio dur o Lanwern a Phort Talbot.[[cite:g24-coflein-shottonsteel,g24-graces-summers]]",
+    "Ar y tir a enillwyd dros yr afon, agorodd John Summers & Sons o Stalybridge waith Pont Penarlâg yn 1896, ac o 1902 gwnâi ei ddur ei hun. Tyfodd yn Waith Dur Shotton, dros ryw 980 erw, ac erbyn 1908 dyma bencadlys y cwmni. Yma yn y 1930au y daeth y felin Sendzimir gyntaf ym Mhrydain a llinell galfaneiddio dip-poeth ddi-dor gyntaf Prydain, ac yn 1967 roedd 13,000 o bobl yn gweithio yno. Daeth gwneud dur yn Shotton i ben yn 1980.[[cite:g24-coflein-shottonsteel,g24-graces-summers]] Mae’r safle’n dal i galfaneiddio a gorchuddio dur at waith adeiladu a diwydiannau eraill.[[cite:rv7-tata-ops]]",
 ])
 LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "Rhosllannerchrugog, known to all as Rhos, is a village of colliers and chapels above Wrexham. Its miners built their own great hall, the Stiwt, and the National Eisteddfod has come here twice.[[cite:g24-coflein-stiwt,g24-coflein-rhos-chapels,g24-eisteddfod-places]]",

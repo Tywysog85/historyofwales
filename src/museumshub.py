@@ -41,8 +41,8 @@ STORY_EN = [
     "## The Museums of Work",
     "As the great industries of Wales closed, the men who had worked in them saved what they could. When the Dinorwig quarry closed in "
     "1969 its chief engineer, Hugh Richard Jones, stopped the scrap merchants from burning the great water-wheel, and in 1972 the "
-    "workshops opened as a museum, today the National Slate Museum.[[cite:g34-mw-halfcentury]] Big Pit at Blaenafon, a working coal "
-    "mine from 1880 until 1980, opened to visitors in 1983, and miners still lead the way underground.[[cite:pl-amg-bigpit]] The "
+    "workshops opened as a museum, today the National Slate Museum.[[cite:g34-mw-halfcentury]] Big Pit at Blaenafon, a coal mine whose "
+    "shaft was sunk about 1860 and which closed in 1980, opened to visitors in 1983, and miners still lead the way underground.[[cite:pl-amg-bigpit]] The "
     "Cambrian Mills at Dre-fach Felindre became the National Wool Museum, and on the old docks of Swansea the National Waterfront "
     "Museum tells the story of industry and the sea.[[cite:cu-waterfront]]",
     "## Seven National Museums",
@@ -75,7 +75,7 @@ STORY_CY = [
     "Wrth i ddiwydiannau mawr Cymru gau, achubodd y dynion a fu’n gweithio ynddynt yr hyn a allent. Pan gaeodd chwarel Dinorwig yn 1969 "
     "rhwystrodd ei phrif beiriannydd, Hugh Richard Jones, y masnachwyr sgrap rhag llosgi’r olwyn ddŵr fawr, ac yn 1972 agorodd y "
     "gweithdai yn amgueddfa, Amgueddfa Lechi Cymru heddiw.[[cite:g34-mw-halfcentury]] Agorodd y Pwll Mawr ym Mlaenafon, pwll glo "
-    "gweithredol o 1880 hyd 1980, i ymwelwyr yn 1983, ac mae glowyr yn dal i dywys y ffordd dan ddaear.[[cite:pl-amg-bigpit]] Daeth "
+    "y suddwyd ei siafft tua 1860 ac a gaeodd yn 1980, i ymwelwyr yn 1983, ac mae glowyr yn dal i dywys y ffordd dan ddaear.[[cite:pl-amg-bigpit]] Daeth "
     "Melin Cambrian yn Dre-fach Felindre yn Amgueddfa Wlân Cymru, ac ar hen ddociau Abertawe mae Amgueddfa Genedlaethol y Glannau "
     "yn adrodd hanes diwydiant a’r môr.[[cite:cu-waterfront]]",
     "## Saith Amgueddfa Genedlaethol",

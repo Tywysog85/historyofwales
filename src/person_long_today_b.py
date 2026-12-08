@@ -7,6 +7,11 @@ from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON,
 from person_long_common import wp, dwb, src
 
 CITES = {}
+CITES["rv7-naa-gillard"] = src("National Archives of Australia", "Archifau Cenedlaethol Awstralia", "Julia Gillard: timeline",
+    "National Archives of Australia", "Archifau Cenedlaethol Awstralia",
+    "Gillard was sworn in as Prime Minister on 24 June 2010; the election of 21 August 2010 gave a hung parliament, and on 7 September 2010 she formed a minority government with the support of independents and the Greens.",
+    "Tyngwyd Gillard yn Brif Weinidog ar 24 Mehefin 2010; rhoddodd etholiad 21 Awst 2010 senedd grog, ac ar 7 Medi 2010 ffurfiodd lywodraeth leiafrifol gyda chefnogaeth aelodau annibynnol a’r Gwyrddion.",
+    url="https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/timeline")
 
 LONG = {}
 CITES["pd-mmor-wiki"] = wp("Michael Moritz", "Michael_Moritz",
@@ -154,7 +159,7 @@ LONG["julia-gillard"] = dict(
         "## Into Parliament",
         "In 1998 she was elected to the House of Representatives. In opposition she spoke for Labor on population and immigration, reconciliation and indigenous affairs, and health, and in 2007 became Australia’s first woman Deputy Prime Minister, with charge of education and employment.[[cite:g66-legalwales-gillard,g66-aber-gillard]]",
         "## Prime Minister",
-        "On 24 June 2010 she was sworn in as Prime Minister, the first woman to hold the office, at the head of Australia’s first minority government since the 1940s. Her government began the full roll-out of the National Broadband Network, set up the National Disability Insurance Scheme, and on its last day passed the Australian Education Act that put the Gonski reforms to school funding into law. She left office in June 2013 and then left politics, saying it would be “easier for the next woman and the woman after that”.[[cite:g66-moad-gillard,g66-bbc-gillard-2013]]",
+        "On 24 June 2010 she was sworn in as Australia’s first woman Prime Minister. After the August election produced a hung parliament, she won the support she needed to form a minority government on 7 September 2010, the first federal minority government in Australia since 1940–41.[[cite:rv7-naa-gillard]] Her government began the full roll-out of the National Broadband Network, set up the National Disability Insurance Scheme, and on its last day passed the Australian Education Act that put the Gonski reforms to school funding into law. She left office in June 2013 and then left politics, saying it would be “easier for the next woman and the woman after that”.[[cite:g66-moad-gillard,g66-bbc-gillard-2013]]",
         "## Education for the world",
         "Since then she has chaired the Global Partnership for Education, from February 2014, and Beyond Blue, and in April 2021 she became chair of the Wellcome Trust. In a 2020 Monash University survey of experts she rounded out the top ten for policy legacy, earning a healthy place in the upper middle tier of Australia’s prime ministers.[[cite:g66-legalwales-gillard,g66-wellcome-gillard,g66-monash-pm-ranking]]",
     ],
@@ -171,7 +176,7 @@ LONG["julia-gillard"] = dict(
         "## I’r Senedd",
         "Yn 1998 fe’i hetholwyd i Dŷ’r Cynrychiolwyr. Yn yr wrthblaid bu’n llefarydd Llafur ar boblogaeth a mewnfudo, cymod a materion brodorol, ac iechyd, ac yn 2007 daeth yn Ddirprwy Brif Weinidog benywaidd cyntaf Awstralia, gyda gofal am addysg a chyflogaeth.[[cite:g66-legalwales-gillard,g66-aber-gillard]]",
         "## Prif Weinidog",
-        "Ar 24 Mehefin 2010 tyngwyd hi’n Brif Weinidog, y fenyw gyntaf i ddal y swydd, yn arwain llywodraeth leiafrifol gyntaf Awstralia ers y 1940au. Dechreuodd ei llywodraeth gyflwyno’r Rhwydwaith Band Eang Cenedlaethol yn llawn, sefydlodd y Cynllun Yswiriant Anabledd Cenedlaethol, ac ar ei diwrnod olaf pasiodd Ddeddf Addysg Awstralia a roddodd ddiwygiadau Gonski i gyllid ysgolion mewn cyfraith. Gadawodd y swydd ym mis Mehefin 2013 ac yna gadael gwleidyddiaeth, gan ddweud y byddai’n “haws i’r fenyw nesaf a’r fenyw ar ei hôl”.[[cite:g66-moad-gillard,g66-bbc-gillard-2013]]",
+        "Ar 24 Mehefin 2010 tyngwyd hi’n Brif Weinidog, y fenyw gyntaf i ddal y swydd yn Awstralia. Wedi i etholiad Awst roi senedd grog, enillodd y gefnogaeth yr oedd ei hangen arni i ffurfio llywodraeth leiafrifol ar 7 Medi 2010, y llywodraeth ffederal leiafrifol gyntaf yn Awstralia ers 1940–41.[[cite:rv7-naa-gillard]] Dechreuodd ei llywodraeth gyflwyno’r Rhwydwaith Band Eang Cenedlaethol yn llawn, sefydlodd y Cynllun Yswiriant Anabledd Cenedlaethol, ac ar ei diwrnod olaf pasiodd Ddeddf Addysg Awstralia a roddodd ddiwygiadau Gonski i gyllid ysgolion mewn cyfraith. Gadawodd y swydd ym mis Mehefin 2013 ac yna gadael gwleidyddiaeth, gan ddweud y byddai’n “haws i’r fenyw nesaf a’r fenyw ar ei hôl”.[[cite:g66-moad-gillard,g66-bbc-gillard-2013]]",
         "## Addysg i’r byd",
         "Ers hynny bu’n cadeirio’r Bartneriaeth Fyd-eang dros Addysg, o Chwefror 2014, a Beyond Blue, ac ym mis Ebrill 2021 daeth yn gadeirydd Ymddiriedolaeth Wellcome. Mewn arolwg o arbenigwyr gan Brifysgol Monash yn 2020 roedd yn y deg uchaf am waddol polisi, gan ennill lle iach yn haen ganol uchaf prif weinidogion Awstralia.[[cite:g66-legalwales-gillard,g66-wellcome-gillard,g66-monash-pm-ranking]]",
     ],

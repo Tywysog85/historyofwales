@@ -183,8 +183,8 @@ STORY = dict(id="workhouses-of-wales", era="industrial", art="terrace", mins=13,
          ("person-henry-morton-stanley.html", "Henry Morton Stanley", "Henry Morton Stanley"),
          ("person-aneurin-bevan.html", "Aneurin Bevan", "Aneurin Bevan")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="The workhouse was the most feared building in nineteenth-century Wales. Yet the parishes of Wales had cared for their poor at home for centuries, and when the New Poor Law of 1834 ordered every union to build, the guardians of Wales held out for forty years. The story of the tloty, told with care for the people inside, from Llanrhaeadr’s spinners to Rhayader, the last to build, and the birth of the NHS.",
-  sumCy="Y tloty oedd adeilad mwyaf ofnus Cymru’r bedwaredd ganrif ar bymtheg. Eto bu plwyfi Cymru’n gofalu am eu tlodion gartref ers canrifoedd, a phan orchmynnodd Deddf Newydd y Tlodion 1834 i bob undeb godi tloty, daliodd gwarcheidwaid Cymru allan am ddeugain mlynedd. Hanes y tloty, wedi’i adrodd gyda gofal am y bobl y tu mewn, o nyddwyr Llanrhaeadr i Raeadr, yr olaf i godi, a geni’r Gwasanaeth Iechyd.",
+  sumEn="Going into the workhouse frightened many people in nineteenth-century Wales. The parishes of Wales had helped their poor in their own homes for centuries. Under the New Poor Law of 1834 the commissioners could order a workhouse built if the plan won local consent, and some unions in Wales held out against building one for decades. The story of the tloty, told with care for the people inside, from Llanrhaeadr’s spinners to Rhayader, the last to build, and the birth of the NHS.",
+  sumCy="Roedd mynd i’r tloty yn codi ofn ar lawer yng Nghymru’r bedwaredd ganrif ar bymtheg. Bu’r plwyfi’n cynorthwyo pobl dlawd yn eu cartrefi ers canrifoedd. Dan Ddeddf Newydd y Tlodion 1834, gallai’r comisiynwyr orchymyn codi tloty os câi’r cynllun gydsyniad lleol. Gwrthwynebodd rhai undebau yng Nghymru godi tloty am ddegawdau. Hanes y tloty, wedi’i adrodd gyda gofal am y bobl y tu mewn, o nyddwyr Llanrhaeadr i Raeadr, yr olaf i godi, a geni’r Gwasanaeth Iechyd.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {

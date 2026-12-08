@@ -445,7 +445,7 @@ ADD["event:The University of Wales"] = dict(
         "The third college, the University College of South Wales and Monmouthshire, was founded at Cardiff in 1883.[[cite:aic-cadw-cardiffmain]] Its first principal, John Viriamu Jones, appointed in June that year, raised some £70,000 for it and won from Cardiff Corporation its site in Cathays Park; he worked for a Welsh university and for a system of secondary education, and had a large share in framing the university’s charter.[[cite:g21-dwb-viriamu]]",
         "The college’s great building in Cathays Park was designed by W. D. Caroe after a competition of 1903 and finished only in the 1960s, its library paid for by the Drapers’ Company of London, and inside it stands a statue of Viriamu Jones of 1906 by W. Goscombe John.[[cite:aic-cadw-cardiffmain]]",
         "## A University of the People",
-        "So when the charter came in 1893, it joined three colleges that the people of Wales had worked and given for: the gifts of ordinary people at Aberystwyth, the march of the quarrymen and farmers at Bangor, and the fundraising of Viriamu Jones at Cardiff. From that year the degrees that Wales gave its own sons and daughters were the fruit of a nation’s own giving.",
+        "So when the charter came in 1893, it joined three colleges that the people of Wales had worked and given for: the gifts of ordinary people at Aberystwyth, the march of the quarrymen and farmers at Bangor, and the fundraising of Viriamu Jones at Cardiff. The degrees awarded by the new University of Wales grew out of decades of public support for those three colleges, the fruit of a nation’s own giving.",
     ],
     cy=[
         "## Y coleg ger y lli",
@@ -458,7 +458,7 @@ ADD["event:The University of Wales"] = dict(
         "Sefydlwyd y trydydd coleg, Coleg Prifysgol De Cymru a Mynwy, yng Nghaerdydd yn 1883.[[cite:aic-cadw-cardiffmain]] Cododd ei brifathro cyntaf, John Viriamu Jones, a benodwyd ym Mehefin y flwyddyn honno, tua £70,000 ato ac ennill ei safle ym Mharc Cathays gan Gorfforaeth Caerdydd; gweithiodd dros brifysgol i Gymru a thros drefn o addysg uwchradd, a bu ganddo ran fawr yn llunio siarter y brifysgol.[[cite:g21-dwb-viriamu]]",
         "Cynlluniwyd adeilad mawr y coleg ym Mharc Cathays gan W. D. Caroe ar ôl cystadleuaeth yn 1903, ac ni orffennwyd ef tan y 1960au; talwyd am ei lyfrgell gan Gwmni’r Drapers yn Llundain, ac oddi mewn saif cerflun o Viriamu Jones o 1906 gan W. Goscombe John.[[cite:aic-cadw-cardiffmain]]",
         "## Prifysgol y bobl",
-        "Felly pan ddaeth y siarter yn 1893, unodd dri choleg yr oedd pobl Cymru wedi gweithio a rhoi drostynt: rhoddion pobl gyffredin yn Aberystwyth, gorymdaith y chwarelwyr a’r ffermwyr ym Mangor, ac ymgyrch Viriamu Jones yng Nghaerdydd. O’r flwyddyn honno roedd y graddau a roddai Cymru i’w meibion a’i merched ei hun yn ffrwyth rhoddion cenedl gyfan.",
+        "Felly pan ddaeth y siarter yn 1893, unodd dri choleg yr oedd pobl Cymru wedi gweithio a rhoi drostynt: rhoddion pobl gyffredin yn Aberystwyth, gorymdaith y chwarelwyr a’r ffermwyr ym Mangor, ac ymgyrch Viriamu Jones yng Nghaerdydd. Tyfodd y graddau a ddyfarnai Prifysgol newydd Cymru o ddegawdau o gefnogaeth gyhoeddus i’r tri choleg hynny, yn ffrwyth rhoddion cenedl gyfan.",
     ],
 )
 

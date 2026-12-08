@@ -1568,7 +1568,7 @@ LONG["Wales accepts the Roman Easter"] = dict(
 LONG["Offa’s Dyke"] = dict(
     top="g:place-offasdyke",
     en=[
-        "Offa, king of Mercia from 757 to 796, raised a great bank and ditch along the border with Wales. In Welsh it is Clawdd Offa, and to the Welsh, England is still ‘y tu draw i Glawdd Offa’, the far side of Offa’s Dyke.[[cite:g29-lloyd-offa]]",
+        "Offa, king of Mercia from 757 to 796, raised a great bank and ditch between Mercia and the Welsh kingdoms, on a line that in places differs from today’s border. In Welsh it is Clawdd Offa, and to the Welsh, England is still ‘y tu draw i Glawdd Offa’, the far side of Offa’s Dyke.[[cite:g29-lloyd-offa]]",
         "|| When | Usually dated to about 784",
         "|| Length | 82 miles of earthwork",
         "|| Size | About 20 metres wide with its ditch, and about 2.4 metres high",
@@ -1580,7 +1580,7 @@ LONG["Offa’s Dyke"] = dict(
         "Since 1971 the Offa’s Dyke Path, a national trail of about 177 miles, has run from Sedbury Cliffs on the Severn estuary to Prestatyn on the north Wales coast.[[cite:g11-nt-offa]]",
     ],
     cy=[
-        "Cododd Offa, brenin Mersia o 757 i 796, glawdd a ffos fawr ar hyd y ffin â Chymru. Clawdd Offa yw ei enw yn Gymraeg, ac i’r Cymry mae Lloegr o hyd ‘y tu draw i Glawdd Offa’.[[cite:g29-lloyd-offa]]",
+        "Cododd Offa, brenin Mersia o 757 i 796, glawdd a ffos fawr rhwng Mersia a theyrnasoedd Cymru, ar lwybr sydd mewn mannau’n wahanol i’r ffin heddiw. Clawdd Offa yw ei enw yn Gymraeg, ac i’r Cymry mae Lloegr o hyd ‘y tu draw i Glawdd Offa’.[[cite:g29-lloyd-offa]]",
         "|| Pryd | Fe’i dyddir fel arfer i tua 784",
         "|| Hyd | 82 milltir o wrthglawdd",
         "|| Maint | Tua 20 metr o led gyda’i ffos, a thua 2.4 metr o uchder",

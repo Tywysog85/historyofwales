@@ -263,7 +263,7 @@ PICS = {
     "gheluvelt1914": ("German Machine guns and minenwerfers captured at Gheluvelt in front of a German , Bestanddeelnr 158-1090.jpg",
                       "Nationaal Archief", "CC0", _CC0,
                       "German machine guns and trench mortars captured at Gheluvelt, in front of a German pill-box",
-                      "Gynnau peiriant a morterau Almaenig a gipiwyd yn Gheluvelt, o flaen blwch pils Almaenig"),
+                      "Gynnau peiriant a morterau Almaenig a gipiwyd yn Gheluvelt, o flaen byncer concrit yr Almaenwyr"),
     "loos1915": ("British infantry advancing at Loos 25 September 1915.jpg", "A soldier of the London Rifle Brigade", "Public domain", _PD,
                  "British infantry advancing into the gas cloud at Loos, 25 September 1915",
                  "Gwŷr traed Prydain yn symud ymlaen i’r cwmwl nwy yn Loos, 25 Medi 1915"),

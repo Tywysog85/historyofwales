@@ -33,14 +33,14 @@ def _p(en, cy, job=None, events=None, alt=None, home=None):
 BRIEF.update({
     "person-rhodri-mawr.html": _p(
         "Rhodri Mawr (died 878) became king of Gwynedd in 844 and, through inheritance and marriage, added Powys and Seisyllwg, "
-        "ruling most of Wales. In 856 he defeated the Viking army on Anglesey and killed its leader Horm, a victory praised as far "
+        "ruling most of Wales. In 856 Rhodri killed the Viking leader Horm, in the years when the Danes were raiding Anglesey, a victory praised as far "
         "away as the court of Charles the Bald. He fell fighting the English in 878, and his descendants ruled Gwynedd, Powys and "
         "Deheubarth for four hundred years.",
         "Daeth Rhodri Mawr (bu farw 878) yn frenin Gwynedd yn 844, a thrwy etifeddiaeth a phriodas ychwanegodd Bowys a Seisyllwg, "
-        "gan reoli’r rhan fwyaf o Gymru. Yn 856 trechodd fyddin y Llychlynwyr ym Môn a lladd eu harweinydd Horm, buddugoliaeth a "
+        "gan reoli’r rhan fwyaf o Gymru. Yn 856 lladdodd Rhodri arweinydd y Llychlynwyr, Horm, yn y blynyddoedd pan oedd y Daniaid yn ysbeilio Môn, buddugoliaeth a "
         "ganmolwyd hyd yn oed yn llys Siarl Foel. Syrthiodd wrth ymladd yn erbyn y Saeson yn 878, a bu ei ddisgynyddion yn rheoli "
         "Gwynedd, Powys a Deheubarth am bedwar can mlynedd.",
-        "King of Gwynedd, Powys and Seisyllwg", [("Victory over the Vikings and death of Horm", "0856", "Anglesey")]),
+        "King of Gwynedd, Powys and Seisyllwg", [("Victory over the Vikings and death of Horm", "0856", "Wales")]),
     "person-hywel-dda.html": _p(
         "Hywel Dda (died 950), grandson of Rhodri Mawr, joined Seisyllwg and Dyfed into the kingdom of Deheubarth and by 942 ruled "
         "most of Wales. He made the pilgrimage to Rome in 928 and called the assembly at Whitland that set down the laws of Wales "
@@ -118,11 +118,11 @@ BRIEF.update({
         "Poet", home=["Brogynin"]),
     "person-harri-tudur.html": _p(
         "Harri Tudur (1457–1509), grandson of Owain Tudur of Anglesey, was born at Pembroke Castle and spent fourteen years in "
-        "exile in Brittany. He landed at Mill Bay in Pembrokeshire on 7 August 1485, marched through Wales gathering the Cymry to "
+        "exile, mostly in Brittany. He landed at Mill Bay in Pembrokeshire on 7 August 1485, marched through Wales gathering the Cymry to "
         "him, and won the crown at Bosworth on 22 August under the banner of the red dragon. As King Henry VII he founded the "
         "Tudor dynasty, and the poets hailed him as the Son of Prophecy.",
-        "Ganwyd Harri Tudur (1457–1509), ŵyr Owain Tudur o Fôn, yng nghastell Penfro, a bu’n alltud yn Llydaw am bedair blynedd "
-        "ar ddeg. Glaniodd ym Mae’r Felin yn Sir Benfro ar 7 Awst 1485, gorymdeithiodd drwy Gymru gan gasglu’r Cymry ato, ac "
+        "Ganwyd Harri Tudur (1457–1509), ŵyr Owain Tudur o Fôn, yng nghastell Penfro, a bu’n alltud am bedair blynedd "
+        "ar ddeg, yn Llydaw gan mwyaf. Glaniodd ym Mae’r Felin yn Sir Benfro ar 7 Awst 1485, gorymdeithiodd drwy Gymru gan gasglu’r Cymry ato, ac "
         "enillodd y goron ym Mosworth ar 22 Awst dan faner y ddraig goch. Fel y Brenin Harri VII sefydlodd linach y Tuduriaid, a "
         "chanodd y beirdd iddo fel y Mab Darogan.",
         "King of England", [("Landing at Mill Bay", "1485-08-07", "Mill Bay, Pembrokeshire"), ("Battle of Bosworth", "1485-08-22", "Bosworth")],

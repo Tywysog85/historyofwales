@@ -187,8 +187,9 @@ ADD["event:Sunday Closing Act"] = dict(
         "Behind the long story of wet and dry Sundays stood a short law. Its title was plain: ‘An Act to prohibit the Sale "
         "of Intoxicating Liquors on Sunday in Wales’. It was dated 27 August 1881, and it opened by recording that ‘the "
         "people of Wales are desirous’ of it.[[cite:g33-act-sunday1881]]",
-        "Every place in Wales that sold drink by retail was to be closed during the whole of Sunday. There was one exception "
-        "only: drink could still be sold at railway stations to travellers. So the chapels’ Sabbath became the law of the "
+        "Every place in Wales that sold drink by retail was to be closed during the whole of Sunday; Monmouthshire was not "
+        "covered until the ban was extended to it in 1915. There was one exception only: drink could still be sold at "
+        "railway stations to travellers arriving or departing by train. So the chapels’ Sabbath became the law of the "
         "land from Anglesey to the Severn, and it stayed so until 1961.[[cite:g33-act-sunday1881]]",
         "## The Debate of 1961",
         "When the end came, it came in a general Licensing Bill for England and Wales. Its Clause 6 repealed the Welsh act "
@@ -223,8 +224,9 @@ ADD["event:Sunday Closing Act"] = dict(
         "Y tu ôl i hanes hir y Suliau gwlyb a sych safai cyfraith fer. Roedd ei theitl yn blaen: ‘An Act to prohibit the "
         "Sale of Intoxicating Liquors on Sunday in Wales’. Fe’i dyddiwyd 27 Awst 1881, ac agorai trwy gofnodi bod pobl "
         "Cymru yn dymuno hynny.[[cite:g33-act-sunday1881]]",
-        "Roedd pob man yng Nghymru a werthai ddiod i’r cyhoedd i gau drwy’r Sul cyfan. Un eithriad yn unig oedd: gellid dal "
-        "i werthu diod mewn gorsafoedd rheilffordd i deithwyr. Felly daeth Saboth y capeli yn gyfraith gwlad o Fôn i’r "
+        "Roedd pob man yng Nghymru a werthai ddiod i’r cyhoedd i gau drwy’r Sul cyfan; ni chynhwyswyd Sir Fynwy nes "
+        "estyn y gwaharddiad iddi yn 1915. Un eithriad yn unig oedd: gellid dal i werthu diod mewn gorsafoedd rheilffordd i "
+        "deithwyr a gyrhaeddai neu a adawai ar y trên. Felly daeth Saboth y capeli yn gyfraith gwlad o Fôn i’r "
         "Hafren, ac felly y bu hyd 1961.[[cite:g33-act-sunday1881]]",
         "## Dadl 1961",
         "Pan ddaeth y diwedd, daeth mewn Mesur Trwyddedu cyffredinol i Gymru a Lloegr. Diddymai ei Gymal 6 ddeddf Gymreig "

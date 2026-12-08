@@ -15,6 +15,12 @@ _CADW = ("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Ade
 _COFLEIN = ("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales",
             "Coflein, Comisiwn Brenhinol Henebion Cymru")
 
+_c("f11c-bbc-review2021", ("BBC Cymru Wales", "BBC Cymru Wales"), "BBC Cymru Wales Management Review 2020/21",
+   ("BBC Cymru Wales", "BBC Cymru Wales"),
+   ("The relocation of BBC Wales to Central Square in the heart of Cardiff took place in September 2020; that year the news and current affairs team moved to its new home at Central Square, and Newyddion and Wales Today began broadcasting in HD from there.",
+    "Symudodd BBC Cymru i’r Sgwâr Canolog yng nghanol Caerdydd ym mis Medi 2020; y flwyddyn honno symudodd y tîm newyddion a materion cyfoes i’w gartref newydd yn y Sgwâr Canolog, a dechreuodd Newyddion a Wales Today ddarlledu mewn HD oddi yno."),
+   "https://downloads.bbc.co.uk/aboutthebbc/wales/Management-Review-2020-21.pdf")
+
 # ---------------------------------------------------------------- sources: Coedpoeth
 _c("f11c-coflein-adwy", ("Coflein", "Coflein"), "Adwy’r Clawdd, Coedpoeth", _COFLEIN,
    ("Adwy’r Clawdd, on the north-east side of Coedpoeth, means ‘the gap in the dyke’ and was named after a gap in "
@@ -1361,8 +1367,8 @@ ADD["event:Radio comes to Wales"] = dict(
         "designed by the architect Ivan Dale Owen, was built from 1963, and its radio studios were in use by the end of "
         "1966.[[cite:g08-bbc-walesbh]] Princess Margaret opened it on St David’s Day 1967, and for more than fifty years "
         "the voices of Wales, in Cymraeg and in English, went out from there.[[cite:g08-bbc-walesbh]] In 2019 BBC Cymru "
-        "Wales moved to its new headquarters in Central Square in the heart of Cardiff, a short walk from the old "
-        "studio of 1923.[[cite:g08-bbc-walesbh]]",
+        "Wales began moving to its new headquarters in Central Square in the heart of Cardiff, a short walk from the old "
+        "studio of 1923. Radio and television news began broadcasting from the new building in 2020.[[cite:g08-bbc-walesbh,f11c-bbc-review2021]]",
         "## Helo Bobol",
         "Before 1977 programmes in Cymraeg had shared medium wave with programmes in English ever since the 1930s, "
         "fitted in where room could be found.[[cite:g16-bbc-rc30]] Then, at a quarter to seven on the morning of Monday 3 "
@@ -1403,8 +1409,8 @@ ADD["event:Radio comes to Wales"] = dict(
         "Llandaf, a gynlluniwyd gan y pensaer Ivan Dale Owen, o 1963 ymlaen, ac roedd ei stiwdios radio yn cael eu "
         "defnyddio erbyn diwedd 1966.[[cite:g08-bbc-walesbh]] Agorwyd ef gan y Dywysoges Margaret ar Ddydd Gŵyl Dewi 1967, "
         "ac am dros hanner can mlynedd aeth lleisiau Cymru, yn Gymraeg ac yn Saesneg, allan oddi yno.[[cite:g08-bbc-walesbh]] "
-        "Yn 2019 symudodd BBC Cymru Wales i’w bencadlys newydd yn y Sgwâr Canolog yng nghanol Caerdydd, dafliad carreg o "
-        "hen stiwdio 1923.[[cite:g08-bbc-walesbh]]",
+        "Yn 2019 dechreuodd BBC Cymru Wales symud i’w bencadlys newydd yn y Sgwâr Canolog yng nghanol Caerdydd, dafliad carreg o "
+        "hen stiwdio 1923. Dechreuodd ddarlledu radio a newyddion teledu o’r adeilad newydd yn 2020.[[cite:g08-bbc-walesbh,f11c-bbc-review2021]]",
         "## Helo Bobol",
         "Cyn 1977 roedd rhaglenni Cymraeg wedi rhannu’r donfedd ganol â rhaglenni Saesneg byth ers y 1930au, wedi’u gwasgu i "
         "mewn lle ceid lle.[[cite:g16-bbc-rc30]] Yna, am chwarter i saith fore Llun 3 Ionawr 1977, aeth Radio Cymru ar yr "

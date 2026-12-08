@@ -489,7 +489,7 @@ LONG["The Caerwys eisteddfod"] = dict(
     en=[
         "In 1523 the poets and harpers of north Wales gathered at Caerwys in Flintshire, under a commission led by Richard ap Hywel of Mostyn. Their task was to bring order to the poets and their craft.[[cite:tu-mostyn,tu-aled-dwb]]",
         "|| Place | Caerwys, Flintshire",
-        "|| Held | 1523, and again in 1567",
+        "|| Held | 1523, and again in 1567–68",
         "|| Prize | The silver harp",
         "## Order among the poets",
         "The gathering set the trained masters of poetry and music apart from unskilled performers. Those found worthy were given a licence or a degree to carry on their art.[[cite:tu-mostyn,tu-harp-nlw]]",
@@ -498,12 +498,12 @@ LONG["The Caerwys eisteddfod"] = dict(
         "## The silver harp",
         "By the old bardic rules called the Statute of Gruffudd ap Cynan, the best harper won a silver harp. At Caerwys Richard ap Hywel was to give “the badge of the silver harp to the best harper of North Wales”. The harp is still kept by the Mostyn family, the oldest Welsh eisteddfod trophy to survive.[[cite:tu-harp-nlw]]",
         "## The second Caerwys",
-        "By a commission granted under Elizabeth I in 1567, a second eisteddfod met at Caerwys in 1568, prepared by William Mostyn. Simwnt Fychan was made pencerdd, chief poet.[[cite:tu-mostyn,g24-lewis-caerwys,g24-dwb-simwnt]]",
+        "By a commission granted under Elizabeth I in 1567, a second eisteddfod met at Caerwys in 1567–68, prepared by William Mostyn. Poets and harpers met there, 55 performers received degrees and one harper won the silver harp. Simwnt Fychan was made pencerdd, chief poet.[[cite:tu-mostyn,g24-lewis-caerwys,g24-dwb-simwnt]]",
     ],
     cy=[
         "Yn 1523 ymgasglodd beirdd a thelynorion gogledd Cymru yng Nghaerwys yn Sir y Fflint, dan gomisiwn a arweiniwyd gan Risiart ap Hywel o Fostyn. Eu gwaith oedd dwyn trefn ar y beirdd a’u crefft.[[cite:tu-mostyn,tu-aled-dwb]]",
         "|| Lle | Caerwys, Sir y Fflint",
-        "|| Cynhaliwyd | 1523, ac eto yn 1567",
+        "|| Cynhaliwyd | 1523, ac eto yn 1567–68",
         "|| Gwobr | Y delyn arian",
         "## Trefn ar y beirdd",
         "Gosododd y cynulliad feistri hyfforddedig cerdd dafod a cherdd dant ar wahân i berfformwyr di-grefft. Câi’r rhai teilwng drwydded neu radd i ddal ati â’u celfyddyd.[[cite:tu-mostyn,tu-harp-nlw]]",
@@ -512,7 +512,7 @@ LONG["The Caerwys eisteddfod"] = dict(
         "## Y delyn arian",
         "Yn ôl yr hen reolau barddol a elwir Statud Gruffudd ap Cynan, câi’r telynor gorau delyn arian. Yng Nghaerwys roedd Rhisiart ap Hywel i roi bathodyn y delyn arian i delynor gorau Gogledd Cymru. Mae teulu Mostyn yn dal i gadw’r delyn, y tlws eisteddfodol Cymreig hynaf sydd wedi goroesi.[[cite:tu-harp-nlw]]",
         "## Yr ail Gaerwys",
-        "Drwy gomisiwn a roddwyd dan Elisabeth I yn 1567, cyfarfu ail eisteddfod yng Nghaerwys yn 1568, wedi’i pharatoi gan William Mostyn. Gwnaed Simwnt Fychan yn bencerdd.[[cite:tu-mostyn,g24-lewis-caerwys,g24-dwb-simwnt]]",
+        "Drwy gomisiwn a roddwyd dan Elisabeth I yn 1567, cyfarfu ail eisteddfod yng Nghaerwys yn 1567–68, wedi’i pharatoi gan William Mostyn. Daeth beirdd a thelynorion ynghyd yno, cafodd 55 o berfformwyr eu graddau ac enillodd un telynor y delyn arian. Gwnaed Simwnt Fychan yn bencerdd.[[cite:tu-mostyn,g24-lewis-caerwys,g24-dwb-simwnt]]",
     ],
     refs=[PARRY, GUIDE, GLANMOR],
 )

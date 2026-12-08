@@ -323,7 +323,7 @@ LONG["edmund-tudor"] = dict(
 
 LONG["keir-hardie"] = dict(
     en=[
-        "Keir Hardie founded the Labour Party, and in 1900 Merthyr Tydfil made him the first Labour member of parliament from Wales. He served the town until his death in 1915.[[cite:g22-tuc-hardie,g08-hansard-hardie]]",
+        "Keir Hardie was a co-founder of the Labour Party, and in 1900 Merthyr Tydfil made him the first Labour member of parliament from Wales. He served the town until his death in 1915.[[cite:g22-tuc-hardie,g08-hansard-hardie]]",
         "|| Born | Lanarkshire, 15 August 1856",
         "|| Member for | West Ham South, 1892–95; Merthyr Tydfil, 1900–1915",
         "|| Party | Labour, which he helped to found in 1900",
@@ -335,13 +335,13 @@ LONG["keir-hardie"] = dict(
         "In 1894, after a terrible explosion at a colliery near Pontypridd, Hardie asked that a message of sympathy for the families of the dead be added to parliament’s address congratulating the royal family on a birth. When it was refused, he spoke out in the Commons.[[cite:g22-tuc-hardie,g22-scotsman-hardie]]",
         "## Member for Merthyr",
         "!! trafalgar",
-        "In 1900 he organised the meeting of trade unions and socialist groups that formed the Labour Party, and that same year the two-member seat of Merthyr Tydfil and Aberdare elected him.[[cite:g22-tuc-hardie,g33-rcto-hardie]] He was the first Labour member from Wales, and in 1906, when the party had 29 members, he became its leader.[[cite:g22-tuc-hardie]]",
+        "In 1900 he helped trade unions and socialist groups form the Labour Representation Committee, which took the name Labour Party in 1906, and in 1900 too the two-member seat of Merthyr Tydfil and Aberdare elected him.[[cite:g22-tuc-hardie,g33-rcto-hardie]] He was the first Labour member from Wales, and in 1906, when the party had 29 members, he became its leader.[[cite:g22-tuc-hardie]]",
         "He stood for votes for women, free schooling, pensions and a minimum wage, and he worked for peace to the end. He sat for Merthyr until he died on 26 September 1915.[[cite:g22-tuc-hardie,g08-hansard-hardie]]",
         "## Remembered in Wales",
         "In 2006 a bronze bust of Keir Hardie was unveiled in Aberdare, set on granite given by the government of India, and Swansea University has a building named after him.[[cite:g33-rcto-hardie,g22-scotsman-hardie]]",
     ],
     cy=[
-        "Keir Hardie a sefydlodd y Blaid Lafur, ac yn 1900 gwnaeth Merthyr Tudful ef yn aelod seneddol Llafur cyntaf Cymru. Gwasanaethodd y dref hyd ei farw yn 1915.[[cite:g22-tuc-hardie,g08-hansard-hardie]]",
+        "Roedd Keir Hardie yn un o sylfaenwyr y Blaid Lafur, ac yn 1900 gwnaeth Merthyr Tudful ef yn aelod seneddol Llafur cyntaf Cymru. Gwasanaethodd y dref hyd ei farw yn 1915.[[cite:g22-tuc-hardie,g08-hansard-hardie]]",
         "|| Ganwyd | Swydd Lanark, 15 Awst 1856",
         "|| Aelod dros | West Ham South, 1892–95; Merthyr Tudful, 1900–1915",
         "|| Plaid | Llafur, a helpodd i’w sefydlu yn 1900",
@@ -353,7 +353,7 @@ LONG["keir-hardie"] = dict(
         "Yn 1894, wedi ffrwydrad ofnadwy mewn glofa ger Pontypridd, gofynnodd Hardie am ychwanegu neges o gydymdeimlad â theuluoedd y meirw at anerchiad y senedd yn llongyfarch y teulu brenhinol ar enedigaeth. Pan wrthodwyd hynny, siaradodd yn blaen yn Nhŷ’r Cyffredin.[[cite:g22-tuc-hardie,g22-scotsman-hardie]]",
         "## Aelod dros Ferthyr",
         "!! trafalgar",
-        "Yn 1900 trefnodd y cyfarfod o undebau llafur a grwpiau sosialaidd a ffurfiodd y Blaid Lafur, a’r un flwyddyn etholodd sedd ddwbl Merthyr Tudful ac Aberdâr ef.[[cite:g22-tuc-hardie,g33-rcto-hardie]] Ef oedd yr aelod Llafur cyntaf o Gymru, ac yn 1906, pan oedd gan y blaid 29 aelod, daeth yn arweinydd arni.[[cite:g22-tuc-hardie]]",
+        "Yn 1900 helpodd undebau llafur a grwpiau sosialaidd i ffurfio Pwyllgor Cynrychiolaeth Llafur, a gymerodd yr enw y Blaid Lafur yn 1906, ac yn 1900 hefyd etholodd sedd ddwbl Merthyr Tudful ac Aberdâr ef.[[cite:g22-tuc-hardie,g33-rcto-hardie]] Ef oedd yr aelod Llafur cyntaf o Gymru, ac yn 1906, pan oedd gan y blaid 29 aelod, daeth yn arweinydd arni.[[cite:g22-tuc-hardie]]",
         "Safodd dros bleidlais i fenywod, addysg am ddim, pensiynau ac isafswm cyflog, a gweithiodd dros heddwch hyd y diwedd. Bu’n aelod dros Ferthyr nes iddo farw ar 26 Medi 1915.[[cite:g22-tuc-hardie,g08-hansard-hardie]]",
         "## Ei gofio yng Nghymru",
         "Yn 2006 dadorchuddiwyd penddelw efydd o Keir Hardie yn Aberdâr, ar wenithfaen a roddwyd gan lywodraeth India, ac mae gan Brifysgol Abertawe adeilad a enwyd ar ei ôl.[[cite:g33-rcto-hardie,g22-scotsman-hardie]]",
