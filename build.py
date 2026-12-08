@@ -3628,7 +3628,7 @@ def books_page():
                  "Llyfr Du Caerfyrddin, Llyfrau Aneirin a Thaliesin, Llyfr Coch Hergest, Llyfr Gwyn Rhydderch, a’r llyfrau printiedig cyntaf: y trysorau a gadwodd gof Cymru’n fyw.", art="arches", extra=jump)
             + f'<style>{LIT_CSS}</style>'
             + section(paras(LT.BOOKS_INTRO_EN, LT.BOOKS_INTRO_CY) + f'<p class="lede">{bi(OB.INTRO_EN, OB.INTRO_CY)}</p>'
-                      + f'<p class="l-links"><a class="btn solid" href="manuscripts.html">{bi("Every medieval Welsh manuscript, oldest first", "Pob llawysgrif Gymraeg ganoloesol, yr hynaf yn gyntaf")} →</a> '
+                      + f'<p class="l-links"><a class="btn solid" href="manuscripts.html">{bi("The great handwritten books of medieval Wales, oldest first", "Llyfrau mawr llawysgrif Cymru’r Oesoedd Canol, yr hynaf yn gyntaf")} →</a> '
                       + f'<a class="btn" href="story-writers.html">{bi("The writers who recorded early Wales", "Yr awduron a gofnododd Gymru gynnar")} →</a> '
                       + f'<a class="btn" href="story-bruts.html">{bi("The Bruts: the chronicles of Wales", "Y Brutiau: croniclau Cymru")} →</a> '
                       + f'<a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a> '
@@ -3652,7 +3652,7 @@ for _after, _grp in OB.MSS.GROUPS:  # the Latin books, lawbooks, stories and lat
     LT.BOOK_GROUPS.insert(next(i for i, g in enumerate(LT.BOOK_GROUPS) if g["id"] == _after) + 1, _grp)
 LT.DOORS.insert(next(i for i, d in enumerate(LT.DOORS) if d[0] == "books.html") + 1,
                 ("manuscripts.html", "The medieval manuscripts of Wales", "Llawysgrifau canoloesol Cymru",
-                 "Every great book written by hand in medieval Wales, and where to read it online.", "Pob llyfr mawr a ysgrifennwyd â llaw yng Nghymru’r Oesoedd Canol, a ble i’w ddarllen ar-lein.", "trea-st-chad"))
+                 "The great handwritten books of medieval Wales, and where to read them online.", "Llyfrau mawr llawysgrif Cymru’r Oesoedd Canol, a ble i’w darllen ar-lein.", "trea-st-chad"))
 BOOK_ERAS = {"earliest": "saints", "four": "medieval", "great": "medieval", "more": "medieval", "print": "tudor", **OB.MSS.ERAS}
 for _g in LT.BOOK_GROUPS:   # each group oldest first, by the date on its card (Ifan, 19 November 2026)
     _g["books"] = BO.oldest_first(_g["books"], lambda b: b["date"])
@@ -3942,8 +3942,8 @@ def manuscripts_page():
                       + "".join(f'<li><a href="book-{k}.html">{bi(by_id[k][0]["en"], by_id[k][0]["cy"])}</a></li>' for k in mine) + "</ul></div>")
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a> / <a href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")}</a>',
                  "book", "c. 750–1500", "tua 750–1500", "The medieval manuscripts of Wales", "Llawysgrifau canoloesol Cymru",
-                 "Every great book written by hand in medieval Wales, oldest first: when it was written, where it is kept today, and where you can turn its pages yourself.",
-                 "Pob llyfr mawr a ysgrifennwyd â llaw yng Nghymru’r Oesoedd Canol, yr hynaf yn gyntaf: pryd yr ysgrifennwyd ef, ble y’i cedwir heddiw, a ble y gallwch droi ei dudalennau eich hun.", art="book", extra=jump)
+                 "The great handwritten books of medieval Wales, oldest first: when each was written, where it is kept today, and where you can turn its pages yourself.",
+                 "Llyfrau mawr llawysgrif Cymru’r Oesoedd Canol, yr hynaf yn gyntaf: pryd yr ysgrifennwyd pob un, ble y’i cedwir heddiw, a ble y gallwch droi ei dudalennau eich hun.", art="book", extra=jump)
             + f'<style>{LIT_CSS}{MS_CSS}</style>'
             + section(prose_bi(M.HUB_INTRO_EN, M.HUB_INTRO_CY) + stats, top=True)
             + secs
@@ -3957,7 +3957,7 @@ def manuscripts_page():
           "hasPart": [{"@type": "Book", "name": by_id[k][0]["en"], "url": f"{BASE_URL}book-{k}.html"} for _, k, _ in rows],
           "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("manuscripts.html", "The medieval manuscripts of Wales · History of Wales",
-                f"All {len(rows)} great medieval Welsh manuscripts, oldest first: the Lichfield Gospels, the Juvencus, the Black Book of Carmarthen, the lawbooks, the Red and White Books, the Llanbeblig Hours and more, with where each is kept and where to read it free online.",
+                f"The great handwritten books of medieval Wales, oldest first: the Lichfield Gospels, the Juvencus, the Black Book of Carmarthen, the lawbooks, the Red and White Books, the Llanbeblig Hours and more, with where each is kept and where to read it free online.",
                 main, era="medieval", ld=ld, og_type="website", active="literature.html", track="page:manuscripts")
 
 
@@ -6675,7 +6675,7 @@ def search_index():
     items.append(dict(k="page", t="The great books of Wales", c="Llyfrau mawr Cymru", u="books.html", y=["Manuscripts", "Llawysgrifau"],
                       b=["The Four Ancient Books of Wales, the White Book of Rhydderch, the Hendregadredd Manuscript, the chronicles and the first printed books.", "Pedwar Llyfr Hynafol Cymru, Llyfr Gwyn Rhydderch, Llawysgrif Hendregadredd, y croniclau a’r llyfrau printiedig cyntaf."], e="medieval"))
     items.append(dict(k="page", t="The medieval manuscripts of Wales", c="Llawysgrifau canoloesol Cymru", u="manuscripts.html", y=["Manuscripts", "Llawysgrifau"],
-                      b=["Every great medieval Welsh manuscript, oldest first, with where it is kept and where to read it online.", "Pob llawysgrif Gymraeg ganoloesol fawr, yr hynaf yn gyntaf, gyda ble y’i cedwir a ble i’w darllen ar-lein."], e="medieval"))
+                      b=["The great handwritten books of medieval Wales, oldest first, with where each is kept and where to read it online.", "Llyfrau mawr llawysgrif Cymru’r Oesoedd Canol, yr hynaf yn gyntaf, gyda ble y cedwir pob un a ble i’w ddarllen ar-lein."], e="medieval"))
     items += [dict(k="page", t=b["en"], c=b["cy"], u=f"books.html#{b['id']}", y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e="medieval") for g in LT.BOOK_GROUPS for b in g["books"]]
     items.append(dict(k="page", t="The Welsh Triads", c="Trioedd Ynys Prydain", u="triads.html", y=["Triads", "Trioedd"],
                       b=["The memory of the Island of Britain in threes: the Three Generous Men, the Three Faithful War Bands, the Three Fortunate Concealments and more.", "Cof Ynys Prydain fesul tri."], e="saints"))
