@@ -398,6 +398,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Bedford Monument, Hafod Estate, near Cwmystwyth - geograph.org.uk - 8395162.jpg": ("Joseph French", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Bedford Monument at Hafod, the obelisk Thomas Johnes raised to his friend the Duke of Bedford above the Ystwyth valley", "Cofeb Bedford yn yr Hafod, yr obelisg a gododd Thomas Johnes i’w gyfaill Dug Bedford uwchben cwm Ystwyth"),
+    "Bird's eye view of Nant Gwrtheyrn - geograph.org.uk - 6891513.jpg": ("Oliver Dixon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "A bird's eye view of Nant Gwrtheyrn, the old quarry village of Porth y Nant above the sea under Yr Eifl", "Golwg o’r awyr ar Nant Gwrtheyrn, hen bentref chwarel Porth y Nant uwchben y môr dan yr Eifl"),
+    "Trellech - Tump Terret Castle Mound - geograph.org.uk - 473817.jpg": ("Roy Parkhouse", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Tump Terret, the castle mound of the lost town of Trellech", "Tump Terret, tomen castell tref goll Tryleg"),
     # The Wealth of the West (src/lr_wealth_of_the_west.py): the Mold gold cape
     "Mold cape British Museum img01.jpg": ("Andreas Praefcke", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The Mold gold cape, about 1900–1600 BC, beaten from a single ingot of gold, in the British Museum", "Mantell aur yr Wyddgrug, tua 1900–1600 CC, wedi’i churo o un ingot o aur, yn yr Amgueddfa Brydeinig"),

@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Hafod, Trellech and Nant Gwrtheyrn", "Yr Hafod, Tryleg a Nant Gwrtheyrn",
+     "Three new local stories: Hafod Uchtryd, Thomas Johnes’s lost paradise of millions of trees, hidden waterfalls and the Hafod Press; Trellech, the de Clares’ iron town in the hills of Gwent and the diggers finding its streets again; and Nant Gwrtheyrn, the granite village under Yr Eifl, emptied in 1959 and brought back as the home of learning Cymraeg.",
+     "Tair stori leol newydd: Hafod Uchtryd, paradwys goll Thomas Johnes o filiynau o goed, rhaeadrau cudd a Gwasg yr Hafod; Tryleg, tref haearn y de Clares ym mryniau Gwent a’r cloddwyr sy’n dod o hyd i’w strydoedd eto; a Nant Gwrtheyrn, y pentref ithfaen dan yr Eifl, a wagiwyd yn 1959 ac a ddygwyd yn ôl yn gartref i ddysgu Cymraeg.",
+     "local-stories.html"),
     ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
      "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
      "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",
