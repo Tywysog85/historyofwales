@@ -36,6 +36,24 @@ KEY_CY = [("archaeoleg", "yr hyn a wyddom o’r hyn a gafwyd yn y ddaear a’r h
           ("Mabinogi", "wedi’i adrodd ym Mhedair Cainc y Mabinogi, hen ryddiaith fawr y Cymry, a gedwir yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest")]
 
 # The ages where the timeline rows wear a label (before 1100).
+# ---------- the Timeline challenge: dates that Welsh (or other) tradition gives (outside recheck, 8 Dec 2026) ----------
+# By English title. The game shows the label beside the date, e.g. "c. AD 63 (Glastonbury tradition holds)".
+# Never "legend", "myth" or "tale" (EDITORIAL.md).
+TRADITION_LABELS = {
+    "w": ("Welsh tradition holds", "yn ôl traddodiad Cymru"),
+    "g": ("Glastonbury tradition holds", "yn ôl traddodiad Ynys Wydrin"),
+    "t": ("tradition holds", "yn ôl traddodiad"),
+}
+EVENT_TRADITION = {
+    "Brutus comes to the Island of Britain": "w",
+    "Brân Fendigaid brings the faith from Rome": "w",
+    "Joseph of Arimathea comes to Ynys Wydrin": "g",
+    "Cunedda comes to Gwynedd": "t",
+    "Melangell at Pennant": "t",
+    "Gwenfrewi’s well": "t",
+    "Madog sails west": "w",
+}
+
 EARLY = ("ancient", "britons", "roman", "saints", "kings")
 
 # ---------- events: default by age ----------

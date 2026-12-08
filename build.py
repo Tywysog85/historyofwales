@@ -1512,6 +1512,18 @@ CENTURY_CY = {1: "gyntaf", 2: "2il", 3: "3edd", 4: "4edd", 5: "5ed", 6: "6ed", 7
           14: "14eg", 15: "15fed", 16: "16eg", 17: "17eg", 18: "18fed", 19: "19eg", 20: "20fed", 21: "21ain"}
 
 
+def latlon(lat, lon, cy=False):
+    """'53.218° N, 3.436° W'; on Welsh pages the points of the compass in full, '53.218° Gogledd, 3.436° Gorllewin'
+    (outside recheck, 8 Dec 2026; the site already writes '65° Gogledd' in its Welsh text)."""
+    ns = ("Gogledd", "De") if cy else ("N", "S")
+    ew = ("Dwyrain", "Gorllewin") if cy else ("E", "W")
+    return f"{abs(lat):.3f}° {ns[0] if lat >= 0 else ns[1]}, {abs(lon):.3f}° {ew[0] if lon >= 0 else ew[1]}"
+
+
+def latlon_bi(lat, lon):
+    return bi(latlon(lat, lon), latlon(lat, lon, True))
+
+
 def date_cy(d):
     """The Welsh side of a person's dates (Ifan, 17 Nov 2026: no English words on Welsh pages). "born 1960" -> "ganed 1960",
     "d. 1401" -> "m. 1401", "c. 1330–after 1403" -> "tua 1330–wedi 1403", "fl. late 6th century" -> "fl. diwedd y 6ed ganrif"."""
@@ -2131,7 +2143,7 @@ def place_page(pl):
     related = sorted(related, key=lambda ev: D.EVENTS.index(ev))[:14]
     near = sorted([x for x in D.PLACES if x["id"] != pid], key=lambda x: (x["lat"] - pl["lat"]) ** 2 + ((x["lon"] - pl["lon"]) * 0.61) ** 2)[:3]
     osm = f'https://www.openstreetmap.org/?mlat={pl["lat"]}&mlon={pl["lon"]}#map=14/{pl["lat"]}/{pl["lon"]}'
-    meta = (f'<div class="person-meta"><span>{bi(pl["year"], date_cy(pl["year"]))}</span> <span>{pl["lat"]:.3f}° N, {abs(pl["lon"]):.3f}° W</span> '
+    meta = (f'<div class="person-meta"><span>{bi(pl["year"], date_cy(pl["year"]))}</span> <span>{latlon_bi(pl["lat"], pl["lon"])}</span> '
             f'<a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a> <a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a></div>')
     rl = realm_links(f"place-{pid}.html") + saints_links(f"place-{pid}.html")
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
@@ -5945,7 +5957,7 @@ EVT = [[n for n, t in enumerate(TLT) if _TLT_RX[t[0]][0].search(ev[5] + " " + ev
 DATA = dict(
     TLT=TLT, EVT=EVT,
     PDCY={p[0]: date_cy(p[2]) for p in D.PEOPLE if date_cy(p[2]) != p[2]},  # Welsh dates of people where they differ
-    ERAS=D.ERAS, EVENTS=D.EVENTS, PLACES=[dict(p, ph=place_ph(p['id']), vis=map_visit(p)) for p in D.PLACES], PEOPLE=D.PEOPLE, READING=D.READING, ONLINE=D.ONLINE,
+    ERAS=D.ERAS, EVENTS=D.EVENTS, PLACES=[dict(p, ph=place_ph(p['id']), vis=map_visit(p), yCy=date_cy(p['year'])) for p in D.PLACES], PEOPLE=D.PEOPLE, READING=D.READING, ONLINE=D.ONLINE,
     CENSUS=D.CENSUS, KINGDOMS=D.KINGDOMS, LA=la, WORDS=WORD_POOL, WORDS_N=HOME_WORDS,
     TRAILS=[dict(id=t["id"], en=t["en"], cy=t["cy"], ill=t["ill"], n=len(trail_stops(t)), introEn=t["introEn"][0], introCy=t["introCy"][0]) for t in L.TRAILS],
     AUDIO=sorted(f[:-4] for f in os.listdir(os.path.join(SRC, 'static', 'audio')) if f.endswith('.mp3')) if os.path.isdir(os.path.join(SRC, 'static', 'audio')) else [],
@@ -5962,6 +5974,8 @@ DATA = dict(
     # the people who are not "recorded", and the words of the labels
     EVK="".join(EVID.event_kind(ev) if ev[0] in EVID.EARLY else "-" for ev in D.EVENTS),
     PEVK={p[0]: EVID.person_kind(p) for p in D.PEOPLE if EVID.person_kind(p) != "r"}, EVL=EVID.LABELS,
+    # the Timeline challenge says where a date comes from tradition (src/evidence.py EVENT_TRADITION; outside recheck, 8 Dec 2026)
+    EVTR={str(i): EVID.EVENT_TRADITION[ev[5]] for i, ev in enumerate(D.EVENTS) if ev[5] in EVID.EVENT_TRADITION}, TRL=EVID.TRADITION_LABELS,
     # the source and date beside an "early chronicle" label (src/evidence.py SOURCES): by event number and by person slug
     EVSRC={str(i): EVID.event_src_key(ev) for i, ev in enumerate(D.EVENTS) if ev[0] in EVID.EARLY and EVID.event_src_key(ev)},
     PSRC={p[0]: EVID.person_src_key(p) for p in D.PEOPLE if EVID.person_src_key(p)}, SRCN=EVID.SOURCES,
@@ -6379,7 +6393,7 @@ def ssr_place_card(pid="caernarfon"):
     art = (f'<div class="art has-photo"><img src="{e(ph[0])}" alt="{e(ph[2])}" referrerpolicy="no-referrer"></div>' if ph
            else f'<div class="art"><svg aria-hidden="true"><use href="#i-{p["ill"]}"/></svg></div>')
     return (art + f'<div style="display:grid;gap:.3rem"><h3>{bi(p["en"], p["cy"])}</h3></div>'
-            f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{bi(p["year"], date_cy(p["year"]))}</span><span>{p["lat"]:.3f}° N, {abs(p["lon"]):.3f}° W</span></div>'
+            f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{bi(p["year"], date_cy(p["year"]))}</span><span>{latlon_bi(p["lat"], p["lon"])}</span></div>'
             f'<p class="desc">{bi(p["dEn"], p["dCy"])}</p>{ssr_visit_line(p)}<div style="display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center">'
             f'<a class="wl" href="place-{p["id"]}.html">{bi(p["en"], p["cy"])}</a></div>')
 
