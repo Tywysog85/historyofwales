@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "The Universities of Today", "Prifysgolion Heddiw",
+     "Six more ten-minute pages for the Universities and Colleges of Wales: the University of South Wales, born in the School of Mines at Treforest; Cardiff Met, from the art school of 1865; Wrexham University, once named for Owain Glyndŵr; Trinity Saint David, heir to Lampeter; the Royal Welsh College of Music and Drama, born in Cardiff Castle; and the Coleg Cymraeg Cenedlaethol, which brought university teaching in Cymraeg to every corner of Wales.",
+     "Chwe thudalen deg munud arall i Brifysgolion a Cholegau Cymru: Prifysgol De Cymru, a aned yn Ysgol y Mwynfeydd yn Nhrefforest; Met Caerdydd, o ysgol gelf 1865; Prifysgol Wrecsam, a enwyd unwaith ar ôl Owain Glyndŵr; y Drindod Dewi Sant, etifedd Llanbedr Pont Steffan; Coleg Brenhinol Cerdd a Drama Cymru, a aned yng Nghastell Caerdydd; a’r Coleg Cymraeg Cenedlaethol, a ddaeth â dysgu prifysgol yn Gymraeg i bob cwr o Gymru.",
+     "place-coleg-cymraeg-cenedlaethol.html"),
     ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
      "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
      "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",

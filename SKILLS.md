@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Commons 429 on small pictures (8 Dec 2026):** when a Commons original is under 1280/960 px, `Special:FilePath?width=` hands back the unscaled original, which is rate-limited (429). `tools/fetch_photos.py` now also tries `width=500` and `330`, ready-made thumbnails that load.
 - **Second fact-check, in practice (7 Dec 2026):** give the checker its own worktree with the writers' branches merged; it fixes the new `five_ten_*`/`textintro_*` files, then grep `inbrief_*`/`faq_*` of the same batch for the facts it changed (In Brief/FAQ are written before the check). `inbrief.py` keeps the FIRST entry (setdefault): a page already in `inbrief_top1.py` ignores a later batch file.
 Short forms; full wording in the archive (see the pointer at the end).
 

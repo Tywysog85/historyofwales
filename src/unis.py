@@ -10,7 +10,8 @@ import importlib
 
 FILES = ("lampeter", "aberystwyth", "cardiff", "bangor", "bangor_normal", "swansea", "medicine", "trinity_carmarthen",
          "carmarthen_academy", "swansea_training", "caerleon", "barry", "coleg_harlech", "brecon_memorial", "bala",
-         "trefeca", "ystrad_meurig", "baptist_south", "baptist_north", "bala_bangor", "st_michaels")
+         "trefeca", "ystrad_meurig", "baptist_south", "baptist_north", "bala_bangor", "st_michaels",
+         "usw", "cardiff_met", "wrexham", "uwtsd", "rwcmd", "coleg_cymraeg")
 MODS = []
 for _f in FILES:
     try:
@@ -36,6 +37,7 @@ for _m in MODS:
             PEOPLE[_id] = list(_r["people"])
         if _r.get("photo"):
             _f, _ce, _cc, _cr = _r["photo"]
+            _f = _f.replace("_", " ")  # Commons names use spaces, as the kept copies in photo_files.json do
             _who, _lic = _cr.rsplit(", ", 1)
             FIGS[_id] = (_f, _who, _lic, _LIC[_lic], _ce, _cc)
 
