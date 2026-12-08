@@ -2540,6 +2540,14 @@ NEWS = [
      "Y brenin a roddodd ei enw i gyfraith Cymru, a pham yr oedd y gyfraith honno o flaen ei hamser.",
      "story-hywel.html"),
 ]
+# When a line went live, as "HH:MM" UTC, for the feeds' <published> and <updated> (outside recheck, 8 Dec 2026). Key: "date|link".
+# Optional: a line not listed here gets noon of its date. Add the merge time when adding a line.
+TIMES = {
+    "2026-12-08|person-cynyr.html": "09:53", "2026-12-08|story-newport-ship.html": "04:08", "2026-12-08|place-coleg-cymraeg-cenedlaethol.html": "03:43",
+    "2026-12-08|story-atlantic-sea-roads.html": "03:21", "2026-12-08|story-cymraeg-and-sanskrit.html": "03:21",
+    "2026-12-08|story-artorius-rex-discovered.html": "02:48", "2026-12-08|story-discovery-of-the-ark-of-the-covenant.html": "02:48",
+    "2026-12-08|story-hiring-fairs.html": "02:28", "2026-12-08|story-brecknock-agricultural-society.html": "02:28", "2026-12-08|event-the-llanidloes-rising.html": "02:28",
+}
 # Newest first, always: sort by date (a stable sort keeps the hand order within one day).
 NEWS.sort(key=lambda n: n[0], reverse=True)
 
@@ -2547,6 +2555,9 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-newport-ship.html": ['long-reads/newport-ship', 'long-reads/langstone-hoard', 'long-reads/chariot-burial', 'long-reads/caerau-hillfort'],
+    "place-coleg-cymraeg-cenedlaethol.html": ['places/university-of-south-wales', 'places/cardiff-metropolitan-university', 'places/wrexham-university',
+                                              'places/university-of-wales-trinity-saint-david', 'places/royal-welsh-college-of-music-and-drama', 'places/coleg-cymraeg-cenedlaethol'],
     "story-atlantic-sea-roads.html": ['long-reads/atlantic-sea-roads', 'long-reads/great-stone-tombs-of-wales'],
     "story-cymraeg-and-sanskrit.html": ['long-reads/cymraeg-and-sanskrit', 'long-reads/ynys-wen-white-island', 'long-reads/druids'],
     "place-castell-gwallter.html": ['places/castell-deudraeth', 'places/castell-du-sennybridge', 'places/castell-glas', 'places/castell-gronw', 'places/castell-gwallter', 'places/castell-llanddeiniolen', 'places/castell-llwyn-bedw', 'places/castell-meurig', 'places/castell-nant-y-garan', 'places/castell-nonni', 'places/castell-pencader', 'places/castell-pistog', 'places/castell-prysor', 'places/castell-y-blaidd', 'places/castle-nimble', 'places/cilwhybert-motte', 'places/cresswell-castle', 'places/crug-eryr-castle', 'places/cymer-castle', 'places/dale-castle', 'places/dinerth-castle'],

@@ -220,8 +220,9 @@
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
+  var missed = null;  // [words that matched nothing, words searched instead]
   function search(q) {
-    fixed = null;
+    fixed = null; missed = null;
     var words = plain(q).split(" ").filter(function (w, i, a) { return w && a.indexOf(w) === i; }); if (!words.length) return [];   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
     var swapped = [];
@@ -229,13 +230,19 @@
       if (hits(alts)) return alts.concat(unmutate(alts[0]).filter(function (u) { return tv[u]; }));  // "Fangor" also finds Bangor
       var w = alts[0], um = unmutate(w).filter(function (u) { return hits([u]); });
       if (um.length) { swapped.push(um[0]); return um; }
-      if (w.length < 4) return alts;
+      if (w.length < 4) { alts.dead = 1; return alts; }
       var max = w.length >= 6 ? 2 : 1, near = null, nd = max + 1;
       vocab.forEach(function (v) { var d = edits(w, v, max); if (d < nd) { nd = d; near = v; } });
       if (near) { swapped.push(near); return [near]; }
-      return alts;
+      alts.dead = 1; return alts;
     });
     if (swapped.length) fixed = swapped.join(", ");
+    /* a word that matches nothing at all is left out, and the results say so (outside recheck, 8 Dec 2026: "abcdefxyz castle") */
+    var live = groups.filter(function (a) { return !a.dead; });
+    if (live.length && live.length < groups.length) {
+      missed = [words.filter(function (w, i) { return groups[i].dead; }).join(" "), live.map(function (a) { return a[0]; }).join(" ")];
+      words = words.filter(function (w, i) { return !groups[i].dead; }); groups = live; q = words.join(" ");
+    }
     var typed = plain(q), meant = plain(groups.map(function (a, i) { return a[0] !== words[i] ? a[0] : a[1] || a[0]; }).join(" "));
     meant = meant.replace(/ (the|of) /g, " ");  // "Llewellyn the Great" means Llywelyn Fawr
     var phrases = [typed, meant], w0 = typed.split(" ")[0];
@@ -297,8 +304,8 @@
     if (!keep || q !== lastQ) SHOW = 40;
     lastQ = q;
     say(""); active(-1);
-    if (!q.trim()) { list.innerHTML = start(); return; }
-    if (!data) { list.innerHTML = '<div class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</div>"; return; }  // typed before the index arrived: load() renders again
+    if (!q.trim()) { list.innerHTML = start(); sync(); return; }
+    if (!data) { list.innerHTML = '<div class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</div>"; sync(); return; }  // typed before the index arrived: load() renders again
     var found = search(q), counts = FILT.map(function (f) { return found.filter(function (x) { return inF(x, f[0]); }).length; });
     if (kf && !counts[FILT.map(function (f) { return f[0]; }).indexOf(kf)]) kf = "";   // nothing of that kind for these words: show all
     var all = found.filter(function (x) { return inF(x, kf); }), top = kf ? [] : starters(all);
@@ -307,7 +314,8 @@
     var chips = found.length > 5 ? '<div class="sx-f" role="group" aria-label="' + T("Show only", "Dangos dim ond") + '">' + FILT.map(function (f, j) {
       return counts[j] || !f[0] ? '<button type="button" data-kf="' + f[0] + '" aria-pressed="' + (kf === f[0]) + '">' + T(f[1], f[2]) + '<span class="n">' + counts[j] + "</span></button>" : "";
     }).join("") + "</div>" : "";
-    list.innerHTML = chips + (fixed && r.length ? '<div class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></div>" : "") + (r.length ? '<ul id="sx-res" role="listbox" aria-label="' + T("Results", "Canlyniadau") + '">' + r.map(function (x, i) {
+    var miss = missed && r.length ? T("No match for “" + missed[0] + "”: showing results for “" + missed[1] + "”", "Dim canlyniad i “" + missed[0] + "”: yn dangos canlyniadau i “" + missed[1] + "”") : "";
+    list.innerHTML = chips + (miss ? '<div class="sx-empty sx-miss">' + esc(miss) + "</div>" : "") + (fixed && r.length ? '<div class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></div>" : "") + (r.length ? '<ul id="sx-res" role="listbox" aria-label="' + T("Results", "Canlyniadau") + '">' + r.map(function (x, i) {
       var h = "";
       if (top.length && i === 0) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("Start here", "Dechrau yma") + "</p></li>";
       if (top.length && i === top.length) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
@@ -322,8 +330,15 @@
       var at = SHOW; SHOW += 40; render(true);
       var nx = box.querySelector("#sx-o" + at); if (nx) { active(at); nx.focus(); }
     };
+    sync();
     if (r.length && !keep) active(0);
-    say(all.length ? T(all.length === 1 ? "1 result" : all.length + " results" + (left > 0 ? ", showing " + r.length : ""), all.length === 1 ? "1 canlyniad" : all.length + " canlyniad" + (left > 0 ? ", yn dangos " + r.length : "")) : T("Nothing found", "Dim byd wedi’i ganfod"));
+    say((miss ? miss + ". " : "") + (all.length ? T(all.length === 1 ? "1 result" : all.length + " results" + (left > 0 ? ", showing " + r.length : ""), all.length === 1 ? "1 canlyniad" : all.length + " canlyniad" + (left > 0 ? ", yn dangos " + r.length : "")) : T("Nothing found", "Dim byd wedi’i ganfod")));
+  }
+  /* The box says it is open, and points at the list, only while a list of results is there (outside recheck, 8 Dec 2026) */
+  function sync() {
+    var inp = box.querySelector("input"), on = !box.hidden && !!box.querySelector("#sx-res");
+    inp.setAttribute("aria-expanded", String(on));
+    if (on) inp.setAttribute("aria-controls", "sx-res"); else { inp.removeAttribute("aria-controls"); inp.removeAttribute("aria-activedescendant"); }
   }
   /* For screen readers: the input points at the highlighted result, and the number of results is read out. */
   function active(i) {
@@ -351,7 +366,7 @@
     if (!box) {
       box = document.createElement("div"); box.className = "sx"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
       box.innerHTML = '<div class="sx-panel"><div class="sx-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
-        '<input type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="sx-res"><button type="button" class="sx-close" aria-keyshortcuts="Escape"></button></div>' +
+        '<input type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false"><button type="button" class="sx-close" aria-keyshortcuts="Escape"></button></div>' +
         '<div class="sx-list" id="sx-list"></div><p class="sx-sr" role="status" aria-live="polite"></p></div>';
       document.body.appendChild(box);
       var inp = box.querySelector("input");
@@ -392,17 +407,18 @@
     box.hidden = false; document.body.style.overflow = "hidden"; inp.focus(); inp.select();
     /* the suggestions show straight away, before the search index has loaded (outside navigation review, Ifan 28 Nov 2026: the panel was empty at first) */
     if (!inp.value.trim()) box.querySelector(".sx-list").innerHTML = start();
+    sync();
     /* a failed load says what went wrong and offers to try again (site check, 26 Nov 2026): offline only when the browser is offline */
     (function tryLoad() {
       load().then(function () { render(); }, function () {
         var off = navigator.onLine === false, li = box.querySelector(".sx-list");
         li.innerHTML = '<div class="sx-empty">' + (off ? T("You seem to be offline, so search can’t load.", "Mae’n ymddangos eich bod all-lein, felly nid yw’r chwilio’n gallu llwytho.")
           : T("Search couldn’t load just now.", "Nid oedd y chwilio’n gallu llwytho ar hyn o bryd.")) + ' <button type="button" class="btn sx-retry">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>";
-        var b = li.querySelector(".sx-retry"); if (b) b.addEventListener("click", function () { li.innerHTML = ""; tryLoad(); });
+        sync(); var b = li.querySelector(".sx-retry"); if (b) b.addEventListener("click", function () { li.innerHTML = ""; sync(); tryLoad(); });
       });
     })();
   }
-  function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
+  function close() { if (!box || box.hidden) return; box.hidden = true; sync(); document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
   /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */
   window.HCsearch = {
     find: function (q) { return load().then(function () { return full; }).then(function () { return search(q); }); },
