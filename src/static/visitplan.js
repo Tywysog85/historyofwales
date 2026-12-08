@@ -374,13 +374,18 @@
     var ex = st.x.slice(), keep = {}, lo = s.first != null ? 1 : 0, route;
     pins.forEach(function (j) { keep[j] = 1; });
     if (s.first != null) keep[s.first] = 1;
-    for (var tries = 0; tries < 30; tries++) {
+    S.forEach(function (x, j) {   /* closed before the day could even reach it */
+      var h = hrs(x);
+      if (h && !keep[j] && Math.max(st.t + drive(s.ll, [x.lat, x.lon]), h[0]) > h[1]) ex.push(x.id);
+    });
+    for (var tries = 0; tries < 40; tries++) {
       route = fit(plan(s.ll, st.len, st.k, st.f, st.o, ex, s.first, pins, !st.nf), s.ll, st.t, st.len, lo);
-      var worst = null;
-      sim(route, s.ll, st.t, st.len).rows.forEach(function (r) { if (r.late && !keep[r.j] && (!worst || r.late > worst.late)) worst = r; });
+      var rows = sim(route, s.ll, st.t, st.len).rows, worst = null;
+      rows.forEach(function (r) { if (r.late && !keep[r.j] && (!worst || r.late > worst.late)) worst = r; });
       if (!worst) break;
       ex.push(S[worst.j].id);
     }
+    if (worst) route = route.filter(function (j) { return keep[j] || !rows.some(function (r) { return r.j === j && r.late; }); });   /* never show a stop it cannot reach in time */
     current = { route: route, start: s };
     try { history.replaceState(null, "", location.pathname + "?" + toQuery()); } catch (e) {}
     if (!route.length) {
