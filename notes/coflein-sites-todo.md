@@ -97,10 +97,10 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [x] Presaddfed burial chamber (Anglesey): burial chamber [Cadw] (/en/places/presaddfed-chambered-tomb, 7 Dec)
 - [x] Din Dryfol burial chamber (Anglesey): burial chamber [Cadw] (/en/places/din-dryfol-chambered-tomb, 7 Dec)
 - [x] Ty Newydd burial chamber (Anglesey): burial chamber [Cadw] (/en/places/ty-newydd-chambered-tomb, 7 Dec)
-- [ ] Caer Leb (Anglesey): enclosure [Cadw]
-- [ ] Castell Bryn Gwyn (Anglesey): henge [Cadw]
-- [ ] Ty Mawr and Tregwehelydd standing stones (Anglesey): standing stones [Cadw]
-- [ ] Pen-y-Wyrlod long barrow (Powys): long barrow [Cadw]
+- [x] Caer Leb (Anglesey): enclosure [Cadw] (/en/places/caer-leb-romano-british-farm, 8 Dec)
+- [x] Castell Bryn Gwyn (Anglesey): henge [Cadw] (/en/places/castell-bryngwyn-prehistoric-enclosure, 8 Dec)
+- [x] Ty Mawr and Tregwehelydd standing stones (Anglesey): standing stones [Cadw] (/en/places/ty-mawr-standing-stone, 8 Dec)
+- [~] Pen-y-Wyrlod long barrow (Powys): long barrow [Cadw] (8 Dec: no real photo on Commons; Coflein 92191 calls it Penywyrlod Long Cairn, Talgarth; needs a picture first)
 - [ ] Dyffryn (Gwernvale and Ty Isaf) Black Mountains tombs (Powys): chambered tombs
 - [ ] Bryn Cader Faner (Gwynedd): cairn circle
 - [ ] Maen Llia and Maen Madoc (Powys): standing stones
