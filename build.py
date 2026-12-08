@@ -715,11 +715,11 @@ def news_pages(d, link):
     return WN.GROUPS.get(f"{d}|{link}") or WN.batch_pages(f"{d}|{link}") or WN.GROUPS.get(link, [])
 
 
-def news_group(link, d=""):
-    """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
+def news_titles(link, d=""):
+    """[(page name, (English title, Welsh title))] for every page a grouped line of What’s new names."""
     names = [_old_name(a) for a in news_pages(d, link)]
     if not names:
-        return ""
+        return []
     if not _NEWS_TITLES:
         _NEWS_TITLES.update({x["u"]: (x["t"], x["c"]) for x in search_index()})
     def one(nm):
@@ -728,10 +728,18 @@ def news_group(link, d=""):
             raise SystemExit(f"src/whatsnew.py GROUPS: no page title found for {nm}")
         if nm.startswith("library-"):   # a Library part's search title carries its other-language name: "Bede on the Britons (Beda ...)"
             t = tuple(re.sub(r"\s*\([^()]*\)$", "", x) for x in t)
-        return f'<li><a href="{nm}">{bi(*t)}</a></li>'
-    k = len(names)
+        return nm, t
+    return [one(nm) for nm in names]
+
+
+def news_group(link, d=""):
+    """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
+    items = news_titles(link, d)
+    if not items:
+        return ""
+    k = len(items)
     return (f'<details class="n-group"><summary>{bi(f"The {k} pages in this update", f"Y {k} tudalen yn y diweddariad hwn")}</summary>'
-            f'<ul>{"".join(one(nm) for nm in names)}</ul></details>')
+            f'<ul>{"".join(f"<li><a href={chr(34)}{nm}{chr(34)}>{bi(*t)}</a></li>" for nm, t in items)}</ul></details>')
 
 
 def news_item(n, big=False):
@@ -794,10 +802,10 @@ def whatsnew_pages():
                  + (f'<a class="btn" href="{order[i + 1]}">{bi(_wn_part_name(order[i + 1]), _wn_part_name(order[i + 1], True))} →</a>' if i + 1 < len(order) else "") + "</div>")
         main = (hero("today", f'<a href="index.html">{SITE}</a> / <a href="whatsnew.html">{bi("What’s new", "Beth sy’n newydd")}</a>', "book", "What’s new", "Beth sy’n newydd",
                      f"New on the Site, {en}", f"Newydd ar y wefan, {cy}",
-                     f"The {len(parts[p])} updates to the site in the {en.lower()}: new pages, long reads, legends and games, newest first.",
+                     f"The {len(parts[p])} updates to the site in the {en[:1].lower() + en[1:]}: new pages, long reads, legends and games, newest first.",
                      f"Y {len(parts[p])} diweddariad i’r wefan yn {cy[:1].lower() + cy[1:]}: tudalennau, erthyglau, chwedlau a gemau newydd, y mwyaf newydd yn gyntaf.", art="senedd")
                 + section(f'<div class="news-page"><ul class="news-list big">{"".join(news_item(n, True) for n in parts[p])}</ul>{pager}{archive(p)}</div>', top=True))
-        out[p] = page(p, f"What’s new, {en} · History of Wales", f"Everything added to History of Wales in the {en.lower()}: new pages, long reads, legends, people and games.", main,
+        out[p] = page(p, f"What’s new, {en} · History of Wales", f"Everything added to History of Wales in the {en[:1].lower() + en[1:]}: new pages, long reads, legends, people and games.", main,
                       era="today", og_type="website", active="whatsnew.html")
     return out
 
@@ -824,7 +832,8 @@ def news_ids():
     for k in range(len(WN.NEWS) - 1, -1, -1):
         d, link = WN.NEWS[k][0], WN.NEWS[k][5]
         n = seen[(d, link)] = seen.get((d, link), 0) + 1
-        out[k] = (f"{d}-{link}" + ("" if n == 1 else f"-{n}"), f"{d}T12:{n - 1:02d}:00Z")
+        hm = WN.TIMES.get(f"{d}|{link}")   # when it went live, where known; else noon (outside recheck, 8 Dec 2026)
+        out[k] = (f"{d}-{link}" + ("" if n == 1 else f"-{n}"), f"{d}T{hm}:{n - 1:02d}Z" if hm else f"{d}T12:{n - 1:02d}:00Z")
     ids = [v[0] for v in out.values()]
     assert len(ids) == len(set(ids)), "two news lines would share a feed id"
     return out
@@ -847,7 +856,11 @@ def feed_xml(otd, cy=False):
     ids = news_ids()
     for k, (d, te, tc, se, sc, link) in enumerate(WN.NEWS):
         nid, when = ids[k]
-        entries.append((tc if cy else te, BASE_URL + pre + link, f"{BASE_URL}{pre}whatsnew.html#{nid}", when, f"<p>{xesc(sc if cy else se)}</p>"))
+        body = f"<p>{xesc(sc if cy else se)}</p>"
+        group = news_titles(link, d)   # a grouped line lists every page it brings, not just its main link (outside recheck, 8 Dec 2026)
+        if group:
+            body += "<ul>" + "".join(f'<li><a href="{xesc(BASE_URL + pre + nm)}">{xesc(t[1] if cy else t[0])}</a></li>' for nm, t in group) + "</ul>"
+        entries.append((tc if cy else te, BASE_URL + pre + link, f"{BASE_URL}{pre}whatsnew.html#{nid}", when, body))
     updated = max(x[3] for x in entries)
     name = "feed-cy.xml" if cy else "feed.xml"
     out = [f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{"cy" if cy else "en-GB"}">',
@@ -856,7 +869,7 @@ def feed_xml(otd, cy=False):
            f'<link href="{BASE_URL}{pre}"/>', f'<link rel="self" href="{BASE_URL}{name}"/>', f"<id>{BASE_URL}{pre}</id>", f"<updated>{updated}</updated>",
            f"<author><name>{'Hanes Cymru' if cy else 'History of Wales'}</name></author>", f"<icon>{BASE_URL}icon-192.png</icon>"]
     for t, link, i, when, body in entries:
-        out.append(f'<entry><title>{xesc(t)}</title><link href="{xesc(link)}"/><id>{xesc(i)}</id><updated>{when}</updated><content type="html">{xesc(body)}</content></entry>')
+        out.append(f'<entry><title>{xesc(t)}</title><link href="{xesc(link)}"/><id>{xesc(i)}</id><published>{when}</published><updated>{when}</updated><content type="html">{xesc(body)}</content></entry>')
     return "\n".join(out) + "\n</feed>\n"
 
 
