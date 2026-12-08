@@ -166,5 +166,6 @@ Short forms; full wording in the archive (see the pointer at the end).
 - **Google and Bing:** Search Console "Inspect any URL" > Request indexing (~10 a day, new top pages); IndexNow `api.indexnow.org/indexnow?url=<page>&key=<INDEXNOW_KEY>`; titles in the T dict of `src/seo_gsc.py` (curly ’); Cloudflare AI policy: Security > Settings > Bot traffic. "Crawled - not indexed" is Google's choice, not a fault.
 - **Grants:** Heritage Fund Wales enquiry by email (wales@heritagefund.org.uk); a community group needs a constitution, 3 unrelated officers, a group bank account; PAVO (01597 822191) helps. List: shared `grants.md`.
 - **Weekly discoveries check:** Mondays ~9 AM, museum.wales, Cadw news, nation.cymru, heritagedaily; blocked sites via the PC browser; log shared `discoveries/log.md`; Ifan approves first.
+- **Wikimedia 429 on photos:** after ~30 fetches in a day Commons refuses even upload.wikimedia.org for a while; wait 30–60 min and rerun `PHOTO_PAUSE=10 python3 tools/fetch_photos.py`. newportship.org and museum.wales collection records fetch fine from the cloud; ITV Wales and Cardiff University news give 403/503.
 
 Full wording of every entry: `notes/skills-archive.md`, found through `notes/skills-index.md` (newest sections at the end: 7 Dec evening lines 3290–3301, 7 Dec afternoon 3251–3286, 6 Dec 3188–3248).
