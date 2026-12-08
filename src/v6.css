@@ -57,7 +57,7 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 @media (max-width: 700px) { .journey-chip { display: none } }
 /* the narrowest phones, and bigger text on a phone (em, so a larger text setting counts): only the other language's
    button shows, so Menu always fits (outside review, 28 Nov 2026, item 4: Menu was cut off at 320 px) */
-@media (max-width: 25.5em) { .nav .lang a[aria-current="true"] { display: none !important } .nav .wrap { gap: .3rem } }
+@media (max-width: 25.5em) { .nav .lang a[aria-current="true"], .nav .lang button[aria-pressed="true"] { display: none !important } .nav .wrap { gap: .3rem } }
 @media (max-width: 21em) { .nav .wrap { padding-inline: 8px } .brand { font-size: .95rem } .menu-btn { padding: .6rem .6rem } }
 @media (max-width: 17.5em) { .nav .brand { font-size: .8rem } .nav .brand svg, .nav .brand img { width: 1rem; height: 1rem } }
 

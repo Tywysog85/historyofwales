@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Capital-letter addresses (8 Dec):** the 404 page's JS (`NOT_FOUND_JS` in build.py) now sends any address with capitals to its lowercase form; Cloudflare `_redirects` can't lowercase. Local 404 test: `/tmp`-style tiny http server that serves 404.html for missing paths, then Playwright.
 - **Evening stats sweep (8 Dec):** Bing CSV is cumulative, so `diff <(sort old) <(sort new) | grep '^>'` shows only new keywords; Cloudflare AI paths CSV: sum `requests` for HTML `/en/x/y` paths, drop ones already in `/mnt/project-files/ten-existing/*`, measure live with `live.py`; small castle pages skipped (short-castle rule).
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
