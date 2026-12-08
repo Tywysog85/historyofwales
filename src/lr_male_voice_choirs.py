@@ -145,7 +145,7 @@ P_EN = [
     "What has not changed is the spirit. The choirs were built by working people who taught themselves to read music in their chapel vestries, who sang after a shift underground, and who beat the best in Britain at the Crystal Palace and sang for a queen at Windsor. Every time a Welsh choir stands up to sing, it carries all of that with it.",
     "## Reading More",
     "The Dictionary of Welsh Biography has the lives of Caradog, Ieuan Gwyllt, Eleazar Roberts, Thomas Stephen, Gwyrosydd and John Hughes, free to read online. Gareth Williams’s Valleys of Song tells the whole story of music and society in Wales from 1840 to 1914. Treorchy Male Choir and the Morriston Orpheus Choir both tell their own histories on their websites, and Amgueddfa Cymru’s Collections Online has the picture of Caradog and the Côr Mawr.",
-    "For me, the Welsh male voice choir is the sound of the nation itself. It was made in chapel, taught by the sol-fa, tested in the eisteddfod, and carried out of the pits and the works by men who had every reason to be weary and chose to sing instead. When I hear a Welsh choir open ‘Calon Lân’, I hear the Côr Mawr at the Crystal Palace, Treorchy at Windsor and every chapel in every valley, and I know that the land of song is still singing.",
+    "The Welsh male voice choir is the sound of the nation itself. It was made in chapel, taught by the sol-fa, tested in the eisteddfod, and carried out of the pits and the works by men who had every reason to be weary and chose to sing instead. When I hear a Welsh choir open ‘Calon Lân’, I hear the Côr Mawr at the Crystal Palace, Treorchy at Windsor and every chapel in every valley, and I know that the land of song is still singing.",
 ]
 
 P_CY = [
@@ -198,7 +198,7 @@ P_CY = [
     "Yr hyn nad yw wedi newid yw’r ysbryd. Adeiladwyd y corau gan bobl gyffredin a ddysgodd eu hunain i ddarllen cerddoriaeth yn festrïoedd eu capeli, a ganai ar ôl shifft dan ddaear, ac a gurodd oreuon Prydain yn y Palas Grisial a chanu i frenhines yn Windsor. Bob tro y saif côr Cymreig i ganu, mae’n cario hynny i gyd gydag ef.",
     "## Darllen Rhagor",
     "Mae gan y Bywgraffiadur Cymreig hanes bywydau Caradog, Ieuan Gwyllt, Eleazar Roberts, Thomas Stephen, Gwyrosydd a John Hughes, i’w darllen am ddim ar-lein. Adrodda Valleys of Song Gareth Williams yr holl hanes am gerddoriaeth a chymdeithas yng Nghymru o 1840 hyd 1914. Mae Côr Meibion Treorci a Chôr Orffews Treforys ill dau yn adrodd eu hanes eu hunain ar eu gwefannau, ac mae gan Gasgliadau Ar-lein Amgueddfa Cymru y llun o Garadog a’r Côr Mawr.",
-    "I mi, y côr meibion Cymreig yw sain y genedl ei hun. Fe’i gwnaed yn y capel, fe’i dysgwyd gan y sol-ffa, fe’i profwyd yn yr eisteddfod, ac fe’i cariwyd allan o’r pyllau a’r gweithfeydd gan ddynion a chanddynt bob rheswm i fod yn flinedig ac a ddewisodd ganu yn lle hynny. Pan glywaf gôr Cymreig yn agor ‘Calon Lân’, clywaf y Côr Mawr yn y Palas Grisial, Treorci yn Windsor a phob capel ym mhob cwm, a gwn fod gwlad y gân yn dal i ganu.",
+    "Y côr meibion Cymreig yw sain y genedl ei hun. Fe’i gwnaed yn y capel, fe’i dysgwyd gan y sol-ffa, fe’i profwyd yn yr eisteddfod, ac fe’i cariwyd allan o’r pyllau a’r gweithfeydd gan ddynion a chanddynt bob rheswm i fod yn flinedig ac a ddewisodd ganu yn lle hynny. Pan glywaf gôr Cymreig yn agor ‘Calon Lân’, clywaf y Côr Mawr yn y Palas Grisial, Treorci yn Windsor a phob capel ym mhob cwm, a gwn fod gwlad y gân yn dal i ganu.",
 ]
 
 STORY = dict(id="male-voice-choirs", era="industrial", art="book", mins=10, figs={},

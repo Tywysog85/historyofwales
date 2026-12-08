@@ -225,7 +225,7 @@ LONG["mynydd-y-gaer"] = dict(
         "Put together, the evidence fits the story well. Caradog was in this country, at this time, leading these people, "
         "and the fort that bears his name stands in the middle of their land. What the evidence cannot yet do is prove that "
         "he stood on this hill rather than another, because Rome named no forts and the spade has not yet gone into Coedcae "
-        "Gaer. That is a question for the next dig, and I hope one day it will be asked.",
+        "Gaer. That is a question for the next dig.",
         "## Visiting Mynydd y Gaer",
         "Mynydd y Gaer is open common land, crossed by footpaths and the Ogwr Ridgeway, with wide views over the Vale of "
         "Glamorgan to the Bristol Channel. The fort of Coedcae Gaer is a scheduled monument on farmland at the end of its "
@@ -368,7 +368,7 @@ LONG["mynydd-y-gaer"] = dict(
         "O’u rhoi ynghyd, mae’r dystiolaeth yn gweddu’n dda i’r stori. Roedd Caradog yn y wlad hon, yr adeg hon, yn arwain "
         "y bobl hyn, ac mae’r gaer sy’n dwyn ei enw yn sefyll yng nghanol eu tir. Yr hyn na all y dystiolaeth ei wneud eto "
         "yw profi iddo sefyll ar y bryn hwn yn hytrach nag un arall, oherwydd nid enwodd Rhufain yr un gaer ac nid aeth y "
-        "rhaw i Goedcae Gaer eto. Cwestiwn i’r cloddiad nesaf yw hwnnw, a gobeithiaf y gofynnir ef ryw ddydd.",
+        "rhaw i Goedcae Gaer eto. Cwestiwn i’r cloddiad nesaf yw hwnnw.",
         "## Ymweld â Mynydd y Gaer",
         "Tir comin agored yw Mynydd y Gaer, a llwybrau troed a Chefnffordd Ogwr yn ei groesi, gyda golygfeydd eang dros "
         "Fro Morgannwg i Fôr Hafren. Heneb gofrestredig ar dir fferm ym mhen ei sbardun yw caer Coedcae Gaer, felly cadwch at "

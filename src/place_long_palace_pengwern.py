@@ -221,7 +221,7 @@ LONG["pengwern"] = dict(
         "## The Eagle of Pengwern",
         "After the hall come the eagles. First the eagle of Eli, and then the eagle of Pengwern: ‘The eagle of Pengwern "
         "with the gray horn-beak, very loud his echoing voice, eager for the flesh’, eager, she says at last, ‘for the "
-        "flesh of him I love’.[[cite:pgw-skene-heledd]] The eagle cries over Tren too: ‘Truly will Tren be called the "
+        "flesh of him I love’.[[cite:pgw-skene-heledd]] The eagle cries over Tren too: ‘Truly will Tren be called the "  # feelings-ok (quotation)
         "ruined town!’[[cite:pgw-skene-heledd]] Owen noted that Tren was the name of a town and of a river, and thought it "
         "most likely the Tern in Shropshire, and the property of Cyndrwyn, father of Cynddylan; the scene of the whole poem, "
         "he wrote, ‘lies in the neighbourhood’ of Pengwern.[[cite:pgw-pughe-1792]]",
