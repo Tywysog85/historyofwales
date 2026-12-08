@@ -964,7 +964,7 @@ ADD["event:The Annals of Wales"] = dict(
         "## The Battle That Is Not There",
         "A missing entry helps to date the work. Egerton Phillimore, who printed the oldest text in 1888, noticed that the "
         "years are written out as far as 977, but that the last event is the death of Rhodri ab Hywel Dda in 954. The battle "
-        "of Llanrwst, fought in 955 between the sons of Idwal and the sons of Hywel Dda, is left out by an annalist who seems to "
+        "of Llanrwst, fought in 954 between the sons of Idwal and the sons of Hywel Dda, is left out by an annalist who seems to "
         "have taken the side of Hywel’s family, and that silence, Phillimore argued, shows that the Annals were finished in 954 "
         "or 955. He printed the Annals and the pedigrees together because both are found only in this one manuscript, both "
         "were made at the same time and very probably by the same person, and both deal with the same people and "
@@ -994,7 +994,7 @@ ADD["event:The Annals of Wales"] = dict(
         "## Y frwydr nad yw yno",
         "Mae cofnod coll yn helpu i ddyddio’r gwaith. Sylwodd Egerton Phillimore, a argraffodd y testun hynaf yn 1888, fod y "
         "blynyddoedd wedi’u hysgrifennu cyn belled â 977, ond mai’r digwyddiad olaf yw marw Rhodri ab Hywel Dda yn 954. Gadewir "
-        "brwydr Llanrwst, a ymladdwyd yn 955 rhwng meibion Idwal a meibion Hywel Dda, allan gan groniclydd sy’n ymddangos fel pe bai "
+        "brwydr Llanrwst, a ymladdwyd yn 954 rhwng meibion Idwal a meibion Hywel Dda, allan gan groniclydd sy’n ymddangos fel pe bai "
         "o blaid teulu Hywel, a dengys y tawelwch hwnnw, dadleuai Phillimore, i’r Annales gael eu gorffen yn 954 neu 955. Argraffodd "
         "yr Annales a’r achau gyda’i gilydd am mai yn yr un llawysgrif hon yn unig y ceir y ddau, am iddynt gael eu llunio yr un "
         "pryd a chan yr un person yn ôl pob tebyg, ac am fod y ddau’n ymdrin â’r un bobl a’r un digwyddiadau.[[cite:td2711c-phil-make]]",

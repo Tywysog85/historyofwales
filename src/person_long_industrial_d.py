@@ -24,7 +24,7 @@ CITES["pi-deh-wiki"] = wp("David E. Hughes", "David_E._Hughes",
 LONG["david-edward-hughes"] = dict(
     en=[
         "David Edward Hughes, whose father came from Bala, was a professor of music and one of the great inventors of his age. His printing telegraph carried the messages of Europe, his microphone of 1878 caused a sensation, and in 1879 he sent and caught signals through the air along a London street, years before Heinrich Hertz proved that such waves existed.[[cite:pi-deh-dwb,g48-fahie-hughes]]",
-        "|| Born | 1829–1831, London or Corwen; family from Bala",
+        "|| Born | 18 June 1829, London or Corwen; family from Bala",
         "|| Early fame | Harpist and professor of music in Kentucky",
         "|| Inventions | Printing telegraph (1855); the microphone (1878)",
         "|| Radio | Sent and received radio waves in London, 1879",
@@ -48,7 +48,7 @@ LONG["david-edward-hughes"] = dict(
     ],
     cy=[
         "Roedd David Edward Hughes, yr oedd ei dad yn hanu o’r Bala, yn athro cerdd ac yn un o ddyfeiswyr mawr ei oes. Cariai ei delegraff argraffu negeseuon Ewrop, achosodd ei feicroffon yn 1878 gyffro mawr, ac yn 1879 anfonodd a daliodd signalau drwy’r awyr ar hyd stryd yn Llundain, flynyddoedd cyn i Heinrich Hertz brofi bod y fath donnau’n bod.[[cite:pi-deh-dwb,g48-fahie-hughes]]",
-        "|| Ganed | 1829–1831, Llundain neu Gorwen; teulu o’r Bala",
+        "|| Ganed | 18 Mehefin 1829, Llundain neu Gorwen; teulu o’r Bala",
         "|| Enwogrwydd cynnar | Telynor ac athro cerddoriaeth yn Kentucky",
         "|| Dyfeisiadau | Telegraff argraffu (1855); y meicroffon (1878)",
         "|| Radio | Anfon a derbyn tonnau radio yn Llundain, 1879",
