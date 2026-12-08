@@ -1430,7 +1430,7 @@ _c("f16c-newsmakers-macdonald", ("Newsmakers", "Newsmakers"), "Macdonald, Julien
     "Bond’; ym mis Mawrth 2001 fe’i henwyd yn gyfarwyddwr artistig merched Givenchy Haute Couture, ar ôl Galliano a McQueen; "
     "ymddeolodd Hubert de Givenchy yn 1995, ac Audrey Hepburn oedd ei awen; gofynnwyd iddo wneud y tŷ yn ‘sexy and fun’; "
     "gwerthodd ei gasgliad parod-i’w-wisgo cyntaf yn dda; Barbie i Mattel; dychwelodd at ei label ei hun yn 2004; ‘I’m not "
-    "bruised by the experience, and I am glad I did it.’"),
+    "bruised by the experience, and I am glad I did it.’"),  # feelings-ok (quotation)
    "https://www.encyclopedia.com/books/culture-magazines/macdonald-julien")
 _c("f16c-hello-macdonald", ("HELLO!", "HELLO!"), "Julien Macdonald – Biography",
    ("HELLO! magazine profiles", "Proffiliau cylchgrawn HELLO!"),
@@ -1473,7 +1473,7 @@ ADD["person:julien-macdonald"] = dict(
         "Julien, and he was barely thirty when he took the post, with a mission to make the house ‘sexy and fun’.[[cite:f16c-newsmakers-macdonald]]",
         "His first ready-to-wear collection for Givenchy did well and sold well, and all the while he went on producing his "
         "own line in London, to which he returned full-time when his years in Paris ended in 2004. He also made a "
-        "limited-edition Barbie for Mattel. Looking back, he had no regrets. ‘I’m not bruised by the experience, and I am glad "
+        "limited-edition Barbie for Mattel. Looking back, he had no regrets. ‘I’m not bruised by the experience, and I am glad "  # feelings-ok (quotation)
         "I did it,’ he said.[[cite:f16c-newsmakers-macdonald]]",
         "## On Television",
         "Television brought his eye for fashion into homes across Britain. He joined Sky One’s Project Catwalk as a fashion "
@@ -1513,7 +1513,7 @@ ADD["person:julien-macdonald"] = dict(
         "Gwnaeth ei gasgliad parod-i’w-wisgo cyntaf i Givenchy yn dda a gwerthu’n dda, a thrwy’r amser daliodd ati i gynhyrchu "
         "ei linell ei hun yn Llundain, a dychwelodd ati’n llawn amser pan ddaeth ei flynyddoedd ym Mharis i ben yn 2004. Gwnaeth "
         "Barbie argraffiad cyfyngedig i Mattel hefyd. Wrth edrych yn ôl, nid oedd ganddo ddim i’w ddifaru. ‘I’m not bruised by "
-        "the experience, and I am glad I did it,’ meddai.[[cite:f16c-newsmakers-macdonald]]",
+        "the experience, and I am glad I did it,’ meddai.[[cite:f16c-newsmakers-macdonald]]",  # feelings-ok (quotation)
         "## Ar y teledu",
         "Daeth y teledu â’i lygad am ffasiwn i gartrefi ledled Prydain. Ymunodd â Project Catwalk ar Sky One fel arbenigwr "
         "ffasiwn yn 2006 ac roedd yn feirniad ar Britain’s Next Top Model yn 2010, cyn mynd ar y llawr dawnsio ei hun ar "

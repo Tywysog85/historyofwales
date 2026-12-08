@@ -127,7 +127,7 @@ P_EN = [
     "It had been won, above all, by the workers of Wales themselves: by the men who left the tommy shops for pits that paid in cash, by the women who kept house on shop-notes and still kept their homes clean, by the colliers who spoke out plainly and signed their names, and by the members of sick clubs, chapels and institutes who taught one another that a working man’s wages were his own.",
     "## Reading More",
     "The Welsh letters of ‘Labour and the Poor’ are reprinted in Labour and the Poor, Volume VIII: Wales (2019); the letter on truck is Letter X, and the visit to Abercarn is Letter XI. The page on Merthyr and Dowlais in 1849 follows the same correspondent through the iron town itself, and the pages on the Merthyr Rising, iron and tinplate, and coal tell more of the valleys in which these men worked.[[cite:bk-truck-system-intro]]",
-    "For me, the voices in this letter are the finest thing in it: colliers who had every reason to be bitter, speaking calmly and exactly about what was done to them, and a man at Abercarn who learned to read at thirty-two and could say, with the whole valley’s experience behind him, ‘There is a happy change now.’",
+    "The voices in this letter are the finest thing in it: colliers who had every reason to be bitter, speaking calmly and exactly about what was done to them, and a man at Abercarn who learned to read at thirty-two and could say, with the whole valley’s experience behind him, ‘There is a happy change now.’",
 ]
 
 P_CY = [
@@ -178,7 +178,7 @@ P_CY = [
     "Fe’i henillwyd, yn anad dim, gan weithwyr Cymru eu hunain: gan y dynion a adawodd y siopau tomi am byllau a dalai mewn arian, gan y menywod a gadwai dŷ ar nodiadau siop a dal i gadw eu cartrefi’n lân, gan y glowyr a lefarodd yn blaen a llofnodi eu henwau, a chan aelodau’r clybiau claf, y capeli a’r sefydliadau a ddysgodd i’w gilydd mai eiddo’r gweithiwr ei hun oedd ei gyflog.",
     "## Darllen Rhagor",
     "Mae llythyrau Cymreig ‘Labour and the Poor’ wedi’u hailargraffu yn Labour and the Poor, Volume VIII: Wales (2019); Llythyr X yw’r llythyr ar y tryc, a Llythyr XI yw’r ymweliad ag Abercarn. Mae’r dudalen ar Ferthyr a Dowlais yn 1849 yn dilyn yr un gohebydd drwy’r dref haearn ei hun, ac mae’r tudalennau ar Wrthryfel Merthyr, haearn a thunplat, a glo yn dweud mwy am y cymoedd lle gweithiai’r dynion hyn.[[cite:bk-truck-system-intro]]",
-    "I mi, y lleisiau yn y llythyr hwn yw’r peth gorau ynddo: glowyr a chanddynt bob rheswm i fod yn chwerw yn siarad yn bwyllog ac yn fanwl am yr hyn a wnaed iddynt, a dyn yn Abercarn a ddysgodd ddarllen yn ddeuddeg ar hugain oed ac a allai ddweud, gyda phrofiad y cwm cyfan y tu ôl iddo, fod newid hapus yn awr.",
+    "Y lleisiau yn y llythyr hwn yw’r peth gorau ynddo: glowyr a chanddynt bob rheswm i fod yn chwerw yn siarad yn bwyllog ac yn fanwl am yr hyn a wnaed iddynt, a dyn yn Abercarn a ddysgodd ddarllen yn ddeuddeg ar hugain oed ac a allai ddweud, gyda phrofiad y cwm cyfan y tu ôl iddo, fod newid hapus yn awr.",
 ]
 
 STORY = dict(id="truck-system", era="industrial", art="book", mins=13, figs={},

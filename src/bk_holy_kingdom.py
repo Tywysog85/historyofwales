@@ -113,7 +113,7 @@ P_EN = [
     "Above all, it is a proud book. It tells the people of Glamorgan and Gwent that their valleys and their Vale hold the graves and the courts of kings, and that the churches in their villages are older than anyone told them. Whatever one makes of each step, the authors ask the reader to go and look, and every place in the book can still be visited.",
     "## Reading More",
     "The Holy Kingdom is still easy to find second-hand in the Corgi paperback, and a copy can be borrowed on the Internet Archive. On this site, the long read on Wilson and Blackett tells their story, the long reads on the two King Arthurs and on Arthur II set out their case for Athrwys, and the pages of this series take up the chapters one by one, each with the old sources quoted beside it.",
-    "For me, The Holy Kingdom is a book about looking at home. Its authors did not go to Somerset or Cornwall to find Arthur; they went to Llandaff, to Margam, to Llantwit Major and up the lanes above Bridgend, and asked the people of Wales to see what had been in front of them all along.",
+    "The Holy Kingdom is a book about looking at home. Its authors did not go to Somerset or Cornwall to find Arthur; they went to Llandaff, to Margam, to Llantwit Major and up the lanes above Bridgend, and asked the people of Wales to see what had been in front of them all along.",
 ]
 
 P_CY = [
@@ -160,7 +160,7 @@ P_CY = [
     "Yn anad dim, llyfr balch ydyw. Mae’n dweud wrth bobl Morgannwg a Gwent fod eu cymoedd a’u Bro yn dal beddau a llysoedd brenhinoedd, a bod yr eglwysi yn eu pentrefi’n hŷn nag y dywedodd neb wrthynt. Beth bynnag a wna rhywun o bob cam, mae’r awduron yn gofyn i’r darllenydd fynd i edrych, a gellir ymweld â phob man yn y llyfr hyd heddiw.",
     "## Darllen Pellach",
     "Mae The Holy Kingdom yn hawdd ei gael ail-law o hyd yn y clawr meddal Corgi, a gellir benthyca copi ar yr Internet Archive. Ar y wefan hon, mae’r ysgrif hir ar Wilson a Blackett yn adrodd eu stori, mae’r ysgrifau hir ar y ddau Frenin Arthur ac ar Arthur II yn gosod allan eu hachos dros Athrwys, ac mae tudalennau’r gyfres hon yn codi’r penodau fesul un, pob un â’r hen ffynonellau wedi’u dyfynnu wrth ei ochr.",
-    "I mi, llyfr am edrych gartref yw The Holy Kingdom. Nid aeth ei awduron i Wlad yr Haf na Chernyw i gael Arthur; aethant i Landaf, i Fargam, i Lanilltud Fawr ac i fyny’r lonydd uwchben Pen-y-bont ar Ogwr, a gofyn i bobl Cymru weld yr hyn a fu o’u blaen ar hyd yr amser.",
+    "Llyfr am edrych gartref yw The Holy Kingdom. Nid aeth ei awduron i Wlad yr Haf na Chernyw i gael Arthur; aethant i Landaf, i Fargam, i Lanilltud Fawr ac i fyny’r lonydd uwchben Pen-y-bont ar Ogwr, a gofyn i bobl Cymru weld yr hyn a fu o’u blaen ar hyd yr amser.",
 ]
 
 TITLE = "The Holy Kingdom (1998): Arthur and the Kings of Glamorgan"
