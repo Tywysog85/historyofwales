@@ -650,3 +650,6 @@ PERSON_PHOTOS_MORE['talhaiarn'] = ('Portrait of Talhaiarn (4674491).jpg', 'Talha
 PERSON_PHOTOS_MORE['allen-raine'] = ('Allen Raine (1836–1908).png', 'Allen Raine, novelist of Cardiganshire', 'Allen Raine, nofelydd Sir Aberteifi', 'Bassano (from The Bookman, April 1908), Public domain')
 PERSON_PHOTOS_MORE['abraham-matthews'] = ('Abraham Matthews (ca.1870).jpg', 'Abraham Matthews, minister of Welsh Patagonia, about 1870', 'Abraham Matthews, esgob y Wladfa, tua 1870', 'Unknown, Public domain')
 PERSON_PHOTOS_MORE['david-jones-madagascar'] = ('Portrait of Revd. David Jones, Missionary (Madagascar) (4671527).jpg', 'David Jones, missionary to Madagascar', 'David Jones, cenhadwr i Fadagascar', 'Henry Richard Cook, Public domain')
+PERSON_PHOTOS_MORE['arthur-machen'] = ('Machen, newspaper picture (1895).jpg', 'Arthur Machen in a newspaper picture of 1895', 'Arthur Machen mewn llun papur newydd o 1895', 'Roberts Brothers (publisher), 1895, Public domain')
+PERSON_PHOTOS_MORE['caradoc-evans'] = ('Caradoc Evans.jpg', 'Caradoc Evans, writer of My People, in the 1920s', 'Caradoc Evans, awdur My People, yn y 1920au', 'Unknown photographer, 1920s, Public domain')
+PERSON_PHOTOS_MORE['edward-thomas'] = ('Edward Thomas.jpg', 'The poet Edward Thomas, about 1905', 'Y bardd Edward Thomas, tua 1905', 'Unknown photographer (Hutton/Stringer Archive), c. 1905, Public domain')
