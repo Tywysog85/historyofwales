@@ -178,8 +178,8 @@ ADD["town:town-llanidloes"] = dict(
         "Llandinam, the Top Sawyer, built the first section of the Llanidloes and Newtown railway in 1855, and the line was "
         "opened in 1859. In 1871 he built the Van railway, from Caersws to the Van mines, the line that carried the lead of the "
         "hills.[[cite:f20c-dwb-davies1818]]",
-        "So flannel, lead and the railway made the Llanidloes that Lewis knew: a market town of two broad streets crossing almost "
-        "at right angles, with its old timber market hall standing in the centre, the first town on the Severn.[[cite:f20c-lewis-llanidloes]]",
+        "Flannel and lead shaped the market town Lewis described in 1849, with two broad streets crossing near the timber "
+        "market hall, the first town on the Severn. The railway reached Llanidloes a decade later, in 1859.[[cite:f20c-lewis-llanidloes,f20c-dwb-davies1818]]",
     ],
     cy=[
         "## Tref y wlanen",
@@ -217,8 +217,8 @@ ADD["town:town-llanidloes"] = dict(
         "Cyn hir cysylltodd y rheilffordd y dref â’r byd ehangach, a dyn o’r un dyffryn a’i hadeiladodd. Adeiladodd David Davies, "
         "Llandinam, y Top Sawyer, ran gyntaf rheilffordd Llanidloes a’r Drenewydd yn 1855, ac agorwyd y lein yn 1859. Yn 1871 "
         "adeiladodd reilffordd y Fan, o Gaersŵs i weithfeydd y Fan, y lein a gariai blwm y bryniau.[[cite:f20c-dwb-davies1818]]",
-        "Felly gwnaeth y wlanen, y plwm a’r rheilffordd y Llanidloes a adwaenai Lewis: tref farchnad o ddwy stryd lydan yn "
-        "croesi bron ar ongl sgwâr, a’i hen neuadd farchnad bren yn sefyll yn y canol, y dref gyntaf ar Hafren.[[cite:f20c-lewis-llanidloes]]",
+        "Y wlanen a’r plwm a luniodd y dref farchnad a ddisgrifiodd Lewis yn 1849, gyda dwy stryd lydan yn croesi ger y neuadd "
+        "farchnad bren, y dref gyntaf ar Hafren. Cyrhaeddodd y rheilffordd Lanidloes ddegawd yn ddiweddarach, yn 1859.[[cite:f20c-lewis-llanidloes,f20c-dwb-davies1818]]",
     ],
 )
 

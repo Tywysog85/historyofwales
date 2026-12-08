@@ -2,6 +2,11 @@
 from person_long_common import wp, src  # noqa: F401
 
 CITES = {}
+CITES["rv7-cadw-bodelwyddan"] = src("Cadw", "Cadw", "Bodelwyddan Castle, listed building record 1383",
+    "Cadw, Welsh Government", "Cadw, Llywodraeth Cymru",
+    "The house was remodelled in castellated style for Sir John Hay Williams by Hansom and Welch, c.1830–42.",
+    "Ailwampiwyd y tŷ ar ddull castell i Syr John Hay Williams gan Hansom a Welch, tua 1830–42.",
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1383&lang=en")
 LONG = {}
 
 # ---------- Ynys Môn ----------
@@ -158,7 +163,7 @@ LONG["town-y-felinheli"] = dict(rich=True, en=[
     "The mill that gave the village its name stood at the mouth of the Afon Heilyn, where the ebb and flow of the tide turned its wheel; a writer of the early twentieth century explained the old name, Velinheli, as ‘saltwater mill’. The last mill here was built in 1633, and nothing of it remains but a plaque, now kept at the Plas Dinorwic hotel.[[cite:g25-coflein-felinheli,t10t4b-stj-dinorwic,t10t4b-felinheli-walks]]",
     "People lived on this shore long before the slate came. Bodandreg was the name of a medieval township that stood here, first mentioned in 1296, its land divided into holdings belonging to Cadell ap Llywarch, Madog ap Llywarch and Iorwerth ap Llywarch, probably brothers, and three others. Their homes were all of wood, so nothing of them survives; nearby Aberpwll, too, goes back to the Middle Ages and grew up to serve the first mill on the Heilyn.[[cite:t10t4b-felinheli-walks]]",
     "## Llanfair-is-gaer",
-    "Y Felinheli grew up in the old parish of Llanfair-is-gaer, St Mary’s below the fort, named for its church and for its place beneath an ancient stronghold. In 1849 the parish had 549 people, on the Menai and on the road from Bangor to Caernarfon. Tradition held that the Romans under Agricola forded the Menai from this shore to Llanidan on their march to take Anglesey, and the remains of a Roman camp and road could still be traced. The little church stands in a beautiful, quiet spot on the bank of the Menai; a Church day school opened in 1845, and the Calvinistic Methodists had their chapel.[[cite:t3d-lewis-llanfairisgaer]]",
+    "Y Felinheli grew up in the old parish of Llanfair-is-gaer, St Mary’s below the fort, named for its church and for its place beneath an ancient stronghold. The parish lay beside the Menai Strait, on the road from Bangor to Caernarfon, and in 1849 it had 549 residents. Tradition held that the Romans under Agricola forded the Menai from this shore to Llanidan on their march to take Anglesey, and the remains of a Roman camp and road could still be traced. The little church stands in a beautiful, quiet spot on the bank of the Menai; a Church day school opened in 1845, and the Calvinistic Methodists had their chapel.[[cite:t3d-lewis-llanfairisgaer]]",
     "## The victory at Moel-y-don",
     "This shore saw the greatest Welsh victory of the last war of the princes. In the autumn of 1282 an English army that had taken Anglesey built a bridge of boats across the Menai, to strike at the heart of Gwynedd from behind. On 6 November Luke de Tany led his men across it onto the mainland shore, and there the tide turned behind them. The men of Llywelyn ap Gruffudd fell on them: some were killed where they stood, and many drowned trying to get back to the boats. It was the greatest blow the English suffered in the whole war of 1282, and it has always carried the name of Moel-y-don, though some now think the bridge stood a little further north.[[cite:t5-coflein-moelydon-battle]]",
     "The victory on the Menai shore did not end the war. Five weeks later Llywelyn ap Gruffudd went south to rally the men of the middle march, and on 11 December he was killed near Builth.[[cite:t5-dwb-llywelyn2]] But the men who fought on this shore had won the greatest Welsh victory of that last war, and the name of Moel-y-don, across the water from Y Felinheli, is remembered for it still.[[cite:t5-coflein-moelydon-battle]]",
@@ -203,7 +208,7 @@ LONG["town-y-felinheli"] = dict(rich=True, en=[
     "Safai’r felin a roddodd ei henw i’r pentref wrth geg afon Heilyn, lle trôi trai a llanw’r môr ei holwyn; esboniodd awdur o ddechrau’r ugeinfed ganrif yr hen enw, Velinheli, fel ‘melin dŵr hallt’. Codwyd y felin olaf yma yn 1633, ac nid oes dim ohoni ar ôl ond plac, a gedwir bellach yng ngwesty Plas Dinorwic.[[cite:g25-coflein-felinheli,t10t4b-stj-dinorwic,t10t4b-felinheli-walks]]",
     "Roedd pobl yn byw ar y lan hon ymhell cyn i’r llechi ddod. Bodandreg oedd enw trefgordd ganoloesol a safai yma, a grybwyllir gyntaf yn 1296, a’i thir wedi’i rannu’n afaelion yn perthyn i Gadell ap Llywarch, Madog ap Llywarch ac Iorwerth ap Llywarch, brodyr mae’n debyg, a thri arall. O bren yr oedd eu cartrefi i gyd, felly nid oes dim ohonynt wedi goroesi; mae Aberpwll gerllaw hefyd yn mynd yn ôl i’r Oesoedd Canol a thyfodd i wasanaethu’r felin gyntaf ar afon Heilyn.[[cite:t10t4b-felinheli-walks]]",
     "## Llanfair-is-gaer",
-    "Tyfodd y Felinheli yn hen blwyf Llanfair-is-gaer, a enwyd ar ôl ei eglwys ac am ei fod islaw hen gadarnle. Yn 1849 roedd gan y plwyf 549 o bobl, ar lan y Fenai ac ar y ffordd o Fangor i Gaernarfon. Yn ôl traddodiad rhydiodd y Rhufeiniaid dan Agricola y Fenai o’r lan hon i Lanidan ar eu ffordd i gipio Môn, a gellid olrhain olion gwersyll a ffordd Rufeinig o hyd. Saif yr eglwys fach mewn llecyn hardd a thawel ar lan y Fenai; agorodd ysgol ddyddiol Eglwys yn 1845, ac roedd gan y Methodistiaid Calfinaidd eu capel.[[cite:t3d-lewis-llanfairisgaer]]",
+    "Tyfodd y Felinheli yn hen blwyf Llanfair-is-gaer, a enwyd ar ôl ei eglwys ac am ei fod islaw hen gadarnle. Gorweddai’r plwyf ar lan y Fenai, ar y ffordd o Fangor i Gaernarfon, ac yn 1849 roedd ganddo 549 o drigolion. Yn ôl traddodiad rhydiodd y Rhufeiniaid dan Agricola y Fenai o’r lan hon i Lanidan ar eu ffordd i gipio Môn, a gellid olrhain olion gwersyll a ffordd Rufeinig o hyd. Saif yr eglwys fach mewn llecyn hardd a thawel ar lan y Fenai; agorodd ysgol ddyddiol Eglwys yn 1845, ac roedd gan y Methodistiaid Calfinaidd eu capel.[[cite:t3d-lewis-llanfairisgaer]]",
     "## Y fuddugoliaeth ym Moel-y-don",
     "Gwelodd y lan hon fuddugoliaeth Gymreig fwyaf rhyfel olaf y tywysogion. Yn hydref 1282 cododd byddin Seisnig a oedd wedi cipio Môn bont o gychod ar draws y Fenai, i daro calon Gwynedd o’r tu ôl. Ar 6 Tachwedd arweiniodd Luke de Tany ei wŷr drosti i lan y tir mawr, ac yno trodd y llanw y tu ôl iddynt. Ymosododd gwŷr Llywelyn ap Gruffudd arnynt: lladdwyd rhai lle safent, a boddodd llawer wrth geisio mynd yn ôl at y cychod. Dyma’r ergyd fwyaf a gafodd y Saeson yn holl ryfel 1282, ac mae wedi dwyn enw Moel-y-don erioed, er bod rhai bellach yn credu bod y bont ychydig ymhellach i’r gogledd.[[cite:t5-coflein-moelydon-battle]]",
     "Ni ddaeth y fuddugoliaeth ar lan y Fenai â’r rhyfel i ben. Bum wythnos yn ddiweddarach aeth Llywelyn ap Gruffudd tua’r de i gynnull gwŷr y canolbarth, ac ar 11 Rhagfyr fe’i lladdwyd ger Llanfair-ym-Muallt.[[cite:t5-dwb-llywelyn2]] Ond roedd y dynion a ymladdodd ar y lan hon wedi ennill buddugoliaeth Gymreig fwyaf y rhyfel olaf hwnnw, ac fe gofir enw Moel-y-don, dros y dŵr o’r Felinheli, amdani o hyd.[[cite:t5-coflein-moelydon-battle]]",
@@ -269,9 +274,9 @@ LONG["town-talysarn"] = dict(rich=True, en=[
     "|| Beam engine | 1904[[cite:g25-lb-dorotheaengine]]",
     "|| Welsh speakers in 2021 | 69.8%[[cite:g25-gwynedd-census2021]]",
     "## Dorothea",
-    "The Dorothea quarry was opened in 1829 by William Turner and John Morgan, and from 1853 the Williams family owned it until it closed in 1970. Smaller quarries grew together into the giant pit, now flooded, that is seen today, and in 2020 it became part of the Slate Landscape of Northwest Wales World Heritage Site.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
+    "The Dorothea quarry was opened in 1829 by William Turner and John Morgan, and from 1853 the Williams family owned it until it closed in 1970. Smaller quarries grew together into the giant pit, now flooded, that is seen today, and in 2021 it became part of the Slate Landscape of Northwest Wales World Heritage Site.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
     "## The Cornish engine",
-    "Its Cornish beam engine, made by Holman Brothers of Camborne and put in in 1904, lifted wagons from the pits and pumped the workings through a shaft about 140 metres deep. It is the youngest Cornish engine left in Britain, and its engine house, listed Grade II*, is the only one in the slate industry of Gwynedd with its beam engine still in place.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
+    "Its Cornish beam engine, made by Holman Brothers of Camborne and installed in 1904, lifted wagons from the pits and pumped the workings through a shaft about 140 metres deep. It is the youngest Cornish engine left in Britain, and its engine house, listed Grade II*, is the only one in the slate industry of Gwynedd with its beam engine still in place.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
     "## John Jones, Talysarn",
     "The Calvinistic Methodist John Jones (1796–1857) came to work in the quarry at Tal-y-sarn in 1823, married Fanny Edwards, and in 1824 left the quarry for her shop; in 1850–2 he and others bought the Dorothea quarry. One of the most powerful preachers ever known in Wales, he is remembered as John Jones, Tal-y-sarn.[[cite:g25-dwb-johnjones]]",
     "## R. Williams Parry",
@@ -282,7 +287,7 @@ LONG["town-talysarn"] = dict(rich=True, en=[
     "|| Peiriant trawst | 1904[[cite:g25-lb-dorotheaengine]]",
     "|| Siaradwyr Cymraeg yn 2021 | 69.8%[[cite:g25-gwynedd-census2021]]",
     "## Dorothea",
-    "Agorwyd chwarel Dorothea yn 1829 gan William Turner a John Morgan, ac o 1853 bu’n eiddo i deulu Williams nes iddi gau yn 1970. Tyfodd chwareli llai yn un twll anferth, dan ddŵr heddiw, ac yn 2020 daeth yn rhan o Safle Treftadaeth y Byd Tirwedd Llechi Gogledd-orllewin Cymru.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
+    "Agorwyd chwarel Dorothea yn 1829 gan William Turner a John Morgan, ac o 1853 bu’n eiddo i deulu Williams nes iddi gau yn 1970. Tyfodd chwareli llai yn un twll anferth, dan ddŵr heddiw, ac yn 2021 daeth yn rhan o Safle Treftadaeth y Byd Tirwedd Llechi Gogledd-orllewin Cymru.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
     "## Yr injan Gernywaidd",
     "Gosodwyd ei pheiriant trawst Cernywaidd, gwaith Holman Brothers o Camborne, yn 1904 i godi wagenni o’r pyllau ac i bwmpio’r gweithfeydd drwy siafft tua 140 metr o ddyfnder. Hi yw’r injan Gernywaidd ieuengaf sydd ar ôl ym Mhrydain, a’i thŷ injan, Gradd II*, yw’r unig un yn niwydiant llechi Gwynedd a’i beiriant trawst yn ei le o hyd.[[cite:g25-lb-dorotheaengine,g25-coflein-dorothea]]",
     "## John Jones, Tal-y-sarn",
@@ -458,7 +463,7 @@ CITES["vl-greenfield-wiki"] = wp("Greenfield, Flintshire", "Greenfield,_Flintshi
                           "Bu melin bapur yma ers 1770, yn cael ei bwydo gan y nant o Ffynnon Wenffrewi; cododd William Crockford y gwaith toddi sinc yn 1842; sefydlwyd Abaty Dinas Basing tua 1132 ac mae yng ngofal Cadw; mae adfeilion yr abaty’n rhan o Barc Treftadaeth Dyffryn Maes Glas, a’i amgueddfa fferm yn dal adeiladau a symudwyd fesul carreg o’r wlad o gwmpas; yng nghanol y 19g roedd hyd at 80 o fusnesau yn y filltir rhwng Treffynnon a Maes-glas; agorodd gorsaf Holywell Junction ar 1 Mai 1848; 2,741 o bobl yn 2011.")
 
 LONG["town-penmachno"] = dict(rich=True, en=[
-    "Penmachno keeps early Christian inscribed stones, one marked with the sign of Christ and one dated by the consul of the year 540, and nearby was born the man who gave Wales its Bible.[[cite:st-carausius,st-iustinus,pt-morgan-dwb]]",
+    "Penmachno keeps early Christian inscribed stones, one marked with the sign of Christ, and another that names Justinus the consul and so dates itself to the year 540, and nearby was born the man who gave Wales its Bible.[[cite:st-carausius,st-iustinus,pt-morgan-dwb]]",
     "|| Cantiorix stone found | 1856[[cite:st-cantiorix]]",
     "|| Iustinus stone found | 1915[[cite:st-iustinus]]",
     "|| William Morgan born | about 1545[[cite:pt-morgan-dwb,lp-tymawrw-coflein]]",
@@ -471,7 +476,7 @@ LONG["town-penmachno"] = dict(rich=True, en=[
     "## Bro Machno",
     "Bro Machno had its woollen mill too: in April 1952 the photographer Geoff Charles pictured one of its workers for Y Cymro.[[cite:g25-pc-penmachnomill]]",
 ], cy=[
-    "Mae Penmachno yn cadw meini Cristnogol cynnar ag arysgrifau, un ag arwydd Crist arno ac un wedi’i ddyddio wrth gonswl y flwyddyn 540, a gerllaw y ganed y gŵr a roddodd i Gymru ei Beibl.[[cite:st-carausius,st-iustinus,pt-morgan-dwb]]",
+    "Mae Penmachno yn cadw meini Cristnogol cynnar ag arysgrifau, un ag arwydd Crist arno, ac un arall sy’n enwi Justinus y conswl ac felly’n ei ddyddio i’r flwyddyn 540, a gerllaw y ganed y gŵr a roddodd i Gymru ei Beibl.[[cite:st-carausius,st-iustinus,pt-morgan-dwb]]",
     "|| Cael carreg Cantiorix | 1856[[cite:st-cantiorix]]",
     "|| Cael carreg Iustinus | 1915[[cite:st-iustinus]]",
     "|| Geni William Morgan | tua 1545[[cite:pt-morgan-dwb,lp-tymawrw-coflein]]",
@@ -625,7 +630,7 @@ LONG["town-bodelwyddan"] = dict(rich=True, en=[
     "## The Canadian graves",
     "In the churchyard lie more than eighty Canadian servicemen from the great army camp at Kinmel nearby, most of them taken by the influenza of 1918 and 1919.[[cite:g25-bbc-canadians]]",
     "## The castle",
-    "The history of Bodelwyddan Castle goes back before 1460. The castle seen today is the work of Sir John Hay Williams between 1830 and 1852; in the First World War it was a hospital for the recovering wounded, and from 1920 to 1982 it was Lowther College, a school for girls.[[cite:g25-bodelwyddan-castle]]",
+    "The history of Bodelwyddan Castle goes back before 1460. Sir John Hay Williams commissioned the architects Hansom and Welch to remodel the mansion in a castellated style around 1830 to 1842.[[cite:rv7-cadw-bodelwyddan]] In the First World War it was a hospital for the recovering wounded, and from 1920 to 1982 it was Lowther College, a school for girls.[[cite:g25-bodelwyddan-castle]]",
     "## The trenches",
     "In Bodelwyddan Park, where Kinmel Camp trained its men in trench warfare, the practice trenches of the First World War can still be seen: two firing trenches joined by zig-zag communication trenches, with shell holes around them from live-firing training. They are now a scheduled monument of national importance.[[cite:g25-cadw-sam-trenches,g25-coflein-trenches,g25-bodelwyddan-castle]]",
 ], cy=[
@@ -638,7 +643,7 @@ LONG["town-bodelwyddan"] = dict(rich=True, en=[
     "## Beddau Canada",
     "Yn y fynwent gorwedd dros bedwar ugain o filwyr o Ganada o wersyll mawr y fyddin yng Nghinmel gerllaw, y rhan fwyaf ohonynt wedi’u cymryd gan ffliw 1918 a 1919.[[cite:g25-bbc-canadians]]",
     "## Y castell",
-    "Mae hanes Castell Bodelwyddan yn mynd yn ôl cyn 1460. Gwaith Syr John Hay Williams rhwng 1830 a 1852 yw’r castell a welir heddiw; yn y Rhyfel Byd Cyntaf bu’n ysbyty i glwyfedigion yn gwella, ac o 1920 hyd 1982 bu’n Goleg Lowther, ysgol i ferched.[[cite:g25-bodelwyddan-castle]]",
+    "Mae hanes Castell Bodelwyddan yn mynd yn ôl cyn 1460. Comisiynodd Syr John Hay Williams y penseiri Hansom a Welch i ailwampio’r plasty ar ddull castell tua 1830 i 1842.[[cite:rv7-cadw-bodelwyddan]] Yn y Rhyfel Byd Cyntaf bu’n ysbyty i glwyfedigion yn gwella, ac o 1920 hyd 1982 bu’n Goleg Lowther, ysgol i ferched.[[cite:g25-bodelwyddan-castle]]",
     "## Y ffosydd",
     "Ym Mharc Bodelwyddan, lle hyfforddai Gwersyll Cinmel ei ddynion i ryfela mewn ffosydd, gellir gweld ffosydd ymarfer y Rhyfel Byd Cyntaf o hyd: dwy ffos danio wedi’u cysylltu gan ffosydd cyfathrebu igam-ogam, a thyllau sielau o’u cwmpas o hyfforddi â thanio byw. Maent bellach yn heneb gofrestredig o bwys cenedlaethol.[[cite:g25-cadw-sam-trenches,g25-coflein-trenches,g25-bodelwyddan-castle]]",
 ])

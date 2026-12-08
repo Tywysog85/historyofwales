@@ -879,6 +879,18 @@ CITES["g09-bg-homfray"] = dict(
           "1851; pwysai ugain tunnell, ac mae i’w weld o hyd yng ngerddi Tŷ Bedwellte."),
     url="https://blaenau-gwent.gov.uk/media/n4wjgbmd/homfrey.pdf", lang="en")
 
+CITES["rv8-cadw-coalblock"] = dict(short=("Cadw", "Cadw"), t="Block of coal in Bedwellty Park, Tredegar (listed building 1879)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("John Jones cut a block of twenty tons for the Great Exhibition of 1851; a five-ton piece broke away during transportation, it was decided that it would not survive the journey to the Crystal Palace, and it was set up at Bedwellty House.",
+          "Torrodd John Jones dalp ugain tunnell ar gyfer Arddangosfa Fawr 1851; torrodd darn pum tunnell i ffwrdd wrth ei gludo, penderfynwyd na fyddai’n goroesi’r daith i’r Palas Grisial, a gosodwyd ef yn Nhŷ Bedwellte."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1879", lang="en")
+
+CITES["rv8-ccbc-littlecheese"] = dict(short=("Caerphilly County Borough Council", "Cyngor Bwrdeistref Sirol Caerffili"), t="The Little Cheese Festival, 2022",
+    by=("Caerphilly County Borough Council, 2022", "Cyngor Bwrdeistref Sirol Caerffili, 2022"),
+    note=("With the Big Cheese unable to take place in its usual form while work went on at Caerphilly Castle, the council announced the Little Cheese Festival for 3 and 4 September 2022.",
+          "Gan na allai’r Caws Mawr gael ei gynnal yn ei ffurf arferol tra oedd gwaith yn mynd rhagddo yng Nghastell Caerffili, cyhoeddodd y cyngor Ŵyl y Caws Bach ar gyfer 3 a 4 Medi 2022."),
+    url="https://content.govdelivery.com/accounts/UKCAERPHILLY/bulletins/31bd3e4", lang="en")
+
 # ---------- second pass: Blaenau Gwent and Torfaen ----------
 CITES["g09-coflein-festival"] = dict(
     short=("Coflein", "Coflein"), t="Festival Park; Ebbw Vale Garden Festival (NPRN 415393)",

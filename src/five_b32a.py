@@ -1017,7 +1017,7 @@ ADD["event:Iron at Merthyr"] = dict(
         "Guest in 1833, at the age of twenty-one, and kept the accounts of the Dowlais works by double entry. She had learned "
         "French, German and Italian, and studied Greek, Latin, Hebrew and Persian. With the help of Tegid, who copied each story "
         "for her in modern spelling, and of Carnhuanawc, her chief helper, she translated the Mabinogion, printed by W. Rees of "
-        "Llandovery in seven parts between 1838 and 1846.[[cite:g13-phillips-guest]] In 1837 she laid the first stone of the "
+        "Llandovery in seven parts between 1838 and 1845.[[cite:g13-phillips-guest]] In 1837 she laid the first stone of the "
         "Taff Vale Railway’s viaduct over the Rhondda at Pontypridd, the line that carried Dowlais iron to the "
         "sea.[[cite:g41-coflein-tvr-pontypridd]]",
         "## Stables, Schools and a Library",
@@ -1042,7 +1042,7 @@ ADD["event:Iron at Merthyr"] = dict(
         "yn 1833, yn un ar hugain oed, a chadwai gyfrifon gwaith Dowlais drwy gofnodi dwbl. Roedd wedi dysgu Ffrangeg, Almaeneg "
         "ac Eidaleg, ac astudio Groeg, Lladin, Hebraeg a Pherseg. Gyda chymorth Tegid, a gopïai bob stori iddi mewn orgraff "
         "fodern, a Charnhuanawc, ei phrif gynorthwywr, cyfieithodd y Mabinogion, a argraffwyd gan W. Rees o Lanymddyfri mewn "
-        "saith rhan rhwng 1838 a 1846.[[cite:g13-phillips-guest]] Yn 1837 gosododd garreg gyntaf traphont Rheilffordd Cwm Taf dros "
+        "saith rhan rhwng 1838 a 1845.[[cite:g13-phillips-guest]] Yn 1837 gosododd garreg gyntaf traphont Rheilffordd Cwm Taf dros "
         "afon Rhondda ym Mhontypridd, y lein a gludai haearn Dowlais i’r môr.[[cite:g41-coflein-tvr-pontypridd]]",
         "## Stablau, ysgolion a llyfrgell",
         "Adeiladai teulu Guest i’w gweithwyr yn ogystal ag i’w ffwrneisi. Mae gan stablau’r gwaith, a godwyd i Josiah John Guest "

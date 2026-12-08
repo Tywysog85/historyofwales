@@ -70,7 +70,9 @@ GLOSS_BEFORE = re.compile(r"(?:\(\s*|\bCymraeg \(Welsh\)[^.;()]{0,14}|\b(?:Cymra
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
 GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
 # bards' names made from places, and books named after them, keep the Welsh form
-KEEP_AFTER = re.compile(r"^ (?:and the Tanat|Mam|Fam|Mountain Railway|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs; the river Rhaeadr, the bound of Powys Fadog with the Tanat (DWB, Madog ap Gruffydd), is not the town (7 Dec 2026)
+KEEP_AFTER = re.compile(r"^ (?:Penarth|Ffynnon Taf|and the Tanat|Mam|Fam|Mountain Railway|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs; the river Rhaeadr, the bound of Powys Fadog with the Tanat (DWB, Madog ap Gruffydd), is not the town (7 Dec 2026)
+# the Senedd constituencies of 2026 keep their official names: Caerdydd Penarth, Caerdydd Ffynnon Taf, Ceredigion Penfro
+# (outside review of 8 Dec 2026, item 6)
 NO_THE = {"Bannau Brycheiniog"}   # "the Brecon Beacons" reads "Bannau Brycheiniog", with no "the"
 
 
@@ -82,7 +84,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026)
+KEEP_BEFORE = re.compile(r"(?:\bCeredigion |\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}

@@ -158,7 +158,7 @@ LONG["crogen"] = dict(
     people=["owain-gwynedd", "yr-arglwydd-rhys", "owain-cyfeiliog"],
     refs=[BRUT, GERALD, LLOYD, WARNER],
     en=[
-        "In the summer of 1165 the most powerful king in Europe marched into Wales to finish the Welsh for ever. He met, for once, a Wales united: every prince of the land in one camp at Corwen, and a few picked men in the woods of the Ceiriog valley who would not give way.[[cite:bt-crogen-brut]]",
+        "In the summer of 1165, Henry II marched into Wales. Brut y Tywysogion says he meant to carry off or destroy all the Britons. Owain Gwynedd, the Lord Rhys and the princes of Wales gathered at Corwen to oppose him, and a few picked men in the woods of the Ceiriog valley would not give way.[[cite:bt-crogen-brut]]",
         "## A king’s great army",
         "Henry II ruled England, Normandy and half of France. After Owain Gwynedd and the Lord Rhys rose against him in 1164, he gathered, in the words of the Brut, ‘a vast army of the choice warriors of England, Normandy, Flanders, Anjou, Gascony, and all Scotland’, and came to Oswestry, ‘purposing to transport and destroy the whole of the Britons’.[[cite:bt-crogen-brut]]",
         "## All Wales at Corwen",
@@ -175,7 +175,7 @@ LONG["crogen"] = dict(
         "On the parapet of Castle Mill Bridge at Bronygarth, below Chirk Castle, a plaque unveiled on 4 March 2009 remembers the Battle of Crogen, fought nearby in August 1165 between Henry II and the Welsh under Owain Gwynedd.[[cite:bt-coflein-crogen]]",
     ],
     cy=[
-        "Yn haf 1165 gorymdeithiodd brenin mwyaf grymus Ewrop i Gymru i roi terfyn ar y Cymry am byth. Fe gyfarfu, am unwaith, â Chymru unedig: pob tywysog yn y wlad mewn un gwersyll yng Nghorwen, ac ychydig wŷr dethol yng nghoed Dyffryn Ceiriog na fynnent ildio.[[cite:bt-crogen-brut]]",
+        "Yn haf 1165 gorymdeithiodd Harri II i Gymru. Dywed Brut y Tywysogion iddo fwriadu dwyn ymaith neu ddifetha’r Brythoniaid i gyd. Ymgasglodd Owain Gwynedd, yr Arglwydd Rhys a thywysogion Cymru yng Nghorwen i’w wrthsefyll, ac ni fynnai ychydig wŷr dethol yng nghoed Dyffryn Ceiriog ildio.[[cite:bt-crogen-brut]]",
         "## Byddin fawr brenin",
         "Rheolai Harri II Loegr, Normandi a hanner Ffrainc. Wedi i Owain Gwynedd a’r Arglwydd Rhys godi yn ei erbyn yn 1164, casglodd, yng ngeiriau’r Brut, ddirfawr lu o etholedigion ymladdwyr Lloegr, Normandi, Fflandrys, Anjou, Gwasgwyn a Phrydyn gyfan, a daeth i Groesoswallt, gan fwriadu difa’r Brytaniaid oll.[[cite:bt-crogen-brut]]",
         "## Cymru gyfan yng Nghorwen",

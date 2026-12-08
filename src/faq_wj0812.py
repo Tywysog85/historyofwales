@@ -77,7 +77,7 @@ FAQ = {
         ("What is Cilewent?",
          "Cilewent, which the old people called Ciloerwynt, was a longhouse in the Claerwen valley in Cwmdeuddwr, where the family and cattle lived under one roof. It was taken down stone by stone and raised again at St Fagans in 1959.",
          "Beth yw Cilewent?",
-         "Tŷ hir yng Nghwm Claerwen yng Nghwmdeuddwr oedd Cilewent, a alwai’r hen bobl yn Ciloerwynt, lle bywiai’r teulu a’r gwartheg dan yr un to. Fe’i tynnwyd i lawr garreg wrth garreg a’i ailgodi yn Sain Ffagan yn 1959."),
+         "Tŷ hir yng Nghwm Claerwen yng Nghwmdeuddwr oedd Cilewent, a alwai’r hen bobl yn Ciloerwynt, lle roedd y teulu a’r gwartheg yn byw dan yr un to. Fe’i tynnwyd i lawr garreg wrth garreg a’i ailgodi yn Sain Ffagan yn 1959."),
     ],
     "story-bleddyn-ap-maenarch.html": [
         ("Who was Bleddyn ap Maenarch?",

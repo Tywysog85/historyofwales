@@ -128,8 +128,8 @@ GROUPS = [  # (the group it goes after on books.html, the new group)
    cy_t="Cyfraith Hywel yn Lladin, un o ddau lyfr cyfraith hynaf Cymru, yn enwog am ei luniau pin o’r Brenin Hywel ar ei orsedd, ei ynad, ei hebogydd, ei ddistain a phobl ei gyfraith."),
   dict(id="boston", en="The Boston Manuscript", cy="Llawysgrif Boston", date="about 1350–1400", dateCy="tua 1350–1400",
    whereEn="National Library of Wales (NLW MS 24029A)", whereCy="Llyfrgell Genedlaethol Cymru (LlGC 24029A)", pic=FIGS["boston"],
-   en_t="A Welsh lawyer’s pocket lawbook of the law of Dyfed, which spent some two hundred years in Boston, Massachusetts, before the National Library of Wales bought it home in 2012.",
-   cy_t="Llyfr cyfraith poced cyfreithiwr o Gymro, â chyfraith Dyfed, a dreuliodd tua dau gan mlynedd yn Boston, Massachusetts, cyn i Lyfrgell Genedlaethol Cymru ei brynu adref yn 2012."),
+   en_t="A pocket-sized manuscript of Welsh law, kept for generations by the Massachusetts Historical Society. The National Library of Wales bought it at auction in 2012 and brought it back to Wales.",
+   cy_t="Llyfr bach sy’n cynnwys cyfraith Dyfed ac a allai ffitio ym mhoced cyfreithiwr. Cadwyd y llawysgrif yn Boston, Massachusetts, o 1831 fan bellaf. Prynodd Llyfrgell Genedlaethol Cymru hi yn 2012."),
  ])),
  ("lawbooks", dict(id="tales", en="Stories, histories and lore", cy="Chwedlau, hanesion a doethineb", books=[
   dict(id="peniarth-6", en="Peniarth 6: the oldest Mabinogi", cy="Peniarth 6: y Mabinogi hynaf", date="13th century", dateCy="y drydedd ganrif ar ddeg",

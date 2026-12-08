@@ -74,7 +74,7 @@ TYNGED = (P, "Saunders Lewis", "Tynged yr Iaith (The Fate of the Language)", "BB
           "The lecture that gave birth to Cymdeithas yr Iaith Gymraeg.",
           "Y ddarlith a esgorodd ar Gymdeithas yr Iaith Gymraeg.")
 LHUYD = (P, "Edward Lhuyd", "Archaeologia Britannica, volume I: Glossography", "Oxford, 1707",
-         "The book that proved Welsh, Cornish, Breton, Irish and Gaelic were one family of languages.",
+         "The book that proved Welsh, Cornish, Breton, Irish and Scottish Gaelic were one family of languages.",
          "Y llyfr a brofodd fod y Gymraeg, y Gernyweg, y Llydaweg, yr Wyddeleg a Gaeleg yr Alban yn un teulu o ieithoedd.")
 CADW = (W, "Cadw", "Historic monuments in the care of Cadw", "cadw.gov.wales",
         "Opening times, guidebooks and histories for the castles and abbeys in state care.",

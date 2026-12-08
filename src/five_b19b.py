@@ -773,12 +773,12 @@ ADD["person:hugh-myddelton"] = dict(
         "rushed in, amid cheers, the firing of mortars and the pealing of bells. A print of the day was later published under the title "
         "‘Sir Hugh Myddelton’s Glory’.[[cite:f19b-smiles-myddelton]]",
         "## Sir Hugh’s Level",
-        "Hugh’s great Welsh venture was the silver of north Cardiganshire. The Company of Mines Royal had been incorporated in 1604 to work "
-        "the lead and silver of that county, chiefly at Cwmsymlog and the Darren hills, between Aberystwyth and Pumlumon, and at Talybont, "
-        "towards the Dyfi; but the mines were so drowned by water that little had come of them.[[cite:f19b-smiles-myddelton]]",
+        "Hugh’s great Welsh venture was the silver of north Cardiganshire. Elizabeth I incorporated the Company of Mines Royal in 1568. "
+        "Myddelton leased the company’s Cardiganshire lead and silver mines in 1617, including Cwmsymlog and the Darren mines, between "
+        "Aberystwyth and Pumlumon; the mines had been so drowned by water that little had come of them.[[cite:f19b-dwb-myddelton-family,f19b-smiles-myddelton]]",
         "Hugh and his partners worked them with profit for about sixteen years. An engine was used at Cwmsymlog, and one of the levels there "
         "is still called ‘Sir Hugh’s Level’. Thomas Bushell later said that Sir Hugh had sent a hundred pounds’ weight of pure silver to the "
-        "Mint every week, and that his profits had been at least two thousand pounds a month. On the cup he made from the Welsh silver for "
+        "Mint every week, and that his profits had been at least two thousand pounds a month. On the cup he presented to "
         "the head of his family at Gwaenynog he set the words ‘Mentem non munus — Omnia a Deo’: the mind, not the gift; all things from "
         "God.[[cite:f19b-smiles-myddelton]]",
         "## A Letter from Gwydir",
@@ -807,12 +807,12 @@ ADD["person:hugh-myddelton"] = dict(
         "cheidwad Amwell Head, ‘yet these but parcels of six hundred more’. Yna agorwyd y llifddorau a rhuthrodd y dŵr i mewn, ynghanol "
         "bloeddio, tanio morterau a chanu clychau. Cyhoeddwyd print o’r dydd wedyn dan y teitl ‘Sir Hugh Myddelton’s Glory’.[[cite:f19b-smiles-myddelton]]",
         "## Lefel Syr Hugh",
-        "Menter fawr Hugh yng Nghymru oedd arian gogledd Ceredigion. Corfforwyd Cwmni’r Mwynfeydd Brenhinol yn 1604 i weithio plwm ac "
-        "arian y sir honno, yn bennaf yng Nghwmsymlog a bryniau’r Darren, rhwng Aberystwyth a Phumlumon, ac yn Nhal-y-bont, tua’r Ddyfi; "
-        "ond roedd y mwynfeydd mor llawn o ddŵr fel na ddaethai fawr ddim ohonynt.[[cite:f19b-smiles-myddelton]]",
+        "Menter fawr Hugh yng Nghymru oedd arian gogledd Ceredigion. Corfforodd Elisabeth I Gwmni’r Mwynfeydd Brenhinol yn 1568. "
+        "Yn 1617 cymerodd Myddelton brydles ar fwyngloddiau plwm ac arian y cwmni yng Ngheredigion, gan gynnwys Cwmsymlog a mwyngloddiau’r "
+        "Darren, rhwng Aberystwyth a Phumlumon; roedd y mwynfeydd wedi bod mor llawn o ddŵr fel na ddaethai fawr ddim ohonynt.[[cite:f19b-dwb-myddelton-family,f19b-smiles-myddelton]]",
         "Gweithiodd Hugh a’i bartneriaid hwy gydag elw am tua un mlynedd ar bymtheg. Defnyddid injan yng Nghwmsymlog, a gelwir un o’r "
         "lefelau yno o hyd yn ‘Sir Hugh’s Level’. Dywedodd Thomas Bushell wedyn fod Syr Hugh wedi anfon can pwys o arian pur i’r Bathdy "
-        "bob wythnos, a bod ei elw o leiaf ddwy fil o bunnoedd y mis. Ar y cwpan a wnaeth o’r arian Cymreig i ben ei deulu yng Ngwaenynog "
+        "bob wythnos, a bod ei elw o leiaf ddwy fil o bunnoedd y mis. Ar y cwpan a gyflwynodd i ben ei deulu yng Ngwaenynog "
         "gosododd y geiriau ‘Mentem non munus — Omnia a Deo’: y meddwl, nid y rhodd; pob peth oddi wrth Dduw.[[cite:f19b-smiles-myddelton]]",
         "## Llythyr o Wydir",
         "Tra oedd wrth y mwynfeydd trigai Hugh yn Lodge, Lodge Park heddiw, tŷ ar fryn coediog uwchben aber y Ddyfi a chors fawr Cors "

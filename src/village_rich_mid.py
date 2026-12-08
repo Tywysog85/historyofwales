@@ -2,6 +2,16 @@
 from person_long_common import wp, src  # noqa: F401
 
 CITES = {}
+CITES["rv8-coflein-gregynog"] = dict(short=("Coflein", "Coflein"), t="Gregynog: register of parks and gardens (PGW(Po)36(POW))",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales", "Comisiwn Brenhinol Henebion Cymru"),
+    note=("Margaret Davies transferred Gregynog to the University of Wales in 1960 and remained living there as a tenant until her death in 1963.",
+          "Trosglwyddodd Margaret Davies Gregynog i Brifysgol Cymru yn 1960 a pharhaodd i fyw yno fel tenant hyd ei marw yn 1963."),
+    url="https://coflein.gov.uk/media/18/316/cpg347.pdf", lang="en")
+CITES["rv6-mww-cranogwen"] = dict(short=("Monumental Welsh Women", "Monumental Welsh Women"), t="Cranogwen",
+    by=("Monumental Welsh Women", "Monumental Welsh Women"),
+    note=("The statue of Cranogwen was unveiled in Llangrannog on 10 June 2023, the third statue commissioned by Monumental Welsh Women, after those of Betty Campbell and Elaine Morgan.",
+          "Dadorchuddiwyd cerflun Cranogwen yn Llangrannog ar 10 Mehefin 2023, y trydydd cerflun a gomisiynwyd gan Monumental Welsh Women, wedi rhai Betty Campbell ac Elaine Morgan."),
+    url="https://monumentalwelshwomen.com/cranogwen", lang="en")
 LONG = {}
 
 # ---------- Powys ----------
@@ -110,7 +120,7 @@ LONG["town-tregynon"] = dict(rich=True, en=[
     "## The pictures",
     "Their paintings, among them works by Monet, Renoir, Cézanne and Van Gogh, went to the National Museum of Wales in Cardiff, and made its collection one of international importance.[[cite:pm-gmd-artuk,pm-gmd-dwb]]",
     "## For the nation",
-    "In 1960 Margaret gave Gregynog to the University of Wales, and St Cynon’s church in the village keeps its roof beams of the 1400s.[[cite:pm-gmd-marg,g06-nct-tregynon]]",
+    "In 1960 Margaret transferred Gregynog to the University of Wales, and she lived there as a tenant until her death in 1963.[[cite:pm-gmd-marg,rv8-coflein-gregynog]] St Cynon’s church in the village keeps its roof beams of the 1400s.[[cite:g06-nct-tregynon]]",
 ], cy=[
     "Tregynon, y mae ei heglwys wedi’i chysegru i Gynon, yw pentref Gregynog, cartref y chwiorydd Gwendoline a Margaret Davies.[[cite:g06-cadw-pg-gregynog,g06-nct-tregynon]]",
     "|| Y chwiorydd yn dod i Gregynog | 1920[[cite:g06-cadw-pg-gregynog]]",
@@ -122,7 +132,7 @@ LONG["town-tregynon"] = dict(rich=True, en=[
     "## Y lluniau",
     "Aeth eu lluniau, yn eu plith gweithiau gan Monet, Renoir, Cézanne a Van Gogh, i Amgueddfa Genedlaethol Cymru yng Nghaerdydd, gan wneud ei chasgliad yn un o bwys rhyngwladol.[[cite:pm-gmd-artuk,pm-gmd-dwb]]",
     "## I’r genedl",
-    "Yn 1960 rhoddodd Margaret Gregynog i Brifysgol Cymru, ac mae eglwys Sant Cynon yn y pentref yn cadw trawstiau ei tho o’r 1400au.[[cite:pm-gmd-marg,g06-nct-tregynon]]",
+    "Yn 1960 trosglwyddodd Margaret Gregynog i Brifysgol Cymru, a bu’n byw yno fel tenant hyd ei marw yn 1963.[[cite:pm-gmd-marg,rv8-coflein-gregynog]] Mae eglwys Sant Cynon yn y pentref yn cadw trawstiau ei tho o’r 1400au.[[cite:g06-nct-tregynon]]",
 ])
 
 LONG["town-llanwddyn"] = dict(rich=True, en=[
@@ -235,7 +245,7 @@ LONG["town-borth"] = dict(rich=True, en=[
     "|| Y goedwig a foddwyd | dros 4,500 o flynyddoedd oed[[cite:g06-bbc-borth]]",
     "|| Agor amgueddfa’r orsaf | 2011[[cite:g06-borthmuseum]]",
     "## Y goedwig o dan y môr",
-    "Ar drai mae bonion coedwig gynhanesyddol yn dangos ar y traeth rhwng y Borth ac Ynys-las, wedi’u cadw am fwy na 4,500 o flynyddoedd gan y mawn, a dinoethodd Storm Hannah ragor ohonynt.[[cite:g06-bbc-borth]]",
+    "Ar drai, mae bonion coedwig gynhanesyddol i’w gweld ar y traeth rhwng y Borth ac Ynys-las. Bu’r mawn yn eu cadw am fwy na 4,500 o flynyddoedd, a dinoethodd Storm Hannah ragor ohonynt.[[cite:g06-bbc-borth]]",
     "## Cantre’r Gwaelod",
     "Yn ôl traddodiad Cymreig dyma goed Cantre’r Gwaelod, y cantref isel a gollwyd o dan y môr.[[cite:g06-bbc-borth]]",
     "## Cors Fochno",
@@ -306,7 +316,7 @@ LONG["town-llangrannog"] = dict(rich=True, en=[
     "## Cranogwen",
     "Sarah Jane Rees, Cranogwen, born here in 1839, went to sea on her father’s ship, studied navigation in London and gained her master mariner’s certificate, and then taught navigation in her own school here. From 1878 she edited Y Frythones, a Welsh journal for women.[[cite:pi-cran-dwb,g06-bbc-cran2018]]",
     "## Her statue",
-    "Sebastien Boyesen’s statue of her was unveiled in the village, only the third statue in Wales of a real woman, paid for by more than £75,000 raised for the Monumental Welsh Women campaign.[[cite:g06-bbc-cran2023]]",
+    "Sebastien Boyesen’s statue of Cranogwen was unveiled in Llangrannog on 10 June 2023. It was the third statue in the Monumental Welsh Women campaign, and more than £75,000 was raised to pay for it.[[cite:g06-bbc-cran2023,rv6-mww-cranogwen]]",
     "## The Urdd camp",
     "The Urdd camp first ran for four weeks in the hot summer of 1932, round a wooden dining cabin with room for 150, and it has been open all year since the 1970s.[[cite:ma-llangrannog-urdd]]",
     "## Carreg Bica",
@@ -319,7 +329,7 @@ LONG["town-llangrannog"] = dict(rich=True, en=[
     "## Cranogwen",
     "Aeth Sarah Jane Rees, Cranogwen, a aned yma yn 1839, i’r môr ar long ei thad, astudiodd forwriaeth yn Llundain ac enillodd ei thystysgrif meistr morwr, ac yna dysgodd forwriaeth yn ei hysgol ei hun yma. O 1878 golygodd Y Frythones, cylchgrawn Cymraeg i ferched.[[cite:pi-cran-dwb,g06-bbc-cran2018]]",
     "## Ei cherflun",
-    "Dadorchuddiwyd cerflun Sebastien Boyesen ohoni yn y pentref, dim ond y trydydd cerflun yng Nghymru o fenyw go iawn, wedi’i dalu gan fwy na £75,000 a godwyd i ymgyrch Monumental Welsh Women.[[cite:g06-bbc-cran2023]]",
+    "Dadorchuddiwyd cerflun Sebastien Boyesen o Cranogwen yn Llangrannog ar 10 Mehefin 2023. Hwn oedd y trydydd cerflun yn ymgyrch Monumental Welsh Women, a chodwyd mwy na £75,000 i dalu amdano.[[cite:g06-bbc-cran2023,rv6-mww-cranogwen]]",
     "## Gwersyll yr Urdd",
     "Rhedodd gwersyll yr Urdd gyntaf am bedair wythnos yn haf poeth 1932, o gwmpas caban pren y ffreutur gyda lle i 150, ac mae ar agor drwy’r flwyddyn ers y 1970au.[[cite:ma-llangrannog-urdd]]",
     "## Carreg Bica",
@@ -580,7 +590,7 @@ CITES["vl-carew-wiki"] = wp("Carew, Pembrokeshire", "Carew,_Pembrokeshire",
 LONG["town-st-dogmaels"] = dict(rich=True, en=[
     "St Dogmaels, Llandudoch, stands on the Teifi estuary around the ruins of its abbey.[[cite:g06-cadw-lb-stdogabbey,g06-heneb-cippyn]]",
     "|| Abbey founded | 1115[[cite:g06-cadw-lb-stdogabbey]]",
-    "|| Coast Path designated | 1952[[cite:g06-heneb-cippyn]]",
+    "|| Coast Path opened | 1970[[cite:n217-pcnp-path]]",
     "## The abbey",
     "The FitzMartin lords of Cemais founded the abbey in 1115 for monks of the order of Tiron, and its walls still stand high at the west end, along the north side and in the north transept.[[cite:g06-cadw-lb-stdogabbey]]",
     "## The Sagranus stone",
@@ -588,11 +598,11 @@ LONG["town-st-dogmaels"] = dict(rich=True, en=[
     "## Y Felin",
     "Y Felin, perhaps on the site of the abbey’s medieval mill, was rebuilt in 1825 and fully restored in 1981. It keeps its full set of working machinery and is one of the best surviving water mills in Dyfed.[[cite:g06-cadw-lb-yfelin]]",
     "## Poppit Sands",
-    "Here the Pembrokeshire Coast Path, designated in 1952, joins the Ceredigion Coast Path, linked by a new stretch at St Dogmaels, and Poppit Sands spread wide at the mouth of the estuary.[[cite:g06-heneb-cippyn,g06-bbc-coastlink]]",
+    "The Pembrokeshire Coast Path joins the Ceredigion Coast Path at St Dogmaels. The Pembrokeshire route was approved in July 1953 and opened on 16 May 1970.[[cite:n217-pcnp-path]] The beach at Poppit Sands lies wide at the mouth of the estuary.[[cite:g06-heneb-cippyn,g06-bbc-coastlink]]",
 ], cy=[
     "Saif Llandudoch ar aber Teifi o gwmpas adfeilion ei abaty.[[cite:g06-cadw-lb-stdogabbey,g06-heneb-cippyn]]",
     "|| Sefydlu’r abaty | 1115[[cite:g06-cadw-lb-stdogabbey]]",
-    "|| Dynodi Llwybr yr Arfordir | 1952[[cite:g06-heneb-cippyn]]",
+    "|| Agor Llwybr yr Arfordir | 1970[[cite:n217-pcnp-path]]",
     "## Yr abaty",
     "Sefydlodd teulu FitzMartin, arglwyddi Cemais, yr abaty yn 1115 i fynaich urdd Tiron, ac mae ei furiau’n dal i sefyll yn uchel yn y pen gorllewinol, ar hyd yr ochr ogleddol ac yn y transept gogleddol.[[cite:g06-cadw-lb-stdogabbey]]",
     "## Carreg Sagranus",
@@ -600,7 +610,7 @@ LONG["town-st-dogmaels"] = dict(rich=True, en=[
     "## Y Felin",
     "Ailgodwyd Y Felin, ar safle melin ganoloesol yr abaty efallai, yn 1825 a’i hadfer yn llawn yn 1981. Mae ganddi set lawn o beiriannau gweithio, ac mae’n un o’r melinau dŵr gorau sydd wedi goroesi yn Nyfed.[[cite:g06-cadw-lb-yfelin]]",
     "## Traeth Poppit",
-    "Yma mae Llwybr Arfordir Penfro, a ddynodwyd yn 1952, yn ymuno â Llwybr Arfordir Ceredigion, wedi’u cysylltu gan ddarn newydd yn Llandudoch, ac mae Traeth Poppit yn ymestyn yn llydan wrth geg yr aber.[[cite:g06-heneb-cippyn,g06-bbc-coastlink]]",
+    "Mae Llwybr Arfordir Penfro yn ymuno â Llwybr Arfordir Ceredigion yn Llandudoch. Cymeradwywyd llwybr Penfro ym mis Gorffennaf 1953 ac agorwyd ef ar 16 Mai 1970.[[cite:n217-pcnp-path]] Mae Traeth Poppit yn ymestyn yn llydan wrth geg yr aber.[[cite:g06-heneb-cippyn,g06-bbc-coastlink]]",
 ])
 
 LONG["town-nevern"] = dict(rich=True, en=[

@@ -5,9 +5,9 @@ in English and Cymraeg, from the pages' own text."""
 FAQ = {
     "story-great-stone-tombs-of-wales.html": [
         ("Who built the great stone tombs of Wales?",
-         "The first farmers of Wales, who came by sea with cattle, sheep and seed corn about 4000 BC. Ancient DNA shows that their forebears came west along the Mediterranean and that their nearest kin were the first farmers of Iberia. They were the ancestors of the Britons.",
+         "The first farmers of Wales, who came by sea with cattle, sheep and seed corn about 4000 BC. Ancient DNA shows that their forebears came west along the Mediterranean and that their nearest kin were the first farmers of Iberia. They were among the forebears of the Britons.",
          "Pwy a gododd feddrodau carreg mawr Cymru?",
-         "Ffermwyr cyntaf Cymru, a ddaeth dros y môr â gwartheg, defaid a hadyd tua 4000 CC. Dengys DNA hynafol i’w cyndeidiau ddod i’r gorllewin ar hyd Môr y Canoldir ac mai eu perthnasau agosaf oedd ffermwyr cyntaf Iberia. Hwy oedd hynafiaid y Brythoniaid."),
+         "Ffermwyr cyntaf Cymru, a ddaeth dros y môr â gwartheg, defaid a hadyd tua 4000 CC. Dengys DNA hynafol i’w cyndeidiau ddod i’r gorllewin ar hyd Môr y Canoldir ac mai eu perthnasau agosaf oedd ffermwyr cyntaf Iberia. Roeddent ymhlith cyndeidiau’r Brythoniaid."),
         ("What are the three main kinds of tomb?",
          "Portal dolmens, a box of stones with a tall doorway and a great capstone, such as Pentre Ifan and Carreg Coetan Arthur; the long cairns of the Cotswold-Severn family, such as Tinkinswood and Parc le Breos; and passage tombs, a round mound with a long passage, at Bryn Celli Ddu and Barclodiad y Gawres on Anglesey.",
          "Beth yw tri phrif fath y beddrodau?",
@@ -21,9 +21,9 @@ FAQ = {
          "Pa feddrod sy’n wynebu’r haul?",
          "Bryn Celli Ddu ar Ynys Môn, a godwyd rhwng tua 3074 a 2956 CC: ar wawr bore canol haf mae golau’r haul yn rhedeg i lawr ei gyntedd i’r siambr. Gosodwyd y rhan fwyaf o’r beddrodau eraill, fel Pentre Ifan, yn ôl llethr y tir."),
         ("What was found inside the tombs?",
-         "The bones of many people together: about forty at Tinkinswood and at least forty at Parc le Breos, with pots, flint tools and beads. At Barclodiad y Gawres a fire had been put out with a stew of fish, frogs, a grass snake and small animals.",
+         "The bones of many people together: at least twenty at Tinkinswood and at least forty at Parc le Breos, with pots, flint tools and beads. At Barclodiad y Gawres a fire had been put out with a stew of fish, frogs, a grass snake and small animals.",
          "Beth a gafwyd y tu mewn i’r beddrodau?",
-         "Esgyrn llawer o bobl gyda’i gilydd: tua deugain yn Tinkinswood ac o leiaf deugain ym Mharc le Breos, gyda photiau, offer fflint a gleiniau. Ym Marclodiad y Gawres roedd tân wedi’i ddiffodd â chawl o bysgod, brogaod, neidr y gwair ac anifeiliaid bach."),
+         "Esgyrn llawer o bobl gyda’i gilydd: o leiaf ugain yn Tinkinswood ac o leiaf deugain ym Mharc le Breos, gyda photiau, offer fflint a gleiniau. Ym Marclodiad y Gawres roedd tân wedi’i ddiffodd â chawl o bysgod, brogaod, neidr y gwair ac anifeiliaid bach."),
     ],
     "story-atlantic-sea-roads.html": [
         ("What were the Atlantic sea roads?",

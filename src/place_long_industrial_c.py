@@ -95,7 +95,7 @@ LONG["llechwedd"] = dict(
         "## A town of twelve thousand",
         "The town grew with the slate. Blaenau Ffestiniog, with more than 40 chapels, had almost 12,000 people by the 1880s, and the great tip of the Oakeley quarry, with its inclines, drumhouses and zig-zag steps, still stands over the town as a reminder of where it came from.[[cite:g18-llechi-ffestiniog,g43-heneb-oakeley]]",
         "## Power from the mountain water",
-        "From 1890 Llechwedd used hydro-electric power from the mountain water. Its power houses at Maenofferen and Pant yr Afon worked with turbines put in in 1904, and since they were renewed in 2013 they use the same water twice and send their spare power to the national grid.[[cite:g13-mw-slatetimeline,g76-dp-llechhydro]]",
+        "From 1890 Llechwedd used hydro-electric power from the mountain water. Its power houses at Maenofferen and Pant yr Afon worked with turbines installed in 1904, and since they were renewed in 2013 they use the same water twice and send their spare power to the national grid.[[cite:g13-mw-slatetimeline,g76-dp-llechhydro]]",
         "## Down into the caverns",
         "Llechwedd opened its Slate Caverns to the public in 1972, yet, unlike the other quarries of the area, it still works its slate today.[[cite:fin2-pcw-llechwedd]]",
         "## A Welsh town",

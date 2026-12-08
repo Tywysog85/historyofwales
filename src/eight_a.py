@@ -207,7 +207,7 @@ _s("e8a-gwydir-chapel", "Wynn, 1878: the Gwydir Chapel", "Wynn, 1878: Capel Gwyd
 
 # ================================================================ Arthur, Prince of Wales
 A = [
-    "Arthur, Prince of Wales, was the eldest son of Harri Tudur, grandson of Owain Tudur of Penmynydd, the king who had won the crown at Bosworth under the red dragon of Cadwaladr. Born at Winchester in 1486 and given the name of the greatest king of the Britons, he was the son in whom the long hopes of the Cymry seemed at last to come true: a prince of Welsh blood, heir to the throne of all Britain, sent to keep his court on the border of Wales and to rule the principality in his own name. He was trained from the cradle to be king, married a princess of Spain, and died at Ludlow at the age of fifteen, mourned by two kingdoms. He never reigned, but for fifteen years he carried the hopes of a nation.",
+    "Arthur, Prince of Wales, was the eldest son of Harri Tudur, who won the crown at Bosworth under the red dragon of Cadwaladr and became Henry VII of England. Arthur was the great-grandson of Owain Tudur of Penmynydd. Born at Winchester in 1486 and given the name of the greatest king of the Britons, he was the son in whom the long hopes of the Cymry seemed at last to come true: a prince of Welsh blood, heir to the English throne, sent to keep his court on the border of Wales and to rule the principality in his own name. He was trained from the cradle to be king, married a princess of Spain, and died at Ludlow at the age of fifteen, mourned by two kingdoms. He never reigned, but for fifteen years he carried the hopes of a nation.",
     "|| Born | 20 September 1486, Winchester",
     "|| Parents | Harri Tudur (Henry VII) and Elizabeth of York",
     "|| Named for | Arthur, king of the Britons",
@@ -278,7 +278,7 @@ A = [
 ]
 
 A_CY = [
-    "Arthur, Tywysog Cymru, oedd mab hynaf Harri Tudur, ŵyr Owain Tudur o Benmynydd, a enillodd y goron yn Bosworth dan ddraig goch Cadwaladr. Fe’i ganed yng Nghaerwynt yn 1486 a rhoi iddo enw brenin mwyaf y Brythoniaid, a hwn oedd y mab yr oedd hen obeithion y Cymry fel petaent o’r diwedd yn dod yn wir ynddo: tywysog o waed Cymreig, etifedd gorsedd Prydain gyfan, a anfonwyd i gadw’i lys ar ffin Cymru ac i reoli’r dywysogaeth yn ei enw ei hun. Fe’i hyfforddwyd o’r crud i fod yn frenin, priododd dywysoges o Sbaen, a bu farw yn Llwydlo yn bymtheg oed, a dwy deyrnas yn galaru amdano. Ni theyrnasodd erioed, ond am bymtheg mlynedd cariodd obeithion cenedl.",
+    "Arthur, Tywysog Cymru, oedd mab hynaf Harri Tudur, a enillodd y goron yn Bosworth dan ddraig goch Cadwaladr a dod yn Harri VII, brenin Lloegr. Roedd Arthur yn orwyr i Owain Tudur o Benmynydd. Fe’i ganed yng Nghaerwynt yn 1486 a rhoi iddo enw brenin mwyaf y Brythoniaid, a hwn oedd y mab yr oedd hen obeithion y Cymry fel petaent o’r diwedd yn dod yn wir ynddo: tywysog o waed Cymreig, etifedd gorsedd Lloegr, a anfonwyd i gadw’i lys ar ffin Cymru ac i reoli’r dywysogaeth yn ei enw ei hun. Fe’i hyfforddwyd o’r crud i fod yn frenin, priododd dywysoges o Sbaen, a bu farw yn Llwydlo yn bymtheg oed, a dwy deyrnas yn galaru amdano. Ni theyrnasodd erioed, ond am bymtheg mlynedd cariodd obeithion cenedl.",
     "|| Ganed | 20 Medi 1486, Caerwynt",
     "|| Rhieni | Harri Tudur (Harri VII) ac Elisabeth o Efrog",
     "|| Enwyd ar ôl | Arthur, brenin y Brythoniaid",

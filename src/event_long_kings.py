@@ -462,7 +462,7 @@ LONG["Rhodri gains Powys"] = dict(
                       "Colofn Eliseg, a godwyd gan Gyngen, olaf hen frenhinoedd Powys.", 3888, 4861),
     },
     en=[
-        "King Cyngen of Powys, who raised the Pillar of Eliseg, went on pilgrimage to Rome and died there. He was the last of the old line of the kings of Powys, and Powys passed to his nephew Rhodri, joining it to Gwynedd.[[cite:pk-cyngen-dwb,ki-brut-early]]",
+        "King Cyngen of Powys, who raised the Pillar of Eliseg, went on pilgrimage to Rome and died there. He was the last of the old line of the kings of Powys, and after Cyngen died in Rome about AD 855, Powys came to Rhodri Mawr, joining it to Gwynedd.[[cite:pk-cyngen-dwb,ki-brut-early]]",
         "|| When | 854 or 855",
         "|| Who | Cyngen ap Cadell, king of Powys from 808",
         "|| Heir | Rhodri ap Merfyn, son of his sister Nest",
@@ -474,7 +474,7 @@ LONG["Rhodri gains Powys"] = dict(
         "!! pillar",
     ],
     cy=[
-        "Aeth y brenin Cyngen o Bowys, a gododd Golofn Eliseg, ar bererindod i Rufain a bu farw yno. Ef oedd olaf hen linach brenhinoedd Powys, ac aeth Powys i’w nai Rhodri, gan ei huno â Gwynedd.[[cite:pk-cyngen-dwb,ki-brut-early]]",
+        "Aeth y brenin Cyngen o Bowys, a gododd Golofn Eliseg, ar bererindod i Rufain a bu farw yno. Ef oedd olaf hen linach brenhinoedd Powys, ac wedi i Gyngen farw yn Rhufain tua 855 OC, daeth Powys i Rodri Mawr, gan ei huno â Gwynedd.[[cite:pk-cyngen-dwb,ki-brut-early]]",
         "|| Pryd | 854 neu 855",
         "|| Pwy | Cyngen ap Cadell, brenin Powys o 808",
         "|| Etifedd | Rhodri ap Merfyn, mab ei chwaer Nest",
@@ -1321,12 +1321,12 @@ LONG["The Ricemarch Psalter"] = dict(
                       "Ffolio 78 cefn y sallwyr: Salm 56, ‘Miserere mei Deus’, yn agor â llythyren Ieuan o fwystfilod clymog.", 8048, 12778),
     },
     en=[
-        "At Llanbadarn Fawr, Sulien’s sons made a book of psalms: written by the scribe Ithael, painted by Ieuan, with verses by Rhygyfarch himself, who names all three in it.[[cite:k3-gameson,g11-lloyd-church,k3-lawlor]]",
+        "At Llanbadarn Fawr the scribe Ithael copied a book of psalms and Ieuan ap Sulien illuminated it, and Ieuan’s brother Rhygyfarch composed the Latin verses in it, which name all three.[[cite:k3-gameson,g11-lloyd-church,k3-lawlor]]",
         "|| When | Between 1064 and 1082",
         "|| Where | Llanbadarn Fawr",
         "|| Now | Trinity College Dublin, MS 50",
         "## An old Welsh hand",
-        "It is written in the same hand as the copy of Augustine’s De Trinitate that Ieuan made at his father’s request, which J. E. Lloyd valued as a specimen of the old Welsh handwriting of Sulien’s school.[[cite:g11-lloyd-church]]",
+        "It shows the same tradition of writing at Llanbadarn Fawr as the copy of Augustine’s De Trinitate that Ieuan made at his father’s request, which J. E. Lloyd valued as a specimen of the old Welsh handwriting of Sulien’s school. Ithael was the Psalter’s principal scribe; Ieuan illustrated it and copied the De Trinitate.[[cite:g11-lloyd-church]]",
         "!! psalter",
         "## A family book",
         "Rhygyfarch’s own Latin verses are in it, and his brother Ieuan illuminated it.[[cite:ki-rhyg-dwb,k3-gameson,g11-lloyd-church]]",
@@ -1334,12 +1334,12 @@ LONG["The Ricemarch Psalter"] = dict(
         "The book is kept today at Trinity College Dublin. Besides the psalms it holds Jerome’s martyrology, the roll of the saints and their days.[[cite:k3-lawlor,g11-lloyd-church]]",
     ],
     cy=[
-        "Yn Llanbadarn Fawr, gwnaeth meibion Sulien lyfr salmau: wedi’i ysgrifennu gan yr ysgrifydd Ithael, wedi’i baentio gan Ieuan, gyda phenillion gan Rygyfarch ei hun, sy’n enwi’r tri ynddo.[[cite:k3-gameson,g11-lloyd-church,k3-lawlor]]",
+        "Yn Llanbadarn Fawr copïodd yr ysgrifydd Ithael lyfr salmau ac addurnodd Ieuan ap Sulien ef, a chyfansoddodd Rhygyfarch, brawd Ieuan, y penillion Lladin sydd ynddo, sy’n enwi’r tri.[[cite:k3-gameson,g11-lloyd-church,k3-lawlor]]",
         "|| Pryd | Rhwng 1064 a 1082",
         "|| Ble | Llanbadarn Fawr",
         "|| Heddiw | Coleg y Drindod, Dulyn, MS 50",
         "## Hen law Gymreig",
-        "Fe’i hysgrifennwyd yn yr un llaw â’r copi o De Trinitate Awstin a wnaeth Ieuan ar gais ei dad, copi a brisiai J. E. Lloyd fel enghraifft o hen lawysgrifen Gymreig ysgol Sulien.[[cite:g11-lloyd-church]]",
+        "Mae’n dangos yr un traddodiad ysgrifennu yn Llanbadarn Fawr â’r copi o De Trinitate Awstin a wnaeth Ieuan ar gais ei dad, copi a brisiai J. E. Lloyd fel enghraifft o hen lawysgrifen Gymreig ysgol Sulien. Ithael oedd prif ysgrifydd y Sallwyr; Ieuan a’i addurnodd ac a gopïodd y De Trinitate.[[cite:g11-lloyd-church]]",
         "!! psalter",
         "## Llyfr teulu",
         "Mae penillion Lladin Rhygyfarch ei hun ynddo, a’i frawd Ieuan a’i haddurnodd.[[cite:ki-rhyg-dwb,k3-gameson,g11-lloyd-church]]",
@@ -1422,8 +1422,8 @@ LONG["The Four Branches are written"] = dict(
     top="white",
     figs={
         "white": fig("Llyfr Gwyn Rhydderch f.61.r.png", "Scribes of the White Book of Rhydderch", CC0,
-                     "A page of the White Book of Rhydderch, copied about 1350, the oldest book that holds the Four Branches.",
-                     "Tudalen o Lyfr Gwyn Rhydderch, a gopïwyd tua 1350, y llyfr hynaf sy’n cadw’r Pedair Cainc.", 1597, 2370),
+                     "A page of the White Book of Rhydderch, copied about 1350. It holds the earliest surviving complete text of the Four Branches of the Mabinogi; older fragments survive in Peniarth 6.",
+                     "Tudalen o Lyfr Gwyn Rhydderch, a gopïwyd tua 1350. Ynddo y mae’r testun cyflawn cynharaf sydd wedi goroesi o Bedair Cainc y Mabinogi; mae darnau hŷn wedi goroesi yn Peniarth 6.", 1597, 2370),
     },
     en=[
         "A Welsh writer whose name we do not know for certain shaped the Four Branches of the Mabinogi, the stories of Pwyll, Branwen, Manawydan and Math: a masterpiece of medieval storytelling.[[cite:g34-mabinogi-net,g11-breeze-dates]]",

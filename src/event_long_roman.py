@@ -1492,7 +1492,7 @@ LONG["Patrick taken by Irish raiders"] = dict(
                       "Sant Padrig mewn ffenestr liw.", 2388, 2991),
     },
     en=[
-        "In about the year 400, Irish raiders came ashore in the west of Britain and carried off a boy of sixteen. His name was Patrick. He was a Briton, the son of a deacon, and he would spend six years as a slave in Ireland before he escaped and came home. Years later he went back of his own will, to bring the faith to the people who had enslaved him. In Wales it has long been said that his home was at Banwen, near Neath.[[cite:ro-confessio,g37-bbc-banwen]]",
+        "In about the year 400, Irish raiders came ashore in the west of Britain and carried off a boy of sixteen. His name was Patrick. He was a Briton, the son of a deacon, and he would spend six years as a slave in Ireland before he escaped and came home. Years later he went back of his own will, to preach Christianity in the country where he had been enslaved. In Wales it has long been said that his home was at Banwen, near Neath.[[cite:ro-confessio,g37-bbc-banwen]]",
         "|| When | About AD 400",
         "|| Where | Bannavem Taburniae, his father’s home; Welsh tradition holds it was Banwen",
         "|| Who | Patrick, son of the deacon Calpurnius, grandson of the priest Potitus",
@@ -1510,7 +1510,7 @@ LONG["Patrick taken by Irish raiders"] = dict(
         "He went. The boy taken from Wales became the apostle of Ireland, and every year on the seventeenth of March the whole world remembers him.",
     ],
     cy=[
-        "Tua’r flwyddyn 400, daeth ysbeilwyr o Iwerddon i’r lan yng ngorllewin Prydain a chipio bachgen un ar bymtheg oed. Padrig oedd ei enw. Brython ydoedd, mab i ddiacon, a byddai’n treulio chwe blynedd yn gaethwas yn Iwerddon cyn dianc a dod adref. Flynyddoedd yn ddiweddarach aeth yn ôl o’i wirfodd, i ddod â’r ffydd i’r bobl a’i caethiwodd. Yng Nghymru dywedwyd ers tro mai ym Manwen, ger Castell-nedd, yr oedd ei gartref.[[cite:ro-confessio,g37-bbc-banwen]]",
+        "Tua’r flwyddyn 400, daeth ysbeilwyr o Iwerddon i’r lan yng ngorllewin Prydain a chipio bachgen un ar bymtheg oed. Padrig oedd ei enw. Brython ydoedd, mab i ddiacon, a byddai’n treulio chwe blynedd yn gaethwas yn Iwerddon cyn dianc a dod adref. Flynyddoedd yn ddiweddarach aeth yn ôl o’i wirfodd, i bregethu Cristnogaeth yn y wlad lle bu’n gaethwas. Yng Nghymru dywedwyd ers tro mai ym Manwen, ger Castell-nedd, yr oedd ei gartref.[[cite:ro-confessio,g37-bbc-banwen]]",
         "|| Pryd | Tua OC 400",
         "|| Ble | Bannavem Taburniae, cartref ei dad; mae traddodiad Cymru yn dal mai Banwen ydoedd",
         "|| Pwy | Padrig, mab y diacon Calpurnius, ŵyr yr offeiriad Potitus",

@@ -645,7 +645,7 @@ ADD["person:ian-woosnam"] = dict(
         "Olazábal drew level with a birdie at the 14th, and an eagle putt from Watson made it a three-way tie. On the 18th Woosnam drove over the fairway bunkers: ‘I used to hit the ball such a long way,’ he said. He missed the green on the left but pitched to a few feet, and when Watson failed to save par, Woosnam holed his putt for the par that won the Masters by a single shot.[[cite:f17a-sky-woosnam,f17a-gm-woosnam30,f17a-et-woosnam]]",
         "## The Green Jacket",
         "He swept his caddie, Phil ‘Wobbly’ Morbey, off his feet, and received the green jacket from Nick Faldo. ‘It was the greatest achievement of my career and something I had dreamed of for many years,’ he said. ‘Winning the Masters allowed me to be recognised as a household name.’[[cite:f17a-sky-woosnam,f17a-et-woosnam]]",
-        'He held the world number one place from 21 April 1991 until 21 March 1992. Years later, at a dinner in Cardiff, the former First Minister Rhodri Morgan welcomed him into the Welsh Sports Hall of Fame.[[cite:g60-gm-woosnam,g60-et-woosnam-hof]]',
+        'Woosnam first reached world number one on 7 April 1991 and stayed at the top for 50 weeks. Years later, at a dinner in Cardiff, the former First Minister Rhodri Morgan welcomed him into the Welsh Sports Hall of Fame.[[cite:g60-gm-woosnam,g60-et-woosnam-hof]]',
         "From the border course at Llanymynech, where he learned the game, to the green jacket at Augusta, the farmer’s son from the Welsh border had reached the very top of the game, and he had become, that week, the best golfer in the world.[[cite:g60-et-woosnam,f17a-et-woosnam]]",
     ],
     cy=[
@@ -660,7 +660,7 @@ ADD["person:ian-woosnam"] = dict(
         "Daeth Olazábal yn gyfartal â birdie ar y 14eg, a gwnaeth pytiad eryr gan Watson hi’n gyfartal rhwng y tri. Ar y 18fed tarawodd Woosnam dros y bynceri: ‘Arferwn daro’r bêl mor bell,’ meddai. Methodd y lawnt ar y chwith ond sglodiodd i ychydig droedfeddi, a phan fethodd Watson achub ei bar, suddodd Woosnam ei bytiad am y par a enillodd y Masters o un ergyd.[[cite:f17a-sky-woosnam,f17a-gm-woosnam30,f17a-et-woosnam]]",
         "## Y siaced werdd",
         "Cododd ei gadi, Phil ‘Wobbly’ Morbey, oddi ar ei draed, a derbyniodd y siaced werdd gan Nick Faldo. ‘Dyna gamp fwyaf fy ngyrfa, a rhywbeth y breuddwydiais amdano ers blynyddoedd,’ meddai. ‘Gwnaeth ennill y Masters fy enw’n gyfarwydd ym mhob tŷ.’[[cite:f17a-sky-woosnam,f17a-et-woosnam]]",
-        'Daliodd safle rhif un y byd o 21 Ebrill 1991 hyd 21 Mawrth 1992. Flynyddoedd wedyn, mewn cinio yng Nghaerdydd, croesawodd y cyn-Brif Weinidog Rhodri Morgan ef i Oriel Anfarwolion Chwaraeon Cymru.[[cite:g60-gm-woosnam,g60-et-woosnam-hof]]',
+        'Cyrhaeddodd Woosnam rif un y byd am y tro cyntaf ar 7 Ebrill 1991 ac arhosodd ar y brig am 50 wythnos. Flynyddoedd wedyn, mewn cinio yng Nghaerdydd, croesawodd y cyn-Brif Weinidog Rhodri Morgan ef i Oriel Anfarwolion Chwaraeon Cymru.[[cite:g60-gm-woosnam,g60-et-woosnam-hof]]',
         "O’r cwrs ar y ffin yn Llanymynech, lle dysgodd y gêm, i’r siaced werdd yn Augusta, yr oedd mab y fferm o’r gororau wedi cyrraedd copa’r gêm, ac wedi dod, yr wythnos honno, yn golffiwr gorau’r byd.[[cite:g60-et-woosnam,f17a-et-woosnam]]",
     ],
 )

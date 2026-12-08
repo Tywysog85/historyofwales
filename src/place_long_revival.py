@@ -112,7 +112,7 @@ CITES["lp-trefeca-cy"] = src("Wicipedia", "Wicipedia", "Trefeca", "Welsh Wikiped
                           url="https://cy.wikipedia.org/wiki/Trefeca", lang="cy")
 LONG["trefeca"] = dict(
     en=[
-        "Trefeca lies at the foot of the Black Mountains, near Talgarth. It was the birthplace and home of Howell Harris, the first itinerant preacher in Wales, and here in 1752 he gathered Teulu Trefeca, the Trefeca Family, a Christian community of farmers, craftsmen and printers.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
+        "Trefeca lies at the foot of the Black Mountains, near Talgarth. It was the birthplace and home of Howell Harris, a pioneering itinerant preacher of the Methodist revival in Wales, and here in 1752 he gathered Teulu Trefeca, the Trefeca Family, a Christian community of farmers, craftsmen and printers.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
         "|| Howell Harris | 1714–1773[[cite:pv-harris-dwb]]",
         "|| Teulu Trefeca | 1752[[cite:g12-cadw-trefeca,pv-harris-dwb]]",
         "|| Coleg Trefeca | Grade II*[[cite:ag-cadw-trefeca]]",
@@ -131,7 +131,7 @@ LONG["trefeca"] = dict(
         "Coleg Trefeca is today the lay training centre of the Presbyterian Church of Wales, with a museum on the site. Harris died on 21 July 1773 and lies by the altar rails of Talgarth church, and a letter from Trefeca says that not fewer than twenty thousand people came to his burial.[[cite:g12-cadw-trefeca,pv-harris-dwb,g61-morgan-harris-funeral]]",
     ],
     cy=[
-        "Saif Trefeca wrth droed y Mynydd Du, ger Talgarth. Yma y ganed ac y bu byw Howel Harris, y pregethwr teithiol cyntaf yng Nghymru, ac yma yn 1752 y casglodd Deulu Trefeca, cymuned Gristnogol o ffermwyr, crefftwyr ac argraffwyr.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
+        "Saif Trefeca wrth droed y Mynydd Du, ger Talgarth. Yma y ganed ac y bu byw Howel Harris, un o bregethwyr teithiol arloesol y diwygiad Methodistaidd yng Nghymru, ac yma yn 1752 y casglodd Deulu Trefeca, cymuned Gristnogol o ffermwyr, crefftwyr ac argraffwyr.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
         "|| Howel Harris | 1714–1773[[cite:pv-harris-dwb]]",
         "|| Teulu Trefeca | 1752[[cite:g12-cadw-trefeca,pv-harris-dwb]]",
         "|| Coleg Trefeca | Gradd II*[[cite:ag-cadw-trefeca]]",

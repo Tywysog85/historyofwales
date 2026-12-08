@@ -23,9 +23,9 @@ PEOPLE_LONG = {
   ["Enwir Aneirin fel bardd Y Gododdin, cyfres o farwnadau i ryfelwyr y Gododdin, pobl Frythonig o ardal Caeredin, a syrthiodd wrth ymosod ar Gatraeth tua 600.",
    "Mae’r gerdd wedi goroesi mewn llawysgrif o’r drydedd ganrif ar ddeg, Llyfr Aneirin. Mae’n dangos bod y Gymraeg ar un adeg yn cael ei siarad ymhell y tu hwnt i ffiniau Cymru heddiw."]),
  "rhodri-mawr": (
-  ["Rhodri ap Merfyn inherited Gwynedd in 844 and, through inheritance and marriage, added Powys and Seisyllwg, ruling much of Wales. In 856 he defeated a Danish Viking force on Anglesey and killed its leader, Horm, a victory celebrated as far away as the court of Charles the Bald.",
+  ["Rhodri ap Merfyn inherited Gwynedd in 844 and, through inheritance and marriage, added Powys and Seisyllwg, ruling much of Wales. In 856, in the years when the Danes were raiding Anglesey, he killed the Viking leader Horm, a victory celebrated as far away as the court of Charles the Bald.",
    "He was killed fighting the English in 878. His descendants founded the dynasties that ruled Gwynedd and Deheubarth for four hundred years."],
-  ["Etifeddodd Rhodri ap Merfyn Wynedd yn 844, a thrwy etifeddiaeth a phriodas ychwanegodd Bowys a Seisyllwg, gan reoli rhan helaeth o Gymru. Yn 856 trechodd lu o Lychlynwyr Danaidd ar Ynys Môn a lladd eu harweinydd, Horm.",
+  ["Etifeddodd Rhodri ap Merfyn Wynedd yn 844, a thrwy etifeddiaeth a phriodas ychwanegodd Bowys a Seisyllwg, gan reoli rhan helaeth o Gymru. Yn 856, yn y blynyddoedd pan oedd y Daniaid yn ysbeilio Ynys Môn, lladdodd arweinydd y Llychlynwyr, Horm.",
    "Lladdwyd ef yn ymladd y Saeson yn 878. Sefydlodd ei ddisgynyddion y llinachau a reolodd Wynedd a Deheubarth am bedwar can mlynedd."]),
  "hywel-dda": (
   ["A grandson of Rhodri Mawr, Hywel ruled Deheubarth and later Gwynedd and Powys too. He visited Rome in 928 and was one of the few Welsh rulers to issue his own coin.",

@@ -7,6 +7,11 @@ from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON,
 from person_long_common import wp, dwb, src
 
 CITES = {}
+CITES["rv6-nt-hafodyllan"] = dict(short=("National Trust", "Yr Ymddiriedolaeth Genedlaethol"), t="The history of Hafod y Llan",
+    by=("National Trust", "Yr Ymddiriedolaeth Genedlaethol"),
+    note=("Hafod y Llan lies on the southern slopes of Snowdon; the nation raised £4 million in 1998 to buy and protect the farm, and Sir Anthony Hopkins gave £1 million as Ambassador for the Snowdonia Appeal.",
+          "Saif Hafod y Llan ar lethrau deheuol yr Wyddfa; casglodd y genedl £4 miliwn yn 1998 i brynu a gwarchod y fferm, a rhoddodd Syr Anthony Hopkins £1 miliwn fel Llysgennad Apêl Eryri."),
+    url="https://www.nationaltrust.org.uk/visit/wales/craflwyn-and-beddgelert/the-history-of-hafod-y-llan", lang="en")
 
 LONG = {}
 CITES["pm-cgra-wiki"] = wp("Clive Granger", "Clive_Granger",
@@ -34,7 +39,7 @@ LONG["clive-granger"] = dict(
         "With Paul Newbold, who came to work with him after his doctorate, he wrote Forecasting Economic Time Series, which became a standard work, and in 1974 the two showed that two unrelated series can seem to move together by chance. It led economists to look again at much of their earlier work.[[cite:g57-nobel-granger-bio,g57-tel-granger]]",
         "## California and the Nobel prize",
         "After more than twenty years at Nottingham he moved in 1974 to the University of California, San Diego. There, with Robert Engle, he developed cointegration, a way of finding the long-run links between figures such as prices and exchange rates that wander up and down. They set it out in the journal Econometrica in 1987.[[cite:g57-ba-granger,g57-tel-granger,g57-nobel-granger-bio]]",
-        "For that work the two men shared the Nobel prize in economics in 2003. Their methods are now used every day by government departments, banks and economists to study financial and economic data.[[cite:g57-nobel-granger-facts,g57-tel-granger]]",
+        "Granger and Engle shared the 2003 Nobel Memorial Prize in Economic Sciences: Granger for his work on cointegration, and Engle for his methods of analysing time series whose volatility changes over time. Their methods are now used every day by government departments, banks and economists to study financial and economic data.[[cite:g57-nobel-granger-facts,g57-tel-granger]]",
         "He turned his methods to the wider world too, forecasting the loss of forest in the Amazon. He married Patricia in 1960, and they had a son, Mark, and a daughter, Claire.[[cite:g57-nobel-granger-bio,g57-ba-granger]]",
         "## Honours",
         "He was knighted in 2005, and soon afterwards Nottingham named its economics building after him. He was a Fellow of the Econometric Society and a Corresponding Fellow of the British Academy.[[cite:g57-ba-granger,g57-tel-granger]]",
@@ -57,7 +62,7 @@ LONG["clive-granger"] = dict(
         "Gyda Paul Newbold, a ddaeth i weithio gydag ef wedi ei ddoethuriaeth, ysgrifennodd Forecasting Economic Time Series, a ddaeth yn waith safonol, ac yn 1974 dangosodd y ddau y gall dwy gyfres ddigyswllt ymddangos fel petaent yn symud gyda’i gilydd ar hap. Arweiniodd hynny economegwyr i edrych eto ar lawer o’u gwaith blaenorol.[[cite:g57-nobel-granger-bio,g57-tel-granger]]",
         "## California a’r wobr Nobel",
         "Wedi dros ugain mlynedd yn Nottingham symudodd yn 1974 i Brifysgol California, San Diego. Yno, gyda Robert Engle, datblygodd gyd-integreiddio, ffordd o ganfod y cysylltiadau hirdymor rhwng ffigurau fel prisiau a chyfraddau cyfnewid sy’n crwydro i fyny ac i lawr. Fe’i cyhoeddwyd ganddynt yn y cylchgrawn Econometrica yn 1987.[[cite:g57-ba-granger,g57-tel-granger,g57-nobel-granger-bio]]",
-        "Am y gwaith hwnnw rhannodd y ddau ddyn wobr Nobel am economeg yn 2003. Defnyddir eu dulliau bob dydd bellach gan adrannau llywodraeth, banciau ac economegwyr i astudio data ariannol ac economaidd.[[cite:g57-nobel-granger-facts,g57-tel-granger]]",
+        "Rhannodd Granger ac Engle Wobr Goffa Nobel yn y Gwyddorau Economaidd yn 2003: Granger am ei waith ar gyd-integreiddio, ac Engle am ei ddulliau o ddadansoddi cyfresi amser y mae eu hanwadalwch yn newid dros amser. Defnyddir eu dulliau bob dydd bellach gan adrannau llywodraeth, banciau ac economegwyr i astudio data ariannol ac economaidd.[[cite:g57-nobel-granger-facts,g57-tel-granger]]",
         "Trodd ei ddulliau at y byd ehangach hefyd, gan ragweld colli coedwig yn yr Amazon. Priododd Patricia yn 1960, a chawsant fab, Mark, a merch, Claire.[[cite:g57-nobel-granger-bio,g57-ba-granger]]",
         "## Anrhydeddau",
         "Fe’i hurddwyd yn farchog yn 2005, ac yn fuan wedyn enwodd Nottingham ei hadeilad economeg ar ei ôl. Roedd yn Gymrawd y Gymdeithas Econometrig ac yn Gymrawd Gohebol yr Academi Brydeinig.[[cite:g57-ba-granger,g57-tel-granger]]",
@@ -302,7 +307,7 @@ CITES["pm-ahop-cy"] = src("Wicipedia", "Wicipedia", "Anthony Hopkins", "Welsh Wi
                           url="https://cy.wikipedia.org/wiki/Anthony_Hopkins", lang="cy")
 LONG["anthony-hopkins"] = dict(
     en=[
-        "Sir Anthony Hopkins, a baker’s son from Margam in Port Talbot, is one of the most distinguished actors Wales has given the world. Laurence Olivier picked him out for the National Theatre, he won two Oscars, the second at eighty-three as the oldest actor ever to win one, and he has given back to Wales, helping to buy Snowdon for the nation.[[cite:g57-grd-hopkins98,g57-bbc-hopkins-bio,g08-bbc-hopkins,g57-bbc-hopkins-snowdon]]",
+        "Sir Anthony Hopkins, a baker’s son from Margam in Port Talbot, is one of the most distinguished actors Wales has given the world. Laurence Olivier picked Hopkins for the National Theatre. Hopkins won two Academy Awards for Best Actor, the second at the age of 83, and he has given back to Wales: in 1998 he gave £1 million to the National Trust appeal that helped buy and protect land on the southern slopes of Yr Wyddfa, including Hafod y Llan.[[cite:g57-grd-hopkins98,g57-bbc-hopkins-bio,g08-bbc-hopkins,g57-bbc-hopkins-snowdon,rv6-nt-hafodyllan]]",
         "|| Born | 31 December 1937, Margam, Port Talbot[[cite:g08-bbc-hopkins]]",
         "|| Trained | Royal Welsh College of Music and Drama; RADA[[cite:g57-bbc-hopkins-bio]]",
         "|| Oscars | The Silence of the Lambs (1991); The Father (2020)[[cite:g57-bbc-hopkins-globe,g08-bbc-hopkins]]",
@@ -326,7 +331,7 @@ LONG["anthony-hopkins"] = dict(
         "He was made a CBE in 1987 and knighted in 1993, and in 1996 the University of Wales, Lampeter, made him an honorary fellow. He won BAFTAs for War and Peace, The Silence of the Lambs and Shadowlands, received the Golden Globes’ Cecil B. DeMille Award for his life’s work in 2006, and in 2008 was made a Fellow of BAFTA. In 2021, in Wales, he accepted BAFTA’s best actor award for The Father.[[cite:g57-bbc-hopkins-bio,g57-bbc-hopkins-globe,g57-bbc-bafta2008,g08-bbc-hopkins]]",
     ],
     cy=[
-        "Mae Syr Anthony Hopkins, mab pobydd o Fargam ym Mhort Talbot, yn un o’r actorion mwyaf nodedig a roddodd Cymru i’r byd. Dewisodd Laurence Olivier ef ar gyfer y Theatr Genedlaethol, enillodd ddau Oscar, yr ail yn wyth deg tri fel yr actor hynaf erioed i ennill un, ac mae wedi rhoi’n ôl i Gymru, gan helpu i brynu’r Wyddfa i’r genedl.[[cite:g57-grd-hopkins98,g57-bbc-hopkins-bio,g08-bbc-hopkins,g57-bbc-hopkins-snowdon]]",
+        "Mae Syr Anthony Hopkins, mab pobydd o Fargam ym Mhort Talbot, yn un o’r actorion mwyaf nodedig a roddodd Cymru i’r byd. Dewisodd Laurence Olivier Hopkins ar gyfer y Theatr Genedlaethol. Enillodd Hopkins ddwy Wobr Academi am yr Actor Gorau, yr ail yn 83 oed, ac mae wedi rhoi’n ôl i Gymru: yn 1998 rhoddodd £1 miliwn i apêl yr Ymddiriedolaeth Genedlaethol a helpodd i brynu a gwarchod tir ar lethrau deheuol yr Wyddfa, gan gynnwys Hafod y Llan.[[cite:g57-grd-hopkins98,g57-bbc-hopkins-bio,g08-bbc-hopkins,g57-bbc-hopkins-snowdon,rv6-nt-hafodyllan]]",
         "|| Ganed | 31 Rhagfyr 1937, Margam, Port Talbot[[cite:g08-bbc-hopkins]]",
         "|| Hyfforddiant | Coleg Brenhinol Cerdd a Drama Cymru; RADA[[cite:g57-bbc-hopkins-bio]]",
         "|| Oscars | The Silence of the Lambs (1991); The Father (2020)[[cite:g57-bbc-hopkins-globe,g08-bbc-hopkins]]",

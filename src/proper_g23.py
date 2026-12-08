@@ -486,6 +486,18 @@ CITES["g23-talyllyn"] = dict(short=("Talyllyn Railway: history", "Rheilffordd Ta
           "Wedi marw Syr Haydn yn 1950 galwodd criw o selogion dan arweiniad y peiriannydd a’r awdur Tom Rolt gyfarfod cyhoeddus yn Birmingham a ffurfio Cymdeithas Cadw Rheilffordd Talyllyn; cymerodd y gymdeithas y rheilffordd drosodd ym mis Chwefror 1951 ac ar 14 Mai 1951 rhedodd ei gwasanaeth cyhoeddus cyntaf, pum taith yn ôl ac ymlaen i Rydyronen; ymunodd y Parch. Wilbert Awdry â’r gymdeithas (rhif 79 oedd ar ei dderbynneb), daeth i’r rheilffordd gyntaf ym mis Awst 1952 a gwirfoddoli’n gard; yn ei ddegfed llyfr yn y Railway Series, Four Little Engines, roedd gan bob injan ar Reilffordd Skarloey efaill ar Dalyllyn, a Rheneas oedd Dolgoch."),
     url="https://www.talyllyn.co.uk/about/history/part6/", lang="en")
 
+CITES["g23-talyllyn-3"] = dict(short=("Talyllyn Railway: history", "Rheilffordd Talyllyn: hanes"), t="Part 3: Passenger traffic starts, 1866",
+    by=("Talyllyn Railway", "Rheilffordd Talyllyn"),
+    note=("The Act of 5 July 1865 created the Talyllyn Railway Company; once the line was built it was inspected by Captain Henry Tyler of the Board of Trade, whose report was dated 25 September 1866; the exact opening date is not recorded, but the Merionethshire Standard of 22 December 1866 notes that the line has opened and a timetable for December issued.",
+          "Creodd Deddf 5 Gorffennaf 1865 Gwmni Rheilffordd Talyllyn; wedi codi’r lein fe’i harchwiliwyd gan y Capten Henry Tyler o’r Bwrdd Masnach, a’i adroddiad wedi’i ddyddio 25 Medi 1866; nid yw union ddyddiad yr agor wedi’i gofnodi, ond noda’r Merionethshire Standard ar 22 Rhagfyr 1866 fod y lein wedi agor a bod amserlen ar gyfer Rhagfyr wedi’i chyhoeddi."),
+    url="https://www.talyllyn.co.uk/about/history/part3/", lang="en")
+
+CITES["g23-talyllyn-8"] = dict(short=("Talyllyn Railway: history", "Rheilffordd Talyllyn: hanes"), t="Part 8: The Nant Gwernol extension",
+    by=("Talyllyn Railway", "Rheilffordd Talyllyn"),
+    note=("Beyond Abergynolwyn the line was extended towards the disused quarry, and a new terminus was built at the foot of the first incline, named Nant Gwernol; the opening ceremony took place on 22 May 1976.",
+          "Y tu hwnt i Abergynolwyn estynnwyd y lein tua’r chwarel segur, a chodwyd gorsaf derfyn newydd wrth droed yr inclein gyntaf, a’i henwi’n Nant Gwernol; cynhaliwyd y seremoni agor ar 22 Mai 1976."),
+    url="https://www.talyllyn.co.uk/about/history/part8/", lang="en")
+
 CITES["g23-coflein-cadfanstone"] = dict(short=("Coflein: Tywyn 2", "Coflein: Tywyn 2"), t="Tywyn 2, inscribed stone, St Cadfan’s Church (NPRN 302689)", by=COFLEIN_BY,
     note=("Tywyn 2, a cross-carved stone pillar with inscriptions in Roman letters, is thought to date to the ninth century; it was first noted in the churchyard in 1698 and now stands in two pieces, 172cm high, at the west end of the north aisle of St Cadfan’s Church; its four inscriptions are the earliest known examples of written Welsh and the only early medieval inscriptions, other than names, in Old Welsh.",
           "Credir bod Tywyn 2, colofn garreg â chroes arni ac arysgrifau mewn llythrennau Rhufeinig, yn perthyn i’r nawfed ganrif; fe’i nodwyd gyntaf yn y fynwent yn 1698 ac mae’n sefyll yn awr mewn dau ddarn, 172cm o uchder, ym mhen gorllewinol eil ogleddol Eglwys Sant Cadfan; ei phedwar arysgrif yw’r enghreifftiau cynharaf y gwyddys amdanynt o Gymraeg ysgrifenedig, a’r unig arysgrifau o’r Oesoedd Canol cynnar, heblaw enwau, mewn Hen Gymraeg."),

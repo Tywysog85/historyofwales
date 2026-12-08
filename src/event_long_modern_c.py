@@ -626,7 +626,7 @@ LONG["Counties with Welsh names"] = dict(
         'ceredigion': fig('Ceredigion-council-aberaeron.jpg', 'Humphrey Bolton', SA2, 'The council offices at Aberaeron, Ceredigion', 'Swyddfeydd y cyngor yn Aberaeron, Ceredigion', 640, 354),
     },
     en=[
-        "On 1 April 1974 the map of Wales was drawn afresh, and the old shires gave way to eight new counties, most of them bearing the names of old Welsh kingdoms.[[cite:g16-senedd-lgtimeline,g16-hl-lgwales1971,g02-cpat-medieval]]",
+        "On 1 April 1974 the map of Wales was drawn afresh, and the old shires gave way to eight new counties, most of them bearing the names of old Welsh kingdoms.[[cite:g16-senedd-lgtimeline,g16-hl-lgwales1971,g02-cpat-medieval]] Clwyd took its name from the River Clwyd and the Clwydian hills.[[cite:rv7-newa-clwyd]]",
         "|| Date | 1 April 1974",
         "|| Counties | Eight, with 37 districts",
         "|| Names | The old divisions of Wales",
@@ -641,7 +641,7 @@ LONG["Counties with Welsh names"] = dict(
         "Monmouthshire, long treated as part of Wales for nearly every purpose of government, became Gwent, and the counties made by the Act still mark out the territory of Wales in law today.[[cite:g16-hl-lgwales1971,g16-senedd-qg-wales]]",
     ],
     cy=[
-        "Ar 1 Ebrill 1974 lluniwyd map Cymru o’r newydd, ac ildiodd yr hen siroedd i wyth sir newydd, y rhan fwyaf yn dwyn enwau hen deyrnasoedd Cymreig.[[cite:g16-senedd-lgtimeline,g16-hl-lgwales1971,g02-cpat-medieval]]",
+        "Ar 1 Ebrill 1974 lluniwyd map Cymru o’r newydd, ac ildiodd yr hen siroedd i wyth sir newydd, y rhan fwyaf yn dwyn enwau hen deyrnasoedd Cymreig.[[cite:g16-senedd-lgtimeline,g16-hl-lgwales1971,g02-cpat-medieval]] Cymerodd Clwyd ei henw oddi wrth afon Clwyd a Bryniau Clwyd.[[cite:rv7-newa-clwyd]]",
         "|| Dyddiad | 1 Ebrill 1974",
         "|| Siroedd | Wyth, gyda 37 dosbarth",
         "|| Enwau | Hen raniadau Cymru",
@@ -897,7 +897,7 @@ LONG["Welsh for every child"] = dict(
         'aber': fig('Ysgol Gymraeg Aberystwyth.jpg', 'PKwicipics', SA3, 'Ysgol Gymraeg Aberystwyth', 'Ysgol Gymraeg Aberystwyth', 4000, 3000),
     },
     en=[
-        'In 1988 the Education Reform Act wrote Welsh into the new National Curriculum, so that it would be taught in every school in Wales. For the first time in history, the law of the land said that every child in Wales should learn the language of Wales.[[cite:mc-era1988,g15-wg-welshined2017]]',
+        'The Education Reform Act 1988 made Cymraeg part of the National Curriculum for maintained schools in Wales. It became compulsory at Key Stages 1 to 3 in 1990, and at Key Stage 4 from September 1999. For the first time in history, the law of the land said that every child in Wales should learn the language of Wales.[[cite:mc-era1988,g15-wg-welshined2017]]',
         '|| Act | Education Reform Act 1988',
         '|| Welsh-speaking schools | Welsh a core subject',
         '|| Other schools in Wales | Welsh a foundation subject',
@@ -949,7 +949,7 @@ LONG["Welsh for every child"] = dict(
         'A century and a half after the Welsh Not, the law of Wales now asks the opposite of the old schools: not that children should leave their language at the school gate, but that every child should carry it out of school with them. Each step was won by people who believed that every child in Wales had a right to the language of Wales.[[cite:g33-bbc-welshnot,g16-gov-act2025]]',
     ],
     cy=[
-        'Yn 1988 ysgrifennodd Deddf Diwygio Addysg y Gymraeg i mewn i’r Cwricwlwm Cenedlaethol newydd, fel y’i dysgid ym mhob ysgol yng Nghymru. Am y tro cyntaf mewn hanes, dywedai cyfraith y wlad y dylai pob plentyn yng Nghymru ddysgu iaith Cymru.[[cite:mc-era1988,g15-wg-welshined2017]]',
+        'Gwnaeth Deddf Diwygio Addysg 1988 y Gymraeg yn rhan o’r Cwricwlwm Cenedlaethol i ysgolion a gynhelir yng Nghymru. Daeth yn orfodol yng Nghyfnodau Allweddol 1 i 3 yn 1990, ac yng Nghyfnod Allweddol 4 o fis Medi 1999. Am y tro cyntaf mewn hanes, dywedai cyfraith y wlad y dylai pob plentyn yng Nghymru ddysgu iaith Cymru.[[cite:mc-era1988,g15-wg-welshined2017]]',
         '|| Deddf | Deddf Diwygio Addysg 1988',
         '|| Ysgolion Cymraeg eu hiaith | Y Gymraeg yn bwnc craidd',
         '|| Ysgolion eraill yng Nghymru | Y Gymraeg yn bwnc sylfaen',
@@ -1158,3 +1158,9 @@ LONG["The miners buy Tower"] = dict(
     ],
     refs=[TOWER_STRENGTH, JOHNES],
 )
+
+CITES["rv7-newa-clwyd"] = dict(short=("North East Wales Archives", "Archifau Gogledd Ddwyrain Cymru"), t="Clwyd County Council records (GB209 CC)",
+    by=("North East Wales Archives", "Archifau Gogledd Ddwyrain Cymru"),
+    note=("Clwyd County Council was created on 1 April 1974 under the Local Government Act 1972 and abolished in 1996; the county took its name from the River Clwyd and the Clwydian hills.",
+          "Crëwyd Cyngor Sir Clwyd ar 1 Ebrill 1974 dan Ddeddf Llywodraeth Leol 1972 a’i ddiddymu yn 1996; cymerodd y sir ei henw oddi wrth afon Clwyd a Bryniau Clwyd."),
+    url="https://www.newa.wales/collections/getrecord/GB209_CC", lang="en")

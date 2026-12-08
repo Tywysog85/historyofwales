@@ -56,6 +56,12 @@ CITES["g35-llangollen-history"] = dict(
     note=("The festival’s own history: the idea came in 1943 from the visit of allied governments in exile to the National Eisteddfod at Bangor; in 1947 groups from seven foreign countries joined choirs from England, Scotland and Wales, 33 choirs in all; by 1953 singers and dancers of 30 nationalities had competed; more than 400,000 competitors from over 140 nationalities have performed on the Llangollen stage; it was nominated for the Nobel Peace Prize in 2004; in 1955 Pavarotti sang with the Corale Rossini of Modena, conducted by his father, which won the male voice choir competition.",
           "Hanes yr ŵyl ei hun: daeth y syniad yn 1943 o ymweliad llywodraethau alltud y cynghreiriaid ag Eisteddfod Genedlaethol Bangor; yn 1947 ymunodd grwpiau o saith gwlad dramor â chorau o Loegr, yr Alban a Chymru, 33 o gorau i gyd; erbyn 1953 roedd cantorion a dawnswyr o 30 o genhedloedd wedi cystadlu; mae dros 400,000 o gystadleuwyr o dros 140 o genhedloedd wedi perfformio ar lwyfan Llangollen; fe’i henwebwyd am Wobr Heddwch Nobel yn 2004; yn 1955 canodd Pavarotti gyda Corale Rossini o Modena, dan arweiniad ei dad, a enillodd gystadleuaeth y corau meibion."),
     url="https://international-eisteddfod.co.uk/about-us/history/", lang="en")
+CITES["g35-llangollen-2021"] = dict(
+    short=("Llangollen International Eisteddfod", "Eisteddfod Ryngwladol Llangollen"), t="Covid-19 update: Participant FAQs",
+    by=("Llangollen International Musical Eisteddfod", "Eisteddfod Gerddorol Ryngwladol Llangollen"),
+    note=("Llangollen 2021 Online would be a purely digital event, as it would not be possible to hold live concerts or competitions because of the ongoing coronavirus pandemic; the programme was expected to run from 6 to 11 July 2021.",
+          "Byddai Llangollen 2021 Ar-lein yn ddigwyddiad digidol yn unig, gan na fyddai modd cynnal cyngherddau na chystadlaethau byw oherwydd pandemig y coronafeirws; disgwylid i’r rhaglen redeg rhwng 6 ac 11 Gorffennaf 2021."),
+    url="https://eisteddfodcompetitions.co.uk/how-to-apply/participant-faqs/", lang="en")
 
 CITES["g35-new-llangollen"] = dict(
     short=("North East Wales", "Gogledd Ddwyrain Cymru"), t="The Story of the Llangollen International Eisteddfod",
@@ -143,7 +149,7 @@ CITES["g35-urdd-peacehistory"] = dict(short=("Urdd Gobaith Cymru", "Urdd Gobaith
 CITES["g35-wcia-peace"] = dict(short=("Cymru Global (WCIA)", "Cymru Global (WCIA)"), t="‘World Peace Day’ #OTD 18 May 1922: Celebrating a Centenary for Wales’ Youth Message of Peace & Goodwill",
     by=("Craig Owen, Welsh Centre for International Affairs (Cymru Global), 12 May 2022", "Craig Owen, Canolfan Materion Rhyngwladol Cymru (Cymru Global), 12 Mai 2022"),
     note=("The message, first called the Children’s World Wireless Message, was first broadcast on 28 June 1922 from the Leafield wireless station, after plans for Caernarfon fell through, and from the newly equipped Eiffel Tower; it was organised by the Welsh League of Nations Union under the Rev. Gwilym Davies and passed to the Urdd in 1954.",
-          "Darlledwyd y neges, a elwid gyntaf yn Children’s World Wireless Message, am y tro cyntaf ar 28 Mehefin 1922 o orsaf ddiwifr Leafield, wedi i’r cynllun i’w hanfon o Gaernarfon fethu, ac o Dŵr Eiffel a oedd newydd ei offeryn; Undeb Cynghrair y Cenhedloedd Cymru dan y Parch. Gwilym Davies a’i trefnai, ac aeth i ofal yr Urdd yn 1954."),
+          "Darlledwyd y neges, a elwid gyntaf yn Children’s World Wireless Message, am y tro cyntaf ar 28 Mehefin 1922 o orsaf ddiwifr Leafield, wedi i’r cynllun i’w hanfon o Gaernarfon fethu, ac o Dŵr Eiffel, a oedd newydd gael offer diwifr; Undeb Cynghrair y Cenhedloedd Cymru dan y Parch. Gwilym Davies a’i trefnai, ac aeth i ofal yr Urdd yn 1954."),
     url="https://cymru.global/cymru-global-news/cymru-global-history/neges100/", lang="en")
 
 CITES["g35-he-strike1926"] = dict(short=("Historic England", "Historic England"), t="Britain Brought to a Standstill: The General Strike of 1926",

@@ -371,7 +371,7 @@ ADD["person:ken-follett"] = dict(
         "September 2010. It opens: ‘On the day King George V was crowned at Westminster Abbey in London, Billy Williams went "
         "down the pit in Aberowen, South Wales.’[[cite:f18a-follett-giants]]",
         "Aberowen is a town of the novel, but the coalfield around it was real, and at its height. In 1913 the South Wales "
-        "coalfield reached its peak of production and manpower: 56 million tons, and 232,800 men.[[cite:ic-agor-time]] Before "
+        "coalfield reached its peak of production: 56 million tons, raised by 232,800 men.[[cite:ic-agor-time]] Before "
         "the First World War Welsh coal was in unprecedented demand, most of it to fuel the battleships of the Royal "
         "Navy.[[cite:g09-aber-universal]]",
         "It was dangerous work. At ten past eight on the morning of 14 October 1913, as the 950 men of the day shift began "
@@ -409,7 +409,7 @@ ADD["person:ken-follett"] = dict(
         "Mae’n agor: ‘On the day King George V was crowned at Westminster Abbey in London, Billy Williams went down the pit in "
         "Aberowen, South Wales.’[[cite:f18a-follett-giants]]",
         "Tref yn y nofel yw Aberowen, ond roedd y maes glo o’i chwmpas yn real, ac ar ei anterth. Yn 1913 cyrhaeddodd maes glo "
-        "de Cymru ei uchafbwynt o ran cynnyrch a gweithlu: 56 miliwn tunnell, a 232,800 o ddynion.[[cite:ic-agor-time]] Cyn y "
+        "de Cymru ei uchafbwynt o ran cynnyrch: 56 miliwn tunnell, wedi’u codi gan 232,800 o ddynion.[[cite:ic-agor-time]] Cyn y "
         "Rhyfel Byd Cyntaf roedd galw digynsail am lo Cymru, y rhan fwyaf ohono i yrru llongau rhyfel y Llynges "
         "Frenhinol.[[cite:g09-aber-universal]]",
         "Roedd yn waith peryglus. Am ddeng munud wedi wyth fore 14 Hydref 1913, wrth i 950 o ddynion y shifft ddydd ddechrau "
@@ -1144,7 +1144,7 @@ ADD["town:town-porthmadog"] = dict(
         "When the reservoir of a new power station drowned the old route, the railway built the Deviation, begun in 1965, "
         "with a spiral at Dduallt to gain height and a new tunnel of 275 yards, largely by the work of "
         "volunteers.[[cite:g42-frheritage]] The line reopened all the way to Blaenau Ffestiniog in 1982.[[cite:g42-dailypost-ffr2005]] "
-        "Among its treasures was Little Wonder, the first double Fairlie, with a central boiler on swivelling powered bogies "
+        "Among its treasures was Little Wonder, the Ffestiniog Railway’s first double Fairlie, with a central boiler on swivelling powered bogies "
         "at each end, which had twice the power and could still take the tight curves.[[cite:g42-frheritage]]",
         "## The Welsh Highland Comes Home",
         "In 2011 a second line reached the harbour. The rebuilt Welsh Highland Railway had reopened in stages from Caernarfon "
@@ -1183,7 +1183,7 @@ ADD["town:town-porthmadog"] = dict(
         "Pan foddodd cronfa ddŵr gorsaf bŵer newydd yr hen lwybr, adeiladodd y rheilffordd y Gwyriad, a ddechreuwyd yn 1965, "
         "gyda throell yn Nduallt i ennill uchder a thwnnel newydd 275 llath, drwy waith gwirfoddolwyr gan mwyaf.[[cite:g42-frheritage]] "
         "Ailagorodd y lein yr holl ffordd i Flaenau Ffestiniog yn 1982.[[cite:g42-dailypost-ffr2005]] Ymhlith ei thrysorau roedd "
-        "Little Wonder, y Fairlie dwbl cyntaf, gyda boeler canolog ar bogis pŵer troellog ym mhob pen, a oedd â dwywaith y "
+        "Little Wonder, Fairlie dwbl cyntaf Rheilffordd Ffestiniog, gyda boeler canolog ar bogis pŵer troellog ym mhob pen, a oedd â dwywaith y "
         "nerth ac a allai ddal i gymryd y troeon tyn.[[cite:g42-frheritage]]",
         "## Rheilffordd Eryri’n dod adref",
         "Yn 2011 cyrhaeddodd ail lein yr harbwr. Roedd Rheilffordd Eryri wedi’i hailadeiladu a’i hailagor fesul cam o "

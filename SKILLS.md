@@ -79,6 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Batches of outside review fixes (8 Dec 2026):** one writer helper per review list, a different helper second-checks it (prefix new cite keys `rv<N>-`, keys are global). `src/cymraeg_rule.py` wrongly turns "Welsh title", "Welsh championship" and "the Welsh <noun>" into Cymraeg/Cymry: reword, or quote book titles. Official constituency names (Caerdydd Penarth, Ceredigion Penfro) are kept by `KEEP_AFTER`/`KEEP_BEFORE` in `src/placename_rule.py`. A long read's age comes from `ITEM_TO` in `src/ages12.py`.
 - **Screenshot-only reports (8 Dec 2026):** GoatCounter phone screenshots are ~270 px wide; crop in thirds and upscale ×3 with PIL before reading the paths. Measure with `short_reads.words` on the live page (`curl`), no build needed for a check.
 - **Second fact-check in a daily batch (8 Dec 2026, Dictionary day 9):** 3 writers, then one checker helper (no worktree, edits `src/` in place) against `_research/<day>/`; ~6 min for 9 pages, found 16 slips (unsourced "first", a two-sided death place, added doubt). Coflein's "cattle rubbing stone" asides count as added doubt: leave them out.
 - **Saint pictures when the cloud is blocked (8 Dec 2026):** the build stops on any picture still loading from Wikimedia. Have the PC (Remote Control) download each chosen file from `Special:FilePath/<name>?width=1280` into `_work\saints\dlNN\`, stage them with `device_stage_files`, then save the two WebP sizes under `fetch_photos.pid(name)` and add the `src/photo_files.json` line (the same code as `tools/fetch_photos.py`). Saints runs now split: grows merged at night, new saints after the 9 AM picture round.

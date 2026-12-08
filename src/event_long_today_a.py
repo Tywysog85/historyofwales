@@ -278,7 +278,7 @@ LONG["The first Assembly election"] = dict(
         'bridges': fig('Bridges between Senedd and Crickhowell House.jpg', 'Seth Whales', PD, 'The bridges joining Tŷ Hywel to the Senedd', 'Y pontydd sy’n cysylltu Tŷ Hywel â’r Senedd', 2816, 2112),
     },
     en=[
-        "On Thursday 6 May 1999 Wales went to the polls to elect a national body of its own for the very first time.[[cite:g17-bbc-devo-timeline]]",
+        "On Thursday 6 May 1999 Wales went to the polls to elect its first devolved National Assembly.[[cite:g17-bbc-devo-timeline]]",
         "|| Polling day | 6 May 1999",
         "|| Turnout | 46.3 per cent",
         "|| Seats | Labour 28, Plaid Cymru 17, Conservatives 9, Liberal Democrats 6",
@@ -292,7 +292,7 @@ LONG["The first Assembly election"] = dict(
         "Alun Michael of Labour became the first to lead the new Assembly’s government, with the title of First Secretary.[[cite:g17-bbc-devo-timeline,g17-leg-gowa1998]]",
     ],
     cy=[
-        "Ddydd Iau 6 Mai 1999 aeth Cymru i’r blychau pleidleisio i ethol corff cenedlaethol ei hun am y tro cyntaf erioed.[[cite:g17-bbc-devo-timeline]]",
+        "Ddydd Iau 6 Mai 1999 aeth Cymru i’r blychau pleidleisio i ethol ei Chynulliad Cenedlaethol datganoledig cyntaf.[[cite:g17-bbc-devo-timeline]]",
         "|| Diwrnod pleidleisio | 6 Mai 1999",
         "|| Pleidleisiodd | 46.3 y cant",
         "|| Seddau | Llafur 28, Plaid Cymru 17, Ceidwadwyr 9, Democratiaid Rhyddfrydol 6",
@@ -549,7 +549,7 @@ LONG["Free prescriptions"] = dict(
         'crynant': fig('M W Phillips Chemist shop in Crynant - geograph.org.uk - 6359196.jpg', 'Jaggery', SA2, 'The chemist’s shop in Crynant', 'Siop fferyllydd y Creunant', 1503, 1600),
     },
     en=[
-        "In 2007 Wales abolished prescription charges, the first health service in the United Kingdom to make every prescription free.[[cite:ta-rx-sochealth]][[cite:g17-sochealth-rx]]",
+        "In 2007 Wales abolished NHS prescription charges, the first health service in the United Kingdom to do so.[[cite:ta-rx-sochealth]][[cite:g17-sochealth-rx]]",
         "|| Charges ended | 2007",
         "|| First | Of the four home nations",
         "|| Northern Ireland | Followed in 2010",
@@ -561,7 +561,7 @@ LONG["Free prescriptions"] = dict(
         "The health services of Scotland and Northern Ireland later followed where Wales had led.[[cite:ta-rx-sochealth]]",
     ],
     cy=[
-        "Yn 2007 diddymodd Cymru daliadau presgripsiwn, y gwasanaeth iechyd cyntaf yn y Deyrnas Unedig i wneud pob presgripsiwn yn rhad ac am ddim.[[cite:ta-rx-sochealth]][[cite:g17-sochealth-rx]]",
+        "Yn 2007 diddymodd Cymru daliadau presgripsiwn y GIG, y gwasanaeth iechyd cyntaf yn y Deyrnas Unedig i wneud hynny.[[cite:ta-rx-sochealth]][[cite:g17-sochealth-rx]]",
         "|| Daeth y taliadau i ben | 2007",
         "|| Cyntaf | O bedair gwlad Prydain",
         "|| Gogledd Iwerddon | Dilynodd yn 2010",
@@ -695,7 +695,7 @@ LONG["Law-making powers"] = dict(
         'siambr': fig('Y Siambr The Chamber (51845941381).jpg', 'Senedd Cymru', BY2, 'The Siambr, where Wales makes its laws', 'Y Siambr, lle mae Cymru’n gwneud ei chyfreithiau', 4256, 2832),
     },
     en=[
-        "On 3 March 2011 Wales voted by almost two to one to give its Assembly the power to make laws in every field it looked after, without asking Westminster.[[cite:g17-bbc-ref2011]]",
+        "On 3 March 2011 Wales voted by almost two to one to give the National Assembly the power to pass Acts on devolved subjects without seeking Westminster approval case by case. The new powers came into force on 5 May 2011. Schedule 7 to the Government of Wales Act 2006 set out the subjects and exceptions.[[cite:g17-bbc-ref2011,g17-leg-wsi2011-1011]]",
         "|| Polling day | 3 March 2011",
         "|| Yes | 517,132, or 63.5 per cent",
         "|| No | 297,380",
@@ -709,7 +709,7 @@ LONG["Law-making powers"] = dict(
         "From then on the Assembly could make laws in all twenty fields without the agreement of the UK Parliament. The First Minister, Carwyn Jones, said: “Today an old nation came of age.”[[cite:g17-bbc-ref2011,g17-leg-wsi2011-1011]]",
     ],
     cy=[
-        "Ar 3 Mawrth 2011 pleidleisiodd Cymru o bron i ddau i un i roi’r pŵer i’w Chynulliad wneud deddfau ym mhob maes yr oedd yn gofalu amdano, heb ofyn i San Steffan.[[cite:g17-bbc-ref2011]]",
+        "Ar 3 Mawrth 2011 pleidleisiodd Cymru o bron i ddau i un i roi’r pŵer i’r Cynulliad Cenedlaethol basio Deddfau ar bynciau datganoledig heb geisio cymeradwyaeth San Steffan fesul achos. Daeth y pwerau newydd i rym ar 5 Mai 2011. Atodlen 7 i Ddeddf Llywodraeth Cymru 2006 a osododd y pynciau a’r eithriadau.[[cite:g17-bbc-ref2011,g17-leg-wsi2011-1011]]",
         "|| Diwrnod pleidleisio | 3 Mawrth 2011",
         "|| Ie | 517,132, neu 63.5 y cant",
         "|| Na | 297,380",

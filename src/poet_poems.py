@@ -47,6 +47,13 @@ POETS = {
     "iolo-morganwg": dict(lists=[("groups", "iolo", "Poems", None)], lib=[("iolo-poems-1794", None)]),
 }
 
+SHE = {"ann-griffiths"}  # women poets: "Read her poems", "Darllen ei cherddi"
+
+
+def _head(slug, bi):
+    return bi("Read her poems", "Darllen ei cherddi") if slug in SHE else bi("Read his poems", "Darllen ei gerddi")
+
+
 SHOW = 12  # longer lists show this many, the rest behind "Show all"
 
 
@@ -72,7 +79,7 @@ def lists_for(slug):
             seen.add((href, en))
             items.append((href, en, cy))
         if items:
-            h = head or ((g["en"], g["cy"]) if not word else ("His poems", "Ei gerddi"))
+            h = head or ((g["en"], g["cy"]) if not word else (("Her poems", "Ei cherddi") if slug in SHE else ("His poems", "Ei gerddi")))
             out.append((h[0], h[1], f"texts.html#poems-{gid}" if src == "poems" else None, items))
     return out
 
@@ -106,7 +113,7 @@ def box(slug, bi, e):
         parts.append(f'<h3>{bi(hen, hcy)}{more}</h3>{lst}')
     libs = lib_buttons(slug, bi)
     word_en = "poem" if n == 1 else "poems"
-    return (f'<div class="poet-poems" id="his-poems"><h2>{bi("Read his poems", "Darllen ei gerddi")}</h2>'
+    return (f'<div class="poet-poems" id="his-poems"><h2>{_head(slug, bi)}</h2>'
             f'<p class="pp-intro">{bi(f"{n} {word_en} on this site. Each one opens the page that gives it.", f"{n} o gerddi ar y wefan hon. Mae pob un yn agor y dudalen sy’n ei rhoi.")}</p>'
             + (f'<p class="l-links">{" ".join(libs)}</p>' if libs else "")
             + "".join(parts) + "</div>")
@@ -114,4 +121,4 @@ def box(slug, bi, e):
 
 def jump(slug, bi):
     """A button in the top strip of the page that goes straight down to the box."""
-    return f'<a class="btn solid" href="#his-poems">{bi("Read his poems", "Darllen ei gerddi")} ↓</a>' if lists_for(slug) else ""
+    return f'<a class="btn solid" href="#his-poems">{_head(slug, bi)} ↓</a>' if lists_for(slug) else ""

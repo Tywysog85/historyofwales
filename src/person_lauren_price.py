@@ -91,7 +91,7 @@ _c("lpr-espn-undisputed", "ESPN, 2026", "Lauren Price dominates Michaela Kotasko
 C = "lpr-"
 LONG["lauren-price"] = dict(
     en=[
-        "Lauren Price of Ystrad Mynach, in the Rhymney Valley of Glamorgan, has been a world champion kickboxer, a footballer for Wales, an Olympic champion and a world champion boxer. She was the first boxer from Wales, man or woman, to win Olympic gold, in 2024 she became Wales’ first woman world champion in professional boxing, and on 20 November 2026 she became Wales’ first undisputed world champion.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-world,lpr-sky-undisputed]]",
+        "Lauren Price of Ystrad Mynach, in the Rhymney Valley of Glamorgan, has been a world champion kickboxer, a footballer for Wales, an Olympic champion and a world champion boxer. She was the first boxer from Wales, man or woman, to win Olympic gold. In 2024 she became Wales’ first woman world champion in professional boxing, and on 20 November 2026 she became Wales’ first undisputed world champion.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-world,lpr-sky-undisputed]]",
         "|| Brought up | Ystrad Mynach, Rhymney Valley[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-moon]]",
         "|| Olympic gold | Middleweight, Tokyo 2020[[cite:g68-bbc-lpri-spoty21]]",
         "|| World champion | Welterweight, from 11 May 2024[[cite:g68-bbc-lpri-world]]",
@@ -159,7 +159,7 @@ LONG["lauren-price"] = dict(
         "I count her as one of the greatest sports people Wales has ever produced: a girl from the valleys of Glamorgan who wrote down three dreams at eight years old and made every one of them come true, and then went further still.[[cite:g68-bbc-lpri-moon,g68-bbc-lpri-spoty21]]",
     ],
     cy=[
-        "Bu Lauren Price o Ystrad Mynach, yng Nghwm Rhymni ym Morgannwg, yn bencampwraig cic-focsio’r byd, yn bêl-droedwraig i Gymru, yn bencampwraig Olympaidd ac yn bencampwraig focsio’r byd. Hi oedd y paffiwr cyntaf o Gymru, dyn neu fenyw, i ennill aur Olympaidd, yn 2024 daeth yn bencampwraig focsio broffesiynol y byd gyntaf Cymru, ac ar 20 Tachwedd 2026 daeth yn bencampwr diamheuol cyntaf Cymru.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-world,lpr-sky-undisputed]]",
+        "Bu Lauren Price o Ystrad Mynach, yng Nghwm Rhymni ym Morgannwg, yn bencampwraig cic-focsio’r byd, yn bêl-droedwraig i Gymru, yn bencampwraig Olympaidd ac yn bencampwraig focsio’r byd. Hi oedd y paffiwr cyntaf o Gymru, dyn neu fenyw, i ennill aur Olympaidd. Yn 2024 daeth yn bencampwraig focsio broffesiynol y byd gyntaf Cymru, ac ar 20 Tachwedd 2026 daeth yn bencampwr diamheuol cyntaf Cymru.[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-world,lpr-sky-undisputed]]",
         "|| Magwyd | Ystrad Mynach, Cwm Rhymni[[cite:g68-bbc-lpri-spoty21,g68-bbc-lpri-moon]]",
         "|| Aur Olympaidd | Pwysau canol, Tokyo 2020[[cite:g68-bbc-lpri-spoty21]]",
         "|| Pencampwraig y byd | Pwysau welter, o 11 Mai 2024[[cite:g68-bbc-lpri-world]]",

@@ -20,7 +20,7 @@ CITES["pt-amerike-wiki"] = wp("Richard Amerike", "Richard_Amerike",
 
 LONG["richard-amerike"] = dict(
     en=[
-        "Richard ap Meurig, written in English as Richard Amerike, was a Welsh merchant of Bristol, the king’s customs officer there and its sheriff. He paid John Cabot’s royal reward after the voyage of 1497 to the new land across the Atlantic, and many, Bristol historians from Alfred Hudd to Rodney Broome among them, believe the New World took its name from him.[[cite:g68-beacon-amerike,g39-bbc-namingamerica,g26-bbc-amerike]]",
+        "Richard ap Meurig, written in English as Richard Amerike, was a Welsh merchant of Bristol, the king’s customs officer there and its sheriff. He paid John Cabot’s royal reward after the voyage of 1497 to the new land across the Atlantic, and Welsh tradition holds America took its name from him, as Bristol historians from Alfred Hudd to Rodney Broome have written.[[cite:g68-beacon-amerike,g39-bbc-namingamerica,g26-bbc-amerike]]",
         "|| Born | About 1440 to 1445",
         "|| Name | Richard ap Meurig, son of Meurig",
         "|| From | Chepstow, by the one record of his day",
@@ -41,7 +41,7 @@ LONG["richard-amerike"] = dict(
         "Richard married Lucy Wells, and they lived for a time at West Camel near Ilchester before following the assizes to Bristol; later the family made their home at Long Ashton. His family’s arms were stars and stripes, and they can still be seen in the Lord Mayor’s Chapel in Bristol, as part of the Poyntz crest.[[cite:g39-bbc-namingamerica,g26-bbc-amerike]]",
     ],
     cy=[
-        "Roedd Richard ap Meurig, Richard Amerike yn Saesneg, yn fasnachwr o Gymro ym Mryste, yn swyddog tollau’r brenin yno ac yn siryf y ddinas. Ef oedd prif noddwr mordaith John Cabot yn 1497 i’r tir newydd dros yr Iwerydd, ac mae haneswyr Bryste o Alfred Hudd i Rodney Broome wedi dal mai ar ei ôl ef yr enwyd America.[[cite:g68-beacon-amerike,g39-bbc-namingamerica,g26-bbc-amerike]]",
+        "Roedd Richard ap Meurig, Richard Amerike yn Saesneg, yn fasnachwr o Gymro ym Mryste, yn swyddog tollau’r brenin yno ac yn siryf y ddinas. Ef oedd prif noddwr mordaith John Cabot yn 1497 i’r tir newydd dros yr Iwerydd, ac mae traddodiad Cymru’n dal mai ar ei ôl ef yr enwyd America, fel yr ysgrifennodd haneswyr Bryste o Alfred Hudd i Rodney Broome.[[cite:g68-beacon-amerike,g39-bbc-namingamerica,g26-bbc-amerike]]",
         "|| Ganed | Tua 1440 i 1445",
         "|| Ei enw | Richard ap Meurig, mab Meurig",
         "|| O | Gas-gwent, yn ôl yr unig gofnod o’i ddydd",
@@ -181,7 +181,7 @@ CITES["pt-aled-cy"] = src("Wicipedia", "Wicipedia", "Tudur Aled", "Welsh Wikiped
 
 LONG["tudur-aled"] = dict(
     en=[
-        "Tudur Aled of Llansannan became a bard of great distinction and influence among the Poets of the Nobility. A man of gentle birth and a pupil of the great master Dafydd ab Edmwnd, he sang to patrons as far as Sir Rhys ap Thomas in Carmarthen, he was one of the two bards who led the eisteddfod at Caerwys in 1523, and when he died his fellow poets sang elegies for him.[[cite:tu-aled-dwb,tu-mostyn]]",
+        "Tudur Aled of Llansannan became a bard of great distinction and influence among the Poets of the Nobility. Born into a family of gentle standing, he studied under the great master Dafydd ab Edmwnd. He sang for patrons across Wales, including Sir Rhys ap Thomas in Carmarthen. He was one of the two bards who led the eisteddfod at Caerwys in 1523, and when he died his fellow poets sang elegies for him.[[cite:tu-aled-dwb,tu-mostyn]]",
         "|| Born | About 1465, Llansannan",
         "|| Father | Robert ab Ithel",
         "|| Teacher | His uncle, Dafydd ab Edmwnd",
@@ -249,7 +249,7 @@ LONG["elis-gruffydd"] = dict(
         "## A son of Flintshire",
         "Elis was born some time between 1490 and 1500 at Gronant Uchaf, Gwespyr, in the parish of Llanasa, near the north coast of Flintshire. There he inherited twenty-four acres from his uncle Siôn ap Dafydd. As a soldier he fought for the English army in the Low Countries and in Spain before he went to Calais.[[cite:pt-elis-dwb,g68-bbc-elis]]",
         "## In the service of the Wingfields",
-        "Elis served Sir Robert Wingfield and his family, in London and in France. With him he saw the meeting of Henry VIII with the emperor and the French king at the Field of the Cloth of Gold near Calais, he went with the duke of Suffolk’s army into France in 1523, and from 1524 to 1529 he kept Wingfield’s palace in London. There he copied a great collection of Welsh prose and verse.[[cite:pt-elis-dwb]]",
+        "Elis served Sir Robert Wingfield and his family, in London and in France. With Wingfield, Elis witnessed the meeting of Henry VIII and Francis I at the Field of the Cloth of Gold near Calais in 1520. He went to France with the Duke of Suffolk’s army in 1523 and looked after Wingfield’s London residence from 1524 to 1529. There he copied a great collection of Welsh prose and verse.[[cite:pt-elis-dwb]]",
         "## The soldier of Calais",
         "On 27 January 1529 he joined the English garrison at Calais, and there, and in France with the English forces, he spent the rest of his life. Brought up a Catholic, he became a staunch Protestant at Calais. He also put a great collection of medieval remedies into Welsh, finishing it about 1548.[[cite:pt-elis-dwb,g68-bbc-elis]]",
         "## The Chronicle of the Six Ages",
@@ -272,7 +272,7 @@ LONG["elis-gruffydd"] = dict(
         "## Mab sir y Fflint",
         "Ganed Elis rywbryd rhwng 1490 a 1500 yng Ngronant Uchaf, Gwesbyr, ym mhlwyf Llanasa, ger arfordir gogleddol sir y Fflint. Yno etifeddodd bedair erw ar hugain gan ei ewythr Siôn ap Dafydd. Fel milwr ymladdodd dros fyddin Lloegr yn yr Iseldiroedd ac yn Sbaen cyn mynd i Galais.[[cite:pt-elis-dwb,g68-bbc-elis]]",
         "## Yng ngwasanaeth y Wingfieldiaid",
-        "Gwasanaethodd Elis Syr Robert Wingfield a’i deulu, yn Llundain ac yn Ffrainc. Gydag ef gwelodd gyfarfod Harri VIII â’r ymerawdwr a brenin Ffrainc ar Faes y Brethyn Aur ger Calais, aeth gyda byddin dug Suffolk i Ffrainc yn 1523, ac o 1524 hyd 1529 cadwodd blas Wingfield yn Llundain. Yno copïodd gasgliad mawr o ryddiaith a barddoniaeth Gymraeg.[[cite:pt-elis-dwb]]",
+        "Gwasanaethodd Elis Syr Robert Wingfield a’i deulu, yn Llundain ac yn Ffrainc. Gyda Wingfield, gwelodd Elis gyfarfod Harri VIII a Ffransis I ar Faes y Brethyn Aur ger Calais yn 1520. Aeth i Ffrainc gyda byddin Dug Suffolk yn 1523, a gofalodd am breswylfa Wingfield yn Llundain o 1524 hyd 1529. Yno copïodd gasgliad mawr o ryddiaith a barddoniaeth Gymraeg.[[cite:pt-elis-dwb]]",
         "## Milwr Calais",
         "Ar 27 Ionawr 1529 ymunodd â garsiwn Lloegr yng Nghalais, ac yno, ac yn Ffrainc gyda lluoedd Lloegr, y treuliodd weddill ei oes. Fe’i magwyd yn Babydd, ond trodd yn Brotestant pybyr yng Nghalais. Trodd hefyd gasgliad mawr o feddyginiaethau canoloesol i’r Gymraeg, a’i orffen tua 1548.[[cite:pt-elis-dwb,g68-bbc-elis]]",
         "## Cronicl y Chwech Oes",
@@ -400,7 +400,7 @@ CITES["pt-davies-cy"] = src("Wicipedia", "Wicipedia", "Richard Davies", "Welsh W
 
 LONG["richard-davies"] = dict(
     en=[
-        "Bishop Richard Davies of Gyffin gave the Welsh their New Testament. When the law of 1563 ordered the scriptures into Welsh, he invited William Salesbury to his palace at Abergwili, and there the two men made the New Testament and Prayer Book of 1567, for which Davies wrote the famous Letter to the Welsh.[[cite:pt-davies-dwb,tu-nt-nlw]]",
+        "Bishop Richard Davies of Gyffin gave the Welsh their New Testament. After the Act of 1563 ordered the scriptures into Welsh, he invited William Salesbury to his palace at Abergwili to work on the translations. The Welsh Book of Common Prayer appeared in May 1567 and the New Testament followed in October. Salesbury translated most of the New Testament, with parts by Davies and Thomas Huet, and Davies wrote the famous Letter to the Welsh that stands at its front.[[cite:pt-davies-dwb,tu-nt-nlw]]",
         "|| Born | About 1501, Gyffin near Conwy",
         "|| Father | Dafydd ap Gronw, curate of Gyffin",
         "|| Exile | Frankfurt, 1555 to 1558",
@@ -423,7 +423,7 @@ LONG["richard-davies"] = dict(
         "Davies left manuscript work showing that he went on translating parts of the scriptures. He died at Abergwili on 7 November 1581 and was buried there. Seven years later William Morgan’s whole Welsh Bible built on the New Testament that Davies and Salesbury had made.[[cite:pt-davies-dwb,g26-biblecom-davies,tu-1588-nlw]]",
     ],
     cy=[
-        "Yr Esgob Richard Davies o’r Gyffin a roddodd i’r Cymry eu Testament Newydd. Pan orchmynnodd deddf 1563 droi’r ysgrythurau i’r Gymraeg, gwahoddodd William Salesbury i’w blas yn Abergwili, ac yno lluniodd y ddau Destament Newydd a Llyfr Gweddi 1567, ac i hwnnw ysgrifennodd Davies yr enwog Lythyr at y Cymry.[[cite:pt-davies-dwb,tu-nt-nlw]]",
+        "Yr Esgob Richard Davies o’r Gyffin a roddodd i’r Cymry eu Testament Newydd. Wedi i ddeddf 1563 orchymyn troi’r ysgrythurau i’r Gymraeg, gwahoddodd William Salesbury i’w blas yn Abergwili i weithio ar y cyfieithiadau. Ymddangosodd y Llyfr Gweddi Gyffredin Cymraeg ym mis Mai 1567, a dilynodd y Testament Newydd ym mis Hydref. Salesbury a gyfieithodd y rhan fwyaf o’r Testament Newydd, gyda rhannau gan Davies a Thomas Huet, ac ysgrifennodd Davies yr enwog Lythyr at y Cymry sydd ar ei ddechrau.[[cite:pt-davies-dwb,tu-nt-nlw]]",
         "|| Ganed | Tua 1501, y Gyffin ger Conwy",
         "|| Ei dad | Dafydd ap Gronw, curad y Gyffin",
         "|| Alltudiaeth | Frankfurt, 1555 hyd 1558",
@@ -591,7 +591,7 @@ LONG["william-salesbury"] = dict(
         "## A scholar of the Renaissance",
         "He was educated at Oxford, and it was there, in all probability, that he became a Protestant. He mastered Hebrew, Greek and Latin and a number of modern languages, and he was one of the most brilliant figures of Renaissance learning in Wales. He had two great aims all his life: to give the Welsh the scriptures, and to give them knowledge and learning in their own language.[[cite:pt-sales-dwb]]",
         "## Books for the Welsh",
-        "In 1547 he published A Dictionary in Englyshe and Welshe, the first Welsh and English dictionary and perhaps the first book ever printed in Welsh, and about the same time Oll Synnwyr pen Kembero ygyd, a collection of Welsh proverbs to make his people know the old wisdom of their nation. Three years later he published a book to help the English learn Welsh, and he wrote a number of other books in English and Welsh on many subjects.[[cite:pt-sales-dwb,g26-mml-dict]]",
+        "In 1547 Salesbury published A Dictionary in Englyshe and Welshe, the first printed bilingual dictionary of Welsh and English. The earliest surviving printed book in Cymraeg is Sir John Prise’s Yny lhyvyr hwnn, published in 1546. Around the same time, Salesbury also published Oll Synnwyr pen Kembero ygyd, a collection of Welsh proverbs to make his people know the old wisdom of their nation. Three years later he published a book to help the English learn Welsh, and he wrote a number of other books in English and Welsh on many subjects.[[cite:pt-sales-dwb,g26-mml-dict,g49-pcw-ylh]]",
         "> Mynwch yr yscrythur lan yn ych iaith. | William Salesbury, 1547: insist on having Holy Scripture in your language",
         "## The first Welsh scriptures",
         "In 1551 he put into Welsh the lessons read at Communion through the year, Kynniver llith a ban, his first great step towards the Welsh Bible. Under Queen Mary he had to lie low, but when Elizabeth came to the throne he took up the work again.[[cite:pt-sales-dwb]]",
@@ -616,7 +616,7 @@ LONG["william-salesbury"] = dict(
         "## Ysgolhaig y Dadeni",
         "Cafodd ei addysg yn Rhydychen, ac yno, yn ôl pob tebyg, y trodd yn Brotestant. Meistrolodd Hebraeg, Groeg a Lladin a nifer o ieithoedd modern, ac roedd yn un o ddisgleiriaf ddyneiddwyr y Dadeni yng Nghymru. Roedd ganddo ddau nod mawr drwy’i oes: rhoi’r ysgrythurau i’r Cymry, a rhoi iddynt wybodaeth a dysg yn eu hiaith eu hunain.[[cite:pt-sales-dwb]]",
         "## Llyfrau i’r Cymry",
-        "Yn 1547 cyhoeddodd A Dictionary in Englyshe and Welshe, y geiriadur Cymraeg a Saesneg cyntaf ac efallai’r llyfr cyntaf erioed a argraffwyd yn Gymraeg, a thua’r un pryd Oll Synnwyr pen Kembero ygyd, casgliad o ddiarhebion Cymraeg i ddysgu i’w bobl hen ddoethineb eu cenedl. Dair blynedd yn ddiweddarach cyhoeddodd lyfr i helpu’r Saeson i ddysgu Cymraeg, ac ysgrifennodd nifer o lyfrau eraill yn Saesneg a Chymraeg ar sawl pwnc.[[cite:pt-sales-dwb,g26-mml-dict]]",
+        "Yn 1547 cyhoeddodd Salesbury A Dictionary in Englyshe and Welshe, y geiriadur dwyieithog Cymraeg a Saesneg printiedig cyntaf. Y llyfr printiedig cynharaf sydd wedi goroesi yn Gymraeg yw Yny lhyvyr hwnn gan Syr John Prise, a gyhoeddwyd yn 1546. Tua’r un pryd cyhoeddodd Salesbury hefyd Oll Synnwyr pen Kembero ygyd, casgliad o ddiarhebion Cymraeg i ddysgu i’w bobl hen ddoethineb eu cenedl. Dair blynedd yn ddiweddarach cyhoeddodd lyfr i helpu’r Saeson i ddysgu Cymraeg, ac ysgrifennodd nifer o lyfrau eraill yn Saesneg a Chymraeg ar sawl pwnc.[[cite:pt-sales-dwb,g26-mml-dict,g49-pcw-ylh]]",
         "> Mynwch yr yscrythur lan yn ych iaith. | William Salesbury, 1547",
         "## Yr ysgrythurau Cymraeg cyntaf",
         "Yn 1551 trodd i’r Gymraeg y llithoedd a ddarllenid yn y Cymun drwy’r flwyddyn, Kynniver llith a ban, ei gam mawr cyntaf tuag at y Beibl Cymraeg. Dan y Frenhines Mari bu’n rhaid iddo gadw o’r golwg, ond pan ddaeth Elisabeth i’r orsedd ailgydiodd yn y gwaith.[[cite:pt-sales-dwb]]",
