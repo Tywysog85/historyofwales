@@ -30,6 +30,14 @@ Every thread costs Ifan usage, so work lean:
 - Keep GitHub Actions runs low (Actions was switched off on 18 Nov 2026 after 2,300+ runs): nothing runs on a push to a `claude/` branch, research workflows are started by hand once per batch, never add a `push:` trigger on `claude/**`. See `SKILLS.md`, "Keep Actions runs low".
 - **Size limits (Ifan, 23 November 2026, always):** `CLAUDE.md` stays under 150 lines; project memory (`MEMORY.md`) stays at 60 to 80 short lines. Move detail to side files (`SKILLS.md`, `notes/`), read only when needed.
 - Keep these notes short; detail no longer needed goes to the archive, not into this file.
+- **Five savings (Ifan, 8 Dec 2026, every job and every future scheduled task):**
+  1. Close finished threads every day (the coordinator does it; every thread resolves itself the moment its work is live).
+  2. Small runs share one session: night streams that fit together run as one scheduled task, in their old order, with one build and one PR (`SKILLS.md`, "Five savings").
+  3. Check only changed pages: one build, then test, open and fact-check only the pages the job touched; no whole-site audits unless Ifan asks.
+  4. Short briefs on disk: one page at most, in `/mnt/project-files/<job>/`; a new session reads the brief, not the thread history.
+  5. PC for long jobs: pictures, photos, audio, research fetches and stats go to the PC's job queue (`tools/pc_jobs.json`, `SKILLS.md`, "Jobs on the PC"), never repeated in the cloud.
+  Every new scheduled task prompt carries the SAVING line from `SKILLS.md`, "Five savings".
+- **Delete unused files (Ifan, 1 and 8 Dec 2026):** pictures and files no job needs any more are deleted from the shared project folder by the 6 PM tidy (never .md notes, uploads, Ifan's own photos or books without asking), and the PC's 6 PM task moves `_work` scratch older than 7 days to the Recycle Bin (`_work\daily\tidy-scratch.ps1`; never git files, worktrees or `daily`, `jobs`, `publish`).
 
 ## Standing rules
 
