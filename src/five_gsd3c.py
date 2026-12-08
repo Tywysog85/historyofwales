@@ -278,7 +278,7 @@ ADD["event:Liverpool says sorry"] = dict(
         "The gravestones moved from the old chapel stand in its memorial garden, inside walls that hold the old chapel’s date stone. Cadw listed the memorial chapel at Grade II* on 1 August 2019.[[cite:g3c-gov-coffa,g3c-cadw-coffa]]",
         "## Cofiwch Dryweryn",
         "The valley found its voice in two words. The writer Meic Stephens painted the first ‘Cofiwch Dryweryn’, Remember Tryweryn, on a wall near Llanrhystud, and its white letters on red have been copied all over Wales. He said that nothing else he did had so deep an effect on the imagination of the people.[[cite:g3c-dwb-meic,g3c-nation-cofiwch]] It is still one of the most powerful slogans in Cymraeg.[[cite:g3c-pc-tryweryn]]",
-        "Cadw’s record adds that Tryweryn probably gave a push to the first steps towards devolution. In 1959 a Secretary of State for Wales became Labour policy, and in 1965 the government of Harold Wilson made it real and set up a Welsh Office. Forty years later, the apology of 2005 answered a wrong that Wales had never forgotten.[[cite:g3c-cadw-coffa]]",
+        "Cadw’s record adds that Tryweryn probably gave a push to the first steps towards devolution. In 1959 a Secretary of State for Wales became Labour policy, and in October 1964 the government of Harold Wilson made it real, setting up a Welsh Office in 1965. Forty years later, the apology of 2005 answered a wrong that Wales had never forgotten.[[cite:g3c-cadw-coffa,g15-dwb-jimgriffiths]]",
     ],
     cy=[
         "## Y cwm a chwenychai Lerpwl",
@@ -296,7 +296,7 @@ ADD["event:Liverpool says sorry"] = dict(
         "Saif y cerrig beddau a symudwyd o’r hen gapel yn ei ardd goffa, o fewn muriau sy’n cynnwys carreg ddyddiad yr hen gapel. Rhestrodd Cadw’r capel coffa yn Radd II* ar 1 Awst 2019.[[cite:g3c-gov-coffa,g3c-cadw-coffa]]",
         "## Cofiwch Dryweryn",
         "Cafodd y cwm ei lais mewn dau air. Peintiodd yr awdur Meic Stephens y ‘Cofiwch Dryweryn’ cyntaf ar wal ger Llanrhystud, ac mae ei lythrennau gwyn ar goch wedi’u copïo ar hyd a lled Cymru. Dywedodd na chafodd dim arall a wnaeth gymaint o effaith ar ddychymyg y bobl.[[cite:g3c-dwb-meic,g3c-nation-cofiwch]] Mae’n dal yn un o’r sloganau grymusaf yn y Gymraeg.[[cite:g3c-pc-tryweryn]]",
-        "Ychwanega cofnod Cadw fod Tryweryn yn ôl pob tebyg wedi rhoi hwb i’r camau cyntaf tuag at ddatganoli. Yn 1959 daeth Ysgrifennydd Gwladol i Gymru’n bolisi Llafur, ac yn 1965 gwireddodd llywodraeth Harold Wilson hynny a sefydlu’r Swyddfa Gymreig. Ddeugain mlynedd yn ddiweddarach, atebodd ymddiheuriad 2005 gam nad anghofiodd Cymru erioed.[[cite:g3c-cadw-coffa]]",
+        "Ychwanega cofnod Cadw fod Tryweryn yn ôl pob tebyg wedi rhoi hwb i’r camau cyntaf tuag at ddatganoli. Yn 1959 daeth Ysgrifennydd Gwladol i Gymru’n bolisi Llafur, ac ym mis Hydref 1964 gwireddodd llywodraeth Harold Wilson hynny, gan sefydlu’r Swyddfa Gymreig yn 1965. Ddeugain mlynedd yn ddiweddarach, atebodd ymddiheuriad 2005 gam nad anghofiodd Cymru erioed.[[cite:g3c-cadw-coffa,g15-dwb-jimgriffiths]]",
     ],
 )
 
