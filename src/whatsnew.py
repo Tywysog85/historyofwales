@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Dafydd ap Gwilym’s poems 126 to 165 in English", "Cerddi 126 i 165 Dafydd ap Gwilym yn Saesneg",
+     "In the Library, poems CXXVI to CLXV of Dafydd ap Gwilym in the book of 1789, among them his poem to Gwenhwyfar of Anglesey and his debate with the Grey Friar, now have a new English translation beside the Welsh, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi CXXVI hyd CLXV Dafydd ap Gwilym yn llyfr 1789, yn eu plith ei gerdd i Wenhwyfar o Fôn a’i ymryson â’r Brawd Llwyd, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-12-08", "Hafod, Trellech and Nant Gwrtheyrn", "Yr Hafod, Tryleg a Nant Gwrtheyrn",
      "Three new local stories: Hafod Uchtryd, Thomas Johnes’s lost paradise of millions of trees, hidden waterfalls and the Hafod Press; Trellech, the de Clares’ iron town in the hills of Gwent and the diggers finding its streets again; and Nant Gwrtheyrn, the granite village under Yr Eifl, emptied in 1959 and brought back as the home of learning Cymraeg.",
      "Tair stori leol newydd: Hafod Uchtryd, paradwys goll Thomas Johnes o filiynau o goed, rhaeadrau cudd a Gwasg yr Hafod; Tryleg, tref haearn y de Clares ym mryniau Gwent a’r cloddwyr sy’n dod o hyd i’w strydoedd eto; a Nant Gwrtheyrn, y pentref ithfaen dan yr Eifl, a wagiwyd yn 1959 ac a ddygwyd yn ôl yn gartref i ddysgu Cymraeg.",
