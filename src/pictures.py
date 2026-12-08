@@ -334,6 +334,7 @@ PAGE = {
     "court-caerphilly.html": "g:place-caerffili",  # Ifan's own 3D reconstructions of 25 Nov 2026
     "court-conwy.html": "g:place-conwy",
     "court-dolbadarn.html": "g:place-dolbadarn",
+    "court-dolforwyn.html": "g:person-llywelyn-ap-gruffudd",  # Ifan’s own Dolforwyn in 3D (8 Dec 2026)
     "court-strata-florida.html": "g:place-strataflorida",
     "court-cwmhir.html": "g:holy-cwmhir",  # Ifan’s own Abbey Cwmhir in 3D (28 Nov 2026)
     "court-dryslwyn.html": "g:cast-dryslwyn",  # Ifan’s own Dryslwyn in 3D (3 Dec 2026)

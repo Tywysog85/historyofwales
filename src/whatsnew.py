@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Dolforwyn Castle in 3D, and Cwmhir Finished", "Castell Dolforwyn mewn 3D, a Chwm Hir wedi’i Orffen",
+     "My new 3D model of Dolforwyn in spring 1277, the castle Llywelyn ap Gruffudd built above the Severn in defiance of Edward I, with its market on the ridge, the oak bridge over the rock-cut ditch and the prince’s chamber in the keep. My finished Cwmhir Abbey now walks the longest nave in Wales to the place where the monks laid Llywelyn to rest.",
+     "Fy model 3D newydd o Ddolforwyn yng ngwanwyn 1277, y castell a gododd Llywelyn ap Gruffudd uwchben Hafren er gwaethaf Edward I, gyda’i farchnad ar y grib, y bont dderw dros y ffos yn y graig ac ystafell y tywysog yn y gorthwr. Mae fy Abaty Cwm Hir gorffenedig bellach yn cerdded corff eglwys hiraf Cymru at y fan lle rhoddodd y mynachod Lywelyn i orffwys.",
+     "place-dolforwyn.html"),
     ("2026-12-08", "Six New Lives and Three Anglesey Monuments", "Chwe Bywyd Newydd a Thair Heneb ym Môn",
      "A. G. Edwards, first Archbishop of Wales; the sculptor Sir William Goscombe John; Sir Walford Davies; Arthur Machen of Caerleon; Caradoc Evans of Rhydlewis; and the poet Edward Thomas, with Caer Lêb, Castell Bryn Gwyn and the Tŷ Mawr standing stone.",
      "A. G. Edwards, Archesgob cyntaf Cymru; y cerflunydd Syr William Goscombe John; Syr Walford Davies; Arthur Machen o Gaerllion; Caradoc Evans o Rydlewis; a'r bardd Edward Thomas, gyda Chaer Lêb, Castell Bryn Gwyn a Maen Hir Tŷ Mawr.",

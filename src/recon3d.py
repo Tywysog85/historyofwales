@@ -13,7 +13,7 @@ import os
 import thumbs as TH   # 600 x 400 copies of the posters for the cards (seventh site check, 25 Nov 2026)
 
 RECONS = [
-    dict(id="harlech", place="harlech", era="medieval", mb=27,
+    dict(id="harlech", place="harlech", era="medieval", mb=28,
          title=("Harlech Castle, c. 1325", "Castell Harlech tua 1325"),
          card=("Walk round Harlech high on its rock, above the sea, as it stood in about 1325.",
                "Crwydrwch o amgylch Harlech yn uchel ar ei graig uwchben y môr, fel yr oedd tua 1325."),
@@ -39,7 +39,7 @@ RECONS = [
                ("Cadw, listed building record 25500", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500&lang=en"),
                ("Jeremy Ashbee, ‘The Great Gatehouse at Harlech Castle’, Archaeologia Cambrensis 170",
                 "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-3493-1%2Fdissemination%2F169-170%2F08-Arch_Camb_170_Ashbee_193-229.pdf")]),
-    dict(id="caerphilly", place="caerffili", era="medieval", mb=66,
+    dict(id="caerphilly", place="caerffili", era="medieval", mb=69,
          title=("Caerphilly Castle, c. 1326", "Castell Caerffili tua 1326"),
          card=("Cross the lakes and the great dams to Caerphilly, the largest castle in Wales, as it stood in about 1326.",
                "Croeswch y llynnoedd a’r argaeau mawr i Gaerffili, castell mwyaf Cymru, fel yr oedd tua 1326."),
@@ -145,6 +145,32 @@ RECONS = [
                ("Royal Commission (Coflein), Dolbadarn Castle, 93541", "https://coflein.gov.uk/en/sites/93541"),
                ("Heneb, Dolbadarn Castle", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT5550"),
                ("The Spiral Stair: Origins and Role (Cadw’s plan, figure 62)", "https://castellscatalans.cat/documents/The_spiral_stair_origins_and_role.pdf#page=185")]),
+    dict(id="dolforwyn", place="dolforwyn", era="medieval", mb=41,
+         title=("Dolforwyn Castle, spring 1277", "Castell Dolforwyn, gwanwyn 1277"),
+         card=("Walk Llywelyn ap Gruffudd’s castle above the Severn in spring 1277, with its market on the ridge outside the gate.",
+               "Cerddwch drwy gastell Llywelyn ap Gruffudd uwchben Hafren yng ngwanwyn 1277, gyda’i farchnad ar y grib y tu allan i’r porth."),
+         about=[
+             ("I made this 3D reconstruction of Dolforwyn myself. It shows the castle in spring 1277, just before the siege at the end of "
+              "March. Llywelyn ap Gruffudd, Prince of Wales, began building here in 1273, on a ridge above the Severn looking towards Montgomery, "
+              "and founded a market beside it. When Edward I ordered the work to stop, Llywelyn answered that he could build on his own land. "
+              "You can cross the oak bridge over the rock-cut ditch, climb the stair to the prince’s chamber in the square keep, and walk on "
+              "to the Welsh hall, the round tower and the view over Cedewain.",
+              "Gwnes i’r ailgread 3D hwn o Ddolforwyn fy hun. Mae’n dangos y castell yng ngwanwyn 1277, ychydig cyn y gwarchae ddiwedd mis "
+              "Mawrth. Dechreuodd Llywelyn ap Gruffudd, Tywysog Cymru, adeiladu yma yn 1273, ar grib uwchben Hafren yn edrych tua Threfaldwyn, "
+              "a sefydlodd farchnad wrth ei ymyl. Pan orchmynnodd Edward I i’r gwaith ddod i ben, atebodd Llywelyn y gallai adeiladu ar ei dir "
+              "ei hun. Gallwch groesi’r bont dderw dros y ffos yn y graig, dringo’r grisiau at ystafell y tywysog yn y gorthwr sgwâr, a cherdded "
+              "ymlaen at y neuadd Gymreig, y tŵr crwn a’r olygfa dros Gedewain."),
+             ("The excavated plan gives the three towers, the curtain wall, the main gate, the south wicket and the ditch cut between the two "
+              "wards, the keep with its raised first-floor entrance, and the two-storey north range. The roofs, battlements, bridge timbers, "
+              "room fittings and market buildings are my reconstruction, and the later buildings of the Mortimers are left out.",
+              "Mae’r cynllun a gloddiwyd yn rhoi’r tri thŵr, y llenfur, y prif borth, y wiced ddeheuol a’r ffos a dorrwyd rhwng y ddwy ward, "
+              "y gorthwr a’i fynedfa uchel ar y llawr cyntaf, a’r rhes ogleddol ddeulawr. Fy ailgread i yw’r toeau, y murfylchau, coed y bont, "
+              "celfi’r ystafelloedd ac adeiladau’r farchnad, a gadewir adeiladau diweddarach y Mortimeriaid allan."),
+         ],
+         srcs=[("Royal Commission (Coflein), Dolforwyn Castle, 300392", "https://coflein.gov.uk/en/site/300392/"),
+               ("Heneb, Dolforwyn Castle", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT50092"),
+               ("L. Butler and C. J. Arnold, Dolforwyn Castle site guide", "https://walesher1974.org/herumd.php?docid=301449572&group=CPAT&level=3"),
+               ("Cadw, the Welsh keep and entrance (pp. 22–23)", "https://senedd.wales/media/fb3owhsv/bus-guide-n0000000000000000000000039591-english.pdf")]),
     dict(id="strata-florida", place="strataflorida", era="medieval", mb=38, group="abbey",
          title=("Strata Florida Abbey, c. 1270", "Abaty Ystrad Fflur tua 1270"),
          card=("Walk into Strata Florida beside the Teifi, the great abbey of the princes of Deheubarth, as it stood in about 1270.",
@@ -200,7 +226,7 @@ RECONS = [
                ("Cadw, listed building record 10934", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10934"),
                ("Siân Rees and Chris Caple, the Cadw guide to Dinefwr and Dryslwyn, at Castles of Wales", "https://www.castlewales.com/dryslwyn.html"),
                ("The figures adapt Lee Perry-Smith’s Infinite 3D Head Scan (CC BY 3.0)", "https://creativecommons.org/licenses/by/3.0/")]),
-    dict(id="cwmhir", place="cwmhir", era="medieval", mb=80, group="abbey",
+    dict(id="cwmhir", place="cwmhir", era="medieval", mb=214, group="abbey",
          title=("Abbey Cwmhir in 1282", "Abaty Cwm-hir yn 1282"),
          card=("Walk into the great nave of Abbey Cwmhir, fourteen bays long, in the summer of 1282, the year Llywelyn ap Gruffudd was killed.",
                "Cerddwch i mewn i gorff mawr Abaty Cwm-hir, pedwar bae ar ddeg o hyd, yn haf 1282, y flwyddyn y lladdwyd Llywelyn ap Gruffudd."),
@@ -230,7 +256,7 @@ RECONS = [
                 "https://abbeycwmhir.org/wp-content/uploads/2024/04/TRS-2022-Roger-Coward-Carvings-copy.pdf"),
                ("Abbey Cwmhir Heritage Trust, the death of Llywelyn ap Gruffudd", "https://abbeycwmhir.org/discussion/the-death-of-llywelyn-ap-gruffudd/"),
                ("The monks’ faces adapt Lee Perry-Smith’s Infinite 3D Head Scan (CC BY 3.0)", "https://creativecommons.org/licenses/by/3.0/")]),
-    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=48, group="ancient",
+    dict(id="pentre-ifan", place="pentreifan", era="ancient", mb=51, group="ancient",
          title=("Pentre Ifan, c. 3600 BC", "Pentre Ifan tua 3600 CC"),
          card=("See Pentre Ifan whole, its great capstone crowning a long stone cairn on the slopes of Preseli, in about 3600 BC.",
                "Gwelwch Bentre Ifan yn gyfan, ei faen capan mawr ar ben carnedd hir o gerrig ar lethrau’r Preseli, tua 3600 CC."),

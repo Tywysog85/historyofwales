@@ -108,10 +108,10 @@ dialog h2{font-size:1.45rem;line-height:1.15;overflow-wrap:break-word;margin-rig
 <body>
 <div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
 <div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
-<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Harlech Castle in about 1325</p>
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Harlech Castle, c. 1325</p>
 <button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
 <p style="margin:10px 0 14px;font-size:.85rem">About 28 MB to load: best on Wi-Fi.</p>
-<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/harlech" style="color:#edca90">← Harlech Castle in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/3d/harlech" style="color:#edca90">← Harlech Castle, c. 1325 in 3D: about this model</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
 </div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Harlech Castle. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
 <header>
@@ -162,7 +162,7 @@ dialog h2{font-size:1.45rem;line-height:1.15;overflow-wrap:break-word;margin-rig
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
    tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
 (function () {
-  var V = "7613869fd3", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  var V = "23b523f49f", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
   async function go() {
     if (gate) gate.remove();
     try {
