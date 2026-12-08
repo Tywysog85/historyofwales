@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "The Hiring Fairs of Mid Wales", "Ffeiriau Cyflogi Canolbarth Cymru",
+     "A new ten-minute long read on the ffair gyflogi: the farm servants’ year in Ywain Meirion’s ballad printed at Llanidloes, ribbons and earnest money at the White Horse, and why a Royal Commission called the hiring fair the farm workers’ own trade union.",
+     "Erthygl ddeg munud newydd am y ffair gyflogi: blwyddyn y gweision fferm ym maled Ywain Meirion a argraffwyd yn Llanidloes, rhubanau ac ernes yn y White Horse, a pham y galwodd Comisiwn Brenhinol y ffair gyflogi yn undeb llafur y gweithwyr fferm eu hunain.",
+     "story-hiring-fairs.html"),
+    ("2026-12-08", "The Brecknockshire Agricultural Society, 1755", "Cymdeithas Amaethyddol Sir Frycheiniog, 1755",
+     "A new ten-minute long read on one of the first farming societies in the island: prizes for turnips and county cloth, the roads it mended, the five Trefeca men who fought at Quebec, and Howell Harris’s plea for the poor.",
+     "Erthygl ddeg munud newydd am un o gymdeithasau amaeth cyntaf yr ynys: gwobrau am faip a brethyn y sir, y ffyrdd a drwsiodd, y pum gŵr o Drefeca a ymladdodd yn Québec, a phle Howell Harris dros y tlodion.",
+     "story-brecknock-agricultural-society.html"),
+    ("2026-12-08", "The Llanidloes Rising, Told in Full", "Gwrthryfel Llanidloes, yn Llawn",
+     "The page on the Llanidloes rising of 1839 is now a ten-minute read: the doctor-Mayor at the Trewythen Arms, Lord John Russell’s three policemen, the yeomanry hunting the weavers across the hills, and the trials at the assizes.",
+     "Mae’r dudalen ar wrthryfel Llanidloes 1839 bellach yn ddeg munud o ddarllen: y Maer-feddyg yn y Trewythen Arms, tri phlismon yr Arglwydd John Russell, yr iwmyn yn hela’r gwehyddion ar draws y bryniau, a’r achosion yn y brawdlys.",
+     "event-the-llanidloes-rising.html"),
     ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
      "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
      "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",
