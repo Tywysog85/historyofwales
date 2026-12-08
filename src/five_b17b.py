@@ -385,7 +385,7 @@ ADD["person:ron-davies"] = dict(
     en=[
         "## Referendum Night",
         "The Senedd building of 2006 rested on a decision made on one September night in 1997. The question put to the people of Wales on 18 September was plain: voters chose between the statements ‘I agree there should be a Welsh Assembly’ and ‘I do not agree there should be a Welsh Assembly’.[[cite:g17-bbc-devo-timeline]]",
-        "The white paper of that July, A Voice for Wales, had proposed a 60-member assembly taking over a budget of £7 billion.[[cite:g16-bbc-devo20]] The plan was endorsed by 50.3 per cent of those who voted, on a turnout of 51.3 per cent: a margin of 6,721 votes out of more than 1.1 million.[[cite:g16-bbc-devo20]]",
+        "The white paper of that July, A Voice for Wales, had proposed a 60-member assembly taking over a budget of £7 billion.[[cite:g16-bbc-devo20]] The plan was endorsed by 50.3 per cent of those who voted, on a turnout of just over 50 per cent: a margin of 6,721 votes out of more than 1.1 million.[[cite:g16-bbc-devo20]]",
         "The vote came after two Welsh Language Acts: that of 1967 widened the use of Cymraeg in public life, and that of 1993 gave it equal legal status with English, long after the Laws in Wales Acts of 1535 and 1542 had made English the language of the law.[[cite:g17-senedd-history]]",
         "## The First Assembly",
         "The first election came on 6 May 1999, for 40 constituency members and 20 regional members chosen by a form of proportional representation. Labour won 28 seats, Plaid Cymru 17, the Conservatives 9 and the Liberal Democrats 6.[[cite:g17-bbc-devo-timeline]]",
@@ -403,7 +403,7 @@ ADD["person:ron-davies"] = dict(
     cy=[
         "## Noson y refferendwm",
         "Roedd adeilad y Senedd yn 2006 yn sefyll ar benderfyniad a wnaed ar un noson ym mis Medi 1997. Roedd y cwestiwn a roddwyd i bobl Cymru ar 18 Medi yn syml: dewisai pleidleiswyr rhwng dau ddatganiad, un yn cytuno y dylid cael Cynulliad i Gymru a’r llall heb gytuno.[[cite:g17-bbc-devo-timeline]]",
-        "Roedd papur gwyn y mis Gorffennaf hwnnw, Llais dros Gymru, wedi cynnig cynulliad o 60 aelod i gymryd gofal o gyllideb o £7 biliwn.[[cite:g16-bbc-devo20]] Cymeradwywyd y cynllun gan 50.3 y cant o’r rhai a bleidleisiodd, ar ganran pleidleisio o 51.3 y cant: mwyafrif o 6,721 o bleidleisiau allan o fwy na 1.1 miliwn.[[cite:g16-bbc-devo20]]",
+        "Roedd papur gwyn y mis Gorffennaf hwnnw, Llais dros Gymru, wedi cynnig cynulliad o 60 aelod i gymryd gofal o gyllideb o £7 biliwn.[[cite:g16-bbc-devo20]] Cymeradwywyd y cynllun gan 50.3 y cant o’r rhai a bleidleisiodd, ar ganran pleidleisio o ychydig dros 50 y cant: mwyafrif o 6,721 o bleidleisiau allan o fwy na 1.1 miliwn.[[cite:g16-bbc-devo20]]",
         "Daeth y bleidlais wedi dwy Ddeddf Iaith Gymraeg: ehangodd Deddf 1967 y defnydd o’r Gymraeg mewn bywyd cyhoeddus, a rhoes Deddf 1993 statws cyfreithiol cyfartal iddi â’r Saesneg, ymhell wedi i Ddeddfau Cyfreithiau Cymru 1535 ac 1542 wneud Saesneg yn iaith y gyfraith.[[cite:g17-senedd-history]]",
         "## Y Cynulliad cyntaf",
         "Daeth yr etholiad cyntaf ar 6 Mai 1999, am 40 o aelodau etholaeth ac 20 o aelodau rhanbarthol a etholwyd drwy fath o gynrychiolaeth gyfrannol. Enillodd Llafur 28 sedd, Plaid Cymru 17, y Ceidwadwyr 9 a’r Democratiaid Rhyddfrydol 6.[[cite:g17-bbc-devo-timeline]]",
