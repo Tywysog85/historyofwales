@@ -407,6 +407,15 @@ EXTRA = {
     "St Michael and All Angels, Cascob - geograph.org.uk - 3013906.jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "St Michael and All Angels, Cascob, on the eastern edge of Radnor Forest", "Eglwys Mihangel a’r Holl Angylion, Casgob, ar ymyl ddwyreiniol Fforest Clud"),
     "Capel Soar-y-Mynydd, Ceredigion (geograph 2407910).jpg": ("Roger D Kidd", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Capel Soar-y-Mynydd, the chapel of 1822 on the bank of the Camddwr above Tregaron", "Capel Soar-y-Mynydd, capel 1822 ar lan y Camddwr uwchlaw Tregaron"),
     "Maesyronnen Chapel above Glasbury - geograph.org.uk - 3124146.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Maesyronnen above Glasbury: the chapel made from a longhouse’s cow-house about 1696, with the caretaker’s cottage at its end", "Maesyronnen uwchben y Clas-ar-Wy: y capel a wnaed o feudy hen dŷ hir tua 1696, a bwthyn y gofalwr yn ei ben"),
+    # The four older finds of 8 December 2026 (src/lr_newport_ship.py, lr_langstone_hoard.py, lr_chariot_burial.py, lr_caerau_hillfort.py)
+    "Newport ship.jpg": ("Owain", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "The Newport Ship in the coffer dam on 8 September 2002, being recorded by the archaeologists", "Llong Casnewydd yn y coffor-argae ar 8 Medi 2002, yn cael ei chofnodi gan yr archaeolegwyr"),
+    "Langstone Church - geograph.org.uk - 1449688.jpg": ("John Lord", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The church at Langstone, near the field where the Silures laid their bowls, strainer and tankard in the peat", "Yr eglwys yn Langstone, ger y cae lle gosododd y Silwriaid eu dysglau, eu hidlydd a’u tancard yn y mawn"),
+    "Iron Age Europe Chariot Burials (28140777403).jpg": ("Gary Todd", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Iron Age chariot burials from mainland Europe, Neues Museum, Berlin", "Claddedigaethau cerbyd o Oes yr Haearn o dir mawr Ewrop, Neues Museum, Berlin"),
+    "Caerau Fort and St. Mary's - geograph.org.uk - 2435273.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Caerau hillfort and the ruined church of St Mary, on the hill above Ely in west Cardiff", "Bryngaer Caerau ac adfail eglwys y Santes Fair, ar y bryn uwchben Trelái yng ngorllewin Caerdydd"),
     # The Ann Francis (src/lr_ann_francis.py): Margam Sands, where she was wrecked in 1583
     "Margam Sands at low tide - geograph.org.uk - 2313864.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Margam Sands at low tide, where the Ann Francis was wrecked on 28 December 1583", "Traeth Margam ar drai, lle drylliwyd yr Ann Francis ar 28 Rhagfyr 1583"),
