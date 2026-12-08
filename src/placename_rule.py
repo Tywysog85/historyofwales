@@ -64,8 +64,9 @@ NAMES = [(w, e) for w, e in NAMES if w != e]
 ENGLISH = {w: e for w, e in NAMES}
 _ALT = "|".join(re.escape(w) for w, _ in sorted(NAMES, key=lambda x: -len(x[0])))
 WORD = re.compile(r"(?<![\w’'-])(?:(the )|(The ))?(" + _ALT + r")(?![\w-])")   # no "the" before an English form that brings its own
-# A Welsh form given as a gloss stays: just after "(", or after "Cymraeg", "Welsh name", "called" and the like.
-GLOSS_BEFORE = re.compile(r"(?:\(\s*|\b(?:Cymraeg|Welsh|Welsh name|name|named|names|called|calls|call|spelt|spelled|spelling|form|word|"
+# A Welsh form given as a gloss stays: just after "(", or after "Cymraeg", "Welsh name", "called" and the like
+# (also after "Cymraeg (Welsh) as", which the Cymraeg rule writes first: "known in Cymraeg (Welsh) as Maesyfed", 8 Dec 2026).
+GLOSS_BEFORE = re.compile(r"(?:\(\s*|\bCymraeg \(Welsh\)[^.;()]{0,14}|\b(?:Cymraeg|Welsh|Welsh name|name|named|names|called|calls|call|spelt|spelled|spelling|form|word|"
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
 GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
 # bards' names made from places, and books named after them, keep the Welsh form
@@ -81,7 +82,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026)
+KEEP_BEFORE = re.compile(r"(?:\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -99,6 +100,8 @@ def fix_text(s, page="", keep=False):
             pass   # "Llandaf (Llandaff)" becomes "Llandaff (Llandaff)", then plain "Llandaff" below
         elif welsh == "Rhaeadr" and re.match(r"^[ -](?!Castle\b|Bridge\b)[A-Z]", after):
             return m.group(0)   # a waterfall (Rhaeadr Rwst, Rhaeadr Cynfal) keeps its name; only the town is Rhayader
+        elif welsh == "Rhaeadr" and (lead or re.search(r"\bAfon $", before)):
+            return m.group(0)   # "the Rhaeadr" and "Afon Rhaeadr" are the river by Llanrhaeadr-ym-Mochnant, never the town (fact-check n08-04, 8 Dec 2026)
         elif welsh == "Snowdon" and re.search(r"\b[Ll]ords? of $", b):
             return m.group(0)   # the princes' title "Lord of Snowdon" (dominus Snaudonie, all Eryri) stays as written; it was never the mountain (7 Dec 2026)
         elif GLOSS_BEFORE.search(b) or _talks_of_both(before, after, eng) or GLOSS_AFTER.match(after) or KEEP_AFTER.match(after) or KEEP_BEFORE.search(b):
