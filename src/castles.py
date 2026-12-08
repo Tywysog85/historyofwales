@@ -623,7 +623,7 @@ add("Q2969104", "later", "The de Vale family; later a mansion", "Teulu de Vale; 
     "The de Vales’ castle by Milford Haven, now part of a later mansion; Henry Tudor landed at Dale in 1485.",
     "Castell y de Valeiaid ger Aberdaugleddau, yn rhan o blasty diweddarach bellach; glaniodd Harri Tudur yn Dale yn 1485.",
     ["place-dale-castle.html", "place-dale.html"])
-add("Q5278057", "welsh", "Burned in 1136; rebuilt by Gruffudd ap Rhys, completed by Maelgwn ap Rhys", "Llosgwyd yn 1136; ailgodwyd gan Ruffudd ap Rhys, a’i orffen gan Faelgwn ap Rhys", "before 1136; 1199–1203",
+add("Q5278057", "welsh", "Burned in 1136; rebuilt by Gruffudd ap Rhys, completed by Maelgwn ap Rhys", "Llosgwyd yn 1136; ailgodwyd gan Ruffudd ap Rhys, a’i orffen gan Faelgwn ap Rhys", "before 1136; by 1199, completed 1203",
     "A castle on a ridge above the Arth, burned by Owain and Cadwaladr in 1136 and held by the sons of the Lord Rhys.",
     "Castell ar grib uwchben afon Arth, a losgwyd gan Owain a Chadwaladr yn 1136 ac a ddaliwyd gan feibion yr Arglwydd Rhys.",
     ["place-dinerth-castle.html"])

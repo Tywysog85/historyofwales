@@ -134,7 +134,7 @@ _s("cb27-lloyd-maelienydd", "Lloyd, History of Wales, ii", "Lloyd, History of Wa
    "Hywel, ran helaeth o’u hetifeddiaeth; bu farw Maelgwn yn 1197. Ar 1 Awst 1176 adferwyd mynaich Cwm Hir i’w cartref ar afon Clywedog, "
    "gwaith Cadwallon ap Madog yn ôl pob tebyg, ‘ar y pryd yn dywysog Ceri a Maelienydd’, gyda pheth help gan Einion Clud o Elfael.",
    _L2)
-_s("cb27-brut-cadwallon", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogion, ppp. 227 and 229 (the years 1175, 1177 and 1179 in the chronicle’s reckoning)", *_BRUT,
+_s("cb27-brut-cadwallon", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogion, pp. 227 and 231 (the years 1175, 1177 and 1179 in the chronicle’s reckoning)", *_BRUT,
    "1175: by the advice of the king the Lord Rhys took with him all the princes of the South who had been in opposition to the king, "
    "‘that is to say, Cadwallon, son of Madog, of Maelienydd, his cousin; and Einon Clud of Elvael, his son in law’, and others. 1179: "
    "‘And then Cadwallon was killed.’ 1177: ‘Einon Clud was slain … And then the lord Rhys erected the castle of Rhaiadr Gwy.’",
@@ -314,12 +314,12 @@ _s("cb27-rcahmw-carew-barlow", "RCAHMW, Pembrokeshire", "CBHC, Sir Benfro", "An 
    _RCPU)
 _s("cb27-fenton-cresswell", "Fenton, Historical Tour", "Fenton, Historical Tour", "A Historical Tour through Pembrokeshire, pp. 246–247, 272–274: Lawrenny and Christ’s Well", *_FEN,
    "Lawrenny stands on a tongue of land between Garron Pill and the Cresswell estuary, the seat of Hugh Barlow, member for the town of "
-   "Pembroke; below the park is the quay where coal from Mr Barlow’s works ‘at a little distance from Cresswell, whither vessels of small "
+   "Pembroke; from the front windows the park slopes to the river ‘branching into two estuaries, one going to Cresswell, the other terminating at Carew’, a superb view ‘when the tide is full in, and the setting sun gilds the magnificent ruins of the castle’; below the park is the quay where coal from Mr Barlow’s works ‘at a little distance from Cresswell, whither vessels of small "
    "tonnage can come up’ is shipped, lighters being loaded there for the larger vessels lying at Lawrenny; the small craft come and go "
    "‘from Cresswell, or, as it properly ought to be called, Christ’s Well’; ‘I take boat at Cresswell, where there is a quay for the "
    "shipping of coal’; the colliery is chiefly the property of Mr Barlow and Mr Allen; ‘Here formerly stood a chapel called Christ’s Well "
    "Chapel, and is mentioned in the schedule of the property purchased of the crown by Thomas and Roger Barlow.’",
-   "Saif Lawrenni ar dafod o dir rhwng Garron Pill ac aber Cresswell, cartref Hugh Barlow, aelod tref Penfro; islaw’r parc mae’r cei lle "
+   "Saif Lawrenni ar dafod o dir rhwng Garron Pill ac aber Cresswell, cartref Hugh Barlow, aelod tref Penfro; o’r ffenestri blaen mae’r parc yn disgyn at yr afon ‘sy’n ymrannu’n ddwy aber, un yn mynd i Gresswell, a’r llall yn darfod yng Nghaeriw’, golygfa wych ‘pan fo’r llanw i mewn yn llawn, a’r haul yn machlud yn euro adfeilion godidog y castell’; islaw’r parc mae’r cei lle "
    "llwythir glo o weithfeydd Mr Barlow ‘ychydig bellter o Gresswell, lle gall llongau bychain ddod i fyny’, a llwythir ysgraffau yno i’r "
    "llongau mwy yn Lawrenni; daw’r cychod bach a mynd ‘o Gresswell, neu, fel y dylid ei alw’n iawn, Christ’s Well’; ‘cymeraf gwch yn "
    "Cresswell, lle mae cei i lwytho glo’; eiddo Mr Barlow a Mr Allen yw’r lofa gan mwyaf; ‘Yma gynt safai capel o’r enw Capel Christ’s "
@@ -447,17 +447,17 @@ _s("cb27-lewis-llanelltyd", "Lewis, Topographical Dictionary", "Lewis, Topograph
    "Vaughan o Hengwrt a Nannau.",
    _BHO + "pp1-14")
 _s("cb27-gh-cymer", "Gatehouse, Cymmer Castle", "Gatehouse, Castell Cymer", "Cymmer Castle, Llanelltyd (The Gatehouse Record, no. 513)", *_GHB,
-   "Coflein (2007): a roughly D-shaped mound topped by a ruined building, traditionally identified with the castle built by Uchdryd ap "
+   "Coflein (2007): a roughly D-shaped mound topped by a ruined building, identified with the castle built by Uchdryd ap "
    "Edwin in 1116 and destroyed in the same year; it lies within the former deer park of the abbots of Cymer, and the building has been "
    "taken for an early sixteenth-century prospect tower or an eighteenth-century gazebo of the Hengwrt estate; the mound is based on a "
-   "natural outcrop, about 46 m by 40 m, rising 5.2 m on the west but only 0.9 m on the east; the OS record card thought the castle "
-   "identification doubtful. The Gwynedd Archaeological Trust record follows the Royal Commission: ‘probably the site of the castle of "
+   "natural outcrop, about 46 m by 40 m, rising 5.2 m on the west but only 0.9 m on the east. "
+   "The Gwynedd Archaeological Trust record follows the Royal Commission: ‘probably the site of the castle of "
    "Cymmer’, in the township of Pentre, of which it doubtless was the caput.",
-   "Coflein (2007): twmpath siâp D yn fras gydag adeilad adfeiliedig ar ei ben, a gysylltir yn draddodiadol â’r castell a gododd Uchdryd "
+   "Coflein (2007): twmpath siâp D yn fras gydag adeilad adfeiliedig ar ei ben, a gysylltir â’r castell a gododd Uchdryd "
    "ab Edwin yn 1116 ac a ddinistriwyd yr un flwyddyn; mae yn hen barc ceirw abadau Cymer, a thybiwyd mai tŵr gwylio o ddechrau’r unfed "
    "ganrif ar bymtheg neu gasebo o’r ddeunawfed ganrif yn perthyn i ystad Hengwrt yw’r adeilad; mae’r twmpath ar sail craig naturiol, tua "
-   "46 m wrth 40 m, yn codi 5.2 m ar y gorllewin ond dim ond 0.9 m ar y dwyrain; barnai cerdyn cofnod yr Arolwg Ordnans fod cysylltu’r "
-   "castell yn amheus. Mae cofnod Ymddiriedolaeth Archaeolegol Gwynedd yn dilyn y Comisiwn Brenhinol: ‘safle castell Cymer yn ôl pob "
+   "46 m wrth 40 m, yn codi 5.2 m ar y gorllewin ond dim ond 0.9 m ar y dwyrain. "
+   "Mae cofnod Ymddiriedolaeth Archaeolegol Gwynedd yn dilyn y Comisiwn Brenhinol: ‘safle castell Cymer yn ôl pob "
    "tebyg’, yn nhrefgordd Pentre, y bu’n ddiau yn ben arni.",
    _GH + "513.html")
 
@@ -512,7 +512,7 @@ _s("cb27-fenton-dale", "Fenton, Historical Tour", "Fenton, Historical Tour", "A 
    "the church, a neat building close to it’; ‘in the time of De Vale, the ancient lord of the place, where he resided in his castle, it "
    "had the title of a borough, had a market and other privileges’; George Owen wrote in 1595 that ‘Dale rode is a goodlye bay and a "
    "faire rode of great receipte, and one of the best rodes and bayes of all Milforde’; near here the Earl of Richmond, afterwards Henry "
-   "VII, landed and was joined by Sir Rhys ap Thomas and many of the principal men of the country, who went with him to Bosworth; Henry "
+   "VII, landed and was joined by Sir Rhys ap Thomas and many of the principal men of the country, who went with him to Bosworth, ‘and to whose assistance and support he chiefly owed the acquisition of the crown of England’; Henry "
    "is said to have built a chapel near where he landed, on the word of George Owen; in a very ancient deed in Fenton’s possession, "
    "‘Robert de Vale, Lord of Dale, where in his castle he resided’, granted lands in Angle to Stephen son of Alexander; Sir William de "
    "Filbatch married Sarah, daughter of Robert de Vale of Dale; at Mullock bridge ‘there is a tradition that the gallant Sir Rhys ap Thomas, in order to fulfil an old prophecy importing that Henry must go to the crown over this illustrious Welshman’s back, condescended to crouch’ under its arch.",
@@ -521,7 +521,7 @@ _s("cb27-fenton-dale", "Fenton, Historical Tour", "Fenton, Historical Tour", "A 
    "‘yn amser De Vale, hen arglwydd y lle, a breswyliai yn ei gastell, roedd iddo deitl bwrdeistref, marchnad a breintiau eraill’; ysgrifennodd "
    "George Owen yn 1595 fod ‘Dale rode yn fae da ac yn angorfa deg a helaeth, ac yn un o’r angorfeydd a’r baeau gorau yn holl Aberdaugleddau’; "
    "gerllaw yma glaniodd Iarll Richmond, Harri VII wedyn, ac ymunodd Syr Rhys ap Thomas a llawer o brif wŷr y wlad ag ef, ac aethant gydag "
-   "ef i Bosworth; dywedir i Harri godi capel ger y man y glaniodd, ar air George Owen; mewn gweithred hen iawn ym meddiant Fenton, rhoddodd "
+   "ef i Bosworth, ‘ac i’w cymorth a’u cefnogaeth hwy yn bennaf y bu’n ddyledus am ennill coron Lloegr’; dywedir i Harri godi capel ger y man y glaniodd, ar air George Owen; mewn gweithred hen iawn ym meddiant Fenton, rhoddodd "
    "‘Robert de Vale, Arglwydd Dale, a breswyliai yn ei gastell’, diroedd yn Angle i Stephen fab Alexander; priododd Syr William de Filbatch "
    "Sarah, merch Robert de Vale o Dale; ym mhont Mullock ‘mae traddodiad i’r dewr Syr Rhys ap Thomas, er mwyn cyflawni hen broffwydoliaeth y byddai Harri’n mynd at y goron dros gefn y Cymro enwog hwn, ymostwng i gyrcydu’ dan ei bwa.",
    _FT)
@@ -543,7 +543,7 @@ _s("cb27-gh-dinerth", "Gatehouse, Dinerth", "Gatehouse, Dinerth", "Dinerth Castl
    "the neck, the inner rampart rising some 7.2 m from its ditch; two steep-sided flat-topped mounds on the north side, the first 7.2 m "
    "high and some 30 m across with a near-rectangular summit about 10 m across, presumably for a tower, the second about 5.4 m high; "
    "ledges or platforms south of the mounds, probably the sites of the buildings of the castle court, including a hall; identified with "
-   "a documented castle first recorded (as destroyed) in 1137, whose end is noted in 1207–8. An older account quoted there: ‘a strong "
+   "a documented castle first recorded (as destroyed) in 1137, whose end is noted in 1207–8. D. J. C. King’s account of 1956, quoted there: ‘a strong "
    "confluence site, a type very common in Cardiganshire’; the Arth valley is ‘exceptionally formidable, with a headlong scarp about 60 ft. "
    "high, almost a cliff’, and the narrow ridge is about 30 yards across on top.",
    "Coflein: castell pridd cymhleth ar bentir cul serth uwchben cymer nentydd Arth ac Erthig, tua 90 m o’r dwyrain i’r gorllewin a 24 m ar "
@@ -551,7 +551,7 @@ _s("cb27-gh-dinerth", "Gatehouse, Dinerth", "Gatehouse, Dinerth", "Dinerth Castl
    "mewnol yn codi tua 7.2 m o’i ffos; dau dwmpath serth pen-gwastad ar yr ochr ogleddol, y cyntaf 7.2 m o uchder a rhyw 30 m ar draws "
    "gyda chopa bron yn betryal tua 10 m ar draws, i dŵr mae’n debyg, a’r ail tua 5.4 m o uchder; silffoedd neu lwyfannau i’r de o’r "
    "twmpathau, safleoedd adeiladau cwrt y castell yn ôl pob tebyg, gan gynnwys neuadd; fe’i cysylltir â chastell a gofnodwyd gyntaf (wedi’i "
-   "ddinistrio) yn 1137, a nodir ei ddiwedd yn 1207–8. Disgrifiad hŷn a ddyfynnir yno: ‘safle cymer cryf, math cyffredin iawn yng "
+   "ddinistrio) yn 1137, a nodir ei ddiwedd yn 1207–8. Disgrifiad D. J. C. King yn 1956, a ddyfynnir yno: ‘safle cymer cryf, math cyffredin iawn yng "
    "Ngheredigion’; mae dyffryn Arth ‘yn arbennig o arswydus, gyda llethr syth tua 60 troedfedd o uchder, bron yn glogwyn’, a’r grib gul "
    "tua 30 llath ar draws ar ei phen.",
    _GH + "153.html")
@@ -595,7 +595,7 @@ _s("cb27-brut-1163", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogio
    "Pan welodd Rhys ap Gruffudd nad oedd y brenin yn cyflawni dim o’r hyn a addawsai, ‘aeth yn wrol i diriogaeth Roger, iarll Clare’, "
    "datgymalu a llosgi castell Aberrheidol a chastell mab Gwynion, ‘ac ailoresgyn yr ail waith holl Geredigion’.",
    _BT)
-_s("cb27-lewis-arth", "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary", "A Topographical Dictionary of Wales: Llanbadarn-Trêveglwys and Llandewy-Aberarth", *_LEWIS,
+_s("cb27-lewis-arth", "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary", "A Topographical Dictionary of Wales: Llanbadarn-Trêveglwys (pp. 478–493) and Llandewy-Aberarth (pp. 511–524)", *_LEWIS,
    "Llanbadarn Trefeglwys lies on the river Arth and on the road from Aberystwyth to Lampeter, 5560 acres, with 1045 inhabitants; it was "
    "one of the prebends of the old collegiate church of Llanddewi Brefi; the church of St Padarn is ‘a very old plain building’. "
    "Llanddewi Aberarth takes its name from its church of St David and from its place at the mouth of the small river Arth, ‘which here "
@@ -631,7 +631,7 @@ LONG["crug-eryr-castle"] = dict(
         "Next came Peter, bishop of St David’s, and then Einion, son of Einion Clud, prince of Elfael and Cadwallon’s nephew. Einion turned to the Lord Rhys, whose daughter he had married, and said: ‘My father and lord! with your permission I hasten to revenge the injury offered to the great father of all.’[[cite:cb27-gerald-cruker,cb27-lloyd-maelienydd]] By meeting the archbishop at Radnor, Lloyd wrote, Rhys was asserting his authority over the lords of Elfael and the lands about them.[[cite:cb22-lloyd-radnor]]",
         "Gerald tells what happened next. ‘Early on the following morning, after the celebration of mass … we came to Cruker Castle, two miles distant from Radnor.’ There a strong and valiant young man named Hector talked with the archbishop about taking the cross, and took it the next day.[[cite:cb27-gerald-cruker]]",
         "‘The same evening, Malgo, son of Cadwallon, prince of Melenia, after a short but efficacious exhortation from the archbishop, and not without the tears and lamentations of his friends, was marked with the sign of the cross.’[[cite:cb27-gerald-cruker]] Malgo is Gerald’s Latin form of Maelgwn, and Melenia is Maelienydd. Maelgwn ap Cadwallon was one of about three thousand men who took the cross on that journey, beside Einion ab Einion Clud of Elfael and Maelgwn, son of the Lord Rhys.[[cite:cb27-lloyd-maelienydd]]",
-        "Where was Cruker? The translator of Gerald’s book placed it at Old Radnor, and Samuel Lewis noted that Sir Richard Colt Hoare had made that link ‘but not satisfactorily’.[[cite:cb27-gerald-cruker,cb22-lewis-oldradnor]] Today Cadw and the Royal Commission identify Cruker with Crug Eryr, and Cadw writes that it was then the seat of Maelgwn, son of Cadwallon ap Madog.[[cite:cb27-cadw-crugeryr,cb27-gh-crugeryr]]",
+        "Where was Cruker? The translator of Gerald’s book placed it at Old Radnor, and Samuel Lewis noted that Sir Richard Colt Hoare had made that link ‘but not satisfactorily’.[[cite:cb27-gerald-cruker,cb22-lewis-oldradnor]] Today Cadw and the Clwyd-Powys Archaeological Trust identify Cruker with Crug Eryr, and Cadw writes that it was then the seat of Maelgwn, son of Cadwallon ap Madog.[[cite:cb27-cadw-crugeryr,cb27-gh-crugeryr]]",
         "## After Maelgwn",
         "The years after 1188 were hard for the princes of Maelienydd. In 1195 Roger Mortimer attacked Maelienydd and rebuilt the castle of Cymaron, and that loss took a substantial part of their inheritance from the sons of Cadwallon, Maelgwn and Hywel.[[cite:cb27-lloyd-maelienydd]] Maelgwn died in 1197.[[cite:cb27-lloyd-maelienydd]]",
         "The year before, in 1196, the Lord Rhys had shown what the Welsh could still do on this border. He took Colwyn, crossed Radnor Forest and burned Radnor, and when Roger Mortimer and Hugh de Say came against him, he attacked them ‘like a lion of furious heart’ and put them to flight.[[cite:cb27-brut-1196,cb27-lloyd-radnor1196]]",
@@ -669,7 +669,7 @@ LONG["crug-eryr-castle"] = dict(
         "Wedyn daeth Peter, esgob Tyddewi, ac yna Einion ab Einion Clud, tywysog Elfael a nai i Gadwallon. Trodd Einion at yr Arglwydd Rhys, yr oedd wedi priodi ei ferch, a dweud: ‘Fy nhad a’m harglwydd! gyda’th ganiatâd brysiaf i ddial y cam a wnaed i dad mawr pawb.’[[cite:cb27-gerald-cruker,cb27-lloyd-maelienydd]] Drwy gyfarfod â’r archesgob ym Maesyfed, ysgrifennodd Lloyd, roedd Rhys yn datgan ei awdurdod dros arglwyddi Elfael a’r tiroedd o’u cwmpas.[[cite:cb22-lloyd-radnor]]",
         "Mae Gerallt yn adrodd beth a ddigwyddodd wedyn. ‘Yn gynnar fore trannoeth, wedi’r offeren … daethom i Gastell Cruker, ddwy filltir o Faesyfed.’ Yno siaradodd gŵr ifanc cryf a dewr o’r enw Hector â’r archesgob am gymryd y groes, a’i chymryd drannoeth.[[cite:cb27-gerald-cruker]]",
         "‘Yr un noson’ derbyniodd ‘Malgo, mab Cadwallon, tywysog Melenia’ arwydd y groes, wedi anogaeth fer ond effeithiol gan yr archesgob, ‘ac nid heb ddagrau a galar ei gyfeillion’.[[cite:cb27-gerald-cruker]] Malgo yw ffurf Ladin Gerallt ar Maelgwn, a Melenia yw Maelienydd. Roedd Maelgwn ap Cadwallon yn un o ryw dair mil o wŷr a gymerodd y groes ar y daith honno, gydag Einion ab Einion Clud o Elfael a Maelgwn, mab yr Arglwydd Rhys.[[cite:cb27-lloyd-maelienydd]]",
-        "Ble roedd Cruker? Gosododd cyfieithydd llyfr Gerallt ef ym Mhencraig, a nododd Samuel Lewis fod Syr Richard Colt Hoare wedi gwneud y cysylltiad hwnnw ‘ond nid yn foddhaol’.[[cite:cb27-gerald-cruker,cb22-lewis-oldradnor]] Heddiw mae Cadw a’r Comisiwn Brenhinol yn uniaethu Cruker â Chrug Eryr, ac mae Cadw yn ysgrifennu mai dyma gartref Maelgwn, mab Cadwallon ap Madog, bryd hynny.[[cite:cb27-cadw-crugeryr,cb27-gh-crugeryr]]",
+        "Ble roedd Cruker? Gosododd cyfieithydd llyfr Gerallt ef ym Mhencraig, a nododd Samuel Lewis fod Syr Richard Colt Hoare wedi gwneud y cysylltiad hwnnw ‘ond nid yn foddhaol’.[[cite:cb27-gerald-cruker,cb22-lewis-oldradnor]] Heddiw mae Cadw ac Ymddiriedolaeth Archaeolegol Clwyd-Powys yn uniaethu Cruker â Chrug Eryr, ac mae Cadw yn ysgrifennu mai dyma gartref Maelgwn, mab Cadwallon ap Madog, bryd hynny.[[cite:cb27-cadw-crugeryr,cb27-gh-crugeryr]]",
         "## Wedi Maelgwn",
         "Roedd y blynyddoedd wedi 1188 yn galed i dywysogion Maelienydd. Yn 1195 ymosododd Roger Mortimer ar Faelienydd ac ailgodi castell Cymaron, a chollodd meibion Cadwallon, Maelgwn a Hywel, ran helaeth o’u hetifeddiaeth o’r herwydd.[[cite:cb27-lloyd-maelienydd]] Bu farw Maelgwn yn 1197.[[cite:cb27-lloyd-maelienydd]]",
         "Y flwyddyn cynt, yn 1196, roedd yr Arglwydd Rhys wedi dangos beth y gallai’r Cymry ei wneud o hyd ar y ffin hon. Cipiodd Golwyn, croesi Fforest Maesyfed a llosgi Maesyfed, a phan ddaeth Roger Mortimer a Hugh de Say yn ei erbyn, ymosododd arnynt ‘fel llew â chalon ffyrnig’ a’u troi ar ffo.[[cite:cb27-brut-1196,cb27-lloyd-radnor1196]]",
@@ -789,7 +789,7 @@ LONG["cilwhybert-motte"] = dict(
         "## The Normans in the Usk Valley",
         "By 1088 the Norman lord Bernard of Neufmarché had begun the conquest of Brycheiniog.[[cite:cb22-lloyd-brycheiniog]] In Easter week 1093 Rhys ap Tewdwr, king of Deheubarth, was killed by the Norman invaders not far from the new castle they were building at Brecon, and Brut y Tywysogion mourned that with him ‘the kingdom of Wales was overthrown’.[[cite:cb22-lloyd-brycheiniog]] Bernard founded Brecon Castle and gave the church of St John outside its walls to the monks of Battle, and it became a priory.[[cite:g02-cadw-breconcathedral]]",
         "Milo Fitz-Walter, a later Norman lord of these lands who died in 1143, granted the manor and church of Llanspyddid to the priory of Malvern, and gave its tithes to the monks there.[[cite:cb27-lewis-llanspyddid,cb27-jones-llanspyddid]] The name Llanspyddid was said to come from an ancient hospice, a house for travellers, kept here by Malvern.[[cite:cb27-lewis-llanspyddid]]",
-        "No record says who raised the mound at Cilwhybert or when. It may be one of the small castles of the knights who held land under the lords of Brecon, but that is a guess, and the sources do not settle it.[[cite:cb27-cadw-cilwhybert,cb27-gh-cilwhybert]] What is certain is that it stood on a low spur above the floor of the Tarell valley, close to Brecon.[[cite:cb27-gh-cilwhybert,cb27-cadw-cilwhybert]]",
+        "No record says who raised the mound at Cilwhybert or when.[[cite:cb27-cadw-cilwhybert,cb27-gh-cilwhybert]] What is certain is that it stood on a low spur above the floor of the Tarell valley, close to Brecon.[[cite:cb27-gh-cilwhybert,cb27-cadw-cilwhybert]]",
         "## Llanspyddid and Modrydd",
         "In 1849 Lewis described Llanspyddid as a parish of three hamlets, Llanspyddid, Modrydd and Penpont, two miles west of Brecon, with 482 people.[[cite:cb27-lewis-llanspyddid]] Modrydd, the hamlet of Cilwhybert, was the largest, with 4,774 acres, of which 3,221 were common land on the hills.[[cite:cb27-lewis-llanspyddid]]",
         "The church of Llanspyddid stands near the high road and is dedicated to St Cattwg. The churchyard is planted with old yews, and Lewis measured one of them at twenty-seven feet round.[[cite:cb27-lewis-llanspyddid]] Theophilus Jones’s history of the county noted that the dedication to St Cattwg, ‘a Welsh saint, may indicate a pre-Norman foundation’.[[cite:cb27-jones-llanspyddid]]",
@@ -798,7 +798,7 @@ LONG["cilwhybert-motte"] = dict(
         "## Castell Einion Sais",
         "A second, later castle stood in the same parish. Einion Sais, second son of Rhys ap Hywel, served Edward III at Crécy and Poitiers and came home a rich man. He married the heiress of Hywel, lord of Miskin, and bought nearly the whole hundred of Devynock, ‘from Llywel on the borders of Carmarthenshire to the river Tarell near Brecon’.[[cite:cb27-jones-llanspyddid]]",
         "He built a castellated mansion in the parish of Llanspyddid, near Betws or Penpont chapel, and it was known as Castell Einion Sais. Hugh Thomas, writing in 1698, remembered seeing its ruins.[[cite:cb27-jones-llanspyddid]] Jones explained the name: Sais, ‘the Englishman’, was a word the Welsh gave not only to English settlers but also to their own countrymen who had been brought up and educated in England.[[cite:cb27-jones-llanspyddid]] Dafydd Gam, the famous Welsh captain, was Einion’s descendant in the fourth generation and inherited the estate of Castell Einion Sais.[[cite:cb27-jones-llanspyddid]]",
-        "So Einion Sais’s lands ran right up to the stream below Cilwhybert. The Tarell, which fed the moat of the old mound, was the eastern edge of the great estate of a Welsh soldier who had fought in France.[[cite:cb27-jones-llanspyddid,cb27-cadw-cilwhybert]]",
+        "So Einion Sais’s lands ran right up to the stream below Cilwhybert. The Tarell, in whose valley the old mound stands, was the eastern edge of the great estate of a Welsh soldier who had fought in France.[[cite:cb27-jones-llanspyddid,cb27-cadw-cilwhybert]]",
         "## Neighbours Across the Usk",
         "Across the Usk from Llanspyddid stands another castle mound, beside the church of Aberyscir, on a spur above the river.[[cite:cb22-cadw-aberyscir,cb22-gh-aberyscir]] The little parish of Aberyscir lies on the Yscir near its meeting with the Usk, three and a half miles west-north-west of Brecon.[[cite:cb22-lewis-aberyscir]] On a hill above Aberbrân, Lewis noted the remains of a small encampment, also called the Gaer.[[cite:cb27-lewis-llanspyddid]] Together they show how often men chose to guard this stretch of the Usk.[[cite:cb27-lewis-llanspyddid,cb27-cadw-cilwhybert]]",
         "Today the mound at Cilwhybert stands on private farmland, with its wet moat still round it on two sides.[[cite:cb27-cadw-cilwhybert]] Gatehouse asks visitors to seek the landowner’s leave, and never to disturb a scheduled monument.[[cite:cb27-gh-cilwhybert]]",
@@ -828,7 +828,7 @@ LONG["cilwhybert-motte"] = dict(
         "## Y Normaniaid yn Nyffryn Wysg",
         "Erbyn 1088 roedd yr arglwydd Normanaidd Bernard de Neufmarché wedi dechrau goresgyn Brycheiniog.[[cite:cb22-lloyd-brycheiniog]] Yn wythnos y Pasg 1093 lladdwyd Rhys ap Tewdwr, brenin Deheubarth, gan y goresgynwyr Normanaidd heb fod ymhell o’r castell newydd yr oeddent yn ei godi yn Aberhonddu, a galarodd Brut y Tywysogion mai gydag ef ‘y dymchwelwyd teyrnas Cymru’.[[cite:cb22-lloyd-brycheiniog]] Sefydlodd Bernard Gastell Aberhonddu a rhoi eglwys Sant Ioan y tu allan i’w furiau i fynaich Battle, a daeth yn briordy.[[cite:g02-cadw-breconcathedral]]",
         "Rhoddodd Milo Fitz-Walter, arglwydd Normanaidd diweddarach ar y tiroedd hyn a fu farw yn 1143, faenor ac eglwys Llansbyddyd i briordy Malvern, a rhoi ei degwm i’r mynaich yno.[[cite:cb27-lewis-llanspyddid,cb27-jones-llanspyddid]] Dywedid bod yr enw Llansbyddyd yn dod o hen hosbis, tŷ i deithwyr, a gadwai Malvern yma.[[cite:cb27-lewis-llanspyddid]]",
-        "Nid oes cofnod pwy a gododd y twmpath yng Nghilwhybert na phryd. Gall fod yn un o gestyll bach y marchogion a ddaliai dir dan arglwyddi Aberhonddu, ond dyfalu yw hynny, ac nid yw’r ffynonellau’n ei setlo.[[cite:cb27-cadw-cilwhybert,cb27-gh-cilwhybert]] Yr hyn sy’n sicr yw iddo sefyll ar esgair isel uwchben llawr dyffryn Tarell, yn agos at Aberhonddu.[[cite:cb27-gh-cilwhybert,cb27-cadw-cilwhybert]]",
+        "Nid oes cofnod pwy a gododd y twmpath yng Nghilwhybert na phryd.[[cite:cb27-cadw-cilwhybert,cb27-gh-cilwhybert]] Yr hyn sy’n sicr yw iddo sefyll ar esgair isel uwchben llawr dyffryn Tarell, yn agos at Aberhonddu.[[cite:cb27-gh-cilwhybert,cb27-cadw-cilwhybert]]",
         "## Llansbyddyd a Modrydd",
         "Yn 1849 disgrifiodd Lewis Lansbyddyd fel plwyf o dri phentrefan, Llansbyddyd, Modrydd a Phen-pont, ddwy filltir i’r gorllewin o Aberhonddu, gyda 482 o bobl.[[cite:cb27-lewis-llanspyddid]] Modrydd, pentrefan Cilwhybert, oedd y mwyaf, gyda 4,774 erw, 3,221 ohonynt yn dir comin ar y bryniau.[[cite:cb27-lewis-llanspyddid]]",
         "Saif eglwys Llansbyddyd ger y briffordd ac mae wedi’i chysegru i Sant Cadog. Mae hen ywen yn y fynwent, a mesurodd Lewis un ohonynt yn saith troedfedd ar hugain o gwmpas.[[cite:cb27-lewis-llanspyddid]] Nododd hanes y sir gan Theophilus Jones y gall y cysegriad i Sant Cadog, ‘sant Cymreig, ddangos sefydliad cyn y Normaniaid’.[[cite:cb27-jones-llanspyddid]]",
@@ -837,7 +837,7 @@ LONG["cilwhybert-motte"] = dict(
         "## Castell Einion Sais",
         "Safai ail gastell, diweddarach, yn yr un plwyf. Gwasanaethodd Einion Sais, ail fab Rhys ap Hywel, Edward III yn Crécy a Poitiers a dod adref yn ŵr cyfoethog. Priododd aeres Hywel, arglwydd Meisgyn, a phrynu bron y cyfan o gantref Defynnog, ‘o Lywel ar ffin Sir Gaerfyrddin hyd afon Tarell ger Aberhonddu’.[[cite:cb27-jones-llanspyddid]]",
         "Cododd blasty castellog ym mhlwyf Llansbyddyd, ger capel Betws neu Ben-pont, a’i enw oedd Castell Einion Sais. Cofiai Hugh Thomas, yn ysgrifennu yn 1698, weld ei adfeilion.[[cite:cb27-jones-llanspyddid]] Esboniodd Jones yr enw: gair oedd Sais a roddai’r Cymry nid yn unig ar Saeson a ymsefydlai yn eu plith ond hefyd ar eu cydwladwyr a fagwyd ac a addysgwyd yn Lloegr.[[cite:cb27-jones-llanspyddid]] Roedd Dafydd Gam, y capten Cymreig enwog, yn ddisgynnydd i Einion yn y bedwaredd genhedlaeth ac etifeddodd ystad Castell Einion Sais.[[cite:cb27-jones-llanspyddid]]",
-        "Felly ymestynnai tiroedd Einion Sais hyd at y nant islaw Cilwhybert. Afon Tarell, a fwydai ffos yr hen dwmpath, oedd ffin ddwyreiniol ystad fawr milwr Cymreig a fu’n ymladd yn Ffrainc.[[cite:cb27-jones-llanspyddid,cb27-cadw-cilwhybert]]",
+        "Felly ymestynnai tiroedd Einion Sais hyd at y nant islaw Cilwhybert. Afon Tarell, y saif yr hen dwmpath yn ei dyffryn, oedd ffin ddwyreiniol ystad fawr milwr Cymreig a fu’n ymladd yn Ffrainc.[[cite:cb27-jones-llanspyddid,cb27-cadw-cilwhybert]]",
         "## Cymdogion Dros Wysg",
         "Dros afon Wysg o Lansbyddyd saif tomen gastell arall, wrth eglwys Aberysgir, ar esgair uwchben yr afon.[[cite:cb22-cadw-aberyscir,cb22-gh-aberyscir]] Mae plwyf bach Aberysgir ar afon Ysgir ger ei chymer ag afon Wysg, dair milltir a hanner i’r gorllewin-ogledd-orllewin o Aberhonddu.[[cite:cb22-lewis-aberyscir]] Ar fryn uwchben Aberbrân, nododd Lewis olion gwersyll bach, a elwid hefyd y Gaer.[[cite:cb27-lewis-llanspyddid]] Gyda’i gilydd maent yn dangos mor aml y dewisodd dynion warchod y rhan hon o afon Wysg.[[cite:cb27-lewis-llanspyddid,cb27-cadw-cilwhybert]]",
         "Heddiw saif y twmpath yng Nghilwhybert ar dir fferm preifat, a’i ffos wlyb o’i gwmpas o hyd ar ddwy ochr.[[cite:cb27-cadw-cilwhybert]] Mae Gatehouse yn gofyn i ymwelwyr geisio caniatâd y tirfeddiannwr, a pheidio byth ag aflonyddu ar heneb gofrestredig.[[cite:cb27-gh-cilwhybert]]",
@@ -1060,7 +1060,7 @@ LONG["dale-castle"] = dict(
         "From Dale he marched to Haverfordwest without meeting any resistance, gaining men on the way.[[cite:g39-evans-bosworth,g26-pcnp-millbay]] George Owen recorded that Henry built a chapel near the place where he landed.[[cite:cb27-fenton-dale]]",
         "Lewis wrote that Henry VII granted the burgesses of Dale their right to pasture on Dale Meadow, a gift from the king to the place where he had first set foot.[[cite:f24b-lewis-dale]]",
         "## Rhys ap Thomas and Mullock Bridge",
-        "The most powerful man in south-west Wales was Rhys ap Thomas of Carew.[[cite:g26-pcnp-millbay,f24b-lewis-dale]] Rhys had sworn loyalty to Richard III and promised that Henry would land in Wales only ‘over my belly’.[[cite:g26-pcnp-millbay]]",
+        "The man Henry most needed was Rhys ap Thomas of Carew: Fenton wrote that it was chiefly to the help of Sir Rhys and the leading men who joined him that Henry owed the crown.[[cite:cb27-fenton-dale,f24b-lewis-dale]] Rhys had sworn loyalty to Richard III and promised that Henry would land in Wales only ‘over my belly’.[[cite:g26-pcnp-millbay]]",
         "So the story goes that, to ease his conscience, Rhys lay down under Mullock bridge and let Henry and his men march over him.[[cite:g26-pcnp-millbay]] Fenton told it a little differently: ‘the gallant Sir Rhys ap Thomas, in order to fulfil an old prophecy importing that Henry must go to the crown over this illustrious Welshman’s back, condescended to crouch’ under the bridge’s arch.[[cite:cb27-fenton-dale]]",
         "Rhys then joined Henry with a well-trained band, and he helped him with his influence, his valour and his good sense at Bosworth.[[cite:f24b-lewis-dale,g26-pcnp-millbay]] Fenton wrote that many of the leading men of the country went with Sir Rhys and Henry to that battle.[[cite:cb27-fenton-dale]]",
         "## The Walters and Lucy Walter",
@@ -1108,7 +1108,7 @@ LONG["dale-castle"] = dict(
         "O Dale gorymdeithiodd i Hwlffordd heb gyfarfod â dim gwrthwynebiad, gan ennill gwŷr ar y ffordd.[[cite:g39-evans-bosworth,g26-pcnp-millbay]] Cofnododd George Owen i Harri godi capel ger y man lle glaniodd.[[cite:cb27-fenton-dale]]",
         "Ysgrifennodd Lewis mai Harri VII a roddodd i fwrdeisiaid Dale eu hawl i bori ar Dale Meadow, rhodd gan y brenin i’r lle y rhoes ei droed arno gyntaf.[[cite:f24b-lewis-dale]]",
         "## Rhys ap Thomas a Phont Mullock",
-        "Y gŵr mwyaf grymus yn ne-orllewin Cymru oedd Rhys ap Thomas o Gaeriw.[[cite:g26-pcnp-millbay,f24b-lewis-dale]] Roedd Rhys wedi tyngu llw i Richard III ac addo na laniai Harri yng Nghymru ond ‘dros fy mol’.[[cite:g26-pcnp-millbay]]",
+        "Y gŵr yr oedd ar Harri ei angen fwyaf oedd Rhys ap Thomas o Gaeriw: ysgrifennodd Fenton mai i gymorth Syr Rhys a’r prif wŷr a ymunodd ag ef yn bennaf y bu Harri’n ddyledus am y goron.[[cite:cb27-fenton-dale,f24b-lewis-dale]] Roedd Rhys wedi tyngu llw i Richard III ac addo na laniai Harri yng Nghymru ond ‘dros fy mol’.[[cite:g26-pcnp-millbay]]",
         "Felly, medd yr hanes, i esmwytho’i gydwybod, gorweddodd Rhys dan bont Mullock a gadael i Harri a’i wŷr gerdded drosto.[[cite:g26-pcnp-millbay]] Adroddodd Fenton yr hanes ychydig yn wahanol: ‘i’r dewr Syr Rhys ap Thomas, er mwyn cyflawni hen broffwydoliaeth y byddai Harri’n mynd at y goron dros gefn y Cymro enwog hwn, ymostwng i gyrcydu’ dan fwa’r bont.[[cite:cb27-fenton-dale]]",
         "Yna ymunodd Rhys â Harri gyda mintai ddisgybledig, a’i helpu â’i ddylanwad, ei ddewrder a’i ddoethineb yn Bosworth.[[cite:f24b-lewis-dale,g26-pcnp-millbay]] Ysgrifennodd Fenton fod llawer o brif wŷr y wlad wedi mynd gyda Syr Rhys a Harri i’r frwydr honno.[[cite:cb27-fenton-dale]]",
         "## Teulu Walter a Lucy Walter",
@@ -1145,7 +1145,7 @@ LONG["dinerth-castle"] = dict(
         "|| Size | About 90 metres east to west and at most 24 metres wide; the main mound about 8 metres high[[cite:cb27-gh-dinerth,cb27-cadw-dinerth]]",
         "|| Protected | Scheduled monument CD092, since 16 September 1949[[cite:cb27-cadw-dinerth]]",
         "## A Stronghold Above the Arth",
-        "The castle sits on a promontory with steep slopes falling to the streams on three sides.[[cite:cb27-cadw-dinerth]] An older account quoted by the Royal Commission’s record calls it ‘a strong confluence site, a type very common in Cardiganshire’.[[cite:cb27-gh-dinerth]]",
+        "The castle sits on a promontory with steep slopes falling to the streams on three sides.[[cite:cb27-cadw-dinerth]] An older account by the castle historian D. J. C. King, quoted by Gatehouse, calls it ‘a strong confluence site, a type very common in Cardiganshire’.[[cite:cb27-gh-dinerth]]",
         "The same account says the Arth valley here is ‘exceptionally formidable, with a headlong scarp about 60 ft. high, almost a cliff’, and that the narrow ridge is about 30 yards across on top.[[cite:cb27-gh-dinerth]] Only on the east, where the ridge opens onto a small plain, could an enemy come near on level ground.[[cite:cb27-gh-dinerth]]",
         "## The Mounds and the Ramparts",
         "That open east side was closed by a double bank and ditch. Cadw measured the inner bank at about 6.5 metres above the ditch and 3.5 metres above the ground inside.[[cite:cb27-cadw-dinerth]] The entrance runs straight through the two banks at their north end, and there may have been a second way in at the west.[[cite:cb27-cadw-dinerth]]",
@@ -1169,7 +1169,7 @@ LONG["dinerth-castle"] = dict(
         "In 1163, when Rhys saw that King Henry kept none of his promises, ‘he manfully entered the territory of Roger, earl of Clare’.[[cite:cb27-brut-1163]] He burned the castles of Aber Rheidol and of the son of Gwynion, ‘and reconquered a second time the whole of Ceredigion’.[[cite:cb27-brut-1163]] From then on Dinerth lay in the lands of the Lord Rhys.[[cite:cb27-brut-1163,cb27-lloyd-dinerth]]",
         "## The Sons of the Lord Rhys",
         "The Lord Rhys died in 1197. His son Gruffudd ap Rhys then won from his brother Maelgwn all Ceredigion except the castles of Cardigan and Ystrad Meurig.[[cite:cb27-lloyd-dinerth]]",
-        "The chronicle shows that Gruffudd built a castle at Dinerth in these years, for in 1199 ‘Maelgwn, son of Rhys, got possession of the castle of Dineirth, which Gruffudd, son of Rhys, had built’.[[cite:cb27-brut-dinerth]] Lloyd called it Maelgwn’s ‘solitary triumph at Dineirth in Ceredigion’ in that year.[[cite:cb27-lloyd-dinerth]]",
+        "The chronicle shows that Gruffudd had built a castle at Dinerth, for in 1199 ‘Maelgwn, son of Rhys, got possession of the castle of Dineirth, which Gruffudd, son of Rhys, had built’.[[cite:cb27-brut-dinerth]] Lloyd called it Maelgwn’s ‘solitary triumph at Dineirth in Ceredigion’ in that year.[[cite:cb27-lloyd-dinerth]]",
         "Maelgwn then made the castle his own. Under 1203 the chronicle says: ‘At the same time Maelgwn, son of Rhys, completed the castle of Dinerth’.[[cite:cb27-brut-dinerth]] So the castle that one son of the Lord Rhys had built, another son finished.[[cite:cb27-brut-dinerth]]",
         "## Llywelyn Comes South",
         "In 1208 Llywelyn ab Iorwerth, prince of Gwynedd, took southern Powys and turned towards Ceredigion.[[cite:cb27-lloyd-dinerth]] Maelgwn razed the castle of Ystrad Meurig to the ground, ‘and burned Dineirth and Aberystwyth’.[[cite:cb27-brut-dinerth]]",
@@ -1198,7 +1198,7 @@ LONG["dinerth-castle"] = dict(
         "|| Maint | Tua 90 metr o’r dwyrain i’r gorllewin a 24 metr o led ar y mwyaf; y prif dwmpath tua 8 metr o uchder[[cite:cb27-gh-dinerth,cb27-cadw-dinerth]]",
         "|| Gwarchodaeth | Heneb gofrestredig CD092, ers 16 Medi 1949[[cite:cb27-cadw-dinerth]]",
         "## Amddiffynfa uwchben yr Arth",
-        "Saif y castell ar bentir gyda llethrau serth yn disgyn at y nentydd ar dair ochr.[[cite:cb27-cadw-dinerth]] Mae disgrifiad hŷn a ddyfynnir yng nghofnod y Comisiwn Brenhinol yn ei alw’n ‘safle cymer cryf, math cyffredin iawn yng Ngheredigion’.[[cite:cb27-gh-dinerth]]",
+        "Saif y castell ar bentir gyda llethrau serth yn disgyn at y nentydd ar dair ochr.[[cite:cb27-cadw-dinerth]] Mae disgrifiad hŷn gan hanesydd y cestyll D. J. C. King, a ddyfynnir gan Gatehouse, yn ei alw’n ‘safle cymer cryf, math cyffredin iawn yng Ngheredigion’.[[cite:cb27-gh-dinerth]]",
         "Dywed yr un disgrifiad fod dyffryn Arth yma ‘yn arbennig o arswydus, gyda llethr syth tua 60 troedfedd o uchder, bron yn glogwyn’, a bod y grib gul tua 30 llath ar draws ar ei phen.[[cite:cb27-gh-dinerth]] Dim ond ar y dwyrain, lle mae’r grib yn agor ar wastad bach, y gallai gelyn ddod yn agos ar dir gwastad.[[cite:cb27-gh-dinerth]]",
         "## Y Twmpathau a’r Rhagfuriau",
         "Caewyd yr ochr ddwyreiniol agored honno gan glawdd a ffos ddwbl. Mesurodd Cadw y clawdd mewnol yn tua 6.5 metr uwchlaw’r ffos a 3.5 metr uwchlaw’r tir y tu mewn.[[cite:cb27-cadw-dinerth]] Mae’r fynedfa’n rhedeg yn syth drwy’r ddau glawdd yn eu pen gogleddol, ac efallai bod ail ffordd i mewn yn y gorllewin.[[cite:cb27-cadw-dinerth]]",
@@ -1222,7 +1222,7 @@ LONG["dinerth-castle"] = dict(
         "Yn 1163, pan welodd Rhys nad oedd y Brenin Harri yn cadw dim o’i addewidion, ‘aeth yn wrol i diriogaeth Roger, iarll Clare’.[[cite:cb27-brut-1163]] Llosgodd gestyll Aberrheidol a mab Gwynion, ‘ac ailoresgyn yr ail waith holl Geredigion’.[[cite:cb27-brut-1163]] O hynny ymlaen gorweddai Dinerth yn nhiroedd yr Arglwydd Rhys.[[cite:cb27-brut-1163,cb27-lloyd-dinerth]]",
         "## Meibion yr Arglwydd Rhys",
         "Bu farw’r Arglwydd Rhys yn 1197. Yna enillodd ei fab Gruffudd ap Rhys oddi ar ei frawd Maelgwn holl Geredigion ac eithrio cestyll Aberteifi ac Ystrad Meurig.[[cite:cb27-lloyd-dinerth]]",
-        "Dengys y cronicl i Ruffudd godi castell yn Ninerth yn y blynyddoedd hyn, oherwydd yn 1199 ‘goresgynnodd Maelgwn ap Rhys gastell Dineirth, a adeiladasai Gruffudd ap Rhys’.[[cite:cb27-brut-dinerth]] Galwodd Lloyd hyn yn ‘fuddugoliaeth unig’ Maelgwn ‘yn Ninerth yng Ngheredigion’ y flwyddyn honno.[[cite:cb27-lloyd-dinerth]]",
+        "Dengys y cronicl i Ruffudd fod wedi codi castell yn Ninerth, oherwydd yn 1199 ‘goresgynnodd Maelgwn ap Rhys gastell Dineirth, a adeiladasai Gruffudd ap Rhys’.[[cite:cb27-brut-dinerth]] Galwodd Lloyd hyn yn ‘fuddugoliaeth unig’ Maelgwn ‘yn Ninerth yng Ngheredigion’ y flwyddyn honno.[[cite:cb27-lloyd-dinerth]]",
         "Yna gwnaeth Maelgwn y castell yn eiddo iddo’i hun. Dan 1203 dywed y cronicl: ‘Yr un amser y gorffennodd Maelgwn ap Rhys gastell Dinerth’.[[cite:cb27-brut-dinerth]] Felly gorffennodd un o feibion yr Arglwydd Rhys y castell a gododd mab arall iddo.[[cite:cb27-brut-dinerth]]",
         "## Llywelyn yn Dod i’r De",
         "Yn 1208 cymerodd Llywelyn ab Iorwerth, tywysog Gwynedd, dde Powys a throi tua Cheredigion.[[cite:cb27-lloyd-dinerth]] Bwriodd Maelgwn gastell Ystrad Meurig i’r llawr, ‘a llosgi Dineirth ac Aberystwyth’.[[cite:cb27-brut-dinerth]]",
