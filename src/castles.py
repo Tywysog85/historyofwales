@@ -122,7 +122,7 @@ add("Q26722409", "welsh", "The sons of Owain Gwynedd", "Meibion Owain Gwynedd", 
 add("Q13126896", "welsh", "The sons of Cynan ab Owain Gwynedd", "Meibion Cynan ab Owain Gwynedd", "by 1188",
     "Gerallt Gymro named a castle of Deudraeth belonging to the sons of Cynan. Today’s Castell Deudraeth is a Victorian house, now part of Portmeirion.",
     "Enwodd Gerallt Gymro gastell yn Neudraeth a berthynai i feibion Cynan. Tŷ Fictoraidd yw Castell Deudraeth heddiw, yn rhan o Bortmeirion.",
-    ["person-gerallt-gymro.html"])
+    ["place-castell-deudraeth.html", "person-gerallt-gymro.html"])
 add("Q13130661", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th–13th century",
     "The motte at Abergwyngregyn, beside the royal court where Llywelyn ab Iorwerth and Siwan lived. Siwan died here in 1237.",
     "Y mwnt yn Abergwyngregyn, wrth ymyl y llys brenhinol lle bu Llywelyn ab Iorwerth a Siwan yn byw. Bu farw Siwan yma yn 1237.",
@@ -218,6 +218,10 @@ add("Q5049668", "welsh", "Seisyll ap Dyfnwal, lord of Gwent Uwch Coed", "Seisyll
     "The moated court of Seisyll ap Dyfnwal near Llanofer. Seisyll and his followers were murdered by William de Braose at Abergavenny at Christmas 1175, and Gwent remembered them.",
     "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.",
     ["place-castell-arnallt.html"])
+add("Q5049670", "welsh", "Llywelyn ap Gruffudd (thought)", "Llywelyn ap Gruffudd (yn ôl y farn)", "c. 1262",
+    "Castell Du or Rhyd y Briw, a stone castle where the Senni meets the Usk at Sennybridge.",
+    "Castell Du neu Ryd y Briw, castell carreg lle cyferfydd afon Senni â’r Wysg ym Mhontsenni.",
+    ["place-castell-du-sennybridge.html"])
 add("Q38601344", "welsh", "Edwin, lord of Tegeingl (by tradition)", "Edwin, arglwydd Tegeingl (yn ôl traddodiad)", "11th century",
     "Llys Edwin near Northop: Welsh tradition places the hall of Edwin, lord of Tegeingl, on this site.",
     "Llys Edwin ger Llaneurgain: mae traddodiad Cymru’n gosod neuadd Edwin, arglwydd Tegeingl, ar y safle hwn.")
@@ -501,7 +505,10 @@ add("Q5150338", "norman", "Norman lords of Elfael; repaired by 1144", "Arglwyddi
     "The chief castle of Upper Elfael, burned by the Lord Rhys in 1196 and held by the Cymry under Gwallter ab Einion Clud from 1215.",
     "Prif gastell Elfael Uwch Mynydd, a losgwyd gan yr Arglwydd Rhys yn 1196 ac a ddaliwyd gan y Cymry dan Wallter ab Einion Clud o 1215.",
     ["place-colwyn-castle.html", "battle-radnor.html", "person-yr-arglwydd-rhys.html"])
-add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110", "", "")
+add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110",
+    "The castle of Walter de Bec at Llanfihangel Genau’r Glyn, burned by the sons of Gruffudd ap Cynan in 1136.",
+    "Castell Walter de Bec yn Llanfihangel Genau’r Glyn, a losgwyd gan feibion Gruffudd ap Cynan yn 1136.",
+    ["place-castell-gwallter.html"])
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
     "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
 add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Morgannwg", "12th century",
@@ -586,6 +593,22 @@ add("Q4925839", "norman", "First named in 1195", "Enwir gyntaf yn 1195", "1195",
 add("Q20584311", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A castle mound above the Severn near Llandinam.", "Twmpath castell uwchben Hafren ger Llandinam.",
     ["place-bron-felin-motte.html"])
+add("Q20589828", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A low castle mound at Maesglas, Newport, by the lowest crossing of the Ebbw.",
+    "Twmpath castell isel ym Maesglas, Casnewydd, ger croesfan isaf afon Ebwy.",
+    ["place-castell-glas.html"])
+add("Q20598633", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound where the Dee leaves Llyn Tegid, across the river from Bala.",
+    "Twmpath castell lle mae’r Ddyfrdwy’n gadael Llyn Tegid, yr ochr draw i’r afon i’r Bala.",
+    ["place-castell-gronw.html"])
+add("Q20593656", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A scarped hill of glacial drift in Arfon, perhaps a ringwork, perhaps an older fort.",
+    "Bryn o ddrifft rhewlifol wedi’i naddu yn Arfon, cylchfur efallai, neu gaer hŷn.",
+    ["place-castell-llanddeiniolen.html"])
+add("Q13126906", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A small motte in the marsh at Llanfihangel-ar-Arth, near Pencader.",
+    "Mwnt bychan yn y gors yn Llanfihangel-ar-Arth, ger Pencader.",
+    ["place-castell-llwyn-bedw.html"])
 add("Q4980826", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "On the old boundary between Kerry and Clun.", "Ar yr hen ffin rhwng Ceri a Cholunwy.",
     ["place-bryn-amlwg-castle.html", "battle-ceri.html"])
