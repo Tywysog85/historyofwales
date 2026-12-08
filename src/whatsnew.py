@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Hafod, Trellech and Nant Gwrtheyrn", "Yr Hafod, Tryleg a Nant Gwrtheyrn",
+     "Three new local stories: Hafod Uchtryd, Thomas Johnes’s lost paradise of millions of trees, hidden waterfalls and the Hafod Press; Trellech, the de Clares’ iron town in the hills of Gwent and the diggers finding its streets again; and Nant Gwrtheyrn, the granite village under Yr Eifl, emptied in 1959 and brought back as the home of learning Cymraeg.",
+     "Tair stori leol newydd: Hafod Uchtryd, paradwys goll Thomas Johnes o filiynau o goed, rhaeadrau cudd a Gwasg yr Hafod; Tryleg, tref haearn y de Clares ym mryniau Gwent a’r cloddwyr sy’n dod o hyd i’w strydoedd eto; a Nant Gwrtheyrn, y pentref ithfaen dan yr Eifl, a wagiwyd yn 1959 ac a ddygwyd yn ôl yn gartref i ddysgu Cymraeg.",
+     "local-stories.html"),
     ("2026-12-08", "Twelve more saints of Wales told in full", "Deuddeg sant arall wedi’u hadrodd yn llawn",
      "Twelve saint pages grown in English and Cymraeg: Barrwg of Barry Island, Mwrog, Selyf son of Geraint, Cynhafal, Cawrdaf, Eleri of Gwytherin, Ynyr Gwent of Caerwent, Cewydd the rain saint, Llwchaiarn, Meugan, Eugrad and Celer.",
      "Deuddeg tudalen sant wedi tyfu yn Saesneg a Chymraeg: Barrwg Ynys y Barri, Mwrog, Selyf fab Geraint, Cynhafal, Cawrdaf, Eleri Gwytherin, Ynyr Gwent Caer-went, Cewydd sant y glaw, Llwchaiarn, Meugan, Eugrad a Celer.",
