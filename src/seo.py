@@ -560,7 +560,14 @@ AI_BOTS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Searc
            "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User")
 
 
+# Content Signals (contentsignals.org; Cloudflare's AI agents check, 8 Dec 2026): how the site may be used once read.
+# search = search results, ai-input = AI answers that quote and link the site. ai-train only when Ifan decides.
+CONTENT_SIGNAL = "search=yes, ai-input=yes"
+
+
 def robots(base):
     ai = "".join(f"User-agent: {b}\n" for b in AI_BOTS)
-    return (f"User-agent: *\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\n# AI tools are welcome to read and cite this site.\n{ai}Allow: /\n"
+    sig = "# Content Signals: search = may show in search results; ai-input = may be quoted in AI answers.\n"
+    return (f"{sig}User-agent: *\nContent-Signal: {CONTENT_SIGNAL}\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\n"
+            f"# AI tools are welcome to read and cite this site.\n{ai}Content-Signal: {CONTENT_SIGNAL}\nAllow: /\n"
             f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt\n")
