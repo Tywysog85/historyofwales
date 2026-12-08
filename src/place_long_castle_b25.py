@@ -103,13 +103,13 @@ _s("cb25-brut-1135", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogio
    "yruthur gyntaf a losgassant gastell Gwallter’, yna llosgi castell Aberystwyth, a chyda Hywel ap Maredudd, Madog ab Idnerth a "
    "dau fab Hywel llosgi cestyll Richard de la Mare, Dinerth a Chaerwedros; ar ddiwedd y flwyddyn daethant eto gyda thua chwe "
    "mil o wŷr traed a dwy fil a chant o farchogion arfog.", _BT)
-_s("cb25-lloyd-1151", "Lloyd, History of Wales", "Lloyd, History of Wales", "A History of Wales, vol. II, pp. 502–503 and note: Hywel ab Owain and his castle at Llanfihangel", *_LLOYD,
+_s("cb25-lloyd-1151", "Lloyd, History of Wales", "Lloyd, History of Wales", "A History of Wales, vol. II, p. 504 and note: Hywel ab Owain and his castle at Llanfihangel", *_LLOYD,
    "The conquests of Owain and Cadwaladr left Ceredigion with the house of Gwynedd; Cadwaladr held it between the Aeron and the "
    "Dyfi and Hywel ab Owain between the Aeron and the Teifi; in 1150 Hywel took his cousin Cadfan’s land and castle and was lord "
    "of the whole province; Cadell, Maredudd and Rhys, sons of Gruffudd ap Rhys, took from him all south of the Aeron, and in "
    "1151 won most of northern Ceredigion and rebuilt Ystrad Meurig, but ‘did not succeed at this time in capturing Hywel’s "
-   "chief castle at Llanfihangel’. Note: the Brut’s ‘Castell a oed ympenn gwern yn llan vihangel’; ‘Pen y Gwern is close to the "
-   "village of Llanfihangel Geneu’r Glyn’.",
+   "chief castle at Llanfihangel’. Note: the Brut’s ‘Castell a oed ympenn gwern yn llan vihangel’; Pen y Wern is close to the "
+   "village of Llanfihangel Geneu’r Glyn.",
    "Gadawodd concwestau Owain a Chadwaladr Geredigion yn nwylo tŷ Gwynedd; daliai Cadwaladr y tir rhwng Aeron a Dyfi a Hywel ab "
    "Owain y tir rhwng Aeron a Theifi; yn 1150 cymerodd Hywel dir a chastell ei gefnder Cadfan a bu’n arglwydd y dalaith gyfan; "
    "cymerodd Cadell, Maredudd a Rhys, meibion Gruffudd ap Rhys, bopeth i’r de o Aeron oddi arno, ac yn 1151 enillasant y rhan "
@@ -170,8 +170,8 @@ LONG["castell-gwallter"] = dict(
         "-> person-hywel-ab-owain.html | Hywel ab Owain Gwynedd, the warrior poet",
         "-> person-yr-arglwydd-rhys.html | The Lord Rhys",
         "## Castell Gwallter Today",
-        "The castle may have been replaced later by Domen Las, the castle of Abereinion near the Dyfi.[[cite:cb25-cadw-gwallter]] Its own mound was left on the hill above the church. Lewis saw its earthworks in 1849 and called them almost uninjured.[[cite:cb25-lewis-genaurglyn]]",
-        "Today it is a scheduled monument, protected by law as a castle of national importance.[[cite:cb25-cadw-gwallter]] It is one of the best earthwork castles in Ceredigion, and its story is told in two languages at once. A Norman lord gave it his name, and the Welsh chronicle remembers the princes who burned it.",
+        "The castle may have been replaced later by Domen Las, the castle of Abereinion near the Dyfi.[[cite:cb25-cadw-gwallter]] Its own mound was left on the hill above the church. Lewis wrote in 1849 that its earthworks were almost uninjured.[[cite:cb25-lewis-genaurglyn]]",
+        "Today it is a scheduled monument, protected by law as a castle of national importance.[[cite:cb25-cadw-gwallter]] It is a well-preserved earthwork castle, and its story is told in two languages at once. A Norman lord gave it his name, and the Welsh chronicle remembers the princes who burned it.",
         "## More to Read",
         "-> town-aberystwyth.html | Aberystwyth",
         "-> event-victory-at-crug-mawr.html | Victory at Crug Mawr",
@@ -212,8 +212,8 @@ LONG["castell-gwallter"] = dict(
         "-> person-hywel-ab-owain.html | Hywel ab Owain Gwynedd, y tywysog-fardd",
         "-> person-yr-arglwydd-rhys.html | Yr Arglwydd Rhys",
         "## Castell Gwallter Heddiw",
-        "Efallai i Domen Las, castell Abereinion ger y Dyfi, gymryd lle’r castell yn ddiweddarach.[[cite:cb25-cadw-gwallter]] Gadawyd ei dwmpath ei hun ar y bryn uwchben yr eglwys. Gwelodd Lewis ei wrthgloddiau yn 1849 a dweud eu bod bron yn gyfan.[[cite:cb25-lewis-genaurglyn]]",
-        "Heddiw mae’n heneb gofrestredig, wedi’i gwarchod gan y gyfraith fel castell o bwys cenedlaethol.[[cite:cb25-cadw-gwallter]] Mae’n un o gestyll pridd gorau Ceredigion, ac adroddir ei stori mewn dwy iaith ar unwaith. Rhoddodd arglwydd Normanaidd ei enw iddo, ac mae’r cronicl Cymraeg yn cofio’r tywysogion a’i llosgodd.",
+        "Efallai i Domen Las, castell Abereinion ger y Dyfi, gymryd lle’r castell yn ddiweddarach.[[cite:cb25-cadw-gwallter]] Gadawyd ei dwmpath ei hun ar y bryn uwchben yr eglwys. Ysgrifennodd Lewis yn 1849 fod ei wrthgloddiau bron yn gyfan.[[cite:cb25-lewis-genaurglyn]]",
+        "Heddiw mae’n heneb gofrestredig, wedi’i gwarchod gan y gyfraith fel castell o bwys cenedlaethol.[[cite:cb25-cadw-gwallter]] Mae’n gastell pridd sydd wedi’i gadw’n dda, ac adroddir ei stori mewn dwy iaith ar unwaith. Rhoddodd arglwydd Normanaidd ei enw iddo, ac mae’r cronicl Cymraeg yn cofio’r tywysogion a’i llosgodd.",
         "## Rhagor i’w Ddarllen",
         "-> town-aberystwyth.html | Aberystwyth",
         "-> event-victory-at-crug-mawr.html | Buddugoliaeth Crug Mawr",
@@ -254,7 +254,7 @@ _s("cb25-lloyd-cynan", "Lloyd, History of Wales", "Lloyd, History of Wales", "A 
    "Cynan wedi’i fwrw allan eto; yn 1194 cafodd Llywelyn gymorth cyfeillgar Gruffudd a Maredudd ap Cynan, a gyda’i gilydd "
    "trechasant Ddafydd mewn brwydr galed yn aber Conwy; wedyn rheolai Gruffudd, yr hynaf o feibion Cynan, ym Môn, Arfon, "
    "Arllechwedd a Llŷn, tra cafodd y brawd iau, Maredudd, Feirionnydd a thiroedd i’r gogledd.", _L2)
-_s("cb25-lloyd-1200", "Lloyd, History of Wales", "Lloyd, History of Wales", "A History of Wales, vol. II, pp. 612–614: Llywelyn ab Iorwerth and the sons of Cynan, 1200–1202", *_LLOYD,
+_s("cb25-lloyd-1200", "Lloyd, History of Wales", "Lloyd, History of Wales", "A History of Wales, vol. II, pp. 612–613: Llywelyn ab Iorwerth and the sons of Cynan, 1200–1202", *_LLOYD,
    "‘In 1200 his cousin Gruffydd ap Cynan died, having in his last hours … donned the habit of a monk in the new Cistercian "
    "abbey of Aberconwy’; Llywelyn took Arfon, Anglesey and Arllechwedd; the next year he took Lleyn, held by Maredudd ap Cynan, "
    "who was driven to his southern lordship of Meirionydd; ‘In 1202 he lost even this, being supplanted by his nephew, Hywel ap "
@@ -424,7 +424,7 @@ _s("cb25-lewis-devynock", "Lewis, Topographical Dictionary", "Lewis, Topographic
    "cyfreithiau’r fforest; yn ystod gwrthryfel Owain Glyndŵr dywedir i Harri IV aros yno am beth amser, ac arwyddwyd cyhoeddiad o "
    "bardwn yn Nefynnog ar 15 Medi 1403; cadwai’r bobl ddiadelloedd braf o ddefaid, merlod Cymreig a gwartheg duon cynhenid ar y "
    "fforest.", _BHO + "pp304-317")
-_s("cb25-jones-rhydybriw", "Theophilus Jones, Brecknock", "Theophilus Jones, Brycheiniog", "A History of the County of Brecknock (1909 edition), vol. I, pp. 26–27: the roads of Breconshire", 
+_s("cb25-jones-rhydybriw", "Theophilus Jones, Brecknock", "Theophilus Jones, Brycheiniog", "A History of the County of Brecknock (1909 edition), vol. II, pp. 26–27: the roads of Breconshire", 
    "Theophilus Jones, enlarged by Joseph Russell Bailey, Baron Glanusk (Brecknock: Blissett, Davies, 1909); Internet Archive",
    "Theophilus Jones, wedi’i helaethu gan Joseph Russell Bailey, Barwn Glanusk (Aberhonddu: Blissett, Davies, 1909); Internet Archive",
    "The Roman road, the Julia Strata, ran from Brecon past the Gaer and Aberbran ‘to Rhyd-y-briw, eight miles above Brecon, "
@@ -489,7 +489,7 @@ LONG["castell-du-sennybridge"] = dict(
         "In the Second World War the old walls were made to serve again. Two pillboxes were built on the site, with masonry made to look like the castle walls. One is reached by a narrow stone passage beside the western wall, and the other now stands in a neighbouring garden.[[cite:cb25-cadw-du]] Coflein notes that both faced south and were camouflaged as castle ruins.[[cite:cb25-gh-du]]",
         "-> story-brecon-forest-tramroad.html | The Brecon Forest Tramroad",
         "## Castell Du Today",
-        "Today Castell Du is a scheduled monument, protected by law as a castle of national importance.[[cite:cb25-cadw-du]] It stands on the south-west side of the village, still looking over the crossing of the Senni that it was built to guard.[[cite:cb25-cadw-du]] Its single wall and tower are among the very few stone works in Brycheiniog that can be linked to Llywelyn ap Gruffudd, the last native Prince of Wales.[[cite:cb25-cadw-du,cb25-gh-du]]",
+        "Today Castell Du is a scheduled monument, protected by law as a castle of national importance.[[cite:cb25-cadw-du]] It stands on the south-west side of the village, still looking over the crossing of the Senni that it was built to guard.[[cite:cb25-cadw-du]] Its single wall and tower are linked by Cadw and Coflein to Llywelyn ap Gruffudd, the last native Prince of Wales.[[cite:cb25-cadw-du,cb25-gh-du]]",
         "## More to Read",
         "-> story-epynt.html | Epynt",
         "-> castles.html | The castles of Wales",
@@ -534,7 +534,7 @@ LONG["castell-du-sennybridge"] = dict(
         "Yn yr Ail Ryfel Byd gwnaed i’r hen furiau wasanaethu eto. Codwyd dau focs pils ar y safle, â cherrig wedi’u gosod i edrych fel muriau’r castell. Cyrhaeddir un ar hyd tramwyfa gul o gerrig wrth ymyl y mur gorllewinol, ac mae’r llall bellach mewn gardd gyfagos.[[cite:cb25-cadw-du]] Noda Coflein fod y ddau’n wynebu’r de ac wedi’u cuddio fel adfeilion castell.[[cite:cb25-gh-du]]",
         "-> story-brecon-forest-tramroad.html | Tramffordd Fforest Brycheiniog",
         "## Castell Du Heddiw",
-        "Heddiw mae Castell Du yn heneb gofrestredig, wedi’i gwarchod gan y gyfraith fel castell o bwys cenedlaethol.[[cite:cb25-cadw-du]] Saif ar ochr dde-orllewinol y pentref, yn dal i edrych dros groesfan y Senni y codwyd ef i’w gwarchod.[[cite:cb25-cadw-du]] Mae ei un mur a’i dŵr ymhlith yr ychydig iawn o waith carreg ym Mrycheiniog y gellir ei gysylltu â Llywelyn ap Gruffudd, Tywysog brodorol olaf Cymru.[[cite:cb25-cadw-du,cb25-gh-du]]",
+        "Heddiw mae Castell Du yn heneb gofrestredig, wedi’i gwarchod gan y gyfraith fel castell o bwys cenedlaethol.[[cite:cb25-cadw-du]] Saif ar ochr dde-orllewinol y pentref, yn dal i edrych dros groesfan y Senni y codwyd ef i’w gwarchod.[[cite:cb25-cadw-du]] Mae Cadw a Coflein yn cysylltu ei un mur a’i dŵr â Llywelyn ap Gruffudd, Tywysog brodorol olaf Cymru.[[cite:cb25-cadw-du,cb25-gh-du]]",
         "## Rhagor i’w Ddarllen",
         "-> story-epynt.html | Epynt",
         "-> castles.html | Cestyll Cymru",
@@ -611,10 +611,10 @@ _s("cb25-brut-1268", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogio
    "Y flwyddyn honno bu farw Goronwy ab Ednyfed, distain llys y tywysog, ar noswyl Sant Luc yr Efengylydd, gŵr enwog mewn arfau, "
    "hael ei roddion, doeth ei gyngor a chyfiawn ei weithred; bu farw abad Ystrad Fflur yr un flwyddyn.", _BT)
 _s("cb25-lloyd-ednyfed", "Lloyd, History of Wales", "Lloyd, History of Wales", "A History of Wales, vol. II, pp. 684–685: Ednyfed Fychan", *_LLOYD,
-   "Ednyfed Fychan succeeded Gwyn ab Ednywain about 1215 as ‘distain’ or seneschal and ‘henceforward takes the first place "
+   "Of the able ministers who seconded Llywelyn, ‘Chief among them was Ednyfed Fychan’, who succeeded Gwyn ab Ednywain about 1215 as ‘distain’ or seneschal and ‘henceforward takes the first place "
    "among the counsellors and envoys of Llywelyn’; he first appears in connection with the Peace of Worcester in 1218, and from 1229 onwards is constantly engaged in the prince’s business; he served two lords of Aberffraw until his death in 1246; his wife "
    "Gwenllian was a daughter of the Lord Rhys; ‘from him sprang, by direct male descent, the puissant House of Tudor’.",
-   "Olynodd Ednyfed Fychan Wyn ab Ednywain tua 1215 yn ddistain, ac o hynny ymlaen ef oedd y blaenaf o gynghorwyr a "
+   "Pennaf o weinidogion galluog Llywelyn oedd Ednyfed Fychan, a olynodd Wyn ab Ednywain tua 1215 yn ddistain, ac o hynny ymlaen ef oedd y blaenaf o gynghorwyr a "
    "chenhadon Llywelyn; mae’n ymddangos gyntaf adeg Heddwch Caerwrangon yn 1218, ac o 1229 ymlaen roedd yn brysur gyda gwaith y tywysog yn gyson; gwasanaethodd ddau arglwydd Aberffraw hyd ei farw yn 1246; merch i’r Arglwydd Rhys oedd ei wraig "
    "Gwenllian; ohono ef, mewn llinach wrywaidd uniongyrchol, y daeth tŷ nerthol y Tuduriaid.", _L2)
 
@@ -642,7 +642,7 @@ LONG["castell-gronw"] = dict(
         "Coflein’s record says that the main castle of Penllyn was this one across the river at Bala.[[cite:cb25-gh-gronw]] Castell Gronw stood on the other bank, at the crossing just below the lake.[[cite:cb25-gh-gronw,cb25-cadw-gronw]]",
         "-> person-llywelyn-fawr.html | Llywelyn Fawr",
         "## Goronwy ab Ednyfed, Steward of Gwynedd",
-        "Coflein’s record links the name of the castle with another Gronw: Goronwy ab Ednyfed Fychan, steward to Llywelyn ap Gruffudd, who died in 1268.[[cite:cb25-gh-gronw]] He came of the greatest family of servants the princes of Gwynedd ever had.",
+        "Coflein’s record links the name of the castle with another Gronw: Goronwy ab Ednyfed Fychan, steward to Llywelyn ap Gruffudd, who died in 1268.[[cite:cb25-gh-gronw]] He was a son of Ednyfed Fychan, chief among the ministers of the princes of Gwynedd.[[cite:cb25-lloyd-ednyfed]]",
         "His father, Ednyfed Fychan, became distain, or steward, to Llywelyn ab Iorwerth about 1215, and from then on he took the first place among the prince’s counsellors and envoys until his death in 1246.[[cite:cb25-lloyd-ednyfed]] He first appears at the Peace of Worcester in 1218, and from 1229 he was constantly busy in the prince’s affairs.[[cite:cb25-lloyd-ednyfed]] His wife Gwenllian was a daughter of the Lord Rhys, and from Ednyfed, Lloyd wrote, ‘sprang, by direct male descent, the puissant House of Tudor’.[[cite:cb25-lloyd-ednyfed]]",
         "Goronwy was the elder of Ednyfed’s two sons who served the younger Llywelyn. He followed his father as distain of Gwynedd and was constantly with the prince.[[cite:cb25-lloyd-goronwy]] His name stands as a witness on the great agreements of Llywelyn’s reign: the agreement with the Scots, the compact with Gruffudd ap Gwenwynwyn, the Treaty of Pipton and the Peace of Montgomery.[[cite:cb25-lloyd-goronwy]]",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan, Llywelyn’s distain",
@@ -687,7 +687,7 @@ LONG["castell-gronw"] = dict(
         "Dywed cofnod Coflein mai hwn, yr ochr draw i’r afon yn y Bala, oedd prif gastell Penllyn.[[cite:cb25-gh-gronw]] Safai Castell Gronw ar y lan arall, wrth y groesfan ychydig islaw’r llyn.[[cite:cb25-gh-gronw,cb25-cadw-gronw]]",
         "-> person-llywelyn-fawr.html | Llywelyn Fawr",
         "## Goronwy ab Ednyfed, Distain Gwynedd",
-        "Mae cofnod Coflein yn cysylltu enw’r castell â Gronw arall: Goronwy ab Ednyfed Fychan, distain Llywelyn ap Gruffudd, a fu farw yn 1268.[[cite:cb25-gh-gronw]] Daeth o’r teulu mwyaf o weision a fu gan dywysogion Gwynedd erioed.",
+        "Mae cofnod Coflein yn cysylltu enw’r castell â Gronw arall: Goronwy ab Ednyfed Fychan, distain Llywelyn ap Gruffudd, a fu farw yn 1268.[[cite:cb25-gh-gronw]] Roedd yn fab i Ednyfed Fychan, pennaf gweinidogion tywysogion Gwynedd.[[cite:cb25-lloyd-ednyfed]]",
         "Daeth ei dad, Ednyfed Fychan, yn ddistain i Lywelyn ab Iorwerth tua 1215, ac o hynny ymlaen ef oedd y blaenaf o gynghorwyr a chenhadon y tywysog hyd ei farw yn 1246.[[cite:cb25-lloyd-ednyfed]] Mae’n ymddangos gyntaf adeg Heddwch Caerwrangon yn 1218, ac o 1229 ymlaen roedd yn brysur gyda gwaith y tywysog yn gyson.[[cite:cb25-lloyd-ednyfed]] Merch i’r Arglwydd Rhys oedd ei wraig Gwenllian, ac o Ednyfed, ysgrifennodd Lloyd, y daeth tŷ nerthol y Tuduriaid mewn llinach wrywaidd uniongyrchol.[[cite:cb25-lloyd-ednyfed]]",
         "Goronwy oedd yr hynaf o ddau fab Ednyfed a wasanaethodd y Llywelyn iau. Olynodd ei dad yn ddistain Gwynedd ac roedd gyda’r tywysog yn gyson.[[cite:cb25-lloyd-goronwy]] Mae ei enw’n dyst ar gytundebau mawr teyrnasiad Llywelyn: y cytundeb â’r Albanwyr, y cytundeb â Gruffudd ap Gwenwynwyn, Cytundeb Pipton a Heddwch Trefaldwyn.[[cite:cb25-lloyd-goronwy]]",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan, distain Llywelyn",
@@ -804,7 +804,7 @@ LONG["castell-glas"] = dict(
         "-> place-newport-cathedral.html | St Woolos Cathedral, Newport",
         "-> place-newport-castle-gwent.html | Newport Castle",
         "## A Mound by the Ebbw",
-        "Castell Glas lay in the medieval manor of Ebboth, within the lordship of Gwynllŵg.[[cite:cb25-cadw-glas]] Its mound was raised on almost level ground on the west bank of the Ebbw, just where the river could first be crossed above its mouth. Cadw’s report suggests that it was built soon after the Normans reached the river.[[cite:cb25-cadw-glas]]",
+        "Castell Glas lay in the medieval manor of Ebboth, within the lordship of Gwynllŵg.[[cite:cb25-cadw-glas]] Its mound was raised on almost level ground on the west bank of the Ebbw, just where the river could first be crossed above its mouth.[[cite:cb25-cadw-glas]]",
         "It is a small mound now, cut down to about 1.5 metres high and 35 by 25 metres across, and its ditch has been filled in.[[cite:cb25-cadw-glas]] Coflein describes it as flat-topped and four-sided, up to 1.8 metres high on the south-east but only 0.6 metres on the north-west. Probing has shown that it holds a good deal of stone.[[cite:cb25-gh-glas]]",
         "An early twentieth-century sketch by Dowman shows the ditch round the mound and a bailey, an outer court, reaching south-east towards the river.[[cite:cb25-cadw-glas]] It may be the ‘Castell Behan’ or ‘Castell Bychan’, the little castle, that the Tudor traveller John Leland named.[[cite:cb25-cadw-glas]]",
         "## ‘A Goodly Seate, a Tower, a Princely Pile’",
@@ -844,7 +844,7 @@ LONG["castell-glas"] = dict(
         "-> place-newport-cathedral.html | Eglwys Gadeiriol Sant Gwynllyw, Casnewydd",
         "-> place-newport-castle-gwent.html | Castell Casnewydd",
         "## Twmpath Wrth yr Ebwy",
-        "Roedd Castell Glas ym maenor ganoloesol Ebboth, o fewn arglwyddiaeth Gwynllŵg.[[cite:cb25-cadw-glas]] Codwyd ei dwmpath ar dir bron yn wastad ar lan orllewinol yr Ebwy, yn union lle gellid croesi’r afon gyntaf uwchben ei haber. Awgryma adroddiad Cadw iddo gael ei godi’n fuan wedi i’r Normaniaid gyrraedd yr afon.[[cite:cb25-cadw-glas]]",
+        "Roedd Castell Glas ym maenor ganoloesol Ebboth, o fewn arglwyddiaeth Gwynllŵg.[[cite:cb25-cadw-glas]] Codwyd ei dwmpath ar dir bron yn wastad ar lan orllewinol yr Ebwy, yn union lle gellid croesi’r afon gyntaf uwchben ei haber.[[cite:cb25-cadw-glas]]",
         "Twmpath bach ydyw bellach, wedi’i dorri i lawr i tua 1.5 metr o uchder a 35 wrth 25 metr ar draws, a’i ffos wedi’i llenwi.[[cite:cb25-cadw-glas]] Disgrifia Coflein ef yn wastad ei ben ac yn bedairochrog, hyd at 1.8 metr o uchder ar y de-ddwyrain ond dim ond 0.6 metr ar y gogledd-orllewin. Dengys procio fod llawer o gerrig ynddo.[[cite:cb25-gh-glas]]",
         "Mae braslun gan Dowman o ddechrau’r ugeinfed ganrif yn dangos y ffos o amgylch y twmpath a beili, cwrt allanol, yn ymestyn tua’r de-ddwyrain at yr afon.[[cite:cb25-cadw-glas]] Efallai mai hwn yw’r ‘Castell Behan’ neu’r ‘Castell Bychan’ a enwyd gan y teithiwr Tuduraidd John Leland.[[cite:cb25-cadw-glas]]",
         "## ‘A Goodly Seate, a Tower, a Princely Pile’",
@@ -1214,7 +1214,7 @@ LONG["castell-llwyn-bedw"] = dict(
 
 
 PLACES = [
-    ("castell-deudraeth", "Castell Deudraeth", "Castell Deudraeth", "medieval", 52.91836, -4.09524, "by 1188", "castle", "",
+    ("castell-deudraeth", "Castell Deudraeth", "Castell Deudraeth", "medieval", 52.9136, -4.10121, "by 1188", "castle", "",
      "The stone castle between the Traeth Mawr and the Traeth Bach that Gerald of Wales saw in 1188, newly built by the sons of Cynan ab Owain Gwynedd.",
      "Y castell carreg rhwng y Traeth Mawr a’r Traeth Bach a welodd Gerallt Gymro yn 1188, newydd ei godi gan feibion Cynan ab Owain Gwynedd."),
     ("castell-du-sennybridge", "Castell Du, Sennybridge", "Castell Du, Pontsenni", "medieval", 51.94358, -3.5732, "c. 1262", "castle", "",
