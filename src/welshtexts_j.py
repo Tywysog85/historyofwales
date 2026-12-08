@@ -60,8 +60,6 @@ CITES = {
                          "Peniarth 30, ei destun Iorwerth diwygiedig a’i Ddamweiniau."),
     "lb-chirk-wici": _cy("Y Llyfr Du o’r Waun", "Y_Llyfr_Du_o%27r_Waun", "The Black Book of Chirk, the oldest copy of the law in Welsh.",
                          "Llyfr Du’r Waun, y copi hynaf o’r gyfraith yn Gymraeg."),
-    "lb-chirk-wiki": wp("Black Book of Chirk", "Black_Book_of_Chirk", "Peniarth 29, written in Gwynedd in the 1200s.",
-                        "Peniarth 29, a ysgrifennwyd yng Ngwynedd yn y 1200au."),
     "lb-pen28-wici": _cy("Peniarth 28", "Peniarth_28", "The Latin lawbook with its little pictures, and its journey to Canterbury.",
                          "Y llyfr cyfraith Lladin â’i luniau bach, a’i daith i Gaergaint."),
     "lb-pen28-wiki": wp("Peniarth 28", "Peniarth_28", "The illustrated Latin lawbook of the later 1200s.", "Y llyfr cyfraith Lladin darluniadol o ail hanner y 1200au."),
