@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-08", "Dafydd ap Gwilym’s poems 126 to 165 in English", "Cerddi 126 i 165 Dafydd ap Gwilym yn Saesneg",
+     "In the Library, poems CXXVI to CLXV of Dafydd ap Gwilym in the book of 1789, among them his poem to Gwenhwyfar of Anglesey and his debate with the Grey Friar, now have a new English translation beside the Welsh, line by line.",
+     "Yn y Llyfrgell, mae gan gerddi CXXVI hyd CLXV Dafydd ap Gwilym yn llyfr 1789, yn eu plith ei gerdd i Wenhwyfar o Fôn a’i ymryson â’r Brawd Llwyd, gyfieithiad Saesneg newydd wrth ochr y Gymraeg bellach, linell wrth linell.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-12-07", "Brynamman, the Village Under the Black Mountain", "Brynaman, y Pentref dan y Mynydd Du",
      "A new ten-minute page on Brynamman at the head of the Amman valley: the Gwter Fawr that became a village, the Amman Iron Works and its anthracite drifts, two railway stations facing each other across the road, the 1819 road over the Black Mountain and its lime kilns, the chapels and poets Gwydderig and Watcyn Wyn, and the Public Hall the miners paid for in 1926.",
      "Tudalen deg munud newydd am Frynaman ym mhen dyffryn Aman: y Gwter Fawr a ddaeth yn bentref, Gwaith Haearn Aman a’i lefelau glo carreg, dwy orsaf wyneb yn wyneb dros y ffordd, ffordd 1819 dros y Mynydd Du a’i hodynau calch, y capeli a’r beirdd Gwydderig a Watcyn Wyn, a’r Neuadd Gyhoeddus a dalodd y glowyr amdani yn 1926.",
