@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "Six more saints of Wales told in full", "Chwe sant arall wedi’u hadrodd yn llawn",
+     "Six saint pages grown in English and Cymraeg: Edeyrn of Llanedeyrn and Cadog’s college, Ffili of Caerphilly, Llorcan Wyddel of Llanllugan, Einion Frenin of Llanengan, Gwyn of the Five Saints of Caeo, and Trillo of the little chapel at Llandrillo-yn-Rhos.",
+     "Chwe thudalen sant wedi tyfu yn Saesneg a Chymraeg: Edeyrn Llanedern a choleg Cadog, Ffili Caerffili, Llorcan Wyddel Llanllugan, Einion Frenin Llanengan, Gwyn o Bump Sant Caeo, a Trillo’r capel bach yn Llandrillo-yn-Rhos.",
+     "person-trillo.html"),
     ("2026-12-08", "Cwmgwili, the Colliers’ Village Under the Great Mountain", "Cwmgwili, Pentref y Glowyr dan y Mynydd Mawr",
      "A new ten-minute page on Cwmgwili near Cross Hands: the little Gwili stream that named it, the Carmarthenshire Railway of 1802, Cross Hands Colliery and the anthracite strike of 1925, Gibea chapel, and Cwmgwili Colliery, the drift that made the most profit per ton in Britain in 1966 and worked until 1996.",
      "Tudalen deg munud newydd am Gwmgwili ger Cross Hands: nant fach y Gwili a roddodd ei enw iddo, Rheilffordd Sir Gaerfyrddin 1802, Glofa Cross Hands a streic y glo carreg yn 1925, capel Gibea, a Glofa Cwmgwili, y lefel a wnaeth yr elw mwyaf y dunnell ym Mhrydain yn 1966 ac a weithiodd hyd 1996.",
@@ -2567,6 +2571,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-trillo.html": ['people/edeyrn', 'people/ffili', 'people/llorcan-wyddel', 'people/einion-frenin', 'people/gwyn-sant', 'people/trillo'],
     "story-newport-ship.html": ['long-reads/newport-ship', 'long-reads/langstone-hoard', 'long-reads/chariot-burial', 'long-reads/caerau-hillfort'],
     "place-coleg-cymraeg-cenedlaethol.html": ['places/university-of-south-wales', 'places/cardiff-metropolitan-university', 'places/wrexham-university',
                                               'places/university-of-wales-trinity-saint-david', 'places/royal-welsh-college-of-music-and-drama', 'places/coleg-cymraeg-cenedlaethol'],
