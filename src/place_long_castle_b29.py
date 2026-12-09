@@ -98,12 +98,12 @@ _s("cb29-powys-hendomen3", "history.powys.org.uk", "history.powys.org.uk", "Hend
    "Excavations began in 1960 and went on for some 30 years, the longest on-going dig in the country, led by Philip Barker "
    "and Robert Higham, mostly in the summers, ending in the early 1990s for lack of funding; Roger died in July 1094 and was "
    "buried in his abbey at Shrewsbury; in 1095, with his son Hugh holding the motte, the Welsh attacked and the garrison "
-   "was massacred; his son Robert of Bellême revolted against Henry I, lost his lands and was kept prisoner in France from "
+   "was massacred; another son (printed ‘Roger of Belleme’) revolted against Henry I, lost his lands and, the page says, was kept prisoner in France from "
    "1102 until his death; the de Boulers then held the motte until 1207, after which the land reverted to the crown.",
    "Dechreuodd y cloddio yn 1960 a pharhau am ryw 30 mlynedd, y cloddio hwyaf yn y wlad, dan Philip Barker a Robert "
    "Higham, yn yr hafau gan amlaf, gan ddod i ben yn gynnar yn y 1990au am nad oedd arian; bu farw Roger ym mis Gorffennaf "
    "1094 a’i gladdu yn ei abaty yn Amwythig; yn 1095, a’i fab Hugh yn dal y mwnt, ymosododd y Cymry a lladdwyd y gwarchodlu; "
-   "gwrthryfelodd ei fab Robert de Bellême yn erbyn Harri I, collodd ei diroedd a’i gadw’n garcharor yn Ffrainc o 1102 hyd "
+   "gwrthryfelodd mab arall (a argraffwyd ‘Roger of Belleme’) yn erbyn Harri I, collodd ei diroedd ac, medd y dudalen, fe’i cadwyd yn garcharor yn Ffrainc o 1102 hyd "
    "ei farw; daliodd teulu de Boulers y mwnt wedyn hyd 1207, ac yna aeth y tir yn ôl i’r goron.",
    _PWY + "domen3.html")
 _s("cb29-powys-hendomen4", "history.powys.org.uk", "history.powys.org.uk", "Hendomen 4: aftermath and archaeology", *_OLIVER,
@@ -119,23 +119,23 @@ _s("cb29-powys-hendomen4", "history.powys.org.uk", "history.powys.org.uk", "Hend
    "ac fel adroddiad cryno (1988).",
    _PWY + "domen4.html")
 _s("cb29-lloyd-montgomery", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
-   "A History of Wales, vol. II, pp. 389, 405–6, 494 (note 32) and 662: the castle of Montgomery", *_LLOYD,
-   "Earl Roger restored Chirbury and, not far off, in the border forest which three English thegns had used as a great "
-   "chase, built a castle to which he gave the name of the family seat in Normandy (p. 389); in 1095 the capture of the "
+   "A History of Wales, vol. II, pp. 389, 404–6, 415 (note), 494 (note 32) and 662: the castle of Montgomery", *_LLOYD,
+   "Earl Roger restored Chirbury, the ecclesiastical centre of a wide region, and, not far off, in the border forest which three English thegns had used as a great "
+   "chase, built a castle to which he gave the name of the family seat in Normandy (p. 389); in 1094 the men of South Wales fell upon the castles lately planted in Dyfed and Ceredigion and destroyed all save Pembroke and Rhydygors (pp. 404–5); in 1095 the capture of the "
    "border castle of Montgomery was the deed of daring which convinced Rufus that he must throw the power of the crown into "
    "the balance; his army entered North Wales in October, woodcutters clearing the thickets that gave cover to the Welsh, "
-   "and the campaign did not close as planned (pp. 405–6); Henry I gave Montgomery to Baldwin de Boilers before 1121, so "
+   "and the campaign did not close as planned (pp. 405–6); Earl Robert of Bellême fell in 1102, and was captured in 1112 (p. 415, note); Henry I gave Montgomery to Baldwin de Boilers before 1121, so "
    "that it took its Welsh name Castell Baldwyn; Tre Faldwyn, properly the vill, came into use later; in 1152 (Brut 1151) "
    "Llywelyn son of Madog slew Stephen son of Baldwin, lord of Montgomery (p. 494, n. 32); in September 1223, after "
    "Llywelyn’s siege of Builth was lifted, the royal host went north to Montgomery; it was resolved that this strategic "
    "point be taken by the crown and made a border stronghold of the first rank, and the walls of New Montgomery rose on "
    "the narrow ridge above the vale of Camlad; the stress in the rolls on ‘New’ Montgomery shows that the former castle "
    "and town stood elsewhere, probably at Hen Domen (p. 662 and n. 43).",
-   "Adferodd yr Iarll Roger Chirbury ac, nid nepell, yn y fforest ffin a ddefnyddiasai tri thegn o Saeson yn helfa fawr, "
-   "cododd gastell a roes iddo enw sedd y teulu yn Normandi (t. 389); yn 1095 cipio castell ffin Trefaldwyn oedd y weithred "
+   "Adferodd yr Iarll Roger Chirbury, canolfan eglwysig bro eang, ac, nid nepell, yn y fforest ffin a ddefnyddiasai tri thegn o Saeson yn helfa fawr, "
+   "cododd gastell a roes iddo enw sedd y teulu yn Normandi (t. 389); yn 1094 ymosododd gwŷr y De ar y cestyll a blannwyd yn ddiweddar yn Nyfed a Cheredigion a’u dinistrio i gyd ond Penfro a Rhyd-y-gors (tt. 404–5); yn 1095 cipio castell ffin Trefaldwyn oedd y weithred "
    "feiddgar a argyhoeddodd Gwilym Goch fod rhaid iddo daflu grym y goron i’r glorian; aeth ei fyddin i ogledd Cymru ym mis "
    "Hydref, a’r torwyr coed yn clirio’r drysni a roddai gysgod i’r Cymry, ac ni ddaeth yr ymgyrch i ben fel y bwriadwyd "
-   "(tt. 405–6); rhoddodd Harri I Drefaldwyn i Baldwin de Boilers cyn 1121, ac felly y cafodd ei enw Cymraeg, Castell "
+   "(tt. 405–6); syrthiodd yr Iarll Robert de Bellême yn 1102, a’i ddal yn 1112 (t. 415, nodyn); rhoddodd Harri I Drefaldwyn i Baldwin de Boilers cyn 1121, ac felly y cafodd ei enw Cymraeg, Castell "
    "Baldwyn; daeth Tre Faldwyn, sef y dref yn briodol, i arfer yn ddiweddarach; yn 1152 (Brut 1151) lladdodd Llywelyn fab "
    "Madog Stephen fab Baldwin, arglwydd Trefaldwyn (t. 494, n. 32); ym Medi 1223, wedi codi gwarchae Llywelyn ar "
    "Lanfair-ym-Muallt, aeth llu’r brenin i’r gogledd i Drefaldwyn; penderfynwyd y câi’r goron y lle strategol hwn a’i wneud "
@@ -144,14 +144,14 @@ _s("cb29-lloyd-montgomery", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
    "ôl pob tebyg (t. 662 a n. 43).",
    _AO + "historyofwalesfr02lloyuoft")
 _s("cb29-lloyd-rhydchwima", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
-   "A History of Wales, vol. II, pp. 725 and 739–740: Rhyd Chwima, the ford of Montgomery", *_LLOYD,
+   "A History of Wales, vol. II, pp. 726 and 739–740: Rhyd Chwima, the ford of Montgomery", *_LLOYD,
    "On 25 June 1259 royal commissioners renewed the truce with Llywelyn ap Gruffudd at Rhyd Chwima, ‘the ford of "
-   "Montgomery’, which witnessed so many compacts of the kind (p. 725); on 25 September 1267 Henry III and the legate "
+   "Montgomery’, which witnessed so many compacts of the kind (p. 726); on 25 September 1267 Henry III and the legate "
    "Ottobon agreed terms at Shrewsbury, and on the 29th the prince of Wales did homage and swore fealty at Rhyd Chwima; "
    "the Treaty of Montgomery was a remarkable triumph for Llywelyn in the completeness with which it recognised his "
    "claims (pp. 739–740).",
    "Ar 25 Mehefin 1259 adnewyddodd comisiynwyr y brenin y cadoediad â Llywelyn ap Gruffudd yn Rhyd Chwima, ‘rhyd "
-   "Trefaldwyn’, a welodd gynifer o gytundebau o’r fath (t. 725); ar 25 Medi 1267 cytunodd Harri III a’r llegad Ottobon "
+   "Trefaldwyn’, a welodd gynifer o gytundebau o’r fath (t. 726); ar 25 Medi 1267 cytunodd Harri III a’r llegad Ottobon "
    "ar delerau yn Amwythig, ac ar y 29ain gwnaeth tywysog Cymru wrogaeth a thyngu llw yn Rhyd Chwima; bu Cytundeb "
    "Trefaldwyn yn fuddugoliaeth ryfeddol i Lywelyn yn y modd cyflawn y cydnabu ei hawliau (tt. 739–740).",
    _AO + "historyofwalesfr02lloyuoft")
@@ -242,8 +242,8 @@ _s("cb29-lewis-hay", "Lewis, Topographical Dictionary", "Lewis, Topographical Di
    "Hay, in the hundred of Talgarth, on the south bank of the Wye, which here separates Brecknock and Radnor, with the "
    "Dulas dividing it from Herefordshire on the east; all accounts agree that the castle was re-erected by William de "
    "Breos, and the tradition of the place held that his wife Maud de St Valery, known to the Welsh as ‘Moll Walbee’, "
-   "built it in one night; the legal name Hay was supposed to come from the Norman word haier, to enclose, anciently written Haia; some writers held that Bernard Newmarch granted the "
-   "manor to Sir Philip Walwyn, but William Revel’s grant of the church of St Mary ‘at the Hay’ to Brecon priory was made "
+   "built it in one night; the legal name Hay was supposed to come from the Norman word haier, to enclose, anciently written Haia; Bernard Newmarch granted the "
+   "manor to Sir Philip Walwyn, who some writers held built a castle here, but Walwyn did not long remain in possession, for William Revel’s grant of the church of St Mary ‘at the Hay’ to Brecon priory was made "
    "with the consent of his lord Bernard, who was present at the dedication; in 1233 the castle was taken by Llywelyn ab "
    "Iorwerth with all the other English castles in Brycheiniog except Brecon; in 1263 it was taken by Prince Edward, and "
    "after his capture the next year the forces of Llywelyn ap Gruffudd and the barons under Simon de Montfort regained it "
@@ -252,8 +252,8 @@ _s("cb29-lewis-hay", "Lewis, Topographical Dictionary", "Lewis, Topographical Di
    "some ‘fortres of bataille’, and once perhaps the site of a prison for the lordship.",
    "Y Gelli, yng nghantref Talgarth, ar lan ddeheuol Gwy, sy’n gwahanu Brycheiniog a Maesyfed yma, gyda’r Dulas yn ei "
    "gwahanu oddi wrth Swydd Henffordd ar y dwyrain; cytuna pob hanes i’r castell gael ei ailgodi gan William de Breos, a "
-   "daliai traddodiad y lle i’w wraig Maud de St Valery, ‘Moll Walbee’ i’r Cymry, ei godi mewn un noson; tybid bod yr enw Hay yn dod o’r gair Normanaidd haier, amgáu, a ysgrifennid gynt yn Haia; daliai rhai awduron i Bernard Newmarch roi’r faenor i Syr Philip "
-   "Walwyn, ond rhoddwyd eglwys y Santes Fair ‘yn y Gelli’ gan William Revel i briordy Aberhonddu â chaniatâd ei arglwydd "
+   "daliai traddodiad y lle i’w wraig Maud de St Valery, ‘Moll Walbee’ i’r Cymry, ei godi mewn un noson; tybid bod yr enw Hay yn dod o’r gair Normanaidd haier, amgáu, a ysgrifennid gynt yn Haia; rhoddodd Bernard Newmarch y faenor i Syr Philip "
+   "Walwyn, a gododd gastell yma ym marn rhai awduron, ond nid arhosodd Walwyn yn hir, oherwydd rhoddwyd eglwys y Santes Fair ‘yn y Gelli’ gan William Revel i briordy Aberhonddu â chaniatâd ei arglwydd "
    "Bernard, a oedd yn bresennol yn y cysegru; yn 1233 cipiwyd y castell gan Lywelyn ab Iorwerth gyda holl gestyll eraill y "
    "Saeson ym Mrycheiniog ac eithrio Aberhonddu; yn 1263 cipiwyd ef gan y Tywysog Edward, ac wedi ei ddal ef y flwyddyn "
    "ganlynol adenillodd lluoedd Llywelyn ap Gruffudd a’r barwniaid dan Simon de Montfort y castell a’i roi ar dân; mae "
@@ -324,26 +324,33 @@ _s("cb29-lewis-lampeter", "Lewis, Topographical Dictionary", "Lewis, Topographic
    "£6,000 gan y llywodraeth a £1,000 gan y brenin; dyddiad y siarter yw 6 Chwefror 1829.",
    _BHO + "pp459-473")
 _s("cb29-lloyd-stephen", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
-   "A History of Wales, vol. I, p. 259, and vol. II, pp. 427 (note 89) and 476: Stephen’s castle", *_LLOYD,
-   "Mabwnion, in Is Aeron, spread its length from the neighbourhood of Aberaeron to that of Lampeter, taking in part of the "
-   "rich vale of Aeron, praised by the White Bard for its meadows of clover and the wealth of acorns in its woods (vol. I, p. 259); after Gilbert’s conquest of Ceredigion ‘a certain Stephen had a fortress which "
+   "A History of Wales, vol. II, pp. 427 (notes 87–89) and 476: Stephen’s castle", *_LLOYD,
+   "After Gilbert’s conquest of Ceredigion Walter de Bec had a castle in Geneu’r Glyn near the church of Llanfihangel, Richard de la Mare another in the centre of the county, a certain Humphrey was established in the valley of the Cletwr, and ‘a certain Stephen had a fortress which "
    "may perhaps be connected with the bridge over the Teifi at Lampeter known as Pont Stephan’, and to no quarter of Wales "
-   "did the title ‘a land of castles’ more truly belong; ‘Castellum Stephani’ of the Latin annals is not likely to have "
+   "did the title ‘a land of castles’ more truly belong than to Ceredigion in the quarter of a century after its conquest by Gilbert; ‘Castellum Stephani’ of the Latin annals is not likely to have "
    "been Llanstephan, always named so in the chronicles, and the link with King Stephen is imaginary (vol. II, p. 427 and "
    "n. 89); in 1137 Owain and Cadwaladr came for the third time into Ceredigion and, taking the eastern route, destroyed "
    "in turn the castles of Ystrad Meurig, Lampeter (if this was ‘Stephen’s Castle’) and Castell Hywel, then called "
    "Humphrey’s Castle, and crossed the Teifi to take Carmarthen, which placed the whole valley of the Tywi in their power; Ceredigion was then divided, Cadwaladr ruling the north "
    "from the Aeron to the Dyfi from Aberystwyth, and Owain’s son Hywel the southern half (vol. II, p. 476).",
-   "Ymestynnai Mabwnion, yn Is Aeron, o gyffiniau Aberaeron i gyffiniau Llanbedr, gan gynnwys rhan o ddyffryn bras Aeron "
-   "a ganmolwyd gan y Bardd Gwyn am ei ddolydd meillion a’i gyfoeth o fes yn ei goedydd (cyf. I, t. 259); wedi concwest Gilbert ar Geredigion ‘roedd gan ryw Stephen amddiffynfa y gellir efallai ei chysylltu "
+   "Wedi concwest Gilbert ar Geredigion roedd gan Walter de Bec gastell yng Ngeneu’r Glyn ger eglwys Llanfihangel, Richard de la Mare un arall yng nghanol y sir, sefydlwyd rhyw Humphrey yn nyffryn Cletwr, a ‘roedd gan ryw Stephen amddiffynfa y gellir efallai ei chysylltu "
    "â’r bont dros Deifi yn Llanbedr a elwir Pont Steffan’, ac nid oedd rhan o Gymru a haeddai’n well yr enw ‘gwlad y "
-   "cestyll’; nid yw ‘Castellum Stephani’ yr anale Lladin yn debyg o fod yn Llansteffan, a enwir felly bob amser yn y "
+   "cestyll’ na Cheredigion yn y chwarter canrif wedi i Gilbert ei goresgyn; nid yw ‘Castellum Stephani’ yr anale Lladin yn debyg o fod yn Llansteffan, a enwir felly bob amser yn y "
    "croniclau, ac mae’r cysylltiad â’r Brenin Stephen yn ddychmygol (cyf. II, t. 427 a n. 89); yn 1137 daeth Owain a "
    "Chadwaladr am y drydedd waith i Geredigion ac, ar hyd y ffordd ddwyreiniol, dinistrio yn eu tro gestyll Ystrad Meurig, "
    "Llanbedr (os hwn oedd ‘Castell Stephan’) a Chastell Hywel, a elwid bryd hynny yn Gastell Humphrey, a chroesi Teifi i "
    "gipio Caerfyrddin, a roes holl ddyffryn Tywi yn eu gafael; rhannwyd Ceredigion wedyn, Cadwaladr yn rheoli’r gogledd o Aeron i Ddyfi o Aberystwyth, a Hywel fab "
    "Owain yr hanner deheuol (cyf. II, t. 476).",
    _AO + "historyofwalesfr02lloyuoft")
+_s("cb29-lloyd-mabwnion", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
+   "A History of Wales, vol. I, p. 259: Is Aeron and Mabwnion", *_LLOYD,
+   "Is Aeron, or Ceredigion below Aeron, had four commotes; Mabwnion spread its length from the neighbourhood of Aberaeron "
+   "to that of Lampeter, and part of the rich vale of Aeron, praised by the White Bard for its meadows of clover and the "
+   "wealth of acorns in its woods, fell within it.",
+   "Roedd gan Is Aeron, neu Geredigion islaw Aeron, bedwar cwmwd; ymestynnai Mabwnion o gyffiniau Aberaeron i gyffiniau "
+   "Llanbedr, ac roedd rhan o ddyffryn bras Aeron, a ganmolwyd gan y Bardd Gwyn am ei ddolydd meillion a’i gyfoeth o fes "
+   "yn ei goedydd, o fewn ei ffiniau.",
+   _AO + "historyofwalesfr01lloyuoft")
 _s("cb29-brut-1136", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogion, pp. 162–163: the third coming into Ceredigion", *_BRUT,
    "In that year the sons of Gruffudd ap Cynan came the third time into Ceredigion and burned the castle of Ystrad Meurig, "
    "the castle printed by the translator as ‘Llanstephan’ (Welsh text ‘chastell Llan Ystyffan’; manuscript D reads "
@@ -404,7 +411,7 @@ _s("cb29-lewis-halkin", "Lewis, Topographical Dictionary", "Lewis, Topographical
    "A Topographical Dictionary of Wales: Halkin (Helygen)", *_LEWIS,
    "Halkin (Helygen), in the Northop division of the hundred of Coleshill, three miles from Holywell on the road from "
    "Chester to Holyhead; called Alchene at the Conquest; 1,813 people; 3,140 acres, of which 1,010 were common or waste; the village arose within the present century and grew with the "
-   "mines; the view takes in the Dee estuary and Chester, Flint Castle, the Wirral, the Mersey and the hills of Lancashire, "
+   "mines; the view takes in the Dee estuary and Chester, Flint Castle, the Wirral, the Mersey, the Lancashire hills and the mountains of "
    "Derbyshire, Yorkshire and even Cumberland; Halkin mountain, rich in lead, reaches into Northop, Ysceifiog and Holywell; "
    "the Deep-Level and Halkin Mining Company had very considerable works; fossils of almost every kind are found in the lead mines; Sir George Wynne is said to have cleared £300,000 by a mine in the township of Lygan; the great Grosvenor mine is said "
    "to have been found by a peasant cutting a ditch fence; white clay was sent to Liverpool and chert to Staffordshire for "
@@ -414,7 +421,7 @@ _s("cb29-lewis-halkin", "Lewis, Topographical Dictionary", "Lewis, Topographical
    "and girls; the Rev. P. Roberts, author of the History of the Cymry, was rector and died here in May 1819.",
    "Helygain (Helygen), yn rhan Llaneurgain o gantref Cwnsyllt, dair milltir o Dreffynnon ar y ffordd o Gaer i Gaergybi; "
    "Alchene oedd ei enw adeg y Goncwest; 1,813 o bobl; 3,140 erw, gyda 1,010 yn gomin neu dir diffaith; tyfodd y pentref yn y ganrif hon gyda’r mwyngloddiau; mae’r olygfa’n cynnwys aber "
-   "Dyfrdwy a Chaer, Castell y Fflint, Cilgwri, Merswy a bryniau Swydd Gaerhirfryn, Swydd Derby, Swydd Efrog a hyd yn oed "
+   "Dyfrdwy a Chaer, Castell y Fflint, Cilgwri, Merswy, bryniau Swydd Gaerhirfryn a mynyddoedd Swydd Derby, Swydd Efrog a hyd yn oed "
    "Cumberland; mae mynydd Helygain, sy’n gyfoethog o blwm, yn ymestyn i Laneurgain, Ysgeifiog a Threffynnon; roedd gan Gwmni Deep-Level a Halkin weithfeydd mawr iawn; ceir ffosilau o bron bob math yn y gweithfeydd plwm; dywedir i Syr "
    "George Wynne glirio £300,000 o waith yn nhrefgordd Lygan; dywedir i waith mawr Grosvenor gael ei ddarganfod gan werinwr "
    "yn torri ffos derfyn; anfonid clai gwyn i Lerpwl a chert i Swydd Stafford ar gyfer llestri; perthyn y mwynau i Ardalydd "
@@ -426,7 +433,7 @@ _s("cb29-lewis-halkin", "Lewis, Topographical Dictionary", "Lewis, Topographical
 _s("cb29-pennant-halkin", "Pennant, Tours in Wales", "Pennant, Teithiau yng Nghymru",
    "Tours in Wales, vol. I, pp. 95–97 and 106–107: Halkin", *_PEN,
    "From Flint the road climbs to Halkin, with a view over the Dee estuary to Chester, the Wirral and the Mersey, rich in "
-   "the commerce of Liverpool, and to the mountains of Yorkshire and Derbyshire; Pentre Halkin grew in the present century "
+   "the commerce of Leverpool (Liverpool), and to the mountains of Yorkshire and Derbyshire; Pentre Halkin grew in the present century "
    "from the concourse of miners on the finding of a rich vein; the minerals of Halkin mountain were the property of lord "
    "Grosvenor by a grant made in 1634 by Charles I to Sir Richard Grosvenor of all the mines of lead within the hundreds "
    "of Coleshill and Rhuddlan, which Pennant took to be among the first grants of the kind away from the crown; earlier, James I leased them to Richard Gwynne, and in 1629 a lease went to Richard "
@@ -548,13 +555,13 @@ _s("cb29-lewis-llandough", "Lewis, Topographical Dictionary", "Lewis, Topographi
    "amlwg ac awdur Geiriadur Saesneg a Chymraeg, yn rheithor am gyfnod.",
    _BHO + "pp524-536")
 _s("cb29-leland-carne", "Leland, Itinerary in Wales", "Leland, Itinerary in Wales",
-   "The Itinerary in Wales of John Leland in or about the Years 1536–1539, Glamorgan, pp. 32–33 and 35", *_LEL,
+   "The Itinerary in Wales of John Leland in or about the Years 1536–1539, Glamorgan, pp. 32–33 and 36", *_LEL,
    "Among the ‘Gentilmen dwelling in Weste Thawan bytwixt Thawan and Akin’: the heir of the Carnes (Richard) at a place "
    "called the Assche, with a park of fallow deer, and ‘Syr Edward Carne at Landoughe’; the same list names John Thomas, James Turberville and Edward Stradling dwelling in Llanilltud (‘Laniltute’) (pp. 32–33); among the notable bridges "
-   "on the Thaw, below Cowbridge and Llanblethian, ‘Pont Landoughe of stone 3. quarters of a mile lower’ (p. 35).",
+   "on the Thaw, below Cowbridge and Llanblethian, ‘Pont Landoughe of stone 3. quarters of a mile lower’ (p. 36).",
    "Ymhlith y ‘bonheddwyr yn byw yng Ngorllewin Ddawan rhwng Ddawan ac Ogwr’: etifedd y Carniaid (Richard) mewn lle a "
    "elwir yr Assche, gyda pharc o geirw brith, a ‘Syr Edward Carne yn Llandochau’; mae’r un rhestr yn enwi John Thomas, James Turberville ac Edward Stradling yn byw yn Llanilltud (tt. 32–33); ymhlith y pontydd nodedig ar "
-   "afon Ddawan, islaw’r Bont-faen a Llanfleiddan, ‘Pont Llandochau o gerrig dri chwarter milltir yn is’ (t. 35).",
+   "afon Ddawan, islaw’r Bont-faen a Llanfleiddan, ‘Pont Llandochau o gerrig dri chwarter milltir yn is’ (t. 36).",
    _AO + "itineraryinwales00lelauoft")
 
 # ---------- Hendy ----------
@@ -588,21 +595,26 @@ _s("cb29-lewis-llanedy", "Lewis, Topographical Dictionary", "Lewis, Topographica
    "Saesneg, yn 1721 mewn bwthyn ger Forest Hall yn y plwyf.",
    _BHO + "pp1-14")
 _s("cb29-lloyd-carnwyllion", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
-   "A History of Wales, vol. I, p. 269, and vol. II, pp. 469–470, 617, 649, 659 and 714: Carnwyllion", *_LLOYD,
-   "The third cantref of Ystrad Tywi, Cantref Eginog, was known only by its commotes, Cydweli, Carnwyllion and Gŵyr; "
-   "Carnwyllion seems to have been carved out of Cydweli, and ‘the land of Carnwyll’ lay along the Llwchwr, ‘rising in "
-   "mountainous masses which confronted the eastern sun’ (vol. I, p. 269); between Loughor and Swansea a battle was fought on 1 January 1136 in which the Welsh had their first taste of victory, killing over 500 of their enemies, the signal for a general rising in South Wales; Gruffudd ap Rhys went to Gwynedd to seek the help of the sons of Gruffudd ap Cynan, and his wife Gwenllian, daughter of the king of Gwynedd, marched against the castle and town of Kidwelly, where Maurice of London met her a little north of the town; she was slain with her young son Morgan, and the battlefield still bears the name Maes Gwenllian (vol. II, pp. 469–470); on 2 July 1201 Maredudd ap Rhys, lord of Cantref "
+   "A History of Wales, vol. II, pp. 470, 618, 649, 659 and 719: Carnwyllion", *_LLOYD,
+   "Between Loughor and Swansea a battle was fought on 1 January 1136 in which the Welsh had their first taste of victory, killing over 500 of their enemies, the signal for a general rising in South Wales; Gruffudd ap Rhys went to Gwynedd to seek the help of the sons of Gruffudd ap Cynan, and his wife Gwenllian, daughter of the king of Gwynedd, marched against the castle and town of Kidwelly, where Maurice of London met her a little north of the town; she was slain with her young son Morgan, and the battlefield still bears the name Maes Gwenllian (p. 470); on 2 July 1201 Maredudd ap Rhys, lord of Cantref "
    "Bychan and its castle of Llandovery, was killed in the commote of Carnwyllion by the followers of William of London, "
-   "lord of Kidwelly (vol. II, p. 617); at Aberdyfi in 1216 Rhys Gryg was given Cantref Mawr and Cantref Bychan, and with "
-   "them Cydweli and Carnwyllion (p. 649); in August 1220 Llywelyn marched south and, after a skirmish at Carmarthen on the 29th, persuaded Rhys Gryg to give up Kidwelly, Carnwyllion, Widigada and Gower (p. 659); in February and March 1257 Llywelyn ap Gruffudd’s army was busy between the "
-   "Tywi and the Tawe, winning the Welsh of Gower, Kidwelly and Carnwyllion to his obedience (p. 714).",
-   "Adwaenid trydydd cantref Ystrad Tywi, Cantref Eginog, wrth ei gymydau’n unig, Cydweli, Carnwyllion a Gŵyr; mae’n "
+   "lord of Kidwelly (p. 618); at Aberdyfi in 1216 Rhys Gryg was given Cantref Mawr and Cantref Bychan, and with "
+   "them Cydweli and Carnwyllion (p. 649); in August 1220 Llywelyn marched south and, arriving in the valley of the Tywi on the 29th, after a skirmish at Carmarthen persuaded Rhys Gryg to give up Kidwelly, Carnwyllion, Widigada and Gower (p. 659); in February and March 1257 Llywelyn ap Gruffudd’s army was busy between the "
+   "Tywi and the Tawe, winning the Welsh of Gower, Kidwelly and Carnwyllion to his obedience (p. 719).",
+   "Rhwng Casllwchwr ac Abertawe ymladdwyd brwydr ar 1 Ionawr 1136 lle cafodd y Cymry flas cyntaf ar fuddugoliaeth, gan ladd dros 500 o’u gelynion, yr arwydd i wrthryfel cyffredinol yn y De; aeth Gruffudd ap Rhys i Wynedd i geisio help meibion Gruffudd ap Cynan, a gorymdeithiodd ei wraig Gwenllian, merch brenin Gwynedd, yn erbyn castell a thref Cydweli, lle cyfarfu Maurice de Londres â hi ychydig i’r gogledd o’r dref; lladdwyd hi gyda’i mab ifanc Morgan, ac mae maes y frwydr yn dwyn yr enw Maes Gwenllian o hyd (t. 470); ar 2 Gorffennaf 1201 lladdwyd Maredudd ap Rhys, arglwydd y Cantref "
+   "Bychan a’i gastell yn Llanymddyfri, yng nghwmwd Carnwyllion gan ddilynwyr William de Londres, arglwydd Cydweli "
+   "(t. 618); yn Aberdyfi yn 1216 cafodd Rhys Gryg y Cantref Mawr a’r Cantref Bychan, a chyda hwy Gydweli a Charnwyllion "
+   "(t. 649); ym mis Awst 1220 gorymdeithiodd Llywelyn tua’r de ac, wedi cyrraedd dyffryn Tywi ar y 29ain, ac wedi ysgarmes yng Nghaerfyrddin, perswadio Rhys Gryg i ildio Cydweli, Carnwyllion, Widigada a Gŵyr (t. 659); yn Chwefror a Mawrth 1257 roedd byddin Llywelyn ap Gruffudd yn brysur rhwng Tywi a Thawe, yn ennill Cymry "
+   "Gŵyr, Cydweli a Charnwyllion i’w ufudd-dod (t. 719).",
+   _AO + "historyofwalesfr02lloyuoft")
+_s("cb29-lloyd-carnwyll1", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
+   "A History of Wales, vol. I, p. 269: Cantref Eginog and Carnwyllion", *_LLOYD,
+   "The third cantref of Ystrad Tywi, Cantref Eginog, was known only by its three commotes, Cydweli, Carnwyllion and Gŵyr; "
+   "Carnwyllion seems to have been carved out of Cydweli, and ‘the land of Carnwyll’ lay along the Llwchwr, ‘rising in "
+   "mountainous masses which confronted the eastern sun’.",
+   "Adwaenid trydydd cantref Ystrad Tywi, Cantref Eginog, wrth ei dri chwmwd yn unig, Cydweli, Carnwyllion a Gŵyr; mae’n "
    "debyg i Garnwyllion gael ei naddu o Gydweli, a gorweddai ‘tir Carnwyll’ ar hyd Llwchwr, ‘yn codi’n gruglwythi "
-   "mynyddig yn wynebu haul y bore’ (cyf. I, t. 269); rhwng Casllwchwr ac Abertawe ymladdwyd brwydr ar 1 Ionawr 1136 lle cafodd y Cymry flas cyntaf ar fuddugoliaeth, gan ladd dros 500 o’u gelynion, yr arwydd i wrthryfel cyffredinol yn y De; aeth Gruffudd ap Rhys i Wynedd i geisio help meibion Gruffudd ap Cynan, a gorymdeithiodd ei wraig Gwenllian, merch brenin Gwynedd, yn erbyn castell a thref Cydweli, lle cyfarfu Maurice de Londres â hi ychydig i’r gogledd o’r dref; lladdwyd hi gyda’i mab ifanc Morgan, ac mae maes y frwydr yn dwyn yr enw Maes Gwenllian o hyd (cyf. II, tt. 469–470); ar 2 Gorffennaf 1201 lladdwyd Maredudd ap Rhys, arglwydd y Cantref "
-   "Bychan a’i gastell yn Llanymddyfri, yng nghwmwd Carnwyllion gan ddilynwyr William de Londres, arglwydd Cydweli (cyf. "
-   "II, t. 617); yn Aberdyfi yn 1216 cafodd Rhys Gryg y Cantref Mawr a’r Cantref Bychan, a chyda hwy Gydweli a Charnwyllion "
-   "(t. 649); ym mis Awst 1220 gorymdeithiodd Llywelyn tua’r de ac, wedi ysgarmes yng Nghaerfyrddin ar y 29ain, perswadio Rhys Gryg i ildio Cydweli, Carnwyllion, Widigada a Gŵyr (t. 659); yn Chwefror a Mawrth 1257 roedd byddin Llywelyn ap Gruffudd yn brysur rhwng Tywi a Thawe, yn ennill Cymry "
-   "Gŵyr, Cydweli a Charnwyllion i’w ufudd-dod (t. 714).",
+   "mynyddig yn wynebu haul y bore’.",
    _AO + "historyofwalesfr01lloyuoft")
 _s("cb29-brut-carnwyllion", "Brut y Tywysogion", "Brut y Tywysogion",
    "Brut y Tywysogion, pp. 257, 285, 291 and 315: Carnwyllion in the years 1201, 1215, 1216 and 1223", *_BRUT,
@@ -637,8 +649,8 @@ LONG["hen-domen"] = _page([
      "|| Daeth ar ei ôl | Castell carreg Trefaldwyn, a ddechreuwyd yn 1223[[cite:cb29-lloyd-montgomery,g05-coflein-hendomen]]"),
     ("## A Hunting Ground on the Border",
      "## Tir Hela ar y Ffin"),
-    ("Before the castle came, this was quiet border country. Domesday Book describes it as ‘a hunting ground in the wilderness’, held before the Normans by three thegns named Sennar, Oslac and Azor.[[cite:cb29-powys-hendomen1]] J. E. Lloyd called it the border forest which three English thegns had used as a great chase, not far from Chirbury, the old mother church of the district.[[cite:cb29-lloyd-montgomery]]",
-     "Cyn i’r castell ddod, gwlad dawel ar y ffin oedd hon. Disgrifia Llyfr Domesday hi fel ‘tir hela yn y diffeithwch’, a ddelid cyn y Normaniaid gan dri thegn o’r enw Sennar, Oslac ac Azor.[[cite:cb29-powys-hendomen1]] Galwodd J. E. Lloyd hi’n fforest y ffin a ddefnyddiasai tri thegn o Saeson yn helfa fawr, nid nepell o Chirbury, hen fam-eglwys y fro.[[cite:cb29-lloyd-montgomery]]"),
+    ("Before the castle came, this was quiet border country. Domesday Book describes it as ‘a hunting ground in the wilderness’, held before the Normans by three thegns named Sennar, Oslac and Azor.[[cite:cb29-powys-hendomen1]] J. E. Lloyd called it the border forest which three English thegns had used as a great chase, not far from Chirbury, the church centre of a wide region.[[cite:cb29-lloyd-montgomery]]",
+     "Cyn i’r castell ddod, gwlad dawel ar y ffin oedd hon. Disgrifia Llyfr Domesday hi fel ‘tir hela yn y diffeithwch’, a ddelid cyn y Normaniaid gan dri thegn o’r enw Sennar, Oslac ac Azor.[[cite:cb29-powys-hendomen1]] Galwodd J. E. Lloyd hi’n fforest y ffin a ddefnyddiasai tri thegn o Saeson yn helfa fawr, nid nepell o Chirbury, canolfan eglwysig bro eang.[[cite:cb29-lloyd-montgomery]]"),
     ("A little to the east runs Offa’s Dyke, which here still marks the line between Montgomeryshire and Shropshire, and between Wales and England.[[cite:cb29-powys-hendomen1]] Beside the mound lie fields older than the castle. Cadw protects them as the Hen Domen Pre-Conquest Fields, a field system of the early Middle Ages, and some of its ridge and furrow can still be seen.[[cite:cb29-cadw-hdfields]]",
      "Ychydig i’r dwyrain mae Clawdd Offa yn rhedeg, ac yma mae’n dal i nodi’r llinell rhwng Sir Drefaldwyn a Swydd Amwythig, a rhwng Cymru a Lloegr.[[cite:cb29-powys-hendomen1]] Wrth ymyl y twmpath mae caeau sy’n hŷn na’r castell. Mae Cadw yn eu gwarchod fel Caeau Hen Domen cyn y Goncwest, system gaeau o’r Oesoedd Canol cynnar, ac mae peth o’i chefnen a rhych i’w gweld o hyd.[[cite:cb29-cadw-hdfields]]"),
     ("-> place-offasdyke.html | Offa’s Dyke",
@@ -659,8 +671,8 @@ LONG["hen-domen"] = _page([
      "Galwodd Lloyd gipio castell ffin Trefaldwyn yn weithred feiddgar a argyhoeddodd y Brenin Gwilym Goch fod rhaid iddo daflu grym y goron i’r glorian. Aeth byddin y brenin i ogledd Cymru ym mis Hydref, gyda thorwyr coed yn clirio’r drysni a roddai gysgod i’r Cymry, ond ni ddaeth yr ymgyrch i ben fel y bwriadodd y brenin.[[cite:cb29-lloyd-montgomery]]"),
     ("## Castell Baldwyn",
      "## Castell Baldwyn"),
-    ("Roger’s family did not keep Montgomery long. His son Robert of Bellême rose against Henry I, lost his lands in England and the March, and was kept a prisoner in France from 1102 until his death.[[cite:cb29-powys-hendomen3]] Henry I then gave Montgomery to Baldwin de Boilers, before 1121.[[cite:cb29-lloyd-montgomery]]",
-     "Ni chadwodd teulu Roger Drefaldwyn yn hir. Cododd ei fab Robert de Bellême yn erbyn Harri I, collodd ei diroedd yn Lloegr a’r Mers, a’i gadw’n garcharor yn Ffrainc o 1102 hyd ei farw.[[cite:cb29-powys-hendomen3]] Rhoddodd Harri I Drefaldwyn wedyn i Baldwin de Boilers, cyn 1121.[[cite:cb29-lloyd-montgomery]]"),
+    ("Roger’s family did not keep Montgomery long. His son Robert of Bellême rose against Henry I and in 1102 lost his lands in England and the March. Ten years later he was taken prisoner, and he was kept a prisoner until his death.[[cite:cb29-powys-hendomen3,cb29-lloyd-montgomery]] Henry I then gave Montgomery to Baldwin de Boilers, before 1121.[[cite:cb29-lloyd-montgomery]]",
+     "Ni chadwodd teulu Roger Drefaldwyn yn hir. Cododd ei fab Robert de Bellême yn erbyn Harri I ac yn 1102 collodd ei diroedd yn Lloegr a’r Mers. Ddeng mlynedd yn ddiweddarach fe’i daliwyd, a’i gadw’n garcharor hyd ei farw.[[cite:cb29-powys-hendomen3,cb29-lloyd-montgomery]] Rhoddodd Harri I Drefaldwyn wedyn i Baldwin de Boilers, cyn 1121.[[cite:cb29-lloyd-montgomery]]"),
     ("From Baldwin the Cymry named the castle Castell Baldwyn. Lloyd explained that Tre Faldwyn, the town of Baldwin, properly meant the township and came into use later, and Baldwin’s name also gave Maldwyn to the county.[[cite:cb29-lloyd-montgomery,cb29-powys-hendomen4]] The de Boulers held the motte until 1207, with only a fraction of Roger’s old lands, and after them it went back to the crown.[[cite:cb29-powys-hendomen3]] In the later 12th century a small borough grew up outside the castle gate.[[cite:g05-coflein-hendomen]]",
      "Ar ôl Baldwin enwodd y Cymry’r castell yn Gastell Baldwyn. Esboniodd Lloyd mai’r drefgordd oedd ystyr briodol Tre Faldwyn, tref Baldwin, ac iddo ddod i arfer yn ddiweddarach, a rhoddodd enw Baldwin Faldwyn i’r sir hefyd.[[cite:cb29-lloyd-montgomery,cb29-powys-hendomen4]] Daliodd teulu de Boulers y mwnt hyd 1207, gyda dim ond cyfran o hen diroedd Roger, ac wedyn aeth yn ôl i’r goron.[[cite:cb29-powys-hendomen3]] Yn ail hanner y 12fed ganrif tyfodd bwrdeistref fechan y tu allan i borth y castell.[[cite:g05-coflein-hendomen]]"),
     ("Powys pressed hard on this border. Brut y Tywysogion records that in 1151 Llywelyn, son of Madog ap Maredudd of Powys, killed Stephen, son of Baldwin.[[cite:cb29-brut-1151]] Lloyd identified Stephen as the lord of Montgomery, and dated the deed to 1152.[[cite:cb29-lloyd-montgomery]] By 1215 the land around the castle was in Welsh hands again.[[cite:cb29-powys-hendomen4]]",
@@ -732,8 +744,8 @@ LONG["hay-tump"] = _page([
      "## William Revel ac Eglwys y Santes Fair"),
     ("The church beside the mound belongs to the same beginning. William Revel gave the church of St Mary ‘at the Hay’ to the Benedictine priory at Brecon, with the consent of his lord Bernard, who was present at its dedication.[[cite:cb29-lewis-hay]] Bernard, bishop of St Davids from 1116 to 1149, confirmed the gift.[[cite:cb29-jones-hay]]",
      "Mae’r eglwys wrth ymyl y twmpath yn perthyn i’r un dechreuad. Rhoddodd William Revel eglwys y Santes Fair ‘yn y Gelli’ i briordy’r Benedictiaid yn Aberhonddu, â chaniatâd ei arglwydd Bernard, a oedd yn bresennol yn ei chysegru.[[cite:cb29-lewis-hay]] Cadarnhaodd Bernard, esgob Tyddewi o 1116 hyd 1149, y rhodd.[[cite:cb29-jones-hay]]"),
-    ("Theophilus Jones printed the list of what Revel gave with it: the tithes of corn, hay, chickens, calves, lambs, wool, cheese, flax and underwood, with the rents owed by the Welshmen of the lordship.[[cite:cb29-jones-hay]] So the Cymry were there from the first, farming the land around the new castle and paying their rents to its church.[[cite:cb29-jones-hay]] Some older writers said that Bernard first granted Hay to Sir Philip Walwyn, but the church grant shows Bernard as lord of the whole domain.[[cite:cb29-lewis-hay]]",
-     "Argraffodd Theophilus Jones y rhestr o’r hyn a roes Revel gyda hi: degwm yr ŷd, y gwair, y cywion, y lloi, yr ŵyn, y gwlân, y caws, y llin a’r prysgwydd, gyda’r rhenti oedd yn ddyledus gan Gymry’r arglwyddiaeth.[[cite:cb29-jones-hay]] Felly roedd y Cymry yno o’r dechrau, yn ffermio’r tir o gwmpas y castell newydd ac yn talu eu rhenti i’w eglwys.[[cite:cb29-jones-hay]] Dywedai rhai hen awduron i Bernard roi’r Gelli gyntaf i Syr Philip Walwyn, ond mae rhodd yr eglwys yn dangos Bernard yn arglwydd ar yr holl dir.[[cite:cb29-lewis-hay]]"),
+    ("Theophilus Jones printed the list of what Revel gave with it: the tithes of corn, hay, chickens, calves, lambs, wool, cheese, flax and underwood, with the rents owed by the Welshmen of the lordship.[[cite:cb29-jones-hay]] So the Cymry were there from the first, farming the land around the new castle and paying their rents to its church.[[cite:cb29-jones-hay]] Lewis wrote that Bernard first granted the manor of Hay to Sir Philip Walwyn, but that Walwyn did not hold it long: the church grant shows Bernard as lord of the whole domain.[[cite:cb29-lewis-hay]]",
+     "Argraffodd Theophilus Jones y rhestr o’r hyn a roes Revel gyda hi: degwm yr ŷd, y gwair, y cywion, y lloi, yr ŵyn, y gwlân, y caws, y llin a’r prysgwydd, gyda’r rhenti oedd yn ddyledus gan Gymry’r arglwyddiaeth.[[cite:cb29-jones-hay]] Felly roedd y Cymry yno o’r dechrau, yn ffermio’r tir o gwmpas y castell newydd ac yn talu eu rhenti i’w eglwys.[[cite:cb29-jones-hay]] Ysgrifennodd Lewis i Bernard roi maenor y Gelli gyntaf i Syr Philip Walwyn, ond na fu Walwyn yn ei dal yn hir: mae rhodd yr eglwys yn dangos Bernard yn arglwydd ar yr holl dir.[[cite:cb29-lewis-hay]]"),
     ("## Leland’s Round Hill",
      "## Bryn Crwn Leland"),
     ("John Leland, the king’s antiquary, rode to Hay in the reign of Henry VIII. He had trouble with his horse at the ford of the Wye, because he did not know the crossing, and came into the town at dusk.[[cite:cb29-leland-hay]] He found the mark of a strong wall with three gates and a postern, and a castle that had once been right stately.[[cite:cb29-leland-hay]]",
@@ -805,8 +817,8 @@ LONG["lampeter-castle"] = _page([
      "Bu Llanbedr unwaith yn lle mwy a phrysurach. I’r de-orllewin o’r dref mae llain a elwir o hyd yn Fynwent Twmas, lle cloddiwyd darnau o eirch plwm yn aml, a Heol Sant Tomos yw’r stryd sy’n arwain ati. Gwŷr cyfoethog oedd hen arglwyddi Llanbedr, a dywedid bod olion sarn yn rhedeg o’u tŷ at ddrws gorllewinol yr eglwys.[[cite:cb29-lewis-lampeter]]"),
     ("J. E. Lloyd agreed that the link with King Stephen is imaginary. After the Norman lord Gilbert fitz Richard took Ceredigion, Lloyd wrote, ‘a certain Stephen had a fortress which may perhaps be connected with the bridge over the Teifi at Lampeter known as Pont Stephan’.[[cite:cb29-lloyd-stephen]] The mound in the college grounds is that fortress, which Cadw still calls Stephen’s Castle.[[cite:cb29-cadw-lampeter]]",
      "Cytunai J. E. Lloyd fod y cysylltiad â’r Brenin Stephen yn ddychmygol. Wedi i’r arglwydd Normanaidd Gilbert fitz Richard gipio Ceredigion, ysgrifennodd Lloyd, ‘roedd gan ryw Stephen amddiffynfa y gellir efallai ei chysylltu â’r bont dros Deifi yn Llanbedr a elwir Pont Steffan’.[[cite:cb29-lloyd-stephen]] Y twmpath yn nhiroedd y coleg yw’r amddiffynfa honno, a elwir gan Cadw o hyd yn Gastell Stephan.[[cite:cb29-cadw-lampeter]]"),
-    ("The land around Lampeter belonged to Is Aeron, Ceredigion below the Aeron. Its commote of Mabwnion stretched from near Aberaeron to near Lampeter and took in part of the rich vale of Aeron, which the poets praised for its clover meadows and its acorn woods.[[cite:cb29-lloyd-stephen]]",
-     "Perthynai’r tir o gwmpas Llanbedr i Is Aeron, Ceredigion islaw Aeron. Ymestynnai ei chwmwd, Mabwnion, o gyffiniau Aberaeron i gyffiniau Llanbedr gan gynnwys rhan o ddyffryn bras Aeron, a ganmolwyd gan y beirdd am ei ddolydd meillion a’i goedydd mes.[[cite:cb29-lloyd-stephen]]"),
+    ("The land around Lampeter belonged to Is Aeron, Ceredigion below the Aeron. Its commote of Mabwnion stretched from near Aberaeron to near Lampeter and took in part of the rich vale of Aeron, which the poets praised for its clover meadows and its acorn woods.[[cite:cb29-lloyd-mabwnion]]",
+     "Perthynai’r tir o gwmpas Llanbedr i Is Aeron, Ceredigion islaw Aeron. Ymestynnai ei chwmwd, Mabwnion, o gyffiniau Aberaeron i gyffiniau Llanbedr gan gynnwys rhan o ddyffryn bras Aeron, a ganmolwyd gan y beirdd am ei ddolydd meillion a’i goedydd mes.[[cite:cb29-lloyd-mabwnion]]"),
     ("## A Land of Castles",
      "## Gwlad y Cestyll"),
     ("Gilbert gave lordships to the men who came with him, and they ringed Ceredigion with castles. Walter de Bec held one at Llanfihangel Geneu’r Glyn, Richard de la Mare another in the middle of the county, a Humphrey held the valley of the Cletwr, and Stephen held the crossing at Lampeter.[[cite:cb29-lloyd-stephen]] Lloyd wrote that no part of Wales more truly earned the title ‘a land of castles’ than Ceredigion in the quarter of a century after Gilbert came.[[cite:cb29-lloyd-stephen]]",
@@ -817,8 +829,8 @@ LONG["lampeter-castle"] = _page([
      "Pan fu farw Harri I ddiwedd 1135, cododd y Cymry ar draws y De. Yn 1136 daeth Owain a Chadwaladr, meibion Gruffudd ap Cynan o Wynedd, i Geredigion a chipio cestyll Llanfihangel ac Aberystwyth. Tua Gŵyl Fihangel daethant eto gyda Gruffudd ap Rhys, ac yng Nghrug Mawr, ddwy filltir o Aberteifi, gyrasant arglwyddi’r Normaniaid yn ôl i Deifi, lle torrodd y bont dan y ffoaduriaid.[[cite:w3a-lloyd-1136]] Aeth Gerallt Gymro heibio i’r bryn hanner canrif yn ddiweddarach ac ysgrifennu i Ruffudd ap Rhys yno ‘trwy ymosodiad ffyrnig ennill buddugoliaeth nodedig’.[[cite:cb29-gerald-ponts]]"),
     ("In 1137 the brothers came into Ceredigion for the third time. This time they took the eastern road, up the Teifi, and destroyed in turn the castles of Ystrad Meurig, Lampeter and Castell Hywel, then called Humphrey’s Castle. They crossed the Teifi and took Carmarthen, which put the whole valley of the Tywi in their power.[[cite:cb29-lloyd-stephen]]",
      "Yn 1137 daeth y brodyr i Geredigion am y drydedd waith. Y tro hwn cymerasant y ffordd ddwyreiniol, i fyny Teifi, a dinistrio yn eu tro gestyll Ystrad Meurig, Llanbedr a Chastell Hywel, a elwid bryd hynny yn Gastell Humphrey. Croesasant Deifi a chipio Caerfyrddin, a roes holl ddyffryn Tywi yn eu gafael.[[cite:cb29-lloyd-stephen]]"),
-    ("The chronicle names the castle in its own way. Brut y Tywysogion says the sons of Gruffudd ap Cynan burned the castle of Ystrad Meurig, ‘chastell Llan Ystyffan’, the castle of Humphrey and Carmarthen, and one manuscript reads ‘Ystevyn’, Stephen.[[cite:cb29-brut-1136]] The translator printed it as Llanstephan, but Lloyd showed that the ‘Castellum Stephani’ of the Latin annals cannot be Llanstephan, which the chronicles always call by that name, and that it fits Lampeter on the road the princes took.[[cite:cb29-lloyd-stephen]] Samuel Lewis also recorded that the castle of Lampeter was destroyed by Owain Gwynedd in the middle of the 12th century, and described its site as marked by a lofty mound raised by hand, with an entrenchment around it.[[cite:cb29-lewis-lampeter]]",
-     "Mae’r cronicl yn enwi’r castell yn ei ffordd ei hun. Dywed Brut y Tywysogion i feibion Gruffudd ap Cynan losgi castell Ystrad Meurig, ‘chastell Llan Ystyffan’, castell Humfre a Chaerfyrddin, ac mae un llawysgrif yn darllen ‘Ystevyn’, Stephan.[[cite:cb29-brut-1136]] Argraffodd y cyfieithydd ef yn Llansteffan, ond dangosodd Lloyd na all ‘Castellum Stephani’ yr anale Lladin fod yn Llansteffan, a enwir felly bob amser yn y croniclau, a’i fod yn gweddu i Lanbedr ar y ffordd a gymerodd y tywysogion.[[cite:cb29-lloyd-stephen]] Cofnododd Samuel Lewis hefyd i gastell Llanbedr gael ei ddinistrio gan Owain Gwynedd yng nghanol y 12fed ganrif, a disgrifio ei safle fel un a nodir gan dwmpath uchel o waith dyn, gyda ffos o’i gwmpas.[[cite:cb29-lewis-lampeter]]"),
+    ("The chronicle names the castle in its own way. Brut y Tywysogion says the sons of Gruffudd ap Cynan burned the castle of Ystrad Meurig, ‘chastell Llan Ystyffan’, the castle of Humphrey and Carmarthen, and one manuscript reads ‘Ystevyn’, Stephen.[[cite:cb29-brut-1136]] The translator printed it as Llanstephan, but Lloyd pointed out that the chronicles always call Llanstephan by that name, and he placed the ‘Castellum Stephani’ of the Latin annals at Lampeter, on the eastern road the princes took.[[cite:cb29-lloyd-stephen]] Samuel Lewis also recorded that the castle of Lampeter was destroyed by Owain Gwynedd in the middle of the 12th century, and described its site as marked by a lofty mound raised by hand, with an entrenchment around it.[[cite:cb29-lewis-lampeter]]",
+     "Mae’r cronicl yn enwi’r castell yn ei ffordd ei hun. Dywed Brut y Tywysogion i feibion Gruffudd ap Cynan losgi castell Ystrad Meurig, ‘chastell Llan Ystyffan’, castell Humfre a Chaerfyrddin, ac mae un llawysgrif yn darllen ‘Ystevyn’, Stephan.[[cite:cb29-brut-1136]] Argraffodd y cyfieithydd ef yn Llansteffan, ond nododd Lloyd fod y croniclau bob amser yn galw Llansteffan wrth yr enw hwnnw, a gosododd ‘Castellum Stephani’ yr anale Lladin yn Llanbedr, ar y ffordd ddwyreiniol a gymerodd y tywysogion.[[cite:cb29-lloyd-stephen]] Cofnododd Samuel Lewis hefyd i gastell Llanbedr gael ei ddinistrio gan Owain Gwynedd yng nghanol y 12fed ganrif, a disgrifio ei safle fel un a nodir gan dwmpath uchel o waith dyn, gyda ffos o’i gwmpas.[[cite:cb29-lewis-lampeter]]"),
     ("After the victory Ceredigion was shared between the princes of Gwynedd. Cadwaladr ruled the north, from the Aeron to the Dyfi, from Aberystwyth, and Owain’s son Hywel received the southern half, below the Aeron, where Lampeter lies.[[cite:cb29-lloyd-stephen]]",
      "Wedi’r fuddugoliaeth rhannwyd Ceredigion rhwng tywysogion Gwynedd. Rheolai Cadwaladr y gogledd, o Aeron i Ddyfi, o Aberystwyth, a chafodd Hywel fab Owain yr hanner deheuol, islaw Aeron, lle mae Llanbedr.[[cite:cb29-lloyd-stephen]]"),
     ("-> person-owain-gwynedd.html | Owain Gwynedd",
@@ -896,10 +908,10 @@ LONG["halkyn-castle"] = _page([
      "Comin eang yw Mynydd Helygain sy’n ymestyn i blwyfi Llaneurgain, Ysgeifiog a Threffynnon, ac mae’n gyfoethog o blwm.[[cite:cb29-pennant-halkin,cb29-lewis-halkin]] Am ganrifoedd hawliai’r goron bob mwynglawdd. Rhoddodd Iago I y rhain ar brydles i Richard Gwynne, ac yn 1629 aeth prydles newydd i Richard Grosvenor, ei fab Roger Grosvenor a Thomas Gamul. Yna yn 1634 rhoddodd Siarl I i Syr Richard Grosvenor holl weithfeydd plwm cantrefi Cwnsyllt a Rhuddlan.[[cite:cb29-pennant-halkin]] Tybiai Pennant fod y rhodd hon ymhlith y troeon cyntaf i’r goron roi hawliau o’r fath i ffwrdd.[[cite:cb29-pennant-halkin]]"),
     ("The mines made the village. Pennant saw that Pentre Halkyn had grown up in his own century, as miners crowded in after a rich vein was found in the fields nearby.[[cite:cb29-pennant-halkin]] Lewis wrote that Sir George Wynne was said to have cleared £300,000 from a mine in the township of Lygan, and that the great Grosvenor mine was said to have been found by a countryman cutting a ditch. The white clay of the mountain went to Liverpool, and its white chert to Staffordshire for the potteries.[[cite:cb29-lewis-halkin]]",
      "Y mwyngloddiau a wnaeth y pentref. Gwelodd Pennant fod Pentre Helygain wedi tyfu yn ei ganrif ei hun, wrth i fwynwyr heidio yno wedi darganfod gwythïen gyfoethog yn y caeau gerllaw.[[cite:cb29-pennant-halkin]] Ysgrifennodd Lewis y dywedid i Syr George Wynne glirio £300,000 o waith yn nhrefgordd Lygan, ac i waith mawr Grosvenor gael ei ddarganfod gan werinwr yn torri ffos. Âi clai gwyn y mynydd i Lerpwl, a’i gert gwyn i Swydd Stafford ar gyfer y crochendai.[[cite:cb29-lewis-halkin]]"),
-    ("The view from the road above was famous. Pennant looked over the estuary of the Dee to Chester, across the Wirral to the Mersey, ‘rich in the commerce of Liverpool’, and on to the mountains of Yorkshire and Derbyshire.[[cite:cb29-pennant-halkin]] Lewis added the ruins of Flint Castle on the shore below and, far off, the hills of Cumberland.[[cite:cb29-lewis-halkin]]",
-     "Roedd yr olygfa o’r ffordd uwchlaw yn enwog. Edrychodd Pennant dros aber Dyfrdwy i Gaer, ar draws Cilgwri i Ferswy, ‘yn gyfoethog o fasnach Lerpwl’, ac ymlaen i fynyddoedd Swydd Efrog a Swydd Derby.[[cite:cb29-pennant-halkin]] Ychwanegodd Lewis adfeilion Castell y Fflint ar y lan islaw a bryniau Cumberland hyd yn oed.[[cite:cb29-lewis-halkin]]"),
-    ("By 1849 the parish had 1,813 people on 3,140 acres, of which 1,010 acres were still common or waste. The Deep-Level and Halkin Mining Company had very large works on the mountain, with many smaller ones along the range, and the miners found fossils of almost every kind bedded in the white clay. The Chester and Holyhead railway passed close by, and there were chapels of the Wesleyan Methodists in the village and at Pentre, and of the Independents and Wesleyans at Rhes-y-cae.[[cite:cb29-lewis-halkin]]",
-     "Erbyn 1849 roedd gan y plwyf 1,813 o bobl ar 3,140 erw, a 1,010 erw ohonynt yn gomin neu dir diffaith o hyd. Roedd gan Gwmni Deep-Level a Halkin weithfeydd mawr iawn ar y mynydd, gyda llawer o rai llai ar hyd y grib, a châi’r mwynwyr ffosilau o bron bob math yn y clai gwyn. Âi rheilffordd Caer a Chaergybi heibio gerllaw, ac roedd capeli gan y Methodistiaid Wesleaidd yn y pentref ac ym Mhentre, a chan yr Annibynwyr a’r Wesleaid yn Rhes-y-cae.[[cite:cb29-lewis-halkin]]"),
+    ("The view from the road above was famous. Pennant looked over the estuary of the Dee to Chester, across the Wirral to the Mersey, ‘rich in the commerce of Leverpool’, and on to the mountains of Yorkshire and Derbyshire.[[cite:cb29-pennant-halkin]] Lewis added the ruins of Flint Castle on the shore below, the Lancashire hills and, far off, even the mountains of Cumberland.[[cite:cb29-lewis-halkin]]",
+     "Roedd yr olygfa o’r ffordd uwchlaw yn enwog. Edrychodd Pennant dros aber Dyfrdwy i Gaer, ar draws Cilgwri i Ferswy, ‘yn gyfoethog o fasnach Lerpwl’, ac ymlaen i fynyddoedd Swydd Efrog a Swydd Derby.[[cite:cb29-pennant-halkin]] Ychwanegodd Lewis adfeilion Castell y Fflint ar y lan islaw, bryniau Swydd Gaerhirfryn a hyd yn oed fynyddoedd Cumberland yn y pellter.[[cite:cb29-lewis-halkin]]"),
+    ("By 1849 the parish had 1,813 people on 3,140 acres, of which 1,010 acres were still common or waste. The Deep-Level and Halkin Mining Company had very large works on the mountain, with several smaller ones along the range, and the miners found fossils of almost every kind bedded in the white clay. The Chester and Holyhead railway passed close by, and there were chapels of the Wesleyan Methodists in the village and at Pentre, and of the Independents and Wesleyans at Rhes-y-cae.[[cite:cb29-lewis-halkin]]",
+     "Erbyn 1849 roedd gan y plwyf 1,813 o bobl ar 3,140 erw, a 1,010 erw ohonynt yn gomin neu dir diffaith o hyd. Roedd gan Gwmni Deep-Level a Halkin weithfeydd mawr iawn ar y mynydd, gyda sawl un llai ar hyd y grib, a châi’r mwynwyr ffosilau o bron bob math yn y clai gwyn. Âi rheilffordd Caer a Chaergybi heibio gerllaw, ac roedd capeli gan y Methodistiaid Wesleaidd yn y pentref ac ym Mhentre, a chan yr Annibynwyr a’r Wesleaid yn Rhes-y-cae.[[cite:cb29-lewis-halkin]]"),
     ("-> place-flint-castle.html | Flint Castle",
      "-> place-flint-castle.html | Castell y Fflint"),
     ("## Buckler’s Castle",
@@ -908,8 +920,8 @@ LONG["halkyn-castle"] = _page([
      "O’r cyfoeth hwn y daeth y castell. Ysgrifennodd Lewis i’r diweddar Ardalydd Westminster, tad ardalydd ei ddydd ei hun, godi ger y pentref blasty castellog gwych ‘yn hen arddull Lloegr’, gyda rhai o olygfeydd gorau’r fro, ac i’r teulu fyw yno o dro i dro.[[cite:cb29-lewis-halkin]] Cofnoda Cadw iddo fod yn llety achlysurol ac yn borthdy hela.[[cite:cb29-cadw-halkyn]]"),
     ("Buckler gave the house every mark of a castle. It rises in two and three storeys of buff stone, with turrets, towers and many chimneys. The porch has a four-centred arch, pinnacled turrets, a pierced parapet and carvings of a lion and a lioness. On the south side stands a three-storey eight-sided tower with battlements and machicolations, and the stable yard is entered through an arch beneath a carved coat of arms. The west front is of rubble stone with sash windows between castellated turrets, and from the south the groups of diagonal chimneys stand out against the sky.[[cite:cb29-cadw-halkyn]]",
      "Rhoddodd Buckler bob nod castell i’r tŷ. Mae’n codi’n ddau a thri llawr o gerrig llwydfelyn, gyda thyredau, tyrau a llawer o gyrn simnai. Mae gan y porth fwa pedwar-canol, tyredau pigfain, canllaw tyllog a cherfiadau o lew a llewes. Ar yr ochr ddeheuol saif tŵr wythochrog tri llawr gyda bylchfuriau a pheiriannau taflu, ac eir i iard y stablau drwy fwa o dan arfbais gerfiedig. Mae’r ffrynt gorllewinol o rwbel gyda ffenestri codi rhwng tyredau bylchog, ac o’r de mae’r clystyrau o gyrn simnai croeslin yn sefyll allan yn erbyn yr awyr.[[cite:cb29-cadw-halkyn]]"),
-    ("In 1886 the Chester architects Douglas and Fordham enlarged the house for the first Duke of Westminster, adding a gabled block, a new drawing room, a staircase and a carved chimneypiece in the dining room.[[cite:cb29-cadw-halkyn]] Two drives with their lodges were part of the park from the start, and the main gates stand opposite the parish church.[[cite:cb29-cadw-halkyngates]] Cadw lists the house at Grade II* as an early and exceptionally well-preserved castellated mansion by an important master of the style.[[cite:cb29-cadw-halkyn]]",
-     "Yn 1886 helaethodd y penseiri o Gaer, Douglas a Fordham, y tŷ i Ddug cyntaf Westminster, gan ychwanegu bloc talcennog, ystafell groeso newydd, grisiau a simnai gerfiedig yn yr ystafell fwyta.[[cite:cb29-cadw-halkyn]] Roedd dau dreif gyda’u porthdai yn rhan o’r parc o’r dechrau, ac mae’r prif gatiau gyferbyn ag eglwys y plwyf.[[cite:cb29-cadw-halkyngates]] Mae Cadw yn rhestru’r tŷ yn Radd II* fel plasty castellog cynnar a gadwyd yn eithriadol o dda gan un o feistri pwysig yr arddull.[[cite:cb29-cadw-halkyn]]"),
+    ("In 1886 the Chester architects Douglas and Fordham enlarged the house for the first Duke of Westminster, adding a gabled block, a new drawing room, a staircase and a panelled chimneypiece in the dining room.[[cite:cb29-cadw-halkyn]] Two drives with their lodges were part of the park from the start, and the main gates stand opposite the parish church.[[cite:cb29-cadw-halkyngates]] Cadw lists the house at Grade II* as an early and exceptionally well-preserved castellated mansion by an important master of the style.[[cite:cb29-cadw-halkyn]]",
+     "Yn 1886 helaethodd y penseiri o Gaer, Douglas a Fordham, y tŷ i Ddug cyntaf Westminster, gan ychwanegu bloc talcennog, ystafell groeso newydd, grisiau a simnai baneliog yn yr ystafell fwyta.[[cite:cb29-cadw-halkyn]] Roedd dau dreif gyda’u porthdai yn rhan o’r parc o’r dechrau, ac mae’r prif gatiau gyferbyn ag eglwys y plwyf.[[cite:cb29-cadw-halkyngates]] Mae Cadw yn rhestru’r tŷ yn Radd II* fel plasty castellog cynnar a gadwyd yn eithriadol o dda gan un o feistri pwysig yr arddull.[[cite:cb29-cadw-halkyn]]"),
     ("## Church, School and Scholar",
      "## Eglwys, Ysgol ac Ysgolhaig"),
     ("The church of St Mary across the road stands on the site of the church in Domesday. It was rebuilt in 1745, partly by a brief and partly by subscription.[[cite:cb29-lewis-halkin,cb29-pennant-halkin]] A National school was founded in 1829, mainly at the cost of the marquess who built the castle, and by Lewis’s day it had nearly 200 boys and girls.[[cite:cb29-lewis-halkin]]",
@@ -963,8 +975,8 @@ LONG["llandough-castle"] = _page([
      "Mae mur trwchus gogledd-ddwyreiniol yr hen gwrt yn sefyll o hyd, gyda lle tân ac agoriadau wedi’u cau yn ei wyneb, ac erys sylfeini’r mur de-ddwyreiniol wrth ymyl y rheiliau diweddarach.[[cite:cb29-cadw-llwalls]]"),
     ("## Sir Edward Carne",
      "## Syr Edward Carne"),
-    ("In 1536 Dr Edward Carne, a younger son of the Carnes of Nash, bought the Llandough and St Mary Church estate.[[cite:cb29-cadw-llandough]] When Leland listed the gentlemen dwelling in the land west of the Thaw, he wrote ‘Syr Edward Carne at Landoughe’, beside the heir of the Carnes, Richard, at the Ash with its park of fallow deer.[[cite:cb29-leland-carne]] In the same list stand Thomases, Turbervilles and a Stradling at Llanilltud Fawr nearby, the leading families of the western Vale.[[cite:cb29-leland-carne]]",
-     "Yn 1536 prynodd Dr Edward Carne, mab iau i Garniaid y Nash, stad Llandochau a Llan-fair.[[cite:cb29-cadw-llandough]] Pan restrodd Leland y bonheddwyr a drigai yn y wlad i’r gorllewin o Ddawan, ysgrifennodd ‘Syr Edward Carne yn Llandochau’, wrth ymyl etifedd y Carniaid, Richard, yn yr Ash gyda’i barc o geirw brith.[[cite:cb29-leland-carne]] Yn yr un rhestr mae teuluoedd Thomas, Turberville a Stradling yn Llanilltud Fawr gerllaw, prif deuluoedd gorllewin y Fro.[[cite:cb29-leland-carne]]"),
+    ("In 1536 Dr Edward Carne, a younger son of the Carnes of Nash, bought the Llandough and St Mary Church estate.[[cite:cb29-cadw-llandough]] When Leland listed the gentlemen dwelling in the land west of the Thaw, he wrote ‘Syr Edward Carne at Landoughe’, beside the heir of the Carnes, Richard, at the Ash with its park of fallow deer.[[cite:cb29-leland-carne]] In the same list John Thomas, James Turberville and Edward Stradling dwell at Llanilltud Fawr nearby.[[cite:cb29-leland-carne]]",
+     "Yn 1536 prynodd Dr Edward Carne, mab iau i Garniaid y Nash, stad Llandochau a Llan-fair.[[cite:cb29-cadw-llandough]] Pan restrodd Leland y bonheddwyr a drigai yn y wlad i’r gorllewin o Ddawan, ysgrifennodd ‘Syr Edward Carne yn Llandochau’, wrth ymyl etifedd y Carniaid, Richard, yn yr Ash gyda’i barc o geirw brith.[[cite:cb29-leland-carne]] Yn yr un rhestr mae John Thomas, James Turberville ac Edward Stradling yn byw yn Llanilltud Fawr gerllaw.[[cite:cb29-leland-carne]]"),
     ("Under the Carnes the old corner tower was turned into a gatehouse in the late 16th century. It keeps its 16th-century ground floor, with a passage through it, a very steep stone stair, and a room above with an arched fireplace. The roof space over the stair was fitted out as a dovecote.[[cite:cb29-cadw-llgate]] The house itself grew into a gentry home, with a doorway of the late 16th or early 17th century still in its south-east front.[[cite:cb29-cadw-llandough]]",
      "Dan y Carniaid trowyd yr hen dŵr cornel yn borthdy ddiwedd yr 16eg ganrif. Mae’n cadw ei lawr isaf o’r 16eg ganrif, gyda thramwyfa drwyddo, grisiau carreg serth iawn, ac ystafell uwchben gyda lle tân bwaog. Trowyd y gofod yn y to uwchben y grisiau yn golomendy.[[cite:cb29-cadw-llgate]] Tyfodd y tŷ ei hun yn gartref bonedd, gyda drws o ddiwedd yr 16eg ganrif neu ddechrau’r 17eg o hyd yn ei ffrynt de-ddwyreiniol.[[cite:cb29-cadw-llandough]]"),
     ("The gatehouse is a small, homely tower. Its walls lean inward at the base, its roofs are of stone slates, and its south gable juts out over the eaves with a window of wooden mullions. Beside it, tall gate piers topped with stone balls lead to the house.[[cite:cb29-cadw-llgate]]",
@@ -996,16 +1008,16 @@ LONG["llandough-castle"] = _page([
 
 # ======================= Hendy Castle =======================
 LONG["hendy-castle"] = _page([
-    ("Hendy Castle is the name given to the Hendy Earthwork, a small square stronghold of earth and stone on the bank of the river Loughor at Hendy, in the parish of Llanedi in Carmarthenshire.[[cite:cb29-cadw-hendy]] Here the Loughor divides Carmarthenshire from Glamorgan, and the land around was the old Welsh commote of Carnwyllion.[[cite:cb29-lewis-llanedy,cb29-lloyd-carnwyllion]] No record names its builder, but the princes of Deheubarth and Gwynedd fought for this commote again and again.[[cite:cb29-cadw-hendy,cb29-brut-carnwyllion]]",
-     "Castell yr Hendy yw’r enw a roddir ar Wrthglawdd yr Hendy, amddiffynfa fach sgwâr o bridd a cherrig ar lan afon Llwchwr yn yr Hendy, ym mhlwyf Llanedi yn Sir Gaerfyrddin.[[cite:cb29-cadw-hendy]] Yma mae Llwchwr yn gwahanu Sir Gaerfyrddin a Morgannwg, a’r tir o gwmpas oedd hen gwmwd Cymreig Carnwyllion.[[cite:cb29-lewis-llanedy,cb29-lloyd-carnwyllion]] Nid oes cofnod yn enwi ei adeiladydd, ond ymladdodd tywysogion Deheubarth a Gwynedd am y cwmwd hwn dro ar ôl tro.[[cite:cb29-cadw-hendy,cb29-brut-carnwyllion]]"),
+    ("Hendy Castle is the name given to the Hendy Earthwork, a small square stronghold of earth and stone on the bank of the river Loughor at Hendy, in the parish of Llanedi in Carmarthenshire.[[cite:cb29-cadw-hendy]] Here the Loughor divides Carmarthenshire from Glamorgan, and the land around was the old Welsh commote of Carnwyllion.[[cite:cb29-lewis-llanedy,cb29-lloyd-carnwyll1]] No record names its builder, but the princes of Deheubarth and Gwynedd fought for this commote again and again.[[cite:cb29-cadw-hendy,cb29-brut-carnwyllion]]",
+     "Castell yr Hendy yw’r enw a roddir ar Wrthglawdd yr Hendy, amddiffynfa fach sgwâr o bridd a cherrig ar lan afon Llwchwr yn yr Hendy, ym mhlwyf Llanedi yn Sir Gaerfyrddin.[[cite:cb29-cadw-hendy]] Yma mae Llwchwr yn gwahanu Sir Gaerfyrddin a Morgannwg, a’r tir o gwmpas oedd hen gwmwd Cymreig Carnwyllion.[[cite:cb29-lewis-llanedy,cb29-lloyd-carnwyll1]] Nid oes cofnod yn enwi ei adeiladydd, ond ymladdodd tywysogion Deheubarth a Gwynedd am y cwmwd hwn dro ar ôl tro.[[cite:cb29-cadw-hendy,cb29-brut-carnwyllion]]"),
     ("|| Stands | Beside the river Loughor at Hendy, community of Llanedi, Carmarthenshire[[cite:cb29-cadw-hendy]]",
      "|| Saif | Ger afon Llwchwr yn yr Hendy, cymuned Llanedi, Sir Gaerfyrddin[[cite:cb29-cadw-hendy]]"),
     ("|| Kind | A square enclosure, banked on three sides with the river on the fourth[[cite:cb29-cadw-hendy]]",
      "|| Math | Clostir sgwâr, gyda chlawdd ar dair ochr a’r afon ar y bedwaredd[[cite:cb29-cadw-hendy]]"),
     ("|| Size | About 25 yards square[[cite:cb29-cadw-hendy]]",
      "|| Maint | Tua 25 llath sgwâr[[cite:cb29-cadw-hendy]]"),
-    ("|| Commote | Carnwyllion, in Cantref Eginog[[cite:cb29-lloyd-carnwyllion]]",
-     "|| Cwmwd | Carnwyllion, yng Nghantref Eginog[[cite:cb29-lloyd-carnwyllion]]"),
+    ("|| Commote | Carnwyllion, in Cantref Eginog[[cite:cb29-lloyd-carnwyll1]]",
+     "|| Cwmwd | Carnwyllion, yng Nghantref Eginog[[cite:cb29-lloyd-carnwyll1]]"),
     ("|| Protected | A scheduled monument since 9 November 1950[[cite:cb29-cadw-hendy]]",
      "|| Gwarchodir | Heneb gofrestredig er 9 Tachwedd 1950[[cite:cb29-cadw-hendy]]"),
     ("## The Earthwork by the River",
@@ -1016,8 +1028,8 @@ LONG["hendy-castle"] = _page([
      "Nid yw ei union ddyddiad na’i bwrpas yn hysbys. Mae Cadw yn ei osod yn y cyfnod cynhanesyddol diweddar neu yn yr Oesoedd Canol, a’i gofrestru ar 9 Tachwedd 1950 yn heneb o bwys cenedlaethol, wedi’i chadw’n dda, gyda phob siawns fod tystiolaeth o’i dyddiad, ei hadeiladu a’i defnydd yn y ddaear o hyd.[[cite:cb29-cadw-hendy]] Saif ymhlith safleoedd cestyll Cymru fel Castell yr Hendy."),
     ("## The Land of Carnwyll",
      "## Tir Carnwyll"),
-    ("In the old order of Wales this was part of Ystrad Tywi. Its third cantref, Cantref Eginog, was known only by the names of its three commotes, Cydweli, Carnwyllion and Gŵyr. J. E. Lloyd thought Carnwyllion had been carved out of Cydweli, and he described ‘the land of Carnwyll’ lying along the Llwchwr, ‘rising in mountainous masses which confronted the eastern sun’.[[cite:cb29-lloyd-carnwyllion]]",
-     "Yn hen drefn Cymru roedd hwn yn rhan o Ystrad Tywi. Adwaenid ei thrydydd cantref, Cantref Eginog, wrth enwau ei dri chwmwd yn unig, Cydweli, Carnwyllion a Gŵyr. Credai J. E. Lloyd i Garnwyllion gael ei naddu o Gydweli, a disgrifiodd ‘dir Carnwyll’ yn gorwedd ar hyd Llwchwr, ‘yn codi’n gruglwythi mynyddig yn wynebu haul y bore’.[[cite:cb29-lloyd-carnwyllion]]"),
+    ("In the old order of Wales this was part of Ystrad Tywi. Its third cantref, Cantref Eginog, was known only by the names of its three commotes, Cydweli, Carnwyllion and Gŵyr. J. E. Lloyd thought Carnwyllion had been carved out of Cydweli, and he described ‘the land of Carnwyll’ lying along the Llwchwr, ‘rising in mountainous masses which confronted the eastern sun’.[[cite:cb29-lloyd-carnwyll1]]",
+     "Yn hen drefn Cymru roedd hwn yn rhan o Ystrad Tywi. Adwaenid ei thrydydd cantref, Cantref Eginog, wrth enwau ei dri chwmwd yn unig, Cydweli, Carnwyllion a Gŵyr. Credai J. E. Lloyd i Garnwyllion gael ei naddu o Gydweli, a disgrifiodd ‘dir Carnwyll’ yn gorwedd ar hyd Llwchwr, ‘yn codi’n gruglwythi mynyddig yn wynebu haul y bore’.[[cite:cb29-lloyd-carnwyll1]]"),
     ("Llanedi was still counted in the hundred of Carnwyllion in 1849. Samuel Lewis described a parish nearly eight miles long and a mile and a quarter broad, along the river Loughor, which winds through a rich and narrow vale on its south side. The road from Swansea to Llandeilo crossed it, and its church stood on a high hill looking down on the Loughor. The land was high and hilly, with a light, dry soil that gave good crops of wheat, barley, oats and potatoes, and the smaller river Gwili ran along its northern side.[[cite:cb29-lewis-llanedy]] In the hamlet of Gwili was a rock with a natural hollow called Gwely Edi, the bed of the parish saint.[[cite:cb29-lewis-llanedy]]",
      "Roedd Llanedi yn dal i gael ei gyfrif yng nghantref Carnwyllion yn 1849. Disgrifiodd Samuel Lewis blwyf bron wyth milltir o hyd a milltir a chwarter o led, ar hyd afon Llwchwr, sy’n troelli drwy ddyffryn bras a chul ar ei ochr ddeheuol. Croesai’r ffordd o Abertawe i Landeilo ef, a safai ei eglwys ar fryn uchel yn edrych i lawr ar Lwchwr. Roedd y tir yn uchel a bryniog, gyda phridd ysgafn, sych a roddai gnydau da o wenith, haidd, ceirch a thatws, ac afon lai Gwili yn rhedeg ar hyd ei ochr ogleddol.[[cite:cb29-lewis-llanedy]] Yn nhreflan Gwili roedd craig â phant naturiol ynddi o’r enw Gwely Edi, gwely sant y plwyf.[[cite:cb29-lewis-llanedy]]"),
     ("## The Rising of 1136",
@@ -1044,8 +1056,8 @@ LONG["hendy-castle"] = _page([
      "Yn 1216 casglodd Llywelyn ab Iorwerth dywysogion y De yn Aberdyfi a rhannu’r tiroedd a enillasant. Cafodd Rhys Gryg y Cantref Mawr a’r Cantref Bychan, a chyda hwy Gydweli a Charnwyllion.[[cite:cb29-lloyd-carnwyllion,cb29-brut-carnwyllion]]"),
     ("The commote stood in the way of war again in 1223. When the Earl William Marshal tried to march home to his lands in the West, Llywelyn sent his son Gruffudd with a large army, and Rhys Gryg with his men, to Carnwyllion to bar his road.[[cite:cb29-brut-carnwyllion]] In February and March 1257 the army of Llywelyn ap Gruffudd was busy between the Tywi and the Tawe, winning the Cymry of Gower, Kidwelly and Carnwyllion to his side.[[cite:cb29-lloyd-carnwyllion]]",
      "Safai’r cwmwd yn ffordd rhyfel eto yn 1223. Pan geisiodd yr Iarll William Marshal ymdeithio adref i’w diroedd yn y Gorllewin, anfonodd Llywelyn ei fab Gruffudd gyda byddin fawr, a Rhys Gryg gyda’i wŷr, i Garnwyllion i gau’r ffordd iddo.[[cite:cb29-brut-carnwyllion]] Yn Chwefror a Mawrth 1257 roedd byddin Llywelyn ap Gruffudd yn brysur rhwng Tywi a Thawe, yn ennill Cymry Gŵyr, Cydweli a Charnwyllion i’w hochr.[[cite:cb29-lloyd-carnwyllion]]"),
-    ("Lordship of the commote changed hands quickly in those years. In August 1220 Llywelyn marched south once more, and after a skirmish at Carmarthen on the 29th he persuaded Rhys Gryg to give up Kidwelly, Carnwyllion, Widigada and Gower.[[cite:cb29-lloyd-carnwyllion]]",
-     "Newidiai arglwyddiaeth y cwmwd ddwylo’n gyflym yn y blynyddoedd hynny. Ym mis Awst 1220 gorymdeithiodd Llywelyn tua’r de unwaith eto, ac wedi ysgarmes yng Nghaerfyrddin ar y 29ain perswadiodd Rhys Gryg i ildio Cydweli, Carnwyllion, Widigada a Gŵyr.[[cite:cb29-lloyd-carnwyllion]]"),
+    ("Lordship of the commote changed hands quickly in those years. In August 1220 Llywelyn marched south once more. He reached the valley of the Tywi on the 29th, and after a skirmish at Carmarthen he persuaded Rhys Gryg to give up Kidwelly, Carnwyllion, Widigada and Gower.[[cite:cb29-lloyd-carnwyllion]]",
+     "Newidiai arglwyddiaeth y cwmwd ddwylo’n gyflym yn y blynyddoedd hynny. Ym mis Awst 1220 gorymdeithiodd Llywelyn tua’r de unwaith eto. Cyrhaeddodd ddyffryn Tywi ar y 29ain, ac wedi ysgarmes yng Nghaerfyrddin perswadiodd Rhys Gryg i ildio Cydweli, Carnwyllion, Widigada a Gŵyr.[[cite:cb29-lloyd-carnwyllion]]"),
     ("-> person-rhys-gryg.html | Rhys Gryg",
      "-> person-rhys-gryg.html | Rhys Gryg"),
     ("-> person-llywelyn-fawr.html | Llywelyn ap Iorwerth",
@@ -1089,7 +1101,7 @@ PLACES = [
     ("hen-domen", "Hen Domen", "Hen Domen", "medieval", 52.57429, -3.16169, "after 1070", "castle", "",
      "Roger of Montgomery’s timber castle above the Severn ford of Rhyd Chwima, taken by the Cymry in 1095 and the first Montgomery, Castell Baldwyn.",
      "Castell pren Roger de Montgomery uwchben rhyd Rhyd Chwima ar Hafren, a gipiwyd gan y Cymry yn 1095, y Drefaldwyn gyntaf, Castell Baldwyn."),
-    ("hendy-castle", "Hendy Castle", "Castell yr Hendy", "medieval", 51.7098, -4.05069, "unknown", "castle", "",
+    ("hendy-castle", "Hendy Castle", "Castell yr Hendy", "medieval", 51.7107, -4.04918, "unknown", "castle", "",
      "A small square earthwork on the bank of the Loughor at Hendy, in the old commote of Carnwyllion fought over by the princes of Deheubarth.",
      "Gwrthglawdd bach sgwâr ar lan Llwchwr yn yr Hendy, yn hen gwmwd Carnwyllion y bu tywysogion Deheubarth yn ymladd amdano."),
     ("lampeter-castle", "Lampeter Castle", "Castell Llanbedr Pont Steffan", "medieval", 52.11445, -4.07623, "1100s", "castle", "",
