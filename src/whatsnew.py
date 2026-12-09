@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "Nansi Richards, Telynores Maldwyn", "Nansi Richards, Telynores Maldwyn",
+     "The life of Nansi Richards, Telynores Maldwyn: the farmer’s daughter from Pen-y-bont-fawr who learned the triple harp from a Llangynog harp-maker and the Romani harpers, won the Eisteddfod three years running, played in America and founded Côr Telyn Eryri. Also new in the Library, in full: J. C. Prichard’s The Eastern Origin of the Celtic Nations (1831) and John Rhŷs’s Lectures on Welsh Philology (1877).",
+     "Bywyd Nansi Richards, Telynores Maldwyn: y ferch fferm o Ben-y-bont-fawr a ddysgodd y delyn deires gan wneuthurwr telynau o Langynog a’r telynorion Romani, a enillodd yn yr Eisteddfod dair blynedd yn olynol, a ganodd yn America ac a sefydlodd Gôr Telyn Eryri. Hefyd yn newydd yn y Llyfrgell, yn gyfan: The Eastern Origin of the Celtic Nations gan J. C. Prichard (1831) a Lectures on Welsh Philology gan John Rhŷs (1877).",
+     "story-nansi-richards.html"),
     ("2026-12-09", "Six more saints of Wales told in full", "Chwe sant arall wedi’u hadrodd yn llawn",
      "Six saint pages grown in English and Cymraeg: Edeyrn of Llanedeyrn and Cadog’s college, Ffili of Caerphilly, Llorcan Wyddel of Llanllugan, Einion Frenin of Llanengan, Gwyn of the Five Saints of Caeo, and Trillo of the little chapel at Llandrillo-yn-Rhos.",
      "Chwe thudalen sant wedi tyfu yn Saesneg a Chymraeg: Edeyrn Llanedern a choleg Cadog, Ffili Caerffili, Llorcan Wyddel Llanllugan, Einion Frenin Llanengan, Gwyn o Bump Sant Caeo, a Trillo’r capel bach yn Llandrillo-yn-Rhos.",
