@@ -632,3 +632,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - PC scratch tidy, Plan a Day Out hours, re-rendered cards and focus, What's New groups/feeds, outside review batches, screenshot reports, second fact-check (batch and practice), saint pictures via the PC, Commons 429 fallbacks (small widths, Geograph), In Brief about gotchas, build rules that bend history, shared names rule, town page in own file (Brynamman), Statutes of the Realm, Meet a person card, table sums, one story across the site, mentions wrong-page fixes, PC publish line endings, Llangammarch fact-check, Cadw/Brycheiniog checks, evening site check (acts date, wikimedia img, seo lengths), FAQ labels, text vs people naming, swapping in Ifan's photo: lines 3304–3334
 - SKILLS.md short forms moved 8 Dec evening (new pages and long reads, sources from the cloud, look and speed, running the work, as they stood): lines 3337–3382
+
+**New skills as of 9 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- Mari Lwyd journal check (archive.org djvu), daily people batch gotchas, home page speed (Lighthouse, CPU profile), daily In Brief pick, old local books via Welsh Newspapers, small village facts (Cwmgwili, Geograph text search, postcodes.io), no-feelings sweep, Cloudflare AI agents (Content Signals, index.md), capital-letter addresses, evening stats sweep, philology books into the Library: lines 3385–3395
+- SKILLS.md short forms of 7–8 Dec (In Brief, AI citing, fact-checks, build checks, pictures, sources, pages and UI), as they stood: lines 3399–3424
