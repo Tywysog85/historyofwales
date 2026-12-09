@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "Every University and College of Wales", "Pob Prifysgol a Choleg yng Nghymru",
+     "The last five ten-minute pages for the Universities and Colleges of Wales: the school of Dewi at St Davids, Samuel Jones’s academy at Brynllywarch, the first Nonconformist academy in Wales, the Abergavenny Academy, the farming colleges from Bangor and Aberystwyth to Gelli Aur and Glynllifon, and the further-education colleges of today.",
+     "Y pum tudalen deg munud olaf i Brifysgolion a Cholegau Cymru: ysgol Dewi yn Nhyddewi, academi Samuel Jones ym Mryn Llywarch, yr academi Anghydffurfiol gyntaf yng Nghymru, Academi’r Fenni, y colegau amaeth o Fangor ac Aberystwyth hyd Gelli Aur a Glynllifon, a cholegau addysg bellach heddiw.",
+     "universities.html"),
     ("2026-12-08", "Cwmgwili, the Colliers’ Village Under the Great Mountain", "Cwmgwili, Pentref y Glowyr dan y Mynydd Mawr",
      "A new ten-minute page on Cwmgwili near Cross Hands: the little Gwili stream that named it, the Carmarthenshire Railway of 1802, Cross Hands Colliery and the anthracite strike of 1925, Gibea chapel, and Cwmgwili Colliery, the drift that made the most profit per ton in Britain in 1966 and worked until 1996.",
      "Tudalen deg munud newydd am Gwmgwili ger Cross Hands: nant fach y Gwili a roddodd ei enw iddo, Rheilffordd Sir Gaerfyrddin 1802, Glofa Cross Hands a streic y glo carreg yn 1925, capel Gibea, a Glofa Cwmgwili, y lefel a wnaeth yr elw mwyaf y dunnell ym Mhrydain yn 1966 ac a weithiodd hyd 1996.",
