@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "Cynfyw, Ciwg and the saints of Cardiff and Gwent", "Cynfyw, Ciwg a seintiau Caerdydd a Gwent",
+     "Three new saint pages in English and Cymraeg: Cynfyw son of Gwynllyw, patron of Llangeview; Ciwg of Llangiwg above the Tawe; and one page for Gweirydd of Caerau, Isan of the two Llanishens and Aryan of St Arvans.",
+     "Tair tudalen sant newydd yn Saesneg a Chymraeg: Cynfyw fab Gwynllyw, nawddsant Llangyfiw; Ciwg Llangiwg uwchben y Tawe; ac un dudalen i Weirydd Caerau, Isan y ddwy Lanisien ac Aryan Sain Arfan.",
+     "person-saints-of-cardiff-and-gwent.html"),
     ("2026-12-09", "Six more saints of Wales told in full", "Chwe sant arall wedi’u hadrodd yn llawn",
      "Six saint pages grown in English and Cymraeg: Edeyrn of Llanedeyrn and Cadog’s college, Ffili of Caerphilly, Llorcan Wyddel of Llanllugan, Einion Frenin of Llanengan, Gwyn of the Five Saints of Caeo, and Trillo of the little chapel at Llandrillo-yn-Rhos.",
      "Chwe thudalen sant wedi tyfu yn Saesneg a Chymraeg: Edeyrn Llanedern a choleg Cadog, Ffili Caerffili, Llorcan Wyddel Llanllugan, Einion Frenin Llanengan, Gwyn o Bump Sant Caeo, a Trillo’r capel bach yn Llandrillo-yn-Rhos.",
@@ -2575,6 +2579,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-saints-of-cardiff-and-gwent.html": ['people/cynfyw', 'people/ciwg', 'people/saints-of-cardiff-and-gwent'],
     "person-trillo.html": ['people/edeyrn', 'people/ffili', 'people/llorcan-wyddel', 'people/einion-frenin', 'people/gwyn-sant', 'people/trillo'],
     "story-newport-ship.html": ['long-reads/newport-ship', 'long-reads/langstone-hoard', 'long-reads/chariot-burial', 'long-reads/caerau-hillfort'],
     "place-coleg-cymraeg-cenedlaethol.html": ['places/university-of-south-wales', 'places/cardiff-metropolitan-university', 'places/wrexham-university',
