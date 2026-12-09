@@ -29,7 +29,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Arianell | 1:11360 | 320 | batch 11 | arianell |
 | Arthmael | 1:11470 | 1562 | batch 3 | arthmael |
 | Arthneu | 1:11643 | 114 | to write | arthneu |
-| Aryan | 1:11664 | 251 | to write | aryan |
+| Aryan | 1:11664 | 251 | shared saints-of-cardiff-and-gwent | aryan |
 | Arwystl | 1:11689 | 1051 | batch 3 | arwystl |
 | Asaph | 1:11825 | 4222 | page | asa |
 | Bach | 1:12652 | 545 | batch 6 | bach-sant |
@@ -97,7 +97,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Ciaran | 2:6640 | 9144 | not Welsh | ciaran |
 | Cinfic | 2:7703 | 116 | to write | cinfic |
 | Ciwa | 2:7719 | 3450 | batch 2 | ciwa |
-| Ciwg | 2:8106 | 264 | to write | ciwg |
+| Ciwg | 2:8106 | 264 | batch 14 | ciwg |
 | Clether | 2:8271 | 923 | not Welsh | clether |
 | Cloffan | 2:8398 | 130 | to write | cloffan |
 | Clydno Eiddyn | 2:8430 | 216 | page | clydno-eidyn |
@@ -138,7 +138,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cynfelyn Ab Bleiddud | 2:13374 | 349 | batch 9 | cynfelyn-ab-bleiddud |
 | Cynfor Or Cynfwr | 2:13439 | 550 | batch 6 | cynfor |
 | Cynfran | 2:13507 | 486 | batch 6 | cynfran |
-| Cynfyw | 2:13563 | 279 | to write | cynfyw |
+| Cynfyw | 2:13563 | 279 | batch 14 | cynfyw |
 | Cyngar | 2:13650 | 2581 | batch 2 | cyngar |
 | Cyngen | 2:13960 | 211 | page | cyngen |
 | Cynhafal | 2:13985 | 909 | batch 3 | cynhafal |
@@ -265,7 +265,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwarthan | 3:9417 | 221 | to write | gwarthan |
 | Gwarw | 3:9447 | 103 | to write | gwarw |
 | Gwawr | 3:9462 | 285 | shared llywarch-hen | gwawr |
-| Gweirydd | 3:9517 | 275 | to write | gweirydd |
+| Gweirydd | 3:9517 | 275 | shared saints-of-cardiff-and-gwent | gweirydd |
 | Gwen Of Cornwall | 3:9558 | 688 | not Welsh | gwen-of-cornwall |
 | Gwenabwy | 3:9858 | 278 | shared peithian | gwenabwy |
 | Gwenasedd | 3:10466 | 313 | batch 12 | gwenasedd |
@@ -336,7 +336,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Illog | 3:17105 | 179 | to write | illog |
 | Illtyd | 3:17211 | 6946 | page | illtud |
 | Ina | 3:18058 | 283 | shared cwyfen | ina |
-| Isan | 3:18227 | 272 | to write | isan |
+| Isan | 3:18227 | 272 | shared saints-of-cardiff-and-gwent | isan |
 | Isho | 3:18260 | 855 | batch 3 | isho |
 | Ismael | 3:18354 | 621 | batch 5 | ismael |
 | Itha | 3:18437 | 3318 | not Welsh | itha |
