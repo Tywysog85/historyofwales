@@ -1,11 +1,52 @@
 {
-  "james-cowles-prichard": {"title": "File:James Cowles Prichard.jpg", "author": "Unknown artist", "licence": "Public domain"},
-  "w-j-gruffydd": {"title": "File:W. J. Gruffydd.jpg", "author": "Cardiff University", "licence": "CC BY-SA 4.0"},
-  "elfed": {"title": "File:Rev H Elvet Lewis (5185309).jpg", "author": "Unknown photographer (National Library of Wales, Welsh Portrait Collection)", "licence": "Public domain"},
-  "gwyn-nicholls": {"title": "File:Gwyn Nicholls Wales portrait.jpeg", "author": "Unknown photographer", "licence": "Public domain"},
-  "clement-davies": {"title": "File:Clement Davies.jpg", "author": "Bassano Ltd", "licence": "Public domain"},
-  "arthur-horner": {"title": "File:Mr. Arthur Horner, Bestanddeelnr 902-3336.jpg", "author": "Unknown photographer, Anefo (Nationaal Archief), 1947", "licence": "CC0 (public domain dedication)"},
-  "bryn-cader-faner": {"title": "File:Bryn Cader Faner Round Cairn - geograph.org.uk - 4061509.jpg", "author": "Arthur C Harris", "licence": "CC BY-SA 2.0"},
-  "maen-llia": {"title": "File:Maen Llia Standing Stone - geograph.org.uk - 1454573.jpg", "author": "Nick Earl", "licence": "CC BY-SA 2.0"},
-  "cerrig-duon": {"title": "File:Cerrig Duon Stone Circle with Maen Mawr Standing Stone - geograph.org.uk - 12968.jpg", "author": "Adam Guy", "licence": "CC BY-SA 2.0"}
+  "james-cowles-prichard": {
+    "title": "File:James Cowles Prichard.jpg",
+    "author": "Unknown artist",
+    "licence": "Public domain"
+  },
+  "w-j-gruffydd": {
+    "title": "File:W. J. Gruffydd.jpg",
+    "author": "Cardiff University",
+    "licence": "CC BY-SA 4.0"
+  },
+  "elfed": {
+    "title": "File:Rev H Elvet Lewis (5185309).jpg",
+    "author": "Unknown photographer (National Library of Wales, Welsh Portrait Collection)",
+    "licence": "Public domain"
+  },
+  "gwyn-nicholls": {
+    "title": "File:Gwyn Nicholls Wales portrait.jpeg",
+    "author": "Unknown photographer",
+    "licence": "Public domain"
+  },
+  "clement-davies": {
+    "title": "File:Clement Davies.jpg",
+    "author": "Bassano Ltd",
+    "licence": "Public domain"
+  },
+  "arthur-horner": {
+    "title": "File:Mr. Arthur Horner, Bestanddeelnr 902-3336.jpg",
+    "author": "Unknown photographer, Anefo (Nationaal Archief), 1947",
+    "licence": "CC0 (public domain dedication)"
+  },
+  "bryn-cader-faner": {
+    "title": "File:Bryn Cader Faner Round Cairn - geograph.org.uk - 4061509.jpg",
+    "author": "Arthur C Harris",
+    "licence": "CC BY-SA 2.0"
+  },
+  "maen-llia": {
+    "title": "File:Maen Llia Standing Stone - geograph.org.uk - 1454573.jpg",
+    "author": "Nick Earl",
+    "licence": "CC BY-SA 2.0"
+  },
+  "cerrig-duon": {
+    "title": "File:Cerrig Duon Stone Circle with Maen Mawr Standing Stone - geograph.org.uk - 12968.jpg",
+    "author": "Adam Guy",
+    "licence": "CC BY-SA 2.0"
+  },
+  "huw-t-edwards": {
+    "title": "File:HTEcofebIMG 0070 copy.jpg",
+    "author": "English Wikipedia uploader (own photograph, 3 January 2008) - memorial stone to Huw T. Edwards at Rowen",
+    "licence": "Public domain"
+  }
 }
