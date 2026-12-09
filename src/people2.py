@@ -92,6 +92,10 @@ import people2zc as _ZC
 ALL = ALL + _ZC.PEOPLE  # A. G. Edwards, Goscombe John, Walford Davies, Dictionary research of 8 December 2026 (src/people2zc.py)
 import people2zd as _ZD
 ALL = ALL + _ZD.PEOPLE  # Arthur Machen, Caradoc Evans, Edward Thomas, Dictionary research of 8 December 2026 (src/people2zd.py)
+import people2ze as _ZE
+ALL = ALL + _ZE.PEOPLE  # W. J. Gruffydd, Elfed, Gwyn Nicholls, Clement Davies, 9 December 2026 (src/people2ze.py)
+import people2zf as _ZF
+ALL = ALL + _ZF.PEOPLE  # James Cowles Prichard, Huw T. Edwards, 9 December 2026 (src/people2zf.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

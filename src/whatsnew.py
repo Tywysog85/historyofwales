@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "Six New Lives and Three Stones of the Uplands", "Chwe Bywyd Newydd a Thair Heneb yn yr Ucheldir",
+     "James Cowles Prichard, who showed in 1831 that Cymraeg is kin to Sanskrit; the poet and editor W. J. Gruffydd; the hymn-writer and Archdruid Elfed; Gwyn Nicholls, captain of the Wales team that beat the All Blacks in 1905; the Liberal leader Clement Davies; and Huw T. Edwards, with Bryn Cader Faner, Maen Llia and Cerrig Duon.",
+     "James Cowles Prichard, a ddangosodd yn 1831 fod y Gymraeg yn perthyn i'r Sansgrit; y bardd a'r golygydd W. J. Gruffydd; yr emynydd a'r Archdderwydd Elfed; Gwyn Nicholls, capten y tîm Cymreig a gurodd y Crysau Duon yn 1905; arweinydd y Rhyddfrydwyr Clement Davies; a Huw T. Edwards, gyda Bryn Cader Faner, Maen Llia a Cherrig Duon.",
+     "person-james-cowles-prichard.html"),
     ("2026-12-09", "Cynfyw, Ciwg and the saints of Cardiff and Gwent", "Cynfyw, Ciwg a seintiau Caerdydd a Gwent",
      "Three new saint pages in English and Cymraeg: Cynfyw son of Gwynllyw, patron of Llangeview; Ciwg of Llangiwg above the Tawe; and one page for Gweirydd of Caerau, Isan of the two Llanishens and Aryan of St Arvans.",
      "Tair tudalen sant newydd yn Saesneg a Chymraeg: Cynfyw fab Gwynllyw, nawddsant Llangyfiw; Ciwg Llangiwg uwchben y Tawe; ac un dudalen i Weirydd Caerau, Isan y ddwy Lanisien ac Aryan Sain Arfan.",
@@ -2587,6 +2591,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-09|person-james-cowles-prichard.html': ['people/james-cowles-prichard', 'people/w-j-gruffydd', 'people/elfed', 'people/gwyn-nicholls', 'people/clement-davies', 'people/huw-t-edwards', 'places/bryn-cader-faner-cairn-circle', 'places/maen-llia-standing-stone', 'places/cerrig-duon-stone-circle'],
     "person-saints-of-cardiff-and-gwent.html": ['people/cynfyw', 'people/ciwg', 'people/saints-of-cardiff-and-gwent'],
     "2026-12-09|place-hen-domen.html": ['places/dixton-motte', 'places/domen-castell-welshpool', 'places/domen-fawr-tafolwern', 'places/east-orchard-castle', 'places/erddig-castle', 'places/gaer-penrhos', 'places/green-castle-llangain', 'places/halkyn-castle', 'places/hay-tump', 'places/hen-domen', 'places/hendy-castle', 'places/lampeter-castle', 'places/llandough-castle'],
     "person-trillo.html": ['people/edeyrn', 'people/ffili', 'people/llorcan-wyddel', 'people/einion-frenin', 'people/gwyn-sant', 'people/trillo'],
