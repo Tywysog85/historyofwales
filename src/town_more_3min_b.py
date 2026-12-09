@@ -174,7 +174,7 @@ _brut_ithel("t3b-brut-mochnant",
             "Under 1165: Iorwerth Goch ap Maredudd was driven from his land in Mochnant by the two Owains, who divided Mochnant between them: Mochnant above the waterfall (Rhaeadr) came to Owain Cyfeiliog, and Mochnant below it to Owain Fychan.",
             "Dan 1165: gyrrwyd Iorwerth Goch ap Maredudd o’i dir ym Mochnant gan y ddau Owain, a rannodd Fochnant rhyngddynt: daeth Mochnant Uwch Rhaeadr i Owain Cyfeiliog, a Mochnant Is Rhaeadr i Owain Fychan.")
 _lloyd("t3b-lloyd-mochnant", "II",
-       "In all the lists of commotes Mochnant above Rhaeadr is separated from Mochnant below Rhaeadr, the one in Powys Wenwynwyn and the other in Powys Fadog, so the division of 1166 must have been lasting.",
+       "In all the lists of commotes Mochnant Uwch Rhaeadr is separated from Mochnant Is Rhaeadr, the one in Powys Wenwynwyn and the other in Powys Fadog, so the division of 1166 must have been lasting.",
        "Ym mhob rhestr o gymydau gwahenir Mochnant Uwch Rhaeadr oddi wrth Fochnant Is Rhaeadr, y naill ym Mhowys Wenwynwyn a’r llall ym Mhowys Fadog, felly rhaid bod rhaniad 1166 wedi para.")
 
 ADD["town-llanrhaeadr-ym-mochnant"] = dict(en=[

@@ -81,7 +81,7 @@ GROW["stfagans"] = dict(en=[
     "## A hospital in the hall",
     "In the First World War the house became a hospital where wounded soldiers recovered, with about forty beds in the banqueting hall, for Lady Plymouth was active in the Red Cross.[[cite:g74-bbc-sfhospital]] In 1946 the Earl of Plymouth gave the castle and eighteen acres to the National Museum of Wales, and the house opened to the public on 1 July 1948.[[cite:g74-mw-sfcastle,g74-cadw-sfcastle]]",
     "## Buildings from every corner",
-    "The museum has gone on gathering buildings: even the station building of Rhaglan in Monmouthshire, closed in 1955, was taken down to be kept here.[[cite:g20-bbc-raglanstation]] The castle has been listed Grade I since 1977, and its gardens are registered Grade I too.[[cite:g74-cadw-sfcastle,g74-cadw-sfgarden]]",
+    "The museum has gone on gathering buildings: even the station building of Raglan in Monmouthshire, closed in 1955, was taken down to be kept here.[[cite:g20-bbc-raglanstation]] The castle has been listed Grade I since 1977, and its gardens are registered Grade I too.[[cite:g74-cadw-sfcastle,g74-cadw-sfgarden]]",
 ], cy=[
     "## Y castell yn y pentref",
     "Safai castell mwnt a beili Normanaidd yma gyntaf, a godwyd gan Robert le Sore yn y 1100au a’i ailgodi mewn carreg yn y 1300au. Dechreuwyd y tŷ presennol tua 1580 gan gyfreithiwr lleol, Dr John Gibbon, ar ffurf E fel oedd yn ffasiynol dan Elisabeth I, ac roedd ei gragen yn sefyll yn 1596, pan oedd yn eiddo i’r Herbertiaid. Eir i’w flaengwrt o hyd drwy fwa ym mur llen yr hen gastell.[[cite:g74-mw-sfcastle,g74-cadw-sfcastle,g74-cadw-sfgarden]]",
