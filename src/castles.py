@@ -483,7 +483,7 @@ add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
     "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
     ["place-cefnllys-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q5712905", "norman", "Roger de Montgomery", "Roger de Montgomery", "c. 1070",
-    "The timber castle that came before Montgomery, one of the most studied mottes in Britain.", "Y castell pren a ddaeth cyn Trefaldwyn, un o’r mwntiau a astudiwyd fwyaf ym Mhrydain.")
+    "The timber castle that came before Montgomery, one of the most studied mottes in Britain.", "Y castell pren a ddaeth cyn Trefaldwyn, un o’r mwntiau a astudiwyd fwyaf ym Mhrydain.", ["place-hen-domen.html"])
 add("Q24661848", "norman", "The de Braose lords", "Arglwyddi de Braose", "12th century",
     "Owain Glyndŵr took it in 1401.", "Cipiodd Owain Glyndŵr ef yn 1401.", ["person-owain-glyndwr.html"])
 add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
