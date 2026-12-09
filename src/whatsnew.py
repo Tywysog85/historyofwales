@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "Thirteen More Castles, from Hen Domen to Gaer Penrhôs", "Tri ar Ddeg o Gestyll Eraill, o’r Hen Domen i Gaer Penrhôs",
+     "Five-minute reads in English and Cymraeg: Hen Domen, the first castle at Montgomery; Domen Castell at Welshpool and Domen Fawr at Tafolwern in Cyfeiliog; Gaer Penrhôs and Lampeter in Ceredigion; the mound at Erddig on Wat’s Dyke; Hay Tump, Dixton, Halkyn, Hendy, Llandough, East Orchard and Green Castle.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: yr Hen Domen, y castell cyntaf yn Nhrefaldwyn; Domen Castell yn y Trallwng a Domen Fawr yn Nhafolwern yng Nghyfeiliog; Gaer Penrhôs a Llanbedr Pont Steffan yng Ngheredigion; y domen yn Erddig ar Glawdd Wat; Tomen y Gelli, Llandidiwg, Helygain, yr Hendy, Llandochau, East Orchard a Chastell Moel.",
+     "place-hen-domen.html"),
     ("2026-12-08", "Cwmgwili, the Colliers’ Village Under the Great Mountain", "Cwmgwili, Pentref y Glowyr dan y Mynydd Mawr",
      "A new ten-minute page on Cwmgwili near Cross Hands: the little Gwili stream that named it, the Carmarthenshire Railway of 1802, Cross Hands Colliery and the anthracite strike of 1925, Gibea chapel, and Cwmgwili Colliery, the drift that made the most profit per ton in Britain in 1966 and worked until 1996.",
      "Tudalen deg munud newydd am Gwmgwili ger Cross Hands: nant fach y Gwili a roddodd ei enw iddo, Rheilffordd Sir Gaerfyrddin 1802, Glofa Cross Hands a streic y glo carreg yn 1925, capel Gibea, a Glofa Cwmgwili, y lefel a wnaeth yr elw mwyaf y dunnell ym Mhrydain yn 1966 ac a weithiodd hyd 1996.",
@@ -2567,6 +2571,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-09|place-hen-domen.html": ['places/dixton-motte', 'places/domen-castell-welshpool', 'places/domen-fawr-tafolwern', 'places/east-orchard-castle', 'places/erddig-castle', 'places/gaer-penrhos', 'places/green-castle-llangain', 'places/halkyn-castle', 'places/hay-tump', 'places/hen-domen', 'places/hendy-castle', 'places/lampeter-castle', 'places/llandough-castle'],
     "story-newport-ship.html": ['long-reads/newport-ship', 'long-reads/langstone-hoard', 'long-reads/chariot-burial', 'long-reads/caerau-hillfort'],
     "place-coleg-cymraeg-cenedlaethol.html": ['places/university-of-south-wales', 'places/cardiff-metropolitan-university', 'places/wrexham-university',
                                               'places/university-of-wales-trinity-saint-david', 'places/royal-welsh-college-of-music-and-drama', 'places/coleg-cymraeg-cenedlaethol'],
