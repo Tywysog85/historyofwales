@@ -4,3 +4,4 @@ en/long-reads/newport-ship.html /en/people/william-herbert
 en/places/castell-glas.html /en/places/newport-castle-gwent
 en/long-reads/cymraeg-and-sanskrit.html /en/people/william-jones
 en/places/school-of-dewi-at-st-davids.html /en/people/sulien
+en/places/maen-llia-standing-stone.html /en/places/castell-coch-ystradfellte
