@@ -149,7 +149,7 @@ WOVEN = {}
 WOVEN['book:classbook'] = dict(
     en=[
         '|| Written | about AD 817–835, in Wales',
-        '|| Written by | a scribe who names himself Commoneus',
+        '|| Written by | a scribe, for his father and teacher Commoneus',
         '|| Kept at | Bodleian Library, Oxford (MS. Auct. F. 4. 32)',
         '|| Treasure | lessons in Latin and Greek explained in Old Welsh, and an alphabet of Nemnivus',
         '## A Welsh Schoolbook of the Ninth Century',
@@ -189,7 +189,7 @@ WOVEN['book:classbook'] = dict(
     ],
     cy=[
         '|| Ysgrifennwyd | tua 817–835 OC, yng Nghymru',
-        '|| Gan | gopïydd sy’n galw ei hun yn Commoneus',
+        '|| Gan | gopïydd, i’w dad a’i athro Commoneus',
         '|| Cedwir yn | Llyfrgell Bodley, Rhydychen (MS. Auct. F. 4. 32)',
         '|| Trysor | gwersi Lladin a Groeg wedi’u hesbonio yn yr Hen Gymraeg, a gwyddor Nemnivus',
         '## Llyfr Ysgol Cymreig o’r Nawfed Ganrif',
