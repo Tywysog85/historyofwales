@@ -28,7 +28,7 @@ BRIEF = {
     "person-clement-davies.html": dict(
         en="Clement Davies (1884–1962) was born at Llanfyllin, the son of an auctioneer, and took first-class honours in law at Cambridge. A leading lawyer and King’s Counsel, he helped the National Library of Wales obtain the Welsh wills and the records of the Courts of Great Sessions. He was Liberal Member of Parliament for Montgomeryshire from 1929 until his death and led the Liberal Party from 1945 to 1956. He spoke for Wales over Tryweryn in 1957, and he is buried at Meifod.",
         cy="Ganed Clement Davies (1884–1962) yn Llanfyllin, yn fab i arwerthwr, a chafodd ddosbarth cyntaf yn y gyfraith yng Nghaergrawnt. Yn gyfreithiwr blaenllaw ac yn Gwnsler y Brenin, helpodd Lyfrgell Genedlaethol Cymru i gael ewyllysiau Cymru a chofnodion Llys y Sesiwn Fawr. Bu’n Aelod Seneddol Rhyddfrydol dros Faldwyn o 1929 hyd ei farw, ac arweiniodd y Blaid Ryddfrydol o 1945 hyd 1956. Siaradodd dros Gymru am Dryweryn yn 1957, ac fe’i claddwyd ym Meifod.",
-        about=dict(jobTitle="Liberal politician and lawyer; leader of the Liberal Party", alternateName=["Edward Clement Davies"], homeLocation=["Llanfyllin", "Montgomeryshire"],
+        about=dict(jobTitle="Liberal politician and lawyer; leader of the Liberal Party", alternateName=["Clement Edward Davies"], homeLocation=["Llanfyllin", "Montgomeryshire"],
                    events=[("Elected Liberal Member for Montgomeryshire", "1929", "Montgomeryshire"),
                            ("Becomes leader of the Liberal Party", "1945", "London"),
                            ("Speaks for Wales in the Tryweryn debate", "1957-07-03", "House of Commons")])),
