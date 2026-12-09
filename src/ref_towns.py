@@ -54,7 +54,7 @@ TOWNS = {
     "Cynhaliodd Owain Glyndŵr gyngor yma yn 1404. Yn ddiweddarach canolfan y fasnach wlân a rhuthr aur Cymru yn yr 1860au.", ["person-owain-glyndwr.html"]),
   T("Bala", "Y Bala", "the outlet of a lake (where the Dee leaves Llyn Tegid)", "bala, lle mae afon yn gadael llyn",
     "Thomas Charles made Bala the heart of the Sunday schools and the Bible society; Mary Jones walked here for her Bible in 1800. Michael D. Jones planned Y Wladfa here.",
-    "Gwnaeth Thomas Charles y Bala’n galon yr ysgolion Sul a chymdeithas y Beibl; cerddodd Mary Jones yma am ei Beibl yn 1800. Yma y cynlluniodd Michael D. Jones y Wladfa.", ["place-ybala.html", "person-thomas-charles.html", "person-mary-jones.html", "story-drowned-valleys.html", "place-celyn.html"]),
+    "Gwnaeth Thomas Charles y Bala’n galon yr ysgolion Sul a chymdeithas y Beibl; cerddodd Mary Jones yma am ei Beibl yn 1800. Yma y cynlluniodd Michael D. Jones y Wladfa.", ["place-ybala.html", "person-thomas-charles.html", "person-mary-jones.html", "story-drowned-valleys.html", "place-celyn.html", "story-nansi-richards.html"]),
   T("Pwllheli", "Pwllheli", "the salt-water pool", "y pwll heli",
     "A borough since 1355. Plaid Cymru was founded here during the National Eisteddfod of August 1925.",
     "Bwrdeistref ers 1355. Sefydlwyd Plaid Cymru yma yn ystod Eisteddfod Genedlaethol Awst 1925.", ["a-z.html#az-plaid", "story-nant-gwrtheyrn-village.html"]),
@@ -172,7 +172,7 @@ TOWNS = {
  "Powys": [
   T("Machynlleth", "Machynlleth", "the plain of Cynllaith", "maes Cynllaith",
     "Owain Glyndŵr held his parliament here in 1404, before envoys from France, Scotland and Castile, and was crowned Prince of Wales.",
-    "Cynhaliodd Owain Glyndŵr ei senedd yma yn 1404, gerbron llysgenhadon o Ffrainc, yr Alban a Chastîl, a’i goroni’n Dywysog Cymru.", ["place-machynlleth.html", "person-owain-glyndwr.html"]),
+    "Cynhaliodd Owain Glyndŵr ei senedd yma yn 1404, gerbron llysgenhadon o Ffrainc, yr Alban a Chastîl, a’i goroni’n Dywysog Cymru.", ["place-machynlleth.html", "person-owain-glyndwr.html", "story-nansi-richards.html"]),
   T("Brecon", "Aberhonddu", "Welsh: mouth of the river Honddu; English from Brycheiniog, the kingdom of Brychan", "aber afon Honddu; daw Brecon o Frycheiniog, teyrnas Brychan",
     "Brecon stands in the old kingdom of Brycheiniog, named after King Brychan. Bannau Brycheiniog takes its name from the kingdom. Its cathedral was a Norman priory.",
     "Saif Aberhonddu yn hen deyrnas Brycheiniog, a enwyd ar ôl y Brenin Brychan. Mae Bannau Brycheiniog yn cymryd eu henw o’r deyrnas. Priordy Normanaidd oedd ei heglwys gadeiriol.", ["kings-brycheiniog.html", "person-brychan.html", "person-theophilus-jones.html", "story-brecon-forest-tramroad.html", "story-mid-wales-railway.html"]),
