@@ -175,6 +175,13 @@ PLACE_PHOTOS.update({
  "penarth-fawr": ("Penarth Fawr, near Chwilog, Pwllheli - geograph.org.uk - 172951.jpg", "Penarth Fawr, the medieval hall house of 1476 near Chwilog", "Penarth Fawr, neuadd-dŷ ganoloesol 1476 ger Chwilog", "Stephen Elwyn Roddick, CC BY-SA 2.0"),
 })
 
+# Bryn Cader Faner, Maen Llia and Cerrig Duon from the Cadw and Coflein records (day 10, 9 December 2026), pictures from _research/day10/pictures.json
+PLACE_PHOTOS.update({
+ "bryn-cader-faner-cairn-circle": ("Bryn Cader Faner Round Cairn - geograph.org.uk - 4061509.jpg", "Bryn Cader Faner, the Bronze Age cairn crowned with leaning slabs in the hills above Talsarnau", "Bryn Cader Faner, carnedd Oes yr Efydd â choron o slabiau gogwydd yn y bryniau uwchben Talsarnau", "Arthur C Harris, CC BY-SA 2.0"),
+ "maen-llia-standing-stone": ("Maen Llia Standing Stone - geograph.org.uk - 1454573.jpg", "Maen Llia, the great Bronze Age standing stone on the hills north of Ystradfellte", "Maen Llia, y maen hir mawr o’r Oes Efydd ar y bryniau i’r gogledd o Ystradfellte", "Nick Earl, CC BY-SA 2.0"),
+ "cerrig-duon-stone-circle": ("Cerrig Duon Stone Circle with Maen Mawr Standing Stone - geograph.org.uk - 12968.jpg", "The low ring of Cerrig Duon with the tall stone Maen Mawr beside it, in the upper Tawe valley", "Cylch isel Cerrig Duon a’r maen tal, y Maen Mawr, wrth ei ymyl yng nghwm Tawe uchaf", "Adam Guy, CC BY-SA 2.0"),
+})
+
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
 for _i in range(1, 31):

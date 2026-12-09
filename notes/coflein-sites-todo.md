@@ -102,9 +102,9 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [x] Ty Mawr and Tregwehelydd standing stones (Anglesey): standing stones [Cadw] (/en/places/ty-mawr-standing-stone, 8 Dec)
 - [~] Pen-y-Wyrlod long barrow (Powys): long barrow [Cadw] (8 Dec: no real photo on Commons; Coflein 92191 calls it Penywyrlod Long Cairn, Talgarth; needs a picture first)
 - [ ] Dyffryn (Gwernvale and Ty Isaf) Black Mountains tombs (Powys): chambered tombs
-- [ ] Bryn Cader Faner (Gwynedd): cairn circle
-- [ ] Maen Llia and Maen Madoc (Powys): standing stones
-- [ ] Cerrig Duon (Powys): stone circle
+- [x] Bryn Cader Faner (Gwynedd): cairn circle (/en/places/bryn-cader-faner-cairn-circle, 9 Dec)
+- [x] Maen Llia and Maen Madoc (Powys): standing stones (/en/places/maen-llia-standing-stone, 9 Dec)
+- [x] Cerrig Duon (Powys): stone circle (/en/places/cerrig-duon-stone-circle, 9 Dec)
 - [ ] Llech y Tribedd and Pentre Ifan's neighbours (Llech y Drybedd) (Pembrokeshire): burial chamber
 - [ ] Coetan Arthur, St Davids Head (Pembrokeshire): burial chamber
 - [ ] Gop Cairn, Trelawnyd (Flintshire): great cairn

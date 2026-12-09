@@ -341,6 +341,13 @@ VISIT = {
                                        note=("In the centre of Alexandra Gardens, Cathays Park, near City Hall and the National Museum; the Book of Remembrance is in the Temple of Peace in the same park.", "Yng nghanol Gerddi Alexandra, Parc Cathays, ger Neuadd y Ddinas a’r Amgueddfa Genedlaethol; mae’r Llyfr Cofio yn y Deml Heddwch yn yr un parc.")),
     "penarth-fawr": V("cadw", CADW + "pennarth-fawr", "", "free",
                       note=("1.9 miles south-west of Chwilog off the B4354 (grid reference SH419376); Cadw opens it in the summer months only, so check its page for the season.", "1.9 milltir i’r de-orllewin o Chwilog oddi ar y B4354 (cyfeirnod grid SH419376); dim ond yn ystod misoedd yr haf y mae Cadw yn ei agor, felly gwiriwch ei dudalen am y tymor.")),
+    # day 10 (9 December 2026), from the Cadw scheduled-monument records in _research/day10/
+    "bryn-cader-faner-cairn-circle": V("land", "", "", "open",
+                                       note=("On open moorland in the hills east of Talsarnau, reached only on foot (grid reference SH648353); a scheduled monument but not in Cadw’s care, so take a map, and never climb on or move the leaning stones.", "Ar rostir agored yn y bryniau i’r dwyrain o Dalsarnau, ar droed yn unig (cyfeirnod grid SH648353); heneb gofrestredig ond nid yng ngofal Cadw, felly ewch â map, a pheidiwch byth â dringo ar y meini gogwydd na’u symud.")),
+    "maen-llia-standing-stone": V("land", "", "", "open",
+                                  note=("On the open hill north of Ystradfellte (grid reference SN924191); Maen Madoc stands about two miles south beside the line of Sarn Helen (SN918157). Both are scheduled monuments: please don’t climb them or add to the old marks.", "Ar y bryn agored i’r gogledd o Ystradfellte (cyfeirnod grid SN924191); saif Maen Madog tua dwy filltir i’r de wrth linell Sarn Helen (SN918157). Mae’r ddau’n henebion cofrestredig: peidiwch â’u dringo nac ychwanegu at yr hen farciau.")),
+    "cerrig-duon-stone-circle": V("land", "", "", "open",
+                                  note=("On open moorland in the upper Tawe valley, 380 metres up (grid reference SN851206); look for the tall stone, Maen Mawr, with the low ring just south of it. A scheduled monument: please leave every stone as you find it.", "Ar rostir agored yng nghwm Tawe uchaf, 380 metr i fyny (cyfeirnod grid SN851206); chwiliwch am y maen tal, y Maen Mawr, a’r cylch isel ychydig i’r de ohono. Heneb gofrestredig: gadewch bob maen fel y cawsoch ef.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

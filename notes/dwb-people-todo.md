@@ -93,14 +93,14 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [x] Arthur Machen (1863–1947): writer (/en/people/arthur-machen, 8 Dec)
 - [x] Caradoc Evans (1878–1945): writer (/en/people/caradoc-evans, 8 Dec)
 - [x] Edward Thomas (1878–1917): poet (/en/people/edward-thomas, 8 Dec)
-- [ ] W. J. Gruffydd (1881–1954): poet, scholar, editor
-- [ ] Elfed (H. Elvet Lewis) (1860–1953): poet and hymn writer
+- [x] W. J. Gruffydd (1881–1954): poet, scholar, editor (/en/people/w-j-gruffydd, 9 Dec)
+- [x] Elfed (H. Elvet Lewis) (1860–1953): poet and hymn writer (/en/people/elfed, 9 Dec)
 - [x] Jim Driscoll (1880–1925): boxer → https://historyofwales.cymru/en/people/jim-driscoll (another thread)
-- [ ] Gwyn Nicholls (1874–1939): rugby captain, 1905 victory
+- [x] Gwyn Nicholls (1874–1939): rugby captain, 1905 victory (/en/people/gwyn-nicholls, 9 Dec)
 - [ ] Thomas Jones CH (1870–1955): civil servant, founder of Coleg Harlech
-- [ ] Clement Davies (1884–1962): Liberal leader
-- [ ] Arthur Horner (1894–1968): miners' leader
-- [ ] Huw T. Edwards (1892–1970): trade-union leader
+- [x] Clement Davies (1884–1962): Liberal leader (/en/people/clement-davies, 9 Dec)
+- [~] Arthur Horner (1894–1968): miners' leader (no Dictionary article of his own, 9 Dec)
+- [x] Huw T. Edwards (1892–1970): trade-union leader (/en/people/huw-t-edwards, 9 Dec)
 - [ ] G. J. Williams (1892–1963): scholar
 - [ ] Sir Thomas Parry (1904–1985): scholar
 - [ ] R. T. Jenkins (1881–1969): historian, editor of the Dictionary
@@ -386,3 +386,4 @@ Already offered to Ifan in other threads (skip unless he says yes there): Thomas
 - [ ] Jimmy Michael (1877–1904): cyclist
 - [ ] Cliff Jones (1914–1990): rugby player
 - [ ] Dai Astley (1909–1989): footballer
+- [x] James Cowles Prichard (1786–1848): physician, Eastern Origin (1831), Cymraeg and Sanskrit; added on Ifan's word 8 Dec (/en/people/james-cowles-prichard, 9 Dec)
