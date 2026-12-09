@@ -1,0 +1,15 @@
+https://coflein.gov.uk/en/sites/95
+
+NPRN: 95
+Title: Cerrig Duon Ritual Complex (consists of the stone circle NPRN 412996, Maen Mawr standing stone NPRN 412997 and the stone avenue NPRN 412999)
+
+----
+https://coflein.gov.uk/en/sites/412996
+NPRN: 412996 (Cerrig Duon stone circle)
+
+----
+https://coflein.gov.uk/en/sites/412997
+NPRN: 412997
+Title: Maen Mawr, Standing Stone;Stone Alignment
+
+MISSING: Coflein showed a Cloudflare bot check ("Performing security verification") on 9 Dec 2026, so the record text could not be saved. URL and NPRN only; title taken from search results.
