@@ -1407,3 +1407,16 @@ T31 = {"person-taliesin.html": "Taliesin, Chief of Bards: The Sixth-Century Poet
        "mabinogi-taliesin.html": "Hanes Taliesin: Gwion Bach, Ceridwen and the Cauldron",
        "library-mabinogion-taliesin.html": "Hanes Taliesin in Full: The Welsh Text Beside the English"}
 T.update(T31)
+
+# 9 Dec morning: visited pages still showing a plain "· History of Wales" title
+T32 = {"legend-llynyfan.html": "The Lady of Llyn y Fan Fach: The Lake Maiden of Myddfai",
+       "text-armes-prydein-fawr.html": "Armes Prydein: The Great Prophecy in the Book of Taliesin",
+       "place-aberdulais-tin-works.html": "Aberdulais Tin Works and Falls: Copper 1584, Tinplate from 1830",
+       "text-ymddiddan-myrddin-thaliesin.html": "The Dialogue of Myrddin and Taliesin: Black Book of Carmarthen",
+       "person-freddie-welsh.html": "Freddie Welsh: Pontypridd’s World Lightweight Champion, 1914",
+       "place-dinasemrys.html": "Dinas Emrys: Gwrtheyrn’s Tower and the Red Dragon, Beddgelert",
+       "place-bangor-normal-college.html": "Bangor Normal College, 1858: Training the Teachers of Wales",
+       "place-ybere.html": "Castell y Bere: Llywelyn the Great’s Castle Beneath Cader Idris",
+       "story-empress-helen-true-cross.html": "Empress Helen and the True Cross: Helen of the Britons in Wales",
+       "town-brynamman.html": "Brynamman (Brynaman): Amman Valley History and Name"}
+T.update(T32)
