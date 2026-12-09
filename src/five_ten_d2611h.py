@@ -154,13 +154,12 @@ _c("td2611h-quarries", ("University of Southampton, 2019", "Prifysgol Southampto
     "five, and Craig Rhos-y-felin in the valley below gave one kind of rhyolite (identified by Richard Bevins of National "
     "Museum Wales and Rob Ixer); charcoal at both dates to about 3000 BC; man-made platforms with a drop of about a metre, a "
     "loading bay and hollowed track at Rhos-y-felin; hammer stones and stone wedges; the natural pillars were freed by opening "
-    "the joints with wedges, lowered onto the platform and onto wooden sledges; Carn Goedog is almost 180 miles from "
-    "Stonehenge; the stones could have gone overland; moved by people, not ice.",
+    "the joints with wedges, lowered onto the platform and onto wooden sledges; the stones could have gone overland; moved by people, not ice.",
     "Daeth 42 o’r cerrig gleision llai o’r Preseli; rhoddodd Carn Goedog, prif ffynhonnell y dolerit brych, o leiaf bump, a "
     "Chraig Rhos-y-felin yn y cwm islaw un math o ryolit (adnabuwyd gan Richard Bevins o Amgueddfa Cymru a Rob Ixer); mae "
     "siarcol yn y ddau le o tua 3000 CC; llwyfannau o waith dyn â chwymp o ryw fetr, bae llwytho a llwybr pant yn Rhos-y-felin; "
     "cerrig morthwyl a lletemau carreg; rhyddhawyd y pileri naturiol drwy agor yr uniadau â lletemau, a’u gostwng i’r llwyfan "
-    "ac ar slediau pren; mae Carn Goedog bron 180 milltir o Gôr y Cewri; gallai’r cerrig fod wedi teithio dros y tir; pobl, "
+    "ac ar slediau pren; gallai’r cerrig fod wedi teithio dros y tir; pobl, "
     "nid iâ, a’u symudodd."),
    "https://www.southampton.ac.uk/news/2019/03/stonehenge-bluestones.page")
 

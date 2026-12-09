@@ -336,7 +336,7 @@ CITES["t3a-lewis-rhuddlan"] = dict(short=("Lewis, 1849", "Lewis, 1849"), t="Rhud
     url="https://www.british-history.ac.uk/report.aspx?compid=47882", lang="en")
 ADD["town-rhuddlan"] = dict(
     en=["## Morfa Rhuddlan, the air",
-        "Samuel Lewis records that the old Welsh air ‘Morfa Rhuddlan’, loved for the plaintive sweetness of its melody, was made in memory of the battle on the marsh in 795, in which Caradog, king of Gwynedd, fell with many of his leading men.[[cite:t3a-lewis-rhuddlan]]",
+        "Samuel Lewis records that the old Welsh air ‘Morfa Rhuddlan’, loved for the plaintive sweetness of its melody, was made in memory of the battle on the marsh in 796, in which Caradog, king of Gwynedd, fell with many of his leading men.[[cite:t3a-lewis-rhuddlan]]",
         "## A royal seat",
         "In 1015 Llywelyn ap Seisyll, king of Gwynedd, built a fortress and a palace at Rhuddlan and made it his chief home, and it remained the home of his son, the great Gruffudd ap Llywelyn.[[cite:t3a-lewis-rhuddlan]]",
         "## Won back again and again",
@@ -344,7 +344,7 @@ ADD["town-rhuddlan"] = dict(
         "## The cathedral that might have been",
         "Anian, once prior of the monastery at Rhuddlan, became bishop of St Asaph in 1268. When his cathedral had been badly damaged in the wars, he asked Edward I to move the bishop’s seat to Rhuddlan, under the shelter of the castle, and the king offered land and a thousand marks to build a new cathedral here. The pope never gave his consent, and the cathedral was rebuilt on its old site at St Asaph.[[cite:t3a-lewis-rhuddlan]]"],
     cy=["## Morfa Rhuddlan, yr alaw",
-        "Mae Samuel Lewis yn cofnodi i’r hen alaw Gymreig ‘Morfa Rhuddlan’, a gerir am felyster lleddf ei melodi, gael ei chyfansoddi er cof am y frwydr ar y morfa yn 795, lle syrthiodd Caradog, brenin Gwynedd, gyda llawer o’i brif wŷr.[[cite:t3a-lewis-rhuddlan]]",
+        "Mae Samuel Lewis yn cofnodi i’r hen alaw Gymreig ‘Morfa Rhuddlan’, a gerir am felyster lleddf ei melodi, gael ei chyfansoddi er cof am y frwydr ar y morfa yn 796, lle syrthiodd Caradog, brenin Gwynedd, gyda llawer o’i brif wŷr.[[cite:t3a-lewis-rhuddlan]]",
         "## Llys brenhinol",
         "Yn 1015 cododd Llywelyn ap Seisyll, brenin Gwynedd, gaer a llys yn Rhuddlan a’i wneud yn brif gartref iddo, a pharhaodd yn gartref i’w fab, y mawr Ruffudd ap Llywelyn.[[cite:t3a-lewis-rhuddlan]]",
         "## Ei ennill yn ôl dro ar ôl tro",
