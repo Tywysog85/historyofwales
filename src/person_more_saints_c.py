@@ -117,7 +117,7 @@ CITES["pxk-myn-tl"] = wp("Traprain Law", "Traprain_Law",
     "Tua 220 m o uchder; ar ei mwyaf yn fryngaer o tua 16 ha (40 erw); credir yn gyffredinol mai yma oedd prif anheddiad y Votadini, y llwyth a ddaeth yn ddiweddarach yn deyrnas Gododdin, ac efallai mai Traprain Law oedd ei phrifddinas cyn Din Eidyn; mae Trysor Traprain Law, a gafwyd yn 1919 gan Alexander Ormiston Curle, yn dros 24 kg o arian o oes y Rhufeiniaid, ‘y celc mwyaf o arian Rhufeinig o unrhyw le y tu allan i’r Ymerodraeth Rufeinig’, llestri bwrdd yn bennaf gyda rhai eitemau Cristnogol cynnar, a ddyddir gan ddarnau arian i’r 5ed ganrif.")
 ADD["mynyddog-mwynfawr"] = dict(en=[
     "## His name",
-    "In the Welsh of the poem his name is written Mynydawc Mwynvawr. The Gododdin sings of gosgord mynydawc, the war band of Mynyddog, whose lives were the price of their feast of mead, after a year over mead and great their purpose.[[cite:g29-mj-gododdin-w,g38-gododdin-w]]",
+    "In the Cymraeg of the poem his name is written Mynydawc Mwynvawr. The Gododdin sings of gosgord mynydawc, the war band of Mynyddog, whose lives were the price of their feast of mead, after a year over mead and great their purpose.[[cite:g29-mj-gododdin-w,g38-gododdin-w]]",
     "## Traprain Law",
     "On the hillfort of Traprain Law in East Lothian, beyond the edge of the Roman Empire, a great treasure was buried in the early fifth century: over 23 kilograms of hacksilver, the biggest hoard of chopped-up Roman silver found anywhere in the Roman world.[[cite:fin3-nms-traprain]]",
 ], cy=[
