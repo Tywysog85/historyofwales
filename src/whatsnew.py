@@ -13,6 +13,14 @@ NEWS = [
      "Three new saint pages in English and Cymraeg: Cynfyw son of Gwynllyw, patron of Llangeview; Ciwg of Llangiwg above the Tawe; and one page for Gweirydd of Caerau, Isan of the two Llanishens and Aryan of St Arvans.",
      "Tair tudalen sant newydd yn Saesneg a Chymraeg: Cynfyw fab Gwynllyw, nawddsant Llangyfiw; Ciwg Llangiwg uwchben y Tawe; ac un dudalen i Weirydd Caerau, Isan y ddwy Lanisien ac Aryan Sain Arfan.",
      "person-saints-of-cardiff-and-gwent.html"),
+    ("2026-12-09", "Thirteen More Castles, from Hen Domen to Gaer Penrhôs", "Tri ar Ddeg o Gestyll Eraill, o’r Hen Domen i Gaer Penrhôs",
+     "Five-minute reads in English and Cymraeg: Hen Domen, the first castle at Montgomery; Domen Castell at Welshpool and Domen Fawr at Tafolwern in Cyfeiliog; Gaer Penrhôs and Lampeter in Ceredigion; the mound at Erddig on Wat’s Dyke; Hay Tump, Dixton, Halkyn, Hendy, Llandough, East Orchard and Green Castle.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: yr Hen Domen, y castell cyntaf yn Nhrefaldwyn; Domen Castell yn y Trallwng a Domen Fawr yn Nhafolwern yng Nghyfeiliog; Gaer Penrhôs a Llanbedr Pont Steffan yng Ngheredigion; y domen yn Erddig ar Glawdd Wat; Tomen y Gelli, Llandidiwg, Helygain, yr Hendy, Llandochau, East Orchard a Chastell Moel.",
+     "place-hen-domen.html"),
+    ("2026-12-09", "Nansi Richards, Telynores Maldwyn", "Nansi Richards, Telynores Maldwyn",
+     "The life of Nansi Richards, Telynores Maldwyn: the farmer’s daughter from Pen-y-bont-fawr who learned the triple harp from a Llangynog harp-maker and the Romani harpers, won the Eisteddfod three years running, played in America and founded Côr Telyn Eryri. Also new in the Library, in full: J. C. Prichard’s The Eastern Origin of the Celtic Nations (1831) and John Rhŷs’s Lectures on Welsh Philology (1877).",
+     "Bywyd Nansi Richards, Telynores Maldwyn: y ferch fferm o Ben-y-bont-fawr a ddysgodd y delyn deires gan wneuthurwr telynau o Langynog a’r telynorion Romani, a enillodd yn yr Eisteddfod dair blynedd yn olynol, a ganodd yn America ac a sefydlodd Gôr Telyn Eryri. Hefyd yn newydd yn y Llyfrgell, yn gyfan: The Eastern Origin of the Celtic Nations gan J. C. Prichard (1831) a Lectures on Welsh Philology gan John Rhŷs (1877).",
+     "story-nansi-richards.html"),
     ("2026-12-09", "Six more saints of Wales told in full", "Chwe sant arall wedi’u hadrodd yn llawn",
      "Six saint pages grown in English and Cymraeg: Edeyrn of Llanedeyrn and Cadog’s college, Ffili of Caerphilly, Llorcan Wyddel of Llanllugan, Einion Frenin of Llanengan, Gwyn of the Five Saints of Caeo, and Trillo of the little chapel at Llandrillo-yn-Rhos.",
      "Chwe thudalen sant wedi tyfu yn Saesneg a Chymraeg: Edeyrn Llanedern a choleg Cadog, Ffili Caerffili, Llorcan Wyddel Llanllugan, Einion Frenin Llanengan, Gwyn o Bump Sant Caeo, a Trillo’r capel bach yn Llandrillo-yn-Rhos.",
@@ -2580,6 +2588,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
     "person-saints-of-cardiff-and-gwent.html": ['people/cynfyw', 'people/ciwg', 'people/saints-of-cardiff-and-gwent'],
+    "2026-12-09|place-hen-domen.html": ['places/dixton-motte', 'places/domen-castell-welshpool', 'places/domen-fawr-tafolwern', 'places/east-orchard-castle', 'places/erddig-castle', 'places/gaer-penrhos', 'places/green-castle-llangain', 'places/halkyn-castle', 'places/hay-tump', 'places/hen-domen', 'places/hendy-castle', 'places/lampeter-castle', 'places/llandough-castle'],
     "person-trillo.html": ['people/edeyrn', 'people/ffili', 'people/llorcan-wyddel', 'people/einion-frenin', 'people/gwyn-sant', 'people/trillo'],
     "story-newport-ship.html": ['long-reads/newport-ship', 'long-reads/langstone-hoard', 'long-reads/chariot-burial', 'long-reads/caerau-hillfort'],
     "place-coleg-cymraeg-cenedlaethol.html": ['places/university-of-south-wales', 'places/cardiff-metropolitan-university', 'places/wrexham-university',

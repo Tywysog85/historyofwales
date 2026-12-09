@@ -179,7 +179,8 @@ add("Q39006486", "welsh", "Owain Glyndŵr", "Owain Glyndŵr", "14th century",
     ["person-owain-glyndwr.html"])
 add("Q13131955", "welsh", "Probably Cadwgan ap Bleddyn, king of Powys", "Cadwgan ap Bleddyn, brenin Powys, yn ôl pob tebyg", "c. 1111",
     "Brut y Tywysogion says Cadwgan was building a castle at Welshpool in 1111. This motte in the town is thought to be it.",
-    "Dywed Brut y Tywysogion fod Cadwgan yn codi castell yn y Trallwng yn 1111. Credir mai’r mwnt hwn yn y dref yw hwnnw.")
+    "Dywed Brut y Tywysogion fod Cadwgan yn codi castell yn y Trallwng yn 1111. Credir mai’r mwnt hwn yn y dref yw hwnnw.",
+    ["place-domen-castell-welshpool.html"])
 add("Q13126890", "welsh", "Madog ap Maredudd, king of Powys", "Madog ap Maredudd, brenin Powys", "1156",
     "Brut y Tywysogion records Madog building a castle in Caereinion in 1156.",
     "Mae Brut y Tywysogion yn cofnodi Madog yn codi castell yng Nghaereinion yn 1156.")
@@ -482,7 +483,7 @@ add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
     "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
     ["place-cefnllys-castle.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q5712905", "norman", "Roger de Montgomery", "Roger de Montgomery", "c. 1070",
-    "The timber castle that came before Montgomery, one of the most studied mottes in Britain.", "Y castell pren a ddaeth cyn Trefaldwyn, un o’r mwntiau a astudiwyd fwyaf ym Mhrydain.")
+    "The timber castle that came before Montgomery, one of the most studied mottes in Britain.", "Y castell pren a ddaeth cyn Trefaldwyn, un o’r mwntiau a astudiwyd fwyaf ym Mhrydain.", ["place-hen-domen.html"])
 add("Q24661848", "norman", "The de Braose lords", "Arglwyddi de Braose", "12th century",
     "Owain Glyndŵr took it in 1401.", "Cipiodd Owain Glyndŵr ef yn 1401.", ["person-owain-glyndwr.html"])
 add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
@@ -674,6 +675,30 @@ add("Q5278057", "welsh", "Burned in 1136; rebuilt by Gruffudd ap Rhys, completed
     "A castle on a ridge above the Arth, burned by Owain and Cadwaladr in 1136 and held by the sons of the Lord Rhys.",
     "Castell ar grib uwchben afon Arth, a losgwyd gan Owain a Chadwaladr yn 1136 ac a ddaliwyd gan feibion yr Arglwydd Rhys.",
     ["place-dinerth-castle.html"])
+add("Q20593527", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "late 11th or early 12th century",
+    "A low moated castle mound in the Wye meadows at Dixton, just north-east of Monmouth, with pottery of about 1100.",
+    "Twmpath castell isel â ffos yn nolydd Gwy yn Llandidiwg, ychydig i’r gogledd-ddwyrain o Drefynwy, gyda chrochenwaith o tua 1100.",
+    ["place-dixton-motte.html"])
+add("Q20599709", "welsh", "The princes of Powys; Owain Cyfeiliog", "Tywysogion Powys; Owain Cyfeiliog", "by 1149",
+    "The great mound of Tafolwern, chief castle of Cyfeiliog, given to Owain Cyfeiliog in 1149.",
+    "Twmpath mawr Tafolwern, prif gastell Cyfeiliog, a roddwyd i Owain Cyfeiliog yn 1149.",
+    ["place-domen-fawr-tafolwern.html"])
+add("Q24636887", "later", "The Berkerolles family, then the Stradlings", "Teulu Berkerolles, yna’r Stradlingiaid", "14th century",
+    "The ruined manor house of the Berkerolles and the Stradlings on a low cliff above the Thaw near St Athan.",
+    "Plasty adfeiliedig teuluoedd Berkerolles a Stradling ar glogwyn isel uwchben afon Ddawan ger Sain Tathan.",
+    ["place-east-orchard-castle.html"])
+add("Q20593905", "norman", "Hugh of Avranches, earl of Chester (Cadw’s view)", "Hugh d’Avranches, iarll Caer (barn Cadw)", "late 11th century; named 1161",
+    "A great motte and bailey above the Clywedog in Erddig Park, using Wat’s Dyke on its west side.",
+    "Mwnt a beili mawr uwchben Clywedog ym Mharc Erddig, gyda Chlawdd Wat ar ei ochr orllewinol.",
+    ["place-erddig-castle.html", "place-erddig.html"])
+add("Q5516655", "welsh", "Cadwaladr ap Gruffudd", "Cadwaladr ap Gruffudd", "1149",
+    "A ringwork castle built by Cadwaladr ap Gruffudd inside an Iron Age hillfort above Llanrhystud.",
+    "Castell cylchwaith a gododd Cadwaladr ap Gruffudd y tu mewn i fryngaer o Oes yr Haearn uwchben Llanrhystud.",
+    ["place-gaer-penrhos.html"])
+add("Q5049672", "later", "The Rede family", "Teulu Rede", "15th–17th century",
+    "The ruined house of the Rede family above the Tywi at Llangain, with the old motte of Maenor Gain to the south.",
+    "Adfail tŷ teulu Rede uwchben Tywi yn Llan-gain, gyda hen fwnt Maenor Gain i’r de.",
+    ["place-green-castle-llangain.html"])
 
 
 # Photos from Wikimedia Commons: Wikidata id -> (file name, photographer or source, licence)
