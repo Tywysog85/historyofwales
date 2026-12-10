@@ -1420,3 +1420,36 @@ T32 = {"legend-llynyfan.html": "The Lady of Llyn y Fan Fach: The Lake Maiden of 
        "story-empress-helen-true-cross.html": "Empress Helen and the True Cross: Helen of the Britons in Wales",
        "town-brynamman.html": "Brynamman (Brynaman): Amman Valley History and Name"}
 T.update(T32)
+
+# 9 Dec night (Bing + GoatCounter visited pages): titles say what each page is, in the words people search
+T33 = {"person-roald-dahl.html": "Roald Dahl, Born in Llandaff: His Cardiff Childhood",
+       "person-gwenwynwyn.html": "Gwenwynwyn ab Owain Cyfeiliog: Prince of Powys Wenwynwyn",
+       "person-alfred-russel-wallace.html": "Alfred Russel Wallace of Usk: Discoverer of Natural Selection",
+       "town-narberth.html": "Narberth (Arberth), Pembrokeshire: History and the Court of Pwyll",
+       "place-dolforwyn.html": "Dolforwyn Castle: Llywelyn ap Gruffudd’s Castle, Siege of 1277",
+       "symbols.html": "Welsh Symbols: The Red Dragon, Leek, Daffodil, Harp and More",
+       "place-hen-domen.html": "Hen Domen, Montgomery: The Timber Castle by Rhyd Chwima",
+       "place-maen-llia-standing-stone.html": "Maen Llia: Bronze Age Standing Stone above Ystradfellte",
+       "place-gors-fawr-stone-circle.html": "Gors Fawr Stone Circle, Mynachlog-ddu: Preseli Bluestones",
+       "place-cerrig-duon-stone-circle.html": "Cerrig Duon Stone Circle and Maen Mawr, Upper Tawe Valley",
+       "place-bryn-cader-faner-cairn-circle.html": "Bryn Cader Faner: The Bronze Age Crown Cairn near Talsarnau",
+       "place-east-orchard-castle.html": "East Orchard Castle, St Athan: Manor of the Berkerolles",
+       "place-deganwy.html": "Deganwy: Maelgwn Gwynedd’s Court above the Conwy",
+       "place-garthcelyn.html": "Garth Celyn, Abergwyngregyn: Court of the Princes of Gwynedd",
+       "battle-arfderydd.html": "Battle of Arfderydd, 573: The Fall of King Gwenddolau",
+       "battle-craig-y-dorth.html": "Battle of Craig y Dorth, 1404: Glyndŵr’s Victory near Monmouth",
+       "person-hywel-dda.html": "Hywel Dda (Hywel the Good) and the Laws of Wales",
+       "person-llywelyn-fawr.html": "Llywelyn Fawr (Llywelyn the Great): Prince of Gwynedd",
+       "person-dafydd-ap-gruffudd.html": "Dafydd ap Gruffudd: The Last Independent Prince of Wales",
+       "event-gwenllian-and-the-great-revolt.html": "Gwenllian at Kidwelly and the Great Revolt of 1136",
+       "event-wales-beat-the-all-blacks.html": "Wales 3–0 All Blacks, 1905: The Match at Cardiff Arms Park",
+       "story-welsh-surnames.html": "Welsh Surnames: Where Jones, Davies and the ap Names Come From",
+       "person-teilo.html": "Saint Teilo: Founder of Llandeilo Fawr, Friend of Dewi Sant",
+       "town-llanelli.html": "Llanelli: History and Name of Tinopolis",
+       "town-penarth.html": "Penarth: History and Name of the Victorian Dock Town",
+       "town-wrexham.html": "Wrexham (Wrecsam): History and Name of North Wales’s City",
+       "town-ammanford.html": "Ammanford (Rhydaman): History and Name of the Mining Town",
+       "town-aberaeron.html": "Aberaeron: History and Name of the Georgian Harbour Town",
+       "town-whitland.html": "Whitland (Hendy-gwyn): Hywel Dda’s Town of the Laws",
+       "town-crickhowell.html": "Crickhowell (Crucywel): History and Name, Crug Hywel"}
+T.update(T33)
