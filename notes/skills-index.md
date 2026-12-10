@@ -637,3 +637,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - Mari Lwyd journal check (archive.org djvu), daily people batch gotchas, home page speed (Lighthouse, CPU profile), daily In Brief pick, old local books via Welsh Newspapers, small village facts (Cwmgwili, Geograph text search, postcodes.io), no-feelings sweep, Cloudflare AI agents (Content Signals, index.md), capital-letter addresses, evening stats sweep, philology books into the Library: lines 3385–3395
 - SKILLS.md short forms of 7–8 Dec (In Brief, AI citing, fact-checks, build checks, pictures, sources, pages and UI), as they stood: lines 3399–3424
+
+**New skills as of 10 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- What counts as 10 minutes (2,185 words), one page's translation note (welshtexts PAGES, proper_ CITES, NLS scans), visited-page check without a build, full build ~25 min (background): lines 3427–3431
