@@ -49,7 +49,7 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
     figs = {}
     for n, q in enumerate(p["poems"], 1):
         fig = f"pp-{_id}-{n}"
-        kw = {} if q.get("old") else {"key": _MINE}
+        kw = {"key": q["key"]} if q.get("key") else ({} if q.get("old") else {"key": _MINE})
         FIGS[fig] = full((q["en"], q["cy"]), q["welsh"], q["english"], q["where"], q.get("url", ""), **kw)
         figs[f"!!POEM{n}"] = f"!! {fig}"
     for g in ("guideEn", "guideCy"):

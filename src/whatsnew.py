@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-10", "Guto’r Glyn’s Poems in Full", "Cerddi Guto’r Glyn yn Gyfan",
+     "Eighteen whole poems of Guto’r Glyn, soldier and poet of the 1400s, in Cymraeg with the English translation of the Guto’r Glyn edition, by kind agreement of the Centre at Aberystwyth: his captains and the Herberts of Raglan, Oswestry and Powys, and his last years at Valle Crucis.",
+     "Deunaw o gerddi cyfan gan Guto’r Glyn, milwr a bardd y 1400au, yn Gymraeg gyda chyfieithiad Saesneg golygiad Guto’r Glyn, trwy garedigrwydd y Ganolfan yn Aberystwyth: ei gapteiniaid a Herbertiaid Rhaglan, Croesoswallt a Phowys, a’i flynyddoedd olaf yng Nglyn-y-groes.",
+     "text-guto-r-glyn-valle-crucis.html"),
     ("2026-12-09", "Six New Lives and Three Stones of the Uplands", "Chwe Bywyd Newydd a Thair Heneb yn yr Ucheldir",
      "James Cowles Prichard, who showed in 1831 that Cymraeg is kin to Sanskrit; the poet and editor W. J. Gruffydd; the hymn-writer and Archdruid Elfed; Gwyn Nicholls, captain of the Wales team that beat the All Blacks in 1905; the Liberal leader Clement Davies; and Huw T. Edwards, with Bryn Cader Faner, Maen Llia and Cerrig Duon.",
      "James Cowles Prichard, a ddangosodd yn 1831 fod y Gymraeg yn perthyn i'r Sansgrit; y bardd a'r golygydd W. J. Gruffydd; yr emynydd a'r Archdderwydd Elfed; Gwyn Nicholls, capten y tîm Cymreig a gurodd y Crysau Duon yn 1905; arweinydd y Rhyddfrydwyr Clement Davies; a Huw T. Edwards, gyda Bryn Cader Faner, Maen Llia a Cherrig Duon.",
