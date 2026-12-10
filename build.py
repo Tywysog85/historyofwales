@@ -3829,6 +3829,11 @@ def texts_page():
 WT_FULL_TOP = []   # old-text pages with a "Read it in full" button at the top (counted for the report)
 
 
+_NUM_EN = {2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+_NUM_CY_CERDD = {2: "y ddwy gerdd", 3: "y tair cerdd", 4: "y pedair cerdd", 5: "y pum cerdd", 6: "y chwe cherdd", 7: "y saith cerdd", 8: "yr wyth cerdd",
+                 9: "y naw cerdd", 10: "y deg cerdd", 11: "yr un gerdd ar ddeg", 12: "y deuddeg cerdd"}
+
+
 def text_page(i):
     """One old Welsh text that had no page (src/welshtexts_a.py, _b.py, _c.py): its story, its words, its people."""
     t = WT.TEXTS[i]
@@ -3855,6 +3860,10 @@ def text_page(i):
         p_en = p_en.replace('<figure class="pb pf">', '<figure class="pb pf" id="in-full">', 1)
         p_cy = p_cy.replace('<figure class="pb pf">', '<figure class="pb pf" id="yn-llawn">', 1)
         lab = ("Read the poem in full", "Darllen y gerdd yn llawn") if is_poem else ("Read it in full", "Darllen y testun yn llawn")
+        n_poems = p_en.count('<figure class="pb pf"')   # a page with several whole poems says how many (outside recheck, 10 Dec 2026)
+        if is_poem and n_poems > 1:
+            lab = (f"Read the {_NUM_EN.get(n_poems, str(n_poems))} poems in full",
+                   f"Darllen {_NUM_CY_CERDD.get(n_poems, 'y cerddi')} yn llawn")
         full_top = (f'<a class="btn solid l-en" lang="en" href="#in-full">{e(lab[0])} ↓</a>'
                     f'<a class="btn solid l-cy" lang="cy" href="#yn-llawn">{e(lab[1])} ↓</a>')
     ref = LIB.full_ref(f'text-{t["id"]}.html')   # the text printed in full in the library (src/library.py)

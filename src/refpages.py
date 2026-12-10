@@ -840,7 +840,7 @@ def sites_page(have):
                    dc=ST.PERIOD_CY, order=list(range(len(ST.CATS) - 1, -1, -1)), hi0=False, hp="site-", aria="Map of Wales with its historic sites",
                    rec="http://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang={lang}&id={q}",
                    t=dict(rec=["Cadw’s full record", "Cofnod llawn Cadw"],
-                          access=["The big dots are sites cared for by Cadw and open to visit. Most other monuments are on private land: please check access first.", "Safleoedd yng ngofal Cadw ac ar agor i ymwelwyr yw’r dotiau mawr. Mae’r rhan fwyaf o henebion eraill ar dir preifat: gwiriwch fynediad yn gyntaf."],
+                          access=["The big dots are sites cared for by Cadw. Check each site’s card for current visitor access. Most other monuments are on private land: please check access first.", "Safleoedd yng ngofal Cadw yw’r dotiau mawr. Gwiriwch gerdyn pob safle am y mynediad i ymwelwyr ar hyn o bryd. Mae’r rhan fwyaf o henebion eraill ar dir preifat: gwiriwch fynediad yn gyntaf."],
                           none=["No site by that name", "Dim safle o’r enw hwnnw"], near=["The ten historic sites nearest to you", "Y deg safle hanesyddol agosaf atoch"],
                           far=["You look to be a long way from Wales. Here are the nearest sites all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r safleoedd agosaf er hynny."]))
     n_all, n_visit = len(rows), sum(r["visit"] for r in rows)
@@ -866,7 +866,7 @@ def sites_page(have):
               f'<p class="cm-hint" id="cm-hint">{bi("Drag to move, pinch or scroll to zoom, tap a dot", "Llusgwch i symud, pinsiwch neu sgroliwch i chwyddo, tapiwch ddot")}</p></div>'
               f'<div class="cm-side"><div id="cm-card" class="cm-card" aria-live="polite" tabindex="0">'
               f'<p class="eyebrow">{bi(f"{n_all:,} historic sites", f"{n_all:,} o safleoedd hanesyddol")}</p>'
-              f'<h2>{bi("Choose a site", "Dewiswch safle")}</h2><p class="muted">{bi(f"Every scheduled monument in Wales: tap a dot, search by name, or find the sites nearest to you. The {n_visit} big dots are the sites Cadw looks after and opens to visitors.", f"Pob heneb gofrestredig yng Nghymru: tapiwch ddot, chwiliwch yn ôl enw, neu dewch o hyd i’r safleoedd agosaf atoch. Y {n_visit} dot mawr yw’r safleoedd y mae Cadw’n gofalu amdanynt ac yn eu hagor i ymwelwyr.")}</p>'
+              f'<h2>{bi("Choose a site", "Dewiswch safle")}</h2><p class="muted">{bi(f"Every scheduled monument in Wales: tap a dot, search by name, or find the sites nearest to you. The {n_visit} big dots are the sites Cadw looks after: check each site’s card for current visitor access.", f"Pob heneb gofrestredig yng Nghymru: tapiwch ddot, chwiliwch yn ôl enw, neu dewch o hyd i’r safleoedd agosaf atoch. Y {n_visit} dot mawr yw’r safleoedd y mae Cadw’n gofalu amdanynt: gwiriwch gerdyn pob safle am y mynediad i ymwelwyr ar hyn o bryd.")}</p>'
               f'<ul class="cm-legend">{legend}</ul></div></div></div>')
     visit = [r for r in rows if r["visit"]]
     lists = ""
@@ -891,7 +891,7 @@ def sites_page(have):
                       "Every protected ancient monument in Wales on one map: cromlechs, standing stones, hillforts, Roman forts, carved stones, abbeys, castles and industry.",
                       "Pob heneb hynafol warchodedig yng Nghymru ar un map: cromlechi, meini hirion, bryngaerau, caerau Rhufeinig, cerrig cerfiedig, abatai, cestyll a diwydiant.", art="dolmen")
             + f'<style>{g["read"]("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}</div></section>'
-            + f'<section class="tight sites-visit" style="padding-bottom:2rem"><div class="wrap"><h2 class="sub-h">{bi("Places you can visit", "Lleoedd y gallwch ymweld â nhw")}</h2><p class="lede">{bi(f"The {n_visit} sites in the care of Cadw, open to visit, area by area.", f"Y {n_visit} o safleoedd yng ngofal Cadw, ar agor i ymwelwyr, fesul ardal.")}</p><div class="cm-lists">{lists}</div>'
+            + f'<section class="tight sites-visit" style="padding-bottom:2rem"><div class="wrap"><h2 class="sub-h">{bi("Places you can visit", "Lleoedd y gallwch ymweld â nhw")}</h2><p class="lede">{bi(f"The {n_visit} sites cared for by Cadw, area by area. Check each site’s card for current visitor access.", f"Y {n_visit} o safleoedd yng ngofal Cadw, fesul ardal. Gwiriwch gerdyn pob safle am y mynediad i ymwelwyr ar hyn o bryd.")}</p><div class="cm-lists">{lists}</div>'
               f'<p style="margin-top:1.4rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="maps.html">{bi("Maps through time", "Mapiau drwy’r oesoedd")} →</a></p>'
               f'<p class="note-box" style="margin-top:2rem">{note}</p></div></section>')
     # the map's 5,000 sites in their own file, kept by the browser between visits, so the page itself is a tenth of the size
