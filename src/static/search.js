@@ -24,7 +24,8 @@
     law: "cyfraith", laws: "cyfraith cyfreithiau", king: "brenin", prince: "tywysog", castle: "castell", battle: "brwydr", chapel: "capel", welsh: "cymraeg cymru wales", wales: "cymru welsh" };
   /* Names people search by that are not in the page's title: that page goes first ("Llewelyn the Last", site searches 29 Nov 2026).
      Keys are the plain words after the old spellings above are put right, with "the" and "of" taken out. */
-  var PIN = { "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
+  var PIN = { "newport shipwreck": "story-newport-ship.html", "newport ship wreck": "story-newport-ship.html", "newport wreck": "story-newport-ship.html", "llongddrylliad casnewydd": "story-newport-ship.html",
+    "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
     "last prince wales": "person-llywelyn-ap-gruffudd.html", "llywelyn ein llyw olaf": "person-llywelyn-ap-gruffudd.html", "ein llyw olaf": "person-llywelyn-ap-gruffudd.html",
     "llyw olaf": "person-llywelyn-ap-gruffudd.html", "tywysog olaf": "person-llywelyn-ap-gruffudd.html", "llywelyn olaf": "person-llywelyn-ap-gruffudd.html",
     "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html",

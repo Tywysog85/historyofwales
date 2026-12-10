@@ -228,7 +228,10 @@ def q_pic(P, rng):
     wrong = same[:8]
     o, a = _opts(rng, pl, wrong, lambda x: [x["en"], x["cy"]])
     pic, cr = P.place_pic[pl["id"]]
-    return dict(k="pic", h=["Which place is this?", "Pa le yw hwn?"], ph=pic, cr=cr, o=o, a=a, x=[pl["dEn"], pl["dCy"]], l=f"place-{pl['id']}.html")
+    q = dict(k="pic", h=["Which place is this?", "Pa le yw hwn?"], ph=pic, cr=cr, o=o, a=a, x=[pl["dEn"], pl["dCy"]], l=f"place-{pl['id']}.html")
+    if pl["id"] in PIC_ALT:
+        q["alt"] = PIC_ALT[pl["id"]]
+    return q
 
 
 def q_clue(P, rng):
@@ -261,6 +264,16 @@ def q_word(P, rng):
                 x=[f"{w[0]} ({w[2]}): {w[3]}. {w[6]}", f"{w[0]}: {w[3]}. {w[7]}"], l=(w[8] if len(w) > 8 else "") or "welsh.html")
 
 
+# events whose timeline title is not itself a dated event get a dated label in "which came first"
+FIRST_LABEL = {"Owain is never taken": ("Henry V authorises pardon talks with Owain Glyndŵr", "Harri V yn awdurdodi trafodaethau pardwn ag Owain Glyndŵr")}
+# a words-only clue for the photograph, for anyone who cannot see it (place id -> [en, cy])
+PIC_ALT = {"treffynnon": ["A late-medieval chapel built over a spring at a Flintshire pilgrimage site.", "Capel o ddiwedd yr Oesoedd Canol wedi’i godi dros ffynnon mewn cyrchfan pererinion yn Sir y Fflint."]}
+
+
+def _fl(e, i):
+    return FIRST_LABEL.get(e[5], (e[5], e[6]))[i]
+
+
 def q_first(P, rng):
     for _ in range(400):
         anchor = rng.choice(P.events)
@@ -281,8 +294,8 @@ def q_first(P, rng):
         first = min(pick, key=lambda e: e[1])
         rng.shuffle(pick)
         order = sorted(pick, key=lambda e: e[1])
-        return dict(k="first", h=["Which of these came first?", "Pa un o’r rhain ddaeth gyntaf?"], o=[[e[5], e[6]] for e in pick], a=pick.index(first),
-                    x=["In order: " + "; ".join(f"{e[5]} ({e[1]})" for e in order) + ".", "Yn eu trefn: " + "; ".join(f"{e[6]} ({e[1]})" for e in order) + "."])
+        return dict(k="first", h=["Which of these came first?", "Pa un o’r rhain ddaeth gyntaf?"], o=[[_fl(e, 0), _fl(e, 1)] for e in pick], a=pick.index(first),
+                    x=["In order: " + "; ".join(f"{_fl(e, 0)} ({e[1]})" for e in order) + ".", "Yn eu trefn: " + "; ".join(f"{_fl(e, 1)} ({e[1]})" for e in order) + "."])
     raise RuntimeError("no events")
 
 
@@ -354,7 +367,7 @@ def ensure(P, today=None):
             elif k == "tale":
                 P.used["tale"].update(t["id"] for t in P.tales if t["link"] == q.get("l"))
             elif k == "first":
-                P.used["first"].update(o[0] for o in q["o"])
+                P.used["first"].update({v[0]: k for k, v in FIRST_LABEL.items()}.get(o[0], o[0]) for o in q["o"])
             elif k == "word":
                 P.used["word"].add(re.search(r"‘(.+?)’", q["h"][0]).group(1))
     asked = {  # the anniversaries already asked about
