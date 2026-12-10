@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **What counts as 10 minutes (10 Dec 2026):** `read_time.minutes()` rounds words/230, so 2,185+ English words already shows "10 min"; use that line, not 2,300, when sorting visited pages for grow runs. Sitemap index `/sitemap.xml` lists the part sitemaps to grep for an address.
 - **One page's translation note (10 Dec 2026):** the "No English translation was printed before 1925" note on the Poets of the Princes pages is shared; change one page with a `PAGES[id]` replace block after the `_WF.EXTRA` loop in `src/welshtexts.py` (like `sycharth`), and put a one-off source in a small `src/proper_<name>.py` CITES file (loaded by `cites._proper()`). NLS scans (deriv.nls.uk PDFs) download with curl; read with `pdftotext -f N -l N`.
 - **Visited-page check without a build (9 Dec 2026):** match GoatCounter/Bing pages to live addresses via the sitemaps, `curl` each page (Python urllib gets 403 from Cloudflare) and count with `read_time.words()`; AI-crawler 404s: test each Cloudflare "paths" CSV row with `curl -w %{http_code}`. Old `/cards/*` and `/<lang>/<section>/photos/*` now forward in `src/static/_redirects`; new search titles go in a `T<n>` batch at the end of `src/seo_gsc.py`.
 - **Full build takes ~25 min (9 Dec 2026):** a cloud shell call stops at 10 min, so run `CARDS=0 python3 build.py` in the background with a 40-min limit and an `exit` line in its log; finish all text edits first, since an edit made mid-build needs a second build.
