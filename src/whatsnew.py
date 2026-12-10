@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-09", "James Mansergh and the Elan Valley Dams", "James Mansergh ac Argaeau Cwm Elan",
+     "James Mansergh’s page has grown: railways through Wales, twenty years of patience before Birmingham’s water scheme, the four dams of the Elan Valley opened in 1904, water carried 73 miles by gravity alone, and Claerwen, the second stage.",
+     "Mae tudalen James Mansergh wedi tyfu: rheilffyrdd drwy Gymru, ugain mlynedd o amynedd cyn cynllun dŵr Birmingham, pedwar argae Cwm Elan a agorwyd yn 1904, dŵr a gariwyd 73 milltir drwy ddisgyrchiant yn unig, a Chlaerwen, yr ail gam.",
+     "person-james-mansergh.html"),
+    ("2026-12-09", "Edmund Tudor: The Line of Ednyfed Fychan", "Edmwnd Tudur: Llinach Ednyfed Fychan",
+     "Edmund Tudor’s page has grown: the line of Ednyfed Fychan, Catherine and Owain Tudor’s secret family, the king’s half-brother sent home to Wales, his death at Carmarthen in 1456, the son of prophecy, Lewys Glyn Cothi, and his tomb at St Davids.",
+     "Mae tudalen Edmwnd Tudur wedi tyfu: llinach Ednyfed Fychan, teulu cudd Catrin ac Owain Tudur, hanner brawd y brenin a anfonwyd adref i Gymru, ei farw yng Nghaerfyrddin yn 1456, mab y darogan, Lewys Glyn Cothi, a’i feddrod yn Nhyddewi.",
+     "person-edmund-tudor.html"),
+    ("2026-12-09", "The Mabinogion in English: Lady Charlotte and Her Helpers", "Y Mabinogion yn Saesneg: Arglwyddes Charlotte a’i Chynorthwywyr",
+     "The Mabinogion in English has grown: the stories before the translation, Lady Charlotte Guest with Tegid and Carnhuanawc, Owain first in print, seven parts from 1838 printed at Llandovery, three volumes in 1849, and how the stories live on.",
+     "Mae’r Mabinogion yn Saesneg wedi tyfu: y storïau cyn y cyfieithiad, Arglwyddes Charlotte Guest gyda Thegid a Charnhuanawc, Owain yn gyntaf mewn print, saith rhan o 1838 a argraffwyd yn Llanymddyfri, tair cyfrol yn 1849, a sut mae’r storïau’n byw.",
+     "event-the-mabinogion-in-english.html"),
+    ("2026-12-09", "Senedd Cymru: From Assembly to Parliament", "Senedd Cymru: O Gynulliad i Senedd",
+     "Senedd Cymru’s page has grown: the parliaments of Wales before the Assembly, the Yes vote of 1997, law-making powers in 2011, the new name in 2020, votes at sixteen, a bigger Senedd of 96 Members, and the election of 2026.",
+     "Mae tudalen Senedd Cymru wedi tyfu: seneddau Cymru cyn y Cynulliad, pleidlais Ie 1997, pwerau deddfu yn 2011, yr enw newydd yn 2020, pleidleisio yn un ar bymtheg, Senedd fwy o 96 Aelod, ac etholiad 2026.",
+     "event-senedd-cymru.html"),
     ("2026-12-10", "Cilmeri: Whose Land Was the Trap Set In?", "Cilmeri: Tir Pwy Oedd y Fagl?",
      "For the anniversary of Llywelyn ap Gruffudd’s fall on 11 December 1282, his long read now follows David Stephenson’s study of the land around Llanganten, where the prince parted from his army: it was held by Welshmen who had fought against him in 1277, ground where the Mortimers’ trap could be sprung.",
      "Ar gyfer pen-blwydd cwymp Llywelyn ap Gruffudd ar 11 Rhagfyr 1282, mae ei ddarlleniad hir bellach yn dilyn astudiaeth David Stephenson o’r tir o gwmpas Llanganten, lle ymadawodd y tywysog â’i fyddin: roedd yn nwylo Cymry a fu’n ymladd yn ei erbyn yn 1277, tir lle gellid cau magl y Mortimeriaid.",
