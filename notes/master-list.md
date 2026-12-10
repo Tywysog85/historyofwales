@@ -37,6 +37,7 @@ Pages:
 - Hen Wlad Fy Nhadau (the anthem), Mark Williams, Iestyn ap Gwrgant: 10 minutes each. King Lucius and the Brut kings: 5 minutes.
 - More little-known stories (Ifan wants more).
 - The classical writers on Britain (Greek and Latin): English beside each, ask Ifan which translation first.
+- NEW TOPICS (Ifan 10 Dec, "All of them starting Monday"): 9 long reads, 3/night 1:33 AM Mon 14 to Wed 16 Dec, brief /mnt/project-files/new-topics/brief.md: [ ] lost railway stations [ ] window tax and old taxes [ ] Tithe War [ ] Scotch Cattle [ ] shipwrecks, wreckers, smugglers [ ] lifeboat rescues [ ] cholera in Wales [ ] wartime Wales at home (POW camps, evacuees) [ ] Roman writers on Wales (Tacitus, Gildas).
 - Famous old poems: the ~20 permitted poems (editions credited) and a check of every poem.
 - Sport bodies and sports people.
 - Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
