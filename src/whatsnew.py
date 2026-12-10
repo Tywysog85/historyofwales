@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-10", "Cilmeri: Whose Land Was the Trap Set In?", "Cilmeri: Tir Pwy Oedd y Fagl?",
+     "For the anniversary of Llywelyn ap Gruffudd’s fall on 11 December 1282, his long read now follows David Stephenson’s study of the land around Llanganten, where the prince parted from his army: it was held by Welshmen who had fought against him in 1277, ground where the Mortimers’ trap could be sprung.",
+     "Ar gyfer pen-blwydd cwymp Llywelyn ap Gruffudd ar 11 Rhagfyr 1282, mae ei ddarlleniad hir bellach yn dilyn astudiaeth David Stephenson o’r tir o gwmpas Llanganten, lle ymadawodd y tywysog â’i fyddin: roedd yn nwylo Cymry a fu’n ymladd yn ei erbyn yn 1277, tir lle gellid cau magl y Mortimeriaid.",
+     "story-llywelyn-and-the-conquest.html"),
     ("2026-12-10", "Shirley Bassey: A Longer Life Story", "Shirley Bassey: Hanes Hirach",
      "Shirley Bassey’s page has grown: Jack Hylton’s discovery, the other side of the record that gave Wales its first number one, Goldfinger across the Atlantic, History Repeating, the opening of the Assembly in 1999 and the longest chart career in history.",
      "Mae tudalen Shirley Bassey wedi tyfu: darganfyddiad Jack Hylton, ochr arall y record a roddodd i Gymru ei rhif un cyntaf, Goldfinger ar draws yr Iwerydd, History Repeating, agor y Cynulliad yn 1999 a’r yrfa siart hwyaf erioed.",
