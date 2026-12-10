@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-10", "Shirley Bassey: A Longer Life Story", "Shirley Bassey: Hanes Hirach",
+     "Shirley Bassey’s page has grown: Jack Hylton’s discovery, the other side of the record that gave Wales its first number one, Goldfinger across the Atlantic, History Repeating, the opening of the Assembly in 1999 and the longest chart career in history.",
+     "Mae tudalen Shirley Bassey wedi tyfu: darganfyddiad Jack Hylton, ochr arall y record a roddodd i Gymru ei rhif un cyntaf, Goldfinger ar draws yr Iwerydd, History Repeating, agor y Cynulliad yn 1999 a’r yrfa siart hwyaf erioed.",
+     "person-shirley-bassey.html"),
+    ("2026-12-10", "Sir Henry Morgan at Maracaibo", "Syr Harri Morgan ym Maracaibo",
+     "Harri Morgan of Llanrhymni’s page has grown: the fire-ship that burned the Spanish flagship at Maracaibo in 1669, the night run past the castle by moonlight, and how the prisoner sent to England came home a knight.",
+     "Mae tudalen Harri Morgan o Lanrhymni wedi tyfu: y llong dân a losgodd brif long Sbaen ym Maracaibo yn 1669, y rhediad nos heibio’r castell yng ngolau’r lleuad, a sut y daeth y carcharor a anfonwyd i Loegr adref yn farchog.",
+     "person-henry-morgan.html"),
+    ("2026-12-10", "Morriston and the Old Parish of Llangyfelach", "Treforys a Hen Blwyf Llangyfelach",
+     "Morriston’s page has grown: the great copper parish of Llangyfelach in 1849, the church of Saint Cyfelach and its fair on Saint David’s Day, the gifts to the poor, and the battle of Cors Einion about 990.",
+     "Mae tudalen Treforys wedi tyfu: plwyf copr mawr Llangyfelach yn 1849, eglwys Sant Cyfelach a’i ffair ar Ŵyl Dewi, y rhoddion i’r tlodion, a brwydr Cors Einion tua 990.",
+     "town-morriston.html"),
+    ("2026-12-10", "Neath: A King in the Abbey and the Birth of the WRU", "Castell-nedd: Brenin yn yr Abaty a Geni’r Undeb Rygbi",
+     "Neath’s page has grown: Edward II hiding at Neath Abbey in 1326, trusting the Welsh, the coal of the Gnoll and the copper it fed, and the eleven clubs who founded the Welsh Rugby Union at the Castle Hotel in 1881.",
+     "Mae tudalen Castell-nedd wedi tyfu: Edward II yn cuddio yn Abaty Nedd yn 1326, gan ymddiried yn y Cymry, glo’r Gnoll a’r copr a fwydodd, a’r un clwb ar ddeg a sefydlodd Undeb Rygbi Cymru yng Ngwesty’r Castell yn 1881.",
+     "town-neath.html"),
     ("2026-12-10", "Guto’r Glyn’s Poems in Full", "Cerddi Guto’r Glyn yn Gyfan",
      "Eighteen whole poems of Guto’r Glyn, soldier and poet of the 1400s, in Cymraeg with the English translation of the Guto’r Glyn edition, by kind agreement of the Centre at Aberystwyth: his captains and the Herberts of Raglan, Oswestry and Powys, and his last years at Valle Crucis.",
      "Deunaw o gerddi cyfan gan Guto’r Glyn, milwr a bardd y 1400au, yn Gymraeg gyda chyfieithiad Saesneg golygiad Guto’r Glyn, trwy garedigrwydd y Ganolfan yn Aberystwyth: ei gapteiniaid a Herbertiaid Rhaglan, Croesoswallt a Phowys, a’i flynyddoedd olaf yng Nglyn-y-groes.",
