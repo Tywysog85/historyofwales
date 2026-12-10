@@ -97,6 +97,12 @@ if "sycharth" in PAGES:  # George Borrow printed his English verse version whole
     PAGES["sycharth"] = dict(PAGES["sycharth"],
         pEn=[x.replace("No English translation of it was printed before 1925, so", "George Borrow printed a free English verse version of it in Wild Wales in 1862, but no close English translation was printed before 1925, so") for x in PAGES["sycharth"]["pEn"]],
         pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg ohono cyn 1925, felly", "Argraffodd George Borrow fersiwn Saesneg rhydd ar fydr ohono yn Wild Wales yn 1862, ond ni argraffwyd cyfieithiad Saesneg agos cyn 1925, felly") for x in PAGES["sycharth"]["pCy"]])
+if "marwnad-llywelyn" in PAGES:  # Richard Williams's abridged English verse in Edward Jones's Bardic Museum, 1809, p. 42 (Ifan, 10 Dec 2026)
+    PAGES["marwnad-llywelyn"] = dict(PAGES["marwnad-llywelyn"],
+        pEn=[x.replace("No English translation was printed before 1925, so the English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.",
+                       "An abridged English verse translation was in print by 1809.[[cite:ml-bardic-1809]] The English alongside the full Cymraeg text here is my own.") for x in PAGES["marwnad-llywelyn"]["pEn"]],
+        pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.",
+                       "Roedd cyfieithiad Saesneg byrrach ar fydr mewn print erbyn 1809.[[cite:ml-bardic-1809]] Fy Saesneg fy hun yw’r Saesneg ochr yn ochr â’r testun Cymraeg llawn yma.") for x in PAGES["marwnad-llywelyn"]["pCy"]])
 import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Treasures text (Ifan, 19 Nov 2026)
 FIGS = {**FIGS, **_TT.FIGS}
 CITES = {**CITES, **_TT.CITES}
