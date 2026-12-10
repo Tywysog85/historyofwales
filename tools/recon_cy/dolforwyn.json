@@ -46,7 +46,8 @@
   "The smaller south gate opens into the rock-cut ditch between the two wards. Beside it, unfinished cellar cuts mark where the masons stopped.": "Mae’r porth deheuol llai yn agor i’r ffos yn y graig rhwng y ddwy ward. Wrth ei ymyl, mae toriadau seleri anorffenedig yn dangos lle peidiodd y seiri maen.",
   "Severn Valley": "Dyffryn Hafren",
   "The view into Cedewain": "Yr olygfa dros Gedewain",
-  "Beyond the curtain the ground falls into the Severn Valley. The river runs between wooded slopes and open ground.": "Y tu hwnt i’r llenfur mae’r tir yn disgyn i Ddyffryn Hafren. Mae’r afon yn llifo rhwng llethrau coediog a thir agored."
+  "Beyond the curtain the ground falls into the Severn Valley. The river runs between wooded slopes and open ground.": "Y tu hwnt i’r llenfur mae’r tir yn disgyn i Ddyffryn Hafren. Mae’r afon yn llifo rhwng llethrau coediog a thir agored.",
+  "Market": "Y farchnad"
  },
  "attr": {
   "Enter fullscreen": "Sgrin gyfan",
@@ -63,7 +64,7 @@
  },
  "canvas": {
   "Keep": "Gorthwr",
-  "Market": "Marchnad",
+  "Market": "Y farchnad",
   "Round tower": "Tŵr crwn"
  }
 }

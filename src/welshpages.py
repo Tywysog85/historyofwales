@@ -288,6 +288,10 @@ def _ld_lang(doc, lang, url, title=None, desc=None):
 
 
 SAME_WORDS_KINDS = ("library-", "text-")   # pages that print an old text in full, the same on both pages
+CY_ANCHORS = {"saint-john-roberts": "sant-john-roberts"}   # English section id -> Welsh one, for links on Welsh pages
+# Welsh editions that keep their own address in search, with language links both ways and a sitemap line (outside recheck, 10 Dec 2026)
+OWN_WELSH = {"text-guto-r-glyn-soldiers-raglan.html", "text-guto-r-glyn-oswestry-powys.html", "text-guto-r-glyn-valle-crucis.html",
+             "text-walter-map.html", "text-third-triads.html", "text-marwnad-llywelyn.html", "text-armes-prydein-fawr.html"}
 
 
 def _same_words(en, cy, share=0.6):
@@ -389,12 +393,14 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                         '<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new (in English)" href="' + base_url + 'feed.xml">', 1)
         cy = cy.replace('<a class="btn" href="feed.xml">', '<a class="btn" href="feed-cy.xml" hreflang="cy" type="application/atom+xml">')
         cy = _cite_cy(cy, name, base_url, h1)
-        if name.startswith(SAME_WORDS_KINDS) and _same_words(en, cy):
+        if name.startswith(SAME_WORDS_KINDS) and name not in OWN_WELSH and _same_words(en, cy):
             # An old book or poem printed in full holds the same words on both pages (the old text and its English),
             # so Google saw two copies and indexed neither well (Search Console, 30 Nov 2026: "Crawled - currently not
             # indexed"). The Cymraeg copy now points Google to the English one; readers still have both.
             out[name] = en.replace(alt, "", 1)
             cy = cy.replace(f'<link rel="canonical" href="{cy_url}">\n' + alt, f'<link rel="canonical" href="{en_url}">\n', 1)
+        for k, v in CY_ANCHORS.items():   # a section whose Welsh heading gives it a Welsh id
+            cy = cy.replace(f'#{k}"', f'#{v}"')
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out
