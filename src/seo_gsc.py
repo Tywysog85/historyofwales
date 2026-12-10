@@ -1453,3 +1453,17 @@ T33 = {"person-roald-dahl.html": "Roald Dahl, Born in Llandaff: His Cardiff Chil
        "town-whitland.html": "Whitland (Hendy-gwyn): Hywel Dda’s Town of the Laws",
        "town-crickhowell.html": "Crickhowell (Crucywel): History and Name, Crug Hywel"}
 T.update(T33)
+
+# 10 Dec (Ifan chose "change all 11"): visited pages with plain titles
+T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court and the Long Siege",
+       "place-caerffili.html": "Caerphilly Castle History: The Largest Castle in Wales",
+       "place-swansea-castle.html": "Swansea Castle History: The Castle at the Mouth of the Tawe",
+       "battle-agincourt.html": "Agincourt, 1415: The Welsh Longbowmen and Dafydd Gam",
+       "place-cardiff-university.html": "Cardiff University History: The College Founded in 1883",
+       "event-the-first-eisteddfod.html": "The First Eisteddfod, 1176: The Lord Rhys at Cardigan Castle",
+       "town-neath.html": "Neath (Castell-nedd): History and Name, Roman Nidum and Its Abbey",
+       "town-morriston.html": "Morriston (Treforys): History and Name of the Copper Town",
+       "town-llangollen.html": "Llangollen: History and Name, Saint Collen’s Town on the Dee",
+       "town-brymbo.html": "Brymbo: History and Name of the Iron and Steel Village",
+       "town-cwmgwili.html": "Cwmgwili: History and Name of the Colliers’ Village"}
+T.update(T34)
