@@ -38,6 +38,7 @@ Pages:
 - More little-known stories (Ifan wants more).
 - The classical writers on Britain (Greek and Latin): English beside each, ask Ifan which translation first.
 - NEW TOPICS (Ifan 10 Dec, "All of them starting Monday"): 9 long reads, 3/night 1:33 AM Mon 14 to Wed 16 Dec, brief /mnt/project-files/new-topics/brief.md: [ ] lost railway stations [ ] window tax and old taxes [ ] Tithe War [ ] Scotch Cattle [ ] shipwrecks, wreckers, smugglers [ ] lifeboat rescues [ ] cholera in Wales [ ] wartime Wales at home (POW camps, evacuees) [ ] Roman writers on Wales (Tacitus, Gildas).
+- ARCHAEOLOGIA CAMBRENSIS (Ifan 11 Dec, "add new pages from it starting Monday"): ~120 10-min pages from the free 1846-1909 volumes (+~60 later, facts only), 2/night Mon-Fri 1:37 AM from Mon 14 Dec; ranked list + ticks /mnt/project-files/book-pages/arch-camb-ideas.md, brief /mnt/project-files/arch-camb/brief.md.
 - Famous old poems: the ~20 permitted poems (editions credited) and a check of every poem.
 - Sport bodies and sports people.
 - Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
