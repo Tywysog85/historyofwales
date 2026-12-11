@@ -185,7 +185,7 @@ def add(doc, cy=False):
         return doc
     head = "Cydnabod y lluniau ar y dudalen hon" if cy else "Picture credits for this page"
     more = ('Gwnaed y lluniau gan y bobl a enwir, ac fe’u defnyddir dan y trwyddedau a ddangosir. '
-            '<a href="picture-credits.html">Gweld pob llun ar y wefan a’i gydnabyddiaeth</a>') if cy else (
+            '<a href="cy/picture-credits.html" hreflang="cy">Gweld pob llun ar y wefan a’i gydnabyddiaeth</a>') if cy else (
            'Each picture belongs to the person named and is used under the licence shown. '
            '<a href="picture-credits.html">See every picture on the site, with its credit</a>')
     block = (f'<section class="tight pic-cr"><div class="wrap"><details><summary>{head} ({len(rows)})</summary>'

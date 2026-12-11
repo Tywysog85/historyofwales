@@ -146,10 +146,11 @@ NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasd
 # How long to spend, where the rule of thumb is wrong (minutes)
 MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
-        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75}
+        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75}
 # Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
 # drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
-PARK_AT = {"dinasbran": (52.97029, -3.17211)}   # East Street car park, Llangollen (OpenStreetMap)
+PARK_AT = {"dinasbran": (52.97029, -3.17211),   # East Street car park, Llangollen (OpenStreetMap)
+           "druids-circle-penmaenmawr": (53.26771, -3.92213)}   # Fernbrook Road car park, Penmaenmawr, start of Conwy council's upland walk (OpenStreetMap; audit, 11 Dec 2026)
 
 # The best known: these win a place in a day before smaller sites nearby
 FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavids", "tintern", "rhaglan", "stfagans", "bigpit", "pentreifan",
@@ -162,6 +163,7 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
 CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 16 * 60, "orme": 16 * 60 + 45,
           "dinasbran": 16 * 60,   # a hilltop walk: down again before a winter dusk
+          "druids-circle-penmaenmawr": 16 * 60,   # a moorland walk: down again before a winter dusk
           "chirk": 17 * 60}   # Chirk: last entry to the castle 4 PM, gardens shut at 4 in winter (National Trust; audit, 28 Nov 2026)
 
 # Opening hours for Plan a Day Out (outside recheck, 8 Dec 2026: a 1 PM start from Cardiff put Tinkinswood after it shut, and

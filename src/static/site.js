@@ -388,6 +388,7 @@
     if (open && !e.target.closest(".cite-pop")) shut();
   });
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) shut(true); });
+  document.documentElement.classList.add("cite-on");   /* the source buttons work now: show them, hide the plain links (cites.py) */
 })();
 
 /* ---------- weekly email sign-up (the form in follow_box, build.py) ----------

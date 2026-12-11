@@ -1186,8 +1186,8 @@ CITES.update({
         "Born 3 May 1950 in Pontardawe, to a Welsh-speaking family; began with Welsh-language songs; “Those Were the Days” (1968) was a UK number one; one of the first artists signed to the Beatles’ Apple label.",
         "Ganed 3 Mai 1950 ym Mhontardawe, i deulu Cymraeg; dechreuodd gyda chaneuon Cymraeg; roedd “Those Were the Days” (1968) yn rhif un yn y DU; un o’r artistiaid cyntaf ar label Apple y Beatles."),
     "otd-cguest": _w("Lady_Charlotte_Guest", "Lady Charlotte Guest",
-        "Born 19 May 1812 at Uffington, Lincolnshire; her Mabinogion was published in seven volumes, 1838–45, in Llandovery and London; she helped run the Dowlais Ironworks after 1852 and its progressive school.",
-        "Ganed 19 Mai 1812 yn Uffington, Swydd Lincoln; cyhoeddwyd ei Mabinogion mewn saith cyfrol, 1838–45, yn Llanymddyfri a Llundain; helpodd redeg Gwaith Haearn Dowlais wedi 1852 a’i ysgol flaengar."),
+        "Born 19 May 1812 at Uffington, Lincolnshire; her Mabinogion was published in seven parts, 1838–1849, in Llandovery and London; she helped run the Dowlais Ironworks after 1852 and its progressive school.",
+        "Ganed 19 Mai 1812 yn Uffington, Swydd Lincoln; cyhoeddwyd ei Mabinogion mewn saith rhan, 1838–1849, yn Llanymddyfri a Llundain; helpodd redeg Gwaith Haearn Dowlais wedi 1852 a’i ysgol flaengar."),
 })
 
 OTD += [

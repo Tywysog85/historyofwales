@@ -249,10 +249,11 @@ ADD["person:shirley-bassey"] = dict(
         "recording studio and in rehearsal. She said she ‘would never have dreamed that one day my face would be on a "
         "stamp’. For Royal Mail, David Gold said that for seven decades she had ‘captivated fans across the world with her "
         "distinctive and powerful voice’.[[cite:tv-bbc-bassey-stamps]] She had been made a CBE in 1994 and a Dame in 1999.[[cite:tv-bbc-bassey-stamps]]",
-        "## The Longest Chart Career",
-        "In 2007 her single The Living Tree entered the singles chart at number 37. Her first single had entered the chart "
-        "fifty years, two months and eighteen days before, and with that she had the longest chart career in history.[[cite:"
-        "tv-bbc-bassey-bio]] Her album of 2020 carried the record into a seventh decade. From the clubs of Cardiff to the "
+        "## Two Chart Records",
+        "In 2007 her single The Living Tree entered the singles chart at number 37. Her first chart single had entered the chart "
+        "fifty years, two months and eighteen days before, and with that she set a record in 2007: top forty singles in Britain "
+        "across fifty years, from 1957 to 2007.[[cite:tv-bbc-bassey-bio]] A second record came in 2020, when her album I Owe It "
+        "All To You made her the first female artist with a top forty album in seven consecutive decades.[[cite:g57-oc-bassey2020]] From the clubs of Cardiff to the "
         "Palladium, from Goldfinger to the dance floors of the 1990s, the voice of Tiger Bay has kept Wales in the charts "
         "for longer than anyone.",
     ],
@@ -311,10 +312,11 @@ ADD["person:shirley-bassey"] = dict(
         "un diwrnod. Dros y Post Brenhinol, dywedodd David Gold ei bod hi ers saith degawd wedi swyno cefnogwyr ledled y byd "
         "â’i llais nodedig a phwerus.[[cite:tv-bbc-bassey-stamps]] Fe’i gwnaed yn CBE yn 1994 ac yn Fonesig yn 1999.[[cite:"
         "tv-bbc-bassey-stamps]]",
-        "## Yr Yrfa Siart Hwyaf",
-        "Yn 2007 aeth ei sengl The Living Tree i’r siart senglau yn rhif 37. Roedd ei sengl gyntaf wedi mynd i’r siart "
-        "hanner can mlynedd, dau fis a deunaw diwrnod cyn hynny, a chyda hynny roedd ganddi’r yrfa siart hwyaf erioed.[[cite:"
-        "tv-bbc-bassey-bio]] Aeth ei halbwm yn 2020 â’r record i seithfed degawd. O glybiau Caerdydd i’r Palladium, o "
+        "## Dwy Record Siart",
+        "Yn 2007 aeth ei sengl The Living Tree i’r siart senglau yn rhif 37. Roedd ei sengl siart gyntaf wedi mynd i’r siart "
+        "hanner can mlynedd, dau fis a deunaw diwrnod cyn hynny, a chyda hynny gosododd record yn 2007: senglau yn neugain uchaf "
+        "Prydain dros hanner can mlynedd, o 1957 hyd 2007.[[cite:tv-bbc-bassey-bio]] Daeth ail record yn 2020, pan wnaeth ei "
+        "halbwm I Owe It All To You hi’r artist benywaidd gyntaf i gael albwm yn y deugain uchaf mewn saith degawd yn olynol.[[cite:g57-oc-bassey2020]] O glybiau Caerdydd i’r Palladium, o "
         "Goldfinger i loriau dawns y 1990au, mae llais Tiger Bay wedi cadw Cymru yn y siartiau yn hwy na neb.",
     ],
 )

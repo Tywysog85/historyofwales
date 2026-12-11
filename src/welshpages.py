@@ -291,7 +291,9 @@ SAME_WORDS_KINDS = ("library-", "text-")   # pages that print an old text in ful
 CY_ANCHORS = {"saint-john-roberts": "sant-john-roberts"}   # English section id -> Welsh one, for links on Welsh pages
 # Welsh editions that keep their own address in search, with language links both ways and a sitemap line (outside recheck, 10 Dec 2026)
 OWN_WELSH = {"text-guto-r-glyn-soldiers-raglan.html", "text-guto-r-glyn-oswestry-powys.html", "text-guto-r-glyn-valle-crucis.html",
-             "text-walter-map.html", "text-third-triads.html", "text-marwnad-llywelyn.html", "text-armes-prydein-fawr.html"}
+             "text-walter-map.html", "text-third-triads.html", "text-marwnad-llywelyn.html", "text-armes-prydein-fawr.html",
+             # four more (outside audit, 11 Dec 2026)
+             "text-y-gododdin.html", "text-canu-heledd.html", "text-canu-dewi.html", "text-goronwy-owen-awen.html"}
 
 
 def _same_words(en, cy, share=0.6):
