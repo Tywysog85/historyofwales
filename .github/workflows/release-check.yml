@@ -3,18 +3,18 @@ name: Release check
 # Before anything goes live: builds the site and runs tools/release_check.js on it (site audit, November 2026).
 # It checks the stylesheet, every link (and that none uses an old address), the English/Welsh buttons, search opening
 # and closing, script errors, and takes desktop and phone screenshots of representative pages. The screenshots are
-# kept with the run for a week ("release-shots" under Artifacts on the run's page).
+# kept with the run for three days ("release-shots" under Artifacts on the run's page).
 #
 # NEVER ENDS AS "FAILED" (Ifan, 17 November 2026: "stop them for good"). A failed workflow run makes GitHub email
 # Ifan, so every step that can go wrong has continue-on-error and its own time limit, and the run always ends green.
 # Problems are shown instead as yellow warnings on the run, a list on the run's summary page, and a separate
 # "Release check result" tick or cross on the commit/pull request (a commit status, which GitHub never emails
 # about). The daily tidy's auto-merge still waits while that cross is red. See SKILLS.md, "The release check".
-# Runs ONLY on pull requests to main (and by hand), never on plain pushes to claude/ branches: GitHub turned
-# Actions off for the account on 18 Nov 2026 after 2,300+ runs (SKILLS.md, "Keep Actions runs low").
+# BY HAND ONLY (Ifan, 11 Dec 2026): it ran on every pull request (38 runs, ~16 min each, 9-11 Dec) and every one
+# timed out building, so nothing was tested. Threads build and browser-test before merging (CLAUDE.md), so start it
+# from the Actions tab only before a big risky change. Never add pull_request or push triggers back without asking Ifan
+# (GitHub turned Actions off for the account on 18 Nov 2026 after 2,300+ runs; SKILLS.md, "Keep Actions runs low").
 on:
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -45,10 +45,11 @@ jobs:
       - name: Build the site
         id: build
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 30   # a full build takes 17-20 min (15 was too short: every run Dec 9-11 ran out)
         run: pip install pillow && python3 build.py > build.log 2>&1 || (tail -n 40 build.log; exit 1)
         env:
           CARDS: "0"
+          SEO_OFFLINE: "1"   # no outside look-ups while checking
       - name: Install the test browser
         id: browser
         if: steps.build.outcome == 'success'
@@ -69,7 +70,7 @@ jobs:
         with:
           name: release-shots
           path: release-shots
-          retention-days: 7
+          retention-days: 3
           if-no-files-found: ignore
       - name: Report the result (warnings only, never fails)
         if: always()

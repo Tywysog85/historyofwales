@@ -1,13 +1,18 @@
 name: Weekly email (This week in Welsh history)
 
-# Every Monday at 07:00 UTC. Sends through Brevo only once the BREVO_API_KEY secret is set (see SKILLS.md, "The weekly email").
+# BACKUP ONLY, BY HAND (Ifan, 11 Dec 2026). Ifan's PC sends the email every Monday at 07:00 (_work\email\weekly-email.ps1,
+# which keeps last-sent.txt so a week never goes twice). The Monday schedule here was removed so subscribers never get it
+# twice. To send from here (only if the PC's email.log shows it did not go): Run workflow, type SEND in "confirm".
+# A test copy (test_to filled in) needs no SEND and only ever goes to that one address.
 on:
-  schedule:
-    - cron: "0 7 * * 1"
   workflow_dispatch:
     inputs:
       test_to:
-        description: "Send a test copy only to this address (leave empty to send to the whole list)"
+        description: "Send a test copy only to this address"
+        required: false
+        default: ""
+      confirm:
+        description: "To send to the WHOLE list, type SEND (only if the PC did not send it this week)"
         required: false
         default: ""
 
@@ -17,6 +22,8 @@ permissions:
 
 jobs:
   send:
+    # skipped (not failed, so no email to Ifan) unless it is a test or SEND was typed
+    if: inputs.test_to != '' || inputs.confirm == 'SEND'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

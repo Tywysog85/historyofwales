@@ -1,12 +1,10 @@
 name: Find sources (Dictionary of Welsh Biography, Coflein, Cadw, Oxford DNB and more)
 
 # Asks Wikidata for each person's Dictionary of Welsh Biography entry, each place's Coflein record and the Welsh Wikipedia
-# articles, and commits src/source_links.json (tools/fetch_sources.py). Start it from the Actions tab; it also runs when
-# the script changes on a claude/ branch, and on the 1st of each month to pick up new people and places.
+# articles, and commits src/source_links.json (tools/fetch_sources.py). Start it from the Actions tab
+# (by hand only since 11 Dec 2026; no schedule, no push trigger).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "30 5 1 * *"
 
 # One run at a time per branch; a second start waits (Actions budget rule, 18 Nov 2026, SKILLS.md).
 concurrency:
