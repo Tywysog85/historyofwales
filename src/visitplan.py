@@ -97,6 +97,15 @@ CADW_SLUG = {
 }
 # Cadw sites already on the map under another name, or not open (left out)
 CADW_SKIP = {"Cymer Abbey", "Maen Achwyfan", "The Gaer, Brecon", "Heritage Cottage", "Caerau Roman Site", "Ogmore Stepping Stones", "Fedw-Deg Old House"}
+# Cadw sites that are not simply free or paid (audit, 11 Dec 2026, items 1 and 3): entry key, minutes, a note (en, cy)
+CADW_VISIT = {
+    "Oxwich Castle": ("tour", 45,
+                      "Cadw opens Oxwich Castle only on selected dates from May to August, for guided tours booked ahead; on other days it is closed. Check the dates and book on Cadw’s page.",
+                      "Dim ond ar ddyddiau penodol rhwng mis Mai a mis Awst y mae Cadw yn agor Castell Oxwich, ar gyfer teithiau tywys i’w harchebu ymlaen llaw; ar ddyddiau eraill mae ar gau. Gwiriwch y dyddiadau ac archebwch ar dudalen Cadw."),
+    "Hafoty Old Farm House": ("exterior", 20,
+                              "Seen from outside only, except on Cadw’s guided tour dates from May to August (book ahead). Drivers: park at Cadw’s roadside pull-in on the right of the Llanddona lane, about three-quarters of a mile from the B5109, before the farm lane.",
+                              "I’w weld o’r tu allan yn unig, ac eithrio ar ddyddiau teithiau tywys Cadw rhwng mis Mai a mis Awst (archebwch ymlaen llaw). Gyrwyr: parciwch yn y man aros ar ochr y ffordd, ar y dde ar lôn Llanddona, tua thri chwarter milltir o’r B5109, cyn lôn y fferm."),
+}
 # their pictures, from the gallery (src/gallery_photos.py)
 CADW_PIC = {"Castell Coch": "cast-castell-coch", "Cilgerran Castle": "cast-cilgerran", "Denbigh Castle and Medieval Town": "cast-denbigh",
             "Flint Castle": "cast-flint", "Llansteffan Castle": "cast-llansteffan", "White Castle": "cast-white-castle", "Presaddfed Burial Chamber": "anci-presaddfed"}
@@ -146,7 +155,7 @@ NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasd
 # How long to spend, where the rule of thumb is wrong (minutes)
 MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
-        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75}
+        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45}
 # Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
 # drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
 PARK_AT = {"dinasbran": (52.97029, -3.17211),   # East Street car park, Llangollen (OpenStreetMap)
@@ -221,13 +230,19 @@ WINTER = {
                 "O fis Tachwedd hyd fis Mawrth, mae Gwaith Haearn Blaenafon ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cadwch Ferthyr Tudful ac Aberfan ar gyfer y bore a rhowch y prynhawn i’r Pwll Mawr, sydd ar agor drwy’r flwyddyn: mae amser i’r daith dan ddaear, a gallwch weld ffwrneisi’r gwaith haearn o’r ffordd wrth eu hymyl wrth basio."),
 }
 
-# Another day for days when one stop opens but another is shut (audit, 29 Nov 2026): Conwy on the December mine days
+# Another day for days when one stop opens but another is shut (audit, 29 Nov 2026; Oxwich tour days, 11 Dec 2026): Conwy on the December mine days
 # other than 12 and 13 December, when Plas Mawr is closed (Cadw notice; greatormemines.info dates).
 DECEMBER = {
     "conwy": ("orme conwy deganwy",
               "The Great Orme Mines open on the 4th to 6th, 11th to 13th and 18th to 20th of December 2026, from 9:30 AM, last entry 3:30 PM. Plas Mawr is open only on the 12th and 13th, so on the other mine days this plan puts Conwy Castle, open all year, and the mines first, well before the last entry at 3:30, and gives the afternoon to the hill of Deganwy, the court of Maelgwn Gwynedd, with its view over the river to the castle.",
               "Mae Mwyngloddiau’r Gogarth ar agor ar y 4ydd i’r 6ed, yr 11eg i’r 13eg a’r 18fed i’r 20fed o Ragfyr 2026, o 9:30 y bore, mynediad olaf 3:30 y prynhawn. Dim ond ar y 12fed a’r 13eg y mae Plas Mawr ar agor, felly ar ddyddiau eraill y mwyngloddiau mae’r cynllun hwn yn rhoi Castell Conwy, sydd ar agor drwy’r flwyddyn, a’r mwyngloddiau yn gyntaf, ymhell cyn y mynediad olaf am 3:30, ac yn rhoi’r prynhawn i fryn Degannwy, llys Maelgwn Gwynedd, gyda’i olygfa dros yr afon at y castell.",
               ("On the Other December Mine Days", "Ar Ddyddiau Eraill y Mwyngloddiau ym Mis Rhagfyr")),
+    # Oxwich Castle is closed except on Cadw's booked guided-tour dates, May to August (audit, 11 Dec 2026, item 1): the
+    # ready-made day visits the Waterfront Museum instead, and this day keeps Oxwich for a tour date
+    "gower": ("hafod parclebreos maenceti c-weobley-castle c-castell-oxwich",
+              "Cadw opens Oxwich Castle only on selected dates from May to August, for guided tours that must be booked ahead; on every other day it is closed. On a tour date, book with Cadw first, and this day takes the tour in place of the National Waterfront Museum.",
+              "Dim ond ar ddyddiau penodol rhwng mis Mai a mis Awst y mae Cadw yn agor Castell Oxwich, ar gyfer teithiau tywys y mae’n rhaid eu harchebu ymlaen llaw; ar bob diwrnod arall mae ar gau. Ar ddiwrnod taith, archebwch gyda Cadw yn gyntaf, ac mae’r diwrnod hwn yn cynnwys y daith yn lle Amgueddfa Genedlaethol y Glannau.",
+              ("On an Oxwich Castle Tour Day", "Ar Ddiwrnod Taith yng Nghastell Oxwich")),
 }
 
 AREAS = [
@@ -275,7 +290,7 @@ AREAS = [
      "Caer Rufeinig Y Gaer, Llys Tretŵr, Priordy Llanddewi Nant Hodni a Threfeca Howell Harris.", "tretower", "ygaer tretower llanthony trefeca"),
     ("gower", "Swansea and Gower", "Abertawe a Gŵyr", ("Swansea", "Abertawe", 51.620, -3.944),
      "Paviland, Maen Ceti and Parc le Breos, the castles of Gower and the copperworks that made Swansea ‘Copperopolis’.",
-     "Paviland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle c-castell-oxwich"),
+     "Paviland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle x-waterfront"),
     ("cardiff", "Cardiff and the Vale", "Caerdydd a’r Fro", ("Cardiff", "Caerdydd", 51.481, -3.179),
      "The capital’s castle and museums, St Fagans, Llandaf, Tinkinswood and the old schools of Llanilltud Fawr.",
      "Castell ac amgueddfeydd y brifddinas, Sain Ffagan, Llandaf, Tinkinswood a hen ysgolion Llanilltud Fawr.", "stfagans", "x-cardiffcastle llandaf stfagans"),
@@ -337,6 +352,8 @@ def plan(sites, start, length="day", kinds=None, free=False, outside=False, excl
         if i in route or s["id"] in ex or s["k"] not in kinds:
             continue
         if s["e"] == "outside" and not outside:
+            continue
+        if s["e"] == "tour":   # open only on booked tour dates: never added by the planner (audit, 11 Dec 2026)
             continue
         if free and s["e"] == "ticket":
             continue
@@ -481,6 +498,10 @@ def stops():
             big = typ in ("Castle", "Abbey", "Priory", "Palace") or "Castle" in en
             m = (75 if not free else 45) if big else 25
             w = (3 if not free else 2.2) if big else 1.2
+            note = None
+            if n in CADW_VISIT:
+                entry, m, ne, nc = CADW_VISIT[n]
+                note = [ne, nc]
             pk = CADW_PIC.get(n)
             pic = TH.thumb(f"gallery/{pk}-s.webp") if pk and pk in g["GP"].GALLERY else ""
             per_cy = ST.PERIOD_CY.get(per, per)
@@ -489,7 +510,7 @@ def stops():
             slug = CADW_SLUG[n]
             out.append(dict(id="c-" + slug if slug else "c-" + str(pp.get("sm_number", "")).lower(), en=en, cy=cy, lat=x["lat"], lon=x["lon"], k=KIX[kind], m=m, w=w,
                             e=entry, who=["Cadw", "Cadw"], url=("https://cadw.gov.wales/visit/places-to-visit/" + slug) if slug else "", pc="",
-                            href="", dEn=line_en, dCy=line_cy, pic=pic, ill=KINDS[KIX[kind]][3], note=None, h=hours("c-" + slug, "cadw", entry)))
+                            href="", dEn=line_en, dCy=line_cy, pic=pic, ill=KINDS[KIX[kind]][3], note=note, h=hours("c-" + slug, "cadw", entry)))
     for xid, x in EXTRA.items():
         en, cy, la, lo, kind, who, url, pc, entry, den, dcy, pk, m, w = x
         pic = TH.thumb(f"gallery/{pk}-s.webp") if pk and pk in g["GP"].GALLERY else ""
@@ -529,7 +550,9 @@ def towns():
 ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
          "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
-         "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd")}
+         "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd"),
+         "tour": ("Guided tours only, on selected dates: book ahead", "Teithiau tywys yn unig, ar ddyddiau penodol: archebwch ymlaen llaw"),
+         "exterior": ("Free to see from outside; inside on guided tour dates", "Am ddim i’w weld o’r tu allan; y tu mewn ar ddyddiau teithiau tywys")}
 
 
 def hm(t):
@@ -836,7 +859,7 @@ def pages():
             d_route, d_day, d_acts = one_day(DECEMBER[aid][0])
             winter += section(f'<p class="lede">{bi(DECEMBER[aid][1], DECEMBER[aid][2])}</p>{d_day}{d_acts}', *DECEMBER[aid][3])
             w_in |= set(d_route)
-        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
+        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] not in ("outside", "tour") and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]
         more = "".join(f'<li class="vp-near{" wl-card" if (S[i]["href"] or S[i]["url"]) else ""}"><b>{bi(S[i]["en"], S[i]["cy"])}</b><span>{bi(f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} mile{"" if miles(road_km(start, (S[i]["lat"], S[i]["lon"]))) == 1 else "s"} · {ENTRY[S[i]["e"]][0]}", f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} milltir · {ENTRY[S[i]["e"]][1]}")}</span>'
                        + (f'<a class="wl" href="{S[i]["href"]}">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["href"] else

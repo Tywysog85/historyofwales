@@ -5979,6 +5979,10 @@ _TLT_RX["castles"] = (re.compile(r"[Cc]astle"), None)
 TLT = [[k, *v] for k, v in _TLT_SHORT.items() if k in _TLT_RX]
 EVT = [[n for n, t in enumerate(TLT) if _TLT_RX[t[0]][0].search(ev[5] + " " + ev[7]) and not (_TLT_RX[t[0]][1] and _TLT_RX[t[0]][1].search(ev[5]))]
        for ev in D.EVENTS]
+KG_LINK = {"Gwynedd": "kings-gwynedd.html", "Powys": "kings-powys.html", "Ceredigion": "kings-ceredigion.html", "Dyfed": "kings-dyfed.html", "Brycheiniog": "kings-brycheiniog.html",
+            "Rhwng Gwy a Hafren": "kings-gwy-a-hafren.html", "Glywysing": "kings-glywysing.html", "Morgannwg": "kings-glywysing.html", "Gwent": "kings-gwent.html", "Deheubarth": "kings-deheubarth.html",
+            "Rhodri Mawr": "person-rhodri-mawr.html", "Hywel Dda": "person-hywel-dda.html", "Gruffudd ap Llywelyn": "kings.html", "Principality of Wales": "kings.html#princes",
+            "Owain Glyndŵr, Prince of Wales": "person-owain-glyndwr.html"}   # each kingdom on the Kingdoms map: its kings page
 DATA = dict(
     TLT=TLT, EVT=EVT,
     PDCY={p[0]: date_cy(p[2]) for p in D.PEOPLE if date_cy(p[2]) != p[2]},  # Welsh dates of people where they differ
@@ -5989,10 +5993,7 @@ DATA = dict(
     MAPC=dict(minx=geo["minx"], maxy=geo["maxy"], k=geo["k"], sc=geo["sc"]),
     EVS=EP.SLUG,  # the page of each event: event-<slug>.html (src/eventpages.py)
     EVA={str(i): a for i, a in EP.ANCHOR.items()},  # ...and, for a moment told inside a bigger page, where on it
-    KGLINK={"Gwynedd": "kings-gwynedd.html", "Powys": "kings-powys.html", "Ceredigion": "kings-ceredigion.html", "Dyfed": "kings-dyfed.html", "Brycheiniog": "kings-brycheiniog.html",
-            "Rhwng Gwy a Hafren": "kings-gwy-a-hafren.html", "Glywysing": "kings-glywysing.html", "Morgannwg": "kings-glywysing.html", "Gwent": "kings-gwent.html", "Deheubarth": "kings-deheubarth.html",
-            "Rhodri Mawr": "person-rhodri-mawr.html", "Hywel Dda": "person-hywel-dda.html", "Gruffudd ap Llywelyn": "kings.html", "Principality of Wales": "kings.html#princes",
-            "Owain Glyndŵr, Prince of Wales": "person-owain-glyndwr.html"},
+    KGLINK=KG_LINK,
     FACTS=[[CITE.linked(en, h, js=True), CITE.linked(cy, h, cy=True, js=True), h] for en, cy, h in F.FACTS], FEATURED=FEATURED, PPH=dict({k: photo_url(v[0], 240) for k, v in PH.PERSON_PHOTOS.items()}, **{k[7:]: f'gallery/{k}-s.webp' for k in GP.GALLERY if k.startswith('person-')}),  # (made small, and filled in for everyone with a picture, just below)
     PFIELDS=P2.FIELDS, PFIELD=P2.FIELD, PEXTRA=P2.EXTRA_OF, PFIRST={k: [v[0], v[1], v[2]] for k, v in P2.FIRSTS.items()},
     # evidence labels (src/evidence.py): one letter per event (a, c, r; "-" after 1100, where the timeline shows none),
@@ -6615,6 +6616,23 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
+# With scripts off, map.html#kingdoms (the home page's Kingdoms card) opened the places map at Caernarfon (audit, 11 Dec 2026,
+# item 5): a plain list of the Kingdoms map's moments, each kingdom linked to its kings page, read only when scripts are off.
+def _kingdoms_noscript():
+    li = []
+    for k in D.KINGDOMS:
+        names = []
+        for g in k["groups"]:
+            u = KG_LINK.get(g[0])
+            names.append(f'<a href="{u}">{bi(g[0], g[1])}</a>' if u else bi(g[0], g[1]))
+        li.append(f'<li><h3>{bi(k["en"], k["cy"])}</h3><p>{bi(k["nEn"], k["nCy"])}</p><p>{", ".join(names)}</p></li>')
+    return (f'<noscript><section class="wrap" id="kingdoms"><h2>{bi("The Kingdoms of Wales Through Time", "Teyrnasoedd Cymru Drwy’r Oesoedd")}</h2>'
+            f'<p>{bi("The map needs JavaScript. Here are its moments in time, each kingdom linked to the story of its kings.", "Mae angen JavaScript ar y map. Dyma ei adegau mewn amser, a phob teyrnas yn arwain at hanes ei brenhinoedd.")}</p>'
+            f'<ol>{"".join(li)}</ol><p><a class="btn" href="era-kings.html">{bi("The Age of Kings", "Oes y Brenhinoedd")} →</a> '
+            f'<a class="btn" href="kings.html">{bi("The kings and princes of Wales", "Brenhinoedd a thywysogion Cymru")} →</a></p></section></noscript>\n')
+
+
+map_fragment = map_fragment.replace("<main>\n", "<main>\n" + _kingdoms_noscript(), 1)
 
 
 def wrap_doc(fragment):

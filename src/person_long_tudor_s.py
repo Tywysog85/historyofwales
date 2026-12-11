@@ -748,7 +748,7 @@ _dwb("d8a-dj-cy", *_DJ, "JONES, DAVID (1797–1841), cenhadwr", "Evan Lewis Evan
 LONG["david-jones-madagascar"] = dict(
     refs=[JOHN_DAVIES, ENCYC],
     en=[
-        "David Jones, a young man from Cardiganshire, was one of the two missionaries with whose landing the Protestant Church of Madagascar began. With his fellow Welshman David Griffiths he gave the Malagasy people their Bible in their own tongue, and he did more than anyone to set the language down in writing. He served the Madagascar mission for nearly twenty-five years, through sorrow and exile, and never gave up on its people. In Madagascar he is still remembered by the name Jaonjilava, the great Jones.[[cite:d8a-dj-dwb,f15a-dacb-jones]]",
+        "David Jones, a young man from Cardiganshire, was one of the two missionaries with whose landing the Protestant Church of Madagascar began. With his fellow Welshman David Griffiths he gave the Malagasy people their Bible in their own tongue, and he helped to give Malagasy its Latin-letter spelling. He served the Madagascar mission for nearly twenty-five years, through sorrow and exile, and never gave up on its people. In Madagascar he is still remembered by the name Jaonjilava, the great Jones.[[cite:d8a-dj-dwb,f15a-dacb-jones]]",
         "|| Born | 1797, Pen-rhiw, near Neuadd-lwyd, Cardiganshire[[cite:d8a-dj-dwb]]",
         "|| Schooled | Neuadd-lwyd Academy, under Thomas Phillips; Llanfyllin; Gosport[[cite:d8a-dj-dwb]]",
         "|| Ordained | Neuadd-lwyd, 20 and 21 August 1817[[cite:d8a-dj-dwb]]",
@@ -805,7 +805,7 @@ LONG["david-jones-madagascar"] = dict(
         "When the Church of Madagascar kept its 150th anniversary in 1968, it was the day of his landing that it celebrated. His name, with that of David Griffiths, stands at the very start of its story, and the island has not forgotten the Cymro who taught its people to read.[[cite:f15a-dacb-jones,f15a-dacb-griffiths]]",
     ],
     cy=[
-        "David Jones, gŵr ifanc o Sir Aberteifi, oedd un o’r ddau genhadwr y cychwynnodd Eglwys Brotestannaidd Madagascar gyda’u glaniad. Gyda’i gyd-Gymro David Griffiths rhoddodd i bobl Madagascar eu Beibl yn eu hiaith eu hunain, a gwnaeth fwy na neb i osod yr iaith i lawr mewn ysgrifen. Gwasanaethodd genhadaeth Madagascar am yn agos i chwarter canrif, drwy alar ac alltudiaeth, ac ni throdd ei gefn ar ei phobl. Ym Madagascar fe’i cofir o hyd wrth yr enw Jaonjilava, Jones fawr.[[cite:d8a-dj-dwb,f15a-dacb-jones]]",
+        "David Jones, gŵr ifanc o Sir Aberteifi, oedd un o’r ddau genhadwr y cychwynnodd Eglwys Brotestannaidd Madagascar gyda’u glaniad. Gyda’i gyd-Gymro David Griffiths rhoddodd i bobl Madagascar eu Beibl yn eu hiaith eu hunain, a helpodd i roi i’r Falagaseg ei sillafu yn y wyddor Ladin. Gwasanaethodd genhadaeth Madagascar am yn agos i chwarter canrif, drwy alar ac alltudiaeth, ac ni throdd ei gefn ar ei phobl. Ym Madagascar fe’i cofir o hyd wrth yr enw Jaonjilava, Jones fawr.[[cite:d8a-dj-dwb,f15a-dacb-jones]]",
         "|| Ganed | 1797, Penrhiw, ger Neuadd-lwyd, Sir Aberteifi[[cite:d8a-dj-dwb]]",
         "|| Addysg | Athrofa Neuadd-lwyd, dan Thomas Phillips; Llanfyllin; Gosport[[cite:d8a-dj-dwb]]",
         "|| Ordeiniwyd | Neuadd-lwyd, 20 a 21 Awst 1817[[cite:d8a-dj-dwb]]",
