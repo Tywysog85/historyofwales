@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-11", "Wales and the Popes", "Cymru a’r Pabau",
+     "A new long read: why no pope ever turned on the English kings for their wars on Wales, from the British bishops at Augustine’s Oak and Gerald of Wales’s three journeys to Rome, to Innocent III freeing the Welsh princes in 1212 and Owain Glyndŵr’s Pennal Letter of 1406.",
+     "Erthygl newydd: pam na throdd yr un Pab erioed ar frenhinoedd Lloegr am eu rhyfeloedd ar Gymru, o esgobion y Brythoniaid yn Nerwen Awstin a thair taith Gerallt Gymro i Rufain, hyd Innocent III yn rhyddhau tywysogion Cymru yn 1212 a Llythyr Pennal Owain Glyndŵr yn 1406.",
+     "story-wales-and-the-popes.html"),
     ("2026-12-11", "Caleb Howells: Arthur, Andragathius and the Trojan Kings", "Caleb Howells: Arthur, Andragathius a Brenhinoedd Troea",
      "A new page on Caleb Howells, the historian who traces Arthur’s wars in Europe to Macsen Wledig’s general Andragathius, places Camelot at Caerwent, weighs Athrwys of Gwent, and finds real history behind Brutus in The Trojan Kings of Britain.",
      "Tudalen newydd ar Caleb Howells, yr hanesydd sy’n olrhain rhyfeloedd Arthur yn Ewrop i Andragathius, cadfridog Macsen Wledig, yn gosod Camelot yng Nghaer-went, yn pwyso Athrwys o Went, ac yn canfod hanes go iawn y tu ôl i Frutus yn The Trojan Kings of Britain.",
