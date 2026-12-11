@@ -242,7 +242,7 @@ ADD["person:edmund-tudor"] = dict(
         "their father. Owain Tudur was the son of Maredudd ap Tudur ap Goronwy Fychan and of Margaret, daughter of "
         "Dafydd Fychan ap Dafydd Llwyd, and as a young man he entered the household of Henry V, perhaps through his "
         "kinsman Maredudd ab Owain Glyndŵr. After the king’s death his widow, Queen Catherine of Valois, came to love her "
-        "tall attendant, and all the evidence points to a secret marriage between them in 1429. Edmund was the first of "
+        "tall attendant, and they married in secret, about 1430. Edmund was the first of "
         "their children; after him came Jasper, earl of Pembroke, Owen, who became a monk of Westminster, and two "
         "daughters, Margaret and Jacina.[[cite:f13a-dwb-owaintudur]]",
         "When Henry VI came of age he restored Owain to favour, made him a royal pensioner and gave him offices of "
@@ -284,8 +284,8 @@ ADD["person:edmund-tudor"] = dict(
         "Parhaodd Siasbar â gwaith ei frawd, ond o’u tad y daeth y gwaed Cymreig a wnaeth y ddau frawd yn groeso yng "
         "Nghymru. Mab Maredudd ap Tudur ap Goronwy Fychan a Margaret, merch Dafydd Fychan ap Dafydd Llwyd, oedd Owain Tudur, "
         "ac yn ŵr ifanc aeth i lys Harri V, efallai drwy ei berthynas Maredudd ab Owain Glyndŵr. Wedi marw’r brenin daeth ei "
-        "weddw, y Frenhines Catrin o Valois, i garu ei gweinydd tal, ac mae’r holl dystiolaeth yn dangos priodas ddirgel "
-        "rhyngddynt yn 1429. Edmwnd oedd y cyntaf o’u plant; ar ei ôl daeth Siasbar, iarll Penfro, Owain, a aeth yn fynach "
+        "weddw, y Frenhines Catrin o Valois, i garu ei gweinydd tal, a phriodasant yn ddirgel, "
+        "tua 1430. Edmwnd oedd y cyntaf o’u plant; ar ei ôl daeth Siasbar, iarll Penfro, Owain, a aeth yn fynach "
         "yn Westminster, a dwy ferch, Margaret a Jacina.[[cite:f13a-dwb-owaintudur]]",
         "Pan ddaeth Harri VI i’w oed adferodd Owain i ffafr, rhoddodd bensiwn brenhinol iddo a swyddi o elw, yn eu plith, "
         "yn 1460, hawliau pwysig yn arglwyddiaeth Dinbych. Safodd Owain yn ffyddlon gyda thŷ Lancaster hyd y diwedd. Wedi "
@@ -881,6 +881,14 @@ _c("f13a-lewis-morriston", _SL, "Morriston", _LEWIS,
     "barhaol werth £85 y flwyddyn yn rhodd Syr John Morris, capel twt, addoldai i’r anghydffurfwyr, ysgol ddyddiol "
     "Genedlaethol ac ysgol Sul; o fewn bwrdeistref Abertawe."),
    _BHO + "pp238-242")
+_c("f13a-cof-morriston", ("Coflein", "Coflein"), "Morriston Planned Town (NPRN 300019)", ("RCAHMW, Coflein", "CBHC, Coflein"),
+   ("Morriston was laid out on a grid plan in the 1780s by William Edwards; building of the houses began in the early "
+    "1790s, and by 1796 there were said to be 141 dwellings. The town has been almost wholly rebuilt; two houses of the "
+    "first period survive, at 91A Woodfield Street and 35 Morfydd Street.",
+    "Gosodwyd Treforys allan ar gynllun grid yn yr 1780au gan William Edwards; dechreuwyd codi’r tai ar ddechrau’r "
+    "1790au, ac erbyn 1796 dywedid bod 141 o anheddau yno. Mae’r dref wedi’i hailgodi bron yn llwyr; erys dau dŷ o’r "
+    "cyfnod cyntaf, yn 91A Woodfield Street a 35 Morfydd Street."),
+   "https://coflein.gov.uk/en/site/300019")
 _dwb("f13a-dwb-gwyrosydd", "JAMES, DANIEL (Gwyrosydd; 1847–1920), poet", "David Myrddin Lloyd",
      "Born 13 January 1847 at Tre-boeth, Swansea, son of a stonemason; his parents belonged to Mynydd-bach Independent "
      "church, subject of many of his poems; he became a puddler at the Morriston ironworks and later worked at the "
@@ -916,7 +924,9 @@ ADD["town:town-morriston"] = dict(
         "small sloops could sail up from Swansea, and the Swansea canal ran close by, so that the copper and coal could go "
         "easily down to the port. Its rows of houses had been laid out with great regularity, to a plan by Mr W. Edwards "
         "made about 1768, so that the streets would be ready if the place one day grew into a town.[[cite:"
-        "f13a-lewis-morriston]]",
+        "f13a-lewis-morriston]] The plan came first: the streets of the grid were laid out in the 1780s, the first houses "
+        "went up in the early 1790s, and by 1796 there were said to be 141 homes. Two houses of that first town still stand, "
+        "at 91A Woodfield Street and 35 Morfydd Street.[[cite:f13a-cof-morriston]]",
         "By then it had a neat chapel of ease, whose living was in the gift of Sir John Morris, places of worship for the "
         "dissenters, and a National day and Sunday school, and it lay within the borough of Swansea.[[cite:"
         "f13a-lewis-morriston]]",
@@ -957,7 +967,9 @@ ADD["town:town-morriston"] = dict(
         "sloopau bychain hwylio i fyny iddi o Abertawe, a rhedai camlas Abertawe gerllaw, fel y gallai’r copr a’r glo fynd "
         "yn hwylus i lawr i’r porthladd. Roedd ei rhesi o dai wedi’u gosod yn rheolaidd iawn, yn ôl cynllun gan Mr W. "
         "Edwards tua 1768, fel y byddai’r strydoedd yn barod pe tyfai’r lle ryw ddydd yn dref.[[cite:"
-        "f13a-lewis-morriston]]",
+        "f13a-lewis-morriston]] Y cynllun a ddaeth gyntaf: gosodwyd strydoedd y grid allan yn yr 1780au, codwyd y tai "
+        "cyntaf ar ddechrau’r 1790au, ac erbyn 1796 dywedid bod 141 o gartrefi yno. Mae dau dŷ o’r dref gyntaf honno yn "
+        "sefyll o hyd, yn 91A Woodfield Street a 35 Morfydd Street.[[cite:f13a-cof-morriston]]",
         "Erbyn hynny roedd ganddo gapel anwes twt, a’i fywoliaeth yn rhodd Syr John Morris, addoldai i’r anghydffurfwyr, ac "
         "ysgol ddyddiol Genedlaethol ac ysgol Sul, ac roedd o fewn bwrdeistref Abertawe.[[cite:f13a-lewis-morriston]]",
         "## Teulu Morris",

@@ -159,7 +159,7 @@ PARTS = {
  "Abergwaun": [W(("Aber", "river mouth", "ceg afon"), ("gwaun", "the river Gwaun", "afon Gwaun"))],
  "Tregynon": [W(_TRE, ("gynon", "Cynon, a man’s name", "Cynon, enw dyn", "from Cynon (soft mutation: c → g)", "o Cynon (treiglad meddal: c → g)"))],
  "Margam": None, "Morriston": None, "Tredegar": None, "Narberth": None, "Pumsaint": [W(("Pum", "five", "pump"), ("saint", "saints (plural of sant)", "lluosog sant"))],
- "Treforys": [W(("Tre", "town", "tref"), ("forys", "Morris (Robert Morris, who built it)", "Morris (Robert Morris, a’i hadeiladodd)", "from Morys (soft mutation: m → f)", "o Morys (treiglad meddal: m → f)"))],
+ "Treforys": [W(("Tre", "town", "tref"), ("forys", "Morris (Sir John Morris, who founded it)", "Morris (Syr John Morris, a’i sefydlodd)", "from Morys (soft mutation: m → f)", "o Morys (treiglad meddal: m → f)"))],
  "Aberpennar": [W(("Aber", "river mouth", "ceg afon"), ("pennar", "the river Pennar", "afon Pennar"))],
  "Aberfan": [W(("Aber", "river mouth", "ceg afon"), ("fan", "the Fan brook", "nant Fan"))],
  "Penarth": [W(("Pen", "head, headland", "pen, pentir"), ("arth", "bear (or garth, a hill: the meaning is argued over)", "arth (neu garth, bryn: mae dadl am yr ystyr)"))],

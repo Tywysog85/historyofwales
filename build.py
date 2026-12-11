@@ -3864,6 +3864,7 @@ def text_page(i):
         if is_poem and n_poems > 1:
             lab = (f"Read the {_NUM_EN.get(n_poems, str(n_poems))} poems in full",
                    f"Darllen {_NUM_CY_CERDD.get(n_poems, 'y cerddi')} yn llawn")
+        lab = WT._WF.BUTTON.get(t["id"], lab)   # a page that prints only some of the poems says so (audit, 11 Dec 2026)
         full_top = (f'<a class="btn solid l-en" lang="en" href="#in-full">{e(lab[0])} ↓</a>'
                     f'<a class="btn solid l-cy" lang="cy" href="#yn-llawn">{e(lab[1])} ↓</a>')
     ref = LIB.full_ref(f'text-{t["id"]}.html')   # the text printed in full in the library (src/library.py)
@@ -4332,7 +4333,7 @@ def quiz_week_files(pages):
         for q in w["qs"]:
             if q.get("l") and q["l"].split("#")[0] not in pages:
                 del q["l"]
-            if q.get("k") == "pic" and q.get("ph"):
+            if q.get("k") == "pic" and q.get("ph") and not q.get("alt"):   # a clue written by hand in quiz_weeks.json wins (audit, 11 Dec 2026)
                 q["alt"] = _pic_clue(q)   # a text clue, so the picture question can be answered without seeing it (site check 27 Nov 2026)
         out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k), ensure_ascii=False, separators=(",", ":"))
         idx.append([k, w["n"]])
@@ -7459,7 +7460,8 @@ def not_found_cy(doc):
     for k in ("og:title", "og:image:alt"):
         doc = re.sub(rf'<meta property="{k}" content="[^"]*">', f'<meta property="{k}" content="Heb ddod o hyd i’r dudalen · Hanes Cymru">', doc, count=1)
     doc = re.sub(r'<meta name="twitter:image:alt" content="[^"]*">', '<meta name="twitter:image:alt" content="Heb ddod o hyd i’r dudalen · Hanes Cymru">', doc, count=1)
-    return doc
+    # every link to a page goes to its Welsh twin: home, the six starting points, Menu and footer (audit, 11 Dec 2026)
+    return WP._cy_links(WP._home_links(doc), "404.html")
 
 
 def not_found_page():

@@ -164,8 +164,8 @@
   function mapLinks(start, route) {
     if (route.length <= 3) return '<a class="btn solid" href="' + esc(gmaps(start, route)) + '" target="_blank" rel="noopener">' + T("Open the route in Google Maps", "Agor y daith yn Google Maps") + ' ↗</a>';
     var k = Math.floor((route.length - 1) / 2), m = S[route[k]], mp = [m.lat, m.lon];
-    return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("Morning route in Google Maps", "Taith y bore yn Google Maps") + ' ↗</a>' +
-      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Afternoon route, from " + m.en, "Taith y prynhawn, o " + m.cy)) + ' ↗</a>';
+    return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps") + ' ↗</a>' +
+      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Second leg, from " + m.en, "Ail ran y daith, o " + m.cy)) + ' ↗</a>';
   }
   function gmaps(start, route) {
     var o = start[0].toFixed(5) + "," + start[1].toFixed(5);

@@ -395,12 +395,9 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                         '<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new (in English)" href="' + base_url + 'feed.xml">', 1)
         cy = cy.replace('<a class="btn" href="feed.xml">', '<a class="btn" href="feed-cy.xml" hreflang="cy" type="application/atom+xml">')
         cy = _cite_cy(cy, name, base_url, h1)
-        if name.startswith(SAME_WORDS_KINDS) and name not in OWN_WELSH and _same_words(en, cy):
-            # An old book or poem printed in full holds the same words on both pages (the old text and its English),
-            # so Google saw two copies and indexed neither well (Search Console, 30 Nov 2026: "Crawled - currently not
-            # indexed"). The Cymraeg copy now points Google to the English one; readers still have both.
-            out[name] = en.replace(alt, "", 1)
-            cy = cy.replace(f'<link rel="canonical" href="{cy_url}">\n' + alt, f'<link rel="canonical" href="{en_url}">\n', 1)
+        # Every Cymraeg edition of an old text or a Library chapter now keeps its own address in search, with language
+        # links both ways and its own sitemap line (outside audits, 10 and 11 Dec 2026: the 30 Nov rule pointed them to
+        # the English page; OWN_WELSH above was the first step, and the second 11 Dec audit asked for all of them).
         for k, v in CY_ANCHORS.items():   # a section whose Welsh heading gives it a Welsh id
             cy = cy.replace(f'#{k}"', f'#{v}"')
         out["cy/" + name] = cy
