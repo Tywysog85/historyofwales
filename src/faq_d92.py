@@ -284,9 +284,9 @@ FAQ = {
          "Pwy oedd Josiah John Guest?",
          "Fe’i ganwyd yn Nowlais ar 2 Chwefror 1785, a chododd y gwaith o’r trydydd safle ym Merthyr i’r cyntaf, y gwaith haearn mwyaf a mwyaf cynhyrchiol yn y byd. Fe’i hetholwyd yn Gymrawd y Gymdeithas Frenhinol yn 1830, daeth yn aelod seneddol cyntaf Merthyr Tudful yn 1832, a bu’n brif hyrwyddwr a chadeirydd cyntaf Rheilffordd Cwm Taf."),
         ("What did Lady Charlotte Guest do at Dowlais?",
-         "Lady Charlotte married into the Guest family in 1833, at the age of twenty-one, and kept the accounts of the Dowlais works by double entry. With the help of Tegid and of Carnhuanawc, her chief helper, she translated the Mabinogion, printed at Llandovery in seven parts between 1838 and 1845, and in 1837 she laid the first stone of the Taff Vale Railway’s viaduct at Pontypridd.",
+         "Lady Charlotte married into the Guest family in 1833, at the age of twenty-one, and kept the accounts of the Dowlais works by double entry. With the help of Tegid and of Carnhuanawc, her chief helper, she translated the Mabinogion, printed at Llandovery in seven parts between 1838 and 1849, and in 1837 she laid the first stone of the Taff Vale Railway’s viaduct at Pontypridd.",
          "Beth wnaeth y Fonesig Charlotte Guest yn Nowlais?",
-         "Priododd y Fonesig Charlotte i deulu Guest yn 1833, yn un ar hugain oed, a chadwodd gyfrifon gwaith Dowlais drwy gofnod dwbl. Gyda help Tegid a Charnhuanawc, ei phrif gynorthwyydd, cyfieithodd y Mabinogion, a argraffwyd yn Llanymddyfri mewn saith rhan rhwng 1838 a 1845, ac yn 1837 gosododd garreg gyntaf traphont Rheilffordd Cwm Taf ym Mhontypridd."),
+         "Priododd y Fonesig Charlotte i deulu Guest yn 1833, yn un ar hugain oed, a chadwodd gyfrifon gwaith Dowlais drwy gofnod dwbl. Gyda help Tegid a Charnhuanawc, ei phrif gynorthwyydd, cyfieithodd y Mabinogion, a argraffwyd yn Llanymddyfri mewn saith rhan rhwng 1838 a 1849, ac yn 1837 gosododd garreg gyntaf traphont Rheilffordd Cwm Taf ym Mhontypridd."),
     ],
     "place-penfro.html": [
         ("Who was born in Pembroke Castle?",

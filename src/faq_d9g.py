@@ -48,9 +48,9 @@ FAQ = {
     ],
     "event-the-mabinogion-in-english.html": [
         ("Who first translated the Mabinogion into English?",
-         "Lady Charlotte Guest of Dowlais published the Mabinogion in English, with the Welsh text beside it, in seven parts from 1838 to 1845, and in three volumes in 1849. William Owen Pughe had translated a few of the stories before her, but the London Cymmrodorion’s plan to print the whole was never carried out.",
+         "Lady Charlotte Guest of Dowlais published the Mabinogion in English, with the Welsh text beside it, in seven parts from 1838 to 1849, and in three volumes in 1849. William Owen Pughe had translated a few of the stories before her, but the London Cymmrodorion’s plan to print the whole was never carried out.",
          "Pwy gyfieithodd y Mabinogion i’r Saesneg gyntaf?",
-         "Cyhoeddodd yr Arglwyddes Charlotte Guest o Ddowlais y Mabinogion yn Saesneg, gyda’r testun Cymraeg wrth ei ochr, mewn saith rhan o 1838 hyd 1845, ac mewn tair cyfrol yn 1849. Roedd William Owen Pughe wedi cyfieithu rhai o’r chwedlau o’i blaen, ond ni wireddwyd cynllun Cymmrodorion Llundain i argraffu’r cyfan."),
+         "Cyhoeddodd yr Arglwyddes Charlotte Guest o Ddowlais y Mabinogion yn Saesneg, gyda’r testun Cymraeg wrth ei ochr, mewn saith rhan o 1838 hyd 1849, ac mewn tair cyfrol yn 1849. Roedd William Owen Pughe wedi cyfieithu rhai o’r chwedlau o’i blaen, ond ni wireddwyd cynllun Cymmrodorion Llundain i argraffu’r cyfan."),
         ("Where did the Welsh text of the Mabinogion come from?",
          "It came from the Red Book of Hergest, a gathering of Welsh prose and poetry of about 1400 that holds all eleven stories. Mr Justice Bosanquet lent his copy through John Jones, Tegid, who copied it for Lady Charlotte one story at a time, in modern spelling fit for the press.",
          "O ble daeth testun Cymraeg y Mabinogion?",
