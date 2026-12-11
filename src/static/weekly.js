@@ -126,14 +126,15 @@
       (q.cr ? '<figcaption>' + T("Photo: ", "Llun: ") + esc(q.cr[0]) + (q.cr[1] ? ", " + (q.cr[2] ? '<a href="' + esc(q.cr[2]) + '" target="_blank" rel="noopener license">' + esc(q.cr[1]) + "</a>" : esc(q.cr[1])) : "") + "</figcaption>" : "") + "</figure>" : "";
     root.innerHTML = '<div class="wq-card"><div class="q-top"><span>' + T("Question ", "Cwestiwn ") + (G.i + 1) + " / " + n + "</span><span class=\"wq-sc\" aria-live=\"polite\" aria-atomic=\"true\">" + T("Score ", "Sgôr ") + '<b class="wq-sn">' + score + "</b>" +
       (PRACTICE ? " · " + T("practice", "ymarfer") : "") + '</span></div><div class="q-bar"><i style="width:' + (G.i / n * 100) + '%"></i></div>' +
-      '<p class="eyebrow wq-kind">' + eyebrow + "</p>" + pic + '<h3 class="wq-h">' + esc(L(q.h)) + "</h3>" +
+      '<p class="eyebrow wq-kind">' + eyebrow + "</p>" + pic + '<h3 class="wq-h" tabindex="-1">' + esc(L(q.h)) + "</h3>" +
       (q.t ? '<p class="wq-t">' + esc(L(q.t)) + "</p>" : "") + (q.c ? '<p class="wq-c">' + esc(L(q.c)) + "</p>" : "") +
       '<div class="answers wq-ans">' + q.o.map(function (o, i) { return '<button type="button" data-a="' + i + '">' + esc(L(o)) + "</button>"; }).join("") + "</div>" +
       '<div class="wq-fb" aria-live="polite"></div></div>';
     G.t0 = performance.now();
     var bs = root.querySelectorAll(".wq-ans button");
     Array.prototype.forEach.call(bs, function (b) { b.onclick = function () { answer(+b.dataset.a); }; });
-    if (G.i > 0 && bs[0]) bs[0].focus({ preventScroll: true });
+    /* the question first, then the choices: keyboard and screen-reader users hear it before the answers (audit, 11 Dec 2026) */
+    var qh = root.querySelector(".wq-h"); if (qh) qh.focus({ preventScroll: true });
     if (G.i > 0 && root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start", behavior: motion() });
   }
   function answer(a) {

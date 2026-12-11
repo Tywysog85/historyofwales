@@ -164,6 +164,7 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 16 * 60, "orme": 16 * 60 + 45,
           "dinasbran": 16 * 60,   # a hilltop walk: down again before a winter dusk
           "druids-circle-penmaenmawr": 16 * 60,   # a moorland walk: down again before a winter dusk
+          "deganwy": 16 * 60,   # the summit paths: down again before a winter dusk (audit, 11 Dec 2026)
           "chirk": 17 * 60}   # Chirk: last entry to the castle 4 PM, gardens shut at 4 in winter (National Trust; audit, 28 Nov 2026)
 
 # Opening hours for Plan a Day Out (outside recheck, 8 Dec 2026: a 1 PM start from Cardiff put Tinkinswood after it shut, and
@@ -179,12 +180,17 @@ HOURS = {
     "x-carew": ((600, 930, 1020), (660, 870, 900)),   # 11 AM to 3 PM in winter
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
+# Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
+# Deganwy summit paths at 6:20 PM in December, after dark); the planner leaves such a walk out rather than plan it after dusk.
+DAYLIGHT = {"deganwy", "eigiau"}
 
 
 def hours(pid, who, entry):
     """(summer, winter) opening hours as (opens, last entry, closes), or None when the place has no set hours."""
     if pid in HOURS:
         return HOURS[pid]
+    if pid in DAYLIGHT:
+        return ((0, 1170, 1230), (0, 930, 975))   # a hill walk from a town: in daylight
     if entry in ("outside",) or who in ("town",):
         return None
     if entry == "open" or who in ("land", "nrw"):
@@ -811,8 +817,8 @@ def pages():
             if len(pts) > 3:
                 am, pm = gmaps_halves(start, pts)
                 meet = S[route[(len(pts) - 1) // 2]]
-                gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("Morning route in Google Maps", "Taith y bore yn Google Maps")} ↗</a>'
-                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Afternoon route, from " + meet["en"], "Taith y prynhawn, o " + meet["cy"])} ↗</a>')
+                gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps")} ↗</a>'
+                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Second leg, from " + meet["en"], "Ail ran y daith, o " + meet["cy"])} ↗</a>')
             else:
                 gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
             acts = (f'<p class="vp-acts no-print">{gm}'
