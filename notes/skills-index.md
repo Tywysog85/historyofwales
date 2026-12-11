@@ -641,3 +641,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 10 December 2026, evening (word for word; short forms in SKILLS.md)**
 
 - What counts as 10 minutes (2,185 words), one page's translation note (welshtexts PAGES, proper_ CITES, NLS scans), visited-page check without a build, full build ~25 min (background): lines 3427–3431
+
+**New skills as of 11 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- Audit fixes (PARK_AT, DAYLIGHT, cite-on, cy credits), long read from a reader's question (popes), site-search gaps from GoatCounter, Archaeologia Cambrensis contents, Archaeology Data Service papers, recheck fixes (GROUPS, OWN_WELSH, CY_ANCHORS, PIC_ALT, PIN), grow an already topped-up page: lines 3434–3441
