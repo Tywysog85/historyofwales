@@ -527,7 +527,7 @@ FAQ = {
          "Pam ysgrifennodd Owain Glyndŵr Lythyr Pennal?",
          "Roedd Siarl VI am i’w gynghreiriad o Gymru fod yn rhwym wrtho mewn pethau ysbrydol yn ogystal â phethau tymhorol, a gofynnodd i Owain ystyried hawliau’r Pab Bened XIII o Avignon. Wedi cyngor o’i uchelwyr a’i glerigwyr ym Mhennal, cydnabu Owain Bened yn wir bab, i gryfhau’r gynghrair â Ffrainc."),
         ("What did the Pennal Letter say about universities?",
-         "The seventh article, the one Wales remembers best, asked that Wales should have two universities or places of general study, one in North Wales and the other in South Wales, in places to be decided by Owain’s ambassadors.",
+         "The seventh article, the one Wales remembers best, asked that Wales should have two universities or places of general study, one in north Wales and the other in south Wales, in places to be decided by Owain’s ambassadors.",
          "Beth ddywedodd Llythyr Pennal am brifysgolion?",
          "Gofynnodd y seithfed erthygl, yr un a gofir orau gan Gymru, am i Gymru gael dwy brifysgol neu fan astudio cyffredinol, un yng Ngogledd Cymru a’r llall yn Ne Cymru, mewn mannau i’w dewis gan lysgenhadon Owain."),
     ],
