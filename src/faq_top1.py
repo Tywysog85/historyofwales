@@ -529,7 +529,7 @@ FAQ = {
         ("What did the Pennal Letter say about universities?",
          "The seventh article, the one Wales remembers best, asked that Wales should have two universities or places of general study, one in north Wales and the other in south Wales, in places to be decided by Owain’s ambassadors.",
          "Beth ddywedodd Llythyr Pennal am brifysgolion?",
-         "Gofynnodd y seithfed erthygl, yr un a gofir orau gan Gymru, am i Gymru gael dwy brifysgol neu fan astudio cyffredinol, un yng Ngogledd Cymru a’r llall yn Ne Cymru, mewn mannau i’w dewis gan lysgenhadon Owain."),
+         "Gofynnodd y seithfed erthygl, yr un a gofir orau gan Gymru, am i Gymru gael dwy brifysgol neu fan astudio cyffredinol, un yng ngogledd Cymru a’r llall yn ne Cymru, mewn mannau i’w dewis gan lysgenhadon Owain."),
     ],
     "story-first-britons.html": [
         ("Where did the Britons come from?",
