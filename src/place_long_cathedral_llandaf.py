@@ -166,7 +166,7 @@ LONG["llandaf"] = dict(
         "Through the clear glass of the west window, the cathedral says, the Christ of Llandaf looks out to the wider world "
         "beyond.[[cite:g4c-ll-majestas]] Inside, the stones of every age stand together: the pre-Norman cross, Urban’s arch, "
         "Henry of Abergavenny’s nave, Jasper’s tower, Prichard’s spire and Pace’s great concrete arch.[[cite:lld-cadw-full,g4c-ll-history]]",
-        "When I stand on the green above and look down at the long church in its hollow by the Taf, I think of how many times "
+        "From the green above, the long church lies in its hollow by the Taf, and many times "
         "it has been laid low: by the Danes in 987, by the storms of 1703 and 1722, and by the land-mine of 1941. Each time it "
         "has risen again. Fourteen centuries after Dyfrig and Teilo, the church beside the Taf still keeps their names, and "
         "still looks outward from the valley where the faith of the Cymry was first planted.",
@@ -285,7 +285,7 @@ LONG["llandaf"] = dict(
         "Drwy wydr clir y ffenestr orllewinol, medd yr eglwys gadeiriol, mae Crist Llandaf yn edrych allan i’r byd ehangach y "
         "tu hwnt.[[cite:g4c-ll-majestas]] Y tu mewn, saif cerrig pob oes gyda’i gilydd: y groes o gyfnod cyn y Normaniaid, bwa "
         "Urban, corff eglwys Henry o’r Fenni, tŵr Siasbar, meindwr Prichard a bwa concrit mawr Pace.[[cite:lld-cadw-full,g4c-ll-history]]",
-        "Pan safaf ar y grîn uwchben ac edrych i lawr ar yr eglwys hir yn ei phant wrth y Taf, meddyliaf sawl gwaith y’i "
+        "O’r grîn uwchben, mae’r eglwys hir yn gorwedd yn ei phant wrth y Taf, a sawl gwaith y’i "
         "bwriwyd i lawr: gan y Daniaid yn 987, gan stormydd 1703 a 1722, a chan ffrwydryn tir 1941. Bob tro cododd eto. Bedair "
         "canrif ar ddeg wedi Dyfrig a Theilo, mae’r eglwys wrth y Taf yn dal i gadw eu henwau, ac yn dal i edrych allan o’r cwm "
         "lle plannwyd ffydd y Cymry gyntaf.",

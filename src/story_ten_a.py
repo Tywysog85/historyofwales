@@ -41,7 +41,7 @@ ADD["drowned-valleys"] = dict(en=[
     "!! indu-elan",
     "## Water and Light from the Hills",
     "The valleys still do their work today. The reservoirs of the Elan and the Claerwen hold some 199 million tonnes of water, sent east to Birmingham along the 73-mile aqueduct.[[cite:stena-drowned-valleys-hydro]][[cite:stena-drowned-valleys-dams]] Since 1997 the water has made electricity too. Five turbines at the foot of the dams and in the Foel Tower can make up to 3.9 megawatts between them, and the power runs by underground cable to Rhayader and on into the National Grid.[[cite:stena-drowned-valleys-hydro]]",
-    "When I stand below Claerwen, with the white water pouring over its stone face, I think of all the hands that built these dams: the navvies in their wooden huts, the Italian masons, and the families of the district who gave the workmen a bed. And I think of the homes beneath the water. The lakes are beautiful, and they are Welsh lakes, filled by the rain that falls on the hills of Wales.",
+    "The stone face of Claerwen, with the white water pouring over it, recalls all the hands that built these dams: the navvies in their wooden huts, the Italian masons, and the families of the district who gave the workmen a bed. The homes beneath the water are remembered too. The lakes are beautiful, and they are Welsh lakes, filled by the rain that falls on the hills of Wales.",
 ], cy=[
     "## Claerwen: Argae Olaf Cwm Elan",
     "Roedd cynllun Birmingham wedi edrych ymhellach i’r gorllewin hefyd erioed, at Glaerwen, yr afon sy’n ymuno ag Elan uwchlaw Caban Coch. Roedd y peirianwyr wedi bwriadu codi tair argae lai yno, ond yn y diwedd dewisasant godi un fawr yn eu lle. Daliodd rhyfel y gwaith yn ôl am flynyddoedd, a dim ond yn 1946 y dechreuodd.[[cite:stena-drowned-valleys-build]]",
@@ -53,7 +53,7 @@ ADD["drowned-valleys"] = dict(en=[
     "!! indu-elan",
     "## Dŵr a Goleuni o’r Bryniau",
     "Mae’r cymoedd yn dal i wneud eu gwaith heddiw. Mae cronfeydd Elan a Chlaerwen yn dal tua 199 miliwn tunnell o ddŵr, a anfonir tua’r dwyrain i Birmingham ar hyd y draphont ddŵr 73 milltir.[[cite:stena-drowned-valleys-hydro]][[cite:stena-drowned-valleys-dams]] Ers 1997 mae’r dŵr yn gwneud trydan hefyd. Gall pum tyrbin wrth droed yr argaeau ac yn Nhŵr y Foel wneud hyd at 3.9 megawat rhyngddynt, ac mae’r pŵer yn rhedeg drwy gebl tanddaearol i Raeadr Gwy ac ymlaen i’r Grid Cenedlaethol.[[cite:stena-drowned-valleys-hydro]]",
-    "Pan safaf islaw Claerwen, a’r dŵr gwyn yn tywallt dros ei hwyneb carreg, meddyliaf am yr holl ddwylo a gododd yr argaeau hyn: y nafis yn eu cytiau pren, seiri maen yr Eidal, a theuluoedd yr ardal a roddodd wely i’r gweithwyr. A meddyliaf am y cartrefi dan y dŵr. Mae’r llynnoedd yn hardd, a llynnoedd Cymreig ydynt, wedi’u llenwi gan y glaw sy’n disgyn ar fryniau Cymru.",
+    "Mae wyneb carreg Claerwen, a’r dŵr gwyn yn tywallt drosto, yn dwyn i gof yr holl ddwylo a gododd yr argaeau hyn: y nafis yn eu cytiau pren, seiri maen yr Eidal, a theuluoedd yr ardal a roddodd wely i’r gweithwyr. Cofir hefyd am y cartrefi dan y dŵr. Mae’r llynnoedd yn hardd, a llynnoedd Cymreig ydynt, wedi’u llenwi gan y glaw sy’n disgyn ar fryniau Cymru.",
 ])
 
 # ---------------------------------------------------------------- the terraces

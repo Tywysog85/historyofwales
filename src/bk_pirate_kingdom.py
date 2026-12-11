@@ -124,7 +124,7 @@ P_EN = [
     "The name lived on in Wales. In the church at Penmachno a stone of the early Christian centuries, marked with the sign of Christ, says that ‘Carausius lies here in this heap of stones’. That Carausius was a later man, but a family of Gwynedd still chose the admiral’s name for a son, and I tell the story of that stone on my page about the stones of Wales." + _c("hk"),
     "## Reading More",
     "Gilbert, Wilson and Blackett tell this story in chapter 10 of The Holy Kingdom (Bantam, 1998), with family trees of the imperial house. The Genealogy of Iestyn son of Gwrgan is in the Iolo Manuscripts of 1848, and Caron, Allectus and Asclepiodotus are in Peter Roberts’s Chronicle of the Kings of Britain of 1811, both free to read online. My pages on the coins of Wales, on Helen, on Macsen and on Andragathius carry the story on." + _c("hk", "iolo352", "tys"),
-    "Carausius is one of the great forgotten kings of Britain: a Christian king of Glamorgan, in the Welsh records, who held the narrow seas against the strongest empire in the world. When I stand in the field at Caermead, with the Vale quiet all round, it is easy to picture his ships riding at anchor in Milford Haven, and of the schools he opened in the towns of Britain.",
+    "Carausius is one of the great forgotten kings of Britain: a Christian king of Glamorgan, in the Welsh records, who held the narrow seas against the strongest empire in the world. The field at Caermead lies quiet in the Vale today, yet his ships once rode at anchor in Milford Haven, and his schools opened in the towns of Britain.",
 ]
 
 P_CY = [
@@ -180,7 +180,7 @@ P_CY = [
     "Bu’r enw fyw yng Nghymru. Yn eglwys Penmachno mae carreg o’r canrifoedd Cristnogol cynnar, ac arwydd Crist arni, yn dweud bod ‘Carausius yn gorwedd yma yn y garnedd hon o feini’. Gŵr diweddarach oedd y Carausius hwnnw, ond dewisodd teulu yng Ngwynedd enw’r llyngesydd i fab o hyd, ac rwy’n adrodd hanes y garreg honno ar fy nhudalen am feini Cymru." + _c("hk"),
     "## Darllen Rhagor",
     "Mae Gilbert, Wilson a Blackett yn adrodd yr hanes hwn ym mhennod 10 o The Holy Kingdom (Bantam, 1998), gyda choed teulu’r tylwyth ymerodrol. Mae Ach Iestyn ap Gwrgant yn Llawysgrifau Iolo 1848, ac mae Caron, Allectus ac Asclepiodotus yn Chronicle of the Kings of Britain Peter Roberts o 1811, ill dau i’w darllen am ddim ar-lein. Mae fy nhudalennau ar ddarnau arian Cymru, ar Elen, ar Facsen ac ar Andragathius yn dilyn yr hanes ymlaen." + _c("hk", "iolo352", "tys"),
-    "Mae Carawn yn un o frenhinoedd mawr anghofiedig Prydain: brenin Cristnogol ym Morgannwg, yn y cofnodion Cymreig, a ddaliodd y moroedd cul yn erbyn yr ymerodraeth gryfaf yn y byd. Pan safaf yn y cae yng Nghaermead, a’r Fro’n dawel o gwmpas, mae’n hawdd dychmygu ei longau’n gorwedd wrth angor yn Aberdaugleddau, ac am yr ysgolion a agorodd yn nhrefi Prydain.",
+    "Mae Carawn yn un o frenhinoedd mawr anghofiedig Prydain: brenin Cristnogol ym Morgannwg, yn y cofnodion Cymreig, a ddaliodd y moroedd cul yn erbyn yr ymerodraeth gryfaf yn y byd. Mae’r cae yng Nghaermead yn dawel yn y Fro heddiw, ond gorweddai ei longau unwaith wrth angor yn Aberdaugleddau, ac agorodd ei ysgolion yn nhrefi Prydain.",
 ]
 
 STORY = dict(id="pirate-kingdom-carausius", era="roman", art="ship", mins=12, figs={},

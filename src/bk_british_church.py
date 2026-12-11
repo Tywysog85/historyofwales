@@ -146,7 +146,7 @@ P_EN = [
     "!! place-stdavids",
     "## Reading More",
     "Bede’s own account is in his Ecclesiastical History of the English Nation, book II, chapter 2, free to read in the old Giles translation. The Welsh side is in Peter Roberts’s Chronicle of the Kings of Britain (1811), whose notes give Dunod’s answer in Welsh and English, and in R. W. Morgan’s History of Britain from the Flood to A.D. 700. The years of the battle of Chester and of Elfoddw’s change are in the Annals of Wales. Gerald of Wales tells of the archbishops of St Davids in his Itinerary through Wales, and Wilson and Blackett give their view of the two churches in the eighth chapter of Where Jesus Is Buried (2021).",
-    "The seven bishops walking to the oak are among the bravest people in our history. They were offered peace at the price of their church’s freedom, and they asked their people first, and then they said no, politely and firmly. When I stand by the Dee at Bangor-on-Dee, where nothing is left of the great monastery, I remember the 1,200 who went out to pray and did not come home.",
+    "The seven bishops walking to the oak are among the bravest people in our history. They were offered peace at the price of their church’s freedom, and they asked their people first, and then they said no, politely and firmly. By the Dee at Bangor-on-Dee nothing is left of the great monastery, but Wales remembers the 1,200 who went out to pray and did not come home.",
 ]
 
 P_CY = [
@@ -198,7 +198,7 @@ P_CY = [
     "!! place-stdavids",
     "## Darllen Rhagor",
     "Mae hanes Beda ei hun yn ei Hanes Eglwysig Cenedl y Saeson, llyfr II, pennod 2, i’w ddarllen am ddim yn hen gyfieithiad Giles. Mae’r ochr Gymreig yn The Chronicle of the Kings of Britain gan Peter Roberts (1811), y mae ei nodiadau’n rhoi ateb Dunod yn Gymraeg ac yn Saesneg, ac yn History of Britain from the Flood to A.D. 700 gan R. W. Morgan. Mae blynyddoedd brwydr Caerlleon a newid Elfoddw yn Annales Cambriae. Mae Gerallt Gymro yn sôn am archesgobion Tyddewi yn ei Hanes y Daith Trwy Gymru, a rhydd Wilson a Blackett eu barn am y ddwy eglwys yn wythfed bennod Where Jesus Is Buried (2021).",
-    "Mae’r saith esgob yn cerdded at y dderwen ymhlith y bobl ddewraf yn ein hanes. Cynigiwyd heddwch iddynt am bris rhyddid eu heglwys, a gofynasant i’w pobl yn gyntaf, ac yna dywedasant na, yn gwrtais ac yn gadarn. Pan safaf wrth y Ddyfrdwy ym Mangor Is-coed, lle nad oes dim ar ôl o’r fynachlog fawr, cofiaf y 1,200 a aeth allan i weddïo ac na ddaethant adref.",
+    "Mae’r saith esgob yn cerdded at y dderwen ymhlith y bobl ddewraf yn ein hanes. Cynigiwyd heddwch iddynt am bris rhyddid eu heglwys, a gofynasant i’w pobl yn gyntaf, ac yna dywedasant na, yn gwrtais ac yn gadarn. Wrth y Ddyfrdwy ym Mangor Is-coed nid oes dim ar ôl o’r fynachlog fawr, ond mae Cymru’n cofio’r 1,200 a aeth allan i weddïo ac na ddaethant adref.",
 ]
 
 STORY = dict(id="british-church-said-no", era="saints", art="book", mins=13, figs={},
