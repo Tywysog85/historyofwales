@@ -204,8 +204,10 @@ VISIT = {
     "bigpit": V("amg", "https://museum.wales/bigpit/", "NP4 9XP", "free",
                 note=("A small charge for the underground tour; book ahead in busy times.", "Tâl bach am y daith dan ddaear; archebwch o flaen llaw ar adegau prysur.")),
     "stfagans": V("amg", "https://museum.wales/stfagans/", "CF5 6XB", "free"),
-    "llanystumdwy": V("council", "https://www.gwynedd.llyw.cymru/en-gb/libraries-archives-and-culture/museums-and-the-arts/the-lloyd-george-museum", "LL52 0SH", "ticket",
-                      note=("The museum opens from April to October.", "Mae’r amgueddfa ar agor o Ebrill i Hydref.")),
+    "llanystumdwy": V("council", "https://www.gwynedd.llyw.cymru/en-gb/libraries-archives-and-culture/museums-and-the-arts/the-lloyd-george-museum", "LL52 0SH", "partfree",
+                      # audit, 11 Dec 2026, item 2: the museum and Highgate are separate, and the museum shuts in winter
+                      note=("The village, Lloyd George’s grave by the Dwyfor and the outside of Highgate, his boyhood home, are free to see all year. The Lloyd George Museum (paid) opens from April to October; Highgate is a separate building from the museum, so check with Gwynedd Council whether it is open.",
+                            "Mae’r pentref, bedd Lloyd George ger afon Dwyfor a thu allan Highgate, cartref ei fachgendod, i’w gweld am ddim drwy’r flwyddyn. Mae Amgueddfa Lloyd George (tâl mynediad) ar agor o Ebrill i Hydref; mae Highgate yn adeilad ar wahân i’r amgueddfa, felly gwiriwch gyda Chyngor Gwynedd a yw ar agor.")),
     "yrysgwrn": V(("the Eryri National Park Authority", "Awdurdod Parc Cenedlaethol Eryri"), "https://www.snowdonia.gov.wales/visiting/yr-ysgwrn", "", "ticket"),
     "wmc": V(("Wales Millennium Centre", "Canolfan Mileniwm Cymru"), "https://www.wmc.org.uk/en/what-we-do/our-building-and-people/our-building", "CF10 5AL", "free",
              note=("The building is open to walk into; shows are ticketed.", "Gallwch gerdded i mewn i’r adeilad; mae tocynnau i’r sioeau.")),

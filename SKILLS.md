@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Plan a Day Out: tour-only and outside-only Cadw sites; keyboard focus** (audit, 11 Dec 2026): `CADW_VISIT` in `src/visitplan.py` gives a Cadw site with no place page its own entry key (`tour` = never auto-added; `exterior`), minutes and note; a ready-made day's alternative goes in `DECEMBER` (any dated alternative day). After Show me another / Remove, `visitplan.js` focuses the new or next stop's h3 and speaks the change in `#vp-say`. Scripts-off fallbacks: put the list in `<noscript>` with the anchor id (map.html `#kingdoms`, `_kingdoms_noscript()` in build.py); test with Playwright `javaScriptEnabled:false`.
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
 

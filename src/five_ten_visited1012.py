@@ -252,10 +252,10 @@ ADD["person:shirley-bassey"] = dict(
         "## Two Chart Records",
         "In 2007 her single The Living Tree entered the singles chart at number 37. Her first chart single had entered the chart "
         "fifty years, two months and eighteen days before, and with that she set a record in 2007: top forty singles in Britain "
-        "across fifty years, from 1957 to 2007.[[cite:tv-bbc-bassey-bio]] A second record came in 2020, when her album I Owe It "
-        "All To You made her the first female artist with a top forty album in seven consecutive decades.[[cite:g57-oc-bassey2020]] From the clubs of Cardiff to the "
-        "Palladium, from Goldfinger to the dance floors of the 1990s, the voice of Tiger Bay has kept Wales in the charts "
-        "for longer than anyone.",
+        "across fifty years, from 1957 to 2007.[[cite:tv-bbc-bassey-bio]] From the clubs of Cardiff to the Palladium, from "
+        "Goldfinger to the dance floors of the 1990s, the voice of Tiger Bay kept singing, and a second record came in 2020, "
+        "when her album I Owe It All To You made her the first female artist with a top forty album in seven consecutive "
+        "decades.[[cite:g57-oc-bassey2020]]",
     ],
     cy=[
         "## Pwy a Ddarganfu Shirley Bassey?",
@@ -315,9 +315,9 @@ ADD["person:shirley-bassey"] = dict(
         "## Dwy Record Siart",
         "Yn 2007 aeth ei sengl The Living Tree i’r siart senglau yn rhif 37. Roedd ei sengl siart gyntaf wedi mynd i’r siart "
         "hanner can mlynedd, dau fis a deunaw diwrnod cyn hynny, a chyda hynny gosododd record yn 2007: senglau yn neugain uchaf "
-        "Prydain dros hanner can mlynedd, o 1957 hyd 2007.[[cite:tv-bbc-bassey-bio]] Daeth ail record yn 2020, pan wnaeth ei "
-        "halbwm I Owe It All To You hi’r artist benywaidd gyntaf i gael albwm yn y deugain uchaf mewn saith degawd yn olynol.[[cite:g57-oc-bassey2020]] O glybiau Caerdydd i’r Palladium, o "
-        "Goldfinger i loriau dawns y 1990au, mae llais Tiger Bay wedi cadw Cymru yn y siartiau yn hwy na neb.",
+        "Prydain dros hanner can mlynedd, o 1957 hyd 2007.[[cite:tv-bbc-bassey-bio]] O glybiau Caerdydd i’r Palladium, o "
+        "Goldfinger i loriau dawns y 1990au, daliodd llais Tiger Bay i ganu, a daeth ail record yn 2020, pan wnaeth ei "
+        "halbwm I Owe It All To You hi’r artist benywaidd gyntaf i gael albwm yn y deugain uchaf mewn saith degawd yn olynol.[[cite:g57-oc-bassey2020]]",
     ],
 )
 
@@ -381,8 +381,8 @@ ADD["person:henry-morgan"] = dict(
         "Governor Modyford was recalled, and his successor turned against the use of privateers to defend Jamaica. Morgan "
         "soon followed Modyford to England as a prisoner.[[cite:pt-hmorgan-dwb]]",
         "He did not stay one for long. The man from Llanrhymni soon won the favour of King Charles II, and on 23 January "
-        "1674 he was made deputy governor of the island he had defended.[[cite:pt-hmorgan-dwb]] The prisoner had come home "
-        "a knight, and the Welsh admiral of the Caribbean went back to Jamaica to govern it.",
+        "1674 he was made deputy governor of the island he had defended.[[cite:pt-hmorgan-dwb]] Charles II knighted Morgan "
+        "in England, and Morgan returned to Jamaica as deputy governor.",
     ],
     cy=[
         "## Y Fatsien Gynnau wrth y Bar",
@@ -442,8 +442,8 @@ ADD["person:henry-morgan"] = dict(
         "Sbaen. Galwyd y Llywodraethwr Modyford yn ôl, a throdd ei olynydd yn erbyn defnyddio preifatîriaid i amddiffyn "
         "Jamaica. Cyn hir dilynodd Morgan Modyford i Loegr yn garcharor.[[cite:pt-hmorgan-dwb]]",
         "Nid felly y bu’n hir. Enillodd y gŵr o Lanrhymni ffafr y Brenin Siarl II yn fuan, ac ar 23 Ionawr 1674 fe’i gwnaed "
-        "yn ddirprwy lywodraethwr yr ynys a amddiffynnodd.[[cite:pt-hmorgan-dwb]] Roedd y carcharor wedi dod adref yn "
-        "farchog, ac aeth llyngesydd Cymreig y Caribî yn ôl i Jamaica i’w llywodraethu.",
+        "yn ddirprwy lywodraethwr yr ynys a amddiffynnodd.[[cite:pt-hmorgan-dwb]] Urddodd Siarl II Morgan yn farchog "
+        "yn Lloegr, a dychwelodd Morgan i Jamaica yn ddirprwy lywodraethwr.",
     ],
 )
 

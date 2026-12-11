@@ -57,6 +57,7 @@
     S.forEach(function (s, i) {
       if (route.indexOf(i) >= 0 || ex[s.id] || !ks[s.k]) return;
       if (s.e === "outside" && !outside) return;
+      if (s.e === "tour") return;   /* open only on booked tour dates: never added by the planner (audit, 11 Dec 2026) */
       if (free && s.e === "ticket") return;
       if (km(start, pos[i]) > radius) return;
       cand.push(i);
@@ -243,7 +244,7 @@
     var wl = s.href ? '<a class="wl" href="' + s.href + '">' + name + "</a>" : s.url ? '<a class="wl" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + name + "</a>" : "";
     var pic = s.pic ? '<span class="vp-pic" aria-hidden="true"><img src="' + esc(s.pic) + '" alt="" width="96" height="96" loading="lazy" decoding="async"></span>'
       : '<span class="vp-pic ic" aria-hidden="true"><svg><use href="' + (D.sp || "sprite.svg") + '#i-' + s.ill + '"/></svg></span>';
-    return '<li class="vp-stop' + (wl ? " wl-card" : "") + '" data-k="' + s.k + '"><span class="vp-n">' + n + '</span><div class="vp-b">' +
+    return '<li class="vp-stop' + (wl ? " wl-card" : "") + '" data-k="' + s.k + '" data-id="' + esc(s.id) + '"><span class="vp-n">' + n + '</span><div class="vp-b">' +
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
       (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
@@ -438,6 +439,11 @@
       var q = document.getElementById("vp-q"); if (q && q.dataset.at) { q.value = ""; delete q.dataset.at; } if (q) q.focus();
     });
   });
+  function announce(m) {
+    var el = document.getElementById("vp-say");
+    if (!el) { el = document.createElement("p"); el.id = "vp-say"; el.className = "vh"; el.setAttribute("role", "status"); outEl.parentNode.insertBefore(el, outEl); }
+    el.textContent = ""; setTimeout(function () { el.textContent = m; }, 50);
+  }
   outEl.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
     if (!b || !current) return;
@@ -447,9 +453,19 @@
       st.p = ids.filter(function (x) { return x !== id && (current.start.first == null || x !== S[current.start.first].id); });
       if (st.x.indexOf(id) < 0) st.x.push(id);
       st.nf = b.dataset.drop ? 1 : 0;
+      var at = ids.indexOf(id), was = S.filter(function (x) { return x.id === id; })[0], gone = was ? T(was.en, was.cy) : "";
       go(false);
-      var back = outEl.querySelector(".vp-plan");
-      if (back) back.scrollIntoView({ block: "nearest" });
+      /* keyboard focus stays on the plan (audit, 11 Dec 2026, item 4): the new stop after "Show me another", the next stop after
+         "Remove", and a short spoken note of the change; it used to fall back to the page body */
+      var now = current ? current.route.map(function (j) { return S[j].id; }) : [], to = null;
+      if (b.dataset.swap) to = now.filter(function (x) { return ids.indexOf(x) < 0; })[0] || null;
+      if (!to && now.length) to = now[Math.min(at, now.length - 1)];
+      var li = to ? outEl.querySelector('.vp-stop[data-id="' + to + '"]') : null, h3 = li ? li.querySelector("h3") : null;
+      var said = h3 ? h3.textContent : "";
+      announce(b.dataset.swap ? (said ? T(gone + " replaced by " + said + ".", "Rhoddwyd " + said + " yn lle " + gone + ".") : T(gone + " removed.", "Tynnwyd " + gone + "."))
+                         : T(gone + " removed." + (said ? " Next stop: " + said + "." : ""), "Tynnwyd " + gone + "." + (said ? " Yr arhosiad nesaf: " + said + "." : "")));
+      if (h3) { h3.tabIndex = -1; h3.focus({ preventScroll: true }); li.scrollIntoView({ block: "nearest" }); }
+      else { var back = outEl.querySelector(".vp-plan"); if (back) back.scrollIntoView({ block: "nearest" }); }
     } else if (b.id === "vp-print") {
       window.print();
     } else if (b.id === "vp-copy") {

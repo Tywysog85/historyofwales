@@ -348,7 +348,6 @@ visit/brecon
 visit/cardiff
 visit/ceredigion
 visit/eryri
-visit/gower
 visit/llyn
 visit/maldwyn
 visit/meirionnydd
