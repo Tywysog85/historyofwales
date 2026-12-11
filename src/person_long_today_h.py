@@ -49,12 +49,12 @@ CITES["ch-hack"] = src("History Hack", "History Hack", "History Hack: Dissecting
     url="https://historyhack.podbean.com/e/history-hack-dissecting-the-legend-of-king-arthur/")
 
 KA = (B, "Caleb Howells", "King Arthur: The Man Who Conquered Europe", "Amberley, 2019",
-      "Arthur as a real king of the Britons, and the war in Gaul and against Rome in Geoffrey’s history traced to the campaign of Macsen Wledig and his general Andragathius.",
-      "Arthur fel brenin go iawn ar y Brythoniaid, a’r rhyfel yng Ngâl ac yn erbyn Rhufain yn hanes Sieffre wedi’i olrhain i ymgyrch Macsen Wledig a’i gadfridog Andragathius.",
+      "Howells argues that Arthur was a real king of the Britons, and that the war in Gaul and against Rome in Geoffrey’s history grew from the campaign of Macsen Wledig and his general Andragathius.",
+      "Mae Howells yn dadlau mai brenin go iawn ar y Brythoniaid oedd Arthur, ac mai o ymgyrch Macsen Wledig a’i gadfridog Andragathius y tyfodd y rhyfel yng Ngâl ac yn erbyn Rhufain yn hanes Sieffre.",
       "https://www.theportobellobookshop.com/9781445690834")
 TK = (B, "Caleb Howells", "The Trojan Kings of Britain: Myth or History?", "Amberley, 2024",
-      "Brutus and the first kings of the Britons weighed with chronology, archaeology, language and genetics, and found to rest on real events.",
-      "Brutus a brenhinoedd cyntaf y Brythoniaid wedi’u pwyso ag amseryddiaeth, archaeoleg, iaith a geneteg, a’u cael yn seiliedig ar ddigwyddiadau go iawn.",
+      "Howells weighs Brutus and the first kings of the Britons with chronology, archaeology, language and genetics, and argues that their story rests on real events.",
+      "Mae Howells yn pwyso Brutus a brenhinoedd cyntaf y Brythoniaid ag amseryddiaeth, archaeoleg, iaith a geneteg, ac yn dadlau bod eu hanes yn seiliedig ar ddigwyddiadau go iawn.",
       "https://www.theportobellobookshop.com/9781398112759")
 
 LONG["caleb-howells"] = dict(
@@ -98,7 +98,7 @@ LONG["caleb-howells"] = dict(
         "He has taken the case to listeners as well as readers. On 4 June 2021 he joined the History Hack podcast for a half-hour episode on his book, in which the hosts described it as an attempt to sift the truth from the endless legend that surrounds King Arthur.[[cite:ch-hack]] His articles for TheCollector, written for a general audience, carry the same arguments to readers around the world, and each ends with a short note on the writer and his two books.[[cite:ch-tc-europe]]",
         "## Why His Work Matters to Wales",
         "Much of what Caleb Howells has written is about Wales, even when the title does not say so. His Arthur is a man of the Britons, the forefathers of the Cymry; his Andragathius served Macsen Wledig, the emperor whom the kings of Wales named as their ancestor; his Camelot is Caerwent and his Athrwys a king of Gwent; and his Brutus is the founder named in the Welsh chronicles. A reader who starts with his books will find the same people on this site, told from the Welsh sources: Macsen and Elen, Andragathius, the two King Arthurs, Athrwys son of Meurig, Caerwent and Caerleon, and Brutus himself.",
-        "His books sit on the site’s Books and Authors shelf among the writers on the age of the kings, and the old texts he works from can be read here free: Geoffrey’s history in its Welsh form as the Brut Tysilio, the Historia Brittonum in Giles’s translation, and the Dream of Macsen Wledig in the Library. Read his books beside them, and the road from the old books to the real history of the Britons is plain to see.",
+        "His books sit on the site’s Books and Authors shelf among the writers on the age of the kings, and the old texts he works from can be read here free: Geoffrey’s history in its Welsh form as the Brut Tysilio, the Historia Brittonum in Giles’s translation, and the Dream of Macsen Wledig in the Library. Read his books beside them, and follow his case, step by step, from the old books to the history of the Britons as he reads it.",
         "-> story-andragathius.html | Andragathius: Arthur I, the general of Macsen Wledig",
         "-> story-arthur-ii.html | Arthur II: Athrwys son of Meurig, King of Gwent",
         "-> story-two-king-arthurs.html | The two King Arthurs",
@@ -150,7 +150,7 @@ LONG["caleb-howells"] = dict(
         "Mae wedi mynd â’r achos at wrandawyr yn ogystal â darllenwyr. Ar 4 Mehefin 2021 ymunodd â phodlediad History Hack am bennod hanner awr ar ei lyfr, lle disgrifiodd y cyflwynwyr ef fel ymgais i nithio’r gwir o’r chwedl ddiddiwedd sy’n amgylchynu’r Brenin Arthur.[[cite:ch-hack]] Mae ei erthyglau i TheCollector, a ysgrifennwyd i gynulleidfa gyffredinol, yn cludo’r un dadleuon at ddarllenwyr ledled y byd, a daw pob un i ben gyda nodyn byr ar yr awdur a’i ddau lyfr.[[cite:ch-tc-europe]]",
         "## Pam Mae ei Waith yn Bwysig i Gymru",
         "Mae llawer o’r hyn a ysgrifennodd Caleb Howells yn ymwneud â Chymru, hyd yn oed pan nad yw’r teitl yn dweud hynny. Gŵr o’r Brythoniaid, cyndeidiau’r Cymry, yw ei Arthur; gwasanaethodd ei Andragathius Facsen Wledig, yr ymerawdwr a enwai brenhinoedd Cymru fel eu cyndad; Caer-went yw ei Gamelot a brenin Gwent yw ei Athrwys; a’i Frutus yw’r sylfaenydd a enwir yng nghroniclau Cymru. Bydd darllenydd sy’n dechrau gyda’i lyfrau yn canfod yr un bobl ar y wefan hon, wedi’u hadrodd o’r ffynonellau Cymraeg: Macsen ac Elen, Andragathius, y ddau Frenin Arthur, Athrwys fab Meurig, Caer-went a Chaerllion, a Brutus ei hun.",
-        "Mae ei lyfrau ar silff Llyfrau ac Awduron y wefan ymhlith awduron oes y brenhinoedd, a gellir darllen yr hen destunau y mae’n gweithio ohonynt yma am ddim: hanes Sieffre yn ei ffurf Gymraeg fel Brut Tysilio, yr Historia Brittonum yng nghyfieithiad Giles, a Breuddwyd Macsen Wledig yn y Llyfrgell. Darllenwch ei lyfrau ochr yn ochr â hwy, ac mae’r ffordd o’r hen lyfrau i hanes go iawn y Brythoniaid yn eglur i’w gweld.",
+        "Mae ei lyfrau ar silff Llyfrau ac Awduron y wefan ymhlith awduron oes y brenhinoedd, a gellir darllen yr hen destunau y mae’n gweithio ohonynt yma am ddim: hanes Sieffre yn ei ffurf Gymraeg fel Brut Tysilio, yr Historia Brittonum yng nghyfieithiad Giles, a Breuddwyd Macsen Wledig yn y Llyfrgell. Darllenwch ei lyfrau ochr yn ochr â hwy, a dilynwch ei achos, gam wrth gam, o’r hen lyfrau i hanes y Brythoniaid fel y mae ef yn ei ddarllen.",
         "-> story-andragathius.html | Andragathius: Arthur I, cadfridog Macsen Wledig",
         "-> story-arthur-ii.html | Arthur II: Athrwys fab Meurig, Brenin Gwent",
         "-> story-two-king-arthurs.html | Y ddau Frenin Arthur",
