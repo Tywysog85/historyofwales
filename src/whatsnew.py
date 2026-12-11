@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-11", "Caleb Howells: Arthur, Andragathius and the Trojan Kings", "Caleb Howells: Arthur, Andragathius a Brenhinoedd Troea",
+     "A new page on Caleb Howells, the historian who traces Arthur’s wars in Europe to Macsen Wledig’s general Andragathius, places Camelot at Caerwent, weighs Athrwys of Gwent, and finds real history behind Brutus in The Trojan Kings of Britain.",
+     "Tudalen newydd ar Caleb Howells, yr hanesydd sy’n olrhain rhyfeloedd Arthur yn Ewrop i Andragathius, cadfridog Macsen Wledig, yn gosod Camelot yng Nghaer-went, yn pwyso Athrwys o Went, ac yn canfod hanes go iawn y tu ôl i Frutus yn The Trojan Kings of Britain.",
+     "person-caleb-howells.html"),
     ("2026-12-09", "James Mansergh and the Elan Valley Dams", "James Mansergh ac Argaeau Cwm Elan",
      "James Mansergh’s page has grown: railways through Wales, twenty years of patience before Birmingham’s water scheme, the four dams of the Elan Valley opened in 1904, water carried 73 miles by gravity alone, and Claerwen, the second stage.",
      "Mae tudalen James Mansergh wedi tyfu: rheilffyrdd drwy Gymru, ugain mlynedd o amynedd cyn cynllun dŵr Birmingham, pedwar argae Cwm Elan a agorwyd yn 1904, dŵr a gariwyd 73 milltir drwy ddisgyrchiant yn unig, a Chlaerwen, yr ail gam.",

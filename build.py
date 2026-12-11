@@ -6774,6 +6774,12 @@ def search_index():
     # Clearer results (third outside review, 20 Nov 2026): a result that is one part of a bigger page ("Saint Dyfrig" on
     # Saints of Gwent, a castle on the castles map) names that page in its top line instead of a bare "Page" or "Place",
     # so two results with the same title can be told apart. search.js shows w in place of the kind.
+    # every writer on Books and authors opens at their card (Ifan, 11 Dec 2026: site searches for "caleb howells" found nothing)
+    items += [dict(k="page", t=a["name"], c=a["name"], u=f'books-and-authors-{a["shelf"]}.html#a-{a["id"]}', y=[a["dates"] or "Author", a["dates"] or "Awdur"],
+                   b=[a["en"], a["cy"]], e="modern", w=["Books and authors", "Llyfrau ac awduron"]) for a in AU.AUTHORS if a.get("shelf")]
+    # "athrwys" opens the Arthur II long read first (site search, 11 Dec 2026), not the kings named ab Athrwys
+    items.append(dict(k="person", t="Athrwys ap Meurig (Arthur II)", c="Athrwys ap Meurig (Arthur II)", u="story-arthur-ii.html", y=["Long read", "Darlleniad hir"],
+                      b=["Athrwys son of Meurig, King of Gwent and Glamorgan, the second King Arthur.", "Athrwys fab Meurig, Brenin Gwent a Morgannwg, yr ail Frenin Arthur."], e="saints"))
     items += menu_search_items(items)   # every page in the Menu is in search and Browse Everything too (second 30 Nov 2026 review)
     whole = {x["u"]: (x["t"], x["c"]) for x in items if "#" not in x["u"]}
     whole["castles.html"] = ("On the castles map", "Ar fap y cestyll")
