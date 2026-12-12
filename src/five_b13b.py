@@ -82,7 +82,7 @@ _c("f13b-bom-moggridge", ("Bradford on Avon Museum", "Amgueddfa Bradford on Avon
 _c("f13b-dwb-frost", _DWBS, "FROST, JOHN (1784–1877), Chartist", _DWB,
    ("The arrest of the Chartist Henry Vincent on 7 May 1839 and his confinement in Monmouth gaol stirred the miners and "
     "ironworkers of Monmouthshire, and despite Frost’s counsels of moderation the movement there got out of hand; "
-    "at a secret meeting at the Coach and Horses Inn in Blackwood on Friday 2 November 1839 it was decided to hold a "
+    "at a secret meeting at the Coach and Horses Inn in Blackwood in early November 1839 it was decided to hold a "
     "great demonstration at Newport in the early hours of Monday morning, by three contingents, one led by Frost from "
     "Blackwood, one under Zephaniah Williams from Ebbw Vale and one from Pontypool under William Jones; the tempestuous "
     "night caused their plans to miscarry, and in front of the Westgate Hotel they were fired on by troops placed there "
@@ -92,7 +92,7 @@ _c("f13b-dwb-frost", _DWBS, "FROST, JOHN (1784–1877), Chartist", _DWB,
     "until his death on 27 July 1877, in his ninety-third year.",
     "Cynhyrfodd arestio’r Siartydd Henry Vincent ar 7 Mai 1839 a’i garcharu yn Nhrefynwy lowyr a gweithwyr haearn Sir "
     "Fynwy, ac er gwaethaf cyngor Frost i gymedroli aeth y mudiad yno y tu hwnt i reolaeth; "
-    "mewn cyfarfod cudd yn nhafarn y Coach and Horses yng Nghoed-duon ddydd Gwener 2 Tachwedd 1839 penderfynwyd cynnal "
+    "mewn cyfarfod cudd yn nhafarn y Coach and Horses yng Nghoed-duon ddechrau Tachwedd 1839 penderfynwyd cynnal "
     "gwrthdystiad mawr yng Nghasnewydd yn oriau mân fore Llun, gan dair mintai, un dan Frost o Goed-duon, un dan "
     "Zephaniah Williams o Lynebwy ac un o Bont-y-pŵl dan William Jones; aeth eu cynlluniau ar chwâl oherwydd y noson "
     "dymhestlog, ac o flaen Gwesty’r Westgate taniodd milwyr a osodwyd yno hanner awr ynghynt arnynt; newidiwyd y "
@@ -715,7 +715,7 @@ ADD["town:town-blackwood"] = dict(
         "## The Night of the March",
         "The spring and summer of 1839 had stirred the valleys. The arrest of the Chartist speaker Henry Vincent on 7 May and his imprisonment at Monmouth roused the miners and ironworkers of Monmouthshire, and though John Frost counselled them to be patient, the movement grew beyond holding back.[[cite:f13b-dwb-frost]]",
         "Five years after Moggridge died, his town gave its name to that night. At the secret meeting at the Coach and "
-        "Horses in Blackwood on Friday 2 November 1839, the Chartists agreed to march on Newport in the early hours of "
+        "Horses in Blackwood in early November 1839, the Chartists agreed to march on Newport in the early hours of "
         "Monday, in three contingents: one led by John Frost from Blackwood, one under Zephaniah Williams from Ebbw "
         "Vale, and one from Pontypool under William Jones.[[cite:f13b-dwb-frost]]",
         "The night was wild with storm, and their plans went astray in the rain and the cold November dark. When the marchers reached "
@@ -750,7 +750,7 @@ ADD["town:town-blackwood"] = dict(
         "## Noson yr orymdaith",
         "Roedd gwanwyn a haf 1839 wedi cynhyrfu’r cymoedd. Cododd arestio’r areithydd Siartaidd Henry Vincent ar 7 Mai a’i garcharu yn Nhrefynwy lowyr a gweithwyr haearn Sir Fynwy, ac er i John Frost eu cynghori i fod yn amyneddgar, tyfodd y mudiad y tu hwnt i’w ddal yn ôl.[[cite:f13b-dwb-frost]]",
         "Bum mlynedd wedi marw Moggridge, rhoddodd ei dref ei henw i’r noson honno. Yn y cyfarfod cudd yn y Coach and "
-        "Horses yng Nghoed-duon ddydd Gwener 2 Tachwedd 1839, cytunodd y Siartwyr i orymdeithio ar Gasnewydd yn oriau "
+        "Horses yng Nghoed-duon ddechrau Tachwedd 1839, cytunodd y Siartwyr i orymdeithio ar Gasnewydd yn oriau "
         "mân fore Llun, mewn tair mintai: un dan John Frost o Goed-duon, un dan Zephaniah Williams o Lynebwy, ac un o "
         "Bont-y-pŵl dan William Jones.[[cite:f13b-dwb-frost]]",
         "Roedd y noson yn wyllt gan storm, ac aeth eu cynlluniau ar chwâl yn y glaw a thywyllwch oer mis Tachwedd. Pan gyrhaeddodd y "

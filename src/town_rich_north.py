@@ -859,7 +859,7 @@ LONG["town-llanystumdwy"] = dict(rich=True, en=[
     "## From Eifionydd to Downing Street",
     "He passed his final law examination in 1884, won the Caernarfon Boroughs in 1890 and campaigned across Wales for Cymru Fydd. He was Chancellor of the Exchequer from 1908, Minister of Munitions in 1915 and Prime Minister from December 1916 to October 1922, and he died at Llanystumdwy on 26 March 1945.[[cite:pm-dlg-dwb]]",
     "## Visiting",
-    "The Lloyd George Museum tells the story of his life, with the Versailles Treaty and ‘Lloyd George’s crown’, the first old age pension paid in Wales, and with it is Highgate, his childhood home, where Uncle Lloyd’s shoemaking workshop and the garden of his boyhood can be seen. He is buried, as he wished, on the wooded slope above the Dwyfor near his home.[[cite:g23-gwynedd-lgmuseum,pm-dlg-dwb]]",
+    "The Lloyd George Museum tells the story of his life, with the Versailles Treaty and ‘Lloyd George’s crown’, the first old age pension paid in Wales, and close by is Highgate, his childhood home, where Uncle Lloyd’s shoemaking workshop and the garden of his boyhood can be seen. He is buried, as he wished, on the wooded slope above the Dwyfor near his home.[[cite:g23-gwynedd-lgmuseum,pm-dlg-dwb]]",
 ], cy=[
     "Llanystumdwy, ger afon Dwyfor, yw’r pentref lle magwyd David Lloyd George, a lle mae’n gorwedd. Daeth y bachgen a fagwyd yng nghartref ei ewythr y crydd yn Brif Weinidog.[[cite:pm-dlg-dwb,g23-gwynedd-lgmuseum]]",
     "|| Cartref bore oes Lloyd George | Highgate[[cite:g23-gwynedd-lgmuseum]]",
@@ -870,7 +870,7 @@ LONG["town-llanystumdwy"] = dict(rich=True, en=[
     "## O Eifionydd i Downing Street",
     "Pasiodd ei arholiad terfynol yn y gyfraith yn 1884, enillodd Fwrdeistrefi Caernarfon yn 1890 ac ymgyrchodd ar hyd Cymru dros Gymru Fydd. Bu’n Ganghellor y Trysorlys o 1908, yn Weinidog Arfau yn 1915 ac yn Brif Weinidog o Ragfyr 1916 hyd Hydref 1922, a bu farw yn Llanystumdwy ar 26 Mawrth 1945.[[cite:pm-dlg-dwb]]",
     "## Ymweld",
-    "Mae Amgueddfa Lloyd George yn adrodd hanes ei fywyd, gyda Chytundeb Versailles a ‘choron Lloyd George’, y pensiwn henoed cyntaf a dalwyd yng Nghymru, a chyda hi mae Highgate, cartref ei blentyndod, lle gellir gweld gweithdy crydd Yncl Lloyd a gardd ei fachgendod. Mae wedi’i gladdu, fel y dymunodd, ar y llethr coediog uwchben afon Dwyfor ger ei gartref.[[cite:g23-gwynedd-lgmuseum,pm-dlg-dwb]]",
+    "Mae Amgueddfa Lloyd George yn adrodd hanes ei fywyd, gyda Chytundeb Versailles a ‘choron Lloyd George’, y pensiwn henoed cyntaf a dalwyd yng Nghymru, a gerllaw mae Highgate, cartref ei blentyndod, lle gellir gweld gweithdy crydd Yncl Lloyd a gardd ei fachgendod. Mae wedi’i gladdu, fel y dymunodd, ar y llethr coediog uwchben afon Dwyfor ger ei gartref.[[cite:g23-gwynedd-lgmuseum,pm-dlg-dwb]]",
 ])
 
 LONG["town-penrhyndeudraeth"] = dict(rich=True, en=[

@@ -121,7 +121,7 @@ PLACES = [
  ("aberystwyth-castle", "Aberystwyth Castle and the King’s Mint", "Castell Aberystwyth a Bathdy’r Brenin", "tudor", 52.4133, -4.0895, "1637", "castle", "Aberystwyth_Castle",
   "The castle on the headland at Aberystwyth, where Thomas Bushell’s mint struck Welsh silver for Charles I from 1637 to 1642. It held out for the King until April 1646 and was blown up in 1649.",
   "Y castell ar y pentir yn Aberystwyth, lle bathodd bathdy Thomas Bushell arian Cymru i Siarl I o 1637 hyd 1642. Daliodd dros y Brenin hyd fis Ebrill 1646 a chwythwyd ef i fyny yn 1649."),
- ("dyfi-furnace", "Dyfi Furnace", "Ffwrnais Dyfi", "revival", 52.5307, -3.9437, "c. 1755", "wheel", "Dyfi_Furnace",
+ ("dyfi-furnace", "Dyfi Furnace", "Ffwrnais Dyfi", "revival", 52.5382, -3.9403, "c. 1755", "wheel", "Dyfi_Furnace",
   "A charcoal blast furnace of about 1755 beside the falls of the Einion, on a site where silver and lead had been worked in the 1600s. Its great waterwheel still turns, and Cadw keeps it open free.",
   "Ffwrnais chwyth golosg o tua 1755 wrth raeadr afon Einion, ar safle lle gweithid arian a phlwm yn yr 1600au. Mae ei holwyn ddŵr fawr yn dal i droi, ac mae Cadw yn ei chadw ar agor am ddim."),
  ("llywernog", "Llywernog silver-lead mine", "Mwynfa arian a phlwm Llywernog", "industrial", 52.4097, -3.8617, "1700s", "wheel", "Llywernog_Mine",
