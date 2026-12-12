@@ -9,18 +9,13 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Every card on the site links to a 10+ minute page (Ifan, 1 Dec; not this week, but must be done; list `notes/cards-to-ten.md`): new pages for cards with none: Symbols and lawbooks DONE 3 Dec (PR 1266); Caergwrle and Raglan castles left, in the castles stream, and 1,559 card-linked pages under 10 minutes, done first inside the 350-a-week stream. Link each card when its page goes live.
 - New pages that can't reach 10 minutes (about 600): only after every page is 10+ (hillforts rule), from about February. Saints (10 minutes where the sources carry it, Ifan 3 Dec; else 5 minutes) and the shorter castles are the exceptions and go ahead now.
 
-## This week, Mon 7 to Sat 12 Dec
+## From Mon 14 Dec (nightly runs restart after the usage reset; times in project memory)
 
-- Existing pages straight to 10+ minutes begins (about 350 a week). First: the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt (Ifan 5 Dec), then /mnt/project-files/stats/gsc-short-pages-4dec.md, highest showings first.
-- Book pages batch 4, Mon 14 to Tue 15 Dec (Ifan approved 6 Dec): about 15 to 20 more new long reads from the uploaded books (items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`), plus 8 long reads from books in the site's own Library (items 71 to 78).
-- The daily and weekly streams carry on.
-- From Mon 7 Dec: universities, 6 a day at 9 AM (hub and 3 live 4 Dec; list `/mnt/project-files/universities/`); Welsh poets' poems, about 15 a week from 10:30 AM; Welsh spelling and grammar check (Cysill) and the weekly search (Google and Bing) improvements at 12 PM, every Monday; the 19 long reads still at 8 to 9 minutes grown to 10+ at 1 PM (`/mnt/project-files/long-reads-to-ten/list.md`).
-- Daily: lost-place long reads like Epynt, 3 a day at 2:13 PM, Powys first (`epynt-style-stories.md`).
-- From Fri 11 Dec, after the book pages: the 36 new hillforts at 10 minutes (Ifan approved 1 Dec; list `/mnt/project-files/hillforts/list.md`, hillfort thread).
-- Tue 15 Dec (and the 15th of each month): check whether the old-address forwarding can be taken out.
-- Abbeys and priories (Tintern first), then the most historic churches; list `notes/cathedrals-abbeys-todo.md`, hub /en/churches.
-- Dams and reservoirs: 29 left, about 4 a day (Trawsfynydd, Ffestiniog, Dinorwig, Nant-y-moch next); list `notes/dams-reservoirs-todo.md`.
-- Daily: saints, Dictionary of Welsh Biography people and Coflein sites (10:07 AM, the PC needs Allow); searched and visited pages to 10 minutes (now weekly, Mondays 11 AM, Ifan 6 Dec); 6 PM notes tidy.
+- Existing pages straight to 10+ minutes (about 350 a week): the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt, then /mnt/project-files/stats/gsc-short-pages-4dec.md; searched and visited pages (/mnt/project-files/seo/visited-pages-check-9dec.md) to 10+ with new titles.
+- Book pages batch 4 (Mon 14 to Tue 15 Dec; items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`, plus Library long reads 71 to 78); batch 5 from Wed 16 Dec.
+- Streams: castles, saints, poets' poems (about 15 a week), cantrefi, abbeys and churches (`notes/cathedrals-abbeys-todo.md`, hub /en/churches), dams (`notes/dams-reservoirs-todo.md`), the 36 hillforts (`/mnt/project-files/hillforts/list.md`), Epynt-style lost-place stories (Powys first), Dictionary people and Coflein sites (PC needs Allow), new topics, Archaeologia Cambrensis, site-review fixes, Sutton Hoo, audio off.
+- The 11 newest university pages need In Brief and FAQ (all 33 live 9 Dec).
+- Mondays: Cysill and the weekly search improvements. The 15th of each month: can the old-address forwarding come out?
 
 ## Library English, in detail (Ifan 26 Nov)
 
@@ -61,7 +56,7 @@ Checks and tidying:
 
 ## Last
 
-- The Listen audio for every page, once every page is at least 10 minutes, only when Ifan says go (paid Azure budget £15 to £20 a month at most, cost shown first).
+- Audio is off from 14 Dec (Ifan 10 Dec; files kept, one build switch). If it comes back: only the most visited pages, when Ifan says go (budget £15 to £20 a month, cost first).
 - Then visit audio guides, days out, Ask a historian, and zoomable maps.
 - The ~600 new pages that can't reach 10 minutes.
 
@@ -69,9 +64,6 @@ Checks and tidying:
 
 - The Twelve Ages ebook: final (1 Dec); Ifan checks outside proofs, then uploads it to the Ko-fi Shop (£4.99).
 - Shop: sellers chosen 1 Dec (Ko-fi Shop for ebooks, Redbubble for prints); Ifan uploads the 11 prints in `D:\Website\Redbubble prints` (Conwy when he finishes it) and sends both shop links for the Buy buttons; the donation button mockups.
-- Audio (optional): Nia for the 105 Cymraeg long reads (~£23).
-- Azure refund (£138.62, filed 28 Nov): follow up.
-- GitHub Support ticket 5022655 (Actions): send a nudge (was due 1 Dec).
 - Testing the site with people new to it (navigation review item 18).
 - Library full texts of the pre-1900 defenders' books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd), if wanted.
 - The Myvyrian Archaiology: fetch it via the PC?
