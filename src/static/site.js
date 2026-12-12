@@ -269,13 +269,23 @@
   if (standalone) return;
   var today = new Date().toISOString().slice(0, 10), days = (get("hc-days") || "").split(",").filter(Boolean);
   if (days.indexOf(today) < 0) { days.push(today); put("hc-days", days.slice(-30).join(",")); }
-  var force = /[?&]install=1/.test(q), ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !/crios|fxios/i.test(navigator.userAgent);
+  var ua = navigator.userAgent, ipados = /macintosh/i.test(ua) && navigator.maxTouchPoints > 1;
+  var force = /[?&]install=1/.test(q), ios = (/iphone|ipad|ipod/i.test(ua) || ipados) && !/crios|fxios|edgios/i.test(ua);
+  /* computers: Firefox and Safari have no one-click install, so they get the box with written steps instead */
+  var pc = !ipados && !/mobi|android|iphone|ipad|ipod/i.test(ua), firefox = /firefox/i.test(ua);
+  var safari = /macintosh/i.test(ua) && /safari/i.test(ua) && !/chrome|chromium|edg|opr|firefox/i.test(ua);
   var want = force || (days.length >= 3 && !get("hc-install-no"));
   var prompt = null;
   function show() {
     if (d.querySelector(".install-bar")) return;
     var b = d.createElement("div"); b.className = "install-bar"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", T("Add to your home screen", "Ychwanegu at eich sgrin gartref"));
-    var how = ios ? T("Tap the Share button, then “Add to Home Screen”.", "Tapiwch y botwm Rhannu, yna “Add to Home Screen”.") : T("One tap puts it on your home screen, like an app. It works offline too.", "Un tap ac mae ar eich sgrin gartref, fel ap. Mae’n gweithio heb y we hefyd.");
+    var how = prompt ? T("One tap puts it on your home screen, like an app. It works offline too.", "Un tap ac mae ar eich sgrin gartref, fel ap. Mae’n gweithio heb y we hefyd.")
+      : ios ? T("Tap the Share button, then “Add to Home Screen”.", "Tapiwch y botwm Rhannu, yna “Add to Home Screen”.")
+      : safari ? T("In the menu bar choose File, then “Add to Dock”, or press ⌘D to add it to your bookmarks.", "Yn y bar dewislen dewiswch File, yna “Add to Dock”, neu pwyswch ⌘D i’w ychwanegu at eich nodau tudalen.")
+      : firefox && /windows/i.test(ua) ? T("Click the web app icon at the right of the address bar, then “Add to taskbar”. It opens like an app. Or press Ctrl+D to add it to your bookmarks.", "Cliciwch eicon yr ap gwe ar ochr dde’r bar cyfeiriad, yna “Add to taskbar”. Mae’n agor fel ap. Neu pwyswch Ctrl+D i’w ychwanegu at eich nodau tudalen.")
+      : !pc ? T("Open the browser menu (⋮), then “Add to Home screen”.", "Agorwch ddewislen y porwr (⋮), yna “Add to Home screen”.")
+      : /edg\//i.test(ua) ? T("Press Ctrl+D to add it to your favourites, so it’s always one click away.", "Pwyswch Ctrl+D i’w ychwanegu at eich ffefrynnau, fel ei fod bob amser un clic i ffwrdd.")
+      : T("Press Ctrl+D (⌘D on a Mac) to add it to your bookmarks, so it’s always one click away.", "Pwyswch Ctrl+D (⌘D ar Mac) i’w ychwanegu at eich nodau tudalen, fel ei fod bob amser un clic i ffwrdd.");
     b.innerHTML = '<img src="icon-192.png" alt=""><p><b>' + T("Keep Wales close", "Cadwch Gymru’n agos") + "</b>" + how + '</p><div class="row"><button type="button" class="no">' + T("Not now", "Dim nawr") + "</button>" + (prompt ? '<button type="button" class="go">' + T("Add it", "Ychwanegu") + "</button>" : "") + "</div>";
     d.body.appendChild(b);
     b.querySelector(".no").addEventListener("click", function () { put("hc-install-no", today); b.remove(); });
@@ -283,7 +293,7 @@
     if (go) go.addEventListener("click", function () { b.remove(); prompt.prompt(); prompt.userChoice.then(function (c) { if (c.outcome !== "accepted") put("hc-install-no", today); }); prompt = null; });
   }
   addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); prompt = e; if (want) setTimeout(show, 6000); });
-  if (want && (ios || force)) setTimeout(show, force ? 500 : 6000);
+  if (want && (ios || pc || force)) setTimeout(show, force ? 1500 : 6000);
 })();
 
 /* What's new: "New" labels on news added since someone's last look, and a red dot on the menu until they have seen the
