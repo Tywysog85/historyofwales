@@ -648,3 +648,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - SKILLS.md short forms moved 12 Dec 2026 (8–9 Dec added, 7–8 Dec pointers, older short forms: new pages, sources, look and speed, running the work): lines 3445–3468
 - SKILLS.md "Build checks" short forms moved 12 Dec 2026 (audit_checks, read_time, IndexNow loop, home summary, UK date, book pages, long reads subjects): lines 3473–3480
+
+**New skills as of 12 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- Bulk review fixes, searched-question long read, Plan a Day Out closed/appt/winter/duplicates and tour/exterior/focus, skills check, Guto'r Glyn by agreement, books box line, "I stood" lines, install box on every PC browser: lines 3485–3493
