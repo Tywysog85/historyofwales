@@ -645,3 +645,6 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 11 December 2026, evening (word for word; short forms in SKILLS.md)**
 
 - Audit fixes (PARK_AT, DAYLIGHT, cite-on, cy credits), long read from a reader's question (popes), site-search gaps from GoatCounter, Archaeologia Cambrensis contents, Archaeology Data Service papers, recheck fixes (GROUPS, OWN_WELSH, CY_ANCHORS, PIC_ALT, PIN), grow an already topped-up page: lines 3434–3441
+
+- SKILLS.md short forms moved 12 Dec 2026 (8–9 Dec added, 7–8 Dec pointers, older short forms: new pages, sources, look and speed, running the work): lines 3445–3468
+- SKILLS.md "Build checks" short forms moved 12 Dec 2026 (audit_checks, read_time, IndexNow loop, home summary, UK date, book pages, long reads subjects): lines 3473–3480
