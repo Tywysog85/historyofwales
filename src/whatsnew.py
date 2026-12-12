@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
+     "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
+     "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
+     "story-when-did-wales-become-a-country.html"),
     ("2026-12-11", "Wales and the Popes", "Cymru a’r Pabau",
      "A new long read: why no pope ever turned on the English kings for their wars on Wales, from the British bishops at Augustine’s Oak and Gerald of Wales’s three journeys to Rome, to Innocent III freeing the Welsh princes in 1212 and Owain Glyndŵr’s Pennal Letter of 1406.",
      "Erthygl newydd: pam na throdd yr un Pab erioed ar frenhinoedd Lloegr am eu rhyfeloedd ar Gymru, o esgobion y Brythoniaid yn Nerwen Awstin a thair taith Gerallt Gymro i Rufain, hyd Innocent III yn rhyddhau tywysogion Cymru yn 1212 a Llythyr Pennal Owain Glyndŵr yn 1406.",
