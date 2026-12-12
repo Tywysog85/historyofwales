@@ -14,7 +14,7 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 ## Tier 1: the most visited and most important (write first)
 
 - [ ] Castell Coch (Cardiff): castle [Cadw]
-- [x] Cardiff Castle (Cardiff): Roman fort and castle → done by the castles plan
+Done entries (with live addresses) moved word for word to `notes/archive/coflein-sites-done.md` on 12 Dec 2026.
 - [ ] Manorbier Castle (Pembrokeshire): castle, birthplace of Gerald of Wales
 - [ ] Denbigh Castle and town walls (Denbighshire): castle [Cadw]
 - [ ] Cilgerran Castle (Pembrokeshire): castle [Cadw]
@@ -30,50 +30,21 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] Flint Castle (Flintshire): castle [Cadw]
 - [ ] Swansea Castle (Swansea): castle [Cadw]
 - [ ] Ogmore Castle and stepping stones (Vale of Glamorgan): castle [Cadw]
-- [x] Ewenny Priory (Vale of Glamorgan): priory [Cadw] → https://historyofwales.cymru/en/places/ewenny-priory (23 Nov)
-- [x] St Dogmaels Abbey (Pembrokeshire): abbey [Cadw] → https://historyofwales.cymru/en/places/st-dogmaels-abbey (23 Nov)
 - [ ] Margam Abbey and Margam Castle (Neath Port Talbot): abbey and house
-- [x] Brecon Cathedral (Powys): cathedral → https://historyofwales.cymru/en/places/brecon-cathedral (23 Nov)
-- [x] Llangorse crannog (Powys): royal island of Brycheiniog → https://historyofwales.cymru/en/places/llangorse-crannog (23 Nov)
 - [ ] Dinas Powys hillfort (Vale of Glamorgan): early medieval court
-- [x] Dyffryn Ardudwy burial chamber (Gwynedd): burial chamber [Cadw] (https://historyofwales.cymru/en/places/dyffryn-ardudwy-chambered-tomb, 30 Nov)
-- [x] Capel Garmon burial chamber (Conwy): burial chamber [Cadw] (https://historyofwales.cymru/en/places/capel-garmon-chambered-tomb, 30 Nov)
-- [x] St Lythans burial chamber (Vale of Glamorgan): burial chamber [Cadw] (https://historyofwales.cymru/en/places/st-lythans-chambered-tomb, 30 Nov)
-- [x] Carreg Coetan Arthur (Pembrokeshire): burial chamber [Cadw] (https://historyofwales.cymru/en/places/carreg-coetan-arthur-chambered-tomb, 30 Nov)
-- [x] Trefignath burial chamber (Anglesey): burial chamber [Cadw] (https://historyofwales.cymru/en/places/trefignath-chambered-tomb, 1 Dec)
-- [x] Lligwy burial chamber (Anglesey): burial chamber [Cadw] (https://historyofwales.cymru/en/places/lligwy-burial-chamber, 1 Dec)
-- [x] Gors Fawr stone circle (Pembrokeshire): stone circle (https://historyofwales.cymru/en/places/gors-fawr-stone-circle, 1 Dec)
-- [x] Carn Menyn and the Preseli bluestones (Carn Goedog) (Pembrokeshire): bluestone quarries (https://historyofwales.cymru/en/places/carn-menyn-bluestones, 1 Dec)
-- [x] Druids' Circle, Penmaenmawr (Conwy): stone circle (https://historyofwales.cymru/en/places/druids-circle-penmaenmawr, 2 Dec)
-- [x] Harold's Stones, Trellech (Monmouthshire): standing stones (https://historyofwales.cymru/en/places/harolds-stones-trellech, 2 Dec)
-- [x] Penrhos Feilw standing stones (Anglesey): standing stones [Cadw] (https://historyofwales.cymru/en/places/penrhosfeilw-standing-stones, 2 Dec)
 - [ ] Garn Boduan and Garn Fadryn (Gwynedd): hillforts of Llŷn
 - [ ] Pen Dinas, Aberystwyth (Ceredigion): hillfort
 - [ ] Moel Arthur and Penycloddiau (Denbighshire): hillforts of the Clwydian Range
 - [ ] Foel Drygarn (Pembrokeshire): hillfort
 - [ ] Garn Goch (Carmarthenshire): hillfort
 - [ ] Crug Hywel (Table Mountain) (Powys): hillfort
-- [x] Castell Collen (Powys): Roman fort (https://historyofwales.cymru/en/places/castell-collen, 2 Dec)
-- [x] Caer Gai (Gwynedd): Roman fort (https://historyofwales.cymru/en/places/caer-gai, 3 Dec)
-- [x] Sarn Helen (Wales): Roman road (already a page: https://historyofwales.cymru/en/events/sarn-helen)
-- [x] Bersham Ironworks (Wrexham): ironworks (https://historyofwales.cymru/en/places/bersham-ironworks, 3 Dec)
-- [x] Aberdulais Tin Works and falls (Neath Port Talbot): tinworks (https://historyofwales.cymru/en/places/aberdulais-tin-works, 4 Dec)
-- [x] Rhondda Heritage Park (Lewis Merthyr Colliery) (Rhondda): colliery (https://historyofwales.cymru/en/places/rhondda-heritage-park, 3 Dec)
 - [ ] National Slate Museum and Dinorwig Quarry (Gwynedd): slate quarry
-- [x] Pontypridd Old Bridge (Rhondda Cynon Taf): bridge by William Edwards (https://historyofwales.cymru/en/places/pontypridd-old-bridge, 3 Dec)
-- [x] Nant Gwrtheyrn (Gwynedd): quarry village, Welsh language centre (https://historyofwales.cymru/en/places/nant-gwrtheyrn, 4 Dec)
-- [x] Ffestiniog Railway and Porthmadog harbour (Gwynedd): railway and port (already told on /en/events/the-ffestiniog-railway-opens, 7 Dec)
-- [x] Plas Newydd, Llangollen (Denbighshire): house of the Ladies of Llangollen (https://historyofwales.cymru/en/places/plas-newydd-llangollen, 4 Dec)
-- [x] Gwydir Castle and Gwydir Uchaf Chapel (already /en/places/gwydir-castle, 7 Dec) (Conwy): house and chapel [Cadw (chapel)]
-- [x] Llancaiach Fawr (Caerphilly): Tudor manor, Civil War (/en/places/llancaiach-fawr, 7 Dec)
-- [x] Tredegar House (Newport): house (/en/places/tredegar-house, 7 Dec)
 - [ ] St Govan's Chapel (Pembrokeshire): chapel
 - [ ] Maesyronnen Chapel (Powys): oldest nonconformist chapel
 - [ ] Tabernacl, Morriston (Swansea): chapel
 - [ ] Soar-y-Mynydd (Ceredigion): chapel
 - [ ] Rug Chapel and Llangar Church (Denbighshire): chapel and church [Cadw]
 - [ ] Partrishow Church (Patricio) (Powys): church and screen
-- [x] National War Memorial, Cardiff (Cardiff): memorial (/en/places/national-war-memorial-cardiff, 7 Dec)
 
 ## Tier 2: worth a page
 
@@ -91,20 +62,9 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 - [ ] St Quintin's Castle, Llanblethian (Vale of Glamorgan): castle [Cadw]
 - [ ] Haverfordwest Priory and Castle (Pembrokeshire): priory and castle [Cadw]
 - [ ] Denbigh Friary and Leicester's Church (Denbighshire): friary and church [Cadw]
-- [x] Penarth Fawr medieval hall (Gwynedd): hall house [Cadw] (/en/places/penarth-fawr, 7 Dec)
 - [ ] Capel Lligwy (Anglesey): chapel [Cadw]
-- [x] Bodowyr burial chamber (Anglesey): burial chamber [Cadw] (/en/places/bodowyr-chambered-tomb, 7 Dec)
-- [x] Presaddfed burial chamber (Anglesey): burial chamber [Cadw] (/en/places/presaddfed-chambered-tomb, 7 Dec)
-- [x] Din Dryfol burial chamber (Anglesey): burial chamber [Cadw] (/en/places/din-dryfol-chambered-tomb, 7 Dec)
-- [x] Ty Newydd burial chamber (Anglesey): burial chamber [Cadw] (/en/places/ty-newydd-chambered-tomb, 7 Dec)
-- [x] Caer Leb (Anglesey): enclosure [Cadw] (/en/places/caer-leb-romano-british-farm, 8 Dec)
-- [x] Castell Bryn Gwyn (Anglesey): henge [Cadw] (/en/places/castell-bryngwyn-prehistoric-enclosure, 8 Dec)
-- [x] Ty Mawr and Tregwehelydd standing stones (Anglesey): standing stones [Cadw] (/en/places/ty-mawr-standing-stone, 8 Dec)
 - [~] Pen-y-Wyrlod long barrow (Powys): long barrow [Cadw] (8 Dec: no real photo on Commons; Coflein 92191 calls it Penywyrlod Long Cairn, Talgarth; needs a picture first)
 - [ ] Dyffryn (Gwernvale and Ty Isaf) Black Mountains tombs (Powys): chambered tombs
-- [x] Bryn Cader Faner (Gwynedd): cairn circle (/en/places/bryn-cader-faner-cairn-circle, 9 Dec)
-- [x] Maen Llia and Maen Madoc (Powys): standing stones (/en/places/maen-llia-standing-stone, 9 Dec)
-- [x] Cerrig Duon (Powys): stone circle (/en/places/cerrig-duon-stone-circle, 9 Dec)
 - [ ] Llech y Tribedd and Pentre Ifan's neighbours (Llech y Drybedd) (Pembrokeshire): burial chamber
 - [ ] Coetan Arthur, St Davids Head (Pembrokeshire): burial chamber
 - [ ] Gop Cairn, Trelawnyd (Flintshire): great cairn
