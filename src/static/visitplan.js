@@ -16,6 +16,8 @@
              dEn: r[14], dCy: r[15], pic: r[16], ill: r[17], note: r[18] ? [r[18], r[19]] : null, h: r[20] || null };
   });
   var IX = {}; S.forEach(function (s, i) { IX[s.id] = i; });
+  var AL = D.X || {};   /* old stop ids in shared links: the same place under its one id (audit, 12 Dec 2026) */
+  Object.keys(AL).forEach(function (k) { if (IX[AL[k]] != null && IX[k] == null) IX[k] = IX[AL[k]]; });
   var ROAD = D.C[0], KMH = D.C[1], PARK = D.C[2], LUNCH = D.C[3];
   function T(en, cy) { return CY ? cy : en; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -57,7 +59,7 @@
     S.forEach(function (s, i) {
       if (route.indexOf(i) >= 0 || ex[s.id] || !ks[s.k]) return;
       if (s.e === "outside" && !outside) return;
-      if (s.e === "tour") return;   /* open only on booked tour dates: never added by the planner (audit, 11 Dec 2026) */
+      if (s.e === "tour" || s.e === "appt" || s.e === "closed") return;   /* tour dates, by appointment or closed: never added by the planner (audits, 11 and 12 Dec 2026) */
       if (free && s.e === "ticket") return;
       if (km(start, pos[i]) > radius) return;
       cand.push(i);
@@ -248,7 +250,9 @@
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
       (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
-      (lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
+      (lateH && !lateH[2] ? '<p class="vp-note vp-late">' + T("Closed at this time of year: check the official page for any special opening days, or remove it.",
+        "Ar gau yr adeg hon o’r flwyddyn: gwiriwch y dudalen swyddogol am unrhyw ddiwrnodau agor arbennig, neu tynnwch ef.") + "</p>" :
+       lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
         "Gorau yng ngolau dydd: mae’r diwrnod hwn yn ei gyrraedd ar ôl " + hm(lateH[1]) + ". Gadewch yn gynt, neu tynnwch ef.") + "</p>" :
        lateH ? '<p class="vp-note vp-late">' + T("This place opens " + hm(lateH[0]) + " to " + hm(lateH[2]) + ", last entry " + hm(lateH[1]) + ": this day reaches it too late. Leave earlier, or remove it.",
         "Mae’r lle hwn ar agor " + hm(lateH[0]) + " hyd " + hm(lateH[2]) + ", mynediad olaf " + hm(lateH[1]) + ": mae’r diwrnod hwn yn ei gyrraedd yn rhy hwyr. Gadewch yn gynt, neu tynnwch ef.") + "</p>" : "") + '<p class="vp-links">' + links + "</p></div>" + pic + wl + "</li>";
@@ -350,8 +354,8 @@
     st.f = q.get("f") === "1" ? 1 : 0;
     st.o = q.get("o") === "1" ? 1 : 0;
     st.t = Math.min(900, Math.max(420, +q.get("t") || 600));
-    st.p = q.get("p") ? q.get("p").split(",").filter(function (x) { return IX[x] != null; }) : null;
-    st.x = q.get("x") ? q.get("x").split(",") : [];
+    st.p = q.get("p") ? q.get("p").split(",").filter(function (x) { return IX[x] != null; }).map(function (x) { return S[IX[x]].id; }) : null;
+    st.x = q.get("x") ? q.get("x").split(",").map(function (x) { return AL[x] || x; }) : [];
     st.nf = q.get("nf") === "1" ? 1 : 0;
     return true;
   }

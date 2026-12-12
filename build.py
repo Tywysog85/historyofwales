@@ -2087,7 +2087,7 @@ def status_line(pid):
     st = VS.STATUS.get(pid)
     if not st:
         return ""
-    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> <a href="{e(st["url"])}" target="_blank" rel="noopener">{bi("Museum Wales", "Amgueddfa Cymru")} ↗</a>'
+    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> <a href="{e(st["url"])}" target="_blank" rel="noopener">{bi(*st.get("by", ("Museum Wales", "Amgueddfa Cymru")))} ↗</a>'
             f' <small>({bi("checked " + st["checked"][0], "gwiriwyd " + st["checked"][1])})</small></span>')
 
 
@@ -2104,8 +2104,9 @@ def visit_box(pl):
         wn = w if isinstance(w, tuple) else VS.WHO[w]
         rows += (f'<div><dt>{bi("Also", "Hefyd")}</dt><dd>{bi(e(wn[0][0].upper() + wn[0][1:] + ": " + wen), e(wn[1][0].upper() + wn[1][1:] + ": " + wcy))}'
                  + (f' <a href="{e(u)}" target="_blank" rel="noopener">{bi("Their page", "Eu tudalen")} ↗</a>' if u else "") + "</dd></div>")
-    rows += f'<div><dt>{bi("Entry", "Mynediad")}</dt><dd>{bi(ent_en, ent_cy)}</dd></div>'
     st = status_line(pid)
+    if not st:   # a place closed for now shows no prices (audit, 12 Dec 2026, item 1)
+        rows += f'<div><dt>{bi("Entry", "Mynediad")}</dt><dd>{bi(ent_en, ent_cy)}</dd></div>'
     if st:
         rows = f'<div><dt>{bi("Now", "Nawr")}</dt><dd>{st}</dd></div>' + rows
     where = (f'{bi("Postcode", "Cod post")} <b>{e(pc)}</b> · ' if pc else "") + \

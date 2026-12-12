@@ -424,7 +424,7 @@ ERA_Q = {
 
 # the Visiting box on the new place pages (src/visit.py)
 VISIT = dict(
- trefeca=("church", "", "", "free", ("Coleg Trefeca is a church centre; the Howell Harris Museum there is open by appointment.", "Canolfan eglwysig yw Coleg Trefeca; mae Amgueddfa Howell Harris yno ar agor drwy drefniant.")),
+ trefeca=(("Coleg Trefeca, Presbyterian Church of Wales", "Coleg Trefeca, Eglwys Bresbyteraidd Cymru"), "https://www.trefeca.org/", "", "appt", ("Coleg Trefeca, Presbyterian Church of Wales. Howell Harris Museum by appointment.", "Coleg Trefeca, Eglwys Bresbyteraidd Cymru. Ymweld ag Amgueddfa Howell Harris drwy apwyntiad.")),
  llangeitho=("town", "", "", "open", ("Rowland’s statue stands in front of Capel Gwynfil, beside the road to Aberystwyth.", "Saif cerflun Rowland o flaen Capel Gwynfil, wrth y ffordd i Aberystwyth.")),
  llanddowror=("church", "", "SA33 4HL", "church", ("St Teilo’s church stands beside the A477, south-west of St Clears.", "Saif eglwys Teilo Sant wrth yr A477, i’r de-orllewin o Sanclêr.")),
  pantycelyn=("private", "", "", "outside", ("The farmhouse is a private home. Williams’s grave is at St Mary’s church, Llanfair-ar-y-bryn, on the edge of Llandovery.", "Cartref preifat yw’r ffermdy. Mae bedd Williams yn eglwys y Santes Fair, Llanfair-ar-y-bryn, ar gyrion Llanymddyfri.")),
