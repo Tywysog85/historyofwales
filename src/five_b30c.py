@@ -911,30 +911,6 @@ ADD["person:elisedd"] = dict(
     ],
 )
 
-ADD["place:vallecrucis"] = dict(
-    en=[
-        "## Gifts of the Bishops",
-        "An abbey that fed the poets so well needed a firm living, and Thomas Pennant traced where it came from. Reyner, bishop of St Asaph, who died in 1224, gave the monks half the tithes of Wrexham, and his successor, Bishop Abraham, gave the other half in 1227. The next bishop, Hywel ab Ednyfed, gave them the church of Llangollen.[[cite:f30c-pen2-valle]]",
-        "The monks also held the patronage of Wrexham, Rhiwabon, Chirk, Llansantffraid and Llandegla. When Bishop Anian of St Asaph questioned their right, the case went before the pope’s delegates, and in place of Llandegla the abbey was given a third of the tithes of Bryneglwys.[[cite:f30c-pen2-valle]]",
-        "## Granges, Cows and a Fishery",
-        "In 1291 the abbot had near the monastery a grange of three ploughlands and a mill, with other granges let out, the dairy farm of Nant and thirty cows, the whole valued at £14 14s 8d. By the time the abbey was closed its income had grown to £188 a year by Dugdale’s count, or £214 3s 5d by Speed’s, and the last abbot, John Herne, was given a pension of £23.[[cite:f30c-pen2-valle]]",
-        "The freemen of Llangollen granted the monks a fishery in the Dee near their town, and having no seal of their own they used the seal of Madog, the founder of the abbey, who confirmed the gift in 1234.[[cite:f30c-pen2-valle]]",
-        "## The Church Pennant Saw",
-        "Pennant found the church built in the form of a cross, its oldest part the east end with its long narrow pointed windows. The great west window was divided by stone tracery, with an elegant round window above, and over it the words ‘AD. ADAM. DMS. Fecit hoc opus. Pace beata quiescat. Amen.’[[cite:f30c-pen2-valle]]",
-        "Inside, the capitals of the pillars were finished with fine carved leaves, and the lower part of the abbey was vaulted over rows of low pillars. After the monks left, the abbey stayed with the Crown until James I granted it to Edward Wotton.[[cite:f30c-pen2-valle]] The stones Pennant drew are the same that stand in the valley of the cross today, a mile above the river at Llangollen.",
-    ],
-    cy=[
-        "## Rhoddion yr Esgobion",
-        "Roedd angen bywoliaeth gadarn ar abaty a borthai’r beirdd mor dda, ac olrheiniodd Thomas Pennant o ble y daeth. Rhoddodd Reyner, esgob Llanelwy, a fu farw yn 1224, hanner degwm Wrecsam i’r mynaich, a rhoddodd ei olynydd, yr Esgob Abraham, yr hanner arall yn 1227. Rhoddodd yr esgob nesaf, Hywel ab Ednyfed, eglwys Llangollen iddynt.[[cite:f30c-pen2-valle]]",
-        "Daliai’r mynaich hefyd nawddogaeth Wrecsam, Rhiwabon, y Waun, Llansanffraid a Llandegla. Pan holodd yr Esgob Anian o Lanelwy eu hawl, aeth yr achos gerbron cynrychiolwyr y pab, ac yn lle Llandegla rhoddwyd i’r abaty draean degwm Bryneglwys.[[cite:f30c-pen2-valle]]",
-        "## Maenorau, Gwartheg a Physgodfa",
-        "Yn 1291 roedd gan yr abad ger y fynachlog faenor o dri aradr o dir a melin, gyda maenorau eraill ar osod, fferm laeth Nant a deg ar hugain o wartheg, y cyfan gwerth £14 14s 8c. Erbyn cau’r abaty roedd ei incwm wedi tyfu i £188 y flwyddyn yn ôl cyfrif Dugdale, neu £214 3s 5c yn ôl Speed, a chafodd yr abad olaf, John Herne, bensiwn o £23.[[cite:f30c-pen2-valle]]",
-        "Rhoddodd rhyddfreinwyr Llangollen bysgodfa yn Nyfrdwy ger eu tref i’r mynaich, a chan nad oedd ganddynt sêl eu hunain defnyddiasant sêl Madog, sylfaenydd yr abaty, a gadarnhaodd y rhodd yn 1234.[[cite:f30c-pen2-valle]]",
-        "## Yr Eglwys a Welodd Pennant",
-        "Cafodd Pennant yr eglwys wedi’i chodi ar ffurf croes, a’i rhan hynaf oedd y pen dwyreiniol â’i ffenestri hir cul pigfain. Rhennid y ffenestr orllewinol fawr gan rwyllwaith carreg, a ffenestr gron gain uwchben, a throsti’r geiriau ‘AD. ADAM. DMS. Fecit hoc opus. Pace beata quiescat. Amen.’[[cite:f30c-pen2-valle]]",
-        "Y tu mewn, gorffennwyd pennau’r pileri â dail cerfiedig cain, a chromennwyd rhan isaf yr abaty dros resi o bileri isel. Wedi i’r mynaich adael, arhosodd yr abaty gyda’r Goron nes i Iago I ei roi i Edward Wotton.[[cite:f30c-pen2-valle]] Y meini a luniodd Pennant yw’r un rhai sy’n sefyll yng nghwm y groes heddiw, filltir uwchlaw’r afon yn Llangollen.",
-    ],
-)
 
 ADD["event:The Bretons at the Gorsedd"] = dict(
     en=[
