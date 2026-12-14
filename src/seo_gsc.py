@@ -1528,3 +1528,8 @@ T33 = {"battle-dyfed-struck-and-st-davids-burned.html": "Dyfed Laid Waste, AD 64
        "text-marwnad-y-milfeib.html": "Marwnad y Milfeib: The Elegy of the Thousand Sons",
        "book-bible.html": "William Morgan’s Bible, 1588: The First Whole Bible in Welsh"}
 T.update(T33)
+
+# 14 Dec weekly SEO run: St Dwynwen's Day (25 Jan) six weeks ahead
+T34 = {"legend-dwynwen.html": "St Dwynwen’s Day, 25 January: The Welsh Saint of Lovers"}
+D34 = {"legend-dwynwen.html": "Santes Dwynwen, the Welsh saint of lovers, kept on 25 January: her three wishes, Maelon’s freedom and her church on Ynys Llanddwyn, Anglesey."}
+T.update(T34); D.update(D34)
