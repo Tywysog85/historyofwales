@@ -84,29 +84,6 @@ GROW["cwmhir"] = dict(en=[
 
 
 
-GROW["vallecrucis"] = dict(en=[
-    "## Guto’r Glyn",
-    "Guto’r Glyn, whose poems run from the 1430s to the 1490s, was judged by Tudur Aled the best of all poets at praising men, and he said of himself, ‘ac erioed prydydd gŵr wyf’. He was brought up in Glyn Ceiriog, near Llangollen, and scholars still ask whether he was the same poet as Guto ap Siancyn y Glyn.[[cite:pg-gutorglyn-dwb,g46-fulton-guto]]",
-    "## Soldier and poet",
-    "His name, Gitto Glyn, stands on a muster roll for the army that Richard, duke of York, took to Normandy in 1441, and all his life he thought of himself as a soldier-poet. A Yorkist in the Wars of the Roses, he sang to King Edward IV and to William Herbert, earl of Pembroke, and he travelled between the houses of the gentry and the abbeys by way of towns such as Oswestry.[[cite:g46-guto-swansea,pg-gutorglyn-dwb,g46-fulton-guto]]",
-    "## His last years",
-    "In his old age and blindness Guto was tenderly cared for here by the abbot, Dafydd ab Ieuan, and when he died at Glyn y Groes about 1493 the abbot saw to his funeral and his funeral feast. His work was gathered in Gwaith Guto’r Glyn in 1939.[[cite:pg-gutorglyn-dwb]]",
-    "## Gutun Owain",
-    "His fellow poet Gutun Owain, a gentleman of Dudleston in the lordship of Oswestry and a pupil of the master poet Dafydd ab Edmwnd, wrote many poems to Dafydd ab Ieuan, abbot of Glyn y Groes. Gutun was both poet and scribe.[[cite:pg-gutun-dwb]]",
-    "## A book made at the abbey",
-    "The Black Book of Basingwerk was copied here at Glyn y Groes. Pages 89 to 308 are in Gutun Owain’s own hand, and his part of the chronicle runs on to 1461. It holds Ystoria Dared, the story of Troy, Brut y Brenhinedd, the Kings of the English and Brut y Tywysogion, and its medieval wooden boards still survive.[[cite:nlw-basingwerk]]",
-], cy=[
-    "## Guto’r Glyn",
-    "Barnodd Tudur Aled mai Guto’r Glyn, y mae ei gerddi’n rhedeg o’r 1430au hyd y 1490au, oedd y gorau o’r holl feirdd am ganu i wŷr, a dywedodd ef ei hun, ‘ac erioed prydydd gŵr wyf’. Fe’i magwyd yng Nglyn Ceiriog, ger Llangollen, ac mae ysgolheigion yn dal i holi ai’r un bardd oedd ef â Guto ap Siancyn y Glyn.[[cite:pg-gutorglyn-dwb,g46-fulton-guto]]",
-    "## Milwr a bardd",
-    "Mae ei enw, Gitto Glyn, ar restr mwstwr y fyddin a aeth Richard, dug Iorc, i Normandi yn 1441, a thrwy gydol ei oes ystyriai ei hun yn fardd-filwr. Yn Iorciad yn Rhyfeloedd y Rhosynnau, canodd i’r Brenin Edward IV ac i William Herbert, iarll Penfro, a theithiai rhwng tai’r uchelwyr a’r abatai drwy drefi megis Croesoswallt.[[cite:g46-guto-swansea,pg-gutorglyn-dwb,g46-fulton-guto]]",
-    "## Ei flynyddoedd olaf",
-    "Yn ei henaint a’i ddallineb gofalodd yr abad, Dafydd ab Ieuan, amdano’n dyner yma, a phan fu farw yng Nglyn y Groes tua 1493 trefnodd yr abad ei angladd a’i wledd angladd. Casglwyd ei waith yn Gwaith Guto’r Glyn yn 1939.[[cite:pg-gutorglyn-dwb]]",
-    "## Gutun Owain",
-    "Canodd ei gyd-fardd Gutun Owain, uchelwr o Dudleston yn arglwyddiaeth Croesoswallt a disgybl i’r pencerdd Dafydd ab Edmwnd, lawer o gerddi i Ddafydd ab Ieuan, abad Glyn y Groes. Roedd Gutun yn fardd ac yn gopïydd.[[cite:pg-gutun-dwb]]",
-    "## Llyfr a wnaed yn yr abaty",
-    "Copïwyd Llyfr Du Basing yma yng Nglyn y Groes. Mae tudalennau 89 hyd 308 yn llaw Gutun Owain ei hun, ac mae ei ran ef o’r cronicl yn rhedeg hyd 1461. Ynddo mae Ystoria Dared, hanes Troea, Brut y Brenhinedd, Brenhinedd y Saeson a Brut y Tywysogion, ac mae ei fyrddau pren canoloesol yn dal i oroesi.[[cite:nlw-basingwerk]]",
-])
 
 GROW["talley"] = dict(en=[
     "## The White Canons",
@@ -136,29 +113,6 @@ GROW["talley"] = dict(en=[
     "Mae Talyllychau bum milltir a hanner i’r gogledd o Landeilo. Parhaodd y tywysogion o linach yr Arglwydd Rhys i gefnogi’r abaty, a chladdwyd ei orwyr Rhys Fychan yma yn 1271.[[cite:g06-castlewales-talley]]",
 ])
 
-GROW["basingwerk"] = dict(en=[
-    "## The valley of mills",
-    "The abbey now stands within Greenfield Valley Heritage Park, 70 acres of woodland, lakes and old works. The water running down from the hills of Holywell to the Dee, the same stream that turned the abbey’s corn mill, once drove about twenty factories, copper and cotton the chief of them.[[cite:g25-greenfieldvalley,cx-greenfield-cadw,g73-lewis-holywell]]",
-    "## A mill from the abbey’s stones",
-    "In 1777 Mr Smalley brought cotton spinning to Holywell, building a mill on the same plan as the one Sir Richard Arkwright had lately raised at Cromford, and soon a wealthy company from Lancashire joined him, bringing Arkwright’s improved machinery.[[cite:g73-lewis-holywell]]",
-    "## The cotton mills",
-    "The company built the Upper Mill in 1783, the Lower Mill in 1787 and the Crescent Mill in 1791. Between them they spun on average 26,096 pounds of cotton thread a week and gave work to nearly a thousand people.[[cite:g73-lewis-holywell]]",
-    "## Copper for the navy",
-    "The Parys Mine Company of Thomas Williams built a mill for rolling sheet copper here in 1781 and the Hammer Mill in 1783, and the Meadow Mill of 1788 made copper rollers for printing cloth. At the Battery Works the noise of the hammers gave the place its name. The copper bolts used in shipbuilding were first made here under patent, and the royal dockyards had their copper sheathing from these works.[[cite:g73-lewis-holywell,g25-coflein-greenfieldmills,cx-greenfield-cadw]]",
-    "## Visiting the valley",
-    "Beside the abbey ruins the park keeps a farm and a museum of its collections, which tell of places such as Spring Gardens School and the Holywell Textile Mill.[[cite:g25-greenfieldvalley]]",
-], cy=[
-    "## Dyffryn y melinau",
-    "Saif yr abaty heddiw ym Mharc Treftadaeth Dyffryn Maes Glas, 70 erw o goed, llynnoedd a hen weithfeydd. Gyrrai’r dŵr sy’n rhedeg o fryniau Treffynnon i’r Ddyfrdwy, yr un nant ag a drôi felin ŷd yr abaty, tua ugain o ffatrïoedd ar un adeg, copr a chotwm yn bennaf yn eu plith.[[cite:g25-greenfieldvalley,cx-greenfield-cadw,g73-lewis-holywell]]",
-    "## Melin o gerrig yr abaty",
-    "Yn 1777 daeth Mr Smalley â nyddu cotwm i Dreffynnon, gan godi melin ar yr un cynllun â’r un yr oedd Syr Richard Arkwright newydd ei chodi yn Cromford, a chyn hir ymunodd cwmni cyfoethog o Swydd Gaerhirfryn ag ef, gan ddod â pheiriannau gwell Arkwright.[[cite:g73-lewis-holywell]]",
-    "## Y melinau cotwm",
-    "Cododd y cwmni’r Felin Uchaf yn 1783, y Felin Isaf yn 1787 a Melin y Cilgant yn 1791. Rhyngddynt nyddent 26,096 pwys o edau gotwm yr wythnos ar gyfartaledd a rhoi gwaith i bron i fil o bobl.[[cite:g73-lewis-holywell]]",
-    "## Copr i’r llynges",
-    "Cododd Cwmni Mwyngloddio Parys Thomas Williams felin rolio llenni copr yma yn 1781 a’r Felin Forthwyl yn 1783, a gwnâi Melin y Ddôl, 1788, roleri copr i argraffu brethyn. Yn y Gwaith Batri sŵn y morthwylion a roddodd ei enw i’r lle. Gwnaed y bolltau copr a ddefnyddid i adeiladu llongau yma gyntaf dan batent, a châi’r iardiau llongau brenhinol eu gorchudd copr o’r gweithfeydd hyn.[[cite:g73-lewis-holywell,g25-coflein-greenfieldmills,cx-greenfield-cadw]]",
-    "## Ymweld â’r dyffryn",
-    "Wrth ymyl adfeilion yr abaty mae gan y parc fferm ac amgueddfa o’i gasgliadau, sy’n sôn am leoedd megis Ysgol Spring Gardens a Melin Decstilau Treffynnon.[[cite:g25-greenfieldvalley]]",
-])
 
 GROW["neathabbey"] = dict(en=[
     "## Ironmasters by the ruins",
@@ -208,23 +162,4 @@ GROW["llanthony"] = dict(en=[
     "Yn 1924 gwerthwyd y fynachlog i gymuned grefyddol dan arweiniad yr arlunydd, y saer maen a’r awdur Eric Gill, a arhosodd bedair blynedd cyn symud ymlaen i Pigotts, ger High Wycombe. Peintiodd yr arlunydd a’r bardd David Jones, a oedd gyda hwy, The Orchard, Capel-y-ffin, yn y blynyddoedd hynny.[[cite:g73-guardian-capel]]",
 ])
 
-GROW["cymer"] = dict(en=[
-    "## The parish of St Illtud",
-    "After the abbey was dissolved its lands joined the parish of St Illtud at Llanelltyd, and its last abbot, Lewis Thomas, became suffragan bishop of Shrewsbury in 1537.[[cite:lp-cymer-coflein,g23-cadw-cymer]]",
-    "## The river to the sea",
-    "The river that flows past the abbey is the Mawddach, or Maw, and Barmouth at its mouth takes its Welsh name, Aber-Maw, from it. The ride down the valley from Dolgellau to Barmouth was praised in 1849 as holding a finer range of scenery than could be found within the same distance anywhere.[[cite:g23-lewis-barmouth]]",
-    "## The estuary",
-    "Below Dolgellau the river opens into a wide estuary with Barmouth at its mouth, where ships were built and timber, copper and lead ore and slates went out by sea. In 1867 the Cambrian Railways carried their coast line across the mouth on a timber viaduct, the longest timber estuarine bridge in Britain.[[cite:g23-lewis-barmouth,g23-coflein-barmouthbridge]]",
-    "## The Mawddach Trail",
-    "The old railway along the south bank of the estuary is now the Mawddach Trail, 9.5 miles of path for walkers and cyclists from Dolgellau to Barmouth, ending over the railway bridge across the mouth of the estuary.[[cite:g73-mawddachtrail]]",
-], cy=[
-    "## Plwyf Illtud",
-    "Wedi diddymu’r abaty aeth ei diroedd yn rhan o blwyf Illtud yn Llanelltyd, a daeth ei abad olaf, Lewis Thomas, yn esgob cynorthwyol Amwythig yn 1537.[[cite:lp-cymer-coflein,g23-cadw-cymer]]",
-    "## Yr afon i’r môr",
-    "Yr afon sy’n llifo heibio i’r abaty yw’r Fawddach, neu’r Maw, ac mae’r Bermo wrth ei cheg yn cael ei henw Cymraeg, Aber-Maw, ganddi. Canmolwyd y daith i lawr y dyffryn o Ddolgellau i’r Bermo yn 1849 am fod ynddi olygfeydd gwell nag a geid o fewn yr un pellter yn unman.[[cite:g23-lewis-barmouth]]",
-    "## Yr aber",
-    "Islaw Dolgellau mae’r afon yn agor yn aber lydan â’r Bermo wrth ei cheg, lle codid llongau ac yr âi coed, mwyn copr a phlwm a llechi allan ar y môr. Yn 1867 cariodd Rheilffyrdd y Cambrian eu lein arfordirol ar draws y geg ar draphont bren, y bont bren hwyaf dros aber ym Mhrydain.[[cite:g23-lewis-barmouth,g23-coflein-barmouthbridge]]",
-    "## Llwybr Mawddach",
-    "Mae’r hen reilffordd ar hyd glan ddeheuol yr aber bellach yn Llwybr Mawddach, 9.5 milltir o lwybr i gerddwyr a beicwyr o Ddolgellau i’r Bermo, sy’n gorffen dros y bont reilffordd ar draws ceg yr aber.[[cite:g73-mawddachtrail]]",
-])
 

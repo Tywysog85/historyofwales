@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Arfon (the Cantrefi of Wales section, 8 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-arfon.html": [
+        ("What does the name Arfon mean?",
+         "‘The land over against Môn’: the cantref faces Anglesey across the Menai Strait. Its chief fort was called Caer Saint yn Arfon, or Y Gaer yn Arfon, ‘the fort in Arfon’, and that is where the name Caernarfon comes from.",
+         "Beth yw ystyr yr enw Arfon?",
+         "‘Y wlad gyferbyn â Môn’: mae’r cantref yn wynebu Môn dros Afon Menai. Galwyd ei phrif gaer yn Gaer Saint yn Arfon, neu’r Gaer yn Arfon, ac oddi yno y daw’r enw Caernarfon."),
+        ("What were the commotes of Arfon?",
+         "Two: Uwch Gwyrfai (‘above Gwyrfai’) and Is Gwyrfai (‘below Gwyrfai’). The river Gwyrfai, flowing from Llyn Cwellyn below Yr Wyddfa to the western end of the Menai, was the line between them, and the two lived on as hundreds of the county of Caernarfon.",
+         "Beth oedd cymydau Arfon?",
+         "Dau: Uwch Gwyrfai ac Is Gwyrfai. Afon Gwyrfai, sy’n llifo o Lyn Cwellyn islaw’r Wyddfa i ben gorllewinol y Fenai, oedd y ffin rhyngddynt, a buont fyw wedyn yn hwndrydau sir Gaernarfon."),
+        ("What were the Privileges of Arfon?",
+         "Fourteen rights that, by the law book of Iorwerth ap Madog, Rhun son of Maelgwn granted the men of Arfon after they led the host of Gwynedd across the river Gweryd in the North. Among them were the van of Gwynedd in every host, the right to settle the bounds of their neighbours’ lands, free fishing in the three rivers of the cantref, and no rhingyll among them. The clas of Bangor and the clas of Beuno were to uphold them.",
+         "Beth oedd Breiniau Arfon?",
+         "Pedair hawl ar ddeg a roddodd Rhun fab Maelgwn, yn ôl llyfr cyfraith Iorwerth ap Madog, i wŷr Arfon wedi iddynt arwain llu Gwynedd dros afon Gweryd yn y Gogledd. Yn eu plith roedd blaen Gwynedd ym mhob cad, yr hawl i derfynu tiroedd eu cymdogion, pysgota rhydd yn nhair afon y cantref, a dim rhingyll yn eu plith. Clas Bangor a chlas Beuno oedd i’w cynnal."),
+        ("Which places in the Mabinogi are in Arfon?",
+         "Caer Dathyl, where Math son of Mathonwy always dwelt; Dôl Pebin, home of Goewin; the maenors of Penardd and Coed Alun, where Math’s host fought Pryderi; Dinas Dinlleu, where Gwydion raised Lleu Llaw Gyffes; and Caer Seiont, where Branwen’s starling found Bendigeidfran. The Dream of Macsen Wledig sets Elen’s castle at Aber Saint in Arfon.",
+         "Pa leoedd yn y Mabinogi sydd yn Arfon?",
+         "Caer Dathyl, lle trigai Math fab Mathonwy bob amser; Dôl Pebin, cartref Goewin; maenorau Penardd a Choed Alun, lle bu llu Math yn ymladd â Phryderi; Dinas Dinlleu, lle magodd Gwydion Leu Llaw Gyffes; a Chaer Seiont, lle cafodd drudwy Branwen Fendigeidfran. Mae Breuddwyd Macsen Wledig yn gosod caer Elen yn Aber Saint yn Arfon."),
+        ("How long did the Romans hold Segontium?",
+         "Cadw records that Agricola founded the fort in AD 77 for a regiment of 1,000 auxiliary infantry, and that its coins show the Romans stayed until about AD 394, longer than at any other fort in Wales.",
+         "Am ba hyd y daliodd y Rhufeiniaid Segontium?",
+         "Cofnoda Cadw i Agricola sefydlu’r gaer yn 77 OC i gatrawd o 1,000 o filwyr traed cynorthwyol, a bod ei darnau arian yn dangos i’r Rhufeiniaid aros hyd tua 394 OC, yn hwy nag mewn unrhyw gaer arall yng Nghymru."),
+        ("What became of Arfon after 1282?",
+         "Edward I began his castle at Caernarfon in 1283, and by the Statute of Wales, issued at Rhuddlan in 1284, he made the shire of Caernarfon, with ‘the Cantred of Arvan’ first among the lands under its sheriff. Caernarfon became the seat of the king’s Justice and of the courts for all North Wales.",
+         "Beth a ddaeth o Arfon wedi 1282?",
+         "Dechreuodd Edward I ei gastell yng Nghaernarfon yn 1283, a thrwy Statud Cymru, a gyhoeddwyd yn Rhuddlan yn 1284, creodd sir Gaernarfon, a Chantref Arfon yn gyntaf o’r tiroedd dan ei siryf. Daeth Caernarfon yn sedd Ustus y brenin a llysoedd holl Ogledd Cymru."),
+    ],
+}

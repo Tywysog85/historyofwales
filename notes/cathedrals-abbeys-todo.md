@@ -19,17 +19,18 @@ a place line first (src/data.py or places2/3, with picture). Words in brackets =
 - [x] Swansea, St Joseph's, Catholic (places/swansea-rc-cathedral) DONE 30 Nov, 10 min
 
 ## Abbeys (Cistercian and others): 11 on the site, 9 to add
-- [ ] Tintern (places/tintern, 801)
-- [ ] Strata Florida, Ystrad Fflur (places/strataflorida, 1,316)
-- [ ] Valle Crucis, Glyn y Groes (places/vallecrucis, 883)
-- [ ] Neath (places/neathabbey, 1,329)
-- [ ] Margam (places/margam, 1,392)
-- [ ] Basingwerk, Dinas Basing (places/basingwerk, 765)
-- [ ] Cymer (places/cymer, 1,211)
-- [ ] Abbey Cwmhir, Cwm Hir (places/cwmhir, 794)
+Before writing, measure the live page (src/short_reads.words): some were grown to 10 min by other jobs and need only In Brief + FAQ.
+- [x] Tintern (places/tintern) DONE 14 Dec, 10 min
+- [x] Strata Florida, Ystrad Fflur (places/strataflorida) already 10 min; In Brief + FAQ 14 Dec
+- [x] Valle Crucis, Glyn y Groes (places/vallecrucis) DONE 14 Dec, 10 min
+- [x] Neath (places/neathabbey) already 10 min with In Brief + FAQ (checked 14 Dec)
+- [x] Margam (places/margam) already 10 min with In Brief + FAQ (checked 14 Dec)
+- [x] Basingwerk, Dinas Basing (places/basingwerk) DONE 14 Dec, 10 min
+- [x] Cymer (places/cymer) DONE 14 Dec, 10 min
+- [x] Abbey Cwmhir, Cwm Hir (places/cwmhir) already 10 min; In Brief + FAQ 14 Dec
 - [ ] Talley, Talyllychau (places/talley, 1,217; town page too)
 - [ ] St Dogmaels, Llandudoch (places/st-dogmaels-abbey, 1,395)
-- [ ] Bardsey, Enlli (places/enlli)
+- [ ] Bardsey, Enlli (places/enlli; already 10 min, needs In Brief + FAQ only)
 - [ ] Whitland, Hendy-gwyn (new)
 - [ ] Strata Marcella, Ystrad Marchell (new)
 - [ ] Aberconwy and Maenan (new)

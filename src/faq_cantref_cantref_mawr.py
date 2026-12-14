@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref page of Cantref Mawr, Ystrad Tywi (8 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-mawr.html": [
+        ("Where was Cantref Mawr?",
+         "North and west of the River Tywi in Ystrad Tywi, bounded, as J. E. Lloyd drew it, by the Tywi, the Teifi and the Gwili. It is now part of Carmarthenshire, around Llandeilo, Talley, Caeo and Pencader. The Tywi divided it from Cantref Bychan, the Little Cantref, on the southern bank.",
+         "Ble roedd y Cantref Mawr?",
+         "I’r gogledd a’r gorllewin o afon Tywi yn Ystrad Tywi, rhwng Tywi, Teifi a Gwili yn ôl J. E. Lloyd. Heddiw mae’n rhan o sir Gaerfyrddin, o gwmpas Llandeilo, Talyllychau, Caeo a Phencader. Tywi a’i gwahanai oddi wrth y Cantref Bychan ar y lan ddeheuol."),
+        ("Why was it called the Great Cantref?",
+         "Because it was large. A cantref in the lawbooks was two commotes, a hundred trefi, but Cantref Mawr held seven commotes: Caeo, Mallaen, Maenor Deilo, Catheiniog, Widigada, Mabudryd and Mabelfyw. In size it rivalled Cantref Gwarthaf, the largest cantref of Dyfed.",
+         "Pam y’i gelwid yn Gantref Mawr?",
+         "Am ei fod yn fawr. Dau gwmwd, cant o drefi, oedd cantref yn llyfrau’r gyfraith, ond roedd saith cwmwd yn y Cantref Mawr: Caeo, Mallaen, Maenor Deilo, Catheiniog, Widigada, Mabudryd a Mabelfyw. Roedd cyn fwyed â’r Cantref Gwarthaf, cantref mwyaf Dyfed."),
+        ("Why was Dinefwr so important?",
+         "Dinefwr, on a hill above the Tywi in the commote of Maenor Deilo, was the principal seat of the kingdom of Deheubarth. The Welsh laws say one of Hywel Dda’s three law books was kept for the court of Dinefwr, and that gold was paid in compensation only to the king of Dinefwr or the king of Aberffraw.",
+         "Pam roedd Dinefwr mor bwysig?",
+         "Dinefwr, ar fryn uwchben Tywi yng nghwmwd Maenor Deilo, oedd prif eisteddfa teyrnas Deheubarth. Dywed cyfreithiau Cymru fod un o dri llyfr cyfraith Hywel Dda i lys Dinefwr, ac na thelid aur yn iawndal ond i frenin Dinefwr neu frenin Aberffraw."),
+        ("How did Cantref Mawr shelter the princes of Deheubarth?",
+         "Its thick woods and moorland kept it freer than any other part of South Wales under the Normans. Gruffudd ap Rhys sheltered there after his rising of 1116 and was later given land in Caeo, and from Cantref Mawr his son, the Lord Rhys, won back Deheubarth. Gerald of Wales called it the safest refuge of the people of South Wales.",
+         "Sut y cysgododd y Cantref Mawr dywysogion Deheubarth?",
+         "Cadwodd ei goedydd trwchus a’i rosydd ef yn rhyddach na’r un rhan arall o’r De dan y Normaniaid. Cafodd Gruffudd ap Rhys loches yno wedi ei wrthryfel yn 1116 a chafodd dir yng Nghaeo yn ddiweddarach, ac o’r Cantref Mawr yr enillodd ei fab, yr Arglwydd Rhys, Ddeheubarth yn ôl. Galwodd Gerallt Gymro ef yn noddfa ddiogelaf pobl y De."),
+        ("Who founded Talley Abbey?",
+         "The Lord Rhys founded Talley in the 1180s for the Premonstratensian canons, the White Canons. It was the first and only abbey of that order in Wales. Its abbot Iorwerth became bishop of St Davids in 1215, and Rhys Fychan of Dinefwr was buried there in 1271.",
+         "Pwy a sefydlodd Abaty Talyllychau?",
+         "Sefydlodd yr Arglwydd Rhys Dalyllychau yn yr 1180au i’r canoniaid Premonstratensaidd, y Canoniaid Gwynion. Hwn oedd yr abaty cyntaf a’r unig un o’r urdd honno yng Nghymru. Daeth ei abad Iorwerth yn esgob Tyddewi yn 1215, a chladdwyd Rhys Fychan o Ddinefwr yno yn 1271."),
+        ("What became of Cantref Mawr after the princes?",
+         "Dinefwr was given up to Edward I in 1277. Under the Statute of Rhuddlan the lands of the house of Dinefwr became the county of Carmarthen, and the old commotes of Caeo and Catheiniog lived on as the hundreds of Cayo and Cathinog. Later the Rhys family built Newton House at Dinefwr in 1660.",
+         "Beth a ddaeth o’r Cantref Mawr wedi’r tywysogion?",
+         "Ildiwyd Dinefwr i Edward I yn 1277. Dan Statud Rhuddlan daeth tiroedd tŷ Dinefwr yn sir Gaerfyrddin, a pharhaodd hen gymydau Caeo a Chatheiniog fel cantrefi (hundreds) Caeo a Chathinog. Yn ddiweddarach cododd teulu Rhys Dŷ Newton yn Ninefwr yn 1660."),
+    ],
+}

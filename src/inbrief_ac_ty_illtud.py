@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary for the Archaeologia Cambrensis long read Tŷ Illtud (14 December 2026)."""
+
+BRIEF = {
+    'story-ty-illtud.html': dict(
+        en='Tŷ Illtud is a chambered long barrow of the New Stone Age on a hilltop at Manest Court, about four miles east of Brecon, in the old parish of Llanhamlach. Its small chamber of purple stone is carved with more than seventy marks: crosses, crosses in lozenges, a lyre, letters and the dates 1510 and 1312, some of the crosses of a 7th to 10th century type. Gerald of Wales recorded that St Illtud lived as a hermit at Llanhamlach, and the tomb, Maen Illtud and Ffynnon Illtud keep his name. H. L. J. (Harry Longueville Jones) surveyed it for Archaeologia Cambrensis in 1867. It is scheduled monument BR011.',
+        cy='Hirgrug siambrog o Oes Newydd y Cerrig yw Tŷ Illtud, ar ben bryn ym Manest Court, tua phedair milltir i’r dwyrain o Aberhonddu, yn hen blwyf Llanhamlach. Mae dros saith deg o nodau wedi’u cerfio ar ei siambr fach o garreg borffor: croesau, croesau mewn losinau, telyn fach, llythrennau a’r dyddiadau 1510 ac 1312, a rhai o’r croesau o fath y 7fed i’r 10fed ganrif. Cofnododd Gerallt Gymro i Sant Illtud fyw yn feudwy yn Llanhamlach, ac mae’r beddrod, Maen Illtud a Ffynnon Illtud yn cadw ei enw. Arolygodd H. L. J. (Harry Longueville Jones) ef i Archaeologia Cambrensis yn 1867. Mae’n heneb gofrestredig BR011.',
+        about=dict(jobTitle=None, events=[('Gerald of Wales passes through Brycheiniog', '1188', 'Llanhamlach, Brecknockshire'), ('The Cambrian Archaeological Association visits Tŷ Illtud', '1853-09', 'Llanhamlach, Brecknockshire'), ('H. L. J. describes Tŷ Illtud in Archaeologia Cambrensis', '1867', 'Llanhamlach, Brecknockshire')], alternateName=['Ty Illtyd', 'Tŷ Illtud long barrow'], homeLocation=None)),
+}

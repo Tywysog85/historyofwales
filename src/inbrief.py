@@ -108,14 +108,6 @@ BRIEF.update({
         "yng Nglyn Rhosyn. Yn ôl Buchedd Rhygyfarch, cododd y tir dano wrth iddo bregethu yn synod Brefi. Bu farw ar 1 Mawrth, "
         "Dydd Gŵyl Dewi heddiw, a chofir ei eiriau olaf fel ‘Gwnewch y pethau bychain’.",
         "Patron saint of Wales", [("The synod of Brefi", "0545", "Llanddewi Brefi")], alt=["Saint David", "Dewi"]),
-    "person-dafydd-ap-gwilym.html": _p(
-        "Dafydd ap Gwilym (fl. 1340–1370), from Brogynin near Aberystwyth, is the greatest poet in Cymraeg and one of the great "
-        "poets of medieval Europe. He made the cywydd, in strict cynghanedd, the leading form of Welsh poetry, and wrote of love "
-        "and nature with wit and daring. By long tradition he lies under a yew tree at Strata Florida.",
-        "Dafydd ap Gwilym (fl. 1340–1370), o Frogynin ger Aberystwyth, yw bardd mwyaf y Gymraeg ac un o feirdd mawr Ewrop yr "
-        "Oesoedd Canol. Gwnaeth y cywydd, mewn cynghanedd gaeth, yn brif fesur barddoniaeth Gymraeg, a chanodd am serch a natur "
-        "gyda ffraethineb a beiddgarwch. Yn ôl hen draddodiad, mae’n gorwedd dan ywen yn Ystrad Fflur.",
-        "Poet", home=["Brogynin"]),
     "person-harri-tudur.html": _p(
         "Harri Tudur (1457–1509), grandson of Owain Tudur of Anglesey, was born at Pembroke Castle and spent fourteen years in "
         "exile, mostly in Brittany. He landed at Mill Bay in Pembrokeshire on 7 August 1485, marched through Wales gathering the Cymry to "

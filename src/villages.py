@@ -75,7 +75,7 @@ ADD = {
   T("Trefriw", "Trefriw", "the township on the slope (tref + rhiw)", "y dref ar y rhiw",
     "Welsh tradition holds that Llywelyn the Great kept a hall here and built the church for Siwan, so she would not have to climb to Llanrhychwyn. Its woollen mill has worked by the river since the 1800s.",
     "Yn ôl traddodiad Cymreig cadwai Llywelyn Fawr neuadd yma a chododd yr eglwys i Siwan, rhag iddi orfod dringo i Lanrhychwyn. Mae ei melin wlân wedi gweithio wrth yr afon ers yr 1800au.",
-    ["person-llywelyn-fawr.html"], (53.1514, -3.8257)),
+    ["person-llywelyn-fawr.html", "story-dolgarrog-1925.html"], (53.1514, -3.8257)),
   T("Llansanffraid Glan Conwy", "Llansanffraid Glan Conwy", "the church of Ffraid (Brigid) on the bank of the Conwy", "eglwys Ffraid ar lan afon Conwy",
     "Welsh tradition holds that Ffraid, the Irish saint Brigid, came ashore here having crossed the sea on a green sod, and the church still keeps her name.",
     "Yn ôl traddodiad Cymreig daeth Ffraid, y santes Wyddelig Brigid, i’r lan yma wedi croesi’r môr ar dywarchen werdd, ac mae’r eglwys yn dal i gadw ei henw.",
@@ -225,7 +225,7 @@ ADD = {
   T("Kenfig", "Cynffig", "from the river Cynffig", "o afon Cynffig",
     "A Norman borough with a castle and a charter that was swallowed by the sand dunes in the 1400s and 1500s. Only the top of its castle keep still shows above the sand.",
     "Bwrdeistref Normanaidd gyda chastell a siarter a lyncwyd gan y twyni tywod yn yr 1400au a’r 1500au. Dim ond pen gorthwr ei chastell sy’n dal i ddangos uwchben y tywod.",
-    [], (51.5170, -3.7280)),
+    ["story-kenfig-under-the-sand.html"], (51.5170, -3.7280)),
  ],
  "Vale of Glamorgan": [
   T("Dinas Powys", "Dinas Powys", "the fort of Powys; why Powys is not known", "dinas Powys; ni wyddys pam Powys",
