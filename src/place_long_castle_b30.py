@@ -79,7 +79,7 @@ _s("cb30-coxe-castle", "Coxe, Monmouthshire", "Coxe, Sir Fynwy",
    "carried; the outer walls enclosed a large oblong but irregular area, then an orchard giving excellent cider; "
    "pointed arches showed it was built after Gothic architecture came in; the finest view was from a paddock to the "
    "north; anciently called Trergreg or Traygruck, it was held by the Clare earls of Gloucester, named in the dower of "
-   "Maud, widow of Gilbert, the last male of the line, and came through his sister to the Mortimer earls of March; "
+   "Maud, widow of Gilbert, the last male of the line, and came by inheritance to the Mortimer earls of March; "
    "Roger Mortimer styled himself lord of Tregrucke in his charter to the town of Usk; in the early 17th century it "
    "was the Williams family’s, and Cromwell named it a house well stored with arms and very strong; footnote quoting "
    "Leland: ‘The castle of Trergreg a ii. myles from Cair Usk in middle Venceland. Yt is otherwise communely cawlled "
@@ -91,7 +91,7 @@ _s("cb30-coxe-castle", "Coxe, Monmouthshire", "Coxe, Sir Fynwy",
    "allanol ardal fawr hirgul ond afreolaidd, perllan bryd hynny yn rhoi seidr rhagorol; dangosai bwâu pigfain iddo gael "
    "ei godi wedi i bensaernïaeth Gothig gyrraedd; yr olygfa orau oedd o badog i’r gogledd; Trergreg neu Traygruck oedd "
    "ei hen enw, fe’i daliwyd gan ieirll Clare Caerloyw, fe’i henwir yng ngwaddol Maud, gweddw Gilbert, gwryw olaf y llinach, "
-   "a daeth drwy ei chwaer at ieirll Mortimer y Mers; galwodd Roger Mortimer ei hun yn arglwydd Tregrucke yn ei siarter "
+   "a daeth drwy etifeddiaeth at ieirll Mortimer y Mers; galwodd Roger Mortimer ei hun yn arglwydd Tregrucke yn ei siarter "
    "i dref Brynbuga; ar ddechrau’r 17eg ganrif roedd yn eiddo i deulu Williams, a’i alw gan Cromwell yn dŷ wedi’i stocio’n "
    "dda ag arfau ac yn gryf iawn; troednodyn yn dyfynnu Leland ar y castell ‘ii. filltir o Gaer Wysg’, a elwid yn "
    "gyffredin Lankiby am ei fod ym mhlwyf Cybi.",
@@ -157,6 +157,18 @@ _s("cb30-phil-1645", "Phillips, Civil War in Wales", "Phillips, Rhyfel Cartref y
    "newidiodd cyn i’r Brenin ddod i Raglan, ac roedd yn un o’r rhai a ddaliodd y Brenin yn y Fenni fel ‘rhwystrwr’ i "
    "ryddhau Henffordd.",
    _AO + "memoirsofcivilwa01philiala/page/318")
+
+_s("cb30-dwb-trevor", "Dictionary of Welsh Biography", "Y Bywgraffiadur", "WILLIAMS, Sir TREVOR (c. 1623–1692), of Llangibby, Monmouth, politician",
+   "A. H. Dodd, Dictionary of Welsh Biography, National Library of Wales", "A. H. Dodd, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru",
+   "His father Sir Charles Williams died in March 1642; Trevor was made a baronet on 14 September 1642, garrisoned the old "
+   "castle of Llangibby for the king with sixty men and took part in the operations of 1644 round Monmouth; he resisted "
+   "Astley’s recruiting in August 1645, was arrested on the king’s order at Abergavenny on 11 September, helped in the siege "
+   "of Raglan the next year, helped Sir Nicholas Kemeys seize Chepstow in 1648, and died in 1692.",
+   "Bu farw ei dad Syr Charles Williams ym Mawrth 1642; gwnaed Trevor yn farwnig ar 14 Medi 1642, rhoddodd garsiwn o "
+   "drigain o wŷr yn hen gastell Llangybi dros y brenin a bu yn yr ymgyrchoedd o gwmpas Trefynwy yn 1644; gwrthwynebodd "
+   "recriwtio Astley ym mis Awst 1645, fe’i restiwyd ar orchymyn y brenin yn y Fenni ar 11 Medi, helpodd yng ngwarchae "
+   "Rhaglan y flwyddyn wedyn, helpodd Syr Nicholas Kemeys i gipio Cas-gwent yn 1648, a bu farw yn 1692.",
+   "https://biography.wales/article/s-WILL-TRE-1623")
 
 # ---------- Llys Gwenllian ----------
 _s("cb30-cadw-llysgwenllian", "Cadw", "Cadw", "Llys Gwenllian Mound & Bailey: scheduled monument DE019", *_CADW,
@@ -422,12 +434,12 @@ LONG["llangibby-castle"] = _page([
      "## Teulu Williams"),
     ("By the early 17th century the castle belonged to the Williams family. Below the ruins, on a gentle slope west of the village, they had their house, Llangibby House, which was said to be the work of Inigo Jones. From its windows the Usk could be seen sweeping along a rich and narrow vale. Across the river rose the long ridge that joins Pencamawr, clothed in wood from bottom to top, with the hanging groves of Bertholly below.[[cite:cb30-coxe-castle]]",
      "Erbyn dechrau’r 17eg ganrif roedd y castell yn eiddo i deulu Williams. Islaw’r adfeilion, ar lethr esmwyth i’r gorllewin o’r pentref, roedd eu tŷ, Plas Llangybi, y dywedid mai gwaith Inigo Jones ydoedd. O’i ffenestri gellid gweld Wysg yn ysgubo ar hyd dyffryn bras a chul. Dros yr afon codai’r gefnen hir sy’n ymuno â Phencamawr, wedi’i gwisgo mewn coed o’r gwaelod i’r brig, gyda llwyni crog Bertholly islaw.[[cite:cb30-coxe-castle]]"),
-    ("Coxe printed their pedigree. Rowland Williams of Llangibby Castle married Sysyllt, daughter of Sir Edward Mansel of Margam. Their son Sir Charles, sheriff of the county, married Anne, daughter of Sir John Trevor, and died in 1641. Their son Sir Trevor Williams married Elizabeth, the only daughter of Thomas Morgan of Machen.[[cite:cb30-coxe-williams]]",
-     "Argraffodd Coxe eu hach. Priododd Rowland Williams o Gastell Llangybi Sysyllt, merch Syr Edward Mansel o Fargam. Priododd eu mab Syr Charles, siryf y sir, Anne, merch Syr John Trevor, a bu farw yn 1641. Priododd eu mab hwythau, Syr Trevor Williams, Elizabeth, unig ferch Thomas Morgan o Fachen.[[cite:cb30-coxe-williams]]"),
+    ("Coxe printed their pedigree. Rowland Williams of Llangibby Castle married Sysyllt, daughter of Sir Edward Mansel of Margam. Their son Sir Charles, sheriff of the county, married Anne, daughter of Sir John Trevor, and died in 1642. Their son Sir Trevor Williams married Elizabeth, the only daughter of Thomas Morgan of Machen.[[cite:cb30-coxe-williams,cb30-dwb-trevor]]",
+     "Argraffodd Coxe eu hach. Priododd Rowland Williams o Gastell Llangybi Sysyllt, merch Syr Edward Mansel o Fargam. Priododd eu mab Syr Charles, siryf y sir, Anne, merch Syr John Trevor, a bu farw yn 1642. Priododd eu mab hwythau, Syr Trevor Williams, Elizabeth, unig ferch Thomas Morgan o Fachen.[[cite:cb30-coxe-williams,cb30-dwb-trevor]]"),
     ("## Sir Trevor Williams and the Civil Wars",
      "## Syr Trevor Williams a’r Rhyfeloedd Cartref"),
-    ("Sir Trevor Williams was made a baronet in 1641, and in the years of war that followed his house at Llangibby was a strong place.[[cite:cb30-coxe-williams]] In November 1644 he kept a garrison there for the king. When Parliament’s men marched out of Monmouth towards Chepstow on Sunday 17 November, Lord Herbert at Raglan sent to him for men. Soldiers from Raglan, Abergavenny and Llangibby met near Monmouth at five in the morning on Tuesday the 19th, forced the Dixton gate and won the town back.[[cite:cb30-phil-1644,cs-phil-1644]]",
-     "Crëwyd Syr Trevor Williams yn farwnig yn 1641, ac ym mlynyddoedd y rhyfel a ddilynodd roedd ei dŷ yn Llangybi yn lle cadarn.[[cite:cb30-coxe-williams]] Ym mis Tachwedd 1644 cadwai garsiwn yno dros y brenin. Pan orymdeithiodd gwŷr y Senedd o Drefynwy tua Chas-gwent ddydd Sul 17 Tachwedd, anfonodd yr Arglwydd Herbert yn Rhaglan ato am wŷr. Cyfarfu milwyr o Raglan, y Fenni a Llangybi ger Trefynwy am bump y bore ddydd Mawrth y 19eg, torri drwy borth Dixton ac ennill y dref yn ôl.[[cite:cb30-phil-1644,cs-phil-1644]]"),
+    ("Sir Trevor Williams was made a baronet in 1642, and in the years of war that followed his house at Llangibby was a strong place.[[cite:cb30-dwb-trevor,cb30-coxe-williams]] In November 1644 he kept a garrison there for the king. When Parliament’s men marched out of Monmouth towards Chepstow on Sunday 17 November, Lord Herbert at Raglan sent to him for men. Soldiers from Raglan, Abergavenny and Llangibby met near Monmouth at five in the morning on Tuesday the 19th, forced the Dixton gate and won the town back.[[cite:cb30-phil-1644,cs-phil-1644]]",
+     "Crëwyd Syr Trevor Williams yn farwnig yn 1642, ac ym mlynyddoedd y rhyfel a ddilynodd roedd ei dŷ yn Llangybi yn lle cadarn.[[cite:cb30-dwb-trevor,cb30-coxe-williams]] Ym mis Tachwedd 1644 cadwai garsiwn yno dros y brenin. Pan orymdeithiodd gwŷr y Senedd o Drefynwy tua Chas-gwent ddydd Sul 17 Tachwedd, anfonodd yr Arglwydd Herbert yn Rhaglan ato am wŷr. Cyfarfu milwyr o Raglan, y Fenni a Llangybi ger Trefynwy am bump y bore ddydd Mawrth y 19eg, torri drwy borth Dixton ac ennill y dref yn ôl.[[cite:cb30-phil-1644,cs-phil-1644]]"),
     ("By 1645 the gentlemen of Gwent were weary of war. Sir Jacob Astley called the people of Monmouthshire, Glamorgan and the other counties of South Wales to a great meeting at Abergavenny and asked them to march against the Scots. When he told those for Parliament and those for the king to stand apart, Sir Trevor stood up and answered him that ‘they came for both King and Parliament, and not to divide between them’. Most of the meeting went home.[[cite:cb30-phil-1645]]",
      "Erbyn 1645 roedd boneddigion Gwent wedi blino ar ryfel. Galwodd Syr Jacob Astley bobl Sir Fynwy, Morgannwg a siroedd eraill y De i gyfarfod mawr yn y Fenni a gofyn iddynt orymdeithio yn erbyn yr Albanwyr. Pan ddywedodd wrth y rhai dros y Senedd a’r rhai dros y brenin am sefyll ar wahân, cododd Syr Trevor a’i ateb eu bod wedi dod dros y Brenin a’r Senedd ill dau, nid i ymrannu rhyngddynt. Aeth y rhan fwyaf o’r cyfarfod adref.[[cite:cb30-phil-1645]]"),
     ("Soon afterwards the king seized him at Abergavenny as a ‘hinderer’ of the relief of Hereford.[[cite:cb30-phil-1645]] Sir Trevor then served Parliament and was active at the siege of Raglan Castle, and later he turned back to the royal side with the same energy.[[cite:cb30-coxe-williams]]",
@@ -540,8 +552,8 @@ LONG["llys-gwenllian"] = _page([
      "-> person-hugh-myddelton.html | Syr Hugh Myddelton"),
     ("## The Court of Gwenllian",
      "## Llys Gwenllian"),
-    ("Llys Gwenllian keeps the name of a daughter of the house of Gwynedd in the heart of the Vale of Clwyd. It stands in the commote of Ystrad, where her father gave his charters, close to the rock of Denbigh, where her nephew Dafydd gathered the chieftains of Wales in 1282.[[cite:cb30-jw-llys,cb30-lloyd-estrad,cb30-lewis-denbigh]] Cadw protects the mound and its bailey as a scheduled monument, and it stands among the castles of Wales as Llys Gwenllian.[[cite:cb30-cadw-llysgwenllian]]",
-     "Mae Llys Gwenllian yn cadw enw merch o deulu Gwynedd yng nghanol Dyffryn Clwyd. Saif yng nghwmwd Ystrad, lle rhoddai ei thad ei siarteri, yn agos at graig Dinbych, lle casglodd ei nai Dafydd benaethiaid Cymru yn 1282.[[cite:cb30-jw-llys,cb30-lloyd-estrad,cb30-lewis-denbigh]] Mae Cadw yn gwarchod y twmpath a’i feili yn heneb gofrestredig, ac mae’n sefyll ymhlith cestyll Cymru fel Llys Gwenllian.[[cite:cb30-cadw-llysgwenllian]]"),
+    ("Llys Gwenllian keeps the name of a daughter of the house of Gwynedd in the heart of the Vale of Clwyd. It stands in the commote of Ystrad, where her father gave his charters, close to the rock of Denbigh, where her nephew Dafydd gathered the chieftains of Wales.[[cite:cb30-jw-llys,cb30-lloyd-estrad,cb30-lewis-denbigh]] Cadw protects the mound and its bailey as a scheduled monument, and it stands among the castles of Wales as Llys Gwenllian.[[cite:cb30-cadw-llysgwenllian]]",
+     "Mae Llys Gwenllian yn cadw enw merch o deulu Gwynedd yng nghanol Dyffryn Clwyd. Saif yng nghwmwd Ystrad, lle rhoddai ei thad ei siarteri, yn agos at graig Dinbych, lle casglodd ei nai Dafydd benaethiaid Cymru.[[cite:cb30-jw-llys,cb30-lloyd-estrad,cb30-lewis-denbigh]] Mae Cadw yn gwarchod y twmpath a’i feili yn heneb gofrestredig, ac mae’n sefyll ymhlith cestyll Cymru fel Llys Gwenllian.[[cite:cb30-cadw-llysgwenllian]]"),
     ("## More to Read",
      "## Rhagor i’w Ddarllen"),
     ("-> place-denbigh-castle.html | Denbigh Castle",
@@ -578,12 +590,12 @@ LONG["nantcribba-castle"] = _page([
      "## Yr Hyn a Gofnododd Pennant"),
     ("Thomas Pennant rode this way in about 1780, through the Roman camp called the Gaer and on past the house of Nantcribba. There, he wrote, ‘rises a great conoid rock. A few years ago, on taking away the top, were discovered the remains of a little fort.’[[cite:cb30-mc-moat]]",
      "Marchogodd Thomas Pennant y ffordd hon tua 1780, drwy’r gwersyll Rhufeinig o’r enw’r Gaer ac ymlaen heibio i dŷ Nant Cribau. Yno, ysgrifennodd, ‘cyfyd craig gonigol fawr’, ac ychydig flynyddoedd ynghynt, wrth dynnu’r copa, cafwyd olion caer fach.[[cite:cb30-mc-moat]]"),
-    ("The fort had been square, Pennant was told, with a round tower probably at each corner. One tower was still almost whole, only nine feet across inside, with a wall seven feet seven inches thick. There had been small square rooms with door frames of good freestone, and the rest was rough stone set in clay.[[cite:cb30-mc-moat]]",
-     "Bu’r gaer yn sgwâr, meddid wrth Pennant, gyda thŵr crwn ar bob cornel mae’n debyg. Roedd un tŵr bron yn gyfan o hyd, dim ond naw troedfedd ar draws o’r tu mewn, gyda mur saith troedfedd saith modfedd o drwch. Bu ystafelloedd bach sgwâr gyda fframiau drysau o garreg rydd dda, a’r gweddill o gerrig garw wedi’u gosod mewn clai.[[cite:cb30-mc-moat]]"),
+    ("The fort had been square, Pennant wrote, with a round tower probably at each corner. One tower was still almost whole, only nine feet across inside, with a wall seven feet seven inches thick. There had been small square rooms with door frames of good freestone, and the rest was rough stone set in clay.[[cite:cb30-mc-moat]]",
+     "Bu’r gaer yn sgwâr, ysgrifennodd Pennant, gyda thŵr crwn ar bob cornel mae’n debyg. Roedd un tŵr bron yn gyfan o hyd, dim ond naw troedfedd ar draws o’r tu mewn, gyda mur saith troedfedd saith modfedd o drwch. Bu ystafelloedd bach sgwâr gyda fframiau drysau o garreg rydd dda, a’r gweddill o gerrig garw wedi’u gosod mewn clai.[[cite:cb30-mc-moat]]"),
     ("Pennant thought the place had been ruined by fire, for he saw melted lead mixed with charcoal and pieces of stone turned to glass. On the top grew the stump of a huge oak. ‘There is no history relative to it,’ he wrote.[[cite:cb30-mc-moat]]",
      "Credai Pennant i’r lle gael ei ddinistrio gan dân, oherwydd gwelodd blwm tawdd yn gymysg â siarcol a darnau o garreg wedi troi’n wydr. Ar y copa tyfai boncyff derwen enfawr. Nid oes hanes yn ymwneud ag ef, ysgrifennodd.[[cite:cb30-mc-moat]]"),
-    ("The Commission of 1909 found no masonry on the mound, and it judged that Pennant had mixed his notes on the mound with those on the moated house close by.[[cite:cb30-rcmont-nantcribau]] Pennant’s account is still the only record of stone buildings at Nantcribba.",
-     "Ni chafodd Comisiwn 1909 waith maen ar y twmpath, a barnodd fod Pennant wedi cymysgu ei nodiadau ar y twmpath â’r rhai ar y tŷ â ffos gerllaw.[[cite:cb30-rcmont-nantcribau]] Adroddiad Pennant yw’r unig gofnod o adeiladau carreg yn Nant Cribau o hyd."),
+    ("The Commission of 1909 found no masonry on the mound, and it judged that Pennant had mixed his notes on the mound with those on the moated house close by.[[cite:cb30-rcmont-nantcribau]]",
+     "Ni chafodd Comisiwn 1909 waith maen ar y twmpath, a barnodd fod Pennant wedi cymysgu ei nodiadau ar y twmpath â’r rhai ar y tŷ â ffos gerllaw.[[cite:cb30-rcmont-nantcribau]]"),
     ("## The Moat and the Dyke",
      "## Y Ffos a’r Clawdd"),
     ("Just west of the mound, a few yards from the farmhouse of Nant y Cribau, is a rectangular enclosure 180 feet by 120 feet. A moat still full of water cuts it off from the land around. No buildings can be seen, but the Commission took it to be the site of the medieval house of Nant y Cribau.[[cite:cb30-rcmont-nantcribau]] Cadw protects it as a scheduled monument of its own.[[cite:cb30-cadw-nantmoat]]",
@@ -622,8 +634,8 @@ LONG["nantcribba-castle"] = _page([
      "-> battle-cefn-digoll.html | Brwydr Cefn Digoll"),
     ("## The Rock by the Dyke",
      "## Y Graig wrth y Clawdd"),
-    ("Nantcribba gathers many ages in one small corner of Powys: Offa’s Dyke a few yards away, a Roman fort by the Severn, a castle mound raised on a cone of rock, and the moated house of a Welsh family descended from Brochwel.[[cite:cb30-rcmont-nantcribau,cb30-mc-family]] Cadw now protects both the mound and the moated site as scheduled monuments.[[cite:cb30-cadw-nantcribau,cb30-cadw-nantmoat]]",
-     "Mae Nant Cribau yn casglu llawer oes mewn un cornel bach o Bowys: Clawdd Offa ychydig lathenni i ffwrdd, caer Rufeinig ger Hafren, twmpath castell a godwyd ar gôn o graig, a thŷ â ffos teulu Cymreig a ddisgynnai o Frochwel.[[cite:cb30-rcmont-nantcribau,cb30-mc-family]] Mae Cadw bellach yn gwarchod y twmpath a’r safle â ffos yn henebion cofrestredig.[[cite:cb30-cadw-nantcribau,cb30-cadw-nantmoat]]"),
+    ("Nantcribba gathers many ages in one small corner of Powys: Offa’s Dyke about a hundred yards away, a Roman fort by the Severn, a castle mound raised on a cone of rock, and the moated house of a Welsh family descended from Brochwel.[[cite:cb30-rcmont-nantcribau,cb30-mc-family]] Cadw now protects both the mound and the moated site as scheduled monuments.[[cite:cb30-cadw-nantcribau,cb30-cadw-nantmoat]]",
+     "Mae Nant Cribau yn casglu llawer oes mewn un cornel bach o Bowys: Clawdd Offa tua chan llath i ffwrdd, caer Rufeinig ger Hafren, twmpath castell a godwyd ar gôn o graig, a thŷ â ffos teulu Cymreig a ddisgynnai o Frochwel.[[cite:cb30-rcmont-nantcribau,cb30-mc-family]] Mae Cadw bellach yn gwarchod y twmpath a’r safle â ffos yn henebion cofrestredig.[[cite:cb30-cadw-nantcribau,cb30-cadw-nantmoat]]"),
     ("## More to Read",
      "## Rhagor i’w Ddarllen"),
     ("-> place-montgomery-castle.html | Montgomery Castle",
