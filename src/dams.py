@@ -24,6 +24,14 @@ PLACES = [
  ("brenig", "Llyn Brenig", "Llyn Brenig", "modern", 53.0780, -3.5350, "1976", "arches", "",
   "The lake on Mynydd Hiraethog made 1973 to 1976 to keep the Dee flowing; fifty sites were dug first, and its Bronze Age cairns, Hen Ddinbych and the summer houses of the hafotai can be walked on the archaeology trail.",
   "Y llyn ar Fynydd Hiraethog a wnaed rhwng 1973 a 1976 i gadw Dyfrdwy i lifo; cloddiwyd hanner cant o safleoedd yn gyntaf, a gellir cerdded at ei garneddau o Oes yr Efydd, Hen Ddinbych a thai haf yr hafotai ar y llwybr archaeoleg."),
+ ("electric-mountain", "Dinorwig, the Electric Mountain", "Dinorwig, y Mynydd Trydan", "modern", 53.1177, -4.1023, "1984", "arches", "",
+  "A pumped-storage power station of 1,728 megawatts built inside Elidir Fawr between 1974 and 1984, in the old Dinorwig slate quarry above Llyn Peris.",
+  "Gorsaf bŵer storio drwy bwmpio o 1,728 megawat a godwyd y tu mewn i Elidir Fawr rhwng 1974 a 1984, yn hen chwarel lechi Dinorwig uwchben Llyn Peris."),
+ ("nant-y-moch", "Nant-y-moch and the Rheidol Scheme", "Nant-y-moch a Chynllun Rheidol", "modern", 52.4600, -3.8338, "1964", "arches", "",
+  "The buttressed concrete dam at the head of the Rheidol hydro-electric scheme on Pumlumon, opened in 1964, with the memorial to Owain Glyndŵr’s victory at Hyddgen in 1401 beside it.",
+  "Yr argae concrit â bwtresi ar ben cynllun trydan dŵr Rheidol ar Bumlumon, a agorwyd yn 1964, gyda’r gofeb i fuddugoliaeth Owain Glyndŵr yn Hyddgen yn 1401 wrth ei ochr."),
+ ("trawsfynydd", "Llyn Trawsfynydd", "Llyn Trawsfynydd", "modern", 52.9206, -3.9730, "1928", "arches", "", "A lake made in the 1920s for the Maentwrog hydro-electric station, beside the Roman fort of Tomen y Mur, Hedd Wyn’s Yr Ysgwrn and Britain’s only inland nuclear power station.", "Llyn a wnaed yn y 1920au ar gyfer gorsaf drydan dŵr Maentwrog, wrth gaer Rufeinig Tomen y Mur, Yr Ysgwrn Hedd Wyn ac unig atomfa fewndirol Prydain."),
+ ("ffestiniog-stwlan", "Ffestiniog Pumped Storage: Llyn Stwlan", "Storfa Bwmp Ffestiniog: Llyn Stwlan", "modern", 52.9807, -3.9884, "1963", "arches", "", "Britain’s first major pumped storage power station, opened in 1963, with the buttressed Stwlan dam high on Moelwyn Mawr and the lower lake at Tanygrisiau.", "Gorsaf bŵer storfa bwmp fawr gyntaf Prydain, a agorwyd yn 1963, ag argae bwtresog Stwlan yn uchel ar y Moelwyn Mawr a’r llyn isaf yn Nhanygrisiau."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -40,6 +48,14 @@ LINKS = {
             ("place-eigiau.html", "Llyn Eigiau and the Dolgarrog dam disaster", "Llyn Eigiau a thrychineb argae Dolgarrog"), ("place-clywedog.html", "Llyn Clywedog", "Llyn Clywedog")],
  "eigiau": [_HUB, ("town-llanrwst.html", "Llanrwst", "Llanrwst"), ("town-conwy.html", "Conwy", "Conwy"), ("town-trefriw.html", "Trefriw", "Trefriw"),
             ("place-brenig.html", "Llyn Brenig", "Llyn Brenig"), ("place-elan.html", "The Elan Valley dams", "Argaeau Cwm Elan")],
+ "electric-mountain": [_HUB, ("town-llanberis.html", "Llanberis", "Llanberis"), ("place-slate-museum.html", "The National Slate Museum", "Amgueddfa Lechi Cymru"),
+              ("place-dolbadarn.html", "Dolbadarn Castle", "Castell Dolbadarn"), ("place-eigiau.html", "Llyn Eigiau and the Dolgarrog dam disaster", "Llyn Eigiau a thrychineb argae Dolgarrog")],
+ "nant-y-moch": [_HUB, ("town-aberystwyth.html", "Aberystwyth", "Aberystwyth"), ("event-victory-at-hyddgen.html", "Owain Glyndŵr’s victory at Hyddgen, 1401", "Buddugoliaeth Owain Glyndŵr yn Hyddgen, 1401"),
+                 ("place-clywedog.html", "Llyn Clywedog", "Llyn Clywedog"), ("place-claerwen.html", "Claerwen", "Claerwen")],
+ "trawsfynydd": [_HUB, ("town-trawsfynydd.html", "Trawsfynydd", "Trawsfynydd"), ("person-hedd-wyn.html", "Hedd Wyn", "Hedd Wyn"), ("place-tomenymur.html", "Tomen y Mur", "Tomen y Mur"),
+                 ("place-ffestiniog-stwlan.html", "Ffestiniog pumped storage", "Storfa bwmp Ffestiniog")],
+ "ffestiniog-stwlan": [_HUB, ("town-blaenau-ffestiniog.html", "Blaenau Ffestiniog", "Blaenau Ffestiniog"), ("place-electric-mountain.html", "Dinorwig, the Electric Mountain", "Dinorwig, y Mynydd Trydan"),
+                       ("place-trawsfynydd.html", "Llyn Trawsfynydd", "Llyn Trawsfynydd")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -60,4 +76,16 @@ FIGS = {
  "eigiau": ("The breached Cwm Eigiau dam - geograph.org.uk - 3127183.jpg", "Philip Halling", *_SA2,
             "The broken wall of the Eigiau dam under the Carneddau, with the channel the water cut in 1925",
             "Mur toredig argae Eigiau dan y Carneddau, gyda’r sianel a dorrodd y dŵr yn 1925", 1024, 680),
+ "electric-mountain": ("Dinorwig Power Station.jpg", "Denis Egan", *_BY2,
+              "The Dinorwig power station above Llyn Peris, in the old slate quarry on Elidir Fawr",
+              "Gorsaf bŵer Dinorwig uwchben Llyn Peris, yn yr hen chwarel lechi ar Elidir Fawr", 1500, 1004),
+ "nant-y-moch": ("The Nant-y-moch dam - geograph.org.uk - 2468237.jpg", "David Purchase", *_SA2,
+                 "The Nant-y-moch dam on Pumlumon, at the head of the Rheidol scheme",
+                 "Argae Nant-y-moch ar Bumlumon, ym mhen cynllun Rheidol", 2592, 1944),
+ "trawsfynydd": ("Argae Trawsfynydd - Trawsfynydd Dam - geograph.org.uk - 3884800.jpg", "Ian Medcalf", *_SA2,
+                 "The Trawsfynydd dam across the Afon Prysor, at the north end of the lake",
+                 "Argae Trawsfynydd ar draws Afon Prysor, ym mhen gogleddol y llyn", 3264, 2448),
+ "ffestiniog-stwlan": ("Looking across Llyn Stwlan to Moelwyn Bach - geograph.org.uk - 4436243.jpg", "David Medcalf", *_SA2,
+                       "Llyn Stwlan high under the Moelwynion, the upper lake of the Ffestiniog pumped storage scheme",
+                       "Llyn Stwlan yn uchel dan y Moelwynion, llyn uchaf cynllun storfa bwmp Ffestiniog", 1600, 1200),
 }

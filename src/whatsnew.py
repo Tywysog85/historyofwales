@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Four great power dams of Wales", "Pedwar argae pŵer mawr yng Nghymru",
+     "Four new ten-minute pages in English and Cymraeg: Llyn Trawsfynydd, with Tomen y Mur and Hedd Wyn’s Yr Ysgwrn beside it; the Ffestiniog pumped storage station and Llyn Stwlan, the first of its kind in Britain; Dinorwig, the Electric Mountain inside Elidir Fawr; and Nant-y-moch, where the Hyddgen stone remembers Owain Glyndŵr’s victory of 1401.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn Trawsfynydd, gyda Thomen y Mur ac Yr Ysgwrn Hedd Wyn wrth ei ochr; gorsaf storfa bwmp Ffestiniog a Llyn Stwlan, y gyntaf o’i bath ym Mhrydain; Dinorwig, y Mynydd Trydan y tu mewn i Elidir Fawr; a Nant-y-moch, lle mae carreg Hyddgen yn cofio buddugoliaeth Owain Glyndŵr yn 1401.",
+     "place-electric-mountain.html"),
     ("2026-12-14", "Efrog, Elidir, Gwrgant and Morydd: Kings of the Welsh Brut", "Efrog, Elidir, Gwrgant a Morydd: Brenhinoedd y Brut",
      "Three new long reads in English and Cymraeg on the kings of the Brut: Efrog the Mighty who built York, Elidir the Compassionate who was three times king, and Gwrgant Grim-Beard and Morydd, kings of the sea; with Cunedda grown into a full read.",
      "Tair erthygl hir newydd yn Saesneg a Chymraeg am frenhinoedd y Brut: Efrog Gadarn a adeiladodd Gaer Efrog, Elidir War a fu’n frenin deirgwaith, a Gwrgant Farfdrwch a Morydd, brenhinoedd y môr; gyda Chunedda wedi tyfu’n ddarlleniad llawn.",
@@ -2877,6 +2881,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
     "place-eigiau.html": ['places/eigiau', 'places/claerwen', 'places/clywedog', 'places/brenig'],
     "place-llanelwy.html": ['places/llanelwy', 'places/bangor', 'places/brecon-cathedral'],
     "place-slate-museum.html": ['places/slate-museum', 'places/national-museum-cardiff'],
