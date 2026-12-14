@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis batch (14 December 2026): the cross-stone of Ystafell-fach."""
+
+BRIEF = {
+    'story-ystafell-fach-stone.html': dict(
+        en='The cross-stone of Ystafell-fach is a grave-marker with an incised cross, probably of the 8th or 9th century AD, from the parish of Llanwrtyd in Brycheiniog. On 26 March 1897 the roadman Daniel Jones took it, with other stones, from a fallen cottage called Ystafell-fach on Llawdre farm to mend the Llandovery road. The postman Ernest Davies saw the cross, and the stone was stood up by Berthddu bridge. On 21 January 1903 it was moved to St David’s old church, Llanwrtyd. W. T. Granville Lewis wrote it up in Archaeologia Cambrensis in October 1903, with the people’s memory of a town at Llawr-dref in the time of the Romans and the field called Cae’r-groes.',
+        cy='Carreg fedd â chroes wedi’i naddu yw carreg groes Ystafell-fach, o’r 8fed neu’r 9fed ganrif OC yn ôl pob tebyg, o blwyf Llanwrtyd ym Mrycheiniog. Ar 26 Mawrth 1897 cymerodd y gweithiwr ffordd Daniel Jones hi, gyda cherrig eraill, o fwthyn wedi’i ddymchwel o’r enw Ystafell-fach ar fferm Llawdre i drwsio ffordd Llanymddyfri. Gwelodd y postmon Ernest Davies y groes, a chodwyd y garreg ar ei thraed wrth bont Berthddu. Ar 21 Ionawr 1903 symudwyd hi i hen eglwys Dewi Sant, Llanwrtyd. Ysgrifennodd W. T. Granville Lewis amdani yn Archaeologia Cambrensis ym mis Hydref 1903, gyda chof y bobl am dref yn Llawr-dref yn amser y Rhufeiniaid a’r cae o’r enw Cae’r-groes.',
+        about=dict(jobTitle=None, events=[('The cross-stone found at Ystafell-fach', '1897-03-26', 'Llanwrtyd, Brecknockshire'), ('The stone moved to St David’s church', '1903-01-21', 'Llanwrtyd')], alternateName=['Carreg Groes Ystafell-fach', 'Llawdre cross-stone'], homeLocation=None)),
+}
