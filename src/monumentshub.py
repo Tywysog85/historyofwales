@@ -29,7 +29,7 @@ READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)
     ("story-stones.html", "Long read", "Erthygl", "The Standing Stones of Wales", "Meini Hirion Cymru",
      "The tall stones raised across Wales in the Bronze Age, and what they marked.",
      "Y meini tal a godwyd ar draws Cymru yn yr Oes Efydd, a’r hyn a nodent."),
-    ("story-inscribed-stones.html", "Long read", "Erthygl", "The Inscribed Stones of Wales", "Cerrig Arysgrifenedig Cymru",
+    ("story-inscribed.html", "Long read", "Erthygl", "The Inscribed Stones of Wales", "Cerrig Arysgrifenedig Cymru",
      "The stones carved with the names of the Britons after Rome, in Latin and in ogham.",
      "Y cerrig a naddwyd ag enwau’r Brythoniaid wedi Rhufain, yn Lladin ac mewn ogam."),
     ("sites.html", "Map", "Map", "Scheduled Monuments Map", "Map Henebion Cofrestredig",
