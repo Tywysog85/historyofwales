@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Four great power dams of Wales", "Pedwar argae pŵer mawr yng Nghymru",
+     "Four new ten-minute pages in English and Cymraeg: Llyn Trawsfynydd, with Tomen y Mur and Hedd Wyn’s Yr Ysgwrn beside it; the Ffestiniog pumped storage station and Llyn Stwlan, the first of its kind in Britain; Dinorwig, the Electric Mountain inside Elidir Fawr; and Nant-y-moch, where the Hyddgen stone remembers Owain Glyndŵr’s victory of 1401.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg: Llyn Trawsfynydd, gyda Thomen y Mur ac Yr Ysgwrn Hedd Wyn wrth ei ochr; gorsaf storfa bwmp Ffestiniog a Llyn Stwlan, y gyntaf o’i bath ym Mhrydain; Dinorwig, y Mynydd Trydan y tu mewn i Elidir Fawr; a Nant-y-moch, lle mae carreg Hyddgen yn cofio buddugoliaeth Owain Glyndŵr yn 1401.",
+     "place-electric-mountain.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
@@ -2733,6 +2737,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
     "place-eigiau.html": ['places/eigiau', 'places/claerwen', 'places/clywedog', 'places/brenig'],
     "place-llanelwy.html": ['places/llanelwy', 'places/bangor', 'places/brecon-cathedral'],
     "place-slate-museum.html": ['places/slate-museum', 'places/national-museum-cardiff'],
