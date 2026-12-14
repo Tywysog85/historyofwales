@@ -48,7 +48,7 @@ for _c in PALACES:
             raise
 FILES.append(importlib.import_module("palaces"))
 # The hillforts that can be ten-minute reads (Ifan, 29 November 2026), one file per fort: place_long_hillfort_<place>.py
-HILLFORTS = ("mynydd_y_gaer",)
+HILLFORTS = ("mynydd_y_gaer", "breiddin", "llanymynech_hill", "moel_y_gaer_rhosesmor", "foel_fenlli", "pen_dinas", "garn_boduan", "dinas_dinlle", "twmbarlwm", "sudbrook")
 for _c in HILLFORTS:
     FILES.append(importlib.import_module("place_long_hillfort_" + _c))
 
