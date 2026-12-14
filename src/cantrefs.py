@@ -4,13 +4,13 @@ text file, src/place_long_cantref_<file>.py, holding CITES, LONG and ROWS, the s
 (src/unis.py); its In Brief and FAQ are src/inbrief_cantref_<file>.py and src/faq_cantref_<file>.py. Add a new file name
 to FILES as each page is written. The writers' brief and the schedule: /mnt/project-files/cantrefi/brief.md and list.md.
 
-ALL is every cantref on the hub map, grouped by land, after J. E. Lloyd, A History of Wales (1911), vol. 1, ch. VIII:
+ALL is every cantref on the hub map (the commote names there are only a guide for writers: each page confirms its own), grouped by land, after J. E. Lloyd, A History of Wales (1911), vol. 1, ch. VIII:
 (place id, English name, Cymraeg name, lat, lon, commotes EN, commotes CY). Where a kingdom page already tells the
 cantref's story (Rhos, Meirionnydd, Ergyng), KINGDOM sends the map entry there instead of a new page.
 """
 import importlib
 
-FILES = ("arfon", "cantref_mawr", "tegeingl")
+FILES = ("arfon", "cantref_mawr", "tegeingl", "aberffraw", "cemais_mon", "rhosyr", "llyn", "arllechwedd", "dunoding")
 MODS = []
 for _f in FILES:
     try:

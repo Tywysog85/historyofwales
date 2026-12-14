@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Rhosyr (the Cantrefi of Wales section, 14 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-rhosyr.html": [
+        ("Where was the cantref of Rhosyr?",
+         "In the south-east of Anglesey, along the Menai Strait, from Malltraeth Marsh to Penmon. It was one of the three cantrefi of the island, with Cemais in the north and Aberffraw in the west, and each took its name from one of the chief courts of the rulers of Môn.",
+         "Ble roedd cantref Rhosyr?",
+         "Yn ne-ddwyrain Môn, ar hyd Afon Menai, o Gors Malltraeth hyd Benmon. Roedd yn un o dri chantref yr ynys, gyda Chemais yn y gogledd ac Aberffraw yn y gorllewin, a chafodd pob un ei enw o un o brif lysoedd rheolwyr Môn."),
+        ("What were the commotes of Rhosyr?",
+         "Two: Menai in the south-west, whose court was at Rhosyr, the place later called Newborough, and Dindaethwy (Tindaethwy) in the north-east, whose court was at Llan-faes near Beaumaris. Malltraeth Marsh parted the commote of Menai from the cantref of Aberffraw.",
+         "Beth oedd cymydau Rhosyr?",
+         "Dau: Menai yn y de-orllewin, a’i lys yn Rhosyr, y lle a elwid wedyn yn Niwbwrch, a Dindaethwy (Tindaethwy) yn y gogledd-ddwyrain, a’i lys yn Llan-faes ger Biwmares. Cors Malltraeth a wahanai gwmwd Menai oddi wrth gantref Aberffraw."),
+        ("What does the name Rhosyr mean?",
+         "Rhos is moorland. Samuel Lewis recorded the old forms Rhos Fair, ‘Mary’s moor’, from a small church of St Mary at the head of the manor, and Rhos Hir, ‘the long moor’, from the wide marshy plain beside the Malltraeth sands. The medieval Record of Caernarvon writes it Rosfeir.",
+         "Beth yw ystyr yr enw Rhosyr?",
+         "Rhostir yw rhos. Cofnododd Samuel Lewis yr hen ffurfiau Rhosfair, o eglwys fach Fair ym mhen y faenor, a Rhos Hir, o’r gwastadedd corsiog llydan ger traethau Malltraeth. Mae Cofnod Caernarfon yn yr Oesoedd Canol yn ei ysgrifennu fel Rosfeir."),
+        ("Who was Cynan Tindaethwy?",
+         "A king of Môn in the early 9th century, son of Rhodri Molwynog of the line of Maelgwn Gwynedd, whose chief stronghold was in the commote of Tindaethwy. He contended with his brother Hywel for the island and died in 816. Through his daughter Esyllt the claim of the old kings of Môn passed to Merfyn Frych.",
+         "Pwy oedd Cynan Tindaethwy?",
+         "Brenin Môn ar ddechrau’r 9fed ganrif, mab Rhodri Molwynog o linach Maelgwn Gwynedd, a’i brif gadarnle yng nghwmwd Tindaethwy. Bu’n ymryson â’i frawd Hywel am yr ynys a bu farw yn 816. Drwy ei ferch Esyllt aeth hawl hen frenhinoedd Môn i Ferfyn Frych."),
+        ("Who is buried at Llan-faes?",
+         "Siwan, Lady of Wales and wife of Llywelyn Fawr, who died at Aber on 2 February 1237; Llywelyn built a house of Franciscan friars over her grave. Eleanor de Montfort, wife of Llywelyn ap Gruffudd, was buried in the same friary in June 1282.",
+         "Pwy sydd wedi’u claddu yn Llan-faes?",
+         "Siwan, Arglwyddes Cymru a gwraig Llywelyn Fawr, a fu farw yn Aber ar 2 Chwefror 1237; cododd Llywelyn dŷ i frodyr Ffransisgaidd dros ei bedd. Claddwyd Elinor de Montfort, gwraig Llywelyn ap Gruffudd, yn yr un brodordy ym Mehefin 1282."),
+        ("What can be seen in Rhosyr today?",
+         "The walls of Llys Rhosyr near Newborough, the only court of the Welsh princes with visible remains open to the public; St Peter’s church, Newborough; Penmon with Seiriol’s well, its 10th-century cross, the priory and the dovecote; Ynys Seiriol offshore; and Beaumaris Castle.",
+         "Beth sydd i’w weld yn Rhosyr heddiw?",
+         "Muriau Llys Rhosyr ger Niwbwrch, yr unig lys o eiddo tywysogion Cymru ag olion gweladwy sydd ar agor i’r cyhoedd; eglwys Sant Pedr, Niwbwrch; Penmon gyda ffynnon Seiriol, ei chroes o’r 10fed ganrif, y priordy a’r colomendy; Ynys Seiriol gerllaw; a Chastell Biwmares."),
+    ],
+}

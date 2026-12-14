@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Six Cantrefi of Gwynedd", "Chwe Chantref yng Ngwynedd",
+     "Six more full pages for the Cantrefi of Wales, in English and Cymraeg: Anglesey’s three cantrefi, Aberffraw with King Cadfan’s stone at Llangadwaladr, Cemais with its courts at Cemais and Penrhos Lligwy and Branwen’s grave on the Alaw, and Rhosyr with Seiriol’s Penmon and Siwan’s Llan-faes; then Llŷn and the road to Bardsey, Arllechwedd with the royal court of Aber, and Dunoding, the land of Dunod son of Cunedda, from the rock of Harlech to Criccieth.",
+     "Chwe thudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg: tri chantref Môn, Aberffraw gyda charreg y Brenin Cadfan yn Llangadwaladr, Cemais gyda’i lysoedd yng Nghemais a Phenrhos Lligwy a bedd Branwen ar lan Alaw, a Rhosyr gyda Phenmon Seiriol a Llan-faes Siwan; yna Llŷn a’r ffordd i Enlli, Arllechwedd gyda llys brenhinol Aber, a Dunoding, gwlad Dunod fab Cunedda, o graig Harlech i Gricieth.",
+     "place-cantref-llyn.html"),
     ("2026-12-14", "The Cantrefi of Wales", "Cantrefi Cymru",
      "A new section on the cantrefi and commotes into which the kings of Wales shared their land, with a map of every cantref and the first three full pages: Arfon, the land over against Anglesey, with Segontium, Caer Dathyl and the fourteen privileges of its men; Cantref Mawr, the Great Cantref of Dinefwr, from whose woods the Lord Rhys won back Deheubarth; and Tegeingl, the cantref between the Clwyd and the Dee that Owain Gwynedd won back from Chester.",
      "Adran newydd am y cantrefi a’r cymydau y rhannodd brenhinoedd Cymru eu tir yn eu plith, gyda map o bob cantref a’r tair tudalen lawn gyntaf: Arfon, y wlad gyferbyn â Môn, gyda Segontium, Caer Dathyl a phedair braint ar ddeg ei gwŷr; y Cantref Mawr, cantref Dinefwr, yr enillodd yr Arglwydd Rhys Ddeheubarth yn ôl o’i goedydd; a Thegeingl, y cantref rhwng Clwyd a Dyfrdwy a enillodd Owain Gwynedd yn ôl oddi ar Gaer.",
@@ -2647,6 +2651,8 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-14|place-cantref-llyn.html": ['places/cantref-aberffraw', 'places/cantref-cemais-mon', 'places/cantref-rhosyr', 'places/cantref-llyn', 'places/cantref-arllechwedd', 'places/cantref-dunoding'],
+    "2026-12-14|cantrefi.html": ['cantrefi', 'places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
     "2026-12-08|place-dolforwyn.html": ['3d/dolforwyn', '3d/cwmhir', 'places/dolforwyn'],
