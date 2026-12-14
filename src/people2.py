@@ -96,6 +96,8 @@ import people2ze as _ZE
 ALL = ALL + _ZE.PEOPLE  # W. J. Gruffydd, Elfed, Gwyn Nicholls, Clement Davies, 9 December 2026 (src/people2ze.py)
 import people2zf as _ZF
 ALL = ALL + _ZF.PEOPLE  # James Cowles Prichard, Huw T. Edwards, 9 December 2026 (src/people2zf.py)
+import people2zg as _ZG
+ALL = ALL + _ZG.PEOPLE  # Thomas Jones CH, Thomas Parry, R. T. Jenkins, Percy Thomas, 14 December 2026 (src/people2zg.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T
