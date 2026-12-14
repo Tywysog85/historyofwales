@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Tŷ Illtud: The Saint’s House on the Hill", "Tŷ Illtud: Tŷ’r Sant ar y Bryn",
+     "On a hill east of Brecon, a tomb of the first farmers whose chamber is cut with more than seventy crosses and marks: the House of Illtud, in the parish where Gerald of Wales placed the saint’s hermitage, as H. L. J. described it in 1867.",
+     "Ar fryn i’r dwyrain o Aberhonddu, beddrod y ffermwyr cyntaf a dros saith deg o groesau a nodau wedi’u torri yn ei siambr: Tŷ Illtud, yn y plwyf lle gosododd Gerallt Gymro gell y sant, fel y disgrifiodd H. L. J. ef yn 1867.",
+     "story-ty-illtud.html"),
+    ("2026-12-14", "The Cross-Stone of Ystafell-fach", "Carreg Groes Ystafell-fach",
+     "A roadman and a postman saved a cross-carved grave-marker from a fallen cottage near Llanwrtyd in 1897; the people of the parish remembered a town at Llawr-dref in the time of the Romans.",
+     "Achubodd gweithiwr ffordd a phostmon garreg fedd â chroes o fwthyn wedi’i ddymchwel ger Llanwrtyd yn 1897; cofiai pobl y plwyf dref yn Llawr-dref yn amser y Rhufeiniaid.",
+     "story-ystafell-fach-stone.html"),
+    ("2026-12-14", "Llangurig: The Story of a Mountain Parish", "Llangurig: Hanes Plwyf Mynyddig",
+     "Fifty thousand acres on the upper Wye where the river is born: the church of Curig Lwyd, the saint's seat on the pass, and the lords of Llangurig who held the parish from Clochfaen after a prince of Powys gave it to his captain Madog Danwr.",
+     "Hanner can mil o erwau ar Wy uchaf lle genir yr afon: eglwys Curig Lwyd, sedd y sant ar y bwlch, ac arglwyddi Llangurig a ddaliodd y plwyf o Glochfaen wedi i dywysog Powys ei roi i’w gapten Madog Danwr.",
+     "story-llangurig.html"),
     ("2026-12-14", "Owain Glyndŵr’s War of Independence", "Rhyfel Annibyniaeth Owain Glyndŵr",
      "The long read on Owain Glyndŵr’s war has grown: the golden dragon raised before Caernarfon, Llywelyn ap Gruffudd Fychan of Caeo, the storms of 1402, Mortimer’s letter, Owain’s words to Scotland and Ireland, the war in Morgannwg, the French at Woodbury Hill and Catrin’s memorial in London.",
      "Mae’r erthygl hir ar ryfel Owain Glyndŵr wedi tyfu: y ddraig aur a godwyd o flaen Caernarfon, Llywelyn ap Gruffudd Fychan o Gaeo, stormydd 1402, llythyr Mortimer, geiriau Owain at yr Alban ac Iwerddon, y rhyfel ym Morgannwg, y Ffrancod ar Woodbury Hill a chofeb Catrin yn Llundain.",
