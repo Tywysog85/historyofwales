@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Gwal y Filiast and the Cromlechs of Wales", "Gwâl y Filiast a Chromlechi Cymru",
+     "The first pages of the new Monuments of Wales: Gwal y Filiast, Arthur’s Table above the Taf at Llanglydwen, Twlc y Filiast at Llangynog, King’s Quoit on the cliff at Manorbier, and the two Coetan Arthur tombs on St Davids Head and at Cefnamwlch in Llŷn.",
+     "Tudalennau cyntaf Henebion Cymru: Gwâl y Filiast, Bwrdd Arthur uwchben afon Taf yn Llanglydwen, Twlc y Filiast yn Llangynog, Coetan y Brenin ar y clogwyn ym Maenorbŷr, a dau feddrod Coetan Arthur ar Benmaen Dewi ac yng Nghefnamwlch yn Llŷn.",
+     "place-gwal-y-filiast-llanglydwen.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
