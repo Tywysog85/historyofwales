@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Hillfort pages in parallel (14 Dec 2026):** writers write only their own files (`place_long_hillfort_<id>.py`, `inbrief_/faq_hf14<x>.py`) plus a wiring note; one script then wires places2/pictures/added.json/whatsnew (+ a GROUPS line, or the audit check stops). Welsh Journals pages with "no plain text" still give full OCR snippets through `/search?query=` in a device-browser tab. `fetch_photos.py` re-sorts photo_files.json: insert new entries by script instead.
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
 **Added 10–12 Dec (full text archive lines 3485–3493)**
