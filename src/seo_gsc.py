@@ -1517,3 +1517,14 @@ T35 = {"event-aberfans-money-returned.html": "Aberfan’s Money Returned, 1997: 
        "battle-rhyd-y-groes.html": "Battle of Rhyd-y-groes, 1039: Gruffudd ap Llywelyn’s Victory",
        "battle-llwchwr.html": "Battle of Llwchwr, 1136: The Welsh Rising in Gower"}
 T.update(T35)
+
+# 14 Dec weekly run: shown pages with plain titles
+T33 = {"battle-dyfed-struck-and-st-davids-burned.html": "Dyfed Laid Waste, AD 645: When the Monastery of Dewi Was Burnt",
+       "battle-the-flemings-take-rhos.html": "The Flemings Take Rhos, c. 1108: Henry I’s Settlers in Dyfed",
+       "battle-mortimers-cross.html": "Mortimer’s Cross, 1461: Jasper and Owain Tudor’s Army of Wales",
+       "person-gruff-rhys.html": "Gruff Rhys: Super Furry Animals Singer and the Album Mwng",
+       "text-clywaid.html": "Englynion y Clywaid: ‘Have You Heard?’ Welsh Wise Sayings",
+       "text-canu-dewi.html": "Canu Dewi: Gwynfardd Brycheiniog’s Poem in Praise of Dewi Sant",
+       "text-marwnad-y-milfeib.html": "Marwnad y Milfeib: The Elegy of the Thousand Sons",
+       "book-bible.html": "William Morgan’s Bible, 1588: The First Whole Bible in Welsh"}
+T.update(T33)
