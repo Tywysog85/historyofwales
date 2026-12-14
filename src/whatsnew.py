@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Ceiriog, Islwyn, Huw Morys, Twm o’r Nant, Edmwnd Prys and More Iolo Goch", "Ceiriog, Islwyn, Huw Morys, Twm o’r Nant, Edmwnd Prys a Rhagor o Iolo Goch",
+     "Thirteen new pages of whole poems: Ceiriog’s mountain songs and the words he wrote for the old airs, Islwyn’s Storm and his hymns, Huw Morys of Pontymeibion on crown and love, Twm o’r Nant’s songs from his interludes, Edmwnd Prys’s psalms with “Yr Arglwydd yw fy Mugail clau”, and four more poems of Iolo Goch.",
+     "Tair tudalen ar ddeg newydd o gerddi cyfan: caneuon mynydd Ceiriog a’r geiriau a luniodd i’r hen alawon, Storm Islwyn a’i emynau, Huw Morys o Bontymeibion ar y goron a chariad, caneuon Twm o’r Nant o’i anterliwtiau, salmau Edmwnd Prys gydag “Yr Arglwydd yw fy Mugail clau”, a phedair cerdd arall gan Iolo Goch.",
+     "text-ceiriog-mountain-home.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",

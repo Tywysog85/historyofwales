@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Old Welsh books with bad OCR (14 Dec 2026):** read the page image instead: `https://iiif.archive.org/iiif/<id>$<leaf>/full/850,/0/default.jpg` (leaf = printed page + front-matter offset, e.g. +33 for blodeugerddcymr00unkngoog). Ceiriog's text is only on archive.org as a Gutenberg transcription (ceiriog03500gut, circumflexes lost); Islwyn's 1897 Gwaith has two scans to compare. Poems pages: any era other than glyndwr/tudor goes into the "later-poets" group (src/welshtexts_pp.py).
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
 **Added 10–12 Dec (full text archive lines 3485–3493)**
