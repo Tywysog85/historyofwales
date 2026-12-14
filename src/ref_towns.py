@@ -95,13 +95,13 @@ TOWNS = {
  "Conwy": [
   T("Conwy", "Conwy", "named after the river Conwy, perhaps ‘the reedy one’", "ar ôl afon Conwy, efallai ‘yr un gorsiog’",
     "Llywelyn the Great was buried at the abbey of Aberconwy here in 1240. Edward I moved the monks and built his castle and walled town in 1283.",
-    "Claddwyd Llywelyn Fawr yn abaty Aberconwy yma yn 1240. Symudodd Edward I y mynachod a chodi ei gastell a’i dref gaerog yn 1283.", ["place-conwy.html", "person-llywelyn-fawr.html"]),
+    "Claddwyd Llywelyn Fawr yn abaty Aberconwy yma yn 1240. Symudodd Edward I y mynachod a chodi ei gastell a’i dref gaerog yn 1283.", ["place-conwy.html", "person-llywelyn-fawr.html", "story-dolgarrog-1925.html"]),
   T("Llandudno", "Llandudno", "church of Saint Tudno", "llan Tudno",
     "Under the Great Orme, whose Bronze Age copper mines are among the largest in the world.[[cite:orme-antiquity,orme-gsl,orme-guinness]] The seaside resort was laid out in the 1850s.",
     "O dan y Gogarth, y mae ei fwyngloddiau copr o Oes yr Efydd ymhlith y mwyaf yn y byd.[[cite:orme-antiquity,orme-gsl,orme-guinness]] Cynlluniwyd y dref glan môr yn yr 1850au.", ["place-orme.html", "story-copper-kingdom.html"]),
   T("Llanrwst", "Llanrwst", "church of Saint Grwst", "llan Grwst",
     "Gwydir Chapel holds the stone coffin of Llywelyn the Great, brought from Aberconwy, and the bridge is said to be by Inigo Jones.",
-    "Yng Nghapel Gwydir mae arch garreg Llywelyn Fawr, a ddygwyd o Aberconwy, a dywedir mai Inigo Jones a gynlluniodd y bont.", ["person-llywelyn-fawr.html"]),
+    "Yng Nghapel Gwydir mae arch garreg Llywelyn Fawr, a ddygwyd o Aberconwy, a dywedir mai Inigo Jones a gynlluniodd y bont.", ["person-llywelyn-fawr.html", "story-dolgarrog-1925.html"]),
   T("Betws-y-Coed", "Betws-y-Coed", "the prayer-house in the wood", "y betws yn y coed",
     "A village of the old drovers’ road that became the first artists’ colony in Britain in the 1840s.",
     "Pentref ar hen ffordd y porthmyn a ddaeth yn wladfa artistiaid gyntaf Prydain yn yr 1840au.", []),
@@ -337,7 +337,7 @@ TOWNS = {
  "Bridgend": [
   T("Bridgend", "Pen-y-bont ar Ogwr", "the end of the bridge on the river Ogwr", "pen y bont ar afon Ogwr",
     "A market town that grew where roads crossed the Ogwr, between the castles of Newcastle and Coity.",
-    "Tref farchnad a dyfodd lle croesai ffyrdd afon Ogwr, rhwng cestyll y Castellnewydd a Choety.", []),
+    "Tref farchnad a dyfodd lle croesai ffyrdd afon Ogwr, rhwng cestyll y Castellnewydd a Choety.", ["story-kenfig-under-the-sand.html"]),
   T("Maesteg", "Maesteg", "fair field", "maes teg",
     "A town of coal and iron at the head of the Llynfi valley, known for its choirs and chapels.",
     "Tref glo a haearn ym mhen uchaf Cwm Llynfi, sy’n adnabyddus am ei chorau a’i chapeli.", []),
@@ -415,10 +415,10 @@ TOWNS = {
  "Blaenau Gwent": [
   T("Tredegar", "Tredegar", "named after the Morgans of Tredegar House, from Tref Degar", "ar ôl teulu Morgan Tŷ Tredegar",
     "Home of Aneurin Bevan, and of the Medical Aid Society on which he built the NHS.",
-    "Cartref Aneurin Bevan, a’r Gymdeithas Cymorth Meddygol y cododd y Gwasanaeth Iechyd ar ei phatrwm.", ["person-aneurin-bevan.html", "a-z.html#az-tredegar"]),
+    "Cartref Aneurin Bevan, a’r Gymdeithas Cymorth Meddygol y cododd y Gwasanaeth Iechyd ar ei phatrwm.", ["person-aneurin-bevan.html", "a-z.html#az-tredegar", "story-nantyglo-round-towers.html"]),
   T("Ebbw Vale", "Glynebwy", "the valley of the river Ebwy", "glyn Ebwy",
     "Its steelworks were once the largest in Europe.",
-    "Ei waith dur oedd y mwyaf yn Ewrop ar un adeg.", ["topic-industry.html"]),
+    "Ei waith dur oedd y mwyaf yn Ewrop ar un adeg.", ["topic-industry.html", "story-nantyglo-round-towers.html"]),
  ],
  "Torfaen": [
   T("Blaenavon", "Blaenafon", "the source of the river (Afon Lwyd)", "blaen yr afon",
