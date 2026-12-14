@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Idloes and the saints of Llandeilo, Dyffryn Clwyd and Brycheiniog", "Idloes a seintiau Llandeilo, Dyffryn Clwyd a Brycheiniog",
+     "Four new saint pages in English and Cymraeg: Idloes of Llanidloes; Tudhistil and Tyfaen around Teilo’s Llandeilo Fawr; Meddwid and Caenog of Clocaenog in Dyffryn Clwyd; and Gastayn, Dedyw, Tudglid and Cammarch, four of Brychan’s family in Brycheiniog. Eight more early saints are now told on their family pages, among them Greit and Dirdan of Enlli.",
+     "Pedair tudalen sant newydd yn Saesneg a Chymraeg: Idloes Llanidloes; Tudhistil a Tyfaen o gwmpas Llandeilo Fawr Teilo; Meddwid a Chaenog Clocaenog yn Nyffryn Clwyd; a Gastayn, Dedyw, Tudglid a Chammarch, pedwar o deulu Brychan ym Mrycheiniog. Mae wyth sant cynnar arall bellach ar dudalennau eu teuluoedd, yn eu plith Greit a Dirdan Enlli.",
+     "person-saints-of-brycheiniog.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
@@ -2643,6 +2647,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
     "2026-12-08|place-dolforwyn.html": ['3d/dolforwyn', '3d/cwmhir', 'places/dolforwyn'],
