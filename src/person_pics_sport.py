@@ -33,7 +33,7 @@ PICS = {
     "ian-rush": [
         fig('Trossero vs rush copa intercontinental.jpg', 'Unknown photographer', PD,
             'Ian Rush of Liverpool against Enzo Trossero of Independiente in the Intercontinental Cup in Tokyo, December 1984',
-            'Ian Rush o Lerpwl yn erbyn Enzo Trossero o Independiente yng Nghwpan y Cyfandiroedd yn Tokyo, Rhagfyr 1984', 1140, 729),
+            'Ian Rush o Lerpwl yn erbyn Enzo Trossero o Independiente yn y Cwpan Rhyng-gyfandirol yn Tokyo, Rhagfyr 1984', 1140, 729),
         fig('Ian Rush en Terry Yorath.jpg', 'Rob Croes for Anefo', BY4,
             'Ian Rush with the Wales manager Terry Yorath as the Wales team arrive in the Netherlands, 12 September 1988',
             'Ian Rush gyda rheolwr Cymru, Terry Yorath, wrth i dîm Cymru gyrraedd yr Iseldiroedd, 12 Medi 1988', 3692, 2466),
@@ -140,7 +140,7 @@ PICS = {
     "geraint-thomas": [
         fig('Tour de France 2018, Stage 12, Geraint Thomas and Chris Froome.jpg', 'Konstantin Kleine', SA4,
             'Geraint Thomas in the yellow jersey on the climb to Alpe d’Huez, stage 12 of the 2018 Tour de France',
-            'Geraint Thomas yn y crys melyn ar y dringfa i Alpe d’Huez, cymal 12 Tour de France 2018', 3072, 2048),
+            'Geraint Thomas yn y crys melyn ar y ddringfa i Alpe d’Huez, cymal 12 Tour de France 2018', 3072, 2048),
         fig('Geraint Thomas Homecoming after Tour de France 2018 Geraint Thomas, Digwyddiad i’w Croesawu Gartref ar ôl Tour de France 2018 (53271197857).jpg', 'Senedd Cymru', BY2,
             'Geraint Thomas at his homecoming in Cardiff after winning the Tour de France, August 2018',
             'Geraint Thomas yn y croeso adref yng Nghaerdydd ar ôl ennill y Tour de France, Awst 2018', 2434, 2434),
