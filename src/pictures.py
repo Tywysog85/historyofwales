@@ -1467,3 +1467,8 @@ EXTRA["W. Llewelyn Williams (5254833).jpg"] = ("Henry Alfred Chapman, 1912; Nati
     "W. Llewelyn Williams, photographed in 1912", "W. Llewelyn Williams, tynnwyd yn 1912")
 EXTRA["Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg"] = ("Theophilus Evans; Internet Archive", "Public domain", _PD,
     "Drych y Prif Oesoedd, in which Theophilus Evans traced the Cymry to Gomer son of Japheth", "Drych y Prif Oesoedd, lle olrheiniodd Theophilus Evans y Cymry i Gomer fab Jaffeth")
+
+# Sutton Hoo long read (src/lr_sutton_hoo.py, 14 December 2026)
+EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
+    "The gold shoulder clasps from the Sutton Hoo ship burial, set with garnets and millefiori glass, in the British Museum",
+    "Claspiau ysgwydd aur claddedigaeth long Sutton Hoo, wedi’u gosod â garnedau a gwydr millefiori, yn yr Amgueddfa Brydeinig")

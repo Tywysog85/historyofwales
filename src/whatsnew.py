@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Sutton Hoo: Was a British King Buried in the Ship?", "Sutton Hoo: Ai Brenin Brythonig a Gladdwyd yn y Llong?",
+     "A new long read: the British side of Sutton Hoo, from the three British hanging bowls and the millefiori glass on the king’s gold clasps to the sceptre made in a British tradition of kingship, the title Bretwalda, ‘ruler of Britain’, and the age of Cadfan and Cadwallon.",
+     "Erthygl newydd: ochr Frythonig Sutton Hoo, o’r tair padell grog Frythonig a’r gwydr millefiori ar glaspiau aur y brenin i’r deyrnwialen a wnaed mewn traddodiad Brythonig o frenhiniaeth, y teitl Bretwalda, ‘rheolwr Prydain’, ac oes Cadfan a Chadwallon.",
+     "story-sutton-hoo-british-king.html"),
     ("2026-12-14", "The Round Towers of Nantyglo", "Tyrau Crwn Nant-y-glo",
      "A new long read on the two iron-doored towers Joseph Bailey built at Nantyglo about 1816 in case his workers rose, and on the people of Nantyglo, from the strike of 1816 and the Scotch Cattle to the Chartist march of 1839.",
      "Erthygl hir newydd am y ddau dŵr â drysau haearn a gododd Joseph Bailey yn Nant-y-glo tua 1816 rhag ofn i’w weithwyr godi, ac am bobl Nant-y-glo, o streic 1816 a’r Teirw Scotch hyd orymdaith y Siartwyr yn 1839.",

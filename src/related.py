@@ -226,6 +226,7 @@ STORY_SUBJECTS = {
     "window-tax": ["buildings", "industry"],
     "tithe-war": ["faith", "modern"],
     "when-did-wales-become-a-country": ["kings", "modern"],
+    "sutton-hoo-british-king": ["britons", "kings"],
     "voice-for-peace": ["modern", "overseas"],
     "peace-petition-guide": ["modern", "overseas"],
     "changed-the-world": ["overseas", "modern"],
