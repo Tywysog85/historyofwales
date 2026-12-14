@@ -78,19 +78,6 @@ jobs:
           else echo "::warning title=Quiz leaderboard not up::$(tail -n 25 "$log" 2>/dev/null | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; fi
           echo "url=$url" >> "$GITHUB_OUTPUT"
           echo "acc=$acc" >> "$GITHUB_OUTPUT"
-      # The long reads and pages read aloud stay on the repository's releases (made by .github/workflows/listen.yml),
-      # not in the site, which GitHub Pages limits to 1 GB. The Worker above sends them on as audio/mp4
-      # (worker/src/listen.js). If it cannot, the player falls back to the releases' own addresses (src/listen.py).
-      - name: Check the Worker sends the sound
-        id: snd
-        if: steps.lb.outputs.url != ''
-        continue-on-error: true
-        run: |
-          u="${{ steps.lb.outputs.url }}/listen"
-          f=$(python3 -c "import json; m=json.load(open('src/listen.json')); k=sorted(m)[0]; print(m[k]['en'].get('release', 'listen') + '/' + m[k]['en']['file'])")
-          got=$(curl -s -o /dev/null -r 0-99 -w "%{http_code} %{content_type}" "$u/$f")
-          echo "Worker: $got for $f"
-          if [ "$got" = "206 audio/mp4" ]; then echo "url=$u" >> "$GITHUB_OUTPUT"; else echo "::warning title=Listen::The Worker did not send the sound ($got); the player will use the release addresses"; fi
       # The share pictures (cards/) are kept between builds, so only new or changed ones are drawn (see make_cards()).
       - name: Restore the share pictures made last time
         uses: actions/cache/restore@v4
@@ -103,7 +90,6 @@ jobs:
         run: python3 build.py
         env:
           LEADERBOARD_URL: ${{ steps.lb.outputs.url }}
-          LISTEN_URL: ${{ steps.snd.outputs.url }}
           GOATCOUNTER: historyofwales
           SITE_URL: https://historyofwales.cymru/
           EMAIL_FORM: ${{ vars.EMAIL_FORM }}
