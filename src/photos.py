@@ -180,6 +180,10 @@ PLACE_PHOTOS.update({
  "bryn-cader-faner-cairn-circle": ("Bryn Cader Faner Round Cairn - geograph.org.uk - 4061509.jpg", "Bryn Cader Faner, the Bronze Age cairn crowned with leaning slabs in the hills above Talsarnau", "Bryn Cader Faner, carnedd Oes yr Efydd â choron o slabiau gogwydd yn y bryniau uwchben Talsarnau", "Arthur C Harris, CC BY-SA 2.0"),
  "maen-llia-standing-stone": ("Maen Llia Standing Stone - geograph.org.uk - 1454573.jpg", "Maen Llia, the great Bronze Age standing stone on the hills north of Ystradfellte", "Maen Llia, y maen hir mawr o’r Oes Efydd ar y bryniau i’r gogledd o Ystradfellte", "Nick Earl, CC BY-SA 2.0"),
  "cerrig-duon-stone-circle": ("Cerrig Duon Stone Circle with Maen Mawr Standing Stone - geograph.org.uk - 12968.jpg", "The low ring of Cerrig Duon with the tall stone Maen Mawr beside it, in the upper Tawe valley", "Cylch isel Cerrig Duon a’r maen tal, y Maen Mawr, wrth ei ymyl yng nghwm Tawe uchaf", "Adam Guy, CC BY-SA 2.0"),
+ # day 11 (14 December 2026): the Roman forts (src/place_long_ancient_m.py), pictures from _research/day11/pictures.json
+ "canovium-roman-fort": ("Eglwys Caerhun and the Roman Fort of Canovivim - geograph.org.uk - 598841.jpg", "Caerhun church and the site of the Roman fort of Canovium above the Conwy", "Eglwys Caerhun a safle caer Rufeinig Canovium uwchben afon Conwy", "Eric Jones, CC BY-SA 2.0"),
+ "nidum-roman-fort": ("Remains of Roman Fort of Nidum (Neath) - geograph.org.uk - 202248.jpg", "The stone footings of the Roman fort of Nidum at Neath", "Sylfeini carreg caer Rufeinig Nidum yng Nghastell-nedd", "Cedwyn Davies, CC BY-SA 2.0"),
+ "caersws-roman-fort": ("Embankment, Roman Fort, Caersws - geograph.org.uk - 4623774.jpg", "A bank of the Roman fort in the village of Caersws", "Clawdd y gaer Rufeinig ym mhentref Caersŵs", "N Chadwick, CC BY-SA 2.0"),
 })
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
