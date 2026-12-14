@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Daily batch overlap (14 Dec 2026):** prehistoric tombs, stones and circles on the Coflein list are done by the monuments stream (/mnt/project-files/monuments/list.md); the daily DWB/Coflein run marks them [~] and takes Roman forts, houses and other sites instead.
 - **Home page style file (14 Dec):** build.py makes `home.css` for index.html (and its Welsh twin) with CSSMIN.shrink over the home page WITH its inline scripts + its scripts + the late .py steps (255 KB v 325 KB site.css). Check same look by diffing getComputedStyle of every element with home.css v site.css (Playwright route swaps the file), after opening Menu, search, decoder. Local Lighthouse LCP is unreliable (localhost makes every request look like it comes before LCP); measure LCP on live.
 - **3D model swap, new Welsh notes (14 Dec 2026):** a re-exported viewer can add new caption paragraphs; `audit_checks.viewers()` stops the build on each 40+ character piece without a key in `tools/recon_cy/<id>.json` (`<i>` splits a `<p>` into pieces, so key each side). Add the Welsh, run `python3 tools/add_recon.py --cy <id>`, rebuild. Aber's new viewer took only 1 `fix_stops` change and still passed every stop test.
 - **Discoveries sources (14 Dec 2026):** CBA Wales newsletters (cbawales.org PDFs, `pdftotext`) fetch fine and report community digs (CRAG Bryneglwys); heritagefund.org.uk and museum.wales/news give 403 from the cloud. Weekly log: shared `discoveries/log.md`.
