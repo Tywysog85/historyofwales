@@ -8,3 +8,4 @@ en/places/maen-llia-standing-stone.html /en/places/castell-coch-ystradfellte
 en/people/elfed.html /en/people/david-jones-madagascar
 en/long-reads/history-of-gruffudd-ap-cynan.html /en/places/aberffraw
 en/places/tintern.html /en/people/william-herbert
+en/long-reads/what-if-wales-kept-its-wealth.html /en/people/david-thomas-iron
