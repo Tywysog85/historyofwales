@@ -1,26 +1,35 @@
 name: Live site check
 
-# Run by hand (Actions tab -> Live site check -> Run workflow) once a deploy has finished. Builds main and compares
+# Every day at 09:30 (UTC, which is 09:30 UK in winter and 10:30 in summer), and by hand from the Actions tab.
+# Moved back from Ifan's PC on 14 Dec 2026 (Ifan, 9 Dec: "move just those two back"). Builds main and compares
 # every page with what historyofwales.cymru serves (tools/live_check.py), to show that everything merged is live.
-# It never runs by itself, and it only fails when a page is missing from the live site; then it opens an issue assigned to Ifan (tools/tell_ifan.sh).
+# It never emails: when a page is missing it pushes alerts/live-check.txt to the pc-alerts branch, exactly as the
+# PC did, and the hourly cloud publish check tells Ifan in chat (tools/pc_alerts.py).
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "30 9 * * *"
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 permissions:
-  contents: read
-  issues: write   # to tell Ifan when a page is missing (last step)
+  contents: write   # only to push the alert to the pc-alerts branch (last step); main is never touched
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Build main as the deploy does
+      - name: Build main as the publish does
         run: python3 build.py > build.log 2>&1 || (tail -40 build.log; exit 1)
         env:
           CARDS: "0"   # share pictures only change the page head, which is not compared
@@ -31,13 +40,12 @@ jobs:
         id: compare
         shell: bash  # with pipefail, so a missing page still fails this step through tee
         run: python3 tools/live_check.py _site https://historyofwales.cymru 2>&1 | tee live-check.log
-      # The only way a problem reaches Ifan (SKILLS.md, "Emails from GitHub"): an issue assigned to him.
-      - name: Tell Ifan if a page is missing from the live site
+      # The only way a problem reaches Ifan: in chat, through the pc-alerts branch (never an email or issue).
+      - name: Leave an alert for the chat if a page is missing
         if: failure() && steps.compare.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          grep "missing" live-check.log > missing.log || true
-          tools/tell_ifan.sh "A page is missing from the live site" \
-            "The live site check found pages that are on the website's list but do not open on historyofwales.cymru. The list is below." \
-            missing.log
+          { echo "$(TZ=Europe/London date '+%Y-%m-%d %H:%M') GitHub live check: pages missing from historyofwales.cymru"
+            grep "missing" live-check.log | head -60 || true; } > alert.txt
+          tools/push_to_branch.sh pc-alerts alert.txt alerts/live-check.txt "Live check alert"

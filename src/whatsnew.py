@@ -25,6 +25,14 @@ NEWS = [
      "Cymer Abbey has grown to a ten-minute read: the abbey by the meeting of the Mawddach and the Wnion, founded in 1198 by monks from Cwm-hir under the brothers Gruffudd and Maredudd ap Cynan, favoured by Llywelyn the Great, and the gilded chalice and paten found in the hills above in 1890.",
      "Mae Abaty Cymer wedi tyfu’n ddarlleniad deng munud: yr abaty wrth gymer Mawddach a Wnion, a sefydlwyd yn 1198 gan fynaich o Gwm-hir dan y brodyr Gruffudd a Maredudd ap Cynan, a ffafriwyd gan Lywelyn Fawr, a’r cwpan a’r plât euraid a gafwyd yn y bryniau uwchben yn 1890.",
      "place-cymer.html"),
+    ("2026-12-14", "Idloes and the saints of Llandeilo, Dyffryn Clwyd and Brycheiniog", "Idloes a seintiau Llandeilo, Dyffryn Clwyd a Brycheiniog",
+     "Four new saint pages in English and Cymraeg: Idloes of Llanidloes; Tudhistil and Tyfaen around Teilo’s Llandeilo Fawr; Meddwid and Caenog of Clocaenog in Dyffryn Clwyd; and Gastayn, Dedyw, Tudglid and Cammarch, four of Brychan’s family in Brycheiniog. Eight more early saints are now told on their family pages, among them Greit and Dirdan of Enlli.",
+     "Pedair tudalen sant newydd yn Saesneg a Chymraeg: Idloes Llanidloes; Tudhistil a Tyfaen o gwmpas Llandeilo Fawr Teilo; Meddwid a Chaenog Clocaenog yn Nyffryn Clwyd; a Gastayn, Dedyw, Tudglid a Chammarch, pedwar o deulu Brychan ym Mrycheiniog. Mae wyth sant cynnar arall bellach ar dudalennau eu teuluoedd, yn eu plith Greit a Dirdan Enlli.",
+     "person-saints-of-brycheiniog.html"),
+    ("2026-12-14", "Owain Glyndŵr’s War of Independence", "Rhyfel Annibyniaeth Owain Glyndŵr",
+     "The long read on Owain Glyndŵr’s war has grown: the golden dragon raised before Caernarfon, Llywelyn ap Gruffudd Fychan of Caeo, the storms of 1402, Mortimer’s letter, Owain’s words to Scotland and Ireland, the war in Morgannwg, the French at Woodbury Hill and Catrin’s memorial in London.",
+     "Mae’r erthygl hir ar ryfel Owain Glyndŵr wedi tyfu: y ddraig aur a godwyd o flaen Caernarfon, Llywelyn ap Gruffudd Fychan o Gaeo, stormydd 1402, llythyr Mortimer, geiriau Owain at yr Alban ac Iwerddon, y rhyfel ym Morgannwg, y Ffrancod ar Woodbury Hill a chofeb Catrin yn Llundain.",
+     "story-glyndwr-war.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
@@ -2659,6 +2667,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
     "2026-12-08|place-dolforwyn.html": ['3d/dolforwyn', '3d/cwmhir', 'places/dolforwyn'],

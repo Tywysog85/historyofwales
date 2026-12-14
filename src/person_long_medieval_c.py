@@ -42,6 +42,11 @@ CITES["d1p-benfras-dwb"] = _dwb(
     "https://biography.wales/article/s-DAFY-BEN-1230", "https://bywgraffiadur.cymru/article/s-DAFY-BEN-1230")
 
 
+CITES["sp-gwalchmai-ap-meilyr-add-gwryd"] = src("Lives of the British Saints", "Lives of the British Saints", "The Lives of the British Saints, vol. III, pp. 215–216: S. Gwryd, Friar", "S. Baring-Gould and John Fisher, Honourable Society of Cymmrodorion, 1907–13 (Internet Archive)", "S. Baring-Gould a John Fisher, Anrhydeddus Gymdeithas y Cymmrodorion, 1907–13 (Internet Archive)",
+    "The Demetian Calendar enters ‘Gwryd the Friar (Y Brawd Wryd)’ on All Saints’ Day: this friar drove the oppression from Einion ab Gwalchmai which had been following him for seven years; Einion ab Gwalchmai ab Meilir flourished c. 1170–1220; five poems by him, mostly of a religious character, are printed in the Myvyrian Archaiology.",
+    "Mae Calendr Dyfed yn cofnodi ‘Gwryd y Brawd (Y Brawd Wryd)’ ar Ddydd Gŵyl yr Holl Saint: gyrrodd y brawd hwn ymaith oddi wrth Einion ab Gwalchmai y ormes a fu’n ei ddilyn am saith mlynedd; blodeuai Einion ab Gwalchmai ab Meilir tua 1170–1220; argraffwyd pump o’i gerddi, crefyddol gan mwyaf, yn y Myvyrian Archaiology.",
+    url="https://archive.org/details/livesofbritishsa03bariuoft")
+
 LONG["gwalchmai-ap-meilyr"] = dict(
     refs=[LLOYD, PARRY, JOHNSTON, CLANCY, OXF_VERSE, HUWS, JOHN_DAVIES],
     en=[
@@ -103,6 +108,7 @@ LONG["gwalchmai-ap-meilyr"] = dict(
         "## Trewalchmai and his sons",
         "The Record of Caernarvon shows Gwalchmai and his sons linked with Trewalchmai in Môn, and names three of the sons: Meilyr, Dafydd and Elidir. Poems by two of them, Einion and Meilyr ap Gwalchmai, survive, and perhaps by a third, Elidir Sais.[[cite:d1p-gwalchmai-work]]",
         "So the craft passed down to a third generation. Meilyr ap Gwalchmai sang awdlau to God, and Einion sang to God and to Llywelyn the Great. An ode to God that the Hendregadredd Manuscript and the Red Book of Hergest give to Gwalchmai himself is put under his son Meilyr’s name in the Myvyrian Archaiology.[[cite:gg-myv,d1p-gwalchmai-work]]",
+        "Einion’s name is kept in a calendar of the saints as well. The Demetian Calendar enters the feast of Gwryd the Friar, Y Brawd Wryd, on All Saints’ Day, and says that this friar drove away from Einion ab Gwalchmai the oppression that had followed him for seven years. The Lives of the British Saints place Einion about 1170 to 1220, and note five of his poems, mostly religious, printed in the Myvyrian Archaiology.[[cite:sp-gwalchmai-ap-meilyr-add-gwryd]]",
         "-> texts.html#poems-sons-of-gwalchmai | The poems of the sons of Gwalchmai",
         "## Where his poems are kept",
         "His poems were written down in the great books of the Poets of the Princes: the Hendregadredd Manuscript, now NLW MS 6680B in the National Library of Wales, and the Red Book of Hergest. They were printed in The Myvyrian Archaiology of Wales, and J. Lloyd-Jones wrote of him in The Court Poets of the Welsh Princes.[[cite:d1p-gwalchmai-work,gg-myv]]",
@@ -174,6 +180,7 @@ LONG["gwalchmai-ap-meilyr"] = dict(
         "## Trewalchmai a’i feibion",
         "Mae’r Record of Caernarvon yn dangos cysylltiad Gwalchmai a’i feibion â Threwalchmai ym Môn, ac yn enwi tri o’r meibion: Meilyr, Dafydd ac Elidir. Mae cerddi gan ddau ohonynt, Einion a Meilyr ap Gwalchmai, wedi goroesi, ac efallai gan drydydd, Elidir Sais.[[cite:d1p-gwalchmai-work]]",
         "Felly aeth y grefft i lawr i’r drydedd genhedlaeth. Canodd Meilyr ap Gwalchmai awdlau i Dduw, a chanodd Einion i Dduw ac i Lywelyn Fawr. Mae awdl i Dduw a roddir i Walchmai ei hun yn Llawysgrif Hendregadredd ac yn Llyfr Coch Hergest yn cael ei rhoi i’w fab Meilyr yn y Myvyrian Archaiology.[[cite:gg-myv,d1p-gwalchmai-work]]",
+        "Cedwir enw Einion mewn calendr o’r saint hefyd. Mae Calendr Dyfed yn cofnodi gŵyl Gwryd y Brawd, Y Brawd Wryd, ar Ddydd Gŵyl yr Holl Saint, ac yn dweud mai’r brawd hwn a yrrodd ymaith oddi wrth Einion ab Gwalchmai y ormes a fu’n ei ddilyn am saith mlynedd. Mae The Lives of the British Saints yn gosod Einion tua 1170 i 1220, ac yn nodi pump o’i gerddi, crefyddol gan mwyaf, a argraffwyd yn y Myvyrian Archaiology.[[cite:sp-gwalchmai-ap-meilyr-add-gwryd]]",
         "-> texts.html#poems-sons-of-gwalchmai | Cerddi meibion Gwalchmai",
         "## Lle cedwir ei gerddi",
         "Ysgrifennwyd ei gerddi yn llyfrau mawr Beirdd y Tywysogion: Llawysgrif Hendregadredd, sydd bellach yn Llawysgrif LlGC 6680B yn Llyfrgell Genedlaethol Cymru, a Llyfr Coch Hergest. Argraffwyd hwy yn The Myvyrian Archaiology of Wales, ac ysgrifennodd J. Lloyd-Jones amdano yn The Court Poets of the Welsh Princes.[[cite:d1p-gwalchmai-work,gg-myv]]",

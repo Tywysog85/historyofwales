@@ -19,7 +19,7 @@ WIKIMEDIA_IMG = re.compile(r'<(?:img|source)\b[^>]*?\b(?:src|srcset)="(?:https?:
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(HERE, "static")
-JS = ["weekly.js", "play.js", "listen.js", "search.js", "site.js", "visitplan.js", "gallery.js", "castles.js"]
+JS = ["weekly.js", "play.js", "search.js", "site.js", "visitplan.js", "gallery.js", "castles.js"]
 
 
 def _daily_changed(today):
