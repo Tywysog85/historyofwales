@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Tintern Abbey Has Grown", "Abaty Tyndyrn Wedi Tyfu",
+     "Tintern Abbey has grown to a ten-minute read: the first Cistercian abbey in Wales, founded on 9 May 1131, its great Gothic church raised from 1269 with Roger Bigod as patron, the monks’ granges along the Wye, the closing in 1536, and the painters and poets, Welsh and English, who came to the ruins.",
+     "Mae Abaty Tyndyrn wedi tyfu’n ddarlleniad deng munud: yr abaty Sistersaidd cyntaf yng Nghymru, a sefydlwyd ar 9 Mai 1131, ei eglwys Gothig fawr a godwyd o 1269 gyda Roger Bigod yn noddwr, ysguboriau’r mynaich ar hyd afon Gwy, y cau yn 1536, a’r arlunwyr a’r beirdd, Cymreig a Seisnig, a ddaeth at yr adfeilion.",
+     "place-tintern.html"),
+    ("2026-12-14", "Valle Crucis Abbey Has Grown", "Abaty Glyn y Groes Wedi Tyfu",
+     "Valle Crucis Abbey has grown to a ten-minute read: founded in 1201 by Madog ap Gruffudd Maelor, prince of Powys Fadog, named from the Pillar of Eliseg, and in the fifteenth century a home of the poets under Abbot Dafydd ab Ieuan, where Guto’r Glyn spent his last years.",
+     "Mae Abaty Glyn y Groes wedi tyfu’n ddarlleniad deng munud: a sefydlwyd yn 1201 gan Fadog ap Gruffudd Maelor, tywysog Powys Fadog, a’i enwi ar ôl Colofn Eliseg, ac yn y bymthegfed ganrif yn gartref i’r beirdd dan yr Abad Dafydd ab Ieuan, lle treuliodd Guto’r Glyn ei flynyddoedd olaf.",
+     "place-vallecrucis.html"),
+    ("2026-12-14", "Basingwerk Abbey Has Grown", "Abaty Dinas Basing Wedi Tyfu",
+     "Basingwerk Abbey has grown to a ten-minute read: the abbey by Holywell and the well of St Winefride, its markets and pilgrims, and Abbot Thomas Pennant, praised by Tudur Aled and Gutun Owain, and the Black Book of Basingwerk, with Gutun Owain’s chronicle of the princes.",
+     "Mae Abaty Dinas Basing wedi tyfu’n ddarlleniad deng munud: yr abaty ger Treffynnon a ffynnon Gwenfrewi, ei farchnadoedd a’i bererinion, a’r Abad Thomas Pennant, a folwyd gan Tudur Aled a Gutun Owain, a Llyfr Du Basing, gyda chronicl y tywysogion yn llaw Gutun Owain.",
+     "place-basingwerk.html"),
+    ("2026-12-14", "Cymer Abbey Has Grown", "Abaty Cymer Wedi Tyfu",
+     "Cymer Abbey has grown to a ten-minute read: the abbey by the meeting of the Mawddach and the Wnion, founded in 1198 by monks from Cwm-hir under the brothers Gruffudd and Maredudd ap Cynan, favoured by Llywelyn the Great, and the gilded chalice and paten found in the hills above in 1890.",
+     "Mae Abaty Cymer wedi tyfu’n ddarlleniad deng munud: yr abaty wrth gymer Mawddach a Wnion, a sefydlwyd yn 1198 gan fynaich o Gwm-hir dan y brodyr Gruffudd a Maredudd ap Cynan, a ffafriwyd gan Lywelyn Fawr, a’r cwpan a’r plât euraid a gafwyd yn y bryniau uwchben yn 1890.",
+     "place-cymer.html"),
     ("2026-12-14", "Idloes and the saints of Llandeilo, Dyffryn Clwyd and Brycheiniog", "Idloes a seintiau Llandeilo, Dyffryn Clwyd a Brycheiniog",
      "Four new saint pages in English and Cymraeg: Idloes of Llanidloes; Tudhistil and Tyfaen around Teilo’s Llandeilo Fawr; Meddwid and Caenog of Clocaenog in Dyffryn Clwyd; and Gastayn, Dedyw, Tudglid and Cammarch, four of Brychan’s family in Brycheiniog. Eight more early saints are now told on their family pages, among them Greit and Dirdan of Enlli.",
      "Pedair tudalen sant newydd yn Saesneg a Chymraeg: Idloes Llanidloes; Tudhistil a Tyfaen o gwmpas Llandeilo Fawr Teilo; Meddwid a Chaenog Clocaenog yn Nyffryn Clwyd; a Gastayn, Dedyw, Tudglid a Chammarch, pedwar o deulu Brychan ym Mrycheiniog. Mae wyth sant cynnar arall bellach ar dudalennau eu teuluoedd, yn eu plith Greit a Dirdan Enlli.",
