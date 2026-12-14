@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "The Tithe War, 1886–1891", "Rhyfel y Degwm, 1886–1891",
+     "A new long read: how the chapel farmers of Wales stood against the tithe, from Thomas Gee and Y Faner and the horns that called the people out at Llangwm and Mochdre, to the Tithe Act of 1891 and the road to the Church in Wales in 1920.",
+     "Erthygl newydd: sut y safodd ffermwyr capel Cymru yn erbyn y degwm, o Thomas Gee a’r Faner a’r cyrn a alwai’r bobl allan yn Llangwm a Mochdre, hyd Ddeddf y Degwm 1891 a’r ffordd at yr Eglwys yng Nghymru yn 1920.",
+     "story-tithe-war.html"),
+    ("2026-12-14", "The Window Tax and Other Old Taxes in Wales", "Y Dreth Ffenestri a Hen Drethi Eraill yng Nghymru",
+     "A new long read: two hundred years of old taxes in Wales, from the hearth tax and the Pembrokeshire roll of 1670 to the window tax of 1696 to 1851, the blocked windows still seen at Y Felinheli, and the tolls that roused Rebecca.",
+     "Erthygl newydd: dau gan mlynedd o hen drethi yng Nghymru, o dreth yr aelwyd a rhôl Sir Benfro 1670 i’r dreth ffenestri o 1696 hyd 1851, y ffenestri caeedig sydd i’w gweld o hyd yn Y Felinheli, a’r tollau a gododd Beca.",
+     "story-window-tax.html"),
+    ("2026-12-14", "The Lost Railway Stations of Wales", "Gorsafoedd Coll Cymru",
+     "A new long read: the closed lines and lost halts of Wales, from the station masters, milk trains and Sunday School trips to the closures of the 1960s, the Central Wales line that was saved, and the heritage railways that run again today.",
+     "Erthygl newydd: leiniau caeedig ac arosfannau coll Cymru, o’r gorsaf-feistri, y trenau llaeth a’r tripiau Ysgol Sul i’r cau yn y 1960au, Lein Canolbarth Cymru a achubwyd, a’r rheilffyrdd treftadaeth sy’n rhedeg eto heddiw.",
+     "story-lost-railway-stations.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
