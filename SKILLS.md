@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Growing a long read in place (14 Dec 2026):** keep a dict {old paragraph index: [new items]} and insert from the highest index down so earlier indices stay valid; EN and CY files must keep the same `## ` and `!! ` order. Pictures: reuse Commons files already copied (`src/photo_files.json`, credits in `src/commons_credits.json`). Bradley 1901 and Adam of Usk 1904 full text: archive.org `_djvu.txt` (curl works from the cloud).
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
 **Added 10–12 Dec (full text archive lines 3485–3493)**
