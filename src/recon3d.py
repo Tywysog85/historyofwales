@@ -13,7 +13,7 @@ import os
 import thumbs as TH   # 600 x 400 copies of the posters for the cards (seventh site check, 25 Nov 2026)
 
 RECONS = [
-    dict(id="harlech", place="harlech", era="medieval", mb=28,
+    dict(id="harlech", place="harlech", era="medieval", mb=57,
          title=("Harlech Castle, c. 1325", "Castell Harlech tua 1325"),
          card=("Walk round Harlech high on its rock, above the sea, as it stood in about 1325.",
                "Crwydrwch o amgylch Harlech yn uchel ar ei graig uwchben y môr, fel yr oedd tua 1325."),
@@ -350,7 +350,7 @@ RECONS = [
                ("The Landmark Trust, the history of Llwyn Celyn", "https://www.landmarktrust.org.uk/search-and-book/historic-llwyn-celyn/history-of-llwyn-celyn/"),
                ("Heneb, Glyndyfrdwy Park, historic environment record", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT130095"),
                ("The Glyndyfrdwy site plaque, transcribed (page 4)", "https://castlewales.com/Wales%202006.pdf#page=4")]),
-    dict(id="aber", place="garthcelyn", era="medieval", mb=79, group="court",
+    dict(id="aber", place="garthcelyn", era="medieval", mb=120, group="court",
          title=("Garth Celyn in 1282", "Garth Celyn yn 1282"),
          card=("Walk into Llywelyn the Last’s court at Aber on 11 November 1282, the day he wrote his answer to Archbishop Peckham.",
                "Cerddwch i mewn i lys Llywelyn ein Llyw Olaf yn Aber ar 11 Tachwedd 1282, y diwrnod yr ysgrifennodd ei ateb i’r Archesgob Peckham."),
