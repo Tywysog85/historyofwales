@@ -13,6 +13,7 @@ Writes link-report.md (for the GitHub issue the workflow keeps up to date) and p
 import collections
 import concurrent.futures as cf
 import html
+import itertools
 import os
 import re
 import socket
@@ -101,8 +102,14 @@ def main():
     urls = sorted(where)
     print(f"{len(urls)} different outside addresses on {sum(1 for _ in pages())} pages")
     broken, unsure, done = [], [], 0
+    # Ask the websites in turn (one address from each, round and round), not in sorted order: sorted, the 24 workers
+    # all queued on one website's 3 slots (PER_HOST), and the 14 Dec GitHub run took over 2 hours.
+    by_host = collections.defaultdict(list)
+    for u in urls:
+        by_host[u.split("/")[2].lower()].append(u)
+    order = [u for group in itertools.zip_longest(*by_host.values()) for u in group if u]
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
-        for url, (kind, code, note) in ex.map(ask, urls):
+        for url, (kind, code, note) in ex.map(ask, order):
             done += 1
             if done % 500 == 0:
                 print(f"  {done} checked", flush=True)
@@ -112,6 +119,7 @@ def main():
                 broken.append((url, code or "no such website", where[url]))
             else:
                 unsure.append((url, code or note, where[url]))
+    broken.sort(key=lambda r: r[0]); unsure.sort(key=lambda r: r[0])
     http_only = [u for u in urls if u.startswith("http://")]
 
     def rows(items):
