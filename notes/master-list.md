@@ -23,7 +23,7 @@ Done: Gildas and Nennius (Giles 1848), Bede (Giles 1847), Richard of Cirencester
 
 ## Later (in batches, paced to usage)
 - Tenth site check (27 Nov), still to do: the timeline's ~1 s of start-up script at phone speed; garbled scan words left in old Library texts that need a clean copy of the book (about 150 each in Campeu Charlymaen and Purdan Padric, Seren Foreu ~80, Meddygon ~60, Myvyrian ~140, Iolo Poems 1794 ~100, Cyfraith Hywel "P[...]" marks; 495 mended 28 Nov, worst pages proofread 1 Dec, re-read tool `tools/library/reocr_garbles.py`); those pages carry the "uncorrected scan" note.
-- Eighth site check (26 Nov), still to do: picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
+- Eighth site check (26 Nov), still to do: picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; a phone and browser test of citation pop-ups, tables, sticky bar.
 
 Pages:
 - The pages from Ifan's stats to 10 minutes (English and Welsh): Joseph of Arimathea (title "c. AD 63"), Printing comes to Wales, Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton-on-Dee, Book of Aneirin, Black Death, Rising of Rhys ap Maredudd, Welsh for every child, Strata Florida, Council at Aberdyfi, Phil Bennett, Waldo Williams, Owain Gwynedd, Gododdin, Tonypandy, Coins, Coal, Gwenffrewi.
@@ -32,8 +32,9 @@ Pages:
 - Hen Wlad Fy Nhadau (the anthem), Mark Williams, Iestyn ap Gwrgant: 10 minutes each. King Lucius and the Brut kings: 5 minutes.
 - More little-known stories (Ifan wants more).
 - The classical writers on Britain (Greek and Latin): English beside each, ask Ifan which translation first.
+- NEW TOPICS (Ifan 10 Dec, "All of them starting Monday"): 9 long reads, 3/night 1:33 AM Mon 14 to Wed 16 Dec, brief /mnt/project-files/new-topics/brief.md: [x] lost railway stations [x] window tax and old taxes [x] Tithe War [ ] Scotch Cattle [ ] shipwrecks, wreckers, smugglers [ ] lifeboat rescues [ ] cholera in Wales [ ] wartime Wales at home (POW camps, evacuees) [ ] Roman writers on Wales (Tacitus, Gildas).
 - NEW TOPICS (Ifan 10 Dec, "All of them starting Monday"): 9 long reads, 3/night 1:33 AM Mon 14 to Wed 16 Dec, brief /mnt/project-files/new-topics/brief.md: [ ] lost railway stations [ ] window tax and old taxes [ ] Tithe War [ ] Scotch Cattle [ ] shipwrecks, wreckers, smugglers [ ] lifeboat rescues [ ] cholera in Wales [ ] wartime Wales at home (POW camps, evacuees) [ ] Roman writers on Wales (Tacitus, Gildas).
-- ARCHAEOLOGIA CAMBRENSIS (Ifan 11 Dec, "add new pages from it starting Monday"): ~120 10-min pages from the free 1846-1909 volumes (+~60 later, facts only), 3/night Mon-Fri 1:37 AM from Mon 14 Dec (Ifan 11 Dec); ranked list + ticks /mnt/project-files/book-pages/arch-camb-ideas.md, brief /mnt/project-files/arch-camb/brief.md.
+- ARCHAEOLOGIA CAMBRENSIS (Ifan 11 Dec, "add new pages from it starting Monday"): ~120 10-min pages from the free 1846-1909 volumes (+~60 later, facts only), 3/night Mon-Fri 1:37 AM from Mon 14 Dec (Ifan 11 Dec); ranked list + ticks /mnt/project-files/book-pages/arch-camb-ideas.md, brief /mnt/project-files/arch-camb/brief.md. Done: Ty Illtud, Ystafell-fach stone, Llangurig (14 Dec).
 - Famous old poems: the ~20 permitted poems (editions credited) and a check of every poem.
 - Sport bodies and sports people.
 - Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
@@ -56,8 +57,7 @@ Checks and tidying:
 
 ## Last
 
-- Audio is off from 14 Dec (Ifan 10 Dec; files kept, one build switch). If it comes back: only the most visited pages, when Ifan says go (budget £15 to £20 a month, cost first).
-- Then visit audio guides, days out, Ask a historian, and zoomable maps.
+- Then days out, Ask a historian, and zoomable maps.
 - The ~600 new pages that can't reach 10 minutes.
 
 ## Waiting on Ifan

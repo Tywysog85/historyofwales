@@ -133,9 +133,19 @@ PAGE = {
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
     "churches.html": "g:place-stdavids",
     "place-mynydd-y-gaer.html": "c:Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg",  # the mountain from the north (Alan Hughes, geograph)
+    "place-breiddin.html": "c:Breidden Hill - geograph.org.uk - 676305.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-llanymynech-hill.html": "c:Llanymynech Hill - geograph.org.uk - 3296936.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-moel-y-gaer-rhosesmor.html": "c:Ramparts and Ditch, Moel y Gaer, Rhosesmor - geograph.org.uk - 7429337.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-foel-fenlli.html": "c:Moel Fenlli, yn y bore bach, yng Ngorffennaf 2024 - early morning drone image of Moel Fenlli, Clwydian Hills, in the country of Wales 22.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-pen-dinas.html": "c:Bryngaer, Pendinas - Pendinas Hillfort - geograph.org.uk - 3991280.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-garn-boduan.html": "c:The fort wall on Garn Boduan - geograph.org.uk - 5843739.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-dinas-dinlle.html": "c:Roundhouse at Dinas Dinlle hill fort - geograph.org.uk - 7728373.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-twmbarlwm.html": "c:Heading northeast towards Castle Mound on Twmbarlwm above Risca - geograph.org.uk - 7940573.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-sudbrook.html": "c:Sudbrook Camp - geograph.org.uk - 7316516.jpg",  # hillforts batch 1, 14 Dec 2026
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals, Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
+    "monuments.html": "q:gwal-y-filiast-llanglydwen",  # Monuments of Wales hub (src/monumentshub.py)
     "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
     "person-edwyn-cynrig-roberts.html": "c:Gaiman, Chubut ca.1911.jpg",  # until the PC keeps his portrait (photos2.py); then take this out
@@ -399,6 +409,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Round Tower at Nantyglo - geograph.org.uk - 3363256.jpg": ("Rude Health", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "One of the two round towers built for Joseph Bailey at Nantyglo, about 1816", "Un o’r ddau dŵr crwn a godwyd i Joseph Bailey yn Nant-y-glo, tua 1816"),
+    "Dolgarrog Dam Disaster Boulders - geograph.org.uk - 1442049.jpg": ("Richard Hoare", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Boulders brought down by the flood of 1925 at Dolgarrog, with the slate plaque that tells the story", "Clogfeini a ddygwyd i lawr gan lif 1925 yn Nolgarrog, gyda’r plac llechen sy’n adrodd yr hanes"),
+    "Kenfig Pool - geograph.org.uk - 3141848.jpg": ("David Lewis", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Kenfig Pool among the dunes of Kenfig National Nature Reserve", "Pwll Cynffig ymhlith twyni Gwarchodfa Natur Genedlaethol Cynffig"),
     "Nansi Richards, Telynores Maldwyn, playing the triple harp at the Art Festival, Bangor (1503900).jpg": ("Geoff Charles", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "Nansi Richards, Telynores Maldwyn, playing the triple harp at the Art Festival in Bangor, 1965", "Nansi Richards, Telynores Maldwyn, yn canu’r delyn deires yng Ngŵyl Gelf Bangor, 1965"),
     "Bedford Monument, Hafod Estate, near Cwmystwyth - geograph.org.uk - 8395162.jpg": ("Joseph French", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Bedford Monument at Hafod, the obelisk Thomas Johnes raised to his friend the Duke of Bedford above the Ystwyth valley", "Cofeb Bedford yn yr Hafod, yr obelisg a gododd Thomas Johnes i’w gyfaill Dug Bedford uwchben cwm Ystwyth"),
     "Bird's eye view of Nant Gwrtheyrn - geograph.org.uk - 6891513.jpg": ("Oliver Dixon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "A bird's eye view of Nant Gwrtheyrn, the old quarry village of Porth y Nant above the sea under Yr Eifl", "Golwg o’r awyr ar Nant Gwrtheyrn, hen bentref chwarel Porth y Nant uwchben y môr dan yr Eifl"),
@@ -495,6 +508,16 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis pages of 14 Dec 2026 (src/lr_ty_illtud.py, lr_ystafell_fach.py, lr_llangurig.py)
+    "Gwernvale Burial Chamber - geograph.org.uk - 3800488.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Gwernvale near Crickhowell, a chambered long cairn of the same family as Tŷ Illtud, further down the Usk",
+           "Gwernvale ger Crucywel, carnedd hir siambrog o’r un teulu â Thŷ Illtud, ymhellach i lawr afon Wysg"),
+    "St. David's Parish Church - Llanwrtyd - geograph.org.uk - 2346806.jpg": ("Mick Lobb", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St David’s old church, Llanwrtyd, above the Irfon, home of the Ystafell-fach cross-stone since 1903",
+           "Hen eglwys Dewi Sant, Llanwrtyd, uwchben yr Irfon, cartref carreg groes Ystafell-fach ers 1903"),
+    "Llangurig church - geograph.org.uk - 2609114.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Curig’s church at Llangurig above the River Wye",
+           "Eglwys Sant Curig yn Llangurig uwchben afon Gwy"),
     "WelshCarvedStoneBritishMuseum.JPG": ("Simon Speed", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The Llywel Stone in the British Museum, with its three carved figures",
            "Carreg Llywel yn yr Amgueddfa Brydeinig, gyda’i thri ffigur cerfiedig"),
@@ -591,6 +614,24 @@ PAGE.update({
 # The Bruts (src/bruts.py) and the old books of Wales, one page each (src/oldbooks.py): the picture at the top of each page.
 _CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 EXTRA.update({
+    "Breidden Hill - geograph.org.uk - 676305.jpg": ("John Horner", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The summit of Breidden Hill, crowned by the Breiddin hillfort", "Copa Bryn y Breiddin, a bryngaer y Breiddin arno"),
+    "Llanymynech Hill - geograph.org.uk - 3296936.jpg": ("Rude Health", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Llanymynech Hill on the border of Powys and Shropshire", "Bryn Llanymynech ar y ffin rhwng Powys a Swydd Amwythig"),
+    "Ramparts and Ditch, Moel y Gaer, Rhosesmor - geograph.org.uk - 7429337.jpg": ("Chris Andrews", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The rampart and ditch of Moel y Gaer hillfort, Rhosesmor", "Rhagfur a ffos bryngaer Moel y Gaer, Rhosesmor"),
+    "Moel Fenlli, yn y bore bach, yng Ngorffennaf 2024 - early morning drone image of Moel Fenlli, Clwydian Hills, in the country of Wales 22.jpg": ("Llywelyn2000", "CC BY-SA 4.0", _BYSA + "4.0",
+        "Foel Fenlli hillfort in the Clwydian Range at dawn", "Bryngaer Moel Fenlli ym Mryniau Clwyd ar doriad gwawr"),
+    "Bryngaer, Pendinas - Pendinas Hillfort - geograph.org.uk - 3991280.jpg": ("Ian Medcalf", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The ramparts of Pen Dinas hillfort above Aberystwyth", "Rhagfuriau bryngaer Pen Dinas uwchben Aberystwyth"),
+    "The fort wall on Garn Boduan - geograph.org.uk - 5843739.jpg": ("David Medcalf", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The stone wall of the hillfort on Garn Boduan", "Mur cerrig y fryngaer ar Garn Boduan"),
+    "Roundhouse at Dinas Dinlle hill fort - geograph.org.uk - 7728373.jpg": ("Eirian Evans", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The great roundhouse inside Dinas Dinlle hillfort", "Y tŷ crwn mawr y tu mewn i fryngaer Dinas Dinlle"),
+    "Heading northeast towards Castle Mound on Twmbarlwm above Risca - geograph.org.uk - 7940573.jpg": ("Colin Park", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Inside the hillfort on Twmbarlwm, looking to the castle mound", "Y tu mewn i’r fryngaer ar Dwmbarlwm, tua’r twmpath castell"),
+    "Sudbrook Camp - geograph.org.uk - 7316516.jpg": ("M J Roscoe", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The banks of Sudbrook Camp on the Severn shore", "Cloddiau Caer Sudbrook ar lan Hafren"),
     "Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg": ("Alan Hughes", "CC BY-SA 2.0", _BYSA + "2.0",
         "Mynydd y Gaer, the mountain of the fort, in the hills of Morgannwg between Bridgend and Llantrisant",
         "Mynydd y Gaer ym mryniau Morgannwg rhwng Pen-y-bont ar Ogwr a Llantrisant"),
@@ -1092,6 +1133,12 @@ for _k, _fig in _UNIP.FIGS.items():
     EXTRA[_fig[0]] = _fig[1:]
     PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
+import cantrefs as _CFP  # the cantrefi of Wales (src/cantrefs.py): one Commons picture per cantref page
+PAGE["cantrefi.html"] = "c:" + _CFP.FIGS["cantref-arfon"][0] + "@50% 50%" if "cantref-arfon" in _CFP.FIGS else "g:place-library"
+for _k, _fig in _CFP.FIGS.items():
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
+
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
@@ -1457,3 +1504,8 @@ EXTRA["Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg"] = ("Theophilus Evans; Inter
 EXTRA["Neale(1827) p4.068 - Kentchurch Park, Herefordshire.jpg"] = ("John Preston Neale (British Library)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
     "Kentchurch, home of the Scudamores, in J. P. Neale’s Views of the Seats of Noblemen and Gentlemen (1820s)",
     "Llan-gain, cartref y Scudamores, yn Views of the Seats of Noblemen and Gentlemen gan J. P. Neale (1820au)")
+
+# Sutton Hoo long read (src/lr_sutton_hoo.py, 14 December 2026)
+EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
+    "The gold shoulder clasps from the Sutton Hoo ship burial, set with garnets and millefiori glass, in the British Museum",
+    "Claspiau ysgwydd aur claddedigaeth long Sutton Hoo, wedi’u gosod â garnedau a gwydr millefiori, yn yr Amgueddfa Brydeinig")

@@ -6,3 +6,5 @@ en/long-reads/cymraeg-and-sanskrit.html /en/people/william-jones
 en/places/school-of-dewi-at-st-davids.html /en/people/sulien
 en/places/maen-llia-standing-stone.html /en/places/castell-coch-ystradfellte
 en/people/elfed.html /en/people/david-jones-madagascar
+en/long-reads/history-of-gruffudd-ap-cynan.html /en/places/aberffraw
+en/places/tintern.html /en/people/william-herbert

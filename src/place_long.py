@@ -33,7 +33,7 @@ for _c in CASTLES:
             raise
 
 # The cathedrals, abbeys and churches (Ifan, 27 November 2026), one file per place: place_long_cathedral_<place>.py
-CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd", "llanelwy", "bangor", "brecon", "cardiff_rc", "wrexham_rc", "swansea_rc")
+CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd", "llanelwy", "bangor", "brecon", "cardiff_rc", "wrexham_rc", "swansea_rc", "tintern", "vallecrucis", "basingwerk", "cymer")
 for _c in CATHEDRALS:
     FILES.append(importlib.import_module("place_long_cathedral_" + _c))
 
@@ -48,13 +48,28 @@ for _c in PALACES:
             raise
 FILES.append(importlib.import_module("palaces"))
 # The hillforts that can be ten-minute reads (Ifan, 29 November 2026), one file per fort: place_long_hillfort_<place>.py
-HILLFORTS = ("mynydd_y_gaer",)
+HILLFORTS = ("mynydd_y_gaer", "breiddin", "llanymynech_hill", "moel_y_gaer_rhosesmor", "foel_fenlli", "pen_dinas", "garn_boduan", "dinas_dinlle", "twmbarlwm", "sudbrook")
 for _c in HILLFORTS:
     FILES.append(importlib.import_module("place_long_hillfort_" + _c))
+
+# The monuments of Wales (Ifan, 13 December 2026): cromlechs, standing stones, circles, inscribed stones, crosses,
+# holy wells, five or so a file: place_long_monuments_NN.py, each with LONG, CITES and optional PLACES and PHOTOS
+for _i in range(1, 100):
+    try:
+        FILES.append(importlib.import_module("place_long_monuments_%02d" % _i))
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_monuments_%02d" % _i:
+            raise
 
 # The universities and colleges of Wales (Ifan, 4 December 2026), one file per college: place_long_uni_<id>.py (src/unis.py)
 import unis as _UNIS
 FILES += _UNIS.MODS
+
+# The cantrefi of Wales (Ifan, 8 December 2026), one file per cantref: place_long_cantref_<file>.py (src/cantrefs.py),
+# and the hub page's own sources (src/cantrefhub.py, keys cf-hub-)
+import cantrefs as _CANTREFS
+FILES += _CANTREFS.MODS
+FILES.append(importlib.import_module("cantrefhub"))
 
 LONG, CITES = {}, {}
 for _m in FILES:

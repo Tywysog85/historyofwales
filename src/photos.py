@@ -192,3 +192,13 @@ for _i in range(1, 31):
             raise
         continue
     PLACE_PHOTOS.update(getattr(_m, "PHOTOS", {}))
+
+# The monuments of Wales (Ifan, 13 December 2026): src/place_long_monuments_NN.py may carry PLACES and PHOTOS
+for _i in range(1, 100):
+    try:
+        _m = _il.import_module("place_long_monuments_%02d" % _i)
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_monuments_%02d" % _i:
+            raise
+        continue
+    PLACE_PHOTOS.update(getattr(_m, "PHOTOS", {}))
