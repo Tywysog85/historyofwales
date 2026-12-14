@@ -510,7 +510,7 @@ NEW += [
  P("llanthony", "Llanthony Priory", "Priordy Llanddewi Nant Hodni", "medieval", 51.945, -3.036, "1118", "cross", "Llanthony_Priory",
    "A priory in the Vale of Ewyas in the Black Mountains, begun at a hermit’s chapel of Saint David. Gerald of Wales called it truly suited to the monastic life.",
    "Priordy yn Nyffryn Ewias yn y Mynyddoedd Duon, a ddechreuodd mewn capel meudwy i Ddewi Sant. Dywedodd Gerallt Gymro ei fod yn wir addas i’r bywyd mynachaidd."),
- P("cymer", "Cymer Abbey", "Abaty Cymer", "medieval", 52.757, -3.885, "1198", "cross", "Cymer_Abbey",
+ P("cymer", "Cymer Abbey", "Abaty Cymer", "medieval", 52.7583, -3.8962, "1198", "cross", "Cymer_Abbey",
    "A small Cistercian abbey near Dolgellau where the Mawddach meets the Wnion, founded in 1198 under the princes of Gwynedd.",
    "Abaty Sistersaidd bychan ger Dolgellau lle mae afon Mawddach yn cwrdd ag afon Wnion, a sefydlwyd yn 1198 dan dywysogion Gwynedd."),
  P("nanhyfer", "Nevern", "Nanhyfer", "saints", 52.025, -4.795, "6th century", "cross", "Nevern",

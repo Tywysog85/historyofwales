@@ -209,6 +209,15 @@ HOURS = {
     # 10 AM to 4 PM all year, last admission 3:30 (Cadw)
     "castellhenllys": ((600, 930, 960), (600, 840, 900)),
     "vallecrucis": ((600, 930, 960), (600, 930, 960)),
+    # second audit, 14 Dec 2026: Cardigan Castle 11 AM to 4 PM, Wednesday to Saturday (cardigancastle.com), a 90-minute
+    # visit started by 2:30; Powis Castle 11 AM, in winter to 3:30, last entry 3 PM (National Trust, 28 Nov 2026 to
+    # 3 Jan 2027); Weobley 9:30 AM to 6 PM in summer, to 5 PM from November to March (Cadw); Manorbier closed from
+    # 1 November for the winter (manorbiercastle.co.uk); Yr Ysgwrn closed to the public from 2 November, 10:30 to 4 when open (yrysgwrn.com)
+    "cardigan": ((660, 870, 960), (660, 870, 960)),
+    "powis": ((660, 930, 960), (660, 900, 930)),
+    "c-weobley-castle": ((570, 1050, 1080), (570, 990, 1020)),
+    "x-manorbier": ((600, 930, 960), (600, 0, 0)),
+    "yrysgwrn": ((630, 900, 960), (630, 0, 0)),
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
 # Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
@@ -218,7 +227,7 @@ DAYLIGHT = {"deganwy", "eigiau"}
 
 # Weekdays a place is shut from November to March (0 = Sunday, as JavaScript's getDay): visitplan.js warns when today is
 # one of them (audit, 14 Dec 2026; Cadw and pembrokeshirecoast.wales, checked that day). The stop's note in visit.py says it too.
-WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 3, 4]}
+WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 3, 4], "cardigan": [0, 1, 2]}
 
 
 def hours(pid, who, entry):
@@ -301,14 +310,14 @@ AREAS = [
      "Harlech and Castell y Bere, the abbey of Cymer, and the old farmhouses and tombs of Ardudwy.",
      "Harlech a Chastell y Bere, abaty Cymer, a hen ffermdai a beddrodau Ardudwy.", "ybere", "cymer ybere harlech dyffryn-ardudwy-chambered-tomb"),
     ("maldwyn", "Montgomeryshire", "Maldwyn", ("Welshpool", "Y Trallwng", 52.660, -3.147),
-     "Powis Castle, Montgomery Castle, Dolforwyn of Llywelyn ap Gruffudd and the shrine of Melangell.",
-     "Castell Powis, Castell Trefaldwyn, Dolforwyn Llywelyn ap Gruffudd a chysegrfa Melangell.", "powis", "powis c-montgomery-castle dolforwyn pennantmelangell"),
+     "Powis Castle, Montgomery Castle and Dolforwyn of Llywelyn ap Gruffudd, three castles that fit a short winter day.",
+     "Castell Powis, Castell Trefaldwyn a Dolforwyn Llywelyn ap Gruffudd, tri chastell sy’n ffitio diwrnod byr o aeaf.", "powis", "powis c-montgomery-castle dolforwyn"),
     ("ceredigion", "Aberystwyth and Ceredigion", "Aberystwyth a Cheredigion", ("Aberystwyth", "Aberystwyth", 52.415, -4.083),
      "The National Library, Llanbadarn Fawr, Strata Florida of the princes and poets, and Llangeitho of the Revival.",
      "Y Llyfrgell Genedlaethol, Llanbadarn Fawr, Ystrad Fflur y tywysogion a’r beirdd, a Llangeitho’r Diwygiad.", "strataflorida", "library llanbadarn strataflorida llangeitho"),
     ("teifi", "Cardigan and the Teifi", "Aberteifi a Dyffryn Teifi", ("Cardigan", "Aberteifi", 52.083, -4.660),
-     "Where the earliest recorded eisteddfod was held in 1176, with Cilgerran, St Dogmaels, the Iron Age village of Castell Henllys and the great tomb of Pentre Ifan.",
-     "Lle cynhaliwyd yr eisteddfod gyntaf y mae cofnod ohoni, yn 1176, gyda Chilgerran, Llandudoch, pentref Oes yr Haearn Castell Henllys a beddrod mawr Pentre Ifan.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey castellhenllys pentreifan"),
+     "Where the earliest recorded eisteddfod was held in 1176, with Cilgerran, St Dogmaels and the great tomb of Pentre Ifan.",
+     "Lle cynhaliwyd yr eisteddfod gyntaf y mae cofnod ohoni, yn 1176, gyda Chilgerran, Llandudoch a beddrod mawr Pentre Ifan.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey pentreifan"),
     ("stdavids", "St Davids and north Pembrokeshire", "Tyddewi a gogledd Sir Benfro", ("St Davids", "Tyddewi", 51.882, -5.266),
      "The city of Dewi Sant, St Non’s chapel, Carreg Samson and the coast where the last invasion of Britain landed.",
      "Dinas Dewi Sant, capel Non, Carreg Samson a’r arfordir lle glaniodd y goresgyniad olaf ar Brydain.", "stdavids", "stdavids stnons carregsamson fishguard"),
@@ -612,7 +621,7 @@ def dur(m, cy=False):
 
 
 def miles(km):
-    return max(1, int(math.floor(km / 1.609344 + .5)))
+    return 0 if km < 0.3 else max(1, int(math.floor(km / 1.609344 + .5)))
 
 
 def timeline(sites, route, start, t0=600, length="day"):
@@ -623,6 +632,8 @@ def timeline(sites, route, start, t0=600, length="day"):
     for j in route:
         p = (sites[j]["lat"], sites[j]["lon"])
         d, k = drive(prev, p), road_km(prev, p)
+        if k < 0.3:   # the first stop is the start itself: no drive (audit, 14 Dec 2026, item 8; keep in step with visitplan.js)
+            d, k = 0, 0
         t += d
         road += d
         mi += miles(k)
@@ -647,6 +658,7 @@ def timeline(sites, route, start, t0=600, length="day"):
     return rows, road, mi
 
 
+LATE_ENTRY = []   # ready-made days that reach a gated place after last entry or before it opens, in winter: the build stops
 LATE_DAYS = []   # ready-made days still past a winter closing (printed by the build, so the next run sees them)
 
 
@@ -664,6 +676,7 @@ def day_late(S, rt, start):
             # (the aqueduct): weigh it five times, so the day reaches the staffed and gated places in time (audit, 14 Dec 2026)
             w = 1 if s["h"][1][0] == 0 else 5
             n += w * max(0, r[2] - s["h"][1][1]) + max(0, r[3] - s["h"][1][2])
+            n += w * max(0, s["h"][1][0] - r[2])   # before it opens (Cardigan Castle, 11 AM: second audit, 14 Dec 2026)
     return n
 
 
@@ -813,7 +826,8 @@ def day_html(sites, route, start, start_name, t0=600, length="day", town_list=()
         else:
             _, j, ta, tl, d, m = r
             s = sites[j]
-            lis.append(f'<li class="vp-drive">{bi(f"{d} min drive, about {m} mile{'s' if m > 1 else ''}", f"{d} munud yn y car, tua {m} milltir")}</li>')
+            if d:
+                lis.append(f'<li class="vp-drive">{bi(f"{d} min drive, about {m} mile{'s' if m > 1 else ''}", f"{d} munud yn y car, tua {m} milltir")}</li>')
             if pre:
                 lis.append(f'<li class="vp-mark vp-lunch"><time>{hm(pre[1])}</time><span>{bi(f"Lunch break, {LUNCH} min", f"Egwyl ginio, {LUNCH} munud")}</span></li>')
                 pre = None
@@ -933,6 +947,13 @@ def pages():
             route = in_time(S, route, start)
             if day_late(S, route, start):
                 LATE_DAYS.append(f"{aid}: " + ", ".join(S[j]["id"] for j in route))
+            for r in timeline(winter_cut(S, route, start), route, start)[0]:   # the build stops on these (second audit, 14 Dec 2026, item 13)
+                if r[0] == "stop":
+                    h = S[r[1]]["h"][1] if S[r[1]]["h"] else None
+                    if h and h[0] and h[2] and r[2] > h[1]:
+                        LATE_ENTRY.append(f"visit-{aid}.html: {S[r[1]]['id']} reached at {hm(r[2])}, after its winter last entry {hm(h[1])}")
+                    if h and h[0] and r[2] < h[0]:
+                        LATE_ENTRY.append(f"visit-{aid}.html: {S[r[1]]['id']} reached at {hm(r[2])}, before it opens at {hm(h[0])}")
             day, pts = day_html(winter_cut(S, route, start), route, start, (st[0], st[1]), 600, "day", T)
             ids = ",".join(S[j]["id"] for j in route)
             from_q = st[0].replace(" ", "+")
@@ -940,7 +961,7 @@ def pages():
                 am, pm = gmaps_halves(start, pts)
                 meet = S[route[(len(pts) - 1) // 2]]
                 gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps")} ↗</a>'
-                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Second leg, from " + meet["en"], "Ail ran y daith, o " + meet["cy"])} ↗</a>')
+                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Second leg, from " + meet["en"], "Ail ran y daith: " + meet["cy"])} ↗</a>')
             else:
                 gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
             acts = (f'<p class="vp-acts no-print">{gm}'

@@ -283,7 +283,7 @@ PEOPLE += [
     "Daliasant un o gestyll cadarnaf Ewrop am dri mis yn erbyn Tywysog Cymru a’i fyddin, a’i ildio dim ond ar eu telerau eu hunain. Roedd yn un o gampau mwyaf beiddgar gwrthryfel Glyndŵr a rhoes y gogledd i gyd ar dân."]),
 
  # ---------- Tudor and Stuart Wales ----------
- P("richard-davies", "tudor", "c. 1505–1581", "Richard Davies", "Richard Davies", "Bishop and translator", "Esgob a chyfieithydd", "Richard_Davies_(bishop)", "faith",
+ P("richard-davies", "tudor", "c. 1501–1581", "Richard Davies", "Richard Davies", "Bishop and translator", "Esgob a chyfieithydd", "Richard_Davies_(bishop)", "faith",
    "Bishop of St Davids who worked with William Salesbury on the Welsh New Testament of 1567, and wrote for it a famous letter to the Welsh people about their history.",
    "Esgob Tyddewi a gydweithiodd â William Salesbury ar Destament Newydd Cymraeg 1567, ac a ysgrifennodd iddo lythyr enwog at y Cymry am eu hanes.",
    ["Richard Davies was born in the Conwy valley, son of a curate. In exile under Queen Mary, he came home under Elizabeth to be bishop first of St Asaph and then of St Davids, and he worked hard for the act of 1563 that ordered the Bible to be put into Welsh.",
