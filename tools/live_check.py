@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compare every page of a fresh build (_site/) with the live site, page by page.
 
-Run by .github/workflows/live-check.yml (Actions tab -> Live site check -> Run workflow), after a deploy has finished.
+Run by .github/workflows/live-check.yml every day at 09:30 (or by hand: Actions tab -> Live site check -> Run workflow).
 For each .html page it fetches the live address and compares the words inside <main> (scripts, styles and tags left
 out), so it shows whether everything merged into main has really reached historyofwales.cymru.
     python3 tools/live_check.py [_site] [https://historyofwales.cymru]
@@ -73,7 +73,7 @@ if summary:
     with open(summary, "a") as f:
         f.write(f"## Live site check\n\n{len(pages)} pages built, **{len(same)} the same on the live site**, "
                 f"{len(bad)} not the same.\n\n" + "".join(f"- {k}: `{a}`\n" for a, k, _ in bad[:200]))
-# Only a page that is missing from the live site counts as a failure (and opens an issue for Ifan, see tools/tell_ifan.sh).
+# Only a page that is missing from the live site counts as a failure (the workflow then leaves an alert for the chat on pc-alerts).
 # A page that differs is listed in the summary as a note: it is usually a deploy still on its way.
 missing = [r for r in bad if r[1].startswith("missing")]
 sys.exit(1 if missing else 0)

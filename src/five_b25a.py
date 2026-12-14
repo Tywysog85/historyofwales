@@ -686,36 +686,6 @@ ADD["person:melangell"] = dict(
 )
 
 # ================================================================ places
-ADD["place:basingwerk"] = dict(
-    en=[
-        "## Gerald’s Night at the Abbey",
-        "Long before the mills, the abbey welcomed travellers of another kind. In 1188 Gerald of Wales lodged a night at Basingwerk with Archbishop Baldwin, as they journeyed round Wales preaching the crusade, and in his book he calls the house ‘Cellula de Basingwerk’, the little cell of Basingwerk.[[cite:f25a-lewis-holywell]]",
-        "## Owain Gwynedd at Coleshill",
-        "The country around the abbey was fought over again and again. In 1150 Ranulph, earl of Chester, and Madog ap Maredudd, prince of Powys, came against Owain Gwynedd, and he met them at Coleshill, near Basingwerk. With his men eager for the fight, Samuel Lewis wrote, he gave battle and won ‘a brilliant victory’ over an enemy greater in number.[[cite:f25a-lewis-holywell]]",
-        "An earlier castle at Basingwerk, probably raised by Richard, earl of Chester, to guard the abbey, had already been destroyed by the Cymry in the reign of Stephen. After the fighting in the woods of 1157, Henry II rebuilt the castle of Basingwerk and left it strongly held. He is said also to have founded a house of Knights Templars near by, perhaps to guard the pilgrims going to the shrine of Gwenffrewi, though some antiquaries doubted that it stood in this parish. The Cymry attacked it twice and were driven back both times. Then in 1165, under Owain Gwynedd, they beat its garrison and pulled down the castle so completely that not a trace of it was left, and the coast of Flintshire was won back.[[cite:f25a-lewis-holywell]]",
-        "## A Mitred Abbey",
-        "The abbey grew in standing as the centuries passed. In the time of Edward I it was raised to the rank of a mitred abbey, and its abbot was summoned to five parliaments. Pilgrims to the well of Gwenffrewi came in great numbers, and in the reign of Henry V Pope Martin V granted the abbey indulgences for them.[[cite:f25a-lewis-holywell]]",
-        "The house flourished until the Dissolution. Its yearly income was then reckoned at £157 15s. 2d., and its lands were granted to Henry ab Harry.[[cite:f25a-lewis-holywell]]",
-        "## A Visit from James II",
-        "The monks were gone, but the well they had kept drew pilgrims still. King James II visited St Winefride’s shrine on 29 August 1687.[[cite:f25a-ku-winefride]]",
-        "## Stones and Streams",
-        "So the ruins at Greenfield hold many stories in one place. Here Gerald slept on his journey through Wales; near here Owain Gwynedd beat the earl of Chester and later threw down the king’s castle; here an abbot rode out to the parliaments of Edward I. And the stream that turned the monks’ mill, as the story of the valley shows, went on to drive the copper and cotton works of a new age.[[cite:f25a-lewis-holywell]]",
-    ],
-    cy=[
-        "## Noson Gerallt yn yr abaty",
-        "Ymhell cyn y melinau croesawai’r abaty deithwyr o fath arall. Yn 1188 lletyodd Gerallt Gymro noson yn Ninas Basing gyda’r Archesgob Baldwin, ar eu taith o gwmpas Cymru yn pregethu’r groesgad, ac yn ei lyfr geilw’r tŷ yn ‘Cellula de Basingwerk’, cell fechan Dinas Basing.[[cite:f25a-lewis-holywell]]",
-        "## Owain Gwynedd yng Nghwnsyllt",
-        "Ymladdwyd dros y wlad o gwmpas yr abaty dro ar ôl tro. Yn 1150 daeth Ranulph, iarll Caer, a Madog ap Maredudd, tywysog Powys, yn erbyn Owain Gwynedd, a chyfarfu ef â hwy yng Nghwnsyllt, ger Dinas Basing. A’i wŷr yn awchus am y frwydr, meddai Samuel Lewis, ymladdodd ac ennill buddugoliaeth ddisglair ar elyn mwy niferus.[[cite:f25a-lewis-holywell]]",
-        "Roedd castell cynharach yn Ninas Basing, a godwyd yn ôl pob tebyg gan Richard, iarll Caer, i warchod yr abaty, eisoes wedi’i ddinistrio gan y Cymry yn nheyrnasiad Steffan. Wedi’r ymladd yn y coedydd yn 1157, ailgododd Harri II gastell Dinas Basing a’i adael yn gryf ei amddiffyn. Dywedir iddo hefyd sefydlu tŷ o Farchogion y Deml gerllaw, efallai i warchod y pererinion a âi at greirfa Gwenffrewi, er i rai hynafiaethwyr amau mai yn y plwyf hwn y safai. Ymosododd y Cymry arno ddwywaith a’u gyrru’n ôl bob tro. Yna yn 1165, dan Owain Gwynedd, trechasant ei garsiwn a thynnu’r castell i lawr mor llwyr fel nad oedd ôl ohono ar ôl, ac adenillwyd glannau Sir y Fflint.[[cite:f25a-lewis-holywell]]",
-        "## Abaty meitrog",
-        "Tyfodd yr abaty mewn bri wrth i’r canrifoedd fynd heibio. Yn amser Edward I codwyd ef yn abaty meitrog, a gwysiwyd ei abad i bum senedd. Deuai pererinion i ffynnon Gwenffrewi yn eu tyrfaoedd, ac yn nheyrnasiad Harri V rhoes y Pab Martin V faddeuebau i’r abaty ar eu cyfer.[[cite:f25a-lewis-holywell]]",
-        "Ffynnodd y tŷ hyd y Diddymu. Cyfrifwyd ei incwm blynyddol bryd hynny’n £157 15s. 2c., a rhoddwyd ei diroedd i Harri ab Harri.[[cite:f25a-lewis-holywell]]",
-        "## Ymweliad gan Iago II",
-        "Aethai’r mynaich, ond tynnai’r ffynnon a gadwasent bererinion o hyd. Ymwelodd y Brenin Iago II â chysegrfa Gwenfrewi ar 29 Awst 1687.[[cite:f25a-ku-winefride]]",
-        "## Cerrig a ffrydiau",
-        "Felly mae’r adfeilion yn Maes-glas yn cadw llawer hanes mewn un lle. Yma y cysgodd Gerallt ar ei daith drwy Gymru; ger yma y trechodd Owain Gwynedd iarll Caer ac wedyn dymchwel castell y brenin; o’r fan hon y marchogai abad i seneddau Edward I. A’r nant a droai felin y mynaich, fel y dengys hanes y cwm, a aeth ymlaen i yrru gweithfeydd copr a chotwm oes newydd.[[cite:f25a-lewis-holywell]]",
-    ],
-)
 
 ADD["place:elan"] = dict(
     en=[
