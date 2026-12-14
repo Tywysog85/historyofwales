@@ -37,7 +37,6 @@ import photos as PH  # noqa: E402
 import eventpages as EP  # noqa: E402
 import welshpages as WP  # noqa: E402
 import routes as ROUTES  # noqa: E402  (page addresses like /en/places/caernarfon: src/routes.py)
-import listen as LSN  # noqa: E402  (long reads read aloud: src/listen.py, src/static/listen.js)
 import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] markers, src/cites.py)
 import hub_reads as HR  # noqa: E402  (ten-minute stories below Language and Learning and On This Day, src/hub_reads.py)
 import linkfix as LF  # noqa: E402  (mends broken links to other websites: src/linkfix.py)
@@ -1067,8 +1066,6 @@ def page(path, title, desc, main_html, era=None, og_type="article", ld=None, act
         main_html += f'<section class="tight page-refs"><div class="wrap narrow">{refs_block(rk, rintro)}</div></section>'
     if path != "404.html":
         main_html += AB.page_info(path, title, first, cite=og_type == "article")   # written by, first published, last updated, report a mistake (src/about.py)
-    if 'class="listen ' in main_html and "listen.js" not in extra:   # a page read aloud (src/listen.py)
-        extra += f'<script src="listen.js?v={_static_fp("listen.js")}" defer></script>\n'
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -2011,9 +2008,8 @@ def person_page(p):
         ids = head_ids(x)
         body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
                 + story_toc(x, ids) + story_body(x, ids))
-    listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + PP.box(slug, bi, e) + body + NM.person_box(slug, bi) + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True).replace("<section>", '<section class="p-top">', 1)
+            + section(meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + PP.box(slug, bi, e) + body + NM.person_box(slug, bi) + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True).replace("<section>", '<section class="p-top">', 1)
             + author_books(slug)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
@@ -2165,9 +2161,8 @@ def place_page(pl):
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
-    listen = LSN.page_player("place", pid, pl["en"], pl["cy"], pl["dEn"], pl["dCy"], long_en, long_cy, e) if long_en else ""
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="sites.html">{bi("Scheduled Monuments Map", "Map Henebion Cofrestredig")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + R3D.place_block(pid, bi, e) + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
+            + section(meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + R3D.place_block(pid, bi, e) + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
@@ -2224,17 +2219,11 @@ def trail_item(item):
     return event_li(ev, title_link=True)
 
 
-def trail_listen(t):
-    """The Listen box of a trail: its opening and the story that joins its stops (src/trail_rich.py), not the list of stops."""
-    add = TRR.ADD.get(t["id"], {})
-    return LSN.page_player("trail", t["id"], t["en"], t["cy"], t["introEn"][0], t["introCy"][0],
-                           list(t["introEn"]) + add.get("en", []), list(t["introCy"]) + add.get("cy", []), e)
-
 
 def trail_page(t, i):
     nxt = L.TRAILS[(i + 1) % len(L.TRAILS)]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="trails.html">{bi("Trails", "Llwybrau")}</a>', t["ill"], "Trail", "Llwybr", t["en"], t["cy"], art=TRAIL_ART.get(t["id"], "castle"))
-            + section(trail_listen(t) + paras(t["introEn"], t["introCy"])
+            + section(paras(t["introEn"], t["introCy"])
                       + (prose_bi(TRR.ADD[t["id"]]["en"], TRR.ADD[t["id"]]["cy"], "story prose") if t["id"] in TRR.ADD else ""), top=True)
             + section(f'<ol class="era-events trail">{"".join(trail_item(it) for it in trail_stops(t))}</ol>', "Stops on the trail", "Arosfannau ar y llwybr")
             + section(f'<div class="pager"><a class="btn" href="trails.html">← {bi("All trails", "Pob llwybr")}</a><a class="btn solid" href="trail-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
@@ -3139,7 +3128,7 @@ def story_page(x, i):
     era = ERA[x["era"]]
     meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p><p class="sup-by-p">{SUP.byline_link()}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="stories.html">{bi("Long reads", "Erthyglau")}</a>', "book", "Long read", "Erthygl", x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"])
-            + f'<section class="article"><div class="wrap narrow">{meta}{LSN.player(x, e)}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
+            + f'<section class="article"><div class="wrap narrow">{meta}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
               + story_more_links(x) + story_end_box(x, others)
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
@@ -3150,8 +3139,7 @@ def story_page(x, i):
         ld["about"] = [{"@type": "Thing", "name": n} for n in x["about"]]
     if refs_ld(x["id"]):
         ld["citation"] = refs_ld(x["id"])
-    listen_js = f'<script src="listen.js?v={_static_fp("listen.js")}" defer></script>\n' if LSN.has_audio(x) else ""
-    return page(f"story-{x['id']}.html", f'{x["en"]} · History of Wales', x["sumEn"], main, era=x["era"], ld=ld, active="stories.html", track=f"story:{x['id']}", extra=listen_js)
+    return page(f"story-{x['id']}.html", f'{x["en"]} · History of Wales', x["sumEn"], main, era=x["era"], ld=ld, active="stories.html", track=f"story:{x['id']}")
 
 
 def story_subjects(x):
@@ -3251,18 +3239,12 @@ def legend_credit(art):
             f'<a href="{ph[3]}" rel="noopener license">{ph[2]}</a>, Wikimedia Commons.</p>')
 
 
-def legend_listen(x):
-    """The Listen box of a legend: the tale, then the history behind it (src/listen.py; nothing until it is recorded)."""
-    hl_en, hl_cy = x.get("hLabelEn", "The history behind the legend"), x.get("hLabelCy", "Yr hanes y tu ôl i’r chwedl")
-    return LSN.page_player("legend", x["id"], x["en"], x["cy"], x["sumEn"], x["sumCy"],
-                           list(x["pEn"]) + [f"## {hl_en}"] + x.get("hRichEn", [x["hEn"]]), list(x["pCy"]) + [f"## {hl_cy}"] + x.get("hRichCy", [x["hCy"]]), e)
-
 
 def legend_page(x, i):
     nxt = F.LEGENDS[(i + 1) % len(F.LEGENDS)]
     behind = prose_bi(x["hRichEn"], x["hRichCy"]) if x.get("hRichEn") else f'<p>{bi(x["hEn"], x["hCy"])}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="legends.html">{bi("Legends", "Chwedlau")}</a>', "book", x["place"], x["place"], x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"], photo=True)
-            + f'<section class="article"><div class="wrap narrow">{legend_listen(x)}{prose_bi(x["pEn"], x["pCy"], "prose tale")}'
+            + f'<section class="article"><div class="wrap narrow">{prose_bi(x["pEn"], x["pCy"], "prose tale")}'
               f'<div class="behind"><p class="eyebrow">{bi(x.get("hLabelEn", "The history behind the legend"), x.get("hLabelCy", "Yr hanes y tu ôl i’r chwedl"))}</p>{behind}</div>'
               + (f'<p class="l-links">' + "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a>' for h, en, cy in x["links"]) + '</p>' if x.get("links") else "") +
               f'<p class="byline"><button type="button" class="copy" data-copy="legend-{x["id"]}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>{legend_credit(x["art"])}</div></section>'
@@ -3713,8 +3695,7 @@ def book_page(i):
     _wp = next((g for g in WT.POEMS if g["book"] == f'book-{b["id"]}'), None)
     if _wp:  # every poem in this book, named one by one (src/welshtexts_poems.py)
         btns = f'<a class="btn solid" href="texts.html#poems-{_wp["id"]}">{bi("Every poem in this book", "Pob cerdd yn y llyfr hwn")} →</a> ' + btns
-    listen = LSN.page_player("book", b["id"], b["en"], b["cy"], first(b["en_t"]), first(b["cy_t"]), pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
-    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}'
             f'{prose_bi(pg["pEn"], pg["pCy"], "story prose", figs=OB.FIGS)}{lit_fig(b.get("pic2"), "lr-fig")}'
             f'<p class="l-links">{btns}</p></div></section>')
     ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
@@ -3849,7 +3830,6 @@ def text_page(i):
     where = (f'<p class="byline"><span>{bi("Kept in", "Fe’i cedwir yn")}: {bi(*t["kept"])}</span>'
              + (f'<span><a href="texts.html#{g["id"]}">{bi(g["en"], g["cy"])}</a></span>' if g and g["en"] != t["en"] else "") + '</p>')
     ids = list(pg.get("hids", []))
-    listen = LSN.page_player("text", t["id"], t["en"], t["cy"], t["sumEn"], t["sumCy"], pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
     btns = " ".join(f'<a class="btn" href="{u}">{bi(a, c)} →</a>' for u, a, c in pg.get("links", []))
     btns += f' <a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a>'
     p_en, p_cy = prose(pg["pEn"], figs=WT.FIGS, hids=ids), prose(pg["pCy"], figs=WT.FIGS, hids=ids, cy=True)
@@ -3877,7 +3857,7 @@ def text_page(i):
     if full_top:
         WT_FULL_TOP.append(t["id"])
         full_top = f'<p class="l-links wt-full">{full_top}</p>'
-    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{full_top}{listen}'
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{full_top}'
             f'<div class="story prose l-en" lang="en">{p_en}</div>'
             f'<div class="story prose l-cy" lang="cy">{p_cy}</div>'
             f'<p class="l-links">{btns}</p></div></section>')
@@ -4990,11 +4970,6 @@ def saints_btn(realm_id):
     return "".join(f'<a class="btn" href="saints-{x["id"]}.html">{bi("Saints of " + x["en"], "Seintiau " + x["cy"])} →</a>' for x in reg)
 
 
-def realm_listen(r, t_en, t_cy):
-    """The Listen box of a kingdom page: its story (not the list of rulers). Nothing until it is recorded (src/listen.py)."""
-    add = RR.ADD.get(r["id"], {})
-    return LSN.page_player("kings", r["id"], t_en, t_cy, r["subEn"], r["subCy"], list(r["introEn"]) + add.get("en", []), list(r["introCy"]) + add.get("cy", []), e)
-
 
 def realm_page(r, i):
     t_en, t_cy = realm_title(r)
@@ -5002,7 +4977,7 @@ def realm_page(r, i):
     places = [PLACE[p] for p in r["places"] if p in PLACE]
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")}</a>', "crown",
                  r["span"], cy_dates(r["span"]), t_en, t_cy, r["subEn"], r["subCy"], art=r["art"])
-            + section(realm_listen(r, t_en, t_cy) + NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"])
+            + section(NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"])
                       + (prose_bi(RR.ADD[r["id"]]["en"], RR.ADD[r["id"]]["cy"], "story prose") if r["id"] in RR.ADD else "") + ft_link_for_realm(r["id"]), top=True)
             + section(ruler_list(r["rulers"]) + f'<p class="note-box" style="margin-top:2rem">{ROYAL_NOTE}</p>', *(() if r["rulers"][0]["k"] == "h" else ("The rulers, in order", "Y rheolwyr, yn eu trefn")))
             + (section(f'<div class="era-places">{"".join(place_tile(p) for p in places)}</div>', "Places to visit", "Lleoedd i ymweld â nhw") if places else "")
@@ -7599,7 +7574,6 @@ import about as AB  # noqa: E402  (the About page, the author and "last updated"
 AB.setup(globals())
 SEO.AUTHOR = AB.author()[0] if AB.AUTHOR_EN else None
 style += AB.CSS
-style += LSN.CSS
 style += CITE.CSS
 style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
@@ -7745,11 +7719,6 @@ def main():
     pages = {name: FORUM.news_box(name, text) for name, text in pages.items()}  # the latest YesCymru headlines on the Senedd and devolution pages (src/forum.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
-    # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)
-    LSN.dump_pages(os.path.join(ROOT, "_listen", "pages.json"))
-    if os.environ.get("LISTEN_PAGES_ONLY") == "1":   # .github/workflows/listen.yml needs only that
-        print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
-        return
     pages = {name: IB.add(name, text) for name, text in pages.items()}   # "In Brief" box (src/inbrief.py)
     pages = {name: FQ.add(name, text) for name, text in pages.items()}   # questions and answers (src/faqs.py)
     pages = {name: MENUON.mark(name, text) for name, text in pages.items()}  # the Menu shows which section the reader is in (src/menuon.py)

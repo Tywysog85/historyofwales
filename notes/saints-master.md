@@ -65,14 +65,14 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cadwaladr Fendigaid | 2:2397 | 1423 | page | cadwaladr |
 | Cadwallon Lawhir | 2:2597 | 301 | page | cadwallon-lawhir |
 | Caemen | 2:2646 | 560 | batch 5 | caemen |
-| Caenog | 2:2782 | 256 | to write (shared saints-of-clocaenog) | caenog |
+| Caenog | 2:2782 | 256 | shared saints-of-dyffryn-clwyd | caenog |
 | Caffo | 2:2808 | 611 | batch 5 | caffo |
 | Caian | 2:2895 | 177 | to write | caian |
 | Cain | 2:2925 | 1652 | batch 2 | ceinwen |
-| Cain | 2:3117 | 210 | to write | cain |
+| Cain | 2:3117 | 210 | shared ceinwen | cain |
 | Cainnech | 2:3144 | 2599 | not Welsh | cainnech |
 | Callwen | 2:3823 | 144 | to write | callwen |
-| Cammarch | 2:3855 | 238 | to write | cammarch |
+| Cammarch | 2:3855 | 238 | shared saints-of-brycheiniog | cammarch |
 | Canna | 2:3910 | 907 | batch 3 | canna |
 | Cannen | 2:4022 | 325 | shared gwynllyw | gwynllyw |
 | Caradog | 2:4239 | 1296 | page | caradog-llancarfan |
@@ -83,13 +83,13 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cedol | 2:5464 | 93 | to write | cedol |
 | Cedwyn | 2:5484 | 314 | batch 12 | cedwyn |
 | Ceidio | 2:5525 | 627 | batch 5 | ceidio |
-| Ceindrych | 2:5599 | 281 | add to ceinwen | ceindrych |
+| Ceindrych | 2:5599 | 281 | shared ceinwen | ceindrych |
 | Ceitho | 2:5660 | 330 | shared gwyn-sant | gwyn-sant |
 | Celer | 2:5704 | 803 | batch 3 | celer |
 | Celynin | 2:5808 | 447 | batch 7 | celynin |
 | Ceneu | 2:5869 | 317 | batch 12 | ceneu |
 | Ceneu | 2:5912 | 170 | batch 12 | ceneu |
-| Cenwyn | 2:5932 | 247 | to write (shared, hold or padarn) | cenwyn |
+| Cenwyn | 2:5932 | 247 | to write (shared saints-of-ceredigion) | cenwyn |
 | Cenydd | 2:5964 | 3981 | page | cennydd |
 | Cewydd | 2:6440 | 1052 | batch 3 | cewydd |
 | Cian | 2:6565 | 105 | not Welsh | cian |
@@ -109,7 +109,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Constantine | 2:9396 | 3056 | batch 3 | custennin-gorneu |
 | Constantine | 2:9773 | 1496 | page | custennin-gorneu |
 | Corbre | 2:9956 | 481 | not Welsh | corbre |
-| Crallo | 2:10185 | 239 | to write | crallo |
+| Crallo | 2:10185 | 239 | shared canna | crallo |
 | Creda | 2:10219 | 871 | not Welsh | creda |
 | Cristiolus | 2:10502 | 107 | to write | cristiolus |
 | Cuhelyn | 2:10532 | 110 | to write | cuhelyn |
@@ -120,7 +120,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cybi | 2:11147 | 5712 | page | cybi |
 | Cyfelach | 2:11836 | 649 | batch 5 | cyfelach |
 | Cyffyllog | 2:11907 | 177 | to write | cyffyllog |
-| Cyflifer | 2:11933 | 198 | to write | cyflifer |
+| Cyflifer | 2:11933 | 198 | shared cynbryd | cyflifer |
 | Cyhylyn | 2:11960 | 127 | to write | cyhylyn |
 | Cymorth | 2:11988 | 605 | batch 5 | cymorth |
 | Cynan Genhir | 2:12057 | 146 | to write | cynan-genhir |
@@ -134,7 +134,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cynfall | 2:13260 | 68 | to write | cynfall |
 | Cynfarch Ab Meirchion | 2:13270 | 441 | page | cynfarch-oer |
 | Cynfarch Of Chepstow | 2:13326 | 139 | to write | cynfarch-of-chepstow |
-| Cynfarwy | 2:13349 | 202 | to write | cynfarwy |
+| Cynfarwy | 2:13349 | 202 | to write (shared saints-of-anglesey) | cynfarwy |
 | Cynfelyn Ab Bleiddud | 2:13374 | 349 | batch 9 | cynfelyn-ab-bleiddud |
 | Cynfor Or Cynfwr | 2:13439 | 550 | batch 6 | cynfor |
 | Cynfran | 2:13507 | 486 | batch 6 | cynfran |
@@ -150,7 +150,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Cynog Ab Brychan | 2:14501 | 3600 | batch 1 | cynog |
 | Cynog | 2:14895 | 365 | to write | cynog |
 | Cynon Of Armorica | 2:14940 | 403 | not Welsh | cynon-of-armorica |
-| Cynwal Or Cynwalan | 2:15016 | 210 | to write | cynwal |
+| Cynwal Or Cynwalan | 2:15016 | 210 | to write (shared saints-of-gower-and-glamorgan) | cynwal |
 | Cynwyd | 2:15044 | 407 | batch 7 | cynwyd |
 | Cynwyl | 2:15102 | 795 | batch 3 | cynwyl |
 | Cynydyn | 2:15199 | 106 | to write | cynydyn |
@@ -160,7 +160,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Dagan | 2:15326 | 2334 | not Welsh | dagan |
 | David | 2:15718 | 18126 | page | dewi-sant |
 | Decuman | 2:17827 | 578 | not Welsh | decuman |
-| Dedyw | 2:17907 | 217 | to write | dedyw |
+| Dedyw | 2:17907 | 217 | shared saints-of-brycheiniog | dedyw |
 | Deiniol Or Danielj Abbot | 2:17938 | 2667 | page | deiniol |
 | Deiniol The Younger | 2:18241 | 408 | batch 7 | deiniol-the-younger |
 | Derfel Gadarn | 2:18294 | 1670 | batch 1 | derfel |
@@ -168,7 +168,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Diheufyr Or Deifer | 2:18793 | 1114 | batch 3 | deifer |
 | Dingad Ab Brychan | 2:18932 | 363 | batch 8 | dingad-ab-brychan |
 | Dingad Ab Nudd Hael | 2:18981 | 280 | shared tenoi | dingad-ab-nudd-hael |
-| Dirdan | 2:19011 | 246 | add to enlli | dirdan |
+| Dirdan | 2:19011 | 246 | shared enlli | dirdan |
 | Dirinig Or Dirynig | 2:19046 | 520 | shared caw-o-brydyn | dirinig |
 | Doewan | 2:19121 | 411 | batch 7 | dogfan |
 | Doged | 2:19182 | 748 | batch 3 | doged |
@@ -214,7 +214,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Eloan Or Elwyn | 2:24643 | 424 | not Welsh | eloan |
 | Elphin | 2:24700 | 347 | page | elffin |
 | Emyr Llydaw | 2:24748 | 406 | batch 9 | emyr-llydaw |
-| Enddwyn | 2:24797 | 224 | to write | enddwyn |
+| Enddwyn | 2:24797 | 224 | add to hywel-sant | enddwyn |
 | Endelienta | 2:24821 | 1058 | not Welsh | endelienta |
 | Enghenedl | 2:24960 | 152 | to write | enghenedl |
 | Envel | 2:25014 | 545 | not Welsh | envel |
@@ -233,11 +233,11 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Finnian | 3:1711 | 3204 | not Welsh | finnian |
 | Gafran | 3:2364 | 412 | not Welsh (not a saint) | gafran |
 | Garai | 3:2422 | 109 | to write | garai |
-| Gastayn | 3:2445 | 214 | to write | gastayn |
+| Gastayn | 3:2445 | 214 | shared saints-of-brycheiniog | gastayn |
 | Genys | 3:2468 | 3556 | not Welsh | genys |
 | Germanus | 3:3362 | 8793 | page | garmon |
 | Gildas | 3:4596 | 22833 | page | gildas |
-| Glassog | 3:7489 | 217 | to write | glassog |
+| Glassog | 3:7489 | 217 | shared tegai | glassog |
 | Glywys Cernyw | 3:7526 | 476 | batch 6 | glywys-cernyw |
 | Gnawan | 3:7594 | 296 | batch 13 | gnawan |
 | Gofor | 3:7639 | 458 | batch 7 | gofor |
@@ -245,7 +245,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Govan | 3:8217 | 1998 | page | gofan |
 | Gredfyw | 3:8443 | 381 | batch 8 | gredfyw |
 | Gredifael | 3:8489 | 373 | batch 8 | gredifael |
-| Greit | 3:8540 | 272 | add to enlli | greit |
+| Greit | 3:8540 | 272 | shared enlli | greit |
 | Grwst | 3:8575 | 146 | to write | grwst |
 | Gudwal | 3:8592 | 1852 | not Welsh | gudwal |
 | Guernabui | 3:8802 | 292 | not Welsh | guernabui |
@@ -262,7 +262,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gurvan | 3:9249 | 195 | not Welsh | gurvan |
 | Gurwal | 3:9277 | 478 | not Welsh | gurwal |
 | Gwainerth | 3:9348 | 185 | to write | gwainerth |
-| Gwarthan | 3:9417 | 221 | to write | gwarthan |
+| Gwarthan | 3:9417 | 221 | add to cynwyl | gwarthan |
 | Gwarw | 3:9447 | 103 | to write | gwarw |
 | Gwawr | 3:9462 | 285 | shared llywarch-hen | gwawr |
 | Gweirydd | 3:9517 | 275 | shared saints-of-cardiff-and-gwent | gweirydd |
@@ -274,9 +274,9 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwenfaen | 3:10591 | 474 | batch 6 | gwenfaen |
 | Gwenfrewi | 3:10644 | 5298 | page | gwenfrewi |
 | Gwenfron | 3:11246 | 181 | to write | gwenfron |
-| Gwenfyl | 3:11272 | 201 | to write | gwenfyl |
+| Gwenfyl | 3:11272 | 201 | to write (shared saints-of-ceredigion) | gwenfyl |
 | Gwenllwyfo | 3:11310 | 102 | to write | gwenllwyfo |
-| Gwenog | 3:11334 | 226 | to write | gwenog |
+| Gwenog | 3:11334 | 226 | to write (shared saints-of-ceredigion) | gwenog |
 | Gwenonwy | 3:11361 | 255 | shared meugan | gwenonwy |
 | Gwerydd | 3:11410 | 166 | to write | gwerydd |
 | Gwestlan | 3:11438 | 285 | shared cynyr | gwestlan |
@@ -287,12 +287,12 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwrgi | 3:11805 | 284 | shared eliffer-gosgorddfawr | gwrgi |
 | Gwrhai Or Gwrai | 3:11838 | 262 | shared gwynog | gwrhai |
 | Gwrhir | 3:11876 | 160 | to write | gwrhir |
-| Gwrin | 3:11900 | 215 | to write | gwrin |
+| Gwrin | 3:11900 | 215 | add to cynddylig | gwrin |
 | Gwrnerth | 3:11949 | 427 | batch 7 | gwrnerth |
 | Gwrthefyr | 3:12007 | 1718 | page | gwerthefyr-fendigaid |
 | Gwrthwl | 3:12199 | 378 | to write | gwrthwl |
 | Gwrw | 3:12246 | 363 | shared saints-of-north-pembrokeshire | gwrw |
-| Gwryd | 3:12282 | 279 | add to gwalchmai-ap-meilyr | gwryd |
+| Gwryd | 3:12282 | 279 | shared gwalchmai-ap-meilyr | gwryd |
 | Gwyddalus | 3:12377 | 406 | batch 7 | gwyddalus |
 | Gwyddelan | 3:12425 | 323 | batch 11 | gwyddelan |
 | Gwyddfarch | 3:12464 | 888 | batch 3 | gwyddfarch |
@@ -303,7 +303,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwyn | 3:12810 | 1217 | batch 3 | gwyn-sant |
 | Gwyndaf Hen | 3:12968 | 544 | batch 6 | gwyndaf-hen |
 | Gwyndeg | 3:13028 | 99 | to write | gwyndeg |
-| Gwynell | 3:13040 | 228 | to write | gwynell |
+| Gwynell | 3:13040 | 228 | add to saints-of-cardiff-and-gwent | gwynell |
 | Gwynen | 3:13074 | 380 | batch 8 | gwynen |
 | Gwyngeneu | 3:13130 | 101 | to write | gwyngeneu |
 | Gwynhoedl | 3:13144 | 325 | batch 11 | gwynhoedl |
@@ -322,16 +322,16 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Henwyn | 3:14930 | 743 | batch 3 | hywyn |
 | Hoiernin | 3:15974 | 615 | not Welsh | hoiernin |
 | Huail | 3:16061 | 1125 | to write | huail |
-| Hunydd | 3:16196 | 241 | to write | hunydd |
+| Hunydd | 3:16196 | 241 | shared cynin | hunydd |
 | Huui | 3:16230 | 109 | not Welsh | huui |
 | Hychan | 3:16245 | 173 | to write | hychan |
 | Hydroc | 3:16268 | 661 | not Welsh | hydroc |
 | Hywel | 3:16372 | 399 | batch 8 | hywel-sant |
 | Iddon | 3:16456 | 372 | batch 8 | iddon |
-| Idloes | 3:16504 | 196 | to write | idloes |
+| Idloes | 3:16504 | 196 | batch 15 | idloes |
 | Iestyn | 3:16633 | 902 | batch 3 | iestyn |
 | Ieuan Gwas Padrig | 3:16738 | 1374 | batch 3 | ieuan-gwas-padrig |
-| Ilan | 3:16927 | 223 | to write | ilan |
+| Ilan | 3:16927 | 223 | add to saints-of-cardiff-and-gwent | ilan |
 | Ilar | 3:16961 | 1024 | batch 3 | ilar |
 | Illog | 3:17105 | 179 | to write | illog |
 | Illtyd | 3:17211 | 6946 | page | illtud |
@@ -362,15 +362,15 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Llwchaiarn | 3:21820 | 950 | batch 3 | llwchaiarn |
 | Llwni | 3:21955 | 142 | to write | llwni |
 | Llwyddog | 3:21978 | 302 | batch 12 | llwyddog |
-| Llwydian | 3:22026 | 221 | to write | llwydian |
+| Llwydian | 3:22026 | 221 | shared llwyddog | llwydian |
 | Llyddgen | 3:22067 | 83 | to write | llyddgen |
-| Llyfab | 3:22084 | 219 | to write | llyfab |
-| Llyr | 3:22121 | 230 | to write | llyr |
+| Llyfab | 3:22084 | 219 | shared llonio | llyfab |
+| Llyr | 3:22121 | 230 | shared ursula | llyr |
 | Llyr Merini | 3:22148 | 299 | batch 12 | llyr-merini |
 | Llywel | 3:22186 | 361 | batch 8 | llywel |
 | Llywelyn | 3:22229 | 585 | batch 5 | llywelyn-sant |
 | Llywen | 3:22296 | 154 | to write | llywen |
-| Llywes | 3:22313 | 202 | to write | llywes |
+| Llywes | 3:22313 | 202 | shared maelog | llywes |
 | Mable | 3:22376 | 106 | not Welsh | mable |
 | Mabon | 3:22397 | 633 | page | mabon |
 | Maches Or Machuta | 3:22480 | 409 | batch 7 | maches |
@@ -387,13 +387,13 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Maglorius | 3:23310 | 1349 | not Welsh | maglorius |
 | Malo | 3:23530 | 11543 | page | malo |
 | Marcan | 3:24900 | 356 | batch 9 | marcan |
-| Marchell | 3:24951 | 216 | to write | marchell |
+| Marchell | 3:24951 | 216 | shared marchell | marchell |
 | Marchell | 3:24997 | 695 | batch 3 | marchell |
 | Marthaerun | 3:25083 | 163 | not Welsh | marthaerun |
-| Meddwid | 3:26123 | 271 | to write (shared saints-of-clocaenog) | meddwid |
+| Meddwid | 3:26123 | 271 | shared saints-of-dyffryn-clwyd | meddwid |
 | Medwy | 3:26177 | 195 | page | medwy |
 | Meigan | 3:26202 | 115 | to write | meigan |
-| Meigir And Meilir | 3:26224 | 236 | to write | meigir-and-meilir |
+| Meigir And Meilir | 3:26224 | 236 | shared serigi | meigir-and-meilir |
 | Meirion | 3:26253 | 320 | batch 11 | meirion |
 | Melangell | 3:26405 | 1548 | page | melangell |
 | Mellonius | 3:26586 | 526 | not Welsh | mellonius |
@@ -412,22 +412,22 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Mor | 3:28347 | 779 | batch 3 | mor |
 | Mordaf | 3:28572 | 354 | page | mordaf-hael |
 | Mordeyrn | 3:28617 | 751 | batch 3 | mordeyrn |
-| Morfael | 3:28705 | 198 | to write | morfael |
+| Morfael | 3:28705 | 198 | to write (shared saints-of-gower-and-glamorgan) | morfael |
 | Morhaiarn | 3:28729 | 117 | to write | morhaiarn |
 | Mwrog | 3:28772 | 803 | batch 3 | mwrog |
-| Myfor | 3:28884 | 223 | to write | myfor |
+| Myfor | 3:28884 | 223 | shared gofor | myfor |
 | Mygnach | 3:28914 | 347 | batch 9 | mygnach |
 | Mynno | 3:28959 | 108 | to write | mynno |
 | Nefydd | 4:326 | 589 | batch 5 | nefydd |
 | Nidan | 4:950 | 680 | batch 3 | nidan |
-| Noe | 4:1250 | 207 | to write | noe |
+| Noe | 4:1250 | 207 | add to saints-of-cardiff-and-gwent | noe |
 | Noethon | 4:1275 | 663 | batch 5 | noethon |
 | Non | 4:1356 | 1678 | page | non |
 | Nudd | 4:1573 | 218 | page | nudd-hael |
 | Nuvien | 4:1601 | 377 | not Welsh | nuvien |
-| Nyfain | 4:1652 | 254 | add to cynfarch-oer | nyfain |
+| Nyfain | 4:1652 | 254 | shared cynfarch-oer | nyfain |
 | Onbrit | 4:1710 | 142 | not Welsh | onbrit |
-| Oswael | 4:1733 | 202 | to write | oswael |
+| Oswael | 4:1733 | 202 | shared cunedda | oswael |
 | Oudoceus | 4:1756 | 3847 | page | euddogwy |
 | Owain | 4:2184 | 475 | page | owain-ab-urien |
 | Pabo | 4:2279 | 762 | page | pabo-post-prydain |
@@ -438,7 +438,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Paulinus | 4:4163 | 1466 | batch 2 | peulin |
 | Paulus Aurelianus | 4:4347 | 5560 | page | pol |
 | Peblig | 4:4994 | 626 | batch 5 | peblig |
-| Pedrwn | 4:5078 | 197 | to write | pedrwn |
+| Pedrwn | 4:5078 | 197 | add to padarn | pedrwn |
 | Pedyr | 4:5099 | 415 | batch 7 | pedyr |
 | Peirio | 4:5147 | 487 | batch 6 | peirio |
 | Peithian | 4:5209 | 412 | batch 7 | peithian |
@@ -457,7 +457,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Rhystyd | 4:6701 | 167 | to write | rhystyd |
 | Sadwrn Farchog | 4:7183 | 664 | batch 5 | sadwrn-farchog |
 | Sadwrn Of Henllan | 4:7272 | 390 | batch 7 | sadwrn-of-henllan |
-| Sadyrnin | 4:7318 | 204 | to write | sadyrnin |
+| Sadyrnin | 4:7318 | 204 | add to cynyr | sadyrnin |
 | Saeran | 4:7350 | 586 | batch 5 | saeran |
 | Samled | 4:7424 | 70 | to write | samled |
 | Samson | 4:7437 | 19529 | page | samson |
@@ -473,7 +473,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Sulbiu | 4:11519 | 102 | not Welsh | sulbiu |
 | Sulien | 4:11544 | 1976 | page | sulien |
 | Talhaiarn | 4:11751 | 652 | page | talhaearn |
-| Tangwn Ab Caradog Freichfras | 4:11856 | 239 | to write | tangwn-ab-caradog-freichfras |
+| Tangwn Ab Caradog Freichfras | 4:11856 | 239 | shared cawrdaf | tangwn-ab-caradog-freichfras |
 | Tangwn Ab Talhaiarn | 4:11889 | 677 | batch 3 | tangwn |
 | Tanwg | 4:11967 | 335 | batch 10 | tanwg |
 | Tathan | 4:12008 | 1573 | page | tathan |
@@ -485,13 +485,13 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tegiwg | 4:12342 | 610 | batch 5 | tegiwg |
 | Tegla | 4:12425 | 2207 | batch 1 | tegla |
 | Tegwel | 4:12679 | 145 | to write | tegwel |
-| Tegwy Or Tygwy | 4:12711 | 278 | add to tenoi | tegwy |
+| Tegwy Or Tygwy | 4:12711 | 278 | shared tenoi | tegwy |
 | Tegwyn | 4:12751 | 509 | batch 6 | tegwyn |
 | Teilo | 4:12807 | 8142 | page | teilo |
-| Teloi | 4:13837 | 198 | to write | teloi |
+| Teloi | 4:13837 | 198 | add to saints-of-north-pembrokeshire | teloi |
 | Tenni | 4:14183 | 131 | to write | tenni |
 | Tenoi | 4:14203 | 356 | batch 9 | tenoi |
-| Teon | 4:14247 | 245 | add to llywelyn-sant | teon |
+| Teon | 4:14247 | 245 | shared llywelyn-sant | teon |
 | Teulyddog | 4:14278 | 381 | batch 8 | teulyddog |
 | Tewdrig | 4:14326 | 1160 | page | tewdrig |
 | Tewdwr | 4:14471 | 180 | to write | tewdwr |
@@ -499,11 +499,11 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tilull | 4:14805 | 106 | not Welsh | tilull |
 | Tridian | 4:14882 | 164 | to write | tridian |
 | Trillo | 4:14911 | 987 | batch 3 | trillo |
-| Trunio | 4:15031 | 251 | add to emyr-llydaw | trunio |
+| Trunio | 4:15031 | 251 | shared emyr-llydaw | trunio |
 | Tryddid | 4:15059 | 287 | shared illtud | illtud |
 | Tudclyd | 4:15103 | 293 | batch 13 | tudclyd |
-| Tudglid | 4:15145 | 201 | to write | tudglid |
-| Tudhistil | 4:15168 | 265 | to write (shared saints-of-llandeilo-fawr) | tudhistil |
+| Tudglid | 4:15145 | 201 | shared saints-of-brycheiniog | tudglid |
+| Tudhistil | 4:15168 | 265 | shared saints-of-llandeilo-fawr | tudhistil |
 | Tudno | 4:15204 | 657 | page | tudno |
 | Tudur | 4:15292 | 667 | batch 3 | tudur-sant |
 | Tudwal | 4:15377 | 1788 | page | tudwal |
@@ -513,12 +513,12 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tybie | 4:16001 | 429 | batch 7 | tybie |
 | Tydecho | 4:16054 | 1398 | batch 1 | tydecho |
 | Tydfil | 4:16213 | 638 | page | tudful |
-| Tydieu | 4:16288 | 244 | to write | tydieu |
+| Tydieu | 4:16288 | 244 | to write (shared saints-of-gower-and-glamorgan) | tydieu |
 | Tydiwg | 4:16327 | 191 | to write | tydiwg |
-| Tyfaen | 4:16352 | 251 | to write (shared saints-of-llandeilo-fawr) | tyfaen |
+| Tyfaen | 4:16352 | 251 | shared saints-of-llandeilo-fawr | tyfaen |
 | Tyfai | 4:16386 | 454 | batch 7 | tyfai |
 | Tyfalle | 4:16440 | 89 | to write | tyfalle |
-| Tyfanog | 4:16452 | 204 | to write | tyfanog |
+| Tyfanog | 4:16452 | 204 | shared stinan | tyfanog |
 | Tyfodwg | 4:16486 | 391 | batch 6 | tyfodwg |
 | Tyfriog | 4:16538 | 148 | to write | tyfriog |
 | Tyfrydog | 4:16556 | 458 | batch 7 | tyfrydog |
@@ -529,7 +529,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tyssul | 4:17270 | 424 | page | tysul |
 | Ufelwy | 4:17321 | 2586 | batch 2 | ufelwy |
 | Ursula And The Eleven Thousand Virgins | 4:17657 | 16069 | batch 1 | ursula |
-| Ust | 4:19638 | 206 | to write | ust |
+| Ust | 4:19638 | 206 | add to cynddylig | ust |
 | Usyllt | 4:19677 | 468 | batch 7 | usyllt |
 | Winwaloe | 4:19961 | 4174 | page | gwenole |
 | Ynyr Gwent | 4:20543 | 1376 | batch 3 | ynyr-gwent |
