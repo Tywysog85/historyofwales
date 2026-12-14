@@ -130,6 +130,46 @@ def _link_list(items):
     return '<ul class="ev-rel">' + "".join(f'<li><a href="{h}">{g["see_pic"]([h])}<b>{bi(en, cy)}</b>{f"<small>{bi(sen, scy)}</small>" if sen else ""}</a></li>' for h, en, cy, sen, scy in items) + "</ul>"
 
 
+def _md(ev):
+    """'MM-DD' when the event's day is known (as date_label shows it), else None."""
+    return ev[4] if ev[4] and ev[1] and not ev[2] else None
+
+
+def _step_order():
+    """D.EVENTS in the order the Earlier and Later links step through them: the timeline's order, except that within one
+    year the events whose day is known are put in date order, in the places those dated events hold (undated ones stay put).
+    Evening audit, 14 Dec 2026: 24 links on 22 pages pointed the wrong way (Cardiff's first dock, 1839; Mametz Wood and Lloyd
+    George, 1916; Epynt, 1940; Gwynfor Evans and Aberfan, 1966; Abergele and Caernarfon, 1969)."""
+    order, n = list(range(len(D.EVENTS))), len(D.EVENTS)
+    a = 0
+    while a < n:
+        b = a
+        while b < n and D.EVENTS[b][1] == D.EVENTS[a][1]:
+            b += 1
+        dated = [j for j in range(a, b) if _md(D.EVENTS[j])]
+        for slot, j in zip(dated, sorted(dated, key=lambda j: (_md(D.EVENTS[j]), j))):
+            order[slot] = j
+        a = b
+    return order
+
+
+STEP_ORDER = _step_order()
+STEP_POS = {j: k for k, j in enumerate(STEP_ORDER)}
+
+
+def check_steps():
+    """Build check (evening audit, 14 Dec 2026, I2): an Earlier link never points forward in time and a Later link never
+    back, counting the day when both events have one. Returns the problems found."""
+    out = []
+    for k in range(1, len(STEP_ORDER)):
+        p, c = D.EVENTS[STEP_ORDER[k - 1]], D.EVENTS[STEP_ORDER[k]]
+        if not (isinstance(p[1], int) and isinstance(c[1], int)):
+            continue
+        if p[1] > c[1] or (p[1] == c[1] and _md(p) and _md(c) and _md(p) > _md(c)):
+            out.append(f"{p[5]} ({p[1]} {_md(p) or ''}) comes before {c[5]} ({c[1]} {_md(c) or ''})")
+    return out
+
+
 def _steps(prev_e, next_e):
     """The bar at the top of an event page: the event before and the event after, with their dates."""
     def one(ev, cls, en, cy):
@@ -162,7 +202,9 @@ def event_page(i, ev):
         meta.append(EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev)))
     top = '<div class="person-meta">' + "".join(meta) + "</div>"
     # step through time: the event just before and just after, at the top of the page (Ifan, 17 Nov 2026: navigation idea 2)
-    prev_e, next_e = (D.EVENTS[i - 1] if i > 0 else None), (D.EVENTS[i + 1] if i + 1 < len(D.EVENTS) else None)
+    # in date order to the day within a year (evening audit, 14 Dec 2026: Cardiff's first dock pointed back to November 1839)
+    k = STEP_POS[i]
+    prev_e, next_e = (D.EVENTS[STEP_ORDER[k - 1]] if k > 0 else None), (D.EVENTS[STEP_ORDER[k + 1]] if k + 1 < len(STEP_ORDER) else None)
     top = _steps(prev_e, next_e) + top
 
     # a picture: the place's photo, else the first person's

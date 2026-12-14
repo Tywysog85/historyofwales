@@ -7796,6 +7796,9 @@ def main():
     pages.update(SCH.pages())  # school trails and quizzes (src/schooltrails.py)
     pages.update(TPK.pages())  # teacher packs, one for each age (src/teachpacks.py)
     pages.update(EP.pages())  # a page for every event on the timeline (src/eventpages.py)
+    _steps_bad = EP.check_steps()   # Earlier/Later links in date order (evening audit, 14 Dec 2026, I2)
+    if _steps_bad:
+        raise SystemExit("Event Earlier/Later links out of date order:\n  " + "\n  ".join(_steps_bad[:20]))
     pages.update(TOWNP.pages(pages.keys()))  # a history page for every town and village (src/townpages.py)
     pages.update(RP.pages(pages.keys()))
     for _en, (_pg, _era, _pic) in RP.SECTION_PAGES.items():   # the section pages take the picture of their main page
