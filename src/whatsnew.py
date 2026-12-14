@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "What If Wales Had Kept Its Wealth?", "Beth petai Cymru wedi cadw ei chyfoeth?",
+     "A new long read: would Wales have been the richest country in the world if it had kept the wealth of its coal, iron, copper, tinplate and slate? The figures of 1913, where the money went, and Norway, the country of the same size that kept its oil.",
+     "Erthygl newydd: ai Cymru fyddai gwlad gyfoethocaf y byd petai wedi cadw cyfoeth ei glo, ei haearn, ei chopr, ei thunplat a’i llechi? Ffigurau 1913, i ble’r aeth yr arian, a Norwy, y wlad o’r un maint a gadwodd ei holew.",
+     "story-what-if-wales-kept-its-wealth.html"),
     ("2026-12-14", "Four New Lives and Three Roman Forts", "Pedwar Bywyd Newydd a Thair Caer Rufeinig",
      "Thomas Jones CH, founder of Coleg Harlech; Sir Thomas Parry, scholar of Dafydd ap Gwilym; R. T. Jenkins, editor of the Dictionary of Welsh Biography; and Sir Percy Thomas, architect of the Temple of Peace, with the Roman forts of Canovium, Nidum and Caersws and the tribes of Wales they were built to hold.",
      "Thomas Jones CH, sylfaenydd Coleg Harlech; Syr Thomas Parry, ysgolhaig Dafydd ap Gwilym; R. T. Jenkins, golygydd y Bywgraffiadur Cymreig; a Syr Percy Thomas, pensaer y Deml Heddwch, gyda chaerau Rhufeinig Canovium, Nidum a Chaersŵs a llwythau Cymru yr adeiladwyd hwy i’w dal.",

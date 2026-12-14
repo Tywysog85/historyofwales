@@ -237,17 +237,21 @@ def retidy_descs(page, limit=160):
 LICENSE = "https://creativecommons.org/licenses/by-nc/4.0/"
 
 
+# The site's own Wikidata item, made by Ifan on 14 Dec 2026
+WIKIDATA = "https://www.wikidata.org/wiki/Q142571585"
+
+
 def website_ld(base):
     return {"@type": "WebSite", "@id": base + "#website", "name": SITE_EN, "alternateName": [SITE_CY, "historyofwales.cymru"],
             "url": base, "inLanguage": ["en-GB", "cy"],
             "description": "Welsh history from the first people to the present day, in English and Cymraeg.",
-            "publisher": {"@id": base + "#org"}, "license": LICENSE}
+            "publisher": {"@id": base + "#org"}, "license": LICENSE, "sameAs": [WIKIDATA]}
 
 
 def org_ld(base):
     return {"@type": "Organization", "@id": base + "#org", "name": SITE_EN, "alternateName": SITE_CY, "url": base,
             "logo": {"@type": "ImageObject", "url": base + "icon-512.png", "width": 512, "height": 512},
-            "sameAs": ["https://www.patreon.com/cw/historyofwales", "https://ko-fi.com/historyofwales"]}
+            "sameAs": [WIKIDATA, "https://www.patreon.com/cw/historyofwales", "https://ko-fi.com/historyofwales"]}
 
 
 def home_ld(base):

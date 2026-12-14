@@ -139,7 +139,8 @@ STORIES = [
  _HY.STORY,
 
  dict(id="coal", era="industrial", art="pit", mins=12,
-  links=[("story-aberfan.html", "Aberfan, 21 October 1966: the village that never forgot its children", "Aberfan, 21 Hydref 1966: y pentref nad anghofiodd ei blant")],
+  links=[("story-aberfan.html", "Aberfan, 21 October 1966: the village that never forgot its children", "Aberfan, 21 Hydref 1966: y pentref nad anghofiodd ei blant"),
+         ("story-what-if-wales-kept-its-wealth.html", "What If Wales Had Kept Its Wealth?", "Beth petai Cymru wedi cadw ei chyfoeth?")],
   en="Coal: the fuel of an empire, and its price", cy="Glo: tanwydd ymerodraeth, a’i bris",
   sumEn="In 1913 the valleys of south Wales powered navies and railways across the world. A century later the last deep-shaft pit in the valleys had closed. This is what coal built, and what it cost.",
   sumCy="Yn 1913 roedd cymoedd y de’n gyrru llyngesau a rheilffyrdd ledled y byd. Ganrif yn ddiweddarach roedd y pwll siafft dwfn olaf yn y cymoedd wedi cau. Dyma’r hyn a adeiladodd glo, a’r hyn a gostiodd.",
