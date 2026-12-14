@@ -23,7 +23,7 @@ Done: Gildas and Nennius (Giles 1848), Bede (Giles 1847), Richard of Cirencester
 
 ## Later (in batches, paced to usage)
 - Tenth site check (27 Nov), still to do: the timeline's ~1 s of start-up script at phone speed; garbled scan words left in old Library texts that need a clean copy of the book (about 150 each in Campeu Charlymaen and Purdan Padric, Seren Foreu ~80, Meddygon ~60, Myvyrian ~140, Iolo Poems 1794 ~100, Cyfraith Hywel "P[...]" marks; 495 mended 28 Nov, worst pages proofread 1 Dec, re-read tool `tools/library/reocr_garbles.py`); those pages carry the "uncorrected scan" note.
-- Eighth site check (26 Nov), still to do: picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; re-record the 18 long reads whose audio no longer matches (EN+CY, only when Ifan says); a phone and browser test of citation pop-ups, tables, sticky bar, audio mini-player.
+- Eighth site check (26 Nov), still to do: picture credits (~940 KB) and What's New (~590 KB) lighter, in parts; search index (~2 MB) smaller first load; search "Show more" past 40 results; save an unfinished weekly quiz and offer to resume; daily/weekly games notice the new day in a tab left open; a phone and browser test of citation pop-ups, tables, sticky bar.
 
 Pages:
 - The pages from Ifan's stats to 10 minutes (English and Welsh): Joseph of Arimathea (title "c. AD 63"), Printing comes to Wales, Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton-on-Dee, Book of Aneirin, Black Death, Rising of Rhys ap Maredudd, Welsh for every child, Strata Florida, Council at Aberdyfi, Phil Bennett, Waldo Williams, Owain Gwynedd, Gododdin, Tonypandy, Coins, Coal, Gwenffrewi.
@@ -56,8 +56,7 @@ Checks and tidying:
 
 ## Last
 
-- Audio is off from 14 Dec (Ifan 10 Dec; files kept, one build switch). If it comes back: only the most visited pages, when Ifan says go (budget £15 to £20 a month, cost first).
-- Then visit audio guides, days out, Ask a historian, and zoomable maps.
+- Then days out, Ask a historian, and zoomable maps.
 - The ~600 new pages that can't reach 10 minutes.
 
 ## Waiting on Ifan
