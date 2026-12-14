@@ -82,6 +82,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## New skills
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
+- **Skene text + maryjones.us (14 Dec):** Skene's Four Ancient Books greps well from archive.org/download/fourancientbooks0{1,2}skenuoft/fourancientbooks0{1,2}skenuoft_djvu.txt; maryjones.us pages are Latin-1 (pipe through `iconv -f latin1 -t utf-8`).
 
 **Added 14 Dec, evening (full text archive lines 3535–3537)**
 - **Lloyd's volumes:** archive.org `historyofwalesfr01lloyuoft` = vol. I 1911, `...fr02...` = vol. II 2nd ed. 1912 (cite 1912); `tr -s ' '` before grep. One cite = one URL.
