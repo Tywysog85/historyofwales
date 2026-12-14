@@ -1550,3 +1550,16 @@ D35 = {"person-arthur-prince-of-wales.html": "Arthur Tudor (1486–1502), eldest
        "town-caerphilly.html": "Caerphilly Castle, begun by Gilbert de Clare in 1268 against Llywelyn ap Gruffudd, is the largest castle in Wales. The town’s story and what Caerffili means.",
        "person-llywelyn-fawr.html": "Llywelyn ab Iorwerth, Llywelyn the Great (c. 1173–1240): prince of Gwynedd who ruled most of Wales for forty years and married Joan, daughter of King John."}
 T.update(T35); D.update(D35)
+
+# 14 Dec afternoon (searched pages batch 2, "FIRST: 14 Dec day check" in /mnt/project-files/searched-pages/queue.md)
+T36S = {"town-aberdaron.html": "Aberdaron: The Pilgrims’ Village at the End of Llŷn",
+        "person-idloes.html": "Saint Idloes: Patron Saint of Llanidloes on the Severn",
+        "kings-powys.html": "Kings and Princes of Powys: The Royal Line of Mid Wales",
+        "town-haverfordwest.html": "Haverfordwest (Hwlffordd): Pembrokeshire’s County Town",
+        "place-gwal-y-filiast-llanglydwen.html": "Gwal y Filiast, Llanglydwen: Neolithic Tomb in the Taf Valley",
+        "place-twlc-y-filiast-llangynog.html": "Twlc y Filiast, Llangynog: Neolithic Tomb near Carmarthen",
+        "place-cefnamwlch-coetan-arthur.html": "Coetan Arthur, Cefnamwlch: Neolithic Burial Chamber on Llŷn",
+        "place-coetan-arthur-st-davids-head.html": "Coetan Arthur, St Davids Head: Neolithic Burial Chamber",
+        "place-kings-quoit-manorbier.html": "King’s Quoit, Manorbier: Neolithic Burial Chamber by the Sea"}
+assert all(len(v) <= 65 for v in T36S.values()), [v for v in T36S.values() if len(v) > 65]
+T.update(T36S)
