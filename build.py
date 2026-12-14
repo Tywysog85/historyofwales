@@ -7436,7 +7436,7 @@ def missing_pictures(files, served):
                     if not u or re.match(r"^[a-z][a-z0-9+.-]*:|^//", u, re.I):
                         continue
                     u = re.sub(r"^(\.\./)+", "", u.lstrip("/"))
-                    if u in served or (u.startswith("cards/") and not CARDS_ON):
+                    if u in served or (u.startswith(("cards/", "share/today-")) and not CARDS_ON):
                         continue
                     lost.setdefault(u, name)
     return lost
