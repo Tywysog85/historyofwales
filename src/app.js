@@ -1006,6 +1006,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
   function selectPlace(id) {
     if (!PLACE[id]) return;
+    /* the address always names the place on show, so the EN / CY switch (which carries the #lle- part across) opens the
+       same place: a pin chosen by mouse, touch or keyboard used to leave the old address (evening audit, 14 Dec 2026) */
+    if (sel !== id && HAS_MAP && history.replaceState && location.hash !== "#lle-" + id && (!location.hash || /^#lle-/.test(location.hash))) {
+      try { history.replaceState(history.state, "", location.pathname + location.search + "#lle-" + id); } catch (e) {}
+    }
     sel = id; var p = PLACE[id], E = ERA[p.era];
     var eraReset = mapEra !== "all" && p.era !== mapEra; if (eraReset) mapEra = "all";
     renderPins();

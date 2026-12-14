@@ -47,8 +47,8 @@ ADD["event:The Ryder Cup in Wales"] = dict(
         "Dai Rees. He was born on 31 March 1913 at Font-y-gary near Barry, the son of the professional at the Leys Golf "
         "Club, and he began to play at the age of five. In 1925 the family moved to Aberdare, where his father took "
         "charge of the club at Abernant, and there in 1929 the young Dai began as his father’s deputy.[[cite:pm-drees-dwb]]",
-        "Dai Rees played in ten Ryder Cups from 1937 and captained the British team five times, in 1955, 1957, 1959, "
-        "1961 and 1967. The height of his career came at Lindrick in Yorkshire in 1957, when his side beat the United "
+        "Dai Rees played in nine Ryder Cups from 1937 to 1961. He captained the team five times, in 1955, 1957, 1959, "
+        "1961 and 1967, the last as non-playing captain. The height of his career came at Lindrick in Yorkshire in 1957, when his side beat the United "
         "States by 7½ points to 4½. It was the only time that Britain and Ireland beat the Americans between 1933 and "
         "1985, and that year he was voted BBC Sports Personality of the Year. In 1958 he was made a CBE, a rare honour "
         "for a sportsman then, and all his life he was proud of his Welsh roots.[[cite:pm-drees-dwb,g55-wo-drees]]",
@@ -90,8 +90,8 @@ ADD["event:The Ryder Cup in Wales"] = dict(
         "Fe’i ganed ar 31 Mawrth 1913 yn Ffont-y-gari ger y Barri, yn fab i broffesiynolwr Clwb Golff y Leys, a dechreuodd "
         "chwarae yn bump oed. Yn 1925 symudodd y teulu i Aberdâr, lle cafodd ei dad ofal y clwb yn Abernant, ac yno yn "
         "1929 y dechreuodd y Dai ifanc fel dirprwy i’w dad.[[cite:pm-drees-dwb]]",
-        "Chwaraeodd Dai Rees mewn deg Cwpan Ryder o 1937 ymlaen, a bu’n gapten tîm Prydain bum gwaith, yn 1955, 1957, "
-        "1959, 1961 a 1967. Daeth uchafbwynt ei yrfa yn Lindrick yn Swydd Efrog yn 1957, pan gurodd ei dîm yr Unol "
+        "Chwaraeodd Dai Rees mewn naw Cwpan Ryder rhwng 1937 ac 1961. Bu’n gapten bum gwaith, yn 1955, 1957, "
+        "1959, 1961 a 1967, y tro olaf pan oedd yn gapten heb chwarae. Daeth uchafbwynt ei yrfa yn Lindrick yn Swydd Efrog yn 1957, pan gurodd ei dîm yr Unol "
         "Daleithiau o 7½ pwynt i 4½. Dyna’r unig dro i Brydain ac Iwerddon guro’r Americanwyr rhwng 1933 a 1985, a’r "
         "flwyddyn honno fe’i dewiswyd yn Bersonoliaeth Chwaraeon y Flwyddyn y BBC. Yn 1958 fe’i gwnaed yn CBE, anrhydedd "
         "brin i chwaraewr bryd hynny, a thrwy gydol ei oes yr oedd yn falch o’i wreiddiau Cymreig.[[cite:pm-drees-dwb,g55-wo-drees]]",

@@ -23,7 +23,7 @@ CITES["pm-mlg-cy"] = src("Wicipedia", "Wicipedia", "Megan Lloyd George", "Welsh 
 
 LONG["megan-lloyd-george"] = dict(
     en=[
-        "Megan Lloyd George, Lady Megan, was the first woman ever elected to Parliament from Wales. Daughter of the great Prime Minister, she sat in the Commons for thirty years, first for Anglesey and then for Carmarthen, and she led the national petition of 1956, signed by a quarter of a million people, for a Parliament for Wales.[[cite:pm-mlg-dwb,g54-jlh-breach,g17-hop-megan]]",
+        "Megan Lloyd George, Lady Megan, was the first woman ever elected to Parliament from Wales. Daughter of the great Prime Minister, she sat in the Commons for thirty years, first for Anglesey and then for Carmarthen, and she led the national petition of 1956, signed by nearly a quarter of a million people (240,652), for a Parliament for Wales.[[cite:pm-mlg-dwb,g54-jlh-breach,g17-hop-megan]]",
         "|| Born | 22 April 1902, Cricieth",
         "|| Father | David Lloyd George, Prime Minister",
         "|| MP for Anglesey | 1929 to 1951",
@@ -42,7 +42,7 @@ LONG["megan-lloyd-george"] = dict(
         "## The petition",
         "On 1 July 1955, at a conference at Llandrindod called to launch a national petition for a Parliament for Wales, she spoke for the cause, and she described herself and her fellow campaigners, T. I. Ellis and Ifan ab Owen Edwards, like this:[[cite:pm-mlg-dwb]]",
         "> Old oaktrees which had their roots deep in the soil of Wales | Megan Lloyd George, Llandrindod, 1955",
-        "She became president of the petition committee and spoke at meetings all over Wales, doing much to win people round to the idea. In April 1956 she was one of those who carried the petition, with a quarter of a million names, to the government. It was her greatest contribution to the politics of Wales.[[cite:pm-mlg-dwb]]",
+        "She became president of the petition committee and spoke at meetings all over Wales, doing much to win people round to the idea. In April 1956 she was one of those who carried the petition, with nearly a quarter of a million names (240,652), to the government. It was her greatest contribution to the politics of Wales.[[cite:pm-mlg-dwb]]",
         "## Carmarthen",
         "In 1955 she joined the Labour Party, and in 1957 the people of Carmarthen elected her as their MP. She served them actively and conscientiously until her death.[[cite:pm-mlg-dwb,g54-jlh-breach,g17-hop-megan]]",
         "## Cricieth",
@@ -51,7 +51,7 @@ LONG["megan-lloyd-george"] = dict(
         "Lady Megan was made a Companion of Honour, and she died on 14 May 1966. An immense crowd came to her funeral, a sign of the love and respect she had won, and she was laid to rest in the family vault at Cricieth. In 2016 she was named one of the fifty greatest Welsh men and women of all time, and in 2019 a purple plaque was put up in her honour at Cricieth.[[cite:pm-mlg-dwb,g54-walesonline-50,g54-purpleplaques]]",
     ],
     cy=[
-        "Megan Lloyd George, y Fonesig Megan, oedd y fenyw gyntaf erioed i’w hethol i’r Senedd o Gymru. Yn ferch i’r Prif Weinidog mawr, eisteddodd yn Nhŷ’r Cyffredin am ddeng mlynedd ar hugain, yn gyntaf dros Fôn ac yna dros Gaerfyrddin, ac arweiniodd ddeiseb genedlaethol 1956, gyda chwarter miliwn o enwau, am Senedd i Gymru.[[cite:pm-mlg-dwb,g54-jlh-breach,g17-hop-megan]]",
+        "Megan Lloyd George, y Fonesig Megan, oedd y fenyw gyntaf erioed i’w hethol i’r Senedd o Gymru. Yn ferch i’r Prif Weinidog mawr, eisteddodd yn Nhŷ’r Cyffredin am ddeng mlynedd ar hugain, yn gyntaf dros Fôn ac yna dros Gaerfyrddin, ac arweiniodd ddeiseb genedlaethol 1956, gyda bron i chwarter miliwn o enwau (240,652), am Senedd i Gymru.[[cite:pm-mlg-dwb,g54-jlh-breach,g17-hop-megan]]",
         "|| Ganed | 22 Ebrill 1902, Cricieth",
         "|| Tad | David Lloyd George, Prif Weinidog",
         "|| AS Môn | 1929 hyd 1951",
@@ -70,7 +70,7 @@ LONG["megan-lloyd-george"] = dict(
         "## Y ddeiseb",
         "Ar 1 Gorffennaf 1955, mewn cynhadledd yn Llandrindod a alwyd i lansio deiseb genedlaethol am Senedd i Gymru, siaradodd dros yr achos, a disgrifiodd ei hun a’i chyd-ymgyrchwyr, T. I. Ellis ac Ifan ab Owen Edwards, fel hyn:[[cite:pm-mlg-dwb]]",
         "> Hen dderw â’u gwreiddiau’n ddwfn ym mhridd Cymru | Megan Lloyd George, Llandrindod, 1955",
-        "Daeth yn llywydd pwyllgor y ddeiseb a siaradodd mewn cyfarfodydd ledled Cymru, gan wneud llawer i ennill pobl at y syniad. Yn Ebrill 1956 roedd yn un o’r rhai a gludodd y ddeiseb, gyda chwarter miliwn o enwau, i’r llywodraeth. Dyma ei chyfraniad mwyaf i wleidyddiaeth Cymru.[[cite:pm-mlg-dwb]]",
+        "Daeth yn llywydd pwyllgor y ddeiseb a siaradodd mewn cyfarfodydd ledled Cymru, gan wneud llawer i ennill pobl at y syniad. Yn Ebrill 1956 roedd yn un o’r rhai a gludodd y ddeiseb, gyda bron i chwarter miliwn o enwau (240,652), i’r llywodraeth. Dyma ei chyfraniad mwyaf i wleidyddiaeth Cymru.[[cite:pm-mlg-dwb]]",
         "## Caerfyrddin",
         "Yn 1955 ymunodd â’r Blaid Lafur, ac yn 1957 etholodd pobl Caerfyrddin hi’n AS iddynt. Gwasanaethodd hwy’n weithgar ac yn gydwybodol hyd ei marw.[[cite:pm-mlg-dwb,g54-jlh-breach,g17-hop-megan]]",
         "## Cricieth",
