@@ -2784,7 +2784,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
     "2026-12-14|place-cantref-llyn.html": ['places/cantref-aberffraw', 'places/cantref-cemais-mon', 'places/cantref-rhosyr', 'places/cantref-llyn', 'places/cantref-arllechwedd', 'places/cantref-dunoding'],
-    "2026-12-14|cantrefi.html": ['cantrefi', 'places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],
+    "2026-12-14|cantrefi.html": ['places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],
     "place-llangibby-castle.html": ['places/llangibby-castle', 'places/llys-gwenllian', 'places/nantcribba-castle'],
     "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
