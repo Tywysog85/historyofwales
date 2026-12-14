@@ -1501,6 +1501,9 @@ EXTRA["W. Llewelyn Williams (5254833).jpg"] = ("Henry Alfred Chapman, 1912; Nati
     "W. Llewelyn Williams, photographed in 1912", "W. Llewelyn Williams, tynnwyd yn 1912")
 EXTRA["Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg"] = ("Theophilus Evans; Internet Archive", "Public domain", _PD,
     "Drych y Prif Oesoedd, in which Theophilus Evans traced the Cymry to Gomer son of Japheth", "Drych y Prif Oesoedd, lle olrheiniodd Theophilus Evans y Cymry i Gomer fab Jaffeth")
+EXTRA["Neale(1827) p4.068 - Kentchurch Park, Herefordshire.jpg"] = ("John Preston Neale (British Library)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Kentchurch, home of the Scudamores, in J. P. Neale’s Views of the Seats of Noblemen and Gentlemen (1820s)",
+    "Llan-gain, cartref y Scudamores, yn Views of the Seats of Noblemen and Gentlemen gan J. P. Neale (1820au)")
 
 # Sutton Hoo long read (src/lr_sutton_hoo.py, 14 December 2026)
 EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
