@@ -327,3 +327,10 @@ html:not(.js) [data-search] { display: none !important }
    of people cards far below, and remembers each one's real height once it has been seen. Not on the timeline:
    its links to one event (timeline#ev-343) must land exactly (tools/key_pages_test.js). */
 #people-grid > .plaque { content-visibility: auto; contain-intrinsic-size: auto 220px }
+/* Search box always in view on PC (Ifan, 14 Dec 2026, site review): the header Search button becomes a wide box; phones keep the bottom-bar Search */
+.search-btn .sb-ph{display:none}
+@media (min-width:1000px) and (hover:hover){
+  .nav .wrap .search-btn{flex:0 1 19rem;min-width:11rem;width:auto;height:2.4rem;justify-content:flex-start;gap:.55rem;padding:0 .9rem;border-radius:8px;margin-left:auto}
+  .nav .wrap .search-btn .sb-l{display:none}
+  .nav .wrap .search-btn .sb-ph{display:inline;flex:1 1 0;min-width:0;text-align:left;font-size:.86rem;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
