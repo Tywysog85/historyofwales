@@ -652,3 +652,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 12 December 2026, evening (word for word; short forms in SKILLS.md)**
 
 - Bulk review fixes, searched-question long read, Plan a Day Out closed/appt/winter/duplicates and tour/exterior/focus, skills check, Guto'r Glyn by agreement, books box line, "I stood" lines, install box on every PC browser: lines 3485–3493
+
+**New skills as of 14 December 2026, evening (word for word; short forms in SKILLS.md)**
+
+- Audit fixes (share squares, descs 160, SVG links, WINTER_SHUT), Wikidata item, shown-but-not-clicked titles, live read time, daily batch overlap, home.css, 3D swap Welsh notes, discoveries sources, heralds' pedigrees, hillforts in parallel, monuments pages, cantref pages, Library chapters as text, bad OCR via IIIF, Menu heading rename, Cadw blocked, abbey pages, Welsh Newspapers years, Listen audio removed, growing a long read in place, Five savings (copy), mentions COMMON/GENERIC, Faded Page and Gutenberg books, what-if figures (Maddison), Hansard coal, new topic long reads, checks back on GitHub, museum objects, site review fixes, blocked sources, PC search box, searched pages night run, new place id: lines 3498–3532

@@ -19,8 +19,8 @@ AB = "translated by John Williams ab Ithel"
 AB_CY = "Llyfr Coch Hergest"
 
 _LL_URL = "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
-_LL_BY = ("John Edward Lloyd (London: Longmans, Green, 1911); Internet Archive",
-          "John Edward Lloyd (Llundain: Longmans, Green, 1911); Internet Archive")
+_LL_BY = ("John Edward Lloyd (second edition, London: Longmans, Green, 1912); Internet Archive",
+          "John Edward Lloyd (ail argraffiad, Llundain: Longmans, Green, 1912); Internet Archive")
 _LL_T = "A History of Wales from the Earliest Times to the Edwardian Conquest, vol. II"
 _MO_URL = "https://archive.org/stream/welshwarsofedwar00morr/welshwarsofedwar00morr_djvu.txt"
 _MO_BY = ("John E. Morris (Oxford: Clarendon Press, 1901); Internet Archive",
