@@ -628,42 +628,6 @@ ADD["battle:gwerthrynion1202"] = dict(
     ],
 )
 
-ADD["place:cymer"] = dict(
-    en=[
-        "## Across the River from the Abbey",
-        "The monks’ world did not end at the abbey walls. Across the Mawddach, nearly opposite the ruins, stands the church of Llanelltyd, and in 1849 its parish had 504 people. It stretched for nearly five miles from the church, with fine meadow and arable land, and an Act of 1809 had enclosed 4,164 acres of its common.[[cite:f11b-lewis-llanelltyd]]",
-        "The river was a road as well as a boundary. Vessels of up to twenty tons could come up the Mawddach as far as Maesygarnedd, a quarter of a mile from the village, and three and a half miles away, near the road to Trawsfynydd, the falls of Rhaeadr Ddu drew travellers into the hills.[[cite:f11b-lewis-llanelltyd]]",
-        "Old families had their houses here. Dôl-uwch-Eogrŷd was built by one of the Nanney family of Nannau, and when it was rebuilt a stone from the old house was set in its new front, carved with the words ‘Non Domus Dominum, sed Dominus Domum’: not the house the master, but the master the house.[[cite:f11b-lewis-llanelltyd]]",
-        "## The Library of Hengwrt",
-        "Among the houses of the parish Lewis named Hengwrt first, and Hengwrt holds one of the proudest stories in the history of Welsh learning.[[cite:f11b-lewis-llanelltyd]] Robert Vaughan, born at Gwengraig near Dolgellau about 1592, was the grandson of Edward Owen of Hengwrt, and he made his home there.[[cite:f11b-dwb-rvaughan]]",
-        "At Hengwrt he gathered the finest collection of Welsh manuscripts ever brought together by one person. He wrote to the scholars of his age, from Dr John Davies of Mallwyd to John Selden and Archbishop James Ussher, and in 1658 the manuscripts of John Jones of Gellilyfdy came into his hands. The poets Rhys and Siôn Cain, whom he owned as his teachers in the lore of pedigrees, were among his friends, and the catalogue he made of his own library still survives in the National Library as NLW MS 9095B.[[cite:f11b-dwb-rvaughan]]",
-        "He copied old texts, studied the early history of Wales and turned Brut y Tywysogion, the Chronicle of the Princes, into English. In 1662 he published at Oxford a small book, British Antiquities Revived, with a tract on the Five Royal Tribes of Wales.[[cite:f11b-dwb-rvaughan]]",
-        "## The Books of Hengwrt",
-        "The treasures of Hengwrt are the oldest books of the Cymry. The Black Book of Carmarthen, written by one scribe before and about 1250, lay at Hengwrt before it passed to Peniarth, and in 1904 Sir John Williams bought it for £5,500.[[cite:nlw-black]] The Book of Taliesin, copied by a single scribe in the first half of the fourteenth century, was at Hengwrt by 1655.[[cite:nlw-taliesin]]",
-        "The White Book of Rhydderch, written in the middle of the fourteenth century by five scribes, probably at Strata Florida, came to Hengwrt by way of John Jones of Gellilyfdy.[[cite:nlw-white]] The Book of Aneirin, which holds Y Gododdin, was there too.[[cite:nlw-aneirin]] So was a copy of the History of Gruffudd ap Cynan written in the second half of the thirteenth century, once Hengwrt MS 406 and now Peniarth MS 17.[[cite:nlw-pen17]]",
-        "## From Hengwrt to Aberystwyth",
-        "The library stayed at Hengwrt, in the abbey’s own parish, until 1859, when it passed by will to W. W. E. Wynne of Peniarth. In 1905 Sir John Williams bought the Hengwrt-Peniarth library for Aberystwyth, and that purchase helped to decide that the National Library of Wales would be built there.[[cite:f11b-dwb-rvaughan]]",
-        "Vaughan’s son Howell lived at Vanner, a house that carries the old name of the abbey itself, Mynachlog Faner, and was sheriff of Meirionnydd in 1671.[[cite:f11b-dwb-rvaughan]]",
-        "So the valley where the monks of Cymer prayed, farmed their granges and hid their silver became, four centuries after them, the home of the greatest library of Welsh manuscripts, the treasure that now lies in the National Library of Wales.[[cite:f11b-dwb-rvaughan]]",
-    ],
-    cy=[
-        "## Dros yr afon o’r abaty",
-        "Nid oedd byd y mynachod yn gorffen wrth furiau’r abaty. Dros y Fawddach, bron gyferbyn â’r adfeilion, saif eglwys Llanelltyd, ac yn 1849 roedd 504 o bobl yn y plwyf. Ymestynnai bron bum milltir o’r eglwys, gyda thir gwair a thir âr da, ac roedd Deddf 1809 wedi cau 4,164 erw o’i dir comin.[[cite:f11b-lewis-llanelltyd]]",
-        "Roedd yr afon yn ffordd yn ogystal â ffin. Gallai llongau hyd at ugain tunnell ddod i fyny’r Fawddach cyn belled â Maesygarnedd, chwarter milltir o’r pentref, a thair milltir a hanner i ffwrdd, ger y ffordd i Drawsfynydd, denai Rhaeadr Ddu deithwyr i’r bryniau.[[cite:f11b-lewis-llanelltyd]]",
-        "Roedd gan hen deuluoedd eu tai yma. Codwyd Dôl-uwch-Eogrŷd gan un o deulu Nanney o Nannau, a phan ailgodwyd ef gosodwyd carreg o’r hen dŷ yn ei ffrynt newydd, wedi’i cherfio â’r geiriau ‘Non Domus Dominum, sed Dominus Domum’: nid y tŷ sy’n gwneud y meistr, ond y meistr y tŷ.[[cite:f11b-lewis-llanelltyd]]",
-        "## Llyfrgell Hengwrt",
-        "Ymhlith tai’r plwyf Hengwrt a enwodd Lewis gyntaf, ac yn Hengwrt mae un o’r hanesion balchaf yn hanes dysg Cymru.[[cite:f11b-lewis-llanelltyd]] Roedd Robert Vaughan, a aned yng Ngwengraig ger Dolgellau tua 1592, yn ŵyr i Edward Owen o Hengwrt, a gwnaeth ei gartref yno.[[cite:f11b-dwb-rvaughan]]",
-        "Yn Hengwrt casglodd y casgliad gorau o lawysgrifau Cymraeg a ddygwyd ynghyd erioed gan un person. Gohebai ag ysgolheigion ei oes, o Dr John Davies o Fallwyd hyd John Selden a’r Archesgob James Ussher, ac yn 1658 daeth llawysgrifau John Jones o Gellilyfdy i’w ddwylo. Roedd y beirdd Rhys a Siôn Cain, a gydnabu’n athrawon iddo yn nysg yr achau, ymhlith ei gyfeillion, ac mae’r catalog a wnaeth o’i lyfrgell ei hun wedi goroesi yn y Llyfrgell Genedlaethol fel LlGC 9095B.[[cite:f11b-dwb-rvaughan]]",
-        "Copïodd hen destunau, astudiodd hanes cynnar Cymru a throi Brut y Tywysogion i’r Saesneg. Yn 1662 cyhoeddodd yn Rhydychen lyfr bach, British Antiquities Revived, gyda thraethawd ar Bum Llwyth Brenhinol Cymru.[[cite:f11b-dwb-rvaughan]]",
-        "## Llyfrau Hengwrt",
-        "Trysorau Hengwrt yw llyfrau hynaf y Cymry. Bu Llyfr Du Caerfyrddin, a ysgrifennwyd gan un ysgrifydd cyn tua 1250 ac oddeutu hynny, yn Hengwrt cyn iddo fynd i Beniarth, ac yn 1904 prynodd Syr John Williams ef am £5,500.[[cite:nlw-black]] Roedd Llyfr Taliesin, a gopïwyd gan un ysgrifydd yn hanner cyntaf y bedwaredd ganrif ar ddeg, yn Hengwrt erbyn 1655.[[cite:nlw-taliesin]]",
-        "Daeth Llyfr Gwyn Rhydderch, a ysgrifennwyd yng nghanol y bedwaredd ganrif ar ddeg gan bum ysgrifydd, yn Ystrad Fflur fwy na thebyg, i Hengwrt drwy John Jones o Gellilyfdy.[[cite:nlw-white]] Roedd Llyfr Aneirin, sy’n cynnwys Y Gododdin, yno hefyd.[[cite:nlw-aneirin]] Felly hefyd gopi o Hanes Gruffudd ap Cynan a ysgrifennwyd yn ail hanner y drydedd ganrif ar ddeg, Llawysgrif Hengwrt 406 gynt a Llawysgrif Peniarth 17 heddiw.[[cite:nlw-pen17]]",
-        "## O Hengwrt i Aberystwyth",
-        "Arhosodd y llyfrgell yn Hengwrt, ym mhlwyf yr abaty ei hun, hyd 1859, pan aeth drwy ewyllys i W. W. E. Wynne o Beniarth. Yn 1905 prynodd Syr John Williams lyfrgell Hengwrt-Peniarth i Aberystwyth, a helpodd y pryniant hwnnw benderfynu mai yno y codid Llyfrgell Genedlaethol Cymru.[[cite:f11b-dwb-rvaughan]]",
-        "Roedd mab Vaughan, Howell, yn byw yn y Faner, tŷ sy’n cadw hen enw’r abaty ei hun, Mynachlog Faner, ac roedd yn siryf Meirionnydd yn 1671.[[cite:f11b-dwb-rvaughan]]",
-        "Felly daeth y dyffryn lle bu mynachod Cymer yn gweddïo, yn ffermio’u maenorau ac yn cuddio’u harian, bedair canrif ar eu hôl, yn gartref i’r llyfrgell fwyaf o lawysgrifau Cymraeg, y trysor sydd heddiw yn Llyfrgell Genedlaethol Cymru.[[cite:f11b-dwb-rvaughan]]",
-    ],
-)
 
 ADD["town:town-treherbert"] = dict(
     en=[
