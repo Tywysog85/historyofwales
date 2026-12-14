@@ -33,7 +33,7 @@ _ART = [""]
 CALLINGS = [r"photograph", r"harp", r"paint|artist", r"mason|builder", r"farm", r"printer|publisher", r"poet|bard|prydydd",
             r"reverend|rev\.|minister|preacher|clergy|vicar|rector|curate|priest|bishop", r"doctor|surgeon|physician", r"engineer",
             r"miner|collier", r"drover|drovers|porthmon|porthmyn", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker",
-            r"edit|scholar|antiquar|translat|golyg|argraffiad", r"squire|constable|archer|yswain|cwnstabl|saethwr"]
+            r"edit|scholar|antiquar|translat|golyg|argraffiad", r"squire|constable|archer|yswain|cwnstabl|saethwr", r"servant|\bgwas\b"]
 BLURB = {}  # href -> the person's own short description, lower case
 LIFE = {}   # href -> (first year, last year) of a person, from the search index "y"
 
