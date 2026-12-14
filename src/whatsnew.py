@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "In the Library: Under Milk Wood and Two More Books by Dylan Thomas", "Yn y Llyfrgell: Under Milk Wood a Dau Lyfr Arall gan Dylan Thomas",
+     "Dylan Thomas’s Under Milk Wood is now in the Library in full, in two parts: one Spring day in the sea-town of Llareggub, from night to night. With it come all ten stories of Portrait of the Artist as a Young Dog (1940), his Swansea boyhood and youth, and the whole of A Child’s Christmas in Wales.",
+     "Mae Under Milk Wood gan Dylan Thomas bellach yn y Llyfrgell yn llawn, mewn dwy ran: un dydd o Wanwyn yn nhref glan môr Llareggub, o nos hyd nos. Gyda hi daw deg stori Portrait of the Artist as a Young Dog (1940), ei fachgendod a’i ieuenctid yn Abertawe, ac A Child’s Christmas in Wales yn gyfan.",
+     "library-dylan-under-milk-wood.html"),
     ("2026-12-14", "The Bryneglwys Ring Cairn and the Buried Works of Copperopolis", "Carnedd Gylch Bryneglwys a Gwaith Cudd Copperopolis",
      "A new section on Corwen’s page about the 4,000-year-old Bronze Age ring cairn that the Clwydian Range Archaeology Group found above Bryneglwys, and a new paragraph in Copperopolis on the wheel pits, furnace bases and rolling-mill trenches found at Hafod-Morfa.",
      "Adran newydd ar dudalen Corwen am y garnedd gylch 4,000 oed o’r Oes Efydd a gafodd Grŵp Archaeoleg Bryniau Clwyd uwchben Bryneglwys, a pharagraff newydd yn Copperopolis am y pyllau olwyn, seiliau’r ffwrneisi a ffosydd y felin rolio a gafwyd yn yr Hafod-Morfa.",
