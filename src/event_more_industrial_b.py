@@ -239,6 +239,7 @@ ADD["The Royal Charter storm"] = dict(en=[
     "The Maltese seaman Joseph Rogers swam ashore with a line, and the people of Moelfre formed a human chain to pull survivors from the sea.[[cite:g32-coflein-charter]] The Reverend Hughes of St Gallgo’s church at Llanallgo recorded the features and clothing of the dead so that their families could know them. A hundred and forty of them lie in the churchyard at Llanallgo, where an obelisk stands in their memory, and another memorial was set on the cliff above the wreck.[[cite:g32-coflein-charter,g41-coflein-llanallgo-memorial]] The names of the twenty-eight local men who risked their lives in the rescue are recorded in the church at Llanallgo.[[cite:g41-slq-charter]]",
     "## A hundred years on",
     "A century later, on 27 October 1959, another ship, the Hindlea, was in trouble off Moelfre in hurricane winds. This time the Moelfre lifeboat, under its coxswain Richard Evans, went alongside her ten times and saved all eight of her crew.[[cite:g25-museum-revans]]",
+    "-> story-anglesey-lifeboats-nafsiporos.html#the-second-call-to-moelfre | The Lifeboats of Anglesey and the Nafsiporos",
     "## Gold in the sand",
     "The Royal Charter was driven onto the rocks only some 50 metres from the shore.[[cite:g32-coflein-charter]] In 2012 the prospector Vincent Thurkettle found Britain’s biggest gold nugget, 97 grams, in about five metres of water some 40 metres from the wreck. He kept it secret so that he could go on searching, and it now belongs to the Crown.[[cite:g41-eadt-nugget]]",
 ], cy=[
@@ -252,6 +253,7 @@ ADD["The Royal Charter storm"] = dict(en=[
     "Nofiodd y morwr o Falta, Joseph Rogers, i’r lan gyda rhaff, a ffurfiodd pobl Moelfre gadwyn ddynol i dynnu’r goroeswyr o’r môr.[[cite:g32-coflein-charter]] Cofnododd y Parchedig Hughes o eglwys Sant Gallgo yn Llanallgo nodweddion a dillad y meirw fel y gallai eu teuluoedd eu hadnabod. Gorwedd cant a deugain ohonynt ym mynwent Llanallgo, lle saif obelisg er cof amdanynt, a gosodwyd cofeb arall ar y clogwyn uwchben y llongddrylliad.[[cite:g32-coflein-charter,g41-coflein-llanallgo-memorial]] Cofnodir enwau’r wyth ar hugain o ddynion lleol a fentrodd eu bywydau yn yr achub yn yr eglwys yn Llanallgo.[[cite:g41-slq-charter]]",
     "## Ganrif yn ddiweddarach",
     "Ganrif yn ddiweddarach, ar 27 Hydref 1959, roedd llong arall, yr Hindlea, mewn trafferth oddi ar Foelfre mewn gwyntoedd corwynt. Y tro hwn aeth bad achub Moelfre, dan ei lywiwr Richard Evans, ochr yn ochr â hi ddeg gwaith ac achub ei chriw o wyth i gyd.[[cite:g25-museum-revans]]",
+    "-> story-anglesey-lifeboats-nafsiporos.html#the-second-call-to-moelfre | Badau Achub Môn a’r Nafsiporos",
     "## Aur yn y tywod",
     "Gyrrwyd y Royal Charter ar y creigiau ddim ond rhyw 50 metr o’r lan.[[cite:g32-coflein-charter]] Yn 2012 cafodd y chwiliwr aur Vincent Thurkettle gnepyn aur mwyaf Prydain, 97 gram, mewn tua phum metr o ddŵr rhyw 40 metr o’r llongddrylliad. Cadwodd y peth yn gyfrinach er mwyn dal ati i chwilio, ac mae bellach yn eiddo i’r Goron.[[cite:g41-eadt-nugget]]",
 ])
