@@ -133,6 +133,15 @@ PAGE = {
     "story-world.html": "c:Gaiman, Chubut ca.1911.jpg",
     "churches.html": "g:place-stdavids",
     "place-mynydd-y-gaer.html": "c:Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg",  # the mountain from the north (Alan Hughes, geograph)
+    "place-breiddin.html": "c:Breidden Hill - geograph.org.uk - 676305.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-llanymynech-hill.html": "c:Llanymynech Hill - geograph.org.uk - 3296936.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-moel-y-gaer-rhosesmor.html": "c:Ramparts and Ditch, Moel y Gaer, Rhosesmor - geograph.org.uk - 7429337.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-foel-fenlli.html": "c:Moel Fenlli, yn y bore bach, yng Ngorffennaf 2024 - early morning drone image of Moel Fenlli, Clwydian Hills, in the country of Wales 22.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-pen-dinas.html": "c:Bryngaer, Pendinas - Pendinas Hillfort - geograph.org.uk - 3991280.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-garn-boduan.html": "c:The fort wall on Garn Boduan - geograph.org.uk - 5843739.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-dinas-dinlle.html": "c:Roundhouse at Dinas Dinlle hill fort - geograph.org.uk - 7728373.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-twmbarlwm.html": "c:Heading northeast towards Castle Mound on Twmbarlwm above Risca - geograph.org.uk - 7940573.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-sudbrook.html": "c:Sudbrook Camp - geograph.org.uk - 7316516.jpg",  # hillforts batch 1, 14 Dec 2026
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals, Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
@@ -591,6 +600,24 @@ PAGE.update({
 # The Bruts (src/bruts.py) and the old books of Wales, one page each (src/oldbooks.py): the picture at the top of each page.
 _CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 EXTRA.update({
+    "Breidden Hill - geograph.org.uk - 676305.jpg": ("John Horner", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The summit of Breidden Hill, crowned by the Breiddin hillfort", "Copa Bryn y Breiddin, a bryngaer y Breiddin arno"),
+    "Llanymynech Hill - geograph.org.uk - 3296936.jpg": ("Rude Health", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Llanymynech Hill on the border of Powys and Shropshire", "Bryn Llanymynech ar y ffin rhwng Powys a Swydd Amwythig"),
+    "Ramparts and Ditch, Moel y Gaer, Rhosesmor - geograph.org.uk - 7429337.jpg": ("Chris Andrews", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The rampart and ditch of Moel y Gaer hillfort, Rhosesmor", "Rhagfur a ffos bryngaer Moel y Gaer, Rhosesmor"),
+    "Moel Fenlli, yn y bore bach, yng Ngorffennaf 2024 - early morning drone image of Moel Fenlli, Clwydian Hills, in the country of Wales 22.jpg": ("Llywelyn2000", "CC BY-SA 4.0", _BYSA + "4.0",
+        "Foel Fenlli hillfort in the Clwydian Range at dawn", "Bryngaer Moel Fenlli ym Mryniau Clwyd ar doriad gwawr"),
+    "Bryngaer, Pendinas - Pendinas Hillfort - geograph.org.uk - 3991280.jpg": ("Ian Medcalf", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The ramparts of Pen Dinas hillfort above Aberystwyth", "Rhagfuriau bryngaer Pen Dinas uwchben Aberystwyth"),
+    "The fort wall on Garn Boduan - geograph.org.uk - 5843739.jpg": ("David Medcalf", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The stone wall of the hillfort on Garn Boduan", "Mur cerrig y fryngaer ar Garn Boduan"),
+    "Roundhouse at Dinas Dinlle hill fort - geograph.org.uk - 7728373.jpg": ("Eirian Evans", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The great roundhouse inside Dinas Dinlle hillfort", "Y tŷ crwn mawr y tu mewn i fryngaer Dinas Dinlle"),
+    "Heading northeast towards Castle Mound on Twmbarlwm above Risca - geograph.org.uk - 7940573.jpg": ("Colin Park", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Inside the hillfort on Twmbarlwm, looking to the castle mound", "Y tu mewn i’r fryngaer ar Dwmbarlwm, tua’r twmpath castell"),
+    "Sudbrook Camp - geograph.org.uk - 7316516.jpg": ("M J Roscoe", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The banks of Sudbrook Camp on the Severn shore", "Cloddiau Caer Sudbrook ar lan Hafren"),
     "Bracken-clad Mynydd y Gaer - geograph.org.uk - 6301009.jpg": ("Alan Hughes", "CC BY-SA 2.0", _BYSA + "2.0",
         "Mynydd y Gaer, the mountain of the fort, in the hills of Morgannwg between Bridgend and Llantrisant",
         "Mynydd y Gaer ym mryniau Morgannwg rhwng Pen-y-bont ar Ogwr a Llantrisant"),

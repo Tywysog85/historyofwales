@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Nine New Hillfort Pages", "Naw Tudalen Newydd am Fryngaerau",
+     "Nine new ten-minute reads in English and Cymraeg on the hillforts of Wales: the Breiddin, Caradog’s hill above the Severn; Llanymynech Hill and its Iron Age copper mine; Moel y Gaer, Rhosesmor, the planned hill village; Foel Fenlli, the hill of King Benlli; Pen Dinas above Aberystwyth; Garn Boduan, the dwelling of Buan; Dinas Dinlle, Lleu’s fort by the sea; Twmbarlwm above Risca; and Sudbrook Camp on the Severn shore.",
+     "Naw darlleniad deg munud newydd yn Saesneg a Chymraeg am fryngaerau Cymru: y Breiddin, bryn Caradog uwchben Hafren; Bryn Llanymynech a’i fwynglawdd copr o Oes yr Haearn; Moel y Gaer, Rhosesmor, y pentref bryn a gynlluniwyd; Moel Fenlli, bryn y Brenin Benlli; Pen Dinas uwchben Aberystwyth; Garn Boduan, trigfan Buan; Dinas Dinlle, caer Lleu ar lan y môr; Twmbarlwm uwchben Rhisga; a Chaer Sudbrook ar lan Hafren.",
+     "place-breiddin.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
@@ -2644,6 +2648,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
+    "2026-12-14|place-breiddin.html": ['places/breiddin', 'places/llanymynech-hill', 'places/moel-y-gaer-rhosesmor', 'places/foel-fenlli', 'places/pen-dinas', 'places/garn-boduan', 'places/dinas-dinlle', 'places/twmbarlwm', 'places/sudbrook'],
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
     "2026-12-08|place-dolforwyn.html": ['3d/dolforwyn', '3d/cwmhir', 'places/dolforwyn'],
     "2026-12-09|story-nansi-richards.html": ['long-reads/nansi-richards', 'library/prichard-eastern-origin', 'library/rhys-welsh-philology'],
