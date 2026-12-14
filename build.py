@@ -1576,7 +1576,9 @@ def date_cy(d):
     t = re.sub(r" and ", " a ", t)
     t = re.sub(r"\bBC\b", "CC", t)
     t = re.sub(r"\bAD ", "OC ", t)
-    return t
+    t = re.sub(r"\bwedi yr? ", "wedi’r ", t)   # "after the 6th century" -> "wedi’r 6ed ganrif"
+    import cy_dates_rule  # whole period labels: "medieval", "late 1100s", "New Stone Age to Roman" (audit 14 Dec 2026 evening, M7)
+    return cy_dates_rule.period_cy(t) or t
 
 
 def arthur_circle(slug):
@@ -2690,9 +2692,33 @@ def buyl(who, title, det=""):
             f' · <a href="{e(b[1])}" target="_blank" rel="noopener nofollow">AbeBooks</a></span>')
 
 
+# The Cymraeg side of the English notes in a work's (details): titles, publishers and names stay as written (audit 14 Dec 2026 evening, L3)
+DET_CY = [(r"\blater editions from Y Lolfa\b", "argraffiadau diweddarach gan Y Lolfa"), (r", later editions\b", ", argraffiadau diweddarach"),
+          (r"\bfirst published in Welsh as (.+?), (\d{4})", r"cyhoeddwyd gyntaf yn Gymraeg fel \1, \2"),
+          (r"\bfirst published in Welsh by (.+?), (\d{4})", r"cyhoeddwyd gyntaf yn Gymraeg gan \1, \2"),
+          (r"\bsecond and revised edition\b", "ail argraffiad diwygiedig"), (r"\brevised edition (\d{4})", r"argraffiad diwygiedig \1"),
+          (r"\bin the Library on this site\b", "yn Llyfrgell y wefan hon"), (r"\bin this site’s Library\b", "yn Llyfrgell y wefan hon"),
+          (r"\bearly ninth century\b", "dechrau’r nawfed ganrif"), (r"^ninth century\b", "y nawfed ganrif"),
+          (r"\babout AD (\d+)", r"tua \1 OC"), (r"\babout (\d+) BC\b", r"tua \1 CC"), (r"\bc\. (\d+) AD\b", r"tua \1 OC"),
+          (r"\bc\. (\d+) BC\b", r"tua \1 CC"), (r"^AD (\d+);", r"\1 OC;"),
+          (r"\btranslated by\b", "cyfieithwyd gan"), (r"\btrans\. (?=[A-Z])", "cyf. "), (r"\bLatin text\b", "testun Lladin"),
+          (r"\bonline, (?:from|as of) January 2026\b", "ar-lein, o fis Ionawr 2026"),
+          (r"\bonline record of the historic places of Wales\b", "cofnod ar-lein o leoedd hanesyddol Cymru"),
+          (r"^book ([IVXL]+), line (\d+)", r"llyfr \1, llinell \2"), (r" in Six Old English Chronicles", " yn Six Old English Chronicles"),
+          (r"\b(\d{4}) and (\d{4})\b", r"\1 a \2")]
+
+
+def det_cy(det):
+    """A work's (details) with its English notes in Cymraeg; the same text when there is nothing to change."""
+    t = det
+    for a, b in DET_CY:
+        t = re.sub(a, b, t)
+    return t.replace("gan Gwasg ", "gan Wasg ")
+
+
 def refd(det):
-    """The (details) after a work's title; nothing when a book has no details."""
-    return f'<span class="ref-d">({e(det)})</span>' if det else ""
+    """The (details) after a work's title; nothing when a book has no details. Cymraeg pages get the notes in Cymraeg (det_cy)."""
+    return f'<span class="ref-d">({bi(det, det_cy(det))})</span>' if det else ""
 
 
 OFF_SHELF = {"Rowland Jones"}   # authors kept off the Books and authors shelf
@@ -2799,7 +2825,7 @@ def bookshelf_page():
     # Y Lolfa, the Talybont press (src/ylolfa.py): every book on the shelf with a ylolfa.com link, each pointing to its place below
     yl = [(sid, it) for sid in order for it in works[sid] if len(it) > 6 and "ylolfa.com/" in it[6]]
     yl_lis = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(it[6])}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a> '
-                     f'<span class="ref-d">({e(it[3])})</span><span class="ref-n">{bi(it[4], it[5])}</span>'
+                     f'{refd(it[3])}<span class="ref-n">{bi(it[4], it[5])}</span>'
                      f'<span class="ref-on">{bi("On the shelf:", "Ar y silff:")} <a href="{shelf_at(bid(it))}">{bi(*heads[sid])}</a></span></li>' for sid, it in yl)
     yl_sec = (f'<section class="refs shelf" id="ylolfa" aria-labelledby="h-ylolfa"><h2 id="h-ylolfa">{bi(*YLF.SECTION)}</h2>'
               f'<p class="refs-i">{bi(*YLF.INTRO)}</p><p><a class="btn" href="https://www.ylolfa.com/" target="_blank" rel="noopener">ylolfa.com ↗</a></p>'
