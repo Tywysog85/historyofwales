@@ -52,6 +52,15 @@ HILLFORTS = ("mynydd_y_gaer",)
 for _c in HILLFORTS:
     FILES.append(importlib.import_module("place_long_hillfort_" + _c))
 
+# The monuments of Wales (Ifan, 13 December 2026): cromlechs, standing stones, circles, inscribed stones, crosses,
+# holy wells, five or so a file: place_long_monuments_NN.py, each with LONG, CITES and optional PLACES and PHOTOS
+for _i in range(1, 100):
+    try:
+        FILES.append(importlib.import_module("place_long_monuments_%02d" % _i))
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_monuments_%02d" % _i:
+            raise
+
 # The universities and colleges of Wales (Ifan, 4 December 2026), one file per college: place_long_uni_<id>.py (src/unis.py)
 import unis as _UNIS
 FILES += _UNIS.MODS
