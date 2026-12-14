@@ -661,4 +661,11 @@ PLACES = [
      "Twmpath castell a godwyd ar gôn o graig ger Clawdd Offa yn Ffordun, yng ngwlad Gorddwr, gyda thŷ â ffos teulu Cymreig gerllaw."),
 ]
 
-PHOTOS = {}
+PHOTOS = {
+    "llangibby-castle": ("Llangybi Castle (geograph 4978851).jpg", "The ruined walls of Llangibby Castle (Castell Tregrug) in the woods above Llangybi",
+                         "Muriau adfeiliedig Castell Tregrug yn y coed uwchben Llangybi", "Philip Halling, CC BY-SA 2.0"),
+    "llys-gwenllian": ("Denbigh Castle 02222.jpg", "Denbigh Castle, the lords' new seat close to Llys Gwenllian, in a print after Thomas Pennant",
+                       "Castell Dinbych, sedd newydd yr arglwyddi yn ymyl Llys Gwenllian, mewn print ar ôl Thomas Pennant", "Thomas Pennant; National Library of Wales, public domain"),
+    "nantcribba-castle": ("Nantcribba, 1796.jpg", "Nantcribba in 1796, by John Ingleby",
+                          "Nantcribba yn 1796, gan John Ingleby", "John Ingleby, National Library of Wales, public domain"),
+}
