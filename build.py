@@ -7627,6 +7627,7 @@ import menuon as MENUON  # noqa: E402  (the Menu's red item for the section you 
 import titlecase as TC  # noqa: E402  (every English heading in Title Case)
 import region_rule as REGION  # noqa: E402  (north-east Wales (Clwyd) and the rest)
 import alt_fill as ALTFILL  # noqa: E402
+import cy_dates_rule as CYD  # noqa: E402  (English date labels on Cymraeg pages, second audit 14 Dec 2026)
 import placename_rule as PLN  # noqa: E402  (English place names on English pages, Ifan 30 Nov 2026)
 import cymraeg_rule as CYR  # noqa: E402  (the language is Cymraeg, the people the Cymry, on English pages)
 import contents as CONTENTS  # noqa: E402  (a contents list near the top of long pages)
@@ -7809,10 +7810,16 @@ def main():
     pages = {name: PLN.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # English place names on English pages (src/placename_rule.py, Ifan 30 Nov 2026)
     if VP.LATE_DAYS:
         print("Ready-made days out still late in winter: " + "; ".join(VP.LATE_DAYS))
+    if VP.LATE_ENTRY:
+        print("READY-MADE DAYS OUT MISS OPENING HOURS (src/visitplan.py HOURS, AREAS):\n  " + "\n  ".join(VP.LATE_ENTRY))
+        sys.exit(1)
     if PLN.report():
         print(PLN.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
     pages = {name: svg_group_role(text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # a map with links in it is a group, not a picture (audit, 14 Dec 2026)
+    pages = {name: CYD.fix_page(name, text, date_cy) if isinstance(text, str) else text for name, text in pages.items()}   # English date labels on Cymraeg pages (src/cy_dates_rule.py, second audit 14 Dec 2026)
+    if CYD.report():
+        print(CYD.report())
     pages = {name: SEO.retidy_descs(text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # the name rules above can make a description longer ("Môn" to "Anglesey"): cut it again to 160 (audit, 14 Dec 2026)
     pages = {name: re.sub(r'href="http://(creativecommons\.org|www\.nationalarchives\.gov\.uk|nationalarchives\.gov\.uk)', r'href="https://\1', text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # licence links straight to https (review, 4 Dec 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)

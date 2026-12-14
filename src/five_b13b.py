@@ -1427,6 +1427,8 @@ ADD["town:town-holyhead"] = dict(
         "foresaw that it would form one of the finest harbours of refuge and packet stations in the world. It was the "
         "beginning of the great breakwater, finished in 1873, that still shelters Holyhead, and the town of Saint Cybi "
         "became the gateway between Wales and Ireland that it remains today.[[cite:f13b-lewis-holyhead2]]",
+        "At twenty minutes to eleven on 2 December 1966 the lifeboat St Cybi passed the breakwater on her way to find a Greek ship in a hurricane.[[cite:lr-naf-lb67a,lr-naf-lb67j]]",
+        "-> story-anglesey-lifeboats-nafsiporos.html#the-way-out-of-holyhead | The Lifeboats of Anglesey and the Nafsiporos",
     ],
     cy=[
         "## Ffordd yr ynys",
@@ -1462,6 +1464,8 @@ ADD["town:town-holyhead"] = dict(
         "Amcangyfrifwyd ei gost yn £700,000, a’r llywodraeth i roi £500,000 a’r cwmni £200,000, a rhagwelai Lewis y byddai’n "
         "un o harbwrs lloches a gorsafoedd llongau post gorau’r byd. Dyna ddechrau’r morglawdd mawr, a orffennwyd yn 1873, "
         "sy’n cysgodi Caergybi o hyd, a daeth tref Cybi Sant yn borth rhwng Cymru ac Iwerddon fel y mae heddiw.[[cite:f13b-lewis-holyhead2]]",
+        "Am ugain munud i un ar ddeg ar 2 Rhagfyr 1966 pasiodd y bad achub St Cybi y morglawdd ar ei ffordd i chwilio am long o Wlad Groeg mewn corwynt.[[cite:lr-naf-lb67a,lr-naf-lb67j]]",
+        "-> story-anglesey-lifeboats-nafsiporos.html#the-way-out-of-holyhead | Badau Achub Môn a’r Nafsiporos",
     ],
 )
 

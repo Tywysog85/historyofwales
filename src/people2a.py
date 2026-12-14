@@ -227,7 +227,7 @@ PEOPLE = [
    ["Archddiacon Môn oedd Gruffydd Robert nes i’r newid crefydd dan Elisabeth I ei yrru dramor. Ymgartrefodd ym Milan, lle gwasanaethodd y Cardinal Carlo Borromeo.",
     "Ymhell o’i gartref ysgrifennodd Dosparth Byrr ar y Rhann Gyntaf i Ramadeg Cymraeg, gramadeg ar ffurf sgwrs rhwng cyfeillion, a argraffwyd ym Milan yn 1567. Dyna’r gramadeg Cymraeg cyntaf erioed mewn print, ac yn ei ragymadrodd mae’n gofidio fod rhai Cymry’n cywilyddio am eu hiaith, ac yn galw arnynt i’w charu."],
    first=("wales", "The first printed grammar of Welsh, Milan 1567", "Y gramadeg Cymraeg printiedig cyntaf, Milan 1567", 1567)),
- P("john-dee", "tudor", "1527–1609", "John Dee", "John Dee", "Mathematician to Elizabeth I", "Mathemategydd Elisabeth I", "John_Dee", "science",
+ P("john-dee", "tudor", "1527–1608", "John Dee", "John Dee", "Mathematician to Elizabeth I", "Mathemategydd Elisabeth I", "John_Dee", "science",
    "Son of a Radnorshire family, mathematician and navigator to Elizabeth I, an early champion of a ‘British Empire’, which he claimed through Madog.",
    "Mab i deulu o Faesyfed, mathemategydd a mordwywr i Elisabeth I, un o hyrwyddwyr cynnar ‘Ymerodraeth Brydeinig’, a’i hawliodd drwy Fadog.",
    ["John Dee was born in London to a family from Nant-y-groes near Pilleth in Radnorshire, and was always proud of his Welsh descent from Rhodri Mawr. He became one of the most learned men in Europe, a mathematician, astronomer and geographer with the largest library in England.",

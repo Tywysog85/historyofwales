@@ -34,7 +34,7 @@ NEW_PLACES = [
  dict(id="eliseg", en="Pillar of Eliseg", cy="Piler Eliseg", era="kings", lat=52.989, lon=-3.186, year="c. 850", ill="stone", src="Pillar_of_Eliseg",
   dEn="A broken stone cross near Valle Crucis, raised by Cyngen of Powys in honour of his great-grandfather Elisedd. Its worn Latin text traced the kings of Powys back to Roman times.",
   dCy="Croes garreg doredig ger Glyn y Groes, a godwyd gan Gyngen o Bowys er anrhydedd i’w hen dad-cu Elisedd. Roedd ei harysgrif Ladin dreuliedig yn olrhain brenhinoedd Powys yn ôl i oes Rhufain."),
- dict(id="maenachwyfan", en="Maen Achwyfan", cy="Maen Achwyfan", era="kings", lat=53.295, lon=-3.300, year="c. 1000", ill="cross", src="Maen_Achwyfan_Cross",
+ dict(id="maenachwyfan", en="Maen Achwyfan", cy="Maen Achwyfan", era="kings", lat=53.2987, lon=-3.3085, year="c. 1000", ill="cross", src="Maen_Achwyfan_Cross",
   dEn="The tallest wheel-headed cross in Britain, carved around 1000 near Whitford in Flintshire, with patterns that show Viking influence.",
   dCy="Y groes ben-olwyn dalaf ym Mhrydain, a gerfiwyd tua 1000 ger Chwitffordd yn Sir y Fflint, gyda phatrymau sy’n dangos dylanwad y Llychlynwyr."),
 ]

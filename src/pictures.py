@@ -1509,3 +1509,8 @@ EXTRA["Neale(1827) p4.068 - Kentchurch Park, Herefordshire.jpg"] = ("John Presto
 EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
     "The gold shoulder clasps from the Sutton Hoo ship burial, set with garnets and millefiori glass, in the British Museum",
     "Claspiau ysgwydd aur claddedigaeth long Sutton Hoo, wedi’u gosod â garnedau a gwydr millefiori, yn yr Amgueddfa Brydeinig")
+
+# The Lifeboats of Anglesey and the Nafsiporos (src/lr_anglesey_lifeboats.py, 14 December 2026)
+EXTRA["Moelfre Seawatch Centre and Lifeboat Station - geograph.org.uk - 8357.jpg"] = ("Keith Williamson", "CC BY-SA 2.0", _BYSA + "2.0/",
+    "The lifeboat station at Moelfre, with the statue of Coxswain Richard Evans looking out to sea",
+    "Gorsaf y bad achub ym Moelfre, a cherflun y llywiwr Richard Evans yn edrych allan i’r môr")
