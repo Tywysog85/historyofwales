@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Efrog, Elidir, Gwrgant and Morydd: Kings of the Welsh Brut", "Efrog, Elidir, Gwrgant a Morydd: Brenhinoedd y Brut",
+     "Three new long reads in English and Cymraeg on the kings of the Brut: Efrog the Mighty who built York, Elidir the Compassionate who was three times king, and Gwrgant Grim-Beard and Morydd, kings of the sea; with Cunedda grown into a full read.",
+     "Tair erthygl hir newydd yn Saesneg a Chymraeg am frenhinoedd y Brut: Efrog Gadarn a adeiladodd Gaer Efrog, Elidir War a fu’n frenin deirgwaith, a Gwrgant Farfdrwch a Morydd, brenhinoedd y môr; gyda Chunedda wedi tyfu’n ddarlleniad llawn.",
+     "story-efrog.html"),
+    ("2026-12-14", "Seven Old Books of Wales Opened Up", "Saith Hen Lyfr Cymru wedi’u Hagor",
+     "Seven new long reads on books in the Library: the Book of Llandaff and its saints, the Life of Gruffudd ap Cynan, Cymru Fu’s stories of Eryri and Nant Gwrtheyrn, William Wynne’s History of Wales of 1697, the thirteen shires in verse, and R. W. Morgan on the Saxon wars and the Normans.",
+     "Saith erthygl hir newydd am lyfrau yn y Llyfrgell: Llyfr Llandaf a’i saint, Hanes Gruffudd ap Cynan, straeon Cymru Fu am Eryri a Nant Gwrtheyrn, Hanes Cymru William Wynne o 1697, y tair sir ar ddeg ar gân, ac R. W. Morgan ar ryfeloedd y Saeson a’r Normaniaid.",
+     "story-book-of-llandaff.html"),
     ("2026-12-14", "Sutton Hoo: Was a British King Buried in the Ship?", "Sutton Hoo: Ai Brenin Brythonig a Gladdwyd yn y Llong?",
      "A new long read: the British side of Sutton Hoo, from the three British hanging bowls and the millefiori glass on the king’s gold clasps to the sceptre made in a British tradition of kingship, the title Bretwalda, ‘ruler of Britain’, and the age of Cadfan and Cadwallon.",
      "Erthygl newydd: ochr Frythonig Sutton Hoo, o’r tair padell grog Frythonig a’r gwydr millefiori ar glaspiau aur y brenin i’r deyrnwialen a wnaed mewn traddodiad Brythonig o frenhiniaeth, y teitl Bretwalda, ‘rheolwr Prydain’, ac oes Cadfan a Chadwallon.",
@@ -2775,6 +2783,8 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-efrog.html": ['long-reads/efrog', 'long-reads/elidir-the-compassionate', 'long-reads/gwrgant-and-morydd', 'people/cunedda'],
+    "story-book-of-llandaff.html": ['long-reads/book-of-llandaff', 'long-reads/history-of-gruffudd-ap-cynan', 'long-reads/cymru-fu-eryri-nant-gwrtheyrn', 'long-reads/wynne-history-of-wales', 'long-reads/thirteen-shires-in-verse', 'long-reads/morgan-saxon-wars', 'long-reads/morgan-norman-era'],
     "place-llangibby-castle.html": ['places/llangibby-castle', 'places/llys-gwenllian', 'places/nantcribba-castle'],
     "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
