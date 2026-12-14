@@ -93,12 +93,16 @@
     if (fresh.length) { save(j); if (!quiet) toast(fresh[fresh.length - 1]); }
     paintChip(j);
   }
+  /* If the browser blocks storage (private modes, strict settings), the count could never grow: hide the chip
+     rather than show a number that stays at 0 (site review, 14 Dec 2026). */
+  var STORE_OK = (function () { try { localStorage.setItem("hc-t", "1"); localStorage.removeItem("hc-t"); return true; } catch (e) { return false; } })();
   function paintChip(j) {
     var chip = $("#journey-chip"); if (!chip) return;
+    if (!STORE_OK) { chip.hidden = true; return; }
     var n = count(j), tot = +chip.dataset.total || 118;
     $("#journey-n").textContent = n;
     chip.setAttribute("aria-label", n + T(" pages visited: your journey", " tudalen wedi’u hagor: eich taith"));  // starts with the words on screen (WCAG 2.5.3)
-    chip.title = T("Pages you have visited. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u hagor. Tapiwch i weld eich taith a’ch bathodynnau.");
+    chip.title = T("Pages you have visited, kept only on this device. Tap to see your journey and badges.", "Y tudalennau rydych wedi’u hagor, wedi’u cadw ar y ddyfais hon yn unig. Tapiwch i weld eich taith a’ch bathodynnau.");
     $("#journey-ring").setAttribute("stroke-dasharray", (Math.min(1, n / tot) * 94.25).toFixed(1) + " 94.25");  // 94.25 = the ring's length (r 15); no pathLength (SVG 1.1)
   }
   var J = load();

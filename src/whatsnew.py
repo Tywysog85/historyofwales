@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "The Carol at Caerwys and the Woman Who Wrote It", "Carol Caerwys a’r Wraig a Ysgrifennodd y Geiriau",
+     "A new long read: the Christmas carol Robert Jones sang into Ruth Herbert Lewis’s phonograph at Caerwys in 1910, the plygain of Dolgellau and the Tanat Valley, the songs of Jane Williams of Holywell, and Jane Ellis of Mold, who wrote the words.",
+     "Erthygl newydd: y garol Nadolig a ganodd Robert Jones i ffonograff Ruth Herbert Lewis yng Nghaerwys yn 1910, plygain Dolgellau a Dyffryn Tanat, caneuon Jane Williams o Dreffynnon, a Jane Ellis o’r Wyddgrug, a ysgrifennodd y geiriau.",
+     "story-the-carol-at-caerwys.html"),
+    ("2026-12-14", "Butetown and the Cardiff Attacks of 1919", "Butetown ac Ymosodiadau Caerdydd yn 1919",
+     "New on the Cardiff page: the boarding houses of Loudoun Square from 1871, the attacks on Butetown in June 1919, James Sargeant of 253 Bute Street, and the community that stayed and gave Wales Betty Campbell.",
+     "Newydd ar dudalen Caerdydd: tai lojin Sgwâr Loudoun o 1871, yr ymosodiadau ar Butetown ym Mehefin 1919, James Sargeant o 253 Stryd Bute, a’r gymuned a arhosodd ac a roddodd Betty Campbell i Gymru.",
+     "town-cardiff.html"),
+    ("2026-12-14", "The Cross on Arthur’s Shoulders", "Y Groes ar Ysgwyddau Arthur",
+     "New on Arthur’s page and in Symbols and Traditions: the cross Arthur carried at Badon and the image of Mary at Guinnion, the Grail shield with its red cross on white, Adomnán on Saint George, and the English crown’s first use of St George’s arms, in the war on Wales of 1277.",
+     "Newydd ar dudalen Arthur ac yn Symbolau a Thraddodiadau: y groes a gariodd Arthur ym Maddon a delw Mair yn Guinnion, tarian y Greal a’i chroes goch ar wyn, Adomnán am Sant Siôr, a defnydd cyntaf coron Lloegr o arfau San Siôr, yn rhyfel 1277 ar Gymru.",
+     "person-arthur.html#the-cross-on-arthurs-shoulders"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",

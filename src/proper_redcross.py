@@ -1,9 +1,9 @@
 """Sources for the red cross on white section of Arthur's page and the Symbols card (site review run, 14 Dec 2026)."""
 CITES = {}
-CITES["rc-hb-guinnion"] = dict(short=("Historia Brittonum, ch. 56", "Historia Brittonum, pen. 56"), t="History of the Britons, chapter 56 (Nennius, trans. J. A. Giles)",
+CITES["rc-hb-guinnion"] = dict(short=("Historia Brittonum, ch. 56", "Historia Brittonum, pen. 56"), t="History of the Britons, chapter 56 (Nennius; this chapter is not in the Giles translation and is given from the Camelot Project text)",
     by=("Medieval Sourcebook, Fordham University", "Medieval Sourcebook, Prifysgol Fordham"),
-    note=("The eighth battle was at the castle of Guinnion, ‘in which Arthur bore the image of the Holy Mary, the everlasting virgin, on his shoulders’, and the pagans were put to flight that day.",
-          "Ymladdwyd yr wythfed frwydr yng nghastell Guinnion, ‘lle cariodd Arthur ddelw Mair Sanctaidd, y forwyn dragwyddol, ar ei ysgwyddau’, a ffodd y paganiaid y diwrnod hwnnw."),
+    note=("The eighth battle was at the fortress of Guinnion, ‘in which Arthur carried the image of holy Mary ever virgin on his shoulders; and the pagans were put to flight on that day’.",
+          "Ymladdwyd yr wythfed frwydr yng nghaer Guinnion, ‘lle cariodd Arthur ddelw Mair sanctaidd, fythol forwyn, ar ei ysgwyddau; a ffodd y paganiaid y diwrnod hwnnw’."),
     url="https://sourcebooks.web.fordham.edu/basis/nennius-full.asp", lang="en")
 CITES["rc-ac-badon"] = dict(short=("Annales Cambriae, year 72", "Annales Cambriae, blwyddyn 72"), t="Annales Cambriae (Harley MS 3859), the entry for the battle of Badon",
     by=("Medieval Sourcebook, Fordham University", "Medieval Sourcebook, Prifysgol Fordham"),

@@ -665,7 +665,9 @@ def search_field():
     impossible to miss). It is a button that looks like a box: a tap opens the site search (src/static/search.js)."""
     return (f'<button type="button" class="sfield" data-search aria-label="Search the whole site‖Chwilio’r wefan gyfan">{SEARCH_SVG}'
             f'<span class="sf-ph">{bi("Search people, places, castles, battles, dates…", "Chwilio pobl, lleoedd, cestyll, brwydrau, dyddiadau…")}</span>'
-            '<kbd aria-hidden="true">/</kbd></button>')
+            '<kbd aria-hidden="true">/</kbd></button>'
+            # With scripts off the search cannot run: the box gives way to the A–Z of every page (site review, 14 Dec 2026)
+            f'<noscript><a class="sfield" href="a-z.html">{SEARCH_SVG}<span class="sf-ph">{bi("Search needs JavaScript: open the A to Z of every page", "Mae angen JavaScript i chwilio: agorwch A i Y pob tudalen")}</span></a></noscript>')
 
 
 # ---------- what's new, the email sign-up and the news feed (src/whatsnew.py) ----------
@@ -908,6 +910,7 @@ def nav(active="", skip="#main", home=False):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
+              f'<noscript><a class="tb" href="a-z.html">{SEARCH_SVG}<span>{bi("A to Z", "A i Y")}</span></a></noscript>'
               + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
               f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
@@ -915,6 +918,7 @@ def nav(active="", skip="#main", home=False):
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: the ages, people, places, stories and legends you have read‖Eich taith: yr oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau a ddarllenoch" aria-label="0 pages visited: your journey‖0 tudalen wedi’u hagor: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages visited", "tudalen wedi’u hagor")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
+            f'<noscript><a class="search-btn" href="a-z.html" aria-label="A to Z of every page‖A i Y pob tudalen">{SEARCH_SVG}</a></noscript>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
@@ -6637,6 +6641,27 @@ def _kingdoms_noscript():
 
 
 map_fragment = map_fragment.replace("<main>\n", "<main>\n" + _kingdoms_noscript(), 1)
+
+
+# With scripts off the places map cannot draw: every place on it is listed instead, age by age, each linked to its
+# page (site review, 14 Dec 2026). Read only when scripts are off.
+def _places_noscript():
+    out, by = [], {}
+    for p in D.PLACES:
+        by.setdefault(p["era"], []).append(p)
+    for E in D.ERAS:
+        ps = by.get(E["id"])
+        if ps:
+            out.append(f'<h3>{bi(E["en"], E["cy"])}</h3><ul>' + "".join(f'<li><a href="place-{p["id"]}.html">{bi(p["en"], p["cy"])}</a></li>' for p in ps) + "</ul>")
+    return (f'<noscript><p class="muted">{bi(f"The map needs JavaScript. Here are all {len(D.PLACES)} places on it, age by age.", f"Mae angen JavaScript ar y map. Dyma bob un o’r {len(D.PLACES)} lle arno, oes wrth oes.")}</p>'
+            + "".join(out) + "</noscript>")
+
+
+_MAP_NS_OLD = re.search(r'<noscript><p class="muted"><span data-cy="Mae angen JavaScript ar y map\. Mae pob lle hefyd yn">.*?</noscript>', map_fragment, re.S)
+if _MAP_NS_OLD:
+    map_fragment = map_fragment.replace(_MAP_NS_OLD.group(0), _places_noscript(), 1)
+else:
+    print("WARNING: the places map's noscript note was not found (build.py, _places_noscript)")
 
 
 def wrap_doc(fragment):
