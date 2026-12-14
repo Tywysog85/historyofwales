@@ -1533,3 +1533,20 @@ T.update(T33)
 T34 = {"legend-dwynwen.html": "St Dwynwen’s Day, 25 January: The Welsh Saint of Lovers"}
 D34 = {"legend-dwynwen.html": "Santes Dwynwen, the Welsh saint of lovers, kept on 25 January: her three wishes, Maelon’s freedom and her church on Ynys Llanddwyn, Anglesey."}
 T.update(T34); D.update(D34)
+
+# 14 Dec: pages Bing and Google show on page one but nobody clicks; titles now answer the search words
+T35 = {"person-alfred-russel-wallace.html": "Alfred Russel Wallace: The Welsh-Born Co-Discoverer of Evolution",
+       "person-arthur-prince-of-wales.html": "Arthur, Prince of Wales: Henry VII’s Heir, Died at Ludlow 1502",
+       "person-roald-dahl.html": "Roald Dahl, Born in Llandaff, 1916: His Cardiff Childhood",
+       "town-llandaff.html": "Llandaff (Llandaf), Cardiff: Cathedral City of Teilo and Dyfrig",
+       "town-cwmbran.html": "Cwmbran (Cwmbrân) History: The First New Town in Wales, 1949",
+       "town-caerphilly.html": "Caerphilly (Caerffili) History: The Largest Castle in Wales",
+       "person-llywelyn-fawr.html": "Llywelyn the Great (Llywelyn Fawr): Prince of Gwynedd and Wales",
+       "place-dolbadarn.html": "Dolbadarn Castle, Llanberis: Llywelyn the Great’s Round Tower",
+       "town-maesteg.html": "Maesteg History: Coal, Iron and Choirs of the Llynfi Valley",
+       "person-ivor-allchurch.html": "Ivor Allchurch: Swansea’s Golden Boy and the 1958 World Cup"}
+D35 = {"person-arthur-prince-of-wales.html": "Arthur Tudor (1486–1502), eldest son of Harri Tudur, named for King Arthur, Prince of Wales from 1489, husband of Catherine of Aragon, died at Ludlow.",
+       "town-llandaff.html": "Llandaff in Cardiff: the cathedral of Teilo and Dyfrig, begun about 1120, the Book of Llandaff, Roald Dahl’s birthplace, and what the name Llandaf means.",
+       "town-caerphilly.html": "Caerphilly Castle, begun by Gilbert de Clare in 1268 against Llywelyn ap Gruffudd, is the largest castle in Wales. The town’s story and what Caerffili means.",
+       "person-llywelyn-fawr.html": "Llywelyn ab Iorwerth, Llywelyn the Great (c. 1173–1240): prince of Gwynedd who ruled most of Wales for forty years and married Joan, daughter of King John."}
+T.update(T35); D.update(D35)

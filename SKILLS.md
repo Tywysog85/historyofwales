@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Shown-but-not-clicked titles (Ifan, 14 Dec, every Monday 11 AM run):** from Bing's keyword CSV and Search Console, take searches with 4+ showings, place 1–10 and 0 clicks; find the page (`ls _site/en/*/ | grep`), and rewrite its title in `src/seo_gsc.py` (T/D) using the searcher's own words ("why is caerphilly castle so big" → "…The Largest Castle in Wales"); keep every claim one the page itself makes.
 - **Live read time without a build (14 Dec 2026):** `curl -s https://historyofwales.cymru/en/events/<slug> | grep -oE "sections · [0-9]+ min"` gives a page's live read time (the contents box line); quick way to sort GROW vs LINK when planning a batch (laws plan, /mnt/project-files/laws/list.md).
 - **Daily batch overlap (14 Dec 2026):** prehistoric tombs, stones and circles on the Coflein list are done by the monuments stream (/mnt/project-files/monuments/list.md); the daily DWB/Coflein run marks them [~] and takes Roman forts, houses and other sites instead.
 - **Home page style file (14 Dec):** build.py makes `home.css` for index.html (and its Welsh twin) with CSSMIN.shrink over the home page WITH its inline scripts + its scripts + the late .py steps (255 KB v 325 KB site.css). Check same look by diffing getComputedStyle of every element with home.css v site.css (Playwright route swaps the file), after opening Menu, search, decoder. Local Lighthouse LCP is unreliable (localhost makes every request look like it comes before LCP); measure LCP on live.
