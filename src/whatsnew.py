@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Four New Lives and Three Roman Forts", "Pedwar Bywyd Newydd a Thair Caer Rufeinig",
+     "Thomas Jones CH, founder of Coleg Harlech; Sir Thomas Parry, scholar of Dafydd ap Gwilym; R. T. Jenkins, editor of the Dictionary of Welsh Biography; and Sir Percy Thomas, architect of the Temple of Peace, with the Roman forts of Canovium, Nidum and Caersws and the tribes of Wales they were built to hold.",
+     "Thomas Jones CH, sylfaenydd Coleg Harlech; Syr Thomas Parry, ysgolhaig Dafydd ap Gwilym; R. T. Jenkins, golygydd y Bywgraffiadur Cymreig; a Syr Percy Thomas, pensaer y Deml Heddwch, gyda chaerau Rhufeinig Canovium, Nidum a Chaersŵs a llwythau Cymru yr adeiladwyd hwy i’w dal.",
+     "person-thomas-parry.html"),
     ("2026-12-14", "In the Library: Under Milk Wood and Two More Books by Dylan Thomas", "Yn y Llyfrgell: Under Milk Wood a Dau Lyfr Arall gan Dylan Thomas",
      "Dylan Thomas’s Under Milk Wood is now in the Library in full, in two parts: one Spring day in the sea-town of Llareggub, from night to night. With it come all ten stories of Portrait of the Artist as a Young Dog (1940), his Swansea boyhood and youth, and the whole of A Child’s Christmas in Wales.",
      "Mae Under Milk Wood gan Dylan Thomas bellach yn y Llyfrgell yn llawn, mewn dwy ran: un dydd o Wanwyn yn nhref glan môr Llareggub, o nos hyd nos. Gyda hi daw deg stori Portrait of the Artist as a Young Dog (1940), ei fachgendod a’i ieuenctid yn Abertawe, ac A Child’s Christmas in Wales yn gyfan.",
@@ -2827,6 +2831,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
     "2026-12-14|place-cantref-llyn.html": ['places/cantref-aberffraw', 'places/cantref-cemais-mon', 'places/cantref-rhosyr', 'places/cantref-llyn', 'places/cantref-arllechwedd', 'places/cantref-dunoding'],
     "2026-12-14|cantrefi.html": ['places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],
     "story-efrog.html": ['long-reads/efrog', 'long-reads/elidir-the-compassionate', 'long-reads/gwrgant-and-morydd', 'people/cunedda'],

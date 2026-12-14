@@ -64,11 +64,11 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [ ] Denbigh Friary and Leicester's Church (Denbighshire): friary and church [Cadw]
 - [ ] Capel Lligwy (Anglesey): chapel [Cadw]
 - [~] Pen-y-Wyrlod long barrow (Powys): long barrow [Cadw] (8 Dec: no real photo on Commons; Coflein 92191 calls it Penywyrlod Long Cairn, Talgarth; needs a picture first)
-- [ ] Dyffryn (Gwernvale and Ty Isaf) Black Mountains tombs (Powys): chambered tombs
-- [ ] Llech y Tribedd and Pentre Ifan's neighbours (Llech y Drybedd) (Pembrokeshire): burial chamber
-- [ ] Coetan Arthur, St Davids Head (Pembrokeshire): burial chamber
-- [ ] Gop Cairn, Trelawnyd (Flintshire): great cairn
-- [ ] Four Stones, Old Radnor (Powys): stone circle
+- [~] Dyffryn (Gwernvale and Ty Isaf) Black Mountains tombs (Powys): chambered tombs (monuments stream does it)
+- [~] Llech y Tribedd and Pentre Ifan's neighbours (Llech y Drybedd) (Pembrokeshire): burial chamber (monuments stream does it)
+- [~] Coetan Arthur, St Davids Head (Pembrokeshire): burial chamber (monuments stream does it)
+- [~] Gop Cairn, Trelawnyd (Flintshire): great cairn (monuments stream does it)
+- [~] Four Stones, Old Radnor (Powys): stone circle (monuments stream does it)
 - [ ] Carn Ingli (Pembrokeshire): hillfort and holy mountain
 - [ ] Moel Hiraddug and Dinorben (Denbighshire): hillforts
 - [ ] Pen y Gaer, Llanbedr-y-Cennin (Conwy): hillfort
@@ -84,9 +84,9 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [ ] Twyn y Gaer (Monmouthshire): hillfort
 - [ ] Pen y Crug (Powys): hillfort
 - [ ] Caerau, Cardiff (Cardiff): hillfort and Roman site [Cadw]
-- [ ] Canovium, Caerhun (Conwy): Roman fort
-- [ ] Nidum, Neath (Neath Port Talbot): Roman fort
-- [ ] Caersws (Powys): Roman fort
+- [x] Canovium, Caerhun (Conwy): Roman fort (/en/places/canovium-roman-fort, 14 Dec)
+- [x] Nidum, Neath (Neath Port Talbot): Roman fort (/en/places/nidum-roman-fort, 14 Dec)
+- [x] Caersws (Powys): Roman fort (/en/places/caersws-roman-fort, 14 Dec)
 - [ ] Y Pigwn marching camps (Carmarthenshire): Roman camps
 - [ ] Gobannium, Abergavenny Castle (Monmouthshire): Roman fort and castle
 - [ ] Usk Castle (Monmouthshire): castle

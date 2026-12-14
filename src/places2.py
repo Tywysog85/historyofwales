@@ -328,6 +328,16 @@ MORE_PLACES = [
  _p("cerrig-duon-stone-circle", "Cerrig Duon Stone Circle", "Cylch Cerrig Duon", "ancient", 51.873, -3.670, "Bronze Age", "stone", "",
     "A ring of twenty low stones on a plateau above a waterfall in the upper Tawe valley, with the tall stone Maen Mawr beside it and an avenue of small stones leading towards them: a Bronze Age ritual complex.",
     "Cylch o ugain maen isel ar lwyfandir uwchben rhaeadr yng nghwm Tawe uchaf, gyda’r maen tal, y Maen Mawr, wrth ei ymyl a rhodfa o feini bach yn arwain tuag atynt: cyfadail defodol o’r Oes Efydd."),
+ # day 11 (14 December 2026), Roman forts from the Coflein and Cadw records in _research/day11/ (text in src/place_long_ancient_m.py)
+ _p("canovium-roman-fort", "Canovium Roman Fort, Caerhun", "Caer Rufeinig Canovium, Caerhun", "roman", 53.216, -3.834, "AD 77", "arches", "",
+    "A Roman fort of Agricola’s campaign on a ridge above the Conwy at Caerhun, the last fort before Segontium on the coast road from Chester; held into the fourth century, its name Kanovium is cut on a milestone of Hadrian, and tradition ties Caerhun to King Rhun ap Maelgwn.",
+    "Caer Rufeinig o ymgyrch Agricola ar grib uwchben afon Conwy yng Nghaerhun, y gaer olaf cyn Segontium ar ffordd yr arfordir o Gaer; fe’i daliwyd hyd y bedwaredd ganrif, mae ei henw Kanovium wedi’i dorri ar garreg filltir Hadrian, ac mae traddodiad yn cysylltu Caerhun â’r Brenin Rhun ap Maelgwn."),
+ _p("nidum-roman-fort", "Nidum Roman Fort, Neath", "Caer Rufeinig Nidum, Castell-nedd", "roman", 51.664, -3.813, "AD 75", "arches", "",
+    "The Roman fort built at the crossing of the River Neath in the years when Frontinus broke the long resistance of the Silures; found in 1949 under the town, it still shows the stone footings of two gateways.",
+    "Y gaer Rufeinig a godwyd wrth groesfan afon Nedd yn y blynyddoedd pan dorrodd Frontinus wrthwynebiad hir y Silwriaid; fe’i cafwyd yn 1949 dan y dref, ac mae sylfeini carreg dau borth i’w gweld o hyd."),
+ _p("caersws-roman-fort", "Caersws Roman Forts", "Caerau Rhufeinig Caersŵs", "roman", 52.517, -3.432, "AD 70", "arches", "",
+    "Two Roman forts in the upper Severn valley, the earlier at Llwyn-y-Brain seen only from the air and the later still banked in the village, the hub of Rome’s roads through the country of the Ordovices, with a settlement of streets and a temple.",
+    "Dwy gaer Rufeinig yn nyffryn Hafren uchaf, y gynharaf yn Llwyn-y-Brain i’w gweld o’r awyr yn unig a’r ddiweddarach â’i chloddiau yn y pentref o hyd, canolbwynt ffyrdd Rhufain drwy wlad yr Ordoficiaid, ag anheddiad o strydoedd a theml."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
