@@ -71,4 +71,4 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
                       people=[p["poet"]] + p.get("people", []),
                       links=[(f"person-{p['poet']}.html", p["poetName"], p["poetName"])] + p.get("links", []))
     REFS[f"text-{_id}"] = dict(dwb=[p["poet"]] + p.get("dwb", []), items=p.get("refs", []))
-    (LATER if p.get("era") == "revival" else ITEMS).append((p["en"], p["cy"], f"text-{_id}"))
+    (ITEMS if p.get("era", "glyndwr") in ("glyndwr", "tudor") else LATER).append((p["en"], p["cy"], f"text-{_id}"))
