@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Lucy Thomas: Mother of the Steam Coal Trade", "Lucy Thomas: Mam Masnach Glo Ager",
+     "Lucy Thomas’s page has grown: the Wild Meadow at Abercanaid, Robert Thomas’s level on the Four Foot seam in 1828, George Insole’s first cargo for London in 1830, the widow’s Graig pit and her answer to John Nixon, her family’s road to Lord Merthyr, and the iron fountain by St Tydfil’s churchyard.",
+     "Mae tudalen Lucy Thomas wedi tyfu: Waun Wyllt yn Abercannaid, lefel Robert Thomas ar wythïen y Pedair Troedfedd yn 1828, llwyth cyntaf George Insole i Lundain yn 1830, pwll y weddw yn y Graig a’i hateb i John Nixon, llwybr ei theulu at Arglwydd Merthyr, a’r ffynnon haearn ger mynwent Tudful Sant.",
+     "person-lucy-thomas.html"),
+    ("2026-12-14", "Llanfihangel Crucorney: Under the Holy Mountain", "Llanfihangel Crucornau: Dan y Mynydd Sanctaidd",
+     "Llanfihangel Crucorney’s page has grown: William Coxe’s climb of the Skirrid, told in his book of 1801, the halls of Llwyn-celyn and Llanvihangel Court, the Arnolds and the secret Mass on the summit, the tramroad of 1811, Father Ignatius at Capel-y-ffin, and Eric Gill, David Jones and Raymond Williams of Pandy.",
+     "Mae tudalen Llanfihangel Crucornau wedi tyfu: dringfa William Coxe i’r Ysgyryd, yn ei lyfr o 1801, neuaddau Llwyn-celyn a Llys Llanfihangel, teulu Arnold a’r Offeren ddirgel ar y copa, tramffordd 1811, y Tad Ignatius yng Nghapel-y-ffin, ac Eric Gill, David Jones a Raymond Williams o Bandy.",
+     "town-llanfihangel-crucorney.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
