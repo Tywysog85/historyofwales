@@ -7356,14 +7356,29 @@ def shared_assets(pages):
     print(f"site.css: {len(css) // 1024} KB -> {len(small_css) // 1024} KB ({n_dead} unused selectors left out)")
     css_tag = f'<link rel="stylesheet" href="site.css?v={_fp(small_css)}">\n'
     files["site.css"] = small_css
+    # The home page gets its own lighter copy (home.css): the same rules in the same order, less every rule that the home page,
+    # its scripts (inline data included) and the late steps can never use. Phone speed, Ifan 14 Dec 2026: site.css blocks the
+    # first paint and holds every page's styles. Counted as "used": the whole home page WITH its inline scripts, the scripts it
+    # loads, and the late .py steps; so boxes the scripts add after load (timeline, map, quiz, Menu, search) keep their rules.
+    home_css_tag = css_tag
+    if "index.html" in pages:
+        hl = [read(f) for f in ("welshpages.py", "routes.py", "titlecase.py", "cites.py", "piccredits.py", "linkfix.py", "about.py", "contents.py", "menuon.py", "app.js", "welsh.js", "placenames.js", "wales10.js")]
+        hl += [read("static", f) for f in ("site.js", "search.js", "sw.js")]
+        home_small, _n = CSSMIN.shrink(css, [pages["index.html"]] + hl)
+        home_small = TIMETAG.fix_css(home_small)
+        if len(home_small) < len(small_css):
+            files["home.css"] = home_small
+            home_css_tag = f'<link rel="stylesheet" href="home.css?v={_fp(home_small)}">\n'
+            print(f"home.css: {len(home_small) // 1024} KB for the home page (site.css {len(small_css) // 1024} KB)")
     data_re = re.compile(r'<script>var DATA = (.*?);</script>\n<script>var TOWNS = (.*?);</script>\n<script>(.*?)</script>', re.S)
     data_js = app_js = None
     for name, text in list(pages.items()):
         home_css = "<style>" + _home_style + "</style>"
+        tag = home_css_tag if name == "index.html" else css_tag   # its Welsh twin is made from it, so it gets home.css too
         if home_css in text:  # the home page, timeline and quiz: the same rules in another order, all inside site.css
-            text = text.replace(home_css, css_tag.strip(), 1)
+            text = text.replace(home_css, tag.strip(), 1)
         if "<style>" + css in text:
-            text = text.replace("<style>" + css, css_tag + "<style>", 1).replace("<style>\n</style>", "").replace("<style></style>", "")
+            text = text.replace("<style>" + css, tag + "<style>", 1).replace("<style>\n</style>", "").replace("<style></style>", "")
         m = data_re.search(text)
         if m:
             if data_js is None:
