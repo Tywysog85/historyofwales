@@ -19,8 +19,8 @@ FAQ = {
          "O ble y caiff y gamlas ei dŵr?",
          "Rhoddodd y Ddeddf hawl i’r cwmni gymryd dŵr o bob nant o fewn 2,000 llath i’w llwybr. Daeth y Crawnon yn Llangynidr yn unig ffrwd barhaol iddi o’r bryniau, ac yn Aberhonddu tynnai o Wysg: prynodd y cwmni Felin Wysg ym 1827 am £1,500, ac yn sychder Medi 1899 tynnwyd bron deunaw miliwn galwyn y dydd i mewn o’r afon."),
         ("Why did the canal’s trade end?",
-         "The railways took it. After 1850 the Nantyglo iron no longer went by water; in 1861 the railway from Merthyr to Abergavenny opened through the Clydach gorge, and in 1865, after the Brecon and Merthyr Railway opened, the Boat Company stopped trading. That year the canal was sold to the Monmouthshire Railway and Canal Company, and in 1880 it passed to the Great Western Railway.",
+         "The railways took it. After 1850 the Nantyglo iron no longer went by water; in 1861 the railway from Abergavenny was being built through the Clydach gorge, and in 1865, after the Brecon and Merthyr Railway opened, the Boat Company stopped trading. That year the canal was sold to the Monmouthshire Railway and Canal Company, and in 1880 it passed to the Great Western Railway.",
          "Pam y daeth masnach y gamlas i ben?",
-         "Y rheilffyrdd a’i cymerodd. Ar ôl 1850 nid âi haearn Nant-y-glo ar ddŵr mwyach; ym 1861 agorodd y rheilffordd o Ferthyr i’r Fenni drwy geunant Clydach, ac ym 1865, wedi i Reilffordd Aberhonddu a Merthyr agor, peidiodd y Cwmni Cychod â masnachu. Y flwyddyn honno gwerthwyd y gamlas i Gwmni Rheilffordd a Chamlas Sir Fynwy, ac ym 1880 aeth i’r Great Western."),
+         "Y rheilffyrdd a’i cymerodd. Ar ôl 1850 nid âi haearn Nant-y-glo ar ddŵr mwyach; ym 1861 roedd y rheilffordd o’r Fenni yn cael ei hadeiladu drwy geunant Clydach, ac ym 1865, wedi i Reilffordd Aberhonddu a Merthyr agor, peidiodd y Cwmni Cychod â masnachu. Y flwyddyn honno gwerthwyd y gamlas i Gwmni Rheilffordd a Chamlas Sir Fynwy, ac ym 1880 aeth i’r Great Western."),
     ],
 }

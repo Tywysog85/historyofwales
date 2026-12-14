@@ -20,7 +20,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 - **Pictures:** below; "Tall pictures without black side bars", "Photos from Wikimedia Commons", "Sharp pictures", "Copyright check and picture credits on every page". A replaced picture needs a new file name (cached 30 days, `src/static/_headers`).
 - **Library and old books:** archive.org text and hOCR, two-scan votes, EEBO-TCP, Bavarian State Library OCR ("The library…" and book entries); mend only certain scan slips, old spelling kept ("English from an hOCR scan").
 - **3D:** courts in three.js/Blender, 360° pictures, stop pictures `tools/court_stills.js` ("Llys Rhosyr in 3D", "More courts in 3D", "Photo-real courts in Blender", "3D tour pictures always match the 3D"); Ifan's models `tools/add_recon.py` ("Ifan's 3D reconstructions"); home dragon ("The opening screen", "Lifelike dragon fire").
-- **Audio:** "Real Welsh voices from Lingua Libre", "Long reads and pages read aloud", "Listen audio host"; at most once a week, pages of 10+ minutes only.
+- **Audio:** "Real Welsh voices from Lingua Libre" (Welsh-word play buttons, kept). The Listen read-aloud audio was removed 14 Dec 2026 (old entries "Long reads and pages read aloud", "Listen audio host" are history only).
 - **Money:** never a paid service before Ifan agrees a cost ("Paid services: cost first"); Bookshop.org links `src/bookshop.py` (affiliate 18907, "Bookshop.org buy links"); Ko-fi/Patreon/Shop `src/support.py`.
 - **Welsh checks:** Cysill on Ifan's PC ("Checking the Welsh with Cysill"); Mondays at noon `tools/spellcheck/check_welsh.py` ("Weekly Welsh spell check").
 - **Maps:** `pin_map` in `build.py`; Cadw data on old OS maps ("Ley lines"); place-name decoder `src/placenames.py`.
@@ -39,10 +39,10 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## Jobs on the PC (Actions is off)
 
-- Scripts in `_work\jobs\` (not in git; own clone `_work\jobs\clone`, log `jobs.log`). Daily 09:30 live check (`tools/live_check.py`), Mondays 10:00 link check (`tools/check_links.py` → `notes/link-report.md`), monthly `fetch_sources.py` (1st) and `sites_fetch.py` (2nd). Emails only on a real problem (`tell-ifan.py`, once a day), except the live check, which since 4 Dec 2026 pushes `alerts/live-check.txt` to the `pc-alerts` branch instead (`-Test` fakes one) for the hourly cloud check to tell Ifan in chat (`tools/pc_alerts.py`).
+- Scripts in `_work\jobs\` (not in git; own clone `_work\jobs\clone`, log `jobs.log`). Monthly `fetch_sources.py` (1st) and `sites_fetch.py` (2nd). Emails only on a real problem (`tell-ifan.py`, once a day), except the live check (on GitHub since 14 Dec 2026, `live-check.yml`), which pushes `alerts/live-check.txt` to the `pc-alerts` branch instead (`-Test` fakes one) for the hourly cloud check to tell Ifan in chat (`tools/pc_alerts.py`).
 - **Ask the PC from the cloud:** fill the input file (`tools/commons_research_in.json`, `tools/licence_check_in.json`, `tools/book_pictures_in.json`), push `tools/pc_jobs.json` to your branch: `{"branch": "claude/x", "id": "new-each-time", "do": ["research"]}`. Jobs: `research`, `bookpics`, `licences`, `photos`, `audio`, `sources`, `sites`, `stats`, `search`. Results come back to your branch in ~20 min with `tools/pc_jobs_done.json`. By hand on the PC: `powershell -File _work\jobs\pc-fetch.ps1 -Branch claude/x -Do photos,licences`. Commons categories use up `max` first: one or two small categories a job. Remove `_research/` and `tools/pc_jobs*.json` before merging.
 - PC off (no answer in 40 min): ask Ifan for screenshots and carry on.
-- Actions (back since 9 Dec): every workflow is by hand only except the Sunday link check (11 Dec 2026, Ifan): no `pull_request`, `push` or new `schedule:` triggers without asking him; `concurrency:` groups ("Keep Actions runs low"). Every job `continue-on-error: true` except deploy, live-check and weekly-email, which open one issue via `tools/tell_ifan.sh` ("Emails from GitHub").
+- Actions (back since 9 Dec): every workflow is by hand only except the daily 09:30 live check and Monday 10:04 link check (moved back from the PC 14 Dec 2026, Ifan): no `pull_request`, `push` or new `schedule:` triggers without asking him; `concurrency:` groups ("Keep Actions runs low"). Every job `continue-on-error: true` except deploy, live-check and weekly-email, which open one issue via `tools/tell_ifan.sh` ("Emails from GitHub").
 
 ## Pictures when Commons has nothing
 
@@ -74,14 +74,18 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## PC copy
 
 - `D:\Website\historyofwales.cymru` is a Git clone that pulls itself daily at 6 PM (`_work\daily\update-historyofwales.ps1`, `daily.log`). Work folders and worktrees go in `_work\`, deleted when done.
-- Keep: `_work\publish`, `_work\jobs`, `_work\daily`, `_work\email`, `_work\audio` (whole), `_listen\pages.json`, `.cache\cards`, `.wrangler`. Deletes only through Remote Control, to the Recycle Bin, after Ifan's yes; his files outside the clone are his.
+- Keep: `_work\publish`, `_work\jobs`, `_work\daily`, `_work\email`, `.cache\cards`, `.wrangler`. Deletes only through Remote Control, to the Recycle Bin, after Ifan's yes; his files outside the clone are his.
 - Stale locks clear themselves (`Test-StaleLock` in `_work\jobs\common.ps1`); delete locks or kill processes only on Ifan's own words.
 
 ---
 
 ## New skills
+- **Listen audio removed (14 Dec 2026, Ifan):** player code gone from `build.py`, `src/eventpages.py`, `src/townpages.py`; deleted `src/listen.py`/`listen.json`/`static/listen.js`, `tools/make_listen.py` and friends, the listen workflows, `worker/src/listen.js`; GitHub releases `listen*` deleted with `gh api -X DELETE repos/O/R/releases/{id}` + `git/refs/tags/{tag}`. Welsh-word clips (`src/static/audio/`, `make_voice.py`) kept.
+- **Growing a long read in place (14 Dec 2026):** keep a dict {old paragraph index: [new items]} and insert from the highest index down so earlier indices stay valid; EN and CY files must keep the same `## ` and `!! ` order. Pictures: reuse Commons files already copied (`src/photo_files.json`, credits in `src/commons_credits.json`). Bradley 1901 and Adam of Usk 1904 full text: archive.org `_djvu.txt` (curl works from the cloud).
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
+- **Wrong auto-links (14 Dec):** `src/mentions.py` COMMON = shared surnames link only with a year inside the person's life; GENERIC = page links only when the story has a word from its pattern (Castell Coch needs Tongwynlais/Burges).
 Short forms; full wording in the archive (see the pointer at the end).
+- **Checks moved back to GitHub (14 Dec 2026):** `live-check.yml` (09:30 UTC daily) pushes a missing-page alert to `pc-alerts` like the PC did (chat, never email); `check-links.yml` (Mon 10:04 UTC, old Sunday run dropped) puts the full report on the `link-report` branch (`git fetch origin link-report && git show FETCH_HEAD:notes/link-report.md`), issue body cut to 60,000 chars. Both via `tools/push_to_branch.sh`. Minutes: run timing in the Actions run page; public repo, so free.
 **Added 10–12 Dec (full text archive lines 3485–3493)**
 - **Bulk review fixes:** one script of exact `replace` pairs asserting count 1, EN+CY together (grep mutated Welsh forms); shared captions in `src/gallery_photos.py`; never edit a source mid-build.
 - **Searched-question long read:** searched words in the title, first paragraph and `sumEn`; card in `kings_page()` (`wl-card`). Lloyd vols I–II djvu text gives page numbers from running heads.
