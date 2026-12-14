@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "The Bryneglwys Ring Cairn and the Buried Works of Copperopolis", "Carnedd Gylch Bryneglwys a Gwaith Cudd Copperopolis",
+     "A new section on Corwen’s page about the 4,000-year-old Bronze Age ring cairn that the Clwydian Range Archaeology Group found above Bryneglwys, and a new paragraph in Copperopolis on the wheel pits, furnace bases and rolling-mill trenches found at Hafod-Morfa.",
+     "Adran newydd ar dudalen Corwen am y garnedd gylch 4,000 oed o’r Oes Efydd a gafodd Grŵp Archaeoleg Bryniau Clwyd uwchben Bryneglwys, a pharagraff newydd yn Copperopolis am y pyllau olwyn, seiliau’r ffwrneisi a ffosydd y felin rolio a gafwyd yn yr Hafod-Morfa.",
+     "town-corwen.html"),
     ("2026-12-14", "Richard Monnington and Catherine Scudamore: Glyndŵr’s Daughters", "Richard Monnington a Catherine Scudamore: Merched Glyndŵr",
      "A new long read: the daughters of Owain Glyndŵr and the Herefordshire families they married into, Margaret and Sir Richard Monnington, Alys and the Scudamores of Kentchurch, Janet and the Crofts, the two Katherine Scudamores who later married Richard Moningtons, and the tradition that Owain spent his last years with his daughters and lies at Monnington Straddel.",
      "Erthygl newydd: merched Owain Glyndŵr a theuluoedd swydd Henffordd y priodasant iddynt, Marged a Syr Richard Monnington, Alis a Scudamores Llan-gain, Janet a’r Croftiaid, y ddwy Katherine Scudamore a briododd â Richard Monington wedyn, a’r traddodiad i Owain dreulio’i flynyddoedd olaf gyda’i ferched a’i fod yn gorwedd ym Monnington Straddel.",
