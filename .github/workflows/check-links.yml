@@ -1,12 +1,14 @@
 name: Check links to other websites
 
-# Once a week: builds the site, asks every outside website the site links to whether the page is still there
-# (tools/check_links.py), and keeps one GitHub issue, "Broken links to other websites", up to date with the answer.
-# The issue closes itself when nothing is broken. The run never fails, so nobody gets failure emails.
+# Once a week, Mondays 10:00 (UTC: 10:00 UK in winter, 11:00 in summer); moved back from Ifan's PC on 14 Dec 2026
+# (Ifan, 9 Dec), replacing the old Sunday run so there is only one. Builds the site, asks every outside website the
+# site links to whether the page is still there (tools/check_links.py), puts the full report on the link-report
+# branch as notes/link-report.md (what the PC used to write; src/linkfix.py jobs read it), and keeps one GitHub
+# issue, "Broken links to other websites", up to date with the broken ones. The run never fails, so no emails.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 3 * * 0"   # Sundays, 03:00 UTC
+    - cron: "4 10 * * 1"   # Mondays 10:04 UTC (off the hour: GitHub delays on-the-hour schedules most)
 
 # One run at a time per branch; a second start waits (Actions budget rule, 18 Nov 2026, SKILLS.md).
 concurrency:
@@ -14,14 +16,14 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write   # only to push the report to the link-report branch; main is never touched
   issues: write
 
 jobs:
   check:
     runs-on: ubuntu-latest
     continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
-    timeout-minutes: 60
+    timeout-minutes: 150   # 13 Dec: build 15 min + over 44 min of checking hit the old 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,6 +43,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ -f link-report.md ] || exit 0
+          { echo "# Broken links to other websites"; echo
+            echo "Made by the GitHub link check (check-links.yml), Mondays 10:00, on $(TZ=Europe/London date '+%-d %B %Y'). Broken: $(cat link-count.txt)."; echo
+            cat link-report.md; } > full-report.md
+          tools/push_to_branch.sh link-report full-report.md notes/link-report.md "Link report $(date +%F)" || true
+          # An issue body holds at most 65,536 characters: keep the broken list, cut the long "could not check" part.
+          python3 - <<'PY'
+          s = open("link-report.md", encoding="utf-8").read()
+          if len(s) > 60000:
+              s = s[:60000].rsplit("\n", 1)[0] + "\n\n…cut here. The full list is notes/link-report.md on the link-report branch.\n"
+              open("link-report.md", "w", encoding="utf-8").write(s)
+          PY
           cat link-report.md >> "$GITHUB_STEP_SUMMARY"
           title="Broken links to other websites"
           n=$(cat link-count.txt)

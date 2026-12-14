@@ -1,4 +1,4 @@
-"""Mend links to other websites that have broken (Mini-PC link check, notes/link-report.md).
+"""Mend links to other websites that have broken (Monday GitHub link check: notes/link-report.md on the link-report branch).
 
 Applied to every built page in build.py, so one line here mends the link on every page that uses it, in both languages.
 - DWB_CY: the Welsh Dictionary of Welsh Biography (bywgraffiadur.cymru) numbers some articles differently from the

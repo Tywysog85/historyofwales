@@ -447,7 +447,7 @@ add("Q7534629", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
     ["place-skenfrith-castle.html", "place-grosmont-castle.html", "place-white-castle.html"])
 add("Q4667087", "norman", "Hamelin de Ballon", "Hamelin de Ballon", "c. 1087", "", "", ["place-abergavenny-castle.html", "battle-abergavenny.html"])
 add("Q7902005", "norman", "The de Clare lords of Usk", "Arglwyddi de Clare Brynbuga", "12th–14th century", "", "", ["place-usk-castle.html"])
-add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "")
+add("Q13127487", "norman", "The de Clare lords", "Arglwyddi de Clare", "14th century", "", "", ["place-llangibby-castle.html"])
 add("Q7018806", "norman", "Hugh Audley, lord of Gwynllŵg", "Hugh Audley, arglwydd Gwynllŵg", "14th century",
     "Its water gate opened straight onto the tidal Usk.", "Agorai ei borth dŵr yn syth ar afon Wysg a’i llanw.",
     ["place-newport-castle-gwent.html", "town-newport.html"])
