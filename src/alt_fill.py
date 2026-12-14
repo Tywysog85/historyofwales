@@ -5,6 +5,8 @@ pictures carry a real description somewhere else on the site (a figure, a hero f
 borrows it: a screen reader then hears what the picture shows, and image search can read it too. The blurred copy
 behind a hero (class "hero-blur") stays alt="", as it repeats the picture in front of it.
 
+Any picture still alt="" after that is marked role="presentation": decorative, said outright.
+
 fill(pages) runs once on the finished pages, after the split into English and Cymraeg (build.py).
 """
 import re
@@ -42,15 +44,24 @@ def fill(pages):
             a, s = ALT.search(tag), SRC.search(tag)
             if a and s and len(a.group(1).strip()) > 3 and "‖" not in a.group(1):
                 known[lang].setdefault(_key(s.group(1)), a.group(1))
-    n = 0
+    n = d = 0
 
     def one(tag, lang):
         nonlocal n
-        if 'alt=""' not in tag or "scene photo" not in tag or "hero-blur" in tag:
+        if 'alt=""' not in tag:
             return tag
         s = SRC.search(tag)
-        alt = known[lang].get(_key(s.group(1))) if s else None
+        alt = None
+        if ("scene photo" in tag or "pic-strip" in tag) and "hero-blur" not in tag:
+            alt = known[lang].get(_key(s.group(1))) if s else None
         if not alt:
+            # Still alt="": a thumbnail beside the words that name it, or a blurred copy. Mark it decorative
+            # outright so screen readers skip it (site review, 14 Dec 2026). A picture with no src yet is
+            # filled in by script (the gallery box) and keeps its own handling.
+            if s and "aria-hidden" not in tag and "role=" not in tag:
+                nonlocal d
+                d += 1
+                return tag.replace('alt=""', 'alt="" role="presentation"', 1)
             return tag
         n += 1
         return tag.replace('alt=""', f'alt="{_curly(alt)}"', 1)
@@ -62,5 +73,5 @@ def fill(pages):
             doc = IMG.sub(lambda m: one(m.group(0), lang), doc)
             doc = CAP.sub(_curly_cap, doc)
         out[name] = doc
-    print(f"Card pictures given real alt text: {n:,}")
+    print(f"Card pictures given real alt text: {n:,}; decorative pictures marked: {d:,}")
     return out

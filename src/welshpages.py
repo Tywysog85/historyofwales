@@ -361,7 +361,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         desc = tidy_desc(desc) if desc else None
         if name == "index.html":
             desc = ("Hanes Cymru o’r cofnodion gwreiddiol: y Brutiau, Nennius, Gildas a mwy, "
-                    "gyda thros 6,000 o dudalennau yn Gymraeg ac yn Saesneg.")  # under 160 characters, so Google shows it all
+                    "gyda __NPAGES_FMT__ o dudalennau yn Gymraeg ac yn Saesneg.")  # under 160 characters; the live page count goes in after the split (build.py, site review 14 Dec 2026)
         cy = re.sub(r"<html lang=\"en\"([^>]*)>", lambda m: '<html lang="cy" class="cy"' + m.group(1) + ">", cy, count=1)
         cy = cy.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta http-equiv="content-language" content="cy">\n', 1)
         cy = re.sub(r"<title>.*?</title>", lambda m: f"<title>{_html.escape(title, quote=False)}</title>", cy, count=1, flags=re.S)
