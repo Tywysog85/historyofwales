@@ -319,3 +319,11 @@ h1, h2, h3, p, li, dd, figcaption, .lede { overflow-wrap: anywhere }
 /* Buttons that only work with JavaScript (search, share, copy link) are hidden when scripts are off, so nothing on the page
    seems broken; the Menu and the Browse pages still reach everything (site review, 4 Dec 2026, item 16) */
 html:not(.js) [data-search], html:not(.js) [data-share], html:not(.js) [data-copy] { display: none !important }
+
+/* Search needs scripts: with them off, the search buttons hide and their <noscript> links to the A–Z show (site review, 14 Dec 2026) */
+html:not(.js) [data-search] { display: none !important }
+
+/* Long lists draw only what is near the screen (site review, 14 Dec 2026): the browser skips the layout and painting
+   of people cards far below, and remembers each one's real height once it has been seen. Not on the timeline:
+   its links to one event (timeline#ev-343) must land exactly (tools/key_pages_test.js). */
+#people-grid > .plaque { content-visibility: auto; contain-intrinsic-size: auto 220px }
