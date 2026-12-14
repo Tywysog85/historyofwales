@@ -143,6 +143,8 @@ def grow(short):
             LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
             _FIVE_DONE.add(k)
     _five.weave(LONG, "person", "src/person_long_*.py")  # pages rewoven into one story (src/woven_*.py)
+    import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
+    _pps.place(LONG)
 
 
 def check(people):
