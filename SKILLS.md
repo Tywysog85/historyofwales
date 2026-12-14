@@ -81,6 +81,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
+- **Wrong auto-links (14 Dec):** `src/mentions.py` COMMON = shared surnames link only with a year inside the person's life; GENERIC = page links only when the story has a word from its pattern (Castell Coch needs Tongwynlais/Burges).
 Short forms; full wording in the archive (see the pointer at the end).
 **Added 10–12 Dec (full text archive lines 3485–3493)**
 - **Bulk review fixes:** one script of exact `replace` pairs asserting count 1, EN+CY together (grep mutated Welsh forms); shared captions in `src/gallery_photos.py`; never edit a source mid-build.
