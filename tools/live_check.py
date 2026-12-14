@@ -6,7 +6,7 @@ For each .html page it fetches the live address and compares the words inside <m
 out), so it shows whether everything merged into main has really reached historyofwales.cymru.
     python3 tools/live_check.py [_site] [https://historyofwales.cymru]
 """
-import concurrent.futures as cf, html, os, re, sys, urllib.request
+import concurrent.futures as cf, html, os, re, sys, urllib.parse, urllib.request
 
 SITE = sys.argv[1] if len(sys.argv) > 1 else "_site"
 LIVE = (sys.argv[2] if len(sys.argv) > 2 else "https://historyofwales.cymru").rstrip("/")
@@ -57,6 +57,40 @@ def check(rel):
     i = next((k for k in range(min(len(got), len(want))) if got[k] != want[k]), min(len(got), len(want)))
     return a, "different", f"built: …{want[max(0, i-40):i+80]}…\n      live:  …{got[max(0, i-40):i+80]}…"
 
+
+def jpeg_size(b):
+    """Width and height from a JPEG's SOF marker, or None when the bytes are not a JPEG (no extra libraries needed)."""
+    if b[:2] != b"\xff\xd8": return None
+    i = 2
+    while i + 9 < len(b):
+        if b[i] != 0xFF: i += 1; continue
+        m = b[i + 1]
+        if m in (0xC0, 0xC1, 0xC2): return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+        i += 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    return None
+
+def today_pictures():
+    """The daily pictures on /en/today and /cy/today must be real 1080 x 1080 JPEGs after every redirect, and the download
+    button must fetch the same file as the picture (audit 14 Dec 2026: a /cards/* redirect made both an HTML page with HTTP 200)."""
+    bad = []
+    for pg in ("/en/today", "/cy/today"):
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(LIVE + pg, headers={"User-Agent": "history-of-wales-live-check"}), timeout=30).read().decode("utf-8", "replace")
+        except Exception as e:
+            bad.append((pg, "missing", f"page: {str(e)[:80]}")); continue
+        for img in re.findall(r'<figure class="today-fig"><img src="([^"]+)"', raw):
+            dl = re.search(r'href="' + re.escape(img) + r'" download=', raw)
+            url = urllib.parse.urljoin(LIVE + pg, html.unescape(img))
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "history-of-wales-live-check"}), timeout=30) as r:
+                    ct, body = r.headers.get("Content-Type", ""), r.read()
+                size = jpeg_size(body)
+            except Exception as e:
+                ct, size = str(e)[:60], None
+            if not ct.startswith("image/jpeg") or size != (1080, 1080) or not dl:
+                bad.append((pg, "missing daily picture", f"{url}: {ct}, size {size}, download link {'ok' if dl else 'does not match'}"))
+    return bad
+
 pages = sorted(os.path.relpath(os.path.join(d, f), SITE) for d, _, fs in os.walk(SITE) for f in fs
                if f.endswith(".html") and f != "404.html" and not f.startswith("google"))
 with cf.ThreadPoolExecutor(16) as ex:
@@ -64,6 +98,7 @@ with cf.ThreadPoolExecutor(16) as ex:
 same = [r for r in res if r[1] == "same"]
 bad = [r for r in res if r[1] != "same" and r[0] not in DAILY]
 daily = [r for r in res if r[1] != "same" and r[0] in DAILY]
+bad += today_pictures()   # checks the pictures can be decoded, not just that the address answers
 print(f"{len(pages)} pages built; {len(same)} the same on {LIVE}; {len(bad)} not the same; "
       f"{len(daily)} pages that change by themselves (daily pages, the quiz leaderboard)")
 for a, kind, note in bad[:200]:

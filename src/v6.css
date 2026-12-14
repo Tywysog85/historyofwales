@@ -776,7 +776,7 @@ html.cy .news-item.is-new .n-t::after { content: "Newydd" }
 .cc-img i { font: 400 2.2rem var(--f-display); font-style: normal; color: color-mix(in srgb, var(--c) 70%, #fff) }
 .cc-img img, .cc-img svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25% }
 .cc-t { padding: .55rem .65rem .7rem; display: grid; gap: .15rem; align-content: start }
-.cc-t b { font: 400 1rem/1.15 var(--f-display) }
+.cc-t { min-width: 0 } .cc-t b { font: 400 1rem/1.15 var(--f-display); overflow-wrap: break-word }
 .cc-t small { font: 500 .75rem var(--f-mono); color: var(--muted); letter-spacing: .02em }
 .cc-no { position: absolute; top: .45rem; left: .45rem; font: 600 .62rem var(--f-mono); background: rgba(8,10,14,.72); color: #ece9e1; padding: .18rem .45rem; border-radius: 999px; z-index: 1 }
 .cc:not(.got) { opacity: .55 }
@@ -1500,6 +1500,7 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 @media (max-width: 600px) { #map .map-legend .c-dates, .sf-row .c-dates { display: none } }
 .toast { width: max-content }
 @media (max-width: 700px) { .cc-row { grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr)); gap: .5rem } }
+@media (max-width: 460px) { .cc-row { grid-template-columns: repeat(2, minmax(0, 1fr)) } }   /* phones: two cards a row so whole names fit (audit, 14 Dec 2026, 390 px) */
 /* ---------- Home: the ways in under the intro (Ifan, 21 Nov 2026: pc-home-buttons and phone-home mock-ups) ----------
    Two pill buttons side by side (Wales in 10 minutes, filled; The twelve ages, outlined), the search box, then three slim cards. */
 .begin-pills { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: .8rem }
@@ -1592,6 +1593,7 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   #people .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; flex-wrap: wrap; overflow: visible; max-width: 100%; -webkit-mask-image: none; mask-image: none; padding: 0; margin-block: 0 }
   #people .chips .chip { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: .45rem; row-gap: .05rem; width: 100%; margin: 0; min-height: 2.75rem; white-space: normal; text-align: left; line-height: 1.25; border-radius: 16px; padding: .45rem .75rem; font-size: .84rem }
   #people .chips .chip > .c-dates { grid-column: 2; grid-row: 2; font-size: .7rem; opacity: .75 }
+  #people .chips .chip { min-width: 0; overflow: hidden } #people .chips .chip > .c-dates { white-space: normal; min-width: 0 }   /* 320 px: the dates wrap, no sideways scroll (audit, 14 Dec 2026) */
   #people .chips .chip > span:not(.c-dates) { grid-column: 3; grid-row: 1 / span 2 }
   #people .chips .chip > i { grid-column: 1; grid-row: 1 }
 }

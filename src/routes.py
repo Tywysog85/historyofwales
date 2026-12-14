@@ -222,8 +222,8 @@ def shim():
             '.observe(d.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["href"]})}catch(e){}'
             'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;fa(a);var h=a.getAttribute("href")||"";'
             'if(h.charAt(0)==="#"){a.setAttribute("href",P+S+h);return}'
-            'var u=a.href.split("#"),N=function(x){return x.split("#")[0]};'
-            'if(u.length>1&&(N(u[0])===N(location.href)||(a.origin===location.origin&&a.pathname===P&&!a.search)))a.setAttribute("href",P+S+"#"+u.slice(1).join("#"))},true)})()</script>\n')
+            'var L;try{L=new URL(h,document.baseURI)}catch(x){return}var u=L.href.split("#"),N=function(x){return x.split("#")[0]};'   # an SVG map pin's a.href is not a string (audit, 14 Dec 2026)
+            'if(u.length>1&&(N(u[0])===N(location.href)||(L.origin===location.origin&&L.pathname===P&&!L.search)))a.setAttribute("href",P+S+"#"+u.slice(1).join("#"))},true)})()</script>\n')
 
 
 HEAD = '<base href="/">\n' + shim()

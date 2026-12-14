@@ -114,7 +114,7 @@
      sim() walks the day as render() lays it out, waiting where a place has not opened yet; late() is how many minutes a
      day arrives after last entry or stays past closing. fit() tries every order of the stops and keeps the one that is
      least late, then shortest; go() drops a stop that still cannot be reached in time and fills the day again. */
-  var MON = new Date().getMonth() + 1, WIN = MON >= 11 || MON <= 2;
+  var MON = new Date().getMonth() + 1, WIN = MON >= 11 || MON <= 2, WIN2 = MON >= 11 || MON <= 3;   /* WIN2: the weekday closures run November to March */
   function hrs(s) { return s.h ? s.h[WIN ? 1 : 0] : null; }
   function sim(route, start, t0, len) {
     var t = t0, prev = start, lunch = D.L[len][5], rows = [];
@@ -250,6 +250,8 @@
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
       (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
+      (WIN2 && s.h && s.h[2] && s.h[2].indexOf(new Date().getDay()) >= 0 ? '<p class="vp-note vp-late">' + T("Closed today: in winter this place shuts on some weekdays (see above). Plan it for another day, or remove it.",
+        "Ar gau heddiw: yn y gaeaf mae’r lle hwn ar gau ar rai diwrnodau o’r wythnos (gweler uchod). Cynlluniwch ef ar gyfer diwrnod arall, neu tynnwch ef.") + "</p>" : "") +
       (lateH && !lateH[2] ? '<p class="vp-note vp-late">' + T("Closed at this time of year: check the official page for any special opening days, or remove it.",
         "Ar gau yr adeg hon o’r flwyddyn: gwiriwch y dudalen swyddogol am unrhyw ddiwrnodau agor arbennig, neu tynnwch ef.") + "</p>" :
        lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",

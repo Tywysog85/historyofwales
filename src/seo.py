@@ -214,6 +214,25 @@ def tidy_desc(desc, limit=160):
     return cut.rstrip(" ,;:–—-") + "…"
 
 
+_DESC_META = re.compile(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")([^"]*)(")')
+
+
+def retidy_descs(page, limit=160):
+    """Cut every search and share description in a finished page back to the limit, counting the decoded characters.
+    The place-name and Cymraeg rules run after tidy_desc and can lengthen a line ("Môn" becomes "Anglesey"); 11 English
+    descriptions reached 161 to 164 characters that way (audit, 14 Dec 2026)."""
+    import html as H
+    head_end = page.find("</head>")
+    if head_end < 0:
+        return page
+    def fix(m):
+        d = H.unescape(m.group(2))
+        if len(d) <= limit:
+            return m.group(0)
+        return m.group(1) + H.escape(tidy_desc(d, limit), quote=True).replace("&#x27;", "'") + m.group(3)
+    return _DESC_META.sub(fix, page[:head_end]) + page[head_end:]
+
+
 # The site's own text is shared under Creative Commons BY-NC 4.0 (see footer() in build.py); photos keep their own licences.
 LICENSE = "https://creativecommons.org/licenses/by-nc/4.0/"
 

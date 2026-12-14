@@ -77,7 +77,8 @@ VISIT = {
                      note=("The keep is open on set days; the grounds belong to the farm below.", "Mae’r gorthwr ar agor ar ddyddiau penodol; mae’r tir yn eiddo i’r fferm islaw.")),
     "dinasemrys": V("nt", NT + "craflwyn-and-beddgelert", "LL55 4NG", "open",
                     note=("Start from the National Trust car park at Craflwyn; the path is steep and rough.", "Dechreuwch o faes parcio’r Ymddiriedolaeth Genedlaethol yng Nghraflwyn; mae’r llwybr yn serth ac yn arw.")),
-    "cricieth": V("cadw", CADW + "castell-cricieth", "LL52 0DP", "ticket"),
+    "cricieth": V("cadw", CADW + "castell-cricieth", "LL52 0DP", "ticket",
+                  note=("From November to March the castle opens only from Friday to Sunday, 10 AM to 4 PM; from the end of March to the start of November it is closed on Tuesdays and Wednesdays. Check Cadw before travelling.", "O fis Tachwedd hyd fis Mawrth dim ond o ddydd Gwener i ddydd Sul y mae’r castell ar agor, 10 y bore hyd 4 y prynhawn; o ddiwedd mis Mawrth hyd ddechrau mis Tachwedd mae ar gau ar ddydd Mawrth a dydd Mercher. Gwiriwch gyda Cadw cyn teithio.")),   # Cadw, checked 14 Dec 2026 (audit)
     "dolforwyn": V("cadw", CADW + "castell-dolforwyn", "", "free"),
     "dryslwyn": V("cadw", CADW + "castell-dryslwyn", "", "free"),
     "carregcennen": V("cadw", CADW + "castell-carreg-cennen", "SA19 6UA", "ticket",
@@ -161,7 +162,8 @@ VISIT = {
     "trerceiri": V("land", "", "", "open",
                    note=("A steep path from the B4417 between Llanaelhaearn and Llithfaen. Please don’t move any stones.", "Llwybr serth o’r B4417 rhwng Llanaelhaearn a Llithfaen. Peidiwch â symud cerrig, os gwelwch yn dda.")),
     "castellhenllys": V(("the Pembrokeshire Coast National Park Authority", "Awdurdod Parc Cenedlaethol Arfordir Penfro"),
-                        "https://www.pembrokeshirecoast.wales/castell-henllys/about-castell-henllys", "SA41 3UR", "ticket"),
+                        "https://www.pembrokeshirecoast.wales/castell-henllys/about-castell-henllys", "SA41 3UR", "ticket",
+                        note=("From November to March the village opens from Wednesday to Sunday, 10 AM to 3 PM, last admission 2 PM, and is closed on Mondays and Tuesdays. Check the National Park’s page before travelling.", "O fis Tachwedd hyd fis Mawrth mae’r pentref ar agor o ddydd Mercher i ddydd Sul, 10 y bore hyd 3 y prynhawn, mynediad olaf 2 y prynhawn, ac ar gau ar ddydd Llun a dydd Mawrth. Gwiriwch dudalen y Parc Cenedlaethol cyn teithio.")),   # pembrokeshirecoast.wales, checked 14 Dec 2026 (audit)
     "brynceliddu": V("cadw", CADW + "bryn-celli-ddu-burial-chamber", "LL61 6EQ", "free"),
     "pentreifan": V("cadw", CADW + "pentre-ifan-burial-chamber", "SA41 3TZ", "free"),
     "barclodiad": V("cadw", CADW + "barclodiad-y-gawres-burial-chamber", "LL63 5TE", "free",
@@ -194,7 +196,8 @@ VISIT = {
     "caerffili": V("cadw", CADW + "caerphilly-castle", "CF83 1JD", "ticket"),
     "rhaglan": V("cadw", CADW + "raglan-castle", "NP15 2BT", "ticket"),
     "chepstow": V("cadw", CADW + "chepstow-castle", "NP16 5EY", "ticket"),
-    "tretower": V("cadw", CADW + "tretower-court-and-castle", "NP8 1RF", "ticket"),
+    "tretower": V("cadw", CADW + "tretower-court-and-castle", "NP8 1RF", "ticket",
+                  note=("From November to March it opens from Wednesday to Sunday, 10 AM to 4 PM, and is closed on Mondays and Tuesdays. Check Cadw before travelling.", "O fis Tachwedd hyd fis Mawrth mae ar agor o ddydd Mercher i ddydd Sul, 10 y bore hyd 4 y prynhawn, ac ar gau ar ddydd Llun a dydd Mawrth. Gwiriwch gyda Cadw cyn teithio.")),   # Cadw, checked 14 Dec 2026 (audit)
     "blaenavon": V("cadw", CADW + "blaenavon-ironworks", "NP4 9RN", "ticket",
                    note=("In winter (2 November to 29 March) open 10am to 4pm on Friday to Sunday only, closed Monday to Thursday. The Valleys day out has its own plan for winter weekdays.", "Yn y gaeaf (2 Tachwedd hyd 29 Mawrth) ar agor 10am hyd 4pm o ddydd Gwener i ddydd Sul yn unig, ar gau o ddydd Llun i ddydd Iau. Mae gan ddiwrnod allan y Cymoedd ei gynllun ei hun ar gyfer dyddiau gwaith yn y gaeaf."),
                    also=[("amg", "https://museum.wales/bigpit/", "Big Pit National Coal Museum (free)", "Amgueddfa Lofaol Cymru, y Pwll Mawr (am ddim)")]),
