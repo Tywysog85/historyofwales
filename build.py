@@ -4044,7 +4044,7 @@ SYMBOL_PAGES = {"dragon": "legend-dragons.html", "anthem": "event-hen-wlad-fy-nh
                 "dwynwen": "legend-dwynwen.html", "leek": "story-the-leek.html", "daffodil": "story-the-daffodil.html",
                 "harp": "story-the-welsh-harp.html", "lovespoon": "story-lovespoons.html", "mari": "story-mari-lwyd.html",
                 "costume": "story-welsh-costume.html", "choir": "story-male-voice-choirs.html", "calennig": "story-calennig.html",
-                "awen": "story-the-awen.html"}
+                "awen": "story-the-awen.html", "cross": "person-arthur.html#the-cross-on-arthurs-shoulders"}
 
 
 def symbols_page():
