@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Sutton Hoo: Was a British King Buried in the Ship?", "Sutton Hoo: Ai Brenin Brythonig a Gladdwyd yn y Llong?",
+     "A new long read: the British side of Sutton Hoo, from the three British hanging bowls and the millefiori glass on the king’s gold clasps to the sceptre made in a British tradition of kingship, the title Bretwalda, ‘ruler of Britain’, and the age of Cadfan and Cadwallon.",
+     "Erthygl newydd: ochr Frythonig Sutton Hoo, o’r tair padell grog Frythonig a’r gwydr millefiori ar glaspiau aur y brenin i’r deyrnwialen a wnaed mewn traddodiad Brythonig o frenhiniaeth, y teitl Bretwalda, ‘rheolwr Prydain’, ac oes Cadfan a Chadwallon.",
+     "story-sutton-hoo-british-king.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
