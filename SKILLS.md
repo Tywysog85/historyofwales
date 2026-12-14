@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Heralds' pedigrees for family questions (14 Dec 2026):** Weaver's *Visitation of Herefordshire 1569* (archive.org `visitationofhere00cookrich` djvu text) and The Genealogist n.s. XII (fmg.ac PDF, `pdftotext`) answer "who married whom" searches; a long read's own Commons pictures need an `EXTRA` line in `src/pictures.py` when used as the WIRE `c:` picture, and `PHOTO_PAUSE=30 python3 tools/fetch_photos.py` worked from the cloud after the first build stopped on them. Titles over 65 characters stop the build: put the searched names first.
 - **Five savings (8 Dec 2026, Ifan, standing):** the SAVING line, pasted into every scheduled task prompt (and into every send_later a run books for itself): "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Combined night run: Library, Welsh Journals and Epynt stories share the Epynt task at 1:25 AM (same order, one build/PR). The PC has no build job: builds stay one per job in the cloud.
 Short forms; full wording in the archive (see the pointer at the end).
 **Added 10–12 Dec (full text archive lines 3485–3493)**

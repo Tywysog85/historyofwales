@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Richard Monnington and Catherine Scudamore: Glyndŵr’s Daughters", "Richard Monnington a Catherine Scudamore: Merched Glyndŵr",
+     "A new long read: the daughters of Owain Glyndŵr and the Herefordshire families they married into, Margaret and Sir Richard Monnington, Alys and the Scudamores of Kentchurch, Janet and the Crofts, the two Katherine Scudamores who later married Richard Moningtons, and the tradition that Owain spent his last years with his daughters and lies at Monnington Straddel.",
+     "Erthygl newydd: merched Owain Glyndŵr a theuluoedd swydd Henffordd y priodasant iddynt, Marged a Syr Richard Monnington, Alis a Scudamores Llan-gain, Janet a’r Croftiaid, y ddwy Katherine Scudamore a briododd â Richard Monington wedyn, a’r traddodiad i Owain dreulio’i flynyddoedd olaf gyda’i ferched a’i fod yn gorwedd ym Monnington Straddel.",
+     "story-glyndwrs-daughters.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
