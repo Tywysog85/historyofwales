@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Ceiriog, Islwyn, Huw Morys, Twm o’r Nant, Edmwnd Prys and More Iolo Goch", "Ceiriog, Islwyn, Huw Morys, Twm o’r Nant, Edmwnd Prys a Rhagor o Iolo Goch",
+     "Thirteen new pages of whole poems: Ceiriog’s mountain songs and the words he wrote for the old airs, Islwyn’s Storm and his hymns, Huw Morys of Pontymeibion on crown and love, Twm o’r Nant’s songs from his interludes, Edmwnd Prys’s psalms with “Yr Arglwydd yw fy Mugail clau”, and four more poems of Iolo Goch.",
+     "Tair tudalen ar ddeg newydd o gerddi cyfan: caneuon mynydd Ceiriog a’r geiriau a luniodd i’r hen alawon, Storm Islwyn a’i emynau, Huw Morys o Bontymeibion ar y goron a chariad, caneuon Twm o’r Nant o’i anterliwtiau, salmau Edmwnd Prys gydag “Yr Arglwydd yw fy Mugail clau”, a phedair cerdd arall gan Iolo Goch.",
+     "text-ceiriog-mountain-home.html"),
     ("2026-12-14", "The Tithe War, 1886–1891", "Rhyfel y Degwm, 1886–1891",
      "A new long read: how the chapel farmers of Wales stood against the tithe, from Thomas Gee and Y Faner and the horns that called the people out at Llangwm and Mochdre, to the Tithe Act of 1891 and the road to the Church in Wales in 1920.",
      "Erthygl newydd: sut y safodd ffermwyr capel Cymru yn erbyn y degwm, o Thomas Gee a’r Faner a’r cyrn a alwai’r bobl allan yn Llangwm a Mochdre, hyd Ddeddf y Degwm 1891 a’r ffordd at yr Eglwys yng Nghymru yn 1920.",
