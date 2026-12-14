@@ -14,6 +14,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Existing pages straight to 10+ minutes (about 350 a week): the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt, then /mnt/project-files/stats/gsc-short-pages-4dec.md; searched and visited pages (/mnt/project-files/seo/visited-pages-check-9dec.md) to 10+ with new titles.
 - Book pages batch 4 (Mon 14 to Tue 15 Dec; items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`, plus Library long reads 71 to 78); batch 5 from Wed 16 Dec.
 - Streams: castles, saints, poets' poems (about 15 a week), cantrefi, abbeys and churches (`notes/cathedrals-abbeys-todo.md`, hub /en/churches), dams (`notes/dams-reservoirs-todo.md`), the 36 hillforts (`/mnt/project-files/hillforts/list.md`), Epynt-style lost-place stories (Powys first), Dictionary people and Coflein sites (PC needs Allow), new topics, Archaeologia Cambrensis, site-review fixes, Sutton Hoo, audio off.
+- Welsh remedies section (Ifan approved 14 Dec): hub + 22 pages, 3 a night at 1:47 AM, Thu 17 to Thu 24 Dec (brief `/mnt/project-files/remedies/brief.md`, remedies thread).
 - The 11 newest university pages need In Brief and FAQ (all 33 live 9 Dec).
 - Mondays: Cysill and the weekly search improvements. The 15th of each month: can the old-address forwarding come out?
 
@@ -28,7 +29,7 @@ Done: Gildas and Nennius (Giles 1848), Bede (Giles 1847), Richard of Cirencester
 Pages:
 - The pages from Ifan's stats to 10 minutes (English and Welsh): Joseph of Arimathea (title "c. AD 63"), Printing comes to Wales, Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton-on-Dee, Book of Aneirin, Black Death, Rising of Rhys ap Maredudd, Welsh for every child, Strata Florida, Council at Aberdyfi, Phil Bennett, Waldo Williams, Owain Gwynedd, Gododdin, Tonypandy, Coins, Coal, Gwenffrewi.
 - Every page Google shows (about 314) to 10 minutes, biggest first; with better search titles and descriptions for the pages nearest the top 10 (Tonypandy riots, Welsh Tract, Welsh bow, Britannia Bridge, Owain Gwynedd, Chirk Castle).
-- Physicians of Myddfai companion, with remedies, herbs and pictures (old translation left untouched).
+- Physicians of Myddfai companion, with remedies, herbs and pictures (old translation left untouched); see the remedies section above.
 - Hen Wlad Fy Nhadau (the anthem), Mark Williams, Iestyn ap Gwrgant: 10 minutes each. King Lucius and the Brut kings: 5 minutes.
 - More little-known stories (Ifan wants more).
 - The classical writers on Britain (Greek and Latin): English beside each, ask Ifan which translation first.

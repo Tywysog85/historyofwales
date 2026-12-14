@@ -42,7 +42,9 @@
   "Derek Renn’s plan of the islands and defences (figure 110)": "Cynllun Derek Renn o’r ynysoedd a’r amddiffynfeydd (ffigur 110)",
   "Heneb’s archaeological record for the Great Hall": "Cofnod archaeolegol Heneb o’r Neuadd Fawr",
   "Fullscreen is unavailable in this browser or embed.": "Does dim sgrin gyfan ar gael yn y porwr hwn.",
-  "The 3D scene needs WebGL 2. Open this page in a browser with hardware acceleration enabled.": "Mae angen WebGL 2 ar yr olygfa 3D. Agorwch y dudalen hon mewn porwr gyda chyflymu caledwedd ymlaen."
+  "The 3D scene needs WebGL 2. Open this page in a browser with hardware acceleration enabled.": "Mae angen WebGL 2 ar yr olygfa 3D. Agorwch y dudalen hon mewn porwr gyda chyflymu caledwedd ymlaen.",
+  "Raise bridge": "Codi’r bont",
+  "Lower bridge": "Gostwng y bont"
  },
  "attr": {
   "Enter fullscreen": "Sgrin gyfan",
