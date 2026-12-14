@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "In the Library: Under Milk Wood and Two More Books by Dylan Thomas", "Yn y Llyfrgell: Under Milk Wood a Dau Lyfr Arall gan Dylan Thomas",
+     "Dylan Thomas’s Under Milk Wood is now in the Library in full, in two parts: one Spring day in the sea-town of Llareggub, from night to night. With it come all ten stories of Portrait of the Artist as a Young Dog (1940), his Swansea boyhood and youth, and the whole of A Child’s Christmas in Wales.",
+     "Mae Under Milk Wood gan Dylan Thomas bellach yn y Llyfrgell yn llawn, mewn dwy ran: un dydd o Wanwyn yn nhref glan môr Llareggub, o nos hyd nos. Gyda hi daw deg stori Portrait of the Artist as a Young Dog (1940), ei fachgendod a’i ieuenctid yn Abertawe, ac A Child’s Christmas in Wales yn gyfan.",
+     "library-dylan-under-milk-wood.html"),
     ("2026-12-14", "Richard Monnington and Catherine Scudamore: Glyndŵr’s Daughters", "Richard Monnington a Catherine Scudamore: Merched Glyndŵr",
      "A new long read: the daughters of Owain Glyndŵr and the Herefordshire families they married into, Margaret and Sir Richard Monnington, Alys and the Scudamores of Kentchurch, Janet and the Crofts, the two Katherine Scudamores who later married Richard Moningtons, and the tradition that Owain spent his last years with his daughters and lies at Monnington Straddel.",
      "Erthygl newydd: merched Owain Glyndŵr a theuluoedd swydd Henffordd y priodasant iddynt, Marged a Syr Richard Monnington, Alis a Scudamores Llan-gain, Janet a’r Croftiaid, y ddwy Katherine Scudamore a briododd â Richard Monington wedyn, a’r traddodiad i Owain dreulio’i flynyddoedd olaf gyda’i ferched a’i fod yn gorwedd ym Monnington Straddel.",
