@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Richard Monnington and Catherine Scudamore: Glyndŵr’s Daughters", "Richard Monnington a Catherine Scudamore: Merched Glyndŵr",
+     "A new long read: the daughters of Owain Glyndŵr and the Herefordshire families they married into, Margaret and Sir Richard Monnington, Alys and the Scudamores of Kentchurch, Janet and the Crofts, the two Katherine Scudamores who later married Richard Moningtons, and the tradition that Owain spent his last years with his daughters and lies at Monnington Straddel.",
+     "Erthygl newydd: merched Owain Glyndŵr a theuluoedd swydd Henffordd y priodasant iddynt, Marged a Syr Richard Monnington, Alis a Scudamores Llan-gain, Janet a’r Croftiaid, y ddwy Katherine Scudamore a briododd â Richard Monington wedyn, a’r traddodiad i Owain dreulio’i flynyddoedd olaf gyda’i ferched a’i fod yn gorwedd ym Monnington Straddel.",
+     "story-glyndwrs-daughters.html"),
     ("2026-12-14", "Nine New Hillfort Pages", "Naw Tudalen Newydd am Fryngaerau",
      "Nine new ten-minute reads in English and Cymraeg on the hillforts of Wales: the Breiddin, Caradog’s hill above the Severn; Llanymynech Hill and its Iron Age copper mine; Moel y Gaer, Rhosesmor, the planned hill village; Foel Fenlli, the hill of King Benlli; Pen Dinas above Aberystwyth; Garn Boduan, the dwelling of Buan; Dinas Dinlle, Lleu’s fort by the sea; Twmbarlwm above Risca; and Sudbrook Camp on the Severn shore.",
      "Naw darlleniad deg munud newydd yn Saesneg a Chymraeg am fryngaerau Cymru: y Breiddin, bryn Caradog uwchben Hafren; Bryn Llanymynech a’i fwynglawdd copr o Oes yr Haearn; Moel y Gaer, Rhosesmor, y pentref bryn a gynlluniwyd; Moel Fenlli, bryn y Brenin Benlli; Pen Dinas uwchben Aberystwyth; Garn Boduan, trigfan Buan; Dinas Dinlle, caer Lleu ar lan y môr; Twmbarlwm uwchben Rhisga; a Chaer Sudbrook ar lan Hafren.",
