@@ -44,6 +44,7 @@ def _read(i, ext):
 
 FIGS = {}
 EXTRA = {}
+BUTTON = {}   # "button": [en, cy] in the .json: the words of the "Read ... in full" button at the top (audit, 11 Dec 2026: Iolo's two poems)
 for _f in sorted(os.listdir(_DIR)):
     if not _f.endswith(".json"):
         continue
@@ -65,4 +66,8 @@ for _f in sorted(os.listdir(_DIR)):
     FIGS[f"wf-{_id}"] = full(tuple(_m["title"]), _cy, _en, tuple(_m["where"]), _m.get("url", ""), labels=_lab, olang=_lang, **_kw)
     _note = NOTES[_m["note"]] if isinstance(_m["note"], str) else tuple(_m["note"])
     _h = ("## The whole text", "## Y testun cyfan") if _prose else ("## The whole poem", "## Y gerdd gyfan")
+    if _m.get("heading"):
+        _h = ("## " + _m["heading"][0], "## " + _m["heading"][1])
+    if _m.get("button"):
+        BUTTON[_id] = tuple(_m["button"])
     EXTRA[_id] = ([_h[0], _note[0], f"!! wf-{_id}"], [_h[1], _note[1], f"!! wf-{_id}"])

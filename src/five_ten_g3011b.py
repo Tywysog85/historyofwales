@@ -615,7 +615,7 @@ _c("tg3011b-swr-stead", ("Stead, 1905", "Stead, 1905"), _SWRT + ", pp. 54–66: 
     "movement is not of me … it is of God’; the Singing Sisters ‘go with me wherever I go’; asked if he would go to England: "
     "‘No. To North Wales next. They say North Wales is stony cold, but I believe the Holy Spirit will work there also’; the "
     "Revival began in Cardiganshire, with a girl at a meeting in a Cardigan village: ‘If no one else will, then I must say "
-    "that I love the Lord Jesus Christ with all my heart’; the British Navy steams on Welsh coal, and Welsh religious "
+    "that I love the Lord Jesus Christ with all my heart’; the British Navy steams on Welsh coal, and Welsh religious "  # feelings-ok (quotation)
     "enthusiasm may give as compelling an impulse to the churches of the world; ‘the flame of Welsh religious enthusiasm as "
     "smokeless as its coal’, with no advertisements, brass bands, posters or tents; on Sunday night no note from the organ "
     "pipes; Mardy, a village of 5,000, where the miners taxed themselves to build an institute, hall, library and reading "

@@ -123,7 +123,7 @@ P_EN = [
     "There is even a Welsh thread in the modern edition. In his preface Friedrich Brie thanked Mr William Wynne of Peniarth, in Merioneth, for the loan of manuscripts from the great Welsh library at Peniarth, home of so many of the treasures of Welsh writing, so that the house that kept the Welsh Bruts helped to print the English one.[[cite:bk-brut-chronicles-pref]]",
     "## Reading More",
     "Friedrich Brie’s edition, The Brut, or The Chronicles of England, Part I (Early English Text Society, Original Series 131, 1906) and Part II (Original Series 136, 1908), is free to read on the Internet Archive; the Prologue and the first five chapters, Albina to the death of Brutus, take only half an hour, and the Middle English is easier than it looks once you read it aloud. For the Welsh side of the story, read the Brut Tysilio in this site’s Library, in Peter Roberts’s translation of 1811, and my pages on the Bruts, on Brutus and on the kings of the Britons.",
-    "For me, the English Brut is the finest compliment Wales was ever paid. For three hundred years England opened its own history with the history of the Britons, the people of Brutus and Camber, Lud and Arthur, and every English reader learned that before there was an England, there was Britain, and the Britons were the Cymry.",
+    "The English Brut is the finest compliment Wales was ever paid. For three hundred years England opened its own history with the history of the Britons, the people of Brutus and Camber, Lud and Arthur, and every English reader learned that before there was an England, there was Britain, and the Britons were the Cymry.",
 ]
 
 P_CY = [
@@ -181,7 +181,7 @@ P_CY = [
     "Mae hyd yn oed edau Gymreig yn yr argraffiad modern. Yn ei ragair diolchodd Friedrich Brie i Mr William Wynne o Beniarth, ym Meirionnydd, am fenthyg llawysgrifau o lyfrgell Gymreig fawr Peniarth, cartref cynifer o drysorau llên Cymru, fel bod y tŷ a gadwodd y Brutiau Cymraeg wedi helpu i argraffu’r un Saesneg.[[cite:bk-brut-chronicles-pref]]",
     "## Darllen Rhagor",
     "Mae argraffiad Friedrich Brie, The Brut, or The Chronicles of England, Rhan I (Early English Text Society, Original Series 131, 1906) a Rhan II (Original Series 136, 1908), i’w ddarllen am ddim ar yr Internet Archive; dim ond hanner awr a gymer y Prolog a’r pum pennod gyntaf, o Albina hyd farw Brutus, ac mae’r Saesneg Canol yn haws nag y mae’n edrych unwaith y’i darllenir yn uchel. Am ochr Gymreig y stori, darllenwch Brut Tysilio yn Llyfrgell y wefan hon, yng nghyfieithiad Peter Roberts o 1811, a’m tudalennau ar y Brutiau, ar Frutus ac ar frenhinoedd y Brythoniaid.",
-    "I mi, y Brut Saesneg yw’r deyrnged orau a dalwyd i Gymru erioed. Am dri chan mlynedd agorai Lloegr ei hanes ei hun â hanes y Brythoniaid, pobl Brutus a Chamber, Lludd ac Arthur, a dysgai pob darllenydd Saesneg mai cyn bod Lloegr roedd Prydain, ac mai’r Cymry oedd y Brythoniaid.",
+    "Y Brut Saesneg yw’r deyrnged orau a dalwyd i Gymru erioed. Am dri chan mlynedd agorai Lloegr ei hanes ei hun â hanes y Brythoniaid, pobl Brutus a Chamber, Lludd ac Arthur, a dysgai pob darllenydd Saesneg mai cyn bod Lloegr roedd Prydain, ac mai’r Cymry oedd y Brythoniaid.",
 ]
 
 TITLE = "The Brut, or Chronicles of England: How England’s Own History Began With Brutus"

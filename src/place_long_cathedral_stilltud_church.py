@@ -167,8 +167,7 @@ LONG["stilltud-church"] = dict(
         "weather, stand the Houelt Cross, the Samson Cross and the Samson Pillar, with the other carved stones of the old "
         "monastery.[[cite:g08-vale-stilltud]] The National Churches Trust calls it the finest collection of early Christian "
         "crosses and stones in Wales outside the National Museum, among them crosses to Welsh kings and to Saints Illtud and "
-        "Samson.[[cite:g83-nct-llanilltud]] Standing among them, I feel closer to the age of the saints than almost anywhere "
-        "else in Wales: these are the stones the monks of Illtud’s house carved and read.",
+        "Samson.[[cite:g83-nct-llanilltud]] Few places in Wales stand closer to the age of the saints: these are the stones the monks of Illtud’s house carved and read.",
         "## The Bell of Illtud",
         "The town of Llanilltud Fawr kept its own memory of the saint. Over the old town hall hung a bell said to have been "
         "given to Illtud, and when it was taken down in 1815 it was found to bear the words ‘Ora pro nobis, Sancte Iltute’, "
@@ -295,7 +294,7 @@ LONG["stilltud-church"] = dict(
         "tywydd, saif Croes Houelt, Croes Samson a Philer Samson, gyda meini cerfiedig eraill yr hen fynachlog.[[cite:g08-vale-stilltud]] "
         "Dywed yr Ymddiriedolaeth Eglwysi Genedlaethol mai hwn yw’r casgliad gorau o groesau a meini Cristnogol cynnar yng "
         "Nghymru y tu allan i’r Amgueddfa Genedlaethol, ac yn eu plith groesau i frenhinoedd Cymru ac i Illtud a Samson.[[cite:g83-nct-llanilltud]] "
-        "Wrth sefyll yn eu canol, teimlaf yn nes at oes y saint nag yn unman bron yng Nghymru: dyma’r meini a gerfiodd ac a "
+        "Prin yw’r lleoedd yng Nghymru sy’n nes at oes y saint: dyma’r meini a gerfiodd ac a "
         "ddarllenodd mynachod tŷ Illtud.",
         "## Cloch Illtud",
         "Cadwodd tref Llanilltud Fawr ei chof ei hun am y sant. Dros yr hen neuadd dref hongiai cloch y dywedid iddi gael ei "

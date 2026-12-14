@@ -125,7 +125,7 @@ P_EN = [
     "-> person-cadwaladr.html | Cadwaladr the Blessed",
     "## Reading More",
     "The whole line of kings is in Peter Roberts’s The Chronicle of the Kings of Britain (1811), with his index of the reigns and their years; it is free to read online and in this site’s Library. Geoffrey of Monmouth tells the same line in Latin, in his History of the Kings of Britain, here in the 1842 English revised by J. A. Giles. The long reads linked on this page tell the greatest of the kings in full.",
-    "For me, this list is one of the treasures of Wales. The Cymry kept the names of their kings in order for more than two thousand years, copied them from book to book, and set them at the head of their own family lines. Read them slowly and you hear the whole story of the island in a single breath, from the ships of Troy to the last king of the Britons.",
+    "This list is one of the treasures of Wales. The Cymry kept the names of their kings in order for more than two thousand years, copied them from book to book, and set them at the head of their own family lines. Read them slowly and you hear the whole story of the island in a single breath, from the ships of Troy to the last king of the Britons.",
 ]
 
 
@@ -202,7 +202,7 @@ P_CY = [
     "-> person-cadwaladr.html | Cadwaladr Fendigaid",
     "## Darllen Rhagor",
     "Mae’r holl linach o frenhinoedd yn The Chronicle of the Kings of Britain gan Peter Roberts (1811), gyda’i fynegai i’r teyrnasiadau a’u blynyddoedd; mae am ddim i’w ddarllen ar-lein ac yn Llyfrgell y wefan hon. Mae Sieffre o Fynwy yn adrodd yr un llinach yn Lladin, yn ei Hanes Brenhinoedd Prydain, yma yn Saesneg 1842 a ddiwygiwyd gan J. A. Giles. Mae’r erthyglau hir y mae dolenni iddynt ar y dudalen hon yn adrodd hanes y mwyaf o’r brenhinoedd yn llawn.",
-    "I mi, mae’r rhestr hon yn un o drysorau Cymru. Cadwodd y Cymry enwau eu brenhinoedd yn eu trefn am dros ddwy fil o flynyddoedd, eu copïo o lyfr i lyfr, a’u gosod ar ben eu hachau eu hunain. Darllenwch hwy’n araf ac fe glywch holl hanes yr ynys ar un anadl, o longau Troea hyd frenin olaf y Brythoniaid.",
+    "Mae’r rhestr hon yn un o drysorau Cymru. Cadwodd y Cymry enwau eu brenhinoedd yn eu trefn am dros ddwy fil o flynyddoedd, eu copïo o lyfr i lyfr, a’u gosod ar ben eu hachau eu hunain. Darllenwch hwy’n araf ac fe glywch holl hanes yr ynys ar un anadl, o longau Troea hyd frenin olaf y Brythoniaid.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

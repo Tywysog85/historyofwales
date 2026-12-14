@@ -104,7 +104,7 @@ AUTHORS = [
          shelf="britons",
          en="Writer whose After the Flood (1995) took the old British records at their word: Nennius’s table of the nations, the Welsh Brut’s eyewitness record of Caesar’s war, and the line of British kings from Brutus, kept, he wrote, by ‘those Welsh scholars of old’.",
          cy="Awdur a gymerodd yr hen gofnodion Brythonig ar eu gair yn After the Flood (1995): tabl cenhedloedd Nennius, cofnod llygad-dyst y Brut Cymraeg o ryfel Cesar, a llinach brenhinoedd y Brythoniaid o Frutus, a gadwyd, meddai, gan ‘those Welsh scholars of old’."),
-    dict(id="caleb-howells", name="Caleb Howells", match=["Caleb Howells"], dates="", link="",
+    dict(id="caleb-howells", name="Caleb Howells", match=["Caleb Howells"], dates="", link="person-caleb-howells.html",
          shelf="kings",
          en="Historian and writer who takes the old British histories seriously. In King Arthur: The Man Who Conquered Europe he argues that Arthur was a real king whose wars in Europe really happened, and in The Trojan Kings of Britain he weighs the story of Brutus and finds history behind it.",
          cy="Hanesydd ac awdur sy’n cymryd hen hanesion Prydain o ddifrif. Yn King Arthur: The Man Who Conquered Europe mae’n dadlau mai brenin go iawn oedd Arthur a bod ei ryfeloedd yn Ewrop wedi digwydd yn wir, ac yn The Trojan Kings of Britain mae’n pwyso hanes Brutus ac yn canfod hanes y tu ôl iddo."),

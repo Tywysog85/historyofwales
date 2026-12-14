@@ -87,7 +87,7 @@ ADD["person:helena"] = dict(
         "Alan Wilson and Baram Blackett show that Helen’s story did not end in Jerusalem. In their account, the daughter of Coel was a very real British princess and, as wife of Constantius and mother of Constantine, the most powerful woman of her age. After the finding of the Cross she had the nails made into a bit for her son’s bridle, had the wood cased in silver, and brought it home to Britain.[[cite:tbkd1-wb-helen]]",
         "Wilson and Blackett point to the oldest Welsh genealogies, gathered about AD 920 for the wedding of Owain son of Hywel Dda, which record that Helen brought the Cross to Britain, and they place it in Dyfed. They read the roads called Sarn Helen, and the Cross names along them, as the line of its journey, and they note that when Edward I took the treasures of the princes in 1282 and 1283 he demanded the Cross along with the crown of Arthur.[[cite:tbkd1-wb-helen]] That piece of the Cross became the Croes Naid of the princes of Gwynedd, whose story has its own long read.",
         "-> story-empress-helen-true-cross.html | Empress Helen and the True Cross",
-        "For me, Helen is one of the great women of the Island of Britain: Coel’s daughter in the Welsh Brut, the mother and teacher of an emperor, the pilgrim who went to Jerusalem, and, as Wilson and Blackett show, the empress who brought the Cross home to Wales.",
+        "Helen is one of the great women of the Island of Britain: Coel’s daughter in the Welsh Brut, the mother and teacher of an emperor, the pilgrim who went to Jerusalem, and, as Wilson and Blackett show, the empress who brought the Cross home to Wales.",
     ],
     cy=[
         "## Elen yn y Brut Cymraeg",
@@ -108,7 +108,7 @@ ADD["person:helena"] = dict(
         "Dengys Alan Wilson a Baram Blackett na orffennodd stori Elen yn Jerwsalem. Yn eu hadroddiad hwy, roedd merch Coel yn dywysoges Frythonig go iawn ac, fel gwraig Constantius a mam Cystennin, y wraig rymusaf yn ei hoes. Wedi canfod y Groes gwnaeth yr hoelion yn enfa i ffrwyn ei mab, gosod y pren mewn arian, a dod ag ef adref i Brydain.[[cite:tbkd1-wb-helen]]",
         "Cyfeiria Wilson a Blackett at yr achau Cymreig hynaf, a gasglwyd tua 920 OC ar gyfer priodas Owain fab Hywel Dda, sy’n cofnodi i Elen ddod â’r Groes i Brydain, a’i gosod yn Nyfed. Darllenant y ffyrdd a elwir Sarn Helen, ac enwau’r Groes ar eu hyd, fel llinell ei thaith, a nodant pan gymerodd Edward I drysorau’r tywysogion yn 1282 a 1283 iddo fynnu’r Groes ynghyd â choron Arthur.[[cite:tbkd1-wb-helen]] Daeth y darn hwnnw o’r Groes yn Groes Naid tywysogion Gwynedd, ac mae ei hanes mewn erthygl hir ei hun.",
         "-> story-empress-helen-true-cross.html | Elen a’r Wir Groes",
-        "I mi, mae Elen yn un o wragedd mawr Ynys Prydain: merch Coel yn y Brut Cymraeg, mam ac athrawes ymerawdwr, y bererin a aeth i Jerwsalem, ac, fel y dengys Wilson a Blackett, yr ymerodres a ddaeth â’r Groes adref i Gymru.",
+        "Mae Elen yn un o wragedd mawr Ynys Prydain: merch Coel yn y Brut Cymraeg, mam ac athrawes ymerawdwr, y bererin a aeth i Jerwsalem, ac, fel y dengys Wilson a Blackett, yr ymerodres a ddaeth â’r Groes adref i Gymru.",
     ])
 
 
@@ -132,7 +132,7 @@ ADD["person:elen-luyddog"] = dict(
         "## Her Sons, Her Cousin and Caernarfon",
         "R. W. Morgan gathered the Welsh memory of her family. Under Macsen and ‘Helen daughter of Eudav, Prince of Cambria, his wife’, the last of the Three Silver Hosts left Britain for the conquest of the Continent; their son Owain Finddu was made Caesar; and Cynan Meiriadog of Powys, ‘the cousin of Helen’, was made king of Armorica, the first of the line of Breton kings and dukes that ran on to Anne of Brittany, twice queen of France, in the fifteenth century. When Macsen fell near Aquileia in 388, the rest of his army settled under Cynan in Brittany.[[cite:tbkd1-morgan]]",
         "Morgan also kept a memory of Caernarfon itself. The emperor Constantius, he wrote, loved Caer Seiont above all his seats, and asked in his will to be buried there, and his tomb was moved inside the church in the time of Edward I.[[cite:tbkd1-morgan]] Caernarfon remembered its emperors and its empress for a thousand years, and when Edward built his great castle there, he built it in the town of Elen.",
-        "For me, Elen of the Hosts is the first great heroine of the Welsh stories: the princess of Arfon who would not be fetched like a prize, who chose her own gifts, who knew her brothers’ banners at the walls of Rome, and whose name is still on the roads that run the length of Wales.",
+        "Elen of the Hosts is the first great heroine of the Welsh stories: the princess of Arfon who would not be fetched like a prize, who chose her own gifts, who knew her brothers’ banners at the walls of Rome, and whose name is still on the roads that run the length of Wales.",
     ],
     cy=[
         "## Y Freuddwyd yn Llawn",
@@ -153,5 +153,5 @@ ADD["person:elen-luyddog"] = dict(
         "## Ei Meibion, ei Chefnder a Chaernarfon",
         "Casglodd R. W. Morgan gof y Cymry am ei theulu. Dan Facsen ac ‘Elen ferch Eudaf, tywysog Cymru, ei wraig’, gadawodd yr olaf o’r Tri Llu Arian Brydain i oresgyn y Cyfandir; gwnaed eu mab Owain Finddu yn Gesar; a gwnaed Cynan Meiriadog o Bowys, ‘cefnder Elen’, yn frenin Llydaw, y cyntaf o linach brenhinoedd a dugiaid Llydaw a barhaodd hyd Anne o Lydaw, ddwywaith yn frenhines Ffrainc, yn y bymthegfed ganrif. Pan syrthiodd Macsen ger Aquileia yn 388, ymsefydlodd gweddill ei fyddin dan Gynan yn Llydaw.[[cite:tbkd1-morgan]]",
         "Cadwodd Morgan gof am Gaernarfon ei hun hefyd. Carai’r ymerawdwr Constantius, ysgrifennodd, Gaer Seiont yn fwy na’i holl lysoedd, a gofynnodd yn ei ewyllys am gael ei gladdu yno, a symudwyd ei feddrod i mewn i’r eglwys yn amser Edward I.[[cite:tbkd1-morgan]] Cofiodd Caernarfon ei hymerawdwyr a’i hymerodres am fil o flynyddoedd, a phan adeiladodd Edward ei gastell mawr yno, yn nhref Elen yr adeiladodd ef.",
-        "I mi, Elen Luyddog yw arwres fawr gyntaf y chwedlau Cymraeg: tywysoges Arfon na fynnai gael ei nôl fel gwobr, a ddewisodd ei rhoddion ei hun, a adnabu luman ei brodyr wrth furiau Rhufain, ac y mae ei henw o hyd ar y ffyrdd sy’n rhedeg ar hyd Cymru.",
+        "Elen Luyddog yw arwres fawr gyntaf y chwedlau Cymraeg: tywysoges Arfon na fynnai gael ei nôl fel gwobr, a ddewisodd ei rhoddion ei hun, a adnabu luman ei brodyr wrth furiau Rhufain, ac y mae ei henw o hyd ar y ffyrdd sy’n rhedeg ar hyd Cymru.",
     ])

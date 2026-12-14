@@ -484,6 +484,7 @@ CSS = """
 .rc-go { position: absolute; inset: auto 0 0; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; padding: 1rem; background: linear-gradient(0deg, #101918e6, transparent) }
 .rc-go small { color: #f1eadb; width: 100% }
 .rc-go small.rc-full { font-weight: 700; margin-bottom: -.4rem }
+html:not(.js) .rc-go { display: none }  /* without JavaScript the viewer cannot run: the picture and the words stay (audit, 11 Dec 2026) */
 .rc-stage.on { aspect-ratio: auto; height: min(82vh, 760px) }
 .rc-stage iframe { width: 100%; height: 100%; border: 0; display: block }
 @media (max-width: 700px) { .rc-stage.on { height: 80vh } .rc-stage { aspect-ratio: 4 / 3 } }

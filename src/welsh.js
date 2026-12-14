@@ -98,7 +98,10 @@
   [].forEach.call(document.querySelectorAll("[data-wotd]"), function (el) {
     var back = 0;
     function draw(focusGo) {
-      el.innerHTML = card(back); el.classList.toggle("wl-card", !!el.querySelector("a.wl")); el.classList.remove("in"); void el.offsetWidth; el.classList.add("in");
+      el.innerHTML = card(back); el.classList.toggle("wl-card", !!el.querySelector("a.wl"));
+      /* restart the fade-in only on a step: on the first draw there is nothing to restart, and reading offsetWidth then made the
+         browser lay out the whole home page early, half a second of work on a phone (speed check, 8 Dec 2026) */
+      if (el.classList.contains("in")) { el.classList.remove("in"); void el.offsetWidth; } el.classList.add("in");
       if (focusGo) {
         var f = el.querySelector('[data-wotd-go="' + focusGo + '"]');
         if (!f || f.disabled) f = el.querySelector('[data-wotd-go="' + (focusGo === "1" ? "-1" : "1") + '"]');

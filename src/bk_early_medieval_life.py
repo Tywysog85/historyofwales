@@ -108,7 +108,7 @@ P_EN = [
     "!! trea-laws-hywel",
     "## Reading More",
     "Nancy Edwards’s Life in Early Medieval Wales (Oxford University Press, 2023) is the book to read, with its plans of houses, maps of finds and full references. For the courts, see my pages on Dinas Powys, the Llangorse crannog and Llanbedrgoch, and my long reads The Hill Forts of Wales, The Dust Veil and the Yellow Plague, and Ancient Coins in Wales. The houses that grew from these beginnings are in The Welsh Longhouse, and the law that governed this world is in Hywel Dda and the Laws of Wales." + _c("homes", "trade"),
-    "For me, the beauty of this age is in its small things: a comb hung at the waist, a quern worn smooth, oats and barley sown together against a hard year, a horse that bought a gospel book. The people of early medieval Wales made a good life from a hard land, kept their own ways and their own language, and traded with the whole known world from their own shores. Their trefi live on in our place names, and their coracles are still on our rivers.",
+    "The beauty of this age is in its small things: a comb hung at the waist, a quern worn smooth, oats and barley sown together against a hard year, a horse that bought a gospel book. The people of early medieval Wales made a good life from a hard land, kept their own ways and their own language, and traded with the whole known world from their own shores. Their trefi live on in our place names, and their coracles are still on our rivers.",
 ]
 
 P_CY = [
@@ -159,7 +159,7 @@ P_CY = [
     "!! trea-laws-hywel",
     "## Darllen Pellach",
     "Life in Early Medieval Wales gan Nancy Edwards (Oxford University Press, 2023) yw’r llyfr i’w ddarllen, gyda’i gynlluniau o dai, mapiau o ddarganfyddiadau a chyfeiriadau llawn. Am y llysoedd, gweler fy nhudalennau ar Ddinas Powys, crannog Llan-gors a Llanbedr-goch, a’m herthyglau hir Bryngaerau Cymru, Y Llen Lwch a’r Fad Felen, a Darnau Arian a Gafwyd yng Nghymru. Mae’r tai a dyfodd o’r dechreuadau hyn yn Y Tŷ Hir, a’r gyfraith a reolai’r byd hwn yn Hywel Dda a Chyfraith Cymru." + _c("homes", "trade"),
-    "I mi, mae harddwch yr oes hon yn ei phethau bychain: crib yn crogi wrth y wasg, breuan wedi’i threulio’n llyfn, ceirch a haidd wedi’u hau ynghyd rhag blwyddyn galed, ceffyl a brynodd lyfr efengyl. Gwnaeth pobl Cymru’r oesoedd canol cynnar fywyd da o dir caled, cadw eu ffyrdd eu hunain a’u hiaith eu hunain, a masnachu â’r holl fyd hysbys o’u glannau eu hunain. Mae eu trefi’n fyw yn ein henwau lleoedd, ac mae eu cyryglau ar ein hafonydd o hyd.",
+    "Mae harddwch yr oes hon yn ei phethau bychain: crib yn crogi wrth y wasg, breuan wedi’i threulio’n llyfn, ceirch a haidd wedi’u hau ynghyd rhag blwyddyn galed, ceffyl a brynodd lyfr efengyl. Gwnaeth pobl Cymru’r oesoedd canol cynnar fywyd da o dir caled, cadw eu ffyrdd eu hunain a’u hiaith eu hunain, a masnachu â’r holl fyd hysbys o’u glannau eu hunain. Mae eu trefi’n fyw yn ein henwau lleoedd, ac mae eu cyryglau ar ein hafonydd o hyd.",
 ]
 
 STORY = dict(id="daily-life-early-medieval-wales", era="saints", art="book", mins=14, figs={},

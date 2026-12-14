@@ -155,7 +155,7 @@ P_EN = [
     "The two stories point the same way. Each tells of a prince of the Cymry who would not accept that the edge of the map was the edge of the world, and each tells of Welsh people living free on the far side of the ocean. Wilson and Blackett believed that the stories of the Welsh Indians, of the fair people of the frontier who were said to understand Welsh, were the memory of more than one crossing, and that the first of them went back to the age of Arthur.",
     "## Reading More",
     "The best way to meet the world of Madoc is in the records of his own country. Rees’s Liber Landavensis of 1840 prints the Book of Llandaff in Latin and English, free to read online: the Life of Teilo tells of the Yellow Pestilence and the exodus to Brittany, and the Life of Oudoceus names King Meurig and his sons.[[cite:em-teilo]] Skene’s Four Ancient Books of Wales gives Preiddeu Annwn and the Gwarchan of Maelderw in English. Wilson and Blackett set out their whole account in their books and on their own website.",
-    "For me, Madoc Morfran is one of the great heroes of Wales, and one of the least known. When his country was burning, he did not sit and wait for the end. He took a ship and went to find a new world, and he came back to tell his people the way. Other historians may see it differently, but the Welsh records keep his house, his age and his sea, and the story is ours to tell.",
+    "Madoc Morfran is one of the great heroes of Wales, and one of the least known. When his country was burning, he did not sit and wait for the end. He took a ship and went to find a new world, and he came back to tell his people the way. Other historians may see it differently, but the Welsh records keep his house, his age and his sea, and the story is ours to tell.",
 ]
 
 P_CY = [
@@ -220,7 +220,7 @@ P_CY = [
     "Mae’r ddwy stori’n pwyntio’r un ffordd. Mae pob un yn sôn am dywysog o’r Cymry na fynnai dderbyn mai ymyl y map oedd ymyl y byd, ac mae pob un yn sôn am Gymry’n byw’n rhydd yr ochr draw i’r cefnfor. Credai Wilson a Blackett mai cof am fwy nag un fordaith oedd straeon yr Indiaid Cymreig, am bobl olau’r ffin y dywedid eu bod yn deall Cymraeg, a bod y gyntaf ohonynt yn mynd yn ôl i oes Arthur.",
     "## Darllen Rhagor",
     "Y ffordd orau o gwrdd â byd Madog yw yng nghofnodion ei wlad ei hun. Mae Liber Landavensis Rees o 1840 yn argraffu Llyfr Llandaf yn Lladin a Saesneg, i’w ddarllen am ddim ar-lein: mae Buchedd Teilo yn adrodd am y Fad Felen a’r ecsodus i Lydaw, ac mae Buchedd Euddogwy yn enwi’r Brenin Meurig a’i feibion.[[cite:em-teilo]] Mae Four Ancient Books of Wales Skene yn rhoi Preiddeu Annwn a Gwarchan Maelderw yn Saesneg. Gosododd Wilson a Blackett eu hanes cyfan yn eu llyfrau ac ar eu gwefan eu hunain.",
-    "I mi, mae Madog Morfran yn un o arwyr mawr Cymru, ac yn un o’r lleiaf adnabyddus. Pan oedd ei wlad ar dân, nid eisteddodd i aros am y diwedd. Cymerodd long ac aeth i ganfod byd newydd, a daeth yn ôl i ddangos y ffordd i’w bobl. Gall haneswyr eraill weld pethau’n wahanol, ond mae cofnodion Cymru yn cadw ei dŷ, ei oes a’i fôr, a’n stori ni yw hi i’w hadrodd.",
+    "Mae Madog Morfran yn un o arwyr mawr Cymru, ac yn un o’r lleiaf adnabyddus. Pan oedd ei wlad ar dân, nid eisteddodd i aros am y diwedd. Cymerodd long ac aeth i ganfod byd newydd, a daeth yn ôl i ddangos y ffordd i’w bobl. Gall haneswyr eraill weld pethau’n wahanol, ond mae cofnodion Cymru yn cadw ei dŷ, ei oes a’i fôr, a’n stori ni yw hi i’w hadrodd.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

@@ -103,12 +103,12 @@ _c("fw0712b-iolo-cottage", ("Iolo Morganwg project", "Prosiect Iolo Morganwg"), 
     "his death his daughter Margaret (Peggy) composed an English poem on her father’s dilapidated cottage (NLW 21377B, "
     "pp. 30–1), which looks in vain for the hazel bower and the flowering shrubs of her father’s garden, and ends: ‘Dear "
     "flimston fare thee well adieu / Since all I lov’d in thee / Are borne off on the stream of time / Thou hast no charm "
-    "for me / One wish I feel and only one / One boon I humbly crave / That I may be when life’s no more / Laid in my "
+    "for me / One wish I feel and only one / One boon I humbly crave / That I may be when life’s no more / Laid in my "  # feelings-ok (quotation)
     "Father’s grave.’",
     "Erbyn 1815 cwynai Iolo fod ei fwthyn ‘now in a ruinous state uninhabited and uninhabitable’ (LlGC 21410E); wedi ei "
     "farw lluniodd ei ferch Margaret (Peggy) gerdd Saesneg am fwthyn adfeiliedig ei thad (LlGC 21377B, tt. 30–1), sy’n "
     "chwilio’n ofer am y deildy cyll a llwyni blodeuog gardd ei thad, ac sy’n gorffen: ‘Dear flimston fare thee well "
-    "adieu / Since all I lov’d in thee / Are borne off on the stream of time / Thou hast no charm for me / One wish I feel "
+    "adieu / Since all I lov’d in thee / Are borne off on the stream of time / Thou hast no charm for me / One wish I feel "  # feelings-ok (quotation)
     "and only one / One boon I humbly crave / That I may be when life’s no more / Laid in my Father’s grave.’"),
    _IO + "bro-trefflemin.php?lang=en")
 

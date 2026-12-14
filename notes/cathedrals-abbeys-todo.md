@@ -52,3 +52,12 @@ a place line first (src/data.py or places2/3, with picture). Words in brackets =
 About 50 places in all. On the site already: 20 (1 at ten minutes: St Davids; 19 shorter). To add: about 30.
 Churches done: St Illtud’s, Llantwit Major (place stilltud-church, 29 Nov, 10 min).
 Then: the most historic churches (Partrishow, Llangar, Rug, Pennant Melangell, St Teilo's and more; see long read old-churches).
+
+## Order and pace (Ifan 9 Dec 2026)
+Nightly run, 4 pages a night from Mon 14 Dec 1:31 AM (scheduled task "Nightly abbeys, priories and churches"): abbeys, then priories and friaries, then about 30 historic churches, then about 20 historic chapels. Expected finish about 5 Jan 2027.
+
+## Chapels (Ifan 9 Dec 2026): about 20, after the churches
+Same rules (10 min, EN + CY, picture, sources, In Brief + FAQ, card in churches.GROUPS "Churches and Chapels").
+Each linked from the chapels long read (/en/long-reads/chapels, src/chapels.py). Write the list when the churches are done,
+skipping any with a page. Start with the three the long read names: Maesyronnen (Glasbury), Pen-rhiw (St Fagans),
+Tabernacl (Morriston); then others such as Soar-y-mynydd, Capel Groes-wen, and the most historic chapels Cadw and Coflein list.

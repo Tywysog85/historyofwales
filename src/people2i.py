@@ -237,4 +237,11 @@ PEOPLE = [
     "Guto’r Glyn called him ‘Cymru walch, Cymro o Went’, the hawk of Wales, a Welshman of Gwent. He lies with his wife Gwladus, daughter of Dafydd Gam, in alabaster at St Mary’s, Abergavenny."],
    ["Yn bumed mab i Domas ap Gwilym ap Siancyn o Berth-hir, cafodd Raglan drwy briodas, fe’i hurddwyd yn farchog gyda Harri VI ifanc ar Sul y Sulgwyn 1426, a gwasanaethodd arglwyddi mawr y Mers yn stiward ac yn siryf.",
     "Galwodd Guto’r Glyn ef yn ‘Cymru walch, Cymro o Went’. Gorwedd gyda’i wraig Gwladus, merch Dafydd Gam, mewn alabastr yn y Santes Fair, y Fenni."]),
+ P("caleb-howells", "today", "21st century", "Caleb Howells", "Caleb Howells", "Historian of Arthur and Brutus", "Hanesydd Arthur a Brutus", "", "learning",
+   "The historian who argues, in King Arthur: The Man Who Conquered Europe (2019) and The Trojan Kings of Britain (2024), that the old British histories of Arthur and Brutus record real events.",
+   "Yr hanesydd sy’n dadlau, yn King Arthur: The Man Who Conquered Europe (2019) a The Trojan Kings of Britain (2024), fod hen hanesion Brythonig Arthur a Brutus yn cofnodi digwyddiadau go iawn.",
+   ["Caleb Howells is an author and historian from the south coast of England who reads the old histories of the Britons as records of real events.",
+    "In King Arthur: The Man Who Conquered Europe he argues that Arthur’s wars in Gaul and against Rome were those of Andragathius, general of Macsen Wledig; in The Trojan Kings of Britain he argues for real history behind Brutus; and he proposes Caerwent as the site of Camelot."],
+   ["Awdur a hanesydd o arfordir de Lloegr yw Caleb Howells sy’n darllen hen hanesion y Brythoniaid fel cofnodion o ddigwyddiadau go iawn.",
+    "Yn King Arthur: The Man Who Conquered Europe mae’n dadlau mai rhyfeloedd Andragathius, cadfridog Macsen Wledig, oedd rhyfeloedd Arthur yng Ngâl ac yn erbyn Rhufain; yn The Trojan Kings of Britain mae’n dadlau dros hanes go iawn y tu ôl i Frutus; ac mae’n cynnig Caer-went fel safle Camelot."]),
 ]

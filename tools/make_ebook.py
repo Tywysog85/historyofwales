@@ -201,7 +201,7 @@ def plain(el):
 
 def clean(node, notes, d, chap, demote=0):
     """The readable part of a site section as book HTML."""
-    for sel in ["button", "noscript", "nav", "aside", "svg", "script", "style", ".listen", ".no-print", ".share-row",
+    for sel in ["button", "noscript", ".cite-njw", "nav", "aside", "svg", "script", "style", ".listen", ".no-print", ".share-row",
                 ".l-links", ".vh", ".evi", ".byline", ".sup-by-p", ".crumbs", ".rw-mapfig", ".s-grid", ".pager", "details",
                 ".mentions-box", "p.span", ".h-link", "a.wl"]:
         for x in node.select(sel):

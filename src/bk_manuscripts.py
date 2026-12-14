@@ -115,7 +115,7 @@ P_EN = [
     "To read the poems themselves, Skene’s two volumes are free to read in the Library on this site, and the great modern editions are A. O. H. Jarman’s Llyfr Du Caerfyrddin (1982), Sir Ifor Williams’s Canu Aneirin (1938) and Canu Taliesin (1960), and Daniel Huws’s Medieval Welsh Manuscripts (2000), the best guide to the books themselves.[[cite:g05-ol-jarman,tb10-jarman-ms]]",
     "-> manuscripts.html | The great handwritten books of medieval Wales, oldest first",
     "## Why These Books Matter",
-    "For me these five books are the strongest answer to anyone who thinks that Wales had no history of its own. Long before England’s poets wrote in English, the Cymry were writing down the songs of Aneirin and Taliesin, the law of Hywel, the prophecies of Myrddin and the stories of the Mabinogi, and they kept them safe through conquest, through the closing of the abbeys and through centuries when their language had no friends in power.",
+    "These five books are the strongest answer to anyone who thinks that Wales had no history of its own. Long before England’s poets wrote in English, the Cymry were writing down the songs of Aneirin and Taliesin, the law of Hywel, the prophecies of Myrddin and the stories of the Mabinogi, and they kept them safe through conquest, through the closing of the abbeys and through centuries when their language had no friends in power.",
     "When I look at King Hywel on his throne in Peniarth 28, or at the first line of the Gododdin in the Book of Aneirin, I am looking at the same pages that the monks of the princes’ abbeys, the poets of Hopcyn’s court and Robert Vaughan at Hengwrt looked at. They are the memory of a nation, and they have come home.",
 ]
 
@@ -180,7 +180,7 @@ P_CY = [
     "I ddarllen y cerddi eu hunain, mae dwy gyfrol Skene i’w darllen am ddim yn y Llyfrgell ar y wefan hon, a’r argraffiadau modern mawr yw Llyfr Du Caerfyrddin A. O. H. Jarman (1982), Canu Aneirin (1938) a Canu Taliesin (1960) Syr Ifor Williams, a Medieval Welsh Manuscripts Daniel Huws (2000), y canllaw gorau i’r llyfrau eu hunain.[[cite:g05-ol-jarman,tb10-jarman-ms]]",
     "-> manuscripts.html | Llyfrau mawr llawysgrif Cymru’r Oesoedd Canol, yr hynaf yn gyntaf",
     "## Pam Mae’r Llyfrau Hyn yn Bwysig",
-    "I mi, y pum llyfr hyn yw’r ateb cryfaf i unrhyw un sy’n tybio nad oedd gan Gymru hanes ei hun. Ymhell cyn i feirdd Lloegr ysgrifennu yn Saesneg, roedd y Cymry’n ysgrifennu caneuon Aneirin a Thaliesin, cyfraith Hywel, darogan Myrddin a chwedlau’r Mabinogi, a’u cadw’n ddiogel trwy oresgyniad, trwy gau’r abatai a thrwy ganrifoedd pan nad oedd gan eu hiaith gyfeillion mewn grym.",
+    "Y pum llyfr hyn yw’r ateb cryfaf i unrhyw un sy’n tybio nad oedd gan Gymru hanes ei hun. Ymhell cyn i feirdd Lloegr ysgrifennu yn Saesneg, roedd y Cymry’n ysgrifennu caneuon Aneirin a Thaliesin, cyfraith Hywel, darogan Myrddin a chwedlau’r Mabinogi, a’u cadw’n ddiogel trwy oresgyniad, trwy gau’r abatai a thrwy ganrifoedd pan nad oedd gan eu hiaith gyfeillion mewn grym.",
     "Pan edrychaf ar y Brenin Hywel ar ei orsedd ym Mheniarth 28, neu ar linell gyntaf y Gododdin yn Llyfr Aneirin, rwy’n edrych ar yr un tudalennau ag yr edrychodd mynaich abatai’r tywysogion, beirdd llys Hopcyn a Robert Vaughan yn Hengwrt arnynt. Cof cenedl ydynt, ac maent wedi dod adref.",
 ]
 
@@ -276,7 +276,7 @@ RED_END = dict(en=[
     "## The Twin of the White Book",
     "The Red Book has a twin, older than itself: the White Book of Rhydderch, made in Ceredigion about 1350. The two hold many of the same stories, and between them they keep the Mabinogion for us; where pages are lost from one, the other often fills the gap. The two are bound together by a scribe as well, for Hywel Fychan’s hand is found on a page of the White Book too.",
     "-> book-white.html | The White Book of Rhydderch",
-    "For me the Red Book is the proudest of all the medieval books of Wales: a whole literature gathered between two covers by a scribe of Buellt for a lord of Gower, at the very time Owain Glyndŵr was fighting for a free Wales. Its stories, its histories, its prophecies and its poems are the library of a nation that knew exactly who it was.",
+    "The Red Book is the proudest of all the medieval books of Wales: a whole literature gathered between two covers by a scribe of Buellt for a lord of Gower, at the very time Owain Glyndŵr was fighting for a free Wales. Its stories, its histories, its prophecies and its poems are the library of a nation that knew exactly who it was.",
     "-> story-peniarth-28-and-the-four-ancient-books.html | Peniarth 28 and the Four Ancient Books of Wales",
 ], cy=[
     "## O Hergest i Rydychen",
@@ -285,6 +285,6 @@ RED_END = dict(en=[
     "## Gefell y Llyfr Gwyn",
     "Mae gan y Llyfr Coch efell, hŷn nag ef ei hun: Llyfr Gwyn Rhydderch, a wnaed yng Ngheredigion tua 1350. Mae’r ddau’n cadw llawer o’r un chwedlau, a rhyngddynt maent yn cadw’r Mabinogion i ni; lle collwyd tudalennau o un, mae’r llall yn aml yn llenwi’r bwlch. Mae ysgrifydd yn eu clymu hefyd, oherwydd ceir llaw Hywel Fychan ar dudalen o’r Llyfr Gwyn yn ogystal.",
     "-> book-white.html | Llyfr Gwyn Rhydderch",
-    "I mi, y Llyfr Coch yw’r balchaf o holl lyfrau canoloesol Cymru: llenyddiaeth gyfan wedi’i chasglu rhwng dau glawr gan ysgrifydd o Fuellt i arglwydd yng Ngŵyr, yr union adeg yr oedd Owain Glyndŵr yn ymladd dros Gymru rydd. Ei chwedlau, ei hanesion, ei ddaroganau a’i gerddi yw llyfrgell cenedl a wyddai’n union pwy ydoedd.",
+    "Y Llyfr Coch yw’r balchaf o holl lyfrau canoloesol Cymru: llenyddiaeth gyfan wedi’i chasglu rhwng dau glawr gan ysgrifydd o Fuellt i arglwydd yng Ngŵyr, yr union adeg yr oedd Owain Glyndŵr yn ymladd dros Gymru rydd. Ei chwedlau, ei hanesion, ei ddaroganau a’i gerddi yw llyfrgell cenedl a wyddai’n union pwy ydoedd.",
     "-> story-peniarth-28-and-the-four-ancient-books.html | Peniarth 28 a Phedwar Llyfr Hynafol Cymru",
 ])

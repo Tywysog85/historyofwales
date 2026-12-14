@@ -1,12 +1,10 @@
 name: Fetch the historic sites (Cadw scheduled monuments)
 
 # Downloads Cadw's list of scheduled monuments from DataMapWales and commits tools/data/sites_cadw.json, which build.py
-# turns into the historic sites map (sites.html). Start it from the Actions tab; it also runs when the script changes
-# on a claude/ branch, and on the 2nd of each month to pick up newly scheduled monuments.
+# turns into the historic sites map (sites.html). Start it from the Actions tab (by hand only since 11 Dec 2026;
+# no schedule, no push trigger).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "40 5 2 * *"
 
 # One run at a time per branch; a second start waits (Actions budget rule, 18 Nov 2026, SKILLS.md).
 concurrency:

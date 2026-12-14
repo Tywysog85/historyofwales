@@ -128,7 +128,7 @@ P_EN = [
     "What the charters show, the stones confirm. In the next chapter of The Holy Kingdom, Wilson took Gilbert to the carved stones at Margam and Llantwit Major, where some of the same names are cut in stone, and that is the subject of the next long read in this series. For Gilbert, by the end of the day, it was a wonder that so few people knew that Llandaff holds such evidence for a King Arthur rooted in a known royal house, the great givers to its church." + _c("hk"),
     "## Reading More",
     "Rees’s Liber Landavensis of 1840 is free to read online on the Internet Archive, and the site’s Library has the book too, so anyone can read the charters for themselves. The Holy Kingdom by Adrian Gilbert, Alan Wilson and Baram Blackett tells the journey to Llandaff in chapter 3. On this site, the long read on Arthur II follows Athrwys through his own grants, the pages on Tewdrig and Meurig tell their lives, and the long read on Wilson and Blackett tells the story of the two researchers.",
-    "For me, the Book of Llandaff is a family album. Turn its pages and the kings of Glamorgan and Gwent come forward one by one, with their queens and sons, giving thanks, making amends and walking their land, and among them, standing beside his father, is a young man called Athrwys.",
+    "The Book of Llandaff is a family album. Turn its pages and the kings of Glamorgan and Gwent come forward one by one, with their queens and sons, giving thanks, making amends and walking their land, and among them, standing beside his father, is a young man called Athrwys.",
 ]
 
 P_CY = [
@@ -175,7 +175,7 @@ P_CY = [
     "Yr hyn a ddengys y siarteri, mae’r meini’n ei gadarnhau. Ym mhennod nesaf The Holy Kingdom, aeth Wilson â Gilbert at y meini cerfiedig ym Margam a Llanilltud Fawr, lle torrwyd rhai o’r un enwau mewn carreg, a dyna destun yr ysgrif hir nesaf yn y gyfres hon. I Gilbert, erbyn diwedd y dydd, roedd yn rhyfeddod mai cyn lleied o bobl a wyddai fod Llandaf yn dal tystiolaeth o’r fath am Frenin Arthur wedi’i wreiddio mewn tŷ brenhinol hysbys, rhoddwyr mawr i’w heglwys." + _c("hk"),
     "## Darllen Pellach",
     "Mae Liber Landavensis Rees o 1840 am ddim i’w ddarllen ar-lein ar yr Internet Archive, ac mae’r llyfr gan Lyfrgell y wefan hefyd, fel y gall unrhyw un ddarllen y siarteri drosto’i hun. Mae The Holy Kingdom gan Adrian Gilbert, Alan Wilson a Baram Blackett yn adrodd y daith i Landaf ym mhennod 3. Ar y wefan hon, mae’r ysgrif hir ar Arthur II yn dilyn Athrwys drwy ei roddion ei hun, mae’r tudalennau ar Dewdrig a Meurig yn adrodd eu hanes, ac mae’r ysgrif hir ar Wilson a Blackett yn adrodd stori’r ddau ymchwilydd.",
-    "I mi, albwm teulu yw Llyfr Llandaf. Trowch ei dudalennau ac mae brenhinoedd Morgannwg a Gwent yn camu ymlaen fesul un, gyda’u breninesau a’u meibion, yn diolch, yn gwneud iawn ac yn cerdded eu tir, ac yn eu plith, yn sefyll wrth ochr ei dad, mae gŵr ifanc o’r enw Athrwys.",
+    "Albwm teulu yw Llyfr Llandaf. Trowch ei dudalennau ac mae brenhinoedd Morgannwg a Gwent yn camu ymlaen fesul un, gyda’u breninesau a’u meibion, yn diolch, yn gwneud iawn ac yn cerdded eu tir, ac yn eu plith, yn sefyll wrth ochr ei dad, mae gŵr ifanc o’r enw Athrwys.",
 ]
 
 TITLE = "The Llandaff Charters: Kings in the Book of Llandaff"

@@ -276,7 +276,7 @@ PEOPLE = [
     "He toured with the Lions four times and captained them in South Africa in 2021. By the time he retired in 2024 he had played 158 Tests for Wales and 12 for the Lions, 170 in all, more than any player in the history of the game."],
    ["Ganed Alun Wyn Jones yn Abertawe yn 1985 a chwaraeodd i Gymru gyntaf yn 2006. Yn glo diflino, di-ofn, enillodd y Gamp Lawn dair gwaith, yn 2008, 2012 a 2019, a theitl y Chwe Gwlad yn 2013 a 2021, a bu’n gapten ei wlad mewn rownd gynderfynol Cwpan y Byd.",
     "Teithiodd gyda’r Llewod bedair gwaith a bu’n gapten arnynt yn Ne Affrica yn 2021. Erbyn iddo ymddeol yn 2024 roedd wedi chwarae 158 o gemau prawf dros Gymru a 12 i’r Llewod, 170 i gyd, mwy nag unrhyw chwaraewr yn hanes y gêm."],
-   first=("world", "The most capped player in the history of rugby union: 170 Tests", "Y chwaraewr â’r mwyaf o gapiau yn hanes rygbi’r undeb: 170 o gemau prawf", 2024)),
+   first=("world", "Became the most capped player in the history of rugby union with his 149th Test in 2020, and finished on 170", "Daeth yn chwaraewr â’r mwyaf o gapiau yn hanes rygbi’r undeb gyda’i 149fed gêm brawf yn 2020, a gorffennodd ar 170", 2020)),
  P("geraint-thomas", "today", "born 1986", "Geraint Thomas", "Geraint Thomas", "Winner of the Tour de France", "Enillydd y Tour de France", "Geraint_Thomas", "sport",
    "Cyclist from Birchgrove in Cardiff who won two Olympic gold medals on the track and, in 2018, the Tour de France.",
    "Seiclwr o Birchgrove yng Nghaerdydd a enillodd ddwy fedal aur Olympaidd ar y trac ac, yn 2018, y Tour de France.",

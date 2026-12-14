@@ -24,7 +24,8 @@
     law: "cyfraith", laws: "cyfraith cyfreithiau", king: "brenin", prince: "tywysog", castle: "castell", battle: "brwydr", chapel: "capel", welsh: "cymraeg cymru wales", wales: "cymru welsh" };
   /* Names people search by that are not in the page's title: that page goes first ("Llewelyn the Last", site searches 29 Nov 2026).
      Keys are the plain words after the old spellings above are put right, with "the" and "of" taken out. */
-  var PIN = { "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
+  var PIN = { "newport shipwreck": "story-newport-ship.html", "newport ship wreck": "story-newport-ship.html", "newport wreck": "story-newport-ship.html", "llongddrylliad casnewydd": "story-newport-ship.html",
+    "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
     "last prince wales": "person-llywelyn-ap-gruffudd.html", "llywelyn ein llyw olaf": "person-llywelyn-ap-gruffudd.html", "ein llyw olaf": "person-llywelyn-ap-gruffudd.html",
     "llyw olaf": "person-llywelyn-ap-gruffudd.html", "tywysog olaf": "person-llywelyn-ap-gruffudd.html", "llywelyn olaf": "person-llywelyn-ap-gruffudd.html",
     "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html",
@@ -297,12 +298,15 @@
   }
   function item(x, i) {
     var lab = x.w ? esc(T(x.w[0], x.w[1])) : T(KIND[x.k][0], KIND[x.k][1]);   // the kind once: never "Topic guide · Topic guide" (item 14)
-    return '<li role="none"><a href="' + esc(href(x.u)) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + lab + (x.y[0] && norm(T(x.y[0], x.y[1])) !== norm(lab) ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
+    return '<li role="none"><a href="' + esc(href(x.u)) + '" data-u="' + esc(x.u) + '" id="sx-o' + i + '" role="option" aria-selected="' + (i === 0) + '" data-era="' + x.e + '"><span class="sx-meta">' + lab + (x.y[0] && norm(T(x.y[0], x.y[1])) !== norm(lab) ? " · " + esc(T(x.y[0], x.y[1])) : "") + "</span><b>" + esc(T(x.t, x.c)) + '</b><span class="sx-b">' + esc(T(x.b[0], x.b[1])) + "</span></a></li>";
   }
   function render(keep) {
     var q = box.querySelector("input").value, list = box.querySelector(".sx-list");
     if (!keep || q !== lastQ) SHOW = 40;
     lastQ = q;
+    /* the result the reader picked with the arrow keys stays picked, by its address, when the list is drawn again as
+       more results or their descriptions arrive (outside audit, 11 Dec 2026); by data-u, as the page rewrites href afterwards */
+    var was = keep ? box.querySelector(".sx-list a[role=option][aria-selected=true]") : null, wasH = was ? was.getAttribute("data-u") : "";
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); sync(); return; }
     if (!data) { list.innerHTML = '<div class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</div>"; sync(); return; }  // typed before the index arrived: load() renders again
@@ -332,6 +336,10 @@
     };
     sync();
     if (r.length && !keep) active(0);
+    else if (r.length && wasH) {
+      var now = [].slice.call(list.querySelectorAll("a[role=option]")), j = now.findIndex(function (a) { return a.getAttribute("data-u") === wasH; });
+      active(j >= 0 ? j : 0);
+    }
     say((miss ? miss + ". " : "") + (all.length ? T(all.length === 1 ? "1 result" : all.length + " results" + (left > 0 ? ", showing " + r.length : ""), all.length === 1 ? "1 canlyniad" : all.length + " canlyniad" + (left > 0 ? ", yn dangos " + r.length : "")) : T("Nothing found", "Dim byd wedi’i ganfod")));
   }
   /* The box says it is open, and points at the list, only while a list of results is there (outside recheck, 8 Dec 2026) */

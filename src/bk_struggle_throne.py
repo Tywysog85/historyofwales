@@ -127,7 +127,7 @@ P_EN = [
     "!! person-maelgwn-gwynedd",
     "## Reading More",
     "The two charters at the heart of this page, Morgan and Frioc, and Meurig and Cynfeddw, are free to read in W. J. Rees’s Liber Landavensis of 1840, and the Llancarfan record of Idnerth and the Life of Cadog are in his Lives of the Cambro-British Saints of 1853; both are in the Library on this site. The poems of Llongborth, Llacheu and the graves are in the Black Book of Carmarthen, in Skene’s edition of 1868. The book page on Artorius Rex Discovered, the long read on the courts of Cerniw, and the person pages for Medrawd, Morgan Mwynfawr and Meurig carry the story further." + _c("frioc", "cadog-charter", "skene"),
-    "For me, this is the part of the book that turns Arthur from a figure on a tapestry into a man with a family. He buried a son, lost a brother and two nephews, married for an heir, and left a boy to hold the kingdom. That his people hid his grave to keep that boy safe is, to my mind, one of the most human things ever said about him.",
+    "This is the part of the book that turns Arthur from a figure on a tapestry into a man with a family. He buried a son, lost a brother and two nephews, married for an heir, and left a boy to hold the kingdom. That his people hid his grave to keep that boy safe is one of the most human things ever said about him.",
 ]
 
 P_CY = [
@@ -180,7 +180,7 @@ P_CY = [
     "!! person-maelgwn-gwynedd",
     "## Darllen Pellach",
     "Mae’r ddwy siarter yng nghanol y dudalen hon, Morgan a Ffriog, a Meurig a Chynfeddw, am ddim i’w darllen yn Liber Landavensis W. J. Rees yn 1840, ac mae cofnod Llancarfan am Idnerth a Buchedd Cadog yn ei Lives of the Cambro-British Saints yn 1853; mae’r ddau yn y Llyfrgell ar y wefan hon. Mae cerddi Llongborth, Llacheu a’r beddau yn Llyfr Du Caerfyrddin, yn argraffiad Skene yn 1868. Mae tudalen y llyfr ar Artorius Rex Discovered, yr ysgrif hir ar lysoedd Cerniw, a thudalennau Medrawd, Morgan Mwynfawr a Meurig yn cario’r stori ymhellach." + _c("frioc", "cadog-charter", "skene"),
-    "I mi, dyma’r rhan o’r llyfr sy’n troi Arthur o ffigwr ar dapestri yn ddyn â theulu. Claddodd fab, collodd frawd a dau nai, priododd er mwyn etifedd, a gadawodd fachgen i ddal y deyrnas. Fod ei bobl wedi cuddio’i fedd i gadw’r bachgen hwnnw’n ddiogel yw, yn fy marn i, un o’r pethau mwyaf dynol a ddywedwyd erioed amdano.",
+    "Dyma’r rhan o’r llyfr sy’n troi Arthur o ffigwr ar dapestri yn ddyn â theulu. Claddodd fab, collodd frawd a dau nai, priododd er mwyn etifedd, a gadawodd fachgen i ddal y deyrnas. Fod ei bobl wedi cuddio’i fedd i gadw’r bachgen hwnnw’n ddiogel yw un o’r pethau mwyaf dynol a ddywedwyd erioed amdano.",
 ]
 
 TITLE = "The Struggle for the Throne after Arthur: Morgan, Medrawd and the Succession"

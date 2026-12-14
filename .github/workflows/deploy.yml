@@ -1,11 +1,11 @@
 name: Build and deploy to Cloudflare Pages
 
-# Since 18 Nov 2026 the site is published to Cloudflare from Ifan's PC every two hours, without GitHub Actions
-# (SKILLS.md, "Publishing without GitHub Actions"). So this workflow no longer runs on every push. The daily run keeps the
-# quiz Worker, src/added.json and IndexNow up to date; run it by hand ("Run workflow") to put the site up from GitHub.
+# EMERGENCY FALLBACK, BY HAND ONLY (Ifan, 11 Dec 2026). Ifan's PC publishes every hour on the hour and does
+# the day's anniversaries (first run of the day), share pictures (historyofwales-cards), IndexNow (its own sent-list)
+# and version.txt (SKILLS.md, "Publishing"). The daily 04:15 run was dropped: the PC already covers it, src/quiz_weeks.json
+# runs a year ahead, threads commit src/added.json. Run it by hand ("Run workflow") to put the site up from GitHub
+# if the PC is down, or to put up the quiz Worker after worker/ changes.
 on:
-  schedule:
-    - cron: "15 4 * * *"   # rebuild every morning so the news feed carries the day's anniversaries
   workflow_dispatch:
 
 permissions:

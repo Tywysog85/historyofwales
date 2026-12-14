@@ -358,9 +358,9 @@ FAQ = {
          "Pa lawysgrifau sy’n cadw’r Pedair Cainc?",
          "Llyfr Gwyn Rhydderch, a wnaed tua chanol y bedwaredd ganrif ar ddeg, sy’n dal y testun cyflawn cynharaf, ac fe’i cedwir yn Llyfrgell Genedlaethol Cymru. Mae Llyfr Coch Hergest, o tua 1400, yn dal pob un o un ar ddeg stori’r Mabinogion ac mae yng Ngholeg Iesu, Rhydychen. Mae darn hŷn wedi goroesi yn Peniarth 6."),
         ("Who first translated the Mabinogi into English?",
-         "William Owen Pughe first put parts into English. Lady Charlotte Guest of Dowlais, helped by Tegid and Carnhuanawc, translated the Four Branches and seven other stories from the Red Book of Hergest, printed at Llandovery between 1838 and 1845 and gathered in 1849 as The Mabinogion. Tennyson said it inspired his Idylls of the King.",
+         "William Owen Pughe first put parts into English. Lady Charlotte Guest of Dowlais, helped by Tegid and Carnhuanawc, translated the Four Branches and seven other stories from the Red Book of Hergest, printed at Llandovery between 1838 and 1849 and gathered in 1849 as The Mabinogion. Tennyson said it inspired his Idylls of the King.",
          "Pwy a gyfieithodd y Mabinogi i’r Saesneg gyntaf?",
-         "William Owen Pughe a drodd rannau i’r Saesneg gyntaf. Cyfieithodd yr Arglwyddes Charlotte Guest o Ddowlais, gyda chymorth Tegid a Charnhuanawc, y Pedair Cainc a saith stori arall o Lyfr Coch Hergest; fe’u hargraffwyd yn Llanymddyfri rhwng 1838 a 1845 a’u casglu yn 1849 fel The Mabinogion. Dywedodd Tennyson iddo ysbrydoli ei Idylls of the King."),
+         "William Owen Pughe a drodd rannau i’r Saesneg gyntaf. Cyfieithodd yr Arglwyddes Charlotte Guest o Ddowlais, gyda chymorth Tegid a Charnhuanawc, y Pedair Cainc a saith stori arall o Lyfr Coch Hergest; fe’u hargraffwyd yn Llanymddyfri rhwng 1838 a 1849 a’u casglu yn 1849 fel The Mabinogion. Dywedodd Tennyson iddo ysbrydoli ei Idylls of the King."),
     ],
     "event-the-future-generations-act.html": [
         ("What is the Well-being of Future Generations Act?",

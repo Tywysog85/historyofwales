@@ -44,18 +44,25 @@ OTHER = {
     "event-the-university-of-wales.html": (
         "The University of Wales, 1893", "Prifysgol Cymru, 1893",
         "The national university that joined the colleges of Wales together and gave the nation its own degrees.",
-        "Y brifysgol genedlaethol a unodd golegau Cymru ac a roddodd ei graddau ei hun i’r genedl.", "industrial"),    "story-llandovery-college.html": (
+        "Y brifysgol genedlaethol a unodd golegau Cymru ac a roddodd ei graddau ei hun i’r genedl.", "industrial"),
+    "story-llandovery-college.html": (
         "Llandovery College, 1848 to 2026", "Coleg Llanymddyfri, 1848 hyd 2026",
         "Thomas Phillips’s school for the children of Wales, with Cymraeg in the classroom: the cradle of Welsh rugby, which closed on 2 December 2026.",
         "Ysgol Thomas Phillips i blant Cymru, gyda’r Gymraeg yn yr ystafell ddosbarth: crud rygbi Cymru, a gaeodd ar 2 Rhagfyr 2026.", "industrial"),
+    "story-pennal-letter.html": (
+        "The Pennal Letter, 1406: Two Universities for Wales", "Llythyr Pennal, 1406: Dwy Brifysgol i Gymru",
+        "Owain Glyndŵr’s letter to the King of France, which asked for two universities in Wales, one in the north and one in the south.",
+        "Llythyr Owain Glyndŵr at Frenin Ffrainc, a ofynnodd am ddwy brifysgol yng Nghymru, un yn y gogledd ac un yn y de.", "medieval"),
 }
 
 # (heading EN, heading CY, [page, ...]); a "place-<id>" page takes its name, age and line from the place data
 GROUPS = [
     ("The First Schools of Wales", "Ysgolion Cyntaf Cymru",
-     ["event-the-school-of-illtud.html", "event-cadog-at-llancarfan.html", "event-padarn-at-llanbadarn-fawr.html"]),
+     ["event-the-school-of-illtud.html", "event-cadog-at-llancarfan.html", "place-school-of-dewi-at-st-davids.html",
+      "event-padarn-at-llanbadarn-fawr.html", "story-pennal-letter.html"]),
     ("Colleges for the Cymry, 1571 to 1872", "Colegau i’r Cymry, 1571 hyd 1872",
-     ["event-jesus-college-oxford.html", "place-carmarthen-academy.html", "place-ystrad-meurig.html",
+     ["event-jesus-college-oxford.html", "place-brynllywarch-academy.html", "place-carmarthen-academy.html",
+      "place-abergavenny-academy.html", "place-ystrad-meurig.html",
       "event-the-family-at-trefeca.html", "place-trefeca-college.html", "place-st-davids-college-lampeter.html", "story-llandovery-college.html"]),
     ("The Universities", "Y Prifysgolion",
      ["event-a-university-for-wales.html", "place-aberystwyth-university.html", "event-colleges-at-cardiff-and-bangor.html",
@@ -71,8 +78,8 @@ GROUPS = [
     ("Chapel Colleges", "Colegau’r Capeli",
      ["place-bala-college.html", "place-brecon-memorial-college.html", "place-bala-bangor-college.html",
       "place-south-wales-baptist-college.html", "place-north-wales-baptist-college.html", "place-st-michaels-college-llandaff.html"]),
-    ("A Second Chance", "Ail Gyfle",
-     ["place-coleg-harlech.html"]),
+    ("Colleges for All", "Colegau i Bawb",
+     ["place-coleg-harlech.html", "place-farming-colleges-of-wales.html", "place-further-education-colleges-of-wales.html"]),
 ]
 
 STORY_EN = [
@@ -90,7 +97,7 @@ STORY_EN = [
     "Then the people of Wales built a university for themselves. The University College of Wales opened at Aberystwyth on 16 October 1872 in an unfinished hotel on the seafront, and it was kept alive by the Sunday collections of the chapels, when working men and women across Wales gave what they could to the people’s university.[[cite:uni-abr-hist,uni-abr-150,lr2-aber-sunday]] In 1883 a university college was founded at Cardiff, and in October 1884 another opened at Bangor.[[cite:g15-cardiffuni-milestones,g33-bangor140]]",
     "## A University for the Nation",
     "In 1893 a royal charter made the colleges of Aberystwyth, Bangor and Cardiff into one federal university: the University of Wales.[[cite:g33-uw-history,g21-swansea-goodbye,g33-bangor140]] Swansea joined it in 1920 and Lampeter in 1971, and from those roots grew the universities of Wales today.[[cite:g21-swansea-goodbye,g02-uwtsd-history]]",
-    "I am adding every university and college of Wales to the site, one by one, each with its own full page in English and Cymraeg: the academies, the chapel colleges, the teacher-training colleges, Coleg Harlech and the universities of today. As each one is written, it joins the cards at the top of this page.",
+    "Every university and college of Wales now has its own full page on the site, in English and Cymraeg: the school of Dewi at St Davids, Owain Glyndŵr’s plan for two universities, the academies, the chapel colleges, the teacher-training colleges, Coleg Harlech, the farming colleges, the further-education colleges and the universities of today. The cards at the top of this page lead to each one, from the sixth century to the twenty-first.",
 ]
 STORY_CY = [
     "## Cenedl a Garai Ddysg",
@@ -107,7 +114,7 @@ STORY_CY = [
     "Yna adeiladodd pobl Cymru brifysgol iddynt eu hunain. Agorodd Coleg Prifysgol Cymru yn Aberystwyth ar 16 Hydref 1872 mewn gwesty anorffenedig ar lan y môr, ac fe’i cadwyd yn fyw gan gasgliadau Sul y capeli, pan roddodd gweithwyr ledled Cymru yr hyn a allent i brifysgol y werin.[[cite:uni-abr-hist,uni-abr-150,lr2-aber-sunday]] Yn 1883 sefydlwyd coleg prifysgol yng Nghaerdydd, ac ym mis Hydref 1884 agorodd un arall ym Mangor.[[cite:g15-cardiffuni-milestones,g33-bangor140]]",
     "## Prifysgol i’r Genedl",
     "Yn 1893 gwnaeth siarter frenhinol golegau Aberystwyth, Bangor a Chaerdydd yn un brifysgol ffederal: Prifysgol Cymru.[[cite:g33-uw-history,g21-swansea-goodbye,g33-bangor140]] Ymunodd Abertawe â hi yn 1920 a Llanbedr Pont Steffan yn 1971, ac o’r gwreiddiau hynny tyfodd prifysgolion Cymru heddiw.[[cite:g21-swansea-goodbye,g02-uwtsd-history]]",
-    "Rwy’n ychwanegu pob prifysgol a choleg yng Nghymru at y wefan, fesul un, pob un â’i thudalen lawn ei hun yn Saesneg a Chymraeg: yr academïau, colegau’r capeli, y colegau hyfforddi athrawon, Coleg Harlech a phrifysgolion heddiw. Wrth i bob un gael ei hysgrifennu, mae’n ymuno â’r cardiau ar frig y dudalen hon.",
+    "Mae gan bob prifysgol a choleg yng Nghymru bellach ei thudalen lawn ei hun ar y wefan, yn Saesneg a Chymraeg: ysgol Dewi yn Nhyddewi, cynllun Owain Glyndŵr am ddwy brifysgol, yr academïau, colegau’r capeli, y colegau hyfforddi athrawon, Coleg Harlech, y colegau amaeth, y colegau addysg bellach a phrifysgolion heddiw. Mae’r cardiau ar frig y dudalen hon yn arwain at bob un, o’r chweched ganrif hyd yr unfed ganrif ar hugain.",
 ]
 
 

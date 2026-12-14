@@ -33,6 +33,7 @@ ENTRY = {
     "partfree": ("Grounds free; some parts paid", "Y tir am ddim; tâl am rai rhannau"),
     "estate": ("Wider estate free; admission required for the castle and garden", "Yr ystâd ehangach am ddim; tâl mynediad i’r castell a’r ardd"),
     "church": ("Free; open in daytime, services permitting", "Am ddim; ar agor yn ystod y dydd, pan nad oes gwasanaeth"),
+    "appt": ("By appointment only: arrange your visit before you go", "Drwy apwyntiad yn unig: trefnwch eich ymweliad cyn mynd"),
 }
 
 CADW = "https://cadw.gov.wales/visit/places-to-visit/"
@@ -49,7 +50,11 @@ STATUS = {
     # site check, 3 Dec 2026: the castle is closed while its wooden access bridge is replaced
     "caerffili": dict(status=("Closed for bridge replacement from 30 November 2026; reopening planned for Easter 2027. Check Cadw for the confirmed date",
                               "Ar gau i newid y bont o 30 Tachwedd 2026; bwriedir ailagor erbyn y Pasg 2027. Gwiriwch Cadw am y dyddiad pendant"),
-                      url="https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle", checked=("3 December 2026", "3 Rhagfyr 2026")),
+                      url="https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle", by=("Cadw", "Cadw"), checked=("3 December 2026", "3 Rhagfyr 2026")),
+    # audit, 12 Dec 2026, item 1: mothballed by the council in 2024; talks on its future still under way in November 2026
+    "llancaiach-fawr": dict(status=("Closed to regular visitors. Please check for a confirmed reopening date before travelling",
+                                    "Ar gau i ymwelwyr ar hyn o bryd. Gwiriwch a oes dyddiad ailagor wedi’i gadarnhau cyn teithio"),
+                            url="https://www.llancaiachfawr.co.uk/", by=("Llancaiach Fawr", "Llancaiach Fawr"), checked=("12 December 2026", "12 Rhagfyr 2026")),
 }
 
 
@@ -204,8 +209,10 @@ VISIT = {
     "bigpit": V("amg", "https://museum.wales/bigpit/", "NP4 9XP", "free",
                 note=("A small charge for the underground tour; book ahead in busy times.", "Tâl bach am y daith dan ddaear; archebwch o flaen llaw ar adegau prysur.")),
     "stfagans": V("amg", "https://museum.wales/stfagans/", "CF5 6XB", "free"),
-    "llanystumdwy": V("council", "https://www.gwynedd.llyw.cymru/en-gb/libraries-archives-and-culture/museums-and-the-arts/the-lloyd-george-museum", "LL52 0SH", "ticket",
-                      note=("The museum opens from April to October.", "Mae’r amgueddfa ar agor o Ebrill i Hydref.")),
+    "llanystumdwy": V("council", "https://www.gwynedd.llyw.cymru/en-gb/libraries-archives-and-culture/museums-and-the-arts/the-lloyd-george-museum", "LL52 0SH", "partfree",
+                      # audit, 11 Dec 2026, item 2: the museum and Highgate are separate, and the museum shuts in winter
+                      note=("The village, Lloyd George’s grave by the Dwyfor and the outside of Highgate, his boyhood home, are free to see all year. The Lloyd George Museum (paid) opens from April to October; Highgate is a separate building from the museum, so check with Gwynedd Council whether it is open.",
+                            "Mae’r pentref, bedd Lloyd George ger afon Dwyfor a thu allan Highgate, cartref ei fachgendod, i’w gweld am ddim drwy’r flwyddyn. Mae Amgueddfa Lloyd George (tâl mynediad) ar agor o Ebrill i Hydref; mae Highgate yn adeilad ar wahân i’r amgueddfa, felly gwiriwch gyda Chyngor Gwynedd a yw ar agor.")),
     "yrysgwrn": V(("the Eryri National Park Authority", "Awdurdod Parc Cenedlaethol Eryri"), "https://www.snowdonia.gov.wales/visiting/yr-ysgwrn", "", "ticket"),
     "wmc": V(("Wales Millennium Centre", "Canolfan Mileniwm Cymru"), "https://www.wmc.org.uk/en/what-we-do/our-building-and-people/our-building", "CF10 5AL", "free",
              note=("The building is open to walk into; shows are ticketed.", "Gallwch gerdded i mewn i’r adeilad; mae tocynnau i’r sioeau.")),
@@ -227,7 +234,7 @@ VISIT = {
     "dyfi-furnace": V("cadw", CADW + "dyfi-furnace", "SY20 8PH", "free"),
     "llywernog": V(("The Silver Mountain Experience", "Profiad y Mynydd Arian"), "https://www.silvermountainexperience.co.uk/", "SY23 3AB", "ticket", note=("A visitor attraction in the old silver-lead mine; check opening times before you go.", "Atyniad i ymwelwyr yn yr hen fwynfa arian a phlwm; gwiriwch yr amseroedd agor cyn mynd.")),
     "cwmystwyth": V("land", "", "", "open", note=("The old mine workings line the mountain road from Cwmystwyth towards Rhayader; keep to the paths, as the old shafts and tips are dangerous.", "Mae’r hen weithfeydd ar hyd ffordd y mynydd o Gwmystwyth tua Rhaeadr Gwy; cadwch at y llwybrau, gan fod yr hen siafftiau a’r tomenni’n beryglus.")),
-    "llechwedd": V(("Llechwedd", "Llechwedd"), "https://www.llechwedd.co.uk/", "", "ticket", note=("Underground tours of the slate mine; check opening times before you go.", "Teithiau dan ddaear yn y gloddfa lechi; gwiriwch yr amseroedd agor cyn mynd.")),
+    "llechwedd": V(("Llechwedd", "Llechwedd"), "https://www.zipworld.co.uk/adventures/deep-mine-tour", "", "ticket", note=("Underground tours of the slate mine, now run by Zip World as the Deep Mine Tour; check times and book on its page before you go.", "Teithiau dan ddaear yn y gloddfa lechi, a gynhelir bellach gan Zip World fel y Deep Mine Tour; gwiriwch yr amseroedd ac archebwch ar ei dudalen cyn mynd.")),
     "dinorwig": V(("Padarn Country Park", "Parc Gwledig Padarn"), "https://www.visitsnowdonia.info/padarn-country-park", "", "free", note=("The National Slate Museum at Llanberis is closed for redevelopment, so spend the hour in Padarn Country Park beside it: free and open all year, with paths up through the Dinorwig quarry terraces and the old quarry buildings.", "Mae Amgueddfa Lechi Cymru yn Llanberis ar gau i’w hailddatblygu, felly treuliwch yr awr ym Mharc Gwledig Padarn wrth ei hymyl: am ddim ac ar agor drwy’r flwyddyn, gyda llwybrau i fyny drwy bonciau chwarel Dinorwig a hen adeiladau’r chwarel.")),
     "celyn": V("town", "", "", "open", note=("The memorial chapel stands on the shore of Llyn Celyn beside the A4212.", "Saif y capel coffa ar lan Llyn Celyn wrth ymyl yr A4212.")),
     "brianne": V("town", "", "", "open", note=("Open hillside and a car park by the dam, up the narrow road from Rhandirmwyn; the RSPB reserve at Ystrad-ffin is on the way.", "Bryniau agored a maes parcio wrth yr argae, i fyny’r ffordd gul o Randirmwyn; mae gwarchodfa’r RSPB yn Ystrad-ffin ar y ffordd.")),
@@ -249,7 +256,7 @@ VISIT = {
     "amlwch-port": V("town", "", "LL68 9DB", "open", note=("The harbour, its quays and the old copper bins are open to walk round; the Copper Kingdom museum here closed in 2022, and a new centre is planned on Mynydd Parys.", "Mae’r harbwr, ei geiau a’r hen finiau copr yn agored i gerdded o’u cwmpas; caeodd amgueddfa Teyrnas y Copr yma yn 2022, ac mae canolfan newydd yn cael ei chynllunio ar Fynydd Parys.")),
     "waterfront-museum": V("amg", "https://museum.wales/swansea/", "SA1 3RD", "free"),
     "roman-legion-museum": V("amg", "https://museum.wales/roman/", "NP18 1AE", "free"),
-    "swansea-museum": V(("Swansea Council", "Cyngor Abertawe"), "https://www.swanseamuseum.co.uk/", "SA1 1SN", "free"),
+    "swansea-museum": V(("Swansea Council", "Cyngor Abertawe"), "https://www.visitswanseabay.com/listing/swansea-museum/48582101/", "SA1 1SN", "free"),
     "tenby-museum": V(("Tenby Museum and Art Gallery, a charity", "Amgueddfa ac Oriel Gelf Dinbych-y-pysgod, elusen"), "https://www.tenbymuseum.org.uk/", "SA70 7BP", "ticket"),
     "oriel-ynys-mon": V(("Isle of Anglesey County Council", "Cyngor Sir Ynys Môn"), "https://www.orielmon.org/", "LL77 7TQ", "free"),
     "national-museum-cardiff": V("amg", "https://museum.wales/cardiff/", "CF10 3NP", "free"),
@@ -309,7 +316,8 @@ VISIT = {
                                note=("The National Park’s 2.5-mile walk from near Foel Drygarn (grid reference SN165331); no public transport and no signposts on the moor, so take a map.", "Taith 2.5 milltir y Parc Cenedlaethol o ymyl Foel Drigarn (cyfeirnod grid SN165331); dim trafnidiaeth gyhoeddus na dim arwyddion ar y rhostir, felly ewch â map.")),
     # day 4 (2 December 2026), from the Coflein and Cadw records in _research/day4/
     "druids-circle-penmaenmawr": V("land", "", "", "open",
-                                   note=("On open moorland about 1,300 feet up, a walk up the hill from Penmaenmawr (grid reference SH 722 746); a scheduled monument with other circles and cairns around it, so please leave every stone as you find it.", "Ar rostir agored tua 1,300 troedfedd i fyny, taith gerdded i fyny’r bryn o Benmaenmawr (cyfeirnod grid SH 722 746); heneb gofrestredig gyda chylchoedd a charneddau eraill o’i chwmpas, felly gadewch bob maen fel y cawsoch ef.")),
+                                   note=("Park at the Fernbrook Road car park in Penmaenmawr, by the library. From there the way goes up Y Berllan and across a field to Graiglwyd Road, past Graiglwyd Farm, then up the North Wales Path onto the moor: about an hour and a quarter of steep climbing to the circle, about 1,300 feet up (grid reference SH 722 746), and nearly an hour back down, so allow about two and a half hours there and back with time at the stones. Wear walking boots and take a map, as the signs are few. It is a scheduled monument with other circles and cairns around it, so please leave every stone as you find it.",
+                                         "Parciwch ym maes parcio Ffordd Fernbrook ym Mhenmaenmawr, wrth y llyfrgell. Oddi yno mae’r ffordd yn mynd i fyny Y Berllan ac ar draws cae at Ffordd Graiglwyd, heibio Fferm Graiglwyd, yna i fyny Llwybr Gogledd Cymru i’r rhos: tua awr a chwarter o ddringo serth at y cylch, tua 1,300 troedfedd i fyny (cyfeirnod grid SH 722 746), a bron i awr yn ôl i lawr, felly caniatewch tua dwy awr a hanner yno ac yn ôl gydag amser wrth y meini. Gwisgwch esgidiau cerdded ac ewch â map, gan mai prin yw’r arwyddion. Heneb gofrestredig yw hi gyda chylchoedd a charneddau eraill o’i chwmpas, felly gadewch bob maen fel y cawsoch ef.")),
     "harolds-stones-trellech": V("private", "", "", "outside",
                                  note=("In a field at the edge of Trellech, beside the road; Lady Probert’s Sundial in St Nicholas’s Church shows the stones too.", "Mewn cae ar gyrion Tryleg, wrth ymyl y ffordd; mae Deial Haul yr Arglwyddes Probert yn Eglwys Sant Nicolas yn dangos y meini hefyd.")),
     "penrhosfeilw-standing-stones": V("cadw", CADW + "penrhos-feilw-standing-stones", "", "free",
@@ -341,6 +349,13 @@ VISIT = {
                                        note=("In the centre of Alexandra Gardens, Cathays Park, near City Hall and the National Museum; the Book of Remembrance is in the Temple of Peace in the same park.", "Yng nghanol Gerddi Alexandra, Parc Cathays, ger Neuadd y Ddinas a’r Amgueddfa Genedlaethol; mae’r Llyfr Cofio yn y Deml Heddwch yn yr un parc.")),
     "penarth-fawr": V("cadw", CADW + "pennarth-fawr", "", "free",
                       note=("1.9 miles south-west of Chwilog off the B4354 (grid reference SH419376); Cadw opens it in the summer months only, so check its page for the season.", "1.9 milltir i’r de-orllewin o Chwilog oddi ar y B4354 (cyfeirnod grid SH419376); dim ond yn ystod misoedd yr haf y mae Cadw yn ei agor, felly gwiriwch ei dudalen am y tymor.")),
+    # day 10 (9 December 2026), from the Cadw scheduled-monument records in _research/day10/
+    "bryn-cader-faner-cairn-circle": V("land", "", "", "open",
+                                       note=("On open moorland in the hills east of Talsarnau, reached only on foot (grid reference SH648353); a scheduled monument but not in Cadw’s care, so take a map, and never climb on or move the leaning stones.", "Ar rostir agored yn y bryniau i’r dwyrain o Dalsarnau, ar droed yn unig (cyfeirnod grid SH648353); heneb gofrestredig ond nid yng ngofal Cadw, felly ewch â map, a pheidiwch byth â dringo ar y meini gogwydd na’u symud.")),
+    "maen-llia-standing-stone": V("land", "", "", "open",
+                                  note=("On the open hill north of Ystradfellte (grid reference SN924191); Maen Madoc stands about two miles south beside the line of Sarn Helen (SN918157). Both are scheduled monuments: please don’t climb them or add to the old marks.", "Ar y bryn agored i’r gogledd o Ystradfellte (cyfeirnod grid SN924191); saif Maen Madog tua dwy filltir i’r de wrth linell Sarn Helen (SN918157). Mae’r ddau’n henebion cofrestredig: peidiwch â’u dringo nac ychwanegu at yr hen farciau.")),
+    "cerrig-duon-stone-circle": V("land", "", "", "open",
+                                  note=("On open moorland in the upper Tawe valley, 380 metres up (grid reference SN851206); look for the tall stone, Maen Mawr, with the low ring just south of it. A scheduled monument: please leave every stone as you find it.", "Ar rostir agored yng nghwm Tawe uchaf, 380 metr i fyny (cyfeirnod grid SN851206); chwiliwch am y maen tal, y Maen Mawr, a’r cylch isel ychydig i’r de ohono. Heneb gofrestredig: gadewch bob maen fel y cawsoch ef.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

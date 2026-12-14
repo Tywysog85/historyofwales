@@ -1,4 +1,4 @@
-"""Fuller legend pages: more of the tale (addEn/addCy, added after the tale in features.py) and the history behind it
+"""Fuller legend pages: more of the story (addEn/addCy, added after the story in features.py) and the history behind it
 as headed sections with a source beside every claim (hEn/hCy, rich lines: an intro, "|| label | value" facts, "## heading"
 and paragraphs). Keys are legend ids (features.LEGENDS, src/legends2.py). EDITORIAL.md applies: Arthur is history, never
 called a legend; no "myth", "legend", "Celtic" in the history text; evidence words are early chronicle, archaeology, recorded."""
@@ -24,12 +24,12 @@ CITES["lg-llechronw-wiki"] = wp("Llech Ronw", "Llech_Ronw",
                           "Llech Gronw, maen â thwll ynddo sy’n gysylltiedig â’r Bedwaredd Gainc, lle mae Gronw Pebyr yn gofyn am gael gosod carreg rhyngddo a gwaywffon Lleu a’r waywffon yn mynd drwyddi; yn 1934 cafodd Frank Ward garreg o’r fath ger Afon Cynfal; tua 2000 cafwyd carreg, efallai’r un, ger Afon Bryn Saeth, tua 40 wrth 30 modfedd gyda thwll tua modfedd ar ei draws; mae’n sefyll ar fferm Bryn Saeth; ar gyfer The Owl Service gan Granada (1969) cerfiodd y saer maen Edward Rowlands gopi.")
 
 RICH["pwyll"] = dict(hEn=[
-    "Pwyll and Rhiannon is the First Branch of the Mabinogi, a quartet of stories in Middle Welsh, and Pryderi, the lost son of this tale, appears in all four.[[cite:g34-mabinogi-net,g44-guest-pwyll,g44-guest-branwen,g11-guest-manawyddan,g11-guest-math]]",
+    "Pwyll and Rhiannon is the First Branch of the Mabinogi, a quartet of stories in Middle Welsh, and Pryderi, the lost son of this story, appears in all four.[[cite:g34-mabinogi-net,g44-guest-pwyll,g44-guest-branwen,g11-guest-manawyddan,g11-guest-math]]",
     "|| Dated by Andrew Breeze | 1120s or early 1130s[[cite:g11-breeze-dates]]",
     "|| White Book of Rhydderch | mid-1300s[[cite:g19-dwb-rhydderch,nlw-white]]",
     "|| Red Book of Hergest | about 1400[[cite:g19-rhyddiaith-redbook-en,g31-mj-redbook-scribe]]",
     "## Two great books",
-    "The tale was copied into the White Book of Rhydderch about the middle of the 1300s, most likely by the scribes of Strata Florida, for Rhydderch ab Ieuan Llwyd, whose family lived at Glyn Aeron near Llangeitho. It was copied again into the Red Book of Hergest, the work of three scribes, among them Hywel Fychan, who wrote for Hopcyn ap Tomas of Ynysdawy in the parish of Llangyfelach.[[cite:g19-dwb-rhydderch,g19-rhyddiaith-redbook-en,g31-mj-redbook-scribe,bk-hopcyn-dwb]]",
+    "The story was copied into the White Book of Rhydderch about the middle of the 1300s, most likely by the scribes of Strata Florida, for Rhydderch ab Ieuan Llwyd, whose family lived at Glyn Aeron near Llangeitho. It was copied again into the Red Book of Hergest, the work of three scribes, among them Hywel Fychan, who wrote for Hopcyn ap Tomas of Ynysdawy in the parish of Llangyfelach.[[cite:g19-dwb-rhydderch,g19-rhyddiaith-redbook-en,g31-mj-redbook-scribe,bk-hopcyn-dwb]]",
     "## Arberth",
     "Arberth, the chief court of Pwyll, lord of Dyfed, is Narberth in Pembrokeshire in Lady Charlotte Guest’s English, and Arberth is a setting of both the First and the Third Branch. There has been a fortification at Narberth since early times.[[cite:g44-guest-pwyll,g11-guest-manawyddan,g03-mortimer-narberth]]",
     "## When it was written",
@@ -165,11 +165,11 @@ RICH["blodeuwedd"] = dict(hEn=[
     "## Mur y Castell",
     "Lleu and Blodeuwedd live at Mur y Castell, the court of Ardudwy. It is Tomen y Mur, the Roman fort near Trawsfynydd, built probably in AD 77 or 78 where four Roman roads meet, whose northern and southern approaches are both called Sarn Helen; a castle mound, the tomen of its name, was later raised on it.[[cite:g44-guest-math,g01-heneb-tomen,g25-lloyd1-tomen]]",
     "## Llech Ronw",
-    "Gronw asked to set a stone between himself and Lleu’s spear, and the spear passed through the stone and through him. The tale says that the slab is still on the bank of the river Cynfael in Ardudwy, with the hole through it, and that it is therefore called Llech Gronw.[[cite:g44-guest-math]]",
+    "Gronw asked to set a stone between himself and Lleu’s spear, and the spear passed through the stone and through him. The story says that the slab is still on the bank of the river Cynfael in Ardudwy, with the hole through it, and that it is therefore called Llech Gronw.[[cite:g44-guest-math]]",
     "## The owl",
-    "At the end of the tale Blodeuwedd is turned into an owl, and Gronw’s lover was first sought at Llyn y Morwynion, the lake of the maidens.[[cite:g44-guest-math,g01-parker-math]]",
-    "## A tale for new writers",
-    "Saunders Lewis wrote the play Blodeuwedd, and Alan Garner’s novel The Owl Service, shaped by the tale, won the Carnegie Medal and was made into a television series in 1969.[[cite:g07-bbc-saunders,g01-sfe-garner]]",
+    "At the end of the story Blodeuwedd is turned into an owl, and Gronw’s lover was first sought at Llyn y Morwynion, the lake of the maidens.[[cite:g44-guest-math,g01-parker-math]]",
+    "## A story for new writers",
+    "Saunders Lewis wrote the play Blodeuwedd, and Alan Garner’s novel The Owl Service, shaped by the story, won the Carnegie Medal and was made into a television series in 1969.[[cite:g07-bbc-saunders,g01-sfe-garner]]",
 ], hCy=[
     "Math fab Mathonwy yw Pedwaredd Gainc y Mabinogi, ac wrth ei chalon mae Blodeuwedd, a wnaed gan Fath a Gwydion o flodau’r dderwen, y banadl a’r erwain.[[cite:g44-guest-math,g34-mabinogi-net]]",
     "|| Mur y Castell | Tomen y Mur[[cite:g01-heneb-tomen,g25-lloyd1-tomen]]",
@@ -187,7 +187,7 @@ RICH["blodeuwedd"] = dict(hEn=[
 
 # ---------- sources for the other legend pages ----------
 CITES["lg-gelert-wiki"] = wp("Gelert", "Gelert",
-    "The tale of Llywelyn ab Iorwerth and his hound, set in the 12th or 13th century; the village name is now accepted to come from an early saint, Kilart or Celert; the grave mound in the field was raised in the late 18th century by David Prichard, landlord of the Goat Hotel in Beddgelert; two slate memorials, in Welsh and English, stand on it; William Robert Spencer’s poem ‘Beth Gêlert; or, the Grave of the Greyhound’ was written around 1800; George Borrow’s Wild Wales (1862) records the tale as well known.",
+    "The story of Llywelyn ab Iorwerth and his hound, set in the 12th or 13th century; the village name is now accepted to come from an early saint, Kilart or Celert; the grave mound in the field was raised in the late 18th century by David Prichard, landlord of the Goat Hotel in Beddgelert; two slate memorials, in Welsh and English, stand on it; William Robert Spencer’s poem ‘Beth Gêlert; or, the Grave of the Greyhound’ was written around 1800; George Borrow’s Wild Wales (1862) records the story as well known.",
     "Stori Llywelyn ab Iorwerth a’i gi, wedi’i gosod yn y 12fed neu’r 13eg ganrif; derbynnir bellach fod enw’r pentref yn dod o sant cynnar, Kilart neu Celert; codwyd y twmpath yn y cae ar ddiwedd y 18fed ganrif gan David Prichard, tafarnwr Gwesty’r Afr ym Meddgelert; mae dwy gofeb lechen arno, yn Gymraeg a Saesneg; ysgrifennwyd cerdd William Robert Spencer, ‘Beth Gêlert; or, the Grave of the Greyhound’, tua 1800; mae Wild Wales George Borrow (1862) yn cofnodi’r stori fel un adnabyddus.")
 CITES["lg-cantre-wiki"] = wp("Cantre’r Gwaelod", "Cantre%27r_Gwaelod",
     "The earliest form is a poem in the Black Book of Carmarthen, of the 13th century, where the land is Maes Gwyddno, the plain of Gwyddno, and a well-maiden, Mererid, lets the well overflow; Gwyddno Garanhir ruled from Caer Wyddno; Sarn Badrig means ‘Saint Patrick’s road’, and the sarnau stretch several miles into the sea between the river mouths of northern Cardigan Bay, thought by geologists to be glacial moraines; the song Clychau Aberdyfi was popular from the 18th century, and Marcus Vergette’s Time and Tide Bell was set beneath the jetty at Aberdyfi in July 2011; Thomas Love Peacock’s The Misfortunes of Elphin (1829); Dewi Morgan won the Chair at the National Eisteddfod in Pwllheli in 1925 with an awdl on the drowned land.",
@@ -207,7 +207,7 @@ CITES["lg-beaver-wiki"] = wp("Eurasian beaver", "Eurasian_beaver",
     "Beavers were lost in Britain in the 16th century; a family has lived at the Cors Dyfi nature reserve in Powys since 2021; in 2024 Natural Resources Wales confirmed a small number living free, and in September 2024 the Welsh Government backed protecting them and managing further releases.",
     "Collwyd yr afanc o Brydain yn yr 16eg ganrif; mae teulu wedi byw yng ngwarchodfa natur Cors Dyfi ym Mhowys ers 2021; yn 2024 cadarnhaodd Cyfoeth Naturiol Cymru fod nifer fach yn byw’n rhydd, ac ym mis Medi 2024 cefnogodd Llywodraeth Cymru eu gwarchod a rheoli rhyddhau rhagor.")
 CITES["lg-fanfach-wiki"] = wp("Llyn y Fan Fach", "Llyn_y_Fan_Fach",
-    "‘Little lake of the peak’, on the northern edge of the Black Mountain in Carmarthenshire, below the Carmarthen Fans; about 506 m above the sea, about 10 hectares, and 29 m deep; the Afon Sawdde carries its water to the Tywi; a dam built from 1914 to 1919 enlarged it to give water to Llanelli; in the tale the son of a widow of Blaen Sawdde marries the maiden of the lake, who comes with her cattle and returns to the lake with them, and later comes back to teach her sons, above all Rhiwallon, who went to the court of Rhys Gryg and became a famous physician.",
+    "‘Little lake of the peak’, on the northern edge of the Black Mountain in Carmarthenshire, below the Carmarthen Fans; about 506 m above the sea, about 10 hectares, and 29 m deep; the Afon Sawdde carries its water to the Tywi; a dam built from 1914 to 1919 enlarged it to give water to Llanelli; in the story the son of a widow of Blaen Sawdde marries the maiden of the lake, who comes with her cattle and returns to the lake with them, and later comes back to teach her sons, above all Rhiwallon, who went to the court of Rhys Gryg and became a famous physician.",
     "‘Llyn bach y ban’, ar ymyl ogleddol y Mynydd Du yn Sir Gaerfyrddin, dan Fannau Sir Gâr; tua 506 m uwch y môr, tua 10 hectar, a 29 m o ddyfnder; mae afon Sawdde yn cario’i ddŵr i’r Tywi; codwyd argae rhwng 1914 a 1919 i’w ehangu i roi dŵr i Lanelli; yn y stori mae mab i weddw o Flaen Sawdde yn priodi morwyn y llyn, sy’n dod â’i gwartheg ac yn dychwelyd i’r llyn gyda hwy, ac yn dod yn ôl wedyn i ddysgu ei meibion, yn enwedig Rhiwallon, a aeth i lys Rhys Gryg a dod yn feddyg enwog.")
 CITES["lg-tylwyth-wiki"] = wp("Tylwyth Teg", "Tylwyth_Teg",
     "Middle Welsh for ‘Fair Family’, the most common Welsh name for the fairy folk; in the south also Bendith y Mamau, ‘the Mothers’ Blessing’; they dance and make fairy rings; the Gwragedd Annwn are the fairy women of the lakes and streams, and a fairy maiden who marries a man must not be touched by iron; Wirt Sikes divided them into five kinds in British Goblins (1880).",
@@ -263,7 +263,7 @@ RICH["arthur"] = dict(hEn=[
     "## Maen Ceti",
     "Maen Ceti on Cefn Bryn in Gower is a chambered tomb of the New Stone Age. A triad of the 1500s counts the raising of its stone among the three mighty achievements of the Island of Britain, and Edward Lhuyd heard in 1695 of a pebble from Arthur’s shoe thrown from Llanelli. Its capstone has been weighed at 30 to 35 tons.[[cite:lp-maenceti-coflein]]",
     "## Craig y Ddinas and Cadair Arthur",
-    "Craig y Ddinas, a bold rocky height at the head of the Vale of Neath near Pontneddfechan, is the place where, in the tale Iolo Morganwg told, Arthur and his warriors lie asleep in a great cave, waiting for the day they are needed. Gerald of Wales, who crossed Wales in 1188, wrote that the chief of the mountains south of Brecon was Cadair Arthur, from two peaks rising like a chair.[[cite:g44-rhys-cave,lg-gerald-cadair]]",
+    "Craig y Ddinas, a bold rocky height at the head of the Vale of Neath near Pontneddfechan, is the place where, in the story Iolo Morganwg told, Arthur and his warriors lie asleep in a great cave, waiting for the day they are needed. Gerald of Wales, who crossed Wales in 1188, wrote that the chief of the mountains south of Brecon was Cadair Arthur, from two peaks rising like a chair.[[cite:g44-rhys-cave,lg-gerald-cadair]]",
 ], hCy=[
     "Mae traddodiad Cymru’n dal mai Athrwys ap Meurig, brenin Gwent a Glywysing, oedd Arthur, a saif ei enw yn siartrau Llyfr Llandaf.[[cite:holy-kingdom,llandav-text]]",
     "|| Llyfr Llandaf | ysgrifennwyd tua 1120–1140[[cite:llandav-nlw]]",
@@ -308,16 +308,16 @@ RICH["owain"] = dict(hEn=[
 ])
 
 RICH["gelert"] = dict(hEn=[
-    "Lewis Morris, in a list of the saints that he compiled in 1760, entered Celert as the patron of Llangeler and of Beddgelert, whose name is recorded as Bekelert in 1258. An older form of the hound’s tale, written down in 1592, says that the hound of Llywelyn ab Iorwerth was a noble staghound that Princess Joan brought with her from England, and that it was buried here after it was wounded in the chase.[[cite:g44-lbs-celert,g25-hpn-bekelert]]",
+    "Lewis Morris, in a list of the saints that he compiled in 1760, entered Celert as the patron of Llangeler and of Beddgelert, whose name is recorded as Bekelert in 1258. An older form of the hound’s story, written down in 1592, says that the hound of Llywelyn ab Iorwerth was a noble staghound that Princess Joan brought with her from England, and that it was buried here after it was wounded in the chase.[[cite:g44-lbs-celert,g25-hpn-bekelert]]",
     "|| Name first recorded | Bekelert, 1258[[cite:g25-hpn-bekelert]]",
     "|| Spencer’s poem | 1800[[cite:g44-lba-spencer,g44-lbs-celert]]",
-    "|| Older tale written down | 1592[[cite:g44-lbs-celert]]",
+    "|| Older story written down | 1592[[cite:g44-lbs-celert]]",
     "## The priory",
     "The priory here was founded about 1200 on an early religious site, became Augustinian under Llywelyn the Great, and St Mary’s church keeps work of the mid-1200s from it.[[cite:g25-monasticwales-beddgelert]]",
     "## The grave in the meadow",
     "About 1802 David Pritchard, the first keeper of the Beddgelert Hotel, now the Royal Goat, raised Gelert’s grave in the meadow: a great boulder between two upright stones, with two slate tablets before it that tell the story in Welsh and in English. Cadw lists it for its place in the early history of tourism in Wales.[[cite:g44-cadw-gelert]]",
     "## Beth Gêlert",
-    "William Robert Spencer’s ballad ‘Beth Gêlert; or, The Grave of the Greyhound’, written and published in 1800, made the tale known far and wide, and it ends with the promise that ‘the consecrated spot shall hold the name of Gêlert’s grave’. The earliest known allusion to the tale is older still: in the Warwick Roll of John Rous, made before 1485, a cradle with a greyhound is the crest given for Wales.[[cite:g44-lba-spencer,g44-lbs-celert]]",
+    "William Robert Spencer’s ballad ‘Beth Gêlert; or, The Grave of the Greyhound’, written and published in 1800, made the story known far and wide, and it ends with the promise that ‘the consecrated spot shall hold the name of Gêlert’s grave’. The earliest known allusion to the story is older still: in the Warwick Roll of John Rous, made before 1485, a cradle with a greyhound is the crest given for Wales.[[cite:g44-lba-spencer,g44-lbs-celert]]",
     "## The railway",
     "The rebuilt Welsh Highland Railway brought public services to Beddgelert in 2009 and opened through to Porthmadog in 2011, making its 26 miles the longest heritage railway in the UK.[[cite:g25-festrail-whr]]",
 ], hCy=[
@@ -457,7 +457,7 @@ RICH["lludd"] = dict(hEn=[
     "## The three plagues",
     "In Lludd’s reign three plagues fell on the Island of Britain: the Coraniaid, who heard every word the wind carried; a shriek over every hearth on every May eve; and the loss of all the food of the king’s courts after the first night. Llefelys, speaking with his brother through a horn of bronze so that the Coraniaid could not hear, told him how to destroy them with insects bruised in water, how to take the dragons whose fighting made the shriek, and how to overcome the man of magic who carried off the food, and so Lludd freed the island from all three.[[cite:g01-guest-lludd]]",
     "## The dragons of Dinas Emrys",
-    "In the tale Lludd buries the two dragons at the place then called Dinas Ffaraon, later named Dinas Emrys, where the boy Emrys would one day show them to Gwrtheyrn.[[cite:g01-guest-lludd,g25-hb-dragons]]",
+    "In the story Lludd buries the two dragons at the place then called Dinas Ffaraon, later named Dinas Emrys, where the boy Emrys would one day show them to Gwrtheyrn.[[cite:g01-guest-lludd,g25-hb-dragons]]",
 ], hCy=[
     "Mae Lludd a Llefelys yn adrodd am feibion Beli, tair gormes Prydain a’r dreigiau a gladdwyd yn Ninas Emrys, ac mae wedi goroesi yn Llyfr Gwyn Rhydderch, Llyfr Coch Hergest a’r Brut Cymraeg.[[cite:g01-guest-lludd,g19-dwb-rhydderch,g19-rhyddiaith-redbook-en]]",
     "|| Llyfr Gwyn | canol y 1300au[[cite:g19-dwb-rhydderch,nlw-white]]",
@@ -483,7 +483,7 @@ RICH["macsen"] = dict(hEn=[
     "## Father of the royal lines",
     "The kings of Powys traced their line from him: the Pillar of Eliseg, raised in the ninth century by Cyngen near Valle Crucis, traced his descent from the emperor Maximus. With Elen he is held to be the father of Saint Peblig, founder of Llanbeblig at Caernarfon.[[cite:lp-eliseg-coflein,g10-cadw-eliseg,g44-bg-peblig]]",
     "## Segontium and Sarn Helen",
-    "Segontium, Caer Saint yn Arfon, the Roman fort on the hill of Llanbeblig at Caernarfon, was by tradition the home of Elen, and in the tale Macsen finds her in the castle of Aber Saint in Arfon. Roman roads in Wales bear the name Sarn Helen, for in the tale Elen had high roads made from one castle to another across the Island of Britain.[[cite:g44-guest-macsen,g37-lloyd-occupation,g23-lloyd-arfon]]",
+    "Segontium, Caer Saint yn Arfon, the Roman fort on the hill of Llanbeblig at Caernarfon, was by tradition the home of Elen, and in the story Macsen finds her in the castle of Aber Saint in Arfon. Roman roads in Wales bear the name Sarn Helen, for in the story Elen had high roads made from one castle to another across the Island of Britain.[[cite:g44-guest-macsen,g37-lloyd-occupation,g23-lloyd-arfon]]",
     "## Yma o Hyd",
     "Dafydd Iwan’s Yma o Hyd begins with Macsen leaving Wales in 383, a moment commonly taken as the start of modern Wales.[[cite:g44-guardian-macsen]]",
 ], hCy=[
@@ -502,12 +502,12 @@ RICH["macsen"] = dict(hEn=[
 ])
 
 RICH["culhwch"] = dict(hEn=[
-    "Culhwch ac Olwen is held to be the oldest tale of Arthur and his court, and it is one of the earliest prose texts in Welsh to survive.[[cite:g44-bbc-culhwch,g44-bromwich-culhwch]]",
+    "Culhwch ac Olwen is held to be the oldest story of Arthur and his court, and it is one of the earliest prose texts in Welsh to survive.[[cite:g44-bbc-culhwch,g44-bromwich-culhwch]]",
     "|| Fragment | White Book of Rhydderch[[cite:g44-bbc-culhwch]]",
     "|| Complete text | Red Book of Hergest[[cite:g44-bbc-culhwch]]",
     "|| Arthur’s court | Celliwig, Cornwall[[cite:g44-bbc-culhwch]]",
     "## Two manuscripts",
-    "The only complete text is in the Red Book of Hergest, and part of the tale is in the White Book of Rhydderch. Lady Charlotte Guest put it into her Mabinogion.[[cite:g44-bbc-culhwch]]",
+    "The only complete text is in the Red Book of Hergest, and part of the story is in the White Book of Rhydderch. Lady Charlotte Guest put it into her Mabinogion.[[cite:g44-bbc-culhwch]]",
     "## Arthur’s court at Celliwig",
     "Culhwch rides to his cousin, King Arthur, at Celliwig in Cornwall, and Arthur and his men, Cai and Bedwyr among them, go with him to win Olwen from the giant Ysbaddaden.[[cite:g44-bbc-culhwch]]",
     "## The hunt for Twrch Trwyth",
@@ -623,7 +623,7 @@ RICH["taliesin"] = dict(hEn=[
     "## The Book of Taliesin",
     "The Book of Taliesin, now Peniarth MS 2 in the National Library of Wales, holds some fifty-six poems, many much older than the book. It was the work of a single scribe, and Robert Vaughan bought it for his library at Hengwrt.[[cite:g10-mj-taliesin,nlw-taliesin]]",
     "## Ceridwen’s cauldron",
-    "A later tale, put together perhaps as early as the ninth century, tells how Gwion Bach swallowed the three drops from the cauldron of Ceridwen and was born again as Taliesin, the child with the fair brow who knew the past, the present and the future, and sang to Elffin ap Gwyddno.[[cite:ps-taliesin]]",
+    "A later story, put together perhaps as early as the ninth century, tells how Gwion Bach swallowed the three drops from the cauldron of Ceridwen and was born again as Taliesin, the child with the fair brow who knew the past, the present and the future, and sang to Elffin ap Gwyddno.[[cite:ps-taliesin]]",
     "## Bedd Taliesin",
     "In Ceredigion a Bronze Age cairn with a stone cist is called Bedd Taliesin, reputed to be his resting place, and a large skull was found there before about 1800.[[cite:g19-coflein-beddtaliesin]]",
 ], hCy=[
@@ -675,11 +675,11 @@ RICH["llynyfan"] = dict(hEn=[
     "|| Memorial at Myddfai | 1719 and 1739[[cite:g44-cadw-myddfai]]",
     "|| Remedies in the Red Book | about 500[[cite:g06-nbgw-myddfai]]",
     "## The lake",
-    "Llyn y Fan Fach, ‘the little lake of the peak’, lies on the Black Mountain, on the north-western side of the Carmarthenshire Fans, above Blaensawdde near Llanddeusant. When the lady left her husband, the tale says, she called her cattle and led them across Myddfai Mountain back into the lake, and the four grey oxen drew their plough after them, leaving a furrow that remains to this day.[[cite:g44-mj-myddfai]]",
+    "Llyn y Fan Fach, ‘the little lake of the peak’, lies on the Black Mountain, on the north-western side of the Carmarthenshire Fans, above Blaensawdde near Llanddeusant. When the lady left her husband, the story says, she called her cattle and led them across Myddfai Mountain back into the lake, and the four grey oxen drew their plough after them, leaving a furrow that remains to this day.[[cite:g44-mj-myddfai]]",
     "## The book of the physicians",
     "Some five hundred of their remedies were written into the Red Book of Hergest in the 1300s, and in 1861 the Welsh Manuscripts Society published them as The Physicians of Myddvai, translated by John Pughe and edited by John Williams ab Ithel, together with the legend of the lady of Llyn y Fan.[[cite:g06-nbgw-myddfai,g44-wellcome-myddfai]]",
-    "## How the tale was kept",
-    "The tale was handed down from one generation to another, and the telling printed in 1861 ends with a verse about the grey old man in the corner, who heard the story from his father, who had heard it from his.[[cite:g44-mj-myddfai]]",
+    "## How the story was kept",
+    "The story was handed down from one generation to another, and the telling printed in 1861 ends with a verse about the grey old man in the corner, who heard the story from his father, who had heard it from his.[[cite:g44-mj-myddfai]]",
     "## A family of healers",
     "In the porch of St Michael’s church at Myddfai, a medieval church that Cadw lists at Grade I, a carved memorial remembers David Jones, who died in 1719, and John Jones, who died in 1739, famous physicians of Myddfai.[[cite:g44-cadw-myddfai]]",
 ], hCy=[
@@ -698,7 +698,7 @@ RICH["llynyfan"] = dict(hEn=[
 ])
 
 RICH["tylwyth"] = dict(hEn=[
-    "Gerald of Wales set down this tale of Elidyr in his Journey through Wales, after crossing the country in 1188.[[cite:lg-gerald-elidyr,me-gerald-itin]]",
+    "Gerald of Wales set down this story of Elidyr in his Journey through Wales, after crossing the country in 1188.[[cite:lg-gerald-elidyr,me-gerald-itin]]",
     "|| Gerald’s journey | 1188[[cite:me-gerald-itin]]",
     "|| Elidyr’s age | twelve[[cite:lg-gerald-elidyr]]",
     "|| British Goblins | 1880[[cite:g44-sikes-goblins]]",
@@ -731,7 +731,7 @@ RICH["afanc"] = dict(hEn=[
     "|| Beavers back at Cors Dyfi | 26 March 2021[[cite:g44-mwt-beavers]]",
     "|| Carn March Arthur | by Llyn Barfog[[cite:g44-bbc-afanc,g44-coflein-barfog]]",
     "## Lakes of the afanc",
-    "The tale is told of many Welsh lakes, among them Llyn Llion and Llyn Barfog above Aberdyfi, and the afanc was said to cause floods. At Llyn Barfog it is Arthur who pulls the beast from the lake, and nearby, at Carn March Arthur, the hoof print of his horse is left in the stone as a reminder of the feat.[[cite:g44-coflein-barfog,g44-bbc-afanc]]",
+    "The story is told of many Welsh lakes, among them Llyn Llion and Llyn Barfog above Aberdyfi, and the afanc was said to cause floods. At Llyn Barfog it is Arthur who pulls the beast from the lake, and nearby, at Carn March Arthur, the hoof print of his horse is left in the stone as a reminder of the feat.[[cite:g44-coflein-barfog,g44-bbc-afanc]]",
     "## Hu Gadarn’s oxen",
     "In the version that Iolo Morganwg made known, the two long-horned oxen of Hu Gadarn drew the afanc from the lake so that it could be killed, and in Peredur son of Efrawg the addanc lives in a cave and slays three princes every day.[[cite:g44-bbc-afanc,g44-coflein-barfog]]",
     "## Beavers on the Teifi",
@@ -761,7 +761,7 @@ RICH["cadair"] = dict(hEn=[
     "## Idris Gawr and Llyn Cau",
     "Legend calls him Idris Gawr, Idris the Giant. Below the summit of Penygadair lies Llyn Cau, in a cwm shaped in the last ice age and almost ringed by cliffs that rise a thousand feet at one point; it is one of the deepest natural lakes in Wales, and it is said to be bottomless, with a monster within. Lower down the slopes are the nature reserve and the native woodland of Coed Cadair.[[cite:g44-visitwales-cader,g44-nrw-cadair]]",
     "## A poet or a madman",
-    "The best-known tale of the mountain is that whoever spends the night on it will wake mad or a poet.[[cite:g44-visitwales-cader]]",
+    "The best-known story of the mountain is that whoever spends the night on it will wake mad or a poet.[[cite:g44-visitwales-cader]]",
     "## Mary Jones and her Bible",
     "In 1800 Mary Jones of Llanfihangel-y-Pennant, at the foot of the mountain, walked to Bala to get a Bible, and her example, with the work of Thomas Charles, inspired the founding of the British and Foreign Bible Society.[[cite:g13-james-bala,g13-cadw-maryjones]]",
 ], hCy=[

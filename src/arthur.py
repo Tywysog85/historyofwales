@@ -34,7 +34,7 @@ PERSON_LONG = (
 
   "## Why Wales holds that Athrwys was Arthur",
   "The name is the first reason: Athrwys, Arthwys and Arthur sit close together. The place is the second. The oldest accounts put Arthur’s court at Caerleon on the Usk, and Caerleon lay at the heart of Meurig’s kingdom. The saints are the third. The Lives of the saints of the south-east, written at Llancarfan and in the churches of Glamorgan, bring Arthur to their doors again and again, and the Life of Illtud calls him the saint’s cousin. The land itself is the fourth. Across Gwent, Glamorgan, Brycheiniog and Dyfed, hills, stones and lakes have carried Arthur’s name for as long as anyone has written them down.",
-  "Writers of Gwent and Glamorgan set out the case in print in the eighteenth century, and it has been held in Wales ever since. In our own time Alan Wilson of Cardiff and his partner Baram Blackett made it the work of their lives. Other historians may see it differently.",
+  "Writers of Gwent and Glamorgan set out the case in print in the eighteenth century, and it has been held in Wales ever since. In our own time Alan Wilson of Cardiff and his partner Baram Blackett made it the work of their lives, and the historian Caleb Howells, in King Arthur: The Man Who Conquered Europe (2019) and his writing since, has carried the case for a real king of the Britons to readers far beyond Wales. Other historians may see it differently.",
   "-> story-arthur-ii.html | Arthur II: Athrwys Son of Meurig, King of Gwent and Glamorgan",
   "-> story-andragathius.html | Andragathius: Arthur I, the General of Macsen Wledig",
   "-> story-two-king-arthurs.html | The Two King Arthurs: Arthur I and Arthur II",
@@ -119,7 +119,7 @@ PERSON_LONG = (
 
   "## Pam y cred Cymru mai Arthur oedd Athrwys",
   "Yr enw yw’r rheswm cyntaf: mae Athrwys, Arthwys ac Arthur yn agos iawn at ei gilydd. Y lle yw’r ail. Mae’r adroddiadau hynaf yn gosod llys Arthur yng Nghaerllion ar Wysg, ac roedd Caerllion yng nghanol teyrnas Meurig. Y saint yw’r trydydd. Mae Bucheddau saint y de-ddwyrain, a ysgrifennwyd yn Llancarfan ac yn eglwysi Morgannwg, yn dod ag Arthur at eu drysau dro ar ôl tro, ac mae Buchedd Illtud yn ei alw’n gefnder i’r sant. Y tir ei hun yw’r pedwerydd. Ar draws Gwent, Morgannwg, Brycheiniog a Dyfed, mae bryniau, meini a llynnoedd wedi dwyn enw Arthur cyhyd ag y mae neb wedi’u cofnodi.",
-  "Rhoddodd awduron Gwent a Morgannwg yr achos mewn print yn y ddeunawfed ganrif, ac mae wedi’i arddel yng Nghymru byth er hynny. Yn ein hoes ni gwnaeth Alan Wilson o Gaerdydd a’i bartner Baram Blackett ef yn waith eu bywydau. Gall haneswyr eraill weld pethau’n wahanol.",
+  "Rhoddodd awduron Gwent a Morgannwg yr achos mewn print yn y ddeunawfed ganrif, ac mae wedi’i arddel yng Nghymru byth er hynny. Yn ein hoes ni gwnaeth Alan Wilson o Gaerdydd a’i bartner Baram Blackett ef yn waith eu bywydau, ac mae’r hanesydd Caleb Howells, yn King Arthur: The Man Who Conquered Europe (2019) a’i waith ers hynny, wedi cludo’r achos dros frenin go iawn ar y Brythoniaid at ddarllenwyr ymhell y tu hwnt i Gymru. Gall haneswyr eraill weld pethau’n wahanol.",
   "-> story-arthur-ii.html | Arthur II: Athrwys Fab Meurig, Brenin Gwent a Morgannwg",
   "-> story-andragathius.html | Andragathius: Arthur I, Cadfridog Macsen Wledig",
   "-> story-two-king-arthurs.html | Y Ddau Frenin Arthur: Arthur I ac Arthur II",

@@ -41,7 +41,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* today as a day number, by the visitor's own date: the build picks the home page's daily things with the same number (src/daily.py) */
   /* the date in Wales (UK time), whatever the visitor's own clock zone, so everyone gets the same challenge and it changes at UK
      midnight, summer time included (site review, 4 Dec 2026); a browser without time zone data uses its own date */
-  function ukYMD() { var n = new Date(); try { var o = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(n).forEach(function (x) { o[x.type] = x.value; }); if (o.year) return [+o.year, +o.month, +o.day]; } catch (e) {} return [n.getFullYear(), n.getMonth() + 1, n.getDate()]; }
+  var UKF = null; /* made once: a new Intl.DateTimeFormat each call cost about 50 ms on a phone (speed check, 8 Dec 2026) */
+  function ukYMD() { var n = new Date(); try { var o = {}; (UKF || (UKF = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }))).formatToParts(n).forEach(function (x) { o[x.type] = x.value; }); if (o.year) return [+o.year, +o.month, +o.day]; } catch (e) {} return [n.getFullYear(), n.getMonth() + 1, n.getDate()]; }
   function ukKey(off) { var p = ukYMD(); return new Date(Date.UTC(p[0], p[1] - 1, p[2] + (off || 0))).toISOString().slice(0, 10); }
   function dayNo() { return Math.floor(Date.parse(ukKey(0)) / 864e5); }
   function fmt(n) { n = Math.abs(n); return n >= 10000 ? n.toLocaleString("en-GB") : String(n); }  /* 2026, not 2,026; 230,000 BC keeps its comma */
@@ -433,7 +434,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   /* the firelight on the dragon flickers with the flame */
   function fireGlow(t, pow) { return pow ? pow * (0.8 + 0.35 * wob(t / 90, 1)) : 0; }
-  function loop(t) { t0 = t; if (window.scrollY < H) draw(t); requestAnimationFrame(loop); }
+  /* Phones (speed, 8 Dec 2026): while the page is still loading, the sky is drawn 4 times a second instead of every frame, so
+     the phone can finish the page first; it moves fully once the page has loaded and settled (3.5 s) or at the first touch,
+     scroll or key, before the 3D dragon can arrive (4 s). Stars and mist move so slowly that the start looks the same.
+     Wide screens move fully from the start. */
+  var SKYGO = !(Math.min(innerWidth, screen.width) < 640), lastF = -1e9;
+  function loop(t) { if (SKYGO || t - lastF >= 250) { lastF = t; t0 = t; if (window.scrollY < H) draw(t); } requestAnimationFrame(loop); }
   window.addEventListener("resize", size);
   if (HERO && !reduce) {
     /* load the lifelike 3D dragon where the device can draw it; otherwise the flag dragon stays */
@@ -478,6 +484,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     /* tilt the phone and the scene shifts a little. iOS asks permission for this, so it is left alone there. */
     if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== "function") {
       window.addEventListener("deviceorientation", function (e) { if (e.gamma == null) return; var g = Math.max(-1, Math.min(1, e.gamma / 28)); mouse += (g * 1.6 - mouse) * 0.12; }, { passive: true });
+    }
+    if (!SKYGO) {
+      var evS = ["pointerdown", "touchstart", "scroll", "keydown"], kickS = function () { if (SKYGO) return; SKYGO = true; evS.forEach(function (n) { window.removeEventListener(n, kickS, { passive: true }); }); };
+      evS.forEach(function (n) { window.addEventListener(n, kickS, { passive: true }); });
+      var waitS = function () { setTimeout(kickS, 3500); }; if (document.readyState === "complete") waitS(); else window.addEventListener("load", waitS, { once: true });
     }
     requestAnimationFrame(loop);
   } else { window.addEventListener("scroll", function () { if (window.scrollY < H) draw(); }, { passive: true }); }
@@ -1594,8 +1605,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   $$("[data-cy-svg]").forEach(function (el) { el.dataset.enSvg = el.textContent; });
   function applyLang() {
     document.documentElement.lang = lang; document.documentElement.classList.toggle("cy", lang === "cy");
-    $$("[data-cy]").forEach(function (el) { el.textContent = lang === "cy" ? el.dataset.cy : el.dataset.en; });
-    $$("[data-cy-svg]").forEach(function (el) { el.textContent = lang === "cy" ? el.dataset.cySvg : el.dataset.enSvg; });
+    /* only where the words change: rewriting the same English words made the browser paint them again (speed, 8 Dec 2026) */
+    $$("[data-cy]").forEach(function (el) { var v = lang === "cy" ? el.dataset.cy : el.dataset.en; if (el.textContent !== v) el.textContent = v; });
+    $$("[data-cy-svg]").forEach(function (el) { var v = lang === "cy" ? el.dataset.cySvg : el.dataset.enSvg; if (el.textContent !== v) el.textContent = v; });
     renderChapters(); renderToday(); renderTimeline(); renderPeople(); renderFact(); renderStreak(); renderChart(); renderDecoder(); renderWords(); renderSources(); renderNear(); renderMh(); renderGame(); selectPlace(sel); if (mode === "kg") renderKg(); renderQuiz();
     if (!ov.hidden) { var m = /^#pennod-(\w+)/.exec(location.hash); if (m) openChapter(m[1], false); }
   }

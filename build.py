@@ -23,6 +23,8 @@ import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page,
 PROWS.check(ROOT)  # stops at once, before the long build
 import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
 MILES.check(ROOT)  # stops at once if a distance in km has crept back in
+import feelings_rule as FEEL  # noqa: E402  (no feelings in the site's own voice, Ifan 8 Dec 2026: src/feelings_rule.py)
+FEEL.warn(ROOT)  # warns only: lines where 'I' says how I feel
 import acts_date_rule as ACTSD  # noqa: E402  (Laws in Wales Acts dated 1535 and 1542: src/acts_date_rule.py, Ifan 7 Dec 2026)
 ACTSD.check(ROOT)
 import wide_text_rule as WIDE  # noqa: E402  (PC reading text widens with the browser, Ifan 1 Dec 2026: src/wide_text_rule.py)
@@ -2086,7 +2088,7 @@ def status_line(pid):
     st = VS.STATUS.get(pid)
     if not st:
         return ""
-    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> <a href="{e(st["url"])}" target="_blank" rel="noopener">{bi("Museum Wales", "Amgueddfa Cymru")} ↗</a>'
+    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> <a href="{e(st["url"])}" target="_blank" rel="noopener">{bi(*st.get("by", ("Museum Wales", "Amgueddfa Cymru")))} ↗</a>'
             f' <small>({bi("checked " + st["checked"][0], "gwiriwyd " + st["checked"][1])})</small></span>')
 
 
@@ -2103,8 +2105,9 @@ def visit_box(pl):
         wn = w if isinstance(w, tuple) else VS.WHO[w]
         rows += (f'<div><dt>{bi("Also", "Hefyd")}</dt><dd>{bi(e(wn[0][0].upper() + wn[0][1:] + ": " + wen), e(wn[1][0].upper() + wn[1][1:] + ": " + wcy))}'
                  + (f' <a href="{e(u)}" target="_blank" rel="noopener">{bi("Their page", "Eu tudalen")} ↗</a>' if u else "") + "</dd></div>")
-    rows += f'<div><dt>{bi("Entry", "Mynediad")}</dt><dd>{bi(ent_en, ent_cy)}</dd></div>'
     st = status_line(pid)
+    if not st:   # a place closed for now shows no prices (audit, 12 Dec 2026, item 1)
+        rows += f'<div><dt>{bi("Entry", "Mynediad")}</dt><dd>{bi(ent_en, ent_cy)}</dd></div>'
     if st:
         rows = f'<div><dt>{bi("Now", "Nawr")}</dt><dd>{st}</dd></div>' + rows
     where = (f'{bi("Postcode", "Cod post")} <b>{e(pc)}</b> · ' if pc else "") + \
@@ -3828,6 +3831,11 @@ def texts_page():
 WT_FULL_TOP = []   # old-text pages with a "Read it in full" button at the top (counted for the report)
 
 
+_NUM_EN = {2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+_NUM_CY_CERDD = {2: "y ddwy gerdd", 3: "y tair cerdd", 4: "y pedair cerdd", 5: "y pum cerdd", 6: "y chwe cherdd", 7: "y saith cerdd", 8: "yr wyth cerdd",
+                 9: "y naw cerdd", 10: "y deg cerdd", 11: "yr un gerdd ar ddeg", 12: "y deuddeg cerdd"}
+
+
 def text_page(i):
     """One old Welsh text that had no page (src/welshtexts_a.py, _b.py, _c.py): its story, its words, its people."""
     t = WT.TEXTS[i]
@@ -3854,6 +3862,11 @@ def text_page(i):
         p_en = p_en.replace('<figure class="pb pf">', '<figure class="pb pf" id="in-full">', 1)
         p_cy = p_cy.replace('<figure class="pb pf">', '<figure class="pb pf" id="yn-llawn">', 1)
         lab = ("Read the poem in full", "Darllen y gerdd yn llawn") if is_poem else ("Read it in full", "Darllen y testun yn llawn")
+        n_poems = p_en.count('<figure class="pb pf"')   # a page with several whole poems says how many (outside recheck, 10 Dec 2026)
+        if is_poem and n_poems > 1:
+            lab = (f"Read the {_NUM_EN.get(n_poems, str(n_poems))} poems in full",
+                   f"Darllen {_NUM_CY_CERDD.get(n_poems, 'y cerddi')} yn llawn")
+        lab = WT._WF.BUTTON.get(t["id"], lab)   # a page that prints only some of the poems says so (audit, 11 Dec 2026)
         full_top = (f'<a class="btn solid l-en" lang="en" href="#in-full">{e(lab[0])} ↓</a>'
                     f'<a class="btn solid l-cy" lang="cy" href="#yn-llawn">{e(lab[1])} ↓</a>')
     ref = LIB.full_ref(f'text-{t["id"]}.html')   # the text printed in full in the library (src/library.py)
@@ -4322,7 +4335,7 @@ def quiz_week_files(pages):
         for q in w["qs"]:
             if q.get("l") and q["l"].split("#")[0] not in pages:
                 del q["l"]
-            if q.get("k") == "pic" and q.get("ph"):
+            if q.get("k") == "pic" and q.get("ph") and not q.get("alt"):   # a clue written by hand in quiz_weeks.json wins (audit, 11 Dec 2026)
                 q["alt"] = _pic_clue(q)   # a text clue, so the picture question can be answered without seeing it (site check 27 Nov 2026)
         out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k), ensure_ascii=False, separators=(",", ":"))
         idx.append([k, w["n"]])
@@ -5043,7 +5056,7 @@ def kings_page():
     one = (f'<div class="behind one-king"><p class="eyebrow">{bi("1055–1063 · One king of all Wales", "1055–1063 · Un brenin ar Gymru gyfan")}</p>'
            f'<h2>{bi("Gruffudd ap Llywelyn, King of Wales", "Gruffudd ap Llywelyn, Brenin Cymru")}</h2>'
            + paras(RY.GRUFFUDD["en"], RY.GRUFFUDD["cy"]) +
-           f'<p><a class="go" href="person-gruffudd-ap-llywelyn.html">{bi("Read his story", "Darllen ei hanes")} →</a> &nbsp; <a class="go" href="map.html#kingdoms">{bi("See his Wales on the kingdoms map", "Gweld ei Gymru ar fap y teyrnasoedd")} →</a></p></div>')
+           f'<p><a class="go" href="person-gruffudd-ap-llywelyn.html">{bi("Read his story", "Darllen ei hanes")} →</a> &nbsp; <a class="go" href="map.html#kingdoms">{bi("See his Wales on the kingdoms map", "Gweld ei Gymru ar fap y teyrnasoedd")} →</a> &nbsp; <a class="go" href="story-when-did-wales-become-a-country.html">{bi("When did Wales become a country?", "Pryd daeth Cymru’n wlad?")} →</a></p></div>')
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "c. 450–1415", "tua 450–1415", "Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru",
                  "For a thousand years Wales was a land of kingdoms. Great kings brought most of it together, one king ruled it all, and its princes carried the title Prince of Wales.",
                  "Am fil o flynyddoedd gwlad o deyrnasoedd oedd Cymru. Daeth brenhinoedd mawr â’r rhan fwyaf ohoni ynghyd, rheolodd un brenin y cyfan, a dygodd ei thywysogion y teitl Tywysog Cymru.", art="castle")
@@ -5053,6 +5066,9 @@ def kings_page():
             + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("AD 400 – 1415 · The kingdoms side by side", "400 OC – 1415 · Y teyrnasoedd ochr yn ochr")}</p><h2>{bi("Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?")}</h2>'
                       f'<p>{bi("See every kingdom at once: a chart of Gwynedd, Powys, Deheubarth, Gwent and the rest through time, and century by century, who was ruling each of them.", "Gwelwch bob teyrnas ar unwaith: siart o Wynedd, Powys, Deheubarth, Gwent a’r lleill drwy’r canrifoedd, a ganrif wrth ganrif, pwy oedd yn rheoli pob un.")}</p>'
                       f'<a class="wl" href="kings-chart.html">{bi("Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?")}</a></div>')
+            + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("AD 633 – today · Long read", "633 OC – heddiw · Erthygl")}</p><h2>{bi("When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?")}</h2>'
+                      f'<p>{bi("Step by step, by the Cymry themselves: the name Cymry, Offa’s Dyke, one law under Hywel Dda, one king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.", "Gam wrth gam, gan y Cymry eu hunain: yr enw Cymry, Clawdd Offa, un gyfraith dan Hywel Dda, un brenin ar Gymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.")}</p>'
+                      f'<a class="wl" href="story-when-did-wales-become-a-country.html">{bi("When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?")}</a></div>')
             + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("Rhodri Mawr to Harri Tudur", "Rhodri Mawr i Harri Tudur")}</p><h2>{bi("Royal family trees", "Coed teulu brenhinol")}</h2>'
                       f'<p>{bi("The royal houses of Wales were one great family. See how Gwynedd, Deheubarth, Powys and Gwent married into one another, and how their blood came to the throne at Bosworth with Harri Tudur. Tap anyone to light up their line.", "Un teulu mawr oedd tai brenhinol Cymru. Gwelwch sut y priododd Gwynedd, Deheubarth, Powys a Gwent â’i gilydd, a sut y daeth eu gwaed i’r orsedd yn Bosworth gyda Harri Tudur. Tapiwch unrhyw un i oleuo’i linach.")}</p>'
                       f'<a class="wl" href="family-trees.html">{bi("Royal family trees", "Coed teulu brenhinol")}</a></div>')
@@ -5968,6 +5984,10 @@ _TLT_RX["castles"] = (re.compile(r"[Cc]astle"), None)
 TLT = [[k, *v] for k, v in _TLT_SHORT.items() if k in _TLT_RX]
 EVT = [[n for n, t in enumerate(TLT) if _TLT_RX[t[0]][0].search(ev[5] + " " + ev[7]) and not (_TLT_RX[t[0]][1] and _TLT_RX[t[0]][1].search(ev[5]))]
        for ev in D.EVENTS]
+KG_LINK = {"Gwynedd": "kings-gwynedd.html", "Powys": "kings-powys.html", "Ceredigion": "kings-ceredigion.html", "Dyfed": "kings-dyfed.html", "Brycheiniog": "kings-brycheiniog.html",
+            "Rhwng Gwy a Hafren": "kings-gwy-a-hafren.html", "Glywysing": "kings-glywysing.html", "Morgannwg": "kings-glywysing.html", "Gwent": "kings-gwent.html", "Deheubarth": "kings-deheubarth.html",
+            "Rhodri Mawr": "person-rhodri-mawr.html", "Hywel Dda": "person-hywel-dda.html", "Gruffudd ap Llywelyn": "kings.html", "Principality of Wales": "kings.html#princes",
+            "Owain Glyndŵr, Prince of Wales": "person-owain-glyndwr.html"}   # each kingdom on the Kingdoms map: its kings page
 DATA = dict(
     TLT=TLT, EVT=EVT,
     PDCY={p[0]: date_cy(p[2]) for p in D.PEOPLE if date_cy(p[2]) != p[2]},  # Welsh dates of people where they differ
@@ -5978,10 +5998,7 @@ DATA = dict(
     MAPC=dict(minx=geo["minx"], maxy=geo["maxy"], k=geo["k"], sc=geo["sc"]),
     EVS=EP.SLUG,  # the page of each event: event-<slug>.html (src/eventpages.py)
     EVA={str(i): a for i, a in EP.ANCHOR.items()},  # ...and, for a moment told inside a bigger page, where on it
-    KGLINK={"Gwynedd": "kings-gwynedd.html", "Powys": "kings-powys.html", "Ceredigion": "kings-ceredigion.html", "Dyfed": "kings-dyfed.html", "Brycheiniog": "kings-brycheiniog.html",
-            "Rhwng Gwy a Hafren": "kings-gwy-a-hafren.html", "Glywysing": "kings-glywysing.html", "Morgannwg": "kings-glywysing.html", "Gwent": "kings-gwent.html", "Deheubarth": "kings-deheubarth.html",
-            "Rhodri Mawr": "person-rhodri-mawr.html", "Hywel Dda": "person-hywel-dda.html", "Gruffudd ap Llywelyn": "kings.html", "Principality of Wales": "kings.html#princes",
-            "Owain Glyndŵr, Prince of Wales": "person-owain-glyndwr.html"},
+    KGLINK=KG_LINK,
     FACTS=[[CITE.linked(en, h, js=True), CITE.linked(cy, h, cy=True, js=True), h] for en, cy, h in F.FACTS], FEATURED=FEATURED, PPH=dict({k: photo_url(v[0], 240) for k, v in PH.PERSON_PHOTOS.items()}, **{k[7:]: f'gallery/{k}-s.webp' for k in GP.GALLERY if k.startswith('person-')}),  # (made small, and filled in for everyone with a picture, just below)
     PFIELDS=P2.FIELDS, PFIELD=P2.FIELD, PEXTRA=P2.EXTRA_OF, PFIRST={k: [v[0], v[1], v[2]] for k, v in P2.FIRSTS.items()},
     # evidence labels (src/evidence.py): one letter per event (a, c, r; "-" after 1100, where the timeline shows none),
@@ -6604,6 +6621,23 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
+# With scripts off, map.html#kingdoms (the home page's Kingdoms card) opened the places map at Caernarfon (audit, 11 Dec 2026,
+# item 5): a plain list of the Kingdoms map's moments, each kingdom linked to its kings page, read only when scripts are off.
+def _kingdoms_noscript():
+    li = []
+    for k in D.KINGDOMS:
+        names = []
+        for g in k["groups"]:
+            u = KG_LINK.get(g[0])
+            names.append(f'<a href="{u}">{bi(g[0], g[1])}</a>' if u else bi(g[0], g[1]))
+        li.append(f'<li><h3>{bi(k["en"], k["cy"])}</h3><p>{bi(k["nEn"], k["nCy"])}</p><p>{", ".join(names)}</p></li>')
+    return (f'<noscript><section class="wrap" id="kingdoms"><h2>{bi("The Kingdoms of Wales Through Time", "Teyrnasoedd Cymru Drwy’r Oesoedd")}</h2>'
+            f'<p>{bi("The map needs JavaScript. Here are its moments in time, each kingdom linked to the story of its kings.", "Mae angen JavaScript ar y map. Dyma ei adegau mewn amser, a phob teyrnas yn arwain at hanes ei brenhinoedd.")}</p>'
+            f'<ol>{"".join(li)}</ol><p><a class="btn" href="era-kings.html">{bi("The Age of Kings", "Oes y Brenhinoedd")} →</a> '
+            f'<a class="btn" href="kings.html">{bi("The kings and princes of Wales", "Brenhinoedd a thywysogion Cymru")} →</a></p></section></noscript>\n')
+
+
+map_fragment = map_fragment.replace("<main>\n", "<main>\n" + _kingdoms_noscript(), 1)
 
 
 def wrap_doc(fragment):
@@ -6767,6 +6801,12 @@ def search_index():
     # Clearer results (third outside review, 20 Nov 2026): a result that is one part of a bigger page ("Saint Dyfrig" on
     # Saints of Gwent, a castle on the castles map) names that page in its top line instead of a bare "Page" or "Place",
     # so two results with the same title can be told apart. search.js shows w in place of the kind.
+    # every writer on Books and authors opens at their card (Ifan, 11 Dec 2026: site searches for "caleb howells" found nothing)
+    items += [dict(k="page", t=a["name"], c=a["name"], u=f'books-and-authors-{a["shelf"]}.html#a-{a["id"]}', y=[a["dates"] or "Author", a["dates"] or "Awdur"],
+                   b=[a["en"], a["cy"]], e="modern", w=["Books and authors", "Llyfrau ac awduron"]) for a in AU.AUTHORS if a.get("shelf")]
+    # "athrwys" opens the Arthur II long read first (site search, 11 Dec 2026), not the kings named ab Athrwys
+    items.append(dict(k="person", t="Athrwys ap Meurig (Arthur II)", c="Athrwys ap Meurig (Arthur II)", u="story-arthur-ii.html", y=["Long read", "Darlleniad hir"],
+                      b=["Athrwys son of Meurig, King of Gwent and Glamorgan, the second King Arthur.", "Athrwys fab Meurig, Brenin Gwent a Morgannwg, yr ail Frenin Arthur."], e="saints"))
     items += menu_search_items(items)   # every page in the Menu is in search and Browse Everything too (second 30 Nov 2026 review)
     whole = {x["u"]: (x["t"], x["c"]) for x in items if "#" not in x["u"]}
     whole["castles.html"] = ("On the castles map", "Ar fap y cestyll")
@@ -7446,7 +7486,8 @@ def not_found_cy(doc):
     for k in ("og:title", "og:image:alt"):
         doc = re.sub(rf'<meta property="{k}" content="[^"]*">', f'<meta property="{k}" content="Heb ddod o hyd i’r dudalen · Hanes Cymru">', doc, count=1)
     doc = re.sub(r'<meta name="twitter:image:alt" content="[^"]*">', '<meta name="twitter:image:alt" content="Heb ddod o hyd i’r dudalen · Hanes Cymru">', doc, count=1)
-    return doc
+    # every link to a page goes to its Welsh twin: home, the six starting points, Menu and footer (audit, 11 Dec 2026)
+    return WP._cy_links(WP._home_links(doc), "404.html")
 
 
 def not_found_page():

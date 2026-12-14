@@ -1460,7 +1460,7 @@ LONG["Henry Morgan at Panama"] = dict(
         "The Spanish were ready for him, with six hundred horsemen and a stampede of two thousand bulls. But Morgan’s men held their ground, the Spanish were forced back, and the city was his.[[cite:g27-gleaner-morgan]]",
         "!! ruins",
         "## Sir Henry",
-        "The raid embarrassed the government in London, and Morgan was taken to England as a prisoner. But he soon won the favour of King Charles II, and on 23 January 1674 he was made deputy governor of Jamaica, and seems to have been knighted at the same time.[[cite:pt-hmorgan-dwb]]",
+        "The raid embarrassed the government in London, and Morgan was taken to England as a prisoner. But he soon won the favour of King Charles II, and on 23 January 1674 he was made deputy governor of Jamaica. He was knighted in England, and then went back to Jamaica.[[cite:pt-hmorgan-dwb]]",
         "He died in Jamaica on 25 August 1688 and was buried at Port Royal the next day.[[cite:pt-hmorgan-dwb,g27-gleaner-morgan]]",
     ],
     cy=[
@@ -1476,7 +1476,7 @@ LONG["Henry Morgan at Panama"] = dict(
         "Roedd y Sbaenwyr yn barod amdano, gyda chwe chant o wŷr meirch a rhuthr o ddwy fil o deirw. Ond safodd gwŷr Morgan eu tir, gyrrwyd y Sbaenwyr yn ôl, a’i eiddo ef oedd y ddinas.[[cite:g27-gleaner-morgan]]",
         "!! ruins",
         "## Syr Harri",
-        "Codai’r cyrch gywilydd ar y llywodraeth yn Llundain, a dygwyd Morgan i Loegr yn garcharor. Ond buan yr enillodd ffafr y Brenin Siarl II, ac ar 23 Ionawr 1674 fe’i gwnaed yn ddirprwy lywodraethwr Jamaica, ac mae’n debyg iddo gael ei urddo’n farchog yr un pryd.[[cite:pt-hmorgan-dwb]]",
+        "Codai’r cyrch gywilydd ar y llywodraeth yn Llundain, a dygwyd Morgan i Loegr yn garcharor. Ond buan yr enillodd ffafr y Brenin Siarl II, ac ar 23 Ionawr 1674 fe’i gwnaed yn ddirprwy lywodraethwr Jamaica. Fe’i hurddwyd yn farchog yn Lloegr, ac yna aeth yn ôl i Jamaica.[[cite:pt-hmorgan-dwb]]",
         "Bu farw yn Jamaica ar 25 Awst 1688 a’i gladdu yn Port Royal drannoeth.[[cite:pt-hmorgan-dwb,g27-gleaner-morgan]]",
     ],
     refs=[POPE, ENCYC, DWB],

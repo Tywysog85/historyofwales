@@ -170,7 +170,7 @@ P_EN = [
     "Like every great school, Llanilltud had its bad days. The Cymraeg text of the Genealogy of Iestyn says that Côr Eurgain was burnt in the days of King Edgar, in the tenth century, and still it was built again. The church that stands there now was raised from the thirteenth century on, close to where the college stood, and in its Galilee Chapel the carved stones of Illtud’s school still wait for visitors." + _c("iolo343"),
     "## Reading More",
     "Gilbert, Wilson and Blackett tell this story in chapter 8 of The Holy Kingdom (Bantam, 1998), and come back to the three choirs in chapter 13. The pedigrees and notes are in the Iolo Manuscripts (1848), the triad in the Myvyrian Archaiology, and the Life of St Illtyd in Rees’s Lives of the Cambro British Saints (1853), all free to read online. My pages on Llanilltud Fawr, Illtud, Joseph of Arimathea, Linus and Lucius carry the story on." + _c("hk", "iolo343", "triad", "rees"),
-    "For me, this is one of the proudest stories in all of Wales. A king’s daughter founded a choir for twelve saints, an emperor made it a school of the learning of Rome, and a soldier of royal blood made it the first college in the world for learning and piety. When I walk down into the hollow at Llanilltud Fawr I like to think of all those voices, a hundred for every hour, singing there without a pause.",
+    "This is one of the proudest stories in all of Wales. A king’s daughter founded a choir for twelve saints, an emperor made it a school of the learning of Rome, and a soldier of royal blood made it the first college in the world for learning and piety. The hollow at Llanilltud Fawr once held all those voices, a hundred for every hour, singing there without a pause.",
 ]
 
 P_CY = [
@@ -226,7 +226,7 @@ P_CY = [
     "Fel pob ysgol fawr, cafodd Llanilltud ei dyddiau drwg. Dywed testun Cymraeg Ach Iestyn i Gôr Eurgain gael ei losgi yn nyddiau’r Brenin Edgar, yn y ddegfed ganrif, ac eto fe’i codwyd drachefn. Codwyd yr eglwys sy’n sefyll yno heddiw o’r drydedd ganrif ar ddeg ymlaen, yn agos at y fan lle safai’r coleg, ac yng Nghapel y Galilea mae meini cerfiedig ysgol Illtud yn dal i aros am ymwelwyr." + _c("iolo343"),
     "## Darllen Rhagor",
     "Mae Gilbert, Wilson a Blackett yn adrodd yr hanes hwn ym mhennod 8 o The Holy Kingdom (Bantam, 1998), ac yn dychwelyd at y tri chôr ym mhennod 13. Mae’r achau a’r nodiadau yn Llawysgrifau Iolo (1848), y triawd yn y Myvyrian Archaiology, a Buchedd Illtud yn Lives of the Cambro British Saints Rees (1853), i gyd i’w darllen am ddim ar-lein. Mae fy nhudalennau ar Lanilltud Fawr, Illtud, Joseff o Arimathea, Linus a Lleirwg yn dilyn yr hanes ymlaen." + _c("hk", "iolo343", "triad", "rees"),
-    "I mi, dyma un o’r hanesion balchaf yng Nghymru gyfan. Sefydlodd merch brenin gôr i ddeuddeg sant, gwnaeth ymerawdwr ef yn ysgol i ddysg Rhufain, a gwnaeth milwr o waed brenhinol ef y coleg cyntaf yn y byd am ddysg a duwioldeb. Pan gerddaf i lawr i’r pant yn Llanilltud Fawr rwy’n hoffi meddwl am yr holl leisiau hynny, cant am bob awr, yn canu yno heb saib.",
+    "Dyma un o’r hanesion balchaf yng Nghymru gyfan. Sefydlodd merch brenin gôr i ddeuddeg sant, gwnaeth ymerawdwr ef yn ysgol i ddysg Rhufain, a gwnaeth milwr o waed brenhinol ef y coleg cyntaf yn y byd am ddysg a duwioldeb. Bu’r pant yn Llanilltud Fawr unwaith yn gartref i’r holl leisiau hynny, cant am bob awr, yn canu yno heb saib.",
 ]
 
 STORY = dict(id="royal-college-of-the-christians", era="saints", art="cross", mins=12, figs={},

@@ -291,6 +291,16 @@ MORE_PLACES = [
  _p("ty-mawr-standing-stone", "Tŷ Mawr Standing Stone", "Maen Hir Tŷ Mawr", "ancient", 53.297, -4.621, "Bronze Age", "stone", "",
     "A tall Bronze Age standing stone that seems to twist as it rises, alone in the fields on the edge of Holyhead, near the tomb of Trefignath; with the mended stone of Tregwehelydd near the river Alaw.",
     "Maen hir tal o’r Oes Efydd sydd fel petai’n troi wrth godi, ar ei ben ei hun yn y caeau ar gyrion Caergybi, ger beddrod Trefignath; gyda maen trwsiedig Tregwehelydd ger afon Alaw."),
+    # day 10 (9 December 2026): three Bronze Age monuments of the uplands (src/place_long_ancient_l.py)
+ _p("bryn-cader-faner-cairn-circle", "Bryn Cader Faner", "Bryn Cader Faner", "ancient", 52.899, -4.011, "Bronze Age", "stone", "",
+    "A Bronze Age burial cairn on a knoll in the hills east of Talsarnau, crowned by a ring of thin slabs that lean outwards against the sky; eighteen still stand, round a cist that Edward Lhuyd noted about 1698.",
+    "Carnedd gladdu o’r Oes Efydd ar fryncyn yn y bryniau i’r dwyrain o Dalsarnau, a chylch o slabiau tenau yn gwyro allan yn erbyn yr awyr yn goron arni; mae deunaw yn dal i sefyll, o gwmpas cist a nododd Edward Lhuyd tua 1698."),
+ _p("maen-llia-standing-stone", "Maen Llia", "Maen Llia", "ancient", 51.861, -3.563, "Bronze Age", "stone", "",
+    "A great slab of stone 3.7 metres high, alone on the hills north of Ystradfellte since the Bronze Age; two miles south, beside Sarn Helen, Maen Madoc carries the name of Dervacus son of Justus.",
+    "Slab mawr o garreg 3.7 metr o uchder, ar ei ben ei hun ar y bryniau i’r gogledd o Ystradfellte ers yr Oes Efydd; ddwy filltir i’r de, wrth Sarn Helen, mae Maen Madog yn dwyn enw Dervacus fab Justus."),
+ _p("cerrig-duon-stone-circle", "Cerrig Duon Stone Circle", "Cylch Cerrig Duon", "ancient", 51.873, -3.670, "Bronze Age", "stone", "",
+    "A ring of twenty low stones on a plateau above a waterfall in the upper Tawe valley, with the tall stone Maen Mawr beside it and an avenue of small stones leading towards them: a Bronze Age ritual complex.",
+    "Cylch o ugain maen isel ar lwyfandir uwchben rhaeadr yng nghwm Tawe uchaf, gyda’r maen tal, y Maen Mawr, wrth ei ymyl a rhodfa o feini bach yn arwain tuag atynt: cyfadail defodol o’r Oes Efydd."),
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as

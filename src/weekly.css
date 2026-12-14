@@ -73,3 +73,4 @@
 .wq-weeks i { font-style: normal; font-family: var(--f-mono); color: var(--e-glyndwr); font-size: .85rem }
 .wq-how { margin: 0 0 1.5rem; color: var(--muted) }
 .wq-how summary { cursor: pointer; color: var(--ink); font-weight: 600; min-height: 44px; display: flex; align-items: center }
+.wq-h:focus:not(:focus-visible) { outline: none }

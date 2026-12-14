@@ -300,6 +300,9 @@ def box(slug, bi, e, buy=None):
                 + (shop or "") + "</li>")
     en, cy = NAMES.get(slug, ("", ""))
     head_en, head_cy = f"Books and writings of {en}", f"Llyfrau a gwaith {cy}"
+    intro = (f'<p class="refs-i">{bi("Oldest first. A link opens the book here, in the library or as a scan.", "Yr hynaf yn gyntaf. Mae dolen yn agor y llyfr yma, yn y llyfrgell neu fel sgan.")}</p>'
+             if any(len(b) > 4 and b[4] and not b[4].startswith("http") for b in rows) or not (buy and all(_year(b[0]) >= 1850 for b in rows)) else
+             f'<p class="refs-i">{bi("Oldest first. Buy links go to Amazon and AbeBooks.", "Yr hynaf yn gyntaf. Mae’r dolenni Prynu yn mynd i Amazon ac AbeBooks.")}</p>')
     return (f'<section class="tight author-books" id="books"><div class="wrap"><h2 class="sub-h">{bi(head_en, head_cy)}</h2>'
-            f'<p class="refs-i">{bi("Oldest first. A link opens the book here, in the library or as a scan.", "Yr hynaf yn gyntaf. Mae dolen yn agor y llyfr yma, yn y llyfrgell neu fel sgan.")}</p>'
+            f'{intro}'
             f'<ul class="ab-list">{lis}</ul></div></section>')

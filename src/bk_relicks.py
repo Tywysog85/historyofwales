@@ -121,7 +121,7 @@ P_EN = [
     "The harpers who came after him learned from it, and every collector of Welsh folk music since has stood on his shoulders. When a choir sings Ar Hyd y Nos, or a harpist plays Codiad yr Hedydd at an eisteddfod, the music is coming down to us along a path that Edward Jones made safe.",
     "## Reading More",
     "Both the first edition of 1784 and the new edition of 1794 are free to read online on the Internet Archive, with the music, the engraved pictures and every page of the history. The Dictionary of Welsh Biography has a good life of Edward Jones. On this site, his own page tells his life, the long read on the Welsh harp tells the story of his instrument, and the long read on the crwth and the pibgorn follows the other instruments he drew." + _c("title", "ed94", "dwb"),
-    "For me, the Relicks of the Welsh Bards is a book of love. A harper from a small parish in Merioneth went to London, became the king’s own bard, and spent his life making sure that the music of his people would never be lost. Every time I hear Ar Hyd y Nos, I think of him writing it down.",
+    "The Relicks of the Welsh Bards is a book of love. A harper from a small parish in Merioneth went to London, became the king’s own bard, and spent his life making sure that the music of his people would never be lost. Every time I hear Ar Hyd y Nos, I think of him writing it down.",
 ]
 
 P_CY = [
@@ -172,7 +172,7 @@ P_CY = [
     "Dysgodd y telynorion a ddaeth ar ei ôl ohono, ac mae pob casglwr cerddoriaeth werin Gymreig ers hynny wedi sefyll ar ei ysgwyddau. Pan gân côr Ar Hyd y Nos, neu pan gân telynor Godiad yr Hedydd mewn eisteddfod, mae’r gerddoriaeth yn dod atom ar hyd llwybr a wnaeth Edward Jones yn ddiogel.",
     "## Darllen Pellach",
     "Mae argraffiad cyntaf 1784 ac argraffiad newydd 1794 am ddim i’w darllen ar-lein ar yr Internet Archive, gyda’r gerddoriaeth, y lluniau ysgythredig a phob tudalen o’r hanes. Mae gan y Bywgraffiadur Cymreig fywgraffiad da o Edward Jones. Ar y wefan hon, mae ei dudalen ei hun yn adrodd ei fywyd, mae’r erthygl hir ar y delyn yn adrodd stori ei offeryn, ac mae’r erthygl hir ar y crwth a’r pibgorn yn dilyn yr offerynnau eraill a ddarluniodd." + _c("title", "ed94", "dwb"),
-    "I mi, llyfr cariad yw Relicks of the Welsh Bards. Aeth telynor o blwyf bach ym Meirionnydd i Lundain, daeth yn fardd i’r brenin ei hun, a threuliodd ei oes yn sicrhau na fyddai cerddoriaeth ei bobl byth yn cael ei cholli. Bob tro y clywaf Ar Hyd y Nos, rwy’n meddwl amdano’n ei hysgrifennu i lawr.",
+    "Llyfr cariad yw Relicks of the Welsh Bards. Aeth telynor o blwyf bach ym Meirionnydd i Lundain, daeth yn fardd i’r brenin ei hun, a threuliodd ei oes yn sicrhau na fyddai cerddoriaeth ei bobl byth yn cael ei cholli. Bob tro y clywaf Ar Hyd y Nos, rwy’n meddwl amdano’n ei hysgrifennu i lawr.",
 ]
 
 TITLE = "Edward Jones’s Musical and Poetical Relicks of the Welsh Bards (1784)"

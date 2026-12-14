@@ -79,7 +79,7 @@ ADD["person:tewdrig"] = dict(
         "## Merthyr Tewdrig in Later Charters",
         "The name lived on in the charters for centuries. In the time of Bishop Cyfeiliog, March son of Pebiau gave back to Llandaff the village of Cyuyu, three modii of land, which the book calls ‘part of the territory of Merthyr Tewdrig’, and Rees placed it near Mathern and St Pierre. In the time of Bishop Herwald, after the Normans had come, the witnesses to a grant in Gwent include ‘Ieuan, priest of Merthyr Tewdrig’, so the king’s church had its own priest in the eleventh century.[[cite:tbke2-ll-later]]",
         "In 1119, when Bishop Urban of Llandaff went to the Council of Rheims, Pope Calixtus II confirmed the lands of his church in a bull, and among them, by name, stands ‘the village of Merthyr Tewdrig with its churches’. Six hundred years after the battle at the ford, the gift that Meurig made for his father was still written into the rights of the church of Llandaff.[[cite:tbke2-ll-later]]",
-        "For me, Tewdrig is the old king who never lost a battle: the conqueror whom Wilson and Blackett follow into Cornwall, the hermit who rode out cheerfully when his people needed him, and the father whose resting place by the Severn still carries his name.",
+        "Tewdrig is the old king who never lost a battle: the conqueror whom Wilson and Blackett follow into Cornwall, the hermit who rode out cheerfully when his people needed him, and the father whose resting place by the Severn still carries his name.",
     ],
     cy=[
         "## Yr Ymgyrch yng Nghernyw",
@@ -99,7 +99,7 @@ ADD["person:tewdrig"] = dict(
         "## Merthyr Tewdrig mewn Siarteri Diweddarach",
         "Bu’r enw fyw yn y siarteri am ganrifoedd. Yn amser yr Esgob Cyfeiliog, rhoddodd March fab Pebiau bentref Cyuyu yn ôl i Landaf, tri modius o dir, a eilw’r llyfr yn rhan o diriogaeth Merthyr Tewdrig, a gosododd Rees ef ger Matharn a Sain Pir. Yn amser yr Esgob Herwald, wedi dyfod y Normaniaid, mae’r tystion i rodd yng Ngwent yn cynnwys Ieuan, offeiriad Merthyr Tewdrig, felly roedd gan eglwys y brenin ei hoffeiriad ei hun yn yr unfed ganrif ar ddeg.[[cite:tbke2-ll-later]]",
         "Yn 1119, pan aeth yr Esgob Urban o Landaf i Gyngor Reims, cadarnhaodd y Pab Calixtus II diroedd ei eglwys mewn bwla, ac yn eu plith, wrth ei enw, saif pentref Merthyr Tewdrig gyda’i eglwysi. Chwe chan mlynedd wedi’r frwydr wrth y rhyd, roedd y rhodd a wnaeth Meurig dros ei dad yn dal wedi’i hysgrifennu yn hawliau eglwys Llandaf.[[cite:tbke2-ll-later]]",
-        "I mi, Tewdrig yw’r hen frenin na chollodd frwydr erioed: y gorchfygwr y mae Wilson a Blackett yn ei ddilyn i Gernyw, y meudwy a farchogodd allan yn llawen pan oedd ei bobl ei angen, a’r tad y mae ei orffwysfa wrth Hafren yn dal i ddwyn ei enw.",
+        "Tewdrig yw’r hen frenin na chollodd frwydr erioed: y gorchfygwr y mae Wilson a Blackett yn ei ddilyn i Gernyw, y meudwy a farchogodd allan yn llawen pan oedd ei bobl ei angen, a’r tad y mae ei orffwysfa wrth Hafren yn dal i ddwyn ei enw.",
     ],
 )
 
@@ -122,7 +122,7 @@ ADD["person:meurig-ap-tewdrig"] = dict(
         "!! holy-llandaff",
         "The Book of Llandaff also tells where Meurig lies. His grandson King Morgan gave the village of Guilbiu for his own soul ‘and the soul of his grandfather, Meurig son of Tewdrig’, and he gave the district of Llowes, in Elfael, laying the gift ‘on the sepulchre of his grandfather, King Meurig, lying in Llandaff’. The Latin is plain: ‘super sepulchrum Mourici Regis jacentis Landaviae, avi sui’. So the king who buried his father by the Severn was himself laid to rest at Llandaff, in the church he had given so much, and his grandson made his own gifts standing at his tomb.[[cite:tbke2-ll-meurig]]",
         "Meurig’s gifts outlived him by five centuries. When Pope Calixtus II confirmed the lands of Llandaff in 1119, the bull named Llandeilo Talybont and Cilcynhin among them, and the village of Merthyr Tewdrig with its churches, all of them lands that came to the church from Meurig’s hand.[[cite:tbke2-ll-later,tbke2-ll-meurig]]",
-        "For me, Meurig is the king at the centre of the house of Tewdrig: the son who avenged his father at the ford and gave him a martyr’s church, the husband who gave with Onbrawst at his side, the Pendragon of Wilson and Blackett, and the father of Arthur, sleeping at Llandaff among the gifts he made.",
+        "Meurig is the king at the centre of the house of Tewdrig: the son who avenged his father at the ford and gave him a martyr’s church, the husband who gave with Onbrawst at his side, the Pendragon of Wilson and Blackett, and the father of Arthur, sleeping at Llandaff among the gifts he made.",
     ],
     cy=[
         "## Pendragon Gwent",
@@ -141,6 +141,6 @@ ADD["person:meurig-ap-tewdrig"] = dict(
         "!! holy-llandaff",
         "Mae Llyfr Llandaf hefyd yn dweud ble mae Meurig yn gorwedd. Rhoddodd ei ŵyr, y Brenin Morgan, bentref Guilbiu er ei enaid ei hun ac enaid ei daid, Meurig fab Tewdrig, a rhoddodd ardal Llowes, yn Elfael, gan osod y rhodd ar fedd ei daid, y Brenin Meurig, sy’n gorwedd yn Llandaf. Mae’r Lladin yn blaen: ‘super sepulchrum Mourici Regis jacentis Landaviae, avi sui’. Felly gosodwyd y brenin a gladdodd ei dad wrth Hafren ei hun i orffwys yn Llandaf, yn yr eglwys y rhoddasai gymaint iddi, a gwnaeth ei ŵyr ei roddion ei hun yn sefyll wrth ei fedd.[[cite:tbke2-ll-meurig]]",
         "Goroesodd rhoddion Meurig ef o bum canrif. Pan gadarnhaodd y Pab Calixtus II diroedd Llandaf yn 1119, enwodd y bwla Landeilo Tal-y-bont a Chilcynhin yn eu plith, a phentref Merthyr Tewdrig gyda’i eglwysi, pob un ohonynt yn diroedd a ddaeth i’r eglwys o law Meurig.[[cite:tbke2-ll-later,tbke2-ll-meurig]]",
-        "I mi, Meurig yw’r brenin yng nghanol tŷ Tewdrig: y mab a ddialodd ei dad wrth y rhyd ac a roddodd iddo eglwys merthyr, y gŵr a roddodd gydag Onbrawst wrth ei ochr, Pendragon Wilson a Blackett, a thad Arthur, yn cysgu yn Llandaf ymhlith y rhoddion a wnaeth.",
+        "Meurig yw’r brenin yng nghanol tŷ Tewdrig: y mab a ddialodd ei dad wrth y rhyd ac a roddodd iddo eglwys merthyr, y gŵr a roddodd gydag Onbrawst wrth ei ochr, Pendragon Wilson a Blackett, a thad Arthur, yn cysgu yn Llandaf ymhlith y rhoddion a wnaeth.",
     ],
 )

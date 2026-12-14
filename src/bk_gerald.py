@@ -130,7 +130,7 @@ P_EN = [
     "With those words Gerald ended his book. He could have ended it anywhere, and he chose to give the last word to an old man of Carmarthenshire speaking up to a king, in the plain confidence that Gerald had praised in the Cymry. Eight centuries later, the nation and the language are still here, still answering for this corner of the earth, and the old man’s words are quoted wherever the story of Wales is told.",
     "## Reading More",
     "Hoare’s translation, made in 1806 and reprinted by Everyman in 1908 with the Journey through Wales, is free to read on the Internet Archive. Lewis Thorpe’s Penguin Classics translation of 1978 is the best modern English, with a long introduction on Gerald’s life. For Gerald himself, his journey of 1188 and his fight for St Davids, read his page on this site; for his grandmother, the long read on Nest; for the gathering at Cardigan, the long reads on the Lord Rhys and the eisteddfod.",
-    "For me, the Description is a love letter from a grandson of Nest to his grandmother’s people. He saw the open door, the harp by the fire, the children singing in harmony and the old man who would not bow his head, and he wrote them down so well that we can still walk into that hall today.",
+    "The Description is a love letter from a grandson of Nest to his grandmother’s people. He saw the open door, the harp by the fire, the children singing in harmony and the old man who would not bow his head, and he wrote them down so well that we can still walk into that hall today.",
 ]
 
 P_CY = [
@@ -187,7 +187,7 @@ P_CY = [
     "Gyda’r geiriau hynny y gorffennodd Gerallt ei lyfr. Gallasai fod wedi gorffen yn unrhyw le, a dewisodd roi’r gair olaf i hen ŵr o Sir Gaerfyrddin yn siarad yn hy wrth frenin, gyda’r union hyder a ganmolodd Gerallt yn y Cymry. Wyth canrif yn ddiweddarach, mae’r genedl a’r iaith yma o hyd, yn dal i ateb dros y gornel hon o’r ddaear, a dyfynnir geiriau’r hen ŵr lle bynnag yr adroddir hanes Cymru.",
     "## Darllen Rhagor",
     "Mae cyfieithiad Hoare, a wnaed yn 1806 ac a ailargraffwyd gan Everyman yn 1908 gyda Hanes y Daith drwy Gymru, i’w ddarllen am ddim ar yr Internet Archive. Cyfieithiad Lewis Thorpe i Penguin Classics yn 1978 yw’r Saesneg modern gorau, gyda chyflwyniad hir ar fywyd Gerallt. Am Gerallt ei hun, ei daith yn 1188 a’i frwydr dros Dyddewi, darllenwch ei dudalen ar y wefan hon; am ei nain, yr erthygl hir ar Nest; am y cynulliad yn Aberteifi, yr erthyglau hir ar yr Arglwydd Rhys a’r eisteddfod.",
-    "I mi, llythyr serch yw’r Disgrifiad gan ŵyr i Nest at bobl ei nain. Gwelodd y drws agored, y delyn wrth y tân, y plant yn canu mewn harmoni a’r hen ŵr na fynnai blygu ei ben, ac ysgrifennodd hwy mor dda fel y gallwn gerdded i mewn i’r neuadd honno heddiw.",
+    "Llythyr serch yw’r Disgrifiad gan ŵyr i Nest at bobl ei nain. Gwelodd y drws agored, y delyn wrth y tân, y plant yn canu mewn harmoni a’r hen ŵr na fynnai blygu ei ben, ac ysgrifennodd hwy mor dda fel y gallwn gerdded i mewn i’r neuadd honno heddiw.",
 ]
 
 TITLE = "Gerald’s Description of Wales: the Cymry at Their Best"

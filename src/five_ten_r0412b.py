@@ -443,6 +443,13 @@ _c("r0412b-cadw-rhiwgoch", ("Cadw", "Cadw"), "Rhiw-goch including gatehouse, Bro
     "thafarn."),
    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4848")
 
+_c("r0412b-dwb-john-roberts", ("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), "ROBERTS, JOHN (1576 - 1610), Benedictine monk and martyr",
+   ("Emyr Gwynne Jones, Dictionary of Welsh Biography, 1959", "Emyr Gwynne Jones, Y Bywgraffiadur Cymreig, 1959"),
+   ("Born at Trawsfynydd in 1576; his father Robert, a son of Ellis ap William ap Gruffydd of Rhiwgoch, so a cousin of Robert Lloyd of Rhiwgoch; S. John's College, Oxford, 1595/6; became a Roman Catholic in Paris; S. Alban's College, Valladolid, 18 October 1598; joined the Benedictines as Fra. Juan de Mervinia; ordained priest 1602 and came to England in April 1603; arrested four times and exiled; arrested a fifth time in London in 1610 and executed 10 December; one of the founders and first prior of S. Gregory's College, Douai, 1606-7.",
+    "Ganed yn Nhrawsfynydd yn 1576; ei dad Robert, mab i Ellis ap William ap Gruffydd o Riwgoch, felly’n gefnder i Robert Lloyd o Riwgoch; Coleg Sant Ioan, Rhydychen, 1595/6; troes yn Gatholig ym Mharis; Coleg Sant Alban, Valladolid, 18 Hydref 1598; ymunodd â’r Benedictiaid fel Fra. Juan de Mervinia; ordeiniwyd yn offeiriad yn 1602 a daeth i Loegr yn Ebrill 1603; ei ddal bedair gwaith a’i alltudio; ei ddal y bumed waith yn Llundain yn 1610 a’i ddienyddio ar 10 Rhagfyr; un o sylfaenwyr a phrior cyntaf Coleg Sant Gregori, Douai, 1606-7."),
+   "https://biography.wales/article/s-ROBE-JOH-1576")
+
+
 ADD["town:town-trawsfynydd"] = dict(
     en=[
         "## The Stone of Porius",
@@ -471,6 +478,18 @@ ADD["town:town-trawsfynydd"] = dict(
         "wooden cover, and in the east window of the south aisle, put in to remember Elizabeth Hatton Wood of "
         "Pantglas in 1904, Saint David stands beside Christ, so that the patron of Wales keeps company with the "
         "patron of the parish.[[cite:r0412b-cadw-madryn]]",
+        "## Saint John Roberts",
+        "One son of the parish gave his life for the old faith. John Roberts was born at Trawsfynydd in 1576, a "
+        "grandson of Ellis ap William ap Gruffydd of Rhiw Goch and so a cousin of Robert Lloyd of Rhiw Goch, Member of "
+        "Parliament for Merioneth. He went up to St John’s College, Oxford, in 1596, studied law in London, and on a "
+        "tour of the Continent became a Catholic in Paris. In October 1598 he entered the college of St Alban at "
+        "Valladolid, and from there he joined the Benedictines, taking the name Juan de Mervinia, John of "
+        "Merioneth.[[cite:r0412b-dwb-john-roberts]]",
+        "He was ordained priest in 1602 and came to England as a missionary in April 1603. Four times he was arrested, "
+        "once in November 1605 on suspicion of a part in the Gunpowder Plot, and four times he was sent into exile; and "
+        "in between he helped to found St Gregory’s College at Douai in 1606 and 1607, and was its first prior. In 1610 "
+        "he was taken in London for the fifth time, found guilty of high treason, and put to death on 10 December "
+        "1610. He was one of the pioneers who brought the Order of Saint Benedict back to Britain.[[cite:r0412b-dwb-john-roberts]]",
         "## The Chapels of the Village",
         "In the nineteenth century the chapels rose beside the church, and the greatest of them still stands above Pen "
         "y Garreg Street in the middle of the village. Capel Moriah was rebuilt in 1839, as a slate tablet in the wall "
@@ -553,6 +572,17 @@ ADD["town:town-trawsfynydd"] = dict(
         "arno, ac yn ffenestr ddwyreiniol yr ale ddeheuol, a osodwyd er cof am Elizabeth Hatton Wood o Bantglas yn "
         "1904, saif Dewi Sant wrth ochr Crist, fel bod nawddsant Cymru’n cadw cwmni i nawddsant y plwyf."
         "[[cite:r0412b-cadw-madryn]]",
+        "## Sant John Roberts",
+        "Rhoddodd un o feibion y plwyf ei fywyd dros yr hen ffydd. Ganed John Roberts yn Nhrawsfynydd yn 1576, yn ŵyr i "
+        "Ellis ap William ap Gruffydd o Riw Goch ac felly’n gefnder i Robert Lloyd o Riw Goch, Aelod Seneddol Meirionnydd. "
+        "Aeth i Goleg Sant Ioan, Rhydychen, yn 1596, astudiodd y gyfraith yn Llundain, ac ar daith ar y Cyfandir troes yn "
+        "Gatholig ym Mharis. Ym mis Hydref 1598 aeth i goleg Sant Alban yn Valladolid, ac oddi yno ymunodd â’r "
+        "Benedictiaid, gan gymryd yr enw Juan de Mervinia, John o Feirionnydd.[[cite:r0412b-dwb-john-roberts]]",
+        "Fe’i hordeiniwyd yn offeiriad yn 1602 a daeth i Loegr yn genhadwr ym mis Ebrill 1603. Fe’i daliwyd bedair "
+        "gwaith, unwaith ym mis Tachwedd 1605 ar amheuaeth o fod â rhan yng Nghynllwyn y Powdr Gwn, a phedair gwaith "
+        "fe’i hanfonwyd yn alltud; a rhwng hynny helpodd i sefydlu Coleg Sant Gregori yn Douai yn 1606 a 1607, a bu’n "
+        "brior cyntaf arno. Yn 1610 fe’i daliwyd yn Llundain am y bumed waith, fe’i cafwyd yn euog o deyrnfradwriaeth, "
+        "a’i ddienyddio ar 10 Rhagfyr 1610. Roedd yn un o’r arloeswyr a ddaeth ag Urdd Sant Bened yn ôl i Brydain.[[cite:r0412b-dwb-john-roberts]]",
         "## Capeli’r Pentref",
         "Yn y bedwaredd ganrif ar bymtheg cododd y capeli ochr yn ochr â’r eglwys, ac mae’r mwyaf ohonynt yn dal i sefyll "
         "uwchben Stryd Pen y Garreg yng nghanol y pentref. Ailgodwyd Capel Moriah yn 1839, fel y cofnoda llechen ym mur "

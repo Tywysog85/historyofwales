@@ -165,8 +165,8 @@ CITES = {
         "Dic_Penderyn"),
     "in-cguest-wiki": _wiki(
         "Lady Charlotte Guest",
-        "Her Mabinogion came out in seven volumes, 1838–1845, from the Tonn Press at Llandovery and Longmans in London, with the Welsh text from the Red Book of Hergest, prepared by Tegid; Carnhuanawc encouraged her; her Geraint and Enid was the ground of Tennyson’s Idylls of the King; the Dowlais school was “probably the most important and most progressive”, and after 1852 she ran the ironworks.",
-        "Daeth ei Mabinogion allan mewn saith cyfrol, 1838–1845, o Wasg y Tonn yn Llanymddyfri a Longmans yn Llundain, gyda’r testun Cymraeg o Lyfr Coch Hergest, a baratowyd gan Tegid; Carnhuanawc a’i hanogodd; ei Geraint ac Enid oedd sail Idylls of the King Tennyson; roedd ysgol Dowlais mae’n debyg y bwysicaf a’r fwyaf blaengar, ac ar ôl 1852 hi a redai’r gwaith haearn.",
+        "Her Mabinogion came out in seven parts, 1838–1849, from the Tonn Press at Llandovery and Longmans in London, with the Welsh text from the Red Book of Hergest, prepared by Tegid; Carnhuanawc encouraged her; her Geraint and Enid was the ground of Tennyson’s Idylls of the King; the Dowlais school was “probably the most important and most progressive”, and after 1852 she ran the ironworks.",
+        "Daeth ei Mabinogion allan mewn saith rhan, 1838–1849, o Wasg y Tonn yn Llanymddyfri a Longmans yn Llundain, gyda’r testun Cymraeg o Lyfr Coch Hergest, a baratowyd gan Tegid; Carnhuanawc a’i hanogodd; ei Geraint ac Enid oedd sail Idylls of the King Tennyson; roedd ysgol Dowlais mae’n debyg y bwysicaf a’r fwyaf blaengar, ac ar ôl 1852 hi a redai’r gwaith haearn.",
         "Lady_Charlotte_Guest"),
     "in-newport-wiki": _wiki(
         "Newport Rising",
@@ -786,8 +786,8 @@ LONG["The Mabinogion in English"] = dict(
         'salmon': fig('The salmon of Llyn Llyw (Culhwch ac Olwen Guest).jpg', 'Unknown artist', PD, 'The Salmon of Llyn Llyw, from Culhwch and Olwen in her Mabinogion', 'Eog Llyn Llyw, o Culhwch ac Olwen yn ei Mabinogion', 1302, 977),
     },
     en=[
-        "From 1838 to 1845 Lady Charlotte Guest published the Mabinogion in seven parts, the old stories of Wales in their Welsh words and in her English, collected in three volumes in 1849.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
-        "|| Published | 1838–1845, in seven parts; three volumes, 1849",
+        "From 1838 to 1849 Lady Charlotte Guest published the Mabinogion in seven parts, the old stories of Wales in their Welsh words and in her English, collected in three volumes in 1849.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
+        "|| Published | 1838–1849, in seven parts; three volumes, 1849",
         "|| Printed at | Llandovery and London",
         "|| Welsh text | From the Red Book of Hergest, prepared by Tegid",
         "|| Translator | Lady Charlotte Guest",
@@ -802,8 +802,8 @@ LONG["The Mabinogion in English"] = dict(
         "After Sir John’s death in 1852 she ran the Dowlais Ironworks. Its Central Schools, designed by Sir Charles Barry, were part of an impressive and progressive scheme of education for the Dowlais workforce, from infancy into adulthood.[[cite:pi-cguest-dwb]]",
     ],
     cy=[
-        "O 1838 hyd 1845 cyhoeddodd yr Arglwyddes Charlotte Guest y Mabinogion mewn saith rhan, hen chwedlau Cymru yn eu geiriau Cymraeg ac yn ei Saesneg hi, a’u casglu’n dair cyfrol yn 1849.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
-        "|| Cyhoeddwyd | 1838–1845, mewn saith rhan; tair cyfrol, 1849",
+        "O 1838 hyd 1849 cyhoeddodd yr Arglwyddes Charlotte Guest y Mabinogion mewn saith rhan, hen chwedlau Cymru yn eu geiriau Cymraeg ac yn ei Saesneg hi, a’u casglu’n dair cyfrol yn 1849.[[cite:g13-phillips-guest,pi-cguest-dwb]]",
+        "|| Cyhoeddwyd | 1838–1849, mewn saith rhan; tair cyfrol, 1849",
         "|| Argraffwyd yn | Llanymddyfri a Llundain",
         "|| Testun Cymraeg | O Lyfr Coch Hergest, wedi’i baratoi gan Tegid",
         "|| Cyfieithydd | Yr Arglwyddes Charlotte Guest",

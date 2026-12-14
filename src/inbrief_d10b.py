@@ -1,0 +1,13 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, batch d10b (two new ten-minute person pages, 9 December 2026: src/person_long_industrial_s.py)."""
+
+BRIEF = {
+    'person-james-cowles-prichard.html': dict(
+        en='James Cowles Prichard, born at Ross in 1786, son of a Monmouthshire Quaker, was a physician of Bristol and an ethnologist, a Fellow of the Royal Society. In 1831 he published The Eastern Origin of the Celtic Nations, the first full proof that Cymraeg, a relic of the speech of the ancient Britons, belongs to one family with Sanskrit, Greek and Latin: tad beside tatah, brawd beside bhrata. He died in London in 1848.',
+        cy='Meddyg ym Mryste ac ethnolegydd oedd James Cowles Prichard, a aned yn Ross yn 1786 yn fab i Grynwr o sir Fynwy, ac yn Gymrawd o’r Gymdeithas Frenhinol. Yn 1831 cyhoeddodd The Eastern Origin of the Celtic Nations, y prawf llawn cyntaf fod y Gymraeg, gweddill o iaith yr hen Frythoniaid, yn perthyn i’r un teulu â’r Sansgrit, y Roeg a’r Lladin: tad wrth ochr tatah, brawd wrth ochr bhrata. Bu farw yn Llundain yn 1848.',
+        about=dict(jobTitle='Physician and ethnologist', events=[('Birth of James Cowles Prichard', '1786-02-11', 'Ross'), ('Physician to the Bristol Infirmary', '1814', 'Bristol'), ('The Eastern Origin of the Celtic Nations published', '1831', None), ('Death of James Cowles Prichard', '1848-12-23', 'London')], alternateName=None, homeLocation=['Ross', 'Bristol', 'London'])),
+    'person-huw-t-edwards.html': dict(
+        en='Huw T. Edwards, born at Rowen in 1892, was a quarryman’s son who worked as a quarryman and a miner, fought in France and led the Transport and General Workers’ Union in north Wales. As chairman of the Council for Wales and Monmouthshire from 1949 he was called the unofficial prime minister of Wales, and in 1958 he resigned in protest to press for a Secretary of State for Wales. He saved Y Faner and died in 1970.',
+        cy='Mab i chwarelwr oedd Huw T. Edwards, a aned yn Ro-wen yn 1892, a fu’n chwarelwr ac yn löwr, a ymladdodd yn Ffrainc ac a arweiniodd Undeb y Gweithwyr Trafnidiaeth a Chyffredinol yng ngogledd Cymru. Fel cadeirydd Cyngor Cymru a Mynwy o 1949 fe’i galwyd yn brif weinidog answyddogol Cymru, ac yn 1958 ymddiswyddodd mewn protest i bwyso am Ysgrifennydd Gwladol i Gymru. Achubodd Y Faner a bu farw yn 1970.',
+        about=dict(jobTitle='Trade unionist and politician', events=[('Birth of Huw T. Edwards', '1892-11-19', 'Rowen'), ('First meeting of the Council for Wales and Monmouthshire', '1949', None), ('Resignation as chairman announced', '1958-10-24', None), ('Death of Huw T. Edwards', '1970-11-08', 'Abergele')], alternateName=['Huw T'], homeLocation=['Rowen', 'Shotton', 'Sychdyn'])),
+}

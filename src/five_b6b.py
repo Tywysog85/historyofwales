@@ -56,7 +56,7 @@ _c("f6b-udiscover-2021", ("uDiscover Music", "uDiscover Music"),
    "Tom Jones, 80, breaks chart record with UK No.1 ‘Surrounded By Time’",
    ("uDiscover Music", "uDiscover Music"),
    ("The album, co-produced by Ethan Johns, topped the chart dated 30 April 2021; it was his fourth UK No.1 album, "
-    "spanning 53 years, after Delilah (1968), 20 Greatest Hits (1975) and Reload (1999); Jones: ‘I am thrilled "
+    "spanning 53 years, after Delilah (1968), 20 Greatest Hits (1975) and Reload (1999); Jones: ‘I am thrilled "  # feelings-ok (quotation)
     "beyond words with the reception for Surrounded By Time’, and it was wonderful to be allowed to be ‘musically "
     "expressive at my time of life’.",
     "Cyd-gynhyrchwyd yr albwm gan Ethan Johns, ac roedd ar frig siart 30 Ebrill 2021; hwn oedd ei bedwerydd albwm "

@@ -221,6 +221,8 @@ STORY_SUBJECTS = {
     "nation-of-readers": ["faith", "language", "books"],
     "glyndwr-war": ["kings", "war"],
     "pennal-letter": ["kings", "faith", "books"],
+    "wales-and-the-popes": ["faith", "kings"],
+    "when-did-wales-become-a-country": ["kings", "modern"],
     "voice-for-peace": ["modern", "overseas"],
     "peace-petition-guide": ["modern", "overseas"],
     "changed-the-world": ["overseas", "modern"],

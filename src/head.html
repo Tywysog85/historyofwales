@@ -4,6 +4,25 @@
 <link rel="preload" href="fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/gloock-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Speed (8 Dec 2026): start fetching the still picture of the land at once, before the styles and scripts, so the top of the
+   home page is whole sooner. It must pick the SAME file as app.js (STILL_IMG): "p" under 1,100 px wide, "w" above; "day" when
+   the sun over mid Wales is above -1.5 degrees (where app.js's SKY.sun passes 0.5); ?sky= forces it. Change both together. */
+(function () { try {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var f = (/[?&]sky=(night|dawn|day|dusk)/.exec(location.search) || [])[1], day;
+  if (f) day = f !== "night"; else {
+    var R = Math.PI / 180, d = Date.now() / 864e5 - 10957.5, g = (357.529 + 0.98560028 * d) * R, q = 280.459 + 0.98564736 * d;
+    var L = (q + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * R, e = (23.439 - 0.00000036 * d) * R;
+    var ra = Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L)), dec = Math.asin(Math.sin(e) * Math.sin(L));
+    var ha = ((18.697374558 + 24.06570982441908 * d) * 15 - 3.7) * R - ra, lat = 52.4 * R;
+    day = Math.asin(Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(ha)) / R > -1.5;
+  }
+  var l = document.createElement("link"); l.rel = "preload"; l.as = "image"; l.setAttribute("fetchpriority", "high");
+  l.href = "hero-land-" + (Math.min(innerWidth, screen.width) < 1100 ? "p" : "w") + "-" + (day ? "day" : "night") + ".webp?v=4";
+  document.head.appendChild(l);
+} catch (e) {} })();
+</script>
 <style>
 /* The fonts are served from this site (src/static/fonts, SIL Open Font Licence), so no visitor's browser contacts Google.
    Each comes in two parts, as Google sends them: "latin" for English, and "latin-ext" for ŵ, ŷ, ẁ and the rest, fetched only when a page uses them. */

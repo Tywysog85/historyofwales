@@ -113,7 +113,7 @@ P_EN = [
     "Lloyd left St Asaph for Lichfield and Coventry in 1692 and went on to Worcester in 1700. He wrote widely, including An Historical Account of Church Government in 1684, and was counted by his contemporaries one of the most learned men of his age. He died in 1717, about ninety years old.[[cite:" + _K + "dwb]]",
     "## Reading More",
     "William Gibson’s James II and Wales tells the whole story of Wales in the reign of James II, with Lloyd’s chapter at its heart, and the Dictionary of Welsh Biography has a life of Lloyd by Thomas Richards. On this site, read on in The Chapels of Wales and in the story of Wales in the civil wars, and visit the towns where Lloyd met the Dissenters, Welshpool and Llanfyllin, and his cathedral city of St Asaph.",
-    "For me, the moment that sums him up is at Welshpool in 1688: a bishop who had been in the Tower for the law of the land, standing before the judges and the gentry and thanking a Quaker for his friendship. That was a new Wales being born.",
+    "The moment that sums him up is at Welshpool in 1688: a bishop who had been in the Tower for the law of the land, standing before the judges and the gentry and thanking a Quaker for his friendship. That was a new Wales being born.",
 ]
 
 P_CY = [
@@ -163,7 +163,7 @@ P_CY = [
     "Gadawodd Lloyd Lanelwy am Lichfield a Coventry yn 1692 ac aeth ymlaen i Gaerwrangon yn 1700. Ysgrifennodd yn helaeth, gan gynnwys An Historical Account of Church Government yn 1684, a chyfrifid ef gan ei gyfoeswyr yn un o ddynion mwyaf dysgedig ei oes. Bu farw yn 1717, tua naw deg oed.[[cite:" + _K + "dwb]]",
     "## Darllen Rhagor",
     "Mae James II and Wales gan William Gibson yn adrodd holl stori Cymru yn nheyrnasiad Iago II, gyda phennod Lloyd yn ei chanol, ac mae gan y Bywgraffiadur Cymreig fywgraffiad o Lloyd gan Thomas Richards. Ar y wefan hon, darllenwch ymlaen yng Nghapeli Cymru ac yn stori Cymru yn y rhyfeloedd cartref, ac ewch i’r trefi lle cyfarfu Lloyd â’r Anghydffurfwyr, y Trallwng a Llanfyllin, a’i ddinas gadeiriol, Llanelwy.",
-    "I mi, yr eiliad sy’n ei grynhoi yw honno yn y Trallwng yn 1688: esgob a fu yn y Tŵr dros gyfraith y wlad, yn sefyll o flaen y barnwyr a’r boneddigion ac yn diolch i Grynwr am ei gyfeillgarwch. Dyna Gymru newydd yn cael ei geni.",
+    "Yr eiliad sy’n ei grynhoi yw honno yn y Trallwng yn 1688: esgob a fu yn y Tŵr dros gyfraith y wlad, yn sefyll o flaen y barnwyr a’r boneddigion ac yn diolch i Grynwr am ei gyfeillgarwch. Dyna Gymru newydd yn cael ei geni.",
 ]
 
 STORY = dict(id="revolution-1688-william-lloyd", era="tudor", art="cross", mins=11, figs={},

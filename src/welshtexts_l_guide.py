@@ -291,7 +291,7 @@ G = {
         "Mae’n galaru am wŷr a gollwyd i’r môr, ac fe’i gwnaed i’w perthnasau ac i’r beirdd a gafodd loches gyda hwy. Roedd y "
         "meirw dewr a hael yn ‘Yscinvaen beirt bit’, ac mae’r gerdd yn enwi Heilyn, Cyhaig, Pebrwr a Mechydd. Cysylltodd "
         "Skene Fechydd â mab i Lywarch Hen." + _C,
-        "‘Though I love the strand, I hate the sea. / How the wave covered the stone of Camwr!’ Then: ‘Though I love the "
+        "‘Though I love the strand, I hate the sea. / How the wave covered the stone of Camwr!’ Then: ‘Though I love the "  # feelings-ok (quotation)
         "strand, I hate the wave. / The wave has done violence, dismal the blow to the breast.’ The fame of Heilyn ‘proved a "
         "benefit to the solicitous’, and the mourner remembers how Pebrwr ‘from afar hastened to his death’." + _C,
         "‘Kyd karhwine morva. cassaue mor / Pyr toei wanec carrec camhur.’ Yna: ‘Kyd carhiuwe morua cassaaue ton. / Digones ton "

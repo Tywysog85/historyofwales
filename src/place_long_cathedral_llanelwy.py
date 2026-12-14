@@ -84,7 +84,7 @@ LONG["llanelwy"] = dict(
         "Rome in AD 940.[[cite:f24b-lewis-asaph]]",
         "Lewis also says that a church of stone was begun here in 1016 with English gifts, and finished under Cnut. The gifts "
         "were meant to win the Cymry over, but they would not be won: they sent the Saxon clergy away and kept their church "
-        "their own.[[cite:t3a-lewis-stasaph]] I find that one of the proudest moments in the long story of the place.",
+        "their own.[[cite:t3a-lewis-stasaph]] That is one of the proudest moments in the long story of the place.",
         "## The Normans and Geoffrey of Monmouth",
         "After the Norman Conquest the city was laid waste and almost emptied, the bishops were plundered and the see stood "
         "empty for years.[[cite:t3a-lewis-stasaph]] It was set up again in 1143, and a Norman cathedral was raised, of which a "
@@ -241,7 +241,7 @@ LONG["llanelwy"] = dict(
         "dywedir i Chebur fynd gyda’r gwŷr dysgedig a aeth â chyfreithiau Hywel Dda i Rufain yn 940 OC.[[cite:f24b-lewis-asaph]]",
         "Dywed Lewis hefyd i eglwys o garreg gael ei dechrau yma yn 1016 â rhoddion o Loegr, a’i gorffen dan Cnut. Bwriad y "
         "rhoddion oedd ennill y Cymry, ond nid oedd modd eu hennill: anfonasant y clerigwyr Seisnig ymaith a chadw eu heglwys "
-        "yn eiddo iddynt eu hunain.[[cite:t3a-lewis-stasaph]] I mi dyna un o eiliadau balchaf hanes hir y lle.",
+        "yn eiddo iddynt eu hunain.[[cite:t3a-lewis-stasaph]] Dyna un o eiliadau balchaf hanes hir y lle.",
         "## Y Normaniaid a Sieffre o Fynwy",
         "Wedi’r Goresgyniad Normanaidd anrheithiwyd y ddinas a’i gwagio bron, ysbeiliwyd yr esgobion a bu’r esgobaeth yn wag am "
         "flynyddoedd.[[cite:t3a-lewis-stasaph]] Fe’i hailsefydlwyd yn 1143, a chodwyd eglwys gadeiriol Normanaidd, ac mae drws "

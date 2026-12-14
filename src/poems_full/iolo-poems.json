@@ -13,5 +13,13 @@
   "Ysgrifennodd Iolo’r cerddi hyn yn Saesneg, felly nid oes cyfieithiad: fe’u hargreffir yma fel y maent yn ei lyfr yn 1794, gyda’r hen s hir wedi’i hargraffu fel s a’i droednodiadau wedi’u gadael allan. Yr Awdl yw’r gerdd a adroddodd yng Ngorsedd y beirdd ar Fryn y Briallu yn Llundain ganol haf 1792, lle canodd am ryddid, am ryddhau’r caethweision, ac am y weriniaeth newydd yn y Gorllewin."
  ],
  "mine": false,
- "lang": "en"
+ "lang": "en",
+ "heading": [
+  "Two Poems in Full",
+  "Dwy Gerdd yn Llawn"
+ ],
+ "button": [
+  "Read two poems in full",
+  "Darllen dwy gerdd yn llawn"
+ ]
 }

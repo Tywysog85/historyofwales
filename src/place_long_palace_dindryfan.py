@@ -436,7 +436,7 @@ LONG["dindryfan"] = dict(
         "Few places in Wales carry so long a line of kings on one headland. The Silures raised its banks; Welsh tradition "
         "seats Brân the Blessed and Caradog in its hall; the kings of Morgannwg counted it among their four chief courts; and "
         "the chronicle of Glamorgan names it as the castle of Iestyn ap Gwrgan, the last of them, before the Normans came. "
-        "When I walk the banks of Trwyn y Witch above Dunraven Bay, I walk where the oldest memory of the royal courts of "
+        "The banks of Trwyn y Witch above Dunraven Bay are where the oldest memory of the royal courts of "
         "Wales begins.[[cite:ddf-lewis-stbrides,ddf-iolo-courts,ddf-brut-aberpergwm]]",
         "-> royal-palaces.html | The Royal Palaces of Wales",
     ],
@@ -576,8 +576,8 @@ LONG["dindryfan"] = dict(
         "-> town-ogmore-by-sea.html | Aberogwr, dros yr afon",
         "Ychydig o leoedd yng Nghymru sy’n dal llinach mor hir o frenhinoedd ar un pentir. Cododd y Silwriaid ei chloddiau; mae "
         "traddodiad Cymru’n gosod Brân Fendigaid a Charadog yn ei neuadd; cyfrifai brenhinoedd Morgannwg hi ymhlith eu pedwar prif "
-        "lys; ac mae cronicl Morgannwg yn ei henwi’n gastell Iestyn ap Gwrgan, yr olaf ohonynt, cyn i’r Normaniaid ddod. Pan "
-        "gerddaf gloddiau Trwyn y Witch uwchben Bae Dunraven, rwy’n cerdded lle mae cof hynaf llysoedd brenhinol Cymru’n dechrau.[[cite:ddf-lewis-stbrides,ddf-iolo-courts,ddf-brut-aberpergwm]]",
+        "lys; ac mae cronicl Morgannwg yn ei henwi’n gastell Iestyn ap Gwrgan, yr olaf ohonynt, cyn i’r Normaniaid ddod. Cloddiau "
+        "Trwyn y Witch uwchben Bae Dunraven yw’r fan lle mae cof hynaf llysoedd brenhinol Cymru’n dechrau.[[cite:ddf-lewis-stbrides,ddf-iolo-courts,ddf-brut-aberpergwm]]",
         "-> royal-palaces.html | Llysoedd Brenhinol Cymru",
     ],
 )

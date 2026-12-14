@@ -226,7 +226,7 @@ _P = {
         "Mae nodyn Skene yn dweud i’r gerdd gael ei rhoi i Lywarch Hen ac mai un o arwyr y Gogledd oedd Gwallawg. Mae dwy gerdd yn Llyfr Taliesin hefyd yn moli Gwallawg. Mae dau bennill arall, a ysgrifennwyd ar ymyl y ddalen, yn enwi Gwallawg eto a Meurig.[[cite:bb-skene1,bb-skene2]]",
         ["llywarch-hen"]),
     "kyd-karhwine-morva": (
-        "Though I love the strand", "Kyd karhwine morva", ("a lament", "marwnad"),
+        "Though I love the strand", "Kyd karhwine morva", ("a lament", "marwnad"),  # feelings-ok (quotation)
         "A lament by the sea: ‘Though I love the strand, I hate the sea,’ for the wave that covered the stone of Camwr.",
         "Galar wrth y môr: er caru’r morfa, mae’r bardd yn casáu’r môr, am y don a orchuddiodd garreg Camwr.",
         "The verses begin ‘Though I love the strand’, and go on ‘I hate the sea’, then ‘I hate the wave’. The wave has done violence; the brave and generous were a shelter to the bards of the world, and the fame of Heilyn will last to the day of judgement.[[cite:bb-skene1]]",

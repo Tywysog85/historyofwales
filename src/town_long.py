@@ -13,7 +13,7 @@ The text of each region is in its own file: town_long_north.py, town_long_mid.py
 LONG, PEOPLE, PICS, ALSO = {}, {}, {}, {}
 FIGS = {}   # ready-made picture boxes a town page may place with "!! key" (src/town_brynamman.py)
 
-for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_north", "village_long_mid", "village_long_south", "town_brynamman"):
+for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_north", "village_long_mid", "village_long_south", "town_brynamman", "town_cwmgwili"):
     try:
         _mod = __import__(_m)
     except ModuleNotFoundError:
@@ -28,7 +28,7 @@ for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_
 # LONG entries with rich=True in the long-read format (## headings, || facts, [[cite:key]]) and their own CITES. They
 # replace the short story of the same town.
 CITES = {}
-for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_north", "village_rich_mid", "village_rich_south", "town_brynamman"):
+for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_north", "village_rich_mid", "village_rich_south", "town_brynamman", "town_cwmgwili"):
     try:
         _mod = __import__(_m)
     except ModuleNotFoundError as _err:

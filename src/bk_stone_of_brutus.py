@@ -138,7 +138,7 @@ P_EN = [
     "The old churchyard is a small raised garden now. In 2001 the actress Siân Phillips unveiled there a sculpture of Gelligaer bluestone, ten feet high, to Catrin’s memory, dedicated also to all women and children who suffer in war. A short walk to the west, by Stow’s account, was Walbrook corner, and the Walbrook is the stream the Welsh Brut calls Nant Gallgwn, where the men of Gwynedd won London back for the Britons in the days of Carausius." + _c("bbc", "stow"),
     "## Reading More",
     "Gilbert, Wilson and Blackett tell this story in appendix 1 of The Holy Kingdom (Bantam, 1998). John Stow’s Survey of London, in C. L. Kingsford’s edition of 1908, and Peter Roberts’s Brut Tysilio of 1811 are free to read online, and so is the scene of Cade at London Stone in Henry VI Part 2. My pages on Brutus, on Lludd, on Catrin Glyndŵr and on Gwladus Ddu carry the threads on." + _c("hk", "stow", "tys", "shak"),
-    "For me, London Stone is the most Welsh thing in the City of London. It stands in a city that the Welsh Brut says was founded by the first king of the Britons, rebuilt by Lludd and won back by the men of Gwynedd, within sight of Catrin Glyndŵr’s grave. Next time I am in Cannon Street I will stop at the grille, and think of Brutus coming up the Thames to build his New Troy.",
+    "London Stone is the most Welsh thing in the City of London. It stands in a city that the Welsh Brut says was founded by the first king of the Britons, rebuilt by Lludd and won back by the men of Gwynedd, within sight of Catrin Glyndŵr’s grave. Next time I am in Cannon Street I will stop at the grille, and think of Brutus coming up the Thames to build his New Troy.",
 ]
 
 P_CY = [
@@ -192,7 +192,7 @@ P_CY = [
     "Gardd fach uchel yw’r hen fynwent heddiw. Yn 2001 dadorchuddiodd yr actores Siân Phillips yno gerflun o garreg las Gelligaer, deg troedfedd o uchder, er cof am Gatrin, wedi’i gyflwyno hefyd i bob gwraig a phlentyn sy’n dioddef mewn rhyfel. Ychydig i’r gorllewin, yn ôl Stow, roedd cornel Walbrook, a’r Walbrook yw’r nant a eilw’r Brut Cymreig yn Nant Gallgwn, lle enillodd gwŷr Gwynedd Lundain yn ôl i’r Brythoniaid yn nyddiau Carawn." + _c("bbc", "stow"),
     "## Darllen Rhagor",
     "Mae Gilbert, Wilson a Blackett yn adrodd yr hanes hwn yn atodiad 1 o The Holy Kingdom (Bantam, 1998). Mae Survey of London John Stow, yn argraffiad C. L. Kingsford o 1908, a Brut Tysilio Peter Roberts o 1811 i’w darllen am ddim ar-lein, ac felly hefyd olygfa Cade wrth Garreg Llundain yn Henry VI Part 2. Mae fy nhudalennau ar Frutus, ar Ludd, ar Gatrin Glyndŵr ac ar Wladus Ddu yn dilyn yr edafedd ymlaen." + _c("hk", "stow", "tys", "shak"),
-    "I mi, Carreg Llundain yw’r peth mwyaf Cymreig yn Ninas Llundain. Saif mewn dinas a sefydlwyd, medd y Brut Cymreig, gan frenin cyntaf y Brythoniaid, a ailgodwyd gan Ludd ac a enillwyd yn ôl gan wŷr Gwynedd, o fewn golwg i fedd Catrin Glyndŵr. Y tro nesaf y byddaf yn Cannon Street arhosaf wrth y gratin, a meddwl am Frutus yn dod i fyny afon Tafwys i godi ei Droia Newydd.",
+    "Carreg Llundain yw’r peth mwyaf Cymreig yn Ninas Llundain. Saif mewn dinas a sefydlwyd, medd y Brut Cymreig, gan frenin cyntaf y Brythoniaid, a ailgodwyd gan Ludd ac a enillwyd yn ôl gan wŷr Gwynedd, o fewn golwg i fedd Catrin Glyndŵr. Y tro nesaf y byddaf yn Cannon Street arhosaf wrth y gratin, a meddwl am Frutus yn dod i fyny afon Tafwys i godi ei Droia Newydd.",
 ]
 
 STORY = dict(id="stone-of-brutus", era="medieval", art="book", mins=11, figs={},

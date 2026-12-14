@@ -96,13 +96,37 @@ CADW_SLUG = {
     "White Castle": "white-castle", "Wiston Castle": "wiston-castle", "Cae'r Gors": "caer-gors",
 }
 # Cadw sites already on the map under another name, or not open (left out)
-CADW_SKIP = {"Cymer Abbey", "Maen Achwyfan", "The Gaer, Brecon", "Heritage Cottage", "Caerau Roman Site", "Ogmore Stepping Stones", "Fedw-Deg Old House"}
+CADW_SKIP = {"Dyfi Blast Furnace and Charcoal Store", "Cymer Abbey", "Maen Achwyfan", "The Gaer, Brecon", "Heritage Cottage", "Caerau Roman Site", "Ogmore Stepping Stones", "Fedw-Deg Old House"}
+# Cadw sites that are not simply free or paid (audit, 11 Dec 2026, items 1 and 3): entry key, minutes, a note (en, cy)
+CADW_VISIT = {
+    # audit, 12 Dec 2026, items 1 and 2: closed for now, tour dates only, or by appointment (Cadw's pages, 12 Dec 2026)
+    "Denbigh Friary": ("closed", 25, "Cadw has closed Denbigh Friary church for now. Check Cadw’s page for news before you travel.",
+                       "Mae Cadw wedi cau eglwys Brodordy Dinbych am y tro. Gwiriwch dudalen Cadw am newyddion cyn teithio."),
+    "Carswell Old House": ("closed", 25, "Cadw has closed Carswell Medieval House for now while it makes the visit safe. Check Cadw’s page for news before you travel.",
+                           "Mae Cadw wedi cau Tŷ Canoloesol Carswell am y tro er mwyn gwneud yr ymweliad yn ddiogel. Gwiriwch dudalen Cadw am newyddion cyn teithio."),
+    "Rug Chapel": ("tour", 45, "Guided tours on selected dates only: Cadw opens Rug Chapel for booked tours from May to August. Check the dates and book on Cadw’s page.",
+                   "Teithiau tywys ar ddyddiau penodol yn unig: mae Cadw yn agor Capel y Rug ar gyfer teithiau wedi’u harchebu rhwng mis Mai a mis Awst. Gwiriwch y dyddiadau ac archebwch ar dudalen Cadw."),
+    "Llangar Old Parish Church & Churchyard": ("tour", 45, "Guided tours on selected dates only: Cadw opens Llangar Old Church for booked tours from May to August. Check the dates and book on Cadw’s page.",
+                                               "Teithiau tywys ar ddyddiau penodol yn unig: mae Cadw yn agor Hen Eglwys Llangar ar gyfer teithiau wedi’u harchebu rhwng mis Mai a mis Awst. Gwiriwch y dyddiadau ac archebwch ar dudalen Cadw."),
+    "Cae'r Gors": ("tour", 45, "Guided tours on selected dates only: Cadw opens Cae’r Gors for booked tours from May to August. Check the dates and book on Cadw’s page.",
+                   "Teithiau tywys ar ddyddiau penodol yn unig: mae Cadw yn agor Cae’r Gors ar gyfer teithiau wedi’u harchebu rhwng mis Mai a mis Awst. Gwiriwch y dyddiadau ac archebwch ar dudalen Cadw."),
+    "Gwydir Uchaf Chapel": ("appt", 30, "By appointment only: Cadw opens the chapel from 10 AM to 4 PM by appointment. Arrange your visit before you go.",
+                            "Drwy apwyntiad yn unig: mae Cadw yn agor y capel o 10 y bore hyd 4 y prynhawn drwy apwyntiad. Trefnwch eich ymweliad cyn mynd."),
+    "Oxwich Castle": ("tour", 45,
+                      "Cadw opens Oxwich Castle only on selected dates from May to August, for guided tours booked ahead; on other days it is closed. Check the dates and book on Cadw’s page.",
+                      "Dim ond ar ddyddiau penodol rhwng mis Mai a mis Awst y mae Cadw yn agor Castell Oxwich, ar gyfer teithiau tywys i’w harchebu ymlaen llaw; ar ddyddiau eraill mae ar gau. Gwiriwch y dyddiadau ac archebwch ar dudalen Cadw."),
+    "Hafoty Old Farm House": ("exterior", 20,
+                              "Seen from outside only, except on Cadw’s guided tour dates from May to August (book ahead). Drivers: park at Cadw’s roadside pull-in on the right of the Llanddona lane, about three-quarters of a mile from the B5109, before the farm lane.",
+                              "I’w weld o’r tu allan yn unig, ac eithrio ar ddyddiau teithiau tywys Cadw rhwng mis Mai a mis Awst (archebwch ymlaen llaw). Gyrwyr: parciwch yn y man aros ar ochr y ffordd, ar y dde ar lôn Llanddona, tua thri chwarter milltir o’r B5109, cyn lôn y fferm."),
+}
 # their pictures, from the gallery (src/gallery_photos.py)
 CADW_PIC = {"Castell Coch": "cast-castell-coch", "Cilgerran Castle": "cast-cilgerran", "Denbigh Castle and Medieval Town": "cast-denbigh",
             "Flint Castle": "cast-flint", "Llansteffan Castle": "cast-llansteffan", "White Castle": "cast-white-castle", "Presaddfed Burial Chamber": "anci-presaddfed"}
 CADW_KIND = {"burial": "early", "stones": "early", "forts": "early", "roman": "roman", "crosses": "faith", "faith": "faith", "castles": "castles",
              "dykes": "early", "industry": "work", "war": "culture", "other": "culture"}
-CADW_NAME_FIX = {"Castell Weobley": ("Weobley Castle", "Castell Weble"), "Leicester's Church": ("The Earl of Leicester’s Church, Denbigh", None),
+# Cadw sites whose record puts them in the wrong interest (audit, 12 Dec 2026, item 7: Runston's church is early 12th century)
+CADW_KIND_FIX = {"Runston Medieval Village Site & Runston Chapel": "faith"}
+CADW_NAME_FIX = {"Runston Medieval Village Site & Runston Chapel": ("Runston Church", "Eglwys Runston"),"Castell Weobley": ("Weobley Castle", "Castell Weble"), "Leicester's Church": ("The Earl of Leicester’s Church, Denbigh", None),
                  "Churchyard Cross, Derwen": ("Derwen Cross", "Croes Derwen"), "Denbigh Castle and Medieval Town": ("Denbigh Castle", None)}
 
 # ---------- great houses, castles and museums run by others ----------
@@ -112,17 +136,11 @@ EXTRA = {
     "x-cardiffcastle": ("Cardiff Castle", "Castell Caerdydd", 51.4822, -3.1812, "castles", ("Cardiff Council", "Cyngor Caerdydd"), "https://www.cardiffcastle.com/",
                         "CF10 3RB", "ticket", "A Roman fort, a Norman keep and a Victorian dream palace in the heart of the capital.",
                         "Caer Rufeinig, gorthwr Normanaidd a phalas breuddwydiol o oes Victoria yng nghanol y brifddinas.", "cast-cardiff-castle", 120, 4),
-    "x-museumcardiff": ("National Museum Cardiff", "Amgueddfa Genedlaethol Caerdydd", 51.4858, -3.1774, "culture", ("Amgueddfa Cymru – Museum Wales", "Amgueddfa Cymru"),
-                        "https://museum.wales/cardiff/", "CF10 3NP", "free", "The treasures of the nation, from the gold of the Bronze Age to the art of Wales.",
-                        "Trysorau’r genedl, o aur Oes yr Efydd i gelf Cymru.", "buil-national-museum", 120, 3),
     "x-plasnewydd": ("Plas Newydd, Anglesey", "Plas Newydd, Ynys Môn", 53.2047, -4.2149, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
                      NT + "plas-newydd-house-and-garden", "LL61 6DQ", "ticket", "The home of the Marquesses of Anglesey on the Menai Strait, with Rex Whistler’s great painted room.",
                      "Cartref Ardalyddion Môn ar lan Afon Menai, gydag ystafell fawr Rex Whistler wedi’i pheintio.", None, 120, 3),
     # "x-tredegar" stood here: since day 7 (7 Dec 2026) Tredegar House has its own place page (place-tredegar-house.html)
     # and Visiting box (src/visit.py), so the planner takes it from there, linked to the page, instead of twice.
-    "x-aberdulais": ("Aberdulais Tin Works and Waterfall", "Gwaith Tun a Rhaeadr Aberdulais", 51.6806, -3.7743, "work", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
-                     NT + "aberdulais", "SA10 8EU", "ticket", "Works driven by the waterfall: copper was smelted here from 1584, and tinplate made later.",
-                     "Gweithfeydd a yrrwyd gan y rhaeadr: toddwyd copr yma o 1584, a gwnaed tunplat yn ddiweddarach.", None, 75, 2.5),
     "x-llanerchaeron": ("Llanerchaeron", "Llanerchaeron", 52.2167, -4.2183, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
                         NT + "llanerchaeron", "SA48 8DG", "ticket", "A Welsh gentry estate of the 1790s by John Nash, with its home farm and walled gardens.",
                         "Ystâd bonedd Cymreig o’r 1790au gan John Nash, gyda’i fferm a’i gerddi muriog.", None, 105, 2.5),
@@ -133,23 +151,29 @@ EXTRA = {
     "x-manorbier": ("Manorbier Castle", "Castell Maenorbŷr", 51.6451, -4.7987, "castles", ("private owners", "perchnogion preifat"), "https://www.manorbiercastle.co.uk/",
                     "SA70 7SY", "ticket", "The birthplace of Gerald of Wales, who called it the pleasantest spot in all Wales.",
                     "Man geni Gerallt Gymro, a’i galwodd y llecyn mwyaf dymunol yng Nghymru gyfan.", "cast-manorbier", 75, 3),
-    "x-waterfront": ("National Waterfront Museum", "Amgueddfa Genedlaethol y Glannau", 51.6173, -3.9396, "work", ("Amgueddfa Cymru – Museum Wales", "Amgueddfa Cymru"),
-                     "https://museum.wales/swansea/", "SA1 3RD", "free", "Three hundred years of Welsh industry and invention, on Swansea’s waterfront.",
-                     "Tri chan mlynedd o ddiwydiant a dyfeisgarwch Cymru, ar lan y dŵr yn Abertawe.", None, 90, 2.5),
     "x-wool": ("National Wool Museum", "Amgueddfa Wlân Cymru", 52.0283, -4.3929, "work", ("Amgueddfa Cymru – Museum Wales", "Amgueddfa Cymru"),
                "https://museum.wales/wool/", "SA44 5UP", "free", "In the Teifi valley, once the heart of the Welsh woollen trade, in a mill that still weaves.",
                "Yn nyffryn Teifi, a fu’n galon y fasnach wlân Gymreig, mewn melin sy’n dal i wehyddu.", None, 75, 2.5),
 }
 
 # Places on the map that a day out cannot include (a boat to book, private land with nothing to see, no visit at all)
+# Places the rules above put under the wrong interest (audit, 12 Dec 2026, item 7: all 240 records checked)
+KIND_FIX = {"celyn": "culture", "pontypridd-old-bridge": "work", "mold": "early", "plas-newydd-llangollen": "culture",
+            "caer-leb-romano-british-farm": "roman", "castell-bryngwyn-prehistoric-enclosure": "early", "botanic": "culture",
+            "brianne": "work", "claerwen": "work", "clywedog": "work", "brenig": "work", "tenby-museum": "culture", "cardigan": "castles",
+            "c-old-beaupre-castle": "castles", "c-pont-minllyn": "work", "c-st-hilarys-chapel": "faith"}
+# Old stop ids kept for shared links: the same place under its one id (audit, 12 Dec 2026, item 3)
+ALIASES = {"x-museumcardiff": "national-museum-cardiff", "x-aberdulais": "aberdulais-tin-works", "x-waterfront": "waterfront-museum",
+           "c-dyfi-furnace": "dyfi-furnace"}
 NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasdyke"}
 # How long to spend, where the rule of thumb is wrong (minutes)
 MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
-        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75}
+        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45}
 # Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
 # drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
-PARK_AT = {"dinasbran": (52.97029, -3.17211)}   # East Street car park, Llangollen (OpenStreetMap)
+PARK_AT = {"dinasbran": (52.97029, -3.17211),   # East Street car park, Llangollen (OpenStreetMap)
+           "druids-circle-penmaenmawr": (53.26771, -3.92213)}   # Fernbrook Road car park, Penmaenmawr, start of Conwy council's upland walk (OpenStreetMap; audit, 11 Dec 2026)
 
 # The best known: these win a place in a day before smaller sites nearby
 FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavids", "tintern", "rhaglan", "stfagans", "bigpit", "pentreifan",
@@ -162,7 +186,9 @@ FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavid
 # Places that close early, as the latest time (minutes after midnight) to be leaving: Cadw's winter hours (27 Nov 2026)
 CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 16 * 60, "orme": 16 * 60 + 45,
           "dinasbran": 16 * 60,   # a hilltop walk: down again before a winter dusk
-          "chirk": 17 * 60}   # Chirk: last entry to the castle 4 PM, gardens shut at 4 in winter (National Trust; audit, 28 Nov 2026)
+          "druids-circle-penmaenmawr": 16 * 60,   # a moorland walk: down again before a winter dusk
+          "deganwy": 16 * 60,   # the summit paths: down again before a winter dusk (audit, 11 Dec 2026)
+          "chirk": 16 * 60}   # Chirk: castle and garden shut at 4 PM in winter (National Trust; audits, 28 Nov and 12 Dec 2026)
 
 # Opening hours for Plan a Day Out (outside recheck, 8 Dec 2026: a 1 PM start from Cardiff put Tinkinswood after it shut, and
 # from Blaenavon put Big Pit after its last entry). Each stop gets (opens, last entry, closes) in minutes after midnight, for
@@ -173,16 +199,25 @@ CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 16 * 60, "orme": 16
 HOURS = {
     "bigpit": ((570, 900, 960), (570, 900, 960)),     # open 9:30 AM to 4 PM, last entry 3 PM (museum.wales/bigpit, 8 Dec 2026)
     "orme": ((570, 930, 1020), (570, 930, 1005)),     # last entry 3:30 PM (greatormemines.info)
-    "chirk": ((600, 960, 1020), (600, 960, 1020)),    # last entry to the castle 4 PM (National Trust)
     "x-carew": ((600, 930, 1020), (660, 870, 900)),   # 11 AM to 3 PM in winter
+    # audit, 12 Dec 2026, items 2 and 5: Plas Mawr closed 2 November to 28 February (Cadw); Amgueddfa Cymru 10 AM to 4 PM in
+    # winter, National Museum Cardiff's galleries close at 3:45; Chirk Castle and garden close at 4 PM in December (National Trust)
+    "plasmawr": ((570, 990, 1020), (600, 0, 0)),      # (opens, 0, 0) = closed in that season
+    "national-museum-cardiff": ((600, 960, 1020), (600, 900, 945)),
+    "chirk": ((600, 960, 1020), (600, 900, 960)),
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
+# Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
+# Deganwy summit paths at 6:20 PM in December, after dark); the planner leaves such a walk out rather than plan it after dusk.
+DAYLIGHT = {"deganwy", "eigiau"}
 
 
 def hours(pid, who, entry):
     """(summer, winter) opening hours as (opens, last entry, closes), or None when the place has no set hours."""
     if pid in HOURS:
         return HOURS[pid]
+    if pid in DAYLIGHT:
+        return ((0, 1170, 1230), (0, 930, 975))   # a hill walk from a town: in daylight
     if entry in ("outside",) or who in ("town",):
         return None
     if entry == "open" or who in ("land", "nrw"):
@@ -190,7 +225,7 @@ def hours(pid, who, entry):
     if who == "cadw" and entry in ("ticket", "partfree", "estate"):
         return ((570, 990, 1020), (600, 930, 960))
     if who == "amg":
-        return ((600, 960, 1020), (600, 960, 1020))   # Amgueddfa Cymru: 10 AM to 5 PM
+        return ((600, 960, 1020), (600, 900, 960))   # Amgueddfa Cymru: 10 AM to 5 PM; 10 AM to 4 PM in winter
     return _DAY
 
 
@@ -213,13 +248,19 @@ WINTER = {
                 "O fis Tachwedd hyd fis Mawrth, mae Gwaith Haearn Blaenafon ar agor o ddydd Gwener i ddydd Sul yn unig. Ar ddiwrnod gwaith, cadwch Ferthyr Tudful ac Aberfan ar gyfer y bore a rhowch y prynhawn i’r Pwll Mawr, sydd ar agor drwy’r flwyddyn: mae amser i’r daith dan ddaear, a gallwch weld ffwrneisi’r gwaith haearn o’r ffordd wrth eu hymyl wrth basio."),
 }
 
-# Another day for days when one stop opens but another is shut (audit, 29 Nov 2026): Conwy on the December mine days
+# Another day for days when one stop opens but another is shut (audit, 29 Nov 2026; Oxwich tour days, 11 Dec 2026): Conwy on the December mine days
 # other than 12 and 13 December, when Plas Mawr is closed (Cadw notice; greatormemines.info dates).
 DECEMBER = {
     "conwy": ("orme conwy deganwy",
               "The Great Orme Mines open on the 4th to 6th, 11th to 13th and 18th to 20th of December 2026, from 9:30 AM, last entry 3:30 PM. Plas Mawr is open only on the 12th and 13th, so on the other mine days this plan puts Conwy Castle, open all year, and the mines first, well before the last entry at 3:30, and gives the afternoon to the hill of Deganwy, the court of Maelgwn Gwynedd, with its view over the river to the castle.",
               "Mae Mwyngloddiau’r Gogarth ar agor ar y 4ydd i’r 6ed, yr 11eg i’r 13eg a’r 18fed i’r 20fed o Ragfyr 2026, o 9:30 y bore, mynediad olaf 3:30 y prynhawn. Dim ond ar y 12fed a’r 13eg y mae Plas Mawr ar agor, felly ar ddyddiau eraill y mwyngloddiau mae’r cynllun hwn yn rhoi Castell Conwy, sydd ar agor drwy’r flwyddyn, a’r mwyngloddiau yn gyntaf, ymhell cyn y mynediad olaf am 3:30, ac yn rhoi’r prynhawn i fryn Degannwy, llys Maelgwn Gwynedd, gyda’i olygfa dros yr afon at y castell.",
               ("On the Other December Mine Days", "Ar Ddyddiau Eraill y Mwyngloddiau ym Mis Rhagfyr")),
+    # Oxwich Castle is closed except on Cadw's booked guided-tour dates, May to August (audit, 11 Dec 2026, item 1): the
+    # ready-made day visits the Waterfront Museum instead, and this day keeps Oxwich for a tour date
+    "gower": ("hafod parclebreos maenceti c-weobley-castle c-castell-oxwich",
+              "Cadw opens Oxwich Castle only on selected dates from May to August, for guided tours that must be booked ahead; on every other day it is closed. On a tour date, book with Cadw first, and this day takes the tour in place of the National Waterfront Museum.",
+              "Dim ond ar ddyddiau penodol rhwng mis Mai a mis Awst y mae Cadw yn agor Castell Oxwich, ar gyfer teithiau tywys y mae’n rhaid eu harchebu ymlaen llaw; ar bob diwrnod arall mae ar gau. Ar ddiwrnod taith, archebwch gyda Cadw yn gyntaf, ac mae’r diwrnod hwn yn cynnwys y daith yn lle Amgueddfa Genedlaethol y Glannau.",
+              ("On an Oxwich Castle Tour Day", "Ar Ddiwrnod Taith yng Nghastell Oxwich")),
 }
 
 AREAS = [
@@ -267,7 +308,7 @@ AREAS = [
      "Caer Rufeinig Y Gaer, Llys Tretŵr, Priordy Llanddewi Nant Hodni a Threfeca Howell Harris.", "tretower", "ygaer tretower llanthony trefeca"),
     ("gower", "Swansea and Gower", "Abertawe a Gŵyr", ("Swansea", "Abertawe", 51.620, -3.944),
      "Paviland, Maen Ceti and Parc le Breos, the castles of Gower and the copperworks that made Swansea ‘Copperopolis’.",
-     "Paviland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle c-castell-oxwich"),
+     "Paviland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle waterfront-museum"),
     ("cardiff", "Cardiff and the Vale", "Caerdydd a’r Fro", ("Cardiff", "Caerdydd", 51.481, -3.179),
      "The capital’s castle and museums, St Fagans, Llandaf, Tinkinswood and the old schools of Llanilltud Fawr.",
      "Castell ac amgueddfeydd y brifddinas, Sain Ffagan, Llandaf, Tinkinswood a hen ysgolion Llanilltud Fawr.", "stfagans", "x-cardiffcastle llandaf stfagans"),
@@ -330,6 +371,8 @@ def plan(sites, start, length="day", kinds=None, free=False, outside=False, excl
             continue
         if s["e"] == "outside" and not outside:
             continue
+        if s["e"] in ("tour", "appt", "closed"):   # tour dates, by appointment or closed: never added by the planner (audits, 11 and 12 Dec 2026)
+            continue
         if free and s["e"] == "ticket":
             continue
         if _km(start, pos[i]) > radius:
@@ -386,6 +429,10 @@ def _place_kind(p):
     i, era = p["ill"], p["era"]
     if era == "roman":
         return "roman"
+    if p["id"] == "roman-legion-museum":   # audit, 12 Dec 2026, item 7
+        return "roman"
+    if p["id"] == "eigiau":   # a dam disaster: industrial history (audit, 12 Dec 2026, item 7)
+        return "work"
     if p["id"] in ("plasmawr", "erddig", "penmynydd", "penrhyn", "library", "stfagans", "tymawrwybrnant", "llanystumdwy", "yrysgwrn"):
         return "culture"
     if i in ("castle", "crown"):
@@ -465,6 +512,8 @@ def stops():
             typ_cy = row.get("SiteType_cy") or typ
             cat = ST.classify(typ, per, row.get("BroadClass") or pp.get("broad_clas"))
             kind = CADW_KIND.get(cat, "culture")
+            if n in CADW_KIND_FIX:
+                kind = CADW_KIND_FIX[n]
             en, cy = CADW_NAME_FIX.get(n, (n, None))
             cy = cy or pp.get("name_cy") or en
             cy = cy.replace("Casdell ", "Castell ")  # Cadw data misspells Castell Dinefwr
@@ -473,6 +522,10 @@ def stops():
             big = typ in ("Castle", "Abbey", "Priory", "Palace") or "Castle" in en
             m = (75 if not free else 45) if big else 25
             w = (3 if not free else 2.2) if big else 1.2
+            note = None
+            if n in CADW_VISIT:
+                entry, m, ne, nc = CADW_VISIT[n]
+                note = [ne, nc]
             pk = CADW_PIC.get(n)
             pic = TH.thumb(f"gallery/{pk}-s.webp") if pk and pk in g["GP"].GALLERY else ""
             per_cy = ST.PERIOD_CY.get(per, per)
@@ -481,12 +534,16 @@ def stops():
             slug = CADW_SLUG[n]
             out.append(dict(id="c-" + slug if slug else "c-" + str(pp.get("sm_number", "")).lower(), en=en, cy=cy, lat=x["lat"], lon=x["lon"], k=KIX[kind], m=m, w=w,
                             e=entry, who=["Cadw", "Cadw"], url=("https://cadw.gov.wales/visit/places-to-visit/" + slug) if slug else "", pc="",
-                            href="", dEn=line_en, dCy=line_cy, pic=pic, ill=KINDS[KIX[kind]][3], note=None, h=hours("c-" + slug, "cadw", entry)))
+                            href="", dEn=line_en, dCy=line_cy, pic=pic, ill=KINDS[KIX[kind]][3], note=note, h=hours("c-" + slug, "cadw", entry)))
     for xid, x in EXTRA.items():
         en, cy, la, lo, kind, who, url, pc, entry, den, dcy, pk, m, w = x
         pic = TH.thumb(f"gallery/{pk}-s.webp") if pk and pk in g["GP"].GALLERY else ""
         out.append(dict(id=xid, en=en, cy=cy, lat=la, lon=lo, k=KIX[kind], m=m, w=w, e=entry, who=list(who), url=url, pc=pc, href="",
                         dEn=den, dCy=dcy, pic=pic, ill=KINDS[KIX[kind]][3], note=None, h=hours(xid, "other", entry)))
+    for s in out:   # each place under the interest it belongs to (audit, 12 Dec 2026, item 7: every record checked)
+        if s["id"] in KIND_FIX:
+            s["k"] = KIX[KIND_FIX[s["id"]]]
+            s["ill"] = s["ill"] if s["href"] else KINDS[s["k"]][3]
     ids = [s["id"] for s in out]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup:
@@ -521,7 +578,11 @@ def towns():
 ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
          "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
-         "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd")}
+         "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd"),
+         "tour": ("Guided tours only, on selected dates: book ahead", "Teithiau tywys yn unig, ar ddyddiau penodol: archebwch ymlaen llaw"),
+         "appt": ("By appointment only", "Drwy apwyntiad yn unig"),
+         "closed": ("Closed for now", "Ar gau am y tro"),
+         "exterior": ("Free to see from outside; inside on guided tour dates", "Am ddim i’w weld o’r tu allan; y tu mewn ar ddyddiau teithiau tywys")}
 
 
 def hm(t):
@@ -569,6 +630,66 @@ def timeline(sites, route, start, t0=600, length="day"):
     mi += miles(k)
     rows.append(("back", t, d, miles(k)))
     return rows, road, mi
+
+
+def day_late(S, rt, start):
+    """Minutes a ready-made day runs past closing or last entry, in winter (CLOSES and HOURS; audit, 12 Dec 2026, item 5)."""
+    n = 0
+    for r in timeline(S, rt, start)[0]:
+        if r[0] != "stop":
+            continue
+        s = S[r[1]]
+        if s["id"] in CLOSES:
+            n += max(0, r[3] - CLOSES[s["id"]])
+        if s["h"] and s["h"][1][2]:
+            n += max(0, r[2] - s["h"][1][1]) + max(0, r[3] - s["h"][1][2])
+    return n
+
+
+def in_time(S, route, start):
+    """A stop that shuts early is reached in time: the same loop the other way round if that helps (site check, 27 Nov 2026),
+    else the in-time order that keeps most of the planned start, then least driving."""
+    late = lambda rt: day_late(S, rt, start)
+    if late(route) and late(route[::-1]) < late(route):
+        route = route[::-1]
+    if late(route) and len(route) <= 6:
+        import itertools
+        def keep(rt):
+            n = 0
+            while n < len(rt) and rt[n] == route[n]:
+                n += 1
+            return n
+        best = min(itertools.permutations(route), key=lambda rt: (late(list(rt)), -keep(rt), timeline(S, list(rt), start)[1]))
+        if late(list(best)) < late(route):
+            route = list(best)
+    return route
+
+
+def winter_cut(S, route, start):
+    """A stop the day still reaches in time but leaves after its winter closing gets a shorter visit, ending at closing time,
+    with a note (audit, 12 Dec 2026, item 5: the Waterfront Museum, St Fagans, Chirk and Harlech ran past 4 PM). Never under
+    30 minutes: such a stop keeps its time and the "check the hours" line on its official page."""
+    S2 = list(S)
+    for _ in route:
+        changed = False
+        for r in timeline(S2, route, start)[0]:
+            if r[0] != "stop":
+                continue
+            j, ta, tl = r[1], r[2], r[3]
+            s = S2[j]
+            h = s["h"][1] if s["h"] else None
+            close = min(h[2] if h and h[2] else 9999, CLOSES.get(s["id"], 9999))
+            if tl > close and ta <= (h[1] if h else close) and close - ta >= 30:
+                m = close - ta
+                ne = f"In winter it closes at {hm(close)}, so this day gives it {dur(m)}; in summer there is time to stay longer."
+                nc = f"Yn y gaeaf mae’n cau am {hm(close)}, felly mae’r diwrnod hwn yn rhoi {dur(m, True)} iddo; yn yr haf mae amser i aros yn hirach."
+                old = s.get("note") or ["", ""]
+                S2[j] = dict(s, m=m, note=[(old[0] + " " + ne).strip(), (old[1] + " " + nc).strip()])
+                changed = True
+                break
+        if not changed:
+            break
+    return S2
 
 
 def gmaps(start, pts):
@@ -734,7 +855,7 @@ def _payload(S, T):
                     s["dEn"], s["dCy"], s["pic"], s["ill"], *(s["note"] or ["", ""]), s["h"] and [list(x) for x in s["h"]]] for s in S],
                 t=T, K=[[k[1], k[2]] for k in KINDS], L={k: list(v) for k, v in LENGTHS.items()}, B=[[list(m), list(h), [list(x) for x in br]] for m, h, br in BARRIERS],
                 E={k: list(v) for k, v in ENTRY.items()}, G=[geo["minx"], geo["maxy"], geo["k"], geo["sc"], geo["W"], geo["H"]],
-                sp=g.get("SPRITE_URL", "sprite.svg"), C=[ROAD, KMH, PARK, LUNCH], A=[[a[0], a[1], a[2], a[3][0]] for a in AREAS])
+                sp=g.get("SPRITE_URL", "sprite.svg"), C=[ROAD, KMH, PARK, LUNCH], X=ALIASES, A=[[a[0], a[1], a[2], a[3][0]] for a in AREAS])
 
 
 def pages():
@@ -788,29 +909,15 @@ def pages():
                 if x not in ix:
                     raise SystemExit(f"visitplan: area {aid} names a stop that does not exist: {x}")
             route = plan(S, start, "day", pins=[ix[x] for x in pk.split()], fill=False)
-            # a stop that shuts early is reached in time: the same loop the other way round if that helps (site check, 27 Nov 2026)
-            def late(rt):
-                return sum(max(0, r[3] - CLOSES[S[r[1]]["id"]]) for r in timeline(S, rt, start)[0] if r[0] == "stop" and S[r[1]]["id"] in CLOSES)
-            if late(route) and late(route[::-1]) < late(route):
-                route = route[::-1]
-            if late(route) and len(route) <= 6:   # still late: the in-time order that keeps most of the planned start, then least driving
-                import itertools
-                def keep(rt):
-                    n = 0
-                    while n < len(rt) and rt[n] == route[n]:
-                        n += 1
-                    return n
-                best = min(itertools.permutations(route), key=lambda rt: (late(list(rt)), -keep(rt), timeline(S, list(rt), start)[1]))
-                if late(list(best)) < late(route):
-                    route = list(best)
-            day, pts = day_html(S, route, start, (st[0], st[1]), 600, "day", T)
+            route = in_time(S, route, start)
+            day, pts = day_html(winter_cut(S, route, start), route, start, (st[0], st[1]), 600, "day", T)
             ids = ",".join(S[j]["id"] for j in route)
             from_q = st[0].replace(" ", "+")
             if len(pts) > 3:
                 am, pm = gmaps_halves(start, pts)
                 meet = S[route[(len(pts) - 1) // 2]]
-                gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("Morning route in Google Maps", "Taith y bore yn Google Maps")} ↗</a>'
-                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Afternoon route, from " + meet["en"], "Taith y prynhawn, o " + meet["cy"])} ↗</a>')
+                gm = (f'<a class="btn solid" href="{e(am)}" target="_blank" rel="noopener">{bi("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps")} ↗</a>'
+                      f'<a class="btn solid" href="{e(pm)}" target="_blank" rel="noopener">{bi("Second leg, from " + meet["en"], "Ail ran y daith, o " + meet["cy"])} ↗</a>')
             else:
                 gm = f'<a class="btn solid" href="{e(gmaps(start, pts))}" target="_blank" rel="noopener">{bi("Open the route in Google Maps", "Agor y daith yn Google Maps")} ↗</a>'
             acts = (f'<p class="vp-acts no-print">{gm}'
@@ -828,7 +935,7 @@ def pages():
             d_route, d_day, d_acts = one_day(DECEMBER[aid][0])
             winter += section(f'<p class="lede">{bi(DECEMBER[aid][1], DECEMBER[aid][2])}</p>{d_day}{d_acts}', *DECEMBER[aid][3])
             w_in |= set(d_route)
-        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
+        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] not in ("outside", "tour", "appt", "closed") and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]
         more = "".join(f'<li class="vp-near{" wl-card" if (S[i]["href"] or S[i]["url"]) else ""}"><b>{bi(S[i]["en"], S[i]["cy"])}</b><span>{bi(f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} mile{"" if miles(road_km(start, (S[i]["lat"], S[i]["lon"]))) == 1 else "s"} · {ENTRY[S[i]["e"]][0]}", f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} milltir · {ENTRY[S[i]["e"]][1]}")}</span>'
                        + (f'<a class="wl" href="{S[i]["href"]}">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["href"] else

@@ -995,7 +995,7 @@ FULL = {
         'The guarantee being Reged,',
         'Whose share will be glorious.',
         'Glorious will be our portion.',
-        'To me has been given sway,',
+        'Has been given sway,',
         'I have become a predicting bard:',
         'Camlan will be heard again',
         'Scenes of groaning will again be seen,',

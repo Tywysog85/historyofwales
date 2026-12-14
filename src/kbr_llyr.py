@@ -118,7 +118,7 @@ P_EN = [
     "But the chronicle’s ending is its own. In the Brut, Cordeilla brings her father home in honour, wins back his kingdom with an army, buries him with dignity under his city, and rules the island herself. She is the daughter who loved her father ‘as a daughter owes in duty to a father’, and the first queen to wear the crown of Britain in her own right.",
     "## Reading More",
     "Peter Roberts’s Chronicle of the Kings of Britain of 1811 gives the Welsh Brut in English with his notes on the names, on Caer Ytia and on the vault under the Soar; it is free to read online, and its chapters are in this site’s Library. Geoffrey of Monmouth’s History, in the Giles translation of 1842, tells the story at its fullest. The Welsh text, Brut G. ab Arthur, is in the Myvyrian Archaiology. The English Brut, edited by Brie in 1906, shows the story as English readers knew it before Shakespeare, and R. W. Morgan’s History of Britain gives the Welsh view of the line from Brutus.",
-    "For me, Cordeilla is one of the great women of our history. She told the truth when lying would have won her a kingdom, she forgave her father without a word of blame, and she brought him home at the head of an army. When I pass through Leicester I remember that it is Caerlŷr, and that its builder’s daughter was the first queen of the Britons.",
+    "Cordeilla is one of the great women of our history. She told the truth when lying would have won her a kingdom, she forgave her father without a word of blame, and she brought him home at the head of an army. When I pass through Leicester I remember that it is Caerlŷr, and that its builder’s daughter was the first queen of the Britons.",
 ]
 
 P_CY = [
@@ -170,7 +170,7 @@ P_CY = [
     "Ond diweddglo’r cronicl yw ei ddiweddglo ei hun. Yn y Brut daw Cordeilla â’i thad adref mewn anrhydedd, ennill ei deyrnas yn ôl gyda byddin, ei gladdu ag urddas dan ei ddinas, a llywodraethu’r ynys ei hun. Hi yw’r ferch a garai ei thad fel y mae merch yn ei ddyled i dad, a’r frenhines gyntaf i wisgo coron Prydain yn ei hawl ei hun.",
     "## Darllen Pellach",
     "Mae The Chronicle of the Kings of Britain gan Peter Roberts, 1811, yn rhoi’r Brut Cymraeg yn Saesneg gyda’i nodiadau ar yr enwau, ar Gaer Ytia ac ar y gladdgell dan y Soar; mae am ddim i’w ddarllen ar-lein, ac mae ei benodau yn Llyfrgell y wefan hon. Mae Hanes Sieffre o Fynwy, yng nghyfieithiad Giles yn 1842, yn adrodd y stori ar ei llawnaf. Mae’r testun Cymraeg, Brut G. ab Arthur, yn y Myvyrian Archaiology. Mae’r Brut Saesneg, a olygwyd gan Brie yn 1906, yn dangos y stori fel yr adwaenai darllenwyr Saesneg hi cyn Shakespeare, ac mae History of Britain R. W. Morgan yn rhoi golwg Gymreig ar y llinach o Frutus.",
-    "I mi, mae Cordeilla’n un o wragedd mawr ein hanes. Dywedodd y gwir pan fyddai celwydd wedi ennill teyrnas iddi, maddeuodd i’w thad heb air o fai, a daeth ag ef adref ar ben byddin. Pan af drwy Gaerlŷr cofiaf mai Caer Lŷr ydyw, ac mai merch ei hadeiladydd oedd brenhines gyntaf y Brythoniaid.",
+    "Mae Cordeilla’n un o wragedd mawr ein hanes. Dywedodd y gwir pan fyddai celwydd wedi ennill teyrnas iddi, maddeuodd i’w thad heb air o fai, a daeth ag ef adref ar ben byddin. Pan af drwy Gaerlŷr cofiaf mai Caer Lŷr ydyw, ac mai merch ei hadeiladydd oedd brenhines gyntaf y Brythoniaid.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

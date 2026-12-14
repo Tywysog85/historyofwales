@@ -835,7 +835,7 @@ REFS = {
 }
 
 # The Mabinogi long read (src/mabinogi.py). The tale guides and the people of the stories use MABINOGI_TALES / MABINOGI_PEOPLE in refs2.py.
-GUEST_MABINOGION = (P, "Lady Charlotte Guest (trans.)", "The Mabinogion, from the Llyfr Coch o Hergest, and other ancient Welsh manuscripts", "Longman, London, and William Rees, Llandovery, in seven parts 1838–1845; three volumes 1849",
+GUEST_MABINOGION = (P, "Lady Charlotte Guest (trans.)", "The Mabinogion, from the Llyfr Coch o Hergest, and other ancient Welsh manuscripts", "Longman, London, and William Rees, Llandovery, in seven parts 1838–1849; three volumes 1849",
                     "The first translation into English, with the Welsh text and long notes on the places and the people.",
                     "Y cyfieithiad cyntaf i’r Saesneg, gyda’r testun Cymraeg a nodiadau hir ar y lleoedd a’r bobl.")
 PEDEIR_KEINC = (P, "Ifor Williams (ed.)", "Pedeir Keinc y Mabinogi", "Gwasg Prifysgol Cymru, 1930",

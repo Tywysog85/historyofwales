@@ -289,7 +289,7 @@ LONG["dinaspowys-fort"] = dict(
         "So the ridge in Cwrt-yr-Ala woods holds the whole long story of the kings of the Britons in one place: an Iron Age "
         "farm of the Silures below it, a king’s hall of the 500s and 600s on its tip, with wine from the Mediterranean and "
         "brooches made on the spot, and a name that the chroniclers still linked with the last king of Morgannwg five hundred "
-        "years later. When I stand on those banks, among the trees, I am standing in the court of a king of Glywysing, one of "
+        "years later. Those banks, among the trees, are the court of a king of Glywysing, one of "
         "the first kings of Wales.[[cite:dpf-antiquity,dpf-lloyd-glywysing,dpf-brut-aberpergwm]]",
         "-> royal-palaces.html | The Royal Palaces of Wales",
     ],
@@ -446,7 +446,7 @@ LONG["dinaspowys-fort"] = dict(
         "Felly mae’r gefnen yng nghoed Cwrt-yr-Ala yn dal holl hanes hir brenhinoedd y Brythoniaid mewn un lle: fferm o’r Oes "
         "Haearn gan y Silwriaid islaw iddi, neuadd brenin o’r 500au a’r 600au ar ei blaen, gyda gwin o Fôr y Canoldir a thlysau a "
         "wnaed yn y fan a’r lle, ac enw a gysylltai’r croniclwyr o hyd â brenin olaf Morgannwg bum can mlynedd yn ddiweddarach. "
-        "Pan safaf ar y cloddiau hynny, ymhlith y coed, rwy’n sefyll yn llys un o frenhinoedd Glywysing, un o frenhinoedd cyntaf "
+        "Y cloddiau hynny, ymhlith y coed, yw llys un o frenhinoedd Glywysing, un o frenhinoedd cyntaf "
         "Cymru.[[cite:dpf-antiquity,dpf-lloyd-glywysing,dpf-brut-aberpergwm]]",
         "-> royal-palaces.html | Llysoedd Brenhinol Cymru",
     ],

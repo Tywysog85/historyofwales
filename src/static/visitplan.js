@@ -16,6 +16,8 @@
              dEn: r[14], dCy: r[15], pic: r[16], ill: r[17], note: r[18] ? [r[18], r[19]] : null, h: r[20] || null };
   });
   var IX = {}; S.forEach(function (s, i) { IX[s.id] = i; });
+  var AL = D.X || {};   /* old stop ids in shared links: the same place under its one id (audit, 12 Dec 2026) */
+  Object.keys(AL).forEach(function (k) { if (IX[AL[k]] != null && IX[k] == null) IX[k] = IX[AL[k]]; });
   var ROAD = D.C[0], KMH = D.C[1], PARK = D.C[2], LUNCH = D.C[3];
   function T(en, cy) { return CY ? cy : en; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -57,6 +59,7 @@
     S.forEach(function (s, i) {
       if (route.indexOf(i) >= 0 || ex[s.id] || !ks[s.k]) return;
       if (s.e === "outside" && !outside) return;
+      if (s.e === "tour" || s.e === "appt" || s.e === "closed") return;   /* tour dates, by appointment or closed: never added by the planner (audits, 11 and 12 Dec 2026) */
       if (free && s.e === "ticket") return;
       if (km(start, pos[i]) > radius) return;
       cand.push(i);
@@ -164,8 +167,8 @@
   function mapLinks(start, route) {
     if (route.length <= 3) return '<a class="btn solid" href="' + esc(gmaps(start, route)) + '" target="_blank" rel="noopener">' + T("Open the route in Google Maps", "Agor y daith yn Google Maps") + ' ↗</a>';
     var k = Math.floor((route.length - 1) / 2), m = S[route[k]], mp = [m.lat, m.lon];
-    return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("Morning route in Google Maps", "Taith y bore yn Google Maps") + ' ↗</a>' +
-      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Afternoon route, from " + m.en, "Taith y prynhawn, o " + m.cy)) + ' ↗</a>';
+    return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps") + ' ↗</a>' +
+      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Second leg, from " + m.en, "Ail ran y daith, o " + m.cy)) + ' ↗</a>';
   }
   function gmaps(start, route) {
     var o = start[0].toFixed(5) + "," + start[1].toFixed(5);
@@ -243,11 +246,13 @@
     var wl = s.href ? '<a class="wl" href="' + s.href + '">' + name + "</a>" : s.url ? '<a class="wl" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + name + "</a>" : "";
     var pic = s.pic ? '<span class="vp-pic" aria-hidden="true"><img src="' + esc(s.pic) + '" alt="" width="96" height="96" loading="lazy" decoding="async"></span>'
       : '<span class="vp-pic ic" aria-hidden="true"><svg><use href="' + (D.sp || "sprite.svg") + '#i-' + s.ill + '"/></svg></span>';
-    return '<li class="vp-stop' + (wl ? " wl-card" : "") + '" data-k="' + s.k + '"><span class="vp-n">' + n + '</span><div class="vp-b">' +
+    return '<li class="vp-stop' + (wl ? " wl-card" : "") + '" data-k="' + s.k + '" data-id="' + esc(s.id) + '"><span class="vp-n">' + n + '</span><div class="vp-b">' +
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
       (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
-      (lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
+      (lateH && !lateH[2] ? '<p class="vp-note vp-late">' + T("Closed at this time of year: check the official page for any special opening days, or remove it.",
+        "Ar gau yr adeg hon o’r flwyddyn: gwiriwch y dudalen swyddogol am unrhyw ddiwrnodau agor arbennig, neu tynnwch ef.") + "</p>" :
+       lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
         "Gorau yng ngolau dydd: mae’r diwrnod hwn yn ei gyrraedd ar ôl " + hm(lateH[1]) + ". Gadewch yn gynt, neu tynnwch ef.") + "</p>" :
        lateH ? '<p class="vp-note vp-late">' + T("This place opens " + hm(lateH[0]) + " to " + hm(lateH[2]) + ", last entry " + hm(lateH[1]) + ": this day reaches it too late. Leave earlier, or remove it.",
         "Mae’r lle hwn ar agor " + hm(lateH[0]) + " hyd " + hm(lateH[2]) + ", mynediad olaf " + hm(lateH[1]) + ": mae’r diwrnod hwn yn ei gyrraedd yn rhy hwyr. Gadewch yn gynt, neu tynnwch ef.") + "</p>" : "") + '<p class="vp-links">' + links + "</p></div>" + pic + wl + "</li>";
@@ -349,8 +354,8 @@
     st.f = q.get("f") === "1" ? 1 : 0;
     st.o = q.get("o") === "1" ? 1 : 0;
     st.t = Math.min(900, Math.max(420, +q.get("t") || 600));
-    st.p = q.get("p") ? q.get("p").split(",").filter(function (x) { return IX[x] != null; }) : null;
-    st.x = q.get("x") ? q.get("x").split(",") : [];
+    st.p = q.get("p") ? q.get("p").split(",").filter(function (x) { return IX[x] != null; }).map(function (x) { return S[IX[x]].id; }) : null;
+    st.x = q.get("x") ? q.get("x").split(",").map(function (x) { return AL[x] || x; }) : [];
     st.nf = q.get("nf") === "1" ? 1 : 0;
     return true;
   }
@@ -438,6 +443,11 @@
       var q = document.getElementById("vp-q"); if (q && q.dataset.at) { q.value = ""; delete q.dataset.at; } if (q) q.focus();
     });
   });
+  function announce(m) {
+    var el = document.getElementById("vp-say");
+    if (!el) { el = document.createElement("p"); el.id = "vp-say"; el.className = "vh"; el.setAttribute("role", "status"); outEl.parentNode.insertBefore(el, outEl); }
+    el.textContent = ""; setTimeout(function () { el.textContent = m; }, 50);
+  }
   outEl.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");
     if (!b || !current) return;
@@ -447,9 +457,19 @@
       st.p = ids.filter(function (x) { return x !== id && (current.start.first == null || x !== S[current.start.first].id); });
       if (st.x.indexOf(id) < 0) st.x.push(id);
       st.nf = b.dataset.drop ? 1 : 0;
+      var at = ids.indexOf(id), was = S.filter(function (x) { return x.id === id; })[0], gone = was ? T(was.en, was.cy) : "";
       go(false);
-      var back = outEl.querySelector(".vp-plan");
-      if (back) back.scrollIntoView({ block: "nearest" });
+      /* keyboard focus stays on the plan (audit, 11 Dec 2026, item 4): the new stop after "Show me another", the next stop after
+         "Remove", and a short spoken note of the change; it used to fall back to the page body */
+      var now = current ? current.route.map(function (j) { return S[j].id; }) : [], to = null;
+      if (b.dataset.swap) to = now.filter(function (x) { return ids.indexOf(x) < 0; })[0] || null;
+      if (!to && now.length) to = now[Math.min(at, now.length - 1)];
+      var li = to ? outEl.querySelector('.vp-stop[data-id="' + to + '"]') : null, h3 = li ? li.querySelector("h3") : null;
+      var said = h3 ? h3.textContent : "";
+      announce(b.dataset.swap ? (said ? T(gone + " replaced by " + said + ".", "Rhoddwyd " + said + " yn lle " + gone + ".") : T(gone + " removed.", "Tynnwyd " + gone + "."))
+                         : T(gone + " removed." + (said ? " Next stop: " + said + "." : ""), "Tynnwyd " + gone + "." + (said ? " Yr arhosiad nesaf: " + said + "." : "")));
+      if (h3) { h3.tabIndex = -1; h3.focus({ preventScroll: true }); li.scrollIntoView({ block: "nearest" }); }
+      else { var back = outEl.querySelector(".vp-plan"); if (back) back.scrollIntoView({ block: "nearest" }); }
     } else if (b.id === "vp-print") {
       window.print();
     } else if (b.id === "vp-copy") {

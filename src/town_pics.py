@@ -745,4 +745,6 @@ EXTRA.update({
         'Llanthony Priory', 'Priordy Llanddewi Nant Hodni'),
     'Gibea Chapel, Brynamman - geograph.org.uk - 898277.jpg': ('Darren W Rees', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
         'Gibea, the chapel of the Independents in Upper Brynamman', 'Gibea, capel yr Annibynwyr ym Mrynaman Uchaf'),
+    'Cwmgwili school - geograph.org.uk - 1174014.jpg': ('Deborah Tilley', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0',
+        'The old stone school at Cwmgwili, between Cross Hands and Capel Hendre', 'Hen ysgol garreg Cwmgwili, rhwng Cross Hands a Chapel Hendre'),
 })

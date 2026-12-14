@@ -1401,3 +1401,69 @@ T30 = {"battle-maes-garmon.html": "Maes Garmon, AD 429: The Alleluia Victory nea
        "place-caer-leb-romano-british-farm.html": "Caer Lêb, Anglesey: A Romano-British Farm near Brynsiencyn",
        "place-castell-deudraeth.html": "Castell Deudraeth: The Castle of Cynan’s Sons, Seen in 1188"}
 T.update(T30)
+
+# 8 Dec late: three Taliesin pages shown for the same searches; each title now says what it is
+T31 = {"person-taliesin.html": "Taliesin, Chief of Bards: The Sixth-Century Poet of the Britons",
+       "mabinogi-taliesin.html": "Hanes Taliesin: Gwion Bach, Ceridwen and the Cauldron",
+       "library-mabinogion-taliesin.html": "Hanes Taliesin in Full: The Welsh Text Beside the English"}
+T.update(T31)
+
+# 9 Dec morning: visited pages still showing a plain "· History of Wales" title
+T32 = {"legend-llynyfan.html": "The Lady of Llyn y Fan Fach: The Lake Maiden of Myddfai",
+       "text-armes-prydein-fawr.html": "Armes Prydein: The Great Prophecy in the Book of Taliesin",
+       "place-aberdulais-tin-works.html": "Aberdulais Tin Works and Falls: Copper 1584, Tinplate from 1830",
+       "text-ymddiddan-myrddin-thaliesin.html": "The Dialogue of Myrddin and Taliesin: Black Book of Carmarthen",
+       "person-freddie-welsh.html": "Freddie Welsh: Pontypridd’s World Lightweight Champion, 1914",
+       "place-dinasemrys.html": "Dinas Emrys: Gwrtheyrn’s Tower and the Red Dragon, Beddgelert",
+       "place-bangor-normal-college.html": "Bangor Normal College, 1858: Training the Teachers of Wales",
+       "place-ybere.html": "Castell y Bere: Llywelyn the Great’s Castle Beneath Cader Idris",
+       "story-empress-helen-true-cross.html": "Empress Helen and the True Cross: Helen of the Britons in Wales",
+       "town-brynamman.html": "Brynamman (Brynaman): Amman Valley History and Name"}
+T.update(T32)
+
+# 9 Dec night (Bing + GoatCounter visited pages): titles say what each page is, in the words people search
+T33 = {"person-roald-dahl.html": "Roald Dahl, Born in Llandaff: His Cardiff Childhood",
+       "person-gwenwynwyn.html": "Gwenwynwyn ab Owain Cyfeiliog: Prince of Powys Wenwynwyn",
+       "person-alfred-russel-wallace.html": "Alfred Russel Wallace of Usk: Discoverer of Natural Selection",
+       "town-narberth.html": "Narberth (Arberth), Pembrokeshire: History and the Court of Pwyll",
+       "place-dolforwyn.html": "Dolforwyn Castle: Llywelyn ap Gruffudd’s Castle, Siege of 1277",
+       "symbols.html": "Welsh Symbols: The Red Dragon, Leek, Daffodil, Harp and More",
+       "place-hen-domen.html": "Hen Domen, Montgomery: The Timber Castle by Rhyd Chwima",
+       "place-maen-llia-standing-stone.html": "Maen Llia: Bronze Age Standing Stone above Ystradfellte",
+       "place-gors-fawr-stone-circle.html": "Gors Fawr Stone Circle, Mynachlog-ddu: Preseli Bluestones",
+       "place-cerrig-duon-stone-circle.html": "Cerrig Duon Stone Circle and Maen Mawr, Upper Tawe Valley",
+       "place-bryn-cader-faner-cairn-circle.html": "Bryn Cader Faner: The Bronze Age Crown Cairn near Talsarnau",
+       "place-east-orchard-castle.html": "East Orchard Castle, St Athan: Manor of the Berkerolles",
+       "place-deganwy.html": "Deganwy: Maelgwn Gwynedd’s Court above the Conwy",
+       "place-garthcelyn.html": "Garth Celyn, Abergwyngregyn: Court of the Princes of Gwynedd",
+       "battle-arfderydd.html": "Battle of Arfderydd, 573: The Fall of King Gwenddolau",
+       "battle-craig-y-dorth.html": "Battle of Craig y Dorth, 1404: Glyndŵr’s Victory near Monmouth",
+       "person-hywel-dda.html": "Hywel Dda (Hywel the Good) and the Laws of Wales",
+       "person-llywelyn-fawr.html": "Llywelyn Fawr (Llywelyn the Great): Prince of Gwynedd",
+       "person-dafydd-ap-gruffudd.html": "Dafydd ap Gruffudd: The Last Independent Prince of Wales",
+       "event-gwenllian-and-the-great-revolt.html": "Gwenllian at Kidwelly and the Great Revolt of 1136",
+       "event-wales-beat-the-all-blacks.html": "Wales 3–0 All Blacks, 1905: The Match at Cardiff Arms Park",
+       "story-welsh-surnames.html": "Welsh Surnames: Where Jones, Davies and the ap Names Come From",
+       "person-teilo.html": "Saint Teilo: Founder of Llandeilo Fawr, Friend of Dewi Sant",
+       "town-llanelli.html": "Llanelli: History and Name of Tinopolis",
+       "town-penarth.html": "Penarth: History and Name of the Victorian Dock Town",
+       "town-wrexham.html": "Wrexham (Wrecsam): History and Name of North Wales’s City",
+       "town-ammanford.html": "Ammanford (Rhydaman): History and Name of the Mining Town",
+       "town-aberaeron.html": "Aberaeron: History and Name of the Georgian Harbour Town",
+       "town-whitland.html": "Whitland (Hendy-gwyn): Hywel Dda’s Town of the Laws",
+       "town-crickhowell.html": "Crickhowell (Crucywel): History and Name, Crug Hywel"}
+T.update(T33)
+
+# 10 Dec (Ifan chose "change all 11"): visited pages with plain titles
+T34 = {"place-harlech.html": "Harlech Castle History: Owain Glyndŵr’s Court and the Long Siege",
+       "place-caerffili.html": "Caerphilly Castle History: The Largest Castle in Wales",
+       "place-swansea-castle.html": "Swansea Castle History: The Castle at the Mouth of the Tawe",
+       "battle-agincourt.html": "Agincourt, 1415: The Welsh Longbowmen and Dafydd Gam",
+       "place-cardiff-university.html": "Cardiff University History: The College Founded in 1883",
+       "event-the-first-eisteddfod.html": "The First Eisteddfod, 1176: The Lord Rhys at Cardigan Castle",
+       "town-neath.html": "Neath (Castell-nedd): History and Name, Roman Nidum and Its Abbey",
+       "town-morriston.html": "Morriston (Treforys): History and Name of the Copper Town",
+       "town-llangollen.html": "Llangollen: History and Name, Saint Collen’s Town on the Dee",
+       "town-brymbo.html": "Brymbo: History and Name of the Iron and Steel Village",
+       "town-cwmgwili.html": "Cwmgwili: History and Name of the Colliers’ Village"}
+T.update(T34)

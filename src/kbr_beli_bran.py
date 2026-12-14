@@ -139,7 +139,7 @@ P_EN = [
     "-> person-bran-fendigaid.html | Brân Fendigaid, Son of Llŷr",
     "## Reading More",
     "Peter Roberts’s The Chronicle of the Kings of Britain (1811) gives the whole story in English, on pages 49 to 61, with his notes; it is free to read online and in this site’s Library. Geoffrey of Monmouth tells it in Book III of his History of the Kings of Britain, here in the 1842 English revised by J. A. Giles. R. W. Morgan’s The British Kymry (1857) follows the brothers over the Alps to Rome. The Middle English telling is in F. W. D. Brie’s edition of The Brut, or The Chronicles of England (1906), and the Welsh text in the Myvyrian Archaiology of Wales.",
-    "For me, Beli and Brân are the first great story of brothers in the history of this island, and the best of it is not the taking of Rome but the moment before. Two armies stand ready, and an old woman walks between them and puts her arms around her son. He takes off his helmet. His brother lays down his armour. The Brut remembers that a mother’s word did what no army could do, and then it sends two sons of the Island of Britain out together to take the city that would one day come to take theirs.",
+    "Beli and Brân are the first great story of brothers in the history of this island, and the best of it is not the taking of Rome but the moment before. Two armies stand ready, and an old woman walks between them and puts her arms around her son. He takes off his helmet. His brother lays down his armour. The Brut remembers that a mother’s word did what no army could do, and then it sends two sons of the Island of Britain out together to take the city that would one day come to take theirs.",
 ]
 
 P_CY = [
@@ -206,7 +206,7 @@ P_CY = [
     "-> person-bran-fendigaid.html | Brân Fendigaid, Fab Llŷr",
     "## Darllen Rhagor",
     "Mae The Chronicle of the Kings of Britain gan Peter Roberts (1811) yn rhoi’r hanes cyfan yn Saesneg, ar dudalennau 49 i 61, gyda’i nodiadau; mae am ddim i’w ddarllen ar-lein ac yn Llyfrgell y wefan hon. Mae Sieffre o Fynwy yn ei adrodd yn Llyfr III ei Hanes Brenhinoedd Prydain, yma yn Saesneg 1842 a ddiwygiwyd gan J. A. Giles. Mae The British Kymry gan R. W. Morgan (1857) yn dilyn y brodyr dros yr Alpau i Rufain. Mae’r fersiwn Saesneg Canol yn argraffiad F. W. D. Brie o The Brut, or The Chronicles of England (1906), a’r testun Cymraeg yn y Myvyrian Archaiology of Wales.",
-    "I mi, Beli a Brân yw stori fawr gyntaf brodyr yn hanes yr ynys hon, ac nid cipio Rhufain yw’r gorau ohoni ond y foment cyn hynny. Mae dwy fyddin yn barod, a hen wraig yn cerdded rhyngddynt ac yn rhoi ei breichiau am ei mab. Mae ef yn tynnu ei helm. Mae ei frawd yn rhoi ei arfwisg i lawr. Mae’r Brut yn cofio i air mam wneud yr hyn na allai unrhyw fyddin ei wneud, ac yna mae’n anfon dau fab o Ynys Prydain allan gyda’i gilydd i gipio’r ddinas a fyddai un dydd yn dod i gipio’u gwlad hwythau.",
+    "Beli a Brân yw stori fawr gyntaf brodyr yn hanes yr ynys hon, ac nid cipio Rhufain yw’r gorau ohoni ond y foment cyn hynny. Mae dwy fyddin yn barod, a hen wraig yn cerdded rhyngddynt ac yn rhoi ei breichiau am ei mab. Mae ef yn tynnu ei helm. Mae ei frawd yn rhoi ei arfwisg i lawr. Mae’r Brut yn cofio i air mam wneud yr hyn na allai unrhyw fyddin ei wneud, ac yna mae’n anfon dau fab o Ynys Prydain allan gyda’i gilydd i gipio’r ddinas a fyddai un dydd yn dod i gipio’u gwlad hwythau.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

@@ -81,7 +81,7 @@ LONG["stfagans"] = dict(
         "## Llys Llywelyn",
         "In 2018 Llys Llywelyn opened, a court of the princes of Gwynedd rebuilt from the excavations at Llys Rhosyr in Anglesey, near the Iron Age roundhouses of Bryn Eryr, which were also rebuilt from archaeological evidence.[[cite:g08-guardian-stfagans2018,g25-coflein-caellys,g08-coflein-stfagans]]",
         "## A living museum",
-        "More than forty old buildings have been brought here from all over Wales and carefully raised again, among them the Melin Bompren corn mill, the Esgair Moel woollen mill, the Llawr-y-glyn smithy and the Rhaeadr tannery.[[cite:g80-coflein-stfagans,g08-coflein-stfagans]]",
+        "More than forty old buildings have been brought here from all over Wales and carefully raised again, among them the Melin Bompren corn mill, the Esgair Moel woollen mill, the Llawr-y-glyn smithy and the tannery from Rhayader.[[cite:g80-coflein-stfagans,g08-coflein-stfagans]]",
         "## Visiting",
         "The museum stands in 100 acres of parkland and is part of Amgueddfa Cymru. It is the most visited heritage attraction in Wales, and in 2019 it was named the Art Fund Museum of the Year, the first place in Wales to win the title. The village also gave its name to the battle of St Fagans, fought on 8 May 1648.[[cite:g80-bbcarts-stfagans2019,g08-museum-stfagans,g08-guardian-stfagans2019,g27-bcw-1648]]",
     ],

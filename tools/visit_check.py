@@ -32,6 +32,45 @@ for c in cases:
     r = VP.plan(S, tuple(c["start"]), c["len"], c["kinds"] or None, c["free"], c["out"], c["ex"], c["first"], [ix[p] for p in c["pins"]], bool(c["fill"]))
     c["want"] = [S[j]["id"] for j in r]
 
+# Repeatable checks (audit, 12 Dec 2026, item 18): each place once, nothing closed, tour-only or by appointment added by the
+# planner, and the ready-made days in by last entry and out by closing in winter. Run after every visitor-data change.
+problems = []
+names = {}
+for i, s in enumerate(S):
+    k = s["en"].lower().replace("and falls", "").replace("and waterfall", "").strip()
+    if k in names:
+        problems.append(f"the same place twice: {s['id']} and {S[names[k]]['id']}")
+    names[k] = i
+    for j in range(i):
+        if abs(S[j]["lat"] - s["lat"]) < .0015 and abs(S[j]["lon"] - s["lon"]) < .002 and S[j]["en"].split()[:2] == s["en"].split()[:2]:
+            problems.append(f"two stops at one spot: {S[j]['id']} and {s['id']}")
+TESTS = ["Nelson", "Denbigh", "Tenby", "Conwy", "Bala", "Criccieth", "Llanrwst", "Swansea", "Neath", "Cardiff", "Machynlleth", "Newport", "Chepstow", "Llandudno", "Brecon"]
+tix = {t[0]: (t[2], t[3]) for t in T}
+for town in TESTS:
+    if town not in tix:
+        continue
+    for kinds in (None, [0], [1], [3], [4], [5]):
+        for free in (False, True):
+            r = VP.plan(S, tix[town], "day", kinds, free)
+            ids = [S[j]["id"] for j in r]
+            if len(set(ids)) != len(ids):
+                problems.append(f"{town}: a stop twice: {ids}")
+            for j in r:
+                if S[j]["e"] in ("tour", "appt", "closed"):
+                    problems.append(f"{town}: {S[j]['id']} ({S[j]['e']}) added by the planner")
+                if kinds and S[j]["k"] not in kinds:
+                    problems.append(f"{town}: {S[j]['id']} outside the chosen interest")
+for a in VP.AREAS:
+    st = (a[3][2], a[3][3])
+    route = VP.in_time(S, VP.plan(S, st, "day", pins=[ix[x] for x in a[7].split()], fill=False), st)
+    S2 = VP.winter_cut(S, route, st)
+    for row in VP.timeline(S2, route, st)[0]:
+        if row[0] == "stop" and S2[row[1]]["h"] and S2[row[1]]["h"][1][2] and row[3] > S2[row[1]]["h"][1][2] and S2[row[1]]["m"] >= 30 and row[2] <= S2[row[1]]["h"][1][1] - 30:
+            problems.append(f"ready-made day {a[0]}: {S2[row[1]]['id']} {VP.hm(row[2])}-{VP.hm(row[3])} runs past its winter closing")
+for p in problems:
+    print("CHECK:", p)
+print(f"planner checks: {len(problems)} problems")
+
 js = open(os.path.join(SRC, "static", "visitplan.js"), encoding="utf-8").read()
 runner = """
 const fs = require('fs');
@@ -52,4 +91,5 @@ with tempfile.TemporaryDirectory() as d:
     pj, rj = os.path.join(d, "in.json"), os.path.join(d, "run.js")
     json.dump([VP._payload(S, T), cases], open(pj, "w", encoding="utf-8"), ensure_ascii=False)
     open(rj, "w").write(runner)
-    sys.exit(subprocess.call(["node", rj, pj, os.path.join(SRC, "static", "visitplan.js")]))
+    rc = subprocess.call(["node", rj, pj, os.path.join(SRC, "static", "visitplan.js")])
+    sys.exit(rc or (1 if problems else 0))

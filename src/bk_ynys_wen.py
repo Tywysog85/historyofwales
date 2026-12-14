@@ -214,7 +214,7 @@ P_EN = [
     "Together they tell a story that is the Cymry’s own. A green island in the ocean, empty and waiting. A people who came and found it sweet with honey. A king who gave it his name and his laws. White cliffs seen first from the sea, and a name that meant beauty. That is how the old Welsh books remembered the beginning, and the oldest writers of Greece and Rome set the same island at the edge of their world under the name of Albion, the White Island.",
     "## Reading More",
     "The Triads, the Welsh Brut and the poems are in the Myvyrian Archaiology of Wales, which is in the Library here. Peter Roberts’s Chronicle of the Kings of Britain, Lady Charlotte Guest’s Mabinogion, Iolo’s Poems and Manuscripts, Owen Pughe’s dictionary, Pliny, Diodorus and Rhŷs are all free to read on the Internet Archive, linked below. Rachel Bromwich’s Trioedd Ynys Prydein is the great modern edition of the Triads. Read with this page the stories of Brutus, of Prydain son of Aedd Mawr, of Hu Gadarn and of Pytheas.",
-    "For me, Ynys Wen is the loveliest of the old names: an island seen first as a line of white above the sea, and named, by the people who made it their home, for the beauty they found in it.",
+    "Ynys Wen is the loveliest of the old names: an island seen first as a line of white above the sea, and named, by the people who made it their home, for the beauty they found in it.",
 ]
 
 P_CY = [
@@ -274,7 +274,7 @@ P_CY = [
     "Gyda’i gilydd maent yn adrodd stori sy’n eiddo i’r Cymry. Ynys werdd yn y cefnfor, yn wag ac yn aros. Pobl a ddaeth ac a’i cafodd yn felys gan fêl. Brenin a roddodd iddi ei enw a’i gyfreithiau. Clogwyni gwyn a welwyd gyntaf o’r môr, ac enw a olygai harddwch. Felly y cofiodd yr hen lyfrau Cymraeg y dechreuad, a gosododd awduron hynaf Groeg a Rhufain yr un ynys ar ymyl eu byd dan yr enw Albion, yr Ynys Wen.",
     "## Darllen Pellach",
     "Mae’r Trioedd, y Brut Cymraeg a’r cerddi yn y Myvyrian Archaiology of Wales, sydd yn y Llyfrgell yma. Mae Chronicle of the Kings of Britain Peter Roberts, Mabinogion yr Arglwyddes Charlotte Guest, Cerddi a Llawysgrifau Iolo, geiriadur Owen Pughe, Pliny, Diodorus a Rhŷs i gyd am ddim i’w darllen ar yr Internet Archive, a’u dolenni isod. Trioedd Ynys Prydein Rachel Bromwich yw golygiad modern mawr y Trioedd. Darllenwch gyda’r dudalen hon hanesion Brutus, Prydain fab Aedd Mawr, Hu Gadarn a Pytheas.",
-    "I mi, Ynys Wen yw’r harddaf o’r hen enwau: ynys a welwyd gyntaf fel llinell o wyn uwchben y môr, ac a enwyd, gan y bobl a’i gwnaeth yn gartref, am yr harddwch a gawsant ynddi.",
+    "Ynys Wen yw’r harddaf o’r hen enwau: ynys a welwyd gyntaf fel llinell o wyn uwchben y môr, ac a enwyd, gan y bobl a’i gwnaeth yn gartref, am yr harddwch a gawsant ynddi.",
 ]
 
 STORY = dict(id="ynys-wen-white-island", era="britons", art="book", mins=11, figs={},

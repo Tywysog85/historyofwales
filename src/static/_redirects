@@ -42,3 +42,8 @@
 /cy/pobl/mark-williams /cy/pobl/mark-williams-snooker 301
 # Capital-letter Epynt address was about to be shared on Facebook (8 Dec 2026); the 404 page also lowercases any such address.
 /en/long-reads/Epynt-last-week /en/long-reads/epynt-last-week 301
+# AI crawlers still ask for the old card pictures here; the cards now live on their own site (9 Dec 2026).
+/cards/* https://historyofwales-cards.pages.dev/cards/:splat 301
+# Crawlers that ignore <base href="/"> ask for /en/places/photos/x.webp; the picture is at /photos/x.webp (9 Dec 2026).
+/en/:section/photos/* /photos/:splat 301
+/cy/:section/photos/* /photos/:splat 301

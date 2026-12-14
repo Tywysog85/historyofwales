@@ -201,7 +201,7 @@ ADD["event:The henges of Llandygái"] = dict(
         "Edrychai pobl Llandygái ymhellach hefyd. Daliai un pydew y tu mewn i Henge A fwyell o garreg Langdale, a gariwyd yr holl ffordd o fynyddoedd Ardal y Llynnoedd, fel y cyfarfu dwy ffynhonnell bwyeill fwyaf Prydain ar yr un gwastadedd hwn ger afon Ogwen.[[cite:g4a-gibson2018]]",
         "## Stori Sy’n Dal i’w Hysgrifennu",
         "Mae gan yr henebion gwestiynau i’w hateb o hyd, ac nid yw’r ysgolheigion sy’n eu hadnabod orau i gyd yn cytuno. Mae Frances Lynch o’r farn i Henge A, â’i ffos lydan a’i gwaelod gwastad, gael ei chodi’n hwyr yn Oes Newydd y Cerrig. Mae Alex Gibson wedi gofyn a allai berthyn yn hytrach i oes ddiweddarach, wedi’i gosod yn fwriadol mewn tirwedd o henebion hŷn, tra dyddiwyd yr esgyrn llosg yng nghanol Henge B i tua 2280 i 2250 CC.[[cite:g4a-lynch2018]][[cite:g4a-gibson2018]]",
-        "Dyna un o’r pethau gorau am Landygái yn fy marn i: drigain mlynedd wedi agor y ffos gyntaf, mae’r gwastadedd islaw Bangor yn dal i ddysgu’r bobl sy’n ei astudio.",
+        "Dyna un o’r pethau gorau am Landygái: drigain mlynedd wedi agor y ffos gyntaf, mae’r gwastadedd islaw Bangor yn dal i ddysgu’r bobl sy’n ei astudio.",
     ],
 )
 

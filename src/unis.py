@@ -11,7 +11,8 @@ import importlib
 FILES = ("lampeter", "aberystwyth", "cardiff", "bangor", "bangor_normal", "swansea", "medicine", "trinity_carmarthen",
          "carmarthen_academy", "swansea_training", "caerleon", "barry", "coleg_harlech", "brecon_memorial", "bala",
          "trefeca", "ystrad_meurig", "baptist_south", "baptist_north", "bala_bangor", "st_michaels",
-         "usw", "cardiff_met", "wrexham", "uwtsd", "rwcmd", "coleg_cymraeg")
+         "usw", "cardiff_met", "wrexham", "uwtsd", "rwcmd", "coleg_cymraeg",
+         "dewi_school", "brynllywarch", "abergavenny_academy", "farming_colleges", "fe_colleges")
 MODS = []
 for _f in FILES:
     try:
