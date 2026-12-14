@@ -315,6 +315,16 @@ for _i in range(1, 31):
         continue
     MORE_PLACES.extend(_p(*_t) for _t in getattr(_m, "PLACES", []))
 
+# The monuments of Wales (Ifan, 13 December 2026): src/place_long_monuments_NN.py may carry PLACES and PHOTOS
+for _i in range(1, 100):
+    try:
+        _m = _il.import_module("place_long_monuments_%02d" % _i)
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_monuments_%02d" % _i:
+            raise
+        continue
+    MORE_PLACES.extend(_p(*_t) for _t in getattr(_m, "PLACES", []))
+
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
 import iolo as _IO
 MORE_PLACES.append(_p(*_IO.FLEMINGSTON))
