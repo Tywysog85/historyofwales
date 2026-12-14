@@ -173,8 +173,8 @@ REFS = {
     "Fesul mwynfa: y Darren, Cwmsymlog, Esgair Hir, Frongoch a’r gweddill, gyda’u hanes.",
     "https://nmrs.org.uk/mines-map/metal/central-wales-mines/"),
    (_W, "The Silver Mountain Experience", "Llywernog mine", "silvermountainexperience.co.uk",
-    "The silver-lead mine near Ponterwyd that you can visit; check opening times before you go.",
-    "Y fwynfa arian a phlwm ger Ponterwyd y gallwch ymweld â hi; gwiriwch yr amseroedd agor cyn mynd.",
+    "The silver-lead mine near Ponterwyd, kept as a visitor attraction; temporarily closed in December 2026, so check the operator’s website for reopening news.",
+    "Y fwynfa arian a phlwm ger Ponterwyd, a gedwir yn atyniad i ymwelwyr; ar gau dros dro ym mis Rhagfyr 2026, felly gwiriwch wefan y gweithredwr am newyddion am ailagor.",
     "https://www.silvermountainexperience.co.uk/"),
  ]),
 }

@@ -46,7 +46,7 @@
   }
   function r5(x) { return Math.floor(x / 5.0 + 0.5) * 5; }
   function drive(a, b) { return r5(roadKm(a, b) / KMH * 60.0 + PARK); }
-  function miles(k) { return Math.max(1, Math.floor(k / 1.609344 + .5)); }
+  function miles(k) { return k < 0.3 ? 0 : Math.max(1, Math.floor(k / 1.609344 + .5)); }
 
   function plan(start, len, kinds, free, outside, exclude, first, pins, fill) {
     var L = D.L[len], budget = L[2], most = L[3], radius = L[4];
@@ -119,7 +119,7 @@
   function sim(route, start, t0, len) {
     var t = t0, prev = start, lunch = D.L[len][5], rows = [];
     route.forEach(function (j) {
-      var s = S[j], p = [s.lat, s.lon], d = drive(prev, p), r = { j: j, d: d, mi: miles(roadKm(prev, p)), pre: null, post: null, wait: 0 };
+      var s = S[j], p = [s.lat, s.lon], d = roadKm(prev, p) < 0.3 ? 0 : drive(prev, p), r = { j: j, d: d, mi: miles(roadKm(prev, p)), pre: null, post: null, wait: 0 };
       t += d;
       if (lunch && t >= 690 && t + s.m > 810) { r.pre = t; t += LUNCH; lunch = false; }   /* a long visit across lunchtime: eat first */
       var h = hrs(s);
@@ -168,7 +168,7 @@
     if (route.length <= 3) return '<a class="btn solid" href="' + esc(gmaps(start, route)) + '" target="_blank" rel="noopener">' + T("Open the route in Google Maps", "Agor y daith yn Google Maps") + ' ↗</a>';
     var k = Math.floor((route.length - 1) / 2), m = S[route[k]], mp = [m.lat, m.lon];
     return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps") + ' ↗</a>' +
-      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Second leg, from " + m.en, "Ail ran y daith, o " + m.cy)) + ' ↗</a>';
+      '<a class="btn solid" href="' + esc(leg(mp, start, route.slice(k + 1))) + '" target="_blank" rel="noopener">' + esc(T("Second leg, from " + m.en, "Ail ran y daith: " + m.cy)) + ' ↗</a>';
   }
   function gmaps(start, route) {
     var o = start[0].toFixed(5) + "," + start[1].toFixed(5);
@@ -224,6 +224,7 @@
   function fromStart(s) {
     if (!here) return "";
     var m = miles(roadKm(here.ll, [s.lat, s.lon]));
+    if (!m) return ' · <span class="vp-far">' + T("Starting point", "Man cychwyn") + "</span>";   /* the start itself (audit, 14 Dec 2026) */
     return ' · <span class="vp-far">' + (here.mine ? T(m + (m > 1 ? " miles" : " mile") + " from you", m + " milltir oddi wrthych") : T(m + (m > 1 ? " miles" : " mile") + " from your start", m + " milltir o’ch man cychwyn")) + "</span>";
   }
   function areaMiles() {   // the ready-made days below say how far their start is from you
@@ -266,7 +267,7 @@
     day.rows.forEach(function (r, n) {
       var s = S[r.j], d = r.d, m = r.mi, h = hrs(s);
       road += d; mi += m;
-      lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
+      if (d) lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
       if (r.pre != null) lis.push('<li class="vp-mark vp-lunch"><time>' + hm(r.pre) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
       if (r.wait) lis.push('<li class="vp-drive">' + T("Opens at " + hm(h[0]) + ": about " + dur(r.wait) + " to wait", "Yn agor am " + hm(h[0]) + ": tua " + dur(r.wait) + " i aros") + "</li>");
       lis.push(stopLi(s, n + 1, r.ta, r.tl, r.late ? h : null));
