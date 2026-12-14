@@ -45,7 +45,7 @@ _YEARS = re.compile(r"^(?:c\. )?[\d,]{3,7}(?: ?[–-] ?(?:c\. )?[\d,]{1,7})?(?: 
 _YEARS_OR = re.compile(r"^\d{3,4}(?: or \d{3,4})?(?: ?– ?\d{3,4}(?: or \d{3,4})?)?$")
 _CY_ORD = {1: "gyntaf", 2: "2il", 3: "3edd", 4: "4edd", 5: "5ed", 6: "6ed", 7: "7fed", 8: "8fed", 9: "9fed", 10: "10fed",
            11: "11eg", 12: "12fed", 13: "13eg", 14: "14eg", 15: "15fed", 16: "16eg", 17: "17eg", 18: "18fed", 19: "19eg", 20: "20fed", 21: "21ain"}
-QUICK = re.compile(r"\b(?:[Mm]edieval|Ages?|[Nn]eolithic|[Mm]esolithic|[Pp]alaeolithic|[Pp]rehistoric|[Uu]nknown|Roman|centuries|BC|AD|\d0au|\d0s|or \d)\b")
+QUICK = re.compile(r"\b(?:(?:[Mm]edieval|Ages?|[Nn]eolithic|[Mm]esolithic|[Pp]alaeolithic|[Pp]rehistoric|[Uu]nknown|Roman|centuries|BC|AD|later)\b|c\. \d|\d+0(?:au|s)\b|or \d)")
 PERIODS = {}  # English label -> Cymraeg, for the count in report()
 
 
@@ -122,14 +122,37 @@ def _period_text(s):
 
 
 def _fix_text(s, date_cy):
-    return _period_text(LABEL.sub(lambda m: WHOLE.get(m.group(0)) or date_cy(m.group(0)).replace("tua y ", "tua’r "), s))
+    return LABEL.sub(lambda m: WHOLE.get(m.group(0)) or date_cy(m.group(0)).replace("tua y ", "tua’r "), s)
+
+
+# The period pass is a single regex over the page's text pieces (a full walk of every cy page took the build 40 s more):
+# a piece is left alone inside <script>/<style>, or when the tag just before it is one the date pass skips.
+_NODE = re.compile(r"<(script|style)\b.*?</\1>|(<[a-zA-Z][^<>]*>|</[a-zA-Z][^<>]*>)([^<>]*?[A-Za-z][^<>]*)(?=<)", re.S)
+
+
+def _periods(html, b):
+    def sub(m):
+        if m.group(1) or len(m.group(3)) > 80 or not QUICK.search(m.group(3)):
+            return m.group(0)
+        tag = m.group(2)
+        if not tag.startswith("</"):
+            name = re.match(r"<([a-zA-Z][\w-]*)", tag).group(1).lower()
+            if name in SKIP_TAGS or name == "title" or SKIP_ATTR.search(tag):   # an SVG <title> sits inside a skipped <svg>
+                return m.group(0)
+        new = _period_text(m.group(3))
+        return m.group(0) if new == m.group(3) else tag + new
+    return html[:b] + _NODE.sub(sub, html[b:])
 
 
 def fix_page(name, html, date_cy):
     if not name.startswith("cy/") or not name.endswith(".html"):
         return html
     b = html.find("<body")
-    if b < 0 or not (LABEL.search(html, b) or QUICK.search(html, b)):
+    if b < 0:
+        return html
+    if QUICK.search(html, b):
+        html = _periods(html, b)   # whole period labels first (M7, 14 Dec 2026 evening)
+    if not LABEL.search(html, b):
         return html
     out, stack, pos = [html[:b]], [], b
     for m in TAG.finditer(html, b):
