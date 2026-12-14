@@ -59,8 +59,6 @@
   Cache-Control: public, max-age=31536000, immutable
 /search.js
   Cache-Control: public, max-age=31536000, immutable
-/listen.js
-  Cache-Control: public, max-age=31536000, immutable
 /weekly.js
   Cache-Control: public, max-age=31536000, immutable
 /thennow.js
