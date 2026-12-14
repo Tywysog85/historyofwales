@@ -35,7 +35,7 @@ Every thread costs Ifan usage, so work lean:
   2. Small runs share one session: night streams that fit together run as one scheduled task, in their old order, with one build and one PR (`SKILLS.md`, "Five savings").
   3. Check only changed pages: one build, then test, open and fact-check only the pages the job touched; no whole-site audits unless Ifan asks.
   4. Short briefs on disk: one page at most, in `/mnt/project-files/<job>/`; a new session reads the brief, not the thread history.
-  5. PC for long jobs: pictures, photos, audio, research fetches and stats go to the PC's job queue (`tools/pc_jobs.json`, `SKILLS.md`, "Jobs on the PC"), never repeated in the cloud.
+  5. PC for long jobs: pictures, photos, research fetches and stats go to the PC's job queue (`tools/pc_jobs.json`, `SKILLS.md`, "Jobs on the PC"), never repeated in the cloud.
   Every new scheduled task prompt carries the SAVING line from `SKILLS.md`, "Five savings".
 - **Delete unused files (Ifan, 1 and 8 Dec 2026):** pictures and files no job needs any more are deleted from the shared project folder by the 6 PM tidy (never .md notes, uploads, Ifan's own photos or books without asking), and the PC's 6 PM task moves `_work` scratch older than 7 days to the Recycle Bin (`_work\daily\tidy-scratch.ps1`; never git files, worktrees or `daily`, `jobs`, `publish`).
 
@@ -56,7 +56,7 @@ Every thread costs Ifan usage, so work lean:
 - No emails Ifan doesn't need: every workflow job has `continue-on-error: true`, except the three that open one issue for him on a real failure (`SKILLS.md`, "Emails from GitHub").
 - **Ifan's own 3D models** go on with `tools/add_recon.py`, which also makes every stop button land on the same view from anywhere (Ifan, 24 Nov 2026); test each button from several starting views with `tools/recon_stops_test.js` (SKILLS.md).
 - Whenever a 3D court tour changes, retake its stop pictures with `tools/court_stills.js` (the build stops otherwise).
-- Listen audio is recorded at most once a week.
+- **No Listen audio** (Ifan, 10 and 13 Dec 2026): the read-aloud players and recordings were removed and deleted (PR for "Take audio off the site"); never add audio back unless Ifan asks. The Welsh-word play buttons (`src/static/audio/`) stay.
 - **Every English heading in Title Case** (Ifan, 24 Nov 2026): h1–h4, card titles, Menu names; the build does it (`src/titlecase.py`). Welsh pages, quoted old-text titles and the Library books' own headings keep their case (`class="keep-case"`).
 - **The language is "Cymraeg", the people "the Cymry"** (Ifan, 24 and 26 Nov 2026) on English pages; "Welsh" stays as a describing word; search titles and descriptions keep "Welsh", and the first mention in the text reads "Cymraeg (Welsh)" / "the Cymry (the Welsh)". Quotes, titles and organisation names stay as written. The build does it (`src/cymraeg_rule.py`); full rule in `EDITORIAL.md`.
 - **English place names on English pages** (Ifan, 30 Nov 2026): Llandaff, Cardiff, Swansea wherever a common English form exists, except Yr Wyddfa, Eryri and Bannau Brycheiniog; Cymraeg pages keep every Welsh form; quotes and personal or bardic names stay as written. The build does it (`src/placename_rule.py`, new pairs in `NAMES`, `class="keep-place"` opts out); full rule in `EDITORIAL.md`.
