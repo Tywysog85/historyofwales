@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Tintern Abbey Has Grown", "Abaty Tyndyrn Wedi Tyfu",
+     "Tintern Abbey has grown to a ten-minute read: the first Cistercian abbey in Wales, founded on 9 May 1131, its great Gothic church raised from 1269 with Roger Bigod as patron, the monks’ granges along the Wye, the closing in 1536, and the painters and poets, Welsh and English, who came to the ruins.",
+     "Mae Abaty Tyndyrn wedi tyfu’n ddarlleniad deng munud: yr abaty Sistersaidd cyntaf yng Nghymru, a sefydlwyd ar 9 Mai 1131, ei eglwys Gothig fawr a godwyd o 1269 gyda Roger Bigod yn noddwr, ysguboriau’r mynaich ar hyd afon Gwy, y cau yn 1536, a’r arlunwyr a’r beirdd, Cymreig a Seisnig, a ddaeth at yr adfeilion.",
+     "place-tintern.html"),
+    ("2026-12-14", "Valle Crucis Abbey Has Grown", "Abaty Glyn y Groes Wedi Tyfu",
+     "Valle Crucis Abbey has grown to a ten-minute read: founded in 1201 by Madog ap Gruffudd Maelor, prince of Powys Fadog, named from the Pillar of Eliseg, and in the fifteenth century a home of the poets under Abbot Dafydd ab Ieuan, where Guto’r Glyn spent his last years.",
+     "Mae Abaty Glyn y Groes wedi tyfu’n ddarlleniad deng munud: a sefydlwyd yn 1201 gan Fadog ap Gruffudd Maelor, tywysog Powys Fadog, a’i enwi ar ôl Colofn Eliseg, ac yn y bymthegfed ganrif yn gartref i’r beirdd dan yr Abad Dafydd ab Ieuan, lle treuliodd Guto’r Glyn ei flynyddoedd olaf.",
+     "place-vallecrucis.html"),
+    ("2026-12-14", "Basingwerk Abbey Has Grown", "Abaty Dinas Basing Wedi Tyfu",
+     "Basingwerk Abbey has grown to a ten-minute read: the abbey by Holywell and the well of St Winefride, its markets and pilgrims, and Abbot Thomas Pennant, praised by Tudur Aled and Gutun Owain, and the Black Book of Basingwerk, with Gutun Owain’s chronicle of the princes.",
+     "Mae Abaty Dinas Basing wedi tyfu’n ddarlleniad deng munud: yr abaty ger Treffynnon a ffynnon Gwenfrewi, ei farchnadoedd a’i bererinion, a’r Abad Thomas Pennant, a folwyd gan Tudur Aled a Gutun Owain, a Llyfr Du Basing, gyda chronicl y tywysogion yn llaw Gutun Owain.",
+     "place-basingwerk.html"),
+    ("2026-12-14", "Cymer Abbey Has Grown", "Abaty Cymer Wedi Tyfu",
+     "Cymer Abbey has grown to a ten-minute read: the abbey by the meeting of the Mawddach and the Wnion, founded in 1198 by monks from Cwm-hir under the brothers Gruffudd and Maredudd ap Cynan, favoured by Llywelyn the Great, and the gilded chalice and paten found in the hills above in 1890.",
+     "Mae Abaty Cymer wedi tyfu’n ddarlleniad deng munud: yr abaty wrth gymer Mawddach a Wnion, a sefydlwyd yn 1198 gan fynaich o Gwm-hir dan y brodyr Gruffudd a Maredudd ap Cynan, a ffafriwyd gan Lywelyn Fawr, a’r cwpan a’r plât euraid a gafwyd yn y bryniau uwchben yn 1890.",
+     "place-cymer.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
