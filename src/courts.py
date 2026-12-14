@@ -1134,6 +1134,7 @@ CSS = """
 .ct .ll-panel { max-height: calc(100% - 9.6rem) }
 @media (pointer: coarse) and (min-width: 701px) { .ct .ll-panel { top: 8.8rem; max-height: calc(100% - 9.6rem) } .ct .ll-tab { top: 8.8rem } }
 @media (max-width: 700px) { .ct .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ct .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ct .ll-panel { top: 5.6rem } }
+@media (max-width: 700px) and (pointer: coarse) { .ct .ll-panel { max-height: calc(100% - 5.6rem - 110px - 1.6rem); z-index: 2 } }   /* phones: the text box (and its Back button) stops above the walking stick (audit 14 Dec 2026) */
 .ct-known { display: grid; gap: .7rem; padding-left: 1.2rem; max-width: 52rem }
 .ct-known li { line-height: 1.6 }
 .ct-srcs { display: grid; gap: .8rem; padding-left: 1.4rem; max-width: 56rem; font-size: .95rem; line-height: 1.55 }

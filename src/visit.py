@@ -52,6 +52,10 @@ STATUS = {
                               "Ar gau i newid y bont o 30 Tachwedd 2026; bwriedir ailagor erbyn y Pasg 2027. Gwiriwch Cadw am y dyddiad pendant"),
                       url="https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle", by=("Cadw", "Cadw"), checked=("3 December 2026", "3 Rhagfyr 2026")),
     # audit, 12 Dec 2026, item 1: mothballed by the council in 2024; talks on its future still under way in November 2026
+    # second audit, 14 Dec 2026: the Silver Mountain Experience at Llywernog has closed for now (operator's site; Visit Mid Wales listing)
+    "llywernog": dict(status=("The Silver Mountain Experience is temporarily closed. Check the operator’s website for reopening news",
+                              "Mae Profiad y Mynydd Arian ar gau dros dro. Gwiriwch wefan y gweithredwr am newyddion am ailagor"),
+                      url="https://www.silvermountainexperience.co.uk/", by=("The Silver Mountain Experience", "Profiad y Mynydd Arian"), checked=("14 December 2026", "14 Rhagfyr 2026")),
     "llancaiach-fawr": dict(status=("Closed to regular visitors. Please check for a confirmed reopening date before travelling",
                                     "Ar gau i ymwelwyr ar hyn o bryd. Gwiriwch a oes dyddiad ailagor wedi’i gadarnhau cyn teithio"),
                             url="https://www.llancaiachfawr.co.uk/", by=("Llancaiach Fawr", "Llancaiach Fawr"), checked=("12 December 2026", "12 Rhagfyr 2026")),
@@ -88,11 +92,15 @@ VISIT = {
     "dinasbran": V(("Denbighshire County Council, with Cadw", "Cyngor Sir Ddinbych, gyda Cadw"), "", "", "open",
                    note=("Park at East Street car park in Llangollen (long stay), walk over the Dee bridge and up Wharf Hill to the canal, and take the signed footpath up from the canal bridge: about 45 minutes of steep, exposed climbing, so allow about two hours there and back with time at the top. Wear good shoes.", "Parciwch ym maes parcio Stryd y Dwyrain yn Llangollen (arhosiad hir), cerddwch dros bont Dyfrdwy ac i fyny Wharf Hill at y gamlas, a chymerwch y llwybr ag arwyddion o bont y gamlas: tua 45 munud o ddringo serth ac agored, felly caniatewch tua dwy awr yno ac yn ôl gydag amser ar y copa. Gwisgwch esgidiau da.")),
     "cwmhir": V(("Abbey Cwmhir Hall and the village", "Neuadd Abaty Cwm-hir a’r pentref"), "", "", "open"),
-    "powis": V("nt", NT + "powis-castle-and-garden", "SY21 8RF", "ticket"),
+    "powis": V("nt", NT + "powis-castle-and-garden", "SY21 8RF", "ticket",
+               note=("The castle opens at 11 AM; the garden opens earlier. From 28 November 2026 to 3 January 2027 the castle is open 11 AM to 3:30 PM, last entry 3 PM, and closed on 25 and 26 December. Check the National Trust before travelling.",
+                     "Mae’r castell yn agor am 11 y bore; mae’r ardd yn agor yn gynt. O 28 Tachwedd 2026 hyd 3 Ionawr 2027 mae’r castell ar agor 11 y bore hyd 3:30 y prynhawn, mynediad olaf 3 y prynhawn, ac ar gau ar 25 a 26 Rhagfyr. Gwiriwch gyda’r Ymddiriedolaeth Genedlaethol cyn teithio.")),   # nationaltrust.org.uk, checked 14 Dec 2026 (second audit)
     "kidwelly": V("cadw", CADW + "kidwelly-castle", "SA17 5BQ", "ticket"),
     "llanymddyfri": V("town", "", "", "open", note=("The castle mound and the statue are beside the main car park.", "Mae tomen y castell a’r cerflun wrth ymyl y prif faes parcio.")),
     "cilmeri": V("town", "", "", "open", note=("The memorial is beside the A483 at Cilmeri, west of Builth Wells.", "Mae’r gofeb wrth ymyl yr A483 yng Nghilmeri, i’r gorllewin o Lanfair-ym-Muallt.")),
-    "cardigan": V(("Cardigan Castle (Cadwgan Building Preservation Trust)", "Castell Aberteifi (Ymddiriedolaeth Cadwgan)"), "https://www.cardigancastle.com", "SA43 1JA", "ticket"),
+    "cardigan": V(("Cardigan Castle (Cadwgan Building Preservation Trust)", "Castell Aberteifi (Ymddiriedolaeth Cadwgan)"), "https://www.cardigancastle.com", "SA43 1JA", "ticket",
+                  note=("The castle opens Wednesday to Saturday, 11 AM to 4 PM: start a 90-minute visit by 2:30. Check its website before travelling.",
+                        "Mae’r castell ar agor o ddydd Mercher i ddydd Sadwrn, 11 y bore hyd 4 y prynhawn: dechreuwch ymweliad 90 munud erbyn 2:30. Gwiriwch ei wefan cyn teithio.")),   # cardigancastle.com, checked 14 Dec 2026 (second audit)
 
     # ---------- saints, abbeys and holy places ----------
     "strataflorida": V("cadw", CADW + "strata-florida-abbey", "SY25 6ES", "free",
@@ -216,7 +224,9 @@ VISIT = {
                       # audit, 11 Dec 2026, item 2: the museum and Highgate are separate, and the museum shuts in winter
                       note=("The village, Lloyd George’s grave by the Dwyfor and the outside of Highgate, his boyhood home, are free to see all year. The Lloyd George Museum (paid) opens from April to October; Highgate is a separate building from the museum, so check with Gwynedd Council whether it is open.",
                             "Mae’r pentref, bedd Lloyd George ger afon Dwyfor a thu allan Highgate, cartref ei fachgendod, i’w gweld am ddim drwy’r flwyddyn. Mae Amgueddfa Lloyd George (tâl mynediad) ar agor o Ebrill i Hydref; mae Highgate yn adeilad ar wahân i’r amgueddfa, felly gwiriwch gyda Chyngor Gwynedd a yw ar agor.")),
-    "yrysgwrn": V(("the Eryri National Park Authority", "Awdurdod Parc Cenedlaethol Eryri"), "https://www.snowdonia.gov.wales/visiting/yr-ysgwrn", "", "ticket"),
+    "yrysgwrn": V(("the Eryri National Park Authority", "Awdurdod Parc Cenedlaethol Eryri"), "https://yrysgwrn.com/en/visit/opening-hours/", "", "partfree",
+                  note=("Closed to the public from 2 November for the winter; groups can ask about a visit. When open (10:30 AM to 4 PM, Tuesday to Sunday), the grounds and exhibition are free; book the farmhouse tour ahead.",
+                        "Ar gau i’r cyhoedd o 2 Tachwedd dros y gaeaf; gall grwpiau holi am ymweliad. Pan fydd ar agor (10:30 y bore hyd 4 y prynhawn, dydd Mawrth i ddydd Sul), mae’r tiroedd a’r arddangosfa am ddim; archebwch y daith o amgylch y ffermdy ymlaen llaw.")),   # yrysgwrn.com, checked 14 Dec 2026 (second audit)
     "wmc": V(("Wales Millennium Centre", "Canolfan Mileniwm Cymru"), "https://www.wmc.org.uk/en/what-we-do/our-building-and-people/our-building", "CF10 5AL", "free",
              note=("The building is open to walk into; shows are ticketed.", "Gallwch gerdded i mewn i’r adeilad; mae tocynnau i’r sioeau.")),
     "botanic": V(("the National Botanic Garden of Wales", "Gardd Fotaneg Genedlaethol Cymru"), "", "", "ticket"),
