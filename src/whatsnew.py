@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Three More Castles: Llangibby, Llys Gwenllian and Nantcribba", "Tri Chastell Arall: Tregrug, Llys Gwenllian a Nantcribba",
+     "Five-minute reads in English and Cymraeg: Llangibby Castle (Castell Tregrug) in Gwent, held for the king in the Civil War; Llys Gwenllian at Ystrad by Denbigh, named after Llywelyn ab Iorwerth’s daughter; and the castle mound of Nantcribba beside Offa’s Dyke near Forden.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell Tregrug yng Ngwent, a gadwyd dros y brenin yn y Rhyfel Cartref; Llys Gwenllian yn Ystrad ger Dinbych, a enwyd ar ôl merch Llywelyn ab Iorwerth; a thwmpath castell Nantcribba wrth Glawdd Offa ger Ffordun.",
+     "place-llangibby-castle.html"),
     ("2026-12-14", "Tintern Abbey Has Grown", "Abaty Tyndyrn Wedi Tyfu",
      "Tintern Abbey has grown to a ten-minute read: the first Cistercian abbey in Wales, founded on 9 May 1131, its great Gothic church raised from 1269 with Roger Bigod as patron, the monks’ granges along the Wye, the closing in 1536, and the painters and poets, Welsh and English, who came to the ruins.",
      "Mae Abaty Tyndyrn wedi tyfu’n ddarlleniad deng munud: yr abaty Sistersaidd cyntaf yng Nghymru, a sefydlwyd ar 9 Mai 1131, ei eglwys Gothig fawr a godwyd o 1269 gyda Roger Bigod yn noddwr, ysguboriau’r mynaich ar hyd afon Gwy, y cau yn 1536, a’r arlunwyr a’r beirdd, Cymreig a Seisnig, a ddaeth at yr adfeilion.",
@@ -2667,6 +2671,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-llangibby-castle.html": ['places/llangibby-castle', 'places/llys-gwenllian', 'places/nantcribba-castle'],
     "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
