@@ -8,6 +8,7 @@
 # with the others (and says so in the build log). An id that is not a long read stops the build.
 
 RELATED = {
+    "anglesey-lifeboats-nafsiporos": ["atlantic-sea-roads", "dolgarrog-1925", "aberfan"],
     "what-if-wales-kept-its-wealth": ["coal", "copperopolis", "slate-roofing-the-world"],
     # the Britons before and against Rome
     "druids": ["caradog", "learning", "celts"],
@@ -227,6 +228,7 @@ STORY_SUBJECTS = {
     "window-tax": ["buildings", "industry"],
     "tithe-war": ["faith", "modern"],
     "what-if-wales-kept-its-wealth": ["industry", "modern"],
+    "anglesey-lifeboats-nafsiporos": ["industry", "modern"],
     "when-did-wales-become-a-country": ["kings", "modern"],
     "sutton-hoo-british-king": ["britons", "kings"],
     "voice-for-peace": ["modern", "overseas"],

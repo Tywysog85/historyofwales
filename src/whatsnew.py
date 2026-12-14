@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "The Lifeboats of Anglesey and the Nafsiporos", "Badau Achub Môn a’r Nafsiporos",
+     "A new long read: on 2 December 1966 the lifeboats of Holyhead and Moelfre took fifteen men off the Greek ship Nafsiporos in a hurricane off the north coast of Anglesey, Dic Evans of Moelfre going out for the second time that day, and the Holyhead boat going back to stand by her all night. All nineteen lived.",
+     "Erthygl newydd: ar 2 Rhagfyr 1966 cymerodd badau achub Caergybi a Moelfre bymtheg dyn oddi ar y llong Roegaidd Nafsiporos mewn corwynt oddi ar arfordir gogleddol Môn, Dic Evans o Foelfre yn mynd allan am yr ail waith y diwrnod hwnnw, a bad Caergybi’n mynd yn ôl i sefyll gyda hi drwy’r nos. Bu fyw’r pedwar ar bymtheg i gyd.",
+     "story-anglesey-lifeboats-nafsiporos.html"),
     ("2026-12-14", "What If Wales Had Kept Its Wealth?", "Beth petai Cymru wedi cadw ei chyfoeth?",
      "A new long read: would Wales have been the richest country in the world if it had kept the wealth of its coal, iron, copper, tinplate and slate? The figures of 1913, where the money went, and Norway, the country of the same size that kept its oil.",
      "Erthygl newydd: ai Cymru fyddai gwlad gyfoethocaf y byd petai wedi cadw cyfoeth ei glo, ei haearn, ei chopr, ei thunplat a’i llechi? Ffigurau 1913, i ble’r aeth yr arian, a Norwy, y wlad o’r un maint a gadwodd ei holew.",
