@@ -9,11 +9,9 @@
    visitor's browser made (pid), and deletes itself twelve weeks after the week ends. No IP addresses, names or
    emails are stored. Nicknames on the list in src/quiz_hidden.json are never shown.
 
-   GET  /listen/<release>/<file>.m4a   the spoken long reads and pages (src/listen.js)
    /forum/…                            the forum, every message checked by Ifan before it shows (src/forum.js) */
 import { DurableObject } from "cloudflare:workers";
 import GEN from "./gen.json";
-import { listen } from "./listen.js";
 import { forum, Forum } from "./forum.js";
 
 export { Forum };
@@ -122,7 +120,6 @@ async function hashed(s) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
-    if (url.pathname.startsWith("/listen/")) return listen(req, url);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
     if (url.pathname.startsWith("/forum/")) return forum(req, env, url, { json, nickOk, rude, hashed });   // the forum (src/forum.js)
     const stub = (wk) => env.BOARD.get(env.BOARD.idFromName(wk));

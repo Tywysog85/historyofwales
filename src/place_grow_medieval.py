@@ -57,25 +57,6 @@ GROW["cilmeri"] = dict(en=[
     "Mae Cilmeri ryw 2 filltir i’r gorllewin o Lanfair-ym-Muallt. Nodwyd y fan lle dywedir i Lywelyn syrthio yn 1902 gan obelisg carreg, a ddisodlwyd yn 1956 gan floc o wenithfaen o Chwarel Trefor yn ei sir enedigol, Sir Gaernarfon.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
 ])
 
-GROW["tintern"] = dict(en=[
-    "## Daughters of Tintern",
-    "Tintern’s monks founded daughter houses of their own, at Kingswood in Gloucestershire by 1139 and at Tintern Parva in Ireland in 1201–3. The first Mass at the high altar of the new church was heard in 1288, and the great church was consecrated in 1301. The abbey closed on 8 September 1536, after four centuries of monastic life.[[cite:g04-cist-tintern,g04-cadw-tintern,g07-coflein-tintern,g07-cadw-tintern]]",
-    "## The wireworks",
-    "For about three centuries the Angidy stream powered works and forges that ruled the life of the village. The Abbey Wireworks, at work by 1566, was the first water-powered wire-drawing works in Britain; from 1568 the Society of Mineral and Battery Works built a string of works up the Angidy valley, the Old Furnace was in blast from 1669, and wire was made here until about 1900.[[cite:g09-cadw-lowerwireworks,g04-ggat-angidy,g09-wvg-wireworks]]",
-    "## The railway",
-    "The Wye Valley Railway reached Tintern in 1876, and a branch to the wireworks crossed the Wye on its own bridge, built in 1874–5. The old station is now a visitor centre, with restored railway carriages full of local history.[[cite:g09-wvg-wireworks,g09-monlife-station]]",
-    "## Wordsworth and the river",
-    "Visitors came in growing numbers after William Gilpin’s Observations on the River Wye of 1782. William Wordsworth first came in 1793 and returned in the summer of 1798, when he wrote his ‘Lines Composed a Few Miles above Tintern Abbey’, and Turner painted here too.[[cite:g07-cadw-tintern,g04-ggat-tintern,g09-ggat-wye013]]",
-], cy=[
-    "## Merched Tyndyrn",
-    "Sefydlodd mynaich Tyndyrn ferch-dai eu hunain, yn Kingswood yn Swydd Gaerloyw erbyn 1139 ac yn Nhyndyrn Parva yn Iwerddon yn 1201–3. Clywyd yr Offeren gyntaf wrth allor uchel yr eglwys newydd yn 1288, a chysegrwyd yr eglwys fawr yn 1301. Caeodd yr abaty ar 8 Medi 1536, wedi pedair canrif o fywyd mynachaidd.[[cite:g04-cist-tintern,g04-cadw-tintern,g07-coflein-tintern,g07-cadw-tintern]]",
-    "## Y gwaith gwifrau",
-    "Am ryw dair canrif bu nant Angidy’n gyrru gweithfeydd a gefeiliau a reolai fywyd y pentref. Gwaith Gwifrau’r Abaty, a oedd yn gweithio erbyn 1566, oedd y gwaith tynnu gwifrau cyntaf ym Mhrydain i’w yrru gan ddŵr; o 1568 cododd y Society of Mineral and Battery Works gyfres o weithfeydd i fyny cwm Angidy, roedd yr Hen Ffwrnais yn chwythu o 1669, a gwnaed gwifrau yma hyd tua 1900.[[cite:g09-cadw-lowerwireworks,g04-ggat-angidy,g09-wvg-wireworks]]",
-    "## Y rheilffordd",
-    "Cyrhaeddodd Rheilffordd Dyffryn Gwy Dyndyrn yn 1876, a chroesai cangen i’r gwaith gwifrau afon Gwy ar ei phont ei hun, a godwyd yn 1874–5. Mae’r hen orsaf yn ganolfan ymwelwyr bellach, gyda cherbydau rheilffordd wedi’u hadfer yn llawn hanes lleol.[[cite:g09-wvg-wireworks,g09-monlife-station]]",
-    "## Wordsworth a’r afon",
-    "Daeth ymwelwyr yn fwy niferus wedi Observations on the River Wye William Gilpin yn 1782. Daeth William Wordsworth gyntaf yn 1793 a dychwelyd yn haf 1798, pan ysgrifennodd ei ‘Lines Composed a Few Miles above Tintern Abbey’, a bu Turner yn paentio yma hefyd.[[cite:g07-cadw-tintern,g04-ggat-tintern,g09-ggat-wye013]]",
-])
 
 GROW["strataflorida"] = dict(en=[
     "## Abbot Seisyll and Gerald",

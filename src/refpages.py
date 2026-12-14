@@ -1002,7 +1002,7 @@ def search_items():
 # Each home card opens a page whose big title is the section's name, listing every page under that heading in the Menu.
 SECTION_PAGES = {   # Menu heading (English) -> (page, era colour, picture taken from this page)
     # "Topics" has no section page of its own now: its heading opens Browse by Topic, topics.html (Ifan, 28 Nov 2026)
-    "Stories and Legends": ("explore-stories.html", "saints", "legends.html"),
+    "Legends": ("explore-stories.html", "saints", "legends.html"),
     "Places and Maps": ("explore-places.html", "roman", "map.html"),
     "In 3D and Pictures": ("explore-3d.html", "glyndwr", "courts.html"),
     "Books and Sources": ("explore-books.html", "tudor", "library.html"),
@@ -1013,8 +1013,8 @@ SECTION_PAGES = {   # Menu heading (English) -> (page, era colour, picture taken
 SECTION_INTRO = {
     "Topics": ("The big subjects of Welsh history, each with a page of its own: the battles the Cymry fought, the castles they built and won, the laws of Hywel Dda, and the symbols, firsts and buildings that make Wales what it is.",
                "Pynciau mawr hanes Cymru, pob un â’i dudalen ei hun: y brwydrau a ymladdodd y Cymry, y cestyll a godwyd ac a enillwyd ganddynt, cyfreithiau Hywel Dda, a’r symbolau, y pethau cyntaf a’r adeiladau sy’n gwneud Cymru yr hyn ydyw."),
-    "Stories and Legends": ("The story of Wales told at length: long reads on the big questions, guides to the great themes, the legends of the land, and the old texts the Cymry kept, the Mabinogion and the Triads.",
-                            "Hanes Cymru wedi’i adrodd yn llawn: erthyglau ar y cwestiynau mawr, canllawiau i’r themâu mawr, chwedlau’r wlad, a’r hen destunau a gadwodd y Cymry, y Mabinogion a’r Trioedd."),
+    "Legends": ("The legends of the land, each with the history behind it, and the old stories the Cymry kept in the White Book and the Red Book, the Mabinogion.",
+                "Chwedlau’r wlad, pob un â’r hanes y tu ôl iddi, a’r hen storïau a gadwodd y Cymry yn y Llyfr Gwyn a’r Llyfr Coch, y Mabinogion."),
     "Places and Maps": ("Wales on the map: the old kingdoms, how the borders changed, what place names mean, a map of every scheduled monument, and historic towns, walking trails and ideas for days out.",
                         "Cymru ar y map: yr hen deyrnasoedd, sut y newidiodd y ffiniau, ystyr enwau lleoedd, map o bob heneb gofrestredig, a threfi hanesyddol, llwybrau cerdded a syniadau am ddiwrnodau allan."),
     "In 3D and Pictures": ("See the history as well as read it: walk the courts and castles of the princes in 3D, ride with Glyndŵr in 1400, and look through the photographs and videos.",
@@ -1027,7 +1027,7 @@ SECTION_INTRO = {
 # the search-result line for each section page (outside review, 25 Nov 2026: no more "every page on in 3d ...")
 SECTION_DESC = {
     "Topics": "Battles, castles, the laws of Hywel Dda, Welsh symbols, world firsts and old buildings: the big subjects of Welsh history, each with its own page.",
-    "Stories and Legends": "Long reads on the big questions of Welsh history, the legends of the land with the history behind them, the Mabinogion and the Triads.",
+    "Legends": "The legends of Wales with the history behind them, and the Mabinogion, the old stories the Cymry kept in the White Book and the Red Book.",
     "Places and Maps": "The old kingdoms on a map, how the borders of Wales changed, what place names mean, every scheduled monument, towns, trails and days out.",
     "In 3D and Pictures": "Walk the courts and castles of the Welsh princes rebuilt in 3D, ride with Owain Glyndŵr in 1400, and browse photographs and videos of Wales.",
     "Books and Sources": "The old books and manuscripts of Wales in full, the great works of Welsh literature, key documents, and the best books and websites to read next.",

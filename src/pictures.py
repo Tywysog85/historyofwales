@@ -400,6 +400,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Round Tower at Nantyglo - geograph.org.uk - 3363256.jpg": ("Rude Health", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "One of the two round towers built for Joseph Bailey at Nantyglo, about 1816", "Un o’r ddau dŵr crwn a godwyd i Joseph Bailey yn Nant-y-glo, tua 1816"),
+    "Dolgarrog Dam Disaster Boulders - geograph.org.uk - 1442049.jpg": ("Richard Hoare", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Boulders brought down by the flood of 1925 at Dolgarrog, with the slate plaque that tells the story", "Clogfeini a ddygwyd i lawr gan lif 1925 yn Nolgarrog, gyda’r plac llechen sy’n adrodd yr hanes"),
+    "Kenfig Pool - geograph.org.uk - 3141848.jpg": ("David Lewis", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Kenfig Pool among the dunes of Kenfig National Nature Reserve", "Pwll Cynffig ymhlith twyni Gwarchodfa Natur Genedlaethol Cynffig"),
     "Nansi Richards, Telynores Maldwyn, playing the triple harp at the Art Festival, Bangor (1503900).jpg": ("Geoff Charles", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "Nansi Richards, Telynores Maldwyn, playing the triple harp at the Art Festival in Bangor, 1965", "Nansi Richards, Telynores Maldwyn, yn canu’r delyn deires yng Ngŵyl Gelf Bangor, 1965"),
     "Bedford Monument, Hafod Estate, near Cwmystwyth - geograph.org.uk - 8395162.jpg": ("Joseph French", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The Bedford Monument at Hafod, the obelisk Thomas Johnes raised to his friend the Duke of Bedford above the Ystwyth valley", "Cofeb Bedford yn yr Hafod, yr obelisg a gododd Thomas Johnes i’w gyfaill Dug Bedford uwchben cwm Ystwyth"),
     "Bird's eye view of Nant Gwrtheyrn - geograph.org.uk - 6891513.jpg": ("Oliver Dixon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "A bird's eye view of Nant Gwrtheyrn, the old quarry village of Porth y Nant above the sea under Yr Eifl", "Golwg o’r awyr ar Nant Gwrtheyrn, hen bentref chwarel Porth y Nant uwchben y môr dan yr Eifl"),
@@ -496,6 +499,16 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis pages of 14 Dec 2026 (src/lr_ty_illtud.py, lr_ystafell_fach.py, lr_llangurig.py)
+    "Gwernvale Burial Chamber - geograph.org.uk - 3800488.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Gwernvale near Crickhowell, a chambered long cairn of the same family as Tŷ Illtud, further down the Usk",
+           "Gwernvale ger Crucywel, carnedd hir siambrog o’r un teulu â Thŷ Illtud, ymhellach i lawr afon Wysg"),
+    "St. David's Parish Church - Llanwrtyd - geograph.org.uk - 2346806.jpg": ("Mick Lobb", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St David’s old church, Llanwrtyd, above the Irfon, home of the Ystafell-fach cross-stone since 1903",
+           "Hen eglwys Dewi Sant, Llanwrtyd, uwchben yr Irfon, cartref carreg groes Ystafell-fach ers 1903"),
+    "Llangurig church - geograph.org.uk - 2609114.jpg": ("David Purchase", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Curig’s church at Llangurig above the River Wye",
+           "Eglwys Sant Curig yn Llangurig uwchben afon Gwy"),
     "WelshCarvedStoneBritishMuseum.JPG": ("Simon Speed", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The Llywel Stone in the British Museum, with its three carved figures",
            "Carreg Llywel yn yr Amgueddfa Brydeinig, gyda’i thri ffigur cerfiedig"),
@@ -1093,6 +1106,12 @@ for _k, _fig in _UNIP.FIGS.items():
     EXTRA[_fig[0]] = _fig[1:]
     PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
 
+import cantrefs as _CFP  # the cantrefi of Wales (src/cantrefs.py): one Commons picture per cantref page
+PAGE["cantrefi.html"] = "c:" + _CFP.FIGS["cantref-arfon"][0] + "@50% 50%" if "cantref-arfon" in _CFP.FIGS else "g:place-library"
+for _k, _fig in _CFP.FIGS.items():
+    EXTRA[_fig[0]] = _fig[1:]
+    PAGE["place-" + _k + ".html"] = "c:" + _fig[0] + "@50% 50%"
+
 import dams as _DAMP  # the dams and reservoirs of Wales: one picture per place page
 for _k, _fig in _DAMP.FIGS.items():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
@@ -1455,3 +1474,8 @@ EXTRA["W. Llewelyn Williams (5254833).jpg"] = ("Henry Alfred Chapman, 1912; Nati
     "W. Llewelyn Williams, photographed in 1912", "W. Llewelyn Williams, tynnwyd yn 1912")
 EXTRA["Drych_y_Prif_Oesoedd_1902_(page_1_crop).jpg"] = ("Theophilus Evans; Internet Archive", "Public domain", _PD,
     "Drych y Prif Oesoedd, in which Theophilus Evans traced the Cymry to Gomer son of Japheth", "Drych y Prif Oesoedd, lle olrheiniodd Theophilus Evans y Cymry i Gomer fab Jaffeth")
+
+# Sutton Hoo long read (src/lr_sutton_hoo.py, 14 December 2026)
+EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
+    "The gold shoulder clasps from the Sutton Hoo ship burial, set with garnets and millefiori glass, in the British Museum",
+    "Claspiau ysgwydd aur claddedigaeth long Sutton Hoo, wedi’u gosod â garnedau a gwydr millefiori, yn yr Amgueddfa Brydeinig")

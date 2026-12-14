@@ -18,10 +18,10 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [x] Llyn Clywedog (1967; tall concrete buttress dam; the 1966 bomb on the works), live 30 Nov: /en/places/clywedog
 - [x] Llyn Brenig (1976; the Bronze Age cairns dug before the flooding), live 30 Nov: /en/places/brenig
 - [x] Llyn Eigiau and the Dolgarrog dam disaster (2 Nov 1925; 16 dead), live 30 Nov: /en/places/eigiau
-- [ ] Llyn Trawsfynydd (1928 hydro lake; later the nuclear power station)
-- [ ] Ffestiniog pumped storage: Llyn Stwlan and Tanygrisiau (1963, the first big pumped storage in Britain)
-- [ ] Dinorwig power station, Marchlyn Mawr and Llyn Peris (1984, "Electric Mountain")
-- [ ] Nant-y-moch and the Rheidol hydro scheme (1964)
+- [x] Llyn Trawsfynydd (1928 hydro lake; later the nuclear power station), live 14 Dec: /en/places/trawsfynydd
+- [x] Ffestiniog pumped storage: Llyn Stwlan and Tanygrisiau (1963, the first big pumped storage in Britain), live 14 Dec: /en/places/ffestiniog-stwlan
+- [x] Dinorwig power station, Marchlyn Mawr and Llyn Peris (1984, "Electric Mountain"), live 14 Dec: /en/places/electric-mountain
+- [x] Nant-y-moch and the Rheidol hydro scheme (1964), live 14 Dec: /en/places/nant-y-moch
 - [ ] Cardiff Bay Barrage (1999)
 - [ ] Llys-y-frân (1971, Pembrokeshire)
 - [ ] Llandegfedd (1964, Monmouthshire)
