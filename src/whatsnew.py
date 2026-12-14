@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "The Round Towers of Nantyglo", "Tyrau Crwn Nant-y-glo",
+     "A new long read on the two iron-doored towers Joseph Bailey built at Nantyglo about 1816 in case his workers rose, and on the people of Nantyglo, from the strike of 1816 and the Scotch Cattle to the Chartist march of 1839.",
+     "Erthygl hir newydd am y ddau dŵr â drysau haearn a gododd Joseph Bailey yn Nant-y-glo tua 1816 rhag ofn i’w weithwyr godi, ac am bobl Nant-y-glo, o streic 1816 a’r Teirw Scotch hyd orymdaith y Siartwyr yn 1839.",
+     "story-nantyglo-round-towers.html"),
+    ("2026-12-14", "Dolgarrog, 1925: the Night the Dam Broke", "Dolgarrog, 1925: y Noson y Torrodd yr Argae",
+     "A new long read tells the night of 2 November 1925, when the Eigiau and Coedty dams broke above Dolgarrog in the Conwy valley: the sixteen people of the village by name, those who lived, the inquest, and the law that came from it.",
+     "Mae erthygl hir newydd yn adrodd hanes noson 2 Tachwedd 1925, pan dorrodd argaeau Eigiau a Choedty uwchben Dolgarrog yn nyffryn Conwy: un ar bymtheg o bobl y pentref wrth eu henwau, y rhai a fu fyw, y cwest, a’r gyfraith a ddaeth ohono.",
+     "story-dolgarrog-1925.html"),
+    ("2026-12-14", "Kenfig: the Town Under the Sand", "Cynffig: y Dref dan y Tywod",
+     "A new long read on Kenfig, the borough by the sea in Glamorgan that the Cymry and the lords fought over for two centuries, and that the sand dunes swallowed street by street until only the top of its castle keep was left.",
+     "Erthygl hir newydd am Gynffig, y fwrdeistref ar lan y môr ym Morgannwg y bu’r Cymry a’r arglwyddi’n ymladd drosti am ddwy ganrif, ac a lyncwyd stryd wrth stryd gan y twyni tywod nes nad oedd ond pen gorthwr ei chastell ar ôl.",
+     "story-kenfig-under-the-sand.html"),
+    ("2026-12-14", "In the Library: Wild Wales", "Yn y Llyfrgell: Wild Wales",
+     "George Borrow’s Wild Wales (1862) is now in the Library in full, in 23 parts: his walk through Wales in 1854, from Llangollen to Yr Wyddfa, Pumlumon and Chepstow, talking Cymraeg with everyone he met and seeking out the graves and homes of the poets.",
+     "Mae Wild Wales George Borrow (1862) bellach yn y Llyfrgell yn llawn, mewn 23 rhan: ei daith gerdded drwy Gymru yn 1854, o Langollen i’r Wyddfa, Pumlumon a Chas-gwent, yn siarad Cymraeg â phawb a gyfarfu ac yn chwilio am feddau a chartrefi’r beirdd.",
+     "library-borrow-wild-wales.html"),
     ("2026-12-14", "Lucy Thomas: Mother of the Steam Coal Trade", "Lucy Thomas: Mam Masnach Glo Ager",
      "Lucy Thomas’s page has grown: the Wild Meadow at Abercanaid, Robert Thomas’s level on the Four Foot seam in 1828, George Insole’s first cargo for London in 1830, the widow’s Graig pit and her answer to John Nixon, her family’s road to Lord Merthyr, and the iron fountain by St Tydfil’s churchyard.",
      "Mae tudalen Lucy Thomas wedi tyfu: Waun Wyllt yn Abercannaid, lefel Robert Thomas ar wythïen y Pedair Troedfedd yn 1828, llwyth cyntaf George Insole i Lundain yn 1830, pwll y weddw yn y Graig a’i hateb i John Nixon, llwybr ei theulu at Arglwydd Merthyr, a’r ffynnon haearn ger mynwent Tudful Sant.",
