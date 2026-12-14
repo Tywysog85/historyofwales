@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Efrog, Elidir, Gwrgant and Morydd: Kings of the Welsh Brut", "Efrog, Elidir, Gwrgant a Morydd: Brenhinoedd y Brut",
+     "Three new long reads in English and Cymraeg on the kings of the Brut: Efrog the Mighty who built York, Elidir the Compassionate who was three times king, and Gwrgant Grim-Beard and Morydd, kings of the sea; with Cunedda grown into a full read.",
+     "Tair erthygl hir newydd yn Saesneg a Chymraeg am frenhinoedd y Brut: Efrog Gadarn a adeiladodd Gaer Efrog, Elidir War a fu’n frenin deirgwaith, a Gwrgant Farfdrwch a Morydd, brenhinoedd y môr; gyda Chunedda wedi tyfu’n ddarlleniad llawn.",
+     "story-efrog.html"),
+    ("2026-12-14", "Seven Old Books of Wales Opened Up", "Saith Hen Lyfr Cymru wedi’u Hagor",
+     "Seven new long reads on books in the Library: the Book of Llandaff and its saints, the Life of Gruffudd ap Cynan, Cymru Fu’s stories of Eryri and Nant Gwrtheyrn, William Wynne’s History of Wales of 1697, the thirteen shires in verse, and R. W. Morgan on the Saxon wars and the Normans.",
+     "Saith erthygl hir newydd am lyfrau yn y Llyfrgell: Llyfr Llandaf a’i saint, Hanes Gruffudd ap Cynan, straeon Cymru Fu am Eryri a Nant Gwrtheyrn, Hanes Cymru William Wynne o 1697, y tair sir ar ddeg ar gân, ac R. W. Morgan ar ryfeloedd y Saeson a’r Normaniaid.",
+     "story-book-of-llandaff.html"),
     ("2026-12-12", "When Did Wales Become a Country?", "Pryd Daeth Cymru’n Wlad?",
      "A new long read: how the Cymry made Wales a country step by step, from the name Cymry in the seventh century and the border of Offa’s Dyke to Hywel Dda’s one law, Gruffudd ap Llywelyn king of all Wales, the Treaty of Montgomery in 1267, Owain Glyndŵr’s parliament and the Senedd.",
      "Erthygl newydd: sut y gwnaeth y Cymry Gymru’n wlad gam wrth gam, o’r enw Cymry yn y seithfed ganrif a ffin Clawdd Offa i un gyfraith Hywel Dda, Gruffudd ap Llywelyn yn frenin Cymru gyfan, Cytundeb Trefaldwyn yn 1267, senedd Owain Glyndŵr a’r Senedd.",
@@ -2643,6 +2651,8 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-efrog.html": ['long-reads/efrog', 'long-reads/elidir-the-compassionate', 'long-reads/gwrgant-and-morydd', 'people/cunedda'],
+    "story-book-of-llandaff.html": ['long-reads/book-of-llandaff', 'long-reads/history-of-gruffudd-ap-cynan', 'long-reads/cymru-fu-eryri-nant-gwrtheyrn', 'long-reads/wynne-history-of-wales', 'long-reads/thirteen-shires-in-verse', 'long-reads/morgan-saxon-wars', 'long-reads/morgan-norman-era'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
     "2026-12-08|place-dolforwyn.html": ['3d/dolforwyn', '3d/cwmhir', 'places/dolforwyn'],
