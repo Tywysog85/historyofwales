@@ -17,13 +17,13 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 - [~] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth) (skipped 30 Nov: no Dictionary article of their own)
 - [~] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
 - [~] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
-- [ ] Thomas Jones CH (1870–1955): civil servant, founder of Coleg Harlech
+- [x] Thomas Jones CH (1870–1955): civil servant, founder of Coleg Harlech (/en/people/thomas-jones-ch, 14 Dec)
 - [~] Arthur Horner (1894–1968): miners' leader (no Dictionary article of his own, 9 Dec)
 - [ ] G. J. Williams (1892–1963): scholar
-- [ ] Sir Thomas Parry (1904–1985): scholar
-- [ ] R. T. Jenkins (1881–1969): historian, editor of the Dictionary
-- [ ] Sir Percy Thomas (1883–1969): architect
-- [ ] Islwyn Ffowc Elis (1924–2004): novelist
+- [x] Sir Thomas Parry (1904–1985): scholar (/en/people/thomas-parry, 14 Dec)
+- [x] R. T. Jenkins (1881–1969): historian, editor of the Dictionary (/en/people/r-t-jenkins, 14 Dec)
+- [x] Sir Percy Thomas (1883–1969): architect (/en/people/percy-thomas, 14 Dec)
+- [~] Islwyn Ffowc Elis (1924–2004): novelist (no Dictionary article found, 14 Dec)
 - [ ] Cledwyn Hughes (1916–2001): Secretary of State for Wales
 - [ ] Carwyn James (1929–1983): rugby coach, 1971 Lions
 - [ ] Nansi Richards (1888–1979): harpist
