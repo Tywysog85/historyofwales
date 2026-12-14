@@ -27,7 +27,7 @@ INTRO = """# History of Wales (Hanes Cymru)
 MAIN = ["index.html", "ages.html", "timeline.html", "people.html", "kings.html", "places.html", "stories.html",
         "battles.html", "saints.html", "castles.html", "legends.html", "mabinogion.html", "laws.html", "literature.html",
         "books.html", "library.html", "texts.html", "towns.html", "visit.html", "trails.html", "topics.html",
-        "royal-palaces.html", "churches.html", "museums.html", "universities.html", "teachers.html", "about.html"]
+        "royal-palaces.html", "churches.html", "museums.html", "universities.html", "cantrefi.html", "teachers.html", "about.html"]
 
 # llms-full.txt sections, by the start of the old page name; anything else goes under "Other pages"
 GROUPS = [("era-", "The ages of Wales"), ("story-", "Long reads"), ("person-", "People"), ("kings", "Kings and princes"),
