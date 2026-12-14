@@ -17,7 +17,6 @@ import re
 import data as D
 import town_long as TL
 import town_wiki as TWW
-import listen as LSN
 import namemeaning as NM
 from treiglo import yn_lle
 
@@ -184,10 +183,7 @@ def town_page(r, i, rows):
     _figs.update(TL.FIGS)   # a town's own picture boxes (src/town_brynamman.py)
     body = g["prose_bi"](rec["en"], rec["cy"], cls="story", figs=_figs) if rec.get("rich") or any(a.startswith("!! ") for a in rec["en"]) else g["paras"](rec["en"], rec["cy"])
     chips = g["RP"].link_chips(r["see"], g["HAVE"]) if r["see"] else ""
-    # read aloud: the name and its meaning, then the page's words (nothing until it is recorded, src/listen.py)
-    mean_en, mean_cy = f'{r["cy"]}: {r["mEn"]}', f'{r["cy"]}: {r["mCy"]}'
-    listen = LSN.page_player("town", tid.removeprefix("town-"), h_en, h_cy, r["hEn"], r["hCy"], [mean_en] + list(rec["en"]), [mean_cy] + list(rec["cy"]), g["e"])
-    main = top + section(listen + meta + name_box + body + chips + _map(r), top=True)
+    main = top + section(meta + name_box + body + chips + _map(r), top=True)
     # Ifan's own 3D reconstructions near the town (src/recon3d.py), e.g. Caerphilly Castle on the Caerphilly page
     in3d = g["R3D"].near_cards(r["lat"], r["lon"], g["PLACE"], bi, g["e"])
     if in3d:

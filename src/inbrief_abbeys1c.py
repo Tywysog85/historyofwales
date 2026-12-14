@@ -1,0 +1,13 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, abbeys batch 1c (Strata Florida, Cwmhir), pages already ten-minute reads (14 Dec 2026)."""
+
+BRIEF = {
+    "place-strataflorida.html": dict(
+        en="Strata Florida Abbey, Abaty Ystrad Fflur, near Pontrhydfendigaid in Ceredigion, was founded in 1164 with monks from Whitland and soon taken under the care of the Lord Rhys, whose charter of 1184 confirmed its lands. It became the abbey of the princes of Deheubarth, where his sons and grandsons were buried, and the house where Brut y Tywysogion was kept. In 1238 Llywelyn the Great summoned the princes of Wales here to swear fealty to his son Dafydd, and Dafydd ap Gwilym is buried here.",
+        cy="Sefydlwyd Abaty Ystrad Fflur, ger Pontrhydfendigaid yng Ngheredigion, yn 1164 gyda mynaich o Hendy-gwyn, a chyn hir daeth dan ofal yr Arglwydd Rhys, a gadarnhaodd ei diroedd mewn siarter yn 1184. Daeth yn abaty tywysogion Deheubarth, lle claddwyd ei feibion a’i wyrion, ac yn dŷ lle cedwid Brut y Tywysogion. Yn 1238 galwodd Llywelyn Fawr dywysogion Cymru yma i dyngu llw i’w fab Dafydd, ac yma y claddwyd Dafydd ap Gwilym.",
+        about=dict(jobTitle=None, events=[("Strata Florida Abbey founded", "1164", "Strata Florida, Pontrhydfendigaid"), ("The princes swear fealty to Dafydd ap Llywelyn", "1238-10", "Strata Florida")], alternateName=["Abaty Ystrad Fflur"], homeLocation=None)),
+    "place-cwmhir.html": dict(
+        en="Cwmhir Abbey, Abaty Cwm-hir, in the hills of Maelienydd near Llandrindod, was first settled from Whitland in 1143 and founded again on 1 August 1176 under Cadwallon ap Madog, built for sixty monks. Early in the thirteenth century a great church was begun that would have been the largest in Wales, and its nave of fourteen bays was built. After Llywelyn ap Gruffudd, Prince of Wales, was killed near the Irfon on 11 December 1282, the monks buried his body here. The abbey closed in 1536.",
+        cy="Sefydlwyd cymuned gyntaf Abaty Cwm-hir, ym mryniau Maelienydd ger Llandrindod, o Hendy-gwyn yn 1143, ac fe’i sefydlwyd eto ar 1 Awst 1176 dan Gadwallon ap Madog, ar gyfer trigain o fynaich. Yn gynnar yn y drydedd ganrif ar ddeg dechreuwyd eglwys fawr a fyddai wedi bod yr eglwys fwyaf yng Nghymru, a chodwyd ei chorff o bedwar bae ar ddeg. Wedi lladd Llywelyn ap Gruffudd, Tywysog Cymru, ger yr Irfon ar 11 Rhagfyr 1282, claddodd y mynaich ei gorff yma. Caeodd yr abaty yn 1536.",
+        about=dict(jobTitle=None, events=[("Cwmhir Abbey refounded", "1176-08-01", "Abbey Cwmhir"), ("Burial of Llywelyn ap Gruffudd", "1282-12", "Abbey Cwmhir"), ("Cwmhir Abbey closed", "1536", "Abbey Cwmhir")], alternateName=["Abaty Cwm-hir"], homeLocation=None)),
+}

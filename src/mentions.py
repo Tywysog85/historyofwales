@@ -22,11 +22,14 @@ SKIP_ONE_WORD = {"Britain", "Wales", "England", "Ireland", "Scotland", "London",
 COMMON = {"Jones", "Davies", "Davis", "Williams", "Thomas", "Evans", "Roberts", "Hughes", "Lewis", "Morgan", "Griffiths", "Griffith",
           "Edwards", "Owen", "Owens", "Lloyd", "Price", "Rees", "Rhys", "Jenkins", "Powell", "Phillips", "James", "Richards", "Parry",
           "Pugh", "Bowen", "Vaughan", "Howells", "Howell", "Watkins", "Harries", "Harris", "Morris", "Jenkin", "Prichard", "Pritchard",
-          "Humphreys", "Ellis", "Llewelyn", "Llewellyn", "Matthews", "Rowlands", "Hopkins", "Walters", "Gwyn", "Wynn", "Wynne"}
+          "Humphreys", "Ellis", "Llewelyn", "Llewellyn", "Matthews", "Rowlands", "Hopkins", "Walters", "Gwyn", "Wynn", "Wynne",
+          "Hanbury"}  # the Pontypool ironmasters: John Hanbury (1664–1734) is not the shareholder of 1793
 # A "bridge end" or a "new town" is found all over Wales: link these towns only when the story is plainly about them
 # (Erwood's own bridge end is not the Glamorgan town, outside review 7 December 2026, item 2).
 GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|Porthcawl|Maesteg|Laleston|Merthyr Mawr|Tondu",
-           "town-newtown.html": r"Montgomery|Trefaldwyn|Robert Owen|Llanllwchaiarn|Severn valley|Dyffryn Hafren|Drenewydd|Pryce Jones"}
+           "town-newtown.html": r"Montgomery|Trefaldwyn|Robert Owen|Llanllwchaiarn|Severn valley|Dyffryn Hafren|Drenewydd|Pryce Jones",
+           # Castell Coch above Ystradfellte (Fforest Fawr) is not Burges's castle at Tongwynlais (fact-check n14-02)
+           "place-castell-coch.html": r"Tongwynlais|Burges|Bute|Taff's Well|Taff’s Well|Ffynnon Taf"}
 _ART = [""]
 # A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
 # harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
