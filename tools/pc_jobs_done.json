@@ -1,9 +1,9 @@
 {
-    "id":  "monuments-n1-photos-1",
-    "branch":  "claude/project-thread-v61mpt",
-    "finished":  "2026-12-14T02:45:03",
+    "id":  "photos-dwb-day11-14dec",
+    "branch":  "claude/project-thread-3rpeen",
+    "finished":  "2026-12-14T10:49:15",
     "results":  {
-                    "photos":  "ok, failed. failed 0"
+                    "photos":  "ok, pushed. failed 0"
                 },
     "log":  "_work\\jobs\\jobs.log on the PC"
 }
