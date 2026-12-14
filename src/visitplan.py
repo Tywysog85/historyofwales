@@ -205,6 +205,10 @@ HOURS = {
     "plasmawr": ((570, 990, 1020), (600, 0, 0)),      # (opens, 0, 0) = closed in that season
     "national-museum-cardiff": ((600, 960, 1020), (600, 900, 945)),
     "chirk": ((600, 960, 1020), (600, 900, 960)),
+    # audit, 14 Dec 2026: Castell Henllys 10 AM to 3 PM in winter, last admission 2 PM (pembrokeshirecoast.wales); Valle Crucis
+    # 10 AM to 4 PM all year, last admission 3:30 (Cadw)
+    "castellhenllys": ((600, 930, 960), (600, 840, 900)),
+    "vallecrucis": ((600, 930, 960), (600, 930, 960)),
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
 # Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
@@ -212,8 +216,19 @@ _DAY = ((600, 930, 960), (600, 930, 960))
 DAYLIGHT = {"deganwy", "eigiau"}
 
 
+# Weekdays a place is shut from November to March (0 = Sunday, as JavaScript's getDay): visitplan.js warns when today is
+# one of them (audit, 14 Dec 2026; Cadw and pembrokeshirecoast.wales, checked that day). The stop's note in visit.py says it too.
+WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 3, 4]}
+
+
 def hours(pid, who, entry):
-    """(summer, winter) opening hours as (opens, last entry, closes), or None when the place has no set hours."""
+    """(summer, winter) opening hours as (opens, last entry, closes), plus the winter closed weekdays where there are any,
+    or None when the place has no set hours."""
+    h = _hours(pid, who, entry)
+    return h + (WINTER_SHUT[pid],) if h and pid in WINTER_SHUT else h
+
+
+def _hours(pid, who, entry):
     if pid in HOURS:
         return HOURS[pid]
     if pid in DAYLIGHT:
@@ -286,17 +301,17 @@ AREAS = [
      "Harlech and Castell y Bere, the abbey of Cymer, and the old farmhouses and tombs of Ardudwy.",
      "Harlech a Chastell y Bere, abaty Cymer, a hen ffermdai a beddrodau Ardudwy.", "ybere", "cymer ybere harlech dyffryn-ardudwy-chambered-tomb"),
     ("maldwyn", "Montgomeryshire", "Maldwyn", ("Welshpool", "Y Trallwng", 52.660, -3.147),
-     "Powis Castle, Dolforwyn of Llywelyn ap Gruffudd, Mathrafal of the kings of Powys and the shrine of Melangell.",
-     "Castell Powis, Dolforwyn Llywelyn ap Gruffudd, Mathrafal brenhinoedd Powys a chysegrfa Melangell.", "powis", "powis c-montgomery-castle dolforwyn pennantmelangell"),
+     "Powis Castle, Montgomery Castle, Dolforwyn of Llywelyn ap Gruffudd and the shrine of Melangell.",
+     "Castell Powis, Castell Trefaldwyn, Dolforwyn Llywelyn ap Gruffudd a chysegrfa Melangell.", "powis", "powis c-montgomery-castle dolforwyn pennantmelangell"),
     ("ceredigion", "Aberystwyth and Ceredigion", "Aberystwyth a Cheredigion", ("Aberystwyth", "Aberystwyth", 52.415, -4.083),
      "The National Library, Llanbadarn Fawr, Strata Florida of the princes and poets, and Llangeitho of the Revival.",
      "Y Llyfrgell Genedlaethol, Llanbadarn Fawr, Ystrad Fflur y tywysogion a’r beirdd, a Llangeitho’r Diwygiad.", "strataflorida", "library llanbadarn strataflorida llangeitho"),
     ("teifi", "Cardigan and the Teifi", "Aberteifi a Dyffryn Teifi", ("Cardigan", "Aberteifi", 52.083, -4.660),
-     "Where the earliest recorded eisteddfod was held in 1176, with Cilgerran, St Dogmaels, Nevern and the Iron Age village of Castell Henllys.",
-     "Lle cynhaliwyd yr eisteddfod gyntaf y mae cofnod ohoni, yn 1176, gyda Chilgerran, Llandudoch, Nanhyfer a phentref Oes yr Haearn Castell Henllys.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey castellhenllys pentreifan"),
+     "Where the earliest recorded eisteddfod was held in 1176, with Cilgerran, St Dogmaels, the Iron Age village of Castell Henllys and the great tomb of Pentre Ifan.",
+     "Lle cynhaliwyd yr eisteddfod gyntaf y mae cofnod ohoni, yn 1176, gyda Chilgerran, Llandudoch, pentref Oes yr Haearn Castell Henllys a beddrod mawr Pentre Ifan.", "cardigan", "cardigan c-castell-cilgerran st-dogmaels-abbey castellhenllys pentreifan"),
     ("stdavids", "St Davids and north Pembrokeshire", "Tyddewi a gogledd Sir Benfro", ("St Davids", "Tyddewi", 51.882, -5.266),
-     "The city of Dewi Sant, St Non’s chapel, Pentre Ifan and the coast where the last invasion of Britain landed.",
-     "Dinas Dewi Sant, capel Non, Pentre Ifan a’r arfordir lle glaniodd y goresgyniad olaf ar Brydain.", "stdavids", "stdavids stnons carregsamson fishguard"),
+     "The city of Dewi Sant, St Non’s chapel, Carreg Samson and the coast where the last invasion of Britain landed.",
+     "Dinas Dewi Sant, capel Non, Carreg Samson a’r arfordir lle glaniodd y goresgyniad olaf ar Brydain.", "stdavids", "stdavids stnons carregsamson fishguard"),
     ("penfro", "Pembroke and the south", "Penfro a’r de", ("Pembroke", "Penfro", 51.674, -4.915),
      "Pembroke, where Henry Tudor was born, the Carew Cross of King Maredudd, Manorbier and the bishops’ palace at Lamphey.",
      "Penfro, lle ganwyd Harri Tudur, Croes Caeriw y Brenin Maredudd, Maenorbŷr a llys yr esgobion yn Llandyfái.", "penfro", "penfro c-lamphey-bishops-palace carewcross x-carew x-manorbier"),
@@ -307,17 +322,17 @@ AREAS = [
      "The Roman fort of Y Gaer, Tretower Court, Llanthony Priory and Trefeca of Howell Harris.",
      "Caer Rufeinig Y Gaer, Llys Tretŵr, Priordy Llanddewi Nant Hodni a Threfeca Howell Harris.", "tretower", "ygaer tretower llanthony trefeca"),
     ("gower", "Swansea and Gower", "Abertawe a Gŵyr", ("Swansea", "Abertawe", 51.620, -3.944),
-     "Paviland, Maen Ceti and Parc le Breos, the castles of Gower and the copperworks that made Swansea ‘Copperopolis’.",
-     "Paviland, Maen Ceti a Pharc le Breos, cestyll Gŵyr a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle waterfront-museum"),
+     "Maen Ceti and Parc le Breos, Weobley Castle and the copperworks that made Swansea ‘Copperopolis’.",
+     "Maen Ceti a Pharc le Breos, Castell Weble a’r gweithfeydd copr a wnaeth Abertawe’n ‘Copperopolis’.", "maenceti", "hafod parclebreos maenceti c-weobley-castle waterfront-museum"),
     ("cardiff", "Cardiff and the Vale", "Caerdydd a’r Fro", ("Cardiff", "Caerdydd", 51.481, -3.179),
-     "The capital’s castle and museums, St Fagans, Llandaf, Tinkinswood and the old schools of Llanilltud Fawr.",
-     "Castell ac amgueddfeydd y brifddinas, Sain Ffagan, Llandaf, Tinkinswood a hen ysgolion Llanilltud Fawr.", "stfagans", "x-cardiffcastle llandaf stfagans"),
+     "Cardiff Castle, Llandaff Cathedral and St Fagans, with Tinkinswood among the historic places nearby.",
+     "Castell Caerdydd, Eglwys Gadeiriol Llandaf a Sain Ffagan, gyda Tinkinswood ymhlith y lleoedd hanesyddol gerllaw.", "stfagans", "x-cardiffcastle llandaf stfagans"),
     ("valleys", "The Valleys", "Y Cymoedd", ("Merthyr Tydfil", "Merthyr Tudful", 51.746, -3.378),
      "The iron and coal that made the modern world: Blaenavon Ironworks, Big Pit, Aberfan and Merthyr Tydfil.",
      "Yr haearn a’r glo a wnaeth y byd modern: Gwaith Haearn Blaenafon, y Pwll Mawr, Aberfan a Merthyr Tudful.", "bigpit", "merthyr aberfan bigpit blaenavon"),
     ("gwent", "Monmouth and the Wye", "Trefynwy a Gwy", ("Monmouth", "Trefynwy", 51.811, -2.716),
-     "Raglan, Tintern, the Three Castles, Chepstow, and Roman Caerwent and Caerleon.",
-     "Rhaglan, Tyndyrn, y Tri Chastell, Cas-gwent, a Chaer-went a Chaerllion Rhufeinig.", "rhaglan", "rhaglan tintern c-white-castle c-skenfrith-castle"),
+     "Skenfrith Castle, White Castle, Raglan Castle and Tintern Abbey, with Grosmont, Chepstow and Roman Caerwent nearby.",
+     "Castell Ynysgynwraidd, y Castell Gwyn, Castell Rhaglan ac Abaty Tyndyrn, gyda’r Grysmwnt, Cas-gwent a Chaer-went Rufeinig gerllaw.", "rhaglan", "rhaglan tintern c-white-castle c-skenfrith-castle"),
 ]
 
 
@@ -632,6 +647,9 @@ def timeline(sites, route, start, t0=600, length="day"):
     return rows, road, mi
 
 
+LATE_DAYS = []   # ready-made days still past a winter closing (printed by the build, so the next run sees them)
+
+
 def day_late(S, rt, start):
     """Minutes a ready-made day runs past closing or last entry, in winter (CLOSES and HOURS; audit, 12 Dec 2026, item 5)."""
     n = 0
@@ -642,7 +660,10 @@ def day_late(S, rt, start):
         if s["id"] in CLOSES:
             n += max(0, r[3] - CLOSES[s["id"]])
         if s["h"] and s["h"][1][2]:
-            n += max(0, r[2] - s["h"][1][1]) + max(0, r[3] - s["h"][1][2])
+            # arriving after last entry at a place with a door (Valle Crucis) is worse than a late look at open land in the dusk
+            # (the aqueduct): weigh it five times, so the day reaches the staffed and gated places in time (audit, 14 Dec 2026)
+            w = 1 if s["h"][1][0] == 0 else 5
+            n += w * max(0, r[2] - s["h"][1][1]) + max(0, r[3] - s["h"][1][2])
     return n
 
 
@@ -825,11 +846,11 @@ def stop_li(s, n, ta, tl):
 
 # ---------- the pages ----------
 NOTE_EN = ("I estimate drive times from the distance, assuming travel in an ordinary car on Welsh roads. Allow more time in summer and on mountain roads. "
-           "The planner keeps to each place’s usual opening hours and last entry (winter hours from November to February). "
-           "Check the official page of each place before you travel: times change, and some sites close in winter or on certain days.")
-NOTE_CY = ("Ein hamcangyfrif ni o’r pellter yw’r amseroedd gyrru, ar gyfer car cyffredin ar ffyrdd Cymru: caniatewch fwy yn yr haf ac ar ffyrdd mynydd. "
-           "Mae’r cynllunydd yn cadw at oriau agor arferol pob lle a’r mynediad olaf (oriau’r gaeaf o fis Tachwedd hyd fis Chwefror). "
-           "Edrychwch ar dudalen swyddogol pob lle cyn teithio: mae amseroedd yn newid, ac mae rhai safleoedd yn cau yn y gaeaf neu ar ddyddiau penodol.")
+           "I use each place’s published opening times and last entry to plan the day (winter hours from November to February). "
+           "Some places close on particular weekdays or keep different hours by season, so check the official opening times for your chosen date before travelling.")
+NOTE_CY = ("Rwy’n amcangyfrif yr amseroedd gyrru ar sail y pellter, gan dybio eich bod yn teithio mewn car cyffredin ar ffyrdd Cymru. Caniatewch fwy o amser yn yr haf ac ar ffyrdd mynydd. "
+           "Rwy’n defnyddio amseroedd agor cyhoeddedig pob lle a’r mynediad olaf i gynllunio’r diwrnod (oriau’r gaeaf o fis Tachwedd hyd fis Chwefror). "
+           "Mae rhai lleoedd ar gau ar ddiwrnodau penodol o’r wythnos neu’n cadw oriau gwahanol yn ôl y tymor, felly gwiriwch yr amseroedd agor swyddogol ar gyfer dyddiad eich ymweliad cyn teithio.")
 
 
 def _area_pic(a):
@@ -844,7 +865,7 @@ def area_cards(skip=None):
         if a[0] == skip:
             continue
         n = len(a[7].split())
-        out += (f'<a class="chap vp-area" href="visit-{a[0]}.html" data-ll="{a[3][2]},{a[3][3]}">{ban_pic(_area_pic(a))}<span class="span">{bi(f"From {a[3][0]} · {n} stops", f"O {a[3][1]} · {n} arhosfan")}</span>'
+        out += (f'<a class="chap vp-area" href="visit-{a[0]}.html" data-ll="{a[3][2]},{a[3][3]}">{ban_pic(_area_pic(a))}<span class="span">{bi(f"From {a[3][0]} · {n} stops", "O" + o_lle(a[3][1])[1:] + f" · {n} arhosfan")}</span>'
                 f'<h3>{bi(a[1], a[2])}</h3><p>{bi(a[4], a[5])}</p></a>')
     return f'<div class="chapters vp-areas">{out}</div>'
 
@@ -910,6 +931,8 @@ def pages():
                     raise SystemExit(f"visitplan: area {aid} names a stop that does not exist: {x}")
             route = plan(S, start, "day", pins=[ix[x] for x in pk.split()], fill=False)
             route = in_time(S, route, start)
+            if day_late(S, route, start):
+                LATE_DAYS.append(f"{aid}: " + ", ".join(S[j]["id"] for j in route))
             day, pts = day_html(winter_cut(S, route, start), route, start, (st[0], st[1]), 600, "day", T)
             ids = ",".join(S[j]["id"] for j in route)
             from_q = st[0].replace(" ", "+")

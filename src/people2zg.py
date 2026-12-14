@@ -6,7 +6,7 @@
 from people2a import P
 
 PEOPLE = [
- P("thomas-jones-ch", "industrial", "1870–1955", "Thomas Jones CH", "Thomas Jones CH", "Cabinet secretary, founder of Coleg Harlech", "Ysgrifennydd y Cabinet, sylfaenydd Coleg Harlech", "", "learning",
+ P("thomas-jones-ch", "industrial", "1870–1955", "Thomas Jones CH", "Thomas Jones CH", "Deputy Cabinet Secretary, Coleg Harlech founder", "Dirprwy Ysgrifennydd y Cabinet", "", "learning",
    "The shopkeeper’s son from Rhymney who began as a clerk in the ironworks at fourteen, rose to be Deputy Secretary to the Cabinet under Lloyd George and Baldwin, and gave Wales The Welsh Outlook, the Gregynog Press and Coleg Harlech, the college of the second chance.",
    "Mab y siopwr o Rymni a ddechreuodd yn glerc yn y gwaith haearn yn bedair ar ddeg oed, a gododd i fod yn Ddirprwy Ysgrifennydd y Cabinet dan Lloyd George a Baldwin, ac a roddodd i Gymru’r Welsh Outlook, Gwasg Gregynog a Choleg Harlech, coleg yr ail gyfle.",
    ["Thomas Jones was born at Rhymney in 1870 and worked as a clerk at the Rhymney ironworks from fourteen. He studied at Aberystwyth and Glasgow, lectured at Glasgow and Belfast, and in 1910 came home as secretary of the Welsh campaign against tuberculosis.",

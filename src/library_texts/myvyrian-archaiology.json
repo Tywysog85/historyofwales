@@ -4488,6 +4488,7 @@
   },
   {
    "id": "brut-1",
+   "titleEn": "Brut Gruffudd ab Arthur I: Brutus and the Britons",
    "en": "Brut Gruffudd ab Arthur I: Brutus and the coming of the Britons to the Island",
    "cy": "Brut Gruffudd ab Arthur I: Brutus a dyfodiad y Brythoniaid i’r Ynys",
    "about": "story-brutus.html",
@@ -4548,6 +4549,7 @@
   },
   {
    "id": "brut-2",
+   "titleEn": "Brut Gruffudd ab Arthur II: the Kings of Britain",
    "en": "Brut Gruffudd ab Arthur II: the kings of Britain, from Locrinus to Beli, Brân and Lludd",
    "cy": "Brut Gruffudd ab Arthur II: brenhinoedd Prydain, o Locrinus hyd Feli, Brân a Lludd",
    "welsh": [
@@ -4810,6 +4812,7 @@
   },
   {
    "id": "brut-6",
+   "titleEn": "Brut Gruffudd ab Arthur VI: Arthur, the Welsh Text",
    "en": "Brut Gruffudd ab Arthur VI: Arthur",
    "cy": "Brut Gruffudd ab Arthur VI: Arthur",
    "about": "person-arthur.html",

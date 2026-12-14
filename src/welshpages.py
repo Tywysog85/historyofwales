@@ -110,7 +110,7 @@ CY_HEAD = ('<base href="../">\n<script>(function(){var P=location.pathname,S=loc
            'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
            'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||a.hasAttribute("hreflang"))return;var h=a.getAttribute("href")||"";'
            'if(h.charAt(0)==="#"){a.setAttribute("href",P+S+h);return}'
-           'var u=a.href.split("#"),N=function(x){return x.split("#")[0].replace(/\\/index\\.html(?=$|\\?)/,"/")};'
+           'var u;try{u=new URL(h,document.baseURI).href.split("#")}catch(x){return}var N=function(x){return x.split("#")[0].replace(/\\/index\\.html(?=$|\\?)/,"/")};'
            'if(u.length>1&&N(u[0])===N(location.href)){a.setAttribute("href",P+S+"#"+u.slice(1).join("#"));return}'
            'if(/^[^:\\/?#]+\\.html([?#].*)?$/.test(h))a.setAttribute("href","cy/"+h.replace(/^index\\.html/,""))},true)})()</script>\n')
 

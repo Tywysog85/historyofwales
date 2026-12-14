@@ -285,8 +285,8 @@ CARD_JOBS = {}
 # The share pictures live in their own free Cloudflare Pages project, historyofwales-cards, not in the site itself: with
 # about 6,400 of them the site passed Cloudflare's 20,000-files-per-upload limit and the 1 PM publish of 30 Nov 2026 failed.
 # The build writes them to _cards/ (next to _site/), the PC uploads that folder too (tools/pc_publish.ps1), and every page's
-# og:image / twitter:image points here. The two "On this day" squares stay in the site (cards/today-*.jpg), since the
-# page offers them as a download, which only works from the site's own address.
+# og:image / twitter:image points here. The two "On this day" squares stay in the site (share/today-*.jpg, not cards/: the /cards/* redirect
+# to the cards site broke them, audit 14 Dec 2026), since the page offers them as a download, which only works from the site's own address.
 CARDS_URL = (os.environ.get("CARDS_URL", "").strip() or "https://historyofwales-cards.pages.dev").rstrip("/") + "/"
 CARDS_OUT = os.path.join(ROOT, "_cards")
 FILE_WARN, FILE_STOP = 17_000, 19_500   # Cloudflare Pages takes at most 20,000 files in one upload (free plan)
@@ -4712,6 +4712,17 @@ def _today_text(day, r, lang):
     return f"{'I ddod yn hanes Cymru' if ahead else 'Ar y dydd hwn yn hanes Cymru'}, {dnum} {mon}{y}: {title}.\n\n{line}\n\nDarllenwch fwy: {url}\n\n#HanesCymru #ArYDyddHwn #Cymru #WelshHistory"
 
 
+_SVG_IMG = re.compile(r'<svg\b[^>]*\brole="img"[^>]*>.*?</svg>', re.S)
+
+
+def svg_group_role(page):
+    """A map drawn as an SVG with links inside it says role="group", so screen readers reach each numbered pin; role="img"
+    hides them (axe "nested-interactive", audit 14 Dec 2026: 42 pages). Plain picture maps keep role="img"."""
+    if 'role="img"' not in page:
+        return page
+    return _SVG_IMG.sub(lambda m: m.group(0).replace('role="img"', 'role="group"', 1) if re.search(r"<a\b", m.group(0)) else m.group(0), page)
+
+
 def today_page():
     day, todays = today_pick()
     r = todays[0]
@@ -4720,9 +4731,9 @@ def today_page():
 
     def fig(lang, label):
         txt = _today_text(day, r, lang)
-        return (f'<figure class="today-fig"><img src="cards/today-{lang}.jpg?d={stamp}" width="1080" height="1080" alt="{e(txt.split(chr(10))[0])}" loading="lazy">'
+        return (f'<figure class="today-fig"><img src="share/today-{lang}.jpg?d={stamp}" width="1080" height="1080" alt="{e(txt.split(chr(10))[0])}" loading="lazy">'
                 f'<figcaption><p class="eyebrow">{label}</p><textarea readonly rows="7" id="cap-{lang}" aria-label="{e(label)}" lang="{"en" if lang == "en" else "cy"}">{e(txt)}</textarea>'
-                f'<p class="more-row"><a class="btn solid" href="cards/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
+                f'<p class="more-row"><a class="btn solid" href="share/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
                 f'<button type="button" class="btn" data-copytext="cap-{lang}">{bi("Copy the words", "Copïo’r geiriau")}</button></p></figcaption></figure>')
     more = "".join(otd_item(x, 3) for x in todays[1:])
     tm, td = TODAY.month, TODAY.day
@@ -4755,7 +4766,7 @@ def make_today(out):
         title, line = (r[3], r[5]) if lang == "en" else (r[4], r[6])
         ahead = day != TODAY.strftime("%m-%d")   # the picture says "Coming up" when today has no anniversary (twelfth site check)
         eyebrow = (("Coming up" if ahead else "On this day") if lang == "en" else ("I ddod" if ahead else "Ar y dydd hwn")) + (f" · {r[1]}" if r[1] is not None else "")
-        CARDS.make_square(os.path.join(out, "cards", f"today-{lang}.jpg"), eyebrow, f"{dnum} {MONTHS[m - 1][0 if lang == 'en' else 1]}", title, line, col, photo, dragon,
+        CARDS.make_square(os.path.join(out, "share", f"today-{lang}.jpg"), eyebrow, f"{dnum} {MONTHS[m - 1][0 if lang == 'en' else 1]}", title, line, col, photo, dragon,
                           name="History of Wales" if lang == "en" else "Hanes Cymru")
 
 
@@ -7425,7 +7436,7 @@ def missing_pictures(files, served):
                     if not u or re.match(r"^[a-z][a-z0-9+.-]*:|^//", u, re.I):
                         continue
                     u = re.sub(r"^(\.\./)+", "", u.lstrip("/"))
-                    if u in served or (u.startswith("cards/") and not CARDS_ON):
+                    if u in served or (u.startswith(("cards/", "share/today-")) and not CARDS_ON):
                         continue
                     lost.setdefault(u, name)
     return lost
@@ -7796,9 +7807,13 @@ def main():
     pages = {name: REGION.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # the Welsh region beside a bare area (src/region_rule.py, Ifan 23 and 30 Nov 2026)
     print(REGION.report())
     pages = {name: PLN.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # English place names on English pages (src/placename_rule.py, Ifan 30 Nov 2026)
+    if VP.LATE_DAYS:
+        print("Ready-made days out still late in winter: " + "; ".join(VP.LATE_DAYS))
     if PLN.report():
         print(PLN.report())
     pages = {name: TC.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # every English heading in Title Case (src/titlecase.py, Ifan 24 Nov 2026)
+    pages = {name: svg_group_role(text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # a map with links in it is a group, not a picture (audit, 14 Dec 2026)
+    pages = {name: SEO.retidy_descs(text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # the name rules above can make a description longer ("Môn" to "Anglesey"): cut it again to 160 (audit, 14 Dec 2026)
     pages = {name: re.sub(r'href="http://(creativecommons\.org|www\.nationalarchives\.gov\.uk|nationalarchives\.gov\.uk)', r'href="https://\1', text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # licence links straight to https (review, 4 Dec 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     pages = ALTFILL.fill(pages)   # real alt text on card pictures, curly apostrophes in captions (src/alt_fill.py, review 4 Dec 2026)

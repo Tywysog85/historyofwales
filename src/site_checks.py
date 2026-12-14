@@ -60,11 +60,13 @@ def seo_lengths(pages, limit_title=65, min_desc=50):
             found.append(f"{name}#title\t{len(t)}\t{t}")
         if d is not None and len(d) < min_desc:
             found.append(f"{name}#desc\t{len(d)}\t{d}")
+        if d is not None and len(d) > 160:   # over 160 once decoded (audit, 14 Dec 2026)
+            found.append(f"{name}#desclong\t{len(d)}\t{d}")
     open(os.path.join(os.path.dirname(HERE), "tools", "seo_lengths_found.txt"), "w", encoding="utf-8", newline="\n").write("\n".join(sorted(found)) + "\n")
     for f in found:
         key = f.split("\t")[0]
         if key not in known:
-            n, what = f.split("\t")[1], ("title over 65 characters" if key.endswith("#title") else "description under 50 characters")
+            n, what = f.split("\t")[1], ("title over 65 characters" if key.endswith("#title") else "description over 160 characters" if key.endswith("#desclong") else "description under 50 characters")
             bad.append(f"{key.split('#')[0]}: search {what} ({n}): {f.split(chr(9))[2][:90]}")
     return bad
 
