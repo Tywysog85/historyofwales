@@ -909,7 +909,7 @@ LONG["cennydd"] = dict(
         "## Mabsant Cennydd",
         "Mae ei ŵyl yn Llangynydd ar 5 Gorffennaf, ac mae’r pentref yn dal i’w nodi drwy godi delw gwylan ar dŵr yr eglwys, am yr adar a ofalai amdano’n faban. Yn yr eglwys, saif carreg gerfiedig o’r nawfed ganrif, a elwid ers tro’n garreg fedd Sant Cenydd, mewn cilfach ym mwa’r gangell, ac mae’r ffenestr ddwyreiniol yn ei ddangos wrth ochr Crist a Dewi Sant.[[cite:g62-gowerma-llangennith]]",
         "## Ymhell o Ŵyr",
-        "Teithiodd ei stori ymhell. Yn Llydaw, lle gelwir ef yn Kinede, Kidi neu Quidi, ei brif sefydliad oedd Languidic, ac mae ganddo gapel ym Ploumelin gyda delw ohono’n feudwy troednoeth, â llyfr a ffon yn ei law.[[cite:g62-lbs-cenydd]]",
+        "Teithiodd ei stori ymhell. Yn Llydaw, lle gelwir ef yn Kinede, Kidi neu Quidi, ei brif sefydliad oedd Languidic, ac mae ganddo gapel yn Ploumelin gyda delw ohono’n feudwy troednoeth, â llyfr a ffon yn ei law.[[cite:g62-lbs-cenydd]]",
     ],
     refs=[BARING, WADE_EVANS, HENKEN, ENCYC],
 )

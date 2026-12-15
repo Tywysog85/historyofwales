@@ -106,7 +106,7 @@ P = [
  "|| Ble i’w gweld | Mynwent Sant Cian, Llangian, Llŷn, i’r de o’r eglwys",
  "Ystyr MEDICI yw ‘y meddyg’. Dyma’r unig feddyg a enwir ar unrhyw garreg Gristnogol gynnar ym Mhrydain. Fil a hanner o flynyddoedd yn ôl, yn Llŷn, anrhydeddwyd meddyg am ei waith, ac roedd ei bobl am i’w alwedigaeth gael ei chofio.",
  "!! llangian",
- "Cafwyd yr harddaf o holl gerrig Lladin cynnar Cymru ym Mhant-y-polion ger Caio, yng ngwlad mwyngloddiau aur Rhufeinig Dolaucothi. Ysgrifennwyd ei geiriau ar ffurf barddoniaeth, dwy linell o hecsamedrau Lladin:[[cite:st-paulinus]]",
+ "Cafwyd yr harddaf o holl gerrig Lladin cynnar Cymru ym Mhant-y-polion ger Caio, yng ngwlad mwyngloddiau aur Rhufeinig Dolaucothi. Ysgrifennwyd ei geiriau ar ffurf barddoniaeth, dwy linell o hecsametrau Lladin:[[cite:st-paulinus]]",
  "|| Wedi’i gerfio | SERVATUR FIDAEI PATRIEQUE SEMPER AMATOR HIC PAULINUS IACIT CULTOR PIENTISIMUS AEQUI",
  "|| Yn Gymraeg | Ceidwad y ffydd, carwr ei wlad bob amser, yma y gorwedd Paulinus, pleidiwr selog cyfiawnder",
  "|| Ble i’w gweld | Amgueddfa Sir Gaerfyrddin, Abergwili",

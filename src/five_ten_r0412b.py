@@ -623,7 +623,7 @@ ADD["town:town-trawsfynydd"] = dict(
         "ychwanegu 5,000 erw arall at ymchwiliad cyhoeddus yn Nolgellau ym mis Tachwedd 1949 ac at brotestiadau yn 1951. "
         "Er hynny, caewyd y maes yn 1957 a 1958, ac aeth y tir yn ôl i’w berchnogion, a pheth ohono i’r Comisiwn "
         "Coedwigaeth.[[cite:r0412b-gat-ranges]] Gellir olrhain ffosydd ymarfer o’r Rhyfel Byd Cyntaf ar Fynydd Bach o "
-        "hyd, gyda ffosydd bach i reifflwyr, mannau i fortarau a gynnau peiriant, a ffosydd a gysylltai’r llinellau, "
+        "hyd, gyda ffosydd bach i reifflwyr, mannau i forterau a gynnau peiriant, a ffosydd a gysylltai’r llinellau, "
         "yn union fel y dysgodd y milwyr a aeth i Ffrainc eu cloddio, ac mae archaeolegwyr Prifysgol Sheffield, gan weithio gyda’r Parc Cenedlaethol a chyda Keith O’Brien o "
         "Drawsfynydd, wedi mapio’r safleoedd gwylio, y pyst baner a’r parciau gynnau a adawodd y milwyr ar y rhos."
         "[[cite:r0412b-gat-ranges]]",

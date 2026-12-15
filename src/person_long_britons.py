@@ -463,7 +463,7 @@ LONG["cigfa"] = dict(
         "|| Gŵr | Pryderi, arglwydd Dyfed",
         "|| Cyfaill | Manawydan fab Llŷr",
         "## Arglwyddes Dyfed",
-        "Mae’r Gainc Gyntaf yn gorffen gyda Phryderi’n teyrnasu ar Ddyfed ac yn ceisio gwraig: dewisodd Gigfa, merch Gwyn Gloyw, fab Gloyw Wallt fab Casnar Wledig, o fonheddigion yr Ynys hon. Daeth i Arberth yn arglwyddes, ac yn y Drydedd Gainc paratôdd hi a Rhiannon y wledd yno pan ddaeth Pryderi â Manawydan adref.[[cite:g01-parker-pwyll,g01-parker-manawydan]]",
+        "Mae’r Gainc Gyntaf yn gorffen gyda Phryderi’n teyrnasu ar Ddyfed ac yn ceisio gwraig: dewisodd Gigfa, merch Gwyn Gloyw, fab Gloyw Wallt fab Casnar Wledig, o foneddigion yr Ynys hon. Daeth i Arberth yn arglwyddes, ac yn y Drydedd Gainc paratôdd hi a Rhiannon y wledd yno pan ddaeth Pryderi â Manawydan adref.[[cite:g01-parker-pwyll,g01-parker-manawydan]]",
         "## Y niwl ar Orsedd Arberth",
         "Wedi’r wledd eisteddodd y pedwar cyfaill, Pryderi a Chigfa, Manawydan a Rhiannon, ar dwmpath Gorsedd Arberth. Daeth taran a disgynnodd niwl, a phan gododd, roedd pob tŷ, pob anifail a phob person yn Nyfed wedi diflannu. Dim ond y pedwar oedd ar ôl, mewn gwlad wag.[[cite:g01-parker-manawydan]]",
         "## Ar ei phen ei hun gyda Manawydan",

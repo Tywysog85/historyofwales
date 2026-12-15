@@ -1278,7 +1278,7 @@ ADD["town:town-shotton"] = dict(
     ],
     cy=[
         "## Trefgordd ym Mhenarlâg",
-        "Cyn y dur a’r bont fawr, trefgordd ffermio fach yn hen blwyf Penarlâg oedd Shotton. Yn y gasetîr a gyhoeddodd John "
+        "Cyn y dur a’r bont fawr, trefgordd ffermio fach yn hen blwyf Penarlâg oedd Shotton. Yn y gasetïr a gyhoeddodd John "
         "Marius Wilson yn 1870–72 roedd ganddi 683 erw, gyda phentrefan Ninehouses, a dim ond 79 o dai a 336 o "
         "bobl.[[cite:f11c-vob-shotton]] Ac eto erbyn hynny roedd yr ardal eisoes yn newid, wrth i ddiwydiant ddod at "
         "afon Dyfrdwy ac i nifer y bobl dyfu’n gyflym.[[cite:f11c-genuki-shotton]]",

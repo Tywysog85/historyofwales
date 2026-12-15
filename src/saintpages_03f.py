@@ -316,7 +316,7 @@ LONG = {
         "Felly y bu. Bu farw Theonia, a daeth Gwenfrewi yn abades Gwytherin dros un wyryf ar ddeg. Bu hithau farw yn ei thro, a chladdodd Eleri hi wrth ochr Theonia. Ymhen ychydig wedyn, ‘ymadawodd yr Eleri gwynfydedig â’r bywyd hwn, yn llawn sancteiddrwydd a chrefydd. Fe’i claddwyd yn yr eglwys sy’n dwyn ei enw, a hynodir hyd heddiw gan lawer o wyrthiau.’[[cite:sp-eleri-lbs,sp-eleri-lbs-gwenfrewi]]",
         "## Ei eglwys",
         "Dengys y geiriau hynny y cyfrifid eglwys Gwytherin yn eiddo i Eleri yn y ddeuddegfed ganrif. Daeth enwogrwydd Gwenfrewi a’i bedd â lleiandy i’r plwyf mynyddig hwn, nes y cludwyd ei chreiriau ag anrhydedd mawr i abaty Amwythig yn 1138. Safodd ei chapel yn y fynwent hyd y ddeunawfed ganrif. Mae’r eglwys, a roddwyd yn gyntaf i Eleri, bellach wedi’i henwi ar ôl Sant Iago’r Apostol.[[cite:sp-eleri-lbs,sp-eleri-lbs-gwenfrewi]]",
-        "Ysgrifennodd Philip Leigh mai eglwys Eleri oedd eglwys Gwytherin, ac y cofid ef ar 13 Mehefin. Ar ei air ef rhoddwyd y dydd hwnnw i Eleri ym merthyrolog Challoner.[[cite:sp-eleri-lbs]]",
+        "Ysgrifennodd Philip Leigh mai eglwys Eleri oedd eglwys Gwytherin, ac y cofid ef ar 13 Mehefin. Ar ei air ef rhoddwyd y dydd hwnnw i Eleri ym merthyroleg Challoner.[[cite:sp-eleri-lbs]]",
         "## Un o ddywediadau Eleri",
         "Mae Chwedlau’r Doethion yn cadw un o’i ddywediadau, gair addas gan yr abad a roes gartref i Wenfrewi:[[cite:sp-eleri-lbs]]",
         "> A glywaist ti chwedl Eleri? ‘Nid elusen a bair tlodi.’ | Chwedlau’r Doethion",
