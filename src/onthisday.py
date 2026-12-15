@@ -1512,7 +1512,7 @@ OTD += [
  ("08-06", 1934, "born", "Billy Boston", "Billy Boston",
   "Billy Boston is born in Butetown, Cardiff. One of rugby league’s greatest players, he scored 478 tries for Wigan and became the first rugby league player to be knighted.",
   "Ganed Billy Boston yn Butetown, Caerdydd. Yn un o chwaraewyr mwyaf rygbi’r gynghrair, sgoriodd 478 cais i Wigan a dod y chwaraewr rygbi’r gynghrair cyntaf i’w urddo’n farchog.",
-  "", "g84-rfl-boston,g84-guardian-boston"),
+  "person-billy-boston.html", "g84-rfl-boston,g84-guardian-boston"),
 ]
 
 CITES.update({

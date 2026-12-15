@@ -239,6 +239,9 @@ SEE = {
     "nathan-cleverly": ["joe-calzaghe", "robbie-regan", "enzo-maccarinelli", "freddie-welsh", "liam-williams"],
     "gavin-rees": ["joe-calzaghe", "enzo-maccarinelli", "nathan-cleverly", "liam-williams", "jimmy-wilde"],   # src/person_long_boxers_e.py
     "lee-selby": ["jim-driscoll", "howard-winstone", "steve-robinson", "joe-cordina", "freddie-welsh"],
+    "gerald-davies": ["gareth-edwards", "barry-john", "jpr-williams", "phil-bennett", "shane-williams"],   # src/person_long_sport_gerald_davies.py
+    "liza-burgess": ["jess-fishlock", "alun-wyn-jones", "sam-warburton", "nicole-cooke", "jade-jones"],
+    "billy-boston": ["clive-sullivan", "betty-campbell", "shirley-bassey", "colin-jackson", "lynn-davies"],
     "joe-cordina": ["lee-selby", "jim-driscoll", "steve-robinson", "nathan-cleverly", "lauren-price"],
     "jay-harris": ["jimmy-wilde", "robbie-regan", "colin-jones", "enzo-maccarinelli", "gavin-rees"],
     "liam-williams": ["tommy-farr", "jimmy-wilde", "gavin-rees", "enzo-maccarinelli", "nathan-cleverly"],

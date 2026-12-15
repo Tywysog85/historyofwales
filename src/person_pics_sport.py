@@ -242,24 +242,25 @@ PICS = {
 }
 
 
-def place(long):
-    """Put each person's pictures into their story: after the first paragraph of evenly spaced chapters."""
-    for pid, pics in PICS.items():
+def place(long, pics_map=None, src="src/person_pics_sport.py", tag="sport"):
+    """Put each person's pictures into their story: after the first paragraph of evenly spaced chapters.
+    Other batches (src/person_pics_<batch>.py) call this with their own PICS, file name and key tag."""
+    for pid, pics in (PICS if pics_map is None else pics_map).items():
         if pid not in long:
-            raise SystemExit(f"src/person_pics_sport.py: '{pid}' has no write-up to put pictures in")
+            raise SystemExit(f"{src}: '{pid}' has no write-up to put pictures in")
         x = long[pid]
         figs = dict(x.get("figs") or {})
         en, cy = list(x["en"]), list(x["cy"])
         he = [i for i, a in enumerate(en) if a.startswith("## ")]
         hc = [i for i, a in enumerate(cy) if a.startswith("## ")]
         if len(he) != len(hc) or not he:
-            raise SystemExit(f"src/person_pics_sport.py: '{pid}' needs the same chapters in English and Cymraeg")
+            raise SystemExit(f"{src}: '{pid}' needs the same chapters in English and Cymraeg")
         n = len(pics)
         spots = sorted({min(len(he) - 1, round((k + 1) * len(he) / (n + 1))) for k in range(n)})
         while len(spots) < n:  # a short story with few chapters: the rest go after the last chapter's first paragraph
             spots.append(len(he) - 1)
         for k in reversed(range(n)):
-            key = f"sport-{k + 1}"
+            key = f"{tag}-{k + 1}"
             figs[key] = pics[k]
             i, j = he[spots[k]], hc[spots[k]]
             en.insert(min(i + 2, len(en)), "!! " + key)

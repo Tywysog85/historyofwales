@@ -1456,6 +1456,21 @@ EXTRA["Joe Cordina (2016).jpg"] = ("Senedd Cymru / Welsh Parliament", "CC BY 2.0
 PAGE["person-gavin-rees.html"] = "c:Gavin Rees.jpg@50% 30%"
 PAGE["person-lee-selby.html"] = "c:Lee Selby 2015 (cropped).png@50% 20%"
 PAGE["person-joe-cordina.html"] = "c:Joe Cordina (2016).jpg@50% 20%"
+EXTRA["View to Carmarthen Bay from Llansaint - geograph.org.uk - 7426785.jpg"] = ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Carmarthen Bay from Llansaint, where Gerald Davies was born", "Bae Caerfyrddin o Lansaint, lle ganed Gerald Davies")
+EXTRA["Pontypool Park rugby ground.jpg"] = ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Pontypool Park, where Liza Burgess led Wales in their first women’s international in 1987",
+    "Parc Pont-y-pŵl, lle arweiniodd Liza Burgess Gymru yn eu gêm ryngwladol gyntaf i fenywod yn 1987")
+EXTRA["Cardiff Bay Rugby Codebreakers (3).jpg"] = ("Sionk", "CC BY-SA 4.0", _SA4,
+    "The Rugby Codebreakers statue in Cardiff Bay: Gus Risman, Billy Boston and Clive Sullivan",
+    "Cerflun y Torwyr Côd ym Mae Caerdydd: Gus Risman, Billy Boston a Clive Sullivan")
+EXTRA["Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg"] = ("Steve Barnes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The Rugby Codebreakers statue in Cardiff Bay, unveiled in 2023",
+    "Cerflun y Torwyr Côd ym Mae Caerdydd, a ddadorchuddiwyd yn 2023")
+PAGE["person-gerald-davies.html"] = "c:View to Carmarthen Bay from Llansaint - geograph.org.uk - 7426785.jpg@50% 50%"
+PAGE["person-liza-burgess.html"] = "c:Pontypool Park rugby ground.jpg@50% 50%"
+PAGE["person-billy-boston.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 20%"
+PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
 import defenders as _DFP  # noqa: E402  the more defenders of the old records (src/defenders.py WIRE)
