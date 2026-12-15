@@ -423,7 +423,7 @@ CITES = dict([
 
 REFS = {
  "eisteddfod": dict(dwb=["yr-arglwydd-rhys", "dafydd-ab-edmwnd", "iolo-morganwg", "owain-myfyr", "ifan-ab-owen-edwards", "hedd-wyn"], items=[
-   (_O, "Thomas Jones (trans.)", "Brut y Tywysogion, or The Chronicle of the Princes", "the year 1176",
+   (_O, "John Williams ab Ithel (trans.)", "Brut y Tywysogion, or The Chronicle of the Princes", "the year 1176",
     "The Lord Rhys’s festival at Cardigan, with its two chairs.", "Gŵyl yr Arglwydd Rhys yn Aberteifi, a’i dwy gadair.",
     "https://maryjones.us/ctexts/brut_y_tywysogion.html"),
    (_B, "Hywel Teifi Edwards", "The Eisteddfod", "University of Wales Press, 1990 (Writers of Wales)",
