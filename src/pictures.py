@@ -521,6 +521,16 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis pages of 15 Dec 2026 (src/lr_penrhys.py, lr_saints_bells.py, lr_lords_of_afan.py)
+    "Ffynnon Fair, Penrhys 2014-09-04 - 1.jpg": ("August Schwerdfeger", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
+           "Ffynnon Fair, the holy well of Penrhys, with its little stone wellhouse above Llwynypia",
+           "Ffynnon Fair, ffynnon sanctaidd Penrhys, a’i thŷ ffynnon bach o gerrig uwchben Llwynypia"),
+    "St. Gwyddelan’s bell - geograph.org.uk - 4119893.jpg": ("Richard Hoare", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Gwyddelan’s bell, Cloch Wyddelan, the hand-bell of the saint of Dolwyddelan",
+           "Cloch Wyddelan, cloch law sant Dolwyddelan"),
+    "Margam - Ruins Of Chapter House And Vestibule Of St Mary's Abbey - 20220703114755.jpg": ("Stiffleaf", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The ruined chapter house of Margam Abbey, which the lords of Afan endowed",
+           "Cabidyldy adfeiliedig Abaty Margam, a gafodd roddion gan arglwyddi Afan"),
     # Archaeologia Cambrensis pages of 14 Dec 2026 (src/lr_ty_illtud.py, lr_ystafell_fach.py, lr_llangurig.py)
     "Gwernvale Burial Chamber - geograph.org.uk - 3800488.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Gwernvale near Crickhowell, a chambered long cairn of the same family as Tŷ Illtud, further down the Usk",
