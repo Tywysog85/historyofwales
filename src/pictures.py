@@ -410,6 +410,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Capel Ffynnon Fair (St. Mary's Well Chapel) - geograph.org.uk - 1949437.jpg": ("Joseph Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The ivy-grown gable of the ruined well chapel at Ffynnon Fair, Cefn Meiriadog, among the trees by the river Elwy", "Talcen eiddewog capel adfeiliedig y ffynnon yn Ffynnon Fair, Cefn Meiriadog, ymhlith y coed ar lan afon Elwy"),
+    "Llanwonno Church - geograph.org.uk - 6743894.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "St Gwynno’s church, Llanwonno, on the hill between the Rhondda Fach and the Cynon, where Guto Nyth Brân and Glanffrwd are buried", "Eglwys Sant Gwynno, Llanwynno, ar y bryn rhwng y Rhondda Fach a Chwm Cynon, lle claddwyd Guto Nyth Brân a Glanffrwd"),
+    "The Meadow Shaft at Minera Lead Mines Country Park, Wrexham, Cymru (Wales); 2022 25.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "The restored Cornish engine house and chimney over Meadow Shaft, Minera Lead Mines", "Y tŷ injan Cernywaidd a’r simnai wedi’u hadfer uwchben Siafft y Meadow, Mwyngloddiau Plwm y Mwynglawdd"),
     "Round Tower at Nantyglo - geograph.org.uk - 3363256.jpg": ("Rude Health", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "One of the two round towers built for Joseph Bailey at Nantyglo, about 1816", "Un o’r ddau dŵr crwn a godwyd i Joseph Bailey yn Nant-y-glo, tua 1816"),
     "Dolgarrog Dam Disaster Boulders - geograph.org.uk - 1442049.jpg": ("Richard Hoare", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Boulders brought down by the flood of 1925 at Dolgarrog, with the slate plaque that tells the story", "Clogfeini a ddygwyd i lawr gan lif 1925 yn Nolgarrog, gyda’r plac llechen sy’n adrodd yr hanes"),
     "Kenfig Pool - geograph.org.uk - 3141848.jpg": ("David Lewis", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Kenfig Pool among the dunes of Kenfig National Nature Reserve", "Pwll Cynffig ymhlith twyni Gwarchodfa Natur Genedlaethol Cynffig"),
@@ -1516,3 +1519,13 @@ EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
 EXTRA["Moelfre Seawatch Centre and Lifeboat Station - geograph.org.uk - 8357.jpg"] = ("Keith Williamson", "CC BY-SA 2.0", _BYSA + "2.0/",
     "The lifeboat station at Moelfre, with the statue of Coxswain Richard Evans looking out to sea",
     "Gorsaf y bad achub ym Moelfre, a cherflun y llywiwr Richard Evans yn edrych allan i’r môr")
+
+# Abbeys night 2 (14–15 Dec 2026): the two new abbey place pages (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Remains of Whitland Abbey - geograph.org.uk - 3709080.jpg": ("Philip Halling", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "What is left of Whitland Abbey, the mother of the Cistercian abbeys of Wales", "Yr hyn sy’n weddill o Abaty Hendy-gwyn, mam abatai Sistersaidd Cymru"),
+    "NLW Wynnstay Estate , Ystrad Marchell Charters 58 (seal 1) front (8633592701).jpg": ("National Library of Wales", "CC0", _CC0,
+        "The seal of Llywelyn ab Iorwerth on one of the charters of Strata Marcella, kept at the National Library of Wales", "Sêl Llywelyn ab Iorwerth ar un o siarteri Ystrad Marchell, yn y Llyfrgell Genedlaethol"),
+})
+PAGE["place-whitland-abbey.html"] = "c:Remains of Whitland Abbey - geograph.org.uk - 3709080.jpg"
+PAGE["place-strata-marcella.html"] = "c:NLW Wynnstay Estate , Ystrad Marchell Charters 58 (seal 1) front (8633592701).jpg@50% 40%"
