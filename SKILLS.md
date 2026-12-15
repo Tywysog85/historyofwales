@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Live check: honour `<base href="/">`** (15 Dec 2026): every page has `<base href="/">`, so a relative address like `share/today-en.jpg` on /en/today means `/share/today-en.jpg`. `tools/live_check.py` `today_pictures()` must join against the base, not the page URL (it flagged the daily pictures "missing" when they were fine).
 
 ### Slowing the night runs without editing prompts (15 Dec 2026)
 A scheduled task's prompt can only be changed from its own thread; its schedule (cron, run_once_at, enabled) can be changed from anywhere. So: set crons to day groups (`* * 1,3,5` / `2,4,6`), move one-shots with run_once_at, and put a `> PACE` line at the top of each stream's brief/list (runs read those first) plus `/mnt/project-files/pacing/nightly-pace.md`. Tasks that start a new thread each run can't be changed at all (only switched off): pace them through their brief.

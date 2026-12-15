@@ -80,7 +80,9 @@ def today_pictures():
             bad.append((pg, "missing", f"page: {str(e)[:80]}")); continue
         for img in re.findall(r'<figure class="today-fig"><img src="([^"]+)"', raw):
             dl = re.search(r'href="' + re.escape(img) + r'" download=', raw)
-            url = urllib.parse.urljoin(LIVE + pg, html.unescape(img))
+            # pages carry <base href="/">, so a relative picture address starts from the site root, not the page
+            bm = re.search(r'<base href="([^"]*)"', raw)
+            url = urllib.parse.urljoin(urllib.parse.urljoin(LIVE + pg, bm.group(1)) if bm else LIVE + pg, html.unescape(img))
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "history-of-wales-live-check"}), timeout=30) as r:
                     ct, body = r.headers.get("Content-Type", ""), r.read()
