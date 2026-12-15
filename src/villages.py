@@ -89,7 +89,7 @@ ADD = {
   T("Bodelwyddan", "Bodelwyddan", "the dwelling of Elwyddan (bod + Elwyddan)", "trigfan Elwyddan (bod + Elwyddan)",
     "The white ‘Marble Church’, built in 1856–60 of limestone with fourteen kinds of marble inside, stands by the road. Bodelwyddan Castle was the house of the Williams family for centuries.",
     "Saif yr ‘Eglwys Farmor’ wen, a godwyd yn 1856–60 o galchfaen gyda phedwar math ar ddeg o farmor y tu mewn, wrth y ffordd. Castell Bodelwyddan oedd tŷ teulu Williams am ganrifoedd.",
-    [], (53.2683, -3.5008)),
+    ["story-ffynnon-fair-cefn.html"], (53.2683, -3.5008)),
  ],
  "Flintshire": [
   T("Greenfield", "Maes-glas", "the green field; the Welsh name means the same", "y maes glas; mae’r enw Saesneg yn golygu’r un peth",

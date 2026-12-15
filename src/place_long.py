@@ -24,7 +24,7 @@ for _g in GROUPS:
                 raise
 
 # The big castles, one file per castle (Ifan, 23 November 2026): place_long_castle_<castle>.py, same format
-CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint") + tuple("b%02d" % _i for _i in range(1, 31))
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint") + tuple("b%02d" % _i for _i in range(1, 41))
 for _c in CASTLES:
     try:
         FILES.append(importlib.import_module("place_long_castle_" + _c))
@@ -33,7 +33,7 @@ for _c in CASTLES:
             raise
 
 # The cathedrals, abbeys and churches (Ifan, 27 November 2026), one file per place: place_long_cathedral_<place>.py
-CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd", "llanelwy", "bangor", "brecon", "cardiff_rc", "wrexham_rc", "swansea_rc", "tintern", "vallecrucis", "basingwerk", "cymer")
+CATHEDRALS = ("stdavids", "llandaf", "newport", "stilltud_church", "llanbedr_mynydd", "llanelwy", "bangor", "brecon", "cardiff_rc", "wrexham_rc", "swansea_rc", "tintern", "vallecrucis", "basingwerk", "cymer", "talley", "st_dogmaels_abbey", "whitland_abbey", "strata_marcella")
 for _c in CATHEDRALS:
     FILES.append(importlib.import_module("place_long_cathedral_" + _c))
 
@@ -48,7 +48,7 @@ for _c in PALACES:
             raise
 FILES.append(importlib.import_module("palaces"))
 # The hillforts that can be ten-minute reads (Ifan, 29 November 2026), one file per fort: place_long_hillfort_<place>.py
-HILLFORTS = ("mynydd_y_gaer", "breiddin", "llanymynech_hill", "moel_y_gaer_rhosesmor", "foel_fenlli", "pen_dinas", "garn_boduan", "dinas_dinlle", "twmbarlwm", "sudbrook")
+HILLFORTS = ("mynydd_y_gaer", "breiddin", "llanymynech_hill", "moel_y_gaer_rhosesmor", "foel_fenlli", "pen_dinas", "garn_boduan", "dinas_dinlle", "twmbarlwm", "sudbrook", "moel_arthur", "penycloddiau", "moel_hiraddug", "pen_y_corddyn", "garn_fadryn", "braich_y_dinas", "pen_y_gaer_llanbedr", "craig_gwrtheyrn", "ffridd_faldwyn")
 for _c in HILLFORTS:
     FILES.append(importlib.import_module("place_long_hillfort_" + _c))
 
