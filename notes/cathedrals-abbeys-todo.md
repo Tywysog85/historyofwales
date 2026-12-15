@@ -28,11 +28,11 @@ Before writing, measure the live page (src/short_reads.words): some were grown t
 - [x] Basingwerk, Dinas Basing (places/basingwerk) DONE 14 Dec, 10 min
 - [x] Cymer (places/cymer) DONE 14 Dec, 10 min
 - [x] Abbey Cwmhir, Cwm Hir (places/cwmhir) already 10 min; In Brief + FAQ 14 Dec
-- [ ] Talley, Talyllychau (places/talley, 1,217; town page too)
-- [ ] St Dogmaels, Llandudoch (places/st-dogmaels-abbey, 1,395)
-- [ ] Bardsey, Enlli (places/enlli; already 10 min, needs In Brief + FAQ only)
-- [ ] Whitland, Hendy-gwyn (new)
-- [ ] Strata Marcella, Ystrad Marchell (new)
+- [x] Talley, Talyllychau (places/talley) DONE 15 Dec, 10 min
+- [x] St Dogmaels, Llandudoch (places/st-dogmaels-abbey) DONE 15 Dec, 10 min
+- [x] Bardsey, Enlli (places/enlli) already 10 min; In Brief + FAQ 15 Dec
+- [x] Whitland, Hendy-gwyn (places/whitland-abbey) NEW 15 Dec, 10 min
+- [x] Strata Marcella, Ystrad Marchell (places/strata-marcella) NEW 15 Dec, 10 min
 - [ ] Aberconwy and Maenan (new)
 - [ ] Llantarnam (new)
 - [ ] Grace Dieu (new)

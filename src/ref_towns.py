@@ -124,7 +124,7 @@ TOWNS = {
     "Dechreuodd Owain Glyndŵr ei wrthryfel drwy losgi tref ei elyn Reginald Grey ar 18 Medi 1400.", ["person-owain-glyndwr.html", "story-glyndwr.html"]),
   T("St Asaph", "Llanelwy", "church on the river Elwy", "llan ar afon Elwy",
     "A cathedral city founded, by tradition, by Kentigern and Asaff in the 500s. William Morgan was bishop here.",
-    "Dinas eglwys gadeiriol a sefydlwyd, yn ôl traddodiad, gan Gyndeyrn ac Asaff yn y 500au. Bu William Morgan yn esgob yma.", ["person-william-morgan.html"]),
+    "Dinas eglwys gadeiriol a sefydlwyd, yn ôl traddodiad, gan Gyndeyrn ac Asaff yn y 500au. Bu William Morgan yn esgob yma.", ["person-william-morgan.html", "story-ffynnon-fair-cefn.html"]),
   T("Llangollen", "Llangollen", "church of Saint Collen", "llan Collen",
     "Under Castell Dinas Brân and near the Pillar of Eliseg and Valle Crucis abbey. The International Musical Eisteddfod has met here since 1947.",
     "O dan Gastell Dinas Brân ac yn agos at Golofn Eliseg ac abaty Glyn y Groes. Mae’r Eisteddfod Gerddorol Ryngwladol wedi cwrdd yma ers 1947.", ["place-llangollen.html", "place-eliseg.html"]),
@@ -161,7 +161,7 @@ TOWNS = {
  "Wrexham": [
   T("Wrexham", "Wrecsam", "from Old English, ‘Wryhtel’s water meadow’", "o’r Hen Saesneg, ‘dôl ddŵr Wryhtel’",
     "The largest town of north Wales, a city since 2022. The Football Association of Wales was founded here in 1876, and Wales played its first home match here in 1877.",
-    "Tref fwyaf y gogledd, yn ddinas ers 2022. Sefydlwyd Cymdeithas Bêl-droed Cymru yma yn 1876, a chwaraeodd Cymru ei gêm gartref gyntaf yma yn 1877.", []),
+    "Tref fwyaf y gogledd, yn ddinas ers 2022. Sefydlwyd Cymdeithas Bêl-droed Cymru yma yn 1876, a chwaraeodd Cymru ei gêm gartref gyntaf yma yn 1877.", ["story-minera-lead-mountain.html"]),
   T("Chirk", "Y Waun", "Welsh: the moor; English from the river Ceiriog", "y waun; daw’r Saesneg o afon Ceiriog",
     "Chirk Castle was built by Roger Mortimer around 1295. Telford’s aqueduct and the Pontcysyllte World Heritage Site are nearby.",
     "Codwyd Castell y Waun gan Roger Mortimer tua 1295. Mae traphont Telford a Safle Treftadaeth y Byd Pontcysyllte gerllaw.", ["place-pontcysyllte.html"]),
@@ -376,7 +376,7 @@ TOWNS = {
  "Rhondda Cynon Taf": [
   T("Pontypridd", "Pontypridd", "the bridge of the earthen house (pont + tŷ + pridd)", "pont y tŷ pridd",
     "When it was finished in 1756, William Edwards’s bridge was the longest single-arch stone bridge in Britain. The anthem was written here in 1856.",
-    "Pan orffennwyd hi yn 1756, pont William Edwards oedd y bont garreg un bwa hiraf ym Mhrydain. Ysgrifennwyd yr anthem yma yn 1856.", ["person-william-edwards.html", "person-evan-james.html"]),
+    "Pan orffennwyd hi yn 1756, pont William Edwards oedd y bont garreg un bwa hiraf ym Mhrydain. Ysgrifennwyd yr anthem yma yn 1856.", ["person-william-edwards.html", "person-evan-james.html", "story-llanwonno.html"]),
   T("Aberdare", "Aberdâr", "where the river Dâr meets the Cynon", "lle mae afon Dâr yn cwrdd â’r Cynon",
     "A coal town that became the Athens of Wales for its chapels, choirs and Welsh press. In 1900 it helped elect Keir Hardie, one of the first two Labour MPs.",
     "Tref lo a ddaeth yn Athen Cymru am ei chapeli, ei chorau a’i gwasg Gymraeg. Yn 1900 helpodd i ethol Keir Hardie, un o’r ddau AS Llafur cyntaf.", []),

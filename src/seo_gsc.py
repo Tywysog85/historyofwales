@@ -1563,3 +1563,23 @@ T36S = {"town-aberdaron.html": "Aberdaron: The Pilgrims’ Village at the End of
         "place-kings-quoit-manorbier.html": "King’s Quoit, Manorbier: Neolithic Burial Chamber by the Sea"}
 assert all(len(v) <= 65 for v in T36S.values()), [v for v in T36S.values() if len(v) > 65]
 T.update(T36S)
+
+T37S = {"person-gruffudd-ap-llywelyn-fawr.html": "Gruffudd ap Llywelyn Fawr: Son of Llywelyn the Great",
+        "town-cemaes.html": "Cemaes, Anglesey: Village, Bay and the Meaning of the Name",
+        "story-bran.html": "Brân Fendigaid: The Blessed Giant King of the Mabinogi",
+        "legend-tylwyth.html": "The Tylwyth Teg: Elidyr and the Fair Folk of Wales",
+        "place-cofiwch-dryweryn.html": "Cofiwch Dryweryn: The Wall That Remembers Tryweryn",
+        "place-cwmystwyth.html": "Cwmystwyth and Copa Hill: Bronze Age Copper Mine in Ceredigion",
+        "event-the-red-dragon-made-official.html": "The Red Dragon Made the Official Flag of Wales, 1959",
+        "event-william-at-st-davids.html": "William the Conqueror at St Davids, 1081",
+        "event-cardiffs-first-dock.html": "Cardiff’s First Dock, 1839: The Bute West Dock",
+        "text-rhyfeddaf-na-chiawr.html": "Alexander the Great in Old Welsh Poetry: Rhyfeddaf na Chiawr",
+        "text-llafurwr.html": "Y Llafurwr (The Ploughman): Iolo Goch’s Poem in English"}
+assert all(len(v) <= 65 for v in T37S.values()), [v for v in T37S.values() if len(v) > 65]
+T.update(T37S)
+
+# 15 Dec: Welsh Remedies long reads whose page titles run past 65 characters (src/remedieshub.py)
+T37R = {"story-remedies-wounds.html": "Wounds and Broken Bones: How the Physicians of Myddfai Healed"}
+TC37R = {"story-remedies-oxymel.html": "Mêl, Finegr a Medd: Ocsimel a Meddyginiaethau’r Gegin"}
+assert all(len(v) <= 65 for v in list(T37R.values()) + list(TC37R.values()))
+T.update(T37R); TC.update(TC37R)
