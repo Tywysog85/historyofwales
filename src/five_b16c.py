@@ -175,21 +175,21 @@ _c("f16c-ox-crankstart", ("University of Oxford", "Prifysgol Rhydychen"),
     "Opportunity Oxford, Academic Futures ac ysgoloriaethau graddedig Crankstart, ac UNIQ+ i tua 130 o interniaid."),
    "https://www.campaign.ox.ac.uk/news/crankstart-expands-to-support-students-from-disadvantaged-and-under-represented-backgrounds-at-every-step-of-their-oxford-journey")
 _c("f16c-uchicago-moritz", ("UChicago News", "UChicago News"),
-   "$100 million initiative enhances UChicago’s commitment to lower-income students (17 February 2016)",
+   "$100 million initiative enhances UChicago’s commitment to lower-income students (17 February 2016)",  # pounds-ok: the source’s own title
    ("University of Chicago News", "University of Chicago News"),
-   ("A $50 million gift and challenge from Harriet Heyman and Sir Michael Moritz launched a $100 million enhancement of the "
-    "Odyssey Scholarship Program, part of a $350 million university commitment; Odyssey removes loans and term-time work "
+   ("A 50-million-dollar gift and challenge from Harriet Heyman and Sir Michael Moritz launched a 100-million-dollar enhancement of the "
+    "Odyssey Scholarship Program, part of a 350-million-dollar university commitment; Odyssey removes loans and term-time work "
     "for lower-income students, many the first in their families at college; the gift funds study abroad, enrichment and "
-    "paid internships and raises Collegiate Scholars Program admissions by nearly 40%; Odyssey began in 2007 with a $100 "
-    "million gift from a donor known as Homer, and over 3,500 students had been Odyssey Scholars; Heyman grew up in South "
+    "paid internships and raises Collegiate Scholars Program admissions by nearly 40%; Odyssey began in 2007 with a 100-million-dollar "
+    "gift from a donor known as Homer, and over 3,500 students had been Odyssey Scholars; Heyman grew up in South "
     "Shore, went to Chicago public schools, worked at The New York Times and Life and wrote Between Two Rains and Private "
     "Acts: The Acrobat Sublime; Moritz co-wrote the best-seller Leading with Sir Alex Ferguson; his quotation on "
     "scholarships.",
-    "Lansiodd rhodd a her o $50 miliwn gan Harriet Heyman a Syr Michael Moritz hwb o $100 miliwn i Raglen Ysgoloriaethau "
-    "Odyssey, rhan o ymrwymiad o $350 miliwn gan y brifysgol; mae Odyssey yn dileu benthyciadau a gwaith yn ystod y tymor i "
+    "Lansiodd rhodd a her o 50 miliwn o ddoleri gan Harriet Heyman a Syr Michael Moritz hwb o 100 miliwn o ddoleri i Raglen Ysgoloriaethau "
+    "Odyssey, rhan o ymrwymiad o 350 miliwn o ddoleri gan y brifysgol; mae Odyssey yn dileu benthyciadau a gwaith yn ystod y tymor i "
     "fyfyrwyr incwm is, llawer ohonynt y cyntaf o’u teulu yn y coleg; mae’r rhodd yn talu am astudio dramor, cyfoethogi "
     "academaidd ac interniaethau cyflogedig ac yn codi derbyniadau’r Collegiate Scholars Program bron 40%; dechreuodd "
-    "Odyssey yn 2007 â rhodd o $100 miliwn gan roddwr a elwid yn Homer, ac roedd dros 3,500 o fyfyrwyr wedi bod yn "
+    "Odyssey yn 2007 â rhodd o 100 miliwn o ddoleri gan roddwr a elwid yn Homer, ac roedd dros 3,500 o fyfyrwyr wedi bod yn "
     "Ysgolheigion Odyssey; magwyd Heyman yn South Shore, aeth i ysgolion cyhoeddus Chicago, bu’n gweithio i’r New York Times "
     "a Life ac ysgrifennodd Between Two Rains a Private Acts: The Acrobat Sublime; cyd-ysgrifennodd Moritz y llyfr poblogaidd "
     "Leading gyda Syr Alex Ferguson; ei eiriau am ysgoloriaethau."),
@@ -212,17 +212,17 @@ ADD["person:michael-moritz"] = dict(
         "UNIQ+ gives about 130 interns a taste of research. The couple said that education should open the way for every child "
         "and adult, whatever their circumstances.[[cite:f16c-ox-crankstart]]",
         "## The Odyssey Scholars of Chicago",
-        "The same belief carried their giving across the Atlantic. In February 2016 the University of Chicago announced a $100 "
-        "million push to help lower-income students of outstanding promise, built on a $50 million gift and challenge from "
-        "Harriet Heyman and Michael Moritz. It was part of a $350 million commitment by the university to its Odyssey "
+        "The same belief carried their giving across the Atlantic. In February 2016 the University of Chicago announced a push of about £74 million "
+        "(100 million dollars) to help lower-income students of outstanding promise, built on a gift and challenge of about £37 million (50 million dollars) from "
+        "Harriet Heyman and Michael Moritz. It was part of a commitment of about £260 million (350 million dollars) by the university to its Odyssey "
         "Scholarship Program, which supports undergraduates in the greatest need, many of them the first in their families to "
-        "go to college, and frees them from loans and from work in term time. The programme had begun in 2007 with a $100 "
-        "million gift from a donor known only as Homer, and more than 3,500 students had already been Odyssey "
-        "Scholars.[[cite:f16c-uchicago-moritz]]",
+        "go to college, and frees them from loans and from work in term time. The programme had begun in 2007 with a gift of about £50 million "
+        "(100 million dollars) from a donor known only as Homer, and more than 3,500 students had already been Odyssey "
+        "Scholars.[[cite:f16c-uchicago-moritz,money-mw]]",
         "The new gift paid for study abroad, academic enrichment and paid internships for every Odyssey Scholar, and it raised "
         "by nearly forty per cent the number of pupils from Chicago’s public schools taken into the Collegiate Scholars "
         "Program, which prepares them for the country’s leading universities. Michael and Harriet gave half the sum and "
-        "challenged the university’s alumni, parents and friends to raise the other $50 million.[[cite:f16c-uchicago-moritz]]",
+        "challenged the university’s alumni, parents and friends to raise the other £37 million.[[cite:f16c-uchicago-moritz,money-mw]]",
         "Michael spoke of it in the same spirit in which he had spoken of Oxford. ‘My parents were both given scholarships, and "
         "the only way I could afford to come to the United States was on a student scholarship program,’ he said. He called "
         "the gift a belated way of thanking people he had never known, and he added that students in great need want more "
@@ -256,16 +256,16 @@ ADD["person:michael-moritz"] = dict(
         "ymchwil i tua 130 o interniaid. Dywedodd y ddau y dylai addysg agor y ffordd i bob plentyn ac oedolyn, beth bynnag fo’u "
         "hamgylchiadau.[[cite:f16c-ox-crankstart]]",
         "## Ysgolheigion Odyssey yn Chicago",
-        "Cariodd yr un gred eu rhoi dros yr Iwerydd. Ym mis Chwefror 2016 cyhoeddodd Prifysgol Chicago ymgyrch o $100 miliwn i "
-        "helpu myfyrwyr incwm is o addewid eithriadol, wedi’i seilio ar rodd a her o $50 miliwn gan Harriet Heyman a Michael "
-        "Moritz. Roedd yn rhan o ymrwymiad o $350 miliwn gan y brifysgol i’w Rhaglen Ysgoloriaethau Odyssey, sy’n cefnogi "
+        "Cariodd yr un gred eu rhoi dros yr Iwerydd. Ym mis Chwefror 2016 cyhoeddodd Prifysgol Chicago ymgyrch o dua £74 miliwn (100 miliwn o ddoleri) i "
+        "helpu myfyrwyr incwm is o addewid eithriadol, wedi’i seilio ar rodd a her o dua £37 miliwn (50 miliwn o ddoleri) gan Harriet Heyman a Michael "
+        "Moritz. Roedd yn rhan o ymrwymiad o dua £260 miliwn (350 miliwn o ddoleri) gan y brifysgol i’w Rhaglen Ysgoloriaethau Odyssey, sy’n cefnogi "
         "israddedigion yn yr angen mwyaf, llawer ohonynt y cyntaf o’u teuluoedd i fynd i’r coleg, ac sy’n eu rhyddhau rhag "
-        "benthyciadau a rhag gweithio yn ystod y tymor. Roedd y rhaglen wedi dechrau yn 2007 â rhodd o $100 miliwn gan roddwr a "
-        "elwid yn Homer yn unig, ac roedd dros 3,500 o fyfyrwyr eisoes wedi bod yn Ysgolheigion Odyssey.[[cite:f16c-uchicago-moritz]]",
+        "benthyciadau a rhag gweithio yn ystod y tymor. Roedd y rhaglen wedi dechrau yn 2007 â rhodd o dua £50 miliwn (100 miliwn o ddoleri) gan roddwr a "
+        "elwid yn Homer yn unig, ac roedd dros 3,500 o fyfyrwyr eisoes wedi bod yn Ysgolheigion Odyssey.[[cite:f16c-uchicago-moritz,money-mw]]",
         "Talodd y rhodd newydd am astudio dramor, cyfoethogi academaidd ac interniaethau cyflogedig i bob un o Ysgolheigion "
         "Odyssey, a chododd bron ddeugain y cant ar nifer y disgyblion o ysgolion cyhoeddus Chicago a dderbynnir i’r Collegiate "
         "Scholars Program, sy’n eu paratoi am brifysgolion blaenaf y wlad. Rhoddodd Michael a Harriet hanner y swm a herio "
-        "cyn-fyfyrwyr, rhieni a chyfeillion y brifysgol i godi’r $50 miliwn arall.[[cite:f16c-uchicago-moritz]]",
+        "cyn-fyfyrwyr, rhieni a chyfeillion y brifysgol i godi’r £37 miliwn arall.[[cite:f16c-uchicago-moritz,money-mw]]",
         "Siaradodd Michael amdano yn yr un ysbryd ag y siaradodd am Rydychen. ‘My parents were both given scholarships, and "
         "the only way I could afford to come to the United States was on a student scholarship program,’ meddai. Galwodd y "
         "rhodd yn ffordd hwyr o ddiolch i bobl nad oedd erioed wedi eu hadnabod, ac ychwanegodd fod myfyrwyr mewn angen mawr "
@@ -514,7 +514,7 @@ _c("f16c-dwb-wedwards", ("DWB", "Y Bywgraffiadur"), "EDWARDS, WILLIAM (1719–17
     "ddechrau, yn eglwys Annibynnol yn 1745 gan ordeinio Edwards a Thomas William (1717–1765) yn gyd-fugeiliaid; mae ei enw "
     "fel William Edward ar lythyr 30 Mawrth 1745 o Eglwysilan at Gymdeithasfa Caeo; bu’n unig fugail wedi marw Thomas "
     "William; ysgrifennodd Thomas Morgan (1720–1799) hanes y bont, a helaethwyd gan Edwards; pedwar cynnig; costiodd y "
-    "pontydd £1,153 18s. 2c., colled o tua £600; daeth ei chynllun unigryw a’i harddwch prin ag enwogrwydd parhaol; roedd "
+    "pontydd £1,153 18s. 2c., colled o dua £600; daeth ei chynllun unigryw a’i harddwch prin ag enwogrwydd parhaol; roedd "
     "Pont-y-tŷ-pridd wedi cael ei henw ymhell cynt; pontydd hefyd yn y Betws a Wychtree; llawer o waith yn Sir Fynwy; "
     "contract i ailgodi pont Cas-gwent ond ni wnaeth; lladdwyd ei fab William yn Gibraltar; darllen pellach H. P. Richards "
     "(2006)."),

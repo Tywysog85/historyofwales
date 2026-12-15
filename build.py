@@ -23,6 +23,8 @@ import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page,
 PROWS.check(ROOT)  # stops at once, before the long build
 import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
 MILES.check(ROOT)  # stops at once if a distance in km has crept back in
+import pounds_rule as POUNDS  # noqa: E402  (pounds, never dollars, for money: src/pounds_rule.py, Ifan 15 Dec 2026)
+POUNDS.check(ROOT)  # stops at once if a dollar sign before a number has crept into page text
 import feelings_rule as FEEL  # noqa: E402  (no feelings in the site's own voice, Ifan 8 Dec 2026: src/feelings_rule.py)
 FEEL.warn(ROOT)  # warns only: lines where 'I' says how I feel
 import acts_date_rule as ACTSD  # noqa: E402  (Laws in Wales Acts dated 1535 and 1542: src/acts_date_rule.py, Ifan 7 Dec 2026)

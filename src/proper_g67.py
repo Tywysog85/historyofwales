@@ -719,8 +719,8 @@ CITES["g67-solt-tonys26"] = dict(short=("SOLT, 2026", "SOLT, 2026"), t="Success 
     url="https://solt.co.uk/2026-tony-nominations/", lang="en")
 CITES["g67-thr-levn"] = dict(short=("The Hollywood Reporter", "The Hollywood Reporter"), t="‘Beauty and the Beast’ Prequel Series in the Works at Disney+",
     by=("The Hollywood Reporter", "The Hollywood Reporter"),
-    note=("Josh Gad and Luke Evans, stars of Disney’s 2017 live-action Beauty and the Beast, which grossed more than $1 billion worldwide, were to make a prequel series for Disney+.",
-          "Roedd Josh Gad a Luke Evans, sêr ffilm fyw Disney Beauty and the Beast (2017), a enillodd dros $1 biliwn ledled y byd, i wneud cyfres ragarweiniol i Disney+."),
+    note=("Josh Gad and Luke Evans, stars of Disney’s 2017 live-action Beauty and the Beast, which grossed more than 1 billion dollars worldwide, were to make a prequel series for Disney+.",
+          "Roedd Josh Gad a Luke Evans, sêr ffilm fyw Disney Beauty and the Beast (2017), a enillodd dros 1 biliwn o ddoleri ledled y byd, i wneud cyfres ragarweiniol i Disney+."),
     url="https://www.hollywoodreporter.com/tv/tv-news/beauty-beast-prequel-series-works-at-disney-1282859/", lang="en")
 CITES["g67-gwr-kjnk"] = dict(short=("Guinness World Records", "Guinness World Records"), t="Most No.1s on the UK’s Official Classical Artist Albums Chart (female)",
     by=("Guinness World Records", "Guinness World Records"),

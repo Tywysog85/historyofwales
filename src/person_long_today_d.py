@@ -272,7 +272,7 @@ LONG["luke-evans"] = dict(
         "## Gods and heroes",
         "He was thirty when he broke into film in 2010, with five films in that first year, among them Clash of the Titans, where he played the god Apollo, Robin Hood and Tamara Drewe. Then came Aramis in The Three Musketeers and Zeus in Immortals, the villain of Fast & Furious 6, Bard the Bowman in Peter Jackson’s The Hobbit, played in his own Welsh accent, and Count Dracula.[[cite:g67-guardian-levn,g67-bbcw-levn,g67-wo-levn-bourne]]",
         "## Singer and star",
-        "In 2017 he was Gaston in Disney’s live-action Beauty and the Beast, which took more than a billion dollars around the world. He went on to release his first album, At Last, and in 2026 he was nominated for the Tony Award for Best Actor for Richard O’Brien’s Rocky Horror show on Broadway.[[cite:g67-thr-levn,g67-playbill-levn,g67-solt-tonys26]]",
+        "In 2017 he was Gaston in Disney’s live-action Beauty and the Beast, which took more than £770 million around the world (a billion dollars). He went on to release his first album, At Last, and in 2026 he was nominated for the Tony Award for Best Actor for Richard O’Brien’s Rocky Horror show on Broadway.[[cite:g67-thr-levn,g67-playbill-levn,g67-solt-tonys26,money-mw]]",
     ],
     cy=[
         "Talodd Luke Evans, y bachgen o Aberbargoed, am ei wersi canu ei hun a chanu ei ffordd i’r West End, yna i Hollywood fel Bard the Bowman yn The Hobbit a Gaston yn Beauty and the Beast, ac yn 2026 i enwebiad Tony ar Broadway.[[cite:g67-guardian-levn,g67-playbill-levn,g67-solt-tonys26]]",
@@ -288,7 +288,7 @@ LONG["luke-evans"] = dict(
         "## Duwiau ac arwyr",
         "Roedd yn dri deg oed pan dorrodd drwodd i fyd ffilm yn 2010, gyda phum ffilm yn y flwyddyn gyntaf honno, yn eu plith Clash of the Titans, lle chwaraeodd y duw Apollo, Robin Hood a Tamara Drewe. Yna daeth Aramis yn The Three Musketeers a Zeus yn Immortals, y dihiryn yn Fast & Furious 6, Bard the Bowman yn The Hobbit Peter Jackson, yn ei acen Gymreig ei hun, a’r Iarll Dracula.[[cite:g67-guardian-levn,g67-bbcw-levn,g67-wo-levn-bourne]]",
         "## Canwr a seren",
-        "Yn 2017 ef oedd Gaston yn ffilm fyw Disney Beauty and the Beast, a enillodd dros biliwn o ddoleri ledled y byd. Aeth ymlaen i ryddhau ei albwm cyntaf, At Last, ac yn 2026 cafodd ei enwebu am Wobr Tony yr Actor Gorau am sioe Rocky Horror Richard O’Brien ar Broadway.[[cite:g67-thr-levn,g67-playbill-levn,g67-solt-tonys26]]",
+        "Yn 2017 ef oedd Gaston yn ffilm fyw Disney Beauty and the Beast, a enillodd dros £770 miliwn ledled y byd (biliwn o ddoleri). Aeth ymlaen i ryddhau ei albwm cyntaf, At Last, ac yn 2026 cafodd ei enwebu am Wobr Tony yr Actor Gorau am sioe Rocky Horror Richard O’Brien ar Broadway.[[cite:g67-thr-levn,g67-playbill-levn,g67-solt-tonys26,money-mw]]",
     ],
     refs=[ENCYC],
 )
