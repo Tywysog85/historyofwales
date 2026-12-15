@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Whitland Abbey", "Abaty Hendy-gwyn",
+     "A new page on Whitland Abbey, the first Cistercian abbey of the Welsh, founded in 1140 and taken up by the Lord Rhys, the mother of Strata Florida, Strata Marcella and Cwm-hir, where princes of Deheubarth were buried.",
+     "Tudalen newydd ar Abaty Hendy-gwyn, abaty Sistersaidd cyntaf y Cymry, a sefydlwyd yn 1140 ac a gymerwyd dan nawdd yr Arglwydd Rhys, mam Ystrad Fflur, Ystrad Marchell a Chwm-hir, lle claddwyd tywysogion Deheubarth.",
+     "place-whitland-abbey.html"),
+    ("2026-12-15", "Strata Marcella Abbey", "Abaty Ystrad Marchell",
+     "A new page on Strata Marcella, the abbey of the princes of Powys by the Severn near Welshpool, founded in 1170 by Owain Cyfeiliog, prince and poet, who was buried there in 1197, and dug out in 1890 to show a church some 270 feet long.",
+     "Tudalen newydd ar Ystrad Marchell, abaty tywysogion Powys ar lan Hafren ger y Trallwng, a sefydlwyd yn 1170 gan Owain Cyfeiliog, tywysog a bardd, a gladdwyd yno yn 1197, ac a gloddiwyd yn 1890 gan ddangos eglwys tua 270 troedfedd o hyd.",
+     "place-strata-marcella.html"),
+    ("2026-12-15", "Talley Abbey Has Grown", "Abaty Talyllychau Wedi Tyfu",
+     "Talley Abbey has grown to a ten-minute read: the only abbey of the white canons in Wales, founded by the Lord Rhys between its two lakes, and the long fight of its canons to keep their lands.",
+     "Mae Abaty Talyllychau wedi tyfu’n ddarlleniad deng munud: yr unig abaty i’r canoniaid gwynion yng Nghymru, a sefydlwyd gan yr Arglwydd Rhys rhwng ei ddau lyn, a brwydr hir ei ganoniaid i gadw eu tiroedd.",
+     "place-talley.html"),
+    ("2026-12-15", "St Dogmaels Abbey Has Grown", "Abaty Llandudoch Wedi Tyfu",
+     "St Dogmaels Abbey has grown to a ten-minute read: the old church of Dogfael by the Teifi, the abbey of the monks of Tiron raised on its site, and the Sagranus stone, the first ogham inscription read in Wales.",
+     "Mae Abaty Llandudoch wedi tyfu’n ddarlleniad deng munud: hen eglwys Dogfael ar lan Teifi, abaty mynaich Tiron a godwyd ar ei safle, a charreg Sagranus, yr arysgrif ogam gyntaf a ddarllenwyd yng Nghymru.",
+     "place-st-dogmaels-abbey.html"),
     ("2026-12-14", "Jess Fishlock: a New Page", "Jess Fishlock: Tudalen Newydd",
      "A new page on Jess Fishlock, the girl from Llanrumney who won 166 caps and scored 48 goals for Wales, both records, won the Champions League twice and scored Wales’s first goal at a women’s major tournament.",
      "Tudalen newydd am Jess Fishlock, y ferch o Lanrhymni a enillodd 166 o gapiau a sgorio 48 gôl i Gymru, y ddau’n record, a enillodd Gynghrair y Pencampwyr ddwywaith ac a sgoriodd gôl gyntaf Cymru mewn twrnamaint mawr i fenywod.",

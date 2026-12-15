@@ -870,68 +870,6 @@ _c("f23c-lloyd2-iorwerth", LS, "A History of Wales, vol. II, chapter XVII, pp. 6
     "gwasanaethau ei eglwys gadeiriol a pharhau, mae’n debyg, waith adeiladu’r Esgob Peter."),
    L2)
 
-ADD["place:talley"] = dict(
-    en=[
-        "## Iorwerth, the Abbot Who Became Bishop",
-        "The princes of Deheubarth were not the only great men linked with Talyllychau. Of all its abbots the best remembered is "
-        "Iorwerth. When Bishop Geoffrey of St Davids died in 1214, the chapter chose Iorwerth, abbot of Talley, without a voice against "
-        "him, no doubt with Llywelyn’s goodwill, and King John, a few days after he had accepted the Great Charter, was forced to "
-        "agree.[[cite:f23c-lloyd2-iorwerth]]",
-        "Lloyd writes that Iorwerth was a good, simple man who filled his office well. He made peace between Welsh and English in time "
-        "of strife, reformed the services of his cathedral and probably carried on the building work of Bishop Peter. In 1217, when "
-        "Llywelyn was about to attack Haverford, it was Iorwerth, ‘the canon of Talley who had been made bishop of St. David’s’, who "
-        "stepped in for peace, and Llywelyn drew back on receiving twenty-four hostages from the townsmen.[[cite:f23c-lloyd2-iorwerth]]",
-        "## Charters and Abbots",
-        "The abbey was dedicated to the Blessed Virgin and Saint John the Baptist. Its first lands came from the princes of the South, "
-        "and Edward III later gave it a charter confirming a grant that they had made in the time of Henry III. Samuel Lewis wrote that "
-        "the abbey was so richly endowed that its abbots were little less powerful than the bishops of the diocese.[[cite:f23c-lewis-talley]]",
-        "One of them, Lewis adds, was confessor and secretary to Sir Rhys ap Thomas, and his influence was said to lie behind the part "
-        "that Rhys took for Henry Tudor, Earl of Richmond, who in 1485 became Henry VII. So the abbey of the Lord Rhys had a hand, by "
-        "tradition, in setting a king of Welsh blood on the throne.[[cite:f23c-lewis-talley]]",
-        "## Eight Canons at the End",
-        "The abbey lasted until the Dissolution, when it had eight canons and an income reckoned at £153 1s 4d. In 1773 the old "
-        "church of St Michael had fallen into decay, and the parishioners rebuilt it in the Grecian style at their own cost, taking "
-        "the stone mostly from the abbey ruins. The abbey’s great bell was sold to help pay for the work, and in Lewis’s day it hung "
-        "in Exeter Cathedral.[[cite:f23c-lewis-talley]]",
-        "## The Parish by the Lakes",
-        "In 1849 the parish had 1,068 people, living in two small villages, Talley and Cwmdu, and it held a small fair on 6 August. "
-        "There had once been five chapels of ease. Two of them were remembered only in the names of small fields, Mynwent Capel "
-        "Llanfihangel and Mynwent Capel Crist, the churchyards of St Michael’s and of Christ’s chapel, and the parish had chapels of "
-        "the Baptists and the Calvinistic Methodists.[[cite:f23c-lewis-talley]]",
-        "Lewis thought the abbey’s setting, in a rich vale among high hills, was peculiarly suited to devotion and quiet thought. The "
-        "tower of the Lord Rhys’s abbey still rises in that vale today, at the head of the two lakes that gave Talyllychau its "
-        "name.[[cite:f23c-lewis-talley]]",
-    ],
-    cy=[
-        "## Iorwerth, yr abad a ddaeth yn esgob",
-        "Nid tywysogion Deheubarth oedd yr unig wŷr mawr a gysylltid â Thalyllychau. O’i holl abadau, Iorwerth a gofir orau. Pan fu "
-        "farw’r Esgob Geoffrey o Dyddewi yn 1214, dewisodd y cabidwl Iorwerth, abad Talyllychau, heb un llais yn ei erbyn, gyda "
-        "ewyllys da Llywelyn mae’n siŵr, a gorfodwyd y Brenin John, ychydig ddyddiau wedi iddo dderbyn y Siarter Fawr, i "
-        "gytuno.[[cite:f23c-lloyd2-iorwerth]]",
-        "Mae Lloyd yn ysgrifennu bod Iorwerth yn ddyn da a syml a lanwodd ei swydd yn dda. Gwnâi heddwch rhwng Cymry a Saeson yn amser "
-        "cynnen, diwygiodd wasanaethau ei eglwys gadeiriol a pharhaodd, mae’n debyg, waith adeiladu’r Esgob Peter. Yn 1217, pan oedd "
-        "Llywelyn ar fin ymosod ar Hwlffordd, Iorwerth, canon Talyllychau a wnaed yn esgob Tyddewi, a gamodd i mewn er mwyn heddwch, a "
-        "thynnodd Llywelyn yn ôl ar dderbyn pedwar gwystl ar hugain gan wŷr y dref.[[cite:f23c-lloyd2-iorwerth]]",
-        "## Siarteri ac abadau",
-        "Cysegrwyd yr abaty i’r Forwyn Fair a Sant Ioan Fedyddiwr. Daeth ei diroedd cyntaf gan dywysogion y De, ac yn ddiweddarach rhoes "
-        "Edward III siarter iddo yn cadarnhau rhodd a wnaethant yn amser Harri III. Ysgrifennodd Samuel Lewis fod yr abaty wedi ei "
-        "waddoli mor gyfoethog fel nad oedd ei abadau fawr llai eu grym nag esgobion yr esgobaeth.[[cite:f23c-lewis-talley]]",
-        "Roedd un ohonynt, ychwanega Lewis, yn gyffeswr ac ysgrifennydd i Syr Rhys ap Thomas, a dywedid mai ei ddylanwad ef oedd y tu ôl "
-        "i’r rhan a gymerodd Rhys dros Harri Tudur, Iarll Richmond, a ddaeth yn 1485 yn Harri VII. Felly bu gan abaty’r Arglwydd Rhys "
-        "law, yn ôl traddodiad, mewn gosod brenin o waed Cymreig ar yr orsedd.[[cite:f23c-lewis-talley]]",
-        "## Wyth canon ar y diwedd",
-        "Parhaodd yr abaty hyd y Diddymiad, pan oedd ganddo wyth canon ac incwm a gyfrifid yn £153 1s 4c. Yn 1773 roedd hen eglwys Sant "
-        "Mihangel wedi mynd yn adfail, ac ailadeiladodd y plwyfolion hi yn null Groeg ar eu traul eu hunain, gan gymryd y cerrig yn "
-        "bennaf o adfeilion yr abaty. Gwerthwyd cloch fawr yr abaty i helpu talu am y gwaith, ac yn nydd Lewis roedd yn hongian yn "
-        "Eglwys Gadeiriol Caerwysg.[[cite:f23c-lewis-talley]]",
-        "## Y plwyf wrth y llynnoedd",
-        "Yn 1849 roedd 1,068 o bobl yn y plwyf, yn byw mewn dau bentref bach, Talyllychau a Chwm-du, a chynhelid ffair fach yno ar 6 "
-        "Awst. Bu yno unwaith bum capel anwes. Cofid dau ohonynt yn unig yn enwau caeau bach, Mynwent Capel Llanfihangel a Mynwent Capel "
-        "Crist, ac roedd gan y plwyf gapeli’r Bedyddwyr a’r Methodistiaid Calfinaidd.[[cite:f23c-lewis-talley]]",
-        "Tybiai Lewis fod safle’r abaty, mewn dyffryn bras ynghanol bryniau uchel, yn arbennig o addas i ddefosiwn a myfyrdod tawel. Mae "
-        "tŵr abaty’r Arglwydd Rhys yn dal i godi yn y dyffryn hwnnw heddiw, ym mhen y ddau lyn a roes i Dalyllychau ei enw.[[cite:f23c-lewis-talley]]",
-    ],
-)
 
 # ================================================================ towns/st-davids
 _c("f23c-lewis-stdavids", LEWS, "David’s (St.), city and parish, in A Topographical Dictionary of Wales (Dale – St. David’s)", LEWBY,
