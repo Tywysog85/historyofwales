@@ -1563,3 +1563,9 @@ T36S = {"town-aberdaron.html": "Aberdaron: The Pilgrims’ Village at the End of
         "place-kings-quoit-manorbier.html": "King’s Quoit, Manorbier: Neolithic Burial Chamber by the Sea"}
 assert all(len(v) <= 65 for v in T36S.values()), [v for v in T36S.values() if len(v) > 65]
 T.update(T36S)
+
+# 15 Dec: Welsh Remedies long reads whose page titles run past 65 characters (src/remedieshub.py)
+T37R = {"story-remedies-wounds.html": "Wounds and Broken Bones: How the Physicians of Myddfai Healed"}
+TC37R = {"story-remedies-oxymel.html": "Mêl, Finegr a Medd: Ocsimel a Meddyginiaethau’r Gegin"}
+assert all(len(v) <= 65 for v in list(T37R.values()) + list(TC37R.values()))
+T.update(T37R); TC.update(TC37R)
