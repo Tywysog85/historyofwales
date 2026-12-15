@@ -3,9 +3,9 @@
 FAQ = {
     "story-remedies-bites-and-burns.html": [
         ("What did the Physicians of Myddfai prescribe for the bite of a mad dog?",
-         "The Red Book gives ground ivy pounded with lard, or leeks and vinegar, or fennel seed and honey, laid on the bite. The later book adds an ointment of plantain, sheep’s sorrel, white of eggs, honey and old lard, cowslips or primrose in milk for nine days, and a plain diet of milk, water and buttermilk.",
+         "The Red Book gives ground ivy pounded with lard, or leeks and vinegar, or fennel seed and honey, laid on the bite. The later book adds an ointment of plantain, sheep’s sorrel, white of eggs, honey and old lard, cowslips in milk for nine days or primrose juice in milk nine times, and a plain diet of milk, water and buttermilk.",
          "Beth a ragnododd Meddygon Myddfai rhag brath ci cynddeiriog?",
-         "Mae’r Llyfr Coch yn rhoi eiddew’r ddaear wedi’i bwyo â bloneg, neu gennin a gwin egr, neu had ffenigl a mêl, ar y brath. Mae’r llyfr diweddarach yn ychwanegu eli o lydan y ffordd, y tringol, gwynwy, mêl a hen floneg, briellau mewn llaeth am naw diwrnod, a bwyd syml o lefrith, dŵr a llaeth enwyn."),
+         "Mae’r Llyfr Coch yn rhoi eiddew’r ddaear wedi’i bwyo â bloneg, neu gennin a gwin egr, neu had ffenigl a mêl, ar y brath. Mae’r llyfr diweddarach yn ychwanegu eli o lydan y ffordd, y tringol, gwynwy, mêl a hen floneg, briellau mewn llaeth am naw diwrnod neu naw pryd, a bwyd syml o lefrith, dŵr a llaeth enwyn."),
         ("How did the Physicians of Myddfai treat an adder bite?",
          "With plantain, ground ivy and olive oil, drunk and rubbed on the wound; with fennel, rue or wormwood in oil; with leeks and wine; and in some cures with a living red cock for a man, or a hen for a woman, held to the wound to draw out the venom.",
          "Sut y triniai Meddygon Myddfai frath gwiber?",
