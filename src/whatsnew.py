@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Ffynnon Fair: St Mary’s Well by the Elwy", "Ffynnon Fair: Ffynnon y Forwyn ar Lan Elwy",
+     "A new long read on Ffynnon Fair by the Elwy near St Asaph: a star-shaped holy well, the late medieval chapel of Our Lady around it, and the weddings held there until 1640.",
+     "Erthygl hir newydd am Ffynnon Fair ar lan Elwy ger Llanelwy: ffynnon sanctaidd ar lun seren, capel Mair o ddiwedd yr Oesoedd Canol o’i chwmpas, a’r priodasau a gynhaliwyd yno hyd 1640.",
+     "story-ffynnon-fair-cefn.html"),
+    ("2026-12-15", "Minera: the Lead Mountain", "Y Mwynglawdd: Mynydd y Plwm",
+     "A new long read on the lead mines above Wrexham, from the Minera miners Edward I sent to Devon in 1296 to the Cornish engine house over Meadow Shaft, 1,220 feet deep, the great limeworks and the village chapels.",
+     "Erthygl hir newydd am fwyngloddiau plwm uwchben Wrecsam, o’r mwynwyr a anfonodd Edward I i Ddyfnaint yn 1296 hyd at y tŷ injan Cernywaidd uwchben Siafft y Meadow, 1,220 troedfedd o ddyfnder, y gwaith calch mawr a chapeli’r pentref.",
+     "story-minera-lead-mountain.html"),
+    ("2026-12-15", "Llanwonno: the Church on the Mountain", "Llanwynno: yr Eglwys ar y Mynydd",
+     "A new long read on St Gwynno’s hilltop church above Mountain Ash, the graves of the runner Guto Nyth Brân and of Glanffrwd, the parish’s own historian, and the Nos Galan torch that still leaves Guto’s grave every New Year’s Eve.",
+     "Erthygl hir newydd am eglwys Sant Gwynno ar ben y bryn uwchben Aberpennar, beddau’r rhedwr Guto Nyth Brân a Glanffrwd, hanesydd y plwyf ei hun, a ffagl Nos Galan sy’n dal i adael bedd Guto bob Nos Galan.",
+     "story-llanwonno.html"),
     ("2026-12-15", "Four more Welsh dams and reservoirs", "Pedwar argae a chronfa arall yng Nghymru",
      "Four new ten-minute pages in English and Cymraeg: the Cardiff Bay Barrage, which turned the mudflats of the old coal port into a freshwater lake; Llys-y-frân in the Preseli foothills; Llandegfedd near Pontypool, filled from the Usk; and the three Taf Fawr reservoirs of Beacons, Cantref and Llwyn-on, built for Cardiff from 1886.",
      "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg: Morglawdd Bae Caerdydd, a drodd wastadeddau llaid yr hen borthladd glo yn llyn dŵr croyw; Llys-y-frân yng ngodre’r Preseli; Llandegfedd ger Pont-y-pŵl, a lenwir o afon Wysg; a thair cronfa Taf Fawr, y Bannau, Cantref a Llwyn-on, a godwyd i Gaerdydd o 1886.",
