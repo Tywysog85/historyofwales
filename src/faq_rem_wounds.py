@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Wounds, Broken Bones and Bleeding: How the Physicians of Myddfai Healed (15 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-wounds.html": [
+        ("Who were the Physicians of Myddfai?",
+         "Rhiwallon the Physician and his sons Cadwgan, Gruffudd and Einion, who served Rhys Gryg, lord of Dinefwr, in the early 13th century and wrote their cures down so that their knowledge would not be lost. Their descendants practised at Myddfai, near Llandovery, until the middle of the 18th century.",
+         "Pwy oedd Meddygon Myddfai?",
+         "Rhiwallon Feddyg a’i feibion Cadwgan, Gruffudd ac Einion, a wasanaethai Rys Gryg, arglwydd Dinefwr, ar ddechrau’r 13eg ganrif ac a ysgrifennodd eu meddyginiaethau rhag i’w gwybodaeth gael ei cholli. Bu eu disgynyddion yn feddygon ym Myddfai, ger Llanymddyfri, hyd ganol y 18fed ganrif."),
+        ("What were the three mortal wounds in the Laws of Hywel Dda?",
+         "A head broken so that the brain is seen; a stab to the body so that the bowels are seen; and a break in one of the four ‘pillars’ of the body, the two thighs and the two upper arms, so that the marrow is seen. Each was worth three pounds, and the court physician took a pound for treating one, or nine score pence with his maintenance.",
+         "Beth oedd y tair gweli angheuol yng Nghyfraith Hywel Dda?",
+         "Pen wedi’i dorri nes gweld yr ymennydd; trywaniad yn y corff nes gweld y perfedd; a thorri un o bedair colofn y corff, y ddwy forddwyd a’r ddwy fraich uchaf, nes gweld y mêr. Tair punt oedd gwerth pob un, a chymerai’r meddyg llys bunt am drin un, neu naw ugain ceiniog gyda’i ymborth."),
+        ("How did the Physicians of Myddfai stop bleeding?",
+         "The Red Book gives a drink of meadowsweet in cold water. The later book lays things on the wound: leek leaves with honey and wheaten flour, rue, a ball of broom rind bound in firmly, the powder of linen burned in vinegar, and for a cut main vein a piece of warmed salt beef that fills the wound.",
+         "Sut yr ataliai Meddygon Myddfai waedu?",
+         "Mae’r Llyfr Coch yn rhoi diod o erwain mewn dŵr oer. Mae’r llyfr diweddarach yn rhoi pethau ar y clwyf: dail cennin gyda mêl a chan gwenith, rhiw, pelen o risgl banadl wedi’i chlymu’n dynn, powdr lliain wedi’i losgi mewn finegr, ac i wythïen fawr doredig ddarn o gig eidion hallt wedi’i dwymo a lenwai’r clwyf."),
+        ("What did they do for an arrow-head stuck in the body?",
+         "The later book has a cure ‘For a thorn or arrow-head, which has entered a man’s body and cannot be extracted’: the roots or leaves of the spear thistle mixed with the white of an egg and laid on the wound to draw it out.",
+         "Beth a wnaent i ben saeth a fyddai’n sownd yn y corff?",
+         "Mae gan y llyfr diweddarach feddyginiaeth ‘Rhag draen neu saeth a el mewn dyn ag na ellir ei dynnu allan’: gwraidd neu ddail yr ysgall garw wedi’u cymysgu â gwyn wy a’u rhoi ar y clwyf i’w dynnu allan."),
+        ("How did they treat broken bones?",
+         "First the limb was bound. Then the patient drank comfrey, or celandine, with wine, pepper and honey for nine days, or powdered roasted acorns in milk and water, and a plaster of wine, honey, salt and rye meal went on the break.",
+         "Sut y trinient esgyrn toredig?",
+         "Yn gyntaf rhwymid yr aelod. Yna yfai’r claf lysiau’r cwlwm, neu’r melynllys, gyda gwin, pupur a mêl am naw diwrnod, neu fes rhost wedi’u malu mewn llaeth a dŵr, ac âi plastr o win, mêl, halen a blawd rhyg ar y toriad."),
+        ("What was eli clwyf?",
+         "Eli clwyf means wound salve. In the Welsh of the later Myddfai book it is a salve of rosin, wax, lard and verdigris, boiled on a slow fire, strained and kept in a covered lead vessel. Other wound salves were made of herbs such as plantain, feverfew and bugle boiled in unsalted butter.",
+         "Beth oedd eli clwyf?",
+         "Yng Nghymraeg llyfr diweddarach Myddfai mae’n eli o rosin, cwyr, hen floneg a rhwd gwyrdd, wedi’u berwi ar dân araf, eu hidlo a’u cadw mewn llestr plwm caeedig. Gwneid eli clwyfau eraill o lysiau fel llydan y ffordd, wermod wen a glesyn y coed wedi’u berwi mewn ymenyn heb halen."),
+    ],
+}

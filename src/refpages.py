@@ -1055,6 +1055,7 @@ SECTION_LINES = {
     "then-and-now.html": ("Old pictures beside the same places today.", "Hen luniau wrth ochr yr un lleoedd heddiw."),
     "welsh-overseas.html": ("The Cymry who made their mark across the world.", "Y Cymry a wnaeth eu marc ar draws y byd."),
     "royal-palaces.html": ("The courts of the kings and princes of Wales, and the stone forts before them.", "Llysoedd brenhinoedd a thywysogion Cymru, a’r caerau carreg o’u blaen."),
+    "remedies.html": ("The cures of the Physicians of Myddfai and the healers of Wales.", "Meddyginiaethau Meddygon Myddfai ac iachawyr Cymru."),
     "monuments.html": ("The cromlechs, standing stones and stone circles of Wales.", "Cromlechi, meini hirion a chylchoedd cerrig Cymru."),
     "dams-and-reservoirs.html": ("The dams and reservoirs of Wales and the valleys under the water.", "Argaeau a chronfeydd dŵr Cymru a’r cymoedd dan y dŵr."),
     "local-stories.html": ("The stories of one place, county by county, starting in Powys.", "Straeon un lle, sir wrth sir, gan ddechrau ym Mhowys."),
