@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Nine More Hillfort Pages", "Naw Tudalen Arall am Fryngaerau",
+     "Nine more ten-minute reads in English and Cymraeg on the hillforts of Wales: Moel Arthur, Penycloddiau, Moel Hiraddug and Pen y Corddyn in the hills of the north-east; Garn Fadryn, the rock of Llŷn; Braich y Dinas, the lost town on Penmaen Mawr; Pen y Gaer and its stone spikes above the Conwy; Craig Gwrtheyrn, Gwrtheyrn’s fort on the Teifi; and Ffridd Faldwyn above Montgomery.",
+     "Naw darlleniad deg munud arall yn Saesneg a Chymraeg am fryngaerau Cymru: Moel Arthur, Penycloddiau, Moel Hiraddug a Phen y Corddyn ym mryniau’r gogledd-ddwyrain; Garn Fadryn, craig Llŷn; Braich y Dinas, y dref goll ar Benmaen-mawr; Pen y Gaer a’i phigau carreg uwchben Conwy; Craig Gwrtheyrn, caer Gwrtheyrn ar Deifi; a Ffridd Faldwyn uwchben Trefaldwyn.",
+     "place-garn-fadryn.html"),
     ("2026-12-15", "The Lifeboat Crews of Wales", "Criwiau Badau Achub Cymru",
      "A new long read: the great rescues by Welsh lifeboat crews, from Frances Williams and the Anglesey Association of 1828 to the Hermina at Fishguard in 1920, the Excel off Moelfre in 1927, the Mumbles crew lost going to the Samtampa in 1947, and Richard Evans of Moelfre.",
      "Erthygl newydd: achubiadau mawr criwiau badau achub Cymru, o Frances Williams a Chymdeithas Môn 1828 i’r Hermina yn Abergwaun yn 1920, yr Excel oddi ar Foelfre yn 1927, criw’r Mwmbwls a gollwyd yn mynd at y Samtampa yn 1947, a Richard Evans o Foelfre.",
@@ -3109,6 +3113,7 @@ GROUPS = {
     "place-llangibby-castle.html": ['places/llangibby-castle', 'places/llys-gwenllian', 'places/nantcribba-castle'],
     "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
+    "2026-12-15|place-garn-fadryn.html": ['places/moel-arthur', 'places/penycloddiau', 'places/moel-hiraddug', 'places/pen-y-corddyn', 'places/garn-fadryn', 'places/braich-y-dinas', 'places/pen-y-gaer-llanbedr', 'places/craig-gwrtheyrn', 'places/ffridd-faldwyn'],
     "2026-12-14|place-breiddin.html": ['places/breiddin', 'places/llanymynech-hill', 'places/moel-y-gaer-rhosesmor', 'places/foel-fenlli', 'places/pen-dinas', 'places/garn-boduan', 'places/dinas-dinlle', 'places/twmbarlwm', 'places/sudbrook'],
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
     "2026-12-08|place-dolforwyn.html": ['3d/dolforwyn', '3d/cwmhir', 'places/dolforwyn'],

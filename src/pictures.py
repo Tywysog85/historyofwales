@@ -142,6 +142,15 @@ PAGE = {
     "place-dinas-dinlle.html": "c:Roundhouse at Dinas Dinlle hill fort - geograph.org.uk - 7728373.jpg",  # hillforts batch 1, 14 Dec 2026
     "place-twmbarlwm.html": "c:Heading northeast towards Castle Mound on Twmbarlwm above Risca - geograph.org.uk - 7940573.jpg",  # hillforts batch 1, 14 Dec 2026
     "place-sudbrook.html": "c:Sudbrook Camp - geograph.org.uk - 7316516.jpg",  # hillforts batch 1, 14 Dec 2026
+    "place-moel-arthur.html": "c:Aerial image of Moel Arthur - Awyrlun o Foel Arthur; Bryniau Clwyd SSSI; Mehefin 2023 02.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-penycloddiau.html": "c:Bryngaer Penycloddiau Hillfort; Bryniau Clwyd; Gogledd Cymru North Wales 02.JPG",  # hillforts batch 2, 15 Dec 2026
+    "place-moel-hiraddug.html": "c:Bryngaer Geltaidd Moel Hiraddug ger Diserth, Sir Ddinbych, Cymru (Wales) - o fewn AONB Bryniau Clwyd (Clwydian Hills) 06.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-pen-y-corddyn.html": "c:Pen y Corddyn Mawr - geograph.org.uk - 3253720.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-garn-fadryn.html": "c:Iron Age Hillfort, Carn Fadryn - geograph.org.uk - 4143734.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-braich-y-dinas.html": "c:Braich y Dinas, Penmaenmawr 18c, Cymru - Wales.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-pen-y-gaer-llanbedr.html": "c:Chevaux de frise, Pen-y-gaer hill fort - geograph.org.uk - 2829430.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-craig-gwrtheyrn.html": "c:Craig-gwrtheyrn Camp - geograph.org.uk - 723901.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-ffridd-faldwyn.html": "c:Ffridd Faldwyn hillfort - geograph.org.uk - 1115125.jpg",  # hillforts batch 2, 15 Dec 2026
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals, Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
@@ -618,6 +627,24 @@ PAGE.update({
 # The Bruts (src/bruts.py) and the old books of Wales, one page each (src/oldbooks.py): the picture at the top of each page.
 _CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 EXTRA.update({
+    "Aerial image of Moel Arthur - Awyrlun o Foel Arthur; Bryniau Clwyd SSSI; Mehefin 2023 02.jpg": ("Llywelyn2000", "CC BY-SA 4.0", _BYSA + "4.0",
+        "Moel Arthur and the ramparts of its hillfort from the air", "Moel Arthur a rhagfuriau ei bryngaer o’r awyr"),
+    "Bryngaer Penycloddiau Hillfort; Bryniau Clwyd; Gogledd Cymru North Wales 02.JPG": ("Llywelyn2000", "CC BY-SA 3.0", _BYSA + "3.0",
+        "The ramparts of Penycloddiau on the Clwydian Range", "Rhagfuriau Penycloddiau ar Fryniau Clwyd"),
+    "Bryngaer Geltaidd Moel Hiraddug ger Diserth, Sir Ddinbych, Cymru (Wales) - o fewn AONB Bryniau Clwyd (Clwydian Hills) 06.jpg": ("Llywelyn2000", "CC BY-SA 4.0", _BYSA + "4.0",
+        "The hillfort on Moel Hiraddug above Dyserth", "Y fryngaer ar Foel Hiraddug uwchben Dyserth"),
+    "Pen y Corddyn Mawr - geograph.org.uk - 3253720.jpg": ("Rude Health", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Pen y Corddyn Mawr, the hill of the fort, above the Dulas valley", "Pen y Corddyn Mawr, bryn y gaer, uwchben dyffryn Dulas"),
+    "Iron Age Hillfort, Carn Fadryn - geograph.org.uk - 4143734.jpg": ("Chris Andrews", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The stone ramparts of the hillfort on Garn Fadryn", "Rhagfuriau cerrig y fryngaer ar Garn Fadryn"),
+    "Braich y Dinas, Penmaenmawr 18c, Cymru - Wales.jpg": ("Unknown artist, 18th century", "Public domain", _PD,
+        "An eighteenth-century drawing of the walls and houses of Braich y Dinas", "Llun o’r ddeunawfed ganrif o furiau a thai Braich y Dinas"),
+    "Chevaux de frise, Pen-y-gaer hill fort - geograph.org.uk - 2829430.jpg": ("Jonathan Wilkins", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The upright stone spikes outside the ramparts of Pen y Gaer", "Y pigau carreg ar eu sefyll y tu allan i ragfuriau Pen y Gaer"),
+    "Craig-gwrtheyrn Camp - geograph.org.uk - 723901.jpg": ("Marion Phillips", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The entrance and ramparts of Craig Gwrtheyrn above the Teifi", "Mynedfa a rhagfuriau Craig Gwrtheyrn uwchben Teifi"),
+    "Ffridd Faldwyn hillfort - geograph.org.uk - 1115125.jpg": ("Derek Harper", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The summit of Ffridd Faldwyn hillfort above Montgomery", "Copa bryngaer Ffridd Faldwyn uwchben Trefaldwyn"),
     "Breidden Hill - geograph.org.uk - 676305.jpg": ("John Horner", "CC BY-SA 2.0", _BYSA + "2.0",
         "The summit of Breidden Hill, crowned by the Breiddin hillfort", "Copa Bryn y Breiddin, a bryngaer y Breiddin arno"),
     "Llanymynech Hill - geograph.org.uk - 3296936.jpg": ("Rude Health", "CC BY-SA 2.0", _BYSA + "2.0",
