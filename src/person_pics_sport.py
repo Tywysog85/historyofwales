@@ -242,9 +242,92 @@ PICS = {
 }
 
 
-def place(long, pics_map=None, src="src/person_pics_sport.py", tag="sport"):
-    """Put each person's pictures into their story: after the first paragraph of evenly spaced chapters.
+AT = {  # (person id, Commons file) -> a phrase from the English text the picture belongs beside (see place())
+    ('jpr-williams', 'The British Lions team lifts the trophy after beating the French team in Mont de Marsan JPR Williams extrem left.jpg'):
+        'He kept playing for Bridgend and then Tondu',
+    ('mark-hughes', 'Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg'):
+        'By then he had already taken charge of his country',
+    ('ian-woosnam', 'Woosnam.JPG'):
+        'In 2008, his first season among the seniors',
+    ('ian-rush', 'Ian Rush en Terry Yorath.jpg'):
+        'He played 73 times for Wales',
+    ('mark-hughes', 'Old Trafford - geograph.org.uk - 3893530.jpg'):
+        'He made his first-team debut against Oxford United',
+    ('neville-southall', 'Neville Southall at the third AUOB Cymru National March for Welsh Independence 7 September 2019.jpg'):
+        'Since he stopped playing he has coached',
+    ('gareth-edwards', 'Gareth Edwards 2014.jpg'):
+        'He was BBC Wales Sports Personality',
+    ('gareth-edwards', 'Gareth Edwards Statue in Cardiff 2013.jpg'):
+        'In 2001 he was voted the greatest',
+    ('barry-john', 'Cardiff Arms Park (25551339775).jpg'):
+        'His first cap came in December 1966',
+    ('billy-meredith', 'Billy Meredith, the famous Welsh footballer, with Glynceiriog team members (11219662514).jpg'):
+        'Billy Meredith came from the part of Wales',
+    ('billy-meredith', 'Meredith shirt.jpg'):
+        'He was first-choice right winger for Wales',
+    ('colin-jackson', 'Colin Jackson.jpg'):
+        'He retired in 2003, after 17 years',
+    ('liam-williams', 'Clydach Road looking east, Clydach Vale, Rhondda (4641139).jpg'):
+        'Liam Williams was born in 1992',
+    ('mark-williams-snooker', 'Mark Williams Snooker Club, Tredegar - geograph.org.uk - 3638471.jpg'):
+        'Every one of those titles began in a village',
+    ('phil-bennett', 'Felinfoel Rugby Club - geograph.org.uk - 1497504.jpg'):
+        'Phil Bennett was born there on 24 October 1948',
+}
+
+import re as _re  # noqa: E402
+
+# Words that say nothing about what a picture shows (months, "photographed", small words): left out when matching.
+_SKIP = set("""the a an of in at on and to from by for with where his her their was were is are be been photographed
+picture about between who which as its it this that after before into over under near seen view looking front
+january february march april may june july august september october november december
+taken made drawn painted engraved old new one two three first last day year years time also there here
+wales welsh team match against playing played player players named above home club great beating second top open
+winning won""".split())
+
+
+def _words(t):
+    t = _re.sub(r"\[\[cite:[^\]]*\]\]", " ", t).replace("’s", "").replace("'s", "")
+    return {w for w in (x.lower() for x in _re.findall(r"[^\W\d_][\w’'-]{2,}|\d{4}", t)) if w not in _SKIP}
+
+
+def _best_spot(en, cap, name, taken, at=None):
+    """The paragraph (index in en) that best matches a picture's caption: shared words, rarer words count more.
+    Returns (index, score); score 0 means nothing in the story ties to the picture."""
+    first = next(i for i, a in enumerate(en) if a.startswith("## "))
+    paras = [i for i, a in enumerate(en) if i > first and not a.startswith(("## ", "!! ", "|| ", "-> ", "> "))]
+    if at:  # a phrase given by hand: the first free paragraph that holds it
+        for i in paras:
+            if at in en[i] and not any(abs(i - t) < 2 for t in taken):
+                return i, 99.0
+    bags = {i: _words(en[i]) for i in paras}
+    want = _words(cap) - name
+    best, score = None, 0.0
+    for i in paras:
+        if any(abs(i - t) < 2 for t in taken):
+            continue
+        sc = sum(1.0 / sum(1 for b in bags.values() if w in b) for w in want & bags[i])
+        if sc > score + 1e-9:
+            best, score = i, sc
+    return best, score
+
+
+UNTIED = []  # pictures whose caption matches nothing in the story (filled at build time; the build prints them)
+
+
+TIED = 0.5  # a weaker match than this is not trusted: the picture is placed as before and listed in UNTIED
+
+
+def place(long, pics_map=None, src="src/person_pics_sport.py", tag="sport", at=None):
+    """Put each person's pictures into their story, each one after the paragraph that tells what it shows
+    (Ifan, 15 Dec 2026: a picture of Dylan Thomas's birthplace had landed in a chapter about a wedding in New York).
+    A picture is matched to the paragraph that shares the most (and rarest) words with its caption; a picture that
+    matches nothing goes after the first paragraph of an evenly spaced chapter, as before, and is listed in UNTIED.
+    The Cymraeg picture goes in the same chapter, the same number of paragraphs in. at[(person id, Commons file)] =
+    a phrase from the English text puts that picture after the paragraph holding it (for pictures the matching misses).
     Other batches (src/person_pics_<batch>.py) call this with their own PICS, file name and key tag."""
+    if pics_map is None:
+        at = AT
     for pid, pics in (PICS if pics_map is None else pics_map).items():
         if pid not in long:
             raise SystemExit(f"{src}: '{pid}' has no write-up to put pictures in")
@@ -255,14 +338,38 @@ def place(long, pics_map=None, src="src/person_pics_sport.py", tag="sport"):
         hc = [i for i, a in enumerate(cy) if a.startswith("## ")]
         if len(he) != len(hc) or not he:
             raise SystemExit(f"{src}: '{pid}' needs the same chapters in English and Cymraeg")
+        name = _words(pid.replace("-", " "))
+        taken = [i for i, a in enumerate(en) if a.startswith("!! ")]
         n = len(pics)
         spots = sorted({min(len(he) - 1, round((k + 1) * len(he) / (n + 1))) for k in range(n)})
-        while len(spots) < n:  # a short story with few chapters: the rest go after the last chapter's first paragraph
+        while len(spots) < n:
             spots.append(len(he) - 1)
-        for k in reversed(range(n)):
+        where = {}  # picture number -> paragraph index in en to go after
+        hint = lambda k: (at or {}).get((pid, pics[k][0]))  # noqa: E731
+        order = sorted(range(n), key=lambda k: -_best_spot(en, pics[k][4], name, [], hint(k))[1])
+        for k in order:
+            i, sc = _best_spot(en, pics[k][4], name, taken, hint(k))
+            if hint(k) and sc < 99:
+                raise SystemExit(f"{src}: AT phrase for '{pid}' / {pics[k][0]} is not in the English text")
+            if i is None or sc < TIED:
+                i = min(he[spots[k]] + 1, len(en) - 1)
+                while i < len(en) - 1 and (en[i].startswith(("!! ", "|| ", "-> ", "> ", "## "))
+                                           or any(abs(i - t) < 2 for t in taken)):
+                    i += 1
+                UNTIED.append((src, pid, pics[k][4]))
+            where[k] = i
+            taken.append(i)
+
+        def cy_spot(i):  # same chapter, same number of paragraphs in (kept inside the chapter)
+            c = max([c for c, h in enumerate(he) if h < i], default=0)
+            off = i - he[c]
+            end = hc[c + 1] - 1 if c + 1 < len(hc) else len(cy) - 1
+            return min(hc[c] + off, end)
+
+        for k in sorted(range(n), key=lambda k: (-where[k], -k)):
             key = f"{tag}-{k + 1}"
             figs[key] = pics[k]
-            i, j = he[spots[k]], hc[spots[k]]
-            en.insert(min(i + 2, len(en)), "!! " + key)
-            cy.insert(min(j + 2, len(cy)), "!! " + key)
+            en.insert(where[k] + 1, "!! " + key)
+        for k in sorted(range(n), key=lambda k: (-cy_spot(where[k]), -where[k], -k)):
+            cy.insert(cy_spot(where[k]) + 1, "!! " + f"{tag}-{k + 1}")
         long[pid] = dict(x, en=en, cy=cy, figs=figs)
