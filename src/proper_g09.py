@@ -669,7 +669,7 @@ CITES["g09-graces-dowlaisco"] = dict(
     by=("Grace’s Guide to British Industrial History", "Grace’s Guide to British Industrial History"),
     note=("Founded in 1759 by a partnership of nine, Dowlais had the second coke-fuelled blast furnace in south Wales. By 1815 "
           "it was the largest iron producer in the world, and a contract for iron rail in 1821 did much for its success; in "
-          "1845 it employed 7,300 people and its 18 furnaces made 89,000 tonnes of iron a year. The Goat Mill, a powerful new "
+          "1845 it employed 7,300 people and its 18 furnaces made 89,000 tons of iron a year. The Goat Mill, a powerful new "
           "mill for large rails, was built in 1857–9. Dowlais was the first licensee of the Bessemer process, in the 1850s, "
           "and the first Bessemer steel was rolled there in 1865.",
           "Sefydlwyd Dowlais yn 1759 gan bartneriaeth o naw, ac yno yr oedd yr ail ffwrnais chwyth golosg yn ne Cymru. Erbyn "
