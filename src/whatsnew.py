@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Penrhys: The Shrine of Our Lady on the Rhondda Hill", "Penrhys: Cysegrfa Mair ar Fryn y Rhondda",
+     "The Head of Rhys on the ridge between the two Rhondda valleys, named for Rhys ap Tewdwr: the grange of Llantarnam, the holy well of Ffynnon Fair, the poems of Gwilym Tew and Lewys Morgannwg, and the image of Our Lady that was taken to London and burned in 1538.",
+     "Pen Rhys ar y grib rhwng dau gwm y Rhondda, a enwyd ar ôl Rhys ap Tewdwr: maenor Llantarnam, ffynnon sanctaidd Ffynnon Fair, cerddi Gwilym Tew a Lewys Morgannwg, a delw Mair a aed â hi i Lundain a’i llosgi yn 1538.",
+     "story-penrhys.html"),
+    ("2026-12-15", "The Hand-Bells of the Welsh Saints", "Clychau Llaw Saint Cymru",
+     "Bangu, the bell of Dewi at Glascwm, the bell Teilo brought from Jerusalem, and the small iron and bronze bells of Gwynhoedl, Ceneu and Cystennin that still survive: the saints’ bells that were sworn upon in Welsh law and rung before the dead.",
+     "Bangu, cloch Dewi yng Nglasgwm, y gloch a ddaeth Teilo o Gaersalem, a chlychau bach haearn ac efydd Gwynhoedl, Ceneu a Chystennin sy’n goroesi o hyd: clychau’r saint y tyngid arnynt yng nghyfraith Cymru ac a genid o flaen y meirw.",
+     "story-saints-bells.html"),
+    ("2026-12-15", "The Lords of Afan: the House of Iestyn ap Gwrgant", "Arglwyddi Afan: Tŷ Iestyn ap Gwrgant",
+     "The Welsh lords who kept the hills between the Neath and the Afan for two centuries after the Normans came: Morgan ap Caradog, who led Gerald of Wales over the quicksands, Morgan Gam, who fought for Llywelyn the Great, and the charter of Aberavon under its seal of three chevrons.",
+     "Yr arglwyddi Cymreig a gadwodd y bryniau rhwng Nedd ac Afan am ddwy ganrif wedi dyfod y Normaniaid: Morgan ap Caradog, a dywysodd Gerallt Gymro dros y traeth byw, Morgan Gam, a ymladdodd dros Lywelyn Fawr, a siarter Aberafan dan ei sêl o dri cheibr.",
+     "story-lords-of-afan.html"),
     ("2026-12-14", "Jess Fishlock: a New Page", "Jess Fishlock: Tudalen Newydd",
      "A new page on Jess Fishlock, the girl from Llanrumney who won 166 caps and scored 48 goals for Wales, both records, won the Champions League twice and scored Wales’s first goal at a women’s major tournament.",
      "Tudalen newydd am Jess Fishlock, y ferch o Lanrhymni a enillodd 166 o gapiau a sgorio 48 gôl i Gymru, y ddau’n record, a enillodd Gynghrair y Pencampwyr ddwywaith ac a sgoriodd gôl gyntaf Cymru mewn twrnamaint mawr i fenywod.",
