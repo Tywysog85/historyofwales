@@ -183,7 +183,7 @@ PICS = {
         fig('Aerial view of Caerleon Roman amphitheatre.jpg', 'Cadw', SA3,
             'The Roman amphitheatre at Caerleon on the Usk from the air, 2010. The oldest accounts put Arthur’s court at Caerleon.',
             'Yr amffitheatr Rufeinig yng Nghaerllion ar Wysg o’r awyr, 2010. Mae’r hanesion hynaf yn gosod llys Arthur yng Nghaerllion.', 1024, 683),
-        fig("Arthur Joseph Gaskin - Kilhwych, The King's Son - Google Art Project.jpg", 'Arthur Joseph Gaskin', PD,
+        fig("Arthur_Joseph_Gaskin_-_Kilhwych,_The_King's_Son_-_Google_Art_Project.jpg", 'Arthur Joseph Gaskin', PD,
             '“Kilhwych, the King’s Son”, Culhwch riding to Arthur’s court, painted by Arthur Joseph Gaskin, 1901.',
             '“Kilhwych, the King’s Son”, Culhwch yn marchogaeth i lys Arthur, paentiad gan Arthur Joseph Gaskin, 1901.', 3582, 6022),
     ],
