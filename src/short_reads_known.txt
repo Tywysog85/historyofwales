@@ -318,7 +318,6 @@ texts/red-nef
 texts/red-tri-dyn
 texts/rhagoriaeth-gwallawg
 texts/rhydyrchafwy-duw
-texts/rhyfeddaf-na-chiawr
 texts/romani-kar
 texts/saints-descent
 texts/seisyll-arglwydd-rhys

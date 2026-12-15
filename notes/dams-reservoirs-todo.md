@@ -22,12 +22,12 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [x] Ffestiniog pumped storage: Llyn Stwlan and Tanygrisiau (1963, the first big pumped storage in Britain), live 14 Dec: /en/places/ffestiniog-stwlan
 - [x] Dinorwig power station, Marchlyn Mawr and Llyn Peris (1984, "Electric Mountain"), live 14 Dec: /en/places/electric-mountain
 - [x] Nant-y-moch and the Rheidol hydro scheme (1964), live 14 Dec: /en/places/nant-y-moch
-- [ ] Cardiff Bay Barrage (1999)
-- [ ] Llys-y-frân (1971, Pembrokeshire)
-- [ ] Llandegfedd (1964, Monmouthshire)
+- [x] Cardiff Bay Barrage (1999), live 15 Dec: /en/places/cardiff-bay-barrage
+- [x] Llys-y-frân (1971, Pembrokeshire), live 15 Dec: /en/places/llys-y-fran
+- [x] Llandegfedd (1964, Monmouthshire), live 15 Dec: /en/places/llandegfedd
 
 ### Tier 2: the valley reservoirs that served the towns
-- [ ] Taf Fawr: Beacons, Cantref and Llwyn-on (1890s–1926, for Cardiff)
+- [x] Taf Fawr: Beacons, Cantref and Llwyn-on (1890s–1926, for Cardiff), live 15 Dec: /en/places/taf-fawr
 - [ ] Taf Fechan: Pontsticill and Pentwyn (1863, 1927, for Merthyr)
 - [ ] Upper and Lower Neuadd (Brecon Beacons, for Merthyr)
 - [ ] Talybont Reservoir (1939, for Newport)
