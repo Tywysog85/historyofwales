@@ -65,7 +65,7 @@ Checks and tidying:
 ## Waiting on Ifan
 
 - The Twelve Ages ebook: final (1 Dec); Ifan checks outside proofs, then uploads it to the Ko-fi Shop (£4.99).
-- Shop: sellers chosen 1 Dec (Ko-fi Shop for ebooks, Redbubble for prints); Ifan uploads the 11 prints in `D:\Website\Redbubble prints` (Conwy when he finishes it) and sends both shop links for the Buy buttons; the donation button mockups.
+- Shop: sellers chosen 1 Dec (Ko-fi Shop for ebooks, Redbubble for prints); Ifan uploads the 11 prints in `D:\Website\Redbubble prints` (Conwy and Dolbadarn models finished 15 Dec: retake their prints) and sends both shop links for the Buy buttons; the donation button mockups.
 - Testing the site with people new to it (navigation review item 18).
 - Library full texts of the pre-1900 defenders' books (Kelton, Powel, Lewis, Rowlands, John Williams, Probert, Rice Rees, Evan Evans, Drych y Prif Oesoedd), if wanted.
 - The Myvyrian Archaiology: fetch it via the PC?
