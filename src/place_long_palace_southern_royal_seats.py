@@ -185,12 +185,12 @@ _l("srs-lloyd-afan-later", "II", "pp. 674, 700, 703, 712", _V2,
    "Morgan Gam inherited Rhwng Nedd ac Afan from his father, Morgan ap Caradog ab Iestyn; in 1244 Gruffudd ap Gwenwynwyn’s "
    "English leanings brought an invasion of Cyfeiliog, and a royal letter names Tafolwern (‘Walwar’); on 5 February 1245 "
    "Herbert fitz Matthew was struck by a stone in a pass between Margam and Aberavon and fell to the warriors of Rhwng Nedd "
-   "ac Afan; Morgan Gam was succeeded at Baglan by his son Morgan, who left two sons, Lleision ap Morgan and Morgan Fychan "
-   "(died 1288), who followed him in turn in the Welsh lordship of Afan.",
+   "ac Afan; Morgan Gam (died 1241) left two sons, Lleision ap Morgan and Morgan Fychan "
+   "(died 1288), who followed him in turn (Lloyd’s footnote; the Dictionary of Welsh Biography calls Morgan Fychan son of Morgan Gam) in the Welsh lordship of Afan.",
    "Etifeddodd Morgan Gam Rwng Nedd ac Afan gan ei dad, Morgan ap Caradog ab Iestyn; yn 1244 daeth goresgyniad ar "
    "Gyfeiliog oherwydd tueddiadau Seisnig Gruffudd ap Gwenwynwyn, ac mae llythyr brenhinol yn enwi Tafolwern (‘Walwar’); "
    "ar 5 Chwefror 1245 trawyd Herbert fitz Matthew gan garreg mewn bwlch rhwng Margam ac Aberafan a syrthiodd i ryfelwyr "
-   "Rhwng Nedd ac Afan; dilynwyd Morgan Gam ym Maglan gan ei fab Morgan, a adawodd ddau fab, Lleision ap Morgan a Morgan "
+   "Rhwng Nedd ac Afan; gadawodd Morgan Gam (bu farw 1241) ddau fab, Lleision ap Morgan a Morgan "
    "Fychan (bu farw 1288), a’i dilynodd yn eu tro yn arglwyddiaeth Gymreig Afan.")
 
 _l("srs-lloyd-1116", "II", "p. 434", _V2,
@@ -621,7 +621,7 @@ LONG["southern-royal-seats"] = dict(
         "Iorwerth well against the Clare lords of Glamorgan. He died in 1241 and was buried at Margam.[[cite:srs-dwb-morgan-gam]] "
         "In 1245 the warriors of Rhwng Nedd ac Afan caught the English knight Herbert fitz Matthew in a pass between "
         "Margam and Aberavon, and he fell to a stone.[[cite:srs-lloyd-afan-later]] Morgan Gam’s line went on through his "
-        "son Morgan and his grandsons Lleision and Morgan Fychan.[[cite:srs-lloyd-afan-later]]",
+        "two sons, Lleision and Morgan Fychan, who held Afan in turn.[[cite:srs-lloyd-afan-later]]",
         "The castle of Aberavon stood beside St Mary’s church. The map of 1876 still showed it as a great rectangle about "
         "55 metres by 46 inside a ditch some 13.5 metres wide, larger than Plas Baglan. Its last traces went in 1895 under "
         "new terraces, and the streets were named for it, Castle Street and Bailey Street. Long after the lords were gone "
@@ -844,8 +844,8 @@ LONG["southern-royal-seats"] = dict(
         "Dychwelodd ei fab Morgan Gam at ffordd ei dad o sefyll gyda’r tywysogion Cymreig, a gwasanaethodd Lywelyn ab "
         "Iorwerth yn dda yn erbyn arglwyddi Clare Morgannwg. Bu farw yn 1241 a’i gladdu ym Margam.[[cite:srs-dwb-morgan-gam]] "
         "Yn 1245 daliodd rhyfelwyr Rhwng Nedd ac Afan y marchog Seisnig Herbert fitz Matthew mewn bwlch rhwng Margam ac "
-        "Aberafan, a syrthiodd dan garreg.[[cite:srs-lloyd-afan-later]] Aeth llinach Morgan Gam ymlaen drwy ei fab Morgan a’i "
-        "wyrion Lleision a Morgan Fychan.[[cite:srs-lloyd-afan-later]]",
+        "Aberafan, a syrthiodd dan garreg.[[cite:srs-lloyd-afan-later]] Aeth llinach Morgan Gam ymlaen drwy ei ddau "
+        "fab, Lleision a Morgan Fychan, a ddaliodd Afan y naill ar ôl y llall.[[cite:srs-lloyd-afan-later]]",
         "Safai castell Aberafan wrth ymyl eglwys y Santes Fair. Dangosai map 1876 ef o hyd fel petryal mawr tua 55 metr wrth "
         "46 o fewn ffos tua 13.5 metr o led, yn fwy na Phlas Baglan. Aeth ei olion olaf yn 1895 dan derasau newydd, ac "
         "enwyd y strydoedd ar ei ôl, Castle Street a Bailey Street. Ymhell wedi i’r arglwyddi fynd cadwai’r dref Gwnstabl y "
