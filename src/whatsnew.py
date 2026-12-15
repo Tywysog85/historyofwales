@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "The Lifeboat Crews of Wales", "Criwiau Badau Achub Cymru",
+     "A new long read: the great rescues by Welsh lifeboat crews, from Frances Williams and the Anglesey Association of 1828 to the Hermina at Fishguard in 1920, the Excel off Moelfre in 1927, the Mumbles crew lost going to the Samtampa in 1947, and Richard Evans of Moelfre.",
+     "Erthygl newydd: achubiadau mawr criwiau badau achub Cymru, o Frances Williams a Chymdeithas Môn 1828 i’r Hermina yn Abergwaun yn 1920, yr Excel oddi ar Foelfre yn 1927, criw’r Mwmbwls a gollwyd yn mynd at y Samtampa yn 1947, a Richard Evans o Foelfre.",
+     "story-lifeboat-rescues.html"),
+    ("2026-12-15", "Shipwrecks, Wreckers and Smugglers of the Welsh Coast", "Llongddrylliadau, Ysbeilwyr a Smyglwyr Arfordir Cymru",
+     "A new long read: cove-by-cove stories of the Welsh coast, from the Crigyll robbers and Lewis Morris’s ballad of 1741 to the smugglers of Llŷn, Gower and Barry, the Rothsay Castle in 1831 and the Royal Charter storm at Moelfre in 1859.",
+     "Erthygl newydd: straeon cildraeth wrth gildraeth arfordir Cymru, o Ladron Crigyll a baled Lewis Morris yn 1741 i smyglwyr Llŷn, Gŵyr a’r Barri, y Rothsay Castle yn 1831 a storm y Royal Charter ym Moelfre yn 1859.",
+     "story-shipwrecks-wreckers-smugglers.html"),
+    ("2026-12-15", "The Scotch Cattle", "Y Teirw Scotch",
+     "A new long read: the secret night herds of the colliers and ironworkers of the Gwent valleys, 1822–1835, their horns, warnings and night visits, the Nantyglo campaign of 1832, and the road to the Chartist rising of 1839.",
+     "Erthygl newydd: gyrroedd nos dirgel glowyr a gweithwyr haearn cymoedd Gwent, 1822–1835, eu cyrn, eu rhybuddion a’u hymweliadau nos, ymgyrch Nant-y-glo yn 1832, a’r ffordd at wrthryfel y Siartwyr yn 1839.",
+     "story-scotch-cattle.html"),
     ("2026-12-15", "Whitland Abbey", "Abaty Hendy-gwyn",
      "A new page on Whitland Abbey, the first Cistercian abbey of the Welsh, founded in 1140 and taken up by the Lord Rhys, the mother of Strata Florida, Strata Marcella and Cwm-hir, where princes of Deheubarth were buried.",
      "Tudalen newydd ar Abaty Hendy-gwyn, abaty Sistersaidd cyntaf y Cymry, a sefydlwyd yn 1140 ac a gymerwyd dan nawdd yr Arglwydd Rhys, mam Ystrad Fflur, Ystrad Marchell a Chwm-hir, lle claddwyd tywysogion Deheubarth.",
