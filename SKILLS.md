@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **A person name inside a longer name** (15 Dec 2026): "David Jones" in "John David Jones" was auto-linked to the artist. Add the full name to `LONGER` in `src/shared_names.py`; `mentions._sub` now skips person names inside a LONGER name too (before: places only).
 - **Castle loaders import b01–b40 (15 Dec 2026):** `range(1, 41)` in `src/place_long.py`, `battle_long.py`, `event_long.py`, `person_long.py`, `places2.py`, `photos.py`; from b41 raise all six together. Commons files stored as structured data show only a template in `action=raw`: get the author from the API's extmetadata (retry after 40 s on 429).
 - **Remedies section (15 Dec):** hub `src/remedieshub.py` (CURES list, newest first; Menu under Topics in NAV_GROUPS); pages `src/lr_rem_<id>.py`. The Myddfai text `src/library_texts/meddygon-myddfai.json` numbers sections differently from the 1861 print in places (Red Book after about §75, later book from about §475): quote by heading or say which numbering. Search titles over 65 characters go in `src/seo_gsc.py` (T, TC).
 - **New pictures need two builds (15 Dec 2026):** `tools/fetch_photos.py` only finds Commons pictures already in `_site`, so build, run it (it saves them under `src/static/photos/`), then build again; a Wikimedia 429 leaves one unfetched: wait a minute and rerun it before the second build.

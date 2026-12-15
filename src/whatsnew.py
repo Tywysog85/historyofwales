@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Breconshire Lives: Gwenllian Morgan, Meredith Jones, Deiniol Williams and the Priory Woollen Mill", "Bywydau Brycheiniog: Gwenllian Morgan, Meredith Jones, Deiniol Williams a Melin Wlân y Priordy",
+     "Five new long reads from the Brycheiniog journal: Gwenllian Morgan, the first woman mayor in Wales, at Brecon; Evan Jones of Tyn-y-pant, historian of Builth; the Priory woollen mill at Brecon; Meredith Jones the Brecon mapmaker; and Deiniol Williams and education in Breconshire; with Thomas Coke grown into a full read.",
+     "Pum erthygl hir newydd o gylchgrawn Brycheiniog: Gwenllian Morgan, y fenyw gyntaf yn faer yng Nghymru, yn Aberhonddu; Evan Jones Tyn-y-pant, hanesydd Buallt; melin wlân y Priordy yn Aberhonddu; Meredith Jones y mapiwr o Aberhonddu; a Deiniol Williams ac addysg ym Mrycheiniog; gyda Thomas Coke wedi tyfu’n ddarlleniad llawn.",
+     "story-gwenllian-morgan.html"),
+    ("2026-12-15", "Medieval Towns, the Welsh Art of War and the Chronicler of Cwmhir", "Trefi’r Oesoedd Canol, Dull y Cymry o Ryfela a Chroniclydd Cwm-hir",
+     "Five new long reads: the medieval towns of Wales and the Cymry in them, the great rebuilding of Welsh churches before the Reformation, the chronicler of Cwmhir, how the Welsh princes fought their wars, and the old fields of north Wales.",
+     "Pum erthygl hir newydd: trefi Cymru yn yr Oesoedd Canol a’r Cymry ynddynt, ailgodi mawr eglwysi Cymru cyn y Diwygiad, croniclydd Cwm-hir, sut yr ymladdai tywysogion Cymru eu rhyfeloedd, a hen gaeau gogledd Cymru.",
+     "story-welsh-art-of-war.html"),
+    ("2026-12-15", "Tredegar and Swansea in 1850, and the Renaissance Houses of Glamorgan and Gwent", "Tredegar ac Abertawe yn 1850, a Thai’r Dadeni ym Morgannwg a Gwent",
+     "Three new long reads: the Ebbw valley and Tredegar, and Swansea’s copper works, as the Morning Chronicle saw them in 1850; and the Renaissance houses of the gentry of Glamorgan and Gwent.",
+     "Tair erthygl hir newydd: Cwm Ebwy a Thredegar, a gweithfeydd copr Abertawe, fel y gwelodd y Morning Chronicle hwy yn 1850; a thai’r Dadeni boneddigion Morgannwg a Gwent.",
+     "story-swansea-copper-1850.html"),
     ("2026-12-15", "The Ffestiniog Railway Opens", "Agor Rheilffordd Ffestiniog", "The Ffestiniog Railway’s page has grown: new chapters tell of Madocks and the road to the sea, the horses and gravity of 1836, Blaenau, the city of slates, the steam engines of 1863 and Little Wonder before the engineers of Russia and India in 1870, and the volunteers who brought the line back to Blaenau Ffestiniog in 1982.", "Mae tudalen Rheilffordd Ffestiniog wedi tyfu: mae penodau newydd yn adrodd am Madocks a’r ffordd i’r môr, ceffylau a disgyrchiant 1836, Blaenau, dinas y llechi, injans stêm 1863 a Little Wonder gerbron peirianwyr Rwsia ac India yn 1870, a’r gwirfoddolwyr a ddaeth â’r lein yn ôl i Flaenau Ffestiniog yn 1982.", "event-the-ffestiniog-railway-opens.html"),
     ("2026-12-15", "Gwynllyw, the Warrior King", "Gwynllyw Filwr", "Gwynllyw’s page has grown: new chapters tell how the king of Gwynllŵg won Gwladys with Arthur at his side, how Saint Tathan baptised their son Cadog, how a white ox led him to Stow Hill above the Usk, and how his church of boards and rods became St Woolos Cathedral in Newport.", "Mae tudalen Gwynllyw wedi tyfu: mae penodau newydd yn adrodd sut yr enillodd brenin Gwynllŵg Gwladys gydag Arthur wrth ei ochr, sut y bedyddiodd Sant Tathan eu mab Cadog, sut yr arweiniodd ych gwyn ef i Allt Stow uwchben Wysg, a sut y daeth ei eglwys o estyll a gwiail yn Eglwys Gadeiriol Gwynllyw yng Nghasnewydd.", "person-gwynllyw.html"),
     ("2026-12-15", "Nine More Hillfort Pages", "Naw Tudalen Arall am Fryngaerau",
@@ -3117,6 +3129,9 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
+    "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
+    "story-swansea-copper-1850.html": ['long-reads/tredegar-and-ebbw-1850', 'long-reads/swansea-copper-1850', 'long-reads/renaissance-houses-glamorgan-gwent'],
     "place-nevern-castle.html": ['places/nevern-castle', 'places/painscastle-castle', 'places/pencoed-castle'],
     "2026-12-15|person-saints-of-anglesey.html": ['people/saints-of-anglesey', 'people/saints-of-ceredigion', 'people/saints-of-gower-and-glamorgan'],
     '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
