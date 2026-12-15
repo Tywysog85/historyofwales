@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Mechain (the Cantrefi of Wales section, 8 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-mechain.html": dict(
+        en='Mechain, ‘the plain of the Cain’, was the cantref of Powys that took in the whole valley of the river Cain north of the Vyrnwy, divided by a great forest into the commotes of Mechain Uwch Coed and Mechain Is Coed, with its court at Llys Fechain near Llanfechain. On its southern border stood Meifod, the premier church of Powys, founded by Tysilio son of Brochwel and the burial place of Madog ap Maredudd in 1160 and Gruffudd Maelor in 1191. Bleddyn ap Cynfyn defended his crown of Powys and Gwynedd at the battle of Mechain in 1070; from 1160 Owain Fychan ap Madog and his heirs held the cantref until the end of the thirteenth century, and the Act of 1535 made it part of the shire of Montgomery.',
+        cy='Mechain, ‘gwastadedd y Gain’, oedd y cantref ym Mhowys a gymerai ddyffryn cyfan afon Cain i’r gogledd o Efyrnwy, wedi’i rannu gan fforest fawr yn gymydau Mechain Uwch Coed a Mechain Is Coed, a’i lys yn Llys Fechain ger Llanfechain. Ar ei ffin ddeheuol safai Meifod, prif eglwys Powys, a sefydlwyd gan Dysilio fab Brochwel, lle claddwyd Madog ap Maredudd yn 1160 a Gruffudd Maelor yn 1191. Amddiffynnodd Bleddyn ap Cynfyn ei goron ar Bowys a Gwynedd ym mrwydr Mechain yn 1070; o 1160 daliodd Owain Fychan ap Madog a’i etifeddion y cantref hyd ddiwedd y drydedd ganrif ar ddeg, a gwnaeth Deddf 1535 ef yn rhan o sir Drefaldwyn.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}
